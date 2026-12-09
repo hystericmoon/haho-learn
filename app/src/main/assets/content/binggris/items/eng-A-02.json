@@ -1,0 +1,62 @@
+[
+  {
+    "id": "eng-A-02-q1",
+    "skill_id": "eng-A-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan kosakata benda di dalam kelas berikut!",
+    "audio_text": "Match the classroom objects: Book, Pencil, Bag.",
+    "options": [
+      "Book=Buku",
+      "Pencil=Pensil",
+      "Bag=Tas sekolah"
+    ],
+    "answer": "Book=Buku|Pencil=Pensil|Bag=Tas sekolah",
+    "hint": "Benda-benda ini selalu ada di dalam ransel sekolahmu.",
+    "explanation": "Book adalah buku, Pencil adalah pensil, dan Bag adalah tas sekolah.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-02-q2",
+    "skill_id": "eng-A-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Dalam bahasa Inggris, kata 'Mother' berarti ...",
+    "audio_text": "What does Mother mean in Indonesian?",
+    "options": ["Ibu", "Ayah", "Kakak laki-laki", "Kakek"],
+    "answer": "Ibu",
+    "hint": "Mother adalah orang tua perempuan kita.",
+    "explanation": "Mother berarti Ibu, sedangkan Father berarti Ayah.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-02-q3",
+    "skill_id": "eng-A-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "'This is a ruler.' Benda yang ditunjuk pada kalimat itu adalah ...",
+    "audio_text": "This is a ruler. What classroom object is a ruler?",
+    "options": ["Penggaris", "Penghapus", "Kursi", "Papan tulis"],
+    "answer": "Penggaris",
+    "hint": "Alat untuk mengukur panjang garis lurus di buku tulis.",
+    "explanation": "Ruler berarti penggaris, Eraser berarti penghapus, dan Chair berarti kursi.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-02-q4",
+    "skill_id": "eng-A-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan nama anggota keluarga dalam bahasa Inggris!",
+    "audio_text": "Match the family members: Father, Sister, Brother.",
+    "options": [
+      "Father=Ayah",
+      "Sister=Saudara perempuan",
+      "Brother=Saudara laki-laki"
+    ],
+    "answer": "Father=Ayah|Sister=Saudara perempuan|Brother=Saudara laki-laki",
+    "hint": "Father adalah ayah, Sister saudara perempuan, Brother saudara laki-laki.",
+    "explanation": "Kita menyebut Ayah = Father, saudara perempuan = Sister, dan saudara laki-laki = Brother.",
+    "difficulty": 2
+  }
+]

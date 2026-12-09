@@ -1,0 +1,54 @@
+[
+  {
+    "id": "ind-C-tulis-01-q1",
+    "skill_id": "ind-C-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kata hubung yang tepat: \"Butet tetap berangkat ke perpustakaan ___ hujan turun rintik-rintik.\"",
+    "audio_text": "Kata hubung apa yang tepat untuk melengkapi kalimat: Butet tetap berangkat ke perpustakaan titik-titik hujan turun rintik-rintik?",
+    "options": ["meskipun", "karena", "sehingga", "dan"],
+    "answer": "meskipun",
+    "hint": "Dua bagian kalimat tersebut menyatakan hal yang berlawanan (tetap berangkat walau hujan).",
+    "explanation": "Kata hubung 'meskipun' menyatakan hubungan pertentangan dalam kalimat majemuk bertingkat.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-01-q2",
+    "skill_id": "ind-C-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat \"Angin sore berbisik lembut di antara daun kelapa\" menggunakan majas ...",
+    "audio_text": "Kalimat angin sore berbisik lembut di antara daun kelapa menggunakan majas apa?",
+    "options": ["Personifikasi", "Hiperbola", "Metafora", "Repetisi"],
+    "answer": "Personifikasi",
+    "hint": "Benda mati (angin) diberi sifat manusia (berbisik).",
+    "explanation": "Majas personifikasi mengumpamakan benda mati seolah memiliki perilaku manusia, seperti angin 'berbisik'.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-01-q3",
+    "skill_id": "ind-C-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan setiap kata dengan SINONIM (persamaan kata)-nya!",
+    "audio_text": "Pasangkan kata lestari, cermat, dan gembira dengan sinonimnya.",
+    "options": ["Lestari=Abadi", "Cermat=Teliti", "Gembira=Riang"],
+    "answer": "Lestari=Abadi|Cermat=Teliti|Gembira=Riang",
+    "hint": "Sinonim artinya kata yang memiliki makna sama atau sangat dekat.",
+    "explanation": "Lestari bersinonim dengan abadi, cermat dengan teliti, dan gembira dengan riang.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-01-q4",
+    "skill_id": "ind-C-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Antonim (lawan kata) dari kata \"hemat\" adalah ...",
+    "audio_text": "Apakah antonim atau lawan kata dari kata hemat?",
+    "options": ["Boros", "Rajin", "Cermat", "Sederhana"],
+    "answer": "Boros",
+    "hint": "Hemat berarti cermat memakai uang atau sumber daya; kebalikannya adalah?",
+    "explanation": "Lawan kata dari hemat adalah boros.",
+    "difficulty": 1
+  }
+]

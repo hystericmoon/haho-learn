@@ -1,0 +1,69 @@
+[
+  {
+    "id": "mat-C-data-01-q1",
+    "skill_id": "mat-C-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "input",
+    "prompt": "Nilai ulangan Matematika Dimas adalah 80, 90, 70, dan 80. Berapa rata-rata (mean) nilai Dimas?",
+    "audio_text": "Nilai ulangan Dimas adalah delapan puluh, sembilan puluh, tujuh puluh, dan delapan puluh. Berapa nilai rata-ratanya?",
+    "options": [],
+    "answer": "80",
+    "hint": "Jumlahkan keempat nilai lalu bagi dengan 4.",
+    "explanation": "(80 + 90 + 70 + 80) ÷ 4 = 320 ÷ 4 = 80.",
+    "difficulty": 1,
+    "visual": { "kind": "bar_chart", "labels": ["UH1", "UH2", "UH3", "UH4"], "counts": [80, 90, 70, 80] }
+  },
+  {
+    "id": "mat-C-data-01-q2",
+    "skill_id": "mat-C-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Data ukuran sepatu 7 siswa: 35, 36, 37, 36, 38, 36, 37. Berapakah modus (nilai paling sering muncul) data tersebut?",
+    "audio_text": "Ukuran sepatu tujuh siswa adalah tiga puluh lima, tiga puluh enam, tiga puluh tujuh, tiga puluh enam, tiga puluh delapan, tiga puluh enam, tiga puluh tujuh. Mana modusnya?",
+    "options": ["36", "37", "35", "38"],
+    "answer": "36",
+    "hint": "Hitung berapa kali masing-masing ukuran muncul.",
+    "explanation": "Ukuran 36 muncul 3 kali (paling sering), sedangkan 37 muncul 2 kali, 35 dan 38 masing-masing 1 kali.",
+    "difficulty": 1
+  },
+  {
+    "id": "mat-C-data-01-q3",
+    "skill_id": "mat-C-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Di dalam kantong tertutup ada 6 bola hijau, 2 bola kuning, dan 1 bola merah. Jika diambil 1 bola acak, warna apa yang PALING BESAR peluangnya terambil?",
+    "audio_text": "Di dalam kantong ada enam bola hijau, dua bola kuning, dan satu bola merah. Jika diambil satu bola secara acak, warna apa yang paling besar peluangnya?",
+    "options": ["Hijau", "Kuning", "Merah", "Semua sama besar"],
+    "answer": "Hijau",
+    "hint": "Benda dengan jumlah paling banyak di kantong memiliki peluang terambil paling besar.",
+    "explanation": "Bola hijau paling banyak (6 dari 9 bola), sehingga peluangnya paling besar.",
+    "difficulty": 1
+  },
+  {
+    "id": "mat-C-data-01-q4",
+    "skill_id": "mat-C-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "input",
+    "prompt": "Hitung rata-rata banyak buku dibaca dalam 5 hari: 4, 6, 8, 5, dan 7 buku.",
+    "audio_text": "Hitung rata-rata dari bilangan empat, enam, delapan, lima, dan tujuh.",
+    "options": [],
+    "answer": "6",
+    "hint": "Jumlahkan kelima bilangan lalu bagi dengan 5.",
+    "explanation": "(4 + 6 + 8 + 5 + 7) ÷ 5 = 30 ÷ 5 = 6 buku.",
+    "difficulty": 2,
+    "visual": { "kind": "bar_chart", "labels": ["H1", "H2", "H3", "H4", "H5"], "counts": [4, 6, 8, 5, 7] }
+  },
+  {
+    "id": "mat-C-data-01-q5",
+    "skill_id": "mat-C-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "order",
+    "prompt": "Urutkan data nilai berikut dari TERKECIL ke TERBESAR untuk mencari nilai tengahnya!",
+    "audio_text": "Urutkan nilai delapan puluh lima, tujuh puluh, sembilan puluh, dan tujuh puluh lima dari yang terkecil ke terbesar.",
+    "options": ["85", "70", "90", "75"],
+    "answer": "70,75,85,90",
+    "hint": "Mulai dari 70, lalu 75.",
+    "explanation": "Urutan data dari terkecil ke terbesar adalah 70, 75, 85, 90.",
+    "difficulty": 2
+  }
+]

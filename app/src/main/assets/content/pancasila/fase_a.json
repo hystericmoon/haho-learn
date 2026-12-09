@@ -1,0 +1,52 @@
+{
+  "subject": "pancasila",
+  "fase": "A",
+  "source": {
+    "cp": "046/H/KR/2025",
+    "book": "Pendidikan Pancasila Kelas I & II (SIBI, Kemendikbudristek 2023)"
+  },
+  "elements": [
+    {
+      "id": "pan-A-pancasila",
+      "name": "Simbol & Sila Pancasila",
+      "cp_text": "Peserta didik mengenal bendera negara, lagu kebangsaan, simbol dan sila-sila Pancasila dalam lambang negara Garuda Pancasila.",
+      "topics": [
+        {
+          "id": "pan-A-simbol-01",
+          "title": "Mengenal Lambang Sila Pancasila",
+          "kelas": 1,
+          "order": 1,
+          "skills": [
+            {
+              "id": "pan-A-simbol-01-s1",
+              "desc": "Menghubungkan lima simbol pada perisai Garuda dengan bunyi sila Pancasila",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pan-A-simbol-01.json"
+        }
+      ]
+    },
+    {
+      "id": "pan-A-bhinneka",
+      "name": "Cerita Nilai & Kebersamaan",
+      "cp_text": "Peserta didik menerapkan nilai-nilai Pancasila di lingkungan keluarga dan sekolah serta menghargai perbedaan teman.",
+      "topics": [
+        {
+          "id": "pan-A-nilai-01",
+          "title": "Bermain Rukun di Halaman Sekolah",
+          "kelas": 2,
+          "order": 2,
+          "skills": [
+            {
+              "id": "pan-A-nilai-01-s1",
+              "desc": "Merefleksikan pilihan sikap rukun, jujur, dan saling menolong bersama teman",
+              "activity_type": "scenario"
+            }
+          ],
+          "items_file": "items/pan-A-nilai-01.json"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+[
+  {
+    "id": "ipas-C-03-q1",
+    "skill_id": "ipas-C-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan 4 planet dalam (planet berbatu) mulai dari yang paling dekat dengan Matahari!",
+    "audio_text": "Urutkan empat planet dalam mulai dari yang paling dekat dengan Matahari.",
+    "options": ["Bumi", "Merkurius", "Mars", "Venus"],
+    "answer": "Merkurius,Venus,Bumi,Mars",
+    "hint": "Merkurius paling dekat, lalu Venus, kemudian planet tempat tinggal kita, dan planet merah Mars.",
+    "explanation": "Urutan planet dalam dari Matahari adalah Merkurius, Venus, Bumi, dan Mars.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-03-q2",
+    "skill_id": "ipas-C-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Terjadinya pergantian siang dan malam serta perbedaan waktu WIB, WITA, dan WIT di Indonesia disebabkan oleh ...",
+    "audio_text": "Terjadinya pergantian siang dan malam serta perbedaan waktu WIB, WITA, dan WIT di Indonesia disebabkan oleh apa?",
+    "options": [
+      "Rotasi Bumi pada porosnya",
+      "Revolusi Bulan mengelilingi Mars",
+      "Gerhana Matahari total",
+      "Hujan meteor di atmosfer"
+    ],
+    "answer": "Rotasi Bumi pada porosnya",
+    "hint": "Bumi berputar pada porosnya setiap 24 jam sekali.",
+    "explanation": "Rotasi Bumi selama 24 jam menyebabkan pergantian siang-malam dan pembagian zona waktu seperti WIB, WITA, dan WIT.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-03-q3",
+    "skill_id": "ipas-C-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Satu kali revolusi Bumi mengelilingi Matahari berlangsung selama sekitar 365 hari dan mengakibatkan ...",
+    "audio_text": "Satu kali revolusi Bumi mengelilingi Matahari berlangsung selama sekitar 365 hari dan mengakibatkan apa?",
+    "options": [
+      "Pergantian musim dan penentuan kalender Masehi",
+      "Pasang surut air laut setiap 6 jam",
+      "Terjadinya pelangi setelah hujan",
+      "Perbedaan WIB dan WITA"
+    ],
+    "answer": "Pergantian musim dan penentuan kalender Masehi",
+    "hint": "Revolusi Bumi ditempuh dalam satu tahun kalender.",
+    "explanation": "Revolusi Bumi dengan kemiringan sumbu 23,5 derajat mengakibatkan pergantian musim dan menjadi dasar kalender Masehi.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-03-q4",
+    "skill_id": "ipas-C-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Planet terbesar dalam tata surya kita yang sebagian besar tersusun atas gas adalah ...",
+    "audio_text": "Planet terbesar dalam tata surya kita yang sebagian besar tersusun atas gas adalah?",
+    "options": ["Jupiter", "Saturnus", "Merkurius", "Neptunus"],
+    "answer": "Jupiter",
+    "hint": "Planet kelima dari Matahari dan paling raksasa ukurannya.",
+    "explanation": "Jupiter adalah planet terbesar di tata surya, diikuti oleh Saturnus yang terkenal dengan cincinnya.",
+    "difficulty": 1
+  }
+]

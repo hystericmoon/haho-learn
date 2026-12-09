@@ -1,0 +1,52 @@
+{
+  "subject": "bindonesia",
+  "fase": "C",
+  "source": {
+    "cp": "046/H/KR/2025",
+    "book": "Bahasa Indonesia Kelas V & VI: Bergerak Bersama & Anak-Anak yang Mengubah Dunia (SIBI, 2022)"
+  },
+  "elements": [
+    {
+      "id": "ind-C-membaca",
+      "name": "Membaca & Memirsa",
+      "cp_text": "Peserta didik mampu menganalisis informasi berupa fakta, prosedur, ide pokok, dan pesan dari berbagai tipe teks informasional dan sastra serta mengidentifikasi makna kata kiasan.",
+      "topics": [
+        {
+          "id": "ind-C-baca-01",
+          "title": "Menjaga Hutan Bakau di Pesisir",
+          "kelas": 6,
+          "order": 1,
+          "skills": [
+            {
+              "id": "ind-C-baca-01-s1",
+              "desc": "Menentukan ide pokok, hubungan sebab-akibat, dan fakta pada teks informasional",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/ind-C-baca-01.json"
+        }
+      ]
+    },
+    {
+      "id": "ind-C-menulis",
+      "name": "Majas, Sinonim & Kalimat Majemuk",
+      "cp_text": "Peserta didik mampu menggunakan kaidah kebahasaan meliputi sinonim, antonim, majas sederhana, serta kata hubung dalam kalimat majemuk setara dan bertingkat.",
+      "topics": [
+        {
+          "id": "ind-C-tulis-01",
+          "title": "Sinonim, Antonim & Kata Hubung",
+          "kelas": 5,
+          "order": 2,
+          "skills": [
+            {
+              "id": "ind-C-tulis-01-s1",
+              "desc": "Membedakan sinonim, antonim, majas personifikasi, dan kata hubung",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ind-C-tulis-01.json"
+        }
+      ]
+    }
+  ]
+}

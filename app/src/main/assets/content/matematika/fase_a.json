@@ -1,0 +1,143 @@
+{
+  "subject": "matematika",
+  "fase": "A",
+  "source": {
+    "cp": "046/H/KR/2025",
+    "book": "Matematika Kelas I & II (SIBI, Kemendikbudristek 2022)"
+  },
+  "elements": [
+    {
+      "id": "mat-A-bilangan",
+      "name": "Bilangan",
+      "cp_text": "Peserta didik menunjukkan pemahaman dan memiliki intuisi bilangan pada bilangan cacah sampai 100, termasuk nilai tempat, operasi penjumlahan dan pengurangan sampai 20, serta mengenal pecahan setengah dan seperempat.",
+      "topics": [
+        {
+          "id": "mat-A-bil-01",
+          "title": "Membilang & Nilai Tempat",
+          "kelas": 1,
+          "order": 1,
+          "skills": [
+            {
+              "id": "mat-A-bil-01-s1",
+              "desc": "Membilang benda dan menentukan nilai puluhan serta satuan sampai 50",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-A-bil-01.json"
+        },
+        {
+          "id": "mat-A-bil-02",
+          "title": "Penjumlahan & Pengurangan 20",
+          "kelas": 1,
+          "order": 2,
+          "skills": [
+            {
+              "id": "mat-A-bil-02-s1",
+              "desc": "Menghitung penjumlahan dan pengurangan bilangan cacah sampai 20",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-A-bil-02.json"
+        },
+        {
+          "id": "mat-A-bil-03",
+          "title": "Mengenal Setengah & Seperempat",
+          "kelas": 2,
+          "order": 3,
+          "skills": [
+            {
+              "id": "mat-A-bil-03-s1",
+              "desc": "Mengenal pecahan setengah (1/2) dan seperempat (1/4) dari benda utuh",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-A-bil-03.json"
+        }
+      ]
+    },
+    {
+      "id": "mat-A-aljabar",
+      "name": "Aljabar",
+      "cp_text": "Peserta didik dapat mengenali, meniru, dan melanjutkan pola bukan bilangan (gambar, warna, bunyi) serta pola bilangan sederhana.",
+      "topics": [
+        {
+          "id": "mat-A-alj-01",
+          "title": "Pola Bilangan & Urutan",
+          "kelas": 2,
+          "order": 4,
+          "skills": [
+            {
+              "id": "mat-A-alj-01-s1",
+              "desc": "Melanjutkan pola bilangan lompat dan kalimat penjumlahan sederhana",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-A-alj-01.json"
+        }
+      ]
+    },
+    {
+      "id": "mat-A-pengukuran",
+      "name": "Pengukuran",
+      "cp_text": "Peserta didik dapat membandingkan panjang dan berat benda secara langsung, membandingkan durasi waktu, serta membaca jam tepat dan setengah jam.",
+      "topics": [
+        {
+          "id": "mat-A-ukur-01",
+          "title": "Membaca Jam & Uang Koin",
+          "kelas": 2,
+          "order": 5,
+          "skills": [
+            {
+              "id": "mat-A-ukur-01-s1",
+              "desc": "Membaca waktu pada jam analog dan menghitung nilai uang koin",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-A-ukur-01.json"
+        }
+      ]
+    },
+    {
+      "id": "mat-A-geometri",
+      "name": "Geometri",
+      "cp_text": "Peserta didik dapat mengenal berbagai bangun datar (segitiga, segiempat, lingkaran) dan bangun ruang (balok, kubus, kerucut, bola) serta posisi benda.",
+      "topics": [
+        {
+          "id": "mat-A-geo-01",
+          "title": "Bangun Datar & Bangun Ruang",
+          "kelas": 1,
+          "order": 6,
+          "skills": [
+            {
+              "id": "mat-A-geo-01-s1",
+              "desc": "Mengidentifikasi sisi bangun datar dan bentuk bangun ruang di sekitar",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-A-geo-01.json"
+        }
+      ]
+    },
+    {
+      "id": "mat-A-data",
+      "name": "Analisis Data",
+      "cp_text": "Peserta didik dapat mengurutkan, menyortir, mengelompokkan, membandingkan, dan menyajikan data dari banyak benda dengan menggunakan turus dan piktogram paling banyak 4 kategori.",
+      "topics": [
+        {
+          "id": "mat-A-data-01",
+          "title": "Menghitung & Membandingkan Data",
+          "kelas": 2,
+          "order": 7,
+          "skills": [
+            {
+              "id": "mat-A-data-01-s1",
+              "desc": "Membaca jumlah benda terbanyak, tersedikit, dan selisihnya",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-A-data-01.json"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,63 @@
+[
+  {
+    "id": "eng-B-01-q1",
+    "skill_id": "eng-B-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Raka bangun pukul 06.00 pagi. Kalimat bahasa Inggris yang benar untuk menyatakan pukul 06.00 tepat adalah ...",
+    "audio_text": "Raka wakes up at six o'clock. Which sentence means six sharp?",
+    "options": [
+      "It is six o'clock",
+      "It is half past six",
+      "It is eight o'clock",
+      "It is ten o'clock"
+    ],
+    "answer": "It is six o'clock",
+    "hint": "Kata o'clock dipakai untuk jam tepat tanpa lewat menit.",
+    "explanation": "Jam 06.00 tepat dalam bahasa Inggris disebut 'It is six o'clock'.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-01-q2",
+    "skill_id": "eng-B-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan kegiatan harian berikut dengan artinya!",
+    "audio_text": "Match the daily activities: Wake up, Have breakfast, Go to school.",
+    "options": [
+      "Wake up=Bangun tidur",
+      "Have breakfast=Sarapan pagi",
+      "Go to school=Pergi ke sekolah"
+    ],
+    "answer": "Wake up=Bangun tidur|Have breakfast=Sarapan pagi|Go to school=Pergi ke sekolah",
+    "hint": "Ingat urutan rutinitas pagimu sebelum berangkat sekolah.",
+    "explanation": "Wake up = bangun tidur, Have breakfast = sarapan pagi, dan Go to school = pergi ke sekolah.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-01-q3",
+    "skill_id": "eng-B-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "order",
+    "prompt": "Susunlah kata-kata berikut menjadi kalimat bahasa Inggris yang benar!",
+    "audio_text": "Arrange the words into a correct sentence: I study English every day.",
+    "options": ["English", "I", "every day", "study"],
+    "answer": "I,study,English,every day",
+    "hint": "Mulai dari subjek (I), kata kerja (study), objek (English), lalu keterangan waktu.",
+    "explanation": "Susunan kalimat yang tepat adalah: 'I study English every day' (Saya belajar bahasa Inggris setiap hari).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-01-q4",
+    "skill_id": "eng-B-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "'What is Siti doing in the library?' — 'She is ... a storybook.'",
+    "audio_text": "What is Siti doing in the library? She is reading a storybook.",
+    "options": ["reading", "cooking", "swimming", "sleeping"],
+    "answer": "reading",
+    "hint": "Kegiatan utama yang dilakukan dengan buku cerita di perpustakaan.",
+    "explanation": "Di perpustakaan (library), Siti sedang membaca (reading) buku cerita.",
+    "difficulty": 2
+  }
+]

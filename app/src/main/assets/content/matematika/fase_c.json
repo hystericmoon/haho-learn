@@ -1,0 +1,129 @@
+{
+  "subject": "matematika",
+  "fase": "C",
+  "source": {
+    "cp": "046/H/KR/2025",
+    "book": "Matematika Kelas V & VI (SIBI, Kemendikbudristek 2022)"
+  },
+  "elements": [
+    {
+      "id": "mat-C-bilangan",
+      "name": "Bilangan",
+      "cp_text": "Peserta didik menunjukkan pemahaman pada bilangan cacah sampai 1.000.000, menyelesaikan masalah berkaitan dengan KPK dan FPB, serta melakukan operasi hitung pecahan, desimal, dan persen.",
+      "topics": [
+        {
+          "id": "mat-C-bil-01",
+          "title": "Operasi Campuran, KPK & FPB",
+          "kelas": 5,
+          "order": 1,
+          "skills": [
+            {
+              "id": "mat-C-bil-01-s1",
+              "desc": "Menentukan KPK, FPB, dan hasil operasi hitung campuran bilangan cacah",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-C-bil-01.json"
+        },
+        {
+          "id": "mat-C-bil-02",
+          "title": "Pecahan, Desimal & Persen",
+          "kelas": 6,
+          "order": 2,
+          "skills": [
+            {
+              "id": "mat-C-bil-02-s1",
+              "desc": "Menghitung penjumlahan, perkalian pecahan, dan mengubah bentuk persen",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-C-bil-02.json"
+        }
+      ]
+    },
+    {
+      "id": "mat-C-aljabar",
+      "name": "Aljabar",
+      "cp_text": "Peserta didik dapat mengisi nilai yang belum diketahui dalam kalimat matematika perkalian dan pembagian, serta bernalar secara proporsional menggunakan rasio untuk menyelesaikan masalah sehari-hari.",
+      "topics": [
+        {
+          "id": "mat-C-alj-01",
+          "title": "Rasio & Perbandingan Senilai",
+          "kelas": 6,
+          "order": 3,
+          "skills": [
+            {
+              "id": "mat-C-alj-01-s1",
+              "desc": "Menyederhanakan rasio dan menghitung proporsi dalam soal cerita",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-C-alj-01.json"
+        }
+      ]
+    },
+    {
+      "id": "mat-C-pengukuran",
+      "name": "Pengukuran",
+      "cp_text": "Peserta didik dapat menentukan keliling dan luas berbagai bentuk bangun datar (segitiga, segiempat, dan segibanyak) serta gabungannya, dan menghitung durasi waktu serta besar sudut.",
+      "topics": [
+        {
+          "id": "mat-C-ukur-01",
+          "title": "Keliling, Luas & Besar Sudut",
+          "kelas": 5,
+          "order": 4,
+          "skills": [
+            {
+              "id": "mat-C-ukur-01-s1",
+              "desc": "Menghitung keliling, luas segitiga/persegi panjang, dan sudut segitiga",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-C-ukur-01.json"
+        }
+      ]
+    },
+    {
+      "id": "mat-C-geometri",
+      "name": "Geometri",
+      "cp_text": "Peserta didik dapat mengonstruksi dan mengurai bangun ruang (kubus, balok, dan gabungannya), menghitung volume kubus/balok, serta menentukan lokasi pada peta berpetak.",
+      "topics": [
+        {
+          "id": "mat-C-geo-01",
+          "title": "Volume Kubus, Balok & Peta Petak",
+          "kelas": 6,
+          "order": 5,
+          "skills": [
+            {
+              "id": "mat-C-geo-01-s1",
+              "desc": "Menghitung volume kubus/balok dan mengenali sifat jaring-jaring",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-C-geo-01.json"
+        }
+      ]
+    },
+    {
+      "id": "mat-C-data",
+      "name": "Analisis Data & Peluang",
+      "cp_text": "Peserta didik dapat mengurutkan, membandingkan, menganalisis data (rata-rata, modus), serta menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "topics": [
+        {
+          "id": "mat-C-data-01",
+          "title": "Rata-Rata, Modus & Peluang",
+          "kelas": 6,
+          "order": 6,
+          "skills": [
+            {
+              "id": "mat-C-data-01-s1",
+              "desc": "Menghitung rata-rata (mean), menentukan modus, dan membandingkan peluang",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-C-data-01.json"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+[
+  {
+    "id": "mat-C-alj-01-q1",
+    "skill_id": "mat-C-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Rasio banyak siswa laki-laki dan perempuan di kelas 6 adalah 12 : 16. Bentuk rasio paling sederhananya adalah ...",
+    "audio_text": "Rasio dua belas banding enam belas jika disederhanakan menjadi berapa banding berapa?",
+    "options": ["3 : 4", "6 : 8", "4 : 3", "2 : 3"],
+    "answer": "3 : 4",
+    "hint": "Bagi kedua bilangan dengan FPB dari 12 dan 16, yaitu 4.",
+    "explanation": "12 ÷ 4 = 3 dan 16 ÷ 4 = 4, sehingga rasio paling sederhana adalah 3 : 4.",
+    "difficulty": 1
+  },
+  {
+    "id": "mat-C-alj-01-q2",
+    "skill_id": "mat-C-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "input",
+    "prompt": "Untuk membuat 3 gelas es cendol dibutuhkan 6 sendok gula merah. Berapa sendok gula merah untuk 5 gelas?",
+    "audio_text": "Untuk membuat tiga gelas es cendol butuh enam sendok gula merah. Berapa sendok untuk lima gelas?",
+    "options": [],
+    "answer": "10",
+    "hint": "Cari dulu kebutuhan untuk 1 gelas: 6 ÷ 3 = 2 sendok.",
+    "explanation": "1 gelas butuh 6 ÷ 3 = 2 sendok. Maka 5 gelas butuh 5 × 2 = 10 sendok gula merah.",
+    "difficulty": 2
+  },
+  {
+    "id": "mat-C-alj-01-q3",
+    "skill_id": "mat-C-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "input",
+    "prompt": "Temukan nilai kotak pada kalimat matematika: 8 × [?] = 96",
+    "audio_text": "Delapan dikali berapa sama dengan sembilan puluh enam?",
+    "options": [],
+    "answer": "12",
+    "hint": "Bagi 96 dengan 8.",
+    "explanation": "96 ÷ 8 = 12, karena 8 × 12 = 96.",
+    "difficulty": 1
+  },
+  {
+    "id": "mat-C-alj-01-q4",
+    "skill_id": "mat-C-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Rasio kelereng Dimas dan Ketut adalah 2 : 5. Jika kelereng Dimas 14 butir, berapa kelereng Ketut?",
+    "audio_text": "Rasio kelereng Dimas dan Ketut adalah dua banding lima. Jika kelereng Dimas empat belas butir, berapa kelereng Ketut?",
+    "options": ["35 butir", "28 butir", "25 butir", "70 butir"],
+    "answer": "35 butir",
+    "hint": "2 bagian bernilai 14, jadi 1 bagian bernilai 7.",
+    "explanation": "1 bagian = 14 ÷ 2 = 7. Kelereng Ketut = 5 × 7 = 35 butir.",
+    "difficulty": 3
+  },
+  {
+    "id": "mat-C-alj-01-q5",
+    "skill_id": "mat-C-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "input",
+    "prompt": "Harga 4 buku tulis adalah Rp18.000. Berapa harga 1 buku tulis (tulis angka saja)?",
+    "audio_text": "Harga empat buku tulis adalah delapan belas ribu rupiah. Berapa harga satu buku tulis?",
+    "options": [],
+    "answer": "4500",
+    "hint": "Bagi 18.000 dengan 4 (atau bagi 2 dua kali).",
+    "explanation": "18.000 ÷ 4 = 4.500 rupiah per buku.",
+    "difficulty": 2
+  }
+]

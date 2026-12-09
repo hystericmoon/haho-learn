@@ -1,0 +1,63 @@
+[
+  {
+    "id": "ipas-C-02-q1",
+    "skill_id": "ipas-C-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Pertukaran gas oksigen (O2) dan karbon dioksida (CO2) di dalam paru-paru manusia berlangsung di bagian gelembung halus bernama ...",
+    "audio_text": "Pertukaran gas oksigen dan karbon dioksida di dalam paru-paru manusia berlangsung di bagian bernama apa?",
+    "options": ["Alveolus", "Kerongkongan", "Lambung", "Tulang rusuk"],
+    "answer": "Alveolus",
+    "hint": "Bentuknya seperti gelembung-gelembung kecil di ujung cabang paru-paru.",
+    "explanation": "Alveolus berdinding sangat tipis dan dikelilingi pembuluh darah halus tempat pertukaran oksigen dan karbon dioksida.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-02-q2",
+    "skill_id": "ipas-C-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan organ pencernaan manusia dengan tugas utamanya!",
+    "audio_text": "Pasangkan organ pencernaan manusia dengan tugas utamanya.",
+    "options": [
+      "Mulut=Mengunyah makanan dengan gigi",
+      "Lambung=Mencerna makanan dengan asam lambung",
+      "Usus halus=Menyerap sari-sari makanan"
+    ],
+    "answer": "Mulut=Mengunyah makanan dengan gigi|Lambung=Mencerna makanan dengan asam lambung|Usus halus=Menyerap sari-sari makanan",
+    "hint": "Ikuti perjalanan makanan dari mulut, lambung, hingga usus halus.",
+    "explanation": "Pencernaan dimulai di mulut, diolah oleh enzim dan asam di lambung, lalu sari makanannya diserap di usus halus.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-02-q3",
+    "skill_id": "ipas-C-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Sendi pada siku tangan dan lutut kaki yang hanya dapat digerakkan ke satu arah seperti engsel pintu disebut ...",
+    "audio_text": "Sendi pada siku tangan dan lutut kaki yang hanya dapat digerakkan ke satu arah seperti engsel pintu disebut?",
+    "options": ["Sendi engsel", "Sendi peluru", "Sendi putar", "Sendi mati"],
+    "answer": "Sendi engsel",
+    "hint": "Namanya sama dengan bagian pintu yang bisa membuka dan menutup satu arah.",
+    "explanation": "Sendi engsel memungkinkan gerakan satu arah, misalnya melipat dan meluruskan siku atau lutut.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-02-q4",
+    "skill_id": "ipas-C-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Kebiasaan sehari-hari berikut yang paling baik untuk menjaga kesehatan tulang dan otot anak usia sekolah adalah ...",
+    "audio_text": "Kebiasaan sehari-hari berikut yang paling baik untuk menjaga kesehatan tulang dan otot adalah?",
+    "options": [
+      "Duduk dengan punggung tegak, makan bergizi, dan rajin berolahraga",
+      "Membawa tas sekolah yang terlalu berat di satu bahu saja",
+      "Membungkuk terus-menerus saat membaca buku",
+      "Jarang minum air putih dan kurang tidur"
+    ],
+    "answer": "Duduk dengan punggung tegak, makan bergizi, dan rajin berolahraga",
+    "hint": "Pilih kebiasaan yang menjaga postur tulang dan kekuatan otot.",
+    "explanation": "Postur duduk tegak, asupan kalsium dan vitamin D, serta olahraga teratur menjaga pertumbuhan tulang tetap sehat.",
+    "difficulty": 1
+  }
+]

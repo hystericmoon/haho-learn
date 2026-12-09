@@ -1,0 +1,67 @@
+[
+  {
+    "id": "mat-A-alj-01-q1",
+    "skill_id": "mat-A-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-aljabar",
+    "type": "mcq",
+    "prompt": "Lanjutkan pola lompat 2: 2, 4, 6, 8, ...",
+    "audio_text": "Lanjutkan pola bilangan berikut: dua, empat, enam, delapan, lalu angka berapa?",
+    "options": ["10", "9", "11", "12"],
+    "answer": "10",
+    "hint": "Setiap langkah bertambah 2.",
+    "explanation": "Pola selalu ditambah 2: 8 + 2 = 10.",
+    "difficulty": 1
+  },
+  {
+    "id": "mat-A-alj-01-q2",
+    "skill_id": "mat-A-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-aljabar",
+    "type": "input",
+    "prompt": "Lanjutkan pola lompat 5: 5, 10, 15, ..., 25",
+    "audio_text": "Isi angka yang hilang pada pola lima, sepuluh, lima belas, titik-titik, dua puluh lima.",
+    "options": [],
+    "answer": "20",
+    "hint": "Tambahkan 5 setelah angka 15.",
+    "explanation": "Pola lompat 5: 15 + 5 = 20, dan 20 + 5 = 25.",
+    "difficulty": 1
+  },
+  {
+    "id": "mat-A-alj-01-q3",
+    "skill_id": "mat-A-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-aljabar",
+    "type": "mcq",
+    "prompt": "Lengkapi angka di kotak: 6 + [?] = 13",
+    "audio_text": "Enam ditambah berapa supaya hasilnya tiga belas?",
+    "options": ["7", "6", "8", "5"],
+    "answer": "7",
+    "hint": "Hitung dari 6 sampai 13, berapa langkah maju?",
+    "explanation": "13 - 6 = 7, jadi 6 + 7 = 13.",
+    "difficulty": 2
+  },
+  {
+    "id": "mat-A-alj-01-q4",
+    "skill_id": "mat-A-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-aljabar",
+    "type": "order",
+    "prompt": "Susun pola lompat 3 ini mulai dari angka terkecil!",
+    "audio_text": "Susun pola lompat tiga ini dari yang terkecil: sembilan, tiga, dua belas, enam.",
+    "options": ["9", "3", "12", "6"],
+    "answer": "3,6,9,12",
+    "hint": "Mulai dari 3, lalu terus tambah 3.",
+    "explanation": "Urutan pola lompat 3 adalah 3, 6, 9, 12.",
+    "difficulty": 2
+  },
+  {
+    "id": "mat-A-alj-01-q5",
+    "skill_id": "mat-A-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-aljabar",
+    "type": "input",
+    "prompt": "Lanjutkan pola mundur: 20, 18, 16, 14, ...",
+    "audio_text": "Pola mundur dua puluh, delapan belas, enam belas, empat belas. Angka berikutnya berapa?",
+    "options": [],
+    "answer": "12",
+    "hint": "Setiap langkah berkurang 2.",
+    "explanation": "14 dikurangi 2 sama dengan 12.",
+    "difficulty": 2
+  }
+]

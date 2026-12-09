@@ -1,0 +1,67 @@
+[
+  {
+    "id": "mat-A-geo-01-q1",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Bangun datar segitiga memiliki berapa sisi?",
+    "audio_text": "Bangun datar segitiga memiliki berapa sisi?",
+    "options": ["3", "4", "2", "5"],
+    "answer": "3",
+    "hint": "Ingat namanya: segi-TIGA!",
+    "explanation": "Segitiga mempunyai 3 sisi lurus dan 3 titik sudut.",
+    "difficulty": 1
+  },
+  {
+    "id": "mat-A-geo-01-q2",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Benda mana di rumah yang berbentuk lingkaran?",
+    "audio_text": "Benda mana di rumah yang permukaannya berbentuk lingkaran?",
+    "options": ["Koin uang logam", "Buku tulis", "Penggaris segitiga", "Pintu kamar"],
+    "answer": "Koin uang logam",
+    "hint": "Lingkaran bentuknya bundar tanpa sudut.",
+    "explanation": "Koin uang logam berbentuk bundar seperti lingkaran, tidak memiliki sudut.",
+    "difficulty": 1
+  },
+  {
+    "id": "mat-A-geo-01-q3",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Dadu permainan ular tangga berbentuk bangun ruang apa?",
+    "audio_text": "Dadu permainan ular tangga berbentuk bangun ruang apa?",
+    "options": ["Kubus", "Bola", "Kerucut", "Tabung"],
+    "answer": "Kubus",
+    "hint": "Semua 6 sisinya berbentuk persegi yang sama besar.",
+    "explanation": "Dadu berbentuk kubus karena memiliki 6 sisi persegi yang sama besar.",
+    "difficulty": 1
+  },
+  {
+    "id": "mat-A-geo-01-q4",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "match",
+    "prompt": "Pasangkan benda sehari-hari dengan bentuk bangun ruangnya!",
+    "audio_text": "Pasangkan setiap benda dengan bentuk bangun ruang yang tepat.",
+    "options": ["Bola sepak=Bola", "Topi ulang tahun=Kerucut", "Kotak sepatu=Balok"],
+    "answer": "Bola sepak=Bola|Topi ulang tahun=Kerucut|Kotak sepatu=Balok",
+    "hint": "Topi ulang tahun ujungnya runcing seperti kerucut.",
+    "explanation": "Bola sepak berbentuk bola, topi ulang tahun berbentuk kerucut, dan kotak sepatu berbentuk balok.",
+    "difficulty": 2
+  },
+  {
+    "id": "mat-A-geo-01-q5",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "input",
+    "prompt": "Sebuah persegi punya 4 sisi. Jika ada 2 persegi terpisah, berapa jumlah seluruh sisinya?",
+    "audio_text": "Sebuah persegi punya empat sisi. Jika ada dua persegi terpisah, berapa jumlah seluruh sisinya?",
+    "options": [],
+    "answer": "8",
+    "hint": "Tambahkan 4 sisi persegi pertama dan 4 sisi persegi kedua.",
+    "explanation": "4 + 4 = 8 sisi.",
+    "difficulty": 2
+  }
+]

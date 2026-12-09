@@ -1,0 +1,46 @@
+[
+  {
+    "id": "pai-A-01-q1",
+    "skill_id": "pai-A-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Sebelum memulai belajar atau makan, ucapan baik yang dianjurkan adalah membaca ...",
+    "audio_text": "Sebelum memulai belajar atau makan, ucapan baik yang dianjurkan adalah membaca apa?",
+    "options": ["Basmalah (Bismillahirrahmanirrahim)", "Salam perpisahan", "Teriakan keras", "Diam saja"],
+    "answer": "Basmalah (Bismillahirrahmanirrahim)",
+    "hint": "Ucapan 'Dengan menyebut nama Allah Yang Maha Pengasih lagi Maha Penyayang'.",
+    "explanation": "Membaca Basmalah sebelum memulai kebaikan mengajarkan kita memohon keberkahan kepada Allah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-01-q2",
+    "skill_id": "pai-A-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Setelah selesai belajar atau menerima nikmat, kita bersyukur dengan mengucapkan ...",
+    "audio_text": "Setelah selesai belajar atau menerima nikmat, kita bersyukur dengan mengucapkan apa?",
+    "options": ["Alhamdulillah", "Permisi", "Sampai jumpa", "Hore saja"],
+    "answer": "Alhamdulillah",
+    "hint": "Kalimat Hamdalah yang artinya segala puji bagi Allah.",
+    "explanation": "Mengucapkan Alhamdulillah (Hamdalah) adalah tanda syukur kita kepada Allah atas segala nikmat.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-01-q3",
+    "skill_id": "pai-A-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Sikap anak saleh dan salehah saat orang tua sedang berbicara memberi nasihat adalah ...",
+    "audio_text": "Sikap anak yang baik saat orang tua sedang berbicara memberi nasihat adalah?",
+    "options": [
+      "Mendengarkan dengan sopan dan berbicara lembut",
+      "Memotong pembicaraan dengan suara keras",
+      "Pergi bermain tanpa pamit",
+      "Menutup telinga"
+    ],
+    "answer": "Mendengarkan dengan sopan dan berbicara lembut",
+    "hint": "Menghormati orang tua termasuk akhlak mulia yang sangat dicintai Allah.",
+    "explanation": "Mendengarkan nasihat orang tua dengan sopan dan tutur kata lembut adalah wujud birrul walidain (berbakti kepada orang tua).",
+    "difficulty": 1
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "subject": "seni",
+  "fase": "C",
+  "source": {
+    "cp": "046/H/KR/2025",
+    "book": "Seni Rupa Kelas V & VI (SIBI, Kemendikbudristek 2022)"
+  },
+  "elements": [
+    {
+      "id": "sen-C-menciptakan",
+      "name": "Desain & Refleksi Karya",
+      "cp_text": "Peserta didik mampu menciptakan karya seni rupa dengan prinsip ritme, proporsi, dan keseimbangan terinspirasi ragam hias Nusantara, serta merefleksikan makna dan proses karyanya.",
+      "topics": [
+        {
+          "id": "sen-C-karya-01",
+          "title": "Ragam Hias Tenun Ikat Geometris",
+          "kelas": 5,
+          "order": 1,
+          "skills": [
+            {
+              "id": "sen-C-karya-01-s1",
+              "desc": "Merancang pola ritme dan simetri ragam hias tenun tradisional Nusantara",
+              "activity_type": "create"
+            }
+          ],
+          "items_file": "items/sen-C-karya-01.json"
+        },
+        {
+          "id": "sen-C-karya-02",
+          "title": "Arsitektur Candi & Gunung Nusantara",
+          "kelas": 6,
+          "order": 2,
+          "skills": [
+            {
+              "id": "sen-C-karya-02-s1",
+              "desc": "Menggambar komposisi ruang depan-tengah-belakang pemandangan alam dan candi",
+              "activity_type": "create"
+            }
+          ],
+          "items_file": "items/sen-C-karya-02.json"
+        }
+      ]
+    }
+  ]
+}

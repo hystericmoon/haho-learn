@@ -1,0 +1,73 @@
+[
+  {
+    "id": "ipas-B-03-q1",
+    "skill_id": "ipas-B-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Mengapa telapak sepatu olahraga dan ban sepeda dibuat memiliki alur yang kasar?",
+    "audio_text": "Mengapa telapak sepatu olahraga dan ban sepeda dibuat memiliki alur yang kasar?",
+    "options": [
+      "Memperbesar gaya gesek agar tidak mudah tergelincir",
+      "Menghilangkan gaya gravitasi bumi",
+      "Menarik benda logam di jalan",
+      "Mengubah listrik menjadi cahaya"
+    ],
+    "answer": "Memperbesar gaya gesek agar tidak mudah tergelincir",
+    "hint": "Permukaan kasar membantu kaki dan ban mencengkeram lantai atau jalan.",
+    "explanation": "Alur kasar memperbesar gaya gesek antara sepatu atau ban dengan jalan sehingga kita tidak mudah terpeleset.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-03-q2",
+    "skill_id": "ipas-B-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Ketika kita menyalakan kipas angin di ruang kelas, terjadi perubahan energi dari ...",
+    "audio_text": "Ketika kita menyalakan kipas angin di ruang kelas, terjadi perubahan energi dari apa ke apa?",
+    "options": [
+      "Energi listrik menjadi energi gerak",
+      "Energi gerak menjadi energi cahaya",
+      "Energi panas menjadi energi kimia",
+      "Energi bunyi menjadi energi listrik"
+    ],
+    "answer": "Energi listrik menjadi energi gerak",
+    "hint": "Kipas dicolokkan ke listrik lalu baling-balingnya berputar.",
+    "explanation": "Kipas angin menggunakan energi listrik dari stopkontak untuk menggerakkan baling-baling (energi gerak).",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-03-q3",
+    "skill_id": "ipas-B-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan alat rumah tangga berikut dengan perubahan energi yang terjadi!",
+    "audio_text": "Pasangkan alat rumah tangga berikut dengan perubahan energi yang terjadi.",
+    "options": [
+      "Setrika listrik=Listrik menjadi panas",
+      "Lampu belajar=Listrik menjadi cahaya",
+      "Radio=Listrik menjadi bunyi"
+    ],
+    "answer": "Setrika listrik=Listrik menjadi panas|Lampu belajar=Listrik menjadi cahaya|Radio=Listrik menjadi bunyi",
+    "hint": "Bayangkan apa yang dihasilkan setiap alat saat dinyalakan.",
+    "explanation": "Setrika menghasilkan panas, lampu menghasilkan cahaya, dan radio menghasilkan bunyi dari energi listrik.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-03-q4",
+    "skill_id": "ipas-B-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Dua buah magnet didekatkan pada kutub yang sama, yaitu kutub utara (U) dengan kutub utara (U). Apa yang akan terjadi?",
+    "audio_text": "Dua buah magnet didekatkan pada kutub yang sama, yaitu utara dengan utara. Apa yang akan terjadi?",
+    "options": [
+      "Saling tolak-menolak",
+      "Saling tarik-menarik erat",
+      "Berubah menjadi plastik",
+      "Kehilangan warnanya"
+    ],
+    "answer": "Saling tolak-menolak",
+    "hint": "Kutub senama saling menjauh, sedangkan kutub berbeda saling mendekat.",
+    "explanation": "Sifat magnet: kutub yang sama (U-U atau S-S) akan tolak-menolak, sedangkan kutub berbeda (U-S) akan tarik-menarik.",
+    "difficulty": 2
+  }
+]

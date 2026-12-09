@@ -1,0 +1,54 @@
+[
+  {
+    "id": "pan-B-aturan-01-q1",
+    "skill_id": "pan-B-aturan-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Manakah yang termasuk KEWAJIBAN siswa di sekolah?",
+    "audio_text": "Manakah contoh kewajiban siswa di sekolah?",
+    "options": ["Melaksanakan piket kebersihan kelas sesuai jadwal", "Mendapat nilai ulangan dari guru", "Meminjam buku di perpustakaan", "Menggunakan lapangan saat olahraga"],
+    "answer": "Melaksanakan piket kebersihan kelas sesuai jadwal",
+    "hint": "Kewajiban adalah sesuatu yang harus kita lakukan dengan penuh tanggung jawab.",
+    "explanation": "Melaksanakan piket kelas adalah kewajiban, sedangkan mendapat nilai dan memakai fasilitas adalah hak.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-aturan-01-q2",
+    "skill_id": "pan-B-aturan-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Semboyan \"Bhinneka Tunggal Ika\" yang tertulis pada pita Garuda Pancasila artinya ...",
+    "audio_text": "Apa arti semboyan Bhinneka Tunggal Ika pada pita Garuda Pancasila?",
+    "options": ["Berbeda-beda tetapi tetap satu jua", "Bersatu kita teguh bercerai kita runtuh", "Maju terus pantang mundur", "Satu nusa satu bangsa satu bahasa"],
+    "answer": "Berbeda-beda tetapi tetap satu jua",
+    "hint": "Semboyan ini mengingatkan kita agar tetap bersatu meski berbeda suku dan budaya.",
+    "explanation": "Bhinneka Tunggal Ika berasal dari kitab Sutasoma dan berarti 'Berbeda-beda tetapi tetap satu jua'.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-aturan-01-q3",
+    "skill_id": "pan-B-aturan-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "match",
+    "prompt": "Pasangkan contoh tindakan dengan jenisnya (Hak atau Kewajiban)!",
+    "audio_text": "Pasangkan setiap contoh tindakan dengan Hak atau Kewajiban.",
+    "options": ["Belajar dengan tenang di kelas=Hak siswa", "Datang tepat waktu ke sekolah=Kewajiban siswa", "Mendapat kasih sayang keluarga=Hak di rumah"],
+    "answer": "Belajar dengan tenang di kelas=Hak siswa|Datang tepat waktu ke sekolah=Kewajiban siswa|Mendapat kasih sayang keluarga=Hak di rumah",
+    "hint": "Hak adalah hal yang kita terima, kewajiban adalah hal yang kita kerjakan.",
+    "explanation": "Hak diterima setelah atau seiring kita menjalankan kewajiban dengan baik.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-aturan-01-q4",
+    "skill_id": "pan-B-aturan-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Musyawarah untuk memilih ketua kelas mencerminkan pengamalan sila ke-...",
+    "audio_text": "Musyawarah memilih ketua kelas mencerminkan pengamalan Pancasila sila ke berapa?",
+    "options": ["Sila ke-4", "Sila ke-1", "Sila ke-2", "Sila ke-5"],
+    "answer": "Sila ke-4",
+    "hint": "Ingat bunyi sila ke-4 yang menyebut 'permusyawaratan/perwakilan'.",
+    "explanation": "Bermusyawarah untuk mufakat adalah pengamalan Sila ke-4 Pancasila.",
+    "difficulty": 1
+  }
+]

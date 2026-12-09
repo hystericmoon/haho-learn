@@ -1,0 +1,80 @@
+{
+  "subject": "ipas",
+  "fase": "C",
+  "source": {
+    "cp": "046/H/KR/2025",
+    "book": "Ilmu Pengetahuan Alam dan Sosial Kelas V & VI (SIBI, 2021-2022)"
+  },
+  "elements": [
+    {
+      "id": "ipas-C-pemahaman",
+      "name": "Pemahaman IPAS (Ekosistem, Tubuh & Tata Surya)",
+      "cp_text": "Peserta didik melakukan simulasi dengan menggunakan gambar/bagan tentang sistem organ tubuh manusia, menyelidiki hubungan saling ketergantungan antar komponen ekosistem, sifat cahaya dan bunyi, serta sistem tata surya dan kaitannya dengan rotasi dan revolusi bumi.",
+      "topics": [
+        {
+          "id": "ipas-C-01",
+          "title": "Cahaya, Bunyi & Rantai Makanan",
+          "kelas": 5,
+          "order": 1,
+          "skills": [
+            {
+              "id": "ipas-C-01-s1",
+              "desc": "Menjelaskan sifat cahaya, perambatan bunyi, serta urutan peran produsen-konsumen-pengurai",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-C-01.json"
+        },
+        {
+          "id": "ipas-C-02",
+          "title": "Sistem Organ Tubuh Manusia",
+          "kelas": 5,
+          "order": 2,
+          "skills": [
+            {
+              "id": "ipas-C-02-s1",
+              "desc": "Mengidentifikasi fungsi organ pernapasan, pencernaan, dan rangka gerak manusia",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-C-02.json"
+        },
+        {
+          "id": "ipas-C-03",
+          "title": "Tata Surya, Rotasi & Revolusi",
+          "kelas": 6,
+          "order": 3,
+          "skills": [
+            {
+              "id": "ipas-C-03-s1",
+              "desc": "Mengurutkan planet tata surya dan membedakan dampak rotasi serta revolusi bumi",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-C-03.json"
+        }
+      ]
+    },
+    {
+      "id": "ipas-C-sosial",
+      "name": "Sejarah & Perjuangan Bangsa",
+      "cp_text": "Peserta didik mengenal sejarah baik tokoh maupun periodisasinya di Indonesia, menghubungkan dengan konteks kehidupan saat ini, serta memahami keragaman budaya nasional dalam bingkai kebinekaan.",
+      "topics": [
+        {
+          "id": "ipas-C-04",
+          "title": "Sejarah & Perjuangan Kemerdekaan",
+          "kelas": 6,
+          "order": 4,
+          "skills": [
+            {
+              "id": "ipas-C-04-s1",
+              "desc": "Mengenal peristiwa penting menuju Proklamasi 17 Agustus 1945 dan peran tokoh bangsa",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-C-04.json"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+[
+  {
+    "id": "mat-B-data-01-q1",
+    "skill_id": "mat-B-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-data",
+    "type": "input",
+    "prompt": "Lihat diagram peminjaman buku perpustakaan (Senin 12, Selasa 9, Rabu 15, Kamis 10). Berapa jumlah seluruh buku yang dipinjam?",
+    "audio_text": "Buku dipinjam hari Senin dua belas, Selasa sembilan, Rabu lima belas, dan Kamis sepuluh. Berapa jumlah seluruh buku?",
+    "options": [],
+    "answer": "46",
+    "hint": "Jumlahkan 12 + 9 + 15 + 10 secara bertahap.",
+    "explanation": "12 + 9 = 21, 21 + 15 = 36, 36 + 10 = 46 buku.",
+    "difficulty": 2,
+    "visual": { "kind": "bar_chart", "labels": ["Sen", "Sel", "Rab", "Kam"], "counts": [12, 9, 15, 10] }
+  },
+  {
+    "id": "mat-B-data-01-q2",
+    "skill_id": "mat-B-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-data",
+    "type": "mcq",
+    "prompt": "Dari diagram di atas, berapa selisih peminjaman hari paling ramai (Rabu) dan paling sepi (Selasa)?",
+    "audio_text": "Berapa selisih buku dipinjam pada hari Rabu lima belas buku dan hari Selasa sembilan buku?",
+    "options": ["6 buku", "5 buku", "7 buku", "24 buku"],
+    "answer": "6 buku",
+    "hint": "Kurangkan angka tertinggi (15) dengan angka terendah (9).",
+    "explanation": "15 - 9 = 6 buku.",
+    "difficulty": 1,
+    "visual": { "kind": "bar_chart", "labels": ["Sen", "Sel", "Rab", "Kam"], "counts": [12, 9, 15, 10] }
+  },
+  {
+    "id": "mat-B-data-01-q3",
+    "skill_id": "mat-B-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-data",
+    "type": "input",
+    "prompt": "Pada sebuah piktogram, 1 gambar bintang mewakili 4 siswa. Jika kelas 4 memiliki 7 gambar bintang, berapa jumlah siswanya?",
+    "audio_text": "Pada piktogram, satu bintang mewakili empat siswa. Jika ada tujuh bintang, berapa jumlah siswanya?",
+    "options": [],
+    "answer": "28",
+    "hint": "Kalikan banyak gambar bintang dengan 4.",
+    "explanation": "7 × 4 = 28 siswa.",
+    "difficulty": 2
+  },
+  {
+    "id": "mat-B-data-01-q4",
+    "skill_id": "mat-B-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-data",
+    "type": "order",
+    "prompt": "Urutkan jumlah buku pada diagram dari hari yang PALING SEDIKIT ke PALING BANYAK!",
+    "audio_text": "Urutkan bilangan dua belas, sembilan, lima belas, dan sepuluh dari yang paling sedikit ke paling banyak.",
+    "options": ["12", "9", "15", "10"],
+    "answer": "9,10,12,15",
+    "hint": "Mulai dari hari Selasa (9).",
+    "explanation": "Urutan dari paling sedikit adalah 9, 10, 12, 15.",
+    "difficulty": 1
+  },
+  {
+    "id": "mat-B-data-01-q5",
+    "skill_id": "mat-B-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-data",
+    "type": "mcq",
+    "prompt": "Jika hari Jumat dipinjam 14 buku, hari apa saja yang peminjamannya LEBIH DARI 11 buku?",
+    "audio_text": "Senin dua belas, Selasa sembilan, Rabu lima belas, Kamis sepuluh, Jumat empat belas. Hari apa saja yang lebih dari sebelas buku?",
+    "options": ["Senin, Rabu, Jumat", "Senin, Selasa, Rabu", "Rabu, Kamis, Jumat", "Senin, Rabu, Kamis"],
+    "answer": "Senin, Rabu, Jumat",
+    "hint": "Cek satu per satu hari yang angkanya > 11.",
+    "explanation": "Yang lebih dari 11 adalah Senin (12), Rabu (15), dan Jumat (14).",
+    "difficulty": 2
+  }
+]

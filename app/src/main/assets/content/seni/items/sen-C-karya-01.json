@@ -1,0 +1,18 @@
+{
+  "id": "sen-C-karya-01",
+  "cp_ref": "046/H/KR/2025:sen-C-menciptakan",
+  "title": "Ragam Hias Tenun Ikat Geometris",
+  "prompt": "Ciptakan desain kain tenun ikat Nusantara dengan memadukan belah ketupat, tumpal segitiga, dan garis sejajar berirama!",
+  "audio_text": "Ciptakan desain ragam hias tenun ikat Nusantara dengan belah ketupat, segitiga tumpal, dan garis sejajar yang berirama.",
+  "steps": [
+    "Gunakan garis bantu simetri untuk menyusun motif belah ketupat di tengah.",
+    "Tambahkan deretan segitiga (tumpal) di tepi atas dan bawah kain.",
+    "Ulangi ritme warna hangat dan dingin agar pola tenun terasa hidup."
+  ],
+  "guide_type": "symmetry",
+  "reflection_prompts": [
+    "Bagaimana cara kamu menciptakan ritme (pengulangan) pada kain tenunmu?",
+    "Dari daerah Nusantara mana desainmu terinspirasi?"
+  ],
+  "reflection_tags": ["Ritme polanya kuat", "Komposisi seimbang", "Cinta budaya Nusantara", "Detail rapi"]
+}

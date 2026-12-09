@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ipas-B-02-q1",
+    "skill_id": "ipas-B-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Benda yang bentuknya tetap tidak mengikuti wadahnya dan memiliki volume tetap termasuk wujud zat ...",
+    "audio_text": "Benda yang bentuknya tetap tidak mengikuti wadahnya dan memiliki volume tetap termasuk wujud zat apa?",
+    "options": ["Padat", "Cair", "Gas", "Uap"],
+    "answer": "Padat",
+    "hint": "Contohnya pensil, buku, dan meja kayu.",
+    "explanation": "Zat padat seperti pensil atau batu mempertahankan bentuk dan volumenya saat dipindahkan ke wadah lain.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-02-q2",
+    "skill_id": "ipas-B-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Es batu yang dibiarkan di dalam gelas di bawah terik matahari lama-kelamaan berubah menjadi air. Peristiwa ini disebut ...",
+    "audio_text": "Es batu yang dibiarkan di dalam gelas di bawah terik matahari berubah menjadi air. Peristiwa ini disebut apa?",
+    "options": ["Mencair", "Membeku", "Mengembun", "Menyublim"],
+    "answer": "Mencair",
+    "hint": "Perubahan dari padat menjadi cair karena menerima panas.",
+    "explanation": "Mencair adalah perubahan wujud benda dari padat menjadi cair ketika menerima energi panas.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-02-q3",
+    "skill_id": "ipas-B-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan peristiwa sehari-hari dengan nama perubahan wujud zatnya!",
+    "audio_text": "Pasangkan peristiwa sehari-hari dengan nama perubahan wujud zatnya.",
+    "options": [
+      "Air di freezer jadi es=Membeku",
+      "Baju basah dijemur jadi kering=Menguap",
+      "Titik air di luar gelas es=Mengembun"
+    ],
+    "answer": "Air di freezer jadi es=Membeku|Baju basah dijemur jadi kering=Menguap|Titik air di luar gelas es=Mengembun",
+    "hint": "Cair ke padat = membeku; cair ke gas = menguap; gas ke cair = mengembun.",
+    "explanation": "Membeku mengubah cair menjadi padat, menguap mengubah cair menjadi gas, dan mengembun mengubah gas menjadi titik-titik cair.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-02-q4",
+    "skill_id": "ipas-B-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Kapur barus yang diletakkan di lemari pakaian lama-kelamaan mengecil dan habis karena berubah dari padat langsung menjadi gas. Proses ini disebut ...",
+    "audio_text": "Kapur barus di lemari pakaian berubah dari padat langsung menjadi gas. Proses ini disebut apa?",
+    "options": ["Menyublim", "Mencair", "Membeku", "Mengkristal"],
+    "answer": "Menyublim",
+    "hint": "Padat langsung menjadi gas tanpa menjadi cair dulu.",
+    "explanation": "Menyublim adalah perubahan wujud zat padat langsung menjadi gas, seperti pada kapur barus.",
+    "difficulty": 3
+  }
+]

@@ -1,0 +1,80 @@
+{
+  "subject": "ipas",
+  "fase": "B",
+  "source": {
+    "cp": "046/H/KR/2025",
+    "book": "Ilmu Pengetahuan Alam dan Sosial Kelas III & IV (SIBI, 2021-2022)"
+  },
+  "elements": [
+    {
+      "id": "ipas-B-pemahaman",
+      "name": "Pemahaman IPAS (Alam & Energi)",
+      "cp_text": "Peserta didik menganalisis hubungan antara bentuk serta fungsi bagian tubuh pada makhluk hidup, mengenal siklus hidup, perubahan wujud zat, serta berbagai bentuk gaya dan sumber energi di sekitarnya.",
+      "topics": [
+        {
+          "id": "ipas-B-01",
+          "title": "Bagian Tumbuhan & Fotosintesis",
+          "kelas": 3,
+          "order": 1,
+          "skills": [
+            {
+              "id": "ipas-B-01-s1",
+              "desc": "Mengidentifikasi fungsi akar, batang, daun, dan proses fotosintesis tumbuhan",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-B-01.json"
+        },
+        {
+          "id": "ipas-B-02",
+          "title": "Wujud Zat & Perubahannya",
+          "kelas": 4,
+          "order": 2,
+          "skills": [
+            {
+              "id": "ipas-B-02-s1",
+              "desc": "Membedakan sifat zat padat, cair, gas, dan perubahan wujud mencair hingga mengembun",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-B-02.json"
+        },
+        {
+          "id": "ipas-B-03",
+          "title": "Gaya & Perubahan Energi",
+          "kelas": 4,
+          "order": 3,
+          "skills": [
+            {
+              "id": "ipas-B-03-s1",
+              "desc": "Menjelaskan pengaruh gaya otot, gesek, gravitasi, magnet, serta transformasi energi sehari-hari",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-B-03.json"
+        }
+      ]
+    },
+    {
+      "id": "ipas-B-sosial",
+      "name": "Peta & Kearifan Lokal",
+      "cp_text": "Peserta didik mengenal letak kota/kabupaten dan provinsi tempat tinggalnya melalui peta konvensional, serta mendeskripsikan keanekaragaman hayati, keragaman budaya, dan kearifan lokal.",
+      "topics": [
+        {
+          "id": "ipas-B-04",
+          "title": "Bentang Alam & Kearifan Lokal",
+          "kelas": 4,
+          "order": 4,
+          "skills": [
+            {
+              "id": "ipas-B-04-s1",
+              "desc": "Menghubungkan kenampakan alam Indonesia dengan mata pencaharian dan kearifan lokal",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-B-04.json"
+        }
+      ]
+    }
+  ]
+}

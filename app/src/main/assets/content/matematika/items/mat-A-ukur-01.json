@@ -1,0 +1,71 @@
+[
+  {
+    "id": "mat-A-ukur-01-q1",
+    "skill_id": "mat-A-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "mcq",
+    "prompt": "Jam di atas menunjukkan pukul berapa?",
+    "audio_text": "Lihat jam di layar. Jarum pendek menunjuk angka tujuh, jarum panjang menunjuk angka dua belas. Pukul berapa itu?",
+    "options": ["07.00", "12.07", "07.30", "06.00"],
+    "answer": "07.00",
+    "hint": "Jika jarum panjang di angka 12, berarti tepat (00 menit).",
+    "explanation": "Jarum pendek di angka 7 dan jarum panjang di angka 12 menunjukkan pukul 07.00 tepat.",
+    "difficulty": 1,
+    "visual": { "kind": "clock", "hour": 7, "minute": 0 }
+  },
+  {
+    "id": "mat-A-ukur-01-q2",
+    "skill_id": "mat-A-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "mcq",
+    "prompt": "Lihat jarum jam di atas. Pukul berapakah itu?",
+    "audio_text": "Jarum pendek di antara tiga dan empat, jarum panjang di angka enam. Pukul berapa sekarang?",
+    "options": ["03.30", "03.06", "04.30", "06.15"],
+    "answer": "03.30",
+    "hint": "Jarum panjang di angka 6 berarti lewat 30 menit (setengah jam).",
+    "explanation": "Jarum pendek melewati angka 3 dan jarum panjang di angka 6 menunjukkan pukul 03.30.",
+    "difficulty": 2,
+    "visual": { "kind": "clock", "hour": 3, "minute": 30 }
+  },
+  {
+    "id": "mat-A-ukur-01-q3",
+    "skill_id": "mat-A-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "input",
+    "prompt": "Berapa jumlah nilai seluruh koin Rupiah di atas?",
+    "audio_text": "Ada koin lima ratus, dua ratus, dan seratus rupiah. Berapa jumlah semua uang koin itu?",
+    "options": [],
+    "answer": "800",
+    "hint": "Jumlahkan 500 + 200 dulu, lalu tambah 100.",
+    "explanation": "500 + 200 + 100 = 800 rupiah.",
+    "difficulty": 1,
+    "visual": { "kind": "coins", "values": [500, 200, 100] }
+  },
+  {
+    "id": "mat-A-ukur-01-q4",
+    "skill_id": "mat-A-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "mcq",
+    "prompt": "Pensil panjangnya 15 cm, penghapus panjangnya 4 cm. Mana yang lebih panjang dan berapa selisihnya?",
+    "audio_text": "Pensil panjangnya lima belas sentimeter, penghapus panjangnya empat sentimeter. Berapa sentimeter pensil lebih panjang dari penghapus?",
+    "options": ["Pensil, lebih panjang 11 cm", "Penghapus, lebih panjang 11 cm", "Pensil, lebih panjang 19 cm", "Pensil, lebih panjang 10 cm"],
+    "answer": "Pensil, lebih panjang 11 cm",
+    "hint": "Kurangkan panjang pensil dengan panjang penghapus: 15 - 4.",
+    "explanation": "15 cm - 4 cm = 11 cm, jadi pensil lebih panjang 11 cm.",
+    "difficulty": 2
+  },
+  {
+    "id": "mat-A-ukur-01-q5",
+    "skill_id": "mat-A-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "input",
+    "prompt": "Ketut menabung dua koin Rp500 dan satu koin Rp1.000. Berapa jumlah uang Ketut (dalam rupiah)?",
+    "audio_text": "Ketut menabung dua koin lima ratus rupiah dan satu koin seribu rupiah. Berapa jumlah uang Ketut?",
+    "options": [],
+    "answer": "2000",
+    "hint": "Dua koin 500 sama dengan 1.000, lalu tambahkan 1.000 lagi.",
+    "explanation": "500 + 500 + 1.000 = 2.000 rupiah.",
+    "difficulty": 2,
+    "visual": { "kind": "coins", "values": [500, 500, 1000] }
+  }
+]

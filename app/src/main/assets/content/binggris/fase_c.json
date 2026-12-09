@@ -1,0 +1,52 @@
+{
+  "subject": "binggris",
+  "fase": "C",
+  "source": {
+    "cp": "046/H/KR/2025",
+    "book": "My Next Words Grade 5 & 6 (SIBI, 2021-2022)"
+  },
+  "elements": [
+    {
+      "id": "eng-C-membaca",
+      "name": "Membaca - Memirsa",
+      "cp_text": "Peserta didik memahami kata-kata yang sering digunakan sehari-hari dan memahami kata-kata baru dengan bantuan gambar/ilustrasi serta kalimat dalam konteks teks narasi dan deskripsi pendek.",
+      "topics": [
+        {
+          "id": "eng-C-01",
+          "title": "Reading: A Trip to Yogyakarta",
+          "kelas": 5,
+          "order": 1,
+          "skills": [
+            {
+              "id": "eng-C-01-s1",
+              "desc": "Memahami isi teks bacaan pendek bahasa Inggris tentang perjalanan dan kosakata baru",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/eng-C-01.json"
+        }
+      ]
+    },
+    {
+      "id": "eng-C-menulis",
+      "name": "Menulis - Mempresentasikan",
+      "cp_text": "Peserta didik mengomunikasikan ide dan pengalamannya melalui salinan tulisan dan kalimat sederhana tentang kejadian lampau (past tense), rencana masa depan (will), serta deskripsi tempat.",
+      "topics": [
+        {
+          "id": "eng-C-02",
+          "title": "Past Tense, Future Plans & Places",
+          "kelas": 6,
+          "order": 2,
+          "skills": [
+            {
+              "id": "eng-C-02-s1",
+              "desc": "Menggunakan bentuk kata kerja lampau sederhana, rencana 'will', dan kalimat deskriptif",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-C-02.json"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "pan-A-nilai-01",
+  "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+  "title": "Bermain Rukun di Halaman Sekolah",
+  "closing_message": "Setiap pilihan mengajarimu cara menjaga hati teman dan hidup rukun di sekolah. Hebat sekali kamu sudah merenungkannya!",
+  "steps": [
+    {
+      "id": "pan-A-nilai-01-s1",
+      "scene": "yard",
+      "characters": ["Dimas", "Ketut", "Nabila"],
+      "story": "Saat jam istirahat, Dimas dan Ketut sedang bermain lompat tali. Tiba-tiba Nabila datang dan ingin ikut bermain, padahal tali hanya satu.",
+      "audio_text": "Saat jam istirahat, Dimas dan Ketut bermain lompat tali. Nabila datang dan ingin ikut bermain. Apa yang akan kamu lakukan?",
+      "question": "Jika kamu menjadi Dimas, apa yang akan kamu lakukan?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Mengajak Nabila ikut bermain bergantian dengan senang hati",
+          "outcome": "Nabila merasa sangat senang dan permainan lompat tali jadi makin seru karena bertiga!",
+          "value_note": "Mengajak teman bermain tanpa membeda-bedakan menumbuhkan persatuan dan persahabatan.",
+          "sila": "Sila ke-3: Persatuan Indonesia"
+        },
+        {
+          "id": "b",
+          "label": "Menyelesaikan 1 putaran dulu lalu mengundang Nabila masuk antrean",
+          "outcome": "Nabila mengerti dan ikut menghitung lompatan sambil menunggu gilirannya dengan tertib.",
+          "value_note": "Menyepakati aturan giliran secara jujur membantu semua orang merasa dihargai.",
+          "sila": "Sila ke-5: Keadilan Sosial"
+        },
+        {
+          "id": "c",
+          "label": "Menolak Nabila karena ingin cepat-cepat bermain berdua saja",
+          "outcome": "Nabila berjalan menjauh dengan sedih. Permainan pun terasa kurang hangat.",
+          "value_note": "Wah, lihat bagaimana perasaan Nabila. Lain kali kita bisa mencoba berbagi giliran agar semua senang!",
+          "sila": "Refleksi Sila ke-2: Kemanusiaan yang Adil dan Beradab"
+        }
+      ]
+    },
+    {
+      "id": "pan-A-nilai-01-s2",
+      "scene": "classroom",
+      "characters": ["Aisyah", "Butet"],
+      "story": "Di kelas, kotak pensil Butet tidak sengaja tersenggol hingga jatuh dan semua pensil warnanya berserakan di lantai.",
+      "audio_text": "Di kelas, kotak pensil Butet tersenggol hingga semua pensilnya berserakan di lantai. Apa yang akan kamu lakukan?",
+      "question": "Apa sikap yang kamu pilih saat melihat kejadian itu?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Segera membantu Butet memungut pensil warna bersama-sama",
+          "outcome": "Dalam sekejap semua pensil sudah rapi lagi. Butet mengucapkan terima kasih dengan lega!",
+          "value_note": "Saling menolong saat teman kesulitan mencerminkan kasih sayang dan kepedulian.",
+          "sila": "Sila ke-2: Kemanusiaan yang Adil dan Beradab"
+        },
+        {
+          "id": "b",
+          "label": "Meminta maaf dulu jika ikut menyenggol lalu ikut merapikan",
+          "outcome": "Butet memaafkan dengan ramah dan kalian merapikan meja bersama tanpa canggung.",
+          "value_note": "Berani meminta maaf dan bertanggung jawab adalah tanda anak pemberani dan jujur.",
+          "sila": "Sila ke-2: Kemanusiaan yang Adil dan Beradab"
+        },
+        {
+          "id": "c",
+          "label": "Membiarkannya saja karena bukan aku yang menjatuhkan",
+          "outcome": "Butet harus memungut sendirian cukup lama sampai hampir terlambat mulai pelajaran.",
+          "value_note": "Membantu teman tidak harus menunggu salah kita dulu—menolong justru membuat kelas jadi nyaman!",
+          "sila": "Refleksi Sila ke-3: Persatuan Indonesia"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "subject": "seni",
+  "fase": "A",
+  "source": {
+    "cp": "046/H/KR/2025",
+    "book": "Seni Rupa Kelas I & II (SIBI, Kemendikbudristek 2022)"
+  },
+  "elements": [
+    {
+      "id": "sen-A-menciptakan",
+      "name": "Mengalami & Menciptakan",
+      "cp_text": "Peserta didik mampu mengamati elemen rupa (garis, bentuk geometris, warna primer dan sekunder) di lingkungan sekitar serta menciptakan karya dua dimensi sederhana.",
+      "topics": [
+        {
+          "id": "sen-A-karya-01",
+          "title": "Pola Batik Garis & Lingkaran",
+          "kelas": 1,
+          "order": 1,
+          "skills": [
+            {
+              "id": "sen-A-karya-01-s1",
+              "desc": "Membuat pola berulang dari garis lurus, lengkung, titik, dan lingkaran warna-warni",
+              "activity_type": "create"
+            }
+          ],
+          "items_file": "items/sen-A-karya-01.json"
+        },
+        {
+          "id": "sen-A-karya-02",
+          "title": "Rumah Impian dari Bangun Datar",
+          "kelas": 2,
+          "order": 2,
+          "skills": [
+            {
+              "id": "sen-A-karya-02-s1",
+              "desc": "Menggabungkan segitiga, persegi, dan lingkaran menjadi gambar pemandangan rumah",
+              "activity_type": "create"
+            }
+          ],
+          "items_file": "items/sen-A-karya-02.json"
+        }
+      ]
+    }
+  ]
+}

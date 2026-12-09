@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ipas-B-01-q1",
+    "skill_id": "ipas-B-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Bagian tumbuhan yang berfungsi menyerap air dan mineral dari dalam tanah serta memperkokoh berdirinya tumbuhan adalah ...",
+    "audio_text": "Bagian tumbuhan yang berfungsi menyerap air dan mineral dari dalam tanah serta memperkokoh berdirinya tumbuhan adalah?",
+    "options": ["Akar", "Daun", "Kelopak bunga", "Biji"],
+    "answer": "Akar",
+    "hint": "Bagian ini biasanya tumbuh di bawah permukaan tanah.",
+    "explanation": "Akar berada di dalam tanah untuk menyerap air dan zat hara sekaligus menopang tumbuhan agar berdiri kuat.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-01-q2",
+    "skill_id": "ipas-B-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Pada proses fotosintesis di daun hijau, tumbuhan memerlukan air, karbon dioksida, dan ...",
+    "audio_text": "Pada proses fotosintesis di daun hijau, tumbuhan memerlukan air, karbon dioksida, dan apa?",
+    "options": ["Cahaya matahari", "Batu kerikil", "Minyak goreng", "Garam dapur"],
+    "answer": "Cahaya matahari",
+    "hint": "Sumber energi utama yang bersinar di siang hari.",
+    "explanation": "Klorofil pada daun menangkap cahaya matahari untuk mengubah air dan karbon dioksida menjadi makanan dan oksigen.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-01-q3",
+    "skill_id": "ipas-B-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan setiap bagian tumbuhan dengan fungsi utamanya!",
+    "audio_text": "Pasangkan setiap bagian tumbuhan dengan fungsi utamanya.",
+    "options": [
+      "Akar=Menyerap air dari tanah",
+      "Batang=Menyalurkan air ke daun",
+      "Daun=Tempat fotosintesis"
+    ],
+    "answer": "Akar=Menyerap air dari tanah|Batang=Menyalurkan air ke daun|Daun=Tempat fotosintesis",
+    "hint": "Ingat jalur air: masuk lewat akar, naik lewat batang, lalu diolah di daun.",
+    "explanation": "Akar menyerap air, batang menyalurkan air dan zat makanan, sedangkan daun memasak makanan melalui fotosintesis.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-01-q4",
+    "skill_id": "ipas-B-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Gas yang dihasilkan oleh tumbuhan saat berfotosintesis dan sangat dibutuhkan manusia untuk bernapas adalah ...",
+    "audio_text": "Gas yang dihasilkan oleh tumbuhan saat berfotosintesis dan sangat dibutuhkan manusia untuk bernapas adalah?",
+    "options": ["Oksigen", "Asap kendaraan", "Uap bensin", "Debu"],
+    "answer": "Oksigen",
+    "hint": "Gas segar yang kita hirup setiap saat.",
+    "explanation": "Fotosintesis menghasilkan karbohidrat bagi tumbuhan dan melepaskan gas oksigen ke udara.",
+    "difficulty": 2
+  }
+]

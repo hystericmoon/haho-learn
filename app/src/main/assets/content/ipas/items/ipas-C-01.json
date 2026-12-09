@@ -1,0 +1,64 @@
+[
+  {
+    "id": "ipas-C-01-q1",
+    "skill_id": "ipas-C-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Pensil yang dimasukkan ke dalam gelas bening berisi air tampak seperti patah di permukaan air. Peristiwa ini menunjukkan sifat cahaya ...",
+    "audio_text": "Pensil yang dimasukkan ke dalam gelas bening berisi air tampak seperti patah. Peristiwa ini menunjukkan sifat cahaya apa?",
+    "options": [
+      "Dapat dibiaskan",
+      "Tidak dapat menembus kaca",
+      "Hanya merambat melingkar",
+      "Menghasilkan gema"
+    ],
+    "answer": "Dapat dibiaskan",
+    "hint": "Cahaya berbelok saat melewati dua zat berbeda kerapatan, yaitu udara dan air.",
+    "explanation": "Pembiasan terjadi ketika cahaya berpindah dari udara ke air sehingga arah rambatnya berbelok dan pensil tampak bengkok.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-01-q2",
+    "skill_id": "ipas-C-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan rantai makanan di ekosistem sawah mulai dari produsen hingga konsumen puncak!",
+    "audio_text": "Urutkan rantai makanan di ekosistem sawah mulai dari produsen hingga konsumen puncak.",
+    "options": ["Ular", "Padi", "Elang", "Tikus"],
+    "answer": "Padi,Tikus,Ular,Elang",
+    "hint": "Mulai dari tumbuhan penghasil makanan (padi), lalu hewan pemakannya secara berurutan.",
+    "explanation": "Aliran energi di sawah: Padi (produsen) dimakan Tikus (konsumen I), dimakan Ular (konsumen II), lalu dimakan Elang (konsumen puncak).",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-01-q3",
+    "skill_id": "ipas-C-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Mengapa astronot di ruang angkasa hampa udara tidak dapat mendengar suara temannya secara langsung tanpa alat radio?",
+    "audio_text": "Mengapa astronot di ruang angkasa hampa udara tidak dapat mendengar suara temannya secara langsung tanpa alat radio?",
+    "options": [
+      "Bunyi memerlukan medium perantara untuk merambat",
+      "Bunyi hanya bisa merambat di malam hari",
+      "Helm astronot menyerap cahaya matahari",
+      "Ruang angkasa terlalu terang"
+    ],
+    "answer": "Bunyi memerlukan medium perantara untuk merambat",
+    "hint": "Bunyi merambat melalui zat padat, cair, atau gas (udara).",
+    "explanation": "Berbeda dengan cahaya, gelombang bunyi tidak dapat merambat di ruang hampa karena membutuhkan medium seperti udara.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-01-q4",
+    "skill_id": "ipas-C-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Dalam jaring-jaring makanan, jamur dan bakteri tanah berperan sangat penting sebagai ...",
+    "audio_text": "Dalam jaring-jaring makanan, jamur dan bakteri tanah berperan sangat penting sebagai apa?",
+    "options": ["Pengurai (dekomposer)", "Produsen utama", "Konsumen puncak", "Herbivora"],
+    "answer": "Pengurai (dekomposer)",
+    "hint": "Mereka menguraikan sisa makhluk hidup menjadi zat hara bagi tanah.",
+    "explanation": "Jamur dan bakteri menguraikan sisa tumbuhan serta hewan yang mati menjadi nutrisi alami yang menyuburkan tanah.",
+    "difficulty": 2
+  }
+]

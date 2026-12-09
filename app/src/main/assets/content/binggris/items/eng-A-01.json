@@ -1,0 +1,58 @@
+[
+  {
+    "id": "eng-A-01-q1",
+    "skill_id": "eng-A-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Saat bertemu Ibu Guru pada pagi hari di sekolah, sapaan bahasa Inggris yang tepat adalah ...",
+    "audio_text": "Good morning! How do you greet your teacher in the morning?",
+    "options": ["Good morning!", "Good night!", "Goodbye!", "See you tomorrow!"],
+    "answer": "Good morning!",
+    "hint": "Morning berarti pagi hari.",
+    "explanation": "Good morning artinya Selamat pagi! Digunakan untuk menyapa di pagi hari.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-01-q2",
+    "skill_id": "eng-A-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan nama warna dalam bahasa Inggris dengan artinya dalam bahasa Indonesia!",
+    "audio_text": "Match the English colors: Red, Blue, Yellow.",
+    "options": [
+      "Red=Merah",
+      "Blue=Biru",
+      "Yellow=Kuning"
+    ],
+    "answer": "Red=Merah|Blue=Biru|Yellow=Kuning",
+    "hint": "Red seperti warna bendera atas kita, Blue seperti langit cerah, Yellow seperti matahari.",
+    "explanation": "Red = Merah, Blue = Biru, dan Yellow = Kuning.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-01-q3",
+    "skill_id": "eng-A-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "order",
+    "prompt": "Urutkan angka bahasa Inggris ini dari yang terkecil ke terbesar!",
+    "audio_text": "Order the numbers from smallest to largest: Three, One, Four, Two.",
+    "options": ["Three", "One", "Four", "Two"],
+    "answer": "One,Two,Three,Four",
+    "hint": "Mulai dari satu (One), dua (Two), tiga (Three), empat (Four).",
+    "explanation": "Urutannya adalah One (1), Two (2), Three (3), Four (4).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-01-q4",
+    "skill_id": "eng-A-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Temanmu berkata: 'Thank you!' Jawaban sopan dalam bahasa Inggris yang artinya 'Sama-sama' adalah ...",
+    "audio_text": "Your friend says Thank you! What is the polite reply?",
+    "options": ["You are welcome", "Good evening", "I am seven", "Open the door"],
+    "answer": "You are welcome",
+    "hint": "Ucapan balasan setelah seseorang berterima kasih.",
+    "explanation": "Ketika teman mengucapkan 'Thank you', kita membalas dengan 'You are welcome' (Sama-sama).",
+    "difficulty": 2
+  }
+]

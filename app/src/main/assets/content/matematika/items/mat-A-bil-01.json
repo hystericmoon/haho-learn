@@ -1,0 +1,70 @@
+[
+  {
+    "id": "mat-A-bil-01-q1",
+    "skill_id": "mat-A-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Berapa jumlah semua balok pada gambar di atas?",
+    "audio_text": "Lihat balok pada layar. Ada dua puluhan dan empat satuan. Berapa jumlah semua balok?",
+    "options": ["24", "42", "20", "14"],
+    "answer": "24",
+    "hint": "Hitung batang biru sebagai puluhan, lalu tambahkan kubus kecil satuan.",
+    "explanation": "Ada 2 puluhan (20) dan 4 satuan (4), jadi 20 + 4 = 24.",
+    "difficulty": 1,
+    "visual": { "kind": "base_ten", "value": 24 }
+  },
+  {
+    "id": "mat-A-bil-01-q2",
+    "skill_id": "mat-A-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Bilangan 37 terdiri dari berapa puluhan dan satuan?",
+    "audio_text": "Bilangan tiga puluh tujuh terdiri dari berapa puluhan dan berapa satuan?",
+    "options": ["3 puluhan dan 7 satuan", "7 puluhan dan 3 satuan", "3 puluhan dan 3 satuan", "30 puluhan dan 7 satuan"],
+    "answer": "3 puluhan dan 7 satuan",
+    "hint": "Angka di depan adalah puluhan, angka di belakang adalah satuan.",
+    "explanation": "Pada bilangan 37, angka 3 menempati puluhan (30) dan angka 7 menempati satuan (7).",
+    "difficulty": 1,
+    "visual": { "kind": "base_ten", "value": 37 }
+  },
+  {
+    "id": "mat-A-bil-01-q3",
+    "skill_id": "mat-A-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Aisyah memiliki 1 puluhan dan 8 satuan kelereng. Berapa jumlah kelereng Aisyah?",
+    "audio_text": "Aisyah memiliki satu puluhan dan delapan satuan kelereng. Berapa jumlah kelereng Aisyah?",
+    "options": [],
+    "answer": "18",
+    "hint": "1 puluhan sama dengan 10. Tambahkan dengan 8 satuan.",
+    "explanation": "1 puluhan = 10, ditambah 8 satuan = 18 kelereng.",
+    "difficulty": 1,
+    "visual": { "kind": "base_ten", "value": 18 }
+  },
+  {
+    "id": "mat-A-bil-01-q4",
+    "skill_id": "mat-A-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "order",
+    "prompt": "Urutkan bilangan berikut dari yang TERKECIL ke yang TERBESAR!",
+    "audio_text": "Urutkan bilangan sembilan belas, dua belas, dua puluh lima, dan lima belas dari yang terkecil ke yang terbesar.",
+    "options": ["19", "12", "25", "15"],
+    "answer": "12,15,19,25",
+    "hint": "Lihat angka puluhannya dulu. Bilangan belasan lebih kecil dari dua puluhan.",
+    "explanation": "Urutan dari terkecil ke terbesar adalah 12, 15, 19, lalu 25.",
+    "difficulty": 2
+  },
+  {
+    "id": "mat-A-bil-01-q5",
+    "skill_id": "mat-A-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Bilangan manakah yang lebih besar dari 43?",
+    "audio_text": "Bilangan manakah yang lebih besar dari empat puluh tiga?",
+    "options": ["48", "39", "41", "34"],
+    "answer": "48",
+    "hint": "Cari bilangan dengan puluhan 4 dan satuan lebih dari 3.",
+    "explanation": "48 memiliki satuan 8 yang lebih besar dari 3, sehingga 48 > 43.",
+    "difficulty": 2
+  }
+]

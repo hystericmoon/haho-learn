@@ -1,0 +1,54 @@
+[
+  {
+    "id": "pan-A-simbol-01-q1",
+    "skill_id": "pan-A-simbol-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "mcq",
+    "prompt": "Apakah lambang dari Sila Pertama Pancasila (Ketuhanan Yang Maha Esa)?",
+    "audio_text": "Apakah lambang dari Sila Pertama Pancasila, Ketuhanan Yang Maha Esa?",
+    "options": ["Bintang emas", "Pohon beringin", "Rantai emas", "Padi dan kapas"],
+    "answer": "Bintang emas",
+    "hint": "Lambangnya bersinar terang di tengah perisai Garuda.",
+    "explanation": "Sila pertama dilambangkan oleh Bintang emas di tengah perisai Garuda Pancasila.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-simbol-01-q2",
+    "skill_id": "pan-A-simbol-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "mcq",
+    "prompt": "Pohon beringin yang rindang dan berakar kuat adalah lambang sila ke-...",
+    "audio_text": "Pohon beringin yang rindang adalah lambang sila ke berapa?",
+    "options": ["Sila ke-3 (Persatuan Indonesia)", "Sila ke-2", "Sila ke-4", "Sila ke-5"],
+    "answer": "Sila ke-3 (Persatuan Indonesia)",
+    "hint": "Pohon beringin tempat semua orang berteduh bersama melambangkan persatuan.",
+    "explanation": "Pohon beringin melambangkan Sila ke-3, Persatuan Indonesia.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-simbol-01-q3",
+    "skill_id": "pan-A-simbol-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "match",
+    "prompt": "Pasangkan lambang perisai Garuda dengan urutan silanya!",
+    "audio_text": "Pasangkan Rantai, Kepala Banteng, dan Padi Kapas dengan nomor silanya.",
+    "options": ["Rantai emas=Sila ke-2", "Kepala banteng=Sila ke-4", "Padi dan kapas=Sila ke-5"],
+    "answer": "Rantai emas=Sila ke-2|Kepala banteng=Sila ke-4|Padi dan kapas=Sila ke-5",
+    "hint": "Padi dan kapas adalah lambang kemakmuran pada sila terakhir (ke-5).",
+    "explanation": "Rantai emas = Sila ke-2, Kepala banteng = Sila ke-4, dan Padi dan kapas = Sila ke-5.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-simbol-01-q4",
+    "skill_id": "pan-A-simbol-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "mcq",
+    "prompt": "Warna bendera kebangsaan Indonesia adalah ...",
+    "audio_text": "Apa warna bendera kebangsaan Indonesia?",
+    "options": ["Merah dan Putih", "Merah dan Kuning", "Biru dan Putih", "Hijau dan Putih"],
+    "answer": "Merah dan Putih",
+    "hint": "Merah artinya berani, putih artinya suci.",
+    "explanation": "Bendera Indonesia bernama Sang Saka Merah Putih.",
+    "difficulty": 1
+  }
+]

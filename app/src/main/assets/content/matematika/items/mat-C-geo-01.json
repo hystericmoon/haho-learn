@@ -1,0 +1,67 @@
+[
+  {
+    "id": "mat-C-geo-01-q1",
+    "skill_id": "mat-C-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "input",
+    "prompt": "Sebuah kubus memiliki panjang rusuk 5 cm. Berapakah volume kubus tersebut (cm³)?",
+    "audio_text": "Sebuah kubus memiliki panjang rusuk lima sentimeter. Berapa volume kubus tersebut?",
+    "options": [],
+    "answer": "125",
+    "hint": "Volume kubus = rusuk × rusuk × rusuk.",
+    "explanation": "Volume = 5 × 5 × 5 = 125 cm³.",
+    "difficulty": 1
+  },
+  {
+    "id": "mat-C-geo-01-q2",
+    "skill_id": "mat-C-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Akuarium berbentuk balok berukuran panjang 8 dm, lebar 4 dm, dan tinggi 5 dm. Berapa volumenya?",
+    "audio_text": "Balok berukuran panjang delapan desimeter, lebar empat desimeter, dan tinggi lima desimeter. Berapa volumenya?",
+    "options": ["160 dm³", "17 dm³", "80 dm³", "320 dm³"],
+    "answer": "160 dm³",
+    "hint": "Volume balok = panjang × lebar × tinggi.",
+    "explanation": "Volume = 8 × 4 × 5 = 32 × 5 = 160 dm³.",
+    "difficulty": 2
+  },
+  {
+    "id": "mat-C-geo-01-q3",
+    "skill_id": "mat-C-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Berapakah banyak rusuk dan titik sudut yang dimiliki bangun ruang balok?",
+    "audio_text": "Berapakah banyak rusuk dan titik sudut pada bangun ruang balok?",
+    "options": ["12 rusuk dan 8 titik sudut", "8 rusuk dan 12 titik sudut", "6 rusuk dan 8 titik sudut", "12 rusuk dan 6 titik sudut"],
+    "answer": "12 rusuk dan 8 titik sudut",
+    "hint": "Ada 4 rusuk bawah, 4 rusuk atas, dan 4 rusuk tegak.",
+    "explanation": "Balok (dan kubus) memiliki 6 sisi, 12 rusuk, dan 8 titik sudut.",
+    "difficulty": 1
+  },
+  {
+    "id": "mat-C-geo-01-q4",
+    "skill_id": "mat-C-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Pada peta berpetak, perpustakaan ada di (B, 2). Jika Butet berjalan 3 petak ke kanan (B→C→D→E) dan 2 petak ke atas (2→3→4), di mana posisi Butet sekarang?",
+    "audio_text": "Mulai dari petak B koma dua, berjalan tiga petak ke kanan dan dua petak ke atas. Di petak mana posisi Butet sekarang?",
+    "options": ["(E, 4)", "(D, 4)", "(E, 5)", "(C, 4)"],
+    "answer": "(E, 4)",
+    "hint": "3 langkah huruf setelah B adalah C, D, E. Lalu 2 + 2 = 4.",
+    "explanation": "Kolom B maju 3 langkah menjadi E, dan baris 2 naik 2 langkah menjadi 4, jadi (E, 4).",
+    "difficulty": 2
+  },
+  {
+    "id": "mat-C-geo-01-q5",
+    "skill_id": "mat-C-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "input",
+    "prompt": "Sebuah kotak balok memiliki volume 240 cm³, panjang 10 cm, dan lebar 6 cm. Berapakah tingginya (cm)?",
+    "audio_text": "Sebuah balok volumenya dua ratus empat puluh sentimeter kubik, panjang sepuluh dan lebar enam sentimeter. Berapa tingginya?",
+    "options": [],
+    "answer": "4",
+    "hint": "Tinggi = Volume ÷ (panjang × lebar) = 240 ÷ 60.",
+    "explanation": "Luas alas = 10 × 6 = 60 cm². Tinggi = 240 ÷ 60 = 4 cm.",
+    "difficulty": 3
+  }
+]

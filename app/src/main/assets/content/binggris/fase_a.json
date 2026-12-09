@@ -1,0 +1,45 @@
+{
+  "subject": "binggris",
+  "fase": "A",
+  "source": {
+    "cp": "046/H/KR/2025",
+    "book": "My Next Words Grade 1 & 2 (SIBI, 2021)"
+  },
+  "elements": [
+    {
+      "id": "eng-A-menyimak",
+      "name": "Menyimak - Berbicara",
+      "cp_text": "Peserta didik menggunakan bahasa Inggris sederhana untuk berinteraksi dalam situasi sosial dan kelas seperti berkenalan, memberi salam, menyebut warna, angka, keluarga, dan benda di sekitar dengan bantuan audio.",
+      "topics": [
+        {
+          "id": "eng-A-01",
+          "title": "Greetings, Colors & Numbers 1-10",
+          "kelas": 1,
+          "order": 1,
+          "skills": [
+            {
+              "id": "eng-A-01-s1",
+              "desc": "Mengenal salam sapaan, warna dasar, dan bilangan 1-10 dalam bahasa Inggris",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-A-01.json"
+        },
+        {
+          "id": "eng-A-02",
+          "title": "My Family & Classroom Objects",
+          "kelas": 2,
+          "order": 2,
+          "skills": [
+            {
+              "id": "eng-A-02-s1",
+              "desc": "Menyebutkan anggota keluarga inti dan benda di dalam kelas dalam bahasa Inggris",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-A-02.json"
+        }
+      ]
+    }
+  ]
+}

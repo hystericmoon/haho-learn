@@ -1,0 +1,46 @@
+[
+  {
+    "id": "pai-C-01-q1",
+    "skill_id": "pai-C-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Zakat yang wajib ditunaikan umat Islam menjelang Idulfitri berupa makanan pokok (seperti beras) disebut ...",
+    "audio_text": "Zakat yang wajib ditunaikan umat Islam menjelang Idulfitri berupa makanan pokok disebut?",
+    "options": ["Zakat fitrah", "Hadiah lomba", "Pajak kendaraan", "Uang saku"],
+    "answer": "Zakat fitrah",
+    "hint": "Ditunaikan pada bulan Ramadan sebelum salat Idulfitri.",
+    "explanation": "Zakat fitrah adalah zakat jiwa yang wajib ditunaikan menjelang hari raya Idulfitri untuk membantu kaum yang membutuhkan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-01-q2",
+    "skill_id": "pai-C-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Bersedekah tidak selalu harus dengan uang banyak. Manakah contoh sedekah sederhana yang bisa dilakukan siswa setiap hari?",
+    "audio_text": "Manakah contoh sedekah sederhana yang bisa dilakukan siswa setiap hari?",
+    "options": [
+      "Menyingkirkan duri atau sampah dari jalan dan tersenyum ramah",
+      "Membuang makanan yang masih layak makan",
+      "Mengganggu teman yang sedang belajar",
+      "Menyimpan barang temuan di kelas"
+    ],
+    "answer": "Menyingkirkan duri atau sampah dari jalan dan tersenyum ramah",
+    "hint": "Setiap kebaikan tulus kepada sesama bernilai sedekah.",
+    "explanation": "Senyum tulus, membantu teman, serta menyingkirkan gangguan di jalan merupakan sedekah yang mulia.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-01-q3",
+    "skill_id": "pai-C-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Menjaga kebersihan sungai, menghemat air, dan menanam pohon mencerminkan tanggung jawab manusia di bumi sebagai ...",
+    "audio_text": "Menjaga kebersihan sungai, menghemat air, dan menanam pohon mencerminkan tanggung jawab manusia di bumi sebagai apa?",
+    "options": ["Khalifah yang merawat alam", "Perusak lingkungan", "Penonton saja", "Pemilik mutlak air"],
+    "answer": "Khalifah yang merawat alam",
+    "hint": "Manusia diberi amanah untuk memakmurkan dan menjaga kelestarian bumi.",
+    "explanation": "Sebagai khalifah di bumi, kita berkewajiban merawat lingkungan, menghemat sumber daya, dan tidak berbuat kerusakan.",
+    "difficulty": 2
+  }
+]

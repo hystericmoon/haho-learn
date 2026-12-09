@@ -1,0 +1,70 @@
+[
+  {
+    "id": "mat-A-bil-02-q1",
+    "skill_id": "mat-A-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 7 + 5 = ...",
+    "audio_text": "Berapa hasil dari tujuh ditambah lima? Mulai dari tujuh lalu lompat maju lima langkah.",
+    "options": ["12", "11", "13", "10"],
+    "answer": "12",
+    "hint": "Mulai dari 7, lalu hitung maju 5 langkah: 8, 9, 10, 11, 12.",
+    "explanation": "7 + 3 = 10, lalu ditambah sisa 2 menjadi 12.",
+    "difficulty": 1,
+    "visual": { "kind": "number_line", "start": 0, "end": 15, "mark": 7, "jump": 5 }
+  },
+  {
+    "id": "mat-A-bil-02-q2",
+    "skill_id": "mat-A-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Dimas punya 9 pensil warna. Ketut memberi 6 pensil lagi. Berapa semua pensil Dimas?",
+    "audio_text": "Dimas punya sembilan pensil warna. Ketut memberi enam pensil lagi. Berapa semua pensil Dimas?",
+    "options": [],
+    "answer": "15",
+    "hint": "Lengkapi 9 menjadi 10 dengan 1, lalu tambahkan sisa 5.",
+    "explanation": "9 + 6 = 9 + 1 + 5 = 10 + 5 = 15 pensil.",
+    "difficulty": 1,
+    "visual": { "kind": "number_line", "start": 5, "end": 20, "mark": 9, "jump": 6 }
+  },
+  {
+    "id": "mat-A-bil-02-q3",
+    "skill_id": "mat-A-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Di meja ada 14 jeruk. Dimakan 6 jeruk. Berapa sisa jeruk sekarang?",
+    "audio_text": "Di meja ada empat belas jeruk. Dimakan enam jeruk. Berapa sisa jeruk sekarang?",
+    "options": ["8", "9", "7", "10"],
+    "answer": "8",
+    "hint": "Hitung mundur 6 langkah dari 14 pada garis bilangan.",
+    "explanation": "14 - 4 = 10, lalu dikurangi sisa 2 menjadi 8 jeruk.",
+    "difficulty": 2,
+    "visual": { "kind": "number_line", "start": 0, "end": 16, "mark": 14, "jump": -6 }
+  },
+  {
+    "id": "mat-A-bil-02-q4",
+    "skill_id": "mat-A-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Hitunglah: 18 - 9 = ...",
+    "audio_text": "Berapa hasil dari delapan belas dikurangi sembilan?",
+    "options": [],
+    "answer": "9",
+    "hint": "Ingat pasangan bilangan kembar: 9 + 9 = 18!",
+    "explanation": "Karena 9 + 9 = 18, maka 18 - 9 = 9.",
+    "difficulty": 2
+  },
+  {
+    "id": "mat-A-bil-02-q5",
+    "skill_id": "mat-A-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "match",
+    "prompt": "Pasangkan penjumlahan di kiri dengan hasilnya di kanan!",
+    "audio_text": "Pasangkan setiap penjumlahan dengan hasil yang benar.",
+    "options": ["6 + 5=11", "8 + 7=15", "9 + 9=18"],
+    "answer": "6 + 5=11|8 + 7=15|9 + 9=18",
+    "hint": "Hitung satu per satu mulai dari yang paling mudah.",
+    "explanation": "6 + 5 = 11, 8 + 7 = 15, dan 9 + 9 = 18.",
+    "difficulty": 2
+  }
+]

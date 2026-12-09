@@ -1,0 +1,67 @@
+[
+  {
+    "id": "mat-B-alj-01-q1",
+    "skill_id": "mat-B-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "input",
+    "prompt": "Temukan bilangan di kotak: 45 + [?] = 120",
+    "audio_text": "Empat puluh lima ditambah berapa sama dengan seratus dua puluh?",
+    "options": [],
+    "answer": "75",
+    "hint": "Kurangkan 120 dengan 45.",
+    "explanation": "120 - 45 = 75, jadi 45 + 75 = 120.",
+    "difficulty": 1
+  },
+  {
+    "id": "mat-B-alj-01-q2",
+    "skill_id": "mat-B-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "mcq",
+    "prompt": "Temukan bilangan di kotak: [?] - 38 = 54",
+    "audio_text": "Bilangan berapa yang jika dikurangi tiga puluh delapan hasilnya lima puluh empat?",
+    "options": ["92", "16", "82", "94"],
+    "answer": "92",
+    "hint": "Lawan pengurangan adalah penjumlahan: tambahkan 54 + 38.",
+    "explanation": "54 + 38 = 92. Cek: 92 - 38 = 54.",
+    "difficulty": 2
+  },
+  {
+    "id": "mat-B-alj-01-q3",
+    "skill_id": "mat-B-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "input",
+    "prompt": "Lanjutkan pola membesar: 12, 19, 26, 33, ...",
+    "audio_text": "Lanjutkan pola bilangan dua belas, sembilan belas, dua puluh enam, tiga puluh tiga. Angka berikutnya berapa?",
+    "options": [],
+    "answer": "40",
+    "hint": "Cari selisih antar-bilangan: 19 - 12 = 7.",
+    "explanation": "Setiap langkah bertambah 7, sehingga 33 + 7 = 40.",
+    "difficulty": 2
+  },
+  {
+    "id": "mat-B-alj-01-q4",
+    "skill_id": "mat-B-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "mcq",
+    "prompt": "Lanjutkan pola mengecil: 95, 86, 77, 68, ...",
+    "audio_text": "Lanjutkan pola mengecil sembilan puluh lima, delapan puluh enam, tujuh puluh tujuh, enam puluh delapan. Bilangan berikutnya adalah?",
+    "options": ["59", "60", "58", "61"],
+    "answer": "59",
+    "hint": "Setiap langkah berkurang 9 (95 - 86 = 9).",
+    "explanation": "68 - 9 = 59.",
+    "difficulty": 2
+  },
+  {
+    "id": "mat-B-alj-01-q5",
+    "skill_id": "mat-B-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "input",
+    "prompt": "Aisyah menabung Rp15.000 di minggu ke-1, Rp20.000 di minggu ke-2, Rp25.000 di minggu ke-3. Berapa tabungannya di minggu ke-5 (tulis angka saja)?",
+    "audio_text": "Tabungan Aisyah bertambah lima ribu setiap minggu. Minggu pertama lima belas ribu, minggu kedua dua puluh ribu, minggu ketiga dua puluh lima ribu. Berapa tabungan pada minggu kelima?",
+    "options": [],
+    "answer": "35000",
+    "hint": "Minggu ke-4 adalah 30.000, tambahkan 5.000 lagi untuk minggu ke-5.",
+    "explanation": "Pola +5.000: 15.000, 20.000, 25.000, 30.000, 35.000.",
+    "difficulty": 3
+  }
+]

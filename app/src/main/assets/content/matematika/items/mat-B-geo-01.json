@@ -1,0 +1,68 @@
+[
+  {
+    "id": "mat-B-geo-01-q1",
+    "skill_id": "mat-B-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-geometri",
+    "type": "mcq",
+    "prompt": "Sudut yang besarnya tepat 90 derajat seperti pojok buku tulis disebut sudut ...",
+    "audio_text": "Sudut yang besarnya tepat sembilan puluh derajat seperti pojok buku tulis disebut sudut apa?",
+    "options": ["Siku-siku", "Lancip", "Tumpul", "Lurus"],
+    "answer": "Siku-siku",
+    "hint": "Bentuknya tegak lurus seperti huruf L.",
+    "explanation": "Sudut tepat 90° disebut sudut siku-siku.",
+    "difficulty": 1
+  },
+  {
+    "id": "mat-B-geo-01-q2",
+    "skill_id": "mat-B-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-geometri",
+    "type": "mcq",
+    "prompt": "Pukul 03.00 pada jam analog membentuk sudut jenis apa?",
+    "audio_text": "Lihat jam pukul tiga tepat. Sudut yang dibentuk jarum jam dan jarum menit termasuk sudut apa?",
+    "options": ["Sudut siku-siku", "Sudut lancip", "Sudut tumpul", "Sudut lurus"],
+    "answer": "Sudut siku-siku",
+    "hint": "Jarum panjang lurus ke atas (12) dan jarum pendek lurus ke kanan (3).",
+    "explanation": "Jarum di angka 12 dan 3 membentuk sudut tegak lurus 90° (siku-siku).",
+    "difficulty": 1,
+    "visual": { "kind": "clock", "hour": 3, "minute": 0 }
+  },
+  {
+    "id": "mat-B-geo-01-q3",
+    "skill_id": "mat-B-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-geometri",
+    "type": "mcq",
+    "prompt": "Bangun datar manakah yang keempat sisinya sama panjang dan keempat sudutnya siku-siku?",
+    "audio_text": "Bangun datar manakah yang keempat sisinya sama panjang dan keempat sudutnya siku-siku?",
+    "options": ["Persegi", "Persegi panjang", "Trapesium", "Jajar genjang"],
+    "answer": "Persegi",
+    "hint": "Pada persegi panjang, hanya sisi yang berhadapan yang sama panjang.",
+    "explanation": "Persegi memiliki 4 sisi sama panjang dan 4 sudut siku-siku (90°).",
+    "difficulty": 1
+  },
+  {
+    "id": "mat-B-geo-01-q4",
+    "skill_id": "mat-B-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-geometri",
+    "type": "match",
+    "prompt": "Pasangkan besar sudut dengan jenis sudutnya!",
+    "audio_text": "Pasangkan besar sudut berikut dengan jenis sudut yang benar.",
+    "options": ["45°=Lancip", "90°=Siku-siku", "130°=Tumpul"],
+    "answer": "45°=Lancip|90°=Siku-siku|130°=Tumpul",
+    "hint": "Kurang dari 90° = lancip, lebih dari 90° = tumpul.",
+    "explanation": "45° < 90° (lancip), 90° (siku-siku), dan 130° > 90° (tumpul).",
+    "difficulty": 2
+  },
+  {
+    "id": "mat-B-geo-01-q5",
+    "skill_id": "mat-B-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-geometri",
+    "type": "input",
+    "prompt": "Sebuah segitiga sama sisi panjang satu sisinya 9 cm. Berapa keliling segitiga itu (cm)?",
+    "audio_text": "Sebuah segitiga sama sisi panjang satu sisinya sembilan sentimeter. Berapa keliling segitiga tersebut?",
+    "options": [],
+    "answer": "27",
+    "hint": "Ketiga sisinya sama panjang: 9 + 9 + 9.",
+    "explanation": "Keliling segitiga sama sisi = 3 × 9 cm = 27 cm.",
+    "difficulty": 2
+  }
+]

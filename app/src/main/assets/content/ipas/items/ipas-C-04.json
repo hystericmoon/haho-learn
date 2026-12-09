@@ -1,0 +1,73 @@
+[
+  {
+    "id": "ipas-C-04-q1",
+    "skill_id": "ipas-C-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Ikrar persatuan pemuda Indonesia pada 28 Oktober 1928 yang menegaskan satu tanah air, satu bangsa, dan bahasa persatuan bahasa Indonesia dikenal sebagai ...",
+    "audio_text": "Ikrar persatuan pemuda Indonesia pada 28 Oktober 1928 dikenal sebagai peristiwa apa?",
+    "options": [
+      "Sumpah Pemuda",
+      "Perjanjian Linggarjati",
+      "Konferensi Asia Afrika",
+      "Bandung Lautan Api"
+    ],
+    "answer": "Sumpah Pemuda",
+    "hint": "Diperingati setiap tanggal 28 Oktober oleh seluruh pelajar Indonesia.",
+    "explanation": "Sumpah Pemuda 28 Oktober 1928 menyatukan semangat pemuda dari berbagai daerah untuk meraih kemerdekaan Indonesia.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-04-q2",
+    "skill_id": "ipas-C-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "match",
+    "prompt": "Pasangkan tokoh perjuangan kemerdekaan Indonesia dengan peran pentingnya!",
+    "audio_text": "Pasangkan tokoh perjuangan kemerdekaan Indonesia dengan peran pentingnya.",
+    "options": [
+      "Ir. Soekarno & Drs. Moh. Hatta=Proklamator Kemerdekaan RI",
+      "Ibu Fatmawati=Menjahit Bendera Pusaka Merah Putih",
+      "Sayuti Melik=Mengetik naskah Proklamasi"
+    ],
+    "answer": "Ir. Soekarno & Drs. Moh. Hatta=Proklamator Kemerdekaan RI|Ibu Fatmawati=Menjahit Bendera Pusaka Merah Putih|Sayuti Melik=Mengetik naskah Proklamasi",
+    "hint": "Ingat peristiwa Proklamasi 17 Agustus 1945 di Jalan Pegangsaan Timur 56.",
+    "explanation": "Soekarno-Hatta memproklamasikan kemerdekaan, Ibu Fatmawati menjahit Sang Saka Merah Putih, dan Sayuti Melik mengetik naskah resminya.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-04-q3",
+    "skill_id": "ipas-C-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Salah satu cara nyata yang dapat dilakukan siswa SD hari ini untuk mengisi kemerdekaan Indonesia adalah ...",
+    "audio_text": "Salah satu cara nyata yang dapat dilakukan siswa SD hari ini untuk mengisi kemerdekaan Indonesia adalah?",
+    "options": [
+      "Belajar dengan tekun, menghargai perbedaan, dan mencintai budaya daerah",
+      "Membiarkan sampah berserakan di lingkungan sekolah",
+      "Mengejek teman yang berbeda logat daerah",
+      "Melupakan sejarah perjuangan para pahlawan"
+    ],
+    "answer": "Belajar dengan tekun, menghargai perbedaan, dan mencintai budaya daerah",
+    "hint": "Pelajar mengisi kemerdekaan melalui prestasi, persatuan, dan kepedulian.",
+    "explanation": "Generasi muda mengisi kemerdekaan dengan belajar sungguh-sungguh, menjaga kerukunan, dan melestarikan budaya Nusantara.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-04-q4",
+    "skill_id": "ipas-C-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Peristiwa heroik rakyat Surabaya mempertahankan kemerdekaan pada tanggal 10 November 1945 kini diperingati setiap tahun sebagai ...",
+    "audio_text": "Peristiwa heroik rakyat Surabaya pada 10 November 1945 kini diperingati setiap tahun sebagai hari apa?",
+    "options": [
+      "Hari Pahlawan",
+      "Hari Pendidikan Nasional",
+      "Hari Kartini",
+      "Hari Batik Nasional"
+    ],
+    "answer": "Hari Pahlawan",
+    "hint": "Diperingati setiap tanggal 10 November untuk mengenang jasa para pejuang.",
+    "explanation": "Pertempuran Surabaya 10 November 1945 ditetapkan sebagai Hari Pahlawan untuk menghormati keberanian para pejuang bangsa.",
+    "difficulty": 2
+  }
+]

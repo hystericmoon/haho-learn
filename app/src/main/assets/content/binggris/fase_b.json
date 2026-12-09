@@ -1,0 +1,52 @@
+{
+  "subject": "binggris",
+  "fase": "B",
+  "source": {
+    "cp": "046/H/KR/2025",
+    "book": "My Next Words Grade 3 & 4 (SIBI, 2021-2022)"
+  },
+  "elements": [
+    {
+      "id": "eng-B-menyimak",
+      "name": "Menyimak - Berbicara",
+      "cp_text": "Peserta didik menggunakan bahasa Inggris untuk berinteraksi dalam lingkup situasi sosial dan kelas yang makin luas, mengikuti instruksi sederhana, serta menceritakan kegiatan sehari-hari dan waktu.",
+      "topics": [
+        {
+          "id": "eng-B-01",
+          "title": "Daily Activities & Telling Time",
+          "kelas": 3,
+          "order": 1,
+          "skills": [
+            {
+              "id": "eng-B-01-s1",
+              "desc": "Menyebutkan kegiatan harian dan jam tepat (o'clock / half past) dalam bahasa Inggris",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-B-01.json"
+        }
+      ]
+    },
+    {
+      "id": "eng-B-membaca",
+      "name": "Membaca - Memirsa",
+      "cp_text": "Peserta didik memahami kata-kata yang sering digunakan sehari-hari tentang ruangan di rumah, makanan, dan ungkapan permintaan sopan dengan bantuan konteks gambar atau bacaan pendek.",
+      "topics": [
+        {
+          "id": "eng-B-02",
+          "title": "Rooms, Food & Polite Requests",
+          "kelas": 4,
+          "order": 2,
+          "skills": [
+            {
+              "id": "eng-B-02-s1",
+              "desc": "Mengenal nama ruangan rumah, makanan sehari-hari, serta ungkapan May I / Please",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-B-02.json"
+        }
+      ]
+    }
+  ]
+}

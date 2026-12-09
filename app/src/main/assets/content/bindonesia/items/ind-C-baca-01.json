@@ -1,0 +1,72 @@
+{
+  "id": "ind-C-baca-01",
+  "cp_ref": "046/H/KR/2025:ind-C-membaca",
+  "title": "Menjaga Hutan Bakau di Pesisir",
+  "scene": "beach",
+  "paragraphs": [
+    "Hutan bakau atau mangrove tumbuh subur di wilayah pesisir pantai Indonesia. Akar-akarnya yang kuat mencengkeram lumpur sehingga mampu menahan hempasan ombak laut.",
+    "Berkat akar bakau yang rapat, daratan pesisir terlindung dari abrasi atau pengikisan pantai. Selain itu, sela-sela akar bakau menjadi rumah aman bagi ikan kecil dan kepiting.",
+    "Sayangnya, sebagian hutan bakau rusak akibat penebangan liar dan sampah laut. Karena itu, siswa SD di desa pesisir rutin mengadakan kegiatan penanaman bibit bakau setiap bulan.",
+    "Jika kita merawat hutan bakau sejak sekarang, pesisir Nusantara akan tetap lestari bagi generasi mendatang."
+  ],
+  "audio_text": "Menjaga Hutan Bakau di Pesisir. Hutan bakau tumbuh subur di wilayah pesisir pantai Indonesia. Akar-akarnya yang kuat mampu menahan hempasan ombak laut sehingga melindungi daratan dari abrasi. Sela-sela akar bakau juga menjadi rumah bagi ikan kecil dan kepiting. Siswa SD di desa pesisir rutin menanam bibit bakau agar pesisir Nusantara tetap lestari.",
+  "vocabulary": [
+    { "word": "Abrasi", "meaning": "Pengikisan daratan pantai akibat hantaman gelombang air laut." },
+    { "word": "Pesisir", "meaning": "Wilayah daratan yang berbatasan langsung dengan laut." },
+    { "word": "Lestari", "meaning": "Tetap terjaga keadaannya dan tidak rusak atau punah." }
+  ],
+  "questions": [
+    {
+      "id": "ind-C-baca-01-q1",
+      "skill_id": "ind-C-baca-01-s1",
+      "cp_ref": "046/H/KR/2025:ind-C-membaca",
+      "type": "mcq",
+      "prompt": "Apa manfaat utama akar hutan bakau bagi daratan pesisir?",
+      "audio_text": "Apa manfaat utama akar hutan bakau bagi daratan pesisir?",
+      "options": ["Menahan ombak dan mencegah abrasi pantai", "Mengubah air laut menjadi air tawar", "Menghasilkan pasir putih secara cepat", "Menghentikan hujan di musim kemarau"],
+      "answer": "Menahan ombak dan mencegah abrasi pantai",
+      "hint": "Perhatikan kalimat kedua paragraf 1 dan kalimat pertama paragraf 2.",
+      "explanation": "Akar bakau yang kuat dan rapat menahan ombak laut sehingga melindungi pantai dari abrasi.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-C-baca-01-q2",
+      "skill_id": "ind-C-baca-01-s1",
+      "cp_ref": "046/H/KR/2025:ind-C-membaca",
+      "type": "mcq",
+      "prompt": "Hubungan sebab-akibat yang benar sesuai teks adalah ...",
+      "audio_text": "Manakah hubungan sebab akibat yang tepat berdasarkan teks hutan bakau?",
+      "options": ["Penebangan liar menyebabkan sebagian hutan bakau rusak", "Penanaman bibit menyebabkan pantai mengalami abrasi", "Ikan kecil menyebabkan akar bakau patah", "Ombak laut menyebabkan sampah plastik menghilang"],
+      "answer": "Penebangan liar menyebabkan sebagian hutan bakau rusak",
+      "hint": "Cari kata 'akibat' pada paragraf ketiga.",
+      "explanation": "Pada paragraf ketiga dijelaskan bahwa sebagian hutan bakau rusak akibat penebangan liar dan sampah laut.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-C-baca-01-q3",
+      "skill_id": "ind-C-baca-01-s1",
+      "cp_ref": "046/H/KR/2025:ind-C-membaca",
+      "type": "mcq",
+      "prompt": "Apa makna kata \"abrasi\" dalam teks tersebut?",
+      "audio_text": "Apa makna kata abrasi dalam teks tersebut?",
+      "options": ["Pengikisan daratan pantai oleh ombak laut", "Penanaman pohon di tepi pantai", "Air laut yang naik saat bulan purnama", "Angin kencang dari tengah samudra"],
+      "answer": "Pengikisan daratan pantai oleh ombak laut",
+      "hint": "Bisa dicek langsung di teks paragraf 2 atau Kamus Kecil.",
+      "explanation": "Abrasi adalah pengikisan daratan pantai akibat hantaman gelombang laut.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-C-baca-01-q4",
+      "skill_id": "ind-C-baca-01-s1",
+      "cp_ref": "046/H/KR/2025:ind-C-membaca",
+      "type": "mcq",
+      "prompt": "Jenis teks \"Menjaga Hutan Bakau di Pesisir\" adalah ...",
+      "audio_text": "Termasuk jenis teks apakah bacaan Menjaga Hutan Bakau di Pesisir?",
+      "options": ["Teks informasional (nonfiksi)", "Dongeng fabel", "Puisi berima", "Pantun jenaka"],
+      "answer": "Teks informasional (nonfiksi)",
+      "hint": "Apakah teks ini berisi fakta nyata atau cerita khayalan?",
+      "explanation": "Teks tersebut menyampaikan fakta nyata mengenai ekosistem bakau sehingga termasuk teks informasional (nonfiksi).",
+      "difficulty": 2
+    }
+  ]
+}

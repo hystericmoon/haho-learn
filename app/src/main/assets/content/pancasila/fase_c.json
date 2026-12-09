@@ -1,0 +1,52 @@
+{
+  "subject": "pancasila",
+  "fase": "C",
+  "source": {
+    "cp": "046/H/KR/2025",
+    "book": "Pendidikan Pancasila Kelas V & VI (SIBI, Kemendikbudristek 2023)"
+  },
+  "elements": [
+    {
+      "id": "pan-C-nkri",
+      "name": "Norma, Sejarah & NKRI",
+      "cp_text": "Peserta didik memahami kronologi sejarah kelahiran Pancasila, menyajikan hasil identifikasi bentuk-bentuk norma, serta mengenal wilayah provinsi di Indonesia dalam kerangka NKRI.",
+      "topics": [
+        {
+          "id": "pan-C-fakta-01",
+          "title": "Sejarah Pancasila & Norma Masyarakat",
+          "kelas": 5,
+          "order": 1,
+          "skills": [
+            {
+              "id": "pan-C-fakta-01-s1",
+              "desc": "Mengenali tanggal lahir Pancasila, jenis norma, dan semangat gotong royong",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pan-C-fakta-01.json"
+        }
+      ]
+    },
+    {
+      "id": "pan-C-nilai",
+      "name": "Cerita Gotong Royong & Keadilan",
+      "cp_text": "Peserta didik mempraktikkan musyawarah untuk membuat kesepakatan dan aturan bersama, serta menerapkan nilai gotong royong dan keadilan sosial di lingkungan masyarakat.",
+      "topics": [
+        {
+          "id": "pan-C-nilai-01",
+          "title": "Kerja Bakti Taman Kampung",
+          "kelas": 6,
+          "order": 2,
+          "skills": [
+            {
+              "id": "pan-C-nilai-01-s1",
+              "desc": "Menimbang pilihan adil, inklusif, dan penuh tanggung jawab dalam gotong royong",
+              "activity_type": "scenario"
+            }
+          ],
+          "items_file": "items/pan-C-nilai-01.json"
+        }
+      ]
+    }
+  ]
+}

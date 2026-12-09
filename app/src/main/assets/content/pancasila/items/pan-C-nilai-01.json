@@ -1,0 +1,70 @@
+{
+  "id": "pan-C-nilai-01",
+  "cp_ref": "046/H/KR/2025:pan-C-nilai",
+  "title": "Kerja Bakti Taman Kampung",
+  "closing_message": "Gotong royong dan keadilan sosial tumbuh dari langkah kecil yang penuh kepedulian di sekitar kita!",
+  "steps": [
+    {
+      "id": "pan-C-nilai-01-s1",
+      "scene": "park",
+      "characters": ["Dimas", "Aisyah", "Ketut"],
+      "story": "Warga kampung mengadakan kerja bakti membersihkan taman bermain. Ada tugas berat mengangkat pot besar dan ada tugas ringan menyapu daun serta menyiram tanaman.",
+      "audio_text": "Warga kampung mengadakan kerja bakti membersihkan taman. Ada tugas berat mengangkat pot dan tugas ringan menyapu daun. Bagaimana sebaiknya tugas dibagi?",
+      "question": "Menurutmu, bagaimana pembagian tugas yang paling adil?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Membagi tugas sesuai kemampuan usia dan tenaga masing-masing",
+          "outcome": "Orang dewasa mengangkat pot berat bersama, sementara anak-anak kompak menyapu dan menyiram tanaman!",
+          "value_note": "Adil tidak selalu berarti sama persis, melainkan sesuai kebutuhan dan kemampuan tiap orang.",
+          "sila": "Sila ke-5: Keadilan Sosial bagi Seluruh Rakyat Indonesia"
+        },
+        {
+          "id": "b",
+          "label": "Mengajak teman-teman membentuk tim kecil agar tugas cepat selesai bersama",
+          "outcome": "Pekerjaan terasa ringan dan penuh canda tawa karena dilakukan bergotong royong.",
+          "value_note": "Semangat gotong royong mempererat persatuan warga dari berbagai latar belakang.",
+          "sila": "Sila ke-3: Persatuan Indonesia"
+        },
+        {
+          "id": "c",
+          "label": "Menunggu warga lain selesai baru datang saat taman sudah bersih",
+          "outcome": "Taman memang bersih, tetapi warga lain kelelahan dan kamu melewatkan serunya kebersamaan.",
+          "value_note": "Ikut ambil bagian sekecil apa pun melatih rasa tanggung jawab kita sebagai warga masyarakat.",
+          "sila": "Refleksi Sila ke-5: Tanggung Jawab Bersama"
+        }
+      ]
+    },
+    {
+      "id": "pan-C-nilai-01-s2",
+      "scene": "park",
+      "characters": ["Butet", "Nabila"],
+      "story": "Setelah kerja bakti, warga ingin memasang papan aturan taman. Beberapa anak mengusulkan larangan bermain bola di dekat tanaman bunga agar tidak rusak.",
+      "audio_text": "Warga ingin membuat papan aturan taman. Ada usul melarang main bola dekat bunga agar tanaman tidak rusak. Apa pendapatmu?",
+      "question": "Kesepakatan mana yang menurutmu paling bijak untuk semua pengunjung taman?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Membuat zona khusus bermain bola di lapangan rumput agar bunga tetap aman",
+          "outcome": "Anak-anak tetap bebas bermain bola dan kebun bunga warga tetap mekar indah!",
+          "value_note": "Kesepakatan yang melindungi hak semua pihak mencerminkan kebijaksanaan dalam bermusyawarah.",
+          "sila": "Sila ke-4 & ke-5: Musyawarah dan Keadilan"
+        },
+        {
+          "id": "b",
+          "label": "Mengajak anak-anak ikut melukis papan aturan agar semua merasa memiliki",
+          "outcome": "Anak-anak bangga menjaga taman karena ikut merancang aturan dan papannya sendiri.",
+          "value_note": "Partisipasi bersama menumbuhkan kesadaran mematuhi norma tanpa perlu dipaksa.",
+          "sila": "Sila ke-4: Permusyawaratan"
+        },
+        {
+          "id": "c",
+          "label": "Melarang anak-anak bermain apa pun di taman",
+          "outcome": "Taman menjadi sepi dan anak-anak kehilangan tempat aman untuk berolahraga dan berteman.",
+          "value_note": "Aturan yang baik bertujuan menjaga keseimbangan hak setiap warga, bukan menghilangkan hak bermain.",
+          "sila": "Refleksi Sila ke-5: Keseimbangan Hak dan Kewajiban"
+        }
+      ]
+    }
+  ]
+}

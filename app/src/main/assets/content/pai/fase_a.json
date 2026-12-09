@@ -1,0 +1,32 @@
+{
+  "subject": "pai",
+  "fase": "A",
+  "source": {
+    "cp": "BKPDM 020/2026",
+    "book": "Pendidikan Agama Islam dan Budi Pekerti Kelas I & II (SIBI, 2021)"
+  },
+  "elements": [
+    {
+      "id": "pai-A-akhlak",
+      "name": "Akhlak & Budi Pekerti",
+      "cp_text": "Peserta didik mengenal rukun iman dan rukun Islam secara sederhana, melafalkan kalimat thayyibah, serta membiasakan perilaku hormat kepada orang tua, guru, dan kasih sayang kepada sesama.",
+      "topics": [
+        {
+          "id": "pai-A-01",
+          "title": "Kalimat Thayyibah & Hormat Orang Tua",
+          "kelas": 1,
+          "order": 1,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-A-01-s1",
+              "desc": "Mengenal ucapan Basmalah, Hamdalah, dan perilaku santun kepada orang tua serta guru",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-A-01.json"
+        }
+      ]
+    }
+  ]
+}

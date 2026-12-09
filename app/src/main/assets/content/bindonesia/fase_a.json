@@ -1,0 +1,52 @@
+{
+  "subject": "bindonesia",
+  "fase": "A",
+  "source": {
+    "cp": "046/H/KR/2025",
+    "book": "Bahasa Indonesia Kelas I & II: Aku Bisa! & Berteman (SIBI, 2022)"
+  },
+  "elements": [
+    {
+      "id": "ind-A-membaca",
+      "name": "Membaca & Memirsa",
+      "cp_text": "Peserta didik mampu bersikap menjadi pembaca dan pemirsa yang menunjukkan minat terhadap teks yang dibaca atau dipirsa, memahami informasi dari bacaan dan tayangan tentang diri dan lingkungan sekitar.",
+      "topics": [
+        {
+          "id": "ind-A-baca-01",
+          "title": "Bekal Ketut di Halaman Sekolah",
+          "kelas": 1,
+          "order": 1,
+          "skills": [
+            {
+              "id": "ind-A-baca-01-s1",
+              "desc": "Memahami isi cerita pendek sederhana tentang berbagi bersama teman",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/ind-A-baca-01.json"
+        }
+      ]
+    },
+    {
+      "id": "ind-A-menulis",
+      "name": "Suku Kata & Kalimat",
+      "cp_text": "Peserta didik mampu mengenali suku kata, kata benda sehari-hari, serta menyusun kalimat sederhana dengan tanda baca titik dan tanda tanya.",
+      "topics": [
+        {
+          "id": "ind-A-tulis-01",
+          "title": "Suku Kata & Tanda Baca",
+          "kelas": 2,
+          "order": 2,
+          "skills": [
+            {
+              "id": "ind-A-tulis-01-s1",
+              "desc": "Memilah suku kata, memilih kata tanya, dan merangkai kalimat sederhana",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ind-A-tulis-01.json"
+        }
+      ]
+    }
+  ]
+}

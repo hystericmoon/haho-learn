@@ -1,0 +1,18 @@
+{
+  "id": "sen-B-karya-02",
+  "cp_ref": "046/H/KR/2025:sen-B-menciptakan",
+  "title": "Poster Hemat Air & Hijaukan Bumi",
+  "prompt": "Buat ilustrasi poster kampanye sekolah tentang menghemat air bersih atau menanam pohon. Gunakan warna biru, hijau, dan kuning cerah!",
+  "audio_text": "Ayo merancang poster hemat air dan hijaukan bumi untuk sekolahmu! Gambar tetesan air, tunas pohon, dan bumi yang asri.",
+  "steps": [
+    "Gambar simbol utama di tengah bingkai (tetes air, tunas daun, atau bola bumi).",
+    "Tambahkan bingkai hiasan agar poster terlihat menarik dari jauh.",
+    "Gunakan warna cerah supaya pesan postermu mudah diingat!"
+  ],
+  "guide_type": "frame",
+  "reflection_prompts": [
+    "Pesan kebaikan apa yang ingin kamu sampaikan lewat postermu?",
+    "Mengapa kamu memilih kombinasi warna tersebut?"
+  ],
+  "reflection_tags": ["Pesannya jelas", "Warna menarik perhatian", "Peduli lingkungan", "Siap dipajang di kelas"]
+}

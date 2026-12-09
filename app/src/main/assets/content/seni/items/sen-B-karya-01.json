@@ -1,0 +1,18 @@
+{
+  "id": "sen-B-karya-01",
+  "cp_ref": "046/H/KR/2025:sen-B-menciptakan",
+  "title": "Motif Kawung & Flora Simetris",
+  "prompt": "Rancang motif batik Kawung atau kelopak bunga yang seimbang antara sisi kiri dan kanan garis simetri!",
+  "audio_text": "Ayo merancang motif batik Kawung dan kelopak bunga yang simetris antara sisi kiri dan sisi kanan garis tengah.",
+  "steps": [
+    "Perhatikan garis putus-putus simetri di tengah kanvas.",
+    "Gambar kelopak bunga atau oval Kawung yang seimbang di kiri dan kanan.",
+    "Berikan warna kontras antara garis luar dan isian kelopak!"
+  ],
+  "guide_type": "symmetry",
+  "reflection_prompts": [
+    "Apakah sisi kiri dan kanan karyamu sudah terasa seimbang?",
+    "Tantangan apa yang kamu rasakan saat menggambar simetris?"
+  ],
+  "reflection_tags": ["Simetris & seimbang", "Motif tradisional keren", "Kontras warnanya pas", "Ingin buat lagi"]
+}

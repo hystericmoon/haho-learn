@@ -1,0 +1,72 @@
+{
+  "id": "ind-A-baca-01",
+  "cp_ref": "046/H/KR/2025:ind-A-membaca",
+  "title": "Bekal Ketut di Halaman Sekolah",
+  "scene": "yard",
+  "paragraphs": [
+    "Bel istirahat berbunyi nyaring. Ketut dan Dimas duduk di bawah pohon rindang di halaman sekolah.",
+    "Ketut membuka kotak bekalnya. Di dalamnya ada empat kue klepon hijau yang manis.",
+    "Dimas lupa membawa bekal hari ini. Ketut tersenyum lalu membagi dua kue klepon untuk Dimas.",
+    "\"Terima kasih banyak, Ketut!\" kata Dimas. Mereka makan bersama dengan gembira."
+  ],
+  "audio_text": "Bekal Ketut di Halaman Sekolah. Bel istirahat berbunyi nyaring. Ketut dan Dimas duduk di bawah pohon rindang di halaman sekolah. Ketut membuka kotak bekalnya. Di dalamnya ada empat kue klepon hijau yang manis. Dimas lupa membawa bekal hari ini. Ketut membagi dua kue klepon untuk Dimas. Terima kasih banyak, Ketut, kata Dimas. Mereka makan bersama dengan gembira.",
+  "vocabulary": [
+    { "word": "Rindang", "meaning": "Banyak daun dan cabang sehingga terasa teduh." },
+    { "word": "Bekal", "meaning": "Makanan yang dibawa dari rumah ke sekolah." },
+    { "word": "Klepon", "meaning": "Kue tradisional berisi gula merah dengan taburan kelapa." }
+  ],
+  "questions": [
+    {
+      "id": "ind-A-baca-01-q1",
+      "skill_id": "ind-A-baca-01-s1",
+      "cp_ref": "046/H/KR/2025:ind-A-membaca",
+      "type": "mcq",
+      "prompt": "Di mana Ketut dan Dimas duduk saat istirahat?",
+      "audio_text": "Di mana Ketut dan Dimas duduk saat istirahat?",
+      "options": ["Di bawah pohon halaman sekolah", "Di dalam perpustakaan", "Di pasar kampung", "Di ruang guru"],
+      "answer": "Di bawah pohon halaman sekolah",
+      "hint": "Cek kembali paragraf pertama cerita.",
+      "explanation": "Pada paragraf pertama disebutkan Ketut dan Dimas duduk di bawah pohon rindang di halaman sekolah.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-A-baca-01-q2",
+      "skill_id": "ind-A-baca-01-s1",
+      "cp_ref": "046/H/KR/2025:ind-A-membaca",
+      "type": "mcq",
+      "prompt": "Apa isi kotak bekal yang dibawa Ketut?",
+      "audio_text": "Apa isi kotak bekal yang dibawa Ketut?",
+      "options": ["Kue klepon hijau", "Nasi goreng", "Buah mangga", "Roti cokelat"],
+      "answer": "Kue klepon hijau",
+      "hint": "Lihat paragraf kedua saat Ketut membuka kotak bekalnya.",
+      "explanation": "Di dalam kotak bekal Ketut ada empat kue klepon hijau yang manis.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-A-baca-01-q3",
+      "skill_id": "ind-A-baca-01-s1",
+      "cp_ref": "046/H/KR/2025:ind-A-membaca",
+      "type": "mcq",
+      "prompt": "Kata ajaib apa yang diucapkan Dimas setelah diberi kue oleh Ketut?",
+      "audio_text": "Kata sopan apa yang diucapkan Dimas setelah diberi kue oleh Ketut?",
+      "options": ["Terima kasih", "Permisi", "Maaf", "Tolong"],
+      "answer": "Terima kasih",
+      "hint": "Baca kalimat ucapan Dimas di paragraf terakhir.",
+      "explanation": "Dimas mengucapkan \"Terima kasih banyak, Ketut!\" sebagai tanda bersyukur.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-A-baca-01-q4",
+      "skill_id": "ind-A-baca-01-s1",
+      "cp_ref": "046/H/KR/2025:ind-A-membaca",
+      "type": "mcq",
+      "prompt": "Apa arti kata \"rindang\" pada cerita di samping?",
+      "audio_text": "Apa arti kata rindang pada cerita tadi?",
+      "options": ["Banyak daun dan teduh", "Kecil dan kering", "Sangat tinggi sekali", "Berbuah asam"],
+      "answer": "Banyak daun dan teduh",
+      "hint": "Ketuk kartu Kamus Kecil kata Rindang di sebelah kiri!",
+      "explanation": "Pohon rindang berarti banyak daun dan cabang sehingga terasa teduh di bawahnya.",
+      "difficulty": 2
+    }
+  ]
+}

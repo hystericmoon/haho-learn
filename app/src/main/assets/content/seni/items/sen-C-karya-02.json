@@ -1,0 +1,18 @@
+{
+  "id": "sen-C-karya-02",
+  "cp_ref": "046/H/KR/2025:sen-C-menciptakan",
+  "title": "Arsitektur Candi & Gunung Nusantara",
+  "prompt": "Gambar pemandangan berlapis: siluet gunung di latar belakang, stupa candi atau rumah adat di tengah, dan pepohonan di latar depan!",
+  "audio_text": "Gambar pemandangan berlapis dengan gunung di latar belakang, candi atau rumah adat di tengah, dan pepohonan di latar depan.",
+  "steps": [
+    "Mulai dari latar belakang: gambar gunung dan matahari terbit.",
+    "Di bagian tengah, gambar bangunan candi berundak atau atap rumah adat.",
+    "Tambahkan semak dan jalan setapak di latar depan untuk efek kedalaman."
+  ],
+  "guide_type": "frame",
+  "reflection_prompts": [
+    "Bagaimana kamu membedakan benda yang jauh dan yang dekat di gambarmu?",
+    "Bagian mana yang paling membuatmu bangga?"
+  ],
+  "reflection_tags": ["Komposisi ruang bagus", "Bangunan detail", "Nuansa alam indah", "Karya terbaikku"]
+}

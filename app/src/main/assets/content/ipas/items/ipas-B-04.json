@@ -1,0 +1,68 @@
+[
+  {
+    "id": "ipas-B-04-q1",
+    "skill_id": "ipas-B-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Masyarakat yang tinggal di daerah dataran tinggi berhawa sejuk biasanya memiliki mata pencaharian utama sebagai ...",
+    "audio_text": "Masyarakat yang tinggal di daerah dataran tinggi berhawa sejuk biasanya memiliki mata pencaharian utama sebagai apa?",
+    "options": [
+      "Petani teh dan sayuran",
+      "Nelayan penangkap ikan laut",
+      "Petambak garam pantai",
+      "Nahkoda kapal feri"
+    ],
+    "answer": "Petani teh dan sayuran",
+    "hint": "Tanaman apa yang tumbuh subur di pegunungan yang sejuk?",
+    "explanation": "Dataran tinggi yang sejuk dan subur sangat cocok untuk perkebunan teh, kopi, dan sayuran.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-04-q2",
+    "skill_id": "ipas-B-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Pada peta konvensional, warna biru biasanya digunakan untuk melambangkan kenampakan alam berupa ...",
+    "audio_text": "Pada peta konvensional, warna biru biasanya digunakan untuk melambangkan kenampakan alam berupa apa?",
+    "options": [
+      "Perairan seperti laut dan danau",
+      "Pegunungan yang sangat tinggi",
+      "Jalan raya antar kota",
+      "Padang pasir yang kering"
+    ],
+    "answer": "Perairan seperti laut dan danau",
+    "hint": "Ingat warna laut dan sungai pada peta di kelas.",
+    "explanation": "Simbol warna biru pada peta menunjukkan wilayah perairan seperti laut, selat, sungai, dan danau.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-04-q3",
+    "skill_id": "ipas-B-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Sistem pengairan sawah bersama secara adil dan gotong royong yang menjadi kearifan lokal terkenal di Bali disebut ...",
+    "audio_text": "Sistem pengairan sawah bersama secara adil dan gotong royong yang menjadi kearifan lokal terkenal di Bali disebut?",
+    "options": ["Subak", "Lumbung", "Ronda", "Siskamling"],
+    "answer": "Subak",
+    "hint": "Kearifan lokal irigasi tradisional Bali yang diakui UNESCO.",
+    "explanation": "Subak adalah organisasi tradisional masyarakat Bali untuk mengatur pengairan sawah secara adil dan harmonis.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-04-q4",
+    "skill_id": "ipas-B-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "match",
+    "prompt": "Pasangkan wilayah bentang alam dengan contoh aktivitas penduduk yang paling sesuai!",
+    "audio_text": "Pasangkan wilayah bentang alam dengan contoh aktivitas penduduk yang paling sesuai.",
+    "options": [
+      "Pesisir pantai=Nelayan & petani garam",
+      "Dataran rendah=Sawah padi & perdagangan",
+      "Pegunungan=Perkebunan teh & stroberi"
+    ],
+    "answer": "Pesisir pantai=Nelayan & petani garam|Dataran rendah=Sawah padi & perdagangan|Pegunungan=Perkebunan teh & stroberi",
+    "hint": "Sesuaikan hasil alam dengan kondisi pantai, dataran rendah, dan gunung.",
+    "explanation": "Bentang alam memengaruhi pekerjaan penduduk: nelayan di pantai, sawah dan perdagangan di dataran rendah, serta perkebunan teh di pegunungan.",
+    "difficulty": 2
+  }
+]

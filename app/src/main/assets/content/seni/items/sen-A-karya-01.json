@@ -1,0 +1,18 @@
+{
+  "id": "sen-A-karya-01",
+  "cp_ref": "046/H/KR/2025:sen-A-menciptakan",
+  "title": "Pola Batik Garis & Lingkaran",
+  "prompt": "Buatlah kain batik buatanmu sendiri! Isi kotak-kotak panduan dengan garis gelombang, titik-titik, dan lingkaran berwarna cerah.",
+  "audio_text": "Ayo membuat pola batik sederhana! Gunakan garis lengkung, titik, dan lingkaran warna-warni di dalam kotak panduan.",
+  "steps": [
+    "Pilih warna kesukaanmu dari palet stiker.",
+    "Gambar lingkaran atau garis zigzag yang diulang di tiap kotak.",
+    "Tambahkan titik-titik kecil agar pola batikmu makin meriah!"
+  ],
+  "guide_type": "grid",
+  "reflection_prompts": [
+    "Bagian mana dari pola batikmu yang paling kamu sukai?",
+    "Warna apa yang paling banyak kamu pakai hari ini?"
+  ],
+  "reflection_tags": ["Warnanya cerah", "Polanya berulang rapi", "Aku coba bentuk baru", "Seru banget!"]
+}

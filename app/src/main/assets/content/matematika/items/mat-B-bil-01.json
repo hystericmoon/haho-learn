@@ -1,0 +1,68 @@
+[
+  {
+    "id": "mat-B-bil-01-q1",
+    "skill_id": "mat-B-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Berapa bilangan yang ditunjukkan oleh balok nilai tempat di atas?",
+    "audio_text": "Lihat balok nilai tempat di layar. Ada dua ratusan, empat puluhan, dan enam satuan. Bilangan berapakah itu?",
+    "options": ["246", "264", "426", "240"],
+    "answer": "246",
+    "hint": "Gabungkan ratusan, puluhan, lalu satuan secara berurutan.",
+    "explanation": "2 ratusan (200) + 4 puluhan (40) + 6 satuan (6) = 246.",
+    "difficulty": 1,
+    "visual": { "kind": "base_ten", "value": 246 }
+  },
+  {
+    "id": "mat-B-bil-01-q2",
+    "skill_id": "mat-B-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Hitung penjumlahan bersusun: 348 + 275 = ...",
+    "audio_text": "Berapa hasil penjumlahan bersusun tiga ratus empat puluh delapan ditambah dua ratus tujuh puluh lima?",
+    "options": ["623", "513", "613", "523"],
+    "answer": "623",
+    "hint": "Jumlahkan satuan 8 + 5 = 13, simpan 1 ke puluhan!",
+    "explanation": "Satuan: 8+5=13 (tulis 3, simpan 1). Puluhan: 4+7+1=12 (tulis 2, simpan 1). Ratusan: 3+2+1=6. Hasilnya 623.",
+    "difficulty": 2
+  },
+  {
+    "id": "mat-B-bil-01-q3",
+    "skill_id": "mat-B-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "prompt": "Di perpustakaan sekolah ada 465 buku cerita dan 187 buku pengetahuan. Berapa jumlah semua buku?",
+    "audio_text": "Di perpustakaan sekolah ada empat ratus enam puluh lima buku cerita dan seratus delapan puluh tujuh buku pengetahuan. Berapa jumlah semua buku?",
+    "options": [],
+    "answer": "652",
+    "hint": "Jangan lupa menyimpan 1 dari satuan (5+7=12) dan dari puluhan (6+8+1=15).",
+    "explanation": "465 + 187: satuan 5+7=12 (simpan 1), puluhan 6+8+1=15 (simpan 1), ratusan 4+1+1=6. Jadi 652 buku.",
+    "difficulty": 2
+  },
+  {
+    "id": "mat-B-bil-01-q4",
+    "skill_id": "mat-B-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Pada bilangan 4.782, angka 7 menempati nilai tempat ...",
+    "audio_text": "Pada bilangan empat ribu tujuh ratus delapan puluh dua, angka tujuh menempati nilai tempat apa?",
+    "options": ["Ratusan", "Ribuan", "Puluhan", "Satuan"],
+    "answer": "Ratusan",
+    "hint": "Baca dari kanan: 2 satuan, 8 puluhan, 7 ..., 4 ribuan.",
+    "explanation": "Angka 7 berada di posisi ketiga dari kanan, yaitu ratusan (nilainya 700).",
+    "difficulty": 1
+  },
+  {
+    "id": "mat-B-bil-01-q5",
+    "skill_id": "mat-B-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "order",
+    "prompt": "Urutkan bilangan berikut dari yang TERKECIL ke TERBESAR!",
+    "audio_text": "Urutkan bilangan enam ratus dua puluh, lima ratus sembilan puluh delapan, enam ratus lima, dan tujuh ratus dua belas dari yang terkecil ke terbesar.",
+    "options": ["620", "598", "605", "712"],
+    "answer": "598,605,620,712",
+    "hint": "Bandingkan ratusan dulu, lalu puluhan jika ratusannya sama.",
+    "explanation": "Urutan dari terkecil ke terbesar adalah 598, 605, 620, 712.",
+    "difficulty": 2
+  }
+]

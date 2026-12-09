@@ -1,0 +1,70 @@
+[
+  {
+    "id": "mat-A-bil-03-q1",
+    "skill_id": "mat-A-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Bagian berwarna hijau pada pita di atas menunjukkan pecahan berapa?",
+    "audio_text": "Lihat pita yang dibagi menjadi dua bagian sama besar. Satu bagian diwarnai hijau. Itu pecahan berapa?",
+    "options": ["1/2", "1/4", "2/2", "1/3"],
+    "answer": "1/2",
+    "hint": "Hitung bagian berwarna hijau sebagai angka atas, dan semua bagian sama besar sebagai angka bawah.",
+    "explanation": "1 bagian diwarnai dari 2 bagian sama besar ditulis 1/2 (setengah).",
+    "difficulty": 1,
+    "visual": { "kind": "fraction_bar", "numerator": 1, "denominator": 2 }
+  },
+  {
+    "id": "mat-A-bil-03-q2",
+    "skill_id": "mat-A-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Sebuah martabak dipotong menjadi 4 bagian sama besar. Butet makan 1 potong. Bagian yang dimakan Butet adalah ...",
+    "audio_text": "Sebuah martabak dipotong menjadi empat bagian sama besar. Butet makan satu potong. Berapa bagian yang dimakan Butet?",
+    "options": ["1/4", "1/2", "4/1", "3/4"],
+    "answer": "1/4",
+    "hint": "1 potong dari 4 potongan yang sama besar disebut seperempat.",
+    "explanation": "1 potong dari 4 bagian sama besar nilainya 1/4 (seperempat).",
+    "difficulty": 1,
+    "visual": { "kind": "fraction_bar", "numerator": 1, "denominator": 4 }
+  },
+  {
+    "id": "mat-A-bil-03-q3",
+    "skill_id": "mat-A-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Ada 8 kue klepon di piring. Setengahnya dimakan Nabila. Berapa kue klepon yang dimakan Nabila?",
+    "audio_text": "Ada delapan kue klepon di piring. Setengahnya dimakan Nabila. Berapa kue klepon yang dimakan Nabila?",
+    "options": [],
+    "answer": "4",
+    "hint": "Setengah artinya membagi 8 kue menjadi 2 kelompok sama banyak.",
+    "explanation": "Setengah dari 8 adalah 8 dibagi 2, yaitu 4 kue klepon.",
+    "difficulty": 2
+  },
+  {
+    "id": "mat-A-bil-03-q4",
+    "skill_id": "mat-A-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Bandingkan dua pita di atas: manakah yang lebih besar, 1/2 atau 1/4?",
+    "audio_text": "Bandingkan pita hijau setengah dengan pita oranye seperempat. Mana bagian yang lebih besar?",
+    "options": ["1/2", "1/4", "Sama besar", "Tidak bisa dibandingkan"],
+    "answer": "1/2",
+    "hint": "Lihat panjang bagian berwarna hijau dibanding bagian berwarna persik.",
+    "explanation": "1/2 lebih panjang daripada 1/4 karena benda yang dibagi 2 punya potongan lebih besar daripada dibagi 4.",
+    "difficulty": 2,
+    "visual": { "kind": "fraction_bar", "numerator": 1, "denominator": 2, "second_numerator": 1, "second_denominator": 4 }
+  },
+  {
+    "id": "mat-A-bil-03-q5",
+    "skill_id": "mat-A-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Ada 12 buah mangga. Seperempat (1/4) bagian diberikan ke nenek. Berapa buah mangga untuk nenek?",
+    "audio_text": "Ada dua belas buah mangga. Seperempat bagian diberikan ke nenek. Berapa buah mangga untuk nenek?",
+    "options": [],
+    "answer": "3",
+    "hint": "Bagi 12 mangga menjadi 4 kantong sama banyak.",
+    "explanation": "Seperempat dari 12 adalah 12 dibagi 4 = 3 buah mangga.",
+    "difficulty": 3
+  }
+]

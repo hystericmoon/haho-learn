@@ -1,0 +1,50 @@
+[
+  {
+    "id": "pai-B-01-q1",
+    "skill_id": "pai-B-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Asmaul Husna 'Al-Wahhab' menunjukkan bahwa Allah Maha ...",
+    "audio_text": "Asmaul Husna Al-Wahhab menunjukkan bahwa Allah Maha apa?",
+    "options": ["Pemberi Karunia", "Lupa", "Terbatas", "Lemah"],
+    "answer": "Pemberi Karunia",
+    "hint": "Allah memberi nikmat dan karunia tanpa pamrih kepada seluruh makhluk-Nya.",
+    "explanation": "Al-Wahhab berarti Allah Maha Pemberi Karunia kepada semua makhluk-Nya tanpa mengharap balasan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-01-q2",
+    "skill_id": "pai-B-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Temanmu menitipkan buku perpustakaan kepadamu agar dikembalikan besok. Sikap amanah yang tepat adalah ...",
+    "audio_text": "Temanmu menitipkan buku perpustakaan kepadamu agar dikembalikan besok. Sikap amanah yang tepat adalah?",
+    "options": [
+      "Menjaga buku dengan baik dan mengembalikannya tepat waktu",
+      "Mencoret-coret halaman buku tersebut",
+      "Menyembunyikannya di bawah meja",
+      "Membiarkannya basah kehujanan"
+    ],
+    "answer": "Menjaga buku dengan baik dan mengembalikannya tepat waktu",
+    "hint": "Amanah artinya dapat dipercaya dan bertanggung jawab atas titipan.",
+    "explanation": "Amanah adalah sikap bertanggung jawab menjaga kepercayaan dan titipan orang lain dengan sebaik-baiknya.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-01-q3",
+    "skill_id": "pai-B-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "match",
+    "prompt": "Pasangkan Asmaul Husna berikut dengan artinya!",
+    "audio_text": "Pasangkan Asmaul Husna berikut dengan artinya.",
+    "options": [
+      "Al-Alim=Maha Mengetahui",
+      "As-Sami=Maha Mendengar",
+      "Al-Basir=Maha Melihat"
+    ],
+    "answer": "Al-Alim=Maha Mengetahui|As-Sami=Maha Mendengar|Al-Basir=Maha Melihat",
+    "hint": "Al-Alim terkait ilmu, As-Sami terkait pendengaran, Al-Basir terkait penglihatan.",
+    "explanation": "Al-Alim artinya Maha Mengetahui, As-Sami Maha Mendengar, dan Al-Basir Maha Melihat.",
+    "difficulty": 2
+  }
+]

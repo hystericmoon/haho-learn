@@ -1,0 +1,58 @@
+[
+  {
+    "id": "eng-C-02-q1",
+    "skill_id": "eng-C-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "'Yesterday, Edo ... football with his friends at the field.' Pilih bentuk kata kerja lampau (past tense) yang tepat!",
+    "audio_text": "Yesterday, Edo played football with his friends. Choose the correct past tense verb.",
+    "options": ["played", "play", "playing", "will play"],
+    "answer": "played",
+    "hint": "Kata 'Yesterday' (kemarin) menunjukkan kejadian sudah berlalu, tambahkan akhiran -ed.",
+    "explanation": "Karena terjadi kemarin (yesterday), kata kerja beraturan 'play' berubah menjadi 'played'.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-02-q2",
+    "skill_id": "eng-C-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan kata kerja bentuk sekarang (V1) dengan bentuk lampaunya (V2)!",
+    "audio_text": "Match the present tense verbs with their past tense forms: Go, Eat, See.",
+    "options": [
+      "Go=Went",
+      "Eat=Ate",
+      "See=Saw"
+    ],
+    "answer": "Go=Went|Eat=Ate|See=Saw",
+    "hint": "Ketiganya adalah irregular verbs (kata kerja tak beraturan) yang sering dipakai sehari-hari.",
+    "explanation": "Bentuk lampau tak beraturan: go → went, eat → ate, dan see → saw.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-02-q3",
+    "skill_id": "eng-C-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "order",
+    "prompt": "Susun kata-kata ini menjadi kalimat rencana masa depan (future plan) yang benar!",
+    "audio_text": "Arrange the words into a future plan sentence: We will visit Bali next holiday.",
+    "options": ["visit", "We", "next holiday", "will", "Bali"],
+    "answer": "We,will,visit,Bali,next holiday",
+    "hint": "Subjek (We) + will + kata kerja dasar (visit) + tempat + waktu.",
+    "explanation": "Kalimat yang benar adalah: 'We will visit Bali next holiday' (Kami akan mengunjungi Bali liburan depan).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-02-q4",
+    "skill_id": "eng-C-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "'Mount Bromo is very cool and the sunrise looks ...' Kata sifat yang paling tepat untuk melengkapi deskripsi tersebut adalah ...",
+    "audio_text": "Mount Bromo is very cool and the sunrise looks beautiful.",
+    "options": ["beautiful", "hungry", "sleepy", "broken"],
+    "answer": "beautiful",
+    "hint": "Kata sifat yang menggambarkan pemandangan matahari terbit yang indah.",
+    "explanation": "'Beautiful' berarti indah, sangat tepat untuk mendeskripsikan pemandangan matahari terbit di Gunung Bromo.",
+    "difficulty": 1
+  }
+]

@@ -1,0 +1,157 @@
+{
+  "subject": "matematika",
+  "fase": "B",
+  "source": {
+    "cp": "046/H/KR/2025",
+    "book": "Matematika Kelas III & IV (SIBI, Kemendikbudristek 2022)"
+  },
+  "elements": [
+    {
+      "id": "mat-B-bilangan",
+      "name": "Bilangan",
+      "cp_text": "Peserta didik menunjukkan pemahaman dan intuisi bilangan pada bilangan cacah sampai 10.000, melakukan penjumlahan dan pengurangan bersusun sampai 1.000, perkalian dan pembagian sampai 100, serta memahami pecahan senilai dan desimal persepuluhan dan perseratusan.",
+      "topics": [
+        {
+          "id": "mat-B-bil-01",
+          "title": "Nilai Tempat & Penjumlahan Bersusun",
+          "kelas": 3,
+          "order": 1,
+          "skills": [
+            {
+              "id": "mat-B-bil-01-s1",
+              "desc": "Menentukan nilai tempat ratusan dan menjumlahkan bilangan sampai 1.000",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-B-bil-01.json"
+        },
+        {
+          "id": "mat-B-bil-02",
+          "title": "Pengurangan Bersusun Meminjam",
+          "kelas": 3,
+          "order": 2,
+          "skills": [
+            {
+              "id": "mat-B-bil-02-s1",
+              "desc": "Menghitung pengurangan bersusun dengan teknik meminjam sampai 1.000",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-B-bil-02.json"
+        },
+        {
+          "id": "mat-B-bil-03",
+          "title": "Perkalian & Pembagian Cacah",
+          "kelas": 3,
+          "order": 3,
+          "skills": [
+            {
+              "id": "mat-B-bil-03-s1",
+              "desc": "Menyelesaikan perkalian dan pembagian bilangan cacah sampai 100",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-B-bil-03.json"
+        },
+        {
+          "id": "mat-B-bil-04",
+          "title": "Pecahan Senilai & Desimal",
+          "kelas": 4,
+          "order": 4,
+          "skills": [
+            {
+              "id": "mat-B-bil-04-s1",
+              "desc": "Membandingkan pecahan, menemukan pecahan senilai, dan desimal persepuluhan",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-B-bil-04.json"
+        }
+      ]
+    },
+    {
+      "id": "mat-B-aljabar",
+      "name": "Aljabar",
+      "cp_text": "Peserta didik dapat mengisi nilai yang belum diketahui dalam sebuah kalimat matematika yang berkaitan dengan penjumlahan dan pengurangan, serta mengidentifikasi pola bilangan membesar dan mengecil.",
+      "topics": [
+        {
+          "id": "mat-B-alj-01",
+          "title": "Kalimat Matematika & Pola Bilangan",
+          "kelas": 4,
+          "order": 5,
+          "skills": [
+            {
+              "id": "mat-B-alj-01-s1",
+              "desc": "Menemukan bilangan hilang pada persamaan dan pola bilangan membesar/mengecil",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-B-alj-01.json"
+        }
+      ]
+    },
+    {
+      "id": "mat-B-pengukuran",
+      "name": "Pengukuran",
+      "cp_text": "Peserta didik dapat mengukur panjang dan berat benda menggunakan satuan baku, menentukan hubungan antar-satuan baku panjang (cm, m), mengukur waktu dan uang, serta luas dengan satuan tidak baku dan baku.",
+      "topics": [
+        {
+          "id": "mat-B-ukur-01",
+          "title": "Satuan Panjang, Waktu & Uang",
+          "kelas": 3,
+          "order": 6,
+          "skills": [
+            {
+              "id": "mat-B-ukur-01-s1",
+              "desc": "Mengonversi meter ke sentimeter, menghitung durasi jam, dan kembalian uang",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-B-ukur-01.json"
+        }
+      ]
+    },
+    {
+      "id": "mat-B-geometri",
+      "name": "Geometri",
+      "cp_text": "Peserta didik dapat mendeskripsikan ciri berbagai bentuk bangun datar (segiempat, segitiga, segibanyak) serta mengenal sudut siku-siku, lancip, dan tumpul.",
+      "topics": [
+        {
+          "id": "mat-B-geo-01",
+          "title": "Bangun Datar & Jenis Sudut",
+          "kelas": 4,
+          "order": 7,
+          "skills": [
+            {
+              "id": "mat-B-geo-01-s1",
+              "desc": "Mengidentifikasi sifat segiempat, segitiga, dan membedakan jenis sudut",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-B-geo-01.json"
+        }
+      ]
+    },
+    {
+      "id": "mat-B-data",
+      "name": "Analisis Data",
+      "cp_text": "Peserta didik dapat mengurutkan, membandingkan, menyajikan, menganalisis dan menginterpretasi data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang.",
+      "topics": [
+        {
+          "id": "mat-B-data-01",
+          "title": "Membaca Tabel & Diagram Batang",
+          "kelas": 4,
+          "order": 8,
+          "skills": [
+            {
+              "id": "mat-B-data-01-s1",
+              "desc": "Menghitung total, selisih, dan membandingkan data pada tabel atau diagram",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-B-data-01.json"
+        }
+      ]
+    }
+  ]
+}

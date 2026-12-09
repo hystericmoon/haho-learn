@@ -1,0 +1,32 @@
+{
+  "subject": "pai",
+  "fase": "B",
+  "source": {
+    "cp": "BKPDM 020/2026",
+    "book": "Pendidikan Agama Islam dan Budi Pekerti Kelas III & IV (SIBI, 2021-2022)"
+  },
+  "elements": [
+    {
+      "id": "pai-B-akidah",
+      "name": "Akidah & Akhlak Mulia",
+      "cp_text": "Peserta didik mengenal Asmaul Husna, memahami makna sifat wajib Rasul, serta menerapkan sikap amanah, jujur, dan saling menghormati dalam keberagaman sebagai wujud iman.",
+      "topics": [
+        {
+          "id": "pai-B-01",
+          "title": "Asmaul Husna & Sikap Amanah",
+          "kelas": 3,
+          "order": 1,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-B-01-s1",
+              "desc": "Mengenal makna Asmaul Husna dan meneladani sikap jujur serta amanah dalam keseharian",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-B-01.json"
+        }
+      ]
+    }
+  ]
+}

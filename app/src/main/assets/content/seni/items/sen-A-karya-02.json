@@ -1,0 +1,18 @@
+{
+  "id": "sen-A-karya-02",
+  "cp_ref": "046/H/KR/2025:sen-A-menciptakan",
+  "title": "Rumah Impian dari Bangun Datar",
+  "prompt": "Gambarlah rumah impianmu memakai bentuk segitiga untuk atap, persegi untuk dinding, dan lingkaran untuk matahari serta pohon!",
+  "audio_text": "Ayo menggambar rumah impian dari bangun datar! Gunakan segitiga untuk atap, persegi untuk dinding, dan lingkaran untuk matahari.",
+  "steps": [
+    "Gambar dinding kotak dan atap segitiga di tengah bingkai.",
+    "Tambahkan pintu, jendela, dan jalan kecil di halaman.",
+    "Hiasi langit dengan awan, matahari, dan pohon rindang!"
+  ],
+  "guide_type": "frame",
+  "reflection_prompts": [
+    "Bangun datar apa saja yang berhasil kamu gabungkan?",
+    "Siapa yang ingin kamu ajak berkunjung ke rumah impianmu?"
+  ],
+  "reflection_tags": ["Atap segitigaku keren", "Halamannya hijau", "Warnanya harmonis", "Bangga dengan karyaku"]
+}

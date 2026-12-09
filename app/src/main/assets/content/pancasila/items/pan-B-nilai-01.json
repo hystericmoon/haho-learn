@@ -1,0 +1,70 @@
+{
+  "id": "pan-B-nilai-01",
+  "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+  "title": "Musyawarah Pensi Kelas 4",
+  "closing_message": "Musyawarah menjadi indah saat setiap suara didengar dan keberagaman dirayakan bersama!",
+  "steps": [
+    {
+      "id": "pan-B-nilai-01-s1",
+      "scene": "classroom",
+      "characters": ["Aisyah", "Ketut", "Butet"],
+      "story": "Kelas 4 akan tampil di pentas seni sekolah. Ketut mengusulkan tari daerah Bali, Butet mengusulkan lagu daerah Batak, dan sebagian teman mengusulkan permainan angklung.",
+      "audio_text": "Kelas empat sedang bermusyawarah memilih penampilan pentas seni. Ada usulan tari Bali, lagu Batak, dan angklung. Bagaimana kamu membantu kelas memutuskan?",
+      "question": "Bagaimana cara terbaik menyikapi usulan yang berbeda-beda ini?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Mengusulkan penampilan kolaborasi lagu daerah diiringi angklung dan gerak tari",
+          "outcome": "Semua teman bertepuk tangan! Setiap budaya mendapat panggung dan semua ikut terlibat.",
+          "value_note": "Menggabungkan ide dalam musyawarah menunjukkan kreativitas sekaligus semangat Bhinneka Tunggal Ika.",
+          "sila": "Sila ke-3 & ke-4: Persatuan dan Musyawarah"
+        },
+        {
+          "id": "b",
+          "label": "Mendengarkan alasan tiap usulan dulu lalu pemungutan suara secara adil",
+          "outcome": "Musyawarah berjalan tertib tanpa ribut, dan semua sepakat mendukung hasil terbanyak.",
+          "value_note": "Menerima hasil musyawarah dengan lapang dada menjaga kekompakan kelas.",
+          "sila": "Sila ke-4: Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan"
+        },
+        {
+          "id": "c",
+          "label": "Memaksa hanya usulan kelompok sendiri yang boleh tampil",
+          "outcome": "Teman-teman lain jadi enggan ikut latihan karena merasa pendapatnya tidak dihargai.",
+          "value_note": "Dalam musyawarah, memaksakan kehendak justru melemahkan kerja sama. Mendengar dulu membuat keputusan jauh lebih kuat!",
+          "sila": "Refleksi Sila ke-4: Menghargai Pendapat Orang Lain"
+        }
+      ]
+    },
+    {
+      "id": "pan-B-nilai-01-s2",
+      "scene": "yard",
+      "characters": ["Dimas", "Nabila"],
+      "story": "Saat latihan hari Jumat, jadwal latihan hampir bersamaan dengan waktu ibadah sebagian teman di kelas.",
+      "audio_text": "Jadwal latihan pentas seni hampir bersamaan dengan waktu ibadah sebagian teman. Apa pilihanmu?",
+      "question": "Apa yang sebaiknya dilakukan kelas 4?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Menggeser jam latihan agar semua teman bisa beribadah dengan tenang",
+          "outcome": "Semua teman merasa dihormati dan datang latihan tepat waktu setelah beribadah.",
+          "value_note": "Memberi ruang dan waktu bagi teman untuk beribadah adalah wujud nyata toleransi.",
+          "sila": "Sila ke-1: Ketuhanan Yang Maha Esa"
+        },
+        {
+          "id": "b",
+          "label": "Membagi sesi latihan pagi dan sore supaya jadwal fleksibel",
+          "outcome": "Semua anak bisa memilih waktu yang nyaman tanpa mengganggu ibadah maupun belajar.",
+          "value_note": "Mencari jalan tengah yang adil menghargai kebutuhan setiap teman.",
+          "sila": "Sila ke-1 & ke-5: Toleransi dan Keadilan"
+        },
+        {
+          "id": "c",
+          "label": "Tetap latihan tanpa menunggu teman yang sedang beribadah",
+          "outcome": "Sebagian teman ketinggalan gerakan dan merasa kurang nyaman dengan kelompok.",
+          "value_note": "Menghormati waktu ibadah sesama membuat persahabatan kita jauh lebih harmonis.",
+          "sila": "Refleksi Sila ke-1: Toleransi Antarumat Beragama"
+        }
+      ]
+    }
+  ]
+}

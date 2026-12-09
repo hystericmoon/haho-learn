@@ -1,0 +1,67 @@
+[
+  {
+    "id": "mat-B-bil-03-q1",
+    "skill_id": "mat-B-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Ibu membuat 6 piring sate. Setiap piring berisi 8 tusuk sate. Berapa jumlah semua tusuk sate?",
+    "audio_text": "Ibu membuat enam piring sate. Setiap piring berisi delapan tusuk sate. Berapa jumlah semua tusuk sate?",
+    "options": ["48", "42", "54", "14"],
+    "answer": "48",
+    "hint": "Kalikan banyak piring dengan isi setiap piring: 6 × 8.",
+    "explanation": "6 × 8 = 48 tusuk sate.",
+    "difficulty": 1
+  },
+  {
+    "id": "mat-B-bil-03-q2",
+    "skill_id": "mat-B-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "prompt": "Hitunglah: 9 × 7 = ...",
+    "audio_text": "Berapa hasil dari sembilan dikali tujuh?",
+    "options": [],
+    "answer": "63",
+    "hint": "10 × 7 = 70, lalu kurangi 7 satu kali!",
+    "explanation": "9 × 7 = (10 × 7) - 7 = 70 - 7 = 63.",
+    "difficulty": 1
+  },
+  {
+    "id": "mat-B-bil-03-q3",
+    "skill_id": "mat-B-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Bu Guru Sari membagikan 56 pensil sama banyak kepada 8 kelompok. Berapa pensil tiap kelompok?",
+    "audio_text": "Bu Guru Sari membagikan lima puluh enam pensil sama banyak kepada delapan kelompok. Berapa pensil yang diterima tiap kelompok?",
+    "options": ["7", "6", "8", "9"],
+    "answer": "7",
+    "hint": "Cari bilangan yang jika dikali 8 hasilnya 56.",
+    "explanation": "56 ÷ 8 = 7 karena 7 × 8 = 56.",
+    "difficulty": 2
+  },
+  {
+    "id": "mat-B-bil-03-q4",
+    "skill_id": "mat-B-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "prompt": "Hitung pembagian: 84 ÷ 4 = ...",
+    "audio_text": "Berapa hasil dari delapan puluh empat dibagi empat?",
+    "options": [],
+    "answer": "21",
+    "hint": "Bagi 80 dengan 4, lalu bagi 4 dengan 4, kemudian jumlahkan.",
+    "explanation": "80 ÷ 4 = 20 dan 4 ÷ 4 = 1, jadi 84 ÷ 4 = 20 + 1 = 21.",
+    "difficulty": 2
+  },
+  {
+    "id": "mat-B-bil-03-q5",
+    "skill_id": "mat-B-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "match",
+    "prompt": "Pasangkan perkalian/pembagian di kiri dengan hasilnya di kanan!",
+    "audio_text": "Pasangkan operasi perkalian dan pembagian di kiri dengan hasil yang benar di kanan.",
+    "options": ["12 × 4=48", "72 ÷ 9=8", "15 × 6=90"],
+    "answer": "12 × 4=48|72 ÷ 9=8|15 × 6=90",
+    "hint": "Untuk 15 × 6, hitung (10 × 6) + (5 × 6).",
+    "explanation": "12 × 4 = 48, 72 ÷ 9 = 8, dan 15 × 6 = 90.",
+    "difficulty": 3
+  }
+]

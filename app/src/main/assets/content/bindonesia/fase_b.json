@@ -1,0 +1,52 @@
+{
+  "subject": "bindonesia",
+  "fase": "B",
+  "source": {
+    "cp": "046/H/KR/2025",
+    "book": "Bahasa Indonesia Kelas III & IV: Kawan Seiring & Lihat Sekitar (SIBI, 2022)"
+  },
+  "elements": [
+    {
+      "id": "ind-B-membaca",
+      "name": "Membaca & Memirsa",
+      "cp_text": "Peserta didik mampu memahami pesan dan informasi tentang kehidupan sehari-hari, teks narasi, dan puisi anak, serta memaknai kosakata baru dari teks yang dibaca atau dipirsa.",
+      "topics": [
+        {
+          "id": "ind-B-baca-01",
+          "title": "Pagi Ramai di Pasar Kampung",
+          "kelas": 3,
+          "order": 1,
+          "skills": [
+            {
+              "id": "ind-B-baca-01-s1",
+              "desc": "Menemukan tokoh, gagasan pokok, dan arti kosakata baru dari teks cerita",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/ind-B-baca-01.json"
+        }
+      ]
+    },
+    {
+      "id": "ind-B-menulis",
+      "name": "Kalimat & Imbuhan",
+      "cp_text": "Peserta didik mampu menulis kalimat dengan struktur S-P-O-K, menggunakan imbuhan me- dan ber- secara tepat, serta membedakan kalimat transitif dan intransitif.",
+      "topics": [
+        {
+          "id": "ind-B-tulis-01",
+          "title": "Kalimat S-P-O-K & Awalan me-",
+          "kelas": 4,
+          "order": 2,
+          "skills": [
+            {
+              "id": "ind-B-tulis-01-s1",
+              "desc": "Mengenali pola S-P-O-K dan penggunaan awalan me- dalam kalimat sehari-hari",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ind-B-tulis-01.json"
+        }
+      ]
+    }
+  ]
+}

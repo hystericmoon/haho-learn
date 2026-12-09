@@ -1,0 +1,67 @@
+[
+  {
+    "id": "mat-B-bil-02-q1",
+    "skill_id": "mat-B-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Hitung pengurangan bersusun: 524 - 168 = ...",
+    "audio_text": "Berapa hasil pengurangan lima ratus dua puluh empat dikurangi seratus enam puluh delapan?",
+    "options": ["356", "444", "366", "456"],
+    "answer": "356",
+    "hint": "4 tidak cukup dikurangi 8, pinjam 1 puluhan dari 2 puluhan (jadi 14 - 8).",
+    "explanation": "Satuan: 14-8=6. Puluhan: sisa 1, pinjam 1 ratusan -> 11-6=5. Ratusan: 4-1=3. Hasilnya 356.",
+    "difficulty": 2
+  },
+  {
+    "id": "mat-B-bil-02-q2",
+    "skill_id": "mat-B-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "prompt": "Pak Tani memanen 400 buah kelapa. Sebanyak 145 kelapa sudah dijual di pasar. Berapa sisa kelapa Pak Tani?",
+    "audio_text": "Pak Tani memanen empat ratus buah kelapa. Seratus empat puluh lima kelapa sudah dijual. Berapa sisa kelapa Pak Tani?",
+    "options": [],
+    "answer": "255",
+    "hint": "Ubah 400 menjadi 3 ratusan, 9 puluhan, dan 10 satuan saat meminjam.",
+    "explanation": "400 - 145: satuan 10-5=5, puluhan 9-4=5, ratusan 3-1=2. Sisa 255 kelapa.",
+    "difficulty": 3
+  },
+  {
+    "id": "mat-B-bil-02-q3",
+    "skill_id": "mat-B-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Hitung pengurangan bersusun: 731 - 284 = ...",
+    "audio_text": "Berapa hasil tujuh ratus tiga puluh satu dikurangi dua ratus delapan puluh empat?",
+    "options": ["447", "553", "457", "547"],
+    "answer": "447",
+    "hint": "Hati-hati! Setelah dipinjam, angka puluhan 3 berkurang 1 menjadi 2.",
+    "explanation": "Satuan: 11-4=7. Puluhan: 12-8=4. Ratusan: 6-2=4. Hasilnya 447.",
+    "difficulty": 2
+  },
+  {
+    "id": "mat-B-bil-02-q4",
+    "skill_id": "mat-B-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "prompt": "Hitunglah: 612 - 357 = ...",
+    "audio_text": "Berapa hasil enam ratus dua belas dikurangi tiga ratus lima puluh tujuh?",
+    "options": [],
+    "answer": "255",
+    "hint": "Pinjam dari puluhan: 12 - 7 = 5, lalu pinjam dari ratusan: 10 - 5 = 5.",
+    "explanation": "Satuan: 12-7=5. Puluhan: 10-5=5. Ratusan: 5-3=2. Hasilnya 255.",
+    "difficulty": 2
+  },
+  {
+    "id": "mat-B-bil-02-q5",
+    "skill_id": "mat-B-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "match",
+    "prompt": "Pasangkan setiap pengurangan dengan hasil yang tepat!",
+    "audio_text": "Pasangkan setiap soal pengurangan di kiri dengan jawaban yang benar di kanan.",
+    "options": ["300 - 125=175", "450 - 180=270", "510 - 245=265"],
+    "answer": "300 - 125=175|450 - 180=270|510 - 245=265",
+    "hint": "Cek angka satuannya dulu: 0-5 berakhir 5, 0-0 berakhir 0.",
+    "explanation": "300 - 125 = 175, 450 - 180 = 270, dan 510 - 245 = 265.",
+    "difficulty": 3
+  }
+]

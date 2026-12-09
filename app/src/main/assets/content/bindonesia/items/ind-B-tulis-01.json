@@ -1,0 +1,54 @@
+[
+  {
+    "id": "ind-B-tulis-01-q1",
+    "skill_id": "ind-B-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Pada kalimat \"Nabila menyiram bunga di halaman\", manakah yang merupakan OBJEK (O)?",
+    "audio_text": "Pada kalimat Nabila menyiram bunga di halaman, manakah yang merupakan objek?",
+    "options": ["bunga", "Nabila", "menyiram", "di halaman"],
+    "answer": "bunga",
+    "hint": "Subjek = Nabila, Predikat = menyiram, lalu apa yang disiram?",
+    "explanation": "Nabila (S) + menyiram (P) + bunga (O) + di halaman (K). Jadi objeknya adalah bunga.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-01-q2",
+    "skill_id": "ind-B-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Kata dasar \"sapu\" jika diberi awalan me- menjadi ...",
+    "audio_text": "Kata dasar sapu jika diberi awalan me menjadi kata apa?",
+    "options": ["menyapu", "mesapu", "mensapu", "mengsapu"],
+    "answer": "menyapu",
+    "hint": "Huruf 's' luluh ketika bertemu awalan me- (aturan KPTS).",
+    "explanation": "Kata dasar berawalan huruf 's' luluh menjadi 'ny', sehingga me- + sapu = menyapu.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-01-q3",
+    "skill_id": "ind-B-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Manakah kalimat INTRANSITIF (kalimat yang tidak memerlukan objek)?",
+    "audio_text": "Manakah contoh kalimat intransitif yang tidak memerlukan objek?",
+    "options": ["Adik tidur dengan pulas.", "Butet menggambar gunung.", "Ayah mencuci sepeda.", "Ibu memasak soto."],
+    "answer": "Adik tidur dengan pulas.",
+    "hint": "Cari kata kerja yang tidak dikenai benda (tidak bisa dijawab 'apa').",
+    "explanation": "\"Adik tidur dengan pulas\" hanya memiliki S-P-K tanpa objek, sehingga disebut kalimat intransitif.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-01-q4",
+    "skill_id": "ind-B-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "match",
+    "prompt": "Pasangkan kata dasar dengan bentuk awalan me- yang baku!",
+    "audio_text": "Pasangkan kata dasar tulis, potong, dan gambar dengan bentuk awalan me yang benar.",
+    "options": ["tulis=menulis", "potong=memotong", "gambar=menggambar"],
+    "answer": "tulis=menulis|potong=memotong|gambar=menggambar",
+    "hint": "Ingat huruf K, P, T, S luluh saat bertemu awalan me-.",
+    "explanation": "tulis -> menulis (t luluh), potong -> memotong (p luluh), gambar -> menggambar.",
+    "difficulty": 2
+  }
+]

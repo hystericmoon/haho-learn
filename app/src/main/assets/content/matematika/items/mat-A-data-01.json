@@ -1,0 +1,71 @@
+[
+  {
+    "id": "mat-A-data-01-q1",
+    "skill_id": "mat-A-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "mcq",
+    "prompt": "Lihat diagram buah kesukaan kelas 2. Buah apa yang paling banyak disukai?",
+    "audio_text": "Lihat diagram buah kesukaan. Mangga ada delapan, jeruk ada lima, pisang ada tujuh, apel ada empat. Buah apa yang paling banyak disukai?",
+    "options": ["Mangga", "Pisang", "Jeruk", "Apel"],
+    "answer": "Mangga",
+    "hint": "Cari batang yang paling tinggi pada gambar.",
+    "explanation": "Mangga memiliki batang tertinggi yaitu 8 siswa.",
+    "difficulty": 1,
+    "visual": { "kind": "bar_chart", "labels": ["Mangga", "Jeruk", "Pisang", "Apel"], "counts": [8, 5, 7, 4] }
+  },
+  {
+    "id": "mat-A-data-01-q2",
+    "skill_id": "mat-A-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "mcq",
+    "prompt": "Dari diagram yang sama, buah apa yang paling sedikit disukai?",
+    "audio_text": "Dari diagram buah tadi, buah apa yang paling sedikit disukai?",
+    "options": ["Apel", "Jeruk", "Pisang", "Mangga"],
+    "answer": "Apel",
+    "hint": "Cari batang yang paling pendek.",
+    "explanation": "Apel memiliki jumlah paling sedikit yaitu 4 siswa.",
+    "difficulty": 1,
+    "visual": { "kind": "bar_chart", "labels": ["Mangga", "Jeruk", "Pisang", "Apel"], "counts": [8, 5, 7, 4] }
+  },
+  {
+    "id": "mat-A-data-01-q3",
+    "skill_id": "mat-A-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "input",
+    "prompt": "Berapa selisih penyuka Mangga (8) dan penyuka Apel (4)?",
+    "audio_text": "Berapa selisih penyuka mangga delapan orang dan penyuka apel empat orang?",
+    "options": [],
+    "answer": "4",
+    "hint": "Selisih artinya angka besar dikurangi angka kecil.",
+    "explanation": "8 - 4 = 4 orang.",
+    "difficulty": 2,
+    "visual": { "kind": "bar_chart", "labels": ["Mangga", "Jeruk", "Pisang", "Apel"], "counts": [8, 5, 7, 4] }
+  },
+  {
+    "id": "mat-A-data-01-q4",
+    "skill_id": "mat-A-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "input",
+    "prompt": "Berapa jumlah penyuka Jeruk (5) ditambah penyuka Pisang (7)?",
+    "audio_text": "Berapa jumlah penyuka jeruk lima orang ditambah penyuka pisang tujuh orang?",
+    "options": [],
+    "answer": "12",
+    "hint": "Jumlahkan 5 + 7.",
+    "explanation": "5 + 7 = 12 siswa.",
+    "difficulty": 2,
+    "visual": { "kind": "bar_chart", "labels": ["Mangga", "Jeruk", "Pisang", "Apel"], "counts": [8, 5, 7, 4] }
+  },
+  {
+    "id": "mat-A-data-01-q5",
+    "skill_id": "mat-A-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "order",
+    "prompt": "Urutkan jumlah buah dari yang PALING SEDIKIT ke PALING BANYAK!",
+    "audio_text": "Urutkan angka empat, lima, tujuh, dan delapan dari yang paling sedikit ke paling banyak.",
+    "options": ["8", "5", "7", "4"],
+    "answer": "4,5,7,8",
+    "hint": "Mulai dari Apel (4), lalu Jeruk, Pisang, dan Mangga.",
+    "explanation": "Urutan dari paling sedikit adalah 4, 5, 7, 8.",
+    "difficulty": 2
+  }
+]

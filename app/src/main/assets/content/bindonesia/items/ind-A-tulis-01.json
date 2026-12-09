@@ -1,0 +1,54 @@
+[
+  {
+    "id": "ind-A-tulis-01-q1",
+    "skill_id": "ind-A-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Pemenggalan suku kata yang tepat untuk kata \"sepeda\" adalah ...",
+    "audio_text": "Bagaimana pemenggalan suku kata yang tepat untuk kata sepeda?",
+    "options": ["se - pe - da", "sep - ed - a", "se - peda", "s - epe - da"],
+    "answer": "se - pe - da",
+    "hint": "Ucapkan perlahan dengan tepuk tangan: se (tepuk) pe (tepuk) da (tepuk).",
+    "explanation": "Kata sepeda terdiri atas 3 suku kata: se - pe - da.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-01-q2",
+    "skill_id": "ind-A-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Tanda baca yang tepat untuk akhir kalimat: \"Siapa nama teman barumu___\"",
+    "audio_text": "Tanda baca apa yang tepat untuk akhir kalimat: Siapa nama teman barumu?",
+    "options": ["Tanda tanya (?)", "Tanda titik (.)", "Tanda koma (,)", "Tanda seru (!)"],
+    "answer": "Tanda tanya (?)",
+    "hint": "Kata \"Siapa\" digunakan untuk menanyakan orang.",
+    "explanation": "Kalimat tanya yang diawali kata Siapa selalu diakhiri tanda tanya (?).",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-01-q3",
+    "skill_id": "ind-A-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "order",
+    "prompt": "Susun kata-kata acak ini menjadi kalimat yang benar!",
+    "audio_text": "Susun kata membaca, Aisyah, buku, cerita menjadi kalimat yang benar.",
+    "options": ["membaca", "Aisyah", "cerita", "buku"],
+    "answer": "Aisyah,membaca,buku,cerita",
+    "hint": "Mulai dengan nama orang (Aisyah), lalu kata kerja (membaca).",
+    "explanation": "Susunan kalimat yang tepat adalah: Aisyah membaca buku cerita.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-01-q4",
+    "skill_id": "ind-A-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "match",
+    "prompt": "Pasangkan kata tanya dengan kegunaannya!",
+    "audio_text": "Pasangkan kata tanya Siapa, Di mana, dan Kapan dengan kegunaannya.",
+    "options": ["Siapa=Menanyakan orang", "Di mana=Menanyakan tempat", "Kapan=Menanyakan waktu"],
+    "answer": "Siapa=Menanyakan orang|Di mana=Menanyakan tempat|Kapan=Menanyakan waktu",
+    "hint": "Ingat: Di mana selalu menunjuk lokasi/tempat.",
+    "explanation": "Siapa untuk orang, Di mana untuk tempat, dan Kapan untuk waktu.",
+    "difficulty": 2
+  }
+]

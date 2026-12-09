@@ -1,0 +1,67 @@
+[
+  {
+    "id": "mat-C-bil-01-q1",
+    "skill_id": "mat-C-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Berapakah KPK (Kelipatan Persekutuan Terkecil) dari 6 dan 8?",
+    "audio_text": "Berapakah kelipatan persekutuan terkecil atau KPK dari enam dan delapan?",
+    "options": ["24", "48", "12", "2"],
+    "answer": "24",
+    "hint": "Tuliskan kelipatan 6 (6, 12, 18, 24) dan kelipatan 8 (8, 16, 24).",
+    "explanation": "Kelipatan 6 = 6, 12, 18, 24... Kelipatan 8 = 8, 16, 24... Jadi KPK(6, 8) = 24.",
+    "difficulty": 1
+  },
+  {
+    "id": "mat-C-bil-01-q2",
+    "skill_id": "mat-C-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Berapakah FPB (Faktor Persekutuan Terbesar) dari 18 dan 24?",
+    "audio_text": "Berapakah faktor persekutuan terbesar atau FPB dari delapan belas dan dua puluh empat?",
+    "options": [],
+    "answer": "6",
+    "hint": "Cari bilangan terbesar yang bisa membagi habis 18 dan 24 sekaligus.",
+    "explanation": "Faktor 18 = 1, 2, 3, 6, 9, 18. Faktor 24 = 1, 2, 3, 4, 6, 8, 12, 24. Jadi FPB(18, 24) = 6.",
+    "difficulty": 2
+  },
+  {
+    "id": "mat-C-bil-01-q3",
+    "skill_id": "mat-C-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitung operasi campuran: 25 + 12 × 4 = ...",
+    "audio_text": "Berapa hasil dari dua puluh lima ditambah dua belas dikali empat?",
+    "options": ["73", "148", "68", "41"],
+    "answer": "73",
+    "hint": "Kerjakan perkalian terlebih dahulu sebelum penjumlahan!",
+    "explanation": "Kerjakan perkalian dulu: 12 × 4 = 48. Lalu 25 + 48 = 73.",
+    "difficulty": 2
+  },
+  {
+    "id": "mat-C-bil-01-q4",
+    "skill_id": "mat-C-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Lampu taman A menyala tiap 4 menit dan lampu B tiap 6 menit. Jika menyala bersamaan pukul 18.00, berapa menit lagi keduanya menyala bersamaan?",
+    "audio_text": "Lampu A menyala tiap empat menit dan lampu B tiap enam menit. Berapa menit lagi keduanya menyala bersamaan?",
+    "options": [],
+    "answer": "12",
+    "hint": "Cari KPK dari 4 dan 6.",
+    "explanation": "KPK dari 4 dan 6 adalah 12, jadi keduanya menyala bersama lagi 12 menit kemudian.",
+    "difficulty": 2
+  },
+  {
+    "id": "mat-C-bil-01-q5",
+    "skill_id": "mat-C-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Hitung operasi campuran: (120 - 45) ÷ 5 = ...",
+    "audio_text": "Berapa hasil dari seratus dua puluh dikurangi empat puluh lima di dalam kurung, lalu dibagi lima?",
+    "options": [],
+    "answer": "15",
+    "hint": "Kerjakan operasi di dalam tanda kurung terlebih dahulu.",
+    "explanation": "120 - 45 = 75, lalu 75 ÷ 5 = 15.",
+    "difficulty": 2
+  }
+]

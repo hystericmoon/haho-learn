@@ -1,0 +1,52 @@
+{
+  "subject": "pancasila",
+  "fase": "B",
+  "source": {
+    "cp": "046/H/KR/2025",
+    "book": "Pendidikan Pancasila Kelas III & IV (SIBI, Kemendikbudristek 2023)"
+  },
+  "elements": [
+    {
+      "id": "pan-B-uud",
+      "name": "Aturan, Hak & Kewajiban",
+      "cp_text": "Peserta didik mengidentifikasi dan melaksanakan aturan di sekolah dan lingkungan tempat tinggal, serta memahami hak dan kewajiban sebagai anggota keluarga dan warga sekolah.",
+      "topics": [
+        {
+          "id": "pan-B-aturan-01",
+          "title": "Hak, Kewajiban & Makna Sila",
+          "kelas": 3,
+          "order": 1,
+          "skills": [
+            {
+              "id": "pan-B-aturan-01-s1",
+              "desc": "Membedakan hak dan kewajiban di sekolah serta makna simbol Pancasila",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pan-B-aturan-01.json"
+        }
+      ]
+    },
+    {
+      "id": "pan-B-bhinneka",
+      "name": "Cerita Musyawarah & Toleransi",
+      "cp_text": "Peserta didik membedakan dan menghargai identitas diri, keluarga, dan teman-temannya sesuai budaya, suku bangsa, dan bahasa serta bermusyawarah dengan tertib.",
+      "topics": [
+        {
+          "id": "pan-B-nilai-01",
+          "title": "Musyawarah Pensi Kelas 4",
+          "kelas": 4,
+          "order": 2,
+          "skills": [
+            {
+              "id": "pan-B-nilai-01-s1",
+              "desc": "Mengambil keputusan bersama dan menghargai keragaman budaya teman",
+              "activity_type": "scenario"
+            }
+          ],
+          "items_file": "items/pan-B-nilai-01.json"
+        }
+      ]
+    }
+  ]
+}

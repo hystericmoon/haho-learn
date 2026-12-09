@@ -1,0 +1,67 @@
+[
+  {
+    "id": "mat-C-ukur-01-q1",
+    "skill_id": "mat-C-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "input",
+    "prompt": "Sebuah papan tulis berbentuk persegi panjang berukuran panjang 12 cm dan lebar 8 cm pada denah. Berapa kelilingnya (cm)?",
+    "audio_text": "Sebuah persegi panjang memiliki panjang dua belas sentimeter dan lebar delapan sentimeter. Berapa kelilingnya?",
+    "options": [],
+    "answer": "40",
+    "hint": "Keliling persegi panjang = 2 × (panjang + lebar).",
+    "explanation": "Keliling = 2 × (12 + 8) = 2 × 20 = 40 cm.",
+    "difficulty": 1
+  },
+  {
+    "id": "mat-C-ukur-01-q2",
+    "skill_id": "mat-C-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Sebuah segitiga memiliki alas 10 cm dan tinggi 6 cm. Berapakah luas segitiga tersebut?",
+    "audio_text": "Sebuah segitiga memiliki alas sepuluh sentimeter dan tinggi enam sentimeter. Berapa luas segitiga itu?",
+    "options": ["30 cm²", "60 cm²", "16 cm²", "32 cm²"],
+    "answer": "30 cm²",
+    "hint": "Jangan lupa dibagi 2! Luas segitiga = 1/2 × alas × tinggi.",
+    "explanation": "Luas segitiga = 1/2 × 10 × 6 = 30 cm².",
+    "difficulty": 2
+  },
+  {
+    "id": "mat-C-ukur-01-q3",
+    "skill_id": "mat-C-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "input",
+    "prompt": "Jumlah ketiga sudut dalam segitiga selalu 180°. Jika dua sudutnya 50° dan 60°, berapa besar sudut ketiga (derajat)?",
+    "audio_text": "Jumlah ketiga sudut segitiga adalah seratus delapan puluh derajat. Jika dua sudutnya lima puluh dan enam puluh derajat, berapa sudut ketiganya?",
+    "options": [],
+    "answer": "70",
+    "hint": "Kurangkan 180 dengan jumlah (50 + 60).",
+    "explanation": "180 - (50 + 60) = 180 - 110 = 70 derajat.",
+    "difficulty": 2
+  },
+  {
+    "id": "mat-C-ukur-01-q4",
+    "skill_id": "mat-C-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Sebuah kebun persegi memiliki keliling 36 m. Berapa luas kebun tersebut?",
+    "audio_text": "Sebuah kebun berbentuk persegi memiliki keliling tiga puluh enam meter. Berapa meter persegi luasnya?",
+    "options": ["81 m²", "36 m²", "144 m²", "72 m²"],
+    "answer": "81 m²",
+    "hint": "Cari panjang sisi dulu: keliling dibagi 4 (36 ÷ 4 = 9 m), lalu kalikan sisi × sisi.",
+    "explanation": "Sisi = 36 ÷ 4 = 9 m. Luas = 9 × 9 = 81 m².",
+    "difficulty": 3
+  },
+  {
+    "id": "mat-C-ukur-01-q5",
+    "skill_id": "mat-C-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "input",
+    "prompt": "Sebuah jajar genjang memiliki alas 14 cm dan tinggi 5 cm. Berapa luasnya (cm²)?",
+    "audio_text": "Sebuah jajar genjang memiliki alas empat belas sentimeter dan tinggi lima sentimeter. Berapa luasnya?",
+    "options": [],
+    "answer": "70",
+    "hint": "Luas jajar genjang = alas × tinggi.",
+    "explanation": "Luas = 14 × 5 = 70 cm².",
+    "difficulty": 2
+  }
+]

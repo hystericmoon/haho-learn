@@ -1,0 +1,54 @@
+[
+  {
+    "id": "pan-C-fakta-01-q1",
+    "skill_id": "pan-C-fakta-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Tanggal berapakah yang diperingati bangsa Indonesia sebagai Hari Lahir Pancasila?",
+    "audio_text": "Tanggal berapakah yang diperingati sebagai Hari Lahir Pancasila?",
+    "options": ["1 Juni", "17 Agustus", "28 Oktober", "10 November"],
+    "answer": "1 Juni",
+    "hint": "Pada 1 Juni 1945, Ir. Soekarno menyampaikan pidato tentang dasar negara Pancasila di sidang BPUPKI.",
+    "explanation": "Hari Lahir Pancasila diperingati setiap 1 Juni berdasarkan pidato Bung Karno tanggal 1 Juni 1945.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-fakta-01-q2",
+    "skill_id": "pan-C-fakta-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "match",
+    "prompt": "Pasangkan contoh perilaku dengan jenis normanya di masyarakat!",
+    "audio_text": "Pasangkan setiap contoh perilaku dengan norma kesopanan, norma hukum, dan norma kesusilaan.",
+    "options": ["Mengucapkan salam pada orang tua=Norma kesopanan", "Memakai helm saat naik motor=Norma hukum", "Berkata jujur dari hati nurani=Norma kesusilaan"],
+    "answer": "Mengucapkan salam pada orang tua=Norma kesopanan|Memakai helm saat naik motor=Norma hukum|Berkata jujur dari hati nurani=Norma kesusilaan",
+    "hint": "Norma hukum dibuat oleh negara dan bersifat tegas (seperti aturan lalu lintas).",
+    "explanation": "Salam = kesopanan, memakai helm = hukum, dan kejujuran dari hati nurani = kesusilaan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-fakta-01-q3",
+    "skill_id": "pan-C-fakta-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Lembaga yang dibentuk pada tahun 1945 untuk merumuskan dasar negara Indonesia adalah ...",
+    "audio_text": "Apa nama badan yang merumuskan dasar negara Indonesia pada tahun seribu sembilan ratus empat puluh lima?",
+    "options": ["BPUPKI", "PBB", "ASEAN", "KPK"],
+    "answer": "BPUPKI",
+    "hint": "Singkatan dari Badan Penyelidik Usaha-Usaha Persiapan Kemerdekaan Indonesia.",
+    "explanation": "BPUPKI menyelenggarakan sidang perumusan dasar negara Pancasila pada Mei–Juni 1945.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-fakta-01-q4",
+    "skill_id": "pan-C-fakta-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Rumah adat \"Rumah Gadang\" berasal dari provinsi ...",
+    "audio_text": "Rumah adat Rumah Gadang berasal dari provinsi mana?",
+    "options": ["Sumatera Barat", "Jawa Tengah", "Bali", "Papua"],
+    "answer": "Sumatera Barat",
+    "hint": "Atapnya melengkung runcing khas masyarakat Minangkabau.",
+    "explanation": "Rumah Gadang adalah rumah adat masyarakat Minangkabau dari Provinsi Sumatera Barat.",
+    "difficulty": 1
+  }
+]

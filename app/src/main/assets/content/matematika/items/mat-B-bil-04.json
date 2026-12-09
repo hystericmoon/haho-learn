@@ -1,0 +1,70 @@
+[
+  {
+    "id": "mat-B-bil-04-q1",
+    "skill_id": "mat-B-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Lihat dua pita pecahan di atas (2/4 dan 1/2). Manakah pecahan yang senilai dengan 1/2?",
+    "audio_text": "Lihat dua pita pecahan di layar. Pecahan manakah yang senilai dengan setengah?",
+    "options": ["2/4", "2/3", "1/4", "3/4"],
+    "answer": "2/4",
+    "hint": "Kalikan pembilang dan penyebut 1/2 dengan angka 2.",
+    "explanation": "1/2 = (1×2)/(2×2) = 2/4. Kedua pita memiliki panjang bagian berwarna yang sama.",
+    "difficulty": 1,
+    "visual": { "kind": "fraction_bar", "numerator": 1, "denominator": 2, "second_numerator": 2, "second_denominator": 4 }
+  },
+  {
+    "id": "mat-B-bil-04-q2",
+    "skill_id": "mat-B-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Pecahan manakah yang senilai dengan 2/3?",
+    "audio_text": "Pecahan manakah yang senilai dengan dua per tiga?",
+    "options": ["6/9", "4/9", "6/6", "3/6"],
+    "answer": "6/9",
+    "hint": "Kalikan pembilang dan penyebut dengan angka yang sama, misalnya 3.",
+    "explanation": "(2 × 3) / (3 × 3) = 6/9, sehingga 2/3 senilai dengan 6/9.",
+    "difficulty": 2,
+    "visual": { "kind": "fraction_bar", "numerator": 2, "denominator": 3, "second_numerator": 6, "second_denominator": 9 }
+  },
+  {
+    "id": "mat-B-bil-04-q3",
+    "skill_id": "mat-B-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Bentuk desimal dari pecahan 7/10 adalah ...",
+    "audio_text": "Berapa bentuk desimal dari pecahan tujuh per sepuluh?",
+    "options": ["0,7", "7,0", "0,07", "1,7"],
+    "answer": "0,7",
+    "hint": "Persepuluhan memiliki 1 angka di belakang koma.",
+    "explanation": "7/10 dibaca tujuh persepuluh dan ditulis dalam desimal sebagai 0,7.",
+    "difficulty": 1,
+    "visual": { "kind": "fraction_bar", "numerator": 7, "denominator": 10 }
+  },
+  {
+    "id": "mat-B-bil-04-q4",
+    "skill_id": "mat-B-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Bentuk persen dari pecahan 35/100 adalah ...",
+    "audio_text": "Berapa bentuk persen dari pecahan tiga puluh lima per seratus?",
+    "options": ["35%", "3,5%", "350%", "65%"],
+    "answer": "35%",
+    "hint": "Persen artinya perseratus (%).",
+    "explanation": "Karena persen berarti perseratus, maka 35/100 = 35%.",
+    "difficulty": 2
+  },
+  {
+    "id": "mat-B-bil-04-q5",
+    "skill_id": "mat-B-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "order",
+    "prompt": "Urutkan pecahan berpenyebut sama ini dari yang TERKECIL ke TERBESAR!",
+    "audio_text": "Urutkan pecahan lima per delapan, dua per delapan, tujuh per delapan, dan tiga per delapan dari yang terkecil ke terbesar.",
+    "options": ["5/8", "2/8", "7/8", "3/8"],
+    "answer": "2/8,3/8,5/8,7/8",
+    "hint": "Karena angka bawahnya semua 8, cukup urutkan angka atasnya (pembilang).",
+    "explanation": "2 < 3 < 5 < 7, jadi urutannya adalah 2/8, 3/8, 5/8, 7/8.",
+    "difficulty": 2
+  }
+]

@@ -1,0 +1,69 @@
+[
+  {
+    "id": "mat-B-ukur-01-q1",
+    "skill_id": "mat-B-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "prompt": "Panjang tali pramuka adalah 3 meter 45 cm. Berapa panjangnya dalam satuan sentimeter (cm)?",
+    "audio_text": "Panjang tali pramuka adalah tiga meter empat puluh lima sentimeter. Berapa sentimeter seluruhnya?",
+    "options": ["345 cm", "3045 cm", "48 cm", "354 cm"],
+    "answer": "345 cm",
+    "hint": "Ingat: 1 meter = 100 cm, jadi 3 meter = 300 cm.",
+    "explanation": "3 m = 300 cm, lalu ditambah 45 cm = 345 cm.",
+    "difficulty": 1
+  },
+  {
+    "id": "mat-B-ukur-01-q2",
+    "skill_id": "mat-B-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "prompt": "Dimas mulai belajar pukul 08.15 dan selesai pukul 09.45. Berapa lama Dimas belajar?",
+    "audio_text": "Dimas mulai belajar pukul delapan lewat lima belas menit dan selesai pukul sembilan lewat empat puluh lima menit. Berapa lama Dimas belajar?",
+    "options": ["1 jam 30 menit", "1 jam 15 menit", "2 jam 30 menit", "45 menit"],
+    "answer": "1 jam 30 menit",
+    "hint": "Dari 08.15 ke 09.15 adalah 1 jam, lalu dari 09.15 ke 09.45 tambah berapa menit?",
+    "explanation": "08.15 ke 09.15 = 1 jam. 09.15 ke 09.45 = 30 menit. Total 1 jam 30 menit.",
+    "difficulty": 2,
+    "visual": { "kind": "clock", "hour": 8, "minute": 15 }
+  },
+  {
+    "id": "mat-B-ukur-01-q3",
+    "skill_id": "mat-B-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "input",
+    "prompt": "Nabila membeli es cendol seharga Rp6.500 dengan uang Rp5.000 + Rp2.000 + Rp1.000. Berapa uang kembaliannya (rupiah)?",
+    "audio_text": "Nabila membayar dengan uang lima ribu, dua ribu, dan seribu rupiah untuk membeli es cendol seharga enam ribu lima ratus rupiah. Berapa kembaliannya?",
+    "options": [],
+    "answer": "1500",
+    "hint": "Hitung dulu total uang Nabila: 5.000 + 2.000 + 1.000 = 8.000.",
+    "explanation": "Total uang = 8.000. Kembalian = 8.000 - 6.500 = 1.500 rupiah.",
+    "difficulty": 2,
+    "visual": { "kind": "coins", "values": [5000, 2000, 1000] }
+  },
+  {
+    "id": "mat-B-ukur-01-q4",
+    "skill_id": "mat-B-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "input",
+    "prompt": "Berat 1 kantong beras adalah 2 kg 500 gram. Berapa beratnya dalam satuan gram?",
+    "audio_text": "Berat satu kantong beras adalah dua kilogram lima ratus gram. Berapa gram seluruhnya?",
+    "options": [],
+    "answer": "2500",
+    "hint": "1 kilogram = 1.000 gram.",
+    "explanation": "2 kg = 2.000 gram, ditambah 500 gram = 2.500 gram.",
+    "difficulty": 2
+  },
+  {
+    "id": "mat-B-ukur-01-q5",
+    "skill_id": "mat-B-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "prompt": "Sebuah ubin persegi panjang terdiri dari 4 baris dan 6 kolom persegi satuan. Berapa luas ubin itu?",
+    "audio_text": "Sebuah ubin persegi panjang terdiri dari empat baris dan enam kolom persegi satuan. Berapa luas ubin tersebut?",
+    "options": ["24 persegi satuan", "10 persegi satuan", "20 persegi satuan", "12 persegi satuan"],
+    "answer": "24 persegi satuan",
+    "hint": "Kalikan jumlah baris dengan jumlah kolom: 4 × 6.",
+    "explanation": "Luas = 4 × 6 = 24 persegi satuan.",
+    "difficulty": 2
+  }
+]

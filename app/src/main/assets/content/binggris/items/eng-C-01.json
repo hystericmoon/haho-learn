@@ -1,0 +1,77 @@
+{
+  "id": "eng-C-01",
+  "skill_id": "eng-C-01-s1",
+  "cp_ref": "046/H/KR/2025:eng-C-membaca",
+  "title": "A Trip to Yogyakarta",
+  "scene": "market",
+  "audio_text": "Last Sunday, Sari and her family went to Yogyakarta by train. The journey was comfortable and fun. In the morning, they visited a traditional batik museum and saw colorful patterns. At noon, they ate warm gudeg together. Before going home, Sari bought a small wooden angklung souvenir for her best friend.",
+  "paragraphs": [
+    "Last Sunday, Sari and her family went to Yogyakarta by train. The journey was comfortable and fun.",
+    "In the morning, they visited a traditional batik museum and saw colorful patterns on cloth.",
+    "At noon, they ate warm gudeg together. Before going home, Sari bought a small souvenir for her best friend."
+  ],
+  "vocabulary": [
+    {
+      "word": "journey",
+      "meaning": "perjalanan (dari satu tempat ke tempat lain)"
+    },
+    {
+      "word": "visited",
+      "meaning": "mengunjungi (bentuk lampau dari visit)"
+    },
+    {
+      "word": "patterns",
+      "meaning": "pola atau motif gambar (seperti motif batik)"
+    },
+    {
+      "word": "souvenir",
+      "meaning": "cenderamata atau oleh-oleh khas daerah"
+    }
+  ],
+  "questions": [
+    {
+      "id": "eng-C-01-q1",
+      "skill_id": "eng-C-01-s1",
+      "cp_ref": "046/H/KR/2025:eng-C-membaca",
+      "type": "mcq",
+      "prompt": "How did Sari and her family travel to Yogyakarta?",
+      "audio_text": "How did Sari and her family travel to Yogyakarta?",
+      "options": ["By train", "By ship", "By bicycle", "By helicopter"],
+      "answer": "By train",
+      "hint": "Look at the first sentence of the story.",
+      "explanation": "Kalimat pertama menyebutkan: 'Sari and her family went to Yogyakarta by train' (naik kereta api).",
+      "difficulty": 1
+    },
+    {
+      "id": "eng-C-01-q2",
+      "skill_id": "eng-C-01-s1",
+      "cp_ref": "046/H/KR/2025:eng-C-membaca",
+      "type": "mcq",
+      "prompt": "What did Sari see at the traditional batik museum?",
+      "audio_text": "What did Sari see at the traditional batik museum?",
+      "options": [
+        "Colorful patterns on cloth",
+        "Tall snow mountains",
+        "Wild lions and zebras",
+        "Space rockets"
+      ],
+      "answer": "Colorful patterns on cloth",
+      "hint": "Check the second paragraph about the morning visit.",
+      "explanation": "Di museum batik, Sari melihat motif kain berwarna-warni ('colorful patterns on cloth').",
+      "difficulty": 1
+    },
+    {
+      "id": "eng-C-01-q3",
+      "skill_id": "eng-C-01-s1",
+      "cp_ref": "046/H/KR/2025:eng-C-membaca",
+      "type": "mcq",
+      "prompt": "Who did Sari buy the souvenir for?",
+      "audio_text": "Who did Sari buy the souvenir for?",
+      "options": ["Her best friend", "The train driver", "A museum guard", "Her neighbor's cat"],
+      "answer": "Her best friend",
+      "hint": "Read the last sentence carefully.",
+      "explanation": "Sari membeli oleh-oleh kecil untuk sahabatnya ('for her best friend').",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,977 @@
+package com.example.ui.screens
+
+import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.safeDrawing
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.layout.windowInsetsPadding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.ArrowBack
+import androidx.compose.material.icons.automirrored.rounded.Backspace
+import androidx.compose.material.icons.automirrored.rounded.VolumeUp
+import androidx.compose.material.icons.rounded.AutoAwesome
+import androidx.compose.material.icons.rounded.Check
+import androidx.compose.material.icons.rounded.Home
+import androidx.compose.material.icons.rounded.Lightbulb
+import androidx.compose.material.icons.rounded.Refresh
+import androidx.compose.material.icons.rounded.Star
+import androidx.compose.material.icons.rounded.StarOutline
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.dp
+import com.example.R
+import com.example.data.model.PracticeItem
+import com.example.ui.PracticeUiState
+import com.example.ui.components.HahoButton
+import com.example.ui.components.HahoFeedbackSheet
+import com.example.ui.components.HahoIconButton
+import com.example.ui.components.HahoProgressBar
+import com.example.ui.components.HahoStickerBadge
+import com.example.ui.components.HahoTile
+import com.example.ui.components.KomoMascot
+import com.example.ui.components.KomoPose
+import com.example.ui.components.MathVisualCard
+import com.example.ui.components.notebookDotBackground
+import com.example.ui.theme.FeedbackCorrectBg
+import com.example.ui.theme.FeedbackRetryBg
+import com.example.ui.theme.HahoTokens
+import com.example.ui.theme.InkPurple
+import com.example.ui.theme.InkPurpleMuted
+import com.example.ui.theme.KomoGreen
+import com.example.ui.theme.KomoOrange
+import com.example.ui.theme.PaperWarm
+import com.example.ui.theme.PastelButter
+import com.example.ui.theme.PastelLilac
+import com.example.ui.theme.PastelMint
+import com.example.ui.theme.PastelPeach
+import com.example.ui.theme.PastelPink
+import com.example.ui.theme.PastelSky
+import com.example.ui.theme.SunYellow
+import com.example.ui.theme.SurfaceWhite
+
+@Composable
+fun PracticeScreen(
+    state: PracticeUiState,
+    onExit: () -> Unit,
+    onSpeakPrompt: () -> Unit,
+    onToggleHint: () -> Unit,
+    onSelectMcq: (String) -> Unit,
+    onAppendInput: (String) -> Unit,
+    onBackspaceInput: () -> Unit,
+    onClearInput: () -> Unit,
+    onToggleOrder: (String) -> Unit,
+    onResetOrder: () -> Unit,
+    onSelectMatchLeft: (String) -> Unit,
+    onSelectMatchRight: (String) -> Unit,
+    onSubmit: () -> Unit,
+    onContinue: () -> Unit,
+    onReplay: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    BackHandler(onBack = onExit)
+
+    if (state.isSessionComplete) {
+        SessionCompleteView(
+            state = state,
+            onBackHome = onExit,
+            onReplay = onReplay,
+            modifier = modifier
+        )
+        return
+    }
+
+    val item = state.currentItem ?: return
+    val isLastItem = state.currentIndex == state.items.lastIndex
+    val progressRatio = if (state.items.isNotEmpty()) {
+        (state.currentIndex + if (state.isSubmitted) 1 else 0).toFloat() / state.items.size
+    } else 0f
+
+    BoxWithConstraints(
+        modifier = modifier
+            .fillMaxSize()
+            .notebookDotBackground()
+            .windowInsetsPadding(WindowInsets.safeDrawing)
+    ) {
+        val isWide = maxWidth >= 680.dp
+        val padH = if (isWide) 20.dp else 14.dp
+
+        Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(horizontal = padH, vertical = 12.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp)
+        ) {
+            // Top Navigation & Progress Bar
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(10.dp)
+            ) {
+                HahoIconButton(
+                    icon = Icons.AutoMirrored.Rounded.ArrowBack,
+                    contentDescription = stringResource(R.string.cd_back),
+                    onClick = onExit,
+                    fillColor = SurfaceWhite,
+                    modifier = Modifier.testTag("practice_back_button")
+                )
+
+                Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        Text(
+                            text = state.topic?.title.orEmpty(),
+                            style = MaterialTheme.typography.titleMedium,
+                            color = InkPurple,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
+                            modifier = Modifier.weight(1f, fill = false)
+                        )
+                        if (isWide || state.isRetryItem) {
+                            HahoStickerBadge(
+                                text = if (state.isRetryItem) "Ulangi" else state.elementName,
+                                fillColor = if (state.isRetryItem) PastelPeach else PastelSky
+                            )
+                        }
+                    }
+                    HahoProgressBar(
+                        progress = progressRatio,
+                        fillColor = KomoGreen,
+                        height = 16.dp,
+                        label = "${state.currentIndex + 1}/${state.items.size}"
+                    )
+                }
+
+                if (state.fase == "A" && isWide) {
+                    HahoButton(
+                        text = stringResource(R.string.practice_listen),
+                        onClick = onSpeakPrompt,
+                        fillColor = SunYellow,
+                        leadingIcon = Icons.AutoMirrored.Rounded.VolumeUp,
+                        shadowSize = HahoTokens.ShadowSmall,
+                        contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
+                        modifier = Modifier.testTag("practice_audio_button")
+                    )
+                } else {
+                    HahoIconButton(
+                        icon = Icons.AutoMirrored.Rounded.VolumeUp,
+                        contentDescription = stringResource(R.string.cd_listen_audio),
+                        onClick = onSpeakPrompt,
+                        fillColor = SunYellow,
+                        modifier = Modifier.testTag("practice_audio_button")
+                    )
+                }
+
+                HahoIconButton(
+                    icon = Icons.Rounded.Lightbulb,
+                    contentDescription = stringResource(R.string.cd_hint),
+                    onClick = onToggleHint,
+                    fillColor = if (state.showHint) PastelPeach else PastelButter,
+                    modifier = Modifier.testTag("practice_hint_button")
+                )
+            }
+
+            // Main Content Area (Landscape 2-pane on tablet, single scroll on phone)
+            Box(modifier = Modifier.weight(1f)) {
+                val isLandscapeSplit = isWide
+
+            if (isLandscapeSplit) {
+                Row(
+                    modifier = Modifier.fillMaxSize(),
+                    horizontalArrangement = Arrangement.spacedBy(20.dp)
+                ) {
+                    QuestionStagePane(
+                        item = item,
+                        showHint = state.showHint,
+                        modifier = Modifier
+                            .weight(0.50f)
+                            .verticalScroll(rememberScrollState())
+                    )
+                    AnswerInteractionPane(
+                        state = state,
+                        item = item,
+                        onSelectMcq = onSelectMcq,
+                        onAppendInput = onAppendInput,
+                        onBackspaceInput = onBackspaceInput,
+                        onClearInput = onClearInput,
+                        onToggleOrder = onToggleOrder,
+                        onResetOrder = onResetOrder,
+                        onSelectMatchLeft = onSelectMatchLeft,
+                        onSelectMatchRight = onSelectMatchRight,
+                        onSubmit = onSubmit,
+                        modifier = Modifier
+                            .weight(0.50f)
+                            .verticalScroll(rememberScrollState())
+                    )
+                }
+            } else {
+                Column(
+                    modifier = Modifier
+                        .fillMaxSize()
+                        .verticalScroll(rememberScrollState()),
+                    verticalArrangement = Arrangement.spacedBy(16.dp)
+                ) {
+                    QuestionStagePane(
+                        item = item,
+                        showHint = state.showHint,
+                        modifier = Modifier.fillMaxWidth()
+                    )
+                    AnswerInteractionPane(
+                        state = state,
+                        item = item,
+                        onSelectMcq = onSelectMcq,
+                        onAppendInput = onAppendInput,
+                        onBackspaceInput = onBackspaceInput,
+                        onClearInput = onClearInput,
+                        onToggleOrder = onToggleOrder,
+                        onResetOrder = onResetOrder,
+                        onSelectMatchLeft = onSelectMatchLeft,
+                        onSelectMatchRight = onSelectMatchRight,
+                        onSubmit = onSubmit,
+                        modifier = Modifier.fillMaxWidth()
+                    )
+                }
+            }
+        }
+
+        // Bottom Feedback Sheet after submitting
+        HahoFeedbackSheet(
+            visible = state.isSubmitted,
+            isCorrect = state.isCurrentCorrect,
+            explanation = item.explanation,
+            cpRef = item.cpRef,
+            buttonLabel = if (isLastItem) {
+                stringResource(R.string.practice_finish)
+            } else {
+                stringResource(R.string.practice_next)
+            },
+            onContinue = onContinue
+        )
+        }
+    }
+}
+
+@Composable
+private fun QuestionStagePane(
+    item: PracticeItem,
+    showHint: Boolean,
+    modifier: Modifier = Modifier
+) {
+    Column(
+        modifier = modifier,
+        verticalArrangement = Arrangement.spacedBy(12.dp)
+    ) {
+        HahoTile(
+            fillColor = SurfaceWhite,
+            cornerRadius = HahoTokens.RadiusLarge,
+            shadowSize = HahoTokens.ShadowMedium,
+            contentPadding = PaddingValues(20.dp),
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    HahoStickerBadge(
+                        text = when (item.type) {
+                            "mcq" -> "Pilih Jawaban"
+                            "input" -> "Tulis Angka"
+                            "order" -> "Urutkan"
+                            "match" -> "Pasangkan"
+                            else -> "Latihan"
+                        },
+                        fillColor = PastelLilac
+                    )
+                    Text(
+                        text = "Level ${item.difficulty}",
+                        style = MaterialTheme.typography.labelMedium,
+                        color = InkPurpleMuted
+                    )
+                }
+
+                if (item.visual != null) {
+                    MathVisualCard(visual = item.visual)
+                }
+
+                Text(
+                    text = item.prompt,
+                    style = MaterialTheme.typography.headlineSmall,
+                    color = InkPurple
+                )
+            }
+        }
+
+        if (showHint) {
+            HahoTile(
+                fillColor = PastelButter,
+                cornerRadius = HahoTokens.RadiusMedium,
+                shadowSize = HahoTokens.ShadowSmall,
+                contentPadding = PaddingValues(14.dp),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .testTag("hint_card")
+            ) {
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(12.dp)
+                ) {
+                    KomoMascot(pose = KomoPose.THINKING, size = 56.dp, animate = false)
+                    Column(modifier = Modifier.weight(1f)) {
+                        Text(
+                            text = stringResource(R.string.practice_hint),
+                            style = MaterialTheme.typography.labelLarge,
+                            color = InkPurple
+                        )
+                        Text(
+                            text = item.hint,
+                            style = MaterialTheme.typography.bodyMedium,
+                            color = InkPurple
+                        )
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun AnswerInteractionPane(
+    state: PracticeUiState,
+    item: PracticeItem,
+    onSelectMcq: (String) -> Unit,
+    onAppendInput: (String) -> Unit,
+    onBackspaceInput: () -> Unit,
+    onClearInput: () -> Unit,
+    onToggleOrder: (String) -> Unit,
+    onResetOrder: () -> Unit,
+    onSelectMatchLeft: (String) -> Unit,
+    onSelectMatchRight: (String) -> Unit,
+    onSubmit: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    Column(
+        modifier = modifier,
+        verticalArrangement = Arrangement.spacedBy(14.dp)
+    ) {
+        when (item.type) {
+            "mcq" -> McqOptionsGrid(
+                options = item.options,
+                selected = state.selectedMcqOption,
+                correctAnswer = item.answer,
+                isSubmitted = state.isSubmitted,
+                onSelect = onSelectMcq
+            )
+
+            "input" -> NumberPadAnswerArea(
+                value = state.inputText,
+                isSubmitted = state.isSubmitted,
+                isCorrect = state.isCurrentCorrect,
+                correctAnswer = item.answer,
+                onAppend = onAppendInput,
+                onBackspace = onBackspaceInput,
+                onClear = onClearInput
+            )
+
+            "order" -> OrderAnswerArea(
+                options = item.options,
+                orderedSelection = state.orderedSelection,
+                isSubmitted = state.isSubmitted,
+                onToggle = onToggleOrder,
+                onReset = onResetOrder
+            )
+
+            "match" -> MatchAnswerArea(
+                rawPairs = item.options,
+                shuffledRights = state.shuffledRightOptions,
+                currentPairs = state.matchPairs,
+                activeLeft = state.activeMatchLeft,
+                isSubmitted = state.isSubmitted,
+                onSelectLeft = onSelectMatchLeft,
+                onSelectRight = onSelectMatchRight
+            )
+        }
+
+        if (!state.isSubmitted) {
+            HahoButton(
+                text = stringResource(R.string.practice_check),
+                onClick = onSubmit,
+                enabled = state.canSubmit,
+                fillColor = KomoGreen,
+                textColor = SurfaceWhite,
+                leadingIcon = Icons.Rounded.Check,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .testTag("check_answer_button")
+            )
+        }
+    }
+}
+
+@Composable
+private fun McqOptionsGrid(
+    options: List<String>,
+    selected: String?,
+    correctAnswer: String,
+    isSubmitted: Boolean,
+    onSelect: (String) -> Unit
+) {
+    val letters = listOf("A", "B", "C", "D")
+    Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        options.forEachIndexed { idx, option ->
+            val isSelected = selected == option
+            val fill = when {
+                isSubmitted && option == correctAnswer -> FeedbackCorrectBg
+                isSubmitted && isSelected && option != correctAnswer -> FeedbackRetryBg
+                isSelected -> PastelSky
+                else -> SurfaceWhite
+            }
+
+            HahoTile(
+                fillColor = fill,
+                cornerRadius = HahoTokens.RadiusMedium,
+                shadowSize = HahoTokens.ShadowSmall,
+                contentPadding = PaddingValues(horizontal = 16.dp, vertical = 14.dp),
+                enabled = !isSubmitted,
+                onClick = { onSelect(option) },
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .testTag("mcq_option_$idx")
+            ) {
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(12.dp)
+                ) {
+                    Box(
+                        modifier = Modifier
+                            .size(34.dp)
+                            .background(
+                                if (isSelected) SunYellow else PaperWarm,
+                                CircleShape
+                            )
+                            .border(2.dp, InkPurple, CircleShape),
+                        contentAlignment = Alignment.Center
+                    ) {
+                        Text(
+                            text = letters.getOrElse(idx) { "${idx + 1}" },
+                            style = MaterialTheme.typography.titleMedium,
+                            color = InkPurple
+                        )
+                    }
+                    Text(
+                        text = option,
+                        style = MaterialTheme.typography.titleLarge,
+                        color = InkPurple,
+                        modifier = Modifier.weight(1f)
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun NumberPadAnswerArea(
+    value: String,
+    isSubmitted: Boolean,
+    isCorrect: Boolean,
+    correctAnswer: String,
+    onAppend: (String) -> Unit,
+    onBackspace: () -> Unit,
+    onClear: () -> Unit
+) {
+    val displayBg = when {
+        isSubmitted && isCorrect -> FeedbackCorrectBg
+        isSubmitted && !isCorrect -> FeedbackRetryBg
+        else -> SurfaceWhite
+    }
+
+    Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        // Answer display box
+        HahoTile(
+            fillColor = displayBg,
+            cornerRadius = HahoTokens.RadiusMedium,
+            shadowSize = HahoTokens.ShadowSmall,
+            contentPadding = PaddingValues(horizontal = 20.dp, vertical = 16.dp),
+            modifier = Modifier
+                .fillMaxWidth()
+                .testTag("input_display")
+        ) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Text(
+                    text = if (value.isEmpty()) stringResource(R.string.practice_input_placeholder) else value,
+                    style = MaterialTheme.typography.displayMedium,
+                    color = if (value.isEmpty()) InkPurpleMuted else InkPurple
+                )
+                if (isSubmitted && !isCorrect) {
+                    HahoStickerBadge(
+                        text = "Benar: $correctAnswer",
+                        fillColor = PastelMint
+                    )
+                }
+            }
+        }
+
+        // Kid-friendly big tablet keypad (3 rows + bottom row)
+        val rows = listOf(
+            listOf("1", "2", "3", "4", "5"),
+            listOf("6", "7", "8", "9", "0")
+        )
+        rows.forEach { rowKeys ->
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
+                rowKeys.forEach { digit ->
+                    HahoTile(
+                        fillColor = SurfaceWhite,
+                        cornerRadius = HahoTokens.RadiusMedium,
+                        shadowSize = HahoTokens.ShadowSmall,
+                        contentPadding = PaddingValues(vertical = 12.dp),
+                        enabled = !isSubmitted,
+                        onClick = { onAppend(digit) },
+                        modifier = Modifier
+                            .weight(1f)
+                            .testTag("keypad_$digit")
+                    ) {
+                        Text(
+                            text = digit,
+                            style = MaterialTheme.typography.headlineSmall,
+                            color = InkPurple,
+                            textAlign = TextAlign.Center,
+                            modifier = Modifier.fillMaxWidth()
+                        )
+                    }
+                }
+            }
+        }
+
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(10.dp)
+        ) {
+            HahoButton(
+                text = "Hapus Semua",
+                onClick = onClear,
+                enabled = !isSubmitted && value.isNotEmpty(),
+                fillColor = PastelPeach,
+                shadowSize = HahoTokens.ShadowSmall,
+                contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
+                modifier = Modifier
+                    .weight(1f)
+                    .testTag("keypad_clear")
+            )
+            HahoButton(
+                text = "Hapus 1",
+                onClick = onBackspace,
+                enabled = !isSubmitted && value.isNotEmpty(),
+                fillColor = PastelButter,
+                leadingIcon = Icons.AutoMirrored.Rounded.Backspace,
+                shadowSize = HahoTokens.ShadowSmall,
+                contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
+                modifier = Modifier
+                    .weight(1f)
+                    .testTag("keypad_backspace")
+            )
+        }
+    }
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun OrderAnswerArea(
+    options: List<String>,
+    orderedSelection: List<String>,
+    isSubmitted: Boolean,
+    onToggle: (String) -> Unit,
+    onReset: () -> Unit
+) {
+    Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        Text(
+            text = stringResource(R.string.practice_order_instruction),
+            style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.Bold),
+            color = InkPurple
+        )
+
+        // Selected sequence slots (wraps gracefully for longer words/phrases on phones)
+        FlowRow(
+            modifier = Modifier
+                .fillMaxWidth()
+                .background(PaperWarm, RoundedCornerShape(HahoTokens.RadiusMedium))
+                .border(2.5.dp, InkPurple, RoundedCornerShape(HahoTokens.RadiusMedium))
+                .padding(12.dp),
+            horizontalArrangement = Arrangement.spacedBy(8.dp),
+            verticalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            for (i in options.indices) {
+                val chosen = orderedSelection.getOrNull(i)
+                Box(
+                    modifier = Modifier
+                        .widthIn(min = 56.dp)
+                        .height(48.dp)
+                        .background(
+                            if (chosen != null) PastelMint else SurfaceWhite,
+                            RoundedCornerShape(12.dp)
+                        )
+                        .border(2.dp, InkPurple, RoundedCornerShape(12.dp))
+                        .padding(horizontal = 12.dp),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Text(
+                        text = chosen ?: "${i + 1}",
+                        style = MaterialTheme.typography.titleMedium,
+                        color = if (chosen != null) InkPurple else InkPurpleMuted,
+                        maxLines = 1
+                    )
+                }
+            }
+        }
+
+        // Source tiles (FlowRow avoids text squishing on narrow phones)
+        FlowRow(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(10.dp),
+            verticalArrangement = Arrangement.spacedBy(10.dp)
+        ) {
+            options.forEachIndexed { idx, opt ->
+                val isUsed = opt in orderedSelection
+                HahoTile(
+                    fillColor = if (isUsed) PastelSky else SurfaceWhite,
+                    cornerRadius = HahoTokens.RadiusMedium,
+                    shadowSize = HahoTokens.ShadowSmall,
+                    contentPadding = PaddingValues(horizontal = 16.dp, vertical = 12.dp),
+                    enabled = !isSubmitted,
+                    onClick = { onToggle(opt) },
+                    modifier = Modifier
+                        .widthIn(min = 72.dp)
+                        .testTag("order_opt_$idx")
+                ) {
+                    Text(
+                        text = opt,
+                        style = MaterialTheme.typography.titleMedium,
+                        color = InkPurple,
+                        textAlign = TextAlign.Center
+                    )
+                }
+            }
+        }
+
+        if (!isSubmitted && orderedSelection.isNotEmpty()) {
+            HahoButton(
+                text = stringResource(R.string.practice_order_reset),
+                onClick = onReset,
+                fillColor = PastelButter,
+                leadingIcon = Icons.Rounded.Refresh,
+                shadowSize = HahoTokens.ShadowSmall,
+                contentPadding = PaddingValues(horizontal = 16.dp, vertical = 10.dp),
+                modifier = Modifier.testTag("order_reset_button")
+            )
+        }
+    }
+}
+
+@Composable
+private fun MatchAnswerArea(
+    rawPairs: List<String>,
+    shuffledRights: List<String>,
+    currentPairs: Map<String, String>,
+    activeLeft: String?,
+    isSubmitted: Boolean,
+    onSelectLeft: (String) -> Unit,
+    onSelectRight: (String) -> Unit
+) {
+    val leftItems = rawPairs.map { it.substringBefore("=").trim() }
+    val pairColors = listOf(PastelSky, PastelMint, PastelPeach, PastelPink)
+
+    Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        Text(
+            text = stringResource(R.string.practice_match_instruction),
+            style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.Bold),
+            color = InkPurple
+        )
+
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(12.dp)
+        ) {
+            Column(
+                modifier = Modifier.weight(1f),
+                verticalArrangement = Arrangement.spacedBy(10.dp)
+            ) {
+                leftItems.forEachIndexed { idx, left ->
+                    val isPaired = currentPairs.containsKey(left)
+                    val isActive = activeLeft == left
+                    val color = when {
+                        isActive -> SunYellow
+                        isPaired -> pairColors[idx % pairColors.size]
+                        else -> SurfaceWhite
+                    }
+                    HahoTile(
+                        fillColor = color,
+                        cornerRadius = HahoTokens.RadiusMedium,
+                        shadowSize = HahoTokens.ShadowSmall,
+                        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 14.dp),
+                        enabled = !isSubmitted,
+                        onClick = { onSelectLeft(left) },
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .testTag("match_left_$idx")
+                    ) {
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            Box(
+                                modifier = Modifier
+                                    .size(26.dp)
+                                    .background(
+                                        if (isPaired || isActive) SurfaceWhite else PaperWarm,
+                                        CircleShape
+                                    )
+                                    .border(2.dp, InkPurple, CircleShape),
+                                contentAlignment = Alignment.Center
+                            ) {
+                                Text(
+                                    text = "${idx + 1}",
+                                    style = MaterialTheme.typography.labelMedium,
+                                    color = InkPurple
+                                )
+                            }
+                            Text(
+                                text = left,
+                                style = MaterialTheme.typography.titleMedium,
+                                color = InkPurple,
+                                textAlign = TextAlign.Center,
+                                modifier = Modifier.weight(1f)
+                            )
+                        }
+                    }
+                }
+            }
+
+            Column(
+                modifier = Modifier.weight(1f),
+                verticalArrangement = Arrangement.spacedBy(10.dp)
+            ) {
+                shuffledRights.forEachIndexed { idx, right ->
+                    val pairedLeft = currentPairs.entries.firstOrNull { it.value == right }?.key
+                    val leftIdx = if (pairedLeft != null) leftItems.indexOf(pairedLeft) else -1
+                    val color = if (leftIdx >= 0) pairColors[leftIdx % pairColors.size] else SurfaceWhite
+
+                    HahoTile(
+                        fillColor = color,
+                        cornerRadius = HahoTokens.RadiusMedium,
+                        shadowSize = HahoTokens.ShadowSmall,
+                        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 14.dp),
+                        enabled = !isSubmitted && activeLeft != null,
+                        onClick = { onSelectRight(right) },
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .testTag("match_right_$idx")
+                    ) {
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            Text(
+                                text = right,
+                                style = MaterialTheme.typography.titleMedium,
+                                color = InkPurple,
+                                textAlign = TextAlign.Center,
+                                modifier = Modifier.weight(1f)
+                            )
+                            if (leftIdx >= 0) {
+                                Box(
+                                    modifier = Modifier
+                                        .size(26.dp)
+                                        .background(SurfaceWhite, CircleShape)
+                                        .border(2.dp, InkPurple, CircleShape),
+                                    contentAlignment = Alignment.Center
+                                ) {
+                                    Text(
+                                        text = "${leftIdx + 1}",
+                                        style = MaterialTheme.typography.labelMedium,
+                                        color = InkPurple
+                                    )
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun SessionCompleteView(
+    state: PracticeUiState,
+    onBackHome: () -> Unit,
+    onReplay: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    Box(
+        modifier = modifier
+            .fillMaxSize()
+            .notebookDotBackground()
+            .windowInsetsPadding(WindowInsets.safeDrawing)
+            .verticalScroll(rememberScrollState())
+            .padding(20.dp),
+        contentAlignment = Alignment.Center
+    ) {
+        HahoTile(
+            fillColor = SurfaceWhite,
+            cornerRadius = HahoTokens.RadiusLarge,
+            shadowSize = HahoTokens.ShadowLarge,
+            contentPadding = PaddingValues(24.dp),
+            modifier = Modifier
+                .widthIn(max = 580.dp)
+                .fillMaxWidth()
+                .testTag("session_complete_card")
+        ) {
+            Column(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalAlignment = Alignment.CenterHorizontally,
+                verticalArrangement = Arrangement.spacedBy(14.dp)
+            ) {
+                KomoMascot(
+                    pose = if (state.earnedStars >= 1) KomoPose.CHEERING else KomoPose.WAVING,
+                    size = 128.dp,
+                    animate = true
+                )
+
+                Text(
+                    text = if (state.earnedStars >= 2) "Keren Banget!" else "Latihan Selesai!",
+                    style = MaterialTheme.typography.displayMedium,
+                    color = InkPurple
+                )
+
+                Text(
+                    text = "${state.topic?.title.orEmpty()} • Benar ${state.correctCount} dari ${state.originalItemCount.coerceAtLeast(1)}",
+                    style = MaterialTheme.typography.titleMedium,
+                    color = InkPurpleMuted,
+                    textAlign = TextAlign.Center
+                )
+
+                if (state.latestMasteryPercent > 0) {
+                    HahoStickerBadge(
+                        text = "Penguasaan Skill: ${state.latestMasteryPercent}%",
+                        fillColor = PastelMint
+                    )
+                }
+
+                // Earned Stars Row
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    for (i in 1..3) {
+                        Icon(
+                            imageVector = if (i <= state.earnedStars) Icons.Rounded.Star else Icons.Rounded.StarOutline,
+                            contentDescription = null,
+                            tint = if (i <= state.earnedStars) KomoOrange else InkPurpleMuted,
+                            modifier = Modifier.size(44.dp)
+                        )
+                    }
+                }
+
+                // Sticker Unlock Callout
+                state.earnedSticker?.let { sticker ->
+                    HahoTile(
+                        fillColor = PastelButter,
+                        cornerRadius = HahoTokens.RadiusMedium,
+                        shadowSize = HahoTokens.ShadowSmall,
+                        contentPadding = PaddingValues(horizontal = 20.dp, vertical = 12.dp)
+                    ) {
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(10.dp)
+                        ) {
+                            Icon(
+                                imageVector = Icons.Rounded.AutoAwesome,
+                                contentDescription = null,
+                                tint = KomoOrange,
+                                modifier = Modifier.size(28.dp)
+                            )
+                            Column {
+                                Text(
+                                    text = "Stiker Baru Masuk Ransel!",
+                                    style = MaterialTheme.typography.labelMedium,
+                                    color = InkPurple
+                                )
+                                Text(
+                                    text = "${sticker.title} (${sticker.album})",
+                                    style = MaterialTheme.typography.titleLarge,
+                                    color = InkPurple
+                                )
+                            }
+                        }
+                    }
+                }
+
+                Spacer(Modifier.height(4.dp))
+
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(12.dp)
+                ) {
+                    HahoButton(
+                        text = "Ulangi",
+                        onClick = onReplay,
+                        fillColor = PastelSky,
+                        leadingIcon = Icons.Rounded.Refresh,
+                        modifier = Modifier
+                            .weight(1f)
+                            .testTag("replay_topic_button")
+                    )
+                    HahoButton(
+                        text = "Kembali ke Ransel",
+                        onClick = onBackHome,
+                        fillColor = KomoGreen,
+                        textColor = SurfaceWhite,
+                        leadingIcon = Icons.Rounded.Home,
+                        modifier = Modifier
+                            .weight(1.3f)
+                            .testTag("finish_home_button")
+                    )
+                }
+            }
+        }
+    }
+}

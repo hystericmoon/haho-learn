@@ -1,0 +1,32 @@
+{
+  "subject": "pai",
+  "fase": "C",
+  "source": {
+    "cp": "BKPDM 020/2026",
+    "book": "Pendidikan Agama Islam dan Budi Pekerti Kelas V & VI (SIBI, 2021-2022)"
+  },
+  "elements": [
+    {
+      "id": "pai-C-fikih-akhlak",
+      "name": "Fikih & Akhlak Sosial",
+      "cp_text": "Peserta didik memahami makna zakat, infak, sedekah, serta menerapkan sikap peduli terhadap anak yatim, toleransi, dan tanggung jawab menjaga lingkungan sebagai khalifah di bumi.",
+      "topics": [
+        {
+          "id": "pai-C-01",
+          "title": "Berbagi, Zakat & Peduli Sesama",
+          "kelas": 5,
+          "order": 1,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-C-01-s1",
+              "desc": "Membedakan makna zakat, infak, sedekah, serta sikap peduli sesama dan lingkungan",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-C-01.json"
+        }
+      ]
+    }
+  ]
+}
