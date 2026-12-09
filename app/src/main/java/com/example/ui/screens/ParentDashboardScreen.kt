@@ -403,7 +403,7 @@ fun ParentDashboardScreen(
                         else -> {
                             ParentSectionLabel(
                                 title = "Akun Google & Sinkronisasi",
-                                subtitle = "Jaga progres anak tetap sama di semua perangkat"
+                                subtitle = "Catatan belajar anak tetap sama di semua perangkat"
                             )
                             CloudSyncAccountCard(
                                 displayName = homeState.signedInDisplayName,

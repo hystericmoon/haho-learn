@@ -347,7 +347,7 @@ private fun DrawingToolsPane(
         ) {
             Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                 Text(
-                    text = "Palet Warna Stiker",
+                    text = "Pilihan Warna",
                     style = MaterialTheme.typography.titleSmall,
                     color = InkPurple
                 )
@@ -740,7 +740,7 @@ private fun ReflectFormPane(
                 KomoMascot(pose = KomoPose.WAVING, size = 64.dp, animate = false)
                 Column(modifier = Modifier.weight(1f)) {
                     Text(
-                        text = "Ceritakan proses karyamu!",
+                        text = "Ceritakan tentang karyamu!",
                         style = MaterialTheme.typography.titleLarge,
                         color = InkPurple
                     )
@@ -755,7 +755,7 @@ private fun ReflectFormPane(
             }
 
             Text(
-                text = "Pilih stiker perasaanmu:",
+                text = "Bagaimana perasaanmu?",
                 style = MaterialTheme.typography.titleSmall,
                 color = InkPurple
             )
@@ -796,7 +796,7 @@ private fun ReflectFormPane(
             )
 
             HahoButton(
-                text = "Simpan ke Portofolio",
+                text = "Simpan ke Galeri Karya",
                 onClick = onSave,
                 enabled = selectedTag.isNotBlank(),
                 fillColor = KomoGreen,
@@ -840,7 +840,7 @@ private fun CreateSavedView(
             ) {
                 KomoMascot(pose = KomoPose.CHEERING, size = 114.dp, animate = true)
                 Text(
-                    text = "Karya Tersimpan di Portofolio!",
+                    text = "Karyamu Sudah Tersimpan!",
                     style = MaterialTheme.typography.headlineLarge,
                     color = InkPurple,
                     textAlign = TextAlign.Center
@@ -865,7 +865,7 @@ private fun CreateSavedView(
                 }
                 Spacer(Modifier.height(4.dp))
                 HahoButton(
-                    text = "Kembali ke Ransel",
+                    text = "Kembali ke Beranda",
                     onClick = onBackHome,
                     fillColor = KomoGreen,
                     textColor = SurfaceWhite,

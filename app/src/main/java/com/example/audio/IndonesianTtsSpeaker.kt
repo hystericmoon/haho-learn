@@ -96,11 +96,11 @@ class IndonesianTtsSpeaker(context: Context) {
             .sortedByDescending { scoreVoice(it) }
             .mapIndexed { idx, voice ->
                 val qualityTag = when {
-                    voice.quality >= Voice.QUALITY_VERY_HIGH -> "HD Jernih"
-                    voice.quality >= Voice.QUALITY_HIGH -> "Natural"
+                    voice.quality >= Voice.QUALITY_VERY_HIGH -> "Sangat Jernih"
+                    voice.quality >= Voice.QUALITY_HIGH -> "Alami"
                     else -> "Standar"
                 }
-                val modeTag = if (voice.isNetworkConnectionRequired) "Online" else "Offline"
+                val modeTag = if (voice.isNetworkConnectionRequired) "Perlu Internet" else "Tanpa Internet"
                 TtsVoiceOption(
                     id = voice.name,
                     label = "Suara ${idx + 1} ($qualityTag • $modeTag)",
@@ -152,7 +152,7 @@ class IndonesianTtsSpeaker(context: Context) {
                 engine.language = Locale.getDefault()
             }
             if (!useEnglish) {
-                activeVoiceName = if (usingGoogleEngine) "Google TTS" else "Suara Sistem"
+                activeVoiceName = if (usingGoogleEngine) "Suara Google" else "Suara Sistem"
             }
         }
 
@@ -195,11 +195,11 @@ class IndonesianTtsSpeaker(context: Context) {
 
     private fun friendlyVoiceLabel(voice: Voice): String {
         val quality = when {
-            voice.quality >= Voice.QUALITY_VERY_HIGH -> "HD Jernih"
-            voice.quality >= Voice.QUALITY_HIGH -> "Natural"
+            voice.quality >= Voice.QUALITY_VERY_HIGH -> "Sangat Jernih"
+            voice.quality >= Voice.QUALITY_HIGH -> "Alami"
             else -> "Standar"
         }
-        val mode = if (voice.isNetworkConnectionRequired) "Online" else "Offline"
+        val mode = if (voice.isNetworkConnectionRequired) "Perlu Internet" else "Tanpa Internet"
         val prefix = if (usingGoogleEngine) "Google" else "Sistem"
         return "$prefix $quality ($mode)"
     }
@@ -217,7 +217,7 @@ class IndonesianTtsSpeaker(context: Context) {
     }
 
     fun previewIndonesianVoice() {
-        speak("Halo! Aku Komo. Ayo kita belajar bersama dengan seru hari ini!", useEnglish = false)
+        speak("Assalamualaikum! Aku Komo. Ayo kita belajar bersama dengan gembira hari ini!", useEnglish = false)
     }
 
     fun stop() {

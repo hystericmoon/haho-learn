@@ -137,7 +137,7 @@ class AppUpdateManager(
 
         if (!UpdateValidator.isSafeHttpsUrl(cleanUrl)) {
             return@withContext UpdateCheckResult.Error(
-                "Alamat server pembaruan harus menggunakan HTTPS yang valid."
+                "Tautan pembaruan harus diawali https:// yang valid."
             )
         }
 
@@ -150,9 +150,9 @@ class AppUpdateManager(
             val bodyJson = httpClient.newCall(request).execute().use { response ->
                 if (!response.isSuccessful) {
                     val hint = if (response.code == 404 && cleanUrl.contains("githubusercontent.com")) {
-                        "Berkas manifest.json belum ditemukan (HTTP 404). Pastikan repositori GitHub bersifat publik dan sudah di-push ke branch main."
+                        "Daftar pembaruan belum ditemukan (HTTP 404). Pastikan repositori GitHub bersifat publik dan sudah diunggah ke cabang main."
                     } else {
-                        "Server pembaruan belum merespons (HTTP ${response.code}). Materi offline tetap aman digunakan."
+                        "Layanan pembaruan belum merespons (HTTP ${response.code}). Semua materi bawaan tetap dapat digunakan."
                     }
                     return@withContext UpdateCheckResult.Error(hint)
                 }
@@ -160,7 +160,7 @@ class AppUpdateManager(
             }
 
             val manifest = manifestAdapter.fromJson(bodyJson)
-                ?: return@withContext UpdateCheckResult.Error("Format manifest pembaruan tidak valid.")
+                ?: return@withContext UpdateCheckResult.Error("Format data pembaruan belum sesuai.")
 
             var updatedJsonFiles = 0
             if (UpdateValidator.isContentUpdateNeeded(localContentVersion, manifest)) {
@@ -179,7 +179,7 @@ class AppUpdateManager(
                         latestVersionName = manifest.latestVersionName,
                         storeUrl = safeStoreUrl,
                         releaseNotes = manifest.releaseNotes.ifBlank {
-                            "Tersedia pembaruan versi terbaru Haho Learn dengan peningkatan belajar."
+                            "Tersedia versi terbaru Haho Learn dengan penyempurnaan belajar."
                         },
                         contentUpdatedCount = updatedJsonFiles
                     )
@@ -189,7 +189,7 @@ class AppUpdateManager(
                         newContentVersion = manifest.contentVersion,
                         filesUpdated = updatedJsonFiles,
                         releaseNotes = manifest.releaseNotes.ifBlank {
-                            "$updatedJsonFiles berkas materi Kurikulum Merdeka berhasil diperbarui."
+                            "$updatedJsonFiles paket materi Kurikulum Merdeka berhasil diperbarui."
                         }
                     )
                 }
@@ -203,7 +203,7 @@ class AppUpdateManager(
             }
         } catch (_: Exception) {
             UpdateCheckResult.Error(
-                "Tidak dapat menghubungi server pembaruan saat ini. Belajar offline tetap berjalan lancar."
+                "Belum dapat terhubung ke layanan pembaruan saat ini. Belajar tanpa internet tetap berjalan lancar."
             )
         }
     }

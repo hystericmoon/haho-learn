@@ -149,7 +149,7 @@ fun ReadingScreen(
                         modifier = Modifier.weight(1f, fill = false)
                     )
                     HahoStickerBadge(
-                        text = if (state.subject == SubjectKey.BINGGRIS) "English" else "Membaca",
+                        text = if (state.subject == SubjectKey.BINGGRIS) "Bahasa Inggris" else "Membaca",
                         fillColor = PastelSky,
                         icon = Icons.Rounded.MenuBook
                     )
@@ -479,9 +479,10 @@ private fun ReadingCompleteView(
             ) {
                 KomoMascot(pose = KomoPose.CHEERING, size = 120.dp, animate = true)
                 Text(
-                    text = "Hebat Membaca!",
+                    text = "Masyaallah, Pintar Membaca!",
                     style = MaterialTheme.typography.displayMedium,
-                    color = InkPurple
+                    color = InkPurple,
+                    textAlign = TextAlign.Center
                 )
                 Text(
                     text = "${state.lesson?.title.orEmpty()} • Benar ${state.correctCount} dari $total",
@@ -519,7 +520,7 @@ private fun ReadingCompleteView(
                         modifier = Modifier.weight(1f)
                     )
                     HahoButton(
-                        text = "Kembali ke Ransel",
+                        text = "Kembali ke Beranda",
                         onClick = onBackHome,
                         fillColor = KomoGreen,
                         textColor = SurfaceWhite,

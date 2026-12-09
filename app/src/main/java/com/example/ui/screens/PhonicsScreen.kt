@@ -129,7 +129,7 @@ fun PhonicsScreen(
         if (!speechAvailable) {
             onListeningChanged(
                 false,
-                "Pengenalan suara belum aktif di perangkat ini. Ketuk tombol 'Sudah Ucapkan' setelah berlatih ya!"
+                "Fitur dengar suara belum aktif di perangkat ini. Ketuk 'Sudah Ucapkan' setelah berlatih mandiri."
             )
             return
         }
@@ -140,7 +140,7 @@ fun PhonicsScreen(
             recognizer = sr
             sr.setRecognitionListener(object : RecognitionListener {
                 override fun onReadyForSpeech(params: Bundle?) {
-                    onListeningChanged(true, "Sedang mendengarkan... Ucapkan kata dengan jelas!")
+                    onListeningChanged(true, "Sedang mendengarkan... Ucapkan katanya dengan jelas!")
                 }
                 override fun onBeginningOfSpeech() = Unit
                 override fun onRmsChanged(rmsdB: Float) = Unit
@@ -152,7 +152,7 @@ fun PhonicsScreen(
                     val msg = when (error) {
                         SpeechRecognizer.ERROR_NO_MATCH -> "Belum terdengar jelas. Coba ucapkan lagi atau ketuk 'Sudah Ucapkan'."
                         SpeechRecognizer.ERROR_NETWORK, SpeechRecognizer.ERROR_NETWORK_TIMEOUT ->
-                            "Pengenalan suara offline belum terpasang. Ketuk 'Sudah Ucapkan' untuk lanjut."
+                            "Pengenalan suara tanpa internet belum tersedia. Ketuk 'Sudah Ucapkan' untuk lanjut."
                         else -> "Mikrofon siap dicoba lagi, atau ketuk 'Sudah Ucapkan' untuk latihan mandiri."
                     }
                     onListeningChanged(false, msg)
@@ -164,7 +164,7 @@ fun PhonicsScreen(
                     if (matches.isNotEmpty()) {
                         onSpeechResult(matches)
                     } else {
-                        onListeningChanged(false, "Suara belum terdeteksi. Coba lagi ya!")
+                        onListeningChanged(false, "Suara belum tertangkap jelas. Yuk, coba lagi!")
                     }
                 }
                 override fun onPartialResults(partialResults: Bundle?) = Unit
@@ -181,7 +181,7 @@ fun PhonicsScreen(
         } catch (_: Exception) {
             onListeningChanged(
                 false,
-                "Pengenalan suara tidak tersedia di perangkat ini. Gunakan tombol 'Sudah Ucapkan' untuk latihan mandiri."
+                "Fitur dengar suara belum tersedia di perangkat ini. Ketuk 'Sudah Ucapkan' untuk berlatih mandiri."
             )
         }
     }
@@ -194,7 +194,7 @@ fun PhonicsScreen(
         } else {
             onListeningChanged(
                 false,
-                "Izin mikrofon tidak diberikan. Kamu tetap bisa mendengar audio & mengetuk 'Sudah Ucapkan'."
+                "Izin mikrofon belum diberikan. Kamu tetap bisa mendengar contoh suara dan mengetuk 'Sudah Ucapkan'."
             )
         }
     }
@@ -241,7 +241,7 @@ fun PhonicsScreen(
                     ) {
                         KomoMascot(pose = KomoPose.CHEERING, size = 104.dp, animate = true)
                         Text(
-                            text = "Suaramu Hebat Sekali!",
+                            text = "Masyaallah, Lafalmu Makin Jelas!",
                             style = MaterialTheme.typography.headlineMedium,
                             color = InkPurple,
                             textAlign = TextAlign.Center
@@ -253,7 +253,7 @@ fun PhonicsScreen(
                             textAlign = TextAlign.Center
                         )
                         HahoStickerBadge(
-                            text = "+2 Bintang Bonus Fonik",
+                            text = "+2 Bintang Bonus Latihan",
                             fillColor = SunYellow,
                             icon = Icons.Rounded.Star
                         )
@@ -313,7 +313,7 @@ fun PhonicsScreen(
                     )
                     Column(modifier = Modifier.weight(1f)) {
                         Text(
-                            text = "Studio Fonik & Lafal",
+                            text = "Latihan Eja & Lafal",
                             style = MaterialTheme.typography.titleLarge,
                             color = InkPurple
                         )
@@ -378,7 +378,7 @@ fun PhonicsScreen(
                                 verticalArrangement = Arrangement.spacedBy(12.dp)
                             ) {
                                 HahoStickerBadge(
-                                    text = if (card.isEnglish) "Latihan Lafal Inggris" else "Eja Suku Kata Indonesia",
+                                    text = if (card.isEnglish) "Lafal Bahasa Inggris" else "Eja Suku Kata Indonesia",
                                     fillColor = if (card.isEnglish) PastelPink else PastelSky,
                                     icon = Icons.Rounded.Hearing
                                 )
@@ -445,7 +445,7 @@ fun PhonicsScreen(
                                     horizontalArrangement = Arrangement.spacedBy(10.dp)
                                 ) {
                                     HahoButton(
-                                        text = "Dengar Normal",
+                                        text = "Dengar Biasa",
                                         onClick = { onSpeakWord(false) },
                                         fillColor = SunYellow,
                                         leadingIcon = Icons.AutoMirrored.Rounded.VolumeUp,

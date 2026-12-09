@@ -111,7 +111,7 @@ fun ChildProfileDialog(
                             color = InkPurple
                         )
                         Text(
-                            text = "Tiap anak punya progres, bintang & stiker sendiri.",
+                            text = "Tiap anak punya catatan belajar, bintang, dan stiker masing-masing.",
                             style = MaterialTheme.typography.labelSmall,
                             color = InkPurpleMuted
                         )
@@ -219,8 +219,8 @@ fun ChildProfileDialog(
                         OutlinedTextField(
                             value = newName,
                             onValueChange = { newName = it.take(24) },
-                            label = { Text("Nama panggilan anak") },
-                            placeholder = { Text("Contoh: Aisyah atau Rafi") },
+                            label = { Text("Nama panggilan") },
+                            placeholder = { Text("Contoh: Aisyah atau Zaid") },
                             singleLine = true,
                             colors = OutlinedTextFieldDefaults.colors(
                                 focusedBorderColor = InkPurple,
@@ -234,7 +234,7 @@ fun ChildProfileDialog(
                         )
 
                         Text(
-                            text = "Pilih Kelas SD:",
+                            text = "Pilih Kelas",
                             style = MaterialTheme.typography.labelLarge,
                             color = InkPurple
                         )
@@ -254,7 +254,7 @@ fun ChildProfileDialog(
                                         .testTag("new_child_kelas_$k")
                                 ) {
                                     Text(
-                                        text = "Kls $k",
+                                        text = "Kelas $k",
                                         style = MaterialTheme.typography.labelLarge,
                                         color = InkPurple
                                     )
@@ -263,7 +263,7 @@ fun ChildProfileDialog(
                         }
 
                         Text(
-                            text = "Warna Stiker Profil:",
+                            text = "Warna Profil",
                             style = MaterialTheme.typography.labelLarge,
                             color = InkPurple
                         )

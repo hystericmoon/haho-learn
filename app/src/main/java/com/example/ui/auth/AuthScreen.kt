@@ -184,12 +184,12 @@ fun onGoogleSignInClicked(
 ) {
     val clientId = resolveDefaultWebClientId(context)
     if (clientId == null) {
-        onAuthError("Konfigurasi Google Sign-In belum ditemukan (default_web_client_id).")
+        onAuthError("Layanan masuk Google belum siap di perangkat ini. Silakan coba beberapa saat lagi.")
         return
     }
     val activity = context.findActivity()
     if (activity == null) {
-        onAuthError("Tidak dapat membuka jendela masuk Google dari layar ini.")
+        onAuthError("Jendela masuk Google belum bisa dibuka sekarang. Silakan coba lagi.")
         return
     }
     val signInOption = GetSignInWithGoogleOption.Builder(serverClientId = clientId).build()
@@ -204,14 +204,14 @@ fun onGoogleSignInClicked(
                 Firebase.auth.signInWithCredential(GoogleAuthProvider.getCredential(token, null)).await()
                 onAuthSuccess()
             } else {
-                onAuthError("Jenis kredensial tidak dikenali. Silakan coba lagi.")
+                onAuthError("Akun Google tidak dapat dikenali. Silakan coba masuk kembali.")
             }
         } catch (e: GetCredentialCancellationException) {
             Log.w(AUTH_TAG, "Google Sign-In flow cancelled or dismissed: ${e.message}", e)
             onAuthCancelled()
         } catch (e: Exception) {
             Log.e(AUTH_TAG, "Google Sign-In failed", e)
-            onAuthError(e.localizedMessage ?: "Gagal masuk dengan Google. Periksa koneksi internet.")
+            onAuthError("Belum berhasil masuk dengan Google. Periksa sambungan internet lalu coba lagi.")
         }
     }
 }
@@ -309,14 +309,14 @@ fun AuthScreen(
                     )
 
                     Text(
-                        text = "Assalamu'alaikum!\nSimpan Progres di Semua HP",
+                        text = "Assalamu'alaikum!\nSimpan Catatan Belajarmu",
                         style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
                         color = InkPurple,
                         textAlign = TextAlign.Center
                     )
 
                     Text(
-                        text = "Masuk dengan akun Google orang tua agar profil anak, bintang, stiker, dan misi Rihlah Ilmu tersinkron otomatis antar HP & tablet.",
+                        text = "Masuk dengan akun Google orang tua agar profil anak, bintang, stiker, dan misi Rihlah Ilmu tersimpan aman di ponsel maupun tablet.",
                         style = MaterialTheme.typography.bodyMedium,
                         color = InkPurpleMuted,
                         textAlign = TextAlign.Center
@@ -334,20 +334,20 @@ fun AuthScreen(
                         AuthBenefitRow(
                             icon = Icons.Rounded.Devices,
                             tintBg = PastelSky,
-                            title = "Sinkron Antar HP & Tablet",
-                            subtitle = "Lanjutkan belajar dari HP ayah, ibu, atau tablet tanpa hilang progres."
+                            title = "Lanjut di Perangkat Mana Saja",
+                            subtitle = "Buka catatan belajar dari ponsel ayah, ibu, atau tablet tanpa takut hilang."
                         )
                         AuthBenefitRow(
                             icon = Icons.Rounded.People,
                             tintBg = PastelMint,
-                            title = "Multi-Profil Kakak & Adik",
-                            subtitle = "Setiap anak punya kelas, bintang, dan stiker masing-masing."
+                            title = "Profil Terpisah untuk Tiap Anak",
+                            subtitle = "Kakak dan adik punya kelas, bintang, dan koleksi stiker masing-masing."
                         )
                         AuthBenefitRow(
                             icon = Icons.Rounded.VerifiedUser,
                             tintBg = PastelPeach,
-                            title = "100% Gratis & Tanpa Iklan",
-                            subtitle = "Aman untuk keluarga Muslim & tetap bisa belajar meski offline."
+                            title = "Gratis Sepenuhnya & Tanpa Iklan",
+                            subtitle = "Aman untuk keluarga muslim dan tetap bisa dipakai tanpa internet."
                         )
                     }
 
@@ -414,7 +414,7 @@ fun AuthScreen(
                                 strokeWidth = 2.5.dp
                             )
                             Text(
-                                text = if (isCheckingSilent) "  Memeriksa akun..." else "  Menghubungkan Google...",
+                                text = if (isCheckingSilent) "  Memeriksa akun..." else "  Menghubungkan akun Google...",
                                 style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
                                 color = InkPurple
                             )

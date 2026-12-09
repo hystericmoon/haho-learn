@@ -6,8 +6,8 @@ import kotlin.math.min
 import kotlin.random.Random
 
 enum class PhonicsMode(val label: String, val localeTag: String, val isEnglish: Boolean) {
-    INDONESIAN_SYLLABLES(label = "Suku Kata ID", localeTag = "id-ID", isEnglish = false),
-    ENGLISH_WORDS(label = "English Lafal", localeTag = "en-US", isEnglish = true)
+    INDONESIAN_SYLLABLES(label = "Suku Kata Indonesia", localeTag = "id-ID", isEnglish = false),
+    ENGLISH_WORDS(label = "Lafal Bahasa Inggris", localeTag = "en-US", isEnglish = true)
 }
 
 data class PhonicsCard(
@@ -36,7 +36,7 @@ object PhonicsEngine {
         PhonicsCard("ph-id-02", "bola", listOf("bo", "la"), "bo-la", "Mainan berbentuk bulat", "Zaid bermain bola di halaman rumah.", false, 1, 3),
         PhonicsCard("ph-id-03", "meja", listOf("me", "ja"), "me-ja", "Tempat meletakkan buku saat belajar", "Tas sekolah ditaruh rapi di dekat meja.", false, 1, 3),
         PhonicsCard("ph-id-04", "bunga", listOf("bu", "nga"), "bu-nga", "Bagian tumbuhan yang indah ciptaan Allah", "Ibu dan Fatimah menyiram bunga di taman pagi ini.", false, 1, 4),
-        PhonicsCard("ph-id-05", "pelangi", listOf("pe", "la", "ngi"), "pe-la-ngi", "Lengkungan warna-warni setelah hujan", "MasyaAllah, pelangi muncul indah setelah hujan.", false, 1, 4),
+        PhonicsCard("ph-id-05", "pelangi", listOf("pe", "la", "ngi"), "pe-la-ngi", "Lengkungan warna-warni setelah hujan", "Masyaallah, pelangi muncul indah setelah hujan.", false, 1, 4),
         PhonicsCard("ph-id-06", "kelinci", listOf("ke", "lin", "ci"), "ke-lin-ci", "Hewan bertelinga panjang yang suka melompat", "Kelinci putih itu makan wortel segar.", false, 1, 4),
         PhonicsCard("ph-id-07", "sekolah", listOf("se", "ko", "lah"), "se-ko-lah", "Tempat menuntut ilmu bersama guru dan teman", "Setiap pagi aku berangkat menuntut ilmu ke sekolah.", false, 1, 4),
         PhonicsCard("ph-id-08", "belajar", listOf("be", "la", "jar"), "be-la-jar", "Berusaha memahami ilmu yang bermanfaat", "Ayo kita mulai belajar dengan mengucap Bismillah.", false, 1, 4),

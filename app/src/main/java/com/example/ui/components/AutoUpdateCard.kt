@@ -135,7 +135,7 @@ fun AutoUpdateCard(
                             color = InkPurple
                         )
                         Text(
-                            text = "App v${BuildConfig.VERSION_NAME} • Materi v$contentVersion",
+                            text = "Aplikasi v${BuildConfig.VERSION_NAME} • Materi v$contentVersion",
                             style = MaterialTheme.typography.labelSmall,
                             color = InkPurpleMuted
                         )
@@ -175,12 +175,12 @@ fun AutoUpdateCard(
             ) {
                 Column(modifier = Modifier.weight(1f)) {
                     Text(
-                        text = "Periksa otomatis saat online",
+                        text = "Periksa otomatis saat tersambung internet",
                         style = MaterialTheme.typography.titleSmall,
                         color = InkPurple
                     )
                     Text(
-                        text = "Cek paket materi Kurikulum Merdeka & info versi baru di latar belakang tanpa mengganggu belajar offline.",
+                        text = "Periksa materi baru dan pembaruan aplikasi di latar belakang tanpa mengganggu belajar tanpa internet.",
                         style = MaterialTheme.typography.labelSmall,
                         color = InkPurpleMuted
                     )
@@ -244,13 +244,13 @@ fun AutoUpdateCard(
                 horizontalArrangement = Arrangement.SpaceBetween
             ) {
                 Text(
-                    text = "Sumber Paket Materi Sekolah (Opsional)",
+                    text = "Sumber Materi Tambahan (Opsional)",
                     style = MaterialTheme.typography.labelLarge,
                     color = InkPurple
                 )
                 Icon(
                     imageVector = if (showServerConfig) Icons.Rounded.ExpandLess else Icons.Rounded.ExpandMore,
-                    contentDescription = if (showServerConfig) "Tutup pengaturan server" else "Buka pengaturan server",
+                    contentDescription = if (showServerConfig) "Tutup pengaturan sumber materi" else "Buka pengaturan sumber materi",
                     tint = InkPurple
                 )
             }
@@ -265,7 +265,7 @@ fun AutoUpdateCard(
                     verticalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
                     Text(
-                        text = "Masukkan alamat HTTPS manifest JSON untuk mengunduh pembaruan soal & bacaan secara aman (tanpa berkas APK/eksekusi).",
+                        text = "Masukkan tautan HTTPS daftar materi untuk mengunduh pembaruan soal dan bacaan secara aman.",
                         style = MaterialTheme.typography.bodySmall,
                         color = InkPurpleMuted
                     )
@@ -295,7 +295,7 @@ fun AutoUpdateCard(
                         horizontalArrangement = Arrangement.spacedBy(8.dp)
                     ) {
                         HahoButton(
-                            text = "Simpan URL",
+                            text = "Simpan Tautan",
                             onClick = {
                                 onSaveManifestUrl(urlDraft)
                                 urlSavedHint = true
@@ -312,7 +312,7 @@ fun AutoUpdateCard(
                     }
                     if (urlSavedHint) {
                         Text(
-                            text = "Alamat server pembaruan disimpan.",
+                            text = "Tautan sumber materi disimpan.",
                             style = MaterialTheme.typography.labelMedium,
                             color = KomoGreen
                         )
@@ -402,9 +402,9 @@ private fun UpdateStatusBanner(
 
             Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
                 val title = when (status) {
-                    is UpdateCheckResult.Idle -> "Siap Belajar Offline & Online"
+                    is UpdateCheckResult.Idle -> "Siap Dipakai Tanpa Internet"
                     is UpdateCheckResult.Checking -> "Memeriksa pembaruan..."
-                    is UpdateCheckResult.OfflineMode -> "Mode Offline Aktif"
+                    is UpdateCheckResult.OfflineMode -> "Sedang Tanpa Internet"
                     is UpdateCheckResult.UpToDate -> "Sudah Versi Terbaru"
                     is UpdateCheckResult.ContentUpdated -> "Materi Diperbarui ke v${status.newContentVersion}"
                     is UpdateCheckResult.AppUpdateAvailable -> "Versi Baru Tersedia: v${status.latestVersionName}"
@@ -413,9 +413,9 @@ private fun UpdateStatusBanner(
                 val detail = when (status) {
                     is UpdateCheckResult.Idle -> "Aplikasi v${BuildConfig.VERSION_NAME} • $lastCheckedText"
                     is UpdateCheckResult.Checking -> "Menghubungi layanan pembaruan secara aman..."
-                    is UpdateCheckResult.OfflineMode -> "Tidak ada koneksi internet. Semua soal & buku bawaan tetap lengkap."
+                    is UpdateCheckResult.OfflineMode -> "Tidak ada sambungan internet. Semua soal dan bacaan bawaan tetap lengkap."
                     is UpdateCheckResult.UpToDate -> "${status.message} ($lastCheckedText)"
-                    is UpdateCheckResult.ContentUpdated -> "${status.filesUpdated} berkas diperbarui. ${status.releaseNotes}"
+                    is UpdateCheckResult.ContentUpdated -> "${status.filesUpdated} paket materi diperbarui. ${status.releaseNotes}"
                     is UpdateCheckResult.AppUpdateAvailable -> status.releaseNotes
                     is UpdateCheckResult.Error -> status.message
                 }

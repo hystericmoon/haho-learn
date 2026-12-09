@@ -150,9 +150,9 @@ internal fun MobileStudyHeader(
             )
             Text(
                 text = if (state.showAllFaseTopics) {
-                    "Fase ${state.activeFase} • Mapel"
+                    "Fase ${state.activeFase} • Pelajaran"
                 } else {
-                    "Kelas ${state.selectedKelas} • Mapel"
+                    "Kelas ${state.selectedKelas} • Pelajaran"
                 },
                 style = MaterialTheme.typography.labelSmall,
                 color = InkPurpleMuted,
@@ -183,7 +183,7 @@ internal fun MobileStudyHeader(
                     modifier = Modifier.size(16.dp)
                 )
                 Text(
-                    text = "Kls ${state.selectedKelas}",
+                    text = "Kelas ${state.selectedKelas}",
                     style = MaterialTheme.typography.labelMedium,
                     color = InkPurple
                 )
@@ -257,14 +257,14 @@ internal fun UlangPintarBanner(
             }
             Column(modifier = Modifier.weight(1f)) {
                 Text(
-                    text = "Ulang Pintar • $dueCount Skill Siap Diulang",
+                    text = "Ulang Pintar • $dueCount Materi Siap Diulang",
                     style = MaterialTheme.typography.titleSmall,
                     color = InkPurple,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis
                 )
                 Text(
-                    text = "Latihan cepat agar pelajaran yang sudah dipelajari makin menempel",
+                    text = "Latihan singkat agar materi sebelumnya makin kuat diingat.",
                     style = MaterialTheme.typography.labelSmall,
                     color = InkPurpleMuted,
                     maxLines = 1,
@@ -287,11 +287,11 @@ internal fun ContextualPhonicsBanner(
     if (!isIndonesian && !isEnglish) return
 
     val targetMode = if (isEnglish) PhonicsMode.ENGLISH_WORDS else PhonicsMode.INDONESIAN_SYLLABLES
-    val title = if (isEnglish) "Studio Lafal Bahasa Inggris" else "Studio Fonik & Eja Suku Kata"
+    val title = if (isEnglish) "Latihan Lafal Bahasa Inggris" else "Latihan Eja Suku Kata"
     val subtitle = if (isEnglish) {
-        "Dengarkan pengucapan kata Inggris & latih pelafalan dengan mikrofon"
+        "Dengarkan cara baca kata Inggris lalu tirukan lewat mikrofon."
     } else {
-        "Ketuk suku kata untuk mengeja perlahan lalu ucapkan dengan lantang"
+        "Ketuk tiap suku kata untuk mengeja perlahan lalu ucapkan."
     }
 
     HahoTile(
@@ -461,7 +461,7 @@ internal fun MobileSubjectGridHub(
                     color = InkPurple
                 )
                 Text(
-                    text = "Kelas ${state.selectedKelas} SD • Fase ${state.activeFase} (${availableSubjects.size} mapel)",
+                    text = "Kelas ${state.selectedKelas} SD • Fase ${state.activeFase} (${availableSubjects.size} pelajaran)",
                     style = MaterialTheme.typography.bodySmall,
                     color = InkPurpleMuted
                 )
@@ -486,7 +486,7 @@ internal fun MobileSubjectGridHub(
                         tint = InkPurple,
                         modifier = Modifier.size(16.dp)
                     )
-                    Text("Kls ${state.selectedKelas}", style = MaterialTheme.typography.labelLarge, color = InkPurple)
+                    Text("Kelas ${state.selectedKelas}", style = MaterialTheme.typography.labelLarge, color = InkPurple)
                 }
             }
         }
@@ -582,7 +582,7 @@ internal fun MobileSubjectGridHub(
                     verticalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
                     Text(
-                        text = "Latihan Tambahan Bahasa",
+                        text = "Latihan Baca & Lafal",
                         style = MaterialTheme.typography.titleMedium,
                         color = InkPurpleMuted
                     )
@@ -610,19 +610,19 @@ internal fun MobileSubjectGridHub(
                             ) {
                                 Icon(
                                     imageVector = Icons.Rounded.Hearing,
-                                    contentDescription = "Studio Fonik & Lafal",
+                                    contentDescription = "Latihan Eja & Lafal",
                                     tint = InkPurple,
                                     modifier = Modifier.size(24.dp)
                                 )
                             }
                             Column(modifier = Modifier.weight(1f)) {
                                 Text(
-                                    text = "Studio Fonik & Lafal",
+                                    text = "Latihan Eja & Lafal",
                                     style = MaterialTheme.typography.titleMedium,
                                     color = InkPurple
                                 )
                                 Text(
-                                    text = "Eja suku kata Indonesia & latih pelafalan Bahasa Inggris dengan mikrofon",
+                                    text = "Eja suku kata bahasa Indonesia dan latih pengucapan bahasa Inggris dengan mikrofon.",
                                     style = MaterialTheme.typography.labelSmall,
                                     color = InkPurpleMuted,
                                     maxLines = 2,
@@ -677,7 +677,7 @@ internal fun MobileStickerAndPortfolioHub(
                             verticalArrangement = Arrangement.spacedBy(6.dp)
                         ) {
                             Text(
-                                text = "Album Stiker Ransel",
+                                text = "Koleksi Stikerku",
                                 style = MaterialTheme.typography.headlineSmall,
                                 color = InkPurple
                             )
@@ -707,7 +707,7 @@ internal fun MobileStickerAndPortfolioHub(
         // Section title: Stickers
         item(span = { GridItemSpan(2) }) {
             Text(
-                text = "Koleksi Stiker Nusantara",
+                text = "Stiker Nusantara",
                 style = MaterialTheme.typography.titleLarge,
                 color = InkPurple,
                 modifier = Modifier.padding(top = 4.dp)
@@ -768,7 +768,7 @@ internal fun MobileStickerAndPortfolioHub(
                         overflow = TextOverflow.Ellipsis
                     )
                     Text(
-                        text = if (unlocked) sticker.album else "Selesaikan topik baru",
+                        text = if (unlocked) sticker.album else "Tuntaskan topik untuk membuka",
                         style = MaterialTheme.typography.labelSmall,
                         color = InkPurpleMuted,
                         maxLines = 1,
@@ -781,7 +781,7 @@ internal fun MobileStickerAndPortfolioHub(
         // Section title: Seni Rupa Portfolio
         item(span = { GridItemSpan(2) }) {
             Text(
-                text = "Galeri Portofolio Seni (${state.portfolioEntries.size})",
+                text = "Galeri Karya Seni (${state.portfolioEntries.size})",
                 style = MaterialTheme.typography.titleLarge,
                 color = InkPurple,
                 modifier = Modifier.padding(top = 8.dp)
@@ -799,7 +799,7 @@ internal fun MobileStickerAndPortfolioHub(
                 ) {
                     Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                         Text(
-                            text = "Belum ada gambar tersimpan di portofoliomu. Yuk menggambar di tantangan Seni Rupa!",
+                            text = "Belum ada gambar di galeri karyamu. Yuk, menggambar di pelajaran Seni Rupa!",
                             style = MaterialTheme.typography.bodyMedium,
                             color = InkPurpleMuted
                         )
@@ -856,7 +856,7 @@ internal fun MobileBottomNavBar(
                     .testTag("nav_tab_belajar")
             )
             BottomNavTabItem(
-                label = "Mapel",
+                label = "Pelajaran",
                 icon = Icons.Rounded.GridView,
                 selected = selectedTab == 1,
                 activeColor = PastelSky,

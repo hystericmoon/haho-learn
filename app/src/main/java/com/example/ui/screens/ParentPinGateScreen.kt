@@ -86,9 +86,9 @@ fun ParentPinGateScreen(
     }
 
     val subtitleText = when (state.pinMode) {
-        ParentPinMode.CREATE_FIRST -> "Pilih 4 angka rahasia agar Area Orang Tua tetap aman dari anak."
-        ParentPinMode.CONFIRM_NEW -> "Ketik sekali lagi 4 angka PIN yang sama untuk menyimpan."
-        ParentPinMode.UNLOCK -> "Masukkan 4 angka PIN Orang Tua untuk melihat laporan progres CP."
+        ParentPinMode.CREATE_FIRST -> "Buat 4 angka rahasia agar Area Orang Tua tetap terjaga."
+        ParentPinMode.CONFIRM_NEW -> "Masukkan sekali lagi 4 angka PIN yang sama untuk menyimpan."
+        ParentPinMode.UNLOCK -> "Masukkan 4 angka PIN Orang Tua untuk melihat laporan belajar anak."
         ParentPinMode.FORGOT_CHALLENGE -> "Jawab hitungan berikut untuk mengatur ulang PIN: ${state.recoveryPrompt}"
     }
 
@@ -392,7 +392,7 @@ private fun PinNumericPadPane(
         if (state.pinMode == ParentPinMode.FORGOT_CHALLENGE) {
             Spacer(Modifier.height(2.dp))
             HahoButton(
-                text = "Reset PIN Sekarang",
+                text = "Atur Ulang PIN",
                 onClick = onSubmitRecoveryAnswer,
                 enabled = state.pinInput.isNotEmpty(),
                 fillColor = KomoGreen,

@@ -317,7 +317,7 @@ private fun QuestionStagePane(
                         fillColor = PastelLilac
                     )
                     Text(
-                        text = "Level ${item.difficulty}",
+                        text = "Tingkat ${item.difficulty}",
                         style = MaterialTheme.typography.labelMedium,
                         color = InkPurpleMuted
                     )
@@ -880,7 +880,7 @@ private fun SessionCompleteView(
                 )
 
                 Text(
-                    text = if (state.earnedStars >= 2) "Keren Banget!" else "Latihan Selesai!",
+                    text = if (state.earnedStars >= 2) "Masyaallah, Hebat!" else "Latihan Selesai!",
                     style = MaterialTheme.typography.displayMedium,
                     color = InkPurple
                 )
@@ -894,7 +894,7 @@ private fun SessionCompleteView(
 
                 if (state.latestMasteryPercent > 0) {
                     HahoStickerBadge(
-                        text = "Penguasaan Skill: ${state.latestMasteryPercent}%",
+                        text = "Penguasaan Materi: ${state.latestMasteryPercent}%",
                         fillColor = PastelMint
                     )
                 }
@@ -931,7 +931,7 @@ private fun SessionCompleteView(
                             )
                             Column {
                                 Text(
-                                    text = "Stiker Baru Masuk Ransel!",
+                                    text = "Stiker Baru Berhasil Diraih!",
                                     style = MaterialTheme.typography.labelMedium,
                                     color = InkPurple
                                 )
@@ -961,7 +961,7 @@ private fun SessionCompleteView(
                             .testTag("replay_topic_button")
                     )
                     HahoButton(
-                        text = "Kembali ke Ransel",
+                        text = "Kembali ke Beranda",
                         onClick = onBackHome,
                         fillColor = KomoGreen,
                         textColor = SurfaceWhite,

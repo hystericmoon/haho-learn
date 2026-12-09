@@ -189,7 +189,7 @@ fun AdventureMapView(
                     onClick = {
                         if (stop.status == AdventureStopStatus.LOCKED) {
                             val currentNum = activeStop?.stepNumber ?: 1
-                            lockedToast = "Selesaikan Misi #$currentNum dulu ya untuk membuka ${stop.landmarkName}! (Atau buka bebas dari Daftar Topik.)"
+                            lockedToast = "Selesaikan Misi #$currentNum dulu untuk membuka ${stop.landmarkName}. Kamu juga bisa memilih langsung di Daftar Topik."
                         } else {
                             lockedToast = null
                             onStartStop(stop)
@@ -241,7 +241,7 @@ private fun ActiveQuestStoryCard(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 HahoStickerBadge(
-                    text = if (allDone) "Petualangan Tuntas!" else "Misi #${activeStop.stepNumber} • ${activeStop.landmarkName}",
+                    text = if (allDone) "Rihlah Ilmu Tuntas!" else "Misi #${activeStop.stepNumber} • ${activeStop.landmarkName}",
                     fillColor = SurfaceWhite,
                     icon = Icons.Rounded.Explore
                 )
@@ -270,7 +270,7 @@ private fun ActiveQuestStoryCard(
                 ) {
                     Text(
                         text = if (allDone) {
-                            "Luar biasa, $childName! Semua pulau Kelas $selectedKelas sudah dijelajahi!"
+                            "Alhamdulillah, $childName! Semua misi Kelas $selectedKelas sudah tuntas!"
                         } else {
                             activeStop.topic.title
                         },
@@ -509,13 +509,13 @@ private fun AdventurePathNodeRow(
 
                     if (isCurrent) {
                         Text(
-                            text = "Ketuk untuk jalankan misi bersama Komo!",
+                            text = "Ketuk untuk memulai misi bersama Komo!",
                             style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
                             color = KomoOrange
                         )
                     } else if (isCompleted) {
                         Text(
-                            text = "Tuntas! Ketuk untuk main lagi dengan soal baru.",
+                            text = "Tuntas! Ketuk untuk berlatih lagi dengan soal baru.",
                             style = MaterialTheme.typography.labelSmall,
                             color = InkPurpleMuted
                         )
@@ -603,12 +603,12 @@ private fun ChapterTreasureCheckpoint(chapter: AdventureChapter) {
             }
             Column(modifier = Modifier.weight(1f)) {
                 Text(
-                    text = if (unlocked) "Alhamdulillah! ${chapter.treasureName} Diraih!" else "Lencana Bab ${chapter.index + 1}: ${chapter.treasureName}",
+                    text = if (unlocked) "Alhamdulillah! ${chapter.treasureName} berhasil diraih!" else "Lencana Bab ${chapter.index + 1}: ${chapter.treasureName}",
                     style = MaterialTheme.typography.labelLarge,
                     color = if (unlocked) InkPurple else InkPurpleMuted
                 )
                 Text(
-                    text = if (unlocked) "MasyaAllah, kamu menuntaskan semua misi bab ini!" else "Selesaikan ${chapter.stops.size - chapter.completedCount} misi lagi untuk meraih lencana ini.",
+                    text = if (unlocked) "Masyaallah, semua misi di bab ini sudah kamu tuntaskan!" else "Tuntaskan ${chapter.stops.size - chapter.completedCount} misi lagi untuk meraih lencana ini.",
                     style = MaterialTheme.typography.labelSmall,
                     color = InkPurpleMuted
                 )

@@ -464,7 +464,7 @@ private fun ScenarioCompleteView(
                     icon = Icons.Rounded.Favorite
                 )
                 Text(
-                    text = "Keren Berpikir Bijak!",
+                    text = "Masyaallah, Pilihan yang Bijak!",
                     style = MaterialTheme.typography.displayMedium,
                     color = InkPurple,
                     textAlign = TextAlign.Center
@@ -495,7 +495,7 @@ private fun ScenarioCompleteView(
                         modifier = Modifier.weight(1f)
                     )
                     HahoButton(
-                        text = "Kembali ke Ransel",
+                        text = "Kembali ke Beranda",
                         onClick = onBackHome,
                         fillColor = KomoGreen,
                         textColor = SurfaceWhite,

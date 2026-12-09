@@ -610,25 +610,25 @@ private fun RanselSidebar(
                             .border(2.dp, InkPurple, RoundedCornerShape(10.dp)),
                         contentAlignment = Alignment.Center
                     ) {
-                        Icon(
-                            imageVector = Icons.Rounded.Hearing,
-                            contentDescription = "Studio Fonik & Lafal",
-                            tint = InkPurple,
-                            modifier = Modifier.size(20.dp)
-                        )
-                    }
-                    Column(modifier = Modifier.weight(1f)) {
-                        Text(
-                            text = "Studio Fonik & Lafal",
-                            style = MaterialTheme.typography.titleMedium,
-                            color = InkPurple
-                        )
-                        Text(
-                            text = "Eja ID & lafal EN",
-                            style = MaterialTheme.typography.labelSmall,
-                            color = InkPurpleMuted
-                        )
-                    }
+                                Icon(
+                                    imageVector = Icons.Rounded.Hearing,
+                                    contentDescription = "Latihan Eja & Lafal",
+                                    tint = InkPurple,
+                                    modifier = Modifier.size(20.dp)
+                                )
+                            }
+                            Column(modifier = Modifier.weight(1f)) {
+                                Text(
+                                    text = "Latihan Eja & Lafal",
+                                    style = MaterialTheme.typography.titleMedium,
+                                    color = InkPurple
+                                )
+                                Text(
+                                    text = "Eja kata & lafal Inggris",
+                                    style = MaterialTheme.typography.labelSmall,
+                                    color = InkPurpleMuted
+                                )
+                            }
                 }
             }
         }
@@ -660,7 +660,7 @@ private fun RanselSidebar(
                 }
 
                 Text(
-                    text = "Progres ${state.activeSubject.label} Fase ${state.activeFase}",
+                    text = "Capaian ${state.activeSubject.label} Fase ${state.activeFase}",
                     style = MaterialTheme.typography.labelLarge,
                     color = InkPurple
                 )
@@ -682,7 +682,7 @@ private fun RanselSidebar(
         ) {
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 Text(
-                    text = "Album Stiker Ransel",
+                    text = "Koleksi Stikerku",
                     style = MaterialTheme.typography.titleMedium,
                     color = InkPurple
                 )
@@ -717,7 +717,7 @@ private fun RanselSidebar(
 
         // Parent Area Gate Button
         HahoButton(
-            text = if (hasAppUpdate) "Area Orang Tua • Update" else "Area Orang Tua",
+            text = if (hasAppUpdate) "Area Orang Tua • Baru" else "Area Orang Tua",
             onClick = onOpenParentArea,
             fillColor = if (hasAppUpdate) PastelButter else PaperWarm,
             leadingIcon = Icons.Rounded.Lock,
@@ -861,7 +861,7 @@ private fun SubjectBoard(
             if (showPortfolioGallery) {
                 item(span = { GridItemSpan(maxLineSpan) }) {
                     Text(
-                        text = "Galeri Portofolio Karyaku (${state.portfolioEntries.size})",
+                        text = "Galeri Karyaku (${state.portfolioEntries.size})",
                         style = MaterialTheme.typography.headlineSmall,
                         color = InkPurple,
                         modifier = Modifier.padding(top = 8.dp)
@@ -878,7 +878,7 @@ private fun SubjectBoard(
                             modifier = Modifier.fillMaxWidth()
                         ) {
                             Text(
-                                text = "Belum ada karya di portofoliomu. Pilih salah satu tantangan Seni Rupa di atas, gambar di kanvas, lalu simpan refleksimu!",
+                                text = "Belum ada gambar di galeri karyamu. Pilih tantangan Seni Rupa di atas, gambar di kanvas, lalu simpan karyamu!",
                                 style = MaterialTheme.typography.bodyMedium,
                                 color = InkPurpleMuted
                             )
@@ -992,7 +992,7 @@ private fun TopicStickerCard(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 HahoStickerBadge(
-                    text = "${activityLabel(activityType)} • Kls ${entry.topic.kelas}",
+                    text = "${activityLabel(activityType)} • Kelas ${entry.topic.kelas}",
                     fillColor = entry.accentColor
                 )
                 Row(horizontalArrangement = Arrangement.spacedBy(2.dp)) {
@@ -1034,7 +1034,7 @@ private fun TopicStickerCard(
                 when {
                     mastery != null && mastery.masteryPercent > 0 -> {
                         HahoStickerBadge(
-                            text = "Kuasai ${mastery.masteryPercent}%",
+                            text = "Penguasaan ${mastery.masteryPercent}%",
                             fillColor = PastelMint
                         )
                     }
@@ -1116,13 +1116,13 @@ internal fun subjectIcon(subject: SubjectKey): ImageVector = when (subject) {
 }
 
 internal fun subjectSubtitle(subject: SubjectKey): String = when (subject) {
-    SubjectKey.MATEMATIKA -> "Latihan & alat peraga"
-    SubjectKey.BINDONESIA -> "Membaca & tata bahasa"
-    SubjectKey.IPAS -> "Sains alam & sosial"
-    SubjectKey.PANCASILA -> "Cerita nilai & fakta"
-    SubjectKey.SENI -> "Kanvas & portofolio"
-    SubjectKey.BINGGRIS -> "Kosakata & audio EN"
-    SubjectKey.PAI -> "Budi pekerti (020/2026)"
+    SubjectKey.MATEMATIKA -> "Berhitung & alat peraga"
+    SubjectKey.BINDONESIA -> "Membaca & merangkai kata"
+    SubjectKey.IPAS -> "Ilmu alam & sosial"
+    SubjectKey.PANCASILA -> "Cerita sikap & kebersamaan"
+    SubjectKey.SENI -> "Menggambar & galeri karya"
+    SubjectKey.BINGGRIS -> "Kosakata & cara baca"
+    SubjectKey.PAI -> "Adab, akhlak & ibadah"
 }
 
 @Composable

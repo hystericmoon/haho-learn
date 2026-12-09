@@ -58,11 +58,11 @@ private data class GradeOption(
 )
 
 private val GRADE_OPTIONS = listOf(
-    GradeOption(1, "Fase A", "Membilang & tambah 20", PastelMint),
-    GradeOption(2, "Fase A", "Setengah, jam & koin", PastelSky),
-    GradeOption(3, "Fase B", "Bersusun & perkalian", PastelButter),
-    GradeOption(4, "Fase B", "Pecahan, sudut & data", PastelPeach),
-    GradeOption(5, "Fase C", "KPK, FPB & luas bangun", PastelLilac),
+    GradeOption(1, "Fase A", "Berhitung & penjumlahan sampai 20", PastelMint),
+    GradeOption(2, "Fase A", "Pecahan sederhana, jam & uang", PastelSky),
+    GradeOption(3, "Fase B", "Hitung bersusun & perkalian", PastelButter),
+    GradeOption(4, "Fase B", "Pecahan, sudut & membaca data", PastelPeach),
+    GradeOption(5, "Fase C", "KPK, FPB & luas bangun datar", PastelLilac),
     GradeOption(6, "Fase C", "Rasio, volume & peluang", PastelPink)
 )
 
@@ -167,7 +167,7 @@ private fun WelcomeHeroCard(
                     Spacer(Modifier.height(1.dp))
                 }
                 HahoStickerBadge(
-                    text = "Kurikulum Merdeka • Offline",
+                    text = "Kurikulum Merdeka • Tanpa Internet",
                     fillColor = PastelMint,
                     icon = Icons.Rounded.AutoAwesome
                 )

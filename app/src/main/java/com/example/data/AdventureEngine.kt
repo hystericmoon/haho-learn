@@ -216,18 +216,18 @@ object AdventureEngine {
         topic: CurriculumTopic
     ): String = when (subject) {
         SubjectKey.MATEMATIKA ->
-            "Bismillah! Di $landmark, $friend membantu orang tua berhitung teliti. Ayo selesaikan misi \"${topic.title}\"!"
+            "Bismillah! Di $landmark, $friend membantu orang tua berhitung dengan teliti. Ayo tuntaskan misi \"${topic.title}\"!"
         SubjectKey.BINDONESIA ->
-            "Di $landmark, $friend membuka buku catatan ilmu. Ayo membaca dan pahami misi \"${topic.title}\"!"
+            "Di $landmark, $friend membuka buku catatan ilmu. Ayo baca dan pahami misi \"${topic.title}\"!"
         SubjectKey.IPAS ->
-            "MasyaAllah, indahnya ciptaan Allah di $landmark! Bersama $friend, yuk pelajari \"${topic.title}\"."
+            "Masyaallah, indahnya ciptaan Allah di $landmark! Yuk, pelajari \"${topic.title}\" bersama $friend."
         SubjectKey.PANCASILA ->
-            "Di $landmark, $friend belajar adab, jujur, dan saling menolong. Jalani cerita \"${topic.title}\" bersama!"
+            "Di $landmark, $friend belajar adab, kejujuran, dan saling menolong. Yuk, ikuti cerita \"${topic.title}\"!"
         SubjectKey.SENI ->
-            "Di $landmark, $friend menggambar keindahan alam dan pola geometris. Yuk berkarya di misi \"${topic.title}\"!"
+            "Di $landmark, $friend menggambar keindahan alam dan pola geometris. Yuk, berkarya di misi \"${topic.title}\"!"
         SubjectKey.BINGGRIS ->
-            "Di $landmark, $friend berlatih bahasa Inggris agar kelak bisa menebar ilmu bermanfaat di misi \"${topic.title}\"."
+            "Di $landmark, $friend berlatih bahasa Inggris untuk bekal menuntut ilmu. Ayo mulai misi \"${topic.title}\"!"
         SubjectKey.PAI ->
-            "Alhamdulillah! Di $landmark, mari perkuat iman, adab, dan ibadah sesuai tuntunan melalui \"${topic.title}\"."
+            "Alhamdulillah! Di $landmark, mari kita perkuat iman, adab, dan ibadah lewat misi \"${topic.title}\"."
     }
 }

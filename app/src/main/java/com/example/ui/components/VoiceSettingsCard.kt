@@ -59,7 +59,7 @@ fun VoiceSettingsCard(
     val context = LocalContext.current
     val speedChoices = listOf(
         "Pelan (0.85x)" to 0.85f,
-        "Normal (0.96x)" to 0.96f,
+        "Sedang (0.96x)" to 0.96f,
         "Cepat (1.08x)" to 1.08f
     )
 
@@ -99,7 +99,7 @@ fun VoiceSettingsCard(
                     }
                     Column {
                         Text(
-                            text = "Pengaturan Suara (Gratis)",
+                            text = "Pengaturan Suara",
                             style = MaterialTheme.typography.titleMedium,
                             color = InkPurple
                         )
@@ -138,7 +138,7 @@ fun VoiceSettingsCard(
                         color = InkPurple
                     )
                     Text(
-                        text = "Jika dimatikan, suara hanya berbunyi saat tombol speaker diketuk.",
+                        text = "Jika dimatikan, suara hanya berbunyi saat ikon suara diketuk.",
                         style = MaterialTheme.typography.labelSmall,
                         color = InkPurpleMuted
                     )
@@ -160,7 +160,7 @@ fun VoiceSettingsCard(
             // Speech rate selector
             Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 Text(
-                    text = "Kecepatan bicara:",
+                    text = "Kecepatan suara",
                     style = MaterialTheme.typography.labelLarge,
                     color = InkPurple
                 )
@@ -191,7 +191,7 @@ fun VoiceSettingsCard(
             if (availableVoices.isNotEmpty()) {
                 Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     Text(
-                        text = "Pilih suara Bahasa Indonesia di perangkat:",
+                        text = "Pilih suara bahasa Indonesia di perangkat",
                         style = MaterialTheme.typography.labelLarge,
                         color = InkPurple
                     )
@@ -221,14 +221,14 @@ fun VoiceSettingsCard(
                 }
             } else {
                 Text(
-                    text = "Mengutamakan suara Google Speech Services (gratis & offline). Di emulator pratinjau suara bawaan lebih datar, namun di HP Android jauh lebih natural setelah mengunduh paket suara Google HD.",
+                    text = "Untuk suara yang lebih alami dan jernih, unduh paket suara Google bahasa Indonesia gratis di pengaturan perangkat.",
                     style = MaterialTheme.typography.bodySmall,
                     color = InkPurpleMuted
                 )
             }
 
             HahoButton(
-                text = "Unduh Suara Google HD (Gratis)",
+                text = "Unduh Paket Suara Google (Gratis)",
                 onClick = { IndonesianTtsSpeaker.openInstallVoiceData(context) },
                 fillColor = PastelMint,
                 leadingIcon = Icons.Rounded.Download,

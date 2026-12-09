@@ -297,7 +297,7 @@ fun HahoProgressBar(
             modifier = Modifier
                 .weight(1f)
                 .height(height)
-                .semantics { contentDescription = "Progres ${(clamped * 100).toInt()} persen" }
+                .semantics { contentDescription = "Capaian ${(clamped * 100).toInt()} persen" }
         ) {
             val strokePx = 2.8.dp.toPx()
             val shadowPx = 3.dp.toPx()
@@ -426,7 +426,7 @@ fun HahoFeedbackSheet(
     ) {
         val sheetBg = if (isCorrect) FeedbackCorrectBg else FeedbackRetryBg
         val buttonBg = if (isCorrect) FeedbackCorrectAccent else FeedbackRetryAccent
-        val title = if (isCorrect) "Hebat sekali!" else "Hampir tepat, yuk lihat caranya!"
+        val title = if (isCorrect) "Masyaallah, tepat!" else "Hampir tepat! Yuk, lihat caranya."
 
         HahoTile(
             fillColor = sheetBg,

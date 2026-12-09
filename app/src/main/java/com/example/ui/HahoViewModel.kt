@@ -523,7 +523,7 @@ class HahoViewModel(
             _homeState.update {
                 it.copy(
                     cloudSyncStatus = CloudSyncStatus.Error(
-                        root.localizedMessage ?: "Sinkronisasi tertunda (mode offline aktif)."
+                        root.localizedMessage ?: "Sinkronisasi tertunda karena tidak ada sambungan internet."
                     )
                 )
             }
@@ -603,7 +603,7 @@ class HahoViewModel(
                     state.copy(
                         cloudSyncStatus = CloudSyncStatus.Error(
                             result.exceptionOrNull()?.localizedMessage
-                                ?: "Belum tersinkron (progres tetap aman di HP ini)."
+                                ?: "Belum tersimpan ke akun Google. Catatan belajar tetap aman di perangkat ini."
                         )
                     )
                 }
@@ -719,7 +719,7 @@ class HahoViewModel(
                     updateStatus = UpdateCheckResult.UpToDate(
                         appVersionName = com.example.BuildConfig.VERSION_NAME,
                         contentVersion = 1,
-                        message = "Materi dikembalikan ke paket bawaan offline (v1)."
+                        message = "Materi dikembalikan ke paket bawaan awal (v1)."
                     )
                 )
             }
@@ -945,13 +945,13 @@ class HahoViewModel(
                 val firstItem = reviewItems.first()
                 val syntheticTopic = CurriculumTopic(
                     id = "spaced-review-${state.activeFase}",
-                    title = "Ulang Pintar (${due.size} Skill)",
+                    title = "Ulang Pintar (${due.size} Materi)",
                     kelas = state.selectedKelas.coerceIn(1, 6),
                     order = 0,
                     skills = listOf(
                         com.example.data.model.CurriculumSkill(
                             id = "spaced-review-skill",
-                            desc = "Mengulang keterampilan agar makin menempel",
+                            desc = "Mengulang materi agar makin kuat diingat",
                             activityType = "drill"
                         )
                     ),
@@ -961,7 +961,7 @@ class HahoViewModel(
                     subject = primarySubject,
                     topic = syntheticTopic,
                     elementId = "spaced_review",
-                    elementName = "Ulang Pintar (Spaced Repetition)",
+                    elementName = "Ulang Pintar",
                     fase = state.activeFase,
                     isSpacedReview = true,
                     items = reviewItems,
@@ -1480,9 +1480,9 @@ class HahoViewModel(
             cards = deck,
             currentIndex = 0,
             statusMessage = if (mode == PhonicsMode.INDONESIAN_SYLLABLES) {
-                "Ketuk suku kata untuk mendengar, lalu ucapkan kata dengan jelas!"
+                "Ketuk tiap suku kata untuk mendengar, lalu ucapkan dengan jelas!"
             } else {
-                "Dengarkan pelafalan bahasa Inggris, lalu coba tirukan!"
+                "Dengarkan cara bacanya dalam bahasa Inggris, lalu tirukan!"
             }
         )
         _homeState.update { it.copy(screen = AppScreen.PHONICS) }
@@ -1529,9 +1529,9 @@ class HahoViewModel(
                 matchScore = score,
                 isMatched = matched,
                 statusMessage = if (matched) {
-                    "Keren! Pelafalanmu cocok ($score%). Lanjut ke kata berikutnya!"
+                    "Masyaallah, tepat! Lafalmu cocok ($score%). Lanjut ke kata berikutnya!"
                 } else {
-                    "Terdengar \"$spoken\" ($score%). Coba dengar versi pelan lalu ucapkan lagi ya!"
+                    "Terdengar \"$spoken\" ($score%). Coba dengar versi pelan lalu ucapkan lagi."
                 }
             )
         }
@@ -1543,7 +1543,7 @@ class HahoViewModel(
                 isListening = false,
                 isMatched = true,
                 matchScore = 100,
-                statusMessage = "Bagus! Kamu sudah berlatih mengucapkan kata ini dengan lantang."
+                statusMessage = "Bagus! Kamu sudah berlatih mengucapkan kata ini dengan jelas."
             )
         }
     }
@@ -1563,9 +1563,9 @@ class HahoViewModel(
                     isMatched = false,
                     completedCount = newCompleted,
                     statusMessage = if (it.mode == PhonicsMode.INDONESIAN_SYLLABLES) {
-                        "Ketuk suku kata untuk mendengar, lalu ucapkan kata dengan jelas!"
+                        "Ketuk tiap suku kata untuk mendengar, lalu ucapkan dengan jelas!"
                     } else {
-                        "Dengarkan pelafalan bahasa Inggris, lalu coba tirukan!"
+                        "Dengarkan cara bacanya dalam bahasa Inggris, lalu tirukan!"
                     }
                 )
             }
@@ -1580,7 +1580,7 @@ class HahoViewModel(
                     isListening = false,
                     completedCount = newCompleted,
                     isComplete = true,
-                    statusMessage = "Hebat! Kamu menyelesaikan sesi latihan fonik & lafal."
+                    statusMessage = "Alhamdulillah! Kamu sudah menyelesaikan sesi latihan eja dan lafal."
                 )
             }
         }
@@ -1685,7 +1685,7 @@ class HahoViewModel(
             _parentState.update {
                 it.copy(
                     pinInput = "",
-                    pinError = "Jawaban belum tepat. Silakan hitung kembali ya."
+                    pinError = "Jawaban belum tepat. Silakan hitung kembali."
                 )
             }
         }
@@ -1716,7 +1716,7 @@ class HahoViewModel(
                             pinMode = ParentPinMode.CREATE_FIRST,
                             pendingNewPin = "",
                             pinInput = "",
-                            pinError = "PIN kedua tidak cocok. Silakan buat ulang 4 angka."
+                            pinError = "PIN kedua belum sama. Silakan buat ulang 4 angka."
                         )
                     }
                 }
@@ -1729,7 +1729,7 @@ class HahoViewModel(
                     _parentState.update {
                         it.copy(
                             pinInput = "",
-                            pinError = "PIN kurang tepat, coba lagi ya."
+                            pinError = "PIN belum tepat. Silakan coba lagi."
                         )
                     }
                 }

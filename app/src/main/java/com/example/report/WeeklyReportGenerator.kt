@@ -65,11 +65,11 @@ object WeeklyReportGenerator {
 
         val recommendation = when {
             dueSkills.isNotEmpty() ->
-                "Ada ${dueSkills.size} keterampilan yang siap diulang melalui fitur 'Ulang Pintar' (Spaced Repetition) agar makin menempel."
+                "Ada ${dueSkills.size} materi yang siap diulang lewat fitur Ulang Pintar agar makin kuat diingat."
             playedRecently == 0 ->
-                "Yuk ajak $childName menyelesaikan 1 topik singkat (5 menit) minggu ini untuk menjaga kebiasaan belajar!"
+                "Yuk, ajak $childName menuntaskan 1 topik singkat (5 menit) minggu ini agar kebiasaan belajar tetap terjaga!"
             avgMastery >= 80 ->
-                "Penguasaan materi $childName sangat baik ($avgMastery%)! Boleh coba topik baru atau latihan Studio Fonik & Lafal."
+                "Penguasaan materi $childName sangat baik ($avgMastery%)! Boleh lanjut ke topik baru atau Latihan Eja & Lafal."
             else ->
                 "Teruskan latihan rutin 10–15 menit per hari dan bacakan cerita bersama untuk memperkuat pemahaman."
         }
@@ -102,15 +102,15 @@ object WeeklyReportGenerator {
         sb.appendLine("• Total Bintang: ${report.totalStars}")
         sb.appendLine("• Stiker Nusantara: ${report.totalStickers}")
         sb.appendLine("• Topik Tuntas: ${report.topicsCompletedTotal} topik")
-        sb.appendLine("• Aktivitas 7 Hari Terakhir: ${report.topicsPlayedLast7Days} topik dimainkan")
-        sb.appendLine("• Rata-rata Penguasaan Skill: ${report.averageMasteryPercent}%")
-        sb.appendLine("• Karya Portofolio Seni: ${report.portfolioCount} karya")
-        sb.appendLine("• Jadwal Ulang Pintar (Spaced Repetition): ${report.dueReviewCount} skill")
+        sb.appendLine("• Aktivitas 7 Hari Terakhir: ${report.topicsPlayedLast7Days} topik dipelajari")
+        sb.appendLine("• Rata-rata Penguasaan Materi: ${report.averageMasteryPercent}%")
+        sb.appendLine("• Karya Seni Anak: ${report.portfolioCount} karya")
+        sb.appendLine("• Jadwal Ulang Pintar: ${report.dueReviewCount} materi")
         if (report.elementSummaries.isNotEmpty()) {
             sb.appendLine()
-            sb.appendLine("PROGRES PER ELEMEN CP:")
+            sb.appendLine("CAPAIAN PER ELEMEN CP:")
             report.elementSummaries.forEach { el ->
-                val masteryPart = el.averageMasteryPercent?.let { " | Kuasai $it%" }.orEmpty()
+                val masteryPart = el.averageMasteryPercent?.let { " | Penguasaan $it%" }.orEmpty()
                 sb.appendLine("- ${el.subject.label} (${el.elementName}): ${el.completedTopics}/${el.totalTopics} topik$masteryPart")
             }
         }
@@ -118,7 +118,7 @@ object WeeklyReportGenerator {
         sb.appendLine("SARAN PENDAMPINGAN:")
         sb.appendLine(report.recommendationText)
         sb.appendLine()
-        sb.append("Dibuat secara offline & 100% gratis dengan Haho Learn.")
+        sb.append("Dibuat tanpa internet dan gratis sepenuhnya dengan Haho Learn.")
         return sb.toString()
     }
 
@@ -195,7 +195,7 @@ object WeeklyReportGenerator {
                 ${escapeHtml(report.recommendationText)}
               </div>
               <div class="footer">
-                Haho Learn — Kurikulum Merdeka SD (CP 046/H/KR/2025) • 100% Offline &amp; Gratis
+                Haho Learn — Kurikulum Merdeka SD (CP 046/H/KR/2025) • Gratis &amp; Tanpa Internet
               </div>
             </body>
             </html>

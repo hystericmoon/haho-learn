@@ -139,7 +139,7 @@ internal fun ParentSummaryMetricsCard(
                     icon = Icons.Rounded.TrendingUp,
                     iconBg = PastelSky,
                     value = "$avgMastery%",
-                    label = "Rata-rata Kuasai",
+                    label = "Rata-rata Penguasaan",
                     modifier = Modifier.weight(1f)
                 )
             }
@@ -161,7 +161,7 @@ internal fun ParentSummaryMetricsCard(
                     icon = Icons.Rounded.Palette,
                     iconBg = PastelLilac,
                     value = "$portfolioCount karya",
-                    label = "Portofolio Seni",
+                    label = "Karya Seni",
                     modifier = Modifier.weight(1f)
                 )
             }
@@ -265,7 +265,7 @@ internal fun WeeklyReportSummaryCard(
                             color = InkPurple
                         )
                         Text(
-                            text = "$topicsPlayedLast7Days topik (7 hari) • $dueReviewCount perlu diulang",
+                            text = "$topicsPlayedLast7Days topik dalam 7 hari • $dueReviewCount siap diulang",
                             style = MaterialTheme.typography.labelSmall,
                             color = InkPurpleMuted
                         )
@@ -329,13 +329,13 @@ internal fun CloudSyncAccountCard(
     modifier: Modifier = Modifier
 ) {
     val (statusLabel, statusBg, statusIcon) = when (syncStatus) {
-        CloudSyncStatus.Idle -> Triple("Siap Sinkron", PaperWarm, Icons.Rounded.CloudSync)
+        CloudSyncStatus.Idle -> Triple("Siap Disinkronkan", PaperWarm, Icons.Rounded.CloudSync)
         CloudSyncStatus.Syncing -> Triple("Menyinkronkan...", PastelButter, Icons.Rounded.Sync)
         is CloudSyncStatus.Synced -> {
             val timeStr = SimpleDateFormat("HH:mm", Locale.getDefault()).format(Date(syncStatus.syncedAtMillis))
-            Triple("Tersinkron $timeStr", PastelMint, Icons.Rounded.CloudDone)
+            Triple("Tersimpan $timeStr", PastelMint, Icons.Rounded.CloudDone)
         }
-        is CloudSyncStatus.Error -> Triple("Mode Offline", PastelPeach, Icons.Rounded.CloudOff)
+        is CloudSyncStatus.Error -> Triple("Tanpa Internet", PastelPeach, Icons.Rounded.CloudOff)
     }
 
     HahoTile(
@@ -376,7 +376,7 @@ internal fun CloudSyncAccountCard(
                         overflow = TextOverflow.Ellipsis
                     )
                     Text(
-                        text = email.ifBlank { "Terhubung ke Cloud Sync" },
+                        text = email.ifBlank { "Tersambung ke akun Google" },
                         style = MaterialTheme.typography.labelSmall,
                         color = InkPurpleMuted,
                         maxLines = 1,
@@ -409,7 +409,7 @@ internal fun CloudSyncAccountCard(
                 )
             } else {
                 Text(
-                    text = "Progres anak, bintang, stiker, dan jadwal Ulang Pintar otomatis tersimpan ke akun Google ini agar sama di HP & tablet lain.",
+                    text = "Catatan belajar, bintang, stiker, dan jadwal Ulang Pintar otomatis tersimpan di akun Google ini agar sama di ponsel maupun tablet.",
                     style = MaterialTheme.typography.bodySmall,
                     color = InkPurpleMuted
                 )
@@ -418,7 +418,7 @@ internal fun CloudSyncAccountCard(
                     horizontalArrangement = Arrangement.spacedBy(10.dp)
                 ) {
                     HahoButton(
-                        text = if (syncStatus == CloudSyncStatus.Syncing) "Sinkron..." else "Sinkronkan",
+                        text = if (syncStatus == CloudSyncStatus.Syncing) "Menyinkronkan..." else "Sinkronkan",
                         onClick = onSyncNow,
                         enabled = syncStatus != CloudSyncStatus.Syncing,
                         fillColor = PastelMint,
@@ -572,7 +572,7 @@ internal fun CpProgressSection(
         verticalArrangement = Arrangement.spacedBy(10.dp)
     ) {
         ParentSectionLabel(
-            title = "Progres per Elemen CP",
+            title = "Capaian per Elemen CP",
             subtitle = "Capaian Pembelajaran Kurikulum Merdeka"
         )
 
@@ -732,7 +732,7 @@ internal fun UpcomingAndPaiSection(
                 ) {
                     Icon(Icons.Rounded.AutoAwesome, contentDescription = null, tint = InkPurple)
                     Text(
-                        text = "MasyaAllah! Semua topik pada fase ini sudah pernah diselesaikan. Anak dapat mengulang dengan soal baru.",
+                        text = "Masyaallah! Semua topik di fase ini sudah pernah dituntaskan. Anak dapat mengulang dengan soal baru.",
                         style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.SemiBold),
                         color = InkPurple
                     )
@@ -808,7 +808,7 @@ internal fun UpcomingAndPaiSection(
         if (paiReviewTopics.isNotEmpty()) {
             ParentSectionLabel(
                 title = "Tinjauan Orang Tua: PAI",
-                subtitle = "CP BKPDM 020/2026 — aktifkan setelah ditinjau"
+                subtitle = "Aktifkan setelah orang tua meninjau materi"
             )
             HahoTile(
                 fillColor = SurfaceWhite,
@@ -880,7 +880,7 @@ internal fun UpcomingAndPaiSection(
 
         // 3. Portfolio Seni Rupa
         ParentSectionLabel(
-            title = "Portofolio Seni Rupa (${portfolio.size})",
+            title = "Karya Seni Anak (${portfolio.size})",
             subtitle = "Hasil karya dan catatan refleksi anak"
         )
         if (portfolio.isEmpty()) {
