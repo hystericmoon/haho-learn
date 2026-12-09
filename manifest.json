@@ -1,8 +1,9 @@
 {
   "latest_version_code": 3,
   "latest_version_name": "1.2",
-  "store_url": "https://play.google.com/store/apps/details?id=com.aistudio.haholearn.kmdrtx",
-  "release_notes": "Pembaruan v1.2: perbaikan token Firebase App Check agar suara alami Gemini 3.1 Flash berjalan lancar di ponsel Android, serta pembaruan aplikasi langsung di dalam aplikasi melalui Google Play.",
+  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.2/haho-learn-v1.2.apk",
+  "store_url": "https://github.com/hystericmoon/haho-learn/releases/latest",
+  "release_notes": "Pembaruan v1.2: perbaikan token Firebase App Check agar suara alami Gemini 3.1 Flash berjalan lancar di ponsel Android, serta unduh & pasang pembaruan langsung di dalam aplikasi.",
   "content_version": 1,
   "content_files": []
 }

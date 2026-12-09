@@ -129,7 +129,6 @@ fun HomeScreen(
     onSwitchChild: (Long) -> Unit,
     onCreateChild: (String, Int, String) -> Unit,
     onDeleteChild: (Long) -> Unit,
-    hasPlayUpdateAvailable: Boolean = false,
     modifier: Modifier = Modifier
 ) {
     val curriculum = state.curriculum
@@ -191,8 +190,7 @@ fun HomeScreen(
         SubjectKey.availableFor(state.activeFase, state.paiParentApproved)
     }
 
-    val hasAppUpdate = hasPlayUpdateAvailable ||
-        state.updateStatus is UpdateCheckResult.AppUpdateAvailable
+    val hasAppUpdate = state.updateStatus is UpdateCheckResult.AppUpdateAvailable
     var mobileTab by rememberSaveable { mutableIntStateOf(0) }
     var useAdventureMode by rememberSaveable { mutableStateOf(true) }
     var showProfileDialog by remember { mutableStateOf(false) }

@@ -22,10 +22,11 @@ import androidx.compose.material.icons.rounded.CloudSync
 import androidx.compose.material.icons.rounded.Download
 import androidx.compose.material.icons.rounded.ExpandLess
 import androidx.compose.material.icons.rounded.ExpandMore
+import androidx.compose.material.icons.rounded.InstallMobile
 import androidx.compose.material.icons.rounded.Refresh
-import androidx.compose.material.icons.rounded.RestartAlt
 import androidx.compose.material.icons.rounded.Restore
 import androidx.compose.material.icons.rounded.Save
+import androidx.compose.material.icons.rounded.Security
 import androidx.compose.material.icons.rounded.SystemUpdateAlt
 import androidx.compose.material.icons.rounded.Warning
 import androidx.compose.material3.CircularProgressIndicator
@@ -50,7 +51,7 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.example.BuildConfig
-import com.example.data.update.PlayUpdateUiState
+import com.example.data.update.ApkDownloadState
 import com.example.data.update.UpdateCheckResult
 import com.example.ui.theme.HahoTokens
 import com.example.ui.theme.InkPurple
@@ -75,12 +76,11 @@ fun AutoUpdateCard(
     contentVersion: Int,
     lastUpdateCheckAt: Long,
     updateStatus: UpdateCheckResult,
-    playUpdateState: PlayUpdateUiState = PlayUpdateUiState.Idle,
+    apkDownloadState: ApkDownloadState = ApkDownloadState.Idle,
     onToggleAutoUpdate: (Boolean) -> Unit,
     onSaveManifestUrl: (String) -> Unit,
     onCheckUpdatesNow: () -> Unit,
-    onStartPlayUpdate: () -> Unit = {},
-    onCompletePlayUpdate: () -> Unit = {},
+    onDownloadAndInstallUpdate: () -> Unit = {},
     onResetContentOverlays: () -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -134,7 +134,7 @@ fun AutoUpdateCard(
                     }
                     Column {
                         Text(
-                            text = "Pembaruan Otomatis",
+                            text = "Pembaruan Langsung",
                             style = MaterialTheme.typography.titleMedium,
                             color = InkPurple
                         )
@@ -151,22 +151,12 @@ fun AutoUpdateCard(
                 )
             }
 
-            // Native Google Play In-App Update status banner (updates directly inside the app)
-            if (playUpdateState !is PlayUpdateUiState.Idle) {
-                PlayInAppUpdateBanner(
-                    state = playUpdateState,
-                    onStartUpdate = onStartPlayUpdate,
-                    onCompleteUpdate = onCompletePlayUpdate
-                )
-            }
-
-            // Curriculum content & fallback status banner
+            // Live status & direct in-app APK installer banner
             UpdateStatusBanner(
                 status = updateStatus,
-                playUpdateState = playUpdateState,
+                apkDownloadState = apkDownloadState,
                 lastCheckedText = formattedLastCheck,
-                onStartPlayUpdate = onStartPlayUpdate,
-                onCompletePlayUpdate = onCompletePlayUpdate
+                onDownloadAndInstallUpdate = onDownloadAndInstallUpdate
             )
 
             // Auto-update toggle row
@@ -186,7 +176,7 @@ fun AutoUpdateCard(
                         color = InkPurple
                     )
                     Text(
-                        text = "Memeriksa pembaruan aplikasi Google Play dan materi pelajaran langsung di dalam aplikasi tanpa mengganggu belajar.",
+                        text = "Memeriksa versi aplikasi dan materi baru langsung di dalam aplikasi tanpa membuka peramban.",
                         style = MaterialTheme.typography.labelSmall,
                         color = InkPurpleMuted
                     )
@@ -206,17 +196,16 @@ fun AutoUpdateCard(
             }
 
             // Primary check now action
-            val isChecking = updateStatus is UpdateCheckResult.Checking ||
-                playUpdateState is PlayUpdateUiState.Checking
+            val isBusy = updateStatus is UpdateCheckResult.Checking ||
+                apkDownloadState is ApkDownloadState.Downloading
             HahoButton(
-                text = if (isChecking) {
+                text = if (updateStatus is UpdateCheckResult.Checking) {
                     "Memeriksa Pembaruan..."
                 } else {
                     "Periksa Pembaruan Sekarang"
                 },
                 onClick = onCheckUpdatesNow,
-                enabled = !isChecking && playUpdateState !is PlayUpdateUiState.Downloading &&
-                    playUpdateState !is PlayUpdateUiState.Installing,
+                enabled = !isBusy,
                 fillColor = SunYellow,
                 leadingIcon = Icons.Rounded.Refresh,
                 shadowSize = HahoTokens.ShadowSmall,
@@ -239,7 +228,7 @@ fun AutoUpdateCard(
                 )
             }
 
-            // Collapsible HTTPS manifest server config (keeps mobile view clean & distilled)
+            // Collapsible HTTPS manifest server config
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
@@ -253,13 +242,13 @@ fun AutoUpdateCard(
                 horizontalArrangement = Arrangement.SpaceBetween
             ) {
                 Text(
-                    text = "Sumber Materi Tambahan (Opsional)",
+                    text = "Sumber Pembaruan (Opsional)",
                     style = MaterialTheme.typography.labelLarge,
                     color = InkPurple
                 )
                 Icon(
                     imageVector = if (showServerConfig) Icons.Rounded.ExpandLess else Icons.Rounded.ExpandMore,
-                    contentDescription = if (showServerConfig) "Tutup pengaturan sumber materi" else "Buka pengaturan sumber materi",
+                    contentDescription = if (showServerConfig) "Tutup pengaturan sumber pembaruan" else "Buka pengaturan sumber pembaruan",
                     tint = InkPurple
                 )
             }
@@ -274,7 +263,7 @@ fun AutoUpdateCard(
                     verticalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
                     Text(
-                        text = "Masukkan tautan HTTPS daftar materi untuk mengunduh pembaruan soal dan bacaan secara aman.",
+                        text = "Masukkan tautan HTTPS daftar pembaruan untuk mengunduh versi baru dan materi tambahan secara langsung.",
                         style = MaterialTheme.typography.bodySmall,
                         color = InkPurpleMuted
                     )
@@ -321,7 +310,7 @@ fun AutoUpdateCard(
                     }
                     if (urlSavedHint) {
                         Text(
-                            text = "Tautan sumber materi disimpan.",
+                            text = "Tautan sumber pembaruan disimpan.",
                             style = MaterialTheme.typography.labelMedium,
                             color = KomoGreen
                         )
@@ -333,187 +322,21 @@ fun AutoUpdateCard(
 }
 
 @Composable
-private fun PlayInAppUpdateBanner(
-    state: PlayUpdateUiState,
-    onStartUpdate: () -> Unit,
-    onCompleteUpdate: () -> Unit
-) {
-    val bgColor = when (state) {
-        is PlayUpdateUiState.Available -> PastelButter
-        is PlayUpdateUiState.Downloading -> PastelSky
-        is PlayUpdateUiState.DownloadedReadyToInstall -> PastelMint
-        is PlayUpdateUiState.Installing -> PastelSky
-        is PlayUpdateUiState.UpToDate -> PastelMint
-        is PlayUpdateUiState.Message -> if (state.isWarning) PastelPeach else PaperWarm
-        else -> PaperWarm
-    }
-
-    Column(
-        modifier = Modifier
-            .fillMaxWidth()
-            .background(bgColor, RoundedCornerShape(HahoTokens.RadiusMedium))
-            .border(2.dp, InkPurple, RoundedCornerShape(HahoTokens.RadiusMedium))
-            .padding(12.dp)
-            .testTag("play_in_app_update_banner"),
-        verticalArrangement = Arrangement.spacedBy(8.dp)
-    ) {
-        Row(
-            verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(10.dp)
-        ) {
-            when (state) {
-                is PlayUpdateUiState.Checking, is PlayUpdateUiState.Installing -> {
-                    CircularProgressIndicator(
-                        color = InkPurple,
-                        strokeWidth = 2.5.dp,
-                        modifier = Modifier.size(22.dp)
-                    )
-                }
-                is PlayUpdateUiState.Available -> {
-                    Icon(
-                        imageVector = Icons.Rounded.SystemUpdateAlt,
-                        contentDescription = null,
-                        tint = KomoOrange,
-                        modifier = Modifier.size(24.dp)
-                    )
-                }
-                is PlayUpdateUiState.Downloading -> {
-                    Icon(
-                        imageVector = Icons.Rounded.Download,
-                        contentDescription = null,
-                        tint = InkPurple,
-                        modifier = Modifier.size(24.dp)
-                    )
-                }
-                is PlayUpdateUiState.DownloadedReadyToInstall, is PlayUpdateUiState.UpToDate -> {
-                    Icon(
-                        imageVector = Icons.Rounded.CheckCircle,
-                        contentDescription = null,
-                        tint = KomoGreen,
-                        modifier = Modifier.size(24.dp)
-                    )
-                }
-                is PlayUpdateUiState.Message -> {
-                    Icon(
-                        imageVector = if (state.isWarning) Icons.Rounded.Warning else Icons.Rounded.CloudDone,
-                        contentDescription = null,
-                        tint = if (state.isWarning) KomoOrange else InkPurple,
-                        modifier = Modifier.size(24.dp)
-                    )
-                }
-                PlayUpdateUiState.Idle -> Unit
-            }
-
-            Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                val title = when (state) {
-                    is PlayUpdateUiState.Checking -> "Memeriksa Google Play..."
-                    is PlayUpdateUiState.UpToDate -> "Aplikasi Google Play Terbaru"
-                    is PlayUpdateUiState.Available -> "Pembaruan Aplikasi Siap Diunduh"
-                    is PlayUpdateUiState.Downloading -> {
-                        val pct = (state.progressFraction * 100).toInt()
-                        if (state.totalBytesToDownload > 0L) {
-                            "Mengunduh Pembaruan ($pct%)"
-                        } else {
-                            "Menyiapkan Unduhan..."
-                        }
-                    }
-                    is PlayUpdateUiState.DownloadedReadyToInstall -> "Pembaruan Siap Dipasang!"
-                    is PlayUpdateUiState.Installing -> "Memasang Pembaruan..."
-                    is PlayUpdateUiState.Message -> "Pembaruan Dalam Aplikasi"
-                    PlayUpdateUiState.Idle -> ""
-                }
-                val detail = when (state) {
-                    is PlayUpdateUiState.Checking -> "Menghubungi layanan pembaruan Google Play..."
-                    is PlayUpdateUiState.UpToDate -> "Haho Learn v${BuildConfig.VERSION_NAME} sudah menggunakan versi terbaru dari Google Play."
-                    is PlayUpdateUiState.Available -> "Versi terbaru (build ${state.availableVersionCode}) dapat langsung diunduh dan dipasang di dalam aplikasi."
-                    is PlayUpdateUiState.Downloading -> "Proses pengunduhan berjalan di latar belakang. Anak tetap dapat belajar."
-                    is PlayUpdateUiState.DownloadedReadyToInstall -> "Unduhan selesai. Ketuk tombol di bawah untuk memasang dan memulai ulang Haho Learn."
-                    is PlayUpdateUiState.Installing -> "Mohon tunggu sebentar, aplikasi akan dimulai ulang otomatis."
-                    is PlayUpdateUiState.Message -> state.text
-                    PlayUpdateUiState.Idle -> ""
-                }
-                Text(
-                    text = title,
-                    style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
-                    color = InkPurple
-                )
-                Text(
-                    text = detail,
-                    style = MaterialTheme.typography.bodySmall,
-                    color = InkPurple
-                )
-            }
-        }
-
-        if (state is PlayUpdateUiState.Downloading) {
-            if (state.totalBytesToDownload > 0L) {
-                LinearProgressIndicator(
-                    progress = { state.progressFraction },
-                    color = KomoGreen,
-                    trackColor = SurfaceWhite,
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .height(10.dp)
-                        .clip(RoundedCornerShape(999.dp))
-                        .border(1.5.dp, InkPurple, RoundedCornerShape(999.dp))
-                )
-            } else {
-                LinearProgressIndicator(
-                    color = KomoGreen,
-                    trackColor = SurfaceWhite,
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .height(10.dp)
-                        .clip(RoundedCornerShape(999.dp))
-                        .border(1.5.dp, InkPurple, RoundedCornerShape(999.dp))
-                )
-            }
-        }
-
-        if (state is PlayUpdateUiState.Available) {
-            HahoButton(
-                text = "Perbarui Sekarang (Di Dalam Aplikasi)",
-                onClick = onStartUpdate,
-                fillColor = KomoGreen,
-                textColor = SurfaceWhite,
-                leadingIcon = Icons.Rounded.SystemUpdateAlt,
-                shadowSize = HahoTokens.ShadowSmall,
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .testTag("start_play_in_app_update_button")
-            )
-        }
-
-        if (state is PlayUpdateUiState.DownloadedReadyToInstall) {
-            HahoButton(
-                text = "Pasang & Mulai Ulang",
-                onClick = onCompleteUpdate,
-                fillColor = KomoGreen,
-                textColor = SurfaceWhite,
-                leadingIcon = Icons.Rounded.RestartAlt,
-                shadowSize = HahoTokens.ShadowSmall,
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .testTag("complete_play_in_app_update_button")
-            )
-        }
-    }
-}
-
-@Composable
 private fun UpdateStatusBanner(
     status: UpdateCheckResult,
-    playUpdateState: PlayUpdateUiState,
+    apkDownloadState: ApkDownloadState,
     lastCheckedText: String,
-    onStartPlayUpdate: () -> Unit,
-    onCompletePlayUpdate: () -> Unit
+    onDownloadAndInstallUpdate: () -> Unit
 ) {
-    val bgColor = when (status) {
-        is UpdateCheckResult.AppUpdateAvailable -> PastelButter
-        is UpdateCheckResult.ContentUpdated -> PastelMint
-        is UpdateCheckResult.UpToDate -> PastelMint
-        is UpdateCheckResult.Error -> PastelPeach
-        is UpdateCheckResult.OfflineMode -> PaperWarm
+    val bgColor = when {
+        apkDownloadState is ApkDownloadState.Error -> PastelPeach
+        apkDownloadState is ApkDownloadState.Downloading -> PastelSky
+        apkDownloadState is ApkDownloadState.ReadyToInstall -> PastelMint
+        status is UpdateCheckResult.AppUpdateAvailable -> PastelButter
+        status is UpdateCheckResult.ContentUpdated -> PastelMint
+        status is UpdateCheckResult.UpToDate -> PastelMint
+        status is UpdateCheckResult.Error -> PastelPeach
+        status is UpdateCheckResult.OfflineMode -> PaperWarm
         else -> PastelSky.copy(alpha = 0.45f)
     }
 
@@ -529,39 +352,39 @@ private fun UpdateStatusBanner(
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(10.dp)
         ) {
-            when (status) {
-                is UpdateCheckResult.Checking -> {
+            when {
+                status is UpdateCheckResult.Checking -> {
                     CircularProgressIndicator(
                         color = InkPurple,
                         strokeWidth = 2.5.dp,
                         modifier = Modifier.size(22.dp)
                     )
                 }
-                is UpdateCheckResult.AppUpdateAvailable -> {
+                apkDownloadState is ApkDownloadState.Downloading -> {
                     Icon(
-                        imageVector = Icons.Rounded.SystemUpdateAlt,
+                        imageVector = Icons.Rounded.Download,
                         contentDescription = null,
-                        tint = KomoOrange,
+                        tint = InkPurple,
                         modifier = Modifier.size(24.dp)
                     )
                 }
-                is UpdateCheckResult.ContentUpdated, is UpdateCheckResult.UpToDate -> {
+                apkDownloadState is ApkDownloadState.ReadyToInstall -> {
                     Icon(
-                        imageVector = Icons.Rounded.CheckCircle,
+                        imageVector = Icons.Rounded.InstallMobile,
                         contentDescription = null,
                         tint = KomoGreen,
                         modifier = Modifier.size(24.dp)
                     )
                 }
-                is UpdateCheckResult.OfflineMode -> {
+                apkDownloadState is ApkDownloadState.NeedsInstallPermission -> {
                     Icon(
-                        imageVector = Icons.Rounded.CloudOff,
+                        imageVector = Icons.Rounded.Security,
                         contentDescription = null,
-                        tint = InkPurpleMuted,
+                        tint = KomoOrange,
                         modifier = Modifier.size(24.dp)
                     )
                 }
-                is UpdateCheckResult.Error -> {
+                apkDownloadState is ApkDownloadState.Error || status is UpdateCheckResult.Error -> {
                     Icon(
                         imageVector = Icons.Rounded.Warning,
                         contentDescription = null,
@@ -569,7 +392,31 @@ private fun UpdateStatusBanner(
                         modifier = Modifier.size(24.dp)
                     )
                 }
-                is UpdateCheckResult.Idle -> {
+                status is UpdateCheckResult.AppUpdateAvailable -> {
+                    Icon(
+                        imageVector = Icons.Rounded.SystemUpdateAlt,
+                        contentDescription = null,
+                        tint = KomoOrange,
+                        modifier = Modifier.size(24.dp)
+                    )
+                }
+                status is UpdateCheckResult.ContentUpdated || status is UpdateCheckResult.UpToDate -> {
+                    Icon(
+                        imageVector = Icons.Rounded.CheckCircle,
+                        contentDescription = null,
+                        tint = KomoGreen,
+                        modifier = Modifier.size(24.dp)
+                    )
+                }
+                status is UpdateCheckResult.OfflineMode -> {
+                    Icon(
+                        imageVector = Icons.Rounded.CloudOff,
+                        contentDescription = null,
+                        tint = InkPurpleMuted,
+                        modifier = Modifier.size(24.dp)
+                    )
+                }
+                else -> {
                     Icon(
                         imageVector = Icons.Rounded.CloudDone,
                         contentDescription = null,
@@ -580,24 +427,57 @@ private fun UpdateStatusBanner(
             }
 
             Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                val title = when (status) {
-                    is UpdateCheckResult.Idle -> "Materi Siap Dipakai Tanpa Internet"
-                    is UpdateCheckResult.Checking -> "Memeriksa pembaruan materi..."
-                    is UpdateCheckResult.OfflineMode -> "Sedang Tanpa Internet"
-                    is UpdateCheckResult.UpToDate -> "Materi Sudah Terbaru"
-                    is UpdateCheckResult.ContentUpdated -> "Materi Diperbarui ke v${status.newContentVersion}"
-                    is UpdateCheckResult.AppUpdateAvailable -> "Versi Baru Tersedia: v${status.latestVersionName}"
-                    is UpdateCheckResult.Error -> "Pemeriksaan Belum Berhasil"
+                val title = when {
+                    apkDownloadState is ApkDownloadState.Downloading -> {
+                        val pct = (apkDownloadState.progressFraction * 100).toInt()
+                        if (apkDownloadState.totalBytes > 0L) {
+                            "Mengunduh v${apkDownloadState.versionName} ($pct%)"
+                        } else {
+                            "Mengunduh v${apkDownloadState.versionName}..."
+                        }
+                    }
+                    apkDownloadState is ApkDownloadState.ReadyToInstall ->
+                        "v${apkDownloadState.versionName} Siap Dipasang!"
+                    apkDownloadState is ApkDownloadState.NeedsInstallPermission ->
+                        "Perlu Izin Pasang Aplikasi"
+                    apkDownloadState is ApkDownloadState.Error ->
+                        "Unduhan Belum Berhasil"
+                    status is UpdateCheckResult.Idle -> "Siap Dipakai Tanpa Internet"
+                    status is UpdateCheckResult.Checking -> "Memeriksa pembaruan..."
+                    status is UpdateCheckResult.OfflineMode -> "Sedang Tanpa Internet"
+                    status is UpdateCheckResult.UpToDate -> "Sudah Versi Terbaru"
+                    status is UpdateCheckResult.ContentUpdated -> "Materi Diperbarui ke v${status.newContentVersion}"
+                    status is UpdateCheckResult.AppUpdateAvailable -> "Versi Baru Tersedia: v${status.latestVersionName}"
+                    status is UpdateCheckResult.Error -> "Pemeriksaan Belum Berhasil"
+                    else -> "Pembaruan"
                 }
-                val detail = when (status) {
-                    is UpdateCheckResult.Idle -> "Aplikasi v${BuildConfig.VERSION_NAME} • $lastCheckedText"
-                    is UpdateCheckResult.Checking -> "Menghubungi layanan pembaruan secara aman..."
-                    is UpdateCheckResult.OfflineMode -> "Tidak ada sambungan internet. Semua soal dan bacaan bawaan tetap lengkap."
-                    is UpdateCheckResult.UpToDate -> "${status.message} ($lastCheckedText)"
-                    is UpdateCheckResult.ContentUpdated -> "${status.filesUpdated} paket materi diperbarui. ${status.releaseNotes}"
-                    is UpdateCheckResult.AppUpdateAvailable -> status.releaseNotes
-                    is UpdateCheckResult.Error -> status.message
+
+                val detail = when {
+                    apkDownloadState is ApkDownloadState.Downloading -> {
+                        val downloadedMb = formatMegabytes(apkDownloadState.bytesDownloaded)
+                        if (apkDownloadState.totalBytes > 0L) {
+                            val totalMb = formatMegabytes(apkDownloadState.totalBytes)
+                            "$downloadedMb MB dari $totalMb MB • Tetap di dalam aplikasi."
+                        } else {
+                            "$downloadedMb MB terunduh..."
+                        }
+                    }
+                    apkDownloadState is ApkDownloadState.ReadyToInstall ->
+                        "Berkas pembaruan sudah diunduh. Ketuk tombol di bawah untuk langsung memasang pembaruan."
+                    apkDownloadState is ApkDownloadState.NeedsInstallPermission ->
+                        "Aktifkan izin \"Pasang aplikasi tidak dikenal\" untuk Haho Learn satu kali saja agar pembaruan dapat dipasang langsung."
+                    apkDownloadState is ApkDownloadState.Error ->
+                        apkDownloadState.message
+                    status is UpdateCheckResult.Idle -> "Aplikasi v${BuildConfig.VERSION_NAME} • $lastCheckedText"
+                    status is UpdateCheckResult.Checking -> "Menghubungi layanan pembaruan secara aman..."
+                    status is UpdateCheckResult.OfflineMode -> "Tidak ada sambungan internet. Semua soal dan bacaan bawaan tetap lengkap."
+                    status is UpdateCheckResult.UpToDate -> "${status.message} ($lastCheckedText)"
+                    status is UpdateCheckResult.ContentUpdated -> "${status.filesUpdated} paket materi diperbarui. ${status.releaseNotes}"
+                    status is UpdateCheckResult.AppUpdateAvailable -> status.releaseNotes
+                    status is UpdateCheckResult.Error -> status.message
+                    else -> ""
                 }
+
                 Text(
                     text = title,
                     style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
@@ -611,27 +491,62 @@ private fun UpdateStatusBanner(
             }
         }
 
+        if (apkDownloadState is ApkDownloadState.Downloading) {
+            if (apkDownloadState.totalBytes > 0L) {
+                LinearProgressIndicator(
+                    progress = { apkDownloadState.progressFraction },
+                    color = KomoGreen,
+                    trackColor = SurfaceWhite,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(10.dp)
+                        .clip(RoundedCornerShape(999.dp))
+                        .border(1.5.dp, InkPurple, RoundedCornerShape(999.dp))
+                        .testTag("apk_download_progress")
+                )
+            } else {
+                LinearProgressIndicator(
+                    color = KomoGreen,
+                    trackColor = SurfaceWhite,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(10.dp)
+                        .clip(RoundedCornerShape(999.dp))
+                        .border(1.5.dp, InkPurple, RoundedCornerShape(999.dp))
+                        .testTag("apk_download_progress")
+                )
+            }
+        }
+
         if (status is UpdateCheckResult.AppUpdateAvailable &&
-            playUpdateState !is PlayUpdateUiState.Available &&
-            playUpdateState !is PlayUpdateUiState.Downloading &&
-            playUpdateState !is PlayUpdateUiState.Installing
+            apkDownloadState !is ApkDownloadState.Downloading
         ) {
-            val isReadyToInstall = playUpdateState is PlayUpdateUiState.DownloadedReadyToInstall
+            val (buttonText, buttonIcon) = when (apkDownloadState) {
+                is ApkDownloadState.ReadyToInstall ->
+                    "Pasang v${apkDownloadState.versionName} Sekarang" to Icons.Rounded.InstallMobile
+                is ApkDownloadState.NeedsInstallPermission ->
+                    "Izinkan & Pasang Pembaruan" to Icons.Rounded.Security
+                is ApkDownloadState.Error ->
+                    "Coba Unduh Ulang v${status.latestVersionName}" to Icons.Rounded.Download
+                else ->
+                    "Unduh & Pasang v${status.latestVersionName}" to Icons.Rounded.Download
+            }
             HahoButton(
-                text = if (isReadyToInstall) {
-                    "Pasang & Mulai Ulang"
-                } else {
-                    "Perbarui di Dalam Aplikasi"
-                },
-                onClick = if (isReadyToInstall) onCompletePlayUpdate else onStartPlayUpdate,
+                text = buttonText,
+                onClick = onDownloadAndInstallUpdate,
                 fillColor = KomoGreen,
                 textColor = SurfaceWhite,
-                leadingIcon = if (isReadyToInstall) Icons.Rounded.RestartAlt else Icons.Rounded.SystemUpdateAlt,
+                leadingIcon = buttonIcon,
                 shadowSize = HahoTokens.ShadowSmall,
                 modifier = Modifier
                     .fillMaxWidth()
-                    .testTag("open_store_update_button")
+                    .testTag("install_in_app_update_button")
             )
         }
     }
+}
+
+private fun formatMegabytes(bytes: Long): String {
+    val mb = bytes.coerceAtLeast(0L) / (1024.0 * 1024.0)
+    return String.format(Locale.getDefault(), "%.1f", mb)
 }

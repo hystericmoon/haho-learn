@@ -98,12 +98,15 @@ jobs:
           fi
 
           APK_NAME="haho-learn-${RELEASE_TAG}.apk"
+          LATEST_APK_NAME="haho-learn-latest.apk"
           cp app/build/outputs/apk/debug/app-debug.apk "${APK_NAME}"
+          cp app/build/outputs/apk/debug/app-debug.apk "${LATEST_APK_NAME}"
 
           echo "tag=${RELEASE_TAG}" >> "$GITHUB_OUTPUT"
           echo "version_name=${VERSION_NAME}" >> "$GITHUB_OUTPUT"
           echo "version_code=${VERSION_CODE}" >> "$GITHUB_OUTPUT"
           echo "apk_name=${APK_NAME}" >> "$GITHUB_OUTPUT"
+          echo "latest_apk_name=${LATEST_APK_NAME}" >> "$GITHUB_OUTPUT"
 
       - name: Upload APK build artifact
         uses: actions/upload-artifact@v4
@@ -118,13 +121,14 @@ jobs:
           TAG: ${{ steps.release.outputs.tag }}
           VERSION_CODE: ${{ steps.release.outputs.version_code }}
           APK: ${{ steps.release.outputs.apk_name }}
+          LATEST_APK: ${{ steps.release.outputs.latest_apk_name }}
         run: |
           TITLE="Haho Learn ${TAG} (Build ${VERSION_CODE})"
           if gh release view "${TAG}" >/dev/null 2>&1; then
-            gh release upload "${TAG}" "${APK}" --clobber
+            gh release upload "${TAG}" "${APK}" "${LATEST_APK}" --clobber
             gh release edit "${TAG}" --title "${TITLE}" --latest
           else
-            gh release create "${TAG}" "${APK}" \
+            gh release create "${TAG}" "${APK}" "${LATEST_APK}" \
               --target "${GITHUB_SHA}" \
               --title "${TITLE}" \
               --generate-notes \

@@ -33,6 +33,7 @@ import com.example.data.model.ReadingLesson
 import com.example.data.model.ScenarioChoice
 import com.example.data.model.ScenarioLesson
 import com.example.data.model.ScenarioStep
+import com.example.data.update.ApkDownloadState
 import com.example.data.update.AppUpdateManager
 import com.example.data.update.UpdateCheckResult
 import com.google.firebase.firestore.FirebaseFirestoreException
@@ -124,6 +125,7 @@ data class HomeUiState(
     val contentVersion: Int = 1,
     val lastUpdateCheckAt: Long = 0L,
     val updateStatus: UpdateCheckResult = UpdateCheckResult.Idle,
+    val apkDownloadState: ApkDownloadState = ApkDownloadState.Idle,
     val showAllFaseTopics: Boolean = false,
     val autoReadEnabled: Boolean = false,
     val useGeminiTts: Boolean = true,
@@ -780,6 +782,143 @@ class HahoViewModel(
     fun checkUpdatesNow() {
         val state = _homeState.value
         runUpdateCheck(state.updateManifestUrl, state.contentVersion, silent = false)
+    }
+
+    private var apkDownloadJob: Job? = null
+
+    fun downloadAndInstallAppUpdate(
+        onLaunchInstaller: (java.io.File) -> Unit,
+        onRequestInstallPermission: () -> Unit
+    ) {
+        val currentDownload = _homeState.value.apkDownloadState
+        if (currentDownload is ApkDownloadState.Downloading) return
+
+        // If already downloaded and cached on disk, skip re-downloading and install right away.
+        if (currentDownload is ApkDownloadState.ReadyToInstall ||
+            currentDownload is ApkDownloadState.NeedsInstallPermission
+        ) {
+            val path = when (currentDownload) {
+                is ApkDownloadState.ReadyToInstall -> currentDownload.apkFilePath
+                is ApkDownloadState.NeedsInstallPermission -> currentDownload.apkFilePath
+                else -> ""
+            }
+            val version = when (currentDownload) {
+                is ApkDownloadState.ReadyToInstall -> currentDownload.versionName
+                is ApkDownloadState.NeedsInstallPermission -> currentDownload.versionName
+                else -> ""
+            }
+            val existingFile = java.io.File(path)
+            if (existingFile.exists() && existingFile.length() > 1024L) {
+                launchOrRequestInstall(existingFile, version, onLaunchInstaller, onRequestInstallPermission)
+                return
+            }
+        }
+
+        val updateInfo = _homeState.value.updateStatus as? UpdateCheckResult.AppUpdateAvailable
+            ?: return
+
+        apkDownloadJob?.cancel()
+        apkDownloadJob = viewModelScope.launch {
+            _homeState.update {
+                it.copy(
+                    apkDownloadState = ApkDownloadState.Downloading(
+                        versionName = updateInfo.latestVersionName,
+                        bytesDownloaded = 0L,
+                        totalBytes = -1L
+                    )
+                )
+            }
+
+            val result = updateManager.downloadApk(
+                primaryApkUrl = updateInfo.apkUrl,
+                versionName = updateInfo.latestVersionName
+            ) { downloaded, total ->
+                _homeState.update {
+                    it.copy(
+                        apkDownloadState = ApkDownloadState.Downloading(
+                            versionName = updateInfo.latestVersionName,
+                            bytesDownloaded = downloaded,
+                            totalBytes = total
+                        )
+                    )
+                }
+            }
+
+            result.fold(
+                onSuccess = { apkFile ->
+                    launchOrRequestInstall(
+                        apkFile = apkFile,
+                        versionName = updateInfo.latestVersionName,
+                        onLaunchInstaller = onLaunchInstaller,
+                        onRequestInstallPermission = onRequestInstallPermission
+                    )
+                },
+                onFailure = { error ->
+                    _homeState.update {
+                        it.copy(
+                            apkDownloadState = ApkDownloadState.Error(
+                                error.localizedMessage ?: "Gagal mengunduh pembaruan aplikasi."
+                            )
+                        )
+                    }
+                }
+            )
+        }
+    }
+
+    fun onInstallPermissionReturned(onLaunchInstaller: (java.io.File) -> Unit) {
+        val dlState = _homeState.value.apkDownloadState
+        val (path, version) = when (dlState) {
+            is ApkDownloadState.NeedsInstallPermission -> dlState.apkFilePath to dlState.versionName
+            is ApkDownloadState.ReadyToInstall -> dlState.apkFilePath to dlState.versionName
+            else -> return
+        }
+        val file = java.io.File(path)
+        if (!file.exists()) {
+            _homeState.update {
+                it.copy(apkDownloadState = ApkDownloadState.Error("Berkas APK tidak ditemukan. Silakan unduh ulang."))
+            }
+            return
+        }
+        if (updateManager.canRequestPackageInstalls()) {
+            _homeState.update {
+                it.copy(apkDownloadState = ApkDownloadState.ReadyToInstall(file.absolutePath, version))
+            }
+            onLaunchInstaller(file)
+        } else {
+            _homeState.update {
+                it.copy(apkDownloadState = ApkDownloadState.NeedsInstallPermission(file.absolutePath, version))
+            }
+        }
+    }
+
+    private fun launchOrRequestInstall(
+        apkFile: java.io.File,
+        versionName: String,
+        onLaunchInstaller: (java.io.File) -> Unit,
+        onRequestInstallPermission: () -> Unit
+    ) {
+        if (updateManager.canRequestPackageInstalls()) {
+            _homeState.update {
+                it.copy(
+                    apkDownloadState = ApkDownloadState.ReadyToInstall(
+                        apkFilePath = apkFile.absolutePath,
+                        versionName = versionName
+                    )
+                )
+            }
+            onLaunchInstaller(apkFile)
+        } else {
+            _homeState.update {
+                it.copy(
+                    apkDownloadState = ApkDownloadState.NeedsInstallPermission(
+                        apkFilePath = apkFile.absolutePath,
+                        versionName = versionName
+                    )
+                )
+            }
+            onRequestInstallPermission()
+        }
     }
 
     fun resetContentOverlays() {

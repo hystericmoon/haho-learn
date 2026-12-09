@@ -48,7 +48,6 @@ import com.example.data.SubjectKey
 import com.example.data.cloud.CloudSyncStatus
 import com.example.data.model.CanvasStroke
 import com.example.data.model.CurriculumTopic
-import com.example.data.update.PlayUpdateUiState
 import com.example.data.update.UpdateCheckResult
 import com.example.report.WeeklyReportGenerator
 import com.example.ui.HomeUiState
@@ -94,10 +93,7 @@ fun ParentDashboardScreen(
     onSignInGoogle: () -> Unit,
     onSignOutGoogle: () -> Unit,
     onLaunchUpcomingTopic: (SubjectKey, CurriculumTopic, String, String) -> Unit,
-    playUpdateState: PlayUpdateUiState = PlayUpdateUiState.Idle,
-    onCheckPlayUpdate: () -> Unit = {},
-    onStartPlayUpdate: () -> Unit = {},
-    onCompletePlayUpdate: () -> Unit = {},
+    onDownloadAndInstallUpdate: () -> Unit = {},
     modifier: Modifier = Modifier
 ) {
     BackHandler(onBack = onExitToChild)
@@ -108,9 +104,7 @@ fun ParentDashboardScreen(
     var showProfileDialog by remember { mutableStateOf(false) }
     var showResetProfileDialog by remember { mutableStateOf(false) }
 
-    val hasAppUpdate = playUpdateState is PlayUpdateUiState.Available ||
-        playUpdateState is PlayUpdateUiState.DownloadedReadyToInstall ||
-        homeState.updateStatus is UpdateCheckResult.AppUpdateAvailable
+    val hasAppUpdate = homeState.updateStatus is UpdateCheckResult.AppUpdateAvailable
     val hasSyncWarning = homeState.isSignedIn && homeState.cloudSyncStatus is CloudSyncStatus.Error
 
     val weeklyReport = remember(
@@ -364,15 +358,11 @@ fun ParentDashboardScreen(
                             contentVersion = homeState.contentVersion,
                             lastUpdateCheckAt = homeState.lastUpdateCheckAt,
                             updateStatus = homeState.updateStatus,
-                            playUpdateState = playUpdateState,
+                            apkDownloadState = homeState.apkDownloadState,
                             onToggleAutoUpdate = onToggleAutoUpdate,
                             onSaveManifestUrl = onSaveUpdateManifestUrl,
-                            onCheckUpdatesNow = {
-                                onCheckPlayUpdate()
-                                onCheckUpdatesNow()
-                            },
-                            onStartPlayUpdate = onStartPlayUpdate,
-                            onCompletePlayUpdate = onCompletePlayUpdate,
+                            onCheckUpdatesNow = onCheckUpdatesNow,
+                            onDownloadAndInstallUpdate = onDownloadAndInstallUpdate,
                             onResetContentOverlays = onResetContentOverlays
                         )
                     }
@@ -495,15 +485,11 @@ fun ParentDashboardScreen(
                                 contentVersion = homeState.contentVersion,
                                 lastUpdateCheckAt = homeState.lastUpdateCheckAt,
                                 updateStatus = homeState.updateStatus,
-                                playUpdateState = playUpdateState,
+                                apkDownloadState = homeState.apkDownloadState,
                                 onToggleAutoUpdate = onToggleAutoUpdate,
                                 onSaveManifestUrl = onSaveUpdateManifestUrl,
-                                onCheckUpdatesNow = {
-                                    onCheckPlayUpdate()
-                                    onCheckUpdatesNow()
-                                },
-                                onStartPlayUpdate = onStartPlayUpdate,
-                                onCompletePlayUpdate = onCompletePlayUpdate,
+                                onCheckUpdatesNow = onCheckUpdatesNow,
+                                onDownloadAndInstallUpdate = onDownloadAndInstallUpdate,
                                 onResetContentOverlays = onResetContentOverlays
                             )
                         }
