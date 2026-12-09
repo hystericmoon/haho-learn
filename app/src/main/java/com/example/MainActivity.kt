@@ -8,10 +8,13 @@ import androidx.activity.enableEdgeToEdge
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
@@ -53,6 +56,7 @@ import com.google.firebase.firestore.FirebaseFirestore
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        configureAppCheck(this, intent)
         enableEdgeToEdge()
         setContent {
             HahoLearnTheme {
@@ -64,17 +68,70 @@ class MainActivity : ComponentActivity() {
 
 @Composable
 fun AppNavigation(auth: FirebaseAuth = Firebase.auth) {
+    val context = LocalContext.current
+    val authPrefs = remember(context) {
+        context.applicationContext.getSharedPreferences("haho_auth_prefs", Context.MODE_PRIVATE)
+    }
     val currentUser by auth.authStateFlow().collectAsStateWithLifecycle(initialValue = auth.currentUser)
+    var guestModeEnabled by remember {
+        mutableStateOf(authPrefs.getBoolean("guest_mode_enabled", false))
+    }
+    var showAuthFromGuest by remember { mutableStateOf(false) }
+
+    LaunchedEffect(currentUser) {
+        if (currentUser != null) {
+            if (guestModeEnabled) {
+                guestModeEnabled = false
+                authPrefs.edit().putBoolean("guest_mode_enabled", false).apply()
+            }
+            showAuthFromGuest = false
+        }
+    }
+
     val user = currentUser
-    if (user == null) {
-        AuthScreen(onAuthSuccess = { /* authStateFlow emits signed-in user automatically */ })
-    } else {
-        key(user.uid) {
-            HahoLearnApp(
-                currentUserId = user.uid,
-                userEmail = user.email,
-                userDisplayName = user.displayName
+    when {
+        user != null -> {
+            key(user.uid) {
+                HahoLearnApp(
+                    currentUserId = user.uid,
+                    userEmail = user.email,
+                    userDisplayName = user.displayName,
+                    onRequestGoogleSignIn = {},
+                    onDidSignOut = {
+                        guestModeEnabled = false
+                        showAuthFromGuest = false
+                        authPrefs.edit().putBoolean("guest_mode_enabled", false).apply()
+                    }
+                )
+            }
+        }
+
+        !guestModeEnabled || showAuthFromGuest -> {
+            AuthScreen(
+                onAuthSuccess = {
+                    guestModeEnabled = false
+                    showAuthFromGuest = false
+                    authPrefs.edit().putBoolean("guest_mode_enabled", false).apply()
+                },
+                onContinueWithoutLogin = {
+                    guestModeEnabled = true
+                    showAuthFromGuest = false
+                    authPrefs.edit().putBoolean("guest_mode_enabled", true).apply()
+                },
+                showBackToLocal = showAuthFromGuest
             )
+        }
+
+        else -> {
+            key("local_guest") {
+                HahoLearnApp(
+                    currentUserId = "",
+                    userEmail = null,
+                    userDisplayName = null,
+                    onRequestGoogleSignIn = { showAuthFromGuest = true },
+                    onDidSignOut = {}
+                )
+            }
         }
     }
 }
@@ -83,24 +140,30 @@ fun AppNavigation(auth: FirebaseAuth = Firebase.auth) {
 fun HahoLearnApp(
     currentUserId: String,
     userEmail: String?,
-    userDisplayName: String?
+    userDisplayName: String?,
+    onRequestGoogleSignIn: () -> Unit,
+    onDidSignOut: () -> Unit
 ) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     val credentialManager = remember(context) { CredentialManager.create(context) }
+    val sessionKey = currentUserId.ifBlank { "local_guest" }
 
     val viewModel: HahoViewModel = viewModel(
-        key = currentUserId,
+        key = sessionKey,
         factory = viewModelFactory {
             initializer {
                 val app = checkNotNull(this[APPLICATION_KEY]) {
                     "APPLICATION_KEY missing from CreationExtras"
                 }
-                val databaseId = app.getString(R.string.firestore_database_id)
-                val firestore = FirebaseFirestore.getInstance(databaseId)
                 val roomDb = HahoDatabase.getInstance(app)
                 val curriculumRepo = CurriculumRepository(app, roomDb.hahoDao())
-                val cloudSyncRepo = CloudSyncRepository(firestore)
+                val cloudSyncRepo = if (currentUserId.isNotBlank()) {
+                    val databaseId = app.getString(R.string.firestore_database_id)
+                    CloudSyncRepository(FirebaseFirestore.getInstance(databaseId))
+                } else {
+                    null
+                }
                 val updateManager = AppUpdateManager(app)
                 val speaker = IndonesianTtsSpeaker(app)
                 val audioPrefs = app.getSharedPreferences("haho_audio_prefs", Context.MODE_PRIVATE)
@@ -275,15 +338,20 @@ fun HahoLearnApp(
                 onCheckUpdatesNow = viewModel::checkUpdatesNow,
                 onResetContentOverlays = viewModel::resetContentOverlays,
                 onToggleAutoRead = viewModel::toggleAutoRead,
+                onToggleGeminiTts = viewModel::toggleGeminiTts,
+                onSelectGeminiVoice = viewModel::selectGeminiVoice,
                 onSelectSpeechRate = viewModel::setSpeechRate,
                 onSelectVoice = viewModel::selectIndonesianVoice,
                 onPreviewVoice = viewModel::previewIndonesianVoice,
+                onResetActiveProfile = viewModel::resetActiveChildProfile,
                 onSyncCloudNow = viewModel::syncAllToCloudNow,
+                onSignInGoogle = onRequestGoogleSignIn,
                 onSignOutGoogle = {
                     signOutGoogleAccount(
                         credentialManager = credentialManager,
                         scope = scope,
-                        onBeforeSignOut = viewModel::stopCloudSyncBeforeSignOut
+                        onBeforeSignOut = viewModel::stopCloudSyncBeforeSignOut,
+                        onSignOutComplete = onDidSignOut
                     )
                 },
                 onLaunchUpcomingTopic = viewModel::launchTopicFromParent

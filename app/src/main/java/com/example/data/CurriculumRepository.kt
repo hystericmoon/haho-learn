@@ -355,6 +355,30 @@ class CurriculumRepository(
         return true
     }
 
+    suspend fun resetChildProfile(childId: Long): ChildProfileEntity? {
+        val current = dao.getChildProfileOnce(childId) ?: return null
+        dao.deleteChildProgress(childId)
+        dao.deleteChildMastery(childId)
+        dao.deleteChildPortfolio(childId)
+        val reset = current.copy(
+            selectedKelas = 0,
+            totalStars = 0,
+            totalStickers = 0
+        )
+        dao.upsertChildProfile(reset)
+        val household = dao.getProfileOnce() ?: LearnerProfileEntity()
+        if (household.activeChildId == childId) {
+            dao.upsertProfile(
+                household.copy(
+                    selectedKelas = 0,
+                    totalStars = 0,
+                    totalStickers = 0
+                )
+            )
+        }
+        return reset
+    }
+
     suspend fun saveSelectedKelas(childId: Long, kelas: Int) {
         val safeKelas = kelas.coerceIn(1, 6)
         val child = dao.getChildProfileOnce(childId) ?: ensureDefaultChildProfile()

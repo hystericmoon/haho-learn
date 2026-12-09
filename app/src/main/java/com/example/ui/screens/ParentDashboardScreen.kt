@@ -83,10 +83,14 @@ fun ParentDashboardScreen(
     onCheckUpdatesNow: () -> Unit,
     onResetContentOverlays: () -> Unit,
     onToggleAutoRead: (Boolean) -> Unit,
+    onToggleGeminiTts: (Boolean) -> Unit,
+    onSelectGeminiVoice: (String) -> Unit,
     onSelectSpeechRate: (Float) -> Unit,
     onSelectVoice: (String) -> Unit,
     onPreviewVoice: () -> Unit,
+    onResetActiveProfile: () -> Unit,
     onSyncCloudNow: () -> Unit,
+    onSignInGoogle: () -> Unit,
     onSignOutGoogle: () -> Unit,
     onLaunchUpcomingTopic: (SubjectKey, CurriculumTopic, String, String) -> Unit,
     modifier: Modifier = Modifier
@@ -97,9 +101,10 @@ fun ParentDashboardScreen(
     var subjectFilter by remember { mutableStateOf<SubjectKey?>(null) }
     var mobileTab by rememberSaveable { mutableIntStateOf(0) }
     var showProfileDialog by remember { mutableStateOf(false) }
+    var showResetProfileDialog by remember { mutableStateOf(false) }
 
     val hasAppUpdate = homeState.updateStatus is UpdateCheckResult.AppUpdateAvailable
-    val hasSyncWarning = homeState.cloudSyncStatus is CloudSyncStatus.Error
+    val hasSyncWarning = homeState.isSignedIn && homeState.cloudSyncStatus is CloudSyncStatus.Error
 
     val weeklyReport = remember(
         homeState.activeChildName,
@@ -133,6 +138,17 @@ fun ParentDashboardScreen(
             onSwitchChild = onSwitchChild,
             onCreateChild = onCreateChild,
             onDeleteChild = onDeleteChild
+        )
+    }
+
+    if (showResetProfileDialog) {
+        ResetProfileConfirmDialog(
+            childName = homeState.activeChildName,
+            onDismiss = { showResetProfileDialog = false },
+            onConfirmReset = {
+                showResetProfileDialog = false
+                onResetActiveProfile()
+            }
         )
     }
 
@@ -290,11 +306,13 @@ fun ParentDashboardScreen(
                         verticalArrangement = Arrangement.spacedBy(16.dp)
                     ) {
                         CloudSyncAccountCard(
+                            isSignedIn = homeState.isSignedIn,
                             displayName = homeState.signedInDisplayName,
                             email = homeState.signedInEmail,
                             syncStatus = homeState.cloudSyncStatus,
                             compact = false,
                             onSyncNow = onSyncCloudNow,
+                            onSignInGoogle = onSignInGoogle,
                             onSignOut = onSignOutGoogle
                         )
                         ParentQuickSettingsCard(
@@ -304,7 +322,8 @@ fun ParentDashboardScreen(
                             activeFase = homeState.activeFase,
                             onOpenChildProfiles = { showProfileDialog = true },
                             onChangeGrade = onChangeGrade,
-                            onChangePin = onChangePin
+                            onChangePin = onChangePin,
+                            onResetProfile = { showResetProfileDialog = true }
                         )
                         UpcomingAndPaiSection(
                             upcoming = parentState.upcomingTopics,
@@ -316,11 +335,17 @@ fun ParentDashboardScreen(
                             onLaunchTopic = onLaunchUpcomingTopic
                         )
                         VoiceSettingsCard(
+                            useGeminiTts = homeState.useGeminiTts,
+                            geminiVoiceName = homeState.geminiVoiceName,
+                            isGeminiTtsLoading = homeState.isGeminiTtsLoading,
+                            voiceStatusMessage = homeState.voiceStatusMessage,
                             autoReadEnabled = homeState.autoReadEnabled,
                             speechRate = homeState.speechRate,
                             activeVoiceLabel = homeState.activeVoiceLabel,
                             availableVoices = homeState.availableVoices,
                             selectedVoiceId = homeState.selectedVoiceId,
+                            onToggleGeminiTts = onToggleGeminiTts,
+                            onSelectGeminiVoice = onSelectGeminiVoice,
                             onToggleAutoRead = onToggleAutoRead,
                             onSelectSpeechRate = onSelectSpeechRate,
                             onSelectVoice = onSelectVoice,
@@ -373,11 +398,13 @@ fun ParentDashboardScreen(
                                 onPrintPdf = { WeeklyReportGenerator.printOrSavePdfReport(context, weeklyReport) }
                             )
                             CloudSyncAccountCard(
+                                isSignedIn = homeState.isSignedIn,
                                 displayName = homeState.signedInDisplayName,
                                 email = homeState.signedInEmail,
                                 syncStatus = homeState.cloudSyncStatus,
                                 compact = true,
                                 onSyncNow = onSyncCloudNow,
+                                onSignInGoogle = onSignInGoogle,
                                 onSignOut = onSignOutGoogle
                             )
                         }
@@ -406,11 +433,13 @@ fun ParentDashboardScreen(
                                 subtitle = "Catatan belajar anak tetap sama di semua perangkat"
                             )
                             CloudSyncAccountCard(
+                                isSignedIn = homeState.isSignedIn,
                                 displayName = homeState.signedInDisplayName,
                                 email = homeState.signedInEmail,
                                 syncStatus = homeState.cloudSyncStatus,
                                 compact = false,
                                 onSyncNow = onSyncCloudNow,
+                                onSignInGoogle = onSignInGoogle,
                                 onSignOut = onSignOutGoogle
                             )
 
@@ -425,15 +454,22 @@ fun ParentDashboardScreen(
                                 activeFase = homeState.activeFase,
                                 onOpenChildProfiles = { showProfileDialog = true },
                                 onChangeGrade = onChangeGrade,
-                                onChangePin = onChangePin
+                                onChangePin = onChangePin,
+                                onResetProfile = { showResetProfileDialog = true }
                             )
 
                             VoiceSettingsCard(
+                                useGeminiTts = homeState.useGeminiTts,
+                                geminiVoiceName = homeState.geminiVoiceName,
+                                isGeminiTtsLoading = homeState.isGeminiTtsLoading,
+                                voiceStatusMessage = homeState.voiceStatusMessage,
                                 autoReadEnabled = homeState.autoReadEnabled,
                                 speechRate = homeState.speechRate,
                                 activeVoiceLabel = homeState.activeVoiceLabel,
                                 availableVoices = homeState.availableVoices,
                                 selectedVoiceId = homeState.selectedVoiceId,
+                                onToggleGeminiTts = onToggleGeminiTts,
+                                onSelectGeminiVoice = onSelectGeminiVoice,
                                 onToggleAutoRead = onToggleAutoRead,
                                 onSelectSpeechRate = onSelectSpeechRate,
                                 onSelectVoice = onSelectVoice,

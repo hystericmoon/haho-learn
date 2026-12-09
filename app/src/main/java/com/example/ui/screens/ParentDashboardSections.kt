@@ -31,6 +31,7 @@ import androidx.compose.material.icons.rounded.Palette
 import androidx.compose.material.icons.rounded.People
 import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.Print
+import androidx.compose.material.icons.rounded.RestartAlt
 import androidx.compose.material.icons.rounded.School
 import androidx.compose.material.icons.rounded.Share
 import androidx.compose.material.icons.rounded.Star
@@ -40,6 +41,7 @@ import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
+import androidx.compose.ui.window.Dialog
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -320,14 +322,89 @@ internal fun WeeklyReportSummaryCard(
 
 @Composable
 internal fun CloudSyncAccountCard(
+    isSignedIn: Boolean,
     displayName: String,
     email: String,
     syncStatus: CloudSyncStatus,
     compact: Boolean,
     onSyncNow: () -> Unit,
+    onSignInGoogle: () -> Unit,
     onSignOut: () -> Unit,
     modifier: Modifier = Modifier
 ) {
+    if (!isSignedIn) {
+        HahoTile(
+            fillColor = SurfaceWhite,
+            cornerRadius = HahoTokens.RadiusLarge,
+            shadowSize = HahoTokens.ShadowSmall,
+            contentPadding = PaddingValues(16.dp),
+            modifier = modifier
+                .fillMaxWidth()
+                .testTag("cloud_sync_card")
+        ) {
+            Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    Box(
+                        modifier = Modifier
+                            .size(38.dp)
+                            .background(PastelButter, CircleShape)
+                            .border(1.5.dp, InkPurple, CircleShape),
+                        contentAlignment = Alignment.Center
+                    ) {
+                        Icon(
+                            imageVector = Icons.Rounded.CloudOff,
+                            contentDescription = null,
+                            tint = InkPurple,
+                            modifier = Modifier.size(20.dp)
+                        )
+                    }
+                    Column(modifier = Modifier.weight(1f)) {
+                        Text(
+                            text = "Mode Tanpa Akun",
+                            style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
+                            color = InkPurple,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis
+                        )
+                        Text(
+                            text = "Data tersimpan di perangkat ini",
+                            style = MaterialTheme.typography.labelSmall,
+                            color = InkPurpleMuted,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis
+                        )
+                    }
+                    HahoStickerBadge(text = "Lokal", fillColor = PastelButter)
+                }
+
+                if (!compact) {
+                    Text(
+                        text = "Catatan belajar anak aman di perangkat ini. Masuk dengan Google jika ingin mencadangkan dan menyamakan data ke ponsel atau tablet lain.",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = InkPurpleMuted
+                    )
+                }
+
+                HahoButton(
+                    text = "Masuk dengan Google",
+                    onClick = onSignInGoogle,
+                    fillColor = SunYellow,
+                    leadingIcon = Icons.Rounded.CloudDone,
+                    shadowSize = 2.dp,
+                    contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .testTag("parent_sign_in_google_button")
+                )
+            }
+        }
+        return
+    }
+
     val (statusLabel, statusBg, statusIcon) = when (syncStatus) {
         CloudSyncStatus.Idle -> Triple("Siap Disinkronkan", PaperWarm, Icons.Rounded.CloudSync)
         CloudSyncStatus.Syncing -> Triple("Menyinkronkan...", PastelButter, Icons.Rounded.Sync)
@@ -455,6 +532,7 @@ internal fun ParentQuickSettingsCard(
     onOpenChildProfiles: () -> Unit,
     onChangeGrade: () -> Unit,
     onChangePin: () -> Unit,
+    onResetProfile: () -> Unit,
     modifier: Modifier = Modifier
 ) {
     HahoTile(
@@ -499,6 +577,74 @@ internal fun ParentQuickSettingsCard(
                 onClick = onChangePin,
                 testTag = "parent_change_pin_button"
             )
+            HorizontalDivider(
+                thickness = 1.dp,
+                color = InkPurple.copy(alpha = 0.10f),
+                modifier = Modifier.padding(horizontal = 14.dp)
+            )
+            SettingsActionRow(
+                icon = Icons.Rounded.RestartAlt,
+                iconBg = PastelPeach,
+                title = "Atur Ulang Profil Anak",
+                subtitle = "Mulai ulang capaian, bintang, dan stiker $activeChildName",
+                onClick = onResetProfile,
+                testTag = "parent_reset_profile_button"
+            )
+        }
+    }
+}
+
+@Composable
+internal fun ResetProfileConfirmDialog(
+    childName: String,
+    onDismiss: () -> Unit,
+    onConfirmReset: () -> Unit
+) {
+    Dialog(onDismissRequest = onDismiss) {
+        HahoTile(
+            fillColor = SurfaceWhite,
+            cornerRadius = HahoTokens.RadiusLarge,
+            shadowSize = HahoTokens.ShadowLarge,
+            contentPadding = PaddingValues(20.dp),
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                Text(
+                    text = "Atur Ulang Profil $childName?",
+                    style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                    color = InkPurple
+                )
+                Text(
+                    text = "Semua bintang, stiker, karya seni, dan capaian belajar $childName akan dihapus agar bisa mulai dari awal. Profil anak lain tetap aman.",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = InkPurpleMuted
+                )
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    HahoButton(
+                        text = "Batal",
+                        onClick = onDismiss,
+                        fillColor = PaperWarm,
+                        shadowSize = 2.dp,
+                        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+                        modifier = Modifier
+                            .weight(1f)
+                            .testTag("cancel_reset_profile_button")
+                    )
+                    HahoButton(
+                        text = "Ya, Atur Ulang",
+                        onClick = onConfirmReset,
+                        fillColor = PastelPeach,
+                        shadowSize = 2.dp,
+                        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+                        modifier = Modifier
+                            .weight(1f)
+                            .testTag("confirm_reset_profile_button")
+                    )
+                }
+            }
         }
     }
 }

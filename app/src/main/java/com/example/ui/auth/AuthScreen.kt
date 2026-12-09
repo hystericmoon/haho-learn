@@ -4,6 +4,8 @@ import android.app.Activity
 import android.content.Context
 import android.content.ContextWrapper
 import android.util.Log
+import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
@@ -37,6 +39,7 @@ import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -243,17 +246,27 @@ fun signOutGoogleAccount(
 @Composable
 fun AuthScreen(
     onAuthSuccess: () -> Unit,
+    onContinueWithoutLogin: () -> Unit,
+    showBackToLocal: Boolean = false,
     modifier: Modifier = Modifier
 ) {
+    BackHandler(enabled = showBackToLocal) {
+        onContinueWithoutLogin()
+    }
+
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     val credentialManager = remember(context) { CredentialManager.create(context) }
 
-    var isCheckingSilent by remember { mutableStateOf(true) }
+    var isCheckingSilent by remember { mutableStateOf(!showBackToLocal) }
     var isSigningIn by remember { mutableStateOf(false) }
     var errorMessage by remember { mutableStateOf<String?>(null) }
 
-    LaunchedEffect(Unit) {
+    LaunchedEffect(showBackToLocal) {
+        if (showBackToLocal) {
+            isCheckingSilent = false
+            return@LaunchedEffect
+        }
         attemptAutoSignIn(
             context = context,
             credentialManager = credentialManager,
@@ -432,6 +445,35 @@ fun AuthScreen(
                             )
                         }
                     }
+
+                    OutlinedButton(
+                        onClick = onContinueWithoutLogin,
+                        enabled = !isSigningIn,
+                        shape = RoundedCornerShape(HahoTokens.RadiusPill),
+                        border = BorderStroke(2.dp, InkPurple),
+                        colors = ButtonDefaults.outlinedButtonColors(
+                            containerColor = PaperWarm,
+                            contentColor = InkPurple
+                        ),
+                        contentPadding = PaddingValues(horizontal = 20.dp, vertical = 12.dp),
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .heightIn(min = 50.dp)
+                            .testTag("continue_without_login_button")
+                    ) {
+                        Text(
+                            text = if (showBackToLocal) "Kembali ke Mode Tanpa Akun" else "Lanjut Tanpa Masuk",
+                            style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
+                            color = InkPurple
+                        )
+                    }
+
+                    Text(
+                        text = "Tanpa masuk pun semua pelajaran bisa langsung dipakai. Data belajar tersimpan di perangkat ini dan bisa disinkronkan kapan saja di Area Orang Tua.",
+                        style = MaterialTheme.typography.labelSmall,
+                        color = InkPurpleMuted,
+                        textAlign = TextAlign.Center
+                    )
                 }
             }
         }

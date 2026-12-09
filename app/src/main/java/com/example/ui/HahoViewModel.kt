@@ -126,10 +126,15 @@ data class HomeUiState(
     val updateStatus: UpdateCheckResult = UpdateCheckResult.Idle,
     val showAllFaseTopics: Boolean = false,
     val autoReadEnabled: Boolean = false,
+    val useGeminiTts: Boolean = true,
+    val geminiVoiceName: String = com.example.audio.GeminiTtsEngine.DEFAULT_VOICE,
+    val isGeminiTtsLoading: Boolean = false,
+    val voiceStatusMessage: String? = null,
     val speechRate: Float = 0.96f,
     val availableVoices: List<TtsVoiceOption> = emptyList(),
     val selectedVoiceId: String = "",
-    val activeVoiceLabel: String = "Suara Bawaan",
+    val activeVoiceLabel: String = "Gemini 3.1 Flash • Kore (Ramah & Jelas)",
+    val isSignedIn: Boolean = false,
     val signedInEmail: String = "",
     val signedInDisplayName: String = "",
     val cloudSyncStatus: CloudSyncStatus = CloudSyncStatus.Idle,
@@ -249,7 +254,7 @@ data class CreateReflectUiState(
 @OptIn(ExperimentalCoroutinesApi::class)
 class HahoViewModel(
     val repository: CurriculumRepository,
-    private val cloudSyncRepository: CloudSyncRepository,
+    private val cloudSyncRepository: CloudSyncRepository?,
     private val updateManager: AppUpdateManager,
     private val speaker: IndonesianTtsSpeaker,
     private val audioPrefs: SharedPreferences,
@@ -261,8 +266,14 @@ class HahoViewModel(
     private val _homeState = MutableStateFlow(
         HomeUiState(
             autoReadEnabled = audioPrefs.getBoolean("auto_read_enabled", false),
+            useGeminiTts = audioPrefs.getBoolean("use_gemini_tts", true),
+            geminiVoiceName = audioPrefs.getString(
+                "gemini_voice_name",
+                com.example.audio.GeminiTtsEngine.DEFAULT_VOICE
+            ).orEmpty().ifBlank { com.example.audio.GeminiTtsEngine.DEFAULT_VOICE },
             speechRate = audioPrefs.getFloat("speech_rate", 0.96f),
             selectedVoiceId = audioPrefs.getString("selected_voice_id", "").orEmpty(),
+            isSignedIn = currentUserId.isNotBlank(),
             signedInEmail = currentUserEmail.orEmpty(),
             signedInDisplayName = currentUserDisplayName.orEmpty()
         )
@@ -292,11 +303,23 @@ class HahoViewModel(
     private val cloudSyncJobs = mutableListOf<Job>()
 
     init {
-        val savedVoice = _homeState.value.selectedVoiceId
-        speaker.setSpeechRate(_homeState.value.speechRate)
-        if (savedVoice.isNotBlank()) {
-            speaker.selectIndonesianVoice(savedVoice)
+        val initial = _homeState.value
+        speaker.setUseGeminiTts(initial.useGeminiTts)
+        speaker.setGeminiVoice(initial.geminiVoiceName)
+        speaker.setSpeechRate(initial.speechRate)
+        if (initial.selectedVoiceId.isNotBlank()) {
+            speaker.selectIndonesianVoice(initial.selectedVoiceId)
         }
+        speaker.setStatusListener { isLoading, statusMessage ->
+            _homeState.update {
+                it.copy(
+                    isGeminiTtsLoading = isLoading,
+                    voiceStatusMessage = statusMessage,
+                    activeVoiceLabel = speaker.getActiveVoiceLabel()
+                )
+            }
+        }
+        _homeState.update { it.copy(activeVoiceLabel = speaker.getActiveVoiceLabel()) }
         viewModelScope.launch {
             repository.ensureDefaultChildProfile()
             startCloudSyncObservers()
@@ -468,6 +491,31 @@ class HahoViewModel(
         }
     }
 
+    fun toggleGeminiTts(enabled: Boolean) {
+        audioPrefs.edit().putBoolean("use_gemini_tts", enabled).apply()
+        speaker.setUseGeminiTts(enabled)
+        _homeState.update {
+            it.copy(
+                useGeminiTts = enabled,
+                voiceStatusMessage = null,
+                activeVoiceLabel = speaker.getActiveVoiceLabel()
+            )
+        }
+    }
+
+    fun selectGeminiVoice(voiceName: String) {
+        audioPrefs.edit().putString("gemini_voice_name", voiceName).apply()
+        speaker.setGeminiVoice(voiceName)
+        _homeState.update {
+            it.copy(
+                geminiVoiceName = voiceName,
+                voiceStatusMessage = null,
+                activeVoiceLabel = speaker.getActiveVoiceLabel()
+            )
+        }
+        speaker.previewIndonesianVoice()
+    }
+
     fun toggleAutoRead(enabled: Boolean) {
         audioPrefs.edit().putBoolean("auto_read_enabled", enabled).apply()
         if (!enabled) speaker.stop()
@@ -511,6 +559,7 @@ class HahoViewModel(
 
     private fun startCloudSyncObservers() {
         stopCloudSyncBeforeSignOut()
+        val syncRepo = cloudSyncRepository ?: return
         if (currentUserId.isBlank()) return
 
         fun handleStreamError(streamName: String, error: Throwable) {
@@ -530,7 +579,7 @@ class HahoViewModel(
         }
 
         cloudSyncJobs += viewModelScope.launch {
-            cloudSyncRepository.observeHousehold(currentUserId)
+            syncRepo.observeHousehold(currentUserId)
                 .catch { handleStreamError("household", it) }
                 .collect { remote ->
                     if (remote != null) {
@@ -546,7 +595,7 @@ class HahoViewModel(
         }
 
         cloudSyncJobs += viewModelScope.launch {
-            cloudSyncRepository.observeChildren(currentUserId)
+            syncRepo.observeChildren(currentUserId)
                 .catch { handleStreamError("children", it) }
                 .collect { remoteChildren ->
                     repository.mergeRemoteChildren(remoteChildren)
@@ -557,7 +606,7 @@ class HahoViewModel(
         }
 
         cloudSyncJobs += viewModelScope.launch {
-            cloudSyncRepository.observeProgress(currentUserId)
+            syncRepo.observeProgress(currentUserId)
                 .catch { handleStreamError("progress", it) }
                 .collect { remoteProgress ->
                     repository.mergeRemoteProgress(remoteProgress)
@@ -568,7 +617,7 @@ class HahoViewModel(
         }
 
         cloudSyncJobs += viewModelScope.launch {
-            cloudSyncRepository.observeMastery(currentUserId)
+            syncRepo.observeMastery(currentUserId)
                 .catch { handleStreamError("mastery", it) }
                 .collect { remoteMastery ->
                     repository.mergeRemoteMastery(remoteMastery)
@@ -585,10 +634,11 @@ class HahoViewModel(
     }
 
     fun syncAllToCloudNow() {
+        val syncRepo = cloudSyncRepository ?: return
         if (currentUserId.isBlank()) return
         viewModelScope.launch {
             _homeState.update { it.copy(cloudSyncStatus = CloudSyncStatus.Syncing) }
-            val result = cloudSyncRepository.pushFullSnapshot(
+            val result = syncRepo.pushFullSnapshot(
                 userId = currentUserId,
                 displayName = currentUserDisplayName,
                 household = repository.getHouseholdOnce(),
@@ -612,13 +662,14 @@ class HahoViewModel(
     }
 
     private fun pushChildAndHouseholdInBackground(childId: Long) {
+        val syncRepo = cloudSyncRepository ?: return
         if (currentUserId.isBlank()) return
         viewModelScope.launch {
             repository.getChildProfileOnce(childId)?.let { child ->
-                cloudSyncRepository.pushChildProfile(currentUserId, child)
+                syncRepo.pushChildProfile(currentUserId, child)
             }
             val household = repository.getHouseholdOnce()
-            cloudSyncRepository.pushHousehold(
+            syncRepo.pushHousehold(
                 userId = currentUserId,
                 displayName = currentUserDisplayName,
                 paiParentApproved = household?.paiParentApproved ?: false,
@@ -630,23 +681,25 @@ class HahoViewModel(
     }
 
     private fun pushTopicProgressInBackground(childId: Long, topicId: String) {
+        val syncRepo = cloudSyncRepository ?: return
         if (currentUserId.isBlank()) return
         viewModelScope.launch {
             repository.getTopicProgressOnce(childId, topicId)?.let { prog ->
-                cloudSyncRepository.pushTopicProgress(currentUserId, prog)
+                syncRepo.pushTopicProgress(currentUserId, prog)
             }
             repository.getChildProfileOnce(childId)?.let { child ->
-                cloudSyncRepository.pushChildProfile(currentUserId, child)
+                syncRepo.pushChildProfile(currentUserId, child)
             }
             _homeState.update { it.copy(cloudSyncStatus = CloudSyncStatus.Synced(System.currentTimeMillis())) }
         }
     }
 
     private fun pushSkillMasteryInBackground(childId: Long, skillId: String) {
+        val syncRepo = cloudSyncRepository ?: return
         if (currentUserId.isBlank()) return
         viewModelScope.launch {
             repository.getSkillMasteryOnce(childId, skillId)?.let { mastery ->
-                cloudSyncRepository.pushSkillMastery(currentUserId, mastery)
+                syncRepo.pushSkillMastery(currentUserId, mastery)
             }
         }
     }
@@ -680,11 +733,34 @@ class HahoViewModel(
         viewModelScope.launch {
             val deleted = repository.deleteChildProfile(childId)
             if (deleted) {
-                cloudSyncRepository.deleteChildProfileCloud(currentUserId, childId)
+                val syncRepo = cloudSyncRepository
+                if (syncRepo != null && currentUserId.isNotBlank()) {
+                    syncRepo.deleteChildProfileCloud(currentUserId, childId)
+                }
                 val household = repository.getHouseholdOnce()
                 if (household != null) {
                     pushChildAndHouseholdInBackground(household.activeChildId)
                 }
+            }
+        }
+    }
+
+    fun resetActiveChildProfile() {
+        speaker.stop()
+        loadedKey = null
+        val targetChildId = _homeState.value.activeChildId
+        viewModelScope.launch {
+            val resetChild = repository.resetChildProfile(targetChildId) ?: return@launch
+            val syncRepo = cloudSyncRepository
+            if (syncRepo != null && currentUserId.isNotBlank()) {
+                syncRepo.resetChildProgressCloud(currentUserId, resetChild)
+            }
+            _homeState.update {
+                it.copy(
+                    screen = AppScreen.GRADE_PICKER,
+                    selectedElementId = null,
+                    curriculum = null
+                )
             }
         }
     }

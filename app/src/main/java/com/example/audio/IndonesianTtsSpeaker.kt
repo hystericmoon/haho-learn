@@ -4,6 +4,13 @@ import android.content.Context
 import android.content.Intent
 import android.speech.tts.TextToSpeech
 import android.speech.tts.Voice
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.SupervisorJob
+import kotlinx.coroutines.cancel
+import kotlinx.coroutines.launch
 import java.util.Locale
 
 data class TtsVoiceOption(
@@ -14,30 +21,57 @@ data class TtsVoiceOption(
 )
 
 /**
- * 100% Free, Offline-First Bahasa Indonesia & English Text-to-Speech helper.
- *
- * Explicitly prefers Google Speech Services ("com.google.android.tts") over legacy
- * robotic AOSP engines when available, ranks high-quality neural voices highest,
- * normalizes math/currency symbols into natural spoken Indonesian phrasing,
- * supports adjustable speed, and provides a 1-tap shortcut to download Google's
- * free HD Indonesian voice data on real Android devices.
+ * Dual-engine Indonesian & English voice speaker:
+ * - Primary: Gemini 3.1 Flash TTS Preview via Firebase AI Logic (natural voice, free tier, no API key)
+ * - Fallback: On-device Google/Android TextToSpeech so every lesson stays audible without internet.
  */
 class IndonesianTtsSpeaker(context: Context) {
     private val appContext = context.applicationContext
+    private val geminiEngine = GeminiTtsEngine(appContext)
+    private val speakerScope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
+
     private var tts: TextToSpeech? = null
     @Volatile
     private var isReady = false
+    @Volatile
+    private var speakJob: Job? = null
 
     private val indonesianLocale = Locale("id", "ID")
     private val englishLocale = Locale.US
     private var currentLocaleTag: String = ""
     private var preferredIndonesianVoiceId: String? = null
-    private var activeVoiceName: String = "Suara Bawaan"
+    private var activeDeviceVoiceName: String = "Suara Bawaan"
     private var speechRate: Float = 0.96f
     private var usingGoogleEngine: Boolean = false
 
+    @Volatile
+    private var useGeminiTts: Boolean = true
+    @Volatile
+    private var geminiVoiceName: String = GeminiTtsEngine.DEFAULT_VOICE
+
+    private var statusListener: ((isLoading: Boolean, statusMessage: String?) -> Unit)? = null
+
     init {
         initEngine(preferGoogle = true)
+    }
+
+    fun setStatusListener(listener: ((isLoading: Boolean, statusMessage: String?) -> Unit)?) {
+        statusListener = listener
+    }
+
+    fun setUseGeminiTts(enabled: Boolean) {
+        useGeminiTts = enabled
+        if (!enabled) {
+            speakJob?.cancel()
+            geminiEngine.stopPlayback()
+            statusListener?.invoke(false, null)
+        }
+    }
+
+    fun setGeminiVoice(voiceName: String) {
+        geminiVoiceName = GeminiTtsEngine.AVAILABLE_VOICES
+            .firstOrNull { it.id == voiceName }
+            ?.id ?: GeminiTtsEngine.DEFAULT_VOICE
     }
 
     private fun initEngine(preferGoogle: Boolean) {
@@ -50,7 +84,6 @@ class IndonesianTtsSpeaker(context: Context) {
                     tts?.setSpeechRate(speechRate)
                     applyBestVoice(useEnglish = false)
                 } else if (preferGoogle) {
-                    // Gracefully fall back to default system engine if Google TTS isn't installed
                     initEngine(preferGoogle = false)
                 } else {
                     isReady = false
@@ -70,7 +103,11 @@ class IndonesianTtsSpeaker(context: Context) {
         }
     }
 
-    fun getActiveVoiceLabel(): String = activeVoiceName
+    fun getActiveVoiceLabel(): String = if (useGeminiTts) {
+        "Gemini 3.1 Flash • ${GeminiTtsEngine.labelFor(geminiVoiceName)}"
+    } else {
+        activeDeviceVoiceName
+    }
 
     fun isGoogleSpeechEngineActive(): Boolean = usingGoogleEngine
 
@@ -142,7 +179,7 @@ class IndonesianTtsSpeaker(context: Context) {
         if (chosenVoice != null) {
             engine.voice = chosenVoice
             if (!useEnglish) {
-                activeVoiceName = friendlyVoiceLabel(chosenVoice)
+                activeDeviceVoiceName = friendlyVoiceLabel(chosenVoice)
             }
         } else {
             val result = engine.setLanguage(locale)
@@ -152,7 +189,7 @@ class IndonesianTtsSpeaker(context: Context) {
                 engine.language = Locale.getDefault()
             }
             if (!useEnglish) {
-                activeVoiceName = if (usingGoogleEngine) "Suara Google" else "Suara Sistem"
+                activeDeviceVoiceName = if (usingGoogleEngine) "Suara Google" else "Suara Sistem"
             }
         }
 
@@ -205,12 +242,54 @@ class IndonesianTtsSpeaker(context: Context) {
     }
 
     fun speak(text: String, useEnglish: Boolean = false, slowMode: Boolean = false) {
-        if (!isReady || text.isBlank()) return
+        if (text.isBlank()) return
+        val naturalText = formatNaturalSpeech(text, useEnglish)
+        stop()
+
+        if (!useGeminiTts) {
+            speakWithDeviceTts(naturalText, useEnglish, slowMode)
+            return
+        }
+
+        val voiceToUse = geminiVoiceName
+        val rateToUse = speechRate
+        speakJob = speakerScope.launch {
+            statusListener?.invoke(true, null)
+            try {
+                val result = geminiEngine.synthesizeAndPlay(
+                    text = naturalText,
+                    voiceName = voiceToUse,
+                    useEnglish = useEnglish,
+                    slowMode = slowMode,
+                    speechRate = rateToUse
+                )
+                if (result.isSuccess) {
+                    statusListener?.invoke(false, null)
+                } else {
+                    val detail = result.exceptionOrNull()?.localizedMessage
+                        ?.take(120)
+                        ?.ifBlank { null }
+                    val notice = if (detail != null) {
+                        "Suara Gemini sedang tidak tersedia ($detail). Memutar suara perangkat."
+                    } else {
+                        "Suara Gemini sedang tidak tersedia. Memutar suara perangkat."
+                    }
+                    statusListener?.invoke(false, notice)
+                    speakWithDeviceTts(naturalText, useEnglish, slowMode)
+                }
+            } catch (e: CancellationException) {
+                statusListener?.invoke(false, null)
+                throw e
+            }
+        }
+    }
+
+    private fun speakWithDeviceTts(naturalText: String, useEnglish: Boolean, slowMode: Boolean) {
+        if (!isReady || naturalText.isBlank()) return
         try {
             applyBestVoice(useEnglish)
             val rate = if (slowMode) 0.76f else speechRate
             tts?.setSpeechRate(rate)
-            val naturalText = formatNaturalSpeech(text, useEnglish)
             tts?.speak(naturalText, TextToSpeech.QUEUE_FLUSH, null, "haho_tts_${naturalText.hashCode()}")
         } catch (_: Exception) {
         }
@@ -221,6 +300,10 @@ class IndonesianTtsSpeaker(context: Context) {
     }
 
     fun stop() {
+        speakJob?.cancel()
+        speakJob = null
+        geminiEngine.stopPlayback()
+        statusListener?.invoke(false, null)
         try {
             tts?.stop()
         } catch (_: Exception) {
@@ -228,8 +311,9 @@ class IndonesianTtsSpeaker(context: Context) {
     }
 
     fun shutdown() {
+        stop()
+        speakerScope.cancel()
         try {
-            tts?.stop()
             tts?.shutdown()
         } catch (_: Exception) {
         }

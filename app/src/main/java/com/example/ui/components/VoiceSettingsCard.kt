@@ -15,8 +15,10 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.VolumeUp
+import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material.icons.rounded.Download
 import androidx.compose.material.icons.rounded.RecordVoiceOver
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Switch
@@ -28,6 +30,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.unit.dp
+import com.example.audio.GeminiTtsEngine
 import com.example.audio.IndonesianTtsSpeaker
 import com.example.audio.TtsVoiceOption
 import com.example.ui.theme.HahoTokens
@@ -37,6 +40,7 @@ import com.example.ui.theme.KomoGreen
 import com.example.ui.theme.PaperWarm
 import com.example.ui.theme.PastelButter
 import com.example.ui.theme.PastelMint
+import com.example.ui.theme.PastelPeach
 import com.example.ui.theme.PastelSky
 import com.example.ui.theme.SunYellow
 import com.example.ui.theme.SurfaceWhite
@@ -45,11 +49,17 @@ import kotlin.math.abs
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
 fun VoiceSettingsCard(
+    useGeminiTts: Boolean,
+    geminiVoiceName: String,
+    isGeminiTtsLoading: Boolean,
+    voiceStatusMessage: String?,
     autoReadEnabled: Boolean,
     speechRate: Float,
     activeVoiceLabel: String,
     availableVoices: List<TtsVoiceOption>,
     selectedVoiceId: String,
+    onToggleGeminiTts: (Boolean) -> Unit,
+    onSelectGeminiVoice: (String) -> Unit,
     onToggleAutoRead: (Boolean) -> Unit,
     onSelectSpeechRate: (Float) -> Unit,
     onSelectVoice: (String) -> Unit,
@@ -111,14 +121,126 @@ fun VoiceSettingsCard(
                     }
                 }
                 HahoButton(
-                    text = "Tes Suara",
+                    text = if (isGeminiTtsLoading) "Memuat..." else "Tes Suara",
                     onClick = onPreviewVoice,
+                    enabled = !isGeminiTtsLoading,
                     fillColor = SunYellow,
                     leadingIcon = Icons.AutoMirrored.Rounded.VolumeUp,
                     shadowSize = HahoTokens.ShadowSmall,
                     contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
                     modifier = Modifier.testTag("preview_voice_button")
                 )
+            }
+
+            // Gemini 3.1 Flash TTS Preview toggle (ON by default, falls back to device TTS when offline)
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .background(PastelMint.copy(alpha = 0.45f), RoundedCornerShape(HahoTokens.RadiusMedium))
+                    .border(2.dp, InkPurple, RoundedCornerShape(HahoTokens.RadiusMedium))
+                    .padding(horizontal = 14.dp, vertical = 10.dp),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(10.dp)
+            ) {
+                Icon(
+                    imageVector = Icons.Rounded.AutoAwesome,
+                    contentDescription = null,
+                    tint = InkPurple,
+                    modifier = Modifier.size(20.dp)
+                )
+                Column(modifier = Modifier.weight(1f)) {
+                    Text(
+                        text = "Suara Alami Gemini 3.1 Flash",
+                        style = MaterialTheme.typography.titleSmall,
+                        color = InkPurple
+                    )
+                    Text(
+                        text = "Gratis tanpa biaya tambahan. Saat tanpa internet, otomatis memakai suara perangkat.",
+                        style = MaterialTheme.typography.labelSmall,
+                        color = InkPurpleMuted
+                    )
+                }
+                Switch(
+                    checked = useGeminiTts,
+                    onCheckedChange = onToggleGeminiTts,
+                    colors = SwitchDefaults.colors(
+                        checkedThumbColor = SurfaceWhite,
+                        checkedTrackColor = KomoGreen,
+                        uncheckedThumbColor = InkPurple,
+                        uncheckedTrackColor = SurfaceWhite,
+                        uncheckedBorderColor = InkPurple
+                    ),
+                    modifier = Modifier.testTag("gemini_tts_switch")
+                )
+            }
+
+            if (isGeminiTtsLoading) {
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .background(PastelSky.copy(alpha = 0.5f), RoundedCornerShape(HahoTokens.RadiusMedium))
+                        .border(1.5.dp, InkPurple, RoundedCornerShape(HahoTokens.RadiusMedium))
+                        .padding(horizontal = 12.dp, vertical = 8.dp),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    CircularProgressIndicator(
+                        modifier = Modifier.size(16.dp),
+                        color = InkPurple,
+                        strokeWidth = 2.dp
+                    )
+                    Text(
+                        text = "Sedang menyiapkan suara Gemini...",
+                        style = MaterialTheme.typography.labelSmall,
+                        color = InkPurple
+                    )
+                }
+            } else if (!voiceStatusMessage.isNullOrBlank()) {
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .background(PastelPeach, RoundedCornerShape(HahoTokens.RadiusMedium))
+                        .border(1.5.dp, InkPurple, RoundedCornerShape(HahoTokens.RadiusMedium))
+                        .padding(horizontal = 12.dp, vertical = 8.dp)
+                ) {
+                    Text(
+                        text = voiceStatusMessage,
+                        style = MaterialTheme.typography.labelSmall,
+                        color = InkPurple
+                    )
+                }
+            }
+
+            if (useGeminiTts) {
+                Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    Text(
+                        text = "Pilih karakter suara Gemini",
+                        style = MaterialTheme.typography.labelLarge,
+                        color = InkPurple
+                    )
+                    FlowRow(
+                        horizontalArrangement = Arrangement.spacedBy(8.dp),
+                        verticalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        GeminiTtsEngine.AVAILABLE_VOICES.forEachIndexed { idx, voice ->
+                            val isSelected = geminiVoiceName == voice.id
+                            HahoTile(
+                                fillColor = if (isSelected) PastelMint else PaperWarm,
+                                cornerRadius = HahoTokens.RadiusPill,
+                                shadowSize = if (isSelected) HahoTokens.ShadowSmall else 2.dp,
+                                contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
+                                onClick = { onSelectGeminiVoice(voice.id) },
+                                modifier = Modifier.testTag("gemini_voice_$idx")
+                            ) {
+                                Text(
+                                    text = voice.label,
+                                    style = MaterialTheme.typography.labelMedium,
+                                    color = InkPurple
+                                )
+                            }
+                        }
+                    }
+                }
             }
 
             // Auto-read toggle (OFF by default so kids/parents only hear audio when tapping speaker)
@@ -191,7 +313,7 @@ fun VoiceSettingsCard(
             if (availableVoices.isNotEmpty()) {
                 Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     Text(
-                        text = "Pilih suara bahasa Indonesia di perangkat",
+                        text = "Suara cadangan di perangkat (saat tanpa internet)",
                         style = MaterialTheme.typography.labelLarge,
                         color = InkPurple
                     )
@@ -221,14 +343,14 @@ fun VoiceSettingsCard(
                 }
             } else {
                 Text(
-                    text = "Untuk suara yang lebih alami dan jernih, unduh paket suara Google bahasa Indonesia gratis di pengaturan perangkat.",
+                    text = "Untuk suara cadangan tanpa internet yang lebih jernih, unduh paket suara Google bahasa Indonesia gratis di pengaturan perangkat.",
                     style = MaterialTheme.typography.bodySmall,
                     color = InkPurpleMuted
                 )
             }
 
             HahoButton(
-                text = "Unduh Paket Suara Google (Gratis)",
+                text = "Unduh Paket Suara Cadangan (Gratis)",
                 onClick = { IndonesianTtsSpeaker.openInstallVoiceData(context) },
                 fillColor = PastelMint,
                 leadingIcon = Icons.Rounded.Download,

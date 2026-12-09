@@ -292,6 +292,44 @@ class CloudSyncRepository(
         }
     }
 
+    suspend fun resetChildProgressCloud(
+        userId: String,
+        resetChild: ChildProfileEntity
+    ): Result<Unit> {
+        var docPath = "users/$userId/progress"
+        return try {
+            val uid = requireUserId()
+            check(uid == userId) { "Sesi pengguna berubah; menolak pengaturan ulang lintas akun." }
+            val userDoc = db.collection("users").document(uid)
+
+            val progressSnap = userDoc.collection("progress")
+                .whereEqualTo("childId", resetChild.id)
+                .get()
+                .await()
+            for (doc in progressSnap.documents) {
+                docPath = doc.reference.path
+                doc.reference.delete().await()
+            }
+
+            docPath = "users/$uid/mastery"
+            val masterySnap = userDoc.collection("mastery")
+                .whereEqualTo("childId", resetChild.id)
+                .get()
+                .await()
+            for (doc in masterySnap.documents) {
+                docPath = doc.reference.path
+                doc.reference.delete().await()
+            }
+
+            pushChildProfile(uid, resetChild)
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            handleFirestoreError(e, OperationType.DELETE, docPath)
+            Result.failure(e)
+        }
+    }
+
     suspend fun pushTopicProgress(userId: String, progress: TopicProgressEntity): Result<Unit> {
         val docId = sanitizeDocId("c${progress.childId}_${progress.topicId}")
         var docPath = "users/$userId/progress/$docId"
