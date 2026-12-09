@@ -1,0 +1,231 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default-deny catch-all
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // --- Hardened Global Primitives ---
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isValidTimestamp(ts) {
+      return ts is timestamp && ts <= request.time;
+    }
+
+    // --- Validation Blueprints ---
+    function isValidHousehold(data, userId) {
+      return data.userId is string &&
+             data.userId == userId &&
+             (!('displayName' in data) || data.displayName == null || (data.displayName is string && data.displayName.size() <= 80)) &&
+             data.paiParentApproved is bool &&
+             data.activeChildId is int &&
+             data.activeChildId >= 1 &&
+             data.activeChildId <= 1000000 &&
+             isValidTimestamp(data.createdAt) &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidChildProfile(data, userId) {
+      return data.userId is string &&
+             data.userId == userId &&
+             data.localId is int &&
+             data.localId >= 1 &&
+             data.localId <= 1000000 &&
+             data.name is string &&
+             data.name.size() >= 1 &&
+             data.name.size() <= 40 &&
+             data.selectedKelas is int &&
+             data.selectedKelas >= 0 &&
+             data.selectedKelas <= 6 &&
+             data.avatarColor is string &&
+             data.avatarColor in ['mint', 'sky', 'peach', 'lilac', 'butter', 'pink'] &&
+             data.totalStars is int &&
+             data.totalStars >= 0 &&
+             data.totalStars <= 1000000 &&
+             data.totalStickers is int &&
+             data.totalStickers >= 0 &&
+             data.totalStickers <= 10000 &&
+             isValidTimestamp(data.createdAt) &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidTopicProgress(data, userId) {
+      return data.userId is string &&
+             data.userId == userId &&
+             data.childId is int &&
+             data.childId >= 1 &&
+             data.childId <= 1000000 &&
+             data.topicId is string &&
+             data.topicId.size() >= 1 &&
+             data.topicId.size() <= 80 &&
+             data.subject is string &&
+             data.subject.size() >= 1 &&
+             data.subject.size() <= 30 &&
+             data.fase is string &&
+             data.fase in ['A', 'B', 'C'] &&
+             data.elementId is string &&
+             data.elementId.size() >= 1 &&
+             data.elementId.size() <= 60 &&
+             data.bestScore is int &&
+             data.bestScore >= 0 &&
+             data.bestScore <= 1000 &&
+             data.totalQuestions is int &&
+             data.totalQuestions >= 0 &&
+             data.totalQuestions <= 1000 &&
+             data.starsEarned is int &&
+             data.starsEarned >= 0 &&
+             data.starsEarned <= 3 &&
+             data.completedCount is int &&
+             data.completedCount >= 0 &&
+             data.completedCount <= 100000 &&
+             (!('stickerTitle' in data) || data.stickerTitle == null || (data.stickerTitle is string && data.stickerTitle.size() <= 80)) &&
+             data.lastPlayedAt is int &&
+             data.lastPlayedAt >= 0 &&
+             isValidTimestamp(data.createdAt) &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    function isValidSkillMastery(data, userId) {
+      return data.userId is string &&
+             data.userId == userId &&
+             data.childId is int &&
+             data.childId >= 1 &&
+             data.childId <= 1000000 &&
+             data.skillId is string &&
+             data.skillId.size() >= 1 &&
+             data.skillId.size() <= 100 &&
+             data.subject is string &&
+             data.subject.size() >= 1 &&
+             data.subject.size() <= 30 &&
+             data.fase is string &&
+             data.fase in ['A', 'B', 'C'] &&
+             data.totalAttempts is int &&
+             data.totalAttempts >= 0 &&
+             data.totalAttempts <= 1000000 &&
+             data.correctAttempts is int &&
+             data.correctAttempts >= 0 &&
+             data.correctAttempts <= 1000000 &&
+             data.masteryPercent is int &&
+             data.masteryPercent >= 0 &&
+             data.masteryPercent <= 100 &&
+             data.lastPracticedAt is int &&
+             data.lastPracticedAt >= 0 &&
+             data.reviewBox is int &&
+             data.reviewBox >= 0 &&
+             data.reviewBox <= 5 &&
+             data.nextReviewAt is int &&
+             data.nextReviewAt >= 0 &&
+             isValidTimestamp(data.createdAt) &&
+             isValidTimestamp(data.updatedAt);
+    }
+
+    // --- Collection Rules ---
+    match /users/{userId} {
+      allow get: if isOwner(userId) && isValidId(userId);
+      allow list: if false;
+
+      allow create: if isOwner(userId) &&
+                       isValidId(userId) &&
+                       isValidHousehold(incoming(), userId) &&
+                       incoming().keys().hasAll(['userId', 'paiParentApproved', 'activeChildId', 'createdAt', 'updatedAt']) &&
+                       incoming().keys().hasOnly(['userId', 'displayName', 'paiParentApproved', 'activeChildId', 'createdAt', 'updatedAt']);
+
+      allow update: if isOwner(userId) &&
+                       isValidId(userId) &&
+                       isValidHousehold(incoming(), userId) &&
+                       incoming().userId == existing().userId &&
+                       incoming().createdAt == existing().createdAt &&
+                       incoming().diff(existing()).affectedKeys().hasOnly(['displayName', 'paiParentApproved', 'activeChildId', 'updatedAt']);
+
+      allow delete: if isOwner(userId) && isValidId(userId);
+
+      // Child learner profiles subcollection
+      match /children/{childDocId} {
+        allow get: if isOwner(userId) && isValidId(childDocId);
+        allow list: if isOwner(userId);
+
+        allow create: if isOwner(userId) &&
+                         isValidId(childDocId) &&
+                         isValidChildProfile(incoming(), userId) &&
+                         incoming().keys().hasAll(['userId', 'localId', 'name', 'selectedKelas', 'avatarColor', 'totalStars', 'totalStickers', 'createdAt', 'updatedAt']) &&
+                         incoming().keys().hasOnly(['userId', 'localId', 'name', 'selectedKelas', 'avatarColor', 'totalStars', 'totalStickers', 'createdAt', 'updatedAt']);
+
+        allow update: if isOwner(userId) &&
+                         isValidId(childDocId) &&
+                         isValidChildProfile(incoming(), userId) &&
+                         incoming().userId == existing().userId &&
+                         incoming().localId == existing().localId &&
+                         incoming().createdAt == existing().createdAt &&
+                         incoming().diff(existing()).affectedKeys().hasOnly(['name', 'selectedKelas', 'avatarColor', 'totalStars', 'totalStickers', 'updatedAt']);
+
+        allow delete: if isOwner(userId) && isValidId(childDocId);
+      }
+
+      // Per-child topic progress subcollection
+      match /progress/{progressDocId} {
+        allow get: if isOwner(userId) && isValidId(progressDocId);
+        allow list: if isOwner(userId);
+
+        allow create: if isOwner(userId) &&
+                         isValidId(progressDocId) &&
+                         isValidTopicProgress(incoming(), userId) &&
+                         incoming().keys().hasAll(['userId', 'childId', 'topicId', 'subject', 'fase', 'elementId', 'bestScore', 'totalQuestions', 'starsEarned', 'completedCount', 'lastPlayedAt', 'createdAt', 'updatedAt']) &&
+                         incoming().keys().hasOnly(['userId', 'childId', 'topicId', 'subject', 'fase', 'elementId', 'bestScore', 'totalQuestions', 'starsEarned', 'completedCount', 'stickerTitle', 'lastPlayedAt', 'createdAt', 'updatedAt']);
+
+        allow update: if isOwner(userId) &&
+                         isValidId(progressDocId) &&
+                         isValidTopicProgress(incoming(), userId) &&
+                         incoming().userId == existing().userId &&
+                         incoming().childId == existing().childId &&
+                         incoming().topicId == existing().topicId &&
+                         incoming().createdAt == existing().createdAt &&
+                         incoming().diff(existing()).affectedKeys().hasOnly(['subject', 'fase', 'elementId', 'bestScore', 'totalQuestions', 'starsEarned', 'completedCount', 'stickerTitle', 'lastPlayedAt', 'updatedAt']);
+
+        allow delete: if isOwner(userId) && isValidId(progressDocId);
+      }
+
+      // Per-child skill mastery & spaced-repetition subcollection
+      match /mastery/{masteryDocId} {
+        allow get: if isOwner(userId) && isValidId(masteryDocId);
+        allow list: if isOwner(userId);
+
+        allow create: if isOwner(userId) &&
+                         isValidId(masteryDocId) &&
+                         isValidSkillMastery(incoming(), userId) &&
+                         incoming().keys().hasAll(['userId', 'childId', 'skillId', 'subject', 'fase', 'totalAttempts', 'correctAttempts', 'masteryPercent', 'lastPracticedAt', 'reviewBox', 'nextReviewAt', 'createdAt', 'updatedAt']) &&
+                         incoming().keys().hasOnly(['userId', 'childId', 'skillId', 'subject', 'fase', 'totalAttempts', 'correctAttempts', 'masteryPercent', 'lastPracticedAt', 'reviewBox', 'nextReviewAt', 'createdAt', 'updatedAt']);
+
+        allow update: if isOwner(userId) &&
+                         isValidId(masteryDocId) &&
+                         isValidSkillMastery(incoming(), userId) &&
+                         incoming().userId == existing().userId &&
+                         incoming().childId == existing().childId &&
+                         incoming().skillId == existing().skillId &&
+                         incoming().createdAt == existing().createdAt &&
+                         incoming().diff(existing()).affectedKeys().hasOnly(['subject', 'fase', 'totalAttempts', 'correctAttempts', 'masteryPercent', 'lastPracticedAt', 'reviewBox', 'nextReviewAt', 'updatedAt']);
+
+        allow delete: if isOwner(userId) && isValidId(masteryDocId);
+      }
+    }
+  }
+}

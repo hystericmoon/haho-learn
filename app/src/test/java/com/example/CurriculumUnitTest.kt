@@ -225,4 +225,274 @@ class CurriculumUnitTest {
         assertTrue(com.example.data.update.UpdateValidator.isContentUpdateNeeded(1, parsed))
         assertFalse(com.example.data.update.UpdateValidator.isContentUpdateNeeded(3, parsed))
     }
+
+    @Test
+    fun `DynamicQuestionEngine generates fresh verified math questions across Kelas 1-6 on every run`() {
+        val moshi = Moshi.Builder().build()
+        val faseAdapter = moshi.adapter(FaseCurriculum::class.java)
+        val itemsAdapter = moshi.adapter<List<PracticeItem>>(
+            Types.newParameterizedType(List::class.java, PracticeItem::class.java)
+        )
+
+        val mathDir = File("src/main/assets/content/matematika")
+        var proceduralTopicsVerified = 0
+
+        for (fase in listOf("a", "b", "c")) {
+            val curriculum = faseAdapter.fromJson(File(mathDir, "fase_$fase.json").readText())!!
+            for (element in curriculum.elements) {
+                for (topic in element.topics) {
+                    val bundled = itemsAdapter.fromJson(File(mathDir, topic.itemsFile).readText()).orEmpty()
+                    val run1 = com.example.data.DynamicQuestionEngine.prepareSessionItems(
+                        subject = SubjectKey.MATEMATIKA,
+                        topic = topic,
+                        bundledItems = bundled,
+                        random = kotlin.random.Random(101)
+                    )
+                    val run2 = com.example.data.DynamicQuestionEngine.prepareSessionItems(
+                        subject = SubjectKey.MATEMATIKA,
+                        topic = topic,
+                        bundledItems = bundled,
+                        random = kotlin.random.Random(909)
+                    )
+                    assertTrue("Run 1 empty for ${topic.id}", run1.isNotEmpty())
+                    assertTrue("Run 2 empty for ${topic.id}", run2.isNotEmpty())
+
+                    (run1 + run2).forEach { item ->
+                        assertTrue("Blank prompt in ${item.id}", item.prompt.isNotBlank())
+                        assertTrue("Blank answer in ${item.id}", item.answer.isNotBlank())
+                        assertTrue("Blank hint in ${item.id}", item.hint.isNotBlank())
+                        assertTrue("Blank explanation in ${item.id}", item.explanation.isNotBlank())
+                        if (item.type == "mcq") {
+                            assertTrue(
+                                "Answer '${item.answer}' missing from options ${item.options} in ${item.id}",
+                                item.answer in item.options
+                            )
+                            assertEquals(
+                                "Duplicate options in ${item.id}: ${item.options}",
+                                item.options.size,
+                                item.options.distinct().size
+                            )
+                        }
+                        if (item.type == "order") {
+                            val expectedSet = item.answer.split(",").map { it.trim() }.toSet()
+                            assertEquals(item.options.toSet(), expectedSet)
+                        }
+                    }
+
+                    if (topic.id != "mat-A-geo-01") {
+                        assertFalse(
+                            "Dynamic prompts should vary across runs for ${topic.id}",
+                            run1.map { it.prompt } == run2.map { it.prompt }
+                        )
+                        proceduralTopicsVerified++
+                    }
+                }
+            }
+        }
+
+        assertEquals(20, proceduralTopicsVerified)
+    }
+
+    @Test
+    fun `NonMathQuestionGenerator generates valid varied questions across all 22 non-math drill topics and procedural stories`() {
+        val moshi = Moshi.Builder().build()
+        val faseAdapter = moshi.adapter(FaseCurriculum::class.java)
+        val itemsAdapter = moshi.adapter<List<PracticeItem>>(
+            Types.newParameterizedType(List::class.java, PracticeItem::class.java)
+        )
+        val readingAdapter = moshi.adapter(ReadingLesson::class.java)
+
+        val contentRoot = File("src/main/assets/content")
+        val subjects = listOf(
+            SubjectKey.BINDONESIA to listOf("a", "b", "c"),
+            SubjectKey.BINGGRIS to listOf("a", "b", "c"),
+            SubjectKey.IPAS to listOf("b", "c"),
+            SubjectKey.PANCASILA to listOf("a", "b", "c"),
+            SubjectKey.PAI to listOf("a", "b", "c")
+        )
+
+        var verifiedDrillTopics = 0
+        var verifiedReadingTopics = 0
+
+        for ((subject, fases) in subjects) {
+            val subjectDir = File(contentRoot, subject.id)
+            for (fase in fases) {
+                val cur = faseAdapter.fromJson(File(subjectDir, "fase_$fase.json").readText())!!
+                for (el in cur.elements) {
+                    for (topic in el.topics) {
+                        when (topic.primaryActivityType) {
+                            "drill" -> {
+                                val bundled = itemsAdapter.fromJson(File(subjectDir, topic.itemsFile).readText()).orEmpty()
+                                val r1 = com.example.data.DynamicQuestionEngine.prepareSessionItems(
+                                    subject, topic, bundled, kotlin.random.Random(11)
+                                )
+                                val r2 = com.example.data.DynamicQuestionEngine.prepareSessionItems(
+                                    subject, topic, bundled, kotlin.random.Random(97)
+                                )
+                                assertTrue("Empty run 1 for ${topic.id}", r1.isNotEmpty())
+                                assertTrue("Empty run 2 for ${topic.id}", r2.isNotEmpty())
+                                (r1 + r2).forEach { item ->
+                                    assertTrue(item.prompt.isNotBlank())
+                                    assertTrue(item.answer.isNotBlank())
+                                    if (item.type == "mcq") {
+                                        assertTrue("Missing answer in options for ${item.id}", item.answer in item.options)
+                                        assertEquals("Duplicate options in ${item.id}", item.options.size, item.options.distinct().size)
+                                    }
+                                    if (item.type == "order") {
+                                        assertEquals(item.options.toSet(), item.answer.split(",").map { it.trim() }.toSet())
+                                    }
+                                    if (item.type == "match") {
+                                        assertEquals(item.options.toSet(), item.answer.split("|").map { it.trim() }.toSet())
+                                    }
+                                }
+                                verifiedDrillTopics++
+                            }
+                            "read" -> {
+                                val base = readingAdapter.fromJson(File(subjectDir, topic.itemsFile).readText())!!
+                                val p1 = com.example.data.DynamicQuestionEngine.prepareReadingLesson(
+                                    subject, base, forceProcedural = true, random = kotlin.random.Random(7)
+                                )
+                                val p2 = com.example.data.DynamicQuestionEngine.prepareReadingLesson(
+                                    subject, base, forceProcedural = true, random = kotlin.random.Random(88)
+                                )
+                                assertTrue(p1.paragraphs.isNotEmpty())
+                                assertTrue(p2.paragraphs.isNotEmpty())
+                                assertFalse("Procedural reading should vary", p1.paragraphs == p2.paragraphs)
+                                p1.questions.forEach { q -> assertTrue(q.answer in q.options) }
+                                verifiedReadingTopics++
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
+        assertEquals(22, verifiedDrillTopics)
+        assertEquals(4, verifiedReadingTopics)
+    }
+
+    @Test
+    fun `SpacedRepetitionScheduler advances Leitner boxes, resets on errors, and sorts due skills`() {
+        val now = 1_700_000_000_000L
+        val (box1, due1) = com.example.data.SpacedRepetitionScheduler.computeNextSchedule(0, isCorrect = true, nowMillis = now)
+        assertEquals(1, box1)
+        assertTrue(due1 > now)
+
+        val (resetBox, dueNow) = com.example.data.SpacedRepetitionScheduler.computeNextSchedule(4, isCorrect = false, nowMillis = now)
+        assertEquals(0, resetBox)
+        assertEquals(now, dueNow)
+
+        val skills = listOf(
+            com.example.data.local.SkillMasteryEntity(1L, "s-strong", "matematika", "A", 5, 5, 95, now, reviewBox = 3, nextReviewAt = now + 86_400_000L),
+            com.example.data.local.SkillMasteryEntity(1L, "s-weak", "matematika", "A", 2, 1, 40, now, reviewBox = 0, nextReviewAt = now - 1000L),
+            com.example.data.local.SkillMasteryEntity(1L, "s-due", "bindonesia", "A", 4, 3, 75, now, reviewBox = 1, nextReviewAt = now - 5000L)
+        )
+        val due = com.example.data.SpacedRepetitionScheduler.getDueSkills(skills, fase = "A", nowMillis = now)
+        assertEquals(listOf("s-weak", "s-due"), due.map { it.skillId })
+    }
+
+    @Test
+    fun `PhonicsEngine builds ID and EN decks and scores spoken pronunciation accurately`() {
+        val idDeck = com.example.data.PhonicsEngine.generateDeck(com.example.data.PhonicsMode.INDONESIAN_SYLLABLES, kelas = 1, count = 6, rng = kotlin.random.Random(1))
+        val enDeck = com.example.data.PhonicsEngine.generateDeck(com.example.data.PhonicsMode.ENGLISH_WORDS, kelas = 4, count = 6, rng = kotlin.random.Random(2))
+        assertEquals(6, idDeck.size)
+        assertEquals(6, enDeck.size)
+        assertTrue(idDeck.all { it.syllables.isNotEmpty() && !it.isEnglish })
+        assertTrue(enDeck.all { it.syllables.isNotEmpty() && it.isEnglish })
+
+        val (exactOk, exactScore) = com.example.data.PhonicsEngine.evaluateSpokenMatch("Good morning", listOf("good morning"))
+        assertTrue(exactOk)
+        assertEquals(100, exactScore)
+
+        val (closeOk, closeScore) = com.example.data.PhonicsEngine.evaluateSpokenMatch("matahari", listOf("matahar"))
+        assertTrue(closeOk)
+        assertTrue(closeScore >= 80)
+
+        val (wrongOk, _) = com.example.data.PhonicsEngine.evaluateSpokenMatch("pelangi", listOf("kursi"))
+        assertFalse(wrongOk)
+    }
+
+    @Test
+    fun `AdventureEngine builds Salaf-aligned sequential Rihlah Ilmu chapters and WeeklyReportGenerator formats reports`() {
+        val moshi = Moshi.Builder().build()
+        val faseAdapter = moshi.adapter(FaseCurriculum::class.java)
+        val contentRoot = File("src/main/assets/content")
+        val curricula = linkedMapOf(
+            SubjectKey.MATEMATIKA to faseAdapter.fromJson(File(contentRoot, "matematika/fase_a.json").readText())!!,
+            SubjectKey.BINDONESIA to faseAdapter.fromJson(File(contentRoot, "bindonesia/fase_a.json").readText())!!,
+            SubjectKey.PANCASILA to faseAdapter.fromJson(File(contentRoot, "pancasila/fase_a.json").readText())!!
+        )
+
+        val chaptersInitial = com.example.data.AdventureEngine.buildAdventureChapters(
+            selectedKelas = 1,
+            showAllFase = false,
+            allCurricula = curricula,
+            progressByTopic = emptyMap()
+        )
+        val allStops = chaptersInitial.flatMap { it.stops }
+        assertTrue(allStops.size >= 3)
+        assertEquals(com.example.data.AdventureStopStatus.CURRENT, allStops.first().status)
+        assertEquals(com.example.data.AdventureStopStatus.LOCKED, allStops[1].status)
+
+        // Ensure no musical instruments or temple references appear in stickers or adventure landmarks
+        val forbidden = listOf("angklung", "gamelan", "borobudur", "sasando", "kolintang", "tifa", "kendang")
+        val catalogText = CurriculumRepository.STICKER_CATALOG.joinToString(" ") { "${it.title} ${it.album}" }.lowercase()
+        val adventureText = chaptersInitial.joinToString(" ") { ch ->
+            "${ch.title} ${ch.treasureName} " + ch.stops.joinToString(" ") { "${it.landmarkName} ${it.storyPrompt}" }
+        }.lowercase()
+        forbidden.forEach { bad ->
+            assertFalse("Forbidden token '$bad' in sticker catalog", catalogText.contains(bad))
+            assertFalse("Forbidden token '$bad' in adventure text", adventureText.contains(bad))
+        }
+
+        // Complete stop #1 -> stop #2 becomes CURRENT automatically
+        val firstTopic = allStops.first().topic
+        val progress = mapOf(
+            firstTopic.id to com.example.data.local.TopicProgressEntity(
+                childId = 1L,
+                topicId = firstTopic.id,
+                subject = allStops.first().subject.id,
+                fase = "A",
+                elementId = allStops.first().elementId,
+                bestScore = 5,
+                totalQuestions = 5,
+                starsEarned = 3,
+                completedCount = 1
+            )
+        )
+        val chaptersAfter = com.example.data.AdventureEngine.buildAdventureChapters(
+            selectedKelas = 1,
+            showAllFase = false,
+            allCurricula = curricula,
+            progressByTopic = progress
+        ).flatMap { it.stops }
+        assertEquals(com.example.data.AdventureStopStatus.COMPLETED, chaptersAfter[0].status)
+        assertEquals(com.example.data.AdventureStopStatus.CURRENT, chaptersAfter[1].status)
+
+        // Weekly report plain text & HTML generation
+        val reportData = com.example.report.WeeklyReportGenerator.buildReportData(
+            childName = "Zaid",
+            kelas = 1,
+            fase = "A",
+            totalStars = 12,
+            totalStickers = 4,
+            progressByTopic = progress,
+            masteryBySkill = emptyMap(),
+            portfolioEntries = emptyList(),
+            elementSummaries = emptyList()
+        )
+        val plain = com.example.report.WeeklyReportGenerator.buildPlainTextReport(reportData)
+        val html = com.example.report.WeeklyReportGenerator.buildPrintableHtml(reportData)
+        assertTrue(plain.contains("Zaid"))
+        assertTrue(plain.contains("Kelas 1"))
+        assertTrue(html.contains("<!DOCTYPE html>"))
+        assertTrue(html.contains("Zaid"))
+
+        // Natural speech expansion check
+        val spoken = com.example.audio.IndonesianTtsSpeaker.formatNaturalSpeech("Rp5.000 + 1/2 = 2 × 3", useEnglish = false)
+        assertTrue(spoken.contains("rupiah"))
+        assertTrue(spoken.contains("ditambah"))
+        assertTrue(spoken.contains("setengah"))
+        assertTrue(spoken.contains("kali"))
+    }
 }

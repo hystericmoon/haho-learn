@@ -1,5 +1,6 @@
 package com.example
 
+import android.content.Context
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -8,13 +9,29 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.key
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
+import androidx.credentials.CredentialManager
+import androidx.lifecycle.ViewModelProvider.AndroidViewModelFactory.Companion.APPLICATION_KEY
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
+import androidx.lifecycle.viewmodel.initializer
+import androidx.lifecycle.viewmodel.viewModelFactory
+import com.example.audio.IndonesianTtsSpeaker
+import com.example.data.CurriculumRepository
+import com.example.data.cloud.CloudSyncRepository
+import com.example.data.local.HahoDatabase
+import com.example.data.update.AppUpdateManager
 import com.example.ui.AppScreen
 import com.example.ui.HahoViewModel
+import com.example.ui.auth.AuthScreen
+import com.example.ui.auth.authStateFlow
+import com.example.ui.auth.signOutGoogleAccount
 import com.example.ui.components.KomoMascot
 import com.example.ui.components.KomoPose
 import com.example.ui.components.notebookDotBackground
@@ -23,10 +40,15 @@ import com.example.ui.screens.GradePickerScreen
 import com.example.ui.screens.HomeScreen
 import com.example.ui.screens.ParentDashboardScreen
 import com.example.ui.screens.ParentPinGateScreen
+import com.example.ui.screens.PhonicsScreen
 import com.example.ui.screens.PracticeScreen
 import com.example.ui.screens.ReadingScreen
 import com.example.ui.screens.ScenarioScreen
 import com.example.ui.theme.HahoLearnTheme
+import com.google.firebase.Firebase
+import com.google.firebase.auth.FirebaseAuth
+import com.google.firebase.auth.auth
+import com.google.firebase.firestore.FirebaseFirestore
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -34,21 +56,74 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             HahoLearnTheme {
-                HahoLearnApp()
+                AppNavigation()
             }
         }
     }
 }
 
 @Composable
+fun AppNavigation(auth: FirebaseAuth = Firebase.auth) {
+    val currentUser by auth.authStateFlow().collectAsStateWithLifecycle(initialValue = auth.currentUser)
+    val user = currentUser
+    if (user == null) {
+        AuthScreen(onAuthSuccess = { /* authStateFlow emits signed-in user automatically */ })
+    } else {
+        key(user.uid) {
+            HahoLearnApp(
+                currentUserId = user.uid,
+                userEmail = user.email,
+                userDisplayName = user.displayName
+            )
+        }
+    }
+}
+
+@Composable
 fun HahoLearnApp(
-    viewModel: HahoViewModel = viewModel()
+    currentUserId: String,
+    userEmail: String?,
+    userDisplayName: String?
 ) {
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()
+    val credentialManager = remember(context) { CredentialManager.create(context) }
+
+    val viewModel: HahoViewModel = viewModel(
+        key = currentUserId,
+        factory = viewModelFactory {
+            initializer {
+                val app = checkNotNull(this[APPLICATION_KEY]) {
+                    "APPLICATION_KEY missing from CreationExtras"
+                }
+                val databaseId = app.getString(R.string.firestore_database_id)
+                val firestore = FirebaseFirestore.getInstance(databaseId)
+                val roomDb = HahoDatabase.getInstance(app)
+                val curriculumRepo = CurriculumRepository(app, roomDb.hahoDao())
+                val cloudSyncRepo = CloudSyncRepository(firestore)
+                val updateManager = AppUpdateManager(app)
+                val speaker = IndonesianTtsSpeaker(app)
+                val audioPrefs = app.getSharedPreferences("haho_audio_prefs", Context.MODE_PRIVATE)
+                HahoViewModel(
+                    repository = curriculumRepo,
+                    cloudSyncRepository = cloudSyncRepo,
+                    updateManager = updateManager,
+                    speaker = speaker,
+                    audioPrefs = audioPrefs,
+                    currentUserId = currentUserId,
+                    currentUserEmail = userEmail,
+                    currentUserDisplayName = userDisplayName
+                )
+            }
+        }
+    )
+
     val homeState by viewModel.homeState.collectAsStateWithLifecycle()
     val practiceState by viewModel.practiceState.collectAsStateWithLifecycle()
     val readingState by viewModel.readingState.collectAsStateWithLifecycle()
     val scenarioState by viewModel.scenarioState.collectAsStateWithLifecycle()
     val createState by viewModel.createState.collectAsStateWithLifecycle()
+    val phonicsState by viewModel.phonicsState.collectAsStateWithLifecycle()
     val parentState by viewModel.parentState.collectAsStateWithLifecycle()
 
     when (homeState.screen) {
@@ -80,7 +155,15 @@ fun HahoLearnApp(
                 onOpenParentArea = viewModel::openParentArea,
                 onSelectSubject = viewModel::selectSubject,
                 onSelectElement = viewModel::selectElementFilter,
-                onStartTopic = viewModel::startTopic
+                onToggleShowAllFase = viewModel::toggleShowAllFaseTopics,
+                onStartTopic = viewModel::startTopic,
+                onStartAdventureStop = viewModel::startAdventureStop,
+                onSpeakAdventureStory = viewModel::speakAdventureStory,
+                onStartSpacedReview = viewModel::startSpacedRepetitionReview,
+                onOpenPhonicsStudio = viewModel::openPhonicsStudio,
+                onSwitchChild = viewModel::switchChildProfile,
+                onCreateChild = viewModel::createChildProfile,
+                onDeleteChild = viewModel::deleteChildProfile
             )
         }
 
@@ -146,6 +229,22 @@ fun HahoLearnApp(
             )
         }
 
+        AppScreen.PHONICS -> {
+            PhonicsScreen(
+                state = phonicsState,
+                onExit = viewModel::exitActivity,
+                onSwitchMode = viewModel::switchPhonicsMode,
+                onSpeakWord = viewModel::speakPhonicsWord,
+                onSpeakSentence = viewModel::speakPhonicsSentence,
+                onSpeakSyllable = viewModel::speakPhonicsSyllable,
+                onListeningChanged = viewModel::onPhonicsListeningChanged,
+                onSpeechResult = viewModel::onPhonicsSpeechResult,
+                onMarkSelfPracticed = viewModel::markPhonicsSelfPracticed,
+                onNextCard = viewModel::nextPhonicsCard,
+                onReplay = viewModel::replayPhonics
+            )
+        }
+
         AppScreen.PARENT_PIN_GATE -> {
             ParentPinGateScreen(
                 state = parentState,
@@ -167,11 +266,26 @@ fun HahoLearnApp(
                 onExitToChild = viewModel::exitActivity,
                 onChangePin = viewModel::startChangeParentPin,
                 onChangeGrade = viewModel::openGradePicker,
+                onSwitchChild = viewModel::switchChildProfile,
+                onCreateChild = viewModel::createChildProfile,
+                onDeleteChild = viewModel::deleteChildProfile,
                 onTogglePaiApproved = viewModel::togglePaiParentApproved,
                 onToggleAutoUpdate = viewModel::toggleAutoUpdate,
                 onSaveUpdateManifestUrl = viewModel::saveUpdateManifestUrl,
                 onCheckUpdatesNow = viewModel::checkUpdatesNow,
                 onResetContentOverlays = viewModel::resetContentOverlays,
+                onToggleAutoRead = viewModel::toggleAutoRead,
+                onSelectSpeechRate = viewModel::setSpeechRate,
+                onSelectVoice = viewModel::selectIndonesianVoice,
+                onPreviewVoice = viewModel::previewIndonesianVoice,
+                onSyncCloudNow = viewModel::syncAllToCloudNow,
+                onSignOutGoogle = {
+                    signOutGoogleAccount(
+                        credentialManager = credentialManager,
+                        scope = scope,
+                        onBeforeSignOut = viewModel::stopCloudSyncBeforeSignOut
+                    )
+                },
                 onLaunchUpcomingTopic = viewModel::launchTopicFromParent
             )
         }

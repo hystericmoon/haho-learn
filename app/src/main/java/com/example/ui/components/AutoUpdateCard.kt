@@ -276,7 +276,7 @@ fun AutoUpdateCard(
                             urlSavedHint = false
                         },
                         singleLine = true,
-                        placeholder = { Text("https://sekolah.example/haho-manifest.json") },
+                        placeholder = { Text(com.example.data.update.AppUpdateManager.DEFAULT_MANIFEST_URL) },
                         colors = OutlinedTextFieldDefaults.colors(
                             focusedBorderColor = InkPurple,
                             unfocusedBorderColor = InkPurpleMuted,

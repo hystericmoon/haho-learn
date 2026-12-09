@@ -1,6 +1,7 @@
 package com.example.data
 
 import android.content.Context
+import com.example.data.local.ChildProfileEntity
 import com.example.data.local.HahoDao
 import com.example.data.local.LearnerProfileEntity
 import com.example.data.local.PortfolioEntryEntity
@@ -75,9 +76,16 @@ class CurriculumRepository(
     private val createCache = ConcurrentHashMap<String, CreateLesson>()
 
     val profileFlow: Flow<LearnerProfileEntity?> = dao.observeProfile()
-    val progressFlow: Flow<List<TopicProgressEntity>> = dao.observeAllProgress()
-    val skillMasteryFlow: Flow<List<SkillMasteryEntity>> = dao.observeAllSkillMastery()
-    val portfolioFlow: Flow<List<PortfolioEntryEntity>> = dao.observePortfolioEntries()
+    val childProfilesFlow: Flow<List<ChildProfileEntity>> = dao.observeChildProfiles()
+
+    fun observeProgressForChild(childId: Long): Flow<List<TopicProgressEntity>> =
+        dao.observeProgressForChild(childId)
+
+    fun observeSkillMasteryForChild(childId: Long): Flow<List<SkillMasteryEntity>> =
+        dao.observeSkillMasteryForChild(childId)
+
+    fun observePortfolioForChild(childId: Long): Flow<List<PortfolioEntryEntity>> =
+        dao.observePortfolioForChild(childId)
 
     companion object {
         fun kelasToFase(kelas: Int): String = when (kelas) {
@@ -87,30 +95,30 @@ class CurriculumRepository(
         }
 
         val STICKER_CATALOG = listOf(
-            NusantaraSticker("st_komodo", "Komodo", "Fauna Nusantara"),
-            NusantaraSticker("st_angklung", "Angklung", "Alat Musik"),
-            NusantaraSticker("st_borobudur", "Borobudur", "Tempat"),
-            NusantaraSticker("st_klepon", "Klepon", "Makanan"),
-            NusantaraSticker("st_cendrawasih", "Cendrawasih", "Fauna Nusantara"),
-            NusantaraSticker("st_gamelan", "Gamelan", "Alat Musik"),
-            NusantaraSticker("st_monas", "Monas", "Tempat"),
-            NusantaraSticker("st_rendang", "Rendang", "Makanan"),
-            NusantaraSticker("st_penyu", "Penyu", "Fauna Nusantara"),
-            NusantaraSticker("st_sasando", "Sasando", "Alat Musik"),
-            NusantaraSticker("st_toba", "Danau Toba", "Tempat"),
-            NusantaraSticker("st_sate", "Sate", "Makanan"),
-            NusantaraSticker("st_rajaampat", "Raja Ampat", "Tempat"),
-            NusantaraSticker("st_kolintang", "Kolintang", "Alat Musik"),
-            NusantaraSticker("st_martabak", "Martabak", "Makanan"),
-            NusantaraSticker("st_bromo", "Gunung Bromo", "Tempat"),
-            NusantaraSticker("st_jalak", "Jalak Bali", "Fauna Nusantara"),
-            NusantaraSticker("st_tifa", "Tifa", "Alat Musik"),
-            NusantaraSticker("st_soto", "Soto", "Makanan"),
+            NusantaraSticker("st_komodo", "Komodo", "Alam Nusantara"),
+            NusantaraSticker("st_istiqlal", "Masjid Istiqlal", "Masjid Nusantara"),
+            NusantaraSticker("st_baiturrahman", "Masjid Baiturrahman", "Masjid Nusantara"),
+            NusantaraSticker("st_klepon", "Klepon", "Makanan Halal"),
+            NusantaraSticker("st_cendrawasih", "Cendrawasih", "Alam Nusantara"),
+            NusantaraSticker("st_pena", "Pena Ilmu", "Penuntut Ilmu"),
+            NusantaraSticker("st_monas", "Taman Kota", "Tempat"),
+            NusantaraSticker("st_rendang", "Rendang", "Makanan Halal"),
+            NusantaraSticker("st_penyu", "Penyu Laut", "Alam Nusantara"),
+            NusantaraSticker("st_kurma", "Buah Kurma", "Makanan Sunnah"),
+            NusantaraSticker("st_toba", "Danau Toba", "Alam Nusantara"),
+            NusantaraSticker("st_sate", "Sate Ayam", "Makanan Halal"),
+            NusantaraSticker("st_rajaampat", "Raja Ampat", "Alam Nusantara"),
+            NusantaraSticker("st_madu", "Madu Hutan", "Makanan Sunnah"),
+            NusantaraSticker("st_martabak", "Martabak", "Makanan Halal"),
+            NusantaraSticker("st_bromo", "Gunung Bromo", "Alam Nusantara"),
+            NusantaraSticker("st_jalak", "Jalak Bali", "Alam Nusantara"),
+            NusantaraSticker("st_kitab", "Buku Catatan", "Penuntut Ilmu"),
+            NusantaraSticker("st_soto", "Soto Ayam", "Makanan Halal"),
             NusantaraSticker("st_gadang", "Rumah Gadang", "Tempat"),
-            NusantaraSticker("st_gajah", "Gajah Sumatra", "Fauna Nusantara"),
-            NusantaraSticker("st_orangutan", "Orangutan", "Fauna Nusantara"),
-            NusantaraSticker("st_kendang", "Kendang", "Alat Musik"),
-            NusantaraSticker("st_toraja", "Tana Toraja", "Tempat")
+            NusantaraSticker("st_gajah", "Gajah Sumatra", "Alam Nusantara"),
+            NusantaraSticker("st_zaitun", "Pohon Zaitun", "Alam Berkah"),
+            NusantaraSticker("st_lentera", "Lentera Ilmu", "Penuntut Ilmu"),
+            NusantaraSticker("st_kebunteh", "Kebun Teh", "Alam Nusantara")
         )
     }
 
@@ -260,22 +268,117 @@ class CurriculumRepository(
         }
     }
 
-    suspend fun saveSelectedKelas(kelas: Int) {
-        val current = dao.getProfileOnce() ?: LearnerProfileEntity()
-        dao.upsertProfile(current.copy(selectedKelas = kelas.coerceIn(1, 6)))
+    suspend fun ensureDefaultChildProfile(): ChildProfileEntity {
+        val existingChildren = dao.getChildProfilesOnce()
+        val household = dao.getProfileOnce() ?: LearnerProfileEntity()
+        if (existingChildren.isEmpty()) {
+            val seed = ChildProfileEntity(
+                id = 1L,
+                name = "Anak 1",
+                selectedKelas = household.selectedKelas,
+                avatarColor = "mint",
+                totalStars = household.totalStars,
+                totalStickers = household.totalStickers
+            )
+            dao.upsertChildProfile(seed)
+            dao.upsertProfile(household.copy(activeChildId = 1L))
+            return seed
+        }
+        val active = existingChildren.firstOrNull { it.id == household.activeChildId }
+            ?: existingChildren.first()
+        if (active.id != household.activeChildId) {
+            dao.upsertProfile(household.copy(activeChildId = active.id, selectedKelas = active.selectedKelas))
+        }
+        return active
+    }
+
+    suspend fun createChildProfile(
+        name: String,
+        kelas: Int,
+        avatarColor: String = "sky"
+    ): Long {
+        val cleanName = name.trim().ifBlank { "Anak Baru" }.take(24)
+        val safeKelas = kelas.coerceIn(1, 6)
+        val newId = dao.upsertChildProfile(
+            ChildProfileEntity(
+                name = cleanName,
+                selectedKelas = safeKelas,
+                avatarColor = avatarColor
+            )
+        )
+        switchActiveChild(newId)
+        return newId
+    }
+
+    suspend fun switchActiveChild(childId: Long) {
+        val child = dao.getChildProfileOnce(childId) ?: return
+        val household = dao.getProfileOnce() ?: LearnerProfileEntity()
+        dao.upsertProfile(
+            household.copy(
+                activeChildId = child.id,
+                selectedKelas = child.selectedKelas,
+                totalStars = child.totalStars,
+                totalStickers = child.totalStickers
+            )
+        )
+    }
+
+    suspend fun updateChildProfile(
+        childId: Long,
+        name: String,
+        kelas: Int,
+        avatarColor: String
+    ) {
+        val existing = dao.getChildProfileOnce(childId) ?: return
+        val updated = existing.copy(
+            name = name.trim().ifBlank { existing.name }.take(24),
+            selectedKelas = kelas.coerceIn(1, 6),
+            avatarColor = avatarColor
+        )
+        dao.upsertChildProfile(updated)
+        val household = dao.getProfileOnce()
+        if (household != null && household.activeChildId == childId) {
+            dao.upsertProfile(household.copy(selectedKelas = updated.selectedKelas))
+        }
+    }
+
+    suspend fun deleteChildProfile(childId: Long): Boolean {
+        val all = dao.getChildProfilesOnce()
+        if (all.size <= 1) return false
+        dao.deleteChildProgress(childId)
+        dao.deleteChildMastery(childId)
+        dao.deleteChildPortfolio(childId)
+        dao.deleteChildProfile(childId)
+        val remaining = dao.getChildProfilesOnce()
+        val next = remaining.firstOrNull() ?: return true
+        switchActiveChild(next.id)
+        return true
+    }
+
+    suspend fun saveSelectedKelas(childId: Long, kelas: Int) {
+        val safeKelas = kelas.coerceIn(1, 6)
+        val child = dao.getChildProfileOnce(childId) ?: ensureDefaultChildProfile()
+        dao.upsertChildProfile(child.copy(selectedKelas = safeKelas))
+        val household = dao.getProfileOnce() ?: LearnerProfileEntity()
+        dao.upsertProfile(
+            household.copy(
+                activeChildId = child.id,
+                selectedKelas = safeKelas
+            )
+        )
     }
 
     /**
-     * Records mastery progression for a skill after a drill or reading answer.
-     * Uses exponential-weighted moving mastery so recent mastery improvements shine quickly.
+     * Records mastery progression & Leitner spaced-repetition nextReviewAt for a child's skill.
      */
     suspend fun recordSkillAttempt(
+        childId: Long,
         skillId: String,
         subject: String,
         fase: String,
         isCorrect: Boolean
     ): Int {
-        val existing = dao.getSkillMasteryOnce(skillId)
+        val existing = dao.getSkillMasteryOnce(childId, skillId)
         val total = (existing?.totalAttempts ?: 0) + 1
         val correct = (existing?.correctAttempts ?: 0) + if (isCorrect) 1 else 0
         val prevMastery = existing?.masteryPercent ?: 0
@@ -284,21 +387,42 @@ class CurriculumRepository(
         } else {
             (prevMastery - 8).coerceAtLeast(10)
         }
+        val now = System.currentTimeMillis()
+        val (nextBox, nextReviewAt) = SpacedRepetitionScheduler.computeNextSchedule(
+            currentBox = existing?.reviewBox ?: 0,
+            isCorrect = isCorrect,
+            nowMillis = now
+        )
         dao.upsertSkillMastery(
             SkillMasteryEntity(
+                childId = childId,
                 skillId = skillId,
                 subject = subject,
                 fase = fase,
                 totalAttempts = total,
                 correctAttempts = correct,
                 masteryPercent = newMastery,
-                lastPracticedAt = System.currentTimeMillis()
+                lastPracticedAt = now,
+                reviewBox = nextBox,
+                nextReviewAt = nextReviewAt
             )
         )
         return newMastery
     }
 
+    suspend fun awardBonusStars(childId: Long, stars: Int) {
+        if (stars <= 0) return
+        val child = dao.getChildProfileOnce(childId) ?: ensureDefaultChildProfile()
+        val updatedStars = child.totalStars + stars
+        dao.upsertChildProfile(child.copy(totalStars = updatedStars))
+        val household = dao.getProfileOnce()
+        if (household != null && household.activeChildId == child.id) {
+            dao.upsertProfile(household.copy(totalStars = updatedStars))
+        }
+    }
+
     suspend fun recordTopicCompletion(
+        childId: Long,
         subject: String,
         topicId: String,
         fase: String,
@@ -319,7 +443,7 @@ class CurriculumRepository(
             }
         }
 
-        val existing = dao.getTopicProgressOnce(topicId)
+        val existing = dao.getTopicProgressOnce(childId, topicId)
         val starDelta = (newStars - (existing?.starsEarned ?: 0)).coerceAtLeast(0)
 
         var newlyAwardedSticker: NusantaraSticker? = null
@@ -334,6 +458,7 @@ class CurriculumRepository(
         }
 
         val updatedProgress = TopicProgressEntity(
+            childId = childId,
             topicId = topicId,
             subject = subject,
             fase = fase,
@@ -347,17 +472,28 @@ class CurriculumRepository(
         )
         dao.upsertTopicProgress(updatedProgress)
 
-        val profile = dao.getProfileOnce() ?: LearnerProfileEntity()
+        val child = dao.getChildProfileOnce(childId) ?: ensureDefaultChildProfile()
+        val updatedStars = child.totalStars + starDelta
+        val updatedStickers = child.totalStickers + if (newlyAwardedSticker != null) 1 else 0
+        dao.upsertChildProfile(
+            child.copy(
+                totalStars = updatedStars,
+                totalStickers = updatedStickers
+            )
+        )
+        val household = dao.getProfileOnce() ?: LearnerProfileEntity()
         dao.upsertProfile(
-            profile.copy(
-                totalStars = profile.totalStars + starDelta,
-                totalStickers = profile.totalStickers + if (newlyAwardedSticker != null) 1 else 0
+            household.copy(
+                activeChildId = child.id,
+                totalStars = updatedStars,
+                totalStickers = updatedStickers
             )
         )
         return newlyAwardedSticker
     }
 
     suspend fun savePortfolioArtwork(
+        childId: Long,
         topicId: String,
         fase: String,
         elementId: String,
@@ -371,6 +507,7 @@ class CurriculumRepository(
         val strokesJson = encodeStrokes(strokes)
         dao.insertPortfolioEntry(
             PortfolioEntryEntity(
+                childId = childId,
                 topicId = topicId,
                 fase = fase,
                 title = title,
@@ -382,6 +519,7 @@ class CurriculumRepository(
             )
         )
         return recordTopicCompletion(
+            childId = childId,
             subject = SubjectKey.SENI.id,
             topicId = topicId,
             fase = fase,
@@ -405,5 +543,165 @@ class CurriculumRepository(
     fun stickerForTopic(topicId: String): NusantaraSticker {
         val index = (topicId.hashCode().and(0x7fffffff)) % STICKER_CATALOG.size
         return STICKER_CATALOG[index]
+    }
+
+    // --- Cloud Sync Local Snapshot & Non-Destructive Merge Helpers ---
+
+    suspend fun getHouseholdOnce(): LearnerProfileEntity? = dao.getProfileOnce()
+
+    suspend fun getAllChildProfilesOnce(): List<ChildProfileEntity> = dao.getChildProfilesOnce()
+
+    suspend fun getChildProfileOnce(childId: Long): ChildProfileEntity? = dao.getChildProfileOnce(childId)
+
+    suspend fun getAllTopicProgressOnce(): List<TopicProgressEntity> = dao.getAllTopicProgressOnce()
+
+    suspend fun getTopicProgressOnce(childId: Long, topicId: String): TopicProgressEntity? =
+        dao.getTopicProgressOnce(childId, topicId)
+
+    suspend fun getAllSkillMasteryOnce(): List<SkillMasteryEntity> = dao.getAllSkillMasteryOnce()
+
+    suspend fun getSkillMasteryOnce(childId: Long, skillId: String): SkillMasteryEntity? =
+        dao.getSkillMasteryOnce(childId, skillId)
+
+    suspend fun mergeRemoteHousehold(
+        paiParentApproved: Boolean,
+        activeChildId: Long
+    ) {
+        val current = dao.getProfileOnce() ?: LearnerProfileEntity()
+        val hasChild = dao.getChildProfileOnce(activeChildId) != null
+        val targetActive = if (hasChild) activeChildId else current.activeChildId
+        val updated = current.copy(
+            paiParentApproved = current.paiParentApproved || paiParentApproved,
+            activeChildId = targetActive
+        )
+        if (updated != current) {
+            dao.upsertProfile(updated)
+        }
+    }
+
+    suspend fun mergeRemoteChildren(remoteChildren: List<com.example.data.cloud.CloudChildProfileDoc>) {
+        if (remoteChildren.isEmpty()) return
+        for (remote in remoteChildren) {
+            val localId = remote.localId
+            if (localId <= 0L) continue
+            val existing = dao.getChildProfileOnce(localId)
+            val remoteKelas = remote.selectedKelas.toInt().coerceIn(0, 6)
+            val remoteStars = remote.totalStars.toInt().coerceAtLeast(0)
+            val remoteStickers = remote.totalStickers.toInt().coerceAtLeast(0)
+            val merged = if (existing == null) {
+                ChildProfileEntity(
+                    id = localId,
+                    name = remote.name.ifBlank { "Anak $localId" },
+                    selectedKelas = remoteKelas,
+                    avatarColor = remote.avatarColor.ifBlank { "mint" },
+                    totalStars = remoteStars,
+                    totalStickers = remoteStickers
+                )
+            } else {
+                existing.copy(
+                    name = if (existing.name == "Anak 1" && remote.name.isNotBlank()) remote.name else existing.name,
+                    selectedKelas = if (existing.selectedKelas in 1..6) existing.selectedKelas else remoteKelas,
+                    avatarColor = remote.avatarColor.ifBlank { existing.avatarColor },
+                    totalStars = maxOf(existing.totalStars, remoteStars),
+                    totalStickers = maxOf(existing.totalStickers, remoteStickers)
+                )
+            }
+            if (merged != existing) {
+                dao.upsertChildProfile(merged)
+            }
+        }
+        val household = dao.getProfileOnce() ?: LearnerProfileEntity()
+        val active = dao.getChildProfileOnce(household.activeChildId)
+            ?: dao.getChildProfilesOnce().firstOrNull()
+        if (active != null) {
+            val syncedHousehold = household.copy(
+                activeChildId = active.id,
+                selectedKelas = if (active.selectedKelas in 1..6) active.selectedKelas else household.selectedKelas,
+                totalStars = maxOf(household.totalStars, active.totalStars),
+                totalStickers = maxOf(household.totalStickers, active.totalStickers)
+            )
+            if (syncedHousehold != household) {
+                dao.upsertProfile(syncedHousehold)
+            }
+        }
+    }
+
+    suspend fun mergeRemoteProgress(remoteList: List<com.example.data.cloud.CloudTopicProgressDoc>) {
+        if (remoteList.isEmpty()) return
+        for (remote in remoteList) {
+            if (remote.childId <= 0L || remote.topicId.isBlank()) continue
+            val existing = dao.getTopicProgressOnce(remote.childId, remote.topicId)
+            val remoteBest = remote.bestScore.toInt().coerceAtLeast(0)
+            val remoteTotal = remote.totalQuestions.toInt().coerceAtLeast(0)
+            val remoteStars = remote.starsEarned.toInt().coerceIn(0, 3)
+            val remoteCompleted = remote.completedCount.toInt().coerceAtLeast(0)
+            val merged = if (existing == null) {
+                TopicProgressEntity(
+                    childId = remote.childId,
+                    topicId = remote.topicId,
+                    subject = remote.subject.ifBlank { "matematika" },
+                    fase = remote.fase.ifBlank { "A" },
+                    elementId = remote.elementId,
+                    bestScore = remoteBest,
+                    totalQuestions = remoteTotal,
+                    starsEarned = remoteStars,
+                    completedCount = remoteCompleted,
+                    stickerTitle = remote.stickerTitle,
+                    lastPlayedAt = remote.lastPlayedAt
+                )
+            } else {
+                existing.copy(
+                    bestScore = maxOf(existing.bestScore, remoteBest),
+                    totalQuestions = maxOf(existing.totalQuestions, remoteTotal),
+                    starsEarned = maxOf(existing.starsEarned, remoteStars),
+                    completedCount = maxOf(existing.completedCount, remoteCompleted),
+                    stickerTitle = existing.stickerTitle ?: remote.stickerTitle,
+                    lastPlayedAt = maxOf(existing.lastPlayedAt, remote.lastPlayedAt)
+                )
+            }
+            if (merged != existing) {
+                dao.upsertTopicProgress(merged)
+            }
+        }
+    }
+
+    suspend fun mergeRemoteMastery(remoteList: List<com.example.data.cloud.CloudSkillMasteryDoc>) {
+        if (remoteList.isEmpty()) return
+        for (remote in remoteList) {
+            if (remote.childId <= 0L || remote.skillId.isBlank()) continue
+            val existing = dao.getSkillMasteryOnce(remote.childId, remote.skillId)
+            val remoteAttempts = remote.totalAttempts.toInt().coerceAtLeast(0)
+            val remoteCorrect = remote.correctAttempts.toInt().coerceAtLeast(0)
+            val remotePercent = remote.masteryPercent.toInt().coerceIn(0, 100)
+            val remoteBox = remote.reviewBox.toInt().coerceIn(0, 5)
+            val merged = if (existing == null) {
+                SkillMasteryEntity(
+                    childId = remote.childId,
+                    skillId = remote.skillId,
+                    subject = remote.subject.ifBlank { "matematika" },
+                    fase = remote.fase.ifBlank { "A" },
+                    totalAttempts = remoteAttempts,
+                    correctAttempts = remoteCorrect,
+                    masteryPercent = remotePercent,
+                    lastPracticedAt = remote.lastPracticedAt,
+                    reviewBox = remoteBox,
+                    nextReviewAt = remote.nextReviewAt
+                )
+            } else if (remote.lastPracticedAt > existing.lastPracticedAt || remoteAttempts > existing.totalAttempts) {
+                existing.copy(
+                    totalAttempts = maxOf(existing.totalAttempts, remoteAttempts),
+                    correctAttempts = maxOf(existing.correctAttempts, remoteCorrect),
+                    masteryPercent = maxOf(existing.masteryPercent, remotePercent),
+                    lastPracticedAt = maxOf(existing.lastPracticedAt, remote.lastPracticedAt),
+                    reviewBox = maxOf(existing.reviewBox, remoteBox),
+                    nextReviewAt = maxOf(existing.nextReviewAt, remote.nextReviewAt)
+                )
+            } else {
+                existing
+            }
+            if (merged != existing) {
+                dao.upsertSkillMastery(merged)
+            }
+        }
     }
 }

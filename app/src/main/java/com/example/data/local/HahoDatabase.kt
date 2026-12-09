@@ -14,10 +14,13 @@ import androidx.room.migration.Migration
 import androidx.sqlite.db.SupportSQLiteDatabase
 import kotlinx.coroutines.flow.Flow
 
+/**
+ * Household settings & active child pointer (singleton row id = 1).
+ */
 @Entity(tableName = "learner_profile")
 data class LearnerProfileEntity(
     @PrimaryKey val id: Int = 1,
-    val selectedKelas: Int = 0, // 0 = belum memilih (first run), 1..6 = Kelas 1..6 SD
+    val selectedKelas: Int = 0, // Mirrored from active child for backwards compatibility
     val totalStars: Int = 0,
     val totalStickers: Int = 0,
     val parentPinHash: String? = null,
@@ -25,12 +28,32 @@ data class LearnerProfileEntity(
     val autoUpdateEnabled: Boolean = true,
     val updateManifestUrl: String = "",
     val contentVersion: Int = 1,
-    val lastUpdateCheckAt: Long = 0L
+    val lastUpdateCheckAt: Long = 0L,
+    val activeChildId: Long = 1L
 )
 
-@Entity(tableName = "topic_progress")
+/**
+ * Individual child learner profile so siblings sharing one device keep
+ * separate grades, stars, stickers, mastery, and Seni Rupa portfolios.
+ */
+@Entity(tableName = "child_profiles")
+data class ChildProfileEntity(
+    @PrimaryKey(autoGenerate = true) val id: Long = 0,
+    val name: String = "Anak 1",
+    val selectedKelas: Int = 0,
+    val avatarColor: String = "mint", // "mint" | "sky" | "peach" | "lilac" | "butter" | "pink"
+    val totalStars: Int = 0,
+    val totalStickers: Int = 0,
+    val createdAt: Long = System.currentTimeMillis()
+)
+
+@Entity(
+    tableName = "topic_progress",
+    primaryKeys = ["childId", "topicId"]
+)
 data class TopicProgressEntity(
-    @PrimaryKey val topicId: String,
+    val childId: Long = 1L,
+    val topicId: String,
     val subject: String = "matematika",
     val fase: String,
     val elementId: String,
@@ -42,20 +65,27 @@ data class TopicProgressEntity(
     val lastPlayedAt: Long = System.currentTimeMillis()
 )
 
-@Entity(tableName = "skill_mastery")
+@Entity(
+    tableName = "skill_mastery",
+    primaryKeys = ["childId", "skillId"]
+)
 data class SkillMasteryEntity(
-    @PrimaryKey val skillId: String,
+    val childId: Long = 1L,
+    val skillId: String,
     val subject: String,
     val fase: String,
     val totalAttempts: Int = 0,
     val correctAttempts: Int = 0,
     val masteryPercent: Int = 0, // 0..100
-    val lastPracticedAt: Long = System.currentTimeMillis()
+    val lastPracticedAt: Long = System.currentTimeMillis(),
+    val reviewBox: Int = 0, // Leitner box 0..5 for Spaced-Repetition scheduling
+    val nextReviewAt: Long = 0L
 )
 
 @Entity(tableName = "portfolio_entries")
 data class PortfolioEntryEntity(
     @PrimaryKey(autoGenerate = true) val id: Long = 0,
+    val childId: Long = 1L,
     val topicId: String,
     val fase: String,
     val title: String,
@@ -78,26 +108,60 @@ interface HahoDao {
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun upsertProfile(profile: LearnerProfileEntity)
 
-    @Query("SELECT * FROM topic_progress")
-    fun observeAllProgress(): Flow<List<TopicProgressEntity>>
+    // --- Multiple Child Profiles ---
 
-    @Query("SELECT * FROM topic_progress WHERE topicId = :topicId LIMIT 1")
-    suspend fun getTopicProgressOnce(topicId: String): TopicProgressEntity?
+    @Query("SELECT * FROM child_profiles ORDER BY id ASC")
+    fun observeChildProfiles(): Flow<List<ChildProfileEntity>>
+
+    @Query("SELECT * FROM child_profiles ORDER BY id ASC")
+    suspend fun getChildProfilesOnce(): List<ChildProfileEntity>
+
+    @Query("SELECT * FROM child_profiles WHERE id = :childId LIMIT 1")
+    suspend fun getChildProfileOnce(childId: Long): ChildProfileEntity?
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun upsertChildProfile(child: ChildProfileEntity): Long
+
+    @Query("DELETE FROM child_profiles WHERE id = :childId")
+    suspend fun deleteChildProfile(childId: Long)
+
+    @Query("DELETE FROM topic_progress WHERE childId = :childId")
+    suspend fun deleteChildProgress(childId: Long)
+
+    @Query("DELETE FROM skill_mastery WHERE childId = :childId")
+    suspend fun deleteChildMastery(childId: Long)
+
+    @Query("DELETE FROM portfolio_entries WHERE childId = :childId")
+    suspend fun deleteChildPortfolio(childId: Long)
+
+    // --- Per-Child Progress, Mastery, Portfolio ---
+
+    @Query("SELECT * FROM topic_progress")
+    suspend fun getAllTopicProgressOnce(): List<TopicProgressEntity>
+
+    @Query("SELECT * FROM topic_progress WHERE childId = :childId")
+    fun observeProgressForChild(childId: Long): Flow<List<TopicProgressEntity>>
+
+    @Query("SELECT * FROM topic_progress WHERE childId = :childId AND topicId = :topicId LIMIT 1")
+    suspend fun getTopicProgressOnce(childId: Long, topicId: String): TopicProgressEntity?
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun upsertTopicProgress(progress: TopicProgressEntity)
 
     @Query("SELECT * FROM skill_mastery")
-    fun observeAllSkillMastery(): Flow<List<SkillMasteryEntity>>
+    suspend fun getAllSkillMasteryOnce(): List<SkillMasteryEntity>
 
-    @Query("SELECT * FROM skill_mastery WHERE skillId = :skillId LIMIT 1")
-    suspend fun getSkillMasteryOnce(skillId: String): SkillMasteryEntity?
+    @Query("SELECT * FROM skill_mastery WHERE childId = :childId")
+    fun observeSkillMasteryForChild(childId: Long): Flow<List<SkillMasteryEntity>>
+
+    @Query("SELECT * FROM skill_mastery WHERE childId = :childId AND skillId = :skillId LIMIT 1")
+    suspend fun getSkillMasteryOnce(childId: Long, skillId: String): SkillMasteryEntity?
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun upsertSkillMastery(mastery: SkillMasteryEntity)
 
-    @Query("SELECT * FROM portfolio_entries ORDER BY createdAt DESC")
-    fun observePortfolioEntries(): Flow<List<PortfolioEntryEntity>>
+    @Query("SELECT * FROM portfolio_entries WHERE childId = :childId ORDER BY createdAt DESC")
+    fun observePortfolioForChild(childId: Long): Flow<List<PortfolioEntryEntity>>
 
     @Insert(onConflict = OnConflictStrategy.REPLACE)
     suspend fun insertPortfolioEntry(entry: PortfolioEntryEntity): Long
@@ -109,11 +173,12 @@ interface HahoDao {
 @Database(
     entities = [
         LearnerProfileEntity::class,
+        ChildProfileEntity::class,
         TopicProgressEntity::class,
         SkillMasteryEntity::class,
         PortfolioEntryEntity::class
     ],
-    version = 5,
+    version = 6,
     exportSchema = false
 )
 abstract class HahoDatabase : RoomDatabase() {
@@ -154,6 +219,101 @@ abstract class HahoDatabase : RoomDatabase() {
             }
         }
 
+        private val MIGRATION_5_6 = object : Migration(5, 6) {
+            override fun migrate(db: SupportSQLiteDatabase) {
+                // 1. Add activeChildId to household learner_profile
+                db.execSQL(
+                    "ALTER TABLE learner_profile ADD COLUMN activeChildId INTEGER NOT NULL DEFAULT 1"
+                )
+
+                // 2. Create child_profiles and seed Child #1 from existing learner_profile
+                db.execSQL(
+                    """
+                    CREATE TABLE IF NOT EXISTS child_profiles (
+                        id INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL,
+                        name TEXT NOT NULL,
+                        selectedKelas INTEGER NOT NULL,
+                        avatarColor TEXT NOT NULL,
+                        totalStars INTEGER NOT NULL,
+                        totalStickers INTEGER NOT NULL,
+                        createdAt INTEGER NOT NULL
+                    )
+                    """.trimIndent()
+                )
+                db.execSQL(
+                    """
+                    INSERT OR IGNORE INTO child_profiles (id, name, selectedKelas, avatarColor, totalStars, totalStickers, createdAt)
+                    SELECT 1, 'Anak 1', selectedKelas, 'mint', totalStars, totalStickers, strftime('%s','now') * 1000
+                    FROM learner_profile WHERE id = 1
+                    """.trimIndent()
+                )
+
+                // 3. Recreate topic_progress with composite PK (childId, topicId)
+                db.execSQL(
+                    """
+                    CREATE TABLE IF NOT EXISTS topic_progress_new (
+                        childId INTEGER NOT NULL,
+                        topicId TEXT NOT NULL,
+                        subject TEXT NOT NULL,
+                        fase TEXT NOT NULL,
+                        elementId TEXT NOT NULL,
+                        bestScore INTEGER NOT NULL,
+                        totalQuestions INTEGER NOT NULL,
+                        starsEarned INTEGER NOT NULL,
+                        completedCount INTEGER NOT NULL,
+                        stickerTitle TEXT,
+                        lastPlayedAt INTEGER NOT NULL,
+                        PRIMARY KEY(childId, topicId)
+                    )
+                    """.trimIndent()
+                )
+                db.execSQL(
+                    """
+                    INSERT INTO topic_progress_new (childId, topicId, subject, fase, elementId, bestScore, totalQuestions, starsEarned, completedCount, stickerTitle, lastPlayedAt)
+                    SELECT 1, topicId, subject, fase, elementId, bestScore, totalQuestions, starsEarned, completedCount, stickerTitle, lastPlayedAt
+                    FROM topic_progress
+                    """.trimIndent()
+                )
+                db.execSQL("DROP TABLE topic_progress")
+                db.execSQL("ALTER TABLE topic_progress_new RENAME TO topic_progress")
+
+                // 4. Recreate skill_mastery with composite PK (childId, skillId) + Spaced-Repetition columns
+                db.execSQL(
+                    """
+                    CREATE TABLE IF NOT EXISTS skill_mastery_new (
+                        childId INTEGER NOT NULL,
+                        skillId TEXT NOT NULL,
+                        subject TEXT NOT NULL,
+                        fase TEXT NOT NULL,
+                        totalAttempts INTEGER NOT NULL,
+                        correctAttempts INTEGER NOT NULL,
+                        masteryPercent INTEGER NOT NULL,
+                        lastPracticedAt INTEGER NOT NULL,
+                        reviewBox INTEGER NOT NULL,
+                        nextReviewAt INTEGER NOT NULL,
+                        PRIMARY KEY(childId, skillId)
+                    )
+                    """.trimIndent()
+                )
+                db.execSQL(
+                    """
+                    INSERT INTO skill_mastery_new (childId, skillId, subject, fase, totalAttempts, correctAttempts, masteryPercent, lastPracticedAt, reviewBox, nextReviewAt)
+                    SELECT 1, skillId, subject, fase, totalAttempts, correctAttempts, masteryPercent, lastPracticedAt,
+                           CASE WHEN masteryPercent >= 80 THEN 2 WHEN masteryPercent >= 50 THEN 1 ELSE 0 END,
+                           lastPracticedAt
+                    FROM skill_mastery
+                    """.trimIndent()
+                )
+                db.execSQL("DROP TABLE skill_mastery")
+                db.execSQL("ALTER TABLE skill_mastery_new RENAME TO skill_mastery")
+
+                // 5. Add childId to portfolio_entries
+                db.execSQL(
+                    "ALTER TABLE portfolio_entries ADD COLUMN childId INTEGER NOT NULL DEFAULT 1"
+                )
+            }
+        }
+
         fun getInstance(context: Context): HahoDatabase {
             return INSTANCE ?: synchronized(this) {
                 INSTANCE ?: Room.databaseBuilder(
@@ -161,7 +321,7 @@ abstract class HahoDatabase : RoomDatabase() {
                     HahoDatabase::class.java,
                     "haho_learn.db"
                 )
-                    .addMigrations(MIGRATION_2_3, MIGRATION_3_4, MIGRATION_4_5)
+                    .addMigrations(MIGRATION_2_3, MIGRATION_3_4, MIGRATION_4_5, MIGRATION_5_6)
                     .fallbackToDestructiveMigration(dropAllTables = true)
                     .build()
                     .also { INSTANCE = it }

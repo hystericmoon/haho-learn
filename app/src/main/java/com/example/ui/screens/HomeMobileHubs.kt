@@ -28,6 +28,8 @@ import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.GridView
+import androidx.compose.material.icons.rounded.Hearing
+import androidx.compose.material.icons.rounded.HistoryEdu
 import androidx.compose.material.icons.rounded.Lock
 import androidx.compose.material.icons.rounded.MenuBook
 import androidx.compose.material.icons.rounded.Palette
@@ -52,6 +54,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.example.R
 import com.example.data.CurriculumRepository
+import com.example.data.PhonicsMode
 import com.example.data.SubjectKey
 import com.example.data.model.CanvasStroke
 import com.example.data.model.CurriculumTopic
@@ -62,6 +65,7 @@ import com.example.ui.components.HahoStickerBadge
 import com.example.ui.components.HahoTile
 import com.example.ui.components.KomoMascot
 import com.example.ui.components.KomoPose
+import com.example.ui.components.avatarPastelColor
 import com.example.ui.theme.HahoTokens
 import com.example.ui.theme.InkPurple
 import com.example.ui.theme.InkPurpleMuted
@@ -80,6 +84,7 @@ import com.example.ui.theme.SurfaceWhite
 @Composable
 internal fun MobileStudyHeader(
     state: HomeUiState,
+    onOpenProfileSwitcher: () -> Unit,
     onChangeGrade: () -> Unit,
     onOpenSubjectsTab: () -> Unit,
     modifier: Modifier = Modifier
@@ -89,14 +94,45 @@ internal fun MobileStudyHeader(
             .fillMaxWidth()
             .padding(horizontal = 14.dp, vertical = 8.dp),
         verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(10.dp)
+        horizontalArrangement = Arrangement.spacedBy(8.dp)
     ) {
-        KomoMascot(
-            pose = KomoPose.IDLE,
-            size = 46.dp,
-            animate = true,
-            contentDesc = stringResource(R.string.cd_komo_mascot)
-        )
+        // Active child avatar pill (tap to switch/add siblings!)
+        HahoTile(
+            fillColor = avatarPastelColor(state.activeChildAvatarColor),
+            cornerRadius = HahoTokens.RadiusPill,
+            shadowSize = 2.dp,
+            contentPadding = PaddingValues(horizontal = 10.dp, vertical = 8.dp),
+            onClick = onOpenProfileSwitcher,
+            modifier = Modifier
+                .heightIn(min = 48.dp)
+                .testTag("mobile_profile_switcher")
+        ) {
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(6.dp)
+            ) {
+                Box(
+                    modifier = Modifier
+                        .size(26.dp)
+                        .background(SurfaceWhite, CircleShape)
+                        .border(2.dp, InkPurple, CircleShape),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Text(
+                        text = state.activeChildName.take(1).uppercase(),
+                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                        color = InkPurple
+                    )
+                }
+                Text(
+                    text = state.activeChildName,
+                    style = MaterialTheme.typography.labelLarge,
+                    color = InkPurple,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis
+                )
+            }
+        }
 
         Column(
             modifier = Modifier
@@ -107,13 +143,17 @@ internal fun MobileStudyHeader(
         ) {
             Text(
                 text = state.activeSubject.label,
-                style = MaterialTheme.typography.titleLarge,
+                style = MaterialTheme.typography.titleMedium,
                 color = InkPurple,
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis
             )
             Text(
-                text = "Fase ${state.activeFase} • Ketuk untuk ganti mapel",
+                text = if (state.showAllFaseTopics) {
+                    "Fase ${state.activeFase} • Mapel"
+                } else {
+                    "Kelas ${state.selectedKelas} • Mapel"
+                },
                 style = MaterialTheme.typography.labelSmall,
                 color = InkPurpleMuted,
                 maxLines = 1,
@@ -121,12 +161,12 @@ internal fun MobileStudyHeader(
             )
         }
 
-        // Tappable Grade Pill (>= 48dp height for easy mobile reach)
+        // Tappable Grade Pill
         HahoTile(
             fillColor = PastelButter,
             cornerRadius = HahoTokens.RadiusPill,
             shadowSize = 2.dp,
-            contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+            contentPadding = PaddingValues(horizontal = 10.dp, vertical = 10.dp),
             onClick = onChangeGrade,
             modifier = Modifier
                 .heightIn(min = 48.dp)
@@ -144,7 +184,7 @@ internal fun MobileStudyHeader(
                 )
                 Text(
                     text = "Kls ${state.selectedKelas}",
-                    style = MaterialTheme.typography.labelLarge,
+                    style = MaterialTheme.typography.labelMedium,
                     color = InkPurple
                 )
             }
@@ -155,7 +195,7 @@ internal fun MobileStudyHeader(
             fillColor = SunYellow,
             cornerRadius = HahoTokens.RadiusPill,
             shadowSize = 2.dp,
-            contentPadding = PaddingValues(horizontal = 10.dp, vertical = 10.dp),
+            contentPadding = PaddingValues(horizontal = 9.dp, vertical = 10.dp),
             modifier = Modifier.heightIn(min = 48.dp)
         ) {
             Row(
@@ -166,14 +206,141 @@ internal fun MobileStudyHeader(
                     imageVector = Icons.Rounded.Star,
                     contentDescription = "Total bintang",
                     tint = InkPurple,
-                    modifier = Modifier.size(16.dp)
+                    modifier = Modifier.size(15.dp)
                 )
                 Text(
                     text = "${state.totalStars}",
-                    style = MaterialTheme.typography.labelLarge,
+                    style = MaterialTheme.typography.labelMedium,
                     color = InkPurple
                 )
             }
+        }
+    }
+}
+
+@Composable
+internal fun UlangPintarBanner(
+    dueCount: Int,
+    onStartSpacedReview: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    if (dueCount <= 0) return
+    HahoTile(
+        fillColor = PastelPeach,
+        cornerRadius = HahoTokens.RadiusMedium,
+        shadowSize = HahoTokens.ShadowSmall,
+        contentPadding = PaddingValues(horizontal = 14.dp, vertical = 12.dp),
+        onClick = onStartSpacedReview,
+        modifier = modifier
+            .fillMaxWidth()
+            .heightIn(min = 60.dp)
+            .testTag("spaced_review_cta")
+    ) {
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(10.dp)
+        ) {
+            Box(
+                modifier = Modifier
+                    .size(38.dp)
+                    .background(SurfaceWhite, CircleShape)
+                    .border(2.dp, InkPurple, CircleShape),
+                contentAlignment = Alignment.Center
+            ) {
+                Icon(
+                    imageVector = Icons.Rounded.HistoryEdu,
+                    contentDescription = "Ulang Pintar",
+                    tint = InkPurple,
+                    modifier = Modifier.size(20.dp)
+                )
+            }
+            Column(modifier = Modifier.weight(1f)) {
+                Text(
+                    text = "Ulang Pintar • $dueCount Skill Siap Diulang",
+                    style = MaterialTheme.typography.titleSmall,
+                    color = InkPurple,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis
+                )
+                Text(
+                    text = "Latihan cepat agar pelajaran yang sudah dipelajari makin menempel",
+                    style = MaterialTheme.typography.labelSmall,
+                    color = InkPurpleMuted,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis
+                )
+            }
+            HahoStickerBadge(text = "Mulai", fillColor = SunYellow)
+        }
+    }
+}
+
+@Composable
+internal fun ContextualPhonicsBanner(
+    subject: SubjectKey,
+    onOpenPhonics: (PhonicsMode) -> Unit,
+    modifier: Modifier = Modifier
+) {
+    val isIndonesian = subject == SubjectKey.BINDONESIA
+    val isEnglish = subject == SubjectKey.BINGGRIS
+    if (!isIndonesian && !isEnglish) return
+
+    val targetMode = if (isEnglish) PhonicsMode.ENGLISH_WORDS else PhonicsMode.INDONESIAN_SYLLABLES
+    val title = if (isEnglish) "Studio Lafal Bahasa Inggris" else "Studio Fonik & Eja Suku Kata"
+    val subtitle = if (isEnglish) {
+        "Dengarkan pengucapan kata Inggris & latih pelafalan dengan mikrofon"
+    } else {
+        "Ketuk suku kata untuk mengeja perlahan lalu ucapkan dengan lantang"
+    }
+
+    HahoTile(
+        fillColor = if (isEnglish) PastelPink else PastelSky,
+        cornerRadius = HahoTokens.RadiusMedium,
+        shadowSize = HahoTokens.ShadowSmall,
+        contentPadding = PaddingValues(horizontal = 14.dp, vertical = 12.dp),
+        onClick = { onOpenPhonics(targetMode) },
+        modifier = modifier
+            .fillMaxWidth()
+            .heightIn(min = 60.dp)
+            .testTag("open_phonics_studio_button")
+    ) {
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(10.dp)
+        ) {
+            Box(
+                modifier = Modifier
+                    .size(38.dp)
+                    .background(SurfaceWhite, CircleShape)
+                    .border(2.dp, InkPurple, CircleShape),
+                contentAlignment = Alignment.Center
+            ) {
+                Icon(
+                    imageVector = Icons.Rounded.Hearing,
+                    contentDescription = title,
+                    tint = InkPurple,
+                    modifier = Modifier.size(20.dp)
+                )
+            }
+            Column(modifier = Modifier.weight(1f)) {
+                Text(
+                    text = title,
+                    style = MaterialTheme.typography.titleSmall,
+                    color = InkPurple,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis
+                )
+                Text(
+                    text = subtitle,
+                    style = MaterialTheme.typography.labelSmall,
+                    color = InkPurpleMuted,
+                    maxLines = 2,
+                    overflow = TextOverflow.Ellipsis
+                )
+            }
+            HahoStickerBadge(text = "Latihan", fillColor = SurfaceWhite)
         }
     }
 }
@@ -270,6 +437,7 @@ internal fun MobileSubjectGridHub(
     state: HomeUiState,
     availableSubjects: List<SubjectKey>,
     onSelectSubjectAndOpen: (SubjectKey) -> Unit,
+    onOpenPhonicsStudio: (PhonicsMode) -> Unit,
     onChangeGrade: () -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -402,6 +570,66 @@ internal fun MobileSubjectGridHub(
                                 height = 12.dp,
                                 label = "$done/$total"
                             )
+                        }
+                    }
+                }
+            }
+
+            // Dedicated Extra Practice section for Studio Fonik & Lafal
+            item(span = { GridItemSpan(2) }) {
+                Column(
+                    modifier = Modifier.padding(top = 6.dp),
+                    verticalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    Text(
+                        text = "Latihan Tambahan Bahasa",
+                        style = MaterialTheme.typography.titleMedium,
+                        color = InkPurpleMuted
+                    )
+                    HahoTile(
+                        fillColor = PastelPink,
+                        cornerRadius = HahoTokens.RadiusLarge,
+                        shadowSize = HahoTokens.ShadowSmall,
+                        contentPadding = PaddingValues(14.dp),
+                        onClick = { onOpenPhonicsStudio(PhonicsMode.INDONESIAN_SYLLABLES) },
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .testTag("mapel_phonics_studio_card")
+                    ) {
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(12.dp)
+                        ) {
+                            Box(
+                                modifier = Modifier
+                                    .size(44.dp)
+                                    .background(SurfaceWhite, RoundedCornerShape(14.dp))
+                                    .border(2.dp, InkPurple, RoundedCornerShape(14.dp)),
+                                contentAlignment = Alignment.Center
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Rounded.Hearing,
+                                    contentDescription = "Studio Fonik & Lafal",
+                                    tint = InkPurple,
+                                    modifier = Modifier.size(24.dp)
+                                )
+                            }
+                            Column(modifier = Modifier.weight(1f)) {
+                                Text(
+                                    text = "Studio Fonik & Lafal",
+                                    style = MaterialTheme.typography.titleMedium,
+                                    color = InkPurple
+                                )
+                                Text(
+                                    text = "Eja suku kata Indonesia & latih pelafalan Bahasa Inggris dengan mikrofon",
+                                    style = MaterialTheme.typography.labelSmall,
+                                    color = InkPurpleMuted,
+                                    maxLines = 2,
+                                    overflow = TextOverflow.Ellipsis
+                                )
+                            }
+                            HahoStickerBadge(text = "Buka", fillColor = SurfaceWhite)
                         }
                     }
                 }

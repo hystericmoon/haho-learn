@@ -1,0 +1,331 @@
+package com.example.ui.components
+
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.Add
+import androidx.compose.material.icons.rounded.CheckCircle
+import androidx.compose.material.icons.rounded.Close
+import androidx.compose.material.icons.rounded.DeleteOutline
+import androidx.compose.material.icons.rounded.Person
+import androidx.compose.material.icons.rounded.Star
+import androidx.compose.material3.Icon
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.OutlinedTextField
+import androidx.compose.material3.OutlinedTextFieldDefaults
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.window.Dialog
+import com.example.data.local.ChildProfileEntity
+import com.example.ui.theme.HahoTokens
+import com.example.ui.theme.InkPurple
+import com.example.ui.theme.InkPurpleMuted
+import com.example.ui.theme.KomoGreen
+import com.example.ui.theme.PaperWarm
+import com.example.ui.theme.PastelButter
+import com.example.ui.theme.PastelLilac
+import com.example.ui.theme.PastelMint
+import com.example.ui.theme.PastelPeach
+import com.example.ui.theme.PastelPink
+import com.example.ui.theme.PastelSky
+import com.example.ui.theme.SunYellow
+import com.example.ui.theme.SurfaceWhite
+
+fun avatarPastelColor(key: String): Color = when (key) {
+    "sky" -> PastelSky
+    "peach" -> PastelPeach
+    "pink" -> PastelPink
+    "lilac" -> PastelLilac
+    "butter" -> PastelButter
+    else -> PastelMint
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+fun ChildProfileDialog(
+    profiles: List<ChildProfileEntity>,
+    activeChildId: Long,
+    onDismiss: () -> Unit,
+    onSwitchChild: (Long) -> Unit,
+    onCreateChild: (name: String, kelas: Int, avatarColor: String) -> Unit,
+    onDeleteChild: (Long) -> Unit
+) {
+    var showAddForm by remember { mutableStateOf(false) }
+    var newName by remember { mutableStateOf("") }
+    var newKelas by remember { mutableIntStateOf(1) }
+    var newColor by remember { mutableStateOf("sky") }
+
+    val colorKeys = listOf("mint", "sky", "peach", "pink", "lilac", "butter")
+
+    Dialog(onDismissRequest = onDismiss) {
+        HahoTile(
+            fillColor = SurfaceWhite,
+            cornerRadius = HahoTokens.RadiusLarge,
+            shadowSize = HahoTokens.ShadowLarge,
+            contentPadding = PaddingValues(18.dp),
+            modifier = Modifier
+                .fillMaxWidth()
+                .testTag("child_profile_dialog")
+        ) {
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .verticalScroll(rememberScrollState()),
+                verticalArrangement = Arrangement.spacedBy(12.dp)
+            ) {
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.SpaceBetween,
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Column(modifier = Modifier.weight(1f)) {
+                        Text(
+                            text = "Profil Anak",
+                            style = MaterialTheme.typography.headlineSmall,
+                            color = InkPurple
+                        )
+                        Text(
+                            text = "Tiap anak punya progres, bintang & stiker sendiri.",
+                            style = MaterialTheme.typography.labelSmall,
+                            color = InkPurpleMuted
+                        )
+                    }
+                    HahoIconButton(
+                        icon = Icons.Rounded.Close,
+                        contentDescription = "Tutup",
+                        onClick = onDismiss,
+                        fillColor = PaperWarm,
+                        size = 44.dp
+                    )
+                }
+
+                // Existing sibling profiles
+                profiles.forEach { child ->
+                    val isActive = child.id == activeChildId
+                    HahoTile(
+                        fillColor = if (isActive) avatarPastelColor(child.avatarColor) else PaperWarm,
+                        cornerRadius = HahoTokens.RadiusMedium,
+                        shadowSize = if (isActive) HahoTokens.ShadowSmall else 2.dp,
+                        contentPadding = PaddingValues(12.dp),
+                        onClick = {
+                            onSwitchChild(child.id)
+                            onDismiss()
+                        },
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .testTag("child_profile_row_${child.id}")
+                    ) {
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(10.dp)
+                        ) {
+                            Box(
+                                modifier = Modifier
+                                    .size(42.dp)
+                                    .background(avatarPastelColor(child.avatarColor), CircleShape)
+                                    .border(2.dp, InkPurple, CircleShape),
+                                contentAlignment = Alignment.Center
+                            ) {
+                                Text(
+                                    text = child.name.take(1).uppercase(),
+                                    style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                                    color = InkPurple
+                                )
+                            }
+                            Column(modifier = Modifier.weight(1f)) {
+                                Text(
+                                    text = child.name,
+                                    style = MaterialTheme.typography.titleMedium,
+                                    color = InkPurple
+                                )
+                                Text(
+                                    text = "Kelas ${child.selectedKelas.coerceIn(1, 6)} • ${child.totalStars} ★ • ${child.totalStickers} Stiker",
+                                    style = MaterialTheme.typography.labelSmall,
+                                    color = InkPurpleMuted
+                                )
+                            }
+                            if (isActive) {
+                                Icon(
+                                    imageVector = Icons.Rounded.CheckCircle,
+                                    contentDescription = "Profil aktif",
+                                    tint = KomoGreen,
+                                    modifier = Modifier.size(24.dp)
+                                )
+                            } else if (profiles.size > 1) {
+                                HahoIconButton(
+                                    icon = Icons.Rounded.DeleteOutline,
+                                    contentDescription = "Hapus profil ${child.name}",
+                                    onClick = { onDeleteChild(child.id) },
+                                    fillColor = SurfaceWhite,
+                                    size = 40.dp
+                                )
+                            }
+                        }
+                    }
+                }
+
+                if (!showAddForm) {
+                    HahoButton(
+                        text = "Tambah Profil Anak",
+                        onClick = { showAddForm = true },
+                        fillColor = SunYellow,
+                        leadingIcon = Icons.Rounded.Add,
+                        shadowSize = HahoTokens.ShadowSmall,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .testTag("open_add_child_form")
+                    )
+                } else {
+                    Column(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .background(PaperWarm, RoundedCornerShape(HahoTokens.RadiusMedium))
+                            .border(2.dp, InkPurple, RoundedCornerShape(HahoTokens.RadiusMedium))
+                            .padding(12.dp),
+                        verticalArrangement = Arrangement.spacedBy(10.dp)
+                    ) {
+                        Text(
+                            text = "Profil Anak Baru",
+                            style = MaterialTheme.typography.titleSmall,
+                            color = InkPurple
+                        )
+                        OutlinedTextField(
+                            value = newName,
+                            onValueChange = { newName = it.take(24) },
+                            label = { Text("Nama panggilan anak") },
+                            placeholder = { Text("Contoh: Aisyah atau Rafi") },
+                            singleLine = true,
+                            colors = OutlinedTextFieldDefaults.colors(
+                                focusedBorderColor = InkPurple,
+                                unfocusedBorderColor = InkPurpleMuted,
+                                focusedContainerColor = SurfaceWhite,
+                                unfocusedContainerColor = SurfaceWhite
+                            ),
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .testTag("new_child_name_input")
+                        )
+
+                        Text(
+                            text = "Pilih Kelas SD:",
+                            style = MaterialTheme.typography.labelLarge,
+                            color = InkPurple
+                        )
+                        FlowRow(
+                            horizontalArrangement = Arrangement.spacedBy(8.dp),
+                            verticalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            (1..6).forEach { k ->
+                                HahoTile(
+                                    fillColor = if (newKelas == k) SunYellow else SurfaceWhite,
+                                    cornerRadius = HahoTokens.RadiusPill,
+                                    shadowSize = 2.dp,
+                                    contentPadding = PaddingValues(horizontal = 14.dp, vertical = 8.dp),
+                                    onClick = { newKelas = k },
+                                    modifier = Modifier
+                                        .heightIn(min = 44.dp)
+                                        .testTag("new_child_kelas_$k")
+                                ) {
+                                    Text(
+                                        text = "Kls $k",
+                                        style = MaterialTheme.typography.labelLarge,
+                                        color = InkPurple
+                                    )
+                                }
+                            }
+                        }
+
+                        Text(
+                            text = "Warna Stiker Profil:",
+                            style = MaterialTheme.typography.labelLarge,
+                            color = InkPurple
+                        )
+                        Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                            colorKeys.forEach { key ->
+                                val picked = newColor == key
+                                HahoTile(
+                                    fillColor = avatarPastelColor(key),
+                                    cornerRadius = 99.dp,
+                                    shadowSize = if (picked) HahoTokens.ShadowSmall else 1.dp,
+                                    contentPadding = PaddingValues(0.dp),
+                                    onClick = { newColor = key },
+                                    modifier = Modifier.size(38.dp)
+                                ) {
+                                    if (picked) {
+                                        Box(
+                                            modifier = Modifier.size(38.dp),
+                                            contentAlignment = Alignment.Center
+                                        ) {
+                                            Icon(
+                                                imageVector = Icons.Rounded.Person,
+                                                contentDescription = key,
+                                                tint = InkPurple,
+                                                modifier = Modifier.size(20.dp)
+                                            )
+                                        }
+                                    }
+                                }
+                            }
+                        }
+
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            HahoButton(
+                                text = "Batal",
+                                onClick = { showAddForm = false },
+                                fillColor = SurfaceWhite,
+                                shadowSize = 2.dp,
+                                modifier = Modifier.weight(1f)
+                            )
+                            HahoButton(
+                                text = "Simpan",
+                                onClick = {
+                                    val clean = newName.trim().ifBlank { "Anak ${profiles.size + 1}" }
+                                    onCreateChild(clean, newKelas, newColor)
+                                    showAddForm = false
+                                    newName = ""
+                                    onDismiss()
+                                },
+                                fillColor = KomoGreen,
+                                leadingIcon = Icons.Rounded.Star,
+                                shadowSize = HahoTokens.ShadowSmall,
+                                modifier = Modifier
+                                    .weight(1f)
+                                    .testTag("save_new_child_button")
+                            )
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

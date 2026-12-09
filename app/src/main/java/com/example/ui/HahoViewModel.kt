@@ -1,13 +1,26 @@
 package com.example.ui
 
-import android.app.Application
-import androidx.lifecycle.AndroidViewModel
+import android.content.SharedPreferences
+import android.util.Log
+import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.example.audio.IndonesianTtsSpeaker
+import com.example.audio.TtsVoiceOption
+import com.example.data.AdventureChapter
+import com.example.data.AdventureEngine
+import com.example.data.AdventureStop
 import com.example.data.CurriculumRepository
+import com.example.data.DynamicQuestionEngine
 import com.example.data.NusantaraSticker
+import com.example.data.PhonicsCard
+import com.example.data.PhonicsEngine
+import com.example.data.PhonicsMode
+import com.example.data.SpacedRepetitionScheduler
 import com.example.data.SubjectKey
-import com.example.data.local.HahoDatabase
+import com.example.data.cloud.CloudSyncRepository
+import com.example.data.cloud.CloudSyncStatus
+import com.example.data.local.ChildProfileEntity
+import com.example.data.local.LearnerProfileEntity
 import com.example.data.local.PortfolioEntryEntity
 import com.example.data.local.SkillMasteryEntity
 import com.example.data.local.TopicProgressEntity
@@ -22,10 +35,16 @@ import com.example.data.model.ScenarioLesson
 import com.example.data.model.ScenarioStep
 import com.example.data.update.AppUpdateManager
 import com.example.data.update.UpdateCheckResult
+import com.google.firebase.firestore.FirebaseFirestoreException
+import kotlinx.coroutines.CancellationException
+import kotlinx.coroutines.ExperimentalCoroutinesApi
+import kotlinx.coroutines.Job
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.catch
 import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.flatMapLatest
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
 
@@ -37,6 +56,7 @@ enum class AppScreen {
     READING,
     SCENARIO,
     CREATE_REFLECT,
+    PHONICS,
     PARENT_PIN_GATE,
     PARENT_DASHBOARD
 }
@@ -80,6 +100,10 @@ data class ParentUiState(
 
 data class HomeUiState(
     val screen: AppScreen = AppScreen.LOADING,
+    val activeChildId: Long = 1L,
+    val activeChildName: String = "Anak 1",
+    val activeChildAvatarColor: String = "mint",
+    val childProfiles: List<ChildProfileEntity> = emptyList(),
     val selectedKelas: Int = 0,
     val activeFase: String = "A",
     val activeSubject: SubjectKey = SubjectKey.MATEMATIKA,
@@ -89,8 +113,10 @@ data class HomeUiState(
     val selectedElementId: String? = null,
     val progressByTopic: Map<String, TopicProgressEntity> = emptyMap(),
     val masteryBySkill: Map<String, SkillMasteryEntity> = emptyMap(),
+    val dueReviewSkills: List<SkillMasteryEntity> = emptyList(),
     val portfolioEntries: List<PortfolioEntryEntity> = emptyList(),
     val subjectProgressMap: Map<SubjectKey, Pair<Int, Int>> = emptyMap(),
+    val adventureChapters: List<AdventureChapter> = emptyList(),
     val parentPinHash: String? = null,
     val paiParentApproved: Boolean = false,
     val autoUpdateEnabled: Boolean = true,
@@ -98,8 +124,33 @@ data class HomeUiState(
     val contentVersion: Int = 1,
     val lastUpdateCheckAt: Long = 0L,
     val updateStatus: UpdateCheckResult = UpdateCheckResult.Idle,
+    val showAllFaseTopics: Boolean = false,
+    val autoReadEnabled: Boolean = false,
+    val speechRate: Float = 0.96f,
+    val availableVoices: List<TtsVoiceOption> = emptyList(),
+    val selectedVoiceId: String = "",
+    val activeVoiceLabel: String = "Suara Bawaan",
+    val signedInEmail: String = "",
+    val signedInDisplayName: String = "",
+    val cloudSyncStatus: CloudSyncStatus = CloudSyncStatus.Idle,
     val errorMessage: String? = null
 )
+
+data class PhonicsUiState(
+    val mode: PhonicsMode = PhonicsMode.INDONESIAN_SYLLABLES,
+    val cards: List<PhonicsCard> = emptyList(),
+    val currentIndex: Int = 0,
+    val isListening: Boolean = false,
+    val recognizedText: String = "",
+    val matchScore: Int = 0,
+    val isMatched: Boolean = false,
+    val completedCount: Int = 0,
+    val isComplete: Boolean = false,
+    val statusMessage: String = "Ketuk suku kata untuk mendengar, lalu ucapkan dengan lantang!"
+) {
+    val currentCard: PhonicsCard?
+        get() = cards.getOrNull(currentIndex)
+}
 
 data class PracticeUiState(
     val subject: SubjectKey = SubjectKey.MATEMATIKA,
@@ -107,6 +158,7 @@ data class PracticeUiState(
     val elementId: String = "",
     val elementName: String = "",
     val fase: String = "A",
+    val isSpacedReview: Boolean = false,
     val items: List<PracticeItem> = emptyList(),
     val originalItemCount: Int = 0,
     val currentIndex: Int = 0,
@@ -194,13 +246,27 @@ data class CreateReflectUiState(
     val earnedSticker: NusantaraSticker? = null
 )
 
-class HahoViewModel(application: Application) : AndroidViewModel(application) {
-    private val database = HahoDatabase.getInstance(application)
-    val repository = CurriculumRepository(application, database.hahoDao())
-    private val updateManager = AppUpdateManager(application)
-    private val speaker = IndonesianTtsSpeaker(application)
+@OptIn(ExperimentalCoroutinesApi::class)
+class HahoViewModel(
+    val repository: CurriculumRepository,
+    private val cloudSyncRepository: CloudSyncRepository,
+    private val updateManager: AppUpdateManager,
+    private val speaker: IndonesianTtsSpeaker,
+    private val audioPrefs: SharedPreferences,
+    private val currentUserId: String,
+    private val currentUserEmail: String?,
+    private val currentUserDisplayName: String?
+) : ViewModel() {
 
-    private val _homeState = MutableStateFlow(HomeUiState())
+    private val _homeState = MutableStateFlow(
+        HomeUiState(
+            autoReadEnabled = audioPrefs.getBoolean("auto_read_enabled", false),
+            speechRate = audioPrefs.getFloat("speech_rate", 0.96f),
+            selectedVoiceId = audioPrefs.getString("selected_voice_id", "").orEmpty(),
+            signedInEmail = currentUserEmail.orEmpty(),
+            signedInDisplayName = currentUserDisplayName.orEmpty()
+        )
+    )
     val homeState: StateFlow<HomeUiState> = _homeState.asStateFlow()
 
     private val _practiceState = MutableStateFlow(PracticeUiState())
@@ -215,32 +281,66 @@ class HahoViewModel(application: Application) : AndroidViewModel(application) {
     private val _createState = MutableStateFlow(CreateReflectUiState())
     val createState: StateFlow<CreateReflectUiState> = _createState.asStateFlow()
 
+    private val _phonicsState = MutableStateFlow(PhonicsUiState())
+    val phonicsState: StateFlow<PhonicsUiState> = _phonicsState.asStateFlow()
+
     private val _parentState = MutableStateFlow(ParentUiState())
     val parentState: StateFlow<ParentUiState> = _parentState.asStateFlow()
 
     private var loadedKey: String? = null
     private var hasRunStartupUpdateCheck = false
+    private val cloudSyncJobs = mutableListOf<Job>()
 
     init {
+        val savedVoice = _homeState.value.selectedVoiceId
+        speaker.setSpeechRate(_homeState.value.speechRate)
+        if (savedVoice.isNotBlank()) {
+            speaker.selectIndonesianVoice(savedVoice)
+        }
+        viewModelScope.launch {
+            repository.ensureDefaultChildProfile()
+            startCloudSyncObservers()
+            syncAllToCloudNow()
+        }
         viewModelScope.launch {
             combine(
                 repository.profileFlow,
-                repository.progressFlow,
-                repository.skillMasteryFlow,
-                repository.portfolioFlow
-            ) { profile, progressList, masteryList, portfolio ->
-                Quadruple(profile, progressList, masteryList, portfolio)
-            }.collect { (profile, progressList, masteryList, portfolio) ->
-                val kelas = profile?.selectedKelas ?: 0
+                repository.childProfilesFlow
+            ) { profile, children ->
+                profile to children
+            }.flatMapLatest { (profile, children) ->
+                val activeChild = children.firstOrNull { it.id == (profile?.activeChildId ?: 1L) }
+                    ?: children.firstOrNull()
+                val childId = activeChild?.id ?: profile?.activeChildId ?: 1L
+                combine(
+                    repository.observeProgressForChild(childId),
+                    repository.observeSkillMasteryForChild(childId),
+                    repository.observePortfolioForChild(childId)
+                ) { progressList, masteryList, portfolio ->
+                    HouseholdSnapshot(
+                        profile = profile,
+                        children = children,
+                        activeChild = activeChild,
+                        progressList = progressList,
+                        masteryList = masteryList,
+                        portfolio = portfolio
+                    )
+                }
+            }.collect { snap ->
+                val profile = snap.profile
+                val activeChild = snap.activeChild
+                val kelas = activeChild?.selectedKelas ?: profile?.selectedKelas ?: 0
                 val fase = CurriculumRepository.kelasToFase(if (kelas in 1..6) kelas else 1)
-                val progressMap = progressList.associateBy { it.topicId }
-                val masteryMap = masteryList.associateBy { it.skillId }
+                val progressMap = snap.progressList.associateBy { it.topicId }
+                val masteryMap = snap.masteryList.associateBy { it.skillId }
+                val dueSkills = SpacedRepetitionScheduler.getDueSkills(snap.masteryList, fase = fase)
 
                 val currentScreen = _homeState.value.screen
                 val inActivity = currentScreen == AppScreen.PRACTICE ||
                     currentScreen == AppScreen.READING ||
                     currentScreen == AppScreen.SCENARIO ||
                     currentScreen == AppScreen.CREATE_REFLECT ||
+                    currentScreen == AppScreen.PHONICS ||
                     currentScreen == AppScreen.PARENT_PIN_GATE ||
                     currentScreen == AppScreen.PARENT_DASHBOARD
 
@@ -254,6 +354,7 @@ class HahoViewModel(application: Application) : AndroidViewModel(application) {
                 val paiApproved = profile?.paiParentApproved ?: false
                 val autoUpdate = profile?.autoUpdateEnabled ?: true
                 val manifestUrl = profile?.updateManifestUrl.orEmpty()
+                    .ifBlank { AppUpdateManager.DEFAULT_MANIFEST_URL }
                 val contentVer = profile?.contentVersion ?: 1
                 val lastCheck = profile?.lastUpdateCheckAt ?: 0L
 
@@ -266,14 +367,19 @@ class HahoViewModel(application: Application) : AndroidViewModel(application) {
                 _homeState.update { state ->
                     state.copy(
                         screen = nextScreen,
+                        activeChildId = activeChild?.id ?: 1L,
+                        activeChildName = activeChild?.name ?: "Anak 1",
+                        activeChildAvatarColor = activeChild?.avatarColor ?: "mint",
+                        childProfiles = snap.children,
                         selectedKelas = kelas,
                         activeFase = fase,
                         activeSubject = effectiveSubject,
-                        totalStars = profile?.totalStars ?: 0,
-                        totalStickers = profile?.totalStickers ?: 0,
+                        totalStars = activeChild?.totalStars ?: profile?.totalStars ?: 0,
+                        totalStickers = activeChild?.totalStickers ?: profile?.totalStickers ?: 0,
                         progressByTopic = progressMap,
                         masteryBySkill = masteryMap,
-                        portfolioEntries = portfolio,
+                        dueReviewSkills = dueSkills,
+                        portfolioEntries = snap.portfolio,
                         parentPinHash = profile?.parentPinHash,
                         paiParentApproved = paiApproved,
                         autoUpdateEnabled = autoUpdate,
@@ -284,7 +390,13 @@ class HahoViewModel(application: Application) : AndroidViewModel(application) {
                 }
 
                 if (kelas in 1..6) {
-                    refreshSubjectProgressCounts(fase, paiApproved, progressMap)
+                    refreshSubjectProgressCounts(
+                        fase = fase,
+                        selectedKelas = kelas,
+                        showAllFase = _homeState.value.showAllFaseTopics,
+                        paiApproved = paiApproved,
+                        progressMap = progressMap
+                    )
                 }
 
                 if (currentScreen == AppScreen.PARENT_DASHBOARD && kelas in 1..6) {
@@ -306,6 +418,8 @@ class HahoViewModel(application: Application) : AndroidViewModel(application) {
 
     private fun refreshSubjectProgressCounts(
         fase: String,
+        selectedKelas: Int,
+        showAllFase: Boolean,
         paiApproved: Boolean,
         progressMap: Map<String, TopicProgressEntity>
     ) {
@@ -314,12 +428,263 @@ class HahoViewModel(application: Application) : AndroidViewModel(application) {
                 val all = repository.loadAllCurriculaForFase(fase, includePai = paiApproved)
                 val counts = linkedMapOf<SubjectKey, Pair<Int, Int>>()
                 for ((subj, cur) in all) {
-                    val topics = cur.elements.flatMap { it.topics }
-                    val done = topics.count { (progressMap[it.id]?.starsEarned ?: 0) >= 1 }
-                    counts[subj] = done to topics.size
+                    val allTopics = cur.elements.flatMap { it.topics }
+                    val gradeTopics = if (showAllFase) {
+                        allTopics
+                    } else {
+                        allTopics.filter { it.kelas == selectedKelas }.ifEmpty { allTopics }
+                    }
+                    val done = gradeTopics.count { (progressMap[it.id]?.starsEarned ?: 0) >= 1 }
+                    counts[subj] = done to gradeTopics.size
                 }
-                _homeState.update { it.copy(subjectProgressMap = counts) }
+                val chapters = AdventureEngine.buildAdventureChapters(
+                    selectedKelas = selectedKelas,
+                    showAllFase = showAllFase,
+                    allCurricula = all,
+                    progressByTopic = progressMap
+                )
+                _homeState.update {
+                    it.copy(
+                        subjectProgressMap = counts,
+                        adventureChapters = chapters
+                    )
+                }
             } catch (_: Exception) {
+            }
+        }
+    }
+
+    fun toggleShowAllFaseTopics(showAll: Boolean) {
+        _homeState.update { it.copy(showAllFaseTopics = showAll, selectedElementId = null) }
+        val state = _homeState.value
+        if (state.selectedKelas in 1..6) {
+            refreshSubjectProgressCounts(
+                fase = state.activeFase,
+                selectedKelas = state.selectedKelas,
+                showAllFase = showAll,
+                paiApproved = state.paiParentApproved,
+                progressMap = state.progressByTopic
+            )
+        }
+    }
+
+    fun toggleAutoRead(enabled: Boolean) {
+        audioPrefs.edit().putBoolean("auto_read_enabled", enabled).apply()
+        if (!enabled) speaker.stop()
+        _homeState.update { it.copy(autoReadEnabled = enabled) }
+    }
+
+    fun setSpeechRate(rate: Float) {
+        val safe = rate.coerceIn(0.80f, 1.15f)
+        audioPrefs.edit().putFloat("speech_rate", safe).apply()
+        speaker.setSpeechRate(safe)
+        _homeState.update { it.copy(speechRate = safe) }
+    }
+
+    fun selectIndonesianVoice(voiceId: String) {
+        audioPrefs.edit().putString("selected_voice_id", voiceId).apply()
+        speaker.selectIndonesianVoice(voiceId)
+        _homeState.update {
+            it.copy(
+                selectedVoiceId = voiceId,
+                activeVoiceLabel = speaker.getActiveVoiceLabel()
+            )
+        }
+        speaker.previewIndonesianVoice()
+    }
+
+    fun previewIndonesianVoice() {
+        refreshAvailableVoices()
+        speaker.previewIndonesianVoice()
+    }
+
+    fun refreshAvailableVoices() {
+        _homeState.update {
+            it.copy(
+                availableVoices = speaker.getAvailableIndonesianVoices(),
+                activeVoiceLabel = speaker.getActiveVoiceLabel()
+            )
+        }
+    }
+
+    // --- Multi-Child Profile Management & Cloud Sync ---
+
+    private fun startCloudSyncObservers() {
+        stopCloudSyncBeforeSignOut()
+        if (currentUserId.isBlank()) return
+
+        fun handleStreamError(streamName: String, error: Throwable) {
+            val firestoreError = generateSequence(error) { it.cause }
+                .filterIsInstance<FirebaseFirestoreException>()
+                .firstOrNull()
+            if (firestoreError == null && error is CancellationException) throw error
+            val root = firestoreError ?: error
+            Log.w("HahoSync", "Cloud sync observer error ($streamName)", root)
+            _homeState.update {
+                it.copy(
+                    cloudSyncStatus = CloudSyncStatus.Error(
+                        root.localizedMessage ?: "Sinkronisasi tertunda (mode offline aktif)."
+                    )
+                )
+            }
+        }
+
+        cloudSyncJobs += viewModelScope.launch {
+            cloudSyncRepository.observeHousehold(currentUserId)
+                .catch { handleStreamError("household", it) }
+                .collect { remote ->
+                    if (remote != null) {
+                        repository.mergeRemoteHousehold(
+                            paiParentApproved = remote.paiParentApproved,
+                            activeChildId = remote.activeChildId
+                        )
+                        _homeState.update {
+                            it.copy(cloudSyncStatus = CloudSyncStatus.Synced(System.currentTimeMillis()))
+                        }
+                    }
+                }
+        }
+
+        cloudSyncJobs += viewModelScope.launch {
+            cloudSyncRepository.observeChildren(currentUserId)
+                .catch { handleStreamError("children", it) }
+                .collect { remoteChildren ->
+                    repository.mergeRemoteChildren(remoteChildren)
+                    _homeState.update {
+                        it.copy(cloudSyncStatus = CloudSyncStatus.Synced(System.currentTimeMillis()))
+                    }
+                }
+        }
+
+        cloudSyncJobs += viewModelScope.launch {
+            cloudSyncRepository.observeProgress(currentUserId)
+                .catch { handleStreamError("progress", it) }
+                .collect { remoteProgress ->
+                    repository.mergeRemoteProgress(remoteProgress)
+                    _homeState.update {
+                        it.copy(cloudSyncStatus = CloudSyncStatus.Synced(System.currentTimeMillis()))
+                    }
+                }
+        }
+
+        cloudSyncJobs += viewModelScope.launch {
+            cloudSyncRepository.observeMastery(currentUserId)
+                .catch { handleStreamError("mastery", it) }
+                .collect { remoteMastery ->
+                    repository.mergeRemoteMastery(remoteMastery)
+                    _homeState.update {
+                        it.copy(cloudSyncStatus = CloudSyncStatus.Synced(System.currentTimeMillis()))
+                    }
+                }
+        }
+    }
+
+    fun stopCloudSyncBeforeSignOut() {
+        cloudSyncJobs.forEach { it.cancel() }
+        cloudSyncJobs.clear()
+    }
+
+    fun syncAllToCloudNow() {
+        if (currentUserId.isBlank()) return
+        viewModelScope.launch {
+            _homeState.update { it.copy(cloudSyncStatus = CloudSyncStatus.Syncing) }
+            val result = cloudSyncRepository.pushFullSnapshot(
+                userId = currentUserId,
+                displayName = currentUserDisplayName,
+                household = repository.getHouseholdOnce(),
+                children = repository.getAllChildProfilesOnce(),
+                progressList = repository.getAllTopicProgressOnce(),
+                masteryList = repository.getAllSkillMasteryOnce()
+            )
+            _homeState.update { state ->
+                if (result.isSuccess) {
+                    state.copy(cloudSyncStatus = CloudSyncStatus.Synced(System.currentTimeMillis()))
+                } else {
+                    state.copy(
+                        cloudSyncStatus = CloudSyncStatus.Error(
+                            result.exceptionOrNull()?.localizedMessage
+                                ?: "Belum tersinkron (progres tetap aman di HP ini)."
+                        )
+                    )
+                }
+            }
+        }
+    }
+
+    private fun pushChildAndHouseholdInBackground(childId: Long) {
+        if (currentUserId.isBlank()) return
+        viewModelScope.launch {
+            repository.getChildProfileOnce(childId)?.let { child ->
+                cloudSyncRepository.pushChildProfile(currentUserId, child)
+            }
+            val household = repository.getHouseholdOnce()
+            cloudSyncRepository.pushHousehold(
+                userId = currentUserId,
+                displayName = currentUserDisplayName,
+                paiParentApproved = household?.paiParentApproved ?: false,
+                activeChildId = household?.activeChildId ?: childId
+            ).onSuccess {
+                _homeState.update { it.copy(cloudSyncStatus = CloudSyncStatus.Synced(System.currentTimeMillis())) }
+            }
+        }
+    }
+
+    private fun pushTopicProgressInBackground(childId: Long, topicId: String) {
+        if (currentUserId.isBlank()) return
+        viewModelScope.launch {
+            repository.getTopicProgressOnce(childId, topicId)?.let { prog ->
+                cloudSyncRepository.pushTopicProgress(currentUserId, prog)
+            }
+            repository.getChildProfileOnce(childId)?.let { child ->
+                cloudSyncRepository.pushChildProfile(currentUserId, child)
+            }
+            _homeState.update { it.copy(cloudSyncStatus = CloudSyncStatus.Synced(System.currentTimeMillis())) }
+        }
+    }
+
+    private fun pushSkillMasteryInBackground(childId: Long, skillId: String) {
+        if (currentUserId.isBlank()) return
+        viewModelScope.launch {
+            repository.getSkillMasteryOnce(childId, skillId)?.let { mastery ->
+                cloudSyncRepository.pushSkillMastery(currentUserId, mastery)
+            }
+        }
+    }
+
+    fun switchChildProfile(childId: Long) {
+        speaker.stop()
+        loadedKey = null
+        viewModelScope.launch {
+            repository.switchActiveChild(childId)
+            pushChildAndHouseholdInBackground(childId)
+        }
+    }
+
+    fun createChildProfile(name: String, kelas: Int, avatarColor: String) {
+        speaker.stop()
+        loadedKey = null
+        viewModelScope.launch {
+            val newId = repository.createChildProfile(name = name, kelas = kelas, avatarColor = avatarColor)
+            pushChildAndHouseholdInBackground(newId)
+        }
+    }
+
+    fun updateChildProfile(childId: Long, name: String, kelas: Int, avatarColor: String) {
+        viewModelScope.launch {
+            repository.updateChildProfile(childId, name, kelas, avatarColor)
+            pushChildAndHouseholdInBackground(childId)
+        }
+    }
+
+    fun deleteChildProfile(childId: Long) {
+        viewModelScope.launch {
+            val deleted = repository.deleteChildProfile(childId)
+            if (deleted) {
+                cloudSyncRepository.deleteChildProfileCloud(currentUserId, childId)
+                val household = repository.getHouseholdOnce()
+                if (household != null) {
+                    pushChildAndHouseholdInBackground(household.activeChildId)
+                }
             }
         }
     }
@@ -389,7 +754,9 @@ class HahoViewModel(application: Application) : AndroidViewModel(application) {
                 }
                 else -> Unit
             }
-            _homeState.update { it.copy(updateStatus = result) }
+            if (!(silent && result is UpdateCheckResult.Error)) {
+                _homeState.update { it.copy(updateStatus = result) }
+            }
         }
     }
 
@@ -416,7 +783,9 @@ class HahoViewModel(application: Application) : AndroidViewModel(application) {
 
     fun selectKelas(kelas: Int) {
         viewModelScope.launch {
-            repository.saveSelectedKelas(kelas)
+            val childId = _homeState.value.activeChildId
+            repository.saveSelectedKelas(childId, kelas)
+            pushChildAndHouseholdInBackground(childId)
             val fase = CurriculumRepository.kelasToFase(kelas)
             val paiApproved = _homeState.value.paiParentApproved
             val currentSubj = _homeState.value.activeSubject
@@ -431,7 +800,9 @@ class HahoViewModel(application: Application) : AndroidViewModel(application) {
                     screen = AppScreen.HOME,
                     selectedKelas = kelas,
                     activeFase = fase,
-                    activeSubject = subject
+                    activeSubject = subject,
+                    showAllFaseTopics = false,
+                    selectedElementId = null
                 )
             }
         }
@@ -476,6 +847,24 @@ class HahoViewModel(application: Application) : AndroidViewModel(application) {
         }
     }
 
+    fun startAdventureStop(stop: AdventureStop) {
+        val fase = _homeState.value.activeFase
+        _homeState.update { it.copy(activeSubject = stop.subject) }
+        if (loadedKey != "${stop.subject.id}_$fase") {
+            loadCurriculum(stop.subject, fase)
+        }
+        when (stop.topic.primaryActivityType) {
+            "read" -> startReadingLesson(stop.subject, stop.topic, stop.elementId, fase)
+            "scenario" -> startScenarioLesson(stop.subject, stop.topic, stop.elementId, fase)
+            "create", "reflect" -> startCreateLesson(stop.subject, stop.topic, stop.elementId, fase)
+            else -> startDrillPractice(stop.subject, stop.topic, stop.elementId, stop.elementName, fase)
+        }
+    }
+
+    fun speakAdventureStory(text: String) {
+        speaker.speak(text, useEnglish = false)
+    }
+
     // --- Engine 1: Mastery Drill Engine ---
 
     private fun startDrillPractice(
@@ -486,7 +875,8 @@ class HahoViewModel(application: Application) : AndroidViewModel(application) {
         fase: String
     ) {
         viewModelScope.launch {
-            val items = repository.loadTopicItems(subject.id, topic.itemsFile)
+            val bundledItems = repository.loadTopicItems(subject.id, topic.itemsFile)
+            val items = DynamicQuestionEngine.prepareSessionItems(subject, topic, bundledItems)
             if (items.isEmpty()) return@launch
             val firstItem = items.first()
             val skillId = topic.skills.firstOrNull()?.id.orEmpty()
@@ -498,6 +888,7 @@ class HahoViewModel(application: Application) : AndroidViewModel(application) {
                 elementId = elementId,
                 elementName = elementName,
                 fase = fase,
+                isSpacedReview = false,
                 items = items,
                 originalItemCount = items.size,
                 currentIndex = 0,
@@ -505,8 +896,85 @@ class HahoViewModel(application: Application) : AndroidViewModel(application) {
                 shuffledRightOptions = extractShuffledRightOptions(firstItem)
             )
             _homeState.update { it.copy(screen = AppScreen.PRACTICE) }
-            if (fase == "A") {
+            if (_homeState.value.autoReadEnabled) {
                 speaker.speak(firstItem.audioText, useEnglish = subject == SubjectKey.BINGGRIS)
+            }
+        }
+    }
+
+    /**
+     * Launches a 100% offline Leitner Spaced-Repetition Review deck composed of fresh dynamic
+     * questions targeting the child's due or low-mastery skills across all subjects in their Fase.
+     */
+    fun startSpacedRepetitionReview() {
+        val state = _homeState.value
+        val due = state.dueReviewSkills
+        if (due.isEmpty()) return
+
+        viewModelScope.launch {
+            try {
+                val allCurricula = repository.loadAllCurriculaForFase(
+                    fase = state.activeFase,
+                    includePai = state.paiParentApproved
+                )
+                val collected = mutableListOf<PracticeItem>()
+                val usedSubjects = mutableListOf<SubjectKey>()
+                val targetSkillIds = due.take(5).map { it.skillId }.toSet()
+
+                for ((subj, cur) in allCurricula) {
+                    for (el in cur.elements) {
+                        for (topic in el.topics) {
+                            if (topic.primaryActivityType != "drill") continue
+                            val matchesSkill = topic.skills.any { it.id in targetSkillIds } ||
+                                due.any { it.subject == subj.id && it.skillId.startsWith(topic.id) }
+                            if (!matchesSkill) continue
+                            val bundled = repository.loadTopicItems(subj.id, topic.itemsFile)
+                            val fresh = DynamicQuestionEngine.prepareSessionItems(subj, topic, bundled)
+                            collected.addAll(fresh.take(2))
+                            usedSubjects.add(subj)
+                            if (collected.size >= 6) break
+                        }
+                        if (collected.size >= 6) break
+                    }
+                    if (collected.size >= 6) break
+                }
+
+                val reviewItems = collected.take(6)
+                if (reviewItems.isEmpty()) return@launch
+                val primarySubject = usedSubjects.firstOrNull() ?: state.activeSubject
+                val firstItem = reviewItems.first()
+                val syntheticTopic = CurriculumTopic(
+                    id = "spaced-review-${state.activeFase}",
+                    title = "Ulang Pintar (${due.size} Skill)",
+                    kelas = state.selectedKelas.coerceIn(1, 6),
+                    order = 0,
+                    skills = listOf(
+                        com.example.data.model.CurriculumSkill(
+                            id = "spaced-review-skill",
+                            desc = "Mengulang keterampilan agar makin menempel",
+                            activityType = "drill"
+                        )
+                    ),
+                    itemsFile = ""
+                )
+                _practiceState.value = PracticeUiState(
+                    subject = primarySubject,
+                    topic = syntheticTopic,
+                    elementId = "spaced_review",
+                    elementName = "Ulang Pintar (Spaced Repetition)",
+                    fase = state.activeFase,
+                    isSpacedReview = true,
+                    items = reviewItems,
+                    originalItemCount = reviewItems.size,
+                    currentIndex = 0,
+                    latestMasteryPercent = due.firstOrNull()?.masteryPercent ?: 0,
+                    shuffledRightOptions = extractShuffledRightOptions(firstItem)
+                )
+                _homeState.update { it.copy(screen = AppScreen.PRACTICE) }
+                if (_homeState.value.autoReadEnabled) {
+                    speaker.speak(firstItem.audioText, useEnglish = primarySubject == SubjectKey.BINGGRIS)
+                }
+            } catch (_: Exception) {
             }
         }
     }
@@ -605,16 +1073,19 @@ class HahoViewModel(application: Application) : AndroidViewModel(application) {
         }
 
         viewModelScope.launch {
+            val childId = _homeState.value.activeChildId
             val newMastery = repository.recordSkillAttempt(
+                childId = childId,
                 skillId = item.skillId,
                 subject = state.subject.id,
                 fase = state.fase,
                 isCorrect = isCorrect
             )
+            pushSkillMasteryInBackground(childId, item.skillId)
             _practiceState.update { it.copy(latestMasteryPercent = newMastery) }
         }
 
-        if (state.fase == "A") {
+        if (_homeState.value.autoReadEnabled) {
             val spoken = if (isCorrect) "Hebat sekali! ${item.explanation}" else item.explanation
             speaker.speak(spoken)
         }
@@ -641,7 +1112,7 @@ class HahoViewModel(application: Application) : AndroidViewModel(application) {
                     isCurrentCorrect = false
                 )
             }
-            if (state.fase == "A") {
+            if (_homeState.value.autoReadEnabled) {
                 speaker.speak(nextItem.audioText, useEnglish = state.subject == SubjectKey.BINGGRIS)
             }
         } else {
@@ -662,14 +1133,24 @@ class HahoViewModel(application: Application) : AndroidViewModel(application) {
         }
 
         viewModelScope.launch {
-            val newSticker = repository.recordTopicCompletion(
-                subject = state.subject.id,
-                topicId = topic.id,
-                fase = state.fase,
-                elementId = state.elementId,
-                correctCount = state.firstPassCorrectCount,
-                totalQuestions = total
-            )
+            val childId = _homeState.value.activeChildId
+            val newSticker = if (state.isSpacedReview) {
+                repository.awardBonusStars(childId, stars.coerceAtLeast(1))
+                pushChildAndHouseholdInBackground(childId)
+                null
+            } else {
+                val awarded = repository.recordTopicCompletion(
+                    childId = childId,
+                    subject = state.subject.id,
+                    topicId = topic.id,
+                    fase = state.fase,
+                    elementId = state.elementId,
+                    correctCount = state.firstPassCorrectCount,
+                    totalQuestions = total
+                )
+                pushTopicProgressInBackground(childId, topic.id)
+                awarded
+            }
             _practiceState.update {
                 it.copy(
                     isSessionComplete = true,
@@ -682,6 +1163,10 @@ class HahoViewModel(application: Application) : AndroidViewModel(application) {
 
     fun replayCurrentTopic() {
         val state = _practiceState.value
+        if (state.isSpacedReview) {
+            startSpacedRepetitionReview()
+            return
+        }
         val topic = state.topic ?: return
         startDrillPractice(state.subject, topic, state.elementId, state.elementName, state.fase)
     }
@@ -692,20 +1177,26 @@ class HahoViewModel(application: Application) : AndroidViewModel(application) {
         subject: SubjectKey,
         topic: CurriculumTopic,
         elementId: String,
-        fase: String
+        fase: String,
+        forceProcedural: Boolean = false
     ) {
         viewModelScope.launch {
-            val lesson = repository.loadReadingLesson(subject.id, topic.itemsFile)
+            val rawLesson = repository.loadReadingLesson(subject.id, topic.itemsFile)
+            val preparedLesson = DynamicQuestionEngine.prepareReadingLesson(
+                subject = subject,
+                baseLesson = rawLesson,
+                forceProcedural = forceProcedural
+            )
             _readingState.value = ReadingUiState(
                 subject = subject,
                 topic = topic,
                 elementId = elementId,
                 fase = fase,
-                lesson = lesson
+                lesson = preparedLesson
             )
             _homeState.update { it.copy(screen = AppScreen.READING) }
-            if (fase == "A") {
-                speaker.speak(lesson.audioText, useEnglish = subject == SubjectKey.BINGGRIS)
+            if (_homeState.value.autoReadEnabled) {
+                speaker.speak(preparedLesson.audioText, useEnglish = subject == SubjectKey.BINGGRIS)
             }
         }
     }
@@ -746,6 +1237,7 @@ class HahoViewModel(application: Application) : AndroidViewModel(application) {
         }
         viewModelScope.launch {
             repository.recordSkillAttempt(
+                childId = _homeState.value.activeChildId,
                 skillId = question.skillId,
                 subject = state.subject.id,
                 fase = state.fase,
@@ -780,7 +1272,9 @@ class HahoViewModel(application: Application) : AndroidViewModel(application) {
                 else -> 0
             }
             viewModelScope.launch {
+                val childId = _homeState.value.activeChildId
                 val sticker = repository.recordTopicCompletion(
+                    childId = childId,
                     subject = state.subject.id,
                     topicId = topic.id,
                     fase = state.fase,
@@ -788,6 +1282,7 @@ class HahoViewModel(application: Application) : AndroidViewModel(application) {
                     correctCount = state.correctCount,
                     totalQuestions = total
                 )
+                pushTopicProgressInBackground(childId, topic.id)
                 _readingState.update {
                     it.copy(
                         isSessionComplete = true,
@@ -802,7 +1297,13 @@ class HahoViewModel(application: Application) : AndroidViewModel(application) {
     fun replayReading() {
         val state = _readingState.value
         val topic = state.topic ?: return
-        startReadingLesson(state.subject, topic, state.elementId, state.fase)
+        startReadingLesson(
+            subject = state.subject,
+            topic = topic,
+            elementId = state.elementId,
+            fase = state.fase,
+            forceProcedural = true
+        )
     }
 
     // --- Engine 3: Pancasila Unscored Scenario Engine ---
@@ -822,7 +1323,7 @@ class HahoViewModel(application: Application) : AndroidViewModel(application) {
                 lesson = lesson
             )
             _homeState.update { it.copy(screen = AppScreen.SCENARIO) }
-            if (fase == "A") {
+            if (_homeState.value.autoReadEnabled) {
                 lesson.steps.firstOrNull()?.let { speaker.speak(it.audioText) }
             }
         }
@@ -835,7 +1336,7 @@ class HahoViewModel(application: Application) : AndroidViewModel(application) {
 
     fun selectScenarioChoice(choice: ScenarioChoice) {
         _scenarioState.update { it.copy(selectedChoice = choice) }
-        if (_scenarioState.value.fase == "A") {
+        if (_homeState.value.autoReadEnabled) {
             speaker.speak("${choice.outcome} ${choice.valueNote}")
         }
     }
@@ -854,13 +1355,15 @@ class HahoViewModel(application: Application) : AndroidViewModel(application) {
             _scenarioState.update {
                 it.copy(currentStepIndex = nextIdx, selectedChoice = null)
             }
-            if (state.fase == "A") {
+            if (_homeState.value.autoReadEnabled) {
                 speaker.speak(lesson.steps[nextIdx].audioText)
             }
         } else {
             val topic = state.topic ?: return
             viewModelScope.launch {
+                val childId = _homeState.value.activeChildId
                 val sticker = repository.recordTopicCompletion(
+                    childId = childId,
                     subject = SubjectKey.PANCASILA.id,
                     topicId = topic.id,
                     fase = state.fase,
@@ -869,6 +1372,7 @@ class HahoViewModel(application: Application) : AndroidViewModel(application) {
                     totalQuestions = lesson.steps.size,
                     unscoredCompletion = true
                 )
+                pushTopicProgressInBackground(childId, topic.id)
                 _scenarioState.update {
                     it.copy(isComplete = true, earnedSticker = sticker)
                 }
@@ -900,7 +1404,7 @@ class HahoViewModel(application: Application) : AndroidViewModel(application) {
                 selectedReflectionTag = lesson.reflectionTags.firstOrNull().orEmpty()
             )
             _homeState.update { it.copy(screen = AppScreen.CREATE_REFLECT) }
-            if (fase == "A") {
+            if (_homeState.value.autoReadEnabled) {
                 speaker.speak(lesson.audioText)
             }
         }
@@ -945,7 +1449,9 @@ class HahoViewModel(application: Application) : AndroidViewModel(application) {
         val topic = state.topic ?: return
         val lesson = state.lesson ?: return
         viewModelScope.launch {
+            val childId = _homeState.value.activeChildId
             val sticker = repository.savePortfolioArtwork(
+                childId = childId,
                 topicId = topic.id,
                 fase = state.fase,
                 elementId = state.elementId,
@@ -956,10 +1462,132 @@ class HahoViewModel(application: Application) : AndroidViewModel(application) {
                 reflectionTag = state.selectedReflectionTag.ifBlank { "Karya kreatif" },
                 reflectionNote = state.reflectionNote.trim()
             )
+            pushTopicProgressInBackground(childId, topic.id)
             _createState.update {
                 it.copy(isSaved = true, earnedSticker = sticker)
             }
         }
+    }
+
+    // --- Engine 5: Audio Phonics & Pronunciation Studio (100% Free Offline) ---
+
+    fun openPhonicsStudio(mode: PhonicsMode = PhonicsMode.INDONESIAN_SYLLABLES) {
+        speaker.stop()
+        val kelas = _homeState.value.selectedKelas.coerceIn(1, 6)
+        val deck = PhonicsEngine.generateDeck(mode = mode, kelas = kelas, count = 6)
+        _phonicsState.value = PhonicsUiState(
+            mode = mode,
+            cards = deck,
+            currentIndex = 0,
+            statusMessage = if (mode == PhonicsMode.INDONESIAN_SYLLABLES) {
+                "Ketuk suku kata untuk mendengar, lalu ucapkan kata dengan jelas!"
+            } else {
+                "Dengarkan pelafalan bahasa Inggris, lalu coba tirukan!"
+            }
+        )
+        _homeState.update { it.copy(screen = AppScreen.PHONICS) }
+    }
+
+    fun switchPhonicsMode(mode: PhonicsMode) {
+        if (_phonicsState.value.mode == mode && !_phonicsState.value.isComplete) return
+        openPhonicsStudio(mode)
+    }
+
+    fun speakPhonicsWord(slow: Boolean = false) {
+        val card = _phonicsState.value.currentCard ?: return
+        speaker.speak(card.word, useEnglish = card.isEnglish, slowMode = slow)
+    }
+
+    fun speakPhonicsSentence() {
+        val card = _phonicsState.value.currentCard ?: return
+        speaker.speak(card.exampleSentence, useEnglish = card.isEnglish, slowMode = false)
+    }
+
+    fun speakPhonicsSyllable(syllable: String) {
+        val card = _phonicsState.value.currentCard ?: return
+        speaker.speak(syllable, useEnglish = card.isEnglish, slowMode = true)
+    }
+
+    fun onPhonicsListeningChanged(listening: Boolean, message: String? = null) {
+        _phonicsState.update { state ->
+            state.copy(
+                isListening = listening,
+                statusMessage = message ?: if (listening) "Sedang mendengarkan... Ucapkan sekarang!" else state.statusMessage
+            )
+        }
+    }
+
+    fun onPhonicsSpeechResult(candidates: List<String>) {
+        val state = _phonicsState.value
+        val card = state.currentCard ?: return
+        val (matched, score) = PhonicsEngine.evaluateSpokenMatch(card.word, candidates)
+        val spoken = candidates.firstOrNull().orEmpty()
+        _phonicsState.update {
+            it.copy(
+                isListening = false,
+                recognizedText = spoken,
+                matchScore = score,
+                isMatched = matched,
+                statusMessage = if (matched) {
+                    "Keren! Pelafalanmu cocok ($score%). Lanjut ke kata berikutnya!"
+                } else {
+                    "Terdengar \"$spoken\" ($score%). Coba dengar versi pelan lalu ucapkan lagi ya!"
+                }
+            )
+        }
+    }
+
+    fun markPhonicsSelfPracticed() {
+        _phonicsState.update {
+            it.copy(
+                isListening = false,
+                isMatched = true,
+                matchScore = 100,
+                statusMessage = "Bagus! Kamu sudah berlatih mengucapkan kata ini dengan lantang."
+            )
+        }
+    }
+
+    fun nextPhonicsCard() {
+        speaker.stop()
+        val state = _phonicsState.value
+        val nextIndex = state.currentIndex + 1
+        val newCompleted = state.completedCount + if (state.isMatched) 1 else 0
+        if (nextIndex < state.cards.size) {
+            _phonicsState.update {
+                it.copy(
+                    currentIndex = nextIndex,
+                    isListening = false,
+                    recognizedText = "",
+                    matchScore = 0,
+                    isMatched = false,
+                    completedCount = newCompleted,
+                    statusMessage = if (it.mode == PhonicsMode.INDONESIAN_SYLLABLES) {
+                        "Ketuk suku kata untuk mendengar, lalu ucapkan kata dengan jelas!"
+                    } else {
+                        "Dengarkan pelafalan bahasa Inggris, lalu coba tirukan!"
+                    }
+                )
+            }
+        } else {
+            val childId = _homeState.value.activeChildId
+            viewModelScope.launch {
+                repository.awardBonusStars(childId, 2)
+                pushChildAndHouseholdInBackground(childId)
+            }
+            _phonicsState.update {
+                it.copy(
+                    isListening = false,
+                    completedCount = newCompleted,
+                    isComplete = true,
+                    statusMessage = "Hebat! Kamu menyelesaikan sesi latihan fonik & lafal."
+                )
+            }
+        }
+    }
+
+    fun replayPhonics() {
+        openPhonicsStudio(_phonicsState.value.mode)
     }
 
     // --- Phase 3: Parent Area (PIN Gate + CP Dashboard + Upcoming Topics) ---
@@ -1113,11 +1741,13 @@ class HahoViewModel(application: Application) : AndroidViewModel(application) {
     fun togglePaiParentApproved(approved: Boolean) {
         viewModelScope.launch {
             repository.setPaiParentApproved(approved)
+            pushChildAndHouseholdInBackground(_homeState.value.activeChildId)
         }
     }
 
     private fun openParentDashboardUnlocked() {
         val home = _homeState.value
+        refreshAvailableVoices()
         _parentState.update { it.copy(pinInput = "", pendingNewPin = "", pinError = null) }
         _homeState.update { it.copy(screen = AppScreen.PARENT_DASHBOARD) }
         refreshParentDashboardData(
@@ -1270,8 +1900,16 @@ class HahoViewModel(application: Application) : AndroidViewModel(application) {
 
     override fun onCleared() {
         super.onCleared()
+        stopCloudSyncBeforeSignOut()
         speaker.shutdown()
     }
 }
 
-private data class Quadruple<A, B, C, D>(val first: A, val second: B, val third: C, val fourth: D)
+private data class HouseholdSnapshot(
+    val profile: LearnerProfileEntity?,
+    val children: List<ChildProfileEntity>,
+    val activeChild: ChildProfileEntity?,
+    val progressList: List<TopicProgressEntity>,
+    val masteryList: List<SkillMasteryEntity>,
+    val portfolio: List<PortfolioEntryEntity>
+)

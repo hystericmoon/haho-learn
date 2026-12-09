@@ -66,6 +66,8 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.example.R
+import com.example.data.AdventureStop
+import com.example.data.PhonicsMode
 import com.example.data.SubjectKey
 import com.example.data.local.PortfolioEntryEntity
 import com.example.data.local.SkillMasteryEntity
@@ -75,6 +77,12 @@ import com.example.data.model.CurriculumElement
 import com.example.data.model.CurriculumTopic
 import com.example.data.update.UpdateCheckResult
 import com.example.ui.HomeUiState
+import androidx.compose.material.icons.rounded.Explore
+import androidx.compose.material.icons.rounded.FormatListBulleted
+import androidx.compose.material.icons.rounded.Hearing
+import androidx.compose.material.icons.rounded.People
+import androidx.compose.runtime.mutableStateOf
+import com.example.ui.components.ChildProfileDialog
 import com.example.ui.components.HahoButton
 import com.example.ui.components.HahoProgressBar
 import com.example.ui.components.HahoStickerBadge
@@ -112,13 +120,21 @@ fun HomeScreen(
     onOpenParentArea: () -> Unit,
     onSelectSubject: (SubjectKey) -> Unit,
     onSelectElement: (String?) -> Unit,
+    onToggleShowAllFase: (Boolean) -> Unit,
     onStartTopic: (CurriculumTopic, String, String) -> Unit,
+    onStartAdventureStop: (AdventureStop) -> Unit,
+    onSpeakAdventureStory: (String) -> Unit,
+    onStartSpacedReview: () -> Unit,
+    onOpenPhonicsStudio: (PhonicsMode) -> Unit,
+    onSwitchChild: (Long) -> Unit,
+    onCreateChild: (String, Int, String) -> Unit,
+    onDeleteChild: (Long) -> Unit,
     modifier: Modifier = Modifier
 ) {
     val curriculum = state.curriculum
     val elements = curriculum?.elements.orEmpty()
 
-    val allTopicEntries = elements.flatMap { element ->
+    val faseTopicEntries = elements.flatMap { element ->
         val accent = elementAccentColor(element.id)
         element.topics.map { topic ->
             TopicCardEntry(
@@ -128,6 +144,20 @@ fun HomeScreen(
                 accentColor = accent
             )
         }
+    }
+
+    val hasExactGradeTopics = faseTopicEntries.any { it.topic.kelas == state.selectedKelas }
+    val hasOtherGradeInFase = faseTopicEntries.any { it.topic.kelas != state.selectedKelas }
+
+    val allTopicEntries = if (state.showAllFaseTopics || !hasExactGradeTopics) {
+        faseTopicEntries
+    } else {
+        faseTopicEntries.filter { it.topic.kelas == state.selectedKelas }
+    }
+
+    val visibleElements = remember(elements, allTopicEntries) {
+        val visibleIds = allTopicEntries.map { it.elementId }.toSet()
+        elements.filter { it.id in visibleIds }
     }
 
     val visibleEntries = if (state.selectedElementId == null) {
@@ -162,6 +192,19 @@ fun HomeScreen(
 
     val hasAppUpdate = state.updateStatus is UpdateCheckResult.AppUpdateAvailable
     var mobileTab by rememberSaveable { mutableIntStateOf(0) }
+    var useAdventureMode by rememberSaveable { mutableStateOf(true) }
+    var showProfileDialog by remember { mutableStateOf(false) }
+
+    if (showProfileDialog) {
+        ChildProfileDialog(
+            profiles = state.childProfiles,
+            activeChildId = state.activeChildId,
+            onDismiss = { showProfileDialog = false },
+            onSwitchChild = onSwitchChild,
+            onCreateChild = onCreateChild,
+            onDeleteChild = onDeleteChild
+        )
+    }
 
     BoxWithConstraints(
         modifier = modifier
@@ -186,27 +229,74 @@ fun HomeScreen(
                     totalTopics = allTopicEntries.size,
                     unlockedStickers = unlockedStickers,
                     hasAppUpdate = hasAppUpdate,
+                    onOpenProfileSwitcher = { showProfileDialog = true },
                     onChangeGrade = onChangeGrade,
                     onOpenParentArea = onOpenParentArea,
-                    onSelectSubject = onSelectSubject,
+                    onOpenPhonicsStudio = onOpenPhonicsStudio,
+                    onSelectSubject = { subj ->
+                        onSelectSubject(subj)
+                        useAdventureMode = false
+                    },
                     modifier = Modifier
                         .width(308.dp)
                         .fillMaxHeight()
                         .verticalScroll(rememberScrollState())
                 )
 
-                SubjectBoard(
-                    state = state,
-                    elements = elements,
-                    visibleEntries = visibleEntries,
-                    decodeStrokes = decodeStrokes,
-                    showHeader = true,
-                    onSelectElement = onSelectElement,
-                    onStartTopic = onStartTopic,
+                Column(
                     modifier = Modifier
                         .weight(1f)
-                        .fillMaxHeight()
-                )
+                        .fillMaxHeight(),
+                    verticalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    StudyModeToggleRow(
+                        useAdventureMode = useAdventureMode,
+                        onSelectAdventure = { useAdventureMode = it }
+                    )
+                    if (useAdventureMode && state.adventureChapters.isNotEmpty()) {
+                        AdventureMapView(
+                            childName = state.activeChildName,
+                            selectedKelas = state.selectedKelas,
+                            activeFase = state.activeFase,
+                            chapters = state.adventureChapters,
+                            dueReviewCount = state.dueReviewSkills.size,
+                            onStartStop = onStartAdventureStop,
+                            onSpeakStory = onSpeakAdventureStory,
+                            onStartSpacedReview = onStartSpacedReview,
+                            modifier = Modifier.weight(1f)
+                        )
+                    } else {
+                        val isLanguageSubject = state.activeSubject == SubjectKey.BINDONESIA ||
+                            state.activeSubject == SubjectKey.BINGGRIS
+                        val hasQuickStrip = state.dueReviewSkills.isNotEmpty() || isLanguageSubject
+                        SubjectBoard(
+                            state = state,
+                            elements = visibleElements,
+                            visibleEntries = visibleEntries,
+                            hasGradeScopeToggle = hasExactGradeTopics && hasOtherGradeInFase,
+                            decodeStrokes = decodeStrokes,
+                            showHeader = true,
+                            quickActionStrip = if (hasQuickStrip) {
+                                {
+                                    Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                                        UlangPintarBanner(
+                                            dueCount = state.dueReviewSkills.size,
+                                            onStartSpacedReview = onStartSpacedReview
+                                        )
+                                        ContextualPhonicsBanner(
+                                            subject = state.activeSubject,
+                                            onOpenPhonics = onOpenPhonicsStudio
+                                        )
+                                    }
+                                }
+                            } else null,
+                            onSelectElement = onSelectElement,
+                            onToggleShowAllFase = onToggleShowAllFase,
+                            onStartTopic = onStartTopic,
+                            modifier = Modifier.weight(1f)
+                        )
+                    }
+                }
             }
         } else {
             // Return smoothly to Belajar tab on Android Back when viewing Mapel or Stiker
@@ -226,42 +316,84 @@ fun HomeScreen(
                         0 -> {
                             Column(
                                 modifier = Modifier.fillMaxSize(),
-                                verticalArrangement = Arrangement.spacedBy(10.dp)
+                                verticalArrangement = Arrangement.spacedBy(8.dp)
                             ) {
                                 MobileStudyHeader(
                                     state = state,
+                                    onOpenProfileSwitcher = { showProfileDialog = true },
                                     onChangeGrade = onChangeGrade,
                                     onOpenSubjectsTab = { mobileTab = 1 }
                                 )
 
-                                SubjectBoard(
-                                    state = state,
-                                    elements = elements,
-                                    visibleEntries = visibleEntries,
-                                    decodeStrokes = decodeStrokes,
-                                    showHeader = false,
-                                    resumeHero = recommendedResumeEntry?.let { entry ->
-                                        {
-                                            ResumeLearningHeroCard(
-                                                subject = state.activeSubject,
-                                                topic = entry.topic,
-                                                elementName = entry.elementName,
-                                                isCompleted = (state.progressByTopic[entry.topic.id]?.starsEarned ?: 0) > 0,
-                                                subjectProgress = subjectProgress,
-                                                completedCount = completedInSubject,
-                                                totalTopics = allTopicEntries.size,
-                                                onResumeClick = {
-                                                    onStartTopic(entry.topic, entry.elementId, entry.elementName)
-                                                }
-                                            )
-                                        }
-                                    },
-                                    onSelectElement = onSelectElement,
-                                    onStartTopic = onStartTopic,
-                                    modifier = Modifier
-                                        .weight(1f)
-                                        .padding(horizontal = 14.dp)
+                                StudyModeToggleRow(
+                                    useAdventureMode = useAdventureMode,
+                                    onSelectAdventure = { useAdventureMode = it },
+                                    modifier = Modifier.padding(horizontal = 14.dp)
                                 )
+
+                                if (useAdventureMode && state.adventureChapters.isNotEmpty()) {
+                                    AdventureMapView(
+                                        childName = state.activeChildName,
+                                        selectedKelas = state.selectedKelas,
+                                        activeFase = state.activeFase,
+                                        chapters = state.adventureChapters,
+                                        dueReviewCount = state.dueReviewSkills.size,
+                                        onStartStop = onStartAdventureStop,
+                                        onSpeakStory = onSpeakAdventureStory,
+                                        onStartSpacedReview = onStartSpacedReview,
+                                        modifier = Modifier
+                                            .weight(1f)
+                                            .padding(horizontal = 14.dp)
+                                    )
+                                } else {
+                                    val isLanguageSubject = state.activeSubject == SubjectKey.BINDONESIA ||
+                                        state.activeSubject == SubjectKey.BINGGRIS
+                                    val hasQuickStrip = state.dueReviewSkills.isNotEmpty() || isLanguageSubject
+                                    SubjectBoard(
+                                        state = state,
+                                        elements = visibleElements,
+                                        visibleEntries = visibleEntries,
+                                        hasGradeScopeToggle = hasExactGradeTopics && hasOtherGradeInFase,
+                                        decodeStrokes = decodeStrokes,
+                                        showHeader = false,
+                                        quickActionStrip = if (hasQuickStrip) {
+                                            {
+                                                Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                                                    UlangPintarBanner(
+                                                        dueCount = state.dueReviewSkills.size,
+                                                        onStartSpacedReview = onStartSpacedReview
+                                                    )
+                                                    ContextualPhonicsBanner(
+                                                        subject = state.activeSubject,
+                                                        onOpenPhonics = onOpenPhonicsStudio
+                                                    )
+                                                }
+                                            }
+                                        } else null,
+                                        resumeHero = recommendedResumeEntry?.let { entry ->
+                                            {
+                                                ResumeLearningHeroCard(
+                                                    subject = state.activeSubject,
+                                                    topic = entry.topic,
+                                                    elementName = entry.elementName,
+                                                    isCompleted = (state.progressByTopic[entry.topic.id]?.starsEarned ?: 0) > 0,
+                                                    subjectProgress = subjectProgress,
+                                                    completedCount = completedInSubject,
+                                                    totalTopics = allTopicEntries.size,
+                                                    onResumeClick = {
+                                                        onStartTopic(entry.topic, entry.elementId, entry.elementName)
+                                                    }
+                                                )
+                                            }
+                                        },
+                                        onSelectElement = onSelectElement,
+                                        onToggleShowAllFase = onToggleShowAllFase,
+                                        onStartTopic = onStartTopic,
+                                        modifier = Modifier
+                                            .weight(1f)
+                                            .padding(horizontal = 14.dp)
+                                    )
+                                }
                             }
                         }
 
@@ -271,8 +403,10 @@ fun HomeScreen(
                                 availableSubjects = availableSubjects,
                                 onSelectSubjectAndOpen = { subject ->
                                     onSelectSubject(subject)
+                                    useAdventureMode = false
                                     mobileTab = 0
                                 },
+                                onOpenPhonicsStudio = onOpenPhonicsStudio,
                                 onChangeGrade = onChangeGrade
                             )
                         }
@@ -284,6 +418,7 @@ fun HomeScreen(
                                 decodeStrokes = decodeStrokes,
                                 onGoToSeniRupa = {
                                     onSelectSubject(SubjectKey.SENI)
+                                    useAdventureMode = false
                                     mobileTab = 0
                                 }
                             )
@@ -312,8 +447,10 @@ private fun RanselSidebar(
     totalTopics: Int,
     unlockedStickers: List<String>,
     hasAppUpdate: Boolean,
+    onOpenProfileSwitcher: () -> Unit,
     onChangeGrade: () -> Unit,
     onOpenParentArea: () -> Unit,
+    onOpenPhonicsStudio: (PhonicsMode) -> Unit,
     onSelectSubject: (SubjectKey) -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -321,7 +458,7 @@ private fun RanselSidebar(
         modifier = modifier,
         verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
-        // Komo Greeting & Grade Card
+        // Komo Greeting, Active Child & Grade Card
         HahoTile(
             fillColor = PastelButter,
             cornerRadius = HahoTokens.RadiusLarge,
@@ -348,9 +485,11 @@ private fun RanselSidebar(
                         verticalArrangement = Arrangement.spacedBy(6.dp)
                     ) {
                         Text(
-                            text = "Haho Learn",
+                            text = state.activeChildName,
                             style = MaterialTheme.typography.headlineSmall,
-                            color = InkPurple
+                            color = InkPurple,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis
                         )
                         HahoStickerBadge(
                             text = "Kelas ${state.selectedKelas} • Fase ${state.activeFase}",
@@ -359,17 +498,33 @@ private fun RanselSidebar(
                     }
                 }
 
-                HahoButton(
-                    text = stringResource(R.string.home_change_grade),
-                    onClick = onChangeGrade,
-                    fillColor = SurfaceWhite,
-                    leadingIcon = Icons.Rounded.SwapHoriz,
-                    shadowSize = HahoTokens.ShadowSmall,
-                    contentPadding = PaddingValues(horizontal = 14.dp, vertical = 8.dp),
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .testTag("change_grade_button")
-                )
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    HahoButton(
+                        text = "Profil Anak",
+                        onClick = onOpenProfileSwitcher,
+                        fillColor = PastelMint,
+                        leadingIcon = Icons.Rounded.People,
+                        shadowSize = HahoTokens.ShadowSmall,
+                        contentPadding = PaddingValues(horizontal = 10.dp, vertical = 8.dp),
+                        modifier = Modifier
+                            .weight(1f)
+                            .testTag("tablet_profile_switcher")
+                    )
+                    HahoButton(
+                        text = "Kelas",
+                        onClick = onChangeGrade,
+                        fillColor = SurfaceWhite,
+                        leadingIcon = Icons.Rounded.SwapHoriz,
+                        shadowSize = HahoTokens.ShadowSmall,
+                        contentPadding = PaddingValues(horizontal = 10.dp, vertical = 8.dp),
+                        modifier = Modifier
+                            .weight(1f)
+                            .testTag("change_grade_button")
+                    )
+                }
             }
         }
 
@@ -423,6 +578,56 @@ private fun RanselSidebar(
                                 color = InkPurpleMuted
                             )
                         }
+                    }
+                }
+            }
+
+            // Dedicated Extra Language Practice tile in Tablet Sidebar
+            Text(
+                text = "Latihan Tambahan",
+                style = MaterialTheme.typography.titleSmall,
+                color = InkPurpleMuted,
+                modifier = Modifier.padding(top = 4.dp)
+            )
+            HahoTile(
+                fillColor = PastelPink,
+                cornerRadius = HahoTokens.RadiusMedium,
+                shadowSize = HahoTokens.ShadowSmall,
+                contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+                onClick = { onOpenPhonicsStudio(PhonicsMode.INDONESIAN_SYLLABLES) },
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .testTag("tablet_phonics_studio_button")
+            ) {
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    Box(
+                        modifier = Modifier
+                            .size(34.dp)
+                            .background(SurfaceWhite, RoundedCornerShape(10.dp))
+                            .border(2.dp, InkPurple, RoundedCornerShape(10.dp)),
+                        contentAlignment = Alignment.Center
+                    ) {
+                        Icon(
+                            imageVector = Icons.Rounded.Hearing,
+                            contentDescription = "Studio Fonik & Lafal",
+                            tint = InkPurple,
+                            modifier = Modifier.size(20.dp)
+                        )
+                    }
+                    Column(modifier = Modifier.weight(1f)) {
+                        Text(
+                            text = "Studio Fonik & Lafal",
+                            style = MaterialTheme.typography.titleMedium,
+                            color = InkPurple
+                        )
+                        Text(
+                            text = "Eja ID & lafal EN",
+                            style = MaterialTheme.typography.labelSmall,
+                            color = InkPurpleMuted
+                        )
                     }
                 }
             }
@@ -530,10 +735,13 @@ private fun SubjectBoard(
     state: HomeUiState,
     elements: List<CurriculumElement>,
     visibleEntries: List<TopicCardEntry>,
+    hasGradeScopeToggle: Boolean,
     decodeStrokes: (String) -> List<CanvasStroke>,
     showHeader: Boolean,
+    quickActionStrip: (@Composable () -> Unit)? = null,
     resumeHero: (@Composable () -> Unit)? = null,
     onSelectElement: (String?) -> Unit,
+    onToggleShowAllFase: (Boolean) -> Unit,
     onStartTopic: (CurriculumTopic, String, String) -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -547,7 +755,11 @@ private fun SubjectBoard(
         if (showHeader) {
             Column {
                 Text(
-                    text = "${state.activeSubject.label} — Fase ${state.activeFase}",
+                    text = if (state.showAllFaseTopics) {
+                        "${state.activeSubject.label} — Semua Fase ${state.activeFase}"
+                    } else {
+                        "${state.activeSubject.label} — Kelas ${state.selectedKelas}"
+                    },
                     style = MaterialTheme.typography.headlineMedium,
                     color = InkPurple
                 )
@@ -561,29 +773,44 @@ private fun SubjectBoard(
             }
         }
 
-        // CP Element Filter Chips (shown when multiple elements exist)
-        if (elements.size > 1) {
+        // Grade scope toggle + CP Element Filter Chips
+        if (hasGradeScopeToggle || elements.size > 1) {
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
                     .horizontalScroll(rememberScrollState()),
                 horizontalArrangement = Arrangement.spacedBy(10.dp)
             ) {
-                ElementFilterChip(
-                    label = "Semua (${elements.sumOf { it.topics.size }})",
-                    selected = state.selectedElementId == null,
-                    selectedColor = SunYellow,
-                    onClick = { onSelectElement(null) },
-                    testTag = "filter_all"
-                )
-                elements.forEach { elem ->
+                if (hasGradeScopeToggle) {
                     ElementFilterChip(
-                        label = elem.name,
-                        selected = state.selectedElementId == elem.id,
-                        selectedColor = elementAccentColor(elem.id),
-                        onClick = { onSelectElement(elem.id) },
-                        testTag = "filter_${elem.id}"
+                        label = if (state.showAllFaseTopics) {
+                            "Semua Fase ${state.activeFase}"
+                        } else {
+                            "Khusus Kelas ${state.selectedKelas}"
+                        },
+                        selected = true,
+                        selectedColor = if (state.showAllFaseTopics) PastelLilac else PastelMint,
+                        onClick = { onToggleShowAllFase(!state.showAllFaseTopics) },
+                        testTag = "grade_scope_toggle"
                     )
+                }
+                if (elements.size > 1) {
+                    ElementFilterChip(
+                        label = "Semua (${visibleEntries.size})",
+                        selected = state.selectedElementId == null,
+                        selectedColor = SunYellow,
+                        onClick = { onSelectElement(null) },
+                        testTag = "filter_all"
+                    )
+                    elements.forEach { elem ->
+                        ElementFilterChip(
+                            label = elem.name,
+                            selected = state.selectedElementId == elem.id,
+                            selectedColor = elementAccentColor(elem.id),
+                            onClick = { onSelectElement(elem.id) },
+                            testTag = "filter_${elem.id}"
+                        )
+                    }
                 }
             }
         }
@@ -611,6 +838,11 @@ private fun SubjectBoard(
             contentPadding = PaddingValues(bottom = 16.dp),
             modifier = Modifier.weight(1f)
         ) {
+            if (quickActionStrip != null && state.selectedElementId == null) {
+                item(span = { GridItemSpan(maxLineSpan) }) {
+                    quickActionStrip()
+                }
+            }
             if (resumeHero != null && state.selectedElementId == null) {
                 item(span = { GridItemSpan(maxLineSpan) }) {
                     resumeHero()
@@ -891,6 +1123,77 @@ internal fun subjectSubtitle(subject: SubjectKey): String = when (subject) {
     SubjectKey.SENI -> "Kanvas & portofolio"
     SubjectKey.BINGGRIS -> "Kosakata & audio EN"
     SubjectKey.PAI -> "Budi pekerti (020/2026)"
+}
+
+@Composable
+private fun StudyModeToggleRow(
+    useAdventureMode: Boolean,
+    onSelectAdventure: (Boolean) -> Unit,
+    modifier: Modifier = Modifier
+) {
+    Row(
+        modifier = modifier.fillMaxWidth(),
+        horizontalArrangement = Arrangement.spacedBy(8.dp)
+    ) {
+        HahoTile(
+            fillColor = if (useAdventureMode) SunYellow else SurfaceWhite,
+            cornerRadius = HahoTokens.RadiusPill,
+            shadowSize = if (useAdventureMode) HahoTokens.ShadowSmall else 2.dp,
+            contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+            onClick = { onSelectAdventure(true) },
+            modifier = Modifier
+                .weight(1f)
+                .testTag("mode_toggle_adventure")
+        ) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.Center,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Icon(
+                    imageVector = Icons.Rounded.Explore,
+                    contentDescription = null,
+                    tint = InkPurple,
+                    modifier = Modifier.size(18.dp)
+                )
+                Text(
+                    text = " Rihlah Ilmu",
+                    style = MaterialTheme.typography.labelLarge,
+                    color = InkPurple,
+                    maxLines = 1
+                )
+            }
+        }
+        HahoTile(
+            fillColor = if (!useAdventureMode) PastelMint else SurfaceWhite,
+            cornerRadius = HahoTokens.RadiusPill,
+            shadowSize = if (!useAdventureMode) HahoTokens.ShadowSmall else 2.dp,
+            contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+            onClick = { onSelectAdventure(false) },
+            modifier = Modifier
+                .weight(1f)
+                .testTag("mode_toggle_topics")
+        ) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.Center,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Icon(
+                    imageVector = Icons.Rounded.FormatListBulleted,
+                    contentDescription = null,
+                    tint = InkPurple,
+                    modifier = Modifier.size(18.dp)
+                )
+                Text(
+                    text = " Daftar Topik",
+                    style = MaterialTheme.typography.labelLarge,
+                    color = InkPurple,
+                    maxLines = 1
+                )
+            }
+        }
+    }
 }
 
 private fun elementAccentColor(elementId: String): Color = when {

@@ -90,6 +90,13 @@ object UpdateValidator {
 class AppUpdateManager(
     private val context: Context
 ) {
+    companion object {
+        const val DEFAULT_MANIFEST_URL =
+            "https://raw.githubusercontent.com/hystericmoon/haho-learn/main/manifest.json"
+        const val DEFAULT_RELEASES_URL =
+            "https://github.com/hystericmoon/haho-learn/releases/latest"
+    }
+
     private val moshi: Moshi = Moshi.Builder().build()
     private val manifestAdapter = moshi.adapter(UpdateManifest::class.java)
     private val httpClient: OkHttpClient = OkHttpClient.Builder()
@@ -126,14 +133,7 @@ class AppUpdateManager(
             )
         }
 
-        val cleanUrl = manifestUrl.trim()
-        if (cleanUrl.isEmpty()) {
-            return@withContext UpdateCheckResult.UpToDate(
-                appVersionName = currentName,
-                contentVersion = localContentVersion,
-                message = "Aplikasi v$currentName dan materi offline v$localContentVersion sudah terbaru."
-            )
-        }
+        val cleanUrl = manifestUrl.trim().ifEmpty { DEFAULT_MANIFEST_URL }
 
         if (!UpdateValidator.isSafeHttpsUrl(cleanUrl)) {
             return@withContext UpdateCheckResult.Error(
@@ -149,9 +149,12 @@ class AppUpdateManager(
 
             val bodyJson = httpClient.newCall(request).execute().use { response ->
                 if (!response.isSuccessful) {
-                    return@withContext UpdateCheckResult.Error(
+                    val hint = if (response.code == 404 && cleanUrl.contains("githubusercontent.com")) {
+                        "Berkas manifest.json belum ditemukan (HTTP 404). Pastikan repositori GitHub bersifat publik dan sudah di-push ke branch main."
+                    } else {
                         "Server pembaruan belum merespons (HTTP ${response.code}). Materi offline tetap aman digunakan."
-                    )
+                    }
+                    return@withContext UpdateCheckResult.Error(hint)
                 }
                 response.body?.string().orEmpty()
             }
@@ -169,7 +172,7 @@ class AppUpdateManager(
                     val safeStoreUrl = manifest.storeUrl.takeIf {
                         UpdateValidator.isSafeHttpsUrl(it) || it.startsWith("market://")
                     }.orEmpty().ifBlank {
-                        "https://play.google.com/store/apps/details?id=${BuildConfig.APPLICATION_ID}"
+                        DEFAULT_RELEASES_URL
                     }
                     UpdateCheckResult.AppUpdateAvailable(
                         currentVersionName = currentName,
