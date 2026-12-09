@@ -95,7 +95,7 @@ class AppUpdateManager(
         const val DEFAULT_MANIFEST_URL =
             "https://raw.githubusercontent.com/hystericmoon/haho-learn/main/manifest.json"
         const val DEFAULT_RELEASES_URL =
-            "https://github.com/hystericmoon/haho-learn/releases/latest"
+            "https://play.google.com/store/apps/details?id=${BuildConfig.APPLICATION_ID}"
     }
 
     private val moshi: Moshi = Moshi.Builder().build()

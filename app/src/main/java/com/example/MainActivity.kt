@@ -5,8 +5,24 @@ import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.safeDrawing
+import androidx.compose.foundation.layout.windowInsetsPadding
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.RestartAlt
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
@@ -18,6 +34,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.unit.dp
 import androidx.credentials.CredentialManager
 import androidx.lifecycle.ViewModelProvider.AndroidViewModelFactory.Companion.APPLICATION_KEY
@@ -30,11 +47,14 @@ import com.example.data.CurriculumRepository
 import com.example.data.cloud.CloudSyncRepository
 import com.example.data.local.HahoDatabase
 import com.example.data.update.AppUpdateManager
+import com.example.data.update.PlayInAppUpdateController
+import com.example.data.update.PlayUpdateUiState
 import com.example.ui.AppScreen
 import com.example.ui.HahoViewModel
 import com.example.ui.auth.AuthScreen
 import com.example.ui.auth.authStateFlow
 import com.example.ui.auth.signOutGoogleAccount
+import com.example.ui.components.HahoButton
 import com.example.ui.components.KomoMascot
 import com.example.ui.components.KomoPose
 import com.example.ui.components.notebookDotBackground
@@ -48,26 +68,106 @@ import com.example.ui.screens.PracticeScreen
 import com.example.ui.screens.ReadingScreen
 import com.example.ui.screens.ScenarioScreen
 import com.example.ui.theme.HahoLearnTheme
+import com.example.ui.theme.HahoTokens
+import com.example.ui.theme.InkPurple
+import com.example.ui.theme.KomoGreen
+import com.example.ui.theme.PastelMint
+import com.example.ui.theme.SurfaceWhite
 import com.google.firebase.Firebase
 import com.google.firebase.auth.FirebaseAuth
 import com.google.firebase.auth.auth
 import com.google.firebase.firestore.FirebaseFirestore
 
 class MainActivity : ComponentActivity() {
+    private lateinit var playUpdateController: PlayInAppUpdateController
+
+    private val playUpdateLauncher = registerForActivityResult(
+        ActivityResultContracts.StartIntentSenderForResult()
+    ) { result ->
+        if (::playUpdateController.isInitialized) {
+            playUpdateController.onUpdateFlowResult(result.resultCode)
+        }
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         configureAppCheck(this, intent)
+        playUpdateController = PlayInAppUpdateController(this)
+        playUpdateController.checkForUpdate(silent = true)
         enableEdgeToEdge()
         setContent {
+            val playUpdateState by playUpdateController.state.collectAsStateWithLifecycle()
             HahoLearnTheme {
-                AppNavigation()
+                Box(modifier = Modifier.fillMaxSize()) {
+                    AppNavigation(
+                        playUpdateState = playUpdateState,
+                        onCheckPlayUpdate = { playUpdateController.checkForUpdate(silent = false) },
+                        onStartPlayUpdate = {
+                            playUpdateController.startInAppUpdate(playUpdateLauncher)
+                        },
+                        onCompletePlayUpdate = { playUpdateController.completeFlexibleUpdate() }
+                    )
+
+                    if (playUpdateState is PlayUpdateUiState.DownloadedReadyToInstall) {
+                        Row(
+                            modifier = Modifier
+                                .align(Alignment.BottomCenter)
+                                .windowInsetsPadding(WindowInsets.safeDrawing)
+                                .padding(horizontal = 16.dp, vertical = 12.dp)
+                                .fillMaxWidth()
+                                .background(PastelMint, RoundedCornerShape(HahoTokens.RadiusLarge))
+                                .border(2.dp, InkPurple, RoundedCornerShape(HahoTokens.RadiusLarge))
+                                .padding(horizontal = 14.dp, vertical = 10.dp)
+                                .testTag("floating_complete_update_banner"),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(10.dp)
+                        ) {
+                            Text(
+                                text = "Pembaruan Haho Learn siap dipasang!",
+                                style = MaterialTheme.typography.titleSmall,
+                                color = InkPurple,
+                                modifier = Modifier.weight(1f)
+                            )
+                            HahoButton(
+                                text = "Mulai Ulang",
+                                onClick = { playUpdateController.completeFlexibleUpdate() },
+                                fillColor = KomoGreen,
+                                textColor = SurfaceWhite,
+                                leadingIcon = Icons.Rounded.RestartAlt,
+                                shadowSize = HahoTokens.ShadowSmall,
+                                contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
+                                modifier = Modifier.testTag("floating_restart_update_button")
+                            )
+                        }
+                    }
+                }
             }
         }
+    }
+
+    override fun onResume() {
+        super.onResume()
+        if (::playUpdateController.isInitialized) {
+            playUpdateController.resumeStalledUpdateIfNeeded(playUpdateLauncher)
+        }
+    }
+
+    override fun onDestroy() {
+        if (::playUpdateController.isInitialized) {
+            playUpdateController.release()
+        }
+        super.onDestroy()
     }
 }
 
 @Composable
-fun AppNavigation(auth: FirebaseAuth = Firebase.auth) {
+fun AppNavigation(
+    auth: FirebaseAuth = Firebase.auth,
+    playUpdateState: PlayUpdateUiState = PlayUpdateUiState.Idle,
+    onCheckPlayUpdate: () -> Unit = {},
+    onStartPlayUpdate: () -> Unit = {},
+    onCompletePlayUpdate: () -> Unit = {}
+) {
     val context = LocalContext.current
     val authPrefs = remember(context) {
         context.applicationContext.getSharedPreferences("haho_auth_prefs", Context.MODE_PRIVATE)
@@ -96,6 +196,10 @@ fun AppNavigation(auth: FirebaseAuth = Firebase.auth) {
                     currentUserId = user.uid,
                     userEmail = user.email,
                     userDisplayName = user.displayName,
+                    playUpdateState = playUpdateState,
+                    onCheckPlayUpdate = onCheckPlayUpdate,
+                    onStartPlayUpdate = onStartPlayUpdate,
+                    onCompletePlayUpdate = onCompletePlayUpdate,
                     onRequestGoogleSignIn = {},
                     onDidSignOut = {
                         guestModeEnabled = false
@@ -128,6 +232,10 @@ fun AppNavigation(auth: FirebaseAuth = Firebase.auth) {
                     currentUserId = "",
                     userEmail = null,
                     userDisplayName = null,
+                    playUpdateState = playUpdateState,
+                    onCheckPlayUpdate = onCheckPlayUpdate,
+                    onStartPlayUpdate = onStartPlayUpdate,
+                    onCompletePlayUpdate = onCompletePlayUpdate,
                     onRequestGoogleSignIn = { showAuthFromGuest = true },
                     onDidSignOut = {}
                 )
@@ -141,6 +249,10 @@ fun HahoLearnApp(
     currentUserId: String,
     userEmail: String?,
     userDisplayName: String?,
+    playUpdateState: PlayUpdateUiState = PlayUpdateUiState.Idle,
+    onCheckPlayUpdate: () -> Unit = {},
+    onStartPlayUpdate: () -> Unit = {},
+    onCompletePlayUpdate: () -> Unit = {},
     onRequestGoogleSignIn: () -> Unit,
     onDidSignOut: () -> Unit
 ) {
@@ -226,7 +338,9 @@ fun HahoLearnApp(
                 onOpenPhonicsStudio = viewModel::openPhonicsStudio,
                 onSwitchChild = viewModel::switchChildProfile,
                 onCreateChild = viewModel::createChildProfile,
-                onDeleteChild = viewModel::deleteChildProfile
+                onDeleteChild = viewModel::deleteChildProfile,
+                hasPlayUpdateAvailable = playUpdateState is PlayUpdateUiState.Available ||
+                    playUpdateState is PlayUpdateUiState.DownloadedReadyToInstall
             )
         }
 
@@ -354,7 +468,11 @@ fun HahoLearnApp(
                         onSignOutComplete = onDidSignOut
                     )
                 },
-                onLaunchUpcomingTopic = viewModel::launchTopicFromParent
+                onLaunchUpcomingTopic = viewModel::launchTopicFromParent,
+                playUpdateState = playUpdateState,
+                onCheckPlayUpdate = onCheckPlayUpdate,
+                onStartPlayUpdate = onStartPlayUpdate,
+                onCompletePlayUpdate = onCompletePlayUpdate
             )
         }
     }

@@ -334,7 +334,7 @@ class GeminiTtsEngine(context: Context) {
         const val MODEL_NAME = "gemini-3.1-flash-tts-preview"
         const val DEFAULT_VOICE = "Kore"
         private const val DEFAULT_PCM_SAMPLE_RATE = 24000
-        private const val SYNTHESIS_TIMEOUT_MS = 18_000L
+        private const val SYNTHESIS_TIMEOUT_MS = 25_000L
         private const val MAX_CACHE_ENTRIES = 40
         private val RATE_REGEX = Regex("rate=(\\d+)")
 

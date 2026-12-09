@@ -1,8 +1,8 @@
 {
-  "latest_version_code": 2,
-  "latest_version_name": "1.1",
-  "store_url": "https://github.com/hystericmoon/haho-learn/releases/latest",
-  "release_notes": "Pembaruan v1.1: bahasa Indonesia lebih rapi dan alami (EYD V), opsi belajar tanpa masuk akun, suara alami Gemini 3.1 Flash, serta fitur atur ulang profil anak.",
+  "latest_version_code": 3,
+  "latest_version_name": "1.2",
+  "store_url": "https://play.google.com/store/apps/details?id=com.aistudio.haholearn.kmdrtx",
+  "release_notes": "Pembaruan v1.2: perbaikan token Firebase App Check agar suara alami Gemini 3.1 Flash berjalan lancar di ponsel Android, serta pembaruan aplikasi langsung di dalam aplikasi melalui Google Play.",
   "content_version": 1,
   "content_files": []
 }

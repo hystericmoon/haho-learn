@@ -1,7 +1,5 @@
 package com.example.ui.components
 
-import android.content.Intent
-import android.net.Uri
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -11,6 +9,7 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
@@ -20,16 +19,18 @@ import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.CloudDone
 import androidx.compose.material.icons.rounded.CloudOff
 import androidx.compose.material.icons.rounded.CloudSync
+import androidx.compose.material.icons.rounded.Download
 import androidx.compose.material.icons.rounded.ExpandLess
 import androidx.compose.material.icons.rounded.ExpandMore
-import androidx.compose.material.icons.rounded.OpenInNew
 import androidx.compose.material.icons.rounded.Refresh
+import androidx.compose.material.icons.rounded.RestartAlt
 import androidx.compose.material.icons.rounded.Restore
 import androidx.compose.material.icons.rounded.Save
 import androidx.compose.material.icons.rounded.SystemUpdateAlt
 import androidx.compose.material.icons.rounded.Warning
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.Icon
+import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.OutlinedTextFieldDefaults
@@ -44,11 +45,12 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.example.BuildConfig
+import com.example.data.update.PlayUpdateUiState
 import com.example.data.update.UpdateCheckResult
 import com.example.ui.theme.HahoTokens
 import com.example.ui.theme.InkPurple
@@ -73,13 +75,15 @@ fun AutoUpdateCard(
     contentVersion: Int,
     lastUpdateCheckAt: Long,
     updateStatus: UpdateCheckResult,
+    playUpdateState: PlayUpdateUiState = PlayUpdateUiState.Idle,
     onToggleAutoUpdate: (Boolean) -> Unit,
     onSaveManifestUrl: (String) -> Unit,
     onCheckUpdatesNow: () -> Unit,
+    onStartPlayUpdate: () -> Unit = {},
+    onCompletePlayUpdate: () -> Unit = {},
     onResetContentOverlays: () -> Unit,
     modifier: Modifier = Modifier
 ) {
-    val context = LocalContext.current
     var showServerConfig by rememberSaveable { mutableStateOf(false) }
     var urlDraft by remember(manifestUrl) { mutableStateOf(manifestUrl) }
     var urlSavedHint by remember { mutableStateOf(false) }
@@ -147,20 +151,22 @@ fun AutoUpdateCard(
                 )
             }
 
-            // Live status banner
+            // Native Google Play In-App Update status banner (updates directly inside the app)
+            if (playUpdateState !is PlayUpdateUiState.Idle) {
+                PlayInAppUpdateBanner(
+                    state = playUpdateState,
+                    onStartUpdate = onStartPlayUpdate,
+                    onCompleteUpdate = onCompletePlayUpdate
+                )
+            }
+
+            // Curriculum content & fallback status banner
             UpdateStatusBanner(
                 status = updateStatus,
+                playUpdateState = playUpdateState,
                 lastCheckedText = formattedLastCheck,
-                onOpenStoreUrl = { url ->
-                    try {
-                        val intent = Intent(Intent.ACTION_VIEW, Uri.parse(url)).apply {
-                            addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-                        }
-                        context.startActivity(intent)
-                    } catch (_: Exception) {
-                        // Safe no-op if no browser/store app is installed
-                    }
-                }
+                onStartPlayUpdate = onStartPlayUpdate,
+                onCompletePlayUpdate = onCompletePlayUpdate
             )
 
             // Auto-update toggle row
@@ -180,7 +186,7 @@ fun AutoUpdateCard(
                         color = InkPurple
                     )
                     Text(
-                        text = "Periksa materi baru dan pembaruan aplikasi di latar belakang tanpa mengganggu belajar tanpa internet.",
+                        text = "Memeriksa pembaruan aplikasi Google Play dan materi pelajaran langsung di dalam aplikasi tanpa mengganggu belajar.",
                         style = MaterialTheme.typography.labelSmall,
                         color = InkPurpleMuted
                     )
@@ -200,14 +206,17 @@ fun AutoUpdateCard(
             }
 
             // Primary check now action
+            val isChecking = updateStatus is UpdateCheckResult.Checking ||
+                playUpdateState is PlayUpdateUiState.Checking
             HahoButton(
-                text = if (updateStatus is UpdateCheckResult.Checking) {
+                text = if (isChecking) {
                     "Memeriksa Pembaruan..."
                 } else {
                     "Periksa Pembaruan Sekarang"
                 },
                 onClick = onCheckUpdatesNow,
-                enabled = updateStatus !is UpdateCheckResult.Checking,
+                enabled = !isChecking && playUpdateState !is PlayUpdateUiState.Downloading &&
+                    playUpdateState !is PlayUpdateUiState.Installing,
                 fillColor = SunYellow,
                 leadingIcon = Icons.Rounded.Refresh,
                 shadowSize = HahoTokens.ShadowSmall,
@@ -324,10 +333,180 @@ fun AutoUpdateCard(
 }
 
 @Composable
+private fun PlayInAppUpdateBanner(
+    state: PlayUpdateUiState,
+    onStartUpdate: () -> Unit,
+    onCompleteUpdate: () -> Unit
+) {
+    val bgColor = when (state) {
+        is PlayUpdateUiState.Available -> PastelButter
+        is PlayUpdateUiState.Downloading -> PastelSky
+        is PlayUpdateUiState.DownloadedReadyToInstall -> PastelMint
+        is PlayUpdateUiState.Installing -> PastelSky
+        is PlayUpdateUiState.UpToDate -> PastelMint
+        is PlayUpdateUiState.Message -> if (state.isWarning) PastelPeach else PaperWarm
+        else -> PaperWarm
+    }
+
+    Column(
+        modifier = Modifier
+            .fillMaxWidth()
+            .background(bgColor, RoundedCornerShape(HahoTokens.RadiusMedium))
+            .border(2.dp, InkPurple, RoundedCornerShape(HahoTokens.RadiusMedium))
+            .padding(12.dp)
+            .testTag("play_in_app_update_banner"),
+        verticalArrangement = Arrangement.spacedBy(8.dp)
+    ) {
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(10.dp)
+        ) {
+            when (state) {
+                is PlayUpdateUiState.Checking, is PlayUpdateUiState.Installing -> {
+                    CircularProgressIndicator(
+                        color = InkPurple,
+                        strokeWidth = 2.5.dp,
+                        modifier = Modifier.size(22.dp)
+                    )
+                }
+                is PlayUpdateUiState.Available -> {
+                    Icon(
+                        imageVector = Icons.Rounded.SystemUpdateAlt,
+                        contentDescription = null,
+                        tint = KomoOrange,
+                        modifier = Modifier.size(24.dp)
+                    )
+                }
+                is PlayUpdateUiState.Downloading -> {
+                    Icon(
+                        imageVector = Icons.Rounded.Download,
+                        contentDescription = null,
+                        tint = InkPurple,
+                        modifier = Modifier.size(24.dp)
+                    )
+                }
+                is PlayUpdateUiState.DownloadedReadyToInstall, is PlayUpdateUiState.UpToDate -> {
+                    Icon(
+                        imageVector = Icons.Rounded.CheckCircle,
+                        contentDescription = null,
+                        tint = KomoGreen,
+                        modifier = Modifier.size(24.dp)
+                    )
+                }
+                is PlayUpdateUiState.Message -> {
+                    Icon(
+                        imageVector = if (state.isWarning) Icons.Rounded.Warning else Icons.Rounded.CloudDone,
+                        contentDescription = null,
+                        tint = if (state.isWarning) KomoOrange else InkPurple,
+                        modifier = Modifier.size(24.dp)
+                    )
+                }
+                PlayUpdateUiState.Idle -> Unit
+            }
+
+            Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                val title = when (state) {
+                    is PlayUpdateUiState.Checking -> "Memeriksa Google Play..."
+                    is PlayUpdateUiState.UpToDate -> "Aplikasi Google Play Terbaru"
+                    is PlayUpdateUiState.Available -> "Pembaruan Aplikasi Siap Diunduh"
+                    is PlayUpdateUiState.Downloading -> {
+                        val pct = (state.progressFraction * 100).toInt()
+                        if (state.totalBytesToDownload > 0L) {
+                            "Mengunduh Pembaruan ($pct%)"
+                        } else {
+                            "Menyiapkan Unduhan..."
+                        }
+                    }
+                    is PlayUpdateUiState.DownloadedReadyToInstall -> "Pembaruan Siap Dipasang!"
+                    is PlayUpdateUiState.Installing -> "Memasang Pembaruan..."
+                    is PlayUpdateUiState.Message -> "Pembaruan Dalam Aplikasi"
+                    PlayUpdateUiState.Idle -> ""
+                }
+                val detail = when (state) {
+                    is PlayUpdateUiState.Checking -> "Menghubungi layanan pembaruan Google Play..."
+                    is PlayUpdateUiState.UpToDate -> "Haho Learn v${BuildConfig.VERSION_NAME} sudah menggunakan versi terbaru dari Google Play."
+                    is PlayUpdateUiState.Available -> "Versi terbaru (build ${state.availableVersionCode}) dapat langsung diunduh dan dipasang di dalam aplikasi."
+                    is PlayUpdateUiState.Downloading -> "Proses pengunduhan berjalan di latar belakang. Anak tetap dapat belajar."
+                    is PlayUpdateUiState.DownloadedReadyToInstall -> "Unduhan selesai. Ketuk tombol di bawah untuk memasang dan memulai ulang Haho Learn."
+                    is PlayUpdateUiState.Installing -> "Mohon tunggu sebentar, aplikasi akan dimulai ulang otomatis."
+                    is PlayUpdateUiState.Message -> state.text
+                    PlayUpdateUiState.Idle -> ""
+                }
+                Text(
+                    text = title,
+                    style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
+                    color = InkPurple
+                )
+                Text(
+                    text = detail,
+                    style = MaterialTheme.typography.bodySmall,
+                    color = InkPurple
+                )
+            }
+        }
+
+        if (state is PlayUpdateUiState.Downloading) {
+            if (state.totalBytesToDownload > 0L) {
+                LinearProgressIndicator(
+                    progress = { state.progressFraction },
+                    color = KomoGreen,
+                    trackColor = SurfaceWhite,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(10.dp)
+                        .clip(RoundedCornerShape(999.dp))
+                        .border(1.5.dp, InkPurple, RoundedCornerShape(999.dp))
+                )
+            } else {
+                LinearProgressIndicator(
+                    color = KomoGreen,
+                    trackColor = SurfaceWhite,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(10.dp)
+                        .clip(RoundedCornerShape(999.dp))
+                        .border(1.5.dp, InkPurple, RoundedCornerShape(999.dp))
+                )
+            }
+        }
+
+        if (state is PlayUpdateUiState.Available) {
+            HahoButton(
+                text = "Perbarui Sekarang (Di Dalam Aplikasi)",
+                onClick = onStartUpdate,
+                fillColor = KomoGreen,
+                textColor = SurfaceWhite,
+                leadingIcon = Icons.Rounded.SystemUpdateAlt,
+                shadowSize = HahoTokens.ShadowSmall,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .testTag("start_play_in_app_update_button")
+            )
+        }
+
+        if (state is PlayUpdateUiState.DownloadedReadyToInstall) {
+            HahoButton(
+                text = "Pasang & Mulai Ulang",
+                onClick = onCompleteUpdate,
+                fillColor = KomoGreen,
+                textColor = SurfaceWhite,
+                leadingIcon = Icons.Rounded.RestartAlt,
+                shadowSize = HahoTokens.ShadowSmall,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .testTag("complete_play_in_app_update_button")
+            )
+        }
+    }
+}
+
+@Composable
 private fun UpdateStatusBanner(
     status: UpdateCheckResult,
+    playUpdateState: PlayUpdateUiState,
     lastCheckedText: String,
-    onOpenStoreUrl: (String) -> Unit
+    onStartPlayUpdate: () -> Unit,
+    onCompletePlayUpdate: () -> Unit
 ) {
     val bgColor = when (status) {
         is UpdateCheckResult.AppUpdateAvailable -> PastelButter
@@ -402,10 +581,10 @@ private fun UpdateStatusBanner(
 
             Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
                 val title = when (status) {
-                    is UpdateCheckResult.Idle -> "Siap Dipakai Tanpa Internet"
-                    is UpdateCheckResult.Checking -> "Memeriksa pembaruan..."
+                    is UpdateCheckResult.Idle -> "Materi Siap Dipakai Tanpa Internet"
+                    is UpdateCheckResult.Checking -> "Memeriksa pembaruan materi..."
                     is UpdateCheckResult.OfflineMode -> "Sedang Tanpa Internet"
-                    is UpdateCheckResult.UpToDate -> "Sudah Versi Terbaru"
+                    is UpdateCheckResult.UpToDate -> "Materi Sudah Terbaru"
                     is UpdateCheckResult.ContentUpdated -> "Materi Diperbarui ke v${status.newContentVersion}"
                     is UpdateCheckResult.AppUpdateAvailable -> "Versi Baru Tersedia: v${status.latestVersionName}"
                     is UpdateCheckResult.Error -> "Pemeriksaan Belum Berhasil"
@@ -432,13 +611,22 @@ private fun UpdateStatusBanner(
             }
         }
 
-        if (status is UpdateCheckResult.AppUpdateAvailable) {
+        if (status is UpdateCheckResult.AppUpdateAvailable &&
+            playUpdateState !is PlayUpdateUiState.Available &&
+            playUpdateState !is PlayUpdateUiState.Downloading &&
+            playUpdateState !is PlayUpdateUiState.Installing
+        ) {
+            val isReadyToInstall = playUpdateState is PlayUpdateUiState.DownloadedReadyToInstall
             HahoButton(
-                text = "Buka Halaman Pembaruan",
-                onClick = { onOpenStoreUrl(status.storeUrl) },
+                text = if (isReadyToInstall) {
+                    "Pasang & Mulai Ulang"
+                } else {
+                    "Perbarui di Dalam Aplikasi"
+                },
+                onClick = if (isReadyToInstall) onCompletePlayUpdate else onStartPlayUpdate,
                 fillColor = KomoGreen,
                 textColor = SurfaceWhite,
-                leadingIcon = Icons.Rounded.OpenInNew,
+                leadingIcon = if (isReadyToInstall) Icons.Rounded.RestartAlt else Icons.Rounded.SystemUpdateAlt,
                 shadowSize = HahoTokens.ShadowSmall,
                 modifier = Modifier
                     .fillMaxWidth()
