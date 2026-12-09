@@ -1,8 +1,8 @@
 {
-  "latest_version_code": 1,
-  "latest_version_name": "1.0",
+  "latest_version_code": 2,
+  "latest_version_name": "1.1",
   "store_url": "https://github.com/hystericmoon/haho-learn/releases/latest",
-  "release_notes": "Rilis awal Haho Learn — Belajar SD Kurikulum Merdeka gratis, bisa dipakai tanpa internet, dan tersimpan rapi di akun Google.",
+  "release_notes": "Pembaruan v1.1: bahasa Indonesia lebih rapi dan alami (EYD V), opsi belajar tanpa masuk akun, suara alami Gemini 3.1 Flash, serta fitur atur ulang profil anak.",
   "content_version": 1,
   "content_files": []
 }

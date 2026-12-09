@@ -9,6 +9,7 @@ import com.squareup.moshi.JsonClass
 import com.squareup.moshi.Moshi
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
+import okhttp3.CacheControl
 import okhttp3.OkHttpClient
 import okhttp3.Request
 import java.io.File
@@ -142,9 +143,13 @@ class AppUpdateManager(
         }
 
         try {
+            val sep = if (cleanUrl.contains("?")) "&" else "?"
+            val cacheBustedUrl = "$cleanUrl${sep}t=${System.currentTimeMillis()}"
             val request = Request.Builder()
-                .url(cleanUrl)
+                .url(cacheBustedUrl)
+                .cacheControl(CacheControl.FORCE_NETWORK)
                 .header("Accept", "application/json")
+                .header("Cache-Control", "no-cache")
                 .build()
 
             val bodyJson = httpClient.newCall(request).execute().use { response ->
