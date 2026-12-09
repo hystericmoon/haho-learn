@@ -22,29 +22,53 @@ jobs:
           distribution: temurin
           java-version: '21'
 
-      - name: Accept Android SDK licenses
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Accept Android SDK licenses and install SDK 36.1
         run: |
-          if [ -n "$ANDROID_HOME" ] && [ -x "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" ]; then
-            yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null 2>&1 || true
-          fi
+          yes | sdkmanager --licenses > /dev/null 2>&1 || true
+          sdkmanager --install "platform-tools" "build-tools;36.0.0" "platforms;android-36.1" || \
+            sdkmanager --install "platform-tools" "platforms;android-36" || true
 
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '9.3.1'
 
-      - name: Make Gradle wrapper executable
-        run: chmod +x ./gradlew
-
-      - name: Restore signing debug keystore
+      - name: Prepare signing debug keystore
         run: |
-          if [ -f debug.keystore.base64 ]; then
-            base64 -d debug.keystore.base64 > debug.keystore
+          if [ -f debug.keystore.base64 ] && [ -s debug.keystore.base64 ]; then
+            tr -d '\r\n' < debug.keystore.base64 | base64 -d > debug.keystore
+          fi
+          if [ ! -s debug.keystore ]; then
+            echo "debug.keystore.base64 not found; generating fallback debug.keystore"
+            keytool -genkeypair -v \
+              -keystore debug.keystore \
+              -storepass android \
+              -alias androiddebugkey \
+              -keypass android \
+              -keyalg RSA \
+              -keysize 2048 \
+              -validity 10000 \
+              -dname "CN=Android Debug,O=Android,C=US"
+          fi
+
+      - name: Resolve Gradle command
+        id: gradle_cmd
+        run: |
+          if [ -f gradle/wrapper/gradle-wrapper.jar ] && [ -f gradlew ]; then
+            chmod +x ./gradlew
+            echo "cmd=./gradlew" >> "$GITHUB_OUTPUT"
+          else
+            echo "cmd=gradle" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Run curriculum unit tests
-        run: ./gradlew :app:testDebugUnitTest --tests "com.example.CurriculumUnitTest"
+        run: ${{ steps.gradle_cmd.outputs.cmd }} :app:testDebugUnitTest --tests "com.example.CurriculumUnitTest" --no-daemon --no-configuration-cache --stacktrace
 
-      - name: Build APK
-        run: ./gradlew :app:assembleDebug
+      - name: Build Debug APK
+        run: ${{ steps.gradle_cmd.outputs.cmd }} :app:assembleDebug --no-daemon --no-configuration-cache --stacktrace
 
       - name: Extract app version and prepare APK
         id: release
@@ -76,10 +100,20 @@ jobs:
           retention-days: 30
 
       - name: Publish APK to GitHub Releases
-        uses: softprops/action-gh-release@v2
-        with:
-          tag_name: ${{ steps.release.outputs.tag }}
-          name: "Haho Learn ${{ steps.release.outputs.tag }} (Build ${{ steps.release.outputs.version_code }})"
-          files: ${{ steps.release.outputs.apk_name }}
-          make_latest: true
-          generate_release_notes: true
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ steps.release.outputs.tag }}
+          VERSION_CODE: ${{ steps.release.outputs.version_code }}
+          APK: ${{ steps.release.outputs.apk_name }}
+        run: |
+          TITLE="Haho Learn ${TAG} (Build ${VERSION_CODE})"
+          if gh release view "${TAG}" >/dev/null 2>&1; then
+            gh release upload "${TAG}" "${APK}" --clobber
+            gh release edit "${TAG}" --title "${TITLE}" --latest
+          else
+            gh release create "${TAG}" "${APK}" \
+              --target "${GITHUB_SHA}" \
+              --title "${TITLE}" \
+              --generate-notes \
+              --latest
+          fi
