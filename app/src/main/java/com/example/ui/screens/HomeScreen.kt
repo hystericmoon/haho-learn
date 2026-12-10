@@ -77,7 +77,6 @@ import com.example.data.model.CurriculumElement
 import com.example.data.model.CurriculumTopic
 import com.example.data.update.UpdateCheckResult
 import com.example.ui.HomeUiState
-import androidx.compose.material.icons.rounded.Explore
 import androidx.compose.material.icons.rounded.FormatListBulleted
 import androidx.compose.material.icons.rounded.Hearing
 import androidx.compose.material.icons.rounded.People
@@ -85,6 +84,9 @@ import androidx.compose.runtime.mutableStateOf
 import com.example.ui.components.ChildProfileDialog
 import com.example.ui.components.HahoButton
 import com.example.ui.components.HahoProgressBar
+import com.example.ui.components.HahoTabletTypography
+import com.example.ui.components.HahoLayout
+import com.example.ui.components.hahoLayout
 import com.example.ui.components.HahoStickerBadge
 import com.example.ui.components.HahoTile
 import com.example.ui.components.KomoMascot
@@ -104,6 +106,11 @@ import com.example.ui.theme.PastelPink
 import com.example.ui.theme.PastelSky
 import com.example.ui.theme.SunYellow
 import com.example.ui.theme.SurfaceWhite
+import androidx.compose.material.icons.rounded.Map
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.selected
+import androidx.compose.ui.semantics.role
+import androidx.compose.ui.semantics.Role
 
 private data class TopicCardEntry(
     val topic: CurriculumTopic,
@@ -211,8 +218,14 @@ fun HomeScreen(
             .fillMaxSize()
             .notebookDotBackground()
     ) {
-        val isTabletLandscape = maxWidth >= 720.dp
+        val windowLayout = hahoLayout(maxWidth, maxHeight)
+        // Sidebar only on wide windows that are not portrait tablets: portrait tablets get the
+        // same bottom-nav hub as phones and 7" tablets, so the mission column uses the full width.
+        val isTabletLandscape = maxWidth >= 720.dp && windowLayout != HahoLayout.TABLET_PORTRAIT
+        // Short screens (phone landscape): the mission hero collapses into one "Lanjut misi" bar.
+        val shortScreen = maxHeight < 480.dp
 
+        HahoTabletTypography(windowLayout) {
         if (isTabletLandscape) {
             Row(
                 modifier = Modifier
@@ -263,6 +276,7 @@ fun HomeScreen(
                             onStartStop = onStartAdventureStop,
                             onSpeakStory = onSpeakAdventureStory,
                             onStartSpacedReview = onStartSpacedReview,
+                            compactHero = shortScreen,
                             modifier = Modifier.weight(1f)
                         )
                     } else {
@@ -341,6 +355,7 @@ fun HomeScreen(
                                         onStartStop = onStartAdventureStop,
                                         onSpeakStory = onSpeakAdventureStory,
                                         onStartSpacedReview = onStartSpacedReview,
+                                        compactHero = shortScreen,
                                         modifier = Modifier
                                             .weight(1f)
                                             .padding(horizontal = 14.dp)
@@ -431,6 +446,26 @@ fun HomeScreen(
                     hasUpdateBadge = hasAppUpdate,
                     onSelectTab = { mobileTab = it },
                     onOpenParentArea = onOpenParentArea
+                )
+            }
+        }
+        }
+
+        if (!state.errorMessage.isNullOrBlank()) {
+            Box(
+                modifier = Modifier
+                    .align(Alignment.TopCenter)
+                    .windowInsetsPadding(WindowInsets.safeDrawing)
+                    .padding(horizontal = 20.dp, vertical = 12.dp)
+                    .background(PastelButter, RoundedCornerShape(16.dp))
+                    .border(2.dp, InkPurple, RoundedCornerShape(16.dp))
+                    .padding(horizontal = 16.dp, vertical = 10.dp)
+                    .testTag("home_notice_banner")
+            ) {
+                Text(
+                    text = state.errorMessage.orEmpty(),
+                    color = InkPurple,
+                    fontWeight = FontWeight.Bold
                 )
             }
         }
@@ -745,7 +780,6 @@ private fun SubjectBoard(
     onStartTopic: (CurriculumTopic, String, String) -> Unit,
     modifier: Modifier = Modifier
 ) {
-    val activeElement = elements.firstOrNull { it.id == state.selectedElementId }
     val showPortfolioGallery = state.activeSubject == SubjectKey.SENI
 
     Column(
@@ -765,7 +799,7 @@ private fun SubjectBoard(
                 )
                 state.curriculum?.source?.let { src ->
                     Text(
-                        text = "${src.book} • CP ${src.cp}",
+                        text = src.book,
                         style = MaterialTheme.typography.bodySmall,
                         color = InkPurpleMuted
                     )
@@ -812,22 +846,6 @@ private fun SubjectBoard(
                         )
                     }
                 }
-            }
-        }
-
-        if (activeElement != null) {
-            Box(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .background(PaperWarm, RoundedCornerShape(HahoTokens.RadiusMedium))
-                    .border(2.dp, InkPurple, RoundedCornerShape(HahoTokens.RadiusMedium))
-                    .padding(horizontal = 14.dp, vertical = 10.dp)
-            ) {
-                Text(
-                    text = "CP ${activeElement.name}: ${activeElement.cpText}",
-                    style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.SemiBold),
-                    color = InkPurple
-                )
             }
         }
 
@@ -1143,6 +1161,7 @@ private fun StudyModeToggleRow(
             onClick = { onSelectAdventure(true) },
             modifier = Modifier
                 .weight(1f)
+                .semantics { selected = useAdventureMode; role = Role.Tab }
                 .testTag("mode_toggle_adventure")
         ) {
             Row(
@@ -1151,13 +1170,13 @@ private fun StudyModeToggleRow(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Icon(
-                    imageVector = Icons.Rounded.Explore,
+                    imageVector = Icons.Rounded.Map,
                     contentDescription = null,
                     tint = InkPurple,
-                    modifier = Modifier.size(18.dp)
+                    modifier = Modifier.size(24.dp)
                 )
                 Text(
-                    text = " Rihlah Ilmu",
+                    text = " Peta Misi",
                     style = MaterialTheme.typography.labelLarge,
                     color = InkPurple,
                     maxLines = 1
@@ -1172,6 +1191,7 @@ private fun StudyModeToggleRow(
             onClick = { onSelectAdventure(false) },
             modifier = Modifier
                 .weight(1f)
+                .semantics { selected = !useAdventureMode; role = Role.Tab }
                 .testTag("mode_toggle_topics")
         ) {
             Row(
@@ -1183,10 +1203,10 @@ private fun StudyModeToggleRow(
                     imageVector = Icons.Rounded.FormatListBulleted,
                     contentDescription = null,
                     tint = InkPurple,
-                    modifier = Modifier.size(18.dp)
+                    modifier = Modifier.size(24.dp)
                 )
                 Text(
-                    text = " Daftar Topik",
+                    text = " Semua Materi",
                     style = MaterialTheme.typography.labelLarge,
                     color = InkPurple,
                     maxLines = 1

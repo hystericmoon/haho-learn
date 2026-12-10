@@ -19,10 +19,15 @@ import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.ui.unit.sp
+import com.example.ui.components.HahoLayout
+import com.example.ui.components.hahoLayout
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
@@ -211,12 +216,17 @@ fun PhonicsScreen(
         }
     }
 
-    Box(
+    BoxWithConstraints(
         modifier = modifier
             .fillMaxSize()
             .notebookDotBackground()
             .windowInsetsPadding(WindowInsets.safeDrawing)
     ) {
+        val layout = hahoLayout(maxWidth, maxHeight)
+        val tablet = layout != HahoLayout.COMPACT
+        // Tablets and landscape phones: everything below the top bar scrolls and "Kata Berikutnya"
+        // sits right under the practice card. Portrait phones keep it pinned at the bottom.
+        val nextInline = tablet || maxWidth > maxHeight
         if (state.isComplete) {
             Column(
                 modifier = Modifier
@@ -293,7 +303,7 @@ fun PhonicsScreen(
             Column(
                 modifier = Modifier
                     .fillMaxSize()
-                    .widthIn(max = 680.dp)
+                    .widthIn(max = 760.dp)
                     .align(Alignment.TopCenter)
                     .padding(horizontal = 16.dp, vertical = 12.dp),
                 verticalArrangement = Arrangement.spacedBy(12.dp)
@@ -326,45 +336,157 @@ fun PhonicsScreen(
                     }
                 }
 
-                // Bilingual Mode Switcher (Indonesian Syllables vs English Pronunciation)
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(10.dp)
-                ) {
-                    PhonicsMode.entries.forEach { mode ->
-                        val active = state.mode == mode
-                        HahoTile(
-                            fillColor = if (active) {
-                                if (mode == PhonicsMode.INDONESIAN_SYLLABLES) PastelSky else PastelPink
-                            } else SurfaceWhite,
-                            cornerRadius = HahoTokens.RadiusPill,
-                            shadowSize = if (active) HahoTokens.ShadowSmall else 2.dp,
-                            contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
-                            onClick = { onSwitchMode(mode) },
-                            modifier = Modifier
-                                .weight(1f)
-                                .heightIn(min = 48.dp)
-                                .testTag("phonics_mode_${mode.name.lowercase()}")
-                        ) {
-                            Text(
-                                text = mode.label,
-                                style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
-                                color = InkPurple,
-                                textAlign = TextAlign.Center,
-                                modifier = Modifier.fillMaxWidth()
-                            )
+                val modeSwitcher: @Composable () -> Unit = {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(10.dp)
+                    ) {
+                        PhonicsMode.entries.forEach { mode ->
+                            val active = state.mode == mode
+                            HahoTile(
+                                fillColor = if (active) {
+                                    if (mode == PhonicsMode.INDONESIAN_SYLLABLES) PastelSky else PastelPink
+                                } else SurfaceWhite,
+                                cornerRadius = HahoTokens.RadiusPill,
+                                shadowSize = if (active) HahoTokens.ShadowSmall else 2.dp,
+                                contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
+                                onClick = { onSwitchMode(mode) },
+                                modifier = Modifier
+                                    .weight(1f)
+                                    .heightIn(min = 48.dp)
+                                    .testTag("phonics_mode_${mode.name.lowercase()}")
+                            ) {
+                                Text(
+                                    text = mode.label,
+                                    style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
+                                    color = InkPurple,
+                                    textAlign = TextAlign.Center,
+                                    modifier = Modifier.fillMaxWidth()
+                                )
+                            }
                         }
                     }
                 }
+                if (!nextInline) modeSwitcher()
 
                 // Scrollable Phonics Card
                 if (card != null) {
-                    Column(
-                        modifier = Modifier
-                            .weight(1f)
-                            .verticalScroll(rememberScrollState()),
-                        verticalArrangement = Arrangement.spacedBy(12.dp)
-                    ) {
+                    val nextButton: @Composable () -> Unit = {
+                        HahoButton(
+                            text = if (state.currentIndex + 1 < state.cards.size) "Kata Berikutnya" else "Selesai & Ambil Bintang",
+                            onClick = onNextCard,
+                            fillColor = if (state.isMatched) KomoGreen else SunYellow,
+                            trailingIcon = Icons.AutoMirrored.Rounded.ArrowForward,
+                            shadowSize = HahoTokens.ShadowMedium,
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .then(if (tablet) Modifier.heightIn(min = 72.dp + HahoTokens.ShadowMedium) else Modifier)
+                                .testTag("phonics_next_button")
+                        )
+                    }
+                    val meaningBox: @Composable () -> Unit = {
+                                // Meaning & Example Sentence
+                                Box(
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .background(PaperWarm, RoundedCornerShape(HahoTokens.RadiusMedium))
+                                        .border(2.dp, InkPurple, RoundedCornerShape(HahoTokens.RadiusMedium))
+                                        .padding(12.dp)
+                                ) {
+                                    Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                                        Text(
+                                            text = "Arti: ${card.meaning}",
+                                            style = MaterialTheme.typography.labelLarge,
+                                            color = InkPurple
+                                        )
+                                        Row(
+                                            modifier = Modifier.fillMaxWidth(),
+                                            verticalAlignment = Alignment.CenterVertically,
+                                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                                        ) {
+                                            Text(
+                                                text = "\"${card.exampleSentence}\"",
+                                                style = MaterialTheme.typography.bodyMedium,
+                                                color = InkPurpleMuted,
+                                                modifier = Modifier.weight(1f)
+                                            )
+                                            HahoIconButton(
+                                                icon = Icons.AutoMirrored.Rounded.VolumeUp,
+                                                contentDescription = "Dengar contoh kalimat",
+                                                onClick = onSpeakSentence,
+                                                fillColor = SurfaceWhite,
+                                                size = HahoTokens.TouchTargetMin
+                                            )
+                                        }
+                                    }
+                                }
+                    }
+                    val practiceTile: @Composable () -> Unit = {
+                        HahoTile(
+                            fillColor = if (state.isMatched) FeedbackCorrectBg else PastelButter,
+                            cornerRadius = HahoTokens.RadiusLarge,
+                            shadowSize = HahoTokens.ShadowMedium,
+                            contentPadding = PaddingValues(16.dp),
+                            modifier = Modifier.fillMaxWidth()
+                        ) {
+                            Column(
+                                modifier = Modifier.fillMaxWidth(),
+                                horizontalAlignment = Alignment.CenterHorizontally,
+                                verticalArrangement = Arrangement.spacedBy(10.dp)
+                            ) {
+                                Text(
+                                    text = state.statusMessage,
+                                    style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold),
+                                    color = InkPurple,
+                                    textAlign = TextAlign.Center
+                                )
+
+                                BoxWithConstraints(modifier = Modifier.fillMaxWidth()) {
+                                    val tabletMinHeight =
+                                        if (tablet) Modifier.heightIn(min = 64.dp + HahoTokens.ShadowSmall) else Modifier
+                                    val micButton: @Composable (Modifier) -> Unit = { sizing ->
+                                        HahoButton(
+                                            text = if (state.isListening) "Mendengarkan..." else "Ucapkan (Mikrofon)",
+                                            onClick = { requestMicAndListen() },
+                                            fillColor = if (state.isListening) KomoOrange else PastelMint,
+                                            leadingIcon = if (state.isListening) Icons.Rounded.GraphicEq else Icons.Rounded.Mic,
+                                            shadowSize = HahoTokens.ShadowSmall,
+                                            modifier = sizing.then(tabletMinHeight).testTag("phonics_mic_button")
+                                        )
+                                    }
+                                    val selfCheckButton: @Composable (Modifier) -> Unit = { sizing ->
+                                        HahoButton(
+                                            text = "Sudah Ucapkan",
+                                            onClick = onMarkSelfPracticed,
+                                            fillColor = SurfaceWhite,
+                                            leadingIcon = Icons.Rounded.CheckCircle,
+                                            shadowSize = HahoTokens.ShadowSmall,
+                                            modifier = sizing.then(tabletMinHeight).testTag("phonics_self_check_button")
+                                        )
+                                    }
+                                    // Below this width the two buttons stack (narrow phones, large font).
+                                    if (maxWidth < PHONICS_BUTTONS_STACK_BELOW) {
+                                        Column(
+                                            modifier = Modifier.fillMaxWidth(),
+                                            verticalArrangement = Arrangement.spacedBy(10.dp)
+                                        ) {
+                                            micButton(Modifier.fillMaxWidth())
+                                            selfCheckButton(Modifier.fillMaxWidth())
+                                        }
+                                    } else {
+                                        Row(
+                                            modifier = Modifier.fillMaxWidth(),
+                                            horizontalArrangement = Arrangement.spacedBy(10.dp)
+                                        ) {
+                                            micButton(Modifier.weight(1f))
+                                            selfCheckButton(Modifier.weight(1f))
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                    val wordTile: @Composable (Boolean) -> Unit = { withMeaning ->
                         HahoTile(
                             fillColor = SurfaceWhite,
                             cornerRadius = HahoTokens.RadiusLarge,
@@ -385,7 +507,11 @@ fun PhonicsScreen(
 
                                 Text(
                                     text = card.word,
-                                    style = MaterialTheme.typography.displaySmall.copy(fontWeight = FontWeight.ExtraBold),
+                                    style = MaterialTheme.typography.displaySmall.copy(
+                                        fontWeight = FontWeight.ExtraBold,
+                                        fontSize = if (tablet) 52.sp else 36.sp,
+                                        lineHeight = if (tablet) 60.sp else 44.sp
+                                    ),
                                     color = InkPurple,
                                     textAlign = TextAlign.Center
                                 )
@@ -426,14 +552,19 @@ fun PhonicsScreen(
                                                 contentPadding = PaddingValues(horizontal = 16.dp, vertical = 12.dp),
                                                 onClick = { onSpeakSyllable(syl) },
                                                 modifier = Modifier
-                                                    .heightIn(min = 48.dp)
+                                                    .heightIn(min = if (tablet) 64.dp else 48.dp)
                                                     .testTag("phonics_syllable_$idx")
                                             ) {
+                                                Box(
+                                                    modifier = Modifier.heightIn(min = if (tablet) 40.dp else 0.dp),
+                                                    contentAlignment = Alignment.Center
+                                                ) {
                                                 Text(
                                                     text = syl,
                                                     style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
                                                     color = InkPurple
                                                 )
+                                                }
                                             }
                                         }
                                     }
@@ -452,6 +583,7 @@ fun PhonicsScreen(
                                         shadowSize = HahoTokens.ShadowSmall,
                                         modifier = Modifier
                                             .weight(1f)
+                                            .then(if (tablet) Modifier.heightIn(min = 64.dp + HahoTokens.ShadowSmall) else Modifier)
                                             .testTag("phonics_listen_normal")
                                     )
                                     HahoButton(
@@ -462,110 +594,60 @@ fun PhonicsScreen(
                                         shadowSize = HahoTokens.ShadowSmall,
                                         modifier = Modifier
                                             .weight(1f)
+                                            .then(if (tablet) Modifier.heightIn(min = 64.dp + HahoTokens.ShadowSmall) else Modifier)
                                             .testTag("phonics_listen_slow")
                                     )
                                 }
 
-                                // Meaning & Example Sentence
-                                Box(
-                                    modifier = Modifier
-                                        .fillMaxWidth()
-                                        .background(PaperWarm, RoundedCornerShape(HahoTokens.RadiusMedium))
-                                        .border(2.dp, InkPurple, RoundedCornerShape(HahoTokens.RadiusMedium))
-                                        .padding(12.dp)
-                                ) {
-                                    Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                                        Text(
-                                            text = "Arti: ${card.meaning}",
-                                            style = MaterialTheme.typography.labelLarge,
-                                            color = InkPurple
-                                        )
-                                        Row(
-                                            modifier = Modifier.fillMaxWidth(),
-                                            verticalAlignment = Alignment.CenterVertically,
-                                            horizontalArrangement = Arrangement.spacedBy(8.dp)
-                                        ) {
-                                            Text(
-                                                text = "\"${card.exampleSentence}\"",
-                                                style = MaterialTheme.typography.bodyMedium,
-                                                color = InkPurpleMuted,
-                                                modifier = Modifier.weight(1f)
-                                            )
-                                            HahoIconButton(
-                                                icon = Icons.AutoMirrored.Rounded.VolumeUp,
-                                                contentDescription = "Dengar contoh kalimat",
-                                                onClick = onSpeakSentence,
-                                                fillColor = SurfaceWhite,
-                                                size = 44.dp
-                                            )
-                                        }
-                                    }
-                                }
-                            }
-                        }
-
-                        // Voice Practice & Microphone Tile
-                        HahoTile(
-                            fillColor = if (state.isMatched) FeedbackCorrectBg else PastelButter.copy(alpha = 0.65f),
-                            cornerRadius = HahoTokens.RadiusLarge,
-                            shadowSize = HahoTokens.ShadowMedium,
-                            contentPadding = PaddingValues(16.dp),
-                            modifier = Modifier.fillMaxWidth()
-                        ) {
-                            Column(
-                                modifier = Modifier.fillMaxWidth(),
-                                horizontalAlignment = Alignment.CenterHorizontally,
-                                verticalArrangement = Arrangement.spacedBy(10.dp)
-                            ) {
-                                Text(
-                                    text = state.statusMessage,
-                                    style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold),
-                                    color = InkPurple,
-                                    textAlign = TextAlign.Center
-                                )
-
-                                Row(
-                                    modifier = Modifier.fillMaxWidth(),
-                                    horizontalArrangement = Arrangement.spacedBy(10.dp)
-                                ) {
-                                    HahoButton(
-                                        text = if (state.isListening) "Mendengarkan..." else "Ucapkan (Mikrofon)",
-                                        onClick = { requestMicAndListen() },
-                                        fillColor = if (state.isListening) KomoOrange else PastelMint,
-                                        leadingIcon = if (state.isListening) Icons.Rounded.GraphicEq else Icons.Rounded.Mic,
-                                        shadowSize = HahoTokens.ShadowSmall,
-                                        modifier = Modifier
-                                            .weight(1f)
-                                            .testTag("phonics_mic_button")
-                                    )
-                                    HahoButton(
-                                        text = "Sudah Ucapkan",
-                                        onClick = onMarkSelfPracticed,
-                                        fillColor = SurfaceWhite,
-                                        leadingIcon = Icons.Rounded.CheckCircle,
-                                        shadowSize = HahoTokens.ShadowSmall,
-                                        modifier = Modifier
-                                            .weight(1f)
-                                            .testTag("phonics_self_check_button")
-                                    )
-                                }
+                                if (withMeaning) meaningBox()
                             }
                         }
                     }
-
-                    // Bottom Next Button
-                    HahoButton(
-                        text = if (state.currentIndex + 1 < state.cards.size) "Kata Berikutnya" else "Selesai & Ambil Bintang",
-                        onClick = onNextCard,
-                        fillColor = if (state.isMatched) KomoGreen else SunYellow,
-                        trailingIcon = Icons.AutoMirrored.Rounded.ArrowForward,
-                        shadowSize = HahoTokens.ShadowMedium,
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .testTag("phonics_next_button")
-                    )
+                    if (layout == HahoLayout.TABLET_LANDSCAPE) {
+                        // Two panes: word card | meaning, practice, next. Fits 1024x696 without scrolling.
+                        modeSwitcher()
+                        Row(
+                            modifier = Modifier.weight(1f).fillMaxWidth(),
+                            horizontalArrangement = Arrangement.spacedBy(16.dp)
+                        ) {
+                            Column(
+                                modifier = Modifier.weight(1f).fillMaxHeight().verticalScroll(rememberScrollState()),
+                                verticalArrangement = Arrangement.spacedBy(12.dp)
+                            ) { wordTile(false) }
+                            Column(
+                                modifier = Modifier.weight(1f).fillMaxHeight().verticalScroll(rememberScrollState()),
+                                verticalArrangement = Arrangement.spacedBy(12.dp)
+                            ) {
+                                HahoTile(
+                                    fillColor = SurfaceWhite,
+                                    cornerRadius = HahoTokens.RadiusLarge,
+                                    shadowSize = HahoTokens.ShadowMedium,
+                                    contentPadding = PaddingValues(14.dp),
+                                    modifier = Modifier.fillMaxWidth()
+                                ) { meaningBox() }
+                                practiceTile()
+                                nextButton()
+                            }
+                        }
+                    } else {
+                        Column(
+                            modifier = Modifier
+                                .weight(1f)
+                                .verticalScroll(rememberScrollState()),
+                            verticalArrangement = Arrangement.spacedBy(12.dp)
+                        ) {
+                            if (nextInline) modeSwitcher()
+                            wordTile(true)
+                            practiceTile()
+                            if (nextInline) nextButton()
+                        }
+                        if (!nextInline) nextButton()
+                    }
                 }
             }
         }
     }
 }
+
+/** Width below which the phonics mic and self-check buttons stack (phone-small, phone-font130; phone-land and tablets keep the Row). */
+private val PHONICS_BUTTONS_STACK_BELOW = 400.dp

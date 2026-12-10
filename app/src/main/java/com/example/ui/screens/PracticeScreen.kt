@@ -4,6 +4,12 @@ import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.ExperimentalFoundationApi
+import kotlinx.coroutines.delay
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.foundation.relocation.bringIntoViewRequester
+import androidx.compose.foundation.relocation.BringIntoViewRequester
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
@@ -13,7 +19,10 @@ import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
@@ -49,7 +58,10 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import androidx.compose.ui.text.TextStyle
 import com.example.R
 import com.example.data.model.PracticeItem
 import com.example.ui.PracticeUiState
@@ -61,7 +73,13 @@ import com.example.ui.components.HahoStickerBadge
 import com.example.ui.components.HahoTile
 import com.example.ui.components.KomoMascot
 import com.example.ui.components.KomoPose
+import com.example.ui.components.HahoAnswerOption
+import com.example.ui.components.HahoLayout
+import com.example.ui.components.hahoLayout
+import com.example.ui.components.hahoUseSplit
+import com.example.ui.components.SPLIT_MIN_WIDTH
 import com.example.ui.components.MathVisualCard
+import com.example.ui.components.answerOptionState
 import com.example.ui.components.notebookDotBackground
 import com.example.ui.theme.FeedbackCorrectBg
 import com.example.ui.theme.FeedbackRetryBg
@@ -80,6 +98,7 @@ import com.example.ui.theme.PastelSky
 import com.example.ui.theme.SunYellow
 import com.example.ui.theme.SurfaceWhite
 
+@OptIn(androidx.compose.foundation.ExperimentalFoundationApi::class)
 @Composable
 fun PracticeScreen(
     state: PracticeUiState,
@@ -97,7 +116,9 @@ fun PracticeScreen(
     onSubmit: () -> Unit,
     onContinue: () -> Unit,
     onReplay: () -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    /** Fase A: speaks the text of a tapped answer option. */
+    onSpeakText: (String) -> Unit = {}
 ) {
     BackHandler(onBack = onExit)
 
@@ -123,7 +144,10 @@ fun PracticeScreen(
             .notebookDotBackground()
             .windowInsetsPadding(WindowInsets.safeDrawing)
     ) {
-        val isWide = maxWidth >= 680.dp
+        val layout = hahoLayout(maxWidth, maxHeight)
+        val screenHeight = maxHeight
+        val isWide = maxWidth >= SPLIT_MIN_WIDTH
+        val useSplit = hahoUseSplit(layout, maxWidth)
         val padH = if (isWide) 20.dp else 14.dp
 
         Column(
@@ -155,7 +179,7 @@ fun PracticeScreen(
                             text = state.topic?.title.orEmpty(),
                             style = MaterialTheme.typography.titleMedium,
                             color = InkPurple,
-                            maxLines = 1,
+                            maxLines = 2,
                             overflow = TextOverflow.Ellipsis,
                             modifier = Modifier.weight(1f, fill = false)
                         )
@@ -203,94 +227,229 @@ fun PracticeScreen(
                 )
             }
 
-            // Main Content Area (Landscape 2-pane on tablet, single scroll on phone)
+            // Main Content Area: tablet landscape 2 panes, tablet portrait centred column,
+            // compact = wide split or single scroll (phones).
             Box(modifier = Modifier.weight(1f)) {
-                val isLandscapeSplit = isWide
-
-            if (isLandscapeSplit) {
-                Row(
-                    modifier = Modifier.fillMaxSize(),
-                    horizontalArrangement = Arrangement.spacedBy(20.dp)
-                ) {
-                    QuestionStagePane(
-                        item = item,
-                        showHint = state.showHint,
-                        modifier = Modifier
-                            .weight(0.50f)
-                            .verticalScroll(rememberScrollState())
-                    )
-                    AnswerInteractionPane(
-                        state = state,
-                        item = item,
-                        onSelectMcq = onSelectMcq,
-                        onAppendInput = onAppendInput,
-                        onBackspaceInput = onBackspaceInput,
-                        onClearInput = onClearInput,
-                        onToggleOrder = onToggleOrder,
-                        onResetOrder = onResetOrder,
-                        onSelectMatchLeft = onSelectMatchLeft,
-                        onSelectMatchRight = onSelectMatchRight,
-                        onSubmit = onSubmit,
-                        modifier = Modifier
-                            .weight(0.50f)
-                            .verticalScroll(rememberScrollState())
+                val feedbackRequester = remember { BringIntoViewRequester() }
+                LaunchedEffect(state.isSubmitted) {
+                    if (state.isSubmitted && layout != HahoLayout.TABLET_LANDSCAPE) {
+                        delay(260)
+                        feedbackRequester.bringIntoView()
+                    }
+                }
+                val finishLabel = if (isLastItem) {
+                    stringResource(R.string.practice_finish)
+                } else {
+                    stringResource(R.string.practice_next)
+                }
+                val tabletFeedback: @Composable () -> Unit = {
+                    HahoFeedbackSheet(
+                        visible = state.isSubmitted,
+                        isCorrect = state.isCurrentCorrect,
+                        explanation = item.explanation,
+                        cpRef = item.cpRef,
+                        buttonLabel = finishLabel,
+                        onContinue = onContinue,
+                        buttonMinHeight = TabletActionHeight,
+                        large = true,
+                        modifier = Modifier.bringIntoViewRequester(feedbackRequester)
                     )
                 }
-            } else {
-                Column(
-                    modifier = Modifier
-                        .fillMaxSize()
-                        .verticalScroll(rememberScrollState()),
-                    verticalArrangement = Arrangement.spacedBy(16.dp)
-                ) {
-                    QuestionStagePane(
-                        item = item,
-                        showHint = state.showHint,
-                        modifier = Modifier.fillMaxWidth()
-                    )
-                    AnswerInteractionPane(
-                        state = state,
-                        item = item,
-                        onSelectMcq = onSelectMcq,
-                        onAppendInput = onAppendInput,
-                        onBackspaceInput = onBackspaceInput,
-                        onClearInput = onClearInput,
-                        onToggleOrder = onToggleOrder,
-                        onResetOrder = onResetOrder,
-                        onSelectMatchLeft = onSelectMatchLeft,
-                        onSelectMatchRight = onSelectMatchRight,
-                        onSubmit = onSubmit,
-                        modifier = Modifier.fillMaxWidth()
-                    )
+
+                when (layout) {
+                    HahoLayout.TABLET_LANDSCAPE -> Row(
+                        modifier = Modifier.fillMaxSize(),
+                        horizontalArrangement = Arrangement.spacedBy(20.dp)
+                    ) {
+                        QuestionStagePane(
+                            item = item,
+                            showHint = state.showHint,
+                            revealAnswer = state.isSubmitted || state.showHint,
+                            layout = layout,
+                            modifier = Modifier
+                                .weight(0.48f)
+                                .fillMaxHeight()
+                        )
+                        AnswerInteractionPane(
+                            state = state,
+                            item = item,
+                            onSelectMcq = onSelectMcq,
+                            onAppendInput = onAppendInput,
+                            onBackspaceInput = onBackspaceInput,
+                            onClearInput = onClearInput,
+                            onToggleOrder = onToggleOrder,
+                            onResetOrder = onResetOrder,
+                            onSelectMatchLeft = onSelectMatchLeft,
+                            onSelectMatchRight = onSelectMatchRight,
+                            onSubmit = onSubmit,
+                            onSpeakText = onSpeakText,
+                            layout = layout,
+                            feedback = tabletFeedback,
+                            modifier = Modifier
+                                .weight(0.52f)
+                                .fillMaxHeight()
+                                .then(
+                                    if (item.type == "mcq") Modifier
+                                    else Modifier.verticalScroll(rememberScrollState())
+                                )
+                        )
+                    }
+
+                    HahoLayout.TABLET_PORTRAIT -> Box(
+                        modifier = Modifier.fillMaxSize(),
+                        contentAlignment = Alignment.TopCenter
+                    ) {
+                        // The column is at least as tall as the screen; the visual takes the
+                        // spare height so the page reads as one composition.
+                        Column(
+                            modifier = Modifier
+                                .widthIn(max = 720.dp)
+                                .fillMaxWidth()
+                                .verticalScroll(rememberScrollState()),
+                            verticalArrangement = Arrangement.spacedBy(16.dp)
+                        ) {
+                            QuestionStagePane(
+                                item = item,
+                                showHint = state.showHint,
+                                revealAnswer = state.isSubmitted || state.showHint,
+                                layout = layout,
+                                visualMinHeight = screenHeight * 0.3f,
+                                modifier = Modifier.fillMaxWidth()
+                            )
+                            AnswerInteractionPane(
+                                state = state,
+                                item = item,
+                                onSelectMcq = onSelectMcq,
+                                onAppendInput = onAppendInput,
+                                onBackspaceInput = onBackspaceInput,
+                                onClearInput = onClearInput,
+                                onToggleOrder = onToggleOrder,
+                                onResetOrder = onResetOrder,
+                                onSelectMatchLeft = onSelectMatchLeft,
+                                onSelectMatchRight = onSelectMatchRight,
+                                onSubmit = onSubmit,
+                                onSpeakText = onSpeakText,
+                                layout = layout,
+                                feedback = tabletFeedback,
+                                modifier = Modifier.fillMaxWidth()
+                            )
+                        }
+                    }
+
+                    HahoLayout.COMPACT -> if (useSplit) {
+                        Row(
+                            modifier = Modifier.fillMaxSize(),
+                            horizontalArrangement = Arrangement.spacedBy(20.dp)
+                        ) {
+                            QuestionStagePane(
+                                item = item,
+                                showHint = state.showHint,
+                                revealAnswer = state.isSubmitted || state.showHint,
+                                modifier = Modifier
+                                    .weight(0.50f)
+                                    .verticalScroll(rememberScrollState())
+                            )
+                            AnswerInteractionPane(
+                                state = state,
+                                item = item,
+                                onSelectMcq = onSelectMcq,
+                                onAppendInput = onAppendInput,
+                                onBackspaceInput = onBackspaceInput,
+                                onClearInput = onClearInput,
+                                onToggleOrder = onToggleOrder,
+                                onResetOrder = onResetOrder,
+                                onSelectMatchLeft = onSelectMatchLeft,
+                                onSelectMatchRight = onSelectMatchRight,
+                                onSubmit = onSubmit,
+                                onSpeakText = onSpeakText,
+                                modifier = Modifier
+                                    .weight(0.50f)
+                                    .verticalScroll(rememberScrollState())
+                            )
+                        }
+                        // Wide compact windows: feedback overlays the content area.
+                        HahoFeedbackSheet(
+                            visible = state.isSubmitted,
+                            isCorrect = state.isCurrentCorrect,
+                            explanation = item.explanation,
+                            cpRef = item.cpRef,
+                            buttonLabel = finishLabel,
+                            onContinue = onContinue
+                        )
+                    } else {
+                        Column(
+                            modifier = Modifier
+                                .fillMaxSize()
+                                .verticalScroll(rememberScrollState()),
+                            verticalArrangement = Arrangement.spacedBy(16.dp)
+                        ) {
+                            QuestionStagePane(
+                                item = item,
+                                showHint = state.showHint,
+                                revealAnswer = state.isSubmitted || state.showHint,
+                                modifier = Modifier.fillMaxWidth()
+                            )
+                            AnswerInteractionPane(
+                                state = state,
+                                item = item,
+                                onSelectMcq = onSelectMcq,
+                                onAppendInput = onAppendInput,
+                                onBackspaceInput = onBackspaceInput,
+                                onClearInput = onClearInput,
+                                onToggleOrder = onToggleOrder,
+                                onResetOrder = onResetOrder,
+                                onSelectMatchLeft = onSelectMatchLeft,
+                                onSelectMatchRight = onSelectMatchRight,
+                                onSubmit = onSubmit,
+                                onSpeakText = onSpeakText,
+                                modifier = Modifier.fillMaxWidth()
+                            )
+                            HahoFeedbackSheet(
+                                visible = state.isSubmitted,
+                                isCorrect = state.isCurrentCorrect,
+                                explanation = item.explanation,
+                                cpRef = item.cpRef,
+                                buttonLabel = finishLabel,
+                                onContinue = onContinue,
+                                modifier = Modifier.bringIntoViewRequester(feedbackRequester)
+                            )
+                        }
+                    }
                 }
             }
         }
-
-        // Bottom Feedback Sheet after submitting
-        HahoFeedbackSheet(
-            visible = state.isSubmitted,
-            isCorrect = state.isCurrentCorrect,
-            explanation = item.explanation,
-            cpRef = item.cpRef,
-            buttonLabel = if (isLastItem) {
-                stringResource(R.string.practice_finish)
-            } else {
-                stringResource(R.string.practice_next)
-            },
-            onContinue = onContinue
-        )
-        }
     }
 }
+
+/** Visible height of the main action ("Periksa Jawaban", "Lanjut") on tablet layouts. */
+private val TabletActionHeight = 72.dp
+
+/** Math visual scale on tablets (1f = phone size). */
+private const val TabletVisualScaleLandscape = 2f
+private const val TabletVisualScalePortrait = 2f
 
 @Composable
 private fun QuestionStagePane(
     item: PracticeItem,
     showHint: Boolean,
-    modifier: Modifier = Modifier
+    revealAnswer: Boolean,
+    modifier: Modifier = Modifier,
+    layout: HahoLayout = HahoLayout.COMPACT,
+    /** Portrait tablets: the visual card is at least this tall so the page fills the screen. */
+    visualMinHeight: Dp = 0.dp
 ) {
+    val tablet = layout != HahoLayout.COMPACT
+    val landscape = layout == HahoLayout.TABLET_LANDSCAPE
+    BoxWithConstraints(modifier = modifier) {
+    // Landscape: the pane scrolls when its content is taller than the screen; the card is at
+    // least as tall as the pane so the visual can use the free space.
+    val paneHeight = maxHeight
+    val hintReserve = if (showHint) 128.dp else 0.dp
     Column(
-        modifier = modifier,
+        modifier = when (layout) {
+            HahoLayout.TABLET_LANDSCAPE -> Modifier.fillMaxSize().verticalScroll(rememberScrollState())
+            else -> Modifier
+        },
         verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
         HahoTile(
@@ -300,7 +459,14 @@ private fun QuestionStagePane(
             contentPadding = PaddingValues(20.dp),
             modifier = Modifier.fillMaxWidth()
         ) {
-            Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
+            Column(
+                modifier = if (landscape) {
+                    Modifier
+                        .fillMaxWidth()
+                        .heightIn(min = (paneHeight - hintReserve - 40.dp - HahoTokens.ShadowMedium).coerceAtLeast(0.dp))
+                } else Modifier,
+                verticalArrangement = Arrangement.spacedBy(14.dp)
+            ) {
                 Row(
                     modifier = Modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.SpaceBetween,
@@ -323,16 +489,40 @@ private fun QuestionStagePane(
                     )
                 }
 
-                if (item.visual != null) {
-                    MathVisualCard(visual = item.visual)
+                if (!tablet && item.visual != null) {
+                    MathVisualCard(visual = item.visual, revealAnswer = revealAnswer)
                 }
 
                 Text(
                     text = item.prompt,
-                    style = MaterialTheme.typography.headlineSmall,
+                    // Tablets: 28sp question (headlineLarge); phones keep headlineSmall.
+                    style = if (tablet) MaterialTheme.typography.headlineLarge
+                    else MaterialTheme.typography.headlineSmall,
                     color = InkPurple
                 )
+
+                if (landscape && item.visual != null) {
+                    // The visual card fills the card's remaining height (content centred inside),
+                    // so no empty band floats above and below it.
+                    MathVisualCard(
+                        visual = item.visual,
+                        revealAnswer = revealAnswer,
+                        scale = TabletVisualScaleLandscape,
+                        modifier = Modifier
+                            .weight(1f)
+                            .fillMaxWidth()
+                    )
+                }
             }
+        }
+
+        if (layout == HahoLayout.TABLET_PORTRAIT && item.visual != null) {
+            MathVisualCard(
+                visual = item.visual,
+                revealAnswer = revealAnswer,
+                scale = TabletVisualScalePortrait,
+                modifier = Modifier.heightIn(min = visualMinHeight)
+            )
         }
 
         if (showHint) {
@@ -366,6 +556,7 @@ private fun QuestionStagePane(
             }
         }
     }
+    }
 }
 
 @Composable
@@ -381,11 +572,16 @@ private fun AnswerInteractionPane(
     onSelectMatchLeft: (String) -> Unit,
     onSelectMatchRight: (String) -> Unit,
     onSubmit: () -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    layout: HahoLayout = HahoLayout.COMPACT,
+    onSpeakText: (String) -> Unit = {},
+    /** Tablet layouts: in-flow feedback shown in place of the check button once submitted. */
+    feedback: (@Composable () -> Unit)? = null
 ) {
+    val tablet = layout != HahoLayout.COMPACT
     Column(
         modifier = modifier,
-        verticalArrangement = Arrangement.spacedBy(14.dp)
+        verticalArrangement = Arrangement.spacedBy(if (tablet) 16.dp else 14.dp)
     ) {
         when (item.type) {
             "mcq" -> McqOptionsGrid(
@@ -393,7 +589,12 @@ private fun AnswerInteractionPane(
                 selected = state.selectedMcqOption,
                 correctAnswer = item.answer,
                 isSubmitted = state.isSubmitted,
-                onSelect = onSelectMcq
+                onSelect = { option ->
+                    onSelectMcq(option)
+                    if (state.fase == "A" && !state.isSubmitted) onSpeakText(option)
+                },
+                layout = layout,
+                modifier = if (layout == HahoLayout.TABLET_LANDSCAPE) Modifier.weight(1f) else Modifier
             )
 
             "input" -> NumberPadAnswerArea(
@@ -403,7 +604,8 @@ private fun AnswerInteractionPane(
                 correctAnswer = item.answer,
                 onAppend = onAppendInput,
                 onBackspace = onBackspaceInput,
-                onClear = onClearInput
+                onClear = onClearInput,
+                big = tablet
             )
 
             "order" -> OrderAnswerArea(
@@ -411,7 +613,8 @@ private fun AnswerInteractionPane(
                 orderedSelection = state.orderedSelection,
                 isSubmitted = state.isSubmitted,
                 onToggle = onToggleOrder,
-                onReset = onResetOrder
+                onReset = onResetOrder,
+                big = tablet
             )
 
             "match" -> MatchAnswerArea(
@@ -421,7 +624,8 @@ private fun AnswerInteractionPane(
                 activeLeft = state.activeMatchLeft,
                 isSubmitted = state.isSubmitted,
                 onSelectLeft = onSelectMatchLeft,
-                onSelectRight = onSelectMatchRight
+                onSelectRight = onSelectMatchRight,
+                big = tablet
             )
         }
 
@@ -431,12 +635,18 @@ private fun AnswerInteractionPane(
                 onClick = onSubmit,
                 enabled = state.canSubmit,
                 fillColor = KomoGreen,
-                textColor = SurfaceWhite,
+                textColor = InkPurple,
                 leadingIcon = Icons.Rounded.Check,
                 modifier = Modifier
                     .fillMaxWidth()
+                    .then(
+                        if (tablet) Modifier.heightIn(min = TabletActionHeight + HahoTokens.ShadowMedium)
+                        else Modifier
+                    )
                     .testTag("check_answer_button")
             )
+        } else if (tablet && feedback != null) {
+            feedback()
         }
     }
 }
@@ -447,57 +657,83 @@ private fun McqOptionsGrid(
     selected: String?,
     correctAnswer: String,
     isSubmitted: Boolean,
-    onSelect: (String) -> Unit
+    onSelect: (String) -> Unit,
+    layout: HahoLayout = HahoLayout.COMPACT,
+    modifier: Modifier = Modifier
 ) {
     val letters = listOf("A", "B", "C", "D")
-    Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-        options.forEachIndexed { idx, option ->
-            val isSelected = selected == option
-            val fill = when {
-                isSubmitted && option == correctAnswer -> FeedbackCorrectBg
-                isSubmitted && isSelected && option != correctAnswer -> FeedbackRetryBg
-                isSelected -> PastelSky
-                else -> SurfaceWhite
+    if (layout == HahoLayout.COMPACT) {
+        Column(modifier = modifier, verticalArrangement = Arrangement.spacedBy(12.dp)) {
+            options.forEachIndexed { idx, option ->
+                HahoAnswerOption(
+                    letter = letters.getOrElse(idx) { "${idx + 1}" },
+                    text = option,
+                    optionState = answerOptionState(option, selected, correctAnswer, isSubmitted),
+                    locked = isSubmitted,
+                    onClick = { onSelect(option) },
+                    modifier = Modifier.testTag("mcq_option_$idx")
+                )
             }
+        }
+        return
+    }
 
-            HahoTile(
-                fillColor = fill,
-                cornerRadius = HahoTokens.RadiusMedium,
-                shadowSize = HahoTokens.ShadowSmall,
-                contentPadding = PaddingValues(horizontal = 16.dp, vertical = 14.dp),
-                enabled = !isSubmitted,
+    // Tablet: 2x2 tiles when there are exactly 4 short options, otherwise one column.
+    val landscape = layout == HahoLayout.TABLET_LANDSCAPE
+    val grid = options.size == 4 && options.all { it.length <= 24 }
+    val gap = 12.dp
+    val shadow = HahoTokens.ShadowSmall
+    BoxWithConstraints(modifier = modifier.fillMaxWidth()) {
+        val bounded = maxHeight != Dp.Infinity
+        val rows = if (grid) 2 else options.size.coerceAtLeast(1)
+        val fitted = if (bounded) (maxHeight - gap * (rows - 1)) / rows - shadow else Dp.Unspecified
+        val tileHeight = when {
+            grid && landscape -> if (bounded) fitted.coerceIn(120.dp, 200.dp) else 140.dp
+            grid -> 100.dp
+            landscape -> if (bounded) fitted.coerceIn(72.dp, 120.dp) else 88.dp
+            else -> 80.dp
+        }
+        val textStyle = when {
+            grid && landscape -> MaterialTheme.typography.headlineLarge
+            grid -> MaterialTheme.typography.headlineLarge.copy(fontSize = 26.sp, lineHeight = 32.sp)
+            else -> MaterialTheme.typography.titleLarge.copy(fontSize = 22.sp, lineHeight = 28.sp)
+        }
+        val badge = if (grid && landscape) 44.dp else 40.dp
+
+        @Composable
+        fun Tile(idx: Int, option: String, tileModifier: Modifier) {
+            HahoAnswerOption(
+                letter = letters.getOrElse(idx) { "${idx + 1}" },
+                text = option,
+                optionState = answerOptionState(option, selected, correctAnswer, isSubmitted),
+                locked = isSubmitted,
                 onClick = { onSelect(option) },
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .testTag("mcq_option_$idx")
-            ) {
-                Row(
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(12.dp)
-                ) {
-                    Box(
+                textStyle = textStyle,
+                badgeSize = badge,
+                minHeight = tileHeight,
+                modifier = tileModifier.testTag("mcq_option_$idx")
+            )
+        }
+
+        if (grid) {
+            Column(verticalArrangement = Arrangement.spacedBy(gap)) {
+                for (r in 0 until 2) {
+                    Row(
                         modifier = Modifier
-                            .size(34.dp)
-                            .background(
-                                if (isSelected) SunYellow else PaperWarm,
-                                CircleShape
-                            )
-                            .border(2.dp, InkPurple, CircleShape),
-                        contentAlignment = Alignment.Center
+                            .fillMaxWidth()
+                            .height(IntrinsicSize.Min),
+                        horizontalArrangement = Arrangement.spacedBy(gap)
                     ) {
-                        Text(
-                            text = letters.getOrElse(idx) { "${idx + 1}" },
-                            style = MaterialTheme.typography.titleMedium,
-                            color = InkPurple
-                        )
+                        for (c in 0 until 2) {
+                            val idx = r * 2 + c
+                            Tile(idx, options[idx], Modifier.weight(1f).fillMaxHeight())
+                        }
                     }
-                    Text(
-                        text = option,
-                        style = MaterialTheme.typography.titleLarge,
-                        color = InkPurple,
-                        modifier = Modifier.weight(1f)
-                    )
                 }
+            }
+        } else {
+            Column(verticalArrangement = Arrangement.spacedBy(gap)) {
+                options.forEachIndexed { idx, option -> Tile(idx, option, Modifier) }
             }
         }
     }
@@ -511,7 +747,8 @@ private fun NumberPadAnswerArea(
     correctAnswer: String,
     onAppend: (String) -> Unit,
     onBackspace: () -> Unit,
-    onClear: () -> Unit
+    onClear: () -> Unit,
+    big: Boolean = false
 ) {
     val displayBg = when {
         isSubmitted && isCorrect -> FeedbackCorrectBg
@@ -569,14 +806,18 @@ private fun NumberPadAnswerArea(
                         onClick = { onAppend(digit) },
                         modifier = Modifier
                             .weight(1f)
+                            .then(if (big) Modifier.heightIn(min = TabletActionHeight + HahoTokens.ShadowSmall) else Modifier)
                             .testTag("keypad_$digit")
                     ) {
                         Text(
                             text = digit,
-                            style = MaterialTheme.typography.headlineSmall,
+                            style = if (big) MaterialTheme.typography.headlineLarge
+                            else MaterialTheme.typography.headlineSmall,
                             color = InkPurple,
                             textAlign = TextAlign.Center,
-                            modifier = Modifier.fillMaxWidth()
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .then(if (big) Modifier.padding(vertical = 10.dp) else Modifier)
                         )
                     }
                 }
@@ -596,6 +837,7 @@ private fun NumberPadAnswerArea(
                 contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
                 modifier = Modifier
                     .weight(1f)
+                    .then(if (big) Modifier.heightIn(min = TabletActionHeight + HahoTokens.ShadowSmall) else Modifier)
                     .testTag("keypad_clear")
             )
             HahoButton(
@@ -608,6 +850,7 @@ private fun NumberPadAnswerArea(
                 contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
                 modifier = Modifier
                     .weight(1f)
+                    .then(if (big) Modifier.heightIn(min = TabletActionHeight + HahoTokens.ShadowSmall) else Modifier)
                     .testTag("keypad_backspace")
             )
         }
@@ -621,8 +864,12 @@ private fun OrderAnswerArea(
     orderedSelection: List<String>,
     isSubmitted: Boolean,
     onToggle: (String) -> Unit,
-    onReset: () -> Unit
+    onReset: () -> Unit,
+    big: Boolean = false
 ) {
+    val itemStyle = if (big) MaterialTheme.typography.titleLarge.copy(fontSize = 22.sp, lineHeight = 28.sp)
+    else MaterialTheme.typography.titleMedium
+    val itemMin = if (big) 64.dp else 48.dp
     Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
         Text(
             text = stringResource(R.string.practice_order_instruction),
@@ -645,7 +892,7 @@ private fun OrderAnswerArea(
                 Box(
                     modifier = Modifier
                         .widthIn(min = 56.dp)
-                        .height(48.dp)
+                        .height(itemMin)
                         .background(
                             if (chosen != null) PastelMint else SurfaceWhite,
                             RoundedCornerShape(12.dp)
@@ -656,7 +903,7 @@ private fun OrderAnswerArea(
                 ) {
                     Text(
                         text = chosen ?: "${i + 1}",
-                        style = MaterialTheme.typography.titleMedium,
+                        style = itemStyle,
                         color = if (chosen != null) InkPurple else InkPurpleMuted,
                         maxLines = 1
                     )
@@ -681,11 +928,12 @@ private fun OrderAnswerArea(
                     onClick = { onToggle(opt) },
                     modifier = Modifier
                         .widthIn(min = 72.dp)
+                        .then(if (big) Modifier.heightIn(min = itemMin + HahoTokens.ShadowSmall) else Modifier)
                         .testTag("order_opt_$idx")
                 ) {
                     Text(
                         text = opt,
-                        style = MaterialTheme.typography.titleMedium,
+                        style = itemStyle,
                         color = InkPurple,
                         textAlign = TextAlign.Center
                     )
@@ -701,7 +949,9 @@ private fun OrderAnswerArea(
                 leadingIcon = Icons.Rounded.Refresh,
                 shadowSize = HahoTokens.ShadowSmall,
                 contentPadding = PaddingValues(horizontal = 16.dp, vertical = 10.dp),
-                modifier = Modifier.testTag("order_reset_button")
+                modifier = Modifier
+                    .then(if (big) Modifier.heightIn(min = itemMin + HahoTokens.ShadowSmall) else Modifier)
+                    .testTag("order_reset_button")
             )
         }
     }
@@ -715,8 +965,12 @@ private fun MatchAnswerArea(
     activeLeft: String?,
     isSubmitted: Boolean,
     onSelectLeft: (String) -> Unit,
-    onSelectRight: (String) -> Unit
+    onSelectRight: (String) -> Unit,
+    big: Boolean = false
 ) {
+    val itemStyle = if (big) MaterialTheme.typography.titleLarge.copy(fontSize = 22.sp, lineHeight = 28.sp)
+    else MaterialTheme.typography.titleMedium
+    val itemMin = if (big) 72.dp else 48.dp
     val leftItems = rawPairs.map { it.substringBefore("=").trim() }
     val pairColors = listOf(PastelSky, PastelMint, PastelPeach, PastelPink)
 
@@ -752,6 +1006,7 @@ private fun MatchAnswerArea(
                         onClick = { onSelectLeft(left) },
                         modifier = Modifier
                             .fillMaxWidth()
+                            .then(if (big) Modifier.heightIn(min = itemMin + HahoTokens.ShadowSmall) else Modifier)
                             .testTag("match_left_$idx")
                     ) {
                         Row(
@@ -777,7 +1032,7 @@ private fun MatchAnswerArea(
                             }
                             Text(
                                 text = left,
-                                style = MaterialTheme.typography.titleMedium,
+                                style = itemStyle,
                                 color = InkPurple,
                                 textAlign = TextAlign.Center,
                                 modifier = Modifier.weight(1f)
@@ -805,6 +1060,7 @@ private fun MatchAnswerArea(
                         onClick = { onSelectRight(right) },
                         modifier = Modifier
                             .fillMaxWidth()
+                            .then(if (big) Modifier.heightIn(min = itemMin + HahoTokens.ShadowSmall) else Modifier)
                             .testTag("match_right_$idx")
                     ) {
                         Row(
@@ -814,7 +1070,7 @@ private fun MatchAnswerArea(
                         ) {
                             Text(
                                 text = right,
-                                style = MaterialTheme.typography.titleMedium,
+                                style = itemStyle,
                                 color = InkPurple,
                                 textAlign = TextAlign.Center,
                                 modifier = Modifier.weight(1f)
@@ -964,7 +1220,7 @@ private fun SessionCompleteView(
                         text = "Kembali ke Beranda",
                         onClick = onBackHome,
                         fillColor = KomoGreen,
-                        textColor = SurfaceWhite,
+                        textColor = InkPurple,
                         leadingIcon = Icons.Rounded.Home,
                         modifier = Modifier
                             .weight(1.3f)

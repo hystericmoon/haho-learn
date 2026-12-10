@@ -30,11 +30,13 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
+import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.example.R
 import com.example.ui.ParentPinMode
@@ -78,6 +80,7 @@ fun ParentPinGateScreen(
         }
     }
 
+    val pinLocked = state.pinLockRemainingSeconds > 0
     val titleText = when (state.pinMode) {
         ParentPinMode.CREATE_FIRST -> "Buat PIN Orang Tua"
         ParentPinMode.CONFIRM_NEW -> "Ulangi PIN Baru"
@@ -101,6 +104,8 @@ fun ParentPinGateScreen(
         contentAlignment = Alignment.Center
     ) {
         val isWide = maxWidth >= 680.dp
+        // Short phones (360x640): smaller padlock and keys so all four keypad rows fit without scrolling.
+        val shortScreen = maxHeight < 680.dp
 
         HahoTile(
             fillColor = SurfaceWhite,
@@ -130,11 +135,11 @@ fun ParentPinGateScreen(
                     )
                     PinNumericPadPane(
                         state = state,
-                        onAppendDigit = onAppendDigit,
-                        onBackspace = onBackspace,
-                        onClear = onClear,
+                        onAppendDigit = { if (!pinLocked) onAppendDigit(it) },
+                        onBackspace = { if (!pinLocked) onBackspace() },
+                        onClear = { if (!pinLocked) onClear() },
                         onSubmitRecoveryAnswer = onSubmitRecoveryAnswer,
-                        modifier = Modifier.weight(0.52f)
+                        modifier = Modifier.weight(0.52f).alpha(if (pinLocked) 0.4f else 1f)
                     )
                 }
             } else {
@@ -142,7 +147,7 @@ fun ParentPinGateScreen(
                     modifier = Modifier
                         .fillMaxWidth()
                         .verticalScroll(rememberScrollState()),
-                    verticalArrangement = Arrangement.spacedBy(18.dp),
+                    verticalArrangement = Arrangement.spacedBy(if (shortScreen) 10.dp else 18.dp),
                     horizontalAlignment = Alignment.CenterHorizontally
                 ) {
                     PinGateInfoPane(
@@ -154,15 +159,17 @@ fun ParentPinGateScreen(
                             else onExit()
                         },
                         onOpenForgotChallenge = onOpenForgotChallenge,
+                        illustrationSize = if (shortScreen) 48.dp else 92.dp,
                         modifier = Modifier.fillMaxWidth()
                     )
                     PinNumericPadPane(
                         state = state,
-                        onAppendDigit = onAppendDigit,
-                        onBackspace = onBackspace,
-                        onClear = onClear,
+                        onAppendDigit = { if (!pinLocked) onAppendDigit(it) },
+                        onBackspace = { if (!pinLocked) onBackspace() },
+                        onClear = { if (!pinLocked) onClear() },
                         onSubmitRecoveryAnswer = onSubmitRecoveryAnswer,
-                        modifier = Modifier.fillMaxWidth()
+                        keyVerticalPadding = if (shortScreen) 8.dp else 14.dp,
+                        modifier = Modifier.fillMaxWidth().alpha(if (pinLocked) 0.4f else 1f)
                     )
                 }
             }
@@ -177,7 +184,8 @@ private fun PinGateInfoPane(
     subtitleText: String,
     onBack: () -> Unit,
     onOpenForgotChallenge: () -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    illustrationSize: Dp = 92.dp
 ) {
     Column(
         modifier = modifier,
@@ -199,7 +207,7 @@ private fun PinGateInfoPane(
             HahoStickerBadge(text = "Area Orang Tua", fillColor = PastelSky)
         }
 
-        PadlockKeyIllustration(size = 92.dp)
+        PadlockKeyIllustration(size = illustrationSize)
 
         Text(
             text = titleText,
@@ -289,7 +297,8 @@ private fun PinNumericPadPane(
     onBackspace: () -> Unit,
     onClear: () -> Unit,
     onSubmitRecoveryAnswer: () -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    keyVerticalPadding: Dp = 14.dp
 ) {
     val rows = listOf(
         listOf("1", "2", "3"),
@@ -311,7 +320,7 @@ private fun PinNumericPadPane(
                         fillColor = SurfaceWhite,
                         cornerRadius = HahoTokens.RadiusMedium,
                         shadowSize = HahoTokens.ShadowSmall,
-                        contentPadding = PaddingValues(vertical = 14.dp),
+                        contentPadding = PaddingValues(vertical = keyVerticalPadding),
                         onClick = { onAppendDigit(digit) },
                         modifier = Modifier
                             .weight(1f)
@@ -337,7 +346,7 @@ private fun PinNumericPadPane(
                 fillColor = PastelPeach,
                 cornerRadius = HahoTokens.RadiusMedium,
                 shadowSize = HahoTokens.ShadowSmall,
-                contentPadding = PaddingValues(vertical = 14.dp),
+                contentPadding = PaddingValues(vertical = keyVerticalPadding),
                 onClick = onClear,
                 modifier = Modifier
                     .weight(1f)
@@ -355,7 +364,7 @@ private fun PinNumericPadPane(
                 fillColor = SurfaceWhite,
                 cornerRadius = HahoTokens.RadiusMedium,
                 shadowSize = HahoTokens.ShadowSmall,
-                contentPadding = PaddingValues(vertical = 14.dp),
+                contentPadding = PaddingValues(vertical = keyVerticalPadding),
                 onClick = { onAppendDigit("0") },
                 modifier = Modifier
                     .weight(1f)
@@ -373,7 +382,7 @@ private fun PinNumericPadPane(
                 fillColor = PastelButter,
                 cornerRadius = HahoTokens.RadiusMedium,
                 shadowSize = HahoTokens.ShadowSmall,
-                contentPadding = PaddingValues(vertical = 14.dp),
+                contentPadding = PaddingValues(vertical = keyVerticalPadding),
                 onClick = onBackspace,
                 modifier = Modifier
                     .weight(1f)
@@ -396,7 +405,7 @@ private fun PinNumericPadPane(
                 onClick = onSubmitRecoveryAnswer,
                 enabled = state.pinInput.isNotEmpty(),
                 fillColor = KomoGreen,
-                textColor = SurfaceWhite,
+                textColor = InkPurple,
                 modifier = Modifier
                     .fillMaxWidth()
                     .testTag("recovery_submit_button")

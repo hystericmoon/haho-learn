@@ -214,7 +214,7 @@ fun ScenarioScreen(
 @Composable
 private fun ScenarioStoryPane(
     step: ScenarioStep,
-    cpRef: String,
+    @Suppress("UNUSED_PARAMETER") cpRef: String,
     modifier: Modifier = Modifier
 ) {
     HahoTile(
@@ -244,12 +244,6 @@ private fun ScenarioStoryPane(
                 text = step.story,
                 style = MaterialTheme.typography.bodyLarge,
                 color = InkPurple
-            )
-
-            Text(
-                text = "CP: $cpRef",
-                style = MaterialTheme.typography.labelSmall,
-                color = InkPurpleMuted
             )
         }
     }
@@ -375,7 +369,7 @@ private fun ScenarioInteractionPane(
                                     text = if (isLast) "Selesai" else "Lanjut Cerita",
                                     onClick = onNextStep,
                                     fillColor = KomoGreen,
-                                    textColor = SurfaceWhite,
+                                    textColor = InkPurple,
                                     trailingIcon = Icons.AutoMirrored.Rounded.ArrowForward,
                                     shadowSize = HahoTokens.ShadowSmall,
                                     modifier = Modifier
@@ -412,7 +406,7 @@ private fun ScenarioInteractionPane(
                                     text = if (isLast) "Selesai" else "Lanjut Cerita",
                                     onClick = onNextStep,
                                     fillColor = KomoGreen,
-                                    textColor = SurfaceWhite,
+                                    textColor = InkPurple,
                                     trailingIcon = Icons.AutoMirrored.Rounded.ArrowForward,
                                     shadowSize = HahoTokens.ShadowSmall,
                                     modifier = Modifier
@@ -498,7 +492,7 @@ private fun ScenarioCompleteView(
                         text = "Kembali ke Beranda",
                         onClick = onBackHome,
                         fillColor = KomoGreen,
-                        textColor = SurfaceWhite,
+                        textColor = InkPurple,
                         leadingIcon = Icons.Rounded.Home,
                         modifier = Modifier.weight(1.3f)
                     )

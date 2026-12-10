@@ -20,13 +20,14 @@ import java.io.File
 class CurriculumUnitTest {
 
     @Test
-    fun `parent PIN format validation and salted SHA-256 verification work accurately`() {
+    fun `parent PIN format validation and PBKDF2 verification work accurately`() {
         assertTrue(PinSecurity.isValidPinFormat("2468"))
         assertFalse(PinSecurity.isValidPinFormat("123"))
         assertFalse(PinSecurity.isValidPinFormat("12ab"))
 
         val hash = PinSecurity.hashPin("2468")
-        assertEquals(64, hash.length)
+        assertTrue(hash.startsWith("pbkdf2\$100000\$"))
+        assertEquals(4, hash.split('$').size)
         assertTrue(PinSecurity.verifyPin("2468", hash))
         assertFalse(PinSecurity.verifyPin("1357", hash))
         assertFalse(PinSecurity.verifyPin("2468", null))
@@ -389,6 +390,13 @@ class CurriculumUnitTest {
         )
         val due = com.example.data.SpacedRepetitionScheduler.getDueSkills(skills, fase = "A", nowMillis = now)
         assertEquals(listOf("s-weak", "s-due"), due.map { it.skillId })
+
+        // Low mastery alone no longer makes a skill due; only nextReviewAt (or never reviewed rule) does.
+        val lowButScheduled = com.example.data.local.SkillMasteryEntity(1L, "s-low-later", "matematika", "A", 3, 1, 30, now, reviewBox = 1, nextReviewAt = now + 86_400_000L)
+        assertFalse(com.example.data.SpacedRepetitionScheduler.isDueForReview(lowButScheduled, now))
+        assertTrue(com.example.data.SpacedRepetitionScheduler.isDueForReview(lowButScheduled, now + 86_400_000L))
+        val neverTried = lowButScheduled.copy(skillId = "s-new", totalAttempts = 0, nextReviewAt = 0L)
+        assertFalse(com.example.data.SpacedRepetitionScheduler.isDueForReview(neverTried, now))
     }
 
     @Test

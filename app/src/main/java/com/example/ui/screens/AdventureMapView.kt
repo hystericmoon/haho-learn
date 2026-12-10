@@ -56,6 +56,8 @@ import androidx.compose.ui.graphics.PathEffect
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
@@ -98,7 +100,8 @@ fun AdventureMapView(
     onStartStop: (AdventureStop) -> Unit,
     onSpeakStory: (String) -> Unit,
     onStartSpacedReview: () -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    compactHero: Boolean = false
 ) {
     val allStops = remember(chapters) { chapters.flatMap { it.stops } }
     val activeStop = remember(allStops) {
@@ -121,7 +124,15 @@ fun AdventureMapView(
         // 1. Active Story Quest Hero Banner
         if (activeStop != null) {
             item(key = "adventure_hero") {
-                ActiveQuestStoryCard(
+                if (compactHero) {
+                    ContinueMissionBar(
+                        activeStop = activeStop,
+                        onPlayActive = {
+                            lockedToast = null
+                            onStartStop(activeStop)
+                        }
+                    )
+                } else ActiveQuestStoryCard(
                     childName = childName,
                     selectedKelas = selectedKelas,
                     activeStop = activeStop,
@@ -189,7 +200,7 @@ fun AdventureMapView(
                     onClick = {
                         if (stop.status == AdventureStopStatus.LOCKED) {
                             val currentNum = activeStop?.stepNumber ?: 1
-                            lockedToast = "Selesaikan Misi #$currentNum dulu untuk membuka ${stop.landmarkName}. Kamu juga bisa memilih langsung di Daftar Topik."
+                            lockedToast = "Selesaikan Misi #$currentNum dulu untuk membuka ${stop.landmarkName}. Kamu juga bisa memilih langsung di Semua Materi."
                         } else {
                             lockedToast = null
                             onStartStop(stop)
@@ -211,6 +222,53 @@ private fun laneForIndex(idx: Int): Float = when (idx % 4) {
     1 -> 0.50f
     2 -> 0.84f
     else -> 0.50f
+}
+
+/** Single-row replacement for the hero card on short screens: title plus a 64dp play button. */
+@Composable
+private fun ContinueMissionBar(
+    activeStop: AdventureStop,
+    onPlayActive: () -> Unit
+) {
+    HahoTile(
+        fillColor = PastelButter,
+        cornerRadius = HahoTokens.RadiusLarge,
+        shadowSize = HahoTokens.ShadowSmall,
+        contentPadding = PaddingValues(horizontal = 14.dp, vertical = 8.dp),
+        modifier = Modifier
+            .fillMaxWidth()
+            .testTag("adventure_continue_bar")
+    ) {
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(12.dp)
+        ) {
+            Column(modifier = Modifier.weight(1f)) {
+                Text(
+                    text = "Lanjut misi #${activeStop.stepNumber}",
+                    style = MaterialTheme.typography.labelMedium,
+                    color = InkPurpleMuted,
+                    maxLines = 1
+                )
+                Text(
+                    text = activeStop.topic.title,
+                    style = MaterialTheme.typography.titleMedium,
+                    color = InkPurple,
+                    maxLines = 2,
+                    overflow = TextOverflow.Ellipsis
+                )
+            }
+            HahoIconButton(
+                icon = Icons.Rounded.PlayArrow,
+                contentDescription = "Lanjut misi ${activeStop.stepNumber}: ${activeStop.topic.title}",
+                onClick = onPlayActive,
+                fillColor = SunYellow,
+                size = 64.dp,
+                modifier = Modifier.testTag("adventure_play_active_button")
+            )
+        }
+    }
 }
 
 @Composable
@@ -241,7 +299,7 @@ private fun ActiveQuestStoryCard(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 HahoStickerBadge(
-                    text = if (allDone) "Rihlah Ilmu Tuntas!" else "Misi #${activeStop.stepNumber} • ${activeStop.landmarkName}",
+                    text = if (allDone) "Semua Misi Tuntas!" else "Misi #${activeStop.stepNumber} • ${activeStop.landmarkName}",
                     fillColor = SurfaceWhite,
                     icon = Icons.Rounded.Explore
                 )
@@ -250,7 +308,7 @@ private fun ActiveQuestStoryCard(
                     contentDescription = "Dengarkan cerita misi",
                     onClick = onSpeakStory,
                     fillColor = SurfaceWhite,
-                    size = 42.dp,
+                    size = HahoTokens.TouchTargetMin,
                     modifier = Modifier.testTag("adventure_speak_story_button")
                 )
             }
@@ -283,7 +341,7 @@ private fun ActiveQuestStoryCard(
                         text = activeStop.storyPrompt,
                         style = MaterialTheme.typography.bodySmall,
                         color = InkPurpleMuted,
-                        maxLines = 3,
+                        maxLines = 4,
                         overflow = TextOverflow.Ellipsis
                     )
                 }
@@ -351,7 +409,7 @@ private fun ChapterBannerCard(chapter: AdventureChapter) {
                     text = chapter.subtitle,
                     style = MaterialTheme.typography.labelSmall,
                     color = InkPurpleMuted,
-                    maxLines = 2,
+                    maxLines = 3,
                     overflow = TextOverflow.Ellipsis
                 )
             }
@@ -404,6 +462,9 @@ private fun AdventurePathNodeRow(
                 .fillMaxWidth()
                 .clip(RoundedCornerShape(HahoTokens.RadiusLarge))
                 .clickable(onClick = onClick)
+                .then(
+                    if (isLocked) Modifier.semantics { stateDescription = "Terkunci" } else Modifier
+                )
                 .padding(horizontal = 4.dp, vertical = 2.dp)
                 .testTag("adventure_stop_${stop.stepNumber}"),
             verticalAlignment = Alignment.CenterVertically,
@@ -427,7 +488,7 @@ private fun AdventurePathNodeRow(
                     .background(nodeFill, CircleShape)
                     .border(
                         width = if (isCurrent) 3.dp else 2.5.dp,
-                        color = if (isLocked) DisabledInk else InkPurple,
+                        color = if (isLocked) InkPurpleMuted else InkPurple,
                         shape = CircleShape
                     ),
                 contentAlignment = Alignment.Center
@@ -437,7 +498,7 @@ private fun AdventurePathNodeRow(
                         Icon(
                             imageVector = Icons.Rounded.Check,
                             contentDescription = "Selesai",
-                            tint = SurfaceWhite,
+                            tint = InkPurple,
                             modifier = Modifier.size(30.dp)
                         )
                     }
@@ -452,7 +513,7 @@ private fun AdventurePathNodeRow(
                         Icon(
                             imageVector = Icons.Rounded.Lock,
                             contentDescription = "Terkunci",
-                            tint = DisabledInk,
+                            tint = InkPurpleMuted,
                             modifier = Modifier.size(22.dp)
                         )
                     }
@@ -499,19 +560,33 @@ private fun AdventurePathNodeRow(
                         }
                     }
 
-                    Text(
-                        text = stop.topic.title,
-                        style = MaterialTheme.typography.titleMedium,
-                        color = if (isLocked) DisabledInk else InkPurple,
-                        maxLines = 2,
-                        overflow = TextOverflow.Ellipsis
-                    )
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(6.dp)
+                    ) {
+                        if (isLocked) {
+                            Icon(
+                                imageVector = Icons.Rounded.Lock,
+                                contentDescription = null,
+                                tint = InkPurpleMuted,
+                                modifier = Modifier.size(20.dp)
+                            )
+                        }
+                        Text(
+                            text = stop.topic.title,
+                            style = MaterialTheme.typography.titleMedium,
+                            color = if (isLocked) InkPurpleMuted else InkPurple,
+                            maxLines = 2,
+                            overflow = TextOverflow.Ellipsis,
+                            modifier = Modifier.weight(1f, fill = false)
+                        )
+                    }
 
                     if (isCurrent) {
                         Text(
                             text = "Ketuk untuk memulai misi bersama Komo!",
                             style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
-                            color = KomoOrange
+                            color = InkPurpleMuted
                         )
                     } else if (isCompleted) {
                         Text(
@@ -521,9 +596,9 @@ private fun AdventurePathNodeRow(
                         )
                     } else {
                         Text(
-                            text = "Misi #${stop.stepNumber} • Terbuka setelah misi sebelumnya selesai",
+                            text = "Terkunci • Misi #${stop.stepNumber} terbuka setelah misi sebelumnya selesai",
                             style = MaterialTheme.typography.labelSmall,
-                            color = DisabledInk
+                            color = InkPurpleMuted
                         )
                     }
                 }

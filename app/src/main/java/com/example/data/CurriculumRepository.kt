@@ -1,6 +1,11 @@
 package com.example.data
 
 import android.content.Context
+import com.example.BuildConfig
+import com.example.data.cloud.CloudChildProfileDoc
+import com.example.data.cloud.CloudKeys
+import com.example.data.cloud.CloudSkillMasteryDoc
+import com.example.data.cloud.CloudTopicProgressDoc
 import com.example.data.local.ChildProfileEntity
 import com.example.data.local.HahoDao
 import com.example.data.local.LearnerProfileEntity
@@ -88,6 +93,12 @@ class CurriculumRepository(
         dao.observePortfolioForChild(childId)
 
     companion object {
+        const val OVERLAY_PREFS = "haho_content_overlay"
+        const val OVERLAY_APP_VERSION_KEY = "overlay_app_version_code"
+        private const val SYNC_PREFS = "haho_sync_state"
+        private const val PENDING_RESET_KEY = "pending_cloud_reset_child_ids"
+        private const val PENDING_DELETE_KEY = "pending_cloud_delete_keys"
+
         fun kelasToFase(kelas: Int): String = when (kelas) {
             1, 2 -> "A"
             3, 4 -> "B"
@@ -122,17 +133,48 @@ class CurriculumRepository(
         )
     }
 
-    private fun readContentJson(relativePath: String): String {
-        val overlayFile = File(File(context.filesDir, "content_updates"), relativePath)
+    private val overlayRoot: File
+        get() = File(context.filesDir, "content_updates")
+
+    init {
+        discardOverlaysFromOlderApp()
+    }
+
+    /**
+     * Overlays downloaded for an older app build must not shadow newer bundled content.
+     */
+    private fun discardOverlaysFromOlderApp() {
+        try {
+            val prefs = context.getSharedPreferences(OVERLAY_PREFS, Context.MODE_PRIVATE)
+            val stored = prefs.getInt(OVERLAY_APP_VERSION_KEY, -1)
+            if (stored != BuildConfig.VERSION_CODE) {
+                if (overlayRoot.exists()) overlayRoot.deleteRecursively()
+                prefs.edit().putInt(OVERLAY_APP_VERSION_KEY, BuildConfig.VERSION_CODE).apply()
+            }
+        } catch (_: Exception) {
+            // Never block startup because of overlay housekeeping
+        }
+    }
+
+    /**
+     * Parses the overlay copy first; if it is unreadable or malformed the overlay file is deleted
+     * and the bundled asset is used instead (now and on later launches).
+     */
+    private fun <T : Any> loadParsed(relativePath: String, parse: (String) -> T?): T {
+        val overlayFile = File(overlayRoot, relativePath)
         if (overlayFile.isFile && overlayFile.canRead()) {
             try {
                 val text = overlayFile.readText()
-                if (text.isNotBlank()) return text
+                if (text.isNotBlank()) {
+                    parse(text)?.let { return it }
+                }
             } catch (_: Exception) {
-                // Fall back to bundled APK asset safely
+                // Fall through to the bundled asset
             }
+            runCatching { overlayFile.delete() }
         }
-        return context.assets.open("content/$relativePath").bufferedReader().use { it.readText() }
+        val json = context.assets.open("content/$relativePath").bufferedReader().use { it.readText() }
+        return requireNotNull(parse(json)) { "Gagal memuat $relativePath" }
     }
 
     fun clearContentCaches() {
@@ -148,10 +190,7 @@ class CurriculumRepository(
         faseCache[cacheKey]?.let { return it }
         return withContext(Dispatchers.IO) {
             val relative = "${subject.lowercase()}/fase_${fase.lowercase()}.json"
-            val json = readContentJson(relative)
-            val parsed = requireNotNull(faseAdapter.fromJson(json)) {
-                "Gagal memuat kurikulum $relative"
-            }
+            val parsed = loadParsed(relative) { faseAdapter.fromJson(it) }
             faseCache[cacheKey] = parsed
             parsed
         }
@@ -216,8 +255,7 @@ class CurriculumRepository(
         itemsCache[cacheKey]?.let { return it }
         return withContext(Dispatchers.IO) {
             val relative = "${subject.lowercase()}/$itemsFile"
-            val json = readContentJson(relative)
-            val parsed = itemsAdapter.fromJson(json).orEmpty()
+            val parsed = loadParsed(relative) { itemsAdapter.fromJson(it)?.takeIf { l -> l.isNotEmpty() } }
             itemsCache[cacheKey] = parsed
             parsed
         }
@@ -231,10 +269,7 @@ class CurriculumRepository(
         readingCache[cacheKey]?.let { return it }
         return withContext(Dispatchers.IO) {
             val relative = "${subject.lowercase()}/$itemsFile"
-            val json = readContentJson(relative)
-            val parsed = requireNotNull(readingAdapter.fromJson(json)) {
-                "Gagal memuat bacaan $relative"
-            }
+            val parsed = loadParsed(relative) { readingAdapter.fromJson(it) }
             readingCache[cacheKey] = parsed
             parsed
         }
@@ -245,10 +280,7 @@ class CurriculumRepository(
         scenarioCache[cacheKey]?.let { return it }
         return withContext(Dispatchers.IO) {
             val relative = "${subject.lowercase()}/$itemsFile"
-            val json = readContentJson(relative)
-            val parsed = requireNotNull(scenarioAdapter.fromJson(json)) {
-                "Gagal memuat cerita skenario $relative"
-            }
+            val parsed = loadParsed(relative) { scenarioAdapter.fromJson(it) }
             scenarioCache[cacheKey] = parsed
             parsed
         }
@@ -259,10 +291,7 @@ class CurriculumRepository(
         createCache[cacheKey]?.let { return it }
         return withContext(Dispatchers.IO) {
             val relative = "${subject.lowercase()}/$itemsFile"
-            val json = readContentJson(relative)
-            val parsed = requireNotNull(createAdapter.fromJson(json)) {
-                "Gagal memuat panduan karya $relative"
-            }
+            val parsed = loadParsed(relative) { createAdapter.fromJson(it) }
             createCache[cacheKey] = parsed
             parsed
         }
@@ -299,8 +328,10 @@ class CurriculumRepository(
     ): Long {
         val cleanName = name.trim().ifBlank { "Anak Baru" }.take(24)
         val safeKelas = kelas.coerceIn(1, 6)
+        val takenKeys = dao.getChildProfilesOnce().map { it.cloudKey }.toSet()
         val newId = dao.upsertChildProfile(
             ChildProfileEntity(
+                cloudKey = CloudKeys.generate(takenKeys),
                 name = cleanName,
                 selectedKelas = safeKelas,
                 avatarColor = avatarColor
@@ -354,6 +385,52 @@ class CurriculumRepository(
         switchActiveChild(next.id)
         return true
     }
+
+    /** The profile as it will look after a reset, without touching local data. */
+    suspend fun previewResetChild(childId: Long): ChildProfileEntity? =
+        dao.getChildProfileOnce(childId)?.copy(selectedKelas = 0, totalStars = 0, totalStickers = 0)
+
+    // --- Reset coordination with cloud sync ---
+
+    private val resettingChildIds: MutableSet<Long> = ConcurrentHashMap.newKeySet()
+    private val syncPrefs by lazy {
+        context.getSharedPreferences(SYNC_PREFS, Context.MODE_PRIVATE)
+    }
+
+    /** Remote observers ignore this child's documents until [endRemoteReset]. */
+    fun beginRemoteReset(childId: Long) {
+        resettingChildIds.add(childId)
+    }
+
+    fun endRemoteReset(childId: Long) {
+        resettingChildIds.remove(childId)
+    }
+
+    fun pendingCloudResetChildIds(): Set<Long> =
+        syncPrefs.getStringSet(PENDING_RESET_KEY, emptySet()).orEmpty()
+            .mapNotNull { it.toLongOrNull() }.toSet()
+
+    @Synchronized
+    fun setCloudResetPending(childId: Long, pending: Boolean) {
+        val current = syncPrefs.getStringSet(PENDING_RESET_KEY, emptySet()).orEmpty().toMutableSet()
+        val changed = if (pending) current.add(childId.toString()) else current.remove(childId.toString())
+        if (changed) syncPrefs.edit().putStringSet(PENDING_RESET_KEY, current).apply()
+    }
+
+    /** Cloud keys (not local ids: the local row is gone) of children whose cloud delete is not done yet. */
+    fun pendingCloudDeleteKeys(): Set<Long> =
+        syncPrefs.getStringSet(PENDING_DELETE_KEY, emptySet()).orEmpty()
+            .mapNotNull { it.toLongOrNull() }.toSet()
+
+    @Synchronized
+    fun setCloudDeletePending(cloudKey: Long, pending: Boolean) {
+        val current = syncPrefs.getStringSet(PENDING_DELETE_KEY, emptySet()).orEmpty().toMutableSet()
+        val changed = if (pending) current.add(cloudKey.toString()) else current.remove(cloudKey.toString())
+        if (changed) syncPrefs.edit().putStringSet(PENDING_DELETE_KEY, current).apply()
+    }
+
+    private fun isChildSyncBlocked(childId: Long): Boolean =
+        childId in resettingChildIds || childId in pendingCloudResetChildIds()
 
     suspend fun resetChildProfile(childId: Long): ChildProfileEntity? {
         val current = dao.getChildProfileOnce(childId) ?: return null
@@ -589,11 +666,11 @@ class CurriculumRepository(
 
     suspend fun mergeRemoteHousehold(
         paiParentApproved: Boolean,
-        activeChildId: Long
+        activeChildKey: Long
     ) {
         val current = dao.getProfileOnce() ?: LearnerProfileEntity()
-        val hasChild = dao.getChildProfileOnce(activeChildId) != null
-        val targetActive = if (hasChild) activeChildId else current.activeChildId
+        val remoteActive = dao.getChildProfilesOnce().firstOrNull { it.cloudKey == activeChildKey }
+        val targetActive = remoteActive?.id ?: current.activeChildId
         val updated = current.copy(
             paiParentApproved = current.paiParentApproved || paiParentApproved,
             activeChildId = targetActive
@@ -603,19 +680,58 @@ class CurriculumRepository(
         }
     }
 
-    suspend fun mergeRemoteChildren(remoteChildren: List<com.example.data.cloud.CloudChildProfileDoc>) {
-        if (remoteChildren.isEmpty()) return
+    class RemoteMergeResult(val keyToLocalId: Map<Long, Long>, val importedLegacy: Boolean)
+
+    /** A device with no children, or only the untouched default "Anak 1" and no progress. */
+    private suspend fun isLocalBlank(children: List<ChildProfileEntity>): Boolean {
+        if (children.isEmpty()) return true
+        val only = children.singleOrNull() ?: return false
+        val untouched = only.name == "Anak 1" && only.selectedKelas == 0 &&
+            only.totalStars == 0 && only.totalStickers == 0
+        return untouched && dao.getAllTopicProgressOnce().isEmpty() &&
+            dao.getAllSkillMasteryOnce().isEmpty()
+    }
+
+    /**
+     * Merges one consistent cloud snapshot. Children are matched by cloudKey only; progress and
+     * mastery follow the same key mapping, so different keys never end up in one local child.
+     */
+    suspend fun mergeRemoteSnapshot(
+        children: List<CloudChildProfileDoc>,
+        progress: List<CloudTopicProgressDoc>,
+        mastery: List<CloudSkillMasteryDoc>
+    ): RemoteMergeResult {
+        val removed = pendingCloudDeleteKeys()
+        val result = mergeRemoteChildren(CloudKeys.withoutKeys(children, removed) { it.localId })
+        mergeRemoteProgress(CloudKeys.withoutKeys(progress, removed) { it.childId }, result.keyToLocalId)
+        mergeRemoteMastery(CloudKeys.withoutKeys(mastery, removed) { it.childId }, result.keyToLocalId)
+        return result
+    }
+
+    suspend fun mergeRemoteChildren(remoteChildren: List<CloudChildProfileDoc>): RemoteMergeResult {
+        val local = dao.getChildProfilesOnce()
+        val plan = CloudKeys.planPull(
+            remoteKeys = remoteChildren.map { it.localId },
+            local = local.map { CloudKeys.ChildRef(it.id, it.cloudKey) },
+            localIsBlank = isLocalBlank(local)
+        )
+        if (plan.mode == CloudKeys.ImportMode.NONE) return RemoteMergeResult(emptyMap(), false)
+        dropPlaceholderIfReplaced(local, plan)
+        val keyToLocalId = plan.existing.toMutableMap()
         for (remote in remoteChildren) {
-            val localId = remote.localId
-            if (localId <= 0L) continue
-            val existing = dao.getChildProfileOnce(localId)
+            val remoteKey = remote.localId
+            val existingId = keyToLocalId[remoteKey]
+            val existing = existingId?.let { dao.getChildProfileOnce(it) }
+            val newKey = plan.legacyToNewKey[remoteKey]
+            if (existing == null && remoteKey !in plan.toCreate && newKey == null) continue
+            if (existing != null && isChildSyncBlocked(existing.id)) continue
             val remoteKelas = remote.selectedKelas.toInt().coerceIn(0, 6)
             val remoteStars = remote.totalStars.toInt().coerceAtLeast(0)
             val remoteStickers = remote.totalStickers.toInt().coerceAtLeast(0)
             val merged = if (existing == null) {
                 ChildProfileEntity(
-                    id = localId,
-                    name = remote.name.ifBlank { "Anak $localId" },
+                    cloudKey = newKey ?: remoteKey,
+                    name = remote.name.ifBlank { "Anak" },
                     selectedKelas = remoteKelas,
                     avatarColor = remote.avatarColor.ifBlank { "mint" },
                     totalStars = remoteStars,
@@ -631,9 +747,24 @@ class CurriculumRepository(
                 )
             }
             if (merged != existing) {
-                dao.upsertChildProfile(merged)
+                val id = dao.upsertChildProfile(merged)
+                if (existing == null) keyToLocalId[remoteKey] = id
             }
         }
+        fixHouseholdActiveChild()
+        return RemoteMergeResult(keyToLocalId, plan.mode == CloudKeys.ImportMode.LEGACY)
+    }
+
+    private suspend fun dropPlaceholderIfReplaced(
+        local: List<ChildProfileEntity>,
+        plan: CloudKeys.PullPlan
+    ) {
+        val placeholder = local.singleOrNull() ?: return
+        if (!isLocalBlank(local) || placeholder.id in plan.existing.values) return
+        dao.deleteChildProfile(placeholder.id)
+    }
+
+    private suspend fun fixHouseholdActiveChild() {
         val household = dao.getProfileOnce() ?: LearnerProfileEntity()
         val active = dao.getChildProfileOnce(household.activeChildId)
             ?: dao.getChildProfilesOnce().firstOrNull()
@@ -650,18 +781,22 @@ class CurriculumRepository(
         }
     }
 
-    suspend fun mergeRemoteProgress(remoteList: List<com.example.data.cloud.CloudTopicProgressDoc>) {
-        if (remoteList.isEmpty()) return
+    suspend fun mergeRemoteProgress(
+        remoteList: List<CloudTopicProgressDoc>,
+        keyToLocalId: Map<Long, Long>
+    ) {
         for (remote in remoteList) {
-            if (remote.childId <= 0L || remote.topicId.isBlank()) continue
-            val existing = dao.getTopicProgressOnce(remote.childId, remote.topicId)
+            val childId = keyToLocalId[remote.childId] ?: continue
+            if (remote.topicId.isBlank()) continue
+            if (isChildSyncBlocked(childId)) continue
+            val existing = dao.getTopicProgressOnce(childId, remote.topicId)
             val remoteBest = remote.bestScore.toInt().coerceAtLeast(0)
             val remoteTotal = remote.totalQuestions.toInt().coerceAtLeast(0)
             val remoteStars = remote.starsEarned.toInt().coerceIn(0, 3)
             val remoteCompleted = remote.completedCount.toInt().coerceAtLeast(0)
             val merged = if (existing == null) {
                 TopicProgressEntity(
-                    childId = remote.childId,
+                    childId = childId,
                     topicId = remote.topicId,
                     subject = remote.subject.ifBlank { "matematika" },
                     fase = remote.fase.ifBlank { "A" },
@@ -689,18 +824,22 @@ class CurriculumRepository(
         }
     }
 
-    suspend fun mergeRemoteMastery(remoteList: List<com.example.data.cloud.CloudSkillMasteryDoc>) {
-        if (remoteList.isEmpty()) return
+    suspend fun mergeRemoteMastery(
+        remoteList: List<CloudSkillMasteryDoc>,
+        keyToLocalId: Map<Long, Long>
+    ) {
         for (remote in remoteList) {
-            if (remote.childId <= 0L || remote.skillId.isBlank()) continue
-            val existing = dao.getSkillMasteryOnce(remote.childId, remote.skillId)
+            val childId = keyToLocalId[remote.childId] ?: continue
+            if (remote.skillId.isBlank()) continue
+            if (isChildSyncBlocked(childId)) continue
+            val existing = dao.getSkillMasteryOnce(childId, remote.skillId)
             val remoteAttempts = remote.totalAttempts.toInt().coerceAtLeast(0)
             val remoteCorrect = remote.correctAttempts.toInt().coerceAtLeast(0)
             val remotePercent = remote.masteryPercent.toInt().coerceIn(0, 100)
             val remoteBox = remote.reviewBox.toInt().coerceIn(0, 5)
             val merged = if (existing == null) {
                 SkillMasteryEntity(
-                    childId = remote.childId,
+                    childId = childId,
                     skillId = remote.skillId,
                     subject = remote.subject.ifBlank { "matematika" },
                     fase = remote.fase.ifBlank { "A" },

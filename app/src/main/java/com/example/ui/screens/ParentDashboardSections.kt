@@ -155,14 +155,14 @@ internal fun ParentSummaryMetricsCard(
                 MetricCell(
                     icon = Icons.Rounded.Star,
                     iconBg = PastelButter,
-                    value = "$totalStars ★ • $totalStickers",
-                    label = "Bintang & Stiker",
+                    value = "$totalStars ★",
+                    label = "Bintang • $totalStickers Stiker",
                     modifier = Modifier.weight(1f)
                 )
                 MetricCell(
                     icon = Icons.Rounded.Palette,
                     iconBg = PastelLilac,
-                    value = "$portfolioCount karya",
+                    value = "$portfolioCount",
                     label = "Karya Seni",
                     modifier = Modifier.weight(1f)
                 )
@@ -179,14 +179,13 @@ private fun MetricCell(
     label: String,
     modifier: Modifier = Modifier
 ) {
-    Row(
+    Column(
         modifier = modifier,
-        verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(10.dp)
+        verticalArrangement = Arrangement.spacedBy(4.dp)
     ) {
         Box(
             modifier = Modifier
-                .size(38.dp)
+                .size(36.dp)
                 .background(iconBg, CircleShape)
                 .border(1.5.dp, InkPurple, CircleShape),
             contentAlignment = Alignment.Center
@@ -198,22 +197,21 @@ private fun MetricCell(
                 modifier = Modifier.size(20.dp)
             )
         }
-        Column {
-            Text(
-                text = value,
-                style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
-                color = InkPurple,
-                maxLines = 1,
-                overflow = TextOverflow.Ellipsis
-            )
-            Text(
-                text = label,
-                style = MaterialTheme.typography.labelSmall,
-                color = InkPurpleMuted,
-                maxLines = 1,
-                overflow = TextOverflow.Ellipsis
-            )
-        }
+        // headlineMedium is 24sp: stat numbers stay readable from a tablet on the table.
+        Text(
+            text = value,
+            style = MaterialTheme.typography.headlineMedium.copy(fontWeight = FontWeight.ExtraBold),
+            color = InkPurple,
+            maxLines = 1,
+            softWrap = false
+        )
+        Text(
+            text = label,
+            style = MaterialTheme.typography.labelMedium,
+            color = InkPurpleMuted,
+            maxLines = 2,
+            overflow = TextOverflow.Ellipsis
+        )
     }
 }
 
@@ -787,7 +785,7 @@ internal fun CpProgressSection(
                             Text(
                                 text = "${summary.averageMasteryPercent}%",
                                 style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                                color = KomoGreen
+                                color = InkPurple
                             )
                         }
                     }
@@ -821,7 +819,9 @@ private fun FilterPill(
     testTag: String
 ) {
     Box(
+        contentAlignment = Alignment.Center,
         modifier = Modifier
+            .heightIn(min = HahoTokens.TouchTargetMin)
             .clip(RoundedCornerShape(HahoTokens.RadiusPill))
             .background(if (selected) selectedColor else SurfaceWhite)
             .border(
@@ -1014,7 +1014,7 @@ internal fun UpcomingAndPaiSection(
                         text = if (paiParentApproved) "Sembunyikan PAI dari Anak" else "Setujui & Tampilkan PAI",
                         onClick = { onTogglePaiApproved(!paiParentApproved) },
                         fillColor = if (paiParentApproved) PastelPeach else KomoGreen,
-                        textColor = if (paiParentApproved) InkPurple else SurfaceWhite,
+                        textColor = InkPurple,
                         shadowSize = 2.dp,
                         modifier = Modifier
                             .fillMaxWidth()

@@ -8,7 +8,7 @@ Never invent a learning objective without a source reference.
 
 ## Structure
 SD phases: A = kelas 1–2, B = 3–4, C = 5–6.
-`content/<subject>/<fase>.json`:
+`app/src/main/assets/content/<subject>/<fase>.json` (items in `items/<topic>.json` next to it):
 ```json
 {
   "subject": "matematika",

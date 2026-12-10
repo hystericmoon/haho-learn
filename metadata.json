@@ -1,6 +1,0 @@
-{
-  "name": "Haho Learn",
-  "description": "Aplikasi belajar offline Kurikulum Merdeka untuk anak SD Indonesia dengan gaya Ransel Stiker.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}

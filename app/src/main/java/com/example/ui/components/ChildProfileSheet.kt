@@ -276,11 +276,11 @@ fun ChildProfileDialog(
                                     shadowSize = if (picked) HahoTokens.ShadowSmall else 1.dp,
                                     contentPadding = PaddingValues(0.dp),
                                     onClick = { newColor = key },
-                                    modifier = Modifier.size(38.dp)
+                                    modifier = Modifier.size(HahoTokens.TouchTargetMin + HahoTokens.ShadowSmall)
                                 ) {
                                     if (picked) {
                                         Box(
-                                            modifier = Modifier.size(38.dp),
+                                            modifier = Modifier.size(HahoTokens.TouchTargetMin),
                                             contentAlignment = Alignment.Center
                                         ) {
                                             Icon(

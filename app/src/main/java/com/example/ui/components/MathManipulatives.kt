@@ -33,6 +33,7 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import com.example.data.model.MathVisual
 import com.example.ui.theme.HahoTokens
 import com.example.ui.theme.InkPurple
@@ -59,7 +60,10 @@ import kotlin.math.sin
 @Composable
 fun MathVisualCard(
     visual: MathVisual,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    revealAnswer: Boolean = false,
+    /** 1f = phone size. Tablet layouts pass ~2f so the visual fills the card. */
+    scale: Float = 1f
 ) {
     Box(
         modifier = modifier
@@ -70,27 +74,32 @@ fun MathVisualCard(
         contentAlignment = Alignment.Center
     ) {
         when (visual.kind) {
-            "base_ten" -> BaseTenBlocksVisual(value = visual.value ?: 0)
+            "base_ten" -> BaseTenBlocksVisual(value = visual.value ?: 0, revealCounts = revealAnswer, scale = scale)
             "fraction_bar" -> FractionBarVisual(
                 numerator = visual.numerator ?: 1,
                 denominator = (visual.denominator ?: 2).coerceAtLeast(1),
                 secondNumerator = visual.secondNumerator,
-                secondDenominator = visual.secondDenominator
+                secondDenominator = visual.secondDenominator,
+                scale = scale
             )
             "number_line" -> NumberLineVisual(
                 start = visual.start ?: 0,
                 end = visual.end ?: 10,
                 mark = visual.mark ?: 0,
-                jump = visual.jump
+                jump = visual.jump,
+                revealJump = revealAnswer,
+                scale = scale
             )
             "clock" -> AnalogClockVisual(
                 hour = visual.hour ?: 12,
-                minute = visual.minute ?: 0
+                minute = visual.minute ?: 0,
+                scale = scale
             )
-            "coins" -> IndonesianCoinsVisual(values = visual.values.orEmpty())
+            "coins" -> IndonesianCoinsVisual(values = visual.values.orEmpty(), scale = scale)
             "bar_chart" -> SimpleBarChartVisual(
                 labels = visual.labels.orEmpty(),
-                counts = visual.counts.orEmpty()
+                counts = visual.counts.orEmpty(),
+                scale = scale
             )
         }
     }
@@ -100,7 +109,9 @@ fun MathVisualCard(
 @Composable
 fun BaseTenBlocksVisual(
     value: Int,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    revealCounts: Boolean = false,
+    scale: Float = 1f
 ) {
     val safeVal = value.coerceIn(0, 599)
     val hundreds = safeVal / 100
@@ -110,17 +121,23 @@ fun BaseTenBlocksVisual(
     Column(
         modifier = modifier
             .fillMaxWidth()
-            .semantics { contentDescription = "Balok nilai tempat: $hundreds ratusan, $tens puluhan, $ones satuan" },
+            .semantics {
+                contentDescription = if (revealCounts) {
+                    "Balok nilai tempat: $hundreds ratusan, $tens puluhan, $ones satuan"
+                } else {
+                    "Balok nilai tempat: ratusan, puluhan, dan satuan"
+                }
+            },
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.spacedBy(8.dp)
     ) {
         FlowRow(
-            horizontalArrangement = Arrangement.spacedBy(12.dp),
-            verticalArrangement = Arrangement.spacedBy(8.dp)
+            horizontalArrangement = Arrangement.spacedBy((12 * scale).dp),
+            verticalArrangement = Arrangement.spacedBy((8 * scale).dp)
         ) {
             // Hundreds flats (Lilac)
             repeat(hundreds) {
-                Canvas(modifier = Modifier.size(54.dp)) {
+                Canvas(modifier = Modifier.size((54 * scale).dp)) {
                     drawRoundRect(PastelLilac, cornerRadius = CornerRadius(6f, 6f))
                     val step = size.width / 5f
                     for (i in 1..4) {
@@ -135,7 +152,7 @@ fun BaseTenBlocksVisual(
             if (tens > 0) {
                 Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                     repeat(tens) {
-                        Canvas(modifier = Modifier.width(13.dp).height(54.dp)) {
+                        Canvas(modifier = Modifier.width((13 * scale).dp).height((54 * scale).dp)) {
                             drawRoundRect(PastelSky, cornerRadius = CornerRadius(4f, 4f))
                             val step = size.height / 5f
                             for (i in 1..4) {
@@ -153,11 +170,11 @@ fun BaseTenBlocksVisual(
                     val topRow = ones.coerceAtMost(5)
                     val bottomRow = (ones - 5).coerceAtLeast(0)
                     Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-                        repeat(topRow) { UnitCube() }
+                        repeat(topRow) { UnitCube(scale) }
                     }
                     if (bottomRow > 0) {
                         Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
-                            repeat(bottomRow) { UnitCube() }
+                            repeat(bottomRow) { UnitCube(scale) }
                         }
                     }
                 }
@@ -165,33 +182,38 @@ fun BaseTenBlocksVisual(
         }
 
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-            if (hundreds > 0) LegendChip(color = PastelLilac, label = "$hundreds ratusan")
-            if (tens > 0) LegendChip(color = PastelSky, label = "$tens puluhan")
-            if (ones > 0) LegendChip(color = PastelPeach, label = "$ones satuan")
+            if (hundreds > 0) LegendChip(color = PastelLilac, label = if (revealCounts) "$hundreds ratusan" else "ratusan", scale = scale)
+            if (tens > 0) LegendChip(color = PastelSky, label = if (revealCounts) "$tens puluhan" else "puluhan", scale = scale)
+            if (ones > 0) LegendChip(color = PastelPeach, label = if (revealCounts) "$ones satuan" else "satuan", scale = scale)
         }
     }
 }
 
 @Composable
-private fun UnitCube() {
+private fun UnitCube(scale: Float) {
     Box(
         modifier = Modifier
-            .size(16.dp)
+            .size((16 * scale).dp)
             .background(PastelPeach, RoundedCornerShape(4.dp))
             .border(2.dp, InkPurple, RoundedCornerShape(4.dp))
     )
 }
 
 @Composable
-private fun LegendChip(color: Color, label: String) {
+private fun LegendChip(color: Color, label: String, scale: Float = 1f) {
     Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(4.dp)) {
         Box(
             modifier = Modifier
-                .size(10.dp)
+                .size((10 * scale).dp)
                 .background(color, CircleShape)
                 .border(1.5.dp, InkPurple, CircleShape)
         )
-        Text(text = label, style = MaterialTheme.typography.labelSmall, color = InkPurple)
+        Text(
+            text = label,
+            style = if (scale > 1f) MaterialTheme.typography.labelLarge.copy(fontSize = 16.sp, lineHeight = 22.sp)
+            else MaterialTheme.typography.labelSmall,
+            color = InkPurple
+        )
     }
 }
 
@@ -201,7 +223,8 @@ fun FractionBarVisual(
     denominator: Int,
     secondNumerator: Int? = null,
     secondDenominator: Int? = null,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    scale: Float = 1f
 ) {
     Column(
         modifier = modifier
@@ -210,21 +233,21 @@ fun FractionBarVisual(
         verticalArrangement = Arrangement.spacedBy(8.dp),
         horizontalAlignment = Alignment.CenterHorizontally
     ) {
-        SingleFractionBar(numerator = numerator, denominator = denominator, fillColor = PastelMint)
+        SingleFractionBar(numerator = numerator, denominator = denominator, fillColor = PastelMint, scale = scale)
         if (secondNumerator != null && secondDenominator != null && secondDenominator > 0) {
-            SingleFractionBar(numerator = secondNumerator, denominator = secondDenominator, fillColor = PastelPeach)
+            SingleFractionBar(numerator = secondNumerator, denominator = secondDenominator, fillColor = PastelPeach, scale = scale)
         }
     }
 }
 
 @Composable
-private fun SingleFractionBar(numerator: Int, denominator: Int, fillColor: Color) {
+private fun SingleFractionBar(numerator: Int, denominator: Int, fillColor: Color, scale: Float = 1f) {
     val safeDen = denominator.coerceIn(1, 12)
     val safeNum = numerator.coerceIn(0, safeDen)
     Canvas(
         modifier = Modifier
             .fillMaxWidth(0.86f)
-            .height(34.dp)
+            .height((34 * scale).dp)
     ) {
         val segWidth = size.width / safeDen
         drawRoundRect(SurfaceWhite, cornerRadius = CornerRadius(12f, 12f))
@@ -257,10 +280,14 @@ fun NumberLineVisual(
     end: Int,
     mark: Int,
     jump: Int? = null,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    revealJump: Boolean = false,
+    scale: Float = 1f
 ) {
     val safeEnd = if (end > start) end else start + 10
     val totalSteps = (safeEnd - start).coerceAtLeast(1)
+    val labelStyle = if (scale > 1f) MaterialTheme.typography.labelLarge.copy(fontSize = 16.sp, lineHeight = 22.sp)
+    else MaterialTheme.typography.labelMedium
 
     Column(
         modifier = modifier
@@ -271,7 +298,7 @@ fun NumberLineVisual(
         Canvas(
             modifier = Modifier
                 .fillMaxWidth()
-                .height(64.dp)
+                .height((64 * scale).dp)
                 .padding(horizontal = 12.dp)
         ) {
             val yLine = size.height * 0.68f
@@ -308,7 +335,7 @@ fun NumberLineVisual(
             drawCircle(color = InkPurple, radius = 9f, center = Offset(markX, yLine), style = Stroke(3f))
 
             // Jump arc if provided
-            if (jump != null && jump != 0) {
+            if (revealJump && jump != null && jump != 0) {
                 val targetIdx = (mark + jump - start).coerceIn(0, totalSteps)
                 val targetX = padX + targetIdx * stepPx
                 val midX = (markX + targetX) / 2f
@@ -329,18 +356,18 @@ fun NumberLineVisual(
                 .padding(horizontal = 14.dp),
             horizontalArrangement = Arrangement.SpaceBetween
         ) {
-            Text(text = "$start", style = MaterialTheme.typography.labelMedium, color = InkPurple)
+            Text(text = "$start", style = labelStyle, color = InkPurple)
             if (jump != null) {
                 val sign = if (jump > 0) "+$jump" else "$jump"
                 Text(
-                    text = "Mulai $mark ($sign)",
-                    style = MaterialTheme.typography.labelMedium,
-                    color = if (jump > 0) KomoGreen else KomoOrange
+                    text = if (revealJump) "Mulai $mark ($sign)" else "Mulai $mark",
+                    style = labelStyle,
+                    color = InkPurple
                 )
             } else {
-                Text(text = "Titik: $mark", style = MaterialTheme.typography.labelMedium, color = InkPurple)
+                Text(text = "Titik: $mark", style = labelStyle, color = InkPurple)
             }
-            Text(text = "$safeEnd", style = MaterialTheme.typography.labelMedium, color = InkPurple)
+            Text(text = "$safeEnd", style = labelStyle, color = InkPurple)
         }
     }
 }
@@ -349,14 +376,17 @@ fun NumberLineVisual(
 fun AnalogClockVisual(
     hour: Int,
     minute: Int,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    scale: Float = 1f
 ) {
+    val clockLabel = if (scale > 1f) MaterialTheme.typography.labelLarge.copy(fontSize = 16.sp, lineHeight = 22.sp)
+    else MaterialTheme.typography.labelMedium
     Row(
         modifier = modifier.semantics { contentDescription = "Jam analog pukul $hour lewat $minute menit" },
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(16.dp)
     ) {
-        Canvas(modifier = Modifier.size(92.dp)) {
+        Canvas(modifier = Modifier.size((92 * scale).dp)) {
             val radius = size.minDimension / 2f - 4f
             val center = Offset(size.width / 2f, size.height / 2f)
 
@@ -417,12 +447,12 @@ fun AnalogClockVisual(
         Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
             Text(
                 text = "Jarum pendek (oranye): jam",
-                style = MaterialTheme.typography.labelMedium,
-                color = KomoOrange
+                style = clockLabel,
+                color = InkPurple
             )
             Text(
                 text = "Jarum panjang (ungu): menit",
-                style = MaterialTheme.typography.labelMedium,
+                style = clockLabel,
                 color = InkPurple
             )
         }
@@ -433,7 +463,8 @@ fun AnalogClockVisual(
 @Composable
 fun IndonesianCoinsVisual(
     values: List<Int>,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    scale: Float = 1f
 ) {
     FlowRow(
         modifier = modifier.semantics { contentDescription = "Koin uang Rupiah" },
@@ -466,7 +497,7 @@ fun IndonesianCoinsVisual(
             } else {
                 Box(
                     modifier = Modifier
-                        .size(56.dp)
+                        .size((56 * scale).dp)
                         .background(bg, CircleShape)
                         .border(2.5.dp, InkPurple, CircleShape),
                     contentAlignment = Alignment.Center
@@ -486,7 +517,8 @@ fun IndonesianCoinsVisual(
 fun SimpleBarChartVisual(
     labels: List<String>,
     counts: List<Int>,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    scale: Float = 1f
 ) {
     val maxVal = (counts.maxOrNull() ?: 1).coerceAtLeast(1)
     val palette = listOf(PastelSky, PastelMint, PastelPeach, PastelPink, PastelLilac)
@@ -494,7 +526,7 @@ fun SimpleBarChartVisual(
     Row(
         modifier = modifier
             .fillMaxWidth()
-            .height(92.dp)
+            .height((92 * scale).dp)
             .padding(horizontal = 8.dp),
         horizontalArrangement = Arrangement.SpaceEvenly,
         verticalAlignment = Alignment.Bottom
@@ -513,15 +545,16 @@ fun SimpleBarChartVisual(
                 Spacer(Modifier.height(2.dp))
                 Box(
                     modifier = Modifier
-                        .width(34.dp)
-                        .height((48 * ratio).dp)
+                        .width((34 * scale).dp)
+                        .height((48 * scale * ratio).dp)
                         .background(palette[idx % palette.size], RoundedCornerShape(topStart = 8.dp, topEnd = 8.dp))
                         .border(2.dp, InkPurple, RoundedCornerShape(topStart = 8.dp, topEnd = 8.dp))
                 )
                 Spacer(Modifier.height(3.dp))
                 Text(
                     text = label,
-                    style = MaterialTheme.typography.labelSmall,
+                    style = if (scale > 1f) MaterialTheme.typography.labelLarge.copy(fontSize = 16.sp, lineHeight = 22.sp)
+                    else MaterialTheme.typography.labelSmall,
                     color = InkPurpleMuted
                 )
             }

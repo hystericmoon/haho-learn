@@ -277,3 +277,81 @@ test("Cross-user isolation: Bob cannot read, list, or write Alice's family data"
       .update({ name: "Hijacked", updatedAt: new Date(Date.now() - 1000) })
   );
 });
+
+test("Per-child random cloud key (up to 1000000) is valid in household, child, progress and mastery docs", async () => {
+  const aliceDb = testEnv.authenticatedContext(ALICE_UID).firestore();
+  const created = new Date(Date.now() - 5000);
+  const key = 1000000;
+  const user = aliceDb.collection("users").doc(ALICE_UID);
+
+  await assertSucceeds(
+    user.set({
+      userId: ALICE_UID,
+      paiParentApproved: false,
+      activeChildId: key,
+      createdAt: created,
+      updatedAt: created,
+    })
+  );
+  await assertSucceeds(
+    user.collection("children").doc(`child_${key}`).set({
+      userId: ALICE_UID,
+      localId: key,
+      name: "Budi",
+      selectedKelas: 3,
+      avatarColor: "sky",
+      totalStars: 5,
+      totalStickers: 1,
+      createdAt: created,
+      updatedAt: created,
+    })
+  );
+  await assertSucceeds(
+    user.collection("progress").doc(`c${key}_topic_1`).set({
+      userId: ALICE_UID,
+      childId: key,
+      topicId: "topic_1",
+      subject: "matematika",
+      fase: "A",
+      elementId: "bilangan",
+      bestScore: 4,
+      totalQuestions: 5,
+      starsEarned: 2,
+      completedCount: 1,
+      lastPlayedAt: 1700000000000,
+      createdAt: created,
+      updatedAt: created,
+    })
+  );
+  await assertSucceeds(
+    user.collection("mastery").doc(`c${key}_skill_1`).set({
+      userId: ALICE_UID,
+      childId: key,
+      skillId: "skill_1",
+      subject: "matematika",
+      fase: "A",
+      totalAttempts: 5,
+      correctAttempts: 4,
+      masteryPercent: 80,
+      lastPracticedAt: 1700000000000,
+      reviewBox: 1,
+      nextReviewAt: 1700000000000,
+      createdAt: created,
+      updatedAt: created,
+    })
+  );
+  // One above the rules' upper bound is rejected.
+  await assertFails(
+    user.collection("children").doc("child_1000001").set({
+      userId: ALICE_UID,
+      localId: 1000001,
+      name: "Over",
+      selectedKelas: 1,
+      avatarColor: "mint",
+      totalStars: 0,
+      totalStickers: 0,
+      createdAt: created,
+      updatedAt: created,
+    })
+  );
+});

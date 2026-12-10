@@ -9,6 +9,7 @@ import com.example.audio.TtsVoiceOption
 import com.example.data.AdventureChapter
 import com.example.data.AdventureEngine
 import com.example.data.AdventureStop
+import com.example.data.AnswerNormalizer
 import com.example.data.CurriculumRepository
 import com.example.data.DynamicQuestionEngine
 import com.example.data.NusantaraSticker
@@ -17,9 +18,13 @@ import com.example.data.PhonicsEngine
 import com.example.data.PhonicsMode
 import com.example.data.SpacedRepetitionScheduler
 import com.example.data.SubjectKey
+import com.example.data.cloud.CloudChildProfileDoc
+import com.example.data.cloud.CloudSkillMasteryDoc
 import com.example.data.cloud.CloudSyncRepository
+import com.example.data.cloud.CloudTopicProgressDoc
 import com.example.data.cloud.CloudSyncStatus
 import com.example.data.local.ChildProfileEntity
+import com.example.data.local.PinSecurity
 import com.example.data.local.LearnerProfileEntity
 import com.example.data.local.PortfolioEntryEntity
 import com.example.data.local.SkillMasteryEntity
@@ -40,6 +45,9 @@ import com.google.firebase.firestore.FirebaseFirestoreException
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.Job
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.withContext
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
@@ -48,6 +56,8 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.flatMapLatest
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
 
 enum class AppScreen {
     LOADING,
@@ -92,6 +102,7 @@ data class ParentUiState(
     val pinInput: String = "",
     val pendingNewPin: String = "",
     val pinError: String? = null,
+    val pinLockRemainingSeconds: Int = 0,
     val recoveryPrompt: String = "17 × 6 = ?",
     val recoveryExpected: String = "102",
     val cpElementSummaries: List<CpElementSummary> = emptyList(),
@@ -253,6 +264,10 @@ data class CreateReflectUiState(
     val earnedSticker: NusantaraSticker? = null
 )
 
+private const val PIN_FAILED_KEY = "pin_failed_attempts"
+private const val PIN_LOCKED_UNTIL_KEY = "pin_locked_until"
+private const val TOPIC_UNAVAILABLE_NOTICE = "Materi ini belum bisa dibuka. Coba materi lain dulu, ya."
+
 @OptIn(ExperimentalCoroutinesApi::class)
 class HahoViewModel(
     val repository: CurriculumRepository,
@@ -324,8 +339,9 @@ class HahoViewModel(
         _homeState.update { it.copy(activeVoiceLabel = speaker.getActiveVoiceLabel()) }
         viewModelScope.launch {
             repository.ensureDefaultChildProfile()
+            retryPendingCloudResets()
+            retryPendingCloudDeletes()
             startCloudSyncObservers()
-            syncAllToCloudNow()
         }
         viewModelScope.launch {
             combine(
@@ -568,69 +584,128 @@ class HahoViewModel(
             val firestoreError = generateSequence(error) { it.cause }
                 .filterIsInstance<FirebaseFirestoreException>()
                 .firstOrNull()
-            if (firestoreError == null && error is CancellationException) throw error
             val root = firestoreError ?: error
             Log.w("HahoSync", "Cloud sync observer error ($streamName)", root)
             _homeState.update {
                 it.copy(
                     cloudSyncStatus = CloudSyncStatus.Error(
-                        root.localizedMessage ?: "Sinkronisasi tertunda karena tidak ada sambungan internet."
+                        "Sinkronisasi tertunda. Aplikasi akan mencoba lagi otomatis. Catatan belajar tetap aman di perangkat ini."
                     )
                 )
             }
         }
 
-        cloudSyncJobs += viewModelScope.launch {
-            syncRepo.observeHousehold(currentUserId)
-                .catch { handleStreamError("household", it) }
-                .collect { remote ->
-                    if (remote != null) {
-                        repository.mergeRemoteHousehold(
-                            paiParentApproved = remote.paiParentApproved,
-                            activeChildId = remote.activeChildId
-                        )
-                        _homeState.update {
-                            it.copy(cloudSyncStatus = CloudSyncStatus.Synced(System.currentTimeMillis()))
+        // A snapshot listener ends for good after an error, so re-subscribe with backoff
+        // (2s, 4s, 8s ... max 60s) for as long as the ViewModel is alive.
+        fun <T> observeWithRetry(
+            streamName: String,
+            flowFactory: () -> kotlinx.coroutines.flow.Flow<T>,
+            onValue: suspend (T) -> Unit
+        ) {
+            cloudSyncJobs += viewModelScope.launch {
+                var backoffMs = 2_000L
+                while (true) {
+                    try {
+                        flowFactory().collect { value ->
+                            backoffMs = 2_000L
+                            onValue(value)
+                            _homeState.update {
+                                it.copy(cloudSyncStatus = CloudSyncStatus.Synced(System.currentTimeMillis()))
+                            }
                         }
+                        return@launch
+                    } catch (e: CancellationException) {
+                        throw e
+                    } catch (e: Throwable) {
+                        handleStreamError(streamName, e)
                     }
+                    delay(backoffMs)
+                    backoffMs = (backoffMs * 2).coerceAtMost(60_000L)
                 }
+            }
         }
 
-        cloudSyncJobs += viewModelScope.launch {
-            syncRepo.observeChildren(currentUserId)
-                .catch { handleStreamError("children", it) }
-                .collect { remoteChildren ->
-                    repository.mergeRemoteChildren(remoteChildren)
-                    _homeState.update {
-                        it.copy(cloudSyncStatus = CloudSyncStatus.Synced(System.currentTimeMillis()))
-                    }
-                }
+        observeWithRetry("household", { syncRepo.observeHousehold(currentUserId) }) { remote ->
+            if (remote != null) {
+                repository.mergeRemoteHousehold(
+                    paiParentApproved = remote.paiParentApproved,
+                    activeChildKey = remote.activeChildId
+                )
+            }
         }
-
-        cloudSyncJobs += viewModelScope.launch {
-            syncRepo.observeProgress(currentUserId)
-                .catch { handleStreamError("progress", it) }
-                .collect { remoteProgress ->
-                    repository.mergeRemoteProgress(remoteProgress)
-                    _homeState.update {
-                        it.copy(cloudSyncStatus = CloudSyncStatus.Synced(System.currentTimeMillis()))
-                    }
-                }
+        observeWithRetry("children", { syncRepo.observeChildren(currentUserId) }) { remoteChildren ->
+            remoteSnapshot.children = remoteChildren
+            mergeRemoteSnapshotIfReady()
         }
+        observeWithRetry("progress", { syncRepo.observeProgress(currentUserId) }) { remoteProgress ->
+            remoteSnapshot.progress = remoteProgress
+            mergeRemoteSnapshotIfReady()
+        }
+        observeWithRetry("mastery", { syncRepo.observeMastery(currentUserId) }) { remoteMastery ->
+            remoteSnapshot.mastery = remoteMastery
+            mergeRemoteSnapshotIfReady()
+        }
+    }
 
-        cloudSyncJobs += viewModelScope.launch {
-            syncRepo.observeMastery(currentUserId)
-                .catch { handleStreamError("mastery", it) }
-                .collect { remoteMastery ->
-                    repository.mergeRemoteMastery(remoteMastery)
-                    _homeState.update {
-                        it.copy(cloudSyncStatus = CloudSyncStatus.Synced(System.currentTimeMillis()))
-                    }
-                }
+    private suspend fun retryPendingCloudResets() {
+        val syncRepo = cloudSyncRepository ?: return
+        if (currentUserId.isBlank()) return
+        for (childId in repository.pendingCloudResetChildIds()) {
+            val child = repository.getChildProfileOnce(childId)
+            if (child == null) {
+                repository.setCloudResetPending(childId, false)
+                continue
+            }
+            if (syncRepo.resetChildProgressCloud(currentUserId, child).isSuccess) {
+                repository.setCloudResetPending(childId, false)
+            }
+        }
+    }
+
+    private suspend fun retryPendingCloudDeletes() {
+        val syncRepo = cloudSyncRepository ?: return
+        if (currentUserId.isBlank()) return
+        for (cloudKey in repository.pendingCloudDeleteKeys()) {
+            if (syncRepo.deleteChildProfileCloud(currentUserId, cloudKey).isSuccess) {
+                repository.setCloudDeletePending(cloudKey, false)
+            }
+        }
+    }
+
+    private class RemoteSnapshot {
+        var children: List<CloudChildProfileDoc>? = null
+        var progress: List<CloudTopicProgressDoc>? = null
+        var mastery: List<CloudSkillMasteryDoc>? = null
+        var pushedAfterFirstMerge = false
+    }
+
+    private var remoteSnapshot = RemoteSnapshot()
+    private val remoteMergeMutex = Mutex()
+
+    /**
+     * Children, progress and mastery are merged together (children first) so progress can be
+     * mapped through the children's cloud keys. After the first merge, local data is pushed
+     * under the per-child cloud keys (also covers legacy import and upgraded devices).
+     */
+    private suspend fun mergeRemoteSnapshotIfReady() {
+        remoteMergeMutex.withLock {
+            val snap = remoteSnapshot
+            val children = snap.children ?: return
+            val progress = snap.progress ?: return
+            val mastery = snap.mastery ?: return
+            val result = repository.mergeRemoteSnapshot(children, progress, mastery)
+            _homeState.update {
+                it.copy(cloudSyncStatus = CloudSyncStatus.Synced(System.currentTimeMillis()))
+            }
+            if (!snap.pushedAfterFirstMerge || result.importedLegacy) {
+                snap.pushedAfterFirstMerge = true
+                syncAllToCloudNow()
+            }
         }
     }
 
     fun stopCloudSyncBeforeSignOut() {
+        remoteSnapshot = RemoteSnapshot()
         cloudSyncJobs.forEach { it.cancel() }
         cloudSyncJobs.clear()
     }
@@ -667,15 +742,15 @@ class HahoViewModel(
         val syncRepo = cloudSyncRepository ?: return
         if (currentUserId.isBlank()) return
         viewModelScope.launch {
-            repository.getChildProfileOnce(childId)?.let { child ->
-                syncRepo.pushChildProfile(currentUserId, child)
-            }
+            val child = repository.getChildProfileOnce(childId) ?: return@launch
+            syncRepo.pushChildProfile(currentUserId, child)
             val household = repository.getHouseholdOnce()
+            val activeChild = household?.activeChildId?.let { repository.getChildProfileOnce(it) } ?: child
             syncRepo.pushHousehold(
                 userId = currentUserId,
                 displayName = currentUserDisplayName,
                 paiParentApproved = household?.paiParentApproved ?: false,
-                activeChildId = household?.activeChildId ?: childId
+                activeChildKey = activeChild.cloudKey
             ).onSuccess {
                 _homeState.update { it.copy(cloudSyncStatus = CloudSyncStatus.Synced(System.currentTimeMillis())) }
             }
@@ -686,10 +761,11 @@ class HahoViewModel(
         val syncRepo = cloudSyncRepository ?: return
         if (currentUserId.isBlank()) return
         viewModelScope.launch {
-            repository.getTopicProgressOnce(childId, topicId)?.let { prog ->
-                syncRepo.pushTopicProgress(currentUserId, prog)
-            }
-            repository.getChildProfileOnce(childId)?.let { child ->
+            val child = repository.getChildProfileOnce(childId)
+            if (child != null) {
+                repository.getTopicProgressOnce(childId, topicId)?.let { prog ->
+                    syncRepo.pushTopicProgress(currentUserId, child.cloudKey, prog)
+                }
                 syncRepo.pushChildProfile(currentUserId, child)
             }
             _homeState.update { it.copy(cloudSyncStatus = CloudSyncStatus.Synced(System.currentTimeMillis())) }
@@ -700,8 +776,9 @@ class HahoViewModel(
         val syncRepo = cloudSyncRepository ?: return
         if (currentUserId.isBlank()) return
         viewModelScope.launch {
+            val child = repository.getChildProfileOnce(childId) ?: return@launch
             repository.getSkillMasteryOnce(childId, skillId)?.let { mastery ->
-                syncRepo.pushSkillMastery(currentUserId, mastery)
+                syncRepo.pushSkillMastery(currentUserId, child.cloudKey, mastery)
             }
         }
     }
@@ -733,11 +810,17 @@ class HahoViewModel(
 
     fun deleteChildProfile(childId: Long) {
         viewModelScope.launch {
+            val cloudKey = repository.getChildProfileOnce(childId)?.cloudKey
+            // Mark first so remote snapshots cannot bring the child back while it is deleted.
+            if (cloudKey != null) repository.setCloudDeletePending(cloudKey, true)
             val deleted = repository.deleteChildProfile(childId)
-            if (deleted) {
+            if (!deleted && cloudKey != null) repository.setCloudDeletePending(cloudKey, false)
+            if (deleted && cloudKey != null) {
                 val syncRepo = cloudSyncRepository
                 if (syncRepo != null && currentUserId.isNotBlank()) {
-                    syncRepo.deleteChildProfileCloud(currentUserId, childId)
+                    if (syncRepo.deleteChildProfileCloud(currentUserId, cloudKey).isSuccess) {
+                        repository.setCloudDeletePending(cloudKey, false)
+                    }
                 }
                 val household = repository.getHouseholdOnce()
                 if (household != null) {
@@ -752,10 +835,20 @@ class HahoViewModel(
         loadedKey = null
         val targetChildId = _homeState.value.activeChildId
         viewModelScope.launch {
-            val resetChild = repository.resetChildProfile(targetChildId) ?: return@launch
-            val syncRepo = cloudSyncRepository
-            if (syncRepo != null && currentUserId.isNotBlank()) {
-                syncRepo.resetChildProgressCloud(currentUserId, resetChild)
+            // Order matters: block remote observers, delete in the cloud first, then wipe locally.
+            repository.beginRemoteReset(targetChildId)
+            try {
+                val preview = repository.previewResetChild(targetChildId) ?: return@launch
+                val syncRepo = cloudSyncRepository
+                val usesCloud = syncRepo != null && currentUserId.isNotBlank()
+                val cloudOk = if (usesCloud) {
+                    syncRepo!!.resetChildProgressCloud(currentUserId, preview).isSuccess
+                } else true
+                // Offline/failed: still reset locally, but remember to finish the cloud delete later.
+                if (!cloudOk) repository.setCloudResetPending(targetChildId, true)
+                repository.resetChildProfile(targetChildId)
+            } finally {
+                repository.endRemoteReset(targetChildId)
             }
             _homeState.update {
                 it.copy(
@@ -831,7 +924,8 @@ class HahoViewModel(
 
             val result = updateManager.downloadApk(
                 primaryApkUrl = updateInfo.apkUrl,
-                versionName = updateInfo.latestVersionName
+                versionName = updateInfo.latestVersionName,
+                expectedVersionCode = updateInfo.latestVersionCode
             ) { downloaded, total ->
                 _homeState.update {
                     it.copy(
@@ -876,7 +970,7 @@ class HahoViewModel(
         val file = java.io.File(path)
         if (!file.exists()) {
             _homeState.update {
-                it.copy(apkDownloadState = ApkDownloadState.Error("Berkas APK tidak ditemukan. Silakan unduh ulang."))
+                it.copy(apkDownloadState = ApkDownloadState.Error("Berkas pembaruan tidak ditemukan. Silakan unduh ulang."))
             }
             return
         }
@@ -965,7 +1059,7 @@ class HahoViewModel(
                         repository.clearContentCaches()
                         loadedKey = null
                     }
-                    repository.recordUpdateCheck()
+                    repository.recordUpdateCheck(contentVersion = result.appliedContentVersion)
                 }
                 else -> Unit
             }
@@ -1080,6 +1174,23 @@ class HahoViewModel(
         speaker.speak(text, useEnglish = false)
     }
 
+    private var noticeJob: Job? = null
+
+    /** Shows a short child-friendly notice on the home screen (auto-dismissed). */
+    private fun showHomeNotice(message: String) {
+        _homeState.update { it.copy(screen = AppScreen.HOME, errorMessage = message) }
+        noticeJob?.cancel()
+        noticeJob = viewModelScope.launch {
+            delay(6000L)
+            _homeState.update { if (it.errorMessage == message) it.copy(errorMessage = null) else it }
+        }
+    }
+
+    private fun onTopicLoadFailed(topic: CurriculumTopic, error: Throwable?) {
+        Log.w("HahoTopic", "Gagal membuka topik ${topic.id}", error)
+        showHomeNotice(TOPIC_UNAVAILABLE_NOTICE)
+    }
+
     // --- Engine 1: Mastery Drill Engine ---
 
     private fun startDrillPractice(
@@ -1090,9 +1201,19 @@ class HahoViewModel(
         fase: String
     ) {
         viewModelScope.launch {
-            val bundledItems = repository.loadTopicItems(subject.id, topic.itemsFile)
-            val items = DynamicQuestionEngine.prepareSessionItems(subject, topic, bundledItems)
-            if (items.isEmpty()) return@launch
+            val items = try {
+                val bundledItems = repository.loadTopicItems(subject.id, topic.itemsFile)
+                DynamicQuestionEngine.prepareSessionItems(subject, topic, bundledItems)
+            } catch (e: CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                onTopicLoadFailed(topic, e)
+                return@launch
+            }
+            if (items.isEmpty()) {
+                onTopicLoadFailed(topic, null)
+                return@launch
+            }
             val firstItem = items.first()
             val skillId = topic.skills.firstOrNull()?.id.orEmpty()
             val currentMastery = _homeState.value.masteryBySkill[skillId]?.masteryPercent ?: 0
@@ -1161,7 +1282,10 @@ class HahoViewModel(
                 }
 
                 val reviewItems = collected.take(6)
-                if (reviewItems.isEmpty()) return@launch
+                if (reviewItems.isEmpty()) {
+                    showHomeNotice(TOPIC_UNAVAILABLE_NOTICE)
+                    return@launch
+                }
                 val primarySubject = usedSubjects.firstOrNull() ?: state.activeSubject
                 val firstItem = reviewItems.first()
                 val syntheticTopic = CurriculumTopic(
@@ -1201,7 +1325,11 @@ class HahoViewModel(
                 reviewItems.getOrNull(1)?.let { nextItem ->
                     speaker.prefetch(nextItem.audioText, useEnglish = isEnglish)
                 }
-            } catch (_: Exception) {
+            } catch (e: CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                Log.w("HahoTopic", "Gagal membuka ulangan pintar", e)
+                showHomeNotice(TOPIC_UNAVAILABLE_NOTICE)
             }
         }
     }
@@ -1215,6 +1343,11 @@ class HahoViewModel(
         val state = _practiceState.value
         val item = state.currentItem ?: return
         speaker.speak(item.audioText, useEnglish = state.subject == SubjectKey.BINGGRIS)
+    }
+
+    /** Fase A: reads a tapped answer option aloud. */
+    fun speakPracticeText(text: String) {
+        speaker.speak(text, useEnglish = _practiceState.value.subject == SubjectKey.BINGGRIS)
     }
 
     fun toggleHint() {
@@ -1414,12 +1547,19 @@ class HahoViewModel(
         forceProcedural: Boolean = false
     ) {
         viewModelScope.launch {
-            val rawLesson = repository.loadReadingLesson(subject.id, topic.itemsFile)
-            val preparedLesson = DynamicQuestionEngine.prepareReadingLesson(
-                subject = subject,
-                baseLesson = rawLesson,
-                forceProcedural = forceProcedural
-            )
+            val preparedLesson = try {
+                val rawLesson = repository.loadReadingLesson(subject.id, topic.itemsFile)
+                DynamicQuestionEngine.prepareReadingLesson(
+                    subject = subject,
+                    baseLesson = rawLesson,
+                    forceProcedural = forceProcedural
+                )
+            } catch (e: CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                onTopicLoadFailed(topic, e)
+                return@launch
+            }
             _readingState.value = ReadingUiState(
                 subject = subject,
                 topic = topic,
@@ -1561,7 +1701,14 @@ class HahoViewModel(
         fase: String
     ) {
         viewModelScope.launch {
-            val lesson = repository.loadScenarioLesson(subject.id, topic.itemsFile)
+            val lesson = try {
+                repository.loadScenarioLesson(subject.id, topic.itemsFile)
+            } catch (e: CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                onTopicLoadFailed(topic, e)
+                return@launch
+            }
             _scenarioState.value = ScenarioUiState(
                 topic = topic,
                 elementId = elementId,
@@ -1650,7 +1797,14 @@ class HahoViewModel(
         fase: String
     ) {
         viewModelScope.launch {
-            val lesson = repository.loadCreateLesson(subject.id, topic.itemsFile)
+            val lesson = try {
+                repository.loadCreateLesson(subject.id, topic.itemsFile)
+            } catch (e: CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                onTopicLoadFailed(topic, e)
+                return@launch
+            }
             _createState.value = CreateReflectUiState(
                 topic = topic,
                 elementId = elementId,
@@ -1874,6 +2028,7 @@ class HahoViewModel(
                 pinError = null
             )
         }
+        if (hasPin) refreshPinLockState()
         _homeState.update { it.copy(screen = AppScreen.PARENT_PIN_GATE) }
     }
 
@@ -1890,22 +2045,24 @@ class HahoViewModel(
     }
 
     fun openForgotPinChallenge() {
-        val challenges = listOf(
-            "17 × 6 = ?" to "102",
-            "14 × 8 = ?" to "112",
-            "19 × 5 = ?" to "95",
-            "16 × 7 = ?" to "112"
-        )
-        val picked = challenges[(System.currentTimeMillis() % challenges.size).toInt()]
+        val (prompt, expected) = newRecoveryChallenge()
         _parentState.update {
             it.copy(
                 pinMode = ParentPinMode.FORGOT_CHALLENGE,
                 pinInput = "",
                 pinError = null,
-                recoveryPrompt = picked.first,
-                recoveryExpected = picked.second
+                recoveryPrompt = prompt,
+                recoveryExpected = expected
             )
         }
+        refreshPinLockState()
+    }
+
+    /** Random 2-digit × 2-digit product: a new one per attempt, so answers can't be memorised. */
+    private fun newRecoveryChallenge(): Pair<String, String> {
+        val a = kotlin.random.Random.nextInt(23, 50)
+        val b = kotlin.random.Random.nextInt(13, 20)
+        return "$a × $b = ?" to (a * b).toString()
     }
 
     fun cancelForgotPinChallenge() {
@@ -1920,6 +2077,9 @@ class HahoViewModel(
 
     fun appendParentPinDigit(digit: String) {
         val state = _parentState.value
+        if (state.pinLockRemainingSeconds > 0 &&
+            (state.pinMode == ParentPinMode.UNLOCK || state.pinMode == ParentPinMode.FORGOT_CHALLENGE)
+        ) return
         val maxLen = if (state.pinMode == ParentPinMode.FORGOT_CHALLENGE) 4 else 4
         if (state.pinInput.length >= maxLen) return
         val updated = state.pinInput + digit
@@ -1940,7 +2100,9 @@ class HahoViewModel(
 
     fun submitForgotChallengeAnswer() {
         val state = _parentState.value
+        if (state.pinLockRemainingSeconds > 0) return
         if (state.pinInput.trim() == state.recoveryExpected) {
+            savePinLockout(PinSecurity.LockoutState())
             viewModelScope.launch {
                 repository.clearParentPin()
                 _parentState.update {
@@ -1953,11 +2115,66 @@ class HahoViewModel(
                 }
             }
         } else {
+            // Wrong answers share the PIN lockout, and each attempt gets a fresh question.
+            savePinLockout(PinSecurity.registerFailure(loadPinLockout(), System.currentTimeMillis()))
+            val (prompt, expected) = newRecoveryChallenge()
             _parentState.update {
                 it.copy(
                     pinInput = "",
-                    pinError = "Jawaban belum tepat. Silakan hitung kembali."
+                    pinError = "Jawaban belum tepat. Silakan hitung kembali.",
+                    recoveryPrompt = prompt,
+                    recoveryExpected = expected
                 )
+            }
+            refreshPinLockState()
+        }
+    }
+
+    private var pinLockJob: Job? = null
+
+    private fun loadPinLockout() = PinSecurity.LockoutState(
+        failedAttempts = audioPrefs.getInt(PIN_FAILED_KEY, 0),
+        lockedUntilMillis = audioPrefs.getLong(PIN_LOCKED_UNTIL_KEY, 0L)
+    )
+
+    private fun savePinLockout(state: PinSecurity.LockoutState) {
+        audioPrefs.edit()
+            .putInt(PIN_FAILED_KEY, state.failedAttempts)
+            .putLong(PIN_LOCKED_UNTIL_KEY, state.lockedUntilMillis)
+            .apply()
+    }
+
+    private fun formatPinWait(seconds: Int): String =
+        if (seconds < 60) "$seconds detik" else "${seconds / 60} menit ${seconds % 60} detik"
+
+    /** Syncs the PIN gate with the persisted lockout and ticks the countdown once per second. */
+    private fun refreshPinLockState() {
+        pinLockJob?.cancel()
+        val lockout = loadPinLockout()
+        val remainingMs = PinSecurity.remainingLockMillis(lockout, System.currentTimeMillis())
+        if (remainingMs <= 0L) {
+            _parentState.update {
+                if (it.pinLockRemainingSeconds > 0) it.copy(pinLockRemainingSeconds = 0, pinError = null)
+                else it
+            }
+            return
+        }
+        pinLockJob = viewModelScope.launch {
+            while (true) {
+                val left = PinSecurity.remainingLockMillis(loadPinLockout(), System.currentTimeMillis())
+                if (left <= 0L) {
+                    _parentState.update { it.copy(pinLockRemainingSeconds = 0, pinError = null) }
+                    break
+                }
+                val seconds = ((left + 999L) / 1000L).toInt()
+                _parentState.update {
+                    it.copy(
+                        pinInput = "",
+                        pinLockRemainingSeconds = seconds,
+                        pinError = "Coba lagi dalam ${formatPinWait(seconds)}"
+                    )
+                }
+                delay(1000L)
             }
         }
     }
@@ -1993,15 +2210,27 @@ class HahoViewModel(
                 }
             }
             ParentPinMode.UNLOCK -> {
+                if (PinSecurity.remainingLockMillis(loadPinLockout(), System.currentTimeMillis()) > 0L) {
+                    refreshPinLockState()
+                    return
+                }
                 val storedHash = _homeState.value.parentPinHash
-                if (com.example.data.local.PinSecurity.verifyPin(pin, storedHash)) {
-                    openParentDashboardUnlocked()
-                } else {
-                    _parentState.update {
-                        it.copy(
-                            pinInput = "",
-                            pinError = "PIN belum tepat. Silakan coba lagi."
-                        )
+                viewModelScope.launch {
+                    // PBKDF2 is intentionally slow: keep it off the main thread.
+                    val ok = withContext(Dispatchers.Default) { PinSecurity.verifyPin(pin, storedHash) }
+                    if (ok) {
+                        savePinLockout(PinSecurity.LockoutState())
+                        if (PinSecurity.isLegacyHash(storedHash)) {
+                            withContext(Dispatchers.Default) { repository.saveParentPin(pin) }
+                        }
+                        openParentDashboardUnlocked()
+                    } else {
+                        val next = PinSecurity.registerFailure(loadPinLockout(), System.currentTimeMillis())
+                        savePinLockout(next)
+                        _parentState.update {
+                            it.copy(pinInput = "", pinError = "PIN belum tepat. Silakan coba lagi.")
+                        }
+                        refreshPinLockState()
                     }
                 }
             }
@@ -2147,7 +2376,7 @@ class HahoViewModel(
     private fun evaluateItemAnswer(item: PracticeItem, state: PracticeUiState): Boolean {
         return when (item.type) {
             "mcq" -> state.selectedMcqOption?.trim() == item.answer.trim()
-            "input" -> normalizeNumber(state.inputText) == normalizeNumber(item.answer)
+            "input" -> AnswerNormalizer.isEquivalent(state.inputText, item.answer)
             "order" -> state.orderedSelection.joinToString(",") == item.answer.trim()
             "match" -> {
                 val expectedPairs = item.answer.split("|").associate { pair ->
@@ -2159,9 +2388,6 @@ class HahoViewModel(
             else -> false
         }
     }
-
-    private fun normalizeNumber(raw: String): String =
-        raw.trim().replace(".", "").replace(" ", "").lowercase()
 
     private fun extractShuffledRightOptions(item: PracticeItem): List<String> {
         if (item.type != "match") return emptyList()

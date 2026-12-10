@@ -3,6 +3,7 @@ package com.example.audio
 import android.content.Context
 import android.content.Intent
 import android.speech.tts.TextToSpeech
+import android.util.Log
 import android.speech.tts.Voice
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
@@ -89,6 +90,7 @@ class IndonesianTtsSpeaker(context: Context) {
 
     fun prefetch(text: String, useEnglish: Boolean = false, slowMode: Boolean = false) {
         if (!useGeminiTts || text.isBlank()) return
+        if (AppCheckStatus.isGeminiBlocked() || AppCheckStatus.needsRetryRefresh()) return
         val naturalText = formatNaturalSpeech(text, useEnglish)
         val voiceToUse = geminiVoiceName
         speakerScope.launch {
@@ -278,11 +280,23 @@ class IndonesianTtsSpeaker(context: Context) {
             return
         }
 
+        if (AppCheckStatus.isGeminiBlocked()) {
+            fallBackToDevice(naturalText, useEnglish, slowMode)
+            return
+        }
+
         val voiceToUse = geminiVoiceName
         val rateToUse = speechRate
         speakJob = speakerScope.launch {
-            statusListener?.invoke(true, null)
             try {
+                if (AppCheckStatus.needsRetryRefresh()) {
+                    // Window passed: one forced token refresh decides whether to try Gemini again.
+                    if (!AppCheckStatus.refreshAndAwait()) {
+                        fallBackToDevice(naturalText, useEnglish, slowMode)
+                        return@launch
+                    }
+                }
+                statusListener?.invoke(true, null)
                 val result = geminiEngine.synthesizeAndPlay(
                     text = naturalText,
                     voiceName = voiceToUse,
@@ -297,22 +311,22 @@ class IndonesianTtsSpeaker(context: Context) {
                 if (result.isSuccess) {
                     statusListener?.invoke(false, null)
                 } else {
-                    val detail = result.exceptionOrNull()?.localizedMessage
-                        ?.take(120)
-                        ?.ifBlank { null }
-                    val notice = if (detail != null) {
-                        "Suara Gemini sedang tidak tersedia ($detail). Memutar suara perangkat."
-                    } else {
-                        "Suara Gemini sedang tidak tersedia. Memutar suara perangkat."
-                    }
-                    statusListener?.invoke(false, notice)
-                    speakWithDeviceTts(naturalText, useEnglish, slowMode)
+                    Log.w(TAG, "Gemini TTS failed", result.exceptionOrNull())
+                    AppCheckStatus.reportError(result.exceptionOrNull())
+                    fallBackToDevice(naturalText, useEnglish, slowMode)
                 }
             } catch (e: CancellationException) {
                 statusListener?.invoke(false, null)
                 throw e
             }
         }
+    }
+
+    /** Device voice fallback; the child sees one short notice per app session, never error text. */
+    private fun fallBackToDevice(naturalText: String, useEnglish: Boolean, slowMode: Boolean) {
+        val notice = if (fallbackNoticeShown.compareAndSet(false, true)) FALLBACK_NOTICE else null
+        statusListener?.invoke(false, notice)
+        speakWithDeviceTts(naturalText, useEnglish, slowMode)
     }
 
     private fun speakWithDeviceTts(naturalText: String, useEnglish: Boolean, slowMode: Boolean) {
@@ -353,6 +367,10 @@ class IndonesianTtsSpeaker(context: Context) {
     }
 
     companion object {
+        private const val TAG = "IndonesianTts"
+        private const val FALLBACK_NOTICE = "Suara Komo sedang istirahat. Pakai suara tablet dulu ya."
+        private val fallbackNoticeShown = java.util.concurrent.atomic.AtomicBoolean(false)
+
         fun formatNaturalSpeech(raw: String, useEnglish: Boolean): String {
             var text = raw.trim()
             if (useEnglish) {
