@@ -11,6 +11,7 @@ import androidx.room.Query
 import androidx.room.Room
 import androidx.room.RoomDatabase
 import androidx.room.migration.Migration
+import com.example.data.cloud.CloudKeys
 import androidx.sqlite.db.SupportSQLiteDatabase
 import kotlinx.coroutines.flow.Flow
 
@@ -44,7 +45,9 @@ data class ChildProfileEntity(
     val avatarColor: String = "mint", // "mint" | "sky" | "peach" | "lilac" | "butter" | "pink"
     val totalStars: Int = 0,
     val totalStickers: Int = 0,
-    val createdAt: Long = System.currentTimeMillis()
+    val createdAt: Long = System.currentTimeMillis(),
+    /** Random per-child id used in the cloud (never the local Room id). See CloudKeys. */
+    val cloudKey: Long = CloudKeys.generate()
 )
 
 @Entity(
@@ -178,7 +181,7 @@ interface HahoDao {
         SkillMasteryEntity::class,
         PortfolioEntryEntity::class
     ],
-    version = 6,
+    version = 7,
     exportSchema = false
 )
 abstract class HahoDatabase : RoomDatabase() {
@@ -314,6 +317,20 @@ abstract class HahoDatabase : RoomDatabase() {
             }
         }
 
+        /** Adds child_profiles.cloudKey and gives every existing child a random unique key. */
+        internal val MIGRATION_6_7 = object : Migration(6, 7) {
+            override fun migrate(db: SupportSQLiteDatabase) {
+                db.execSQL("ALTER TABLE child_profiles ADD COLUMN cloudKey INTEGER NOT NULL DEFAULT 0")
+                val ids = mutableListOf<Long>()
+                db.query("SELECT id FROM child_profiles").use { c ->
+                    while (c.moveToNext()) ids += c.getLong(0)
+                }
+                for ((id, key) in CloudKeys.assignKeys(ids)) {
+                    db.execSQL("UPDATE child_profiles SET cloudKey = $key WHERE id = $id")
+                }
+            }
+        }
+
         fun getInstance(context: Context): HahoDatabase {
             return INSTANCE ?: synchronized(this) {
                 INSTANCE ?: Room.databaseBuilder(
@@ -321,7 +338,7 @@ abstract class HahoDatabase : RoomDatabase() {
                     HahoDatabase::class.java,
                     "haho_learn.db"
                 )
-                    .addMigrations(MIGRATION_2_3, MIGRATION_3_4, MIGRATION_4_5, MIGRATION_5_6)
+                    .addMigrations(MIGRATION_2_3, MIGRATION_3_4, MIGRATION_4_5, MIGRATION_5_6, MIGRATION_6_7)
                     .fallbackToDestructiveMigration(dropAllTables = true)
                     .build()
                     .also { INSTANCE = it }

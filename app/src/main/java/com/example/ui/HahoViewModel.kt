@@ -18,7 +18,10 @@ import com.example.data.PhonicsEngine
 import com.example.data.PhonicsMode
 import com.example.data.SpacedRepetitionScheduler
 import com.example.data.SubjectKey
+import com.example.data.cloud.CloudChildProfileDoc
+import com.example.data.cloud.CloudSkillMasteryDoc
 import com.example.data.cloud.CloudSyncRepository
+import com.example.data.cloud.CloudTopicProgressDoc
 import com.example.data.cloud.CloudSyncStatus
 import com.example.data.local.ChildProfileEntity
 import com.example.data.local.PinSecurity
@@ -53,6 +56,8 @@ import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.flatMapLatest
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
 
 enum class AppScreen {
     LOADING,
@@ -336,7 +341,6 @@ class HahoViewModel(
             repository.ensureDefaultChildProfile()
             retryPendingCloudResets()
             startCloudSyncObservers()
-            syncAllToCloudNow()
         }
         viewModelScope.launch {
             combine(
@@ -624,18 +628,21 @@ class HahoViewModel(
             if (remote != null) {
                 repository.mergeRemoteHousehold(
                     paiParentApproved = remote.paiParentApproved,
-                    activeChildId = remote.activeChildId
+                    activeChildKey = remote.activeChildId
                 )
             }
         }
         observeWithRetry("children", { syncRepo.observeChildren(currentUserId) }) { remoteChildren ->
-            repository.mergeRemoteChildren(remoteChildren)
+            remoteSnapshot.children = remoteChildren
+            mergeRemoteSnapshotIfReady()
         }
         observeWithRetry("progress", { syncRepo.observeProgress(currentUserId) }) { remoteProgress ->
-            repository.mergeRemoteProgress(remoteProgress)
+            remoteSnapshot.progress = remoteProgress
+            mergeRemoteSnapshotIfReady()
         }
         observeWithRetry("mastery", { syncRepo.observeMastery(currentUserId) }) { remoteMastery ->
-            repository.mergeRemoteMastery(remoteMastery)
+            remoteSnapshot.mastery = remoteMastery
+            mergeRemoteSnapshotIfReady()
         }
     }
 
@@ -654,7 +661,40 @@ class HahoViewModel(
         }
     }
 
+    private class RemoteSnapshot {
+        var children: List<CloudChildProfileDoc>? = null
+        var progress: List<CloudTopicProgressDoc>? = null
+        var mastery: List<CloudSkillMasteryDoc>? = null
+        var pushedAfterFirstMerge = false
+    }
+
+    private var remoteSnapshot = RemoteSnapshot()
+    private val remoteMergeMutex = Mutex()
+
+    /**
+     * Children, progress and mastery are merged together (children first) so progress can be
+     * mapped through the children's cloud keys. After the first merge, local data is pushed
+     * under the per-child cloud keys (also covers legacy import and upgraded devices).
+     */
+    private suspend fun mergeRemoteSnapshotIfReady() {
+        remoteMergeMutex.withLock {
+            val snap = remoteSnapshot
+            val children = snap.children ?: return
+            val progress = snap.progress ?: return
+            val mastery = snap.mastery ?: return
+            val result = repository.mergeRemoteSnapshot(children, progress, mastery)
+            _homeState.update {
+                it.copy(cloudSyncStatus = CloudSyncStatus.Synced(System.currentTimeMillis()))
+            }
+            if (!snap.pushedAfterFirstMerge || result.importedLegacy) {
+                snap.pushedAfterFirstMerge = true
+                syncAllToCloudNow()
+            }
+        }
+    }
+
     fun stopCloudSyncBeforeSignOut() {
+        remoteSnapshot = RemoteSnapshot()
         cloudSyncJobs.forEach { it.cancel() }
         cloudSyncJobs.clear()
     }
@@ -691,15 +731,15 @@ class HahoViewModel(
         val syncRepo = cloudSyncRepository ?: return
         if (currentUserId.isBlank()) return
         viewModelScope.launch {
-            repository.getChildProfileOnce(childId)?.let { child ->
-                syncRepo.pushChildProfile(currentUserId, child)
-            }
+            val child = repository.getChildProfileOnce(childId) ?: return@launch
+            syncRepo.pushChildProfile(currentUserId, child)
             val household = repository.getHouseholdOnce()
+            val activeChild = household?.activeChildId?.let { repository.getChildProfileOnce(it) } ?: child
             syncRepo.pushHousehold(
                 userId = currentUserId,
                 displayName = currentUserDisplayName,
                 paiParentApproved = household?.paiParentApproved ?: false,
-                activeChildId = household?.activeChildId ?: childId
+                activeChildKey = activeChild.cloudKey
             ).onSuccess {
                 _homeState.update { it.copy(cloudSyncStatus = CloudSyncStatus.Synced(System.currentTimeMillis())) }
             }
@@ -710,10 +750,11 @@ class HahoViewModel(
         val syncRepo = cloudSyncRepository ?: return
         if (currentUserId.isBlank()) return
         viewModelScope.launch {
-            repository.getTopicProgressOnce(childId, topicId)?.let { prog ->
-                syncRepo.pushTopicProgress(currentUserId, prog)
-            }
-            repository.getChildProfileOnce(childId)?.let { child ->
+            val child = repository.getChildProfileOnce(childId)
+            if (child != null) {
+                repository.getTopicProgressOnce(childId, topicId)?.let { prog ->
+                    syncRepo.pushTopicProgress(currentUserId, child.cloudKey, prog)
+                }
                 syncRepo.pushChildProfile(currentUserId, child)
             }
             _homeState.update { it.copy(cloudSyncStatus = CloudSyncStatus.Synced(System.currentTimeMillis())) }
@@ -724,8 +765,9 @@ class HahoViewModel(
         val syncRepo = cloudSyncRepository ?: return
         if (currentUserId.isBlank()) return
         viewModelScope.launch {
+            val child = repository.getChildProfileOnce(childId) ?: return@launch
             repository.getSkillMasteryOnce(childId, skillId)?.let { mastery ->
-                syncRepo.pushSkillMastery(currentUserId, mastery)
+                syncRepo.pushSkillMastery(currentUserId, child.cloudKey, mastery)
             }
         }
     }
@@ -757,11 +799,12 @@ class HahoViewModel(
 
     fun deleteChildProfile(childId: Long) {
         viewModelScope.launch {
+            val cloudKey = repository.getChildProfileOnce(childId)?.cloudKey
             val deleted = repository.deleteChildProfile(childId)
-            if (deleted) {
+            if (deleted && cloudKey != null) {
                 val syncRepo = cloudSyncRepository
                 if (syncRepo != null && currentUserId.isNotBlank()) {
-                    syncRepo.deleteChildProfileCloud(currentUserId, childId)
+                    syncRepo.deleteChildProfileCloud(currentUserId, cloudKey)
                 }
                 val household = repository.getHouseholdOnce()
                 if (household != null) {

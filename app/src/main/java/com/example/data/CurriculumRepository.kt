@@ -2,6 +2,10 @@ package com.example.data
 
 import android.content.Context
 import com.example.BuildConfig
+import com.example.data.cloud.CloudChildProfileDoc
+import com.example.data.cloud.CloudKeys
+import com.example.data.cloud.CloudSkillMasteryDoc
+import com.example.data.cloud.CloudTopicProgressDoc
 import com.example.data.local.ChildProfileEntity
 import com.example.data.local.HahoDao
 import com.example.data.local.LearnerProfileEntity
@@ -323,8 +327,10 @@ class CurriculumRepository(
     ): Long {
         val cleanName = name.trim().ifBlank { "Anak Baru" }.take(24)
         val safeKelas = kelas.coerceIn(1, 6)
+        val takenKeys = dao.getChildProfilesOnce().map { it.cloudKey }.toSet()
         val newId = dao.upsertChildProfile(
             ChildProfileEntity(
+                cloudKey = CloudKeys.generate(takenKeys),
                 name = cleanName,
                 selectedKelas = safeKelas,
                 avatarColor = avatarColor
@@ -647,11 +653,11 @@ class CurriculumRepository(
 
     suspend fun mergeRemoteHousehold(
         paiParentApproved: Boolean,
-        activeChildId: Long
+        activeChildKey: Long
     ) {
         val current = dao.getProfileOnce() ?: LearnerProfileEntity()
-        val hasChild = dao.getChildProfileOnce(activeChildId) != null
-        val targetActive = if (hasChild) activeChildId else current.activeChildId
+        val remoteActive = dao.getChildProfilesOnce().firstOrNull { it.cloudKey == activeChildKey }
+        val targetActive = remoteActive?.id ?: current.activeChildId
         val updated = current.copy(
             paiParentApproved = current.paiParentApproved || paiParentApproved,
             activeChildId = targetActive
@@ -661,20 +667,57 @@ class CurriculumRepository(
         }
     }
 
-    suspend fun mergeRemoteChildren(remoteChildren: List<com.example.data.cloud.CloudChildProfileDoc>) {
-        if (remoteChildren.isEmpty()) return
+    class RemoteMergeResult(val keyToLocalId: Map<Long, Long>, val importedLegacy: Boolean)
+
+    /** A device with no children, or only the untouched default "Anak 1" and no progress. */
+    private suspend fun isLocalBlank(children: List<ChildProfileEntity>): Boolean {
+        if (children.isEmpty()) return true
+        val only = children.singleOrNull() ?: return false
+        val untouched = only.name == "Anak 1" && only.selectedKelas == 0 &&
+            only.totalStars == 0 && only.totalStickers == 0
+        return untouched && dao.getAllTopicProgressOnce().isEmpty() &&
+            dao.getAllSkillMasteryOnce().isEmpty()
+    }
+
+    /**
+     * Merges one consistent cloud snapshot. Children are matched by cloudKey only; progress and
+     * mastery follow the same key mapping, so different keys never end up in one local child.
+     */
+    suspend fun mergeRemoteSnapshot(
+        children: List<CloudChildProfileDoc>,
+        progress: List<CloudTopicProgressDoc>,
+        mastery: List<CloudSkillMasteryDoc>
+    ): RemoteMergeResult {
+        val result = mergeRemoteChildren(children)
+        mergeRemoteProgress(progress, result.keyToLocalId)
+        mergeRemoteMastery(mastery, result.keyToLocalId)
+        return result
+    }
+
+    suspend fun mergeRemoteChildren(remoteChildren: List<CloudChildProfileDoc>): RemoteMergeResult {
+        val local = dao.getChildProfilesOnce()
+        val plan = CloudKeys.planPull(
+            remoteKeys = remoteChildren.map { it.localId },
+            local = local.map { CloudKeys.ChildRef(it.id, it.cloudKey) },
+            localIsBlank = isLocalBlank(local)
+        )
+        if (plan.mode == CloudKeys.ImportMode.NONE) return RemoteMergeResult(emptyMap(), false)
+        dropPlaceholderIfReplaced(local, plan)
+        val keyToLocalId = plan.existing.toMutableMap()
         for (remote in remoteChildren) {
-            val localId = remote.localId
-            if (localId <= 0L) continue
-            val existing = dao.getChildProfileOnce(localId)
-            if (existing != null && isChildSyncBlocked(localId)) continue
+            val remoteKey = remote.localId
+            val existingId = keyToLocalId[remoteKey]
+            val existing = existingId?.let { dao.getChildProfileOnce(it) }
+            val newKey = plan.legacyToNewKey[remoteKey]
+            if (existing == null && remoteKey !in plan.toCreate && newKey == null) continue
+            if (existing != null && isChildSyncBlocked(existing.id)) continue
             val remoteKelas = remote.selectedKelas.toInt().coerceIn(0, 6)
             val remoteStars = remote.totalStars.toInt().coerceAtLeast(0)
             val remoteStickers = remote.totalStickers.toInt().coerceAtLeast(0)
             val merged = if (existing == null) {
                 ChildProfileEntity(
-                    id = localId,
-                    name = remote.name.ifBlank { "Anak $localId" },
+                    cloudKey = newKey ?: remoteKey,
+                    name = remote.name.ifBlank { "Anak" },
                     selectedKelas = remoteKelas,
                     avatarColor = remote.avatarColor.ifBlank { "mint" },
                     totalStars = remoteStars,
@@ -690,9 +733,24 @@ class CurriculumRepository(
                 )
             }
             if (merged != existing) {
-                dao.upsertChildProfile(merged)
+                val id = dao.upsertChildProfile(merged)
+                if (existing == null) keyToLocalId[remoteKey] = id
             }
         }
+        fixHouseholdActiveChild()
+        return RemoteMergeResult(keyToLocalId, plan.mode == CloudKeys.ImportMode.LEGACY)
+    }
+
+    private suspend fun dropPlaceholderIfReplaced(
+        local: List<ChildProfileEntity>,
+        plan: CloudKeys.PullPlan
+    ) {
+        val placeholder = local.singleOrNull() ?: return
+        if (!isLocalBlank(local) || placeholder.id in plan.existing.values) return
+        dao.deleteChildProfile(placeholder.id)
+    }
+
+    private suspend fun fixHouseholdActiveChild() {
         val household = dao.getProfileOnce() ?: LearnerProfileEntity()
         val active = dao.getChildProfileOnce(household.activeChildId)
             ?: dao.getChildProfilesOnce().firstOrNull()
@@ -709,19 +767,22 @@ class CurriculumRepository(
         }
     }
 
-    suspend fun mergeRemoteProgress(remoteList: List<com.example.data.cloud.CloudTopicProgressDoc>) {
-        if (remoteList.isEmpty()) return
+    suspend fun mergeRemoteProgress(
+        remoteList: List<CloudTopicProgressDoc>,
+        keyToLocalId: Map<Long, Long>
+    ) {
         for (remote in remoteList) {
-            if (remote.childId <= 0L || remote.topicId.isBlank()) continue
-            if (isChildSyncBlocked(remote.childId)) continue
-            val existing = dao.getTopicProgressOnce(remote.childId, remote.topicId)
+            val childId = keyToLocalId[remote.childId] ?: continue
+            if (remote.topicId.isBlank()) continue
+            if (isChildSyncBlocked(childId)) continue
+            val existing = dao.getTopicProgressOnce(childId, remote.topicId)
             val remoteBest = remote.bestScore.toInt().coerceAtLeast(0)
             val remoteTotal = remote.totalQuestions.toInt().coerceAtLeast(0)
             val remoteStars = remote.starsEarned.toInt().coerceIn(0, 3)
             val remoteCompleted = remote.completedCount.toInt().coerceAtLeast(0)
             val merged = if (existing == null) {
                 TopicProgressEntity(
-                    childId = remote.childId,
+                    childId = childId,
                     topicId = remote.topicId,
                     subject = remote.subject.ifBlank { "matematika" },
                     fase = remote.fase.ifBlank { "A" },
@@ -749,19 +810,22 @@ class CurriculumRepository(
         }
     }
 
-    suspend fun mergeRemoteMastery(remoteList: List<com.example.data.cloud.CloudSkillMasteryDoc>) {
-        if (remoteList.isEmpty()) return
+    suspend fun mergeRemoteMastery(
+        remoteList: List<CloudSkillMasteryDoc>,
+        keyToLocalId: Map<Long, Long>
+    ) {
         for (remote in remoteList) {
-            if (remote.childId <= 0L || remote.skillId.isBlank()) continue
-            if (isChildSyncBlocked(remote.childId)) continue
-            val existing = dao.getSkillMasteryOnce(remote.childId, remote.skillId)
+            val childId = keyToLocalId[remote.childId] ?: continue
+            if (remote.skillId.isBlank()) continue
+            if (isChildSyncBlocked(childId)) continue
+            val existing = dao.getSkillMasteryOnce(childId, remote.skillId)
             val remoteAttempts = remote.totalAttempts.toInt().coerceAtLeast(0)
             val remoteCorrect = remote.correctAttempts.toInt().coerceAtLeast(0)
             val remotePercent = remote.masteryPercent.toInt().coerceIn(0, 100)
             val remoteBox = remote.reviewBox.toInt().coerceIn(0, 5)
             val merged = if (existing == null) {
                 SkillMasteryEntity(
-                    childId = remote.childId,
+                    childId = childId,
                     skillId = remote.skillId,
                     subject = remote.subject.ifBlank { "matematika" },
                     fase = remote.fase.ifBlank { "A" },
