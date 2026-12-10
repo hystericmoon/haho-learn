@@ -340,6 +340,7 @@ class HahoViewModel(
         viewModelScope.launch {
             repository.ensureDefaultChildProfile()
             retryPendingCloudResets()
+            retryPendingCloudDeletes()
             startCloudSyncObservers()
         }
         viewModelScope.launch {
@@ -661,6 +662,16 @@ class HahoViewModel(
         }
     }
 
+    private suspend fun retryPendingCloudDeletes() {
+        val syncRepo = cloudSyncRepository ?: return
+        if (currentUserId.isBlank()) return
+        for (cloudKey in repository.pendingCloudDeleteKeys()) {
+            if (syncRepo.deleteChildProfileCloud(currentUserId, cloudKey).isSuccess) {
+                repository.setCloudDeletePending(cloudKey, false)
+            }
+        }
+    }
+
     private class RemoteSnapshot {
         var children: List<CloudChildProfileDoc>? = null
         var progress: List<CloudTopicProgressDoc>? = null
@@ -800,11 +811,16 @@ class HahoViewModel(
     fun deleteChildProfile(childId: Long) {
         viewModelScope.launch {
             val cloudKey = repository.getChildProfileOnce(childId)?.cloudKey
+            // Mark first so remote snapshots cannot bring the child back while it is deleted.
+            if (cloudKey != null) repository.setCloudDeletePending(cloudKey, true)
             val deleted = repository.deleteChildProfile(childId)
+            if (!deleted && cloudKey != null) repository.setCloudDeletePending(cloudKey, false)
             if (deleted && cloudKey != null) {
                 val syncRepo = cloudSyncRepository
                 if (syncRepo != null && currentUserId.isNotBlank()) {
-                    syncRepo.deleteChildProfileCloud(currentUserId, cloudKey)
+                    if (syncRepo.deleteChildProfileCloud(currentUserId, cloudKey).isSuccess) {
+                        repository.setCloudDeletePending(cloudKey, false)
+                    }
                 }
                 val household = repository.getHouseholdOnce()
                 if (household != null) {

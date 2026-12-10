@@ -97,6 +97,7 @@ class CurriculumRepository(
         const val OVERLAY_APP_VERSION_KEY = "overlay_app_version_code"
         private const val SYNC_PREFS = "haho_sync_state"
         private const val PENDING_RESET_KEY = "pending_cloud_reset_child_ids"
+        private const val PENDING_DELETE_KEY = "pending_cloud_delete_keys"
 
         fun kelasToFase(kelas: Int): String = when (kelas) {
             1, 2 -> "A"
@@ -416,6 +417,18 @@ class CurriculumRepository(
         if (changed) syncPrefs.edit().putStringSet(PENDING_RESET_KEY, current).apply()
     }
 
+    /** Cloud keys (not local ids: the local row is gone) of children whose cloud delete is not done yet. */
+    fun pendingCloudDeleteKeys(): Set<Long> =
+        syncPrefs.getStringSet(PENDING_DELETE_KEY, emptySet()).orEmpty()
+            .mapNotNull { it.toLongOrNull() }.toSet()
+
+    @Synchronized
+    fun setCloudDeletePending(cloudKey: Long, pending: Boolean) {
+        val current = syncPrefs.getStringSet(PENDING_DELETE_KEY, emptySet()).orEmpty().toMutableSet()
+        val changed = if (pending) current.add(cloudKey.toString()) else current.remove(cloudKey.toString())
+        if (changed) syncPrefs.edit().putStringSet(PENDING_DELETE_KEY, current).apply()
+    }
+
     private fun isChildSyncBlocked(childId: Long): Boolean =
         childId in resettingChildIds || childId in pendingCloudResetChildIds()
 
@@ -688,9 +701,10 @@ class CurriculumRepository(
         progress: List<CloudTopicProgressDoc>,
         mastery: List<CloudSkillMasteryDoc>
     ): RemoteMergeResult {
-        val result = mergeRemoteChildren(children)
-        mergeRemoteProgress(progress, result.keyToLocalId)
-        mergeRemoteMastery(mastery, result.keyToLocalId)
+        val removed = pendingCloudDeleteKeys()
+        val result = mergeRemoteChildren(CloudKeys.withoutKeys(children, removed) { it.localId })
+        mergeRemoteProgress(CloudKeys.withoutKeys(progress, removed) { it.childId }, result.keyToLocalId)
+        mergeRemoteMastery(CloudKeys.withoutKeys(mastery, removed) { it.childId }, result.keyToLocalId)
         return result
     }
 

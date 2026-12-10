@@ -281,6 +281,29 @@ class CloudSyncRepository(
             check(uid == userId) { "Sesi pengguna berubah; menolak penghapusan lintas akun." }
             val docRef = db.collection("users").document(uid)
                 .collection("children").document(docId)
+            val userDoc = db.collection("users").document(uid)
+
+            docPath = "users/$uid/progress"
+            val progressSnap = userDoc.collection("progress")
+                .whereEqualTo("childId", cloudKey)
+                .get()
+                .await()
+            for (doc in progressSnap.documents) {
+                docPath = doc.reference.path
+                doc.reference.delete().await()
+            }
+
+            docPath = "users/$uid/mastery"
+            val masterySnap = userDoc.collection("mastery")
+                .whereEqualTo("childId", cloudKey)
+                .get()
+                .await()
+            for (doc in masterySnap.documents) {
+                docPath = doc.reference.path
+                doc.reference.delete().await()
+            }
+
+            // Child doc last: if anything above fails, the delete can be retried.
             docPath = docRef.path
             docRef.delete().await()
             Result.success(Unit)

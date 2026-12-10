@@ -12,6 +12,7 @@ import com.example.data.local.HahoDatabase
 import java.util.Random
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
+import org.junit.Assert.assertSame
 import org.junit.Assert.assertTrue
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -144,5 +145,23 @@ class CloudKeysTest {
         assertEquals(2, keys.toSet().size)
         assertTrue(keys.all { CloudKeys.isValid(it) })
         db.close()
+    }
+
+    @Test
+    fun withoutKeys_emptyRemovedReturnsSameList() {
+        val items = listOf(1L, 2L, 3L)
+        assertSame(items, CloudKeys.withoutKeys(items, emptySet()) { it })
+    }
+
+    @Test
+    fun withoutKeys_removesMatchingKeysOnly() {
+        val items = listOf(100_001L, 100_002L, 100_003L)
+        assertEquals(listOf(100_001L, 100_003L), CloudKeys.withoutKeys(items, setOf(100_002L, 999L)) { it })
+    }
+
+    @Test
+    fun withoutKeys_keepsOrder() {
+        val items = listOf("c" to 3L, "a" to 1L, "d" to 4L, "b" to 2L)
+        assertEquals(listOf("c", "b"), CloudKeys.withoutKeys(items, setOf(1L, 4L)) { it.second }.map { it.first })
     }
 }

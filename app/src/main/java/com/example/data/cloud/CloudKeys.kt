@@ -20,6 +20,10 @@ object CloudKeys {
 
     private val secureRandom by lazy { SecureRandom() }
 
+    /** Items whose key is not in [removed]; same list when [removed] is empty. Order is kept. */
+    fun <T> withoutKeys(items: List<T>, removed: Set<Long>, key: (T) -> Long): List<T> =
+        if (removed.isEmpty()) items else items.filter { key(it) !in removed }
+
     fun isLegacy(key: Long): Boolean = key < MIN_KEY
 
     fun isValid(key: Long): Boolean = key in MIN_KEY..MAX_KEY
