@@ -84,6 +84,8 @@ import androidx.compose.runtime.mutableStateOf
 import com.example.ui.components.ChildProfileDialog
 import com.example.ui.components.HahoButton
 import com.example.ui.components.HahoProgressBar
+import com.example.ui.components.HahoTabletTypography
+import com.example.ui.components.hahoLayout
 import com.example.ui.components.HahoStickerBadge
 import com.example.ui.components.HahoTile
 import com.example.ui.components.KomoMascot
@@ -216,7 +218,11 @@ fun HomeScreen(
             .notebookDotBackground()
     ) {
         val isTabletLandscape = maxWidth >= 720.dp
+        val windowLayout = hahoLayout(maxWidth, maxHeight)
+        // Short screens (phone landscape): the mission hero collapses into one "Lanjut misi" bar.
+        val shortScreen = maxHeight < 480.dp
 
+        HahoTabletTypography(windowLayout) {
         if (isTabletLandscape) {
             Row(
                 modifier = Modifier
@@ -267,6 +273,7 @@ fun HomeScreen(
                             onStartStop = onStartAdventureStop,
                             onSpeakStory = onSpeakAdventureStory,
                             onStartSpacedReview = onStartSpacedReview,
+                            compactHero = shortScreen,
                             modifier = Modifier.weight(1f)
                         )
                     } else {
@@ -345,6 +352,7 @@ fun HomeScreen(
                                         onStartStop = onStartAdventureStop,
                                         onSpeakStory = onSpeakAdventureStory,
                                         onStartSpacedReview = onStartSpacedReview,
+                                        compactHero = shortScreen,
                                         modifier = Modifier
                                             .weight(1f)
                                             .padding(horizontal = 14.dp)
@@ -437,6 +445,7 @@ fun HomeScreen(
                     onOpenParentArea = onOpenParentArea
                 )
             }
+        }
         }
 
         if (!state.errorMessage.isNullOrBlank()) {
