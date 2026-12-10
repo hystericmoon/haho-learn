@@ -23,6 +23,10 @@ import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.ui.unit.sp
+import com.example.ui.components.HahoLayout
+import com.example.ui.components.hahoLayout
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
@@ -211,12 +215,17 @@ fun PhonicsScreen(
         }
     }
 
-    Box(
+    BoxWithConstraints(
         modifier = modifier
             .fillMaxSize()
             .notebookDotBackground()
             .windowInsetsPadding(WindowInsets.safeDrawing)
     ) {
+        val layout = hahoLayout(maxWidth, maxHeight)
+        val tablet = layout != HahoLayout.COMPACT
+        // Tablets and landscape phones: everything below the top bar scrolls and "Kata Berikutnya"
+        // sits right under the practice card. Portrait phones keep it pinned at the bottom.
+        val nextInline = tablet || maxWidth > maxHeight
         if (state.isComplete) {
             Column(
                 modifier = Modifier
@@ -293,7 +302,7 @@ fun PhonicsScreen(
             Column(
                 modifier = Modifier
                     .fillMaxSize()
-                    .widthIn(max = 680.dp)
+                    .widthIn(max = 760.dp)
                     .align(Alignment.TopCenter)
                     .padding(horizontal = 16.dp, vertical = 12.dp),
                 verticalArrangement = Arrangement.spacedBy(12.dp)
@@ -326,45 +335,61 @@ fun PhonicsScreen(
                     }
                 }
 
-                // Bilingual Mode Switcher (Indonesian Syllables vs English Pronunciation)
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(10.dp)
-                ) {
-                    PhonicsMode.entries.forEach { mode ->
-                        val active = state.mode == mode
-                        HahoTile(
-                            fillColor = if (active) {
-                                if (mode == PhonicsMode.INDONESIAN_SYLLABLES) PastelSky else PastelPink
-                            } else SurfaceWhite,
-                            cornerRadius = HahoTokens.RadiusPill,
-                            shadowSize = if (active) HahoTokens.ShadowSmall else 2.dp,
-                            contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
-                            onClick = { onSwitchMode(mode) },
-                            modifier = Modifier
-                                .weight(1f)
-                                .heightIn(min = 48.dp)
-                                .testTag("phonics_mode_${mode.name.lowercase()}")
-                        ) {
-                            Text(
-                                text = mode.label,
-                                style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
-                                color = InkPurple,
-                                textAlign = TextAlign.Center,
-                                modifier = Modifier.fillMaxWidth()
-                            )
+                val modeSwitcher: @Composable () -> Unit = {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(10.dp)
+                    ) {
+                        PhonicsMode.entries.forEach { mode ->
+                            val active = state.mode == mode
+                            HahoTile(
+                                fillColor = if (active) {
+                                    if (mode == PhonicsMode.INDONESIAN_SYLLABLES) PastelSky else PastelPink
+                                } else SurfaceWhite,
+                                cornerRadius = HahoTokens.RadiusPill,
+                                shadowSize = if (active) HahoTokens.ShadowSmall else 2.dp,
+                                contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
+                                onClick = { onSwitchMode(mode) },
+                                modifier = Modifier
+                                    .weight(1f)
+                                    .heightIn(min = 48.dp)
+                                    .testTag("phonics_mode_${mode.name.lowercase()}")
+                            ) {
+                                Text(
+                                    text = mode.label,
+                                    style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
+                                    color = InkPurple,
+                                    textAlign = TextAlign.Center,
+                                    modifier = Modifier.fillMaxWidth()
+                                )
+                            }
                         }
                     }
                 }
+                if (!nextInline) modeSwitcher()
 
                 // Scrollable Phonics Card
                 if (card != null) {
+                    val nextButton: @Composable () -> Unit = {
+                        HahoButton(
+                            text = if (state.currentIndex + 1 < state.cards.size) "Kata Berikutnya" else "Selesai & Ambil Bintang",
+                            onClick = onNextCard,
+                            fillColor = if (state.isMatched) KomoGreen else SunYellow,
+                            trailingIcon = Icons.AutoMirrored.Rounded.ArrowForward,
+                            shadowSize = HahoTokens.ShadowMedium,
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .then(if (tablet) Modifier.heightIn(min = 72.dp + HahoTokens.ShadowMedium) else Modifier)
+                                .testTag("phonics_next_button")
+                        )
+                    }
                     Column(
                         modifier = Modifier
                             .weight(1f)
                             .verticalScroll(rememberScrollState()),
                         verticalArrangement = Arrangement.spacedBy(12.dp)
                     ) {
+                        if (nextInline) modeSwitcher()
                         HahoTile(
                             fillColor = SurfaceWhite,
                             cornerRadius = HahoTokens.RadiusLarge,
@@ -385,7 +410,11 @@ fun PhonicsScreen(
 
                                 Text(
                                     text = card.word,
-                                    style = MaterialTheme.typography.displaySmall.copy(fontWeight = FontWeight.ExtraBold),
+                                    style = MaterialTheme.typography.displaySmall.copy(
+                                        fontWeight = FontWeight.ExtraBold,
+                                        fontSize = if (tablet) 52.sp else 36.sp,
+                                        lineHeight = if (tablet) 60.sp else 44.sp
+                                    ),
                                     color = InkPurple,
                                     textAlign = TextAlign.Center
                                 )
@@ -426,14 +455,19 @@ fun PhonicsScreen(
                                                 contentPadding = PaddingValues(horizontal = 16.dp, vertical = 12.dp),
                                                 onClick = { onSpeakSyllable(syl) },
                                                 modifier = Modifier
-                                                    .heightIn(min = 48.dp)
+                                                    .heightIn(min = if (tablet) 64.dp else 48.dp)
                                                     .testTag("phonics_syllable_$idx")
                                             ) {
+                                                Box(
+                                                    modifier = Modifier.heightIn(min = if (tablet) 40.dp else 0.dp),
+                                                    contentAlignment = Alignment.Center
+                                                ) {
                                                 Text(
                                                     text = syl,
                                                     style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
                                                     color = InkPurple
                                                 )
+                                                }
                                             }
                                         }
                                     }
@@ -551,19 +585,10 @@ fun PhonicsScreen(
                                 }
                             }
                         }
+                        if (nextInline) nextButton()
                     }
 
-                    // Bottom Next Button
-                    HahoButton(
-                        text = if (state.currentIndex + 1 < state.cards.size) "Kata Berikutnya" else "Selesai & Ambil Bintang",
-                        onClick = onNextCard,
-                        fillColor = if (state.isMatched) KomoGreen else SunYellow,
-                        trailingIcon = Icons.AutoMirrored.Rounded.ArrowForward,
-                        shadowSize = HahoTokens.ShadowMedium,
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .testTag("phonics_next_button")
-                    )
+                    if (!nextInline) nextButton()
                 }
             }
         }
