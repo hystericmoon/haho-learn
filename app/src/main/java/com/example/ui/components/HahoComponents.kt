@@ -20,7 +20,9 @@ import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.defaultMinSize
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
@@ -433,8 +435,13 @@ fun HahoFeedbackSheet(
     @Suppress("UNUSED_PARAMETER") cpRef: String,
     buttonLabel: String,
     onContinue: () -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    /** Tablet layouts ask for a bigger continue button. */
+    buttonMinHeight: Dp = Dp.Unspecified
 ) {
+    val buttonSize = if (buttonMinHeight != Dp.Unspecified) {
+        Modifier.heightIn(min = buttonMinHeight + HahoTokens.ShadowMedium)
+    } else Modifier
     AnimatedVisibility(
         visible = visible,
         enter = slideInVertically(initialOffsetY = { it / 2 }) + fadeIn(tween(180)),
@@ -500,7 +507,7 @@ fun HahoFeedbackSheet(
                             onClick = onContinue,
                             fillColor = buttonBg,
                             textColor = InkPurple,
-                            modifier = Modifier.testTag("feedback_continue_button")
+                            modifier = buttonSize.testTag("feedback_continue_button")
                         )
                     }
                 } else {
@@ -551,7 +558,7 @@ fun HahoFeedbackSheet(
                             onClick = onContinue,
                             fillColor = buttonBg,
                             textColor = InkPurple,
-                            modifier = Modifier
+                            modifier = buttonSize
                                 .fillMaxWidth()
                                 .testTag("feedback_continue_button")
                         )
@@ -581,7 +588,9 @@ fun HahoAnswerOption(
     modifier: Modifier = Modifier,
     textStyle: TextStyle = MaterialTheme.typography.titleLarge,
     badgeSize: Dp = 34.dp,
-    contentPadding: PaddingValues = PaddingValues(horizontal = 16.dp, vertical = 14.dp)
+    contentPadding: PaddingValues = PaddingValues(horizontal = 16.dp, vertical = 14.dp),
+    /** Tablet tiles: minimum visible height; content is centred vertically inside it. */
+    minHeight: Dp = Dp.Unspecified
 ) {
     val fill = when (optionState) {
         AnswerOptionState.CORRECT -> FeedbackCorrectBg
@@ -604,12 +613,17 @@ fun HahoAnswerOption(
         onClick = if (locked) null else onClick,
         modifier = modifier
             .fillMaxWidth()
+            .then(
+                if (minHeight != Dp.Unspecified) Modifier.heightIn(min = minHeight + HahoTokens.ShadowSmall)
+                else Modifier
+            )
             .semantics(mergeDescendants = true) {
                 if (stateText != null) stateDescription = stateText
                 selected = optionState == AnswerOptionState.SELECTED
             }
     ) {
         Row(
+            modifier = if (minHeight != Dp.Unspecified) Modifier.fillMaxHeight() else Modifier,
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(12.dp)
         ) {
