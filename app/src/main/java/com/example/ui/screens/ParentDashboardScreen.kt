@@ -57,6 +57,8 @@ import com.example.ui.components.ChildProfileDialog
 import com.example.ui.components.HahoIconButton
 import com.example.ui.components.VoiceSettingsCard
 import com.example.ui.components.avatarPastelColor
+import com.example.ui.components.HahoLayout
+import com.example.ui.components.hahoLayout
 import com.example.ui.components.notebookDotBackground
 import com.example.ui.theme.HahoTokens
 import com.example.ui.theme.InkPurple
@@ -176,7 +178,8 @@ fun ParentDashboardScreen(
             .notebookDotBackground()
             .windowInsetsPadding(WindowInsets.safeDrawing)
     ) {
-        val isWide = maxWidth >= 720.dp
+        // Two dense columns only on TABLET_LANDSCAPE; everything smaller gets one column + tabs.
+        val isWide = hahoLayout(maxWidth, maxHeight) == HahoLayout.TABLET_LANDSCAPE
         val padH = if (isWide) 24.dp else 16.dp
 
         Column(
@@ -563,7 +566,7 @@ private fun SegmentedTabItem(
                 } else Modifier
             )
             .clickable(onClick = onClick)
-            .padding(horizontal = 8.dp, vertical = 8.dp),
+            .padding(horizontal = 4.dp, vertical = 8.dp),
         horizontalArrangement = Arrangement.Center,
         verticalAlignment = Alignment.CenterVertically
     ) {
@@ -573,8 +576,7 @@ private fun SegmentedTabItem(
                 fontWeight = if (selected) FontWeight.ExtraBold else FontWeight.SemiBold
             ),
             color = if (selected) InkPurple else InkPurpleMuted,
-            maxLines = 2,
-            overflow = TextOverflow.Ellipsis
+            maxLines = 2
         )
         if (showDot) {
             Box(
