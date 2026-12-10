@@ -215,6 +215,7 @@ fun ReadingScreen(
                         onSpeakQuestion = onSpeakQuestion,
                         onSelectOption = onSelectOption,
                         onSubmit = onSubmit,
+                        largeText = tablet,
                         modifier = Modifier
                             .weight(0.46f)
                             .verticalScroll(rememberScrollState())
@@ -247,6 +248,7 @@ fun ReadingScreen(
                             onSpeakQuestion = onSpeakQuestion,
                             onSelectOption = onSelectOption,
                             onSubmit = onSubmit,
+                            largeText = tablet,
                             modifier = Modifier
                                 .fillMaxWidth()
                                 .onGloballyPositioned { questionTop = it.positionInParent().y.roundToInt() }
@@ -262,6 +264,7 @@ fun ReadingScreen(
                             contentPadding = PaddingValues(horizontal = 16.dp, vertical = 10.dp),
                             modifier = Modifier
                                 .align(Alignment.BottomEnd)
+                                .padding(16.dp)
                                 .testTag("reading_jump_to_questions")
                         )
                     }
@@ -396,7 +399,9 @@ private fun ReadingQuestionPane(
     onSpeakQuestion: () -> Unit,
     onSelectOption: (String) -> Unit,
     onSubmit: () -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    /** Tablet: question and options at 20sp. */
+    largeText: Boolean = false
 ) {
     val letters = listOf("A", "B", "C", "D")
     Column(
@@ -404,7 +409,7 @@ private fun ReadingQuestionPane(
         verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
         HahoTile(
-            fillColor = PastelSky.copy(alpha = 0.35f),
+            fillColor = PastelSky,
             cornerRadius = HahoTokens.RadiusLarge,
             shadowSize = HahoTokens.ShadowSmall,
             contentPadding = PaddingValues(16.dp),
@@ -416,7 +421,8 @@ private fun ReadingQuestionPane(
             ) {
                 Text(
                     text = question.prompt,
-                    style = MaterialTheme.typography.titleLarge,
+                    style = if (largeText) MaterialTheme.typography.titleLarge.copy(fontSize = 22.sp, lineHeight = 30.sp)
+                    else MaterialTheme.typography.titleLarge,
                     color = InkPurple,
                     modifier = Modifier.weight(1f)
                 )
@@ -453,8 +459,9 @@ private fun ReadingQuestionPane(
                 optionState = answerOptionState(option, state.selectedOption, question.answer, state.isSubmitted),
                 locked = state.isSubmitted,
                 onClick = { onSelectOption(option) },
-                textStyle = MaterialTheme.typography.bodyLarge,
-                badgeSize = 30.dp,
+                textStyle = if (largeText) MaterialTheme.typography.bodyLarge.copy(fontSize = 20.sp, lineHeight = 28.sp)
+                else MaterialTheme.typography.bodyLarge,
+                badgeSize = if (largeText) 36.dp else 30.dp,
                 contentPadding = PaddingValues(horizontal = 14.dp, vertical = 12.dp),
                 modifier = Modifier.testTag("reading_option_$idx")
             )

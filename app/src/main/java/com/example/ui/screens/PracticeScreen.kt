@@ -145,6 +145,7 @@ fun PracticeScreen(
             .windowInsetsPadding(WindowInsets.safeDrawing)
     ) {
         val layout = hahoLayout(maxWidth, maxHeight)
+        val screenHeight = maxHeight
         val isWide = maxWidth >= SPLIT_MIN_WIDTH
         val useSplit = hahoUseSplit(layout, maxWidth)
         val padH = if (isWide) 20.dp else 14.dp
@@ -298,10 +299,12 @@ fun PracticeScreen(
                         modifier = Modifier.fillMaxSize(),
                         contentAlignment = Alignment.TopCenter
                     ) {
+                        // The column is at least as tall as the screen; the visual takes the
+                        // spare height so the page reads as one composition.
                         Column(
                             modifier = Modifier
                                 .widthIn(max = 720.dp)
-                                .fillMaxSize()
+                                .fillMaxWidth()
                                 .verticalScroll(rememberScrollState()),
                             verticalArrangement = Arrangement.spacedBy(16.dp)
                         ) {
@@ -310,6 +313,7 @@ fun PracticeScreen(
                                 showHint = state.showHint,
                                 revealAnswer = state.isSubmitted || state.showHint,
                                 layout = layout,
+                                visualMinHeight = screenHeight * 0.3f,
                                 modifier = Modifier.fillMaxWidth()
                             )
                             AnswerInteractionPane(
@@ -422,7 +426,7 @@ private val TabletActionHeight = 72.dp
 
 /** Math visual scale on tablets (1f = phone size). */
 private const val TabletVisualScaleLandscape = 2f
-private const val TabletVisualScalePortrait = 1.8f
+private const val TabletVisualScalePortrait = 2f
 
 @Composable
 private fun QuestionStagePane(
@@ -430,7 +434,9 @@ private fun QuestionStagePane(
     showHint: Boolean,
     revealAnswer: Boolean,
     modifier: Modifier = Modifier,
-    layout: HahoLayout = HahoLayout.COMPACT
+    layout: HahoLayout = HahoLayout.COMPACT,
+    /** Portrait tablets: the visual card is at least this tall so the page fills the screen. */
+    visualMinHeight: Dp = 0.dp
 ) {
     val tablet = layout != HahoLayout.COMPACT
     val landscape = layout == HahoLayout.TABLET_LANDSCAPE
@@ -440,7 +446,10 @@ private fun QuestionStagePane(
     val paneHeight = maxHeight
     val hintReserve = if (showHint) 128.dp else 0.dp
     Column(
-        modifier = if (landscape) Modifier.fillMaxSize().verticalScroll(rememberScrollState()) else Modifier,
+        modifier = when (layout) {
+            HahoLayout.TABLET_LANDSCAPE -> Modifier.fillMaxSize().verticalScroll(rememberScrollState())
+            else -> Modifier
+        },
         verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
         HahoTile(
@@ -511,7 +520,7 @@ private fun QuestionStagePane(
                 visual = item.visual,
                 revealAnswer = revealAnswer,
                 scale = TabletVisualScalePortrait,
-                modifier = Modifier.padding(vertical = 8.dp)
+                modifier = Modifier.heightIn(min = visualMinHeight)
             )
         }
 

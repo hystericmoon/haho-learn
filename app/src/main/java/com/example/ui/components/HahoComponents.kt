@@ -27,6 +27,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.sizeIn
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
@@ -494,7 +495,8 @@ fun HahoFeedbackSheet(
                                 )
                                 Text(
                                     text = title,
-                                    style = MaterialTheme.typography.headlineSmall,
+                                    style = if (large) MaterialTheme.typography.headlineSmall.copy(fontSize = 24.sp, lineHeight = 30.sp)
+                                    else MaterialTheme.typography.headlineSmall,
                                     color = InkPurple
                                 )
                             }
@@ -511,7 +513,9 @@ fun HahoFeedbackSheet(
                             onClick = onContinue,
                             fillColor = buttonBg,
                             textColor = InkPurple,
-                            modifier = buttonSize.testTag("feedback_continue_button")
+                            modifier = buttonSize
+                                .then(if (large) Modifier.widthIn(min = 200.dp) else Modifier)
+                                .testTag("feedback_continue_button")
                         )
                     }
                 } else {
