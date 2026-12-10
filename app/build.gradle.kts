@@ -77,6 +77,13 @@ secrets {
 
 googleServices { missingGoogleServicesStrategy = MissingGoogleServicesStrategy.WARN }
 
+// The UI audit (UiAuditTest) is switched on by env vars; declare them as inputs so Gradle
+// doesn't skip the test task as up-to-date when only the env changes.
+tasks.withType<Test>().configureEach {
+  inputs.property("hahoUiAudit", providers.environmentVariable("HAHO_UI_AUDIT").orElse(""))
+  inputs.property("hahoUiAuditOut", providers.environmentVariable("HAHO_UI_AUDIT_OUT").orElse(""))
+}
+
 dependencies {
   implementation(platform(libs.androidx.compose.bom))
   implementation(platform(libs.firebase.bom))
