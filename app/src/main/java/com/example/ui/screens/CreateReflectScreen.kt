@@ -498,9 +498,8 @@ private fun ToolTray(
                 shadowSize = 2.dp,
                 contentPadding = PaddingValues(horizontal = 12.dp),
                 onClick = { onSelectBrush(widthDp) },
-                modifier = Modifier
-                    .height(HahoTokens.TouchTargetMin)
-                    .semantics { contentDescription = "Kuas $label" }
+                // No fixed height: HahoTile's sizeIn keeps the target at 48dp after the shadow inset.
+                modifier = Modifier.semantics { contentDescription = "Kuas $label" }
             ) {
                 Box(modifier = Modifier.height(HahoTokens.TouchTargetMin - 8.dp), contentAlignment = Alignment.Center) {
                     Text(
