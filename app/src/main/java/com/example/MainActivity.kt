@@ -312,6 +312,7 @@ internal fun HahoAppContent(
                     state = practiceState,
                     onExit = viewModel::exitActivity,
                     onSpeakPrompt = viewModel::speakCurrentPrompt,
+                    onSpeakText = viewModel::speakPracticeText,
                     onToggleHint = viewModel::toggleHint,
                     onSelectMcq = viewModel::selectMcqOption,
                     onAppendInput = viewModel::appendInputChar,

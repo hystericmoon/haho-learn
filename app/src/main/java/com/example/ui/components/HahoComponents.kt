@@ -61,6 +61,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import com.example.ui.theme.DisabledFill
 import com.example.ui.theme.DisabledInk
 import com.example.ui.theme.FeedbackCorrectAccent
@@ -437,7 +438,9 @@ fun HahoFeedbackSheet(
     onContinue: () -> Unit,
     modifier: Modifier = Modifier,
     /** Tablet layouts ask for a bigger continue button. */
-    buttonMinHeight: Dp = Dp.Unspecified
+    buttonMinHeight: Dp = Dp.Unspecified,
+    /** Tablet layouts: 22sp title, 18sp explanation, 72dp Komo; narrow sheets stack the button below. */
+    large: Boolean = false
 ) {
     val buttonSize = if (buttonMinHeight != Dp.Unspecified) {
         Modifier.heightIn(min = buttonMinHeight + HahoTokens.ShadowMedium)
@@ -461,7 +464,7 @@ fun HahoFeedbackSheet(
                 .testTag("feedback_sheet")
         ) {
             BoxWithConstraints(modifier = Modifier.fillMaxWidth()) {
-                val isWide = maxWidth >= 520.dp
+                val isWide = maxWidth >= (if (large) 640.dp else 520.dp)
                 if (isWide) {
                     Row(
                         modifier = Modifier.fillMaxWidth(),
@@ -497,7 +500,8 @@ fun HahoFeedbackSheet(
                             }
                             Text(
                                 text = explanation,
-                                style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold),
+                                style = (if (large) MaterialTheme.typography.bodyLarge.copy(fontSize = 18.sp, lineHeight = 26.sp)
+                                else MaterialTheme.typography.bodyMedium).copy(fontWeight = FontWeight.SemiBold),
                                 color = InkPurple
                             )
                         }
@@ -522,7 +526,7 @@ fun HahoFeedbackSheet(
                         ) {
                             KomoMascot(
                                 pose = if (isCorrect) KomoPose.CHEERING else KomoPose.TRY_AGAIN,
-                                size = 54.dp,
+                                size = if (large) 72.dp else 54.dp,
                                 animate = false,
                                 contentDesc = if (isCorrect) "Komo bersorak" else "Komo menyemangati"
                             )
@@ -538,17 +542,19 @@ fun HahoFeedbackSheet(
                                         imageVector = if (isCorrect) Icons.Rounded.CheckCircle else Icons.Rounded.Lightbulb,
                                         contentDescription = null,
                                         tint = if (isCorrect) KomoGreen else FeedbackRetryAccent,
-                                        modifier = Modifier.size(20.dp)
+                                        modifier = Modifier.size(if (large) 26.dp else 20.dp)
                                     )
                                     Text(
                                         text = title,
-                                        style = MaterialTheme.typography.titleMedium,
+                                        style = if (large) MaterialTheme.typography.titleLarge.copy(fontSize = 22.sp, lineHeight = 28.sp)
+                                        else MaterialTheme.typography.titleMedium,
                                         color = InkPurple
                                     )
                                 }
                                 Text(
                                     text = explanation,
-                                    style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.SemiBold),
+                                    style = (if (large) MaterialTheme.typography.bodyLarge.copy(fontSize = 18.sp, lineHeight = 26.sp)
+                                    else MaterialTheme.typography.bodySmall).copy(fontWeight = FontWeight.SemiBold),
                                     color = InkPurple
                                 )
                             }

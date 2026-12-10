@@ -116,7 +116,9 @@ fun PracticeScreen(
     onSubmit: () -> Unit,
     onContinue: () -> Unit,
     onReplay: () -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    /** Fase A: speaks the text of a tapped answer option. */
+    onSpeakText: (String) -> Unit = {}
 ) {
     BackHandler(onBack = onExit)
 
@@ -248,6 +250,7 @@ fun PracticeScreen(
                         buttonLabel = finishLabel,
                         onContinue = onContinue,
                         buttonMinHeight = TabletActionHeight,
+                        large = true,
                         modifier = Modifier.bringIntoViewRequester(feedbackRequester)
                     )
                 }
@@ -278,6 +281,7 @@ fun PracticeScreen(
                             onSelectMatchLeft = onSelectMatchLeft,
                             onSelectMatchRight = onSelectMatchRight,
                             onSubmit = onSubmit,
+                            onSpeakText = onSpeakText,
                             layout = layout,
                             feedback = tabletFeedback,
                             modifier = Modifier
@@ -320,6 +324,7 @@ fun PracticeScreen(
                                 onSelectMatchLeft = onSelectMatchLeft,
                                 onSelectMatchRight = onSelectMatchRight,
                                 onSubmit = onSubmit,
+                                onSpeakText = onSpeakText,
                                 layout = layout,
                                 feedback = tabletFeedback,
                                 modifier = Modifier.fillMaxWidth()
@@ -352,6 +357,7 @@ fun PracticeScreen(
                                 onSelectMatchLeft = onSelectMatchLeft,
                                 onSelectMatchRight = onSelectMatchRight,
                                 onSubmit = onSubmit,
+                                onSpeakText = onSpeakText,
                                 modifier = Modifier
                                     .weight(0.50f)
                                     .verticalScroll(rememberScrollState())
@@ -391,6 +397,7 @@ fun PracticeScreen(
                                 onSelectMatchLeft = onSelectMatchLeft,
                                 onSelectMatchRight = onSelectMatchRight,
                                 onSubmit = onSubmit,
+                                onSpeakText = onSpeakText,
                                 modifier = Modifier.fillMaxWidth()
                             )
                             HahoFeedbackSheet(
@@ -413,6 +420,10 @@ fun PracticeScreen(
 /** Visible height of the main action ("Periksa Jawaban", "Lanjut") on tablet layouts. */
 private val TabletActionHeight = 72.dp
 
+/** Math visual scale on tablets (1f = phone size). */
+private const val TabletVisualScaleLandscape = 2f
+private const val TabletVisualScalePortrait = 1.8f
+
 @Composable
 private fun QuestionStagePane(
     item: PracticeItem,
@@ -423,8 +434,13 @@ private fun QuestionStagePane(
 ) {
     val tablet = layout != HahoLayout.COMPACT
     val landscape = layout == HahoLayout.TABLET_LANDSCAPE
+    BoxWithConstraints(modifier = modifier) {
+    // Landscape: the pane scrolls when its content is taller than the screen; the card is at
+    // least as tall as the pane so the visual can use the free space.
+    val paneHeight = maxHeight
+    val hintReserve = if (showHint) 128.dp else 0.dp
     Column(
-        modifier = modifier,
+        modifier = if (landscape) Modifier.fillMaxSize().verticalScroll(rememberScrollState()) else Modifier,
         verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
         HahoTile(
@@ -432,12 +448,14 @@ private fun QuestionStagePane(
             cornerRadius = HahoTokens.RadiusLarge,
             shadowSize = HahoTokens.ShadowMedium,
             contentPadding = PaddingValues(20.dp),
-            modifier = Modifier
-                .fillMaxWidth()
-                .then(if (landscape) Modifier.weight(1f) else Modifier)
+            modifier = Modifier.fillMaxWidth()
         ) {
             Column(
-                modifier = if (landscape) Modifier.fillMaxSize() else Modifier,
+                modifier = if (landscape) {
+                    Modifier
+                        .fillMaxWidth()
+                        .heightIn(min = (paneHeight - hintReserve - 40.dp - HahoTokens.ShadowMedium).coerceAtLeast(0.dp))
+                } else Modifier,
                 verticalArrangement = Arrangement.spacedBy(14.dp)
             ) {
                 Row(
@@ -482,14 +500,19 @@ private fun QuestionStagePane(
                             .fillMaxWidth(),
                         contentAlignment = Alignment.Center
                     ) {
-                        MathVisualCard(visual = item.visual, revealAnswer = revealAnswer)
+                        MathVisualCard(visual = item.visual, revealAnswer = revealAnswer, scale = TabletVisualScaleLandscape)
                     }
                 }
             }
         }
 
         if (layout == HahoLayout.TABLET_PORTRAIT && item.visual != null) {
-            MathVisualCard(visual = item.visual, revealAnswer = revealAnswer)
+            MathVisualCard(
+                visual = item.visual,
+                revealAnswer = revealAnswer,
+                scale = TabletVisualScalePortrait,
+                modifier = Modifier.padding(vertical = 8.dp)
+            )
         }
 
         if (showHint) {
@@ -523,6 +546,7 @@ private fun QuestionStagePane(
             }
         }
     }
+    }
 }
 
 @Composable
@@ -540,6 +564,7 @@ private fun AnswerInteractionPane(
     onSubmit: () -> Unit,
     modifier: Modifier = Modifier,
     layout: HahoLayout = HahoLayout.COMPACT,
+    onSpeakText: (String) -> Unit = {},
     /** Tablet layouts: in-flow feedback shown in place of the check button once submitted. */
     feedback: (@Composable () -> Unit)? = null
 ) {
@@ -554,7 +579,10 @@ private fun AnswerInteractionPane(
                 selected = state.selectedMcqOption,
                 correctAnswer = item.answer,
                 isSubmitted = state.isSubmitted,
-                onSelect = onSelectMcq,
+                onSelect = { option ->
+                    onSelectMcq(option)
+                    if (state.fase == "A" && !state.isSubmitted) onSpeakText(option)
+                },
                 layout = layout,
                 modifier = if (layout == HahoLayout.TABLET_LANDSCAPE) Modifier.weight(1f) else Modifier
             )

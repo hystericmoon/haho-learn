@@ -1329,6 +1329,11 @@ class HahoViewModel(
         speaker.speak(item.audioText, useEnglish = state.subject == SubjectKey.BINGGRIS)
     }
 
+    /** Fase A: reads a tapped answer option aloud. */
+    fun speakPracticeText(text: String) {
+        speaker.speak(text, useEnglish = _practiceState.value.subject == SubjectKey.BINGGRIS)
+    }
+
     fun toggleHint() {
         _practiceState.update { it.copy(showHint = !it.showHint) }
     }
