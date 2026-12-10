@@ -52,6 +52,20 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.material.icons.rounded.KeyboardArrowDown
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.ui.layout.onGloballyPositioned
+import androidx.compose.ui.layout.positionInParent
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.sp
+import com.example.ui.components.HahoLayout
+import com.example.ui.components.hahoLayout
+import com.example.ui.components.hahoUseSplit
+import kotlinx.coroutines.launch
+import kotlin.math.roundToInt
 import com.example.R
 import com.example.data.SubjectKey
 import com.example.data.model.PracticeItem
@@ -117,11 +131,17 @@ fun ReadingScreen(
         (state.currentIndex + if (state.isSubmitted) 1 else 0).toFloat() / lesson.questions.size
     } else 0f
 
-    Column(
+    BoxWithConstraints(
         modifier = modifier
             .fillMaxSize()
             .notebookDotBackground()
             .windowInsetsPadding(WindowInsets.safeDrawing)
+    ) {
+    val layout = hahoLayout(maxWidth, maxHeight)
+    val tablet = layout != HahoLayout.COMPACT
+    Column(
+        modifier = Modifier
+            .fillMaxSize()
             .padding(horizontal = 20.dp, vertical = 14.dp),
         verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
@@ -172,10 +192,11 @@ fun ReadingScreen(
             )
         }
 
-        // Tablet split-pane: Left = Story + Kamus Kecil, Right = Comprehension Questions
+        // Landscape (tablet or wide phone): story | questions split. Tablet portrait: one centred
+        // column. Phones: one column plus a "Ke pertanyaan" chip.
         BoxWithConstraints(modifier = Modifier.weight(1f)) {
-            val isWide = maxWidth >= 680.dp
-            if (isWide) {
+            val useSplit = hahoUseSplit(layout, maxWidth)
+            if (useSplit) {
                 Row(
                     modifier = Modifier.fillMaxSize(),
                     horizontalArrangement = Arrangement.spacedBy(18.dp)
@@ -183,6 +204,7 @@ fun ReadingScreen(
                     ReadingPassagePane(
                         lesson = lesson,
                         onSpeakPassage = onSpeakPassage,
+                        largeText = tablet,
                         modifier = Modifier
                             .weight(0.54f)
                             .verticalScroll(rememberScrollState())
@@ -199,25 +221,50 @@ fun ReadingScreen(
                     )
                 }
             } else {
-                Column(
-                    modifier = Modifier
-                        .fillMaxSize()
-                        .verticalScroll(rememberScrollState()),
-                    verticalArrangement = Arrangement.spacedBy(14.dp)
-                ) {
-                    ReadingPassagePane(
-                        lesson = lesson,
-                        onSpeakPassage = onSpeakPassage,
-                        modifier = Modifier.fillMaxWidth()
-                    )
-                    ReadingQuestionPane(
-                        question = question,
-                        state = state,
-                        onSpeakQuestion = onSpeakQuestion,
-                        onSelectOption = onSelectOption,
-                        onSubmit = onSubmit,
-                        modifier = Modifier.fillMaxWidth()
-                    )
+                val scrollState = rememberScrollState()
+                val scope = rememberCoroutineScope()
+                var questionTop by remember { mutableIntStateOf(0) }
+                val viewportPx = with(LocalDensity.current) { maxHeight.roundToPx() }
+                // Phones only: the chip shows until the first question is mostly on screen.
+                val showJumpChip = !tablet && scrollState.value + viewportPx * 0.75f < questionTop
+                Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.TopCenter) {
+                    Column(
+                        modifier = Modifier
+                            .widthIn(max = 720.dp)
+                            .fillMaxSize()
+                            .verticalScroll(scrollState),
+                        verticalArrangement = Arrangement.spacedBy(if (tablet) 20.dp else 14.dp)
+                    ) {
+                        ReadingPassagePane(
+                            lesson = lesson,
+                            onSpeakPassage = onSpeakPassage,
+                            largeText = tablet,
+                            modifier = Modifier.fillMaxWidth()
+                        )
+                        ReadingQuestionPane(
+                            question = question,
+                            state = state,
+                            onSpeakQuestion = onSpeakQuestion,
+                            onSelectOption = onSelectOption,
+                            onSubmit = onSubmit,
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .onGloballyPositioned { questionTop = it.positionInParent().y.roundToInt() }
+                        )
+                    }
+                    if (showJumpChip) {
+                        HahoButton(
+                            text = "Ke pertanyaan",
+                            onClick = { scope.launch { scrollState.animateScrollTo(questionTop) } },
+                            fillColor = SunYellow,
+                            leadingIcon = Icons.Rounded.KeyboardArrowDown,
+                            shadowSize = HahoTokens.ShadowSmall,
+                            contentPadding = PaddingValues(horizontal = 16.dp, vertical = 10.dp),
+                            modifier = Modifier
+                                .align(Alignment.BottomEnd)
+                                .testTag("reading_jump_to_questions")
+                        )
+                    }
                 }
             }
         }
@@ -228,8 +275,11 @@ fun ReadingScreen(
             explanation = question.explanation,
             cpRef = question.cpRef,
             buttonLabel = if (isLast) "Selesai & Ambil Stiker" else "Lanjut",
-            onContinue = onContinue
+            onContinue = onContinue,
+            buttonMinHeight = if (tablet) 72.dp else Dp.Unspecified,
+            large = tablet
         )
+    }
     }
 }
 
@@ -238,7 +288,9 @@ fun ReadingScreen(
 private fun ReadingPassagePane(
     lesson: ReadingLesson,
     onSpeakPassage: () -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    /** Tablet: 18sp story text with 1.6 line height. */
+    largeText: Boolean = false
 ) {
     var selectedVocab by remember(lesson.id) { mutableStateOf<VocabItem?>(lesson.vocabulary.firstOrNull()) }
 
@@ -277,7 +329,8 @@ private fun ReadingPassagePane(
             lesson.paragraphs.forEach { para ->
                 Text(
                     text = para,
-                    style = MaterialTheme.typography.bodyLarge,
+                    style = if (largeText) MaterialTheme.typography.bodyLarge.copy(fontSize = 18.sp, lineHeight = 29.sp)
+                    else MaterialTheme.typography.bodyLarge,
                     color = InkPurple
                 )
             }
@@ -306,14 +359,20 @@ private fun ReadingPassagePane(
                                 fillColor = if (active) SunYellow else SurfaceWhite,
                                 cornerRadius = HahoTokens.RadiusPill,
                                 shadowSize = 2.dp,
-                                contentPadding = PaddingValues(horizontal = 12.dp, vertical = 6.dp),
+                                contentPadding = PaddingValues(horizontal = 14.dp, vertical = 8.dp),
+                                modifier = Modifier.heightIn(min = HahoTokens.TouchTargetMin),
                                 onClick = { selectedVocab = vocab }
                             ) {
-                                Text(
-                                    text = vocab.word,
-                                    style = MaterialTheme.typography.labelMedium,
-                                    color = InkPurple
-                                )
+                                Box(
+                                    modifier = Modifier.heightIn(min = HahoTokens.TouchTargetMin - 16.dp),
+                                    contentAlignment = Alignment.Center
+                                ) {
+                                    Text(
+                                        text = vocab.word,
+                                        style = MaterialTheme.typography.labelLarge,
+                                        color = InkPurple
+                                    )
+                                }
                             }
                         }
                     }
