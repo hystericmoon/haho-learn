@@ -3,15 +3,16 @@
 Last updated: 2026-12-10
 
 ## Next up
-1. Merge PR #1 (publishes v1.4 to installed tablets). After the update, a family whose child is on two tablets sees that child twice once: each device gets its own random cloud key (`CloudKeys`). Delete the duplicate in the parent area.
-2. Gemini voice: release the new App Check key. Cause (2026-12-10): the old reCAPTCHA key `6LdfNEMu…` did not allow apps installed outside the Play Store, and that setting cannot be changed on an existing key. New Android key `6LfC7kMu…` ("Haho Learn Android (non-Play)", package `com.aistudio.haholearn.kmdrtx`, non-Play Store apps on) is created, registered in Firebase App Check, and set in `recaptcha_site_key`. Until tablets install the next release, Gemini voice stays on the device-voice fallback. After the update, check "Suara Gemini" in the parent area. Free tier: 10,000 reCAPTCHA assessments per month (Spark plan, no billing account).
-3. On the real Samsung Tab S2 (Android 7, 1024×768dp): cold start < 3 s, no jank on practice, TalkBack pass on Home → Practice → Feedback, Fase A option audio.
+1. On the real Samsung Tab S2 (Android 7, 1024×768dp): cold start < 3 s, no jank on practice, TalkBack pass on Home → Practice → Feedback, Fase A option audio.
+2. Families with a child on two tablets see that child twice once after v1.4 (each device has its own random cloud key, `CloudKeys`): delete the duplicate in the parent area. A deleted child can also come back from another tablet that still has it locally.
+3. Optional: delete the unused old reCAPTCHA key `6LdfNEMu…` in Google Cloud → Fraud Defense → Keys.
 4. Remaining "text_clipped" audit items (34) are intended ellipsis on phones (home card chips, reading/create headers) and 2-line CP descriptions in the parent area.
 
 First prompt to type:
-> Read docs/progress.md. Here is the "Suara Gemini" reason from the parent area and my Firebase App Check console screenshots: <paste>. Finish the Gemini voice fix.
+> Read docs/progress.md. The Samsung Tab S2 is connected over USB. Do Next up item 1.
 
 ## History
+- 2026-12-10: PR #1 merged, v1.4 (build 5) published. Gemini voice confirmed working on a tablet with the new App Check key.
 - 2026-12-10: Gemini voice cause found and fixed in the console: new reCAPTCHA Android key that allows non-Play Store installs, registered in Firebase App Check and in `firebase_config.xml`.
 - 2026-12-10: Cut-off text. Audit heuristic fixed (`UiAuditTest`: line width is right minus left, centred text no longer flagged): text_clipped 114 → 34. Real cuts on narrow phones fixed: practice topic title and Home subject name and "Area Orang Tua" may wrap to 2 lines; phonics mic and "Sudah Ucapkan" buttons stack below 400dp. Nothing was cut on the Tab S2.
 - 2026-12-10: Deleting a child now also deletes its cloud progress and mastery docs (child doc last). The cloud key is stored as "pending delete" before the local delete, so sync snapshots cannot bring the child back; failed deletes retry at the next sign-in sync. Known limit: another device that still has the deleted child locally can push it back on its next full sync.
