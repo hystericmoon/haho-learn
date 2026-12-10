@@ -3,12 +3,12 @@
 Last updated: 2026-12-10
 
 ## Next up
-1. Check whether Gemini voice works on the real tablet. Evidence: `refs/bugs/appcheck-token-invalid.jpg` ("Firebase App Check token is invalid" → falls back to device voice). Two suspects in `AppCheckInit.kt`: (a) the reCAPTCHA Enterprise key AI Studio provisioned may not allow the SHA-256 of the CI `debug.keystore`; (b) a device that once ran an AI Studio build keeps `harness_debug_token_received=true` and stays on the Debug provider with a token Firebase no longer accepts. The AI Studio "harness" debug-token path is dead code now that AI Studio is gone; remove it as part of the fix.
+1. Gemini voice: "Firebase App Check token is invalid" (`refs/bugs/appcheck-token-invalid.jpg`). Code side handled on branch claude/zen-heisenberg-0mkrjb (fast fallback, kid-safe copy, parent diagnostic in Voice settings). Remaining is Firebase console: App Check → Apps → Android app `com.aistudio.haholearn.kmdrtx` must have the reCAPTCHA provider registered with the key in `res/values/firebase_config.xml`; in Google Cloud → reCAPTCHA, that key must be an Android key allowing package `com.aistudio.haholearn.kmdrtx`. Read the reason shown in the parent area to confirm.
 2. Fix the 2 warnings from `python3 scripts/periksa_bahasa.py`: "APK" in user-facing copy at `ui/HahoViewModel.kt:879` and `data/update/AppUpdateManager.kt:334`.
 3. Check the plan's "Done means" items on the real Android 7 tablet: cold start < 3 s, no jank on the practice screen.
 
 First prompt to type:
-> Read docs/progress.md. Diagnose the App Check "token is invalid" error in the Gemini TTS path (see refs/bugs/appcheck-token-invalid.jpg) and tell me what to change in Firebase console vs code.
+> Read docs/progress.md. Here is the "Suara Gemini" reason from the parent area and my Firebase App Check console screenshots: <paste>. Finish the Gemini voice fix.
 
 ## History
 - 2026-12-10: Moved from Google AI Studio to Claude Code. Docs moved out of `public/assets/aistudio/` into `CLAUDE.md` and `docs/`; AI Studio scaffolding removed (`metadata.json`, `firebase-blueprint.json`, template comments). Firebase project, applicationId and signing unchanged.
