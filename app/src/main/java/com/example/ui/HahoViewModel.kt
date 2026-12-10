@@ -1981,22 +1981,24 @@ class HahoViewModel(
     }
 
     fun openForgotPinChallenge() {
-        val challenges = listOf(
-            "17 × 6 = ?" to "102",
-            "14 × 8 = ?" to "112",
-            "19 × 5 = ?" to "95",
-            "16 × 7 = ?" to "112"
-        )
-        val picked = challenges[(System.currentTimeMillis() % challenges.size).toInt()]
+        val (prompt, expected) = newRecoveryChallenge()
         _parentState.update {
             it.copy(
                 pinMode = ParentPinMode.FORGOT_CHALLENGE,
                 pinInput = "",
                 pinError = null,
-                recoveryPrompt = picked.first,
-                recoveryExpected = picked.second
+                recoveryPrompt = prompt,
+                recoveryExpected = expected
             )
         }
+        refreshPinLockState()
+    }
+
+    /** Random 2-digit × 2-digit product: a new one per attempt, so answers can't be memorised. */
+    private fun newRecoveryChallenge(): Pair<String, String> {
+        val a = kotlin.random.Random.nextInt(23, 50)
+        val b = kotlin.random.Random.nextInt(13, 20)
+        return "$a × $b = ?" to (a * b).toString()
     }
 
     fun cancelForgotPinChallenge() {
@@ -2011,7 +2013,9 @@ class HahoViewModel(
 
     fun appendParentPinDigit(digit: String) {
         val state = _parentState.value
-        if (state.pinMode == ParentPinMode.UNLOCK && state.pinLockRemainingSeconds > 0) return
+        if (state.pinLockRemainingSeconds > 0 &&
+            (state.pinMode == ParentPinMode.UNLOCK || state.pinMode == ParentPinMode.FORGOT_CHALLENGE)
+        ) return
         val maxLen = if (state.pinMode == ParentPinMode.FORGOT_CHALLENGE) 4 else 4
         if (state.pinInput.length >= maxLen) return
         val updated = state.pinInput + digit
@@ -2032,7 +2036,9 @@ class HahoViewModel(
 
     fun submitForgotChallengeAnswer() {
         val state = _parentState.value
+        if (state.pinLockRemainingSeconds > 0) return
         if (state.pinInput.trim() == state.recoveryExpected) {
+            savePinLockout(PinSecurity.LockoutState())
             viewModelScope.launch {
                 repository.clearParentPin()
                 _parentState.update {
@@ -2045,12 +2051,18 @@ class HahoViewModel(
                 }
             }
         } else {
+            // Wrong answers share the PIN lockout, and each attempt gets a fresh question.
+            savePinLockout(PinSecurity.registerFailure(loadPinLockout(), System.currentTimeMillis()))
+            val (prompt, expected) = newRecoveryChallenge()
             _parentState.update {
                 it.copy(
                     pinInput = "",
-                    pinError = "Jawaban belum tepat. Silakan hitung kembali."
+                    pinError = "Jawaban belum tepat. Silakan hitung kembali.",
+                    recoveryPrompt = prompt,
+                    recoveryExpected = expected
                 )
             }
+            refreshPinLockState()
         }
     }
 
