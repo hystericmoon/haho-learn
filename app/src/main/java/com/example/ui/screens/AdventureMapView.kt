@@ -250,7 +250,7 @@ private fun ActiveQuestStoryCard(
                     contentDescription = "Dengarkan cerita misi",
                     onClick = onSpeakStory,
                     fillColor = SurfaceWhite,
-                    size = 42.dp,
+                    size = HahoTokens.TouchTargetMin,
                     modifier = Modifier.testTag("adventure_speak_story_button")
                 )
             }

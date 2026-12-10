@@ -25,6 +25,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.sizeIn
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -54,6 +55,7 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
@@ -103,7 +105,14 @@ fun HahoTile(
     Box(
         modifier = modifier
             .padding(end = shadowSize, bottom = shadowSize)
-            .defaultMinSize(minWidth = HahoTokens.TouchTargetMin, minHeight = HahoTokens.TouchTargetMin)
+            .then(
+                if (onClick != null) {
+                    // sizeIn (not defaultMinSize) so an outer heightIn() cannot shrink the target below 48dp
+                    Modifier.sizeIn(minWidth = HahoTokens.TouchTargetMin, minHeight = HahoTokens.TouchTargetMin)
+                } else {
+                    Modifier.defaultMinSize(minWidth = HahoTokens.TouchTargetMin, minHeight = HahoTokens.TouchTargetMin)
+                }
+            )
             .ranselStickerSurface(
                 fillColor = effectiveFill,
                 borderColor = borderColor,
@@ -164,7 +173,7 @@ fun HahoButton(
     Box(
         modifier = modifier
             .padding(end = shadowSize, bottom = shadowSize)
-            .defaultMinSize(minWidth = HahoTokens.TouchTargetMin, minHeight = 52.dp)
+            .sizeIn(minWidth = HahoTokens.TouchTargetMin, minHeight = 52.dp)
             .ranselStickerSurface(
                 fillColor = bgColor,
                 borderColor = InkPurple,
@@ -203,8 +212,10 @@ fun HahoButton(
                 text = text,
                 style = MaterialTheme.typography.labelLarge,
                 color = fgColor,
-                maxLines = 1,
-                overflow = TextOverflow.Ellipsis
+                textAlign = TextAlign.Center,
+                maxLines = 2,
+                overflow = TextOverflow.Ellipsis,
+                modifier = Modifier.weight(1f, fill = false)
             )
             if (trailingIcon != null) {
                 Spacer(Modifier.width(8.dp))

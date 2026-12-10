@@ -359,7 +359,7 @@ private fun DrawingToolsPane(
                         val selected = selectedColorHex == hex
                         Box(
                             modifier = Modifier
-                                .size(42.dp)
+                                .size(HahoTokens.TouchTargetMin)
                                 .clip(CircleShape)
                                 .background(Color(hex))
                                 .border(

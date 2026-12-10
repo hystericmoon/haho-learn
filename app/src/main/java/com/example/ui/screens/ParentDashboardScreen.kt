@@ -42,6 +42,7 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.example.data.SubjectKey
@@ -219,7 +220,7 @@ fun ParentDashboardScreen(
                 // Single clean child switcher pill
                 Row(
                     modifier = Modifier
-                        .heightIn(min = 44.dp)
+                        .heightIn(min = HahoTokens.TouchTargetMin)
                         .clip(RoundedCornerShape(HahoTokens.RadiusPill))
                         .background(SurfaceWhite)
                         .border(2.dp, InkPurple, RoundedCornerShape(HahoTokens.RadiusPill))
@@ -554,7 +555,7 @@ private fun SegmentedTabItem(
 ) {
     Row(
         modifier = modifier
-            .heightIn(min = 42.dp)
+            .heightIn(min = HahoTokens.TouchTargetMin)
             .clip(RoundedCornerShape(HahoTokens.RadiusPill))
             .background(if (selected) SunYellow else PaperWarm.copy(alpha = 0f))
             .then(
@@ -573,7 +574,8 @@ private fun SegmentedTabItem(
                 fontWeight = if (selected) FontWeight.ExtraBold else FontWeight.SemiBold
             ),
             color = if (selected) InkPurple else InkPurpleMuted,
-            maxLines = 1,
+            textAlign = TextAlign.Center,
+            maxLines = 2,
             overflow = TextOverflow.Ellipsis
         )
         if (showDot) {

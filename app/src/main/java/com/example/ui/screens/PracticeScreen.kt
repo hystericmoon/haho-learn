@@ -4,6 +4,12 @@ import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.ExperimentalFoundationApi
+import kotlinx.coroutines.delay
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.foundation.relocation.bringIntoViewRequester
+import androidx.compose.foundation.relocation.BringIntoViewRequester
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
@@ -82,6 +88,7 @@ import com.example.ui.theme.PastelSky
 import com.example.ui.theme.SunYellow
 import com.example.ui.theme.SurfaceWhite
 
+@OptIn(androidx.compose.foundation.ExperimentalFoundationApi::class)
 @Composable
 fun PracticeScreen(
     state: PracticeUiState,
@@ -240,6 +247,13 @@ fun PracticeScreen(
                     )
                 }
             } else {
+                val feedbackRequester = remember { BringIntoViewRequester() }
+                LaunchedEffect(state.isSubmitted) {
+                    if (state.isSubmitted) {
+                        delay(260)
+                        feedbackRequester.bringIntoView()
+                    }
+                }
                 Column(
                     modifier = Modifier
                         .fillMaxSize()
@@ -266,23 +280,39 @@ fun PracticeScreen(
                         onSubmit = onSubmit,
                         modifier = Modifier.fillMaxWidth()
                     )
+                    HahoFeedbackSheet(
+                        visible = state.isSubmitted,
+                        isCorrect = state.isCurrentCorrect,
+                        explanation = item.explanation,
+                        cpRef = item.cpRef,
+                        buttonLabel = if (isLastItem) {
+                            stringResource(R.string.practice_finish)
+                        } else {
+                            stringResource(R.string.practice_next)
+                        },
+                        onContinue = onContinue,
+                        modifier = Modifier.bringIntoViewRequester(feedbackRequester)
+                    )
                 }
             }
         }
 
-        // Bottom Feedback Sheet after submitting
-        HahoFeedbackSheet(
-            visible = state.isSubmitted,
-            isCorrect = state.isCurrentCorrect,
-            explanation = item.explanation,
-            cpRef = item.cpRef,
-            buttonLabel = if (isLastItem) {
-                stringResource(R.string.practice_finish)
-            } else {
-                stringResource(R.string.practice_next)
-            },
-            onContinue = onContinue
-        )
+        // Tablet: feedback sheet overlays the content area. Phones render it inside the scroll flow below.
+        if (isWide) {
+
+            HahoFeedbackSheet(
+                visible = state.isSubmitted,
+                isCorrect = state.isCurrentCorrect,
+                explanation = item.explanation,
+                cpRef = item.cpRef,
+                buttonLabel = if (isLastItem) {
+                    stringResource(R.string.practice_finish)
+                } else {
+                    stringResource(R.string.practice_next)
+                },
+                onContinue = onContinue
+            )
+        }
         }
     }
 }

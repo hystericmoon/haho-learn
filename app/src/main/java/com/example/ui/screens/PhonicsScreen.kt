@@ -496,7 +496,7 @@ fun PhonicsScreen(
                                                 contentDescription = "Dengar contoh kalimat",
                                                 onClick = onSpeakSentence,
                                                 fillColor = SurfaceWhite,
-                                                size = 44.dp
+                                                size = HahoTokens.TouchTargetMin
                                             )
                                         }
                                     }
