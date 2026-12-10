@@ -30,6 +30,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
+import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
@@ -78,6 +79,7 @@ fun ParentPinGateScreen(
         }
     }
 
+    val pinLocked = state.pinLockRemainingSeconds > 0
     val titleText = when (state.pinMode) {
         ParentPinMode.CREATE_FIRST -> "Buat PIN Orang Tua"
         ParentPinMode.CONFIRM_NEW -> "Ulangi PIN Baru"
@@ -130,11 +132,11 @@ fun ParentPinGateScreen(
                     )
                     PinNumericPadPane(
                         state = state,
-                        onAppendDigit = onAppendDigit,
-                        onBackspace = onBackspace,
-                        onClear = onClear,
+                        onAppendDigit = { if (!pinLocked) onAppendDigit(it) },
+                        onBackspace = { if (!pinLocked) onBackspace() },
+                        onClear = { if (!pinLocked) onClear() },
                         onSubmitRecoveryAnswer = onSubmitRecoveryAnswer,
-                        modifier = Modifier.weight(0.52f)
+                        modifier = Modifier.weight(0.52f).alpha(if (pinLocked) 0.4f else 1f)
                     )
                 }
             } else {
@@ -158,11 +160,11 @@ fun ParentPinGateScreen(
                     )
                     PinNumericPadPane(
                         state = state,
-                        onAppendDigit = onAppendDigit,
-                        onBackspace = onBackspace,
-                        onClear = onClear,
+                        onAppendDigit = { if (!pinLocked) onAppendDigit(it) },
+                        onBackspace = { if (!pinLocked) onBackspace() },
+                        onClear = { if (!pinLocked) onClear() },
                         onSubmitRecoveryAnswer = onSubmitRecoveryAnswer,
-                        modifier = Modifier.fillMaxWidth()
+                        modifier = Modifier.fillMaxWidth().alpha(if (pinLocked) 0.4f else 1f)
                     )
                 }
             }
