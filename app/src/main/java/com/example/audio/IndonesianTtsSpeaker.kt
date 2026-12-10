@@ -61,7 +61,9 @@ class IndonesianTtsSpeaker(context: Context) {
 
     fun setUseGeminiTts(enabled: Boolean) {
         useGeminiTts = enabled
-        if (!enabled) {
+        if (enabled) {
+            warmUpGemini()
+        } else {
             speakJob?.cancel()
             geminiEngine.stopPlayback()
             statusListener?.invoke(false, null)
@@ -72,6 +74,31 @@ class IndonesianTtsSpeaker(context: Context) {
         geminiVoiceName = GeminiTtsEngine.AVAILABLE_VOICES
             .firstOrNull { it.id == voiceName }
             ?.id ?: GeminiTtsEngine.DEFAULT_VOICE
+        if (useGeminiTts) {
+            warmUpGemini()
+        }
+    }
+
+    fun warmUpGemini() {
+        if (!useGeminiTts) return
+        val voice = geminiVoiceName
+        speakerScope.launch {
+            geminiEngine.warmUp(voice)
+        }
+    }
+
+    fun prefetch(text: String, useEnglish: Boolean = false, slowMode: Boolean = false) {
+        if (!useGeminiTts || text.isBlank()) return
+        val naturalText = formatNaturalSpeech(text, useEnglish)
+        val voiceToUse = geminiVoiceName
+        speakerScope.launch {
+            geminiEngine.prefetch(
+                text = naturalText,
+                voiceName = voiceToUse,
+                useEnglish = useEnglish,
+                slowMode = slowMode
+            )
+        }
     }
 
     private fun initEngine(preferGoogle: Boolean) {
@@ -261,7 +288,11 @@ class IndonesianTtsSpeaker(context: Context) {
                     voiceName = voiceToUse,
                     useEnglish = useEnglish,
                     slowMode = slowMode,
-                    speechRate = rateToUse
+                    speechRate = rateToUse,
+                    onAudioStarted = {
+                        // Hide loading spinner the moment the first streamed audio frame plays.
+                        statusListener?.invoke(false, null)
+                    }
                 )
                 if (result.isSuccess) {
                     statusListener?.invoke(false, null)
