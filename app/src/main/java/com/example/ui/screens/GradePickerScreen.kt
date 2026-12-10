@@ -9,6 +9,7 @@ import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -36,7 +37,10 @@ import com.example.ui.components.HahoIconButton
 import com.example.ui.components.HahoStickerBadge
 import com.example.ui.components.HahoTile
 import com.example.ui.components.KomoMascot
+import com.example.ui.components.HahoLayout
 import com.example.ui.components.KomoPose
+import com.example.ui.components.hahoLayout
+import com.example.ui.components.hahoUseSplit
 import com.example.ui.components.notebookDotBackground
 import com.example.ui.theme.HahoTokens
 import com.example.ui.theme.InkPurple
@@ -85,9 +89,32 @@ fun GradePickerScreen(
             .windowInsetsPadding(WindowInsets.safeDrawing)
             .padding(20.dp)
     ) {
-        val isWide = maxWidth >= 680.dp
+        val layout = hahoLayout(maxWidth, maxHeight)
+        val isWide = hahoUseSplit(layout, maxWidth)
 
-        if (isWide) {
+        if (layout == HahoLayout.TABLET_PORTRAIT) {
+            // Welcome card on top, then a 2 x 3 grid that fills the remaining height.
+            Column(
+                modifier = Modifier.fillMaxSize(),
+                verticalArrangement = Arrangement.spacedBy(16.dp)
+            ) {
+                WelcomeHeroCard(
+                    canCancel = canCancel,
+                    compact = true,
+                    onCancel = onCancel,
+                    modifier = Modifier.fillMaxWidth()
+                )
+                GradeGrid(
+                    currentKelas = currentKelas,
+                    columns = 2,
+                    onSelectKelas = onSelectKelas,
+                    large = true,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .weight(1f)
+                )
+            }
+        } else if (isWide) {
             Row(
                 modifier = Modifier.fillMaxSize(),
                 horizontalArrangement = Arrangement.spacedBy(24.dp),
@@ -202,7 +229,8 @@ private fun GradeGrid(
     currentKelas: Int,
     columns: Int,
     onSelectKelas: (Int) -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    large: Boolean = false
 ) {
     val rows = GRADE_OPTIONS.chunked(columns)
     Column(
@@ -211,7 +239,9 @@ private fun GradeGrid(
     ) {
         rows.forEach { rowItems ->
             Row(
-                modifier = Modifier.fillMaxWidth(),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .then(if (large) Modifier.weight(1f) else Modifier),
                 horizontalArrangement = Arrangement.spacedBy(14.dp)
             ) {
                 rowItems.forEach { option ->
@@ -224,12 +254,13 @@ private fun GradeGrid(
                         onClick = { onSelectKelas(option.kelas) },
                         modifier = Modifier
                             .weight(1f)
+                            .then(if (large) Modifier.fillMaxHeight() else Modifier)
                             .testTag("grade_tile_${option.kelas}")
                     ) {
                         Column(
-                            modifier = Modifier.fillMaxWidth(),
+                            modifier = if (large) Modifier.fillMaxSize() else Modifier.fillMaxWidth(),
                             horizontalAlignment = Alignment.CenterHorizontally,
-                            verticalArrangement = Arrangement.spacedBy(6.dp)
+                            verticalArrangement = if (large) Arrangement.spacedBy(8.dp, Alignment.CenterVertically) else Arrangement.spacedBy(6.dp)
                         ) {
                             HahoStickerBadge(
                                 text = option.fase,
@@ -238,15 +269,15 @@ private fun GradeGrid(
                             )
                             Text(
                                 text = "Kelas ${option.kelas}",
-                                style = MaterialTheme.typography.headlineMedium,
+                                style = if (large) MaterialTheme.typography.headlineLarge else MaterialTheme.typography.headlineMedium,
                                 color = InkPurple
                             )
                             Text(
                                 text = option.subtitle,
-                                style = MaterialTheme.typography.bodySmall,
+                                style = if (large) MaterialTheme.typography.bodyLarge else MaterialTheme.typography.bodyMedium,
                                 color = InkPurple,
                                 textAlign = TextAlign.Center,
-                                maxLines = 2
+                                maxLines = if (large) 3 else 2
                             )
                         }
                     }
