@@ -1,9 +1,9 @@
 {
-  "latest_version_code": 4,
-  "latest_version_name": "1.3",
-  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.3/haho-learn-v1.3.apk",
+  "latest_version_code": 5,
+  "latest_version_name": "1.4",
+  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.4/haho-learn-v1.4.apk",
   "store_url": "https://github.com/hystericmoon/haho-learn/releases/latest",
-  "release_notes": "Pembaruan v1.3: suara alami Gemini 3.1 Flash kini jauh lebih cepat dengan streaming audio langsung, pra-muat soal berikutnya, dan cache perangkat agar putar ulang instan.",
+  "release_notes": "Pembaruan v1.4: jika suara Gemini belum bisa dipakai, aplikasi langsung beralih ke suara tablet tanpa menunggu. Orang tua bisa melihat status suara Gemini dan menekan \"Coba lagi\" di pengaturan suara.",
   "content_version": 1,
   "content_files": []
 }

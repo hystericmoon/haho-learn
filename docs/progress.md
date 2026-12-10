@@ -3,7 +3,7 @@
 Last updated: 2026-12-10
 
 ## Next up
-1. Gemini voice: "Firebase App Check token is invalid" (`refs/bugs/appcheck-token-invalid.jpg`). Code side handled on branch claude/zen-heisenberg-0mkrjb (fast fallback, kid-safe copy, parent diagnostic in Voice settings). Remaining is Firebase console: App Check → Apps → Android app `com.aistudio.haholearn.kmdrtx` must have the reCAPTCHA provider registered with the key in `res/values/firebase_config.xml`; in Google Cloud → reCAPTCHA, that key must be an Android key allowing package `com.aistudio.haholearn.kmdrtx`. Read the reason shown in the parent area to confirm.
+1. Gemini voice: "Firebase App Check token is invalid" (`refs/bugs/appcheck-token-invalid.jpg`). Code side done in v1.4 (fast fallback, kid-safe copy, parent diagnostic in Voice settings). Remaining is Firebase console: App Check → Apps → Android app `com.aistudio.haholearn.kmdrtx` must have the reCAPTCHA provider registered with the key in `res/values/firebase_config.xml`; in Google Cloud → reCAPTCHA, that key must be an Android key allowing package `com.aistudio.haholearn.kmdrtx`. Read the reason shown in the parent area to confirm.
 2. Fix the 2 warnings from `python3 scripts/periksa_bahasa.py`: "APK" in user-facing copy at `ui/HahoViewModel.kt:879` and `data/update/AppUpdateManager.kt:334`.
 3. Check the plan's "Done means" items on the real Android 7 tablet: cold start < 3 s, no jank on the practice screen.
 
@@ -11,6 +11,7 @@ First prompt to type:
 > Read docs/progress.md. Here is the "Suara Gemini" reason from the parent area and my Firebase App Check console screenshots: <paste>. Finish the Gemini voice fix.
 
 ## History
+- v1.4: Gemini TTS App Check handling: 10-minute circuit breaker → device voice, one kid-safe notice, parent status row + "Coba lagi", AI Studio debug-token path removed.
 - 2026-12-10: Moved from Google AI Studio to Claude Code. Docs moved out of `public/assets/aistudio/` into `CLAUDE.md` and `docs/`; AI Studio scaffolding removed (`metadata.json`, `firebase-blueprint.json`, template comments). Firebase project, applicationId and signing unchanged.
 - v1.3 (b079a29): Gemini TTS streaming, on-device cache, prefetch of the next question.
 - v1.2 (28fb277, f80487d): Play In-App Updates added, then replaced by APK self-update from GitHub Releases.

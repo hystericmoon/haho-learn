@@ -144,6 +144,7 @@ class GeminiTtsEngine(context: Context) {
     ) {
         val cleaned = text.trim()
         if (cleaned.isBlank() || cleaned.length > MAX_PREFETCH_CHARS) return
+        if (AppCheckStatus.isGeminiBlocked() || AppCheckStatus.needsRetryRefresh()) return
 
         val safeVoice = AVAILABLE_VOICES.firstOrNull { it.id == voiceName }?.id ?: DEFAULT_VOICE
         val cacheKey = buildCacheKey(safeVoice, useEnglish, slowMode, cleaned)
@@ -187,6 +188,7 @@ class GeminiTtsEngine(context: Context) {
             throw e
         } catch (e: Exception) {
             Log.d(TAG, "Background prefetch skipped: ${e.message}")
+            AppCheckStatus.reportError(e)
             deferred.complete(null)
         } finally {
             inFlightPrefetches.remove(cacheKey, deferred)
