@@ -61,7 +61,9 @@ import com.example.ui.components.HahoStickerBadge
 import com.example.ui.components.HahoTile
 import com.example.ui.components.KomoMascot
 import com.example.ui.components.KomoPose
+import com.example.ui.components.HahoAnswerOption
 import com.example.ui.components.MathVisualCard
+import com.example.ui.components.answerOptionState
 import com.example.ui.components.notebookDotBackground
 import com.example.ui.theme.FeedbackCorrectBg
 import com.example.ui.theme.FeedbackRetryBg
@@ -215,6 +217,7 @@ fun PracticeScreen(
                     QuestionStagePane(
                         item = item,
                         showHint = state.showHint,
+                        revealAnswer = state.isSubmitted || state.showHint,
                         modifier = Modifier
                             .weight(0.50f)
                             .verticalScroll(rememberScrollState())
@@ -246,6 +249,7 @@ fun PracticeScreen(
                     QuestionStagePane(
                         item = item,
                         showHint = state.showHint,
+                        revealAnswer = state.isSubmitted || state.showHint,
                         modifier = Modifier.fillMaxWidth()
                     )
                     AnswerInteractionPane(
@@ -287,6 +291,7 @@ fun PracticeScreen(
 private fun QuestionStagePane(
     item: PracticeItem,
     showHint: Boolean,
+    revealAnswer: Boolean,
     modifier: Modifier = Modifier
 ) {
     Column(
@@ -324,7 +329,7 @@ private fun QuestionStagePane(
                 }
 
                 if (item.visual != null) {
-                    MathVisualCard(visual = item.visual)
+                    MathVisualCard(visual = item.visual, revealAnswer = revealAnswer)
                 }
 
                 Text(
@@ -452,53 +457,14 @@ private fun McqOptionsGrid(
     val letters = listOf("A", "B", "C", "D")
     Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
         options.forEachIndexed { idx, option ->
-            val isSelected = selected == option
-            val fill = when {
-                isSubmitted && option == correctAnswer -> FeedbackCorrectBg
-                isSubmitted && isSelected && option != correctAnswer -> FeedbackRetryBg
-                isSelected -> PastelSky
-                else -> SurfaceWhite
-            }
-
-            HahoTile(
-                fillColor = fill,
-                cornerRadius = HahoTokens.RadiusMedium,
-                shadowSize = HahoTokens.ShadowSmall,
-                contentPadding = PaddingValues(horizontal = 16.dp, vertical = 14.dp),
-                enabled = !isSubmitted,
+            HahoAnswerOption(
+                letter = letters.getOrElse(idx) { "${idx + 1}" },
+                text = option,
+                optionState = answerOptionState(option, selected, correctAnswer, isSubmitted),
+                locked = isSubmitted,
                 onClick = { onSelect(option) },
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .testTag("mcq_option_$idx")
-            ) {
-                Row(
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(12.dp)
-                ) {
-                    Box(
-                        modifier = Modifier
-                            .size(34.dp)
-                            .background(
-                                if (isSelected) SunYellow else PaperWarm,
-                                CircleShape
-                            )
-                            .border(2.dp, InkPurple, CircleShape),
-                        contentAlignment = Alignment.Center
-                    ) {
-                        Text(
-                            text = letters.getOrElse(idx) { "${idx + 1}" },
-                            style = MaterialTheme.typography.titleMedium,
-                            color = InkPurple
-                        )
-                    }
-                    Text(
-                        text = option,
-                        style = MaterialTheme.typography.titleLarge,
-                        color = InkPurple,
-                        modifier = Modifier.weight(1f)
-                    )
-                }
-            }
+                modifier = Modifier.testTag("mcq_option_$idx")
+            )
         }
     }
 }

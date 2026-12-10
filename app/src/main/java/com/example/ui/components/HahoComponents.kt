@@ -30,6 +30,7 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.CheckCircle
+import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.Lightbulb
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -46,10 +47,12 @@ import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.stateDescription
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
@@ -65,7 +68,10 @@ import com.example.ui.theme.InkPurple
 import com.example.ui.theme.InkPurpleMuted
 import com.example.ui.theme.KomoGreen
 import com.example.ui.theme.PastelButter
+import com.example.ui.theme.PastelSky
+import com.example.ui.theme.PaperWarm
 import com.example.ui.theme.SunYellow
+import com.example.ui.theme.SurfaceMuted
 import com.example.ui.theme.SurfaceWhite
 
 /**
@@ -544,4 +550,105 @@ fun HahoFeedbackSheet(
             }
         }
     }
+}
+
+
+/** Visual state of one answer option after (or before) the answer is checked. */
+enum class AnswerOptionState { IDLE, SELECTED, CORRECT, WRONG, DIMMED }
+
+/**
+ * Shared multiple-choice option tile. After checking, the correct option gets a green tint plus a
+ * check icon, the child's wrong pick gets an orange tint plus a close icon, and the rest fade back.
+ * Colour is never the only signal: icon and semantics state carry the same information.
+ */
+@Composable
+fun HahoAnswerOption(
+    letter: String,
+    text: String,
+    optionState: AnswerOptionState,
+    locked: Boolean,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier,
+    textStyle: TextStyle = MaterialTheme.typography.titleLarge,
+    badgeSize: Dp = 34.dp,
+    contentPadding: PaddingValues = PaddingValues(horizontal = 16.dp, vertical = 14.dp)
+) {
+    val fill = when (optionState) {
+        AnswerOptionState.CORRECT -> FeedbackCorrectBg
+        AnswerOptionState.WRONG -> FeedbackRetryBg
+        AnswerOptionState.SELECTED -> PastelSky
+        AnswerOptionState.DIMMED -> SurfaceMuted
+        AnswerOptionState.IDLE -> SurfaceWhite
+    }
+    val inkColor = if (optionState == AnswerOptionState.DIMMED) InkPurpleMuted else InkPurple
+    val stateText = when (optionState) {
+        AnswerOptionState.CORRECT -> "Jawaban benar"
+        AnswerOptionState.WRONG -> "Jawabanmu, belum tepat"
+        else -> null
+    }
+    HahoTile(
+        fillColor = fill,
+        cornerRadius = HahoTokens.RadiusMedium,
+        shadowSize = if (optionState == AnswerOptionState.DIMMED) 2.dp else HahoTokens.ShadowSmall,
+        contentPadding = contentPadding,
+        onClick = if (locked) null else onClick,
+        modifier = modifier
+            .fillMaxWidth()
+            .semantics(mergeDescendants = true) {
+                if (stateText != null) stateDescription = stateText
+            }
+    ) {
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(12.dp)
+        ) {
+            Box(
+                modifier = Modifier
+                    .size(badgeSize)
+                    .background(
+                        if (optionState == AnswerOptionState.SELECTED) SunYellow else PaperWarm,
+                        CircleShape
+                    )
+                    .border(2.dp, InkPurple, CircleShape),
+                contentAlignment = Alignment.Center
+            ) {
+                Text(text = letter, style = MaterialTheme.typography.titleMedium, color = InkPurple)
+            }
+            Text(
+                text = text,
+                style = textStyle,
+                color = inkColor,
+                modifier = Modifier.weight(1f)
+            )
+            when (optionState) {
+                AnswerOptionState.CORRECT -> Icon(
+                    imageVector = Icons.Rounded.CheckCircle,
+                    contentDescription = null,
+                    tint = InkPurple,
+                    modifier = Modifier.size(28.dp)
+                )
+                AnswerOptionState.WRONG -> Icon(
+                    imageVector = Icons.Rounded.Close,
+                    contentDescription = null,
+                    tint = InkPurple,
+                    modifier = Modifier.size(28.dp)
+                )
+                else -> Unit
+            }
+        }
+    }
+}
+
+/** Maps submit state to the per-option visual state. */
+fun answerOptionState(
+    option: String,
+    selected: String?,
+    correctAnswer: String,
+    isSubmitted: Boolean
+): AnswerOptionState = when {
+    isSubmitted && option == correctAnswer -> AnswerOptionState.CORRECT
+    isSubmitted && selected == option -> AnswerOptionState.WRONG
+    isSubmitted -> AnswerOptionState.DIMMED
+    selected == option -> AnswerOptionState.SELECTED
+    else -> AnswerOptionState.IDLE
 }

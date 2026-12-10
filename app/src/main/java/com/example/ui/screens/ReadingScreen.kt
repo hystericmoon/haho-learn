@@ -58,7 +58,9 @@ import com.example.data.model.PracticeItem
 import com.example.data.model.ReadingLesson
 import com.example.data.model.VocabItem
 import com.example.ui.ReadingUiState
+import com.example.ui.components.HahoAnswerOption
 import com.example.ui.components.HahoButton
+import com.example.ui.components.answerOptionState
 import com.example.ui.components.HahoFeedbackSheet
 import com.example.ui.components.HahoIconButton
 import com.example.ui.components.HahoProgressBar
@@ -386,49 +388,17 @@ private fun ReadingQuestionPane(
         }
 
         question.options.forEachIndexed { idx, option ->
-            val isSelected = state.selectedOption == option
-            val fill = when {
-                state.isSubmitted && option == question.answer -> FeedbackCorrectBg
-                state.isSubmitted && isSelected && option != question.answer -> FeedbackRetryBg
-                isSelected -> PastelSky
-                else -> SurfaceWhite
-            }
-            HahoTile(
-                fillColor = fill,
-                cornerRadius = HahoTokens.RadiusMedium,
-                shadowSize = HahoTokens.ShadowSmall,
-                contentPadding = PaddingValues(horizontal = 14.dp, vertical = 12.dp),
-                enabled = !state.isSubmitted,
+            HahoAnswerOption(
+                letter = letters.getOrElse(idx) { "${idx + 1}" },
+                text = option,
+                optionState = answerOptionState(option, state.selectedOption, question.answer, state.isSubmitted),
+                locked = state.isSubmitted,
                 onClick = { onSelectOption(option) },
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .testTag("reading_option_$idx")
-            ) {
-                Row(
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(10.dp)
-                ) {
-                    Box(
-                        modifier = Modifier
-                            .size(30.dp)
-                            .background(if (isSelected) SunYellow else PaperWarm, CircleShape)
-                            .border(2.dp, InkPurple, CircleShape),
-                        contentAlignment = Alignment.Center
-                    ) {
-                        Text(
-                            text = letters.getOrElse(idx) { "${idx + 1}" },
-                            style = MaterialTheme.typography.labelLarge,
-                            color = InkPurple
-                        )
-                    }
-                    Text(
-                        text = option,
-                        style = MaterialTheme.typography.bodyLarge,
-                        color = InkPurple,
-                        modifier = Modifier.weight(1f)
-                    )
-                }
-            }
+                textStyle = MaterialTheme.typography.bodyLarge,
+                badgeSize = 30.dp,
+                contentPadding = PaddingValues(horizontal = 14.dp, vertical = 12.dp),
+                modifier = Modifier.testTag("reading_option_$idx")
+            )
         }
 
         if (!state.isSubmitted) {

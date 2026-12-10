@@ -59,7 +59,8 @@ import kotlin.math.sin
 @Composable
 fun MathVisualCard(
     visual: MathVisual,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    revealAnswer: Boolean = false
 ) {
     Box(
         modifier = modifier
@@ -70,7 +71,7 @@ fun MathVisualCard(
         contentAlignment = Alignment.Center
     ) {
         when (visual.kind) {
-            "base_ten" -> BaseTenBlocksVisual(value = visual.value ?: 0)
+            "base_ten" -> BaseTenBlocksVisual(value = visual.value ?: 0, revealCounts = revealAnswer)
             "fraction_bar" -> FractionBarVisual(
                 numerator = visual.numerator ?: 1,
                 denominator = (visual.denominator ?: 2).coerceAtLeast(1),
@@ -81,7 +82,8 @@ fun MathVisualCard(
                 start = visual.start ?: 0,
                 end = visual.end ?: 10,
                 mark = visual.mark ?: 0,
-                jump = visual.jump
+                jump = visual.jump,
+                revealJump = revealAnswer
             )
             "clock" -> AnalogClockVisual(
                 hour = visual.hour ?: 12,
@@ -100,7 +102,8 @@ fun MathVisualCard(
 @Composable
 fun BaseTenBlocksVisual(
     value: Int,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    revealCounts: Boolean = false
 ) {
     val safeVal = value.coerceIn(0, 599)
     val hundreds = safeVal / 100
@@ -110,7 +113,13 @@ fun BaseTenBlocksVisual(
     Column(
         modifier = modifier
             .fillMaxWidth()
-            .semantics { contentDescription = "Balok nilai tempat: $hundreds ratusan, $tens puluhan, $ones satuan" },
+            .semantics {
+                contentDescription = if (revealCounts) {
+                    "Balok nilai tempat: $hundreds ratusan, $tens puluhan, $ones satuan"
+                } else {
+                    "Balok nilai tempat: ratusan, puluhan, dan satuan"
+                }
+            },
         horizontalAlignment = Alignment.CenterHorizontally,
         verticalArrangement = Arrangement.spacedBy(8.dp)
     ) {
@@ -165,9 +174,9 @@ fun BaseTenBlocksVisual(
         }
 
         Row(horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-            if (hundreds > 0) LegendChip(color = PastelLilac, label = "$hundreds ratusan")
-            if (tens > 0) LegendChip(color = PastelSky, label = "$tens puluhan")
-            if (ones > 0) LegendChip(color = PastelPeach, label = "$ones satuan")
+            if (hundreds > 0) LegendChip(color = PastelLilac, label = if (revealCounts) "$hundreds ratusan" else "ratusan")
+            if (tens > 0) LegendChip(color = PastelSky, label = if (revealCounts) "$tens puluhan" else "puluhan")
+            if (ones > 0) LegendChip(color = PastelPeach, label = if (revealCounts) "$ones satuan" else "satuan")
         }
     }
 }
@@ -257,7 +266,8 @@ fun NumberLineVisual(
     end: Int,
     mark: Int,
     jump: Int? = null,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    revealJump: Boolean = false
 ) {
     val safeEnd = if (end > start) end else start + 10
     val totalSteps = (safeEnd - start).coerceAtLeast(1)
@@ -308,7 +318,7 @@ fun NumberLineVisual(
             drawCircle(color = InkPurple, radius = 9f, center = Offset(markX, yLine), style = Stroke(3f))
 
             // Jump arc if provided
-            if (jump != null && jump != 0) {
+            if (revealJump && jump != null && jump != 0) {
                 val targetIdx = (mark + jump - start).coerceIn(0, totalSteps)
                 val targetX = padX + targetIdx * stepPx
                 val midX = (markX + targetX) / 2f
@@ -333,9 +343,9 @@ fun NumberLineVisual(
             if (jump != null) {
                 val sign = if (jump > 0) "+$jump" else "$jump"
                 Text(
-                    text = "Mulai $mark ($sign)",
+                    text = if (revealJump) "Mulai $mark ($sign)" else "Mulai $mark",
                     style = MaterialTheme.typography.labelMedium,
-                    color = if (jump > 0) KomoGreen else KomoOrange
+                    color = InkPurple
                 )
             } else {
                 Text(text = "Titik: $mark", style = MaterialTheme.typography.labelMedium, color = InkPurple)
