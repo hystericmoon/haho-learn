@@ -65,6 +65,9 @@ class UiAuditTest(
             arrayOf("tablet7-land", "w960dp-h600dp-land-hdpi", 1f),
             arrayOf("tablet10", "w800dp-h1280dp-port-mdpi", 1f),
             arrayOf("tablet10-land", "w1280dp-h800dp-land-mdpi", 1f),
+            // Samsung Galaxy Tab S2 (the target device): 2048x1536 at xhdpi = 1024x768dp, minus status + nav bars.
+            arrayOf("tabs2-land", "w1024dp-h696dp-land-xhdpi", 1f),
+            arrayOf("tabs2", "w768dp-h952dp-port-xhdpi", 1f),
             arrayOf("phone-font130", "w411dp-h891dp-port-xxhdpi", 1.3f),
             arrayOf("tablet10-land-font130", "w1280dp-h800dp-land-mdpi", 1.3f),
         )
