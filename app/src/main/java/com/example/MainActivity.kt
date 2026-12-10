@@ -171,8 +171,6 @@ fun HahoLearnApp(
     onDidSignOut: () -> Unit
 ) {
     val context = LocalContext.current
-    val scope = rememberCoroutineScope()
-    val credentialManager = remember(context) { CredentialManager.create(context) }
     val appUpdateManager = remember(context) { AppUpdateManager(context.applicationContext) }
     val sessionKey = currentUserId.ifBlank { "local_guest" }
 
@@ -238,6 +236,26 @@ fun HahoLearnApp(
             )
         }
     }
+
+    HahoAppContent(
+        viewModel = viewModel,
+        onRequestGoogleSignIn = onRequestGoogleSignIn,
+        onDidSignOut = onDidSignOut,
+        startInAppApkUpdate = startInAppApkUpdate
+    )
+}
+
+/** Screen router for the app; split out of [HahoLearnApp] so tests can render it from a ViewModel. */
+@Composable
+internal fun HahoAppContent(
+    viewModel: HahoViewModel,
+    onRequestGoogleSignIn: () -> Unit,
+    onDidSignOut: () -> Unit,
+    startInAppApkUpdate: () -> Unit
+) {
+    val context = LocalContext.current
+    val scope = rememberCoroutineScope()
+    val credentialManager = remember(context) { CredentialManager.create(context) }
 
     val homeState by viewModel.homeState.collectAsStateWithLifecycle()
     val practiceState by viewModel.practiceState.collectAsStateWithLifecycle()
