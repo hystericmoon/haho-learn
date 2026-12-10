@@ -15,6 +15,7 @@ Learning app for Indonesian primary-school kids (SD), following Kurikulum Merdek
 ## Commands
 - Unit tests: `./gradlew :app:testDebugUnitTest`
 - Debug APK: `./gradlew :app:assembleDebug`
+- Content check (all subjects, loader shape): `python3 scripts/verify_content.py`
 - Math answer check: `python3 scripts/verify_math_curriculum.py`
 - Bahasa check: `python3 scripts/periksa_bahasa.py`
 - Firestore rules test: `firebase emulators:exec --only firestore "node --test firestore.test.js"`
