@@ -85,6 +85,7 @@ import com.example.ui.components.ChildProfileDialog
 import com.example.ui.components.HahoButton
 import com.example.ui.components.HahoProgressBar
 import com.example.ui.components.HahoTabletTypography
+import com.example.ui.components.HahoLayout
 import com.example.ui.components.hahoLayout
 import com.example.ui.components.HahoStickerBadge
 import com.example.ui.components.HahoTile
@@ -217,8 +218,10 @@ fun HomeScreen(
             .fillMaxSize()
             .notebookDotBackground()
     ) {
-        val isTabletLandscape = maxWidth >= 720.dp
         val windowLayout = hahoLayout(maxWidth, maxHeight)
+        // Sidebar only on wide windows that are not portrait tablets: portrait tablets get the
+        // same bottom-nav hub as phones and 7" tablets, so the mission column uses the full width.
+        val isTabletLandscape = maxWidth >= 720.dp && windowLayout != HahoLayout.TABLET_PORTRAIT
         // Short screens (phone landscape): the mission hero collapses into one "Lanjut misi" bar.
         val shortScreen = maxHeight < 480.dp
 

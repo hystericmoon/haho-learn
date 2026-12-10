@@ -502,15 +502,16 @@ private fun QuestionStagePane(
                 )
 
                 if (landscape && item.visual != null) {
-                    // The visual takes the card's remaining height, centred.
-                    Box(
+                    // The visual card fills the card's remaining height (content centred inside),
+                    // so no empty band floats above and below it.
+                    MathVisualCard(
+                        visual = item.visual,
+                        revealAnswer = revealAnswer,
+                        scale = TabletVisualScaleLandscape,
                         modifier = Modifier
                             .weight(1f)
-                            .fillMaxWidth(),
-                        contentAlignment = Alignment.Center
-                    ) {
-                        MathVisualCard(visual = item.visual, revealAnswer = revealAnswer, scale = TabletVisualScaleLandscape)
-                    }
+                            .fillMaxWidth()
+                    )
                 }
             }
         }
