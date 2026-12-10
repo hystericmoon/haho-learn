@@ -20,12 +20,14 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.windowInsetsPadding
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -76,6 +78,9 @@ import com.example.data.model.CanvasStroke
 import com.example.ui.CreateReflectUiState
 import com.example.ui.components.HahoButton
 import com.example.ui.components.HahoIconButton
+import com.example.ui.components.HahoLayout
+import com.example.ui.components.hahoLayout
+import com.example.ui.components.hahoUseSplit
 import com.example.ui.components.HahoStickerBadge
 import com.example.ui.components.HahoTile
 import com.example.ui.components.KomoMascot
@@ -105,6 +110,11 @@ private val PALETTE_HEX = listOf(
     0xFFFF9AA8L, // PastelPink
     0xFFC8B6FFL, // PastelLilac
     0xFFFFB38AL  // PastelPeach
+)
+
+// Spoken/read names for the swatches, in the same order as PALETTE_HEX.
+private val PALETTE_NAMES = listOf(
+    "Hitam", "Hijau", "Oranye", "Kuning", "Biru", "Merah muda", "Ungu", "Oranye muda"
 )
 
 private val BRUSH_SIZES = listOf(5f to "Kecil", 11f to "Sedang", 19f to "Tebal")
@@ -159,8 +169,11 @@ fun CreateReflectScreen(
     var selectedBrushWidth by remember { mutableStateOf(BRUSH_SIZES[1].first) }
     var showGuide by remember { mutableStateOf(true) }
 
+    BoxWithConstraints(modifier = modifier.fillMaxSize()) {
+    val layout = hahoLayout(maxWidth, maxHeight)
+    val useSplit = hahoUseSplit(layout, maxWidth)
     Column(
-        modifier = modifier
+        modifier = Modifier
             .fillMaxSize()
             .notebookDotBackground()
             .windowInsetsPadding(WindowInsets.safeDrawing)
@@ -207,22 +220,27 @@ fun CreateReflectScreen(
                     text = if (isCompactBar) "Refleksi" else "Lanjut Refleksi",
                     onClick = onGoToReflect,
                     enabled = state.strokes.isNotEmpty(),
-                    fillColor = KomoGreen,
+                    // Strong fill once there is a drawing: this is the next step.
+                    fillColor = SunYellow,
                     textColor = InkPurple,
                     trailingIcon = Icons.AutoMirrored.Rounded.ArrowForward,
                     shadowSize = HahoTokens.ShadowSmall,
                     contentPadding = PaddingValues(horizontal = if (isCompactBar) 12.dp else 18.dp, vertical = 10.dp),
-                    modifier = Modifier.testTag("create_to_reflect_button")
+                    modifier = Modifier
+                        .heightIn(min = HahoTokens.TouchTargetMin)
+                        .testTag("create_to_reflect_button")
                 )
             }
         }
 
-        // Split Workspace: Left tools & brief, Right interactive drawing canvas
-        BoxWithConstraints(modifier = Modifier.weight(1f)) {
-            val isWide = maxWidth >= 680.dp
-            if (isWide) {
+        val canUndo = state.strokes.isNotEmpty()
+        when {
+            layout == HahoLayout.TABLET_LANDSCAPE -> {
+                // Left tools & brief, right drawing canvas.
                 Row(
-                    modifier = Modifier.fillMaxSize(),
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .weight(1f),
                     horizontalArrangement = Arrangement.spacedBy(16.dp)
                 ) {
                     DrawingToolsPane(
@@ -232,7 +250,7 @@ fun CreateReflectScreen(
                         showGuide = showGuide,
                         selectedColorHex = selectedColorHex,
                         selectedBrushWidth = selectedBrushWidth,
-                        canUndo = state.strokes.isNotEmpty(),
+                        canUndo = canUndo,
                         onSelectColor = { selectedColorHex = it },
                         onSelectBrush = { selectedBrushWidth = it },
                         onToggleGuide = { showGuide = !showGuide },
@@ -254,11 +272,31 @@ fun CreateReflectScreen(
                             .fillMaxHeight()
                     )
                 }
-            } else {
+            }
+            layout == HahoLayout.TABLET_PORTRAIT -> {
+                // Instructions + tools stacked above a full-width canvas.
                 Column(
-                    modifier = Modifier.fillMaxSize(),
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .weight(1f),
                     verticalArrangement = Arrangement.spacedBy(12.dp)
                 ) {
+                    InstructionTile(prompt = lesson.prompt, steps = lesson.steps)
+                    ToolTray(
+                        selectedColorHex = selectedColorHex,
+                        selectedBrushWidth = selectedBrushWidth,
+                        canUndo = canUndo,
+                        onSelectColor = { selectedColorHex = it },
+                        onSelectBrush = { selectedBrushWidth = it },
+                        onUndo = onUndoStroke
+                    )
+                    GuideAndClearButtons(
+                        guideType = lesson.guideType,
+                        showGuide = showGuide,
+                        canClear = canUndo,
+                        onToggleGuide = { showGuide = !showGuide },
+                        onClear = onClearCanvas
+                    )
                     InteractiveDrawingCanvas(
                         strokes = state.strokes,
                         activeColorHex = selectedColorHex,
@@ -269,27 +307,258 @@ fun CreateReflectScreen(
                             .fillMaxWidth()
                             .weight(1f)
                     )
-                    DrawingToolsPane(
-                        prompt = lesson.prompt,
-                        steps = lesson.steps,
-                        guideType = lesson.guideType,
-                        showGuide = showGuide,
+                }
+            }
+            useSplit -> {
+                // Wide COMPACT (phone landscape): brief on the left, canvas + pinned tool tray on the right.
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .weight(1f),
+                    horizontalArrangement = Arrangement.spacedBy(12.dp)
+                ) {
+                    Column(
+                        modifier = Modifier
+                            .width(260.dp)
+                            .fillMaxHeight()
+                            .verticalScroll(rememberScrollState()),
+                        verticalArrangement = Arrangement.spacedBy(10.dp)
+                    ) {
+                        InstructionTile(prompt = lesson.prompt, steps = lesson.steps)
+                        GuideAndClearButtons(
+                            guideType = lesson.guideType,
+                            showGuide = showGuide,
+                            canClear = canUndo,
+                            onToggleGuide = { showGuide = !showGuide },
+                            onClear = onClearCanvas
+                        )
+                    }
+                    Column(
+                        modifier = Modifier
+                            .weight(1f)
+                            .fillMaxHeight(),
+                        verticalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        InteractiveDrawingCanvas(
+                            strokes = state.strokes,
+                            activeColorHex = selectedColorHex,
+                            activeWidthDp = selectedBrushWidth,
+                            guideType = if (showGuide) lesson.guideType else "none",
+                            onStrokeFinished = onAddStroke,
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .weight(1f)
+                        )
+                        ToolTray(
+                            selectedColorHex = selectedColorHex,
+                            selectedBrushWidth = selectedBrushWidth,
+                            canUndo = canUndo,
+                            onSelectColor = { selectedColorHex = it },
+                            onSelectBrush = { selectedBrushWidth = it },
+                            onUndo = onUndoStroke
+                        )
+                    }
+                }
+            }
+            else -> {
+                // Phone portrait: tray pinned right above the canvas, brief scrolls underneath.
+                Column(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .weight(1f),
+                    verticalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    ToolTray(
                         selectedColorHex = selectedColorHex,
                         selectedBrushWidth = selectedBrushWidth,
-                        canUndo = state.strokes.isNotEmpty(),
+                        canUndo = canUndo,
                         onSelectColor = { selectedColorHex = it },
                         onSelectBrush = { selectedBrushWidth = it },
-                        onToggleGuide = { showGuide = !showGuide },
-                        onUndo = onUndoStroke,
-                        onClear = onClearCanvas,
+                        onUndo = onUndoStroke
+                    )
+                    InteractiveDrawingCanvas(
+                        strokes = state.strokes,
+                        activeColorHex = selectedColorHex,
+                        activeWidthDp = selectedBrushWidth,
+                        guideType = if (showGuide) lesson.guideType else "none",
+                        onStrokeFinished = onAddStroke,
                         modifier = Modifier
                             .fillMaxWidth()
-                            .height(220.dp)
-                            .verticalScroll(rememberScrollState())
+                            .weight(1f)
+                    )
+                    Column(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .heightIn(max = 130.dp)
+                            .verticalScroll(rememberScrollState()),
+                        verticalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        InstructionTile(prompt = lesson.prompt, steps = lesson.steps)
+                        GuideAndClearButtons(
+                            guideType = lesson.guideType,
+                            showGuide = showGuide,
+                            canClear = canUndo,
+                            onToggleGuide = { showGuide = !showGuide },
+                            onClear = onClearCanvas
+                        )
+                    }
+                }
+            }
+        }
+    }
+    }
+}
+
+@Composable
+private fun InstructionTile(prompt: String, steps: List<String>) {
+    HahoTile(
+        fillColor = PastelLilac,
+        cornerRadius = HahoTokens.RadiusLarge,
+        shadowSize = HahoTokens.ShadowSmall,
+        contentPadding = PaddingValues(14.dp),
+        modifier = Modifier.fillMaxWidth()
+    ) {
+        Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            Text(
+                text = prompt,
+                style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.Bold),
+                color = InkPurple
+            )
+            steps.forEachIndexed { idx, step ->
+                Text(
+                    text = "${idx + 1}. $step",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = InkPurple
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun ColorSwatch(idx: Int, selected: Boolean, onSelect: () -> Unit) {
+    val hex = PALETTE_HEX[idx]
+    val name = PALETTE_NAMES[idx]
+    Box(
+        modifier = Modifier
+            .size(HahoTokens.TouchTargetMin)
+            .clip(CircleShape)
+            .background(Color(hex))
+            .border(
+                width = if (selected) 4.dp else 2.dp,
+                color = if (selected) InkPurple else InkPurple.copy(alpha = 0.5f),
+                shape = CircleShape
+            )
+            .clickable(onClick = onSelect)
+            .testTag("color_swatch_$idx")
+            .semantics {
+                contentDescription = if (selected) "$name, dipilih" else name
+            },
+        contentAlignment = Alignment.Center
+    ) {
+        if (selected) {
+            Box(
+                modifier = Modifier
+                    .size(12.dp)
+                    .background(SurfaceWhite, CircleShape)
+                    .border(1.5.dp, InkPurple, CircleShape)
+            )
+        }
+    }
+}
+
+/** Compact one-row tool tray: colours, brush size, undo. Scrolls sideways, never wraps. */
+@Composable
+private fun ToolTray(
+    selectedColorHex: Long,
+    selectedBrushWidth: Float,
+    canUndo: Boolean,
+    onSelectColor: (Long) -> Unit,
+    onSelectBrush: (Float) -> Unit,
+    onUndo: () -> Unit
+) {
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .horizontalScroll(rememberScrollState())
+            .padding(end = HahoTokens.ShadowSmall, bottom = HahoTokens.ShadowSmall)
+            .testTag("create_tool_tray"),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(8.dp)
+    ) {
+        PALETTE_HEX.forEachIndexed { idx, hex ->
+            ColorSwatch(idx, selectedColorHex == hex) { onSelectColor(hex) }
+        }
+        Spacer(Modifier.width(4.dp))
+        BRUSH_SIZES.forEach { (widthDp, label) ->
+            val active = selectedBrushWidth == widthDp
+            HahoTile(
+                fillColor = if (active) SunYellow else SurfaceWhite,
+                cornerRadius = HahoTokens.RadiusSmall,
+                shadowSize = 2.dp,
+                contentPadding = PaddingValues(horizontal = 12.dp),
+                onClick = { onSelectBrush(widthDp) },
+                modifier = Modifier
+                    .height(HahoTokens.TouchTargetMin)
+                    .semantics { contentDescription = "Kuas $label" }
+            ) {
+                Box(modifier = Modifier.height(HahoTokens.TouchTargetMin - 8.dp), contentAlignment = Alignment.Center) {
+                    Text(
+                        text = label,
+                        style = MaterialTheme.typography.labelMedium,
+                        color = InkPurple,
+                        maxLines = 1
                     )
                 }
             }
         }
+        Spacer(Modifier.width(4.dp))
+        HahoIconButton(
+            icon = Icons.AutoMirrored.Rounded.Undo,
+            contentDescription = "Urungkan",
+            onClick = onUndo,
+            enabled = canUndo,
+            fillColor = PastelSky,
+            modifier = Modifier.testTag("canvas_undo_button")
+        )
+    }
+}
+
+@OptIn(ExperimentalLayoutApi::class)
+@Composable
+private fun GuideAndClearButtons(
+    guideType: String,
+    showGuide: Boolean,
+    canClear: Boolean,
+    onToggleGuide: () -> Unit,
+    onClear: () -> Unit
+) {
+    FlowRow(
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+        verticalArrangement = Arrangement.spacedBy(8.dp)
+    ) {
+        if (guideType != "none") {
+            HahoButton(
+                text = if (showGuide) "Sembunyikan Garis Bantu" else "Tampilkan Garis Bantu",
+                onClick = onToggleGuide,
+                fillColor = PastelButter,
+                shadowSize = 2.dp,
+                contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
+                modifier = Modifier.heightIn(min = HahoTokens.TouchTargetMin)
+            )
+        }
+        HahoButton(
+            text = "Bersihkan",
+            onClick = onClear,
+            enabled = canClear,
+            fillColor = PastelPeach,
+            leadingIcon = Icons.Rounded.DeleteOutline,
+            shadowSize = 2.dp,
+            contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
+            modifier = Modifier
+                .heightIn(min = HahoTokens.TouchTargetMin)
+                .testTag("canvas_clear_button")
+        )
     }
 }
 
@@ -315,7 +584,7 @@ private fun DrawingToolsPane(
         verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
         HahoTile(
-            fillColor = PastelLilac.copy(alpha = 0.45f),
+            fillColor = PastelLilac,
             cornerRadius = HahoTokens.RadiusLarge,
             shadowSize = HahoTokens.ShadowSmall,
             contentPadding = PaddingValues(14.dp),
@@ -356,31 +625,7 @@ private fun DrawingToolsPane(
                     verticalArrangement = Arrangement.spacedBy(10.dp)
                 ) {
                     PALETTE_HEX.forEachIndexed { idx, hex ->
-                        val selected = selectedColorHex == hex
-                        Box(
-                            modifier = Modifier
-                                .size(HahoTokens.TouchTargetMin)
-                                .clip(CircleShape)
-                                .background(Color(hex))
-                                .border(
-                                    width = if (selected) 4.dp else 2.dp,
-                                    color = if (selected) InkPurple else InkPurple.copy(alpha = 0.5f),
-                                    shape = CircleShape
-                                )
-                                .clickable { onSelectColor(hex) }
-                                .testTag("color_swatch_$idx")
-                                .semantics { contentDescription = "Pilih warna ${idx + 1}" },
-                            contentAlignment = Alignment.Center
-                        ) {
-                            if (selected) {
-                                Box(
-                                    modifier = Modifier
-                                        .size(12.dp)
-                                        .background(SurfaceWhite, CircleShape)
-                                        .border(1.5.dp, InkPurple, CircleShape)
-                                )
-                            }
-                        }
+                        ColorSwatch(idx, selectedColorHex == hex) { onSelectColor(hex) }
                     }
                 }
 
