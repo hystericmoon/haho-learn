@@ -297,7 +297,7 @@ class UiAuditTest(
             c.getOrNull(SemanticsActions.GetTextLayoutResult)?.action?.invoke(results)
             if (!empty) results.firstOrNull()?.let { r ->
                 val ellipsized = (0 until r.lineCount).any { r.isLineEllipsized(it) }
-                val contentW = (0 until r.lineCount).maxOfOrNull { r.getLineRight(it) } ?: 0f
+                val contentW = (0 until r.lineCount).maxOfOrNull { r.getLineRight(it) - r.getLineLeft(it) } ?: 0f
                 val overW = contentW - r.size.width > 2f
                 val overH = r.multiParagraph.height - r.size.height > 2f
                 if (ellipsized || overW || overH) {

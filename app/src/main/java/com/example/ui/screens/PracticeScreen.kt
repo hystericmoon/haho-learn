@@ -179,7 +179,7 @@ fun PracticeScreen(
                             text = state.topic?.title.orEmpty(),
                             style = MaterialTheme.typography.titleMedium,
                             color = InkPurple,
-                            maxLines = 1,
+                            maxLines = 2,
                             overflow = TextOverflow.Ellipsis,
                             modifier = Modifier.weight(1f, fill = false)
                         )

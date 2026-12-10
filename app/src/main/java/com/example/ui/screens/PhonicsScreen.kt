@@ -441,32 +441,47 @@ fun PhonicsScreen(
                                     textAlign = TextAlign.Center
                                 )
 
-                                Row(
-                                    modifier = Modifier.fillMaxWidth(),
-                                    horizontalArrangement = Arrangement.spacedBy(10.dp)
-                                ) {
-                                    HahoButton(
-                                        text = if (state.isListening) "Mendengarkan..." else "Ucapkan (Mikrofon)",
-                                        onClick = { requestMicAndListen() },
-                                        fillColor = if (state.isListening) KomoOrange else PastelMint,
-                                        leadingIcon = if (state.isListening) Icons.Rounded.GraphicEq else Icons.Rounded.Mic,
-                                        shadowSize = HahoTokens.ShadowSmall,
-                                        modifier = Modifier
-                                            .weight(1f)
-                                            .then(if (tablet) Modifier.heightIn(min = 64.dp + HahoTokens.ShadowSmall) else Modifier)
-                                            .testTag("phonics_mic_button")
-                                    )
-                                    HahoButton(
-                                        text = "Sudah Ucapkan",
-                                        onClick = onMarkSelfPracticed,
-                                        fillColor = SurfaceWhite,
-                                        leadingIcon = Icons.Rounded.CheckCircle,
-                                        shadowSize = HahoTokens.ShadowSmall,
-                                        modifier = Modifier
-                                            .weight(1f)
-                                            .then(if (tablet) Modifier.heightIn(min = 64.dp + HahoTokens.ShadowSmall) else Modifier)
-                                            .testTag("phonics_self_check_button")
-                                    )
+                                BoxWithConstraints(modifier = Modifier.fillMaxWidth()) {
+                                    val tabletMinHeight =
+                                        if (tablet) Modifier.heightIn(min = 64.dp + HahoTokens.ShadowSmall) else Modifier
+                                    val micButton: @Composable (Modifier) -> Unit = { sizing ->
+                                        HahoButton(
+                                            text = if (state.isListening) "Mendengarkan..." else "Ucapkan (Mikrofon)",
+                                            onClick = { requestMicAndListen() },
+                                            fillColor = if (state.isListening) KomoOrange else PastelMint,
+                                            leadingIcon = if (state.isListening) Icons.Rounded.GraphicEq else Icons.Rounded.Mic,
+                                            shadowSize = HahoTokens.ShadowSmall,
+                                            modifier = sizing.then(tabletMinHeight).testTag("phonics_mic_button")
+                                        )
+                                    }
+                                    val selfCheckButton: @Composable (Modifier) -> Unit = { sizing ->
+                                        HahoButton(
+                                            text = "Sudah Ucapkan",
+                                            onClick = onMarkSelfPracticed,
+                                            fillColor = SurfaceWhite,
+                                            leadingIcon = Icons.Rounded.CheckCircle,
+                                            shadowSize = HahoTokens.ShadowSmall,
+                                            modifier = sizing.then(tabletMinHeight).testTag("phonics_self_check_button")
+                                        )
+                                    }
+                                    // Below this width the two buttons stack (narrow phones, large font).
+                                    if (maxWidth < PHONICS_BUTTONS_STACK_BELOW) {
+                                        Column(
+                                            modifier = Modifier.fillMaxWidth(),
+                                            verticalArrangement = Arrangement.spacedBy(10.dp)
+                                        ) {
+                                            micButton(Modifier.fillMaxWidth())
+                                            selfCheckButton(Modifier.fillMaxWidth())
+                                        }
+                                    } else {
+                                        Row(
+                                            modifier = Modifier.fillMaxWidth(),
+                                            horizontalArrangement = Arrangement.spacedBy(10.dp)
+                                        ) {
+                                            micButton(Modifier.weight(1f))
+                                            selfCheckButton(Modifier.weight(1f))
+                                        }
+                                    }
                                 }
                             }
                         }
@@ -633,3 +648,6 @@ fun PhonicsScreen(
         }
     }
 }
+
+/** Width below which the phonics mic and self-check buttons stack (phone-small, phone-font130; phone-land and tablets keep the Row). */
+private val PHONICS_BUTTONS_STACK_BELOW = 400.dp

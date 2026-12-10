@@ -147,7 +147,7 @@ internal fun MobileStudyHeader(
                 text = state.activeSubject.label,
                 style = MaterialTheme.typography.titleMedium,
                 color = InkPurple,
-                maxLines = 1,
+                maxLines = 2,
                 overflow = TextOverflow.Ellipsis
             )
             Text(

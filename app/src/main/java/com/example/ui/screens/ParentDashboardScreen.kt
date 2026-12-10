@@ -207,7 +207,7 @@ fun ParentDashboardScreen(
                         text = "Area Orang Tua",
                         style = if (isWide) MaterialTheme.typography.headlineSmall else MaterialTheme.typography.titleLarge,
                         color = InkPurple,
-                        maxLines = 1,
+                        maxLines = 2,
                         overflow = TextOverflow.Ellipsis
                     )
                     Text(
