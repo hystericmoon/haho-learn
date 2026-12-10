@@ -189,7 +189,7 @@ fun AdventureMapView(
                     onClick = {
                         if (stop.status == AdventureStopStatus.LOCKED) {
                             val currentNum = activeStop?.stepNumber ?: 1
-                            lockedToast = "Selesaikan Misi #$currentNum dulu untuk membuka ${stop.landmarkName}. Kamu juga bisa memilih langsung di Daftar Topik."
+                            lockedToast = "Selesaikan Misi #$currentNum dulu untuk membuka ${stop.landmarkName}. Kamu juga bisa memilih langsung di Semua Materi."
                         } else {
                             lockedToast = null
                             onStartStop(stop)
@@ -241,7 +241,7 @@ private fun ActiveQuestStoryCard(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 HahoStickerBadge(
-                    text = if (allDone) "Rihlah Ilmu Tuntas!" else "Misi #${activeStop.stepNumber} • ${activeStop.landmarkName}",
+                    text = if (allDone) "Semua Misi Tuntas!" else "Misi #${activeStop.stepNumber} • ${activeStop.landmarkName}",
                     fillColor = SurfaceWhite,
                     icon = Icons.Rounded.Explore
                 )

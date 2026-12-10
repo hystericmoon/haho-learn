@@ -77,7 +77,6 @@ import com.example.data.model.CurriculumElement
 import com.example.data.model.CurriculumTopic
 import com.example.data.update.UpdateCheckResult
 import com.example.ui.HomeUiState
-import androidx.compose.material.icons.rounded.Explore
 import androidx.compose.material.icons.rounded.FormatListBulleted
 import androidx.compose.material.icons.rounded.Hearing
 import androidx.compose.material.icons.rounded.People
@@ -104,6 +103,11 @@ import com.example.ui.theme.PastelPink
 import com.example.ui.theme.PastelSky
 import com.example.ui.theme.SunYellow
 import com.example.ui.theme.SurfaceWhite
+import androidx.compose.material.icons.rounded.Map
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.semantics.selected
+import androidx.compose.ui.semantics.role
+import androidx.compose.ui.semantics.Role
 
 private data class TopicCardEntry(
     val topic: CurriculumTopic,
@@ -1145,6 +1149,7 @@ private fun StudyModeToggleRow(
             onClick = { onSelectAdventure(true) },
             modifier = Modifier
                 .weight(1f)
+                .semantics { selected = useAdventureMode; role = Role.Tab }
                 .testTag("mode_toggle_adventure")
         ) {
             Row(
@@ -1153,13 +1158,13 @@ private fun StudyModeToggleRow(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Icon(
-                    imageVector = Icons.Rounded.Explore,
+                    imageVector = Icons.Rounded.Map,
                     contentDescription = null,
                     tint = InkPurple,
-                    modifier = Modifier.size(18.dp)
+                    modifier = Modifier.size(24.dp)
                 )
                 Text(
-                    text = " Rihlah Ilmu",
+                    text = " Peta Misi",
                     style = MaterialTheme.typography.labelLarge,
                     color = InkPurple,
                     maxLines = 1
@@ -1174,6 +1179,7 @@ private fun StudyModeToggleRow(
             onClick = { onSelectAdventure(false) },
             modifier = Modifier
                 .weight(1f)
+                .semantics { selected = !useAdventureMode; role = Role.Tab }
                 .testTag("mode_toggle_topics")
         ) {
             Row(
@@ -1185,10 +1191,10 @@ private fun StudyModeToggleRow(
                     imageVector = Icons.Rounded.FormatListBulleted,
                     contentDescription = null,
                     tint = InkPurple,
-                    modifier = Modifier.size(18.dp)
+                    modifier = Modifier.size(24.dp)
                 )
                 Text(
-                    text = " Daftar Topik",
+                    text = " Semua Materi",
                     style = MaterialTheme.typography.labelLarge,
                     color = InkPurple,
                     maxLines = 1

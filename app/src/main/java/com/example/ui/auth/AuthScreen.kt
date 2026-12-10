@@ -329,7 +329,7 @@ fun AuthScreen(
                     )
 
                     Text(
-                        text = "Masuk dengan akun Google orang tua agar profil anak, bintang, stiker, dan misi Rihlah Ilmu tersimpan aman di ponsel maupun tablet.",
+                        text = "Masuk dengan akun Google orang tua agar profil anak, bintang, stiker, dan misi tersimpan aman di ponsel maupun tablet.",
                         style = MaterialTheme.typography.bodyMedium,
                         color = InkPurpleMuted,
                         textAlign = TextAlign.Center
