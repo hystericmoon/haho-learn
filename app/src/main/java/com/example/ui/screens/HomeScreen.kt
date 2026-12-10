@@ -434,6 +434,25 @@ fun HomeScreen(
                 )
             }
         }
+
+        if (!state.errorMessage.isNullOrBlank()) {
+            Box(
+                modifier = Modifier
+                    .align(Alignment.TopCenter)
+                    .windowInsetsPadding(WindowInsets.safeDrawing)
+                    .padding(horizontal = 20.dp, vertical = 12.dp)
+                    .background(PastelButter, RoundedCornerShape(16.dp))
+                    .border(2.dp, InkPurple, RoundedCornerShape(16.dp))
+                    .padding(horizontal = 16.dp, vertical = 10.dp)
+                    .testTag("home_notice_banner")
+            ) {
+                Text(
+                    text = state.errorMessage.orEmpty(),
+                    color = InkPurple,
+                    fontWeight = FontWeight.Bold
+                )
+            }
+        }
     }
 }
 

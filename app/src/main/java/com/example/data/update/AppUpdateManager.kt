@@ -11,7 +11,14 @@ import androidx.core.content.FileProvider
 import com.example.BuildConfig
 import com.squareup.moshi.Json
 import com.squareup.moshi.JsonClass
+import com.example.data.CurriculumRepository
+import com.example.data.model.CreateLesson
+import com.example.data.model.FaseCurriculum
+import com.example.data.model.PracticeItem
+import com.example.data.model.ReadingLesson
+import com.example.data.model.ScenarioLesson
 import com.squareup.moshi.Moshi
+import com.squareup.moshi.Types
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ensureActive
@@ -20,6 +27,7 @@ import okhttp3.CacheControl
 import okhttp3.OkHttpClient
 import okhttp3.Request
 import java.io.File
+import java.io.IOException
 import java.io.FileOutputStream
 import java.util.concurrent.TimeUnit
 import kotlin.coroutines.coroutineContext
@@ -70,7 +78,10 @@ sealed interface UpdateCheckResult {
         val apkUrl: String,
         val storeUrl: String,
         val releaseNotes: String,
-        val contentUpdatedCount: Int = 0
+        val contentUpdatedCount: Int = 0,
+        val latestVersionCode: Int = 0,
+        /** Content version fully applied during this check, or null when none was (or it failed). */
+        val appliedContentVersion: Int? = null
     ) : UpdateCheckResult
 
     data class Error(val message: String) : UpdateCheckResult
@@ -135,6 +146,16 @@ class AppUpdateManager(
         const val DEFAULT_LATEST_APK_URL =
             "https://github.com/hystericmoon/haho-learn/releases/latest/download/haho-learn-latest.apk"
 
+        /** Rejects any hop (including redirects) that is not https. */
+        private object HttpsOnlyInterceptor : okhttp3.Interceptor {
+            override fun intercept(chain: okhttp3.Interceptor.Chain): okhttp3.Response {
+                if (!chain.request().url.isHttps) {
+                    throw IOException("Sambungan tidak aman ditolak.")
+                }
+                return chain.proceed(chain.request())
+            }
+        }
+
         fun versionedReleaseApkUrl(versionName: String): String {
             val clean = versionName.trim().removePrefix("v")
             return if (clean.isNotEmpty()) {
@@ -152,6 +173,7 @@ class AppUpdateManager(
         .readTimeout(15, TimeUnit.SECONDS)
         .followRedirects(true)
         .followSslRedirects(true)
+        .addNetworkInterceptor(HttpsOnlyInterceptor)
         .build()
 
     private val downloadClient: OkHttpClient = OkHttpClient.Builder()
@@ -159,7 +181,16 @@ class AppUpdateManager(
         .readTimeout(90, TimeUnit.SECONDS)
         .followRedirects(true)
         .followSslRedirects(true)
+        .addNetworkInterceptor(HttpsOnlyInterceptor)
         .build()
+
+    private val faseAdapter = moshi.adapter(FaseCurriculum::class.java)
+    private val itemsAdapter = moshi.adapter<List<PracticeItem>>(
+        Types.newParameterizedType(List::class.java, PracticeItem::class.java)
+    )
+    private val readingAdapter = moshi.adapter(ReadingLesson::class.java)
+    private val scenarioAdapter = moshi.adapter(ScenarioLesson::class.java)
+    private val createAdapter = moshi.adapter(CreateLesson::class.java)
 
     val contentOverlayRoot: File
         get() = File(context.filesDir, "content_updates")
@@ -181,7 +212,7 @@ class AppUpdateManager(
      */
     suspend fun checkForUpdates(
         manifestUrl: String,
-        localContentVersion: Int
+        recordedContentVersion: Int
     ): UpdateCheckResult = withContext(Dispatchers.IO) {
         val currentName = BuildConfig.VERSION_NAME
         val currentCode = BuildConfig.VERSION_CODE
@@ -189,10 +220,12 @@ class AppUpdateManager(
         if (!isNetworkConnected()) {
             return@withContext UpdateCheckResult.OfflineMode(
                 appVersionName = currentName,
-                contentVersion = localContentVersion
+                contentVersion = recordedContentVersion
             )
         }
 
+        // Without overlay files on disk the bundled content (v1) is what is actually in use.
+        val localContentVersion = if (hasContentOverlays()) recordedContentVersion else 1
         val cleanUrl = manifestUrl.trim().ifEmpty { DEFAULT_MANIFEST_URL }
 
         if (!UpdateValidator.isSafeHttpsUrl(cleanUrl)) {
@@ -214,9 +247,9 @@ class AppUpdateManager(
             val bodyJson = httpClient.newCall(request).execute().use { response ->
                 if (!response.isSuccessful) {
                     val hint = if (response.code == 404 && cleanUrl.contains("githubusercontent.com")) {
-                        "Daftar pembaruan belum ditemukan (HTTP 404). Pastikan repositori GitHub bersifat publik dan sudah diunggah ke cabang main."
+                        "Daftar pembaruan belum ditemukan. Semua materi bawaan tetap dapat digunakan."
                     } else {
-                        "Layanan pembaruan belum merespons (HTTP ${response.code}). Semua materi bawaan tetap dapat digunakan."
+                        "Layanan pembaruan belum merespons. Semua materi bawaan tetap dapat digunakan."
                     }
                     return@withContext UpdateCheckResult.Error(hint)
                 }
@@ -227,8 +260,10 @@ class AppUpdateManager(
                 ?: return@withContext UpdateCheckResult.Error("Format data pembaruan belum sesuai.")
 
             var updatedJsonFiles = 0
+            var contentFailed = false
             if (UpdateValidator.isContentUpdateNeeded(localContentVersion, manifest)) {
-                updatedJsonFiles = downloadCurriculumOverlay(manifest.contentFiles)
+                val downloaded = downloadCurriculumOverlay(manifest.contentFiles)
+                if (downloaded == null) contentFailed = true else updatedJsonFiles = downloaded
             }
 
             when {
@@ -250,7 +285,9 @@ class AppUpdateManager(
                         releaseNotes = manifest.releaseNotes.ifBlank {
                             "Tersedia versi terbaru Haho Learn dengan penyempurnaan belajar."
                         },
-                        contentUpdatedCount = updatedJsonFiles
+                        contentUpdatedCount = updatedJsonFiles,
+                        latestVersionCode = manifest.latestVersionCode,
+                        appliedContentVersion = manifest.contentVersion.takeIf { updatedJsonFiles > 0 }
                     )
                 }
                 updatedJsonFiles > 0 -> {
@@ -262,10 +299,15 @@ class AppUpdateManager(
                         }
                     )
                 }
+                contentFailed -> {
+                    UpdateCheckResult.Error(
+                        "Materi terbaru belum berhasil diunduh. Akan dicoba lagi nanti. Materi yang ada tetap bisa dipakai."
+                    )
+                }
                 else -> {
                     UpdateCheckResult.UpToDate(
                         appVersionName = currentName,
-                        contentVersion = maxOf(localContentVersion, manifest.contentVersion),
+                        contentVersion = maxOf(recordedContentVersion, manifest.contentVersion),
                         message = "Haho Learn v$currentName dan seluruh materi sudah versi terbaru."
                     )
                 }
@@ -284,6 +326,7 @@ class AppUpdateManager(
     suspend fun downloadApk(
         primaryApkUrl: String,
         versionName: String,
+        expectedVersionCode: Int,
         onProgress: (bytesDownloaded: Long, totalBytes: Long) -> Unit
     ): Result<File> = withContext(Dispatchers.IO) {
         if (!isNetworkConnected()) {
@@ -303,7 +346,7 @@ class AppUpdateManager(
 
         if (candidates.isEmpty()) {
             return@withContext Result.failure(
-                IllegalArgumentException("Tautan unduhan APK tidak valid.")
+                IllegalArgumentException("Tautan unduhan tidak valid.")
             )
         }
 
@@ -329,19 +372,23 @@ class AppUpdateManager(
                     .build()
 
                 downloadClient.newCall(request).execute().use { response ->
+                    if (!response.request.url.isHttps) {
+                        lastError = IllegalStateException("Sambungan unduhan tidak aman, dibatalkan.")
+                        return@use
+                    }
                     if (response.code == 404) {
                         lastError = IllegalStateException(
-                            "Berkas APK belum tersedia di rilis GitHub (HTTP 404). Tunggu proses build GitHub Actions selesai lalu coba lagi."
+                            "Pembaruan belum siap diunduh. Coba lagi beberapa menit lagi."
                         )
                         return@use
                     }
                     if (!response.isSuccessful) {
-                        lastError = IllegalStateException("Gagal mengunduh APK (HTTP ${response.code}).")
+                        lastError = IllegalStateException("Gagal mengunduh pembaruan. Coba lagi nanti.")
                         return@use
                     }
 
                     val body = response.body
-                        ?: throw IllegalStateException("Respons unduhan APK kosong.")
+                        ?: throw IllegalStateException("Respons unduhan kosong.")
                     val totalBytes = body.contentLength()
                     onProgress(0L, totalBytes)
 
@@ -369,7 +416,15 @@ class AppUpdateManager(
 
                     if (!isValidApkZipFile(tempFile)) {
                         tempFile.delete()
-                        lastError = IllegalStateException("Berkas yang diunduh bukan paket APK yang valid.")
+                        lastError = IllegalStateException("Berkas yang diunduh bukan paket pembaruan yang valid.")
+                        return@use
+                    }
+
+                    if (!isExpectedPackage(tempFile, expectedVersionCode)) {
+                        tempFile.delete()
+                        lastError = IllegalStateException(
+                            "Berkas pembaruan tidak cocok dengan aplikasi ini, jadi dibatalkan."
+                        )
                         return@use
                     }
 
@@ -392,6 +447,16 @@ class AppUpdateManager(
         Result.failure(
             lastError ?: IllegalStateException("Gagal mengunduh pembaruan aplikasi.")
         )
+    }
+
+    @Suppress("DEPRECATION")
+    private fun isExpectedPackage(file: File, expectedVersionCode: Int): Boolean {
+        if (expectedVersionCode <= 0) return false
+        val info = context.packageManager.getPackageArchiveInfo(file.absolutePath, 0)
+            ?: return false
+        if (info.packageName != context.packageName) return false
+        return androidx.core.content.pm.PackageInfoCompat.getLongVersionCode(info) ==
+            expectedVersionCode.toLong()
     }
 
     private fun isValidApkZipFile(file: File): Boolean {
@@ -435,35 +500,64 @@ class AppUpdateManager(
         }
     }
 
+    fun hasContentOverlays(): Boolean =
+        contentOverlayRoot.walkTopDown().any { it.isFile }
+
+    /** True when [text] parses with the same adapter the loader uses for [relativePath]. */
+    internal fun isValidOverlayContent(relativePath: String, text: String): Boolean = try {
+        val name = relativePath.substringAfterLast('/')
+        if (name.startsWith("fase_")) {
+            faseAdapter.fromJson(text) != null
+        } else if (text.trimStart().startsWith("[")) {
+            !itemsAdapter.fromJson(text).isNullOrEmpty()
+        } else {
+            readingAdapter.fromJson(text) != null ||
+                scenarioAdapter.fromJson(text) != null ||
+                createAdapter.fromJson(text) != null
+        }
+    } catch (_: Exception) {
+        false
+    }
+
     /**
-     * Downloads validated non-executable JSON curriculum files into app-private overlay storage.
+     * Downloads and validates ALL listed JSON files first, then writes them into overlay storage.
+     * Returns the number of files written, or null if any file failed (nothing is written then).
      */
-    private fun downloadCurriculumOverlay(files: List<RemoteContentFile>): Int {
-        var count = 0
+    private fun downloadCurriculumOverlay(files: List<RemoteContentFile>): Int? {
         val rootCanonical = contentOverlayRoot.canonicalFile
+        val pending = LinkedHashMap<File, String>()
         for (entry in files) {
-            if (!UpdateValidator.isSafeRelativeContentPath(entry.relativePath)) continue
-            if (!UpdateValidator.isSafeHttpsUrl(entry.url)) continue
+            if (!UpdateValidator.isSafeRelativeContentPath(entry.relativePath)) return null
+            if (!UpdateValidator.isSafeHttpsUrl(entry.url)) return null
             try {
                 val req = Request.Builder().url(entry.url.trim()).build()
                 val text = httpClient.newCall(req).execute().use { resp ->
-                    if (!resp.isSuccessful) return@use null
+                    if (!resp.isSuccessful || !resp.request.url.isHttps) return@use null
                     resp.body?.string()
-                } ?: continue
+                } ?: return null
 
-                val trimmed = text.trim()
-                if (!(trimmed.startsWith("{") || trimmed.startsWith("["))) continue
-
+                if (!isValidOverlayContent(entry.relativePath, text)) return null
                 val target = File(rootCanonical, entry.relativePath).canonicalFile
-                if (!target.path.startsWith(rootCanonical.path)) continue
-                target.parentFile?.mkdirs()
-                target.writeText(text)
-                count++
+                if (!target.path.startsWith(rootCanonical.path + File.separator)) return null
+                pending[target] = text
             } catch (_: Exception) {
-                // Skip individual failed files gracefully; bundled assets remain intact
+                return null
             }
         }
-        return count
+        if (pending.isEmpty()) return null
+        return try {
+            for ((target, text) in pending) {
+                target.parentFile?.mkdirs()
+                target.writeText(text)
+            }
+            context.getSharedPreferences(CurriculumRepository.OVERLAY_PREFS, Context.MODE_PRIVATE)
+                .edit()
+                .putInt(CurriculumRepository.OVERLAY_APP_VERSION_KEY, BuildConfig.VERSION_CODE)
+                .apply()
+            pending.size
+        } catch (_: Exception) {
+            null
+        }
     }
 
     fun clearContentOverlays() {
