@@ -39,8 +39,9 @@ object SpacedRepetitionScheduler {
         skill: SkillMasteryEntity,
         nowMillis: Long = System.currentTimeMillis()
     ): Boolean {
+        // Never practiced skills are not scheduled; otherwise due only once nextReviewAt has passed.
         if (skill.totalAttempts <= 0) return false
-        return skill.masteryPercent < 70 || skill.nextReviewAt <= nowMillis
+        return skill.nextReviewAt <= nowMillis
     }
 
     /**
