@@ -190,7 +190,7 @@ fun CreateReflectScreen(
                         overflow = TextOverflow.Ellipsis
                     )
                     Text(
-                        text = "Seni Rupa • CP ${lesson.cpRef}",
+                        text = "Seni Rupa",
                         style = MaterialTheme.typography.labelSmall,
                         color = InkPurpleMuted,
                         maxLines = 1,
@@ -208,7 +208,7 @@ fun CreateReflectScreen(
                     onClick = onGoToReflect,
                     enabled = state.strokes.isNotEmpty(),
                     fillColor = KomoGreen,
-                    textColor = SurfaceWhite,
+                    textColor = InkPurple,
                     trailingIcon = Icons.AutoMirrored.Rounded.ArrowForward,
                     shadowSize = HahoTokens.ShadowSmall,
                     contentPadding = PaddingValues(horizontal = if (isCompactBar) 12.dp else 18.dp, vertical = 10.dp),
@@ -800,7 +800,7 @@ private fun ReflectFormPane(
                 onClick = onSave,
                 enabled = selectedTag.isNotBlank(),
                 fillColor = KomoGreen,
-                textColor = SurfaceWhite,
+                textColor = InkPurple,
                 leadingIcon = Icons.Rounded.Check,
                 modifier = Modifier
                     .fillMaxWidth()
@@ -868,7 +868,7 @@ private fun CreateSavedView(
                     text = "Kembali ke Beranda",
                     onClick = onBackHome,
                     fillColor = KomoGreen,
-                    textColor = SurfaceWhite,
+                    textColor = InkPurple,
                     leadingIcon = Icons.Rounded.Home,
                     modifier = Modifier
                         .fillMaxWidth()

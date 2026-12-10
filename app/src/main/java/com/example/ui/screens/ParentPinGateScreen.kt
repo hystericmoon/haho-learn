@@ -398,7 +398,7 @@ private fun PinNumericPadPane(
                 onClick = onSubmitRecoveryAnswer,
                 enabled = state.pinInput.isNotEmpty(),
                 fillColor = KomoGreen,
-                textColor = SurfaceWhite,
+                textColor = InkPurple,
                 modifier = Modifier
                     .fillMaxWidth()
                     .testTag("recovery_submit_button")

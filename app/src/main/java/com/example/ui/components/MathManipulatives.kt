@@ -418,7 +418,7 @@ fun AnalogClockVisual(
             Text(
                 text = "Jarum pendek (oranye): jam",
                 style = MaterialTheme.typography.labelMedium,
-                color = KomoOrange
+                color = InkPurple
             )
             Text(
                 text = "Jarum panjang (ungu): menit",

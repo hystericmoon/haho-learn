@@ -414,7 +414,7 @@ fun HahoFeedbackSheet(
     visible: Boolean,
     isCorrect: Boolean,
     explanation: String,
-    cpRef: String,
+    @Suppress("UNUSED_PARAMETER") cpRef: String,
     buttonLabel: String,
     onContinue: () -> Unit,
     modifier: Modifier = Modifier
@@ -477,18 +477,13 @@ fun HahoFeedbackSheet(
                                 style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold),
                                 color = InkPurple
                             )
-                            Text(
-                                text = "CP: $cpRef",
-                                style = MaterialTheme.typography.labelSmall,
-                                color = InkPurpleMuted
-                            )
                         }
 
                         HahoButton(
                             text = buttonLabel,
                             onClick = onContinue,
                             fillColor = buttonBg,
-                            textColor = SurfaceWhite,
+                            textColor = InkPurple,
                             modifier = Modifier.testTag("feedback_continue_button")
                         )
                     }
@@ -533,18 +528,13 @@ fun HahoFeedbackSheet(
                                     style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.SemiBold),
                                     color = InkPurple
                                 )
-                                Text(
-                                    text = "CP: $cpRef",
-                                    style = MaterialTheme.typography.labelSmall,
-                                    color = InkPurpleMuted
-                                )
                             }
                         }
                         HahoButton(
                             text = buttonLabel,
                             onClick = onContinue,
                             fillColor = buttonBg,
-                            textColor = SurfaceWhite,
+                            textColor = InkPurple,
                             modifier = Modifier
                                 .fillMaxWidth()
                                 .testTag("feedback_continue_button")

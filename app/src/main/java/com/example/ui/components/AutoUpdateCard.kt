@@ -299,7 +299,7 @@ fun AutoUpdateCard(
                                 urlSavedHint = true
                             },
                             fillColor = KomoGreen,
-                            textColor = SurfaceWhite,
+                            textColor = InkPurple,
                             leadingIcon = Icons.Rounded.Save,
                             shadowSize = HahoTokens.ShadowSmall,
                             contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
@@ -312,7 +312,7 @@ fun AutoUpdateCard(
                         Text(
                             text = "Tautan sumber pembaruan disimpan.",
                             style = MaterialTheme.typography.labelMedium,
-                            color = KomoGreen
+                            color = InkPurple
                         )
                     }
                 }
@@ -535,7 +535,7 @@ private fun UpdateStatusBanner(
                 text = buttonText,
                 onClick = onDownloadAndInstallUpdate,
                 fillColor = KomoGreen,
-                textColor = SurfaceWhite,
+                textColor = InkPurple,
                 leadingIcon = buttonIcon,
                 shadowSize = HahoTokens.ShadowSmall,
                 modifier = Modifier

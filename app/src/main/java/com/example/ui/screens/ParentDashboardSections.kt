@@ -787,7 +787,7 @@ internal fun CpProgressSection(
                             Text(
                                 text = "${summary.averageMasteryPercent}%",
                                 style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                                color = KomoGreen
+                                color = InkPurple
                             )
                         }
                     }
@@ -1014,7 +1014,7 @@ internal fun UpcomingAndPaiSection(
                         text = if (paiParentApproved) "Sembunyikan PAI dari Anak" else "Setujui & Tampilkan PAI",
                         onClick = { onTogglePaiApproved(!paiParentApproved) },
                         fillColor = if (paiParentApproved) PastelPeach else KomoGreen,
-                        textColor = if (paiParentApproved) InkPurple else SurfaceWhite,
+                        textColor = InkPurple,
                         shadowSize = 2.dp,
                         modifier = Modifier
                             .fillMaxWidth()

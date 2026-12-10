@@ -431,7 +431,7 @@ private fun AnswerInteractionPane(
                 onClick = onSubmit,
                 enabled = state.canSubmit,
                 fillColor = KomoGreen,
-                textColor = SurfaceWhite,
+                textColor = InkPurple,
                 leadingIcon = Icons.Rounded.Check,
                 modifier = Modifier
                     .fillMaxWidth()
@@ -964,7 +964,7 @@ private fun SessionCompleteView(
                         text = "Kembali ke Beranda",
                         onClick = onBackHome,
                         fillColor = KomoGreen,
-                        textColor = SurfaceWhite,
+                        textColor = InkPurple,
                         leadingIcon = Icons.Rounded.Home,
                         modifier = Modifier
                             .weight(1.3f)

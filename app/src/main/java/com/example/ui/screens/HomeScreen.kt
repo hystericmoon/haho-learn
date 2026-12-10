@@ -764,7 +764,6 @@ private fun SubjectBoard(
     onStartTopic: (CurriculumTopic, String, String) -> Unit,
     modifier: Modifier = Modifier
 ) {
-    val activeElement = elements.firstOrNull { it.id == state.selectedElementId }
     val showPortfolioGallery = state.activeSubject == SubjectKey.SENI
 
     Column(
@@ -784,7 +783,7 @@ private fun SubjectBoard(
                 )
                 state.curriculum?.source?.let { src ->
                     Text(
-                        text = "${src.book} • CP ${src.cp}",
+                        text = src.book,
                         style = MaterialTheme.typography.bodySmall,
                         color = InkPurpleMuted
                     )
@@ -831,22 +830,6 @@ private fun SubjectBoard(
                         )
                     }
                 }
-            }
-        }
-
-        if (activeElement != null) {
-            Box(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .background(PaperWarm, RoundedCornerShape(HahoTokens.RadiusMedium))
-                    .border(2.dp, InkPurple, RoundedCornerShape(HahoTokens.RadiusMedium))
-                    .padding(horizontal = 14.dp, vertical = 10.dp)
-            ) {
-                Text(
-                    text = "CP ${activeElement.name}: ${activeElement.cpText}",
-                    style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.SemiBold),
-                    color = InkPurple
-                )
             }
         }
 

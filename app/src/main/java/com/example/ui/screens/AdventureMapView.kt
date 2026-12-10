@@ -427,7 +427,7 @@ private fun AdventurePathNodeRow(
                     .background(nodeFill, CircleShape)
                     .border(
                         width = if (isCurrent) 3.dp else 2.5.dp,
-                        color = if (isLocked) DisabledInk else InkPurple,
+                        color = if (isLocked) InkPurpleMuted else InkPurple,
                         shape = CircleShape
                     ),
                 contentAlignment = Alignment.Center
@@ -437,7 +437,7 @@ private fun AdventurePathNodeRow(
                         Icon(
                             imageVector = Icons.Rounded.Check,
                             contentDescription = "Selesai",
-                            tint = SurfaceWhite,
+                            tint = InkPurple,
                             modifier = Modifier.size(30.dp)
                         )
                     }
@@ -452,7 +452,7 @@ private fun AdventurePathNodeRow(
                         Icon(
                             imageVector = Icons.Rounded.Lock,
                             contentDescription = "Terkunci",
-                            tint = DisabledInk,
+                            tint = InkPurpleMuted,
                             modifier = Modifier.size(22.dp)
                         )
                     }
@@ -502,7 +502,7 @@ private fun AdventurePathNodeRow(
                     Text(
                         text = stop.topic.title,
                         style = MaterialTheme.typography.titleMedium,
-                        color = if (isLocked) DisabledInk else InkPurple,
+                        color = if (isLocked) InkPurpleMuted else InkPurple,
                         maxLines = 2,
                         overflow = TextOverflow.Ellipsis
                     )
@@ -511,7 +511,7 @@ private fun AdventurePathNodeRow(
                         Text(
                             text = "Ketuk untuk memulai misi bersama Komo!",
                             style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
-                            color = KomoOrange
+                            color = InkPurpleMuted
                         )
                     } else if (isCompleted) {
                         Text(
@@ -523,7 +523,7 @@ private fun AdventurePathNodeRow(
                         Text(
                             text = "Misi #${stop.stepNumber} • Terbuka setelah misi sebelumnya selesai",
                             style = MaterialTheme.typography.labelSmall,
-                            color = DisabledInk
+                            color = InkPurpleMuted
                         )
                     }
                 }
