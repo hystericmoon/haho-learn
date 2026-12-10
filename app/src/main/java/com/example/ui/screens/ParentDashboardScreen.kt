@@ -42,7 +42,6 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.example.data.SubjectKey
@@ -574,7 +573,6 @@ private fun SegmentedTabItem(
                 fontWeight = if (selected) FontWeight.ExtraBold else FontWeight.SemiBold
             ),
             color = if (selected) InkPurple else InkPurpleMuted,
-            textAlign = TextAlign.Center,
             maxLines = 2,
             overflow = TextOverflow.Ellipsis
         )

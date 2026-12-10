@@ -137,9 +137,11 @@ internal fun MobileStudyHeader(
         Column(
             modifier = Modifier
                 .weight(1f)
+                .heightIn(min = HahoTokens.TouchTargetMin)
                 .clip(RoundedCornerShape(HahoTokens.RadiusSmall))
                 .clickable(onClick = onOpenSubjectsTab)
-                .padding(vertical = 2.dp)
+                .padding(vertical = 2.dp),
+            verticalArrangement = Arrangement.Center
         ) {
             Text(
                 text = state.activeSubject.label,

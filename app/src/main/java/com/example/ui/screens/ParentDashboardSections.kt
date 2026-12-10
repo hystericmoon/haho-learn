@@ -821,7 +821,9 @@ private fun FilterPill(
     testTag: String
 ) {
     Box(
+        contentAlignment = Alignment.Center,
         modifier = Modifier
+            .heightIn(min = HahoTokens.TouchTargetMin)
             .clip(RoundedCornerShape(HahoTokens.RadiusPill))
             .background(if (selected) selectedColor else SurfaceWhite)
             .border(
