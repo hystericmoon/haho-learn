@@ -34,7 +34,7 @@ Why: Gemini TTS free plan allows 10 requests per day, so live voice fails. The u
 
 ## Making the clips with OmniVoice (current maker)
 - Voice A is a clone of `scripts/voice/ref/voice_a.wav` + `voice_a.txt` (a designed "female, young adult, moderate pitch" voice).
-- Venv with OmniVoice 0.2.1 (torch, MPS, fp16): the one used for the pilot, at `<scratchpad>/omnivoice/venv`. Recreate with `pip install omnivoice` if lost. Needs ffmpeg at /opt/homebrew/bin/ffmpeg.
+- Venv with OmniVoice 0.2.1 (torch, MPS, fp16): the one used for the pilot, now at `~/.venvs/haho-omnivoice`. Recreate with `pip install omnivoice` if lost. Needs ffmpeg at /opt/homebrew/bin/ffmpeg.
 - Script: `scripts/voice/omni_generate.py`. Reads `build/voice/texts.json` (make it first with `HAHO_VOICE_DUMP=1 ./gradlew :app:testDebugUnitTest --tests '*VoiceTextDumpTest*'`). Skips keys already in `done.json` or in build/voice/clips. Language: id -> "id", ar -> "arb", en -> "en". Slow units use speed 0.8. Units of 3 characters or less get a minimum duration (0.7 s, slow 1.0 s). Default 32 steps (16 sounds bad). Units are sorted by length and run in batches (`--batch 8`).
 - Clips go to `build/voice/clips/<key>.ogg` (NOT the app assets: they ship as a separate download). Each clip: silence trimmed, volume set to about -20 dBFS RMS (peak cap -1 dB), Ogg Opus mono 24 kHz 24 kbps. `done.json` is saved after every batch, so a crash is resumable: just run again.
 - Sanity checks: not silent, no clipping, duration per character in range. Failures retry once alone, then go to `build/voice/failed.json` (`--retry-failed` tries them again).
