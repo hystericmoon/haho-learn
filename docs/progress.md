@@ -1,21 +1,23 @@
 # Progress
 
-Last updated: 2026-12-10
+Last updated: 2026-12-11
 
 ## Next up
-Branch `content-growth` (not merged). Work stopped on 2026-12-11 to save tokens; helpers were stopped mid-review.
-1. Finish the language review against docs/bahasa-standard.md: Arabic (`barab/`, no human teacher will check, so the AI review is final), B. Indonesia A/B/C, Matematika templates (`scripts/gen_math/`, regenerate after edits), app text + runtime generators (Kotlin), other subjects. Some files may be partly reviewed.
-2. Official CP: the official decree PDF is from https://uploads.belajar.id/document/files/Kepka_BSKAP_No_01k17e8396ajn15j3hcw0k773b.pdf (listed at guru.kemendikdasmen.go.id/dokumen/74r6Yln0zK). B. Indonesia SD text is in section III.1 (PDF pages 93–94). Put the official element texts into all subjects' cp_text (planned: `docs/cp/bskap-046-2025-sd.json` + `scripts/apply_official_cp.py`). Extract text on macOS with PDFKit (swift), no pdftotext.
-3. Test and deploy `firestore.rules` (user approved deploy): `npx firebase-tools emulators:exec --only firestore "node --test firestore.test.js"`, then `npx firebase-tools deploy --only firestore:rules` (firebase.json targets the AI Studio database id).
-4. Run all checks + unit tests + assembleDebug, then merge/PR.
-5. Real Samsung Tab S2 check: cold start, jank, TalkBack, keypad extra row, a listening lesson, an Arabic topic.
-6. Duplicate child after v1.4 on two tablets (see history).
-7. Later: grow IPAS, Pancasila, B. Inggris, PAI, Seni; per-child "school type" setting.
+Branch `content-growth` (not merged, NOT releasable: the app is silent until the voice pack exists). Voice plan: docs/voice-clips.md, docs/voice-pack.md.
+1. Make the clips with OmniVoice, voice A (ref `scripts/voice/ref/voice_a.wav`), on an idle Mac (16 GB: close Lisan and its build first; `./gradlew --stop`). venv: `/private/tmp/claude-502/-Users-hosnirachmani-Documents-Claude-haho-learn/d48c2c8d-df5e-4e9a-9f05-5801d8441a1e/scratchpad/omnivoice/venv` (scratch: if gone, recreate per docs/voice-clips.md: Python 3.13, torch 2.8.0, omnivoice 0.2.1, MPS, 32 steps). First finish the pilot: `omni_generate.py --pilot 200 --batch 8` (77 done in `build/voice/clips/`), make a 20-clip listening file, user listens. Then the full run (~13,600 units, ~673k chars, est. ~2 days) with the caffeinate/nohup command in docs/voice-clips.md.
+2. `scripts/voice/make_pack.py`, then upload to a GitHub release tagged `voice-pack` (user said yes on 2026-12-11; tell them before uploading). It must NOT be marked "latest", or app updates break.
+3. Test on a tablet: voice download, playback, joined parts in live math questions, Arabic. Not yet run on any device.
+4. Firestore rules: tests pass (6/6; needs `@firebase/rules-unit-testing`, installed outside the repo via NODE_PATH). Deploy failed: the Firebase CLI login cannot see the Haho Learn project. User must log in with the account that owns the AI Studio project, then `npx firebase-tools deploy --only firestore:rules --project <id>`.
+5. Run all checks + unit tests + assembleDebug, then merge/PR.
+6. Real Samsung Tab S2 check: cold start, jank, TalkBack, keypad extra row, a listening lesson, an Arabic topic.
+7. Duplicate child after v1.4 on two tablets (see history).
+8. Later: grow IPAS, Pancasila, B. Inggris, PAI, Seni; per-child "school type" setting; a natural teenage voice by cloning a real recording (with consent).
 
 First prompt to type:
-> Read docs/progress.md. Do Next up items 1–4 on branch content-growth, in token saving mode.
+> Read docs/progress.md. Do Next up item 1 (finish the 200-clip pilot, send me the listening file). Lisan is closed.
 
 ## History
+- 2026-12-11: Language review finished (Arabic final, B. Indonesia, Matematika templates regenerated with new `speech.py`, other subjects, Kotlin text). Official CP texts from Kepka BSKAP 046/2025 in `docs/cp/`, applied by `scripts/apply_official_cp.py` (PAI/Arab skipped; eng-A-menyimak and pan-C-nilai unmapped). `periksa_bahasa.py` exempts items that teach non-standard forms. All checks, tests, build pass. Gemini voice failures: free plan = 10 TTS requests/day. Decision: no device voice; all speech is pre-made clips (OmniVoice, CC-BY-NC, OK because the app stays free) in a separate voice-pack download. Built: VoiceKey/parts playback, live questions spoken from parts (number words), `VoiceTextDumpTest`, Gemini batch scripts (backup), `omni_generate.py`, `make_pack.py`, VoicePackManager + "Suara pelajaran" card. Pilot stopped at 77/200 clips: Mac out of memory.
 - 2026-12-10: Content growth (not committed yet). Matematika 21 → 45 topics, 1.100 bundled items, every new answer recomputed from a `check` expression. B. Indonesia 6 → 36 topics: new Menyimak element with listening lessons (`listen_only`), 30-item drill banks, second-pass reviewed. New subject Bahasa Arab (`barab`, Kepdirjen Pendis 9941/2025, 14 topics, 372 items), off by default, per-child switch in the parent area (Room v8). App: sessions play 10 items spread by difficulty; keypad gets "/", "spasi", "," keys when needed. New `scripts/check_coverage.py` (topics per kelas, CP elements, bank size, difficulty, typeable input). Brief: docs/content-growth-brief.md.
 - 2026-12-10: PR #1 merged, v1.4 (build 5) published. Gemini voice confirmed working on a tablet with the new App Check key.
 - 2026-12-10: Gemini voice cause found and fixed in the console: new reCAPTCHA Android key that allows non-Play Store installs, registered in Firebase App Check and in `firebase_config.xml`.
