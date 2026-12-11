@@ -3,15 +3,17 @@
 Last updated: 2026-12-10
 
 ## Next up
-1. Arabic: a native-speaker teacher checks `barab/` before release (see docs/arabic-spec.md "Before release").
-2. Deploy `firestore.rules` (new optional `arabicEnabled` on child docs) BEFORE releasing the next version. The rules test was not run here (firebase CLI missing): run it first.
-3. On the real Samsung Tab S2 (Android 7, 1024×768dp): cold start < 3 s, no jank on practice, TalkBack pass on Home → Practice → Feedback, Fase A option audio, new keypad extra row ("/", "spasi", ","), a listening lesson, an Arabic topic (Arabic voice or the latin fallback).
-4. Check the official CP text: bindonesia cp_text comes from unofficial copies of BSKAP 046/H/KR/2025 (wislah.com, mejaguru.id); compare with the official PDF.
-5. Families with a child on two tablets see that child twice once after v1.4 (each device has its own random cloud key, `CloudKeys`): delete the duplicate in the parent area. A deleted child can also come back from another tablet that still has it locally.
-6. Next content: same growth for IPAS, Pancasila, B. Inggris, PAI, Seni (coverage script lists their gaps as warnings); then the per-child "school type" setting (negeri / madrasah / swasta / internasional).
+Branch `content-growth` (not merged). Work stopped on 2026-12-11 to save tokens; helpers were stopped mid-review.
+1. Finish the language review against docs/bahasa-standard.md: Arabic (`barab/`, no human teacher will check, so the AI review is final), B. Indonesia A/B/C, Matematika templates (`scripts/gen_math/`, regenerate after edits), app text + runtime generators (Kotlin), other subjects. Some files may be partly reviewed.
+2. Official CP: the official decree PDF is from https://uploads.belajar.id/document/files/Kepka_BSKAP_No_01k17e8396ajn15j3hcw0k773b.pdf (listed at guru.kemendikdasmen.go.id/dokumen/74r6Yln0zK). B. Indonesia SD text is in section III.1 (PDF pages 93–94). Put the official element texts into all subjects' cp_text (planned: `docs/cp/bskap-046-2025-sd.json` + `scripts/apply_official_cp.py`). Extract text on macOS with PDFKit (swift), no pdftotext.
+3. Test and deploy `firestore.rules` (user approved deploy): `npx firebase-tools emulators:exec --only firestore "node --test firestore.test.js"`, then `npx firebase-tools deploy --only firestore:rules` (firebase.json targets the AI Studio database id).
+4. Run all checks + unit tests + assembleDebug, then merge/PR.
+5. Real Samsung Tab S2 check: cold start, jank, TalkBack, keypad extra row, a listening lesson, an Arabic topic.
+6. Duplicate child after v1.4 on two tablets (see history).
+7. Later: grow IPAS, Pancasila, B. Inggris, PAI, Seni; per-child "school type" setting.
 
 First prompt to type:
-> Read docs/progress.md. Do Next up item 2, then item 3 with the Tab S2 on USB.
+> Read docs/progress.md. Do Next up items 1–4 on branch content-growth, in token saving mode.
 
 ## History
 - 2026-12-10: Content growth (not committed yet). Matematika 21 → 45 topics, 1.100 bundled items, every new answer recomputed from a `check` expression. B. Indonesia 6 → 36 topics: new Menyimak element with listening lessons (`listen_only`), 30-item drill banks, second-pass reviewed. New subject Bahasa Arab (`barab`, Kepdirjen Pendis 9941/2025, 14 topics, 372 items), off by default, per-child switch in the parent area (Room v8). App: sessions play 10 items spread by difficulty; keypad gets "/", "spasi", "," keys when needed. New `scripts/check_coverage.py` (topics per kelas, CP elements, bank size, difficulty, typeable input). Brief: docs/content-growth-brief.md.
