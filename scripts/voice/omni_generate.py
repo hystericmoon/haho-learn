@@ -134,7 +134,7 @@ def main():
             durs.append((1.0 if u["slow"] else 0.7) if n <= 3 else None)   # minimum duration for syllables
         kw = dict(text=[u["text"] for u in batch], language=[LANG[u["lang"]] for u in batch],
                   voice_clone_prompt=prompt, num_step=a.steps,
-                  speed=[SLOW_SPEED if u["slow"] else None for u in batch])
+                  speed=[SLOW_SPEED if u["slow"] else 1.0 for u in batch])   # None crashes OmniVoice 0.2.1
         if any(d is not None for d in durs):
             kw["duration"] = durs
         return m.generate(**kw)
