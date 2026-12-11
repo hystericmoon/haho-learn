@@ -8,10 +8,12 @@ import android.os.Handler
 import android.os.Looper
 import android.util.Log
 import kotlinx.coroutines.suspendCancellableCoroutine
+import java.io.File
+import java.io.FileInputStream
 import kotlin.coroutines.resume
 
 /**
- * Plays bundled clips (assets/voice/<key>.ogg) one after another, gapless where the device allows:
+ * Plays voice clips (filesDir/voice/<key>.ogg, else assets/voice/<key>.ogg) one after another, gapless where the device allows:
  * the next clip is prepared while the current one plays and chained with setNextMediaPlayer.
  * All player work runs on the main thread. A missing clip is skipped (logged in debug builds).
  */
@@ -20,6 +22,13 @@ class BundledClipPlayer(context: Context) {
     private val main = Handler(Looper.getMainLooper())
     private val isDebug = (appContext.applicationInfo.flags and ApplicationInfo.FLAG_DEBUGGABLE) != 0
 
+    /** Downloaded voice: filesDir/voice/<key>.ogg (see VoicePackManager). */
+    private val voiceDir = File(appContext.filesDir, DIR)
+
+    private fun downloaded(key: String): File? =
+        File(voiceDir, "$key$EXT").takeIf { it.isFile && it.length() > 0 }
+
+    /** Old fallback: clips inside the app (assets/voice), if any. */
     private val available: Set<String> by lazy {
         try {
             appContext.assets.list(DIR).orEmpty()
@@ -30,7 +39,7 @@ class BundledClipPlayer(context: Context) {
         }
     }
 
-    fun hasClip(key: String): Boolean = key in available
+    fun hasClip(key: String): Boolean = downloaded(key) != null || key in available
 
     fun logMissing(unit: VoiceUnit) {
         if (isDebug) Log.w(TAG, "No clip ${unit.key} for ${unit.lang}/${if (unit.slow) "slow" else "normal"}: ${unit.text}")
@@ -102,11 +111,16 @@ class BundledClipPlayer(context: Context) {
         try {
             val mp = MediaPlayer()
             clip.player = mp
-            val afd = appContext.assets.openFd("$DIR/$key$EXT")
-            try {
-                mp.setDataSource(afd.fileDescriptor, afd.startOffset, afd.length)
-            } finally {
-                afd.close()
+            val file = downloaded(key)
+            if (file != null) {
+                FileInputStream(file).use { mp.setDataSource(it.fd) }
+            } else {
+                val afd = appContext.assets.openFd("$DIR/$key$EXT")
+                try {
+                    mp.setDataSource(afd.fileDescriptor, afd.startOffset, afd.length)
+                } finally {
+                    afd.close()
+                }
             }
             mp.setAudioAttributes(
                 AudioAttributes.Builder()

@@ -291,6 +291,7 @@ internal fun HahoAppContent(
             }
 
             AppScreen.HOME -> {
+                com.example.ui.components.VoicePackFirstPrompt()
                 HomeScreen(
                     state = homeState,
                     decodeStrokes = viewModel.repository::decodeStrokes,

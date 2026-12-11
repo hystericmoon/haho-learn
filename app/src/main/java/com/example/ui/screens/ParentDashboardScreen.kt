@@ -53,6 +53,7 @@ import com.example.report.WeeklyReportGenerator
 import com.example.ui.HomeUiState
 import com.example.ui.ParentUiState
 import com.example.ui.components.AutoUpdateCard
+import com.example.ui.components.VoicePackCard
 import com.example.ui.components.ChildProfileDialog
 import com.example.ui.components.HahoIconButton
 import com.example.ui.components.VoiceSettingsCard
@@ -360,6 +361,7 @@ fun ParentDashboardScreen(
                             onSelectVoice = onSelectVoice,
                             onPreviewVoice = onPreviewVoice
                         )
+                        VoicePackCard()
                         AutoUpdateCard(
                             autoUpdateEnabled = homeState.autoUpdateEnabled,
                             manifestUrl = homeState.updateManifestUrl,
@@ -491,6 +493,7 @@ fun ParentDashboardScreen(
                                 onPreviewVoice = onPreviewVoice
                             )
 
+                            VoicePackCard()
                             AutoUpdateCard(
                                 autoUpdateEnabled = homeState.autoUpdateEnabled,
                                 manifestUrl = homeState.updateManifestUrl,

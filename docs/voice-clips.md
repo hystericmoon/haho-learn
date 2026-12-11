@@ -1,6 +1,6 @@
 # Bundled voice clips (plan, 2026-12-11)
 
-Why: Gemini TTS free plan allows 10 requests per day, so live voice fails. The user does not want the device voice. All voice ships in the app as clips, made once with Gemini (voice "Kore").
+Why: Gemini TTS free plan allows 10 requests per day, so live voice fails. The user does not want the device voice. All voice ships in the app as clips. Decision change (2026-12-11): clips are now made locally with OmniVoice (open-source, CC-BY-NC weights; fine for this non-commercial app), voice "A". The Gemini scripts below are kept as backup.
 
 ## Contract
 - A spoken unit = (lang, slow, text). `lang` is `id`, `en` or `ar`. `slow` is true only for slow-mode speech (phonics syllables, slow words).
@@ -31,3 +31,14 @@ Why: Gemini TTS free plan allows 10 requests per day, so live voice fails. The u
 4. `python3 scripts/voice/split_batch.py` (or with batch numbers) cuts the WAVs at the silences and writes `app/src/main/assets/voice/<key>.ogg`. A bad batch is marked failed; run `make_batches.py` again and it re-batches those units in halves (5000, 2500, 1250, 625 chars; after 4 failures a unit is "stuck").
 5. `python3 scripts/voice/status.py` shows done, pending, requests left, and clip size in MB.
 `scripts/voice/fake_test.py` is a self-test with macOS `say` (no API call); it refuses to run if a real `texts.json` exists.
+
+## Making the clips with OmniVoice (current maker)
+- Voice A is a clone of `scripts/voice/ref/voice_a.wav` + `voice_a.txt` (a designed "female, young adult, moderate pitch" voice).
+- Venv with OmniVoice 0.2.1 (torch, MPS, fp16): the one used for the pilot, at `<scratchpad>/omnivoice/venv`. Recreate with `pip install omnivoice` if lost. Needs ffmpeg at /opt/homebrew/bin/ffmpeg.
+- Script: `scripts/voice/omni_generate.py`. Reads `build/voice/texts.json` (make it first with `HAHO_VOICE_DUMP=1 ./gradlew :app:testDebugUnitTest --tests '*VoiceTextDumpTest*'`). Skips keys already in `done.json` or in build/voice/clips. Language: id -> "id", ar -> "arb", en -> "en". Slow units use speed 0.8. Units of 3 characters or less get a minimum duration (0.7 s, slow 1.0 s). Default 32 steps (16 sounds bad). Units are sorted by length and run in batches (`--batch 8`).
+- Clips go to `build/voice/clips/<key>.ogg` (NOT the app assets: they ship as a separate download). Each clip: silence trimmed, volume set to about -20 dBFS RMS (peak cap -1 dB), Ogg Opus mono 24 kHz 24 kbps. `done.json` is saved after every batch, so a crash is resumable: just run again.
+- Sanity checks: not silent, no clipping, duration per character in range. Failures retry once alone, then go to `build/voice/failed.json` (`--retry-failed` tries them again).
+- Options: `--pilot N` (mixed sample), `--limit N`, `--batch N`.
+- A full run takes MANY hours. Run it so the Mac stays awake and the job survives the terminal:
+  `caffeinate -i nohup <venv>/bin/python scripts/voice/omni_generate.py > build/voice/omni.log 2>&1 &`
+  Watch with `tail build/voice/omni.log` (progress line every 10 batches).
