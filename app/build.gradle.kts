@@ -82,6 +82,7 @@ googleServices { missingGoogleServicesStrategy = MissingGoogleServicesStrategy.W
 tasks.withType<Test>().configureEach {
   inputs.property("hahoUiAudit", providers.environmentVariable("HAHO_UI_AUDIT").orElse(""))
   inputs.property("hahoUiAuditOut", providers.environmentVariable("HAHO_UI_AUDIT_OUT").orElse(""))
+  inputs.property("hahoVoiceDump", providers.environmentVariable("HAHO_VOICE_DUMP").orElse(""))
 }
 
 dependencies {

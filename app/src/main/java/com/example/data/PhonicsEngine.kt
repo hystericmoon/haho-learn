@@ -86,6 +86,9 @@ object PhonicsEngine {
         PhonicsCard("ph-en-22", "Adventure", listOf("Ad", "ven", "ture"), "ed-ven-cer", "Petualangan", "Reading opens a new adventure.", true, 5, 6)
     )
 
+    /** Every card of both banks (used to list all phonics speech). */
+    fun allCards(): List<PhonicsCard> = indonesianBank + englishBank
+
     fun generateDeck(
         mode: PhonicsMode,
         kelas: Int,

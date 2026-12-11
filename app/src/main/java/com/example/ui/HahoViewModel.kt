@@ -5,6 +5,7 @@ import android.util.Log
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.example.audio.IndonesianTtsSpeaker
+import com.example.audio.SpeechUnits
 import com.example.audio.TtsVoiceOption
 import com.example.data.AdventureChapter
 import com.example.data.AdventureEngine
@@ -181,6 +182,8 @@ data class PracticeUiState(
     val elementName: String = "",
     val fase: String = "A",
     val isSpacedReview: Boolean = false,
+    /** Spaced review mixes subjects: item id to its own subject (voice language). */
+    val itemSubjects: Map<String, SubjectKey> = emptyMap(),
     val items: List<PracticeItem> = emptyList(),
     val originalItemCount: Int = 0,
     val currentIndex: Int = 0,
@@ -325,12 +328,6 @@ class HahoViewModel(
 
     init {
         val initial = _homeState.value
-        speaker.setUseGeminiTts(initial.useGeminiTts)
-        speaker.setGeminiVoice(initial.geminiVoiceName)
-        speaker.setSpeechRate(initial.speechRate)
-        if (initial.selectedVoiceId.isNotBlank()) {
-            speaker.selectIndonesianVoice(initial.selectedVoiceId)
-        }
         speaker.setStatusListener { isLoading, statusMessage ->
             _homeState.update {
                 it.copy(
@@ -338,11 +335,6 @@ class HahoViewModel(
                     voiceStatusMessage = statusMessage,
                     activeVoiceLabel = speaker.getActiveVoiceLabel()
                 )
-            }
-        }
-        speaker.setArabicUnavailableListener { missing ->
-            _homeState.update {
-                it.copy(arabicVoiceMissing = missing, arabicVoiceStatus = speaker.getArabicVoiceLabel())
             }
         }
         _homeState.update { it.copy(activeVoiceLabel = speaker.getActiveVoiceLabel()) }
@@ -525,7 +517,6 @@ class HahoViewModel(
 
     fun toggleGeminiTts(enabled: Boolean) {
         audioPrefs.edit().putBoolean("use_gemini_tts", enabled).apply()
-        speaker.setUseGeminiTts(enabled)
         _homeState.update {
             it.copy(
                 useGeminiTts = enabled,
@@ -537,7 +528,6 @@ class HahoViewModel(
 
     fun selectGeminiVoice(voiceName: String) {
         audioPrefs.edit().putString("gemini_voice_name", voiceName).apply()
-        speaker.setGeminiVoice(voiceName)
         _homeState.update {
             it.copy(
                 geminiVoiceName = voiceName,
@@ -545,7 +535,6 @@ class HahoViewModel(
                 activeVoiceLabel = speaker.getActiveVoiceLabel()
             )
         }
-        speaker.previewIndonesianVoice()
     }
 
     fun toggleAutoRead(enabled: Boolean) {
@@ -557,34 +546,25 @@ class HahoViewModel(
     fun setSpeechRate(rate: Float) {
         val safe = rate.coerceIn(0.80f, 1.15f)
         audioPrefs.edit().putFloat("speech_rate", safe).apply()
-        speaker.setSpeechRate(safe)
         _homeState.update { it.copy(speechRate = safe) }
     }
 
     fun selectIndonesianVoice(voiceId: String) {
         audioPrefs.edit().putString("selected_voice_id", voiceId).apply()
-        speaker.selectIndonesianVoice(voiceId)
         _homeState.update {
             it.copy(
                 selectedVoiceId = voiceId,
                 activeVoiceLabel = speaker.getActiveVoiceLabel()
             )
         }
-        speaker.previewIndonesianVoice()
     }
 
     fun previewIndonesianVoice() {
-        refreshAvailableVoices()
-        speaker.previewIndonesianVoice()
+        speaker.previewVoice()
     }
 
     fun refreshAvailableVoices() {
-        _homeState.update {
-            it.copy(
-                availableVoices = speaker.getAvailableIndonesianVoices(),
-                activeVoiceLabel = speaker.getActiveVoiceLabel()
-            )
-        }
+        _homeState.update { it.copy(availableVoices = emptyList(), activeVoiceLabel = speaker.getActiveVoiceLabel()) }
     }
 
     // --- Multi-Child Profile Management & Cloud Sync ---
@@ -1192,8 +1172,8 @@ class HahoViewModel(
         }
     }
 
-    fun speakAdventureStory(text: String) {
-        speaker.speak(text, useEnglish = false)
+    fun speakAdventureStory(parts: List<String>) {
+        speaker.speak(SpeechUnits.adventureStory(parts))
     }
 
     private var noticeJob: Job? = null
@@ -1257,11 +1237,6 @@ class HahoViewModel(
             val isEnglish = subject == SubjectKey.BINGGRIS
             if (_homeState.value.autoReadEnabled) {
                 speakItem(firstItem, isEnglish)
-            } else {
-                prefetchItem(firstItem, isEnglish)
-            }
-            items.getOrNull(1)?.let { nextItem ->
-                prefetchItem(nextItem, isEnglish)
             }
         }
     }
@@ -1284,6 +1259,7 @@ class HahoViewModel(
                 )
                 val collected = mutableListOf<PracticeItem>()
                 val usedSubjects = mutableListOf<SubjectKey>()
+                val itemSubjects = mutableMapOf<String, SubjectKey>()
                 val targetSkillIds = due.take(5).map { it.skillId }.toSet()
 
                 for ((subj, cur) in allCurricula) {
@@ -1296,6 +1272,7 @@ class HahoViewModel(
                             val bundled = repository.loadTopicItems(subj.id, topic.itemsFile)
                             val fresh = DynamicQuestionEngine.prepareSessionItems(subj, topic, bundled)
                             collected.addAll(fresh.take(2))
+                            fresh.take(2).forEach { itemSubjects[it.id] = subj }
                             usedSubjects.add(subj)
                             if (collected.size >= 6) break
                         }
@@ -1332,6 +1309,7 @@ class HahoViewModel(
                     elementName = "Ulang Pintar",
                     fase = state.activeFase,
                     isSpacedReview = true,
+                    itemSubjects = itemSubjects,
                     items = reviewItems,
                     originalItemCount = reviewItems.size,
                     currentIndex = 0,
@@ -1339,14 +1317,9 @@ class HahoViewModel(
                     shuffledRightOptions = extractShuffledRightOptions(firstItem)
                 )
                 _homeState.update { it.copy(screen = AppScreen.PRACTICE) }
-                val isEnglish = primarySubject == SubjectKey.BINGGRIS
+                val isEnglish = itemSubjects[firstItem.id] == SubjectKey.BINGGRIS
                 if (_homeState.value.autoReadEnabled) {
                     speakItem(firstItem, isEnglish)
-                } else {
-                    prefetchItem(firstItem, isEnglish)
-                }
-                reviewItems.getOrNull(1)?.let { nextItem ->
-                    prefetchItem(nextItem, isEnglish)
                 }
             } catch (e: CancellationException) {
                 throw e
@@ -1364,34 +1337,29 @@ class HahoViewModel(
 
     /** Speaks an item; an Arabic-only line (audioAr) gets an Arabic voice after the Indonesian text. */
     private fun speakItem(item: PracticeItem, useEnglish: Boolean) {
-        val arabic = item.audioAr
-        if (!arabic.isNullOrBlank()) {
-            speaker.speakWithArabic(item.audioText, arabic)
-        } else {
-            speaker.speak(item.audioText, useEnglish = useEnglish)
-        }
+        speaker.speak(SpeechUnits.itemPrompt(item, langOf(useEnglish)))
     }
+
+    private fun langOf(useEnglish: Boolean): String = if (useEnglish) SpeechUnits.EN else SpeechUnits.ID
 
     private fun speakLesson(lesson: com.example.data.model.ReadingLesson, useEnglish: Boolean) {
-        val arabic = lesson.audioAr
-        if (!arabic.isNullOrBlank()) speaker.speakWithArabic(lesson.audioText, arabic)
-        else speaker.speak(lesson.audioText, useEnglish = useEnglish)
-    }
-
-    private fun prefetchItem(item: PracticeItem, useEnglish: Boolean) {
-        speaker.prefetch(item.audioText, useEnglish = useEnglish)
-        item.audioAr?.takeIf { it.isNotBlank() }?.let { speaker.prefetchArabic(it) }
+        speaker.speak(SpeechUnits.lessonPassage(lesson, langOf(useEnglish)))
     }
 
     fun speakCurrentPrompt() {
         val state = _practiceState.value
         val item = state.currentItem ?: return
-        speakItem(item, state.subject == SubjectKey.BINGGRIS)
+        speakItem(item, isEnglishItem(state, item))
     }
+
+    private fun isEnglishItem(state: PracticeUiState, item: PracticeItem): Boolean =
+        (state.itemSubjects[item.id] ?: state.subject) == SubjectKey.BINGGRIS
 
     /** Fase A: reads a tapped answer option aloud. */
     fun speakPracticeText(text: String) {
-        speaker.speak(text, useEnglish = _practiceState.value.subject == SubjectKey.BINGGRIS)
+        val st = _practiceState.value
+        val english = st.currentItem?.let { isEnglishItem(st, it) } ?: (st.subject == SubjectKey.BINGGRIS)
+        speaker.speak(SpeechUnits.option(text, langOf(english)))
     }
 
     fun toggleHint() {
@@ -1490,8 +1458,7 @@ class HahoViewModel(
         }
 
         if (_homeState.value.autoReadEnabled) {
-            val spoken = if (isCorrect) "Hebat sekali! ${item.explanation}" else item.explanation
-            speaker.speak(spoken)
+            speaker.speak(SpeechUnits.itemFeedback(item, isCorrect))
         }
     }
 
@@ -1516,14 +1483,9 @@ class HahoViewModel(
                     isCurrentCorrect = false
                 )
             }
-            val isEnglish = state.subject == SubjectKey.BINGGRIS
+            val isEnglish = isEnglishItem(state, nextItem)
             if (_homeState.value.autoReadEnabled) {
                 speakItem(nextItem, isEnglish)
-            } else {
-                prefetchItem(nextItem, isEnglish)
-            }
-            state.items.getOrNull(nextIndex + 1)?.let { upcoming ->
-                prefetchItem(upcoming, isEnglish)
             }
         } else {
             finishDrillSession()
@@ -1615,11 +1577,6 @@ class HahoViewModel(
             val isEnglish = subject == SubjectKey.BINGGRIS
             if (_homeState.value.autoReadEnabled) {
                 speakLesson(preparedLesson, isEnglish)
-            } else {
-                speaker.prefetch(preparedLesson.audioText, useEnglish = isEnglish)
-            }
-            preparedLesson.questions.firstOrNull()?.let { q ->
-                prefetchItem(q, isEnglish)
             }
         }
     }
@@ -1627,12 +1584,7 @@ class HahoViewModel(
     fun speakReadingPassage() {
         val state = _readingState.value
         val lesson = state.lesson ?: return
-        val arabic = lesson.audioAr
-        if (!arabic.isNullOrBlank()) {
-            speaker.speakWithArabic(lesson.audioText, arabic)
-        } else {
-            speaker.speak(lesson.audioText, useEnglish = state.subject == SubjectKey.BINGGRIS)
-        }
+        speaker.speak(SpeechUnits.lessonPassage(lesson, langOf(state.subject == SubjectKey.BINGGRIS)))
     }
 
     fun speakReadingQuestion() {
@@ -1690,12 +1642,6 @@ class HahoViewModel(
                 )
             }
             val isEnglish = state.subject == SubjectKey.BINGGRIS
-            lesson.questions.getOrNull(nextIndex)?.let { q ->
-                prefetchItem(q, isEnglish)
-            }
-            lesson.questions.getOrNull(nextIndex + 1)?.let { upcomingQ ->
-                prefetchItem(upcomingQ, isEnglish)
-            }
         } else {
             val topic = state.topic ?: return
             val total = lesson.questions.size.coerceAtLeast(1)
@@ -1768,24 +1714,21 @@ class HahoViewModel(
             val firstStep = lesson.steps.firstOrNull()
             if (firstStep != null) {
                 if (_homeState.value.autoReadEnabled) {
-                    speaker.speak(firstStep.audioText)
-                } else {
-                    speaker.prefetch(firstStep.audioText)
+                    speaker.speak(SpeechUnits.scenarioStep(firstStep))
                 }
             }
-            lesson.steps.getOrNull(1)?.let { speaker.prefetch(it.audioText) }
         }
     }
 
     fun speakScenarioStory() {
         val step = _scenarioState.value.currentStep ?: return
-        speaker.speak(step.audioText)
+        speaker.speak(SpeechUnits.scenarioStep(step))
     }
 
     fun selectScenarioChoice(choice: ScenarioChoice) {
         _scenarioState.update { it.copy(selectedChoice = choice) }
         if (_homeState.value.autoReadEnabled) {
-            speaker.speak("${choice.outcome} ${choice.valueNote}")
+            speaker.speak(SpeechUnits.scenarioOutcome(choice))
         }
     }
 
@@ -1804,11 +1747,8 @@ class HahoViewModel(
                 it.copy(currentStepIndex = nextIdx, selectedChoice = null)
             }
             if (_homeState.value.autoReadEnabled) {
-                speaker.speak(lesson.steps[nextIdx].audioText)
-            } else {
-                speaker.prefetch(lesson.steps[nextIdx].audioText)
+                speaker.speak(SpeechUnits.scenarioStep(lesson.steps[nextIdx]))
             }
-            lesson.steps.getOrNull(nextIdx + 1)?.let { speaker.prefetch(it.audioText) }
         } else {
             val topic = state.topic ?: return
             viewModelScope.launch {
@@ -1863,16 +1803,14 @@ class HahoViewModel(
             )
             _homeState.update { it.copy(screen = AppScreen.CREATE_REFLECT) }
             if (_homeState.value.autoReadEnabled) {
-                speaker.speak(lesson.audioText)
-            } else {
-                speaker.prefetch(lesson.audioText)
+                speaker.speak(SpeechUnits.createPrompt(lesson))
             }
         }
     }
 
     fun speakCreatePrompt() {
         val lesson = _createState.value.lesson ?: return
-        speaker.speak(lesson.audioText)
+        speaker.speak(SpeechUnits.createPrompt(lesson))
     }
 
     fun addCanvasStroke(stroke: CanvasStroke) {
@@ -1946,13 +1884,6 @@ class HahoViewModel(
             }
         )
         _homeState.update { it.copy(screen = AppScreen.PHONICS) }
-        deck.firstOrNull()?.let { card ->
-            speaker.prefetch(card.word, useEnglish = card.isEnglish, slowMode = false)
-            speaker.prefetch(card.exampleSentence, useEnglish = card.isEnglish, slowMode = false)
-        }
-        deck.getOrNull(1)?.let { nextCard ->
-            speaker.prefetch(nextCard.word, useEnglish = nextCard.isEnglish, slowMode = false)
-        }
     }
 
     fun switchPhonicsMode(mode: PhonicsMode) {
@@ -1962,17 +1893,17 @@ class HahoViewModel(
 
     fun speakPhonicsWord(slow: Boolean = false) {
         val card = _phonicsState.value.currentCard ?: return
-        speaker.speak(card.word, useEnglish = card.isEnglish, slowMode = slow)
+        speaker.speak(SpeechUnits.phonicsWord(card, slow))
     }
 
     fun speakPhonicsSentence() {
         val card = _phonicsState.value.currentCard ?: return
-        speaker.speak(card.exampleSentence, useEnglish = card.isEnglish, slowMode = false)
+        speaker.speak(SpeechUnits.phonicsSentence(card))
     }
 
     fun speakPhonicsSyllable(syllable: String) {
         val card = _phonicsState.value.currentCard ?: return
-        speaker.speak(syllable, useEnglish = card.isEnglish, slowMode = true)
+        speaker.speak(SpeechUnits.phonicsSyllable(card, syllable))
     }
 
     fun onPhonicsListeningChanged(listening: Boolean, message: String? = null) {
@@ -2035,13 +1966,6 @@ class HahoViewModel(
                         "Dengarkan cara bacanya dalam bahasa Inggris, lalu tirukan!"
                     }
                 )
-            }
-            state.cards.getOrNull(nextIndex)?.let { card ->
-                speaker.prefetch(card.word, useEnglish = card.isEnglish, slowMode = false)
-                speaker.prefetch(card.exampleSentence, useEnglish = card.isEnglish, slowMode = false)
-            }
-            state.cards.getOrNull(nextIndex + 1)?.let { upcoming ->
-                speaker.prefetch(upcoming.word, useEnglish = upcoming.isEnglish, slowMode = false)
             }
         } else {
             val childId = _homeState.value.activeChildId
@@ -2299,7 +2223,7 @@ class HahoViewModel(
         refreshAvailableVoices()
         _parentState.update { it.copy(pinInput = "", pendingNewPin = "", pinError = null) }
         _homeState.update {
-            it.copy(screen = AppScreen.PARENT_DASHBOARD, arabicVoiceStatus = speaker.getArabicVoiceLabel())
+            it.copy(screen = AppScreen.PARENT_DASHBOARD, arabicVoiceStatus = "")
         }
         refreshParentDashboardData(
             fase = home.activeFase,

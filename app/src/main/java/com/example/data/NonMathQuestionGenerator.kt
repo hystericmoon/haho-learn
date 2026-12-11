@@ -28,7 +28,8 @@ object NonMathQuestionGenerator {
         rng: Random
     ): List<PracticeItem>? {
         val salt = rng.nextInt(1000, 9999)
-        return when (topicId) {
+        val lang = if (subject == SubjectKey.BINGGRIS) "en" else "id"
+        val generated: List<PracticeItem> = when (topicId) {
             // Bahasa Indonesia
             "ind-A-tulis-01" -> genIndSukuKataTandaBaca(skillId, cpRef, salt, rng)
             "ind-B-tulis-01" -> genIndSpokImbuhan(skillId, cpRef, salt, rng)
@@ -61,8 +62,10 @@ object NonMathQuestionGenerator {
             "pai-B-01" -> genPaiAsmaulHusna(skillId, cpRef, salt, rng)
             "pai-C-01" -> genPaiZakatPeduli(skillId, cpRef, salt, rng)
 
-            else -> if (bundled.isNotEmpty()) bundled else null
+            // No generator: curated items stay as they are (their audio comes from the content files).
+            else -> return if (bundled.isNotEmpty()) bundled else null
         }
+        return generated.map { if (it.id.startsWith("dyn-")) it.withLiveParts(lang) else it }
     }
 
     /**
@@ -78,11 +81,13 @@ object NonMathQuestionGenerator {
         val cpRef = baseLesson.cpRef
         val skillId = baseLesson.questions.firstOrNull()?.skillId ?: "${baseLesson.id}-s1"
 
-        return if (subject == SubjectKey.BINGGRIS) {
+        val lang = if (subject == SubjectKey.BINGGRIS) "en" else "id"
+        val lesson = if (subject == SubjectKey.BINGGRIS) {
             buildEnglishReadingStory(salt, cpRef, skillId, rng)
         } else {
             buildIndonesianReadingStory(salt, cpRef, skillId, baseLesson.scene, rng)
         }
+        return lesson.copy(questions = lesson.questions.map { it.withLiveParts(lang) })
     }
 
     // ==================== BAHASA INDONESIA ====================
@@ -1515,6 +1520,13 @@ object NonMathQuestionGenerator {
             scene = scene,
             paragraphs = listOf(p1, p2),
             audioText = "$p1 $p2",
+            audioParts = listOf(
+                "Pada $day,", "$hero dan $friend", "pergi ke $place.",
+                "Sebelum memulai, mereka mengucapkan Bismillah, lalu dengan semangat mulai",
+                "${activity.first}.",
+                "Di sana,", "$hero mengajak $friend", "bekerja sama dengan tertib dan jujur.",
+                "Mereka menyadari bahwa", "${activity.second}."
+            ),
             vocabulary = listOf(
                 VocabItem("Tertib", "Teratur dan mengikuti aturan dengan baik"),
                 VocabItem("Bersemangat", "Penuh kesungguhan dan senang hati saat berbuat baik")
@@ -1584,6 +1596,12 @@ object NonMathQuestionGenerator {
             scene = "yard",
             paragraphs = listOf(p1, p2),
             audioText = "$p1 $p2",
+            audioParts = listOf(
+                "Last $day,", "$hero went to $city", "with family by $transport.",
+                "The morning air was cool and fresh.",
+                "In $city,", "$hero visited a botanical garden and ate delicious $food.",
+                "Everyone felt grateful and happy."
+            ),
             vocabulary = listOf(
                 VocabItem("Sunny", "Cerah bermandikan sinar matahari"),
                 VocabItem("Delicious", "Sangat enak / lezat")

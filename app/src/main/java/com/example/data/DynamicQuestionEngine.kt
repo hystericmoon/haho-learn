@@ -134,7 +134,7 @@ object DynamicQuestionEngine {
         rng: Random
     ): List<PracticeItem>? {
         val salt = rng.nextInt(1000, 9999)
-        return when (topicId) {
+        val generated: List<PracticeItem> = when (topicId) {
             "mat-A-bil-01" -> genMatABil01(skillId, cpRef, salt, rng)
             "mat-A-bil-02" -> genMatABil02(skillId, cpRef, salt, rng)
             "mat-A-bil-03" -> genMatABil03(skillId, cpRef, salt, rng)
@@ -158,8 +158,10 @@ object DynamicQuestionEngine {
             "mat-C-geo-01" -> genMatCGeo01(skillId, cpRef, salt, rng)
             "mat-C-data-01" -> genMatCData01(skillId, cpRef, salt, rng)
 
-            else -> null // e.g., mat-A-geo-01 uses curated shape recognition shuffled cleanly
+            // e.g., mat-A-geo-01 uses curated shape recognition shuffled cleanly
+            else -> return null
         }
+        return generated.map { if (it.id.startsWith("dyn-")) it.withLiveParts("id") else it }
     }
 
     // --- FASE A (Kelas 1–2) ---

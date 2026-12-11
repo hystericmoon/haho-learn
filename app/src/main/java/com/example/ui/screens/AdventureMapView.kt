@@ -98,7 +98,7 @@ fun AdventureMapView(
     chapters: List<AdventureChapter>,
     dueReviewCount: Int,
     onStartStop: (AdventureStop) -> Unit,
-    onSpeakStory: (String) -> Unit,
+    onSpeakStory: (List<String>) -> Unit,
     onStartSpacedReview: () -> Unit,
     modifier: Modifier = Modifier,
     compactHero: Boolean = false
@@ -143,7 +143,7 @@ fun AdventureMapView(
                         lockedToast = null
                         onStartStop(activeStop)
                     },
-                    onSpeakStory = { onSpeakStory(activeStop.storyPrompt) }
+                    onSpeakStory = { onSpeakStory(activeStop.storyParts) }
                 )
             }
         }

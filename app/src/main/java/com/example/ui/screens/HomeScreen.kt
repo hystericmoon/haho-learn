@@ -133,7 +133,7 @@ fun HomeScreen(
     onToggleShowAllFase: (Boolean) -> Unit,
     onStartTopic: (CurriculumTopic, String, String) -> Unit,
     onStartAdventureStop: (AdventureStop) -> Unit,
-    onSpeakAdventureStory: (String) -> Unit,
+    onSpeakAdventureStory: (List<String>) -> Unit,
     onStartSpacedReview: () -> Unit,
     onOpenPhonicsStudio: (PhonicsMode) -> Unit,
     onSwitchChild: (Long) -> Unit,

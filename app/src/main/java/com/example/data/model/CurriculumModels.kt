@@ -86,7 +86,11 @@ data class PracticeItem(
     /** Bahasa Arab: Arabic-only string to speak with an Arabic voice (after [audioText]). */
     @Json(name = "audio_ar") val audioAr: String? = null,
     /** Bahasa Arab: transliteration for parents; also the fallback when no Arabic voice exists. */
-    val latin: String? = null
+    val latin: String? = null,
+    /** Live (generated) items only: speech parts, fixed template pieces plus number clips. Never in JSON. */
+    @Json(ignore = true) val audioParts: List<String>? = null,
+    /** Live (generated) items only: the explanation as speech parts. Never in JSON. */
+    @Json(ignore = true) val explanationParts: List<String>? = null
 )
 
 // --- Phase 2: Reading Engine Models (Bahasa Indonesia) ---
@@ -109,7 +113,9 @@ data class ReadingLesson(
     val questions: List<PracticeItem>,
     @Json(name = "listen_only") val listenOnly: Boolean = false,
     /** Optional Arabic-only passage text spoken with an Arabic voice. */
-    @Json(name = "audio_ar") val audioAr: String? = null
+    @Json(name = "audio_ar") val audioAr: String? = null,
+    /** Live (generated) lessons only: the passage as speech parts. Never in JSON. */
+    @Json(ignore = true) val audioParts: List<String>? = null
 )
 
 // --- Phase 2: Scenario Engine Models (Pancasila Values - unscored) ---
