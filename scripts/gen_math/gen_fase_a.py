@@ -41,6 +41,7 @@ def spoken(s):
     s = re.sub(r"\bke-(\d+)", lambda m: "ke" + words(int(m.group(1))), s)
     s = re.sub(r"(?<![\w])(\d+)(?![\w])", lambda m: words(int(m.group(1))), s)
     s = re.sub(r"\s+", " ", s).strip()
+    s = re.sub(r"\s+([,.?!:;])", r"\1", s)
     return re.sub(r"(^|[.?!] )([a-z])", lambda m: m.group(1) + m.group(2).upper(), s)
 
 
@@ -102,7 +103,7 @@ def Q(ctx, typ, prompt, expr, fmt, hint, expl, diff, distractors=None, visual=No
         body = audio if audio else spoken(prompt)
         body = body if body[-1] in ".?!" else body + "."
         oa = opt_audio or {}
-        spoken_opts = [oa.get(o, o) for o in options]
+        spoken_opts = [oa.get(o, o) for o in options]  # coverage gate G5 needs the option text verbatim
         au = f"{body} Pilih: {spoken_opts[0]}, {spoken_opts[1]}, {spoken_opts[2]}, atau {spoken_opts[3]}."
     elif typ == "input":
         options = []
@@ -163,7 +164,7 @@ def bil04():
         ds = list(dict.fromkeys(ds))
         return Q(c, "mcq", f"Mana bilangan yang lebih besar dari {n}?", f"max([{a},{','.join(map(str, ds))}])", "int",
                  "Hitung maju dari bilangan itu: mana yang ada setelahnya?",
-                 f"{a} ada setelah {n} jika dihitung maju, jadi {a} lebih besar dari {n}.", d, ds)
+                 f"Bilangan {a} ada setelah {n} jika dihitung maju, jadi {a} lebih besar dari {n}.", d, ds)
 
     def smaller_than(c, d):
         r = c.rng
@@ -174,20 +175,20 @@ def bil04():
             raise ValueError
         ds = r.sample(hi, 3)
         return Q(c, "mcq", f"Mana bilangan yang lebih kecil dari {n}?", f"min([{a},{','.join(map(str, ds))}])", "int",
-                 "Bilangan yang lebih kecil dibilang lebih dulu saat menghitung.",
-                 f"{a} dibilang sebelum {n}, jadi {a} lebih kecil dari {n}.", d, ds)
+                 "Bilangan yang lebih kecil disebut lebih dulu saat menghitung.",
+                 f"Bilangan {a} disebut sebelum {n}, jadi {a} lebih kecil dari {n}.", d, ds)
 
     def max4(c, d):
         nums = c.rng.sample(range(2, 21), 4)
         return Q(c, "mcq", f"Mana bilangan terbesar: {', '.join(map(str, nums))}?", f"max({nums})", "int",
                  "Bandingkan puluhan dulu, lalu satuan.",
-                 f"{max(nums)} paling besar karena dibilang paling akhir.", d, [x for x in nums if x != max(nums)])
+                 f"Bilangan {max(nums)} paling besar karena disebut paling akhir.", d, [x for x in nums if x != max(nums)])
 
     def min4(c, d):
         nums = c.rng.sample(range(2, 21), 4)
         return Q(c, "mcq", f"Mana bilangan terkecil: {', '.join(map(str, nums))}?", f"min({nums})", "int",
-                 "Cari bilangan yang dibilang paling awal.",
-                 f"{min(nums)} paling kecil.", d, [x for x in nums if x != min(nums)])
+                 "Cari bilangan yang disebut paling awal.",
+                 f"Bilangan {min(nums)} paling kecil.", d, [x for x in nums if x != min(nums)])
 
     def after(c, d):
         n = c.rng.randint(5, 19)
@@ -213,7 +214,7 @@ def bil04():
     def max3(c, d):
         nums = c.rng.sample(range(2, 21), 3)
         return Q(c, "input", f"Bilangan mana yang paling besar: {', '.join(map(str, nums))}?", f"max({nums})", "int",
-                 "Bandingkan dua bilangan dulu, lalu dengan yang ketiga.", f"{max(nums)} paling besar.", d)
+                 "Bandingkan dua bilangan dulu, lalu dengan yang ketiga.", f"Bilangan {max(nums)} paling besar.", d)
 
     def order_asc(c, d):
         nums = c.rng.sample(range(1, 21), 4)
@@ -239,7 +240,7 @@ def bil04():
         ans = r.choice([a + 1, a + 2])
         return Q(c, "mcq", f"Bilangan yang lebih besar dari {a} dan lebih kecil dari {b} adalah ...",
                  f"{ans}", "int", f"Bilangan itu harus ada di antara {a} dan {b}.",
-                 f"{ans} lebih besar dari {a} dan lebih kecil dari {b}.", d,
+                 f"Bilangan {ans} lebih besar dari {a} dan lebih kecil dari {b}.", d,
                  [x for x in (a, b, a - 1, b + 1) if x != ans])
 
     def diff(c, d):
@@ -305,7 +306,7 @@ def bil05():
         b = r.randint(2, a - 1)
         n1 = r.choice(NAMES)
         o = r.choice(OBJS)
-        pr = f"{n1} punya {a} {o}. {b} {o} diberikan kepada adik. Berapa sisanya?"
+        pr = f"{n1} punya {a} {o}. Sebanyak {b} {o} diberikan kepada adik. Berapa sisanya?"
         return Q(c, typ, pr, f"{a} - {b}", "int", "Memberi berarti jumlahnya berkurang. Hitung mundur.",
                  f"{a} - {b} = {a - b}.", d, distract(a - b, [a + b if a + b <= 20 else a - b + 2, a - b - 1, a - b + 1], 0, 20))
 
@@ -437,10 +438,10 @@ def ukur02():
             word = "paling panjang" if top else "paling pendek"
         else:
             word = "paling berat" if top else "paling ringan"
-        return Q(c, "mcq", f"Di antara benda ini, mana yang {word}? {', '.join(shown)}.", f'"{ans}"', "text",
+        return Q(c, "mcq", f"Mana yang {word} di antara benda ini: {', '.join(shown)}?", f'"{ans}"', "text",
                  "Bayangkan benda itu di depanmu, lalu bandingkan.",
                  f"{ans.capitalize()} adalah yang {word}.", d, [x for x in items if x != ans],
-                 audio=f"Di antara benda ini, mana yang {word}? {', '.join(shown)}.")
+                 audio=f"Mana yang {word} di antara benda ini: {', '.join(shown)}?")
 
     def pair_text(c, d, kind):
         r = c.rng
@@ -489,7 +490,7 @@ def ukur02():
             raise ValueError
         ob = r.choice(["buah jeruk", "buah apel", "buah jambu"])
         return Q(c, "mcq", f"Satu {ob} sama berat dengan {k} kelereng. Dua {ob} sama berat dengan berapa kelereng?",
-                 f"{k} + {k}", "int", "Dua buah berarti jumlah kelereng ditambah dua kali.",
+                 f"{k} + {k}", "int", "Dua buah berarti berat satu buah dihitung dua kali.",
                  f"{k} + {k} = {2 * k} kelereng.", d, distract(2 * k, [k, 2 * k + 1, k + 2], 1, 30)) if n == 2 else None
 
     def heavier_by(c, d):
@@ -521,7 +522,7 @@ def ukur02():
         parts = ", ".join(f"tali {n} {x} jengkal" for n, x in zip(names, nums))
         return Q(c, "mcq", f"{parts[0].upper() + parts[1:]}. Berapa jengkal panjang tali yang paling panjang?",
                  f"max({nums})", "int", "Cari bilangan jengkal yang paling besar.",
-                 f"{max(nums)} jengkal adalah yang terbanyak, jadi paling panjang.", d,
+                 f"Jengkal terbanyak adalah {max(nums)}, jadi tali itu paling panjang.", d,
                  [x for x in nums if x != max(nums)] + [max(nums) + 1])
 
     def total_weight(c, d):
@@ -688,7 +689,7 @@ def bil06():
         t, o = r.randint(1, 9), r.randint(1, 9)
         if t == o:
             raise ValueError
-        return Q(c, "mcq", f"{t} puluhan dan {o} satuan membentuk bilangan ...", f"{t} * 10 + {o}", "int",
+        return Q(c, "mcq", f"Bilangan yang terdiri dari {t} puluhan dan {o} satuan adalah ...", f"{t} * 10 + {o}", "int",
                  "Puluhan ditulis di kiri, satuan di kanan.", f"{t} puluhan = {t * 10}, ditambah {o} = {t * 10 + o}.", d,
                  distract(t * 10 + o, [o * 10 + t, t + o, t * 10], 0, 100))
 
@@ -721,14 +722,14 @@ def bil06():
         nums = c.rng.sample(range(10, 100), 3)
         tens_trap = None
         return Q(c, "mcq", f"Mana bilangan terbesar: {', '.join(map(str, nums))}?", f"max({nums})", "int",
-                 "Bandingkan puluhan dulu. Jika sama, bandingkan satuan.", f"{max(nums)} paling besar.", d,
+                 "Bandingkan puluhan dulu. Jika sama, bandingkan satuan.", f"Bilangan {max(nums)} paling besar.", d,
                  [x for x in nums if x != max(nums)] + [int(str(max(nums))[::-1]) if int(str(max(nums))[::-1]) not in nums and int(str(max(nums))[::-1]) != max(nums) else max(nums) - 1])
 
     def min3(c, d):
         nums = c.rng.sample(range(10, 100), 3)
         sw = int(str(min(nums))[::-1])
         return Q(c, "mcq", f"Mana bilangan terkecil: {', '.join(map(str, nums))}?", f"min({nums})", "int",
-                 "Bandingkan puluhan dulu. Jika sama, bandingkan satuan.", f"{min(nums)} paling kecil.", d,
+                 "Bandingkan puluhan dulu. Jika sama, bandingkan satuan.", f"Bilangan {min(nums)} paling kecil.", d,
                  [x for x in nums if x != min(nums)] + [sw if sw != min(nums) and sw not in nums and sw >= 10 else min(nums) + 1])
 
     def same_tens(c, d):
@@ -737,7 +738,7 @@ def bil06():
         os_ = r.sample(range(0, 10), 3)
         nums = [t * 10 + o for o in os_]
         return Q(c, "input", f"Bilangan mana yang paling besar: {', '.join(map(str, nums))}?", f"max({nums})", "int",
-                 "Puluhannya sama. Bandingkan satuannya.", f"{max(nums)} punya satuan terbesar.", d)
+                 "Puluhannya sama. Bandingkan satuannya.", f"Bilangan {max(nums)} punya satuan terbesar.", d)
 
     def order4(c, d, desc=False):
         nums = c.rng.sample(range(10, 100), 4)
@@ -770,14 +771,14 @@ def bil06():
         r = c.rng
         a, b = r.sample(range(1, 10), 2)
         return Q(c, "mcq", f"Dengan angka {a} dan {b}, bilangan terbesar yang bisa dibuat adalah ...", f"max({a}*10+{b}, {b}*10+{a})", "int",
-                 "Taruh angka yang lebih besar di tempat puluhan.", f"{max(a, b)}{min(a, b)} lebih besar dari {min(a, b)}{max(a, b)}.", d,
+                 "Taruh angka yang lebih besar di tempat puluhan.", f"Bilangan {max(a, b)}{min(a, b)} lebih besar dari {min(a, b)}{max(a, b)}.", d,
                  [min(a, b) * 10 + max(a, b), a + b, max(a, b)])
 
     def smallest_two_digits(c, d):
         r = c.rng
         a, b = r.sample(range(1, 10), 2)
         return Q(c, "mcq", f"Dengan angka {a} dan {b}, bilangan terkecil yang bisa dibuat adalah ...", f"min({a}*10+{b}, {b}*10+{a})", "int",
-                 "Taruh angka yang lebih kecil di tempat puluhan.", f"{min(a, b)}{max(a, b)} lebih kecil dari {max(a, b)}{min(a, b)}.", d,
+                 "Taruh angka yang lebih kecil di tempat puluhan.", f"Bilangan {min(a, b)}{max(a, b)} lebih kecil dari {max(a, b)}{min(a, b)}.", d,
                  [max(a, b) * 10 + min(a, b), a + b, min(a, b)])
 
     return {1: [tens, ones, compose, value_digit, expand, lambda c, d: next10(c, d, True), max3, between],
@@ -853,7 +854,7 @@ def geo02():
 
     def squares_to_tri(c, d):
         k = c.rng.randint(2, 5)
-        return Q(c, "mcq", f"Satu persegi dipotong lurus dari sudut ke sudut menjadi 2 segitiga. {k} persegi dipotong dengan cara yang sama. "
+        return Q(c, "mcq", f"Satu persegi dipotong lurus dari sudut ke sudut menjadi 2 segitiga. Sebanyak {k} persegi dipotong dengan cara yang sama. "
                  f"Ada berapa segitiga?", f"{'+'.join(['2'] * k)}", "int", "Setiap persegi menjadi 2 segitiga.",
                  f"{' + '.join(['2'] * k)} = {2 * k}.", d, distract(2 * k, [k, k + 2, 2 * k + 1], 1, 20))
 
@@ -887,7 +888,7 @@ def geo02():
         r = c.rng
         a, b = r.randint(2, 4), r.randint(3, 5)
         k = r.randint(1, a * b - 2)
-        return Q(c, "mcq", f"Sebuah papan terdiri dari {a} baris dan setiap baris ada {b} petak. {k} petak sudah diwarnai. Berapa petak yang belum diwarnai?",
+        return Q(c, "mcq", f"Sebuah papan terdiri dari {a} baris dan setiap baris ada {b} petak. Sebanyak {k} petak sudah diwarnai. Berapa petak yang belum diwarnai?",
                  f"{a} * {b} - {k}", "int", "Cari jumlah semua petak dulu, lalu kurangi.",
                  f"{a * b} - {k} = {a * b - k}.", d, distract(a * b - k, [a * b, a * b + k, a + b - k if a + b - k > 0 else a * b - k + 2], 1, 60))
 

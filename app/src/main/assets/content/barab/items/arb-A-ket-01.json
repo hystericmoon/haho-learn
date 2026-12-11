@@ -25,8 +25,8 @@
     "skill_id": "arb-A-ket-01-s1",
     "cp_ref": "9941/2025:arb-A-keterampilan",
     "type": "mcq",
-    "prompt": "Mana tulisan Arab yang benar untuk \"Ini sebuah rumah\"? (dibaca: haadzaa baitun)",
-    "audio_text": "Mana tulisan Arab yang benar untuk Ini sebuah rumah? Dibaca haadzaa baitun. Pilih: هٰذُا بَيْتٌ, هٰذِا بَيْتٌ, هٰذَا بُيْتٌ, atau هٰذَا بَيْتٌ.",
+    "prompt": "Mana tulisan Arab yang benar untuk \"Ini rumah\"? (dibaca: haadzaa baitun)",
+    "audio_text": "Mana tulisan Arab yang benar untuk Ini rumah? Dibaca haadzaa baitun. Pilih: هٰذُا بَيْتٌ, هٰذِا بَيْتٌ, هٰذَا بُيْتٌ, atau هٰذَا بَيْتٌ.",
     "audio_lang": "ar",
     "audio_ar": "هٰذُا بَيْتٌ ، هٰذِا بَيْتٌ ، هٰذَا بُيْتٌ ، هٰذَا بَيْتٌ",
     "latin": "haadzaa baitun",
@@ -47,7 +47,7 @@
     "cp_ref": "9941/2025:arb-A-keterampilan",
     "type": "mcq",
     "prompt": "Apa arti tulisan Arab ini: هٰذِهِ مَدْرَسَةٌ",
-    "audio_text": "Apa arti tulisan Arab ini: هٰذِهِ مَدْرَسَةٌ. Pilih: Siapa ini? (perempuan), Ini apel merah, Dia ayahku, atau Ini sebuah madrasah.",
+    "audio_text": "Apa arti tulisan Arab ini: هٰذِهِ مَدْرَسَةٌ. Pilih: Siapa ini? (perempuan), Ini apel merah, Dia ayahku, atau Ini madrasah.",
     "audio_lang": "ar",
     "audio_ar": "هٰذِهِ مَدْرَسَةٌ",
     "latin": "haadzihi madrasatun",
@@ -55,11 +55,11 @@
       "Siapa ini? (perempuan)",
       "Ini apel merah",
       "Dia ayahku",
-      "Ini sebuah madrasah"
+      "Ini madrasah"
     ],
-    "answer": "Ini sebuah madrasah",
+    "answer": "Ini madrasah",
     "hint": "Bacalah: haadzihi madrasatun.",
-    "explanation": "هٰذِهِ مَدْرَسَةٌ (haadzihi madrasatun) artinya Ini sebuah madrasah.",
+    "explanation": "هٰذِهِ مَدْرَسَةٌ (haadzihi madrasatun) artinya Ini madrasah.",
     "difficulty": 1
   },
   {
@@ -88,8 +88,8 @@
     "skill_id": "arb-A-ket-01-s1",
     "cp_ref": "9941/2025:arb-A-keterampilan",
     "type": "mcq",
-    "prompt": "Bagaimana menulis \"Ini sebuah madrasah\" dalam bahasa Arab?",
-    "audio_text": "Bagaimana menulis Ini sebuah madrasah dalam bahasa Arab? Pilih: اِسْمِيْ أَحْمَدُ, مَرْحَبًا يَا بُوْدِيْ, هٰذِهِ مَدْرَسَةٌ, atau هِوَايَتِيْ الْقِرَاءَةُ.",
+    "prompt": "Bagaimana menulis \"Ini madrasah\" dalam bahasa Arab?",
+    "audio_text": "Bagaimana menulis Ini madrasah dalam bahasa Arab? Pilih: اِسْمِيْ أَحْمَدُ, مَرْحَبًا يَا بُوْدِيْ, هٰذِهِ مَدْرَسَةٌ, atau هِوَايَتِيْ الْقِرَاءَةُ.",
     "audio_lang": "ar",
     "audio_ar": "اِسْمِيْ أَحْمَدُ ، مَرْحَبًا يَا بُوْدِيْ ، هٰذِهِ مَدْرَسَةٌ ، هِوَايَتِيْ الْقِرَاءَةُ",
     "latin": "haadzihi madrasatun",
@@ -101,7 +101,7 @@
     ],
     "answer": "هٰذِهِ مَدْرَسَةٌ",
     "hint": "Dibaca: haadzihi madrasatun.",
-    "explanation": "Ini sebuah madrasah dalam bahasa Arab: هٰذِهِ مَدْرَسَةٌ (haadzihi madrasatun).",
+    "explanation": "Ini madrasah dalam bahasa Arab: هٰذِهِ مَدْرَسَةٌ (haadzihi madrasatun).",
     "difficulty": 2
   },
   {
@@ -110,14 +110,14 @@
     "cp_ref": "9941/2025:arb-A-keterampilan",
     "type": "mcq",
     "prompt": "Terjemahkan ke bahasa Indonesia: اِسْمِيْ فَاطِمَةُ",
-    "audio_text": "Terjemahkan ke bahasa Indonesia: اِسْمِيْ فَاطِمَةُ. Pilih: Namaku Fatimah, Itu sebuah laut, Ini sebuah rumah, atau Halo, Budi.",
+    "audio_text": "Terjemahkan ke bahasa Indonesia: اِسْمِيْ فَاطِمَةُ. Pilih: Namaku Fatimah, Itu laut, Ini rumah, atau Halo, Budi.",
     "audio_lang": "ar",
     "audio_ar": "اِسْمِيْ فَاطِمَةُ",
     "latin": "ismii faathimatu",
     "options": [
       "Namaku Fatimah",
-      "Itu sebuah laut",
-      "Ini sebuah rumah",
+      "Itu laut",
+      "Ini rumah",
       "Halo, Budi"
     ],
     "answer": "Namaku Fatimah",
@@ -163,7 +163,7 @@
     ],
     "answer": "هٰذِهِ مَدْرَسَةٌ",
     "hint": "Madrasah adalah tempat belajar.",
-    "explanation": "هٰذِهِ مَدْرَسَةٌ artinya Ini sebuah madrasah.",
+    "explanation": "هٰذِهِ مَدْرَسَةٌ artinya Ini madrasah.",
     "difficulty": 1
   },
   {
@@ -213,19 +213,19 @@
     "cp_ref": "9941/2025:arb-A-keterampilan",
     "type": "mcq",
     "prompt": "Apa arti tulisan Arab ini: هٰذَا بَيْتٌ",
-    "audio_text": "Apa arti tulisan Arab ini: هٰذَا بَيْتٌ. Pilih: Ini sebuah rumah, Ini pena biru, Halo, Budi, atau Itu sebuah mobil.",
+    "audio_text": "Apa arti tulisan Arab ini: هٰذَا بَيْتٌ. Pilih: Ini rumah, Ini pena biru, Halo, Budi, atau Itu mobil.",
     "audio_lang": "ar",
     "audio_ar": "هٰذَا بَيْتٌ",
     "latin": "haadzaa baitun",
     "options": [
-      "Ini sebuah rumah",
+      "Ini rumah",
       "Ini pena biru",
       "Halo, Budi",
-      "Itu sebuah mobil"
+      "Itu mobil"
     ],
-    "answer": "Ini sebuah rumah",
+    "answer": "Ini rumah",
     "hint": "Bacalah: haadzaa baitun.",
-    "explanation": "هٰذَا بَيْتٌ (haadzaa baitun) artinya Ini sebuah rumah.",
+    "explanation": "هٰذَا بَيْتٌ (haadzaa baitun) artinya Ini rumah.",
     "difficulty": 1
   },
   {
@@ -233,8 +233,8 @@
     "skill_id": "arb-A-ket-01-s1",
     "cp_ref": "9941/2025:arb-A-keterampilan",
     "type": "mcq",
-    "prompt": "Pilih tulisan Arab yang artinya \"Ini sebuah rumah\".",
-    "audio_text": "Pilih tulisan Arab yang artinya Ini sebuah rumah. Pilih: هٰذَا بَيْتٌ, مَنْ هٰذِهِ؟, هٰذِهِ تُفَّاحَةٌ حَمْرَاءُ, atau مَنْ هٰذَا؟.",
+    "prompt": "Pilih tulisan Arab yang artinya \"Ini rumah\".",
+    "audio_text": "Pilih tulisan Arab yang artinya Ini rumah. Pilih: هٰذَا بَيْتٌ, مَنْ هٰذِهِ؟, هٰذِهِ تُفَّاحَةٌ حَمْرَاءُ, atau مَنْ هٰذَا؟.",
     "audio_lang": "ar",
     "audio_ar": "هٰذَا بَيْتٌ ، مَنْ هٰذِهِ؟ ، هٰذِهِ تُفَّاحَةٌ حَمْرَاءُ ، مَنْ هٰذَا؟",
     "latin": "haadzaa baitun",
@@ -246,7 +246,7 @@
     ],
     "answer": "هٰذَا بَيْتٌ",
     "hint": "Dibaca: haadzaa baitun.",
-    "explanation": "Ini sebuah rumah dalam bahasa Arab: هٰذَا بَيْتٌ (haadzaa baitun).",
+    "explanation": "Ini rumah dalam bahasa Arab: هٰذَا بَيْتٌ (haadzaa baitun).",
     "difficulty": 2
   },
   {
@@ -262,11 +262,11 @@
     "options": [
       "اِسْمِيْ فَاطِمَةُ=Namaku Fatimah",
       "هِيَ أُمِّيْ=Dia ibuku",
-      "ذٰلِكَ بَحْرٌ=Itu sebuah laut"
+      "ذٰلِكَ بَحْرٌ=Itu laut"
     ],
-    "answer": "اِسْمِيْ فَاطِمَةُ=Namaku Fatimah|هِيَ أُمِّيْ=Dia ibuku|ذٰلِكَ بَحْرٌ=Itu sebuah laut",
+    "answer": "اِسْمِيْ فَاطِمَةُ=Namaku Fatimah|هِيَ أُمِّيْ=Dia ibuku|ذٰلِكَ بَحْرٌ=Itu laut",
     "hint": "Cocokkan satu per satu. Dibaca: ismii faathimatu, hiya ummii, dzaalika bahrun.",
-    "explanation": "اِسْمِيْ فَاطِمَةُ = Namaku Fatimah; هِيَ أُمِّيْ = Dia ibuku; ذٰلِكَ بَحْرٌ = Itu sebuah laut.",
+    "explanation": "اِسْمِيْ فَاطِمَةُ = Namaku Fatimah; هِيَ أُمِّيْ = Dia ibuku; ذٰلِكَ بَحْرٌ = Itu laut.",
     "difficulty": 1
   },
   {
@@ -295,8 +295,8 @@
     "skill_id": "arb-A-ket-01-s1",
     "cp_ref": "9941/2025:arb-A-keterampilan",
     "type": "mcq",
-    "prompt": "Mana tulisan Arab yang benar untuk \"Ini sebuah rumah\"? Hati-hati huruf yang mirip.",
-    "audio_text": "Mana tulisan Arab yang benar untuk Ini sebuah rumah? Hati-hati huruf yang mirip. Pilih: هٰذَا تَيْتٌ, هٰذَا ثَيْتٌ, هٰدَا بَيْتٌ, atau هٰذَا بَيْتٌ.",
+    "prompt": "Mana tulisan Arab yang benar untuk \"Ini rumah\"? Hati-hati huruf yang mirip.",
+    "audio_text": "Mana tulisan Arab yang benar untuk Ini rumah? Hati-hati huruf yang mirip. Pilih: هٰذَا تَيْتٌ, هٰذَا ثَيْتٌ, هٰدَا بَيْتٌ, atau هٰذَا بَيْتٌ.",
     "audio_lang": "ar",
     "audio_ar": "هٰذَا تَيْتٌ ، هٰذَا ثَيْتٌ ، هٰدَا بَيْتٌ ، هٰذَا بَيْتٌ",
     "latin": "haadzaa baitun",
@@ -420,8 +420,8 @@
     "skill_id": "arb-A-ket-01-s1",
     "cp_ref": "9941/2025:arb-A-keterampilan",
     "type": "mcq",
-    "prompt": "Pilih tulisan Arab yang artinya \"Itu sebuah mobil\".",
-    "audio_text": "Pilih tulisan Arab yang artinya Itu sebuah mobil. Pilih: مَنْ هٰذَا؟, هُوَ أَبِيْ, تِلْكَ سَيَّارَةٌ, atau هِيَ أُمِّيْ.",
+    "prompt": "Pilih tulisan Arab yang artinya \"Itu mobil\".",
+    "audio_text": "Pilih tulisan Arab yang artinya Itu mobil. Pilih: مَنْ هٰذَا؟, هُوَ أَبِيْ, تِلْكَ سَيَّارَةٌ, atau هِيَ أُمِّيْ.",
     "audio_lang": "ar",
     "audio_ar": "مَنْ هٰذَا؟ ، هُوَ أَبِيْ ، تِلْكَ سَيَّارَةٌ ، هِيَ أُمِّيْ",
     "latin": "tilka sayyaaratun",
@@ -433,7 +433,7 @@
     ],
     "answer": "تِلْكَ سَيَّارَةٌ",
     "hint": "Dibaca: tilka sayyaaratun.",
-    "explanation": "Itu sebuah mobil dalam bahasa Arab: تِلْكَ سَيَّارَةٌ (tilka sayyaaratun).",
+    "explanation": "Itu mobil dalam bahasa Arab: تِلْكَ سَيَّارَةٌ (tilka sayyaaratun).",
     "difficulty": 2
   },
   {
@@ -442,14 +442,14 @@
     "cp_ref": "9941/2025:arb-A-keterampilan",
     "type": "mcq",
     "prompt": "Tulisan هُوَ أَبِيْ artinya ...",
-    "audio_text": "Tulisan هُوَ أَبِيْ artinya ... Pilih: Ini apel merah, Dia ayahku, Ini sebuah madrasah, atau Namaku Ahmad.",
+    "audio_text": "Tulisan هُوَ أَبِيْ artinya ... Pilih: Ini apel merah, Dia ayahku, Ini madrasah, atau Namaku Ahmad.",
     "audio_lang": "ar",
     "audio_ar": "هُوَ أَبِيْ",
     "latin": "huwa abii",
     "options": [
       "Ini apel merah",
       "Dia ayahku",
-      "Ini sebuah madrasah",
+      "Ini madrasah",
       "Namaku Ahmad"
     ],
     "answer": "Dia ayahku",
@@ -463,19 +463,19 @@
     "cp_ref": "9941/2025:arb-A-keterampilan",
     "type": "mcq",
     "prompt": "Terjemahkan ke bahasa Indonesia: تِلْكَ سَيَّارَةٌ",
-    "audio_text": "Terjemahkan ke bahasa Indonesia: تِلْكَ سَيَّارَةٌ. Pilih: Namaku Ahmad, Ini pena biru, Itu sebuah mobil, atau Namaku Fatimah.",
+    "audio_text": "Terjemahkan ke bahasa Indonesia: تِلْكَ سَيَّارَةٌ. Pilih: Namaku Ahmad, Ini pena biru, Itu mobil, atau Namaku Fatimah.",
     "audio_lang": "ar",
     "audio_ar": "تِلْكَ سَيَّارَةٌ",
     "latin": "tilka sayyaaratun",
     "options": [
       "Namaku Ahmad",
       "Ini pena biru",
-      "Itu sebuah mobil",
+      "Itu mobil",
       "Namaku Fatimah"
     ],
-    "answer": "Itu sebuah mobil",
+    "answer": "Itu mobil",
     "hint": "Bacalah: tilka sayyaaratun.",
-    "explanation": "تِلْكَ سَيَّارَةٌ (tilka sayyaaratun) artinya Itu sebuah mobil.",
+    "explanation": "تِلْكَ سَيَّارَةٌ (tilka sayyaaratun) artinya Itu mobil.",
     "difficulty": 1
   },
   {
@@ -546,8 +546,8 @@
     "skill_id": "arb-A-ket-01-s1",
     "cp_ref": "9941/2025:arb-A-keterampilan",
     "type": "mcq",
-    "prompt": "Pilih tulisan Arab yang artinya \"Itu sebuah laut\".",
-    "audio_text": "Pilih tulisan Arab yang artinya Itu sebuah laut. Pilih: مَنْ هٰذَا؟, ذٰلِكَ بَحْرٌ, هِوَايَتِيْ الْقِرَاءَةُ, atau هٰذَا قَلَمٌ أَزْرَقُ.",
+    "prompt": "Pilih tulisan Arab yang artinya \"Itu laut\".",
+    "audio_text": "Pilih tulisan Arab yang artinya Itu laut. Pilih: مَنْ هٰذَا؟, ذٰلِكَ بَحْرٌ, هِوَايَتِيْ الْقِرَاءَةُ, atau هٰذَا قَلَمٌ أَزْرَقُ.",
     "audio_lang": "ar",
     "audio_ar": "مَنْ هٰذَا؟ ، ذٰلِكَ بَحْرٌ ، هِوَايَتِيْ الْقِرَاءَةُ ، هٰذَا قَلَمٌ أَزْرَقُ",
     "latin": "dzaalika bahrun",
@@ -559,7 +559,7 @@
     ],
     "answer": "ذٰلِكَ بَحْرٌ",
     "hint": "Dibaca: dzaalika bahrun.",
-    "explanation": "Itu sebuah laut dalam bahasa Arab: ذٰلِكَ بَحْرٌ (dzaalika bahrun).",
+    "explanation": "Itu laut dalam bahasa Arab: ذٰلِكَ بَحْرٌ (dzaalika bahrun).",
     "difficulty": 2
   },
   {
@@ -589,15 +589,15 @@
     "cp_ref": "9941/2025:arb-A-keterampilan",
     "type": "mcq",
     "prompt": "Apa arti tulisan Arab ini: اِسْمِيْ أَحْمَدُ",
-    "audio_text": "Apa arti tulisan Arab ini: اِسْمِيْ أَحْمَدُ. Pilih: Siapa ini? (laki-laki), Namaku Ahmad, Ini sebuah madrasah, atau Itu sebuah mobil.",
+    "audio_text": "Apa arti tulisan Arab ini: اِسْمِيْ أَحْمَدُ. Pilih: Siapa ini? (laki-laki), Namaku Ahmad, Ini madrasah, atau Itu mobil.",
     "audio_lang": "ar",
     "audio_ar": "اِسْمِيْ أَحْمَدُ",
     "latin": "ismii ahmadu",
     "options": [
       "Siapa ini? (laki-laki)",
       "Namaku Ahmad",
-      "Ini sebuah madrasah",
-      "Itu sebuah mobil"
+      "Ini madrasah",
+      "Itu mobil"
     ],
     "answer": "Namaku Ahmad",
     "hint": "Bacalah: ismii ahmadu.",
@@ -610,7 +610,7 @@
     "cp_ref": "9941/2025:arb-A-keterampilan",
     "type": "mcq",
     "prompt": "Tulisan ذٰلِكَ بَحْرٌ artinya ...",
-    "audio_text": "Tulisan ذٰلِكَ بَحْرٌ artinya ... Pilih: Namaku Ahmad, Siapa ini? (perempuan), Namaku Fatimah, atau Itu sebuah laut.",
+    "audio_text": "Tulisan ذٰلِكَ بَحْرٌ artinya ... Pilih: Namaku Ahmad, Siapa ini? (perempuan), Namaku Fatimah, atau Itu laut.",
     "audio_lang": "ar",
     "audio_ar": "ذٰلِكَ بَحْرٌ",
     "latin": "dzaalika bahrun",
@@ -618,11 +618,11 @@
       "Namaku Ahmad",
       "Siapa ini? (perempuan)",
       "Namaku Fatimah",
-      "Itu sebuah laut"
+      "Itu laut"
     ],
-    "answer": "Itu sebuah laut",
+    "answer": "Itu laut",
     "hint": "Bacalah: dzaalika bahrun.",
-    "explanation": "ذٰلِكَ بَحْرٌ (dzaalika bahrun) artinya Itu sebuah laut.",
+    "explanation": "ذٰلِكَ بَحْرٌ (dzaalika bahrun) artinya Itu laut.",
     "difficulty": 1
   }
 ]

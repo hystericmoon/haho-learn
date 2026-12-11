@@ -266,6 +266,12 @@ SENTENCE_KEYS = {"prompt", "hint", "explanation", "audio_text", "paragraphs", "p
 # Aturan ejaan/format yang dikecualikan untuk pilihan jawaban salah (soal kata baku).
 OPTION_EXEMPT_CATEGORIES = {"Non-baku", "EYD V / KBBI", "Kata Ulang", "Uang", "Satuan",
                             "Waktu", "Tinjau", "Gaya Bahasa", "Campur Kode", "Sapaan"}
+# Soal yang sengaja menampilkan bentuk tidak baku (pelajaran kata baku / kalimat efektif).
+TEACHES_NONBAKU_ITEMS = {
+    "ind-B-tulis-04-q22", "ind-C-tulis-02-q7", "ind-C-tulis-02-q20", "ind-C-tulis-02-q23",
+    "ind-C-tulis-02-q30", "ind-A-tulis-01-q8", "ind-A-tulis-01-q18", "ind-A-tulis-02-q15",
+    "ind-B-tulis-01-q7", "ind-B-tulis-03-q30",
+} | {f"ind-C-baca-06-q{n}" for n in range(1, 31)}
 
 EN_WORDS = set("the a an is are am you your he she it we they to of in on at and or for with this that "
                "what how where who my his her our good morning night hello hi please thank thanks yes no "
@@ -399,6 +405,7 @@ def scan_content(findings_err: dict, findings_warn: dict) -> int:
         for item_id, key, text, distractor in iter_strings(data, "", path.stem, None, subject):
             if subject == "binggris" and key == "audio_text":
                 continue
+            distractor = distractor or item_id in TEACHES_NONBAKU_ITEMS
             for sev, category, snippet, advice in check_content_string(text, key, distractor, subject):
                 shown = text if len(text) <= 80 else text[:77] + "..."
                 row = (item_id, f"{key}", f"[{category}] '{snippet}' in \"{shown}\" -> {advice}", category)

@@ -6,12 +6,23 @@
     "type": "mcq",
     "prompt": "Hitung penjumlahan pecahan: 1/2 + 1/4 = ...",
     "audio_text": "Berapa hasil dari setengah ditambah seperempat?",
-    "options": ["3/4", "2/6", "2/4", "1/6"],
+    "options": [
+      "3/4",
+      "2/6",
+      "2/4",
+      "1/6"
+    ],
     "answer": "3/4",
     "hint": "Samakan penyebutnya ke 4: 1/2 sama dengan 2/4.",
     "explanation": "1/2 = 2/4, lalu 2/4 + 1/4 = 3/4.",
     "difficulty": 1,
-    "visual": { "kind": "fraction_bar", "numerator": 2, "denominator": 4, "second_numerator": 1, "second_denominator": 4 }
+    "visual": {
+      "kind": "fraction_bar",
+      "numerator": 2,
+      "denominator": 4,
+      "second_numerator": 1,
+      "second_denominator": 4
+    }
   },
   {
     "id": "mat-C-bil-02-q2",
@@ -20,12 +31,21 @@
     "type": "mcq",
     "prompt": "Bentuk persen dari pecahan 3/4 adalah ...",
     "audio_text": "Berapa bentuk persen dari pecahan tiga per empat?",
-    "options": ["75%", "34%", "25%", "60%"],
+    "options": [
+      "75%",
+      "34%",
+      "25%",
+      "60%"
+    ],
     "answer": "75%",
-    "hint": "Ubah penyebut 4 menjadi 100 dengan mengali 25.",
+    "hint": "Ubah penyebut 4 menjadi 100 dengan mengalikannya dengan 25.",
     "explanation": "3/4 = (3 × 25)/(4 × 25) = 75/100 = 75%.",
     "difficulty": 2,
-    "visual": { "kind": "fraction_bar", "numerator": 3, "denominator": 4 }
+    "visual": {
+      "kind": "fraction_bar",
+      "numerator": 3,
+      "denominator": 4
+    }
   },
   {
     "id": "mat-C-bil-02-q3",
@@ -47,7 +67,12 @@
     "type": "mcq",
     "prompt": "Hitung perkalian pecahan: 2/3 × 15 = ...",
     "audio_text": "Berapa hasil dua per tiga dikali lima belas?",
-    "options": ["10", "5", "30", "12"],
+    "options": [
+      "10",
+      "5",
+      "30",
+      "12"
+    ],
     "answer": "10",
     "hint": "Bagi 15 dengan 3 dulu, lalu kalikan hasilnya dengan 2.",
     "explanation": "15 ÷ 3 = 5, lalu 5 × 2 = 10.",
@@ -60,7 +85,11 @@
     "type": "match",
     "prompt": "Pasangkan pecahan dengan bentuk desimalnya yang senilai!",
     "audio_text": "Pasangkan setiap pecahan dengan bentuk desimalnya yang benar.",
-    "options": ["1/2=0,5", "1/4=0,25", "3/5=0,6"],
+    "options": [
+      "1/2=0,5",
+      "1/4=0,25",
+      "3/5=0,6"
+    ],
     "answer": "1/2=0,5|1/4=0,25|3/5=0,6",
     "hint": "Ubah penyebut menjadi 10 atau 100 (misal 3/5 = 6/10 = 0,6).",
     "explanation": "1/2 = 0,5; 1/4 = 25/100 = 0,25; dan 3/5 = 6/10 = 0,6.",

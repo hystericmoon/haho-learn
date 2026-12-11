@@ -247,7 +247,7 @@
     "skill_id": "ind-A-tulis-03-s1",
     "cp_ref": "046/H/KR/2025:ind-A-menulis",
     "type": "mcq",
-    "prompt": "Berapa jumlah kata pada kalimat Adi makan nasi.?",
+    "prompt": "Berapa jumlah kata pada kalimat \"Adi makan nasi.\"?",
     "audio_text": "Berapa jumlah kata pada kalimat Adi makan nasi? Pilih: 2, 4, 1, atau 3.",
     "options": [
       "2",

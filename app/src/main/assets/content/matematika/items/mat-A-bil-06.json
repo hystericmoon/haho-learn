@@ -26,8 +26,8 @@
     "skill_id": "mat-A-bil-06-s1",
     "cp_ref": "046/H/KR/2025:mat-A-bilangan",
     "type": "mcq",
-    "prompt": "9 puluhan dan 5 satuan membentuk bilangan ...",
-    "audio_text": "Sembilan puluhan dan lima satuan membentuk bilangan titik-titik. Pilih: 95, 90, 14, atau 59.",
+    "prompt": "Bilangan yang terdiri dari 9 puluhan dan 5 satuan adalah ...",
+    "audio_text": "Bilangan yang terdiri dari sembilan puluhan dan lima satuan adalah titik-titik. Pilih: 95, 90, 14, atau 59.",
     "options": [
       "95",
       "90",
@@ -119,7 +119,7 @@
     ],
     "answer": "41",
     "hint": "Bandingkan puluhan dulu. Jika sama, bandingkan satuan.",
-    "explanation": "41 paling besar.",
+    "explanation": "Bilangan 41 paling besar.",
     "difficulty": 1,
     "check": {
       "expr": "max([22, 25, 41])",
@@ -268,7 +268,7 @@
     ],
     "answer": "68",
     "hint": "Bandingkan puluhan dulu. Jika sama, bandingkan satuan.",
-    "explanation": "68 paling besar.",
+    "explanation": "Bilangan 68 paling besar.",
     "difficulty": 1,
     "check": {
       "expr": "max([14, 68, 35])",
@@ -324,8 +324,8 @@
     "skill_id": "mat-A-bil-06-s1",
     "cp_ref": "046/H/KR/2025:mat-A-bilangan",
     "type": "mcq",
-    "prompt": "9 puluhan dan 6 satuan membentuk bilangan ...",
-    "audio_text": "Sembilan puluhan dan enam satuan membentuk bilangan titik-titik. Pilih: 90, 96, 15, atau 69.",
+    "prompt": "Bilangan yang terdiri dari 9 puluhan dan 6 satuan adalah ...",
+    "audio_text": "Bilangan yang terdiri dari sembilan puluhan dan enam satuan adalah titik-titik. Pilih: 90, 96, 15, atau 69.",
     "options": [
       "90",
       "96",
@@ -346,8 +346,8 @@
     "skill_id": "mat-A-bil-06-s1",
     "cp_ref": "046/H/KR/2025:mat-A-bilangan",
     "type": "mcq",
-    "prompt": "4 puluhan dan 5 satuan membentuk bilangan ...",
-    "audio_text": "Empat puluhan dan lima satuan membentuk bilangan titik-titik. Pilih: 54, 40, 9, atau 45.",
+    "prompt": "Bilangan yang terdiri dari 4 puluhan dan 5 satuan adalah ...",
+    "audio_text": "Bilangan yang terdiri dari empat puluhan dan lima satuan adalah titik-titik. Pilih: 54, 40, 9, atau 45.",
     "options": [
       "54",
       "40",
@@ -422,7 +422,7 @@
     ],
     "answer": "37",
     "hint": "Bandingkan puluhan dulu. Jika sama, bandingkan satuan.",
-    "explanation": "37 paling kecil.",
+    "explanation": "Bilangan 37 paling kecil.",
     "difficulty": 2,
     "check": {
       "expr": "min([46, 37, 62])",
@@ -439,7 +439,7 @@
     "options": [],
     "answer": "27",
     "hint": "Puluhannya sama. Bandingkan satuannya.",
-    "explanation": "27 punya satuan terbesar.",
+    "explanation": "Bilangan 27 punya satuan terbesar.",
     "difficulty": 2,
     "check": {
       "expr": "max([20, 27, 22])",
@@ -544,7 +544,7 @@
     ],
     "answer": "32",
     "hint": "Bandingkan puluhan dulu. Jika sama, bandingkan satuan.",
-    "explanation": "32 paling kecil.",
+    "explanation": "Bilangan 32 paling kecil.",
     "difficulty": 2,
     "check": {
       "expr": "min([32, 70, 95])",
@@ -561,7 +561,7 @@
     "options": [],
     "answer": "55",
     "hint": "Puluhannya sama. Bandingkan satuannya.",
-    "explanation": "55 punya satuan terbesar.",
+    "explanation": "Bilangan 55 punya satuan terbesar.",
     "difficulty": 2,
     "check": {
       "expr": "max([54, 55, 53])",
@@ -612,8 +612,8 @@
     "skill_id": "mat-A-bil-06-s1",
     "cp_ref": "046/H/KR/2025:mat-A-bilangan",
     "type": "mcq",
-    "prompt": "8 puluhan dan 5 satuan membentuk bilangan ...",
-    "audio_text": "Delapan puluhan dan lima satuan membentuk bilangan titik-titik. Pilih: 58, 80, 85, atau 13.",
+    "prompt": "Bilangan yang terdiri dari 8 puluhan dan 5 satuan adalah ...",
+    "audio_text": "Bilangan yang terdiri dari delapan puluhan dan lima satuan adalah titik-titik. Pilih: 58, 80, 85, atau 13.",
     "options": [
       "58",
       "80",
@@ -688,7 +688,7 @@
     ],
     "answer": "61",
     "hint": "Taruh angka yang lebih besar di tempat puluhan.",
-    "explanation": "61 lebih besar dari 16.",
+    "explanation": "Bilangan 61 lebih besar dari 16.",
     "difficulty": 3,
     "check": {
       "expr": "max(1*10+6, 6*10+1)",
@@ -710,7 +710,7 @@
     ],
     "answer": "13",
     "hint": "Taruh angka yang lebih kecil di tempat puluhan.",
-    "explanation": "13 lebih kecil dari 31.",
+    "explanation": "Bilangan 13 lebih kecil dari 31.",
     "difficulty": 3,
     "check": {
       "expr": "min(3*10+1, 1*10+3)",
@@ -771,7 +771,7 @@
     "options": [],
     "answer": "48",
     "hint": "Puluhannya sama. Bandingkan satuannya.",
-    "explanation": "48 punya satuan terbesar.",
+    "explanation": "Bilangan 48 punya satuan terbesar.",
     "difficulty": 3,
     "check": {
       "expr": "max([41, 48, 46])",
@@ -810,7 +810,7 @@
     ],
     "answer": "42",
     "hint": "Taruh angka yang lebih besar di tempat puluhan.",
-    "explanation": "42 lebih besar dari 24.",
+    "explanation": "Bilangan 42 lebih besar dari 24.",
     "difficulty": 3,
     "check": {
       "expr": "max(2*10+4, 4*10+2)",
@@ -832,7 +832,7 @@
     ],
     "answer": "34",
     "hint": "Taruh angka yang lebih kecil di tempat puluhan.",
-    "explanation": "34 lebih kecil dari 43.",
+    "explanation": "Bilangan 34 lebih kecil dari 43.",
     "difficulty": 3,
     "check": {
       "expr": "min(4*10+3, 3*10+4)",

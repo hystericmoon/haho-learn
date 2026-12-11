@@ -134,7 +134,7 @@ fun PhonicsScreen(
         if (!speechAvailable) {
             onListeningChanged(
                 false,
-                "Fitur dengar suara belum aktif di perangkat ini. Ketuk 'Sudah Ucapkan' setelah berlatih mandiri."
+                "Fitur dengar suara belum aktif di perangkat ini. Ketuk \"Sudah Ucapkan\" setelah berlatih mandiri."
             )
             return
         }
@@ -155,10 +155,10 @@ fun PhonicsScreen(
                 }
                 override fun onError(error: Int) {
                     val msg = when (error) {
-                        SpeechRecognizer.ERROR_NO_MATCH -> "Belum terdengar jelas. Coba ucapkan lagi atau ketuk 'Sudah Ucapkan'."
+                        SpeechRecognizer.ERROR_NO_MATCH -> "Belum terdengar jelas. Coba ucapkan lagi atau ketuk \"Sudah Ucapkan\"."
                         SpeechRecognizer.ERROR_NETWORK, SpeechRecognizer.ERROR_NETWORK_TIMEOUT ->
-                            "Pengenalan suara tanpa internet belum tersedia. Ketuk 'Sudah Ucapkan' untuk lanjut."
-                        else -> "Mikrofon siap dicoba lagi, atau ketuk 'Sudah Ucapkan' untuk latihan mandiri."
+                            "Pengenalan suara tanpa internet belum tersedia. Ketuk \"Sudah Ucapkan\" untuk lanjut."
+                        else -> "Mikrofon siap dicoba lagi, atau ketuk \"Sudah Ucapkan\" untuk latihan mandiri."
                     }
                     onListeningChanged(false, msg)
                 }
@@ -186,7 +186,7 @@ fun PhonicsScreen(
         } catch (_: Exception) {
             onListeningChanged(
                 false,
-                "Fitur dengar suara belum tersedia di perangkat ini. Ketuk 'Sudah Ucapkan' untuk berlatih mandiri."
+                "Fitur dengar suara belum tersedia di perangkat ini. Ketuk \"Sudah Ucapkan\" untuk berlatih mandiri."
             )
         }
     }
@@ -199,7 +199,7 @@ fun PhonicsScreen(
         } else {
             onListeningChanged(
                 false,
-                "Izin mikrofon belum diberikan. Kamu tetap bisa mendengar contoh suara dan mengetuk 'Sudah Ucapkan'."
+                "Izin mikrofon belum diberikan. Kamu tetap bisa mendengar contoh suara dan mengetuk \"Sudah Ucapkan\"."
             )
         }
     }

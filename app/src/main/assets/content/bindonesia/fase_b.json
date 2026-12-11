@@ -9,7 +9,7 @@
     {
       "id": "ind-B-membaca",
       "name": "Membaca & Memirsa",
-      "cp_text": "Pada akhir Fase B, murid mampu membaca kata-kata baru dengan fasih dari bacaan dan/atau tayangan yang dipirsa; dan memahami ide pokok, ide pendukung, pesan, dan informasi dalam teks sastra dan nonsastra berbentuk cetak dan/atau elektronik.",
+      "cp_text": "Membaca kata-kata baru dengan fasih dari bacaan dan/atau tayangan yang dipirsa; dan memahami ide pokok, ide pendukung, pesan, dan informasi dalam teks sastra dan nonsastra berbentuk cetak dan/atau elektronik.",
       "topics": [
         {
           "id": "ind-B-baca-01",
@@ -100,7 +100,7 @@
     {
       "id": "ind-B-menyimak",
       "name": "Menyimak",
-      "cp_text": "Pada akhir Fase B, murid mampu memahami ide pokok suatu informasi dari teks nonsastra berbentuk teks aural (teks yang dibacakan dan/atau didengarkan); dan memahami isi teks sastra berbentuk teks aural.",
+      "cp_text": "Memahami ide pokok suatu informasi dari teks nonsastra berbentuk teks aural (teks yang dibacakan dan/atau didengarkan); dan memahami isi teks sastra berbentuk teks aural.",
       "topics": [
         {
           "id": "ind-B-simak-01",
@@ -135,7 +135,7 @@
     {
       "id": "ind-B-menulis",
       "name": "Menulis",
-      "cp_text": "Pada akhir Fase B, murid mampu menulis berbagai tipe teks sederhana dengan rangkaian kalimat yang beragam; dan menggunakan kaidah kebahasaan dan kosakata baru yang memiliki makna denotatif untuk menulis teks sesuai dengan konteks.",
+      "cp_text": "Menulis berbagai tipe teks sederhana dengan rangkaian kalimat yang beragam; dan menggunakan kaidah kebahasaan dan kosakata baru yang memiliki makna denotatif untuk menulis teks sesuai dengan konteks.",
       "topics": [
         {
           "id": "ind-B-tulis-01",

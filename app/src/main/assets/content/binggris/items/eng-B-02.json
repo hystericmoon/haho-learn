@@ -9,9 +9,9 @@
     "options": [
       "Kitchen=Tempat memasak makanan",
       "Bedroom=Tempat tidur dan istirahat",
-      "Living room=Ruang tamu berkumpul"
+      "Living room=Tempat berkumpul keluarga"
     ],
-    "answer": "Kitchen=Tempat memasak makanan|Bedroom=Tempat tidur dan istirahat|Living room=Ruang tamu berkumpul",
+    "answer": "Kitchen=Tempat memasak makanan|Bedroom=Tempat tidur dan istirahat|Living room=Tempat berkumpul keluarga",
     "hint": "Bed berarti tempat tidur, Kitchen adalah dapur.",
     "explanation": "Kitchen = dapur, Bedroom = kamar tidur, dan Living room = ruang tamu.",
     "difficulty": 1
@@ -30,8 +30,8 @@
       "I like fried rice."
     ],
     "answer": "May I borrow your eraser, please?",
-    "hint": "Gunakan ungkapan izin 'May I ...' dan kata sopan 'please'.",
-    "explanation": "'May I borrow your eraser, please?' berarti 'Bolehkah saya meminjam penghapusmu, tolong?' — sangat sopan!",
+    "hint": "Gunakan ungkapan izin \"May I ...\" dan kata sopan \"please\".",
+    "explanation": "\"May I borrow your eraser, please?\" berarti \"Bolehkah aku meminjam penghapusmu?\" Kata \"please\" membuatnya sangat sopan.",
     "difficulty": 1
   },
   {
@@ -39,7 +39,7 @@
     "skill_id": "eng-B-02-s1",
     "cp_ref": "046/H/KR/2025:eng-B-membaca",
     "type": "mcq",
-    "prompt": "'Nadia likes fried rice and orange juice for lunch.' Makanan kesukaan Nadia untuk makan siang adalah ...",
+    "prompt": "\"Nadia likes fried rice and orange juice for lunch.\" Makanan dan minuman kesukaan Nadia untuk makan siang adalah ...",
     "audio_text": "Nadia likes fried rice and orange juice for lunch.",
     "options": [
       "Nasi goreng dan jus jeruk",
@@ -57,7 +57,7 @@
     "skill_id": "eng-B-02-s1",
     "cp_ref": "046/H/KR/2025:eng-B-membaca",
     "type": "mcq",
-    "prompt": "Baca teks singkat: 'My bedroom is clean and tidy. There is a desk near the window.' Di mana letak meja belajar itu?",
+    "prompt": "Baca teks singkat: \"My bedroom is clean and tidy. There is a desk near the window.\" Di mana letak meja belajar itu?",
     "audio_text": "My bedroom is clean and tidy. There is a desk near the window. Where is the desk?",
     "options": [
       "Di dekat jendela",
@@ -66,8 +66,8 @@
       "Di atas atap"
     ],
     "answer": "Di dekat jendela",
-    "hint": "Perhatikan frasa 'near the window'.",
-    "explanation": "'Near the window' berarti di dekat jendela.",
+    "hint": "Perhatikan frasa \"near the window\".",
+    "explanation": "\"Near the window\" berarti di dekat jendela.",
     "difficulty": 2
   }
 ]

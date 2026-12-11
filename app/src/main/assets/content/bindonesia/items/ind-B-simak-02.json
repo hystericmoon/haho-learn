@@ -8,9 +8,9 @@
     "Kupang, 12 Oktober 2026. Kepada Dodi yang baik di Makassar. Salam sayang selalu.",
     "Apa kabar, Dodi? Semoga kamu dan keluargamu sehat selalu. Aku di Kupang baik-baik saja. Minggu lalu sekolahku mengadakan lomba menenun kain sederhana. Aku ikut dan mendapat juara dua. Teman-temanku bertepuk tangan ketika namaku dipanggil. Kainku berwarna biru dan kuning. Ibu membantuku memilih benang yang bagus, dan Ayah membelikan es kelapa muda untuk merayakannya. Setiap sore aku berlatih menenun bersama Ibu di teras rumah. Ibu bilang tangan yang sabar akan menghasilkan kain yang rapi.",
     "Kapan-kapan kalau kamu libur panjang, datanglah ke Kupang. Kita bisa berjalan-jalan ke pantai dan makan jagung bose bersama. Aku juga ingin mendengar ceritamu tentang lomba lari di sekolahmu. Aku masih ingat saat kita bermain layang-layang di lapangan dekat sekolah dulu.",
-    "Cukup dulu suratku ini. Sampaikan salamku untuk Ayah dan Ibumu. Semoga kita segera bertemu. Jaga kesehatan dan makan teratur, ya. Balaslah suratku kalau sempat. Sahabatmu, Rani."
+    "Cukup dulu suratku ini. Sampaikan salamku untuk ayah dan ibumu. Semoga kita segera bertemu. Jaga kesehatan dan makan teratur, ya. Balaslah suratku kalau sempat. Sahabatmu, Rani."
   ],
-  "audio_text": "Kupang, 12 Oktober 2026. Kepada Dodi yang baik di Makassar. Salam sayang selalu. Apa kabar, Dodi? Semoga kamu dan keluargamu sehat selalu. Aku di Kupang baik-baik saja. Minggu lalu sekolahku mengadakan lomba menenun kain sederhana. Aku ikut dan mendapat juara dua. Teman-temanku bertepuk tangan ketika namaku dipanggil. Kainku berwarna biru dan kuning. Ibu membantuku memilih benang yang bagus, dan Ayah membelikan es kelapa muda untuk merayakannya. Setiap sore aku berlatih menenun bersama Ibu di teras rumah. Ibu bilang tangan yang sabar akan menghasilkan kain yang rapi. Kapan-kapan kalau kamu libur panjang, datanglah ke Kupang. Kita bisa berjalan-jalan ke pantai dan makan jagung bose bersama. Aku juga ingin mendengar ceritamu tentang lomba lari di sekolahmu. Aku masih ingat saat kita bermain layang-layang di lapangan dekat sekolah dulu. Cukup dulu suratku ini. Sampaikan salamku untuk Ayah dan Ibumu. Semoga kita segera bertemu. Jaga kesehatan dan makan teratur, ya. Balaslah suratku kalau sempat. Sahabatmu, Rani.",
+  "audio_text": "Kupang, dua belas Oktober dua ribu dua puluh enam. Kepada Dodi yang baik di Makassar. Salam sayang selalu. Apa kabar, Dodi? Semoga kamu dan keluargamu sehat selalu. Aku di Kupang baik-baik saja. Minggu lalu sekolahku mengadakan lomba menenun kain sederhana. Aku ikut dan mendapat juara dua. Teman-temanku bertepuk tangan ketika namaku dipanggil. Kainku berwarna biru dan kuning. Ibu membantuku memilih benang yang bagus, dan Ayah membelikan es kelapa muda untuk merayakannya. Setiap sore aku berlatih menenun bersama Ibu di teras rumah. Ibu bilang tangan yang sabar akan menghasilkan kain yang rapi. Kapan-kapan kalau kamu libur panjang, datanglah ke Kupang. Kita bisa berjalan-jalan ke pantai dan makan jagung bose bersama. Aku juga ingin mendengar ceritamu tentang lomba lari di sekolahmu. Aku masih ingat saat kita bermain layang-layang di lapangan dekat sekolah dulu. Cukup dulu suratku ini. Sampaikan salamku untuk ayah dan ibumu. Semoga kita segera bertemu. Jaga kesehatan dan makan teratur, ya. Balaslah suratku kalau sempat. Sahabatmu, Rani.",
   "vocabulary": [
     {
       "word": "Menenun",
@@ -50,7 +50,7 @@
       "cp_ref": "046/H/KR/2025:ind-B-menyimak",
       "type": "mcq",
       "prompt": "Bagian surat \"Kupang, 12 Oktober 2026\" disebut ...",
-      "audio_text": "Bagian surat \"Kupang, 12 Oktober 2026\" disebut titik-titik",
+      "audio_text": "Bagian surat \"Kupang, dua belas Oktober dua ribu dua puluh enam\" disebut titik-titik",
       "options": [
         "salam pembuka",
         "tempat dan tanggal surat",

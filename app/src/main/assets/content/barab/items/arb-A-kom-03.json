@@ -59,7 +59,7 @@
     ],
     "answer": "هٰذِهِ نَافِذَةٌ",
     "hint": "Lihat jenis kata bendanya: laki-laki pakai هٰذَا, perempuan pakai هٰذِهِ.",
-    "explanation": "هٰذِهِ نَافِذَةٌ artinya Ini sebuah jendela.",
+    "explanation": "هٰذِهِ نَافِذَةٌ artinya Ini jendela.",
     "difficulty": 2
   },
   {
@@ -206,7 +206,7 @@
     ],
     "answer": "هٰذَا بَابٌ",
     "hint": "Lihat jenis kata bendanya: laki-laki pakai هٰذَا, perempuan pakai هٰذِهِ.",
-    "explanation": "هٰذَا بَابٌ artinya Ini sebuah pintu.",
+    "explanation": "هٰذَا بَابٌ artinya Ini pintu.",
     "difficulty": 3
   },
   {
@@ -248,7 +248,7 @@
     ],
     "answer": "هٰذِهِ حَقِيْبَةٌ",
     "hint": "Lihat jenis kata bendanya: laki-laki pakai هٰذَا, perempuan pakai هٰذِهِ.",
-    "explanation": "هٰذِهِ حَقِيْبَةٌ artinya Ini sebuah tas. Haqiibah termasuk kata perempuan (berakhir ة).",
+    "explanation": "هٰذِهِ حَقِيْبَةٌ artinya Ini tas. Haqiibah termasuk kata perempuan (berakhir ة).",
     "difficulty": 2
   },
   {
@@ -269,7 +269,7 @@
     ],
     "answer": "هٰذَا كِتَابٌ",
     "hint": "Lihat jenis kata bendanya: laki-laki pakai هٰذَا, perempuan pakai هٰذِهِ.",
-    "explanation": "هٰذَا كِتَابٌ artinya Ini sebuah buku. Kitaab termasuk kata laki-laki.",
+    "explanation": "هٰذَا كِتَابٌ artinya Ini buku. Kitaab termasuk kata laki-laki.",
     "difficulty": 2
   },
   {
@@ -472,11 +472,11 @@
     "options": [
       "بَابٌ=Pintu",
       "مَدْرَسَةٌ=Madrasah (sekolah)",
-      "هٰذِهِ مَدْرَسَةٌ=Ini sebuah madrasah"
+      "هٰذِهِ مَدْرَسَةٌ=Ini madrasah"
     ],
-    "answer": "بَابٌ=Pintu|مَدْرَسَةٌ=Madrasah (sekolah)|هٰذِهِ مَدْرَسَةٌ=Ini sebuah madrasah",
+    "answer": "بَابٌ=Pintu|مَدْرَسَةٌ=Madrasah (sekolah)|هٰذِهِ مَدْرَسَةٌ=Ini madrasah",
     "hint": "Cocokkan satu per satu. Dibaca: baabun, madrasatun, haadzihi madrasatun.",
-    "explanation": "بَابٌ = Pintu; مَدْرَسَةٌ = Madrasah (sekolah); هٰذِهِ مَدْرَسَةٌ = Ini sebuah madrasah.",
+    "explanation": "بَابٌ = Pintu; مَدْرَسَةٌ = Madrasah (sekolah); هٰذِهِ مَدْرَسَةٌ = Ini madrasah.",
     "difficulty": 1
   },
   {
@@ -497,7 +497,7 @@
     ],
     "answer": "هٰذَا قَلَمٌ",
     "hint": "Lihat jenis kata bendanya: laki-laki pakai هٰذَا, perempuan pakai هٰذِهِ.",
-    "explanation": "هٰذَا قَلَمٌ artinya Ini sebuah pena.",
+    "explanation": "هٰذَا قَلَمٌ artinya Ini pena.",
     "difficulty": 3
   },
   {
@@ -560,7 +560,7 @@
     ],
     "answer": "هٰذِهِ مَدْرَسَةٌ",
     "hint": "Lihat jenis kata bendanya: laki-laki pakai هٰذَا, perempuan pakai هٰذِهِ.",
-    "explanation": "هٰذِهِ مَدْرَسَةٌ artinya Ini sebuah madrasah.",
+    "explanation": "هٰذِهِ مَدْرَسَةٌ artinya Ini madrasah.",
     "difficulty": 2
   },
   {

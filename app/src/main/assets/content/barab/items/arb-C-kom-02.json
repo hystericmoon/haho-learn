@@ -5,7 +5,7 @@
     "cp_ref": "9941/2025:arb-C-komponen",
     "type": "mcq",
     "prompt": "Apa arti tulisan Arab ini: السَّاعَةُ السَّادِسَةُ وَالنِّصْفُ",
-    "audio_text": "Apa arti tulisan Arab ini: السَّاعَةُ السَّادِسَةُ وَالنِّصْفُ. Pilih: Aku pergi, Jam enam lewat seperempat, Aku makan, atau Jam enam lewat setengah.",
+    "audio_text": "Apa arti tulisan Arab ini: السَّاعَةُ السَّادِسَةُ وَالنِّصْفُ. Pilih: Aku pergi, Jam enam lewat seperempat, Aku makan, atau Jam enam lewat tiga puluh menit.",
     "audio_lang": "ar",
     "audio_ar": "السَّاعَةُ السَّادِسَةُ وَالنِّصْفُ",
     "latin": "as-saa'atus saadisatu wan-nishfu",
@@ -13,11 +13,11 @@
       "Aku pergi",
       "Jam enam lewat seperempat",
       "Aku makan",
-      "Jam enam lewat setengah"
+      "Jam enam lewat tiga puluh menit"
     ],
-    "answer": "Jam enam lewat setengah",
+    "answer": "Jam enam lewat tiga puluh menit",
     "hint": "Bacalah: as-saa'atus saadisatu wan-nishfu.",
-    "explanation": "السَّاعَةُ السَّادِسَةُ وَالنِّصْفُ (as-saa'atus saadisatu wan-nishfu) artinya Jam enam lewat setengah.",
+    "explanation": "السَّاعَةُ السَّادِسَةُ وَالنِّصْفُ (as-saa'atus saadisatu wan-nishfu) artinya Jam enam lewat tiga puluh menit.",
     "difficulty": 1
   },
   {
@@ -25,8 +25,8 @@
     "skill_id": "arb-C-kom-02-s1",
     "cp_ref": "9941/2025:arb-C-komponen",
     "type": "mcq",
-    "prompt": "Mana tulisan Arab untuk \"Jam berapa sekarang?\"?",
-    "audio_text": "Mana tulisan Arab untuk Jam berapa sekarang? Pilih: السَّاعَةُ الْوَاحِدَةُ, صَبَاحًا, كَمِ السَّاعَةُ الْآنَ؟, atau أَذْهَبُ.",
+    "prompt": "Bagaimana menulis \"Jam berapa sekarang?\" dalam bahasa Arab?",
+    "audio_text": "Bagaimana menulis Jam berapa sekarang? dalam bahasa Arab? Pilih: السَّاعَةُ الْوَاحِدَةُ, صَبَاحًا, كَمِ السَّاعَةُ الْآنَ؟, atau أَذْهَبُ.",
     "audio_lang": "ar",
     "audio_ar": "السَّاعَةُ الْوَاحِدَةُ ، صَبَاحًا ، كَمِ السَّاعَةُ الْآنَ؟ ، أَذْهَبُ",
     "latin": "kamis saa'atul aana",
@@ -38,7 +38,7 @@
     ],
     "answer": "كَمِ السَّاعَةُ الْآنَ؟",
     "hint": "Dibaca: kamis saa'atul aana.",
-    "explanation": "Jam berapa sekarang? dalam bahasa Arab: كَمِ السَّاعَةُ الْآنَ؟ (kamis saa'atul aana).",
+    "explanation": "\"Jam berapa sekarang?\" dalam bahasa Arab: كَمِ السَّاعَةُ الْآنَ؟ (kamis saa'atul aana).",
     "difficulty": 2
   },
   {
@@ -110,12 +110,12 @@
     "cp_ref": "9941/2025:arb-C-komponen",
     "type": "mcq",
     "prompt": "Tulisan السَّاعَةُ artinya ...",
-    "audio_text": "Tulisan السَّاعَةُ artinya ... Pilih: Jam enam lewat setengah, Aku menulis, Jam, atau Jam dua.",
+    "audio_text": "Tulisan السَّاعَةُ artinya ... Pilih: Jam enam lewat tiga puluh menit, Aku menulis, Jam, atau Jam dua.",
     "audio_lang": "ar",
     "audio_ar": "السَّاعَةُ",
     "latin": "as-saa'atu",
     "options": [
-      "Jam enam lewat setengah",
+      "Jam enam lewat tiga puluh menit",
       "Aku menulis",
       "Jam",
       "Jam dua"
@@ -151,8 +151,8 @@
     "skill_id": "arb-C-kom-02-s1",
     "cp_ref": "9941/2025:arb-C-komponen",
     "type": "mcq",
-    "prompt": "Sekarang pukul 6.30. Mana jawaban yang tepat?",
-    "audio_text": "Sekarang pukul 6.30. Mana jawaban yang tepat? Pilih: السَّاعَةُ السَّادِسَةُ وَالرُّبُعُ, السَّاعَةُ السَّابِعَةُ وَالنِّصْفُ, السَّاعَةُ السَّادِسَةُ وَالنِّصْفُ, atau السَّاعَةُ السَّادِسَةُ.",
+    "prompt": "Sekarang pukul 06.30. Mana jawaban yang tepat?",
+    "audio_text": "Sekarang pukul 06.30. Mana jawaban yang tepat? Pilih: السَّاعَةُ السَّادِسَةُ وَالرُّبُعُ, السَّاعَةُ السَّابِعَةُ وَالنِّصْفُ, السَّاعَةُ السَّادِسَةُ وَالنِّصْفُ, atau السَّاعَةُ السَّادِسَةُ.",
     "audio_lang": "ar",
     "audio_ar": "السَّاعَةُ السَّادِسَةُ وَالرُّبُعُ ، السَّاعَةُ السَّابِعَةُ وَالنِّصْفُ ، السَّاعَةُ السَّادِسَةُ وَالنِّصْفُ ، السَّاعَةُ السَّادِسَةُ",
     "latin": "as-saa'atus saadisatu wan-nishfu",
@@ -164,7 +164,7 @@
     ],
     "answer": "السَّاعَةُ السَّادِسَةُ وَالنِّصْفُ",
     "hint": "Nishf artinya setengah.",
-    "explanation": "وَالنِّصْفُ artinya lewat setengah (30 menit).",
+    "explanation": "وَالنِّصْفُ artinya lewat tiga puluh menit (setengah jam).",
     "difficulty": 3
   },
   {
@@ -299,12 +299,12 @@
     "cp_ref": "9941/2025:arb-C-komponen",
     "type": "mcq",
     "prompt": "Apa arti tulisan Arab ini: السَّاعَةُ السَّابِعَةُ",
-    "audio_text": "Apa arti tulisan Arab ini: السَّاعَةُ السَّابِعَةُ. Pilih: Jam enam lewat setengah, Jam dua, Jam tujuh, atau Jam enam lewat seperempat.",
+    "audio_text": "Apa arti tulisan Arab ini: السَّاعَةُ السَّابِعَةُ. Pilih: Jam enam lewat tiga puluh menit, Jam dua, Jam tujuh, atau Jam enam lewat seperempat.",
     "audio_lang": "ar",
     "audio_ar": "السَّاعَةُ السَّابِعَةُ",
     "latin": "as-saa'atus saabi'atu",
     "options": [
-      "Jam enam lewat setengah",
+      "Jam enam lewat tiga puluh menit",
       "Jam dua",
       "Jam tujuh",
       "Jam enam lewat seperempat"
@@ -340,8 +340,8 @@
     "skill_id": "arb-C-kom-02-s1",
     "cp_ref": "9941/2025:arb-C-komponen",
     "type": "mcq",
-    "prompt": "Sekarang pukul 6.15. Mana jawaban yang tepat?",
-    "audio_text": "Sekarang pukul 6.15. Mana jawaban yang tepat? Pilih: السَّاعَةُ السَّادِسَةُ, السَّاعَةُ السَّادِسَةُ وَالنِّصْفُ, السَّاعَةُ السَّابِعَةُ وَالرُّبُعُ, atau السَّاعَةُ السَّادِسَةُ وَالرُّبُعُ.",
+    "prompt": "Sekarang pukul 06.15. Mana jawaban yang tepat?",
+    "audio_text": "Sekarang pukul 06.15. Mana jawaban yang tepat? Pilih: السَّاعَةُ السَّادِسَةُ, السَّاعَةُ السَّادِسَةُ وَالنِّصْفُ, السَّاعَةُ السَّابِعَةُ وَالرُّبُعُ, atau السَّاعَةُ السَّادِسَةُ وَالرُّبُعُ.",
     "audio_lang": "ar",
     "audio_ar": "السَّاعَةُ السَّادِسَةُ ، السَّاعَةُ السَّادِسَةُ وَالنِّصْفُ ، السَّاعَةُ السَّابِعَةُ وَالرُّبُعُ ، السَّاعَةُ السَّادِسَةُ وَالرُّبُعُ",
     "latin": "as-saa'atus saadisatu war-rub'u",
@@ -383,7 +383,7 @@
     "cp_ref": "9941/2025:arb-C-komponen",
     "type": "order",
     "prompt": "Susun kata-kata ini menjadi kalimat yang berarti: \"Jam berapa sekarang?\"",
-    "audio_text": "Susun kata menjadi kalimat yang berarti: Jam berapa sekarang?. Kata-katanya: الْآنَ, السَّاعَةُ, كَمِ.",
+    "audio_text": "Susun kata menjadi kalimat yang berarti: Jam berapa sekarang? Kata-katanya: الْآنَ, السَّاعَةُ, كَمِ.",
     "audio_lang": "ar",
     "audio_ar": "الْآنَ ، السَّاعَةُ ، كَمِ",
     "latin": "kamis saa'atul aana",
@@ -590,8 +590,8 @@
     "skill_id": "arb-C-kom-02-s1",
     "cp_ref": "9941/2025:arb-C-komponen",
     "type": "mcq",
-    "prompt": "Bagaimana menulis \"Jam enam lewat setengah\" dalam bahasa Arab?",
-    "audio_text": "Bagaimana menulis Jam enam lewat setengah dalam bahasa Arab? Pilih: أَنَامُ, السَّاعَةُ السَّادِسَةُ وَالرُّبُعُ, السَّاعَةُ السَّادِسَةُ وَالنِّصْفُ, atau أَكْتُبُ.",
+    "prompt": "Bagaimana menulis \"Jam enam lewat tiga puluh menit\" dalam bahasa Arab?",
+    "audio_text": "Bagaimana menulis Jam enam lewat tiga puluh menit dalam bahasa Arab? Pilih: أَنَامُ, السَّاعَةُ السَّادِسَةُ وَالرُّبُعُ, السَّاعَةُ السَّادِسَةُ وَالنِّصْفُ, atau أَكْتُبُ.",
     "audio_lang": "ar",
     "audio_ar": "أَنَامُ ، السَّاعَةُ السَّادِسَةُ وَالرُّبُعُ ، السَّاعَةُ السَّادِسَةُ وَالنِّصْفُ ، أَكْتُبُ",
     "latin": "as-saa'atus saadisatu wan-nishfu",
@@ -603,7 +603,7 @@
     ],
     "answer": "السَّاعَةُ السَّادِسَةُ وَالنِّصْفُ",
     "hint": "Dibaca: as-saa'atus saadisatu wan-nishfu.",
-    "explanation": "Jam enam lewat setengah dalam bahasa Arab: السَّاعَةُ السَّادِسَةُ وَالنِّصْفُ (as-saa'atus saadisatu wan-nishfu).",
+    "explanation": "Jam enam lewat tiga puluh menit dalam bahasa Arab: السَّاعَةُ السَّادِسَةُ وَالنِّصْفُ (as-saa'atus saadisatu wan-nishfu).",
     "difficulty": 2
   },
   {
@@ -612,7 +612,7 @@
     "cp_ref": "9941/2025:arb-C-komponen",
     "type": "mcq",
     "prompt": "Apa arti tulisan Arab ini: كَمِ السَّاعَةُ الْآنَ؟",
-    "audio_text": "Apa arti tulisan Arab ini: كَمِ السَّاعَةُ الْآنَ؟. Pilih: Pagi hari, Aku pergi ke madrasah, Jam berapa sekarang?, atau Aku tidur.",
+    "audio_text": "Apa arti tulisan Arab ini: كَمِ السَّاعَةُ الْآنَ؟ Pilih: Pagi hari, Aku pergi ke madrasah, Jam berapa sekarang?, atau Aku tidur.",
     "audio_lang": "ar",
     "audio_ar": "كَمِ السَّاعَةُ الْآنَ؟",
     "latin": "kamis saa'atul aana",
@@ -624,7 +624,7 @@
     ],
     "answer": "Jam berapa sekarang?",
     "hint": "Bacalah: kamis saa'atul aana.",
-    "explanation": "كَمِ السَّاعَةُ الْآنَ؟ (kamis saa'atul aana) artinya Jam berapa sekarang?.",
+    "explanation": "كَمِ السَّاعَةُ الْآنَ؟ (kamis saa'atul aana) artinya \"Jam berapa sekarang?\".",
     "difficulty": 1
   }
 ]

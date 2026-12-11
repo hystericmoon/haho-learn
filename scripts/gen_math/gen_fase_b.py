@@ -8,12 +8,16 @@ same restricted namespace the verifier uses and must equal the answer.
 """
 import json
 import random
+import sys
 from decimal import Decimal
 from fractions import Fraction
 from math import gcd
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2] / "app/src/main/assets/content/matematika"
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from speech import say  # noqa: E402
+
 CP = "046/H/KR/2025"
 SEED = 20261210
 
@@ -140,7 +144,7 @@ class Topic:
                 it["options"] = opts
             else:
                 it["options"] = []
-        it.update({"prompt": spec["p"], "audio_text": spec.get("audio", spec["p"]),
+        it.update({"prompt": spec["p"], "audio_text": say(spec.get("audio") or spec["p"]),
                    "answer": ans, "hint": spec["hint"], "explanation": spec["ex"],
                    "difficulty": diff})
         if "visual" in spec: it["visual"] = spec["visual"]
@@ -252,7 +256,7 @@ def b05_round(r, d):
         p=f"Bulatkan {fi(n)} ke {word} terdekat. Hasilnya ...",
         expr=f"round_to({n}, {unit})", dis=dis,
         hint=f"Lihat angka di sebelah kanan tempat {word}. Jika 5 atau lebih, naik.",
-        ex=f"{fi(n)} berada di antara {fi(lo)} dan {fi(hi)}. Yang terdekat adalah {fi(v)}.")
+        ex=f"Bilangan {fi(n)} berada di antara {fi(lo)} dan {fi(hi)}. Yang terdekat adalah {fi(v)}.")
 
 def b05_story_round(r, d):
     n = r.randint(1000, 9999)
@@ -266,7 +270,7 @@ def b05_story_round(r, d):
     return dict(kind="num", fmt="int", val=v, p=ctx[0],
         expr=f"round_to({n}, {unit})", dis=[lo, lo + unit, n // 10 * 10, round_to(n, 10)],
         hint="Bulatkan: angka kanan 5 atau lebih, naik. Kurang dari 5, turun.",
-        ex=f"{fi(n)} dibulatkan menjadi {fi(v)}.")
+        ex=f"Bilangan {fi(n)} dibulatkan menjadi {fi(v)}.")
 
 def b05_plus(r, d):
     n = r.randint(1100, 8900)
@@ -337,7 +341,7 @@ def b06_story(r, d):
     ctx = r.choice([("roti", "potong", "memakan"), ("kue lapis", "potong", "memakan"), ("semangka", "bagian", "membawa pulang"), ("sawah", "petak", "menanami padi pada")])
     obj, unit, verb = ctx
     if obj == "sawah":
-        p = f"Sawah Pak {nm} dibagi menjadi {den} petak sama besar. {n} petak ditanami padi. Pecahan petak yang ditanami padi adalah ..."
+        p = f"Sawah Pak {nm} dibagi menjadi {den} petak sama besar. Sebanyak {n} petak ditanami padi. Pecahan petak yang ditanami padi adalah ..."
     else:
         p = f"{obj.capitalize()} dipotong menjadi {den} {unit} sama besar. {nm} {verb} {n} {unit}. Pecahan {obj} yang diambil {nm} adalah ..."
     return dict(kind="num", fmt="frac", val=f, p=p, expr=FE(f),
@@ -357,7 +361,7 @@ def b06_compare(r, d):
         expr=f"{'max' if big else 'min'}({FE(fa)}, {FE(fb)})",
         dis=[min(fa, fb) if big else max(fa, fb), Fraction(1, den), Fraction(den - 1, den) if den - 1 not in (a, b) else Fraction(1, den + 1)],
         hint="Jika penyebut sama, bandingkan pembilangnya.",
-        ex=f"Penyebut sama, jadi pembilang yang menentukan. {a} dan {b}: {'besar' if big else 'kecil'}-nya {f.numerator}.")
+        ex=f"Penyebut sama, jadi pembilang yang menentukan. Bandingkan {a} dan {b}: yang lebih {'besar' if big else 'kecil'} adalah {f.numerator}.")
 
 def b06_rest(r, d):
     den = r.choice([4, 5, 6, 8, 10])
@@ -395,7 +399,7 @@ def b06_of_number(r, d):
     v = whole // den * num
     obj = r.choice([("butir telur", "Ibu membeli"), ("buah mangga", "Pak Joko memetik"), ("ikat sayur", "Bu Tika menjual"), ("kelereng", "Dani memiliki")])
     return dict(kind="num", fmt="int", val=v, type="input",
-        p=f"{obj[1]} {whole} {obj[0]}. {num}/{den} bagian di antaranya diberikan kepada tetangga. Berapa banyak yang diberikan?",
+        p=f"{obj[1]} {whole} {obj[0]}. Sebanyak {num}/{den} bagian di antaranya diberikan kepada tetangga. Berapa banyak yang diberikan?",
         expr=f"{whole} // {den} * {num}", dis=[whole // den, whole - v, whole * num // 1 if whole*num < 1000 else whole + num, v + num],
         hint=f"Bagi {whole} dengan {den}, lalu kalikan dengan {num}.",
         ex=f"{whole} : {den} = {whole//den}. {whole//den} x {num} = {v}.")
@@ -523,7 +527,7 @@ U02 = [u02_kg_to_g, u02_g_to_kg, u02_m_to_cm, u02_cm_to_m, u02_total_g, u02_diff
 # kelas 3: mat-B-data-02 Piktogram & diagram batang
 # =====================================================================
 LABELS = [["Apel", "Jeruk", "Mangga", "Pisang"], ["Sapi", "Kambing", "Ayam", "Bebek"],
-          ["Padi", "Jagung", "Kedelai", "Singkong"], ["Sen", "Sel", "Rab", "Kam"],
+          ["Padi", "Jagung", "Kedelai", "Singkong"], ["Senin", "Selasa", "Rabu", "Kamis"],
           ["Bola", "Layangan", "Congklak", "Gasing"], ["Roti", "Nasi", "Bakso", "Soto"]]
 UNITS = ["buah", "ekor", "karung", "buku", "mainan", "porsi"]
 
@@ -668,7 +672,7 @@ def b07_compare(r, d):
         expr=f"{'max' if big else 'min'}({DE(da)}, {DE(db)})",
         dis=[other, Decimal(str(int(da * 100))) / Decimal(1000) if False else da + db, (da + Decimal("0.1")) if (da + Decimal("0.1")) not in (da, db) else da + Decimal("0.2"), (db * 10) if db * 10 < 100 else db / 10],
         hint="Samakan jumlah angka di belakang koma, lalu bandingkan.",
-        ex=f"{fdec(da)} dan {fdec(db)}: yang lebih {'besar' if big else 'kecil'} adalah {fdec(f)}.")
+        ex=f"Bandingkan {fdec(da)} dan {fdec(db)}: yang lebih {'besar' if big else 'kecil'} adalah {fdec(f)}.")
 
 def b07_order(r, d):
     if d == 1:

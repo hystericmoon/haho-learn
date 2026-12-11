@@ -5,7 +5,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "mcq",
     "prompt": "Diagram batang menunjukkan kegiatan kesukaan murid kelas 6. Berapa murid yang memilih menggambar?",
-    "audio_text": "Diagram batang menunjukkan kegiatan kesukaan murid kelas 6. Berapa murid yang memilih menggambar?",
+    "audio_text": "Diagram batang menunjukkan kegiatan kesukaan murid kelas enam. Berapa murid yang memilih menggambar?",
     "options": [
       "3",
       "5",
@@ -42,7 +42,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "input",
     "prompt": "Diagram batang menunjukkan kegiatan kesukaan murid kelas 6. Berapa murid yang memilih menari?",
-    "audio_text": "Diagram batang menunjukkan kegiatan kesukaan murid kelas 6. Berapa murid yang memilih menari?",
+    "audio_text": "Diagram batang menunjukkan kegiatan kesukaan murid kelas enam. Berapa murid yang memilih menari?",
     "options": [],
     "answer": "5",
     "hint": "Lihat tinggi batang untuk pilihan itu.",
@@ -74,7 +74,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "input",
     "prompt": "Diagram batang menunjukkan hewan peliharaan murid kelas 6. Berapa murid yang memilih kambing?",
-    "audio_text": "Diagram batang menunjukkan hewan peliharaan murid kelas 6. Berapa murid yang memilih kambing?",
+    "audio_text": "Diagram batang menunjukkan hewan peliharaan murid kelas enam. Berapa murid yang memilih kambing?",
     "options": [],
     "answer": "20",
     "hint": "Lihat tinggi batang untuk pilihan itu.",
@@ -106,7 +106,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "input",
     "prompt": "Diagram batang menunjukkan kegiatan kesukaan murid kelas 6. Banyak murid pada pilihan tersedikit adalah ...",
-    "audio_text": "Diagram batang menunjukkan kegiatan kesukaan murid kelas 6. Banyak murid pada pilihan tersedikit adalah berapa",
+    "audio_text": "Diagram batang menunjukkan kegiatan kesukaan murid kelas enam. Banyak murid pada pilihan tersedikit adalah titik-titik",
     "options": [],
     "answer": "5",
     "hint": "Cari batang yang paling pendek.",
@@ -138,7 +138,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "mcq",
     "prompt": "Diagram batang menunjukkan jajanan kesukaan murid kelas 6. Banyak murid pada pilihan tersedikit adalah ...",
-    "audio_text": "Diagram batang menunjukkan jajanan kesukaan murid kelas 6. Banyak murid pada pilihan tersedikit adalah berapa",
+    "audio_text": "Diagram batang menunjukkan jajanan kesukaan murid kelas enam. Banyak murid pada pilihan tersedikit adalah titik-titik",
     "options": [
       "52",
       "5",
@@ -175,7 +175,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "mcq",
     "prompt": "Diagram batang menunjukkan hewan peliharaan murid kelas 6. Banyak murid pada pilihan tersedikit adalah ...",
-    "audio_text": "Diagram batang menunjukkan hewan peliharaan murid kelas 6. Banyak murid pada pilihan tersedikit adalah berapa",
+    "audio_text": "Diagram batang menunjukkan hewan peliharaan murid kelas enam. Banyak murid pada pilihan tersedikit adalah titik-titik",
     "options": [
       "8",
       "9",
@@ -212,7 +212,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "mcq",
     "prompt": "Diagram batang menunjukkan hewan peliharaan murid kelas 6. Berapa jumlah seluruh murid yang disurvei?",
-    "audio_text": "Diagram batang menunjukkan hewan peliharaan murid kelas 6. Berapa jumlah seluruh murid yang disurvei?",
+    "audio_text": "Diagram batang menunjukkan hewan peliharaan murid kelas enam. Berapa jumlah seluruh murid yang disurvei?",
     "options": [
       "35",
       "50",
@@ -249,7 +249,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "mcq",
     "prompt": "Diagram batang menunjukkan kegiatan kesukaan murid kelas 6. Berapa jumlah seluruh murid yang disurvei?",
-    "audio_text": "Diagram batang menunjukkan kegiatan kesukaan murid kelas 6. Berapa jumlah seluruh murid yang disurvei?",
+    "audio_text": "Diagram batang menunjukkan kegiatan kesukaan murid kelas enam. Berapa jumlah seluruh murid yang disurvei?",
     "options": [
       "42",
       "32",
@@ -286,7 +286,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "mcq",
     "prompt": "Tabel hasil survei buah kesukaan murid: Mangga 35 orang, Salak 8 orang, Apel 24 orang. Berapa jumlah murid yang disurvei?",
-    "audio_text": "Tabel hasil survei buah kesukaan murid: Mangga 35 orang, Salak 8 orang, Apel 24 orang. Berapa jumlah murid yang disurvei?",
+    "audio_text": "Tabel hasil survei buah kesukaan murid: Mangga tiga puluh lima orang, Salak delapan orang, Apel dua puluh empat orang. Berapa jumlah murid yang disurvei?",
     "options": [
       "35",
       "67",
@@ -308,7 +308,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "mcq",
     "prompt": "Tabel hasil survei hewan peliharaan murid: Kelinci 37 orang, Kucing 7 orang, Burung 27 orang. Berapa jumlah murid yang disurvei?",
-    "audio_text": "Tabel hasil survei hewan peliharaan murid: Kelinci 37 orang, Kucing 7 orang, Burung 27 orang. Berapa jumlah murid yang disurvei?",
+    "audio_text": "Tabel hasil survei hewan peliharaan murid: Kelinci tiga puluh tujuh orang, Kucing tujuh orang, Burung dua puluh tujuh orang. Berapa jumlah murid yang disurvei?",
     "options": [
       "71",
       "81",
@@ -330,7 +330,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "mcq",
     "prompt": "Tabel hasil survei olahraga kesukaan murid: Bulu tangkis 21 orang, Basket 23 orang, Voli 35 orang. Berapa jumlah murid yang disurvei?",
-    "audio_text": "Tabel hasil survei olahraga kesukaan murid: Bulu tangkis 21 orang, Basket 23 orang, Voli 35 orang. Berapa jumlah murid yang disurvei?",
+    "audio_text": "Tabel hasil survei olahraga kesukaan murid: Bulu tangkis dua puluh satu orang, Basket dua puluh tiga orang, Voli tiga puluh lima orang. Berapa jumlah murid yang disurvei?",
     "options": [
       "89",
       "79",
@@ -352,7 +352,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "mcq",
     "prompt": "Tabel hasil survei kegiatan kesukaan murid: Bermain musik 24 orang, Berkebun 21 orang, Menari 30 orang. Berapa selisih peminat bermain musik dan berkebun?",
-    "audio_text": "Tabel hasil survei kegiatan kesukaan murid: Bermain musik 24 orang, Berkebun 21 orang, Menari 30 orang. Berapa selisih peminat bermain musik dan berkebun?",
+    "audio_text": "Tabel hasil survei kegiatan kesukaan murid: Bermain musik dua puluh empat orang, Berkebun dua puluh satu orang, Menari tiga puluh orang. Berapa selisih peminat bermain musik dan berkebun?",
     "options": [
       "3",
       "45",
@@ -374,7 +374,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "mcq",
     "prompt": "Tabel hasil survei kegiatan kesukaan murid: Membaca 43 orang, Menggambar 32 orang, Menari 26 orang. Berapa selisih peminat membaca dan menggambar?",
-    "audio_text": "Tabel hasil survei kegiatan kesukaan murid: Membaca 43 orang, Menggambar 32 orang, Menari 26 orang. Berapa selisih peminat membaca dan menggambar?",
+    "audio_text": "Tabel hasil survei kegiatan kesukaan murid: Membaca empat puluh tiga orang, Menggambar tiga puluh dua orang, Menari dua puluh enam orang. Berapa selisih peminat membaca dan menggambar?",
     "options": [
       "75",
       "11",
@@ -396,7 +396,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "mcq",
     "prompt": "Tabel hasil survei kegiatan kesukaan murid: Berkebun 21 orang, Membaca 37 orang, Menari 35 orang. Berapa selisih peminat berkebun dan membaca?",
-    "audio_text": "Tabel hasil survei kegiatan kesukaan murid: Berkebun 21 orang, Membaca 37 orang, Menari 35 orang. Berapa selisih peminat berkebun dan membaca?",
+    "audio_text": "Tabel hasil survei kegiatan kesukaan murid: Berkebun dua puluh satu orang, Membaca tiga puluh tujuh orang, Menari tiga puluh lima orang. Berapa selisih peminat berkebun dan membaca?",
     "options": [
       "58",
       "26",
@@ -418,7 +418,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "mcq",
     "prompt": "Tabel hasil survei olahraga kesukaan murid: Bulu tangkis 39 orang, Voli 22 orang, Sepak bola 27 orang. Berapa selisih peminat bulu tangkis dan voli?",
-    "audio_text": "Tabel hasil survei olahraga kesukaan murid: Bulu tangkis 39 orang, Voli 22 orang, Sepak bola 27 orang. Berapa selisih peminat bulu tangkis dan voli?",
+    "audio_text": "Tabel hasil survei olahraga kesukaan murid: Bulu tangkis tiga puluh sembilan orang, Voli dua puluh dua orang, Sepak bola dua puluh tujuh orang. Berapa selisih peminat bulu tangkis dan voli?",
     "options": [
       "17",
       "12",
@@ -440,7 +440,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "mcq",
     "prompt": "Diagram batang menunjukkan jajanan kesukaan murid kelas 6. Selisih antara pilihan terbanyak dan tersedikit adalah ...",
-    "audio_text": "Diagram batang menunjukkan jajanan kesukaan murid kelas 6. Selisih antara pilihan terbanyak dan tersedikit adalah berapa",
+    "audio_text": "Diagram batang menunjukkan jajanan kesukaan murid kelas enam. Selisih antara pilihan terbanyak dan tersedikit adalah titik-titik",
     "options": [
       "13",
       "3",
@@ -477,7 +477,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "input",
     "prompt": "Diagram batang menunjukkan kegiatan kesukaan murid kelas 6. Selisih antara pilihan terbanyak dan tersedikit adalah ...",
-    "audio_text": "Diagram batang menunjukkan kegiatan kesukaan murid kelas 6. Selisih antara pilihan terbanyak dan tersedikit adalah berapa",
+    "audio_text": "Diagram batang menunjukkan kegiatan kesukaan murid kelas enam. Selisih antara pilihan terbanyak dan tersedikit adalah titik-titik",
     "options": [],
     "answer": "5",
     "hint": "Kurangkan batang tertinggi dengan batang terpendek.",
@@ -509,7 +509,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "input",
     "prompt": "Diagram batang menunjukkan buah kesukaan murid kelas 6. Selisih antara pilihan terbanyak dan tersedikit adalah ...",
-    "audio_text": "Diagram batang menunjukkan buah kesukaan murid kelas 6. Selisih antara pilihan terbanyak dan tersedikit adalah berapa",
+    "audio_text": "Diagram batang menunjukkan buah kesukaan murid kelas enam. Selisih antara pilihan terbanyak dan tersedikit adalah titik-titik",
     "options": [],
     "answer": "11",
     "hint": "Kurangkan batang tertinggi dengan batang terpendek.",
@@ -541,7 +541,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "mcq",
     "prompt": "Diagram batang menunjukkan kegiatan kesukaan murid kelas 6. Rata-rata murid tiap pilihan adalah ...",
-    "audio_text": "Diagram batang menunjukkan kegiatan kesukaan murid kelas 6. Rata-rata murid tiap pilihan adalah berapa",
+    "audio_text": "Diagram batang menunjukkan kegiatan kesukaan murid kelas enam. Rata-rata murid tiap pilihan adalah titik-titik",
     "options": [
       "17",
       "11",
@@ -578,7 +578,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "mcq",
     "prompt": "Diagram batang menunjukkan hewan peliharaan murid kelas 6. Rata-rata murid tiap pilihan adalah ...",
-    "audio_text": "Diagram batang menunjukkan hewan peliharaan murid kelas 6. Rata-rata murid tiap pilihan adalah berapa",
+    "audio_text": "Diagram batang menunjukkan hewan peliharaan murid kelas enam. Rata-rata murid tiap pilihan adalah titik-titik",
     "options": [
       "6",
       "15",
@@ -615,7 +615,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "input",
     "prompt": "Diagram batang menunjukkan jajanan kesukaan murid kelas 6. Rata-rata murid tiap pilihan adalah ...",
-    "audio_text": "Diagram batang menunjukkan jajanan kesukaan murid kelas 6. Rata-rata murid tiap pilihan adalah berapa",
+    "audio_text": "Diagram batang menunjukkan jajanan kesukaan murid kelas enam. Rata-rata murid tiap pilihan adalah titik-titik",
     "options": [],
     "answer": "10",
     "hint": "Rata-rata = jumlah semua nilai dibagi banyak pilihan.",
@@ -647,7 +647,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "mcq",
     "prompt": "Diagram garis menunjukkan harga cabai per kg (ribu rupiah): Senin = 39, Selasa = 41, Rabu = 36, Kamis = 65, Jumat = 49. Berapa jumlah seluruh nilai dalam diagram?",
-    "audio_text": "Diagram garis menunjukkan harga cabai per kg (ribu rupiah): Senin sama dengan 39, Selasa sama dengan 41, Rabu sama dengan 36, Kamis sama dengan 65, Jumat sama dengan 49. Berapa jumlah seluruh nilai dalam diagram?",
+    "audio_text": "Diagram garis menunjukkan harga cabai per kg (ribu rupiah): Senin sama dengan tiga puluh sembilan, Selasa sama dengan empat puluh satu, Rabu sama dengan tiga puluh enam, Kamis sama dengan enam puluh lima, Jumat sama dengan empat puluh sembilan. Berapa jumlah seluruh nilai dalam diagram?",
     "options": [
       "325",
       "240",
@@ -669,7 +669,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "mcq",
     "prompt": "Diagram garis menunjukkan hasil panen kopi (kg): Januari = 258, Februari = 270, Maret = 183, April = 284, Mei = 294. Berapa selisih nilai pada Januari dan Mei?",
-    "audio_text": "Diagram garis menunjukkan hasil panen kopi (kg): Januari sama dengan 258, Februari sama dengan 270, Maret sama dengan 183, April sama dengan 284, Mei sama dengan 294. Berapa selisih nilai pada Januari dan Mei?",
+    "audio_text": "Diagram garis menunjukkan hasil panen kopi (kg): Januari sama dengan dua ratus lima puluh delapan, Februari sama dengan dua ratus tujuh puluh, Maret sama dengan seratus delapan puluh tiga, April sama dengan dua ratus delapan puluh empat, Mei sama dengan dua ratus sembilan puluh empat. Berapa selisih nilai pada Januari dan Mei?",
     "options": [
       "36",
       "552",
@@ -691,7 +691,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "mcq",
     "prompt": "Diagram garis menunjukkan harga cabai per kg (ribu rupiah): Senin = 54, Selasa = 77, Rabu = 36, Kamis = 66, Jumat = 63. Berapa selisih nilai tertinggi dan terendah?",
-    "audio_text": "Diagram garis menunjukkan harga cabai per kg (ribu rupiah): Senin sama dengan 54, Selasa sama dengan 77, Rabu sama dengan 36, Kamis sama dengan 66, Jumat sama dengan 63. Berapa selisih nilai tertinggi dan terendah?",
+    "audio_text": "Diagram garis menunjukkan harga cabai per kg (ribu rupiah): Senin sama dengan lima puluh empat, Selasa sama dengan tujuh puluh tujuh, Rabu sama dengan tiga puluh enam, Kamis sama dengan enam puluh enam, Jumat sama dengan enam puluh tiga. Berapa selisih nilai tertinggi dan terendah?",
     "options": [
       "41",
       "77",
@@ -713,7 +713,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "input",
     "prompt": "Diagram garis menunjukkan harga cabai per kg (ribu rupiah): Senin = 29, Selasa = 33, Rabu = 63, Kamis = 57, Jumat = 53. Berapa jumlah seluruh nilai dalam diagram?",
-    "audio_text": "Diagram garis menunjukkan harga cabai per kg (ribu rupiah): Senin sama dengan 29, Selasa sama dengan 33, Rabu sama dengan 63, Kamis sama dengan 57, Jumat sama dengan 53. Berapa jumlah seluruh nilai dalam diagram?",
+    "audio_text": "Diagram garis menunjukkan harga cabai per kg (ribu rupiah): Senin sama dengan dua puluh sembilan, Selasa sama dengan tiga puluh tiga, Rabu sama dengan enam puluh tiga, Kamis sama dengan lima puluh tujuh, Jumat sama dengan lima puluh tiga. Berapa jumlah seluruh nilai dalam diagram?",
     "options": [],
     "answer": "235",
     "hint": "Jumlahkan kelima nilai.",
@@ -730,7 +730,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "mcq",
     "prompt": "Diagram garis menunjukkan hasil panen kopi (kg): Januari = 240, Februari = 183, Maret = 281, April = 200, Mei = 190. Berapa selisih nilai tertinggi dan terendah?",
-    "audio_text": "Diagram garis menunjukkan hasil panen kopi (kg): Januari sama dengan 240, Februari sama dengan 183, Maret sama dengan 281, April sama dengan 200, Mei sama dengan 190. Berapa selisih nilai tertinggi dan terendah?",
+    "audio_text": "Diagram garis menunjukkan hasil panen kopi (kg): Januari sama dengan dua ratus empat puluh, Februari sama dengan seratus delapan puluh tiga, Maret sama dengan dua ratus delapan puluh satu, April sama dengan dua ratus, Mei sama dengan seratus sembilan puluh. Berapa selisih nilai tertinggi dan terendah?",
     "options": [
       "281",
       "183",
@@ -752,7 +752,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "order",
     "prompt": "Data jumlah pengunjung pasar pada 5 hari: 96, 431, 423, 430, 205. Urutkan dari yang terkecil ke terbesar!",
-    "audio_text": "Data jumlah pengunjung pasar pada 5 hari: 96, 431, 423, 430, 205. Urutkan dari yang terkecil ke terbesar!",
+    "audio_text": "Data jumlah pengunjung pasar pada lima hari: sembilan puluh enam, empat ratus tiga puluh satu, empat ratus dua puluh tiga, empat ratus tiga puluh, dua ratus lima. Urutkan dari yang terkecil ke terbesar!",
     "options": [
       "430",
       "96",
@@ -775,7 +775,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "order",
     "prompt": "Data jumlah pengunjung pasar pada 4 hari: 404, 221, 13, 152. Urutkan dari yang terbesar ke terkecil!",
-    "audio_text": "Data jumlah pengunjung pasar pada 4 hari: 404, 221, 13, 152. Urutkan dari yang terbesar ke terkecil!",
+    "audio_text": "Data jumlah pengunjung pasar pada empat hari: empat ratus empat, dua ratus dua puluh satu, tiga belas, seratus lima puluh dua. Urutkan dari yang terbesar ke terkecil!",
     "options": [
       "404",
       "13",
@@ -796,8 +796,8 @@
     "skill_id": "mat-C-data-02-s1",
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "order",
-    "prompt": "Data jumlah siswa tiap sekolah pada 4 hari: 417, 272, 422, 418. Urutkan dari yang terkecil ke terbesar!",
-    "audio_text": "Data jumlah siswa tiap sekolah pada 4 hari: 417, 272, 422, 418. Urutkan dari yang terkecil ke terbesar!",
+    "prompt": "Data jumlah siswa dari 4 sekolah: 417, 272, 422, 418. Urutkan dari yang terkecil ke terbesar!",
+    "audio_text": "Data jumlah siswa dari empat sekolah: empat ratus tujuh belas, dua ratus tujuh puluh dua, empat ratus dua puluh dua, empat ratus delapan belas. Urutkan dari yang terkecil ke terbesar!",
     "options": [
       "422",
       "418",
@@ -818,8 +818,8 @@
     "skill_id": "mat-C-data-02-s1",
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "order",
-    "prompt": "Data jumlah siswa tiap sekolah pada 5 hari: 216, 87, 178, 229, 473. Urutkan dari yang terkecil ke terbesar!",
-    "audio_text": "Data jumlah siswa tiap sekolah pada 5 hari: 216, 87, 178, 229, 473. Urutkan dari yang terkecil ke terbesar!",
+    "prompt": "Data jumlah siswa dari 5 sekolah: 216, 87, 178, 229, 473. Urutkan dari yang terkecil ke terbesar!",
+    "audio_text": "Data jumlah siswa dari lima sekolah: dua ratus enam belas, delapan puluh tujuh, seratus tujuh puluh delapan, dua ratus dua puluh sembilan, empat ratus tujuh puluh tiga. Urutkan dari yang terkecil ke terbesar!",
     "options": [
       "229",
       "87",
@@ -842,7 +842,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "mcq",
     "prompt": "Koperasi sekolah menjual kue seharga Rp4.000 per buah. Tabel penjualan: Senin 27 buah, Selasa 45 buah, Rabu 24 buah, Kamis 41 buah, Jumat 48 buah. Berapa uang yang diterima koperasi selama lima hari?",
-    "audio_text": "Koperasi sekolah menjual kue seharga 4.000 rupiah per buah. Tabel penjualan: Senin 27 buah, Selasa 45 buah, Rabu 24 buah, Kamis 41 buah, Jumat 48 buah. Berapa uang yang diterima koperasi selama lima hari?",
+    "audio_text": "Koperasi sekolah menjual kue seharga empat ribu rupiah per buah. Tabel penjualan: Senin dua puluh tujuh buah, Selasa empat puluh lima buah, Rabu dua puluh empat buah, Kamis empat puluh satu buah, Jumat empat puluh delapan buah. Berapa uang yang diterima koperasi selama lima hari?",
     "options": [
       "Rp848.000",
       "Rp644.000",
@@ -864,7 +864,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "mcq",
     "prompt": "Koperasi sekolah menjual penghapus seharga Rp5.000 per buah. Tabel penjualan: Senin 34 buah, Selasa 50 buah, Rabu 13 buah, Kamis 25 buah, Jumat 40 buah. Berapa uang yang diterima koperasi selama lima hari?",
-    "audio_text": "Koperasi sekolah menjual penghapus seharga 5.000 rupiah per buah. Tabel penjualan: Senin 34 buah, Selasa 50 buah, Rabu 13 buah, Kamis 25 buah, Jumat 40 buah. Berapa uang yang diterima koperasi selama lima hari?",
+    "audio_text": "Koperasi sekolah menjual penghapus seharga lima ribu rupiah per buah. Tabel penjualan: Senin tiga puluh empat buah, Selasa lima puluh buah, Rabu tiga belas buah, Kamis dua puluh lima buah, Jumat empat puluh buah. Berapa uang yang diterima koperasi selama lima hari?",
     "options": [
       "Rp745.000",
       "Rp980.000",
@@ -886,7 +886,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "mcq",
     "prompt": "Koperasi sekolah menjual pensil seharga Rp3.000 per buah. Tabel penjualan: Senin 17 buah, Selasa 17 buah, Rabu 56 buah, Kamis 21 buah, Jumat 10 buah. Berapa uang yang diterima koperasi selama lima hari?",
-    "audio_text": "Koperasi sekolah menjual pensil seharga 3.000 rupiah per buah. Tabel penjualan: Senin 17 buah, Selasa 17 buah, Rabu 56 buah, Kamis 21 buah, Jumat 10 buah. Berapa uang yang diterima koperasi selama lima hari?",
+    "audio_text": "Koperasi sekolah menjual pensil seharga tiga ribu rupiah per buah. Tabel penjualan: Senin tujuh belas buah, Selasa tujuh belas buah, Rabu lima puluh enam buah, Kamis dua puluh satu buah, Jumat sepuluh buah. Berapa uang yang diterima koperasi selama lima hari?",
     "options": [
       "Rp366.000",
       "Rp363.000",
@@ -908,7 +908,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "mcq",
     "prompt": "Koperasi sekolah menjual pensil seharga Rp3.000 per buah. Tabel penjualan: Senin 48 buah, Selasa 33 buah, Rabu 19 buah, Kamis 45 buah, Jumat 51 buah. Berapa uang yang diterima koperasi selama lima hari?",
-    "audio_text": "Koperasi sekolah menjual pensil seharga 3.000 rupiah per buah. Tabel penjualan: Senin 48 buah, Selasa 33 buah, Rabu 19 buah, Kamis 45 buah, Jumat 51 buah. Berapa uang yang diterima koperasi selama lima hari?",
+    "audio_text": "Koperasi sekolah menjual pensil seharga tiga ribu rupiah per buah. Tabel penjualan: Senin empat puluh delapan buah, Selasa tiga puluh tiga buah, Rabu sembilan belas buah, Kamis empat puluh lima buah, Jumat lima puluh satu buah. Berapa uang yang diterima koperasi selama lima hari?",
     "options": [
       "Rp58.800",
       "Rp588.000",
@@ -930,7 +930,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "mcq",
     "prompt": "Koperasi sekolah menjual kue seharga Rp3.500 per buah. Tabel penjualan: Senin 42 buah, Selasa 42 buah, Rabu 14 buah, Kamis 18 buah, Jumat 38 buah. Berapa uang yang diterima koperasi selama lima hari?",
-    "audio_text": "Koperasi sekolah menjual kue seharga 3.500 rupiah per buah. Tabel penjualan: Senin 42 buah, Selasa 42 buah, Rabu 14 buah, Kamis 18 buah, Jumat 38 buah. Berapa uang yang diterima koperasi selama lima hari?",
+    "audio_text": "Koperasi sekolah menjual kue seharga tiga ribu lima ratus rupiah per buah. Tabel penjualan: Senin empat puluh dua buah, Selasa empat puluh dua buah, Rabu empat belas buah, Kamis delapan belas buah, Jumat tiga puluh delapan buah. Berapa uang yang diterima koperasi selama lima hari?",
     "options": [
       "Rp539.000",
       "Rp53.900",
@@ -952,7 +952,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "mcq",
     "prompt": "Koperasi sekolah menjual buku tulis seharga Rp4.000 per buah. Tabel penjualan: Senin 28 buah, Selasa 45 buah, Rabu 28 buah, Kamis 48 buah, Jumat 30 buah. Berapa uang yang diterima koperasi selama lima hari?",
-    "audio_text": "Koperasi sekolah menjual buku tulis seharga 4.000 rupiah per buah. Tabel penjualan: Senin 28 buah, Selasa 45 buah, Rabu 28 buah, Kamis 48 buah, Jumat 30 buah. Berapa uang yang diterima koperasi selama lima hari?",
+    "audio_text": "Koperasi sekolah menjual buku tulis seharga empat ribu rupiah per buah. Tabel penjualan: Senin dua puluh delapan buah, Selasa empat puluh lima buah, Rabu dua puluh delapan buah, Kamis empat puluh delapan buah, Jumat tiga puluh buah. Berapa uang yang diterima koperasi selama lima hari?",
     "options": [
       "Rp71.600",
       "Rp716.000",
@@ -974,7 +974,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "mcq",
     "prompt": "Diagram batang menunjukkan buah kesukaan dari 20 murid. Berapa persen murid yang memilih jeruk?",
-    "audio_text": "Diagram batang menunjukkan buah kesukaan dari 20 murid. Berapa persen murid yang memilih jeruk?",
+    "audio_text": "Diagram batang menunjukkan buah kesukaan dari dua puluh murid. Berapa persen murid yang memilih jeruk?",
     "options": [
       "20%",
       "90%",
@@ -1011,7 +1011,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "mcq",
     "prompt": "Diagram batang menunjukkan olahraga kesukaan dari 50 murid. Berapa persen murid yang memilih sepak bola?",
-    "audio_text": "Diagram batang menunjukkan olahraga kesukaan dari 50 murid. Berapa persen murid yang memilih sepak bola?",
+    "audio_text": "Diagram batang menunjukkan olahraga kesukaan dari lima puluh murid. Berapa persen murid yang memilih sepak bola?",
     "options": [
       "56%",
       "22%",
@@ -1048,7 +1048,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "mcq",
     "prompt": "Diagram batang menunjukkan olahraga kesukaan dari 20 murid. Berapa persen murid yang memilih renang?",
-    "audio_text": "Diagram batang menunjukkan olahraga kesukaan dari 20 murid. Berapa persen murid yang memilih renang?",
+    "audio_text": "Diagram batang menunjukkan olahraga kesukaan dari dua puluh murid. Berapa persen murid yang memilih renang?",
     "options": [
       "80%",
       "30%",
@@ -1085,7 +1085,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-data",
     "type": "mcq",
     "prompt": "Diagram batang menunjukkan jajanan kesukaan dari 50 murid. Berapa persen murid yang memilih pempek?",
-    "audio_text": "Diagram batang menunjukkan jajanan kesukaan dari 50 murid. Berapa persen murid yang memilih pempek?",
+    "audio_text": "Diagram batang menunjukkan jajanan kesukaan dari lima puluh murid. Berapa persen murid yang memilih pempek?",
     "options": [
       "64%",
       "18%",

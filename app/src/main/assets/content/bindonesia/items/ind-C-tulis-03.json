@@ -4,8 +4,8 @@
     "skill_id": "ind-C-tulis-03-s1",
     "cp_ref": "046/H/KR/2025:ind-C-menulis",
     "type": "mcq",
-    "prompt": "Kalimat \"Ayah membaca koran, dan Ibu memasak di dapur.\" termasuk kalimat majemuk ...",
-    "audio_text": "Kalimat Ayah membaca koran, dan Ibu memasak di dapur. termasuk kalimat majemuk titik-titik",
+    "prompt": "Kalimat \"Ayah membaca koran dan Ibu memasak di dapur.\" termasuk kalimat majemuk ...",
+    "audio_text": "Kalimat Ayah membaca koran dan Ibu memasak di dapur. termasuk kalimat majemuk titik-titik",
     "options": [
       "setara",
       "bertingkat",
@@ -68,7 +68,7 @@
     ],
     "answer": "dan",
     "hint": "Kata hubung setara tidak membuat bagian kalimat menjadi anak kalimat.",
-    "explanation": "Dan, atau, tetapi, lalu, serta sedangkan adalah kata hubung setara.",
+    "explanation": "Dan, atau, tetapi, lalu, dan sedangkan adalah kata hubung setara.",
     "difficulty": 2
   },
   {
@@ -229,7 +229,7 @@
       "Sehingga"
     ],
     "answer": "Meskipun",
-    "hint": "Budi belum pulang padahal hari malam.",
+    "hint": "Hujan lebat, tetapi Budi tetap berangkat.",
     "explanation": "Meskipun menyatakan pertentangan.",
     "difficulty": 1
   },
@@ -371,7 +371,7 @@
     ],
     "answer": "Ayah bekerja dan Ibu memasak.=setara|Ayah bekerja karena ingin menabung.=bertingkat|Ayah bekerja.=tunggal",
     "hint": "Hitung predikat dan lihat kata hubungnya.",
-    "explanation": "Dan membentuk majemuk setara, karena membentuk majemuk bertingkat.",
+    "explanation": "Kata \"dan\" membentuk kalimat majemuk setara. Kata \"karena\" membentuk kalimat majemuk bertingkat.",
     "difficulty": 1
   },
   {
@@ -482,7 +482,7 @@
       "agar=tujuan"
     ],
     "answer": "ketika=waktu|karena=sebab|agar=tujuan",
-    "hint": "Dua kejadian terjadi bersamaan.",
+    "hint": "Pikirkan maksud tiap kata.",
     "explanation": "Ketika menyatakan waktu bersamaan.",
     "difficulty": 2
   },

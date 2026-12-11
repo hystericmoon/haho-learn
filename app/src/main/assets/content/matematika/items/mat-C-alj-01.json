@@ -6,7 +6,12 @@
     "type": "mcq",
     "prompt": "Rasio banyak siswa laki-laki dan perempuan di kelas 6 adalah 12 : 16. Bentuk rasio paling sederhananya adalah ...",
     "audio_text": "Rasio dua belas banding enam belas jika disederhanakan menjadi berapa banding berapa?",
-    "options": ["3 : 4", "6 : 8", "4 : 3", "2 : 3"],
+    "options": [
+      "3 : 4",
+      "6 : 8",
+      "4 : 3",
+      "2 : 3"
+    ],
     "answer": "3 : 4",
     "hint": "Bagi kedua bilangan dengan FPB dari 12 dan 16, yaitu 4.",
     "explanation": "12 ÷ 4 = 3 dan 16 ÷ 4 = 4, sehingga rasio paling sederhana adalah 3 : 4.",
@@ -45,9 +50,14 @@
     "type": "mcq",
     "prompt": "Rasio kelereng Dimas dan Ketut adalah 2 : 5. Jika kelereng Dimas 14 butir, berapa kelereng Ketut?",
     "audio_text": "Rasio kelereng Dimas dan Ketut adalah dua banding lima. Jika kelereng Dimas empat belas butir, berapa kelereng Ketut?",
-    "options": ["35 butir", "28 butir", "25 butir", "70 butir"],
+    "options": [
+      "35 butir",
+      "28 butir",
+      "25 butir",
+      "70 butir"
+    ],
     "answer": "35 butir",
-    "hint": "2 bagian bernilai 14, jadi 1 bagian bernilai 7.",
+    "hint": "Dua bagian bernilai 14, jadi 1 bagian bernilai 7.",
     "explanation": "1 bagian = 14 ÷ 2 = 7. Kelereng Ketut = 5 × 7 = 35 butir.",
     "difficulty": 3
   },

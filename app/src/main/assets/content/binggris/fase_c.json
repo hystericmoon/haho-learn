@@ -9,7 +9,7 @@
     {
       "id": "eng-C-membaca",
       "name": "Membaca - Memirsa",
-      "cp_text": "Peserta didik memahami kata-kata yang sering digunakan sehari-hari dan memahami kata-kata baru dengan bantuan gambar/ilustrasi serta kalimat dalam konteks teks narasi dan deskripsi pendek.",
+      "cp_text": "Memahami alur informasi secara keseluruhan, gagasan utama dan informasi rinci dari beragam teks pendek atau teks multimodal tentang topik sehari-hari dan meresponnya sesuai konteks. (Understand the entire flow of information, main ideas and details from a variety of short texts or multimodal texts about everyday topics and respond in line with its context)",
       "topics": [
         {
           "id": "eng-C-01",
@@ -30,7 +30,7 @@
     {
       "id": "eng-C-menulis",
       "name": "Menulis - Mempresentasikan",
-      "cp_text": "Peserta didik mengomunikasikan ide dan pengalamannya melalui salinan tulisan dan kalimat sederhana tentang kejadian lampau (past tense), rencana masa depan (will), serta deskripsi tempat.",
+      "cp_text": "Mengomunikasikan ide dan pengalamannya melalui berbagai jenis teks tulis sederhana atau teks multimodal tentang topik sehari-hari sesuai konteks. (Communicate their ideas and experiences through various types of simple written texts or multimodal texts about everyday topics in line with its context)",
       "topics": [
         {
           "id": "eng-C-02",

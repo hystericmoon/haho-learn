@@ -434,7 +434,7 @@
     "cp_ref": "046/H/KR/2025:ind-B-menulis",
     "type": "mcq",
     "prompt": "Pilih kata baku untuk hari ke-5.",
-    "audio_text": "Pilih kata baku untuk hari ke-5.",
+    "audio_text": "Pilih kata baku untuk hari kelima.",
     "options": [
       "Jum'at",
       "Jumat",
@@ -442,7 +442,7 @@
       "Juma'at"
     ],
     "answer": "Jumat",
-    "hint": "Nama hari memakai huruf kapital.",
+    "hint": "Tulis tanpa tanda petik dan tanpa huruf a ganda.",
     "explanation": "Yang baku: Jumat.",
     "difficulty": 3
   },
@@ -452,7 +452,7 @@
     "cp_ref": "046/H/KR/2025:ind-B-menulis",
     "type": "mcq",
     "prompt": "Pilih kata baku untuk bulan ke-11.",
-    "audio_text": "Pilih kata baku untuk bulan ke-11.",
+    "audio_text": "Pilih kata baku untuk bulan kesebelas.",
     "options": [
       "Nopember",
       "Nofember",

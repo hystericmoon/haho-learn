@@ -9,7 +9,7 @@
     {
       "id": "mat-A-bilangan",
       "name": "Bilangan",
-      "cp_text": "Peserta didik menunjukkan pemahaman dan memiliki intuisi bilangan pada bilangan cacah sampai 100, termasuk nilai tempat, operasi penjumlahan dan pengurangan sampai 20, serta mengenal pecahan setengah dan seperempat.",
+      "cp_text": "Menunjukkan pemahaman dan memiliki intuisi bilangan (number sense) pada bilangan cacah sampai 100; membaca, menulis, menentukan nilai tempat, membandingkan, mengurutkan, serta melakukan komposisi (menyusun) dan dekomposisi (mengurai) bilangan; melakukan operasi penjumlahan dan pengurangan menggunakan benda-benda konkret yang banyaknya sampai 20; dan menunjukkan pemahaman pecahan sebagai bagian dari keseluruhan melalui konteks membagi sebuah benda atau kumpulan benda sama banyak (pecahan yang diperkenalkan adalah setengah dan seperempat).",
       "topics": [
         {
           "id": "mat-A-bil-01",
@@ -100,7 +100,7 @@
     {
       "id": "mat-A-aljabar",
       "name": "Aljabar",
-      "cp_text": "Peserta didik dapat mengenali, meniru, dan melanjutkan pola bukan bilangan (gambar, warna, bunyi) serta pola bilangan sederhana.",
+      "cp_text": "Menunjukan pemahaman makna simbol matematika \"=\" dalam suatu kalimat matematika yang terkait dengan penjumlahan dan pengurangan bilangan cacah sampai 20 menggunakan gambar. Contoh: Murid dapat mengenali, meniru, dan melanjutkan pola bukan bilangan (misalnya, gambar, warna, bunyi/suara).",
       "topics": [
         {
           "id": "mat-A-alj-01",
@@ -121,7 +121,7 @@
     {
       "id": "mat-A-pengukuran",
       "name": "Pengukuran",
-      "cp_text": "Peserta didik dapat membandingkan panjang dan berat benda secara langsung, membandingkan durasi waktu, serta membaca jam tepat dan setengah jam.",
+      "cp_text": "Membandingkan panjang dan berat benda secara langsung, dan membandingkan durasi waktu; mengukur dan mengestimasi panjang dan berat benda menggunakan satuan tidak baku.",
       "topics": [
         {
           "id": "mat-A-ukur-02",
@@ -156,7 +156,7 @@
     {
       "id": "mat-A-geometri",
       "name": "Geometri",
-      "cp_text": "Peserta didik dapat mengenal berbagai bangun datar (segitiga, segiempat, lingkaran) dan bangun ruang (balok, kubus, kerucut, bola) serta posisi benda.",
+      "cp_text": "Mengenal berbagai bangun datar (segitiga, segiempat, segi banyak, lingkaran) dan bangun ruang (balok, kubus, kerucut, dan bola); melakukan komposisi (penyusunan) dan dekomposisi (penguraian) suatu bangun datar (segitiga, segiempat, dan segi banyak); dan menentukan posisi benda terhadap benda lain (kanan, kiri, depan belakang, bawah, atas).",
       "topics": [
         {
           "id": "mat-A-geo-01",
@@ -191,7 +191,7 @@
     {
       "id": "mat-A-data",
       "name": "Analisis Data",
-      "cp_text": "Peserta didik dapat mengurutkan, menyortir, mengelompokkan, membandingkan, dan menyajikan data dari banyak benda dengan menggunakan turus dan piktogram paling banyak 4 kategori.",
+      "cp_text": "Mengurutkan, menyortir, mengelompokkan, membandingkan, dan menyajikan data dari banyak benda dengan menggunakan turus dan piktogram paling banyak 4 kategori.",
       "topics": [
         {
           "id": "mat-A-data-02",

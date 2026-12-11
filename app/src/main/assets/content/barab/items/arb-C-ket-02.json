@@ -24,13 +24,13 @@
     "Siitii: Jamiilun jiddan!"
   ],
   "paragraphs_id": [
-    "Budi: Halo, Siti! Bagaimana kamu melewatkan liburan?",
-    "Siti: Aku melewatkan liburan dengan mengunjungi rumah kakekku.",
+    "Budi: Halo, Siti! Bagaimana kamu menghabiskan liburan?",
+    "Siti: Aku menghabiskan liburan dengan mengunjungi rumah kakekku.",
     "Budi: Ke mana kamu pergi?",
     "Siti: Aku pergi ke pantai bersama kakek dan nenekku.",
     "Budi: Apakah kamu berenang di laut?",
     "Siti: Ya, aku berenang dan bermain bola. Kalau kamu, Budi?",
-    "Budi: Aku melewatkan liburan di rumahku. Aku membaca banyak buku.",
+    "Budi: Aku menghabiskan liburan di rumahku. Aku membaca banyak buku.",
     "Siti: Bagus sekali!"
   ],
   "vocabulary": [
@@ -95,7 +95,7 @@
         "Alamat"
       ],
       "answer": "Liburan",
-      "hint": "Budi bertanya bagaimana Siti melewatkan ...",
+      "hint": "Budi bertanya bagaimana Siti menghabiskan ...",
       "explanation": "الْعُطْلَةُ (al-'utlah) artinya liburan.",
       "difficulty": 1
     },
@@ -167,18 +167,18 @@
       "skill_id": "arb-C-ket-02-s1",
       "cp_ref": "9941/2025:arb-C-keterampilan",
       "type": "mcq",
-      "prompt": "Budi melewatkan liburan di rumah sambil membaca. Pendapat mana yang paling baik?",
-      "audio_text": "Budi melewatkan liburan di rumah sambil membaca. Pendapat mana yang paling baik?",
+      "prompt": "Budi menghabiskan liburan di rumah sambil membaca. Pendapat mana yang paling baik?",
+      "audio_text": "Budi menghabiskan liburan di rumah sambil membaca. Pendapat mana yang paling baik?",
       "audio_lang": "ar",
       "audio_ar": "",
       "latin": "",
       "options": [
-        "Liburan bisa menyenangkan di mana saja, termasuk di rumah sambil membaca",
+        "Liburan bisa menyenangkan di tempat mana pun, termasuk di rumah sambil membaca",
         "Liburan harus selalu ke pantai",
         "Membaca buku itu membuang waktu",
         "Liburan hanya untuk bermain"
       ],
-      "answer": "Liburan bisa menyenangkan di mana saja, termasuk di rumah sambil membaca",
+      "answer": "Liburan bisa menyenangkan di tempat mana pun, termasuk di rumah sambil membaca",
       "hint": "Pikirkan: apakah semua orang harus berlibur dengan cara yang sama?",
       "explanation": "Setiap orang boleh menikmati liburan dengan caranya sendiri.",
       "difficulty": 2

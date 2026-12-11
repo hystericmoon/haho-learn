@@ -85,11 +85,11 @@
       "cp_ref": "046/H/KR/2025:ind-A-membaca",
       "type": "mcq",
       "prompt": "Apa arti kata \"rindang\" pada cerita tadi?",
-      "audio_text": "Apa arti kata rindang pada cerita tadi? Pilih: Banyak daun dan teduh, Kecil dan kering, Sangat tinggi sekali, atau Berbuah asam.",
+      "audio_text": "Apa arti kata rindang pada cerita tadi? Pilih: Banyak daun dan teduh, Kecil dan kering, Sangat tinggi, atau Berbuah asam.",
       "options": [
         "Banyak daun dan teduh",
         "Kecil dan kering",
-        "Sangat tinggi sekali",
+        "Sangat tinggi",
         "Berbuah asam"
       ],
       "answer": "Banyak daun dan teduh",

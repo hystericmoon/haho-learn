@@ -14,7 +14,7 @@
     ],
     "answer": "13",
     "hint": "Hitung maju dari bilangan itu: mana yang ada setelahnya?",
-    "explanation": "13 ada setelah 12 jika dihitung maju, jadi 13 lebih besar dari 12.",
+    "explanation": "Bilangan 13 ada setelah 12 jika dihitung maju, jadi 13 lebih besar dari 12.",
     "difficulty": 1,
     "check": {
       "expr": "max([13,9,5,6])",
@@ -36,7 +36,7 @@
     ],
     "answer": "15",
     "hint": "Bandingkan puluhan dulu, lalu satuan.",
-    "explanation": "15 paling besar karena dibilang paling akhir.",
+    "explanation": "Bilangan 15 paling besar karena disebut paling akhir.",
     "difficulty": 1,
     "check": {
       "expr": "max([11, 15, 8, 13])",
@@ -57,8 +57,8 @@
       "17"
     ],
     "answer": "6",
-    "hint": "Cari bilangan yang dibilang paling awal.",
-    "explanation": "6 paling kecil.",
+    "hint": "Cari bilangan yang disebut paling awal.",
+    "explanation": "Bilangan 6 paling kecil.",
     "difficulty": 1,
     "check": {
       "expr": "min([14, 11, 17, 6])",
@@ -137,7 +137,7 @@
     "cp_ref": "046/H/KR/2025:mat-A-bilangan",
     "type": "input",
     "prompt": "Lengkapi: 10, 11, ..., 13",
-    "audio_text": "Lengkapi: sepuluh, sebelas, titik-titik , tiga belas",
+    "audio_text": "Lengkapi: sepuluh, sebelas, titik-titik, tiga belas",
     "options": [],
     "answer": "12",
     "hint": "Lihat bilangan di kiri dan kanan.",
@@ -163,7 +163,7 @@
     ],
     "answer": "13",
     "hint": "Hitung maju dari bilangan itu: mana yang ada setelahnya?",
-    "explanation": "13 ada setelah 11 jika dihitung maju, jadi 13 lebih besar dari 11.",
+    "explanation": "Bilangan 13 ada setelah 11 jika dihitung maju, jadi 13 lebih besar dari 11.",
     "difficulty": 1,
     "check": {
       "expr": "max([13,9,1,10])",
@@ -184,8 +184,8 @@
       "19"
     ],
     "answer": "8",
-    "hint": "Bilangan yang lebih kecil dibilang lebih dulu saat menghitung.",
-    "explanation": "8 dibilang sebelum 16, jadi 8 lebih kecil dari 16.",
+    "hint": "Bilangan yang lebih kecil disebut lebih dulu saat menghitung.",
+    "explanation": "Bilangan 8 disebut sebelum 16, jadi 8 lebih kecil dari 16.",
     "difficulty": 1,
     "check": {
       "expr": "min([8,17,20,19])",
@@ -207,7 +207,7 @@
     ],
     "answer": "13",
     "hint": "Bandingkan puluhan dulu, lalu satuan.",
-    "explanation": "13 paling besar karena dibilang paling akhir.",
+    "explanation": "Bilangan 13 paling besar karena disebut paling akhir.",
     "difficulty": 1,
     "check": {
       "expr": "max([13, 6, 4, 12])",
@@ -228,8 +228,8 @@
       "20"
     ],
     "answer": "2",
-    "hint": "Cari bilangan yang dibilang paling awal.",
-    "explanation": "2 paling kecil.",
+    "hint": "Cari bilangan yang disebut paling awal.",
+    "explanation": "Bilangan 2 paling kecil.",
     "difficulty": 1,
     "check": {
       "expr": "min([19, 2, 7, 20])",
@@ -317,7 +317,7 @@
     ],
     "answer": "11",
     "hint": "Hitung maju dari bilangan itu: mana yang ada setelahnya?",
-    "explanation": "11 ada setelah 8 jika dihitung maju, jadi 11 lebih besar dari 8.",
+    "explanation": "Bilangan 11 ada setelah 8 jika dihitung maju, jadi 11 lebih besar dari 8.",
     "difficulty": 1,
     "check": {
       "expr": "max([11,3,4,6])",
@@ -338,8 +338,8 @@
       "17"
     ],
     "answer": "9",
-    "hint": "Bilangan yang lebih kecil dibilang lebih dulu saat menghitung.",
-    "explanation": "9 dibilang sebelum 15, jadi 9 lebih kecil dari 15.",
+    "hint": "Bilangan yang lebih kecil disebut lebih dulu saat menghitung.",
+    "explanation": "Bilangan 9 disebut sebelum 15, jadi 9 lebih kecil dari 15.",
     "difficulty": 1,
     "check": {
       "expr": "min([9,18,16,17])",
@@ -356,7 +356,7 @@
     "options": [],
     "answer": "11",
     "hint": "Bandingkan dua bilangan dulu, lalu dengan yang ketiga.",
-    "explanation": "11 paling besar.",
+    "explanation": "Bilangan 11 paling besar.",
     "difficulty": 2,
     "check": {
       "expr": "max([11, 8, 2])",
@@ -413,7 +413,7 @@
     "cp_ref": "046/H/KR/2025:mat-A-bilangan",
     "type": "input",
     "prompt": "Lengkapi hitung mundur: 15, 14, ..., 12",
-    "audio_text": "Lengkapi hitung mundur: lima belas, empat belas, titik-titik , dua belas",
+    "audio_text": "Lengkapi hitung mundur: lima belas, empat belas, titik-titik, dua belas",
     "options": [],
     "answer": "13",
     "hint": "Setiap langkah turun satu.",
@@ -439,7 +439,7 @@
     ],
     "answer": "16",
     "hint": "Bilangan itu harus ada di antara 14 dan 17.",
-    "explanation": "16 lebih besar dari 14 dan lebih kecil dari 17.",
+    "explanation": "Bilangan 16 lebih besar dari 14 dan lebih kecil dari 17.",
     "difficulty": 2,
     "check": {
       "expr": "16",
@@ -482,8 +482,8 @@
       "13"
     ],
     "answer": "13",
-    "hint": "Bilangan yang lebih kecil dibilang lebih dulu saat menghitung.",
-    "explanation": "13 dibilang sebelum 14, jadi 13 lebih kecil dari 14.",
+    "hint": "Bilangan yang lebih kecil disebut lebih dulu saat menghitung.",
+    "explanation": "Bilangan 13 disebut sebelum 14, jadi 13 lebih kecil dari 14.",
     "difficulty": 2,
     "check": {
       "expr": "min([13,16,18,19])",
@@ -500,7 +500,7 @@
     "options": [],
     "answer": "19",
     "hint": "Bandingkan dua bilangan dulu, lalu dengan yang ketiga.",
-    "explanation": "19 paling besar.",
+    "explanation": "Bilangan 19 paling besar.",
     "difficulty": 2,
     "check": {
       "expr": "max([19, 18, 4])",
@@ -513,7 +513,7 @@
     "cp_ref": "046/H/KR/2025:mat-A-bilangan",
     "type": "input",
     "prompt": "Lengkapi hitung mundur: 9, 8, ..., 6",
-    "audio_text": "Lengkapi hitung mundur: sembilan, delapan, titik-titik , enam",
+    "audio_text": "Lengkapi hitung mundur: sembilan, delapan, titik-titik, enam",
     "options": [],
     "answer": "7",
     "hint": "Setiap langkah turun satu.",
@@ -561,7 +561,7 @@
     ],
     "answer": "16",
     "hint": "Hitung maju dari bilangan itu: mana yang ada setelahnya?",
-    "explanation": "16 ada setelah 15 jika dihitung maju, jadi 16 lebih besar dari 15.",
+    "explanation": "Bilangan 16 ada setelah 15 jika dihitung maju, jadi 16 lebih besar dari 15.",
     "difficulty": 2,
     "check": {
       "expr": "max([16,9,5,13])",
@@ -582,8 +582,8 @@
       "3"
     ],
     "answer": "3",
-    "hint": "Bilangan yang lebih kecil dibilang lebih dulu saat menghitung.",
-    "explanation": "3 dibilang sebelum 10, jadi 3 lebih kecil dari 10.",
+    "hint": "Bilangan yang lebih kecil disebut lebih dulu saat menghitung.",
+    "explanation": "Bilangan 3 disebut sebelum 10, jadi 3 lebih kecil dari 10.",
     "difficulty": 2,
     "check": {
       "expr": "min([3,15,20,11])",
@@ -600,7 +600,7 @@
     "options": [],
     "answer": "17",
     "hint": "Bandingkan dua bilangan dulu, lalu dengan yang ketiga.",
-    "explanation": "17 paling besar.",
+    "explanation": "Bilangan 17 paling besar.",
     "difficulty": 2,
     "check": {
       "expr": "max([17, 4, 9])",
@@ -613,7 +613,7 @@
     "cp_ref": "046/H/KR/2025:mat-A-bilangan",
     "type": "input",
     "prompt": "Lengkapi hitung mundur: 19, 18, ..., 16",
-    "audio_text": "Lengkapi hitung mundur: sembilan belas, delapan belas, titik-titik , enam belas",
+    "audio_text": "Lengkapi hitung mundur: sembilan belas, delapan belas, titik-titik, enam belas",
     "options": [],
     "answer": "17",
     "hint": "Setiap langkah turun satu.",
@@ -639,7 +639,7 @@
     ],
     "answer": "11",
     "hint": "Bilangan itu harus ada di antara 10 dan 13.",
-    "explanation": "11 lebih besar dari 10 dan lebih kecil dari 13.",
+    "explanation": "Bilangan 11 lebih besar dari 10 dan lebih kecil dari 13.",
     "difficulty": 2,
     "check": {
       "expr": "11",
@@ -790,7 +790,7 @@
     ],
     "answer": "9",
     "hint": "Bilangan itu harus ada di antara 8 dan 11.",
-    "explanation": "9 lebih besar dari 8 dan lebih kecil dari 11.",
+    "explanation": "Bilangan 9 lebih besar dari 8 dan lebih kecil dari 11.",
     "difficulty": 3,
     "check": {
       "expr": "9",
@@ -803,7 +803,7 @@
     "cp_ref": "046/H/KR/2025:mat-A-bilangan",
     "type": "input",
     "prompt": "Lengkapi hitung mundur: 16, 15, ..., 13",
-    "audio_text": "Lengkapi hitung mundur: enam belas, lima belas, titik-titik , tiga belas",
+    "audio_text": "Lengkapi hitung mundur: enam belas, lima belas, titik-titik, tiga belas",
     "options": [],
     "answer": "14",
     "hint": "Setiap langkah turun satu.",
@@ -829,7 +829,7 @@
     ],
     "answer": "16",
     "hint": "Bandingkan puluhan dulu, lalu satuan.",
-    "explanation": "16 paling besar karena dibilang paling akhir.",
+    "explanation": "Bilangan 16 paling besar karena disebut paling akhir.",
     "difficulty": 3,
     "check": {
       "expr": "max([11, 7, 16, 4])",

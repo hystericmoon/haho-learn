@@ -498,7 +498,7 @@
     "cp_ref": "046/H/KR/2025:ind-A-membaca",
     "type": "match",
     "prompt": "Pasangkan kata dengan jumlah suku katanya.",
-    "audio_text": "Pasangkan kata dengan jumlah suku katanya. Pasangkan: ada dengan 2 suku kata; sepeda dengan 3 suku kata; kupu-kupu dengan 4 suku kata.",
+    "audio_text": "Pasangkan kata dengan jumlah suku katanya. Pasangkan: ada dengan dua suku kata; sepeda dengan tiga suku kata; kupu-kupu dengan empat suku kata.",
     "options": [
       "ada=2 suku kata",
       "sepeda=3 suku kata",

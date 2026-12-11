@@ -67,7 +67,7 @@
       "analisis"
     ],
     "answer": "analisis",
-    "hint": "Akhiran sis menjadi sis.",
+    "hint": "Huruf y menjadi i: analysis menjadi analisis.",
     "explanation": "Ejaan baku yang benar adalah analisis.",
     "difficulty": 2
   },
@@ -510,7 +510,7 @@
       "projek=proyek"
     ],
     "answer": "obyek=objek|subyek=subjek|projek=proyek",
-    "hint": "Huruf y diganti j.",
+    "hint": "Periksa huruf j dan y pada tiap kata.",
     "explanation": "Ejaan baku: objek.",
     "difficulty": 2
   },
@@ -527,7 +527,7 @@
       "kongkrit=konkret"
     ],
     "answer": "nasehat=nasihat|hakekat=hakikat|kongkrit=konkret",
-    "hint": "Huruf e diganti i.",
+    "hint": "Periksa huruf e, i, dan g pada tiap kata.",
     "explanation": "Ejaan baku: nasihat.",
     "difficulty": 3
   }

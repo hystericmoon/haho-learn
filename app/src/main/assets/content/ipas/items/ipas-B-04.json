@@ -10,7 +10,7 @@
       "Petani teh dan sayuran",
       "Nelayan penangkap ikan laut",
       "Petambak garam pantai",
-      "Nahkoda kapal feri"
+      "Nakhoda kapal feri"
     ],
     "answer": "Petani teh dan sayuran",
     "hint": "Tanaman apa yang tumbuh subur di pegunungan yang sejuk?",
@@ -22,8 +22,8 @@
     "skill_id": "ipas-B-04-s1",
     "cp_ref": "046/H/KR/2025:ipas-B-sosial",
     "type": "mcq",
-    "prompt": "Pada peta konvensional, warna biru biasanya digunakan untuk melambangkan kenampakan alam berupa ...",
-    "audio_text": "Pada peta konvensional, warna biru biasanya digunakan untuk melambangkan kenampakan alam berupa apa?",
+    "prompt": "Pada peta, warna biru biasanya digunakan untuk melambangkan kenampakan alam berupa ...",
+    "audio_text": "Pada peta, warna biru biasanya digunakan untuk melambangkan kenampakan alam berupa apa?",
     "options": [
       "Perairan seperti laut dan danau",
       "Pegunungan yang sangat tinggi",
@@ -56,11 +56,11 @@
     "prompt": "Pasangkan wilayah bentang alam dengan contoh aktivitas penduduk yang paling sesuai!",
     "audio_text": "Pasangkan wilayah bentang alam dengan contoh aktivitas penduduk yang paling sesuai.",
     "options": [
-      "Pesisir pantai=Nelayan & petani garam",
-      "Dataran rendah=Sawah padi & perdagangan",
-      "Pegunungan=Perkebunan teh & stroberi"
+      "Pesisir pantai=Nelayan dan petani garam",
+      "Dataran rendah=Sawah padi dan perdagangan",
+      "Pegunungan=Perkebunan teh dan stroberi"
     ],
-    "answer": "Pesisir pantai=Nelayan & petani garam|Dataran rendah=Sawah padi & perdagangan|Pegunungan=Perkebunan teh & stroberi",
+    "answer": "Pesisir pantai=Nelayan dan petani garam|Dataran rendah=Sawah padi dan perdagangan|Pegunungan=Perkebunan teh dan stroberi",
     "hint": "Sesuaikan hasil alam dengan kondisi pantai, dataran rendah, dan gunung.",
     "explanation": "Bentang alam memengaruhi pekerjaan penduduk: nelayan di pantai, sawah dan perdagangan di dataran rendah, serta perkebunan teh di pegunungan.",
     "difficulty": 2

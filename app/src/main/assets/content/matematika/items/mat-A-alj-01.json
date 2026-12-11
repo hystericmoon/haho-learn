@@ -6,7 +6,12 @@
     "type": "mcq",
     "prompt": "Lanjutkan pola lompat 2: 2, 4, 6, 8, ...",
     "audio_text": "Lanjutkan pola bilangan berikut: dua, empat, enam, delapan, lalu angka berapa?",
-    "options": ["10", "9", "11", "12"],
+    "options": [
+      "10",
+      "9",
+      "11",
+      "12"
+    ],
     "answer": "10",
     "hint": "Setiap langkah bertambah 2.",
     "explanation": "Pola selalu ditambah 2: 8 + 2 = 10.",
@@ -32,7 +37,12 @@
     "type": "mcq",
     "prompt": "Lengkapi angka di kotak: 6 + [?] = 13",
     "audio_text": "Enam ditambah berapa supaya hasilnya tiga belas?",
-    "options": ["7", "6", "8", "5"],
+    "options": [
+      "7",
+      "6",
+      "8",
+      "5"
+    ],
     "answer": "7",
     "hint": "Hitung dari 6 sampai 13, berapa langkah maju?",
     "explanation": "13 - 6 = 7, jadi 6 + 7 = 13.",
@@ -45,7 +55,12 @@
     "type": "order",
     "prompt": "Susun pola lompat 3 ini mulai dari angka terkecil!",
     "audio_text": "Susun pola lompat tiga ini dari yang terkecil: sembilan, tiga, dua belas, enam.",
-    "options": ["9", "3", "12", "6"],
+    "options": [
+      "9",
+      "3",
+      "12",
+      "6"
+    ],
     "answer": "3,6,9,12",
     "hint": "Mulai dari 3, lalu terus tambah 3.",
     "explanation": "Urutan pola lompat 3 adalah 3, 6, 9, 12.",
@@ -61,7 +76,7 @@
     "options": [],
     "answer": "12",
     "hint": "Setiap langkah berkurang 2.",
-    "explanation": "14 dikurangi 2 sama dengan 12.",
+    "explanation": "Bilangan 14 dikurangi 2 sama dengan 12.",
     "difficulty": 2
   }
 ]

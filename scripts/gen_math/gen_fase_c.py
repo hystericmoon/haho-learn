@@ -14,6 +14,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 from verify_math_curriculum import run_check, apply_fmt, evaluate  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from speech import say as speech_say  # noqa: E402
 
 CONTENT = ROOT / "app/src/main/assets/content/matematika"
 CP = "046/H/KR/2025"
@@ -52,14 +54,7 @@ def dec(s):  # Indonesian decimal text from a python string like "2.5"
 
 
 def say(p):
-    s = p
-    s = re.sub(r"Rp([\d.]+)", lambda m: m.group(1) + " rupiah", s)
-    s = re.sub(r"(\d+)/(\d+)", r"\1 per \2", s)
-    for a, b in (("+", " ditambah "), ("−", " dikurangi "), ("×", " dikali "), ("÷", " dibagi "),
-                 ("=", " sama dengan "), ("...", " berapa"), ("%", " persen"), ("cm²", "sentimeter persegi"),
-                 ("cm³", "sentimeter kubik"), ("m²", "meter persegi")):
-        s = s.replace(a, b)
-    return re.sub(r"\s+", " ", s).strip()
+    return speech_say(p)
 
 
 def pad_candidates(v, fmt):
@@ -121,7 +116,7 @@ def finish(topic, skill, el, idx, d, diff, r):
             r.shuffle(opts)
     it = {
         "id": f"{topic}-q{idx}", "skill_id": skill, "cp_ref": f"{CP}:{el}", "type": typ,
-        "prompt": d["p"], "audio_text": d.get("audio") or say(d["p"]),
+        "prompt": d["p"], "audio_text": say(d.get("audio") or d["p"]),
         "options": opts, "answer": ans, "hint": d["hint"], "explanation": d["ex"], "difficulty": diff,
         "check": {"expr": d["expr"], "fmt": fmt},
     }
@@ -544,7 +539,7 @@ def b5_story_ff(r):
     x, y = F(a, b), F(c, d)
     t = r.choice([("Kebun Pak {n} seluas {a}/{b} ha. Sebanyak {c}/{d} bagian kebun ditanami cabai. Berapa ha luas kebun cabai?", "ha"),
                   ("Bu {n} punya {a}/{b} kg tepung. Sebanyak {c}/{d} bagian dipakai membuat kue. Berapa kg tepung yang dipakai?", "kg")])
-    return mk(t[0].format(n=r.choice(LAKI if "Pak" in t[0] else PEREM), a=a, b=b, c=c, d=d), f"{Fx(x)}*{Fx(y)}", "frac", "Cari 'bagian dari' berarti kalikan kedua pecahan.",
+    return mk(t[0].format(n=r.choice(LAKI if "Pak" in t[0] else PEREM), a=a, b=b, c=c, d=d), f"{Fx(x)}*{Fx(y)}", "frac", "Kata \"bagian dari\" berarti kalikan kedua pecahan.",
               f"{a}/{b} × {c}/{d} = {fr(x * y)} {t[1]}.", [x + y, x / y, y, F(a + c, b * d)], pad=x * y)
 
 
@@ -574,7 +569,7 @@ def g3_count(r):
 def g3_sisi_sq(r):
     s = r.randint(3, 15)
     return mk(f"Sebuah kubus mempunyai rusuk {s} cm. Luas satu sisinya adalah ... cm².", f"{s}*{s}", "unit:cm²",
-              "Satu sisi kubus berbentuk persegi.", f"Luas persegi = sisi × sisi = {s} × {s} = {s * s} cm².",
+              "Satu sisi kubus berbentuk persegi.", f"Luas persegi = sisi × sisi = {s} × {s} = {dot(s * s)} cm².",
               [4 * s, 2 * s, s ** 3, 6 * s * s], pad=s * s)
 
 
@@ -582,12 +577,12 @@ def g3_kawat(r):
     if r.random() < 0.5:
         s = r.randint(4, 20)
         return mk(f"Pak {r.choice(LAKI)} membuat kerangka kubus dari kawat. Panjang rusuk kubus {s} cm. Panjang kawat yang diperlukan ... cm.",
-                  f"12*{s}", "unit:cm", "Kubus memiliki 12 rusuk yang sama panjang.", f"12 × {s} = {12 * s} cm.",
+                  f"12*{s}", "unit:cm", "Kubus memiliki 12 rusuk yang sama panjang.", f"12 × {s} = {dot(12 * s)} cm.",
                   [6 * s, 8 * s, 4 * s, 12 + s], pad=12 * s)
     p, l, t = r.randint(10, 30), r.randint(5, 20), r.randint(4, 15)
     return mk(f"Kerangka balok dibuat dari kawat dengan ukuran {p} cm × {l} cm × {t} cm. Panjang kawat seluruhnya ... cm.",
               f"4*({p}+{l}+{t})", "unit:cm", "Balok punya 4 rusuk panjang, 4 rusuk lebar, dan 4 rusuk tinggi.",
-              f"4 × ({p} + {l} + {t}) = {4 * (p + l + t)} cm.", [2 * (p + l + t), p + l + t, p * l * t, 12 * p], pad=4 * (p + l + t))
+              f"4 × ({p} + {l} + {t}) = {dot(4 * (p + l + t))} cm.", [2 * (p + l + t), p + l + t, p * l * t, 12 * p], pad=4 * (p + l + t))
 
 
 def g3_sisi_hadap(r):
@@ -608,7 +603,7 @@ def g3_sisi_hadap(r):
 def g3_lp_kubus(r):
     s = r.randint(3, 15)
     return mk(f"Luas permukaan kubus dengan panjang rusuk {s} cm adalah ... cm².", f"6*{s}*{s}", "unit:cm²",
-              "Kubus punya 6 sisi persegi yang sama.", f"6 × {s} × {s} = {6 * s * s} cm².",
+              "Kubus punya 6 sisi persegi yang sama.", f"6 × {s} × {s} = {dot(6 * s * s)} cm².",
               [s ** 3, 4 * s * s, 6 * s, s * s], pad=6 * s * s)
 
 
@@ -617,7 +612,7 @@ def g3_lp_balok(r):
     a = 2 * (p * l + p * t + l * t)
     return mk(f"Balok berukuran panjang {p} cm, lebar {l} cm, dan tinggi {t} cm. Luas permukaan balok itu ... cm².",
               f"2*({p}*{l}+{p}*{t}+{l}*{t})", "unit:cm²", "Hitung tiga pasang sisi yang sama: alas-atas, depan-belakang, kiri-kanan.",
-              f"2 × ({p}×{l} + {p}×{t} + {l}×{t}) = {a} cm².", [p * l * t, p * l + p * t + l * t, 2 * (p + l + t), a + p * l], pad=a)
+              f"2 × ({p}×{l} + {p}×{t} + {l}×{t}) = {dot(a)} cm².", [p * l * t, p * l + p * t + l * t, 2 * (p + l + t), a + p * l], pad=a)
 
 
 def g3_story(r):
@@ -627,19 +622,19 @@ def g3_story(r):
         a = p * l + 2 * (p * t + l * t)
         return mk(f"Kardus tanpa tutup berbentuk balok berukuran {p} cm × {l} cm × {t} cm. Luas karton yang diperlukan ... cm².",
                   f"{p}*{l}+2*({p}*{t}+{l}*{t})", "unit:cm²", "Tanpa tutup berarti hanya ada 5 sisi.",
-                  f"Alas {p}×{l} ditambah 4 sisi tegak 2×({p}×{t} + {l}×{t}) = {a} cm².",
+                  f"Alas {p}×{l} ditambah 4 sisi tegak 2×({p}×{t} + {l}×{t}) = {dot(a)} cm².",
                   [2 * (p * l + p * t + l * t), p * l * t, 2 * (p * t + l * t), p * l + p * t + l * t], pad=a)
     if k == "kubus5":
         s = r.randint(30, 80)
         return mk(f"Bak mandi berbentuk kubus tanpa tutup dengan rusuk {s} cm. Dinding dalam dan dasarnya dicat. Luas yang dicat ... cm².",
-                  f"5*{s}*{s}", "unit:cm²", "Kubus tanpa tutup punya 5 sisi.", f"5 × {s} × {s} = {5 * s * s} cm².",
+                  f"5*{s}*{s}", "unit:cm²", "Kubus tanpa tutup punya 5 sisi.", f"5 × {s} × {s} = {dot(5 * s * s)} cm².",
                   [6 * s * s, 4 * s * s, s ** 3, 5 * s], pad=5 * s * s)
     s = r.choice([10, 20, 30, 40, 50])
     pr = r.choice([100, 200, 300])
     a = 6 * s * s
-    return mk(f"Kotak kayu kubus berrusuk {s} cm dicat seluruh permukaannya. Biaya cat {rp(pr)} tiap 100 cm². Berapa biaya cat seluruhnya?",
+    return mk(f"Kotak kayu kubus berusuk {s} cm dicat seluruh permukaannya. Biaya cat {rp(pr)} tiap 100 cm². Berapa biaya cat seluruhnya?",
               f"6*{s}*{s}//100*{pr}", "rp", "Cari luas permukaan, lalu bagi 100 cm² dan kalikan harga.",
-              f"Luas permukaan = {a} cm². {a} : 100 = {a // 100}. {a // 100} × {rp(pr)} = {rp(a // 100 * pr)}.",
+              f"Luas permukaan = {dot(a)} cm². {dot(a)} : 100 = {a // 100}. {a // 100} × {rp(pr)} = {rp(a // 100 * pr)}.",
               [s * s // 100 * pr, a * pr, s ** 3 // 100 * pr, a // 100 * pr * 2], pad=a // 100 * pr)
 
 
@@ -647,7 +642,7 @@ def g3_rusuk(r):
     s = r.randint(4, 15)
     if r.random() < 0.5:
         return mk(f"Jumlah panjang seluruh rusuk sebuah kubus adalah {12 * s} cm. Panjang satu rusuknya ... cm.", f"{12 * s}//12", "unit:cm",
-                  "Kubus punya 12 rusuk sama panjang.", f"{12 * s} : 12 = {s} cm.", [12 * s // 6, 12 * s // 4, 12 * s - 12, 12 * s // 8], pad=s)
+                  "Kubus punya 12 rusuk sama panjang.", f"{12 * s} : 12 = {dot(s)} cm.", [12 * s // 6, 12 * s // 4, 12 * s - 12, 12 * s // 8], pad=s)
     return mk(f"Luas satu sisi sebuah kubus adalah {s * s} cm². Panjang rusuk kubus itu ... cm.", f"{s}", "unit:cm",
               "Sisi kubus berbentuk persegi. Cari bilangan yang jika dikali dirinya sendiri hasilnya sama dengan luas.",
               f"{s} × {s} = {s * s}, jadi rusuknya {s} cm.", [s * s // 2 if (s * s) % 2 == 0 else s * 2, s * s, s * 4, s + 1], pad=s)
@@ -665,30 +660,30 @@ def u2_basic(r):
     if k == "pp":
         p, l = r.randint(6, 25), r.randint(4, 15)
         return mk(f"Luas persegi panjang dengan panjang {p} cm dan lebar {l} cm adalah ... cm².", f"{p}*{l}", "unit:cm²", "Luas = panjang × lebar.",
-                  f"{p} × {l} = {p * l} cm².", [2 * (p + l), p + l, p * l // 2 if p * l % 2 == 0 else p * l + 1], pad=p * l)
+                  f"{p} × {l} = {dot(p * l)} cm².", [2 * (p + l), p + l, p * l // 2 if p * l % 2 == 0 else p * l + 1], pad=p * l)
     if k == "segitiga":
         a, t = r.randint(4, 20) * 2, r.randint(3, 14)
         return mk(f"Segitiga memiliki alas {a} cm dan tinggi {t} cm. Luasnya ... cm².", f"{a}*{t}//2", "unit:cm²", "Luas segitiga = ½ × alas × tinggi.",
-                  f"½ × {a} × {t} = {a * t // 2} cm².", [a * t, a + t, 2 * a * t], pad=a * t // 2)
+                  f"½ × {a} × {t} = {dot(a * t // 2)} cm².", [a * t, a + t, 2 * a * t], pad=a * t // 2)
     if k == "jajar":
         a, t = r.randint(6, 20), r.randint(4, 12)
         s = t + r.randint(1, 5)
         return mk(f"Jajar genjang memiliki alas {a} cm, tinggi {t} cm, dan sisi miring {s} cm. Luasnya ... cm².", f"{a}*{t}", "unit:cm²", "Luas jajar genjang = alas × tinggi (bukan sisi miring).",
-                  f"{a} × {t} = {a * t} cm².", [a * s, a * t // 2 if a * t % 2 == 0 else a * t + 2, 2 * (a + s)], pad=a * t)
+                  f"{a} × {t} = {dot(a * t)} cm².", [a * s, a * t // 2 if a * t % 2 == 0 else a * t + 2, 2 * (a + s)], pad=a * t)
     if k == "trapesium":
         a, b, t = r.randint(4, 10), r.randint(11, 20), r.randint(4, 12) * 2
         return mk(f"Trapesium memiliki sisi sejajar {a} cm dan {b} cm, serta tinggi {t} cm. Luasnya ... cm².", f"({a}+{b})*{t}//2", "unit:cm²",
-                  "Luas trapesium = ½ × jumlah sisi sejajar × tinggi.", f"½ × ({a} + {b}) × {t} = {(a + b) * t // 2} cm².",
+                  "Luas trapesium = ½ × jumlah sisi sejajar × tinggi.", f"½ × ({a} + {b}) × {t} = {dot((a + b) * t // 2)} cm².",
                   [(a + b) * t, a * b * t // 2 if a * b * t % 2 == 0 else a * b * t, (a + b + t)], pad=(a + b) * t // 2)
     d1, d2 = r.randint(3, 12) * 2, r.randint(4, 14)
     return mk(f"Belah ketupat memiliki diagonal {d1} cm dan {d2} cm. Luasnya ... cm².", f"{d1}*{d2}//2", "unit:cm²", "Luas belah ketupat = ½ × diagonal 1 × diagonal 2.",
-              f"½ × {d1} × {d2} = {d1 * d2 // 2} cm².", [d1 * d2, d1 + d2, 4 * (d1 + d2) // 2], pad=d1 * d2 // 2)
+              f"½ × {d1} × {d2} = {dot(d1 * d2 // 2)} cm².", [d1 * d2, d1 + d2, 4 * (d1 + d2) // 2], pad=d1 * d2 // 2)
 
 
 def u2_L_add(r):
     p1, l1, p2, l2 = r.randint(6, 16), r.randint(3, 8), r.randint(3, 8), r.randint(3, 8)
     return mk(f"Sebuah bangun dibentuk dari dua persegi panjang yang tidak tumpang tindih: {p1} cm × {l1} cm dan {p2} cm × {l2} cm. Luas bangun itu ... cm².",
-              f"{p1}*{l1}+{p2}*{l2}", "unit:cm²", "Hitung luas tiap bagian, lalu jumlahkan.", f"{p1}×{l1} + {p2}×{l2} = {p1 * l1 + p2 * l2} cm².",
+              f"{p1}*{l1}+{p2}*{l2}", "unit:cm²", "Hitung luas tiap bagian, lalu jumlahkan.", f"{p1}×{l1} + {p2}×{l2} = {dot(p1 * l1 + p2 * l2)} cm².",
               [p1 * l1, p2 * l2, 2 * (p1 + l1) + 2 * (p2 + l2), (p1 + p2) * (l1 + l2)], pad=p1 * l1 + p2 * l2)
 
 
@@ -696,7 +691,7 @@ def u2_L_sub(r):
     a, b = r.randint(10, 24), r.randint(8, 16)
     c, d = r.randint(2, a // 2), r.randint(2, b // 2)
     return mk(f"Papan berbentuk persegi panjang {a} cm × {b} cm. Salah satu pojoknya dipotong persegi panjang {c} cm × {d} cm. Luas papan yang tersisa ... cm².",
-              f"{a}*{b}-{c}*{d}", "unit:cm²", "Luas besar dikurangi luas bagian yang dipotong.", f"{a}×{b} − {c}×{d} = {a * b - c * d} cm².",
+              f"{a}*{b}-{c}*{d}", "unit:cm²", "Luas besar dikurangi luas bagian yang dipotong.", f"{a}×{b} − {c}×{d} = {dot(a * b - c * d)} cm².",
               [a * b, a * b + c * d, 2 * (a + b), a * b - c - d], pad=a * b - c * d)
 
 
@@ -706,7 +701,7 @@ def u2_rumah(r):
     tot = p * l + p * t // 2
     return mk(f"Gambar rumah terdiri atas persegi panjang {p} m × {l} m dan segitiga atap beralas {p} m dengan tinggi {t} m. Luas seluruh gambar ... m².",
               f"{p}*{l}+{p}*{t}//2", "unit:m²", "Luas segitiga = ½ × alas × tinggi. Jumlahkan dengan luas persegi panjang.",
-              f"{p}×{l} + ½×{p}×{t} = {tot} m².", [p * l + p * t, p * l, tot + p, p * l * t], pad=tot)
+              f"{p}×{l} + ½×{p}×{t} = {dot(tot)} m².", [p * l + p * t, p * l, tot + p, p * l * t], pad=tot)
 
 
 def u2_overlap(r):
@@ -714,7 +709,7 @@ def u2_overlap(r):
     ov = r.randint(2, 6) * r.randint(1, 3)
     return mk(f"Dua persegi panjang berukuran {p1} cm × {l1} cm dan {p2} cm × {l2} cm saling menumpuk. Daerah yang tumpang tindih luasnya {ov} cm². Luas gabungan seluruh bangun ... cm².",
               f"{p1}*{l1}+{p2}*{l2}-{ov}", "unit:cm²", "Daerah yang tumpang tindih terhitung dua kali, jadi harus dikurangi sekali.",
-              f"{p1 * l1} + {p2 * l2} − {ov} = {p1 * l1 + p2 * l2 - ov} cm².",
+              f"{p1 * l1} + {p2 * l2} − {ov} = {dot(p1 * l1 + p2 * l2 - ov)} cm².",
               [p1 * l1 + p2 * l2, p1 * l1 + p2 * l2 + ov, p1 * l1 + p2 * l2 - 2 * ov, p1 * l1], pad=p1 * l1 + p2 * l2 - ov)
 
 
@@ -724,7 +719,7 @@ def u2_lantai(r):
     a = p1 * l1 + p2 * l2
     return mk(f"Lantai ruang berbentuk huruf L terdiri atas dua persegi panjang: {p1} m × {l1} m dan {p2} m × {l2} m. Lantai dipasangi keramik seharga {rp(pr)} per m². Berapa biaya seluruhnya?",
               f"({p1}*{l1}+{p2}*{l2})*{pr}", "rp", "Cari luas lantai lebih dahulu, lalu kalikan dengan harga per m².",
-              f"Luas = {p1}×{l1} + {p2}×{l2} = {a} m². {a} × {rp(pr)} = {rp(a * pr)}.",
+              f"Luas = {p1}×{l1} + {p2}×{l2} = {dot(a)} m². {a} × {rp(pr)} = {rp(a * pr)}.",
               [p1 * l1 * pr, a * pr // 10, 2 * (p1 + l1 + p2 + l2) * pr, (a + 1) * pr], pad=a * pr)
 
 
@@ -735,7 +730,7 @@ def u2_taman(r):
     a = p * l - s * s
     return mk(f"Taman berbentuk persegi panjang {p} m × {l} m. Di tengahnya ada kolam persegi dengan sisi {s} m. Sisanya ditanami rumput seharga {rp(pr)} per m². Berapa biaya rumput?",
               f"({p}*{l}-{s}*{s})*{pr}", "rp", "Kurangi luas taman dengan luas kolam, lalu kalikan dengan harga rumput.",
-              f"Luas rumput = {p}×{l} − {s}×{s} = {a} m². {a} × {rp(pr)} = {rp(a * pr)}.",
+              f"Luas rumput = {p}×{l} − {s}×{s} = {dot(a)} m². {a} × {rp(pr)} = {rp(a * pr)}.",
               [p * l * pr, (p * l + s * s) * pr, a * pr // 10, 2 * (p + l) * pr], pad=a * pr)
 
 
@@ -744,7 +739,7 @@ def u2_keliling(r):
     c, d = r.randint(2, a // 2), r.randint(2, b // 2)
     return mk(f"Bangun berbentuk huruf L dibuat dari persegi panjang {a} cm × {b} cm yang salah satu pojoknya dipotong persegi panjang {c} cm × {d} cm. Keliling bangun L itu ... cm.",
               f"2*({a}+{b})", "unit:cm", "Potongan di pojok tidak mengubah keliling. Keliling sama dengan persegi panjang aslinya.",
-              f"Keliling = 2 × ({a} + {b}) = {2 * (a + b)} cm.", [a * b - c * d, 2 * (a + b) - 2 * (c + d), 2 * (a + b) + 2 * (c + d), a + b], pad=2 * (a + b))
+              f"Keliling = 2 × ({a} + {b}) = {dot(2 * (a + b))} cm.", [a * b - c * d, 2 * (a + b) - 2 * (c + d), 2 * (a + b) + 2 * (c + d), a + b], pad=2 * (a + b))
 
 
 def topic_u2():
@@ -785,7 +780,7 @@ def p6_diskon(r):
     p = r.choice([10, 20, 25, 30, 40, 50])
     pot = pr * p // 100
     asal = r.choice(["Sepatu sekolah", "Tas ransel", "Jaket", "Kipas angin kecil", "Sepeda mini", "Rak buku"])
-    return mk(f"{asal} berharga {rp(pr)} diberi diskon {p}%. Harga yang harus dibayar setelah diskon ... .", f"{pr}-{pr}*{p}//100", "rp",
+    return mk(f"{asal} berharga {rp(pr)} diberi diskon {p}%. Harga yang harus dibayar setelah diskon adalah ...", f"{pr}-{pr}*{p}//100", "rp",
               "Hitung dulu besar diskonnya, lalu kurangi dari harga awal.", f"Diskon = {p}% × {rp(pr)} = {rp(pot)}. Harga akhir = {rp(pr)} − {rp(pot)} = {rp(pr - pot)}.",
               [pot, pr + pot, pr - p * 1000, pr - p], pad=pr - pot)
 
@@ -818,10 +813,10 @@ def p6_match(r):
             (12, "3/25"), (15, "3/20"), (35, "7/20"), (45, "9/20")]
     pr = r.sample(pool, 4)
     ans = "|".join(f"{a}%={b}" for a, b in pr)
-    return dict(p="Pasangkan persen " + ", ".join(f"{a}%" for a, _ in pr) + " dengan pecahan paling sederhana yang sama nilainya!", expr=f'"{ans}"', fmt="text", type="match",
+    return dict(p="Pasangkan persentase " + ", ".join(f"{a}%" for a, _ in pr) + " dengan pecahan paling sederhana yang sama nilainya!", expr=f'"{ans}"', fmt="text", type="match",
                 hint="Persen berarti per seratus. Sederhanakan pecahan per seratus itu.",
                 ex="; ".join(f"{a}% = {a}/100 = {b}" for a, b in pr), match_opts=[f"{a}%={b}" for a, b in pr], wrong=[], pad=None,
-                audio="Pasangkan persen " + ", ".join(f"{a} persen" for a, _ in pr) + " dengan pecahan paling sederhana yang sama nilainya.")
+                audio=None)
 
 
 def p6_dec2pct(r):
@@ -997,8 +992,9 @@ def d2_line(r):
 def d2_order(r):
     n = r.choice([4, 5]); asc = r.random() < 0.5
     v = r.sample(range(12, 480), n)
-    ctx = r.choice(["jumlah pengunjung pasar", "banyak buku di rak", "jumlah siswa tiap sekolah", "banyak sepeda terjual"])
-    return mk(f"Data {ctx} pada {n} hari: {', '.join(map(str, v))}. Urutkan dari yang {'terkecil ke terbesar' if asc else 'terbesar ke terkecil'}!",
+    ctx = r.choice(["jumlah pengunjung pasar pada {n} hari", "banyak sepeda terjual selama {n} hari",
+                    "jumlah siswa dari {n} sekolah", "banyak buku pada {n} rak"]).format(n=n)
+    return mk(f"Data {ctx}: {', '.join(map(str, v))}. Urutkan dari yang {'terkecil ke terbesar' if asc else 'terbesar ke terkecil'}!",
               f"{'sorted_asc' if asc else 'sorted_desc'}([{','.join(map(str, v))}])", "list", "Bandingkan semua angka, lalu susun berurutan.",
               f"Urutan yang benar: {', '.join(map(str, sorted(v, reverse=not asc)))}.", type="order", order_opts=[str(x) for x in v])
 
@@ -1085,7 +1081,7 @@ def a2_story_harga(r):
     n, pr = r.randint(4, 12), r.choice([2000, 3500, 4000, 5000, 7500, 8000, 12500])
     t = n * pr
     it = r.choice(["buku tulis", "pensil warna", "penggaris", "roti"])
-    return mk(f"{n} {it} harganya {rp(t)}. Harga satu {it.split()[0]} adalah ...", f"{t}//{n}", "rp", "Bagi harga seluruhnya dengan banyak barang.",
+    return mk(f"Harga {n} {it} adalah {rp(t)}. Harga satu {it.split()[0]} adalah ...", f"{t}//{n}", "rp", "Bagi harga seluruhnya dengan banyak barang.",
               f"{rp(t)} ÷ {n} = {rp(pr)}.", [t * n, t - n, pr * 10, pr // 10 if pr % 10 == 0 else pr + 500], pad=pr)
 
 
@@ -1154,7 +1150,7 @@ def u3_tambah(r):
     h, m, dh, dm = _tadd(r)
     s, e = h * 60 + m, h * 60 + m + dh * 60 + dm
     nc = f"{h + dh:02d}.{m + dm:02d}" if m + dm >= 60 else f"{h + dh:02d}.{m + dm + 10:02d}"
-    return mk(f"Sekarang pukul {tstr(s)}. {dh} jam {dm} menit lagi kegiatan gotong royong dimulai. Kegiatan dimulai pukul ...", f"{h}*60+{m}+{dh}*60+{dm}", "time",
+    return mk(f"Sekarang pukul {tstr(s)}. Kegiatan gotong royong dimulai {dh} jam {dm} menit lagi. Kegiatan dimulai pukul ...", f"{h}*60+{m}+{dh}*60+{dm}", "time",
               "Tambahkan jam dan menit. Jika menit lebih dari 59, ubah 60 menit menjadi 1 jam.", f"{tstr(s)} + {dh} jam {dm} menit = {tstr(e)}.",
               [nc, tstr(e + 60), tstr(e - 60), tstr(e + 10)], pad=None)
 
@@ -1173,7 +1169,7 @@ def u3_film(r):
 def u3_konv(r):
     h, m = r.randint(1, 5), r.choice([10, 15, 20, 25, 30, 40, 45, 50])
     v = h * 60 + m
-    return mk(f"{h} jam {m} menit = ... menit", f"{h}*60+{m}", "unit:menit", "1 jam sama dengan 60 menit.", f"{h} × 60 = {h * 60}. {h * 60} + {m} = {v} menit.",
+    return mk(f"{h} jam {m} menit = ... menit", f"{h}*60+{m}", "unit:menit", "Satu jam sama dengan 60 menit.", f"{h} × 60 = {h * 60}. {h * 60} + {m} = {v} menit.",
               [h * 100 + m, h + m, h * 10 + m, v + 60], pad=v)
 
 
@@ -1199,7 +1195,7 @@ def u3_segitiga(r):
 def u3_jam(r):
     h = r.choice([2, 3, 4, 5, 7, 8, 9, 10])
     a = min(30 * h, 360 - 30 * h)
-    return mk(f"Perhatikan jam. Pukul {h}.00 jarum jam dan jarum menit membentuk sudut terkecil ... derajat.", f"min(30*{h},360-30*{h})", "unit:derajat",
+    return mk(f"Perhatikan jam. Pukul {h:02d}.00 jarum jam dan jarum menit membentuk sudut terkecil ... derajat.", f"min(30*{h},360-30*{h})", "unit:derajat",
               "Satu angka pada jam berjarak 30°. Hitung sudut terkecil.", f"Jarum menit di angka 12 dan jarum jam di angka {h}. Sudutnya {h if h < 7 else 12 - h} × 30° = {a}°.",
               [30 * h if 30 * h != a else 360 - 30 * h, 15 * h, 60 * (h if h < 7 else 12 - h) // 2 + 30, a + 30], pad=a, vis={"kind": "clock", "hour": h, "minute": 0})
 
@@ -1231,11 +1227,11 @@ def topic_u3():
 def v_basic(r):
     if r.random() < 0.4:
         s = r.randint(3, 12)
-        return mk(f"Volume kubus dengan rusuk {s} cm adalah ... cm³.", f"{s}*{s}*{s}", "unit:cm³", "Volume kubus = rusuk × rusuk × rusuk.", f"{s} × {s} × {s} = {s ** 3} cm³.",
+        return mk(f"Volume kubus dengan rusuk {s} cm adalah ... cm³.", f"{s}*{s}*{s}", "unit:cm³", "Volume kubus = rusuk × rusuk × rusuk.", f"{s} × {s} × {s} = {dot(s ** 3)} cm³.",
                   [6 * s * s, 3 * s, s * s, 4 * s ** 3 // 4 + s], pad=s ** 3)
     p, l, t = r.randint(5, 20), r.randint(3, 12), r.randint(2, 10)
     return mk(f"Volume balok dengan panjang {p} cm, lebar {l} cm, dan tinggi {t} cm adalah ... cm³.", f"{p}*{l}*{t}", "unit:cm³", "Volume balok = panjang × lebar × tinggi.",
-              f"{p} × {l} × {t} = {p * l * t} cm³.", [p + l + t, 2 * (p * l + p * t + l * t), p * l, p * l + t], pad=p * l * t)
+              f"{p} × {l} × {t} = {dot(p * l * t)} cm³.", [p + l + t, 2 * (p * l + p * t + l * t), p * l, p * l + t], pad=p * l * t)
 
 
 def v_kubus_sat(r):
@@ -1257,7 +1253,7 @@ def v_gab_add(r):
     p1, l, t = r.randint(6, 12), r.randint(3, 8), r.randint(3, 8)
     p2 = r.randint(3, 8)
     return mk(f"Sebuah bangun ruang tersusun dari dua balok. Balok pertama {p1} cm × {l} cm × {t} cm. Balok kedua {p2} cm × {l} cm × {t} cm. Volume gabungannya ... cm³.",
-              f"{p1}*{l}*{t}+{p2}*{l}*{t}", "unit:cm³", "Hitung volume tiap balok, lalu jumlahkan.", f"{p1 * l * t} + {p2 * l * t} = {(p1 + p2) * l * t} cm³.",
+              f"{p1}*{l}*{t}+{p2}*{l}*{t}", "unit:cm³", "Hitung volume tiap balok, lalu jumlahkan.", f"{p1 * l * t} + {p2 * l * t} = {dot((p1 + p2) * l * t)} cm³.",
               [p1 * l * t, p2 * l * t, (p1 + p2) * (l + t), (p1 + p2) * l * t + p1], pad=(p1 + p2) * l * t)
 
 
@@ -1265,7 +1261,7 @@ def v_gab_sub(r):
     p, l, t = r.randint(10, 20), r.randint(6, 12), r.randint(5, 10)
     a, b, c = r.randint(2, p // 2), r.randint(2, l // 2), r.randint(2, t // 2)
     return mk(f"Dari balok kayu {p} cm × {l} cm × {t} cm, sudutnya dipotong balok kecil {a} cm × {b} cm × {c} cm. Volume kayu yang tersisa ... cm³.",
-              f"{p}*{l}*{t}-{a}*{b}*{c}", "unit:cm³", "Volume besar dikurangi volume bagian yang dipotong.", f"{p * l * t} − {a * b * c} = {p * l * t - a * b * c} cm³.",
+              f"{p}*{l}*{t}-{a}*{b}*{c}", "unit:cm³", "Volume besar dikurangi volume bagian yang dipotong.", f"{p * l * t} − {a * b * c} = {dot(p * l * t - a * b * c)} cm³.",
               [p * l * t, p * l * t + a * b * c, a * b * c, p * l * t - a - b - c], pad=p * l * t - a * b * c)
 
 
@@ -1274,7 +1270,7 @@ def v_liter(r):
     assert p * l * t % 1000 == 0
     v = p * l * t // 1000
     return mk(f"Bak air berbentuk balok berukuran {p} cm × {l} cm × {t} cm. Jika penuh, bak itu memuat ... liter. (1 liter = 1.000 cm³)", f"{p}*{l}*{t}//1000", "unit:liter",
-              "Hitung volume dalam cm³, lalu bagi 1.000.", f"{dot(p * l * t)} cm³ ÷ 1.000 = {v} liter.", [p * l * t, v * 10, v // 10 if v % 10 == 0 else v + 5, p * l * t // 100], pad=v)
+              "Hitung volume dalam cm³, lalu bagi 1.000.", f"{dot(p * l * t)} cm³ ÷ 1.000 = {dot(v)} liter.", [p * l * t, v * 10, v // 10 if v % 10 == 0 else v + 5, p * l * t // 100], pad=v)
 
 
 def v_peta_rute(r):
@@ -1301,14 +1297,14 @@ def v_sebagian(r):
     v = int(v)
     return mk(f"Bak air berbentuk kubus dengan rusuk {s} cm. Bak diisi air sampai {x}/{y} bagian tingginya. Banyak air dalam bak ... liter. (1 liter = 1.000 cm³)",
               f"F({s}*{s}*{s}*{x},{y * 1000})", "unit:liter", "Hitung dulu volume bak, lalu ambil bagian yang terisi.",
-              f"Volume bak {dot(s ** 3)} cm³ = {s ** 3 // 1000} liter. {x}/{y} × {s ** 3 // 1000} = {v} liter.", [s ** 3 // 1000, s ** 3 * x // y, s ** 3 // 1000 - v, v * 10], pad=v)
+              f"Volume bak {dot(s ** 3)} cm³ = {dot(s ** 3 // 1000)} liter. {x}/{y} × {s ** 3 // 1000} = {dot(v)} liter.", [s ** 3 // 1000, s ** 3 * x // y, s ** 3 // 1000 - v, v * 10], pad=v)
 
 
 def v_tinggi(r):
     p, l, t = r.randint(6, 15), r.randint(4, 10), r.randint(3, 12)
     V = p * l * t
     return mk(f"Volume sebuah balok {V} cm³. Panjang alasnya {p} cm dan lebar alasnya {l} cm. Tinggi balok itu ... cm.", f"{V}//({p}*{l})", "unit:cm",
-              "Tinggi = volume ÷ (panjang × lebar).", f"{V} ÷ ({p} × {l}) = {t} cm.", [V // p, V // (p + l) if V % (p + l) == 0 else t + p, t + 1, p * l], pad=t)
+              "Tinggi = volume ÷ (panjang × lebar).", f"{V} ÷ ({p} × {l}) = {dot(t)} cm.", [V // p, V // (p + l) if V % (p + l) == 0 else t + p, t + 1, p * l], pad=t)
 
 
 def topic_g4():

@@ -114,7 +114,7 @@ object NonMathQuestionGenerator {
             Triple("Di mana $child meletakkan buku cerita___", "Tanda tanya (?)", "Kata 'di mana' membentuk kalimat tanya sehingga memakai tanda tanya (?)."),
             Triple("$child membaca buku di ${place}___", "Tanda titik (.)", "Kalimat berita diakhiri dengan tanda titik (.)."),
             Triple("Ayo kita jaga kebersihan kelas bersama___", "Tanda seru (!)", "Kalimat ajakan atau seruan diakhiri tanda seru (!)."),
-            Triple("Tolong ambilkan pensil di atas meja___", "Tanda seru (!)", "Kalimat perintah sopan menggunakan tanda seru (!).")
+            Triple("Wah, indah sekali pelangi itu___", "Tanda seru (!)", "Kalimat yang menyatakan kagum diakhiri tanda seru (!).")
         ).shuffled(rng)
         val p1 = punctPool[0]
         val p2 = punctPool[1]
@@ -132,7 +132,7 @@ object NonMathQuestionGenerator {
                     w1.second.reversed().joinToString(" - ")
                 ),
                 hint = "Ucapkan kata '${w1.first}' perlahan sambil bertepuk tangan setiap ketukan bunyi.",
-                explanation = "'${w1.first}' terdiri dari ${w1.third} suku kata: ${w1.second.joinToString(" - ")}.",
+                explanation = "'${w1.first}' terdiri atas ${w1.third} suku kata: ${w1.second.joinToString(" - ")}.",
                 difficulty = 1,
                 rng = rng
             ),
@@ -289,8 +289,8 @@ object NonMathQuestionGenerator {
             Triple("rajin", "giat", listOf("malas", "lambat", "sedih")),
             Triple("indah", "elok", listOf("buruk", "kotor", "gelap")),
             Triple("cerdas", "pintar", listOf("bingung", "ragu", "pelan")),
-            Triple("ramah", "akrab", listOf("kasar", "jauh", "marah")),
-            Triple("hemat", "cermat", listOf("boros", "mahal", "cepat")),
+            Triple("ramah", "baik hati", listOf("kasar", "jauh", "marah")),
+            Triple("hemat", "irit", listOf("boros", "mahal", "cepat")),
             Triple("bahagia", "gembira", listOf("kecewa", "takut", "lelah"))
         ).shuffled(rng)
 
@@ -566,7 +566,7 @@ object NonMathQuestionGenerator {
                 id = "dyn-eng-b1-$salt-2",
                 skillId = skillId,
                 cpRef = cpRef,
-                prompt = "How do you say \"Pukul $hour.00\" in English?",
+                prompt = "How do you say \"Pukul ${"%02d".format(hour)}.00\" in English?",
                 answer = "It is $hWord o'clock.",
                 distractors = listOf(
                     "It is half past $hWord.",
@@ -574,7 +574,7 @@ object NonMathQuestionGenerator {
                     "It is a quarter to $hWord."
                 ),
                 hint = "Jam tepat (.00) dalam bahasa Inggris memakai 'o'clock'.",
-                explanation = "Pukul $hour.00 = It is $hWord o'clock.",
+                explanation = "Pukul ${"%02d".format(hour)}.00 = It is $hWord o'clock.",
                 difficulty = 1,
                 rng = rng
             ),
@@ -759,10 +759,10 @@ object NonMathQuestionGenerator {
 
     private fun genIpasTumbuhanFotosintesis(skillId: String, cpRef: String, salt: Int, rng: Random): List<PracticeItem> {
         val parts = listOf(
-            "Akar" to "Menyerap air dan zat hara dari tanah",
+            "Akar" to "Menyerap air dan unsur hara dari tanah",
             "Batang" to "Menopang tumbuhan dan menyalurkan air",
             "Daun" to "Tempat berlangsungnya fotosintesis",
-            "Bunga" to "Alat perkembangbiakan generatif",
+            "Bunga" to "Tempat terbentuknya buah dan biji",
             "Buah" to "Melindungi biji dan menyimpan cadangan makanan"
         ).shuffled(rng)
 
@@ -774,11 +774,11 @@ object NonMathQuestionGenerator {
                 id = "dyn-ipas-b1-$salt-1",
                 skillId = skillId,
                 cpRef = cpRef,
-                prompt = "Apa fungsi utama bagian tumbuhan '${p1.first}'?",
+                prompt = "Apa fungsi utama bagian tumbuhan \"${p1.first}\"?",
                 answer = p1.second,
                 distractors = parts.drop(1).map { it.second }.take(3),
                 hint = "Ingat peran ${p1.first.lowercase()} bagi pertumbuhan tanaman.",
-                explanation = "${p1.first} berfungsi untuk ${p1.second.lowercase()}.",
+                explanation = "Fungsi ${p1.first.lowercase()}: ${p1.second.lowercase()}.",
                 difficulty = 1,
                 rng = rng
             ),
@@ -786,11 +786,11 @@ object NonMathQuestionGenerator {
                 id = "dyn-ipas-b1-$salt-2",
                 skillId = skillId,
                 cpRef = cpRef,
-                prompt = "Bagian tumbuhan yang bertugas '${p2.second.lowercase()}' adalah ...",
+                prompt = "Bagian tumbuhan dengan fungsi \"${p2.second.lowercase()}\" adalah ...",
                 answer = p2.first,
                 distractors = parts.filterIndexed { i, _ -> i != 1 }.map { it.first }.take(3),
                 hint = "Hubungkan fungsi tersebut dengan organ tumbuhan.",
-                explanation = "${p2.first} memiliki fungsi ${p2.second.lowercase()}.",
+                explanation = "Fungsi ${p2.first.lowercase()}: ${p2.second.lowercase()}.",
                 difficulty = 1,
                 rng = rng
             ),
@@ -813,8 +813,8 @@ object NonMathQuestionGenerator {
                 type = "match",
                 prompt = "Pasangkan bagian tumbuhan dengan fungsinya!",
                 audioText = "Pasangkan bagian tumbuhan dengan fungsinya yang tepat.",
-                options = parts.take(3).map { "${it.first}=${it.second.take(32)}" },
-                answer = parts.take(3).joinToString("|") { "${it.first}=${it.second.take(32)}" },
+                options = parts.take(3).map { "${it.first}=${partShort(it.first)}" },
+                answer = parts.take(3).joinToString("|") { "${it.first}=${partShort(it.first)}" },
                 hint = "Cocokkan organ tumbuhan dengan tugas utamanya.",
                 explanation = parts.take(3).joinToString("; ") { "${it.first}: ${it.second}" } + ".",
                 difficulty = 2
@@ -976,7 +976,7 @@ object NonMathQuestionGenerator {
                 id = "dyn-ipas-b4-$salt-2",
                 skillId = skillId,
                 cpRef = cpRef,
-                prompt = "Kearifan budaya '${c1.first}' berasal dari daerah ...",
+                prompt = "Warisan budaya \"${c1.first}\" berasal dari daerah ...",
                 answer = c1.second,
                 distractors = cultures.drop(1).map { it.second }.take(3),
                 hint = "Ingat kekayaan budaya Nusantara dari Sabang sampai Merauke.",
@@ -1075,11 +1075,11 @@ object NonMathQuestionGenerator {
                 id = "dyn-ipas-c2-$salt-1",
                 skillId = skillId,
                 cpRef = cpRef,
-                prompt = "Apa fungsi utama organ '${o1.first}' pada tubuh manusia?",
+                prompt = "Apa fungsi utama organ \"${o1.first}\" pada tubuh manusia?",
                 answer = o1.second,
                 distractors = organs.drop(1).map { it.second }.take(3),
                 hint = "Ingat sistem tubuh (pernapasan, peredaran darah, pencernaan).",
-                explanation = "${o1.first} berfungsi ${o1.second.lowercase()}.",
+                explanation = "Fungsi ${o1.first.lowercase()}: ${o1.second.lowercase()}.",
                 difficulty = 1,
                 rng = rng
             ),
@@ -1087,11 +1087,11 @@ object NonMathQuestionGenerator {
                 id = "dyn-ipas-c2-$salt-2",
                 skillId = skillId,
                 cpRef = cpRef,
-                prompt = "Organ tubuh yang bertugas '${o2.second.lowercase()}' adalah ...",
+                prompt = "Organ tubuh dengan fungsi \"${o2.second.lowercase()}\" adalah ...",
                 answer = o2.first,
                 distractors = organs.filterIndexed { i, _ -> i != 1 }.map { it.first }.take(3),
                 hint = "Pikirkan organ yang bekerja pada proses tersebut.",
-                explanation = "${o2.first} memiliki tugas utama ${o2.second.lowercase()}.",
+                explanation = "Fungsi ${o2.first.lowercase()}: ${o2.second.lowercase()}.",
                 difficulty = 2,
                 rng = rng
             ),
@@ -1116,8 +1116,8 @@ object NonMathQuestionGenerator {
             Triple("Merkurius", "Planet terdekat dari Matahari", "Merkurius adalah planet pertama dari Matahari."),
             Triple("Venus", "Planet terpanas dan sering disebut Bintang Fajar", "Atmosfer tebal Venus menahan panas sangat tinggi."),
             Triple("Mars", "Dijuluki Planet Merah karena permukaan berkarat besi", "Mars dikenal sebagai Planet Merah."),
-            Triple("Jupiter", "Planet terbesar di Tata Surya", "Jupiter memiliki ukuran jauh lebih besar dari planet lain."),
-            Triple("Saturnus", "Planet bercincin paling terang dan indah", "Cincin Saturnus tersusun dari es dan batuan."),
+            Triple("Yupiter", "Planet terbesar di Tata Surya", "Yupiter memiliki ukuran jauh lebih besar daripada planet lain."),
+            Triple("Saturnus", "Planet dengan cincin yang paling jelas dan indah", "Cincin Saturnus tersusun dari es dan batuan."),
             Triple("Neptunus", "Planet terjauh dari Matahari yang berwarna biru", "Neptunus berada di orbit terluar Tata Surya.")
         ).shuffled(rng)
 
@@ -1136,7 +1136,7 @@ object NonMathQuestionGenerator {
                 prompt = "Planet manakah yang dikenal sebagai \"${p1.second}\"?",
                 answer = p1.first,
                 distractors = planets.drop(1).map { it.first }.take(3),
-                hint = "Ingat urutan planet: Merkurius, Venus, Bumi, Mars, Jupiter, Saturnus, Uranus, Neptunus.",
+                hint = "Ingat urutan planet: Merkurius, Venus, Bumi, Mars, Yupiter, Saturnus, Uranus, Neptunus.",
                 explanation = p1.third,
                 difficulty = 1,
                 rng = rng
@@ -1186,7 +1186,7 @@ object NonMathQuestionGenerator {
                 id = "dyn-ipas-c4-$salt-1",
                 skillId = skillId,
                 cpRef = cpRef,
-                prompt = "Siapakah atau kapankah \"${f1.first}\"?",
+                prompt = "Pilih jawaban yang tepat untuk \"${f1.first}\".",
                 answer = f1.second,
                 distractors = facts.drop(1).map { it.second }.take(3),
                 hint = "Ingat peristiwa penting kemerdekaan bangsa Indonesia.",
@@ -1213,8 +1213,8 @@ object NonMathQuestionGenerator {
                 type = "match",
                 prompt = "Pasangkan peristiwa/peran kemerdekaan dengan tokoh atau tanggalnya!",
                 audioText = "Pasangkan peristiwa kemerdekaan dengan tokoh atau tanggalnya.",
-                options = facts.take(3).map { "${it.first.take(28)}=${it.second}" },
-                answer = facts.take(3).joinToString("|") { "${it.first.take(28)}=${it.second}" },
+                options = facts.take(3).map { "${sejarahShort(it.first)}=${it.second}" },
+                answer = facts.take(3).joinToString("|") { "${sejarahShort(it.first)}=${it.second}" },
                 hint = "Hubungkan setiap peran sejarah dengan tokoh/tanggal yang tepat.",
                 explanation = facts.take(3).joinToString("; ") { it.third },
                 difficulty = 2
@@ -1306,7 +1306,7 @@ object NonMathQuestionGenerator {
         val norms = listOf(
             Triple("Memakai helm dan berhenti saat lampu lalu lintas merah", "Norma Hukum", "Norma hukum dibuat negara dan bersifat mengikat dengan sanksi tegas."),
             Triple("Mengucapkan permisi dan berbicara sopan kepada orang yang lebih tua", "Norma Kesopanan", "Norma kesopanan bersumber dari tata pergaulan masyarakat."),
-            Triple("Berkata jujur dan tidak mengambil barang milik teman", "Norma Kesusilaan", "Norma kesusilaan bersumber dari hati nurani manusia."),
+            Triple("Berkata jujur kepada teman dan orang tua", "Norma Kesusilaan", "Norma kesusilaan bersumber dari hati nurani manusia."),
             Triple("Beribadah sesuai agama dan kepercayaan masing-masing", "Norma Agama", "Norma agama bersumber dari ajaran Tuhan Yang Maha Esa.")
         ).shuffled(rng)
 
@@ -1363,7 +1363,7 @@ object NonMathQuestionGenerator {
                 id = "dyn-pai-a-$salt-${i + 1}",
                 skillId = skillId,
                 cpRef = cpRef,
-                prompt = "Kalimat thayyibah yang baik diucapkan \"${p.first}\" adalah ...",
+                prompt = "Kalimat thayyibah yang diucapkan ${p.first.lowercase()} adalah ...",
                 answer = p.second,
                 distractors = phrases.filter { it != p }.map { it.second }.take(3),
                 hint = "Ingat adab mengucapkan kalimat baik sehari-hari.",
@@ -1427,7 +1427,7 @@ object NonMathQuestionGenerator {
     private fun genPaiZakatPeduli(skillId: String, cpRef: String, salt: Int, rng: Random): List<PracticeItem> {
         val qs = listOf(
             Triple("Zakat yang wajib dikeluarkan menjelang Hari Raya Idulfitri berupa makanan pokok disebut ...", "Zakat Fitrah", listOf("Zakat Emas", "Sedekah Jalan", "Wakaf Tanah")),
-            Triple("Berbagi rezeki dengan tulus tanpa ditentukan jumlah minimalnya untuk membantu sesama disebut ...", "Sedekah", listOf("Hutang", "Pajak", "Pinjaman")),
+            Triple("Berbagi rezeki dengan tulus tanpa ditentukan jumlah minimalnya untuk membantu sesama disebut ...", "Sedekah", listOf("Utang", "Pajak", "Pinjaman")),
             Triple("Hikmah utama berbagi kepada fakir miskin adalah ...", "Menumbuhkan kepedulian dan membersihkan harta", listOf("Membuat kita sombong", "Mengurangi persaudaraan", "Menunda kebaikan"))
         ).shuffled(rng)
 
@@ -1466,7 +1466,7 @@ object NonMathQuestionGenerator {
         ).random(rng)
         val day = listOf("Senin pagi", "Rabu siang", "Sabtu pagi", "Jumat pagi").random(rng)
 
-        val p1 = "Pada hari $day, $hero dan $friend pergi ke $place. Sebelum memulai, mereka mengucapkan Bismillah lalu bersemangat ${activity.first}."
+        val p1 = "Pada $day, $hero dan $friend pergi ke $place. Sebelum memulai, mereka mengucapkan Bismillah, lalu dengan semangat mulai ${activity.first}."
         val p2 = "Di sana, $hero mengajak $friend bekerja sama dengan tertib dan jujur. Mereka menyadari bahwa ${activity.second}."
 
         val questions = listOf(
@@ -1474,7 +1474,7 @@ object NonMathQuestionGenerator {
                 id = "dyn-read-id-$salt-1",
                 skillId = skillId,
                 cpRef = cpRef,
-                prompt = "Ke manakah $hero dan $friend pergi pada hari $day?",
+                prompt = "Ke manakah $hero dan $friend pergi pada $day?",
                 answer = place.replaceFirstChar { it.uppercase() },
                 distractors = places.filter { it != place }.shuffled(rng).take(3).map { it.replaceFirstChar { c -> c.uppercase() } },
                 hint = "Lihat kalimat pertama pada cerita.",
@@ -1490,7 +1490,7 @@ object NonMathQuestionGenerator {
                 answer = activity.first.replaceFirstChar { it.uppercase() },
                 distractors = listOf("Bermain hujan deras", "Tidur di kelas", "Berlari di jalan raya"),
                 hint = "Cari kata kerja kegiatan mereka di paragraf pertama.",
-                explanation = "$hero dan $friend bersemangat ${activity.first}.",
+                explanation = "$hero dan $friend dengan semangat mulai ${activity.first}.",
                 difficulty = 1,
                 rng = rng
             ),
@@ -1569,7 +1569,7 @@ object NonMathQuestionGenerator {
                 cpRef = cpRef,
                 prompt = "What delicious food did $hero eat in $city?",
                 answer = food.replaceFirstChar { it.uppercase() },
-                distractors = listOf("fried rice", "satay", "sweet mango", "noodles").filter { it != food }.take(3).map { it.replaceFirstChar { c -> c.uppercase() } },
+                distractors = listOf("fried rice", "grilled fish", "sweet mango", "noodles").filter { it != food }.take(3).map { it.replaceFirstChar { c -> c.uppercase() } },
                 hint = "Check paragraph 2 after the word 'ate'.",
                 explanation = "$hero ate delicious $food in $city.",
                 difficulty = 2,
@@ -1590,6 +1590,22 @@ object NonMathQuestionGenerator {
             ),
             questions = questions
         )
+    }
+
+    private fun partShort(name: String): String = when (name) {
+        "Akar" -> "Menyerap air dari tanah"
+        "Batang" -> "Menopang tumbuhan"
+        "Daun" -> "Tempat fotosintesis"
+        "Bunga" -> "Tempat terbentuk buah"
+        else -> "Melindungi biji"
+    }
+
+    private fun sejarahShort(fact: String): String = when {
+        fact.contains("Proklamasi Kemerdekaan Indonesia") && fact.startsWith("Tanggal") -> "Tanggal Proklamasi"
+        fact.contains("mengetik") -> "Pengetik naskah Proklamasi"
+        fact.contains("menjahit") -> "Penjahit bendera pusaka"
+        fact.contains("Sumpah Pemuda") -> "Hari Sumpah Pemuda"
+        else -> "Pencipta lagu Indonesia Raya"
     }
 
     private fun mcq(

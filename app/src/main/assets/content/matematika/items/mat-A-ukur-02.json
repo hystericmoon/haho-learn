@@ -4,8 +4,8 @@
     "skill_id": "mat-A-ukur-02-s1",
     "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
     "type": "mcq",
-    "prompt": "Di antara benda ini, mana yang paling panjang? jalan raya, pohon kelapa, tongkat, kunci.",
-    "audio_text": "Di antara benda ini, mana yang paling panjang? jalan raya, pohon kelapa, tongkat, kunci. Pilih: tongkat, pohon kelapa, jalan raya, atau kunci.",
+    "prompt": "Mana yang paling panjang di antara benda ini: jalan raya, pohon kelapa, tongkat, kunci?",
+    "audio_text": "Mana yang paling panjang di antara benda ini: jalan raya, pohon kelapa, tongkat, kunci? Pilih: tongkat, pohon kelapa, jalan raya, atau kunci.",
     "options": [
       "tongkat",
       "pohon kelapa",
@@ -104,8 +104,8 @@
     "skill_id": "mat-A-ukur-02-s1",
     "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
     "type": "mcq",
-    "prompt": "Di antara benda ini, mana yang paling ringan? buku tulis, sepeda motor, semangka, batu besar.",
-    "audio_text": "Di antara benda ini, mana yang paling ringan? buku tulis, sepeda motor, semangka, batu besar. Pilih: buku tulis, semangka, sepeda motor, atau batu besar.",
+    "prompt": "Mana yang paling ringan di antara benda ini: buku tulis, sepeda motor, semangka, batu besar?",
+    "audio_text": "Mana yang paling ringan di antara benda ini: buku tulis, sepeda motor, semangka, batu besar? Pilih: buku tulis, semangka, sepeda motor, atau batu besar.",
     "options": [
       "buku tulis",
       "semangka",
@@ -157,7 +157,7 @@
       "3"
     ],
     "answer": "6",
-    "hint": "Dua buah berarti jumlah kelereng ditambah dua kali.",
+    "hint": "Dua buah berarti berat satu buah dihitung dua kali.",
     "explanation": "3 + 3 = 6 kelereng.",
     "difficulty": 1,
     "check": {
@@ -170,8 +170,8 @@
     "skill_id": "mat-A-ukur-02-s1",
     "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
     "type": "mcq",
-    "prompt": "Di antara benda ini, mana yang paling panjang? tiang bendera, kancing, tongkat, penggaris.",
-    "audio_text": "Di antara benda ini, mana yang paling panjang? tiang bendera, kancing, tongkat, penggaris. Pilih: penggaris, tongkat, tiang bendera, atau kancing.",
+    "prompt": "Mana yang paling panjang di antara benda ini: tiang bendera, kancing, tongkat, penggaris?",
+    "audio_text": "Mana yang paling panjang di antara benda ini: tiang bendera, kancing, tongkat, penggaris? Pilih: penggaris, tongkat, tiang bendera, atau kancing.",
     "options": [
       "penggaris",
       "tongkat",
@@ -270,8 +270,8 @@
     "skill_id": "mat-A-ukur-02-s1",
     "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
     "type": "mcq",
-    "prompt": "Di antara benda ini, mana yang paling ringan? kapas, bulu ayam, buku tulis, sepeda motor.",
-    "audio_text": "Di antara benda ini, mana yang paling ringan? kapas, bulu ayam, buku tulis, sepeda motor. Pilih: kapas, sepeda motor, buku tulis, atau bulu ayam.",
+    "prompt": "Mana yang paling ringan di antara benda ini: kapas, bulu ayam, buku tulis, sepeda motor?",
+    "audio_text": "Mana yang paling ringan di antara benda ini: kapas, bulu ayam, buku tulis, sepeda motor? Pilih: kapas, sepeda motor, buku tulis, atau bulu ayam.",
     "options": [
       "kapas",
       "sepeda motor",
@@ -314,8 +314,8 @@
     "skill_id": "mat-A-ukur-02-s1",
     "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
     "type": "mcq",
-    "prompt": "Di antara benda ini, mana yang paling panjang? penggaris, jalan raya, kancing, tongkat.",
-    "audio_text": "Di antara benda ini, mana yang paling panjang? penggaris, jalan raya, kancing, tongkat. Pilih: tongkat, penggaris, jalan raya, atau kancing.",
+    "prompt": "Mana yang paling panjang di antara benda ini: penggaris, jalan raya, kancing, tongkat?",
+    "audio_text": "Mana yang paling panjang di antara benda ini: penggaris, jalan raya, kancing, tongkat? Pilih: tongkat, penggaris, jalan raya, atau kancing.",
     "options": [
       "tongkat",
       "penggaris",
@@ -440,7 +440,7 @@
       "9"
     ],
     "answer": "8",
-    "hint": "Dua buah berarti jumlah kelereng ditambah dua kali.",
+    "hint": "Dua buah berarti berat satu buah dihitung dua kali.",
     "explanation": "4 + 4 = 8 kelereng.",
     "difficulty": 2,
     "check": {
@@ -463,7 +463,7 @@
     ],
     "answer": "14",
     "hint": "Cari bilangan jengkal yang paling besar.",
-    "explanation": "14 jengkal adalah yang terbanyak, jadi paling panjang.",
+    "explanation": "Jengkal terbanyak adalah 14, jadi tali itu paling panjang.",
     "difficulty": 2,
     "check": {
       "expr": "max([6, 14, 12])",
@@ -475,8 +475,8 @@
     "skill_id": "mat-A-ukur-02-s1",
     "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
     "type": "mcq",
-    "prompt": "Di antara benda ini, mana yang paling pendek? pohon kelapa, pensil, jalan raya, tongkat.",
-    "audio_text": "Di antara benda ini, mana yang paling pendek? pohon kelapa, pensil, jalan raya, tongkat. Pilih: tongkat, pohon kelapa, pensil, atau jalan raya.",
+    "prompt": "Mana yang paling pendek di antara benda ini: pohon kelapa, pensil, jalan raya, tongkat?",
+    "audio_text": "Mana yang paling pendek di antara benda ini: pohon kelapa, pensil, jalan raya, tongkat? Pilih: tongkat, pohon kelapa, pensil, atau jalan raya.",
     "options": [
       "tongkat",
       "pohon kelapa",
@@ -540,7 +540,7 @@
       "6"
     ],
     "answer": "8",
-    "hint": "Dua buah berarti jumlah kelereng ditambah dua kali.",
+    "hint": "Dua buah berarti berat satu buah dihitung dua kali.",
     "explanation": "4 + 4 = 8 kelereng.",
     "difficulty": 2,
     "check": {
@@ -563,7 +563,7 @@
     ],
     "answer": "13",
     "hint": "Cari bilangan jengkal yang paling besar.",
-    "explanation": "13 jengkal adalah yang terbanyak, jadi paling panjang.",
+    "explanation": "Jengkal terbanyak adalah 13, jadi tali itu paling panjang.",
     "difficulty": 2,
     "check": {
       "expr": "max([13, 11, 3])",
@@ -575,8 +575,8 @@
     "skill_id": "mat-A-ukur-02-s1",
     "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
     "type": "mcq",
-    "prompt": "Di antara benda ini, mana yang paling pendek? kancing, pensil, jalan raya, tiang bendera.",
-    "audio_text": "Di antara benda ini, mana yang paling pendek? kancing, pensil, jalan raya, tiang bendera. Pilih: pensil, tiang bendera, kancing, atau jalan raya.",
+    "prompt": "Mana yang paling pendek di antara benda ini: kancing, pensil, jalan raya, tiang bendera?",
+    "audio_text": "Mana yang paling pendek di antara benda ini: kancing, pensil, jalan raya, tiang bendera? Pilih: pensil, tiang bendera, kancing, atau jalan raya.",
     "options": [
       "pensil",
       "tiang bendera",
@@ -675,7 +675,7 @@
     ],
     "answer": "15",
     "hint": "Cari bilangan jengkal yang paling besar.",
-    "explanation": "15 jengkal adalah yang terbanyak, jadi paling panjang.",
+    "explanation": "Jengkal terbanyak adalah 15, jadi tali itu paling panjang.",
     "difficulty": 3,
     "check": {
       "expr": "max([12, 9, 15])",
@@ -753,7 +753,7 @@
     ],
     "answer": "15",
     "hint": "Cari bilangan jengkal yang paling besar.",
-    "explanation": "15 jengkal adalah yang terbanyak, jadi paling panjang.",
+    "explanation": "Jengkal terbanyak adalah 15, jadi tali itu paling panjang.",
     "difficulty": 3,
     "check": {
       "expr": "max([7, 15, 8])",

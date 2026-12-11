@@ -29,7 +29,7 @@ DATAR = [("Roda sepeda berbentuk ...", "Lingkaran"), ("Jam dinding bulat berbent
 def datar(r):
     p, a = r.choice(DATAR)
     wr = [x for x in ("Lingkaran", "Persegi", "Segitiga", "Persegi panjang") if x != a]
-    return mk(p, f'"{a}"', "text", "Bayangkan bentuk benda itu, lalu hitung sisi dan sudutnya.", f"{p.replace('...', a)}.".replace("berbentuk " + a + ".", "berbentuk " + a.lower() + "."), wr, audio=say(p).replace("berapa", "apa") + "?")
+    return mk(p, f'"{a}"', "text", "Bayangkan bentuk benda itu, lalu hitung sisi dan sudutnya.", f"{p.replace('...', a)}.".replace("berbentuk " + a + ".", "berbentuk " + a.lower() + "."), wr, audio=say(p).replace("titik-titik", "apa") + "?")
 
 
 def hitung(r):
@@ -68,7 +68,7 @@ RUANG = [("Bola basket berbentuk ...", "Bola"), ("Kelereng berbentuk ...", "Bola
 def ruang(r):
     p, a = r.choice(RUANG)
     wr = [x for x in ("Kubus", "Balok", "Kerucut", "Bola") if x != a]
-    return mk(p, f'"{a}"', "text", "Ingat bentuk benda itu: bundar, runcing, atau bersudut.", f"{p.replace('...', a.lower())}.".replace("berbentuk " + a.lower() + ".", "berbentuk " + a.lower() + "."), wr, audio=say(p).replace("berapa", "apa") + "?")
+    return mk(p, f'"{a}"', "text", "Ingat bentuk benda itu: bundar, runcing, atau bersudut.", f"{p.replace('...', a.lower())}.".replace("berbentuk " + a.lower() + ".", "berbentuk " + a.lower() + "."), wr, audio=say(p).replace("titik-titik", "apa") + "?")
 
 
 def ruang_hitung(r):

@@ -19,8 +19,8 @@
     "type": "mcq",
     "prompt": "Pohon beringin yang rindang dan berakar kuat adalah lambang sila ke-...",
     "audio_text": "Pohon beringin yang rindang adalah lambang sila ke berapa?",
-    "options": ["Sila ke-3 (Persatuan Indonesia)", "Sila ke-2", "Sila ke-4", "Sila ke-5"],
-    "answer": "Sila ke-3 (Persatuan Indonesia)",
+    "options": ["Sila ke-3", "Sila ke-2", "Sila ke-4", "Sila ke-5"],
+    "answer": "Sila ke-3",
     "hint": "Pohon beringin tempat semua orang berteduh bersama melambangkan persatuan.",
     "explanation": "Pohon beringin melambangkan Sila ke-3, Persatuan Indonesia.",
     "difficulty": 1
@@ -35,7 +35,7 @@
     "options": ["Rantai emas=Sila ke-2", "Kepala banteng=Sila ke-4", "Padi dan kapas=Sila ke-5"],
     "answer": "Rantai emas=Sila ke-2|Kepala banteng=Sila ke-4|Padi dan kapas=Sila ke-5",
     "hint": "Padi dan kapas adalah lambang kemakmuran pada sila terakhir (ke-5).",
-    "explanation": "Rantai emas = Sila ke-2, Kepala banteng = Sila ke-4, dan Padi dan kapas = Sila ke-5.",
+    "explanation": "Rantai emas = Sila ke-2, Kepala banteng = Sila ke-4, serta padi dan kapas = Sila ke-5.",
     "difficulty": 2
   },
   {
@@ -45,8 +45,8 @@
     "type": "mcq",
     "prompt": "Warna bendera kebangsaan Indonesia adalah ...",
     "audio_text": "Apa warna bendera kebangsaan Indonesia?",
-    "options": ["Merah dan Putih", "Merah dan Kuning", "Biru dan Putih", "Hijau dan Putih"],
-    "answer": "Merah dan Putih",
+    "options": ["Merah dan putih", "Merah dan kuning", "Biru dan putih", "Hijau dan putih"],
+    "answer": "Merah dan putih",
     "hint": "Merah artinya berani, putih artinya suci.",
     "explanation": "Bendera Indonesia bernama Sang Saka Merah Putih.",
     "difficulty": 1

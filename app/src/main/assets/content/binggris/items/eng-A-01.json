@@ -25,7 +25,7 @@
       "Yellow=Kuning"
     ],
     "answer": "Red=Merah|Blue=Biru|Yellow=Kuning",
-    "hint": "Red seperti warna bendera atas kita, Blue seperti langit cerah, Yellow seperti matahari.",
+    "hint": "Red seperti warna bagian atas bendera kita, Blue seperti langit cerah, Yellow seperti matahari.",
     "explanation": "Red = Merah, Blue = Biru, dan Yellow = Kuning.",
     "difficulty": 1
   },
@@ -47,12 +47,12 @@
     "skill_id": "eng-A-01-s1",
     "cp_ref": "046/H/KR/2025:eng-A-menyimak",
     "type": "mcq",
-    "prompt": "Temanmu berkata: 'Thank you!' Jawaban sopan dalam bahasa Inggris yang artinya 'Sama-sama' adalah ...",
+    "prompt": "Temanmu berkata: \"Thank you!\" Jawaban sopan dalam bahasa Inggris yang artinya \"Sama-sama\" adalah ...",
     "audio_text": "Your friend says Thank you! What is the polite reply?",
     "options": ["You are welcome", "Good evening", "I am seven", "Open the door"],
     "answer": "You are welcome",
     "hint": "Ucapan balasan setelah seseorang berterima kasih.",
-    "explanation": "Ketika teman mengucapkan 'Thank you', kita membalas dengan 'You are welcome' (Sama-sama).",
+    "explanation": "Ketika teman mengucapkan \"Thank you\", kita membalas dengan \"You are welcome\" (Sama-sama).",
     "difficulty": 2
   }
 ]

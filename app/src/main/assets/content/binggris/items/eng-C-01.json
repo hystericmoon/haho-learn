@@ -4,7 +4,7 @@
   "cp_ref": "046/H/KR/2025:eng-C-membaca",
   "title": "A Trip to Yogyakarta",
   "scene": "market",
-  "audio_text": "Last Sunday, Sari and her family went to Yogyakarta by train. The journey was comfortable and fun. In the morning, they visited a traditional batik museum and saw colorful patterns. At noon, they ate warm gudeg together. Before going home, Sari bought a small wooden angklung souvenir for her best friend.",
+  "audio_text": "Last Sunday, Sari and her family went to Yogyakarta by train. The journey was comfortable and fun. In the morning, they visited a traditional batik museum and saw colorful patterns on cloth. At noon, they ate warm gudeg together. Before going home, Sari bought a small souvenir for her best friend.",
   "paragraphs": [
     "Last Sunday, Sari and her family went to Yogyakarta by train. The journey was comfortable and fun.",
     "In the morning, they visited a traditional batik museum and saw colorful patterns on cloth.",
@@ -39,7 +39,7 @@
       "options": ["By train", "By ship", "By bicycle", "By helicopter"],
       "answer": "By train",
       "hint": "Look at the first sentence of the story.",
-      "explanation": "Kalimat pertama menyebutkan: 'Sari and her family went to Yogyakarta by train' (naik kereta api).",
+      "explanation": "Kalimat pertama menyebutkan: \"Sari and her family went to Yogyakarta by train\" (naik kereta api).",
       "difficulty": 1
     },
     {
@@ -57,7 +57,7 @@
       ],
       "answer": "Colorful patterns on cloth",
       "hint": "Check the second paragraph about the morning visit.",
-      "explanation": "Di museum batik, Sari melihat motif kain berwarna-warni ('colorful patterns on cloth').",
+      "explanation": "Di museum batik, Sari melihat motif kain berwarna-warni (\"colorful patterns on cloth\").",
       "difficulty": 1
     },
     {
@@ -70,7 +70,7 @@
       "options": ["Her best friend", "The train driver", "A museum guard", "Her neighbor's cat"],
       "answer": "Her best friend",
       "hint": "Read the last sentence carefully.",
-      "explanation": "Sari membeli oleh-oleh kecil untuk sahabatnya ('for her best friend').",
+      "explanation": "Sari membeli oleh-oleh kecil untuk sahabatnya (\"for her best friend\").",
       "difficulty": 2
     }
   ]

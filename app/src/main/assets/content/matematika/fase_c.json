@@ -9,7 +9,7 @@
     {
       "id": "mat-C-bilangan",
       "name": "Bilangan",
-      "cp_text": "Peserta didik menunjukkan pemahaman pada bilangan cacah sampai 1.000.000, menyelesaikan masalah berkaitan dengan KPK dan FPB, serta melakukan operasi hitung pecahan, desimal, dan persen.",
+      "cp_text": "Menunjukkan pemahaman dan intuisi bilangan (number sense) pada bilangan cacah sampai 1.000.000; membaca, menulis, menentukan nilai tempat, membandingkan, mengurutkan, melakukan komposisi dan dekomposisi bilangan; menyelesaikan masalah yang berkaitan dengan uang; melakukan operasi penjumlahan, pengurangan, perkalian, dan pembagian bilangan cacah sampai 100.000; serta menyelesaikan masalah yang berkaitan dengan KPK dan FPB. Murid dapat membandingkan dan mengurutkan berbagai pecahan termasuk pecahan campuran, melakukan operasi penjumlahan dan pengurangan pecahan, serta melakukan operasi perkalian dan pembagian pecahan dengan bilangan asli; mengubah pecahan menjadi berbagai bentuk pecahan lain, serta membandingkan dan mengurutkan bilangan desimal (satu angka di belakang koma).",
       "topics": [
         {
           "id": "mat-C-bil-03",
@@ -100,7 +100,7 @@
     {
       "id": "mat-C-aljabar",
       "name": "Aljabar",
-      "cp_text": "Peserta didik dapat mengisi nilai yang belum diketahui dalam kalimat matematika perkalian dan pembagian, serta bernalar secara proporsional menggunakan rasio untuk menyelesaikan masalah sehari-hari.",
+      "cp_text": "Menemukan nilai yang belum diketahui dalam kalimat matematika yang melibatkan penjumlahan, pengurangan, perkalian, dan pembagian pada bilangan cacah sampai 1000 dengan menggunakan sifat-sifat bilangan dan operasinya. Murid dapat mengidentifikasi, meniru, dan mengembangkan pola bilangan membesar dan mengecil yang melibatkan perkalian dan pembagian; bernalar secara proporsional untuk menyelesaikan masalah sehari-hari dengan rasio satuan; menggunakan operasi perkalian dan pembagian dalam menyelesaikan masalah sehari- hari yang terkait dengan proporsi.",
       "topics": [
         {
           "id": "mat-C-alj-02",
@@ -135,7 +135,7 @@
     {
       "id": "mat-C-pengukuran",
       "name": "Pengukuran",
-      "cp_text": "Peserta didik dapat menentukan keliling dan luas berbagai bentuk bangun datar (segitiga, segiempat, dan segibanyak) serta gabungannya, dan menghitung durasi waktu serta besar sudut.",
+      "cp_text": "Menentukan keliling dan luas berbagai bentuk bangun datar (segitiga, segiempat, dan segi banyak) serta gabungannya; menghitung durasi waktu dan mengukur besar sudut pada bangun datar atau yang dibentuk dari dua garis berpotongan.",
       "topics": [
         {
           "id": "mat-C-ukur-01",
@@ -184,7 +184,7 @@
     {
       "id": "mat-C-geometri",
       "name": "Geometri",
-      "cp_text": "Peserta didik dapat mengonstruksi dan mengurai bangun ruang (kubus, balok, dan gabungannya), menghitung volume kubus/balok, serta menentukan lokasi pada peta berpetak.",
+      "cp_text": "Mengkonstruksi dan mengurai bangun ruang (kubus, balok, dan gabungannya) dan mengenali visualisasi spasial (bagian depan, atas, dan samping); membandingkan karakteristik antar bangun datar dan antar bangun ruang; serta menentukan lokasi pada peta yang menggunakan sistem berpetak.",
       "topics": [
         {
           "id": "mat-C-geo-03",
@@ -233,7 +233,7 @@
     {
       "id": "mat-C-data",
       "name": "Analisis Data & Peluang",
-      "cp_text": "Peserta didik dapat mengurutkan, membandingkan, menganalisis data (rata-rata, modus), serta menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
+      "cp_text": "Mengurutkan, membandingkan, menyajikan, dan menganalisis data banyak benda dan data hasil pengukuran dalam bentuk gambar, piktogram, diagram batang, dan tabel frekuensi untuk mendapatkan informasi; menentukan kejadian dengan kemungkinan yang lebih besar atau lebih kecil dalam suatu percobaan acak.",
       "topics": [
         {
           "id": "mat-C-data-02",

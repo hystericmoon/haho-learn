@@ -9,7 +9,7 @@
     {
       "id": "mat-B-bilangan",
       "name": "Bilangan",
-      "cp_text": "Peserta didik menunjukkan pemahaman dan intuisi bilangan pada bilangan cacah sampai 10.000, melakukan penjumlahan dan pengurangan bersusun sampai 1.000, perkalian dan pembagian sampai 100, serta memahami pecahan senilai dan desimal persepuluhan dan perseratusan.",
+      "cp_text": "Memiliki pemahaman dan intuisi bilangan (number sense) pada bilangan cacah sampai ￼ 10.000; membaca, menulis, membandingkan, dan mengurutkan bilangan; menentukan dan menggunakan nilai tempat; melakukan komposisi dan dekomposisi bilangan cacah sampai 10.000. Murid dapat melakukan dan menyelesaikan masalah operasi bilangan penjumlahan dan pengurangan bilangan cacah sampai 1.000; melakukan dan menyelesaikan masalah operasi perkalian dan pembagian bilangan cacah sampai 100 dengan bantuan benda konkret, gambar dan simbol; mengenal kelipatan dan faktor. Murid dapat melakukan perbandingan dan pengurutan pecahan dengan pembilang satu dan antar pecahan dengan penyebut yang sama; mengenal dan dapat menerapkan pecahan senilai, memiliki intuisi pecahan dan desimal, serta dapat menentukan pecahan sebagai desimal dan persen.",
       "topics": [
         {
           "id": "mat-B-bil-01",
@@ -128,7 +128,7 @@
     {
       "id": "mat-B-aljabar",
       "name": "Aljabar",
-      "cp_text": "Peserta didik dapat mengisi nilai yang belum diketahui dalam sebuah kalimat matematika yang berkaitan dengan penjumlahan dan pengurangan, serta mengidentifikasi pola bilangan membesar dan mengecil.",
+      "cp_text": "Menemukan nilai yang tidak diketahui dalam kalimat matematika yang melibatkan penjumlahan dan pengurangan pada bilangan cacah sampai 100, dengan menggunakan sifat-sifat bilangan dan operasinya. Murid dapat mengidentifikasi, meniru, dan mengembangkan pola gambar atau objek sederhana dan pola bilangan membesar dan mengecil yang dapat melibatkan penjumlahan dan pengurangan pada bilangan cacah sampai 100.",
       "topics": [
         {
           "id": "mat-B-alj-01",
@@ -163,7 +163,7 @@
     {
       "id": "mat-B-pengukuran",
       "name": "Pengukuran",
-      "cp_text": "Peserta didik dapat mengukur panjang dan berat benda menggunakan satuan baku, menentukan hubungan antar-satuan baku panjang (cm, m), mengukur waktu dan uang, serta luas dengan satuan tidak baku dan baku.",
+      "cp_text": "Mengukur panjang dan berat benda menggunakan satuan baku; menentukan hubungan antar-satuan baku panjang (cm, m) dan antar-satuan berat (g, kg); serta mengukur dan mengestimasi luas dan volume menggunakan satuan tidak baku dan satuan baku berupa bilangan cacah.",
       "topics": [
         {
           "id": "mat-B-ukur-01",
@@ -212,7 +212,7 @@
     {
       "id": "mat-B-geometri",
       "name": "Geometri",
-      "cp_text": "Peserta didik dapat mendeskripsikan ciri berbagai bentuk bangun datar (segiempat, segitiga, segibanyak) serta mengenal sudut siku-siku, lancip, dan tumpul.",
+      "cp_text": "Mendeskripsikan ciri berbagai bentuk bangun datar (segiempat, segitiga, segi banyak); menyusun (komposisi) dan mengurai (dekomposisi) berbagai bangun datar dengan lebih dari satu cara jika memungkinkan.",
       "topics": [
         {
           "id": "mat-B-geo-01",
@@ -233,7 +233,7 @@
     {
       "id": "mat-B-data",
       "name": "Analisis Data",
-      "cp_text": "Peserta didik dapat mengurutkan, membandingkan, menyajikan, menganalisis dan menginterpretasi data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang.",
+      "cp_text": "Mengurutkan, membandingkan, menyajikan, menganalisis dan menginterpretasi data dalam bentuk tabel, diagram gambar, piktogram, dan diagram batang (skala satu satuan).",
       "topics": [
         {
           "id": "mat-B-data-01",

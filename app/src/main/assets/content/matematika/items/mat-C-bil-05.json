@@ -5,7 +5,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "mcq",
     "prompt": "Hitunglah: 6/8 × 6 = ...",
-    "audio_text": "Hitunglah: 6 per 8 dikali 6 sama dengan berapa",
+    "audio_text": "Hitunglah: enam per delapan dikali enam sama dengan titik-titik",
     "options": [
       "1 1/2",
       "4 1/2",
@@ -27,7 +27,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "mcq",
     "prompt": "Hitunglah: 4/5 × 4 = ...",
-    "audio_text": "Hitunglah: 4 per 5 dikali 4 sama dengan berapa",
+    "audio_text": "Hitunglah: empat per lima dikali empat sama dengan titik-titik",
     "options": [
       "1/5",
       "1 3/5",
@@ -49,7 +49,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "mcq",
     "prompt": "Hitunglah: 1/3 × 4 = ...",
-    "audio_text": "Hitunglah: 1 per 3 dikali 4 sama dengan berapa",
+    "audio_text": "Hitunglah: satu per tiga dikali empat sama dengan titik-titik",
     "options": [
       "1/12",
       "1/3",
@@ -71,7 +71,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "mcq",
     "prompt": "Hitunglah: 4/6 × 4 = ...",
-    "audio_text": "Hitunglah: 4 per 6 dikali 4 sama dengan berapa",
+    "audio_text": "Hitunglah: empat per enam dikali empat sama dengan titik-titik",
     "options": [
       "2 2/3",
       "1/6",
@@ -93,7 +93,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "input",
     "prompt": "Hitunglah: 1,5 × 9 = ...",
-    "audio_text": "Hitunglah: 1,5 dikali 9 sama dengan berapa",
+    "audio_text": "Hitunglah: satu koma lima dikali sembilan sama dengan titik-titik",
     "options": [],
     "answer": "13,5",
     "hint": "Kalikan tanpa koma, lalu letakkan koma kembali.",
@@ -110,7 +110,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "mcq",
     "prompt": "Hitunglah: 0,4 × 3 = ...",
-    "audio_text": "Hitunglah: 0,4 dikali 3 sama dengan berapa",
+    "audio_text": "Hitunglah: nol koma empat dikali tiga sama dengan titik-titik",
     "options": [
       "1,2",
       "0,12",
@@ -132,7 +132,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "mcq",
     "prompt": "Hitunglah: 0,8 × 3 = ...",
-    "audio_text": "Hitunglah: 0,8 dikali 3 sama dengan berapa",
+    "audio_text": "Hitunglah: nol koma delapan dikali tiga sama dengan titik-titik",
     "options": [
       "0,24",
       "24",
@@ -154,7 +154,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "mcq",
     "prompt": "Hitunglah: 3,2 × 7 = ...",
-    "audio_text": "Hitunglah: 3,2 dikali 7 sama dengan berapa",
+    "audio_text": "Hitunglah: tiga koma dua dikali tujuh sama dengan titik-titik",
     "options": [
       "2,24",
       "224",
@@ -176,7 +176,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "mcq",
     "prompt": "Bentuk desimal dari 9/20 adalah ...",
-    "audio_text": "Bentuk desimal dari 9 per 20 adalah berapa",
+    "audio_text": "Bentuk desimal dari sembilan per dua puluh adalah titik-titik",
     "options": [
       "0,45",
       "9,2",
@@ -198,7 +198,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "input",
     "prompt": "Bentuk desimal dari 1/2 adalah ...",
-    "audio_text": "Bentuk desimal dari 1 per 2 adalah berapa",
+    "audio_text": "Bentuk desimal dari satu per dua adalah titik-titik",
     "options": [],
     "answer": "0,5",
     "hint": "Ubah penyebut menjadi 10, 100, atau bagi pembilang dengan penyebut.",
@@ -215,7 +215,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "mcq",
     "prompt": "Hitunglah: 2/3 × 1/4 = ...",
-    "audio_text": "Hitunglah: 2 per 3 dikali 1 per 4 sama dengan berapa",
+    "audio_text": "Hitunglah: dua per tiga dikali satu per empat sama dengan titik-titik",
     "options": [
       "2 2/3",
       "2/7",
@@ -237,7 +237,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "input",
     "prompt": "Hitunglah: 1/3 × 1/8 = ...",
-    "audio_text": "Hitunglah: 1 per 3 dikali 1 per 8 sama dengan berapa",
+    "audio_text": "Hitunglah: satu per tiga dikali satu per delapan sama dengan titik-titik",
     "options": [],
     "answer": "1/24",
     "hint": "Kalikan pembilang dengan pembilang, penyebut dengan penyebut.",
@@ -254,7 +254,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "input",
     "prompt": "Hitunglah: 1/3 × 3/5 = ...",
-    "audio_text": "Hitunglah: 1 per 3 dikali 3 per 5 sama dengan berapa",
+    "audio_text": "Hitunglah: satu per tiga dikali tiga per lima sama dengan titik-titik",
     "options": [],
     "answer": "1/5",
     "hint": "Kalikan pembilang dengan pembilang, penyebut dengan penyebut.",
@@ -271,7 +271,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "mcq",
     "prompt": "Hitunglah: 4/5 × 5/6 = ...",
-    "audio_text": "Hitunglah: 4 per 5 dikali 5 per 6 sama dengan berapa",
+    "audio_text": "Hitunglah: empat per lima dikali lima per enam sama dengan titik-titik",
     "options": [
       "2/3",
       "1 9/11",
@@ -293,7 +293,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "input",
     "prompt": "Hitunglah: 2/3 ÷ 2/5 = ...",
-    "audio_text": "Hitunglah: 2 per 3 dibagi 2 per 5 sama dengan berapa",
+    "audio_text": "Hitunglah: dua per tiga dibagi dua per lima sama dengan titik-titik",
     "options": [],
     "answer": "1 2/3",
     "hint": "Mengubah pembagian menjadi perkalian dengan kebalikan pecahan kedua.",
@@ -310,7 +310,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "mcq",
     "prompt": "Hitunglah: 1/2 ÷ 3/5 = ...",
-    "audio_text": "Hitunglah: 1 per 2 dibagi 3 per 5 sama dengan berapa",
+    "audio_text": "Hitunglah: satu per dua dibagi tiga per lima sama dengan titik-titik",
     "options": [
       "3/10",
       "1 1/5",
@@ -332,7 +332,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "mcq",
     "prompt": "Hitunglah: 1/2 ÷ 2/3 = ...",
-    "audio_text": "Hitunglah: 1 per 2 dibagi 2 per 3 sama dengan berapa",
+    "audio_text": "Hitunglah: satu per dua dibagi dua per tiga sama dengan titik-titik",
     "options": [
       "1 1/3",
       "1/3",
@@ -354,7 +354,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "mcq",
     "prompt": "Hitunglah: 3/5 ÷ 1/6 = ...",
-    "audio_text": "Hitunglah: 3 per 5 dibagi 1 per 6 sama dengan berapa",
+    "audio_text": "Hitunglah: tiga per lima dibagi satu per enam sama dengan titik-titik",
     "options": [
       "3 3/5",
       "1/10",
@@ -376,7 +376,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "mcq",
     "prompt": "Hitunglah: 1/5 ÷ 1/6 = ...",
-    "audio_text": "Hitunglah: 1 per 5 dibagi 1 per 6 sama dengan berapa",
+    "audio_text": "Hitunglah: satu per lima dibagi satu per enam sama dengan titik-titik",
     "options": [
       "1 1/30",
       "5/6",
@@ -398,7 +398,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "mcq",
     "prompt": "Hitunglah: 0,4 × 0,3 = ...",
-    "audio_text": "Hitunglah: 0,4 dikali 0,3 sama dengan berapa",
+    "audio_text": "Hitunglah: nol koma empat dikali nol koma tiga sama dengan titik-titik",
     "options": [
       "0,7",
       "1,2",
@@ -420,7 +420,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "input",
     "prompt": "Hitunglah: 0,8 × 0,2 = ...",
-    "audio_text": "Hitunglah: 0,8 dikali 0,2 sama dengan berapa",
+    "audio_text": "Hitunglah: nol koma delapan dikali nol koma dua sama dengan titik-titik",
     "options": [],
     "answer": "0,16",
     "hint": "Kalikan tanpa koma, lalu hitung jumlah angka di belakang koma kedua bilangan.",
@@ -437,7 +437,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "mcq",
     "prompt": "Hitunglah: 1,2 × 0,5 = ...",
-    "audio_text": "Hitunglah: 1,2 dikali 0,5 sama dengan berapa",
+    "audio_text": "Hitunglah: satu koma dua dikali nol koma lima sama dengan titik-titik",
     "options": [
       "60",
       "0,06",
@@ -459,7 +459,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "mcq",
     "prompt": "Hitunglah: 0,6 × 0,6 = ...",
-    "audio_text": "Hitunglah: 0,6 dikali 0,6 sama dengan berapa",
+    "audio_text": "Hitunglah: nol koma enam dikali nol koma enam sama dengan titik-titik",
     "options": [
       "1,2",
       "0,36",
@@ -481,7 +481,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "mcq",
     "prompt": "Hitunglah: 2,5 × 0,4 = ...",
-    "audio_text": "Hitunglah: 2,5 dikali 0,4 sama dengan berapa",
+    "audio_text": "Hitunglah: dua koma lima dikali nol koma empat sama dengan titik-titik",
     "options": [
       "100",
       "10",
@@ -503,7 +503,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "mcq",
     "prompt": "Harga 1 kg bawang merah adalah Rp16.000. Ucok membeli 1,5 kg. Berapa uang yang harus dibayar?",
-    "audio_text": "Harga 1 kg bawang merah adalah 16.000. rupiah Ucok membeli 1,5 kg. Berapa uang yang harus dibayar?",
+    "audio_text": "Harga satu kilogram bawang merah adalah enam belas ribu rupiah. Ucok membeli satu koma lima kilogram. Berapa uang yang harus dibayar?",
     "options": [
       "Rp240.000",
       "Rp2.400",
@@ -525,7 +525,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "mcq",
     "prompt": "Harga 1 kg kopi adalah Rp16.000. Daeng membeli 2,5 kg. Berapa uang yang harus dibayar?",
-    "audio_text": "Harga 1 kg kopi adalah 16.000. rupiah Daeng membeli 2,5 kg. Berapa uang yang harus dibayar?",
+    "audio_text": "Harga satu kilogram kopi adalah enam belas ribu rupiah. Daeng membeli dua koma lima kilogram. Berapa uang yang harus dibayar?",
     "options": [
       "Rp40.000",
       "Rp32.000",
@@ -547,7 +547,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "mcq",
     "prompt": "Harga 1 kg telur adalah Rp9.500. Intan membeli 4,5 kg. Berapa uang yang harus dibayar?",
-    "audio_text": "Harga 1 kg telur adalah 9.500. rupiah Intan membeli 4,5 kg. Berapa uang yang harus dibayar?",
+    "audio_text": "Harga satu kilogram telur adalah sembilan ribu lima ratus rupiah. Intan membeli empat koma lima kilogram. Berapa uang yang harus dibayar?",
     "options": [
       "Rp38.000",
       "Rp47.500",
@@ -569,7 +569,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "mcq",
     "prompt": "Harga 1 kg telur adalah Rp11.500. Rina membeli 2,5 kg. Berapa uang yang harus dibayar?",
-    "audio_text": "Harga 1 kg telur adalah 11.500. rupiah Rina membeli 2,5 kg. Berapa uang yang harus dibayar?",
+    "audio_text": "Harga satu kilogram telur adalah sebelas ribu lima ratus rupiah. Rina membeli dua koma lima kilogram. Berapa uang yang harus dibayar?",
     "options": [
       "Rp23.000",
       "Rp28.750",
@@ -591,7 +591,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "mcq",
     "prompt": "Harga 1 kg beras adalah Rp21.500. Hasan membeli 4,5 kg. Berapa uang yang harus dibayar?",
-    "audio_text": "Harga 1 kg beras adalah 21.500. rupiah Hasan membeli 4,5 kg. Berapa uang yang harus dibayar?",
+    "audio_text": "Harga satu kilogram beras adalah dua puluh satu ribu lima ratus rupiah. Hasan membeli empat koma lima kilogram. Berapa uang yang harus dibayar?",
     "options": [
       "Rp86.000",
       "Rp96.750",
@@ -613,7 +613,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "input",
     "prompt": "Hitunglah: 12 ÷ 1,5 = ...",
-    "audio_text": "Hitunglah: 12 dibagi 1,5 sama dengan berapa",
+    "audio_text": "Hitunglah: dua belas dibagi satu koma lima sama dengan titik-titik",
     "options": [],
     "answer": "8",
     "hint": "Kalikan kedua bilangan dengan 10 supaya pembagi menjadi bilangan bulat.",
@@ -630,7 +630,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "mcq",
     "prompt": "Hitunglah: 3 ÷ 0,5 = ...",
-    "audio_text": "Hitunglah: 3 dibagi 0,5 sama dengan berapa",
+    "audio_text": "Hitunglah: tiga dibagi nol koma lima sama dengan titik-titik",
     "options": [
       "0,6",
       "6",
@@ -652,7 +652,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "mcq",
     "prompt": "Hitunglah: 4 ÷ 0,5 = ...",
-    "audio_text": "Hitunglah: 4 dibagi 0,5 sama dengan berapa",
+    "audio_text": "Hitunglah: empat dibagi nol koma lima sama dengan titik-titik",
     "options": [
       "8",
       "0,8",
@@ -674,10 +674,10 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "input",
     "prompt": "Kebun Pak Oka seluas 2/4 ha. Sebanyak 2/9 bagian kebun ditanami cabai. Berapa ha luas kebun cabai?",
-    "audio_text": "Kebun Pak Oka seluas 2 per 4 ha. Sebanyak 2 per 9 bagian kebun ditanami cabai. Berapa ha luas kebun cabai?",
+    "audio_text": "Kebun Pak Oka seluas dua per empat hektare. Sebanyak dua per sembilan bagian kebun ditanami cabai. Berapa ha luas kebun cabai?",
     "options": [],
     "answer": "1/9",
-    "hint": "Cari 'bagian dari' berarti kalikan kedua pecahan.",
+    "hint": "Kata \"bagian dari\" berarti kalikan kedua pecahan.",
     "explanation": "2/4 × 2/9 = 1/9 ha.",
     "difficulty": 3,
     "check": {
@@ -691,7 +691,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "mcq",
     "prompt": "Bu Cut punya 3/4 kg tepung. Sebanyak 3/5 bagian dipakai membuat kue. Berapa kg tepung yang dipakai?",
-    "audio_text": "Bu Cut punya 3 per 4 kg tepung. Sebanyak 3 per 5 bagian dipakai membuat kue. Berapa kg tepung yang dipakai?",
+    "audio_text": "Bu Cut punya tiga per empat kilogram tepung. Sebanyak tiga per lima bagian dipakai membuat kue. Berapa kg tepung yang dipakai?",
     "options": [
       "9/20",
       "1 1/4",
@@ -699,7 +699,7 @@
       "3/10"
     ],
     "answer": "9/20",
-    "hint": "Cari 'bagian dari' berarti kalikan kedua pecahan.",
+    "hint": "Kata \"bagian dari\" berarti kalikan kedua pecahan.",
     "explanation": "3/4 × 3/5 = 9/20 kg.",
     "difficulty": 3,
     "check": {
@@ -713,7 +713,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "mcq",
     "prompt": "Bu Intan punya 1/4 kg tepung. Sebanyak 3/5 bagian dipakai membuat kue. Berapa kg tepung yang dipakai?",
-    "audio_text": "Bu Intan punya 1 per 4 kg tepung. Sebanyak 3 per 5 bagian dipakai membuat kue. Berapa kg tepung yang dipakai?",
+    "audio_text": "Bu Intan punya satu per empat kilogram tepung. Sebanyak tiga per lima bagian dipakai membuat kue. Berapa kg tepung yang dipakai?",
     "options": [
       "3/5",
       "3/20",
@@ -721,7 +721,7 @@
       "17/20"
     ],
     "answer": "3/20",
-    "hint": "Cari 'bagian dari' berarti kalikan kedua pecahan.",
+    "hint": "Kata \"bagian dari\" berarti kalikan kedua pecahan.",
     "explanation": "1/4 × 3/5 = 3/20 kg.",
     "difficulty": 3,
     "check": {
@@ -735,10 +735,10 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "input",
     "prompt": "Kebun Pak Udin seluas 1/3 ha. Sebanyak 1/4 bagian kebun ditanami cabai. Berapa ha luas kebun cabai?",
-    "audio_text": "Kebun Pak Udin seluas 1 per 3 ha. Sebanyak 1 per 4 bagian kebun ditanami cabai. Berapa ha luas kebun cabai?",
+    "audio_text": "Kebun Pak Udin seluas satu per tiga hektare. Sebanyak satu per empat bagian kebun ditanami cabai. Berapa ha luas kebun cabai?",
     "options": [],
     "answer": "1/12",
-    "hint": "Cari 'bagian dari' berarti kalikan kedua pecahan.",
+    "hint": "Kata \"bagian dari\" berarti kalikan kedua pecahan.",
     "explanation": "1/3 × 1/4 = 1/12 ha.",
     "difficulty": 3,
     "check": {
@@ -752,7 +752,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "mcq",
     "prompt": "Bu Putu punya 2/4 kg tepung. Sebanyak 1/9 bagian dipakai membuat kue. Berapa kg tepung yang dipakai?",
-    "audio_text": "Bu Putu punya 2 per 4 kg tepung. Sebanyak 1 per 9 bagian dipakai membuat kue. Berapa kg tepung yang dipakai?",
+    "audio_text": "Bu Putu punya dua per empat kilogram tepung. Sebanyak satu per sembilan bagian dipakai membuat kue. Berapa kg tepung yang dipakai?",
     "options": [
       "4 1/2",
       "1/9",
@@ -760,7 +760,7 @@
       "1/18"
     ],
     "answer": "1/18",
-    "hint": "Cari 'bagian dari' berarti kalikan kedua pecahan.",
+    "hint": "Kata \"bagian dari\" berarti kalikan kedua pecahan.",
     "explanation": "2/4 × 1/9 = 1/18 kg.",
     "difficulty": 3,
     "check": {
@@ -774,7 +774,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "input",
     "prompt": "Tali sepanjang 2/3 m dipotong menjadi 3 bagian sama panjang. Berapa m panjang tiap potongan?",
-    "audio_text": "Tali sepanjang 2 per 3 m dipotong menjadi 3 bagian sama panjang. Berapa m panjang tiap potongan?",
+    "audio_text": "Tali sepanjang dua per tiga meter dipotong menjadi tiga bagian sama panjang. Berapa m panjang tiap potongan?",
     "options": [],
     "answer": "2/9",
     "hint": "Membagi pecahan dengan bilangan bulat sama dengan mengalikan dengan 1/bilangan itu.",
@@ -791,7 +791,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "input",
     "prompt": "Tali sepanjang 3/4 m dipotong menjadi 6 bagian sama panjang. Berapa m panjang tiap potongan?",
-    "audio_text": "Tali sepanjang 3 per 4 m dipotong menjadi 6 bagian sama panjang. Berapa m panjang tiap potongan?",
+    "audio_text": "Tali sepanjang tiga per empat meter dipotong menjadi enam bagian sama panjang. Berapa m panjang tiap potongan?",
     "options": [],
     "answer": "1/8",
     "hint": "Membagi pecahan dengan bilangan bulat sama dengan mengalikan dengan 1/bilangan itu.",
@@ -808,7 +808,7 @@
     "cp_ref": "046/H/KR/2025:mat-C-bilangan",
     "type": "mcq",
     "prompt": "Tali sepanjang 1/2 m dipotong menjadi 5 bagian sama panjang. Berapa m panjang tiap potongan?",
-    "audio_text": "Tali sepanjang 1 per 2 m dipotong menjadi 5 bagian sama panjang. Berapa m panjang tiap potongan?",
+    "audio_text": "Tali sepanjang satu per dua meter dipotong menjadi lima bagian sama panjang. Berapa m panjang tiap potongan?",
     "options": [
       "2 1/2",
       "1/10",

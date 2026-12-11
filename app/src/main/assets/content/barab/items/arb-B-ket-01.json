@@ -528,7 +528,7 @@
     "cp_ref": "9941/2025:arb-B-keterampilan",
     "type": "mcq",
     "prompt": "Apa arti tulisan Arab ini: مَنْ هٰذَا؟",
-    "audio_text": "Apa arti tulisan Arab ini: مَنْ هٰذَا؟. Pilih: Dia temanku (perempuan), Teman (perempuan), Siapa ini? (laki-laki), atau Siapa ini? (perempuan).",
+    "audio_text": "Apa arti tulisan Arab ini: مَنْ هٰذَا؟ Pilih: Dia temanku (perempuan), Teman (perempuan), Siapa ini? (laki-laki), atau Siapa ini? (perempuan).",
     "audio_lang": "ar",
     "audio_ar": "مَنْ هٰذَا؟",
     "latin": "man haadzaa",

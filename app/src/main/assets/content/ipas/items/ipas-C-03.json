@@ -53,12 +53,12 @@
     "skill_id": "ipas-C-03-s1",
     "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
     "type": "mcq",
-    "prompt": "Planet terbesar dalam tata surya kita yang sebagian besar tersusun atas gas adalah ...",
-    "audio_text": "Planet terbesar dalam tata surya kita yang sebagian besar tersusun atas gas adalah?",
-    "options": ["Jupiter", "Saturnus", "Merkurius", "Neptunus"],
-    "answer": "Jupiter",
+    "prompt": "Planet terbesar dalam Tata Surya kita yang sebagian besar tersusun atas gas adalah ...",
+    "audio_text": "Planet terbesar dalam Tata Surya kita yang sebagian besar tersusun atas gas adalah?",
+    "options": ["Yupiter", "Saturnus", "Merkurius", "Neptunus"],
+    "answer": "Yupiter",
     "hint": "Planet kelima dari Matahari dan paling raksasa ukurannya.",
-    "explanation": "Jupiter adalah planet terbesar di tata surya, diikuti oleh Saturnus yang terkenal dengan cincinnya.",
+    "explanation": "Yupiter adalah planet terbesar di Tata Surya, diikuti oleh Saturnus yang terkenal dengan cincinnya.",
     "difficulty": 1
   }
 ]
