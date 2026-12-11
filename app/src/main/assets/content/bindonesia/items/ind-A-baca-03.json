@@ -1,0 +1,530 @@
+[
+  {
+    "id": "ind-A-baca-03-q1",
+    "skill_id": "ind-A-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Huruf mana yang termasuk huruf vokal?",
+    "audio_text": "Huruf mana yang termasuk huruf vokal? Pilih: b, a, k, atau m.",
+    "options": [
+      "b",
+      "a",
+      "k",
+      "m"
+    ],
+    "answer": "a",
+    "hint": "Vokal ada lima: a, i, u, e, o.",
+    "explanation": "Huruf a adalah huruf vokal.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-baca-03-q2",
+    "skill_id": "ind-A-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Pilih huruf vokal berikut.",
+    "audio_text": "Pilih huruf vokal berikut. Pilih: t, s, u, atau r.",
+    "options": [
+      "t",
+      "s",
+      "u",
+      "r"
+    ],
+    "answer": "u",
+    "hint": "Vokal ada lima: a, i, u, e, o.",
+    "explanation": "Huruf u adalah huruf vokal. Huruf lain adalah konsonan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-baca-03-q3",
+    "skill_id": "ind-A-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Huruf mana yang termasuk huruf konsonan?",
+    "audio_text": "Huruf mana yang termasuk huruf konsonan? Pilih: a, e, o, atau d.",
+    "options": [
+      "a",
+      "e",
+      "o",
+      "d"
+    ],
+    "answer": "d",
+    "hint": "Huruf selain a, i, u, e, o adalah konsonan.",
+    "explanation": "Huruf d adalah konsonan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-baca-03-q4",
+    "skill_id": "ind-A-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Kata bola diawali huruf apa?",
+    "audio_text": "Kata bola diawali huruf apa? Pilih: b, o, l, atau a.",
+    "options": [
+      "b",
+      "o",
+      "l",
+      "a"
+    ],
+    "answer": "b",
+    "hint": "Lihat huruf paling kiri pada kata bola.",
+    "explanation": "Kata bola diawali huruf b.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-baca-03-q5",
+    "skill_id": "ind-A-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Kata ikan diawali huruf apa?",
+    "audio_text": "Kata ikan diawali huruf apa? Pilih: k, i, a, atau n.",
+    "options": [
+      "k",
+      "i",
+      "a",
+      "n"
+    ],
+    "answer": "i",
+    "hint": "Lihat huruf paling kiri pada kata ikan.",
+    "explanation": "Kata ikan diawali huruf i.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-baca-03-q6",
+    "skill_id": "ind-A-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Berapa huruf vokal pada kata ibu?",
+    "audio_text": "Berapa huruf vokal pada kata ibu? Pilih: 1, 3, 2, atau 0.",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "0"
+    ],
+    "answer": "2",
+    "hint": "Huruf vokal pada ibu adalah i dan u.",
+    "explanation": "Kata ibu punya dua huruf vokal, yaitu i dan u.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-baca-03-q7",
+    "skill_id": "ind-A-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Suku kata ba dan tu digabung menjadi kata ...",
+    "audio_text": "Suku kata ba dan tu digabung menjadi kata titik-titik. Pilih: tuba, bata, bati, atau batu.",
+    "options": [
+      "tuba",
+      "bata",
+      "bati",
+      "batu"
+    ],
+    "answer": "batu",
+    "hint": "Baca suku kata dari kiri ke kanan: ba, tu.",
+    "explanation": "ba + tu menjadi batu.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-baca-03-q8",
+    "skill_id": "ind-A-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Suku kata ma dan ta digabung menjadi kata ...",
+    "audio_text": "Suku kata ma dan ta digabung menjadi kata titik-titik. Pilih: mata, tama, mati, atau mala.",
+    "options": [
+      "mata",
+      "tama",
+      "mati",
+      "mala"
+    ],
+    "answer": "mata",
+    "hint": "Baca dari kiri ke kanan: ma, ta.",
+    "explanation": "ma + ta menjadi mata.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-baca-03-q9",
+    "skill_id": "ind-A-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "order",
+    "prompt": "Susun suku kata ini menjadi kata kuda.",
+    "audio_text": "Susun suku kata ini menjadi kata kuda. Susun kata-kata ini: da, atau ku.",
+    "options": [
+      "da",
+      "ku"
+    ],
+    "answer": "ku,da",
+    "hint": "Suku kata ku dibaca lebih dulu.",
+    "explanation": "Urutan yang benar: ku - da.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-baca-03-q10",
+    "skill_id": "ind-A-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Kata topi terdiri atas berapa suku kata?",
+    "audio_text": "Kata topi terdiri atas berapa suku kata? Pilih: 1, 3, 2, atau 4.",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "4"
+    ],
+    "answer": "2",
+    "hint": "Tepuk tangan: to (tepuk) pi (tepuk).",
+    "explanation": "Kata topi terdiri atas dua suku kata: to - pi.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-baca-03-q11",
+    "skill_id": "ind-A-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Huruf vokal pada suku kata bu adalah ...",
+    "audio_text": "Huruf vokal pada suku kata bu adalah titik-titik. Pilih: b, a, i, atau u.",
+    "options": [
+      "b",
+      "a",
+      "i",
+      "u"
+    ],
+    "answer": "u",
+    "hint": "Suku kata bu terdiri atas b dan u.",
+    "explanation": "Huruf u adalah vokal, huruf b adalah konsonan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-baca-03-q12",
+    "skill_id": "ind-A-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Pilih kata yang diawali huruf vokal.",
+    "audio_text": "Pilih kata yang diawali huruf vokal. Pilih: ular, sapi, kuda, atau bebek.",
+    "options": [
+      "ular",
+      "sapi",
+      "kuda",
+      "bebek"
+    ],
+    "answer": "ular",
+    "hint": "Vokal ada lima: a, i, u, e, o.",
+    "explanation": "Kata ular diawali huruf u, yaitu huruf vokal.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-baca-03-q13",
+    "skill_id": "ind-A-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Pilih kata yang diawali huruf konsonan.",
+    "audio_text": "Pilih kata yang diawali huruf konsonan. Pilih: ibu, sapi, ulat, atau apel.",
+    "options": [
+      "ibu",
+      "sapi",
+      "ulat",
+      "apel"
+    ],
+    "answer": "sapi",
+    "hint": "Konsonan bukan a, i, u, e, o.",
+    "explanation": "Kata sapi diawali huruf s, yaitu konsonan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-baca-03-q14",
+    "skill_id": "ind-A-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Berapa huruf vokal pada kata meja?",
+    "audio_text": "Berapa huruf vokal pada kata meja? Pilih: 1, 3, 2, atau 4.",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "4"
+    ],
+    "answer": "2",
+    "hint": "Huruf vokal pada meja adalah e dan a.",
+    "explanation": "Kata meja punya dua huruf vokal, yaitu e dan a.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-baca-03-q15",
+    "skill_id": "ind-A-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Lengkapi dengan huruf vokal: k___da (hewan yang bisa ditunggangi).",
+    "audio_text": "Lengkapi dengan huruf vokal: k titik-titikda (hewan yang bisa ditunggangi). Pilih: a, i, o, atau u.",
+    "options": [
+      "a",
+      "i",
+      "o",
+      "u"
+    ],
+    "answer": "u",
+    "hint": "Hewan yang dimaksud adalah kuda.",
+    "explanation": "Kata yang benar adalah kuda, jadi huruf yang hilang adalah u.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-baca-03-q16",
+    "skill_id": "ind-A-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Kata kakak dipenggal menjadi ...",
+    "audio_text": "Kata kakak dipenggal menjadi titik-titik. Pilih: ka - kak, kak - ak, k - akak, atau ka - k - ak.",
+    "options": [
+      "ka - kak",
+      "kak - ak",
+      "k - akak",
+      "ka - k - ak"
+    ],
+    "answer": "ka - kak",
+    "hint": "Tepuk tangan: ka (tepuk) kak (tepuk).",
+    "explanation": "Kata kakak dipenggal menjadi ka - kak.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-baca-03-q17",
+    "skill_id": "ind-A-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "order",
+    "prompt": "Susun suku kata ini menjadi kata sapu.",
+    "audio_text": "Susun suku kata ini menjadi kata sapu. Susun kata-kata ini: pu, atau sa.",
+    "options": [
+      "pu",
+      "sa"
+    ],
+    "answer": "sa,pu",
+    "hint": "Suku kata sa dibaca lebih dulu.",
+    "explanation": "Urutan yang benar: sa - pu.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-baca-03-q18",
+    "skill_id": "ind-A-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "order",
+    "prompt": "Susun suku kata ini menjadi kata baju.",
+    "audio_text": "Susun suku kata ini menjadi kata baju. Susun kata-kata ini: ju, atau ba.",
+    "options": [
+      "ju",
+      "ba"
+    ],
+    "answer": "ba,ju",
+    "hint": "Suku kata ba dibaca lebih dulu.",
+    "explanation": "Urutan yang benar: ba - ju.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-baca-03-q19",
+    "skill_id": "ind-A-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "match",
+    "prompt": "Pasangkan kata dengan huruf awalnya.",
+    "audio_text": "Pasangkan kata dengan huruf awalnya. Pasangkan: bola dengan b; ikan dengan i; ulat dengan u.",
+    "options": [
+      "bola=b",
+      "ikan=i",
+      "ulat=u"
+    ],
+    "answer": "bola=b|ikan=i|ulat=u",
+    "hint": "Lihat huruf pertama setiap kata.",
+    "explanation": "bola diawali b, ikan diawali i, ulat diawali u.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-baca-03-q20",
+    "skill_id": "ind-A-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Kata sapu dipenggal menjadi ...",
+    "audio_text": "Kata sapu dipenggal menjadi titik-titik. Pilih: sa - pu, sap - u, s - apu, atau sa - p - u.",
+    "options": [
+      "sa - pu",
+      "sap - u",
+      "s - apu",
+      "sa - p - u"
+    ],
+    "answer": "sa - pu",
+    "hint": "Tepuk tangan: sa (tepuk) pu (tepuk).",
+    "explanation": "Kata sapu dipenggal menjadi sa - pu.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-baca-03-q21",
+    "skill_id": "ind-A-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Suku kata mana yang berakhir dengan huruf vokal?",
+    "audio_text": "Suku kata mana yang berakhir dengan huruf vokal? Pilih: an, ni, ap, atau um.",
+    "options": [
+      "an",
+      "ni",
+      "ap",
+      "um"
+    ],
+    "answer": "ni",
+    "hint": "Lihat huruf paling kanan pada suku kata.",
+    "explanation": "Suku kata ni berakhir dengan huruf i, yaitu vokal.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-baca-03-q22",
+    "skill_id": "ind-A-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Kata mana yang hanya punya suku kata terbuka (setiap suku kata berakhir vokal)?",
+    "audio_text": "Kata mana yang hanya punya suku kata terbuka (setiap suku kata berakhir vokal)? Pilih: makan, kamar, buku, atau pensil.",
+    "options": [
+      "makan",
+      "kamar",
+      "buku",
+      "pensil"
+    ],
+    "answer": "buku",
+    "hint": "Periksa huruf terakhir setiap suku kata: bu - ku.",
+    "explanation": "Bu dan ku berakhir dengan huruf u, yaitu vokal.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-baca-03-q23",
+    "skill_id": "ind-A-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Kata jeruk memiliki huruf vokal apa saja?",
+    "audio_text": "Kata jeruk memiliki huruf vokal apa saja? Pilih: j dan r, e dan r, u dan k, atau e dan u.",
+    "options": [
+      "j dan r",
+      "e dan r",
+      "u dan k",
+      "e dan u"
+    ],
+    "answer": "e dan u",
+    "hint": "Cari huruf a, i, u, e, o pada kata jeruk.",
+    "explanation": "Huruf vokal pada jeruk adalah e dan u.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-baca-03-q24",
+    "skill_id": "ind-A-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "match",
+    "prompt": "Pasangkan kata dengan huruf vokal pertamanya.",
+    "audio_text": "Pasangkan kata dengan huruf vokal pertamanya. Pasangkan: dompet dengan o; buku dengan u; meja dengan e.",
+    "options": [
+      "dompet=o",
+      "buku=u",
+      "meja=e"
+    ],
+    "answer": "dompet=o|buku=u|meja=e",
+    "hint": "Vokal ada lima: a, i, u, e, o.",
+    "explanation": "Huruf vokal pertama pada dompet adalah o.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-baca-03-q25",
+    "skill_id": "ind-A-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Kata mana yang huruf vokalnya a semua?",
+    "audio_text": "Kata mana yang huruf vokalnya a semua? Pilih: bunga, kapal, meja, atau topi.",
+    "options": [
+      "bunga",
+      "kapal",
+      "meja",
+      "topi"
+    ],
+    "answer": "kapal",
+    "hint": "Cari kata yang vokalnya hanya a.",
+    "explanation": "Kapal punya vokal a dan a.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-A-baca-03-q26",
+    "skill_id": "ind-A-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "order",
+    "prompt": "Susun suku kata ini menjadi kata ayam.",
+    "audio_text": "Susun suku kata ini menjadi kata ayam. Susun kata-kata ini: yam, atau a.",
+    "options": [
+      "yam",
+      "a"
+    ],
+    "answer": "a,yam",
+    "hint": "Suku kata a dibaca lebih dulu.",
+    "explanation": "Urutan yang benar: a - yam.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-A-baca-03-q27",
+    "skill_id": "ind-A-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "order",
+    "prompt": "Susun suku kata ini menjadi kata makanan.",
+    "audio_text": "Susun suku kata ini menjadi kata makanan. Susun kata-kata ini: nan, ka, atau ma.",
+    "options": [
+      "nan",
+      "ka",
+      "ma"
+    ],
+    "answer": "ma,ka,nan",
+    "hint": "Suku kata ma dibaca lebih dulu.",
+    "explanation": "Urutan yang benar: ma - ka - nan.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-A-baca-03-q28",
+    "skill_id": "ind-A-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Berapa huruf konsonan pada kata sapi?",
+    "audio_text": "Berapa huruf konsonan pada kata sapi? Pilih: 2, 1, 3, atau 4.",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "answer": "2",
+    "hint": "Konsonan pada sapi adalah s dan p.",
+    "explanation": "Kata sapi punya dua konsonan, yaitu s dan p.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-A-baca-03-q29",
+    "skill_id": "ind-A-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "match",
+    "prompt": "Pasangkan kata dengan jumlah suku katanya.",
+    "audio_text": "Pasangkan kata dengan jumlah suku katanya. Pasangkan: ada dengan 2 suku kata; sepeda dengan 3 suku kata; kupu-kupu dengan 4 suku kata.",
+    "options": [
+      "ada=2 suku kata",
+      "sepeda=3 suku kata",
+      "kupu-kupu=4 suku kata"
+    ],
+    "answer": "ada=2 suku kata|sepeda=3 suku kata|kupu-kupu=4 suku kata",
+    "hint": "Tepuk tangan untuk setiap suku kata.",
+    "explanation": "ada = a-da, sepeda = se-pe-da, kupu-kupu = ku-pu-ku-pu.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-A-baca-03-q30",
+    "skill_id": "ind-A-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Kata mana yang punya tiga huruf vokal?",
+    "audio_text": "Kata mana yang punya tiga huruf vokal? Pilih: kursi, meja, kerbau, atau pasir.",
+    "options": [
+      "kursi",
+      "meja",
+      "kerbau",
+      "pasir"
+    ],
+    "answer": "kerbau",
+    "hint": "Hitung huruf a, i, u, e, o pada setiap kata.",
+    "explanation": "Kerbau punya huruf vokal e, a, dan u.",
+    "difficulty": 3
+  }
+]

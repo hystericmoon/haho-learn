@@ -3,19 +3,62 @@
   "fase": "C",
   "source": {
     "cp": "046/H/KR/2025",
-    "book": "Bahasa Indonesia Kelas V & VI: Bergerak Bersama & Anak-Anak yang Mengubah Dunia (SIBI, 2022)"
+    "book": "Bahasa Indonesia Kelas V & VI: Bergerak Bersama & Anak-Anak yang Mengubah Dunia (SIBI, 2022)",
+    "cp_url": "https://wislah.com/cp-bahasa-indonesia-fase-c-2025-capaian-pembelajaran-bahasa-indonesia-kelas-5-dan-kelas-6-menyimak-membaca-dan-memirsa-berbicara-dan-mempresentasikan-menulis/"
   },
   "elements": [
     {
       "id": "ind-C-membaca",
       "name": "Membaca & Memirsa",
-      "cp_text": "Peserta didik mampu menganalisis informasi berupa fakta, prosedur, ide pokok, dan pesan dari berbagai tipe teks informasional dan sastra serta mengidentifikasi makna kata kiasan.",
+      "cp_text": "Membaca kata-kata dengan berbagai pola kombinasi huruf dengan fasih dari bacaan dan/atau tayangan yang dipirsa; dan menganalisis informasi serta nilai-nilai dalam teks sastra dan nonsastra berwujud teks visual dan/atau audiovisual.",
       "topics": [
+        {
+          "id": "ind-C-baca-02",
+          "title": "Burung Pipit di Sawah Kakek",
+          "kelas": 5,
+          "order": 1,
+          "skills": [
+            {
+              "id": "ind-C-baca-02-s1",
+              "desc": "Membaca teks narasi, menentukan urutan kejadian, sebab-akibat, dan pesan",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/ind-C-baca-02.json"
+        },
+        {
+          "id": "ind-C-baca-03",
+          "title": "Komodo, Kadal Terbesar di Dunia",
+          "kelas": 5,
+          "order": 2,
+          "skills": [
+            {
+              "id": "ind-C-baca-03-s1",
+              "desc": "Membaca teks ekspositori, menentukan ide pokok paragraf dan fakta",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/ind-C-baca-03.json"
+        },
+        {
+          "id": "ind-C-baca-04",
+          "title": "Kata Serapan",
+          "kelas": 5,
+          "order": 6,
+          "skills": [
+            {
+              "id": "ind-C-baca-04-s1",
+              "desc": "Memilih ejaan kata serapan yang benar dan mengenal asal katanya",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ind-C-baca-04.json"
+        },
         {
           "id": "ind-C-baca-01",
           "title": "Menjaga Hutan Bakau di Pesisir",
           "kelas": 6,
-          "order": 1,
+          "order": 7,
           "skills": [
             {
               "id": "ind-C-baca-01-s1",
@@ -24,19 +67,84 @@
             }
           ],
           "items_file": "items/ind-C-baca-01.json"
+        },
+        {
+          "id": "ind-C-baca-05",
+          "title": "Bagaimana Hujan Terjadi?",
+          "kelas": 6,
+          "order": 8,
+          "skills": [
+            {
+              "id": "ind-C-baca-05-s1",
+              "desc": "Membaca teks eksplanasi proses alam dan memilih ringkasan terbaik",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/ind-C-baca-05.json"
+        },
+        {
+          "id": "ind-C-baca-06",
+          "title": "Kata Baku dan Tidak Baku",
+          "kelas": 6,
+          "order": 11,
+          "skills": [
+            {
+              "id": "ind-C-baca-06-s1",
+              "desc": "Membedakan kata baku dan tidak baku serta memakainya dalam kalimat",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ind-C-baca-06.json"
+        }
+      ]
+    },
+    {
+      "id": "ind-C-menyimak",
+      "name": "Menyimak",
+      "cp_text": "Menganalisis informasi dari teks nonsastra berbentuk teks aural (teks yang dibacakan dan/atau didengarkan); dan menganalisis isi teks sastra berbentuk teks aural.",
+      "topics": [
+        {
+          "id": "ind-C-simak-01",
+          "title": "Pidato Pendek: Ayo Menanam Pohon",
+          "kelas": 5,
+          "order": 3,
+          "skills": [
+            {
+              "id": "ind-C-simak-01-s1",
+              "desc": "Menyimak pidato, membedakan fakta dan opini, dan menentukan gagasan utama",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/ind-C-simak-01.json",
+          "listen_only": true
+        },
+        {
+          "id": "ind-C-simak-02",
+          "title": "Iklan Layanan Masyarakat: Gerakan Bersih Sungai",
+          "kelas": 6,
+          "order": 9,
+          "skills": [
+            {
+              "id": "ind-C-simak-02-s1",
+              "desc": "Menyimak iklan, menentukan tujuan, ajakan, dan gagasan utama",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/ind-C-simak-02.json",
+          "listen_only": true
         }
       ]
     },
     {
       "id": "ind-C-menulis",
-      "name": "Majas, Sinonim & Kalimat Majemuk",
-      "cp_text": "Peserta didik mampu menggunakan kaidah kebahasaan meliputi sinonim, antonim, majas sederhana, serta kata hubung dalam kalimat majemuk setara dan bertingkat.",
+      "name": "Menulis",
+      "cp_text": "Menulis berbagai tipe teks sederhana berdasarkan gagasan, hasil pengamatan, pengalaman, dan/atau imajinasi dengan rangkaian kalimat kompleks secara kreatif, menarik, dan/atau indah; dan menggunakan kaidah kebahasaan dan kosakata baru yang memiliki makna denotatif dan konotatif.",
       "topics": [
         {
           "id": "ind-C-tulis-01",
           "title": "Sinonim, Antonim & Kata Hubung",
           "kelas": 5,
-          "order": 2,
+          "order": 4,
           "skills": [
             {
               "id": "ind-C-tulis-01-s1",
@@ -45,6 +153,48 @@
             }
           ],
           "items_file": "items/ind-C-tulis-01.json"
+        },
+        {
+          "id": "ind-C-tulis-02",
+          "title": "Kalimat Efektif",
+          "kelas": 5,
+          "order": 5,
+          "skills": [
+            {
+              "id": "ind-C-tulis-02-s1",
+              "desc": "Memilih dan memperbaiki kalimat yang efektif",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ind-C-tulis-02.json"
+        },
+        {
+          "id": "ind-C-tulis-03",
+          "title": "Kalimat Majemuk Setara & Bertingkat",
+          "kelas": 6,
+          "order": 10,
+          "skills": [
+            {
+              "id": "ind-C-tulis-03-s1",
+              "desc": "Mengenali dan melengkapi kalimat majemuk dengan kata hubung yang tepat",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ind-C-tulis-03.json"
+        },
+        {
+          "id": "ind-C-tulis-04",
+          "title": "Majas dan Ungkapan Kiasan",
+          "kelas": 6,
+          "order": 12,
+          "skills": [
+            {
+              "id": "ind-C-tulis-04-s1",
+              "desc": "Mengenali majas personifikasi, perumpamaan, hiperbola, dan ungkapan kiasan",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ind-C-tulis-04.json"
         }
       ]
     }

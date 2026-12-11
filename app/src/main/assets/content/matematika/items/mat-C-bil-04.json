@@ -1,0 +1,827 @@
+[
+  {
+    "id": "mat-C-bil-04-q1",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 1/12 + 2/3 = ...",
+    "audio_text": "Hitunglah: 1 per 12 ditambah 2 per 3 sama dengan berapa",
+    "options": [
+      "1",
+      "3/4",
+      "1/5",
+      "1/12"
+    ],
+    "answer": "3/4",
+    "hint": "Samakan penyebutnya lebih dulu.",
+    "explanation": "Penyebut disamakan jadi 12: 1/12 + 8/12. Hasilnya 3/4.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(1,12)+F(2,3)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q2",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Hitunglah: 8/9 + 1/3 = ...",
+    "audio_text": "Hitunglah: 8 per 9 ditambah 1 per 3 sama dengan berapa",
+    "options": [],
+    "answer": "1 2/9",
+    "hint": "Samakan penyebutnya lebih dulu.",
+    "explanation": "Penyebut disamakan jadi 9: 8/9 + 3/9. Hasilnya 1 2/9.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(8,9)+F(1,3)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q3",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 4/8 + 1/4 = ...",
+    "audio_text": "Hitunglah: 4 per 8 ditambah 1 per 4 sama dengan berapa",
+    "options": [
+      "5/8",
+      "3/4",
+      "1 1/4",
+      "5/12"
+    ],
+    "answer": "3/4",
+    "hint": "Samakan penyebutnya lebih dulu.",
+    "explanation": "Penyebut disamakan jadi 8: 4/8 + 2/8. Hasilnya 3/4.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(1,2)+F(1,4)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q4",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Hitunglah: 3/8 + 3/4 = ...",
+    "audio_text": "Hitunglah: 3 per 8 ditambah 3 per 4 sama dengan berapa",
+    "options": [],
+    "answer": "1 1/8",
+    "hint": "Samakan penyebutnya lebih dulu.",
+    "explanation": "Penyebut disamakan jadi 8: 3/8 + 6/8. Hasilnya 1 1/8.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(3,8)+F(3,4)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q5",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Hitunglah: 4/9 + 1/3 = ...",
+    "audio_text": "Hitunglah: 4 per 9 ditambah 1 per 3 sama dengan berapa",
+    "options": [],
+    "answer": "7/9",
+    "hint": "Samakan penyebutnya lebih dulu.",
+    "explanation": "Penyebut disamakan jadi 9: 4/9 + 3/9. Hasilnya 7/9.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(4,9)+F(1,3)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q6",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 5/6 − 1/3 = ...",
+    "audio_text": "Hitunglah: 5 per 6 dikurangi 1 per 3 sama dengan berapa",
+    "options": [
+      "1/2",
+      "2/9",
+      "4/9",
+      "1 1/3"
+    ],
+    "answer": "1/2",
+    "hint": "Samakan penyebutnya lebih dulu.",
+    "explanation": "Setelah penyebut disamakan, selisihnya adalah 1/2.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(5,6)-F(1,3)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q7",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 2/4 − 1/8 = ...",
+    "audio_text": "Hitunglah: 2 per 4 dikurangi 1 per 8 sama dengan berapa",
+    "options": [
+      "1/8",
+      "1/4",
+      "1/32",
+      "3/8"
+    ],
+    "answer": "3/8",
+    "hint": "Samakan penyebutnya lebih dulu.",
+    "explanation": "Setelah penyebut disamakan, selisihnya adalah 3/8.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(1,2)-F(1,8)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q8",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Hitunglah: 3/8 − 1/4 = ...",
+    "audio_text": "Hitunglah: 3 per 8 dikurangi 1 per 4 sama dengan berapa",
+    "options": [],
+    "answer": "1/8",
+    "hint": "Samakan penyebutnya lebih dulu.",
+    "explanation": "Setelah penyebut disamakan, selisihnya adalah 1/8.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(3,8)-F(1,4)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q9",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 4/5 − 1/10 = ...",
+    "audio_text": "Hitunglah: 4 per 5 dikurangi 1 per 10 sama dengan berapa",
+    "options": [
+      "7/10",
+      "1/5",
+      "3/50",
+      "3/10"
+    ],
+    "answer": "7/10",
+    "hint": "Samakan penyebutnya lebih dulu.",
+    "explanation": "Setelah penyebut disamakan, selisihnya adalah 7/10.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(4,5)-F(1,10)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q10",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Penyebut persekutuan terkecil untuk menjumlahkan 1/8 dan 1/12 adalah ...",
+    "audio_text": "Penyebut persekutuan terkecil untuk menjumlahkan 1 per 8 dan 1 per 12 adalah berapa",
+    "options": [
+      "4",
+      "96",
+      "20",
+      "24"
+    ],
+    "answer": "24",
+    "hint": "Cari KPK dari kedua penyebut.",
+    "explanation": "KPK dari 8 dan 12 adalah 24.",
+    "difficulty": 1,
+    "check": {
+      "expr": "kpk(8,12)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q11",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Penyebut persekutuan terkecil untuk menjumlahkan 1/4 dan 1/6 adalah ...",
+    "audio_text": "Penyebut persekutuan terkecil untuk menjumlahkan 1 per 4 dan 1 per 6 adalah berapa",
+    "options": [
+      "24",
+      "12",
+      "2",
+      "6"
+    ],
+    "answer": "12",
+    "hint": "Cari KPK dari kedua penyebut.",
+    "explanation": "KPK dari 4 dan 6 adalah 12.",
+    "difficulty": 1,
+    "check": {
+      "expr": "kpk(4,6)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q12",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Penyebut persekutuan terkecil untuk menjumlahkan 1/4 dan 1/10 adalah ...",
+    "audio_text": "Penyebut persekutuan terkecil untuk menjumlahkan 1 per 4 dan 1 per 10 adalah berapa",
+    "options": [
+      "14",
+      "20",
+      "40",
+      "2"
+    ],
+    "answer": "20",
+    "hint": "Cari KPK dari kedua penyebut.",
+    "explanation": "KPK dari 4 dan 10 adalah 20.",
+    "difficulty": 1,
+    "check": {
+      "expr": "kpk(4,10)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q13",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "1/6 = .../30",
+    "audio_text": "1 per 6 sama dengan berapa/30",
+    "options": [
+      "30",
+      "5",
+      "6",
+      "25"
+    ],
+    "answer": "5",
+    "hint": "Kalikan penyebut dan pembilang dengan bilangan yang sama.",
+    "explanation": "6 × 5 = 30, jadi pembilang juga dikali 5: 1 × 5 = 5.",
+    "difficulty": 1,
+    "check": {
+      "expr": "1*5",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q14",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "1/5 = .../10",
+    "audio_text": "1 per 5 sama dengan berapa/10",
+    "options": [
+      "3",
+      "6",
+      "2",
+      "10"
+    ],
+    "answer": "2",
+    "hint": "Kalikan penyebut dan pembilang dengan bilangan yang sama.",
+    "explanation": "5 × 2 = 10, jadi pembilang juga dikali 2: 1 × 2 = 2.",
+    "difficulty": 1,
+    "check": {
+      "expr": "1*2",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q15",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "3/4 = .../12",
+    "audio_text": "3 per 4 sama dengan berapa/12",
+    "options": [
+      "11",
+      "9",
+      "6",
+      "12"
+    ],
+    "answer": "9",
+    "hint": "Kalikan penyebut dan pembilang dengan bilangan yang sama.",
+    "explanation": "4 × 3 = 12, jadi pembilang juga dikali 3: 3 × 3 = 9.",
+    "difficulty": 1,
+    "check": {
+      "expr": "3*3",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q16",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Bentuk paling sederhana dari 18/21 adalah ...",
+    "audio_text": "Bentuk paling sederhana dari 18 per 21 adalah berapa",
+    "options": [],
+    "answer": "6/7",
+    "hint": "Bagi pembilang dan penyebut dengan FPB.",
+    "explanation": "FPB 18 dan 21 adalah 3, jadi 18/21 = 6/7.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(18,21)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q17",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Bentuk paling sederhana dari 5/15 adalah ...",
+    "audio_text": "Bentuk paling sederhana dari 5 per 15 adalah berapa",
+    "options": [
+      "1/15",
+      "1/3",
+      "1 2/3",
+      "0"
+    ],
+    "answer": "1/3",
+    "hint": "Bagi pembilang dan penyebut dengan FPB.",
+    "explanation": "FPB 5 dan 15 adalah 5, jadi 5/15 = 1/3.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(5,15)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q18",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 1/8 + 3/5 = ...",
+    "audio_text": "Hitunglah: 1 per 8 ditambah 3 per 5 sama dengan berapa",
+    "options": [
+      "1/10",
+      "4/5",
+      "4/13",
+      "29/40"
+    ],
+    "answer": "29/40",
+    "hint": "Cari KPK penyebut, lalu samakan penyebutnya.",
+    "explanation": "Hasil penjumlahan 1/8 + 3/5 adalah 29/40.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(1,8)+F(3,5)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q19",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 5/7 + 2/3 = ...",
+    "audio_text": "Hitunglah: 5 per 7 ditambah 2 per 3 sama dengan berapa",
+    "options": [
+      "1 8/21",
+      "7/10",
+      "2 1/3",
+      "1"
+    ],
+    "answer": "1 8/21",
+    "hint": "Cari KPK penyebut, lalu samakan penyebutnya.",
+    "explanation": "Hasil penjumlahan 5/7 + 2/3 adalah 1 8/21.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(5,7)+F(2,3)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q20",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 5/9 + 4/6 = ...",
+    "audio_text": "Hitunglah: 5 per 9 ditambah 4 per 6 sama dengan berapa",
+    "options": [
+      "1 1/2",
+      "1 2/9",
+      "1",
+      "1/6"
+    ],
+    "answer": "1 2/9",
+    "hint": "Cari KPK penyebut, lalu samakan penyebutnya.",
+    "explanation": "Hasil penjumlahan 5/9 + 4/6 adalah 1 2/9.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(5,9)+F(2,3)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q21",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 1/3 + 5/8 = ...",
+    "audio_text": "Hitunglah: 1 per 3 ditambah 5 per 8 sama dengan berapa",
+    "options": [
+      "23/24",
+      "6/11",
+      "1/4",
+      "2"
+    ],
+    "answer": "23/24",
+    "hint": "Cari KPK penyebut, lalu samakan penyebutnya.",
+    "explanation": "Hasil penjumlahan 1/3 + 5/8 adalah 23/24.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(1,3)+F(5,8)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q22",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 2/4 + 2/3 = ...",
+    "audio_text": "Hitunglah: 2 per 4 ditambah 2 per 3 sama dengan berapa",
+    "options": [
+      "1 1/6",
+      "4/7",
+      "1/3",
+      "1 1/3"
+    ],
+    "answer": "1 1/6",
+    "hint": "Cari KPK penyebut, lalu samakan penyebutnya.",
+    "explanation": "Hasil penjumlahan 2/4 + 2/3 adalah 1 1/6.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(1,2)+F(2,3)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q23",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Hitunglah: 2/3 − 1/2 = ...",
+    "audio_text": "Hitunglah: 2 per 3 dikurangi 1 per 2 sama dengan berapa",
+    "options": [],
+    "answer": "1/6",
+    "hint": "Cari KPK penyebut, lalu samakan penyebutnya.",
+    "explanation": "Setelah penyebut disamakan, hasil pengurangannya adalah 1/6.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(2,3)-F(1,2)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q24",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Hitunglah: 1/2 − 1/3 = ...",
+    "audio_text": "Hitunglah: 1 per 2 dikurangi 1 per 3 sama dengan berapa",
+    "options": [],
+    "answer": "1/6",
+    "hint": "Cari KPK penyebut, lalu samakan penyebutnya.",
+    "explanation": "Setelah penyebut disamakan, hasil pengurangannya adalah 1/6.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(1,2)-F(1,3)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q25",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 2/5 − 1/3 = ...",
+    "audio_text": "Hitunglah: 2 per 5 dikurangi 1 per 3 sama dengan berapa",
+    "options": [
+      "1/2",
+      "1/15",
+      "1/5",
+      "1/8"
+    ],
+    "answer": "1/15",
+    "hint": "Cari KPK penyebut, lalu samakan penyebutnya.",
+    "explanation": "Setelah penyebut disamakan, hasil pengurangannya adalah 1/15.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(2,5)-F(1,3)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q26",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 1/3 − 2/8 = ...",
+    "audio_text": "Hitunglah: 1 per 3 dikurangi 2 per 8 sama dengan berapa",
+    "options": [
+      "-1/3",
+      "1/12",
+      "1/8",
+      "1/11"
+    ],
+    "answer": "1/12",
+    "hint": "Cari KPK penyebut, lalu samakan penyebutnya.",
+    "explanation": "Setelah penyebut disamakan, hasil pengurangannya adalah 1/12.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(1,3)-F(1,4)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q27",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Penjahit memakai 1/2 m kain biru dan 2/3 m kain merah. Berapa jumlah seluruhnya? (dalam m)",
+    "audio_text": "Penjahit memakai 1 per 2 m kain biru dan 2 per 3 m kain merah. Berapa jumlah seluruhnya? (dalam m)",
+    "options": [
+      "1 1/2",
+      "1",
+      "1/2",
+      "1 1/6"
+    ],
+    "answer": "1 1/6",
+    "hint": "Samakan penyebut, lalu jumlahkan.",
+    "explanation": "1/2 + 2/3 = 1 1/6 m.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(1,2)+F(2,3)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q28",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Pak Tono membeli 1/6 liter minyak dan 4/8 liter air tebu. Berapa jumlah seluruhnya? (dalam liter)",
+    "audio_text": "Pak Tono membeli 1 per 6 liter minyak dan 4 per 8 liter air tebu. Berapa jumlah seluruhnya? (dalam liter)",
+    "options": [
+      "2/3",
+      "5/8",
+      "5/48",
+      "5/6"
+    ],
+    "answer": "2/3",
+    "hint": "Samakan penyebut, lalu jumlahkan.",
+    "explanation": "1/6 + 4/8 = 2/3 liter.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(1,6)+F(1,2)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q29",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Penjahit memakai 4/8 m kain biru dan 5/6 m kain merah. Berapa jumlah seluruhnya? (dalam m)",
+    "audio_text": "Penjahit memakai 4 per 8 m kain biru dan 5 per 6 m kain merah. Berapa jumlah seluruhnya? (dalam m)",
+    "options": [
+      "9/14",
+      "1 1/3",
+      "1 1/8",
+      "1 1/2"
+    ],
+    "answer": "1 1/3",
+    "hint": "Samakan penyebut, lalu jumlahkan.",
+    "explanation": "4/8 + 5/6 = 1 1/3 m.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(1,2)+F(5,6)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q30",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Sebuah ember berisi 3/4 liter air. Lalu ditambah 1/3 liter. Berapa jumlah seluruhnya? (dalam liter)",
+    "audio_text": "Sebuah ember berisi 3 per 4 liter air. Lalu ditambah 1 per 3 liter. Berapa jumlah seluruhnya? (dalam liter)",
+    "options": [
+      "4/7",
+      "1",
+      "1 1/12",
+      "1 1/3"
+    ],
+    "answer": "1 1/12",
+    "hint": "Samakan penyebut, lalu jumlahkan.",
+    "explanation": "3/4 + 1/3 = 1 1/12 liter.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(3,4)+F(1,3)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q31",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Manakah yang lebih besar: 1/5 atau 2/6?",
+    "audio_text": "Manakah yang lebih besar: 1 per 5 atau 2 per 6?",
+    "options": [
+      "1/3",
+      "3/11",
+      "1/5",
+      "1/15"
+    ],
+    "answer": "1/3",
+    "hint": "Samakan penyebutnya agar mudah dibandingkan.",
+    "explanation": "Pecahan yang lebih besar adalah 1/3.",
+    "difficulty": 2,
+    "check": {
+      "expr": "max(F(1,5),F(1,3))",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q32",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Manakah yang lebih besar: 1/2 atau 2/3?",
+    "audio_text": "Manakah yang lebih besar: 1 per 2 atau 2 per 3?",
+    "options": [
+      "2/3",
+      "1/2",
+      "1/3",
+      "3/5"
+    ],
+    "answer": "2/3",
+    "hint": "Samakan penyebutnya agar mudah dibandingkan.",
+    "explanation": "Pecahan yang lebih besar adalah 2/3.",
+    "difficulty": 2,
+    "check": {
+      "expr": "max(F(1,2),F(2,3))",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q33",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Manakah yang lebih besar: 1/3 atau 2/7?",
+    "audio_text": "Manakah yang lebih besar: 1 per 3 atau 2 per 7?",
+    "options": [
+      "2/21",
+      "3/10",
+      "2/7",
+      "1/3"
+    ],
+    "answer": "1/3",
+    "hint": "Samakan penyebutnya agar mudah dibandingkan.",
+    "explanation": "Pecahan yang lebih besar adalah 1/3.",
+    "difficulty": 2,
+    "check": {
+      "expr": "max(F(1,3),F(2,7))",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q34",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Sebuah pita panjangnya 2 m. Dipakai 1/2 m untuk hiasan dan 3/7 m untuk ikatan. Berapa m sisanya?",
+    "audio_text": "Sebuah pita panjangnya 2 m. Dipakai 1 per 2 m untuk hiasan dan 3 per 7 m untuk ikatan. Berapa m sisanya?",
+    "options": [],
+    "answer": "1 1/14",
+    "hint": "Jumlahkan yang dipakai, lalu kurangkan dari panjang awal.",
+    "explanation": "Dipakai 13/14 m. Sisa: 2 − 13/14 = 1 1/14 m.",
+    "difficulty": 3,
+    "check": {
+      "expr": "2-F(1,2)-F(3,7)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q35",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Sebuah pita panjangnya 3 m. Dipakai 1/4 m untuk hiasan dan 5/6 m untuk ikatan. Berapa m sisanya?",
+    "audio_text": "Sebuah pita panjangnya 3 m. Dipakai 1 per 4 m untuk hiasan dan 5 per 6 m untuk ikatan. Berapa m sisanya?",
+    "options": [
+      "1 11/12",
+      "1 1/12",
+      "2 2/5",
+      "4 1/12"
+    ],
+    "answer": "1 11/12",
+    "hint": "Jumlahkan yang dipakai, lalu kurangkan dari panjang awal.",
+    "explanation": "Dipakai 1 1/12 m. Sisa: 3 − 1 1/12 = 1 11/12 m.",
+    "difficulty": 3,
+    "check": {
+      "expr": "3-F(1,4)-F(5,6)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q36",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Sebuah pita panjangnya 2 m. Dipakai 1/2 m untuk hiasan dan 3/5 m untuk ikatan. Berapa m sisanya?",
+    "audio_text": "Sebuah pita panjangnya 2 m. Dipakai 1 per 2 m untuk hiasan dan 3 per 5 m untuk ikatan. Berapa m sisanya?",
+    "options": [
+      "3 1/10",
+      "9/10",
+      "1 3/7",
+      "1 1/2"
+    ],
+    "answer": "9/10",
+    "hint": "Jumlahkan yang dipakai, lalu kurangkan dari panjang awal.",
+    "explanation": "Dipakai 1 1/10 m. Sisa: 2 − 1 1/10 = 9/10 m.",
+    "difficulty": 3,
+    "check": {
+      "expr": "2-F(1,2)-F(3,5)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q37",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Sebuah tali rafia panjangnya 1 m. Dipakai 1/2 m untuk hiasan dan 2/7 m untuk ikatan. Berapa m sisanya?",
+    "audio_text": "Sebuah tali rafia panjangnya 1 m. Dipakai 1 per 2 m untuk hiasan dan 2 per 7 m untuk ikatan. Berapa m sisanya?",
+    "options": [
+      "2/3",
+      "1/2",
+      "3/14",
+      "11/14"
+    ],
+    "answer": "3/14",
+    "hint": "Jumlahkan yang dipakai, lalu kurangkan dari panjang awal.",
+    "explanation": "Dipakai 11/14 m. Sisa: 1 − 11/14 = 3/14 m.",
+    "difficulty": 3,
+    "check": {
+      "expr": "1-F(1,2)-F(2,7)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q38",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "1/6 + ... = 11/18. Pecahan yang hilang adalah ...",
+    "audio_text": "1 per 6 ditambah berapa sama dengan 11 per 18. Pecahan yang hilang adalah berapa",
+    "options": [],
+    "answer": "4/9",
+    "hint": "Kurangkan jumlahnya dengan pecahan yang diketahui.",
+    "explanation": "11/18 − 1/6 = 4/9.",
+    "difficulty": 3,
+    "check": {
+      "expr": "F(11,18)-F(1,6)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q39",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "3/4 + ... = 19/20. Pecahan yang hilang adalah ...",
+    "audio_text": "3 per 4 ditambah berapa sama dengan 19 per 20. Pecahan yang hilang adalah berapa",
+    "options": [],
+    "answer": "1/5",
+    "hint": "Kurangkan jumlahnya dengan pecahan yang diketahui.",
+    "explanation": "19/20 − 3/4 = 1/5.",
+    "difficulty": 3,
+    "check": {
+      "expr": "F(19,20)-F(3,4)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-04-q40",
+    "skill_id": "mat-C-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "1/4 + ... = 9/20. Pecahan yang hilang adalah ...",
+    "audio_text": "1 per 4 ditambah berapa sama dengan 9 per 20. Pecahan yang hilang adalah berapa",
+    "options": [],
+    "answer": "1/5",
+    "hint": "Kurangkan jumlahnya dengan pecahan yang diketahui.",
+    "explanation": "9/20 − 1/4 = 1/5.",
+    "difficulty": 3,
+    "check": {
+      "expr": "F(9,20)-F(1,4)",
+      "fmt": "frac"
+    }
+  }
+]

@@ -86,6 +86,58 @@ RULES: list[tuple[str, str, str, bool]] = [
     ("Gaya Bahasa", r"ekosistem pembelajaran", "Hindari gaya AI kaku; gunakan 'lingkungan belajar'.", False),
 ]
 
+# ---------------------------------------------------------------------------
+# Aturan tambahan dari docs/bahasa-standard.md (dipakai juga untuk Kotlin).
+# ---------------------------------------------------------------------------
+_NONBAKU = [
+    (r"\bapotik\b", "apotek"), (r"\bijin\b", "izin"), (r"\bjadual\b", "jadwal"),
+    (r"\bnafas\b", "napas"), (r"\bmerubah\b", "mengubah"), (r"\bdirubah\b", "diubah"),
+    (r"\bkwalitas\b", "kualitas"), (r"\bobyek\b", "objek"), (r"\bsubyek\b", "subjek"),
+    (r"\bkarir\b", "karier"), (r"\bcoklat\b", "cokelat"), (r"\bijasah\b", "ijazah"),
+    (r"\bJum['’]at\b", "Jumat"), (r"\bNopember\b", "November"), (r"\bhakekat\b", "hakikat"),
+    (r"\bkreatifitas\b", "kreativitas"), (r"\bkreatifit\w*", "kreativitas"),
+    (r"\b(?:meng|di)?himbau\w*", "imbau / mengimbau"), (r"\bhutang\b", "utang"),
+    (r"\bseksama\b", "saksama"), (r"\bdisini\b", "di sini"), (r"\bdisana\b", "di sana"),
+    (r"\bdisitu\b", "di situ"), (r"\bapapun\b", "apa pun"), (r"\bsiapapun\b", "siapa pun"),
+    (r"\bkesekolah\b", "ke sekolah"), (r"\bbekerjasama\b", "bekerja sama"),
+    (r"\bkerjasama\b", "kerja sama"), (r"\borangtua\b", "orang tua"),
+    (r"\bsistim\b", "sistem"), (r"\bresiko\b", "risiko"),
+]
+EXTRA_RULES: list[tuple[str, str, str, bool]] = [
+    ("Non-baku", pat, f"Gunakan '{fix}'.", False) for pat, fix in _NONBAKU
+] + [
+    ("Gaya Bahasa", r"\bagar supaya\b", "Pilih salah satu: 'agar' atau 'supaya'.", False),
+    ("Gaya Bahasa", r"\bdemi untuk\b", "Pilih salah satu: 'demi' atau 'untuk'.", False),
+    ("Gaya Bahasa", r"\bmulai sejak\b", "Pilih salah satu: 'mulai' atau 'sejak'.", False),
+    ("Gaya Bahasa", r"\bsangat\b[^.!?]{0,40}?\bsekali\b", "Penanda ganda: pilih 'sangat' atau 'sekali'.", False),
+    ("Kata Ulang", r"\bpara\s+(\w{3,})-\1\b", "'para' sudah jamak; jangan ditambah kata ulang.", False),
+    ("Kata Ulang", r"\b[a-zA-Z]{3,}2\b", "Kata ulang ditulis dengan tanda hubung (anak-anak), bukan angka 2.", True),
+    ("Uang", r"\bRp\s+\d", "Tulis 'Rp12.500' tanpa spasi.", True),
+    ("Uang", r"\bRp\s?[\d.]+,00\b", "Hapus ',00' pada nominal rupiah.", True),
+    ("Satuan", r"(?<![\w.])\d+(?:,\d+)?(?:cm|mm|km|kg|mg|ml|dm|cm[²³]|m[²³]|g|l|m)(?![\w²³])",
+     "Beri spasi antara angka dan satuan: '12 cm'.", True),
+    ("Waktu", r"(?<![\d:])(?:[01]?\d|2[0-3]):[0-5]\d(?![\d:])", "Waktu memakai titik: 07.30.", True),
+    ("Spasi", r"(?<=\w)[ \t]+[,;!?](?=\s|$)", "Hapus spasi sebelum tanda baca.", True),
+    ("Spasi", r"(?<=[A-Za-zÀ-ɏ])[ \t]+\.(?![.\d])", "Hapus spasi sebelum titik.", True),
+    ("Spasi", r"\S {2,}\S", "Spasi ganda.", True),
+    ("Spasi", r"[a-z]{2,}[,;!?][A-Za-z]", "Beri spasi setelah tanda baca.", True),
+    ("Spasi", r"[a-z]{3,}\.[A-Z][a-z]", "Beri spasi setelah titik.", True),
+]
+
+# Pola yang hanya perlu ditinjau manusia (peringatan, tidak gagal).
+WARN_RULES: list[tuple[str, str, str, bool]] = [
+    ("Tinjau", r"\bdi mana\b", "'di mana' sebagai kata penghubung relatif: ganti 'tempat'/'yang'.", False),
+    ("Tinjau", r"\byang mana\b", "'yang mana' sebagai kata penghubung relatif: cukup 'yang'.", False),
+    ("Tinjau", r"(?<![\d.,])\d{1,3}\.\d{1,2}(?![\d.])(?!\s*(?:WIB|WITA|WIT)\b)", "Titik desimal? Bahasa Indonesia memakai koma (2,5); titik untuk ribuan/waktu.", True),
+    ("Tinjau", r"(?<![\d.,])\d+\.\d{4,}(?!\d)", "Titik desimal? Gunakan koma.", True),
+    ("Tinjau", r"\brubah\b", "'rubah' = hewan; untuk 'change' gunakan 'ubah'.", False),
+]
+
+KID_ONLY_RULES: list[tuple[str, str, str, bool]] = [
+    ("Sapaan", r"\bAnda\b", "Gunakan 'kamu' untuk anak.", True),
+]
+DIGIT_START_RE = re.compile(r"(?:^|(?<=[.!?]\s))\d[\d.,]*\s+[A-Za-z]{2,}")
+
 STRING_LITERAL_RE = re.compile(r'"((?:\\.|[^"\\])*)"')
 
 SKIP_LINE_MARKERS = (
@@ -130,10 +182,13 @@ def is_technical_token(text: str) -> bool:
     return False
 
 
+KOTLIN_EXTRA = [r for r in EXTRA_RULES if r[0] in ("Non-baku", "Gaya Bahasa")]
+
+
 def check_text(rel_path: str, line_no: int, text: str, findings: list[str]) -> None:
     if is_technical_token(text):
         return
-    for category, pattern, advice, case_sensitive in RULES:
+    for category, pattern, advice, case_sensitive in RULES + KOTLIN_EXTRA:
         flags = 0 if case_sensitive else re.IGNORECASE
         if re.search(pattern, text, flags):
             snippet = text if len(text) <= 90 else text[:87] + "..."
@@ -188,35 +243,231 @@ def scan_manifest_json(path: Path, findings: list[str]) -> None:
         check_text(rel, 5, notes, findings)
 
 
+
+# ---------------------------------------------------------------------------
+# Pemindaian konten kurikulum (JSON)
+# ---------------------------------------------------------------------------
+CONTENT_DIR = ROOT / "app/src/main/assets/content"
+ARABIC_RE = re.compile(r"[\u0600-\u06FF\u0750-\u077F\uFB50-\uFDFF\uFE70-\uFEFF]")
+# Kolom yang berisi teks Indonesia untuk anak.
+TEXT_KEYS = {
+    "title", "desc", "prompt", "options", "answer", "hint", "explanation",
+    "audio_text", "paragraphs", "paragraphs_id", "word", "meaning", "story",
+    "question", "label", "outcome", "value_note", "closing_message",
+    "reflection_prompts", "scene",
+}
+# Kolom soal (dibaca anak) -> aturan "Anda" berlaku.
+KID_KEYS = {"prompt", "options", "answer", "hint", "explanation", "audio_text",
+            "paragraphs", "paragraphs_id", "story", "question", "label", "outcome"}
+SKIP_KEYS = {"latin", "audio_ar", "paragraphs_latin", "cp_text", "cp_ref", "source",
+             "id", "skill_id", "check", "visual", "type", "items_file", "characters"}
+SENTENCE_KEYS = {"prompt", "hint", "explanation", "audio_text", "paragraphs", "paragraphs_id",
+                 "story", "question", "outcome"}
+# Aturan ejaan/format yang dikecualikan untuk pilihan jawaban salah (soal kata baku).
+OPTION_EXEMPT_CATEGORIES = {"Non-baku", "EYD V / KBBI", "Kata Ulang", "Uang", "Satuan",
+                            "Waktu", "Tinjau", "Gaya Bahasa", "Campur Kode", "Sapaan"}
+
+EN_WORDS = set("the a an is are am you your he she it we they to of in on at and or for with this that "
+               "what how where who my his her our good morning night hello hi please thank thanks yes no "
+               "i me do does can have has like name from can't it's i'm not".split())
+ID_WORDS = set("yang dan di ke dari untuk adalah ini itu dengan pada saya kamu aku kita mereka tidak "
+               "apa siapa bagaimana berapa atau akan sudah ada juga lebih sebuah sebagai oleh karena "
+               "saat yg bisa dapat harus bagian arti berarti artinya".split())
+
+
+def looks_english(text: str) -> bool:
+    words = re.findall(r"[A-Za-z']+", text.lower())
+    if not words:
+        return False
+    en = sum(w in EN_WORDS for w in words)
+    idn = sum(w in ID_WORDS for w in words)
+    if idn:
+        return en > idn
+    return en > 0 or all(w.isascii() for w in words) and len(words) <= 3 and en == 0 and False
+
+
+def content_rules_for(text: str, key: str):
+    rules = list(RULES) + list(EXTRA_RULES)
+    if key in KID_KEYS:
+        rules += KID_ONLY_RULES
+    return rules
+
+
+def sentence_is_question(text: str, pos: int) -> bool:
+    start = max(text.rfind(".", 0, pos), text.rfind("!", 0, pos), text.rfind("?", 0, pos)) + 1
+    ends = [e for e in (text.find(c, pos) for c in ".!?") if e != -1]
+    end = min(ends) if ends else len(text) - 1
+    return text[end:end + 1] == "?"
+
+
+def check_content_string(text: str, key: str, is_option_distractor: bool, subject: str):
+    """Kembalikan daftar (severity, kategori, cuplikan, saran)."""
+    out = []
+    if not text or len(text) < 2:
+        return out
+    if ARABIC_RE.search(text):
+        return out
+    if " " not in text and ("," in text) and (key == "answer" or text.count(",") >= 2):
+        return out  # jawaban susun-kata: kata digabung dengan koma
+    if subject == "binggris" and looks_english(text):
+        return out
+    seen = set()
+    for category, pattern, advice, cs in content_rules_for(text, key):
+        if is_option_distractor and category in OPTION_EXEMPT_CATEGORIES:
+            continue
+        m = re.search(pattern, text, 0 if cs else re.IGNORECASE)
+        if m and (category, advice) not in seen:
+            seen.add((category, advice))
+            out.append(("ERR", category, m.group(0), advice))
+    for category, pattern, advice, cs in WARN_RULES:
+        if is_option_distractor:
+            continue
+        for m in re.finditer(pattern, text, 0 if cs else re.IGNORECASE):
+            if "di mana" in advice or "yang mana" in advice:
+                pre = text[max(0, m.start() - 12):m.start()]
+                if sentence_is_question(text, m.start()) or text[m.end():m.end() + 1] == "-":
+                    continue
+                if not re.search(r"[a-z] $", pre) or re.search(r"\b(tinggal|berada|letak\w*|pergi|bekerja|kata tanya|Pilih)\s$", pre):
+                    continue
+            if "desimal" in advice:
+                if re.fullmatch(r"(?:[01]\d|2[0-3])\.[0-5]\d", m.group(0)):
+                    continue  # waktu 07.30
+                before = text[max(0, m.start() - 8):m.start()].lower()
+                if re.search(r"(pukul|jam|pkl)\s*$", before):
+                    continue
+            out.append(("WARN", category, m.group(0), advice))
+            break
+    if key in SENTENCE_KEYS and not is_option_distractor:
+        for m in DIGIT_START_RE.finditer(text):
+            tail = text[m.start():]
+            end = re.search(r"(?<=[a-z])[.!?](?:\s|$)", tail)
+            sentence = tail[:end.end()] if end else tail
+            if re.search(r"[=+×÷/]|\s-\s", sentence):
+                continue  # kalimat berupa persamaan
+            out.append(("ERR", "Angka", m.group(0), "Kalimat tidak boleh diawali angka; tulis dengan huruf."))
+            break
+    return out
+
+
+def iter_strings(node, key, item_id, ctx, subject):
+    """Hasilkan (item_id, key, text, is_distractor)."""
+    if isinstance(node, dict):
+        nid = node.get("id", item_id) if isinstance(node.get("id"), str) else item_id
+        lang = node.get("audio_lang")
+        answer = node.get("answer") if isinstance(node.get("answer"), str) else None
+        question_like = "options" in node and answer is not None
+        drill = question_like and bool(re.search(r"\b(baku|ejaan|pleonasme|berlebih\w*|mubazir|penguat|kalimat efektif|penulisan yang (?:benar|tepat)|tulisan yang (?:benar|tepat))\b",
+                                                 str(node.get("prompt", "")), re.I))
+        for k, v in node.items():
+            if k in SKIP_KEYS:
+                continue
+            if k == "audio_text" and (lang not in (None, "id")):
+                continue
+            if k == "options" and isinstance(v, list):
+                ans_parts = set(answer.split("|")) if answer else set()
+                others = " ".join(str(node.get(x, "")) for x in ("prompt", "hint", "explanation", "audio_text"))
+                for opt in v:
+                    if not isinstance(opt, str):
+                        continue
+                    distractor = (question_like and opt != answer and opt not in ans_parts
+                                  and opt not in others) or drill
+                    yield nid, k, opt, distractor
+                continue
+            if drill and isinstance(v, str) and (k in ("explanation", "hint", "audio_text") or "=" in v):
+                yield nid, k, v, True  # soal kata baku: contoh non-baku sebagai salah
+                continue
+            yield from iter_strings(v, k, nid, ctx, subject)
+    elif isinstance(node, list):
+        for v in node:
+            yield from iter_strings(v, key, item_id, ctx, subject)
+    elif isinstance(node, str):
+        if key in TEXT_KEYS:
+            yield item_id, key, node, False
+
+
+def scan_content(findings_err: dict, findings_warn: dict) -> int:
+    n = 0
+    for path in sorted(CONTENT_DIR.rglob("*.json")):
+        rel = path.relative_to(ROOT).as_posix()
+        subject = path.relative_to(CONTENT_DIR).parts[0]
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except Exception as exc:  # noqa: BLE001
+            findings_err.setdefault(rel, []).append(("-", "JSON", "", f"Gagal membaca: {exc}"))
+            continue
+        n += 1
+        for item_id, key, text, distractor in iter_strings(data, "", path.stem, None, subject):
+            if subject == "binggris" and key == "audio_text":
+                continue
+            for sev, category, snippet, advice in check_content_string(text, key, distractor, subject):
+                shown = text if len(text) <= 80 else text[:77] + "..."
+                row = (item_id, f"{key}", f"[{category}] '{snippet}' in \"{shown}\" -> {advice}", category)
+                (findings_err if sev == "ERR" else findings_warn).setdefault(rel, []).append(row)
+    return n
+
+
+def print_content(label: str, groups: dict) -> int:
+    total = sum(len(v) for v in groups.values())
+    if not total:
+        return 0
+    print(f"\n== {label}: {total} ==")
+    for rel, rows in groups.items():
+        print(f"\n{rel} ({len(rows)})")
+        for item_id, key, msg, *_ in rows:
+            print(f"  - {item_id}.{key}: {msg}")
+    return total
+
+
 def main() -> int:
+    content_only = "--content-only" in sys.argv
     findings: list[str] = []
     files_scanned = 0
 
-    for target in SCAN_PATHS:
-        if not target.exists():
-            continue
-        if target.is_dir():
-            for kt in sorted(target.rglob("*.kt")):
+    if not content_only:
+        for target in SCAN_PATHS:
+            if not target.exists():
+                continue
+            if target.is_dir():
+                for kt in sorted(target.rglob("*.kt")):
+                    files_scanned += 1
+                    scan_kotlin(kt, findings)
+            elif target.suffix == ".kt":
                 files_scanned += 1
-                scan_kotlin(kt, findings)
-        elif target.suffix == ".kt":
-            files_scanned += 1
-            scan_kotlin(target, findings)
-        elif target.suffix == ".xml":
-            files_scanned += 1
-            scan_strings_xml(target, findings)
-        elif target.suffix == ".json":
-            files_scanned += 1
-            scan_manifest_json(target, findings)
+                scan_kotlin(target, findings)
+            elif target.suffix == ".xml":
+                files_scanned += 1
+                scan_strings_xml(target, findings)
+            elif target.suffix == ".json":
+                files_scanned += 1
+                scan_manifest_json(target, findings)
 
+    errs: dict = {}
+    warns: dict = {}
+    content_files = scan_content(errs, warns)
+
+    code = 0
     if findings:
-        print(f"Ditemukan {len(findings)} temuan bahasa di {files_scanned} berkas:\n")
+        print(f"Ditemukan {len(findings)} temuan bahasa di {files_scanned} berkas (Kotlin/XML/manifest):\n")
         for item in findings:
             print(f"  - {item}")
-        return 1
+        code = 1
+    elif not content_only:
+        print(f"Kotlin/XML: lolos, 0 temuan di {files_scanned} berkas.")
 
-    print(f"Lolos pemeriksaan Bahasa Indonesia (EYD V & KBBI): 0 temuan di {files_scanned} berkas.")
-    return 0
+    n_err = print_content("KONTEN: KESALAHAN", errs)
+    n_warn = print_content("KONTEN: PERLU DITINJAU (peringatan)", warns)
+    if n_err:
+        code = 1
+    cats: dict = {}
+    for groups in (errs, warns):
+        for rows in groups.values():
+            for r in rows:
+                cats[r[3]] = cats.get(r[3], 0) + 1
+    print(f"\nRingkasan: {content_files} berkas konten, {n_err} kesalahan, {n_warn} peringatan, "
+          f"{len(findings)} temuan Kotlin/XML.")
+    if cats:
+        print("Per kategori: " + ", ".join(f"{k}={v}" for k, v in sorted(cats.items(), key=lambda x: -x[1])))
+    return code
 
 
 if __name__ == "__main__":

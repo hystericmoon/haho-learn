@@ -5,8 +5,13 @@
     "cp_ref": "046/H/KR/2025:ind-A-menulis",
     "type": "mcq",
     "prompt": "Pemenggalan suku kata yang tepat untuk kata \"sepeda\" adalah ...",
-    "audio_text": "Bagaimana pemenggalan suku kata yang tepat untuk kata sepeda?",
-    "options": ["se - pe - da", "sep - ed - a", "se - peda", "s - epe - da"],
+    "audio_text": "Pemenggalan suku kata yang tepat untuk kata sepeda adalah titik-titik. Pilih: se - pe - da, sep - ed - a, se - peda, atau s - epe - da.",
+    "options": [
+      "se - pe - da",
+      "sep - ed - a",
+      "se - peda",
+      "s - epe - da"
+    ],
     "answer": "se - pe - da",
     "hint": "Ucapkan perlahan dengan tepuk tangan: se (tepuk) pe (tepuk) da (tepuk).",
     "explanation": "Kata sepeda terdiri atas 3 suku kata: se - pe - da.",
@@ -18,8 +23,13 @@
     "cp_ref": "046/H/KR/2025:ind-A-menulis",
     "type": "mcq",
     "prompt": "Tanda baca yang tepat untuk akhir kalimat: \"Siapa nama teman barumu___\"",
-    "audio_text": "Tanda baca apa yang tepat untuk akhir kalimat: Siapa nama teman barumu?",
-    "options": ["Tanda tanya (?)", "Tanda titik (.)", "Tanda koma (,)", "Tanda seru (!)"],
+    "audio_text": "Tanda baca yang tepat untuk akhir kalimat: Siapa nama teman barumu titik-titik. Pilih: Tanda tanya (?); Tanda titik (.); Tanda koma (,); atau Tanda seru (!).",
+    "options": [
+      "Tanda tanya (?)",
+      "Tanda titik (.)",
+      "Tanda koma (,)",
+      "Tanda seru (!)"
+    ],
     "answer": "Tanda tanya (?)",
     "hint": "Kata \"Siapa\" digunakan untuk menanyakan orang.",
     "explanation": "Kalimat tanya yang diawali kata Siapa selalu diakhiri tanda tanya (?).",
@@ -32,7 +42,12 @@
     "type": "order",
     "prompt": "Susun kata-kata acak ini menjadi kalimat yang benar!",
     "audio_text": "Susun kata membaca, Aisyah, buku, cerita menjadi kalimat yang benar.",
-    "options": ["membaca", "Aisyah", "cerita", "buku"],
+    "options": [
+      "membaca",
+      "Aisyah",
+      "cerita",
+      "buku"
+    ],
     "answer": "Aisyah,membaca,buku,cerita",
     "hint": "Mulai dengan nama orang (Aisyah), lalu kata kerja (membaca).",
     "explanation": "Susunan kalimat yang tepat adalah: Aisyah membaca buku cerita.",
@@ -45,10 +60,477 @@
     "type": "match",
     "prompt": "Pasangkan kata tanya dengan kegunaannya!",
     "audio_text": "Pasangkan kata tanya Siapa, Di mana, dan Kapan dengan kegunaannya.",
-    "options": ["Siapa=Menanyakan orang", "Di mana=Menanyakan tempat", "Kapan=Menanyakan waktu"],
+    "options": [
+      "Siapa=Menanyakan orang",
+      "Di mana=Menanyakan tempat",
+      "Kapan=Menanyakan waktu"
+    ],
     "answer": "Siapa=Menanyakan orang|Di mana=Menanyakan tempat|Kapan=Menanyakan waktu",
     "hint": "Ingat: Di mana selalu menunjuk lokasi/tempat.",
     "explanation": "Siapa untuk orang, Di mana untuk tempat, dan Kapan untuk waktu.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-01-q5",
+    "skill_id": "ind-A-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kata tanya untuk menanyakan tempat adalah ...",
+    "audio_text": "Kata tanya untuk menanyakan tempat adalah titik-titik. Pilih: Siapa, Di mana, Kapan, atau Mengapa.",
+    "options": [
+      "Siapa",
+      "Di mana",
+      "Kapan",
+      "Mengapa"
+    ],
+    "answer": "Di mana",
+    "hint": "Tempat berarti lokasi.",
+    "explanation": "Di mana dipakai untuk menanyakan tempat.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-01-q6",
+    "skill_id": "ind-A-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kata tanya untuk menanyakan waktu adalah ...",
+    "audio_text": "Kata tanya untuk menanyakan waktu adalah titik-titik. Pilih: Siapa, Di mana, Kapan, atau Apa.",
+    "options": [
+      "Siapa",
+      "Di mana",
+      "Kapan",
+      "Apa"
+    ],
+    "answer": "Kapan",
+    "hint": "Waktu seperti pagi atau sore.",
+    "explanation": "Kapan menanyakan waktu.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-01-q7",
+    "skill_id": "ind-A-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kata tanya untuk menanyakan orang adalah ...",
+    "audio_text": "Kata tanya untuk menanyakan orang adalah titik-titik. Pilih: Kapan, Di mana, Apa, atau Siapa.",
+    "options": [
+      "Kapan",
+      "Di mana",
+      "Apa",
+      "Siapa"
+    ],
+    "answer": "Siapa",
+    "hint": "Orang seperti Ibu atau Adi.",
+    "explanation": "Siapa menanyakan orang.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-01-q8",
+    "skill_id": "ind-A-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kata tanya untuk menanyakan benda adalah ...",
+    "audio_text": "Kata tanya untuk menanyakan benda adalah titik-titik. Pilih: Apa, Siapa, Kapan, atau Di mana.",
+    "options": [
+      "Apa",
+      "Siapa",
+      "Kapan",
+      "Di mana"
+    ],
+    "answer": "Apa",
+    "hint": "Benda seperti buku atau bola.",
+    "explanation": "Apa menanyakan benda.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-01-q9",
+    "skill_id": "ind-A-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kata sepeda terdiri atas berapa suku kata?",
+    "audio_text": "Kata sepeda terdiri atas berapa suku kata? Pilih: 2, 3, 1, atau 4.",
+    "options": [
+      "2",
+      "3",
+      "1",
+      "4"
+    ],
+    "answer": "3",
+    "hint": "Tepuk tangan: se - pe - da.",
+    "explanation": "Sepeda: se - pe - da.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-01-q10",
+    "skill_id": "ind-A-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Pemenggalan suku kata yang tepat untuk kata mangga adalah ...",
+    "audio_text": "Pemenggalan suku kata yang tepat untuk kata mangga adalah titik-titik. Pilih: ma - ngga, mangg - a, mang - ga, atau m - angga.",
+    "options": [
+      "ma - ngga",
+      "mangg - a",
+      "mang - ga",
+      "m - angga"
+    ],
+    "answer": "mang - ga",
+    "hint": "Ucapkan perlahan: mang (tepuk) ga (tepuk).",
+    "explanation": "Mangga dipenggal mang - ga.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-01-q11",
+    "skill_id": "ind-A-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Pemenggalan suku kata yang tepat untuk kata sekolah adalah ...",
+    "audio_text": "Pemenggalan suku kata yang tepat untuk kata sekolah adalah titik-titik. Pilih: sek - ola - h, sekol - ah, s - ekolah, atau se - ko - lah.",
+    "options": [
+      "sek - ola - h",
+      "sekol - ah",
+      "s - ekolah",
+      "se - ko - lah"
+    ],
+    "answer": "se - ko - lah",
+    "hint": "Tepuk tangan tiga kali.",
+    "explanation": "Sekolah: se - ko - lah.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-01-q12",
+    "skill_id": "ind-A-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Tanda baca yang tepat untuk Kamu tinggal di mana___",
+    "audio_text": "Tanda baca yang tepat untuk Kamu tinggal di mana titik-titik. Pilih: tanda tanya, tanda titik, tanda koma, atau tanda seru.",
+    "options": [
+      "tanda tanya",
+      "tanda titik",
+      "tanda koma",
+      "tanda seru"
+    ],
+    "answer": "tanda tanya",
+    "hint": "Di mana adalah kata tanya.",
+    "explanation": "Kalimat tanya diakhiri tanda tanya.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-01-q13",
+    "skill_id": "ind-A-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Tanda baca yang tepat untuk Aku makan nasi___",
+    "audio_text": "Tanda baca yang tepat untuk Aku makan nasi titik-titik. Pilih: tanda tanya, tanda titik, tanda koma, atau tanda seru.",
+    "options": [
+      "tanda tanya",
+      "tanda titik",
+      "tanda koma",
+      "tanda seru"
+    ],
+    "answer": "tanda titik",
+    "hint": "Kalimat ini hanya memberi tahu.",
+    "explanation": "Kalimat berita diakhiri tanda titik.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-01-q14",
+    "skill_id": "ind-A-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat tanya yang benar adalah ...",
+    "audio_text": "Kalimat tanya yang benar adalah titik-titik. Pilih: Kapan kamu pulang.; Kapan kamu pulang!; Kapan kamu pulang?; atau Kapan kamu pulang,.",
+    "options": [
+      "Kapan kamu pulang.",
+      "Kapan kamu pulang!",
+      "Kapan kamu pulang?",
+      "Kapan kamu pulang,"
+    ],
+    "answer": "Kapan kamu pulang?",
+    "hint": "Kalimat tanya memakai tanda tanya.",
+    "explanation": "Kalimat tanya diakhiri tanda tanya.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-01-q15",
+    "skill_id": "ind-A-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kata tanya yang tepat: ___ nama temanmu?",
+    "audio_text": "Kata tanya yang tepat: titik-titik nama temanmu? Pilih: Kapan, Di mana, Mengapa, atau Siapa.",
+    "options": [
+      "Kapan",
+      "Di mana",
+      "Mengapa",
+      "Siapa"
+    ],
+    "answer": "Siapa",
+    "hint": "Nama menunjuk orang.",
+    "explanation": "Siapa menanyakan orang.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-01-q16",
+    "skill_id": "ind-A-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kata tanya yang tepat: ___ buku itu kamu taruh?",
+    "audio_text": "Kata tanya yang tepat: titik-titik buku itu kamu taruh? Pilih: Di mana, Siapa, Kapan, atau Mengapa.",
+    "options": [
+      "Di mana",
+      "Siapa",
+      "Kapan",
+      "Mengapa"
+    ],
+    "answer": "Di mana",
+    "hint": "Menanyakan tempat.",
+    "explanation": "Di mana menanyakan tempat.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-01-q17",
+    "skill_id": "ind-A-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kata tanya yang tepat: ___ kamu menangis?",
+    "audio_text": "Kata tanya yang tepat: titik-titik kamu menangis? Pilih: Siapa, Mengapa, Di mana, atau Kapan.",
+    "options": [
+      "Siapa",
+      "Mengapa",
+      "Di mana",
+      "Kapan"
+    ],
+    "answer": "Mengapa",
+    "hint": "Menanyakan sebab.",
+    "explanation": "Mengapa menanyakan sebab.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-01-q18",
+    "skill_id": "ind-A-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kata tanya yang tepat: ___ cara membuat kue?",
+    "audio_text": "Kata tanya yang tepat: titik-titik cara membuat kue? Pilih: Siapa, Kapan, Bagaimana, atau Di mana.",
+    "options": [
+      "Siapa",
+      "Kapan",
+      "Bagaimana",
+      "Di mana"
+    ],
+    "answer": "Bagaimana",
+    "hint": "Menanyakan cara.",
+    "explanation": "Bagaimana menanyakan cara.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-01-q19",
+    "skill_id": "ind-A-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat tanya.",
+    "audio_text": "Susun kata menjadi kalimat tanya. Susun kata-kata ini: namamu?, atau Siapa.",
+    "options": [
+      "namamu?",
+      "Siapa"
+    ],
+    "answer": "Siapa,namamu?",
+    "hint": "Mulai dengan kata tanya.",
+    "explanation": "Siapa namamu?",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-01-q20",
+    "skill_id": "ind-A-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat tanya tentang tempat.",
+    "audio_text": "Susun kata menjadi kalimat tanya tentang tempat. Susun kata-kata ini: mana, rumahmu?, atau Di.",
+    "options": [
+      "mana",
+      "rumahmu?",
+      "Di"
+    ],
+    "answer": "Di,mana,rumahmu?",
+    "hint": "Mulai dengan kata tanya.",
+    "explanation": "Di mana rumahmu?",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-01-q21",
+    "skill_id": "ind-A-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat berita.",
+    "audio_text": "Susun kata menjadi kalimat berita. Susun kata-kata ini: koran, membaca, atau Ayah.",
+    "options": [
+      "koran",
+      "membaca",
+      "Ayah"
+    ],
+    "answer": "Ayah,membaca,koran",
+    "hint": "Siapa dulu, lalu melakukan apa.",
+    "explanation": "Ayah membaca koran.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-01-q22",
+    "skill_id": "ind-A-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "match",
+    "prompt": "Pasangkan kata tanya dengan jawabannya.",
+    "audio_text": "Pasangkan kata tanya dengan jawabannya. Pasangkan: Siapa dengan Ketut; Di mana dengan Di kelas; Kapan dengan Pagi hari.",
+    "options": [
+      "Siapa=Ketut",
+      "Di mana=Di kelas",
+      "Kapan=Pagi hari"
+    ],
+    "answer": "Siapa=Ketut|Di mana=Di kelas|Kapan=Pagi hari",
+    "hint": "Jawab orang, tempat, waktu.",
+    "explanation": "Siapa orang, di mana tempat, kapan waktu.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-01-q23",
+    "skill_id": "ind-A-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Pemenggalan suku kata yang tepat untuk kata kupu-kupu adalah ...",
+    "audio_text": "Pemenggalan suku kata yang tepat untuk kata kupu-kupu adalah titik-titik. Pilih: kup - u - kup - u, k - upu - kupu, kupu - kupu, atau ku - pu - ku - pu.",
+    "options": [
+      "kup - u - kup - u",
+      "k - upu - kupu",
+      "kupu - kupu",
+      "ku - pu - ku - pu"
+    ],
+    "answer": "ku - pu - ku - pu",
+    "hint": "Tepuk tangan empat kali.",
+    "explanation": "Kupu-kupu dipenggal ku - pu - ku - pu.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-A-tulis-01-q24",
+    "skill_id": "ind-A-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kata mana yang punya empat suku kata?",
+    "audio_text": "Kata mana yang punya empat suku kata? Pilih: kupu-kupu, sepeda, sekolah, atau buku.",
+    "options": [
+      "kupu-kupu",
+      "sepeda",
+      "sekolah",
+      "buku"
+    ],
+    "answer": "kupu-kupu",
+    "hint": "Tepuk tangan untuk setiap suku kata.",
+    "explanation": "Kupu-kupu: ku - pu - ku - pu.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-A-tulis-01-q25",
+    "skill_id": "ind-A-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat tanya yang tepat untuk jawaban Aku pergi ke pasar adalah ...",
+    "audio_text": "Kalimat tanya yang tepat untuk jawaban Aku pergi ke pasar adalah titik-titik. Pilih: Siapa yang pergi?, Ke mana kamu pergi?, Kapan kamu pergi?, atau Mengapa kamu pergi?",
+    "options": [
+      "Siapa yang pergi?",
+      "Ke mana kamu pergi?",
+      "Kapan kamu pergi?",
+      "Mengapa kamu pergi?"
+    ],
+    "answer": "Ke mana kamu pergi?",
+    "hint": "Jawabannya menyebut tempat tujuan.",
+    "explanation": "Ke mana menanyakan tujuan.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-A-tulis-01-q26",
+    "skill_id": "ind-A-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Pertanyaan untuk jawaban Karena hari hujan adalah ...",
+    "audio_text": "Pertanyaan untuk jawaban Karena hari hujan adalah titik-titik. Pilih: Siapa yang membawa payung?, Kapan Dimas membawa payung?, Mengapa Dimas membawa payung?, atau Di mana Dimas membawa payung?",
+    "options": [
+      "Siapa yang membawa payung?",
+      "Kapan Dimas membawa payung?",
+      "Mengapa Dimas membawa payung?",
+      "Di mana Dimas membawa payung?"
+    ],
+    "answer": "Mengapa Dimas membawa payung?",
+    "hint": "Jawaban dengan karena menyebut sebab.",
+    "explanation": "Mengapa menanyakan sebab.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-A-tulis-01-q27",
+    "skill_id": "ind-A-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat tanya tentang pasar.",
+    "audio_text": "Susun kata menjadi kalimat tanya tentang pasar. Susun kata-kata ini: pasar?, ke, pergi, kamu, atau Kapan.",
+    "options": [
+      "pasar?",
+      "ke",
+      "pergi",
+      "kamu",
+      "Kapan"
+    ],
+    "answer": "Kapan,kamu,pergi,ke,pasar?",
+    "hint": "Mulai dengan kata tanya.",
+    "explanation": "Kapan kamu pergi ke pasar?",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-A-tulis-01-q28",
+    "skill_id": "ind-A-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kata ibu terdiri atas ... suku kata.",
+    "audio_text": "Kata ibu terdiri atas titik-titik suku kata. Pilih: 2, 1, 3, atau 4.",
+    "options": [
+      "2",
+      "1",
+      "3",
+      "4"
+    ],
+    "answer": "2",
+    "hint": "Tepuk tangan: i - bu.",
+    "explanation": "Ibu: i - bu.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-01-q29",
+    "skill_id": "ind-A-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "match",
+    "prompt": "Pasangkan kata dengan pemenggalannya.",
+    "audio_text": "Pasangkan kata dengan pemenggalannya. Pasangkan: buku dengan bu - ku; sepeda dengan se - pe - da; sapi dengan sa - pi.",
+    "options": [
+      "buku=bu - ku",
+      "sepeda=se - pe - da",
+      "sapi=sa - pi"
+    ],
+    "answer": "buku=bu - ku|sepeda=se - pe - da|sapi=sa - pi",
+    "hint": "Tepuk tangan untuk setiap suku kata.",
+    "explanation": "Pemenggalan: bu - ku, se - pe - da, sa - pi.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-A-tulis-01-q30",
+    "skill_id": "ind-A-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Tanda baca yang tepat untuk Mengapa langit berwarna biru___",
+    "audio_text": "Tanda baca yang tepat untuk Mengapa langit berwarna biru titik-titik. Pilih: tanda titik, tanda koma, tanda tanya, atau tanda seru.",
+    "options": [
+      "tanda titik",
+      "tanda koma",
+      "tanda tanya",
+      "tanda seru"
+    ],
+    "answer": "tanda tanya",
+    "hint": "Mengapa adalah kata tanya.",
+    "explanation": "Kalimat tanya diakhiri tanda tanya.",
     "difficulty": 2
   }
 ]

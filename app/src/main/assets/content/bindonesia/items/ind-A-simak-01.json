@@ -1,0 +1,138 @@
+{
+  "id": "ind-A-simak-01",
+  "cp_ref": "046/H/KR/2025:ind-A-menyimak",
+  "title": "Layang-layang di Pantai",
+  "scene": "beach",
+  "paragraphs": [
+    "Sore itu Nur bermain di pantai bersama Kakak. Ombak berdesir pelan di dekat kaki mereka.",
+    "Angin bertiup kencang. Kakak menerbangkan layang-layang merah. Layang-layang itu terbang tinggi sekali.",
+    "\"Pegang talinya erat-erat, Nur,\" kata Kakak. Nur bertepuk tangan dengan gembira.",
+    "Burung camar terbang di atas laut. Mereka pulang saat matahari terbenam."
+  ],
+  "audio_text": "Layang-layang di Pantai. Sore itu Nur bermain di pantai bersama Kakak. Ombak berdesir pelan di dekat kaki mereka. Angin bertiup kencang. Kakak menerbangkan layang-layang merah. Layang-layang itu terbang tinggi sekali. Pegang talinya erat-erat, Nur, kata Kakak. Nur bertepuk tangan dengan gembira. Burung camar terbang di atas laut. Mereka pulang saat matahari terbenam.",
+  "listen_only": true,
+  "vocabulary": [
+    {
+      "word": "Layang-layang",
+      "meaning": "Mainan dari kertas yang diterbangkan dengan tali."
+    },
+    {
+      "word": "Terbenam",
+      "meaning": "Turun dan hilang dari langit."
+    },
+    {
+      "word": "Erat-erat",
+      "meaning": "Sangat kuat."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ind-A-simak-01-q1",
+      "skill_id": "ind-A-simak-01-s1",
+      "cp_ref": "046/H/KR/2025:ind-A-menyimak",
+      "type": "mcq",
+      "prompt": "Di mana Nur bermain?",
+      "audio_text": "Di mana Nur bermain? Pilih: Di sawah, Di pantai, Di pasar, atau Di kelas.",
+      "options": [
+        "Di sawah",
+        "Di pantai",
+        "Di pasar",
+        "Di kelas"
+      ],
+      "answer": "Di pantai",
+      "hint": "Dengarkan lagi ceritanya.",
+      "explanation": "Nur bermain di pantai.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-A-simak-01-q2",
+      "skill_id": "ind-A-simak-01-s1",
+      "cp_ref": "046/H/KR/2025:ind-A-menyimak",
+      "type": "mcq",
+      "prompt": "Apa warna layang-layang Kakak?",
+      "audio_text": "Apa warna layang-layang Kakak? Pilih: Biru, Kuning, Merah, atau Hijau.",
+      "options": [
+        "Biru",
+        "Kuning",
+        "Merah",
+        "Hijau"
+      ],
+      "answer": "Merah",
+      "hint": "Dengarkan lagi ceritanya.",
+      "explanation": "Layang-layang Kakak berwarna merah.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-A-simak-01-q3",
+      "skill_id": "ind-A-simak-01-s1",
+      "cp_ref": "046/H/KR/2025:ind-A-menyimak",
+      "type": "mcq",
+      "prompt": "Matahari terbenam artinya matahari ...",
+      "audio_text": "Matahari terbenam artinya matahari titik-titik. Pilih: naik tinggi, bersinar terang, tertutup awan, atau turun dan hilang.",
+      "options": [
+        "naik tinggi",
+        "bersinar terang",
+        "tertutup awan",
+        "turun dan hilang"
+      ],
+      "answer": "turun dan hilang",
+      "hint": "Dengarkan lagi ceritanya.",
+      "explanation": "Terbenam berarti turun dan hilang dari langit.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-A-simak-01-q4",
+      "skill_id": "ind-A-simak-01-s1",
+      "cp_ref": "046/H/KR/2025:ind-A-menyimak",
+      "type": "mcq",
+      "prompt": "Apa yang dilakukan Nur setelah layang-layang terbang tinggi?",
+      "audio_text": "Apa yang dilakukan Nur setelah layang-layang terbang tinggi? Pilih: Bertepuk tangan, Menangis, Tidur, atau Makan.",
+      "options": [
+        "Bertepuk tangan",
+        "Menangis",
+        "Tidur",
+        "Makan"
+      ],
+      "answer": "Bertepuk tangan",
+      "hint": "Dengarkan lagi ceritanya.",
+      "explanation": "Nur bertepuk tangan dengan gembira.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-A-simak-01-q5",
+      "skill_id": "ind-A-simak-01-s1",
+      "cp_ref": "046/H/KR/2025:ind-A-menyimak",
+      "type": "mcq",
+      "prompt": "Mengapa layang-layang bisa terbang tinggi?",
+      "audio_text": "Mengapa layang-layang bisa terbang tinggi? Pilih: Karena ada hujan, Karena ada angin, Karena ada ombak, atau Karena ada awan.",
+      "options": [
+        "Karena ada hujan",
+        "Karena ada angin",
+        "Karena ada ombak",
+        "Karena ada awan"
+      ],
+      "answer": "Karena ada angin",
+      "hint": "Dengarkan lagi ceritanya.",
+      "explanation": "Angin bertiup kencang sehingga layang-layang terbang.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-A-simak-01-q6",
+      "skill_id": "ind-A-simak-01-s1",
+      "cp_ref": "046/H/KR/2025:ind-A-menyimak",
+      "type": "mcq",
+      "prompt": "Apa yang sebaiknya dilakukan saat bermain di pantai?",
+      "audio_text": "Apa yang sebaiknya dilakukan saat bermain di pantai? Pilih: Pergi sendiri ke laut dalam, Berenang tanpa dijaga, Bermain bersama Kakak, atau Bermain saat malam.",
+      "options": [
+        "Pergi sendiri ke laut dalam",
+        "Berenang tanpa dijaga",
+        "Bermain bersama Kakak",
+        "Bermain saat malam"
+      ],
+      "answer": "Bermain bersama Kakak",
+      "hint": "Pikirkan keselamatan.",
+      "explanation": "Anak sebaiknya bermain bersama orang yang lebih besar.",
+      "difficulty": 2
+    }
+  ]
+}

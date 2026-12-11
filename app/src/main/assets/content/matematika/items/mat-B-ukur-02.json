@@ -1,0 +1,822 @@
+[
+  {
+    "id": "mat-B-ukur-02-q1",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "options": [
+      "3.750 g",
+      "1.050 g",
+      "780 g",
+      "10.500 g"
+    ],
+    "prompt": "Berat sekarung gula 3 kg 750 g. Berapa gram beratnya?",
+    "audio_text": "Berat sekarung gula 3 kg 750 g. Berapa gram beratnya?",
+    "answer": "3.750 g",
+    "hint": "1 kg = 1.000 g. Kalikan kilogram dengan 1.000.",
+    "explanation": "3 x 1.000 = 3.000, ditambah 750 = 3.750. Jadi 3.750 g.",
+    "difficulty": 2,
+    "check": {
+      "expr": "3*1000 + 750",
+      "fmt": "unit:g"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q2",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "options": [
+      "9 kg",
+      "90 kg",
+      "900 kg",
+      "10 kg"
+    ],
+    "prompt": "Pak Ucok menimbang jagung 9.000 gram. Berapa kilogram jagung itu?",
+    "audio_text": "Pak Ucok menimbang jagung 9.000 gram. Berapa kilogram jagung itu?",
+    "answer": "9 kg",
+    "hint": "1.000 g = 1 kg. Bagi gram dengan 1.000.",
+    "explanation": "9.000 : 1.000 = 9 kg.",
+    "difficulty": 3,
+    "check": {
+      "expr": "9000 // 1000",
+      "fmt": "unit:kg"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q3",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "options": [
+      "4.050 cm",
+      "450 cm",
+      "90 cm",
+      "54 cm"
+    ],
+    "prompt": "Panjang pita adalah 4 m 50 cm. Berapa sentimeter panjangnya?",
+    "audio_text": "Panjang pita adalah 4 m 50 cm. Berapa sentimeter panjangnya?",
+    "answer": "450 cm",
+    "hint": "1 m = 100 cm. Kalikan meter dengan 100, bukan 10.",
+    "explanation": "4 x 100 = 400, ditambah 50 = 450. Jadi 450 cm.",
+    "difficulty": 2,
+    "check": {
+      "expr": "4*100 + 50",
+      "fmt": "unit:cm"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q4",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "options": [
+      "20 m",
+      "3 m",
+      "2 m",
+      "2.000 m"
+    ],
+    "prompt": "Tali panjangnya 200 cm. Berapa meter panjang tali itu?",
+    "audio_text": "Tali panjangnya 200 cm. Berapa meter panjang tali itu?",
+    "answer": "2 m",
+    "hint": "100 cm = 1 m. Bagi sentimeter dengan 100.",
+    "explanation": "200 : 100 = 2 m.",
+    "difficulty": 3,
+    "check": {
+      "expr": "200 // 100",
+      "fmt": "unit:m"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q5",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "options": [
+      "3.000 g",
+      "2.000 g",
+      "1.200 g",
+      "1.002 g"
+    ],
+    "prompt": "Di pasar, Kadek membeli jagung 2 kg 500 g dan tepung 500 g. Berapa gram berat seluruh belanjaan?",
+    "audio_text": "Di pasar, Kadek membeli jagung 2 kg 500 g dan tepung 500 g. Berapa gram berat seluruh belanjaan?",
+    "answer": "3.000 g",
+    "hint": "Ubah kg ke g dulu, lalu jumlahkan.",
+    "explanation": "2 kg = 2.000 g. 2.000 + 500 + 500 = 3.000 g.",
+    "difficulty": 2,
+    "check": {
+      "expr": "2*1000 + 500 + 500",
+      "fmt": "unit:g"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q6",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "options": [
+      "19.600 g",
+      "1.600 g",
+      "2.400 g",
+      "-200 g"
+    ],
+    "prompt": "Sekarung kentang beratnya 2 kg. Andi mengambil 400 g untuk dimasak. Berapa gram kentang yang tersisa?",
+    "audio_text": "Sekarung kentang beratnya 2 kg. Andi mengambil 400 g untuk dimasak. Berapa gram kentang yang tersisa?",
+    "answer": "1.600 g",
+    "hint": "Ubah kilogram ke gram dulu, lalu kurangkan.",
+    "explanation": "2 kg = 2.000 g. 2.000 - 400 = 1.600 g.",
+    "difficulty": 1,
+    "check": {
+      "expr": "2*1000 - 400",
+      "fmt": "unit:g"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q7",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "options": [
+      "137 cm",
+      "4.133 cm",
+      "533 cm",
+      "173 cm"
+    ],
+    "prompt": "Ongen menyambung dua pita. Pita pertama 4 m 60 cm dan pita kedua 73 cm. Berapa cm panjang sambungan pita?",
+    "audio_text": "Ongen menyambung dua pita. Pita pertama 4 m 60 cm dan pita kedua 73 cm. Berapa cm panjang sambungan pita?",
+    "answer": "533 cm",
+    "hint": "Ubah meter ke sentimeter dulu: 1 m = 100 cm.",
+    "explanation": "4 m = 400 cm. 400 + 60 + 73 = 533 cm.",
+    "difficulty": 3,
+    "check": {
+      "expr": "4*100 + 60 + 73",
+      "fmt": "unit:cm"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q8",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "options": [
+      "m",
+      "cm",
+      "ml",
+      "kg"
+    ],
+    "prompt": "Satuan baku yang paling tepat untuk mengukur berat seekor ayam adalah ...",
+    "audio_text": "Satuan baku yang paling tepat untuk mengukur berat seekor ayam adalah ...",
+    "answer": "kg",
+    "hint": "Benda kecil dan ringan memakai satuan kecil (cm, g). Benda besar dan berat memakai m dan kg.",
+    "explanation": "Berat seekor ayam paling tepat diukur dengan satuan kg.",
+    "difficulty": 3,
+    "check": {
+      "expr": "\"kg\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q9",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "input",
+    "options": [],
+    "prompt": "Ongen membawa jeruk 5 kg dan adiknya membawa jeruk 900 g. Berapa gram selisih berat jeruk mereka? Tulis angkanya saja (satuan: g).",
+    "audio_text": "Ongen membawa jeruk 5 kg dan adiknya membawa jeruk 900 g. Berapa gram selisih berat jeruk mereka? Tulis angkanya saja (satuan: g).",
+    "answer": "4.100",
+    "hint": "Samakan satuannya dulu, ubah kg menjadi g.",
+    "explanation": "5 kg = 5.000 g. 5.000 - 900 = 4.100 g.",
+    "difficulty": 2,
+    "check": {
+      "expr": "5*1000 - 900",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q10",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "input",
+    "options": [],
+    "prompt": "Berat sekarung gula 4 kg. Berapa gram beratnya? Tulis angkanya saja (satuan: g).",
+    "audio_text": "Berat sekarung gula 4 kg. Berapa gram beratnya? Tulis angkanya saja (satuan: g).",
+    "answer": "4.000",
+    "hint": "1 kg = 1.000 g. Kalikan kilogram dengan 1.000.",
+    "explanation": "4 x 1.000 = 4.000. Jadi 4.000 g.",
+    "difficulty": 1,
+    "check": {
+      "expr": "4*1000 + 0",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q11",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "options": [
+      "9.000 cm",
+      "900 cm",
+      "9 cm",
+      "90 cm"
+    ],
+    "prompt": "Panjang kain batik adalah 9 m. Berapa sentimeter panjangnya?",
+    "audio_text": "Panjang kain batik adalah 9 m. Berapa sentimeter panjangnya?",
+    "answer": "900 cm",
+    "hint": "1 m = 100 cm. Kalikan meter dengan 100, bukan 10.",
+    "explanation": "9 x 100 = 900. Jadi 900 cm.",
+    "difficulty": 1,
+    "check": {
+      "expr": "9*100 + 0",
+      "fmt": "unit:cm"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q12",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "options": [
+      "8 m",
+      "70 m",
+      "7.000 m",
+      "7 m"
+    ],
+    "prompt": "Tali panjangnya 700 cm. Berapa meter panjang tali itu?",
+    "audio_text": "Tali panjangnya 700 cm. Berapa meter panjang tali itu?",
+    "answer": "7 m",
+    "hint": "100 cm = 1 m. Bagi sentimeter dengan 100.",
+    "explanation": "700 : 100 = 7 m.",
+    "difficulty": 2,
+    "check": {
+      "expr": "700 // 100",
+      "fmt": "unit:m"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q13",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "options": [
+      "3.650 g",
+      "3.850 g",
+      "853 g",
+      "1.150 g"
+    ],
+    "prompt": "Di pasar, Maria membeli cabai 3 kg 750 g dan bawang 100 g. Berapa gram berat seluruh belanjaan?",
+    "audio_text": "Di pasar, Maria membeli cabai 3 kg 750 g dan bawang 100 g. Berapa gram berat seluruh belanjaan?",
+    "answer": "3.850 g",
+    "hint": "Ubah kg ke g dulu, lalu jumlahkan.",
+    "explanation": "3 kg = 3.000 g. 3.000 + 750 + 100 = 3.850 g.",
+    "difficulty": 1,
+    "check": {
+      "expr": "3*1000 + 750 + 100",
+      "fmt": "unit:g"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q14",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "options": [
+      "5.300 g",
+      "4.700 g",
+      "49.700 g",
+      "200 g"
+    ],
+    "prompt": "Sekarung kentang beratnya 5 kg. Andi mengambil 300 g untuk dimasak. Berapa gram kentang yang tersisa?",
+    "audio_text": "Sekarung kentang beratnya 5 kg. Andi mengambil 300 g untuk dimasak. Berapa gram kentang yang tersisa?",
+    "answer": "4.700 g",
+    "hint": "Ubah kilogram ke gram dulu, lalu kurangkan.",
+    "explanation": "5 kg = 5.000 g. 5.000 - 300 = 4.700 g.",
+    "difficulty": 2,
+    "check": {
+      "expr": "5*1000 - 300",
+      "fmt": "unit:g"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q15",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "options": [
+      "433 cm",
+      "163 cm",
+      "3.133 cm",
+      "136 cm"
+    ],
+    "prompt": "Intan menyambung dua pita. Pita pertama 3 m 75 cm dan pita kedua 58 cm. Berapa cm panjang sambungan pita?",
+    "audio_text": "Intan menyambung dua pita. Pita pertama 3 m 75 cm dan pita kedua 58 cm. Berapa cm panjang sambungan pita?",
+    "answer": "433 cm",
+    "hint": "Ubah meter ke sentimeter dulu: 1 m = 100 cm.",
+    "explanation": "3 m = 300 cm. 300 + 75 + 58 = 433 cm.",
+    "difficulty": 1,
+    "check": {
+      "expr": "3*100 + 75 + 58",
+      "fmt": "unit:cm"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q16",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "options": [
+      "kg",
+      "cm",
+      "m",
+      "ml"
+    ],
+    "prompt": "Satuan baku yang paling tepat untuk mengukur berat sekarung beras adalah ...",
+    "audio_text": "Satuan baku yang paling tepat untuk mengukur berat sekarung beras adalah ...",
+    "answer": "kg",
+    "hint": "Benda kecil dan ringan memakai satuan kecil (cm, g). Benda besar dan berat memakai m dan kg.",
+    "explanation": "Berat sekarung beras paling tepat diukur dengan satuan kg.",
+    "difficulty": 1,
+    "check": {
+      "expr": "\"kg\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q17",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "input",
+    "options": [],
+    "prompt": "Fatma membawa jeruk 3 kg dan adiknya membawa jeruk 300 g. Berapa gram selisih berat jeruk mereka? Tulis angkanya saja (satuan: g).",
+    "audio_text": "Fatma membawa jeruk 3 kg dan adiknya membawa jeruk 300 g. Berapa gram selisih berat jeruk mereka? Tulis angkanya saja (satuan: g).",
+    "answer": "2.700",
+    "hint": "Samakan satuannya dulu, ubah kg menjadi g.",
+    "explanation": "3 kg = 3.000 g. 3.000 - 300 = 2.700 g.",
+    "difficulty": 3,
+    "check": {
+      "expr": "3*1000 - 300",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q18",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "input",
+    "options": [],
+    "prompt": "Berat sekarung gula 1 kg 250 g. Berapa gram beratnya? Tulis angkanya saja (satuan: g).",
+    "audio_text": "Berat sekarung gula 1 kg 250 g. Berapa gram beratnya? Tulis angkanya saja (satuan: g).",
+    "answer": "1.250",
+    "hint": "1 kg = 1.000 g. Kalikan kilogram dengan 1.000.",
+    "explanation": "1 x 1.000 = 1.000, ditambah 250 = 1.250. Jadi 1.250 g.",
+    "difficulty": 2,
+    "check": {
+      "expr": "1*1000 + 250",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q19",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "options": [
+      "4 kg",
+      "300 kg",
+      "30 kg",
+      "3 kg"
+    ],
+    "prompt": "Pak Ucok menimbang jagung 3.000 gram. Berapa kilogram jagung itu?",
+    "audio_text": "Pak Ucok menimbang jagung 3.000 gram. Berapa kilogram jagung itu?",
+    "answer": "3 kg",
+    "hint": "1.000 g = 1 kg. Bagi gram dengan 1.000.",
+    "explanation": "3.000 : 1.000 = 3 kg.",
+    "difficulty": 2,
+    "check": {
+      "expr": "3000 // 1000",
+      "fmt": "unit:kg"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q20",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "input",
+    "options": [],
+    "prompt": "Panjang pita adalah 4 m 25 cm. Berapa sentimeter panjangnya? Tulis angkanya saja (satuan: cm).",
+    "audio_text": "Panjang pita adalah 4 m 25 cm. Berapa sentimeter panjangnya? Tulis angkanya saja (satuan: cm).",
+    "answer": "425",
+    "hint": "1 m = 100 cm. Kalikan meter dengan 100, bukan 10.",
+    "explanation": "4 x 100 = 400, ditambah 25 = 425. Jadi 425 cm.",
+    "difficulty": 2,
+    "check": {
+      "expr": "4*100 + 25",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q21",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "input",
+    "options": [],
+    "prompt": "Tali panjangnya 900 cm. Berapa meter panjang tali itu? Tulis angkanya saja (satuan: m).",
+    "audio_text": "Tali panjangnya 900 cm. Berapa meter panjang tali itu? Tulis angkanya saja (satuan: m).",
+    "answer": "9",
+    "hint": "100 cm = 1 m. Bagi sentimeter dengan 100.",
+    "explanation": "900 : 100 = 9 m.",
+    "difficulty": 2,
+    "check": {
+      "expr": "900 // 100",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q22",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "options": [
+      "2.750 g",
+      "950 g",
+      "1.750 g",
+      "752 g"
+    ],
+    "prompt": "Di pasar, Putu membeli cabai 2 kg 250 g dan bawang 500 g. Berapa gram berat seluruh belanjaan?",
+    "audio_text": "Di pasar, Putu membeli cabai 2 kg 250 g dan bawang 500 g. Berapa gram berat seluruh belanjaan?",
+    "answer": "2.750 g",
+    "hint": "Ubah kg ke g dulu, lalu jumlahkan.",
+    "explanation": "2 kg = 2.000 g. 2.000 + 250 + 500 = 2.750 g.",
+    "difficulty": 2,
+    "check": {
+      "expr": "2*1000 + 250 + 500",
+      "fmt": "unit:g"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q23",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "input",
+    "options": [],
+    "prompt": "Sekarung kentang beratnya 5 kg. Rahmat mengambil 300 g untuk dimasak. Berapa gram kentang yang tersisa? Tulis angkanya saja (satuan: g).",
+    "audio_text": "Sekarung kentang beratnya 5 kg. Rahmat mengambil 300 g untuk dimasak. Berapa gram kentang yang tersisa? Tulis angkanya saja (satuan: g).",
+    "answer": "4.700",
+    "hint": "Ubah kilogram ke gram dulu, lalu kurangkan.",
+    "explanation": "5 kg = 5.000 g. 5.000 - 300 = 4.700 g.",
+    "difficulty": 2,
+    "check": {
+      "expr": "5*1000 - 300",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q24",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "options": [
+      "106 cm",
+      "124 cm",
+      "2.104 cm",
+      "304 cm"
+    ],
+    "prompt": "Lani menyambung dua pita. Pita pertama 2 m 60 cm dan pita kedua 44 cm. Berapa cm panjang sambungan pita?",
+    "audio_text": "Lani menyambung dua pita. Pita pertama 2 m 60 cm dan pita kedua 44 cm. Berapa cm panjang sambungan pita?",
+    "answer": "304 cm",
+    "hint": "Ubah meter ke sentimeter dulu: 1 m = 100 cm.",
+    "explanation": "2 m = 200 cm. 200 + 60 + 44 = 304 cm.",
+    "difficulty": 1,
+    "check": {
+      "expr": "2*100 + 60 + 44",
+      "fmt": "unit:cm"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q25",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "options": [
+      "kg",
+      "g",
+      "cm",
+      "m"
+    ],
+    "prompt": "Satuan baku yang paling tepat untuk mengukur berat sebutir telur adalah ...",
+    "audio_text": "Satuan baku yang paling tepat untuk mengukur berat sebutir telur adalah ...",
+    "answer": "g",
+    "hint": "Benda kecil dan ringan memakai satuan kecil (cm, g). Benda besar dan berat memakai m dan kg.",
+    "explanation": "Berat sebutir telur paling tepat diukur dengan satuan g.",
+    "difficulty": 1,
+    "check": {
+      "expr": "\"g\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q26",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "options": [
+      "450 g",
+      "39.200 g",
+      "4.800 g",
+      "3.200 g"
+    ],
+    "prompt": "Joko membawa jeruk 4 kg dan adiknya membawa jeruk 800 g. Berapa gram selisih berat jeruk mereka?",
+    "audio_text": "Joko membawa jeruk 4 kg dan adiknya membawa jeruk 800 g. Berapa gram selisih berat jeruk mereka?",
+    "answer": "3.200 g",
+    "hint": "Samakan satuannya dulu, ubah kg menjadi g.",
+    "explanation": "4 kg = 4.000 g. 4.000 - 800 = 3.200 g.",
+    "difficulty": 1,
+    "check": {
+      "expr": "4*1000 - 800",
+      "fmt": "unit:g"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q27",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "options": [
+      "20.000 g",
+      "2.000 g",
+      "200 g",
+      "20 g"
+    ],
+    "prompt": "Berat sekarung gula 2 kg. Berapa gram beratnya?",
+    "audio_text": "Berat sekarung gula 2 kg. Berapa gram beratnya?",
+    "answer": "2.000 g",
+    "hint": "1 kg = 1.000 g. Kalikan kilogram dengan 1.000.",
+    "explanation": "2 x 1.000 = 2.000. Jadi 2.000 g.",
+    "difficulty": 1,
+    "check": {
+      "expr": "2*1000 + 0",
+      "fmt": "unit:g"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q28",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "options": [
+      "600 kg",
+      "6 kg",
+      "7 kg",
+      "60 kg"
+    ],
+    "prompt": "Pak Ucok menimbang jagung 6.000 gram. Berapa kilogram jagung itu?",
+    "audio_text": "Pak Ucok menimbang jagung 6.000 gram. Berapa kilogram jagung itu?",
+    "answer": "6 kg",
+    "hint": "1.000 g = 1 kg. Bagi gram dengan 1.000.",
+    "explanation": "6.000 : 1.000 = 6 kg.",
+    "difficulty": 2,
+    "check": {
+      "expr": "6000 // 1000",
+      "fmt": "unit:kg"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q29",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "input",
+    "options": [],
+    "prompt": "Panjang tali rafia adalah 5 m 50 cm. Berapa sentimeter panjangnya? Tulis angkanya saja (satuan: cm).",
+    "audio_text": "Panjang tali rafia adalah 5 m 50 cm. Berapa sentimeter panjangnya? Tulis angkanya saja (satuan: cm).",
+    "answer": "550",
+    "hint": "1 m = 100 cm. Kalikan meter dengan 100, bukan 10.",
+    "explanation": "5 x 100 = 500, ditambah 50 = 550. Jadi 550 cm.",
+    "difficulty": 2,
+    "check": {
+      "expr": "5*100 + 50",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q30",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "options": [
+      "6 m",
+      "6.000 m",
+      "60 m",
+      "7 m"
+    ],
+    "prompt": "Tali panjangnya 600 cm. Berapa meter panjang tali itu?",
+    "audio_text": "Tali panjangnya 600 cm. Berapa meter panjang tali itu?",
+    "answer": "6 m",
+    "hint": "100 cm = 1 m. Bagi sentimeter dengan 100.",
+    "explanation": "600 : 100 = 6 m.",
+    "difficulty": 1,
+    "check": {
+      "expr": "600 // 100",
+      "fmt": "unit:m"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q31",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "options": [
+      "3.150 g",
+      "4.350 g",
+      "1.353 g",
+      "1.650 g"
+    ],
+    "prompt": "Di pasar, Ongen membeli cabai 3 kg 750 g dan bawang 600 g. Berapa gram berat seluruh belanjaan?",
+    "audio_text": "Di pasar, Ongen membeli cabai 3 kg 750 g dan bawang 600 g. Berapa gram berat seluruh belanjaan?",
+    "answer": "4.350 g",
+    "hint": "Ubah kg ke g dulu, lalu jumlahkan.",
+    "explanation": "3 kg = 3.000 g. 3.000 + 750 + 600 = 4.350 g.",
+    "difficulty": 1,
+    "check": {
+      "expr": "3*1000 + 750 + 600",
+      "fmt": "unit:g"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q32",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "input",
+    "options": [],
+    "prompt": "Sekarung kentang beratnya 4 kg. Bayu mengambil 300 g untuk dimasak. Berapa gram kentang yang tersisa? Tulis angkanya saja (satuan: g).",
+    "audio_text": "Sekarung kentang beratnya 4 kg. Bayu mengambil 300 g untuk dimasak. Berapa gram kentang yang tersisa? Tulis angkanya saja (satuan: g).",
+    "answer": "3.700",
+    "hint": "Ubah kilogram ke gram dulu, lalu kurangkan.",
+    "explanation": "4 kg = 4.000 g. 4.000 - 300 = 3.700 g.",
+    "difficulty": 2,
+    "check": {
+      "expr": "4*1000 - 300",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q33",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "options": [
+      "473 cm",
+      "113 cm",
+      "77 cm",
+      "4.073 cm"
+    ],
+    "prompt": "Aisyah menyambung dua pita. Pita pertama 4 m 20 cm dan pita kedua 53 cm. Berapa cm panjang sambungan pita?",
+    "audio_text": "Aisyah menyambung dua pita. Pita pertama 4 m 20 cm dan pita kedua 53 cm. Berapa cm panjang sambungan pita?",
+    "answer": "473 cm",
+    "hint": "Ubah meter ke sentimeter dulu: 1 m = 100 cm.",
+    "explanation": "4 m = 400 cm. 400 + 20 + 53 = 473 cm.",
+    "difficulty": 1,
+    "check": {
+      "expr": "4*100 + 20 + 53",
+      "fmt": "unit:cm"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q34",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "input",
+    "options": [],
+    "prompt": "Nia membawa jeruk 6 kg dan adiknya membawa jeruk 700 g. Berapa gram selisih berat jeruk mereka? Tulis angkanya saja (satuan: g).",
+    "audio_text": "Nia membawa jeruk 6 kg dan adiknya membawa jeruk 700 g. Berapa gram selisih berat jeruk mereka? Tulis angkanya saja (satuan: g).",
+    "answer": "5.300",
+    "hint": "Samakan satuannya dulu, ubah kg menjadi g.",
+    "explanation": "6 kg = 6.000 g. 6.000 - 700 = 5.300 g.",
+    "difficulty": 1,
+    "check": {
+      "expr": "6*1000 - 700",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q35",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "options": [
+      "9.000 cm",
+      "90 cm",
+      "9 cm",
+      "900 cm"
+    ],
+    "prompt": "Panjang pita adalah 9 m. Berapa sentimeter panjangnya?",
+    "audio_text": "Panjang pita adalah 9 m. Berapa sentimeter panjangnya?",
+    "answer": "900 cm",
+    "hint": "1 m = 100 cm. Kalikan meter dengan 100, bukan 10.",
+    "explanation": "9 x 100 = 900. Jadi 900 cm.",
+    "difficulty": 1,
+    "check": {
+      "expr": "9*100 + 0",
+      "fmt": "unit:cm"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q36",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "input",
+    "options": [],
+    "prompt": "Di pasar, Wayan membeli jagung 1 kg 250 g dan tepung 400 g. Berapa gram berat seluruh belanjaan? Tulis angkanya saja (satuan: g).",
+    "audio_text": "Di pasar, Wayan membeli jagung 1 kg 250 g dan tepung 400 g. Berapa gram berat seluruh belanjaan? Tulis angkanya saja (satuan: g).",
+    "answer": "1.650",
+    "hint": "Ubah kg ke g dulu, lalu jumlahkan.",
+    "explanation": "1 kg = 1.000 g. 1.000 + 250 + 400 = 1.650 g.",
+    "difficulty": 3,
+    "check": {
+      "expr": "1*1000 + 250 + 400",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q37",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "options": [
+      "69.600 g",
+      "6.600 g",
+      "7.400 g",
+      "300 g"
+    ],
+    "prompt": "Sekarung kentang beratnya 7 kg. Ongen mengambil 400 g untuk dimasak. Berapa gram kentang yang tersisa?",
+    "audio_text": "Sekarung kentang beratnya 7 kg. Ongen mengambil 400 g untuk dimasak. Berapa gram kentang yang tersisa?",
+    "answer": "6.600 g",
+    "hint": "Ubah kilogram ke gram dulu, lalu kurangkan.",
+    "explanation": "7 kg = 7.000 g. 7.000 - 400 = 6.600 g.",
+    "difficulty": 2,
+    "check": {
+      "expr": "7*1000 - 400",
+      "fmt": "unit:g"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q38",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "options": [
+      "111 cm",
+      "291 cm",
+      "2.091 cm",
+      "93 cm"
+    ],
+    "prompt": "Sari menyambung dua pita. Pita pertama 2 m 20 cm dan pita kedua 71 cm. Berapa cm panjang sambungan pita?",
+    "audio_text": "Sari menyambung dua pita. Pita pertama 2 m 20 cm dan pita kedua 71 cm. Berapa cm panjang sambungan pita?",
+    "answer": "291 cm",
+    "hint": "Ubah meter ke sentimeter dulu: 1 m = 100 cm.",
+    "explanation": "2 m = 200 cm. 200 + 20 + 71 = 291 cm.",
+    "difficulty": 1,
+    "check": {
+      "expr": "2*100 + 20 + 71",
+      "fmt": "unit:cm"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q39",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "options": [
+      "m",
+      "g",
+      "kg",
+      "cm"
+    ],
+    "prompt": "Satuan baku yang paling tepat untuk mengukur panjang pensil adalah ...",
+    "audio_text": "Satuan baku yang paling tepat untuk mengukur panjang pensil adalah ...",
+    "answer": "cm",
+    "hint": "Benda kecil dan ringan memakai satuan kecil (cm, g). Benda besar dan berat memakai m dan kg.",
+    "explanation": "Panjang pensil paling tepat diukur dengan satuan cm.",
+    "difficulty": 3,
+    "check": {
+      "expr": "\"cm\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-B-ukur-02-q40",
+    "skill_id": "mat-B-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "input",
+    "options": [],
+    "prompt": "Ongen membawa jeruk 5 kg dan adiknya membawa jeruk 300 g. Berapa gram selisih berat jeruk mereka? Tulis angkanya saja (satuan: g).",
+    "audio_text": "Ongen membawa jeruk 5 kg dan adiknya membawa jeruk 300 g. Berapa gram selisih berat jeruk mereka? Tulis angkanya saja (satuan: g).",
+    "answer": "4.700",
+    "hint": "Samakan satuannya dulu, ubah kg menjadi g.",
+    "explanation": "5 kg = 5.000 g. 5.000 - 300 = 4.700 g.",
+    "difficulty": 3,
+    "check": {
+      "expr": "5*1000 - 300",
+      "fmt": "int"
+    }
+  }
+]

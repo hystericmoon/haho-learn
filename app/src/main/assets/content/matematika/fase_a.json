@@ -40,10 +40,52 @@
           "items_file": "items/mat-A-bil-02.json"
         },
         {
+          "id": "mat-A-bil-04",
+          "title": "Membandingkan & Mengurutkan Bilangan sampai 20",
+          "kelas": 1,
+          "order": 3,
+          "skills": [
+            {
+              "id": "mat-A-bil-04-s1",
+              "desc": "Membandingkan dan mengurutkan bilangan cacah sampai 20",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-A-bil-04.json"
+        },
+        {
+          "id": "mat-A-bil-05",
+          "title": "Soal Cerita Penjumlahan & Pengurangan 20",
+          "kelas": 1,
+          "order": 4,
+          "skills": [
+            {
+              "id": "mat-A-bil-05-s1",
+              "desc": "Menyelesaikan soal cerita penjumlahan dan pengurangan sampai 20",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-A-bil-05.json"
+        },
+        {
+          "id": "mat-A-bil-06",
+          "title": "Bilangan sampai 100: Nilai Tempat & Membandingkan",
+          "kelas": 2,
+          "order": 8,
+          "skills": [
+            {
+              "id": "mat-A-bil-06-s1",
+              "desc": "Menentukan nilai tempat, membandingkan, dan mengurutkan bilangan sampai 100",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-A-bil-06.json"
+        },
+        {
           "id": "mat-A-bil-03",
           "title": "Mengenal Setengah & Seperempat",
           "kelas": 2,
-          "order": 3,
+          "order": 9,
           "skills": [
             {
               "id": "mat-A-bil-03-s1",
@@ -64,7 +106,7 @@
           "id": "mat-A-alj-01",
           "title": "Pola Bilangan & Urutan",
           "kelas": 2,
-          "order": 4,
+          "order": 10,
           "skills": [
             {
               "id": "mat-A-alj-01-s1",
@@ -82,10 +124,24 @@
       "cp_text": "Peserta didik dapat membandingkan panjang dan berat benda secara langsung, membandingkan durasi waktu, serta membaca jam tepat dan setengah jam.",
       "topics": [
         {
+          "id": "mat-A-ukur-02",
+          "title": "Membandingkan Panjang & Berat",
+          "kelas": 1,
+          "order": 6,
+          "skills": [
+            {
+              "id": "mat-A-ukur-02-s1",
+              "desc": "Membandingkan panjang dan berat benda secara langsung dan dengan satuan tidak baku",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-A-ukur-02.json"
+        },
+        {
           "id": "mat-A-ukur-01",
           "title": "Membaca Jam & Uang Koin",
           "kelas": 2,
-          "order": 5,
+          "order": 11,
           "skills": [
             {
               "id": "mat-A-ukur-01-s1",
@@ -106,7 +162,7 @@
           "id": "mat-A-geo-01",
           "title": "Bangun Datar & Bangun Ruang",
           "kelas": 1,
-          "order": 6,
+          "order": 5,
           "skills": [
             {
               "id": "mat-A-geo-01-s1",
@@ -115,6 +171,20 @@
             }
           ],
           "items_file": "items/mat-A-geo-01.json"
+        },
+        {
+          "id": "mat-A-geo-02",
+          "title": "Posisi Benda & Menyusun Bangun Datar",
+          "kelas": 2,
+          "order": 12,
+          "skills": [
+            {
+              "id": "mat-A-geo-02-s1",
+              "desc": "Menentukan posisi benda dan menyusun bangun datar dari bangun yang lebih kecil",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-A-geo-02.json"
         }
       ]
     },
@@ -124,10 +194,24 @@
       "cp_text": "Peserta didik dapat mengurutkan, menyortir, mengelompokkan, membandingkan, dan menyajikan data dari banyak benda dengan menggunakan turus dan piktogram paling banyak 4 kategori.",
       "topics": [
         {
+          "id": "mat-A-data-02",
+          "title": "Piktogram & Turus",
+          "kelas": 1,
+          "order": 7,
+          "skills": [
+            {
+              "id": "mat-A-data-02-s1",
+              "desc": "Membaca dan membandingkan data dari turus dan diagram gambar",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-A-data-02.json"
+        },
+        {
           "id": "mat-A-data-01",
           "title": "Menghitung & Membandingkan Data",
           "kelas": 2,
-          "order": 7,
+          "order": 13,
           "skills": [
             {
               "id": "mat-A-data-01-s1",

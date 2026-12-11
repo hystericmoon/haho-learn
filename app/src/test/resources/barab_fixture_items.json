@@ -1,0 +1,15 @@
+[
+  {
+    "id": "arb-fx-001", "skill_id": "arb-fx-s1", "cp_ref": "KMA 1/2026:arb-fx",
+    "type": "mcq", "prompt": "Apa arti kata ini? كِتَابٌ",
+    "audio_text": "Apa arti kata ini?", "audio_lang": "ar", "audio_ar": "كِتَابٌ", "latin": "kitabun",
+    "options": ["buku", "pena", "meja"], "answer": "buku",
+    "hint": "Dipakai untuk membaca.", "explanation": "Kitab artinya buku.", "difficulty": 1
+  },
+  {
+    "id": "arb-fx-002", "skill_id": "arb-fx-s1", "cp_ref": "KMA 1/2026:arb-fx",
+    "type": "order", "prompt": "Susun kalimat", "audio_text": "Susun kalimat",
+    "options": ["هَذَا", "كِتَابٌ"], "answer": "هَذَا|كِتَابٌ",
+    "hint": "h", "explanation": "e"
+  }
+]

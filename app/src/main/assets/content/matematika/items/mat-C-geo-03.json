@@ -1,0 +1,827 @@
+[
+  {
+    "id": "mat-C-geo-03-q1",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Sebuah kubus memiliki ... sisi.",
+    "audio_text": "Sebuah kubus memiliki berapa sisi.",
+    "options": [
+      "8",
+      "6",
+      "12",
+      "10"
+    ],
+    "answer": "6",
+    "hint": "Bayangkan kotak atau dadu, lalu hitung satu per satu.",
+    "explanation": "Kubus dan balok sama-sama memiliki 6 sisi, 12 rusuk, dan 8 titik sudut. Jadi jawabannya 6.",
+    "difficulty": 1,
+    "check": {
+      "expr": "6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q2",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Sebuah kubus memiliki ... titik sudut.",
+    "audio_text": "Sebuah kubus memiliki berapa titik sudut.",
+    "options": [
+      "8",
+      "12",
+      "4",
+      "14"
+    ],
+    "answer": "8",
+    "hint": "Bayangkan kotak atau dadu, lalu hitung satu per satu.",
+    "explanation": "Kubus dan balok sama-sama memiliki 6 sisi, 12 rusuk, dan 8 titik sudut. Jadi jawabannya 8.",
+    "difficulty": 1,
+    "check": {
+      "expr": "8",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q3",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "input",
+    "prompt": "Sebuah kubus memiliki ... rusuk.",
+    "audio_text": "Sebuah kubus memiliki berapa rusuk.",
+    "options": [],
+    "answer": "12",
+    "hint": "Bayangkan kotak atau dadu, lalu hitung satu per satu.",
+    "explanation": "Kubus dan balok sama-sama memiliki 6 sisi, 12 rusuk, dan 8 titik sudut. Jadi jawabannya 12.",
+    "difficulty": 1,
+    "check": {
+      "expr": "12",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q4",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Sebuah balok memiliki ... sisi.",
+    "audio_text": "Sebuah balok memiliki berapa sisi.",
+    "options": [
+      "10",
+      "8",
+      "6",
+      "14"
+    ],
+    "answer": "6",
+    "hint": "Bayangkan kotak atau dadu, lalu hitung satu per satu.",
+    "explanation": "Kubus dan balok sama-sama memiliki 6 sisi, 12 rusuk, dan 8 titik sudut. Jadi jawabannya 6.",
+    "difficulty": 1,
+    "check": {
+      "expr": "6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q5",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Sebuah balok memiliki ... titik sudut.",
+    "audio_text": "Sebuah balok memiliki berapa titik sudut.",
+    "options": [
+      "12",
+      "6",
+      "4",
+      "8"
+    ],
+    "answer": "8",
+    "hint": "Bayangkan kotak atau dadu, lalu hitung satu per satu.",
+    "explanation": "Kubus dan balok sama-sama memiliki 6 sisi, 12 rusuk, dan 8 titik sudut. Jadi jawabannya 8.",
+    "difficulty": 1,
+    "check": {
+      "expr": "8",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q6",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Sebuah balok memiliki ... rusuk.",
+    "audio_text": "Sebuah balok memiliki berapa rusuk.",
+    "options": [
+      "14",
+      "10",
+      "12",
+      "4"
+    ],
+    "answer": "12",
+    "hint": "Bayangkan kotak atau dadu, lalu hitung satu per satu.",
+    "explanation": "Kubus dan balok sama-sama memiliki 6 sisi, 12 rusuk, dan 8 titik sudut. Jadi jawabannya 12.",
+    "difficulty": 1,
+    "check": {
+      "expr": "12",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q7",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Sebuah kubus mempunyai rusuk 9 cm. Luas satu sisinya adalah ... cm².",
+    "audio_text": "Sebuah kubus mempunyai rusuk 9 cm. Luas satu sisinya adalah berapa sentimeter persegi.",
+    "options": [
+      "36 cm²",
+      "486 cm²",
+      "81 cm²",
+      "18 cm²"
+    ],
+    "answer": "81 cm²",
+    "hint": "Satu sisi kubus berbentuk persegi.",
+    "explanation": "Luas persegi = sisi × sisi = 9 × 9 = 81 cm².",
+    "difficulty": 1,
+    "check": {
+      "expr": "9*9",
+      "fmt": "unit:cm²"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q8",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "input",
+    "prompt": "Sebuah kubus mempunyai rusuk 4 cm. Luas satu sisinya adalah ... cm².",
+    "audio_text": "Sebuah kubus mempunyai rusuk 4 cm. Luas satu sisinya adalah berapa sentimeter persegi.",
+    "options": [],
+    "answer": "16",
+    "hint": "Satu sisi kubus berbentuk persegi.",
+    "explanation": "Luas persegi = sisi × sisi = 4 × 4 = 16 cm².",
+    "difficulty": 1,
+    "check": {
+      "expr": "4*4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q9",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Sebuah kubus mempunyai rusuk 5 cm. Luas satu sisinya adalah ... cm².",
+    "audio_text": "Sebuah kubus mempunyai rusuk 5 cm. Luas satu sisinya adalah berapa sentimeter persegi.",
+    "options": [
+      "125 cm²",
+      "150 cm²",
+      "10 cm²",
+      "25 cm²"
+    ],
+    "answer": "25 cm²",
+    "hint": "Satu sisi kubus berbentuk persegi.",
+    "explanation": "Luas persegi = sisi × sisi = 5 × 5 = 25 cm².",
+    "difficulty": 1,
+    "check": {
+      "expr": "5*5",
+      "fmt": "unit:cm²"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q10",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Sebuah kubus mempunyai rusuk 7 cm. Luas satu sisinya adalah ... cm².",
+    "audio_text": "Sebuah kubus mempunyai rusuk 7 cm. Luas satu sisinya adalah berapa sentimeter persegi.",
+    "options": [
+      "343 cm²",
+      "294 cm²",
+      "49 cm²",
+      "14 cm²"
+    ],
+    "answer": "49 cm²",
+    "hint": "Satu sisi kubus berbentuk persegi.",
+    "explanation": "Luas persegi = sisi × sisi = 7 × 7 = 49 cm².",
+    "difficulty": 1,
+    "check": {
+      "expr": "7*7",
+      "fmt": "unit:cm²"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q11",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Pak Joko membuat kerangka kubus dari kawat. Panjang rusuk kubus 8 cm. Panjang kawat yang diperlukan ... cm.",
+    "audio_text": "Pak Joko membuat kerangka kubus dari kawat. Panjang rusuk kubus 8 cm. Panjang kawat yang diperlukan berapa cm.",
+    "options": [
+      "48 cm",
+      "96 cm",
+      "32 cm",
+      "64 cm"
+    ],
+    "answer": "96 cm",
+    "hint": "Kubus memiliki 12 rusuk yang sama panjang.",
+    "explanation": "12 × 8 = 96 cm.",
+    "difficulty": 1,
+    "check": {
+      "expr": "12*8",
+      "fmt": "unit:cm"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q12",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Pak Kadek membuat kerangka kubus dari kawat. Panjang rusuk kubus 11 cm. Panjang kawat yang diperlukan ... cm.",
+    "audio_text": "Pak Kadek membuat kerangka kubus dari kawat. Panjang rusuk kubus 11 cm. Panjang kawat yang diperlukan berapa cm.",
+    "options": [
+      "132 cm",
+      "88 cm",
+      "44 cm",
+      "66 cm"
+    ],
+    "answer": "132 cm",
+    "hint": "Kubus memiliki 12 rusuk yang sama panjang.",
+    "explanation": "12 × 11 = 132 cm.",
+    "difficulty": 1,
+    "check": {
+      "expr": "12*11",
+      "fmt": "unit:cm"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q13",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Pak Kadek membuat kerangka kubus dari kawat. Panjang rusuk kubus 15 cm. Panjang kawat yang diperlukan ... cm.",
+    "audio_text": "Pak Kadek membuat kerangka kubus dari kawat. Panjang rusuk kubus 15 cm. Panjang kawat yang diperlukan berapa cm.",
+    "options": [
+      "60 cm",
+      "120 cm",
+      "27 cm",
+      "180 cm"
+    ],
+    "answer": "180 cm",
+    "hint": "Kubus memiliki 12 rusuk yang sama panjang.",
+    "explanation": "12 × 15 = 180 cm.",
+    "difficulty": 1,
+    "check": {
+      "expr": "12*15",
+      "fmt": "unit:cm"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q14",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Kerangka balok dibuat dari kawat dengan ukuran 20 cm × 15 cm × 5 cm. Panjang kawat seluruhnya ... cm.",
+    "audio_text": "Kerangka balok dibuat dari kawat dengan ukuran 20 cm dikali 15 cm dikali 5 cm. Panjang kawat seluruhnya berapa cm.",
+    "options": [
+      "40 cm",
+      "160 cm",
+      "240 cm",
+      "80 cm"
+    ],
+    "answer": "160 cm",
+    "hint": "Balok punya 4 rusuk panjang, 4 rusuk lebar, dan 4 rusuk tinggi.",
+    "explanation": "4 × (20 + 15 + 5) = 160 cm.",
+    "difficulty": 1,
+    "check": {
+      "expr": "4*(20+15+5)",
+      "fmt": "unit:cm"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q15",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Jaring kubus berbentuk salib: empat persegi berderet bernomor 1, 2, 3, 5 (dari kiri ke kanan). Persegi bernomor 6 menempel di atas persegi ketiga, dan persegi bernomor 4 menempel di bawahnya. Setelah dilipat, sisi yang berhadapan dengan sisi 6 adalah nomor ...",
+    "audio_text": "Jaring kubus berbentuk salib: empat persegi berderet bernomor 1, 2, 3, 5 (dari kiri ke kanan). Persegi bernomor 6 menempel di atas persegi ketiga, dan persegi bernomor 4 menempel di bawahnya. Setelah dilipat, sisi yang berhadapan dengan sisi 6 adalah nomor berapa",
+    "options": [
+      "1",
+      "2",
+      "5",
+      "4"
+    ],
+    "answer": "4",
+    "hint": "Dalam satu deret empat persegi, persegi pertama berhadapan dengan ketiga, dan kedua dengan keempat. Persegi atas berhadapan dengan persegi bawah.",
+    "explanation": "Sisi yang berhadapan dengan sisi 6 adalah sisi 4.",
+    "difficulty": 2,
+    "check": {
+      "expr": "4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q16",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Jaring kubus berbentuk salib: empat persegi berderet bernomor 5, 6, 4, 2 (dari kiri ke kanan). Persegi bernomor 3 menempel di atas persegi ketiga, dan persegi bernomor 1 menempel di bawahnya. Setelah dilipat, sisi yang berhadapan dengan sisi 2 adalah nomor ...",
+    "audio_text": "Jaring kubus berbentuk salib: empat persegi berderet bernomor 5, 6, 4, 2 (dari kiri ke kanan). Persegi bernomor 3 menempel di atas persegi ketiga, dan persegi bernomor 1 menempel di bawahnya. Setelah dilipat, sisi yang berhadapan dengan sisi 2 adalah nomor berapa",
+    "options": [
+      "5",
+      "6",
+      "1",
+      "4"
+    ],
+    "answer": "6",
+    "hint": "Dalam satu deret empat persegi, persegi pertama berhadapan dengan ketiga, dan kedua dengan keempat. Persegi atas berhadapan dengan persegi bawah.",
+    "explanation": "Sisi yang berhadapan dengan sisi 2 adalah sisi 6.",
+    "difficulty": 2,
+    "check": {
+      "expr": "6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q17",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Jaring kubus berbentuk salib: empat persegi berderet bernomor 2, 1, 6, 3 (dari kiri ke kanan). Persegi bernomor 4 menempel di atas persegi kedua, dan persegi bernomor 5 menempel di bawahnya. Setelah dilipat, sisi yang berhadapan dengan sisi 6 adalah nomor ...",
+    "audio_text": "Jaring kubus berbentuk salib: empat persegi berderet bernomor 2, 1, 6, 3 (dari kiri ke kanan). Persegi bernomor 4 menempel di atas persegi kedua, dan persegi bernomor 5 menempel di bawahnya. Setelah dilipat, sisi yang berhadapan dengan sisi 6 adalah nomor berapa",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ],
+    "answer": "2",
+    "hint": "Dalam satu deret empat persegi, persegi pertama berhadapan dengan ketiga, dan kedua dengan keempat. Persegi atas berhadapan dengan persegi bawah.",
+    "explanation": "Sisi yang berhadapan dengan sisi 6 adalah sisi 2.",
+    "difficulty": 2,
+    "check": {
+      "expr": "2",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q18",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Jaring kubus berbentuk salib: empat persegi berderet bernomor 6, 5, 1, 4 (dari kiri ke kanan). Persegi bernomor 2 menempel di atas persegi kedua, dan persegi bernomor 3 menempel di bawahnya. Setelah dilipat, sisi yang berhadapan dengan sisi 1 adalah nomor ...",
+    "audio_text": "Jaring kubus berbentuk salib: empat persegi berderet bernomor 6, 5, 1, 4 (dari kiri ke kanan). Persegi bernomor 2 menempel di atas persegi kedua, dan persegi bernomor 3 menempel di bawahnya. Setelah dilipat, sisi yang berhadapan dengan sisi 1 adalah nomor berapa",
+    "options": [
+      "6",
+      "2",
+      "4",
+      "5"
+    ],
+    "answer": "6",
+    "hint": "Dalam satu deret empat persegi, persegi pertama berhadapan dengan ketiga, dan kedua dengan keempat. Persegi atas berhadapan dengan persegi bawah.",
+    "explanation": "Sisi yang berhadapan dengan sisi 1 adalah sisi 6.",
+    "difficulty": 2,
+    "check": {
+      "expr": "6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q19",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "input",
+    "prompt": "Luas permukaan kubus dengan panjang rusuk 9 cm adalah ... cm².",
+    "audio_text": "Luas permukaan kubus dengan panjang rusuk 9 cm adalah berapa sentimeter persegi.",
+    "options": [],
+    "answer": "486",
+    "hint": "Kubus punya 6 sisi persegi yang sama.",
+    "explanation": "6 × 9 × 9 = 486 cm².",
+    "difficulty": 2,
+    "check": {
+      "expr": "6*9*9",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q20",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "input",
+    "prompt": "Luas permukaan kubus dengan panjang rusuk 8 cm adalah ... cm².",
+    "audio_text": "Luas permukaan kubus dengan panjang rusuk 8 cm adalah berapa sentimeter persegi.",
+    "options": [],
+    "answer": "384",
+    "hint": "Kubus punya 6 sisi persegi yang sama.",
+    "explanation": "6 × 8 × 8 = 384 cm².",
+    "difficulty": 2,
+    "check": {
+      "expr": "6*8*8",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q21",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Luas permukaan kubus dengan panjang rusuk 13 cm adalah ... cm².",
+    "audio_text": "Luas permukaan kubus dengan panjang rusuk 13 cm adalah berapa sentimeter persegi.",
+    "options": [
+      "2.197 cm²",
+      "676 cm²",
+      "1.014 cm²",
+      "169 cm²"
+    ],
+    "answer": "1.014 cm²",
+    "hint": "Kubus punya 6 sisi persegi yang sama.",
+    "explanation": "6 × 13 × 13 = 1014 cm².",
+    "difficulty": 2,
+    "check": {
+      "expr": "6*13*13",
+      "fmt": "unit:cm²"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q22",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Luas permukaan kubus dengan panjang rusuk 4 cm adalah ... cm².",
+    "audio_text": "Luas permukaan kubus dengan panjang rusuk 4 cm adalah berapa sentimeter persegi.",
+    "options": [
+      "24 cm²",
+      "16 cm²",
+      "96 cm²",
+      "64 cm²"
+    ],
+    "answer": "96 cm²",
+    "hint": "Kubus punya 6 sisi persegi yang sama.",
+    "explanation": "6 × 4 × 4 = 96 cm².",
+    "difficulty": 2,
+    "check": {
+      "expr": "6*4*4",
+      "fmt": "unit:cm²"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q23",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Luas permukaan kubus dengan panjang rusuk 7 cm adalah ... cm².",
+    "audio_text": "Luas permukaan kubus dengan panjang rusuk 7 cm adalah berapa sentimeter persegi.",
+    "options": [
+      "49 cm²",
+      "343 cm²",
+      "42 cm²",
+      "294 cm²"
+    ],
+    "answer": "294 cm²",
+    "hint": "Kubus punya 6 sisi persegi yang sama.",
+    "explanation": "6 × 7 × 7 = 294 cm².",
+    "difficulty": 2,
+    "check": {
+      "expr": "6*7*7",
+      "fmt": "unit:cm²"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q24",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "input",
+    "prompt": "Luas permukaan kubus dengan panjang rusuk 6 cm adalah ... cm².",
+    "audio_text": "Luas permukaan kubus dengan panjang rusuk 6 cm adalah berapa sentimeter persegi.",
+    "options": [],
+    "answer": "216",
+    "hint": "Kubus punya 6 sisi persegi yang sama.",
+    "explanation": "6 × 6 × 6 = 216 cm².",
+    "difficulty": 2,
+    "check": {
+      "expr": "6*6*6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q25",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "input",
+    "prompt": "Balok berukuran panjang 17 cm, lebar 5 cm, dan tinggi 5 cm. Luas permukaan balok itu ... cm².",
+    "audio_text": "Balok berukuran panjang 17 cm, lebar 5 cm, dan tinggi 5 cm. Luas permukaan balok itu berapa sentimeter persegi.",
+    "options": [],
+    "answer": "390",
+    "hint": "Hitung tiga pasang sisi yang sama: alas-atas, depan-belakang, kiri-kanan.",
+    "explanation": "2 × (17×5 + 17×5 + 5×5) = 390 cm².",
+    "difficulty": 2,
+    "check": {
+      "expr": "2*(17*5+17*5+5*5)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q26",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Balok berukuran panjang 6 cm, lebar 12 cm, dan tinggi 7 cm. Luas permukaan balok itu ... cm².",
+    "audio_text": "Balok berukuran panjang 6 cm, lebar 12 cm, dan tinggi 7 cm. Luas permukaan balok itu berapa sentimeter persegi.",
+    "options": [
+      "50 cm²",
+      "396 cm²",
+      "198 cm²",
+      "504 cm²"
+    ],
+    "answer": "396 cm²",
+    "hint": "Hitung tiga pasang sisi yang sama: alas-atas, depan-belakang, kiri-kanan.",
+    "explanation": "2 × (6×12 + 6×7 + 12×7) = 396 cm².",
+    "difficulty": 2,
+    "check": {
+      "expr": "2*(6*12+6*7+12*7)",
+      "fmt": "unit:cm²"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q27",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Balok berukuran panjang 18 cm, lebar 10 cm, dan tinggi 4 cm. Luas permukaan balok itu ... cm².",
+    "audio_text": "Balok berukuran panjang 18 cm, lebar 10 cm, dan tinggi 4 cm. Luas permukaan balok itu berapa sentimeter persegi.",
+    "options": [
+      "292 cm²",
+      "764 cm²",
+      "584 cm²",
+      "64 cm²"
+    ],
+    "answer": "584 cm²",
+    "hint": "Hitung tiga pasang sisi yang sama: alas-atas, depan-belakang, kiri-kanan.",
+    "explanation": "2 × (18×10 + 18×4 + 10×4) = 584 cm².",
+    "difficulty": 2,
+    "check": {
+      "expr": "2*(18*10+18*4+10*4)",
+      "fmt": "unit:cm²"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q28",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Balok berukuran panjang 9 cm, lebar 12 cm, dan tinggi 9 cm. Luas permukaan balok itu ... cm².",
+    "audio_text": "Balok berukuran panjang 9 cm, lebar 12 cm, dan tinggi 9 cm. Luas permukaan balok itu berapa sentimeter persegi.",
+    "options": [
+      "972 cm²",
+      "60 cm²",
+      "594 cm²",
+      "297 cm²"
+    ],
+    "answer": "594 cm²",
+    "hint": "Hitung tiga pasang sisi yang sama: alas-atas, depan-belakang, kiri-kanan.",
+    "explanation": "2 × (9×12 + 9×9 + 12×9) = 594 cm².",
+    "difficulty": 2,
+    "check": {
+      "expr": "2*(9*12+9*9+12*9)",
+      "fmt": "unit:cm²"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q29",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "input",
+    "prompt": "Balok berukuran panjang 7 cm, lebar 7 cm, dan tinggi 8 cm. Luas permukaan balok itu ... cm².",
+    "audio_text": "Balok berukuran panjang 7 cm, lebar 7 cm, dan tinggi 8 cm. Luas permukaan balok itu berapa sentimeter persegi.",
+    "options": [],
+    "answer": "322",
+    "hint": "Hitung tiga pasang sisi yang sama: alas-atas, depan-belakang, kiri-kanan.",
+    "explanation": "2 × (7×7 + 7×8 + 7×8) = 322 cm².",
+    "difficulty": 2,
+    "check": {
+      "expr": "2*(7*7+7*8+7*8)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q30",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "input",
+    "prompt": "Balok berukuran panjang 14 cm, lebar 12 cm, dan tinggi 7 cm. Luas permukaan balok itu ... cm².",
+    "audio_text": "Balok berukuran panjang 14 cm, lebar 12 cm, dan tinggi 7 cm. Luas permukaan balok itu berapa sentimeter persegi.",
+    "options": [],
+    "answer": "700",
+    "hint": "Hitung tiga pasang sisi yang sama: alas-atas, depan-belakang, kiri-kanan.",
+    "explanation": "2 × (14×12 + 14×7 + 12×7) = 700 cm².",
+    "difficulty": 2,
+    "check": {
+      "expr": "2*(14*12+14*7+12*7)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q31",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Kardus tanpa tutup berbentuk balok berukuran 49 cm × 28 cm × 27 cm. Luas karton yang diperlukan ... cm².",
+    "audio_text": "Kardus tanpa tutup berbentuk balok berukuran 49 cm dikali 28 cm dikali 27 cm. Luas karton yang diperlukan berapa sentimeter persegi.",
+    "options": [
+      "4.158 cm²",
+      "37.044 cm²",
+      "5.530 cm²",
+      "3.451 cm²"
+    ],
+    "answer": "5.530 cm²",
+    "hint": "Tanpa tutup berarti hanya ada 5 sisi.",
+    "explanation": "Alas 49×28 ditambah 4 sisi tegak 2×(49×27 + 28×27) = 5530 cm².",
+    "difficulty": 3,
+    "check": {
+      "expr": "49*28+2*(49*27+28*27)",
+      "fmt": "unit:cm²"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q32",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Bak mandi berbentuk kubus tanpa tutup dengan rusuk 44 cm. Dinding dalam dan dasarnya dicat. Luas yang dicat ... cm².",
+    "audio_text": "Bak mandi berbentuk kubus tanpa tutup dengan rusuk 44 cm. Dinding dalam dan dasarnya dicat. Luas yang dicat berapa sentimeter persegi.",
+    "options": [
+      "11.616 cm²",
+      "85.184 cm²",
+      "9.680 cm²",
+      "220 cm²"
+    ],
+    "answer": "9.680 cm²",
+    "hint": "Kubus tanpa tutup punya 5 sisi.",
+    "explanation": "5 × 44 × 44 = 9680 cm².",
+    "difficulty": 3,
+    "check": {
+      "expr": "5*44*44",
+      "fmt": "unit:cm²"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q33",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Kotak kayu kubus berrusuk 20 cm dicat seluruh permukaannya. Biaya cat Rp100 tiap 100 cm². Berapa biaya cat seluruhnya?",
+    "audio_text": "Kotak kayu kubus berrusuk 20 cm dicat seluruh permukaannya. Biaya cat 100 rupiah tiap 100 sentimeter persegi. Berapa biaya cat seluruhnya?",
+    "options": [
+      "Rp400",
+      "Rp8.000",
+      "Rp2.400",
+      "Rp240.000"
+    ],
+    "answer": "Rp2.400",
+    "hint": "Cari luas permukaan, lalu bagi 100 cm² dan kalikan harga.",
+    "explanation": "Luas permukaan = 2400 cm². 2400 : 100 = 24. 24 × Rp100 = Rp2.400.",
+    "difficulty": 3,
+    "check": {
+      "expr": "6*20*20//100*100",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q34",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Kotak kayu kubus berrusuk 40 cm dicat seluruh permukaannya. Biaya cat Rp300 tiap 100 cm². Berapa biaya cat seluruhnya?",
+    "audio_text": "Kotak kayu kubus berrusuk 40 cm dicat seluruh permukaannya. Biaya cat 300 rupiah tiap 100 sentimeter persegi. Berapa biaya cat seluruhnya?",
+    "options": [
+      "Rp2.880.000",
+      "Rp192.000",
+      "Rp4.800",
+      "Rp28.800"
+    ],
+    "answer": "Rp28.800",
+    "hint": "Cari luas permukaan, lalu bagi 100 cm² dan kalikan harga.",
+    "explanation": "Luas permukaan = 9600 cm². 9600 : 100 = 96. 96 × Rp300 = Rp28.800.",
+    "difficulty": 3,
+    "check": {
+      "expr": "6*40*40//100*300",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q35",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Kardus tanpa tutup berbentuk balok berukuran 47 cm × 23 cm × 19 cm. Luas karton yang diperlukan ... cm².",
+    "audio_text": "Kardus tanpa tutup berbentuk balok berukuran 47 cm dikali 23 cm dikali 19 cm. Luas karton yang diperlukan berapa sentimeter persegi.",
+    "options": [
+      "20.539 cm²",
+      "3.741 cm²",
+      "4.822 cm²",
+      "2.411 cm²"
+    ],
+    "answer": "3.741 cm²",
+    "hint": "Tanpa tutup berarti hanya ada 5 sisi.",
+    "explanation": "Alas 47×23 ditambah 4 sisi tegak 2×(47×19 + 23×19) = 3741 cm².",
+    "difficulty": 3,
+    "check": {
+      "expr": "47*23+2*(47*19+23*19)",
+      "fmt": "unit:cm²"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q36",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Kardus tanpa tutup berbentuk balok berukuran 53 cm × 34 cm × 24 cm. Luas karton yang diperlukan ... cm².",
+    "audio_text": "Kardus tanpa tutup berbentuk balok berukuran 53 cm dikali 34 cm dikali 24 cm. Luas karton yang diperlukan berapa sentimeter persegi.",
+    "options": [
+      "5.978 cm²",
+      "43.248 cm²",
+      "7.780 cm²",
+      "3.890 cm²"
+    ],
+    "answer": "5.978 cm²",
+    "hint": "Tanpa tutup berarti hanya ada 5 sisi.",
+    "explanation": "Alas 53×34 ditambah 4 sisi tegak 2×(53×24 + 34×24) = 5978 cm².",
+    "difficulty": 3,
+    "check": {
+      "expr": "53*34+2*(53*24+34*24)",
+      "fmt": "unit:cm²"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q37",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Jumlah panjang seluruh rusuk sebuah kubus adalah 180 cm. Panjang satu rusuknya ... cm.",
+    "audio_text": "Jumlah panjang seluruh rusuk sebuah kubus adalah 180 cm. Panjang satu rusuknya berapa cm.",
+    "options": [
+      "15 cm",
+      "30 cm",
+      "168 cm",
+      "22 cm"
+    ],
+    "answer": "15 cm",
+    "hint": "Kubus punya 12 rusuk sama panjang.",
+    "explanation": "180 : 12 = 15 cm.",
+    "difficulty": 3,
+    "check": {
+      "expr": "180//12",
+      "fmt": "unit:cm"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q38",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "input",
+    "prompt": "Luas satu sisi sebuah kubus adalah 49 cm². Panjang rusuk kubus itu ... cm.",
+    "audio_text": "Luas satu sisi sebuah kubus adalah 49 sentimeter persegi. Panjang rusuk kubus itu berapa cm.",
+    "options": [],
+    "answer": "7",
+    "hint": "Sisi kubus berbentuk persegi. Cari bilangan yang jika dikali dirinya sendiri hasilnya sama dengan luas.",
+    "explanation": "7 × 7 = 49, jadi rusuknya 7 cm.",
+    "difficulty": 3,
+    "check": {
+      "expr": "7",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q39",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "input",
+    "prompt": "Jumlah panjang seluruh rusuk sebuah kubus adalah 156 cm. Panjang satu rusuknya ... cm.",
+    "audio_text": "Jumlah panjang seluruh rusuk sebuah kubus adalah 156 cm. Panjang satu rusuknya berapa cm.",
+    "options": [],
+    "answer": "13",
+    "hint": "Kubus punya 12 rusuk sama panjang.",
+    "explanation": "156 : 12 = 13 cm.",
+    "difficulty": 3,
+    "check": {
+      "expr": "156//12",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-geo-03-q40",
+    "skill_id": "mat-C-geo-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "input",
+    "prompt": "Luas satu sisi sebuah kubus adalah 169 cm². Panjang rusuk kubus itu ... cm.",
+    "audio_text": "Luas satu sisi sebuah kubus adalah 169 sentimeter persegi. Panjang rusuk kubus itu berapa cm.",
+    "options": [],
+    "answer": "13",
+    "hint": "Sisi kubus berbentuk persegi. Cari bilangan yang jika dikali dirinya sendiri hasilnya sama dengan luas.",
+    "explanation": "13 × 13 = 169, jadi rusuknya 13 cm.",
+    "difficulty": 3,
+    "check": {
+      "expr": "13",
+      "fmt": "int"
+    }
+  }
+]

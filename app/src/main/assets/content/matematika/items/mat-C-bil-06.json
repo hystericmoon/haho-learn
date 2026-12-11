@@ -1,0 +1,842 @@
+[
+  {
+    "id": "mat-C-bil-06-q1",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "60% jika ditulis sebagai pecahan paling sederhana adalah ...",
+    "audio_text": "60 persen jika ditulis sebagai pecahan paling sederhana adalah berapa",
+    "options": [],
+    "answer": "3/5",
+    "hint": "Persen berarti per seratus. Sederhanakan pecahannya.",
+    "explanation": "60% = 60/100 = 3/5.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(60,100)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q2",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "30% jika ditulis sebagai pecahan paling sederhana adalah ...",
+    "audio_text": "30 persen jika ditulis sebagai pecahan paling sederhana adalah berapa",
+    "options": [],
+    "answer": "3/10",
+    "hint": "Persen berarti per seratus. Sederhanakan pecahannya.",
+    "explanation": "30% = 30/100 = 3/10.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(30,100)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q3",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "75% jika ditulis sebagai pecahan paling sederhana adalah ...",
+    "audio_text": "75 persen jika ditulis sebagai pecahan paling sederhana adalah berapa",
+    "options": [],
+    "answer": "3/4",
+    "hint": "Persen berarti per seratus. Sederhanakan pecahannya.",
+    "explanation": "75% = 75/100 = 3/4.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(75,100)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q4",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "50% jika ditulis sebagai pecahan paling sederhana adalah ...",
+    "audio_text": "50 persen jika ditulis sebagai pecahan paling sederhana adalah berapa",
+    "options": [],
+    "answer": "1/2",
+    "hint": "Persen berarti per seratus. Sederhanakan pecahannya.",
+    "explanation": "50% = 50/100 = 1/2.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(50,100)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q5",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "30% dari 120 adalah ...",
+    "audio_text": "30 persen dari 120 adalah berapa",
+    "options": [],
+    "answer": "36",
+    "hint": "Ubah persen menjadi pecahan, lalu kalikan.",
+    "explanation": "30/100 × 120 = 36.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(30,100)*120",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q6",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "20% dari 240 adalah ...",
+    "audio_text": "20 persen dari 240 adalah berapa",
+    "options": [],
+    "answer": "48",
+    "hint": "Ubah persen menjadi pecahan, lalu kalikan.",
+    "explanation": "20/100 × 240 = 48.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(20,100)*240",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q7",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "5% dari 800 adalah ...",
+    "audio_text": "5 persen dari 800 adalah berapa",
+    "options": [],
+    "answer": "40",
+    "hint": "Ubah persen menjadi pecahan, lalu kalikan.",
+    "explanation": "5/100 × 800 = 40.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(5,100)*800",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q8",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "75% dari 240 adalah ...",
+    "audio_text": "75 persen dari 240 adalah berapa",
+    "options": [],
+    "answer": "180",
+    "hint": "Ubah persen menjadi pecahan, lalu kalikan.",
+    "explanation": "75/100 × 240 = 180.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(75,100)*240",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q9",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Pecahan 3/5 jika diubah menjadi persen adalah ...",
+    "audio_text": "Pecahan 3 per 5 jika diubah menjadi persen adalah berapa",
+    "options": [
+      "8%",
+      "6%",
+      "60%",
+      "0,6%"
+    ],
+    "answer": "60%",
+    "hint": "Ubah penyebut menjadi 100, atau kalikan dengan 100.",
+    "explanation": "3/5 × 100 = 60%.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(3,5)*100",
+      "fmt": "pct"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q10",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Pecahan 2/5 jika diubah menjadi persen adalah ...",
+    "audio_text": "Pecahan 2 per 5 jika diubah menjadi persen adalah berapa",
+    "options": [
+      "4%",
+      "0,4%",
+      "7%",
+      "40%"
+    ],
+    "answer": "40%",
+    "hint": "Ubah penyebut menjadi 100, atau kalikan dengan 100.",
+    "explanation": "2/5 × 100 = 40%.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(2,5)*100",
+      "fmt": "pct"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q11",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "match",
+    "prompt": "Pasangkan persen 20%, 35%, 5%, 40% dengan pecahan paling sederhana yang sama nilainya!",
+    "audio_text": "Pasangkan persen 20 persen, 35 persen, 5 persen, 40 persen dengan pecahan paling sederhana yang sama nilainya.",
+    "options": [
+      "20%=1/5",
+      "35%=7/20",
+      "5%=1/20",
+      "40%=2/5"
+    ],
+    "answer": "20%=1/5|35%=7/20|5%=1/20|40%=2/5",
+    "hint": "Persen berarti per seratus. Sederhanakan pecahan per seratus itu.",
+    "explanation": "20% = 20/100 = 1/5; 35% = 35/100 = 7/20; 5% = 5/100 = 1/20; 40% = 40/100 = 2/5",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"20%=1/5|35%=7/20|5%=1/20|40%=2/5\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q12",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "match",
+    "prompt": "Pasangkan persen 35%, 30%, 20%, 12% dengan pecahan paling sederhana yang sama nilainya!",
+    "audio_text": "Pasangkan persen 35 persen, 30 persen, 20 persen, 12 persen dengan pecahan paling sederhana yang sama nilainya.",
+    "options": [
+      "35%=7/20",
+      "30%=3/10",
+      "20%=1/5",
+      "12%=3/25"
+    ],
+    "answer": "35%=7/20|30%=3/10|20%=1/5|12%=3/25",
+    "hint": "Persen berarti per seratus. Sederhanakan pecahan per seratus itu.",
+    "explanation": "35% = 35/100 = 7/20; 30% = 30/100 = 3/10; 20% = 20/100 = 1/5; 12% = 12/100 = 3/25",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"35%=7/20|30%=3/10|20%=1/5|12%=3/25\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q13",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "match",
+    "prompt": "Pasangkan persen 30%, 60%, 25%, 50% dengan pecahan paling sederhana yang sama nilainya!",
+    "audio_text": "Pasangkan persen 30 persen, 60 persen, 25 persen, 50 persen dengan pecahan paling sederhana yang sama nilainya.",
+    "options": [
+      "30%=3/10",
+      "60%=3/5",
+      "25%=1/4",
+      "50%=1/2"
+    ],
+    "answer": "30%=3/10|60%=3/5|25%=1/4|50%=1/2",
+    "hint": "Persen berarti per seratus. Sederhanakan pecahan per seratus itu.",
+    "explanation": "30% = 30/100 = 3/10; 60% = 60/100 = 3/5; 25% = 25/100 = 1/4; 50% = 50/100 = 1/2",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"30%=3/10|60%=3/5|25%=1/4|50%=1/2\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q14",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Jaket berharga Rp250.000 diberi diskon 25%. Harga yang harus dibayar setelah diskon ... .",
+    "audio_text": "Jaket berharga 250.000 rupiah diberi diskon 25 persen. Harga yang harus dibayar setelah diskon berapa .",
+    "options": [
+      "Rp225.000",
+      "Rp249.975",
+      "Rp62.500",
+      "Rp187.500"
+    ],
+    "answer": "Rp187.500",
+    "hint": "Hitung dulu besar diskonnya, lalu kurangi dari harga awal.",
+    "explanation": "Diskon = 25% × Rp250.000 = Rp62.500. Harga akhir = Rp250.000 − Rp62.500 = Rp187.500.",
+    "difficulty": 2,
+    "check": {
+      "expr": "250000-250000*25//100",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q15",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Rak buku berharga Rp60.000 diberi diskon 40%. Harga yang harus dibayar setelah diskon ... .",
+    "audio_text": "Rak buku berharga 60.000 rupiah diberi diskon 40 persen. Harga yang harus dibayar setelah diskon berapa .",
+    "options": [
+      "Rp59.960",
+      "Rp36.000",
+      "Rp84.000",
+      "Rp20.000"
+    ],
+    "answer": "Rp36.000",
+    "hint": "Hitung dulu besar diskonnya, lalu kurangi dari harga awal.",
+    "explanation": "Diskon = 40% × Rp60.000 = Rp24.000. Harga akhir = Rp60.000 − Rp24.000 = Rp36.000.",
+    "difficulty": 2,
+    "check": {
+      "expr": "60000-60000*40//100",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q16",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Sepeda mini berharga Rp60.000 diberi diskon 40%. Harga yang harus dibayar setelah diskon ... .",
+    "audio_text": "Sepeda mini berharga 60.000 rupiah diberi diskon 40 persen. Harga yang harus dibayar setelah diskon berapa .",
+    "options": [
+      "Rp84.000",
+      "Rp20.000",
+      "Rp24.000",
+      "Rp36.000"
+    ],
+    "answer": "Rp36.000",
+    "hint": "Hitung dulu besar diskonnya, lalu kurangi dari harga awal.",
+    "explanation": "Diskon = 40% × Rp60.000 = Rp24.000. Harga akhir = Rp60.000 − Rp24.000 = Rp36.000.",
+    "difficulty": 2,
+    "check": {
+      "expr": "60000-60000*40//100",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q17",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Sepeda mini berharga Rp120.000 diberi diskon 25%. Harga yang harus dibayar setelah diskon ... .",
+    "audio_text": "Sepeda mini berharga 120.000 rupiah diberi diskon 25 persen. Harga yang harus dibayar setelah diskon berapa .",
+    "options": [
+      "Rp90.000",
+      "Rp119.975",
+      "Rp30.000",
+      "Rp95.000"
+    ],
+    "answer": "Rp90.000",
+    "hint": "Hitung dulu besar diskonnya, lalu kurangi dari harga awal.",
+    "explanation": "Diskon = 25% × Rp120.000 = Rp30.000. Harga akhir = Rp120.000 − Rp30.000 = Rp90.000.",
+    "difficulty": 2,
+    "check": {
+      "expr": "120000-120000*25//100",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q18",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Tas ransel berharga Rp200.000 diberi diskon 20%. Harga yang harus dibayar setelah diskon ... .",
+    "audio_text": "Tas ransel berharga 200.000 rupiah diberi diskon 20 persen. Harga yang harus dibayar setelah diskon berapa .",
+    "options": [
+      "Rp240.000",
+      "Rp160.000",
+      "Rp40.000",
+      "Rp180.000"
+    ],
+    "answer": "Rp160.000",
+    "hint": "Hitung dulu besar diskonnya, lalu kurangi dari harga awal.",
+    "explanation": "Diskon = 20% × Rp200.000 = Rp40.000. Harga akhir = Rp200.000 − Rp40.000 = Rp160.000.",
+    "difficulty": 2,
+    "check": {
+      "expr": "200000-200000*20//100",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q19",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Sepatu sekolah berharga Rp200.000 diberi diskon 10%. Harga yang harus dibayar setelah diskon ... .",
+    "audio_text": "Sepatu sekolah berharga 200.000 rupiah diberi diskon 10 persen. Harga yang harus dibayar setelah diskon berapa .",
+    "options": [
+      "Rp220.000",
+      "Rp199.990",
+      "Rp180.000",
+      "Rp190.000"
+    ],
+    "answer": "Rp180.000",
+    "hint": "Hitung dulu besar diskonnya, lalu kurangi dari harga awal.",
+    "explanation": "Diskon = 10% × Rp200.000 = Rp20.000. Harga akhir = Rp200.000 − Rp20.000 = Rp180.000.",
+    "difficulty": 2,
+    "check": {
+      "expr": "200000-200000*10//100",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q20",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Harga sebuah buku cerita Rp75.000. Toko memberi diskon 30%. Berapa rupiah potongan harganya?",
+    "audio_text": "Harga sebuah buku cerita 75.000. rupiah Toko memberi diskon 30 persen. Berapa rupiah potongan harganya?",
+    "options": [
+      "Rp97.500",
+      "Rp52.500",
+      "Rp22.500",
+      "Rp30.000"
+    ],
+    "answer": "Rp22.500",
+    "hint": "Potongan harga = persen diskon × harga awal.",
+    "explanation": "30% × Rp75.000 = Rp22.500.",
+    "difficulty": 2,
+    "check": {
+      "expr": "75000*30//100",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q21",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Harga sebuah buku cerita Rp300.000. Toko memberi diskon 15%. Berapa rupiah potongan harganya?",
+    "audio_text": "Harga sebuah buku cerita 300.000. rupiah Toko memberi diskon 15 persen. Berapa rupiah potongan harganya?",
+    "options": [
+      "Rp450.000",
+      "Rp255.000",
+      "Rp45.000",
+      "Rp345.000"
+    ],
+    "answer": "Rp45.000",
+    "hint": "Potongan harga = persen diskon × harga awal.",
+    "explanation": "15% × Rp300.000 = Rp45.000.",
+    "difficulty": 2,
+    "check": {
+      "expr": "300000*15//100",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q22",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Harga sebuah buku cerita Rp300.000. Toko memberi diskon 10%. Berapa rupiah potongan harganya?",
+    "audio_text": "Harga sebuah buku cerita 300.000. rupiah Toko memberi diskon 10 persen. Berapa rupiah potongan harganya?",
+    "options": [
+      "Rp270.000",
+      "Rp10.000",
+      "Rp30.000",
+      "Rp300.000"
+    ],
+    "answer": "Rp30.000",
+    "hint": "Potongan harga = persen diskon × harga awal.",
+    "explanation": "10% × Rp300.000 = Rp30.000.",
+    "difficulty": 2,
+    "check": {
+      "expr": "300000*10//100",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q23",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Harga sebuah buku cerita Rp120.000. Toko memberi diskon 40%. Berapa rupiah potongan harganya?",
+    "audio_text": "Harga sebuah buku cerita 120.000. rupiah Toko memberi diskon 40 persen. Berapa rupiah potongan harganya?",
+    "options": [
+      "Rp48.000",
+      "Rp40.000",
+      "Rp168.000",
+      "Rp72.000"
+    ],
+    "answer": "Rp48.000",
+    "hint": "Potongan harga = persen diskon × harga awal.",
+    "explanation": "40% × Rp120.000 = Rp48.000.",
+    "difficulty": 2,
+    "check": {
+      "expr": "120000*40//100",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q24",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Harga sebuah buku cerita Rp160.000. Toko memberi diskon 40%. Berapa rupiah potongan harganya?",
+    "audio_text": "Harga sebuah buku cerita 160.000. rupiah Toko memberi diskon 40 persen. Berapa rupiah potongan harganya?",
+    "options": [
+      "Rp224.000",
+      "Rp640.000",
+      "Rp96.000",
+      "Rp64.000"
+    ],
+    "answer": "Rp64.000",
+    "hint": "Potongan harga = persen diskon × harga awal.",
+    "explanation": "40% × Rp160.000 = Rp64.000.",
+    "difficulty": 2,
+    "check": {
+      "expr": "160000*40//100",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q25",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Dari 25 soal ulangan, 15 soal dijawab benar. Berapa persen bagian tersebut dari seluruhnya?",
+    "audio_text": "Dari 25 soal ulangan, 15 soal dijawab benar. Berapa persen bagian tersebut dari seluruhnya?",
+    "options": [
+      "15%",
+      "60%",
+      "40%",
+      "1,5%"
+    ],
+    "answer": "60%",
+    "hint": "Bagian dibagi jumlah seluruhnya, lalu kali 100.",
+    "explanation": "15/25 × 100 = 60%.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(15,25)*100",
+      "fmt": "pct"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q26",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Di toko ada 50 buah mangga; 37 buah sudah matang. Berapa persen bagian tersebut dari seluruhnya?",
+    "audio_text": "Di toko ada 50 buah mangga; 37 buah sudah matang. Berapa persen bagian tersebut dari seluruhnya?",
+    "options": [
+      "74%",
+      "3,7%",
+      "26%",
+      "37%"
+    ],
+    "answer": "74%",
+    "hint": "Bagian dibagi jumlah seluruhnya, lalu kali 100.",
+    "explanation": "37/50 × 100 = 74%.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(37,50)*100",
+      "fmt": "pct"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q27",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Murid kelas 6 ada 20 orang; 5 orang di antaranya gemar membaca. Berapa persen bagian tersebut dari seluruhnya?",
+    "audio_text": "Murid kelas 6 ada 20 orang; 5 orang di antaranya gemar membaca. Berapa persen bagian tersebut dari seluruhnya?",
+    "options": [
+      "25%",
+      "400%",
+      "20%",
+      "5%"
+    ],
+    "answer": "25%",
+    "hint": "Bagian dibagi jumlah seluruhnya, lalu kali 100.",
+    "explanation": "5/20 × 100 = 25%.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(5,20)*100",
+      "fmt": "pct"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q28",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Di toko ada 25 buah mangga; 2 buah sudah matang. Berapa persen bagian tersebut dari seluruhnya?",
+    "audio_text": "Di toko ada 25 buah mangga; 2 buah sudah matang. Berapa persen bagian tersebut dari seluruhnya?",
+    "options": [
+      "0,2%",
+      "1.250%",
+      "2%",
+      "8%"
+    ],
+    "answer": "8%",
+    "hint": "Bagian dibagi jumlah seluruhnya, lalu kali 100.",
+    "explanation": "2/25 × 100 = 8%.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(2,25)*100",
+      "fmt": "pct"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q29",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Bilangan desimal 0,08 jika ditulis dalam persen adalah ...",
+    "audio_text": "Bilangan desimal 0,08 jika ditulis dalam persen adalah berapa",
+    "options": [
+      "0,8%",
+      "80%",
+      "0,08%",
+      "8%"
+    ],
+    "answer": "8%",
+    "hint": "Kalikan dengan 100.",
+    "explanation": "0,08 × 100 = 8%.",
+    "difficulty": 2,
+    "check": {
+      "expr": "D(\"0.08\")*100",
+      "fmt": "pct"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q30",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Bilangan desimal 0,35 jika ditulis dalam persen adalah ...",
+    "audio_text": "Bilangan desimal 0,35 jika ditulis dalam persen adalah berapa",
+    "options": [
+      "35%",
+      "0,035%",
+      "350%",
+      "0,35%"
+    ],
+    "answer": "35%",
+    "hint": "Kalikan dengan 100.",
+    "explanation": "0,35 × 100 = 35%.",
+    "difficulty": 2,
+    "check": {
+      "expr": "D(\"0.35\")*100",
+      "fmt": "pct"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q31",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Bilangan desimal 0,12 jika ditulis dalam persen adalah ...",
+    "audio_text": "Bilangan desimal 0,12 jika ditulis dalam persen adalah berapa",
+    "options": [
+      "1,2%",
+      "0,012%",
+      "0,12%",
+      "12%"
+    ],
+    "answer": "12%",
+    "hint": "Kalikan dengan 100.",
+    "explanation": "0,12 × 100 = 12%.",
+    "difficulty": 2,
+    "check": {
+      "expr": "D(\"0.12\")*100",
+      "fmt": "pct"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q32",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Rina menabung Rp800.000 di koperasi dengan bunga 5% per tahun. Setelah satu tahun, jumlah tabungannya ...",
+    "audio_text": "Rina menabung 800.000 rupiah di koperasi dengan bunga 5 persen per tahun. Setelah satu tahun, jumlah tabungannya berapa",
+    "options": [
+      "Rp880.000",
+      "Rp40.000",
+      "Rp760.000",
+      "Rp840.000"
+    ],
+    "answer": "Rp840.000",
+    "hint": "Bunga = persen × tabungan. Jumlah tabungan = tabungan awal + bunga.",
+    "explanation": "Bunga = Rp40.000. Jumlah = Rp800.000 + Rp40.000 = Rp840.000.",
+    "difficulty": 3,
+    "check": {
+      "expr": "800000+800000*5//100",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q33",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Harga 1 kg beras Rp25.000. Karena paceklik, harganya naik 50%. Harga beras sekarang ... per kg.",
+    "audio_text": "Harga 1 kg beras 25.000. rupiah Karena paceklik, harganya naik 50 persen. Harga beras sekarang berapa per kg.",
+    "options": [
+      "Rp37.500",
+      "Rp50.000",
+      "Rp12.500",
+      "Rp30.000"
+    ],
+    "answer": "Rp37.500",
+    "hint": "Hitung kenaikan harga, lalu tambahkan ke harga lama.",
+    "explanation": "Kenaikan = Rp12.500. Harga baru = Rp25.000 + Rp12.500 = Rp37.500.",
+    "difficulty": 3,
+    "check": {
+      "expr": "25000+25000*50//100",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q34",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Sari menabung Rp2.000.000 di koperasi dengan bunga 5% per tahun. Setelah satu tahun, jumlah tabungannya ...",
+    "audio_text": "Sari menabung 2.000.000 rupiah di koperasi dengan bunga 5 persen per tahun. Setelah satu tahun, jumlah tabungannya berapa",
+    "options": [
+      "Rp1.900.000",
+      "Rp2.200.000",
+      "Rp2.100.000",
+      "Rp2.005.000"
+    ],
+    "answer": "Rp2.100.000",
+    "hint": "Bunga = persen × tabungan. Jumlah tabungan = tabungan awal + bunga.",
+    "explanation": "Bunga = Rp100.000. Jumlah = Rp2.000.000 + Rp100.000 = Rp2.100.000.",
+    "difficulty": 3,
+    "check": {
+      "expr": "2000000+2000000*5//100",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q35",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Kadek menabung Rp2.000.000 di koperasi dengan bunga 3% per tahun. Setelah satu tahun, jumlah tabungannya ...",
+    "audio_text": "Kadek menabung 2.000.000 rupiah di koperasi dengan bunga 3 persen per tahun. Setelah satu tahun, jumlah tabungannya berapa",
+    "options": [
+      "Rp2.060.000",
+      "Rp60.000",
+      "Rp2.120.000",
+      "Rp1.940.000"
+    ],
+    "answer": "Rp2.060.000",
+    "hint": "Bunga = persen × tabungan. Jumlah tabungan = tabungan awal + bunga.",
+    "explanation": "Bunga = Rp60.000. Jumlah = Rp2.000.000 + Rp60.000 = Rp2.060.000.",
+    "difficulty": 3,
+    "check": {
+      "expr": "2000000+2000000*3//100",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q36",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Harga 1 kg beras Rp10.000. Karena paceklik, harganya naik 30%. Harga beras sekarang ... per kg.",
+    "audio_text": "Harga 1 kg beras 10.000. rupiah Karena paceklik, harganya naik 30 persen. Harga beras sekarang berapa per kg.",
+    "options": [
+      "Rp3.000",
+      "Rp16.000",
+      "Rp7.000",
+      "Rp13.000"
+    ],
+    "answer": "Rp13.000",
+    "hint": "Hitung kenaikan harga, lalu tambahkan ke harga lama.",
+    "explanation": "Kenaikan = Rp3.000. Harga baru = Rp10.000 + Rp3.000 = Rp13.000.",
+    "difficulty": 3,
+    "check": {
+      "expr": "10000+10000*30//100",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q37",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Sebuah jam dinding berharga Rp50.000. Ada diskon 40%. Setelah itu, ada potongan tambahan 50% dari harga setelah diskon pertama. Harga yang dibayar ...",
+    "audio_text": "Sebuah jam dinding berharga 50.000. rupiah Ada diskon 40 persen. Setelah itu, ada potongan tambahan 50 persen dari harga setelah diskon pertama. Harga yang dibayar berapa",
+    "options": [
+      "Rp15.000",
+      "Rp25.000",
+      "Rp30.000",
+      "Rp5.000"
+    ],
+    "answer": "Rp15.000",
+    "hint": "Hitung diskon pertama, lalu diskon kedua dari harga yang baru, bukan dari harga awal.",
+    "explanation": "Setelah diskon 40%: Rp30.000. Setelah diskon 50%: Rp15.000.",
+    "difficulty": 3,
+    "check": {
+      "expr": "50000*(100-40)//100*(100-50)//100",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q38",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Sebuah jam dinding berharga Rp100.000. Ada diskon 50%. Setelah itu, ada potongan tambahan 20% dari harga setelah diskon pertama. Harga yang dibayar ...",
+    "audio_text": "Sebuah jam dinding berharga 100.000. rupiah Ada diskon 50 persen. Setelah itu, ada potongan tambahan 20 persen dari harga setelah diskon pertama. Harga yang dibayar berapa",
+    "options": [
+      "Rp30.000",
+      "Rp80.000",
+      "Rp40.000",
+      "Rp50.000"
+    ],
+    "answer": "Rp40.000",
+    "hint": "Hitung diskon pertama, lalu diskon kedua dari harga yang baru, bukan dari harga awal.",
+    "explanation": "Setelah diskon 50%: Rp50.000. Setelah diskon 20%: Rp40.000.",
+    "difficulty": 3,
+    "check": {
+      "expr": "100000*(100-50)//100*(100-20)//100",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q39",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Sebuah jam dinding berharga Rp150.000. Ada diskon 10%. Setelah itu, ada potongan tambahan 10% dari harga setelah diskon pertama. Harga yang dibayar ...",
+    "audio_text": "Sebuah jam dinding berharga 150.000. rupiah Ada diskon 10 persen. Setelah itu, ada potongan tambahan 10 persen dari harga setelah diskon pertama. Harga yang dibayar berapa",
+    "options": [
+      "Rp121.500",
+      "Rp135.000",
+      "Rp121.501",
+      "Rp120.000"
+    ],
+    "answer": "Rp121.500",
+    "hint": "Hitung diskon pertama, lalu diskon kedua dari harga yang baru, bukan dari harga awal.",
+    "explanation": "Setelah diskon 10%: Rp135.000. Setelah diskon 10%: Rp121.500.",
+    "difficulty": 3,
+    "check": {
+      "expr": "150000*(100-10)//100*(100-10)//100",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-bil-06-q40",
+    "skill_id": "mat-C-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Sebuah jam dinding berharga Rp100.000. Ada diskon 20%. Setelah itu, ada potongan tambahan 10% dari harga setelah diskon pertama. Harga yang dibayar ...",
+    "audio_text": "Sebuah jam dinding berharga 100.000. rupiah Ada diskon 20 persen. Setelah itu, ada potongan tambahan 10 persen dari harga setelah diskon pertama. Harga yang dibayar berapa",
+    "options": [
+      "Rp80.000",
+      "Rp70.000",
+      "Rp90.000",
+      "Rp72.000"
+    ],
+    "answer": "Rp72.000",
+    "hint": "Hitung diskon pertama, lalu diskon kedua dari harga yang baru, bukan dari harga awal.",
+    "explanation": "Setelah diskon 20%: Rp80.000. Setelah diskon 10%: Rp72.000.",
+    "difficulty": 3,
+    "check": {
+      "expr": "100000*(100-20)//100*(100-10)//100",
+      "fmt": "rp"
+    }
+  }
+]

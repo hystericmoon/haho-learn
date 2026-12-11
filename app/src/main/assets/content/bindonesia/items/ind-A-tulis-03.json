@@ -1,0 +1,531 @@
+[
+  {
+    "id": "ind-A-tulis-03-q1",
+    "skill_id": "ind-A-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "order",
+    "prompt": "Susun kata-kata ini menjadi kalimat.",
+    "audio_text": "Susun kata-kata ini menjadi kalimat. Susun kata-kata ini: nasi, makan, atau Adi.",
+    "options": [
+      "nasi",
+      "makan",
+      "Adi"
+    ],
+    "answer": "Adi,makan,nasi",
+    "hint": "Mulai dengan nama orang, lalu apa yang dilakukan.",
+    "explanation": "Kalimatnya: Adi makan nasi.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-03-q2",
+    "skill_id": "ind-A-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "order",
+    "prompt": "Susun kata-kata ini menjadi kalimat yang benar.",
+    "audio_text": "Susun kata-kata ini menjadi kalimat yang benar. Susun kata-kata ini: minum, susu, atau Dina.",
+    "options": [
+      "minum",
+      "susu",
+      "Dina"
+    ],
+    "answer": "Dina,minum,susu",
+    "hint": "Mulai dengan nama orang.",
+    "explanation": "Kalimatnya: Dina minum susu.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-03-q3",
+    "skill_id": "ind-A-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat tentang bola.",
+    "audio_text": "Susun kata menjadi kalimat tentang bola. Susun kata-kata ini: bola, menendang, atau Ucok.",
+    "options": [
+      "bola",
+      "menendang",
+      "Ucok"
+    ],
+    "answer": "Ucok,menendang,bola",
+    "hint": "Siapa dulu, lalu melakukan apa.",
+    "explanation": "Kalimatnya: Ucok menendang bola.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-03-q4",
+    "skill_id": "ind-A-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat tentang kebun.",
+    "audio_text": "Susun kata menjadi kalimat tentang kebun. Susun kata-kata ini: menanam, padi, atau Ayah.",
+    "options": [
+      "menanam",
+      "padi",
+      "Ayah"
+    ],
+    "answer": "Ayah,menanam,padi",
+    "hint": "Mulai dengan siapa orangnya.",
+    "explanation": "Kalimatnya: Ayah menanam padi.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-03-q5",
+    "skill_id": "ind-A-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat tentang lantai.",
+    "audio_text": "Susun kata menjadi kalimat tentang lantai. Susun kata-kata ini: lantai, menyapu, atau Nur.",
+    "options": [
+      "lantai",
+      "menyapu",
+      "Nur"
+    ],
+    "answer": "Nur,menyapu,lantai",
+    "hint": "Mulai dengan nama orang.",
+    "explanation": "Kalimatnya: Nur menyapu lantai.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-03-q6",
+    "skill_id": "ind-A-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat tentang buku.",
+    "audio_text": "Susun kata menjadi kalimat tentang buku. Susun kata-kata ini: membaca, buku, atau Kakak.",
+    "options": [
+      "membaca",
+      "buku",
+      "Kakak"
+    ],
+    "answer": "Kakak,membaca,buku",
+    "hint": "Siapa dulu, lalu melakukan apa.",
+    "explanation": "Kalimatnya: Kakak membaca buku.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-03-q7",
+    "skill_id": "ind-A-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat tentang topi.",
+    "audio_text": "Susun kata menjadi kalimat tentang topi. Susun kata-kata ini: topi, memakai, atau Sinta.",
+    "options": [
+      "topi",
+      "memakai",
+      "Sinta"
+    ],
+    "answer": "Sinta,memakai,topi",
+    "hint": "Mulai dengan nama orang.",
+    "explanation": "Kalimatnya: Sinta memakai topi.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-03-q8",
+    "skill_id": "ind-A-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat tentang bunga.",
+    "audio_text": "Susun kata menjadi kalimat tentang bunga. Susun kata-kata ini: menyiram, bunga, atau Yohanes.",
+    "options": [
+      "menyiram",
+      "bunga",
+      "Yohanes"
+    ],
+    "answer": "Yohanes,menyiram,bunga",
+    "hint": "Mulai dengan nama orang.",
+    "explanation": "Kalimatnya: Yohanes menyiram bunga.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-03-q9",
+    "skill_id": "ind-A-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat tentang perahu.",
+    "audio_text": "Susun kata menjadi kalimat tentang perahu. Susun kata-kata ini: perahu, naik, atau Bapak.",
+    "options": [
+      "perahu",
+      "naik",
+      "Bapak"
+    ],
+    "answer": "Bapak,naik,perahu",
+    "hint": "Siapa dulu, lalu melakukan apa.",
+    "explanation": "Kalimatnya: Bapak naik perahu.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-03-q10",
+    "skill_id": "ind-A-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat mana yang huruf awalnya benar?",
+    "audio_text": "Kalimat mana yang huruf awalnya benar? Pilih: aku makan nasi., aku Makan nasi., Aku makan nasi., atau AKU makan nasi.",
+    "options": [
+      "aku makan nasi.",
+      "aku Makan nasi.",
+      "Aku makan nasi.",
+      "AKU makan nasi."
+    ],
+    "answer": "Aku makan nasi.",
+    "hint": "Huruf pertama kalimat ditulis besar.",
+    "explanation": "Kalimat diawali huruf besar: Aku makan nasi.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-03-q11",
+    "skill_id": "ind-A-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Huruf pertama pada kalimat ditulis dengan ...",
+    "audio_text": "Huruf pertama pada kalimat ditulis dengan titik-titik. Pilih: huruf kecil, huruf tebal, angka, atau huruf besar.",
+    "options": [
+      "huruf kecil",
+      "huruf tebal",
+      "angka",
+      "huruf besar"
+    ],
+    "answer": "huruf besar",
+    "hint": "Lihat huruf pertama kalimat di bukumu.",
+    "explanation": "Awal kalimat selalu memakai huruf besar.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-03-q12",
+    "skill_id": "ind-A-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Huruf pertama nama orang ditulis dengan ...",
+    "audio_text": "Huruf pertama nama orang ditulis dengan titik-titik. Pilih: huruf besar, huruf kecil, huruf tebal, atau angka.",
+    "options": [
+      "huruf besar",
+      "huruf kecil",
+      "huruf tebal",
+      "angka"
+    ],
+    "answer": "huruf besar",
+    "hint": "Lihat huruf pertama namamu.",
+    "explanation": "Nama orang diawali huruf besar.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-03-q13",
+    "skill_id": "ind-A-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Nama mana yang ditulis dengan benar?",
+    "audio_text": "Nama mana yang ditulis dengan benar? Pilih: ketut, Ketut, kEtut, atau ketUt.",
+    "options": [
+      "ketut",
+      "Ketut",
+      "kEtut",
+      "ketUt"
+    ],
+    "answer": "Ketut",
+    "hint": "Hanya huruf pertama yang besar.",
+    "explanation": "Nama yang benar adalah Ketut.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-03-q14",
+    "skill_id": "ind-A-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Pilih tulisan nama teman yang benar.",
+    "audio_text": "Pilih tulisan nama teman yang benar. Pilih: yohanes, yOhanes, Yohanes, atau YOHANes.",
+    "options": [
+      "yohanes",
+      "yOhanes",
+      "Yohanes",
+      "YOHANes"
+    ],
+    "answer": "Yohanes",
+    "hint": "Hanya huruf pertama yang besar.",
+    "explanation": "Nama yang benar adalah Yohanes.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-03-q15",
+    "skill_id": "ind-A-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Berapa jumlah kata pada kalimat Adi makan nasi.?",
+    "audio_text": "Berapa jumlah kata pada kalimat Adi makan nasi? Pilih: 2, 4, 1, atau 3.",
+    "options": [
+      "2",
+      "4",
+      "1",
+      "3"
+    ],
+    "answer": "3",
+    "hint": "Hitung kata satu per satu.",
+    "explanation": "Adi, makan, nasi: ada tiga kata.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-03-q16",
+    "skill_id": "ind-A-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat mana yang terdiri atas tiga kata?",
+    "audio_text": "Kalimat mana yang terdiri atas tiga kata? Pilih: Ibu menyapu lantai., Ibu menyapu., Ibu menyapu lantai rumah., atau Ibu.",
+    "options": [
+      "Ibu menyapu lantai.",
+      "Ibu menyapu.",
+      "Ibu menyapu lantai rumah.",
+      "Ibu."
+    ],
+    "answer": "Ibu menyapu lantai.",
+    "hint": "Hitung kata satu per satu.",
+    "explanation": "Ibu, menyapu, lantai: tiga kata.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-03-q17",
+    "skill_id": "ind-A-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Tanda baca di akhir kalimat berita adalah ...",
+    "audio_text": "Tanda baca di akhir kalimat berita adalah titik-titik. Pilih: tanda tanya, tanda titik, tanda seru, atau tanda koma.",
+    "options": [
+      "tanda tanya",
+      "tanda titik",
+      "tanda seru",
+      "tanda koma"
+    ],
+    "answer": "tanda titik",
+    "hint": "Kalimat ini hanya memberi tahu.",
+    "explanation": "Kalimat berita diakhiri tanda titik.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-03-q18",
+    "skill_id": "ind-A-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat mana yang menulis nama orang dengan benar?",
+    "audio_text": "Kalimat mana yang menulis nama orang dengan benar? Pilih: Ayah memanggil nur., ayah memanggil Nur., Ayah memanggil Nur., atau Ayah Memanggil nur.",
+    "options": [
+      "Ayah memanggil nur.",
+      "ayah memanggil Nur.",
+      "Ayah memanggil Nur.",
+      "Ayah Memanggil nur."
+    ],
+    "answer": "Ayah memanggil Nur.",
+    "hint": "Awal kalimat dan nama orang memakai huruf besar.",
+    "explanation": "Ayah dan Nur diawali huruf besar.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-03-q19",
+    "skill_id": "ind-A-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat mana yang benar?",
+    "audio_text": "Kalimat mana yang benar? Pilih: Mei membaca buku; mei membaca buku.; Mei, membaca buku; atau Mei membaca buku.",
+    "options": [
+      "Mei membaca buku",
+      "mei membaca buku.",
+      "Mei, membaca buku",
+      "Mei membaca buku."
+    ],
+    "answer": "Mei membaca buku.",
+    "hint": "Perhatikan huruf besar dan tanda titik.",
+    "explanation": "Kalimat yang benar diawali huruf besar dan diakhiri tanda titik.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-03-q20",
+    "skill_id": "ind-A-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Pada kalimat budi menolong teman., kata yang harus diawali huruf besar adalah ...",
+    "audio_text": "Pada kalimat budi menolong teman., kata yang harus diawali huruf besar adalah titik-titik. Pilih: budi, menolong, teman, atau titik.",
+    "options": [
+      "budi",
+      "menolong",
+      "teman",
+      "titik"
+    ],
+    "answer": "budi",
+    "hint": "Awal kalimat dan nama orang.",
+    "explanation": "Budi ada di awal kalimat dan nama orang.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-03-q21",
+    "skill_id": "ind-A-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat mana yang lengkap (ada siapa dan melakukan apa)?",
+    "audio_text": "Kalimat mana yang lengkap (ada siapa dan melakukan apa)? Pilih: Menendang bola., Ucok menendang bola., Ucok bola., atau Bola Ucok.",
+    "options": [
+      "Menendang bola.",
+      "Ucok menendang bola.",
+      "Ucok bola.",
+      "Bola Ucok."
+    ],
+    "answer": "Ucok menendang bola.",
+    "hint": "Cari siapa, melakukan apa, dan pada apa.",
+    "explanation": "Kalimat ini menyebut siapa (Ucok), melakukan apa (menendang), dan bendanya (bola).",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-03-q22",
+    "skill_id": "ind-A-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Lengkapi kalimat: Ayah ___ koran.",
+    "audio_text": "Lengkapi kalimat: Ayah titik-titik koran. Pilih: memakan, menyapu, membaca, atau menendang.",
+    "options": [
+      "memakan",
+      "menyapu",
+      "membaca",
+      "menendang"
+    ],
+    "answer": "membaca",
+    "hint": "Apa yang dilakukan dengan koran?",
+    "explanation": "Ayah membaca koran.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-03-q23",
+    "skill_id": "ind-A-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Lengkapi kalimat: Adik minum ___.",
+    "audio_text": "Lengkapi kalimat: Adik minum titik-titik. Pilih: sapu, meja, topi, atau susu.",
+    "options": [
+      "sapu",
+      "meja",
+      "topi",
+      "susu"
+    ],
+    "answer": "susu",
+    "hint": "Apa yang bisa diminum?",
+    "explanation": "Adik minum susu.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-03-q24",
+    "skill_id": "ind-A-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "match",
+    "prompt": "Pasangkan nama yang salah dengan tulisan yang benar.",
+    "audio_text": "Pasangkan nama yang salah dengan tulisan yang benar. Pasangkan: sinta dengan Sinta; dimas dengan Dimas; ketut dengan Ketut.",
+    "options": [
+      "sinta=Sinta",
+      "dimas=Dimas",
+      "ketut=Ketut"
+    ],
+    "answer": "sinta=Sinta|dimas=Dimas|ketut=Ketut",
+    "hint": "Huruf pertama nama orang ditulis besar.",
+    "explanation": "Nama orang diawali huruf besar.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-03-q25",
+    "skill_id": "ind-A-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat mana yang semua hurufnya benar?",
+    "audio_text": "Kalimat mana yang semua hurufnya benar? Pilih: dina membeli roti., Dina membeli roti., Dina Membeli roti., atau Dina membeli Roti.",
+    "options": [
+      "dina membeli roti.",
+      "Dina membeli roti.",
+      "Dina Membeli roti.",
+      "Dina membeli Roti."
+    ],
+    "answer": "Dina membeli roti.",
+    "hint": "Hanya awal kalimat dan nama orang yang besar.",
+    "explanation": "Dina di awal kalimat, kata lain huruf kecil.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-A-tulis-03-q26",
+    "skill_id": "ind-A-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Pada kalimat sinta dan mei bermain bola., ada berapa kata yang harus diawali huruf besar?",
+    "audio_text": "Pada kalimat sinta dan mei bermain bola., ada berapa kata yang harus diawali huruf besar? Pilih: 1, 3, 2, atau 4.",
+    "options": [
+      "1",
+      "3",
+      "2",
+      "4"
+    ],
+    "answer": "2",
+    "hint": "Cari nama orang.",
+    "explanation": "Sinta dan Mei adalah nama orang.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-A-tulis-03-q27",
+    "skill_id": "ind-A-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat yang benar.",
+    "audio_text": "Susun kata menjadi kalimat yang benar. Susun kata-kata ini: surat, menulis, atau Mei.",
+    "options": [
+      "surat",
+      "menulis",
+      "Mei"
+    ],
+    "answer": "Mei,menulis,surat",
+    "hint": "Siapa dulu, lalu melakukan apa.",
+    "explanation": "Kalimatnya: Mei menulis surat.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-A-tulis-03-q28",
+    "skill_id": "ind-A-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat yang benar tentang kerbau.",
+    "audio_text": "Susun kata menjadi kalimat yang benar tentang kerbau. Susun kata-kata ini: Tani, memandikan, kerbau, atau Pak.",
+    "options": [
+      "Tani",
+      "memandikan",
+      "kerbau",
+      "Pak"
+    ],
+    "answer": "Pak,Tani,memandikan,kerbau",
+    "hint": "Pak Tani adalah nama orang.",
+    "explanation": "Kalimatnya: Pak Tani memandikan kerbau.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-A-tulis-03-q29",
+    "skill_id": "ind-A-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat mana yang tepat untuk menceritakan Ketut yang membawa tas?",
+    "audio_text": "Kalimat mana yang tepat untuk menceritakan Ketut yang membawa tas? Pilih: ketut membawa tas., Ketut membawa tas., Ketut Membawa tas., atau Ketut membawa tas.",
+    "options": [
+      "ketut membawa tas.",
+      "Ketut membawa tas.",
+      "Ketut Membawa tas.",
+      "Ketut membawa tas"
+    ],
+    "answer": "Ketut membawa tas.",
+    "hint": "Cek huruf besar dan tanda titik.",
+    "explanation": "Kalimat yang benar diawali huruf besar, nama Ketut besar, dan diakhiri titik.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-A-tulis-03-q30",
+    "skill_id": "ind-A-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat mana yang tepat?",
+    "audio_text": "Kalimat mana yang tepat? Pilih: nur makan ikan.; Nur makan ikan; Nur makan ikan.; atau Nur, makan ikan.",
+    "options": [
+      "nur makan ikan.",
+      "Nur makan ikan",
+      "Nur makan ikan.",
+      "Nur, makan ikan."
+    ],
+    "answer": "Nur makan ikan.",
+    "hint": "Huruf besar dan titik.",
+    "explanation": "Awal kalimat huruf besar, akhir kalimat titik.",
+    "difficulty": 3
+  }
+]

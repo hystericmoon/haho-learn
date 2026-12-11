@@ -1,0 +1,539 @@
+[
+  {
+    "id": "ind-B-baca-06-q1",
+    "skill_id": "ind-B-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Sinonim (persamaan kata) dari \"cantik\" adalah ...",
+    "audio_text": "Sinonim (persamaan kata) dari \"cantik\" adalah titik-titik",
+    "options": [
+      "indah",
+      "jelek",
+      "kusam",
+      "lemah"
+    ],
+    "answer": "indah",
+    "hint": "Sinonim berarti kata yang artinya sama.",
+    "explanation": "Cantik bersinonim dengan indah.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-baca-06-q2",
+    "skill_id": "ind-B-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Sinonim dari \"pintar\" adalah ...",
+    "audio_text": "Sinonim dari \"pintar\" adalah titik-titik",
+    "options": [
+      "bodoh",
+      "pandai",
+      "pendiam",
+      "tinggi"
+    ],
+    "answer": "pandai",
+    "hint": "Cari kata dengan arti hampir sama.",
+    "explanation": "Pintar dan pandai artinya sama.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-baca-06-q3",
+    "skill_id": "ind-B-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Antonim (lawan kata) dari \"tinggi\" adalah ...",
+    "audio_text": "Antonim (lawan kata) dari \"tinggi\" adalah titik-titik",
+    "options": [
+      "sempit",
+      "besar",
+      "rendah",
+      "panjang"
+    ],
+    "answer": "rendah",
+    "hint": "Antonim berarti kata yang artinya berlawanan.",
+    "explanation": "Lawan tinggi adalah rendah.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-baca-06-q4",
+    "skill_id": "ind-B-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Antonim dari \"terang\" adalah ...",
+    "audio_text": "Antonim dari \"terang\" adalah titik-titik",
+    "options": [
+      "cerah",
+      "silau",
+      "panas",
+      "gelap"
+    ],
+    "answer": "gelap",
+    "hint": "Lawan terang.",
+    "explanation": "Terang berlawanan dengan gelap.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-baca-06-q5",
+    "skill_id": "ind-B-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Sinonim dari \"rajin\" adalah ...",
+    "audio_text": "Sinonim dari \"rajin\" adalah titik-titik",
+    "options": [
+      "giat",
+      "malas",
+      "sabar",
+      "kenyang"
+    ],
+    "answer": "giat",
+    "hint": "Cari kata yang bermakna sama.",
+    "explanation": "Rajin dan giat artinya sama.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-baca-06-q6",
+    "skill_id": "ind-B-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Antonim dari \"panjang\" adalah ...",
+    "audio_text": "Antonim dari \"panjang\" adalah titik-titik",
+    "options": [
+      "lebar",
+      "pendek",
+      "tinggi",
+      "jauh"
+    ],
+    "answer": "pendek",
+    "hint": "Lawan panjang.",
+    "explanation": "Lawan panjang adalah pendek.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-baca-06-q7",
+    "skill_id": "ind-B-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "match",
+    "prompt": "Cocokkan kata berikut dengan lawan katanya!",
+    "audio_text": "Cocokkan kata berikut dengan lawan katanya!",
+    "options": [
+      "kaya=miskin",
+      "senang=sedih",
+      "rajin=malas"
+    ],
+    "answer": "kaya=miskin|senang=sedih|rajin=malas",
+    "hint": "Lawan kata kaya.",
+    "explanation": "kaya=miskin, senang=sedih, rajin=malas.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-baca-06-q8",
+    "skill_id": "ind-B-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "match",
+    "prompt": "Hubungkan kata dengan antonimnya!",
+    "audio_text": "Hubungkan kata dengan antonimnya!",
+    "options": [
+      "jauh=dekat",
+      "atas=bawah",
+      "panas=dingin"
+    ],
+    "answer": "jauh=dekat|atas=bawah|panas=dingin",
+    "hint": "Lawan kata jauh.",
+    "explanation": "jauh=dekat, atas=bawah, panas=dingin.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-baca-06-q9",
+    "skill_id": "ind-B-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Sinonim dari \"gembira\" adalah ...",
+    "audio_text": "Sinonim dari \"gembira\" adalah titik-titik",
+    "options": [
+      "riang",
+      "sedih",
+      "marah",
+      "lelah"
+    ],
+    "answer": "riang",
+    "hint": "Kata yang berarti senang.",
+    "explanation": "Gembira dan riang artinya sama.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-baca-06-q10",
+    "skill_id": "ind-B-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "match",
+    "prompt": "Pasangkan kata dengan sinonimnya!",
+    "audio_text": "Pasangkan kata dengan sinonimnya!",
+    "options": [
+      "cepat=lekas",
+      "bagus=baik",
+      "takut=gentar"
+    ],
+    "answer": "cepat=lekas|bagus=baik|takut=gentar",
+    "hint": "Cari yang artinya sama.",
+    "explanation": "cepat=lekas, bagus=baik, takut=gentar.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-baca-06-q11",
+    "skill_id": "ind-B-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Antonim dari \"berani\" adalah ...",
+    "audio_text": "Antonim dari \"berani\" adalah titik-titik",
+    "options": [
+      "gagah",
+      "kuat",
+      "takut",
+      "nekat"
+    ],
+    "answer": "takut",
+    "hint": "Lawan berani.",
+    "explanation": "Berani berlawanan dengan takut.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-baca-06-q12",
+    "skill_id": "ind-B-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Antonim dari \"ramai\" adalah ...",
+    "audio_text": "Antonim dari \"ramai\" adalah titik-titik",
+    "options": [
+      "ribut",
+      "bising",
+      "padat",
+      "sepi"
+    ],
+    "answer": "sepi",
+    "hint": "Lawan ramai.",
+    "explanation": "Ramai berlawanan dengan sepi.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-baca-06-q13",
+    "skill_id": "ind-B-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Sinonim dari \"kecil\" adalah ...",
+    "audio_text": "Sinonim dari \"kecil\" adalah titik-titik",
+    "options": [
+      "mungil",
+      "raksasa",
+      "sempit",
+      "tipis"
+    ],
+    "answer": "mungil",
+    "hint": "Cari kata yang artinya sama.",
+    "explanation": "Kecil dan mungil artinya sama.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-baca-06-q14",
+    "skill_id": "ind-B-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "match",
+    "prompt": "Jodohkan kata dengan lawan katanya!",
+    "audio_text": "Jodohkan kata dengan lawan katanya!",
+    "options": [
+      "murah=mahal",
+      "baru=lama",
+      "keras=lembut"
+    ],
+    "answer": "murah=mahal|baru=lama|keras=lembut",
+    "hint": "Lawan murah.",
+    "explanation": "murah=mahal, baru=lama, keras=lembut.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-baca-06-q15",
+    "skill_id": "ind-B-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Sinonim dari \"marah\" adalah ...",
+    "audio_text": "Sinonim dari \"marah\" adalah titik-titik",
+    "options": [
+      "ramah",
+      "tenang",
+      "berang",
+      "geli"
+    ],
+    "answer": "berang",
+    "hint": "Perasaan kesal.",
+    "explanation": "Marah dan berang artinya sama.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-baca-06-q16",
+    "skill_id": "ind-B-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "match",
+    "prompt": "Pasangkan kata dengan antonimnya!",
+    "audio_text": "Pasangkan kata dengan antonimnya!",
+    "options": [
+      "bersih=kotor",
+      "naik=turun",
+      "buka=tutup"
+    ],
+    "answer": "bersih=kotor|naik=turun|buka=tutup",
+    "hint": "Cari lawan katanya.",
+    "explanation": "Setiap pasangan berlawanan arti.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-baca-06-q17",
+    "skill_id": "ind-B-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Antonim dari \"kuat\" adalah ...",
+    "audio_text": "Antonim dari \"kuat\" adalah titik-titik",
+    "options": [
+      "lemah",
+      "kokoh",
+      "berat",
+      "keras"
+    ],
+    "answer": "lemah",
+    "hint": "Lawan kuat.",
+    "explanation": "Kuat berlawanan dengan lemah.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-baca-06-q18",
+    "skill_id": "ind-B-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Sinonim dari \"sedih\" adalah ...",
+    "audio_text": "Sinonim dari \"sedih\" adalah titik-titik",
+    "options": [
+      "senang",
+      "pilu",
+      "riang",
+      "tenang"
+    ],
+    "answer": "pilu",
+    "hint": "Perasaan tidak senang.",
+    "explanation": "Sedih dan pilu artinya sama.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-baca-06-q19",
+    "skill_id": "ind-B-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "order",
+    "prompt": "Susun menjadi kalimat dengan kata lawan.",
+    "audio_text": "Susun menjadi kalimat dengan kata lawan.",
+    "options": [
+      "pergi",
+      "ke",
+      "sekolah",
+      "pagi",
+      "dan",
+      "pulang",
+      "siang.",
+      "Kakak"
+    ],
+    "answer": "Kakak,pergi,ke,sekolah,pagi,dan,pulang,siang.",
+    "hint": "Pagi dan siang adalah lawan waktu.",
+    "explanation": "Kakak pergi ke sekolah pagi dan pulang siang.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-baca-06-q20",
+    "skill_id": "ind-B-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Kalimat yang memakai antonim adalah ...",
+    "audio_text": "Kalimat yang memakai antonim adalah titik-titik",
+    "options": [
+      "Sungai ini jernih dan bersih.",
+      "Sungai ini panjang dan lebar.",
+      "Sungai ini tenang dan damai.",
+      "Sungai ini dangkal di hulu tetapi dalam di hilir."
+    ],
+    "answer": "Sungai ini dangkal di hulu tetapi dalam di hilir.",
+    "hint": "Cari dua kata berlawanan.",
+    "explanation": "dangkal berlawanan dengan dalam.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-baca-06-q21",
+    "skill_id": "ind-B-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Kalimat yang memakai sinonim adalah ...",
+    "audio_text": "Kalimat yang memakai sinonim adalah titik-titik",
+    "options": [
+      "Rumah itu besar dan luas.",
+      "Rumah itu besar tetapi sempit.",
+      "Rumah itu tinggi dan rendah.",
+      "Rumah itu bersih tetapi kotor."
+    ],
+    "answer": "Rumah itu besar dan luas.",
+    "hint": "Cari dua kata yang mirip.",
+    "explanation": "besar dan luas hampir sama artinya.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-baca-06-q22",
+    "skill_id": "ind-B-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "match",
+    "prompt": "Pasangkan kata berikut dengan lawan katanya!",
+    "audio_text": "Pasangkan kata berikut dengan lawan katanya!",
+    "options": [
+      "siang=malam",
+      "terbit=terbenam",
+      "hidup=mati"
+    ],
+    "answer": "siang=malam|terbit=terbenam|hidup=mati",
+    "hint": "Lawan kata siang.",
+    "explanation": "siang=malam, terbit=terbenam, hidup=mati.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-baca-06-q23",
+    "skill_id": "ind-B-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Pasangan kata berikut yang BERLAWANAN arti adalah ...",
+    "audio_text": "Pasangan kata berikut yang BERLAWANAN arti adalah titik-titik",
+    "options": [
+      "besar - raksasa",
+      "rumah - kediaman",
+      "basah - kering",
+      "cepat - kilat"
+    ],
+    "answer": "basah - kering",
+    "hint": "Cari pasangan yang artinya bertentangan.",
+    "explanation": "basah berlawanan dengan kering.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-baca-06-q24",
+    "skill_id": "ind-B-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Pasangan kata berikut yang SAMA arti adalah ...",
+    "audio_text": "Pasangan kata berikut yang SAMA arti adalah titik-titik",
+    "options": [
+      "tebal - tipis",
+      "panas - dingin",
+      "awal - akhir",
+      "rumah - kediaman"
+    ],
+    "answer": "rumah - kediaman",
+    "hint": "Cari pasangan yang artinya sama.",
+    "explanation": "rumah dan kediaman bersinonim.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-baca-06-q25",
+    "skill_id": "ind-B-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Kata \"lambat\" berlawanan dengan ...",
+    "audio_text": "Kata \"lambat\" berlawanan dengan titik-titik",
+    "options": [
+      "cepat",
+      "pelan",
+      "santai",
+      "berat"
+    ],
+    "answer": "cepat",
+    "hint": "Kata yang menunjukkan kecepatan.",
+    "explanation": "Lambat berlawanan dengan cepat.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-B-baca-06-q26",
+    "skill_id": "ind-B-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Antonim dari \"gemuk\" adalah ...",
+    "audio_text": "Antonim dari \"gemuk\" adalah titik-titik",
+    "options": [
+      "kurus",
+      "gendut",
+      "tinggi",
+      "besar"
+    ],
+    "answer": "kurus",
+    "hint": "Lawan gemuk.",
+    "explanation": "Gemuk berlawanan dengan kurus.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-B-baca-06-q27",
+    "skill_id": "ind-B-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Kalimat \"Anak itu tidak malas, ia sangat rajin.\" menggunakan kata berlawanan, yaitu ...",
+    "audio_text": "Kalimat \"Anak itu tidak malas, ia sangat rajin.\" menggunakan kata berlawanan, yaitu titik-titik",
+    "options": [
+      "anak dan itu",
+      "sangat dan rajin",
+      "malas dan rajin",
+      "ia dan anak"
+    ],
+    "answer": "malas dan rajin",
+    "hint": "Cari dua kata yang artinya bertentangan.",
+    "explanation": "malas berlawanan dengan rajin.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-B-baca-06-q28",
+    "skill_id": "ind-B-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Kata \"sempit\" berlawanan dengan ...",
+    "audio_text": "Kata \"sempit\" berlawanan dengan titik-titik",
+    "options": [
+      "sesak",
+      "kecil",
+      "padat",
+      "luas"
+    ],
+    "answer": "luas",
+    "hint": "Lawan sempit.",
+    "explanation": "Sempit berlawanan dengan luas.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-B-baca-06-q29",
+    "skill_id": "ind-B-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "match",
+    "prompt": "Pasangkan tiga kata dengan lawan katanya!",
+    "audio_text": "Pasangkan tiga kata dengan lawan katanya!",
+    "options": [
+      "tebal=tipis",
+      "basah=kering",
+      "awal=akhir"
+    ],
+    "answer": "tebal=tipis|basah=kering|awal=akhir",
+    "hint": "Cari lawan katanya.",
+    "explanation": "Setiap pasangan berlawanan arti.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-B-baca-06-q30",
+    "skill_id": "ind-B-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Antonim dari \"gelap\" adalah ...",
+    "audio_text": "Antonim dari \"gelap\" adalah titik-titik",
+    "options": [
+      "kelam",
+      "terang",
+      "redup",
+      "hitam"
+    ],
+    "answer": "terang",
+    "hint": "Lawan kata gelap.",
+    "explanation": "Gelap berlawanan dengan terang.",
+    "difficulty": 3
+  }
+]

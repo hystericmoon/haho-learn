@@ -1,0 +1,140 @@
+{
+  "id": "ind-C-simak-02",
+  "cp_ref": "046/H/KR/2025:ind-C-menyimak",
+  "title": "Iklan Layanan Masyarakat: Gerakan Bersih Sungai",
+  "scene": "market",
+  "paragraphs": [
+    "Selamat pagi, warga Kampung Sungai Bening! Dengarkan iklan layanan masyarakat berikut ini. Iklan ini disiarkan oleh radio komunitas kampung kita.",
+    "Sungai adalah sumber air dan tempat hidup ikan. Namun, sampah yang dibuang sembarangan membuat air sungai keruh dan berbau. Ikan menjadi sulit hidup, dan saat hujan deras air mudah meluap karena aliran sungai tersumbat. Di beberapa tempat, sampah plastik bahkan menumpuk di tepi sungai dan sulit hancur selama bertahun-tahun.",
+    "Karena itu, Kelurahan Sungai Bening mengajak seluruh warga mengikuti Gerakan Bersih Sungai. Kegiatan ini diadakan hari Minggu pagi. Warga berkumpul di jembatan besar pada pukul tujuh. Setelah berkumpul, petugas membagi warga menjadi lima kelompok. Setiap kelompok akan membersihkan satu bagian tepi sungai. Setiap kelompok dipimpin oleh seorang ketua RT yang akan memberi arahan singkat sebelum bekerja.",
+    "Bawalah sarung tangan, karung bekas, dan topi. Anak-anak boleh ikut asalkan didampingi orang tua dan tidak turun ke air. Setelah selesai, semua warga akan menikmati teh hangat dan pisang rebus yang disediakan oleh ibu-ibu PKK. Sampah yang terkumpul akan dipilah menjadi plastik, kertas, dan sisa makanan. Plastik dan kertas diserahkan ke bank sampah, sedangkan sisa makanan dijadikan pupuk.",
+    "Ingat, menjaga sungai bukan hanya tugas petugas kebersihan. Menjaga sungai adalah tugas kita semua. Jangan menunggu orang lain! Mulailah dari diri sendiri dengan tidak membuang sampah ke sungai. Sungai yang bersih membuat air mengalir lancar, ikan kembali berenang, dan anak-anak dapat bermain di tepi sungai tanpa rasa takut.",
+    "Sungai bersih, kampung sehat! Sampai jumpa hari Minggu pagi di jembatan besar. Ayo, bergotong royong! Terima kasih, dan selamat pagi."
+  ],
+  "audio_text": "Iklan Layanan Masyarakat: Gerakan Bersih Sungai. Selamat pagi, warga Kampung Sungai Bening! Dengarkan iklan layanan masyarakat berikut ini. Iklan ini disiarkan oleh radio komunitas kampung kita. Sungai adalah sumber air dan tempat hidup ikan. Namun, sampah yang dibuang sembarangan membuat air sungai keruh dan berbau. Ikan menjadi sulit hidup, dan saat hujan deras air mudah meluap karena aliran sungai tersumbat. Di beberapa tempat, sampah plastik bahkan menumpuk di tepi sungai dan sulit hancur selama bertahun-tahun. Karena itu, Kelurahan Sungai Bening mengajak seluruh warga mengikuti Gerakan Bersih Sungai. Kegiatan ini diadakan hari Minggu pagi. Warga berkumpul di jembatan besar pada pukul tujuh. Setelah berkumpul, petugas membagi warga menjadi lima kelompok. Setiap kelompok akan membersihkan satu bagian tepi sungai. Setiap kelompok dipimpin oleh seorang ketua RT yang akan memberi arahan singkat sebelum bekerja. Bawalah sarung tangan, karung bekas, dan topi. Anak-anak boleh ikut asalkan didampingi orang tua dan tidak turun ke air. Setelah selesai, semua warga akan menikmati teh hangat dan pisang rebus yang disediakan oleh ibu-ibu PKK. Sampah yang terkumpul akan dipilah menjadi plastik, kertas, dan sisa makanan. Plastik dan kertas diserahkan ke bank sampah, sedangkan sisa makanan dijadikan pupuk. Ingat, menjaga sungai bukan hanya tugas petugas kebersihan. Menjaga sungai adalah tugas kita semua. Jangan menunggu orang lain! Mulailah dari diri sendiri dengan tidak membuang sampah ke sungai. Sungai yang bersih membuat air mengalir lancar, ikan kembali berenang, dan anak-anak dapat bermain di tepi sungai tanpa rasa takut. Sungai bersih, kampung sehat! Sampai jumpa hari Minggu pagi di jembatan besar. Ayo, bergotong royong! Terima kasih, dan selamat pagi.",
+  "vocabulary": [
+    {
+      "word": "Meluap",
+      "meaning": "Air naik dan tumpah melewati tepi."
+    },
+    {
+      "word": "Tersumbat",
+      "meaning": "Tertutup sehingga tidak dapat mengalir."
+    },
+    {
+      "word": "Didampingi",
+      "meaning": "Ditemani dan dijaga oleh orang lain."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ind-C-simak-02-q1",
+      "skill_id": "ind-C-simak-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-C-menyimak",
+      "type": "mcq",
+      "prompt": "Pada pukul berapa warga berkumpul di jembatan besar?",
+      "audio_text": "Pada pukul berapa warga berkumpul di jembatan besar?",
+      "options": [
+        "Pukul tujuh",
+        "Pukul enam",
+        "Pukul delapan",
+        "Pukul sembilan"
+      ],
+      "answer": "Pukul tujuh",
+      "hint": "Dengarkan bagian ketiga iklan.",
+      "explanation": "Warga berkumpul di jembatan besar pada pukul tujuh hari Minggu pagi.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-C-simak-02-q2",
+      "skill_id": "ind-C-simak-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-C-menyimak",
+      "type": "mcq",
+      "prompt": "Apa arti kata \"tersumbat\" dalam iklan ini?",
+      "audio_text": "Apa arti kata tersumbat dalam iklan ini?",
+      "options": [
+        "Mengalir sangat deras",
+        "Tertutup sehingga tidak dapat mengalir",
+        "Mengering",
+        "Berubah warna"
+      ],
+      "answer": "Tertutup sehingga tidak dapat mengalir",
+      "hint": "Dengarkan akibat sampah bagi aliran sungai.",
+      "explanation": "Aliran sungai yang tersumbat oleh sampah tidak bisa mengalir lancar.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-C-simak-02-q3",
+      "skill_id": "ind-C-simak-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-C-menyimak",
+      "type": "mcq",
+      "prompt": "Urutan kegiatan pada hari Minggu adalah ...",
+      "audio_text": "Urutan kegiatan pada hari Minggu adalah titik-titik",
+      "options": [
+        "Menikmati teh, berkumpul, dibagi kelompok, membersihkan sungai",
+        "Dibagi kelompok, menikmati teh, berkumpul, membersihkan sungai",
+        "Berkumpul, dibagi lima kelompok, membersihkan sungai, menikmati teh dan pisang rebus",
+        "Membersihkan sungai, berkumpul, menikmati teh, dibagi kelompok"
+      ],
+      "answer": "Berkumpul, dibagi lima kelompok, membersihkan sungai, menikmati teh dan pisang rebus",
+      "hint": "Dengarkan kata setelah berkumpul dan setelah selesai.",
+      "explanation": "Kegiatan dimulai dari berkumpul dan berakhir dengan menikmati hidangan.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-C-simak-02-q4",
+      "skill_id": "ind-C-simak-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-C-menyimak",
+      "type": "mcq",
+      "prompt": "Tujuan utama iklan layanan masyarakat ini adalah ...",
+      "audio_text": "Tujuan utama iklan layanan masyarakat ini adalah titik-titik",
+      "options": [
+        "Menjual sarung tangan dan karung",
+        "Mengumumkan jadwal pasar kampung",
+        "Mengajak warga berolahraga bersama",
+        "Mengajak warga ikut membersihkan sungai"
+      ],
+      "answer": "Mengajak warga ikut membersihkan sungai",
+      "hint": "Dengarkan kata ajakan seperti ayo dan jangan menunggu.",
+      "explanation": "Iklan ini tidak menjual barang. Isinya ajakan membersihkan sungai.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-C-simak-02-q5",
+      "skill_id": "ind-C-simak-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-C-menyimak",
+      "type": "mcq",
+      "prompt": "Ide pokok iklan ini adalah ...",
+      "audio_text": "Ide pokok iklan ini adalah titik-titik",
+      "options": [
+        "Menjaga sungai tetap bersih adalah tugas semua warga",
+        "Sungai hanya dibersihkan oleh petugas",
+        "Sampah plastik cepat hancur di sungai",
+        "Warga perlu membawa makanan sendiri"
+      ],
+      "answer": "Menjaga sungai tetap bersih adalah tugas semua warga",
+      "hint": "Cari kalimat yang diulang dan ditekankan di akhir iklan.",
+      "explanation": "Iklan menekankan bahwa menjaga sungai adalah tugas kita semua.",
+      "difficulty": 3
+    },
+    {
+      "id": "ind-C-simak-02-q6",
+      "skill_id": "ind-C-simak-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-C-menyimak",
+      "type": "mcq",
+      "prompt": "Slogan yang paling cocok untuk iklan ini adalah ...",
+      "audio_text": "Slogan yang paling cocok untuk iklan ini adalah titik-titik",
+      "options": [
+        "Hemat air, hemat uang!",
+        "Sungai bersih, kampung sehat!",
+        "Ayo, rajin belajar setiap hari!",
+        "Pilih makanan sehat, tubuh kuat!"
+      ],
+      "answer": "Sungai bersih, kampung sehat!",
+      "hint": "Slogan harus sesuai dengan tujuan dan isi iklan.",
+      "explanation": "Slogan yang tepat singkat, mudah diingat, dan sesuai isi iklan.",
+      "difficulty": 2
+    }
+  ],
+  "listen_only": true
+}

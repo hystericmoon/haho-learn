@@ -246,6 +246,7 @@ class CloudSyncRepository(
                         "avatarColor" to safeColor,
                         "totalStars" to safeStars,
                         "totalStickers" to safeStickers,
+                        "arabicEnabled" to child.arabicEnabled,
                         "updatedAt" to FieldValue.serverTimestamp()
                     )
                 ).await()
@@ -259,6 +260,7 @@ class CloudSyncRepository(
                         "avatarColor" to safeColor,
                         "totalStars" to safeStars,
                         "totalStickers" to safeStickers,
+                        "arabicEnabled" to child.arabicEnabled,
                         "createdAt" to FieldValue.serverTimestamp(),
                         "updatedAt" to FieldValue.serverTimestamp()
                     )

@@ -95,4 +95,24 @@ class PinSecurityTest {
         assertFalse(AnswerNormalizer.isEquivalent("abc", "abd"))
         assertEquals("1000", AnswerNormalizer.normalize("1.000"))
     }
+
+    @Test
+    fun `fractions and mixed numbers compare after collapsing spaces`() {
+        assertTrue(AnswerNormalizer.isEquivalent("1  1/8", "1 1/8"))
+        assertTrue(AnswerNormalizer.isEquivalent(" 2/7 ", "2/7"))
+        assertTrue(!AnswerNormalizer.isEquivalent("1/8", "1 1/8"))
+        assertTrue(!AnswerNormalizer.isEquivalent("2/7", "2/8"))
+        assertTrue(!AnswerNormalizer.isEquivalent("11/8", "1 1/8"))
+        assertTrue(AnswerNormalizer.isEquivalent("8200", "8.200"))
+        assertTrue(AnswerNormalizer.isEquivalent("2,5", "2,5"))
+    }
+
+    @Test
+    fun `extra keypad keys depend on the answer`() {
+        assertEquals(emptyList<String>(), AnswerNormalizer.extraKeysFor("8.200"))
+        assertEquals(listOf("/"), AnswerNormalizer.extraKeysFor("2/7"))
+        assertEquals(listOf("/", " "), AnswerNormalizer.extraKeysFor("1 1/8"))
+        assertEquals(listOf(","), AnswerNormalizer.extraKeysFor("2,5"))
+        assertEquals(listOf("-"), AnswerNormalizer.extraKeysFor("-3"))
+    }
 }

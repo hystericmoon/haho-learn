@@ -1,0 +1,827 @@
+[
+  {
+    "id": "mat-C-alj-02-q1",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Isilah titik-titik: 9 × ... = 90",
+    "audio_text": "Isilah titik-titik: 9 dikali berapa sama dengan 90",
+    "options": [
+      "81",
+      "100",
+      "45",
+      "10"
+    ],
+    "answer": "10",
+    "hint": "Gunakan operasi kebalikannya: perkalian dan pembagian saling berkebalikan.",
+    "explanation": "Bilangan yang hilang adalah 10. (90 ÷ 9 = 10)",
+    "difficulty": 1,
+    "check": {
+      "expr": "10",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q2",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Isilah titik-titik: 15 ÷ ... = 3",
+    "audio_text": "Isilah titik-titik: 15 dibagi berapa sama dengan 3",
+    "options": [
+      "8",
+      "20",
+      "12",
+      "5"
+    ],
+    "answer": "5",
+    "hint": "Gunakan operasi kebalikannya: perkalian dan pembagian saling berkebalikan.",
+    "explanation": "Bilangan yang hilang adalah 5. (15 ÷ 3 = 5)",
+    "difficulty": 1,
+    "check": {
+      "expr": "5",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q3",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "input",
+    "prompt": "Isilah titik-titik: ... × 9 = 63",
+    "audio_text": "Isilah titik-titik: berapa dikali 9 sama dengan 63",
+    "options": [],
+    "answer": "7",
+    "hint": "Gunakan operasi kebalikannya: perkalian dan pembagian saling berkebalikan.",
+    "explanation": "Bilangan yang hilang adalah 7. (63 ÷ 9 = 7)",
+    "difficulty": 1,
+    "check": {
+      "expr": "7",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q4",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Isilah titik-titik: 16 ÷ ... = 4",
+    "audio_text": "Isilah titik-titik: 16 dibagi berapa sama dengan 4",
+    "options": [
+      "20",
+      "4",
+      "8",
+      "12"
+    ],
+    "answer": "4",
+    "hint": "Gunakan operasi kebalikannya: perkalian dan pembagian saling berkebalikan.",
+    "explanation": "Bilangan yang hilang adalah 4. (16 ÷ 4 = 4)",
+    "difficulty": 1,
+    "check": {
+      "expr": "4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q5",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Isilah titik-titik: 10 × ... = 90",
+    "audio_text": "Isilah titik-titik: 10 dikali berapa sama dengan 90",
+    "options": [
+      "99",
+      "19",
+      "80",
+      "9"
+    ],
+    "answer": "9",
+    "hint": "Gunakan operasi kebalikannya: perkalian dan pembagian saling berkebalikan.",
+    "explanation": "Bilangan yang hilang adalah 9. (90 ÷ 10 = 9)",
+    "difficulty": 1,
+    "check": {
+      "expr": "9",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q6",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Isilah titik-titik: 5 × ... = 40",
+    "audio_text": "Isilah titik-titik: 5 dikali berapa sama dengan 40",
+    "options": [
+      "8",
+      "35",
+      "20",
+      "13"
+    ],
+    "answer": "8",
+    "hint": "Gunakan operasi kebalikannya: perkalian dan pembagian saling berkebalikan.",
+    "explanation": "Bilangan yang hilang adalah 8. (40 ÷ 5 = 8)",
+    "difficulty": 1,
+    "check": {
+      "expr": "8",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q7",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "input",
+    "prompt": "Isilah titik-titik: ... ÷ 5 = 14",
+    "audio_text": "Isilah titik-titik: berapa dibagi 5 sama dengan 14",
+    "options": [],
+    "answer": "70",
+    "hint": "Bilangan yang dibagi diperoleh dengan mengalikan hasil bagi dan pembagi.",
+    "explanation": "14 × 5 = 70.",
+    "difficulty": 1,
+    "check": {
+      "expr": "70",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q8",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "input",
+    "prompt": "Isilah titik-titik: ... ÷ 4 = 12",
+    "audio_text": "Isilah titik-titik: berapa dibagi 4 sama dengan 12",
+    "options": [],
+    "answer": "48",
+    "hint": "Bilangan yang dibagi diperoleh dengan mengalikan hasil bagi dan pembagi.",
+    "explanation": "12 × 4 = 48.",
+    "difficulty": 1,
+    "check": {
+      "expr": "48",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q9",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Isilah titik-titik: ... ÷ 8 = 10",
+    "audio_text": "Isilah titik-titik: berapa dibagi 8 sama dengan 10",
+    "options": [
+      "88",
+      "10",
+      "80",
+      "18"
+    ],
+    "answer": "80",
+    "hint": "Bilangan yang dibagi diperoleh dengan mengalikan hasil bagi dan pembagi.",
+    "explanation": "10 × 8 = 80.",
+    "difficulty": 1,
+    "check": {
+      "expr": "80",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q10",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "input",
+    "prompt": "Isilah titik-titik: ... ÷ 6 = 5",
+    "audio_text": "Isilah titik-titik: berapa dibagi 6 sama dengan 5",
+    "options": [],
+    "answer": "30",
+    "hint": "Bilangan yang dibagi diperoleh dengan mengalikan hasil bagi dan pembagi.",
+    "explanation": "5 × 6 = 30.",
+    "difficulty": 1,
+    "check": {
+      "expr": "30",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q11",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Isilah titik-titik: ... ÷ 9 = 13",
+    "audio_text": "Isilah titik-titik: berapa dibagi 9 sama dengan 13",
+    "options": [
+      "126",
+      "22",
+      "13",
+      "117"
+    ],
+    "answer": "117",
+    "hint": "Bilangan yang dibagi diperoleh dengan mengalikan hasil bagi dan pembagi.",
+    "explanation": "13 × 9 = 117.",
+    "difficulty": 1,
+    "check": {
+      "expr": "117",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q12",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "input",
+    "prompt": "Isilah titik-titik: 5 × ... + 3 = 63",
+    "audio_text": "Isilah titik-titik: 5 dikali berapa ditambah 3 sama dengan 63",
+    "options": [],
+    "answer": "12",
+    "hint": "Kurangi dulu dengan bilangan yang ditambahkan, lalu bagi.",
+    "explanation": "63 − 3 = 60. 60 ÷ 5 = 12.",
+    "difficulty": 2,
+    "check": {
+      "expr": "12",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q13",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Isilah titik-titik: 4 × ... + 10 = 38",
+    "audio_text": "Isilah titik-titik: 4 dikali berapa ditambah 10 sama dengan 38",
+    "options": [
+      "8",
+      "7",
+      "28",
+      "12"
+    ],
+    "answer": "7",
+    "hint": "Kurangi dulu dengan bilangan yang ditambahkan, lalu bagi.",
+    "explanation": "38 − 10 = 28. 28 ÷ 4 = 7.",
+    "difficulty": 2,
+    "check": {
+      "expr": "7",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q14",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Isilah titik-titik: 5 × ... + 5 = 55",
+    "audio_text": "Isilah titik-titik: 5 dikali berapa ditambah 5 sama dengan 55",
+    "options": [
+      "50",
+      "10",
+      "11",
+      "12"
+    ],
+    "answer": "10",
+    "hint": "Kurangi dulu dengan bilangan yang ditambahkan, lalu bagi.",
+    "explanation": "55 − 5 = 50. 50 ÷ 5 = 10.",
+    "difficulty": 2,
+    "check": {
+      "expr": "10",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q15",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "input",
+    "prompt": "Isilah titik-titik: 3 × ... + 20 = 50",
+    "audio_text": "Isilah titik-titik: 3 dikali berapa ditambah 20 sama dengan 50",
+    "options": [],
+    "answer": "10",
+    "hint": "Kurangi dulu dengan bilangan yang ditambahkan, lalu bagi.",
+    "explanation": "50 − 20 = 30. 30 ÷ 3 = 10.",
+    "difficulty": 2,
+    "check": {
+      "expr": "10",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q16",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Isilah titik-titik: 3 × ... + 5 = 17",
+    "audio_text": "Isilah titik-titik: 3 dikali berapa ditambah 5 sama dengan 17",
+    "options": [
+      "5",
+      "12",
+      "4",
+      "6"
+    ],
+    "answer": "4",
+    "hint": "Kurangi dulu dengan bilangan yang ditambahkan, lalu bagi.",
+    "explanation": "17 − 5 = 12. 12 ÷ 3 = 4.",
+    "difficulty": 2,
+    "check": {
+      "expr": "4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q17",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Isilah titik-titik: (... + 2) × 8 = 48",
+    "audio_text": "Isilah titik-titik: ( berapa ditambah 2) dikali 8 sama dengan 48",
+    "options": [
+      "8",
+      "4",
+      "46",
+      "6"
+    ],
+    "answer": "4",
+    "hint": "Bagi hasil dengan pengali dulu, lalu kurangi bilangan yang ditambahkan.",
+    "explanation": "48 ÷ 8 = 6. 6 − 2 = 4.",
+    "difficulty": 2,
+    "check": {
+      "expr": "4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q18",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "input",
+    "prompt": "Isilah titik-titik: (... + 5) × 5 = 75",
+    "audio_text": "Isilah titik-titik: ( berapa ditambah 5) dikali 5 sama dengan 75",
+    "options": [],
+    "answer": "10",
+    "hint": "Bagi hasil dengan pengali dulu, lalu kurangi bilangan yang ditambahkan.",
+    "explanation": "75 ÷ 5 = 15. 15 − 5 = 10.",
+    "difficulty": 2,
+    "check": {
+      "expr": "10",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q19",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Isilah titik-titik: (... + 4) × 7 = 126",
+    "audio_text": "Isilah titik-titik: ( berapa ditambah 4) dikali 7 sama dengan 126",
+    "options": [
+      "14",
+      "22",
+      "122",
+      "18"
+    ],
+    "answer": "14",
+    "hint": "Bagi hasil dengan pengali dulu, lalu kurangi bilangan yang ditambahkan.",
+    "explanation": "126 ÷ 7 = 18. 18 − 4 = 14.",
+    "difficulty": 2,
+    "check": {
+      "expr": "14",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q20",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Isilah titik-titik: (... + 5) × 4 = 32",
+    "audio_text": "Isilah titik-titik: ( berapa ditambah 5) dikali 4 sama dengan 32",
+    "options": [
+      "13",
+      "27",
+      "3",
+      "8"
+    ],
+    "answer": "3",
+    "hint": "Bagi hasil dengan pengali dulu, lalu kurangi bilangan yang ditambahkan.",
+    "explanation": "32 ÷ 4 = 8. 8 − 5 = 3.",
+    "difficulty": 2,
+    "check": {
+      "expr": "3",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q21",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "input",
+    "prompt": "Isilah titik-titik: (... + 9) × 7 = 105",
+    "audio_text": "Isilah titik-titik: ( berapa ditambah 9) dikali 7 sama dengan 105",
+    "options": [],
+    "answer": "6",
+    "hint": "Bagi hasil dengan pengali dulu, lalu kurangi bilangan yang ditambahkan.",
+    "explanation": "105 ÷ 7 = 15. 15 − 9 = 6.",
+    "difficulty": 2,
+    "check": {
+      "expr": "6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q22",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "input",
+    "prompt": "Pak Tani menanam padi dalam ... baris. Setiap baris ada 10 rumpun. Seluruhnya 110 rumpun. Banyak baris adalah ...",
+    "audio_text": "Pak Tani menanam padi dalam berapa baris. Setiap baris ada 10 rumpun. Seluruhnya 110 rumpun. Banyak baris adalah berapa",
+    "options": [],
+    "answer": "11",
+    "hint": "Bagi jumlah seluruhnya dengan isi tiap kelompok.",
+    "explanation": "110 ÷ 10 = 11.",
+    "difficulty": 2,
+    "check": {
+      "expr": "11",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q23",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "input",
+    "prompt": "Sebuah gedung memiliki ... lantai. Tiap lantai punya 10 ruangan. Seluruhnya ada 70 ruangan. Banyak lantai adalah ...",
+    "audio_text": "Sebuah gedung memiliki berapa lantai. Tiap lantai punya 10 ruangan. Seluruhnya ada 70 ruangan. Banyak lantai adalah berapa",
+    "options": [],
+    "answer": "7",
+    "hint": "Bagi jumlah seluruhnya dengan isi tiap kelompok.",
+    "explanation": "70 ÷ 10 = 7.",
+    "difficulty": 2,
+    "check": {
+      "expr": "7",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q24",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Pak Tani menanam padi dalam ... baris. Setiap baris ada 10 rumpun. Seluruhnya 120 rumpun. Banyak baris adalah ...",
+    "audio_text": "Pak Tani menanam padi dalam berapa baris. Setiap baris ada 10 rumpun. Seluruhnya 120 rumpun. Banyak baris adalah berapa",
+    "options": [
+      "110",
+      "12",
+      "10",
+      "60"
+    ],
+    "answer": "12",
+    "hint": "Bagi jumlah seluruhnya dengan isi tiap kelompok.",
+    "explanation": "120 ÷ 10 = 12.",
+    "difficulty": 2,
+    "check": {
+      "expr": "12",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q25",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Sebuah gedung memiliki ... lantai. Tiap lantai punya 6 ruangan. Seluruhnya ada 54 ruangan. Banyak lantai adalah ...",
+    "audio_text": "Sebuah gedung memiliki berapa lantai. Tiap lantai punya 6 ruangan. Seluruhnya ada 54 ruangan. Banyak lantai adalah berapa",
+    "options": [
+      "60",
+      "6",
+      "48",
+      "9"
+    ],
+    "answer": "9",
+    "hint": "Bagi jumlah seluruhnya dengan isi tiap kelompok.",
+    "explanation": "54 ÷ 6 = 9.",
+    "difficulty": 2,
+    "check": {
+      "expr": "9",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q26",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Pak Tani menanam padi dalam ... baris. Setiap baris ada 12 rumpun. Seluruhnya 108 rumpun. Banyak baris adalah ...",
+    "audio_text": "Pak Tani menanam padi dalam berapa baris. Setiap baris ada 12 rumpun. Seluruhnya 108 rumpun. Banyak baris adalah berapa",
+    "options": [
+      "96",
+      "120",
+      "12",
+      "9"
+    ],
+    "answer": "9",
+    "hint": "Bagi jumlah seluruhnya dengan isi tiap kelompok.",
+    "explanation": "108 ÷ 12 = 9.",
+    "difficulty": 2,
+    "check": {
+      "expr": "9",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q27",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "10 buku tulis harganya Rp50.000. Harga satu buku adalah ...",
+    "audio_text": "10 buku tulis harganya 50.000. rupiah Harga satu buku adalah berapa",
+    "options": [
+      "Rp5.000",
+      "Rp50.000",
+      "Rp500",
+      "Rp49.990"
+    ],
+    "answer": "Rp5.000",
+    "hint": "Bagi harga seluruhnya dengan banyak barang.",
+    "explanation": "Rp50.000 ÷ 10 = Rp5.000.",
+    "difficulty": 2,
+    "check": {
+      "expr": "50000//10",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q28",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "9 roti harganya Rp45.000. Harga satu roti adalah ...",
+    "audio_text": "9 roti harganya 45.000. rupiah Harga satu roti adalah berapa",
+    "options": [
+      "Rp500",
+      "Rp5.000",
+      "Rp44.991",
+      "Rp405.000"
+    ],
+    "answer": "Rp5.000",
+    "hint": "Bagi harga seluruhnya dengan banyak barang.",
+    "explanation": "Rp45.000 ÷ 9 = Rp5.000.",
+    "difficulty": 2,
+    "check": {
+      "expr": "45000//9",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q29",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "11 roti harganya Rp38.500. Harga satu roti adalah ...",
+    "audio_text": "11 roti harganya 38.500. rupiah Harga satu roti adalah berapa",
+    "options": [
+      "Rp350",
+      "Rp3.500",
+      "Rp423.500",
+      "Rp38.489"
+    ],
+    "answer": "Rp3.500",
+    "hint": "Bagi harga seluruhnya dengan banyak barang.",
+    "explanation": "Rp38.500 ÷ 11 = Rp3.500.",
+    "difficulty": 2,
+    "check": {
+      "expr": "38500//11",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q30",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "9 pensil warna harganya Rp112.500. Harga satu pensil adalah ...",
+    "audio_text": "9 pensil warna harganya 112.500. rupiah Harga satu pensil adalah berapa",
+    "options": [
+      "Rp1.012.500",
+      "Rp12.500",
+      "Rp125.000",
+      "Rp1.250"
+    ],
+    "answer": "Rp12.500",
+    "hint": "Bagi harga seluruhnya dengan banyak barang.",
+    "explanation": "Rp112.500 ÷ 9 = Rp12.500.",
+    "difficulty": 2,
+    "check": {
+      "expr": "112500//9",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q31",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Isilah titik-titik: ... × 12 = 432",
+    "audio_text": "Isilah titik-titik: berapa dikali 12 sama dengan 432",
+    "options": [
+      "420",
+      "26",
+      "46",
+      "36"
+    ],
+    "answer": "36",
+    "hint": "Bagi hasil perkalian dengan bilangan yang diketahui.",
+    "explanation": "432 ÷ 12 = 36.",
+    "difficulty": 3,
+    "check": {
+      "expr": "36",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q32",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Isilah titik-titik: ... × 24 = 1.176",
+    "audio_text": "Isilah titik-titik: berapa dikali 24 sama dengan 1.176",
+    "options": [
+      "39",
+      "59",
+      "490",
+      "49"
+    ],
+    "answer": "49",
+    "hint": "Bagi hasil perkalian dengan bilangan yang diketahui.",
+    "explanation": "1.176 ÷ 24 = 49.",
+    "difficulty": 3,
+    "check": {
+      "expr": "49",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q33",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Isilah titik-titik: ... × 36 = 2.340",
+    "audio_text": "Isilah titik-titik: berapa dikali 36 sama dengan 2.340",
+    "options": [
+      "55",
+      "65",
+      "2.304",
+      "650"
+    ],
+    "answer": "65",
+    "hint": "Bagi hasil perkalian dengan bilangan yang diketahui.",
+    "explanation": "2.340 ÷ 36 = 65.",
+    "difficulty": 3,
+    "check": {
+      "expr": "65",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q34",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Isilah titik-titik: ... × 45 = 3.105",
+    "audio_text": "Isilah titik-titik: berapa dikali 45 sama dengan 3.105",
+    "options": [
+      "59",
+      "3.060",
+      "690",
+      "69"
+    ],
+    "answer": "69",
+    "hint": "Bagi hasil perkalian dengan bilangan yang diketahui.",
+    "explanation": "3.105 ÷ 45 = 69.",
+    "difficulty": 3,
+    "check": {
+      "expr": "69",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q35",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Isilah titik-titik: ... × 12 = 408",
+    "audio_text": "Isilah titik-titik: berapa dikali 12 sama dengan 408",
+    "options": [
+      "340",
+      "34",
+      "24",
+      "396"
+    ],
+    "answer": "34",
+    "hint": "Bagi hasil perkalian dengan bilangan yang diketahui.",
+    "explanation": "408 ÷ 12 = 34.",
+    "difficulty": 3,
+    "check": {
+      "expr": "34",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q36",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Pak Tono membagikan beras kepada 7 keluarga. Tiap keluarga mendapat 25 kg dan tersisa 4 kg. Berapa kg beras yang dibagikan semula?",
+    "audio_text": "Pak Tono membagikan beras kepada 7 keluarga. Tiap keluarga mendapat 25 kg dan tersisa 4 kg. Berapa kg beras yang dibagikan semula?",
+    "options": [
+      "107",
+      "179",
+      "36",
+      "175"
+    ],
+    "answer": "179",
+    "hint": "Beras yang dibagi = banyak keluarga × bagian tiap keluarga, lalu tambah sisanya.",
+    "explanation": "7 × 25 = 175. 175 + 4 = 179.",
+    "difficulty": 3,
+    "check": {
+      "expr": "7*25+4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q37",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Pak Fajar membagikan beras kepada 10 keluarga. Tiap keluarga mendapat 20 kg dan tersisa 4 kg. Berapa kg beras yang dibagikan semula?",
+    "audio_text": "Pak Fajar membagikan beras kepada 10 keluarga. Tiap keluarga mendapat 20 kg dan tersisa 4 kg. Berapa kg beras yang dibagikan semula?",
+    "options": [
+      "34",
+      "204",
+      "196",
+      "90"
+    ],
+    "answer": "204",
+    "hint": "Beras yang dibagi = banyak keluarga × bagian tiap keluarga, lalu tambah sisanya.",
+    "explanation": "10 × 20 = 200. 200 + 4 = 204.",
+    "difficulty": 3,
+    "check": {
+      "expr": "10*20+4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q38",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "input",
+    "prompt": "Pak Ucok membagikan beras kepada 10 keluarga. Tiap keluarga mendapat 7 kg dan tersisa 2 kg. Berapa kg beras yang dibagikan semula?",
+    "audio_text": "Pak Ucok membagikan beras kepada 10 keluarga. Tiap keluarga mendapat 7 kg dan tersisa 2 kg. Berapa kg beras yang dibagikan semula?",
+    "options": [],
+    "answer": "72",
+    "hint": "Beras yang dibagi = banyak keluarga × bagian tiap keluarga, lalu tambah sisanya.",
+    "explanation": "10 × 7 = 70. 70 + 2 = 72.",
+    "difficulty": 3,
+    "check": {
+      "expr": "10*7+2",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q39",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Pak Daeng membagikan beras kepada 7 keluarga. Tiap keluarga mendapat 24 kg dan tersisa 2 kg. Berapa kg beras yang dibagikan semula?",
+    "audio_text": "Pak Daeng membagikan beras kepada 7 keluarga. Tiap keluarga mendapat 24 kg dan tersisa 2 kg. Berapa kg beras yang dibagikan semula?",
+    "options": [
+      "33",
+      "170",
+      "166",
+      "168"
+    ],
+    "answer": "170",
+    "hint": "Beras yang dibagi = banyak keluarga × bagian tiap keluarga, lalu tambah sisanya.",
+    "explanation": "7 × 24 = 168. 168 + 2 = 170.",
+    "difficulty": 3,
+    "check": {
+      "expr": "7*24+2",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-02-q40",
+    "skill_id": "mat-C-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Pak Eko membagikan beras kepada 10 keluarga. Tiap keluarga mendapat 24 kg dan tersisa 1 kg. Berapa kg beras yang dibagikan semula?",
+    "audio_text": "Pak Eko membagikan beras kepada 10 keluarga. Tiap keluarga mendapat 24 kg dan tersisa 1 kg. Berapa kg beras yang dibagikan semula?",
+    "options": [
+      "35",
+      "239",
+      "241",
+      "240"
+    ],
+    "answer": "241",
+    "hint": "Beras yang dibagi = banyak keluarga × bagian tiap keluarga, lalu tambah sisanya.",
+    "explanation": "10 × 24 = 240. 240 + 1 = 241.",
+    "difficulty": 3,
+    "check": {
+      "expr": "10*24+1",
+      "fmt": "int"
+    }
+  }
+]

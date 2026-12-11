@@ -1,0 +1,137 @@
+{
+  "id": "ind-B-baca-02",
+  "cp_ref": "046/H/KR/2025:ind-B-membaca",
+  "title": "Pipit dan Siput di Sawah",
+  "scene": "ricefield",
+  "paragraphs": [
+    "Di sawah dekat Tabanan, Bali, hidup seekor burung pipit bernama Cici. Ia sangat bangga pada sayapnya yang cepat. Setiap hari Cici mengejek Siput yang berjalan pelan di pematang. Pak Wayan, pemilik sawah, sering tersenyum melihat tingkah mereka.",
+    "\"Kamu terlalu lambat, Siput! Padi di ujung sawah itu tidak akan pernah kamu capai,\" ejek Cici. Padi yang menguning bergoyang tertiup angin, tetapi Cici tidak peduli dan terus tertawa. Siput tidak marah. Ia terus melangkah sedikit demi sedikit.",
+    "Suatu sore, hujan deras turun dan angin bertiup kencang. Sayap Cici basah dan berat sehingga ia tidak bisa terbang pulang. Siput mengajaknya berteduh di bawah daun talas yang lebar.",
+    "Cici malu karena telah mengejek. \"Maafkan aku, Siput,\" katanya pelan. Siput menjawab, \"Tidak apa-apa. Kita sama-sama punya kelebihan.\" Sejak hari itu, Cici tidak pernah mengejek lagi."
+  ],
+  "audio_text": "Pipit dan Siput di Sawah. Di sawah dekat Tabanan, Bali, hidup seekor burung pipit bernama Cici. Ia sangat bangga pada sayapnya yang cepat. Setiap hari Cici mengejek Siput yang berjalan pelan di pematang. Pak Wayan, pemilik sawah, sering tersenyum melihat tingkah mereka. Kamu terlalu lambat, Siput! Padi di ujung sawah itu tidak akan pernah kamu capai, ejek Cici. Padi yang menguning bergoyang tertiup angin, tetapi Cici tidak peduli dan terus tertawa. Siput tidak marah. Ia terus melangkah sedikit demi sedikit. Suatu sore, hujan deras turun dan angin bertiup kencang. Sayap Cici basah dan berat sehingga ia tidak bisa terbang pulang. Siput mengajaknya berteduh di bawah daun talas yang lebar. Cici malu karena telah mengejek. Maafkan aku, Siput, katanya pelan. Siput menjawab, Tidak apa-apa. Kita sama-sama punya kelebihan. Sejak hari itu, Cici tidak pernah mengejek lagi.",
+  "vocabulary": [
+    {
+      "word": "Pematang",
+      "meaning": "Jalan kecil berupa gundukan tanah di antara petak sawah."
+    },
+    {
+      "word": "Mengejek",
+      "meaning": "Mengolok-olok atau menertawakan orang lain."
+    },
+    {
+      "word": "Berteduh",
+      "meaning": "Berlindung dari hujan atau panas."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ind-B-baca-02-q1",
+      "skill_id": "ind-B-baca-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-B-membaca",
+      "type": "mcq",
+      "prompt": "Di mana cerita ini terjadi?",
+      "audio_text": "Di mana cerita ini terjadi?",
+      "options": [
+        "Di sawah dekat Tabanan, Bali",
+        "Di pasar di Bandung",
+        "Di pantai di Lombok",
+        "Di hutan di Kalimantan"
+      ],
+      "answer": "Di sawah dekat Tabanan, Bali",
+      "hint": "Baca paragraf pertama.",
+      "explanation": "Cerita dimulai di sawah dekat Tabanan, Bali.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-B-baca-02-q2",
+      "skill_id": "ind-B-baca-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-B-membaca",
+      "type": "mcq",
+      "prompt": "Apa arti kata \"mengejek\"?",
+      "audio_text": "Apa arti kata \"mengejek\"?",
+      "options": [
+        "Memuji dengan tulus",
+        "Mengolok-olok orang lain",
+        "Membantu dengan sabar",
+        "Mengajak bermain"
+      ],
+      "answer": "Mengolok-olok orang lain",
+      "hint": "Lihat Kamus Kecil.",
+      "explanation": "Mengejek berarti mengolok-olok.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-B-baca-02-q3",
+      "skill_id": "ind-B-baca-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-B-membaca",
+      "type": "mcq",
+      "prompt": "Apa yang terjadi setelah hujan deras turun?",
+      "audio_text": "Apa yang terjadi setelah hujan deras turun?",
+      "options": [
+        "Siput meminta maaf kepada Cici",
+        "Cici mengejek Siput lagi",
+        "Sayap Cici basah dan ia tidak bisa terbang pulang",
+        "Siput berlari lebih cepat dari Cici"
+      ],
+      "answer": "Sayap Cici basah dan ia tidak bisa terbang pulang",
+      "hint": "Baca paragraf ketiga.",
+      "explanation": "Sayap Cici basah sehingga ia tidak bisa terbang.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-B-baca-02-q4",
+      "skill_id": "ind-B-baca-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-B-membaca",
+      "type": "mcq",
+      "prompt": "Mengapa Cici merasa malu?",
+      "audio_text": "Mengapa Cici merasa malu?",
+      "options": [
+        "Sayapnya patah",
+        "Ia kalah berlomba dengan Siput",
+        "Ia tidak punya rumah",
+        "Ia sadar telah mengejek Siput yang menolongnya"
+      ],
+      "answer": "Ia sadar telah mengejek Siput yang menolongnya",
+      "hint": "Siput menolong Cici.",
+      "explanation": "Siput menolong Cici, padahal Cici sering mengejeknya.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-B-baca-02-q5",
+      "skill_id": "ind-B-baca-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-B-membaca",
+      "type": "mcq",
+      "prompt": "Pesan utama cerita ini adalah ...",
+      "audio_text": "Pesan utama cerita ini adalah titik-titik",
+      "options": [
+        "Tidak baik mengejek orang lain karena setiap makhluk punya kelebihan",
+        "Burung pipit terbang paling cepat",
+        "Siput suka hujan deras",
+        "Daun talas sangat lebar"
+      ],
+      "answer": "Tidak baik mengejek orang lain karena setiap makhluk punya kelebihan",
+      "hint": "Pikirkan pelajaran dari akhir cerita.",
+      "explanation": "Cerita menunjukkan bahwa kita tidak boleh mengejek.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-B-baca-02-q6",
+      "skill_id": "ind-B-baca-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-B-membaca",
+      "type": "mcq",
+      "prompt": "Sifat Siput yang patut ditiru adalah ...",
+      "audio_text": "Sifat Siput yang patut ditiru adalah titik-titik",
+      "options": [
+        "Suka membalas",
+        "Sabar dan mau memaafkan",
+        "Sombong",
+        "Cepat marah"
+      ],
+      "answer": "Sabar dan mau memaafkan",
+      "hint": "Lihat sikap Siput saat diejek dan saat menolong.",
+      "explanation": "Siput tidak marah dan menolong Cici.",
+      "difficulty": 1
+    }
+  ]
+}

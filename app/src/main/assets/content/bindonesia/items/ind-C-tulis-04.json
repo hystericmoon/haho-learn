@@ -1,0 +1,539 @@
+[
+  {
+    "id": "ind-C-tulis-04-q1",
+    "skill_id": "ind-C-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Majas pada \"Angin berbisik di telinga padi\" adalah ...",
+    "audio_text": "Majas pada Angin berbisik di telinga padi adalah titik-titik",
+    "options": [
+      "personifikasi",
+      "perumpamaan",
+      "hiperbola",
+      "repetisi"
+    ],
+    "answer": "personifikasi",
+    "hint": "Angin diberi perilaku manusia.",
+    "explanation": "Angin tidak berbisik seperti manusia, jadi ini personifikasi.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-04-q2",
+    "skill_id": "ind-C-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Majas pada \"Larinya bagai kijang\" adalah ...",
+    "audio_text": "Majas pada Larinya bagai kijang adalah titik-titik",
+    "options": [
+      "personifikasi",
+      "perumpamaan",
+      "hiperbola",
+      "repetisi"
+    ],
+    "answer": "perumpamaan",
+    "hint": "Ada kata pembanding bagai.",
+    "explanation": "Larinya dibandingkan dengan kijang memakai kata bagai.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-04-q3",
+    "skill_id": "ind-C-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Majas pada \"Senyumnya manis laksana madu\" adalah ...",
+    "audio_text": "Majas pada Senyumnya manis laksana madu adalah titik-titik",
+    "options": [
+      "personifikasi",
+      "hiperbola",
+      "perumpamaan",
+      "ironi"
+    ],
+    "answer": "perumpamaan",
+    "hint": "Cari kata pembanding.",
+    "explanation": "Laksana adalah kata pembanding.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-04-q4",
+    "skill_id": "ind-C-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Majas pada \"Sudah seribu kali kuingatkan adik\" adalah ...",
+    "audio_text": "Majas pada Sudah seribu kali kuingatkan adik adalah titik-titik",
+    "options": [
+      "personifikasi",
+      "perumpamaan",
+      "repetisi",
+      "hiperbola"
+    ],
+    "answer": "hiperbola",
+    "hint": "Cari angka yang dibesar-besarkan.",
+    "explanation": "Seribu kali berlebihan sehingga hiperbola.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-04-q5",
+    "skill_id": "ind-C-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kata pembanding yang dipakai dalam perumpamaan adalah ...",
+    "audio_text": "Kata pembanding yang dipakai dalam perumpamaan adalah titik-titik",
+    "options": [
+      "seperti",
+      "karena",
+      "agar",
+      "tetapi"
+    ],
+    "answer": "seperti",
+    "hint": "Kata ini bermakna sama dengan bagai.",
+    "explanation": "Seperti, bagai, laksana, dan bak adalah kata pembanding.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-C-tulis-04-q6",
+    "skill_id": "ind-C-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Benda yang diberi sifat manusia pada \"Bulan mengintip dari balik awan\" adalah ...",
+    "audio_text": "Benda yang diberi sifat manusia pada Bulan mengintip dari balik awan adalah titik-titik",
+    "options": [
+      "awan",
+      "bulan",
+      "mengintip",
+      "balik"
+    ],
+    "answer": "bulan",
+    "hint": "Siapa yang melakukan kegiatan manusia?",
+    "explanation": "Bulan diberi sifat manusia, yaitu mengintip.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-04-q7",
+    "skill_id": "ind-C-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat yang memakai personifikasi adalah ...",
+    "audio_text": "Kalimat yang memakai personifikasi adalah titik-titik",
+    "options": [
+      "Ombak laut sangat tinggi.",
+      "Ombak datang saat badai.",
+      "Ombak berkejaran menuju pantai.",
+      "Ombak menghantam pantai tadi pagi."
+    ],
+    "answer": "Ombak berkejaran menuju pantai.",
+    "hint": "Cari benda yang bertingkah seperti manusia.",
+    "explanation": "Ombak tidak berkejaran seperti manusia.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-04-q8",
+    "skill_id": "ind-C-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat yang memakai perumpamaan adalah ...",
+    "audio_text": "Kalimat yang memakai perumpamaan adalah titik-titik",
+    "options": [
+      "Ia setia kepada teman.",
+      "Ia menolong teman setiap hari.",
+      "Ia berlari menuju sekolah.",
+      "Ia setia bagai bayangan."
+    ],
+    "answer": "Ia setia bagai bayangan.",
+    "hint": "Cari kata bagai, seperti, atau laksana.",
+    "explanation": "Bagai membandingkan kesetiaan dengan bayangan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-04-q9",
+    "skill_id": "ind-C-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Arti ungkapan \"panjang tangan\" adalah ...",
+    "audio_text": "Arti ungkapan panjang tangan adalah titik-titik",
+    "options": [
+      "suka mencuri",
+      "suka menolong",
+      "tangannya panjang",
+      "suka menulis"
+    ],
+    "answer": "suka mencuri",
+    "hint": "Ungkapan ini bukan arti sebenarnya.",
+    "explanation": "Panjang tangan berarti suka mencuri.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-04-q10",
+    "skill_id": "ind-C-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Arti ungkapan \"besar kepala\" adalah ...",
+    "audio_text": "Arti ungkapan besar kepala adalah titik-titik",
+    "options": [
+      "kepalanya besar",
+      "sombong",
+      "pandai",
+      "pemalu"
+    ],
+    "answer": "sombong",
+    "hint": "Ungkapan ini menyindir sikap.",
+    "explanation": "Besar kepala berarti sombong.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-C-tulis-04-q11",
+    "skill_id": "ind-C-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Arti ungkapan \"banting tulang\" adalah ...",
+    "audio_text": "Arti ungkapan banting tulang adalah titik-titik",
+    "options": [
+      "mematahkan tulang",
+      "beristirahat",
+      "bekerja keras",
+      "bermain"
+    ],
+    "answer": "bekerja keras",
+    "hint": "Ungkapan ini tentang usaha.",
+    "explanation": "Banting tulang berarti bekerja keras.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-04-q12",
+    "skill_id": "ind-C-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Arti ungkapan \"naik daun\" adalah ...",
+    "audio_text": "Arti ungkapan naik daun adalah titik-titik",
+    "options": [
+      "memanjat pohon",
+      "menjadi lelah",
+      "menjadi miskin",
+      "menjadi terkenal"
+    ],
+    "answer": "menjadi terkenal",
+    "hint": "Ungkapan ini tentang nama baik.",
+    "explanation": "Naik daun berarti menjadi terkenal.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-04-q13",
+    "skill_id": "ind-C-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Arti ungkapan \"buah bibir\" adalah ...",
+    "audio_text": "Arti ungkapan buah bibir adalah titik-titik",
+    "options": [
+      "bahan pembicaraan",
+      "buah dari bibir",
+      "buah yang manis",
+      "kabar yang dirahasiakan"
+    ],
+    "answer": "bahan pembicaraan",
+    "hint": "Ungkapan ini tentang obrolan.",
+    "explanation": "Buah bibir berarti bahan pembicaraan orang.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-04-q14",
+    "skill_id": "ind-C-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Arti ungkapan \"kepala batu\" adalah ...",
+    "audio_text": "Arti ungkapan kepala batu adalah titik-titik",
+    "options": [
+      "kepala yang berat",
+      "keras kepala",
+      "pandai",
+      "penakut"
+    ],
+    "answer": "keras kepala",
+    "hint": "Ungkapan ini tentang sikap.",
+    "explanation": "Kepala batu berarti keras kepala.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-04-q15",
+    "skill_id": "ind-C-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan ungkapan dengan artinya!",
+    "audio_text": "Pasangkan ungkapan dengan artinya!",
+    "options": [
+      "banting tulang=bekerja keras",
+      "naik daun=menjadi terkenal",
+      "besar kepala=sombong"
+    ],
+    "answer": "banting tulang=bekerja keras|naik daun=menjadi terkenal|besar kepala=sombong",
+    "hint": "Ungkapan tidak berarti sebenarnya.",
+    "explanation": "Ketiganya adalah ungkapan kiasan.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-C-tulis-04-q16",
+    "skill_id": "ind-C-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan ungkapan kiasan dengan artinya!",
+    "audio_text": "Pasangkan ungkapan kiasan dengan artinya!",
+    "options": [
+      "kepala batu=keras kepala",
+      "panjang tangan=suka mencuri",
+      "buah bibir=bahan pembicaraan"
+    ],
+    "answer": "kepala batu=keras kepala|panjang tangan=suka mencuri|buah bibir=bahan pembicaraan",
+    "hint": "Pikirkan makna kiasannya.",
+    "explanation": "Ketiganya adalah ungkapan kiasan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-04-q17",
+    "skill_id": "ind-C-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan kalimat dengan majasnya!",
+    "audio_text": "Pasangkan kalimat dengan majasnya!",
+    "options": [
+      "Bulan tersenyum=personifikasi",
+      "Kuat bagai baja=perumpamaan",
+      "Uangnya segunung=hiperbola"
+    ],
+    "answer": "Bulan tersenyum=personifikasi|Kuat bagai baja=perumpamaan|Uangnya segunung=hiperbola",
+    "hint": "Cari ciri tiap majas.",
+    "explanation": "Bulan diberi sifat manusia, bagai adalah pembanding, segunung berlebihan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-04-q18",
+    "skill_id": "ind-C-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan majas dengan ciri-cirinya!",
+    "audio_text": "Pasangkan majas dengan ciri-cirinya!",
+    "options": [
+      "personifikasi=benda diberi sifat manusia",
+      "perumpamaan=memakai kata pembanding",
+      "hiperbola=dilebih-lebihkan"
+    ],
+    "answer": "personifikasi=benda diberi sifat manusia|perumpamaan=memakai kata pembanding|hiperbola=dilebih-lebihkan",
+    "hint": "Ingat ciri tiap majas.",
+    "explanation": "Ciri-ciri itu menandai tiap majas.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-04-q19",
+    "skill_id": "ind-C-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Majas yang memberi sifat manusia pada benda mati disebut ...",
+    "audio_text": "Majas yang memberi sifat manusia pada benda mati disebut titik-titik. Pilih: personifikasi, metafora, hiperbola, atau ironi.",
+    "options": [
+      "personifikasi",
+      "metafora",
+      "hiperbola",
+      "ironi"
+    ],
+    "answer": "personifikasi",
+    "hint": "Benda mati seolah-olah hidup.",
+    "explanation": "Itu adalah personifikasi.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-04-q20",
+    "skill_id": "ind-C-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "order",
+    "prompt": "Susun kalimat dengan kata pembanding yang tepat.",
+    "audio_text": "Susun kalimat dengan kata pembanding yang tepat. Susun kata-kata ini: Semangatnya, menyala, laksana, atau api.",
+    "options": [
+      "Semangatnya",
+      "menyala",
+      "laksana",
+      "api"
+    ],
+    "answer": "Semangatnya,menyala,laksana,api",
+    "hint": "Kata pembanding yang berhuruf awal l.",
+    "explanation": "Laksana adalah kata pembanding.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-C-tulis-04-q21",
+    "skill_id": "ind-C-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Majas yang melebih-lebihkan sesuatu disebut ...",
+    "audio_text": "Majas yang melebih-lebihkan sesuatu disebut titik-titik. Pilih: hiperbola, personifikasi, metafora, atau litotes.",
+    "options": [
+      "hiperbola",
+      "personifikasi",
+      "metafora",
+      "litotes"
+    ],
+    "answer": "hiperbola",
+    "hint": "Pikirkan kata berlebihan.",
+    "explanation": "Itu adalah hiperbola.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-04-q22",
+    "skill_id": "ind-C-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan ungkapan dengan artinya.",
+    "audio_text": "Pasangkan ungkapan dengan artinya. Pasangkan: naik daun dengan terkenal; panjang tangan dengan suka mencuri; besar kepala dengan sombong.",
+    "options": [
+      "naik daun=terkenal",
+      "panjang tangan=suka mencuri",
+      "besar kepala=sombong"
+    ],
+    "answer": "naik daun=terkenal|panjang tangan=suka mencuri|besar kepala=sombong",
+    "hint": "Ungkapan ini tentang nama baik.",
+    "explanation": "Naik daun berarti menjadi terkenal.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-04-q23",
+    "skill_id": "ind-C-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat personifikasi! Kata pertama diawali huruf kapital.",
+    "audio_text": "Susun kata menjadi kalimat personifikasi! Kata pertama diawali huruf kapital.",
+    "options": [
+      "balik",
+      "gunung",
+      "Matahari",
+      "mengintip",
+      "dari"
+    ],
+    "answer": "Matahari,mengintip,dari,balik,gunung",
+    "hint": "Benda mati yang bertingkah seperti manusia.",
+    "explanation": "Kalimat: Matahari mengintip dari balik gunung.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-04-q24",
+    "skill_id": "ind-C-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat perumpamaan! Kata pertama diawali huruf kapital.",
+    "audio_text": "Susun kata menjadi kalimat perumpamaan! Kata pertama diawali huruf kapital.",
+    "options": [
+      "unggun",
+      "Semangatnya",
+      "membara",
+      "bagai",
+      "api"
+    ],
+    "answer": "Semangatnya,membara,bagai,api,unggun",
+    "hint": "Kata bagai membandingkan dua hal.",
+    "explanation": "Kalimat: Semangatnya membara bagai api unggun.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-04-q25",
+    "skill_id": "ind-C-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat berikut yang BUKAN personifikasi adalah ...",
+    "audio_text": "Kalimat berikut yang BUKAN personifikasi adalah titik-titik",
+    "options": [
+      "Adik berlari menuju taman.",
+      "Bunga tersenyum menyambut pagi.",
+      "Hujan menari di atas genting.",
+      "Gunung memandang kami dari jauh."
+    ],
+    "answer": "Adik berlari menuju taman.",
+    "hint": "Cari yang kegiatannya memang biasa dilakukan pelakunya.",
+    "explanation": "Adik memang dapat berlari, jadi bukan personifikasi.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-C-tulis-04-q26",
+    "skill_id": "ind-C-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Majas hiperbola dipakai untuk ...",
+    "audio_text": "Majas hiperbola dipakai untuk titik-titik",
+    "options": [
+      "membandingkan dua hal",
+      "menekankan makna dengan melebih-lebihkan",
+      "memberi sifat manusia",
+      "mengulang kata"
+    ],
+    "answer": "menekankan makna dengan melebih-lebihkan",
+    "hint": "Ingat arti hiperbola.",
+    "explanation": "Hiperbola melebih-lebihkan makna.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-04-q27",
+    "skill_id": "ind-C-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat yang memakai hiperbola adalah ...",
+    "audio_text": "Kalimat yang memakai hiperbola adalah titik-titik",
+    "options": [
+      "Teriakannya terdengar dari ruang sebelah.",
+      "Teriakannya pelan.",
+      "Teriakannya terdengar sampai ke ujung dunia.",
+      "Dia berteriak kepada adik."
+    ],
+    "answer": "Teriakannya terdengar sampai ke ujung dunia.",
+    "hint": "Cari yang sangat berlebihan.",
+    "explanation": "Sampai ke ujung dunia berlebihan sehingga hiperbola.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-04-q28",
+    "skill_id": "ind-C-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Makna kalimat \"Pohon itu menari ditiup angin\" adalah ...",
+    "audio_text": "Makna kalimat Pohon itu menari ditiup angin adalah titik-titik",
+    "options": [
+      "Pohon dapat menari",
+      "Pohon mengajar murid",
+      "Angin menyanyi untuk pohon",
+      "Pohon bergoyang oleh angin"
+    ],
+    "answer": "Pohon bergoyang oleh angin",
+    "hint": "Pikirkan makna sebenarnya.",
+    "explanation": "Pohon tidak menari, hanya bergoyang.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-04-q29",
+    "skill_id": "ind-C-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Mengapa penulis memakai majas?",
+    "audio_text": "Mengapa penulis memakai majas?",
+    "options": [
+      "Agar tulisan lebih hidup dan indah",
+      "Agar tulisan lebih pendek",
+      "Agar tulisan tidak dipahami",
+      "Agar tulisan penuh kesalahan"
+    ],
+    "answer": "Agar tulisan lebih hidup dan indah",
+    "hint": "Pikirkan tujuan penulis.",
+    "explanation": "Majas membuat tulisan hidup dan menarik.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-04-q30",
+    "skill_id": "ind-C-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Pada \"Murid itu rajin bagai semut\", murid dibandingkan dengan ...",
+    "audio_text": "Pada Murid itu rajin bagai semut, murid dibandingkan dengan titik-titik",
+    "options": [
+      "rajin",
+      "semut",
+      "bagai",
+      "murid"
+    ],
+    "answer": "semut",
+    "hint": "Cari benda sesudah kata pembanding.",
+    "explanation": "Murid dibandingkan dengan semut.",
+    "difficulty": 3
+  }
+]

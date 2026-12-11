@@ -4,16 +4,25 @@
   "title": "Pagi Ramai di Pasar Kampung",
   "scene": "market",
   "paragraphs": [
-    "Minggu pagi yang cerah, Aisyah menemani Bunda berbelanja ke pasar tradisional dekat kampung.",
-    "Suasana pasar sudah ramai sejak pukul enam. Para pedagang menata buah mangga, sayur bayam, dan tempe segar dengan rapi di atas meja kayu.",
-    "Bunda membawa tas kain sendiri dari rumah agar tidak menambah sampah plastik. Penjual buah memuji kebiasaan baik itu sambil memberikan bonus dua buah pisang.",
-    "Aisyah ikut membantu menghitung total belanjaan dengan teliti sebelum pulang ke rumah."
+    "Minggu pagi yang cerah, Aisyah menemani Bunda berbelanja ke pasar tradisional dekat kampung. Mereka berjalan kaki melewati jalan kecil yang teduh oleh pohon kelapa.",
+    "Suasana pasar sudah ramai sejak pukul enam. Para pedagang menata buah mangga, sayur bayam, dan tempe segar dengan rapi di atas meja kayu. Bunda memilih bayam yang daunnya hijau segar, lalu menawar tempe yang masih hangat dengan sopan.",
+    "Bunda membawa tas kain sendiri dari rumah agar tidak menambah sampah plastik. Penjual buah memuji kebiasaan baik itu sambil memberikan bonus dua buah pisang. Aisyah mengucapkan terima kasih dengan senyum lebar.",
+    "Aisyah ikut membantu menghitung total belanjaan dengan teliti sebelum pulang ke rumah. Bunda tersenyum bangga, lalu mereka pulang sambil membawa tas kain yang penuh."
   ],
-  "audio_text": "Pagi Ramai di Pasar Kampung. Minggu pagi yang cerah, Aisyah menemani Bunda berbelanja ke pasar tradisional dekat kampung. Suasana pasar sudah ramai sejak pukul enam. Para pedagang menata buah mangga, sayur bayam, dan tempe segar dengan rapi. Bunda membawa tas kain sendiri dari rumah agar tidak menambah sampah plastik. Penjual buah memuji kebiasaan baik itu sambil memberikan bonus dua buah pisang. Aisyah ikut membantu menghitung total belanjaan dengan teliti sebelum pulang ke rumah.",
+  "audio_text": "Pagi Ramai di Pasar Kampung. Minggu pagi yang cerah, Aisyah menemani Bunda berbelanja ke pasar tradisional dekat kampung. Mereka berjalan kaki melewati jalan kecil yang teduh oleh pohon kelapa. Suasana pasar sudah ramai sejak pukul enam. Para pedagang menata buah mangga, sayur bayam, dan tempe segar dengan rapi di atas meja kayu. Bunda memilih bayam yang daunnya hijau segar, lalu menawar tempe yang masih hangat dengan sopan. Bunda membawa tas kain sendiri dari rumah agar tidak menambah sampah plastik. Penjual buah memuji kebiasaan baik itu sambil memberikan bonus dua buah pisang. Aisyah mengucapkan terima kasih dengan senyum lebar. Aisyah ikut membantu menghitung total belanjaan dengan teliti sebelum pulang ke rumah. Bunda tersenyum bangga, lalu mereka pulang sambil membawa tas kain yang penuh.",
   "vocabulary": [
-    { "word": "Tradisional", "meaning": "Bersifat turun-temurun dan menjadi kebiasaan masyarakat setempat." },
-    { "word": "Teliti", "meaning": "Sangat cermat dan berhati-hati saat memeriksa sesuatu." },
-    { "word": "Bonus", "meaning": "Tambahan hadiah di luar pembelian utama." }
+    {
+      "word": "Tradisional",
+      "meaning": "Bersifat turun-temurun dan menjadi kebiasaan masyarakat setempat."
+    },
+    {
+      "word": "Teliti",
+      "meaning": "Sangat cermat dan berhati-hati saat memeriksa sesuatu."
+    },
+    {
+      "word": "Bonus",
+      "meaning": "Tambahan hadiah di luar pembelian utama."
+    }
   ],
   "questions": [
     {
@@ -23,7 +32,12 @@
       "type": "mcq",
       "prompt": "Mengapa Bunda membawa tas kain sendiri dari rumah?",
       "audio_text": "Mengapa Bunda membawa tas kain sendiri dari rumah?",
-      "options": ["Agar tidak menambah sampah plastik", "Karena lupa membawa uang", "Supaya mendapat diskon besar", "Karena tas plastik sudah habis"],
+      "options": [
+        "Agar tidak menambah sampah plastik",
+        "Karena lupa membawa uang",
+        "Supaya mendapat diskon besar",
+        "Karena tas plastik sudah habis"
+      ],
       "answer": "Agar tidak menambah sampah plastik",
       "hint": "Baca kalimat pertama pada paragraf ketiga.",
       "explanation": "Bunda membawa tas kain sendiri agar tidak menambah sampah plastik di lingkungan.",
@@ -36,7 +50,12 @@
       "type": "mcq",
       "prompt": "Gagasan pokok dari bacaan di samping adalah ...",
       "audio_text": "Apa gagasan pokok dari bacaan Pagi Ramai di Pasar Kampung?",
-      "options": ["Pengalaman Aisyah menemani Bunda belanja ramah lingkungan di pasar", "Cara membuat kue dari buah pisang", "Daftar harga sayur di pasar kampung", "Jadwal buka pasar setiap hari Senin"],
+      "options": [
+        "Pengalaman Aisyah menemani Bunda belanja ramah lingkungan di pasar",
+        "Cara membuat kue dari buah pisang",
+        "Daftar harga sayur di pasar kampung",
+        "Jadwal buka pasar setiap hari Senin"
+      ],
       "answer": "Pengalaman Aisyah menemani Bunda belanja ramah lingkungan di pasar",
       "hint": "Pikirkan keseluruhan isi cerita dari awal sampai akhir.",
       "explanation": "Seluruh cerita mengisahkan pengalaman Aisyah dan Bunda berbelanja di pasar dengan membawa tas kain ramah lingkungan.",
@@ -49,7 +68,12 @@
       "type": "mcq",
       "prompt": "Apa arti kata \"teliti\" dalam kalimat terakhir?",
       "audio_text": "Apa arti kata teliti dalam kalimat terakhir?",
-      "options": ["Cermat dan berhati-hati", "Cepat dan tergesa-gesa", "Santai dan pelan", "Lupa dan bingung"],
+      "options": [
+        "Cermat dan berhati-hati",
+        "Cepat dan tergesa-gesa",
+        "Santai dan pelan",
+        "Lupa dan bingung"
+      ],
       "answer": "Cermat dan berhati-hati",
       "hint": "Cek kartu Kamus Kecil di bawah bacaan.",
       "explanation": "Teliti berarti sangat cermat dan berhati-hati saat memeriksa atau menghitung.",
@@ -62,10 +86,51 @@
       "type": "mcq",
       "prompt": "Sikap baik apa yang ditunjukkan Aisyah pada cerita tersebut?",
       "audio_text": "Sikap baik apa yang ditunjukkan Aisyah pada cerita tersebut?",
-      "options": ["Rajin membantu orang tua dan peduli lingkungan", "Berbelanja sendirian tanpa izin", "Memilih jajan manis sebanyak-banyaknya", "Pulang lebih dulu meninggalkan Bunda"],
+      "options": [
+        "Rajin membantu orang tua dan peduli lingkungan",
+        "Berbelanja sendirian tanpa izin",
+        "Memilih jajan manis sebanyak-banyaknya",
+        "Pulang lebih dulu meninggalkan Bunda"
+      ],
       "answer": "Rajin membantu orang tua dan peduli lingkungan",
       "hint": "Lihat peran Aisyah dari paragraf 1 sampai 4.",
       "explanation": "Aisyah menemani Bunda, ikut menjaga lingkungan dengan tas kain, dan membantu menghitung belanjaan.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-B-baca-01-q5",
+      "skill_id": "ind-B-baca-01-s1",
+      "cp_ref": "046/H/KR/2025:ind-B-membaca",
+      "type": "mcq",
+      "prompt": "Apa yang dilakukan Aisyah sebelum pulang ke rumah?",
+      "audio_text": "Apa yang dilakukan Aisyah sebelum pulang ke rumah?",
+      "options": [
+        "Membeli mangga lagi",
+        "Menghitung total belanjaan dengan teliti",
+        "Memberi bonus kepada penjual",
+        "Menata sayur di atas meja"
+      ],
+      "answer": "Menghitung total belanjaan dengan teliti",
+      "hint": "Baca paragraf terakhir.",
+      "explanation": "Aisyah membantu menghitung total belanjaan sebelum pulang.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-B-baca-01-q6",
+      "skill_id": "ind-B-baca-01-s1",
+      "cp_ref": "046/H/KR/2025:ind-B-membaca",
+      "type": "mcq",
+      "prompt": "Mengapa penjual buah memberi bonus dua buah pisang?",
+      "audio_text": "Mengapa penjual buah memberi bonus dua buah pisang?",
+      "options": [
+        "Karena pisangnya sudah busuk",
+        "Karena Aisyah menangis",
+        "Karena ia senang melihat kebiasaan baik Bunda",
+        "Karena Bunda membeli sangat banyak mangga"
+      ],
+      "answer": "Karena ia senang melihat kebiasaan baik Bunda",
+      "hint": "Baca kalimat tentang penjual buah.",
+      "explanation": "Penjual memuji kebiasaan Bunda lalu memberi bonus.",
       "difficulty": 2
     }
   ]

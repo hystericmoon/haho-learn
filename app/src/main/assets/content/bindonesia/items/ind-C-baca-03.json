@@ -1,0 +1,138 @@
+{
+  "id": "ind-C-baca-03",
+  "cp_ref": "046/H/KR/2025:ind-C-membaca",
+  "title": "Komodo, Kadal Terbesar di Dunia",
+  "scene": "beach",
+  "paragraphs": [
+    "Komodo adalah kadal terbesar di dunia. Hewan ini hidup secara alami hanya di Indonesia, tepatnya di Pulau Komodo, Pulau Rinca, beberapa pulau kecil di sekitarnya, dan sebagian pesisir Pulau Flores di Nusa Tenggara Timur. Karena itu, komodo sering disebut hewan khas Indonesia. Penduduk setempat menyebutnya ora.",
+    "Komodo dewasa dapat tumbuh hingga sekitar tiga meter. Tubuhnya kuat, kulitnya bersisik, dan ekornya panjang. Komodo mencium bau mangsa dengan lidahnya yang bercabang. Makanannya berupa rusa, babi hutan, dan bangkai hewan. Walaupun tubuhnya besar, komodo dapat berlari cepat dalam jarak yang pendek. Komodo juga pandai berenang dan dapat berpindah dari satu pulau ke pulau lain yang berdekatan.",
+    "Jumlah komodo di alam tidak banyak sehingga hewan ini dilindungi. Untuk menjaga tempat hidupnya, pemerintah menetapkan Taman Nasional Komodo pada tahun 1980. Pada tahun 1991, taman nasional itu diakui oleh UNESCO sebagai Warisan Dunia. Dengan demikian, menjaga taman nasional berarti menjaga rumah bagi komodo dan hewan lain.",
+    "Wisatawan boleh berkunjung ke taman nasional, tetapi harus ditemani pemandu yang disebut petugas taman. Pengunjung tidak boleh mendekati komodo dan tidak boleh membuang sampah sembarangan. Aturan itu dibuat agar komodo tetap aman dan pengunjung terhindar dari bahaya. Di sana, pengunjung dapat melihat komodo dari jarak aman sambil belajar tentang kehidupannya.",
+    "Dengan menjaga komodo dan tempat hidupnya, kita ikut menjaga kekayaan alam Indonesia untuk anak cucu kelak."
+  ],
+  "audio_text": "Komodo, Kadal Terbesar di Dunia. Komodo adalah kadal terbesar di dunia. Hewan ini hidup secara alami hanya di Indonesia, tepatnya di Pulau Komodo, Pulau Rinca, beberapa pulau kecil di sekitarnya, dan sebagian pesisir Pulau Flores di Nusa Tenggara Timur. Karena itu, komodo sering disebut hewan khas Indonesia. Penduduk setempat menyebutnya ora. Komodo dewasa dapat tumbuh hingga sekitar tiga meter. Tubuhnya kuat, kulitnya bersisik, dan ekornya panjang. Komodo mencium bau mangsa dengan lidahnya yang bercabang. Makanannya berupa rusa, babi hutan, dan bangkai hewan. Walaupun tubuhnya besar, komodo dapat berlari cepat dalam jarak yang pendek. Komodo juga pandai berenang dan dapat berpindah dari satu pulau ke pulau lain yang berdekatan. Jumlah komodo di alam tidak banyak sehingga hewan ini dilindungi. Untuk menjaga tempat hidupnya, pemerintah menetapkan Taman Nasional Komodo pada tahun 1980. Pada tahun 1991, taman nasional itu diakui oleh UNESCO sebagai Warisan Dunia. Dengan demikian, menjaga taman nasional berarti menjaga rumah bagi komodo dan hewan lain. Wisatawan boleh berkunjung ke taman nasional, tetapi harus ditemani pemandu yang disebut petugas taman. Pengunjung tidak boleh mendekati komodo dan tidak boleh membuang sampah sembarangan. Aturan itu dibuat agar komodo tetap aman dan pengunjung terhindar dari bahaya. Di sana, pengunjung dapat melihat komodo dari jarak aman sambil belajar tentang kehidupannya. Dengan menjaga komodo dan tempat hidupnya, kita ikut menjaga kekayaan alam Indonesia untuk anak cucu kelak.",
+  "vocabulary": [
+    {
+      "word": "Bangkai",
+      "meaning": "Tubuh hewan yang sudah mati."
+    },
+    {
+      "word": "Dilindungi",
+      "meaning": "Dijaga oleh aturan agar tidak diburu atau punah."
+    },
+    {
+      "word": "Pemandu",
+      "meaning": "Orang yang menemani dan menunjukkan jalan serta aturan kepada pengunjung."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ind-C-baca-03-q1",
+      "skill_id": "ind-C-baca-03-s1",
+      "cp_ref": "046/H/KR/2025:ind-C-membaca",
+      "type": "mcq",
+      "prompt": "Di mana komodo hidup secara alami?",
+      "audio_text": "Di mana komodo hidup secara alami?",
+      "options": [
+        "Di beberapa pulau di Nusa Tenggara Timur",
+        "Di hutan Pulau Kalimantan",
+        "Di pegunungan Papua",
+        "Di pantai Pulau Bali"
+      ],
+      "answer": "Di beberapa pulau di Nusa Tenggara Timur",
+      "hint": "Baca paragraf pertama.",
+      "explanation": "Komodo hidup di Pulau Komodo, Pulau Rinca, pulau kecil sekitarnya, dan sebagian pesisir Flores.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-C-baca-03-q2",
+      "skill_id": "ind-C-baca-03-s1",
+      "cp_ref": "046/H/KR/2025:ind-C-membaca",
+      "type": "mcq",
+      "prompt": "Apa arti kata \"dilindungi\" pada paragraf ketiga?",
+      "audio_text": "Apa arti kata dilindungi pada paragraf ketiga?",
+      "options": [
+        "Diberi makan setiap hari",
+        "Dijaga oleh aturan agar tidak diburu atau punah",
+        "Dipindahkan ke kebun binatang",
+        "Dijual kepada wisatawan"
+      ],
+      "answer": "Dijaga oleh aturan agar tidak diburu atau punah",
+      "hint": "Lihat alasan sebelum kata itu: jumlahnya tidak banyak.",
+      "explanation": "Hewan yang dilindungi tidak boleh diburu agar tidak punah.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-C-baca-03-q3",
+      "skill_id": "ind-C-baca-03-s1",
+      "cp_ref": "046/H/KR/2025:ind-C-membaca",
+      "type": "mcq",
+      "prompt": "Urutan peristiwa yang benar menurut teks adalah ...",
+      "audio_text": "Urutan peristiwa yang benar menurut teks adalah titik-titik",
+      "options": [
+        "Diakui UNESCO, lalu taman nasional ditetapkan",
+        "Komodo dilindungi, lalu pulau ditemukan",
+        "Taman Nasional Komodo ditetapkan, lalu diakui UNESCO",
+        "Wisatawan berkunjung, lalu komodo dilindungi"
+      ],
+      "answer": "Taman Nasional Komodo ditetapkan, lalu diakui UNESCO",
+      "hint": "Cari angka tahun pada paragraf ketiga.",
+      "explanation": "Taman nasional ditetapkan tahun 1980, lalu diakui UNESCO tahun 1991.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-C-baca-03-q4",
+      "skill_id": "ind-C-baca-03-s1",
+      "cp_ref": "046/H/KR/2025:ind-C-membaca",
+      "type": "mcq",
+      "prompt": "Mengapa pengunjung harus ditemani petugas taman?",
+      "audio_text": "Mengapa pengunjung harus ditemani petugas taman?",
+      "options": [
+        "Agar pengunjung mendapat potongan harga tiket",
+        "Agar komodo dapat dipotret dari dekat",
+        "Agar pengunjung boleh memberi makan komodo",
+        "Agar komodo dan pengunjung sama-sama aman"
+      ],
+      "answer": "Agar komodo dan pengunjung sama-sama aman",
+      "hint": "Baca kalimat terakhir paragraf keempat.",
+      "explanation": "Aturan dibuat agar komodo tetap aman dan pengunjung terhindar dari bahaya.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-C-baca-03-q5",
+      "skill_id": "ind-C-baca-03-s1",
+      "cp_ref": "046/H/KR/2025:ind-C-membaca",
+      "type": "mcq",
+      "prompt": "Ide pokok paragraf ketiga adalah ...",
+      "audio_text": "Ide pokok paragraf ketiga adalah titik-titik",
+      "options": [
+        "Komodo dilindungi dan tempat hidupnya dijaga",
+        "Komodo memakan rusa dan babi hutan",
+        "Komodo dapat berlari cepat",
+        "Wisatawan boleh berkunjung"
+      ],
+      "answer": "Komodo dilindungi dan tempat hidupnya dijaga",
+      "hint": "Cari kalimat yang paling umum, biasanya di awal paragraf.",
+      "explanation": "Kalimat lain pada paragraf itu menjelaskan cara menjaga komodo.",
+      "difficulty": 3
+    },
+    {
+      "id": "ind-C-baca-03-q6",
+      "skill_id": "ind-C-baca-03-s1",
+      "cp_ref": "046/H/KR/2025:ind-C-membaca",
+      "type": "mcq",
+      "prompt": "Sikap yang tepat bagi pengunjung Taman Nasional Komodo adalah ...",
+      "audio_text": "Sikap yang tepat bagi pengunjung Taman Nasional Komodo adalah titik-titik",
+      "options": [
+        "Memberi makan komodo dari dekat",
+        "Menaati aturan dan tidak mendekati komodo",
+        "Membawa pulang telur komodo",
+        "Membuang sampah di pantai"
+      ],
+      "answer": "Menaati aturan dan tidak mendekati komodo",
+      "hint": "Ingat aturan pada paragraf keempat.",
+      "explanation": "Pengunjung wajib menaati aturan agar komodo dan alam tetap terjaga.",
+      "difficulty": 2
+    }
+  ]
+}

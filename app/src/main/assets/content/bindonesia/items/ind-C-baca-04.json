@@ -1,0 +1,534 @@
+[
+  {
+    "id": "ind-C-baca-04-q1",
+    "skill_id": "ind-C-baca-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Ejaan yang benar untuk serapan dari bahasa Inggris \"activity\" adalah ...",
+    "audio_text": "Ejaan yang benar untuk serapan dari bahasa Inggris activity adalah titik-titik",
+    "options": [
+      "aktivitas",
+      "aktifitas",
+      "aktivites",
+      "aktipitas"
+    ],
+    "answer": "aktivitas",
+    "hint": "Huruf v dipertahankan.",
+    "explanation": "Ejaan baku yang benar adalah aktivitas.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-baca-04-q2",
+    "skill_id": "ind-C-baca-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Ejaan yang benar untuk serapan dari bahasa Inggris \"quality\" adalah ...",
+    "audio_text": "Ejaan yang benar untuk serapan dari bahasa Inggris quality adalah titik-titik",
+    "options": [
+      "kwalitas",
+      "kualitas",
+      "kualites",
+      "kuwalitas"
+    ],
+    "answer": "kualitas",
+    "hint": "Gabungan qu menjadi ku.",
+    "explanation": "Ejaan baku yang benar adalah kualitas.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-baca-04-q3",
+    "skill_id": "ind-C-baca-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Ejaan yang benar untuk serapan dari bahasa Inggris \"system\" adalah ...",
+    "audio_text": "Ejaan yang benar untuk serapan dari bahasa Inggris system adalah titik-titik",
+    "options": [
+      "sistim",
+      "sisten",
+      "sistem",
+      "cistem"
+    ],
+    "answer": "sistem",
+    "hint": "Akhiran tetap em.",
+    "explanation": "Ejaan baku yang benar adalah sistem.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-baca-04-q4",
+    "skill_id": "ind-C-baca-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Ejaan yang benar untuk serapan dari bahasa Inggris \"analysis\" adalah ...",
+    "audio_text": "Ejaan yang benar untuk serapan dari bahasa Inggris analysis adalah titik-titik",
+    "options": [
+      "analisa",
+      "analisys",
+      "analises",
+      "analisis"
+    ],
+    "answer": "analisis",
+    "hint": "Akhiran sis menjadi sis.",
+    "explanation": "Ejaan baku yang benar adalah analisis.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-baca-04-q5",
+    "skill_id": "ind-C-baca-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Ejaan yang benar untuk serapan dari bahasa Inggris \"practice\" adalah ...",
+    "audio_text": "Ejaan yang benar untuk serapan dari bahasa Inggris practice adalah titik-titik",
+    "options": [
+      "praktik",
+      "praktek",
+      "praktic",
+      "pratik"
+    ],
+    "answer": "praktik",
+    "hint": "Akhiran ice menjadi ik.",
+    "explanation": "Ejaan baku yang benar adalah praktik.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-C-baca-04-q6",
+    "skill_id": "ind-C-baca-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Ejaan yang benar untuk serapan dari bahasa Inggris \"risk\" adalah ...",
+    "audio_text": "Ejaan yang benar untuk serapan dari bahasa Inggris risk adalah titik-titik",
+    "options": [
+      "resiko",
+      "risiko",
+      "risico",
+      "risikko"
+    ],
+    "answer": "risiko",
+    "hint": "Awalan ri dipertahankan.",
+    "explanation": "Ejaan baku yang benar adalah risiko.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-baca-04-q7",
+    "skill_id": "ind-C-baca-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Ejaan yang benar untuk serapan dari bahasa Belanda \"apotheek\" adalah ...",
+    "audio_text": "Ejaan yang benar untuk serapan dari bahasa Belanda apotheek adalah titik-titik",
+    "options": [
+      "apotik",
+      "apotheek",
+      "apotek",
+      "apothek"
+    ],
+    "answer": "apotek",
+    "hint": "Huruf th menjadi t.",
+    "explanation": "Ejaan baku yang benar adalah apotek.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-baca-04-q8",
+    "skill_id": "ind-C-baca-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Ejaan yang benar untuk serapan dari bahasa Inggris \"object\" adalah ...",
+    "audio_text": "Ejaan yang benar untuk serapan dari bahasa Inggris object adalah titik-titik",
+    "options": [
+      "obyek",
+      "objeck",
+      "objekt",
+      "objek"
+    ],
+    "answer": "objek",
+    "hint": "Huruf j dipertahankan, akhiran ct menjadi k.",
+    "explanation": "Ejaan baku yang benar adalah objek.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-baca-04-q9",
+    "skill_id": "ind-C-baca-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Ejaan yang benar untuk serapan dari bahasa Inggris \"television\" adalah ...",
+    "audio_text": "Ejaan yang benar untuk serapan dari bahasa Inggris television adalah titik-titik",
+    "options": [
+      "televisi",
+      "telivisi",
+      "televisie",
+      "telefisi"
+    ],
+    "answer": "televisi",
+    "hint": "Akhiran sion menjadi si.",
+    "explanation": "Ejaan baku yang benar adalah televisi.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-baca-04-q10",
+    "skill_id": "ind-C-baca-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Ejaan yang benar untuk serapan dari bahasa Inggris \"technology\" adalah ...",
+    "audio_text": "Ejaan yang benar untuk serapan dari bahasa Inggris technology adalah titik-titik",
+    "options": [
+      "tehnologi",
+      "teknologi",
+      "technologi",
+      "teknologie"
+    ],
+    "answer": "teknologi",
+    "hint": "Huruf ch menjadi k, akhiran logy menjadi logi.",
+    "explanation": "Ejaan baku yang benar adalah teknologi.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-C-baca-04-q11",
+    "skill_id": "ind-C-baca-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Ejaan yang benar untuk serapan dari bahasa Inggris \"standard\" adalah ...",
+    "audio_text": "Ejaan yang benar untuk serapan dari bahasa Inggris standard adalah titik-titik",
+    "options": [
+      "standard",
+      "setandar",
+      "standar",
+      "setandart"
+    ],
+    "answer": "standar",
+    "hint": "Huruf d di akhir dihilangkan.",
+    "explanation": "Ejaan baku yang benar adalah standar.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-baca-04-q12",
+    "skill_id": "ind-C-baca-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Ejaan baku untuk kata dari bahasa Arab yang berarti \"kebolehan\" adalah ...",
+    "audio_text": "Ejaan baku untuk kata dari bahasa Arab yang berarti kebolehan adalah titik-titik",
+    "options": [
+      "ijin",
+      "ijzin",
+      "isin",
+      "izin"
+    ],
+    "answer": "izin",
+    "hint": "Huruf z dipertahankan.",
+    "explanation": "Ejaan baku yang benar adalah izin.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-baca-04-q13",
+    "skill_id": "ind-C-baca-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Ejaan yang benar untuk serapan dari bahasa Belanda \"kantoor\" adalah ...",
+    "audio_text": "Ejaan yang benar untuk serapan dari bahasa Belanda kantoor adalah titik-titik",
+    "options": [
+      "kantor",
+      "kantoor",
+      "kanthor",
+      "kanthoor"
+    ],
+    "answer": "kantor",
+    "hint": "Huruf oo menjadi o.",
+    "explanation": "Ejaan baku yang benar adalah kantor.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-baca-04-q14",
+    "skill_id": "ind-C-baca-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Ejaan yang benar untuk serapan dari bahasa Inggris \"energy\" adalah ...",
+    "audio_text": "Ejaan yang benar untuk serapan dari bahasa Inggris energy adalah titik-titik",
+    "options": [
+      "enerji",
+      "energi",
+      "energie",
+      "enerhi"
+    ],
+    "answer": "energi",
+    "hint": "Akhiran gy menjadi gi.",
+    "explanation": "Ejaan baku yang benar adalah energi.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-baca-04-q15",
+    "skill_id": "ind-C-baca-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Ejaan yang benar untuk serapan dari bahasa Inggris \"hypothesis\" adalah ...",
+    "audio_text": "Ejaan yang benar untuk serapan dari bahasa Yunani dan Inggris hypothesis adalah titik-titik",
+    "options": [
+      "hipotesa",
+      "hypotesis",
+      "hipotesis",
+      "hipotesys"
+    ],
+    "answer": "hipotesis",
+    "hint": "Huruf y menjadi i.",
+    "explanation": "Ejaan baku yang benar adalah hipotesis.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-C-baca-04-q16",
+    "skill_id": "ind-C-baca-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Ejaan yang benar untuk serapan dari bahasa Inggris \"atmosphere\" adalah ...",
+    "audio_text": "Ejaan yang benar untuk serapan dari bahasa Inggris atmosphere adalah titik-titik",
+    "options": [
+      "atmosfir",
+      "atmosfere",
+      "atmosphir",
+      "atmosfer"
+    ],
+    "answer": "atmosfer",
+    "hint": "Huruf ph menjadi f.",
+    "explanation": "Ejaan baku yang benar adalah atmosfer.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-baca-04-q17",
+    "skill_id": "ind-C-baca-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Kata \"sepatu\" berasal dari bahasa ...",
+    "audio_text": "Kata sepatu berasal dari bahasa titik-titik",
+    "options": [
+      "Portugis",
+      "Belanda",
+      "Inggris",
+      "Arab"
+    ],
+    "answer": "Portugis",
+    "hint": "Sepatu berasal dari kata sapato.",
+    "explanation": "Sepatu diserap dari bahasa Portugis.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-baca-04-q18",
+    "skill_id": "ind-C-baca-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Kata \"handuk\" berasal dari bahasa ...",
+    "audio_text": "Kata handuk berasal dari bahasa titik-titik",
+    "options": [
+      "Portugis",
+      "Belanda",
+      "Inggris",
+      "Tionghoa"
+    ],
+    "answer": "Belanda",
+    "hint": "Asal katanya handdoek.",
+    "explanation": "Handuk diserap dari bahasa Belanda.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-baca-04-q19",
+    "skill_id": "ind-C-baca-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Kata \"bendera\" berasal dari bahasa ...",
+    "audio_text": "Kata bendera berasal dari bahasa titik-titik",
+    "options": [
+      "Persia",
+      "Belanda",
+      "Portugis",
+      "Inggris"
+    ],
+    "answer": "Portugis",
+    "hint": "Asal katanya bandeira.",
+    "explanation": "Bendera diserap dari bahasa Portugis.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-baca-04-q20",
+    "skill_id": "ind-C-baca-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Kata \"pasar\" berasal dari bahasa ...",
+    "audio_text": "Kata pasar berasal dari bahasa titik-titik",
+    "options": [
+      "Inggris",
+      "Belanda",
+      "Portugis",
+      "Persia"
+    ],
+    "answer": "Persia",
+    "hint": "Asal katanya bazar.",
+    "explanation": "Pasar diserap dari bahasa Persia.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-C-baca-04-q21",
+    "skill_id": "ind-C-baca-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Kata \"bakso\" berasal dari bahasa ...",
+    "audio_text": "Kata bakso berasal dari bahasa titik-titik",
+    "options": [
+      "Tionghoa",
+      "Belanda",
+      "Portugis",
+      "Inggris"
+    ],
+    "answer": "Tionghoa",
+    "hint": "Makanan ini bernama dari bahasa Hokkien.",
+    "explanation": "Bakso diserap dari bahasa Tionghoa (Hokkien).",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-baca-04-q22",
+    "skill_id": "ind-C-baca-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Kata \"jendela\" berasal dari bahasa ...",
+    "audio_text": "Kata jendela berasal dari bahasa titik-titik",
+    "options": [
+      "Belanda",
+      "Portugis",
+      "Persia",
+      "Inggris"
+    ],
+    "answer": "Portugis",
+    "hint": "Asal katanya janela.",
+    "explanation": "Jendela diserap dari bahasa Portugis.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-baca-04-q23",
+    "skill_id": "ind-C-baca-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "match",
+    "prompt": "Pasangkan kata serapan dengan bahasa asalnya!",
+    "audio_text": "Pasangkan kata serapan dengan bahasa asalnya!",
+    "options": [
+      "sepatu=Portugis",
+      "kantor=Belanda",
+      "komputer=Inggris"
+    ],
+    "answer": "sepatu=Portugis|kantor=Belanda|komputer=Inggris",
+    "hint": "Ingat asal tiap kata.",
+    "explanation": "Sepatu dari Portugis, kantor dari Belanda, komputer dari Inggris.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-baca-04-q24",
+    "skill_id": "ind-C-baca-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "match",
+    "prompt": "Pasangkan kata serapan dengan asalnya!",
+    "audio_text": "Pasangkan kata serapan dengan asalnya!",
+    "options": [
+      "lumpia=Tionghoa",
+      "jendela=Portugis",
+      "apotek=Belanda"
+    ],
+    "answer": "lumpia=Tionghoa|jendela=Portugis|apotek=Belanda",
+    "hint": "Lumpia sering disebut makanan Tionghoa.",
+    "explanation": "Lumpia dari Tionghoa, jendela dari Portugis, apotek dari Belanda.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-baca-04-q25",
+    "skill_id": "ind-C-baca-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "match",
+    "prompt": "Pasangkan bentuk tidak baku dengan bentuk bakunya!",
+    "audio_text": "Pasangkan bentuk tidak baku dengan bentuk bakunya!",
+    "options": [
+      "aktifitas=aktivitas",
+      "resiko=risiko",
+      "analisa=analisis"
+    ],
+    "answer": "aktifitas=aktivitas|resiko=risiko|analisa=analisis",
+    "hint": "Periksa huruf v, r, dan akhiran.",
+    "explanation": "Bentuk baku: aktivitas, risiko, analisis.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-C-baca-04-q26",
+    "skill_id": "ind-C-baca-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "match",
+    "prompt": "Pasangkan ejaan salah dengan ejaan benar!",
+    "audio_text": "Pasangkan ejaan salah dengan ejaan benar!",
+    "options": [
+      "apotik=apotek",
+      "praktek=praktik",
+      "sistim=sistem"
+    ],
+    "answer": "apotik=apotek|praktek=praktik|sistim=sistem",
+    "hint": "Periksa huruf akhir tiap kata.",
+    "explanation": "Bentuk baku: apotek, praktik, sistem.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-baca-04-q27",
+    "skill_id": "ind-C-baca-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "match",
+    "prompt": "Pasangkan kata tidak baku dengan bentuk bakunya.",
+    "audio_text": "Pasangkan kata tidak baku dengan bentuk bakunya. Pasangkan: kwalitas dengan kualitas; kwitansi dengan kuitansi; kwartal dengan kuartal.",
+    "options": [
+      "kwalitas=kualitas",
+      "kwitansi=kuitansi",
+      "kwartal=kuartal"
+    ],
+    "answer": "kwalitas=kualitas|kwitansi=kuitansi|kwartal=kuartal",
+    "hint": "Gabungan qu menjadi ku.",
+    "explanation": "Ejaan baku: kualitas.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-baca-04-q28",
+    "skill_id": "ind-C-baca-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "match",
+    "prompt": "Pasangkan kata tidak baku dengan bentuk bakunya.",
+    "audio_text": "Pasangkan kata tidak baku dengan bentuk bakunya. Pasangkan: ijin dengan izin; analisa dengan analisis; apotik dengan apotek.",
+    "options": [
+      "ijin=izin",
+      "analisa=analisis",
+      "apotik=apotek"
+    ],
+    "answer": "ijin=izin|analisa=analisis|apotik=apotek",
+    "hint": "Huruf j menjadi z.",
+    "explanation": "Ejaan baku: izin.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-baca-04-q29",
+    "skill_id": "ind-C-baca-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "match",
+    "prompt": "Pasangkan kata tidak baku dengan bentuk bakunya.",
+    "audio_text": "Pasangkan kata tidak baku dengan bentuk bakunya. Pasangkan: obyek dengan objek; subyek dengan subjek; projek dengan proyek.",
+    "options": [
+      "obyek=objek",
+      "subyek=subjek",
+      "projek=proyek"
+    ],
+    "answer": "obyek=objek|subyek=subjek|projek=proyek",
+    "hint": "Huruf y diganti j.",
+    "explanation": "Ejaan baku: objek.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-baca-04-q30",
+    "skill_id": "ind-C-baca-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "match",
+    "prompt": "Pasangkan kata tidak baku dengan bentuk bakunya.",
+    "audio_text": "Pasangkan kata tidak baku dengan bentuk bakunya. Pasangkan: nasehat dengan nasihat; hakekat dengan hakikat; kongkrit dengan konkret.",
+    "options": [
+      "nasehat=nasihat",
+      "hakekat=hakikat",
+      "kongkrit=konkret"
+    ],
+    "answer": "nasehat=nasihat|hakekat=hakikat|kongkrit=konkret",
+    "hint": "Huruf e diganti i.",
+    "explanation": "Ejaan baku: nasihat.",
+    "difficulty": 3
+  }
+]

@@ -58,7 +58,7 @@ class CurriculumUnitTest {
     }
 
     @Test
-    fun `all 7 subjects parse cleanly with Moshi, audio_text, and official CP traceability`() {
+    fun `all core subjects parse cleanly with Moshi, audio_text, and official CP traceability`() {
         val moshi = Moshi.Builder().build()
         val faseAdapter = moshi.adapter(FaseCurriculum::class.java)
         val itemsAdapter = moshi.adapter<List<PracticeItem>>(
@@ -180,11 +180,13 @@ class CurriculumUnitTest {
             }
         }
 
-        assertEquals(56, totalTopics)
-        assertEquals(43, totalDrills)
-        assertEquals(4, totalReadings)
-        assertEquals(3, totalScenarios)
-        assertEquals(6, totalCreates)
+        assertTrue("topics >= 56, got $totalTopics", totalTopics >= 56)
+        assertTrue("drills >= 43, got $totalDrills", totalDrills >= 43)
+        assertTrue("readings >= 4, got $totalReadings", totalReadings >= 4)
+        assertTrue("scenarios >= 3, got $totalScenarios", totalScenarios >= 3)
+        assertTrue("creates >= 6, got $totalCreates", totalCreates >= 6)
+        assertTrue("barab subject dir must exist", File(contentRoot, "barab").isDirectory)
+        assertTrue("every subject dir is covered or barab", contentRoot.listFiles()!!.filter { it.isDirectory }.map { it.name }.toSet().containsAll(subjectFases.keys + "barab"))
     }
 
     @Test
@@ -280,18 +282,25 @@ class CurriculumUnitTest {
                         }
                     }
 
-                    if (topic.id != "mat-A-geo-01") {
+                    val hasRuntimeGenerator = run1.any { it.id.startsWith("dyn-") }
+                    if (hasRuntimeGenerator) {
                         assertFalse(
                             "Dynamic prompts should vary across runs for ${topic.id}",
                             run1.map { it.prompt } == run2.map { it.prompt }
                         )
                         proceduralTopicsVerified++
+                    } else if (topic.id != "mat-A-geo-01") {
+                        // Bundled-only topic: big bank, 10 per session, no repeated prompts.
+                        assertTrue("Bundled-only ${topic.id} needs >= 30 items, has ${bundled.size}", bundled.size >= 30)
+                        assertEquals("Session size for ${topic.id}", 10, run1.size)
+                        assertEquals("Session size for ${topic.id}", 10, run2.size)
+                        assertEquals("Duplicate prompts in ${topic.id}", bundled.size, bundled.map { it.prompt }.distinct().size)
                     }
                 }
             }
         }
 
-        assertEquals(20, proceduralTopicsVerified)
+        assertTrue("Expected >= 20 procedural topics, got $proceduralTopicsVerified", proceduralTopicsVerified >= 20)
     }
 
     @Test
@@ -346,10 +355,23 @@ class CurriculumUnitTest {
                                         assertEquals(item.options.toSet(), item.answer.split("|").map { it.trim() }.toSet())
                                     }
                                 }
+                                if (bundled.size > 10 && r1.all { !it.id.startsWith("dyn-") }) {
+                                    assertEquals("Session size for ${topic.id}", 10, r1.size)
+                                }
                                 verifiedDrillTopics++
                             }
                             "read" -> {
                                 val base = readingAdapter.fromJson(File(subjectDir, topic.itemsFile).readText())!!
+                                if (base.listenOnly) {
+                                    // Listening lessons stay curated: never replaced by a procedural story.
+                                    val kept = com.example.data.DynamicQuestionEngine.prepareReadingLesson(
+                                        subject, base, forceProcedural = true, random = kotlin.random.Random(7)
+                                    )
+                                    assertEquals(base.paragraphs, kept.paragraphs)
+                                    assertEquals(base.questions.size, kept.questions.size)
+                                    verifiedReadingTopics++
+                                    continue
+                                }
                                 val p1 = com.example.data.DynamicQuestionEngine.prepareReadingLesson(
                                     subject, base, forceProcedural = true, random = kotlin.random.Random(7)
                                 )
@@ -368,8 +390,42 @@ class CurriculumUnitTest {
             }
         }
 
-        assertEquals(22, verifiedDrillTopics)
-        assertEquals(4, verifiedReadingTopics)
+        assertTrue("Expected >= 22 drill topics, got $verifiedDrillTopics", verifiedDrillTopics >= 22)
+        assertTrue("Expected >= 4 reading topics, got $verifiedReadingTopics", verifiedReadingTopics >= 4)
+    }
+
+    @Test
+    fun `PracticeItem ignores check field and ReadingLesson parses listen_only`() {
+        val moshi = Moshi.Builder().build()
+        val item = moshi.adapter(PracticeItem::class.java).fromJson(
+            """{"id":"x-q1","skill_id":"x-s1","cp_ref":"046/H/KR/2025:x","type":"input","prompt":"2+3=?","audio_text":"Dua tambah tiga","options":[],"answer":"5","hint":"h","explanation":"e","difficulty":1,"check":{"expr":"2+3","fmt":"int"}}"""
+        )!!
+        assertEquals("5", item.answer)
+        assertEquals("2+3", item.check?.get("expr"))
+        val lesson = moshi.adapter(ReadingLesson::class.java).fromJson(
+            """{"id":"l1","cp_ref":"c","title":"T","scene":"yard","paragraphs":["a"],"audio_text":"a","listen_only":true,"questions":[]}"""
+        )!!
+        assertTrue(lesson.listenOnly)
+        val plain = moshi.adapter(ReadingLesson::class.java).fromJson(
+            """{"id":"l2","cp_ref":"c","title":"T","scene":"yard","paragraphs":["a"],"audio_text":"a","questions":[]}"""
+        )!!
+        assertFalse(plain.listenOnly)
+    }
+
+    @Test
+    fun `capSessionSize picks 10 spread across difficulty tiers`() {
+        fun mk(i: Int, d: Int) = PracticeItem("i$i", "s", "c", "input", "p$i", "a", emptyList(), "1", "h", "e", d)
+        val bank = (1..16).map { mk(it, 1) } + (17..32).map { mk(it, 2) } + (33..40).map { mk(it, 3) }
+        val picked = com.example.data.DynamicQuestionEngine.capSessionSize(bank, kotlin.random.Random(5))
+        assertEquals(10, picked.size)
+        assertEquals(4, picked.count { it.difficulty == 1 })
+        assertEquals(4, picked.count { it.difficulty == 2 })
+        assertEquals(2, picked.count { it.difficulty == 3 })
+        val skewed = (1..30).map { mk(it, 1) } + (31..32).map { mk(it, 3) }
+        val p2 = com.example.data.DynamicQuestionEngine.capSessionSize(skewed, kotlin.random.Random(5))
+        assertEquals(10, p2.size)
+        assertEquals(10, p2.map { it.id }.distinct().size)
+        assertEquals(5, com.example.data.DynamicQuestionEngine.capSessionSize(bank.take(5), kotlin.random.Random(1)).size)
     }
 
     @Test

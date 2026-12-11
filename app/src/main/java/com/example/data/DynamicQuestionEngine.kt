@@ -32,7 +32,9 @@ object DynamicQuestionEngine {
             ?: "${topic.id}-s1"
         val cpRef = bundledItems.firstOrNull()?.cpRef ?: "046/H/KR/2025:${topic.id}"
 
-        val dynamicItems = if (subject == SubjectKey.MATEMATIKA) {
+        val dynamicItems = if (subject == SubjectKey.BARAB) {
+            null // hand-authored Arabic items only; never regenerated
+        } else if (subject == SubjectKey.MATEMATIKA) {
             generateMathSession(topic.id, primarySkillId, cpRef, bundledItems, random)
         } else {
             NonMathQuestionGenerator.generateNonMathSession(
@@ -46,7 +48,41 @@ object DynamicQuestionEngine {
         }
 
         val source = if (!dynamicItems.isNullOrEmpty()) dynamicItems else bundledItems
-        return shuffleSessionSafely(source, random)
+        return shuffleSessionSafely(capSessionSize(source, random), random)
+    }
+
+    const val SESSION_SIZE = 10
+
+    /**
+     * Big item banks: pick [SESSION_SIZE] items, about 4 easy / 4 medium / 2 hard,
+     * filling from neighbouring tiers when a tier is short.
+     */
+    fun capSessionSize(items: List<PracticeItem>, random: Random): List<PracticeItem> {
+        if (items.size <= SESSION_SIZE) return items
+        val tiers = listOf(1, 2, 3).associateWith { d ->
+            items.filter { (it.difficulty.coerceIn(1, 3)) == d }.shuffled(random).toMutableList()
+        }
+        val want = mutableMapOf(1 to 4, 2 to 4, 3 to 2)
+        val picked = mutableListOf<PracticeItem>()
+        var missing = 0
+        // Neighbour order for filling a short tier.
+        val fillOrder = mapOf(1 to listOf(2, 3), 2 to listOf(1, 3), 3 to listOf(2, 1))
+        for (d in listOf(1, 2, 3)) {
+            val pool = tiers.getValue(d)
+            val n = minOf(want.getValue(d), pool.size)
+            repeat(n) { picked.add(pool.removeAt(0)) }
+            missing += want.getValue(d) - n
+        }
+        for (d in listOf(2, 1, 3)) {
+            if (missing <= 0) break
+            for (nb in fillOrder.getValue(d)) {
+                val pool = tiers.getValue(nb)
+                while (missing > 0 && pool.isNotEmpty()) {
+                    picked.add(pool.removeAt(0)); missing--
+                }
+            }
+        }
+        return picked
     }
 
     /**
@@ -59,7 +95,7 @@ object DynamicQuestionEngine {
         forceProcedural: Boolean = false,
         random: Random = Random.Default
     ): com.example.data.model.ReadingLesson {
-        val lesson = if (forceProcedural) {
+        val lesson = if (forceProcedural && !baseLesson.listenOnly && subject != SubjectKey.BARAB) {
             NonMathQuestionGenerator.generateProceduralReadingLesson(subject, baseLesson, random)
         } else {
             baseLesson

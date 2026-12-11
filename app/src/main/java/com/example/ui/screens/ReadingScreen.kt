@@ -74,6 +74,8 @@ import com.example.data.model.VocabItem
 import com.example.ui.ReadingUiState
 import com.example.ui.components.HahoAnswerOption
 import com.example.ui.components.HahoButton
+import com.example.ui.components.LatinFallbackLine
+import com.example.ui.components.ScriptText
 import com.example.ui.components.answerOptionState
 import com.example.ui.components.HahoFeedbackSheet
 import com.example.ui.components.HahoIconButton
@@ -171,7 +173,12 @@ fun ReadingScreen(
                         modifier = Modifier.weight(1f, fill = false)
                     )
                     HahoStickerBadge(
-                        text = if (state.subject == SubjectKey.BINGGRIS) "Bahasa Inggris" else "Membaca",
+                        text = when {
+                            lesson.listenOnly -> "Menyimak"
+                            state.subject == SubjectKey.BINGGRIS -> "Bahasa Inggris"
+                            state.subject == SubjectKey.BARAB -> "Bahasa Arab"
+                            else -> "Membaca"
+                        },
                         fillColor = PastelSky,
                         icon = Icons.Rounded.MenuBook
                     )
@@ -204,6 +211,7 @@ fun ReadingScreen(
                     ReadingPassagePane(
                         lesson = lesson,
                         onSpeakPassage = onSpeakPassage,
+                        canReveal = isLast && state.isSubmitted,
                         largeText = tablet,
                         modifier = Modifier
                             .weight(0.54f)
@@ -239,6 +247,7 @@ fun ReadingScreen(
                         ReadingPassagePane(
                             lesson = lesson,
                             onSpeakPassage = onSpeakPassage,
+                            canReveal = isLast && state.isSubmitted,
                             largeText = tablet,
                             modifier = Modifier.fillMaxWidth()
                         )
@@ -292,10 +301,15 @@ private fun ReadingPassagePane(
     lesson: ReadingLesson,
     onSpeakPassage: () -> Unit,
     modifier: Modifier = Modifier,
+    /** Listen-only lessons: true once every question is answered, so the story text may be shown. */
+    canReveal: Boolean = false,
     /** Tablet: 18sp story text with 1.6 line height. */
     largeText: Boolean = false
 ) {
     var selectedVocab by remember(lesson.id) { mutableStateOf<VocabItem?>(lesson.vocabulary.firstOrNull()) }
+    var revealed by remember(lesson.id) { mutableStateOf(false) }
+    var played by remember(lesson.id) { mutableStateOf(false) }
+    val showText = !lesson.listenOnly || revealed
 
     HahoTile(
         fillColor = SurfaceWhite,
@@ -318,19 +332,52 @@ private fun ReadingPassagePane(
                     color = InkPurple,
                     modifier = Modifier.weight(1f)
                 )
-                HahoButton(
-                    text = "Bacakan",
-                    onClick = onSpeakPassage,
-                    fillColor = SunYellow,
-                    leadingIcon = Icons.AutoMirrored.Rounded.VolumeUp,
-                    shadowSize = HahoTokens.ShadowSmall,
-                    contentPadding = PaddingValues(horizontal = 14.dp, vertical = 8.dp),
-                    modifier = Modifier.testTag("reading_audio_button")
-                )
+                if (!lesson.listenOnly) {
+                    HahoButton(
+                        text = "Bacakan",
+                        onClick = onSpeakPassage,
+                        fillColor = SunYellow,
+                        leadingIcon = Icons.AutoMirrored.Rounded.VolumeUp,
+                        shadowSize = HahoTokens.ShadowSmall,
+                        contentPadding = PaddingValues(horizontal = 14.dp, vertical = 8.dp),
+                        modifier = Modifier.testTag("reading_audio_button")
+                    )
+                }
             }
 
-            lesson.paragraphs.forEach { para ->
+            if (lesson.listenOnly) {
                 Text(
+                    text = "Dengarkan ceritanya baik-baik, lalu jawab pertanyaannya.",
+                    style = MaterialTheme.typography.bodyLarge,
+                    color = InkPurpleMuted
+                )
+                HahoButton(
+                    text = if (played) "Putar lagi" else "Dengarkan",
+                    onClick = { played = true; onSpeakPassage() },
+                    fillColor = SunYellow,
+                    leadingIcon = if (played) Icons.Rounded.Refresh else Icons.AutoMirrored.Rounded.VolumeUp,
+                    contentPadding = PaddingValues(horizontal = 24.dp, vertical = 20.dp),
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .heightIn(min = if (played) HahoTokens.TouchTargetMin else 72.dp)
+                        .testTag("listen_play_button")
+                )
+                if (canReveal && !revealed) {
+                    HahoButton(
+                        text = "Lihat teks cerita",
+                        onClick = { revealed = true },
+                        fillColor = PastelSky,
+                        leadingIcon = Icons.Rounded.MenuBook,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .heightIn(min = HahoTokens.TouchTargetMin)
+                            .testTag("listen_reveal_button")
+                    )
+                }
+            }
+
+            if (showText) lesson.paragraphs.forEach { para ->
+                ScriptText(
                     text = para,
                     style = if (largeText) MaterialTheme.typography.bodyLarge.copy(fontSize = 18.sp, lineHeight = 29.sp)
                     else MaterialTheme.typography.bodyLarge,
@@ -338,7 +385,7 @@ private fun ReadingPassagePane(
                 )
             }
 
-            if (lesson.vocabulary.isNotEmpty()) {
+            if (showText && lesson.vocabulary.isNotEmpty()) {
                 Column(
                     modifier = Modifier
                         .fillMaxWidth()
@@ -370,7 +417,7 @@ private fun ReadingPassagePane(
                                     modifier = Modifier.heightIn(min = HahoTokens.TouchTargetMin - 16.dp),
                                     contentAlignment = Alignment.Center
                                 ) {
-                                    Text(
+                                    ScriptText(
                                         text = vocab.word,
                                         style = MaterialTheme.typography.labelLarge,
                                         color = InkPurple
@@ -380,7 +427,7 @@ private fun ReadingPassagePane(
                         }
                     }
                     selectedVocab?.let { v ->
-                        Text(
+                        ScriptText(
                             text = "${v.word}: ${v.meaning}",
                             style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold),
                             color = InkPurple
@@ -419,7 +466,7 @@ private fun ReadingQuestionPane(
                 verticalAlignment = Alignment.Top,
                 horizontalArrangement = Arrangement.spacedBy(10.dp)
             ) {
-                Text(
+                ScriptText(
                     text = question.prompt,
                     style = if (largeText) MaterialTheme.typography.titleLarge.copy(fontSize = 22.sp, lineHeight = 30.sp)
                     else MaterialTheme.typography.titleLarge,
@@ -444,7 +491,7 @@ private fun ReadingQuestionPane(
                 contentPadding = PaddingValues(12.dp),
                 modifier = Modifier.fillMaxWidth()
             ) {
-                Text(
+                ScriptText(
                     text = "Petunjuk Komo: ${question.hint}",
                     style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold),
                     color = InkPurple

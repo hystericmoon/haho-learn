@@ -6,7 +6,12 @@
     "type": "mcq",
     "prompt": "Pada kalimat \"Nabila menyiram bunga di halaman\", manakah yang merupakan OBJEK (O)?",
     "audio_text": "Pada kalimat Nabila menyiram bunga di halaman, manakah yang merupakan objek?",
-    "options": ["bunga", "Nabila", "menyiram", "di halaman"],
+    "options": [
+      "bunga",
+      "Nabila",
+      "menyiram",
+      "di halaman"
+    ],
     "answer": "bunga",
     "hint": "Subjek = Nabila, Predikat = menyiram, lalu apa yang disiram?",
     "explanation": "Nabila (S) + menyiram (P) + bunga (O) + di halaman (K). Jadi objeknya adalah bunga.",
@@ -19,7 +24,12 @@
     "type": "mcq",
     "prompt": "Kata dasar \"sapu\" jika diberi awalan me- menjadi ...",
     "audio_text": "Kata dasar sapu jika diberi awalan me menjadi kata apa?",
-    "options": ["menyapu", "mesapu", "mensapu", "mengsapu"],
+    "options": [
+      "menyapu",
+      "mesapu",
+      "mensapu",
+      "mengsapu"
+    ],
     "answer": "menyapu",
     "hint": "Huruf 's' luluh ketika bertemu awalan me- (aturan KPTS).",
     "explanation": "Kata dasar berawalan huruf 's' luluh menjadi 'ny', sehingga me- + sapu = menyapu.",
@@ -32,7 +42,12 @@
     "type": "mcq",
     "prompt": "Manakah kalimat INTRANSITIF (kalimat yang tidak memerlukan objek)?",
     "audio_text": "Manakah contoh kalimat intransitif yang tidak memerlukan objek?",
-    "options": ["Adik tidur dengan pulas.", "Butet menggambar gunung.", "Ayah mencuci sepeda.", "Ibu memasak soto."],
+    "options": [
+      "Adik tidur dengan pulas.",
+      "Butet menggambar gunung.",
+      "Ayah mencuci sepeda.",
+      "Ibu memasak soto."
+    ],
     "answer": "Adik tidur dengan pulas.",
     "hint": "Cari kata kerja yang tidak dikenai benda (tidak bisa dijawab 'apa').",
     "explanation": "\"Adik tidur dengan pulas\" hanya memiliki S-P-K tanpa objek, sehingga disebut kalimat intransitif.",
@@ -45,10 +60,488 @@
     "type": "match",
     "prompt": "Pasangkan kata dasar dengan bentuk awalan me- yang baku!",
     "audio_text": "Pasangkan kata dasar tulis, potong, dan gambar dengan bentuk awalan me yang benar.",
-    "options": ["tulis=menulis", "potong=memotong", "gambar=menggambar"],
+    "options": [
+      "tulis=menulis",
+      "potong=memotong",
+      "gambar=menggambar"
+    ],
     "answer": "tulis=menulis|potong=memotong|gambar=menggambar",
     "hint": "Ingat huruf K, P, T, S luluh saat bertemu awalan me-.",
     "explanation": "tulis -> menulis (t luluh), potong -> memotong (p luluh), gambar -> menggambar.",
     "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-01-q5",
+    "skill_id": "ind-B-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Pada kalimat \"Ibu memasak sayur di dapur.\", predikatnya adalah ...",
+    "audio_text": "Pada kalimat \"Ibu memasak sayur di dapur.\", predikatnya adalah titik-titik",
+    "options": [
+      "memasak",
+      "Ibu",
+      "sayur",
+      "di dapur"
+    ],
+    "answer": "memasak",
+    "hint": "Predikat adalah kata kerja.",
+    "explanation": "Ibu (S) memasak (P) sayur (O) di dapur (K).",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-01-q6",
+    "skill_id": "ind-B-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Pada kalimat \"Kakak membaca buku cerita di perpustakaan.\", subjeknya adalah ...",
+    "audio_text": "Pada kalimat \"Kakak membaca buku cerita di perpustakaan.\", subjeknya adalah titik-titik",
+    "options": [
+      "membaca",
+      "Kakak",
+      "buku cerita",
+      "di perpustakaan"
+    ],
+    "answer": "Kakak",
+    "hint": "Subjek adalah pelaku.",
+    "explanation": "Kakak adalah pelaku.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-01-q7",
+    "skill_id": "ind-B-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Keterangan tempat pada kalimat \"Dewi menari di panggung.\" adalah ...",
+    "audio_text": "Keterangan tempat pada kalimat \"Dewi menari di panggung.\" adalah titik-titik",
+    "options": [
+      "Dewi",
+      "menari",
+      "di panggung",
+      "menari di"
+    ],
+    "answer": "di panggung",
+    "hint": "Tempat biasanya diawali di.",
+    "explanation": "di panggung menjawab pertanyaan di mana.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-01-q8",
+    "skill_id": "ind-B-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Dalam pola S-P-O-K, huruf S berarti ...",
+    "audio_text": "Dalam pola S-P-O-K, huruf S berarti titik-titik",
+    "options": [
+      "objek",
+      "sasaran",
+      "suku kata",
+      "subjek (pelaku)"
+    ],
+    "answer": "subjek (pelaku)",
+    "hint": "S adalah huruf pertama.",
+    "explanation": "S = subjek.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-01-q9",
+    "skill_id": "ind-B-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "match",
+    "prompt": "Pasangkan bagian kalimat \"Adik menggambar rumah.\" dengan fungsinya!",
+    "audio_text": "Pasangkan bagian kalimat \"Adik menggambar rumah.\" dengan fungsinya!",
+    "options": [
+      "Adik=subjek (S)",
+      "menggambar=predikat (P)",
+      "rumah=objek (O)"
+    ],
+    "answer": "Adik=subjek (S)|menggambar=predikat (P)|rumah=objek (O)",
+    "hint": "Predikat adalah kata kerja.",
+    "explanation": "Adik=subjek (S), menggambar=predikat (P), rumah=objek (O).",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-01-q10",
+    "skill_id": "ind-B-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat.",
+    "audio_text": "Susun kata menjadi kalimat.",
+    "options": [
+      "di",
+      "halaman.",
+      "Ayah",
+      "memotong",
+      "kayu"
+    ],
+    "answer": "Ayah,memotong,kayu,di,halaman.",
+    "hint": "Siapa, melakukan apa, apa, di mana.",
+    "explanation": "Ayah memotong kayu di halaman.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-01-q11",
+    "skill_id": "ind-B-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Objek adalah bagian kalimat yang ...",
+    "audio_text": "Objek adalah bagian kalimat yang titik-titik",
+    "options": [
+      "melakukan pekerjaan",
+      "menunjukkan tempat",
+      "dikenai pekerjaan oleh subjek",
+      "menunjukkan waktu"
+    ],
+    "answer": "dikenai pekerjaan oleh subjek",
+    "hint": "Objek menjawab pertanyaan apa.",
+    "explanation": "Objek adalah sasaran perbuatan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-01-q12",
+    "skill_id": "ind-B-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "match",
+    "prompt": "Pasangkan bagian kalimat \"Rudi membeli roti di toko.\" dengan fungsinya!",
+    "audio_text": "Pasangkan bagian kalimat \"Rudi membeli roti di toko.\" dengan fungsinya!",
+    "options": [
+      "Rudi=subjek (S)",
+      "membeli=predikat (P)",
+      "roti=objek (O)",
+      "di toko=keterangan (K)"
+    ],
+    "answer": "Rudi=subjek (S)|membeli=predikat (P)|roti=objek (O)|di toko=keterangan (K)",
+    "hint": "S pelaku, P kata kerja, O sasaran, K tempat.",
+    "explanation": "Rudi=S, membeli=P, roti=O, di toko=K.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-01-q13",
+    "skill_id": "ind-B-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat yang berpola S-P-O adalah ...",
+    "audio_text": "Kalimat yang berpola S-P-O adalah titik-titik",
+    "options": [
+      "Pak Guru menulis soal.",
+      "Pak Guru tidur.",
+      "Murid di kelas.",
+      "Soal di papan tulis."
+    ],
+    "answer": "Pak Guru menulis soal.",
+    "hint": "Cari pelaku, kata kerja, dan sasaran.",
+    "explanation": "Pak Guru (S) menulis (P) soal (O).",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-01-q14",
+    "skill_id": "ind-B-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat \"Hujan turun deras.\" berpola ...",
+    "audio_text": "Kalimat \"Hujan turun deras.\" berpola titik-titik",
+    "options": [
+      "S-P-O",
+      "S-P-K",
+      "S-P-O-K",
+      "P-O-K"
+    ],
+    "answer": "S-P-K",
+    "hint": "Hujan adalah pelaku, turun adalah kata kerja.",
+    "explanation": "Hujan (S) turun (P) deras (K).",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-01-q15",
+    "skill_id": "ind-B-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Pada \"Kemarin kami bermain layangan.\", keterangan waktunya adalah ...",
+    "audio_text": "Pada \"Kemarin kami bermain layangan.\", keterangan waktunya adalah titik-titik",
+    "options": [
+      "kami",
+      "bermain",
+      "Kemarin",
+      "layangan"
+    ],
+    "answer": "Kemarin",
+    "hint": "Waktu menjawab kapan.",
+    "explanation": "Kemarin menunjukkan waktu.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-01-q16",
+    "skill_id": "ind-B-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat intransitif adalah ...",
+    "audio_text": "Kalimat intransitif adalah titik-titik",
+    "options": [
+      "Nenek merajut selendang.",
+      "Paman menanam pohon.",
+      "Siti mencuci piring.",
+      "Bayi itu menangis keras."
+    ],
+    "answer": "Bayi itu menangis keras.",
+    "hint": "Kata kerjanya tidak butuh objek.",
+    "explanation": "menangis tidak memerlukan objek.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-01-q17",
+    "skill_id": "ind-B-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat transitif adalah ...",
+    "audio_text": "Kalimat transitif adalah titik-titik",
+    "options": [
+      "Tini menyapu halaman.",
+      "Tini tertawa di halaman.",
+      "Tini berlari di halaman.",
+      "Tini pergi ke halaman."
+    ],
+    "answer": "Tini menyapu halaman.",
+    "hint": "Kata kerja butuh objek.",
+    "explanation": "menyapu memerlukan objek halaman.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-01-q18",
+    "skill_id": "ind-B-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat yang diawali \"Anak-anak\"!",
+    "audio_text": "Susun kata menjadi kalimat yang diawali \"Anak-anak\"!",
+    "options": [
+      "apel",
+      "di",
+      "kebun.",
+      "Anak-anak",
+      "memetik"
+    ],
+    "answer": "Anak-anak,memetik,apel,di,kebun.",
+    "hint": "Siapa, melakukan apa, apa, di mana.",
+    "explanation": "Anak-anak memetik apel di kebun.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-01-q19",
+    "skill_id": "ind-B-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "match",
+    "prompt": "Pasangkan bagian kalimat \"Pak Joko menjual kelapa di pasar.\" dengan fungsinya!",
+    "audio_text": "Pasangkan bagian kalimat \"Pak Joko menjual kelapa di pasar.\" dengan fungsinya!",
+    "options": [
+      "Pak Joko=subjek (S)",
+      "menjual=predikat (P)",
+      "kelapa=objek (O)"
+    ],
+    "answer": "Pak Joko=subjek (S)|menjual=predikat (P)|kelapa=objek (O)",
+    "hint": "Objek menjawab apa yang dijual.",
+    "explanation": "Pak Joko=subjek (S), menjual=predikat (P), kelapa=objek (O).",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-01-q20",
+    "skill_id": "ind-B-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Bentuk kata kerja dari me- + tanam adalah ...",
+    "audio_text": "Bentuk kata kerja dari me- + tanam adalah titik-titik",
+    "options": [
+      "mentanam",
+      "menanam",
+      "metanam",
+      "mengtanam"
+    ],
+    "answer": "menanam",
+    "hint": "Huruf t luluh.",
+    "explanation": "me- + tanam = menanam.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-01-q21",
+    "skill_id": "ind-B-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat berpola S-P-K adalah ...",
+    "audio_text": "Kalimat berpola S-P-K adalah titik-titik",
+    "options": [
+      "Kakek duduk di beranda.",
+      "Kakek membaca koran di beranda.",
+      "Kakek membaca koran.",
+      "Koran kakek luas."
+    ],
+    "answer": "Kakek duduk di beranda.",
+    "hint": "Tidak ada objek.",
+    "explanation": "Kakek (S) duduk (P) di beranda (K).",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-01-q22",
+    "skill_id": "ind-B-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat dengan S-P-O-K lengkap adalah ...",
+    "audio_text": "Kalimat dengan S-P-O-K lengkap adalah titik-titik",
+    "options": [
+      "Nenek menjahit.",
+      "Nenek menjahit baju untuk cucunya.",
+      "Nenek di rumah.",
+      "Baju untuk cucunya."
+    ],
+    "answer": "Nenek menjahit baju untuk cucunya.",
+    "hint": "Cari yang memiliki empat bagian.",
+    "explanation": "Nenek (S) menjahit (P) baju (O) untuk cucunya (K).",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-01-q23",
+    "skill_id": "ind-B-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat yang diawali \"Pak Rahmat\" dan diakhiri \"pagi ini.\"!",
+    "audio_text": "Susun kata menjadi kalimat yang diawali \"Pak Rahmat\" dan diakhiri \"pagi ini.\"!",
+    "options": [
+      "Rahmat",
+      "menanam",
+      "padi",
+      "di",
+      "sawah",
+      "pagi",
+      "ini.",
+      "Pak"
+    ],
+    "answer": "Pak,Rahmat,menanam,padi,di,sawah,pagi,ini.",
+    "hint": "Siapa, melakukan apa, apa, di mana, kapan.",
+    "explanation": "Pak Rahmat menanam padi di sawah pagi ini.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-01-q24",
+    "skill_id": "ind-B-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Kata \"mengetik\" pada kalimat \"Kak Sari mengetik surat.\" berasal dari kata dasar ...",
+    "audio_text": "Kata \"mengetik\" pada kalimat \"Kak Sari mengetik surat.\" berasal dari kata dasar titik-titik",
+    "options": [
+      "etik",
+      "ngetik",
+      "kentik",
+      "ketik"
+    ],
+    "answer": "ketik",
+    "hint": "Hilangkan me- dan ng.",
+    "explanation": "mengetik = me- + ketik.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-01-q25",
+    "skill_id": "ind-B-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Pada \"Para petani memanen padi di sawah dengan gembira.\", keterangan cara adalah ...",
+    "audio_text": "Pada \"Para petani memanen padi di sawah dengan gembira.\", keterangan cara adalah titik-titik",
+    "options": [
+      "dengan gembira",
+      "di sawah",
+      "Para petani",
+      "padi"
+    ],
+    "answer": "dengan gembira",
+    "hint": "Cara menjawab bagaimana.",
+    "explanation": "dengan gembira menjelaskan cara memanen.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-B-tulis-01-q26",
+    "skill_id": "ind-B-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Subjek pada kalimat \"Di halaman rumah, anak-anak bermain bola.\" adalah ...",
+    "audio_text": "Subjek pada kalimat \"Di halaman rumah, anak-anak bermain bola.\" adalah titik-titik",
+    "options": [
+      "di halaman rumah",
+      "anak-anak",
+      "bermain",
+      "bola"
+    ],
+    "answer": "anak-anak",
+    "hint": "Subjek adalah pelaku.",
+    "explanation": "anak-anak melakukan kegiatan bermain.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-B-tulis-01-q27",
+    "skill_id": "ind-B-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat yang tidak memiliki predikat adalah ...",
+    "audio_text": "Kalimat yang tidak memiliki predikat adalah titik-titik",
+    "options": [
+      "Pak Lurah berpidato di balai desa.",
+      "Pak Lurah berpidato.",
+      "Pak Lurah di balai desa.",
+      "Pak Lurah duduk."
+    ],
+    "answer": "Pak Lurah di balai desa.",
+    "hint": "Cari kalimat tanpa kata kerja.",
+    "explanation": "Kalimat itu hanya memiliki S dan K.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-B-tulis-01-q28",
+    "skill_id": "ind-B-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat yang diawali \"Nenek\"!",
+    "audio_text": "Susun kata menjadi kalimat yang diawali \"Nenek\"!",
+    "options": [
+      "dengan",
+      "lesung",
+      "batu.",
+      "Nenek",
+      "menumbuk",
+      "bumbu"
+    ],
+    "answer": "Nenek,menumbuk,bumbu,dengan,lesung,batu.",
+    "hint": "Siapa, melakukan apa, apa, dengan apa.",
+    "explanation": "Nenek menumbuk bumbu dengan lesung batu.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-B-tulis-01-q29",
+    "skill_id": "ind-B-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Agar \"Ibu membeli ...\" menjadi kalimat transitif yang lengkap, kata yang tepat adalah ...",
+    "audio_text": "Agar \"Ibu membeli titik-titik\" menjadi kalimat transitif yang lengkap, kata yang tepat adalah titik-titik",
+    "options": [
+      "sayur",
+      "tidur",
+      "cepat",
+      "kemarin"
+    ],
+    "answer": "sayur",
+    "hint": "Transitif membutuhkan objek.",
+    "explanation": "sayur adalah benda sebagai objek.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-B-tulis-01-q30",
+    "skill_id": "ind-B-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Mengapa \"Adik menangis di kamar.\" tidak memiliki objek?",
+    "audio_text": "Mengapa \"Adik menangis di kamar.\" tidak memiliki objek?",
+    "options": [
+      "karena kalimatnya terlalu pendek",
+      "karena menangis tidak memerlukan objek",
+      "karena di kamar adalah objek",
+      "karena adik adalah predikat"
+    ],
+    "answer": "karena menangis tidak memerlukan objek",
+    "hint": "Lihat sifat kata kerjanya.",
+    "explanation": "menangis termasuk kata kerja intransitif.",
+    "difficulty": 3
   }
 ]

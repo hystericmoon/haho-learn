@@ -1,0 +1,546 @@
+[
+  {
+    "id": "ind-B-tulis-03-q1",
+    "skill_id": "ind-B-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Manakah kalimat yang penulisannya benar?",
+    "audio_text": "Manakah kalimat yang penulisannya benar?",
+    "options": [
+      "Nenek tinggal di desa.",
+      "Nenek tinggal didesa.",
+      "Ayah pergi kekantor.",
+      "Adik pulang daripasar."
+    ],
+    "answer": "Nenek tinggal di desa.",
+    "hint": "Kata depan di, ke, dan dari ditulis terpisah dari kata tempat.",
+    "explanation": "di desa ditulis terpisah karena di adalah kata depan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-03-q2",
+    "skill_id": "ind-B-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Manakah kalimat yang penulisannya SALAH?",
+    "audio_text": "Manakah kalimat yang penulisannya SALAH?",
+    "options": [
+      "Ibu pergi ke pasar.",
+      "Kakak duduk dikursi.",
+      "Ayah pulang dari kantor.",
+      "Adik tidur di kamar."
+    ],
+    "answer": "Kakak duduk dikursi.",
+    "hint": "Cari di yang menempel pada kata tempat.",
+    "explanation": "Yang benar: di kursi.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-03-q3",
+    "skill_id": "ind-B-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Pada kalimat \"Buku itu dibaca Rani\", kata \"dibaca\" memakai di- sebagai ...",
+    "audio_text": "Pada kalimat \"Buku itu dibaca Rani\", kata \"dibaca\" memakai di- sebagai titik-titik",
+    "options": [
+      "kata depan yang ditulis terpisah",
+      "kata sambung",
+      "awalan yang ditulis serangkai dengan kata kerja",
+      "tanda baca"
+    ],
+    "answer": "awalan yang ditulis serangkai dengan kata kerja",
+    "hint": "Di- yang menempel pada kata kerja disebut awalan.",
+    "explanation": "dibaca = di- + baca. Awalan ditulis serangkai.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-03-q4",
+    "skill_id": "ind-B-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Kami berangkat ... sekolah. Kata depan yang tepat adalah ...",
+    "audio_text": "Kami berangkat titik-titik sekolah. Kata depan yang tepat adalah titik-titik",
+    "options": [
+      "ke",
+      "di",
+      "dari",
+      "pada"
+    ],
+    "answer": "ke",
+    "hint": "Kata ke menunjukkan arah tujuan.",
+    "explanation": "Kami berangkat ke sekolah.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-03-q5",
+    "skill_id": "ind-B-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Pak Wayan pulang ... sawah. Kata depan yang tepat adalah ...",
+    "audio_text": "Pak Wayan pulang titik-titik sawah. Kata depan yang tepat adalah titik-titik",
+    "options": [
+      "di",
+      "dari",
+      "ke",
+      "untuk"
+    ],
+    "answer": "dari",
+    "hint": "Kata dari menunjukkan asal.",
+    "explanation": "Pak Wayan pulang dari sawah.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-03-q6",
+    "skill_id": "ind-B-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Pada kalimat manakah \"di\" ditulis serangkai dengan benar?",
+    "audio_text": "Pada kalimat manakah \"di\" ditulis serangkai dengan benar?",
+    "options": [
+      "Putu makan di dapur.",
+      "Kue itu dimakan Putu.",
+      "Putu pergi ke dapur.",
+      "Putu pulang dari dapur."
+    ],
+    "answer": "Kue itu dimakan Putu.",
+    "hint": "Cari kata kerja pasif yang berawalan di-.",
+    "explanation": "dimakan = di- + makan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-03-q7",
+    "skill_id": "ind-B-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Huruf kapital dipakai pada awal ...",
+    "audio_text": "Huruf kapital dipakai pada awal titik-titik",
+    "options": [
+      "semua kata benda",
+      "semua kata kerja",
+      "kalimat dan nama orang",
+      "setiap kata dalam kalimat"
+    ],
+    "answer": "kalimat dan nama orang",
+    "hint": "Ingat aturan huruf kapital di awal kalimat.",
+    "explanation": "Kalimat dan nama orang diawali huruf kapital.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-03-q8",
+    "skill_id": "ind-B-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Manakah kalimat dengan huruf kapital yang benar?",
+    "audio_text": "Manakah kalimat dengan huruf kapital yang benar?",
+    "options": [
+      "Kemarin siti pergi ke pasar.",
+      "kemarin Siti pergi ke pasar.",
+      "Kemarin Siti Pergi ke Pasar.",
+      "Kemarin Siti pergi ke pasar."
+    ],
+    "answer": "Kemarin Siti pergi ke pasar.",
+    "hint": "Awal kalimat dan nama orang memakai huruf kapital.",
+    "explanation": "Kemarin (awal kalimat) dan Siti (nama orang).",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-03-q9",
+    "skill_id": "ind-B-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Manakah kalimat dengan tanda koma yang tepat?",
+    "audio_text": "Manakah kalimat dengan tanda koma yang tepat?",
+    "options": [
+      "Ibu membeli apel, jeruk, dan mangga.",
+      "Ibu membeli, apel jeruk dan mangga.",
+      "Ibu, membeli apel jeruk, dan, mangga.",
+      "Ibu membeli apel jeruk dan mangga,"
+    ],
+    "answer": "Ibu membeli apel, jeruk, dan mangga.",
+    "hint": "Koma memisahkan benda yang disebutkan satu per satu.",
+    "explanation": "Koma dipakai pada perincian.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-03-q10",
+    "skill_id": "ind-B-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Manakah penulisan yang benar?",
+    "audio_text": "Manakah penulisan yang benar?",
+    "options": [
+      "Upacara dilaksanakan pada hari senin.",
+      "Upacara dilaksanakan pada hari Senin.",
+      "upacara dilaksanakan pada Hari Senin.",
+      "Upacara Dilaksanakan pada hari Senin."
+    ],
+    "answer": "Upacara dilaksanakan pada hari Senin.",
+    "hint": "Nama hari diawali huruf kapital.",
+    "explanation": "Senin adalah nama hari, ditulis dengan huruf kapital.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-03-q11",
+    "skill_id": "ind-B-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "match",
+    "prompt": "Pasangkan penggalan kalimat dengan kata depan yang tepat!",
+    "audio_text": "Pasangkan penggalan kalimat dengan kata depan yang tepat!",
+    "options": [
+      "Ayah membaca koran=di teras",
+      "Adik pergi=ke kebun",
+      "Kami pulang=dari pasar"
+    ],
+    "answer": "Ayah membaca koran=di teras|Adik pergi=ke kebun|Kami pulang=dari pasar",
+    "hint": "Kata di menunjukkan tempat berada.",
+    "explanation": "Ayah membaca koran=di teras, Adik pergi=ke kebun, Kami pulang=dari pasar.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-03-q12",
+    "skill_id": "ind-B-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "match",
+    "prompt": "Pasangkan frasa dengan artinya!",
+    "audio_text": "Pasangkan frasa dengan artinya!",
+    "options": [
+      "di meja=tempat berada",
+      "ke Bali=tempat tujuan",
+      "dari Jawa=tempat asal"
+    ],
+    "answer": "di meja=tempat berada|ke Bali=tempat tujuan|dari Jawa=tempat asal",
+    "hint": "di, ke, dan dari menunjukkan tempat.",
+    "explanation": "di meja berarti tempat berada, ke Bali tempat tujuan, dari Jawa tempat asal.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-03-q13",
+    "skill_id": "ind-B-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Manakah kalimat yang benar?",
+    "audio_text": "Manakah kalimat yang benar?",
+    "options": [
+      "Kue itu dimakan di ruang tamu.",
+      "Kue itu di makan di ruang tamu.",
+      "Kue itu dimakan diruang tamu.",
+      "Kue itu di makan diruang tamu."
+    ],
+    "answer": "Kue itu dimakan di ruang tamu.",
+    "hint": "dimakan serangkai, tetapi di ruang tamu terpisah.",
+    "explanation": "dimakan = awalan di-. di ruang tamu = kata depan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-03-q14",
+    "skill_id": "ind-B-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Manakah kalimat yang SALAH?",
+    "audio_text": "Manakah kalimat yang SALAH?",
+    "options": [
+      "Bunga ditanam di kebun.",
+      "Surat itu di tulis Dina.",
+      "Ibu pergi ke pasar.",
+      "Kami pulang dari sekolah."
+    ],
+    "answer": "Surat itu di tulis Dina.",
+    "hint": "Cari awalan di- yang dipisah.",
+    "explanation": "Yang benar: ditulis.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-03-q15",
+    "skill_id": "ind-B-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat yang benar.",
+    "audio_text": "Susun kata menjadi kalimat yang benar.",
+    "options": [
+      "Pak",
+      "Tono",
+      "di",
+      "sungai.",
+      "Sapi",
+      "itu",
+      "dimandikan"
+    ],
+    "answer": "Sapi,itu,dimandikan,Pak,Tono,di,sungai.",
+    "hint": "Siapa yang dimandikan, oleh siapa, di mana.",
+    "explanation": "Sapi itu dimandikan Pak Tono di sungai.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-03-q16",
+    "skill_id": "ind-B-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Manakah kalimat dengan koma yang tepat?",
+    "audio_text": "Manakah kalimat dengan koma yang tepat?",
+    "options": [
+      "Ibu tolong, ambilkan sepatuku.",
+      "Ibu tolong ambilkan, sepatuku.",
+      "Ibu, tolong, ambilkan, sepatuku.",
+      "Ibu, tolong ambilkan sepatuku."
+    ],
+    "answer": "Ibu, tolong ambilkan sepatuku.",
+    "hint": "Koma dipakai setelah kata sapaan.",
+    "explanation": "Ibu adalah kata sapaan, lalu diberi koma.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-03-q17",
+    "skill_id": "ind-B-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Manakah kalimat dengan koma sebelum kata penghubung yang tepat?",
+    "audio_text": "Manakah kalimat dengan koma sebelum kata penghubung yang tepat?",
+    "options": [
+      "Dewi suka berenang, tetapi tidak suka menyelam.",
+      "Dewi suka berenang tetapi, tidak suka menyelam.",
+      "Dewi, suka berenang tetapi tidak suka menyelam.",
+      "Dewi suka, berenang tetapi tidak suka menyelam."
+    ],
+    "answer": "Dewi suka berenang, tetapi tidak suka menyelam.",
+    "hint": "Koma dipakai sebelum kata tetapi.",
+    "explanation": "Koma ditulis sebelum tetapi.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-03-q18",
+    "skill_id": "ind-B-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Manakah penulisan nama tempat yang benar?",
+    "audio_text": "Manakah penulisan nama tempat yang benar?",
+    "options": [
+      "Kami berlibur ke danau toba di sumatera utara.",
+      "Kami berlibur ke Danau Toba di Sumatera Utara.",
+      "Kami berlibur ke Danau toba di Sumatera utara.",
+      "Kami berlibur ke danau Toba di sumatera Utara."
+    ],
+    "answer": "Kami berlibur ke Danau Toba di Sumatera Utara.",
+    "hint": "Nama tempat diawali huruf kapital.",
+    "explanation": "Danau Toba dan Sumatera Utara adalah nama tempat.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-03-q19",
+    "skill_id": "ind-B-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Ibu membeli telur, gula, ... tepung. Kata penghubung yang tepat adalah ...",
+    "audio_text": "Ibu membeli telur, gula, titik-titik tepung. Kata penghubung yang tepat adalah titik-titik",
+    "options": [
+      "yang",
+      "di",
+      "dan",
+      "ke"
+    ],
+    "answer": "dan",
+    "hint": "Perincian terakhir memakai kata dan.",
+    "explanation": "Ibu membeli telur, gula, dan tepung.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-03-q20",
+    "skill_id": "ind-B-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Manakah kalimat yang kata depan di, ke, dan dari-nya benar?",
+    "audio_text": "Manakah kalimat yang kata depan di, ke, dan dari-nya benar?",
+    "options": [
+      "Kucing tidur dibawah meja.",
+      "Kucing lari kedalam rumah.",
+      "Kucing datang daribelakang.",
+      "Kucing tidur di bawah meja."
+    ],
+    "answer": "Kucing tidur di bawah meja.",
+    "hint": "Di bawah, ke dalam, dan dari belakang ditulis terpisah.",
+    "explanation": "di bawah adalah kata depan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-03-q21",
+    "skill_id": "ind-B-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "match",
+    "prompt": "Gabungkan di- dengan kata dasar, lalu pasangkan!",
+    "audio_text": "Gabungkan di- dengan kata dasar, lalu pasangkan!",
+    "options": [
+      "bagi=dibagi",
+      "tulis=ditulis",
+      "tanam=ditanam"
+    ],
+    "answer": "bagi=dibagi|tulis=ditulis|tanam=ditanam",
+    "hint": "Awalan di- ditulis serangkai.",
+    "explanation": "bagi=dibagi, tulis=ditulis, tanam=ditanam.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-03-q22",
+    "skill_id": "ind-B-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "match",
+    "prompt": "Pasangkan kata dasar dengan bentuk di- yang ditulis benar!",
+    "audio_text": "Pasangkan kata dasar dengan bentuk di- yang ditulis benar!",
+    "options": [
+      "ambil=diambil",
+      "beli=dibeli",
+      "cuci=dicuci"
+    ],
+    "answer": "ambil=diambil|beli=dibeli|cuci=dicuci",
+    "hint": "Awalan di- ditulis serangkai.",
+    "explanation": "ambil=diambil, beli=dibeli, cuci=dicuci.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-03-q23",
+    "skill_id": "ind-B-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat yang diawali \"Pak Guru\"!",
+    "audio_text": "Susun kata menjadi kalimat yang diawali \"Pak Guru\"!",
+    "options": [
+      "menulis",
+      "nama",
+      "Budi",
+      "di",
+      "papan.",
+      "Pak",
+      "Guru"
+    ],
+    "answer": "Pak,Guru,menulis,nama,Budi,di,papan.",
+    "hint": "Siapa menulis apa, di mana.",
+    "explanation": "Pak Guru menulis nama Budi di papan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-03-q24",
+    "skill_id": "ind-B-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Mengapa \"di meja\" ditulis terpisah, sedangkan \"dibaca\" ditulis serangkai?",
+    "audio_text": "Mengapa \"di meja\" ditulis terpisah, sedangkan \"dibaca\" ditulis serangkai?",
+    "options": [
+      "di meja memakai awalan, dibaca memakai kata depan",
+      "keduanya memakai kata depan",
+      "keduanya memakai awalan",
+      "di meja memakai kata depan, dibaca memakai awalan"
+    ],
+    "answer": "di meja memakai kata depan, dibaca memakai awalan",
+    "hint": "Tanyakan: di depan kata tempat atau kata kerja?",
+    "explanation": "Di depan kata tempat adalah kata depan. Di depan kata kerja adalah awalan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-03-q25",
+    "skill_id": "ind-B-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Manakah kalimat yang semua ejaannya benar?",
+    "audio_text": "Manakah kalimat yang semua ejaannya benar?",
+    "options": [
+      "Pak Made dibantu Putu mengangkat kelapa ke gudang.",
+      "Pak made dibantu Putu mengangkat kelapa ke gudang.",
+      "Pak Made di bantu Putu mengangkat kelapa ke gudang.",
+      "Pak Made dibantu Putu mengangkat kelapa kegudang."
+    ],
+    "answer": "Pak Made dibantu Putu mengangkat kelapa ke gudang.",
+    "hint": "Periksa huruf kapital, di-, dan ke.",
+    "explanation": "Semua aturan dipakai dengan benar pada kalimat ini.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-B-tulis-03-q26",
+    "skill_id": "ind-B-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Manakah kalimat dengan koma yang tepat untuk perincian tiga benda yang dibawa ke taman?",
+    "audio_text": "Manakah kalimat dengan koma yang tepat untuk perincian tiga benda yang dibawa ke taman?",
+    "options": [
+      "Kami membawa tikar bantal, dan bekal, ke taman.",
+      "Kami membawa tikar, bantal, dan bekal ke taman.",
+      "Kami, membawa tikar bantal dan bekal ke taman.",
+      "Kami membawa, tikar, bantal dan, bekal ke taman."
+    ],
+    "answer": "Kami membawa tikar, bantal, dan bekal ke taman.",
+    "hint": "Koma hanya memisahkan benda yang dirinci.",
+    "explanation": "tikar, bantal, dan bekal adalah perincian.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-B-tulis-03-q27",
+    "skill_id": "ind-B-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Manakah kalimat petikan yang benar?",
+    "audio_text": "Manakah kalimat petikan yang benar?",
+    "options": [
+      "Ayah berkata, \"ayo kita berangkat.\"",
+      "Ayah berkata \"Ayo kita berangkat.\"",
+      "Ayah berkata, \"Ayo kita berangkat.\"",
+      "ayah berkata, \"Ayo kita berangkat.\""
+    ],
+    "answer": "Ayah berkata, \"Ayo kita berangkat.\"",
+    "hint": "Petikan langsung diawali huruf kapital dan didahului koma.",
+    "explanation": "Ayah berkata, lalu petikan diawali huruf kapital.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-B-tulis-03-q28",
+    "skill_id": "ind-B-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat yang diawali \"Buku cerita\"!",
+    "audio_text": "Susun kata menjadi kalimat yang diawali \"Buku cerita\"!",
+    "options": [
+      "cerita",
+      "itu",
+      "dipinjam",
+      "Sari",
+      "dari",
+      "perpustakaan.",
+      "Buku"
+    ],
+    "answer": "Buku,cerita,itu,dipinjam,Sari,dari,perpustakaan.",
+    "hint": "Buku apa, dipinjam oleh siapa, dari mana.",
+    "explanation": "Buku cerita itu dipinjam Sari dari perpustakaan.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-B-tulis-03-q29",
+    "skill_id": "ind-B-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Pada \"kemarin adik bertemu rina di surabaya\", kata yang harus berhuruf kapital adalah ...",
+    "audio_text": "Pada \"kemarin adik bertemu rina di surabaya\", kata yang harus berhuruf kapital adalah titik-titik",
+    "options": [
+      "Kemarin, Rina, dan Surabaya",
+      "Rina dan Surabaya saja",
+      "Kemarin, Adik, Rina, dan Surabaya",
+      "Kemarin dan Adik saja"
+    ],
+    "answer": "Kemarin, Rina, dan Surabaya",
+    "hint": "Awal kalimat, nama orang, dan nama kota.",
+    "explanation": "Kemarin (awal kalimat), Rina (nama orang), Surabaya (nama kota).",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-B-tulis-03-q30",
+    "skill_id": "ind-B-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "match",
+    "prompt": "Betulkan penulisan berikut!",
+    "audio_text": "Betulkan penulisan berikut!",
+    "options": [
+      "dirumah=di rumah",
+      "kepasar=ke pasar",
+      "daribali=dari Bali"
+    ],
+    "answer": "dirumah=di rumah|kepasar=ke pasar|daribali=dari Bali",
+    "hint": "Kata depan ditulis terpisah.",
+    "explanation": "di rumah, ke pasar, dan dari Bali ditulis terpisah.",
+    "difficulty": 3
+  }
+]

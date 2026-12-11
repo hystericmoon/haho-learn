@@ -6,7 +6,12 @@
     "type": "mcq",
     "prompt": "Bangun datar segitiga memiliki berapa sisi?",
     "audio_text": "Bangun datar segitiga memiliki berapa sisi?",
-    "options": ["3", "4", "2", "5"],
+    "options": [
+      "3",
+      "4",
+      "2",
+      "5"
+    ],
     "answer": "3",
     "hint": "Ingat namanya: segi-TIGA!",
     "explanation": "Segitiga mempunyai 3 sisi lurus dan 3 titik sudut.",
@@ -19,7 +24,12 @@
     "type": "mcq",
     "prompt": "Benda mana di rumah yang berbentuk lingkaran?",
     "audio_text": "Benda mana di rumah yang permukaannya berbentuk lingkaran?",
-    "options": ["Koin uang logam", "Buku tulis", "Penggaris segitiga", "Pintu kamar"],
+    "options": [
+      "Koin uang logam",
+      "Buku tulis",
+      "Penggaris segitiga",
+      "Pintu kamar"
+    ],
     "answer": "Koin uang logam",
     "hint": "Lingkaran bentuknya bundar tanpa sudut.",
     "explanation": "Koin uang logam berbentuk bundar seperti lingkaran, tidak memiliki sudut.",
@@ -32,7 +42,12 @@
     "type": "mcq",
     "prompt": "Dadu permainan ular tangga berbentuk bangun ruang apa?",
     "audio_text": "Dadu permainan ular tangga berbentuk bangun ruang apa?",
-    "options": ["Kubus", "Bola", "Kerucut", "Tabung"],
+    "options": [
+      "Kubus",
+      "Bola",
+      "Kerucut",
+      "Tabung"
+    ],
     "answer": "Kubus",
     "hint": "Semua 6 sisinya berbentuk persegi yang sama besar.",
     "explanation": "Dadu berbentuk kubus karena memiliki 6 sisi persegi yang sama besar.",
@@ -45,7 +60,11 @@
     "type": "match",
     "prompt": "Pasangkan benda sehari-hari dengan bentuk bangun ruangnya!",
     "audio_text": "Pasangkan setiap benda dengan bentuk bangun ruang yang tepat.",
-    "options": ["Bola sepak=Bola", "Topi ulang tahun=Kerucut", "Kotak sepatu=Balok"],
+    "options": [
+      "Bola sepak=Bola",
+      "Topi ulang tahun=Kerucut",
+      "Kotak sepatu=Balok"
+    ],
     "answer": "Bola sepak=Bola|Topi ulang tahun=Kerucut|Kotak sepatu=Balok",
     "hint": "Topi ulang tahun ujungnya runcing seperti kerucut.",
     "explanation": "Bola sepak berbentuk bola, topi ulang tahun berbentuk kerucut, dan kotak sepatu berbentuk balok.",
@@ -63,5 +82,735 @@
     "hint": "Tambahkan 4 sisi persegi pertama dan 4 sisi persegi kedua.",
     "explanation": "4 + 4 = 8 sisi.",
     "difficulty": 2
+  },
+  {
+    "id": "mat-A-geo-01-q6",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Bangun datar persegi mempunyai ... sisi.",
+    "audio_text": "Bangun datar persegi mempunyai berapa sisi. Pilih: 6, 4, 0, atau 1.",
+    "options": [
+      "6",
+      "4",
+      "0",
+      "1"
+    ],
+    "answer": "4",
+    "hint": "Hitung sisi atau sudut pada gambar bangunnya satu per satu.",
+    "explanation": "Persegi memiliki 4 sisi.",
+    "difficulty": 1,
+    "check": {
+      "expr": "4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-01-q7",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Bangun datar persegi panjang mempunyai ... sisi.",
+    "audio_text": "Bangun datar persegi panjang mempunyai berapa sisi. Pilih: 0, 5, 4, atau 3.",
+    "options": [
+      "0",
+      "5",
+      "4",
+      "3"
+    ],
+    "answer": "4",
+    "hint": "Hitung sisi atau sudut pada gambar bangunnya satu per satu.",
+    "explanation": "Persegi panjang memiliki 4 sisi.",
+    "difficulty": 1,
+    "check": {
+      "expr": "4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-01-q8",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "input",
+    "prompt": "Bangun datar persegi mempunyai ... titik sudut.",
+    "audio_text": "Bangun datar persegi mempunyai berapa titik sudut.",
+    "options": [],
+    "answer": "4",
+    "hint": "Hitung sisi atau sudut pada gambar bangunnya satu per satu.",
+    "explanation": "Persegi memiliki 4 titik sudut.",
+    "difficulty": 1,
+    "check": {
+      "expr": "4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-01-q9",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Bangun datar persegi panjang mempunyai ... titik sudut.",
+    "audio_text": "Bangun datar persegi panjang mempunyai berapa titik sudut. Pilih: 4, 6, 0, atau 1.",
+    "options": [
+      "4",
+      "6",
+      "0",
+      "1"
+    ],
+    "answer": "4",
+    "hint": "Hitung sisi atau sudut pada gambar bangunnya satu per satu.",
+    "explanation": "Persegi panjang memiliki 4 titik sudut.",
+    "difficulty": 1,
+    "check": {
+      "expr": "4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-01-q10",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "input",
+    "prompt": "Bangun datar lingkaran mempunyai ... titik sudut.",
+    "audio_text": "Bangun datar lingkaran mempunyai berapa titik sudut.",
+    "options": [],
+    "answer": "0",
+    "hint": "Lingkaran bundar, tidak ada sudut dan sisi lurus.",
+    "explanation": "Lingkaran tidak memiliki titik sudut, karena bentuknya bundar.",
+    "difficulty": 1,
+    "check": {
+      "expr": "0",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-01-q11",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "input",
+    "prompt": "Bangun datar segitiga mempunyai ... sisi.",
+    "audio_text": "Bangun datar segitiga mempunyai berapa sisi.",
+    "options": [],
+    "answer": "3",
+    "hint": "Hitung sisi atau sudut pada gambar bangunnya satu per satu.",
+    "explanation": "Segitiga memiliki 3 sisi.",
+    "difficulty": 1,
+    "check": {
+      "expr": "3",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-01-q12",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Pintu kelas berbentuk ...",
+    "audio_text": "Pintu kelas berbentuk apa? Pilih: Persegi, Lingkaran, Persegi panjang, atau Segitiga.",
+    "options": [
+      "Persegi",
+      "Lingkaran",
+      "Persegi panjang",
+      "Segitiga"
+    ],
+    "answer": "Persegi panjang",
+    "hint": "Bayangkan bentuk benda itu, lalu hitung sisi dan sudutnya.",
+    "explanation": "Pintu kelas berbentuk persegi panjang.",
+    "difficulty": 1,
+    "check": {
+      "expr": "\"Persegi panjang\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-geo-01-q13",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Roda sepeda berbentuk ...",
+    "audio_text": "Roda sepeda berbentuk apa? Pilih: Segitiga, Persegi panjang, Persegi, atau Lingkaran.",
+    "options": [
+      "Segitiga",
+      "Persegi panjang",
+      "Persegi",
+      "Lingkaran"
+    ],
+    "answer": "Lingkaran",
+    "hint": "Bayangkan bentuk benda itu, lalu hitung sisi dan sudutnya.",
+    "explanation": "Roda sepeda berbentuk lingkaran.",
+    "difficulty": 1,
+    "check": {
+      "expr": "\"Lingkaran\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-geo-01-q14",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Sapu tangan berbentuk ...",
+    "audio_text": "Sapu tangan berbentuk apa? Pilih: Segitiga, Persegi panjang, Persegi, atau Lingkaran.",
+    "options": [
+      "Segitiga",
+      "Persegi panjang",
+      "Persegi",
+      "Lingkaran"
+    ],
+    "answer": "Persegi",
+    "hint": "Bayangkan bentuk benda itu, lalu hitung sisi dan sudutnya.",
+    "explanation": "Sapu tangan berbentuk persegi.",
+    "difficulty": 1,
+    "check": {
+      "expr": "\"Persegi\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-geo-01-q15",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Papan catur berbentuk ...",
+    "audio_text": "Papan catur berbentuk apa? Pilih: Persegi, Segitiga, Lingkaran, atau Persegi panjang.",
+    "options": [
+      "Persegi",
+      "Segitiga",
+      "Lingkaran",
+      "Persegi panjang"
+    ],
+    "answer": "Persegi",
+    "hint": "Bayangkan bentuk benda itu, lalu hitung sisi dan sudutnya.",
+    "explanation": "Papan catur berbentuk persegi.",
+    "difficulty": 1,
+    "check": {
+      "expr": "\"Persegi\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-geo-01-q16",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Ada 3 lingkaran dan 5 segitiga. Berapa banyak bangun semuanya?",
+    "audio_text": "Ada 3 lingkaran dan 5 segitiga. Berapa banyak bangun semuanya? Pilih: 7, 9, 15, atau 8.",
+    "options": [
+      "7",
+      "9",
+      "15",
+      "8"
+    ],
+    "answer": "8",
+    "hint": "Tambahkan banyak bangun pertama dan kedua.",
+    "explanation": "3 + 5 = 8 bangun.",
+    "difficulty": 1,
+    "check": {
+      "expr": "3+5",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-01-q17",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Ada 6 lingkaran dan 5 persegi. Berapa banyak bangun semuanya?",
+    "audio_text": "Ada 6 lingkaran dan 5 persegi. Berapa banyak bangun semuanya? Pilih: 1, 10, 30, atau 11.",
+    "options": [
+      "1",
+      "10",
+      "30",
+      "11"
+    ],
+    "answer": "11",
+    "hint": "Tambahkan banyak bangun pertama dan kedua.",
+    "explanation": "6 + 5 = 11 bangun.",
+    "difficulty": 1,
+    "check": {
+      "expr": "6+5",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-01-q18",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "input",
+    "prompt": "Ada 2 segitiga dan 3 persegi panjang. Berapa banyak bangun semuanya?",
+    "audio_text": "Ada 2 segitiga dan 3 persegi panjang. Berapa banyak bangun semuanya?",
+    "options": [],
+    "answer": "5",
+    "hint": "Tambahkan banyak bangun pertama dan kedua.",
+    "explanation": "2 + 3 = 5 bangun.",
+    "difficulty": 1,
+    "check": {
+      "expr": "2+3",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-01-q19",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Ada 3 lingkaran dan 5 persegi. Berapa banyak bangun semuanya?",
+    "audio_text": "Ada 3 lingkaran dan 5 persegi. Berapa banyak bangun semuanya? Pilih: 9, 7, 8, atau 15.",
+    "options": [
+      "9",
+      "7",
+      "8",
+      "15"
+    ],
+    "answer": "8",
+    "hint": "Tambahkan banyak bangun pertama dan kedua.",
+    "explanation": "3 + 5 = 8 bangun.",
+    "difficulty": 1,
+    "check": {
+      "expr": "3+5",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-01-q20",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Di rak atas ada 6 buku dan di rak bawah ada 3 buku. Berapa buku seluruhnya?",
+    "audio_text": "Di rak atas ada 6 buku dan di rak bawah ada 3 buku. Berapa buku seluruhnya? Pilih: 8, 18, 9, atau 3.",
+    "options": [
+      "8",
+      "18",
+      "9",
+      "3"
+    ],
+    "answer": "9",
+    "hint": "Jumlahkan benda di atas dan di bawah.",
+    "explanation": "6 + 3 = 9.",
+    "difficulty": 1,
+    "check": {
+      "expr": "6+3",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-01-q21",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Di rak atas ada 6 bola dan di rak bawah ada 6 bola. Berapa bola seluruhnya?",
+    "audio_text": "Di rak atas ada 6 bola dan di rak bawah ada 6 bola. Berapa bola seluruhnya? Pilih: 36, 14, 11, atau 12.",
+    "options": [
+      "36",
+      "14",
+      "11",
+      "12"
+    ],
+    "answer": "12",
+    "hint": "Jumlahkan benda di atas dan di bawah.",
+    "explanation": "6 + 6 = 12.",
+    "difficulty": 1,
+    "check": {
+      "expr": "6+6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-01-q22",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Di rak atas ada 3 bola dan di rak bawah ada 6 bola. Berapa bola seluruhnya?",
+    "audio_text": "Di rak atas ada 3 bola dan di rak bawah ada 6 bola. Berapa bola seluruhnya? Pilih: 10, 18, 9, atau 8.",
+    "options": [
+      "10",
+      "18",
+      "9",
+      "8"
+    ],
+    "answer": "9",
+    "hint": "Jumlahkan benda di atas dan di bawah.",
+    "explanation": "3 + 6 = 9.",
+    "difficulty": 1,
+    "check": {
+      "expr": "3+6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-01-q23",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Ada 4 persegi panjang. Berapa jumlah seluruh sisinya?",
+    "audio_text": "Ada 4 persegi panjang. Berapa jumlah seluruh sisinya? Pilih: 17, 15, 4, atau 16.",
+    "options": [
+      "17",
+      "15",
+      "4",
+      "16"
+    ],
+    "answer": "16",
+    "hint": "Setiap persegi panjang punya 4 sisi. Jumlahkan sisi tiap bangun.",
+    "explanation": "4 × 4 = 16 sisi.",
+    "difficulty": 2,
+    "check": {
+      "expr": "4*4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-01-q24",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Ada 3 persegi. Berapa jumlah seluruh sisinya?",
+    "audio_text": "Ada 3 persegi. Berapa jumlah seluruh sisinya? Pilih: 7, 12, 11, atau 13.",
+    "options": [
+      "7",
+      "12",
+      "11",
+      "13"
+    ],
+    "answer": "12",
+    "hint": "Setiap persegi punya 4 sisi. Jumlahkan sisi tiap bangun.",
+    "explanation": "4 × 3 = 12 sisi.",
+    "difficulty": 2,
+    "check": {
+      "expr": "3*4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-01-q25",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Ada 3 segitiga. Berapa jumlah seluruh sisinya?",
+    "audio_text": "Ada 3 segitiga. Berapa jumlah seluruh sisinya? Pilih: 6, 3, 9, atau 10.",
+    "options": [
+      "6",
+      "3",
+      "9",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Setiap segitiga punya 3 sisi. Jumlahkan sisi tiap bangun.",
+    "explanation": "3 × 3 = 9 sisi.",
+    "difficulty": 2,
+    "check": {
+      "expr": "3*3",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-01-q26",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Ada 3 persegi panjang. Berapa jumlah seluruh sisinya?",
+    "audio_text": "Ada 3 persegi panjang. Berapa jumlah seluruh sisinya? Pilih: 12, 13, 7, atau 11.",
+    "options": [
+      "12",
+      "13",
+      "7",
+      "11"
+    ],
+    "answer": "12",
+    "hint": "Setiap persegi panjang punya 4 sisi. Jumlahkan sisi tiap bangun.",
+    "explanation": "4 × 3 = 12 sisi.",
+    "difficulty": 2,
+    "check": {
+      "expr": "3*4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-01-q27",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Ada 3 persegi panjang dan 3 persegi. Berapa jumlah seluruh titik sudutnya?",
+    "audio_text": "Ada 3 persegi panjang dan 3 persegi. Berapa jumlah seluruh titik sudutnya? Pilih: 6, 24, 25, atau 12.",
+    "options": [
+      "6",
+      "24",
+      "25",
+      "12"
+    ],
+    "answer": "24",
+    "hint": "Hitung titik sudut tiap jenis bangun, lalu jumlahkan.",
+    "explanation": "3×4 + 3×4 = 24.",
+    "difficulty": 2,
+    "check": {
+      "expr": "3*4+3*4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-01-q28",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Ada 1 segitiga dan 3 persegi. Berapa jumlah seluruh titik sudutnya?",
+    "audio_text": "Ada 1 segitiga dan 3 persegi. Berapa jumlah seluruh titik sudutnya? Pilih: 3, 4, 14, atau 15.",
+    "options": [
+      "3",
+      "4",
+      "14",
+      "15"
+    ],
+    "answer": "15",
+    "hint": "Hitung titik sudut tiap jenis bangun, lalu jumlahkan.",
+    "explanation": "1×3 + 3×4 = 15.",
+    "difficulty": 2,
+    "check": {
+      "expr": "1*3+3*4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-01-q29",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "input",
+    "prompt": "Ada 1 segitiga dan 2 persegi. Berapa jumlah seluruh titik sudutnya?",
+    "audio_text": "Ada 1 segitiga dan 2 persegi. Berapa jumlah seluruh titik sudutnya?",
+    "options": [],
+    "answer": "11",
+    "hint": "Hitung titik sudut tiap jenis bangun, lalu jumlahkan.",
+    "explanation": "1×3 + 2×4 = 11.",
+    "difficulty": 2,
+    "check": {
+      "expr": "1*3+2*4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-01-q30",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Kardus mi instan berbentuk ...",
+    "audio_text": "Kardus mi instan berbentuk apa? Pilih: Balok, Bola, Kerucut, atau Kubus.",
+    "options": [
+      "Balok",
+      "Bola",
+      "Kerucut",
+      "Kubus"
+    ],
+    "answer": "Balok",
+    "hint": "Ingat bentuk benda itu: bundar, runcing, atau bersudut.",
+    "explanation": "Kardus mi instan berbentuk balok.",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"Balok\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-geo-01-q31",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Kotak dadu mainan ular tangga bergambar mata dadu berbentuk ...",
+    "audio_text": "Kotak dadu mainan ular tangga bergambar mata dadu berbentuk apa? Pilih: Kubus, Bola, Kerucut, atau Balok.",
+    "options": [
+      "Kubus",
+      "Bola",
+      "Kerucut",
+      "Balok"
+    ],
+    "answer": "Kubus",
+    "hint": "Ingat bentuk benda itu: bundar, runcing, atau bersudut.",
+    "explanation": "Kotak dadu mainan ular tangga bergambar mata dadu berbentuk kubus.",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"Kubus\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-geo-01-q32",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Dadu berbentuk ...",
+    "audio_text": "Dadu berbentuk apa? Pilih: Kerucut, Bola, Balok, atau Kubus.",
+    "options": [
+      "Kerucut",
+      "Bola",
+      "Balok",
+      "Kubus"
+    ],
+    "answer": "Kubus",
+    "hint": "Ingat bentuk benda itu: bundar, runcing, atau bersudut.",
+    "explanation": "Dadu berbentuk kubus.",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"Kubus\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-geo-01-q33",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "input",
+    "prompt": "Ada 3 balok. Berapa jumlah seluruh sisinya?",
+    "audio_text": "Ada 3 balok. Berapa jumlah seluruh sisinya?",
+    "options": [],
+    "answer": "18",
+    "hint": "Bayangkan kotak atau dadu, lalu hitung satu per satu.",
+    "explanation": "Jawabannya 18.",
+    "difficulty": 3,
+    "check": {
+      "expr": "3*6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-01-q34",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Ada 2 balok. Berapa jumlah seluruh sisinya?",
+    "audio_text": "Ada 2 balok. Berapa jumlah seluruh sisinya? Pilih: 14, 11, 12, atau 13.",
+    "options": [
+      "14",
+      "11",
+      "12",
+      "13"
+    ],
+    "answer": "12",
+    "hint": "Bayangkan kotak atau dadu, lalu hitung satu per satu.",
+    "explanation": "Jawabannya 12.",
+    "difficulty": 3,
+    "check": {
+      "expr": "2*6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-01-q35",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Sebuah kubus memiliki ... sisi.",
+    "audio_text": "Sebuah kubus memiliki berapa sisi. Pilih: 4, 6, 7, atau 5.",
+    "options": [
+      "4",
+      "6",
+      "7",
+      "5"
+    ],
+    "answer": "6",
+    "hint": "Bayangkan kotak atau dadu, lalu hitung satu per satu.",
+    "explanation": "Jawabannya 6.",
+    "difficulty": 3,
+    "check": {
+      "expr": "6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-01-q36",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "input",
+    "prompt": "Ada 4 kotak berbentuk balok. Berapa jumlah seluruh rusuknya?",
+    "audio_text": "Ada 4 kotak berbentuk balok. Berapa jumlah seluruh rusuknya?",
+    "options": [],
+    "answer": "48",
+    "hint": "Bayangkan kotak atau dadu, lalu hitung satu per satu.",
+    "explanation": "Jawabannya 48.",
+    "difficulty": 3,
+    "check": {
+      "expr": "4*12",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-01-q37",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Sebuah kubus memiliki ... titik sudut.",
+    "audio_text": "Sebuah kubus memiliki berapa titik sudut. Pilih: 7, 10, 8, atau 6.",
+    "options": [
+      "7",
+      "10",
+      "8",
+      "6"
+    ],
+    "answer": "8",
+    "hint": "Bayangkan kotak atau dadu, lalu hitung satu per satu.",
+    "explanation": "Jawabannya 8.",
+    "difficulty": 3,
+    "check": {
+      "expr": "8",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-01-q38",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Sebuah balok memiliki ... rusuk.",
+    "audio_text": "Sebuah balok memiliki berapa rusuk. Pilih: 13, 11, 10, atau 12.",
+    "options": [
+      "13",
+      "11",
+      "10",
+      "12"
+    ],
+    "answer": "12",
+    "hint": "Bayangkan kotak atau dadu, lalu hitung satu per satu.",
+    "explanation": "Jawabannya 12.",
+    "difficulty": 3,
+    "check": {
+      "expr": "12",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-01-q39",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "input",
+    "prompt": "Sebuah balok memiliki ... sisi.",
+    "audio_text": "Sebuah balok memiliki berapa sisi.",
+    "options": [],
+    "answer": "6",
+    "hint": "Bayangkan kotak atau dadu, lalu hitung satu per satu.",
+    "explanation": "Jawabannya 6.",
+    "difficulty": 3,
+    "check": {
+      "expr": "6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-01-q40",
+    "skill_id": "mat-A-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Ada 4 balok. Berapa jumlah seluruh sisinya?",
+    "audio_text": "Ada 4 balok. Berapa jumlah seluruh sisinya? Pilih: 25, 23, 22, atau 24.",
+    "options": [
+      "25",
+      "23",
+      "22",
+      "24"
+    ],
+    "answer": "24",
+    "hint": "Bayangkan kotak atau dadu, lalu hitung satu per satu.",
+    "explanation": "Jawabannya 24.",
+    "difficulty": 3,
+    "check": {
+      "expr": "4*6",
+      "fmt": "int"
+    }
   }
 ]

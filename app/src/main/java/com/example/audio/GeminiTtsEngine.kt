@@ -110,8 +110,13 @@ class GeminiTtsEngine(context: Context) {
         safeVoice: String,
         useEnglish: Boolean,
         slowMode: Boolean,
-        cleaned: String
-    ): String = "$MODEL_NAME|$safeVoice|$useEnglish|$slowMode|$cleaned"
+        cleaned: String,
+        useArabic: Boolean = false
+    ): String = if (useArabic) {
+        "$MODEL_NAME|$safeVoice|ar|$slowMode|$cleaned"
+    } else {
+        "$MODEL_NAME|$safeVoice|$useEnglish|$slowMode|$cleaned"
+    }
 
     private fun getCachedClip(cacheKey: String): CachedAudioClip? {
         synchronized(cacheLock) {
@@ -140,14 +145,15 @@ class GeminiTtsEngine(context: Context) {
         text: String,
         voiceName: String,
         useEnglish: Boolean,
-        slowMode: Boolean
+        slowMode: Boolean,
+        useArabic: Boolean = false
     ) {
         val cleaned = text.trim()
         if (cleaned.isBlank() || cleaned.length > MAX_PREFETCH_CHARS) return
         if (AppCheckStatus.isGeminiBlocked() || AppCheckStatus.needsRetryRefresh()) return
 
         val safeVoice = AVAILABLE_VOICES.firstOrNull { it.id == voiceName }?.id ?: DEFAULT_VOICE
-        val cacheKey = buildCacheKey(safeVoice, useEnglish, slowMode, cleaned)
+        val cacheKey = buildCacheKey(safeVoice, useEnglish, slowMode, cleaned, useArabic)
 
         if (getCachedClip(cacheKey) != null) return
 
@@ -157,7 +163,7 @@ class GeminiTtsEngine(context: Context) {
         }
 
         try {
-            val prompt = buildTtsPrompt(cleaned, useEnglish, slowMode)
+            val prompt = buildTtsPrompt(cleaned, useEnglish, slowMode, useArabic)
             val clip = withTimeout(PREFETCH_TIMEOUT_MS) {
                 val buffer = ByteArrayOutputStream()
                 var resolvedMime = DEFAULT_PCM_MIME
@@ -201,13 +207,14 @@ class GeminiTtsEngine(context: Context) {
         useEnglish: Boolean,
         slowMode: Boolean,
         speechRate: Float,
-        onAudioStarted: () -> Unit = {}
+        onAudioStarted: () -> Unit = {},
+        useArabic: Boolean = false
     ): Result<Unit> {
         val cleaned = text.trim()
         if (cleaned.isBlank()) return Result.success(Unit)
 
         val safeVoice = AVAILABLE_VOICES.firstOrNull { it.id == voiceName }?.id ?: DEFAULT_VOICE
-        val cacheKey = buildCacheKey(safeVoice, useEnglish, slowMode, cleaned)
+        val cacheKey = buildCacheKey(safeVoice, useEnglish, slowMode, cleaned, useArabic)
         val effectiveSpeed = if (slowMode) {
             0.84f
         } else {
@@ -236,7 +243,7 @@ class GeminiTtsEngine(context: Context) {
 
         // 3. Real-time streaming path: stream PCM chunks straight to AudioTrack as they arrive.
         return streamAndPlay(
-            prompt = buildTtsPrompt(cleaned, useEnglish, slowMode),
+            prompt = buildTtsPrompt(cleaned, useEnglish, slowMode, useArabic),
             safeVoice = safeVoice,
             cacheKey = cacheKey,
             speed = effectiveSpeed,
@@ -482,9 +489,11 @@ class GeminiTtsEngine(context: Context) {
         }
     }
 
-    private fun buildTtsPrompt(text: String, useEnglish: Boolean, slowMode: Boolean): String {
+    private fun buildTtsPrompt(text: String, useEnglish: Boolean, slowMode: Boolean, useArabic: Boolean = false): String {
         // Concise instructions minimize input token processing time before first audio frame.
         return when {
+            useArabic && slowMode -> "Read this Arabic text slowly and clearly in Modern Standard Arabic, following every vowel mark (harakat), for children:\n$text"
+            useArabic -> "Read this Arabic text clearly in Modern Standard Arabic, following every vowel mark (harakat), for children:\n$text"
             useEnglish && slowMode -> "Read slowly and clearly for kids:\n$text"
             useEnglish -> "Read warmly and clearly for kids:\n$text"
             slowMode -> "Bacakan perlahan dan jelas per suku kata:\n$text"

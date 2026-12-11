@@ -1,0 +1,827 @@
+[
+  {
+    "id": "mat-C-bil-03-q1",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Nilai angka 9 pada bilangan 771.194 adalah ...",
+    "audio_text": "Nilai angka 9 pada bilangan 771.194 adalah berapa",
+    "options": [
+      "9",
+      "900",
+      "90",
+      "10"
+    ],
+    "answer": "90",
+    "hint": "Lihat angka itu ada di tempat satuan, puluhan, ratusan, ribuan, dan seterusnya.",
+    "explanation": "Angka 9 berada di tempat bernilai 10, jadi nilainya 9 × 10 = 90.",
+    "difficulty": 1,
+    "check": {
+      "expr": "9*10",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q2",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Nilai angka 4 pada bilangan 734.951 adalah ...",
+    "audio_text": "Nilai angka 4 pada bilangan 734.951 adalah berapa",
+    "options": [],
+    "answer": "4.000",
+    "hint": "Lihat angka itu ada di tempat satuan, puluhan, ratusan, ribuan, dan seterusnya.",
+    "explanation": "Angka 4 berada di tempat bernilai 1.000, jadi nilainya 4 × 1.000 = 4.000.",
+    "difficulty": 1,
+    "check": {
+      "expr": "4*1000",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q3",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Nilai angka 6 pada bilangan 137.446 adalah ...",
+    "audio_text": "Nilai angka 6 pada bilangan 137.446 adalah berapa",
+    "options": [],
+    "answer": "6",
+    "hint": "Lihat angka itu ada di tempat satuan, puluhan, ratusan, ribuan, dan seterusnya.",
+    "explanation": "Angka 6 berada di tempat bernilai 1, jadi nilainya 6 × 1 = 6.",
+    "difficulty": 1,
+    "check": {
+      "expr": "6*1",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q4",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Nilai angka 8 pada bilangan 418.797 adalah ...",
+    "audio_text": "Nilai angka 8 pada bilangan 418.797 adalah berapa",
+    "options": [
+      "8.000",
+      "800",
+      "1.000",
+      "80.000"
+    ],
+    "answer": "8.000",
+    "hint": "Lihat angka itu ada di tempat satuan, puluhan, ratusan, ribuan, dan seterusnya.",
+    "explanation": "Angka 8 berada di tempat bernilai 1.000, jadi nilainya 8 × 1.000 = 8.000.",
+    "difficulty": 1,
+    "check": {
+      "expr": "8*1000",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q5",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Nilai angka 6 pada bilangan 389.365 adalah ...",
+    "audio_text": "Nilai angka 6 pada bilangan 389.365 adalah berapa",
+    "options": [
+      "600",
+      "6",
+      "60",
+      "10"
+    ],
+    "answer": "60",
+    "hint": "Lihat angka itu ada di tempat satuan, puluhan, ratusan, ribuan, dan seterusnya.",
+    "explanation": "Angka 6 berada di tempat bernilai 10, jadi nilainya 6 × 10 = 60.",
+    "difficulty": 1,
+    "check": {
+      "expr": "6*10",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q6",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Bulatkan 52.547 ke puluhan terdekat. Hasilnya ...",
+    "audio_text": "Bulatkan 52.547 ke puluhan terdekat. Hasilnya berapa",
+    "options": [
+      "52.500",
+      "52.540",
+      "52.550",
+      "52.560"
+    ],
+    "answer": "52.550",
+    "hint": "Lihat angka di tempat sebelah kanan. Jika 5 atau lebih, naik. Jika kurang dari 5, tetap.",
+    "explanation": "Pembulatan ke puluhan terdekat memberi 52.550.",
+    "difficulty": 1,
+    "check": {
+      "expr": "round_to(52547,10)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q7",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Bulatkan 616.724 ke puluh ribuan terdekat. Hasilnya ...",
+    "audio_text": "Bulatkan 616.724 ke puluh ribuan terdekat. Hasilnya berapa",
+    "options": [
+      "620.000",
+      "616.700",
+      "630.000",
+      "610.000"
+    ],
+    "answer": "620.000",
+    "hint": "Lihat angka di tempat sebelah kanan. Jika 5 atau lebih, naik. Jika kurang dari 5, tetap.",
+    "explanation": "Pembulatan ke puluh ribuan terdekat memberi 620.000.",
+    "difficulty": 1,
+    "check": {
+      "expr": "round_to(616724,10000)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q8",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Bulatkan 73.661 ke puluh ribuan terdekat. Hasilnya ...",
+    "audio_text": "Bulatkan 73.661 ke puluh ribuan terdekat. Hasilnya berapa",
+    "options": [
+      "70.000",
+      "80.000",
+      "60.000",
+      "73.700"
+    ],
+    "answer": "70.000",
+    "hint": "Lihat angka di tempat sebelah kanan. Jika 5 atau lebih, naik. Jika kurang dari 5, tetap.",
+    "explanation": "Pembulatan ke puluh ribuan terdekat memberi 70.000.",
+    "difficulty": 1,
+    "check": {
+      "expr": "round_to(73661,10000)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q9",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Bulatkan 269.163 ke ratusan terdekat. Hasilnya ...",
+    "audio_text": "Bulatkan 269.163 ke ratusan terdekat. Hasilnya berapa",
+    "options": [
+      "269.200",
+      "269.100",
+      "269.300",
+      "269.000"
+    ],
+    "answer": "269.200",
+    "hint": "Lihat angka di tempat sebelah kanan. Jika 5 atau lebih, naik. Jika kurang dari 5, tetap.",
+    "explanation": "Pembulatan ke ratusan terdekat memberi 269.200.",
+    "difficulty": 1,
+    "check": {
+      "expr": "round_to(269163,100)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q10",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Bulatkan 486.317 ke ribuan terdekat. Hasilnya ...",
+    "audio_text": "Bulatkan 486.317 ke ribuan terdekat. Hasilnya berapa",
+    "options": [
+      "485.000",
+      "486.000",
+      "487.000",
+      "486.300"
+    ],
+    "answer": "486.000",
+    "hint": "Lihat angka di tempat sebelah kanan. Jika 5 atau lebih, naik. Jika kurang dari 5, tetap.",
+    "explanation": "Pembulatan ke ribuan terdekat memberi 486.000.",
+    "difficulty": 1,
+    "check": {
+      "expr": "round_to(486317,1000)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q11",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 444.897 + 382.311 = ...",
+    "audio_text": "Hitunglah: 444.897 ditambah 382.311 sama dengan berapa",
+    "options": [
+      "828.208",
+      "837.208",
+      "726.108",
+      "827.208"
+    ],
+    "answer": "827.208",
+    "hint": "Jumlahkan dari satuan. Jangan lupa angka simpanan.",
+    "explanation": "444.897 + 382.311 = 827.208.",
+    "difficulty": 1,
+    "check": {
+      "expr": "444897+382311",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q12",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Hitunglah: 267.871 + 76.141 = ...",
+    "audio_text": "Hitunglah: 267.871 ditambah 76.141 sama dengan berapa",
+    "options": [],
+    "answer": "344.012",
+    "hint": "Jumlahkan dari satuan. Jangan lupa angka simpanan.",
+    "explanation": "267.871 + 76.141 = 344.012.",
+    "difficulty": 1,
+    "check": {
+      "expr": "267871+76141",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q13",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 431.248 + 218.172 = ...",
+    "audio_text": "Hitunglah: 431.248 ditambah 218.172 sama dengan berapa",
+    "options": [
+      "649.310",
+      "649.320",
+      "650.420",
+      "649.420"
+    ],
+    "answer": "649.420",
+    "hint": "Jumlahkan dari satuan. Jangan lupa angka simpanan.",
+    "explanation": "431.248 + 218.172 = 649.420.",
+    "difficulty": 1,
+    "check": {
+      "expr": "431248+218172",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q14",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 212.673 + 258.058 = ...",
+    "audio_text": "Hitunglah: 212.673 ditambah 258.058 sama dengan berapa",
+    "options": [
+      "471.731",
+      "460.621",
+      "470.631",
+      "470.731"
+    ],
+    "answer": "470.731",
+    "hint": "Jumlahkan dari satuan. Jangan lupa angka simpanan.",
+    "explanation": "212.673 + 258.058 = 470.731.",
+    "difficulty": 1,
+    "check": {
+      "expr": "212673+258058",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q15",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Bilangan terkecil di antara 393.484, 394.348, 393.448, 339.448 adalah ...",
+    "audio_text": "Bilangan terkecil di antara 393.484, 394.348, 393.448, 339.448 adalah berapa",
+    "options": [
+      "394.348",
+      "393.448",
+      "393.484",
+      "339.448"
+    ],
+    "answer": "339.448",
+    "hint": "Bandingkan angka dari tempat paling kiri.",
+    "explanation": "Bandingkan dari angka paling kiri. Bilangan terkecil adalah 339.448.",
+    "difficulty": 1,
+    "check": {
+      "expr": "min([393484,394348,393448,339448])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q16",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Bilangan terkecil di antara 855.088, 850.588, 855.808, 585.088 adalah ...",
+    "audio_text": "Bilangan terkecil di antara 855.088, 850.588, 855.808, 585.088 adalah berapa",
+    "options": [
+      "850.588",
+      "585.088",
+      "855.088",
+      "855.808"
+    ],
+    "answer": "585.088",
+    "hint": "Bandingkan angka dari tempat paling kiri.",
+    "explanation": "Bandingkan dari angka paling kiri. Bilangan terkecil adalah 585.088.",
+    "difficulty": 1,
+    "check": {
+      "expr": "min([855088,850588,855808,585088])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q17",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Bilangan terkecil di antara 682.619, 862.169, 862.619, 866.219 adalah ...",
+    "audio_text": "Bilangan terkecil di antara 682.619, 862.169, 862.619, 866.219 adalah berapa",
+    "options": [
+      "682.619",
+      "862.169",
+      "866.219",
+      "862.619"
+    ],
+    "answer": "682.619",
+    "hint": "Bandingkan angka dari tempat paling kiri.",
+    "explanation": "Bandingkan dari angka paling kiri. Bilangan terkecil adalah 682.619.",
+    "difficulty": 1,
+    "check": {
+      "expr": "min([682619,862169,862619,866219])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q18",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 214.824 − 206.159 = ...",
+    "audio_text": "Hitunglah: 214.824 dikurangi 206.159 sama dengan berapa",
+    "options": [
+      "8.665",
+      "18.665",
+      "9.665",
+      "12.735"
+    ],
+    "answer": "8.665",
+    "hint": "Jika angka atas lebih kecil, pinjam dari angka di sebelah kiri.",
+    "explanation": "214.824 − 206.159 = 8.665.",
+    "difficulty": 2,
+    "check": {
+      "expr": "214824-206159",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q19",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Hitunglah: 872.478 − 109.419 = ...",
+    "audio_text": "Hitunglah: 872.478 dikurangi 109.419 sama dengan berapa",
+    "options": [],
+    "answer": "763.059",
+    "hint": "Jika angka atas lebih kecil, pinjam dari angka di sebelah kiri.",
+    "explanation": "872.478 − 109.419 = 763.059.",
+    "difficulty": 2,
+    "check": {
+      "expr": "872478-109419",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q20",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Hitunglah: 833.317 − 772.920 = ...",
+    "audio_text": "Hitunglah: 833.317 dikurangi 772.920 sama dengan berapa",
+    "options": [],
+    "answer": "60.397",
+    "hint": "Jika angka atas lebih kecil, pinjam dari angka di sebelah kiri.",
+    "explanation": "833.317 − 772.920 = 60.397.",
+    "difficulty": 2,
+    "check": {
+      "expr": "833317-772920",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q21",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Hitunglah: 626.604 − 560.495 = ...",
+    "audio_text": "Hitunglah: 626.604 dikurangi 560.495 sama dengan berapa",
+    "options": [],
+    "answer": "66.109",
+    "hint": "Jika angka atas lebih kecil, pinjam dari angka di sebelah kiri.",
+    "explanation": "626.604 − 560.495 = 66.109.",
+    "difficulty": 2,
+    "check": {
+      "expr": "626604-560495",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q22",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Hitunglah: 726.322 − 690.101 = ...",
+    "audio_text": "Hitunglah: 726.322 dikurangi 690.101 sama dengan berapa",
+    "options": [],
+    "answer": "36.221",
+    "hint": "Jika angka atas lebih kecil, pinjam dari angka di sebelah kiri.",
+    "explanation": "726.322 − 690.101 = 36.221.",
+    "difficulty": 2,
+    "check": {
+      "expr": "726322-690101",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q23",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Pak Tani memanen 29 karung jagung. Setiap karung berisi 35 kg. Berapa kg jagung seluruhnya?",
+    "audio_text": "Pak Tani memanen 29 karung jagung. Setiap karung berisi 35 kg. Berapa kg jagung seluruhnya?",
+    "options": [
+      "1.115",
+      "10.150",
+      "1.015",
+      "980"
+    ],
+    "answer": "1.015",
+    "hint": "Banyak kelompok dikali isi tiap kelompok.",
+    "explanation": "29 × 35 = 1.015.",
+    "difficulty": 2,
+    "check": {
+      "expr": "29*35",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q24",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Sebuah pabrik roti membuat 25 loyang roti. Setiap loyang berisi 68 roti. Berapa roti seluruhnya?",
+    "audio_text": "Sebuah pabrik roti membuat 25 loyang roti. Setiap loyang berisi 68 roti. Berapa roti seluruhnya?",
+    "options": [
+      "17.000",
+      "1.700",
+      "1.632",
+      "170"
+    ],
+    "answer": "1.700",
+    "hint": "Banyak kelompok dikali isi tiap kelompok.",
+    "explanation": "25 × 68 = 1.700.",
+    "difficulty": 2,
+    "check": {
+      "expr": "25*68",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q25",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Koperasi sekolah membeli 47 dus pensil. Setiap dus berisi 40 batang. Berapa batang pensil seluruhnya?",
+    "audio_text": "Koperasi sekolah membeli 47 dus pensil. Setiap dus berisi 40 batang. Berapa batang pensil seluruhnya?",
+    "options": [
+      "87",
+      "188",
+      "1.880",
+      "18.800"
+    ],
+    "answer": "1.880",
+    "hint": "Banyak kelompok dikali isi tiap kelompok.",
+    "explanation": "47 × 40 = 1.880.",
+    "difficulty": 2,
+    "check": {
+      "expr": "47*40",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q26",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Toko Bu Dewi menerima 23 peti jeruk. Setiap peti berisi 80 buah. Berapa buah jeruk seluruhnya?",
+    "audio_text": "Toko Bu Dewi menerima 23 peti jeruk. Setiap peti berisi 80 buah. Berapa buah jeruk seluruhnya?",
+    "options": [],
+    "answer": "1.840",
+    "hint": "Banyak kelompok dikali isi tiap kelompok.",
+    "explanation": "23 × 80 = 1.840.",
+    "difficulty": 2,
+    "check": {
+      "expr": "23*80",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q27",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Toko Bu Citra menerima 34 peti jeruk. Setiap peti berisi 53 buah. Berapa buah jeruk seluruhnya?",
+    "audio_text": "Toko Bu Citra menerima 34 peti jeruk. Setiap peti berisi 53 buah. Berapa buah jeruk seluruhnya?",
+    "options": [],
+    "answer": "1.802",
+    "hint": "Banyak kelompok dikali isi tiap kelompok.",
+    "explanation": "34 × 53 = 1.802.",
+    "difficulty": 2,
+    "check": {
+      "expr": "34*53",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q28",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Taksirlah hasil 6.829 − 1.563 dengan membulatkan setiap bilangan ke ribuan terdekat.",
+    "audio_text": "Taksirlah hasil 6.829 dikurangi 1.563 dengan membulatkan setiap bilangan ke ribuan terdekat.",
+    "options": [
+      "5.000",
+      "5.266",
+      "5.200",
+      "6.000"
+    ],
+    "answer": "5.000",
+    "hint": "Bulatkan dulu tiap bilangan ke ribuan terdekat, baru hitung.",
+    "explanation": "6.829 ≈ 7.000 dan 1.563 ≈ 2.000. Hasil taksiran: 5.000.",
+    "difficulty": 2,
+    "check": {
+      "expr": "round_to(6829,1000)-round_to(1563,1000)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q29",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Taksirlah hasil 6.139 + 3.865 dengan membulatkan setiap bilangan ke ribuan terdekat.",
+    "audio_text": "Taksirlah hasil 6.139 ditambah 3.865 dengan membulatkan setiap bilangan ke ribuan terdekat.",
+    "options": [
+      "10.000",
+      "11.000",
+      "10.004",
+      "9.000"
+    ],
+    "answer": "10.000",
+    "hint": "Bulatkan dulu tiap bilangan ke ribuan terdekat, baru hitung.",
+    "explanation": "6.139 ≈ 6.000 dan 3.865 ≈ 4.000. Hasil taksiran: 10.000.",
+    "difficulty": 2,
+    "check": {
+      "expr": "round_to(6139,1000)+round_to(3865,1000)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q30",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Taksirlah hasil 4.294 − 2.747 dengan membulatkan setiap bilangan ke ribuan terdekat.",
+    "audio_text": "Taksirlah hasil 4.294 dikurangi 2.747 dengan membulatkan setiap bilangan ke ribuan terdekat.",
+    "options": [
+      "1.547",
+      "2.000",
+      "1.000",
+      "1.600"
+    ],
+    "answer": "1.000",
+    "hint": "Bulatkan dulu tiap bilangan ke ribuan terdekat, baru hitung.",
+    "explanation": "4.294 ≈ 4.000 dan 2.747 ≈ 3.000. Hasil taksiran: 1.000.",
+    "difficulty": 2,
+    "check": {
+      "expr": "round_to(4294,1000)-round_to(2747,1000)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q31",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Taksirlah hasil 9.199 − 7.788 dengan membulatkan setiap bilangan ke ribuan terdekat.",
+    "audio_text": "Taksirlah hasil 9.199 dikurangi 7.788 dengan membulatkan setiap bilangan ke ribuan terdekat.",
+    "options": [
+      "1.411",
+      "2.000",
+      "1.400",
+      "1.000"
+    ],
+    "answer": "1.000",
+    "hint": "Bulatkan dulu tiap bilangan ke ribuan terdekat, baru hitung.",
+    "explanation": "9.199 ≈ 9.000 dan 7.788 ≈ 8.000. Hasil taksiran: 1.000.",
+    "difficulty": 2,
+    "check": {
+      "expr": "round_to(9199,1000)-round_to(7788,1000)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q32",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Sebanyak 10.088 butir telur dibagi sama banyak ke 13 warung. Setiap warung mendapat ... butir.",
+    "audio_text": "Sebanyak 10.088 butir telur dibagi sama banyak ke 13 warung. Setiap warung mendapat berapa butir.",
+    "options": [],
+    "answer": "776",
+    "hint": "Gunakan pembagian bersusun.",
+    "explanation": "10.088 : 13 = 776.",
+    "difficulty": 2,
+    "check": {
+      "expr": "10088//13",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q33",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Koperasi membagikan 8.695 buku tulis sama banyak kepada 37 sekolah. Tiap sekolah mendapat ... buku.",
+    "audio_text": "Koperasi membagikan 8.695 buku tulis sama banyak kepada 37 sekolah. Tiap sekolah mendapat berapa buku.",
+    "options": [
+      "235",
+      "2.350",
+      "8.658",
+      "272"
+    ],
+    "answer": "235",
+    "hint": "Gunakan pembagian bersusun.",
+    "explanation": "8.695 : 37 = 235.",
+    "difficulty": 2,
+    "check": {
+      "expr": "8695//37",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q34",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Koperasi membagikan 4.380 buku tulis sama banyak kepada 30 sekolah. Tiap sekolah mendapat ... buku.",
+    "audio_text": "Koperasi membagikan 4.380 buku tulis sama banyak kepada 30 sekolah. Tiap sekolah mendapat berapa buku.",
+    "options": [
+      "176",
+      "156",
+      "146",
+      "1.460"
+    ],
+    "answer": "146",
+    "hint": "Gunakan pembagian bersusun.",
+    "explanation": "4.380 : 30 = 146.",
+    "difficulty": 2,
+    "check": {
+      "expr": "4380//30",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q35",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Pak Kadek memanen 62.255 kg padi pada minggu pertama dan 29.259 kg pada minggu kedua. Sebanyak 74.500 kg dijual ke koperasi. Berapa kg padi yang tersisa?",
+    "audio_text": "Pak Kadek memanen 62.255 kg padi pada minggu pertama dan 29.259 kg pada minggu kedua. Sebanyak 74.500 kg dijual ke koperasi. Berapa kg padi yang tersisa?",
+    "options": [
+      "18.014",
+      "-12.245",
+      "91.514",
+      "17.014"
+    ],
+    "answer": "17.014",
+    "hint": "Jumlahkan dua hasil panen dulu, lalu kurangi yang dijual.",
+    "explanation": "62.255 + 29.259 = 91.514. Lalu 91.514 − 74.500 = 17.014.",
+    "difficulty": 3,
+    "check": {
+      "expr": "(62255+29259)-74500",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q36",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Maria menabung Rp160.817 pada bulan Januari dan Rp294.789 pada bulan Februari. Ia mengambil Rp130.000 untuk membeli sepeda. Berapa sisa tabungannya?",
+    "audio_text": "Maria menabung 160.817 rupiah pada bulan Januari dan 294.789 rupiah pada bulan Februari. Ia mengambil 130.000 rupiah untuk membeli sepeda. Berapa sisa tabungannya?",
+    "options": [
+      "Rp585.606",
+      "Rp325.606",
+      "Rp455.606",
+      "Rp30.817"
+    ],
+    "answer": "Rp325.606",
+    "hint": "Jumlahkan tabungan dulu, lalu kurangi uang yang diambil.",
+    "explanation": "Rp160.817 + Rp294.789 = Rp455.606. Lalu Rp455.606 − Rp130.000 = Rp325.606.",
+    "difficulty": 3,
+    "check": {
+      "expr": "(160817+294789)-130000",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q37",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Pak Joko memanen 71.379 kg padi pada minggu pertama dan 58.982 kg pada minggu kedua. Sebanyak 28.000 kg dijual ke koperasi. Berapa kg padi yang tersisa?",
+    "audio_text": "Pak Joko memanen 71.379 kg padi pada minggu pertama dan 58.982 kg pada minggu kedua. Sebanyak 28.000 kg dijual ke koperasi. Berapa kg padi yang tersisa?",
+    "options": [],
+    "answer": "102.361",
+    "hint": "Jumlahkan dua hasil panen dulu, lalu kurangi yang dijual.",
+    "explanation": "71.379 + 58.982 = 130.361. Lalu 130.361 − 28.000 = 102.361.",
+    "difficulty": 3,
+    "check": {
+      "expr": "(71379+58982)-28000",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q38",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hasan menabung Rp152.220 pada bulan Januari dan Rp216.558 pada bulan Februari. Ia mengambil Rp90.000 untuk membeli sepeda. Berapa sisa tabungannya?",
+    "audio_text": "Hasan menabung 152.220 rupiah pada bulan Januari dan 216.558 rupiah pada bulan Februari. Ia mengambil 90.000 rupiah untuk membeli sepeda. Berapa sisa tabungannya?",
+    "options": [
+      "Rp62.220",
+      "Rp458.778",
+      "Rp368.778",
+      "Rp278.778"
+    ],
+    "answer": "Rp278.778",
+    "hint": "Jumlahkan tabungan dulu, lalu kurangi uang yang diambil.",
+    "explanation": "Rp152.220 + Rp216.558 = Rp368.778. Lalu Rp368.778 − Rp90.000 = Rp278.778.",
+    "difficulty": 3,
+    "check": {
+      "expr": "(152220+216558)-90000",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q39",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Yohanes menabung Rp301.947 pada bulan Januari dan Rp251.187 pada bulan Februari. Ia mengambil Rp115.000 untuk membeli sepeda. Berapa sisa tabungannya?",
+    "audio_text": "Yohanes menabung 301.947 rupiah pada bulan Januari dan 251.187 rupiah pada bulan Februari. Ia mengambil 115.000 rupiah untuk membeli sepeda. Berapa sisa tabungannya?",
+    "options": [
+      "Rp438.134",
+      "Rp553.134",
+      "Rp186.947",
+      "Rp448.134"
+    ],
+    "answer": "Rp438.134",
+    "hint": "Jumlahkan tabungan dulu, lalu kurangi uang yang diambil.",
+    "explanation": "Rp301.947 + Rp251.187 = Rp553.134. Lalu Rp553.134 − Rp115.000 = Rp438.134.",
+    "difficulty": 3,
+    "check": {
+      "expr": "(301947+251187)-115000",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-bil-03-q40",
+    "skill_id": "mat-C-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Ani menabung Rp262.606 pada bulan Januari dan Rp273.493 pada bulan Februari. Ia mengambil Rp155.000 untuk membeli sepeda. Berapa sisa tabungannya?",
+    "audio_text": "Ani menabung 262.606 rupiah pada bulan Januari dan 273.493 rupiah pada bulan Februari. Ia mengambil 155.000 rupiah untuk membeli sepeda. Berapa sisa tabungannya?",
+    "options": [
+      "Rp691.099",
+      "Rp536.099",
+      "Rp381.099",
+      "Rp107.606"
+    ],
+    "answer": "Rp381.099",
+    "hint": "Jumlahkan tabungan dulu, lalu kurangi uang yang diambil.",
+    "explanation": "Rp262.606 + Rp273.493 = Rp536.099. Lalu Rp536.099 − Rp155.000 = Rp381.099.",
+    "difficulty": 3,
+    "check": {
+      "expr": "(262606+273493)-155000",
+      "fmt": "rp"
+    }
+  }
+]

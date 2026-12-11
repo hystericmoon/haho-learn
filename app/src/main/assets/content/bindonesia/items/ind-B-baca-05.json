@@ -1,0 +1,137 @@
+{
+  "id": "ind-B-baca-05",
+  "cp_ref": "046/H/KR/2025:ind-B-membaca",
+  "title": "Membuat Pot dari Botol Bekas",
+  "scene": "classroom",
+  "paragraphs": [
+    "Bu Nia mengajak murid kelas empat di Medan membuat pot dari botol plastik bekas. Kegiatan ini membantu mengurangi sampah di sekolah. Murid-murid pun gembira karena botol yang tadinya akan dibuang bisa menjadi benda berguna. Alat dan bahan yang dibutuhkan adalah botol plastik bekas, gunting, tanah, bibit cabai, dan air.",
+    "Langkah pertama, bersihkan botol dengan air sampai tidak ada sisa minuman. Kedua, potong botol menjadi dua bagian dengan gunting. Hati-hati, mintalah bantuan guru untuk memotong. Ketiga, buat beberapa lubang kecil di dasar botol agar air tidak menggenang.",
+    "Keempat, isi botol dengan tanah sampai tiga perempat penuh. Kelima, tanam bibit cabai di tengah tanah lalu tutup dengan tanah tipis. Pastikan tanah tidak terlalu padat supaya akar mudah tumbuh. Terakhir, siram bibit dengan sedikit air.",
+    "Letakkan pot di tempat yang terkena sinar matahari. Siram setiap pagi. Dalam dua minggu, daun cabai akan tumbuh. Jika ada daun yang layu, pindahkan pot ke tempat yang lebih teduh."
+  ],
+  "audio_text": "Membuat Pot dari Botol Bekas. Bu Nia mengajak murid kelas empat di Medan membuat pot dari botol plastik bekas. Kegiatan ini membantu mengurangi sampah di sekolah. Murid-murid pun gembira karena botol yang tadinya akan dibuang bisa menjadi benda berguna. Alat dan bahan yang dibutuhkan adalah botol plastik bekas, gunting, tanah, bibit cabai, dan air. Langkah pertama, bersihkan botol dengan air sampai tidak ada sisa minuman. Kedua, potong botol menjadi dua bagian dengan gunting. Hati-hati, mintalah bantuan guru untuk memotong. Ketiga, buat beberapa lubang kecil di dasar botol agar air tidak menggenang. Keempat, isi botol dengan tanah sampai tiga perempat penuh. Kelima, tanam bibit cabai di tengah tanah lalu tutup dengan tanah tipis. Pastikan tanah tidak terlalu padat supaya akar mudah tumbuh. Terakhir, siram bibit dengan sedikit air. Letakkan pot di tempat yang terkena sinar matahari. Siram setiap pagi. Dalam dua minggu, daun cabai akan tumbuh. Jika ada daun yang layu, pindahkan pot ke tempat yang lebih teduh.",
+  "vocabulary": [
+    {
+      "word": "Menggenang",
+      "meaning": "Berkumpul dan diam di satu tempat, misalnya air."
+    },
+    {
+      "word": "Bibit",
+      "meaning": "Tanaman muda yang siap ditanam."
+    },
+    {
+      "word": "Bekas",
+      "meaning": "Sudah pernah dipakai."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ind-B-baca-05-q1",
+      "skill_id": "ind-B-baca-05-s1",
+      "cp_ref": "046/H/KR/2025:ind-B-membaca",
+      "type": "mcq",
+      "prompt": "Bahan utama yang dipakai untuk membuat pot adalah ...",
+      "audio_text": "Bahan utama yang dipakai untuk membuat pot adalah titik-titik",
+      "options": [
+        "botol plastik bekas",
+        "kaleng cat",
+        "kardus tebal",
+        "batu bata"
+      ],
+      "answer": "botol plastik bekas",
+      "hint": "Baca paragraf pertama.",
+      "explanation": "Pot dibuat dari botol plastik bekas.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-B-baca-05-q2",
+      "skill_id": "ind-B-baca-05-s1",
+      "cp_ref": "046/H/KR/2025:ind-B-membaca",
+      "type": "mcq",
+      "prompt": "Arti kata \"menggenang\" pada teks adalah ...",
+      "audio_text": "Arti kata \"menggenang\" pada teks adalah titik-titik",
+      "options": [
+        "mengalir deras",
+        "berkumpul dan diam di satu tempat",
+        "menguap ke udara",
+        "menyerap ke tanah"
+      ],
+      "answer": "berkumpul dan diam di satu tempat",
+      "hint": "Air tidak boleh tertahan di botol.",
+      "explanation": "Air yang menggenang terkumpul diam.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-B-baca-05-q3",
+      "skill_id": "ind-B-baca-05-s1",
+      "cp_ref": "046/H/KR/2025:ind-B-membaca",
+      "type": "mcq",
+      "prompt": "Langkah apa yang dilakukan setelah botol dipotong menjadi dua bagian?",
+      "audio_text": "Langkah apa yang dilakukan setelah botol dipotong menjadi dua bagian?",
+      "options": [
+        "Menanam bibit cabai",
+        "Mengisi botol dengan tanah",
+        "Membuat lubang kecil di dasar botol",
+        "Menyiram bibit"
+      ],
+      "answer": "Membuat lubang kecil di dasar botol",
+      "hint": "Cari langkah kedua dan ketiga.",
+      "explanation": "Langkah ketiga adalah membuat lubang kecil.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-B-baca-05-q4",
+      "skill_id": "ind-B-baca-05-s1",
+      "cp_ref": "046/H/KR/2025:ind-B-membaca",
+      "type": "mcq",
+      "prompt": "Mengapa guru perlu membantu saat memotong botol?",
+      "audio_text": "Mengapa guru perlu membantu saat memotong botol?",
+      "options": [
+        "Karena botol sangat mahal",
+        "Karena murid tidak boleh menanam",
+        "Karena guru ingin lebih cepat",
+        "Karena gunting dapat melukai tangan"
+      ],
+      "answer": "Karena gunting dapat melukai tangan",
+      "hint": "Pikirkan keselamatan.",
+      "explanation": "Memotong butuh kehati-hatian.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-B-baca-05-q5",
+      "skill_id": "ind-B-baca-05-s1",
+      "cp_ref": "046/H/KR/2025:ind-B-membaca",
+      "type": "mcq",
+      "prompt": "Teks tersebut berisi tentang ...",
+      "audio_text": "Teks tersebut berisi tentang titik-titik",
+      "options": [
+        "cara membuat pot dari botol bekas",
+        "cara menjual cabai",
+        "sejarah kota Medan",
+        "jenis botol plastik"
+      ],
+      "answer": "cara membuat pot dari botol bekas",
+      "hint": "Apa yang dijelaskan dari awal sampai akhir?",
+      "explanation": "Teks menjelaskan langkah membuat pot dari botol bekas.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-B-baca-05-q6",
+      "skill_id": "ind-B-baca-05-s1",
+      "cp_ref": "046/H/KR/2025:ind-B-membaca",
+      "type": "mcq",
+      "prompt": "Manfaat kegiatan ini adalah ...",
+      "audio_text": "Manfaat kegiatan ini adalah titik-titik",
+      "options": [
+        "menambah sampah plastik",
+        "mengurangi sampah dan menanam tanaman",
+        "menutup sinar matahari",
+        "membuat tanah menjadi keras"
+      ],
+      "answer": "mengurangi sampah dan menanam tanaman",
+      "hint": "Lihat tujuan di paragraf pertama.",
+      "explanation": "Botol bekas dipakai lagi sehingga sampah berkurang.",
+      "difficulty": 1
+    }
+  ]
+}

@@ -1,0 +1,542 @@
+[
+  {
+    "id": "ind-B-tulis-02-q1",
+    "skill_id": "ind-B-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Kata dasar \"lari\" diberi awalan ber- menjadi ...",
+    "audio_text": "Kata dasar \"lari\" diberi awalan ber- menjadi titik-titik",
+    "options": [
+      "berlari",
+      "belari",
+      "melari",
+      "perlari"
+    ],
+    "answer": "berlari",
+    "hint": "Awalan ber- ditulis utuh di depan kata dasar.",
+    "explanation": "ber- + lari = berlari.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-02-q2",
+    "skill_id": "ind-B-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Kata dasar \"main\" diberi awalan ber- menjadi ...",
+    "audio_text": "Kata dasar \"main\" diberi awalan ber- menjadi titik-titik",
+    "options": [
+      "bemain",
+      "bermain",
+      "memain",
+      "dimain"
+    ],
+    "answer": "bermain",
+    "hint": "Tambahkan ber- di depan kata main.",
+    "explanation": "ber- + main = bermain.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-02-q3",
+    "skill_id": "ind-B-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Kata dasar \"tulis\" diberi awalan me- menjadi ...",
+    "audio_text": "Kata dasar \"tulis\" diberi awalan me- menjadi titik-titik",
+    "options": [
+      "mentulis",
+      "metulis",
+      "menulis",
+      "mengtulis"
+    ],
+    "answer": "menulis",
+    "hint": "Huruf t pada awal kata dasar luluh.",
+    "explanation": "me- + tulis = menulis (t luluh).",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-02-q4",
+    "skill_id": "ind-B-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Kata dasar \"sapu\" diberi awalan me- menjadi ...",
+    "audio_text": "Kata dasar \"sapu\" diberi awalan me- menjadi titik-titik",
+    "options": [
+      "mesapu",
+      "mensapu",
+      "mengsapu",
+      "menyapu"
+    ],
+    "answer": "menyapu",
+    "hint": "Huruf s pada awal kata dasar luluh menjadi ny.",
+    "explanation": "me- + sapu = menyapu (s luluh).",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-02-q5",
+    "skill_id": "ind-B-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Ayah ... kayu bakar di halaman. (kata dasar: potong)",
+    "audio_text": "Ayah titik-titik kayu bakar di halaman. (kata dasar: potong)",
+    "options": [
+      "memotong",
+      "mempotong",
+      "mepotong",
+      "mengpotong"
+    ],
+    "answer": "memotong",
+    "hint": "Huruf p luluh bila bertemu me-.",
+    "explanation": "me- + potong = memotong (p luluh).",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-02-q6",
+    "skill_id": "ind-B-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Kata dasar \"baca\" diberi awalan me- menjadi ...",
+    "audio_text": "Kata dasar \"baca\" diberi awalan me- menjadi titik-titik",
+    "options": [
+      "mebaca",
+      "membaca",
+      "mengbaca",
+      "bebaca"
+    ],
+    "answer": "membaca",
+    "hint": "Sebelum huruf b, me- berubah menjadi mem-.",
+    "explanation": "me- + baca = membaca.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-02-q7",
+    "skill_id": "ind-B-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "match",
+    "prompt": "Pasangkan kata dasar dengan bentuk kata kerja me- yang benar!",
+    "audio_text": "Pasangkan kata dasar dengan bentuk kata kerja me- yang benar!",
+    "options": [
+      "cuci=mencuci",
+      "cari=mencari",
+      "ambil=mengambil"
+    ],
+    "answer": "cuci=mencuci|cari=mencari|ambil=mengambil",
+    "hint": "Sebelum huruf c, me- berubah menjadi men-.",
+    "explanation": "cuci=mencuci, cari=mencari, ambil=mengambil.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-02-q8",
+    "skill_id": "ind-B-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "match",
+    "prompt": "Cocokkan kata dasar dengan bentuk ber- yang tepat!",
+    "audio_text": "Cocokkan kata dasar dengan bentuk ber- yang tepat!",
+    "options": [
+      "nyanyi=bernyanyi",
+      "ternak=beternak",
+      "sepeda=bersepeda"
+    ],
+    "answer": "nyanyi=bernyanyi|ternak=beternak|sepeda=bersepeda",
+    "hint": "Tambahkan ber- di depan kata nyanyi.",
+    "explanation": "nyanyi=bernyanyi, ternak=beternak, sepeda=bersepeda.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-02-q9",
+    "skill_id": "ind-B-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Kata berikut yang memakai awalan ber- adalah ...",
+    "audio_text": "Kata berikut yang memakai awalan ber- adalah titik-titik",
+    "options": [
+      "berlari",
+      "menulis",
+      "membaca",
+      "menyapu"
+    ],
+    "answer": "berlari",
+    "hint": "Awalan ber- diawali huruf b-e-r.",
+    "explanation": "Berlari memakai ber-. Kata yang lain memakai me-.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-02-q10",
+    "skill_id": "ind-B-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "match",
+    "prompt": "Pasangkan kata dasar dengan bentuk me- yang benar!",
+    "audio_text": "Pasangkan kata dasar dengan bentuk me- yang benar!",
+    "options": [
+      "sapu=menyapu",
+      "tulis=menulis",
+      "cuci=mencuci"
+    ],
+    "answer": "sapu=menyapu|tulis=menulis|cuci=mencuci",
+    "hint": "Perhatikan huruf pertama kata dasar.",
+    "explanation": "sapu menjadi menyapu, tulis menjadi menulis, cuci menjadi mencuci.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-02-q11",
+    "skill_id": "ind-B-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Awalan ber- pada kata \"bersepeda\" bermakna ...",
+    "audio_text": "Awalan ber- pada kata \"bersepeda\" bermakna titik-titik",
+    "options": [
+      "membuat sepeda",
+      "membeli sepeda",
+      "memakai atau menggunakan sepeda",
+      "menjual sepeda"
+    ],
+    "answer": "memakai atau menggunakan sepeda",
+    "hint": "Bersepeda berarti naik atau memakai sepeda.",
+    "explanation": "Awalan ber- dapat bermakna memakai atau menggunakan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-02-q12",
+    "skill_id": "ind-B-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Adik ... di sungai pada hari libur. (kata dasar: renang)",
+    "audio_text": "Adik titik-titik di sungai pada hari libur. (kata dasar: renang)",
+    "options": [
+      "berrenang",
+      "merenang",
+      "direnang",
+      "berenang"
+    ],
+    "answer": "berenang",
+    "hint": "Pada kata renang, huruf r tidak ditulis dua kali.",
+    "explanation": "ber- + renang = berenang.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-02-q13",
+    "skill_id": "ind-B-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat tentang kebun.",
+    "audio_text": "Susun kata menjadi kalimat tentang kebun.",
+    "options": [
+      "Tani",
+      "berkebun",
+      "setiap",
+      "pagi.",
+      "Pak"
+    ],
+    "answer": "Pak,Tani,berkebun,setiap,pagi.",
+    "hint": "Mulai dari nama orang.",
+    "explanation": "Pak Tani berkebun setiap pagi.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-02-q14",
+    "skill_id": "ind-B-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "ber- + ajar menjadi ...",
+    "audio_text": "ber- + ajar menjadi titik-titik",
+    "options": [
+      "berajar",
+      "belajar",
+      "bejajar",
+      "mengajar"
+    ],
+    "answer": "belajar",
+    "hint": "Ada bentuk khusus: bunyi r berubah menjadi l.",
+    "explanation": "ber- + ajar = belajar (pengecualian).",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-02-q15",
+    "skill_id": "ind-B-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Kakak ... di toko buku. (ber- + kerja)",
+    "audio_text": "Kakak titik-titik di toko buku. (ber- + kerja)",
+    "options": [
+      "berkerja",
+      "mengerja",
+      "bekerja",
+      "perkerja"
+    ],
+    "answer": "bekerja",
+    "hint": "Pada kata kerja, ber- ditulis be-.",
+    "explanation": "ber- + kerja = bekerja.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-02-q16",
+    "skill_id": "ind-B-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Kata dasar \"kirim\" diberi awalan me- menjadi ...",
+    "audio_text": "Kata dasar \"kirim\" diberi awalan me- menjadi titik-titik",
+    "options": [
+      "mekirim",
+      "mengkirim",
+      "menkirim",
+      "mengirim"
+    ],
+    "answer": "mengirim",
+    "hint": "Huruf k luluh dan muncul ng.",
+    "explanation": "me- + kirim = mengirim (k luluh).",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-02-q17",
+    "skill_id": "ind-B-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "match",
+    "prompt": "Cocokkan kata dasar dengan bentuk me- yang benar!",
+    "audio_text": "Cocokkan kata dasar dengan bentuk me- yang benar!",
+    "options": [
+      "pilih=memilih",
+      "pakai=memakai",
+      "buat=membuat"
+    ],
+    "answer": "pilih=memilih|pakai=memakai|buat=membuat",
+    "hint": "Huruf p luluh.",
+    "explanation": "pilih=memilih, pakai=memakai, buat=membuat.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-02-q18",
+    "skill_id": "ind-B-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Kata dasar \"gambar\" diberi awalan me- menjadi ...",
+    "audio_text": "Kata dasar \"gambar\" diberi awalan me- menjadi titik-titik",
+    "options": [
+      "megambar",
+      "menggambar",
+      "mengambar",
+      "mengkambar"
+    ],
+    "answer": "menggambar",
+    "hint": "Huruf g tidak luluh. Tambahkan meng-.",
+    "explanation": "me- + gambar = menggambar.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-02-q19",
+    "skill_id": "ind-B-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "match",
+    "prompt": "Pasangkan kata dasar dengan bentuk ber- yang benar!",
+    "audio_text": "Pasangkan kata dasar dengan bentuk ber- yang benar!",
+    "options": [
+      "main=bermain",
+      "kebun=berkebun",
+      "renang=berenang"
+    ],
+    "answer": "main=bermain|kebun=berkebun|renang=berenang",
+    "hint": "Awalan ber- ditulis di depan kata dasar.",
+    "explanation": "main menjadi bermain, kebun menjadi berkebun, renang menjadi berenang.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-02-q20",
+    "skill_id": "ind-B-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat yang memakai imbuhan dengan benar adalah ...",
+    "audio_text": "Kalimat yang memakai imbuhan dengan benar adalah titik-titik",
+    "options": [
+      "Ibu menmasak nasi di dapur.",
+      "Ibu mengmasak nasi di dapur.",
+      "Ibu memmasak nasi di dapur.",
+      "Ibu memasak nasi di dapur."
+    ],
+    "answer": "Ibu memasak nasi di dapur.",
+    "hint": "Huruf m pada awal kata dasar tidak luluh dan tidak ditambah huruf lain.",
+    "explanation": "me- + masak = memasak.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-02-q21",
+    "skill_id": "ind-B-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Manakah kalimat yang awalan ber- nya benar?",
+    "audio_text": "Manakah kalimat yang awalan ber- nya benar?",
+    "options": [
+      "Dina bermain layang-layang di lapangan.",
+      "Dina bemain layang-layang di lapangan.",
+      "Dina memain layang-layang di lapangan.",
+      "Dina bermmain layang-layang di lapangan."
+    ],
+    "answer": "Dina bermain layang-layang di lapangan.",
+    "hint": "Awalan ber- + main.",
+    "explanation": "ber- + main = bermain.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-02-q22",
+    "skill_id": "ind-B-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat tentang bunga.",
+    "audio_text": "Susun kata menjadi kalimat tentang bunga.",
+    "options": [
+      "menyiram",
+      "bunga",
+      "mawar",
+      "di",
+      "halaman.",
+      "Ibu"
+    ],
+    "answer": "Ibu,menyiram,bunga,mawar,di,halaman.",
+    "hint": "Siapa, melakukan apa, pada siapa atau apa, di mana.",
+    "explanation": "Ibu menyiram bunga mawar di halaman.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-02-q23",
+    "skill_id": "ind-B-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Bentuk kata kerja dari me- + tolong adalah ...",
+    "audio_text": "Bentuk kata kerja dari me- + tolong adalah titik-titik",
+    "options": [
+      "mentolong",
+      "metolong",
+      "menolong",
+      "mengtolong"
+    ],
+    "answer": "menolong",
+    "hint": "Huruf t luluh.",
+    "explanation": "me- + tolong = menolong (t luluh).",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-02-q24",
+    "skill_id": "ind-B-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Kata dasar dari \"menanam\" adalah ...",
+    "audio_text": "Kata dasar dari \"menanam\" adalah titik-titik",
+    "options": [
+      "nanam",
+      "anam",
+      "manam",
+      "tanam"
+    ],
+    "answer": "tanam",
+    "hint": "Hilangkan me- dan kembalikan huruf yang luluh.",
+    "explanation": "menanam berasal dari me- + tanam.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-02-q25",
+    "skill_id": "ind-B-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Kata dasar dari \"berenang\" adalah ...",
+    "audio_text": "Kata dasar dari \"berenang\" adalah titik-titik",
+    "options": [
+      "renang",
+      "enang",
+      "benang",
+      "ernang"
+    ],
+    "answer": "renang",
+    "hint": "Hilangkan awalan ber-.",
+    "explanation": "berenang berasal dari ber- + renang.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-B-tulis-02-q26",
+    "skill_id": "ind-B-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Kata dasar \"kupas\" diberi awalan me- menjadi ...",
+    "audio_text": "Kata dasar \"kupas\" diberi awalan me- menjadi titik-titik",
+    "options": [
+      "mengkupas",
+      "mengupas",
+      "mekupas",
+      "menkupas"
+    ],
+    "answer": "mengupas",
+    "hint": "Huruf k luluh.",
+    "explanation": "me- + kupas = mengupas.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-B-tulis-02-q27",
+    "skill_id": "ind-B-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Bentuk kata kerja dari ber- + ternak adalah ...",
+    "audio_text": "Bentuk kata kerja dari ber- + ternak adalah titik-titik",
+    "options": [
+      "beternak",
+      "berternak",
+      "menternak",
+      "mengternak"
+    ],
+    "answer": "beternak",
+    "hint": "Kata ternak memakai bentuk be- tanpa r.",
+    "explanation": "ber- + ternak = beternak.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-B-tulis-02-q28",
+    "skill_id": "ind-B-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Satu kata berikut salah penulisannya. Kata yang salah adalah ...",
+    "audio_text": "Satu kata berikut salah penulisannya. Kata yang salah adalah titik-titik",
+    "options": [
+      "menulis",
+      "mencuci",
+      "membaca",
+      "mesapu"
+    ],
+    "answer": "mesapu",
+    "hint": "Cari kata yang awalannya tidak sesuai aturan luluh.",
+    "explanation": "Yang benar: menyapu.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-B-tulis-02-q29",
+    "skill_id": "ind-B-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat tentang dapur.",
+    "audio_text": "Susun kata menjadi kalimat tentang dapur.",
+    "options": [
+      "Ibu",
+      "memasak",
+      "di",
+      "dapur.",
+      "Kakak",
+      "membantu"
+    ],
+    "answer": "Kakak,membantu,Ibu,memasak,di,dapur.",
+    "hint": "Siapa membantu siapa, lalu melakukan apa.",
+    "explanation": "Kakak membantu Ibu memasak di dapur.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-B-tulis-02-q30",
+    "skill_id": "ind-B-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Nenek ... baju untuk cucunya. (kata dasar: jahit)",
+    "audio_text": "Nenek titik-titik baju untuk cucunya. (kata dasar: jahit)",
+    "options": [
+      "mejahit",
+      "menjahit",
+      "menjajit",
+      "mengjahit"
+    ],
+    "answer": "menjahit",
+    "hint": "Huruf j memakai awalan men-.",
+    "explanation": "me- + jahit = menjahit.",
+    "difficulty": 3
+  }
+]

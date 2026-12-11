@@ -1,0 +1,138 @@
+{
+  "id": "ind-C-baca-02",
+  "cp_ref": "046/H/KR/2025:ind-C-membaca",
+  "title": "Burung Pipit di Sawah Kakek",
+  "scene": "ricefield",
+  "paragraphs": [
+    "Pagi itu kabut tipis masih menyelimuti sawah milik Kakek Made di Tabanan, Bali. Wayan dan adiknya, Kadek, berjalan di pematang sambil membawa dua keranjang kecil berisi bekal. Kakek sudah lebih dulu tiba dan sedang memeriksa saluran air di pinggir petak. Padi di sawah mulai menguning dan merunduk karena bulirnya sudah berat.",
+    "Tiba-tiba Wayan berhenti melangkah. Di tengah sawah, puluhan burung pipit hinggap dan mematuk bulir padi. \"Wah, padi Kakek bisa habis!\" seru Wayan dengan cemas. Ia berlari sambil melambaikan tangan, tetapi burung-burung itu hanya terbang sebentar lalu kembali lagi ke tempat semula.",
+    "Kakek Made datang dengan langkah tenang. \"Jangan dikejar terus, Cu. Kita buat orang-orangan sawah dan penggaduh dari kaleng bekas,\" katanya. Wayan segera mengumpulkan bambu, Kadek membawa baju lama dari rumah, dan Kakek mengikat tali panjang pada beberapa kaleng yang berisi kerikil.",
+    "Menjelang siang, orang-orangan sawah sudah berdiri tegak di tengah padi. Kakek menarik tali, dan kaleng-kaleng itu berbunyi nyaring. Burung-burung pipit terbang menjauh dan tidak berani kembali. Wayan dan Kadek bersorak gembira sambil bertepuk tangan.",
+    "Sore harinya, mereka duduk di dangau sambil menikmati singkong rebus yang masih hangat. \"Ternyata cara yang tenang lebih ampuh daripada marah-marah,\" kata Wayan. Kakek tersenyum. \"Betul, Cu. Masalah besar sering selesai dengan akal yang sabar.\""
+  ],
+  "audio_text": "Burung Pipit di Sawah Kakek. Pagi itu kabut tipis masih menyelimuti sawah milik Kakek Made di Tabanan, Bali. Wayan dan adiknya, Kadek, berjalan di pematang sambil membawa dua keranjang kecil berisi bekal. Kakek sudah lebih dulu tiba dan sedang memeriksa saluran air di pinggir petak. Padi di sawah mulai menguning dan merunduk karena bulirnya sudah berat. Tiba-tiba Wayan berhenti melangkah. Di tengah sawah, puluhan burung pipit hinggap dan mematuk bulir padi. \"Wah, padi Kakek bisa habis!\" seru Wayan dengan cemas. Ia berlari sambil melambaikan tangan, tetapi burung-burung itu hanya terbang sebentar lalu kembali lagi ke tempat semula. Kakek Made datang dengan langkah tenang. \"Jangan dikejar terus, Cu. Kita buat orang-orangan sawah dan penggaduh dari kaleng bekas,\" katanya. Wayan segera mengumpulkan bambu, Kadek membawa baju lama dari rumah, dan Kakek mengikat tali panjang pada beberapa kaleng yang berisi kerikil. Menjelang siang, orang-orangan sawah sudah berdiri tegak di tengah padi. Kakek menarik tali, dan kaleng-kaleng itu berbunyi nyaring. Burung-burung pipit terbang menjauh dan tidak berani kembali. Wayan dan Kadek bersorak gembira sambil bertepuk tangan. Sore harinya, mereka duduk di dangau sambil menikmati singkong rebus yang masih hangat. \"Ternyata cara yang tenang lebih ampuh daripada marah-marah,\" kata Wayan. Kakek tersenyum. \"Betul, Cu. Masalah besar sering selesai dengan akal yang sabar.\"",
+  "vocabulary": [
+    {
+      "word": "Pematang",
+      "meaning": "Jalan kecil berupa gundukan tanah di antara petak-petak sawah."
+    },
+    {
+      "word": "Merunduk",
+      "meaning": "Menunduk ke bawah, di sini karena bulir padi sudah berat."
+    },
+    {
+      "word": "Dangau",
+      "meaning": "Gubuk kecil di tengah sawah tempat petani beristirahat."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ind-C-baca-02-q1",
+      "skill_id": "ind-C-baca-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-C-membaca",
+      "type": "mcq",
+      "prompt": "Apa yang dilakukan puluhan burung pipit di sawah Kakek Made?",
+      "audio_text": "Apa yang dilakukan puluhan burung pipit di sawah Kakek Made?",
+      "options": [
+        "Mematuk bulir padi",
+        "Membuat sarang di pematang",
+        "Mencabut batang padi",
+        "Minum air di parit"
+      ],
+      "answer": "Mematuk bulir padi",
+      "hint": "Baca paragraf kedua.",
+      "explanation": "Pada paragraf kedua, burung pipit hinggap dan mematuk bulir padi.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-C-baca-02-q2",
+      "skill_id": "ind-C-baca-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-C-membaca",
+      "type": "mcq",
+      "prompt": "Apa makna kata \"merunduk\" pada kalimat pertama teks?",
+      "audio_text": "Apa makna kata merunduk pada kalimat pertama teks?",
+      "options": [
+        "Tumbuh sangat tinggi",
+        "Menunduk karena bulirnya berat",
+        "Kering dan layu",
+        "Terbang ke atas"
+      ],
+      "answer": "Menunduk karena bulirnya berat",
+      "hint": "Perhatikan kata sesudahnya: bulirnya sudah berat.",
+      "explanation": "Padi yang bulirnya berat akan menunduk atau merunduk.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-C-baca-02-q3",
+      "skill_id": "ind-C-baca-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-C-membaca",
+      "type": "mcq",
+      "prompt": "Urutan kejadian yang benar adalah ...",
+      "audio_text": "Urutan kejadian yang benar adalah titik-titik",
+      "options": [
+        "Orang-orangan sawah berdiri, burung datang, Wayan mengejar",
+        "Burung pergi, Wayan mengumpulkan bambu, Kakek datang",
+        "Burung dikejar, Kakek mengajak membuat orang-orangan sawah, burung pergi",
+        "Kakek menarik tali, burung datang, Wayan cemas"
+      ],
+      "answer": "Burung dikejar, Kakek mengajak membuat orang-orangan sawah, burung pergi",
+      "hint": "Susun dari paragraf kedua sampai keempat.",
+      "explanation": "Wayan lebih dulu mengejar burung, lalu Kakek mengajak membuat orang-orangan sawah, dan akhirnya burung pergi.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-C-baca-02-q4",
+      "skill_id": "ind-C-baca-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-C-membaca",
+      "type": "mcq",
+      "prompt": "Mengapa burung pipit kembali setelah Wayan mengusirnya dengan melambai?",
+      "audio_text": "Mengapa burung pipit kembali setelah Wayan mengusirnya dengan melambai?",
+      "options": [
+        "Burung pipit menyukai Wayan",
+        "Padi sudah habis dimakan",
+        "Kakek memanggil burung itu",
+        "Lambaian tangan saja tidak membuat burung takut lama"
+      ],
+      "answer": "Lambaian tangan saja tidak membuat burung takut lama",
+      "hint": "Baca kalimat terakhir paragraf kedua.",
+      "explanation": "Burung hanya terbang sebentar, jadi cara itu tidak ampuh.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-C-baca-02-q5",
+      "skill_id": "ind-C-baca-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-C-membaca",
+      "type": "mcq",
+      "prompt": "Pesan utama cerita ini adalah ...",
+      "audio_text": "Pesan utama cerita ini adalah titik-titik",
+      "options": [
+        "Masalah dapat diselesaikan dengan akal dan kesabaran",
+        "Burung pipit harus dibasmi",
+        "Anak kecil tidak boleh ke sawah",
+        "Sawah harus dijaga sepanjang malam"
+      ],
+      "answer": "Masalah dapat diselesaikan dengan akal dan kesabaran",
+      "hint": "Lihat kata-kata Kakek di akhir cerita.",
+      "explanation": "Kakek dan cucunya menyelesaikan masalah dengan tenang dan akal yang sabar.",
+      "difficulty": 3
+    },
+    {
+      "id": "ind-C-baca-02-q6",
+      "skill_id": "ind-C-baca-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-C-membaca",
+      "type": "mcq",
+      "prompt": "Sikap Kakek Made yang paling patut dicontoh adalah ...",
+      "audio_text": "Sikap Kakek Made yang paling patut dicontoh adalah titik-titik",
+      "options": [
+        "Marah dan mengejar burung terus-menerus",
+        "Tenang dan mencari cara yang tepat",
+        "Membiarkan padi dimakan burung",
+        "Menyalahkan cucunya"
+      ],
+      "answer": "Tenang dan mencari cara yang tepat",
+      "hint": "Bandingkan sikap Kakek dengan sikap Wayan di awal.",
+      "explanation": "Kakek tidak panik. Ia menenangkan cucunya lalu mencari cara yang berhasil.",
+      "difficulty": 2
+    }
+  ]
+}

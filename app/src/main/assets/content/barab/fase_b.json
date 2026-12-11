@@ -1,0 +1,80 @@
+{
+  "subject": "barab",
+  "fase": "B",
+  "source": {
+    "cp": "9941/2025",
+    "book": "Bahasa Arab MI: CP Kemenag (Kepdirjen Pendis 9941/2025), bahan disusun sendiri untuk Haho Learn"
+  },
+  "elements": [
+    {
+      "id": "arb-B-komponen",
+      "name": "Komponen Bahasa",
+      "cp_text": "Mengidentifikasi kalimat sapaan dan pertanyaan tentang materi pelajaran, nama-nama binatang, penyakit, olahraga, teman-temanku, taman, dengan pola kalimat di antaranya: مَا دَرْسُنَا الْآنَ؟ ، مَا ذٰلِكَ؟ ، مَا تِلْكَ؟ ، مَا الَّذِيْ أَصَابَكَ؟ ، مَاذَا تُحِبُّ؟; serta mengidentifikasi kalimat sapaan dan pertanyaan tentang alamat, profesi, cita-citaku, di rumah, anggota keluarga, cinta Indonesia, dengan pola kalimat di antaranya: مِنْ أَيْنَ أَنْتَ؟ ، مَا مِهْنَتُكَ؟ ، أُرِيْدُ أَنْ أَكُوْنَ ... ، هَلْ أَنْتَ إِنْدُوْنِيْسِيٌّ؟",
+      "topics": [
+        {
+          "id": "arb-B-kom-01",
+          "title": "Pelajaran dan Binatang",
+          "kelas": 3,
+          "order": 1,
+          "skills": [
+            {
+              "id": "arb-B-kom-01-s1",
+              "desc": "Mengidentifikasi nama pelajaran dan binatang dengan ذٰلِكَ / تِلْكَ",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/arb-B-kom-01.json"
+        },
+        {
+          "id": "arb-B-kom-02",
+          "title": "Sakit dan Olahraga",
+          "kelas": 3,
+          "order": 2,
+          "skills": [
+            {
+              "id": "arb-B-kom-02-s1",
+              "desc": "Mengidentifikasi nama penyakit ringan dan olahraga serta pola أُحِبُّ / أَصَابَنِي",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/arb-B-kom-02.json"
+        },
+        {
+          "id": "arb-B-kom-03",
+          "title": "Alamat dan Pekerjaan",
+          "kelas": 4,
+          "order": 3,
+          "skills": [
+            {
+              "id": "arb-B-kom-03-s1",
+              "desc": "Mengidentifikasi pertanyaan tentang asal, alamat, pekerjaan, dan cita-cita",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/arb-B-kom-03.json"
+        }
+      ]
+    },
+    {
+      "id": "arb-B-keterampilan",
+      "name": "Keterampilan Bahasa",
+      "cp_text": "Menerapkan keterampilan berbahasa yang meliputi kegiatan menyimak, berbicara, membaca, memirsa, menulis, mempresentasikan.",
+      "topics": [
+        {
+          "id": "arb-B-ket-01",
+          "title": "Teman, Keluarga, dan Taman",
+          "kelas": 4,
+          "order": 4,
+          "skills": [
+            {
+              "id": "arb-B-ket-01-s1",
+              "desc": "Menyimak dan berbicara tentang teman, taman, dan pertanyaan ya atau tidak",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/arb-B-ket-01.json"
+        }
+      ]
+    }
+  ]
+}

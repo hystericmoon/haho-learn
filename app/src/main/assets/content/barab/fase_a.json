@@ -1,0 +1,108 @@
+{
+  "subject": "barab",
+  "fase": "A",
+  "source": {
+    "cp": "9941/2025",
+    "book": "Bahasa Arab MI: CP Kemenag (Kepdirjen Pendis 9941/2025), bahan disusun sendiri untuk Haho Learn"
+  },
+  "elements": [
+    {
+      "id": "arb-A-komponen",
+      "name": "Komponen Bahasa",
+      "cp_text": "Mengenali bunyi dan kosakata tentang perkenalan, keluargaku, rumahku, madrasahku, dengan pola kalimat di antaranya: مَا اسْمُكَ؟ ، اِسْمِيْ ... ، مَنْ هُوَ؟ ، مَنْ هِيَ؟ ، هٰذَا بَيْتٌ ، هٰذِهِ مَدْرَسَةٌ; serta mengenali bunyi dan kosakata tentang hobiku, nama-nama buah, warna-warna, alat transportasi, pemandangan alam, dengan pola kalimat di antaranya: مَا هِوَايَتُكَ؟ ، مَا ذٰلِكَ؟ ، مَا تِلْكَ؟ ، سَيَّارَةٌ تِلْكَ ، بَحْرٌ ذٰلِكَ.",
+      "topics": [
+        {
+          "id": "arb-A-kom-01",
+          "title": "Salam dan Perkenalan",
+          "kelas": 1,
+          "order": 1,
+          "skills": [
+            {
+              "id": "arb-A-kom-01-s1",
+              "desc": "Mengenali sapaan, kata ganti, dan pertanyaan nama (مَا اسْمُكَ؟ / مَنْ هُوَ؟)",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/arb-A-kom-01.json"
+        },
+        {
+          "id": "arb-A-kom-02",
+          "title": "Keluargaku",
+          "kelas": 1,
+          "order": 2,
+          "skills": [
+            {
+              "id": "arb-A-kom-02-s1",
+              "desc": "Mengenali nama anggota keluarga dan pola مَنْ هُوَ؟ / مَنْ هِيَ؟",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/arb-A-kom-02.json"
+        },
+        {
+          "id": "arb-A-kom-03",
+          "title": "Rumahku dan Madrasahku",
+          "kelas": 1,
+          "order": 3,
+          "skills": [
+            {
+              "id": "arb-A-kom-03-s1",
+              "desc": "Mengenali benda di rumah dan di kelas dengan هٰذَا / هٰذِهِ",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/arb-A-kom-03.json"
+        },
+        {
+          "id": "arb-A-kom-04",
+          "title": "Hobi, Buah, dan Warna",
+          "kelas": 2,
+          "order": 4,
+          "skills": [
+            {
+              "id": "arb-A-kom-04-s1",
+              "desc": "Mengenali hobi, nama buah, dan warna dalam bahasa Arab",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/arb-A-kom-04.json"
+        },
+        {
+          "id": "arb-A-kom-05",
+          "title": "Alat Transportasi dan Alam",
+          "kelas": 2,
+          "order": 5,
+          "skills": [
+            {
+              "id": "arb-A-kom-05-s1",
+              "desc": "Mengenali alat transportasi dan pemandangan alam dengan ذٰلِكَ / تِلْكَ",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/arb-A-kom-05.json"
+        }
+      ]
+    },
+    {
+      "id": "arb-A-keterampilan",
+      "name": "Keterampilan Bahasa",
+      "cp_text": "Menerapkan keterampilan berbahasa yang meliputi kegiatan menyimak, berbicara, membaca, memirsa, menulis, dan mempresentasikan.",
+      "topics": [
+        {
+          "id": "arb-A-ket-01",
+          "title": "Dengar dan Baca Kalimat Sederhana",
+          "kelas": 2,
+          "order": 6,
+          "skills": [
+            {
+              "id": "arb-A-ket-01-s1",
+              "desc": "Menyimak dan membaca kalimat Arab yang sangat sederhana",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/arb-A-ket-01.json"
+        }
+      ]
+    }
+  ]
+}

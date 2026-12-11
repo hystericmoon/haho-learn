@@ -433,16 +433,20 @@ private fun AdventurePathNodeRow(
     val isCompleted = stop.status == AdventureStopStatus.COMPLETED
     val isLocked = stop.status == AdventureStopStatus.LOCKED
 
-    val infinite = rememberInfiniteTransition(label = "quest_pulse")
-    val pulseScale by infinite.animateFloat(
-        initialValue = 1f,
-        targetValue = 1.07f,
-        animationSpec = infiniteRepeatable(
-            animation = tween(900),
-            repeatMode = RepeatMode.Reverse
-        ),
-        label = "pulse_scale"
-    )
+    // Only the current stop pulses: one looping animation per screen, however long the map is.
+    val pulseScale = if (isCurrent) {
+        val infinite = rememberInfiniteTransition(label = "quest_pulse")
+        val scale by infinite.animateFloat(
+            initialValue = 1f,
+            targetValue = 1.07f,
+            animationSpec = infiniteRepeatable(
+                animation = tween(900),
+                repeatMode = RepeatMode.Reverse
+            ),
+            label = "pulse_scale"
+        )
+        scale
+    } else 1f
 
     val nodeFill = when (stop.status) {
         AdventureStopStatus.COMPLETED -> KomoGreen

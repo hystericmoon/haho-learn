@@ -59,7 +59,10 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.PathFillType
+import androidx.compose.ui.graphics.SolidColor
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.graphics.vector.addPathNodes
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
@@ -193,8 +196,8 @@ fun HomeScreen(
         .mapNotNull { it.stickerTitle }
         .distinct()
 
-    val availableSubjects = remember(state.activeFase, state.paiParentApproved) {
-        SubjectKey.availableFor(state.activeFase, state.paiParentApproved)
+    val availableSubjects = remember(state.activeFase, state.paiParentApproved, state.arabicEnabled) {
+        SubjectKey.availableFor(state.activeFase, state.paiParentApproved, state.arabicEnabled)
     }
 
     val hasAppUpdate = state.updateStatus is UpdateCheckResult.AppUpdateAvailable
@@ -1121,6 +1124,22 @@ internal fun subjectAccentColor(subject: SubjectKey): Color = when (subject) {
     SubjectKey.SENI -> PastelLilac
     SubjectKey.BINGGRIS -> PastelPink
     SubjectKey.PAI -> PastelMint
+    SubjectKey.BARAB -> PastelButter
+}
+
+/** Same shape as res/drawable/ic_subject_arabic.xml, as an ImageVector for the subject tiles. */
+private val arabicSubjectIcon: ImageVector by lazy {
+    ImageVector.Builder(
+        name = "ArabicBook", defaultWidth = 24.dp, defaultHeight = 24.dp,
+        viewportWidth = 24f, viewportHeight = 24f
+    ).addPath(
+        pathData = addPathNodes(
+            "M3,5 L11,7 L11,19 L3,17 Z M21,5 L13,7 L13,19 L21,17 Z M6.6,8.6 L7.8,8.6 L7.8,15 L6.6,15 Z " +
+                "M15.2,12.6 L18.8,12.6 L18.8,13.8 L15.2,13.8 Z M16.6,15.2 L17.6,15.2 L17.6,16.2 L16.6,16.2 Z"
+        ),
+        pathFillType = PathFillType.EvenOdd,
+        fill = SolidColor(Color.Black)
+    ).build()
 }
 
 internal fun subjectIcon(subject: SubjectKey): ImageVector = when (subject) {
@@ -1131,6 +1150,7 @@ internal fun subjectIcon(subject: SubjectKey): ImageVector = when (subject) {
     SubjectKey.SENI -> Icons.Rounded.Palette
     SubjectKey.BINGGRIS -> Icons.Rounded.Translate
     SubjectKey.PAI -> Icons.Rounded.AutoStories
+    SubjectKey.BARAB -> arabicSubjectIcon
 }
 
 internal fun subjectSubtitle(subject: SubjectKey): String = when (subject) {
@@ -1141,6 +1161,7 @@ internal fun subjectSubtitle(subject: SubjectKey): String = when (subject) {
     SubjectKey.SENI -> "Menggambar & galeri karya"
     SubjectKey.BINGGRIS -> "Kosakata & cara baca"
     SubjectKey.PAI -> "Adab, akhlak & ibadah"
+    SubjectKey.BARAB -> "Huruf, kata & percakapan"
 }
 
 @Composable

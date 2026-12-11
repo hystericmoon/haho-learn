@@ -12,10 +12,24 @@
       "cp_text": "Peserta didik menunjukkan pemahaman pada bilangan cacah sampai 1.000.000, menyelesaikan masalah berkaitan dengan KPK dan FPB, serta melakukan operasi hitung pecahan, desimal, dan persen.",
       "topics": [
         {
+          "id": "mat-C-bil-03",
+          "title": "Bilangan Cacah sampai 1.000.000, Pembulatan & Penaksiran",
+          "kelas": 5,
+          "order": 1,
+          "skills": [
+            {
+              "id": "mat-C-bil-03-s1",
+              "desc": "Membaca nilai tempat, menghitung, membulatkan, dan menaksir bilangan cacah sampai 1.000.000",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-C-bil-03.json"
+        },
+        {
           "id": "mat-C-bil-01",
           "title": "Operasi Campuran, KPK & FPB",
           "kelas": 5,
-          "order": 1,
+          "order": 2,
           "skills": [
             {
               "id": "mat-C-bil-01-s1",
@@ -26,10 +40,38 @@
           "items_file": "items/mat-C-bil-01.json"
         },
         {
+          "id": "mat-C-bil-04",
+          "title": "Penjumlahan & Pengurangan Pecahan Beda Penyebut",
+          "kelas": 5,
+          "order": 3,
+          "skills": [
+            {
+              "id": "mat-C-bil-04-s1",
+              "desc": "Menjumlah dan mengurang pecahan berpenyebut berbeda dalam hitungan dan soal cerita",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-C-bil-04.json"
+        },
+        {
+          "id": "mat-C-bil-05",
+          "title": "Perkalian & Pembagian Pecahan dan Desimal",
+          "kelas": 5,
+          "order": 4,
+          "skills": [
+            {
+              "id": "mat-C-bil-05-s1",
+              "desc": "Mengalikan dan membagi pecahan serta desimal dalam hitungan dan soal cerita",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-C-bil-05.json"
+        },
+        {
           "id": "mat-C-bil-02",
           "title": "Pecahan, Desimal & Persen",
           "kelas": 6,
-          "order": 2,
+          "order": 9,
           "skills": [
             {
               "id": "mat-C-bil-02-s1",
@@ -38,6 +80,20 @@
             }
           ],
           "items_file": "items/mat-C-bil-02.json"
+        },
+        {
+          "id": "mat-C-bil-06",
+          "title": "Persen dalam Kehidupan Sehari-hari",
+          "kelas": 6,
+          "order": 10,
+          "skills": [
+            {
+              "id": "mat-C-bil-06-s1",
+              "desc": "Menghitung persen, diskon, untung, dan bagian dari jumlah dalam kehidupan sehari-hari",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-C-bil-06.json"
         }
       ]
     },
@@ -47,10 +103,24 @@
       "cp_text": "Peserta didik dapat mengisi nilai yang belum diketahui dalam kalimat matematika perkalian dan pembagian, serta bernalar secara proporsional menggunakan rasio untuk menyelesaikan masalah sehari-hari.",
       "topics": [
         {
+          "id": "mat-C-alj-02",
+          "title": "Nilai yang Belum Diketahui dalam Perkalian & Pembagian",
+          "kelas": 5,
+          "order": 5,
+          "skills": [
+            {
+              "id": "mat-C-alj-02-s1",
+              "desc": "Mengisi nilai yang belum diketahui dalam kalimat matematika perkalian dan pembagian",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-C-alj-02.json"
+        },
+        {
           "id": "mat-C-alj-01",
           "title": "Rasio & Perbandingan Senilai",
           "kelas": 6,
-          "order": 3,
+          "order": 11,
           "skills": [
             {
               "id": "mat-C-alj-01-s1",
@@ -71,7 +141,7 @@
           "id": "mat-C-ukur-01",
           "title": "Keliling, Luas & Besar Sudut",
           "kelas": 5,
-          "order": 4,
+          "order": 6,
           "skills": [
             {
               "id": "mat-C-ukur-01-s1",
@@ -80,6 +150,34 @@
             }
           ],
           "items_file": "items/mat-C-ukur-01.json"
+        },
+        {
+          "id": "mat-C-ukur-03",
+          "title": "Durasi Waktu & Besar Sudut",
+          "kelas": 5,
+          "order": 7,
+          "skills": [
+            {
+              "id": "mat-C-ukur-03-s1",
+              "desc": "Menghitung durasi waktu dan menentukan besar sudut pelurus, penyiku, dan sudut segitiga",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-C-ukur-03.json"
+        },
+        {
+          "id": "mat-C-ukur-02",
+          "title": "Luas & Keliling Bangun Datar Gabungan",
+          "kelas": 6,
+          "order": 12,
+          "skills": [
+            {
+              "id": "mat-C-ukur-02-s1",
+              "desc": "Menghitung luas dan keliling bangun datar gabungan, termasuk daerah yang tumpang tindih",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-C-ukur-02.json"
         }
       ]
     },
@@ -89,10 +187,24 @@
       "cp_text": "Peserta didik dapat mengonstruksi dan mengurai bangun ruang (kubus, balok, dan gabungannya), menghitung volume kubus/balok, serta menentukan lokasi pada peta berpetak.",
       "topics": [
         {
+          "id": "mat-C-geo-03",
+          "title": "Jaring-jaring, Rusuk & Luas Permukaan Kubus dan Balok",
+          "kelas": 6,
+          "order": 13,
+          "skills": [
+            {
+              "id": "mat-C-geo-03-s1",
+              "desc": "Mengurai kubus dan balok menjadi jaring-jaring dan menghitung rusuk serta luas permukaan",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-C-geo-03.json"
+        },
+        {
           "id": "mat-C-geo-01",
           "title": "Volume Kubus, Balok & Peta Petak",
           "kelas": 6,
-          "order": 5,
+          "order": 14,
           "skills": [
             {
               "id": "mat-C-geo-01-s1",
@@ -101,6 +213,20 @@
             }
           ],
           "items_file": "items/mat-C-geo-01.json"
+        },
+        {
+          "id": "mat-C-geo-04",
+          "title": "Volume Bangun Ruang Gabungan & Peta Berpetak",
+          "kelas": 6,
+          "order": 15,
+          "skills": [
+            {
+              "id": "mat-C-geo-04-s1",
+              "desc": "Menghitung volume gabungan kubus dan balok, serta menentukan lokasi pada peta berpetak",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-C-geo-04.json"
         }
       ]
     },
@@ -110,10 +236,24 @@
       "cp_text": "Peserta didik dapat mengurutkan, membandingkan, menganalisis data (rata-rata, modus), serta menentukan kejadian dengan kemungkinan yang lebih besar dalam suatu percobaan acak.",
       "topics": [
         {
+          "id": "mat-C-data-02",
+          "title": "Tabel, Diagram Batang & Diagram Garis",
+          "kelas": 5,
+          "order": 8,
+          "skills": [
+            {
+              "id": "mat-C-data-02-s1",
+              "desc": "Membaca dan menganalisis data dari tabel, diagram batang, dan diagram garis",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-C-data-02.json"
+        },
+        {
           "id": "mat-C-data-01",
           "title": "Rata-Rata, Modus & Peluang",
           "kelas": 6,
-          "order": 6,
+          "order": 16,
           "skills": [
             {
               "id": "mat-C-data-01-s1",

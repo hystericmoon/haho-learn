@@ -1,0 +1,544 @@
+[
+  {
+    "id": "ind-C-tulis-02-q1",
+    "skill_id": "ind-C-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kalimat yang efektif tentang anak-anak di halaman!",
+    "audio_text": "Pilih kalimat yang efektif tentang anak-anak di halaman!",
+    "options": [
+      "Anak-anak sedang bermain di halaman.",
+      "Banyak anak-anak sedang bermain di halaman.",
+      "Para anak-anak sedang bermain di halaman.",
+      "Anak anak sedang bermain di halaman."
+    ],
+    "answer": "Anak-anak sedang bermain di halaman.",
+    "hint": "Kata jamak tidak perlu diberi kata banyak atau para lagi.",
+    "explanation": "Anak-anak sudah jamak. Kata banyak atau para membuat kalimat boros.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-02-q2",
+    "skill_id": "ind-C-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kalimat yang efektif tentang adik dan tangga!",
+    "audio_text": "Pilih kalimat yang efektif tentang adik dan tangga!",
+    "options": [
+      "Adik turun ke bawah dari tangga.",
+      "Adik turun dari tangga.",
+      "Adik menuruni ke bawah tangga.",
+      "Adik turun-turun ke bawah tangga."
+    ],
+    "answer": "Adik turun dari tangga.",
+    "hint": "Turun sudah berarti ke bawah.",
+    "explanation": "Ke bawah berlebihan karena sudah terwakili kata turun.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-02-q3",
+    "skill_id": "ind-C-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kalimat yang efektif tentang bola yang menggelinding!",
+    "audio_text": "Pilih kalimat yang efektif tentang bola yang menggelinding!",
+    "options": [
+      "Bola itu maju menggelinding ke depan.",
+      "Bola itu menggelinding maju ke depan lagi.",
+      "Bola itu menggelinding ke depan.",
+      "Bola itu tergelinding ke depan maju."
+    ],
+    "answer": "Bola itu menggelinding ke depan.",
+    "hint": "Hindari dua kata dengan makna sama.",
+    "explanation": "Maju dan ke depan bermakna sama sehingga cukup satu.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-02-q4",
+    "skill_id": "ind-C-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kalimat yang efektif tentang hadirin!",
+    "audio_text": "Pilih kalimat yang efektif tentang hadirin!",
+    "options": [
+      "Para hadirin sekalian dipersilakan duduk.",
+      "Hadirin semuanya dipersilakan duduk.",
+      "Para hadirin-hadirin dipersilakan duduk.",
+      "Hadirin dipersilakan duduk."
+    ],
+    "answer": "Hadirin dipersilakan duduk.",
+    "hint": "Hadirin sudah berarti banyak orang.",
+    "explanation": "Hadirin sudah jamak sehingga para dan sekalian tidak perlu.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-02-q5",
+    "skill_id": "ind-C-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kalimat yang efektif tentang Ayah yang lelah!",
+    "audio_text": "Pilih kalimat yang efektif tentang Ayah yang lelah!",
+    "options": [
+      "Meskipun lelah, Ayah tetap bekerja.",
+      "Meskipun lelah, tetapi Ayah tetap bekerja.",
+      "Walaupun lelah, namun Ayah tetap bekerja.",
+      "Meskipun lelah, akan tetapi Ayah tetap bekerja."
+    ],
+    "answer": "Meskipun lelah, Ayah tetap bekerja.",
+    "hint": "Jangan memakai dua kata hubung yang sama fungsinya.",
+    "explanation": "Meskipun sudah menyatakan pertentangan, tidak perlu ditambah tetapi.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-C-tulis-02-q6",
+    "skill_id": "ind-C-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kalimat yang efektif tentang Dewi yang sakit!",
+    "audio_text": "Pilih kalimat yang efektif tentang Dewi yang sakit!",
+    "options": [
+      "Karena sakit, maka Dewi tidak masuk sekolah.",
+      "Karena sakit, Dewi tidak masuk sekolah.",
+      "Oleh karena sakit, maka Dewi tidak masuk.",
+      "Karena sakit, sehingga Dewi tidak masuk."
+    ],
+    "answer": "Karena sakit, Dewi tidak masuk sekolah.",
+    "hint": "Kata karena tidak berpasangan dengan maka.",
+    "explanation": "Satu kata hubung sudah cukup.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-02-q7",
+    "skill_id": "ind-C-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kalimat yang efektif tentang latihan lomba!",
+    "audio_text": "Pilih kalimat yang efektif tentang latihan lomba!",
+    "options": [
+      "Kami berlatih agar supaya menang lomba.",
+      "Kami berlatih demi agar menang lomba.",
+      "Kami berlatih agar menang lomba.",
+      "Kami berlatih supaya agar menang."
+    ],
+    "answer": "Kami berlatih agar menang lomba.",
+    "hint": "Agar dan supaya maknanya sama.",
+    "explanation": "Agar supaya berlebihan sehingga pakai salah satu.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-02-q8",
+    "skill_id": "ind-C-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kalimat yang efektif tentang Ibu di pasar!",
+    "audio_text": "Pilih kalimat yang efektif tentang Ibu di pasar!",
+    "options": [
+      "Ibu membeli sayur yang ada di pasar yaitu pasar.",
+      "Ibu itu yang membeli sayur di pasar.",
+      "Ibu, dia membeli sayur di pasar.",
+      "Ibu membeli sayur di pasar."
+    ],
+    "answer": "Ibu membeli sayur di pasar.",
+    "hint": "Kalimat efektif punya subjek yang jelas dan tidak ganda.",
+    "explanation": "Subjek ganda atau pengulangan membuat kalimat tidak efektif.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-02-q9",
+    "skill_id": "ind-C-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kalimat yang efektif tentang murid di upacara!",
+    "audio_text": "Pilih kalimat yang efektif tentang murid di upacara!",
+    "options": [
+      "Banyak murid hadir di upacara.",
+      "Banyak murid-murid hadir di upacara.",
+      "Banyak para murid hadir di upacara.",
+      "Banyak murid-murid pada hadir."
+    ],
+    "answer": "Banyak murid hadir di upacara.",
+    "hint": "Kata banyak sudah menyatakan jamak.",
+    "explanation": "Murid-murid dan banyak bersama-sama berlebihan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-02-q10",
+    "skill_id": "ind-C-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kalimat yang efektif tentang Pak Guru!",
+    "audio_text": "Pilih kalimat yang efektif tentang Pak Guru!",
+    "options": [
+      "Pak Guru dijelaskan pelajaran kepada kami.",
+      "Pak Guru menjelaskan pelajaran kepada kami.",
+      "Kepada kami menjelaskan pelajaran Pak Guru.",
+      "Pak Guru kami menjelaskan pelajaran."
+    ],
+    "answer": "Pak Guru menjelaskan pelajaran kepada kami.",
+    "hint": "Periksa siapa pelaku dan apa yang dilakukan.",
+    "explanation": "Kalimat harus memiliki subjek dan predikat yang jelas.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-C-tulis-02-q11",
+    "skill_id": "ind-C-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kalimat yang efektif tentang hari kemarin!",
+    "audio_text": "Pilih kalimat yang efektif tentang hari kemarin!",
+    "options": [
+      "Kemarin Ibu itu sudah pergi ke pasar kemarin.",
+      "Ibu pergi kemarin ke pasar kemarin.",
+      "Kemarin Ibu pergi ke pasar.",
+      "Ke pasar Ibu pergi pada kemarin."
+    ],
+    "answer": "Kemarin Ibu pergi ke pasar.",
+    "hint": "Jangan mengulang keterangan waktu.",
+    "explanation": "Kata kemarin cukup satu kali.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-02-q12",
+    "skill_id": "ind-C-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kalimat yang efektif tentang belajar membaca peta!",
+    "audio_text": "Pilih kalimat yang efektif tentang belajar membaca peta!",
+    "options": [
+      "Di sekolah, membaca peta dipelajari.",
+      "Di sekolah belajar membaca peta.",
+      "Belajar di sekolah kami membaca peta.",
+      "Di sekolah, kami belajar membaca peta."
+    ],
+    "answer": "Di sekolah, kami belajar membaca peta.",
+    "hint": "Cari kalimat yang memiliki subjek jelas.",
+    "explanation": "Kalimat lain tidak memiliki subjek yang jelas.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-02-q13",
+    "skill_id": "ind-C-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "order",
+    "prompt": "Susun kalimat efektif dari \"Para hadirin dipersilakan duduk\" tanpa kata yang berlebihan.",
+    "audio_text": "Susun kalimat efektif dari \"Para hadirin dipersilakan duduk\" tanpa kata yang berlebihan. Susun kata-kata ini: hadirin, dipersilakan, atau duduk.",
+    "options": [
+      "hadirin",
+      "dipersilakan",
+      "duduk"
+    ],
+    "answer": "hadirin,dipersilakan,duduk",
+    "hint": "Murid-murid sudah jamak.",
+    "explanation": "Hadirin sudah bermakna jamak, jadi kata para dihapus.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-02-q14",
+    "skill_id": "ind-C-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "order",
+    "prompt": "Susun kalimat efektif dari \"Karena hujan, maka kami pulang\" tanpa kata yang berlebihan.",
+    "audio_text": "Susun kalimat efektif dari \"Karena hujan, maka kami pulang\" tanpa kata yang berlebihan. Susun kata-kata ini: Karena, hujan, kami, atau pulang.",
+    "options": [
+      "Karena",
+      "hujan",
+      "kami",
+      "pulang"
+    ],
+    "answer": "Karena,hujan,kami,pulang",
+    "hint": "Karena tidak memerlukan pasangan.",
+    "explanation": "Maka dihapus sehingga kalimat menjadi efektif.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-02-q15",
+    "skill_id": "ind-C-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "order",
+    "prompt": "Susun kalimat efektif dari \"Meskipun capek, tetapi ia terus berjalan\" tanpa kata yang berlebihan.",
+    "audio_text": "Susun kalimat efektif dari \"Meskipun capek, tetapi ia terus berjalan\" tanpa kata yang berlebihan. Susun kata-kata ini: Meskipun, capek, ia, terus, atau berjalan.",
+    "options": [
+      "Meskipun",
+      "capek",
+      "ia",
+      "terus",
+      "berjalan"
+    ],
+    "answer": "Meskipun,capek,ia,terus,berjalan",
+    "hint": "Meskipun sudah menyatakan pertentangan.",
+    "explanation": "Tetapi dihapus karena sama fungsi dengan meskipun.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-C-tulis-02-q16",
+    "skill_id": "ind-C-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat efektif tentang kelas! Kata pertama diawali huruf kapital.",
+    "audio_text": "Susun kata menjadi kalimat efektif tentang kelas! Kata pertama diawali huruf kapital.",
+    "options": [
+      "kami",
+      "membersihkan",
+      "kelas",
+      "Kemarin"
+    ],
+    "answer": "Kemarin,kami,membersihkan,kelas",
+    "hint": "Mulai dari keterangan waktu lalu subjek.",
+    "explanation": "Kalimat: Kemarin kami membersihkan kelas.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-02-q17",
+    "skill_id": "ind-C-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat efektif tentang perpustakaan! Kata pertama diawali huruf kapital.",
+    "audio_text": "Susun kata menjadi kalimat efektif tentang perpustakaan! Kata pertama diawali huruf kapital.",
+    "options": [
+      "buku",
+      "cerita",
+      "di",
+      "perpustakaan",
+      "Adik",
+      "membaca"
+    ],
+    "answer": "Adik,membaca,buku,cerita,di,perpustakaan",
+    "hint": "Subjek, predikat, objek, keterangan tempat.",
+    "explanation": "Kalimat: Adik membaca buku cerita di perpustakaan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-02-q18",
+    "skill_id": "ind-C-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat efektif tentang pohon! Kata pertama diawali huruf kapital.",
+    "audio_text": "Susun kata menjadi kalimat efektif tentang pohon! Kata pertama diawali huruf kapital.",
+    "options": [
+      "menanam",
+      "pohon",
+      "mahoni",
+      "Siswa",
+      "kelas",
+      "lima"
+    ],
+    "answer": "Siswa,kelas,lima,menanam,pohon,mahoni",
+    "hint": "Siapa menanam apa?",
+    "explanation": "Kalimat: Siswa kelas lima menanam pohon mahoni.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-02-q19",
+    "skill_id": "ind-C-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan kalimat boros dengan bentuk efektifnya!",
+    "audio_text": "Pasangkan kalimat boros dengan bentuk efektifnya!",
+    "options": [
+      "naik ke atas=naik",
+      "mundur ke belakang=mundur",
+      "maju ke depan=maju"
+    ],
+    "answer": "naik ke atas=naik|mundur ke belakang=mundur|maju ke depan=maju",
+    "hint": "Satu kata sudah memuat arah.",
+    "explanation": "Naik sudah berarti ke atas, mundur sudah ke belakang, maju sudah ke depan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-02-q20",
+    "skill_id": "ind-C-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan bentuk boros dengan bentuk efektifnya!",
+    "audio_text": "Pasangkan bentuk boros dengan bentuk efektifnya!",
+    "options": [
+      "agar supaya=agar",
+      "para hadirin=hadirin",
+      "sangat sekali=sangat"
+    ],
+    "answer": "agar supaya=agar|para hadirin=hadirin|sangat sekali=sangat",
+    "hint": "Pilih satu kata saja.",
+    "explanation": "Kata yang bermakna sama tidak perlu dipakai bersamaan.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-C-tulis-02-q21",
+    "skill_id": "ind-C-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat yang TIDAK efektif tentang teman adalah ...",
+    "audio_text": "Kalimat yang TIDAK efektif tentang teman adalah titik-titik",
+    "options": [
+      "Banyak teman-teman datang ke pesta.",
+      "Teman-teman datang ke pesta.",
+      "Banyak teman datang ke pesta.",
+      "Teman saya datang ke pesta."
+    ],
+    "answer": "Banyak teman-teman datang ke pesta.",
+    "hint": "Cari kata yang bertumpuk.",
+    "explanation": "Banyak dan teman-teman bertumpuk makna jamak.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-02-q22",
+    "skill_id": "ind-C-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat yang TIDAK efektif tentang pohon mangga adalah ...",
+    "audio_text": "Kalimat yang TIDAK efektif tentang pohon mangga adalah titik-titik",
+    "options": [
+      "Dia memanjat pohon mangga.",
+      "Dia naik ke atas pohon mangga.",
+      "Dia naik pohon mangga.",
+      "Dia naik tangga."
+    ],
+    "answer": "Dia naik ke atas pohon mangga.",
+    "hint": "Naik sudah berarti ke atas.",
+    "explanation": "Ke atas berlebihan karena sudah terwakili kata naik.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-02-q23",
+    "skill_id": "ind-C-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat yang TIDAK efektif tentang pemandangan adalah ...",
+    "audio_text": "Kalimat yang TIDAK efektif tentang pemandangan adalah titik-titik",
+    "options": [
+      "Pemandangan itu sangat indah.",
+      "Pemandangan itu indah sekali.",
+      "Sangat sekali indah pemandangan itu.",
+      "Indah sekali pemandangan itu."
+    ],
+    "answer": "Sangat sekali indah pemandangan itu.",
+    "hint": "Dua kata penguat dipakai bersama.",
+    "explanation": "Sangat dan sekali sama-sama penguat, cukup pakai salah satu.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-02-q24",
+    "skill_id": "ind-C-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Mana yang paling singkat dan jelas?",
+    "audio_text": "Mana yang paling singkat dan jelas?",
+    "options": [
+      "Kami mengerjakan tugas itu secara bersama-sama di dalam kelas bersama.",
+      "Kami, kita semua mengerjakan tugas bersama-sama.",
+      "Kami semua mengerjakan tugas itu dengan cara yang bersama.",
+      "Kami mengerjakan tugas bersama."
+    ],
+    "answer": "Kami mengerjakan tugas bersama.",
+    "hint": "Kalimat efektif hemat kata tetapi lengkap.",
+    "explanation": "Kalimat terakhir hemat kata dan maknanya tetap jelas.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-02-q25",
+    "skill_id": "ind-C-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat efektif tidak boleh mengandung ...",
+    "audio_text": "Kalimat efektif tidak boleh mengandung titik-titik",
+    "options": [
+      "kata yang berlebihan dan bermakna sama",
+      "subjek dan predikat",
+      "tanda baca yang tepat",
+      "kata yang sesuai makna"
+    ],
+    "answer": "kata yang berlebihan dan bermakna sama",
+    "hint": "Ingat ciri kalimat efektif.",
+    "explanation": "Kalimat efektif hemat kata dan tidak mengulang makna.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-C-tulis-02-q26",
+    "skill_id": "ind-C-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat yang memiliki subjek jelas adalah ...",
+    "audio_text": "Kalimat yang memiliki subjek jelas adalah titik-titik",
+    "options": [
+      "Di sawah menanam padi.",
+      "Petani menanam padi di sawah.",
+      "Menanam padi di sawah luas.",
+      "Ke sawah menanam padi petani."
+    ],
+    "answer": "Petani menanam padi di sawah.",
+    "hint": "Siapa yang menanam?",
+    "explanation": "Petani adalah subjek yang menanam padi.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-02-q27",
+    "skill_id": "ind-C-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Perbaikan yang tepat untuk \"Mereka saling tolong-menolong\" adalah ...",
+    "audio_text": "Perbaikan yang tepat untuk Mereka saling tolong-menolong adalah titik-titik",
+    "options": [
+      "Mereka saling tolong.",
+      "Mereka saling-menolong.",
+      "Mereka tolong-menolong.",
+      "Mereka menolong-tolong."
+    ],
+    "answer": "Mereka tolong-menolong.",
+    "hint": "Tolong-menolong sudah berarti saling.",
+    "explanation": "Saling dan tolong-menolong berlebihan jika dipakai bersama.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-02-q28",
+    "skill_id": "ind-C-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Mengapa kalimat efektif penting?",
+    "audio_text": "Mengapa kalimat efektif penting?",
+    "options": [
+      "Agar kalimat menjadi sangat panjang",
+      "Agar banyak kata sulit dipakai",
+      "Agar kalimat tidak memerlukan tanda baca",
+      "Agar pesan mudah dipahami pembaca"
+    ],
+    "answer": "Agar pesan mudah dipahami pembaca",
+    "hint": "Pikirkan tujuan menulis.",
+    "explanation": "Kalimat efektif menyampaikan pesan dengan jelas dan hemat.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-02-q29",
+    "skill_id": "ind-C-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Perbaikan yang tepat untuk \"Kami mundur ke belakang\" adalah ...",
+    "audio_text": "Perbaikan yang tepat untuk Kami mundur ke belakang adalah titik-titik",
+    "options": [
+      "Kami mundur.",
+      "Kami ke belakang mundur.",
+      "Kami mundur-mundur belakang.",
+      "Kami maju mundur."
+    ],
+    "answer": "Kami mundur.",
+    "hint": "Mundur sudah berarti ke belakang.",
+    "explanation": "Ke belakang berlebihan karena sudah terwakili kata mundur.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-02-q30",
+    "skill_id": "ind-C-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Perbaikan yang tepat untuk \"Dia sangat pintar sekali\" adalah ...",
+    "audio_text": "Perbaikan yang tepat untuk Dia sangat pintar sekali adalah titik-titik",
+    "options": [
+      "Dia pintar pintar sekali.",
+      "Dia sangat pintar.",
+      "Dia sangat sekali pintar.",
+      "Dia pintar sangat-sangat."
+    ],
+    "answer": "Dia sangat pintar.",
+    "hint": "Pakai satu kata penguat saja.",
+    "explanation": "Sangat dan sekali sama-sama penguat sehingga pakai salah satu.",
+    "difficulty": 3
+  }
+]

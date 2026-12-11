@@ -57,7 +57,7 @@
           "id": "mat-B-bil-04",
           "title": "Pecahan Senilai & Desimal",
           "kelas": 4,
-          "order": 4,
+          "order": 9,
           "skills": [
             {
               "id": "mat-B-bil-04-s1",
@@ -66,6 +66,62 @@
             }
           ],
           "items_file": "items/mat-B-bil-04.json"
+        },
+        {
+          "id": "mat-B-bil-05",
+          "title": "Bilangan sampai 10.000: Membaca, Membandingkan & Membulatkan",
+          "kelas": 3,
+          "order": 4,
+          "skills": [
+            {
+              "id": "mat-B-bil-05-s1",
+              "desc": "Membaca nilai tempat, membandingkan, mengurutkan, dan membulatkan bilangan sampai 10.000",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-B-bil-05.json"
+        },
+        {
+          "id": "mat-B-bil-06",
+          "title": "Mengenal Pecahan",
+          "kelas": 3,
+          "order": 5,
+          "skills": [
+            {
+              "id": "mat-B-bil-06-s1",
+              "desc": "Menyatakan bagian utuh sebagai pecahan dan membandingkan pecahan berpenyebut sama",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-B-bil-06.json"
+        },
+        {
+          "id": "mat-B-bil-07",
+          "title": "Desimal Persepuluhan & Perseratusan",
+          "kelas": 4,
+          "order": 10,
+          "skills": [
+            {
+              "id": "mat-B-bil-07-s1",
+              "desc": "Menulis, membandingkan, dan mengurutkan desimal persepuluhan dan perseratusan",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-B-bil-07.json"
+        },
+        {
+          "id": "mat-B-bil-08",
+          "title": "Menyederhanakan & Mengurutkan Pecahan",
+          "kelas": 4,
+          "order": 11,
+          "skills": [
+            {
+              "id": "mat-B-bil-08-s1",
+              "desc": "Mencari pecahan senilai, menyederhanakan, dan membandingkan pecahan berbeda penyebut",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-B-bil-08.json"
         }
       ]
     },
@@ -78,7 +134,7 @@
           "id": "mat-B-alj-01",
           "title": "Kalimat Matematika & Pola Bilangan",
           "kelas": 4,
-          "order": 5,
+          "order": 12,
           "skills": [
             {
               "id": "mat-B-alj-01-s1",
@@ -87,6 +143,20 @@
             }
           ],
           "items_file": "items/mat-B-alj-01.json"
+        },
+        {
+          "id": "mat-B-alj-02",
+          "title": "Mencari Bilangan Hilang & Pola",
+          "kelas": 4,
+          "order": 13,
+          "skills": [
+            {
+              "id": "mat-B-alj-02-s1",
+              "desc": "Mengisi bilangan yang hilang pada kalimat matematika dan melanjutkan pola bilangan",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-B-alj-02.json"
         }
       ]
     },
@@ -108,6 +178,34 @@
             }
           ],
           "items_file": "items/mat-B-ukur-01.json"
+        },
+        {
+          "id": "mat-B-ukur-02",
+          "title": "Satuan Baku Berat & Panjang",
+          "kelas": 3,
+          "order": 7,
+          "skills": [
+            {
+              "id": "mat-B-ukur-02-s1",
+              "desc": "Menggunakan kg, g, m, dan cm serta mengubah satuan dengan benar",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-B-ukur-02.json"
+        },
+        {
+          "id": "mat-B-ukur-03",
+          "title": "Luas Persegi & Persegi Panjang",
+          "kelas": 4,
+          "order": 14,
+          "skills": [
+            {
+              "id": "mat-B-ukur-03-s1",
+              "desc": "Menghitung luas persegi dan persegi panjang dengan satuan baku",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-B-ukur-03.json"
         }
       ]
     },
@@ -120,7 +218,7 @@
           "id": "mat-B-geo-01",
           "title": "Bangun Datar & Jenis Sudut",
           "kelas": 4,
-          "order": 7,
+          "order": 15,
           "skills": [
             {
               "id": "mat-B-geo-01-s1",
@@ -141,7 +239,7 @@
           "id": "mat-B-data-01",
           "title": "Membaca Tabel & Diagram Batang",
           "kelas": 4,
-          "order": 8,
+          "order": 16,
           "skills": [
             {
               "id": "mat-B-data-01-s1",
@@ -150,6 +248,20 @@
             }
           ],
           "items_file": "items/mat-B-data-01.json"
+        },
+        {
+          "id": "mat-B-data-02",
+          "title": "Piktogram & Diagram Batang Sederhana",
+          "kelas": 3,
+          "order": 8,
+          "skills": [
+            {
+              "id": "mat-B-data-02-s1",
+              "desc": "Membaca piktogram dan diagram batang, lalu menghitung jumlah dan selisih data",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/mat-B-data-02.json"
         }
       ]
     }

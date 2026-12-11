@@ -1,0 +1,539 @@
+[
+  {
+    "id": "ind-B-tulis-04-q1",
+    "skill_id": "ind-B-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kata baku yang artinya \"tempat membeli obat\".",
+    "audio_text": "Pilih kata baku yang artinya \"tempat membeli obat\".",
+    "options": [
+      "apotik",
+      "apotek",
+      "nafas",
+      "resiko"
+    ],
+    "answer": "apotek",
+    "hint": "Ikuti ejaan KBBI.",
+    "explanation": "Yang baku: apotek.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-04-q2",
+    "skill_id": "ind-B-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kata baku untuk orang yang berlomba dalam olahraga.",
+    "audio_text": "Pilih kata baku untuk orang yang berlomba dalam olahraga.",
+    "options": [
+      "atlit",
+      "sistim",
+      "atlet",
+      "jadual"
+    ],
+    "answer": "atlet",
+    "hint": "Ejaan baku memakai e.",
+    "explanation": "Yang baku: atlet.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-04-q3",
+    "skill_id": "ind-B-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kata baku untuk \"boleh\" atau \"perkenan\".",
+    "audio_text": "Pilih kata baku untuk \"boleh\" atau \"perkenan\".",
+    "options": [
+      "ijin",
+      "apotik",
+      "sekedar",
+      "izin"
+    ],
+    "answer": "izin",
+    "hint": "Ejaan baku memakai z.",
+    "explanation": "Yang baku: izin.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-04-q4",
+    "skill_id": "ind-B-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kata baku untuk udara yang keluar masuk saat bernapas.",
+    "audio_text": "Pilih kata baku untuk udara yang keluar masuk saat bernapas.",
+    "options": [
+      "napas",
+      "nafas",
+      "silahkan",
+      "antri"
+    ],
+    "answer": "napas",
+    "hint": "Ejaan baku memakai p.",
+    "explanation": "Yang baku: napas.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-04-q5",
+    "skill_id": "ind-B-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kata baku untuk bahaya yang mungkin terjadi.",
+    "audio_text": "Pilih kata baku untuk bahaya yang mungkin terjadi.",
+    "options": [
+      "resiko",
+      "risiko",
+      "nasehat",
+      "telpon"
+    ],
+    "answer": "risiko",
+    "hint": "Ejaan baku memakai i.",
+    "explanation": "Yang baku: risiko.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-04-q6",
+    "skill_id": "ind-B-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kata baku untuk \"aturan dan cara kerja\".",
+    "audio_text": "Pilih kata baku untuk \"aturan dan cara kerja\".",
+    "options": [
+      "sistim",
+      "resiko",
+      "sistem",
+      "praktek"
+    ],
+    "answer": "sistem",
+    "hint": "Ejaan baku memakai e.",
+    "explanation": "Yang baku: sistem.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-04-q7",
+    "skill_id": "ind-B-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "match",
+    "prompt": "Cocokkan kata tidak baku dengan bentuk bakunya!",
+    "audio_text": "Cocokkan kata tidak baku dengan bentuk bakunya!",
+    "options": [
+      "ijin=izin",
+      "nafas=napas",
+      "praktek=praktik"
+    ],
+    "answer": "ijin=izin|nafas=napas|praktek=praktik",
+    "hint": "Ikuti ejaan KBBI.",
+    "explanation": "ijin=izin, nafas=napas, praktek=praktik.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-04-q8",
+    "skill_id": "ind-B-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "match",
+    "prompt": "Hubungkan kata tidak baku dengan kata baku yang benar!",
+    "audio_text": "Hubungkan kata tidak baku dengan kata baku yang benar!",
+    "options": [
+      "jadual=jadwal",
+      "kwalitas=kualitas",
+      "analisa=analisis"
+    ],
+    "answer": "jadual=jadwal|kwalitas=kualitas|analisa=analisis",
+    "hint": "Ikuti ejaan KBBI.",
+    "explanation": "jadual=jadwal, kwalitas=kualitas, analisa=analisis.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-04-q9",
+    "skill_id": "ind-B-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kata baku untuk daftar waktu pelajaran.",
+    "audio_text": "Pilih kata baku untuk daftar waktu pelajaran.",
+    "options": [
+      "jadual",
+      "jadwal",
+      "ijin",
+      "aktifitas"
+    ],
+    "answer": "jadwal",
+    "hint": "Ejaan baku memakai w.",
+    "explanation": "Yang baku: jadwal.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-04-q10",
+    "skill_id": "ind-B-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "match",
+    "prompt": "Pasangkan kata tidak baku dengan bentuk bakunya!",
+    "audio_text": "Pasangkan kata tidak baku dengan bentuk bakunya!",
+    "options": [
+      "apotik=apotek",
+      "atlit=atlet",
+      "ijin=izin"
+    ],
+    "answer": "apotik=apotek|atlit=atlet|ijin=izin",
+    "hint": "Ikuti ejaan KBBI.",
+    "explanation": "apotik=apotek, atlit=atlet, ijin=izin.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-04-q11",
+    "skill_id": "ind-B-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kata baku untuk nasihat dari orang tua.",
+    "audio_text": "Pilih kata baku untuk nasihat dari orang tua.",
+    "options": [
+      "nasehat",
+      "atlit",
+      "silahkan",
+      "nasihat"
+    ],
+    "answer": "nasihat",
+    "hint": "Ejaan baku memakai i.",
+    "explanation": "Yang baku: nasihat.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-04-q12",
+    "skill_id": "ind-B-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kata baku untuk \"kegiatan\".",
+    "audio_text": "Pilih kata baku untuk \"kegiatan\".",
+    "options": [
+      "aktivitas",
+      "aktifitas",
+      "obyek",
+      "nopember"
+    ],
+    "answer": "aktivitas",
+    "hint": "Ejaan baku memakai v dan s.",
+    "explanation": "Yang baku: aktivitas.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-tulis-04-q13",
+    "skill_id": "ind-B-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kata baku untuk \"mengantre\".",
+    "audio_text": "Pilih kata baku untuk \"mengantre\".",
+    "options": [
+      "antri",
+      "antre",
+      "kwitansi",
+      "telpon"
+    ],
+    "answer": "antre",
+    "hint": "Ejaan baku memakai e.",
+    "explanation": "Yang baku: antre.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-04-q14",
+    "skill_id": "ind-B-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kata baku untuk ajakan sopan, misalnya \"... duduk\".",
+    "audio_text": "Pilih kata baku untuk ajakan sopan, misalnya \"titik-titik duduk\".",
+    "options": [
+      "silahkan",
+      "silakan",
+      "persilahkan",
+      "mempersilahkan"
+    ],
+    "answer": "silakan",
+    "hint": "Tanpa huruf h.",
+    "explanation": "Yang baku: silakan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-04-q15",
+    "skill_id": "ind-B-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kata baku untuk \"bukti pembayaran\".",
+    "audio_text": "Pilih kata baku untuk \"bukti pembayaran\".",
+    "options": [
+      "kwitansi",
+      "kwalitas",
+      "apotik",
+      "kuitansi"
+    ],
+    "answer": "kuitansi",
+    "hint": "Ejaan baku memakai ui.",
+    "explanation": "Yang baku: kuitansi.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-04-q16",
+    "skill_id": "ind-B-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "match",
+    "prompt": "Pasangkan tiga kata tidak baku lain dengan bentuk bakunya!",
+    "audio_text": "Pasangkan tiga kata tidak baku lain dengan bentuk bakunya!",
+    "options": [
+      "resiko=risiko",
+      "sistim=sistem",
+      "nasehat=nasihat"
+    ],
+    "answer": "resiko=risiko|sistim=sistem|nasehat=nasihat",
+    "hint": "Ikuti ejaan KBBI.",
+    "explanation": "resiko=risiko, sistim=sistem, nasehat=nasihat.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-04-q17",
+    "skill_id": "ind-B-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kata baku untuk \"benda yang diamati\".",
+    "audio_text": "Pilih kata baku untuk \"benda yang diamati\".",
+    "options": [
+      "obyek",
+      "objek",
+      "sistim",
+      "praktek"
+    ],
+    "answer": "objek",
+    "hint": "Ejaan baku memakai j.",
+    "explanation": "Yang baku: objek.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-04-q18",
+    "skill_id": "ind-B-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kata baku untuk \"sekadar\".",
+    "audio_text": "Pilih kata baku untuk \"sekadar\".",
+    "options": [
+      "sekedar",
+      "nafas",
+      "sekadar",
+      "analisa"
+    ],
+    "answer": "sekadar",
+    "hint": "Ejaan baku memakai a.",
+    "explanation": "Yang baku: sekadar.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-04-q19",
+    "skill_id": "ind-B-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "match",
+    "prompt": "Jodohkan kata tidak baku dengan bentuk bakunya!",
+    "audio_text": "Jodohkan kata tidak baku dengan bentuk bakunya!",
+    "options": [
+      "jadual=jadwal",
+      "telpon=telepon",
+      "sekedar=sekadar"
+    ],
+    "answer": "jadual=jadwal|telpon=telepon|sekedar=sekadar",
+    "hint": "Ikuti ejaan KBBI.",
+    "explanation": "jadual=jadwal, telpon=telepon, sekedar=sekadar.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-04-q20",
+    "skill_id": "ind-B-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat dengan semua kata baku adalah ...",
+    "audio_text": "Kalimat dengan semua kata baku adalah titik-titik",
+    "options": [
+      "Dina mengantri di apotik untuk membeli obat.",
+      "Dina mengantre di apotik untuk membeli obat.",
+      "Dina mengantri di apotek untuk membeli obat.",
+      "Dina mengantre di apotek untuk membeli obat."
+    ],
+    "answer": "Dina mengantre di apotek untuk membeli obat.",
+    "hint": "Periksa kata antre dan apotek.",
+    "explanation": "antre dan apotek adalah bentuk baku.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-04-q21",
+    "skill_id": "ind-B-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat berikut yang semua katanya baku adalah ...",
+    "audio_text": "Kalimat berikut yang semua katanya baku adalah titik-titik",
+    "options": [
+      "Kita perlu menjaga nafas saat berlari.",
+      "Atlit perlu menjaga napas saat berlari.",
+      "Kita perlu menjaga napas saat berlari.",
+      "Kita perlu menjaga napas dan resiko berlari."
+    ],
+    "answer": "Kita perlu menjaga napas saat berlari.",
+    "hint": "Periksa kata napas.",
+    "explanation": "napas adalah bentuk baku.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-04-q22",
+    "skill_id": "ind-B-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat yang mengandung kata tidak baku adalah ...",
+    "audio_text": "Kalimat yang mengandung kata tidak baku adalah titik-titik",
+    "options": [
+      "Silahkan duduk di kursi itu.",
+      "Jadwal piket dibuat oleh ketua kelas.",
+      "Ayah membeli kuitansi di toko.",
+      "Kami mengikuti praktik menanam."
+    ],
+    "answer": "Silahkan duduk di kursi itu.",
+    "hint": "Cari kata tidak baku.",
+    "explanation": "Yang tidak baku: silahkan. Bentuk bakunya silakan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-04-q23",
+    "skill_id": "ind-B-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kalimat dengan kata baku.",
+    "audio_text": "Pilih kalimat dengan kata baku.",
+    "options": [
+      "Silahkan duduk di kursi itu.",
+      "Silakan duduk di kursi itu.",
+      "Silahkan ambil nafas dulu.",
+      "Silahkan masuk, ijin dulu ya."
+    ],
+    "answer": "Silakan duduk di kursi itu.",
+    "hint": "Ejaan baku silakan.",
+    "explanation": "silakan adalah baku.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-04-q24",
+    "skill_id": "ind-B-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat baku.",
+    "audio_text": "Susun kata menjadi kalimat baku.",
+    "options": [
+      "dengan",
+      "sistem",
+      "baru.",
+      "Atlet",
+      "itu",
+      "berlatih"
+    ],
+    "answer": "Atlet,itu,berlatih,dengan,sistem,baru.",
+    "hint": "Mulai dengan pelaku.",
+    "explanation": "Atlet itu berlatih dengan sistem baru.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-tulis-04-q25",
+    "skill_id": "ind-B-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kata baku untuk hari ke-5.",
+    "audio_text": "Pilih kata baku untuk hari ke-5.",
+    "options": [
+      "Jum'at",
+      "Jumat",
+      "Jumaat",
+      "Juma'at"
+    ],
+    "answer": "Jumat",
+    "hint": "Nama hari memakai huruf kapital.",
+    "explanation": "Yang baku: Jumat.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-B-tulis-04-q26",
+    "skill_id": "ind-B-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kata baku untuk bulan ke-11.",
+    "audio_text": "Pilih kata baku untuk bulan ke-11.",
+    "options": [
+      "Nopember",
+      "Nofember",
+      "November",
+      "Novemper"
+    ],
+    "answer": "November",
+    "hint": "Ejaan KBBI memakai v.",
+    "explanation": "Yang baku: November.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-B-tulis-04-q27",
+    "skill_id": "ind-B-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kata baku untuk \"alat bicara jarak jauh\".",
+    "audio_text": "Pilih kata baku untuk \"alat bicara jarak jauh\".",
+    "options": [
+      "telpon",
+      "telefon",
+      "tilpon",
+      "telepon"
+    ],
+    "answer": "telepon",
+    "hint": "Ejaan baku memakai huruf p.",
+    "explanation": "Yang baku: telepon.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-B-tulis-04-q28",
+    "skill_id": "ind-B-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat baku tentang piket kelas.",
+    "audio_text": "Susun kata menjadi kalimat baku tentang piket kelas.",
+    "options": [
+      "membuat",
+      "jadwal",
+      "piket",
+      "kelas.",
+      "Kami"
+    ],
+    "answer": "Kami,membuat,jadwal,piket,kelas.",
+    "hint": "Mulai dari pelaku.",
+    "explanation": "Kami membuat jadwal piket kelas.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-B-tulis-04-q29",
+    "skill_id": "ind-B-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "match",
+    "prompt": "Pasangkan tiga kata tidak baku terakhir dengan bentuk bakunya!",
+    "audio_text": "Pasangkan tiga kata tidak baku terakhir dengan bentuk bakunya!",
+    "options": [
+      "aktifitas=aktivitas",
+      "antri=antre",
+      "obyek=objek"
+    ],
+    "answer": "aktifitas=aktivitas|antri=antre|obyek=objek",
+    "hint": "Ikuti ejaan KBBI.",
+    "explanation": "aktifitas=aktivitas, antri=antre, obyek=objek.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-B-tulis-04-q30",
+    "skill_id": "ind-B-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat tentang pendakian yang semua katanya baku adalah ...",
+    "audio_text": "Kalimat tentang pendakian yang semua katanya baku adalah titik-titik",
+    "options": [
+      "Mendaki gunung itu penuh resiko.",
+      "Mendaki gunung butuh ijin dan nafas kuat.",
+      "Mendaki gunung itu penuh risiko.",
+      "Mendaki gunung perlu atlit yang sehat."
+    ],
+    "answer": "Mendaki gunung itu penuh risiko.",
+    "hint": "Periksa tiap kata dengan KBBI.",
+    "explanation": "Risiko adalah bentuk baku. Resiko, ijin, nafas, dan atlit tidak baku.",
+    "difficulty": 3
+  }
+]

@@ -80,6 +80,7 @@ fun ParentDashboardScreen(
     onCreateChild: (String, Int, String) -> Unit,
     onDeleteChild: (Long) -> Unit,
     onTogglePaiApproved: (Boolean) -> Unit,
+    onToggleArabic: (Boolean) -> Unit = {},
     onToggleAutoUpdate: (Boolean) -> Unit,
     onSaveUpdateManifestUrl: (String) -> Unit,
     onCheckUpdatesNow: () -> Unit,
@@ -168,8 +169,8 @@ fun ParentDashboardScreen(
         practicedSkills.map { it.masteryPercent }.average().toInt()
     } else 0
 
-    val availableSubjects = remember(homeState.activeFase, homeState.paiParentApproved) {
-        SubjectKey.availableFor(homeState.activeFase, homeState.paiParentApproved)
+    val availableSubjects = remember(homeState.activeFase, homeState.paiParentApproved, homeState.arabicEnabled) {
+        SubjectKey.availableFor(homeState.activeFase, homeState.paiParentApproved, homeState.arabicEnabled)
     }
 
     BoxWithConstraints(
@@ -336,13 +337,17 @@ fun ParentDashboardScreen(
                             portfolio = homeState.portfolioEntries,
                             decodeStrokes = decodeStrokes,
                             onTogglePaiApproved = onTogglePaiApproved,
-                            onLaunchTopic = onLaunchUpcomingTopic
+                            onLaunchTopic = onLaunchUpcomingTopic,
+                            arabicEnabled = homeState.arabicEnabled,
+                            childName = homeState.activeChildName,
+                            onToggleArabic = onToggleArabic
                         )
                         VoiceSettingsCard(
                             useGeminiTts = homeState.useGeminiTts,
                             geminiVoiceName = homeState.geminiVoiceName,
                             isGeminiTtsLoading = homeState.isGeminiTtsLoading,
                             voiceStatusMessage = homeState.voiceStatusMessage,
+                            arabicVoiceStatus = homeState.arabicVoiceStatus,
                             autoReadEnabled = homeState.autoReadEnabled,
                             speechRate = homeState.speechRate,
                             activeVoiceLabel = homeState.activeVoiceLabel,
@@ -429,7 +434,10 @@ fun ParentDashboardScreen(
                                 portfolio = homeState.portfolioEntries,
                                 decodeStrokes = decodeStrokes,
                                 onTogglePaiApproved = onTogglePaiApproved,
-                                onLaunchTopic = onLaunchUpcomingTopic
+                                onLaunchTopic = onLaunchUpcomingTopic,
+                            arabicEnabled = homeState.arabicEnabled,
+                            childName = homeState.activeChildName,
+                            onToggleArabic = onToggleArabic
                             )
                         }
 
@@ -469,6 +477,7 @@ fun ParentDashboardScreen(
                                 geminiVoiceName = homeState.geminiVoiceName,
                                 isGeminiTtsLoading = homeState.isGeminiTtsLoading,
                                 voiceStatusMessage = homeState.voiceStatusMessage,
+                            arabicVoiceStatus = homeState.arabicVoiceStatus,
                                 autoReadEnabled = homeState.autoReadEnabled,
                                 speechRate = homeState.speechRate,
                                 activeVoiceLabel = homeState.activeVoiceLabel,

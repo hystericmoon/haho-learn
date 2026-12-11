@@ -1,0 +1,842 @@
+[
+  {
+    "id": "mat-A-bil-06-q1",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Bilangan 40 terdiri dari berapa puluhan?",
+    "audio_text": "Bilangan empat puluh terdiri dari berapa puluhan? Pilih: 0, 5, 40, atau 4.",
+    "options": [
+      "0",
+      "5",
+      "40",
+      "4"
+    ],
+    "answer": "4",
+    "hint": "Angka di kiri adalah puluhan.",
+    "explanation": "40 = 4 puluhan dan 0 satuan.",
+    "difficulty": 1,
+    "check": {
+      "expr": "40 // 10",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q2",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "9 puluhan dan 5 satuan membentuk bilangan ...",
+    "audio_text": "Sembilan puluhan dan lima satuan membentuk bilangan titik-titik. Pilih: 95, 90, 14, atau 59.",
+    "options": [
+      "95",
+      "90",
+      "14",
+      "59"
+    ],
+    "answer": "95",
+    "hint": "Puluhan ditulis di kiri, satuan di kanan.",
+    "explanation": "9 puluhan = 90, ditambah 5 = 95.",
+    "difficulty": 1,
+    "check": {
+      "expr": "9 * 10 + 5",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q3",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Nilai angka 9 pada bilangan 93 adalah ...",
+    "audio_text": "Nilai angka sembilan pada bilangan sembilan puluh tiga adalah titik-titik. Pilih: 9, 90, 3, atau 30.",
+    "options": [
+      "9",
+      "90",
+      "3",
+      "30"
+    ],
+    "answer": "90",
+    "hint": "Angka di kiri bernilai puluhan.",
+    "explanation": "Angka 9 ada di tempat puluhan, nilainya 90.",
+    "difficulty": 1,
+    "check": {
+      "expr": "9 * 10",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q4",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "40 + 8 = ...",
+    "audio_text": "Empat puluh ditambah delapan sama dengan titik-titik",
+    "options": [],
+    "answer": "48",
+    "hint": "Puluhan ditambah satuan.",
+    "explanation": "40 + 8 = 48.",
+    "difficulty": 1,
+    "check": {
+      "expr": "40 + 8",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q5",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Bilangan yang 10 lebih banyak dari 55 adalah ...",
+    "audio_text": "Bilangan yang sepuluh lebih banyak dari lima puluh lima adalah titik-titik. Pilih: 65, 54, 56, atau 66.",
+    "options": [
+      "65",
+      "54",
+      "56",
+      "66"
+    ],
+    "answer": "65",
+    "hint": "Puluhan bertambah atau berkurang satu, satuannya tetap.",
+    "explanation": "55 + 10 = 65.",
+    "difficulty": 1,
+    "check": {
+      "expr": "55 + 10",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q6",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Mana bilangan terbesar: 22, 25, 41?",
+    "audio_text": "Mana bilangan terbesar: dua puluh dua, dua puluh lima, empat puluh satu? Pilih: 14, 25, 22, atau 41.",
+    "options": [
+      "14",
+      "25",
+      "22",
+      "41"
+    ],
+    "answer": "41",
+    "hint": "Bandingkan puluhan dulu. Jika sama, bandingkan satuan.",
+    "explanation": "41 paling besar.",
+    "difficulty": 1,
+    "check": {
+      "expr": "max([22, 25, 41])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q7",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Bilangan di antara 57 dan 59 adalah ...",
+    "audio_text": "Bilangan di antara lima puluh tujuh dan lima puluh sembilan adalah titik-titik. Pilih: 59, 58, 60, atau 57.",
+    "options": [
+      "59",
+      "58",
+      "60",
+      "57"
+    ],
+    "answer": "58",
+    "hint": "Hitung maju satu dari bilangan kecil.",
+    "explanation": "57, 58, 59.",
+    "difficulty": 1,
+    "check": {
+      "expr": "57 + 1",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q8",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Bilangan 18 terdiri dari berapa puluhan?",
+    "audio_text": "Bilangan delapan belas terdiri dari berapa puluhan? Pilih: 18, 1, 2, atau 8.",
+    "options": [
+      "18",
+      "1",
+      "2",
+      "8"
+    ],
+    "answer": "1",
+    "hint": "Angka di kiri adalah puluhan.",
+    "explanation": "18 = 1 puluhan dan 8 satuan.",
+    "difficulty": 1,
+    "check": {
+      "expr": "18 // 10",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q9",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Bilangan 30 terdiri dari berapa satuan?",
+    "audio_text": "Bilangan tiga puluh terdiri dari berapa satuan? Pilih: 1, 0, 30, atau 3.",
+    "options": [
+      "1",
+      "0",
+      "30",
+      "3"
+    ],
+    "answer": "0",
+    "hint": "Angka di kanan adalah satuan.",
+    "explanation": "30 = 3 puluhan dan 0 satuan.",
+    "difficulty": 1,
+    "check": {
+      "expr": "30 % 10",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q10",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Nilai angka 6 pada bilangan 69 adalah ...",
+    "audio_text": "Nilai angka enam pada bilangan enam puluh sembilan adalah titik-titik. Pilih: 6, 9, 60, atau 90.",
+    "options": [
+      "6",
+      "9",
+      "60",
+      "90"
+    ],
+    "answer": "60",
+    "hint": "Angka di kiri bernilai puluhan.",
+    "explanation": "Angka 6 ada di tempat puluhan, nilainya 60.",
+    "difficulty": 1,
+    "check": {
+      "expr": "6 * 10",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q11",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "90 + 7 = ...",
+    "audio_text": "Sembilan puluh ditambah tujuh sama dengan titik-titik",
+    "options": [],
+    "answer": "97",
+    "hint": "Puluhan ditambah satuan.",
+    "explanation": "90 + 7 = 97.",
+    "difficulty": 1,
+    "check": {
+      "expr": "90 + 7",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q12",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Bilangan yang 10 lebih banyak dari 68 adalah ...",
+    "audio_text": "Bilangan yang sepuluh lebih banyak dari enam puluh delapan adalah titik-titik. Pilih: 79, 69, 67, atau 78.",
+    "options": [
+      "79",
+      "69",
+      "67",
+      "78"
+    ],
+    "answer": "78",
+    "hint": "Puluhan bertambah atau berkurang satu, satuannya tetap.",
+    "explanation": "68 + 10 = 78.",
+    "difficulty": 1,
+    "check": {
+      "expr": "68 + 10",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q13",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Mana bilangan terbesar: 14, 68, 35?",
+    "audio_text": "Mana bilangan terbesar: empat belas, enam puluh delapan, tiga puluh lima? Pilih: 86, 35, 14, atau 68.",
+    "options": [
+      "86",
+      "35",
+      "14",
+      "68"
+    ],
+    "answer": "68",
+    "hint": "Bandingkan puluhan dulu. Jika sama, bandingkan satuan.",
+    "explanation": "68 paling besar.",
+    "difficulty": 1,
+    "check": {
+      "expr": "max([14, 68, 35])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q14",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Bilangan di antara 36 dan 38 adalah ...",
+    "audio_text": "Bilangan di antara tiga puluh enam dan tiga puluh delapan adalah titik-titik. Pilih: 37, 39, 36, atau 38.",
+    "options": [
+      "37",
+      "39",
+      "36",
+      "38"
+    ],
+    "answer": "37",
+    "hint": "Hitung maju satu dari bilangan kecil.",
+    "explanation": "36, 37, 38.",
+    "difficulty": 1,
+    "check": {
+      "expr": "36 + 1",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q15",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Bilangan 23 terdiri dari berapa puluhan?",
+    "audio_text": "Bilangan dua puluh tiga terdiri dari berapa puluhan? Pilih: 1, 3, 23, atau 2.",
+    "options": [
+      "1",
+      "3",
+      "23",
+      "2"
+    ],
+    "answer": "2",
+    "hint": "Angka di kiri adalah puluhan.",
+    "explanation": "23 = 2 puluhan dan 3 satuan.",
+    "difficulty": 1,
+    "check": {
+      "expr": "23 // 10",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q16",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "9 puluhan dan 6 satuan membentuk bilangan ...",
+    "audio_text": "Sembilan puluhan dan enam satuan membentuk bilangan titik-titik. Pilih: 90, 96, 15, atau 69.",
+    "options": [
+      "90",
+      "96",
+      "15",
+      "69"
+    ],
+    "answer": "96",
+    "hint": "Puluhan ditulis di kiri, satuan di kanan.",
+    "explanation": "9 puluhan = 90, ditambah 6 = 96.",
+    "difficulty": 1,
+    "check": {
+      "expr": "9 * 10 + 6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q17",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "4 puluhan dan 5 satuan membentuk bilangan ...",
+    "audio_text": "Empat puluhan dan lima satuan membentuk bilangan titik-titik. Pilih: 54, 40, 9, atau 45.",
+    "options": [
+      "54",
+      "40",
+      "9",
+      "45"
+    ],
+    "answer": "45",
+    "hint": "Puluhan ditulis di kiri, satuan di kanan.",
+    "explanation": "4 puluhan = 40, ditambah 5 = 45.",
+    "difficulty": 2,
+    "check": {
+      "expr": "4 * 10 + 5",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q18",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Nilai angka 6 pada bilangan 64 adalah ...",
+    "audio_text": "Nilai angka enam pada bilangan enam puluh empat adalah titik-titik. Pilih: 6, 40, 60, atau 4.",
+    "options": [
+      "6",
+      "40",
+      "60",
+      "4"
+    ],
+    "answer": "60",
+    "hint": "Angka di kiri bernilai puluhan.",
+    "explanation": "Angka 6 ada di tempat puluhan, nilainya 60.",
+    "difficulty": 2,
+    "check": {
+      "expr": "6 * 10",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q19",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Bilangan yang 10 lebih sedikit dari 59 adalah ...",
+    "audio_text": "Bilangan yang sepuluh lebih sedikit dari lima puluh sembilan adalah titik-titik. Pilih: 49, 60, 58, atau 48.",
+    "options": [
+      "49",
+      "60",
+      "58",
+      "48"
+    ],
+    "answer": "49",
+    "hint": "Puluhan bertambah atau berkurang satu, satuannya tetap.",
+    "explanation": "59 - 10 = 49.",
+    "difficulty": 2,
+    "check": {
+      "expr": "59 - 10",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q20",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Mana bilangan terkecil: 46, 37, 62?",
+    "audio_text": "Mana bilangan terkecil: empat puluh enam, tiga puluh tujuh, enam puluh dua? Pilih: 73, 46, 37, atau 62.",
+    "options": [
+      "73",
+      "46",
+      "37",
+      "62"
+    ],
+    "answer": "37",
+    "hint": "Bandingkan puluhan dulu. Jika sama, bandingkan satuan.",
+    "explanation": "37 paling kecil.",
+    "difficulty": 2,
+    "check": {
+      "expr": "min([46, 37, 62])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q21",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Bilangan mana yang paling besar: 20, 27, 22?",
+    "audio_text": "Bilangan mana yang paling besar: dua puluh, dua puluh tujuh, dua puluh dua?",
+    "options": [],
+    "answer": "27",
+    "hint": "Puluhannya sama. Bandingkan satuannya.",
+    "explanation": "27 punya satuan terbesar.",
+    "difficulty": 2,
+    "check": {
+      "expr": "max([20, 27, 22])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q22",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "order",
+    "prompt": "Urutkan dari yang terkecil ke terbesar.",
+    "audio_text": "Urutkan dari yang terkecil ke terbesar. Bilangannya: Empat puluh empat, Empat puluh tiga, Sembilan puluh lima, Sembilan puluh dua.",
+    "options": [
+      "44",
+      "43",
+      "95",
+      "92"
+    ],
+    "answer": "43,44,92,95",
+    "hint": "Bandingkan puluhan dulu, lalu satuan.",
+    "explanation": "Urutan: 43, 44, 92, 95.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sorted_asc([44, 95, 43, 92])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q23",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Lengkapi: 22, 32, 42, ...",
+    "audio_text": "Lengkapi: dua puluh dua, tiga puluh dua, empat puluh dua, titik-titik",
+    "options": [],
+    "answer": "52",
+    "hint": "Setiap langkah naik 10.",
+    "explanation": "42 + 10 = 52.",
+    "difficulty": 2,
+    "check": {
+      "expr": "22 + 30",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q24",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Ibu membeli 8 kantong berisi 10 rambutan dan 5 rambutan lagi. Berapa rambutan semuanya?",
+    "audio_text": "Ibu membeli delapan kantong berisi sepuluh rambutan dan lima rambutan lagi. Berapa rambutan semuanya? Pilih: 80, 58, 85, atau 13.",
+    "options": [
+      "80",
+      "58",
+      "85",
+      "13"
+    ],
+    "answer": "85",
+    "hint": "Satu kantong berisi 10. Hitung puluhan lalu tambah sisanya.",
+    "explanation": "8 kantong = 80, ditambah 5 = 85.",
+    "difficulty": 2,
+    "check": {
+      "expr": "8 * 10 + 5",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q25",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Bilangan yang 10 lebih sedikit dari 86 adalah ...",
+    "audio_text": "Bilangan yang sepuluh lebih sedikit dari delapan puluh enam adalah titik-titik. Pilih: 87, 75, 85, atau 76.",
+    "options": [
+      "87",
+      "75",
+      "85",
+      "76"
+    ],
+    "answer": "76",
+    "hint": "Puluhan bertambah atau berkurang satu, satuannya tetap.",
+    "explanation": "86 - 10 = 76.",
+    "difficulty": 2,
+    "check": {
+      "expr": "86 - 10",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q26",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Mana bilangan terkecil: 32, 70, 95?",
+    "audio_text": "Mana bilangan terkecil: tiga puluh dua, tujuh puluh, sembilan puluh lima? Pilih: 32, 23, 70, atau 95.",
+    "options": [
+      "32",
+      "23",
+      "70",
+      "95"
+    ],
+    "answer": "32",
+    "hint": "Bandingkan puluhan dulu. Jika sama, bandingkan satuan.",
+    "explanation": "32 paling kecil.",
+    "difficulty": 2,
+    "check": {
+      "expr": "min([32, 70, 95])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q27",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Bilangan mana yang paling besar: 54, 55, 53?",
+    "audio_text": "Bilangan mana yang paling besar: lima puluh empat, lima puluh lima, lima puluh tiga?",
+    "options": [],
+    "answer": "55",
+    "hint": "Puluhannya sama. Bandingkan satuannya.",
+    "explanation": "55 punya satuan terbesar.",
+    "difficulty": 2,
+    "check": {
+      "expr": "max([54, 55, 53])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q28",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Lengkapi: 56, 66, 76, ...",
+    "audio_text": "Lengkapi: lima puluh enam, enam puluh enam, tujuh puluh enam, titik-titik",
+    "options": [],
+    "answer": "86",
+    "hint": "Setiap langkah naik 10.",
+    "explanation": "76 + 10 = 86.",
+    "difficulty": 2,
+    "check": {
+      "expr": "56 + 30",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q29",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Ibu membeli 7 kantong berisi 10 kelereng dan 2 kelereng lagi. Berapa kelereng semuanya?",
+    "audio_text": "Ibu membeli tujuh kantong berisi sepuluh kelereng dan dua kelereng lagi. Berapa kelereng semuanya? Pilih: 70, 72, 9, atau 27.",
+    "options": [
+      "70",
+      "72",
+      "9",
+      "27"
+    ],
+    "answer": "72",
+    "hint": "Satu kantong berisi 10. Hitung puluhan lalu tambah sisanya.",
+    "explanation": "7 kantong = 70, ditambah 2 = 72.",
+    "difficulty": 2,
+    "check": {
+      "expr": "7 * 10 + 2",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q30",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "8 puluhan dan 5 satuan membentuk bilangan ...",
+    "audio_text": "Delapan puluhan dan lima satuan membentuk bilangan titik-titik. Pilih: 58, 80, 85, atau 13.",
+    "options": [
+      "58",
+      "80",
+      "85",
+      "13"
+    ],
+    "answer": "85",
+    "hint": "Puluhan ditulis di kiri, satuan di kanan.",
+    "explanation": "8 puluhan = 80, ditambah 5 = 85.",
+    "difficulty": 2,
+    "check": {
+      "expr": "8 * 10 + 5",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q31",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Nilai angka 9 pada bilangan 97 adalah ...",
+    "audio_text": "Nilai angka sembilan pada bilangan sembilan puluh tujuh adalah titik-titik. Pilih: 9, 90, 70, atau 7.",
+    "options": [
+      "9",
+      "90",
+      "70",
+      "7"
+    ],
+    "answer": "90",
+    "hint": "Angka di kiri bernilai puluhan.",
+    "explanation": "Angka 9 ada di tempat puluhan, nilainya 90.",
+    "difficulty": 2,
+    "check": {
+      "expr": "9 * 10",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q32",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Bilangan yang 10 lebih sedikit dari 82 adalah ...",
+    "audio_text": "Bilangan yang sepuluh lebih sedikit dari delapan puluh dua adalah titik-titik. Pilih: 83, 81, 71, atau 72.",
+    "options": [
+      "83",
+      "81",
+      "71",
+      "72"
+    ],
+    "answer": "72",
+    "hint": "Puluhan bertambah atau berkurang satu, satuannya tetap.",
+    "explanation": "82 - 10 = 72.",
+    "difficulty": 2,
+    "check": {
+      "expr": "82 - 10",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q33",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Dengan angka 1 dan 6, bilangan terbesar yang bisa dibuat adalah ...",
+    "audio_text": "Dengan angka satu dan enam, bilangan terbesar yang bisa dibuat adalah titik-titik. Pilih: 16, 61, 7, atau 6.",
+    "options": [
+      "16",
+      "61",
+      "7",
+      "6"
+    ],
+    "answer": "61",
+    "hint": "Taruh angka yang lebih besar di tempat puluhan.",
+    "explanation": "61 lebih besar dari 16.",
+    "difficulty": 3,
+    "check": {
+      "expr": "max(1*10+6, 6*10+1)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q34",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Dengan angka 3 dan 1, bilangan terkecil yang bisa dibuat adalah ...",
+    "audio_text": "Dengan angka tiga dan satu, bilangan terkecil yang bisa dibuat adalah titik-titik. Pilih: 31, 4, 13, atau 1.",
+    "options": [
+      "31",
+      "4",
+      "13",
+      "1"
+    ],
+    "answer": "13",
+    "hint": "Taruh angka yang lebih kecil di tempat puluhan.",
+    "explanation": "13 lebih kecil dari 31.",
+    "difficulty": 3,
+    "check": {
+      "expr": "min(3*10+1, 1*10+3)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q35",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "order",
+    "prompt": "Urutkan dari yang terbesar ke terkecil.",
+    "audio_text": "Urutkan dari yang terbesar ke terkecil. Bilangannya: Tiga puluh enam, Lima puluh dua, Lima puluh sembilan, Tiga puluh dua.",
+    "options": [
+      "36",
+      "52",
+      "59",
+      "32"
+    ],
+    "answer": "59,52,36,32",
+    "hint": "Bandingkan puluhan dulu, lalu satuan.",
+    "explanation": "Urutan: 59, 52, 36, 32.",
+    "difficulty": 3,
+    "check": {
+      "expr": "sorted_desc([32, 36, 59, 52])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q36",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Ibu membeli 2 kantong berisi 10 telur dan 2 telur lagi. Berapa telur semuanya?",
+    "audio_text": "Ibu membeli dua kantong berisi sepuluh telur dan dua telur lagi. Berapa telur semuanya? Pilih: 4, 23, 22, atau 20.",
+    "options": [
+      "4",
+      "23",
+      "22",
+      "20"
+    ],
+    "answer": "22",
+    "hint": "Satu kantong berisi 10. Hitung puluhan lalu tambah sisanya.",
+    "explanation": "2 kantong = 20, ditambah 2 = 22.",
+    "difficulty": 3,
+    "check": {
+      "expr": "2 * 10 + 2",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q37",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Bilangan mana yang paling besar: 41, 48, 46?",
+    "audio_text": "Bilangan mana yang paling besar: empat puluh satu, empat puluh delapan, empat puluh enam?",
+    "options": [],
+    "answer": "48",
+    "hint": "Puluhannya sama. Bandingkan satuannya.",
+    "explanation": "48 punya satuan terbesar.",
+    "difficulty": 3,
+    "check": {
+      "expr": "max([41, 48, 46])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q38",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Lengkapi: 50, 60, 70, ...",
+    "audio_text": "Lengkapi: lima puluh, enam puluh, tujuh puluh, titik-titik",
+    "options": [],
+    "answer": "80",
+    "hint": "Setiap langkah naik 10.",
+    "explanation": "70 + 10 = 80.",
+    "difficulty": 3,
+    "check": {
+      "expr": "50 + 30",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q39",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Dengan angka 2 dan 4, bilangan terbesar yang bisa dibuat adalah ...",
+    "audio_text": "Dengan angka dua dan empat, bilangan terbesar yang bisa dibuat adalah titik-titik. Pilih: 42, 4, 24, atau 6.",
+    "options": [
+      "42",
+      "4",
+      "24",
+      "6"
+    ],
+    "answer": "42",
+    "hint": "Taruh angka yang lebih besar di tempat puluhan.",
+    "explanation": "42 lebih besar dari 24.",
+    "difficulty": 3,
+    "check": {
+      "expr": "max(2*10+4, 4*10+2)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-06-q40",
+    "skill_id": "mat-A-bil-06-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Dengan angka 4 dan 3, bilangan terkecil yang bisa dibuat adalah ...",
+    "audio_text": "Dengan angka empat dan tiga, bilangan terkecil yang bisa dibuat adalah titik-titik. Pilih: 34, 7, 43, atau 3.",
+    "options": [
+      "34",
+      "7",
+      "43",
+      "3"
+    ],
+    "answer": "34",
+    "hint": "Taruh angka yang lebih kecil di tempat puluhan.",
+    "explanation": "34 lebih kecil dari 43.",
+    "difficulty": 3,
+    "check": {
+      "expr": "min(4*10+3, 3*10+4)",
+      "fmt": "int"
+    }
+  }
+]

@@ -1,0 +1,138 @@
+{
+  "id": "ind-C-simak-01",
+  "cp_ref": "046/H/KR/2025:ind-C-menyimak",
+  "title": "Pidato Pendek: Ayo Menanam Pohon",
+  "scene": "classroom",
+  "paragraphs": [
+    "Selamat pagi, teman-teman. Hari ini aku ingin bercerita tentang menanam pohon. Setiap tanggal dua puluh delapan November, bangsa Indonesia memperingati Hari Menanam Pohon Indonesia. Di sekolah kami, kegiatan menanam pohon sudah menjadi acara tahunan. Aku berdiri di sini untuk mengajak kalian ikut peduli.",
+    "Pohon memiliki banyak manfaat. Daun pohon menyerap karbon dioksida dan melepaskan oksigen yang kita hirup. Akar pohon menahan tanah sehingga tanah tidak mudah longsor ketika hujan deras. Selain itu, pohon yang rindang membuat halaman sekolah terasa teduh. Pohon juga menjadi rumah bagi burung dan serangga kecil.",
+    "Minggu lalu, kelas lima menanam dua puluh bibit mahoni dan trembesi di sepanjang pagar sekolah. Pertama, kami menggali lubang. Kedua, kami memasukkan bibit lalu menimbunnya dengan tanah. Terakhir, kami menyiram bibit itu setiap pagi secara bergiliran, agar semua teman ikut merawatnya. Kami dibantu Pak Guru dan Ibu Penjaga Sekolah yang membawakan cangkul serta ember.",
+    "Menurutku, menanam pohon adalah kegiatan paling seru di sekolah. Aku juga yakin semua orang pasti senang tinggal di tempat yang hijau. Karena itu, ayo kita rawat pohon-pohon ini bersama-sama. Memang, pohon yang kita tanam hari ini belum bisa memberi keteduhan sekarang. Tetapi, beberapa tahun lagi pohon itu akan tumbuh besar dan dinikmati adik-adik kelas kita. Terima kasih."
+  ],
+  "audio_text": "Pidato Pendek: Ayo Menanam Pohon. Selamat pagi, teman-teman. Hari ini aku ingin bercerita tentang menanam pohon. Setiap tanggal dua puluh delapan November, bangsa Indonesia memperingati Hari Menanam Pohon Indonesia. Di sekolah kami, kegiatan menanam pohon sudah menjadi acara tahunan. Aku berdiri di sini untuk mengajak kalian ikut peduli. Pohon memiliki banyak manfaat. Daun pohon menyerap karbon dioksida dan melepaskan oksigen yang kita hirup. Akar pohon menahan tanah sehingga tanah tidak mudah longsor ketika hujan deras. Selain itu, pohon yang rindang membuat halaman sekolah terasa teduh. Pohon juga menjadi rumah bagi burung dan serangga kecil. Minggu lalu, kelas lima menanam dua puluh bibit mahoni dan trembesi di sepanjang pagar sekolah. Pertama, kami menggali lubang. Kedua, kami memasukkan bibit lalu menimbunnya dengan tanah. Terakhir, kami menyiram bibit itu setiap pagi secara bergiliran, agar semua teman ikut merawatnya. Kami dibantu Pak Guru dan Ibu Penjaga Sekolah yang membawakan cangkul serta ember. Menurutku, menanam pohon adalah kegiatan paling seru di sekolah. Aku juga yakin semua orang pasti senang tinggal di tempat yang hijau. Karena itu, ayo kita rawat pohon-pohon ini bersama-sama. Memang, pohon yang kita tanam hari ini belum bisa memberi keteduhan sekarang. Tetapi, beberapa tahun lagi pohon itu akan tumbuh besar dan dinikmati adik-adik kelas kita. Terima kasih.",
+  "vocabulary": [
+    {
+      "word": "Rindang",
+      "meaning": "Banyak daun dan cabang sehingga terasa teduh."
+    },
+    {
+      "word": "Menimbun",
+      "meaning": "Menutup sesuatu dengan tanah."
+    },
+    {
+      "word": "Bergiliran",
+      "meaning": "Dilakukan bergantian satu per satu."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ind-C-simak-01-q1",
+      "skill_id": "ind-C-simak-01-s1",
+      "cp_ref": "046/H/KR/2025:ind-C-menyimak",
+      "type": "mcq",
+      "prompt": "Hari Menanam Pohon Indonesia diperingati setiap tanggal ...",
+      "audio_text": "Hari Menanam Pohon Indonesia diperingati setiap tanggal titik-titik",
+      "options": [
+        "28 November",
+        "5 Juni",
+        "22 April",
+        "21 Februari"
+      ],
+      "answer": "28 November",
+      "hint": "Dengarkan angka pada bagian pembuka pidato.",
+      "explanation": "Pembicara menyebut tanggal dua puluh delapan November.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-C-simak-01-q2",
+      "skill_id": "ind-C-simak-01-s1",
+      "cp_ref": "046/H/KR/2025:ind-C-menyimak",
+      "type": "mcq",
+      "prompt": "Apa makna kata \"rindang\" dalam pidato tersebut?",
+      "audio_text": "Apa makna kata rindang dalam pidato tersebut?",
+      "options": [
+        "Sangat tinggi",
+        "Banyak daun sehingga teduh",
+        "Sudah kering",
+        "Berbuah lebat"
+      ],
+      "answer": "Banyak daun sehingga teduh",
+      "hint": "Dengarkan kalimat yang memuat kata rindang.",
+      "explanation": "Pohon yang rindang membuat halaman terasa teduh.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-C-simak-01-q3",
+      "skill_id": "ind-C-simak-01-s1",
+      "cp_ref": "046/H/KR/2025:ind-C-menyimak",
+      "type": "mcq",
+      "prompt": "Urutan kegiatan kelas lima menanam bibit adalah ...",
+      "audio_text": "Urutan kegiatan kelas lima menanam bibit adalah titik-titik",
+      "options": [
+        "Menyiram, menggali lubang, menimbun bibit",
+        "Memasukkan bibit, menyiram, menggali lubang",
+        "Menggali lubang, memasukkan dan menimbun bibit, menyiram",
+        "Menimbun bibit, menyiram, menggali lubang"
+      ],
+      "answer": "Menggali lubang, memasukkan dan menimbun bibit, menyiram",
+      "hint": "Dengarkan kata pertama, kedua, dan terakhir.",
+      "explanation": "Pembicara menyebut: pertama menggali, kedua memasukkan dan menimbun, terakhir menyiram.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-C-simak-01-q4",
+      "skill_id": "ind-C-simak-01-s1",
+      "cp_ref": "046/H/KR/2025:ind-C-menyimak",
+      "type": "mcq",
+      "prompt": "Mengapa bibit disiram secara bergiliran?",
+      "audio_text": "Mengapa bibit disiram secara bergiliran?",
+      "options": [
+        "Agar bibit cepat berbuah",
+        "Karena hanya satu siswa yang boleh menyiram",
+        "Karena bibit tidak butuh air",
+        "Agar semua teman ikut merawat bibit"
+      ],
+      "answer": "Agar semua teman ikut merawat bibit",
+      "hint": "Dengarkan alasan di akhir paragraf ketiga.",
+      "explanation": "Pembicara menyebut agar semua teman ikut merawatnya.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-C-simak-01-q5",
+      "skill_id": "ind-C-simak-01-s1",
+      "cp_ref": "046/H/KR/2025:ind-C-menyimak",
+      "type": "mcq",
+      "prompt": "Gagasan utama pidato ini adalah ...",
+      "audio_text": "Gagasan utama pidato ini adalah titik-titik",
+      "options": [
+        "Pohon bermanfaat sehingga kita perlu menanam dan merawatnya",
+        "Sekolah perlu membeli banyak cangkul dan ember",
+        "Hujan deras selalu menyebabkan longsor",
+        "Siswa kelas lima paling rajin"
+      ],
+      "answer": "Pohon bermanfaat sehingga kita perlu menanam dan merawatnya",
+      "hint": "Pikirkan pesan yang diulang dari awal sampai akhir.",
+      "explanation": "Pidato menjelaskan manfaat pohon lalu mengajak merawatnya.",
+      "difficulty": 3
+    },
+    {
+      "id": "ind-C-simak-01-q6",
+      "skill_id": "ind-C-simak-01-s1",
+      "cp_ref": "046/H/KR/2025:ind-C-menyimak",
+      "type": "mcq",
+      "prompt": "Kalimat yang merupakan OPINI dalam pidato adalah ...",
+      "audio_text": "Kalimat yang merupakan OPINI dalam pidato adalah titik-titik",
+      "options": [
+        "Daun pohon menyerap karbon dioksida dan melepaskan oksigen.",
+        "Menurutku, menanam pohon adalah kegiatan paling seru di sekolah.",
+        "Akar pohon menahan tanah sehingga tanah tidak mudah longsor.",
+        "Kelas lima menanam dua puluh bibit mahoni dan trembesi."
+      ],
+      "answer": "Menurutku, menanam pohon adalah kegiatan paling seru di sekolah.",
+      "hint": "Opini berisi pendapat pribadi, seperti kata menurutku, dan tidak dapat dibuktikan.",
+      "explanation": "Kalimat lain dapat dibuktikan kebenarannya sehingga berupa fakta.",
+      "difficulty": 2
+    }
+  ],
+  "listen_only": true
+}

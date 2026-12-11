@@ -1,0 +1,138 @@
+{
+  "id": "ind-A-baca-02",
+  "cp_ref": "046/H/KR/2025:ind-A-membaca",
+  "title": "Sinta Pergi ke Pasar",
+  "scene": "market",
+  "paragraphs": [
+    "Pagi ini Sinta pergi ke pasar bersama Ibu. Di pasar ada banyak sayur dan buah.",
+    "Ibu membeli tiga buah jeruk dan seikat bayam. Sinta membawa keranjang kecil untuk tempat belanjaan.",
+    "Pedagang itu ramah dan tersenyum.",
+    "Ibu membayar kepada pedagang. \"Terima kasih, Pak,\" kata Ibu.",
+    "Sinta pulang dengan gembira."
+  ],
+  "audio_text": "Sinta Pergi ke Pasar. Pagi ini Sinta pergi ke pasar bersama Ibu. Di pasar ada banyak sayur dan buah. Ibu membeli tiga buah jeruk dan seikat bayam. Sinta membawa keranjang kecil untuk tempat belanjaan. Pedagang itu ramah dan tersenyum. Ibu membayar kepada pedagang. Terima kasih, Pak, kata Ibu. Sinta pulang dengan gembira.",
+  "vocabulary": [
+    {
+      "word": "Pasar",
+      "meaning": "Tempat orang menjual dan membeli barang."
+    },
+    {
+      "word": "Keranjang",
+      "meaning": "Wadah anyaman untuk membawa barang."
+    },
+    {
+      "word": "Pedagang",
+      "meaning": "Orang yang menjual barang."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ind-A-baca-02-q1",
+      "skill_id": "ind-A-baca-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-A-membaca",
+      "type": "mcq",
+      "prompt": "Ke mana Sinta pergi bersama Ibu?",
+      "audio_text": "Ke mana Sinta pergi bersama Ibu? Pilih: Ke sekolah, Ke pasar, Ke pantai, atau Ke sawah.",
+      "options": [
+        "Ke sekolah",
+        "Ke pasar",
+        "Ke pantai",
+        "Ke sawah"
+      ],
+      "answer": "Ke pasar",
+      "hint": "Baca kembali ceritanya.",
+      "explanation": "Sinta pergi ke pasar bersama Ibu.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-A-baca-02-q2",
+      "skill_id": "ind-A-baca-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-A-membaca",
+      "type": "mcq",
+      "prompt": "Berapa buah jeruk yang dibeli Ibu?",
+      "audio_text": "Berapa buah jeruk yang dibeli Ibu? Pilih: Dua, Satu, Tiga, atau Empat.",
+      "options": [
+        "Dua",
+        "Satu",
+        "Tiga",
+        "Empat"
+      ],
+      "answer": "Tiga",
+      "hint": "Baca kembali ceritanya.",
+      "explanation": "Ibu membeli tiga buah jeruk.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-A-baca-02-q3",
+      "skill_id": "ind-A-baca-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-A-membaca",
+      "type": "mcq",
+      "prompt": "Apa arti kata pedagang?",
+      "audio_text": "Apa arti kata pedagang? Pilih: Orang yang membaca buku, Orang yang menanam padi, Orang yang mengajar, atau Orang yang menjual barang.",
+      "options": [
+        "Orang yang membaca buku",
+        "Orang yang menanam padi",
+        "Orang yang mengajar",
+        "Orang yang menjual barang"
+      ],
+      "answer": "Orang yang menjual barang",
+      "hint": "Ketuk kartu Kamus Kecil kata Pedagang.",
+      "explanation": "Pedagang adalah orang yang menjual barang.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-A-baca-02-q4",
+      "skill_id": "ind-A-baca-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-A-membaca",
+      "type": "mcq",
+      "prompt": "Apa yang terjadi paling akhir?",
+      "audio_text": "Apa yang terjadi paling akhir? Pilih: Sinta pulang dengan gembira, Ibu membeli jeruk, Sinta pergi ke pasar, atau Ibu membayar pedagang.",
+      "options": [
+        "Sinta pulang dengan gembira",
+        "Ibu membeli jeruk",
+        "Sinta pergi ke pasar",
+        "Ibu membayar pedagang"
+      ],
+      "answer": "Sinta pulang dengan gembira",
+      "hint": "Baca kembali ceritanya.",
+      "explanation": "Pada akhir cerita Sinta pulang dengan gembira.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-A-baca-02-q5",
+      "skill_id": "ind-A-baca-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-A-membaca",
+      "type": "mcq",
+      "prompt": "Mengapa Sinta membawa keranjang?",
+      "audio_text": "Mengapa Sinta membawa keranjang? Pilih: Untuk bermain, Untuk tempat belanjaan, Untuk membawa buku, atau Untuk menyimpan pakaian.",
+      "options": [
+        "Untuk bermain",
+        "Untuk tempat belanjaan",
+        "Untuk membawa buku",
+        "Untuk menyimpan pakaian"
+      ],
+      "answer": "Untuk tempat belanjaan",
+      "hint": "Lihat paragraf kedua.",
+      "explanation": "Keranjang dipakai sebagai tempat belanjaan.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-A-baca-02-q6",
+      "skill_id": "ind-A-baca-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-A-membaca",
+      "type": "mcq",
+      "prompt": "Apa yang baik dilakukan kepada pedagang setelah membayar?",
+      "audio_text": "Apa yang baik dilakukan kepada pedagang setelah membayar? Pilih: Diam saja, Berteriak, Mengucapkan terima kasih, atau Pergi tanpa bicara.",
+      "options": [
+        "Diam saja",
+        "Berteriak",
+        "Mengucapkan terima kasih",
+        "Pergi tanpa bicara"
+      ],
+      "answer": "Mengucapkan terima kasih",
+      "hint": "Pikirkan ucapan santun.",
+      "explanation": "Terima kasih adalah ucapan santun setelah membeli.",
+      "difficulty": 2
+    }
+  ]
+}

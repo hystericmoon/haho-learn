@@ -1,0 +1,827 @@
+[
+  {
+    "id": "mat-C-geo-04-q1",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "input",
+    "prompt": "Volume kubus dengan rusuk 11 cm adalah ... cm³.",
+    "audio_text": "Volume kubus dengan rusuk 11 cm adalah berapa sentimeter kubik.",
+    "options": [],
+    "answer": "1.331",
+    "hint": "Volume kubus = rusuk × rusuk × rusuk.",
+    "explanation": "11 × 11 × 11 = 1331 cm³.",
+    "difficulty": 1,
+    "check": {
+      "expr": "11*11*11",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q2",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "input",
+    "prompt": "Volume kubus dengan rusuk 10 cm adalah ... cm³.",
+    "audio_text": "Volume kubus dengan rusuk 10 cm adalah berapa sentimeter kubik.",
+    "options": [],
+    "answer": "1.000",
+    "hint": "Volume kubus = rusuk × rusuk × rusuk.",
+    "explanation": "10 × 10 × 10 = 1000 cm³.",
+    "difficulty": 1,
+    "check": {
+      "expr": "10*10*10",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q3",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Volume balok dengan panjang 13 cm, lebar 6 cm, dan tinggi 10 cm adalah ... cm³.",
+    "audio_text": "Volume balok dengan panjang 13 cm, lebar 6 cm, dan tinggi 10 cm adalah berapa sentimeter kubik.",
+    "options": [
+      "78 cm³",
+      "29 cm³",
+      "536 cm³",
+      "780 cm³"
+    ],
+    "answer": "780 cm³",
+    "hint": "Volume balok = panjang × lebar × tinggi.",
+    "explanation": "13 × 6 × 10 = 780 cm³.",
+    "difficulty": 1,
+    "check": {
+      "expr": "13*6*10",
+      "fmt": "unit:cm³"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q4",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Volume balok dengan panjang 6 cm, lebar 5 cm, dan tinggi 6 cm adalah ... cm³.",
+    "audio_text": "Volume balok dengan panjang 6 cm, lebar 5 cm, dan tinggi 6 cm adalah berapa sentimeter kubik.",
+    "options": [
+      "36 cm³",
+      "192 cm³",
+      "30 cm³",
+      "180 cm³"
+    ],
+    "answer": "180 cm³",
+    "hint": "Volume balok = panjang × lebar × tinggi.",
+    "explanation": "6 × 5 × 6 = 180 cm³.",
+    "difficulty": 1,
+    "check": {
+      "expr": "6*5*6",
+      "fmt": "unit:cm³"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q5",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Volume balok dengan panjang 13 cm, lebar 10 cm, dan tinggi 2 cm adalah ... cm³.",
+    "audio_text": "Volume balok dengan panjang 13 cm, lebar 10 cm, dan tinggi 2 cm adalah berapa sentimeter kubik.",
+    "options": [
+      "260 cm³",
+      "352 cm³",
+      "132 cm³",
+      "25 cm³"
+    ],
+    "answer": "260 cm³",
+    "hint": "Volume balok = panjang × lebar × tinggi.",
+    "explanation": "13 × 10 × 2 = 260 cm³.",
+    "difficulty": 1,
+    "check": {
+      "expr": "13*10*2",
+      "fmt": "unit:cm³"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q6",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "input",
+    "prompt": "Sebuah balok disusun dari kubus satuan: 6 kubus ke arah panjang, 3 kubus ke arah lebar, dan 4 lapis ke atas. Banyak kubus satuan seluruhnya ...",
+    "audio_text": "Sebuah balok disusun dari kubus satuan: 6 kubus ke arah panjang, 3 kubus ke arah lebar, dan 4 lapis ke atas. Banyak kubus satuan seluruhnya berapa",
+    "options": [],
+    "answer": "72",
+    "hint": "Banyak kubus satuan sama dengan volumenya.",
+    "explanation": "6 × 3 × 4 = 72 kubus.",
+    "difficulty": 1,
+    "check": {
+      "expr": "6*3*4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q7",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "input",
+    "prompt": "Sebuah balok disusun dari kubus satuan: 4 kubus ke arah panjang, 2 kubus ke arah lebar, dan 4 lapis ke atas. Banyak kubus satuan seluruhnya ...",
+    "audio_text": "Sebuah balok disusun dari kubus satuan: 4 kubus ke arah panjang, 2 kubus ke arah lebar, dan 4 lapis ke atas. Banyak kubus satuan seluruhnya berapa",
+    "options": [],
+    "answer": "32",
+    "hint": "Banyak kubus satuan sama dengan volumenya.",
+    "explanation": "4 × 2 × 4 = 32 kubus.",
+    "difficulty": 1,
+    "check": {
+      "expr": "4*2*4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q8",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Sebuah balok disusun dari kubus satuan: 5 kubus ke arah panjang, 2 kubus ke arah lebar, dan 5 lapis ke atas. Banyak kubus satuan seluruhnya ...",
+    "audio_text": "Sebuah balok disusun dari kubus satuan: 5 kubus ke arah panjang, 2 kubus ke arah lebar, dan 5 lapis ke atas. Banyak kubus satuan seluruhnya berapa",
+    "options": [
+      "10",
+      "90",
+      "12",
+      "50"
+    ],
+    "answer": "50",
+    "hint": "Banyak kubus satuan sama dengan volumenya.",
+    "explanation": "5 × 2 × 5 = 50 kubus.",
+    "difficulty": 1,
+    "check": {
+      "expr": "5*2*5",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q9",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Sebuah balok disusun dari kubus satuan: 7 kubus ke arah panjang, 3 kubus ke arah lebar, dan 4 lapis ke atas. Banyak kubus satuan seluruhnya ...",
+    "audio_text": "Sebuah balok disusun dari kubus satuan: 7 kubus ke arah panjang, 3 kubus ke arah lebar, dan 4 lapis ke atas. Banyak kubus satuan seluruhnya berapa",
+    "options": [
+      "122",
+      "84",
+      "14",
+      "25"
+    ],
+    "answer": "84",
+    "hint": "Banyak kubus satuan sama dengan volumenya.",
+    "explanation": "7 × 3 × 4 = 84 kubus.",
+    "difficulty": 1,
+    "check": {
+      "expr": "7*3*4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q10",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Pada peta berpetak, titik A berada di (3, 8) dan titik B di (6, 8). Jarak A ke B ... petak.",
+    "audio_text": "Pada peta berpetak, titik A berada di (3, 8) dan titik B di (6, 8). Jarak A ke B berapa petak.",
+    "options": [
+      "9 petak",
+      "3 petak",
+      "5 petak",
+      "2 petak"
+    ],
+    "answer": "3 petak",
+    "hint": "Hitung selisih angka yang berbeda.",
+    "explanation": "Selisihnya 6 − 3 = 3 petak.",
+    "difficulty": 1,
+    "check": {
+      "expr": "6-3",
+      "fmt": "unit:petak"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q11",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Pada peta berpetak, titik A berada di (2, 4) dan titik B di (6, 4). Jarak A ke B ... petak.",
+    "audio_text": "Pada peta berpetak, titik A berada di (2, 4) dan titik B di (6, 4). Jarak A ke B berapa petak.",
+    "options": [
+      "8 petak",
+      "3 petak",
+      "5 petak",
+      "4 petak"
+    ],
+    "answer": "4 petak",
+    "hint": "Hitung selisih angka yang berbeda.",
+    "explanation": "Selisihnya 6 − 2 = 4 petak.",
+    "difficulty": 1,
+    "check": {
+      "expr": "6-2",
+      "fmt": "unit:petak"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q12",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Pada peta berpetak, titik A berada di (3, 1) dan titik B di (3, 4). Jarak A ke B ... petak.",
+    "audio_text": "Pada peta berpetak, titik A berada di (3, 1) dan titik B di (3, 4). Jarak A ke B berapa petak.",
+    "options": [
+      "4 petak",
+      "2 petak",
+      "5 petak",
+      "3 petak"
+    ],
+    "answer": "3 petak",
+    "hint": "Hitung selisih angka yang berbeda.",
+    "explanation": "Selisihnya 4 − 1 = 3 petak.",
+    "difficulty": 1,
+    "check": {
+      "expr": "4-1",
+      "fmt": "unit:petak"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q13",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Sebuah bangun ruang tersusun dari dua balok. Balok pertama 8 cm × 8 cm × 7 cm. Balok kedua 3 cm × 8 cm × 7 cm. Volume gabungannya ... cm³.",
+    "audio_text": "Sebuah bangun ruang tersusun dari dua balok. Balok pertama 8 cm dikali 8 cm dikali 7 cm. Balok kedua 3 cm dikali 8 cm dikali 7 cm. Volume gabungannya berapa sentimeter kubik.",
+    "options": [
+      "448 cm³",
+      "624 cm³",
+      "616 cm³",
+      "165 cm³"
+    ],
+    "answer": "616 cm³",
+    "hint": "Hitung volume tiap balok, lalu jumlahkan.",
+    "explanation": "448 + 168 = 616 cm³.",
+    "difficulty": 2,
+    "check": {
+      "expr": "8*8*7+3*8*7",
+      "fmt": "unit:cm³"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q14",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "input",
+    "prompt": "Sebuah bangun ruang tersusun dari dua balok. Balok pertama 12 cm × 6 cm × 7 cm. Balok kedua 4 cm × 6 cm × 7 cm. Volume gabungannya ... cm³.",
+    "audio_text": "Sebuah bangun ruang tersusun dari dua balok. Balok pertama 12 cm dikali 6 cm dikali 7 cm. Balok kedua 4 cm dikali 6 cm dikali 7 cm. Volume gabungannya berapa sentimeter kubik.",
+    "options": [],
+    "answer": "672",
+    "hint": "Hitung volume tiap balok, lalu jumlahkan.",
+    "explanation": "504 + 168 = 672 cm³.",
+    "difficulty": 2,
+    "check": {
+      "expr": "12*6*7+4*6*7",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q15",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "input",
+    "prompt": "Sebuah bangun ruang tersusun dari dua balok. Balok pertama 12 cm × 5 cm × 4 cm. Balok kedua 4 cm × 5 cm × 4 cm. Volume gabungannya ... cm³.",
+    "audio_text": "Sebuah bangun ruang tersusun dari dua balok. Balok pertama 12 cm dikali 5 cm dikali 4 cm. Balok kedua 4 cm dikali 5 cm dikali 4 cm. Volume gabungannya berapa sentimeter kubik.",
+    "options": [],
+    "answer": "320",
+    "hint": "Hitung volume tiap balok, lalu jumlahkan.",
+    "explanation": "240 + 80 = 320 cm³.",
+    "difficulty": 2,
+    "check": {
+      "expr": "12*5*4+4*5*4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q16",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "input",
+    "prompt": "Sebuah bangun ruang tersusun dari dua balok. Balok pertama 7 cm × 7 cm × 5 cm. Balok kedua 6 cm × 7 cm × 5 cm. Volume gabungannya ... cm³.",
+    "audio_text": "Sebuah bangun ruang tersusun dari dua balok. Balok pertama 7 cm dikali 7 cm dikali 5 cm. Balok kedua 6 cm dikali 7 cm dikali 5 cm. Volume gabungannya berapa sentimeter kubik.",
+    "options": [],
+    "answer": "455",
+    "hint": "Hitung volume tiap balok, lalu jumlahkan.",
+    "explanation": "245 + 210 = 455 cm³.",
+    "difficulty": 2,
+    "check": {
+      "expr": "7*7*5+6*7*5",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q17",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Dari balok kayu 14 cm × 6 cm × 10 cm, sudutnya dipotong balok kecil 2 cm × 2 cm × 4 cm. Volume kayu yang tersisa ... cm³.",
+    "audio_text": "Dari balok kayu 14 cm dikali 6 cm dikali 10 cm, sudutnya dipotong balok kecil 2 cm dikali 2 cm dikali 4 cm. Volume kayu yang tersisa berapa sentimeter kubik.",
+    "options": [
+      "840 cm³",
+      "824 cm³",
+      "856 cm³",
+      "832 cm³"
+    ],
+    "answer": "824 cm³",
+    "hint": "Volume besar dikurangi volume bagian yang dipotong.",
+    "explanation": "840 − 16 = 824 cm³.",
+    "difficulty": 3,
+    "check": {
+      "expr": "14*6*10-2*2*4",
+      "fmt": "unit:cm³"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q18",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Dari balok kayu 15 cm × 8 cm × 9 cm, sudutnya dipotong balok kecil 4 cm × 2 cm × 3 cm. Volume kayu yang tersisa ... cm³.",
+    "audio_text": "Dari balok kayu 15 cm dikali 8 cm dikali 9 cm, sudutnya dipotong balok kecil 4 cm dikali 2 cm dikali 3 cm. Volume kayu yang tersisa berapa sentimeter kubik.",
+    "options": [
+      "1.056 cm³",
+      "1.104 cm³",
+      "24 cm³",
+      "1.071 cm³"
+    ],
+    "answer": "1.056 cm³",
+    "hint": "Volume besar dikurangi volume bagian yang dipotong.",
+    "explanation": "1080 − 24 = 1056 cm³.",
+    "difficulty": 3,
+    "check": {
+      "expr": "15*8*9-4*2*3",
+      "fmt": "unit:cm³"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q19",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "input",
+    "prompt": "Dari balok kayu 12 cm × 11 cm × 5 cm, sudutnya dipotong balok kecil 4 cm × 3 cm × 2 cm. Volume kayu yang tersisa ... cm³.",
+    "audio_text": "Dari balok kayu 12 cm dikali 11 cm dikali 5 cm, sudutnya dipotong balok kecil 4 cm dikali 3 cm dikali 2 cm. Volume kayu yang tersisa berapa sentimeter kubik.",
+    "options": [],
+    "answer": "636",
+    "hint": "Volume besar dikurangi volume bagian yang dipotong.",
+    "explanation": "660 − 24 = 636 cm³.",
+    "difficulty": 3,
+    "check": {
+      "expr": "12*11*5-4*3*2",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q20",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Dari balok kayu 12 cm × 7 cm × 10 cm, sudutnya dipotong balok kecil 6 cm × 2 cm × 3 cm. Volume kayu yang tersisa ... cm³.",
+    "audio_text": "Dari balok kayu 12 cm dikali 7 cm dikali 10 cm, sudutnya dipotong balok kecil 6 cm dikali 2 cm dikali 3 cm. Volume kayu yang tersisa berapa sentimeter kubik.",
+    "options": [
+      "36 cm³",
+      "804 cm³",
+      "876 cm³",
+      "840 cm³"
+    ],
+    "answer": "804 cm³",
+    "hint": "Volume besar dikurangi volume bagian yang dipotong.",
+    "explanation": "840 − 36 = 804 cm³.",
+    "difficulty": 3,
+    "check": {
+      "expr": "12*7*10-6*2*3",
+      "fmt": "unit:cm³"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q21",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Dari balok kayu 20 cm × 8 cm × 8 cm, sudutnya dipotong balok kecil 10 cm × 4 cm × 3 cm. Volume kayu yang tersisa ... cm³.",
+    "audio_text": "Dari balok kayu 20 cm dikali 8 cm dikali 8 cm, sudutnya dipotong balok kecil 10 cm dikali 4 cm dikali 3 cm. Volume kayu yang tersisa berapa sentimeter kubik.",
+    "options": [
+      "1.400 cm³",
+      "1.263 cm³",
+      "1.280 cm³",
+      "1.160 cm³"
+    ],
+    "answer": "1.160 cm³",
+    "hint": "Volume besar dikurangi volume bagian yang dipotong.",
+    "explanation": "1280 − 120 = 1160 cm³.",
+    "difficulty": 3,
+    "check": {
+      "expr": "20*8*8-10*4*3",
+      "fmt": "unit:cm³"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q22",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Bak air berbentuk balok berukuran 50 cm × 50 cm × 50 cm. Jika penuh, bak itu memuat ... liter. (1 liter = 1.000 cm³)",
+    "audio_text": "Bak air berbentuk balok berukuran 50 cm dikali 50 cm dikali 50 cm. Jika penuh, bak itu memuat berapa liter. (1 liter sama dengan 1.000 sentimeter kubik)",
+    "options": [
+      "1.250 liter",
+      "125 liter",
+      "130 liter",
+      "125.000 liter"
+    ],
+    "answer": "125 liter",
+    "hint": "Hitung volume dalam cm³, lalu bagi 1.000.",
+    "explanation": "125.000 cm³ ÷ 1.000 = 125 liter.",
+    "difficulty": 2,
+    "check": {
+      "expr": "50*50*50//1000",
+      "fmt": "unit:liter"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q23",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Bak air berbentuk balok berukuran 40 cm × 50 cm × 30 cm. Jika penuh, bak itu memuat ... liter. (1 liter = 1.000 cm³)",
+    "audio_text": "Bak air berbentuk balok berukuran 40 cm dikali 50 cm dikali 30 cm. Jika penuh, bak itu memuat berapa liter. (1 liter sama dengan 1.000 sentimeter kubik)",
+    "options": [
+      "60 liter",
+      "60.000 liter",
+      "6 liter",
+      "600 liter"
+    ],
+    "answer": "60 liter",
+    "hint": "Hitung volume dalam cm³, lalu bagi 1.000.",
+    "explanation": "60.000 cm³ ÷ 1.000 = 60 liter.",
+    "difficulty": 2,
+    "check": {
+      "expr": "40*50*30//1000",
+      "fmt": "unit:liter"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q24",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Bak air berbentuk balok berukuran 50 cm × 40 cm × 40 cm. Jika penuh, bak itu memuat ... liter. (1 liter = 1.000 cm³)",
+    "audio_text": "Bak air berbentuk balok berukuran 50 cm dikali 40 cm dikali 40 cm. Jika penuh, bak itu memuat berapa liter. (1 liter sama dengan 1.000 sentimeter kubik)",
+    "options": [
+      "80 liter",
+      "8 liter",
+      "800 liter",
+      "80.000 liter"
+    ],
+    "answer": "80 liter",
+    "hint": "Hitung volume dalam cm³, lalu bagi 1.000.",
+    "explanation": "80.000 cm³ ÷ 1.000 = 80 liter.",
+    "difficulty": 2,
+    "check": {
+      "expr": "50*40*40//1000",
+      "fmt": "unit:liter"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q25",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "input",
+    "prompt": "Bak air berbentuk balok berukuran 80 cm × 30 cm × 25 cm. Jika penuh, bak itu memuat ... liter. (1 liter = 1.000 cm³)",
+    "audio_text": "Bak air berbentuk balok berukuran 80 cm dikali 30 cm dikali 25 cm. Jika penuh, bak itu memuat berapa liter. (1 liter sama dengan 1.000 sentimeter kubik)",
+    "options": [],
+    "answer": "60",
+    "hint": "Hitung volume dalam cm³, lalu bagi 1.000.",
+    "explanation": "60.000 cm³ ÷ 1.000 = 60 liter.",
+    "difficulty": 2,
+    "check": {
+      "expr": "80*30*25//1000",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q26",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Bak air berbentuk balok berukuran 50 cm × 40 cm × 25 cm. Jika penuh, bak itu memuat ... liter. (1 liter = 1.000 cm³)",
+    "audio_text": "Bak air berbentuk balok berukuran 50 cm dikali 40 cm dikali 25 cm. Jika penuh, bak itu memuat berapa liter. (1 liter sama dengan 1.000 sentimeter kubik)",
+    "options": [
+      "5 liter",
+      "50 liter",
+      "500 liter",
+      "50.000 liter"
+    ],
+    "answer": "50 liter",
+    "hint": "Hitung volume dalam cm³, lalu bagi 1.000.",
+    "explanation": "50.000 cm³ ÷ 1.000 = 50 liter.",
+    "difficulty": 2,
+    "check": {
+      "expr": "50*40*25//1000",
+      "fmt": "unit:liter"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q27",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Pada peta berpetak, Budi berjalan dari A (3, 4) ke B (6, 6) menyusuri garis petak: dulu ke kanan, lalu ke atas. Berapa petak yang dilalui?",
+    "audio_text": "Pada peta berpetak, Budi berjalan dari A (3, 4) ke B (6, 6) menyusuri garis petak: dulu ke kanan, lalu ke atas. Berapa petak yang dilalui?",
+    "options": [
+      "12 petak",
+      "7 petak",
+      "5 petak",
+      "6 petak"
+    ],
+    "answer": "5 petak",
+    "hint": "Jumlahkan langkah ke kanan dan langkah ke atas.",
+    "explanation": "(6 − 3) + (6 − 4) = 5 petak.",
+    "difficulty": 2,
+    "check": {
+      "expr": "(6-3)+(6-4)",
+      "fmt": "unit:petak"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q28",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Pada peta berpetak, Oka berjalan dari A (1, 3) ke B (7, 5) menyusuri garis petak: dulu ke kanan, lalu ke atas. Berapa petak yang dilalui?",
+    "audio_text": "Pada peta berpetak, Oka berjalan dari A (1, 3) ke B (7, 5) menyusuri garis petak: dulu ke kanan, lalu ke atas. Berapa petak yang dilalui?",
+    "options": [
+      "7 petak",
+      "12 petak",
+      "8 petak",
+      "10 petak"
+    ],
+    "answer": "8 petak",
+    "hint": "Jumlahkan langkah ke kanan dan langkah ke atas.",
+    "explanation": "(7 − 1) + (5 − 3) = 8 petak.",
+    "difficulty": 2,
+    "check": {
+      "expr": "(7-1)+(5-3)",
+      "fmt": "unit:petak"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q29",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Pada peta berpetak, Siti berjalan dari A (3, 3) ke B (8, 7) menyusuri garis petak: dulu ke kanan, lalu ke atas. Berapa petak yang dilalui?",
+    "audio_text": "Pada peta berpetak, Siti berjalan dari A (3, 3) ke B (8, 7) menyusuri garis petak: dulu ke kanan, lalu ke atas. Berapa petak yang dilalui?",
+    "options": [
+      "9 petak",
+      "15 petak",
+      "8 petak",
+      "20 petak"
+    ],
+    "answer": "9 petak",
+    "hint": "Jumlahkan langkah ke kanan dan langkah ke atas.",
+    "explanation": "(8 − 3) + (7 − 3) = 9 petak.",
+    "difficulty": 2,
+    "check": {
+      "expr": "(8-3)+(7-3)",
+      "fmt": "unit:petak"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q30",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Pada peta berpetak, titik A berada di (2, 3). Dari A bergerak 2 petak ke kanan dan 3 petak ke atas. Posisi akhirnya ...",
+    "audio_text": "Pada peta berpetak, titik A berada di (2, 3). Dari A bergerak 2 petak ke kanan dan 3 petak ke atas. Posisi akhirnya berapa",
+    "options": [
+      "(4, 6)",
+      "(6, 6)",
+      "(4, 7)",
+      "(5, 5)"
+    ],
+    "answer": "(4, 6)",
+    "hint": "Ke kanan menambah angka pertama. Ke atas menambah angka kedua.",
+    "explanation": "Angka pertama 2 + 2 = 4. Angka kedua 3 + 3 = 6.",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"(4, 6)\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q31",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Pada peta berpetak, titik A berada di (1, 2). Dari A bergerak 2 petak ke kanan dan 3 petak ke atas. Posisi akhirnya ...",
+    "audio_text": "Pada peta berpetak, titik A berada di (1, 2). Dari A bergerak 2 petak ke kanan dan 3 petak ke atas. Posisi akhirnya berapa",
+    "options": [
+      "(5, 5)",
+      "(3, 6)",
+      "(4, 5)",
+      "(3, 5)"
+    ],
+    "answer": "(3, 5)",
+    "hint": "Ke kanan menambah angka pertama. Ke atas menambah angka kedua.",
+    "explanation": "Angka pertama 1 + 2 = 3. Angka kedua 2 + 3 = 5.",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"(3, 5)\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q32",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Pada peta berpetak, titik A berada di (1, 2). Dari A bergerak 3 petak ke kanan dan 3 petak ke atas. Posisi akhirnya ...",
+    "audio_text": "Pada peta berpetak, titik A berada di (1, 2). Dari A bergerak 3 petak ke kanan dan 3 petak ke atas. Posisi akhirnya berapa",
+    "options": [
+      "(5, 5)",
+      "(4, 6)",
+      "(4, 5)",
+      "(6, 5)"
+    ],
+    "answer": "(4, 5)",
+    "hint": "Ke kanan menambah angka pertama. Ke atas menambah angka kedua.",
+    "explanation": "Angka pertama 1 + 3 = 4. Angka kedua 2 + 3 = 5.",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"(4, 5)\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q33",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Bak air berbentuk kubus dengan rusuk 20 cm. Bak diisi air sampai 1/2 bagian tingginya. Banyak air dalam bak ... liter. (1 liter = 1.000 cm³)",
+    "audio_text": "Bak air berbentuk kubus dengan rusuk 20 cm. Bak diisi air sampai 1 per 2 bagian tingginya. Banyak air dalam bak berapa liter. (1 liter sama dengan 1.000 sentimeter kubik)",
+    "options": [
+      "40 liter",
+      "4.000 liter",
+      "4 liter",
+      "8 liter"
+    ],
+    "answer": "4 liter",
+    "hint": "Hitung dulu volume bak, lalu ambil bagian yang terisi.",
+    "explanation": "Volume bak 8.000 cm³ = 8 liter. 1/2 × 8 = 4 liter.",
+    "difficulty": 3,
+    "check": {
+      "expr": "F(20*20*20*1,2000)",
+      "fmt": "unit:liter"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q34",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Bak air berbentuk kubus dengan rusuk 60 cm. Bak diisi air sampai 1/2 bagian tingginya. Banyak air dalam bak ... liter. (1 liter = 1.000 cm³)",
+    "audio_text": "Bak air berbentuk kubus dengan rusuk 60 cm. Bak diisi air sampai 1 per 2 bagian tingginya. Banyak air dalam bak berapa liter. (1 liter sama dengan 1.000 sentimeter kubik)",
+    "options": [
+      "216 liter",
+      "108 liter",
+      "1.080 liter",
+      "108.000 liter"
+    ],
+    "answer": "108 liter",
+    "hint": "Hitung dulu volume bak, lalu ambil bagian yang terisi.",
+    "explanation": "Volume bak 216.000 cm³ = 216 liter. 1/2 × 216 = 108 liter.",
+    "difficulty": 3,
+    "check": {
+      "expr": "F(60*60*60*1,2000)",
+      "fmt": "unit:liter"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q35",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Bak air berbentuk kubus dengan rusuk 40 cm. Bak diisi air sampai 1/4 bagian tingginya. Banyak air dalam bak ... liter. (1 liter = 1.000 cm³)",
+    "audio_text": "Bak air berbentuk kubus dengan rusuk 40 cm. Bak diisi air sampai 1 per 4 bagian tingginya. Banyak air dalam bak berapa liter. (1 liter sama dengan 1.000 sentimeter kubik)",
+    "options": [
+      "16 liter",
+      "16.000 liter",
+      "160 liter",
+      "48 liter"
+    ],
+    "answer": "16 liter",
+    "hint": "Hitung dulu volume bak, lalu ambil bagian yang terisi.",
+    "explanation": "Volume bak 64.000 cm³ = 64 liter. 1/4 × 64 = 16 liter.",
+    "difficulty": 3,
+    "check": {
+      "expr": "F(40*40*40*1,4000)",
+      "fmt": "unit:liter"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q36",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Bak air berbentuk kubus dengan rusuk 60 cm. Bak diisi air sampai 1/4 bagian tingginya. Banyak air dalam bak ... liter. (1 liter = 1.000 cm³)",
+    "audio_text": "Bak air berbentuk kubus dengan rusuk 60 cm. Bak diisi air sampai 1 per 4 bagian tingginya. Banyak air dalam bak berapa liter. (1 liter sama dengan 1.000 sentimeter kubik)",
+    "options": [
+      "54.000 liter",
+      "540 liter",
+      "162 liter",
+      "54 liter"
+    ],
+    "answer": "54 liter",
+    "hint": "Hitung dulu volume bak, lalu ambil bagian yang terisi.",
+    "explanation": "Volume bak 216.000 cm³ = 216 liter. 1/4 × 216 = 54 liter.",
+    "difficulty": 3,
+    "check": {
+      "expr": "F(60*60*60*1,4000)",
+      "fmt": "unit:liter"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q37",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "input",
+    "prompt": "Bak air berbentuk kubus dengan rusuk 20 cm. Bak diisi air sampai 1/4 bagian tingginya. Banyak air dalam bak ... liter. (1 liter = 1.000 cm³)",
+    "audio_text": "Bak air berbentuk kubus dengan rusuk 20 cm. Bak diisi air sampai 1 per 4 bagian tingginya. Banyak air dalam bak berapa liter. (1 liter sama dengan 1.000 sentimeter kubik)",
+    "options": [],
+    "answer": "2",
+    "hint": "Hitung dulu volume bak, lalu ambil bagian yang terisi.",
+    "explanation": "Volume bak 8.000 cm³ = 8 liter. 1/4 × 8 = 2 liter.",
+    "difficulty": 3,
+    "check": {
+      "expr": "F(20*20*20*1,4000)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q38",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "input",
+    "prompt": "Volume sebuah balok 539 cm³. Panjang alasnya 7 cm dan lebar alasnya 7 cm. Tinggi balok itu ... cm.",
+    "audio_text": "Volume sebuah balok 539 sentimeter kubik. Panjang alasnya 7 cm dan lebar alasnya 7 cm. Tinggi balok itu berapa cm.",
+    "options": [],
+    "answer": "11",
+    "hint": "Tinggi = volume ÷ (panjang × lebar).",
+    "explanation": "539 ÷ (7 × 7) = 11 cm.",
+    "difficulty": 3,
+    "check": {
+      "expr": "539//(7*7)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q39",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Volume sebuah balok 480 cm³. Panjang alasnya 12 cm dan lebar alasnya 4 cm. Tinggi balok itu ... cm.",
+    "audio_text": "Volume sebuah balok 480 sentimeter kubik. Panjang alasnya 12 cm dan lebar alasnya 4 cm. Tinggi balok itu berapa cm.",
+    "options": [
+      "30 cm",
+      "10 cm",
+      "11 cm",
+      "48 cm"
+    ],
+    "answer": "10 cm",
+    "hint": "Tinggi = volume ÷ (panjang × lebar).",
+    "explanation": "480 ÷ (12 × 4) = 10 cm.",
+    "difficulty": 3,
+    "check": {
+      "expr": "480//(12*4)",
+      "fmt": "unit:cm"
+    }
+  },
+  {
+    "id": "mat-C-geo-04-q40",
+    "skill_id": "mat-C-geo-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Volume sebuah balok 480 cm³. Panjang alasnya 8 cm dan lebar alasnya 5 cm. Tinggi balok itu ... cm.",
+    "audio_text": "Volume sebuah balok 480 sentimeter kubik. Panjang alasnya 8 cm dan lebar alasnya 5 cm. Tinggi balok itu berapa cm.",
+    "options": [
+      "60 cm",
+      "13 cm",
+      "12 cm",
+      "20 cm"
+    ],
+    "answer": "12 cm",
+    "hint": "Tinggi = volume ÷ (panjang × lebar).",
+    "explanation": "480 ÷ (8 × 5) = 12 cm.",
+    "difficulty": 3,
+    "check": {
+      "expr": "480//(8*5)",
+      "fmt": "unit:cm"
+    }
+  }
+]

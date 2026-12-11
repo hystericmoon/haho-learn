@@ -3,19 +3,69 @@
   "fase": "A",
   "source": {
     "cp": "046/H/KR/2025",
-    "book": "Bahasa Indonesia Kelas I & II: Aku Bisa! & Berteman (SIBI, 2022)"
+    "book": "Bahasa Indonesia Kelas I & II: Aku Bisa! & Berteman (SIBI, 2022)",
+    "cp_url": "https://wislah.com/cp-bahasa-indonesia-fase-a-2025-capaian-pembelajaran-bahasa-indonesia-kelas-1-dan-kelas-2-menyimak-membaca-dan-memirsa-berbicara-dan-mempresentasikan-menulis/"
   },
   "elements": [
     {
+      "id": "ind-A-menyimak",
+      "name": "Menyimak",
+      "cp_text": "Memahami informasi dari teks nonsastra berbentuk teks aural (teks yang dibacakan dan/atau didengarkan) berupa percakapan yang berkaitan dengan diri, keluarga, dan/atau lingkungan sekitar; dan memahami pesan teks sastra berbentuk teks aural.",
+      "topics": [
+        {
+          "id": "ind-A-simak-01",
+          "title": "Layang-layang di Pantai",
+          "kelas": 1,
+          "order": 5,
+          "skills": [
+            {
+              "id": "ind-A-simak-01-s1",
+              "desc": "Menyimak cerita pendek dan memahami informasi yang didengar",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/ind-A-simak-01.json"
+        },
+        {
+          "id": "ind-A-simak-02",
+          "title": "Ucok Menolong Wati",
+          "kelas": 2,
+          "order": 11,
+          "skills": [
+            {
+              "id": "ind-A-simak-02-s1",
+              "desc": "Menyimak cerita pendek dan memahami ucapan santun yang didengar",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/ind-A-simak-02.json"
+        }
+      ]
+    },
+    {
       "id": "ind-A-membaca",
       "name": "Membaca & Memirsa",
-      "cp_text": "Peserta didik mampu bersikap menjadi pembaca dan pemirsa yang menunjukkan minat terhadap teks yang dibaca atau dipirsa, memahami informasi dari bacaan dan tayangan tentang diri dan lingkungan sekitar.",
+      "cp_text": "Membaca kata-kata sederhana dengan fasih dari bacaan dan/atau tayangan yang dipirsa tentang diri, keluarga, kesehatan, dan/atau lingkungan sekitar; dan memahami isi bacaan dan/atau tayangan yang dipirsa tentang diri, keluarga, kesehatan, dan/atau lingkungan sekitar.",
       "topics": [
+        {
+          "id": "ind-A-baca-03",
+          "title": "Huruf Vokal, Konsonan & Suku Kata",
+          "kelas": 1,
+          "order": 1,
+          "skills": [
+            {
+              "id": "ind-A-baca-03-s1",
+              "desc": "Mengenal huruf vokal dan konsonan serta membaca suku kata terbuka",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ind-A-baca-03.json"
+        },
         {
           "id": "ind-A-baca-01",
           "title": "Bekal Ketut di Halaman Sekolah",
           "kelas": 1,
-          "order": 1,
+          "order": 3,
           "skills": [
             {
               "id": "ind-A-baca-01-s1",
@@ -24,19 +74,103 @@
             }
           ],
           "items_file": "items/ind-A-baca-01.json"
+        },
+        {
+          "id": "ind-A-baca-02",
+          "title": "Sinta Pergi ke Pasar",
+          "kelas": 1,
+          "order": 4,
+          "skills": [
+            {
+              "id": "ind-A-baca-02-s1",
+              "desc": "Memahami isi cerita pendek tentang kegiatan di pasar",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/ind-A-baca-02.json"
+        },
+        {
+          "id": "ind-A-baca-06",
+          "title": "Kata Kerja, Kata Sifat & Kata Ulang",
+          "kelas": 2,
+          "order": 7,
+          "skills": [
+            {
+              "id": "ind-A-baca-06-s1",
+              "desc": "Mengenal kata kerja, kata sifat, dan kata ulang sederhana",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ind-A-baca-06.json"
+        },
+        {
+          "id": "ind-A-baca-04",
+          "title": "Yohanes Membantu Kakek di Sawah",
+          "kelas": 2,
+          "order": 9,
+          "skills": [
+            {
+              "id": "ind-A-baca-04-s1",
+              "desc": "Memahami isi cerita pendek tentang menolong keluarga di sawah",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/ind-A-baca-04.json"
+        },
+        {
+          "id": "ind-A-baca-05",
+          "title": "Mei dan Buku tentang Kupu-kupu",
+          "kelas": 2,
+          "order": 10,
+          "skills": [
+            {
+              "id": "ind-A-baca-05-s1",
+              "desc": "Memahami isi cerita pendek tentang perpustakaan dan meminjam buku",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/ind-A-baca-05.json"
         }
       ]
     },
     {
       "id": "ind-A-menulis",
-      "name": "Suku Kata & Kalimat",
-      "cp_text": "Peserta didik mampu mengenali suku kata, kata benda sehari-hari, serta menyusun kalimat sederhana dengan tanda baca titik dan tanda tanya.",
+      "name": "Menulis",
+      "cp_text": "Menulis permulaan dengan benar di atas kertas dan/atau melalui media digital; mengembangkan tulisan tangan yang semakin baik; dan menulis berbagai tipe teks sederhana tentang diri, keluarga, dan/atau lingkungan sekitar dengan beberapa kalimat sederhana.",
       "topics": [
+        {
+          "id": "ind-A-tulis-02",
+          "title": "Kata Benda di Rumah & Sekolah",
+          "kelas": 1,
+          "order": 2,
+          "skills": [
+            {
+              "id": "ind-A-tulis-02-s1",
+              "desc": "Mengenal kata benda di rumah dan sekolah serta menyusun suku kata",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ind-A-tulis-02.json"
+        },
+        {
+          "id": "ind-A-tulis-03",
+          "title": "Kalimat Tiga Kata & Huruf Kapital",
+          "kelas": 1,
+          "order": 6,
+          "skills": [
+            {
+              "id": "ind-A-tulis-03-s1",
+              "desc": "Menyusun kalimat tiga kata dengan huruf kapital di awal kalimat dan nama orang",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ind-A-tulis-03.json"
+        },
         {
           "id": "ind-A-tulis-01",
           "title": "Suku Kata & Tanda Baca",
           "kelas": 2,
-          "order": 2,
+          "order": 8,
           "skills": [
             {
               "id": "ind-A-tulis-01-s1",
@@ -45,6 +179,20 @@
             }
           ],
           "items_file": "items/ind-A-tulis-01.json"
+        },
+        {
+          "id": "ind-A-tulis-04",
+          "title": "Tanda Baca, Urutan & Ucapan Santun",
+          "kelas": 2,
+          "order": 12,
+          "skills": [
+            {
+              "id": "ind-A-tulis-04-s1",
+              "desc": "Memilih tanda titik, tanya, seru; mengurutkan peristiwa; memakai ucapan santun",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ind-A-tulis-04.json"
         }
       ]
     }

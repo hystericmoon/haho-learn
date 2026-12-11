@@ -126,7 +126,8 @@ object AdventureEngine {
             SubjectKey.PANCASILA,
             SubjectKey.BINGGRIS,
             SubjectKey.SENI,
-            SubjectKey.PAI
+            SubjectKey.PAI,
+            SubjectKey.BARAB
         )
 
         for (subj in orderedSubjects) {
@@ -229,5 +230,7 @@ object AdventureEngine {
             "Di $landmark, $friend berlatih bahasa Inggris untuk bekal menuntut ilmu. Ayo mulai misi \"${topic.title}\"!"
         SubjectKey.PAI ->
             "Alhamdulillah! Di $landmark, mari kita perkuat iman, adab, dan ibadah lewat misi \"${topic.title}\"."
+        SubjectKey.BARAB ->
+            "Di $landmark, $friend belajar huruf dan kata bahasa Arab. Ayo mulai misi \"${topic.title}\"!"
     }
 }

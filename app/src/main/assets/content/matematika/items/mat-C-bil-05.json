@@ -1,0 +1,827 @@
+[
+  {
+    "id": "mat-C-bil-05-q1",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 6/8 × 6 = ...",
+    "audio_text": "Hitunglah: 6 per 8 dikali 6 sama dengan berapa",
+    "options": [
+      "1 1/2",
+      "4 1/2",
+      "1/8",
+      "3/4"
+    ],
+    "answer": "4 1/2",
+    "hint": "Kalikan pembilang dengan bilangan bulat.",
+    "explanation": "6/8 × 6 = 36/8 = 4 1/2.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(3,4)*6",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q2",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 4/5 × 4 = ...",
+    "audio_text": "Hitunglah: 4 per 5 dikali 4 sama dengan berapa",
+    "options": [
+      "1/5",
+      "1 3/5",
+      "4/5",
+      "3 1/5"
+    ],
+    "answer": "3 1/5",
+    "hint": "Kalikan pembilang dengan bilangan bulat.",
+    "explanation": "4/5 × 4 = 16/5 = 3 1/5.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(4,5)*4",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q3",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 1/3 × 4 = ...",
+    "audio_text": "Hitunglah: 1 per 3 dikali 4 sama dengan berapa",
+    "options": [
+      "1/12",
+      "1/3",
+      "1 1/3",
+      "1 2/3"
+    ],
+    "answer": "1 1/3",
+    "hint": "Kalikan pembilang dengan bilangan bulat.",
+    "explanation": "1/3 × 4 = 4/3 = 1 1/3.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(1,3)*4",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q4",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 4/6 × 4 = ...",
+    "audio_text": "Hitunglah: 4 per 6 dikali 4 sama dengan berapa",
+    "options": [
+      "2 2/3",
+      "1/6",
+      "1 1/3",
+      "2/3"
+    ],
+    "answer": "2 2/3",
+    "hint": "Kalikan pembilang dengan bilangan bulat.",
+    "explanation": "4/6 × 4 = 16/6 = 2 2/3.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(2,3)*4",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q5",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Hitunglah: 1,5 × 9 = ...",
+    "audio_text": "Hitunglah: 1,5 dikali 9 sama dengan berapa",
+    "options": [],
+    "answer": "13,5",
+    "hint": "Kalikan tanpa koma, lalu letakkan koma kembali.",
+    "explanation": "1,5 × 9 = 13,5.",
+    "difficulty": 1,
+    "check": {
+      "expr": "D(\"1.5\")*9",
+      "fmt": "dec"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q6",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 0,4 × 3 = ...",
+    "audio_text": "Hitunglah: 0,4 dikali 3 sama dengan berapa",
+    "options": [
+      "1,2",
+      "0,12",
+      "120",
+      "3,4"
+    ],
+    "answer": "1,2",
+    "hint": "Kalikan tanpa koma, lalu letakkan koma kembali.",
+    "explanation": "0,4 × 3 = 1,2.",
+    "difficulty": 1,
+    "check": {
+      "expr": "D(\"0.4\")*3",
+      "fmt": "dec"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q7",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 0,8 × 3 = ...",
+    "audio_text": "Hitunglah: 0,8 dikali 3 sama dengan berapa",
+    "options": [
+      "0,24",
+      "24",
+      "3,8",
+      "2,4"
+    ],
+    "answer": "2,4",
+    "hint": "Kalikan tanpa koma, lalu letakkan koma kembali.",
+    "explanation": "0,8 × 3 = 2,4.",
+    "difficulty": 1,
+    "check": {
+      "expr": "D(\"0.8\")*3",
+      "fmt": "dec"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q8",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 3,2 × 7 = ...",
+    "audio_text": "Hitunglah: 3,2 dikali 7 sama dengan berapa",
+    "options": [
+      "2,24",
+      "224",
+      "2240",
+      "22,4"
+    ],
+    "answer": "22,4",
+    "hint": "Kalikan tanpa koma, lalu letakkan koma kembali.",
+    "explanation": "3,2 × 7 = 22,4.",
+    "difficulty": 1,
+    "check": {
+      "expr": "D(\"3.2\")*7",
+      "fmt": "dec"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q9",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Bentuk desimal dari 9/20 adalah ...",
+    "audio_text": "Bentuk desimal dari 9 per 20 adalah berapa",
+    "options": [
+      "0,45",
+      "9,2",
+      "4,5",
+      "0,92"
+    ],
+    "answer": "0,45",
+    "hint": "Ubah penyebut menjadi 10, 100, atau bagi pembilang dengan penyebut.",
+    "explanation": "9 : 20 = 0,45.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(9,20)",
+      "fmt": "dec"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q10",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Bentuk desimal dari 1/2 adalah ...",
+    "audio_text": "Bentuk desimal dari 1 per 2 adalah berapa",
+    "options": [],
+    "answer": "0,5",
+    "hint": "Ubah penyebut menjadi 10, 100, atau bagi pembilang dengan penyebut.",
+    "explanation": "1 : 2 = 0,5.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(1,2)",
+      "fmt": "dec"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q11",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 2/3 × 1/4 = ...",
+    "audio_text": "Hitunglah: 2 per 3 dikali 1 per 4 sama dengan berapa",
+    "options": [
+      "2 2/3",
+      "2/7",
+      "1/4",
+      "1/6"
+    ],
+    "answer": "1/6",
+    "hint": "Kalikan pembilang dengan pembilang, penyebut dengan penyebut.",
+    "explanation": "2 × 1 = 2 dan 3 × 4 = 12. Hasil: 1/6.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(2,3)*F(1,4)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q12",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Hitunglah: 1/3 × 1/8 = ...",
+    "audio_text": "Hitunglah: 1 per 3 dikali 1 per 8 sama dengan berapa",
+    "options": [],
+    "answer": "1/24",
+    "hint": "Kalikan pembilang dengan pembilang, penyebut dengan penyebut.",
+    "explanation": "1 × 1 = 1 dan 3 × 8 = 24. Hasil: 1/24.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(1,3)*F(1,8)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q13",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Hitunglah: 1/3 × 3/5 = ...",
+    "audio_text": "Hitunglah: 1 per 3 dikali 3 per 5 sama dengan berapa",
+    "options": [],
+    "answer": "1/5",
+    "hint": "Kalikan pembilang dengan pembilang, penyebut dengan penyebut.",
+    "explanation": "1 × 3 = 3 dan 3 × 5 = 15. Hasil: 1/5.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(1,3)*F(3,5)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q14",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 4/5 × 5/6 = ...",
+    "audio_text": "Hitunglah: 4 per 5 dikali 5 per 6 sama dengan berapa",
+    "options": [
+      "2/3",
+      "1 9/11",
+      "9/11",
+      "24/25"
+    ],
+    "answer": "2/3",
+    "hint": "Kalikan pembilang dengan pembilang, penyebut dengan penyebut.",
+    "explanation": "4 × 5 = 20 dan 5 × 6 = 30. Hasil: 2/3.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(4,5)*F(5,6)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q15",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Hitunglah: 2/3 ÷ 2/5 = ...",
+    "audio_text": "Hitunglah: 2 per 3 dibagi 2 per 5 sama dengan berapa",
+    "options": [],
+    "answer": "1 2/3",
+    "hint": "Mengubah pembagian menjadi perkalian dengan kebalikan pecahan kedua.",
+    "explanation": "2/3 ÷ 2/5 = 2/3 × 5/2 = 1 2/3.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(2,3)/F(2,5)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q16",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 1/2 ÷ 3/5 = ...",
+    "audio_text": "Hitunglah: 1 per 2 dibagi 3 per 5 sama dengan berapa",
+    "options": [
+      "3/10",
+      "1 1/5",
+      "5/6",
+      "1 3/10"
+    ],
+    "answer": "5/6",
+    "hint": "Mengubah pembagian menjadi perkalian dengan kebalikan pecahan kedua.",
+    "explanation": "1/2 ÷ 3/5 = 1/2 × 5/3 = 5/6.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(1,2)/F(3,5)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q17",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 1/2 ÷ 2/3 = ...",
+    "audio_text": "Hitunglah: 1 per 2 dibagi 2 per 3 sama dengan berapa",
+    "options": [
+      "1 1/3",
+      "1/3",
+      "3/4",
+      "1"
+    ],
+    "answer": "3/4",
+    "hint": "Mengubah pembagian menjadi perkalian dengan kebalikan pecahan kedua.",
+    "explanation": "1/2 ÷ 2/3 = 1/2 × 3/2 = 3/4.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(1,2)/F(2,3)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q18",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 3/5 ÷ 1/6 = ...",
+    "audio_text": "Hitunglah: 3 per 5 dibagi 1 per 6 sama dengan berapa",
+    "options": [
+      "3 3/5",
+      "1/10",
+      "1 1/2",
+      "1 1/10"
+    ],
+    "answer": "3 3/5",
+    "hint": "Mengubah pembagian menjadi perkalian dengan kebalikan pecahan kedua.",
+    "explanation": "3/5 ÷ 1/6 = 3/5 × 6/1 = 3 3/5.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(3,5)/F(1,6)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q19",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 1/5 ÷ 1/6 = ...",
+    "audio_text": "Hitunglah: 1 per 5 dibagi 1 per 6 sama dengan berapa",
+    "options": [
+      "1 1/30",
+      "5/6",
+      "1 1/6",
+      "1 1/5"
+    ],
+    "answer": "1 1/5",
+    "hint": "Mengubah pembagian menjadi perkalian dengan kebalikan pecahan kedua.",
+    "explanation": "1/5 ÷ 1/6 = 1/5 × 6/1 = 1 1/5.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(1,5)/F(1,6)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q20",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 0,4 × 0,3 = ...",
+    "audio_text": "Hitunglah: 0,4 dikali 0,3 sama dengan berapa",
+    "options": [
+      "0,7",
+      "1,2",
+      "12",
+      "0,12"
+    ],
+    "answer": "0,12",
+    "hint": "Kalikan tanpa koma, lalu hitung jumlah angka di belakang koma kedua bilangan.",
+    "explanation": "0,4 × 0,3 = 0,12.",
+    "difficulty": 2,
+    "check": {
+      "expr": "D(\"0.4\")*D(\"0.3\")",
+      "fmt": "dec"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q21",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Hitunglah: 0,8 × 0,2 = ...",
+    "audio_text": "Hitunglah: 0,8 dikali 0,2 sama dengan berapa",
+    "options": [],
+    "answer": "0,16",
+    "hint": "Kalikan tanpa koma, lalu hitung jumlah angka di belakang koma kedua bilangan.",
+    "explanation": "0,8 × 0,2 = 0,16.",
+    "difficulty": 2,
+    "check": {
+      "expr": "D(\"0.8\")*D(\"0.2\")",
+      "fmt": "dec"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q22",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 1,2 × 0,5 = ...",
+    "audio_text": "Hitunglah: 1,2 dikali 0,5 sama dengan berapa",
+    "options": [
+      "60",
+      "0,06",
+      "1,7",
+      "0,6"
+    ],
+    "answer": "0,6",
+    "hint": "Kalikan tanpa koma, lalu hitung jumlah angka di belakang koma kedua bilangan.",
+    "explanation": "1,2 × 0,5 = 0,6.",
+    "difficulty": 2,
+    "check": {
+      "expr": "D(\"1.2\")*D(\"0.5\")",
+      "fmt": "dec"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q23",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 0,6 × 0,6 = ...",
+    "audio_text": "Hitunglah: 0,6 dikali 0,6 sama dengan berapa",
+    "options": [
+      "1,2",
+      "0,36",
+      "3,6",
+      "0,036"
+    ],
+    "answer": "0,36",
+    "hint": "Kalikan tanpa koma, lalu hitung jumlah angka di belakang koma kedua bilangan.",
+    "explanation": "0,6 × 0,6 = 0,36.",
+    "difficulty": 2,
+    "check": {
+      "expr": "D(\"0.6\")*D(\"0.6\")",
+      "fmt": "dec"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q24",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 2,5 × 0,4 = ...",
+    "audio_text": "Hitunglah: 2,5 dikali 0,4 sama dengan berapa",
+    "options": [
+      "100",
+      "10",
+      "2,9",
+      "1"
+    ],
+    "answer": "1",
+    "hint": "Kalikan tanpa koma, lalu hitung jumlah angka di belakang koma kedua bilangan.",
+    "explanation": "2,5 × 0,4 = 1.",
+    "difficulty": 2,
+    "check": {
+      "expr": "D(\"2.5\")*D(\"0.4\")",
+      "fmt": "dec"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q25",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Harga 1 kg bawang merah adalah Rp16.000. Ucok membeli 1,5 kg. Berapa uang yang harus dibayar?",
+    "audio_text": "Harga 1 kg bawang merah adalah 16.000. rupiah Ucok membeli 1,5 kg. Berapa uang yang harus dibayar?",
+    "options": [
+      "Rp240.000",
+      "Rp2.400",
+      "Rp24.000",
+      "Rp32.000"
+    ],
+    "answer": "Rp24.000",
+    "hint": "Kalikan harga satu kg dengan banyak kg.",
+    "explanation": "Rp16.000 × 1,5 = Rp24.000.",
+    "difficulty": 2,
+    "check": {
+      "expr": "D(\"1.5\")*16000",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q26",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Harga 1 kg kopi adalah Rp16.000. Daeng membeli 2,5 kg. Berapa uang yang harus dibayar?",
+    "audio_text": "Harga 1 kg kopi adalah 16.000. rupiah Daeng membeli 2,5 kg. Berapa uang yang harus dibayar?",
+    "options": [
+      "Rp40.000",
+      "Rp32.000",
+      "Rp48.000",
+      "Rp400.000"
+    ],
+    "answer": "Rp40.000",
+    "hint": "Kalikan harga satu kg dengan banyak kg.",
+    "explanation": "Rp16.000 × 2,5 = Rp40.000.",
+    "difficulty": 2,
+    "check": {
+      "expr": "D(\"2.5\")*16000",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q27",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Harga 1 kg telur adalah Rp9.500. Intan membeli 4,5 kg. Berapa uang yang harus dibayar?",
+    "audio_text": "Harga 1 kg telur adalah 9.500. rupiah Intan membeli 4,5 kg. Berapa uang yang harus dibayar?",
+    "options": [
+      "Rp38.000",
+      "Rp47.500",
+      "Rp4.275",
+      "Rp42.750"
+    ],
+    "answer": "Rp42.750",
+    "hint": "Kalikan harga satu kg dengan banyak kg.",
+    "explanation": "Rp9.500 × 4,5 = Rp42.750.",
+    "difficulty": 2,
+    "check": {
+      "expr": "D(\"4.5\")*9500",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q28",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Harga 1 kg telur adalah Rp11.500. Rina membeli 2,5 kg. Berapa uang yang harus dibayar?",
+    "audio_text": "Harga 1 kg telur adalah 11.500. rupiah Rina membeli 2,5 kg. Berapa uang yang harus dibayar?",
+    "options": [
+      "Rp23.000",
+      "Rp28.750",
+      "Rp2.875",
+      "Rp287.500"
+    ],
+    "answer": "Rp28.750",
+    "hint": "Kalikan harga satu kg dengan banyak kg.",
+    "explanation": "Rp11.500 × 2,5 = Rp28.750.",
+    "difficulty": 2,
+    "check": {
+      "expr": "D(\"2.5\")*11500",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q29",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Harga 1 kg beras adalah Rp21.500. Hasan membeli 4,5 kg. Berapa uang yang harus dibayar?",
+    "audio_text": "Harga 1 kg beras adalah 21.500. rupiah Hasan membeli 4,5 kg. Berapa uang yang harus dibayar?",
+    "options": [
+      "Rp86.000",
+      "Rp96.750",
+      "Rp9.675",
+      "Rp107.500"
+    ],
+    "answer": "Rp96.750",
+    "hint": "Kalikan harga satu kg dengan banyak kg.",
+    "explanation": "Rp21.500 × 4,5 = Rp96.750.",
+    "difficulty": 2,
+    "check": {
+      "expr": "D(\"4.5\")*21500",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q30",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Hitunglah: 12 ÷ 1,5 = ...",
+    "audio_text": "Hitunglah: 12 dibagi 1,5 sama dengan berapa",
+    "options": [],
+    "answer": "8",
+    "hint": "Kalikan kedua bilangan dengan 10 supaya pembagi menjadi bilangan bulat.",
+    "explanation": "12 ÷ 1,5 = 8.",
+    "difficulty": 2,
+    "check": {
+      "expr": "D(\"12\")/D(\"1.5\")",
+      "fmt": "dec"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q31",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 3 ÷ 0,5 = ...",
+    "audio_text": "Hitunglah: 3 dibagi 0,5 sama dengan berapa",
+    "options": [
+      "0,6",
+      "6",
+      "600",
+      "7"
+    ],
+    "answer": "6",
+    "hint": "Kalikan kedua bilangan dengan 10 supaya pembagi menjadi bilangan bulat.",
+    "explanation": "3 ÷ 0,5 = 6.",
+    "difficulty": 2,
+    "check": {
+      "expr": "D(\"3\")/D(\"0.5\")",
+      "fmt": "dec"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q32",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 4 ÷ 0,5 = ...",
+    "audio_text": "Hitunglah: 4 dibagi 0,5 sama dengan berapa",
+    "options": [
+      "8",
+      "0,8",
+      "80",
+      "9"
+    ],
+    "answer": "8",
+    "hint": "Kalikan kedua bilangan dengan 10 supaya pembagi menjadi bilangan bulat.",
+    "explanation": "4 ÷ 0,5 = 8.",
+    "difficulty": 2,
+    "check": {
+      "expr": "D(\"4\")/D(\"0.5\")",
+      "fmt": "dec"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q33",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Kebun Pak Oka seluas 2/4 ha. Sebanyak 2/9 bagian kebun ditanami cabai. Berapa ha luas kebun cabai?",
+    "audio_text": "Kebun Pak Oka seluas 2 per 4 ha. Sebanyak 2 per 9 bagian kebun ditanami cabai. Berapa ha luas kebun cabai?",
+    "options": [],
+    "answer": "1/9",
+    "hint": "Cari 'bagian dari' berarti kalikan kedua pecahan.",
+    "explanation": "2/4 × 2/9 = 1/9 ha.",
+    "difficulty": 3,
+    "check": {
+      "expr": "F(1,2)*F(2,9)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q34",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Bu Cut punya 3/4 kg tepung. Sebanyak 3/5 bagian dipakai membuat kue. Berapa kg tepung yang dipakai?",
+    "audio_text": "Bu Cut punya 3 per 4 kg tepung. Sebanyak 3 per 5 bagian dipakai membuat kue. Berapa kg tepung yang dipakai?",
+    "options": [
+      "9/20",
+      "1 1/4",
+      "3/5",
+      "3/10"
+    ],
+    "answer": "9/20",
+    "hint": "Cari 'bagian dari' berarti kalikan kedua pecahan.",
+    "explanation": "3/4 × 3/5 = 9/20 kg.",
+    "difficulty": 3,
+    "check": {
+      "expr": "F(3,4)*F(3,5)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q35",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Bu Intan punya 1/4 kg tepung. Sebanyak 3/5 bagian dipakai membuat kue. Berapa kg tepung yang dipakai?",
+    "audio_text": "Bu Intan punya 1 per 4 kg tepung. Sebanyak 3 per 5 bagian dipakai membuat kue. Berapa kg tepung yang dipakai?",
+    "options": [
+      "3/5",
+      "3/20",
+      "1/5",
+      "17/20"
+    ],
+    "answer": "3/20",
+    "hint": "Cari 'bagian dari' berarti kalikan kedua pecahan.",
+    "explanation": "1/4 × 3/5 = 3/20 kg.",
+    "difficulty": 3,
+    "check": {
+      "expr": "F(1,4)*F(3,5)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q36",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Kebun Pak Udin seluas 1/3 ha. Sebanyak 1/4 bagian kebun ditanami cabai. Berapa ha luas kebun cabai?",
+    "audio_text": "Kebun Pak Udin seluas 1 per 3 ha. Sebanyak 1 per 4 bagian kebun ditanami cabai. Berapa ha luas kebun cabai?",
+    "options": [],
+    "answer": "1/12",
+    "hint": "Cari 'bagian dari' berarti kalikan kedua pecahan.",
+    "explanation": "1/3 × 1/4 = 1/12 ha.",
+    "difficulty": 3,
+    "check": {
+      "expr": "F(1,3)*F(1,4)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q37",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Bu Putu punya 2/4 kg tepung. Sebanyak 1/9 bagian dipakai membuat kue. Berapa kg tepung yang dipakai?",
+    "audio_text": "Bu Putu punya 2 per 4 kg tepung. Sebanyak 1 per 9 bagian dipakai membuat kue. Berapa kg tepung yang dipakai?",
+    "options": [
+      "4 1/2",
+      "1/9",
+      "1/12",
+      "1/18"
+    ],
+    "answer": "1/18",
+    "hint": "Cari 'bagian dari' berarti kalikan kedua pecahan.",
+    "explanation": "2/4 × 1/9 = 1/18 kg.",
+    "difficulty": 3,
+    "check": {
+      "expr": "F(1,2)*F(1,9)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q38",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Tali sepanjang 2/3 m dipotong menjadi 3 bagian sama panjang. Berapa m panjang tiap potongan?",
+    "audio_text": "Tali sepanjang 2 per 3 m dipotong menjadi 3 bagian sama panjang. Berapa m panjang tiap potongan?",
+    "options": [],
+    "answer": "2/9",
+    "hint": "Membagi pecahan dengan bilangan bulat sama dengan mengalikan dengan 1/bilangan itu.",
+    "explanation": "2/3 ÷ 3 = 2/9 m.",
+    "difficulty": 3,
+    "check": {
+      "expr": "F(2,3)/3",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q39",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Tali sepanjang 3/4 m dipotong menjadi 6 bagian sama panjang. Berapa m panjang tiap potongan?",
+    "audio_text": "Tali sepanjang 3 per 4 m dipotong menjadi 6 bagian sama panjang. Berapa m panjang tiap potongan?",
+    "options": [],
+    "answer": "1/8",
+    "hint": "Membagi pecahan dengan bilangan bulat sama dengan mengalikan dengan 1/bilangan itu.",
+    "explanation": "3/4 ÷ 6 = 1/8 m.",
+    "difficulty": 3,
+    "check": {
+      "expr": "F(3,4)/6",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-05-q40",
+    "skill_id": "mat-C-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Tali sepanjang 1/2 m dipotong menjadi 5 bagian sama panjang. Berapa m panjang tiap potongan?",
+    "audio_text": "Tali sepanjang 1 per 2 m dipotong menjadi 5 bagian sama panjang. Berapa m panjang tiap potongan?",
+    "options": [
+      "2 1/2",
+      "1/10",
+      "1/7",
+      "7/10"
+    ],
+    "answer": "1/10",
+    "hint": "Membagi pecahan dengan bilangan bulat sama dengan mengalikan dengan 1/bilangan itu.",
+    "explanation": "1/2 ÷ 5 = 1/10 m.",
+    "difficulty": 3,
+    "check": {
+      "expr": "F(1,2)/5",
+      "fmt": "frac"
+    }
+  }
+]

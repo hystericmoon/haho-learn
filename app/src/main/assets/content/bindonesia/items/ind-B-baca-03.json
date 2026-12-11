@@ -1,0 +1,535 @@
+[
+  {
+    "id": "ind-B-baca-03-q1",
+    "skill_id": "ind-B-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Bacalah paragraf ini. \"Kucing adalah hewan yang pandai menjaga kebersihan. Ia menjilati bulunya setiap hari. Ia juga mengubur kotorannya di tanah.\" Kalimat utamanya adalah ...",
+    "audio_text": "Bacalah paragraf ini. \"Kucing adalah hewan yang pandai menjaga kebersihan. Ia menjilati bulunya setiap hari. Ia juga mengubur kotorannya di tanah.\" Kalimat utamanya adalah titik-titik",
+    "options": [
+      "Kucing adalah hewan yang pandai menjaga kebersihan.",
+      "Ia menjilati bulunya setiap hari.",
+      "Ia juga mengubur kotorannya di tanah.",
+      "Kucing suka makan ikan."
+    ],
+    "answer": "Kucing adalah hewan yang pandai menjaga kebersihan.",
+    "hint": "Kalimat utama berisi gagasan yang dijelaskan kalimat lain.",
+    "explanation": "Kalimat pertama berisi gagasan pokok, kalimat lain menjelaskannya.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-baca-03-q2",
+    "skill_id": "ind-B-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Kalimat utama adalah kalimat yang berisi ...",
+    "audio_text": "Kalimat utama adalah kalimat yang berisi titik-titik",
+    "options": [
+      "contoh dan penjelasan",
+      "gagasan pokok paragraf",
+      "kata-kata sulit",
+      "judul bacaan"
+    ],
+    "answer": "gagasan pokok paragraf",
+    "hint": "Kalimat utama menjadi inti paragraf.",
+    "explanation": "Kalimat utama memuat gagasan pokok.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-baca-03-q3",
+    "skill_id": "ind-B-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Bacalah. \"Pak Hendra adalah petani kopi di Toraja. Setiap pagi ia memetik biji kopi merah. Sore hari ia menjemurnya di halaman.\" Gagasan pokok paragraf ini adalah ...",
+    "audio_text": "Bacalah. \"Pak Hendra adalah petani kopi di Toraja. Setiap pagi ia memetik biji kopi merah. Sore hari ia menjemurnya di halaman.\" Gagasan pokok paragraf ini adalah titik-titik",
+    "options": [
+      "cara membuat teh",
+      "biji kopi dijual di kota",
+      "pekerjaan Pak Hendra sebagai petani kopi",
+      "halaman yang luas"
+    ],
+    "answer": "pekerjaan Pak Hendra sebagai petani kopi",
+    "hint": "Apa yang dibicarakan oleh semua kalimat?",
+    "explanation": "Semua kalimat membahas pekerjaan Pak Hendra.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-baca-03-q4",
+    "skill_id": "ind-B-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Bacalah puisi ini. \"Hujan turun di sore hari, / membasahi sawah dan padi. / Katak bernyanyi di tepi kali, / pelangi muncul menghias bumi.\" Puisi tersebut bercerita tentang ...",
+    "audio_text": "Bacalah puisi ini. \"Hujan turun di sore hari,. membasahi sawah dan padi.. Katak bernyanyi di tepi kali,. pelangi muncul menghias bumi.\" Puisi tersebut bercerita tentang titik-titik",
+    "options": [
+      "pesta di sekolah",
+      "ikan di laut",
+      "pasar di pagi hari",
+      "hujan di sore hari"
+    ],
+    "answer": "hujan di sore hari",
+    "hint": "Lihat baris pertama.",
+    "explanation": "Puisi menggambarkan hujan, sawah, katak, dan pelangi.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-baca-03-q5",
+    "skill_id": "ind-B-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Bacalah puisi ini. \"Perahu kecil berlayar di laut, / angin bertiup tak pernah surut. / Nelayan pulang membawa ikan, / hati gembira tak terkirakan.\" Kata yang berima dengan \"laut\" adalah ...",
+    "audio_text": "Bacalah puisi ini. \"Perahu kecil berlayar di laut,. angin bertiup tak pernah surut.. Nelayan pulang membawa ikan,. hati gembira tak terkirakan.\" Kata yang berima dengan \"laut\" adalah titik-titik",
+    "options": [
+      "surut",
+      "ikan",
+      "angin",
+      "perahu"
+    ],
+    "answer": "surut",
+    "hint": "Cari kata dengan bunyi akhir -ut.",
+    "explanation": "laut dan surut sama-sama berakhiran -ut.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-baca-03-q6",
+    "skill_id": "ind-B-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Bacalah puisi ini. \"Hujan turun di sore hari, / membasahi sawah dan padi. / Katak bernyanyi di tepi kali, / pelangi muncul menghias bumi.\" Hewan yang disebut dalam puisi tersebut adalah ...",
+    "audio_text": "Bacalah puisi ini. \"Hujan turun di sore hari,. membasahi sawah dan padi.. Katak bernyanyi di tepi kali,. pelangi muncul menghias bumi.\" Hewan yang disebut dalam puisi tersebut adalah titik-titik",
+    "options": [
+      "kupu-kupu",
+      "katak",
+      "burung",
+      "ikan"
+    ],
+    "answer": "katak",
+    "hint": "Cari baris yang menyebut hewan.",
+    "explanation": "Baris ketiga menyebut katak.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-baca-03-q7",
+    "skill_id": "ind-B-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Bacalah puisi ini. \"Pagi hari aku berangkat, / ke sekolah dengan semangat. / Belajar giat sepenuh hati, / agar cita-cita tergapai nanti.\" Pesan puisi tersebut adalah ...",
+    "audio_text": "Bacalah puisi ini. \"Pagi hari aku berangkat,. ke sekolah dengan semangat.. Belajar giat sepenuh hati,. agar cita-cita tergapai nanti.\" Pesan puisi tersebut adalah titik-titik",
+    "options": [
+      "kita boleh terlambat ke sekolah",
+      "sekolah hanya tempat bermain",
+      "kita harus rajin belajar agar cita-cita tercapai",
+      "belajar hanya saat ujian"
+    ],
+    "answer": "kita harus rajin belajar agar cita-cita tercapai",
+    "hint": "Lihat dua baris terakhir.",
+    "explanation": "Baris terakhir mengajak kita belajar giat.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-baca-03-q8",
+    "skill_id": "ind-B-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "match",
+    "prompt": "Pasangkan kata dengan pasangan rimanya!",
+    "audio_text": "Pasangkan kata dengan pasangan rimanya!",
+    "options": [
+      "berangkat=semangat",
+      "hati=nanti",
+      "laut=surut"
+    ],
+    "answer": "berangkat=semangat|hati=nanti|laut=surut",
+    "hint": "Bunyi akhir kata harus sama.",
+    "explanation": "berangkat=semangat, hati=nanti, laut=surut.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-baca-03-q9",
+    "skill_id": "ind-B-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Bacalah. \"Rumah adat di Sumatera Barat disebut Rumah Gadang. Atapnya melengkung seperti tanduk kerbau. Rumah ini dibuat dari kayu pilihan.\" Gagasan pokoknya adalah ...",
+    "audio_text": "Bacalah. \"Rumah adat di Sumatera Barat disebut Rumah Gadang. Atapnya melengkung seperti tanduk kerbau. Rumah ini dibuat dari kayu pilihan.\" Gagasan pokoknya adalah titik-titik",
+    "options": [
+      "Rumah Gadang, rumah adat Sumatera Barat",
+      "cara memelihara kerbau",
+      "kayu pilihan dijual mahal",
+      "semua rumah beratap melengkung"
+    ],
+    "answer": "Rumah Gadang, rumah adat Sumatera Barat",
+    "hint": "Apa topik yang dibahas semua kalimat?",
+    "explanation": "Semua kalimat menjelaskan Rumah Gadang.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-baca-03-q10",
+    "skill_id": "ind-B-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Bacalah. \"Kami menyiram bunga, menyapu halaman, dan mengelap jendela. Kami juga membuang sampah pada tempatnya. Begitulah cara kami menjaga kebersihan kelas.\" Di mana letak kalimat utama?",
+    "audio_text": "Bacalah. \"Kami menyiram bunga, menyapu halaman, dan mengelap jendela. Kami juga membuang sampah pada tempatnya. Begitulah cara kami menjaga kebersihan kelas.\" Di mana letak kalimat utama?",
+    "options": [
+      "kalimat pertama",
+      "kalimat terakhir",
+      "kalimat kedua",
+      "tidak ada kalimat utama"
+    ],
+    "answer": "kalimat terakhir",
+    "hint": "Cari kalimat yang menyimpulkan.",
+    "explanation": "Kalimat utama berada di akhir dan berisi simpulan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-baca-03-q11",
+    "skill_id": "ind-B-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "match",
+    "prompt": "Pasangkan kata dengan artinya!",
+    "audio_text": "Pasangkan kata dengan artinya!",
+    "options": [
+      "semerbak=harum menyebar",
+      "gembira=senang sekali",
+      "surut=turun atau berkurang"
+    ],
+    "answer": "semerbak=harum menyebar|gembira=senang sekali|surut=turun atau berkurang",
+    "hint": "Pikirkan arti kata pada puisi.",
+    "explanation": "semerbak berarti harum menyebar, gembira berarti senang, surut berarti berkurang.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-baca-03-q12",
+    "skill_id": "ind-B-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "match",
+    "prompt": "Cocokkan bagian puisi dengan artinya!",
+    "audio_text": "Cocokkan bagian puisi dengan artinya!",
+    "options": [
+      "bait=sekelompok baris",
+      "larik=satu baris puisi",
+      "judul=nama puisi"
+    ],
+    "answer": "bait=sekelompok baris|larik=satu baris puisi|judul=nama puisi",
+    "hint": "Bait terdiri atas beberapa baris.",
+    "explanation": "bait=sekelompok baris, larik=satu baris puisi, judul=nama puisi.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-B-baca-03-q13",
+    "skill_id": "ind-B-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Bacalah. \"Nelayan bekerja dengan jam yang tidak biasa. Mereka berangkat melaut sebelum fajar. Mereka baru kembali saat matahari tinggi.\" Kalimat utamanya adalah ...",
+    "audio_text": "Bacalah. \"Nelayan bekerja dengan jam yang tidak biasa. Mereka berangkat melaut sebelum fajar. Mereka baru kembali saat matahari tinggi.\" Kalimat utamanya adalah titik-titik",
+    "options": [
+      "Nelayan bekerja dengan jam yang tidak biasa.",
+      "Mereka berangkat melaut sebelum fajar.",
+      "Mereka baru kembali saat matahari tinggi.",
+      "Matahari tinggi di siang hari."
+    ],
+    "answer": "Nelayan bekerja dengan jam yang tidak biasa.",
+    "hint": "Cari kalimat yang paling umum.",
+    "explanation": "Kalimat pertama diperinci oleh dua kalimat berikutnya.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-baca-03-q14",
+    "skill_id": "ind-B-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "order",
+    "prompt": "Susun kalimat berikut menjadi paragraf yang runtut.",
+    "audio_text": "Susun kalimat berikut menjadi paragraf yang runtut.",
+    "options": [
+      "Makanannya berupa rusa dan babi hutan.",
+      "Komodo adalah kadal terbesar di dunia.",
+      "Hewan ini hidup di Pulau Komodo."
+    ],
+    "answer": "Komodo adalah kadal terbesar di dunia.,Hewan ini hidup di Pulau Komodo.,Makanannya berupa rusa dan babi hutan.",
+    "hint": "Mulai dari kalimat umum.",
+    "explanation": "Kalimat utama di awal, lalu penjelasan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-baca-03-q15",
+    "skill_id": "ind-B-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Bacalah puisi ini. \"Perahu kecil berlayar di laut, / angin bertiup tak pernah surut. / Nelayan pulang membawa ikan, / hati gembira tak terkirakan.\" Arti \"tak pernah surut\" adalah ...",
+    "audio_text": "Bacalah puisi ini. \"Perahu kecil berlayar di laut,. angin bertiup tak pernah surut.. Nelayan pulang membawa ikan,. hati gembira tak terkirakan.\" Arti \"tak pernah surut\" adalah titik-titik",
+    "options": [
+      "tidak pernah datang",
+      "selalu berhenti",
+      "tidak pernah berkurang",
+      "sangat dingin"
+    ],
+    "answer": "tidak pernah berkurang",
+    "hint": "Ingat arti kata surut.",
+    "explanation": "Surut berarti berkurang.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-baca-03-q16",
+    "skill_id": "ind-B-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Bacalah. \"Pasar apung di Banjarmasin menjual buah dan sayur dari atas perahu. Pembeli juga datang dengan perahu. Pasar ini dibuka sejak subuh.\" Gagasan pokoknya adalah ...",
+    "audio_text": "Bacalah. \"Pasar apung di Banjarmasin menjual buah dan sayur dari atas perahu. Pembeli juga datang dengan perahu. Pasar ini dibuka sejak subuh.\" Gagasan pokoknya adalah titik-titik",
+    "options": [
+      "perahu yang dijual",
+      "cara menanam sayur",
+      "subuh yang sepi",
+      "pasar apung di Banjarmasin"
+    ],
+    "answer": "pasar apung di Banjarmasin",
+    "hint": "Apa yang dibicarakan?",
+    "explanation": "Semua kalimat tentang pasar apung.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-baca-03-q17",
+    "skill_id": "ind-B-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "match",
+    "prompt": "Bacalah puisi tentang hujan dan nelayan. Pasangkan kata dengan pasangan rimanya!",
+    "audio_text": "Bacalah puisi tentang hujan dan nelayan. Pasangkan kata dengan pasangan rimanya!",
+    "options": [
+      "hari=padi",
+      "kali=bumi",
+      "ikan=terkirakan"
+    ],
+    "answer": "hari=padi|kali=bumi|ikan=terkirakan",
+    "hint": "Lihat bunyi akhir tiap kata.",
+    "explanation": "hari=padi, kali=bumi, ikan=terkirakan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-baca-03-q18",
+    "skill_id": "ind-B-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Bacalah puisi ini. \"Pagi hari aku berangkat, / ke sekolah dengan semangat. / Belajar giat sepenuh hati, / agar cita-cita tergapai nanti.\" Perasaan penyair pada puisi tersebut adalah ...",
+    "audio_text": "Bacalah puisi ini. \"Pagi hari aku berangkat,. ke sekolah dengan semangat.. Belajar giat sepenuh hati,. agar cita-cita tergapai nanti.\" Perasaan penyair pada puisi tersebut adalah titik-titik",
+    "options": [
+      "sedih dan malas",
+      "semangat dan senang belajar",
+      "takut dan marah",
+      "bingung dan lelah"
+    ],
+    "answer": "semangat dan senang belajar",
+    "hint": "Lihat kata semangat.",
+    "explanation": "Puisi penuh semangat belajar.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-baca-03-q19",
+    "skill_id": "ind-B-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Kalimat penjelas berfungsi untuk ...",
+    "audio_text": "Kalimat penjelas berfungsi untuk titik-titik",
+    "options": [
+      "menjadi judul bacaan",
+      "menutup paragraf dengan pertanyaan",
+      "menjelaskan atau memberi contoh kalimat utama",
+      "mengganti kalimat utama"
+    ],
+    "answer": "menjelaskan atau memberi contoh kalimat utama",
+    "hint": "Kalimat penjelas mendukung kalimat utama.",
+    "explanation": "Kalimat penjelas memperjelas gagasan pokok.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-baca-03-q20",
+    "skill_id": "ind-B-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "match",
+    "prompt": "Pasangkan istilah dengan artinya!",
+    "audio_text": "Pasangkan istilah dengan artinya!",
+    "options": [
+      "kalimat utama=berisi gagasan pokok",
+      "kalimat penjelas=menjelaskan gagasan pokok",
+      "judul=nama bacaan"
+    ],
+    "answer": "kalimat utama=berisi gagasan pokok|kalimat penjelas=menjelaskan gagasan pokok|judul=nama bacaan",
+    "hint": "Ingat fungsi tiap bagian.",
+    "explanation": "Setiap bagian punya tugas masing-masing.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-baca-03-q21",
+    "skill_id": "ind-B-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Bacalah. \"Wayan gemar membaca buku. Setiap sore ia ke perpustakaan desa. Ia membaca dongeng dan majalah.\" Gagasan pokoknya adalah ...",
+    "audio_text": "Bacalah. \"Wayan gemar membaca buku. Setiap sore ia ke perpustakaan desa. Ia membaca dongeng dan majalah.\" Gagasan pokoknya adalah titik-titik",
+    "options": [
+      "Wayan gemar membaca buku.",
+      "Perpustakaan desa dibangun sore hari.",
+      "Majalah dijual di desa.",
+      "Dongeng ditulis Wayan."
+    ],
+    "answer": "Wayan gemar membaca buku.",
+    "hint": "Apa yang dilakukan Wayan?",
+    "explanation": "Semua kalimat menjelaskan kegemaran Wayan membaca.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-baca-03-q22",
+    "skill_id": "ind-B-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Judul yang paling cocok untuk paragraf tentang Rumah Gadang di Sumatera Barat adalah ...",
+    "audio_text": "Judul yang paling cocok untuk paragraf tentang Rumah Gadang di Sumatera Barat adalah titik-titik",
+    "options": [
+      "Cara Membangun Pesawat",
+      "Rumah Gadang, Rumah Adat Minang",
+      "Kerbau di Sawah",
+      "Kayu Pilihan di Pasar"
+    ],
+    "answer": "Rumah Gadang, Rumah Adat Minang",
+    "hint": "Judul mewakili isi paragraf.",
+    "explanation": "Isi paragraf adalah Rumah Gadang.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-baca-03-q23",
+    "skill_id": "ind-B-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Bacalah. \"Tari Piring berasal dari Sumatera Barat. Penari membawa piring di kedua tangannya. Gerakannya cepat dan lincah.\" Kalimat utamanya adalah ...",
+    "audio_text": "Bacalah. \"Tari Piring berasal dari Sumatera Barat. Penari membawa piring di kedua tangannya. Gerakannya cepat dan lincah.\" Kalimat utamanya adalah titik-titik",
+    "options": [
+      "Penari membawa piring di kedua tangannya.",
+      "Gerakannya cepat dan lincah.",
+      "Tari Piring berasal dari Sumatera Barat.",
+      "Tarian cepat itu menarik."
+    ],
+    "answer": "Tari Piring berasal dari Sumatera Barat.",
+    "hint": "Cari kalimat yang menyebut topik.",
+    "explanation": "Kalimat pertama memperkenalkan topik.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-baca-03-q24",
+    "skill_id": "ind-B-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Puisi lebih mengutamakan ...",
+    "audio_text": "Puisi lebih mengutamakan titik-titik",
+    "options": [
+      "banyak tokoh",
+      "panjang kalimat",
+      "angka-angka",
+      "keindahan kata dan rima"
+    ],
+    "answer": "keindahan kata dan rima",
+    "hint": "Puisi memakai kata pilihan.",
+    "explanation": "Puisi menekankan keindahan bahasa.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-B-baca-03-q25",
+    "skill_id": "ind-B-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Bacalah. \"Cuaca di Danau Toba berubah buruk sore itu. Langit menjadi gelap dan angin bertiup kencang. Para nelayan segera menepikan perahu.\" Kalimat yang menjelaskan tindakan nelayan adalah ...",
+    "audio_text": "Bacalah. \"Cuaca di Danau Toba berubah buruk sore itu. Langit menjadi gelap dan angin bertiup kencang. Para nelayan segera menepikan perahu.\" Kalimat yang menjelaskan tindakan nelayan adalah titik-titik",
+    "options": [
+      "Para nelayan segera menepikan perahu.",
+      "Cuaca di Danau Toba berubah buruk sore itu.",
+      "Langit menjadi gelap dan angin bertiup kencang.",
+      "Cuaca bagus sore itu."
+    ],
+    "answer": "Para nelayan segera menepikan perahu.",
+    "hint": "Cari kalimat dengan kata nelayan.",
+    "explanation": "Kalimat terakhir menyebut tindakan nelayan.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-B-baca-03-q26",
+    "skill_id": "ind-B-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Bacalah puisi ini. \"Hujan turun di sore hari, / membasahi sawah dan padi. / Katak bernyanyi di tepi kali, / pelangi muncul menghias bumi.\" Makna \"pelangi muncul menghias bumi\" adalah ...",
+    "audio_text": "Bacalah puisi ini. \"Hujan turun di sore hari,. membasahi sawah dan padi.. Katak bernyanyi di tepi kali,. pelangi muncul menghias bumi.\" Makna \"pelangi muncul menghias bumi\" adalah titik-titik",
+    "options": [
+      "bumi berhias bunga",
+      "pelangi tampak indah setelah hujan",
+      "hujan berubah menjadi es",
+      "pelangi turun ke tanah"
+    ],
+    "answer": "pelangi tampak indah setelah hujan",
+    "hint": "Ingat arti kiasan menghias.",
+    "explanation": "Pelangi muncul dan mempercantik pemandangan.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-B-baca-03-q27",
+    "skill_id": "ind-B-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Bacalah. \"Ia bangun sebelum subuh. Ia menyiapkan sarapan untuk adik-adiknya. Setelah itu ia berjalan jauh ke sekolah. Kakak Lani sangat bertanggung jawab.\" Gagasan pokoknya adalah ...",
+    "audio_text": "Bacalah. \"Ia bangun sebelum subuh. Ia menyiapkan sarapan untuk adik-adiknya. Setelah itu ia berjalan jauh ke sekolah. Kakak Lani sangat bertanggung jawab.\" Gagasan pokoknya adalah titik-titik",
+    "options": [
+      "Lani berjalan jauh ke sekolah.",
+      "Adik-adik Lani sarapan pagi.",
+      "Kakak Lani sangat bertanggung jawab.",
+      "Lani bangun sebelum subuh."
+    ],
+    "answer": "Kakak Lani sangat bertanggung jawab.",
+    "hint": "Kalimat utama ada di akhir.",
+    "explanation": "Kalimat terakhir menyimpulkan.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-B-baca-03-q28",
+    "skill_id": "ind-B-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "mcq",
+    "prompt": "Bacalah. \"Pantai Pangandaran ramai pada hari libur. Banyak keluarga bermain pasir dan ombak. Harga bensin naik bulan lalu. Penjual es kelapa muda sibuk melayani pembeli.\" Kalimat yang tidak berhubungan dengan isi paragraf adalah ...",
+    "audio_text": "Bacalah. \"Pantai Pangandaran ramai pada hari libur. Banyak keluarga bermain pasir dan ombak. Harga bensin naik bulan lalu. Penjual es kelapa muda sibuk melayani pembeli.\" Kalimat yang tidak berhubungan dengan isi paragraf adalah titik-titik",
+    "options": [
+      "Pantai Pangandaran ramai pada hari libur.",
+      "Banyak keluarga bermain pasir dan ombak.",
+      "Penjual es kelapa muda sibuk melayani pembeli.",
+      "Harga bensin naik bulan lalu."
+    ],
+    "answer": "Harga bensin naik bulan lalu.",
+    "hint": "Cari kalimat yang tidak membahas pantai.",
+    "explanation": "Harga bensin tidak berkaitan dengan suasana pantai.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-B-baca-03-q29",
+    "skill_id": "ind-B-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "order",
+    "prompt": "Bacalah. \"Nelayan pulang membawa ikan, ...\" Susun kata menjadi baris kedua puisi!",
+    "audio_text": "Bacalah. Nelayan pulang membawa ikan, titik-titik. Susun kata menjadi baris kedua puisi!",
+    "options": [
+      "gembira",
+      "tak",
+      "hati",
+      "terkirakan."
+    ],
+    "answer": "hati,gembira,tak,terkirakan.",
+    "hint": "Baris kedua berima dengan \"ikan\".",
+    "explanation": "Baris kedua: hati gembira tak terkirakan. Kata \"terkirakan\" berima dengan \"ikan\".",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-B-baca-03-q30",
+    "skill_id": "ind-B-baca-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-B-membaca",
+    "type": "match",
+    "prompt": "Pasangkan istilah puisi dengan artinya!",
+    "audio_text": "Pasangkan istilah puisi dengan artinya!",
+    "options": [
+      "bait=sekelompok baris",
+      "baris=satu larik tulisan",
+      "rima=persamaan bunyi akhir"
+    ],
+    "answer": "bait=sekelompok baris|baris=satu larik tulisan|rima=persamaan bunyi akhir",
+    "hint": "Ingat istilah puisi.",
+    "explanation": "Bait, baris, dan rima adalah unsur puisi.",
+    "difficulty": 3
+  }
+]

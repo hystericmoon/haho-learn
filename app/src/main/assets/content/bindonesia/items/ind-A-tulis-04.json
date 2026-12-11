@@ -1,0 +1,538 @@
+[
+  {
+    "id": "ind-A-tulis-04-q1",
+    "skill_id": "ind-A-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Tanda baca yang tepat di akhir kalimat Ibu memasak nasi adalah ...",
+    "audio_text": "Tanda baca yang tepat di akhir kalimat Ibu memasak nasi adalah titik-titik. Pilih: tanda tanya, tanda titik, tanda seru, atau tanda koma.",
+    "options": [
+      "tanda tanya",
+      "tanda titik",
+      "tanda seru",
+      "tanda koma"
+    ],
+    "answer": "tanda titik",
+    "hint": "Kalimat ini hanya memberi tahu.",
+    "explanation": "Kalimat berita diakhiri tanda titik.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-04-q2",
+    "skill_id": "ind-A-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Tanda baca yang tepat di akhir kalimat Siapa yang menyapu halaman adalah ...",
+    "audio_text": "Tanda baca yang tepat di akhir kalimat Siapa yang menyapu halaman adalah titik-titik. Pilih: tanda titik, tanda seru, tanda tanya, atau tanda koma.",
+    "options": [
+      "tanda titik",
+      "tanda seru",
+      "tanda tanya",
+      "tanda koma"
+    ],
+    "answer": "tanda tanya",
+    "hint": "Kalimat ini bertanya.",
+    "explanation": "Kalimat tanya diakhiri tanda tanya.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-04-q3",
+    "skill_id": "ind-A-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Tanda baca yang tepat di akhir kalimat Awas, ada lubang adalah ...",
+    "audio_text": "Tanda baca yang tepat di akhir kalimat Awas, ada lubang adalah titik-titik. Pilih: tanda titik, tanda tanya, tanda koma, atau tanda seru.",
+    "options": [
+      "tanda titik",
+      "tanda tanya",
+      "tanda koma",
+      "tanda seru"
+    ],
+    "answer": "tanda seru",
+    "hint": "Kalimat ini memperingatkan dengan keras.",
+    "explanation": "Kalimat perintah atau seruan diakhiri tanda seru.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-04-q4",
+    "skill_id": "ind-A-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "match",
+    "prompt": "Pasangkan kalimat dengan tanda bacanya.",
+    "audio_text": "Pasangkan kalimat dengan tanda bacanya. Pasangkan: Adik membaca buku dengan tanda titik; Kapan kamu pulang dengan tanda tanya; Hore, kita juara dengan tanda seru.",
+    "options": [
+      "Adik membaca buku=tanda titik",
+      "Kapan kamu pulang=tanda tanya",
+      "Hore, kita juara=tanda seru"
+    ],
+    "answer": "Adik membaca buku=tanda titik|Kapan kamu pulang=tanda tanya|Hore, kita juara=tanda seru",
+    "hint": "Memberi tahu, bertanya, atau gembira.",
+    "explanation": "Berita titik, tanya tanda tanya, seruan tanda seru.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-04-q5",
+    "skill_id": "ind-A-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat tanya.",
+    "audio_text": "Susun kata menjadi kalimat tanya. Susun kata-kata ini: halaman?, menyapu, yang, atau Siapa.",
+    "options": [
+      "halaman?",
+      "menyapu",
+      "yang",
+      "Siapa"
+    ],
+    "answer": "Siapa,yang,menyapu,halaman?",
+    "hint": "Mulai dengan kata tanya.",
+    "explanation": "Siapa yang menyapu halaman?",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-04-q6",
+    "skill_id": "ind-A-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "match",
+    "prompt": "Pasangkan keadaan dengan ucapan santun.",
+    "audio_text": "Pasangkan keadaan dengan ucapan santun. Pasangkan: diberi hadiah dengan terima kasih; mau lewat di depan guru dengan permisi; butuh bantuan dengan tolong.",
+    "options": [
+      "diberi hadiah=terima kasih",
+      "mau lewat di depan guru=permisi",
+      "butuh bantuan=tolong"
+    ],
+    "answer": "diberi hadiah=terima kasih|mau lewat di depan guru=permisi|butuh bantuan=tolong",
+    "hint": "Kita berterima kasih.",
+    "explanation": "Terima kasih diucapkan setelah diberi.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-04-q7",
+    "skill_id": "ind-A-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Ucapan santun saat meminta bantuan adalah ...",
+    "audio_text": "Ucapan santun saat meminta bantuan adalah titik-titik. Pilih: Terima kasih, Maaf, Selamat, atau Tolong.",
+    "options": [
+      "Terima kasih",
+      "Maaf",
+      "Selamat",
+      "Tolong"
+    ],
+    "answer": "Tolong",
+    "hint": "Kita minta bantuan dengan sopan.",
+    "explanation": "Tolong dipakai saat meminta bantuan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-04-q8",
+    "skill_id": "ind-A-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "match",
+    "prompt": "Pasangkan keadaan dengan ucapan santun.",
+    "audio_text": "Pasangkan keadaan dengan ucapan santun. Pasangkan: meminta bantuan dengan Tolong; berbuat salah dengan Maaf; diberi hadiah dengan Terima kasih.",
+    "options": [
+      "meminta bantuan=Tolong",
+      "berbuat salah=Maaf",
+      "diberi hadiah=Terima kasih"
+    ],
+    "answer": "meminta bantuan=Tolong|berbuat salah=Maaf|diberi hadiah=Terima kasih",
+    "hint": "Pikirkan apa yang pantas diucapkan.",
+    "explanation": "Tolong untuk meminta, maaf untuk salah, terima kasih untuk diberi.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-04-q9",
+    "skill_id": "ind-A-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "match",
+    "prompt": "Pasangkan keadaan dengan ucapan santun.",
+    "audio_text": "Pasangkan keadaan dengan ucapan santun. Pasangkan: tidak sengaja menabrak teman dengan maaf; menawarkan makanan dengan silakan; bertemu guru di pagi hari dengan selamat pagi.",
+    "options": [
+      "tidak sengaja menabrak teman=maaf",
+      "menawarkan makanan=silakan",
+      "bertemu guru di pagi hari=selamat pagi"
+    ],
+    "answer": "tidak sengaja menabrak teman=maaf|menawarkan makanan=silakan|bertemu guru di pagi hari=selamat pagi",
+    "hint": "Kita merasa bersalah.",
+    "explanation": "Maaf diucapkan saat melakukan kesalahan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-04-q10",
+    "skill_id": "ind-A-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat santun.",
+    "audio_text": "Susun kata menjadi kalimat santun. Susun kata-kata ini: ambilkan, bukuku, Bu, atau Tolong.",
+    "options": [
+      "ambilkan",
+      "bukuku",
+      "Bu",
+      "Tolong"
+    ],
+    "answer": "Tolong,ambilkan,bukuku,Bu",
+    "hint": "Mulai dengan kata tolong.",
+    "explanation": "Tolong ambilkan bukuku, Bu.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-04-q11",
+    "skill_id": "ind-A-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat mana yang meminta tolong dengan santun?",
+    "audio_text": "Kalimat mana yang meminta tolong dengan santun? Pilih: Ambil bukuku!; Bukuku mana!; Ambil saja!; atau Tolong ambilkan bukuku, Bu.",
+    "options": [
+      "Ambil bukuku!",
+      "Bukuku mana!",
+      "Ambil saja!",
+      "Tolong ambilkan bukuku, Bu."
+    ],
+    "answer": "Tolong ambilkan bukuku, Bu.",
+    "hint": "Gunakan kata tolong.",
+    "explanation": "Kalimat dengan tolong dan sebutan Bu terdengar santun.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-04-q12",
+    "skill_id": "ind-A-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat mana yang menyatakan terima kasih?",
+    "audio_text": "Kalimat mana yang menyatakan terima kasih? Pilih: Terima kasih sudah membantuku., Maaf sudah membantuku., Tolong membantuku., atau Permisi membantuku.",
+    "options": [
+      "Terima kasih sudah membantuku.",
+      "Maaf sudah membantuku.",
+      "Tolong membantuku.",
+      "Permisi membantuku."
+    ],
+    "answer": "Terima kasih sudah membantuku.",
+    "hint": "Ucapkan terima kasih setelah dibantu.",
+    "explanation": "Terima kasih diucapkan setelah dibantu.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-04-q13",
+    "skill_id": "ind-A-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "order",
+    "prompt": "Urutkan kegiatan Adi sebelum sekolah.",
+    "audio_text": "Urutkan kegiatan Adi sebelum sekolah. Susun kata-kata ini: dulu, mandi, atau Adi.",
+    "options": [
+      "dulu",
+      "mandi",
+      "Adi"
+    ],
+    "answer": "Adi,mandi,dulu",
+    "hint": "Mulai dengan nama Adi.",
+    "explanation": "Kalimatnya: Adi mandi dulu.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-04-q14",
+    "skill_id": "ind-A-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Urutan kegiatan pagi yang benar adalah ...",
+    "audio_text": "Urutan kegiatan pagi yang benar adalah titik-titik. Pilih: mandi, sarapan, bangun; sarapan, bangun, mandi; bangun, mandi, sarapan; atau sarapan, mandi, bangun.",
+    "options": [
+      "mandi, sarapan, bangun",
+      "sarapan, bangun, mandi",
+      "bangun, mandi, sarapan",
+      "sarapan, mandi, bangun"
+    ],
+    "answer": "bangun, mandi, sarapan",
+    "hint": "Kita bangun dulu, baru mandi.",
+    "explanation": "Bangun dulu, mandi, lalu sarapan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-04-q15",
+    "skill_id": "ind-A-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kegiatan pertama saat menanam biji adalah ...",
+    "audio_text": "Kegiatan pertama saat menanam biji adalah titik-titik. Pilih: menyiram, memanen, menunggu berbunga, atau menggali tanah.",
+    "options": [
+      "menyiram",
+      "memanen",
+      "menunggu berbunga",
+      "menggali tanah"
+    ],
+    "answer": "menggali tanah",
+    "hint": "Tanah disiapkan dulu.",
+    "explanation": "Tanah digali dulu sebelum biji ditanam.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-04-q16",
+    "skill_id": "ind-A-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Sebelum makan, Dimas sebaiknya ...",
+    "audio_text": "Sebelum makan, Dimas sebaiknya titik-titik. Pilih: mencuci tangan, menyapu lantai, memakai sepatu, atau menutup buku.",
+    "options": [
+      "mencuci tangan",
+      "menyapu lantai",
+      "memakai sepatu",
+      "menutup buku"
+    ],
+    "answer": "mencuci tangan",
+    "hint": "Apa yang dilakukan supaya tangan bersih?",
+    "explanation": "Sebelum makan, kita mencuci tangan supaya bersih.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-04-q17",
+    "skill_id": "ind-A-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kata yang menunjukkan urutan awal adalah ...",
+    "audio_text": "Kata yang menunjukkan urutan awal adalah titik-titik. Pilih: terakhir, pertama, lalu, atau kemudian.",
+    "options": [
+      "terakhir",
+      "pertama",
+      "lalu",
+      "kemudian"
+    ],
+    "answer": "pertama",
+    "hint": "Urutan paling awal.",
+    "explanation": "Pertama berarti yang pertama.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-04-q18",
+    "skill_id": "ind-A-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kata yang menunjukkan urutan paling akhir adalah ...",
+    "audio_text": "Kata yang menunjukkan urutan paling akhir adalah titik-titik. Pilih: pertama, lalu, terakhir, atau mula-mula.",
+    "options": [
+      "pertama",
+      "lalu",
+      "terakhir",
+      "mula-mula"
+    ],
+    "answer": "terakhir",
+    "hint": "Urutan paling akhir.",
+    "explanation": "Terakhir berarti yang paling akhir.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-04-q19",
+    "skill_id": "ind-A-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat tanya yang benar adalah ...",
+    "audio_text": "Kalimat tanya yang benar adalah titik-titik. Pilih: Siapa namamu.; Siapa namamu!; Siapa namamu,; atau Siapa namamu?",
+    "options": [
+      "Siapa namamu.",
+      "Siapa namamu!",
+      "Siapa namamu,",
+      "Siapa namamu?"
+    ],
+    "answer": "Siapa namamu?",
+    "hint": "Kalimat tanya diakhiri tanda tanya.",
+    "explanation": "Siapa namamu? memakai tanda tanya.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-04-q20",
+    "skill_id": "ind-A-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat seruan yang benar adalah ...",
+    "audio_text": "Kalimat seruan yang benar adalah titik-titik. Pilih: Aduh, kakiku sakit!; Aduh, kakiku sakit.; Aduh, kakiku sakit?; atau Aduh, kakiku sakit,.",
+    "options": [
+      "Aduh, kakiku sakit!",
+      "Aduh, kakiku sakit.",
+      "Aduh, kakiku sakit?",
+      "Aduh, kakiku sakit,"
+    ],
+    "answer": "Aduh, kakiku sakit!",
+    "hint": "Kalimat seruan memakai tanda seru.",
+    "explanation": "Seruan diakhiri tanda seru.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-04-q21",
+    "skill_id": "ind-A-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Tolong dan maaf termasuk ...",
+    "audio_text": "Tolong dan maaf termasuk titik-titik. Pilih: kata benda, ucapan santun, kata sifat, atau angka.",
+    "options": [
+      "kata benda",
+      "ucapan santun",
+      "kata sifat",
+      "angka"
+    ],
+    "answer": "ucapan santun",
+    "hint": "Ucapan yang sopan.",
+    "explanation": "Tolong, maaf, dan terima kasih adalah ucapan santun.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-04-q22",
+    "skill_id": "ind-A-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat mana yang bukan permintaan tolong?",
+    "audio_text": "Kalimat mana yang bukan permintaan tolong? Pilih: Tolong bukakan pintu.; Tolong ambilkan tas.; Terima kasih, Ibu.; atau Tolong bantu aku.",
+    "options": [
+      "Tolong bukakan pintu.",
+      "Tolong ambilkan tas.",
+      "Terima kasih, Ibu.",
+      "Tolong bantu aku."
+    ],
+    "answer": "Terima kasih, Ibu.",
+    "hint": "Cari kalimat tanpa kata tolong.",
+    "explanation": "Terima kasih adalah ucapan syukur.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-04-q23",
+    "skill_id": "ind-A-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Ketut menumpahkan air di meja teman. Ucapan yang tepat adalah ...",
+    "audio_text": "Ketut menumpahkan air di meja teman. Ucapan yang tepat adalah titik-titik. Pilih: Terima kasih, ya.; Tolong, ya.; Permisi, ya.; atau Maaf, aku tidak sengaja.",
+    "options": [
+      "Terima kasih, ya.",
+      "Tolong, ya.",
+      "Permisi, ya.",
+      "Maaf, aku tidak sengaja."
+    ],
+    "answer": "Maaf, aku tidak sengaja.",
+    "hint": "Ketut membuat kesalahan.",
+    "explanation": "Ketut perlu minta maaf.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-04-q24",
+    "skill_id": "ind-A-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Nur membuka pintu untukmu. Ucapan yang tepat adalah ...",
+    "audio_text": "Nur membuka pintu untukmu. Ucapan yang tepat adalah titik-titik. Pilih: Terima kasih, Nur.; Maaf, Nur.; Tolong, Nur.; atau Permisi, Nur.",
+    "options": [
+      "Terima kasih, Nur.",
+      "Maaf, Nur.",
+      "Tolong, Nur.",
+      "Permisi, Nur."
+    ],
+    "answer": "Terima kasih, Nur.",
+    "hint": "Nur telah membantumu.",
+    "explanation": "Berterima kasih kepada Nur.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-04-q25",
+    "skill_id": "ind-A-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Susunan kegiatan menanam yang benar adalah ...",
+    "audio_text": "Susunan kegiatan menanam yang benar adalah titik-titik. Pilih: menyiram, menggali, menanam; menggali, menanam, menyiram; menanam, menggali, menyiram; atau menggali, menyiram, menanam.",
+    "options": [
+      "menyiram, menggali, menanam",
+      "menggali, menanam, menyiram",
+      "menanam, menggali, menyiram",
+      "menggali, menyiram, menanam"
+    ],
+    "answer": "menggali, menanam, menyiram",
+    "hint": "Tanah digali dulu.",
+    "explanation": "Gali tanah, tanam biji, lalu siram.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-A-tulis-04-q26",
+    "skill_id": "ind-A-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat mana yang tanda bacanya benar semua?",
+    "audio_text": "Kalimat mana yang tanda bacanya benar semua? Pilih: Mei bertanya, \"Siapa yang datang.\"; Mei bertanya, \"siapa yang datang?\"; Mei bertanya, \"Siapa yang datang?\"; atau Mei bertanya, \"Siapa yang datang,\".",
+    "options": [
+      "Mei bertanya, \"Siapa yang datang.\"",
+      "Mei bertanya, \"siapa yang datang?\"",
+      "Mei bertanya, \"Siapa yang datang?\"",
+      "Mei bertanya, \"Siapa yang datang,\""
+    ],
+    "answer": "Mei bertanya, \"Siapa yang datang?\"",
+    "hint": "Pertanyaan diakhiri tanda tanya.",
+    "explanation": "Kalimat pertanyaan diakhiri tanda tanya.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-A-tulis-04-q27",
+    "skill_id": "ind-A-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat berurutan.",
+    "audio_text": "Susun kata menjadi kalimat berurutan. Susun kata-kata ini: gigi, menggosok, Sinta, makan, atau Setelah.",
+    "options": [
+      "gigi",
+      "menggosok",
+      "Sinta",
+      "makan",
+      "Setelah"
+    ],
+    "answer": "Setelah,makan,Sinta,menggosok,gigi",
+    "hint": "Mulai dengan kata setelah.",
+    "explanation": "Kalimatnya: Setelah makan, Sinta menggosok gigi.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-A-tulis-04-q28",
+    "skill_id": "ind-A-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kata mana yang bukan ucapan santun?",
+    "audio_text": "Kata mana yang bukan ucapan santun? Pilih: Pergi!, Tolong, Maaf, atau Terima kasih.",
+    "options": [
+      "Pergi!",
+      "Tolong",
+      "Maaf",
+      "Terima kasih"
+    ],
+    "answer": "Pergi!",
+    "hint": "Ucapan ini kurang sopan.",
+    "explanation": "Pergi! bukan ucapan santun.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-A-tulis-04-q29",
+    "skill_id": "ind-A-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat mana yang paling santun?",
+    "audio_text": "Kalimat mana yang paling santun? Pilih: Bantu aku angkat tas!; Bu, tolong bantu aku mengangkat tas ini.; Angkat tas ini!; atau Tas ini angkat!",
+    "options": [
+      "Bantu aku angkat tas!",
+      "Bu, tolong bantu aku mengangkat tas ini.",
+      "Angkat tas ini!",
+      "Tas ini angkat!"
+    ],
+    "answer": "Bu, tolong bantu aku mengangkat tas ini.",
+    "hint": "Gunakan kata tolong dan sebutan Bu.",
+    "explanation": "Kalimat dengan tolong dan sebutan Bu paling santun.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-A-tulis-04-q30",
+    "skill_id": "ind-A-tulis-04-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Mana urutan membuat teh yang benar?",
+    "audio_text": "Mana urutan membuat teh yang benar? Pilih: mengaduk, menuang air, memasukkan teh; memasukkan teh, mengaduk, menuang air; menuang air, memasukkan teh, mengaduk; atau menuang air, mengaduk, memasukkan teh.",
+    "options": [
+      "mengaduk, menuang air, memasukkan teh",
+      "memasukkan teh, mengaduk, menuang air",
+      "menuang air, memasukkan teh, mengaduk",
+      "menuang air, mengaduk, memasukkan teh"
+    ],
+    "answer": "menuang air, memasukkan teh, mengaduk",
+    "hint": "Pikirkan urutan yang masuk akal.",
+    "explanation": "Tuang air, masukkan teh, lalu aduk.",
+    "difficulty": 3
+  }
+]

@@ -1,0 +1,827 @@
+[
+  {
+    "id": "mat-C-ukur-02-q1",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "input",
+    "prompt": "Trapesium memiliki sisi sejajar 6 cm dan 20 cm, serta tinggi 10 cm. Luasnya ... cm².",
+    "audio_text": "Trapesium memiliki sisi sejajar 6 cm dan 20 cm, serta tinggi 10 cm. Luasnya berapa sentimeter persegi.",
+    "options": [],
+    "answer": "130",
+    "hint": "Luas trapesium = ½ × jumlah sisi sejajar × tinggi.",
+    "explanation": "½ × (6 + 20) × 10 = 130 cm².",
+    "difficulty": 1,
+    "check": {
+      "expr": "(6+20)*10//2",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q2",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Jajar genjang memiliki alas 9 cm, tinggi 12 cm, dan sisi miring 16 cm. Luasnya ... cm².",
+    "audio_text": "Jajar genjang memiliki alas 9 cm, tinggi 12 cm, dan sisi miring 16 cm. Luasnya berapa sentimeter persegi.",
+    "options": [
+      "54 cm²",
+      "50 cm²",
+      "108 cm²",
+      "144 cm²"
+    ],
+    "answer": "108 cm²",
+    "hint": "Luas jajar genjang = alas × tinggi (bukan sisi miring).",
+    "explanation": "9 × 12 = 108 cm².",
+    "difficulty": 1,
+    "check": {
+      "expr": "9*12",
+      "fmt": "unit:cm²"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q3",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Luas persegi panjang dengan panjang 12 cm dan lebar 14 cm adalah ... cm².",
+    "audio_text": "Luas persegi panjang dengan panjang 12 cm dan lebar 14 cm adalah berapa sentimeter persegi.",
+    "options": [
+      "84 cm²",
+      "26 cm²",
+      "168 cm²",
+      "52 cm²"
+    ],
+    "answer": "168 cm²",
+    "hint": "Luas = panjang × lebar.",
+    "explanation": "12 × 14 = 168 cm².",
+    "difficulty": 1,
+    "check": {
+      "expr": "12*14",
+      "fmt": "unit:cm²"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q4",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Luas persegi panjang dengan panjang 17 cm dan lebar 9 cm adalah ... cm².",
+    "audio_text": "Luas persegi panjang dengan panjang 17 cm dan lebar 9 cm adalah berapa sentimeter persegi.",
+    "options": [
+      "26 cm²",
+      "52 cm²",
+      "153 cm²",
+      "154 cm²"
+    ],
+    "answer": "153 cm²",
+    "hint": "Luas = panjang × lebar.",
+    "explanation": "17 × 9 = 153 cm².",
+    "difficulty": 1,
+    "check": {
+      "expr": "17*9",
+      "fmt": "unit:cm²"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q5",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "input",
+    "prompt": "Luas persegi panjang dengan panjang 7 cm dan lebar 9 cm adalah ... cm².",
+    "audio_text": "Luas persegi panjang dengan panjang 7 cm dan lebar 9 cm adalah berapa sentimeter persegi.",
+    "options": [],
+    "answer": "63",
+    "hint": "Luas = panjang × lebar.",
+    "explanation": "7 × 9 = 63 cm².",
+    "difficulty": 1,
+    "check": {
+      "expr": "7*9",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q6",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Sebuah bangun dibentuk dari dua persegi panjang yang tidak tumpang tindih: 8 cm × 6 cm dan 5 cm × 6 cm. Luas bangun itu ... cm².",
+    "audio_text": "Sebuah bangun dibentuk dari dua persegi panjang yang tidak tumpang tindih: 8 cm dikali 6 cm dan 5 cm dikali 6 cm. Luas bangun itu berapa sentimeter persegi.",
+    "options": [
+      "78 cm²",
+      "48 cm²",
+      "156 cm²",
+      "30 cm²"
+    ],
+    "answer": "78 cm²",
+    "hint": "Hitung luas tiap bagian, lalu jumlahkan.",
+    "explanation": "8×6 + 5×6 = 78 cm².",
+    "difficulty": 1,
+    "check": {
+      "expr": "8*6+5*6",
+      "fmt": "unit:cm²"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q7",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Sebuah bangun dibentuk dari dua persegi panjang yang tidak tumpang tindih: 6 cm × 7 cm dan 5 cm × 4 cm. Luas bangun itu ... cm².",
+    "audio_text": "Sebuah bangun dibentuk dari dua persegi panjang yang tidak tumpang tindih: 6 cm dikali 7 cm dan 5 cm dikali 4 cm. Luas bangun itu berapa sentimeter persegi.",
+    "options": [
+      "62 cm²",
+      "20 cm²",
+      "44 cm²",
+      "42 cm²"
+    ],
+    "answer": "62 cm²",
+    "hint": "Hitung luas tiap bagian, lalu jumlahkan.",
+    "explanation": "6×7 + 5×4 = 62 cm².",
+    "difficulty": 1,
+    "check": {
+      "expr": "6*7+5*4",
+      "fmt": "unit:cm²"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q8",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Sebuah bangun dibentuk dari dua persegi panjang yang tidak tumpang tindih: 11 cm × 7 cm dan 5 cm × 3 cm. Luas bangun itu ... cm².",
+    "audio_text": "Sebuah bangun dibentuk dari dua persegi panjang yang tidak tumpang tindih: 11 cm dikali 7 cm dan 5 cm dikali 3 cm. Luas bangun itu berapa sentimeter persegi.",
+    "options": [
+      "52 cm²",
+      "160 cm²",
+      "92 cm²",
+      "77 cm²"
+    ],
+    "answer": "92 cm²",
+    "hint": "Hitung luas tiap bagian, lalu jumlahkan.",
+    "explanation": "11×7 + 5×3 = 92 cm².",
+    "difficulty": 1,
+    "check": {
+      "expr": "11*7+5*3",
+      "fmt": "unit:cm²"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q9",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Sebuah bangun dibentuk dari dua persegi panjang yang tidak tumpang tindih: 14 cm × 5 cm dan 4 cm × 8 cm. Luas bangun itu ... cm².",
+    "audio_text": "Sebuah bangun dibentuk dari dua persegi panjang yang tidak tumpang tindih: 14 cm dikali 5 cm dan 4 cm dikali 8 cm. Luas bangun itu berapa sentimeter persegi.",
+    "options": [
+      "102 cm²",
+      "32 cm²",
+      "62 cm²",
+      "70 cm²"
+    ],
+    "answer": "102 cm²",
+    "hint": "Hitung luas tiap bagian, lalu jumlahkan.",
+    "explanation": "14×5 + 4×8 = 102 cm².",
+    "difficulty": 1,
+    "check": {
+      "expr": "14*5+4*8",
+      "fmt": "unit:cm²"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q10",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Papan berbentuk persegi panjang 18 cm × 11 cm. Salah satu pojoknya dipotong persegi panjang 8 cm × 3 cm. Luas papan yang tersisa ... cm².",
+    "audio_text": "Papan berbentuk persegi panjang 18 cm dikali 11 cm. Salah satu pojoknya dipotong persegi panjang 8 cm dikali 3 cm. Luas papan yang tersisa berapa sentimeter persegi.",
+    "options": [
+      "174 cm²",
+      "222 cm²",
+      "198 cm²",
+      "187 cm²"
+    ],
+    "answer": "174 cm²",
+    "hint": "Luas besar dikurangi luas bagian yang dipotong.",
+    "explanation": "18×11 − 8×3 = 174 cm².",
+    "difficulty": 1,
+    "check": {
+      "expr": "18*11-8*3",
+      "fmt": "unit:cm²"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q11",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Papan berbentuk persegi panjang 14 cm × 11 cm. Salah satu pojoknya dipotong persegi panjang 2 cm × 3 cm. Luas papan yang tersisa ... cm².",
+    "audio_text": "Papan berbentuk persegi panjang 14 cm dikali 11 cm. Salah satu pojoknya dipotong persegi panjang 2 cm dikali 3 cm. Luas papan yang tersisa berapa sentimeter persegi.",
+    "options": [
+      "50 cm²",
+      "148 cm²",
+      "154 cm²",
+      "160 cm²"
+    ],
+    "answer": "148 cm²",
+    "hint": "Luas besar dikurangi luas bagian yang dipotong.",
+    "explanation": "14×11 − 2×3 = 148 cm².",
+    "difficulty": 1,
+    "check": {
+      "expr": "14*11-2*3",
+      "fmt": "unit:cm²"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q12",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "input",
+    "prompt": "Papan berbentuk persegi panjang 13 cm × 15 cm. Salah satu pojoknya dipotong persegi panjang 2 cm × 6 cm. Luas papan yang tersisa ... cm².",
+    "audio_text": "Papan berbentuk persegi panjang 13 cm dikali 15 cm. Salah satu pojoknya dipotong persegi panjang 2 cm dikali 6 cm. Luas papan yang tersisa berapa sentimeter persegi.",
+    "options": [],
+    "answer": "183",
+    "hint": "Luas besar dikurangi luas bagian yang dipotong.",
+    "explanation": "13×15 − 2×6 = 183 cm².",
+    "difficulty": 1,
+    "check": {
+      "expr": "13*15-2*6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q13",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "input",
+    "prompt": "Bangun berbentuk huruf L dibuat dari persegi panjang 20 cm × 8 cm yang salah satu pojoknya dipotong persegi panjang 3 cm × 2 cm. Keliling bangun L itu ... cm.",
+    "audio_text": "Bangun berbentuk huruf L dibuat dari persegi panjang 20 cm dikali 8 cm yang salah satu pojoknya dipotong persegi panjang 3 cm dikali 2 cm. Keliling bangun L itu berapa cm.",
+    "options": [],
+    "answer": "56",
+    "hint": "Potongan di pojok tidak mengubah keliling. Keliling sama dengan persegi panjang aslinya.",
+    "explanation": "Keliling = 2 × (20 + 8) = 56 cm.",
+    "difficulty": 1,
+    "check": {
+      "expr": "2*(20+8)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q14",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Bangun berbentuk huruf L dibuat dari persegi panjang 16 cm × 15 cm yang salah satu pojoknya dipotong persegi panjang 5 cm × 4 cm. Keliling bangun L itu ... cm.",
+    "audio_text": "Bangun berbentuk huruf L dibuat dari persegi panjang 16 cm dikali 15 cm yang salah satu pojoknya dipotong persegi panjang 5 cm dikali 4 cm. Keliling bangun L itu berapa cm.",
+    "options": [
+      "44 cm",
+      "220 cm",
+      "62 cm",
+      "31 cm"
+    ],
+    "answer": "62 cm",
+    "hint": "Potongan di pojok tidak mengubah keliling. Keliling sama dengan persegi panjang aslinya.",
+    "explanation": "Keliling = 2 × (16 + 15) = 62 cm.",
+    "difficulty": 1,
+    "check": {
+      "expr": "2*(16+15)",
+      "fmt": "unit:cm"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q15",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "input",
+    "prompt": "Bangun berbentuk huruf L dibuat dari persegi panjang 11 cm × 12 cm yang salah satu pojoknya dipotong persegi panjang 4 cm × 2 cm. Keliling bangun L itu ... cm.",
+    "audio_text": "Bangun berbentuk huruf L dibuat dari persegi panjang 11 cm dikali 12 cm yang salah satu pojoknya dipotong persegi panjang 4 cm dikali 2 cm. Keliling bangun L itu berapa cm.",
+    "options": [],
+    "answer": "46",
+    "hint": "Potongan di pojok tidak mengubah keliling. Keliling sama dengan persegi panjang aslinya.",
+    "explanation": "Keliling = 2 × (11 + 12) = 46 cm.",
+    "difficulty": 1,
+    "check": {
+      "expr": "2*(11+12)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q16",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Bangun berbentuk huruf L dibuat dari persegi panjang 12 cm × 8 cm yang salah satu pojoknya dipotong persegi panjang 6 cm × 2 cm. Keliling bangun L itu ... cm.",
+    "audio_text": "Bangun berbentuk huruf L dibuat dari persegi panjang 12 cm dikali 8 cm yang salah satu pojoknya dipotong persegi panjang 6 cm dikali 2 cm. Keliling bangun L itu berapa cm.",
+    "options": [
+      "40 cm",
+      "20 cm",
+      "84 cm",
+      "56 cm"
+    ],
+    "answer": "40 cm",
+    "hint": "Potongan di pojok tidak mengubah keliling. Keliling sama dengan persegi panjang aslinya.",
+    "explanation": "Keliling = 2 × (12 + 8) = 40 cm.",
+    "difficulty": 1,
+    "check": {
+      "expr": "2*(12+8)",
+      "fmt": "unit:cm"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q17",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Papan berbentuk persegi panjang 12 cm × 16 cm. Salah satu pojoknya dipotong persegi panjang 5 cm × 3 cm. Luas papan yang tersisa ... cm².",
+    "audio_text": "Papan berbentuk persegi panjang 12 cm dikali 16 cm. Salah satu pojoknya dipotong persegi panjang 5 cm dikali 3 cm. Luas papan yang tersisa berapa sentimeter persegi.",
+    "options": [
+      "56 cm²",
+      "207 cm²",
+      "192 cm²",
+      "177 cm²"
+    ],
+    "answer": "177 cm²",
+    "hint": "Luas besar dikurangi luas bagian yang dipotong.",
+    "explanation": "12×16 − 5×3 = 177 cm².",
+    "difficulty": 2,
+    "check": {
+      "expr": "12*16-5*3",
+      "fmt": "unit:cm²"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q18",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "input",
+    "prompt": "Papan berbentuk persegi panjang 18 cm × 14 cm. Salah satu pojoknya dipotong persegi panjang 9 cm × 6 cm. Luas papan yang tersisa ... cm².",
+    "audio_text": "Papan berbentuk persegi panjang 18 cm dikali 14 cm. Salah satu pojoknya dipotong persegi panjang 9 cm dikali 6 cm. Luas papan yang tersisa berapa sentimeter persegi.",
+    "options": [],
+    "answer": "198",
+    "hint": "Luas besar dikurangi luas bagian yang dipotong.",
+    "explanation": "18×14 − 9×6 = 198 cm².",
+    "difficulty": 2,
+    "check": {
+      "expr": "18*14-9*6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q19",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Papan berbentuk persegi panjang 22 cm × 12 cm. Salah satu pojoknya dipotong persegi panjang 11 cm × 4 cm. Luas papan yang tersisa ... cm².",
+    "audio_text": "Papan berbentuk persegi panjang 22 cm dikali 12 cm. Salah satu pojoknya dipotong persegi panjang 11 cm dikali 4 cm. Luas papan yang tersisa berapa sentimeter persegi.",
+    "options": [
+      "308 cm²",
+      "264 cm²",
+      "220 cm²",
+      "249 cm²"
+    ],
+    "answer": "220 cm²",
+    "hint": "Luas besar dikurangi luas bagian yang dipotong.",
+    "explanation": "22×12 − 11×4 = 220 cm².",
+    "difficulty": 2,
+    "check": {
+      "expr": "22*12-11*4",
+      "fmt": "unit:cm²"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q20",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Gambar rumah terdiri atas persegi panjang 16 m × 4 m dan segitiga atap beralas 16 m dengan tinggi 5 m. Luas seluruh gambar ... m².",
+    "audio_text": "Gambar rumah terdiri atas persegi panjang 16 m dikali 4 m dan segitiga atap beralas 16 m dengan tinggi 5 m. Luas seluruh gambar berapa meter persegi.",
+    "options": [
+      "120 m²",
+      "144 m²",
+      "104 m²",
+      "320 m²"
+    ],
+    "answer": "104 m²",
+    "hint": "Luas segitiga = ½ × alas × tinggi. Jumlahkan dengan luas persegi panjang.",
+    "explanation": "16×4 + ½×16×5 = 104 m².",
+    "difficulty": 2,
+    "check": {
+      "expr": "16*4+16*5//2",
+      "fmt": "unit:m²"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q21",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Gambar rumah terdiri atas persegi panjang 14 m × 4 m dan segitiga atap beralas 14 m dengan tinggi 5 m. Luas seluruh gambar ... m².",
+    "audio_text": "Gambar rumah terdiri atas persegi panjang 14 m dikali 4 m dan segitiga atap beralas 14 m dengan tinggi 5 m. Luas seluruh gambar berapa meter persegi.",
+    "options": [
+      "105 m²",
+      "56 m²",
+      "126 m²",
+      "91 m²"
+    ],
+    "answer": "91 m²",
+    "hint": "Luas segitiga = ½ × alas × tinggi. Jumlahkan dengan luas persegi panjang.",
+    "explanation": "14×4 + ½×14×5 = 91 m².",
+    "difficulty": 2,
+    "check": {
+      "expr": "14*4+14*5//2",
+      "fmt": "unit:m²"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q22",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Gambar rumah terdiri atas persegi panjang 8 m × 7 m dan segitiga atap beralas 8 m dengan tinggi 4 m. Luas seluruh gambar ... m².",
+    "audio_text": "Gambar rumah terdiri atas persegi panjang 8 m dikali 7 m dan segitiga atap beralas 8 m dengan tinggi 4 m. Luas seluruh gambar berapa meter persegi.",
+    "options": [
+      "80 m²",
+      "72 m²",
+      "56 m²",
+      "224 m²"
+    ],
+    "answer": "72 m²",
+    "hint": "Luas segitiga = ½ × alas × tinggi. Jumlahkan dengan luas persegi panjang.",
+    "explanation": "8×7 + ½×8×4 = 72 m².",
+    "difficulty": 2,
+    "check": {
+      "expr": "8*7+8*4//2",
+      "fmt": "unit:m²"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q23",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "input",
+    "prompt": "Gambar rumah terdiri atas persegi panjang 10 m × 6 m dan segitiga atap beralas 10 m dengan tinggi 3 m. Luas seluruh gambar ... m².",
+    "audio_text": "Gambar rumah terdiri atas persegi panjang 10 m dikali 6 m dan segitiga atap beralas 10 m dengan tinggi 3 m. Luas seluruh gambar berapa meter persegi.",
+    "options": [],
+    "answer": "75",
+    "hint": "Luas segitiga = ½ × alas × tinggi. Jumlahkan dengan luas persegi panjang.",
+    "explanation": "10×6 + ½×10×3 = 75 m².",
+    "difficulty": 2,
+    "check": {
+      "expr": "10*6+10*3//2",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q24",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "input",
+    "prompt": "Gambar rumah terdiri atas persegi panjang 16 m × 5 m dan segitiga atap beralas 16 m dengan tinggi 2 m. Luas seluruh gambar ... m².",
+    "audio_text": "Gambar rumah terdiri atas persegi panjang 16 m dikali 5 m dan segitiga atap beralas 16 m dengan tinggi 2 m. Luas seluruh gambar berapa meter persegi.",
+    "options": [],
+    "answer": "96",
+    "hint": "Luas segitiga = ½ × alas × tinggi. Jumlahkan dengan luas persegi panjang.",
+    "explanation": "16×5 + ½×16×2 = 96 m².",
+    "difficulty": 2,
+    "check": {
+      "expr": "16*5+16*2//2",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q25",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Dua persegi panjang berukuran 12 cm × 5 cm dan 9 cm × 7 cm saling menumpuk. Daerah yang tumpang tindih luasnya 5 cm². Luas gabungan seluruh bangun ... cm².",
+    "audio_text": "Dua persegi panjang berukuran 12 cm dikali 5 cm dan 9 cm dikali 7 cm saling menumpuk. Daerah yang tumpang tindih luasnya 5 sentimeter persegi. Luas gabungan seluruh bangun berapa sentimeter persegi.",
+    "options": [
+      "118 cm²",
+      "123 cm²",
+      "60 cm²",
+      "113 cm²"
+    ],
+    "answer": "118 cm²",
+    "hint": "Daerah yang tumpang tindih terhitung dua kali, jadi harus dikurangi sekali.",
+    "explanation": "60 + 63 − 5 = 118 cm².",
+    "difficulty": 2,
+    "check": {
+      "expr": "12*5+9*7-5",
+      "fmt": "unit:cm²"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q26",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "input",
+    "prompt": "Dua persegi panjang berukuran 15 cm × 5 cm dan 11 cm × 5 cm saling menumpuk. Daerah yang tumpang tindih luasnya 6 cm². Luas gabungan seluruh bangun ... cm².",
+    "audio_text": "Dua persegi panjang berukuran 15 cm dikali 5 cm dan 11 cm dikali 5 cm saling menumpuk. Daerah yang tumpang tindih luasnya 6 sentimeter persegi. Luas gabungan seluruh bangun berapa sentimeter persegi.",
+    "options": [],
+    "answer": "124",
+    "hint": "Daerah yang tumpang tindih terhitung dua kali, jadi harus dikurangi sekali.",
+    "explanation": "75 + 55 − 6 = 124 cm².",
+    "difficulty": 2,
+    "check": {
+      "expr": "15*5+11*5-6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q27",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Dua persegi panjang berukuran 15 cm × 5 cm dan 10 cm × 4 cm saling menumpuk. Daerah yang tumpang tindih luasnya 6 cm². Luas gabungan seluruh bangun ... cm².",
+    "audio_text": "Dua persegi panjang berukuran 15 cm dikali 5 cm dan 10 cm dikali 4 cm saling menumpuk. Daerah yang tumpang tindih luasnya 6 sentimeter persegi. Luas gabungan seluruh bangun berapa sentimeter persegi.",
+    "options": [
+      "121 cm²",
+      "115 cm²",
+      "109 cm²",
+      "75 cm²"
+    ],
+    "answer": "109 cm²",
+    "hint": "Daerah yang tumpang tindih terhitung dua kali, jadi harus dikurangi sekali.",
+    "explanation": "75 + 40 − 6 = 109 cm².",
+    "difficulty": 2,
+    "check": {
+      "expr": "15*5+10*4-6",
+      "fmt": "unit:cm²"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q28",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "input",
+    "prompt": "Dua persegi panjang berukuran 16 cm × 6 cm dan 6 cm × 8 cm saling menumpuk. Daerah yang tumpang tindih luasnya 9 cm². Luas gabungan seluruh bangun ... cm².",
+    "audio_text": "Dua persegi panjang berukuran 16 cm dikali 6 cm dan 6 cm dikali 8 cm saling menumpuk. Daerah yang tumpang tindih luasnya 9 sentimeter persegi. Luas gabungan seluruh bangun berapa sentimeter persegi.",
+    "options": [],
+    "answer": "135",
+    "hint": "Daerah yang tumpang tindih terhitung dua kali, jadi harus dikurangi sekali.",
+    "explanation": "96 + 48 − 9 = 135 cm².",
+    "difficulty": 2,
+    "check": {
+      "expr": "16*6+6*8-9",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q29",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Dua persegi panjang berukuran 15 cm × 8 cm dan 9 cm × 6 cm saling menumpuk. Daerah yang tumpang tindih luasnya 4 cm². Luas gabungan seluruh bangun ... cm².",
+    "audio_text": "Dua persegi panjang berukuran 15 cm dikali 8 cm dan 9 cm dikali 6 cm saling menumpuk. Daerah yang tumpang tindih luasnya 4 sentimeter persegi. Luas gabungan seluruh bangun berapa sentimeter persegi.",
+    "options": [
+      "174 cm²",
+      "178 cm²",
+      "170 cm²",
+      "120 cm²"
+    ],
+    "answer": "170 cm²",
+    "hint": "Daerah yang tumpang tindih terhitung dua kali, jadi harus dikurangi sekali.",
+    "explanation": "120 + 54 − 4 = 170 cm².",
+    "difficulty": 2,
+    "check": {
+      "expr": "15*8+9*6-4",
+      "fmt": "unit:cm²"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q30",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Belah ketupat memiliki diagonal 20 cm dan 10 cm. Luasnya ... cm².",
+    "audio_text": "Belah ketupat memiliki diagonal 20 cm dan 10 cm. Luasnya berapa sentimeter persegi.",
+    "options": [
+      "60 cm²",
+      "200 cm²",
+      "100 cm²",
+      "30 cm²"
+    ],
+    "answer": "100 cm²",
+    "hint": "Luas belah ketupat = ½ × diagonal 1 × diagonal 2.",
+    "explanation": "½ × 20 × 10 = 100 cm².",
+    "difficulty": 2,
+    "check": {
+      "expr": "20*10//2",
+      "fmt": "unit:cm²"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q31",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Belah ketupat memiliki diagonal 6 cm dan 5 cm. Luasnya ... cm².",
+    "audio_text": "Belah ketupat memiliki diagonal 6 cm dan 5 cm. Luasnya berapa sentimeter persegi.",
+    "options": [
+      "11 cm²",
+      "22 cm²",
+      "15 cm²",
+      "30 cm²"
+    ],
+    "answer": "15 cm²",
+    "hint": "Luas belah ketupat = ½ × diagonal 1 × diagonal 2.",
+    "explanation": "½ × 6 × 5 = 15 cm².",
+    "difficulty": 2,
+    "check": {
+      "expr": "6*5//2",
+      "fmt": "unit:cm²"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q32",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "input",
+    "prompt": "Trapesium memiliki sisi sejajar 4 cm dan 13 cm, serta tinggi 12 cm. Luasnya ... cm².",
+    "audio_text": "Trapesium memiliki sisi sejajar 4 cm dan 13 cm, serta tinggi 12 cm. Luasnya berapa sentimeter persegi.",
+    "options": [],
+    "answer": "102",
+    "hint": "Luas trapesium = ½ × jumlah sisi sejajar × tinggi.",
+    "explanation": "½ × (4 + 13) × 12 = 102 cm².",
+    "difficulty": 2,
+    "check": {
+      "expr": "(4+13)*12//2",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q33",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Jajar genjang memiliki alas 20 cm, tinggi 7 cm, dan sisi miring 8 cm. Luasnya ... cm².",
+    "audio_text": "Jajar genjang memiliki alas 20 cm, tinggi 7 cm, dan sisi miring 8 cm. Luasnya berapa sentimeter persegi.",
+    "options": [
+      "56 cm²",
+      "70 cm²",
+      "140 cm²",
+      "160 cm²"
+    ],
+    "answer": "140 cm²",
+    "hint": "Luas jajar genjang = alas × tinggi (bukan sisi miring).",
+    "explanation": "20 × 7 = 140 cm².",
+    "difficulty": 2,
+    "check": {
+      "expr": "20*7",
+      "fmt": "unit:cm²"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q34",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Lantai ruang berbentuk huruf L terdiri atas dua persegi panjang: 4 m × 3 m dan 4 m × 2 m. Lantai dipasangi keramik seharga Rp60.000 per m². Berapa biaya seluruhnya?",
+    "audio_text": "Lantai ruang berbentuk huruf L terdiri atas dua persegi panjang: 4 m dikali 3 m dan 4 m dikali 2 m. Lantai dipasangi keramik seharga 60.000 rupiah per meter persegi. Berapa biaya seluruhnya?",
+    "options": [
+      "Rp720.000",
+      "Rp1.200.000",
+      "Rp120.000",
+      "Rp1.560.000"
+    ],
+    "answer": "Rp1.200.000",
+    "hint": "Cari luas lantai lebih dahulu, lalu kalikan dengan harga per m².",
+    "explanation": "Luas = 4×3 + 4×2 = 20 m². 20 × Rp60.000 = Rp1.200.000.",
+    "difficulty": 3,
+    "check": {
+      "expr": "(4*3+4*2)*60000",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q35",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Lantai ruang berbentuk huruf L terdiri atas dua persegi panjang: 4 m × 6 m dan 5 m × 4 m. Lantai dipasangi keramik seharga Rp80.000 per m². Berapa biaya seluruhnya?",
+    "audio_text": "Lantai ruang berbentuk huruf L terdiri atas dua persegi panjang: 4 m dikali 6 m dan 5 m dikali 4 m. Lantai dipasangi keramik seharga 80.000 rupiah per meter persegi. Berapa biaya seluruhnya?",
+    "options": [
+      "Rp1.920.000",
+      "Rp3.600.000",
+      "Rp352.000",
+      "Rp3.520.000"
+    ],
+    "answer": "Rp3.520.000",
+    "hint": "Cari luas lantai lebih dahulu, lalu kalikan dengan harga per m².",
+    "explanation": "Luas = 4×6 + 5×4 = 44 m². 44 × Rp80.000 = Rp3.520.000.",
+    "difficulty": 3,
+    "check": {
+      "expr": "(4*6+5*4)*80000",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q36",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Lantai ruang berbentuk huruf L terdiri atas dua persegi panjang: 7 m × 3 m dan 2 m × 2 m. Lantai dipasangi keramik seharga Rp75.000 per m². Berapa biaya seluruhnya?",
+    "audio_text": "Lantai ruang berbentuk huruf L terdiri atas dua persegi panjang: 7 m dikali 3 m dan 2 m dikali 2 m. Lantai dipasangi keramik seharga 75.000 rupiah per meter persegi. Berapa biaya seluruhnya?",
+    "options": [
+      "Rp1.950.000",
+      "Rp1.575.000",
+      "Rp2.100.000",
+      "Rp1.875.000"
+    ],
+    "answer": "Rp1.875.000",
+    "hint": "Cari luas lantai lebih dahulu, lalu kalikan dengan harga per m².",
+    "explanation": "Luas = 7×3 + 2×2 = 25 m². 25 × Rp75.000 = Rp1.875.000.",
+    "difficulty": 3,
+    "check": {
+      "expr": "(7*3+2*2)*75000",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q37",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Lantai ruang berbentuk huruf L terdiri atas dua persegi panjang: 9 m × 5 m dan 3 m × 2 m. Lantai dipasangi keramik seharga Rp75.000 per m². Berapa biaya seluruhnya?",
+    "audio_text": "Lantai ruang berbentuk huruf L terdiri atas dua persegi panjang: 9 m dikali 5 m dan 3 m dikali 2 m. Lantai dipasangi keramik seharga 75.000 rupiah per meter persegi. Berapa biaya seluruhnya?",
+    "options": [
+      "Rp3.375.000",
+      "Rp3.825.000",
+      "Rp382.500",
+      "Rp3.900.000"
+    ],
+    "answer": "Rp3.825.000",
+    "hint": "Cari luas lantai lebih dahulu, lalu kalikan dengan harga per m².",
+    "explanation": "Luas = 9×5 + 3×2 = 51 m². 51 × Rp75.000 = Rp3.825.000.",
+    "difficulty": 3,
+    "check": {
+      "expr": "(9*5+3*2)*75000",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q38",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Taman berbentuk persegi panjang 23 m × 19 m. Di tengahnya ada kolam persegi dengan sisi 3 m. Sisanya ditanami rumput seharga Rp10.000 per m². Berapa biaya rumput?",
+    "audio_text": "Taman berbentuk persegi panjang 23 m dikali 19 m. Di tengahnya ada kolam persegi dengan sisi 3 m. Sisanya ditanami rumput seharga 10.000 rupiah per meter persegi. Berapa biaya rumput?",
+    "options": [
+      "Rp4.280.000",
+      "Rp4.460.000",
+      "Rp428.000",
+      "Rp840.000"
+    ],
+    "answer": "Rp4.280.000",
+    "hint": "Kurangi luas taman dengan luas kolam, lalu kalikan dengan harga rumput.",
+    "explanation": "Luas rumput = 23×19 − 3×3 = 428 m². 428 × Rp10.000 = Rp4.280.000.",
+    "difficulty": 3,
+    "check": {
+      "expr": "(23*19-3*3)*10000",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q39",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Taman berbentuk persegi panjang 28 m × 13 m. Di tengahnya ada kolam persegi dengan sisi 7 m. Sisanya ditanami rumput seharga Rp5.000 per m². Berapa biaya rumput?",
+    "audio_text": "Taman berbentuk persegi panjang 28 m dikali 13 m. Di tengahnya ada kolam persegi dengan sisi 7 m. Sisanya ditanami rumput seharga 5.000 rupiah per meter persegi. Berapa biaya rumput?",
+    "options": [
+      "Rp157.500",
+      "Rp410.000",
+      "Rp1.575.000",
+      "Rp2.065.000"
+    ],
+    "answer": "Rp1.575.000",
+    "hint": "Kurangi luas taman dengan luas kolam, lalu kalikan dengan harga rumput.",
+    "explanation": "Luas rumput = 28×13 − 7×7 = 315 m². 315 × Rp5.000 = Rp1.575.000.",
+    "difficulty": 3,
+    "check": {
+      "expr": "(28*13-7*7)*5000",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-ukur-02-q40",
+    "skill_id": "mat-C-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Taman berbentuk persegi panjang 23 m × 11 m. Di tengahnya ada kolam persegi dengan sisi 8 m. Sisanya ditanami rumput seharga Rp10.000 per m². Berapa biaya rumput?",
+    "audio_text": "Taman berbentuk persegi panjang 23 m dikali 11 m. Di tengahnya ada kolam persegi dengan sisi 8 m. Sisanya ditanami rumput seharga 10.000 rupiah per meter persegi. Berapa biaya rumput?",
+    "options": [
+      "Rp2.530.000",
+      "Rp680.000",
+      "Rp1.890.000",
+      "Rp189.000"
+    ],
+    "answer": "Rp1.890.000",
+    "hint": "Kurangi luas taman dengan luas kolam, lalu kalikan dengan harga rumput.",
+    "explanation": "Luas rumput = 23×11 − 8×8 = 189 m². 189 × Rp10.000 = Rp1.890.000.",
+    "difficulty": 3,
+    "check": {
+      "expr": "(23*11-8*8)*10000",
+      "fmt": "rp"
+    }
+  }
+]

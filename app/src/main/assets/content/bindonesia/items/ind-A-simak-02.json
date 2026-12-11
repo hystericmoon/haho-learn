@@ -1,0 +1,138 @@
+{
+  "id": "ind-A-simak-02",
+  "cp_ref": "046/H/KR/2025:ind-A-menyimak",
+  "title": "Ucok Menolong Wati",
+  "scene": "classroom",
+  "paragraphs": [
+    "Hari ini kelas dua belajar membuat kolase. Pelajaran seni baru saja selesai. Wati membawa banyak kertas warna-warni. Tiba-tiba kertas itu jatuh berserakan di lantai.",
+    "Ucok segera datang. \"Biar kubantu, Wati,\" kata Ucok. \"Tolong ambilkan kertas biru di bawah meja,\" kata Wati. Ucok mengambilnya.",
+    "\"Terima kasih, Ucok,\" kata Wati sambil tersenyum. Tanpa sengaja, Ucok menginjak ujung kertas merah. \"Maaf, Wati, kertasmu terlipat,\" kata Ucok.",
+    "\"Tidak apa-apa,\" jawab Wati. \"Nanti kita luruskan bersama.\" Mereka lalu menempelkan kertas itu di buku gambar. Bu Guru bangga melihat kerja sama mereka."
+  ],
+  "audio_text": "Ucok Menolong Wati. Hari ini kelas dua belajar membuat kolase. Pelajaran seni baru saja selesai. Wati membawa banyak kertas warna-warni. Tiba-tiba kertas itu jatuh berserakan di lantai. Ucok segera datang. Biar kubantu, Wati, kata Ucok. Tolong ambilkan kertas biru di bawah meja, kata Wati. Ucok mengambilnya. Terima kasih, Ucok, kata Wati sambil tersenyum. Tanpa sengaja, Ucok menginjak ujung kertas merah. Maaf, Wati, kertasmu terlipat, kata Ucok. Tidak apa-apa, jawab Wati. Nanti kita luruskan bersama. Mereka lalu menempelkan kertas itu di buku gambar. Bu Guru bangga melihat kerja sama mereka.",
+  "listen_only": true,
+  "vocabulary": [
+    {
+      "word": "Berserakan",
+      "meaning": "Tersebar di mana-mana."
+    },
+    {
+      "word": "Segera",
+      "meaning": "Cepat, tanpa menunda."
+    },
+    {
+      "word": "Tanpa sengaja",
+      "meaning": "Terjadi bukan karena ingin."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ind-A-simak-02-q1",
+      "skill_id": "ind-A-simak-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-A-menyimak",
+      "type": "mcq",
+      "prompt": "Apa yang jatuh di lantai?",
+      "audio_text": "Apa yang jatuh di lantai? Pilih: Buku tulis, Kertas warna-warni, Pensil, atau Tas.",
+      "options": [
+        "Buku tulis",
+        "Kertas warna-warni",
+        "Pensil",
+        "Tas"
+      ],
+      "answer": "Kertas warna-warni",
+      "hint": "Dengarkan lagi ceritanya.",
+      "explanation": "Kertas warna-warni milik Wati jatuh di lantai.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-A-simak-02-q2",
+      "skill_id": "ind-A-simak-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-A-menyimak",
+      "type": "mcq",
+      "prompt": "Kertas apa yang diminta Wati untuk diambilkan?",
+      "audio_text": "Kertas apa yang diminta Wati untuk diambilkan? Pilih: Kertas merah, Kertas hijau, Kertas biru, atau Kertas kuning.",
+      "options": [
+        "Kertas merah",
+        "Kertas hijau",
+        "Kertas biru",
+        "Kertas kuning"
+      ],
+      "answer": "Kertas biru",
+      "hint": "Dengarkan lagi ceritanya.",
+      "explanation": "Wati meminta kertas biru di bawah meja.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-A-simak-02-q3",
+      "skill_id": "ind-A-simak-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-A-menyimak",
+      "type": "mcq",
+      "prompt": "Berserakan artinya ...",
+      "audio_text": "Berserakan artinya titik-titik. Pilih: tersusun rapi, terbang tinggi, terbakar, atau tersebar di mana-mana.",
+      "options": [
+        "tersusun rapi",
+        "terbang tinggi",
+        "terbakar",
+        "tersebar di mana-mana"
+      ],
+      "answer": "tersebar di mana-mana",
+      "hint": "Dengarkan lagi ceritanya.",
+      "explanation": "Berserakan berarti tersebar di mana-mana.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-A-simak-02-q4",
+      "skill_id": "ind-A-simak-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-A-menyimak",
+      "type": "mcq",
+      "prompt": "Setelah kertas jatuh, apa yang dilakukan Ucok?",
+      "audio_text": "Setelah kertas jatuh, apa yang dilakukan Ucok? Pilih: Datang membantu Wati, Meminta maaf, Pulang, atau Menggambar.",
+      "options": [
+        "Datang membantu Wati",
+        "Meminta maaf",
+        "Pulang",
+        "Menggambar"
+      ],
+      "answer": "Datang membantu Wati",
+      "hint": "Dengarkan lagi ceritanya.",
+      "explanation": "Ucok segera datang membantu Wati.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-A-simak-02-q5",
+      "skill_id": "ind-A-simak-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-A-menyimak",
+      "type": "mcq",
+      "prompt": "Mengapa Ucok meminta maaf?",
+      "audio_text": "Mengapa Ucok meminta maaf? Pilih: Karena terlambat, Karena menginjak kertas Wati, Karena lupa nama, atau Karena menjatuhkan buku.",
+      "options": [
+        "Karena terlambat",
+        "Karena menginjak kertas Wati",
+        "Karena lupa nama",
+        "Karena menjatuhkan buku"
+      ],
+      "answer": "Karena menginjak kertas Wati",
+      "hint": "Dengarkan lagi ceritanya.",
+      "explanation": "Ucok tanpa sengaja menginjak kertas Wati.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-A-simak-02-q6",
+      "skill_id": "ind-A-simak-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-A-menyimak",
+      "type": "mcq",
+      "prompt": "Apa yang baik dilakukan saat melihat teman kesulitan?",
+      "audio_text": "Apa yang baik dilakukan saat melihat teman kesulitan? Pilih: Menertawakannya, Pergi saja, Membantunya, atau Memarahinya.",
+      "options": [
+        "Menertawakannya",
+        "Pergi saja",
+        "Membantunya",
+        "Memarahinya"
+      ],
+      "answer": "Membantunya",
+      "hint": "Pikirkan sikap Ucok.",
+      "explanation": "Membantu teman adalah sikap yang baik.",
+      "difficulty": 2
+    }
+  ]
+}

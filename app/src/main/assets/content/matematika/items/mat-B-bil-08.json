@@ -1,0 +1,854 @@
+[
+  {
+    "id": "mat-B-bil-08-q1",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "5",
+      "8",
+      "6",
+      "9"
+    ],
+    "prompt": "2/3 = ?/9. Angka yang menggantikan tanda tanya adalah ...",
+    "audio_text": "2/3 = ?/9. Angka yang menggantikan tanda tanya adalah ...",
+    "answer": "6",
+    "hint": "Penyebut dikali 3, maka pembilang juga dikali 3.",
+    "explanation": "3 x 3 = 9, jadi 2 x 3 = 6.",
+    "difficulty": 3,
+    "check": {
+      "expr": "2 * 3",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q2",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "1/15",
+      "1/4",
+      "2/3",
+      "1/3"
+    ],
+    "prompt": "Bentuk paling sederhana dari 5/15 adalah ...",
+    "audio_text": "Bentuk paling sederhana dari 5/15 adalah ...",
+    "answer": "1/3",
+    "hint": "Bagi pembilang dan penyebut dengan FPB-nya.",
+    "explanation": "FPB 5 dan 15 adalah 5. 5:5 = 1, 15:5 = 3. Jadi 1/3.",
+    "difficulty": 3,
+    "check": {
+      "expr": "F(5,15)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q3",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "options": [],
+    "prompt": "Ongen memakai 1/2 bagian air dan Ucok memakai 3/5 bagian. Siapa yang memakai lebih banyak? Pecahannya adalah ...",
+    "audio_text": "Ongen memakai 1/2 bagian air dan Ucok memakai 3/5 bagian. Siapa yang memakai lebih banyak? Pecahannya adalah ...",
+    "answer": "3/5",
+    "hint": "Samakan penyebutnya dulu, lalu bandingkan pembilang.",
+    "explanation": "1/2 dan 3/5 disamakan penyebutnya. Yang lebih besar adalah 3/5.",
+    "difficulty": 2,
+    "check": {
+      "expr": "max(F(1,2), F(3,5))",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q4",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "2/3",
+      "3/7",
+      "1/2",
+      "1/3"
+    ],
+    "prompt": "Lihat dua pita di gambar. Pecahan 3/6 senilai dengan pecahan paling sederhana ...",
+    "audio_text": "Lihat dua pita di gambar. Pecahan 3/6 senilai dengan pecahan paling sederhana ...",
+    "answer": "1/2",
+    "hint": "Dua pita sama panjang berwarna berarti pecahannya senilai.",
+    "explanation": "3/6 = 1/2.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "fraction_bar",
+      "numerator": 1,
+      "denominator": 2,
+      "second_numerator": 3,
+      "second_denominator": 6
+    },
+    "check": {
+      "expr": "F(3,6)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q5",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "options": [],
+    "prompt": "Joko menghabiskan 4/12 bagian sawah. Tulis pecahan itu dalam bentuk paling sederhana.",
+    "audio_text": "Joko menghabiskan 4/12 bagian sawah. Tulis pecahan itu dalam bentuk paling sederhana.",
+    "answer": "1/3",
+    "hint": "Bagi pembilang dan penyebut dengan bilangan yang sama.",
+    "explanation": "4/12 = 1/3 setelah dibagi 4.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(4,12)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q6",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "8",
+      "12",
+      "6",
+      "11"
+    ],
+    "prompt": "2/3 = ?/12. Angka yang menggantikan tanda tanya adalah ...",
+    "audio_text": "2/3 = ?/12. Angka yang menggantikan tanda tanya adalah ...",
+    "answer": "8",
+    "hint": "Penyebut dikali 4, maka pembilang juga dikali 4.",
+    "explanation": "3 x 4 = 12, jadi 2 x 4 = 8.",
+    "difficulty": 1,
+    "check": {
+      "expr": "2 * 4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q7",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "options": [],
+    "prompt": "Bentuk paling sederhana dari 6/8 adalah ...",
+    "audio_text": "Bentuk paling sederhana dari 6/8 adalah ...",
+    "answer": "3/4",
+    "hint": "Bagi pembilang dan penyebut dengan FPB-nya.",
+    "explanation": "FPB 6 dan 8 adalah 2. 6:2 = 3, 8:2 = 4. Jadi 3/4.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(6,8)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q8",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "options": [],
+    "prompt": "Ucok memakai 1/3 bagian kain dan Putu memakai 2/7 bagian. Siapa yang memakai lebih banyak? Pecahannya adalah ...",
+    "audio_text": "Ucok memakai 1/3 bagian kain dan Putu memakai 2/7 bagian. Siapa yang memakai lebih banyak? Pecahannya adalah ...",
+    "answer": "1/3",
+    "hint": "Samakan penyebutnya dulu, lalu bandingkan pembilang.",
+    "explanation": "1/3 dan 2/7 disamakan penyebutnya. Yang lebih besar adalah 1/3.",
+    "difficulty": 1,
+    "check": {
+      "expr": "max(F(1,3), F(2,7))",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q9",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "1/6",
+      "1/5",
+      "3/5",
+      "2/11"
+    ],
+    "prompt": "Lihat dua pita di gambar. Pecahan 2/10 senilai dengan pecahan paling sederhana ...",
+    "audio_text": "Lihat dua pita di gambar. Pecahan 2/10 senilai dengan pecahan paling sederhana ...",
+    "answer": "1/5",
+    "hint": "Dua pita sama panjang berwarna berarti pecahannya senilai.",
+    "explanation": "2/10 = 1/5.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "fraction_bar",
+      "numerator": 1,
+      "denominator": 5,
+      "second_numerator": 2,
+      "second_denominator": 10
+    },
+    "check": {
+      "expr": "F(2,10)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q10",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "options": [],
+    "prompt": "Kadek menghabiskan 2/4 bagian kue. Tulis pecahan itu dalam bentuk paling sederhana.",
+    "audio_text": "Kadek menghabiskan 2/4 bagian kue. Tulis pecahan itu dalam bentuk paling sederhana.",
+    "answer": "1/2",
+    "hint": "Bagi pembilang dan penyebut dengan bilangan yang sama.",
+    "explanation": "2/4 = 1/2 setelah dibagi 2.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(2,4)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q11",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "7",
+      "4",
+      "5",
+      "10"
+    ],
+    "prompt": "2/5 = ?/10. Angka yang menggantikan tanda tanya adalah ...",
+    "audio_text": "2/5 = ?/10. Angka yang menggantikan tanda tanya adalah ...",
+    "answer": "4",
+    "hint": "Penyebut dikali 2, maka pembilang juga dikali 2.",
+    "explanation": "5 x 2 = 10, jadi 2 x 2 = 4.",
+    "difficulty": 2,
+    "check": {
+      "expr": "2 * 2",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q12",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "19/23",
+      "5/6",
+      "5/7",
+      "1/9"
+    ],
+    "prompt": "Bentuk paling sederhana dari 20/24 adalah ...",
+    "audio_text": "Bentuk paling sederhana dari 20/24 adalah ...",
+    "answer": "5/6",
+    "hint": "Bagi pembilang dan penyebut dengan FPB-nya.",
+    "explanation": "FPB 20 dan 24 adalah 4. 20:4 = 5, 24:4 = 6. Jadi 5/6.",
+    "difficulty": 3,
+    "check": {
+      "expr": "F(20,24)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q13",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "3/4",
+      "4/5",
+      "7/9",
+      "1/6"
+    ],
+    "prompt": "Sari memakai 3/4 bagian roti dan Ucok memakai 4/5 bagian. Siapa yang memakai lebih banyak? Pecahannya adalah ...",
+    "audio_text": "Sari memakai 3/4 bagian roti dan Ucok memakai 4/5 bagian. Siapa yang memakai lebih banyak? Pecahannya adalah ...",
+    "answer": "4/5",
+    "hint": "Samakan penyebutnya dulu, lalu bandingkan pembilang.",
+    "explanation": "3/4 dan 4/5 disamakan penyebutnya. Yang lebih besar adalah 4/5.",
+    "difficulty": 1,
+    "check": {
+      "expr": "max(F(3,4), F(4,5))",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q14",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "order",
+    "options": [
+      "5/8",
+      "1/2",
+      "1/6",
+      "1/4"
+    ],
+    "prompt": "Urutkan pecahan berikut dari yang TERKECIL ke TERBESAR!",
+    "audio_text": "Urutkan pecahan berikut dari yang TERKECIL ke TERBESAR!",
+    "answer": "1/6,1/4,1/2,5/8",
+    "hint": "Samakan penyebut semua pecahan, lalu urutkan pembilangnya.",
+    "explanation": "Urutannya: 1/6, 1/4, 1/2, 5/8.",
+    "difficulty": 1,
+    "check": {
+      "expr": "sorted_asc([F(1,4), F(5,8), F(1,2), F(1,6)])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q15",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "4/7",
+      "1/7",
+      "1/3",
+      "2/3"
+    ],
+    "prompt": "Lihat dua pita di gambar. Pecahan 4/6 senilai dengan pecahan paling sederhana ...",
+    "audio_text": "Lihat dua pita di gambar. Pecahan 4/6 senilai dengan pecahan paling sederhana ...",
+    "answer": "2/3",
+    "hint": "Dua pita sama panjang berwarna berarti pecahannya senilai.",
+    "explanation": "4/6 = 2/3.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "fraction_bar",
+      "numerator": 2,
+      "denominator": 3,
+      "second_numerator": 4,
+      "second_denominator": 6
+    },
+    "check": {
+      "expr": "F(4,6)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q16",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "options": [],
+    "prompt": "Wayan menghabiskan 2/4 bagian kue. Tulis pecahan itu dalam bentuk paling sederhana.",
+    "audio_text": "Wayan menghabiskan 2/4 bagian kue. Tulis pecahan itu dalam bentuk paling sederhana.",
+    "answer": "1/2",
+    "hint": "Bagi pembilang dan penyebut dengan bilangan yang sama.",
+    "explanation": "2/4 = 1/2 setelah dibagi 2.",
+    "difficulty": 3,
+    "check": {
+      "expr": "F(2,4)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q17",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "11",
+      "3",
+      "4",
+      "15"
+    ],
+    "prompt": "1/5 = ?/15. Angka yang menggantikan tanda tanya adalah ...",
+    "audio_text": "1/5 = ?/15. Angka yang menggantikan tanda tanya adalah ...",
+    "answer": "3",
+    "hint": "Penyebut dikali 3, maka pembilang juga dikali 3.",
+    "explanation": "5 x 3 = 15, jadi 1 x 3 = 3.",
+    "difficulty": 2,
+    "check": {
+      "expr": "1 * 3",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q18",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "5/11",
+      "1/5",
+      "1/3",
+      "1/2"
+    ],
+    "prompt": "Bentuk paling sederhana dari 6/12 adalah ...",
+    "audio_text": "Bentuk paling sederhana dari 6/12 adalah ...",
+    "answer": "1/2",
+    "hint": "Bagi pembilang dan penyebut dengan FPB-nya.",
+    "explanation": "FPB 6 dan 12 adalah 6. 6:6 = 1, 12:6 = 2. Jadi 1/2.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(6,12)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q19",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "options": [],
+    "prompt": "Yuli memakai 3/4 bagian kebun dan Dewi memakai 4/5 bagian. Siapa yang memakai lebih sedikit? Pecahannya adalah ...",
+    "audio_text": "Yuli memakai 3/4 bagian kebun dan Dewi memakai 4/5 bagian. Siapa yang memakai lebih sedikit? Pecahannya adalah ...",
+    "answer": "3/4",
+    "hint": "Samakan penyebutnya dulu, lalu bandingkan pembilang.",
+    "explanation": "3/4 dan 4/5 disamakan penyebutnya. Yang lebih kecil adalah 3/4.",
+    "difficulty": 1,
+    "check": {
+      "expr": "min(F(3,4), F(4,5))",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q20",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "options": [],
+    "prompt": "Lihat dua pita di gambar. Pecahan 2/8 senilai dengan pecahan paling sederhana ...",
+    "audio_text": "Lihat dua pita di gambar. Pecahan 2/8 senilai dengan pecahan paling sederhana ...",
+    "answer": "1/4",
+    "hint": "Dua pita sama panjang berwarna berarti pecahannya senilai.",
+    "explanation": "2/8 = 1/4.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "fraction_bar",
+      "numerator": 1,
+      "denominator": 4,
+      "second_numerator": 2,
+      "second_denominator": 8
+    },
+    "check": {
+      "expr": "F(2,8)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q21",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "1/2",
+      "4/9",
+      "1/3",
+      "5/9"
+    ],
+    "prompt": "Dewi menghabiskan 4/8 bagian sawah. Tulis pecahan itu dalam bentuk paling sederhana.",
+    "audio_text": "Dewi menghabiskan 4/8 bagian sawah. Tulis pecahan itu dalam bentuk paling sederhana.",
+    "answer": "1/2",
+    "hint": "Bagi pembilang dan penyebut dengan bilangan yang sama.",
+    "explanation": "4/8 = 1/2 setelah dibagi 4.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(4,8)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q22",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "8",
+      "15",
+      "25",
+      "23"
+    ],
+    "prompt": "3/5 = ?/25. Angka yang menggantikan tanda tanya adalah ...",
+    "audio_text": "3/5 = ?/25. Angka yang menggantikan tanda tanya adalah ...",
+    "answer": "15",
+    "hint": "Penyebut dikali 5, maka pembilang juga dikali 5.",
+    "explanation": "5 x 5 = 25, jadi 3 x 5 = 15.",
+    "difficulty": 2,
+    "check": {
+      "expr": "3 * 5",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q23",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "options": [],
+    "prompt": "Bentuk paling sederhana dari 15/40 adalah ...",
+    "audio_text": "Bentuk paling sederhana dari 15/40 adalah ...",
+    "answer": "3/8",
+    "hint": "Bagi pembilang dan penyebut dengan FPB-nya.",
+    "explanation": "FPB 15 dan 40 adalah 5. 15:5 = 3, 40:5 = 8. Jadi 3/8.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(15,40)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q24",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "1/6",
+      "7/9",
+      "4/5",
+      "3/4"
+    ],
+    "prompt": "Dian memakai 3/4 bagian air dan Dewi memakai 4/5 bagian. Siapa yang memakai lebih banyak? Pecahannya adalah ...",
+    "audio_text": "Dian memakai 3/4 bagian air dan Dewi memakai 4/5 bagian. Siapa yang memakai lebih banyak? Pecahannya adalah ...",
+    "answer": "4/5",
+    "hint": "Samakan penyebutnya dulu, lalu bandingkan pembilang.",
+    "explanation": "3/4 dan 4/5 disamakan penyebutnya. Yang lebih besar adalah 4/5.",
+    "difficulty": 2,
+    "check": {
+      "expr": "max(F(3,4), F(4,5))",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q25",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "options": [],
+    "prompt": "Lihat dua pita di gambar. Pecahan 6/8 senilai dengan pecahan paling sederhana ...",
+    "audio_text": "Lihat dua pita di gambar. Pecahan 6/8 senilai dengan pecahan paling sederhana ...",
+    "answer": "3/4",
+    "hint": "Dua pita sama panjang berwarna berarti pecahannya senilai.",
+    "explanation": "6/8 = 3/4.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "fraction_bar",
+      "numerator": 3,
+      "denominator": 4,
+      "second_numerator": 6,
+      "second_denominator": 8
+    },
+    "check": {
+      "expr": "F(6,8)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q26",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "1/3",
+      "2/5",
+      "1/2",
+      "3/5"
+    ],
+    "prompt": "Ongen menghabiskan 2/4 bagian kebun sayur. Tulis pecahan itu dalam bentuk paling sederhana.",
+    "audio_text": "Ongen menghabiskan 2/4 bagian kebun sayur. Tulis pecahan itu dalam bentuk paling sederhana.",
+    "answer": "1/2",
+    "hint": "Bagi pembilang dan penyebut dengan bilangan yang sama.",
+    "explanation": "2/4 = 1/2 setelah dibagi 2.",
+    "difficulty": 3,
+    "check": {
+      "expr": "F(2,4)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q27",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "2/5",
+      "3/7",
+      "1/6",
+      "1/2"
+    ],
+    "prompt": "Wayan memakai 1/2 bagian kain dan Putu memakai 2/5 bagian. Siapa yang memakai lebih sedikit? Pecahannya adalah ...",
+    "audio_text": "Wayan memakai 1/2 bagian kain dan Putu memakai 2/5 bagian. Siapa yang memakai lebih sedikit? Pecahannya adalah ...",
+    "answer": "2/5",
+    "hint": "Samakan penyebutnya dulu, lalu bandingkan pembilang.",
+    "explanation": "1/2 dan 2/5 disamakan penyebutnya. Yang lebih kecil adalah 2/5.",
+    "difficulty": 2,
+    "check": {
+      "expr": "min(F(1,2), F(2,5))",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q28",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "1/3",
+      "4/9",
+      "1/2",
+      "5/9"
+    ],
+    "prompt": "Ucok menghabiskan 4/8 bagian pita. Tulis pecahan itu dalam bentuk paling sederhana.",
+    "audio_text": "Ucok menghabiskan 4/8 bagian pita. Tulis pecahan itu dalam bentuk paling sederhana.",
+    "answer": "1/2",
+    "hint": "Bagi pembilang dan penyebut dengan bilangan yang sama.",
+    "explanation": "4/8 = 1/2 setelah dibagi 4.",
+    "difficulty": 3,
+    "check": {
+      "expr": "F(4,8)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q29",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "9",
+      "4",
+      "7",
+      "3"
+    ],
+    "prompt": "1/3 = ?/9. Angka yang menggantikan tanda tanya adalah ...",
+    "audio_text": "1/3 = ?/9. Angka yang menggantikan tanda tanya adalah ...",
+    "answer": "3",
+    "hint": "Penyebut dikali 3, maka pembilang juga dikali 3.",
+    "explanation": "3 x 3 = 9, jadi 1 x 3 = 3.",
+    "difficulty": 2,
+    "check": {
+      "expr": "1 * 3",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q30",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "options": [],
+    "prompt": "Bentuk paling sederhana dari 14/20 adalah ...",
+    "audio_text": "Bentuk paling sederhana dari 14/20 adalah ...",
+    "answer": "7/10",
+    "hint": "Bagi pembilang dan penyebut dengan FPB-nya.",
+    "explanation": "FPB 14 dan 20 adalah 2. 14:2 = 7, 20:2 = 10. Jadi 7/10.",
+    "difficulty": 3,
+    "check": {
+      "expr": "F(14,20)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q31",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "3/10",
+      "1/8",
+      "1/3",
+      "2/7"
+    ],
+    "prompt": "Ongen memakai 1/3 bagian roti dan Putu memakai 2/7 bagian. Siapa yang memakai lebih banyak? Pecahannya adalah ...",
+    "audio_text": "Ongen memakai 1/3 bagian roti dan Putu memakai 2/7 bagian. Siapa yang memakai lebih banyak? Pecahannya adalah ...",
+    "answer": "1/3",
+    "hint": "Samakan penyebutnya dulu, lalu bandingkan pembilang.",
+    "explanation": "1/3 dan 2/7 disamakan penyebutnya. Yang lebih besar adalah 1/3.",
+    "difficulty": 2,
+    "check": {
+      "expr": "max(F(1,3), F(2,7))",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q32",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "options": [],
+    "prompt": "Kadek menghabiskan 3/9 bagian pita. Tulis pecahan itu dalam bentuk paling sederhana.",
+    "audio_text": "Kadek menghabiskan 3/9 bagian pita. Tulis pecahan itu dalam bentuk paling sederhana.",
+    "answer": "1/3",
+    "hint": "Bagi pembilang dan penyebut dengan bilangan yang sama.",
+    "explanation": "3/9 = 1/3 setelah dibagi 3.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(3,9)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q33",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "9",
+      "6",
+      "5",
+      "10"
+    ],
+    "prompt": "1/2 = ?/10. Angka yang menggantikan tanda tanya adalah ...",
+    "audio_text": "1/2 = ?/10. Angka yang menggantikan tanda tanya adalah ...",
+    "answer": "5",
+    "hint": "Penyebut dikali 5, maka pembilang juga dikali 5.",
+    "explanation": "2 x 5 = 10, jadi 1 x 5 = 5.",
+    "difficulty": 2,
+    "check": {
+      "expr": "1 * 5",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q34",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "options": [],
+    "prompt": "Bentuk paling sederhana dari 21/30 adalah ...",
+    "audio_text": "Bentuk paling sederhana dari 21/30 adalah ...",
+    "answer": "7/10",
+    "hint": "Bagi pembilang dan penyebut dengan FPB-nya.",
+    "explanation": "FPB 21 dan 30 adalah 3. 21:3 = 7, 30:3 = 10. Jadi 7/10.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(21,30)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q35",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "7/8",
+      "1/14",
+      "7/9",
+      "5/6"
+    ],
+    "prompt": "Dian memakai 5/6 bagian kain dan Dewi memakai 7/8 bagian. Siapa yang memakai lebih sedikit? Pecahannya adalah ...",
+    "audio_text": "Dian memakai 5/6 bagian kain dan Dewi memakai 7/8 bagian. Siapa yang memakai lebih sedikit? Pecahannya adalah ...",
+    "answer": "5/6",
+    "hint": "Samakan penyebutnya dulu, lalu bandingkan pembilang.",
+    "explanation": "5/6 dan 7/8 disamakan penyebutnya. Yang lebih kecil adalah 5/6.",
+    "difficulty": 2,
+    "check": {
+      "expr": "min(F(5,6), F(7,8))",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q36",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "1/2",
+      "1/9",
+      "7/9",
+      "3/4"
+    ],
+    "prompt": "Joko menghabiskan 6/8 bagian kue. Tulis pecahan itu dalam bentuk paling sederhana.",
+    "audio_text": "Joko menghabiskan 6/8 bagian kue. Tulis pecahan itu dalam bentuk paling sederhana.",
+    "answer": "3/4",
+    "hint": "Bagi pembilang dan penyebut dengan bilangan yang sama.",
+    "explanation": "6/8 = 3/4 setelah dibagi 2.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(6,8)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q37",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "20",
+      "6",
+      "17",
+      "8"
+    ],
+    "prompt": "2/5 = ?/20. Angka yang menggantikan tanda tanya adalah ...",
+    "audio_text": "2/5 = ?/20. Angka yang menggantikan tanda tanya adalah ...",
+    "answer": "8",
+    "hint": "Penyebut dikali 4, maka pembilang juga dikali 4.",
+    "explanation": "5 x 4 = 20, jadi 2 x 4 = 8.",
+    "difficulty": 2,
+    "check": {
+      "expr": "2 * 4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q38",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "options": [],
+    "prompt": "Fatma memakai 3/4 bagian kain dan Dewi memakai 4/5 bagian. Siapa yang memakai lebih sedikit? Pecahannya adalah ...",
+    "audio_text": "Fatma memakai 3/4 bagian kain dan Dewi memakai 4/5 bagian. Siapa yang memakai lebih sedikit? Pecahannya adalah ...",
+    "answer": "3/4",
+    "hint": "Samakan penyebutnya dulu, lalu bandingkan pembilang.",
+    "explanation": "3/4 dan 4/5 disamakan penyebutnya. Yang lebih kecil adalah 3/4.",
+    "difficulty": 3,
+    "check": {
+      "expr": "min(F(3,4), F(4,5))",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q39",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "2/3",
+      "1/3",
+      "2/7",
+      "1/4"
+    ],
+    "prompt": "Lihat dua pita di gambar. Pecahan 2/6 senilai dengan pecahan paling sederhana ...",
+    "audio_text": "Lihat dua pita di gambar. Pecahan 2/6 senilai dengan pecahan paling sederhana ...",
+    "answer": "1/3",
+    "hint": "Dua pita sama panjang berwarna berarti pecahannya senilai.",
+    "explanation": "2/6 = 1/3.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "fraction_bar",
+      "numerator": 1,
+      "denominator": 3,
+      "second_numerator": 2,
+      "second_denominator": 6
+    },
+    "check": {
+      "expr": "F(2,6)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-B-bil-08-q40",
+    "skill_id": "mat-B-bil-08-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "2/5",
+      "1/3",
+      "1/2",
+      "3/5"
+    ],
+    "prompt": "Tika menghabiskan 2/4 bagian kebun sayur. Tulis pecahan itu dalam bentuk paling sederhana.",
+    "audio_text": "Tika menghabiskan 2/4 bagian kebun sayur. Tulis pecahan itu dalam bentuk paling sederhana.",
+    "answer": "1/2",
+    "hint": "Bagi pembilang dan penyebut dengan bilangan yang sama.",
+    "explanation": "2/4 = 1/2 setelah dibagi 2.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(2,4)",
+      "fmt": "frac"
+    }
+  }
+]

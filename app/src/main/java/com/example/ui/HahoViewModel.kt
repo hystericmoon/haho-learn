@@ -131,6 +131,10 @@ data class HomeUiState(
     val adventureChapters: List<AdventureChapter> = emptyList(),
     val parentPinHash: String? = null,
     val paiParentApproved: Boolean = false,
+    val arabicEnabled: Boolean = false,
+    /** Null = not tried yet; true = no Arabic voice worked; false = Arabic was spoken. */
+    val arabicVoiceMissing: Boolean = false,
+    val arabicVoiceStatus: String = "",
     val autoUpdateEnabled: Boolean = true,
     val updateManifestUrl: String = "",
     val contentVersion: Int = 1,
@@ -336,6 +340,11 @@ class HahoViewModel(
                 )
             }
         }
+        speaker.setArabicUnavailableListener { missing ->
+            _homeState.update {
+                it.copy(arabicVoiceMissing = missing, arabicVoiceStatus = speaker.getArabicVoiceLabel())
+            }
+        }
         _homeState.update { it.copy(activeVoiceLabel = speaker.getActiveVoiceLabel()) }
         viewModelScope.launch {
             repository.ensureDefaultChildProfile()
@@ -399,7 +408,8 @@ class HahoViewModel(
                 val contentVer = profile?.contentVersion ?: 1
                 val lastCheck = profile?.lastUpdateCheckAt ?: 0L
 
-                val effectiveSubject = if (_homeState.value.activeSubject.isAvailableIn(fase, paiApproved)) {
+                val arabicOn = activeChild?.arabicEnabled ?: false
+                val effectiveSubject = if (_homeState.value.activeSubject.isAvailableIn(fase, paiApproved, arabicOn)) {
                     _homeState.value.activeSubject
                 } else {
                     SubjectKey.MATEMATIKA
@@ -423,6 +433,7 @@ class HahoViewModel(
                         portfolioEntries = snap.portfolio,
                         parentPinHash = profile?.parentPinHash,
                         paiParentApproved = paiApproved,
+                        arabicEnabled = arabicOn,
                         autoUpdateEnabled = autoUpdate,
                         updateManifestUrl = manifestUrl,
                         contentVersion = contentVer,
@@ -436,12 +447,13 @@ class HahoViewModel(
                         selectedKelas = kelas,
                         showAllFase = _homeState.value.showAllFaseTopics,
                         paiApproved = paiApproved,
+                        arabicEnabled = arabicOn,
                         progressMap = progressMap
                     )
                 }
 
                 if (currentScreen == AppScreen.PARENT_DASHBOARD && kelas in 1..6) {
-                    refreshParentDashboardData(fase, kelas, paiApproved, progressMap, masteryMap)
+                    refreshParentDashboardData(fase, kelas, paiApproved, progressMap, masteryMap, arabicOn)
                 }
 
                 val desiredKey = "${effectiveSubject.id}_$fase"
@@ -462,11 +474,12 @@ class HahoViewModel(
         selectedKelas: Int,
         showAllFase: Boolean,
         paiApproved: Boolean,
+        arabicEnabled: Boolean,
         progressMap: Map<String, TopicProgressEntity>
     ) {
         viewModelScope.launch {
             try {
-                val all = repository.loadAllCurriculaForFase(fase, includePai = paiApproved)
+                val all = repository.loadAllCurriculaForFase(fase, includePai = paiApproved, includeArabic = arabicEnabled)
                 val counts = linkedMapOf<SubjectKey, Pair<Int, Int>>()
                 for ((subj, cur) in all) {
                     val allTopics = cur.elements.flatMap { it.topics }
@@ -504,6 +517,7 @@ class HahoViewModel(
                 selectedKelas = state.selectedKelas,
                 showAllFase = showAll,
                 paiApproved = state.paiParentApproved,
+                arabicEnabled = state.arabicEnabled,
                 progressMap = state.progressByTopic
             )
         }
@@ -808,6 +822,14 @@ class HahoViewModel(
         }
     }
 
+    fun setArabicEnabled(enabled: Boolean) {
+        val childId = _homeState.value.activeChildId
+        viewModelScope.launch {
+            repository.setArabicEnabled(childId, enabled)
+            pushChildAndHouseholdInBackground(childId)
+        }
+    }
+
     fun deleteChildProfile(childId: Long) {
         viewModelScope.launch {
             val cloudKey = repository.getChildProfileOnce(childId)?.cloudKey
@@ -1098,7 +1120,7 @@ class HahoViewModel(
             val fase = CurriculumRepository.kelasToFase(kelas)
             val paiApproved = _homeState.value.paiParentApproved
             val currentSubj = _homeState.value.activeSubject
-            val subject = if (currentSubj.isAvailableIn(fase, paiApproved)) {
+            val subject = if (currentSubj.isAvailableIn(fase, paiApproved, _homeState.value.arabicEnabled)) {
                 currentSubj
             } else {
                 SubjectKey.MATEMATIKA
@@ -1234,12 +1256,12 @@ class HahoViewModel(
             _homeState.update { it.copy(screen = AppScreen.PRACTICE) }
             val isEnglish = subject == SubjectKey.BINGGRIS
             if (_homeState.value.autoReadEnabled) {
-                speaker.speak(firstItem.audioText, useEnglish = isEnglish)
+                speakItem(firstItem, isEnglish)
             } else {
-                speaker.prefetch(firstItem.audioText, useEnglish = isEnglish)
+                prefetchItem(firstItem, isEnglish)
             }
             items.getOrNull(1)?.let { nextItem ->
-                speaker.prefetch(nextItem.audioText, useEnglish = isEnglish)
+                prefetchItem(nextItem, isEnglish)
             }
         }
     }
@@ -1257,7 +1279,8 @@ class HahoViewModel(
             try {
                 val allCurricula = repository.loadAllCurriculaForFase(
                     fase = state.activeFase,
-                    includePai = state.paiParentApproved
+                    includePai = state.paiParentApproved,
+                    includeArabic = state.arabicEnabled
                 )
                 val collected = mutableListOf<PracticeItem>()
                 val usedSubjects = mutableListOf<SubjectKey>()
@@ -1318,12 +1341,12 @@ class HahoViewModel(
                 _homeState.update { it.copy(screen = AppScreen.PRACTICE) }
                 val isEnglish = primarySubject == SubjectKey.BINGGRIS
                 if (_homeState.value.autoReadEnabled) {
-                    speaker.speak(firstItem.audioText, useEnglish = isEnglish)
+                    speakItem(firstItem, isEnglish)
                 } else {
-                    speaker.prefetch(firstItem.audioText, useEnglish = isEnglish)
+                    prefetchItem(firstItem, isEnglish)
                 }
                 reviewItems.getOrNull(1)?.let { nextItem ->
-                    speaker.prefetch(nextItem.audioText, useEnglish = isEnglish)
+                    prefetchItem(nextItem, isEnglish)
                 }
             } catch (e: CancellationException) {
                 throw e
@@ -1339,10 +1362,31 @@ class HahoViewModel(
         _homeState.update { it.copy(screen = AppScreen.HOME) }
     }
 
+    /** Speaks an item; an Arabic-only line (audioAr) gets an Arabic voice after the Indonesian text. */
+    private fun speakItem(item: PracticeItem, useEnglish: Boolean) {
+        val arabic = item.audioAr
+        if (!arabic.isNullOrBlank()) {
+            speaker.speakWithArabic(item.audioText, arabic)
+        } else {
+            speaker.speak(item.audioText, useEnglish = useEnglish)
+        }
+    }
+
+    private fun speakLesson(lesson: com.example.data.model.ReadingLesson, useEnglish: Boolean) {
+        val arabic = lesson.audioAr
+        if (!arabic.isNullOrBlank()) speaker.speakWithArabic(lesson.audioText, arabic)
+        else speaker.speak(lesson.audioText, useEnglish = useEnglish)
+    }
+
+    private fun prefetchItem(item: PracticeItem, useEnglish: Boolean) {
+        speaker.prefetch(item.audioText, useEnglish = useEnglish)
+        item.audioAr?.takeIf { it.isNotBlank() }?.let { speaker.prefetchArabic(it) }
+    }
+
     fun speakCurrentPrompt() {
         val state = _practiceState.value
         val item = state.currentItem ?: return
-        speaker.speak(item.audioText, useEnglish = state.subject == SubjectKey.BINGGRIS)
+        speakItem(item, state.subject == SubjectKey.BINGGRIS)
     }
 
     /** Fase A: reads a tapped answer option aloud. */
@@ -1474,12 +1518,12 @@ class HahoViewModel(
             }
             val isEnglish = state.subject == SubjectKey.BINGGRIS
             if (_homeState.value.autoReadEnabled) {
-                speaker.speak(nextItem.audioText, useEnglish = isEnglish)
+                speakItem(nextItem, isEnglish)
             } else {
-                speaker.prefetch(nextItem.audioText, useEnglish = isEnglish)
+                prefetchItem(nextItem, isEnglish)
             }
             state.items.getOrNull(nextIndex + 1)?.let { upcoming ->
-                speaker.prefetch(upcoming.audioText, useEnglish = isEnglish)
+                prefetchItem(upcoming, isEnglish)
             }
         } else {
             finishDrillSession()
@@ -1570,26 +1614,31 @@ class HahoViewModel(
             _homeState.update { it.copy(screen = AppScreen.READING) }
             val isEnglish = subject == SubjectKey.BINGGRIS
             if (_homeState.value.autoReadEnabled) {
-                speaker.speak(preparedLesson.audioText, useEnglish = isEnglish)
+                speakLesson(preparedLesson, isEnglish)
             } else {
                 speaker.prefetch(preparedLesson.audioText, useEnglish = isEnglish)
             }
             preparedLesson.questions.firstOrNull()?.let { q ->
-                speaker.prefetch(q.audioText, useEnglish = isEnglish)
+                prefetchItem(q, isEnglish)
             }
         }
     }
 
     fun speakReadingPassage() {
         val state = _readingState.value
-        val text = state.lesson?.audioText ?: return
-        speaker.speak(text, useEnglish = state.subject == SubjectKey.BINGGRIS)
+        val lesson = state.lesson ?: return
+        val arabic = lesson.audioAr
+        if (!arabic.isNullOrBlank()) {
+            speaker.speakWithArabic(lesson.audioText, arabic)
+        } else {
+            speaker.speak(lesson.audioText, useEnglish = state.subject == SubjectKey.BINGGRIS)
+        }
     }
 
     fun speakReadingQuestion() {
         val state = _readingState.value
-        val text = state.currentQuestion?.audioText ?: return
-        speaker.speak(text, useEnglish = state.subject == SubjectKey.BINGGRIS)
+        val q = state.currentQuestion ?: return
+        speakItem(q, state.subject == SubjectKey.BINGGRIS)
     }
 
     fun toggleReadingHint() {
@@ -1642,10 +1691,10 @@ class HahoViewModel(
             }
             val isEnglish = state.subject == SubjectKey.BINGGRIS
             lesson.questions.getOrNull(nextIndex)?.let { q ->
-                speaker.prefetch(q.audioText, useEnglish = isEnglish)
+                prefetchItem(q, isEnglish)
             }
             lesson.questions.getOrNull(nextIndex + 1)?.let { upcomingQ ->
-                speaker.prefetch(upcomingQ.audioText, useEnglish = isEnglish)
+                prefetchItem(upcomingQ, isEnglish)
             }
         } else {
             val topic = state.topic ?: return
@@ -2249,13 +2298,16 @@ class HahoViewModel(
         val home = _homeState.value
         refreshAvailableVoices()
         _parentState.update { it.copy(pinInput = "", pendingNewPin = "", pinError = null) }
-        _homeState.update { it.copy(screen = AppScreen.PARENT_DASHBOARD) }
+        _homeState.update {
+            it.copy(screen = AppScreen.PARENT_DASHBOARD, arabicVoiceStatus = speaker.getArabicVoiceLabel())
+        }
         refreshParentDashboardData(
             fase = home.activeFase,
             selectedKelas = home.selectedKelas,
             paiApproved = home.paiParentApproved,
             progressMap = home.progressByTopic,
-            masteryMap = home.masteryBySkill
+            masteryMap = home.masteryBySkill,
+            arabicEnabled = home.arabicEnabled
         )
     }
 
@@ -2264,11 +2316,12 @@ class HahoViewModel(
         selectedKelas: Int,
         paiApproved: Boolean,
         progressMap: Map<String, TopicProgressEntity>,
-        masteryMap: Map<String, SkillMasteryEntity>
+        masteryMap: Map<String, SkillMasteryEntity>,
+        arabicEnabled: Boolean = false
     ) {
         viewModelScope.launch {
             try {
-                val allCurricula = repository.loadAllCurriculaForFase(fase, includePai = true)
+                val allCurricula = repository.loadAllCurriculaForFase(fase, includePai = true, includeArabic = arabicEnabled)
                 val summaries = mutableListOf<CpElementSummary>()
                 val upcoming = mutableListOf<UpcomingTopicItem>()
                 val paiReviewList = mutableListOf<UpcomingTopicItem>()
@@ -2359,7 +2412,7 @@ class HahoViewModel(
         elementName: String
     ) {
         val fase = _homeState.value.activeFase
-        if (subject.isAvailableIn(fase, _homeState.value.paiParentApproved)) {
+        if (subject.isAvailableIn(fase, _homeState.value.paiParentApproved, _homeState.value.arabicEnabled)) {
             _homeState.update { it.copy(activeSubject = subject) }
             loadCurriculum(subject, fase)
         }

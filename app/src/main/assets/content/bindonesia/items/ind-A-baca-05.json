@@ -1,0 +1,137 @@
+{
+  "id": "ind-A-baca-05",
+  "cp_ref": "046/H/KR/2025:ind-A-membaca",
+  "title": "Mei dan Buku tentang Kupu-kupu",
+  "scene": "library",
+  "paragraphs": [
+    "Istirahat hari ini, Mei pergi ke perpustakaan sekolah. Buku-buku berjajar rapi di rak. Ruangan itu tenang dan sejuk.",
+    "Mei memilih buku tentang kupu-kupu. Bu Rani, penjaga perpustakaan, mencatat nama Mei.",
+    "\"Tolong jaga buku ini baik-baik, ya,\" kata Bu Rani. \"Baik, Bu. Terima kasih,\" jawab Mei.",
+    "Di rumah, Mei membaca buku itu. Ia belajar bahwa kupu-kupu berasal dari ulat. Besok ia akan menceritakannya kepada teman-teman. Mei ingin melihat kupu-kupu yang sebenarnya di kebun."
+  ],
+  "audio_text": "Mei dan Buku tentang Kupu-kupu. Istirahat hari ini, Mei pergi ke perpustakaan sekolah. Buku-buku berjajar rapi di rak. Ruangan itu tenang dan sejuk. Mei memilih buku tentang kupu-kupu. Bu Rani, penjaga perpustakaan, mencatat nama Mei. Tolong jaga buku ini baik-baik, ya, kata Bu Rani. Baik, Bu. Terima kasih, jawab Mei. Di rumah, Mei membaca buku itu. Ia belajar bahwa kupu-kupu berasal dari ulat. Besok ia akan menceritakannya kepada teman-teman. Mei ingin melihat kupu-kupu yang sebenarnya di kebun.",
+  "vocabulary": [
+    {
+      "word": "Berjajar",
+      "meaning": "Berderet berdampingan."
+    },
+    {
+      "word": "Perpustakaan",
+      "meaning": "Tempat menyimpan dan meminjam buku."
+    },
+    {
+      "word": "Menceritakan",
+      "meaning": "Memberi tahu isi cerita kepada orang lain."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ind-A-baca-05-q1",
+      "skill_id": "ind-A-baca-05-s1",
+      "cp_ref": "046/H/KR/2025:ind-A-membaca",
+      "type": "mcq",
+      "prompt": "Buku apa yang dipilih Mei?",
+      "audio_text": "Buku apa yang dipilih Mei? Pilih: Tentang ikan, Tentang kupu-kupu, Tentang pesawat, atau Tentang gajah.",
+      "options": [
+        "Tentang ikan",
+        "Tentang kupu-kupu",
+        "Tentang pesawat",
+        "Tentang gajah"
+      ],
+      "answer": "Tentang kupu-kupu",
+      "hint": "Baca kembali ceritanya.",
+      "explanation": "Mei memilih buku tentang kupu-kupu.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-A-baca-05-q2",
+      "skill_id": "ind-A-baca-05-s1",
+      "cp_ref": "046/H/KR/2025:ind-A-membaca",
+      "type": "mcq",
+      "prompt": "Siapa penjaga perpustakaan sekolah?",
+      "audio_text": "Siapa penjaga perpustakaan sekolah? Pilih: Pak Made, Ibu Mei, Bu Rani, atau Kakak Mei.",
+      "options": [
+        "Pak Made",
+        "Ibu Mei",
+        "Bu Rani",
+        "Kakak Mei"
+      ],
+      "answer": "Bu Rani",
+      "hint": "Baca kembali ceritanya.",
+      "explanation": "Bu Rani adalah penjaga perpustakaan.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-A-baca-05-q3",
+      "skill_id": "ind-A-baca-05-s1",
+      "cp_ref": "046/H/KR/2025:ind-A-membaca",
+      "type": "mcq",
+      "prompt": "Apa arti kata berjajar?",
+      "audio_text": "Apa arti kata berjajar? Pilih: Jatuh berserakan, Dibuang ke luar, Terbakar, atau Berderet berdampingan.",
+      "options": [
+        "Jatuh berserakan",
+        "Dibuang ke luar",
+        "Terbakar",
+        "Berderet berdampingan"
+      ],
+      "answer": "Berderet berdampingan",
+      "hint": "Ketuk kartu Kamus Kecil kata Berjajar.",
+      "explanation": "Berjajar berarti berderet berdampingan.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-A-baca-05-q4",
+      "skill_id": "ind-A-baca-05-s1",
+      "cp_ref": "046/H/KR/2025:ind-A-membaca",
+      "type": "mcq",
+      "prompt": "Apa yang dilakukan Mei paling akhir?",
+      "audio_text": "Apa yang dilakukan Mei paling akhir? Pilih: Membaca buku di rumah, Memilih buku, Pergi ke perpustakaan, atau Menceritakan isi buku kepada teman.",
+      "options": [
+        "Membaca buku di rumah",
+        "Memilih buku",
+        "Pergi ke perpustakaan",
+        "Menceritakan isi buku kepada teman"
+      ],
+      "answer": "Membaca buku di rumah",
+      "hint": "Lihat paragraf terakhir.",
+      "explanation": "Mei membaca buku di rumah. Menceritakan buku kepada teman baru dilakukan besok, jadi belum terjadi.",
+      "difficulty": 3
+    },
+    {
+      "id": "ind-A-baca-05-q5",
+      "skill_id": "ind-A-baca-05-s1",
+      "cp_ref": "046/H/KR/2025:ind-A-membaca",
+      "type": "mcq",
+      "prompt": "Mengapa Mei harus menjaga buku baik-baik?",
+      "audio_text": "Mengapa Mei harus menjaga buku baik-baik? Pilih: Karena buku itu milik perpustakaan, Karena buku itu milik Mei, Karena buku itu sudah rusak, atau Karena buku itu hadiah dari Bu Rani.",
+      "options": [
+        "Karena buku itu milik perpustakaan",
+        "Karena buku itu milik Mei",
+        "Karena buku itu sudah rusak",
+        "Karena buku itu hadiah dari Bu Rani"
+      ],
+      "answer": "Karena buku itu milik perpustakaan",
+      "hint": "Pikirkan siapa pemilik buku.",
+      "explanation": "Buku pinjaman harus dijaga agar bisa dibaca teman lain.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-A-baca-05-q6",
+      "skill_id": "ind-A-baca-05-s1",
+      "cp_ref": "046/H/KR/2025:ind-A-membaca",
+      "type": "mcq",
+      "prompt": "Apa yang sebaiknya dilakukan setelah meminjam buku?",
+      "audio_text": "Apa yang sebaiknya dilakukan setelah meminjam buku? Pilih: Menyimpannya selamanya, Merobek halamannya, Mengembalikannya tepat waktu, atau Menjatuhkannya.",
+      "options": [
+        "Menyimpannya selamanya",
+        "Merobek halamannya",
+        "Mengembalikannya tepat waktu",
+        "Menjatuhkannya"
+      ],
+      "answer": "Mengembalikannya tepat waktu",
+      "hint": "Pikirkan teman lain yang mau membaca.",
+      "explanation": "Buku dikembalikan agar teman lain bisa membaca juga.",
+      "difficulty": 2
+    }
+  ]
+}

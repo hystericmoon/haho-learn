@@ -1,0 +1,762 @@
+[
+  {
+    "id": "mat-B-alj-02-q1",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "mcq",
+    "options": [
+      "143",
+      "163",
+      "153",
+      "777"
+    ],
+    "prompt": "312 + ... = 465. Bilangan yang hilang adalah ...",
+    "audio_text": "312 + ... = 465. Bilangan yang hilang adalah ...",
+    "answer": "153",
+    "hint": "Bilangan hilang = jumlah dikurangi bilangan yang diketahui.",
+    "explanation": "465 - 312 = 153.",
+    "difficulty": 2,
+    "check": {
+      "expr": "465 - 312",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q2",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "input",
+    "options": [],
+    "prompt": "654 - ... = 422. Bilangan yang hilang adalah ...",
+    "audio_text": "654 - ... = 422. Bilangan yang hilang adalah ...",
+    "answer": "232",
+    "hint": "Pikirkan operasi kebalikannya: pengurangan.",
+    "explanation": "654 - 422 = 232.",
+    "difficulty": 1,
+    "check": {
+      "expr": "654 - 422",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q3",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "mcq",
+    "options": [
+      "Rp10.280",
+      "Rp4.290",
+      "Rp17.000",
+      "Rp1.700"
+    ],
+    "prompt": "Rahmat punya uang Rp5.990. Setelah membeli buku, uangnya tersisa Rp4.290. Berapa rupiah harga buku itu?",
+    "audio_text": "Rahmat punya uang Rp5.990. Setelah membeli buku, uangnya tersisa Rp4.290. Berapa rupiah harga buku itu?",
+    "answer": "Rp1.700",
+    "hint": "Tulis kalimat matematika dengan tanda tanya, lalu cari bilangan yang hilang.",
+    "explanation": "Hasilnya Rp1.700.",
+    "difficulty": 1,
+    "check": {
+      "expr": "5990 - 4290",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q4",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "input",
+    "options": [],
+    "prompt": "Pola bilangan mengecil: 101, 95, 89, 83, 77, ... Bilangan berikutnya adalah ...",
+    "audio_text": "Pola bilangan mengecil: 101, 95, 89, 83, 77, ... Bilangan berikutnya adalah ...",
+    "answer": "71",
+    "hint": "Cari selisih dua bilangan berurutan: 6.",
+    "explanation": "Pola berkurang 6. 77 - 6 = 71.",
+    "difficulty": 2,
+    "check": {
+      "expr": "77 - 6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q5",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "input",
+    "options": [],
+    "prompt": "Lengkapi pola bilangan: 175, ..., 191, 199, 207, 215.",
+    "audio_text": "Lengkapi pola bilangan: 175, ..., 191, 199, 207, 215.",
+    "answer": "183",
+    "hint": "Cari selisih tetap antara bilangan yang berdekatan.",
+    "explanation": "Selisihnya 8. Bilangan yang hilang 183.",
+    "difficulty": 1,
+    "check": {
+      "expr": "175 + 8*1",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q6",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "input",
+    "options": [],
+    "prompt": "132 + 228 - ... = 66. Bilangan yang hilang adalah ...",
+    "audio_text": "132 + 228 - ... = 66. Bilangan yang hilang adalah ...",
+    "answer": "294",
+    "hint": "Hitung dulu a + b, lalu cari pengurangnya.",
+    "explanation": "132 + 228 = 360. 360 - 66 = 294.",
+    "difficulty": 2,
+    "check": {
+      "expr": "132 + 228 - 66",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q7",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "input",
+    "options": [],
+    "prompt": "289 + 262 = 386 + ... Bilangan yang hilang adalah ...",
+    "audio_text": "289 + 262 = 386 + ... Bilangan yang hilang adalah ...",
+    "answer": "165",
+    "hint": "Kedua sisi harus sama nilainya. Hitung sisi kiri dulu.",
+    "explanation": "289 + 262 = 551. 551 - 386 = 165.",
+    "difficulty": 1,
+    "check": {
+      "expr": "289 + 262 - 386",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q8",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "input",
+    "options": [],
+    "prompt": "215 + ... = 452. Bilangan yang hilang adalah ...",
+    "audio_text": "215 + ... = 452. Bilangan yang hilang adalah ...",
+    "answer": "237",
+    "hint": "Bilangan hilang = jumlah dikurangi bilangan yang diketahui.",
+    "explanation": "452 - 215 = 237.",
+    "difficulty": 2,
+    "check": {
+      "expr": "452 - 215",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q9",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "mcq",
+    "options": [
+      "810",
+      "800",
+      "790",
+      "120"
+    ],
+    "prompt": "... - 460 = 340. Bilangan yang hilang adalah ...",
+    "audio_text": "... - 460 = 340. Bilangan yang hilang adalah ...",
+    "answer": "800",
+    "hint": "Pikirkan operasi kebalikannya: penjumlahan.",
+    "explanation": "340 + 460 = 800.",
+    "difficulty": 1,
+    "check": {
+      "expr": "340 + 460",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q10",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "mcq",
+    "options": [
+      "522",
+      "532",
+      "832",
+      "542"
+    ],
+    "prompt": "Di kebun ada pohon pepaya. Setelah Rina menanam 150 pohon lagi, jumlahnya menjadi 682. Berapa pohon semula?",
+    "audio_text": "Di kebun ada pohon pepaya. Setelah Rina menanam 150 pohon lagi, jumlahnya menjadi 682. Berapa pohon semula?",
+    "answer": "532",
+    "hint": "Tulis kalimat matematika dengan tanda tanya, lalu cari bilangan yang hilang.",
+    "explanation": "Hasilnya 532.",
+    "difficulty": 3,
+    "check": {
+      "expr": "682 - 150",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q11",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "input",
+    "options": [],
+    "prompt": "Pola bilangan membesar: 96, 103, 110, 117, 124, ... Bilangan berikutnya adalah ...",
+    "audio_text": "Pola bilangan membesar: 96, 103, 110, 117, 124, ... Bilangan berikutnya adalah ...",
+    "answer": "131",
+    "hint": "Cari selisih dua bilangan berurutan: 7.",
+    "explanation": "Pola bertambah 7. 124 + 7 = 131.",
+    "difficulty": 2,
+    "check": {
+      "expr": "124 + 7",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q12",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "input",
+    "options": [],
+    "prompt": "Lengkapi pola bilangan: 91, 116, 141, 166, ..., 216.",
+    "audio_text": "Lengkapi pola bilangan: 91, 116, 141, 166, ..., 216.",
+    "answer": "191",
+    "hint": "Cari selisih tetap antara bilangan yang berdekatan.",
+    "explanation": "Selisihnya 25. Bilangan yang hilang 191.",
+    "difficulty": 2,
+    "check": {
+      "expr": "91 + 25*4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q13",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "mcq",
+    "options": [
+      "769",
+      "309",
+      "299",
+      "319"
+    ],
+    "prompt": "240 + 299 - ... = 230. Bilangan yang hilang adalah ...",
+    "audio_text": "240 + 299 - ... = 230. Bilangan yang hilang adalah ...",
+    "answer": "309",
+    "hint": "Hitung dulu a + b, lalu cari pengurangnya.",
+    "explanation": "240 + 299 = 539. 539 - 230 = 309.",
+    "difficulty": 3,
+    "check": {
+      "expr": "240 + 299 - 230",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q14",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "input",
+    "options": [],
+    "prompt": "221 + 273 = 239 + ... Bilangan yang hilang adalah ...",
+    "audio_text": "221 + 273 = 239 + ... Bilangan yang hilang adalah ...",
+    "answer": "255",
+    "hint": "Kedua sisi harus sama nilainya. Hitung sisi kiri dulu.",
+    "explanation": "221 + 273 = 494. 494 - 239 = 255.",
+    "difficulty": 1,
+    "check": {
+      "expr": "221 + 273 - 239",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q15",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "input",
+    "options": [],
+    "prompt": "226 + ... = 510. Bilangan yang hilang adalah ...",
+    "audio_text": "226 + ... = 510. Bilangan yang hilang adalah ...",
+    "answer": "284",
+    "hint": "Bilangan hilang = jumlah dikurangi bilangan yang diketahui.",
+    "explanation": "510 - 226 = 284.",
+    "difficulty": 1,
+    "check": {
+      "expr": "510 - 226",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q16",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "mcq",
+    "options": [
+      "288",
+      "268",
+      "278",
+      "1.252"
+    ],
+    "prompt": "765 - ... = 487. Bilangan yang hilang adalah ...",
+    "audio_text": "765 - ... = 487. Bilangan yang hilang adalah ...",
+    "answer": "278",
+    "hint": "Pikirkan operasi kebalikannya: pengurangan.",
+    "explanation": "765 - 487 = 278.",
+    "difficulty": 3,
+    "check": {
+      "expr": "765 - 487",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q17",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "mcq",
+    "options": [
+      "259",
+      "1.099",
+      "239",
+      "249"
+    ],
+    "prompt": "Pak Budi memanen padi 674 kg. Sebagian dijual, sisanya 425 kg. Berapa kg padi yang dijual?",
+    "audio_text": "Pak Budi memanen padi 674 kg. Sebagian dijual, sisanya 425 kg. Berapa kg padi yang dijual?",
+    "answer": "249",
+    "hint": "Tulis kalimat matematika dengan tanda tanya, lalu cari bilangan yang hilang.",
+    "explanation": "Hasilnya 249.",
+    "difficulty": 1,
+    "check": {
+      "expr": "674 - 425",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q18",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "input",
+    "options": [],
+    "prompt": "Pola bilangan membesar: 18, 26, 34, 42, 50, ... Bilangan berikutnya adalah ...",
+    "audio_text": "Pola bilangan membesar: 18, 26, 34, 42, 50, ... Bilangan berikutnya adalah ...",
+    "answer": "58",
+    "hint": "Cari selisih dua bilangan berurutan: 8.",
+    "explanation": "Pola bertambah 8. 50 + 8 = 58.",
+    "difficulty": 3,
+    "check": {
+      "expr": "50 + 8",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q19",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "input",
+    "options": [],
+    "prompt": "Lengkapi pola bilangan: 151, 159, 167, 175, ..., 191.",
+    "audio_text": "Lengkapi pola bilangan: 151, 159, 167, 175, ..., 191.",
+    "answer": "183",
+    "hint": "Cari selisih tetap antara bilangan yang berdekatan.",
+    "explanation": "Selisihnya 8. Bilangan yang hilang 183.",
+    "difficulty": 1,
+    "check": {
+      "expr": "151 + 8*4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q20",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "mcq",
+    "options": [
+      "346",
+      "356",
+      "336",
+      "650"
+    ],
+    "prompt": "379 + 119 - ... = 152. Bilangan yang hilang adalah ...",
+    "audio_text": "379 + 119 - ... = 152. Bilangan yang hilang adalah ...",
+    "answer": "346",
+    "hint": "Hitung dulu a + b, lalu cari pengurangnya.",
+    "explanation": "379 + 119 = 498. 498 - 152 = 346.",
+    "difficulty": 2,
+    "check": {
+      "expr": "379 + 119 - 152",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q21",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "mcq",
+    "options": [
+      "928",
+      "484",
+      "284",
+      "384"
+    ],
+    "prompt": "494 + 162 = 272 + ... Bilangan yang hilang adalah ...",
+    "audio_text": "494 + 162 = 272 + ... Bilangan yang hilang adalah ...",
+    "answer": "384",
+    "hint": "Kedua sisi harus sama nilainya. Hitung sisi kiri dulu.",
+    "explanation": "494 + 162 = 656. 656 - 272 = 384.",
+    "difficulty": 3,
+    "check": {
+      "expr": "494 + 162 - 272",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q22",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "input",
+    "options": [],
+    "prompt": "... + 488 = 726. Bilangan yang hilang adalah ...",
+    "audio_text": "... + 488 = 726. Bilangan yang hilang adalah ...",
+    "answer": "238",
+    "hint": "Bilangan hilang = jumlah dikurangi bilangan yang diketahui.",
+    "explanation": "726 - 488 = 238.",
+    "difficulty": 1,
+    "check": {
+      "expr": "726 - 488",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q23",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "input",
+    "options": [],
+    "prompt": "... - 240 = 600. Bilangan yang hilang adalah ...",
+    "audio_text": "... - 240 = 600. Bilangan yang hilang adalah ...",
+    "answer": "840",
+    "hint": "Pikirkan operasi kebalikannya: penjumlahan.",
+    "explanation": "600 + 240 = 840.",
+    "difficulty": 1,
+    "check": {
+      "expr": "600 + 240",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q24",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "mcq",
+    "options": [
+      "242",
+      "222",
+      "232",
+      "830"
+    ],
+    "prompt": "Di kebun ada pohon pepaya. Setelah Tika menanam 299 pohon lagi, jumlahnya menjadi 531. Berapa pohon semula?",
+    "audio_text": "Di kebun ada pohon pepaya. Setelah Tika menanam 299 pohon lagi, jumlahnya menjadi 531. Berapa pohon semula?",
+    "answer": "232",
+    "hint": "Tulis kalimat matematika dengan tanda tanya, lalu cari bilangan yang hilang.",
+    "explanation": "Hasilnya 232.",
+    "difficulty": 2,
+    "check": {
+      "expr": "531 - 299",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q25",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "input",
+    "options": [],
+    "prompt": "Pola bilangan membesar: 93, 96, 99, 102, 105, ... Bilangan berikutnya adalah ...",
+    "audio_text": "Pola bilangan membesar: 93, 96, 99, 102, 105, ... Bilangan berikutnya adalah ...",
+    "answer": "108",
+    "hint": "Cari selisih dua bilangan berurutan: 3.",
+    "explanation": "Pola bertambah 3. 105 + 3 = 108.",
+    "difficulty": 1,
+    "check": {
+      "expr": "105 + 3",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q26",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "mcq",
+    "options": [
+      "23",
+      "29",
+      "24",
+      "17"
+    ],
+    "prompt": "Lengkapi pola bilangan: 17, ..., 29, 35, 41, 47.",
+    "audio_text": "Lengkapi pola bilangan: 17, ..., 29, 35, 41, 47.",
+    "answer": "23",
+    "hint": "Cari selisih tetap antara bilangan yang berdekatan.",
+    "explanation": "Selisihnya 6. Bilangan yang hilang 23.",
+    "difficulty": 2,
+    "check": {
+      "expr": "17 + 6*1",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q27",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "mcq",
+    "options": [
+      "294",
+      "304",
+      "672",
+      "314"
+    ],
+    "prompt": "289 + 199 - ... = 184. Bilangan yang hilang adalah ...",
+    "audio_text": "289 + 199 - ... = 184. Bilangan yang hilang adalah ...",
+    "answer": "304",
+    "hint": "Hitung dulu a + b, lalu cari pengurangnya.",
+    "explanation": "289 + 199 = 488. 488 - 184 = 304.",
+    "difficulty": 1,
+    "check": {
+      "expr": "289 + 199 - 184",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q28",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "mcq",
+    "options": [
+      "159",
+      "625",
+      "359",
+      "259"
+    ],
+    "prompt": "248 + 194 = 183 + ... Bilangan yang hilang adalah ...",
+    "audio_text": "248 + 194 = 183 + ... Bilangan yang hilang adalah ...",
+    "answer": "259",
+    "hint": "Kedua sisi harus sama nilainya. Hitung sisi kiri dulu.",
+    "explanation": "248 + 194 = 442. 442 - 183 = 259.",
+    "difficulty": 2,
+    "check": {
+      "expr": "248 + 194 - 183",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q29",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "input",
+    "options": [],
+    "prompt": "... + 345 = 625. Bilangan yang hilang adalah ...",
+    "audio_text": "... + 345 = 625. Bilangan yang hilang adalah ...",
+    "answer": "280",
+    "hint": "Bilangan hilang = jumlah dikurangi bilangan yang diketahui.",
+    "explanation": "625 - 345 = 280.",
+    "difficulty": 2,
+    "check": {
+      "expr": "625 - 345",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q30",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "input",
+    "options": [],
+    "prompt": "... - 467 = 38. Bilangan yang hilang adalah ...",
+    "audio_text": "... - 467 = 38. Bilangan yang hilang adalah ...",
+    "answer": "505",
+    "hint": "Pikirkan operasi kebalikannya: penjumlahan.",
+    "explanation": "38 + 467 = 505.",
+    "difficulty": 2,
+    "check": {
+      "expr": "38 + 467",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q31",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "mcq",
+    "options": [
+      "262",
+      "658",
+      "252",
+      "272"
+    ],
+    "prompt": "Di kebun ada pohon pepaya. Setelah Salma menanam 198 pohon lagi, jumlahnya menjadi 460. Berapa pohon semula?",
+    "audio_text": "Di kebun ada pohon pepaya. Setelah Salma menanam 198 pohon lagi, jumlahnya menjadi 460. Berapa pohon semula?",
+    "answer": "262",
+    "hint": "Tulis kalimat matematika dengan tanda tanya, lalu cari bilangan yang hilang.",
+    "explanation": "Hasilnya 262.",
+    "difficulty": 2,
+    "check": {
+      "expr": "460 - 198",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q32",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "input",
+    "options": [],
+    "prompt": "Pola bilangan membesar: 109, 116, 123, 130, 137, ... Bilangan berikutnya adalah ...",
+    "audio_text": "Pola bilangan membesar: 109, 116, 123, 130, 137, ... Bilangan berikutnya adalah ...",
+    "answer": "144",
+    "hint": "Cari selisih dua bilangan berurutan: 7.",
+    "explanation": "Pola bertambah 7. 137 + 7 = 144.",
+    "difficulty": 3,
+    "check": {
+      "expr": "137 + 7",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q33",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "mcq",
+    "options": [
+      "221",
+      "212",
+      "220",
+      "228"
+    ],
+    "prompt": "Lengkapi pola bilangan: 188, 196, 204, 212, ..., 228.",
+    "audio_text": "Lengkapi pola bilangan: 188, 196, 204, 212, ..., 228.",
+    "answer": "220",
+    "hint": "Cari selisih tetap antara bilangan yang berdekatan.",
+    "explanation": "Selisihnya 8. Bilangan yang hilang 220.",
+    "difficulty": 1,
+    "check": {
+      "expr": "188 + 8*4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q34",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "input",
+    "options": [],
+    "prompt": "226 + 183 - ... = 294. Bilangan yang hilang adalah ...",
+    "audio_text": "226 + 183 - ... = 294. Bilangan yang hilang adalah ...",
+    "answer": "115",
+    "hint": "Hitung dulu a + b, lalu cari pengurangnya.",
+    "explanation": "226 + 183 = 409. 409 - 294 = 115.",
+    "difficulty": 1,
+    "check": {
+      "expr": "226 + 183 - 294",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q35",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "input",
+    "options": [],
+    "prompt": "265 + 206 = 172 + ... Bilangan yang hilang adalah ...",
+    "audio_text": "265 + 206 = 172 + ... Bilangan yang hilang adalah ...",
+    "answer": "299",
+    "hint": "Kedua sisi harus sama nilainya. Hitung sisi kiri dulu.",
+    "explanation": "265 + 206 = 471. 471 - 172 = 299.",
+    "difficulty": 2,
+    "check": {
+      "expr": "265 + 206 - 172",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q36",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "input",
+    "options": [],
+    "prompt": "... + 443 = 733. Bilangan yang hilang adalah ...",
+    "audio_text": "... + 443 = 733. Bilangan yang hilang adalah ...",
+    "answer": "290",
+    "hint": "Bilangan hilang = jumlah dikurangi bilangan yang diketahui.",
+    "explanation": "733 - 443 = 290.",
+    "difficulty": 2,
+    "check": {
+      "expr": "733 - 443",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q37",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "input",
+    "options": [],
+    "prompt": "... - 327 = 255. Bilangan yang hilang adalah ...",
+    "audio_text": "... - 327 = 255. Bilangan yang hilang adalah ...",
+    "answer": "582",
+    "hint": "Pikirkan operasi kebalikannya: penjumlahan.",
+    "explanation": "255 + 327 = 582.",
+    "difficulty": 1,
+    "check": {
+      "expr": "255 + 327",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q38",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "input",
+    "options": [],
+    "prompt": "Di kebun ada pohon pepaya. Setelah Budi menanam 300 pohon lagi, jumlahnya menjadi 312. Berapa pohon semula?",
+    "audio_text": "Di kebun ada pohon pepaya. Setelah Budi menanam 300 pohon lagi, jumlahnya menjadi 312. Berapa pohon semula?",
+    "answer": "12",
+    "hint": "Tulis kalimat matematika dengan tanda tanya, lalu cari bilangan yang hilang.",
+    "explanation": "Hasilnya 12.",
+    "difficulty": 3,
+    "check": {
+      "expr": "312 - 300",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q39",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "input",
+    "options": [],
+    "prompt": "Pola bilangan mengecil: 66, 60, 54, 48, 42, ... Bilangan berikutnya adalah ...",
+    "audio_text": "Pola bilangan mengecil: 66, 60, 54, 48, 42, ... Bilangan berikutnya adalah ...",
+    "answer": "36",
+    "hint": "Cari selisih dua bilangan berurutan: 6.",
+    "explanation": "Pola berkurang 6. 42 - 6 = 36.",
+    "difficulty": 3,
+    "check": {
+      "expr": "42 - 6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-02-q40",
+    "skill_id": "mat-B-alj-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "mcq",
+    "options": [
+      "211",
+      "186",
+      "212",
+      "236"
+    ],
+    "prompt": "Lengkapi pola bilangan: 111, 136, 161, 186, ..., 236.",
+    "audio_text": "Lengkapi pola bilangan: 111, 136, 161, 186, ..., 236.",
+    "answer": "211",
+    "hint": "Cari selisih tetap antara bilangan yang berdekatan.",
+    "explanation": "Selisihnya 25. Bilangan yang hilang 211.",
+    "difficulty": 2,
+    "check": {
+      "expr": "111 + 25*4",
+      "fmt": "int"
+    }
+  }
+]

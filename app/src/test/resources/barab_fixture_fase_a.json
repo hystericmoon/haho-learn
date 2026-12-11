@@ -1,0 +1,10 @@
+{
+  "subject": "barab", "fase": "A",
+  "source": {"cp": "KMA 1/2026", "book": "Buku fixture"},
+  "elements": [{
+    "id": "arb-fx", "name": "Fixture", "cp_text": "x",
+    "topics": [{"id": "arb-fx-01", "title": "Kata benda", "kelas": 1, "order": 1,
+      "skills": [{"id": "arb-fx-s1", "desc": "d", "activity_type": "drill"}],
+      "items_file": "items/arb-fx-01.json"}]
+  }]
+}

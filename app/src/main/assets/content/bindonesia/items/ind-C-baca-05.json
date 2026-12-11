@@ -1,0 +1,139 @@
+{
+  "id": "ind-C-baca-05",
+  "cp_ref": "046/H/KR/2025:ind-C-membaca",
+  "title": "Bagaimana Hujan Terjadi?",
+  "scene": "yard",
+  "paragraphs": [
+    "Hujan yang turun di halaman sekolah kita adalah bagian dari peristiwa alam yang disebut daur air. Daur air berlangsung terus-menerus dan tidak pernah berhenti selama matahari masih bersinar. Walaupun tampak berbeda-beda, air yang kita minum, air hujan, dan air laut sebenarnya berasal dari sumber yang sama dan terus berpindah tempat.",
+    "Prosesnya dimulai ketika panas matahari memanaskan air di laut, sungai, danau, dan sawah. Karena dipanaskan, sebagian air berubah menjadi uap air. Peristiwa ini disebut penguapan. Uap air itu sangat ringan sehingga naik ke udara.",
+    "Semakin tinggi, udara semakin dingin. Uap air yang naik akan mendingin lalu berubah kembali menjadi titik-titik air yang sangat kecil. Peristiwa ini disebut pengembunan. Jutaan titik air yang berkumpul di langit tampak sebagai awan.",
+    "Angin kemudian menggerakkan awan ke berbagai tempat. Di dalam awan, titik-titik air saling bergabung dan menjadi semakin besar. Ketika titik air itu terlalu berat untuk melayang, ia jatuh ke bumi sebagai hujan. Akibatnya, daratan dan lautan kembali mendapat air. Hujan dapat turun ringan sebagai gerimis atau deras, bergantung pada banyaknya titik air di dalam awan.",
+    "Setelah jatuh, sebagian air hujan mengalir lewat sungai menuju laut. Sebagian lagi meresap ke dalam tanah dan menjadi air tanah yang dimanfaatkan oleh akar tumbuhan dan sumur warga. Air yang sudah sampai di laut akan menguap lagi, dan daur air pun terulang dari awal.",
+    "Karena air selalu berputar, jumlah air di bumi sebenarnya tetap. Namun, air bersih yang aman diminum jumlahnya terbatas. Oleh sebab itu, kita perlu menghemat air, menjaga kebersihan sungai, dan merawat hutan agar tanah mampu menyimpan air hujan."
+  ],
+  "audio_text": "Bagaimana Hujan Terjadi? Hujan yang turun di halaman sekolah kita adalah bagian dari peristiwa alam yang disebut daur air. Daur air berlangsung terus-menerus dan tidak pernah berhenti selama matahari masih bersinar. Walaupun tampak berbeda-beda, air yang kita minum, air hujan, dan air laut sebenarnya berasal dari sumber yang sama dan terus berpindah tempat. Prosesnya dimulai ketika panas matahari memanaskan air di laut, sungai, danau, dan sawah. Karena dipanaskan, sebagian air berubah menjadi uap air. Peristiwa ini disebut penguapan. Uap air itu sangat ringan sehingga naik ke udara. Semakin tinggi, udara semakin dingin. Uap air yang naik akan mendingin lalu berubah kembali menjadi titik-titik air yang sangat kecil. Peristiwa ini disebut pengembunan. Jutaan titik air yang berkumpul di langit tampak sebagai awan. Angin kemudian menggerakkan awan ke berbagai tempat. Di dalam awan, titik-titik air saling bergabung dan menjadi semakin besar. Ketika titik air itu terlalu berat untuk melayang, ia jatuh ke bumi sebagai hujan. Akibatnya, daratan dan lautan kembali mendapat air. Hujan dapat turun ringan sebagai gerimis atau deras, bergantung pada banyaknya titik air di dalam awan. Setelah jatuh, sebagian air hujan mengalir lewat sungai menuju laut. Sebagian lagi meresap ke dalam tanah dan menjadi air tanah yang dimanfaatkan oleh akar tumbuhan dan sumur warga. Air yang sudah sampai di laut akan menguap lagi, dan daur air pun terulang dari awal. Karena air selalu berputar, jumlah air di bumi sebenarnya tetap. Namun, air bersih yang aman diminum jumlahnya terbatas. Oleh sebab itu, kita perlu menghemat air, menjaga kebersihan sungai, dan merawat hutan agar tanah mampu menyimpan air hujan.",
+  "vocabulary": [
+    {
+      "word": "Penguapan",
+      "meaning": "Peristiwa berubahnya air menjadi uap karena dipanaskan."
+    },
+    {
+      "word": "Pengembunan",
+      "meaning": "Peristiwa berubahnya uap air menjadi titik air karena mendingin."
+    },
+    {
+      "word": "Meresap",
+      "meaning": "Masuk perlahan ke dalam tanah."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ind-C-baca-05-q1",
+      "skill_id": "ind-C-baca-05-s1",
+      "cp_ref": "046/H/KR/2025:ind-C-membaca",
+      "type": "mcq",
+      "prompt": "Apa yang menyebabkan air laut dan sungai berubah menjadi uap air?",
+      "audio_text": "Apa yang menyebabkan air laut dan sungai berubah menjadi uap air?",
+      "options": [
+        "Panas matahari",
+        "Tiupan angin",
+        "Dinginnya udara",
+        "Jatuhnya hujan"
+      ],
+      "answer": "Panas matahari",
+      "hint": "Baca paragraf kedua.",
+      "explanation": "Panas matahari memanaskan air sehingga terjadi penguapan.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-C-baca-05-q2",
+      "skill_id": "ind-C-baca-05-s1",
+      "cp_ref": "046/H/KR/2025:ind-C-membaca",
+      "type": "mcq",
+      "prompt": "Apa arti kata \"pengembunan\" dalam teks?",
+      "audio_text": "Apa arti kata pengembunan dalam teks?",
+      "options": [
+        "Air berubah menjadi uap",
+        "Uap air mendingin menjadi titik air",
+        "Air meresap ke tanah",
+        "Awan didorong angin"
+      ],
+      "answer": "Uap air mendingin menjadi titik air",
+      "hint": "Baca penjelasan setelah kata itu pada paragraf ketiga.",
+      "explanation": "Pengembunan adalah berubahnya uap air menjadi titik air karena dingin.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-C-baca-05-q3",
+      "skill_id": "ind-C-baca-05-s1",
+      "cp_ref": "046/H/KR/2025:ind-C-membaca",
+      "type": "mcq",
+      "prompt": "Urutan terjadinya hujan yang benar adalah ...",
+      "audio_text": "Urutan terjadinya hujan yang benar adalah titik-titik",
+      "options": [
+        "Pengembunan, penguapan, hujan, awan",
+        "Awan, penguapan, hujan, pengembunan",
+        "Penguapan, pengembunan, pembentukan awan, hujan",
+        "Hujan, awan, penguapan, pengembunan"
+      ],
+      "answer": "Penguapan, pengembunan, pembentukan awan, hujan",
+      "hint": "Ikuti urutan paragraf dua sampai empat.",
+      "explanation": "Air menguap, uap mengembun menjadi awan, lalu jatuh sebagai hujan.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-C-baca-05-q4",
+      "skill_id": "ind-C-baca-05-s1",
+      "cp_ref": "046/H/KR/2025:ind-C-membaca",
+      "type": "mcq",
+      "prompt": "Jika matahari tidak memanaskan air di bumi, yang akan terjadi adalah ...",
+      "audio_text": "Jika matahari tidak memanaskan air di bumi, yang akan terjadi adalah titik-titik",
+      "options": [
+        "Hujan turun lebih deras",
+        "Air laut menjadi tawar",
+        "Angin berhenti selamanya",
+        "Penguapan berkurang dan awan sulit terbentuk"
+      ],
+      "answer": "Penguapan berkurang dan awan sulit terbentuk",
+      "hint": "Ingat apa yang memulai daur air.",
+      "explanation": "Daur air dimulai dari panas matahari. Tanpa panas itu, penguapan berkurang.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-C-baca-05-q5",
+      "skill_id": "ind-C-baca-05-s1",
+      "cp_ref": "046/H/KR/2025:ind-C-membaca",
+      "type": "mcq",
+      "prompt": "Ringkasan terbaik teks ini adalah ...",
+      "audio_text": "Ringkasan terbaik teks ini adalah titik-titik",
+      "options": [
+        "Hujan terjadi lewat daur air: air menguap, mengembun menjadi awan, jatuh, lalu menguap lagi",
+        "Hujan hanya turun di musim hujan dan menyebabkan banjir",
+        "Awan berasal dari asap yang naik dari sawah",
+        "Air sungai selalu mengalir ke gunung"
+      ],
+      "answer": "Hujan terjadi lewat daur air: air menguap, mengembun menjadi awan, jatuh, lalu menguap lagi",
+      "hint": "Ringkasan memuat inti seluruh teks, bukan satu bagian saja.",
+      "explanation": "Ringkasan yang baik mencakup tahapan utama daur air dengan kalimat singkat.",
+      "difficulty": 3
+    },
+    {
+      "id": "ind-C-baca-05-q6",
+      "skill_id": "ind-C-baca-05-s1",
+      "cp_ref": "046/H/KR/2025:ind-C-membaca",
+      "type": "mcq",
+      "prompt": "Sikap yang paling sesuai dengan pesan akhir teks adalah ...",
+      "audio_text": "Sikap yang paling sesuai dengan pesan akhir teks adalah titik-titik",
+      "options": [
+        "Membiarkan keran terus mengalir",
+        "Menghemat air dan menjaga hutan serta sungai",
+        "Menebang hutan agar hujan lebih sering",
+        "Membuang sampah ke sungai"
+      ],
+      "answer": "Menghemat air dan menjaga hutan serta sungai",
+      "hint": "Baca paragraf terakhir.",
+      "explanation": "Air bersih terbatas sehingga perlu dihemat dan dijaga sumbernya.",
+      "difficulty": 2
+    }
+  ]
+}

@@ -1,0 +1,1119 @@
+[
+  {
+    "id": "mat-C-data-02-q1",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Diagram batang menunjukkan kegiatan kesukaan murid kelas 6. Berapa murid yang memilih menggambar?",
+    "audio_text": "Diagram batang menunjukkan kegiatan kesukaan murid kelas 6. Berapa murid yang memilih menggambar?",
+    "options": [
+      "3",
+      "5",
+      "6",
+      "11"
+    ],
+    "answer": "5",
+    "hint": "Lihat tinggi batang untuk pilihan itu.",
+    "explanation": "Batang Menggambar menunjukkan 5 murid.",
+    "difficulty": 1,
+    "check": {
+      "expr": "5",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Menggambar",
+        "Membaca",
+        "Berkebun",
+        "Menari"
+      ],
+      "counts": [
+        5,
+        3,
+        6,
+        11
+      ]
+    }
+  },
+  {
+    "id": "mat-C-data-02-q2",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "input",
+    "prompt": "Diagram batang menunjukkan kegiatan kesukaan murid kelas 6. Berapa murid yang memilih menari?",
+    "audio_text": "Diagram batang menunjukkan kegiatan kesukaan murid kelas 6. Berapa murid yang memilih menari?",
+    "options": [],
+    "answer": "5",
+    "hint": "Lihat tinggi batang untuk pilihan itu.",
+    "explanation": "Batang Menari menunjukkan 5 murid.",
+    "difficulty": 1,
+    "check": {
+      "expr": "5",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Membaca",
+        "Berkebun",
+        "Menari",
+        "Menggambar"
+      ],
+      "counts": [
+        3,
+        13,
+        5,
+        15
+      ]
+    }
+  },
+  {
+    "id": "mat-C-data-02-q3",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "input",
+    "prompt": "Diagram batang menunjukkan hewan peliharaan murid kelas 6. Berapa murid yang memilih kambing?",
+    "audio_text": "Diagram batang menunjukkan hewan peliharaan murid kelas 6. Berapa murid yang memilih kambing?",
+    "options": [],
+    "answer": "20",
+    "hint": "Lihat tinggi batang untuk pilihan itu.",
+    "explanation": "Batang Kambing menunjukkan 20 murid.",
+    "difficulty": 1,
+    "check": {
+      "expr": "20",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Kelinci",
+        "Ayam",
+        "Kambing",
+        "Burung"
+      ],
+      "counts": [
+        6,
+        18,
+        20,
+        8
+      ]
+    }
+  },
+  {
+    "id": "mat-C-data-02-q4",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "input",
+    "prompt": "Diagram batang menunjukkan kegiatan kesukaan murid kelas 6. Banyak murid pada pilihan tersedikit adalah ...",
+    "audio_text": "Diagram batang menunjukkan kegiatan kesukaan murid kelas 6. Banyak murid pada pilihan tersedikit adalah berapa",
+    "options": [],
+    "answer": "5",
+    "hint": "Cari batang yang paling pendek.",
+    "explanation": "Nilai terkecil adalah 5.",
+    "difficulty": 1,
+    "check": {
+      "expr": "min([5,18,19,6])",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Berkebun",
+        "Membaca",
+        "Menggambar",
+        "Menari"
+      ],
+      "counts": [
+        5,
+        18,
+        19,
+        6
+      ]
+    }
+  },
+  {
+    "id": "mat-C-data-02-q5",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Diagram batang menunjukkan jajanan kesukaan murid kelas 6. Banyak murid pada pilihan tersedikit adalah ...",
+    "audio_text": "Diagram batang menunjukkan jajanan kesukaan murid kelas 6. Banyak murid pada pilihan tersedikit adalah berapa",
+    "options": [
+      "52",
+      "5",
+      "16",
+      "20"
+    ],
+    "answer": "5",
+    "hint": "Cari batang yang paling pendek.",
+    "explanation": "Nilai terkecil adalah 5.",
+    "difficulty": 1,
+    "check": {
+      "expr": "min([16,11,20,5])",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Gorengan",
+        "Pempek",
+        "Es buah",
+        "Siomay"
+      ],
+      "counts": [
+        16,
+        11,
+        20,
+        5
+      ]
+    }
+  },
+  {
+    "id": "mat-C-data-02-q6",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Diagram batang menunjukkan hewan peliharaan murid kelas 6. Banyak murid pada pilihan tersedikit adalah ...",
+    "audio_text": "Diagram batang menunjukkan hewan peliharaan murid kelas 6. Banyak murid pada pilihan tersedikit adalah berapa",
+    "options": [
+      "8",
+      "9",
+      "7",
+      "43"
+    ],
+    "answer": "7",
+    "hint": "Cari batang yang paling pendek.",
+    "explanation": "Nilai terkecil adalah 7.",
+    "difficulty": 1,
+    "check": {
+      "expr": "min([7,9,19,8])",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Burung",
+        "Kucing",
+        "Kambing",
+        "Kelinci"
+      ],
+      "counts": [
+        7,
+        9,
+        19,
+        8
+      ]
+    }
+  },
+  {
+    "id": "mat-C-data-02-q7",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Diagram batang menunjukkan hewan peliharaan murid kelas 6. Berapa jumlah seluruh murid yang disurvei?",
+    "audio_text": "Diagram batang menunjukkan hewan peliharaan murid kelas 6. Berapa jumlah seluruh murid yang disurvei?",
+    "options": [
+      "35",
+      "50",
+      "68",
+      "40"
+    ],
+    "answer": "40",
+    "hint": "Jumlahkan semua batang.",
+    "explanation": "6 + 17 + 5 + 12 = 40.",
+    "difficulty": 1,
+    "check": {
+      "expr": "sum([6,17,5,12])",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Kelinci",
+        "Ayam",
+        "Kambing",
+        "Kucing"
+      ],
+      "counts": [
+        6,
+        17,
+        5,
+        12
+      ]
+    }
+  },
+  {
+    "id": "mat-C-data-02-q8",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Diagram batang menunjukkan kegiatan kesukaan murid kelas 6. Berapa jumlah seluruh murid yang disurvei?",
+    "audio_text": "Diagram batang menunjukkan kegiatan kesukaan murid kelas 6. Berapa jumlah seluruh murid yang disurvei?",
+    "options": [
+      "42",
+      "32",
+      "31",
+      "56"
+    ],
+    "answer": "32",
+    "hint": "Jumlahkan semua batang.",
+    "explanation": "7 + 6 + 5 + 14 = 32.",
+    "difficulty": 1,
+    "check": {
+      "expr": "sum([7,6,5,14])",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Menari",
+        "Berkebun",
+        "Bermain musik",
+        "Menggambar"
+      ],
+      "counts": [
+        7,
+        6,
+        5,
+        14
+      ]
+    }
+  },
+  {
+    "id": "mat-C-data-02-q9",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Tabel hasil survei buah kesukaan murid: Mangga 35 orang, Salak 8 orang, Apel 24 orang. Berapa jumlah murid yang disurvei?",
+    "audio_text": "Tabel hasil survei buah kesukaan murid: Mangga 35 orang, Salak 8 orang, Apel 24 orang. Berapa jumlah murid yang disurvei?",
+    "options": [
+      "35",
+      "67",
+      "59",
+      "77"
+    ],
+    "answer": "67",
+    "hint": "Jumlahkan semua angka di tabel.",
+    "explanation": "35 + 8 + 24 = 67.",
+    "difficulty": 1,
+    "check": {
+      "expr": "sum([35,8,24])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-data-02-q10",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Tabel hasil survei hewan peliharaan murid: Kelinci 37 orang, Kucing 7 orang, Burung 27 orang. Berapa jumlah murid yang disurvei?",
+    "audio_text": "Tabel hasil survei hewan peliharaan murid: Kelinci 37 orang, Kucing 7 orang, Burung 27 orang. Berapa jumlah murid yang disurvei?",
+    "options": [
+      "71",
+      "81",
+      "37",
+      "72"
+    ],
+    "answer": "71",
+    "hint": "Jumlahkan semua angka di tabel.",
+    "explanation": "37 + 7 + 27 = 71.",
+    "difficulty": 1,
+    "check": {
+      "expr": "sum([37,7,27])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-data-02-q11",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Tabel hasil survei olahraga kesukaan murid: Bulu tangkis 21 orang, Basket 23 orang, Voli 35 orang. Berapa jumlah murid yang disurvei?",
+    "audio_text": "Tabel hasil survei olahraga kesukaan murid: Bulu tangkis 21 orang, Basket 23 orang, Voli 35 orang. Berapa jumlah murid yang disurvei?",
+    "options": [
+      "89",
+      "79",
+      "35",
+      "80"
+    ],
+    "answer": "79",
+    "hint": "Jumlahkan semua angka di tabel.",
+    "explanation": "21 + 23 + 35 = 79.",
+    "difficulty": 1,
+    "check": {
+      "expr": "sum([21,23,35])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-data-02-q12",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Tabel hasil survei kegiatan kesukaan murid: Bermain musik 24 orang, Berkebun 21 orang, Menari 30 orang. Berapa selisih peminat bermain musik dan berkebun?",
+    "audio_text": "Tabel hasil survei kegiatan kesukaan murid: Bermain musik 24 orang, Berkebun 21 orang, Menari 30 orang. Berapa selisih peminat bermain musik dan berkebun?",
+    "options": [
+      "3",
+      "45",
+      "6",
+      "13"
+    ],
+    "answer": "3",
+    "hint": "Kurangi yang besar dengan yang kecil.",
+    "explanation": "Selisihnya 3.",
+    "difficulty": 1,
+    "check": {
+      "expr": "max(24,21)-min(24,21)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-data-02-q13",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Tabel hasil survei kegiatan kesukaan murid: Membaca 43 orang, Menggambar 32 orang, Menari 26 orang. Berapa selisih peminat membaca dan menggambar?",
+    "audio_text": "Tabel hasil survei kegiatan kesukaan murid: Membaca 43 orang, Menggambar 32 orang, Menari 26 orang. Berapa selisih peminat membaca dan menggambar?",
+    "options": [
+      "75",
+      "11",
+      "12",
+      "21"
+    ],
+    "answer": "11",
+    "hint": "Kurangi yang besar dengan yang kecil.",
+    "explanation": "Selisihnya 11.",
+    "difficulty": 1,
+    "check": {
+      "expr": "max(43,32)-min(43,32)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-data-02-q14",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Tabel hasil survei kegiatan kesukaan murid: Berkebun 21 orang, Membaca 37 orang, Menari 35 orang. Berapa selisih peminat berkebun dan membaca?",
+    "audio_text": "Tabel hasil survei kegiatan kesukaan murid: Berkebun 21 orang, Membaca 37 orang, Menari 35 orang. Berapa selisih peminat berkebun dan membaca?",
+    "options": [
+      "58",
+      "26",
+      "17",
+      "16"
+    ],
+    "answer": "16",
+    "hint": "Kurangi yang besar dengan yang kecil.",
+    "explanation": "Selisihnya 16.",
+    "difficulty": 1,
+    "check": {
+      "expr": "max(21,37)-min(21,37)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-data-02-q15",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Tabel hasil survei olahraga kesukaan murid: Bulu tangkis 39 orang, Voli 22 orang, Sepak bola 27 orang. Berapa selisih peminat bulu tangkis dan voli?",
+    "audio_text": "Tabel hasil survei olahraga kesukaan murid: Bulu tangkis 39 orang, Voli 22 orang, Sepak bola 27 orang. Berapa selisih peminat bulu tangkis dan voli?",
+    "options": [
+      "17",
+      "12",
+      "18",
+      "27"
+    ],
+    "answer": "17",
+    "hint": "Kurangi yang besar dengan yang kecil.",
+    "explanation": "Selisihnya 17.",
+    "difficulty": 1,
+    "check": {
+      "expr": "max(39,22)-min(39,22)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-data-02-q16",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Diagram batang menunjukkan jajanan kesukaan murid kelas 6. Selisih antara pilihan terbanyak dan tersedikit adalah ...",
+    "audio_text": "Diagram batang menunjukkan jajanan kesukaan murid kelas 6. Selisih antara pilihan terbanyak dan tersedikit adalah berapa",
+    "options": [
+      "13",
+      "3",
+      "18",
+      "7"
+    ],
+    "answer": "7",
+    "hint": "Kurangkan batang tertinggi dengan batang terpendek.",
+    "explanation": "10 − 3 = 7.",
+    "difficulty": 2,
+    "check": {
+      "expr": "max([8,10,3,7])-min([8,10,3,7])",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Gorengan",
+        "Siomay",
+        "Bakso",
+        "Pempek"
+      ],
+      "counts": [
+        8,
+        10,
+        3,
+        7
+      ]
+    }
+  },
+  {
+    "id": "mat-C-data-02-q17",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "input",
+    "prompt": "Diagram batang menunjukkan kegiatan kesukaan murid kelas 6. Selisih antara pilihan terbanyak dan tersedikit adalah ...",
+    "audio_text": "Diagram batang menunjukkan kegiatan kesukaan murid kelas 6. Selisih antara pilihan terbanyak dan tersedikit adalah berapa",
+    "options": [],
+    "answer": "5",
+    "hint": "Kurangkan batang tertinggi dengan batang terpendek.",
+    "explanation": "17 − 12 = 5.",
+    "difficulty": 2,
+    "check": {
+      "expr": "max([16,12,15,17])-min([16,12,15,17])",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Menari",
+        "Berkebun",
+        "Membaca",
+        "Bermain musik"
+      ],
+      "counts": [
+        16,
+        12,
+        15,
+        17
+      ]
+    }
+  },
+  {
+    "id": "mat-C-data-02-q18",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "input",
+    "prompt": "Diagram batang menunjukkan buah kesukaan murid kelas 6. Selisih antara pilihan terbanyak dan tersedikit adalah ...",
+    "audio_text": "Diagram batang menunjukkan buah kesukaan murid kelas 6. Selisih antara pilihan terbanyak dan tersedikit adalah berapa",
+    "options": [],
+    "answer": "11",
+    "hint": "Kurangkan batang tertinggi dengan batang terpendek.",
+    "explanation": "15 − 4 = 11.",
+    "difficulty": 2,
+    "check": {
+      "expr": "max([12,8,15,4])-min([12,8,15,4])",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Salak",
+        "Jeruk",
+        "Mangga",
+        "Pisang"
+      ],
+      "counts": [
+        12,
+        8,
+        15,
+        4
+      ]
+    }
+  },
+  {
+    "id": "mat-C-data-02-q19",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Diagram batang menunjukkan kegiatan kesukaan murid kelas 6. Rata-rata murid tiap pilihan adalah ...",
+    "audio_text": "Diagram batang menunjukkan kegiatan kesukaan murid kelas 6. Rata-rata murid tiap pilihan adalah berapa",
+    "options": [
+      "17",
+      "11",
+      "8",
+      "44"
+    ],
+    "answer": "11",
+    "hint": "Rata-rata = jumlah semua nilai dibagi banyak pilihan.",
+    "explanation": "5 + 13 + 9 + 17 = 44. 44 : 4 = 11.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(sum([5,13,9,17]),len([5,13,9,17]))",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Berkebun",
+        "Bermain musik",
+        "Menari",
+        "Menggambar"
+      ],
+      "counts": [
+        5,
+        13,
+        9,
+        17
+      ]
+    }
+  },
+  {
+    "id": "mat-C-data-02-q20",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Diagram batang menunjukkan hewan peliharaan murid kelas 6. Rata-rata murid tiap pilihan adalah ...",
+    "audio_text": "Diagram batang menunjukkan hewan peliharaan murid kelas 6. Rata-rata murid tiap pilihan adalah berapa",
+    "options": [
+      "6",
+      "15",
+      "60",
+      "12"
+    ],
+    "answer": "15",
+    "hint": "Rata-rata = jumlah semua nilai dibagi banyak pilihan.",
+    "explanation": "6 + 13 + 20 + 21 = 60. 60 : 4 = 15.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(sum([6,13,20,21]),len([6,13,20,21]))",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Ayam",
+        "Burung",
+        "Kambing",
+        "Kucing"
+      ],
+      "counts": [
+        6,
+        13,
+        20,
+        21
+      ]
+    }
+  },
+  {
+    "id": "mat-C-data-02-q21",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "input",
+    "prompt": "Diagram batang menunjukkan jajanan kesukaan murid kelas 6. Rata-rata murid tiap pilihan adalah ...",
+    "audio_text": "Diagram batang menunjukkan jajanan kesukaan murid kelas 6. Rata-rata murid tiap pilihan adalah berapa",
+    "options": [],
+    "answer": "10",
+    "hint": "Rata-rata = jumlah semua nilai dibagi banyak pilihan.",
+    "explanation": "11 + 3 + 17 + 9 = 40. 40 : 4 = 10.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(sum([11,3,17,9]),len([11,3,17,9]))",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Pempek",
+        "Bakso",
+        "Es buah",
+        "Gorengan"
+      ],
+      "counts": [
+        11,
+        3,
+        17,
+        9
+      ]
+    }
+  },
+  {
+    "id": "mat-C-data-02-q22",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Diagram garis menunjukkan harga cabai per kg (ribu rupiah): Senin = 39, Selasa = 41, Rabu = 36, Kamis = 65, Jumat = 49. Berapa jumlah seluruh nilai dalam diagram?",
+    "audio_text": "Diagram garis menunjukkan harga cabai per kg (ribu rupiah): Senin sama dengan 39, Selasa sama dengan 41, Rabu sama dengan 36, Kamis sama dengan 65, Jumat sama dengan 49. Berapa jumlah seluruh nilai dalam diagram?",
+    "options": [
+      "325",
+      "240",
+      "230",
+      "220"
+    ],
+    "answer": "230",
+    "hint": "Jumlahkan kelima nilai.",
+    "explanation": "39 + 41 + 36 + 65 + 49 = 230.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sum([39,41,36,65,49])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-data-02-q23",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Diagram garis menunjukkan hasil panen kopi (kg): Januari = 258, Februari = 270, Maret = 183, April = 284, Mei = 294. Berapa selisih nilai pada Januari dan Mei?",
+    "audio_text": "Diagram garis menunjukkan hasil panen kopi (kg): Januari sama dengan 258, Februari sama dengan 270, Maret sama dengan 183, April sama dengan 284, Mei sama dengan 294. Berapa selisih nilai pada Januari dan Mei?",
+    "options": [
+      "36",
+      "552",
+      "46",
+      "294"
+    ],
+    "answer": "36",
+    "hint": "Kurangi nilai yang besar dengan yang kecil.",
+    "explanation": "|258 − 294| = 36.",
+    "difficulty": 2,
+    "check": {
+      "expr": "max(258,294)-min(258,294)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-data-02-q24",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Diagram garis menunjukkan harga cabai per kg (ribu rupiah): Senin = 54, Selasa = 77, Rabu = 36, Kamis = 66, Jumat = 63. Berapa selisih nilai tertinggi dan terendah?",
+    "audio_text": "Diagram garis menunjukkan harga cabai per kg (ribu rupiah): Senin sama dengan 54, Selasa sama dengan 77, Rabu sama dengan 36, Kamis sama dengan 66, Jumat sama dengan 63. Berapa selisih nilai tertinggi dan terendah?",
+    "options": [
+      "41",
+      "77",
+      "113",
+      "36"
+    ],
+    "answer": "41",
+    "hint": "Cari titik tertinggi dan titik terendah.",
+    "explanation": "77 − 36 = 41.",
+    "difficulty": 2,
+    "check": {
+      "expr": "max([54,77,36,66,63])-min([54,77,36,66,63])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-data-02-q25",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "input",
+    "prompt": "Diagram garis menunjukkan harga cabai per kg (ribu rupiah): Senin = 29, Selasa = 33, Rabu = 63, Kamis = 57, Jumat = 53. Berapa jumlah seluruh nilai dalam diagram?",
+    "audio_text": "Diagram garis menunjukkan harga cabai per kg (ribu rupiah): Senin sama dengan 29, Selasa sama dengan 33, Rabu sama dengan 63, Kamis sama dengan 57, Jumat sama dengan 53. Berapa jumlah seluruh nilai dalam diagram?",
+    "options": [],
+    "answer": "235",
+    "hint": "Jumlahkan kelima nilai.",
+    "explanation": "29 + 33 + 63 + 57 + 53 = 235.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sum([29,33,63,57,53])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-data-02-q26",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Diagram garis menunjukkan hasil panen kopi (kg): Januari = 240, Februari = 183, Maret = 281, April = 200, Mei = 190. Berapa selisih nilai tertinggi dan terendah?",
+    "audio_text": "Diagram garis menunjukkan hasil panen kopi (kg): Januari sama dengan 240, Februari sama dengan 183, Maret sama dengan 281, April sama dengan 200, Mei sama dengan 190. Berapa selisih nilai tertinggi dan terendah?",
+    "options": [
+      "281",
+      "183",
+      "813",
+      "98"
+    ],
+    "answer": "98",
+    "hint": "Cari titik tertinggi dan titik terendah.",
+    "explanation": "281 − 183 = 98.",
+    "difficulty": 2,
+    "check": {
+      "expr": "max([240,183,281,200,190])-min([240,183,281,200,190])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-data-02-q27",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "order",
+    "prompt": "Data jumlah pengunjung pasar pada 5 hari: 96, 431, 423, 430, 205. Urutkan dari yang terkecil ke terbesar!",
+    "audio_text": "Data jumlah pengunjung pasar pada 5 hari: 96, 431, 423, 430, 205. Urutkan dari yang terkecil ke terbesar!",
+    "options": [
+      "430",
+      "96",
+      "423",
+      "205",
+      "431"
+    ],
+    "answer": "96,205,423,430,431",
+    "hint": "Bandingkan semua angka, lalu susun berurutan.",
+    "explanation": "Urutan yang benar: 96, 205, 423, 430, 431.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sorted_asc([96,431,423,430,205])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-C-data-02-q28",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "order",
+    "prompt": "Data jumlah pengunjung pasar pada 4 hari: 404, 221, 13, 152. Urutkan dari yang terbesar ke terkecil!",
+    "audio_text": "Data jumlah pengunjung pasar pada 4 hari: 404, 221, 13, 152. Urutkan dari yang terbesar ke terkecil!",
+    "options": [
+      "404",
+      "13",
+      "221",
+      "152"
+    ],
+    "answer": "404,221,152,13",
+    "hint": "Bandingkan semua angka, lalu susun berurutan.",
+    "explanation": "Urutan yang benar: 404, 221, 152, 13.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sorted_desc([404,221,13,152])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-C-data-02-q29",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "order",
+    "prompt": "Data jumlah siswa tiap sekolah pada 4 hari: 417, 272, 422, 418. Urutkan dari yang terkecil ke terbesar!",
+    "audio_text": "Data jumlah siswa tiap sekolah pada 4 hari: 417, 272, 422, 418. Urutkan dari yang terkecil ke terbesar!",
+    "options": [
+      "422",
+      "418",
+      "272",
+      "417"
+    ],
+    "answer": "272,417,418,422",
+    "hint": "Bandingkan semua angka, lalu susun berurutan.",
+    "explanation": "Urutan yang benar: 272, 417, 418, 422.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sorted_asc([417,272,422,418])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-C-data-02-q30",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "order",
+    "prompt": "Data jumlah siswa tiap sekolah pada 5 hari: 216, 87, 178, 229, 473. Urutkan dari yang terkecil ke terbesar!",
+    "audio_text": "Data jumlah siswa tiap sekolah pada 5 hari: 216, 87, 178, 229, 473. Urutkan dari yang terkecil ke terbesar!",
+    "options": [
+      "229",
+      "87",
+      "178",
+      "473",
+      "216"
+    ],
+    "answer": "87,178,216,229,473",
+    "hint": "Bandingkan semua angka, lalu susun berurutan.",
+    "explanation": "Urutan yang benar: 87, 178, 216, 229, 473.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sorted_asc([216,87,178,229,473])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-C-data-02-q31",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Koperasi sekolah menjual kue seharga Rp4.000 per buah. Tabel penjualan: Senin 27 buah, Selasa 45 buah, Rabu 24 buah, Kamis 41 buah, Jumat 48 buah. Berapa uang yang diterima koperasi selama lima hari?",
+    "audio_text": "Koperasi sekolah menjual kue seharga 4.000 rupiah per buah. Tabel penjualan: Senin 27 buah, Selasa 45 buah, Rabu 24 buah, Kamis 41 buah, Jumat 48 buah. Berapa uang yang diterima koperasi selama lima hari?",
+    "options": [
+      "Rp848.000",
+      "Rp644.000",
+      "Rp148.000",
+      "Rp740.000"
+    ],
+    "answer": "Rp740.000",
+    "hint": "Jumlahkan banyak barang terjual, lalu kalikan dengan harga.",
+    "explanation": "Terjual 185 buah. 185 × Rp4.000 = Rp740.000.",
+    "difficulty": 3,
+    "check": {
+      "expr": "sum([27,45,24,41,48])*4000",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-data-02-q32",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Koperasi sekolah menjual penghapus seharga Rp5.000 per buah. Tabel penjualan: Senin 34 buah, Selasa 50 buah, Rabu 13 buah, Kamis 25 buah, Jumat 40 buah. Berapa uang yang diterima koperasi selama lima hari?",
+    "audio_text": "Koperasi sekolah menjual penghapus seharga 5.000 rupiah per buah. Tabel penjualan: Senin 34 buah, Selasa 50 buah, Rabu 13 buah, Kamis 25 buah, Jumat 40 buah. Berapa uang yang diterima koperasi selama lima hari?",
+    "options": [
+      "Rp745.000",
+      "Rp980.000",
+      "Rp815.000",
+      "Rp810.000"
+    ],
+    "answer": "Rp810.000",
+    "hint": "Jumlahkan banyak barang terjual, lalu kalikan dengan harga.",
+    "explanation": "Terjual 162 buah. 162 × Rp5.000 = Rp810.000.",
+    "difficulty": 3,
+    "check": {
+      "expr": "sum([34,50,13,25,40])*5000",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-data-02-q33",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Koperasi sekolah menjual pensil seharga Rp3.000 per buah. Tabel penjualan: Senin 17 buah, Selasa 17 buah, Rabu 56 buah, Kamis 21 buah, Jumat 10 buah. Berapa uang yang diterima koperasi selama lima hari?",
+    "audio_text": "Koperasi sekolah menjual pensil seharga 3.000 rupiah per buah. Tabel penjualan: Senin 17 buah, Selasa 17 buah, Rabu 56 buah, Kamis 21 buah, Jumat 10 buah. Berapa uang yang diterima koperasi selama lima hari?",
+    "options": [
+      "Rp366.000",
+      "Rp363.000",
+      "Rp414.000",
+      "Rp36.300"
+    ],
+    "answer": "Rp363.000",
+    "hint": "Jumlahkan banyak barang terjual, lalu kalikan dengan harga.",
+    "explanation": "Terjual 121 buah. 121 × Rp3.000 = Rp363.000.",
+    "difficulty": 3,
+    "check": {
+      "expr": "sum([17,17,56,21,10])*3000",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-data-02-q34",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Koperasi sekolah menjual pensil seharga Rp3.000 per buah. Tabel penjualan: Senin 48 buah, Selasa 33 buah, Rabu 19 buah, Kamis 45 buah, Jumat 51 buah. Berapa uang yang diterima koperasi selama lima hari?",
+    "audio_text": "Koperasi sekolah menjual pensil seharga 3.000 rupiah per buah. Tabel penjualan: Senin 48 buah, Selasa 33 buah, Rabu 19 buah, Kamis 45 buah, Jumat 51 buah. Berapa uang yang diterima koperasi selama lima hari?",
+    "options": [
+      "Rp58.800",
+      "Rp588.000",
+      "Rp591.000",
+      "Rp531.000"
+    ],
+    "answer": "Rp588.000",
+    "hint": "Jumlahkan banyak barang terjual, lalu kalikan dengan harga.",
+    "explanation": "Terjual 196 buah. 196 × Rp3.000 = Rp588.000.",
+    "difficulty": 3,
+    "check": {
+      "expr": "sum([48,33,19,45,51])*3000",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-data-02-q35",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Koperasi sekolah menjual kue seharga Rp3.500 per buah. Tabel penjualan: Senin 42 buah, Selasa 42 buah, Rabu 14 buah, Kamis 18 buah, Jumat 38 buah. Berapa uang yang diterima koperasi selama lima hari?",
+    "audio_text": "Koperasi sekolah menjual kue seharga 3.500 rupiah per buah. Tabel penjualan: Senin 42 buah, Selasa 42 buah, Rabu 14 buah, Kamis 18 buah, Jumat 38 buah. Berapa uang yang diterima koperasi selama lima hari?",
+    "options": [
+      "Rp539.000",
+      "Rp53.900",
+      "Rp490.000",
+      "Rp686.000"
+    ],
+    "answer": "Rp539.000",
+    "hint": "Jumlahkan banyak barang terjual, lalu kalikan dengan harga.",
+    "explanation": "Terjual 154 buah. 154 × Rp3.500 = Rp539.000.",
+    "difficulty": 3,
+    "check": {
+      "expr": "sum([42,42,14,18,38])*3500",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-data-02-q36",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Koperasi sekolah menjual buku tulis seharga Rp4.000 per buah. Tabel penjualan: Senin 28 buah, Selasa 45 buah, Rabu 28 buah, Kamis 48 buah, Jumat 30 buah. Berapa uang yang diterima koperasi selama lima hari?",
+    "audio_text": "Koperasi sekolah menjual buku tulis seharga 4.000 rupiah per buah. Tabel penjualan: Senin 28 buah, Selasa 45 buah, Rabu 28 buah, Kamis 48 buah, Jumat 30 buah. Berapa uang yang diterima koperasi selama lima hari?",
+    "options": [
+      "Rp71.600",
+      "Rp716.000",
+      "Rp828.000",
+      "Rp720.000"
+    ],
+    "answer": "Rp716.000",
+    "hint": "Jumlahkan banyak barang terjual, lalu kalikan dengan harga.",
+    "explanation": "Terjual 179 buah. 179 × Rp4.000 = Rp716.000.",
+    "difficulty": 3,
+    "check": {
+      "expr": "sum([28,45,28,48,30])*4000",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-data-02-q37",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Diagram batang menunjukkan buah kesukaan dari 20 murid. Berapa persen murid yang memilih jeruk?",
+    "audio_text": "Diagram batang menunjukkan buah kesukaan dari 20 murid. Berapa persen murid yang memilih jeruk?",
+    "options": [
+      "20%",
+      "90%",
+      "10%",
+      "2%"
+    ],
+    "answer": "10%",
+    "hint": "Banyak pemilih dibagi seluruh murid, lalu kalikan 100.",
+    "explanation": "2/20 × 100 = 10%.",
+    "difficulty": 3,
+    "check": {
+      "expr": "F(2,20)*100",
+      "fmt": "pct"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Mangga",
+        "Pisang",
+        "Salak",
+        "Jeruk"
+      ],
+      "counts": [
+        9,
+        4,
+        5,
+        2
+      ]
+    }
+  },
+  {
+    "id": "mat-C-data-02-q38",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Diagram batang menunjukkan olahraga kesukaan dari 50 murid. Berapa persen murid yang memilih sepak bola?",
+    "audio_text": "Diagram batang menunjukkan olahraga kesukaan dari 50 murid. Berapa persen murid yang memilih sepak bola?",
+    "options": [
+      "56%",
+      "22%",
+      "54%",
+      "44%"
+    ],
+    "answer": "44%",
+    "hint": "Banyak pemilih dibagi seluruh murid, lalu kalikan 100.",
+    "explanation": "22/50 × 100 = 44%.",
+    "difficulty": 3,
+    "check": {
+      "expr": "F(22,50)*100",
+      "fmt": "pct"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Basket",
+        "Sepak bola",
+        "Bulu tangkis",
+        "Renang"
+      ],
+      "counts": [
+        3,
+        22,
+        23,
+        2
+      ]
+    }
+  },
+  {
+    "id": "mat-C-data-02-q39",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Diagram batang menunjukkan olahraga kesukaan dari 20 murid. Berapa persen murid yang memilih renang?",
+    "audio_text": "Diagram batang menunjukkan olahraga kesukaan dari 20 murid. Berapa persen murid yang memilih renang?",
+    "options": [
+      "80%",
+      "30%",
+      "4%",
+      "20%"
+    ],
+    "answer": "20%",
+    "hint": "Banyak pemilih dibagi seluruh murid, lalu kalikan 100.",
+    "explanation": "4/20 × 100 = 20%.",
+    "difficulty": 3,
+    "check": {
+      "expr": "F(4,20)*100",
+      "fmt": "pct"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Sepak bola",
+        "Voli",
+        "Basket",
+        "Renang"
+      ],
+      "counts": [
+        3,
+        8,
+        5,
+        4
+      ]
+    }
+  },
+  {
+    "id": "mat-C-data-02-q40",
+    "skill_id": "mat-C-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Diagram batang menunjukkan jajanan kesukaan dari 50 murid. Berapa persen murid yang memilih pempek?",
+    "audio_text": "Diagram batang menunjukkan jajanan kesukaan dari 50 murid. Berapa persen murid yang memilih pempek?",
+    "options": [
+      "64%",
+      "18%",
+      "46%",
+      "36%"
+    ],
+    "answer": "36%",
+    "hint": "Banyak pemilih dibagi seluruh murid, lalu kalikan 100.",
+    "explanation": "18/50 × 100 = 36%.",
+    "difficulty": 3,
+    "check": {
+      "expr": "F(18,50)*100",
+      "fmt": "pct"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Es buah",
+        "Pempek",
+        "Siomay",
+        "Bakso"
+      ],
+      "counts": [
+        16,
+        18,
+        11,
+        5
+      ]
+    }
+  }
+]

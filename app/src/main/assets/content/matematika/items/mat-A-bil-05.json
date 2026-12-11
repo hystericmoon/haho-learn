@@ -1,0 +1,807 @@
+[
+  {
+    "id": "mat-A-bil-05-q1",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Andi punya 4 pensil. Bayu memberi 8 lagi. Berapa pensil Andi sekarang?",
+    "audio_text": "Andi punya empat pensil. Bayu memberi delapan lagi. Berapa pensil Andi sekarang?",
+    "options": [],
+    "answer": "12",
+    "hint": "Menambah berarti menghitung maju.",
+    "explanation": "4 + 8 = 12.",
+    "difficulty": 1,
+    "check": {
+      "expr": "4 + 8",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q2",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Rahmat punya 12 buah mangga. 4 buah mangga diberikan kepada adik. Berapa sisanya?",
+    "audio_text": "Rahmat punya dua belas buah mangga. Empat buah mangga diberikan kepada adik. Berapa sisanya?",
+    "options": [],
+    "answer": "8",
+    "hint": "Memberi berarti jumlahnya berkurang. Hitung mundur.",
+    "explanation": "12 - 4 = 8.",
+    "difficulty": 1,
+    "check": {
+      "expr": "12 - 4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q3",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Di dalam angkot ada 8 penumpang. Lalu 10 penumpang naik. Berapa penumpang di angkot sekarang?",
+    "audio_text": "Di dalam angkot ada delapan penumpang. Lalu sepuluh penumpang naik. Berapa penumpang di angkot sekarang?",
+    "options": [],
+    "answer": "18",
+    "hint": "Penumpang naik berarti jumlah bertambah.",
+    "explanation": "8 + 10 = 18 penumpang.",
+    "difficulty": 1,
+    "check": {
+      "expr": "8 + 10",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q4",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Di dalam angkot ada 14 penumpang. Lalu 11 penumpang turun. Berapa penumpang yang masih di angkot?",
+    "audio_text": "Di dalam angkot ada empat belas penumpang. Lalu sebelas penumpang turun. Berapa penumpang yang masih di angkot?",
+    "options": [],
+    "answer": "3",
+    "hint": "Penumpang turun berarti jumlah berkurang.",
+    "explanation": "14 - 11 = 3 penumpang.",
+    "difficulty": 1,
+    "check": {
+      "expr": "14 - 11",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q5",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Nia membawa 9 kelereng. Yusuf membawa 8 kelereng. Berapa kelereng yang mereka bawa semuanya?",
+    "audio_text": "Nia membawa sembilan kelereng. Yusuf membawa delapan kelereng. Berapa kelereng yang mereka bawa semuanya? Pilih: 1, 17, 9, atau 8.",
+    "options": [
+      "1",
+      "17",
+      "9",
+      "8"
+    ],
+    "answer": "17",
+    "hint": "Gabungkan kedua jumlah.",
+    "explanation": "9 + 8 = 17.",
+    "difficulty": 1,
+    "check": {
+      "expr": "9 + 8",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q6",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Rahmat punya 3 balon. Wayan memberi 17 lagi. Berapa balon Rahmat sekarang?",
+    "audio_text": "Rahmat punya tiga balon. Wayan memberi tujuh belas lagi. Berapa balon Rahmat sekarang? Pilih: 17, 3, 20, atau 19.",
+    "options": [
+      "17",
+      "3",
+      "20",
+      "19"
+    ],
+    "answer": "20",
+    "hint": "Menambah berarti menghitung maju.",
+    "explanation": "3 + 17 = 20.",
+    "difficulty": 1,
+    "check": {
+      "expr": "3 + 17",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q7",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Made punya 10 buah rambutan. 4 buah rambutan diberikan kepada adik. Berapa sisanya?",
+    "audio_text": "Made punya sepuluh buah rambutan. Empat buah rambutan diberikan kepada adik. Berapa sisanya?",
+    "options": [],
+    "answer": "6",
+    "hint": "Memberi berarti jumlahnya berkurang. Hitung mundur.",
+    "explanation": "10 - 4 = 6.",
+    "difficulty": 1,
+    "check": {
+      "expr": "10 - 4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q8",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Di dalam angkot ada 18 penumpang. Lalu 11 penumpang turun. Berapa penumpang yang masih di angkot?",
+    "audio_text": "Di dalam angkot ada delapan belas penumpang. Lalu sebelas penumpang turun. Berapa penumpang yang masih di angkot? Pilih: 9, 7, 18, atau 11.",
+    "options": [
+      "9",
+      "7",
+      "18",
+      "11"
+    ],
+    "answer": "7",
+    "hint": "Penumpang turun berarti jumlah berkurang.",
+    "explanation": "18 - 11 = 7 penumpang.",
+    "difficulty": 1,
+    "check": {
+      "expr": "18 - 11",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q9",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Joko punya 5 buah jeruk. Rani memberi 13 lagi. Berapa buah jeruk Joko sekarang?",
+    "audio_text": "Joko punya lima buah jeruk. Rani memberi tiga belas lagi. Berapa buah jeruk Joko sekarang?",
+    "options": [],
+    "answer": "18",
+    "hint": "Menambah berarti menghitung maju.",
+    "explanation": "5 + 13 = 18.",
+    "difficulty": 1,
+    "check": {
+      "expr": "5 + 13",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q10",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Tika punya 12 buah jeruk. 8 buah jeruk diberikan kepada adik. Berapa sisanya?",
+    "audio_text": "Tika punya dua belas buah jeruk. Delapan buah jeruk diberikan kepada adik. Berapa sisanya?",
+    "options": [],
+    "answer": "4",
+    "hint": "Memberi berarti jumlahnya berkurang. Hitung mundur.",
+    "explanation": "12 - 8 = 4.",
+    "difficulty": 1,
+    "check": {
+      "expr": "12 - 8",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q11",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Di dalam angkot ada 7 penumpang. Lalu 7 penumpang naik. Berapa penumpang di angkot sekarang?",
+    "audio_text": "Di dalam angkot ada tujuh penumpang. Lalu tujuh penumpang naik. Berapa penumpang di angkot sekarang?",
+    "options": [],
+    "answer": "14",
+    "hint": "Penumpang naik berarti jumlah bertambah.",
+    "explanation": "7 + 7 = 14 penumpang.",
+    "difficulty": 1,
+    "check": {
+      "expr": "7 + 7",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q12",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Di dalam angkot ada 14 penumpang. Lalu 2 penumpang turun. Berapa penumpang yang masih di angkot?",
+    "audio_text": "Di dalam angkot ada empat belas penumpang. Lalu dua penumpang turun. Berapa penumpang yang masih di angkot?",
+    "options": [],
+    "answer": "12",
+    "hint": "Penumpang turun berarti jumlah berkurang.",
+    "explanation": "14 - 2 = 12 penumpang.",
+    "difficulty": 1,
+    "check": {
+      "expr": "14 - 2",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q13",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Bayu membawa 6 buah mangga. Mei membawa 5 buah mangga. Berapa buah mangga yang mereka bawa semuanya?",
+    "audio_text": "Bayu membawa enam buah mangga. Mei membawa lima buah mangga. Berapa buah mangga yang mereka bawa semuanya? Pilih: 1, 5, 6, atau 11.",
+    "options": [
+      "1",
+      "5",
+      "6",
+      "11"
+    ],
+    "answer": "11",
+    "hint": "Gabungkan kedua jumlah.",
+    "explanation": "6 + 5 = 11.",
+    "difficulty": 1,
+    "check": {
+      "expr": "6 + 5",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q14",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Made punya 5 butir telur. Andi memberi 14 lagi. Berapa butir telur Made sekarang?",
+    "audio_text": "Made punya lima butir telur. Andi memberi empat belas lagi. Berapa butir telur Made sekarang? Pilih: 14, 5, 19, atau 20.",
+    "options": [
+      "14",
+      "5",
+      "19",
+      "20"
+    ],
+    "answer": "19",
+    "hint": "Menambah berarti menghitung maju.",
+    "explanation": "5 + 14 = 19.",
+    "difficulty": 1,
+    "check": {
+      "expr": "5 + 14",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q15",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Budi punya 10 balon. 5 balon diberikan kepada adik. Berapa sisanya?",
+    "audio_text": "Budi punya sepuluh balon. Lima balon diberikan kepada adik. Berapa sisanya?",
+    "options": [],
+    "answer": "5",
+    "hint": "Memberi berarti jumlahnya berkurang. Hitung mundur.",
+    "explanation": "10 - 5 = 5.",
+    "difficulty": 1,
+    "check": {
+      "expr": "10 - 5",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q16",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Di dalam angkot ada 14 penumpang. Lalu 4 penumpang turun. Berapa penumpang yang masih di angkot?",
+    "audio_text": "Di dalam angkot ada empat belas penumpang. Lalu empat penumpang turun. Berapa penumpang yang masih di angkot? Pilih: 18, 10, 4, atau 14.",
+    "options": [
+      "18",
+      "10",
+      "4",
+      "14"
+    ],
+    "answer": "10",
+    "hint": "Penumpang turun berarti jumlah berkurang.",
+    "explanation": "14 - 4 = 10 penumpang.",
+    "difficulty": 1,
+    "check": {
+      "expr": "14 - 4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q17",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Rahmat punya 12 kue lapis. Maria punya 5 lebih banyak dari Rahmat. Berapa kue lapis milik Maria?",
+    "audio_text": "Rahmat punya dua belas kue lapis. Maria punya lima lebih banyak dari Rahmat. Berapa kue lapis milik Maria?",
+    "options": [],
+    "answer": "17",
+    "hint": "Lebih banyak berarti ditambah.",
+    "explanation": "12 + 5 = 17.",
+    "difficulty": 2,
+    "check": {
+      "expr": "12 + 5",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q18",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Wayan punya 9 layang-layang dan Budi punya 4. Berapa layang-layang Wayan lebih banyak dari Budi?",
+    "audio_text": "Wayan punya sembilan layang-layang dan Budi punya empat. Berapa layang-layang Wayan lebih banyak dari Budi? Pilih: 6, 5, 13, atau 4.",
+    "options": [
+      "6",
+      "5",
+      "13",
+      "4"
+    ],
+    "answer": "5",
+    "hint": "Cari selisih dengan pengurangan.",
+    "explanation": "9 - 4 = 5.",
+    "difficulty": 2,
+    "check": {
+      "expr": "9 - 4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q19",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Rani punya 6 kelereng. Ia ingin punya 8. Berapa kelereng yang harus ditambah?",
+    "audio_text": "Rani punya enam kelereng. Ia ingin punya delapan. Berapa kelereng yang harus ditambah? Pilih: 6, 3, 2, atau 14.",
+    "options": [
+      "6",
+      "3",
+      "2",
+      "14"
+    ],
+    "answer": "2",
+    "hint": "Hitung maju dari bilangan kecil sampai bilangan besar.",
+    "explanation": "6 + 2 = 8, jadi harus ditambah 2.",
+    "difficulty": 2,
+    "check": {
+      "expr": "8 - 6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q20",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Di keranjang Agus ada 5 buah mangga, 7 buah jeruk, dan 4 buah rambutan. Berapa buah semuanya?",
+    "audio_text": "Di keranjang Agus ada lima buah mangga, tujuh buah jeruk, dan empat buah rambutan. Berapa buah semuanya? Pilih: 16, 12, 8, atau 17.",
+    "options": [
+      "16",
+      "12",
+      "8",
+      "17"
+    ],
+    "answer": "16",
+    "hint": "Jumlahkan dua bilangan dulu, lalu tambah yang ketiga.",
+    "explanation": "5 + 7 = 12, lalu 12 + 4 = 16.",
+    "difficulty": 2,
+    "check": {
+      "expr": "5 + 7 + 4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q21",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Di dalam angkot ada 6 penumpang. Lalu 11 penumpang naik. Berapa penumpang di angkot sekarang?",
+    "audio_text": "Di dalam angkot ada enam penumpang. Lalu sebelas penumpang naik. Berapa penumpang di angkot sekarang? Pilih: 17, 18, 6, atau 11.",
+    "options": [
+      "17",
+      "18",
+      "6",
+      "11"
+    ],
+    "answer": "17",
+    "hint": "Penumpang naik berarti jumlah bertambah.",
+    "explanation": "6 + 11 = 17 penumpang.",
+    "difficulty": 2,
+    "check": {
+      "expr": "6 + 11",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q22",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Budi punya 20 buah jeruk. 16 buah jeruk diberikan kepada adik. Berapa sisanya?",
+    "audio_text": "Budi punya dua puluh buah jeruk. Enam belas buah jeruk diberikan kepada adik. Berapa sisanya?",
+    "options": [],
+    "answer": "4",
+    "hint": "Memberi berarti jumlahnya berkurang. Hitung mundur.",
+    "explanation": "20 - 16 = 4.",
+    "difficulty": 2,
+    "check": {
+      "expr": "20 - 16",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q23",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Mei membawa 8 layang-layang. Rahmat membawa 3 layang-layang. Berapa layang-layang yang mereka bawa semuanya?",
+    "audio_text": "Mei membawa delapan layang-layang. Rahmat membawa tiga layang-layang. Berapa layang-layang yang mereka bawa semuanya? Pilih: 5, 8, 3, atau 11.",
+    "options": [
+      "5",
+      "8",
+      "3",
+      "11"
+    ],
+    "answer": "11",
+    "hint": "Gabungkan kedua jumlah.",
+    "explanation": "8 + 3 = 11.",
+    "difficulty": 2,
+    "check": {
+      "expr": "8 + 3",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q24",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Di dalam angkot ada 17 penumpang. Lalu 5 penumpang turun. Berapa penumpang yang masih di angkot?",
+    "audio_text": "Di dalam angkot ada tujuh belas penumpang. Lalu lima penumpang turun. Berapa penumpang yang masih di angkot? Pilih: 12, 17, 5, atau 14.",
+    "options": [
+      "12",
+      "17",
+      "5",
+      "14"
+    ],
+    "answer": "12",
+    "hint": "Penumpang turun berarti jumlah berkurang.",
+    "explanation": "17 - 5 = 12 penumpang.",
+    "difficulty": 2,
+    "check": {
+      "expr": "17 - 5",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q25",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Agus punya 4 buah jeruk. Udin punya 4 lebih banyak dari Agus. Berapa buah jeruk milik Udin?",
+    "audio_text": "Agus punya empat buah jeruk. Udin punya empat lebih banyak dari Agus. Berapa buah jeruk milik Udin?",
+    "options": [],
+    "answer": "8",
+    "hint": "Lebih banyak berarti ditambah.",
+    "explanation": "4 + 4 = 8.",
+    "difficulty": 2,
+    "check": {
+      "expr": "4 + 4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q26",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Agus punya 17 buah mangga dan Budi punya 4. Berapa buah mangga Agus lebih banyak dari Budi?",
+    "audio_text": "Agus punya tujuh belas buah mangga dan Budi punya empat. Berapa buah mangga Agus lebih banyak dari Budi? Pilih: 13, 17, 12, atau 14.",
+    "options": [
+      "13",
+      "17",
+      "12",
+      "14"
+    ],
+    "answer": "13",
+    "hint": "Cari selisih dengan pengurangan.",
+    "explanation": "17 - 4 = 13.",
+    "difficulty": 2,
+    "check": {
+      "expr": "17 - 4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q27",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Ayu punya 10 buah jeruk. Ia ingin punya 18. Berapa buah jeruk yang harus ditambah?",
+    "audio_text": "Ayu punya sepuluh buah jeruk. Ia ingin punya delapan belas. Berapa buah jeruk yang harus ditambah? Pilih: 8, 28, 10, atau 9.",
+    "options": [
+      "8",
+      "28",
+      "10",
+      "9"
+    ],
+    "answer": "8",
+    "hint": "Hitung maju dari bilangan kecil sampai bilangan besar.",
+    "explanation": "10 + 8 = 18, jadi harus ditambah 8.",
+    "difficulty": 2,
+    "check": {
+      "expr": "18 - 10",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q28",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Di keranjang Lina ada 8 buah mangga, 5 buah jeruk, dan 4 buah rambutan. Berapa buah semuanya?",
+    "audio_text": "Di keranjang Lina ada delapan buah mangga, lima buah jeruk, dan empat buah rambutan. Berapa buah semuanya? Pilih: 17, 9, 13, atau 18.",
+    "options": [
+      "17",
+      "9",
+      "13",
+      "18"
+    ],
+    "answer": "17",
+    "hint": "Jumlahkan dua bilangan dulu, lalu tambah yang ketiga.",
+    "explanation": "8 + 5 = 13, lalu 13 + 4 = 17.",
+    "difficulty": 2,
+    "check": {
+      "expr": "8 + 5 + 4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q29",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Di dalam angkot ada 4 penumpang. Lalu 4 penumpang naik. Berapa penumpang di angkot sekarang?",
+    "audio_text": "Di dalam angkot ada empat penumpang. Lalu empat penumpang naik. Berapa penumpang di angkot sekarang? Pilih: 8, 9, 4, atau 7.",
+    "options": [
+      "8",
+      "9",
+      "4",
+      "7"
+    ],
+    "answer": "8",
+    "hint": "Penumpang naik berarti jumlah bertambah.",
+    "explanation": "4 + 4 = 8 penumpang.",
+    "difficulty": 2,
+    "check": {
+      "expr": "4 + 4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q30",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Ayu punya 14 bola kasti. 12 bola kasti diberikan kepada adik. Berapa sisanya?",
+    "audio_text": "Ayu punya empat belas bola kasti. Dua belas bola kasti diberikan kepada adik. Berapa sisanya?",
+    "options": [],
+    "answer": "2",
+    "hint": "Memberi berarti jumlahnya berkurang. Hitung mundur.",
+    "explanation": "14 - 12 = 2.",
+    "difficulty": 2,
+    "check": {
+      "expr": "14 - 12",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q31",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Udin membawa 9 kelereng. Bayu membawa 10 kelereng. Berapa kelereng yang mereka bawa semuanya?",
+    "audio_text": "Udin membawa sembilan kelereng. Bayu membawa sepuluh kelereng. Berapa kelereng yang mereka bawa semuanya? Pilih: 10, 2, 9, atau 19.",
+    "options": [
+      "10",
+      "2",
+      "9",
+      "19"
+    ],
+    "answer": "19",
+    "hint": "Gabungkan kedua jumlah.",
+    "explanation": "9 + 10 = 19.",
+    "difficulty": 2,
+    "check": {
+      "expr": "9 + 10",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q32",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Di dalam angkot ada 11 penumpang. Lalu 7 penumpang turun. Berapa penumpang yang masih di angkot?",
+    "audio_text": "Di dalam angkot ada sebelas penumpang. Lalu tujuh penumpang turun. Berapa penumpang yang masih di angkot? Pilih: 11, 4, 7, atau 18.",
+    "options": [
+      "11",
+      "4",
+      "7",
+      "18"
+    ],
+    "answer": "4",
+    "hint": "Penumpang turun berarti jumlah berkurang.",
+    "explanation": "11 - 7 = 4 penumpang.",
+    "difficulty": 2,
+    "check": {
+      "expr": "11 - 7",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q33",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Di angkot ada 6 penumpang. Di pasar, 4 penumpang naik dan 3 penumpang turun. Berapa penumpang sekarang?",
+    "audio_text": "Di angkot ada enam penumpang. Di pasar, empat penumpang naik dan tiga penumpang turun. Berapa penumpang sekarang? Pilih: 13, 10, 5, atau 7.",
+    "options": [
+      "13",
+      "10",
+      "5",
+      "7"
+    ],
+    "answer": "7",
+    "hint": "Tambah dulu yang naik, lalu kurangi yang turun.",
+    "explanation": "6 + 4 = 10, lalu 10 - 3 = 7.",
+    "difficulty": 3,
+    "check": {
+      "expr": "6 + 4 - 3",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q34",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Budi punya 15 bola kasti. Ia memberikan 2, lalu dibelikan 3 lagi. Berapa bola kasti Budi sekarang?",
+    "audio_text": "Budi punya lima belas bola kasti. Ia memberikan dua, lalu dibelikan tiga lagi. Berapa bola kasti Budi sekarang? Pilih: 17, 16, 20, atau 10.",
+    "options": [
+      "17",
+      "16",
+      "20",
+      "10"
+    ],
+    "answer": "16",
+    "hint": "Kurangi dulu, lalu tambah.",
+    "explanation": "15 - 2 = 13, lalu 13 + 3 = 16.",
+    "difficulty": 3,
+    "check": {
+      "expr": "15 - 2 + 3",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q35",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Rahmat diberi 5 buah mangga. Sekarang Rahmat punya 14. Berapa buah mangga Rahmat sebelum diberi?",
+    "audio_text": "Rahmat diberi lima buah mangga. Sekarang Rahmat punya empat belas. Berapa buah mangga Rahmat sebelum diberi?",
+    "options": [],
+    "answer": "9",
+    "hint": "Kembali ke awal: kurangkan yang diberikan.",
+    "explanation": "14 - 5 = 9.",
+    "difficulty": 3,
+    "check": {
+      "expr": "14 - 5",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q36",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Di keranjang Nia ada 5 buah mangga, 7 buah jeruk, dan 4 buah rambutan. Berapa buah semuanya?",
+    "audio_text": "Di keranjang Nia ada lima buah mangga, tujuh buah jeruk, dan empat buah rambutan. Berapa buah semuanya? Pilih: 17, 16, 8, atau 12.",
+    "options": [
+      "17",
+      "16",
+      "8",
+      "12"
+    ],
+    "answer": "16",
+    "hint": "Jumlahkan dua bilangan dulu, lalu tambah yang ketiga.",
+    "explanation": "5 + 7 = 12, lalu 12 + 4 = 16.",
+    "difficulty": 3,
+    "check": {
+      "expr": "5 + 7 + 4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q37",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Di angkot ada 10 penumpang. Di pasar, 8 penumpang naik dan 13 penumpang turun. Berapa penumpang sekarang?",
+    "audio_text": "Di angkot ada sepuluh penumpang. Di pasar, delapan penumpang naik dan tiga belas penumpang turun. Berapa penumpang sekarang? Pilih: 15, 18, 5, atau 6.",
+    "options": [
+      "15",
+      "18",
+      "5",
+      "6"
+    ],
+    "answer": "5",
+    "hint": "Tambah dulu yang naik, lalu kurangi yang turun.",
+    "explanation": "10 + 8 = 18, lalu 18 - 13 = 5.",
+    "difficulty": 3,
+    "check": {
+      "expr": "10 + 8 - 13",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q38",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Dewi punya 13 buah mangga. Ia memberikan 8, lalu dibelikan 15 lagi. Berapa buah mangga Dewi sekarang?",
+    "audio_text": "Dewi punya tiga belas buah mangga. Ia memberikan delapan, lalu dibelikan lima belas lagi. Berapa buah mangga Dewi sekarang? Pilih: 20, 13, 21, atau 19.",
+    "options": [
+      "20",
+      "13",
+      "21",
+      "19"
+    ],
+    "answer": "20",
+    "hint": "Kurangi dulu, lalu tambah.",
+    "explanation": "13 - 8 = 5, lalu 5 + 15 = 20.",
+    "difficulty": 3,
+    "check": {
+      "expr": "13 - 8 + 15",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q39",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Di angkot ada 11 penumpang. Di pasar, 7 penumpang naik dan 6 penumpang turun. Berapa penumpang sekarang?",
+    "audio_text": "Di angkot ada sebelas penumpang. Di pasar, tujuh penumpang naik dan enam penumpang turun. Berapa penumpang sekarang? Pilih: 24, 18, 10, atau 12.",
+    "options": [
+      "24",
+      "18",
+      "10",
+      "12"
+    ],
+    "answer": "12",
+    "hint": "Tambah dulu yang naik, lalu kurangi yang turun.",
+    "explanation": "11 + 7 = 18, lalu 18 - 6 = 12.",
+    "difficulty": 3,
+    "check": {
+      "expr": "11 + 7 - 6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-05-q40",
+    "skill_id": "mat-A-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Rahmat punya 10 pensil. Ia memberikan 4, lalu dibelikan 2 lagi. Berapa pensil Rahmat sekarang?",
+    "audio_text": "Rahmat punya sepuluh pensil. Ia memberikan empat, lalu dibelikan dua lagi. Berapa pensil Rahmat sekarang? Pilih: 8, 9, 4, atau 16.",
+    "options": [
+      "8",
+      "9",
+      "4",
+      "16"
+    ],
+    "answer": "8",
+    "hint": "Kurangi dulu, lalu tambah.",
+    "explanation": "10 - 4 = 6, lalu 6 + 2 = 8.",
+    "difficulty": 3,
+    "check": {
+      "expr": "10 - 4 + 2",
+      "fmt": "int"
+    }
+  }
+]

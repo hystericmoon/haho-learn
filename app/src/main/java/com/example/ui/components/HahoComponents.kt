@@ -649,7 +649,7 @@ fun HahoAnswerOption(
             ) {
                 Text(text = letter, style = MaterialTheme.typography.titleMedium, color = InkPurple)
             }
-            Text(
+            ScriptText(
                 text = text,
                 style = textStyle,
                 color = inkColor,

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bahasa Arab tile icon: open book with an alef and a baa shape cut out. No faces. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FF2A1B4A"
+        android:fillType="evenOdd"
+        android:pathData="M3,5 L11,7 L11,19 L3,17 Z M21,5 L13,7 L13,19 L21,17 Z M6.6,8.6 L7.8,8.6 L7.8,15 L6.6,15 Z M15.2,12.6 L18.8,12.6 L18.8,13.8 L15.2,13.8 Z M16.6,15.2 L17.6,15.2 L17.6,16.2 L16.6,16.2 Z" />
+</vector>

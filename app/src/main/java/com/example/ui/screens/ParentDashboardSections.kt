@@ -852,12 +852,52 @@ internal fun UpcomingAndPaiSection(
     decodeStrokes: (String) -> List<CanvasStroke>,
     onTogglePaiApproved: (Boolean) -> Unit,
     onLaunchTopic: (SubjectKey, CurriculumTopic, String, String) -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    arabicEnabled: Boolean = false,
+    childName: String = "",
+    onToggleArabic: (Boolean) -> Unit = {}
 ) {
     Column(
         modifier = modifier,
         verticalArrangement = Arrangement.spacedBy(14.dp)
     ) {
+        // 0. Optional extra subject, per child
+        ParentSectionLabel(
+            title = "Pelajaran tambahan",
+            subtitle = if (childName.isBlank()) "Untuk anak yang sedang aktif" else "Untuk $childName"
+        )
+        HahoTile(
+            fillColor = SurfaceWhite,
+            cornerRadius = HahoTokens.RadiusLarge,
+            shadowSize = HahoTokens.ShadowSmall,
+            contentPadding = PaddingValues(14.dp),
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Column(modifier = Modifier.weight(1f)) {
+                    Text(
+                        text = "Pelajaran tambahan: Bahasa Arab",
+                        style = MaterialTheme.typography.labelLarge,
+                        color = InkPurple
+                    )
+                    Text(
+                        text = if (arabicEnabled) "Tampil di layar anak" else "Tidak tampil di layar anak",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = InkPurple.copy(alpha = 0.7f)
+                    )
+                }
+                androidx.compose.material3.Switch(
+                    checked = arabicEnabled,
+                    onCheckedChange = onToggleArabic,
+                    modifier = Modifier.testTag("toggle_arabic_switch")
+                )
+            }
+        }
+
         // 1. Recommended Next Topics in ONE unified grouped card
         ParentSectionLabel(
             title = "Rekomendasi Topik Berikutnya",
@@ -1059,4 +1099,5 @@ internal fun parentSubjectChipColor(subject: SubjectKey): Color = when (subject)
     SubjectKey.SENI -> PastelLilac
     SubjectKey.BINGGRIS -> PastelPink
     SubjectKey.PAI -> PastelMint
+    SubjectKey.BARAB -> PastelButter
 }

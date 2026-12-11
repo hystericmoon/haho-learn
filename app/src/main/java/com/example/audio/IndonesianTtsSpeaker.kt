@@ -52,6 +52,10 @@ class IndonesianTtsSpeaker(context: Context) {
 
     private var statusListener: ((isLoading: Boolean, statusMessage: String?) -> Unit)? = null
 
+    /** Called with true when an Arabic line could not be spoken (no Gemini, no Arabic device voice). */
+    private var arabicUnavailableListener: ((Boolean) -> Unit)? = null
+    private val arabicLocale = Locale("ar")
+
     init {
         initEngine(preferGoogle = true)
     }
@@ -59,6 +63,31 @@ class IndonesianTtsSpeaker(context: Context) {
     fun setStatusListener(listener: ((isLoading: Boolean, statusMessage: String?) -> Unit)?) {
         statusListener = listener
     }
+
+    fun setArabicUnavailableListener(listener: ((Boolean) -> Unit)?) {
+        arabicUnavailableListener = listener
+    }
+
+    /** True when the tablet itself has an Arabic voice installed. */
+    fun isDeviceArabicAvailable(): Boolean {
+        val engine = tts ?: return false
+        if (!isReady) return false
+        return try {
+            engine.isLanguageAvailable(arabicLocale) >= TextToSpeech.LANG_AVAILABLE
+        } catch (_: Exception) {
+            false
+        }
+    }
+
+    /** Plain-words status for the parent area. */
+    fun getArabicVoiceLabel(): String = when {
+        isGeminiArabicPossible() -> "Suara Gemini (dengan cadangan suara tablet)"
+        isDeviceArabicAvailable() -> "Suara tablet"
+        else -> "Belum tersedia di tablet ini (teks Latin ditampilkan)"
+    }
+
+    /** True when Gemini may be tried for Arabic right now. */
+    fun isGeminiArabicPossible(): Boolean = useGeminiTts && !AppCheckStatus.isGeminiBlocked()
 
     fun setUseGeminiTts(enabled: Boolean) {
         useGeminiTts = enabled
@@ -99,6 +128,18 @@ class IndonesianTtsSpeaker(context: Context) {
                 voiceName = voiceToUse,
                 useEnglish = useEnglish,
                 slowMode = slowMode
+            )
+        }
+    }
+
+    fun prefetchArabic(text: String) {
+        if (!useGeminiTts || text.isBlank()) return
+        if (AppCheckStatus.isGeminiBlocked() || AppCheckStatus.needsRetryRefresh()) return
+        val voiceToUse = geminiVoiceName
+        speakerScope.launch {
+            geminiEngine.prefetch(
+                text = text.trim(), voiceName = voiceToUse, useEnglish = false,
+                slowMode = true, useArabic = true
             )
         }
     }
@@ -340,6 +381,93 @@ class IndonesianTtsSpeaker(context: Context) {
         }
     }
 
+    /**
+     * Speaks the Indonesian line, then the Arabic-only line with an Arabic voice (Gemini first,
+     * then the device voice). If no Arabic voice exists, nothing Arabic is spoken: a one-time
+     * notice is shown and the listener tells the screen to show the Latin text instead.
+     */
+    fun speakWithArabic(text: String, arabic: String, slowMode: Boolean = false) {
+        if (arabic.isBlank()) {
+            speak(text, useEnglish = false, slowMode = slowMode)
+            return
+        }
+        stop()
+        val naturalText = formatNaturalSpeech(text, false)
+        if (!useGeminiTts || AppCheckStatus.isGeminiBlocked()) {
+            speakIdThenArabicOnDevice(naturalText, arabic, slowMode)
+            return
+        }
+        val voiceToUse = geminiVoiceName
+        val rateToUse = speechRate
+        speakJob = speakerScope.launch {
+            try {
+                if (AppCheckStatus.needsRetryRefresh() && !AppCheckStatus.refreshAndAwait()) {
+                    speakIdThenArabicOnDevice(naturalText, arabic, slowMode)
+                    return@launch
+                }
+                statusListener?.invoke(true, null)
+                if (naturalText.isNotBlank()) {
+                    val idResult = geminiEngine.synthesizeAndPlay(
+                        text = naturalText, voiceName = voiceToUse, useEnglish = false,
+                        slowMode = false, speechRate = rateToUse
+                    )
+                    if (idResult.isFailure) {
+                        AppCheckStatus.reportError(idResult.exceptionOrNull())
+                        speakIdThenArabicOnDevice(naturalText, arabic, slowMode)
+                        return@launch
+                    }
+                }
+                val arResult = geminiEngine.synthesizeAndPlay(
+                    text = arabic.trim(), voiceName = voiceToUse, useEnglish = false,
+                    slowMode = true, speechRate = rateToUse, useArabic = true
+                )
+                statusListener?.invoke(false, null)
+                if (arResult.isSuccess) {
+                    arabicUnavailableListener?.invoke(false)
+                } else {
+                    Log.w(TAG, "Gemini Arabic TTS failed", arResult.exceptionOrNull())
+                    speakArabicOnDevice(arabic, queueAdd = false)
+                }
+            } catch (e: CancellationException) {
+                statusListener?.invoke(false, null)
+                throw e
+            }
+        }
+    }
+
+    private fun speakIdThenArabicOnDevice(naturalText: String, arabic: String, slowMode: Boolean) {
+        statusListener?.invoke(false, null)
+        val idSpoken = naturalText.isNotBlank() && isReady
+        if (idSpoken) speakWithDeviceTts(naturalText, useEnglish = false, slowMode = slowMode)
+        speakArabicOnDevice(arabic, queueAdd = idSpoken)
+    }
+
+    private fun speakArabicOnDevice(arabic: String, queueAdd: Boolean) {
+        val engine = tts
+        if (engine == null || !isDeviceArabicAvailable()) {
+            if (arabicNoticeShown.compareAndSet(false, true)) {
+                statusListener?.invoke(false, ARABIC_NOTICE)
+            }
+            arabicUnavailableListener?.invoke(true)
+            return
+        }
+        try {
+            engine.setLanguage(arabicLocale)
+            engine.setSpeechRate(0.8f)
+            // The next Indonesian/English line must re-apply its own voice.
+            currentLocaleTag = "ar"
+            engine.speak(
+                arabic.trim(),
+                if (queueAdd) TextToSpeech.QUEUE_ADD else TextToSpeech.QUEUE_FLUSH,
+                null,
+                "haho_tts_ar_${arabic.hashCode()}"
+            )
+            arabicUnavailableListener?.invoke(false)
+        } catch (_: Exception) {
+            arabicUnavailableListener?.invoke(true)
+        }
+    }
+
     fun previewIndonesianVoice() {
         speak("Assalamualaikum! Aku Komo. Ayo kita belajar bersama dengan gembira hari ini!", useEnglish = false)
     }
@@ -369,6 +497,8 @@ class IndonesianTtsSpeaker(context: Context) {
     companion object {
         private const val TAG = "IndonesianTts"
         private const val FALLBACK_NOTICE = "Suara Komo sedang istirahat. Pakai suara tablet dulu ya."
+        const val ARABIC_NOTICE = "Suara bahasa Arab belum tersedia di tablet ini."
+        private val arabicNoticeShown = java.util.concurrent.atomic.AtomicBoolean(false)
         private val fallbackNoticeShown = java.util.concurrent.atomic.AtomicBoolean(false)
 
         fun formatNaturalSpeech(raw: String, useEnglish: Boolean): String {

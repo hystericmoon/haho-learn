@@ -16,7 +16,8 @@ Learning app for Indonesian primary-school kids (SD), following Kurikulum Merdek
 - Unit tests: `./gradlew :app:testDebugUnitTest`
 - Debug APK: `./gradlew :app:assembleDebug`
 - Content check (all subjects, loader shape): `python3 scripts/verify_content.py`
-- Math answer check: `python3 scripts/verify_math_curriculum.py`
+- Math answer check (old table + per-item `check` field): `python3 scripts/verify_math_curriculum.py`; expression self-test: `python3 scripts/verify_math_curriculum.py --selftest`
+- Content coverage gates (matematika + bindonesia gated, others warn; `--subject <name>` filter): `python3 scripts/check_coverage.py`
 - Bahasa check: `python3 scripts/periksa_bahasa.py`
 - UI audit (10 device sizes, PNG + report.json, ~5 min): `HAHO_UI_AUDIT=1 HAHO_UI_AUDIT_OUT=/tmp/ui-audit ./gradlew :app:testDebugUnitTest --tests com.example.ui.UiAuditTest`
 - Firestore rules test: `firebase emulators:exec --only firestore "node --test firestore.test.js"`

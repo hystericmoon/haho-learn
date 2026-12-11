@@ -1,0 +1,839 @@
+[
+  {
+    "id": "mat-A-bil-04-q1",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Mana bilangan yang lebih besar dari 12?",
+    "audio_text": "Mana bilangan yang lebih besar dari dua belas? Pilih: 9, 5, 6, atau 13.",
+    "options": [
+      "9",
+      "5",
+      "6",
+      "13"
+    ],
+    "answer": "13",
+    "hint": "Hitung maju dari bilangan itu: mana yang ada setelahnya?",
+    "explanation": "13 ada setelah 12 jika dihitung maju, jadi 13 lebih besar dari 12.",
+    "difficulty": 1,
+    "check": {
+      "expr": "max([13,9,5,6])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q2",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Mana bilangan terbesar: 11, 15, 8, 13?",
+    "audio_text": "Mana bilangan terbesar: sebelas, lima belas, delapan, tiga belas? Pilih: 11, 15, 8, atau 13.",
+    "options": [
+      "11",
+      "15",
+      "8",
+      "13"
+    ],
+    "answer": "15",
+    "hint": "Bandingkan puluhan dulu, lalu satuan.",
+    "explanation": "15 paling besar karena dibilang paling akhir.",
+    "difficulty": 1,
+    "check": {
+      "expr": "max([11, 15, 8, 13])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q3",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Mana bilangan terkecil: 14, 11, 17, 6?",
+    "audio_text": "Mana bilangan terkecil: empat belas, sebelas, tujuh belas, enam? Pilih: 11, 14, 6, atau 17.",
+    "options": [
+      "11",
+      "14",
+      "6",
+      "17"
+    ],
+    "answer": "6",
+    "hint": "Cari bilangan yang dibilang paling awal.",
+    "explanation": "6 paling kecil.",
+    "difficulty": 1,
+    "check": {
+      "expr": "min([14, 11, 17, 6])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q4",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Bilangan setelah 11 adalah ...",
+    "audio_text": "Bilangan setelah sebelas adalah titik-titik. Pilih: 11, 12, 13, atau 10.",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "10"
+    ],
+    "answer": "12",
+    "hint": "Hitung satu langkah ke depan.",
+    "explanation": "Setelah 11 adalah 12.",
+    "difficulty": 1,
+    "check": {
+      "expr": "11 + 1",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q5",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Bilangan sebelum 5 adalah ...",
+    "audio_text": "Bilangan sebelum lima adalah titik-titik. Pilih: 5, 6, 3, atau 4.",
+    "options": [
+      "5",
+      "6",
+      "3",
+      "4"
+    ],
+    "answer": "4",
+    "hint": "Hitung mundur satu langkah.",
+    "explanation": "Sebelum 5 adalah 4.",
+    "difficulty": 1,
+    "check": {
+      "expr": "5 - 1",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q6",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Bilangan di antara 5 dan 7 adalah ...",
+    "audio_text": "Bilangan di antara lima dan tujuh adalah titik-titik. Pilih: 5, 6, 7, atau 8.",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": "6",
+    "hint": "Bilangan yang dicari ada di tengah.",
+    "explanation": "5, 6, 7. Yang di tengah adalah 6.",
+    "difficulty": 1,
+    "check": {
+      "expr": "5 + 1",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q7",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Lengkapi: 10, 11, ..., 13",
+    "audio_text": "Lengkapi: sepuluh, sebelas, titik-titik , tiga belas",
+    "options": [],
+    "answer": "12",
+    "hint": "Lihat bilangan di kiri dan kanan.",
+    "explanation": "Setelah 11 adalah 12.",
+    "difficulty": 1,
+    "check": {
+      "expr": "10 + 2",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q8",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Mana bilangan yang lebih besar dari 11?",
+    "audio_text": "Mana bilangan yang lebih besar dari sebelas? Pilih: 10, 13, 1, atau 9.",
+    "options": [
+      "10",
+      "13",
+      "1",
+      "9"
+    ],
+    "answer": "13",
+    "hint": "Hitung maju dari bilangan itu: mana yang ada setelahnya?",
+    "explanation": "13 ada setelah 11 jika dihitung maju, jadi 13 lebih besar dari 11.",
+    "difficulty": 1,
+    "check": {
+      "expr": "max([13,9,1,10])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q9",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Mana bilangan yang lebih kecil dari 16?",
+    "audio_text": "Mana bilangan yang lebih kecil dari enam belas? Pilih: 17, 8, 20, atau 19.",
+    "options": [
+      "17",
+      "8",
+      "20",
+      "19"
+    ],
+    "answer": "8",
+    "hint": "Bilangan yang lebih kecil dibilang lebih dulu saat menghitung.",
+    "explanation": "8 dibilang sebelum 16, jadi 8 lebih kecil dari 16.",
+    "difficulty": 1,
+    "check": {
+      "expr": "min([8,17,20,19])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q10",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Mana bilangan terbesar: 13, 6, 4, 12?",
+    "audio_text": "Mana bilangan terbesar: tiga belas, enam, empat, dua belas? Pilih: 13, 6, 12, atau 4.",
+    "options": [
+      "13",
+      "6",
+      "12",
+      "4"
+    ],
+    "answer": "13",
+    "hint": "Bandingkan puluhan dulu, lalu satuan.",
+    "explanation": "13 paling besar karena dibilang paling akhir.",
+    "difficulty": 1,
+    "check": {
+      "expr": "max([13, 6, 4, 12])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q11",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Mana bilangan terkecil: 19, 2, 7, 20?",
+    "audio_text": "Mana bilangan terkecil: sembilan belas, dua, tujuh, dua puluh? Pilih: 7, 19, 2, atau 20.",
+    "options": [
+      "7",
+      "19",
+      "2",
+      "20"
+    ],
+    "answer": "2",
+    "hint": "Cari bilangan yang dibilang paling awal.",
+    "explanation": "2 paling kecil.",
+    "difficulty": 1,
+    "check": {
+      "expr": "min([19, 2, 7, 20])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q12",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Bilangan setelah 19 adalah ...",
+    "audio_text": "Bilangan setelah sembilan belas adalah titik-titik. Pilih: 10, 20, 18, atau 19.",
+    "options": [
+      "10",
+      "20",
+      "18",
+      "19"
+    ],
+    "answer": "20",
+    "hint": "Hitung satu langkah ke depan.",
+    "explanation": "Setelah 19 adalah 20.",
+    "difficulty": 1,
+    "check": {
+      "expr": "19 + 1",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q13",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Bilangan sebelum 7 adalah ...",
+    "audio_text": "Bilangan sebelum tujuh adalah titik-titik. Pilih: 7, 5, 6, atau 8.",
+    "options": [
+      "7",
+      "5",
+      "6",
+      "8"
+    ],
+    "answer": "6",
+    "hint": "Hitung mundur satu langkah.",
+    "explanation": "Sebelum 7 adalah 6.",
+    "difficulty": 1,
+    "check": {
+      "expr": "7 - 1",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q14",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Bilangan di antara 9 dan 11 adalah ...",
+    "audio_text": "Bilangan di antara sembilan dan sebelas adalah titik-titik. Pilih: 12, 10, 9, atau 11.",
+    "options": [
+      "12",
+      "10",
+      "9",
+      "11"
+    ],
+    "answer": "10",
+    "hint": "Bilangan yang dicari ada di tengah.",
+    "explanation": "9, 10, 11. Yang di tengah adalah 10.",
+    "difficulty": 1,
+    "check": {
+      "expr": "9 + 1",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q15",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Mana bilangan yang lebih besar dari 8?",
+    "audio_text": "Mana bilangan yang lebih besar dari delapan? Pilih: 3, 4, 11, atau 6.",
+    "options": [
+      "3",
+      "4",
+      "11",
+      "6"
+    ],
+    "answer": "11",
+    "hint": "Hitung maju dari bilangan itu: mana yang ada setelahnya?",
+    "explanation": "11 ada setelah 8 jika dihitung maju, jadi 11 lebih besar dari 8.",
+    "difficulty": 1,
+    "check": {
+      "expr": "max([11,3,4,6])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q16",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Mana bilangan yang lebih kecil dari 15?",
+    "audio_text": "Mana bilangan yang lebih kecil dari lima belas? Pilih: 18, 16, 9, atau 17.",
+    "options": [
+      "18",
+      "16",
+      "9",
+      "17"
+    ],
+    "answer": "9",
+    "hint": "Bilangan yang lebih kecil dibilang lebih dulu saat menghitung.",
+    "explanation": "9 dibilang sebelum 15, jadi 9 lebih kecil dari 15.",
+    "difficulty": 1,
+    "check": {
+      "expr": "min([9,18,16,17])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q17",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Bilangan mana yang paling besar: 11, 8, 2?",
+    "audio_text": "Bilangan mana yang paling besar: sebelas, delapan, dua?",
+    "options": [],
+    "answer": "11",
+    "hint": "Bandingkan dua bilangan dulu, lalu dengan yang ketiga.",
+    "explanation": "11 paling besar.",
+    "difficulty": 2,
+    "check": {
+      "expr": "max([11, 8, 2])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q18",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "order",
+    "prompt": "Urutkan dari yang terkecil ke terbesar.",
+    "audio_text": "Urutkan dari yang terkecil ke terbesar. Bilangannya: Sebelas, Tiga belas, Enam, Delapan belas.",
+    "options": [
+      "11",
+      "13",
+      "6",
+      "18"
+    ],
+    "answer": "6,11,13,18",
+    "hint": "Mulai dari bilangan yang paling kecil.",
+    "explanation": "Urutan: 6, 11, 13, 18.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sorted_asc([11, 6, 18, 13])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q19",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "order",
+    "prompt": "Urutkan dari yang terbesar ke terkecil.",
+    "audio_text": "Urutkan dari yang terbesar ke terkecil. Bilangannya: Sembilan belas, Enam, Tiga belas, Delapan belas.",
+    "options": [
+      "19",
+      "6",
+      "13",
+      "18"
+    ],
+    "answer": "19,18,13,6",
+    "hint": "Mulai dari bilangan yang paling besar.",
+    "explanation": "Urutan: 19, 18, 13, 6.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sorted_desc([19, 13, 6, 18])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q20",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Lengkapi hitung mundur: 15, 14, ..., 12",
+    "audio_text": "Lengkapi hitung mundur: lima belas, empat belas, titik-titik , dua belas",
+    "options": [],
+    "answer": "13",
+    "hint": "Setiap langkah turun satu.",
+    "explanation": "Setelah 14 turun satu menjadi 13.",
+    "difficulty": 2,
+    "check": {
+      "expr": "15 - 2",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q21",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Bilangan yang lebih besar dari 14 dan lebih kecil dari 17 adalah ...",
+    "audio_text": "Bilangan yang lebih besar dari empat belas dan lebih kecil dari tujuh belas adalah titik-titik. Pilih: 14, 17, 13, atau 16.",
+    "options": [
+      "14",
+      "17",
+      "13",
+      "16"
+    ],
+    "answer": "16",
+    "hint": "Bilangan itu harus ada di antara 14 dan 17.",
+    "explanation": "16 lebih besar dari 14 dan lebih kecil dari 17.",
+    "difficulty": 2,
+    "check": {
+      "expr": "16",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q22",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Ayu punya 16 layang-layang, Joko punya 13. Ayu punya berapa lebih banyak?",
+    "audio_text": "Ayu punya enam belas layang-layang, Joko punya tiga belas. Ayu punya berapa lebih banyak? Pilih: 13, 29, 16, atau 3.",
+    "options": [
+      "13",
+      "29",
+      "16",
+      "3"
+    ],
+    "answer": "3",
+    "hint": "Cari selisih: kurangkan yang banyak dengan yang sedikit.",
+    "explanation": "16 - 13 = 3.",
+    "difficulty": 2,
+    "check": {
+      "expr": "16 - 13",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q23",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Mana bilangan yang lebih kecil dari 14?",
+    "audio_text": "Mana bilangan yang lebih kecil dari empat belas? Pilih: 16, 18, 19, atau 13.",
+    "options": [
+      "16",
+      "18",
+      "19",
+      "13"
+    ],
+    "answer": "13",
+    "hint": "Bilangan yang lebih kecil dibilang lebih dulu saat menghitung.",
+    "explanation": "13 dibilang sebelum 14, jadi 13 lebih kecil dari 14.",
+    "difficulty": 2,
+    "check": {
+      "expr": "min([13,16,18,19])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q24",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Bilangan mana yang paling besar: 19, 18, 4?",
+    "audio_text": "Bilangan mana yang paling besar: sembilan belas, delapan belas, empat?",
+    "options": [],
+    "answer": "19",
+    "hint": "Bandingkan dua bilangan dulu, lalu dengan yang ketiga.",
+    "explanation": "19 paling besar.",
+    "difficulty": 2,
+    "check": {
+      "expr": "max([19, 18, 4])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q25",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Lengkapi hitung mundur: 9, 8, ..., 6",
+    "audio_text": "Lengkapi hitung mundur: sembilan, delapan, titik-titik , enam",
+    "options": [],
+    "answer": "7",
+    "hint": "Setiap langkah turun satu.",
+    "explanation": "Setelah 8 turun satu menjadi 7.",
+    "difficulty": 2,
+    "check": {
+      "expr": "9 - 2",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q26",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Rahmat punya 19 pensil, Udin punya 10. Rahmat punya berapa lebih banyak?",
+    "audio_text": "Rahmat punya sembilan belas pensil, Udin punya sepuluh. Rahmat punya berapa lebih banyak? Pilih: 29, 9, 19, atau 10.",
+    "options": [
+      "29",
+      "9",
+      "19",
+      "10"
+    ],
+    "answer": "9",
+    "hint": "Cari selisih: kurangkan yang banyak dengan yang sedikit.",
+    "explanation": "19 - 10 = 9.",
+    "difficulty": 2,
+    "check": {
+      "expr": "19 - 10",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q27",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Mana bilangan yang lebih besar dari 15?",
+    "audio_text": "Mana bilangan yang lebih besar dari lima belas? Pilih: 16, 5, 13, atau 9.",
+    "options": [
+      "16",
+      "5",
+      "13",
+      "9"
+    ],
+    "answer": "16",
+    "hint": "Hitung maju dari bilangan itu: mana yang ada setelahnya?",
+    "explanation": "16 ada setelah 15 jika dihitung maju, jadi 16 lebih besar dari 15.",
+    "difficulty": 2,
+    "check": {
+      "expr": "max([16,9,5,13])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q28",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Mana bilangan yang lebih kecil dari 10?",
+    "audio_text": "Mana bilangan yang lebih kecil dari sepuluh? Pilih: 15, 20, 11, atau 3.",
+    "options": [
+      "15",
+      "20",
+      "11",
+      "3"
+    ],
+    "answer": "3",
+    "hint": "Bilangan yang lebih kecil dibilang lebih dulu saat menghitung.",
+    "explanation": "3 dibilang sebelum 10, jadi 3 lebih kecil dari 10.",
+    "difficulty": 2,
+    "check": {
+      "expr": "min([3,15,20,11])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q29",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Bilangan mana yang paling besar: 17, 4, 9?",
+    "audio_text": "Bilangan mana yang paling besar: tujuh belas, empat, sembilan?",
+    "options": [],
+    "answer": "17",
+    "hint": "Bandingkan dua bilangan dulu, lalu dengan yang ketiga.",
+    "explanation": "17 paling besar.",
+    "difficulty": 2,
+    "check": {
+      "expr": "max([17, 4, 9])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q30",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Lengkapi hitung mundur: 19, 18, ..., 16",
+    "audio_text": "Lengkapi hitung mundur: sembilan belas, delapan belas, titik-titik , enam belas",
+    "options": [],
+    "answer": "17",
+    "hint": "Setiap langkah turun satu.",
+    "explanation": "Setelah 18 turun satu menjadi 17.",
+    "difficulty": 2,
+    "check": {
+      "expr": "19 - 2",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q31",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Bilangan yang lebih besar dari 10 dan lebih kecil dari 13 adalah ...",
+    "audio_text": "Bilangan yang lebih besar dari sepuluh dan lebih kecil dari tiga belas adalah titik-titik. Pilih: 9, 10, 13, atau 11.",
+    "options": [
+      "9",
+      "10",
+      "13",
+      "11"
+    ],
+    "answer": "11",
+    "hint": "Bilangan itu harus ada di antara 10 dan 13.",
+    "explanation": "11 lebih besar dari 10 dan lebih kecil dari 13.",
+    "difficulty": 2,
+    "check": {
+      "expr": "11",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q32",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Yusuf punya 13 kelereng, Tika punya 11. Yusuf punya berapa lebih banyak?",
+    "audio_text": "Yusuf punya tiga belas kelereng, Tika punya sebelas. Yusuf punya berapa lebih banyak? Pilih: 11, 13, 24, atau 2.",
+    "options": [
+      "11",
+      "13",
+      "24",
+      "2"
+    ],
+    "answer": "2",
+    "hint": "Cari selisih: kurangkan yang banyak dengan yang sedikit.",
+    "explanation": "13 - 11 = 2.",
+    "difficulty": 2,
+    "check": {
+      "expr": "13 - 11",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q33",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Rahmat punya 15 butir telur, Udin punya 8, Budi punya 4. Berapa jumlah milik anak yang jumlahnya di tengah?",
+    "audio_text": "Rahmat punya lima belas butir telur, Udin punya delapan, Budi punya empat. Berapa jumlah milik anak yang jumlahnya di tengah? Pilih: 8, 15, 4, atau 9.",
+    "options": [
+      "8",
+      "15",
+      "4",
+      "9"
+    ],
+    "answer": "8",
+    "hint": "Urutkan dulu dari terkecil, lalu lihat yang di tengah.",
+    "explanation": "Urutannya 4, 8, 15. Yang di tengah adalah 8.",
+    "difficulty": 3,
+    "check": {
+      "expr": "sum([15, 8, 4]) - max([15, 8, 4]) - min([15, 8, 4])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q34",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Bilangan terbesar yang ada di antara 11 dan 18 adalah ...",
+    "audio_text": "Bilangan terbesar yang ada di antara sebelas dan delapan belas adalah titik-titik",
+    "options": [],
+    "answer": "17",
+    "hint": "Mulai dari 18 lalu mundur satu langkah.",
+    "explanation": "Sebelum 18 adalah 17.",
+    "difficulty": 3,
+    "check": {
+      "expr": "18 - 1",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q35",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "order",
+    "prompt": "Urutkan lima bilangan dari yang terkecil ke terbesar.",
+    "audio_text": "Urutkan lima bilangan dari yang terkecil ke terbesar. Bilangannya: Tujuh belas, Sepuluh, Dua belas, Tiga, Sebelas.",
+    "options": [
+      "17",
+      "10",
+      "12",
+      "3",
+      "11"
+    ],
+    "answer": "3,10,11,12,17",
+    "hint": "Cari dulu bilangan paling kecil.",
+    "explanation": "Urutan: 3, 10, 11, 12, 17.",
+    "difficulty": 3,
+    "check": {
+      "expr": "sorted_asc([3, 11, 10, 17, 12])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q36",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "order",
+    "prompt": "Urutkan lima bilangan dari yang terbesar ke terkecil.",
+    "audio_text": "Urutkan lima bilangan dari yang terbesar ke terkecil. Bilangannya: Sembilan, Tiga, Tujuh, Empat belas, Empat.",
+    "options": [
+      "9",
+      "3",
+      "7",
+      "14",
+      "4"
+    ],
+    "answer": "14,9,7,4,3",
+    "hint": "Cari dulu bilangan paling besar.",
+    "explanation": "Urutan: 14, 9, 7, 4, 3.",
+    "difficulty": 3,
+    "check": {
+      "expr": "sorted_desc([14, 3, 4, 9, 7])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q37",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Agus punya 17 buah mangga, Dimas punya 6. Agus punya berapa lebih banyak?",
+    "audio_text": "Agus punya tujuh belas buah mangga, Dimas punya enam. Agus punya berapa lebih banyak? Pilih: 6, 11, 23, atau 17.",
+    "options": [
+      "6",
+      "11",
+      "23",
+      "17"
+    ],
+    "answer": "11",
+    "hint": "Cari selisih: kurangkan yang banyak dengan yang sedikit.",
+    "explanation": "17 - 6 = 11.",
+    "difficulty": 3,
+    "check": {
+      "expr": "17 - 6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q38",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Bilangan yang lebih besar dari 8 dan lebih kecil dari 11 adalah ...",
+    "audio_text": "Bilangan yang lebih besar dari delapan dan lebih kecil dari sebelas adalah titik-titik. Pilih: 7, 9, 11, atau 8.",
+    "options": [
+      "7",
+      "9",
+      "11",
+      "8"
+    ],
+    "answer": "9",
+    "hint": "Bilangan itu harus ada di antara 8 dan 11.",
+    "explanation": "9 lebih besar dari 8 dan lebih kecil dari 11.",
+    "difficulty": 3,
+    "check": {
+      "expr": "9",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q39",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Lengkapi hitung mundur: 16, 15, ..., 13",
+    "audio_text": "Lengkapi hitung mundur: enam belas, lima belas, titik-titik , tiga belas",
+    "options": [],
+    "answer": "14",
+    "hint": "Setiap langkah turun satu.",
+    "explanation": "Setelah 15 turun satu menjadi 14.",
+    "difficulty": 3,
+    "check": {
+      "expr": "16 - 2",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-04-q40",
+    "skill_id": "mat-A-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Mana bilangan terbesar: 11, 7, 16, 4?",
+    "audio_text": "Mana bilangan terbesar: sebelas, tujuh, enam belas, empat? Pilih: 4, 16, 7, atau 11.",
+    "options": [
+      "4",
+      "16",
+      "7",
+      "11"
+    ],
+    "answer": "16",
+    "hint": "Bandingkan puluhan dulu, lalu satuan.",
+    "explanation": "16 paling besar karena dibilang paling akhir.",
+    "difficulty": 3,
+    "check": {
+      "expr": "max([11, 7, 16, 4])",
+      "fmt": "int"
+    }
+  }
+]

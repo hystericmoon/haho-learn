@@ -1,0 +1,187 @@
+{
+  "id": "arb-C-ket-01",
+  "cp_ref": "9941/2025:arb-C-keterampilan",
+  "title": "Hiwar: Di Perpustakaan dan Kantin",
+  "scene": "library",
+  "paragraphs": [
+    "فَاطِمَةُ: مَرْحَبًا يَا أَحْمَدُ! إِلَى أَيْنَ تَذْهَبُ؟",
+    "أَحْمَدُ: مَرْحَبًا يَا فَاطِمَةُ! أَذْهَبُ إِلَى الْمَكْتَبَةِ. أُرِيْدُ كِتَابًا عَنِ الْحَيَوَانَاتِ.",
+    "فَاطِمَةُ: كِتَابٌ جَمِيْلٌ! وَأَنَا جَائِعَةٌ، فَأَذْهَبُ إِلَى الْمَقْصِفِ.",
+    "أَحْمَدُ: هَلْ تُحِبِّيْنَ الْعَصِيْرَ؟",
+    "فَاطِمَةُ: نَعَمْ، أُحِبُّ عَصِيْرَ الْبُرْتُقَالِ.",
+    "أَحْمَدُ: بَعْدَ الْمَكْتَبَةِ، أَذْهَبُ إِلَى الْمَقْصِفِ أَيْضًا.",
+    "فَاطِمَةُ: حَسَنًا، إِلَى اللِّقَاءِ يَا أَحْمَدُ!",
+    "أَحْمَدُ: إِلَى اللِّقَاءِ يَا فَاطِمَةُ!"
+  ],
+  "paragraphs_latin": [
+    "Faathimatu: Marhaban yaa Ahmadu! Ilaa aina tadzhabu?",
+    "Ahmadu: Marhaban yaa Faathimatu! Adzhabu ilal maktabah. Uriidu kitaaban 'anil hayawaanaati.",
+    "Faathimatu: Kitaabun jamiilun! Wa anaa jaa'i'atun, fa-adzhabu ilal maqshif.",
+    "Ahmadu: Hal tuhibbiinal 'ashiira?",
+    "Faathimatu: Na'am, uhibbu 'ashiirul burtuqaal.",
+    "Ahmadu: Ba'dal maktabah, adzhabu ilal maqshif aidhan.",
+    "Faathimatu: Hasanan, ilal liqaa'i yaa Ahmadu!",
+    "Ahmadu: Ilal liqaa'i yaa Faathimatu!"
+  ],
+  "paragraphs_id": [
+    "Fatimah: Halo, Ahmad! Kamu pergi ke mana?",
+    "Ahmad: Halo, Fatimah! Aku pergi ke perpustakaan. Aku mau buku tentang hewan.",
+    "Fatimah: Buku yang bagus! Aku lapar, jadi aku pergi ke kantin.",
+    "Ahmad: Apakah kamu suka jus?",
+    "Fatimah: Ya, aku suka jus jeruk.",
+    "Ahmad: Setelah dari perpustakaan, aku juga pergi ke kantin.",
+    "Fatimah: Baik, sampai jumpa, Ahmad!",
+    "Ahmad: Sampai jumpa, Fatimah!"
+  ],
+  "vocabulary": [
+    {
+      "word": "الْمَكْتَبَةُ",
+      "meaning": "Perpustakaan"
+    },
+    {
+      "word": "الْمَقْصِفُ",
+      "meaning": "Kantin"
+    },
+    {
+      "word": "جَائِعَةٌ",
+      "meaning": "Lapar (perempuan)"
+    },
+    {
+      "word": "الْعَصِيْرُ",
+      "meaning": "Jus"
+    },
+    {
+      "word": "إِلَى اللِّقَاءِ",
+      "meaning": "Sampai jumpa"
+    }
+  ],
+  "audio_text": "فَاطِمَةُ: مَرْحَبًا يَا أَحْمَدُ! إِلَى أَيْنَ تَذْهَبُ؟ أَحْمَدُ: مَرْحَبًا يَا فَاطِمَةُ! أَذْهَبُ إِلَى الْمَكْتَبَةِ. أُرِيْدُ كِتَابًا عَنِ الْحَيَوَانَاتِ. فَاطِمَةُ: كِتَابٌ جَمِيْلٌ! وَأَنَا جَائِعَةٌ، فَأَذْهَبُ إِلَى الْمَقْصِفِ. أَحْمَدُ: هَلْ تُحِبِّيْنَ الْعَصِيْرَ؟ فَاطِمَةُ: نَعَمْ، أُحِبُّ عَصِيْرَ الْبُرْتُقَالِ. أَحْمَدُ: بَعْدَ الْمَكْتَبَةِ، أَذْهَبُ إِلَى الْمَقْصِفِ أَيْضًا. فَاطِمَةُ: حَسَنًا، إِلَى اللِّقَاءِ يَا أَحْمَدُ! أَحْمَدُ: إِلَى اللِّقَاءِ يَا فَاطِمَةُ!",
+  "questions": [
+    {
+      "id": "arb-C-ket-01-q1",
+      "skill_id": "arb-C-ket-01-s1",
+      "cp_ref": "9941/2025:arb-C-keterampilan",
+      "type": "mcq",
+      "prompt": "Ke mana Ahmad pergi lebih dulu?",
+      "audio_text": "Ke mana Ahmad pergi lebih dulu?",
+      "audio_lang": "ar",
+      "audio_ar": "",
+      "latin": "",
+      "options": [
+        "Ke perpustakaan",
+        "Ke kantin",
+        "Ke rumah",
+        "Ke kebun"
+      ],
+      "answer": "Ke perpustakaan",
+      "hint": "Cari kalimat أَذْهَبُ إِلَى الْمَكْتَبَةِ.",
+      "explanation": "Ahmad berkata: أَذْهَبُ إِلَى الْمَكْتَبَةِ, artinya Aku pergi ke perpustakaan.",
+      "difficulty": 1
+    },
+    {
+      "id": "arb-C-ket-01-q2",
+      "skill_id": "arb-C-ket-01-s1",
+      "cp_ref": "9941/2025:arb-C-keterampilan",
+      "type": "mcq",
+      "prompt": "Apa arti kata الْمَقْصِفُ?",
+      "audio_text": "Apa arti kata الْمَقْصِفُ?",
+      "audio_lang": "ar",
+      "audio_ar": "الْمَقْصِفُ",
+      "latin": "al-maqshifu",
+      "options": [
+        "Kantin",
+        "Perpustakaan",
+        "Kelas",
+        "Kebun"
+      ],
+      "answer": "Kantin",
+      "hint": "Fatimah lapar. Ia pergi ke tempat makan.",
+      "explanation": "الْمَقْصِفُ (al-maqshif) artinya kantin.",
+      "difficulty": 1
+    },
+    {
+      "id": "arb-C-ket-01-q3",
+      "skill_id": "arb-C-ket-01-s1",
+      "cp_ref": "9941/2025:arb-C-keterampilan",
+      "type": "mcq",
+      "prompt": "Urutan mana yang benar sesuai hiwar?",
+      "audio_text": "Urutan mana yang benar sesuai hiwar?",
+      "audio_lang": "ar",
+      "audio_ar": "",
+      "latin": "",
+      "options": [
+        "Ahmad ke perpustakaan, lalu ke kantin",
+        "Ahmad ke kantin, lalu ke perpustakaan",
+        "Ahmad pulang, lalu ke kantin",
+        "Ahmad ke kebun, lalu ke perpustakaan"
+      ],
+      "answer": "Ahmad ke perpustakaan, lalu ke kantin",
+      "hint": "Baca kalimat Ahmad: بَعْدَ الْمَكْتَبَةِ (setelah perpustakaan).",
+      "explanation": "Ahmad berkata ia ke perpustakaan dulu, setelah itu ke kantin.",
+      "difficulty": 2
+    },
+    {
+      "id": "arb-C-ket-01-q4",
+      "skill_id": "arb-C-ket-01-s1",
+      "cp_ref": "9941/2025:arb-C-keterampilan",
+      "type": "mcq",
+      "prompt": "Mengapa Fatimah pergi ke kantin?",
+      "audio_text": "Mengapa Fatimah pergi ke kantin?",
+      "audio_lang": "ar",
+      "audio_ar": "",
+      "latin": "",
+      "options": [
+        "Karena ia lapar",
+        "Karena ia ingin meminjam buku",
+        "Karena ia ingin bertemu guru",
+        "Karena ia ingin menulis"
+      ],
+      "answer": "Karena ia lapar",
+      "hint": "Cari kata جَائِعَةٌ.",
+      "explanation": "Fatimah berkata أَنَا جَائِعَةٌ (aku lapar), jadi ia pergi ke kantin.",
+      "difficulty": 2
+    },
+    {
+      "id": "arb-C-ket-01-q5",
+      "skill_id": "arb-C-ket-01-s1",
+      "cp_ref": "9941/2025:arb-C-keterampilan",
+      "type": "mcq",
+      "prompt": "Apa isi utama hiwar ini?",
+      "audio_text": "Apa isi utama hiwar ini?",
+      "audio_lang": "ar",
+      "audio_ar": "",
+      "latin": "",
+      "options": [
+        "Dua teman bercerita tentang tujuan mereka di madrasah",
+        "Dua teman belajar menghitung jam",
+        "Dua teman berbelanja di pasar",
+        "Dua teman bermain di pantai"
+      ],
+      "answer": "Dua teman bercerita tentang tujuan mereka di madrasah",
+      "hint": "Pikirkan di mana mereka berada dan apa yang mereka bicarakan.",
+      "explanation": "Mereka membicarakan ke mana mereka pergi: perpustakaan dan kantin.",
+      "difficulty": 3
+    },
+    {
+      "id": "arb-C-ket-01-q6",
+      "skill_id": "arb-C-ket-01-s1",
+      "cp_ref": "9941/2025:arb-C-keterampilan",
+      "type": "mcq",
+      "prompt": "Di akhir hiwar, mereka berkata إِلَى اللِّقَاءِ. Mengapa itu baik?",
+      "audio_text": "Di akhir hiwar, mereka berkata إِلَى اللِّقَاءِ. Mengapa itu baik?",
+      "audio_lang": "ar",
+      "audio_ar": "إِلَى اللِّقَاءِ",
+      "latin": "ilal liqaa'i",
+      "options": [
+        "Karena itu cara sopan untuk berpisah",
+        "Karena itu cara meminta makanan",
+        "Karena itu cara marah",
+        "Karena itu cara menolak buku"
+      ],
+      "answer": "Karena itu cara sopan untuk berpisah",
+      "hint": "إِلَى اللِّقَاءِ artinya sampai jumpa.",
+      "explanation": "Mengucapkan sampai jumpa dengan ramah adalah sikap yang baik.",
+      "difficulty": 1
+    }
+  ]
+}

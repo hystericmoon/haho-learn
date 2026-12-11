@@ -1,0 +1,538 @@
+[
+  {
+    "id": "ind-C-baca-06-q1",
+    "skill_id": "ind-C-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Dari dua ejaan \"nasehat\" dan \"nasihat\", yang baku adalah ...",
+    "audio_text": "Dari dua ejaan nasehat dan nasihat, yang baku adalah titik-titik",
+    "options": [
+      "nasihat",
+      "nasehat",
+      "keduanya baku",
+      "keduanya tidak baku"
+    ],
+    "answer": "nasihat",
+    "hint": "Periksa ejaannya dengan teliti.",
+    "explanation": "Ejaan baku yang benar adalah nasihat.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-baca-06-q2",
+    "skill_id": "ind-C-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Dari dua ejaan \"silahkan\" dan \"silakan\", yang baku adalah ...",
+    "audio_text": "Dari dua ejaan silahkan dan silakan, yang baku adalah titik-titik",
+    "options": [
+      "silahkan",
+      "silakan",
+      "keduanya baku",
+      "keduanya tidak baku"
+    ],
+    "answer": "silakan",
+    "hint": "Periksa ejaannya dengan teliti.",
+    "explanation": "Ejaan baku yang benar adalah silakan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-baca-06-q3",
+    "skill_id": "ind-C-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Dari dua ejaan \"hakekat\" dan \"hakikat\", yang baku adalah ...",
+    "audio_text": "Dari dua ejaan hakekat dan hakikat, yang baku adalah titik-titik",
+    "options": [
+      "hakekat",
+      "keduanya baku",
+      "hakikat",
+      "keduanya tidak baku"
+    ],
+    "answer": "hakikat",
+    "hint": "Periksa ejaannya dengan teliti.",
+    "explanation": "Ejaan baku yang benar adalah hakikat.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-baca-06-q4",
+    "skill_id": "ind-C-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Dari dua ejaan \"jadual\" dan \"jadwal\", yang baku adalah ...",
+    "audio_text": "Dari dua ejaan jadual dan jadwal, yang baku adalah titik-titik",
+    "options": [
+      "jadual",
+      "keduanya baku",
+      "keduanya tidak baku",
+      "jadwal"
+    ],
+    "answer": "jadwal",
+    "hint": "Periksa ejaannya dengan teliti.",
+    "explanation": "Ejaan baku yang benar adalah jadwal.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-baca-06-q5",
+    "skill_id": "ind-C-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Dari dua ejaan \"kwitansi\" dan \"kuitansi\", yang baku adalah ...",
+    "audio_text": "Dari dua ejaan kwitansi dan kuitansi, yang baku adalah titik-titik",
+    "options": [
+      "kuitansi",
+      "kwitansi",
+      "keduanya baku",
+      "keduanya tidak baku"
+    ],
+    "answer": "kuitansi",
+    "hint": "Periksa ejaannya dengan teliti.",
+    "explanation": "Ejaan baku yang benar adalah kuitansi.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-C-baca-06-q6",
+    "skill_id": "ind-C-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Dari dua ejaan \"praktek\" dan \"praktik\", yang baku adalah ...",
+    "audio_text": "Dari dua ejaan praktek dan praktik, yang baku adalah titik-titik",
+    "options": [
+      "praktek",
+      "praktik",
+      "keduanya baku",
+      "keduanya tidak baku"
+    ],
+    "answer": "praktik",
+    "hint": "Periksa ejaannya dengan teliti.",
+    "explanation": "Ejaan baku yang benar adalah praktik.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-baca-06-q7",
+    "skill_id": "ind-C-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Dari dua ejaan \"ijin\" dan \"izin\", yang baku adalah ...",
+    "audio_text": "Dari dua ejaan ijin dan izin, yang baku adalah titik-titik",
+    "options": [
+      "ijin",
+      "keduanya baku",
+      "izin",
+      "keduanya tidak baku"
+    ],
+    "answer": "izin",
+    "hint": "Periksa ejaannya dengan teliti.",
+    "explanation": "Ejaan baku yang benar adalah izin.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-baca-06-q8",
+    "skill_id": "ind-C-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Dari dua ejaan \"sekedar\" dan \"sekadar\", yang baku adalah ...",
+    "audio_text": "Dari dua ejaan sekedar dan sekadar, yang baku adalah titik-titik",
+    "options": [
+      "sekedar",
+      "keduanya baku",
+      "keduanya tidak baku",
+      "sekadar"
+    ],
+    "answer": "sekadar",
+    "hint": "Periksa ejaannya dengan teliti.",
+    "explanation": "Ejaan baku yang benar adalah sekadar.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-baca-06-q9",
+    "skill_id": "ind-C-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Dari dua ejaan \"antri\" dan \"antre\", yang baku adalah ...",
+    "audio_text": "Dari dua ejaan antri dan antre, yang baku adalah titik-titik",
+    "options": [
+      "antre",
+      "antri",
+      "keduanya baku",
+      "keduanya tidak baku"
+    ],
+    "answer": "antre",
+    "hint": "Periksa ejaannya dengan teliti.",
+    "explanation": "Ejaan baku yang benar adalah antre.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-baca-06-q10",
+    "skill_id": "ind-C-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Dari dua ejaan \"atlit\" dan \"atlet\", yang baku adalah ...",
+    "audio_text": "Dari dua ejaan atlit dan atlet, yang baku adalah titik-titik",
+    "options": [
+      "atlit",
+      "atlet",
+      "keduanya baku",
+      "keduanya tidak baku"
+    ],
+    "answer": "atlet",
+    "hint": "Periksa ejaannya dengan teliti.",
+    "explanation": "Ejaan baku yang benar adalah atlet.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-C-baca-06-q11",
+    "skill_id": "ind-C-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Dari dua ejaan \"trampil\" dan \"terampil\", yang baku adalah ...",
+    "audio_text": "Dari dua ejaan trampil dan terampil, yang baku adalah titik-titik",
+    "options": [
+      "trampil",
+      "keduanya baku",
+      "terampil",
+      "keduanya tidak baku"
+    ],
+    "answer": "terampil",
+    "hint": "Periksa ejaannya dengan teliti.",
+    "explanation": "Ejaan baku yang benar adalah terampil.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-baca-06-q12",
+    "skill_id": "ind-C-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Dari dua ejaan \"hapal\" dan \"hafal\", yang baku adalah ...",
+    "audio_text": "Dari dua ejaan hapal dan hafal, yang baku adalah titik-titik",
+    "options": [
+      "hapal",
+      "keduanya baku",
+      "keduanya tidak baku",
+      "hafal"
+    ],
+    "answer": "hafal",
+    "hint": "Periksa ejaannya dengan teliti.",
+    "explanation": "Ejaan baku yang benar adalah hafal.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-baca-06-q13",
+    "skill_id": "ind-C-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Kalimat baku tentang obat adalah ...",
+    "audio_text": "Kalimat baku tentang obat adalah titik-titik",
+    "options": [
+      "Ibu membeli obat di apotek.",
+      "Ibu membeli obat di apotik.",
+      "Ibu beli obat di apotek.",
+      "Ibu membeli obat diapotek."
+    ],
+    "answer": "Ibu membeli obat di apotek.",
+    "hint": "Periksa ejaan dan imbuhan.",
+    "explanation": "Kalimat itu memakai kata baku apotek dan membeli.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-baca-06-q14",
+    "skill_id": "ind-C-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Kalimat baku tentang olahraga adalah ...",
+    "audio_text": "Kalimat baku tentang olahraga adalah titik-titik",
+    "options": [
+      "Atlit itu berlatih setiap hari.",
+      "Atlet itu berlatih setiap hari.",
+      "Atlet itu latihan tiap hari.",
+      "Atlet itu berlatih setiap harri."
+    ],
+    "answer": "Atlet itu berlatih setiap hari.",
+    "hint": "Periksa ejaan atlet.",
+    "explanation": "Atlet adalah bentuk baku.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-baca-06-q15",
+    "skill_id": "ind-C-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Kalimat baku tentang pembayaran adalah ...",
+    "audio_text": "Kalimat baku tentang pembayaran adalah titik-titik",
+    "options": [
+      "Pak Ahmad menandatangani kwitansi itu.",
+      "Pak Ahmad menandatangi kuitansi itu.",
+      "Pak Ahmad menandatangani kuitansi itu.",
+      "Pak Ahmad menanda tangani kuitansi itu."
+    ],
+    "answer": "Pak Ahmad menandatangani kuitansi itu.",
+    "hint": "Periksa ejaan kuitansi dan menandatangani.",
+    "explanation": "Kuitansi dan menandatangani adalah bentuk baku.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-C-baca-06-q16",
+    "skill_id": "ind-C-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Kalimat baku tentang kelas adalah ...",
+    "audio_text": "Kalimat baku tentang kelas adalah titik-titik",
+    "options": [
+      "Bu Rita memberi nasehat kepada kami.",
+      "Bu Rita kasih nasihat kepada kami.",
+      "Bu Rita memberi nasihat ke kami.",
+      "Bu Rita memberi nasihat kepada kami."
+    ],
+    "answer": "Bu Rita memberi nasihat kepada kami.",
+    "hint": "Gunakan kata baku dan kata depan yang tepat.",
+    "explanation": "Nasihat dan kepada adalah bentuk baku.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-baca-06-q17",
+    "skill_id": "ind-C-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Kalimat baku tentang puisi adalah ...",
+    "audio_text": "Kalimat baku tentang puisi adalah titik-titik",
+    "options": [
+      "Dia menghafal puisi itu.",
+      "Dia menghapal puisi itu.",
+      "Dia ngafal puisi itu.",
+      "Dia mengapal puisi itu."
+    ],
+    "answer": "Dia menghafal puisi itu.",
+    "hint": "Periksa ejaan hafal dan imbuhan.",
+    "explanation": "Menghafal adalah bentuk baku.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-baca-06-q18",
+    "skill_id": "ind-C-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Kalimat baku tentang piket adalah ...",
+    "audio_text": "Kalimat baku tentang piket adalah titik-titik",
+    "options": [
+      "Jadual piket sudah dibagikan.",
+      "Jadwal piket sudah dibagikan.",
+      "Jadwal piket udah dibagikan.",
+      "Jadwal piket sudah di bagikan."
+    ],
+    "answer": "Jadwal piket sudah dibagikan.",
+    "hint": "Awalan di- ditulis serangkai dengan kata kerja.",
+    "explanation": "Jadwal dan dibagikan adalah bentuk baku.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-baca-06-q19",
+    "skill_id": "ind-C-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Kalimat baku tentang kursi adalah ...",
+    "audio_text": "Kalimat baku tentang kursi adalah titik-titik",
+    "options": [
+      "Silahkan duduk di kursi itu.",
+      "Silakan duduk dikursi itu.",
+      "Silakan duduk di kursi itu.",
+      "Silaken duduk di kursi itu."
+    ],
+    "answer": "Silakan duduk di kursi itu.",
+    "hint": "Di sebagai kata depan ditulis terpisah.",
+    "explanation": "Silakan dan di kursi adalah bentuk baku.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-baca-06-q20",
+    "skill_id": "ind-C-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Kalimat baku tentang listrik adalah ...",
+    "audio_text": "Kalimat baku tentang listrik adalah titik-titik",
+    "options": [
+      "Ayah memperbaiki sistim listrik rumah.",
+      "Ayah memperbaikin sistem listrik rumah.",
+      "Ayah benerin sistem listrik rumah.",
+      "Ayah memperbaiki sistem listrik rumah."
+    ],
+    "answer": "Ayah memperbaiki sistem listrik rumah.",
+    "hint": "Periksa ejaan sistem dan imbuhan.",
+    "explanation": "Sistem dan memperbaiki adalah bentuk baku.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-C-baca-06-q21",
+    "skill_id": "ind-C-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "match",
+    "prompt": "Pasangkan kata tidak baku dengan bentuk bakunya.",
+    "audio_text": "Pasangkan kata tidak baku dengan bentuk bakunya. Pasangkan: resiko dengan risiko; merubah dengan mengubah; aktifitas dengan aktivitas.",
+    "options": [
+      "resiko=risiko",
+      "merubah=mengubah",
+      "aktifitas=aktivitas"
+    ],
+    "answer": "resiko=risiko|merubah=mengubah|aktifitas=aktivitas",
+    "hint": "Huruf e menjadi i.",
+    "explanation": "Bentuk baku: risiko.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-baca-06-q22",
+    "skill_id": "ind-C-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "match",
+    "prompt": "Pasangkan kata tidak baku dengan bentuk bakunya.",
+    "audio_text": "Pasangkan kata tidak baku dengan bentuk bakunya. Pasangkan: nafas dengan napas; fikir dengan pikir; tehnik dengan teknik.",
+    "options": [
+      "nafas=napas",
+      "fikir=pikir",
+      "tehnik=teknik"
+    ],
+    "answer": "nafas=napas|fikir=pikir|tehnik=teknik",
+    "hint": "Huruf f menjadi p.",
+    "explanation": "Bentuk baku: napas.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-baca-06-q23",
+    "skill_id": "ind-C-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "match",
+    "prompt": "Pasangkan kata tidak baku dengan bentuk bakunya.",
+    "audio_text": "Pasangkan kata tidak baku dengan bentuk bakunya. Pasangkan: supir dengan sopir; jaman dengan zaman; sekedar dengan sekadar.",
+    "options": [
+      "supir=sopir",
+      "jaman=zaman",
+      "sekedar=sekadar"
+    ],
+    "answer": "supir=sopir|jaman=zaman|sekedar=sekadar",
+    "hint": "Huruf u menjadi o.",
+    "explanation": "Bentuk baku: sopir.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-baca-06-q24",
+    "skill_id": "ind-C-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "match",
+    "prompt": "Pasangkan kata tidak baku dengan bentuk bakunya.",
+    "audio_text": "Pasangkan kata tidak baku dengan bentuk bakunya. Pasangkan: handal dengan andal; hutang dengan utang; ekstrim dengan ekstrem.",
+    "options": [
+      "handal=andal",
+      "hutang=utang",
+      "ekstrim=ekstrem"
+    ],
+    "answer": "handal=andal|hutang=utang|ekstrim=ekstrem",
+    "hint": "Huruf h di awal dihilangkan.",
+    "explanation": "Bentuk baku: andal.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-baca-06-q25",
+    "skill_id": "ind-C-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "match",
+    "prompt": "Pasangkan bentuk tidak baku dengan bentuk bakunya!",
+    "audio_text": "Pasangkan bentuk tidak baku dengan bentuk bakunya!",
+    "options": [
+      "komplek=kompleks",
+      "analisa=analisis",
+      "obyek=objek"
+    ],
+    "answer": "komplek=kompleks|analisa=analisis|obyek=objek",
+    "hint": "Periksa huruf akhir dan huruf j.",
+    "explanation": "Bentuk baku: kompleks, analisis, objek.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-C-baca-06-q26",
+    "skill_id": "ind-C-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "match",
+    "prompt": "Pasangkan bentuk tidak baku dengan bakunya!",
+    "audio_text": "Pasangkan bentuk tidak baku dengan bakunya!",
+    "options": [
+      "fikir=pikir",
+      "kaos=kaus",
+      "hipotesa=hipotesis"
+    ],
+    "answer": "fikir=pikir|kaos=kaus|hipotesa=hipotesis",
+    "hint": "Periksa huruf pertama atau akhir tiap kata.",
+    "explanation": "Bentuk baku: pikir, kaus, hipotesis.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-baca-06-q27",
+    "skill_id": "ind-C-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat baku! Kata pertama diawali huruf kapital.",
+    "audio_text": "Susun kata menjadi kalimat baku! Kata pertama diawali huruf kapital.",
+    "options": [
+      "tugas",
+      "itu",
+      "Saya",
+      "sudah",
+      "mengerjakan"
+    ],
+    "answer": "Saya,sudah,mengerjakan,tugas,itu",
+    "hint": "Subjek, kata keterangan, predikat, objek.",
+    "explanation": "Kalimat: Saya sudah mengerjakan tugas itu.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-baca-06-q28",
+    "skill_id": "ind-C-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat baku tentang kursi! Kata pertama diawali huruf kapital.",
+    "audio_text": "Susun kata menjadi kalimat baku tentang kursi! Kata pertama diawali huruf kapital.",
+    "options": [
+      "depan",
+      "Silakan",
+      "duduk",
+      "di",
+      "kursi"
+    ],
+    "answer": "Silakan,duduk,di,kursi,depan",
+    "hint": "Mulai dari kata ajakan.",
+    "explanation": "Kalimat: Silakan duduk di kursi depan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-baca-06-q29",
+    "skill_id": "ind-C-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Kata tidak baku pada kalimat \"Adik bilang dia sudah makan\" adalah ...",
+    "audio_text": "Kata tidak baku pada kalimat Adik bilang dia sudah makan adalah titik-titik",
+    "options": [
+      "bilang",
+      "adik",
+      "sudah",
+      "makan"
+    ],
+    "answer": "bilang",
+    "hint": "Cari kata percakapan sehari-hari.",
+    "explanation": "Bentuk baku: mengatakan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-baca-06-q30",
+    "skill_id": "ind-C-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-membaca",
+    "type": "mcq",
+    "prompt": "Kata tidak baku pada \"Kita nggak boleh buang sampah sembarangan\" adalah ...",
+    "audio_text": "Kata tidak baku pada Kita nggak boleh buang sampah sembarangan adalah titik-titik",
+    "options": [
+      "boleh",
+      "nggak",
+      "buang",
+      "sampah"
+    ],
+    "answer": "nggak",
+    "hint": "Cari kata percakapan sehari-hari.",
+    "explanation": "Bentuk baku: tidak.",
+    "difficulty": 3
+  }
+]

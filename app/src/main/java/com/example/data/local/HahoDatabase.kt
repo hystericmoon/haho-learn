@@ -47,7 +47,9 @@ data class ChildProfileEntity(
     val totalStickers: Int = 0,
     val createdAt: Long = System.currentTimeMillis(),
     /** Random per-child id used in the cloud (never the local Room id). See CloudKeys. */
-    val cloudKey: Long = CloudKeys.generate()
+    val cloudKey: Long = CloudKeys.generate(),
+    /** Parent switch "Pelajaran tambahan: Bahasa Arab". Default off. */
+    val arabicEnabled: Boolean = false
 )
 
 @Entity(
@@ -181,7 +183,7 @@ interface HahoDao {
         SkillMasteryEntity::class,
         PortfolioEntryEntity::class
     ],
-    version = 7,
+    version = 8,
     exportSchema = false
 )
 abstract class HahoDatabase : RoomDatabase() {
@@ -331,6 +333,13 @@ abstract class HahoDatabase : RoomDatabase() {
             }
         }
 
+        /** Adds child_profiles.arabicEnabled (default off) for the optional Bahasa Arab subject. */
+        internal val MIGRATION_7_8 = object : Migration(7, 8) {
+            override fun migrate(db: SupportSQLiteDatabase) {
+                db.execSQL("ALTER TABLE child_profiles ADD COLUMN arabicEnabled INTEGER NOT NULL DEFAULT 0")
+            }
+        }
+
         fun getInstance(context: Context): HahoDatabase {
             return INSTANCE ?: synchronized(this) {
                 INSTANCE ?: Room.databaseBuilder(
@@ -338,7 +347,7 @@ abstract class HahoDatabase : RoomDatabase() {
                     HahoDatabase::class.java,
                     "haho_learn.db"
                 )
-                    .addMigrations(MIGRATION_2_3, MIGRATION_3_4, MIGRATION_4_5, MIGRATION_5_6, MIGRATION_6_7)
+                    .addMigrations(MIGRATION_2_3, MIGRATION_3_4, MIGRATION_4_5, MIGRATION_5_6, MIGRATION_6_7, MIGRATION_7_8)
                     .fallbackToDestructiveMigration(dropAllTables = true)
                     .build()
                     .also { INSTANCE = it }

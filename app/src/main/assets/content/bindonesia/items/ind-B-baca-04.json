@@ -1,0 +1,137 @@
+{
+  "id": "ind-B-baca-04",
+  "cp_ref": "046/H/KR/2025:ind-B-membaca",
+  "title": "Bakau Penjaga Kampung Nelayan",
+  "scene": "beach",
+  "paragraphs": [
+    "Pak Yohanis mengajak murid-muridnya menanam bibit bakau di tepi Teluk Youtefa, Jayapura. Mereka datang dengan sepatu bot dan topi caping. Hutan bakau sangat penting bagi kampung nelayan. Akarnya yang kuat menahan ombak sehingga tanah di tepi pantai tidak terkikis. Pagi itu air laut sedang surut, jadi lumpur di tepi teluk mudah dipijak.",
+    "Selain itu, hutan bakau menjadi rumah bagi banyak makhluk. Kepiting, udang, dan ikan kecil bersembunyi di antara akarnya. Para murid mencatat bahwa akar bakau menjulang seperti jari-jari yang menggenggam tanah. Burung-burung pun singgah untuk mencari makan. Karena itu, nelayan mudah mendapat hasil tangkapan.",
+    "Sayangnya, sebagian bakau ditebang untuk kayu bakar. Pantai pun mulai terkikis dan ikan menjauh. Murid-murid bersemangat menanam bibit baru. Mereka memasang papan nama kecil di setiap bibit supaya mudah dirawat. Pak Yohanis berpesan agar setiap murid menyiram bibitnya seminggu sekali.",
+    "Mama Lina, salah satu nelayan, berkata, \"Terima kasih, Nak. Kalau bakau tumbuh lagi, anak cucu kami masih bisa melaut.\""
+  ],
+  "audio_text": "Bakau Penjaga Kampung Nelayan. Pak Yohanis mengajak murid-muridnya menanam bibit bakau di tepi Teluk Youtefa, Jayapura. Mereka datang dengan sepatu bot dan topi caping. Hutan bakau sangat penting bagi kampung nelayan. Akarnya yang kuat menahan ombak sehingga tanah di tepi pantai tidak terkikis. Pagi itu air laut sedang surut, jadi lumpur di tepi teluk mudah dipijak. Selain itu, hutan bakau menjadi rumah bagi banyak makhluk. Kepiting, udang, dan ikan kecil bersembunyi di antara akarnya. Para murid mencatat bahwa akar bakau menjulang seperti jari-jari yang menggenggam tanah. Burung-burung pun singgah untuk mencari makan. Karena itu, nelayan mudah mendapat hasil tangkapan. Sayangnya, sebagian bakau ditebang untuk kayu bakar. Pantai pun mulai terkikis dan ikan menjauh. Murid-murid bersemangat menanam bibit baru. Mereka memasang papan nama kecil di setiap bibit supaya mudah dirawat. Pak Yohanis berpesan agar setiap murid menyiram bibitnya seminggu sekali. Mama Lina, salah satu nelayan, berkata, Terima kasih, Nak. Kalau bakau tumbuh lagi, anak cucu kami masih bisa melaut.",
+  "vocabulary": [
+    {
+      "word": "Bakau",
+      "meaning": "Pohon yang tumbuh di tepi pantai dan berakar kuat di lumpur."
+    },
+    {
+      "word": "Terkikis",
+      "meaning": "Berkurang sedikit demi sedikit karena terkena air atau gesekan."
+    },
+    {
+      "word": "Melaut",
+      "meaning": "Pergi ke laut untuk menangkap ikan."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ind-B-baca-04-q1",
+      "skill_id": "ind-B-baca-04-s1",
+      "cp_ref": "046/H/KR/2025:ind-B-membaca",
+      "type": "mcq",
+      "prompt": "Apa yang dilakukan murid-murid Pak Yohanis di tepi teluk?",
+      "audio_text": "Apa yang dilakukan murid-murid Pak Yohanis di tepi teluk?",
+      "options": [
+        "Menanam bibit bakau",
+        "Menangkap ikan",
+        "Membersihkan perahu",
+        "Menjual kayu bakar"
+      ],
+      "answer": "Menanam bibit bakau",
+      "hint": "Baca kalimat pertama.",
+      "explanation": "Mereka menanam bibit bakau.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-B-baca-04-q2",
+      "skill_id": "ind-B-baca-04-s1",
+      "cp_ref": "046/H/KR/2025:ind-B-membaca",
+      "type": "mcq",
+      "prompt": "Apa arti kata \"terkikis\" pada paragraf pertama?",
+      "audio_text": "Apa arti kata \"terkikis\" pada paragraf pertama?",
+      "options": [
+        "Tumbuh subur",
+        "Berkurang sedikit demi sedikit",
+        "Menjadi sangat keras",
+        "Dipenuhi sampah"
+      ],
+      "answer": "Berkurang sedikit demi sedikit",
+      "hint": "Lihat Kamus Kecil.",
+      "explanation": "Tanah terkikis berarti berkurang pelan-pelan.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-B-baca-04-q3",
+      "skill_id": "ind-B-baca-04-s1",
+      "cp_ref": "046/H/KR/2025:ind-B-membaca",
+      "type": "mcq",
+      "prompt": "Apa yang terjadi setelah sebagian bakau ditebang?",
+      "audio_text": "Apa yang terjadi setelah sebagian bakau ditebang?",
+      "options": [
+        "Hasil tangkapan menjadi banyak",
+        "Ombak menjadi tenang",
+        "Pantai mulai terkikis dan ikan menjauh",
+        "Burung bertambah banyak"
+      ],
+      "answer": "Pantai mulai terkikis dan ikan menjauh",
+      "hint": "Baca paragraf ketiga.",
+      "explanation": "Penebangan bakau membuat pantai terkikis dan ikan menjauh.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-B-baca-04-q4",
+      "skill_id": "ind-B-baca-04-s1",
+      "cp_ref": "046/H/KR/2025:ind-B-membaca",
+      "type": "mcq",
+      "prompt": "Mengapa nelayan mudah mendapat hasil tangkapan?",
+      "audio_text": "Mengapa nelayan mudah mendapat hasil tangkapan?",
+      "options": [
+        "Karena ombak selalu besar",
+        "Karena perahunya baru",
+        "Karena burung menangkap ikan",
+        "Karena bakau menjadi tempat tinggal ikan dan udang"
+      ],
+      "answer": "Karena bakau menjadi tempat tinggal ikan dan udang",
+      "hint": "Hubungkan paragraf kedua dan sebab-akibatnya.",
+      "explanation": "Ikan dan udang bersembunyi di akar bakau.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-B-baca-04-q5",
+      "skill_id": "ind-B-baca-04-s1",
+      "cp_ref": "046/H/KR/2025:ind-B-membaca",
+      "type": "mcq",
+      "prompt": "Kalimat utama paragraf kedua adalah ...",
+      "audio_text": "Kalimat utama paragraf kedua adalah titik-titik",
+      "options": [
+        "Selain itu, hutan bakau menjadi rumah bagi banyak makhluk.",
+        "Kepiting, udang, dan ikan kecil bersembunyi di antara akarnya.",
+        "Burung-burung pun singgah untuk mencari makan.",
+        "Karena itu, nelayan mudah mendapat hasil tangkapan."
+      ],
+      "answer": "Selain itu, hutan bakau menjadi rumah bagi banyak makhluk.",
+      "hint": "Cari kalimat umum yang dijelaskan kalimat lain.",
+      "explanation": "Kalimat pertama memuat gagasan pokok.",
+      "difficulty": 3
+    },
+    {
+      "id": "ind-B-baca-04-q6",
+      "skill_id": "ind-B-baca-04-s1",
+      "cp_ref": "046/H/KR/2025:ind-B-membaca",
+      "type": "mcq",
+      "prompt": "Sikap yang sebaiknya kita lakukan terhadap hutan bakau adalah ...",
+      "audio_text": "Sikap yang sebaiknya kita lakukan terhadap hutan bakau adalah titik-titik",
+      "options": [
+        "Menebangnya untuk kayu bakar",
+        "Menjaga dan menanamnya kembali",
+        "Membiarkannya tanpa dirawat",
+        "Membangun rumah di atasnya"
+      ],
+      "answer": "Menjaga dan menanamnya kembali",
+      "hint": "Lihat harapan Mama Lina.",
+      "explanation": "Bakau perlu dijaga agar kampung tetap aman.",
+      "difficulty": 1
+    }
+  ]
+}

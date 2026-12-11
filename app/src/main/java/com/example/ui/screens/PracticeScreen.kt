@@ -66,6 +66,8 @@ import com.example.R
 import com.example.data.model.PracticeItem
 import com.example.ui.PracticeUiState
 import com.example.ui.components.HahoButton
+import com.example.ui.components.LatinFallbackLine
+import com.example.ui.components.ScriptText
 import com.example.ui.components.HahoFeedbackSheet
 import com.example.ui.components.HahoIconButton
 import com.example.ui.components.HahoProgressBar
@@ -493,13 +495,14 @@ private fun QuestionStagePane(
                     MathVisualCard(visual = item.visual, revealAnswer = revealAnswer)
                 }
 
-                Text(
+                ScriptText(
                     text = item.prompt,
                     // Tablets: 28sp question (headlineLarge); phones keep headlineSmall.
                     style = if (tablet) MaterialTheme.typography.headlineLarge
                     else MaterialTheme.typography.headlineSmall,
                     color = InkPurple
                 )
+                LatinFallbackLine(item.latin, color = InkPurple)
 
                 if (landscape && item.visual != null) {
                     // The visual card fills the card's remaining height (content centred inside),
@@ -546,7 +549,7 @@ private fun QuestionStagePane(
                             style = MaterialTheme.typography.labelLarge,
                             color = InkPurple
                         )
-                        Text(
+                        ScriptText(
                             text = item.hint,
                             style = MaterialTheme.typography.bodyMedium,
                             color = InkPurple
@@ -602,6 +605,7 @@ private fun AnswerInteractionPane(
                 isSubmitted = state.isSubmitted,
                 isCorrect = state.isCurrentCorrect,
                 correctAnswer = item.answer,
+                extraKeys = com.example.data.AnswerNormalizer.extraKeysFor(item.answer),
                 onAppend = onAppendInput,
                 onBackspace = onBackspaceInput,
                 onClear = onClearInput,
@@ -745,6 +749,7 @@ private fun NumberPadAnswerArea(
     isSubmitted: Boolean,
     isCorrect: Boolean,
     correctAnswer: String,
+    extraKeys: List<String> = emptyList(),
     onAppend: (String) -> Unit,
     onBackspace: () -> Unit,
     onClear: () -> Unit,
@@ -821,6 +826,48 @@ private fun NumberPadAnswerArea(
                         )
                     }
                 }
+            }
+        }
+
+        if (extraKeys.isNotEmpty()) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
+                extraKeys.forEach { key ->
+                    val label = if (key == " ") "spasi" else key
+                    val tag = when (key) {
+                        " " -> "keypad_space"
+                        "/" -> "keypad_slash"
+                        "," -> "keypad_comma"
+                        else -> "keypad_minus"
+                    }
+                    HahoTile(
+                        fillColor = PastelButter,
+                        cornerRadius = HahoTokens.RadiusMedium,
+                        shadowSize = HahoTokens.ShadowSmall,
+                        contentPadding = PaddingValues(vertical = 12.dp),
+                        enabled = !isSubmitted,
+                        onClick = { onAppend(key) },
+                        modifier = Modifier
+                            .weight(1.5f)
+                            .heightIn(min = HahoTokens.TouchTargetMin)
+                            .then(if (big) Modifier.heightIn(min = TabletActionHeight + HahoTokens.ShadowSmall) else Modifier)
+                            .testTag(tag)
+                    ) {
+                        Text(
+                            text = label,
+                            style = if (big) MaterialTheme.typography.headlineLarge
+                            else MaterialTheme.typography.headlineSmall,
+                            color = InkPurple,
+                            textAlign = TextAlign.Center,
+                            modifier = Modifier.fillMaxWidth()
+                        )
+                    }
+                }
+                // Keep extra keys close to digit-key size instead of stretching across the pad.
+                val filler = 5f - 1.5f * extraKeys.size
+                if (filler > 0f) Spacer(Modifier.weight(filler))
             }
         }
 
@@ -901,7 +948,7 @@ private fun OrderAnswerArea(
                         .padding(horizontal = 12.dp),
                     contentAlignment = Alignment.Center
                 ) {
-                    Text(
+                    ScriptText(
                         text = chosen ?: "${i + 1}",
                         style = itemStyle,
                         color = if (chosen != null) InkPurple else InkPurpleMuted,
@@ -931,7 +978,7 @@ private fun OrderAnswerArea(
                         .then(if (big) Modifier.heightIn(min = itemMin + HahoTokens.ShadowSmall) else Modifier)
                         .testTag("order_opt_$idx")
                 ) {
-                    Text(
+                    ScriptText(
                         text = opt,
                         style = itemStyle,
                         color = InkPurple,
@@ -1030,7 +1077,7 @@ private fun MatchAnswerArea(
                                     color = InkPurple
                                 )
                             }
-                            Text(
+                            ScriptText(
                                 text = left,
                                 style = itemStyle,
                                 color = InkPurple,
@@ -1068,7 +1115,7 @@ private fun MatchAnswerArea(
                             verticalAlignment = Alignment.CenterVertically,
                             horizontalArrangement = Arrangement.spacedBy(8.dp)
                         ) {
-                            Text(
+                            ScriptText(
                                 text = right,
                                 style = itemStyle,
                                 color = InkPurple,

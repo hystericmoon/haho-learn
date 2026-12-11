@@ -1,0 +1,812 @@
+[
+  {
+    "id": "mat-B-bil-05-q1",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "options": [],
+    "prompt": "Bilangan yang terdiri dari 8 ribuan, 2 ratusan, 0 puluhan, dan 0 satuan adalah ...",
+    "audio_text": "Bilangan yang terdiri dari 8 ribuan, 2 ratusan, 0 puluhan, dan 0 satuan adalah ...",
+    "answer": "8.200",
+    "hint": "Tulis angka ribuan, ratusan, puluhan, lalu satuan dari kiri ke kanan.",
+    "explanation": "8.000 + 200 + 0 + 0 = 8.200.",
+    "difficulty": 3,
+    "check": {
+      "expr": "8*1000 + 2*100 + 0*10 + 0",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q2",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "4.515",
+      "4.585",
+      "4.615",
+      "4.558"
+    ],
+    "prompt": "Banyak pengunjung pasar pada empat hari adalah 4.585, 4.615, 4.558, 4.515. Manakah bilangan yang paling besar?",
+    "audio_text": "Banyak pengunjung pasar pada empat hari adalah 4.585, 4.615, 4.558, 4.515. Manakah bilangan yang paling besar?",
+    "answer": "4.615",
+    "hint": "Bandingkan ribuan dulu, lalu ratusan, puluhan, dan satuan.",
+    "explanation": "Setelah dibandingkan dari ribuan, bilangan terbesar 4.615 dan terkecil 4.515.",
+    "difficulty": 2,
+    "check": {
+      "expr": "max([4585, 4615, 4558, 4515])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q3",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "order",
+    "options": [
+      "6537",
+      "6600",
+      "6651",
+      "6608"
+    ],
+    "prompt": "Urutkan bilangan berikut dari yang TERKECIL ke TERBESAR!",
+    "audio_text": "Urutkan bilangan berikut dari yang TERKECIL ke TERBESAR!",
+    "answer": "6537,6600,6608,6651",
+    "hint": "Lihat angka ribuan dulu. Jika sama, lihat ratusan.",
+    "explanation": "Urutannya: 6.537, 6.600, 6.608, 6.651.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sorted_asc([6600, 6608, 6651, 6537])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q4",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "8.100",
+      "8.070",
+      "8.101",
+      "8.000"
+    ],
+    "prompt": "Bulatkan 8.079 ke ratusan terdekat. Hasilnya ...",
+    "audio_text": "Bulatkan 8.079 ke ratusan terdekat. Hasilnya ...",
+    "answer": "8.100",
+    "hint": "Lihat angka di sebelah kanan tempat ratusan. Jika 5 atau lebih, naik.",
+    "explanation": "8.079 berada di antara 8.000 dan 8.100. Yang terdekat adalah 8.100.",
+    "difficulty": 1,
+    "check": {
+      "expr": "round_to(8079, 100)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q5",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "9.000",
+      "8.850",
+      "8.860",
+      "8.000"
+    ],
+    "prompt": "Koperasi sekolah menjual 8.858 buku tulis dalam setahun. Dibulatkan ke ribuan terdekat, banyaknya kira-kira ...",
+    "audio_text": "Koperasi sekolah menjual 8.858 buku tulis dalam setahun. Dibulatkan ke ribuan terdekat, banyaknya kira-kira ...",
+    "answer": "9.000",
+    "hint": "Bulatkan: angka kanan 5 atau lebih, naik. Kurang dari 5, turun.",
+    "explanation": "8.858 dibulatkan menjadi 9.000.",
+    "difficulty": 2,
+    "check": {
+      "expr": "round_to(8858, 1000)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q6",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "6.650",
+      "7.550",
+      "5.550",
+      "16.550"
+    ],
+    "prompt": "Bilangan yang 1.000 lebih besar dari 6.550 adalah ...",
+    "audio_text": "Bilangan yang 1.000 lebih besar dari 6.550 adalah ...",
+    "answer": "7.550",
+    "hint": "Hanya satu angka yang berubah, yaitu angka di tempat yang sesuai.",
+    "explanation": "6.550 + 1.000 = 7.550.",
+    "difficulty": 1,
+    "check": {
+      "expr": "6550 + 1000",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q7",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "options": [],
+    "prompt": "Bilangan tepat sesudah 9.000 adalah ...",
+    "audio_text": "Bilangan tepat sesudah 9.000 adalah ...",
+    "answer": "9.001",
+    "hint": "Hitung mundur 1 jika sebelum, maju 1 jika sesudah. Perhatikan angka nol.",
+    "explanation": "9.000 + 1 = 9.001.",
+    "difficulty": 1,
+    "check": {
+      "expr": "9000 + 1",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q8",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "options": [],
+    "prompt": "Lengkapi pola bilangan: 3.600, 4.600, 5.600, 6.600, ...",
+    "audio_text": "Lengkapi pola bilangan: 3.600, 4.600, 5.600, 6.600, ...",
+    "answer": "7.600",
+    "hint": "Cari selisih tiap dua bilangan berurutan. Selisihnya 1.000.",
+    "explanation": "Pola bertambah 1.000. Setelah 6.600 adalah 7.600.",
+    "difficulty": 2,
+    "check": {
+      "expr": "3600 + 1000*4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q9",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "options": [],
+    "prompt": "Bilangan yang terdiri dari 5 ribuan, 3 ratusan, 7 puluhan, dan 8 satuan adalah ...",
+    "audio_text": "Bilangan yang terdiri dari 5 ribuan, 3 ratusan, 7 puluhan, dan 8 satuan adalah ...",
+    "answer": "5.378",
+    "hint": "Tulis angka ribuan, ratusan, puluhan, lalu satuan dari kiri ke kanan.",
+    "explanation": "5.000 + 300 + 70 + 8 = 5.378.",
+    "difficulty": 1,
+    "check": {
+      "expr": "5*1000 + 3*100 + 7*10 + 8",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q10",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "options": [],
+    "prompt": "Hasil panen padi empat petak sawah (kg) adalah 8.692, 8.702, 8.629, 8.642. Manakah bilangan yang paling besar?",
+    "audio_text": "Hasil panen padi empat petak sawah (kg) adalah 8.692, 8.702, 8.629, 8.642. Manakah bilangan yang paling besar?",
+    "answer": "8.702",
+    "hint": "Bandingkan ribuan dulu, lalu ratusan, puluhan, dan satuan.",
+    "explanation": "Setelah dibandingkan dari ribuan, bilangan terbesar 8.702 dan terkecil 8.629.",
+    "difficulty": 3,
+    "check": {
+      "expr": "max([8692, 8702, 8629, 8642])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q11",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "order",
+    "options": [
+      "5618",
+      "5600",
+      "5568",
+      "5606"
+    ],
+    "prompt": "Urutkan bilangan berikut dari yang TERBESAR ke TERKECIL!",
+    "audio_text": "Urutkan bilangan berikut dari yang TERBESAR ke TERKECIL!",
+    "answer": "5618,5606,5600,5568",
+    "hint": "Lihat angka ribuan dulu. Jika sama, lihat ratusan.",
+    "explanation": "Urutannya: 5.618, 5.606, 5.600, 5.568.",
+    "difficulty": 3,
+    "check": {
+      "expr": "sorted_desc([5600, 5606, 5618, 5568])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q12",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "3.270",
+      "3.280",
+      "3.300",
+      "3.281"
+    ],
+    "prompt": "Bulatkan 3.278 ke puluhan terdekat. Hasilnya ...",
+    "audio_text": "Bulatkan 3.278 ke puluhan terdekat. Hasilnya ...",
+    "answer": "3.280",
+    "hint": "Lihat angka di sebelah kanan tempat puluhan. Jika 5 atau lebih, naik.",
+    "explanation": "3.278 berada di antara 3.270 dan 3.280. Yang terdekat adalah 3.280.",
+    "difficulty": 2,
+    "check": {
+      "expr": "round_to(3278, 10)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q13",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "2.000",
+      "2.860",
+      "3.000",
+      "2.850"
+    ],
+    "prompt": "Koperasi sekolah menjual 2.857 buku tulis dalam setahun. Dibulatkan ke ribuan terdekat, banyaknya kira-kira ...",
+    "audio_text": "Koperasi sekolah menjual 2.857 buku tulis dalam setahun. Dibulatkan ke ribuan terdekat, banyaknya kira-kira ...",
+    "answer": "3.000",
+    "hint": "Bulatkan: angka kanan 5 atau lebih, naik. Kurang dari 5, turun.",
+    "explanation": "2.857 dibulatkan menjadi 3.000.",
+    "difficulty": 3,
+    "check": {
+      "expr": "round_to(2857, 1000)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q14",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "options": [],
+    "prompt": "Bilangan yang 100 lebih besar dari 6.226 adalah ...",
+    "audio_text": "Bilangan yang 100 lebih besar dari 6.226 adalah ...",
+    "answer": "6.326",
+    "hint": "Hanya satu angka yang berubah, yaitu angka di tempat yang sesuai.",
+    "explanation": "6.226 + 100 = 6.326.",
+    "difficulty": 1,
+    "check": {
+      "expr": "6226 + 100",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q15",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "options": [],
+    "prompt": "Bilangan tepat sebelum 6.100 adalah ...",
+    "audio_text": "Bilangan tepat sebelum 6.100 adalah ...",
+    "answer": "6.099",
+    "hint": "Hitung mundur 1 jika sebelum, maju 1 jika sesudah. Perhatikan angka nol.",
+    "explanation": "6.100 - 1 = 6.099.",
+    "difficulty": 1,
+    "check": {
+      "expr": "6100 - 1",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q16",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "2.350",
+      "2.600",
+      "2.850",
+      "2.725"
+    ],
+    "prompt": "Lengkapi pola bilangan: 1.600, 1.850, 2.100, 2.350, ...",
+    "audio_text": "Lengkapi pola bilangan: 1.600, 1.850, 2.100, 2.350, ...",
+    "answer": "2.600",
+    "hint": "Cari selisih tiap dua bilangan berurutan. Selisihnya 250.",
+    "explanation": "Pola bertambah 250. Setelah 2.350 adalah 2.600.",
+    "difficulty": 3,
+    "check": {
+      "expr": "1600 + 250*4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q17",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "703",
+      "7.003",
+      "7.030",
+      "730"
+    ],
+    "prompt": "Bilangan yang terdiri dari 7 ribuan, 0 ratusan, 3 puluhan, dan 0 satuan adalah ...",
+    "audio_text": "Bilangan yang terdiri dari 7 ribuan, 0 ratusan, 3 puluhan, dan 0 satuan adalah ...",
+    "answer": "7.030",
+    "hint": "Tulis angka ribuan, ratusan, puluhan, lalu satuan dari kiri ke kanan.",
+    "explanation": "7.000 + 0 + 30 + 0 = 7.030.",
+    "difficulty": 2,
+    "check": {
+      "expr": "7*1000 + 0*100 + 3*10 + 0",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q18",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "800",
+      "80",
+      "8",
+      "8.000"
+    ],
+    "prompt": "Pada bilangan 5.488, angka 8 berada di tempat puluhan. Berapa nilai angka 8 itu?",
+    "audio_text": "Pada bilangan 5.488, angka 8 berada di tempat puluhan. Berapa nilai angka 8 itu?",
+    "answer": "80",
+    "hint": "Nilai angka = angka itu dikali nilai tempatnya.",
+    "explanation": "Angka 8 di tempat puluhan, nilainya 8 x 10 = 80.",
+    "difficulty": 2,
+    "check": {
+      "expr": "(5488 // 10**1) % 10 * 10**1",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q19",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "7.692",
+      "6.852",
+      "6.829",
+      "6.892"
+    ],
+    "prompt": "Banyak pengunjung pasar pada empat hari adalah 6.892, 7.692, 6.829, 6.852. Manakah bilangan yang paling kecil?",
+    "audio_text": "Banyak pengunjung pasar pada empat hari adalah 6.892, 7.692, 6.829, 6.852. Manakah bilangan yang paling kecil?",
+    "answer": "6.829",
+    "hint": "Bandingkan ribuan dulu, lalu ratusan, puluhan, dan satuan.",
+    "explanation": "Setelah dibandingkan dari ribuan, bilangan terbesar 7.692 dan terkecil 6.829.",
+    "difficulty": 2,
+    "check": {
+      "expr": "min([6892, 7692, 6829, 6852])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q20",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "4.581",
+      "4.570",
+      "4.600",
+      "4.580"
+    ],
+    "prompt": "Bulatkan 4.576 ke puluhan terdekat. Hasilnya ...",
+    "audio_text": "Bulatkan 4.576 ke puluhan terdekat. Hasilnya ...",
+    "answer": "4.580",
+    "hint": "Lihat angka di sebelah kanan tempat puluhan. Jika 5 atau lebih, naik.",
+    "explanation": "4.576 berada di antara 4.570 dan 4.580. Yang terdekat adalah 4.580.",
+    "difficulty": 2,
+    "check": {
+      "expr": "round_to(4576, 10)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q21",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "options": [],
+    "prompt": "Koperasi sekolah menjual 4.596 buku tulis dalam setahun. Dibulatkan ke ratusan terdekat, banyaknya kira-kira ...",
+    "audio_text": "Koperasi sekolah menjual 4.596 buku tulis dalam setahun. Dibulatkan ke ratusan terdekat, banyaknya kira-kira ...",
+    "answer": "4.600",
+    "hint": "Bulatkan: angka kanan 5 atau lebih, naik. Kurang dari 5, turun.",
+    "explanation": "4.596 dibulatkan menjadi 4.600.",
+    "difficulty": 1,
+    "check": {
+      "expr": "round_to(4596, 100)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q22",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "7.619",
+      "6.719",
+      "5.619",
+      "16.619"
+    ],
+    "prompt": "Bilangan yang 1.000 lebih besar dari 6.619 adalah ...",
+    "audio_text": "Bilangan yang 1.000 lebih besar dari 6.619 adalah ...",
+    "answer": "7.619",
+    "hint": "Hanya satu angka yang berubah, yaitu angka di tempat yang sesuai.",
+    "explanation": "6.619 + 1.000 = 7.619.",
+    "difficulty": 2,
+    "check": {
+      "expr": "6619 + 1000",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q23",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "options": [],
+    "prompt": "Bilangan tepat sebelum 1.000 adalah ...",
+    "audio_text": "Bilangan tepat sebelum 1.000 adalah ...",
+    "answer": "999",
+    "hint": "Hitung mundur 1 jika sebelum, maju 1 jika sesudah. Perhatikan angka nol.",
+    "explanation": "1.000 - 1 = 999.",
+    "difficulty": 1,
+    "check": {
+      "expr": "1000 - 1",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q24",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "10.400",
+      "8.400",
+      "9.400",
+      "9.900"
+    ],
+    "prompt": "Lengkapi pola bilangan: 5.400, 6.400, 7.400, 8.400, ...",
+    "audio_text": "Lengkapi pola bilangan: 5.400, 6.400, 7.400, 8.400, ...",
+    "answer": "9.400",
+    "hint": "Cari selisih tiap dua bilangan berurutan. Selisihnya 1.000.",
+    "explanation": "Pola bertambah 1.000. Setelah 8.400 adalah 9.400.",
+    "difficulty": 2,
+    "check": {
+      "expr": "5400 + 1000*4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q25",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "options": [],
+    "prompt": "Bilangan yang terdiri dari 2 ribuan, 7 ratusan, 8 puluhan, dan 2 satuan adalah ...",
+    "audio_text": "Bilangan yang terdiri dari 2 ribuan, 7 ratusan, 8 puluhan, dan 2 satuan adalah ...",
+    "answer": "2.782",
+    "hint": "Tulis angka ribuan, ratusan, puluhan, lalu satuan dari kiri ke kanan.",
+    "explanation": "2.000 + 700 + 80 + 2 = 2.782.",
+    "difficulty": 2,
+    "check": {
+      "expr": "2*1000 + 7*100 + 8*10 + 2",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q26",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "options": [],
+    "prompt": "Pada bilangan 1.098, angka 1 berada di tempat ribuan. Berapa nilai angka 1 itu?",
+    "audio_text": "Pada bilangan 1.098, angka 1 berada di tempat ribuan. Berapa nilai angka 1 itu?",
+    "answer": "1.000",
+    "hint": "Nilai angka = angka itu dikali nilai tempatnya.",
+    "explanation": "Angka 1 di tempat ribuan, nilainya 1 x 1.000 = 1.000.",
+    "difficulty": 1,
+    "check": {
+      "expr": "(1098 // 10**3) % 10 * 10**3",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q27",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "6.957",
+      "4.515",
+      "1.555",
+      "9.769"
+    ],
+    "prompt": "Banyak pengunjung pasar pada empat hari adalah 9.769, 4.515, 1.555, 6.957. Manakah bilangan yang paling besar?",
+    "audio_text": "Banyak pengunjung pasar pada empat hari adalah 9.769, 4.515, 1.555, 6.957. Manakah bilangan yang paling besar?",
+    "answer": "9.769",
+    "hint": "Bandingkan ribuan dulu, lalu ratusan, puluhan, dan satuan.",
+    "explanation": "Setelah dibandingkan dari ribuan, bilangan terbesar 9.769 dan terkecil 1.555.",
+    "difficulty": 1,
+    "check": {
+      "expr": "max([9769, 4515, 1555, 6957])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q28",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "3.000",
+      "2.000",
+      "2.610",
+      "2.600"
+    ],
+    "prompt": "Bulatkan 2.616 ke ribuan terdekat. Hasilnya ...",
+    "audio_text": "Bulatkan 2.616 ke ribuan terdekat. Hasilnya ...",
+    "answer": "3.000",
+    "hint": "Lihat angka di sebelah kanan tempat ribuan. Jika 5 atau lebih, naik.",
+    "explanation": "2.616 berada di antara 2.000 dan 3.000. Yang terdekat adalah 3.000.",
+    "difficulty": 2,
+    "check": {
+      "expr": "round_to(2616, 1000)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q29",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "1.820",
+      "2.001",
+      "2.000",
+      "1.000"
+    ],
+    "prompt": "Koperasi sekolah menjual 1.824 buku tulis dalam setahun. Dibulatkan ke ribuan terdekat, banyaknya kira-kira ...",
+    "audio_text": "Koperasi sekolah menjual 1.824 buku tulis dalam setahun. Dibulatkan ke ribuan terdekat, banyaknya kira-kira ...",
+    "answer": "2.000",
+    "hint": "Bulatkan: angka kanan 5 atau lebih, naik. Kurang dari 5, turun.",
+    "explanation": "1.824 dibulatkan menjadi 2.000.",
+    "difficulty": 3,
+    "check": {
+      "expr": "round_to(1824, 1000)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q30",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "5.751",
+      "5.762",
+      "5.652",
+      "5.742"
+    ],
+    "prompt": "Bilangan yang 10 lebih kecil dari 5.752 adalah ...",
+    "audio_text": "Bilangan yang 10 lebih kecil dari 5.752 adalah ...",
+    "answer": "5.742",
+    "hint": "Hanya satu angka yang berubah, yaitu angka di tempat yang sesuai.",
+    "explanation": "5.752 - 10 = 5.742.",
+    "difficulty": 2,
+    "check": {
+      "expr": "5752 - 10",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q31",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "1.010",
+      "1.001",
+      "1.100",
+      "999"
+    ],
+    "prompt": "Bilangan tepat sesudah 1.000 adalah ...",
+    "audio_text": "Bilangan tepat sesudah 1.000 adalah ...",
+    "answer": "1.001",
+    "hint": "Hitung mundur 1 jika sebelum, maju 1 jika sesudah. Perhatikan angka nol.",
+    "explanation": "1.000 + 1 = 1.001.",
+    "difficulty": 3,
+    "check": {
+      "expr": "1000 + 1",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q32",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "5.800",
+      "7.300",
+      "6.800",
+      "7.800"
+    ],
+    "prompt": "Lengkapi pola bilangan: 2.800, 3.800, 4.800, 5.800, ...",
+    "audio_text": "Lengkapi pola bilangan: 2.800, 3.800, 4.800, 5.800, ...",
+    "answer": "6.800",
+    "hint": "Cari selisih tiap dua bilangan berurutan. Selisihnya 1.000.",
+    "explanation": "Pola bertambah 1.000. Setelah 5.800 adalah 6.800.",
+    "difficulty": 1,
+    "check": {
+      "expr": "2800 + 1000*4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q33",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "138",
+      "1.362",
+      "1.326",
+      "3.162"
+    ],
+    "prompt": "Bilangan yang terdiri dari 1 ribuan, 3 ratusan, 6 puluhan, dan 2 satuan adalah ...",
+    "audio_text": "Bilangan yang terdiri dari 1 ribuan, 3 ratusan, 6 puluhan, dan 2 satuan adalah ...",
+    "answer": "1.362",
+    "hint": "Tulis angka ribuan, ratusan, puluhan, lalu satuan dari kiri ke kanan.",
+    "explanation": "1.000 + 300 + 60 + 2 = 1.362.",
+    "difficulty": 1,
+    "check": {
+      "expr": "1*1000 + 3*100 + 6*10 + 2",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q34",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "6.000",
+      "600",
+      "60",
+      "6"
+    ],
+    "prompt": "Pada bilangan 7.064, angka 6 berada di tempat puluhan. Berapa nilai angka 6 itu?",
+    "audio_text": "Pada bilangan 7.064, angka 6 berada di tempat puluhan. Berapa nilai angka 6 itu?",
+    "answer": "60",
+    "hint": "Nilai angka = angka itu dikali nilai tempatnya.",
+    "explanation": "Angka 6 di tempat puluhan, nilainya 6 x 10 = 60.",
+    "difficulty": 1,
+    "check": {
+      "expr": "(7064 // 10**1) % 10 * 10**1",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q35",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "options": [],
+    "prompt": "Banyak pengunjung pasar pada empat hari adalah 3.627, 8.807, 6.846, 6.439. Manakah bilangan yang paling kecil?",
+    "audio_text": "Banyak pengunjung pasar pada empat hari adalah 3.627, 8.807, 6.846, 6.439. Manakah bilangan yang paling kecil?",
+    "answer": "3.627",
+    "hint": "Bandingkan ribuan dulu, lalu ratusan, puluhan, dan satuan.",
+    "explanation": "Setelah dibandingkan dari ribuan, bilangan terbesar 8.807 dan terkecil 3.627.",
+    "difficulty": 1,
+    "check": {
+      "expr": "min([3627, 8807, 6846, 6439])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q36",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "3.300",
+      "3.400",
+      "3.320",
+      "3.000"
+    ],
+    "prompt": "Bulatkan 3.324 ke ratusan terdekat. Hasilnya ...",
+    "audio_text": "Bulatkan 3.324 ke ratusan terdekat. Hasilnya ...",
+    "answer": "3.300",
+    "hint": "Lihat angka di sebelah kanan tempat ratusan. Jika 5 atau lebih, naik.",
+    "explanation": "3.324 berada di antara 3.300 dan 3.400. Yang terdekat adalah 3.300.",
+    "difficulty": 1,
+    "check": {
+      "expr": "round_to(3324, 100)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q37",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "options": [],
+    "prompt": "Pak Made memanen 7.191 butir kelapa. Jika dibulatkan ke ribuan terdekat, hasil panennya kira-kira ...",
+    "audio_text": "Pak Made memanen 7.191 butir kelapa. Jika dibulatkan ke ribuan terdekat, hasil panennya kira-kira ...",
+    "answer": "7.000",
+    "hint": "Bulatkan: angka kanan 5 atau lebih, naik. Kurang dari 5, turun.",
+    "explanation": "7.191 dibulatkan menjadi 7.000.",
+    "difficulty": 1,
+    "check": {
+      "expr": "round_to(7191, 1000)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q38",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "options": [],
+    "prompt": "Bilangan yang 1.000 lebih kecil dari 6.103 adalah ...",
+    "audio_text": "Bilangan yang 1.000 lebih kecil dari 6.103 adalah ...",
+    "answer": "5.103",
+    "hint": "Hanya satu angka yang berubah, yaitu angka di tempat yang sesuai.",
+    "explanation": "6.103 - 1.000 = 5.103.",
+    "difficulty": 3,
+    "check": {
+      "expr": "6103 - 1000",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q39",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "8.100",
+      "8.001",
+      "7.999",
+      "8.010"
+    ],
+    "prompt": "Bilangan tepat sesudah 8.000 adalah ...",
+    "audio_text": "Bilangan tepat sesudah 8.000 adalah ...",
+    "answer": "8.001",
+    "hint": "Hitung mundur 1 jika sebelum, maju 1 jika sesudah. Perhatikan angka nol.",
+    "explanation": "8.000 + 1 = 8.001.",
+    "difficulty": 2,
+    "check": {
+      "expr": "8000 + 1",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-05-q40",
+    "skill_id": "mat-B-bil-05-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "options": [
+      "3.850",
+      "3.600",
+      "3.725",
+      "3.350"
+    ],
+    "prompt": "Lengkapi pola bilangan: 2.600, 2.850, 3.100, 3.350, ...",
+    "audio_text": "Lengkapi pola bilangan: 2.600, 2.850, 3.100, 3.350, ...",
+    "answer": "3.600",
+    "hint": "Cari selisih tiap dua bilangan berurutan. Selisihnya 250.",
+    "explanation": "Pola bertambah 250. Setelah 3.350 adalah 3.600.",
+    "difficulty": 2,
+    "check": {
+      "expr": "2600 + 250*4",
+      "fmt": "int"
+    }
+  }
+]

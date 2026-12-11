@@ -3,15 +3,18 @@
 Last updated: 2026-12-10
 
 ## Next up
-1. On the real Samsung Tab S2 (Android 7, 1024×768dp): cold start < 3 s, no jank on practice, TalkBack pass on Home → Practice → Feedback, Fase A option audio.
-2. Families with a child on two tablets see that child twice once after v1.4 (each device has its own random cloud key, `CloudKeys`): delete the duplicate in the parent area. A deleted child can also come back from another tablet that still has it locally.
-3. Optional: delete the unused old reCAPTCHA key `6LdfNEMu…` in Google Cloud → Fraud Defense → Keys.
-4. Remaining "text_clipped" audit items (34) are intended ellipsis on phones (home card chips, reading/create headers) and 2-line CP descriptions in the parent area.
+1. Arabic: a native-speaker teacher checks `barab/` before release (see docs/arabic-spec.md "Before release").
+2. Deploy `firestore.rules` (new optional `arabicEnabled` on child docs) BEFORE releasing the next version. The rules test was not run here (firebase CLI missing): run it first.
+3. On the real Samsung Tab S2 (Android 7, 1024×768dp): cold start < 3 s, no jank on practice, TalkBack pass on Home → Practice → Feedback, Fase A option audio, new keypad extra row ("/", "spasi", ","), a listening lesson, an Arabic topic (Arabic voice or the latin fallback).
+4. Check the official CP text: bindonesia cp_text comes from unofficial copies of BSKAP 046/H/KR/2025 (wislah.com, mejaguru.id); compare with the official PDF.
+5. Families with a child on two tablets see that child twice once after v1.4 (each device has its own random cloud key, `CloudKeys`): delete the duplicate in the parent area. A deleted child can also come back from another tablet that still has it locally.
+6. Next content: same growth for IPAS, Pancasila, B. Inggris, PAI, Seni (coverage script lists their gaps as warnings); then the per-child "school type" setting (negeri / madrasah / swasta / internasional).
 
 First prompt to type:
-> Read docs/progress.md. The Samsung Tab S2 is connected over USB. Do Next up item 1.
+> Read docs/progress.md. Do Next up item 2, then item 3 with the Tab S2 on USB.
 
 ## History
+- 2026-12-10: Content growth (not committed yet). Matematika 21 → 45 topics, 1.100 bundled items, every new answer recomputed from a `check` expression. B. Indonesia 6 → 36 topics: new Menyimak element with listening lessons (`listen_only`), 30-item drill banks, second-pass reviewed. New subject Bahasa Arab (`barab`, Kepdirjen Pendis 9941/2025, 14 topics, 372 items), off by default, per-child switch in the parent area (Room v8). App: sessions play 10 items spread by difficulty; keypad gets "/", "spasi", "," keys when needed. New `scripts/check_coverage.py` (topics per kelas, CP elements, bank size, difficulty, typeable input). Brief: docs/content-growth-brief.md.
 - 2026-12-10: PR #1 merged, v1.4 (build 5) published. Gemini voice confirmed working on a tablet with the new App Check key.
 - 2026-12-10: Gemini voice cause found and fixed in the console: new reCAPTCHA Android key that allows non-Play Store installs, registered in Firebase App Check and in `firebase_config.xml`.
 - 2026-12-10: Cut-off text. Audit heuristic fixed (`UiAuditTest`: line width is right minus left, centred text no longer flagged): text_clipped 114 → 34. Real cuts on narrow phones fixed: practice topic title and Home subject name and "Area Orang Tua" may wrap to 2 lines; phonics mic and "Sudah Ucapkan" buttons stack below 400dp. Nothing was cut on the Tab S2.

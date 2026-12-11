@@ -1,0 +1,80 @@
+{
+  "subject": "barab",
+  "fase": "C",
+  "source": {
+    "cp": "9941/2025",
+    "book": "Bahasa Arab MI: CP Kemenag (Kepdirjen Pendis 9941/2025), bahan disusun sendiri untuk Haho Learn"
+  },
+  "elements": [
+    {
+      "id": "arb-C-komponen",
+      "name": "Komponen Bahasa",
+      "cp_text": "Mengidentifikasi informasi dan bacaan sederhana tentang anggota tubuh, kebun binatang, di ruang tamu dan di ruang belajar, di perpustakaan, di kantin, dengan pola kalimat di antaranya: هٰذَا أُذُنٌ ، أَنَا أَسْمَعُ بِالْأُذُنِ ، هَلْ أَنْتَ جَوْعَانُ؟; serta mengidentifikasi informasi dan bacaan sederhana tentang jam, saya suka bahasa Arab, saya suka kegiatan liburan, piknik, dengan pola kalimat di antaranya: كَمِ السَّاعَةُ الْآنَ؟ ، أَذْهَبُ إِلَى الْمَدْرَسَةِ ، كَيْفَ قَضَيْتِ الْعُطْلَةَ؟",
+      "topics": [
+        {
+          "id": "arb-C-kom-01",
+          "title": "Anggota Tubuh dan Kebun Binatang",
+          "kelas": 5,
+          "order": 1,
+          "skills": [
+            {
+              "id": "arb-C-kom-01-s1",
+              "desc": "Mengidentifikasi anggota tubuh, hewan kebun binatang, dan fungsi indra",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/arb-C-kom-01.json"
+        },
+        {
+          "id": "arb-C-kom-02",
+          "title": "Jam dan Kegiatan Sehari-hari",
+          "kelas": 6,
+          "order": 2,
+          "skills": [
+            {
+              "id": "arb-C-kom-02-s1",
+              "desc": "Mengidentifikasi cara menyebut jam dan kata kerja kegiatan sehari-hari",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/arb-C-kom-02.json"
+        }
+      ]
+    },
+    {
+      "id": "arb-C-keterampilan",
+      "name": "Keterampilan Bahasa",
+      "cp_text": "Menerapkan keterampilan berbahasa yang meliputi kegiatan menyimak, berbicara, membaca, memirsa, menulis, dan mempresentasikan.",
+      "topics": [
+        {
+          "id": "arb-C-ket-01",
+          "title": "Hiwar: Di Perpustakaan dan Kantin",
+          "kelas": 5,
+          "order": 3,
+          "skills": [
+            {
+              "id": "arb-C-ket-01-s1",
+              "desc": "Membaca dan memahami hiwar (percakapan) pendek tentang perpustakaan dan kantin",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/arb-C-ket-01.json"
+        },
+        {
+          "id": "arb-C-ket-02",
+          "title": "Hiwar: Cerita Liburan",
+          "kelas": 6,
+          "order": 4,
+          "skills": [
+            {
+              "id": "arb-C-ket-02-s1",
+              "desc": "Membaca dan memahami hiwar (percakapan) pendek tentang liburan",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/arb-C-ket-02.json"
+        }
+      ]
+    }
+  ]
+}

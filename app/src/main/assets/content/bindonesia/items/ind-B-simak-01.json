@@ -1,0 +1,138 @@
+{
+  "id": "ind-B-simak-01",
+  "cp_ref": "046/H/KR/2025:ind-B-menyimak",
+  "title": "Pengumuman dari Ibu Guru Ratna",
+  "scene": "classroom",
+  "listen_only": true,
+  "paragraphs": [
+    "Pengumuman dari Ibu Guru Ratna untuk kelas tiga. Anak-anak, perhatikan baik-baik.",
+    "Hari Jumat depan, kelas tiga akan berkunjung ke kebun salak di Sleman. Kita berangkat pukul tujuh pagi dari halaman sekolah. Setiap anak harus membawa botol minum, topi, dan buku catatan. Jangan membawa mainan karena kita akan berjalan cukup jauh. Pakailah sepatu yang nyaman. Sarapan dulu di rumah, ya. Bawa juga kantong kecil untuk sampahmu agar kebun tetap bersih.",
+    "Di kebun nanti, kita akan melihat cara memetik salak dan bertanya kepada Pak Karto, pemilik kebun. Setelah itu kita makan siang bersama di bawah pohon. Kita pulang pukul dua siang.",
+    "Mintalah tanda tangan orang tua pada surat izin, lalu kumpulkan paling lambat hari Rabu. Terima kasih."
+  ],
+  "audio_text": "Pengumuman dari Ibu Guru Ratna untuk kelas tiga. Anak-anak, perhatikan baik-baik. Hari Jumat depan, kelas tiga akan berkunjung ke kebun salak di Sleman. Kita berangkat pukul tujuh pagi dari halaman sekolah. Setiap anak harus membawa botol minum, topi, dan buku catatan. Jangan membawa mainan karena kita akan berjalan cukup jauh. Pakailah sepatu yang nyaman. Sarapan dulu di rumah, ya. Bawa juga kantong kecil untuk sampahmu agar kebun tetap bersih. Di kebun nanti, kita akan melihat cara memetik salak dan bertanya kepada Pak Karto, pemilik kebun. Setelah itu kita makan siang bersama di bawah pohon. Kita pulang pukul dua siang. Mintalah tanda tangan orang tua pada surat izin, lalu kumpulkan paling lambat hari Rabu. Terima kasih.",
+  "vocabulary": [
+    {
+      "word": "Pengumuman",
+      "meaning": "Pesan atau kabar yang disampaikan kepada banyak orang."
+    },
+    {
+      "word": "Nyaman",
+      "meaning": "Enak dipakai dan tidak membuat sakit."
+    },
+    {
+      "word": "Izin",
+      "meaning": "Persetujuan dari orang yang berhak."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ind-B-simak-01-q1",
+      "skill_id": "ind-B-simak-01-s1",
+      "cp_ref": "046/H/KR/2025:ind-B-menyimak",
+      "type": "mcq",
+      "prompt": "Ke mana kelas tiga akan berkunjung?",
+      "audio_text": "Ke mana kelas tiga akan berkunjung?",
+      "options": [
+        "Kebun salak di Sleman",
+        "Pasar buah di Bantul",
+        "Kebun teh di Bogor",
+        "Pantai di Gunungkidul"
+      ],
+      "answer": "Kebun salak di Sleman",
+      "hint": "Dengarkan bagian awal pengumuman.",
+      "explanation": "Kelas tiga berkunjung ke kebun salak di Sleman.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-B-simak-01-q2",
+      "skill_id": "ind-B-simak-01-s1",
+      "cp_ref": "046/H/KR/2025:ind-B-menyimak",
+      "type": "mcq",
+      "prompt": "Barang apa yang TIDAK boleh dibawa?",
+      "audio_text": "Barang apa yang TIDAK boleh dibawa?",
+      "options": [
+        "Botol minum",
+        "Mainan",
+        "Topi",
+        "Buku catatan"
+      ],
+      "answer": "Mainan",
+      "hint": "Dengarkan kata jangan.",
+      "explanation": "Anak-anak dilarang membawa mainan.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-B-simak-01-q3",
+      "skill_id": "ind-B-simak-01-s1",
+      "cp_ref": "046/H/KR/2025:ind-B-menyimak",
+      "type": "mcq",
+      "prompt": "Apa yang dilakukan setelah melihat cara memetik salak dan bertanya kepada Pak Karto?",
+      "audio_text": "Apa yang dilakukan setelah melihat cara memetik salak dan bertanya kepada Pak Karto?",
+      "options": [
+        "Berangkat dari halaman sekolah",
+        "Mengumpulkan surat izin",
+        "Makan siang bersama di bawah pohon",
+        "Membeli salak untuk oleh-oleh"
+      ],
+      "answer": "Makan siang bersama di bawah pohon",
+      "hint": "Perhatikan urutan kegiatan.",
+      "explanation": "Setelah itu mereka makan siang bersama.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-B-simak-01-q4",
+      "skill_id": "ind-B-simak-01-s1",
+      "cp_ref": "046/H/KR/2025:ind-B-menyimak",
+      "type": "mcq",
+      "prompt": "Arti kata \"nyaman\" pada sepatu yang nyaman adalah ...",
+      "audio_text": "Arti kata \"nyaman\" pada sepatu yang nyaman adalah titik-titik",
+      "options": [
+        "sangat mahal",
+        "berwarna terang",
+        "berat dan besar",
+        "enak dipakai"
+      ],
+      "answer": "enak dipakai",
+      "hint": "Pikirkan sepatu untuk jalan jauh.",
+      "explanation": "Nyaman berarti enak dipakai.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-B-simak-01-q5",
+      "skill_id": "ind-B-simak-01-s1",
+      "cp_ref": "046/H/KR/2025:ind-B-menyimak",
+      "type": "mcq",
+      "prompt": "Isi pengumuman itu terutama tentang ...",
+      "audio_text": "Isi pengumuman itu terutama tentang titik-titik",
+      "options": [
+        "rencana kunjungan kelas tiga ke kebun salak",
+        "jadwal ujian sekolah",
+        "cara menanam salak",
+        "harga buah salak"
+      ],
+      "answer": "rencana kunjungan kelas tiga ke kebun salak",
+      "hint": "Apa yang paling banyak dibicarakan?",
+      "explanation": "Seluruh pengumuman membahas kunjungan ke kebun salak.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-B-simak-01-q6",
+      "skill_id": "ind-B-simak-01-s1",
+      "cp_ref": "046/H/KR/2025:ind-B-menyimak",
+      "type": "mcq",
+      "prompt": "Mengapa surat izin harus ditandatangani orang tua?",
+      "audio_text": "Mengapa surat izin harus ditandatangani orang tua?",
+      "options": [
+        "Supaya surat tampak bagus",
+        "Agar orang tua tahu dan mengizinkan anak pergi",
+        "Agar anak tidak makan siang",
+        "Karena Pak Karto yang meminta"
+      ],
+      "answer": "Agar orang tua tahu dan mengizinkan anak pergi",
+      "hint": "Pikirkan peran orang tua.",
+      "explanation": "Orang tua perlu tahu dan menyetujui kegiatan anak.",
+      "difficulty": 2
+    }
+  ]
+}

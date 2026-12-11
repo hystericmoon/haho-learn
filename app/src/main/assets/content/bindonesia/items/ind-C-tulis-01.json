@@ -6,7 +6,12 @@
     "type": "mcq",
     "prompt": "Kata hubung yang tepat: \"Butet tetap berangkat ke perpustakaan ___ hujan turun rintik-rintik.\"",
     "audio_text": "Kata hubung apa yang tepat untuk melengkapi kalimat: Butet tetap berangkat ke perpustakaan titik-titik hujan turun rintik-rintik?",
-    "options": ["meskipun", "karena", "sehingga", "dan"],
+    "options": [
+      "meskipun",
+      "karena",
+      "sehingga",
+      "dan"
+    ],
     "answer": "meskipun",
     "hint": "Dua bagian kalimat tersebut menyatakan hal yang berlawanan (tetap berangkat walau hujan).",
     "explanation": "Kata hubung 'meskipun' menyatakan hubungan pertentangan dalam kalimat majemuk bertingkat.",
@@ -19,7 +24,12 @@
     "type": "mcq",
     "prompt": "Kalimat \"Angin sore berbisik lembut di antara daun kelapa\" menggunakan majas ...",
     "audio_text": "Kalimat angin sore berbisik lembut di antara daun kelapa menggunakan majas apa?",
-    "options": ["Personifikasi", "Hiperbola", "Metafora", "Repetisi"],
+    "options": [
+      "Personifikasi",
+      "Hiperbola",
+      "Metafora",
+      "Repetisi"
+    ],
     "answer": "Personifikasi",
     "hint": "Benda mati (angin) diberi sifat manusia (berbisik).",
     "explanation": "Majas personifikasi mengumpamakan benda mati seolah memiliki perilaku manusia, seperti angin 'berbisik'.",
@@ -32,10 +42,14 @@
     "type": "match",
     "prompt": "Pasangkan setiap kata dengan SINONIM (persamaan kata)-nya!",
     "audio_text": "Pasangkan kata lestari, cermat, dan gembira dengan sinonimnya.",
-    "options": ["Lestari=Abadi", "Cermat=Teliti", "Gembira=Riang"],
-    "answer": "Lestari=Abadi|Cermat=Teliti|Gembira=Riang",
+    "options": [
+      "Tekun=Rajin",
+      "Cermat=Teliti",
+      "Gembira=Riang"
+    ],
+    "answer": "Tekun=Rajin|Cermat=Teliti|Gembira=Riang",
     "hint": "Sinonim artinya kata yang memiliki makna sama atau sangat dekat.",
-    "explanation": "Lestari bersinonim dengan abadi, cermat dengan teliti, dan gembira dengan riang.",
+    "explanation": "Tekun bersinonim dengan rajin, cermat dengan teliti, dan gembira dengan riang.",
     "difficulty": 2
   },
   {
@@ -45,10 +59,481 @@
     "type": "mcq",
     "prompt": "Antonim (lawan kata) dari kata \"hemat\" adalah ...",
     "audio_text": "Apakah antonim atau lawan kata dari kata hemat?",
-    "options": ["Boros", "Rajin", "Cermat", "Sederhana"],
+    "options": [
+      "Boros",
+      "Rajin",
+      "Cermat",
+      "Sederhana"
+    ],
     "answer": "Boros",
     "hint": "Hemat berarti cermat memakai uang atau sumber daya; kebalikannya adalah?",
     "explanation": "Lawan kata dari hemat adalah boros.",
     "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-01-q5",
+    "skill_id": "ind-C-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Sinonim kata \"pandai\" adalah ...",
+    "audio_text": "Sinonim kata pandai adalah titik-titik",
+    "options": [
+      "cerdas",
+      "malas",
+      "rajin",
+      "sopan"
+    ],
+    "answer": "cerdas",
+    "hint": "Sinonim = kata yang maknanya sama.",
+    "explanation": "Pandai dan cerdas sama-sama berarti memiliki kecerdasan.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-C-tulis-01-q6",
+    "skill_id": "ind-C-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Antonim kata \"rajin\" adalah ...",
+    "audio_text": "Antonim kata rajin adalah titik-titik",
+    "options": [
+      "tekun",
+      "malas",
+      "giat",
+      "cermat"
+    ],
+    "answer": "malas",
+    "hint": "Cari kata yang maknanya berlawanan.",
+    "explanation": "Lawan kata rajin adalah malas.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-01-q7",
+    "skill_id": "ind-C-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Sinonim kata \"indah\" adalah ...",
+    "audio_text": "Sinonim kata indah adalah titik-titik",
+    "options": [
+      "kotor",
+      "luas",
+      "cantik",
+      "segar"
+    ],
+    "answer": "cantik",
+    "hint": "Pilih kata dengan makna sama.",
+    "explanation": "Indah dan cantik bermakna hampir sama.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-01-q8",
+    "skill_id": "ind-C-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Antonim kata \"ramai\" adalah ...",
+    "audio_text": "Antonim kata ramai adalah titik-titik",
+    "options": [
+      "riuh",
+      "gaduh",
+      "padat",
+      "sepi"
+    ],
+    "answer": "sepi",
+    "hint": "Kebalikan dari banyak suara dan banyak orang.",
+    "explanation": "Lawan kata ramai adalah sepi.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-01-q9",
+    "skill_id": "ind-C-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kata hubung yang tepat: \"Hujan turun deras, ___ upacara tetap berjalan.\"",
+    "audio_text": "Kata hubung yang tepat: Hujan turun deras, titik-titik upacara tetap berjalan.",
+    "options": [
+      "tetapi",
+      "karena",
+      "sehingga",
+      "atau"
+    ],
+    "answer": "tetapi",
+    "hint": "Dua bagian kalimat saling berlawanan.",
+    "explanation": "Tetapi dipakai untuk menyatakan pertentangan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-01-q10",
+    "skill_id": "ind-C-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kata hubung yang tepat: \"Adi rajin belajar ___ nilainya bagus.\"",
+    "audio_text": "Kata hubung yang tepat: Adi rajin belajar titik-titik nilainya bagus.",
+    "options": [
+      "tetapi",
+      "sehingga",
+      "meskipun",
+      "atau"
+    ],
+    "answer": "sehingga",
+    "hint": "Bagian kedua adalah akibat dari bagian pertama.",
+    "explanation": "Sehingga menyatakan akibat.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-C-tulis-01-q11",
+    "skill_id": "ind-C-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kata hubung yang tepat: \"Ibu membeli apel ___ jeruk di pasar.\"",
+    "audio_text": "Kata hubung yang tepat: Ibu membeli apel titik-titik jeruk di pasar.",
+    "options": [
+      "tetapi",
+      "karena",
+      "dan",
+      "sehingga"
+    ],
+    "answer": "dan",
+    "hint": "Dua hal dibeli sekaligus.",
+    "explanation": "Dan menyatakan penjumlahan atau penggabungan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-01-q12",
+    "skill_id": "ind-C-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kata hubung yang tepat: \"Kita boleh memilih naik bus ___ kereta.\"",
+    "audio_text": "Kata hubung yang tepat: Kita boleh memilih naik bus titik-titik kereta.",
+    "options": [
+      "karena",
+      "sehingga",
+      "tetapi",
+      "atau"
+    ],
+    "answer": "atau",
+    "hint": "Ada dua pilihan.",
+    "explanation": "Atau menyatakan pilihan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-01-q13",
+    "skill_id": "ind-C-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kata hubung yang tepat: \"Kami tidak jadi bermain ___ hari hujan.\"",
+    "audio_text": "Kata hubung yang tepat: Kami tidak jadi bermain titik-titik hari hujan.",
+    "options": [
+      "karena",
+      "sehingga",
+      "tetapi",
+      "agar"
+    ],
+    "answer": "karena",
+    "hint": "Bagian kedua adalah sebab.",
+    "explanation": "Karena menyatakan sebab.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-01-q14",
+    "skill_id": "ind-C-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kata hubung yang tepat: \"Kami berlatih setiap hari ___ menang lomba.\"",
+    "audio_text": "Kata hubung yang tepat: Kami berlatih setiap hari titik-titik menang lomba.",
+    "options": [
+      "karena",
+      "agar",
+      "meskipun",
+      "tetapi"
+    ],
+    "answer": "agar",
+    "hint": "Kata ini menyatakan tujuan.",
+    "explanation": "Agar menyatakan tujuan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-01-q15",
+    "skill_id": "ind-C-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kata hubung yang tepat: \"Lia menabung ___ dapat membeli buku.\"",
+    "audio_text": "Kata hubung yang tepat: Lia menabung titik-titik dapat membeli buku.",
+    "options": [
+      "walaupun",
+      "sebab",
+      "supaya",
+      "tetapi"
+    ],
+    "answer": "supaya",
+    "hint": "Menabung punya tujuan.",
+    "explanation": "Supaya menyatakan tujuan.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-C-tulis-01-q16",
+    "skill_id": "ind-C-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kata hubung yang tepat: \"Ia belajar keras ___ ia sedang sakit.\"",
+    "audio_text": "Kata hubung yang tepat: Ia belajar keras titik-titik ia sedang sakit.",
+    "options": [
+      "sehingga",
+      "karena",
+      "lalu",
+      "walaupun"
+    ],
+    "answer": "walaupun",
+    "hint": "Belajar keras padahal sedang sakit.",
+    "explanation": "Walaupun menyatakan pertentangan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-01-q17",
+    "skill_id": "ind-C-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat \"Matahari tersenyum menyambut pagi\" memakai majas ...",
+    "audio_text": "Kalimat Matahari tersenyum menyambut pagi memakai majas titik-titik",
+    "options": [
+      "personifikasi",
+      "hiperbola",
+      "perumpamaan",
+      "ironi"
+    ],
+    "answer": "personifikasi",
+    "hint": "Benda mati diberi perilaku manusia.",
+    "explanation": "Matahari tidak dapat tersenyum, jadi ini personifikasi.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-01-q18",
+    "skill_id": "ind-C-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat yang memakai personifikasi adalah ...",
+    "audio_text": "Kalimat yang memakai personifikasi adalah titik-titik",
+    "options": [
+      "Pohon kelapa tumbuh di tepi pantai.",
+      "Pohon kelapa melambai-lambai di tepi pantai.",
+      "Pohon kelapa itu dijual di pasar.",
+      "Pohon kelapa itu tinggi sekali."
+    ],
+    "answer": "Pohon kelapa melambai-lambai di tepi pantai.",
+    "hint": "Cari benda yang bertingkah seperti manusia.",
+    "explanation": "Melambai-lambai adalah perilaku manusia yang diberikan kepada pohon.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-01-q19",
+    "skill_id": "ind-C-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan kata dengan ANTONIM-nya!",
+    "audio_text": "Pasangkan kata dengan ANTONIM-nya!",
+    "options": [
+      "besar=kecil",
+      "naik=turun",
+      "siang=malam"
+    ],
+    "answer": "besar=kecil|naik=turun|siang=malam",
+    "hint": "Antonim = lawan kata.",
+    "explanation": "Besar lawannya kecil, naik lawannya turun, siang lawannya malam.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-01-q20",
+    "skill_id": "ind-C-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan kata dengan SINONIM-nya!",
+    "audio_text": "Pasangkan kata dengan SINONIM-nya!",
+    "options": [
+      "murid=siswa",
+      "bahagia=senang",
+      "kuat=kokoh"
+    ],
+    "answer": "murid=siswa|bahagia=senang|kuat=kokoh",
+    "hint": "Sinonim = kata yang maknanya sama.",
+    "explanation": "Murid sama dengan siswa, bahagia dengan senang, kuat dengan kokoh.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-C-tulis-01-q21",
+    "skill_id": "ind-C-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan kata hubung dengan hubungan maknanya!",
+    "audio_text": "Pasangkan kata hubung dengan hubungan maknanya!",
+    "options": [
+      "karena=sebab",
+      "tetapi=pertentangan",
+      "dan=penambahan"
+    ],
+    "answer": "karena=sebab|tetapi=pertentangan|dan=penambahan",
+    "hint": "Pikirkan fungsi tiap kata hubung.",
+    "explanation": "Karena menyatakan sebab, tetapi menyatakan pertentangan, dan menyatakan penambahan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-01-q22",
+    "skill_id": "ind-C-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat tentang Ayah! Kata pertama diawali huruf kapital.",
+    "audio_text": "Susun kata menjadi kalimat tentang Ayah! Kata pertama diawali huruf kapital.",
+    "options": [
+      "koran",
+      "di",
+      "teras",
+      "Ayah",
+      "membaca"
+    ],
+    "answer": "Ayah,membaca,koran,di,teras",
+    "hint": "Subjek lebih dulu, lalu predikat.",
+    "explanation": "Kalimat yang tepat: Ayah membaca koran di teras.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-01-q23",
+    "skill_id": "ind-C-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat tentang Rina! Kata pertama diawali huruf kapital.",
+    "audio_text": "Susun kata menjadi kalimat tentang Rina! Kata pertama diawali huruf kapital.",
+    "options": [
+      "sehingga",
+      "menjadi",
+      "juara",
+      "Rina",
+      "rajin",
+      "belajar"
+    ],
+    "answer": "Rina,rajin,belajar,sehingga,menjadi,juara",
+    "hint": "Kata sehingga menghubungkan sebab dan akibat.",
+    "explanation": "Kalimat yang tepat: Rina rajin belajar sehingga menjadi juara.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-01-q24",
+    "skill_id": "ind-C-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan kata dengan lawan katanya.",
+    "audio_text": "Pasangkan kata dengan lawan katanya. Pasangkan: gelap dengan terang; tinggi dengan rendah; ramai dengan sepi.",
+    "options": [
+      "gelap=terang",
+      "tinggi=rendah",
+      "ramai=sepi"
+    ],
+    "answer": "gelap=terang|tinggi=rendah|ramai=sepi",
+    "hint": "Lawan dari tidak ada cahaya.",
+    "explanation": "Antonim gelap adalah terang.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-01-q25",
+    "skill_id": "ind-C-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kata hubung yang tepat: \"Saya makan ___ perut saya lapar.\"",
+    "audio_text": "Saya makan titik-titik perut saya lapar. Pilih: karena, meskipun, tetapi, atau sehingga.",
+    "options": [
+      "karena",
+      "meskipun",
+      "tetapi",
+      "sehingga"
+    ],
+    "answer": "karena",
+    "hint": "Lapar adalah sebab makan.",
+    "explanation": "Karena menyatakan sebab.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-C-tulis-01-q26",
+    "skill_id": "ind-C-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan kata dengan lawan katanya.",
+    "audio_text": "Pasangkan kata dengan lawan katanya. Pasangkan: basah dengan kering; rajin dengan malas; kuat dengan lemah.",
+    "options": [
+      "basah=kering",
+      "rajin=malas",
+      "kuat=lemah"
+    ],
+    "answer": "basah=kering|rajin=malas|kuat=lemah",
+    "hint": "Kebalikan dari terkena air.",
+    "explanation": "Antonim basah adalah kering.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-01-q27",
+    "skill_id": "ind-C-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Sinonim kata \"tangkas\" adalah ...",
+    "audio_text": "Sinonim kata tangkas adalah titik-titik",
+    "options": [
+      "lamban",
+      "ragu",
+      "lincah",
+      "lemah"
+    ],
+    "answer": "lincah",
+    "hint": "Tangkas berarti gesit.",
+    "explanation": "Tangkas dan lincah sama-sama bermakna cekatan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-01-q28",
+    "skill_id": "ind-C-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Antonim kata \"murah\" (harga) adalah ...",
+    "audio_text": "Antonim kata murah (harga) adalah titik-titik",
+    "options": [
+      "tinggi",
+      "sedikit",
+      "berat",
+      "mahal"
+    ],
+    "answer": "mahal",
+    "hint": "Berhubungan dengan harga.",
+    "explanation": "Lawan kata murah adalah mahal.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-01-q29",
+    "skill_id": "ind-C-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Pasangan kata yang bersinonim adalah ...",
+    "audio_text": "Pasangan kata yang bersinonim adalah titik-titik",
+    "options": [
+      "pintar - cerdas",
+      "tinggi - rendah",
+      "maju - mundur",
+      "senang - sedih"
+    ],
+    "answer": "pintar - cerdas",
+    "hint": "Cari pasangan yang maknanya sama.",
+    "explanation": "Pintar dan cerdas bermakna sama. Pasangan lain berlawanan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-01-q30",
+    "skill_id": "ind-C-tulis-01-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Pasangan kata yang berantonim adalah ...",
+    "audio_text": "Pasangan kata yang berantonim adalah titik-titik",
+    "options": [
+      "cantik - elok",
+      "kaya - miskin",
+      "besar - raya",
+      "sehat - bugar"
+    ],
+    "answer": "kaya - miskin",
+    "hint": "Cari pasangan yang maknanya berlawanan.",
+    "explanation": "Kaya dan miskin berlawanan. Pasangan lain bersinonim.",
+    "difficulty": 3
   }
 ]

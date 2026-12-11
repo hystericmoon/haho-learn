@@ -1,0 +1,138 @@
+{
+  "id": "ind-B-simak-02",
+  "cp_ref": "046/H/KR/2025:ind-B-menyimak",
+  "title": "Surat Rani untuk Dodi",
+  "scene": "library",
+  "listen_only": true,
+  "paragraphs": [
+    "Kupang, 12 Oktober 2026. Kepada Dodi yang baik di Makassar. Salam sayang selalu.",
+    "Apa kabar, Dodi? Semoga kamu dan keluargamu sehat selalu. Aku di Kupang baik-baik saja. Minggu lalu sekolahku mengadakan lomba menenun kain sederhana. Aku ikut dan mendapat juara dua. Teman-temanku bertepuk tangan ketika namaku dipanggil. Kainku berwarna biru dan kuning. Ibu membantuku memilih benang yang bagus, dan Ayah membelikan es kelapa muda untuk merayakannya. Setiap sore aku berlatih menenun bersama Ibu di teras rumah. Ibu bilang tangan yang sabar akan menghasilkan kain yang rapi.",
+    "Kapan-kapan kalau kamu libur panjang, datanglah ke Kupang. Kita bisa berjalan-jalan ke pantai dan makan jagung bose bersama. Aku juga ingin mendengar ceritamu tentang lomba lari di sekolahmu. Aku masih ingat saat kita bermain layang-layang di lapangan dekat sekolah dulu.",
+    "Cukup dulu suratku ini. Sampaikan salamku untuk Ayah dan Ibumu. Semoga kita segera bertemu. Jaga kesehatan dan makan teratur, ya. Balaslah suratku kalau sempat. Sahabatmu, Rani."
+  ],
+  "audio_text": "Kupang, 12 Oktober 2026. Kepada Dodi yang baik di Makassar. Salam sayang selalu. Apa kabar, Dodi? Semoga kamu dan keluargamu sehat selalu. Aku di Kupang baik-baik saja. Minggu lalu sekolahku mengadakan lomba menenun kain sederhana. Aku ikut dan mendapat juara dua. Teman-temanku bertepuk tangan ketika namaku dipanggil. Kainku berwarna biru dan kuning. Ibu membantuku memilih benang yang bagus, dan Ayah membelikan es kelapa muda untuk merayakannya. Setiap sore aku berlatih menenun bersama Ibu di teras rumah. Ibu bilang tangan yang sabar akan menghasilkan kain yang rapi. Kapan-kapan kalau kamu libur panjang, datanglah ke Kupang. Kita bisa berjalan-jalan ke pantai dan makan jagung bose bersama. Aku juga ingin mendengar ceritamu tentang lomba lari di sekolahmu. Aku masih ingat saat kita bermain layang-layang di lapangan dekat sekolah dulu. Cukup dulu suratku ini. Sampaikan salamku untuk Ayah dan Ibumu. Semoga kita segera bertemu. Jaga kesehatan dan makan teratur, ya. Balaslah suratku kalau sempat. Sahabatmu, Rani.",
+  "vocabulary": [
+    {
+      "word": "Menenun",
+      "meaning": "Membuat kain dari benang yang disilangkan dengan alat tenun."
+    },
+    {
+      "word": "Juara",
+      "meaning": "Pemenang dalam sebuah lomba."
+    },
+    {
+      "word": "Salam",
+      "meaning": "Ucapan hormat atau kabar baik untuk seseorang."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ind-B-simak-02-q1",
+      "skill_id": "ind-B-simak-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-B-menyimak",
+      "type": "mcq",
+      "prompt": "Lomba apa yang diikuti Rani?",
+      "audio_text": "Lomba apa yang diikuti Rani?",
+      "options": [
+        "Menenun kain sederhana",
+        "Lomba lari",
+        "Lomba menyanyi",
+        "Lomba menggambar"
+      ],
+      "answer": "Menenun kain sederhana",
+      "hint": "Dengarkan bagian isi surat.",
+      "explanation": "Rani ikut lomba menenun kain sederhana.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-B-simak-02-q2",
+      "skill_id": "ind-B-simak-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-B-menyimak",
+      "type": "mcq",
+      "prompt": "Bagian surat \"Kupang, 12 Oktober 2026\" disebut ...",
+      "audio_text": "Bagian surat \"Kupang, 12 Oktober 2026\" disebut titik-titik",
+      "options": [
+        "salam pembuka",
+        "tempat dan tanggal surat",
+        "isi surat",
+        "salam penutup"
+      ],
+      "answer": "tempat dan tanggal surat",
+      "hint": "Bagian ini ada di awal surat.",
+      "explanation": "Bagian itu menyebut tempat dan tanggal penulisan.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-B-simak-02-q3",
+      "skill_id": "ind-B-simak-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-B-menyimak",
+      "type": "mcq",
+      "prompt": "Rani mendapat juara ke berapa?",
+      "audio_text": "Rani mendapat juara ke berapa?",
+      "options": [
+        "Juara satu",
+        "Juara tiga",
+        "Juara dua",
+        "Tidak juara"
+      ],
+      "answer": "Juara dua",
+      "hint": "Dengarkan hasil lomba.",
+      "explanation": "Rani mendapat juara dua.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-B-simak-02-q4",
+      "skill_id": "ind-B-simak-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-B-menyimak",
+      "type": "mcq",
+      "prompt": "Mengapa Rani mengundang Dodi ke Kupang?",
+      "audio_text": "Mengapa Rani mengundang Dodi ke Kupang?",
+      "options": [
+        "Karena Dodi sakit",
+        "Karena Rani akan pindah",
+        "Karena ada lomba lari di Kupang",
+        "Karena ia ingin berjalan-jalan bersama Dodi"
+      ],
+      "answer": "Karena ia ingin berjalan-jalan bersama Dodi",
+      "hint": "Dengarkan bagian ajakan.",
+      "explanation": "Rani ingin berjalan-jalan dan makan bersama.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-B-simak-02-q5",
+      "skill_id": "ind-B-simak-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-B-menyimak",
+      "type": "mcq",
+      "prompt": "Isi surat Rani adalah ...",
+      "audio_text": "Isi surat Rani adalah titik-titik",
+      "options": [
+        "kabar tentang lomba menenun dan ajakan berkunjung",
+        "pengumuman ujian sekolah",
+        "cara membuat kain biru",
+        "permintaan uang kepada Dodi"
+      ],
+      "answer": "kabar tentang lomba menenun dan ajakan berkunjung",
+      "hint": "Apa yang paling banyak diceritakan?",
+      "explanation": "Surat itu berisi kabar dan ajakan.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-B-simak-02-q6",
+      "skill_id": "ind-B-simak-02-s1",
+      "cp_ref": "046/H/KR/2025:ind-B-menyimak",
+      "type": "mcq",
+      "prompt": "Mengapa Rani menyampaikan salam untuk orang tua Dodi?",
+      "audio_text": "Mengapa Rani menyampaikan salam untuk orang tua Dodi?",
+      "options": [
+        "Supaya suratnya panjang",
+        "Untuk menunjukkan sopan santun dan perhatian",
+        "Agar Dodi segera membalas",
+        "Karena ia lupa menulis lain"
+      ],
+      "answer": "Untuk menunjukkan sopan santun dan perhatian",
+      "hint": "Pikirkan sikap baik dalam surat.",
+      "explanation": "Menyampaikan salam adalah tanda sopan santun.",
+      "difficulty": 2
+    }
+  ]
+}

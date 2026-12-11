@@ -1,0 +1,1122 @@
+[
+  {
+    "id": "mat-A-data-02-q1",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "input",
+    "prompt": "Turus: ||||/ |||. Berapa jumlahnya?",
+    "audio_text": "Lihat turus. Ada satu kelompok lima garis dan tiga garis. Berapa jumlahnya?",
+    "options": [],
+    "answer": "8",
+    "hint": "Empat garis dan satu coretan berarti lima.",
+    "explanation": "||||/ ||| berarti 8.",
+    "difficulty": 1,
+    "check": {
+      "expr": "8",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-data-02-q2",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "mcq",
+    "prompt": "Turus buah rambutan: ||||/ ||||/ ||. Berapa jumlahnya?",
+    "audio_text": "Turus buah rambutan: dua kelompok lima garis dan dua garis. Berapa jumlahnya? Pilih: 10, 11, 13, atau 12.",
+    "options": [
+      "10",
+      "11",
+      "13",
+      "12"
+    ],
+    "answer": "12",
+    "hint": "Satu kelompok lima garis berarti 5. Tambahkan garis sisanya.",
+    "explanation": "||||/ ||||/ || berarti 12.",
+    "difficulty": 1,
+    "check": {
+      "expr": "12",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-data-02-q3",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "input",
+    "prompt": "Lihat diagram. Berapa jumlah kue?",
+    "audio_text": "Lihat diagram. Kue tiga, roti enam, es tujuh, bakso empat. Berapa jumlah kue?",
+    "options": [],
+    "answer": "3",
+    "hint": "Lihat tinggi batang yang diberi nama itu.",
+    "explanation": "Kue berjumlah 3.",
+    "difficulty": 1,
+    "check": {
+      "expr": "3",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Kue",
+        "Roti",
+        "Es",
+        "Bakso"
+      ],
+      "counts": [
+        3,
+        6,
+        7,
+        4
+      ]
+    }
+  },
+  {
+    "id": "mat-A-data-02-q4",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "mcq",
+    "prompt": "Lihat diagram. Mana yang paling banyak?",
+    "audio_text": "Lihat diagram. Kelereng delapan, layang-layang tiga, bola enam, boneka dua. Mana yang paling banyak? Pilih: Layang-layang, Kelereng, Boneka, atau Bola.",
+    "options": [
+      "Layang-layang",
+      "Kelereng",
+      "Boneka",
+      "Bola"
+    ],
+    "answer": "Kelereng",
+    "hint": "Cari batang yang paling tinggi.",
+    "explanation": "Kelereng berjumlah 8, yaitu yang paling banyak.",
+    "difficulty": 1,
+    "check": {
+      "expr": "\"Kelereng\"",
+      "fmt": "text"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Kelereng",
+        "Layang-layang",
+        "Bola",
+        "Boneka"
+      ],
+      "counts": [
+        8,
+        3,
+        6,
+        2
+      ]
+    }
+  },
+  {
+    "id": "mat-A-data-02-q5",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "mcq",
+    "prompt": "Lihat diagram. Mana yang paling sedikit?",
+    "audio_text": "Lihat diagram. Kelereng sembilan, layang-layang tiga, bola lima, boneka empat. Mana yang paling sedikit? Pilih: Boneka, Kelereng, Layang-layang, atau Bola.",
+    "options": [
+      "Boneka",
+      "Kelereng",
+      "Layang-layang",
+      "Bola"
+    ],
+    "answer": "Layang-layang",
+    "hint": "Cari batang yang paling pendek.",
+    "explanation": "Layang-layang berjumlah 3, yaitu yang paling sedikit.",
+    "difficulty": 1,
+    "check": {
+      "expr": "\"Layang-layang\"",
+      "fmt": "text"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Kelereng",
+        "Layang-layang",
+        "Bola",
+        "Boneka"
+      ],
+      "counts": [
+        9,
+        3,
+        5,
+        4
+      ]
+    }
+  },
+  {
+    "id": "mat-A-data-02-q6",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "input",
+    "prompt": "Lihat diagram. Berapa jumlah es?",
+    "audio_text": "Lihat diagram. Kue lima, roti delapan, es empat, bakso dua. Berapa jumlah es?",
+    "options": [],
+    "answer": "4",
+    "hint": "Lihat tinggi batang yang diberi nama itu.",
+    "explanation": "Es berjumlah 4.",
+    "difficulty": 1,
+    "check": {
+      "expr": "4",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Kue",
+        "Roti",
+        "Es",
+        "Bakso"
+      ],
+      "counts": [
+        5,
+        8,
+        4,
+        2
+      ]
+    }
+  },
+  {
+    "id": "mat-A-data-02-q7",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "input",
+    "prompt": "Turus: ||||/. Berapa jumlahnya?",
+    "audio_text": "Lihat turus. Ada satu kelompok lima garis. Berapa jumlahnya?",
+    "options": [],
+    "answer": "5",
+    "hint": "Empat garis dan satu coretan berarti lima.",
+    "explanation": "||||/ berarti 5.",
+    "difficulty": 1,
+    "check": {
+      "expr": "5",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-data-02-q8",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "mcq",
+    "prompt": "Turus layang-layang: ||||/ |. Berapa jumlahnya?",
+    "audio_text": "Turus layang-layang: satu kelompok lima garis dan satu garis. Berapa jumlahnya? Pilih: 7, 8, 5, atau 6.",
+    "options": [
+      "7",
+      "8",
+      "5",
+      "6"
+    ],
+    "answer": "6",
+    "hint": "Satu kelompok lima garis berarti 5. Tambahkan garis sisanya.",
+    "explanation": "||||/ | berarti 6.",
+    "difficulty": 1,
+    "check": {
+      "expr": "6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-data-02-q9",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "input",
+    "prompt": "Lihat diagram. Berapa jumlah bola?",
+    "audio_text": "Lihat diagram. Kelereng empat, layang-layang dua, bola lima, boneka delapan. Berapa jumlah bola?",
+    "options": [],
+    "answer": "5",
+    "hint": "Lihat tinggi batang yang diberi nama itu.",
+    "explanation": "Bola berjumlah 5.",
+    "difficulty": 1,
+    "check": {
+      "expr": "5",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Kelereng",
+        "Layang-layang",
+        "Bola",
+        "Boneka"
+      ],
+      "counts": [
+        4,
+        2,
+        5,
+        8
+      ]
+    }
+  },
+  {
+    "id": "mat-A-data-02-q10",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "input",
+    "prompt": "Turus: ||||/ |. Berapa jumlahnya?",
+    "audio_text": "Lihat turus. Ada satu kelompok lima garis dan satu garis. Berapa jumlahnya?",
+    "options": [],
+    "answer": "6",
+    "hint": "Empat garis dan satu coretan berarti lima.",
+    "explanation": "||||/ | berarti 6.",
+    "difficulty": 1,
+    "check": {
+      "expr": "6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-data-02-q11",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "mcq",
+    "prompt": "Turus kelereng merah: ||||/ ||||/. Berapa jumlahnya?",
+    "audio_text": "Turus kelereng merah: dua kelompok lima garis. Berapa jumlahnya? Pilih: 10, 8, 9, atau 11.",
+    "options": [
+      "10",
+      "8",
+      "9",
+      "11"
+    ],
+    "answer": "10",
+    "hint": "Satu kelompok lima garis berarti 5. Tambahkan garis sisanya.",
+    "explanation": "||||/ ||||/ berarti 10.",
+    "difficulty": 1,
+    "check": {
+      "expr": "10",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-data-02-q12",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "input",
+    "prompt": "Lihat diagram. Berapa jumlah angkot?",
+    "audio_text": "Lihat diagram. Angkot empat, sepeda sembilan, becak dua, bus delapan. Berapa jumlah angkot?",
+    "options": [],
+    "answer": "4",
+    "hint": "Lihat tinggi batang yang diberi nama itu.",
+    "explanation": "Angkot berjumlah 4.",
+    "difficulty": 1,
+    "check": {
+      "expr": "4",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Angkot",
+        "Sepeda",
+        "Becak",
+        "Bus"
+      ],
+      "counts": [
+        4,
+        9,
+        2,
+        8
+      ]
+    }
+  },
+  {
+    "id": "mat-A-data-02-q13",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "input",
+    "prompt": "Lihat diagram. Berapa jumlah jeruk?",
+    "audio_text": "Lihat diagram. Mangga enam, jeruk tujuh, pisang empat, apel dua. Berapa jumlah jeruk?",
+    "options": [],
+    "answer": "7",
+    "hint": "Lihat tinggi batang yang diberi nama itu.",
+    "explanation": "Jeruk berjumlah 7.",
+    "difficulty": 1,
+    "check": {
+      "expr": "7",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Mangga",
+        "Jeruk",
+        "Pisang",
+        "Apel"
+      ],
+      "counts": [
+        6,
+        7,
+        4,
+        2
+      ]
+    }
+  },
+  {
+    "id": "mat-A-data-02-q14",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "input",
+    "prompt": "Turus: ||||/ ||. Berapa jumlahnya?",
+    "audio_text": "Lihat turus. Ada satu kelompok lima garis dan dua garis. Berapa jumlahnya?",
+    "options": [],
+    "answer": "7",
+    "hint": "Empat garis dan satu coretan berarti lima.",
+    "explanation": "||||/ || berarti 7.",
+    "difficulty": 1,
+    "check": {
+      "expr": "7",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-data-02-q15",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "mcq",
+    "prompt": "Turus layang-layang: ||||/ ||||/ |||. Berapa jumlahnya?",
+    "audio_text": "Turus layang-layang: dua kelompok lima garis dan tiga garis. Berapa jumlahnya? Pilih: 11, 12, 13, atau 14.",
+    "options": [
+      "11",
+      "12",
+      "13",
+      "14"
+    ],
+    "answer": "13",
+    "hint": "Satu kelompok lima garis berarti 5. Tambahkan garis sisanya.",
+    "explanation": "||||/ ||||/ ||| berarti 13.",
+    "difficulty": 1,
+    "check": {
+      "expr": "13",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-data-02-q16",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "input",
+    "prompt": "Lihat diagram. Berapa jumlah mangga?",
+    "audio_text": "Lihat diagram. Mangga sembilan, jeruk tujuh, pisang delapan, apel dua. Berapa jumlah mangga?",
+    "options": [],
+    "answer": "9",
+    "hint": "Lihat tinggi batang yang diberi nama itu.",
+    "explanation": "Mangga berjumlah 9.",
+    "difficulty": 1,
+    "check": {
+      "expr": "9",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Mangga",
+        "Jeruk",
+        "Pisang",
+        "Apel"
+      ],
+      "counts": [
+        9,
+        7,
+        8,
+        2
+      ]
+    }
+  },
+  {
+    "id": "mat-A-data-02-q17",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "mcq",
+    "prompt": "Lihat diagram. Layang-layang lebih banyak berapa dari Kelereng?",
+    "audio_text": "Lihat diagram. Kelereng enam, layang-layang sembilan, bola tiga, boneka tujuh. Layang-layang lebih banyak berapa dari kelereng? Pilih: 9, 15, 3, atau 6.",
+    "options": [
+      "9",
+      "15",
+      "3",
+      "6"
+    ],
+    "answer": "3",
+    "hint": "Cari selisih: kurangkan.",
+    "explanation": "9 - 6 = 3.",
+    "difficulty": 2,
+    "check": {
+      "expr": "9 - 6",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Kelereng",
+        "Layang-layang",
+        "Bola",
+        "Boneka"
+      ],
+      "counts": [
+        6,
+        9,
+        3,
+        7
+      ]
+    }
+  },
+  {
+    "id": "mat-A-data-02-q18",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "mcq",
+    "prompt": "Lihat diagram. Jumlah pisang dan mangga ada berapa?",
+    "audio_text": "Lihat diagram. Mangga empat, jeruk tiga, pisang tujuh, apel enam. Jumlah pisang dan mangga ada berapa? Pilih: 11, 4, 7, atau 3.",
+    "options": [
+      "11",
+      "4",
+      "7",
+      "3"
+    ],
+    "answer": "11",
+    "hint": "Gabungkan dengan penjumlahan.",
+    "explanation": "7 + 4 = 11.",
+    "difficulty": 2,
+    "check": {
+      "expr": "7 + 4",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Mangga",
+        "Jeruk",
+        "Pisang",
+        "Apel"
+      ],
+      "counts": [
+        4,
+        3,
+        7,
+        6
+      ]
+    }
+  },
+  {
+    "id": "mat-A-data-02-q19",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "mcq",
+    "prompt": "Turus buah rambutan: ||||/ |. Berapa jumlahnya?",
+    "audio_text": "Turus buah rambutan: satu kelompok lima garis dan satu garis. Berapa jumlahnya? Pilih: 5, 6, 7, atau 8.",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "answer": "6",
+    "hint": "Satu kelompok lima garis berarti 5. Tambahkan garis sisanya.",
+    "explanation": "||||/ | berarti 6.",
+    "difficulty": 2,
+    "check": {
+      "expr": "6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-data-02-q20",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "input",
+    "prompt": "Lihat diagram. Berapa selisih jumlah terbanyak dan tersedikit?",
+    "audio_text": "Lihat diagram. Angkot sembilan, sepeda lima, becak empat, bus tujuh. Berapa selisih jumlah terbanyak dan tersedikit?",
+    "options": [],
+    "answer": "5",
+    "hint": "Cari yang terbanyak dan tersedikit, lalu kurangkan.",
+    "explanation": "9 - 4 = 5.",
+    "difficulty": 2,
+    "check": {
+      "expr": "max([9, 5, 4, 7]) - min([9, 5, 4, 7])",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Angkot",
+        "Sepeda",
+        "Becak",
+        "Bus"
+      ],
+      "counts": [
+        9,
+        5,
+        4,
+        7
+      ]
+    }
+  },
+  {
+    "id": "mat-A-data-02-q21",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "order",
+    "prompt": "Lihat diagram. Urutkan jumlah dari yang paling sedikit ke paling banyak.",
+    "audio_text": "Lihat diagram. Mangga empat, jeruk tiga, pisang delapan, apel tujuh. Urutkan jumlah dari yang paling sedikit ke paling banyak. Bilangannya: Empat, Tujuh, Delapan, Tiga.",
+    "options": [
+      "4",
+      "7",
+      "8",
+      "3"
+    ],
+    "answer": "3,4,7,8",
+    "hint": "Baca semua batang, lalu urutkan.",
+    "explanation": "Urutannya 3, 4, 7, 8.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sorted_asc([4, 3, 8, 7])",
+      "fmt": "list"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Mangga",
+        "Jeruk",
+        "Pisang",
+        "Apel"
+      ],
+      "counts": [
+        4,
+        3,
+        8,
+        7
+      ]
+    }
+  },
+  {
+    "id": "mat-A-data-02-q22",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "mcq",
+    "prompt": "Turus kelereng merah: ||||/. Turus kelereng biru: ||||/ |. Berapa jumlah semua kelereng?",
+    "audio_text": "Turus kelereng merah: satu kelompok lima garis. Turus kelereng biru: satu kelompok lima garis dan satu garis. Berapa jumlah semua kelereng? Pilih: 1, 6, 11, atau 5.",
+    "options": [
+      "1",
+      "6",
+      "11",
+      "5"
+    ],
+    "answer": "11",
+    "hint": "Baca tiap turus, lalu jumlahkan.",
+    "explanation": "5 + 6 = 11.",
+    "difficulty": 2,
+    "check": {
+      "expr": "5 + 6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-data-02-q23",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "mcq",
+    "prompt": "Lihat diagram. Boneka lebih banyak berapa dari Kelereng?",
+    "audio_text": "Lihat diagram. Kelereng lima, layang-layang tiga, bola empat, boneka sembilan. Boneka lebih banyak berapa dari kelereng? Pilih: 9, 5, 14, atau 4.",
+    "options": [
+      "9",
+      "5",
+      "14",
+      "4"
+    ],
+    "answer": "4",
+    "hint": "Cari selisih: kurangkan.",
+    "explanation": "9 - 5 = 4.",
+    "difficulty": 2,
+    "check": {
+      "expr": "9 - 5",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Kelereng",
+        "Layang-layang",
+        "Bola",
+        "Boneka"
+      ],
+      "counts": [
+        5,
+        3,
+        4,
+        9
+      ]
+    }
+  },
+  {
+    "id": "mat-A-data-02-q24",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "mcq",
+    "prompt": "Lihat diagram. Jumlah apel dan pisang ada berapa?",
+    "audio_text": "Lihat diagram. Mangga lima, jeruk sembilan, pisang dua, apel delapan. Jumlah apel dan pisang ada berapa? Pilih: 10, 2, 8, atau 6.",
+    "options": [
+      "10",
+      "2",
+      "8",
+      "6"
+    ],
+    "answer": "10",
+    "hint": "Gabungkan dengan penjumlahan.",
+    "explanation": "8 + 2 = 10.",
+    "difficulty": 2,
+    "check": {
+      "expr": "8 + 2",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Mangga",
+        "Jeruk",
+        "Pisang",
+        "Apel"
+      ],
+      "counts": [
+        5,
+        9,
+        2,
+        8
+      ]
+    }
+  },
+  {
+    "id": "mat-A-data-02-q25",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "input",
+    "prompt": "Turus: ||||/ ||||/ ||||/ ||. Berapa jumlahnya?",
+    "audio_text": "Lihat turus. Ada tiga kelompok lima garis dan dua garis. Berapa jumlahnya?",
+    "options": [],
+    "answer": "17",
+    "hint": "Empat garis dan satu coretan berarti lima.",
+    "explanation": "||||/ ||||/ ||||/ || berarti 17.",
+    "difficulty": 2,
+    "check": {
+      "expr": "17",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-data-02-q26",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "mcq",
+    "prompt": "Turus buah rambutan: ||||/ ||||/ |||. Berapa jumlahnya?",
+    "audio_text": "Turus buah rambutan: dua kelompok lima garis dan tiga garis. Berapa jumlahnya? Pilih: 13, 12, 14, atau 11.",
+    "options": [
+      "13",
+      "12",
+      "14",
+      "11"
+    ],
+    "answer": "13",
+    "hint": "Satu kelompok lima garis berarti 5. Tambahkan garis sisanya.",
+    "explanation": "||||/ ||||/ ||| berarti 13.",
+    "difficulty": 2,
+    "check": {
+      "expr": "13",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-data-02-q27",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "mcq",
+    "prompt": "Turus kelereng merah: ||||/ |. Turus kelereng biru: ||||/ ||. Berapa jumlah semua kelereng?",
+    "audio_text": "Turus kelereng merah: satu kelompok lima garis dan satu garis. Turus kelereng biru: satu kelompok lima garis dan dua garis. Berapa jumlah semua kelereng? Pilih: 13, 1, 6, atau 7.",
+    "options": [
+      "13",
+      "1",
+      "6",
+      "7"
+    ],
+    "answer": "13",
+    "hint": "Baca tiap turus, lalu jumlahkan.",
+    "explanation": "6 + 7 = 13.",
+    "difficulty": 2,
+    "check": {
+      "expr": "6 + 7",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-data-02-q28",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "mcq",
+    "prompt": "Lihat diagram. Roti lebih banyak berapa dari Bakso?",
+    "audio_text": "Lihat diagram. Kue sembilan, roti tujuh, es delapan, bakso empat. Roti lebih banyak berapa dari bakso? Pilih: 4, 3, 11, atau 7.",
+    "options": [
+      "4",
+      "3",
+      "11",
+      "7"
+    ],
+    "answer": "3",
+    "hint": "Cari selisih: kurangkan.",
+    "explanation": "7 - 4 = 3.",
+    "difficulty": 2,
+    "check": {
+      "expr": "7 - 4",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Kue",
+        "Roti",
+        "Es",
+        "Bakso"
+      ],
+      "counts": [
+        9,
+        7,
+        8,
+        4
+      ]
+    }
+  },
+  {
+    "id": "mat-A-data-02-q29",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "mcq",
+    "prompt": "Lihat diagram. Jumlah roti dan bakso ada berapa?",
+    "audio_text": "Lihat diagram. Kue lima, roti sembilan, es tujuh, bakso tiga. Jumlah roti dan bakso ada berapa? Pilih: 3, 6, 9, atau 12.",
+    "options": [
+      "3",
+      "6",
+      "9",
+      "12"
+    ],
+    "answer": "12",
+    "hint": "Gabungkan dengan penjumlahan.",
+    "explanation": "9 + 3 = 12.",
+    "difficulty": 2,
+    "check": {
+      "expr": "9 + 3",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Kue",
+        "Roti",
+        "Es",
+        "Bakso"
+      ],
+      "counts": [
+        5,
+        9,
+        7,
+        3
+      ]
+    }
+  },
+  {
+    "id": "mat-A-data-02-q30",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "input",
+    "prompt": "Turus: ||||/ ||||/. Berapa jumlahnya?",
+    "audio_text": "Lihat turus. Ada dua kelompok lima garis. Berapa jumlahnya?",
+    "options": [],
+    "answer": "10",
+    "hint": "Empat garis dan satu coretan berarti lima.",
+    "explanation": "||||/ ||||/ berarti 10.",
+    "difficulty": 2,
+    "check": {
+      "expr": "10",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-data-02-q31",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "mcq",
+    "prompt": "Turus kelereng merah: ||. Turus kelereng biru: ||||/ ||||. Berapa jumlah semua kelereng?",
+    "audio_text": "Turus kelereng merah: dua garis. Turus kelereng biru: satu kelompok lima garis dan empat garis. Berapa jumlah semua kelereng? Pilih: 2, 11, 7, atau 9.",
+    "options": [
+      "2",
+      "11",
+      "7",
+      "9"
+    ],
+    "answer": "11",
+    "hint": "Baca tiap turus, lalu jumlahkan.",
+    "explanation": "2 + 9 = 11.",
+    "difficulty": 2,
+    "check": {
+      "expr": "2 + 9",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-data-02-q32",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "mcq",
+    "prompt": "Lihat diagram. Kue lebih banyak berapa dari Es?",
+    "audio_text": "Lihat diagram. Kue lima, roti tiga, es empat, bakso sembilan. Kue lebih banyak berapa dari es? Pilih: 5, 4, 9, atau 1.",
+    "options": [
+      "5",
+      "4",
+      "9",
+      "1"
+    ],
+    "answer": "1",
+    "hint": "Cari selisih: kurangkan.",
+    "explanation": "5 - 4 = 1.",
+    "difficulty": 2,
+    "check": {
+      "expr": "5 - 4",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Kue",
+        "Roti",
+        "Es",
+        "Bakso"
+      ],
+      "counts": [
+        5,
+        3,
+        4,
+        9
+      ]
+    }
+  },
+  {
+    "id": "mat-A-data-02-q33",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "mcq",
+    "prompt": "Lihat diagram. Berapa jumlah semua benda?",
+    "audio_text": "Lihat diagram. Kelereng tiga, layang-layang empat, bola delapan, boneka enam. Berapa jumlah semua benda? Pilih: 20, 18, 22, atau 21.",
+    "options": [
+      "20",
+      "18",
+      "22",
+      "21"
+    ],
+    "answer": "21",
+    "hint": "Jumlahkan semua batang.",
+    "explanation": "3 + 4 + 8 + 6 = 21.",
+    "difficulty": 3,
+    "check": {
+      "expr": "sum([3, 4, 8, 6])",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Kelereng",
+        "Layang-layang",
+        "Bola",
+        "Boneka"
+      ],
+      "counts": [
+        3,
+        4,
+        8,
+        6
+      ]
+    }
+  },
+  {
+    "id": "mat-A-data-02-q34",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "mcq",
+    "prompt": "Turus kelereng merah: ||||/ |||. Turus kelereng biru: ||||/ ||. Berapa jumlah semua kelereng?",
+    "audio_text": "Turus kelereng merah: satu kelompok lima garis dan tiga garis. Turus kelereng biru: satu kelompok lima garis dan dua garis. Berapa jumlah semua kelereng? Pilih: 7, 1, 8, atau 15.",
+    "options": [
+      "7",
+      "1",
+      "8",
+      "15"
+    ],
+    "answer": "15",
+    "hint": "Baca tiap turus, lalu jumlahkan.",
+    "explanation": "8 + 7 = 15.",
+    "difficulty": 3,
+    "check": {
+      "expr": "8 + 7",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-data-02-q35",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "input",
+    "prompt": "Turus layang-layang merah: ||||/ ||||/ |. Turus layang-layang biru: ||||. Berapa selisihnya?",
+    "audio_text": "Turus layang-layang merah: dua kelompok lima garis dan satu garis. Turus layang-layang biru: empat garis. Berapa selisihnya?",
+    "options": [],
+    "answer": "7",
+    "hint": "Baca tiap turus, lalu kurangkan.",
+    "explanation": "11 - 4 = 7.",
+    "difficulty": 3,
+    "check": {
+      "expr": "11 - 4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-data-02-q36",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "mcq",
+    "prompt": "Lihat diagram. Mangga lebih banyak berapa dari Jeruk?",
+    "audio_text": "Lihat diagram. Mangga delapan, jeruk enam, pisang dua, apel sembilan. Mangga lebih banyak berapa dari jeruk? Pilih: 2, 6, 8, atau 14.",
+    "options": [
+      "2",
+      "6",
+      "8",
+      "14"
+    ],
+    "answer": "2",
+    "hint": "Cari selisih: kurangkan.",
+    "explanation": "8 - 6 = 2.",
+    "difficulty": 3,
+    "check": {
+      "expr": "8 - 6",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Mangga",
+        "Jeruk",
+        "Pisang",
+        "Apel"
+      ],
+      "counts": [
+        8,
+        6,
+        2,
+        9
+      ]
+    }
+  },
+  {
+    "id": "mat-A-data-02-q37",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "mcq",
+    "prompt": "Lihat diagram. Jumlah bakso dan kue ada berapa?",
+    "audio_text": "Lihat diagram. Kue lima, roti delapan, es sembilan, bakso tiga. Jumlah bakso dan kue ada berapa? Pilih: 8, 3, 2, atau 5.",
+    "options": [
+      "8",
+      "3",
+      "2",
+      "5"
+    ],
+    "answer": "8",
+    "hint": "Gabungkan dengan penjumlahan.",
+    "explanation": "3 + 5 = 8.",
+    "difficulty": 3,
+    "check": {
+      "expr": "3 + 5",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Kue",
+        "Roti",
+        "Es",
+        "Bakso"
+      ],
+      "counts": [
+        5,
+        8,
+        9,
+        3
+      ]
+    }
+  },
+  {
+    "id": "mat-A-data-02-q38",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "mcq",
+    "prompt": "Turus kelereng merah: ||||/ |. Turus kelereng biru: ||||. Berapa jumlah semua kelereng?",
+    "audio_text": "Turus kelereng merah: satu kelompok lima garis dan satu garis. Turus kelereng biru: empat garis. Berapa jumlah semua kelereng? Pilih: 2, 6, 4, atau 10.",
+    "options": [
+      "2",
+      "6",
+      "4",
+      "10"
+    ],
+    "answer": "10",
+    "hint": "Baca tiap turus, lalu jumlahkan.",
+    "explanation": "6 + 4 = 10.",
+    "difficulty": 3,
+    "check": {
+      "expr": "6 + 4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-data-02-q39",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "input",
+    "prompt": "Turus layang-layang merah: ||||/ ||||. Turus layang-layang biru: ||. Berapa selisihnya?",
+    "audio_text": "Turus layang-layang merah: satu kelompok lima garis dan empat garis. Turus layang-layang biru: dua garis. Berapa selisihnya?",
+    "options": [],
+    "answer": "7",
+    "hint": "Baca tiap turus, lalu kurangkan.",
+    "explanation": "9 - 2 = 7.",
+    "difficulty": 3,
+    "check": {
+      "expr": "9 - 2",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-data-02-q40",
+    "skill_id": "mat-A-data-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "mcq",
+    "prompt": "Lihat diagram. Roti lebih banyak berapa dari Es?",
+    "audio_text": "Lihat diagram. Kue delapan, roti sembilan, es empat, bakso dua. Roti lebih banyak berapa dari es? Pilih: 13, 9, 5, atau 4.",
+    "options": [
+      "13",
+      "9",
+      "5",
+      "4"
+    ],
+    "answer": "5",
+    "hint": "Cari selisih: kurangkan.",
+    "explanation": "9 - 4 = 5.",
+    "difficulty": 3,
+    "check": {
+      "expr": "9 - 4",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Kue",
+        "Roti",
+        "Es",
+        "Bakso"
+      ],
+      "counts": [
+        8,
+        9,
+        4,
+        2
+      ]
+    }
+  }
+]

@@ -1,0 +1,543 @@
+[
+  {
+    "id": "ind-C-tulis-03-q1",
+    "skill_id": "ind-C-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat \"Ayah membaca koran, dan Ibu memasak di dapur.\" termasuk kalimat majemuk ...",
+    "audio_text": "Kalimat Ayah membaca koran, dan Ibu memasak di dapur. termasuk kalimat majemuk titik-titik",
+    "options": [
+      "setara",
+      "bertingkat",
+      "tunggal",
+      "tidak efektif"
+    ],
+    "answer": "setara",
+    "hint": "Kedua bagian kalimat sama kedudukannya.",
+    "explanation": "Dua bagian kalimat sama kedudukan dihubungkan dengan dan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-03-q2",
+    "skill_id": "ind-C-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat \"Kami pulang karena hujan turun deras.\" termasuk kalimat majemuk ...",
+    "audio_text": "Kalimat Kami pulang karena hujan turun deras. termasuk kalimat majemuk titik-titik",
+    "options": [
+      "setara",
+      "bertingkat",
+      "tunggal",
+      "tanya"
+    ],
+    "answer": "bertingkat",
+    "hint": "Ada bagian yang menjelaskan sebab.",
+    "explanation": "Bagian karena hujan turun deras adalah anak kalimat.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-03-q3",
+    "skill_id": "ind-C-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat \"Sinta menyapu lantai.\" adalah kalimat ...",
+    "audio_text": "Kalimat Sinta menyapu lantai. adalah kalimat titik-titik",
+    "options": [
+      "majemuk setara",
+      "majemuk bertingkat",
+      "tunggal",
+      "majemuk tanya"
+    ],
+    "answer": "tunggal",
+    "hint": "Hitung jumlah predikat.",
+    "explanation": "Hanya ada satu predikat sehingga kalimatnya tunggal.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-03-q4",
+    "skill_id": "ind-C-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kata hubung yang membentuk kalimat majemuk SETARA adalah ...",
+    "audio_text": "Kata hubung yang membentuk kalimat majemuk SETARA adalah titik-titik",
+    "options": [
+      "karena",
+      "agar",
+      "meskipun",
+      "dan"
+    ],
+    "answer": "dan",
+    "hint": "Kata hubung setara tidak membuat bagian kalimat menjadi anak kalimat.",
+    "explanation": "Dan, atau, tetapi, lalu, serta sedangkan adalah kata hubung setara.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-03-q5",
+    "skill_id": "ind-C-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kata hubung yang membentuk kalimat majemuk BERTINGKAT adalah ...",
+    "audio_text": "Kata hubung yang membentuk kalimat majemuk BERTINGKAT adalah titik-titik",
+    "options": [
+      "ketika",
+      "dan",
+      "atau",
+      "tetapi"
+    ],
+    "answer": "ketika",
+    "hint": "Kata hubung ini menunjukkan waktu.",
+    "explanation": "Ketika, karena, agar, dan meskipun adalah kata hubung bertingkat.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-C-tulis-03-q6",
+    "skill_id": "ind-C-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Induk kalimat pada \"Adi tersenyum ketika menerima hadiah.\" adalah ...",
+    "audio_text": "Induk kalimat pada Adi tersenyum ketika menerima hadiah. adalah titik-titik",
+    "options": [
+      "ketika menerima hadiah",
+      "Adi tersenyum",
+      "menerima hadiah",
+      "Adi tersenyum ketika"
+    ],
+    "answer": "Adi tersenyum",
+    "hint": "Induk kalimat dapat berdiri sendiri.",
+    "explanation": "Adi tersenyum dapat berdiri sendiri sebagai kalimat.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-03-q7",
+    "skill_id": "ind-C-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Anak kalimat pada \"Kami berangkat setelah hujan reda.\" adalah ...",
+    "audio_text": "Anak kalimat pada Kami berangkat setelah hujan reda. adalah titik-titik",
+    "options": [
+      "Kami berangkat",
+      "hujan",
+      "setelah hujan reda",
+      "Kami berangkat setelah"
+    ],
+    "answer": "setelah hujan reda",
+    "hint": "Anak kalimat diawali kata hubung.",
+    "explanation": "Anak kalimat dimulai kata hubung setelah.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-03-q8",
+    "skill_id": "ind-C-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kata hubung yang tepat: \"Dina membaca buku, ___ Rudi menggambar.\"",
+    "audio_text": "Kata hubung yang tepat: Dina membaca buku, titik-titik Rudi menggambar.",
+    "options": [
+      "karena",
+      "agar",
+      "sehingga",
+      "sedangkan"
+    ],
+    "answer": "sedangkan",
+    "hint": "Dua kegiatan berbeda dilakukan bersamaan.",
+    "explanation": "Sedangkan membandingkan dua hal.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-03-q9",
+    "skill_id": "ind-C-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kata hubung yang tepat: \"Tono sudah belajar, ___ nilainya belum bagus.\"",
+    "audio_text": "Kata hubung yang tepat: Tono sudah belajar, titik-titik nilainya belum bagus.",
+    "options": [
+      "tetapi",
+      "karena",
+      "agar",
+      "sehingga"
+    ],
+    "answer": "tetapi",
+    "hint": "Hasilnya berlawanan dengan harapan.",
+    "explanation": "Tetapi menyatakan pertentangan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-03-q10",
+    "skill_id": "ind-C-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kata hubung yang tepat: \"Ibu pergi ke pasar, ___ membeli sayur.\"",
+    "audio_text": "Kata hubung yang tepat: Ibu pergi ke pasar, titik-titik membeli sayur.",
+    "options": [
+      "karena",
+      "kemudian",
+      "meskipun",
+      "agar"
+    ],
+    "answer": "kemudian",
+    "hint": "Dua kegiatan terjadi berurutan.",
+    "explanation": "Kemudian menyatakan urutan.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-C-tulis-03-q11",
+    "skill_id": "ind-C-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kata hubung yang tepat: \"Kamu mau minum teh ___ susu?\"",
+    "audio_text": "Kata hubung yang tepat: Kamu mau minum teh titik-titik susu?",
+    "options": [
+      "karena",
+      "sehingga",
+      "atau",
+      "setelah"
+    ],
+    "answer": "atau",
+    "hint": "Ada dua pilihan.",
+    "explanation": "Atau menyatakan pilihan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-03-q12",
+    "skill_id": "ind-C-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kata hubung yang tepat: \"Kami berlatih keras ___ dapat menang lomba.\"",
+    "audio_text": "Kata hubung yang tepat: Kami berlatih keras titik-titik dapat menang lomba.",
+    "options": [
+      "dan",
+      "atau",
+      "tetapi",
+      "agar"
+    ],
+    "answer": "agar",
+    "hint": "Menyatakan tujuan.",
+    "explanation": "Agar menyatakan tujuan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-03-q13",
+    "skill_id": "ind-C-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kata hubung yang tepat: \"___ hujan lebat, Budi tetap berangkat sekolah.\"",
+    "audio_text": "Kata hubung yang tepat: titik-titik hari sudah malam, Budi belum pulang.",
+    "options": [
+      "Meskipun",
+      "Karena",
+      "Agar",
+      "Sehingga"
+    ],
+    "answer": "Meskipun",
+    "hint": "Budi belum pulang padahal hari malam.",
+    "explanation": "Meskipun menyatakan pertentangan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-03-q14",
+    "skill_id": "ind-C-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kata hubung yang tepat: \"Dia tidak datang ___ sakit.\"",
+    "audio_text": "Kata hubung yang tepat: Dia tidak datang titik-titik sakit.",
+    "options": [
+      "meskipun",
+      "karena",
+      "agar",
+      "tetapi"
+    ],
+    "answer": "karena",
+    "hint": "Sakit adalah sebabnya.",
+    "explanation": "Karena menyatakan sebab.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-03-q15",
+    "skill_id": "ind-C-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kata hubung yang tepat: \"___ kamu rajin berlatih, kamu pasti menang.\"",
+    "audio_text": "Kata hubung yang tepat: titik-titik kamu rajin berlatih, kamu pasti menang.",
+    "options": [
+      "Meskipun",
+      "Agar",
+      "Jika",
+      "Tetapi"
+    ],
+    "answer": "Jika",
+    "hint": "Hasil bergantung pada syarat.",
+    "explanation": "Jika menyatakan syarat.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-C-tulis-03-q16",
+    "skill_id": "ind-C-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kata hubung yang tepat: \"Ia berkata ___ ia sudah selesai mengerjakan tugas.\"",
+    "audio_text": "Kata hubung yang tepat: Ia berkata titik-titik ia sudah selesai mengerjakan tugas.",
+    "options": [
+      "dan",
+      "atau",
+      "tetapi",
+      "bahwa"
+    ],
+    "answer": "bahwa",
+    "hint": "Kata ini menghubungkan ucapan dan isinya.",
+    "explanation": "Bahwa menghubungkan ucapan dengan isinya.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-03-q17",
+    "skill_id": "ind-C-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kata hubung yang tepat: \"Saya mencuci tangan ___ makan.\"",
+    "audio_text": "Kata hubung yang tepat: Saya mencuci tangan titik-titik makan.",
+    "options": [
+      "sebelum",
+      "meskipun",
+      "agar",
+      "tetapi"
+    ],
+    "answer": "sebelum",
+    "hint": "Mencuci tangan terjadi lebih dulu.",
+    "explanation": "Sebelum menyatakan waktu lebih dulu.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-03-q18",
+    "skill_id": "ind-C-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Hubungan makna pada kata \"karena\" dalam \"Tika membawa payung karena langit mendung\" adalah ...",
+    "audio_text": "Hubungan makna pada kata karena dalam Tika membawa payung karena langit mendung adalah titik-titik",
+    "options": [
+      "pertentangan",
+      "sebab",
+      "tujuan",
+      "pilihan"
+    ],
+    "answer": "sebab",
+    "hint": "Mengapa Tika membawa payung?",
+    "explanation": "Karena menyatakan sebab.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-03-q19",
+    "skill_id": "ind-C-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan kata hubung dengan hubungan maknanya!",
+    "audio_text": "Pasangkan kata hubung dengan hubungan maknanya!",
+    "options": [
+      "dan=penjumlahan",
+      "tetapi=pertentangan",
+      "atau=pilihan"
+    ],
+    "answer": "dan=penjumlahan|tetapi=pertentangan|atau=pilihan",
+    "hint": "Ingat fungsi tiap kata hubung.",
+    "explanation": "Dan menjumlahkan, tetapi mempertentangkan, atau memilih.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-03-q20",
+    "skill_id": "ind-C-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan kata hubung bertingkat dengan maknanya!",
+    "audio_text": "Pasangkan kata hubung bertingkat dengan maknanya!",
+    "options": [
+      "jika=pengandaian",
+      "agar=tujuan",
+      "karena=sebab"
+    ],
+    "answer": "jika=pengandaian|agar=tujuan|karena=sebab",
+    "hint": "Pikirkan maksud tiap kata.",
+    "explanation": "Jika menyatakan pengandaian, agar tujuan, karena sebab.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-C-tulis-03-q21",
+    "skill_id": "ind-C-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan kalimat dengan jenisnya!",
+    "audio_text": "Pasangkan kalimat dengan jenisnya!",
+    "options": [
+      "Ayah bekerja dan Ibu memasak.=setara",
+      "Ayah bekerja karena ingin menabung.=bertingkat",
+      "Ayah bekerja.=tunggal"
+    ],
+    "answer": "Ayah bekerja dan Ibu memasak.=setara|Ayah bekerja karena ingin menabung.=bertingkat|Ayah bekerja.=tunggal",
+    "hint": "Hitung predikat dan lihat kata hubungnya.",
+    "explanation": "Dan membentuk majemuk setara, karena membentuk majemuk bertingkat.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-03-q22",
+    "skill_id": "ind-C-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat majemuk! Kata pertama diawali huruf kapital.",
+    "audio_text": "Susun kata menjadi kalimat majemuk! Kata pertama diawali huruf kapital.",
+    "options": [
+      "buku",
+      "dan",
+      "adikku",
+      "menggambar",
+      "Aku",
+      "membaca"
+    ],
+    "answer": "Aku,membaca,buku,dan,adikku,menggambar",
+    "hint": "Dua kegiatan dihubungkan dengan dan.",
+    "explanation": "Kalimat: Aku membaca buku dan adikku menggambar.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-03-q23",
+    "skill_id": "ind-C-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat bertingkat! Kata pertama diawali huruf kapital.",
+    "audio_text": "Susun kata menjadi kalimat bertingkat! Kata pertama diawali huruf kapital.",
+    "options": [
+      "hujan",
+      "sudah",
+      "reda",
+      "Kami",
+      "berangkat",
+      "ketika"
+    ],
+    "answer": "Kami,berangkat,ketika,hujan,sudah,reda",
+    "hint": "Anak kalimat dimulai dengan ketika.",
+    "explanation": "Kalimat: Kami berangkat ketika hujan sudah reda.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-03-q24",
+    "skill_id": "ind-C-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat berisi tujuan! Kata pertama diawali huruf kapital.",
+    "audio_text": "Susun kata menjadi kalimat berisi tujuan! Kata pertama diawali huruf kapital.",
+    "options": [
+      "lulus",
+      "ujian",
+      "Dia",
+      "belajar",
+      "giat",
+      "agar"
+    ],
+    "answer": "Dia,belajar,giat,agar,lulus,ujian",
+    "hint": "Tujuan dimulai dengan agar.",
+    "explanation": "Kalimat: Dia belajar giat agar lulus ujian.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-03-q25",
+    "skill_id": "ind-C-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kata hubung akibat yang tepat: \"Ia belajar giat ___ nilainya naik.\"",
+    "audio_text": "Pilih kata hubung akibat yang tepat: Ia belajar giat titik-titik nilainya naik. Pilih: sehingga, karena, tetapi, atau meskipun.",
+    "options": [
+      "sehingga",
+      "karena",
+      "tetapi",
+      "meskipun"
+    ],
+    "answer": "sehingga",
+    "hint": "Nilai naik adalah akibatnya.",
+    "explanation": "Sehingga menyatakan akibat.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-C-tulis-03-q26",
+    "skill_id": "ind-C-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan kata hubung dengan fungsinya.",
+    "audio_text": "Pasangkan kata hubung dengan fungsinya. Pasangkan: atau dengan pilihan; dan dengan penambahan; tetapi dengan pertentangan.",
+    "options": [
+      "atau=pilihan",
+      "dan=penambahan",
+      "tetapi=pertentangan"
+    ],
+    "answer": "atau=pilihan|dan=penambahan|tetapi=pertentangan",
+    "hint": "Ada dua pilihan.",
+    "explanation": "Atau menyatakan pilihan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-03-q27",
+    "skill_id": "ind-C-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan kata hubung dengan fungsinya.",
+    "audio_text": "Pasangkan kata hubung dengan fungsinya. Pasangkan: ketika dengan waktu; karena dengan sebab; agar dengan tujuan.",
+    "options": [
+      "ketika=waktu",
+      "karena=sebab",
+      "agar=tujuan"
+    ],
+    "answer": "ketika=waktu|karena=sebab|agar=tujuan",
+    "hint": "Dua kejadian terjadi bersamaan.",
+    "explanation": "Ketika menyatakan waktu bersamaan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-03-q28",
+    "skill_id": "ind-C-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat yang merupakan majemuk bertingkat adalah ...",
+    "audio_text": "Kalimat yang merupakan majemuk bertingkat adalah titik-titik",
+    "options": [
+      "Kami bermain bola dan adik bermain layang-layang.",
+      "Kami bermain bola.",
+      "Kami bermain bola, kemudian pulang.",
+      "Kami bermain bola setelah belajar."
+    ],
+    "answer": "Kami bermain bola setelah belajar.",
+    "hint": "Cari anak kalimat dengan kata hubung bertingkat.",
+    "explanation": "Setelah belajar adalah anak kalimat.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-C-tulis-03-q29",
+    "skill_id": "ind-C-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Kalimat yang merupakan majemuk setara adalah ...",
+    "audio_text": "Kalimat yang merupakan majemuk setara adalah titik-titik",
+    "options": [
+      "Ibu menyapu lantai, sedangkan Ayah mengecat pagar.",
+      "Ibu menyapu lantai karena kotor.",
+      "Ibu menyapu lantai.",
+      "Ibu menyapu lantai agar bersih."
+    ],
+    "answer": "Ibu menyapu lantai, sedangkan Ayah mengecat pagar.",
+    "hint": "Kedua bagian sama kedudukannya.",
+    "explanation": "Sedangkan menghubungkan dua klausa setara.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-C-tulis-03-q30",
+    "skill_id": "ind-C-tulis-03-s1",
+    "cp_ref": "046/H/KR/2025:ind-C-menulis",
+    "type": "mcq",
+    "prompt": "Tanda baca yang biasa dipakai sebelum kata \"tetapi\" atau \"sedangkan\" adalah ...",
+    "audio_text": "Tanda baca yang biasa dipakai sebelum kata tetapi atau sedangkan adalah titik-titik",
+    "options": [
+      "titik",
+      "koma",
+      "tanda tanya",
+      "titik dua"
+    ],
+    "answer": "koma",
+    "hint": "Ada jeda pendek sebelum kata hubung.",
+    "explanation": "Sebelum tetapi atau sedangkan dipakai koma.",
+    "difficulty": 3
+  }
+]

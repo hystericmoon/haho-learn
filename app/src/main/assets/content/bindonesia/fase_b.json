@@ -9,7 +9,7 @@
     {
       "id": "ind-B-membaca",
       "name": "Membaca & Memirsa",
-      "cp_text": "Peserta didik mampu memahami pesan dan informasi tentang kehidupan sehari-hari, teks narasi, dan puisi anak, serta memaknai kosakata baru dari teks yang dibaca atau dipirsa.",
+      "cp_text": "Pada akhir Fase B, murid mampu membaca kata-kata baru dengan fasih dari bacaan dan/atau tayangan yang dipirsa; dan memahami ide pokok, ide pendukung, pesan, dan informasi dalam teks sastra dan nonsastra berbentuk cetak dan/atau elektronik.",
       "topics": [
         {
           "id": "ind-B-baca-01",
@@ -24,19 +24,124 @@
             }
           ],
           "items_file": "items/ind-B-baca-01.json"
+        },
+        {
+          "id": "ind-B-baca-02",
+          "title": "Pipit dan Siput di Sawah",
+          "kelas": 3,
+          "order": 3,
+          "skills": [
+            {
+              "id": "ind-B-baca-02-s1",
+              "desc": "Membaca dongeng fabel, menemukan pesan, dan memahami kosakata baru",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/ind-B-baca-02.json"
+        },
+        {
+          "id": "ind-B-baca-03",
+          "title": "Kalimat Utama & Puisi Anak",
+          "kelas": 3,
+          "order": 6,
+          "skills": [
+            {
+              "id": "ind-B-baca-03-s1",
+              "desc": "Menemukan kalimat utama, gagasan pokok paragraf, dan rima pada puisi anak",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ind-B-baca-03.json"
+        },
+        {
+          "id": "ind-B-baca-04",
+          "title": "Bakau Penjaga Kampung Nelayan",
+          "kelas": 4,
+          "order": 8,
+          "skills": [
+            {
+              "id": "ind-B-baca-04-s1",
+              "desc": "Memahami paragraf, kalimat utama, dan gagasan pokok dari teks",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/ind-B-baca-04.json"
+        },
+        {
+          "id": "ind-B-baca-05",
+          "title": "Membuat Pot dari Botol Bekas",
+          "kelas": 4,
+          "order": 9,
+          "skills": [
+            {
+              "id": "ind-B-baca-05-s1",
+              "desc": "Memahami teks prosedur dan urutan langkah",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/ind-B-baca-05.json"
+        },
+        {
+          "id": "ind-B-baca-06",
+          "title": "Sinonim & Antonim",
+          "kelas": 4,
+          "order": 10,
+          "skills": [
+            {
+              "id": "ind-B-baca-06-s1",
+              "desc": "Mengenali persamaan dan lawan kata sederhana",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ind-B-baca-06.json"
+        }
+      ]
+    },
+    {
+      "id": "ind-B-menyimak",
+      "name": "Menyimak",
+      "cp_text": "Pada akhir Fase B, murid mampu memahami ide pokok suatu informasi dari teks nonsastra berbentuk teks aural (teks yang dibacakan dan/atau didengarkan); dan memahami isi teks sastra berbentuk teks aural.",
+      "topics": [
+        {
+          "id": "ind-B-simak-01",
+          "title": "Pengumuman dari Ibu Guru Ratna",
+          "kelas": 3,
+          "order": 2,
+          "skills": [
+            {
+              "id": "ind-B-simak-01-s1",
+              "desc": "Menyimak pengumuman lisan dan menemukan informasi serta gagasan pokok",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/ind-B-simak-01.json"
+        },
+        {
+          "id": "ind-B-simak-02",
+          "title": "Surat Rani untuk Dodi",
+          "kelas": 4,
+          "order": 12,
+          "skills": [
+            {
+              "id": "ind-B-simak-02-s1",
+              "desc": "Menyimak surat pribadi dan mengenali bagian-bagiannya",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/ind-B-simak-02.json"
         }
       ]
     },
     {
       "id": "ind-B-menulis",
-      "name": "Kalimat & Imbuhan",
-      "cp_text": "Peserta didik mampu menulis kalimat dengan struktur S-P-O-K, menggunakan imbuhan me- dan ber- secara tepat, serta membedakan kalimat transitif dan intransitif.",
+      "name": "Menulis",
+      "cp_text": "Pada akhir Fase B, murid mampu menulis berbagai tipe teks sederhana dengan rangkaian kalimat yang beragam; dan menggunakan kaidah kebahasaan dan kosakata baru yang memiliki makna denotatif untuk menulis teks sesuai dengan konteks.",
       "topics": [
         {
           "id": "ind-B-tulis-01",
           "title": "Kalimat S-P-O-K & Awalan me-",
           "kelas": 4,
-          "order": 2,
+          "order": 7,
           "skills": [
             {
               "id": "ind-B-tulis-01-s1",
@@ -45,6 +150,48 @@
             }
           ],
           "items_file": "items/ind-B-tulis-01.json"
+        },
+        {
+          "id": "ind-B-tulis-02",
+          "title": "Awalan ber- dan me-",
+          "kelas": 3,
+          "order": 4,
+          "skills": [
+            {
+              "id": "ind-B-tulis-02-s1",
+              "desc": "Membentuk kata dengan awalan ber- dan me- secara tepat",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ind-B-tulis-02.json"
+        },
+        {
+          "id": "ind-B-tulis-03",
+          "title": "Kata Depan di/ke/dari, Huruf Kapital & Koma",
+          "kelas": 3,
+          "order": 5,
+          "skills": [
+            {
+              "id": "ind-B-tulis-03-s1",
+              "desc": "Menulis kata depan, awalan di-, huruf kapital, dan tanda koma dengan benar",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ind-B-tulis-03.json"
+        },
+        {
+          "id": "ind-B-tulis-04",
+          "title": "Kata Baku",
+          "kelas": 4,
+          "order": 11,
+          "skills": [
+            {
+              "id": "ind-B-tulis-04-s1",
+              "desc": "Memilih kata baku sesuai ejaan yang benar",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ind-B-tulis-04.json"
         }
       ]
     }

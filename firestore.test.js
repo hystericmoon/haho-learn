@@ -355,3 +355,25 @@ test("Per-child random cloud key (up to 1000000) is valid in household, child, p
     })
   );
 });
+
+test("Child doc accepts a bool arabicEnabled and rejects a non-bool", async () => {
+  const aliceDb = testEnv.authenticatedContext(ALICE_UID).firestore();
+  const t = new Date(Date.now() - 5000);
+  const child = (id, extra) =>
+    aliceDb.collection("users").doc(ALICE_UID).collection("children").doc(id).set({
+      userId: ALICE_UID,
+      localId: 1,
+      name: "Zaid",
+      selectedKelas: 2,
+      avatarColor: "mint",
+      totalStars: 0,
+      totalStickers: 0,
+      createdAt: t,
+      updatedAt: t,
+      ...extra,
+    });
+
+  await assertSucceeds(child("child_ar_ok", { arabicEnabled: true }));
+  await assertFails(child("child_ar_bad", { arabicEnabled: "yes" }));
+  await assertFails(child("child_ar_bad2", { arabicEnabled: 1 }));
+});

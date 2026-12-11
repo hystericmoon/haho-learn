@@ -36,7 +36,9 @@ enum class SubjectKey(
     val id: String,
     val label: String,
     val supportedFases: Set<String> = setOf("A", "B", "C"),
-    val requiresParentApproval: Boolean = false
+    val requiresParentApproval: Boolean = false,
+    /** Shown only when the parent switches it on for that child (child_profiles.arabicEnabled). */
+    val requiresChildOptIn: Boolean = false
 ) {
     MATEMATIKA("matematika", "Matematika"),
     BINDONESIA("bindonesia", "B. Indonesia"),
@@ -44,17 +46,19 @@ enum class SubjectKey(
     PANCASILA("pancasila", "Pancasila"),
     SENI("seni", "Seni Rupa"),
     BINGGRIS("binggris", "B. Inggris"),
-    PAI("pai", "PAI", requiresParentApproval = true);
+    PAI("pai", "PAI", requiresParentApproval = true),
+    BARAB("barab", "Bahasa Arab", requiresChildOptIn = true);
 
-    fun isAvailableIn(fase: String, paiApproved: Boolean): Boolean {
+    fun isAvailableIn(fase: String, paiApproved: Boolean, arabicEnabled: Boolean = false): Boolean {
         if (fase.uppercase() !in supportedFases) return false
         if (requiresParentApproval && !paiApproved) return false
+        if (requiresChildOptIn && !arabicEnabled) return false
         return true
     }
 
     companion object {
-        fun availableFor(fase: String, paiApproved: Boolean): List<SubjectKey> =
-            entries.filter { it.isAvailableIn(fase, paiApproved) }
+        fun availableFor(fase: String, paiApproved: Boolean, arabicEnabled: Boolean = false): List<SubjectKey> =
+            entries.filter { it.isAvailableIn(fase, paiApproved, arabicEnabled) }
     }
 }
 
@@ -201,13 +205,27 @@ class CurriculumRepository(
 
     suspend fun loadAllCurriculaForFase(
         fase: String,
-        includePai: Boolean = false
+        includePai: Boolean = false,
+        includeArabic: Boolean = false
     ): Map<SubjectKey, FaseCurriculum> {
         val result = linkedMapOf<SubjectKey, FaseCurriculum>()
         for (subject in SubjectKey.entries) {
             if (fase.uppercase() !in subject.supportedFases) continue
             if (subject.requiresParentApproval && !includePai) continue
-            result[subject] = loadCurriculum(subject.id, fase)
+            if (subject.requiresChildOptIn && !includeArabic) continue
+            // Optional subjects: a missing or broken content folder must not break the others.
+            if (subject.requiresChildOptIn) {
+                val loaded = try {
+                    loadCurriculum(subject.id, fase)
+                } catch (e: kotlinx.coroutines.CancellationException) {
+                    throw e
+                } catch (_: Exception) {
+                    null
+                }
+                if (loaded != null) result[subject] = loaded
+            } else {
+                result[subject] = loadCurriculum(subject.id, fase)
+            }
         }
         return result
     }
@@ -352,6 +370,11 @@ class CurriculumRepository(
                 totalStickers = child.totalStickers
             )
         )
+    }
+
+    suspend fun setArabicEnabled(childId: Long, enabled: Boolean) {
+        val existing = dao.getChildProfileOnce(childId) ?: return
+        if (existing.arabicEnabled != enabled) dao.upsertChildProfile(existing.copy(arabicEnabled = enabled))
     }
 
     suspend fun updateChildProfile(
@@ -735,7 +758,8 @@ class CurriculumRepository(
                     selectedKelas = remoteKelas,
                     avatarColor = remote.avatarColor.ifBlank { "mint" },
                     totalStars = remoteStars,
-                    totalStickers = remoteStickers
+                    totalStickers = remoteStickers,
+                    arabicEnabled = remote.arabicEnabled
                 )
             } else {
                 existing.copy(
@@ -743,7 +767,8 @@ class CurriculumRepository(
                     selectedKelas = if (existing.selectedKelas in 1..6) existing.selectedKelas else remoteKelas,
                     avatarColor = remote.avatarColor.ifBlank { existing.avatarColor },
                     totalStars = maxOf(existing.totalStars, remoteStars),
-                    totalStickers = maxOf(existing.totalStickers, remoteStickers)
+                    totalStickers = maxOf(existing.totalStickers, remoteStickers),
+                    arabicEnabled = remote.arabicEnabled
                 )
             }
             if (merged != existing) {

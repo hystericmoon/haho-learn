@@ -1,0 +1,137 @@
+{
+  "id": "ind-A-baca-04",
+  "cp_ref": "046/H/KR/2025:ind-A-membaca",
+  "title": "Yohanes Membantu Kakek di Sawah",
+  "scene": "ricefield",
+  "paragraphs": [
+    "Hari Minggu, Yohanes membantu Kakek di sawah. Padi sudah menguning dan siap dipanen. Udara pagi terasa sejuk dan burung-burung berkicau.",
+    "Kakek memotong padi dengan sabit. Yohanes mengumpulkan padi ke dalam karung. Matahari semakin panas, jadi Yohanes memakai topi lebar.",
+    "Setelah selesai, Nenek datang membawa teh hangat dan singkong rebus. Mereka duduk di gubuk sambil beristirahat.",
+    "Yohanes merasa lelah, tetapi ia sangat senang karena bisa menolong Kakek. Sore harinya, mereka pulang membawa banyak beras."
+  ],
+  "audio_text": "Yohanes Membantu Kakek di Sawah. Hari Minggu, Yohanes membantu Kakek di sawah. Padi sudah menguning dan siap dipanen. Udara pagi terasa sejuk dan burung-burung berkicau. Kakek memotong padi dengan sabit. Yohanes mengumpulkan padi ke dalam karung. Matahari semakin panas, jadi Yohanes memakai topi lebar. Setelah selesai, Nenek datang membawa teh hangat dan singkong rebus. Mereka duduk di gubuk sambil beristirahat. Yohanes merasa lelah, tetapi ia sangat senang karena bisa menolong Kakek. Sore harinya, mereka pulang membawa banyak beras.",
+  "vocabulary": [
+    {
+      "word": "Menguning",
+      "meaning": "Berubah menjadi warna kuning."
+    },
+    {
+      "word": "Sabit",
+      "meaning": "Pisau melengkung untuk memotong padi."
+    },
+    {
+      "word": "Gubuk",
+      "meaning": "Rumah kecil di sawah tempat beristirahat."
+    }
+  ],
+  "questions": [
+    {
+      "id": "ind-A-baca-04-q1",
+      "skill_id": "ind-A-baca-04-s1",
+      "cp_ref": "046/H/KR/2025:ind-A-membaca",
+      "type": "mcq",
+      "prompt": "Siapa yang dibantu Yohanes di sawah?",
+      "audio_text": "Siapa yang dibantu Yohanes di sawah? Pilih: Ayah, Kakek, Guru, atau Kakak.",
+      "options": [
+        "Ayah",
+        "Kakek",
+        "Guru",
+        "Kakak"
+      ],
+      "answer": "Kakek",
+      "hint": "Baca kembali ceritanya.",
+      "explanation": "Yohanes membantu Kakek di sawah.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-A-baca-04-q2",
+      "skill_id": "ind-A-baca-04-s1",
+      "cp_ref": "046/H/KR/2025:ind-A-membaca",
+      "type": "mcq",
+      "prompt": "Alat apa yang dipakai Kakek untuk memotong padi?",
+      "audio_text": "Alat apa yang dipakai Kakek untuk memotong padi? Pilih: Cangkul, Gunting, Sabit, atau Pisau dapur.",
+      "options": [
+        "Cangkul",
+        "Gunting",
+        "Sabit",
+        "Pisau dapur"
+      ],
+      "answer": "Sabit",
+      "hint": "Baca kembali ceritanya.",
+      "explanation": "Kakek memotong padi dengan sabit.",
+      "difficulty": 1
+    },
+    {
+      "id": "ind-A-baca-04-q3",
+      "skill_id": "ind-A-baca-04-s1",
+      "cp_ref": "046/H/KR/2025:ind-A-membaca",
+      "type": "mcq",
+      "prompt": "Apa arti kata menguning?",
+      "audio_text": "Apa arti kata menguning? Pilih: Menjadi basah, Menjadi besar, Menjadi hitam, atau Berubah menjadi warna kuning.",
+      "options": [
+        "Menjadi basah",
+        "Menjadi besar",
+        "Menjadi hitam",
+        "Berubah menjadi warna kuning"
+      ],
+      "answer": "Berubah menjadi warna kuning",
+      "hint": "Ketuk kartu Kamus Kecil kata Menguning.",
+      "explanation": "Padi menguning berarti berubah menjadi kuning.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-A-baca-04-q4",
+      "skill_id": "ind-A-baca-04-s1",
+      "cp_ref": "046/H/KR/2025:ind-A-membaca",
+      "type": "mcq",
+      "prompt": "Apa yang dilakukan Yohanes setelah Kakek memotong padi?",
+      "audio_text": "Apa yang dilakukan Yohanes setelah Kakek memotong padi? Pilih: Mengumpulkan padi ke karung, Minum teh hangat, Pulang ke rumah, atau Tidur di gubuk.",
+      "options": [
+        "Mengumpulkan padi ke karung",
+        "Minum teh hangat",
+        "Pulang ke rumah",
+        "Tidur di gubuk"
+      ],
+      "answer": "Mengumpulkan padi ke karung",
+      "hint": "Lihat paragraf kedua.",
+      "explanation": "Yohanes mengumpulkan padi ke dalam karung.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-A-baca-04-q5",
+      "skill_id": "ind-A-baca-04-s1",
+      "cp_ref": "046/H/KR/2025:ind-A-membaca",
+      "type": "mcq",
+      "prompt": "Mengapa Yohanes memakai topi lebar?",
+      "audio_text": "Mengapa Yohanes memakai topi lebar? Pilih: Karena hujan, Karena matahari panas, Karena dingin, atau Karena ingin bermain.",
+      "options": [
+        "Karena hujan",
+        "Karena matahari panas",
+        "Karena dingin",
+        "Karena ingin bermain"
+      ],
+      "answer": "Karena matahari panas",
+      "hint": "Lihat paragraf kedua.",
+      "explanation": "Topi lebar melindungi dari panas matahari.",
+      "difficulty": 2
+    },
+    {
+      "id": "ind-A-baca-04-q6",
+      "skill_id": "ind-A-baca-04-s1",
+      "cp_ref": "046/H/KR/2025:ind-A-membaca",
+      "type": "mcq",
+      "prompt": "Sikap Yohanes yang membantu Kakek adalah sikap ...",
+      "audio_text": "Sikap Yohanes yang membantu Kakek adalah sikap titik-titik. Pilih: malas, sombong, baik dan suka menolong, atau takut.",
+      "options": [
+        "malas",
+        "sombong",
+        "baik dan suka menolong",
+        "takut"
+      ],
+      "answer": "baik dan suka menolong",
+      "hint": "Pikirkan apa yang dilakukan Yohanes.",
+      "explanation": "Menolong keluarga adalah sikap yang baik.",
+      "difficulty": 2
+    }
+  ]
+}

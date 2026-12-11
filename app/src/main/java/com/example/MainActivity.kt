@@ -265,6 +265,9 @@ internal fun HahoAppContent(
     val phonicsState by viewModel.phonicsState.collectAsStateWithLifecycle()
     val parentState by viewModel.parentState.collectAsStateWithLifecycle()
 
+    androidx.compose.runtime.CompositionLocalProvider(
+        com.example.ui.components.LocalArabicVoiceMissing provides homeState.arabicVoiceMissing
+    ) {
     Box(modifier = Modifier.fillMaxSize()) {
         when (homeState.screen) {
             AppScreen.LOADING -> {
@@ -411,6 +414,7 @@ internal fun HahoAppContent(
                     onCreateChild = viewModel::createChildProfile,
                     onDeleteChild = viewModel::deleteChildProfile,
                     onTogglePaiApproved = viewModel::togglePaiParentApproved,
+                    onToggleArabic = viewModel::setArabicEnabled,
                     onToggleAutoUpdate = viewModel::toggleAutoUpdate,
                     onSaveUpdateManifestUrl = viewModel::saveUpdateManifestUrl,
                     onCheckUpdatesNow = viewModel::checkUpdatesNow,
@@ -473,5 +477,6 @@ internal fun HahoAppContent(
                 )
             }
         }
+    }
     }
 }

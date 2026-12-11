@@ -44,7 +44,7 @@ class ExampleRobolectricTest {
                 for (topic in element.topics) {
                     totalTopics++
                     val items = repo.loadTopicItems(topic.itemsFile)
-                    assertEquals("Expected 5 items for ${topic.id}", 5, items.size)
+                    assertTrue("Expected >= 5 items for ${topic.id}, got ${items.size}", items.size >= 5)
                     for (item in items) {
                         totalItems++
                         assertEquals(expectedCpRef, item.cpRef)
@@ -61,7 +61,7 @@ class ExampleRobolectricTest {
             }
         }
 
-        assertEquals(21, totalTopics)
-        assertEquals(105, totalItems)
+        assertTrue("topics >= 21, got $totalTopics", totalTopics >= 21)
+        assertTrue("items >= 105, got $totalItems", totalItems >= 105)
     }
 }

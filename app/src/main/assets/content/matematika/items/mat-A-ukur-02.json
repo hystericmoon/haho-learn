@@ -1,0 +1,802 @@
+[
+  {
+    "id": "mat-A-ukur-02-q1",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "mcq",
+    "prompt": "Di antara benda ini, mana yang paling panjang? jalan raya, pohon kelapa, tongkat, kunci.",
+    "audio_text": "Di antara benda ini, mana yang paling panjang? jalan raya, pohon kelapa, tongkat, kunci. Pilih: tongkat, pohon kelapa, jalan raya, atau kunci.",
+    "options": [
+      "tongkat",
+      "pohon kelapa",
+      "jalan raya",
+      "kunci"
+    ],
+    "answer": "jalan raya",
+    "hint": "Bayangkan benda itu di depanmu, lalu bandingkan.",
+    "explanation": "Jalan raya adalah yang paling panjang.",
+    "difficulty": 1,
+    "check": {
+      "expr": "\"jalan raya\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q2",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "mcq",
+    "prompt": "Mana yang lebih panjang, tiang bendera atau jalan raya?",
+    "audio_text": "Mana yang lebih panjang, tiang bendera atau jalan raya? Pilih: tiang bendera, tongkat, jalan raya, atau penggaris.",
+    "options": [
+      "tiang bendera",
+      "tongkat",
+      "jalan raya",
+      "penggaris"
+    ],
+    "answer": "jalan raya",
+    "hint": "Bayangkan keduanya berdampingan.",
+    "explanation": "Jalan raya lebih panjang daripada tiang bendera.",
+    "difficulty": 1,
+    "check": {
+      "expr": "\"jalan raya\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q3",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "mcq",
+    "prompt": "Mana yang lebih berat, batu besar atau sepeda motor?",
+    "audio_text": "Mana yang lebih berat, batu besar atau sepeda motor? Pilih: batu besar, karung beras, sepeda motor, atau buku tulis.",
+    "options": [
+      "batu besar",
+      "karung beras",
+      "sepeda motor",
+      "buku tulis"
+    ],
+    "answer": "sepeda motor",
+    "hint": "Bayangkan keduanya berdampingan.",
+    "explanation": "Sepeda motor lebih berat daripada batu besar.",
+    "difficulty": 1,
+    "check": {
+      "expr": "\"sepeda motor\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q4",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "input",
+    "prompt": "Panjang buku diukur dengan klip kertas. Ada 12 klip kertas yang berderet pas dari ujung ke ujung. Panjang buku berapa klip kertas?",
+    "audio_text": "Panjang buku diukur dengan klip kertas. Ada dua belas klip kertas yang berderet pas dari ujung ke ujung. Panjang buku berapa klip kertas?",
+    "options": [],
+    "answer": "12",
+    "hint": "Hitung semua yang berderet.",
+    "explanation": "Ada 12 klip kertas.",
+    "difficulty": 1,
+    "check": {
+      "expr": "12",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q5",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "input",
+    "prompt": "Panjang meja 9 jengkal. Panjang kursi 5 jengkal. Jika diletakkan berderet, panjang semuanya berapa jengkal?",
+    "audio_text": "Panjang meja sembilan jengkal. Panjang kursi lima jengkal. Jika diletakkan berderet, panjang semuanya berapa jengkal?",
+    "options": [],
+    "answer": "14",
+    "hint": "Gabungkan dengan penjumlahan.",
+    "explanation": "9 + 5 = 14 jengkal.",
+    "difficulty": 1,
+    "check": {
+      "expr": "9 + 5",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q6",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "mcq",
+    "prompt": "Di antara benda ini, mana yang paling ringan? buku tulis, sepeda motor, semangka, batu besar.",
+    "audio_text": "Di antara benda ini, mana yang paling ringan? buku tulis, sepeda motor, semangka, batu besar. Pilih: buku tulis, semangka, sepeda motor, atau batu besar.",
+    "options": [
+      "buku tulis",
+      "semangka",
+      "sepeda motor",
+      "batu besar"
+    ],
+    "answer": "buku tulis",
+    "hint": "Bayangkan benda itu di depanmu, lalu bandingkan.",
+    "explanation": "Buku tulis adalah yang paling ringan.",
+    "difficulty": 1,
+    "check": {
+      "expr": "\"buku tulis\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q7",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "mcq",
+    "prompt": "Tali sepatu merah panjangnya 11 klip kertas. Tali sepatu biru 9 klip kertas. Tali sepatu merah lebih panjang berapa klip?",
+    "audio_text": "Tali sepatu merah panjangnya sebelas klip kertas. Tali sepatu biru sembilan klip kertas. Tali sepatu merah lebih panjang berapa klip? Pilih: 9, 20, 2, atau 11.",
+    "options": [
+      "9",
+      "20",
+      "2",
+      "11"
+    ],
+    "answer": "2",
+    "hint": "Cari selisih: kurangkan.",
+    "explanation": "11 - 9 = 2 klip.",
+    "difficulty": 1,
+    "check": {
+      "expr": "11 - 9",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q8",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "mcq",
+    "prompt": "Satu buah apel sama berat dengan 3 kelereng. Dua buah apel sama berat dengan berapa kelereng?",
+    "audio_text": "Satu buah apel sama berat dengan tiga kelereng. Dua buah apel sama berat dengan berapa kelereng? Pilih: 5, 7, 6, atau 3.",
+    "options": [
+      "5",
+      "7",
+      "6",
+      "3"
+    ],
+    "answer": "6",
+    "hint": "Dua buah berarti jumlah kelereng ditambah dua kali.",
+    "explanation": "3 + 3 = 6 kelereng.",
+    "difficulty": 1,
+    "check": {
+      "expr": "3 + 3",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q9",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "mcq",
+    "prompt": "Di antara benda ini, mana yang paling panjang? tiang bendera, kancing, tongkat, penggaris.",
+    "audio_text": "Di antara benda ini, mana yang paling panjang? tiang bendera, kancing, tongkat, penggaris. Pilih: penggaris, tongkat, tiang bendera, atau kancing.",
+    "options": [
+      "penggaris",
+      "tongkat",
+      "tiang bendera",
+      "kancing"
+    ],
+    "answer": "tiang bendera",
+    "hint": "Bayangkan benda itu di depanmu, lalu bandingkan.",
+    "explanation": "Tiang bendera adalah yang paling panjang.",
+    "difficulty": 1,
+    "check": {
+      "expr": "\"tiang bendera\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q10",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "mcq",
+    "prompt": "Mana yang lebih panjang, tiang bendera atau kunci?",
+    "audio_text": "Mana yang lebih panjang, tiang bendera atau kunci? Pilih: penggaris, kunci, pohon kelapa, atau tiang bendera.",
+    "options": [
+      "penggaris",
+      "kunci",
+      "pohon kelapa",
+      "tiang bendera"
+    ],
+    "answer": "tiang bendera",
+    "hint": "Bayangkan keduanya berdampingan.",
+    "explanation": "Tiang bendera lebih panjang daripada kunci.",
+    "difficulty": 1,
+    "check": {
+      "expr": "\"tiang bendera\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q11",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "mcq",
+    "prompt": "Mana yang lebih berat, semangka atau pensil?",
+    "audio_text": "Mana yang lebih berat, semangka atau pensil? Pilih: semangka, buku tulis, batu besar, atau pensil.",
+    "options": [
+      "semangka",
+      "buku tulis",
+      "batu besar",
+      "pensil"
+    ],
+    "answer": "semangka",
+    "hint": "Bayangkan keduanya berdampingan.",
+    "explanation": "Semangka lebih berat daripada pensil.",
+    "difficulty": 1,
+    "check": {
+      "expr": "\"semangka\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q12",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "input",
+    "prompt": "Panjang buku diukur dengan kancing. Ada 12 kancing yang berderet pas dari ujung ke ujung. Panjang buku berapa kancing?",
+    "audio_text": "Panjang buku diukur dengan kancing. Ada dua belas kancing yang berderet pas dari ujung ke ujung. Panjang buku berapa kancing?",
+    "options": [],
+    "answer": "12",
+    "hint": "Hitung semua yang berderet.",
+    "explanation": "Ada 12 kancing.",
+    "difficulty": 1,
+    "check": {
+      "expr": "12",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q13",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "input",
+    "prompt": "Panjang meja 3 jengkal. Panjang kursi 3 jengkal. Jika diletakkan berderet, panjang semuanya berapa jengkal?",
+    "audio_text": "Panjang meja tiga jengkal. Panjang kursi tiga jengkal. Jika diletakkan berderet, panjang semuanya berapa jengkal?",
+    "options": [],
+    "answer": "6",
+    "hint": "Gabungkan dengan penjumlahan.",
+    "explanation": "3 + 3 = 6 jengkal.",
+    "difficulty": 1,
+    "check": {
+      "expr": "3 + 3",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q14",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "mcq",
+    "prompt": "Di antara benda ini, mana yang paling ringan? kapas, bulu ayam, buku tulis, sepeda motor.",
+    "audio_text": "Di antara benda ini, mana yang paling ringan? kapas, bulu ayam, buku tulis, sepeda motor. Pilih: kapas, sepeda motor, buku tulis, atau bulu ayam.",
+    "options": [
+      "kapas",
+      "sepeda motor",
+      "buku tulis",
+      "bulu ayam"
+    ],
+    "answer": "kapas",
+    "hint": "Bayangkan benda itu di depanmu, lalu bandingkan.",
+    "explanation": "Kapas adalah yang paling ringan.",
+    "difficulty": 1,
+    "check": {
+      "expr": "\"kapas\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q15",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "mcq",
+    "prompt": "Tali sepatu merah panjangnya 7 klip kertas. Tali sepatu biru 4 klip kertas. Tali sepatu merah lebih panjang berapa klip?",
+    "audio_text": "Tali sepatu merah panjangnya tujuh klip kertas. Tali sepatu biru empat klip kertas. Tali sepatu merah lebih panjang berapa klip? Pilih: 7, 3, 4, atau 11.",
+    "options": [
+      "7",
+      "3",
+      "4",
+      "11"
+    ],
+    "answer": "3",
+    "hint": "Cari selisih: kurangkan.",
+    "explanation": "7 - 4 = 3 klip.",
+    "difficulty": 1,
+    "check": {
+      "expr": "7 - 4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q16",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "mcq",
+    "prompt": "Di antara benda ini, mana yang paling panjang? penggaris, jalan raya, kancing, tongkat.",
+    "audio_text": "Di antara benda ini, mana yang paling panjang? penggaris, jalan raya, kancing, tongkat. Pilih: tongkat, penggaris, jalan raya, atau kancing.",
+    "options": [
+      "tongkat",
+      "penggaris",
+      "jalan raya",
+      "kancing"
+    ],
+    "answer": "jalan raya",
+    "hint": "Bayangkan benda itu di depanmu, lalu bandingkan.",
+    "explanation": "Jalan raya adalah yang paling panjang.",
+    "difficulty": 1,
+    "check": {
+      "expr": "\"jalan raya\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q17",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "input",
+    "prompt": "Tali sepatu merah panjangnya 13 klip kertas. Tali sepatu biru 6 klip kertas. Tali sepatu merah lebih panjang berapa klip?",
+    "audio_text": "Tali sepatu merah panjangnya tiga belas klip kertas. Tali sepatu biru enam klip kertas. Tali sepatu merah lebih panjang berapa klip?",
+    "options": [],
+    "answer": "7",
+    "hint": "Cari selisih: kurangkan.",
+    "explanation": "13 - 6 = 7 klip.",
+    "difficulty": 2,
+    "check": {
+      "expr": "13 - 6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q18",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "order",
+    "prompt": "Panjang empat pita diukur dengan klip kertas. Urutkan dari yang terpendek ke terpanjang.",
+    "audio_text": "Panjang empat pita diukur dengan klip kertas. Urutkan dari yang terpendek ke terpanjang. Bilangannya: Empat belas, Lima belas, Delapan, Lima.",
+    "options": [
+      "14",
+      "15",
+      "8",
+      "5"
+    ],
+    "answer": "5,8,14,15",
+    "hint": "Makin sedikit klip, makin pendek pitanya.",
+    "explanation": "Urutan klip: 5, 8, 14, 15.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sorted_asc([14, 15, 5, 8])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q19",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "order",
+    "prompt": "Berat empat benda sama dengan sekian kelereng. Urutkan dari yang paling berat ke paling ringan.",
+    "audio_text": "Berat empat benda sama dengan sekian kelereng. Urutkan dari yang paling berat ke paling ringan. Bilangannya: Dua belas, Empat belas, Sembilan, Empat.",
+    "options": [
+      "12",
+      "14",
+      "9",
+      "4"
+    ],
+    "answer": "14,12,9,4",
+    "hint": "Makin banyak kelereng, makin berat bendanya.",
+    "explanation": "Urutan: 14, 12, 9, 4.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sorted_desc([4, 14, 9, 12])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q20",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "input",
+    "prompt": "Timbangan kiri berisi 8 kelereng. Timbangan kanan berisi 6 kelereng. Agar seimbang, kanan perlu ditambah berapa kelereng?",
+    "audio_text": "Timbangan kiri berisi delapan kelereng. Timbangan kanan berisi enam kelereng. Agar seimbang, kanan perlu ditambah berapa kelereng?",
+    "options": [],
+    "answer": "2",
+    "hint": "Cari selisih kedua sisi.",
+    "explanation": "8 - 6 = 2 kelereng.",
+    "difficulty": 2,
+    "check": {
+      "expr": "8 - 6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q21",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "input",
+    "prompt": "Panjang meja 7 jengkal. Panjang kursi 4 jengkal. Jika diletakkan berderet, panjang semuanya berapa jengkal?",
+    "audio_text": "Panjang meja tujuh jengkal. Panjang kursi empat jengkal. Jika diletakkan berderet, panjang semuanya berapa jengkal?",
+    "options": [],
+    "answer": "11",
+    "hint": "Gabungkan dengan penjumlahan.",
+    "explanation": "7 + 4 = 11 jengkal.",
+    "difficulty": 2,
+    "check": {
+      "expr": "7 + 4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q22",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "mcq",
+    "prompt": "Satu buah jambu sama berat dengan 4 kelereng. Dua buah jambu sama berat dengan berapa kelereng?",
+    "audio_text": "Satu buah jambu sama berat dengan empat kelereng. Dua buah jambu sama berat dengan berapa kelereng? Pilih: 4, 6, 8, atau 9.",
+    "options": [
+      "4",
+      "6",
+      "8",
+      "9"
+    ],
+    "answer": "8",
+    "hint": "Dua buah berarti jumlah kelereng ditambah dua kali.",
+    "explanation": "4 + 4 = 8 kelereng.",
+    "difficulty": 2,
+    "check": {
+      "expr": "4 + 4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q23",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "mcq",
+    "prompt": "Tali Lina 6 jengkal, tali Mei 14 jengkal, tali Budi 12 jengkal. Berapa jengkal panjang tali yang paling panjang?",
+    "audio_text": "Tali Lina enam jengkal, tali Mei empat belas jengkal, tali Budi dua belas jengkal. Berapa jengkal panjang tali yang paling panjang? Pilih: 14, 15, 6, atau 12.",
+    "options": [
+      "14",
+      "15",
+      "6",
+      "12"
+    ],
+    "answer": "14",
+    "hint": "Cari bilangan jengkal yang paling besar.",
+    "explanation": "14 jengkal adalah yang terbanyak, jadi paling panjang.",
+    "difficulty": 2,
+    "check": {
+      "expr": "max([6, 14, 12])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q24",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "mcq",
+    "prompt": "Di antara benda ini, mana yang paling pendek? pohon kelapa, pensil, jalan raya, tongkat.",
+    "audio_text": "Di antara benda ini, mana yang paling pendek? pohon kelapa, pensil, jalan raya, tongkat. Pilih: tongkat, pohon kelapa, pensil, atau jalan raya.",
+    "options": [
+      "tongkat",
+      "pohon kelapa",
+      "pensil",
+      "jalan raya"
+    ],
+    "answer": "pensil",
+    "hint": "Bayangkan benda itu di depanmu, lalu bandingkan.",
+    "explanation": "Pensil adalah yang paling pendek.",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"pensil\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q25",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "input",
+    "prompt": "Timbangan kiri berisi 12 kelereng. Timbangan kanan berisi 6 kelereng. Agar seimbang, kanan perlu ditambah berapa kelereng?",
+    "audio_text": "Timbangan kiri berisi dua belas kelereng. Timbangan kanan berisi enam kelereng. Agar seimbang, kanan perlu ditambah berapa kelereng?",
+    "options": [],
+    "answer": "6",
+    "hint": "Cari selisih kedua sisi.",
+    "explanation": "12 - 6 = 6 kelereng.",
+    "difficulty": 2,
+    "check": {
+      "expr": "12 - 6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q26",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "input",
+    "prompt": "Panjang meja 3 jengkal. Panjang kursi 2 jengkal. Jika diletakkan berderet, panjang semuanya berapa jengkal?",
+    "audio_text": "Panjang meja tiga jengkal. Panjang kursi dua jengkal. Jika diletakkan berderet, panjang semuanya berapa jengkal?",
+    "options": [],
+    "answer": "5",
+    "hint": "Gabungkan dengan penjumlahan.",
+    "explanation": "3 + 2 = 5 jengkal.",
+    "difficulty": 2,
+    "check": {
+      "expr": "3 + 2",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q27",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "mcq",
+    "prompt": "Satu buah apel sama berat dengan 4 kelereng. Dua buah apel sama berat dengan berapa kelereng?",
+    "audio_text": "Satu buah apel sama berat dengan empat kelereng. Dua buah apel sama berat dengan berapa kelereng? Pilih: 4, 8, 9, atau 6.",
+    "options": [
+      "4",
+      "8",
+      "9",
+      "6"
+    ],
+    "answer": "8",
+    "hint": "Dua buah berarti jumlah kelereng ditambah dua kali.",
+    "explanation": "4 + 4 = 8 kelereng.",
+    "difficulty": 2,
+    "check": {
+      "expr": "4 + 4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q28",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "mcq",
+    "prompt": "Tali Ayu 13 jengkal, tali Budi 11 jengkal, tali Siti 3 jengkal. Berapa jengkal panjang tali yang paling panjang?",
+    "audio_text": "Tali Ayu tiga belas jengkal, tali Budi sebelas jengkal, tali Siti tiga jengkal. Berapa jengkal panjang tali yang paling panjang? Pilih: 3, 11, 13, atau 14.",
+    "options": [
+      "3",
+      "11",
+      "13",
+      "14"
+    ],
+    "answer": "13",
+    "hint": "Cari bilangan jengkal yang paling besar.",
+    "explanation": "13 jengkal adalah yang terbanyak, jadi paling panjang.",
+    "difficulty": 2,
+    "check": {
+      "expr": "max([13, 11, 3])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q29",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "mcq",
+    "prompt": "Di antara benda ini, mana yang paling pendek? kancing, pensil, jalan raya, tiang bendera.",
+    "audio_text": "Di antara benda ini, mana yang paling pendek? kancing, pensil, jalan raya, tiang bendera. Pilih: pensil, tiang bendera, kancing, atau jalan raya.",
+    "options": [
+      "pensil",
+      "tiang bendera",
+      "kancing",
+      "jalan raya"
+    ],
+    "answer": "kancing",
+    "hint": "Bayangkan benda itu di depanmu, lalu bandingkan.",
+    "explanation": "Kancing adalah yang paling pendek.",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"kancing\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q30",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "input",
+    "prompt": "Tali rafia merah panjangnya 7 klip kertas. Tali rafia biru 4 klip kertas. Tali rafia merah lebih panjang berapa klip?",
+    "audio_text": "Tali rafia merah panjangnya tujuh klip kertas. Tali rafia biru empat klip kertas. Tali rafia merah lebih panjang berapa klip?",
+    "options": [],
+    "answer": "3",
+    "hint": "Cari selisih: kurangkan.",
+    "explanation": "7 - 4 = 3 klip.",
+    "difficulty": 2,
+    "check": {
+      "expr": "7 - 4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q31",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "input",
+    "prompt": "Timbangan kiri berisi 15 kelereng. Timbangan kanan berisi 11 kelereng. Agar seimbang, kanan perlu ditambah berapa kelereng?",
+    "audio_text": "Timbangan kiri berisi lima belas kelereng. Timbangan kanan berisi sebelas kelereng. Agar seimbang, kanan perlu ditambah berapa kelereng?",
+    "options": [],
+    "answer": "4",
+    "hint": "Cari selisih kedua sisi.",
+    "explanation": "15 - 11 = 4 kelereng.",
+    "difficulty": 2,
+    "check": {
+      "expr": "15 - 11",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q32",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "input",
+    "prompt": "Panjang meja 8 jengkal. Panjang kursi 9 jengkal. Jika diletakkan berderet, panjang semuanya berapa jengkal?",
+    "audio_text": "Panjang meja delapan jengkal. Panjang kursi sembilan jengkal. Jika diletakkan berderet, panjang semuanya berapa jengkal?",
+    "options": [],
+    "answer": "17",
+    "hint": "Gabungkan dengan penjumlahan.",
+    "explanation": "8 + 9 = 17 jengkal.",
+    "difficulty": 2,
+    "check": {
+      "expr": "8 + 9",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q33",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "input",
+    "prompt": "Mangga sama berat dengan 4 kelereng, jeruk 3 kelereng, dan apel 4 kelereng. Ketiganya sama berat dengan berapa kelereng?",
+    "audio_text": "Mangga sama berat dengan empat kelereng, jeruk tiga kelereng, dan apel empat kelereng. Ketiganya sama berat dengan berapa kelereng?",
+    "options": [],
+    "answer": "11",
+    "hint": "Jumlahkan ketiga berat.",
+    "explanation": "4 + 3 + 4 = 11.",
+    "difficulty": 3,
+    "check": {
+      "expr": "4 + 3 + 4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q34",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "mcq",
+    "prompt": "Tali Bayu 12 jengkal, tali Andi 9 jengkal, tali Dewi 15 jengkal. Berapa jengkal panjang tali yang paling panjang?",
+    "audio_text": "Tali Bayu dua belas jengkal, tali Andi sembilan jengkal, tali Dewi lima belas jengkal. Berapa jengkal panjang tali yang paling panjang? Pilih: 12, 15, 16, atau 9.",
+    "options": [
+      "12",
+      "15",
+      "16",
+      "9"
+    ],
+    "answer": "15",
+    "hint": "Cari bilangan jengkal yang paling besar.",
+    "explanation": "15 jengkal adalah yang terbanyak, jadi paling panjang.",
+    "difficulty": 3,
+    "check": {
+      "expr": "max([12, 9, 15])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q35",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "input",
+    "prompt": "Timbangan kiri berisi 18 kelereng. Timbangan kanan berisi 4 kelereng. Agar seimbang, kanan perlu ditambah berapa kelereng?",
+    "audio_text": "Timbangan kiri berisi delapan belas kelereng. Timbangan kanan berisi empat kelereng. Agar seimbang, kanan perlu ditambah berapa kelereng?",
+    "options": [],
+    "answer": "14",
+    "hint": "Cari selisih kedua sisi.",
+    "explanation": "18 - 4 = 14 kelereng.",
+    "difficulty": 3,
+    "check": {
+      "expr": "18 - 4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q36",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "mcq",
+    "prompt": "Mangga sama berat dengan 5 kelereng, jeruk 5 kelereng, dan apel 6 kelereng. Ketiganya sama berat dengan berapa kelereng?",
+    "audio_text": "Mangga sama berat dengan lima kelereng, jeruk lima kelereng, dan apel enam kelereng. Ketiganya sama berat dengan berapa kelereng? Pilih: 17, 10, 16, atau 4.",
+    "options": [
+      "17",
+      "10",
+      "16",
+      "4"
+    ],
+    "answer": "16",
+    "hint": "Jumlahkan ketiga berat.",
+    "explanation": "5 + 5 + 6 = 16.",
+    "difficulty": 3,
+    "check": {
+      "expr": "5 + 5 + 6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q37",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "input",
+    "prompt": "Mangga sama berat dengan 7 kelereng, jeruk 8 kelereng, dan apel 4 kelereng. Ketiganya sama berat dengan berapa kelereng?",
+    "audio_text": "Mangga sama berat dengan tujuh kelereng, jeruk delapan kelereng, dan apel empat kelereng. Ketiganya sama berat dengan berapa kelereng?",
+    "options": [],
+    "answer": "19",
+    "hint": "Jumlahkan ketiga berat.",
+    "explanation": "7 + 8 + 4 = 19.",
+    "difficulty": 3,
+    "check": {
+      "expr": "7 + 8 + 4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q38",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "mcq",
+    "prompt": "Tali Udin 7 jengkal, tali Siti 15 jengkal, tali Fitri 8 jengkal. Berapa jengkal panjang tali yang paling panjang?",
+    "audio_text": "Tali Udin tujuh jengkal, tali Siti lima belas jengkal, tali Fitri delapan jengkal. Berapa jengkal panjang tali yang paling panjang? Pilih: 8, 7, 15, atau 16.",
+    "options": [
+      "8",
+      "7",
+      "15",
+      "16"
+    ],
+    "answer": "15",
+    "hint": "Cari bilangan jengkal yang paling besar.",
+    "explanation": "15 jengkal adalah yang terbanyak, jadi paling panjang.",
+    "difficulty": 3,
+    "check": {
+      "expr": "max([7, 15, 8])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q39",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "input",
+    "prompt": "Timbangan kiri berisi 11 kelereng. Timbangan kanan berisi 8 kelereng. Agar seimbang, kanan perlu ditambah berapa kelereng?",
+    "audio_text": "Timbangan kiri berisi sebelas kelereng. Timbangan kanan berisi delapan kelereng. Agar seimbang, kanan perlu ditambah berapa kelereng?",
+    "options": [],
+    "answer": "3",
+    "hint": "Cari selisih kedua sisi.",
+    "explanation": "11 - 8 = 3 kelereng.",
+    "difficulty": 3,
+    "check": {
+      "expr": "11 - 8",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-ukur-02-q40",
+    "skill_id": "mat-A-ukur-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "mcq",
+    "prompt": "Mangga sama berat dengan 5 kelereng, jeruk 6 kelereng, dan apel 3 kelereng. Ketiganya sama berat dengan berapa kelereng?",
+    "audio_text": "Mangga sama berat dengan lima kelereng, jeruk enam kelereng, dan apel tiga kelereng. Ketiganya sama berat dengan berapa kelereng? Pilih: 14, 8, 15, atau 11.",
+    "options": [
+      "14",
+      "8",
+      "15",
+      "11"
+    ],
+    "answer": "14",
+    "hint": "Jumlahkan ketiga berat.",
+    "explanation": "5 + 6 + 3 = 14.",
+    "difficulty": 3,
+    "check": {
+      "expr": "5 + 6 + 3",
+      "fmt": "int"
+    }
+  }
+]

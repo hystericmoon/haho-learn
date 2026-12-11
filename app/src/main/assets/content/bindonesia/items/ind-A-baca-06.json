@@ -1,0 +1,534 @@
+[
+  {
+    "id": "ind-A-baca-06-q1",
+    "skill_id": "ind-A-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Kata mana yang menunjukkan kegiatan?",
+    "audio_text": "Kata mana yang menunjukkan kegiatan? Pilih: meja, berlari, merah, atau kursi.",
+    "options": [
+      "meja",
+      "berlari",
+      "merah",
+      "kursi"
+    ],
+    "answer": "berlari",
+    "hint": "Kegiatan adalah sesuatu yang dilakukan.",
+    "explanation": "Berlari adalah kata kerja.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-baca-06-q2",
+    "skill_id": "ind-A-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Kata kerja pada kalimat Ibu memasak nasi adalah ...",
+    "audio_text": "Kata kerja pada kalimat Ibu memasak nasi adalah titik-titik. Pilih: Ibu, nasi, memasak, atau dapur.",
+    "options": [
+      "Ibu",
+      "nasi",
+      "memasak",
+      "dapur"
+    ],
+    "answer": "memasak",
+    "hint": "Cari kata yang menunjukkan kegiatan.",
+    "explanation": "Memasak adalah kata kerja.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-baca-06-q3",
+    "skill_id": "ind-A-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Kata kerja pada kalimat Adik menendang bola adalah ...",
+    "audio_text": "Kata kerja pada kalimat Adik menendang bola adalah titik-titik. Pilih: Adik, bola, kaki, atau menendang.",
+    "options": [
+      "Adik",
+      "bola",
+      "kaki",
+      "menendang"
+    ],
+    "answer": "menendang",
+    "hint": "Cari kata yang menunjukkan kegiatan.",
+    "explanation": "Menendang adalah kata kerja.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-baca-06-q4",
+    "skill_id": "ind-A-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Kata mana yang menunjukkan sifat benda?",
+    "audio_text": "Kata mana yang menunjukkan sifat benda? Pilih: besar, makan, lari, atau tidur.",
+    "options": [
+      "besar",
+      "makan",
+      "lari",
+      "tidur"
+    ],
+    "answer": "besar",
+    "hint": "Sifat menunjukkan keadaan benda.",
+    "explanation": "Besar adalah kata sifat.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-baca-06-q5",
+    "skill_id": "ind-A-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Kata sifat pada kalimat Gajah itu besar adalah ...",
+    "audio_text": "Kata sifat pada kalimat Gajah itu besar adalah titik-titik. Pilih: gajah, besar, itu, atau makan.",
+    "options": [
+      "gajah",
+      "besar",
+      "itu",
+      "makan"
+    ],
+    "answer": "besar",
+    "hint": "Cari kata yang menjelaskan keadaan gajah.",
+    "explanation": "Besar adalah kata sifat.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-baca-06-q6",
+    "skill_id": "ind-A-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Lawan kata panjang adalah ...",
+    "audio_text": "Lawan kata panjang adalah titik-titik. Pilih: lebar, tinggi, pendek, atau besar.",
+    "options": [
+      "lebar",
+      "tinggi",
+      "pendek",
+      "besar"
+    ],
+    "answer": "pendek",
+    "hint": "Panjang dan ... berlawanan.",
+    "explanation": "Lawan panjang adalah pendek.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-baca-06-q7",
+    "skill_id": "ind-A-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat tentang gajah.",
+    "audio_text": "Susun kata menjadi kalimat tentang gajah. Susun kata-kata ini: besar, itu, atau Gajah.",
+    "options": [
+      "besar",
+      "itu",
+      "Gajah"
+    ],
+    "answer": "Gajah,itu,besar",
+    "hint": "Mulai dengan gajah.",
+    "explanation": "Gajah itu besar.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-baca-06-q8",
+    "skill_id": "ind-A-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "match",
+    "prompt": "Pasangkan kata dengan lawan katanya.",
+    "audio_text": "Pasangkan kata dengan lawan katanya. Pasangkan: panas dengan dingin; tinggi dengan rendah; besar dengan kecil.",
+    "options": [
+      "panas=dingin",
+      "tinggi=rendah",
+      "besar=kecil"
+    ],
+    "answer": "panas=dingin|tinggi=rendah|besar=kecil",
+    "hint": "Es terasa ...",
+    "explanation": "Lawan panas adalah dingin.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-baca-06-q9",
+    "skill_id": "ind-A-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "match",
+    "prompt": "Pasangkan kata dengan lawan katanya.",
+    "audio_text": "Pasangkan kata dengan lawan katanya. Pasangkan: siang dengan malam; terang dengan gelap; naik dengan turun.",
+    "options": [
+      "siang=malam",
+      "terang=gelap",
+      "naik=turun"
+    ],
+    "answer": "siang=malam|terang=gelap|naik=turun",
+    "hint": "Siang terang, lawannya gelap.",
+    "explanation": "Lawan kata siang adalah malam.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-baca-06-q10",
+    "skill_id": "ind-A-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Kata mana yang menunjukkan sifat?",
+    "audio_text": "Kata mana yang menunjukkan sifat? Pilih: menari, bunga, cantik, atau menyanyi.",
+    "options": [
+      "menari",
+      "bunga",
+      "cantik",
+      "menyanyi"
+    ],
+    "answer": "cantik",
+    "hint": "Sifat menjelaskan keadaan.",
+    "explanation": "Cantik adalah kata sifat.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-baca-06-q11",
+    "skill_id": "ind-A-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Bunga mawar itu harum. Kata sifatnya adalah ...",
+    "audio_text": "Bunga mawar itu harum. Kata sifatnya adalah titik-titik. Pilih: bunga, mawar, itu, atau harum.",
+    "options": [
+      "bunga",
+      "mawar",
+      "itu",
+      "harum"
+    ],
+    "answer": "harum",
+    "hint": "Cari kata yang menjelaskan mawar.",
+    "explanation": "Harum adalah kata sifat.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-baca-06-q12",
+    "skill_id": "ind-A-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Kata kerja untuk kegiatan di dapur adalah ...",
+    "audio_text": "Kata kerja untuk kegiatan di dapur adalah titik-titik. Pilih: memasak, menari, berenang, atau berlari.",
+    "options": [
+      "memasak",
+      "menari",
+      "berenang",
+      "berlari"
+    ],
+    "answer": "memasak",
+    "hint": "Dapur dipakai untuk ...",
+    "explanation": "Memasak dilakukan di dapur.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-baca-06-q13",
+    "skill_id": "ind-A-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Kata ulang dari kata buku adalah ...",
+    "audio_text": "Kata ulang dari kata buku adalah titik-titik. Pilih: bukubuku, buku-buku, buku buku, atau buku-bukuan.",
+    "options": [
+      "bukubuku",
+      "buku-buku",
+      "buku buku",
+      "buku-bukuan"
+    ],
+    "answer": "buku-buku",
+    "hint": "Kata ulang memakai tanda hubung.",
+    "explanation": "Kata ulang buku-buku memakai tanda hubung.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-baca-06-q14",
+    "skill_id": "ind-A-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Kata ulang yang artinya banyak mobil adalah ...",
+    "audio_text": "Kata ulang yang artinya banyak mobil adalah titik-titik. Pilih: mobilmobil, mobil mobil, mobil-mobil, atau mobil-mobilan.",
+    "options": [
+      "mobilmobil",
+      "mobil mobil",
+      "mobil-mobil",
+      "mobil-mobilan"
+    ],
+    "answer": "mobil-mobil",
+    "hint": "Tulis kata dua kali dengan tanda hubung.",
+    "explanation": "Mobil-mobil berarti banyak mobil.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-baca-06-q15",
+    "skill_id": "ind-A-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Kata ulang yang ditulis benar adalah ...",
+    "audio_text": "Kata ulang yang ditulis benar adalah titik-titik. Pilih: kupu kupu, kupukupu, kupu - kupu, atau kupu-kupu.",
+    "options": [
+      "kupu kupu",
+      "kupukupu",
+      "kupu - kupu",
+      "kupu-kupu"
+    ],
+    "answer": "kupu-kupu",
+    "hint": "Kata ulang memakai tanda hubung.",
+    "explanation": "Kupu-kupu ditulis dengan tanda hubung.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-baca-06-q16",
+    "skill_id": "ind-A-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Kata ulang yang artinya banyak anak adalah ...",
+    "audio_text": "Kata ulang yang artinya banyak anak adalah titik-titik. Pilih: anak-anak, anak anak, anakanak, atau anak-anakan.",
+    "options": [
+      "anak-anak",
+      "anak anak",
+      "anakanak",
+      "anak-anakan"
+    ],
+    "answer": "anak-anak",
+    "hint": "Ulang kata anak.",
+    "explanation": "Anak-anak berarti banyak anak.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-baca-06-q17",
+    "skill_id": "ind-A-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Kata ulang pada kalimat Anak-anak bermain di halaman adalah ...",
+    "audio_text": "Kata ulang pada kalimat Anak-anak bermain di halaman adalah titik-titik. Pilih: bermain, anak-anak, halaman, atau di.",
+    "options": [
+      "bermain",
+      "anak-anak",
+      "halaman",
+      "di"
+    ],
+    "answer": "anak-anak",
+    "hint": "Cari kata yang diulang.",
+    "explanation": "Anak-anak adalah kata ulang.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-baca-06-q18",
+    "skill_id": "ind-A-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Kata kerja yang dilakukan di sungai atau kolam adalah ...",
+    "audio_text": "Kata kerja yang dilakukan di sungai atau kolam adalah titik-titik. Pilih: menyapu, membaca, berenang, atau menulis.",
+    "options": [
+      "menyapu",
+      "membaca",
+      "berenang",
+      "menulis"
+    ],
+    "answer": "berenang",
+    "hint": "Air dipakai untuk ...",
+    "explanation": "Berenang dilakukan di air.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-baca-06-q19",
+    "skill_id": "ind-A-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Kata sifat untuk gula adalah ...",
+    "audio_text": "Kata sifat untuk gula adalah titik-titik. Pilih: asin, pahit, asam, atau manis.",
+    "options": [
+      "asin",
+      "pahit",
+      "asam",
+      "manis"
+    ],
+    "answer": "manis",
+    "hint": "Rasa gula.",
+    "explanation": "Gula rasanya manis.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-baca-06-q20",
+    "skill_id": "ind-A-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Kata sifat untuk garam adalah ...",
+    "audio_text": "Kata sifat untuk garam adalah titik-titik. Pilih: asin, manis, pahit, atau asam.",
+    "options": [
+      "asin",
+      "manis",
+      "pahit",
+      "asam"
+    ],
+    "answer": "asin",
+    "hint": "Rasa garam.",
+    "explanation": "Garam rasanya asin.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-baca-06-q21",
+    "skill_id": "ind-A-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat dengan kata sifat.",
+    "audio_text": "Susun kata menjadi kalimat dengan kata sifat. Susun kata-kata ini: lucu, itu, atau Kucing.",
+    "options": [
+      "lucu",
+      "itu",
+      "Kucing"
+    ],
+    "answer": "Kucing,itu,lucu",
+    "hint": "Mulai dengan kucing.",
+    "explanation": "Kucing itu lucu.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-baca-06-q22",
+    "skill_id": "ind-A-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat dengan kata kerja.",
+    "audio_text": "Susun kata menjadi kalimat dengan kata kerja. Susun kata-kata ini: berlari, cepat, atau Ucok.",
+    "options": [
+      "berlari",
+      "cepat",
+      "Ucok"
+    ],
+    "answer": "Ucok,berlari,cepat",
+    "hint": "Siapa dulu, lalu melakukan apa.",
+    "explanation": "Ucok berlari cepat.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-baca-06-q23",
+    "skill_id": "ind-A-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "match",
+    "prompt": "Pasangkan kata dengan jenisnya.",
+    "audio_text": "Pasangkan kata dengan jenisnya. Pasangkan: menari dengan kata kerja; tinggi dengan kata sifat; meja dengan kata benda.",
+    "options": [
+      "menari=kata kerja",
+      "tinggi=kata sifat",
+      "meja=kata benda"
+    ],
+    "answer": "menari=kata kerja|tinggi=kata sifat|meja=kata benda",
+    "hint": "Kegiatan, keadaan, dan benda.",
+    "explanation": "Menari adalah kata kerja, tinggi adalah kata sifat, meja adalah kata benda.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-A-baca-06-q24",
+    "skill_id": "ind-A-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "match",
+    "prompt": "Pasangkan kata dengan lawan katanya.",
+    "audio_text": "Pasangkan kata dengan lawan katanya. Pasangkan: besar dengan kecil; panjang dengan pendek; tinggi dengan rendah.",
+    "options": [
+      "besar=kecil",
+      "panjang=pendek",
+      "tinggi=rendah"
+    ],
+    "answer": "besar=kecil|panjang=pendek|tinggi=rendah",
+    "hint": "Pikirkan lawannya.",
+    "explanation": "Besar-kecil, panjang-pendek, tinggi-rendah.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-baca-06-q25",
+    "skill_id": "ind-A-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "match",
+    "prompt": "Pasangkan kata dasar dengan kata ulangnya yang memakai tanda hubung.",
+    "audio_text": "Pasangkan kata dasar dengan kata ulangnya yang memakai tanda hubung. Pasangkan: rumah dengan rumah-rumah; buku dengan buku-buku; meja dengan meja-meja.",
+    "options": [
+      "rumah=rumah-rumah",
+      "buku=buku-buku",
+      "meja=meja-meja"
+    ],
+    "answer": "rumah=rumah-rumah|buku=buku-buku|meja=meja-meja",
+    "hint": "Ulang kata rumah dengan tanda hubung.",
+    "explanation": "Rumah-rumah berarti banyak rumah.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-baca-06-q26",
+    "skill_id": "ind-A-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Kata ulang yang benar untuk banyak guru adalah ...",
+    "audio_text": "Kata ulang yang benar untuk banyak guru adalah titik-titik. Pilih: guruguru, guru guru, guru-guru, atau guru-guruan.",
+    "options": [
+      "guruguru",
+      "guru guru",
+      "guru-guru",
+      "guru-guruan"
+    ],
+    "answer": "guru-guru",
+    "hint": "Ulang kata guru dengan tanda hubung.",
+    "explanation": "Guru-guru berarti banyak guru.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-A-baca-06-q27",
+    "skill_id": "ind-A-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Kata ulang yang artinya mainan berbentuk mobil adalah ...",
+    "audio_text": "Kata ulang yang artinya mainan berbentuk mobil adalah titik-titik. Pilih: mobil-mobil, mobilan, mobil mobil, atau mobil-mobilan.",
+    "options": [
+      "mobil-mobil",
+      "mobilan",
+      "mobil mobil",
+      "mobil-mobilan"
+    ],
+    "answer": "mobil-mobilan",
+    "hint": "Ada akhiran -an.",
+    "explanation": "Mobil-mobilan adalah mainan.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-A-baca-06-q28",
+    "skill_id": "ind-A-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Kalimat mana yang memakai kata sifat?",
+    "audio_text": "Kalimat mana yang memakai kata sifat? Pilih: Bunga itu cantik., Ibu menyapu lantai., Adi membaca buku., atau Dina menulis surat.",
+    "options": [
+      "Bunga itu cantik.",
+      "Ibu menyapu lantai.",
+      "Adi membaca buku.",
+      "Dina menulis surat."
+    ],
+    "answer": "Bunga itu cantik.",
+    "hint": "Cari kata yang menjelaskan keadaan.",
+    "explanation": "Cantik adalah kata sifat.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-A-baca-06-q29",
+    "skill_id": "ind-A-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Kalimat mana yang memakai kata ulang?",
+    "audio_text": "Kalimat mana yang memakai kata ulang? Pilih: Ibu menyapu lantai., Kupu-kupu terbang di kebun., Adi membaca buku., atau Dina menulis surat.",
+    "options": [
+      "Ibu menyapu lantai.",
+      "Kupu-kupu terbang di kebun.",
+      "Adi membaca buku.",
+      "Dina menulis surat."
+    ],
+    "answer": "Kupu-kupu terbang di kebun.",
+    "hint": "Cari kata dengan tanda hubung.",
+    "explanation": "Kupu-kupu adalah kata ulang.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-A-baca-06-q30",
+    "skill_id": "ind-A-baca-06-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-membaca",
+    "type": "mcq",
+    "prompt": "Pilih kalimat yang kata kerjanya benar untuk burung.",
+    "audio_text": "Pilih kalimat yang kata kerjanya benar untuk burung. Pilih: Burung berenang tinggi., Burung berlari tinggi., Burung terbang tinggi., atau Burung menulis tinggi.",
+    "options": [
+      "Burung berenang tinggi.",
+      "Burung berlari tinggi.",
+      "Burung terbang tinggi.",
+      "Burung menulis tinggi."
+    ],
+    "answer": "Burung terbang tinggi.",
+    "hint": "Burung punya sayap.",
+    "explanation": "Burung terbang.",
+    "difficulty": 3
+  }
+]

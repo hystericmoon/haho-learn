@@ -59,6 +59,7 @@ fun VoiceSettingsCard(
     geminiVoiceName: String,
     isGeminiTtsLoading: Boolean,
     voiceStatusMessage: String?,
+    arabicVoiceStatus: String = "",
     autoReadEnabled: Boolean,
     speechRate: Float,
     activeVoiceLabel: String,
@@ -256,6 +257,21 @@ fun VoiceSettingsCard(
                             color = InkPurple
                         )
                     }
+                }
+            }
+
+            if (arabicVoiceStatus.isNotBlank()) {
+                Column(modifier = Modifier.fillMaxWidth().testTag("arabic_voice_status_row")) {
+                    Text(
+                        text = "Suara bahasa Arab",
+                        style = MaterialTheme.typography.titleSmall,
+                        color = InkPurple
+                    )
+                    Text(
+                        text = arabicVoiceStatus,
+                        style = MaterialTheme.typography.labelSmall,
+                        color = InkPurpleMuted
+                    )
                 }
             }
 

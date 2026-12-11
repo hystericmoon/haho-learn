@@ -1,0 +1,187 @@
+{
+  "id": "arb-C-ket-02",
+  "cp_ref": "9941/2025:arb-C-keterampilan",
+  "title": "Hiwar: Cerita Liburan",
+  "scene": "beach",
+  "paragraphs": [
+    "بُوْدِيْ: مَرْحَبًا يَا سِيْتِيْ! كَيْفَ قَضَيْتِ الْعُطْلَةَ؟",
+    "سِيْتِيْ: قَضَيْتُ الْعُطْلَةَ بِزِيَارَةِ بَيْتِ جَدِّيْ.",
+    "بُوْدِيْ: إِلَى أَيْنَ ذَهَبْتِ؟",
+    "سِيْتِيْ: ذَهَبْتُ إِلَى شَاطِئِ الْبَحْرِ مَعَ جَدِّيْ وَجَدَّتِيْ.",
+    "بُوْدِيْ: هَلْ سَبَحْتِ فِي الْبَحْرِ؟",
+    "سِيْتِيْ: نَعَمْ، سَبَحْتُ وَلَعِبْتُ بِالْكُرَةِ. وَأَنْتَ يَا بُوْدِيْ؟",
+    "بُوْدِيْ: قَضَيْتُ الْعُطْلَةَ فِي بَيْتِيْ. قَرَأْتُ كُتُبًا كَثِيْرَةً.",
+    "سِيْتِيْ: جَمِيْلٌ جِدًّا!"
+  ],
+  "paragraphs_latin": [
+    "Buudii: Marhaban yaa Siitii! Kaifa qadhaita al-'utlah?",
+    "Siitii: Qadhaitu al-'utlah bi-ziyaarati baiti jaddii.",
+    "Buudii: Ilaa aina dzahabti?",
+    "Siitii: Dzahabtu ilaa syaathi'il bahri ma'a jaddii wa jaddatii.",
+    "Buudii: Hal sabahti fil bahri?",
+    "Siitii: Na'am, sabahtu wa la'ibtu bil-kurah. Wa anta yaa Buudii?",
+    "Buudii: Qadhaitu al-'utlah fii baitii. Qara'tu kutuban katsiiratan.",
+    "Siitii: Jamiilun jiddan!"
+  ],
+  "paragraphs_id": [
+    "Budi: Halo, Siti! Bagaimana kamu melewatkan liburan?",
+    "Siti: Aku melewatkan liburan dengan mengunjungi rumah kakekku.",
+    "Budi: Ke mana kamu pergi?",
+    "Siti: Aku pergi ke pantai bersama kakek dan nenekku.",
+    "Budi: Apakah kamu berenang di laut?",
+    "Siti: Ya, aku berenang dan bermain bola. Kalau kamu, Budi?",
+    "Budi: Aku melewatkan liburan di rumahku. Aku membaca banyak buku.",
+    "Siti: Bagus sekali!"
+  ],
+  "vocabulary": [
+    {
+      "word": "الْعُطْلَةُ",
+      "meaning": "Liburan"
+    },
+    {
+      "word": "شَاطِئُ الْبَحْرِ",
+      "meaning": "Pantai"
+    },
+    {
+      "word": "سَبَحْتُ",
+      "meaning": "Aku berenang"
+    },
+    {
+      "word": "قَرَأْتُ",
+      "meaning": "Aku membaca (sudah lalu)"
+    },
+    {
+      "word": "جَمِيْلٌ جِدًّا",
+      "meaning": "Bagus sekali"
+    }
+  ],
+  "audio_text": "بُوْدِيْ: مَرْحَبًا يَا سِيْتِيْ! كَيْفَ قَضَيْتِ الْعُطْلَةَ؟ سِيْتِيْ: قَضَيْتُ الْعُطْلَةَ بِزِيَارَةِ بَيْتِ جَدِّيْ. بُوْدِيْ: إِلَى أَيْنَ ذَهَبْتِ؟ سِيْتِيْ: ذَهَبْتُ إِلَى شَاطِئِ الْبَحْرِ مَعَ جَدِّيْ وَجَدَّتِيْ. بُوْدِيْ: هَلْ سَبَحْتِ فِي الْبَحْرِ؟ سِيْتِيْ: نَعَمْ، سَبَحْتُ وَلَعِبْتُ بِالْكُرَةِ. وَأَنْتَ يَا بُوْدِيْ؟ بُوْدِيْ: قَضَيْتُ الْعُطْلَةَ فِي بَيْتِيْ. قَرَأْتُ كُتُبًا كَثِيْرَةً. سِيْتِيْ: جَمِيْلٌ جِدًّا!",
+  "questions": [
+    {
+      "id": "arb-C-ket-02-q1",
+      "skill_id": "arb-C-ket-02-s1",
+      "cp_ref": "9941/2025:arb-C-keterampilan",
+      "type": "mcq",
+      "prompt": "Ke mana Siti pergi bersama kakek dan neneknya?",
+      "audio_text": "Ke mana Siti pergi bersama kakek dan neneknya?",
+      "audio_lang": "ar",
+      "audio_ar": "",
+      "latin": "",
+      "options": [
+        "Ke pantai",
+        "Ke kantin",
+        "Ke perpustakaan",
+        "Ke gunung"
+      ],
+      "answer": "Ke pantai",
+      "hint": "Cari kata شَاطِئِ الْبَحْرِ.",
+      "explanation": "Siti berkata: ذَهَبْتُ إِلَى شَاطِئِ الْبَحْرِ, artinya Aku pergi ke pantai.",
+      "difficulty": 1
+    },
+    {
+      "id": "arb-C-ket-02-q2",
+      "skill_id": "arb-C-ket-02-s1",
+      "cp_ref": "9941/2025:arb-C-keterampilan",
+      "type": "mcq",
+      "prompt": "Apa arti kata الْعُطْلَةُ?",
+      "audio_text": "Apa arti kata الْعُطْلَةُ?",
+      "audio_lang": "ar",
+      "audio_ar": "الْعُطْلَةُ",
+      "latin": "al-'utlatu",
+      "options": [
+        "Liburan",
+        "Pelajaran",
+        "Pekerjaan",
+        "Alamat"
+      ],
+      "answer": "Liburan",
+      "hint": "Budi bertanya bagaimana Siti melewatkan ...",
+      "explanation": "الْعُطْلَةُ (al-'utlah) artinya liburan.",
+      "difficulty": 1
+    },
+    {
+      "id": "arb-C-ket-02-q3",
+      "skill_id": "arb-C-ket-02-s1",
+      "cp_ref": "9941/2025:arb-C-keterampilan",
+      "type": "mcq",
+      "prompt": "Urutan mana yang benar menurut cerita Siti?",
+      "audio_text": "Urutan mana yang benar menurut cerita Siti?",
+      "audio_lang": "ar",
+      "audio_ar": "",
+      "latin": "",
+      "options": [
+        "Mengunjungi rumah kakek, lalu ke pantai",
+        "Ke pantai, lalu pulang tanpa kakek",
+        "Membaca buku, lalu ke pantai",
+        "Berenang, lalu mengunjungi Budi"
+      ],
+      "answer": "Mengunjungi rumah kakek, lalu ke pantai",
+      "hint": "Siti menceritakan rumah kakek dulu.",
+      "explanation": "Siti mengunjungi rumah kakeknya, lalu pergi ke pantai bersama kakek dan nenek.",
+      "difficulty": 2
+    },
+    {
+      "id": "arb-C-ket-02-q4",
+      "skill_id": "arb-C-ket-02-s1",
+      "cp_ref": "9941/2025:arb-C-keterampilan",
+      "type": "mcq",
+      "prompt": "Mengapa Siti bertanya, \"وَأَنْتَ يَا بُوْدِيْ؟\"",
+      "audio_text": "Mengapa Siti bertanya, وَأَنْتَ يَا بُوْدِيْ؟",
+      "audio_lang": "ar",
+      "audio_ar": "وَأَنْتَ يَا بُوْدِيْ؟",
+      "latin": "wa anta yaa buudii",
+      "options": [
+        "Karena ia ingin tahu liburan Budi",
+        "Karena ia ingin pulang",
+        "Karena ia lupa nama Budi",
+        "Karena ia ingin berenang lagi"
+      ],
+      "answer": "Karena ia ingin tahu liburan Budi",
+      "hint": "وَأَنْتَ artinya dan kamu?",
+      "explanation": "Siti bertanya balik supaya Budi bercerita tentang liburannya.",
+      "difficulty": 2
+    },
+    {
+      "id": "arb-C-ket-02-q5",
+      "skill_id": "arb-C-ket-02-s1",
+      "cp_ref": "9941/2025:arb-C-keterampilan",
+      "type": "mcq",
+      "prompt": "Apa isi utama hiwar ini?",
+      "audio_text": "Apa isi utama hiwar ini?",
+      "audio_lang": "ar",
+      "audio_ar": "",
+      "latin": "",
+      "options": [
+        "Dua teman bercerita tentang liburan mereka",
+        "Dua teman belajar nama hewan",
+        "Dua teman menanyakan jam",
+        "Dua teman memesan makanan"
+      ],
+      "answer": "Dua teman bercerita tentang liburan mereka",
+      "hint": "Lihat kata الْعُطْلَةَ di awal percakapan.",
+      "explanation": "Siti dan Budi saling bercerita tentang liburan.",
+      "difficulty": 3
+    },
+    {
+      "id": "arb-C-ket-02-q6",
+      "skill_id": "arb-C-ket-02-s1",
+      "cp_ref": "9941/2025:arb-C-keterampilan",
+      "type": "mcq",
+      "prompt": "Budi melewatkan liburan di rumah sambil membaca. Pendapat mana yang paling baik?",
+      "audio_text": "Budi melewatkan liburan di rumah sambil membaca. Pendapat mana yang paling baik?",
+      "audio_lang": "ar",
+      "audio_ar": "",
+      "latin": "",
+      "options": [
+        "Liburan bisa menyenangkan di mana saja, termasuk di rumah sambil membaca",
+        "Liburan harus selalu ke pantai",
+        "Membaca buku itu membuang waktu",
+        "Liburan hanya untuk bermain"
+      ],
+      "answer": "Liburan bisa menyenangkan di mana saja, termasuk di rumah sambil membaca",
+      "hint": "Pikirkan: apakah semua orang harus berlibur dengan cara yang sama?",
+      "explanation": "Setiap orang boleh menikmati liburan dengan caranya sendiri.",
+      "difficulty": 2
+    }
+  ]
+}

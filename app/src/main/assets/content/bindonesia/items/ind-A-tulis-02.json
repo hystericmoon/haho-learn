@@ -1,0 +1,531 @@
+[
+  {
+    "id": "ind-A-tulis-02-q1",
+    "skill_id": "ind-A-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Benda mana yang ada di sekolah?",
+    "audio_text": "Benda mana yang ada di sekolah? Pilih: kompor, papan tulis, kasur, atau panci.",
+    "options": [
+      "kompor",
+      "papan tulis",
+      "kasur",
+      "panci"
+    ],
+    "answer": "papan tulis",
+    "hint": "Pikirkan benda yang dipakai Bu Guru.",
+    "explanation": "Papan tulis ada di kelas sekolah.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-02-q2",
+    "skill_id": "ind-A-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Benda mana yang ada di dapur?",
+    "audio_text": "Benda mana yang ada di dapur? Pilih: papan tulis, penghapus, panci, atau bangku.",
+    "options": [
+      "papan tulis",
+      "penghapus",
+      "panci",
+      "bangku"
+    ],
+    "answer": "panci",
+    "hint": "Dapur dipakai untuk memasak.",
+    "explanation": "Panci dipakai untuk memasak di dapur.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-02-q3",
+    "skill_id": "ind-A-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kita tidur di atas ...",
+    "audio_text": "Kita tidur di atas titik-titik. Pilih: meja, piring, sapu, atau kasur.",
+    "options": [
+      "meja",
+      "piring",
+      "sapu",
+      "kasur"
+    ],
+    "answer": "kasur",
+    "hint": "Benda ini empuk dan ada di kamar tidur.",
+    "explanation": "Kita tidur di atas kasur.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-02-q4",
+    "skill_id": "ind-A-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kita menulis di buku dengan ...",
+    "audio_text": "Kita menulis di buku dengan titik-titik. Pilih: pensil, sendok, sapu, atau gelas.",
+    "options": [
+      "pensil",
+      "sendok",
+      "sapu",
+      "gelas"
+    ],
+    "answer": "pensil",
+    "hint": "Benda ini ada di kotak pensil.",
+    "explanation": "Kita menulis dengan pensil.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-02-q5",
+    "skill_id": "ind-A-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kita minum air dari ...",
+    "audio_text": "Kita minum air dari titik-titik. Pilih: sisir, gelas, topi, atau sapu.",
+    "options": [
+      "sisir",
+      "gelas",
+      "topi",
+      "sapu"
+    ],
+    "answer": "gelas",
+    "hint": "Benda ini dipakai untuk minum.",
+    "explanation": "Kita minum air dari gelas.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-02-q6",
+    "skill_id": "ind-A-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Di kelas, kita duduk di atas ...",
+    "audio_text": "Di kelas, kita duduk di atas titik-titik. Pilih: kompor, payung, bangku, atau sendok.",
+    "options": [
+      "kompor",
+      "payung",
+      "bangku",
+      "sendok"
+    ],
+    "answer": "bangku",
+    "hint": "Benda ini ada di dalam kelas.",
+    "explanation": "Kita duduk di atas bangku.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-02-q7",
+    "skill_id": "ind-A-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kata mana yang menyebut nama benda?",
+    "audio_text": "Kata mana yang menyebut nama benda? Pilih: makan, besar, lari, atau meja.",
+    "options": [
+      "makan",
+      "besar",
+      "lari",
+      "meja"
+    ],
+    "answer": "meja",
+    "hint": "Nama benda bisa dilihat dan dipegang.",
+    "explanation": "Meja adalah nama benda.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-02-q8",
+    "skill_id": "ind-A-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kata mana yang menyebut nama tempat di sekolah?",
+    "audio_text": "Kata mana yang menyebut nama tempat di sekolah? Pilih: lapangan, kursi, pensil, atau buku.",
+    "options": [
+      "lapangan",
+      "kursi",
+      "pensil",
+      "buku"
+    ],
+    "answer": "lapangan",
+    "hint": "Tempat adalah ruang atau lahan yang luas.",
+    "explanation": "Lapangan adalah tempat di sekolah.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-02-q9",
+    "skill_id": "ind-A-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kita makan nasi dengan ...",
+    "audio_text": "Kita makan nasi dengan titik-titik. Pilih: sapu, sendok, penghapus, atau penggaris.",
+    "options": [
+      "sapu",
+      "sendok",
+      "penghapus",
+      "penggaris"
+    ],
+    "answer": "sendok",
+    "hint": "Benda ini ada di meja makan.",
+    "explanation": "Kita makan nasi dengan sendok.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-02-q10",
+    "skill_id": "ind-A-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Benda yang ada di kamar tidur adalah ...",
+    "audio_text": "Benda yang ada di kamar tidur adalah titik-titik. Pilih: kompor, spidol, bantal, atau papan.",
+    "options": [
+      "kompor",
+      "spidol",
+      "bantal",
+      "papan"
+    ],
+    "answer": "bantal",
+    "hint": "Kamar tidur dipakai untuk tidur.",
+    "explanation": "Bantal ada di kamar tidur.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-02-q11",
+    "skill_id": "ind-A-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kita menghapus tulisan pensil dengan ...",
+    "audio_text": "Kita menghapus tulisan pensil dengan titik-titik. Pilih: penggaris, rautan, lem, atau penghapus.",
+    "options": [
+      "penggaris",
+      "rautan",
+      "lem",
+      "penghapus"
+    ],
+    "answer": "penghapus",
+    "hint": "Benda ini membuat tulisan hilang.",
+    "explanation": "Tulisan pensil dihapus dengan penghapus.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-02-q12",
+    "skill_id": "ind-A-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "order",
+    "prompt": "Susun suku kata ini menjadi nama benda di kelas.",
+    "audio_text": "Susun suku kata ini menjadi nama benda di kelas. Susun kata-kata ini: ja, atau me.",
+    "options": [
+      "ja",
+      "me"
+    ],
+    "answer": "me,ja",
+    "hint": "Suku kata me dibaca lebih dulu.",
+    "explanation": "Urutan yang benar: me - ja.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-02-q13",
+    "skill_id": "ind-A-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "order",
+    "prompt": "Susun suku kata ini menjadi nama benda untuk dibaca.",
+    "audio_text": "Susun suku kata ini menjadi nama benda untuk dibaca. Susun kata-kata ini: ku, atau bu.",
+    "options": [
+      "ku",
+      "bu"
+    ],
+    "answer": "bu,ku",
+    "hint": "Suku kata bu dibaca lebih dulu.",
+    "explanation": "Urutan yang benar: bu - ku.",
+    "difficulty": 1
+  },
+  {
+    "id": "ind-A-tulis-02-q14",
+    "skill_id": "ind-A-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "order",
+    "prompt": "Susun suku kata ini menjadi nama alat tulis.",
+    "audio_text": "Susun suku kata ini menjadi nama alat tulis. Susun kata-kata ini: sil, atau pen.",
+    "options": [
+      "sil",
+      "pen"
+    ],
+    "answer": "pen,sil",
+    "hint": "Suku kata pen dibaca lebih dulu.",
+    "explanation": "Urutan yang benar: pen - sil.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-02-q15",
+    "skill_id": "ind-A-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "match",
+    "prompt": "Pasangkan benda dengan tempatnya.",
+    "audio_text": "Pasangkan benda dengan tempatnya. Pasangkan: papan tulis dengan kelas; kompor dengan dapur; kasur dengan kamar tidur.",
+    "options": [
+      "papan tulis=kelas",
+      "kompor=dapur",
+      "kasur=kamar tidur"
+    ],
+    "answer": "papan tulis=kelas|kompor=dapur|kasur=kamar tidur",
+    "hint": "Pikirkan di mana benda itu biasa dipakai.",
+    "explanation": "Papan tulis di kelas, kompor di dapur, kasur di kamar tidur.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-02-q16",
+    "skill_id": "ind-A-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "match",
+    "prompt": "Pasangkan benda dengan kegunaannya.",
+    "audio_text": "Pasangkan benda dengan kegunaannya. Pasangkan: pensil dengan menulis; sendok dengan makan; sapu dengan menyapu.",
+    "options": [
+      "pensil=menulis",
+      "sendok=makan",
+      "sapu=menyapu"
+    ],
+    "answer": "pensil=menulis|sendok=makan|sapu=menyapu",
+    "hint": "Pikirkan apa yang dilakukan dengan benda itu.",
+    "explanation": "Pensil untuk menulis, sendok untuk makan, sapu untuk menyapu.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-02-q17",
+    "skill_id": "ind-A-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kelompok mana yang semuanya nama benda?",
+    "audio_text": "Kelompok mana yang semuanya nama benda? Pilih: meja, lari, lemari; meja, kursi, lemari; makan, kursi, tidur; atau besar, kursi, buku.",
+    "options": [
+      "meja, lari, lemari",
+      "meja, kursi, lemari",
+      "makan, kursi, tidur",
+      "besar, kursi, buku"
+    ],
+    "answer": "meja, kursi, lemari",
+    "hint": "Nama benda bisa dilihat dan dipegang.",
+    "explanation": "Meja, kursi, dan lemari semuanya benda.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-02-q18",
+    "skill_id": "ind-A-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Benda untuk membuat garis lurus adalah ...",
+    "audio_text": "Benda untuk membuat garis lurus adalah titik-titik. Pilih: rautan, penghapus, penggaris, atau lem.",
+    "options": [
+      "rautan",
+      "penghapus",
+      "penggaris",
+      "lem"
+    ],
+    "answer": "penggaris",
+    "hint": "Benda ini panjang dan lurus.",
+    "explanation": "Penggaris dipakai untuk membuat garis lurus.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-02-q19",
+    "skill_id": "ind-A-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kata mana yang BUKAN nama benda?",
+    "audio_text": "Kata mana yang BUKAN nama benda? Pilih: tas, buku, pintu, atau berlari.",
+    "options": [
+      "tas",
+      "buku",
+      "pintu",
+      "berlari"
+    ],
+    "answer": "berlari",
+    "hint": "Berlari adalah kegiatan, bukan benda.",
+    "explanation": "Berlari adalah kata kerja, bukan nama benda.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-02-q20",
+    "skill_id": "ind-A-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Di rumah, kita mandi di ...",
+    "audio_text": "Di rumah, kita mandi di titik-titik. Pilih: kamar mandi, dapur, halaman, atau garasi.",
+    "options": [
+      "kamar mandi",
+      "dapur",
+      "halaman",
+      "garasi"
+    ],
+    "answer": "kamar mandi",
+    "hint": "Tempat ini ada air dan bak.",
+    "explanation": "Kita mandi di kamar mandi.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-02-q21",
+    "skill_id": "ind-A-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kita memasak nasi di ...",
+    "audio_text": "Kita memasak nasi di titik-titik. Pilih: kamar mandi, dapur, ruang kelas, atau teras.",
+    "options": [
+      "kamar mandi",
+      "dapur",
+      "ruang kelas",
+      "teras"
+    ],
+    "answer": "dapur",
+    "hint": "Kompor ada di tempat ini.",
+    "explanation": "Nasi dimasak di dapur.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-02-q22",
+    "skill_id": "ind-A-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Bu Guru menulis pelajaran di ...",
+    "audio_text": "Bu Guru menulis pelajaran di titik-titik. Pilih: piring, lemari, papan tulis, atau kasur.",
+    "options": [
+      "piring",
+      "lemari",
+      "papan tulis",
+      "kasur"
+    ],
+    "answer": "papan tulis",
+    "hint": "Benda ini besar dan ada di depan kelas.",
+    "explanation": "Bu Guru menulis di papan tulis.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-02-q23",
+    "skill_id": "ind-A-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "match",
+    "prompt": "Pasangkan benda dengan kegunaannya.",
+    "audio_text": "Pasangkan benda dengan kegunaannya. Pasangkan: tas dengan membawa buku; pensil dengan menulis; penghapus dengan menghapus tulisan.",
+    "options": [
+      "tas=membawa buku",
+      "pensil=menulis",
+      "penghapus=menghapus tulisan"
+    ],
+    "answer": "tas=membawa buku|pensil=menulis|penghapus=menghapus tulisan",
+    "hint": "Benda ini dipakai di punggung.",
+    "explanation": "Benda untuk membawa buku adalah tas.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-02-q24",
+    "skill_id": "ind-A-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kata mana yang menyebut tempat di rumah?",
+    "audio_text": "Kata mana yang menyebut tempat di rumah? Pilih: ruang tamu, sendok, bantal, atau piring.",
+    "options": [
+      "ruang tamu",
+      "sendok",
+      "bantal",
+      "piring"
+    ],
+    "answer": "ruang tamu",
+    "hint": "Tempat adalah ruang di dalam rumah.",
+    "explanation": "Ruang tamu adalah tempat di rumah.",
+    "difficulty": 2
+  },
+  {
+    "id": "ind-A-tulis-02-q25",
+    "skill_id": "ind-A-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "order",
+    "prompt": "Susun suku kata ini menjadi nama benda tempat baju.",
+    "audio_text": "Susun suku kata ini menjadi nama benda tempat baju. Susun kata-kata ini: ma, le, atau ri.",
+    "options": [
+      "ma",
+      "le",
+      "ri"
+    ],
+    "answer": "ri,le,ma",
+    "hint": "Kata ini punya tiga suku kata.",
+    "explanation": "Urutan yang benar: le - ma - ri.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-A-tulis-02-q26",
+    "skill_id": "ind-A-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kelompok mana yang semuanya ada di kamar mandi?",
+    "audio_text": "Kelompok mana yang semuanya ada di kamar mandi? Pilih: sabun, kompor, handuk; sikat gigi, panci, sabun; sikat gigi, sabun, handuk; atau sapu, sabun, handuk.",
+    "options": [
+      "sabun, kompor, handuk",
+      "sikat gigi, panci, sabun",
+      "sikat gigi, sabun, handuk",
+      "sapu, sabun, handuk"
+    ],
+    "answer": "sikat gigi, sabun, handuk",
+    "hint": "Pikirkan benda untuk mandi.",
+    "explanation": "Sikat gigi, sabun, dan handuk dipakai di kamar mandi.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-A-tulis-02-q27",
+    "skill_id": "ind-A-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Kelompok mana yang semuanya alat tulis?",
+    "audio_text": "Kelompok mana yang semuanya alat tulis? Pilih: pensil, piring, penghapus; pulpen, sendok, buku; sapu, pensil, penggaris; atau pensil, pulpen, penghapus.",
+    "options": [
+      "pensil, piring, penghapus",
+      "pulpen, sendok, buku",
+      "sapu, pensil, penggaris",
+      "pensil, pulpen, penghapus"
+    ],
+    "answer": "pensil, pulpen, penghapus",
+    "hint": "Alat tulis ada di kotak pensil.",
+    "explanation": "Pensil, pulpen, dan penghapus adalah alat tulis.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-A-tulis-02-q28",
+    "skill_id": "ind-A-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Nama benda yang punya tiga suku kata adalah ...",
+    "audio_text": "Nama benda yang punya tiga suku kata adalah titik-titik. Pilih: lemari, buku, meja, atau kursi.",
+    "options": [
+      "lemari",
+      "buku",
+      "meja",
+      "kursi"
+    ],
+    "answer": "lemari",
+    "hint": "Tepuk tangan untuk setiap suku kata.",
+    "explanation": "Lemari terdiri atas le - ma - ri.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-A-tulis-02-q29",
+    "skill_id": "ind-A-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "match",
+    "prompt": "Pasangkan tempat dengan kegiatannya.",
+    "audio_text": "Pasangkan tempat dengan kegiatannya. Pasangkan: perpustakaan dengan membaca buku; lapangan dengan bermain bola; dapur dengan memasak nasi.",
+    "options": [
+      "perpustakaan=membaca buku",
+      "lapangan=bermain bola",
+      "dapur=memasak nasi"
+    ],
+    "answer": "perpustakaan=membaca buku|lapangan=bermain bola|dapur=memasak nasi",
+    "hint": "Pikirkan apa yang dilakukan di sana.",
+    "explanation": "Perpustakaan untuk membaca, lapangan untuk bermain, dapur untuk memasak.",
+    "difficulty": 3
+  },
+  {
+    "id": "ind-A-tulis-02-q30",
+    "skill_id": "ind-A-tulis-02-s1",
+    "cp_ref": "046/H/KR/2025:ind-A-menulis",
+    "type": "mcq",
+    "prompt": "Pada kalimat Aku memakai topi, kata benda adalah ...",
+    "audio_text": "Pada kalimat Aku memakai topi, kata benda adalah titik-titik. Pilih: memakai, aku, topi, atau lalu.",
+    "options": [
+      "memakai",
+      "aku",
+      "topi",
+      "lalu"
+    ],
+    "answer": "topi",
+    "hint": "Benda bisa dilihat dan dipegang.",
+    "explanation": "Topi adalah nama benda.",
+    "difficulty": 3
+  }
+]

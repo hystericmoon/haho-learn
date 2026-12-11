@@ -1,0 +1,852 @@
+[
+  {
+    "id": "mat-C-ukur-03-q1",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Pertunjukan wayang mulai pukul 06.45 dan selesai pukul 10.59. Lama pertunjukan ... menit.",
+    "audio_text": "Pertunjukan wayang mulai pukul 06.45 dan selesai pukul 10.59. Lama pertunjukan berapa menit.",
+    "options": [
+      "294 menit",
+      "314 menit",
+      "414 menit",
+      "254 menit"
+    ],
+    "answer": "254 menit",
+    "hint": "Ubah jam menjadi menit, atau hitung ke jam penuh dulu.",
+    "explanation": "Dari 06.45 sampai 10.59 lamanya 4 jam 14 menit = 254 menit.",
+    "difficulty": 1,
+    "check": {
+      "expr": "(10*60+59)-(6*60+45)",
+      "fmt": "unit:menit"
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q2",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "input",
+    "prompt": "Kereta api berangkat pukul 08.45 dan tiba pukul 10.54. Lama perjalanan ... menit.",
+    "audio_text": "Kereta api berangkat pukul 08.45 dan tiba pukul 10.54. Lama perjalanan berapa menit.",
+    "options": [],
+    "answer": "129",
+    "hint": "Ubah jam menjadi menit, atau hitung ke jam penuh dulu.",
+    "explanation": "Dari 08.45 sampai 10.54 lamanya 2 jam 9 menit = 129 menit.",
+    "difficulty": 1,
+    "check": {
+      "expr": "(10*60+54)-(8*60+45)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q3",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "input",
+    "prompt": "Kereta api berangkat pukul 09.55 dan tiba pukul 13.08. Lama perjalanan ... menit.",
+    "audio_text": "Kereta api berangkat pukul 09.55 dan tiba pukul 13.08. Lama perjalanan berapa menit.",
+    "options": [],
+    "answer": "193",
+    "hint": "Ubah jam menjadi menit, atau hitung ke jam penuh dulu.",
+    "explanation": "Dari 09.55 sampai 13.08 lamanya 3 jam 13 menit = 193 menit.",
+    "difficulty": 1,
+    "check": {
+      "expr": "(13*60+8)-(9*60+55)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q4",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Pak Tani berangkat ke sawah pukul 05.30 dan pulang pukul 10.18. Ia di sawah selama ... menit.",
+    "audio_text": "Pak Tani berangkat ke sawah pukul 05.30 dan pulang pukul 10.18. Ia di sawah selama berapa menit.",
+    "options": [
+      "348 menit",
+      "312 menit",
+      "328 menit",
+      "288 menit"
+    ],
+    "answer": "288 menit",
+    "hint": "Ubah jam menjadi menit, atau hitung ke jam penuh dulu.",
+    "explanation": "Dari 05.30 sampai 10.18 lamanya 4 jam 48 menit = 288 menit.",
+    "difficulty": 1,
+    "check": {
+      "expr": "(10*60+18)-(5*60+30)",
+      "fmt": "unit:menit"
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q5",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Pak Tani berangkat ke sawah pukul 12.05 dan pulang pukul 13.50. Ia di sawah selama ... menit.",
+    "audio_text": "Pak Tani berangkat ke sawah pukul 12.05 dan pulang pukul 13.50. Ia di sawah selama berapa menit.",
+    "options": [
+      "105 menit",
+      "45 menit",
+      "165 menit",
+      "145 menit"
+    ],
+    "answer": "105 menit",
+    "hint": "Ubah jam menjadi menit, atau hitung ke jam penuh dulu.",
+    "explanation": "Dari 12.05 sampai 13.50 lamanya 1 jam 45 menit = 105 menit.",
+    "difficulty": 1,
+    "check": {
+      "expr": "(13*60+50)-(12*60+5)",
+      "fmt": "unit:menit"
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q6",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Sekarang pukul 16.50. 2 jam 25 menit lagi kegiatan gotong royong dimulai. Kegiatan dimulai pukul ...",
+    "audio_text": "Sekarang pukul 16.50. 2 jam 25 menit lagi kegiatan gotong royong dimulai. Kegiatan dimulai pukul berapa",
+    "options": [
+      "18.75",
+      "19.25",
+      "19.15",
+      "20.15"
+    ],
+    "answer": "19.15",
+    "hint": "Tambahkan jam dan menit. Jika menit lebih dari 59, ubah 60 menit menjadi 1 jam.",
+    "explanation": "16.50 + 2 jam 25 menit = 19.15.",
+    "difficulty": 1,
+    "check": {
+      "expr": "16*60+50+2*60+25",
+      "fmt": "time"
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q7",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Sekarang pukul 10.15. 3 jam 45 menit lagi kegiatan gotong royong dimulai. Kegiatan dimulai pukul ...",
+    "audio_text": "Sekarang pukul 10.15. 3 jam 45 menit lagi kegiatan gotong royong dimulai. Kegiatan dimulai pukul berapa",
+    "options": [
+      "15.00",
+      "13.60",
+      "14.10",
+      "14.00"
+    ],
+    "answer": "14.00",
+    "hint": "Tambahkan jam dan menit. Jika menit lebih dari 59, ubah 60 menit menjadi 1 jam.",
+    "explanation": "10.15 + 3 jam 45 menit = 14.00.",
+    "difficulty": 1,
+    "check": {
+      "expr": "10*60+15+3*60+45",
+      "fmt": "time"
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q8",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Sekarang pukul 17.45. 4 jam 35 menit lagi kegiatan gotong royong dimulai. Kegiatan dimulai pukul ...",
+    "audio_text": "Sekarang pukul 17.45. 4 jam 35 menit lagi kegiatan gotong royong dimulai. Kegiatan dimulai pukul berapa",
+    "options": [
+      "21.20",
+      "23.20",
+      "22.20",
+      "22.30"
+    ],
+    "answer": "22.20",
+    "hint": "Tambahkan jam dan menit. Jika menit lebih dari 59, ubah 60 menit menjadi 1 jam.",
+    "explanation": "17.45 + 4 jam 35 menit = 22.20.",
+    "difficulty": 1,
+    "check": {
+      "expr": "17*60+45+4*60+35",
+      "fmt": "time"
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q9",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Sekarang pukul 13.50. 2 jam 45 menit lagi kegiatan gotong royong dimulai. Kegiatan dimulai pukul ...",
+    "audio_text": "Sekarang pukul 13.50. 2 jam 45 menit lagi kegiatan gotong royong dimulai. Kegiatan dimulai pukul berapa",
+    "options": [
+      "15.35",
+      "16.35",
+      "16.45",
+      "15.95"
+    ],
+    "answer": "16.35",
+    "hint": "Tambahkan jam dan menit. Jika menit lebih dari 59, ubah 60 menit menjadi 1 jam.",
+    "explanation": "13.50 + 2 jam 45 menit = 16.35.",
+    "difficulty": 1,
+    "check": {
+      "expr": "13*60+50+2*60+45",
+      "fmt": "time"
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q10",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "input",
+    "prompt": "2 jam 10 menit = ... menit",
+    "audio_text": "2 jam 10 menit sama dengan berapa menit",
+    "options": [],
+    "answer": "130",
+    "hint": "1 jam sama dengan 60 menit.",
+    "explanation": "2 × 60 = 120. 120 + 10 = 130 menit.",
+    "difficulty": 1,
+    "check": {
+      "expr": "2*60+10",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q11",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "4 jam 10 menit = ... menit",
+    "audio_text": "4 jam 10 menit sama dengan berapa menit",
+    "options": [
+      "310 menit",
+      "250 menit",
+      "410 menit",
+      "14 menit"
+    ],
+    "answer": "250 menit",
+    "hint": "1 jam sama dengan 60 menit.",
+    "explanation": "4 × 60 = 240. 240 + 10 = 250 menit.",
+    "difficulty": 1,
+    "check": {
+      "expr": "4*60+10",
+      "fmt": "unit:menit"
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q12",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "input",
+    "prompt": "3 jam 25 menit = ... menit",
+    "audio_text": "3 jam 25 menit sama dengan berapa menit",
+    "options": [],
+    "answer": "205",
+    "hint": "1 jam sama dengan 60 menit.",
+    "explanation": "3 × 60 = 180. 180 + 25 = 205 menit.",
+    "difficulty": 1,
+    "check": {
+      "expr": "3*60+25",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q13",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Dua sudut saling berpelurus. Satu sudut besarnya 20°. Sudut yang lain ... derajat.",
+    "audio_text": "Dua sudut saling berpelurus. Satu sudut besarnya 20°. Sudut yang lain berapa derajat.",
+    "options": [
+      "340 derajat",
+      "160 derajat",
+      "20 derajat",
+      "70 derajat"
+    ],
+    "answer": "160 derajat",
+    "hint": "Dua sudut berpelurus jumlahnya 180°.",
+    "explanation": "180° − 20° = 160°.",
+    "difficulty": 1,
+    "check": {
+      "expr": "180-20",
+      "fmt": "unit:derajat"
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q14",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "input",
+    "prompt": "Dua sudut saling berpelurus. Satu sudut besarnya 40°. Sudut yang lain ... derajat.",
+    "audio_text": "Dua sudut saling berpelurus. Satu sudut besarnya 40°. Sudut yang lain berapa derajat.",
+    "options": [],
+    "answer": "140",
+    "hint": "Dua sudut berpelurus jumlahnya 180°.",
+    "explanation": "180° − 40° = 140°.",
+    "difficulty": 1,
+    "check": {
+      "expr": "180-40",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q15",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Dua sudut saling berpelurus. Satu sudut besarnya 30°. Sudut yang lain ... derajat.",
+    "audio_text": "Dua sudut saling berpelurus. Satu sudut besarnya 30°. Sudut yang lain berapa derajat.",
+    "options": [
+      "330 derajat",
+      "210 derajat",
+      "150 derajat",
+      "60 derajat"
+    ],
+    "answer": "150 derajat",
+    "hint": "Dua sudut berpelurus jumlahnya 180°.",
+    "explanation": "180° − 30° = 150°.",
+    "difficulty": 1,
+    "check": {
+      "expr": "180-30",
+      "fmt": "unit:derajat"
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q16",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Dua sudut saling berpelurus. Satu sudut besarnya 145°. Sudut yang lain ... derajat.",
+    "audio_text": "Dua sudut saling berpelurus. Satu sudut besarnya 145°. Sudut yang lain berapa derajat.",
+    "options": [
+      "215 derajat",
+      "35 derajat",
+      "55 derajat",
+      "325 derajat"
+    ],
+    "answer": "35 derajat",
+    "hint": "Dua sudut berpelurus jumlahnya 180°.",
+    "explanation": "180° − 145° = 35°.",
+    "difficulty": 1,
+    "check": {
+      "expr": "180-145",
+      "fmt": "unit:derajat"
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q17",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Dua sudut saling berpelurus. Satu sudut besarnya 35°. Sudut yang lain ... derajat.",
+    "audio_text": "Dua sudut saling berpelurus. Satu sudut besarnya 35°. Sudut yang lain berapa derajat.",
+    "options": [
+      "215 derajat",
+      "35 derajat",
+      "55 derajat",
+      "145 derajat"
+    ],
+    "answer": "145 derajat",
+    "hint": "Dua sudut berpelurus jumlahnya 180°.",
+    "explanation": "180° − 35° = 145°.",
+    "difficulty": 1,
+    "check": {
+      "expr": "180-35",
+      "fmt": "unit:derajat"
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q18",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "input",
+    "prompt": "Dua sudut sebuah segitiga besarnya 70° dan 48°. Sudut ketiga ... derajat.",
+    "audio_text": "Dua sudut sebuah segitiga besarnya 70° dan 48°. Sudut ketiga berapa derajat.",
+    "options": [],
+    "answer": "62",
+    "hint": "Jumlah ketiga sudut segitiga adalah 180°.",
+    "explanation": "180° − 70° − 48° = 62°.",
+    "difficulty": 2,
+    "check": {
+      "expr": "180-70-48",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q19",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "input",
+    "prompt": "Dua sudut sebuah segitiga besarnya 80° dan 36°. Sudut ketiga ... derajat.",
+    "audio_text": "Dua sudut sebuah segitiga besarnya 80° dan 36°. Sudut ketiga berapa derajat.",
+    "options": [],
+    "answer": "64",
+    "hint": "Jumlah ketiga sudut segitiga adalah 180°.",
+    "explanation": "180° − 80° − 36° = 64°.",
+    "difficulty": 2,
+    "check": {
+      "expr": "180-80-36",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q20",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Dua sudut sebuah segitiga besarnya 61° dan 72°. Sudut ketiga ... derajat.",
+    "audio_text": "Dua sudut sebuah segitiga besarnya 61° dan 72°. Sudut ketiga berapa derajat.",
+    "options": [
+      "143 derajat",
+      "119 derajat",
+      "133 derajat",
+      "47 derajat"
+    ],
+    "answer": "47 derajat",
+    "hint": "Jumlah ketiga sudut segitiga adalah 180°.",
+    "explanation": "180° − 61° − 72° = 47°.",
+    "difficulty": 2,
+    "check": {
+      "expr": "180-61-72",
+      "fmt": "unit:derajat"
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q21",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "input",
+    "prompt": "Dua sudut sebuah segitiga besarnya 47° dan 79°. Sudut ketiga ... derajat.",
+    "audio_text": "Dua sudut sebuah segitiga besarnya 47° dan 79°. Sudut ketiga berapa derajat.",
+    "options": [],
+    "answer": "54",
+    "hint": "Jumlah ketiga sudut segitiga adalah 180°.",
+    "explanation": "180° − 47° − 79° = 54°.",
+    "difficulty": 2,
+    "check": {
+      "expr": "180-47-79",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q22",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Dua sudut sebuah segitiga besarnya 62° dan 30°. Sudut ketiga ... derajat.",
+    "audio_text": "Dua sudut sebuah segitiga besarnya 62° dan 30°. Sudut ketiga berapa derajat.",
+    "options": [
+      "268 derajat",
+      "92 derajat",
+      "118 derajat",
+      "88 derajat"
+    ],
+    "answer": "88 derajat",
+    "hint": "Jumlah ketiga sudut segitiga adalah 180°.",
+    "explanation": "180° − 62° − 30° = 88°.",
+    "difficulty": 2,
+    "check": {
+      "expr": "180-62-30",
+      "fmt": "unit:derajat"
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q23",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Perhatikan jam. Pukul 2.00 jarum jam dan jarum menit membentuk sudut terkecil ... derajat.",
+    "audio_text": "Perhatikan jam. Pukul 2.00 jarum jam dan jarum menit membentuk sudut terkecil berapa derajat.",
+    "options": [
+      "300 derajat",
+      "90 derajat",
+      "60 derajat",
+      "30 derajat"
+    ],
+    "answer": "60 derajat",
+    "hint": "Satu angka pada jam berjarak 30°. Hitung sudut terkecil.",
+    "explanation": "Jarum menit di angka 12 dan jarum jam di angka 2. Sudutnya 2 × 30° = 60°.",
+    "difficulty": 2,
+    "check": {
+      "expr": "min(30*2,360-30*2)",
+      "fmt": "unit:derajat"
+    },
+    "visual": {
+      "kind": "clock",
+      "hour": 2,
+      "minute": 0
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q24",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Perhatikan jam. Pukul 10.00 jarum jam dan jarum menit membentuk sudut terkecil ... derajat.",
+    "audio_text": "Perhatikan jam. Pukul 10.00 jarum jam dan jarum menit membentuk sudut terkecil berapa derajat.",
+    "options": [
+      "90 derajat",
+      "150 derajat",
+      "300 derajat",
+      "60 derajat"
+    ],
+    "answer": "60 derajat",
+    "hint": "Satu angka pada jam berjarak 30°. Hitung sudut terkecil.",
+    "explanation": "Jarum menit di angka 12 dan jarum jam di angka 10. Sudutnya 2 × 30° = 60°.",
+    "difficulty": 2,
+    "check": {
+      "expr": "min(30*10,360-30*10)",
+      "fmt": "unit:derajat"
+    },
+    "visual": {
+      "kind": "clock",
+      "hour": 10,
+      "minute": 0
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q25",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "input",
+    "prompt": "Perhatikan jam. Pukul 4.00 jarum jam dan jarum menit membentuk sudut terkecil ... derajat.",
+    "audio_text": "Perhatikan jam. Pukul 4.00 jarum jam dan jarum menit membentuk sudut terkecil berapa derajat.",
+    "options": [],
+    "answer": "120",
+    "hint": "Satu angka pada jam berjarak 30°. Hitung sudut terkecil.",
+    "explanation": "Jarum menit di angka 12 dan jarum jam di angka 4. Sudutnya 4 × 30° = 120°.",
+    "difficulty": 2,
+    "check": {
+      "expr": "min(30*4,360-30*4)",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "clock",
+      "hour": 4,
+      "minute": 0
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q26",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Perhatikan jam. Pukul 5.00 jarum jam dan jarum menit membentuk sudut terkecil ... derajat.",
+    "audio_text": "Perhatikan jam. Pukul 5.00 jarum jam dan jarum menit membentuk sudut terkecil berapa derajat.",
+    "options": [
+      "210 derajat",
+      "180 derajat",
+      "75 derajat",
+      "150 derajat"
+    ],
+    "answer": "150 derajat",
+    "hint": "Satu angka pada jam berjarak 30°. Hitung sudut terkecil.",
+    "explanation": "Jarum menit di angka 12 dan jarum jam di angka 5. Sudutnya 5 × 30° = 150°.",
+    "difficulty": 2,
+    "check": {
+      "expr": "min(30*5,360-30*5)",
+      "fmt": "unit:derajat"
+    },
+    "visual": {
+      "kind": "clock",
+      "hour": 5,
+      "minute": 0
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q27",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Perhatikan jam. Pukul 8.00 jarum jam dan jarum menit membentuk sudut terkecil ... derajat.",
+    "audio_text": "Perhatikan jam. Pukul 8.00 jarum jam dan jarum menit membentuk sudut terkecil berapa derajat.",
+    "options": [
+      "240 derajat",
+      "121 derajat",
+      "150 derajat",
+      "120 derajat"
+    ],
+    "answer": "120 derajat",
+    "hint": "Satu angka pada jam berjarak 30°. Hitung sudut terkecil.",
+    "explanation": "Jarum menit di angka 12 dan jarum jam di angka 8. Sudutnya 4 × 30° = 120°.",
+    "difficulty": 2,
+    "check": {
+      "expr": "min(30*8,360-30*8)",
+      "fmt": "unit:derajat"
+    },
+    "visual": {
+      "kind": "clock",
+      "hour": 8,
+      "minute": 0
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q28",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Dua sudut saling berpenyiku. Satu sudut besarnya 65°. Sudut yang lain ... derajat.",
+    "audio_text": "Dua sudut saling berpenyiku. Satu sudut besarnya 65°. Sudut yang lain berapa derajat.",
+    "options": [
+      "295 derajat",
+      "25 derajat",
+      "155 derajat",
+      "115 derajat"
+    ],
+    "answer": "25 derajat",
+    "hint": "Dua sudut berpenyiku jumlahnya 90°.",
+    "explanation": "90° − 65° = 25°.",
+    "difficulty": 2,
+    "check": {
+      "expr": "90-65",
+      "fmt": "unit:derajat"
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q29",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Dua sudut saling berpenyiku. Satu sudut besarnya 20°. Sudut yang lain ... derajat.",
+    "audio_text": "Dua sudut saling berpenyiku. Satu sudut besarnya 20°. Sudut yang lain berapa derajat.",
+    "options": [
+      "160 derajat",
+      "20 derajat",
+      "110 derajat",
+      "70 derajat"
+    ],
+    "answer": "70 derajat",
+    "hint": "Dua sudut berpenyiku jumlahnya 90°.",
+    "explanation": "90° − 20° = 70°.",
+    "difficulty": 2,
+    "check": {
+      "expr": "90-20",
+      "fmt": "unit:derajat"
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q30",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Dua sudut saling berpenyiku. Satu sudut besarnya 80°. Sudut yang lain ... derajat.",
+    "audio_text": "Dua sudut saling berpenyiku. Satu sudut besarnya 80°. Sudut yang lain berapa derajat.",
+    "options": [
+      "100 derajat",
+      "280 derajat",
+      "10 derajat",
+      "170 derajat"
+    ],
+    "answer": "10 derajat",
+    "hint": "Dua sudut berpenyiku jumlahnya 90°.",
+    "explanation": "90° − 80° = 10°.",
+    "difficulty": 2,
+    "check": {
+      "expr": "90-80",
+      "fmt": "unit:derajat"
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q31",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "input",
+    "prompt": "Dua sudut saling berpenyiku. Satu sudut besarnya 75°. Sudut yang lain ... derajat.",
+    "audio_text": "Dua sudut saling berpenyiku. Satu sudut besarnya 75°. Sudut yang lain berapa derajat.",
+    "options": [],
+    "answer": "15",
+    "hint": "Dua sudut berpenyiku jumlahnya 90°.",
+    "explanation": "90° − 75° = 15°.",
+    "difficulty": 2,
+    "check": {
+      "expr": "90-75",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q32",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Pemutaran film dimulai pukul 15.40 dan berlangsung 2 jam 30 menit. Film selesai pukul ...",
+    "audio_text": "Pemutaran film dimulai pukul 15.40 dan berlangsung 2 jam 30 menit. Film selesai pukul berapa",
+    "options": [
+      "18.20",
+      "18.10",
+      "19.10",
+      "17.10"
+    ],
+    "answer": "18.10",
+    "hint": "Tambahkan jam dan menit secara terpisah, lalu ubah jika menit lebih dari 59.",
+    "explanation": "15.40 + 2 jam 30 menit = 18.10.",
+    "difficulty": 3,
+    "check": {
+      "expr": "15*60+40+2*60+30",
+      "fmt": "time"
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q33",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Pemutaran film dimulai pukul 16.15 dan berlangsung 3 jam 45 menit. Film selesai pukul ...",
+    "audio_text": "Pemutaran film dimulai pukul 16.15 dan berlangsung 3 jam 45 menit. Film selesai pukul berapa",
+    "options": [
+      "20.10",
+      "20.00",
+      "21.00",
+      "19.00"
+    ],
+    "answer": "20.00",
+    "hint": "Tambahkan jam dan menit secara terpisah, lalu ubah jika menit lebih dari 59.",
+    "explanation": "16.15 + 3 jam 45 menit = 20.00.",
+    "difficulty": 3,
+    "check": {
+      "expr": "16*60+15+3*60+45",
+      "fmt": "time"
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q34",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Pemutaran film dimulai pukul 16.30 dan berlangsung 3 jam 40 menit. Film selesai pukul ...",
+    "audio_text": "Pemutaran film dimulai pukul 16.30 dan berlangsung 3 jam 40 menit. Film selesai pukul berapa",
+    "options": [
+      "20.10",
+      "19.10",
+      "21.10",
+      "19.70"
+    ],
+    "answer": "20.10",
+    "hint": "Tambahkan jam dan menit secara terpisah, lalu ubah jika menit lebih dari 59.",
+    "explanation": "16.30 + 3 jam 40 menit = 20.10.",
+    "difficulty": 3,
+    "check": {
+      "expr": "16*60+30+3*60+40",
+      "fmt": "time"
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q35",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Bus berangkat pukul 05.15 dan tiba pukul 09.39. Di jalan bus berhenti istirahat 30 menit. Waktu bus benar-benar berjalan ... menit.",
+    "audio_text": "Bus berangkat pukul 05.15 dan tiba pukul 09.39. Di jalan bus berhenti istirahat 30 menit. Waktu bus benar-benar berjalan berapa menit.",
+    "options": [
+      "394 menit",
+      "234 menit",
+      "264 menit",
+      "294 menit"
+    ],
+    "answer": "234 menit",
+    "hint": "Hitung lama perjalanan, lalu kurangi waktu istirahat.",
+    "explanation": "Lama perjalanan 264 menit. 264 − 30 = 234 menit.",
+    "difficulty": 3,
+    "check": {
+      "expr": "(579-(5*60+15))-30",
+      "fmt": "unit:menit"
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q36",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Bus berangkat pukul 05.30 dan tiba pukul 12.04. Di jalan bus berhenti istirahat 30 menit. Waktu bus benar-benar berjalan ... menit.",
+    "audio_text": "Bus berangkat pukul 05.30 dan tiba pukul 12.04. Di jalan bus berhenti istirahat 30 menit. Waktu bus benar-benar berjalan berapa menit.",
+    "options": [
+      "364 menit",
+      "424 menit",
+      "394 menit",
+      "644 menit"
+    ],
+    "answer": "364 menit",
+    "hint": "Hitung lama perjalanan, lalu kurangi waktu istirahat.",
+    "explanation": "Lama perjalanan 394 menit. 394 − 30 = 364 menit.",
+    "difficulty": 3,
+    "check": {
+      "expr": "(724-(5*60+30))-30",
+      "fmt": "unit:menit"
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q37",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Bus berangkat pukul 08.45 dan tiba pukul 12.16. Di jalan bus berhenti istirahat 20 menit. Waktu bus benar-benar berjalan ... menit.",
+    "audio_text": "Bus berangkat pukul 08.45 dan tiba pukul 12.16. Di jalan bus berhenti istirahat 20 menit. Waktu bus benar-benar berjalan berapa menit.",
+    "options": [
+      "351 menit",
+      "231 menit",
+      "211 menit",
+      "191 menit"
+    ],
+    "answer": "191 menit",
+    "hint": "Hitung lama perjalanan, lalu kurangi waktu istirahat.",
+    "explanation": "Lama perjalanan 211 menit. 211 − 20 = 191 menit.",
+    "difficulty": 3,
+    "check": {
+      "expr": "(736-(8*60+45))-20",
+      "fmt": "unit:menit"
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q38",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "input",
+    "prompt": "Sebuah segitiga sama kaki memiliki sudut puncak 100°. Besar masing-masing sudut alasnya ... derajat.",
+    "audio_text": "Sebuah segitiga sama kaki memiliki sudut puncak 100°. Besar masing-masing sudut alasnya berapa derajat.",
+    "options": [],
+    "answer": "40",
+    "hint": "Jumlah sudut 180°. Sudut alas sama besar, jadi sisa sudut dibagi dua.",
+    "explanation": "180° − 100° = 80°. 80° ÷ 2 = 40°.",
+    "difficulty": 3,
+    "check": {
+      "expr": "(180-100)//2",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q39",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Sebuah segitiga sama kaki memiliki sudut puncak 60°. Besar masing-masing sudut alasnya ... derajat.",
+    "audio_text": "Sebuah segitiga sama kaki memiliki sudut puncak 60°. Besar masing-masing sudut alasnya berapa derajat.",
+    "options": [
+      "120 derajat",
+      "150 derajat",
+      "30 derajat",
+      "60 derajat"
+    ],
+    "answer": "60 derajat",
+    "hint": "Jumlah sudut 180°. Sudut alas sama besar, jadi sisa sudut dibagi dua.",
+    "explanation": "180° − 60° = 120°. 120° ÷ 2 = 60°.",
+    "difficulty": 3,
+    "check": {
+      "expr": "(180-60)//2",
+      "fmt": "unit:derajat"
+    }
+  },
+  {
+    "id": "mat-C-ukur-03-q40",
+    "skill_id": "mat-C-ukur-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Sebuah segitiga sama kaki memiliki sudut puncak 50°. Besar masing-masing sudut alasnya ... derajat.",
+    "audio_text": "Sebuah segitiga sama kaki memiliki sudut puncak 50°. Besar masing-masing sudut alasnya berapa derajat.",
+    "options": [
+      "65 derajat",
+      "25 derajat",
+      "40 derajat",
+      "155 derajat"
+    ],
+    "answer": "65 derajat",
+    "hint": "Jumlah sudut 180°. Sudut alas sama besar, jadi sisa sudut dibagi dua.",
+    "explanation": "180° − 50° = 130°. 130° ÷ 2 = 65°.",
+    "difficulty": 3,
+    "check": {
+      "expr": "(180-50)//2",
+      "fmt": "unit:derajat"
+    }
+  }
+]

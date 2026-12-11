@@ -10,7 +10,24 @@ internal object AnswerNormalizer {
     private val thousandsGrouping = Regex("""^\d{1,3}(\.\d{3})+(,\d+)?$""")
     private val plainNumber = Regex("""^-?\d+(\.\d+)?$""")
 
+    private val fractionLike = Regex("""^-?(\d+ )?\d+/\d+$""")
+
+    /** Extra keypad keys (besides digits) needed to type [answer]: any of "/", " ", ",", "-". */
+    fun extraKeysFor(answer: String): List<String> {
+        val a = answer.trim()
+        val keys = mutableListOf<String>()
+        if (a.contains('/')) keys += "/"
+        if (a.contains(' ')) keys += " "
+        if (a.contains(',')) keys += ","
+        if (a.contains('-')) keys += "-"
+        return keys
+    }
+
+    private fun collapse(raw: String) = raw.trim().replace(Regex("""\s+"""), " ")
+
     fun normalize(raw: String): String {
+        val spaced = collapse(raw)
+        if (fractionLike.matches(spaced)) return spaced
         val compact = raw.trim().filterNot { it.isWhitespace() }
         val ungrouped = if (thousandsGrouping.matches(compact)) compact.replace(".", "") else compact
         return ungrouped.replace(',', '.').lowercase()

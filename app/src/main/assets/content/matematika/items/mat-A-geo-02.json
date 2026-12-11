@@ -1,0 +1,787 @@
+[
+  {
+    "id": "mat-A-geo-02-q1",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Dari kiri ke kanan, urutan benda: gelas, tas, bola, jam. Benda apa di sebelah kanan tas?",
+    "audio_text": "Dari kiri ke kanan, urutan benda: gelas, tas, bola, jam. Benda apa di sebelah kanan tas? Pilih: tas, gelas, jam, atau bola.",
+    "options": [
+      "tas",
+      "gelas",
+      "jam",
+      "bola"
+    ],
+    "answer": "bola",
+    "hint": "Kanan adalah arah tangan yang dipakai untuk menulis.",
+    "explanation": "Setelah tas ada bola.",
+    "difficulty": 1,
+    "check": {
+      "expr": "\"bola\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q2",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Sebuah persegi panjang disusun dari persegi kecil: 3 baris, setiap baris ada 4 persegi kecil. Ada berapa persegi kecil semuanya?",
+    "audio_text": "Sebuah persegi panjang disusun dari persegi kecil: tiga baris, setiap baris ada empat persegi kecil. Ada berapa persegi kecil semuanya? Pilih: 11, 16, 12, atau 7.",
+    "options": [
+      "11",
+      "16",
+      "12",
+      "7"
+    ],
+    "answer": "12",
+    "hint": "Jumlahkan persegi pada tiap baris.",
+    "explanation": "4 + 4 + 4 = 12.",
+    "difficulty": 1,
+    "check": {
+      "expr": "4+4+4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q3",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "input",
+    "prompt": "Ada 5 segitiga. Berapa jumlah semua sisi segitiga itu?",
+    "audio_text": "Ada lima segitiga. Berapa jumlah semua sisi segitiga itu?",
+    "options": [],
+    "answer": "15",
+    "hint": "Satu segitiga punya 3 sisi. Jumlahkan berulang.",
+    "explanation": "3 + 3 + 3 + 3 + 3 = 15.",
+    "difficulty": 1,
+    "check": {
+      "expr": "3+3+3+3+3",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q4",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Rak punya tiga tingkat. Tingkat atas: tas. Tingkat tengah: sendok. Tingkat bawah: bola. Benda apa yang ada di tengah?",
+    "audio_text": "Rak punya tiga tingkat. Tingkat atas: tas. Tingkat tengah: sendok. Tingkat bawah: bola. Benda apa yang ada di tengah? Pilih: tas, topi, bola, atau sendok.",
+    "options": [
+      "tas",
+      "topi",
+      "bola",
+      "sendok"
+    ],
+    "answer": "sendok",
+    "hint": "Atas ada di bagian paling tinggi, bawah paling rendah.",
+    "explanation": "Sendok ada di tengah.",
+    "difficulty": 1,
+    "check": {
+      "expr": "\"sendok\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q5",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "input",
+    "prompt": "Sebuah papan terdiri dari 2 baris dan setiap baris ada 3 petak. 1 petak sudah diwarnai. Berapa petak yang belum diwarnai?",
+    "audio_text": "Sebuah papan terdiri dari dua baris dan setiap baris ada tiga petak. Satu petak sudah diwarnai. Berapa petak yang belum diwarnai?",
+    "options": [],
+    "answer": "5",
+    "hint": "Cari jumlah semua petak dulu, lalu kurangi.",
+    "explanation": "6 - 1 = 5.",
+    "difficulty": 1,
+    "check": {
+      "expr": "2 * 3 - 1",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q6",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Ada 2 segitiga. Berapa jumlah semua sisi segitiga itu?",
+    "audio_text": "Ada dua segitiga. Berapa jumlah semua sisi segitiga itu? Pilih: 5, 6, 3, atau 9.",
+    "options": [
+      "5",
+      "6",
+      "3",
+      "9"
+    ],
+    "answer": "6",
+    "hint": "Satu segitiga punya 3 sisi. Jumlahkan berulang.",
+    "explanation": "3 + 3 = 6.",
+    "difficulty": 1,
+    "check": {
+      "expr": "3+3",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q7",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "input",
+    "prompt": "Sebuah persegi panjang disusun dari persegi kecil: 4 baris, setiap baris ada 5 persegi kecil. Ada berapa persegi kecil semuanya?",
+    "audio_text": "Sebuah persegi panjang disusun dari persegi kecil: empat baris, setiap baris ada lima persegi kecil. Ada berapa persegi kecil semuanya?",
+    "options": [],
+    "answer": "20",
+    "hint": "Jumlahkan persegi pada tiap baris.",
+    "explanation": "5 + 5 + 5 + 5 = 20.",
+    "difficulty": 1,
+    "check": {
+      "expr": "5+5+5+5",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q8",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Dari kiri ke kanan, urutan benda: payung, buku, sepatu, gelas. Benda apa di sebelah kanan sepatu?",
+    "audio_text": "Dari kiri ke kanan, urutan benda: payung, buku, sepatu, gelas. Benda apa di sebelah kanan sepatu? Pilih: gelas, buku, payung, atau sepatu.",
+    "options": [
+      "gelas",
+      "buku",
+      "payung",
+      "sepatu"
+    ],
+    "answer": "gelas",
+    "hint": "Kanan adalah arah tangan yang dipakai untuk menulis.",
+    "explanation": "Setelah sepatu ada gelas.",
+    "difficulty": 1,
+    "check": {
+      "expr": "\"gelas\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q9",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "input",
+    "prompt": "Ada 4 segitiga. Berapa jumlah semua sisi segitiga itu?",
+    "audio_text": "Ada empat segitiga. Berapa jumlah semua sisi segitiga itu?",
+    "options": [],
+    "answer": "12",
+    "hint": "Satu segitiga punya 3 sisi. Jumlahkan berulang.",
+    "explanation": "3 + 3 + 3 + 3 = 12.",
+    "difficulty": 1,
+    "check": {
+      "expr": "3+3+3+3",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q10",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Rak punya tiga tingkat. Tingkat atas: buku. Tingkat tengah: gelas. Tingkat bawah: payung. Benda apa yang ada paling bawah?",
+    "audio_text": "Rak punya tiga tingkat. Tingkat atas: buku. Tingkat tengah: gelas. Tingkat bawah: payung. Benda apa yang ada paling bawah? Pilih: buku, gelas, bola, atau payung.",
+    "options": [
+      "buku",
+      "gelas",
+      "bola",
+      "payung"
+    ],
+    "answer": "payung",
+    "hint": "Atas ada di bagian paling tinggi, bawah paling rendah.",
+    "explanation": "Payung ada paling bawah.",
+    "difficulty": 1,
+    "check": {
+      "expr": "\"payung\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q11",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "input",
+    "prompt": "Sebuah papan terdiri dari 3 baris dan setiap baris ada 3 petak. 1 petak sudah diwarnai. Berapa petak yang belum diwarnai?",
+    "audio_text": "Sebuah papan terdiri dari tiga baris dan setiap baris ada tiga petak. Satu petak sudah diwarnai. Berapa petak yang belum diwarnai?",
+    "options": [],
+    "answer": "8",
+    "hint": "Cari jumlah semua petak dulu, lalu kurangi.",
+    "explanation": "9 - 1 = 8.",
+    "difficulty": 1,
+    "check": {
+      "expr": "3 * 3 - 1",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q12",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Dari kiri ke kanan, urutan benda: bola, sendok, payung, buku. Benda apa di sebelah kanan payung?",
+    "audio_text": "Dari kiri ke kanan, urutan benda: bola, sendok, payung, buku. Benda apa di sebelah kanan payung? Pilih: buku, bola, payung, atau sendok.",
+    "options": [
+      "buku",
+      "bola",
+      "payung",
+      "sendok"
+    ],
+    "answer": "buku",
+    "hint": "Kanan adalah arah tangan yang dipakai untuk menulis.",
+    "explanation": "Setelah payung ada buku.",
+    "difficulty": 1,
+    "check": {
+      "expr": "\"buku\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q13",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Rak punya tiga tingkat. Tingkat atas: sepatu. Tingkat tengah: topi. Tingkat bawah: buku. Benda apa yang ada paling atas?",
+    "audio_text": "Rak punya tiga tingkat. Tingkat atas: sepatu. Tingkat tengah: topi. Tingkat bawah: buku. Benda apa yang ada paling atas? Pilih: sepatu, buku, topi, atau bola.",
+    "options": [
+      "sepatu",
+      "buku",
+      "topi",
+      "bola"
+    ],
+    "answer": "sepatu",
+    "hint": "Atas ada di bagian paling tinggi, bawah paling rendah.",
+    "explanation": "Sepatu ada paling atas.",
+    "difficulty": 1,
+    "check": {
+      "expr": "\"sepatu\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q14",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "input",
+    "prompt": "Sebuah papan terdiri dari 2 baris dan setiap baris ada 5 petak. 5 petak sudah diwarnai. Berapa petak yang belum diwarnai?",
+    "audio_text": "Sebuah papan terdiri dari dua baris dan setiap baris ada lima petak. Lima petak sudah diwarnai. Berapa petak yang belum diwarnai?",
+    "options": [],
+    "answer": "5",
+    "hint": "Cari jumlah semua petak dulu, lalu kurangi.",
+    "explanation": "10 - 5 = 5.",
+    "difficulty": 1,
+    "check": {
+      "expr": "2 * 5 - 5",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q15",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Ada 2 persegi. Berapa jumlah semua sisi persegi itu?",
+    "audio_text": "Ada dua persegi. Berapa jumlah semua sisi persegi itu? Pilih: 6, 8, 4, atau 12.",
+    "options": [
+      "6",
+      "8",
+      "4",
+      "12"
+    ],
+    "answer": "8",
+    "hint": "Satu persegi punya 4 sisi. Jumlahkan berulang.",
+    "explanation": "4 + 4 = 8.",
+    "difficulty": 1,
+    "check": {
+      "expr": "4+4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q16",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "input",
+    "prompt": "Sebuah persegi panjang disusun dari persegi kecil: 2 baris, setiap baris ada 3 persegi kecil. Ada berapa persegi kecil semuanya?",
+    "audio_text": "Sebuah persegi panjang disusun dari persegi kecil: dua baris, setiap baris ada tiga persegi kecil. Ada berapa persegi kecil semuanya?",
+    "options": [],
+    "answer": "6",
+    "hint": "Jumlahkan persegi pada tiap baris.",
+    "explanation": "3 + 3 = 6.",
+    "difficulty": 1,
+    "check": {
+      "expr": "3+3",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q17",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Dari kiri ke kanan, urutan benda: sendok, tas, topi, buku. Benda apa di antara sendok dan topi?",
+    "audio_text": "Dari kiri ke kanan, urutan benda: sendok, tas, topi, buku. Benda apa di antara sendok dan topi? Pilih: buku, topi, sendok, atau tas.",
+    "options": [
+      "buku",
+      "topi",
+      "sendok",
+      "tas"
+    ],
+    "answer": "tas",
+    "hint": "Cari benda yang berada di tengah keduanya.",
+    "explanation": "Tas ada di antara sendok dan topi.",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"tas\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q18",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "input",
+    "prompt": "Gambar rumah dibuat dari 2 persegi dan 5 segitiga. Ada berapa bangun datar semuanya?",
+    "audio_text": "Gambar rumah dibuat dari dua persegi dan lima segitiga. Ada berapa bangun datar semuanya?",
+    "options": [],
+    "answer": "7",
+    "hint": "Gabungkan jumlah kedua bangun.",
+    "explanation": "2 + 5 = 7.",
+    "difficulty": 2,
+    "check": {
+      "expr": "2 + 5",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q19",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "input",
+    "prompt": "Satu persegi dipotong lurus dari sudut ke sudut menjadi 2 segitiga. 4 persegi dipotong dengan cara yang sama. Ada berapa segitiga?",
+    "audio_text": "Satu persegi dipotong lurus dari sudut ke sudut menjadi dua segitiga. Empat persegi dipotong dengan cara yang sama. Ada berapa segitiga?",
+    "options": [],
+    "answer": "8",
+    "hint": "Setiap persegi menjadi 2 segitiga.",
+    "explanation": "2 + 2 + 2 + 2 = 8.",
+    "difficulty": 2,
+    "check": {
+      "expr": "2+2+2+2",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q20",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Dua persegi yang sama dirapatkan pada satu sisinya. Bangun apa yang terbentuk?",
+    "audio_text": "Dua persegi yang sama dirapatkan pada satu sisinya. Bangun apa yang terbentuk? Pilih: segitiga, persegi panjang, persegi, atau lingkaran.",
+    "options": [
+      "segitiga",
+      "persegi panjang",
+      "persegi",
+      "lingkaran"
+    ],
+    "answer": "persegi panjang",
+    "hint": "Bayangkan potongan kertas yang digabung.",
+    "explanation": "Hasilnya persegi panjang.",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"persegi panjang\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q21",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Sebuah papan terdiri dari 4 baris dan setiap baris ada 4 petak. 12 petak sudah diwarnai. Berapa petak yang belum diwarnai?",
+    "audio_text": "Sebuah papan terdiri dari empat baris dan setiap baris ada empat petak. Dua belas petak sudah diwarnai. Berapa petak yang belum diwarnai? Pilih: 4, 28, 6, atau 16.",
+    "options": [
+      "4",
+      "28",
+      "6",
+      "16"
+    ],
+    "answer": "4",
+    "hint": "Cari jumlah semua petak dulu, lalu kurangi.",
+    "explanation": "16 - 12 = 4.",
+    "difficulty": 2,
+    "check": {
+      "expr": "4 * 4 - 12",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q22",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "input",
+    "prompt": "Ada 3 persegi. Berapa jumlah semua sisi persegi itu?",
+    "audio_text": "Ada tiga persegi. Berapa jumlah semua sisi persegi itu?",
+    "options": [],
+    "answer": "12",
+    "hint": "Satu persegi punya 4 sisi. Jumlahkan berulang.",
+    "explanation": "4 + 4 + 4 = 12.",
+    "difficulty": 2,
+    "check": {
+      "expr": "4+4+4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q23",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Dari kiri ke kanan, urutan benda: tas, gelas, topi, payung. Benda apa di antara gelas dan payung?",
+    "audio_text": "Dari kiri ke kanan, urutan benda: tas, gelas, topi, payung. Benda apa di antara gelas dan payung? Pilih: payung, gelas, topi, atau tas.",
+    "options": [
+      "payung",
+      "gelas",
+      "topi",
+      "tas"
+    ],
+    "answer": "topi",
+    "hint": "Cari benda yang berada di tengah keduanya.",
+    "explanation": "Topi ada di antara gelas dan payung.",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"topi\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q24",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "input",
+    "prompt": "Sebuah persegi panjang disusun dari persegi kecil: 2 baris, setiap baris ada 4 persegi kecil. Ada berapa persegi kecil semuanya?",
+    "audio_text": "Sebuah persegi panjang disusun dari persegi kecil: dua baris, setiap baris ada empat persegi kecil. Ada berapa persegi kecil semuanya?",
+    "options": [],
+    "answer": "8",
+    "hint": "Jumlahkan persegi pada tiap baris.",
+    "explanation": "4 + 4 = 8.",
+    "difficulty": 2,
+    "check": {
+      "expr": "4+4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q25",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Ada 4 persegi. Berapa jumlah semua sisi persegi itu?",
+    "audio_text": "Ada empat persegi. Berapa jumlah semua sisi persegi itu? Pilih: 12, 8, 20, atau 16.",
+    "options": [
+      "12",
+      "8",
+      "20",
+      "16"
+    ],
+    "answer": "16",
+    "hint": "Satu persegi punya 4 sisi. Jumlahkan berulang.",
+    "explanation": "4 + 4 + 4 + 4 = 16.",
+    "difficulty": 2,
+    "check": {
+      "expr": "4+4+4+4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q26",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "input",
+    "prompt": "Gambar rumah dibuat dari 5 persegi dan 6 segitiga. Ada berapa bangun datar semuanya?",
+    "audio_text": "Gambar rumah dibuat dari lima persegi dan enam segitiga. Ada berapa bangun datar semuanya?",
+    "options": [],
+    "answer": "11",
+    "hint": "Gabungkan jumlah kedua bangun.",
+    "explanation": "5 + 6 = 11.",
+    "difficulty": 2,
+    "check": {
+      "expr": "5 + 6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q27",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "input",
+    "prompt": "Satu persegi dipotong lurus dari sudut ke sudut menjadi 2 segitiga. 3 persegi dipotong dengan cara yang sama. Ada berapa segitiga?",
+    "audio_text": "Satu persegi dipotong lurus dari sudut ke sudut menjadi dua segitiga. Tiga persegi dipotong dengan cara yang sama. Ada berapa segitiga?",
+    "options": [],
+    "answer": "6",
+    "hint": "Setiap persegi menjadi 2 segitiga.",
+    "explanation": "2 + 2 + 2 = 6.",
+    "difficulty": 2,
+    "check": {
+      "expr": "2+2+2",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q28",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Dua segitiga yang sama dirapatkan pada sisi miringnya. Bangun apa yang terbentuk?",
+    "audio_text": "Dua segitiga yang sama dirapatkan pada sisi miringnya. Bangun apa yang terbentuk? Pilih: persegi, lingkaran, segitiga, atau tabung.",
+    "options": [
+      "persegi",
+      "lingkaran",
+      "segitiga",
+      "tabung"
+    ],
+    "answer": "persegi",
+    "hint": "Bayangkan potongan kertas yang digabung.",
+    "explanation": "Hasilnya persegi.",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"persegi\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q29",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Sebuah papan terdiri dari 3 baris dan setiap baris ada 4 petak. 7 petak sudah diwarnai. Berapa petak yang belum diwarnai?",
+    "audio_text": "Sebuah papan terdiri dari tiga baris dan setiap baris ada empat petak. Tujuh petak sudah diwarnai. Berapa petak yang belum diwarnai? Pilih: 12, 7, 5, atau 19.",
+    "options": [
+      "12",
+      "7",
+      "5",
+      "19"
+    ],
+    "answer": "5",
+    "hint": "Cari jumlah semua petak dulu, lalu kurangi.",
+    "explanation": "12 - 7 = 5.",
+    "difficulty": 2,
+    "check": {
+      "expr": "3 * 4 - 7",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q30",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "input",
+    "prompt": "Ada 3 segitiga. Berapa jumlah semua sisi segitiga itu?",
+    "audio_text": "Ada tiga segitiga. Berapa jumlah semua sisi segitiga itu?",
+    "options": [],
+    "answer": "9",
+    "hint": "Satu segitiga punya 3 sisi. Jumlahkan berulang.",
+    "explanation": "3 + 3 + 3 = 9.",
+    "difficulty": 2,
+    "check": {
+      "expr": "3+3+3",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q31",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Dari kiri ke kanan, urutan benda: payung, kunci, topi, sepatu. Benda apa di antara kunci dan sepatu?",
+    "audio_text": "Dari kiri ke kanan, urutan benda: payung, kunci, topi, sepatu. Benda apa di antara kunci dan sepatu? Pilih: kunci, payung, sepatu, atau topi.",
+    "options": [
+      "kunci",
+      "payung",
+      "sepatu",
+      "topi"
+    ],
+    "answer": "topi",
+    "hint": "Cari benda yang berada di tengah keduanya.",
+    "explanation": "Topi ada di antara kunci dan sepatu.",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"topi\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q32",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "input",
+    "prompt": "Sebuah persegi panjang disusun dari persegi kecil: 4 baris, setiap baris ada 3 persegi kecil. Ada berapa persegi kecil semuanya?",
+    "audio_text": "Sebuah persegi panjang disusun dari persegi kecil: empat baris, setiap baris ada tiga persegi kecil. Ada berapa persegi kecil semuanya?",
+    "options": [],
+    "answer": "12",
+    "hint": "Jumlahkan persegi pada tiap baris.",
+    "explanation": "3 + 3 + 3 + 3 = 12.",
+    "difficulty": 2,
+    "check": {
+      "expr": "3+3+3+3",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q33",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "input",
+    "prompt": "Joko antre di urutan ke-3 dari depan dan ke-4 dari belakang. Ada berapa anak dalam antrean?",
+    "audio_text": "Joko antre di urutan ketiga dari depan dan keempat dari belakang. Ada berapa anak dalam antrean?",
+    "options": [],
+    "answer": "6",
+    "hint": "Joko dihitung dua kali, jadi kurangi satu.",
+    "explanation": "3 + 4 = 7, dikurangi Joko yang terhitung dua kali menjadi 6.",
+    "difficulty": 3,
+    "check": {
+      "expr": "3 + 4 - 1",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q34",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Gambar kapal dibuat dari 3 segitiga dan 2 persegi. Berapa jumlah semua sisinya?",
+    "audio_text": "Gambar kapal dibuat dari tiga segitiga dan dua persegi. Berapa jumlah semua sisinya? Pilih: 15, 5, 20, atau 17.",
+    "options": [
+      "15",
+      "5",
+      "20",
+      "17"
+    ],
+    "answer": "17",
+    "hint": "Segitiga punya 3 sisi, persegi punya 4 sisi.",
+    "explanation": "3 x 3 = 9, 2 x 4 = 8, jumlahnya 17.",
+    "difficulty": 3,
+    "check": {
+      "expr": "3 * 3 + 2 * 4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q35",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "input",
+    "prompt": "Sebuah papan terdiri dari 2 baris dan setiap baris ada 3 petak. 2 petak sudah diwarnai. Berapa petak yang belum diwarnai?",
+    "audio_text": "Sebuah papan terdiri dari dua baris dan setiap baris ada tiga petak. Dua petak sudah diwarnai. Berapa petak yang belum diwarnai?",
+    "options": [],
+    "answer": "4",
+    "hint": "Cari jumlah semua petak dulu, lalu kurangi.",
+    "explanation": "6 - 2 = 4.",
+    "difficulty": 3,
+    "check": {
+      "expr": "2 * 3 - 2",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q36",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Ketut antre di urutan ke-4 dari depan dan ke-3 dari belakang. Ada berapa anak dalam antrean?",
+    "audio_text": "Ketut antre di urutan keempat dari depan dan ketiga dari belakang. Ada berapa anak dalam antrean? Pilih: 5, 7, 6, atau 1.",
+    "options": [
+      "5",
+      "7",
+      "6",
+      "1"
+    ],
+    "answer": "6",
+    "hint": "Ketut dihitung dua kali, jadi kurangi satu.",
+    "explanation": "4 + 3 = 7, dikurangi Ketut yang terhitung dua kali menjadi 6.",
+    "difficulty": 3,
+    "check": {
+      "expr": "4 + 3 - 1",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q37",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Dari kiri ke kanan, urutan benda: jam, tas, sendok, buku. Benda apa di antara jam dan sendok?",
+    "audio_text": "Dari kiri ke kanan, urutan benda: jam, tas, sendok, buku. Benda apa di antara jam dan sendok? Pilih: sendok, buku, tas, atau jam.",
+    "options": [
+      "sendok",
+      "buku",
+      "tas",
+      "jam"
+    ],
+    "answer": "tas",
+    "hint": "Cari benda yang berada di tengah keduanya.",
+    "explanation": "Tas ada di antara jam dan sendok.",
+    "difficulty": 3,
+    "check": {
+      "expr": "\"tas\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q38",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "input",
+    "prompt": "Ayu antre di urutan ke-4 dari depan dan ke-2 dari belakang. Ada berapa anak dalam antrean?",
+    "audio_text": "Ayu antre di urutan keempat dari depan dan kedua dari belakang. Ada berapa anak dalam antrean?",
+    "options": [],
+    "answer": "5",
+    "hint": "Ayu dihitung dua kali, jadi kurangi satu.",
+    "explanation": "4 + 2 = 6, dikurangi Ayu yang terhitung dua kali menjadi 5.",
+    "difficulty": 3,
+    "check": {
+      "expr": "4 + 2 - 1",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q39",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "mcq",
+    "prompt": "Gambar kapal dibuat dari 2 segitiga dan 2 persegi. Berapa jumlah semua sisinya?",
+    "audio_text": "Gambar kapal dibuat dari dua segitiga dan dua persegi. Berapa jumlah semua sisinya? Pilih: 16, 4, 12, atau 14.",
+    "options": [
+      "16",
+      "4",
+      "12",
+      "14"
+    ],
+    "answer": "14",
+    "hint": "Segitiga punya 3 sisi, persegi punya 4 sisi.",
+    "explanation": "2 x 3 = 6, 2 x 4 = 8, jumlahnya 14.",
+    "difficulty": 3,
+    "check": {
+      "expr": "2 * 3 + 2 * 4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-geo-02-q40",
+    "skill_id": "mat-A-geo-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-geometri",
+    "type": "input",
+    "prompt": "Sebuah papan terdiri dari 4 baris dan setiap baris ada 3 petak. 7 petak sudah diwarnai. Berapa petak yang belum diwarnai?",
+    "audio_text": "Sebuah papan terdiri dari empat baris dan setiap baris ada tiga petak. Tujuh petak sudah diwarnai. Berapa petak yang belum diwarnai?",
+    "options": [],
+    "answer": "5",
+    "hint": "Cari jumlah semua petak dulu, lalu kurangi.",
+    "explanation": "12 - 7 = 5.",
+    "difficulty": 3,
+    "check": {
+      "expr": "4 * 3 - 7",
+      "fmt": "int"
+    }
+  }
+]
