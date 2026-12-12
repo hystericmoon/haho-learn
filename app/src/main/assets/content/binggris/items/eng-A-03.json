@@ -1,0 +1,299 @@
+[
+  {
+    "id": "eng-A-03-q1",
+    "skill_id": "eng-A-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Untuk menanyakan nama teman baru dalam bahasa Inggris, kita berkata ...",
+    "audio_text": "Untuk menanyakan nama teman baru dalam bahasa Inggris, kita berkata apa? Pilih: What is your name?, Good night!, Open your book!, atau Sit down!.",
+    "options": [
+      "What is your name?",
+      "Good night!",
+      "Open your book!",
+      "Sit down!"
+    ],
+    "answer": "What is your name?",
+    "hint": "Kata name berarti nama.",
+    "explanation": "What is your name? artinya Siapa namamu?.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-03-q2",
+    "skill_id": "eng-A-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Cara menjawab pertanyaan What is your name? untuk Dafa adalah ...",
+    "audio_text": "Cara menjawab pertanyaan What is your name untuk Dafa adalah apa? Pilih: My name is Dafa, Goodbye Dafa, Thank you Dafa, atau Blue book.",
+    "options": [
+      "My name is Dafa",
+      "Goodbye Dafa",
+      "Thank you Dafa",
+      "Blue book"
+    ],
+    "answer": "My name is Dafa",
+    "hint": "My name is berarti Nama saya adalah.",
+    "explanation": "My name is Dafa artinya Nama saya Dafa.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-03-q3",
+    "skill_id": "eng-A-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Ibu Guru bertanya: \"How are you?\" Jika kabarmu baik, kamu menjawab ...",
+    "audio_text": "Ibu Guru bertanya How are you? Jika kabarmu baik, kamu menjawab apa? Pilih: I am fine, I am a pencil, Good evening, atau See you.",
+    "options": ["I am fine", "I am a pencil", "Good evening", "See you"],
+    "answer": "I am fine",
+    "hint": "Fine artinya baik-baik saja.",
+    "explanation": "I am fine artinya Saya baik-baik saja.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-03-q4",
+    "skill_id": "eng-A-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Arti kata Happy dalam bahasa Indonesia adalah ...",
+    "audio_text": "Arti kata Happy dalam bahasa Indonesia adalah apa? Pilih: Senang, Sedih, Lapar, atau Mengantuk.",
+    "options": ["Senang", "Sedih", "Lapar", "Mengantuk"],
+    "answer": "Senang",
+    "hint": "Perasaan saat bermain dengan teman baik.",
+    "explanation": "Happy artinya senang atau gembira.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-03-q5",
+    "skill_id": "eng-A-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Arti kata Sad dalam bahasa Indonesia adalah ...",
+    "audio_text": "Arti kata Sad dalam bahasa Indonesia adalah apa? Pilih: Sedih, Senang, Kenyang, atau Haus.",
+    "options": ["Sedih", "Senang", "Kenyang", "Haus"],
+    "answer": "Sedih",
+    "hint": "Lawan kata dari Happy.",
+    "explanation": "Sad artinya sedih.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-03-q6",
+    "skill_id": "eng-A-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Jika kamu merasa lapar dan ingin makan, dalam bahasa Inggris kamu berkata ...",
+    "audio_text": "Jika kamu merasa lapar, dalam bahasa Inggris kamu berkata apa? Pilih: I am hungry, I am happy, I am sleepy, atau I am seven.",
+    "options": ["I am hungry", "I am happy", "I am sleepy", "I am seven"],
+    "answer": "I am hungry",
+    "hint": "Hungry berarti lapar.",
+    "explanation": "I am hungry artinya Saya lapar.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-03-q7",
+    "skill_id": "eng-A-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Arti kalimat \"Nice to meet you\" saat berkenalan adalah ...",
+    "audio_text": "Arti kalimat Nice to meet you saat berkenalan adalah apa? Pilih: Senang bertemu denganmu, Sampai jumpa besok, Selamat malam, atau Terima kasih banyak.",
+    "options": [
+      "Senang bertemu denganmu",
+      "Sampai jumpa besok",
+      "Selamat malam",
+      "Terima kasih banyak"
+    ],
+    "answer": "Senang bertemu denganmu",
+    "hint": "Meet artinya bertemu.",
+    "explanation": "Nice to meet you artinya Senang bertemu denganmu.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-03-q8",
+    "skill_id": "eng-A-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Kata bahasa Inggris untuk \"Saya\" adalah ...",
+    "audio_text": "Kata bahasa Inggris untuk Saya adalah apa? Pilih: I, You, We, atau Red.",
+    "options": ["I", "You", "We", "Red"],
+    "answer": "I",
+    "hint": "Seperti pada kalimat I am happy.",
+    "explanation": "Kata I dalam bahasa Inggris berarti saya atau aku.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-03-q9",
+    "skill_id": "eng-A-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Rani sangat haus setelah berlari. Ia ingin minum air dan berkata ...",
+    "audio_text": "Rani sangat haus setelah berlari. Dalam bahasa Inggris ia berkata apa? Pilih: I am thirsty, I am hungry, I am sad, atau I am sorry.",
+    "options": ["I am thirsty", "I am hungry", "I am sad", "I am sorry"],
+    "answer": "I am thirsty",
+    "hint": "Thirsty berarti haus.",
+    "explanation": "I am thirsty artinya Saya haus.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-03-q10",
+    "skill_id": "eng-A-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Malam sudah tiba dan mata mulai berat. Kata bahasa Inggris untuk \"mengantuk\" adalah ...",
+    "audio_text": "Kata bahasa Inggris untuk mengantuk adalah apa? Pilih: Sleepy, Happy, Hungry, atau Fine.",
+    "options": ["Sleepy", "Happy", "Hungry", "Fine"],
+    "answer": "Sleepy",
+    "hint": "Berasal dari kata sleep yang artinya tidur.",
+    "explanation": "Sleepy artinya mengantuk.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-03-q11",
+    "skill_id": "eng-A-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Ketika kamu tidak sengaja menyenggol buku teman, ucapan maaf dalam bahasa Inggris adalah ...",
+    "audio_text": "Ucapan maaf dalam bahasa Inggris adalah apa? Pilih: I am sorry, Good morning, Thank you, atau Hello.",
+    "options": ["I am sorry", "Good morning", "Thank you", "Hello"],
+    "answer": "I am sorry",
+    "hint": "Sorry artinya maaf.",
+    "explanation": "I am sorry artinya Saya minta maaf.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-03-q12",
+    "skill_id": "eng-A-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Sapaan bahasa Inggris pada siang atau sore hari adalah ...",
+    "audio_text": "Sapaan bahasa Inggris pada siang atau sore hari adalah apa? Pilih: Good afternoon, Good morning, Good night, atau Goodbye.",
+    "options": ["Good afternoon", "Good morning", "Good night", "Goodbye"],
+    "answer": "Good afternoon",
+    "hint": "Morning untuk pagi, afternoon untuk siang sampai sore.",
+    "explanation": "Good afternoon digunakan untuk menyapa pada siang hingga sore hari.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-03-q13",
+    "skill_id": "eng-A-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan kata perasaan dalam bahasa Inggris dengan artinya!",
+    "audio_text": "Pasangkan kata perasaan dengan artinya: Happy, Sad, dan Hungry.",
+    "options": [
+      "Happy=Senang",
+      "Sad=Sedih",
+      "Hungry=Lapar"
+    ],
+    "answer": "Happy=Senang|Sad=Sedih|Hungry=Lapar",
+    "hint": "Ingat arti kata happy, sad, dan hungry.",
+    "explanation": "Happy = Senang, Sad = Sedih, dan Hungry = Lapar.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-03-q14",
+    "skill_id": "eng-A-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan ungkapan sopan dengan artinya dalam bahasa Indonesia!",
+    "audio_text": "Pasangkan ungkapan sopan dengan artinya: Thank you, I am sorry, dan Goodbye.",
+    "options": [
+      "Thank you=Terima kasih",
+      "I am sorry=Saya minta maaf",
+      "Goodbye=Selamat tinggal"
+    ],
+    "answer": "Thank you=Terima kasih|I am sorry=Saya minta maaf|Goodbye=Selamat tinggal",
+    "hint": "Cocokkan ucapan terima kasih, maaf, dan pamit.",
+    "explanation": "Thank you berarti terima kasih, I am sorry minta maaf, dan Goodbye selamat tinggal.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-03-q15",
+    "skill_id": "eng-A-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "order",
+    "prompt": "Susun kata berikut menjadi kalimat perkenalan yang benar!",
+    "audio_text": "Susun kata berikut menjadi kalimat perkenalan: name, My, Budi, is.",
+    "options": ["name", "My", "Budi", "is"],
+    "answer": "My,name,is,Budi",
+    "hint": "Mulai dengan kata My.",
+    "explanation": "Kalimat yang benar adalah My name is Budi.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-03-q16",
+    "skill_id": "eng-A-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "order",
+    "prompt": "Susun kata berikut menjadi pertanyaan kabar yang benar!",
+    "audio_text": "Susun kata berikut menjadi pertanyaan kabar: you?, How, are.",
+    "options": ["you?", "How", "are"],
+    "answer": "How,are,you?",
+    "hint": "Mulai dengan kata How.",
+    "explanation": "Kalimat yang benar adalah How are you? (Apa kabarmu?).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-03-q17",
+    "skill_id": "eng-A-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Temanmu berkata: \"Nice to meet you!\" Jawaban yang paling tepat adalah ...",
+    "audio_text": "Temanmu berkata Nice to meet you! Jawaban yang paling tepat adalah apa? Pilih: Nice to meet you too!, Good night!, I am hungry!, atau Close the door!.",
+    "options": [
+      "Nice to meet you too!",
+      "Good night!",
+      "I am hungry!",
+      "Close the door!"
+    ],
+    "answer": "Nice to meet you too!",
+    "hint": "Kata too berarti juga.",
+    "explanation": "Nice to meet you too! artinya Senang bertemu denganmu juga!.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-A-03-q18",
+    "skill_id": "eng-A-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Jika kamu berumur tujuh tahun, kalimat bahasa Inggris yang benar adalah ...",
+    "audio_text": "Jika kamu berumur tujuh tahun, kalimat bahasa Inggris yang benar adalah apa? Pilih: I am seven years old, My name is seven, I am blue, atau How old are you.",
+    "options": [
+      "I am seven years old",
+      "My name is seven",
+      "I am blue",
+      "How old are you"
+    ],
+    "answer": "I am seven years old",
+    "hint": "Seven artinya tujuh dan years old menyatakan umur.",
+    "explanation": "I am seven years old artinya Saya berumur tujuh tahun.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-A-03-q19",
+    "skill_id": "eng-A-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan pertanyaan bahasa Inggris dengan jawaban yang cocok!",
+    "audio_text": "Pasangkan pertanyaan dengan jawabannya: What is your name?, How are you?, dan How old are you?.",
+    "options": [
+      "What is your name?=My name is Hana",
+      "How are you?=I am fine",
+      "How old are you?=I am seven years old"
+    ],
+    "answer": "What is your name?=My name is Hana|How are you?=I am fine|How old are you?=I am seven years old",
+    "hint": "Cocokkan nama, kabar, dan umur.",
+    "explanation": "Name untuk nama, How are you untuk kabar, dan How old untuk umur.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-A-03-q20",
+    "skill_id": "eng-A-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "order",
+    "prompt": "Susun kata berikut menjadi kalimat \"Saya senang\" dalam bahasa Inggris!",
+    "audio_text": "Susun kata berikut menjadi kalimat Saya senang: happy, I, am.",
+    "options": ["happy", "I", "am"],
+    "answer": "I,am,happy",
+    "hint": "Mulai dari I lalu am lalu happy.",
+    "explanation": "I am happy artinya Saya senang.",
+    "difficulty": 3
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "id": "ipas-A-01-q1",
+    "skill_id": "ipas-A-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Pancaindra yang kita gunakan untuk melihat warna pelangi dan membaca buku adalah ...",
+    "audio_text": "Pancaindra yang kita gunakan untuk melihat warna pelangi dan membaca buku adalah apa? Pilih: Mata, Telinga, Hidung, atau Lidah.",
+    "options": ["Mata", "Telinga", "Hidung", "Lidah"],
+    "answer": "Mata",
+    "hint": "Ada dua di wajah dan berfungsi untuk melihat.",
+    "explanation": "Mata adalah indra penglihatan untuk melihat bentuk dan warna.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-01-q2",
+    "skill_id": "ipas-A-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Pancaindra yang kita gunakan untuk mendengar suara bel sekolah dan kicau burung adalah ...",
+    "audio_text": "Pancaindra yang kita gunakan untuk mendengar suara bel sekolah adalah apa? Pilih: Telinga, Mata, Hidung, atau Kulit.",
+    "options": ["Telinga", "Mata", "Hidung", "Kulit"],
+    "answer": "Telinga",
+    "hint": "Terletak di sisi kanan dan kiri kepala.",
+    "explanation": "Telinga adalah indra pendengaran untuk menangkap suara.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-01-q3",
+    "skill_id": "ipas-A-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Pancaindra yang membantu kita mencium harum bunga melati adalah ...",
+    "audio_text": "Pancaindra yang membantu kita mencium harum bunga melati adalah apa? Pilih: Hidung, Lidah, Telinga, atau Mata.",
+    "options": ["Hidung", "Lidah", "Telinga", "Mata"],
+    "answer": "Hidung",
+    "hint": "Kita juga bernapas lewat indra ini.",
+    "explanation": "Hidung adalah indra penciuman untuk mengenali berbagai bau.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-01-q4",
+    "skill_id": "ipas-A-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Pancaindra yang membantu kita merasakan manisnya madu dan asinnya garam adalah ...",
+    "audio_text": "Pancaindra yang membantu kita merasakan manis dan asin adalah apa? Pilih: Lidah, Hidung, Telinga, atau Mata.",
+    "options": ["Lidah", "Hidung", "Telinga", "Mata"],
+    "answer": "Lidah",
+    "hint": "Berada di dalam mulut kita.",
+    "explanation": "Lidah adalah indra pengecap untuk merasakan manis, asin, asam, dan pahit.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-01-q5",
+    "skill_id": "ipas-A-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Saat kamu meraba kapas yang lembut dan batu yang kasar, pancaindra yang bekerja adalah ...",
+    "audio_text": "Saat kamu meraba kapas yang lembut dan batu yang kasar, pancaindra yang bekerja adalah apa? Pilih: Kulit, Mata, Telinga, atau Hidung.",
+    "options": ["Kulit", "Mata", "Telinga", "Hidung"],
+    "answer": "Kulit",
+    "hint": "Indra peraba yang menyelimuti seluruh tubuh kita.",
+    "explanation": "Kulit adalah indra peraba untuk merasakan halus, kasar, dingin, dan hangat.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-01-q6",
+    "skill_id": "ipas-A-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Jumlah pancaindra pada tubuh manusia ada ...",
+    "audio_text": "Jumlah pancaindra pada tubuh manusia ada berapa? Pilih: Lima, Empat, Tiga, atau Enam.",
+    "options": ["Lima", "Empat", "Tiga", "Enam"],
+    "answer": "Lima",
+    "hint": "Kata panca berarti lima.",
+    "explanation": "Pancaindra berjumlah lima: mata, telinga, hidung, lidah, dan kulit.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-01-q7",
+    "skill_id": "ipas-A-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Rasa buah jeruk nipis dan asam jawa saat dikecap lidah adalah ...",
+    "audio_text": "Rasa buah jeruk nipis saat dikecap lidah adalah apa? Pilih: Asam, Manis, Asin, atau Pedas.",
+    "options": ["Asam", "Manis", "Asin", "Pedas"],
+    "answer": "Asam",
+    "hint": "Membuat pipi terasa segar dan sedikit mengernyit.",
+    "explanation": "Jeruk nipis memiliki rasa asam yang dikenali oleh lidah.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-01-q8",
+    "skill_id": "ipas-A-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Bagian tubuh yang kita gunakan untuk berjalan, berlari, dan melompat adalah ...",
+    "audio_text": "Bagian tubuh yang kita gunakan untuk berjalan dan berlari adalah apa? Pilih: Kaki, Telinga, Hidung, atau Rambut.",
+    "options": ["Kaki", "Telinga", "Hidung", "Rambut"],
+    "answer": "Kaki",
+    "hint": "Ada dua di bagian bawah tubuh kita.",
+    "explanation": "Kaki menopang tubuh kita saat berdiri, berjalan, dan berlari.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-01-q9",
+    "skill_id": "ipas-A-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Cara menjaga kesehatan mata saat membaca buku cerita adalah ...",
+    "audio_text": "Cara menjaga kesehatan mata saat membaca buku adalah apa? Pilih: Membaca di tempat terang dengan jarak cukup, Membaca sambil tiduran di tempat gelap, Menempelkan buku dekat sekali ke mata, atau Mengucek mata dengan tangan kotor.",
+    "options": [
+      "Membaca di tempat terang dengan jarak cukup",
+      "Membaca sambil tiduran di tempat gelap",
+      "Menempelkan buku dekat sekali ke mata",
+      "Mengucek mata dengan tangan kotor"
+    ],
+    "answer": "Membaca di tempat terang dengan jarak cukup",
+    "hint": "Cahaya yang terang membuat mata tidak cepat lelah.",
+    "explanation": "Membaca sambil duduk tegak di ruang terang menjaga kesehatan mata.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-01-q10",
+    "skill_id": "ipas-A-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Agar telinga tetap sehat, kita sebaiknya menghindari ...",
+    "audio_text": "Agar telinga tetap sehat, kita sebaiknya menghindari apa? Pilih: Suara terlalu keras dan memasukkan benda tajam, Mendengar suara lembut, Membersihkan daun telinga dengan kain bersih, atau Mendengar nasihat ibu.",
+    "options": [
+      "Suara terlalu keras dan memasukkan benda tajam",
+      "Mendengar suara lembut",
+      "Membersihkan daun telinga dengan kain bersih",
+      "Mendengar nasihat ibu"
+    ],
+    "answer": "Suara terlalu keras dan memasukkan benda tajam",
+    "hint": "Bagian dalam telinga sangat halus dan mudah terluka.",
+    "explanation": "Suara yang terlalu keras dan benda tajam dapat merusak gendang telinga.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-01-q11",
+    "skill_id": "ipas-A-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Agar lidah tidak terluka, sebelum meminum sup yang baru matang sebaiknya kita ...",
+    "audio_text": "Agar lidah tidak terluka sebelum meminum sup yang baru matang, sebaiknya kita apa? Pilih: Menunggu sampai hangat dahulu, Langsung meminum saat mendidih, Memakannya sambil berlari, atau Tidak mencuci sendok.",
+    "options": [
+      "Menunggu sampai hangat dahulu",
+      "Langsung meminum saat mendidih",
+      "Memakannya sambil berlari",
+      "Tidak mencuci sendok"
+    ],
+    "answer": "Menunggu sampai hangat dahulu",
+    "hint": "Makanan terlalu panas bisa membuat lidah perih.",
+    "explanation": "Menunggu makanan hingga hangat melindungi lidah dari rasa terbakar.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-01-q12",
+    "skill_id": "ipas-A-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Saat kulit menyentuh es batu, rasa yang ditangkap oleh kulit adalah ...",
+    "audio_text": "Saat kulit menyentuh es batu, rasa yang ditangkap oleh kulit adalah apa? Pilih: Dingin, Panas, Manis, atau Asin.",
+    "options": ["Dingin", "Panas", "Manis", "Asin"],
+    "answer": "Dingin",
+    "hint": "Es batu adalah air yang dibekukan.",
+    "explanation": "Kulit dapat merasakan suhu dingin dari es batu.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-01-q13",
+    "skill_id": "ipas-A-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "match",
+    "prompt": "Pasangkan pancaindra dengan kegunaannya!",
+    "audio_text": "Pasangkan pancaindra dengan kegunaannya: Mata, Telinga, dan Hidung.",
+    "options": [
+      "Mata=Melihat benda",
+      "Telinga=Mendengar suara",
+      "Hidung=Mencium bau"
+    ],
+    "answer": "Mata=Melihat benda|Telinga=Mendengar suara|Hidung=Mencium bau",
+    "hint": "Cocokkan fungsi melihat, mendengar, dan mencium bau.",
+    "explanation": "Mata melihat, telinga mendengar, dan hidung mencium bau.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-01-q14",
+    "skill_id": "ipas-A-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "match",
+    "prompt": "Pasangkan benda atau makanan dengan rasa atau teksturnya!",
+    "audio_text": "Pasangkan benda dengan rasa atau teksturnya: Gula pasir, Garam dapur, dan Kapas bersih.",
+    "options": [
+      "Gula pasir=Manis",
+      "Garam dapur=Asin",
+      "Kapas bersih=Halus dan lembut"
+    ],
+    "answer": "Gula pasir=Manis|Garam dapur=Asin|Kapas bersih=Halus dan lembut",
+    "hint": "Gula manis, garam asin, dan kapas lembut saat diraba.",
+    "explanation": "Lidah mengecap manis dan asin, sedangkan kulit meraba tekstur kapas yang lembut.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-01-q15",
+    "skill_id": "ipas-A-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "order",
+    "prompt": "Urutkan bagian tubuh dari paling atas ke paling bawah!",
+    "audio_text": "Urutkan bagian tubuh dari atas ke bawah: Lutut, Kepala, Perut, Kaki.",
+    "options": ["Lutut", "Kepala", "Perut", "Kaki"],
+    "answer": "Kepala,Perut,Lutut,Kaki",
+    "hint": "Mulai dari kepala di paling atas hingga kaki di paling bawah.",
+    "explanation": "Urutan dari atas ke bawah adalah kepala, perut, lutut, dan kaki.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-01-q16",
+    "skill_id": "ipas-A-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "order",
+    "prompt": "Urutkan cara membaca buku yang baik untuk kesehatan mata!",
+    "audio_text": "Urutkan cara membaca buku yang baik: Buka buku dengan jarak sekitar 30 sentimeter, Duduk tegak di ruang terang, Istirahatkan mata setelah selesai membaca.",
+    "options": [
+      "Buka buku dengan jarak sekitar 30 sentimeter",
+      "Duduk tegak di ruang terang",
+      "Istirahatkan mata setelah selesai membaca"
+    ],
+    "answer": "Duduk tegak di ruang terang,Buka buku dengan jarak sekitar 30 sentimeter,Istirahatkan mata setelah selesai membaca",
+    "hint": "Pilih tempat terang dulu, atur jarak buku, lalu istirahatkan mata.",
+    "explanation": "Duduk tegak di tempat terang dan menjaga jarak buku melindungi mata kita.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-01-q17",
+    "skill_id": "ipas-A-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Dari dapur tercium aroma kue pisang yang baru matang padahal kamu berada di ruang tamu. Pancaindra yang pertama memberi tahu adalah ...",
+    "audio_text": "Dari dapur tercium aroma kue pisang padahal kamu di ruang tamu. Pancaindra yang pertama memberi tahu adalah apa? Pilih: Hidung, Lidah, Kulit, atau Kaki.",
+    "options": ["Hidung", "Lidah", "Kulit", "Kaki"],
+    "answer": "Hidung",
+    "hint": "Aroma kue terbawa udara sampai ke indra penciuman.",
+    "explanation": "Hidung menangkap bau harum kue yang menyebar di udara.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-A-01-q18",
+    "skill_id": "ipas-A-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Saat bermain tebak benda dengan mata tertutup, dua pancaindra yang paling membantu mengenali buah jeruk adalah ...",
+    "audio_text": "Saat bermain tebak benda dengan mata tertutup, dua pancaindra yang paling membantu mengenali jeruk adalah apa? Pilih: Kulit tangan dan hidung, Mata dan rambut, Telinga dan kuku, atau Mata dan kaki.",
+    "options": [
+      "Kulit tangan dan hidung",
+      "Mata dan rambut",
+      "Telinga dan kuku",
+      "Mata dan kaki"
+    ],
+    "answer": "Kulit tangan dan hidung",
+    "hint": "Kita bisa meraba bentuk bulat kulit jeruk dan mencium aromanya yang segar.",
+    "explanation": "Kulit meraba bentuk serta tekstur jeruk, dan hidung mencium bau khas jeruk.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-A-01-q19",
+    "skill_id": "ipas-A-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "match",
+    "prompt": "Pasangkan pancaindra dengan cara merawatnya yang benar!",
+    "audio_text": "Pasangkan pancaindra dengan cara merawatnya: Mata, Kulit, dan Hidung.",
+    "options": [
+      "Mata=Membaca di ruang terang",
+      "Kulit=Mandi teratur memakai sabun",
+      "Hidung=Menutup hidung saat berdebu"
+    ],
+    "answer": "Mata=Membaca di ruang terang|Kulit=Mandi teratur memakai sabun|Hidung=Menutup hidung saat berdebu",
+    "hint": "Cocokkan tiap indra dengan perawatan yang sesuai.",
+    "explanation": "Merawat pancaindra setiap hari adalah tanda syukur atas nikmat tubuh yang sehat.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-A-01-q20",
+    "skill_id": "ipas-A-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "order",
+    "prompt": "Urutkan pancaindra saat kita menikmati sepotong buah mangga matang!",
+    "audio_text": "Urutkan pancaindra saat menikmati mangga: Lidah mengecap rasa manis, Mata melihat warna kuning mangga, Kulit tangan memegang potongan mangga.",
+    "options": [
+      "Lidah mengecap rasa manis",
+      "Mata melihat warna kuning mangga",
+      "Kulit tangan memegang potongan mangga"
+    ],
+    "answer": "Mata melihat warna kuning mangga,Kulit tangan memegang potongan mangga,Lidah mengecap rasa manis",
+    "hint": "Lihat dahulu, pegang, lalu rasakan di mulut.",
+    "explanation": "Pancaindra bekerja bersama-sama membantu kita mengenal dunia sekitar.",
+    "difficulty": 3
+  }
+]

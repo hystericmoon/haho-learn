@@ -156,7 +156,7 @@ internal fun MobileStudyHeader(
                 verticalArrangement = Arrangement.Center
             ) {
                 Text(
-                    text = state.activeSubject.label,
+                    text = state.activeSubject.displayLabelFor(state.activeFase),
                     style = MaterialTheme.typography.titleMedium,
                     color = InkNavy,
                     maxLines = 2,
@@ -555,14 +555,14 @@ internal fun MobileSubjectGridHub(
                         }
 
                         Text(
-                            text = subject.label,
+                            text = subject.displayLabelFor(state.activeFase),
                             style = MaterialTheme.typography.titleLarge,
                             color = onAccent,
                             maxLines = 1,
                             overflow = TextOverflow.Ellipsis
                         )
                         Text(
-                            text = subjectSubtitle(subject),
+                            text = subjectSubtitle(subject, state.activeFase),
                             style = MaterialTheme.typography.labelSmall,
                             color = onAccent.copy(alpha = 0.88f),
                             maxLines = 2,

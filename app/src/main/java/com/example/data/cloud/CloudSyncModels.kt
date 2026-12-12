@@ -30,6 +30,7 @@ data class CloudChildProfileDoc(
     val totalStars: Long = 0L,
     val totalStickers: Long = 0L,
     val arabicEnabled: Boolean = false,
+    val schoolType: String = "umum",
     @ServerTimestamp val createdAt: Timestamp? = null,
     @ServerTimestamp val updatedAt: Timestamp? = null
 )

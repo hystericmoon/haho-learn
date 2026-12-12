@@ -1,0 +1,323 @@
+[
+  {
+    "id": "ipas-A-04-q1",
+    "skill_id": "ipas-A-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Benda langit yang menyinari bumi dengan cahaya terang pada siang hari adalah ...",
+    "audio_text": "Benda langit yang menyinari bumi dengan cahaya terang pada siang hari adalah apa? Pilih: Matahari, Bulan sabit, Bintang kecil, atau Awan gelap.",
+    "options": ["Matahari", "Bulan sabit", "Bintang kecil", "Awan gelap"],
+    "answer": "Matahari",
+    "hint": "Terbit di pagi hari dan terbenam pada sore hari.",
+    "explanation": "Matahari memberi cahaya dan kehangatan bagi bumi pada siang hari.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-04-q2",
+    "skill_id": "ipas-A-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Benda langit yang tampak berkelap-kelip indah saat langit malam cerah adalah ...",
+    "audio_text": "Benda langit yang tampak berkelap-kelip saat malam cerah adalah apa? Pilih: Bintang, Pelangi, Hujan, atau Tanah.",
+    "options": ["Bintang", "Pelangi", "Hujan", "Tanah"],
+    "answer": "Bintang",
+    "hint": "Terlihat bersama bulan saat malam tidak berawan.",
+    "explanation": "Bulan dan bintang tampak di langit pada malam hari yang cerah.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-04-q3",
+    "skill_id": "ipas-A-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Saat awan di langit berubah menjadi gelap dan kelabu, itu adalah tanda akan turun ...",
+    "audio_text": "Saat awan berubah gelap dan kelabu, itu adalah tanda akan turun apa? Pilih: Hujan, Batu, Daun, atau Pasir.",
+    "options": ["Hujan", "Batu", "Daun", "Pasir"],
+    "answer": "Hujan",
+    "hint": "Kita biasanya menyiapkan payung atau jas hujan.",
+    "explanation": "Awan mendung yang gelap menandakan cuaca akan turun hujan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-04-q4",
+    "skill_id": "ipas-A-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Perlengkapan yang kita bawa agar tidak basah saat berjalan ketika hujan adalah ...",
+    "audio_text": "Perlengkapan agar tidak basah saat hujan adalah apa? Pilih: Payung atau jas hujan, Kacamata hitam, Kipas kertas, atau Bola kaki.",
+    "options": [
+      "Payung atau jas hujan",
+      "Kacamata hitam",
+      "Kipas kertas",
+      "Bola kaki"
+    ],
+    "answer": "Payung atau jas hujan",
+    "hint": "Melindungi kepala dan baju dari tetesan air hujan.",
+    "explanation": "Payung dan jas hujan menjaga tubuh kita tetap kering saat hujan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-04-q5",
+    "skill_id": "ipas-A-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Manakah benda di bawah ini yang bersifat keras?",
+    "audio_text": "Manakah benda yang bersifat keras? Pilih: Batu dan sendok besi, Kapas, Bantal empuk, atau Busa cuci piring.",
+    "options": [
+      "Batu dan sendok besi",
+      "Kapas",
+      "Bantal empuk",
+      "Busa cuci piring"
+    ],
+    "answer": "Batu dan sendok besi",
+    "hint": "Tidak mudah ditekan atau dibengkokkan dengan tangan.",
+    "explanation": "Batu dan sendok besi bersifat keras, sedangkan kapas dan bantal bersifat lunak.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-04-q6",
+    "skill_id": "ipas-A-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Manakah di bawah ini yang termasuk benda cair?",
+    "audio_text": "Manakah di bawah ini yang termasuk benda cair? Pilih: Air minum dan susu, Pensil kayu, Penghapus karet, atau Buku tulis.",
+    "options": [
+      "Air minum dan susu",
+      "Pensil kayu",
+      "Penghapus karet",
+      "Buku tulis"
+    ],
+    "answer": "Air minum dan susu",
+    "hint": "Dapat mengalir dan mengikuti bentuk gelas atau botolnya.",
+    "explanation": "Air minum dan susu adalah benda cair yang bisa mengalir.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-04-q7",
+    "skill_id": "ipas-A-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Benda yang memiliki permukaan halus saat diraba adalah ...",
+    "audio_text": "Benda yang memiliki permukaan halus saat diraba adalah apa? Pilih: Kaca jendela dan kertas tulis, Kulit buah durian, Batu karang, atau Amplas kayu.",
+    "options": [
+      "Kaca jendela dan kertas tulis",
+      "Kulit buah durian",
+      "Batu karang",
+      "Amplas kayu"
+    ],
+    "answer": "Kaca jendela dan kertas tulis",
+    "hint": "Terasa licin dan rata di ujung jari.",
+    "explanation": "Kaca dan kertas tulis permukaannya halus, sedangkan amplas dan batu karang kasar.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-04-q8",
+    "skill_id": "ipas-A-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Arah terbitnya matahari setiap pagi adalah dari sebelah ...",
+    "audio_text": "Arah terbitnya matahari setiap pagi adalah dari sebelah mana? Pilih: Timur, Barat, Utara, atau Selatan.",
+    "options": ["Timur", "Barat", "Utara", "Selatan"],
+    "answer": "Timur",
+    "hint": "Terbit di timur pada pagi hari, lalu terbenam di barat pada sore hari.",
+    "explanation": "Matahari selalu terbit dari arah timur dan terbenam di arah barat.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-04-q9",
+    "skill_id": "ipas-A-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Jika air dituang dari botol ke dalam mangkuk, bentuk air akan ...",
+    "audio_text": "Jika air dituang dari botol ke dalam mangkuk, bentuk air akan bagaimana? Pilih: Mengikuti bentuk mangkuk, Tetap berbentuk botol, Hilang seketika, atau Menjadi kotak kayu.",
+    "options": [
+      "Mengikuti bentuk mangkuk",
+      "Tetap berbentuk botol",
+      "Hilang seketika",
+      "Menjadi kotak kayu"
+    ],
+    "answer": "Mengikuti bentuk mangkuk",
+    "hint": "Itulah sifat khas benda cair.",
+    "explanation": "Benda cair selalu berubah bentuk mengikuti wadah yang ditempatinya.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-04-q10",
+    "skill_id": "ipas-A-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Jika sebuah penghapus dipindahkan dari kotak pensil ke atas piring, bentuk penghapus akan ...",
+    "audio_text": "Jika penghapus dipindahkan ke atas piring, bentuk penghapus akan bagaimana? Pilih: Tetap sama, Berubah jadi bulat seperti piring, Mengalir ke lantai, atau Menghilang.",
+    "options": [
+      "Tetap sama",
+      "Berubah jadi bulat seperti piring",
+      "Mengalir ke lantai",
+      "Menghilang"
+    ],
+    "answer": "Tetap sama",
+    "hint": "Penghapus adalah benda padat.",
+    "explanation": "Benda padat memiliki bentuk yang tetap walaupun dipindahkan ke wadah lain.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-04-q11",
+    "skill_id": "ipas-A-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Cuaca yang paling cocok bagi ibu untuk menjemur pakaian basah agar cepat kering adalah cuaca ...",
+    "audio_text": "Cuaca yang paling cocok untuk menjemur pakaian agar cepat kering adalah cuaca apa? Pilih: Cerah bersinar matahari, Hujan deras, Badai petir, atau Malam gelap.",
+    "options": [
+      "Cerah bersinar matahari",
+      "Hujan deras",
+      "Badai petir",
+      "Malam gelap"
+    ],
+    "answer": "Cerah bersinar matahari",
+    "hint": "Panas matahari membantu air di baju cepat menguap.",
+    "explanation": "Sinar matahari pada cuaca cerah mengeringkan pakaian basah dengan cepat.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-04-q12",
+    "skill_id": "ipas-A-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Udara yang bergerak dan membuat daun pohon bergoyang serta layang-layang terbang disebut ...",
+    "audio_text": "Udara yang bergerak dan membuat daun bergoyang disebut apa? Pilih: Angin, Awan, Tanah, atau Api.",
+    "options": ["Angin", "Awan", "Tanah", "Api"],
+    "answer": "Angin",
+    "hint": "Tidak terlihat oleh mata, tetapi terasa sejuk di kulit.",
+    "explanation": "Angin adalah udara yang bergerak.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-04-q13",
+    "skill_id": "ipas-A-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "match",
+    "prompt": "Pasangkan benda dengan sifatnya yang tepat!",
+    "audio_text": "Pasangkan benda dengan sifatnya: Batu, Bantal, dan Air.",
+    "options": [
+      "Batu=Padat dan keras",
+      "Bantal=Padat dan empuk",
+      "Air=Cair dan mengalir"
+    ],
+    "answer": "Batu=Padat dan keras|Bantal=Padat dan empuk|Air=Cair dan mengalir",
+    "hint": "Ingat sifat keras, empuk, dan cair.",
+    "explanation": "Batu padat dan keras, bantal padat dan empuk, sedangkan air benda cair.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-04-q14",
+    "skill_id": "ipas-A-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "match",
+    "prompt": "Pasangkan keadaan cuaca dengan tanda alamnya!",
+    "audio_text": "Pasangkan cuaca dengan tanda alamnya: Cerah, Mendung, dan Hujan.",
+    "options": [
+      "Cerah=Langit biru dan matahari terang",
+      "Mendung=Awan tebal berwarna kelabu",
+      "Hujan=Tetesan air turun dari langit"
+    ],
+    "answer": "Cerah=Langit biru dan matahari terang|Mendung=Awan tebal berwarna kelabu|Hujan=Tetesan air turun dari langit",
+    "hint": "Bayangkan suasana langit saat cerah, mendung, dan hujan.",
+    "explanation": "Kita dapat mengenali cuaca dengan mengamati langit dan awan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-04-q15",
+    "skill_id": "ipas-A-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "order",
+    "prompt": "Urutkan perjalanan waktu dalam satu hari dari matahari terbit!",
+    "audio_text": "Urutkan waktu dalam satu hari: Sore, Pagi, Malam, Siang.",
+    "options": ["Sore", "Pagi", "Malam", "Siang"],
+    "answer": "Pagi,Siang,Sore,Malam",
+    "hint": "Mulai dari pagi saat bangun tidur hingga malam saat tidur.",
+    "explanation": "Urutan waktu dalam sehari adalah pagi, siang, sore, lalu malam.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-04-q16",
+    "skill_id": "ipas-A-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "order",
+    "prompt": "Urutkan tanda-tanda datangnya hujan di langit!",
+    "audio_text": "Urutkan tanda datangnya hujan: Turun titik air hujan, Awan putih berkumpul makin gelap, Langit menjadi teduh dan berangin.",
+    "options": [
+      "Turun titik air hujan",
+      "Awan putih berkumpul makin gelap",
+      "Langit menjadi teduh dan berangin"
+    ],
+    "answer": "Awan putih berkumpul makin gelap,Langit menjadi teduh dan berangin,Turun titik air hujan",
+    "hint": "Awan berkumpul gelap dulu, udara berangin, lalu turun hujan.",
+    "explanation": "Hujan diawali awan mendung, langit teduh berangin, lalu turun titik-titik hujan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-04-q17",
+    "skill_id": "ipas-A-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Sepotong es batu diletakkan di piring di bawah sinar matahari. Lama-kelamaan es batu akan ...",
+    "audio_text": "Es batu diletakkan di piring di bawah matahari. Lama-kelamaan es batu akan bagaimana? Pilih: Mencair menjadi air, Bertambah besar jadi batu, Berubah menjadi pasir, atau Tetap keras selamanya.",
+    "options": [
+      "Mencair menjadi air",
+      "Bertambah besar jadi batu",
+      "Berubah menjadi pasir",
+      "Tetap keras selamanya"
+    ],
+    "answer": "Mencair menjadi air",
+    "hint": "Panas matahari membuat es meleleh.",
+    "explanation": "Es batu yang terkena panas berubah wujud dari padat menjadi cair.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-A-04-q18",
+    "skill_id": "ipas-A-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Jika sebuah perahu kertas dan sebuah batu kerikil diletakkan di atas baskom berisi air, yang akan mengapung adalah ...",
+    "audio_text": "Jika perahu kertas dan batu kerikil ditaruh di baskom air, mana yang mengapung? Pilih: Perahu kertas sedangkan batu tenggelam, Batu kerikil sedangkan perahu tenggelam, Keduanya tenggelam langsung, atau Keduanya melayang di udara.",
+    "options": [
+      "Perahu kertas sedangkan batu tenggelam",
+      "Batu kerikil sedangkan perahu tenggelam",
+      "Keduanya tenggelam langsung",
+      "Keduanya melayang di udara"
+    ],
+    "answer": "Perahu kertas sedangkan batu tenggelam",
+    "hint": "Perahu kertas ringan dan berongga, sedangkan batu padat dan berat.",
+    "explanation": "Perahu kertas mengapung di permukaan air, sedangkan batu kerikil tenggelam ke dasar.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-A-04-q19",
+    "skill_id": "ipas-A-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "match",
+    "prompt": "Pasangkan benda dengan perilakunya saat dimasukkan ke dalam air!",
+    "audio_text": "Pasangkan benda saat masuk ke air: Daun kering, Batu kerikil, dan Gula pasir.",
+    "options": [
+      "Daun kering=Mengapung di permukaan",
+      "Batu kerikil=Tenggelam ke dasar",
+      "Gula pasir=Larut saat diaduk"
+    ],
+    "answer": "Daun kering=Mengapung di permukaan|Batu kerikil=Tenggelam ke dasar|Gula pasir=Larut saat diaduk",
+    "hint": "Bayangkan percobaan sederhana dengan segelas air.",
+    "explanation": "Daun kering mengapung, batu tenggelam, dan gula larut dalam air saat diaduk.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-A-04-q20",
+    "skill_id": "ipas-A-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "order",
+    "prompt": "Urutkan benda dari yang paling ringan ke yang paling berat!",
+    "audio_text": "Urutkan benda dari paling ringan ke paling berat: Buku tebal, Helai daun kering, Batu bata.",
+    "options": ["Buku tebal", "Helai daun kering", "Batu bata"],
+    "answer": "Helai daun kering,Buku tebal,Batu bata",
+    "hint": "Daun kering sangat ringan, batu bata paling berat.",
+    "explanation": "Urutan dari paling ringan adalah helai daun kering, buku tebal, lalu batu bata.",
+    "difficulty": 3
+  }
+]

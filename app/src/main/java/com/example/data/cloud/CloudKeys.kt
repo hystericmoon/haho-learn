@@ -101,4 +101,46 @@ object CloudKeys {
         }
         return PullPlan(ImportMode.NONE, emptyMap(), emptyList(), emptyMap())
     }
+
+    data class ChildIdentity(
+        val localId: Long,
+        val cloudKey: Long,
+        val name: String,
+        val selectedKelas: Int
+    )
+
+    data class DedupGroup(
+        val winner: ChildIdentity,
+        val losers: List<ChildIdentity>
+    )
+
+    /**
+     * Finds duplicate child profiles created when two devices migrated or synced independently
+     * (same trimmed case-insensitive name and same grade, or one with unassigned grade 0).
+     *
+     * Deterministically chooses the smallest [ChildIdentity.cloudKey] as the canonical winner so
+     * every device converges to the exact same child without ping-ponging.
+     */
+    fun planDeduplication(children: List<ChildIdentity>): List<DedupGroup> {
+        if (children.size < 2) return emptyList()
+        val result = mutableListOf<DedupGroup>()
+        val byName = children.groupBy { it.name.trim().lowercase() }
+        for ((normName, sameName) in byName) {
+            if (normName.isBlank() || sameName.size < 2) continue
+            val nonZeroGrades = sameName.map { it.selectedKelas }.filter { it in 1..6 }.distinct()
+            if (nonZeroGrades.size <= 1) {
+                // All share one grade (or grade 0): merge into the smallest cloudKey.
+                val sorted = sameName.sortedWith(compareBy<ChildIdentity> { it.cloudKey }.thenBy { it.localId })
+                result += DedupGroup(winner = sorted.first(), losers = sorted.drop(1))
+            } else {
+                // Multiple distinct grades with the same name: only merge exact grade matches.
+                for ((_, sameGrade) in sameName.groupBy { it.selectedKelas }) {
+                    if (sameGrade.size < 2) continue
+                    val sorted = sameGrade.sortedWith(compareBy<ChildIdentity> { it.cloudKey }.thenBy { it.localId })
+                    result += DedupGroup(winner = sorted.first(), losers = sorted.drop(1))
+                }
+            }
+        }
+        return result
+    }
 }

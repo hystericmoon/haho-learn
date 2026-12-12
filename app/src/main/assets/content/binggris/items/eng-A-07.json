@@ -1,0 +1,299 @@
+[
+  {
+    "id": "eng-A-07-q1",
+    "skill_id": "eng-A-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Bahasa Inggris dari buah \"Pisang\" adalah ...",
+    "audio_text": "Bahasa Inggris dari buah Pisang adalah apa? Pilih: Banana, Apple, Orange, atau Mango.",
+    "options": ["Banana", "Apple", "Orange", "Mango"],
+    "answer": "Banana",
+    "hint": "Buah berwarna kuning dan berbentuk melengkung.",
+    "explanation": "Banana artinya pisang.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-07-q2",
+    "skill_id": "eng-A-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Bahasa Inggris dari buah \"Apel\" adalah ...",
+    "audio_text": "Bahasa Inggris dari buah Apel adalah apa? Pilih: Apple, Banana, Grape, atau Papaya.",
+    "options": ["Apple", "Banana", "Grape", "Papaya"],
+    "answer": "Apple",
+    "hint": "Buah bulat berwarna merah atau hijau.",
+    "explanation": "Apple artinya apel.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-07-q3",
+    "skill_id": "eng-A-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Arti kata \"Water\" dalam bahasa Indonesia adalah ...",
+    "audio_text": "Arti kata Water dalam bahasa Indonesia adalah apa? Pilih: Air, Susu, Nasi, atau Roti.",
+    "options": ["Air", "Susu", "Nasi", "Roti"],
+    "answer": "Air",
+    "hint": "Minuman bening yang menyegarkan setiap hari.",
+    "explanation": "Water artinya air.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-07-q4",
+    "skill_id": "eng-A-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Arti kata \"Milk\" dalam bahasa Indonesia adalah ...",
+    "audio_text": "Arti kata Milk dalam bahasa Indonesia adalah apa? Pilih: Susu, Air, Teh, atau Jus.",
+    "options": ["Susu", "Air", "Teh", "Jus"],
+    "answer": "Susu",
+    "hint": "Minuman putih yang baik untuk tulang dan gigi.",
+    "explanation": "Milk artinya susu.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-07-q5",
+    "skill_id": "eng-A-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Bahasa Inggris untuk \"Ibu\" adalah ...",
+    "audio_text": "Bahasa Inggris untuk Ibu adalah apa? Pilih: Mother, Father, Brother, atau Sister.",
+    "options": ["Mother", "Father", "Brother", "Sister"],
+    "answer": "Mother",
+    "hint": "Bisa juga dipanggil Mom.",
+    "explanation": "Mother artinya ibu.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-07-q6",
+    "skill_id": "eng-A-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Bahasa Inggris untuk \"Ayah\" adalah ...",
+    "audio_text": "Bahasa Inggris untuk Ayah adalah apa? Pilih: Father, Mother, Sister, atau Grandmother.",
+    "options": ["Father", "Mother", "Sister", "Grandmother"],
+    "answer": "Father",
+    "hint": "Bisa juga dipanggil Dad.",
+    "explanation": "Father artinya ayah.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-07-q7",
+    "skill_id": "eng-A-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Arti kata \"Sister\" adalah ...",
+    "audio_text": "Arti kata Sister adalah apa? Pilih: Saudara perempuan, Saudara laki-laki, Ayah, atau Kakek.",
+    "options": [
+      "Saudara perempuan",
+      "Saudara laki-laki",
+      "Ayah",
+      "Kakek"
+    ],
+    "answer": "Saudara perempuan",
+    "hint": "Kakak perempuan atau adik perempuan.",
+    "explanation": "Sister artinya saudara perempuan.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-07-q8",
+    "skill_id": "eng-A-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Arti kata \"Brother\" adalah ...",
+    "audio_text": "Arti kata Brother adalah apa? Pilih: Saudara laki-laki, Saudara perempuan, Ibu, atau Nenek.",
+    "options": [
+      "Saudara laki-laki",
+      "Saudara perempuan",
+      "Ibu",
+      "Nenek"
+    ],
+    "answer": "Saudara laki-laki",
+    "hint": "Kakak laki-laki atau adik laki-laki.",
+    "explanation": "Brother artinya saudara laki-laki.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-07-q9",
+    "skill_id": "eng-A-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Arti kalimat \"I like mango\" adalah ...",
+    "audio_text": "Arti kalimat I like mango adalah apa? Pilih: Saya suka mangga, Saya suka jeruk, Saya punya tas, atau Saya minum susu.",
+    "options": [
+      "Saya suka mangga",
+      "Saya suka jeruk",
+      "Saya punya tas",
+      "Saya minum susu"
+    ],
+    "answer": "Saya suka mangga",
+    "hint": "Like artinya suka.",
+    "explanation": "I like mango artinya Saya suka mangga.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-07-q10",
+    "skill_id": "eng-A-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Bahasa Inggris untuk makanan pokok \"Nasi\" adalah ...",
+    "audio_text": "Bahasa Inggris untuk Nasi adalah apa? Pilih: Rice, Bread, Egg, atau Cake.",
+    "options": ["Rice", "Bread", "Egg", "Cake"],
+    "answer": "Rice",
+    "hint": "Fried rice artinya nasi goreng.",
+    "explanation": "Rice artinya nasi.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-07-q11",
+    "skill_id": "eng-A-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Arti kata \"Watermelon\" adalah buah ...",
+    "audio_text": "Arti kata Watermelon adalah buah apa? Pilih: Semangka, Pepaya, Anggur, atau Jeruk.",
+    "options": ["Semangka", "Pepaya", "Anggur", "Jeruk"],
+    "answer": "Semangka",
+    "hint": "Buah besar berkulit hijau dan dagingnya merah berair.",
+    "explanation": "Watermelon artinya semangka.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-07-q12",
+    "skill_id": "eng-A-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Bahasa Inggris untuk \"Kakek\" dan \"Nenek\" adalah ...",
+    "audio_text": "Bahasa Inggris untuk Kakek dan Nenek adalah apa? Pilih: Grandfather and grandmother, Brother and sister, Father and mother, atau Apple and orange.",
+    "options": [
+      "Grandfather and grandmother",
+      "Brother and sister",
+      "Father and mother",
+      "Apple and orange"
+    ],
+    "answer": "Grandfather and grandmother",
+    "hint": "Diawali kata Grand.",
+    "explanation": "Grandfather artinya kakek dan grandmother artinya nenek.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-07-q13",
+    "skill_id": "eng-A-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan nama buah bahasa Inggris dengan artinya!",
+    "audio_text": "Pasangkan nama buah: Apple, Orange, dan Banana.",
+    "options": [
+      "Apple=Apel",
+      "Orange=Jeruk",
+      "Banana=Pisang"
+    ],
+    "answer": "Apple=Apel|Orange=Jeruk|Banana=Pisang",
+    "hint": "Cocokkan apel, jeruk, dan pisang.",
+    "explanation": "Apple apel, Orange jeruk, dan Banana pisang.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-07-q14",
+    "skill_id": "eng-A-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan anggota keluarga dengan artinya dalam bahasa Indonesia!",
+    "audio_text": "Pasangkan anggota keluarga: Father, Mother, dan Brother.",
+    "options": [
+      "Father=Ayah",
+      "Mother=Ibu",
+      "Brother=Saudara laki-laki"
+    ],
+    "answer": "Father=Ayah|Mother=Ibu|Brother=Saudara laki-laki",
+    "hint": "Ingat arti ayah, ibu, dan saudara laki-laki.",
+    "explanation": "Father ayah, Mother ibu, dan Brother saudara laki-laki.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-07-q15",
+    "skill_id": "eng-A-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat \"Saya suka pisang\"!",
+    "audio_text": "Susun kata menjadi kalimat Saya suka pisang: banana, I, like.",
+    "options": ["banana", "I", "like"],
+    "answer": "I,like,banana",
+    "hint": "Mulai dari I lalu like.",
+    "explanation": "I like banana artinya Saya suka pisang.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-07-q16",
+    "skill_id": "eng-A-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat \"Dia adalah ibu saya\"!",
+    "audio_text": "Susun kata menjadi kalimat Dia adalah ibu saya: mother, She, my, is.",
+    "options": ["mother", "She", "my", "is"],
+    "answer": "She,is,my,mother",
+    "hint": "She untuk perempuan, mulai dari She is.",
+    "explanation": "She is my mother artinya Dia adalah ibu saya.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-07-q17",
+    "skill_id": "eng-A-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Untuk memperkenalkan ayah kepada teman, kalimat yang benar adalah ...",
+    "audio_text": "Untuk memperkenalkan ayah kepada teman, kalimat yang benar adalah apa? Pilih: He is my father, She is my father, It is my father, atau You are apple.",
+    "options": [
+      "He is my father",
+      "She is my father",
+      "It is my father",
+      "You are apple"
+    ],
+    "answer": "He is my father",
+    "hint": "He digunakan untuk laki-laki, sedangkan She untuk perempuan.",
+    "explanation": "He is my father artinya Beliau adalah ayah saya.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-A-07-q18",
+    "skill_id": "eng-A-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Ibu bertanya: \"Do you like milk?\" Jika kamu menyukai susu, jawaban sopannya adalah ...",
+    "audio_text": "Ibu bertanya Do you like milk? Jika kamu suka susu, jawabannya adalah apa? Pilih: Yes, I do, No, it is blue, Good night, atau I am a book.",
+    "options": ["Yes, I do", "No, it is blue", "Good night", "I am a book"],
+    "answer": "Yes, I do",
+    "hint": "Pertanyaan Do you...? dijawab Yes, I do.",
+    "explanation": "Yes, I do artinya Ya, saya suka.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-A-07-q19",
+    "skill_id": "eng-A-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan kalimat pendek dengan artinya!",
+    "audio_text": "Pasangkan kalimat pendek: I drink water, I eat rice, dan I love my family.",
+    "options": [
+      "I drink water=Saya minum air",
+      "I eat rice=Saya makan nasi",
+      "I love my family=Saya sayang keluargaku"
+    ],
+    "answer": "I drink water=Saya minum air|I eat rice=Saya makan nasi|I love my family=Saya sayang keluargaku",
+    "hint": "Drink = minum, eat = makan, love = sayang.",
+    "explanation": "Drink minum, eat makan, dan love menyayangi.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-A-07-q20",
+    "skill_id": "eng-A-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat \"Saya sayang keluargaku\"!",
+    "audio_text": "Susun kata menjadi kalimat Saya sayang keluargaku: family, I, my, love.",
+    "options": ["family", "I", "my", "love"],
+    "answer": "I,love,my,family",
+    "hint": "Mulai dari I lalu love.",
+    "explanation": "I love my family artinya Saya sayang keluargaku.",
+    "difficulty": 3
+  }
+]

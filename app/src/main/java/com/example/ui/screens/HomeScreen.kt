@@ -157,7 +157,7 @@ fun HomeScreen(
     onStartSpacedReview: () -> Unit,
     onOpenPhonicsStudio: (PhonicsMode) -> Unit,
     onSwitchChild: (Long) -> Unit,
-    onCreateChild: (String, Int, String) -> Unit,
+    onCreateChild: (String, Int, String, String) -> Unit,
     onDeleteChild: (Long) -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -216,8 +216,8 @@ fun HomeScreen(
         .mapNotNull { it.stickerTitle }
         .distinct()
 
-    val availableSubjects = remember(state.activeFase, state.paiParentApproved, state.arabicEnabled) {
-        SubjectKey.availableFor(state.activeFase, state.paiParentApproved, state.arabicEnabled)
+    val availableSubjects = remember(state.activeFase, state.paiParentApproved, state.arabicEnabled, state.schoolType) {
+        SubjectKey.availableFor(state.activeFase, state.paiParentApproved, state.arabicEnabled, state.schoolType)
     }
 
     val hasAppUpdate = state.updateStatus is UpdateCheckResult.AppUpdateAvailable
@@ -678,14 +678,14 @@ private fun RanselSidebar(
                     }
                     Column(modifier = Modifier.weight(1f)) {
                         Text(
-                            text = subject.label,
+                            text = subject.displayLabelFor(state.activeFase),
                             style = MaterialTheme.typography.titleMedium,
                             color = textColor,
                             maxLines = 1,
                             overflow = TextOverflow.Ellipsis
                         )
                         Text(
-                            text = subjectSubtitle(subject),
+                            text = subjectSubtitle(subject, state.activeFase),
                             style = MaterialTheme.typography.labelSmall,
                             color = subTextColor,
                             maxLines = 1,
@@ -751,7 +751,7 @@ private fun RanselSidebar(
         ) {
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 Text(
-                    text = "Capaian ${state.activeSubject.label}",
+                    text = "Capaian ${state.activeSubject.displayLabelFor(state.activeFase)}",
                     style = MaterialTheme.typography.titleSmall,
                     color = InkNavy
                 )
@@ -811,9 +811,9 @@ private fun SubjectBoard(
             Column {
                 Text(
                     text = if (state.showAllFaseTopics) {
-                        "${state.activeSubject.label} — Semua Fase ${state.activeFase}"
+                        "${state.activeSubject.displayLabelFor(state.activeFase)} — Semua Fase ${state.activeFase}"
                     } else {
-                        "${state.activeSubject.label} — Kelas ${state.selectedKelas}"
+                        "${state.activeSubject.displayLabelFor(state.activeFase)} — Kelas ${state.selectedKelas}"
                     },
                     style = MaterialTheme.typography.headlineMedium,
                     color = InkPurple
@@ -1175,10 +1175,10 @@ internal fun subjectIcon(subject: SubjectKey): ImageVector = when (subject) {
     SubjectKey.BARAB -> arabicSubjectIcon
 }
 
-internal fun subjectSubtitle(subject: SubjectKey): String = when (subject) {
+internal fun subjectSubtitle(subject: SubjectKey, fase: String = "B"): String = when (subject) {
     SubjectKey.MATEMATIKA -> "Berhitung & alat peraga"
     SubjectKey.BINDONESIA -> "Membaca & merangkai kata"
-    SubjectKey.IPAS -> "Ilmu alam & sosial"
+    SubjectKey.IPAS -> if (fase.equals("A", ignoreCase = true)) "Mengenal tubuh & alam" else "Ilmu alam & sosial"
     SubjectKey.PANCASILA -> "Cerita sikap & kebersamaan"
     SubjectKey.SENI -> "Menggambar & galeri karya"
     SubjectKey.BINGGRIS -> "Kosakata & cara baca"

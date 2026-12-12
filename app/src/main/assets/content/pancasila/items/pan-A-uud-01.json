@@ -1,0 +1,351 @@
+[
+  {
+    "id": "pan-A-uud-01-q1",
+    "skill_id": "pan-A-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "mcq",
+    "prompt": "Aturan di rumah dibuat agar seluruh anggota keluarga hidup ...",
+    "audio_text": "Aturan di rumah dibuat agar seluruh anggota keluarga hidup bagaimana? Pilih: Tertib dan nyaman, Bingung dan sedih, Selalu ribut, atau Tidak rukun.",
+    "options": ["Tertib dan nyaman", "Bingung dan sedih", "Selalu ribut", "Tidak rukun"],
+    "answer": "Tertib dan nyaman",
+    "hint": "Aturan membantu semua orang merasa tenang di rumah.",
+    "explanation": "Aturan di rumah menjaga suasana tetap tertib, aman, dan nyaman.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-uud-01-q2",
+    "skill_id": "pan-A-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "mcq",
+    "prompt": "Setelah bangun tidur pada pagi hari, aturan baik yang kita lakukan adalah ...",
+    "audio_text": "Setelah bangun tidur pada pagi hari, aturan baik yang kita lakukan adalah apa? Pilih: Merapikan tempat tidur, Meninggalkan selimut di lantai, Langsung bermain di luar, atau Tidur lagi sampai siang.",
+    "options": [
+      "Merapikan tempat tidur",
+      "Meninggalkan selimut di lantai",
+      "Langsung bermain di luar",
+      "Tidur lagi sampai siang"
+    ],
+    "answer": "Merapikan tempat tidur",
+    "hint": "Kamar akan terlihat rapi sejak pagi.",
+    "explanation": "Merapikan tempat tidur melatih kita menjadi anak yang mandiri dan disiplin.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-uud-01-q3",
+    "skill_id": "pan-A-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "mcq",
+    "prompt": "Sebelum pergi bermain ke rumah teman, kita harus ...",
+    "audio_text": "Sebelum pergi bermain ke rumah teman, kita harus melakukan apa? Pilih: Meminta izin orang tua, Pergi diam-diam, Mengunci pintu rumah, atau Tidak memberi tahu siapa pun.",
+    "options": [
+      "Meminta izin orang tua",
+      "Pergi diam-diam",
+      "Mengunci pintu rumah",
+      "Tidak memberi tahu siapa pun"
+    ],
+    "answer": "Meminta izin orang tua",
+    "hint": "Agar ayah dan ibu tahu kita berada di tempat yang aman.",
+    "explanation": "Meminta izin sebelum keluar rumah membuat orang tua tenang dan tidak khawatir.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-uud-01-q4",
+    "skill_id": "pan-A-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "mcq",
+    "prompt": "Setelah selesai bermain balok di ruang tamu, yang harus kamu lakukan adalah ...",
+    "audio_text": "Setelah selesai bermain balok di ruang tamu, yang harus kamu lakukan adalah apa? Pilih: Merapikan mainan ke kotaknya, Membiarkan mainan berserakan, Menendang mainan ke kolong kursi, atau Menyuruh adik merapikan.",
+    "options": [
+      "Merapikan mainan ke kotaknya",
+      "Membiarkan mainan berserakan",
+      "Menendang mainan ke kolong kursi",
+      "Menyuruh adik merapikan"
+    ],
+    "answer": "Merapikan mainan ke kotaknya",
+    "hint": "Mainan yang berserakan bisa membuat orang terpeleset.",
+    "explanation": "Merapikan mainan sendiri menjaga ruang tamu tetap bersih dan aman.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-uud-01-q5",
+    "skill_id": "pan-A-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "mcq",
+    "prompt": "Sepatu dan tas setelah pulang sekolah sebaiknya diletakkan di ...",
+    "audio_text": "Sepatu dan tas setelah pulang sekolah sebaiknya diletakkan di mana? Pilih: Rak sepatu dan meja belajar, Tengah ruang tamu, Atas tempat tidur, atau Dekat pintu kamar mandi.",
+    "options": [
+      "Rak sepatu dan meja belajar",
+      "Tengah ruang tamu",
+      "Atas tempat tidur",
+      "Dekat pintu kamar mandi"
+    ],
+    "answer": "Rak sepatu dan meja belajar",
+    "hint": "Setiap barang punya tempat penyimpanannya sendiri.",
+    "explanation": "Menaruh barang di tempatnya memudahkan kita mencarinya besok pagi.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-uud-01-q6",
+    "skill_id": "pan-A-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "mcq",
+    "prompt": "Aturan baik sebelum makan di meja makan adalah ...",
+    "audio_text": "Aturan baik sebelum makan di meja makan adalah apa? Pilih: Mencuci tangan dengan sabun, Bermain bola di ruang makan, Berbicara sambil makan, atau Berdiri di atas kursi.",
+    "options": [
+      "Mencuci tangan dengan sabun",
+      "Bermain bola di ruang makan",
+      "Berbicara sambil makan",
+      "Berdiri di atas kursi"
+    ],
+    "answer": "Mencuci tangan dengan sabun",
+    "hint": "Tangan bersih mencegah kuman masuk ke perut.",
+    "explanation": "Mencuci tangan sebelum makan menjaga kesehatan tubuh kita.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-uud-01-q7",
+    "skill_id": "pan-A-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "mcq",
+    "prompt": "Aturan pada malam hari agar besok tidak terlambat ke sekolah adalah ...",
+    "audio_text": "Aturan pada malam hari agar besok tidak terlambat ke sekolah adalah apa? Pilih: Tidur tepat waktu, Bermain sampai tengah malam, Menonton televisi terus, atau Lupa menyiapkan tas.",
+    "options": [
+      "Tidur tepat waktu",
+      "Bermain sampai tengah malam",
+      "Menonton televisi terus",
+      "Lupa menyiapkan tas"
+    ],
+    "answer": "Tidur tepat waktu",
+    "hint": "Tidur cukup membuat tubuh segar pada pagi hari.",
+    "explanation": "Tidur tepat waktu membantu kita bangun pagi dengan bugar dan semangat.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-uud-01-q8",
+    "skill_id": "pan-A-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "mcq",
+    "prompt": "Siapa saja yang harus mematuhi aturan di rumah?",
+    "audio_text": "Siapa saja yang harus mematuhi aturan di rumah? Pilih: Semua anggota keluarga, Hanya adik kecil, Hanya ayah saja, atau Hanya tamu saja.",
+    "options": [
+      "Semua anggota keluarga",
+      "Hanya adik kecil",
+      "Hanya ayah saja",
+      "Hanya tamu saja"
+    ],
+    "answer": "Semua anggota keluarga",
+    "hint": "Ayah, ibu, kakak, dan adik sama-sama menjaga rumah.",
+    "explanation": "Aturan di rumah berlaku bagi semua anggota keluarga agar adil dan tertib.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-uud-01-q9",
+    "skill_id": "pan-A-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "mcq",
+    "prompt": "Sampah bungkus makanan ringan sebaiknya dibuang ke ...",
+    "audio_text": "Sampah bungkus makanan ringan sebaiknya dibuang ke mana? Pilih: Tempat sampah, Bawah sofa, Halaman tetangga, atau Dalam tas buku.",
+    "options": [
+      "Tempat sampah",
+      "Bawah sofa",
+      "Halaman tetangga",
+      "Dalam tas buku"
+    ],
+    "answer": "Tempat sampah",
+    "hint": "Rumah bebas sampah jadi sehat dan bersih.",
+    "explanation": "Membuang sampah di tempat sampah menjaga kebersihan seluruh rumah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-uud-01-q10",
+    "skill_id": "pan-A-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "mcq",
+    "prompt": "Jika kita tidak mematuhi aturan merapikan barang, akibatnya adalah ...",
+    "audio_text": "Jika kita tidak mematuhi aturan merapikan barang, akibatnya adalah apa? Pilih: Rumah berantakan dan barang sulit dicari, Rumah jadi lebih rapi, Semua orang makin senang, atau Barang bertambah banyak.",
+    "options": [
+      "Rumah berantakan dan barang sulit dicari",
+      "Rumah jadi lebih rapi",
+      "Semua orang makin senang",
+      "Barang bertambah banyak"
+    ],
+    "answer": "Rumah berantakan dan barang sulit dicari",
+    "hint": "Bayangkan mencari pensil di meja yang penuh barang berserakan.",
+    "explanation": "Tidak merapikan barang membuat rumah berantakan dan menyulitkan kita sendiri.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-uud-01-q11",
+    "skill_id": "pan-A-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "mcq",
+    "prompt": "Saat ibu sedang memasak di dapur, sikap mematuhi aturan keselamatan adalah ...",
+    "audio_text": "Saat ibu sedang memasak di dapur, sikap mematuhi aturan keselamatan adalah apa? Pilih: Tidak bermain dekat kompor menyala, Berlari mengelilingi dapur, Menyentuh panci panas, atau Bermain air di dekat kompor.",
+    "options": [
+      "Tidak bermain dekat kompor menyala",
+      "Berlari mengelilingi dapur",
+      "Menyentuh panci panas",
+      "Bermain air di dekat kompor"
+    ],
+    "answer": "Tidak bermain dekat kompor menyala",
+    "hint": "Api dan panci panas sangat berbahaya untuk disentuh.",
+    "explanation": "Menjauhi kompor menyala melindungi kita dari luka bakar.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-uud-01-q12",
+    "skill_id": "pan-A-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "mcq",
+    "prompt": "Sebelum masuk ke kamar kakak yang pintunya tertutup, kita sebaiknya ...",
+    "audio_text": "Sebelum masuk ke kamar kakak yang pintunya tertutup, kita sebaiknya melakukan apa? Pilih: Mengetuk pintu dan meminta izin, Membuka pintu keras-keras, Berteriak dari luar, atau Masuk tanpa bicara.",
+    "options": [
+      "Mengetuk pintu dan meminta izin",
+      "Membuka pintu keras-keras",
+      "Berteriak dari luar",
+      "Masuk tanpa bicara"
+    ],
+    "answer": "Mengetuk pintu dan meminta izin",
+    "hint": "Ini adalah aturan sopan santun di dalam rumah.",
+    "explanation": "Mengetuk pintu menunjukkan kita menghormati anggota keluarga lain.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-uud-01-q13",
+    "skill_id": "pan-A-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "match",
+    "prompt": "Pasangkan waktu di rumah dengan aturan yang tepat!",
+    "audio_text": "Pasangkan waktu di rumah dengan aturan yang tepat: Pagi hari, Sore hari, dan Malam hari.",
+    "options": [
+      "Pagi hari=Merapikan tempat tidur",
+      "Sore hari=Mandi dan merapikan mainan",
+      "Malam hari=Belajar dan tidur tepat waktu"
+    ],
+    "answer": "Pagi hari=Merapikan tempat tidur|Sore hari=Mandi dan merapikan mainan|Malam hari=Belajar dan tidur tepat waktu",
+    "hint": "Cocokkan kegiatan dengan waktunya masing-masing.",
+    "explanation": "Pagi merapikan kasur, sore mandi setelah bermain, dan malam tidur tepat waktu.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-uud-01-q14",
+    "skill_id": "pan-A-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "match",
+    "prompt": "Pasangkan kegiatan dengan aturan yang benar!",
+    "audio_text": "Pasangkan kegiatan dengan aturan yang benar: Sebelum makan, Sebelum keluar rumah, dan Setelah belajar.",
+    "options": [
+      "Sebelum makan=Cuci tangan",
+      "Sebelum keluar rumah=Pamit orang tua",
+      "Setelah belajar=Rapikan buku"
+    ],
+    "answer": "Sebelum makan=Cuci tangan|Sebelum keluar rumah=Pamit orang tua|Setelah belajar=Rapikan buku",
+    "hint": "Ingat kebiasaan baik sebelum makan, keluar rumah, dan setelah belajar.",
+    "explanation": "Cuci tangan sebelum makan, pamit sebelum keluar, dan rapikan buku seusai belajar.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-uud-01-q15",
+    "skill_id": "pan-A-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "order",
+    "prompt": "Urutkan aturan tertib sepulang sekolah!",
+    "audio_text": "Urutkan aturan tertib sepulang sekolah: Mencuci tangan dan kaki, Mengucap salam saat masuk, Menyimpan sepatu di rak.",
+    "options": [
+      "Mencuci tangan dan kaki",
+      "Mengucap salam saat masuk",
+      "Menyimpan sepatu di rak"
+    ],
+    "answer": "Mengucap salam saat masuk,Menyimpan sepatu di rak,Mencuci tangan dan kaki",
+    "hint": "Mulai saat tiba di pintu, lalu lepas sepatu, lalu cuci tangan.",
+    "explanation": "Sepulang sekolah kita mengucap salam, menaruh sepatu di rak, lalu mencuci tangan dan kaki.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-uud-01-q16",
+    "skill_id": "pan-A-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "order",
+    "prompt": "Urutkan aturan baik sebelum tidur malam!",
+    "audio_text": "Urutkan aturan baik sebelum tidur malam: Berdoa sebelum tidur, Menyikat gigi sampai bersih, Menyiapkan tas sekolah.",
+    "options": [
+      "Berdoa sebelum tidur",
+      "Menyikat gigi sampai bersih",
+      "Menyiapkan tas sekolah"
+    ],
+    "answer": "Menyiapkan tas sekolah,Menyikat gigi sampai bersih,Berdoa sebelum tidur",
+    "hint": "Siapkan barang sekolah dahulu, lalu ke kamar mandi, lalu naik ke kasur.",
+    "explanation": "Kita menyiapkan tas sekolah, menyikat gigi, lalu berdoa sebelum tidur.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-uud-01-q17",
+    "skill_id": "pan-A-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "mcq",
+    "prompt": "Saat keluar dari kamar yang sudah tidak dipakai, kita mematikan lampu agar ...",
+    "audio_text": "Saat keluar dari kamar yang sudah tidak dipakai, kita mematikan lampu agar apa? Pilih: Menghemat listrik di rumah, Kamar jadi rusak, Lampu cepat habis, atau Tidak bisa belajar.",
+    "options": [
+      "Menghemat listrik di rumah",
+      "Kamar jadi rusak",
+      "Lampu cepat habis",
+      "Tidak bisa belajar"
+    ],
+    "answer": "Menghemat listrik di rumah",
+    "hint": "Mematikan lampu yang tidak dipakai adalah aturan hemat energi.",
+    "explanation": "Mematikan lampu saat keluar kamar membantu keluarga menghemat listrik.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-A-uud-01-q18",
+    "skill_id": "pan-A-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "mcq",
+    "prompt": "Nadia tidak sengaja memecahkan gelas di dapur. Sikap jujur dan patuh aturan adalah ...",
+    "audio_text": "Nadia tidak sengaja memecahkan gelas di dapur. Sikap jujur dan patuh aturan adalah apa? Pilih: Segera memberi tahu ibu dengan jujur, Menyembunyikan pecahan gelas, Menyalahkan adik kecil, atau Pergi diam-diam ke kamar.",
+    "options": [
+      "Segera memberi tahu ibu dengan jujur",
+      "Menyembunyikan pecahan gelas",
+      "Menyalahkan adik kecil",
+      "Pergi diam-diam ke kamar"
+    ],
+    "answer": "Segera memberi tahu ibu dengan jujur",
+    "hint": "Pecahan gelas tajam dan berbahaya jika tidak segera dibersihkan orang dewasa.",
+    "explanation": "Berkata jujur membuat ibu bisa segera membersihkan pecahan gelas dengan aman.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-A-uud-01-q19",
+    "skill_id": "pan-A-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "match",
+    "prompt": "Pasangkan aturan di rumah dengan manfaatnya!",
+    "audio_text": "Pasangkan aturan di rumah dengan manfaatnya: Mematikan keran air, Menyikat gigi malam, dan Merapikan mainan.",
+    "options": [
+      "Mematikan keran air=Hemat air bersih",
+      "Menyikat gigi malam=Gigi tetap sehat",
+      "Merapikan mainan=Lantai aman dilalui"
+    ],
+    "answer": "Mematikan keran air=Hemat air bersih|Menyikat gigi malam=Gigi tetap sehat|Merapikan mainan=Lantai aman dilalui",
+    "hint": "Hubungkan kebiasaan baik dengan hasil baiknya.",
+    "explanation": "Setiap aturan di rumah membawa manfaat bagi kesehatan, keselamatan, dan penghematan.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-A-uud-01-q20",
+    "skill_id": "pan-A-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "order",
+    "prompt": "Urutkan kebiasaan tertib saat makan malam bersama keluarga!",
+    "audio_text": "Urutkan kebiasaan tertib saat makan malam bersama keluarga: Meletakkan piring kotor di dapur, Mencuci tangan lalu berdoa, Makan dengan duduk tenang.",
+    "options": [
+      "Meletakkan piring kotor di dapur",
+      "Mencuci tangan lalu berdoa",
+      "Makan dengan duduk tenang"
+    ],
+    "answer": "Mencuci tangan lalu berdoa,Makan dengan duduk tenang,Meletakkan piring kotor di dapur",
+    "hint": "Mulai sebelum makan, saat makan, lalu setelah selesai makan.",
+    "explanation": "Kita cuci tangan dan berdoa, makan dengan tenang, lalu membantu membawa piring ke dapur.",
+    "difficulty": 3
+  }
+]

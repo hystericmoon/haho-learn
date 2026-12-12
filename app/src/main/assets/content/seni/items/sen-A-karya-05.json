@@ -1,0 +1,18 @@
+{
+  "id": "sen-A-karya-05",
+  "cp_ref": "046/H/KR/2025:sen-A-menciptakan",
+  "title": "Taman Bunga dan Keranjang Buah",
+  "prompt": "Ayo menggambar taman penuh warna! Gunakan bentuk lingkaran dan lonjong untuk membuat bunga mekar, daun hijau, serta buah jeruk dan apel.",
+  "audio_text": "Ayo menggambar taman bunga dan keranjang buah! Gunakan lingkaran warna cerah untuk kelopak bunga dan buah-buahan yang segar.",
+  "steps": [
+    "Gambar tangkai hijau dan lingkaran kuning di tengah sebagai inti bunga.",
+    "Tambahkan kelopak bunga warna merah muda, oranye, atau ungu di sekelilingnya.",
+    "Gambar buah apel merah atau jeruk bulat di sisi taman agar makin meriah."
+  ],
+  "guide_type": "frame",
+  "reflection_prompts": [
+    "Ada berapa bunga yang kamu gambar di tamanmu?",
+    "Buah apa yang paling kamu sukai di dalam gambarmu?"
+  ],
+  "reflection_tags": ["Bunganya mekar", "Warnanya segar", "Bentuk bulat rapi", "Aku suka menggambar!"]
+}

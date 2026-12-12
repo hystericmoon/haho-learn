@@ -1,0 +1,18 @@
+{
+  "id": "sen-A-karya-03",
+  "cp_ref": "046/H/KR/2025:sen-A-menciptakan",
+  "title": "Garis Lurus, Lengkung, dan Zigzag",
+  "prompt": "Ayo bermain dengan bermacam garis! Buatlah gunung dari garis zigzag, ombak air dari garis gelombang, dan sinar matahari dari garis lurus.",
+  "audio_text": "Ayo bermain dengan bermacam garis! Gambar gunung dari garis zigzag, ombak dari garis gelombang, dan sinar matahari dari garis lurus.",
+  "steps": [
+    "Buat garis zigzag besar di tengah kanvas untuk menggambar pegunungan.",
+    "Tambahkan garis gelombang berwarna biru di bagian bawah sebagai air laut.",
+    "Gambar lingkaran matahari dan garis lurus di atas langit agar karyamu cerah."
+  ],
+  "guide_type": "frame",
+  "reflection_prompts": [
+    "Garis mana yang paling seru kamu gambar hari ini: lurus, lengkung, atau zigzag?",
+    "Warna apa yang kamu pilih untuk langit dan gunungmu?"
+  ],
+  "reflection_tags": ["Garisku rapi", "Warnanya cerah", "Gunungnya tinggi", "Seru sekali!"]
+}

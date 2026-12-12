@@ -42,6 +42,7 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
+import com.example.data.SchoolType
 import com.example.data.local.ChildProfileEntity
 import com.example.ui.theme.HahoTokens
 import com.example.ui.theme.InkPurple
@@ -73,13 +74,14 @@ fun ChildProfileDialog(
     activeChildId: Long,
     onDismiss: () -> Unit,
     onSwitchChild: (Long) -> Unit,
-    onCreateChild: (name: String, kelas: Int, avatarColor: String) -> Unit,
+    onCreateChild: (name: String, kelas: Int, avatarColor: String, schoolType: String) -> Unit,
     onDeleteChild: (Long) -> Unit
 ) {
     var showAddForm by remember { mutableStateOf(false) }
     var newName by remember { mutableStateOf("") }
     var newKelas by remember { mutableIntStateOf(1) }
     var newColor by remember { mutableStateOf("sky") }
+    var newSchoolType by remember { mutableStateOf(SchoolType.UMUM) }
 
     val colorKeys = listOf("mint", "sky", "peach", "pink", "lilac", "butter")
 
@@ -165,8 +167,13 @@ fun ChildProfileDialog(
                                     style = MaterialTheme.typography.titleMedium,
                                     color = InkPurple
                                 )
+                                val schoolTag = if (SchoolType.fromId(child.schoolType) == SchoolType.SWASTA_ISLAM) {
+                                    " • SD Swasta/Islam"
+                                } else {
+                                    ""
+                                }
                                 Text(
-                                    text = "Kelas ${child.selectedKelas.coerceIn(1, 6)} • ${child.totalStars} ★ • ${child.totalStickers} Stiker",
+                                    text = "Kelas ${child.selectedKelas.coerceIn(1, 6)}$schoolTag • ${child.totalStars} ★ • ${child.totalStickers} Stiker",
                                     style = MaterialTheme.typography.labelSmall,
                                     color = InkPurpleMuted
                                 )
@@ -263,6 +270,43 @@ fun ChildProfileDialog(
                         }
 
                         Text(
+                            text = "Jenis Sekolah",
+                            style = MaterialTheme.typography.labelLarge,
+                            color = InkPurple
+                        )
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            SchoolType.entries.forEach { option ->
+                                val picked = newSchoolType == option
+                                HahoTile(
+                                    fillColor = if (picked) {
+                                        if (option == SchoolType.SWASTA_ISLAM) PastelMint else SunYellow
+                                    } else {
+                                        SurfaceWhite
+                                    },
+                                    cornerRadius = HahoTokens.RadiusPill,
+                                    shadowSize = if (picked) HahoTokens.ShadowSmall else 1.dp,
+                                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
+                                    onClick = { newSchoolType = option },
+                                    modifier = Modifier
+                                        .weight(1f)
+                                        .heightIn(min = HahoTokens.TouchTargetMin)
+                                        .testTag("new_child_school_${option.id}")
+                                ) {
+                                    Text(
+                                        text = option.label,
+                                        style = MaterialTheme.typography.labelMedium.copy(
+                                            fontWeight = if (picked) FontWeight.ExtraBold else FontWeight.SemiBold
+                                        ),
+                                        color = InkPurple
+                                    )
+                                }
+                            }
+                        }
+
+                        Text(
                             text = "Warna Profil",
                             style = MaterialTheme.typography.labelLarge,
                             color = InkPurple
@@ -310,9 +354,10 @@ fun ChildProfileDialog(
                                 text = "Simpan",
                                 onClick = {
                                     val clean = newName.trim().ifBlank { "Anak ${profiles.size + 1}" }
-                                    onCreateChild(clean, newKelas, newColor)
+                                    onCreateChild(clean, newKelas, newColor, newSchoolType.id)
                                     showAddForm = false
                                     newName = ""
+                                    newSchoolType = SchoolType.UMUM
                                     onDismiss()
                                 },
                                 fillColor = KomoGreen,

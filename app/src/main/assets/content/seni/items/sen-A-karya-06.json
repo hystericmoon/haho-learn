@@ -1,0 +1,18 @@
+{
+  "id": "sen-A-karya-06",
+  "cp_ref": "046/H/KR/2025:sen-A-menciptakan",
+  "title": "Anyaman Tikar Warna Nusantara",
+  "prompt": "Indonesia terkenal dengan kerajinan tikar anyaman! Isi kotak-kotak panduan dengan dua atau tiga warna yang berselang-seling seperti papan catur.",
+  "audio_text": "Ayo membuat pola anyaman tikar Nusantara! Warnai kotak-kotak secara berselang-seling dengan dua atau tiga warna favoritmu.",
+  "steps": [
+    "Pilih dua warna cerah yang kontras, misalnya hijau dan kuning.",
+    "Gambar garis mendatar di satu kotak, lalu garis tegak di kotak sebelahnya.",
+    "Ulangi pola berselang-seling sampai seluruh bidang tampak seperti anyaman tikar!"
+  ],
+  "guide_type": "grid",
+  "reflection_prompts": [
+    "Warna apa saja yang kamu pilih untuk anyaman tikarmu?",
+    "Apakah mudah mengikuti pola berselang-seling?"
+  ],
+  "reflection_tags": ["Polanya teratur", "Paduan warna bagus", "Sabar mewarnai", "Seperti tikar asli!"]
+}

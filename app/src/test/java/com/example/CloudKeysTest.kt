@@ -1,14 +1,23 @@
 package com.example
 
 import android.content.Context
+import androidx.room.Room
 import androidx.sqlite.db.SupportSQLiteDatabase
 import androidx.sqlite.db.SupportSQLiteOpenHelper
 import androidx.sqlite.db.framework.FrameworkSQLiteOpenHelperFactory
 import androidx.test.core.app.ApplicationProvider
+import com.example.data.CurriculumRepository
+import com.example.data.SchoolType
+import com.example.data.cloud.CloudChildProfileDoc
 import com.example.data.cloud.CloudKeys
+import com.example.data.cloud.CloudKeys.ChildIdentity
 import com.example.data.cloud.CloudKeys.ChildRef
 import com.example.data.cloud.CloudKeys.ImportMode
+import com.example.data.cloud.CloudTopicProgressDoc
+import com.example.data.local.ChildProfileEntity
 import com.example.data.local.HahoDatabase
+import com.example.data.local.TopicProgressEntity
+import kotlinx.coroutines.runBlocking
 import java.util.Random
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
@@ -163,5 +172,110 @@ class CloudKeysTest {
     fun withoutKeys_keepsOrder() {
         val items = listOf("c" to 3L, "a" to 1L, "d" to 4L, "b" to 2L)
         assertEquals(listOf("c", "b"), CloudKeys.withoutKeys(items, setOf(1L, 4L)) { it.second }.map { it.first })
+    }
+
+    @Test
+    fun `planDeduplication collapses same-name same-grade duplicates into smallest cloudKey`() {
+        val groups = CloudKeys.planDeduplication(
+            listOf(
+                ChildIdentity(localId = 1, cloudKey = 876_543L, name = "Aisyah", selectedKelas = 1),
+                ChildIdentity(localId = 2, cloudKey = 412_345L, name = " aisyah ", selectedKelas = 1),
+                ChildIdentity(localId = 3, cloudKey = 500_000L, name = "Zaid", selectedKelas = 3)
+            )
+        )
+        assertEquals(1, groups.size)
+        assertEquals(412_345L, groups.single().winner.cloudKey)
+        assertEquals(listOf(876_543L), groups.single().losers.map { it.cloudKey })
+    }
+
+    @Test
+    fun `planDeduplication never merges distinct siblings or different grades`() {
+        val groups = CloudKeys.planDeduplication(
+            listOf(
+                ChildIdentity(localId = 1, cloudKey = 200_001L, name = "Anak 1", selectedKelas = 1),
+                ChildIdentity(localId = 2, cloudKey = 200_002L, name = "Anak 2", selectedKelas = 1),
+                ChildIdentity(localId = 3, cloudKey = 200_003L, name = "Aisyah", selectedKelas = 1),
+                ChildIdentity(localId = 4, cloudKey = 200_004L, name = "Aisyah", selectedKelas = 4)
+            )
+        )
+        assertTrue(groups.isEmpty())
+    }
+
+    @Test
+    fun `mergeRemoteSnapshot deduplicates two-device duplicate child without losing progress`() {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val db = Room.inMemoryDatabaseBuilder(context, HahoDatabase::class.java)
+            .allowMainThreadQueries().build()
+        val repo = CurriculumRepository(context, db.hahoDao())
+        runBlocking {
+            // Device A (this device) upgraded with cloudKey 876_543 and completed topic 1.
+            val localId = db.hahoDao().upsertChildProfile(
+                ChildProfileEntity(
+                    name = "Aisyah",
+                    selectedKelas = 1,
+                    totalStars = 3,
+                    totalStickers = 1,
+                    cloudKey = 876_543L,
+                    schoolType = SchoolType.SWASTA_ISLAM.id
+                )
+            )
+            db.hahoDao().upsertTopicProgress(
+                TopicProgressEntity(
+                    childId = localId,
+                    topicId = "mat-A-bil-01",
+                    subject = "matematika",
+                    fase = "A",
+                    elementId = "mat-A-bilangan",
+                    bestScore = 10,
+                    totalQuestions = 10,
+                    starsEarned = 3,
+                    completedCount = 1
+                )
+            )
+
+            // Cloud has Device B's copy of Aisyah (cloudKey 412_345) who completed topic 2.
+            val mergeResult = repo.mergeRemoteSnapshot(
+                children = listOf(
+                    CloudChildProfileDoc(
+                        localId = 412_345L,
+                        name = "Aisyah",
+                        selectedKelas = 1L,
+                        totalStars = 6L,
+                        totalStickers = 2L,
+                        arabicEnabled = true
+                    )
+                ),
+                progress = listOf(
+                    CloudTopicProgressDoc(
+                        childId = 412_345L,
+                        topicId = "pan-A-simbol-01",
+                        subject = "pancasila",
+                        fase = "A",
+                        elementId = "pan-A-pancasila",
+                        bestScore = 8L,
+                        totalQuestions = 10L,
+                        starsEarned = 2L,
+                        completedCount = 1L
+                    )
+                ),
+                mastery = emptyList()
+            )
+
+            // Smaller key (412_345) wins deterministically; larger key (876_543) queued for cloud delete.
+            assertEquals(listOf(876_543L), mergeResult.deduplicatedCloudKeys)
+            val remaining = db.hahoDao().getChildProfilesOnce()
+            assertEquals(1, remaining.size)
+            val winner = remaining.single()
+            assertEquals(412_345L, winner.cloudKey)
+            assertEquals(6, winner.totalStars)
+            assertTrue(winner.arabicEnabled)
+            assertEquals(SchoolType.SWASTA_ISLAM.id, winner.schoolType)
+
+            // Both topics' progress were preserved on the single surviving child.
+            val progress = db.hahoDao().getAllTopicProgressOnce().filter { it.childId == winner.id }
+            assertEquals(setOf("mat-A-bil-01", "pan-A-simbol-01"), progress.map { it.topicId }.toSet())
+            assertTrue(876_543L in repo.pendingCloudDeleteKeys())
+        }
+        db.close()
     }
 }

@@ -1,0 +1,336 @@
+[
+  {
+    "id": "ipas-A-02-q1",
+    "skill_id": "ipas-A-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Agar kuman hilang, kita mencuci tangan dengan air mengalir dan ...",
+    "audio_text": "Agar kuman hilang, kita mencuci tangan dengan air mengalir dan apa? Pilih: Sabun, Pasir, Kapur, atau Kertas.",
+    "options": ["Sabun", "Pasir", "Kapur", "Kertas"],
+    "answer": "Sabun",
+    "hint": "Menghasilkan busa wangi yang membersihkan kotoran.",
+    "explanation": "Air mengalir dan sabun membersihkan kuman yang menempel di tangan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-02-q2",
+    "skill_id": "ipas-A-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Kita menyikat gigi secara teratur paling sedikit dua kali sehari, yaitu setelah sarapan dan ...",
+    "audio_text": "Kita menyikat gigi setelah sarapan dan kapan lagi? Pilih: Sebelum tidur malam, Saat sedang bermain bola, Saat berada di kelas, atau Seminggu sekali.",
+    "options": [
+      "Sebelum tidur malam",
+      "Saat sedang bermain bola",
+      "Saat berada di kelas",
+      "Seminggu sekali"
+    ],
+    "answer": "Sebelum tidur malam",
+    "hint": "Agar sisa makanan tidak merusak gigi saat kita tidur.",
+    "explanation": "Menyikat gigi setelah sarapan dan sebelum tidur menjaga gigi kuat dan bebas lubang.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-02-q3",
+    "skill_id": "ipas-A-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Alat yang kita gunakan untuk menjaga kuku tetap pendek dan bersih adalah ...",
+    "audio_text": "Alat yang kita gunakan untuk menjaga kuku tetap pendek dan bersih adalah apa? Pilih: Gunting kuku, Sisir rambut, Sikat sepatu, atau Penggaris.",
+    "options": ["Gunting kuku", "Sisir rambut", "Sikat sepatu", "Penggaris"],
+    "answer": "Gunting kuku",
+    "hint": "Kuku panjang bisa menyimpan kotoran dan kuman.",
+    "explanation": "Memotong kuku memakai gunting kuku (dengan bantuan orang tua) mencegah kuman masuk saat makan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-02-q4",
+    "skill_id": "ipas-A-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Minuman paling sehat yang dibutuhkan tubuh setiap hari saat haus adalah ...",
+    "audio_text": "Minuman paling sehat yang dibutuhkan tubuh setiap hari saat haus adalah apa? Pilih: Air putih bersih, Minuman bersoda, Sirup sangat manis, atau Air keran mentah.",
+    "options": [
+      "Air putih bersih",
+      "Minuman bersoda",
+      "Sirup sangat manis",
+      "Air keran mentah"
+    ],
+    "answer": "Air putih bersih",
+    "hint": "Bening, segar, dan tidak mengandung gula berlebih.",
+    "explanation": "Air putih matang menjaga tubuh tetap segar dan membantu kerja organ tubuh.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-02-q5",
+    "skill_id": "ipas-A-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Untuk membersihkan rambut dan kulit kepala saat mandi, kita memakai ...",
+    "audio_text": "Untuk membersihkan rambut saat mandi, kita memakai apa? Pilih: Sampo, Pasta gigi, Minyak goreng, atau Bedak.",
+    "options": ["Sampo", "Pasta gigi", "Minyak goreng", "Bedak"],
+    "answer": "Sampo",
+    "hint": "Keramas memakai sampo membuat rambut bersih dan wangi.",
+    "explanation": "Sampo membersihkan keringat dan debu di rambut serta kulit kepala.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-02-q6",
+    "skill_id": "ipas-A-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Contoh makanan sehat yang banyak mengandung vitamin untuk tubuh adalah ...",
+    "audio_text": "Contoh makanan sehat yang kaya vitamin adalah apa? Pilih: Sayur bayam dan buah pepaya, Permen warna-warni, Keripik terlalu asin, atau Es krim terus-menerus.",
+    "options": [
+      "Sayur bayam dan buah pepaya",
+      "Permen warna-warni",
+      "Keripik terlalu asin",
+      "Es krim terus-menerus"
+    ],
+    "answer": "Sayur bayam dan buah pepaya",
+    "hint": "Sayuran hijau dan buah segar membuat tubuh kuat.",
+    "explanation": "Sayur dan buah mengandung vitamin serta serat yang membantu tubuh tidak mudah sakit.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-02-q7",
+    "skill_id": "ipas-A-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Agar tubuh kuat dan bugar, kita perlu rutin melakukan ...",
+    "audio_text": "Agar tubuh kuat dan bugar, kita perlu rutin melakukan apa? Pilih: Olahraga ringan dan bermain aktif, Duduk di depan layar seharian, Tidak pernah mandi, atau Makan permen setiap jam.",
+    "options": [
+      "Olahraga ringan dan bermain aktif",
+      "Duduk di depan layar seharian",
+      "Tidak pernah mandi",
+      "Makan permen setiap jam"
+    ],
+    "answer": "Olahraga ringan dan bermain aktif",
+    "hint": "Seperti senam pagi, berjalan kaki, atau bersepeda.",
+    "explanation": "Bergerak aktif dan berolahraga melatih otot serta menjaga jantung sehat.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-02-q8",
+    "skill_id": "ipas-A-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Makan pagi sebelum berangkat ke sekolah disebut ...",
+    "audio_text": "Makan pagi sebelum berangkat ke sekolah disebut apa? Pilih: Sarapan, Makan malam, Jajan sore, atau Puasa.",
+    "options": ["Sarapan", "Makan malam", "Jajan sore", "Puasa"],
+    "answer": "Sarapan",
+    "hint": "Memberi kita tenaga untuk belajar di kelas.",
+    "explanation": "Sarapan pagi memberi tenaga agar kita semangat dan fokus saat belajar.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-02-q9",
+    "skill_id": "ipas-A-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Mengapa buah apel dan jambu harus dicuci dulu sebelum dimakan?",
+    "audio_text": "Mengapa buah apel dan jambu harus dicuci dulu sebelum dimakan? Pilih: Agar debu dan kuman di kulitnya hilang, Agar warnanya luntur, Agar rasanya jadi asin, atau Agar buahnya mengecil.",
+    "options": [
+      "Agar debu dan kuman di kulitnya hilang",
+      "Agar warnanya luntur",
+      "Agar rasanya jadi asin",
+      "Agar buahnya mengecil"
+    ],
+    "answer": "Agar debu dan kuman di kulitnya hilang",
+    "hint": "Kulit buah bisa terkena debu dari kebun atau pasar.",
+    "explanation": "Mencuci buah dengan air bersih mencegah sakit perut akibat kuman dan debu.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-02-q10",
+    "skill_id": "ipas-A-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Nasi, roti, dan kentang berguna bagi tubuh kita sebagai sumber ...",
+    "audio_text": "Nasi, roti, dan kentang berguna bagi tubuh kita sebagai sumber apa? Pilih: Tenaga untuk beraktivitas, Rasa haus, Kantuk, atau Kuman.",
+    "options": [
+      "Tenaga untuk beraktivitas",
+      "Rasa haus",
+      "Kantuk",
+      "Kuman"
+    ],
+    "answer": "Tenaga untuk beraktivitas",
+    "hint": "Makanan pokok memberi kita energi untuk belajar dan bermain.",
+    "explanation": "Nasi, roti, dan kentang mengandung karbohidrat sebagai sumber tenaga.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-02-q11",
+    "skill_id": "ipas-A-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Ikan, telur, tempe, dan tahu sangat baik dimakan anak Kelas 1 karena membantu tubuh ...",
+    "audio_text": "Ikan, telur, tempe, dan tahu sangat baik dimakan karena membantu tubuh apa? Pilih: Tumbuh tinggi dan kuat, Mudah lelah, Cepat mengantuk, atau Menjadi lemah.",
+    "options": [
+      "Tumbuh tinggi dan kuat",
+      "Mudah lelah",
+      "Cepat mengantuk",
+      "Menjadi lemah"
+    ],
+    "answer": "Tumbuh tinggi dan kuat",
+    "hint": "Lauk pauk kaya protein sebagai zat pembangun tubuh.",
+    "explanation": "Ikan, telur, tempe, dan tahu kaya protein yang membantu pertumbuhan anak.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-02-q12",
+    "skill_id": "ipas-A-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Setelah bermain di taman dan berkeringat, kebiasaan baik yang dilakukan di rumah adalah ...",
+    "audio_text": "Setelah bermain di taman dan berkeringat, kebiasaan baik yang dilakukan adalah apa? Pilih: Mandi dan berganti baju bersih, Langsung tidur dengan baju kotor, Tidak mencuci kaki, atau Memakai sepatu di kasur.",
+    "options": [
+      "Mandi dan berganti baju bersih",
+      "Langsung tidur dengan baju kotor",
+      "Tidak mencuci kaki",
+      "Memakai sepatu di kasur"
+    ],
+    "answer": "Mandi dan berganti baju bersih",
+    "hint": "Keringat dan debu yang menempel perlu segera dibersihkan.",
+    "explanation": "Mandi dan mengganti pakaian bersih menjaga kulit tetap sehat dan segar.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-02-q13",
+    "skill_id": "ipas-A-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "match",
+    "prompt": "Pasangkan alat kebersihan dengan bagian tubuh yang dibersihkan!",
+    "audio_text": "Pasangkan alat kebersihan dengan bagian tubuh: Sikat gigi, Sampo, dan Sabun mandi.",
+    "options": [
+      "Sikat gigi=Gigi",
+      "Sampo=Rambut",
+      "Sabun mandi=Kulit tubuh"
+    ],
+    "answer": "Sikat gigi=Gigi|Sampo=Rambut|Sabun mandi=Kulit tubuh",
+    "hint": "Cocokkan masing-masing alat mandi dengan kegunaannya.",
+    "explanation": "Sikat gigi untuk gigi, sampo untuk rambut, dan sabun mandi untuk kulit tubuh.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-02-q14",
+    "skill_id": "ipas-A-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "match",
+    "prompt": "Pasangkan jenis makanan dengan contohnya!",
+    "audio_text": "Pasangkan jenis makanan dengan contohnya: Makanan pokok, Lauk pauk, dan Buah-buahan.",
+    "options": [
+      "Makanan pokok=Nasi dan jagung",
+      "Lauk pauk=Ikan dan tempe",
+      "Buah-buahan=Pisang dan jeruk"
+    ],
+    "answer": "Makanan pokok=Nasi dan jagung|Lauk pauk=Ikan dan tempe|Buah-buahan=Pisang dan jeruk",
+    "hint": "Kelompokkan isi piring makan sehatmu.",
+    "explanation": "Piring sehat berisi makanan pokok, lauk pauk, sayur, dan buah-buahan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-02-q15",
+    "skill_id": "ipas-A-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "order",
+    "prompt": "Urutkan langkah mencuci tangan yang benar!",
+    "audio_text": "Urutkan langkah mencuci tangan: Bilas dengan air bersih lalu keringkan, Basahi tangan dengan air mengalir, Gosok telapak dan sela jari dengan sabun.",
+    "options": [
+      "Bilas dengan air bersih lalu keringkan",
+      "Basahi tangan dengan air mengalir",
+      "Gosok telapak dan sela jari dengan sabun"
+    ],
+    "answer": "Basahi tangan dengan air mengalir,Gosok telapak dan sela jari dengan sabun,Bilas dengan air bersih lalu keringkan",
+    "hint": "Basahi dulu, pakai sabun, lalu bilas sampai bersih.",
+    "explanation": "Cuci tangan yang bersih meliputi membasahi, menggosok dengan sabun, lalu membilas dan mengeringkan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-02-q16",
+    "skill_id": "ipas-A-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "order",
+    "prompt": "Urutkan kebiasaan sehat sejak bangun pagi sampai berangkat sekolah!",
+    "audio_text": "Urutkan kebiasaan sehat pagi hari: Sarapan makanan bergizi, Mandi pagi dan berpakaian rapi, Menyikat gigi setelah sarapan.",
+    "options": [
+      "Sarapan makanan bergizi",
+      "Mandi pagi dan berpakaian rapi",
+      "Menyikat gigi setelah sarapan"
+    ],
+    "answer": "Mandi pagi dan berpakaian rapi,Sarapan makanan bergizi,Menyikat gigi setelah sarapan",
+    "hint": "Mandi dahulu, sarapan, lalu sikat gigi sebelum berangkat.",
+    "explanation": "Mandi, sarapan, dan menyikat gigi membuat kita segar dan siap belajar.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-02-q17",
+    "skill_id": "ipas-A-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Di pinggir jalan ada jajanan yang dibiarkan terbuka dan dihinggapi lalat. Pilihan paling sehat adalah ...",
+    "audio_text": "Ada jajanan terbuka yang dihinggapi lalat. Pilihan paling sehat adalah apa? Pilih: Tidak membelinya dan memilih bekal bersih dari rumah, Langsung memakannya, Meniup lalat lalu memakannya, atau Membeli lebih banyak.",
+    "options": [
+      "Tidak membelinya dan memilih bekal bersih dari rumah",
+      "Langsung memakannya",
+      "Meniup lalat lalu memakannya",
+      "Membeli lebih banyak"
+    ],
+    "answer": "Tidak membelinya dan memilih bekal bersih dari rumah",
+    "hint": "Lalat membawa kuman yang bisa menyebabkan sakit perut.",
+    "explanation": "Makanan yang tertutup rapat atau bekal dari rumah jauh lebih bersih dan aman.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-A-02-q18",
+    "skill_id": "ipas-A-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Saat batuk atau bersin di dekat teman, cara mencegah kuman menyebar adalah ...",
+    "audio_text": "Saat batuk atau bersin di dekat teman, cara mencegah kuman menyebar adalah apa? Pilih: Menutup mulut dengan tisu atau siku bagian dalam, Batuk mengarah ke wajah teman, Tidak menutup mulut sama sekali, atau Berteriak keras.",
+    "options": [
+      "Menutup mulut dengan tisu atau siku bagian dalam",
+      "Batuk mengarah ke wajah teman",
+      "Tidak menutup mulut sama sekali",
+      "Berteriak keras"
+    ],
+    "answer": "Menutup mulut dengan tisu atau siku bagian dalam",
+    "hint": "Tisu bekasnya langsung dibuang ke tempat sampah lalu cuci tangan.",
+    "explanation": "Menutup mulut saat batuk atau bersin melindungi teman agar tidak tertular flu.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-A-02-q19",
+    "skill_id": "ipas-A-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "match",
+    "prompt": "Pasangkan kebiasaan sehat dengan manfaatnya bagi tubuh!",
+    "audio_text": "Pasangkan kebiasaan sehat dengan manfaatnya: Tidur malam cukup, Minum air putih, dan Makan sayur bayam.",
+    "options": [
+      "Tidur malam cukup=Badan segar saat pagi",
+      "Minum air putih=Tidak mudah lemas",
+      "Makan sayur bayam=Tubuh kuat melawan kuman"
+    ],
+    "answer": "Tidur malam cukup=Badan segar saat pagi|Minum air putih=Tidak mudah lemas|Makan sayur bayam=Tubuh kuat melawan kuman",
+    "hint": "Hubungkan istirahat, air putih, dan sayur dengan manfaatnya.",
+    "explanation": "Tidur cukup, minum air putih, dan makan sayur menjaga tubuh tetap bugar setiap hari.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-A-02-q20",
+    "skill_id": "ipas-A-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "order",
+    "prompt": "Urutkan langkah menjaga kebersihan setelah buang air di kamar mandi!",
+    "audio_text": "Urutkan langkah kebersihan setelah buang air: Cuci tangan memakai sabun, Siram toilet hingga bersih, Keringkan tangan dengan handuk bersih.",
+    "options": [
+      "Cuci tangan memakai sabun",
+      "Siram toilet hingga bersih",
+      "Keringkan tangan dengan handuk bersih"
+    ],
+    "answer": "Siram toilet hingga bersih,Cuci tangan memakai sabun,Keringkan tangan dengan handuk bersih",
+    "hint": "Siram dulu, lalu cuci tangan dengan sabun, lalu keringkan.",
+    "explanation": "Menyiram hingga bersih dan mencuci tangan dengan sabun mencegah penyebaran kuman.",
+    "difficulty": 3
+  }
+]

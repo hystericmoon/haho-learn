@@ -26,10 +26,80 @@
           "items_file": "items/eng-A-01.json"
         },
         {
+          "id": "eng-A-03",
+          "title": "My Name & Feelings (Perkenalan & Perasaan)",
+          "kelas": 1,
+          "order": 2,
+          "skills": [
+            {
+              "id": "eng-A-03-s1",
+              "desc": "Memperkenalkan nama dan menyatakan perasaan sederhana dalam bahasa Inggris",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-A-03.json"
+        },
+        {
+          "id": "eng-A-04",
+          "title": "Numbers 1-10 & Counting (Angka 1-10)",
+          "kelas": 1,
+          "order": 3,
+          "skills": [
+            {
+              "id": "eng-A-04-s1",
+              "desc": "Mengenal, menghitung, dan mengurutkan angka satu sampai sepuluh dalam bahasa Inggris",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-A-04.json"
+        },
+        {
+          "id": "eng-A-05",
+          "title": "Colors & Shapes Around Me (Warna & Bentuk)",
+          "kelas": 1,
+          "order": 4,
+          "skills": [
+            {
+              "id": "eng-A-05-s1",
+              "desc": "Menyebutkan warna dan bentuk bangun sederhana di sekitar dalam bahasa Inggris",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-A-05.json"
+        },
+        {
+          "id": "eng-A-06",
+          "title": "My School Bag & Classroom (Tas & Kelas)",
+          "kelas": 1,
+          "order": 5,
+          "skills": [
+            {
+              "id": "eng-A-06-s1",
+              "desc": "Mengenal nama benda di tas sekolah dan ruang kelas dalam bahasa Inggris",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-A-06.json"
+        },
+        {
+          "id": "eng-A-07",
+          "title": "Fruits & My Family (Buah & Keluargaku)",
+          "kelas": 1,
+          "order": 6,
+          "skills": [
+            {
+              "id": "eng-A-07-s1",
+              "desc": "Mengenal nama buah, minuman sederhana, dan anggota keluarga inti dalam bahasa Inggris",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-A-07.json"
+        },
+        {
           "id": "eng-A-02",
           "title": "My Family & Classroom Objects",
           "kelas": 2,
-          "order": 2,
+          "order": 7,
           "skills": [
             {
               "id": "eng-A-02-s1",

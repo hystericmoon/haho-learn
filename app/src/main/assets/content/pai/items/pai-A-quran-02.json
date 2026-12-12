@@ -1,0 +1,327 @@
+[
+  {
+    "id": "pai-A-quran-02-q1",
+    "skill_id": "pai-A-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "mcq",
+    "prompt": "Surah pembuka yang berada pada urutan pertama dalam Al-Qur'an adalah ...",
+    "audio_text": "Surah pembuka yang berada pada urutan pertama dalam Al-Qur'an adalah apa? Pilih: Al-Fatihah, Al-Ikhlas, Al-Falaq, atau An-Nas.",
+    "options": ["Al-Fatihah", "Al-Ikhlas", "Al-Falaq", "An-Nas"],
+    "answer": "Al-Fatihah",
+    "hint": "Kata Al-Fatihah artinya pembukaan.",
+    "explanation": "Surah Al-Fatihah adalah surah pertama dan pembuka dalam Al-Qur'an.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-quran-02-q2",
+    "skill_id": "pai-A-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "mcq",
+    "prompt": "Jumlah ayat dalam Surah Al-Fatihah ada ...",
+    "audio_text": "Jumlah ayat dalam Surah Al-Fatihah ada berapa? Pilih: Tujuh ayat, Empat ayat, Lima ayat, atau Tiga ayat.",
+    "options": ["Tujuh ayat", "Empat ayat", "Lima ayat", "Tiga ayat"],
+    "answer": "Tujuh ayat",
+    "hint": "Surah ini wajib dibaca pada setiap rakaat salat.",
+    "explanation": "Surah Al-Fatihah terdiri atas tujuh ayat.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-quran-02-q3",
+    "skill_id": "pai-A-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "mcq",
+    "prompt": "Arti nama Surah Al-Fatihah adalah ...",
+    "audio_text": "Arti nama Surah Al-Fatihah adalah apa? Pilih: Pembukaan, Waktu subuh, Pertolongan, atau Manusia.",
+    "options": ["Pembukaan", "Waktu subuh", "Pertolongan", "Manusia"],
+    "answer": "Pembukaan",
+    "hint": "Surah ini membuka mushaf Al-Qur'an.",
+    "explanation": "Al-Fatihah artinya pembukaan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-quran-02-q4",
+    "skill_id": "pai-A-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "mcq",
+    "prompt": "Surah Al-Fatihah wajib kita baca pada setiap rakaat saat ...",
+    "audio_text": "Surah Al-Fatihah wajib kita baca pada setiap rakaat saat apa? Pilih: Salat, Bermain, Tidur, atau Berlari.",
+    "options": ["Salat", "Bermain", "Tidur", "Berlari"],
+    "answer": "Salat",
+    "hint": "Salat tidak sah tanpa membaca Al-Fatihah.",
+    "explanation": "Membaca Surah Al-Fatihah adalah salah satu rukun dalam setiap rakaat salat.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-quran-02-q5",
+    "skill_id": "pai-A-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "mcq",
+    "prompt": "Jumlah ayat dalam Surah Al-Ikhlas ada ...",
+    "audio_text": "Jumlah ayat dalam Surah Al-Ikhlas ada berapa? Pilih: Empat ayat, Tujuh ayat, Enam ayat, atau Delapan ayat.",
+    "options": ["Empat ayat", "Tujuh ayat", "Enam ayat", "Delapan ayat"],
+    "answer": "Empat ayat",
+    "hint": "Dimulai dari Qul huwallahu ahad.",
+    "explanation": "Surah Al-Ikhlas terdiri atas empat ayat yang singkat dan mulia.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-quran-02-q6",
+    "skill_id": "pai-A-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "mcq",
+    "prompt": "Ayat pertama Surah Al-Ikhlas berbunyi Qul huwallahu ahad. Artinya adalah Katakanlah, Dialah Allah ...",
+    "audio_text": "Ayat pertama Surah Al-Ikhlas artinya Katakanlah, Dialah Allah Yang apa? Pilih: Maha Esa, Maha Besar, Maha Mendengar, atau Maha Melihat.",
+    "options": ["Maha Esa", "Maha Besar", "Maha Mendengar", "Maha Melihat"],
+    "answer": "Maha Esa",
+    "hint": "Ahad artinya satu atau Maha Esa.",
+    "explanation": "Surah Al-Ikhlas menegaskan bahwa Allah itu Maha Esa dan tidak ada sekutu bagi-Nya.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-quran-02-q7",
+    "skill_id": "pai-A-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "mcq",
+    "prompt": "Dalam Surah Al-Fatihah, kita memohon kepada Allah agar ditunjukkan ...",
+    "audio_text": "Dalam Surah Al-Fatihah, kita memohon kepada Allah agar ditunjukkan apa? Pilih: Jalan yang lurus, Mainan yang mahal, Jalan yang gelap, atau Permainan baru.",
+    "options": [
+      "Jalan yang lurus",
+      "Mainan yang mahal",
+      "Jalan yang gelap",
+      "Permainan baru"
+    ],
+    "answer": "Jalan yang lurus",
+    "hint": "Ingat ayat Ihdinash shirathal mustaqim.",
+    "explanation": "Setiap salat kita berdoa memohon petunjuk ke jalan yang lurus kepada Allah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-quran-02-q8",
+    "skill_id": "pai-A-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "mcq",
+    "prompt": "Saat ada orang membaca Al-Qur'an di dekat kita, adab yang benar adalah ...",
+    "audio_text": "Saat ada orang membaca Al-Qur'an di dekat kita, adab yang benar adalah apa? Pilih: Diam dan mendengarkan dengan tenang, Berteriak sambil berlari, Mengobrol keras, atau Bermain tepuk tangan.",
+    "options": [
+      "Diam dan mendengarkan dengan tenang",
+      "Berteriak sambil berlari",
+      "Mengobrol keras",
+      "Bermain tepuk tangan"
+    ],
+    "answer": "Diam dan mendengarkan dengan tenang",
+    "hint": "Allah memerintahkan kita mendengarkan bacaan Al-Qur'an dengan tenang.",
+    "explanation": "Diam dan menyimak bacaan Al-Qur'an adalah bentuk penghormatan kepada firman Allah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-quran-02-q9",
+    "skill_id": "pai-A-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "mcq",
+    "prompt": "Ayat Alhamdulillahi rabbil 'alamin dalam Al-Fatihah mengajarkan bahwa segala puji hanya bagi ...",
+    "audio_text": "Ayat Alhamdulillahi rabbil alamin mengajarkan bahwa segala puji hanya bagi siapa? Pilih: Allah Tuhan seluruh alam, Bintang di langit, Gunung yang tinggi, atau Matahari.",
+    "options": [
+      "Allah Tuhan seluruh alam",
+      "Bintang di langit",
+      "Gunung yang tinggi",
+      "Matahari"
+    ],
+    "answer": "Allah Tuhan seluruh alam",
+    "hint": "Rabbil 'alamin berarti Tuhan semesta alam.",
+    "explanation": "Segala puji hanya milik Allah, Tuhan yang menciptakan dan memelihara seluruh alam.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-quran-02-q10",
+    "skill_id": "pai-A-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "mcq",
+    "prompt": "Dalam Surah Al-Fatihah ayat Iyyaka na'budu wa iyyaka nasta'in, hanya kepada siapa kita beribadah dan memohon pertolongan?",
+    "audio_text": "Dalam Surah Al-Fatihah, hanya kepada siapa kita beribadah dan memohon pertolongan? Pilih: Hanya kepada Allah semata, Kepada benda keramat, Kepada pohon besar, atau Kepada bintang.",
+    "options": [
+      "Hanya kepada Allah semata",
+      "Kepada benda keramat",
+      "Kepada pohon besar",
+      "Kepada bintang"
+    ],
+    "answer": "Hanya kepada Allah semata",
+    "hint": "Inilah inti tauhid dalam Islam.",
+    "explanation": "Kita hanya beribadah dan memohon pertolongan kepada Allah semata.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-quran-02-q11",
+    "skill_id": "pai-A-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "mcq",
+    "prompt": "Ayat Allahush shamad dalam Surah Al-Ikhlas berarti Allah tempat ...",
+    "audio_text": "Ayat Allahush shamad dalam Surah Al-Ikhlas berarti Allah tempat apa? Pilih: Bergantung segala sesuatu, Bermain anak-anak, Menyimpan mainan, atau Beristirahat.",
+    "options": [
+      "Bergantung segala sesuatu",
+      "Bermain anak-anak",
+      "Menyimpan mainan",
+      "Beristirahat"
+    ],
+    "answer": "Bergantung segala sesuatu",
+    "hint": "Semua makhluk membutuhkan Allah, sedangkan Allah tidak membutuhkan siapa pun.",
+    "explanation": "Ash-Shamad berarti Allah adalah tempat bergantung dan meminta bagi seluruh makhluk.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-quran-02-q12",
+    "skill_id": "pai-A-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "mcq",
+    "prompt": "Setelah selesai membaca mushaf Al-Qur'an, tempat yang baik untuk menyimpannya adalah ...",
+    "audio_text": "Setelah selesai membaca mushaf Al-Qur'an, tempat yang baik untuk menyimpannya adalah di mana? Pilih: Rak yang bersih dan tinggi, Lantai dekat sepatu, Bawah tumpukan mainan, atau Luar rumah.",
+    "options": [
+      "Rak yang bersih dan tinggi",
+      "Lantai dekat sepatu",
+      "Bawah tumpukan mainan",
+      "Luar rumah"
+    ],
+    "answer": "Rak yang bersih dan tinggi",
+    "hint": "Kita memuliakan mushaf Al-Qur'an.",
+    "explanation": "Menyimpan mushaf di tempat bersih dan tinggi menunjukkan adab memuliakan Al-Qur'an.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-quran-02-q13",
+    "skill_id": "pai-A-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "match",
+    "prompt": "Pasangkan nama surah dengan jumlah ayatnya!",
+    "audio_text": "Pasangkan nama surah dengan jumlah ayatnya: Al-Fatihah, Al-Ikhlas, dan Al-Kautsar.",
+    "options": [
+      "Al-Fatihah=7 ayat",
+      "Al-Ikhlas=4 ayat",
+      "Al-Kautsar=3 ayat"
+    ],
+    "answer": "Al-Fatihah=7 ayat|Al-Ikhlas=4 ayat|Al-Kautsar=3 ayat",
+    "hint": "Al-Fatihah paling panjang di antara ketiganya, Al-Kautsar paling pendek.",
+    "explanation": "Al-Fatihah 7 ayat, Al-Ikhlas 4 ayat, dan Al-Kautsar 3 ayat.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-quran-02-q14",
+    "skill_id": "pai-A-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "match",
+    "prompt": "Pasangkan lafaz ayat Al-Fatihah dengan artinya yang sederhana!",
+    "audio_text": "Pasangkan lafaz ayat Al-Fatihah dengan artinya: Alhamdulillah, Ar-Rahman, dan Shirathal mustaqim.",
+    "options": [
+      "Alhamdulillah=Segala puji bagi Allah",
+      "Ar-Rahman=Maha Pengasih",
+      "Shirathal mustaqim=Jalan yang lurus"
+    ],
+    "answer": "Alhamdulillah=Segala puji bagi Allah|Ar-Rahman=Maha Pengasih|Shirathal mustaqim=Jalan yang lurus",
+    "hint": "Cocokkan kata pujian, kasih sayang, dan jalan lurus.",
+    "explanation": "Alhamdulillah segala puji bagi Allah, Ar-Rahman Maha Pengasih, dan shirathal mustaqim jalan yang lurus.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-quran-02-q15",
+    "skill_id": "pai-A-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "order",
+    "prompt": "Urutkan tiga ayat pertama Surah Al-Ikhlas!",
+    "audio_text": "Urutkan tiga ayat pertama Surah Al-Ikhlas: Lam yalid wa lam yulad, Qul huwallahu ahad, Allahush shamad.",
+    "options": [
+      "Lam yalid wa lam yulad",
+      "Qul huwallahu ahad",
+      "Allahush shamad"
+    ],
+    "answer": "Qul huwallahu ahad,Allahush shamad,Lam yalid wa lam yulad",
+    "hint": "Mulai dari Qul huwallahu ahad.",
+    "explanation": "Urutannya adalah Qul huwallahu ahad, Allahush shamad, lalu Lam yalid wa lam yulad.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-quran-02-q16",
+    "skill_id": "pai-A-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "order",
+    "prompt": "Urutkan ayat awal Surah Al-Fatihah dari ayat kesatu sampai ketiga!",
+    "audio_text": "Urutkan ayat awal Surah Al-Fatihah: Ar-Rahmanir rahim, Bismillahirrahmanirrahim, Alhamdulillahi rabbil alamin.",
+    "options": [
+      "Ar-Rahmanir rahim",
+      "Bismillahirrahmanirrahim",
+      "Alhamdulillahi rabbil alamin"
+    ],
+    "answer": "Bismillahirrahmanirrahim,Alhamdulillahi rabbil alamin,Ar-Rahmanir rahim",
+    "hint": "Diawali Basmalah, lalu pujian Alhamdulillah, lalu Ar-Rahmanir rahim.",
+    "explanation": "Urutan ayat awalnya adalah Basmalah, Alhamdulillahi rabbil alamin, dan Ar-Rahmanir rahim.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-quran-02-q17",
+    "skill_id": "pai-A-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "mcq",
+    "prompt": "Pelajaran utama yang kita ambil dari Surah Al-Ikhlas adalah ...",
+    "audio_text": "Pelajaran utama yang kita ambil dari Surah Al-Ikhlas adalah apa? Pilih: Meyakini Allah Maha Esa dan hanya menyembah-Nya, Menyombongkan diri, Malas belajar, atau Suka marah.",
+    "options": [
+      "Meyakini Allah Maha Esa dan hanya menyembah-Nya",
+      "Menyombongkan diri",
+      "Malas belajar",
+      "Suka marah"
+    ],
+    "answer": "Meyakini Allah Maha Esa dan hanya menyembah-Nya",
+    "hint": "Surah Al-Ikhlas memurnikan ketauhidan kepada Allah.",
+    "explanation": "Surah Al-Ikhlas mengajarkan tauhid murni: Allah Maha Esa, tidak beranak dan tidak diperanakkan, serta tidak ada yang setara dengan-Nya.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-A-quran-02-q18",
+    "skill_id": "pai-A-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "mcq",
+    "prompt": "Ayat ketiga Surah Al-Ikhlas, Lam yalid wa lam yulad, berarti Allah ...",
+    "audio_text": "Ayat ketiga Surah Al-Ikhlas, Lam yalid wa lam yulad, berarti Allah bagaimana? Pilih: Tidak beranak dan tidak pula diperanakkan, Sama seperti makhluk, Membutuhkan bantuan manusia, atau Tidur pada malam hari.",
+    "options": [
+      "Tidak beranak dan tidak pula diperanakkan",
+      "Sama seperti makhluk",
+      "Membutuhkan bantuan manusia",
+      "Tidur pada malam hari"
+    ],
+    "answer": "Tidak beranak dan tidak pula diperanakkan",
+    "hint": "Allah Mahasuci dari sifat-sifat makhluk.",
+    "explanation": "Allah tidak beranak dan tidak diperanakkan, serta tidak ada satu pun yang setara dengan-Nya.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-A-quran-02-q19",
+    "skill_id": "pai-A-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "match",
+    "prompt": "Pasangkan isi kandungan dengan nama surahnya!",
+    "audio_text": "Pasangkan isi kandungan dengan nama surahnya: Memohon jalan yang lurus, Menegaskan Allah Maha Esa, dan Dibaca setiap rakaat salat.",
+    "options": [
+      "Memohon jalan yang lurus=Al-Fatihah",
+      "Menegaskan Allah Maha Esa=Al-Ikhlas",
+      "Dibaca setiap rakaat salat=Wajib Al-Fatihah"
+    ],
+    "answer": "Memohon jalan yang lurus=Al-Fatihah|Menegaskan Allah Maha Esa=Al-Ikhlas|Dibaca setiap rakaat salat=Wajib Al-Fatihah",
+    "hint": "Bedakan pesan utama Al-Fatihah dan Al-Ikhlas.",
+    "explanation": "Al-Fatihah wajib dalam salat dan berisi doa memohon petunjuk; Al-Ikhlas menegaskan keesaan Allah.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-A-quran-02-q20",
+    "skill_id": "pai-A-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "order",
+    "prompt": "Urutkan seluruh ayat Surah Al-Ikhlas dari ayat kesatu sampai keempat!",
+    "audio_text": "Urutkan seluruh ayat Surah Al-Ikhlas: Wa lam yakul lahu kufuwan ahad, Allahush shamad, Qul huwallahu ahad, Lam yalid wa lam yulad.",
+    "options": [
+      "Wa lam yakul lahu kufuwan ahad",
+      "Allahush shamad",
+      "Qul huwallahu ahad",
+      "Lam yalid wa lam yulad"
+    ],
+    "answer": "Qul huwallahu ahad,Allahush shamad,Lam yalid wa lam yulad,Wa lam yakul lahu kufuwan ahad",
+    "hint": "Ingat bacaan Surah Al-Ikhlas yang sering kamu hafalkan.",
+    "explanation": "Itulah urutan lengkap empat ayat Surah Al-Ikhlas.",
+    "difficulty": 3
+  }
+]

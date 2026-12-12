@@ -1,0 +1,101 @@
+{
+  "id": "pan-A-uud-02",
+  "cp_ref": "046/H/KR/2025:pan-A-uud",
+  "title": "Patuh Aturan Bersama Keluarga",
+  "closing_message": "Hebat! Mematuhi aturan di rumah membuat keluarga merasa tenang, aman, dan saling menyayangi.",
+  "steps": [
+    {
+      "id": "pan-A-uud-02-s1",
+      "scene": "home",
+      "characters": ["Siti", "Ibu"],
+      "story": "Sore sudah tiba. Siti sedang asyik menyusun balok warna-warni di ruang keluarga. Ibu mengingatkan bahwa waktu bermain sudah selesai dan saatnya mandi sore.",
+      "audio_text": "Sore sudah tiba. Siti sedang asyik menyusun balok di ruang keluarga. Ibu mengingatkan waktu bermain sudah selesai dan saatnya mandi sore. Apa yang akan kamu lakukan?",
+      "question": "Jika kamu menjadi Siti, apa yang kamu pilih?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Merapikan balok ke kotaknya lalu segera pergi mandi",
+          "outcome": "Ruang keluarga kembali rapi dan Siti merasa segar setelah mandi sore. Ibu tersenyum bangga!",
+          "value_note": "Mematuhi waktu bermain dan merapikan mainan sendiri menunjukkan sikap disiplin dan bertanggung jawab.",
+          "sila": "Aturan Disiplin di Rumah"
+        },
+        {
+          "id": "b",
+          "label": "Meminta waktu dua menit dengan sopan untuk menaruh balok terakhir, lalu merapikannya",
+          "outcome": "Ibu mengizinkan dengan senang hati. Dua menit kemudian, Siti menepati janjinya dan segera mandi.",
+          "value_note": "Berbicara sopan dan menepati janji melatih kita menghormati orang tua sekaligus menaati kesepakatan.",
+          "sila": "Kesepakatan & Tanggung Jawab"
+        },
+        {
+          "id": "c",
+          "label": "Terus bermain dan membiarkan balok berserakan di lantai",
+          "outcome": "Siti jadi mandi terlalu malam dan ayah hampir menginjak balok yang tertinggal di lantai.",
+          "value_note": "Aturan waktu dan kerapian dibuat demi kebaikan kita sendiri. Besok kita bisa mencoba merapikan tepat waktu!",
+          "sila": "Refleksi Aturan Keselamatan Rumah"
+        }
+      ]
+    },
+    {
+      "id": "pan-A-uud-02-s2",
+      "scene": "home",
+      "characters": ["Bima", "Ayah"],
+      "story": "Teman Bima memanggil dari depan pagar untuk mengajak bermain sepeda di taman dekat rumah. Ayah sedang duduk di ruang tamu.",
+      "audio_text": "Teman Bima mengajak bermain sepeda di taman dekat rumah. Ayah sedang duduk di ruang tamu. Apa yang sebaiknya Bima lakukan?",
+      "question": "Apa yang sebaiknya kamu lakukan sebelum keluar rumah?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Menghampiri ayah, meminta izin, dan memberi tahu akan pulang sebelum magrib",
+          "outcome": "Ayah mengizinkan Bima bermain dengan tenang dan mengingatkan untuk berhati-hati di jalan.",
+          "value_note": "Meminta izin kepada orang tua membuat mereka tahu keberadaan kita dan menjaga keselamatan kita.",
+          "sila": "Aturan Izin di Keluarga"
+        },
+        {
+          "id": "b",
+          "label": "Menyelesaikan tugas merapikan sepatu dulu, lalu pamit kepada ayah",
+          "outcome": "Ayah sangat senang melihat Bima ingat tugasnya sebelum bermain. Bima pun bermain dengan hati lega.",
+          "value_note": "Menyelesaikan kewajiban sebelum bermain adalah kebiasaan anak hebat dan tertib.",
+          "sila": "Tanggung Jawab di Rumah"
+        },
+        {
+          "id": "c",
+          "label": "Langsung naik sepeda dan pergi tanpa memberi tahu ayah",
+          "outcome": "Ayah mencari Bima ke seluruh rumah dengan cemas sebelum akhirnya bertemu di taman.",
+          "value_note": "Orang tua menyayangi kita, jadi mereka khawatir jika kita pergi tanpa pamit. Selalu izin dahulu ya!",
+          "sila": "Refleksi Sopan Santun Keluarga"
+        }
+      ]
+    },
+    {
+      "id": "pan-A-uud-02-s3",
+      "scene": "home",
+      "characters": ["Lala", "Adik"],
+      "story": "Malam sudah pukul 20.00. Aturan di rumah Lala adalah menyiapkan buku sekolah dan menyikat gigi sebelum tidur, tetapi Lala masih ingin menggambar.",
+      "audio_text": "Malam sudah pukul delapan. Aturan di rumah Lala adalah menyiapkan buku dan menyikat gigi sebelum tidur, tetapi Lala masih ingin menggambar. Apa pilihanmu?",
+      "question": "Bagaimana sikap Lala yang paling bijak?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Menyimpan kertas gambar untuk dilanjutkan besok, lalu menyikat gigi dan tidur",
+          "outcome": "Besok pagi Lala bangun segar tanpa mengantuk dan siap berangkat ke sekolah dengan ceria.",
+          "value_note": "Tidur tepat waktu menjaga kesehatan tubuh dan membuat kita siap belajar esok hari.",
+          "sila": "Aturan Tidur & Kesehatan"
+        },
+        {
+          "id": "b",
+          "label": "Menyiapkan tas sekolah dulu bersama ibu, lalu berdoa sebelum tidur",
+          "outcome": "Semua buku sudah lengkap di dalam tas. Pagi hari di rumah jadi tenang tanpa terburu-buru.",
+          "value_note": "Menyiapkan perlengkapan malam sebelumnya melatih kemandirian sejak Kelas 1.",
+          "sila": "Kemandirian & Tertib Waktu"
+        },
+        {
+          "id": "c",
+          "label": "Menggambar terus sampai larut malam tanpa menyikat gigi",
+          "outcome": "Paginya Lala bangun kesiangan, sangat mengantuk di kelas, dan lupa membawa pensil.",
+          "value_note": "Tubuh anak butuh istirahat cukup setiap malam. Kita selalu bisa melanjutkan gambar besok sore!",
+          "sila": "Refleksi Disiplin Diri"
+        }
+      ]
+    }
+  ]
+}

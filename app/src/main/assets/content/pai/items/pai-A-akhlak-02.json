@@ -1,0 +1,327 @@
+[
+  {
+    "id": "pai-A-akhlak-02-q1",
+    "skill_id": "pai-A-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Sesuai tuntunan Nabi Muhammad saw., saat makan dan minum kita menggunakan tangan ...",
+    "audio_text": "Sesuai tuntunan Nabi Muhammad, saat makan dan minum kita menggunakan tangan mana? Pilih: Tangan kanan, Tangan kiri, Kedua tangan bersamaan, atau Bebas saja.",
+    "options": [
+      "Tangan kanan",
+      "Tangan kiri",
+      "Kedua tangan bersamaan",
+      "Bebas saja"
+    ],
+    "answer": "Tangan kanan",
+    "hint": "Nabi saw. mengajarkan anak kecil makan memakai tangan kanan.",
+    "explanation": "Makan dan minum dengan tangan kanan adalah adab yang diajarkan Rasulullah saw.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-akhlak-02-q2",
+    "skill_id": "pai-A-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Sebelum mulai makan, ucapan pendek yang diajarkan Nabi Muhammad saw. adalah ...",
+    "audio_text": "Sebelum mulai makan, ucapan pendek yang diajarkan Nabi Muhammad adalah apa? Pilih: Bismillah, Selamat tidur, Sampai jumpa, atau Hore.",
+    "options": ["Bismillah", "Selamat tidur", "Sampai jumpa", "Hore"],
+    "answer": "Bismillah",
+    "hint": "Menyebut nama Allah agar makanan menjadi berkah.",
+    "explanation": "Nabi saw. bersabda: Sebutlah nama Allah (Bismillah), makanlah dengan tangan kananmu, dan ambillah yang terdekat.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-akhlak-02-q3",
+    "skill_id": "pai-A-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Posisi tubuh yang baik saat makan dan minum adalah ...",
+    "audio_text": "Posisi tubuh yang baik saat makan dan minum adalah bagaimana? Pilih: Duduk dengan tenang, Berlari di halaman, Melompat-lompat, atau Tiduran di lantai.",
+    "options": [
+      "Duduk dengan tenang",
+      "Berlari di halaman",
+      "Melompat-lompat",
+      "Tiduran di lantai"
+    ],
+    "answer": "Duduk dengan tenang",
+    "hint": "Duduk saat makan dan minum lebih sopan dan menyehatkan.",
+    "explanation": "Kita membiasakan duduk tenang saat makan dan minum agar tidak tersedak dan sesuai sunah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-akhlak-02-q4",
+    "skill_id": "pai-A-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Setelah selesai makan dan minum, kita memuji Allah dengan mengucapkan ...",
+    "audio_text": "Setelah selesai makan dan minum, kita memuji Allah dengan mengucapkan apa? Pilih: Alhamdulillah, Permisi, Maaf, atau Halo.",
+    "options": ["Alhamdulillah", "Permisi", "Maaf", "Halo"],
+    "answer": "Alhamdulillah",
+    "hint": "Artinya segala puji bagi Allah yang telah memberi kita makanan.",
+    "explanation": "Mengucapkan Alhamdulillah setelah makan adalah tanda syukur yang dicintai Allah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-akhlak-02-q5",
+    "skill_id": "pai-A-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Saat bertemu saudara muslim atau masuk ke rumah, salam yang baik adalah ...",
+    "audio_text": "Saat bertemu saudara muslim atau masuk ke rumah, salam yang baik adalah apa? Pilih: Assalamu'alaikum, Hai sana, Cepat buka, atau Diam saja.",
+    "options": ["Assalamu'alaikum", "Hai sana", "Cepat buka", "Diam saja"],
+    "answer": "Assalamu'alaikum",
+    "hint": "Salam ini berisi doa keselamatan untuk orang yang kita sapa.",
+    "explanation": "Assalamu'alaikum artinya semoga keselamatan tercurah atas kalian.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-akhlak-02-q6",
+    "skill_id": "pai-A-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Jika seseorang mengucapkan Assalamu'alaikum kepada kita, jawabannya adalah ...",
+    "audio_text": "Jika seseorang mengucapkan Assalamu'alaikum kepada kita, jawabannya adalah apa? Pilih: Wa'alaikumussalam, Sama-sama, Baiklah, atau Tidak apa-apa.",
+    "options": ["Wa'alaikumussalam", "Sama-sama", "Baiklah", "Tidak apa-apa"],
+    "answer": "Wa'alaikumussalam",
+    "hint": "Kita membalas doa keselamatan dengan doa keselamatan pula.",
+    "explanation": "Menjawab salam dengan Wa'alaikumussalam warahmatullah adalah kewajiban sesama muslim.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-akhlak-02-q7",
+    "skill_id": "pai-A-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Saat makan bersama dari satu nampan, kita mengambil makanan yang ...",
+    "audio_text": "Saat makan bersama dari satu nampan, kita mengambil makanan yang mana? Pilih: Paling dekat dengan kita, Paling jauh di seberang, Di piring teman, atau Semua sekaligus.",
+    "options": [
+      "Paling dekat dengan kita",
+      "Paling jauh di seberang",
+      "Di piring teman",
+      "Semua sekaligus"
+    ],
+    "answer": "Paling dekat dengan kita",
+    "hint": "Jangan mengacak-acak makanan di depan orang lain.",
+    "explanation": "Nabi saw. mengajarkan mengambil makanan yang terdekat dari kita agar tetap rapi dan sopan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-akhlak-02-q8",
+    "skill_id": "pai-A-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Ketika makanan yang dimasak ibu belum kamu sukai, sikap yang diajarkan Nabi saw. adalah ...",
+    "audio_text": "Ketika makanan yang dimasak ibu belum kamu sukai, sikap yang diajarkan Nabi adalah apa? Pilih: Tidak mencela makanan tersebut, Mengatakan makanannya tidak enak, Membuangnya ke lantai, atau Marah di meja makan.",
+    "options": [
+      "Tidak mencela makanan tersebut",
+      "Mengatakan makanannya tidak enak",
+      "Membuangnya ke lantai",
+      "Marah di meja makan"
+    ],
+    "answer": "Tidak mencela makanan tersebut",
+    "hint": "Rasulullah saw. tidak pernah sekali pun mencela makanan.",
+    "explanation": "Jika menyukai makanan kita memakannya, jika tidak kita meninggalkannya dengan sopan tanpa mencelanya.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-akhlak-02-q9",
+    "skill_id": "pai-A-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Saat minum air dari gelas, adab yang diajarkan sunah adalah ...",
+    "audio_text": "Saat minum air dari gelas, adab yang diajarkan sunah adalah apa? Pilih: Tidak bernapas atau meniup di dalam gelas, Meniup air keras-keras ke gelas, Minum sambil berlari, atau Menumpahkan sisanya.",
+    "options": [
+      "Tidak bernapas atau meniup di dalam gelas",
+      "Meniup air keras-keras ke gelas",
+      "Minum sambil berlari",
+      "Menumpahkan sisanya"
+    ],
+    "answer": "Tidak bernapas atau meniup di dalam gelas",
+    "hint": "Jika minuman panas, tunggu sebentar hingga hangat.",
+    "explanation": "Nabi saw. melarang bernapas atau meniup di dalam wadah minuman agar tetap bersih dan sehat.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-akhlak-02-q10",
+    "skill_id": "pai-A-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Jika kamu lupa membaca Bismillah di awal makan lalu teringat di tengah makan, ucapkan ...",
+    "audio_text": "Jika kamu lupa membaca Bismillah di awal makan lalu teringat di tengah makan, ucapkan apa? Pilih: Bismillahi awwalahu wa akhirahu, Diam saja, Berhenti makan, atau Ucapkan sampai jumpa.",
+    "options": [
+      "Bismillahi awwalahu wa akhirahu",
+      "Diam saja",
+      "Berhenti makan",
+      "Ucapkan sampai jumpa"
+    ],
+    "answer": "Bismillahi awwalahu wa akhirahu",
+    "hint": "Artinya dengan menyebut nama Allah pada awal dan akhirnya.",
+    "explanation": "Rasulullah saw. mengajarkan membaca Bismillahi awwalahu wa akhirahu saat lupa membaca Basmalah di awal makan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-akhlak-02-q11",
+    "skill_id": "pai-A-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Saat mengambil nasi dan lauk ke piring sendiri, sebaiknya kita mengambil ...",
+    "audio_text": "Saat mengambil nasi dan lauk ke piring sendiri, sebaiknya kita mengambil seberapa banyak? Pilih: Secukupnya agar habis dan tidak mubazir, Sebanyak-banyaknya lalu dibuang, Setengah panci, atau Tidak usah makan.",
+    "options": [
+      "Secukupnya agar habis dan tidak mubazir",
+      "Sebanyak-banyaknya lalu dibuang",
+      "Setengah panci",
+      "Tidak usah makan"
+    ],
+    "answer": "Secukupnya agar habis dan tidak mubazir",
+    "hint": "Islam melarang membuang-buang makanan.",
+    "explanation": "Mengambil makanan secukupnya menghindarkan kita dari sikap mubazir dan menghargai rezeki Allah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-akhlak-02-q12",
+    "skill_id": "pai-A-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Ketika diberi bantuan atau hadiah oleh teman, ucapan terima kasih yang baik dalam Islam adalah ...",
+    "audio_text": "Ketika diberi bantuan atau hadiah oleh teman, ucapan terima kasih yang baik dalam Islam adalah apa? Pilih: Jazakallahu khairan, Tidak perlu, Pergi saja, atau Biasa saja.",
+    "options": [
+      "Jazakallahu khairan",
+      "Tidak perlu",
+      "Pergi saja",
+      "Biasa saja"
+    ],
+    "answer": "Jazakallahu khairan",
+    "hint": "Artinya semoga Allah membalasmu dengan kebaikan.",
+    "explanation": "Mendoakan kebaikan dengan Jazakallahu khairan (atau Jazakillahu khairan untuk perempuan) adalah pujian terbaik saat berterima kasih.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-akhlak-02-q13",
+    "skill_id": "pai-A-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "match",
+    "prompt": "Pasangkan keadaan dengan ucapan baik yang tepat!",
+    "audio_text": "Pasangkan keadaan dengan ucapan baik: Sebelum makan, Selesai makan, dan Bertemu teman muslim.",
+    "options": [
+      "Sebelum makan=Bismillah",
+      "Selesai makan=Alhamdulillah",
+      "Bertemu teman muslim=Assalamu'alaikum"
+    ],
+    "answer": "Sebelum makan=Bismillah|Selesai makan=Alhamdulillah|Bertemu teman muslim=Assalamu'alaikum",
+    "hint": "Cocokkan tiga ucapan baik sehari-hari.",
+    "explanation": "Bismillah sebelum makan, Alhamdulillah setelah makan, dan Assalamu'alaikum saat bertemu.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-akhlak-02-q14",
+    "skill_id": "pai-A-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "match",
+    "prompt": "Pasangkan adab makan dengan manfaatnya!",
+    "audio_text": "Pasangkan adab makan dengan manfaatnya: Mencuci tangan, Duduk tenang, dan Mengambil secukupnya.",
+    "options": [
+      "Mencuci tangan=Terhindar dari kuman",
+      "Duduk tenang=Tidak mudah tersedak",
+      "Mengambil secukupnya=Tidak membuang makanan"
+    ],
+    "answer": "Mencuci tangan=Terhindar dari kuman|Duduk tenang=Tidak mudah tersedak|Mengambil secukupnya=Tidak membuang makanan",
+    "hint": "Setiap adab Islam membawa kebaikan bagi tubuh dan hati kita.",
+    "explanation": "Adab makan menjaga kebersihan, kesehatan, dan rasa syukur kita.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-akhlak-02-q15",
+    "skill_id": "pai-A-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "order",
+    "prompt": "Urutkan adab makan sesuai tuntunan Rasulullah saw.!",
+    "audio_text": "Urutkan adab makan sesuai tuntunan Rasulullah: Makan dengan tangan kanan, Mencuci tangan lalu baca Bismillah, Mengucap Alhamdulillah setelah selesai.",
+    "options": [
+      "Makan dengan tangan kanan",
+      "Mencuci tangan lalu baca Bismillah",
+      "Mengucap Alhamdulillah setelah selesai"
+    ],
+    "answer": "Mencuci tangan lalu baca Bismillah,Makan dengan tangan kanan,Mengucap Alhamdulillah setelah selesai",
+    "hint": "Mulai sebelum makan, saat makan, dan setelah selesai makan.",
+    "explanation": "Cuci tangan dan baca Bismillah, makan dengan tangan kanan, lalu tutup dengan Alhamdulillah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-akhlak-02-q16",
+    "skill_id": "pai-A-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "order",
+    "prompt": "Urutkan adab bertamu ke rumah kerabat!",
+    "audio_text": "Urutkan adab bertamu ke rumah kerabat: Masuk setelah diizinkan tuan rumah, Mengetuk pintu dengan lembut, Mengucap Assalamu'alaikum.",
+    "options": [
+      "Masuk setelah diizinkan tuan rumah",
+      "Mengetuk pintu dengan lembut",
+      "Mengucap Assalamu'alaikum"
+    ],
+    "answer": "Mengetuk pintu dengan lembut,Mengucap Assalamu'alaikum,Masuk setelah diizinkan tuan rumah",
+    "hint": "Ketuk pintu pelan, ucapkan salam, lalu tunggu izin masuk.",
+    "explanation": "Adab bertamu yang sopan: ketuk lembut, ucapkan salam, dan masuk setelah diizinkan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-akhlak-02-q17",
+    "skill_id": "pai-A-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Mengapa Islam menganjurkan kita menyebarkan salam kepada sesama muslim?",
+    "audio_text": "Mengapa Islam menganjurkan kita menyebarkan salam kepada sesama muslim? Pilih: Agar tumbuh rasa saling mencintai dan rukun, Agar orang lain takut, Agar kita dipuji hebat, atau Agar suara kita keras.",
+    "options": [
+      "Agar tumbuh rasa saling mencintai dan rukun",
+      "Agar orang lain takut",
+      "Agar kita dipuji hebat",
+      "Agar suara kita keras"
+    ],
+    "answer": "Agar tumbuh rasa saling mencintai dan rukun",
+    "hint": "Nabi saw. bersabda: sebarkanlah salam di antara kalian, niscaya kalian saling mencintai.",
+    "explanation": "Menyebarkan salam menumbuhkan kasih sayang dan kerukunan antar sesama.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-A-akhlak-02-q18",
+    "skill_id": "pai-A-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Ketika bersin, adab seorang muslim adalah menutup mulut lalu mengucapkan ...",
+    "audio_text": "Ketika bersin, adab seorang muslim adalah menutup mulut lalu mengucapkan apa? Pilih: Alhamdulillah, Astagfirullah, Subhanallah, atau Permisi saja.",
+    "options": ["Alhamdulillah", "Astagfirullah", "Subhanallah", "Permisi saja"],
+    "answer": "Alhamdulillah",
+    "hint": "Lalu orang yang mendengarnya mendoakan Yarhamukallah.",
+    "explanation": "Orang yang bersin mengucapkan Alhamdulillah, dan yang mendengar membalas Yarhamukallah.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-A-akhlak-02-q19",
+    "skill_id": "pai-A-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "match",
+    "prompt": "Pasangkan ucapan sunah saat bersin dengan yang mengucapkannya!",
+    "audio_text": "Pasangkan ucapan sunah saat bersin: Orang yang bersin, Orang yang mendengar, dan Balasan orang yang bersin.",
+    "options": [
+      "Orang yang bersin=Alhamdulillah",
+      "Orang yang mendengar=Yarhamukallah",
+      "Balasan orang yang bersin=Yahdikumullah"
+    ],
+    "answer": "Orang yang bersin=Alhamdulillah|Orang yang mendengar=Yarhamukallah|Balasan orang yang bersin=Yahdikumullah",
+    "hint": "Alhamdulillah, lalu Yarhamukallah, lalu Yahdikumullah.",
+    "explanation": "Inilah doa indah saling mendoakan kebaikan ketika bersin sesuai sunah Nabi saw.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-A-akhlak-02-q20",
+    "skill_id": "pai-A-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "order",
+    "prompt": "Urutkan percakapan sunah saat temanmu bersin!",
+    "audio_text": "Urutkan percakapan sunah saat teman bersin: Yarhamukallah, Yahdikumullah, Alhamdulillah.",
+    "options": ["Yarhamukallah", "Yahdikumullah", "Alhamdulillah"],
+    "answer": "Alhamdulillah,Yarhamukallah,Yahdikumullah",
+    "hint": "Mulai dari ucapan orang yang bersin.",
+    "explanation": "Urutannya adalah Alhamdulillah, dijawab Yarhamukallah, lalu dibalas Yahdikumullah.",
+    "difficulty": 3
+  }
+]

@@ -1,9 +1,9 @@
 {
-  "latest_version_code": 8,
-  "latest_version_name": "1.6",
-  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.6/haho-learn-v1.6.apk",
+  "latest_version_code": 9,
+  "latest_version_name": "1.7",
+  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.7/haho-learn-v1.7.apk",
   "store_url": "https://github.com/hystericmoon/haho-learn/releases/latest",
-  "release_notes": "Pembaruan v1.6: tampilan baru seluruh layar yang lebih segar, ringan, dan cepat (huruf Sour Gummy dan Quicksand, warna ceria, ilustrasi pemandangan tanpa gambar makhluk hidup, serta Area Orang Tua yang lebih rapi).",
+  "release_notes": "Pembaruan v1.7: materi lengkap satu bulan untuk Kelas 1 (Pancasila, PAI, Bahasa Inggris, Seni Rupa, dan Sains Dini), pilihan Jenis Sekolah (SD Umum atau SD Swasta/Islam) di Area Orang Tua, serta perbaikan profil anak ganda saat dipakai di dua perangkat.",
   "content_version": 1,
   "content_files": []
 }

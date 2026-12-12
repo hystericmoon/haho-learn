@@ -1,0 +1,101 @@
+{
+  "id": "pan-A-nkri-01",
+  "cp_ref": "046/H/KR/2025:pan-A-nkri",
+  "title": "Kerja Sama Menjaga Rumah dan Sekolah",
+  "closing_message": "Masyaallah! Bekerja sama membersihkan rumah dan sekolah membuat lingkungan kita asri, sehat, dan terasa ringan dikerjakan bersama.",
+  "steps": [
+    {
+      "id": "pan-A-nkri-01-s1",
+      "scene": "classroom",
+      "characters": ["Fajar", "Sari", "Yusuf"],
+      "story": "Bel pulang sekolah berbunyi. Hari ini adalah jadwal piket kelompok Fajar, Sari, dan Yusuf. Ada kertas sobekan di lantai dan papan tulis perlu dihapus.",
+      "audio_text": "Bel pulang sekolah berbunyi. Hari ini jadwal piket kelompok Fajar, Sari, dan Yusuf. Lantai ada sobekan kertas dan papan tulis perlu dihapus. Apa yang akan kamu lakukan?",
+      "question": "Jika kamu bagian dari regu piket, apa pilihanmu?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Membagi tugas bersama: ada yang menyapu, merapikan meja, dan menghapus papan",
+          "outcome": "Dalam lima menit saja, kelas sudah bersih dan rapi! Semua teman bisa pulang tepat waktu bersama-sama.",
+          "value_note": "Kerja sama membuat pekerjaan berat terasa ringan dan cepat selesai.",
+          "sila": "Gotong Royong di Sekolah"
+        },
+        {
+          "id": "b",
+          "label": "Membantu teman yang memegang pengki lalu membuang sampah ke tempat sampah luar",
+          "outcome": "Sari berterima kasih karena tidak perlu bekerja sendirian. Lantai kelas pun bersih mengilap.",
+          "value_note": "Saling membantu menumbuhkan rasa kekompakan dan kepedulian terhadap kebersihan kelas.",
+          "sila": "Kerja Sama & Peduli Lingkungan"
+        },
+        {
+          "id": "c",
+          "label": "Langsung pulang duluan supaya tidak capek menyapu",
+          "outcome": "Sari dan Yusuf harus membersihkan kelas lebih lama sendirian dan merasa sedih.",
+          "value_note": "Menjaga kelas adalah tugas kita bersama. Jika semua ikut membantu, piket jadi seru dan cepat!",
+          "sila": "Refleksi Tanggung Jawab Bersama"
+        }
+      ]
+    },
+    {
+      "id": "pan-A-nkri-01-s2",
+      "scene": "yard",
+      "characters": ["Hana", "Tono", "Ibu Guru"],
+      "story": "Di kebun sekolah, daun-daun kering berguguran dan beberapa pot bunga mulai kering tanahnya. Ibu Guru mengajak murid Kelas 1 merawat taman sekolah.",
+      "audio_text": "Di kebun sekolah, daun kering berguguran dan pot bunga mulai kering. Ibu Guru mengajak murid Kelas 1 merawat taman sekolah. Apa sikap yang kamu pilih?",
+      "question": "Bagaimana cara kamu ikut menjaga kebun sekolah?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Menyiram pot bunga secukupnya sambil memungut daun kering bersama teman",
+          "outcome": "Tanaman bunga kembali segar dan taman sekolah terlihat bersih serta nyaman untuk belajar.",
+          "value_note": "Merawat tanaman menjaga lingkungan sekolah kita tetap hijau dan asri.",
+          "sila": "Peduli Lingkungan Sekolah"
+        },
+        {
+          "id": "b",
+          "label": "Mengajak teman bergantian mengambil air dengan gayung kecil agar tidak tumpah",
+          "outcome": "Semua anak kebagian tugas dengan tertib dan air tidak terbuang sia-sia.",
+          "value_note": "Menghemat air dan bekerja bergantian menunjukkan sikap tertib dan cinta lingkungan.",
+          "sila": "Kerja Sama & Hemat Air"
+        },
+        {
+          "id": "c",
+          "label": "Memetik bunga dari pot lalu membuang daunnya ke selokan",
+          "outcome": "Pot bunga jadi rusak dan selokan tersumbat daun. Ibu Guru menasihati agar tidak mengulanginya.",
+          "value_note": "Bunga lebih indah jika tetap tumbuh di pot, dan sampah daun dibuang ke tempat kompos atau tempat sampah.",
+          "sila": "Refleksi Merawat Alam"
+        }
+      ]
+    },
+    {
+      "id": "pan-A-nkri-01-s3",
+      "scene": "home",
+      "characters": ["Zaid", "Kakak", "Ayah", "Ibu"],
+      "story": "Minggu pagi, keluarga Zaid dan tetangga di sekitar rumah mengadakan kerja bakti membersihkan halaman depan dan teras rumah.",
+      "audio_text": "Minggu pagi, keluarga Zaid dan tetangga mengadakan kerja bakti membersihkan halaman depan. Apa yang bisa Zaid lakukan untuk ikut membantu?",
+      "question": "Tugas apa yang bisa kamu bantu saat kerja bakti di rumah?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Menyapu teras, mengelap kursi, dan membantu membawakan minuman untuk ayah dan ibu",
+          "outcome": "Ayah dan ibu senang sekali dibantu Zaid. Halaman rumah jadi bersih dan sejuk dipandang!",
+          "value_note": "Anak Kelas 1 juga bisa berkontribusi menjaga kebersihan lingkungan sesuai kemampuannya.",
+          "sila": "Kerja Bakti di Lingkungan Rumah"
+        },
+        {
+          "id": "b",
+          "label": "Mengumpulkan ranting kecil ke kantong sampah dan menyapa tetangga dengan ramah",
+          "outcome": "Tetangga memuji Zaid yang rajin dan santun. Suasana kampung terasa akrab dan rukun.",
+          "value_note": "Bekerja sama dengan tetangga mempererat persatuan di lingkungan tempat tinggal kita.",
+          "sila": "Persatuan di Lingkungan Sekitar"
+        },
+        {
+          "id": "c",
+          "label": "Hanya menonton dari jendela sambil bermain sendiri di dalam rumah",
+          "outcome": "Ayah dan kakak bekerja sendiri sampai lelah, sedangkan Zaid melewatkan keseruan kerja bakti bersama.",
+          "value_note": "Membantu walau hal kecil sangat berarti bagi keluarga. Kerja bersama membuat semua lebih ceria!",
+          "sila": "Refleksi Kebersamaan Keluarga"
+        }
+      ]
+    }
+  ]
+}

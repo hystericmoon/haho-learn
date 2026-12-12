@@ -32,6 +32,20 @@ data class NusantaraSticker(
     val album: String
 )
 
+enum class SchoolType(
+    val id: String,
+    val label: String,
+    val subtitle: String
+) {
+    UMUM("umum", "SD Umum", "Kurikulum Merdeka standar"),
+    SWASTA_ISLAM("swasta_islam", "SD Swasta / Islam", "Tambah Sains Dini & Bahasa Arab");
+
+    companion object {
+        fun fromId(id: String?): SchoolType =
+            entries.firstOrNull { it.id == id } ?: UMUM
+    }
+}
+
 enum class SubjectKey(
     val id: String,
     val label: String,
@@ -49,16 +63,33 @@ enum class SubjectKey(
     PAI("pai", "PAI", requiresParentApproval = true),
     BARAB("barab", "Bahasa Arab", requiresChildOptIn = true);
 
-    fun isAvailableIn(fase: String, paiApproved: Boolean, arabicEnabled: Boolean = false): Boolean {
-        if (fase.uppercase() !in supportedFases) return false
+    fun displayLabelFor(fase: String): String =
+        if (this == IPAS && fase.equals("A", ignoreCase = true)) "Sains Dini" else label
+
+    fun isAvailableIn(
+        fase: String,
+        paiApproved: Boolean,
+        arabicEnabled: Boolean = false,
+        schoolType: String = SchoolType.UMUM.id
+    ): Boolean {
+        val normFase = fase.uppercase()
+        if (this == IPAS && normFase == "A") {
+            return SchoolType.fromId(schoolType) == SchoolType.SWASTA_ISLAM
+        }
+        if (normFase !in supportedFases) return false
         if (requiresParentApproval && !paiApproved) return false
         if (requiresChildOptIn && !arabicEnabled) return false
         return true
     }
 
     companion object {
-        fun availableFor(fase: String, paiApproved: Boolean, arabicEnabled: Boolean = false): List<SubjectKey> =
-            entries.filter { it.isAvailableIn(fase, paiApproved, arabicEnabled) }
+        fun availableFor(
+            fase: String,
+            paiApproved: Boolean,
+            arabicEnabled: Boolean = false,
+            schoolType: String = SchoolType.UMUM.id
+        ): List<SubjectKey> =
+            entries.filter { it.isAvailableIn(fase, paiApproved, arabicEnabled, schoolType) }
     }
 }
 
@@ -206,15 +237,15 @@ class CurriculumRepository(
     suspend fun loadAllCurriculaForFase(
         fase: String,
         includePai: Boolean = false,
-        includeArabic: Boolean = false
+        includeArabic: Boolean = false,
+        schoolType: String = SchoolType.UMUM.id
     ): Map<SubjectKey, FaseCurriculum> {
         val result = linkedMapOf<SubjectKey, FaseCurriculum>()
         for (subject in SubjectKey.entries) {
-            if (fase.uppercase() !in subject.supportedFases) continue
-            if (subject.requiresParentApproval && !includePai) continue
-            if (subject.requiresChildOptIn && !includeArabic) continue
+            if (!subject.isAvailableIn(fase, includePai, includeArabic, schoolType)) continue
+            val isOptional = subject.requiresChildOptIn || (subject == SubjectKey.IPAS && fase.equals("A", ignoreCase = true))
             // Optional subjects: a missing or broken content folder must not break the others.
-            if (subject.requiresChildOptIn) {
+            if (isOptional) {
                 val loaded = try {
                     loadCurriculum(subject.id, fase)
                 } catch (e: kotlinx.coroutines.CancellationException) {
@@ -342,17 +373,21 @@ class CurriculumRepository(
     suspend fun createChildProfile(
         name: String,
         kelas: Int,
-        avatarColor: String = "sky"
+        avatarColor: String = "sky",
+        schoolType: String = SchoolType.UMUM.id
     ): Long {
         val cleanName = name.trim().ifBlank { "Anak Baru" }.take(24)
         val safeKelas = kelas.coerceIn(1, 6)
+        val resolvedType = SchoolType.fromId(schoolType)
         val takenKeys = dao.getChildProfilesOnce().map { it.cloudKey }.toSet()
         val newId = dao.upsertChildProfile(
             ChildProfileEntity(
                 cloudKey = CloudKeys.generate(takenKeys),
                 name = cleanName,
                 selectedKelas = safeKelas,
-                avatarColor = avatarColor
+                avatarColor = avatarColor,
+                arabicEnabled = resolvedType == SchoolType.SWASTA_ISLAM,
+                schoolType = resolvedType.id
             )
         )
         switchActiveChild(newId)
@@ -375,6 +410,19 @@ class CurriculumRepository(
     suspend fun setArabicEnabled(childId: Long, enabled: Boolean) {
         val existing = dao.getChildProfileOnce(childId) ?: return
         if (existing.arabicEnabled != enabled) dao.upsertChildProfile(existing.copy(arabicEnabled = enabled))
+    }
+
+    suspend fun setSchoolType(childId: Long, schoolType: SchoolType) {
+        val existing = dao.getChildProfileOnce(childId) ?: return
+        val nextArabic = schoolType == SchoolType.SWASTA_ISLAM
+        if (existing.schoolType != schoolType.id || existing.arabicEnabled != nextArabic) {
+            dao.upsertChildProfile(
+                existing.copy(
+                    schoolType = schoolType.id,
+                    arabicEnabled = nextArabic
+                )
+            )
+        }
     }
 
     suspend fun updateChildProfile(
@@ -703,21 +751,30 @@ class CurriculumRepository(
         }
     }
 
-    class RemoteMergeResult(val keyToLocalId: Map<Long, Long>, val importedLegacy: Boolean)
+    class RemoteMergeResult(
+        val keyToLocalId: Map<Long, Long>,
+        val importedLegacy: Boolean,
+        val deduplicatedCloudKeys: List<Long> = emptyList()
+    )
 
-    /** A device with no children, or only the untouched default "Anak 1" and no progress. */
+    /**
+     * A device with no children, or only the untouched default "Anak 1" with zero progress/stars
+     * (even if the user tapped a grade on first launch before Google Sign-In completed).
+     */
     private suspend fun isLocalBlank(children: List<ChildProfileEntity>): Boolean {
         if (children.isEmpty()) return true
         val only = children.singleOrNull() ?: return false
-        val untouched = only.name == "Anak 1" && only.selectedKelas == 0 &&
+        val untouched = only.name == "Anak 1" &&
             only.totalStars == 0 && only.totalStickers == 0
         return untouched && dao.getAllTopicProgressOnce().isEmpty() &&
             dao.getAllSkillMasteryOnce().isEmpty()
     }
 
     /**
-     * Merges one consistent cloud snapshot. Children are matched by cloudKey only; progress and
-     * mastery follow the same key mapping, so different keys never end up in one local child.
+     * Merges one consistent cloud snapshot. Children are matched by cloudKey first, progress and
+     * mastery follow the same key mapping, and then any duplicate children created across two
+     * devices (same name + grade, different cloudKeys) are losslessly merged into the smallest
+     * cloudKey so every device converges to one canonical child.
      */
     suspend fun mergeRemoteSnapshot(
         children: List<CloudChildProfileDoc>,
@@ -728,7 +785,119 @@ class CurriculumRepository(
         val result = mergeRemoteChildren(CloudKeys.withoutKeys(children, removed) { it.localId })
         mergeRemoteProgress(CloudKeys.withoutKeys(progress, removed) { it.childId }, result.keyToLocalId)
         mergeRemoteMastery(CloudKeys.withoutKeys(mastery, removed) { it.childId }, result.keyToLocalId)
-        return result
+        val dedupedKeys = deduplicateLocalChildren()
+        return RemoteMergeResult(
+            keyToLocalId = result.keyToLocalId,
+            importedLegacy = result.importedLegacy,
+            deduplicatedCloudKeys = dedupedKeys
+        )
+    }
+
+    /**
+     * Losslessly collapses duplicate local child rows (same normalized name + grade) into the
+     * child with the smallest cloudKey, merging all progress, mastery, stars, stickers, and
+     * portfolio entries. Marks losing cloudKeys as pending cloud delete so remote snapshots never
+     * resurrect the duplicate.
+     */
+    suspend fun deduplicateLocalChildren(): List<Long> {
+        val all = dao.getChildProfilesOnce()
+        val groups = CloudKeys.planDeduplication(
+            all.map { CloudKeys.ChildIdentity(it.id, it.cloudKey, it.name, it.selectedKelas) }
+        )
+        if (groups.isEmpty()) return emptyList()
+
+        val deletedCloudKeys = mutableListOf<Long>()
+        val allProgress = dao.getAllTopicProgressOnce().groupBy { it.childId }
+        val allMastery = dao.getAllSkillMasteryOnce().groupBy { it.childId }
+
+        for (group in groups) {
+            val winnerEntity = dao.getChildProfileOnce(group.winner.localId) ?: continue
+            if (isChildSyncBlocked(winnerEntity.id)) continue
+            var updatedWinner = winnerEntity
+            var mergedAny = false
+
+            for (loserRef in group.losers) {
+                val loserEntity = dao.getChildProfileOnce(loserRef.localId) ?: continue
+                if (isChildSyncBlocked(loserEntity.id)) continue
+
+                // 1. Merge topic progress losslessly into winner
+                for (lp in allProgress[loserEntity.id].orEmpty()) {
+                    val wp = dao.getTopicProgressOnce(updatedWinner.id, lp.topicId)
+                    val mergedProgress = if (wp == null) {
+                        lp.copy(childId = updatedWinner.id)
+                    } else {
+                        wp.copy(
+                            bestScore = maxOf(wp.bestScore, lp.bestScore),
+                            totalQuestions = maxOf(wp.totalQuestions, lp.totalQuestions),
+                            starsEarned = maxOf(wp.starsEarned, lp.starsEarned),
+                            completedCount = maxOf(wp.completedCount, lp.completedCount),
+                            stickerTitle = wp.stickerTitle ?: lp.stickerTitle,
+                            lastPlayedAt = maxOf(wp.lastPlayedAt, lp.lastPlayedAt)
+                        )
+                    }
+                    if (mergedProgress != wp) dao.upsertTopicProgress(mergedProgress)
+                }
+
+                // 2. Merge skill mastery losslessly into winner
+                for (lm in allMastery[loserEntity.id].orEmpty()) {
+                    val wm = dao.getSkillMasteryOnce(updatedWinner.id, lm.skillId)
+                    val mergedMastery = if (wm == null) {
+                        lm.copy(childId = updatedWinner.id)
+                    } else {
+                        wm.copy(
+                            totalAttempts = maxOf(wm.totalAttempts, lm.totalAttempts),
+                            correctAttempts = maxOf(wm.correctAttempts, lm.correctAttempts),
+                            masteryPercent = maxOf(wm.masteryPercent, lm.masteryPercent),
+                            lastPracticedAt = maxOf(wm.lastPracticedAt, lm.lastPracticedAt),
+                            reviewBox = maxOf(wm.reviewBox, lm.reviewBox),
+                            nextReviewAt = maxOf(wm.nextReviewAt, lm.nextReviewAt)
+                        )
+                    }
+                    if (mergedMastery != wm) dao.upsertSkillMastery(mergedMastery)
+                }
+
+                // 3. Reassign Seni Rupa portfolio entries to winner
+                dao.reassignPortfolio(fromChildId = loserEntity.id, toChildId = updatedWinner.id)
+
+                // 4. Merge profile metadata (keep non-zero grade, max stars/stickers, preserve opt-ins)
+                val mergedSchoolType = if (
+                    SchoolType.fromId(updatedWinner.schoolType) == SchoolType.SWASTA_ISLAM ||
+                    SchoolType.fromId(loserEntity.schoolType) == SchoolType.SWASTA_ISLAM
+                ) {
+                    SchoolType.SWASTA_ISLAM.id
+                } else {
+                    SchoolType.UMUM.id
+                }
+                updatedWinner = updatedWinner.copy(
+                    selectedKelas = if (updatedWinner.selectedKelas in 1..6) {
+                        updatedWinner.selectedKelas
+                    } else {
+                        loserEntity.selectedKelas
+                    },
+                    totalStars = maxOf(updatedWinner.totalStars, loserEntity.totalStars),
+                    totalStickers = maxOf(updatedWinner.totalStickers, loserEntity.totalStickers),
+                    arabicEnabled = updatedWinner.arabicEnabled || loserEntity.arabicEnabled,
+                    schoolType = mergedSchoolType
+                )
+
+                // 5. Mark losing cloudKey pending delete BEFORE deleting local row
+                setCloudDeletePending(loserEntity.cloudKey, true)
+                dao.deleteChildProgress(loserEntity.id)
+                dao.deleteChildMastery(loserEntity.id)
+                dao.deleteChildProfile(loserEntity.id)
+                deletedCloudKeys += loserEntity.cloudKey
+                mergedAny = true
+            }
+
+            if (mergedAny && updatedWinner != winnerEntity) {
+                dao.upsertChildProfile(updatedWinner)
+            }
+        }
+
+        if (deletedCloudKeys.isNotEmpty()) {
+            fixHouseholdActiveChild()
+        }
+        return deletedCloudKeys
     }
 
     suspend fun mergeRemoteChildren(remoteChildren: List<CloudChildProfileDoc>): RemoteMergeResult {
@@ -751,6 +920,7 @@ class CurriculumRepository(
             val remoteKelas = remote.selectedKelas.toInt().coerceIn(0, 6)
             val remoteStars = remote.totalStars.toInt().coerceAtLeast(0)
             val remoteStickers = remote.totalStickers.toInt().coerceAtLeast(0)
+            val remoteSchoolType = SchoolType.fromId(remote.schoolType).id
             val merged = if (existing == null) {
                 ChildProfileEntity(
                     cloudKey = newKey ?: remoteKey,
@@ -759,7 +929,8 @@ class CurriculumRepository(
                     avatarColor = remote.avatarColor.ifBlank { "mint" },
                     totalStars = remoteStars,
                     totalStickers = remoteStickers,
-                    arabicEnabled = remote.arabicEnabled
+                    arabicEnabled = remote.arabicEnabled,
+                    schoolType = remoteSchoolType
                 )
             } else {
                 existing.copy(
@@ -768,7 +939,8 @@ class CurriculumRepository(
                     avatarColor = remote.avatarColor.ifBlank { existing.avatarColor },
                     totalStars = maxOf(existing.totalStars, remoteStars),
                     totalStickers = maxOf(existing.totalStickers, remoteStickers),
-                    arabicEnabled = remote.arabicEnabled
+                    arabicEnabled = remote.arabicEnabled,
+                    schoolType = remoteSchoolType
                 )
             }
             if (merged != existing) {

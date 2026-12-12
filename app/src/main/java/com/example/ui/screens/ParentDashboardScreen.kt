@@ -46,6 +46,7 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import com.example.data.SchoolType
 import com.example.data.SubjectKey
 import com.example.data.cloud.CloudSyncStatus
 import com.example.data.model.CanvasStroke
@@ -85,10 +86,11 @@ fun ParentDashboardScreen(
     onChangePin: () -> Unit,
     onChangeGrade: () -> Unit,
     onSwitchChild: (Long) -> Unit,
-    onCreateChild: (String, Int, String) -> Unit,
+    onCreateChild: (String, Int, String, String) -> Unit,
     onDeleteChild: (Long) -> Unit,
     onTogglePaiApproved: (Boolean) -> Unit,
     onToggleArabic: (Boolean) -> Unit = {},
+    onSelectSchoolType: (SchoolType) -> Unit = {},
     onToggleAutoUpdate: (Boolean) -> Unit,
     onSaveUpdateManifestUrl: (String) -> Unit,
     onCheckUpdatesNow: () -> Unit,
@@ -177,8 +179,8 @@ fun ParentDashboardScreen(
         practicedSkills.map { it.masteryPercent }.average().toInt()
     } else 0
 
-    val availableSubjects = remember(homeState.activeFase, homeState.paiParentApproved, homeState.arabicEnabled) {
-        SubjectKey.availableFor(homeState.activeFase, homeState.paiParentApproved, homeState.arabicEnabled)
+    val availableSubjects = remember(homeState.activeFase, homeState.paiParentApproved, homeState.arabicEnabled, homeState.schoolType) {
+        SubjectKey.availableFor(homeState.activeFase, homeState.paiParentApproved, homeState.arabicEnabled, homeState.schoolType)
     }
 
     BoxWithConstraints(
@@ -356,8 +358,10 @@ fun ParentDashboardScreen(
                             onTogglePaiApproved = onTogglePaiApproved,
                             onLaunchTopic = onLaunchUpcomingTopic,
                             arabicEnabled = homeState.arabicEnabled,
+                            schoolType = homeState.schoolType,
                             childName = homeState.activeChildName,
-                            onToggleArabic = onToggleArabic
+                            onToggleArabic = onToggleArabic,
+                            onSelectSchoolType = onSelectSchoolType
                         )
                         VoiceSettingsCard(
                             useGeminiTts = homeState.useGeminiTts,
@@ -453,9 +457,11 @@ fun ParentDashboardScreen(
                                 decodeStrokes = decodeStrokes,
                                 onTogglePaiApproved = onTogglePaiApproved,
                                 onLaunchTopic = onLaunchUpcomingTopic,
-                            arabicEnabled = homeState.arabicEnabled,
-                            childName = homeState.activeChildName,
-                            onToggleArabic = onToggleArabic
+                                arabicEnabled = homeState.arabicEnabled,
+                                schoolType = homeState.schoolType,
+                                childName = homeState.activeChildName,
+                                onToggleArabic = onToggleArabic,
+                                onSelectSchoolType = onSelectSchoolType
                             )
                         }
 

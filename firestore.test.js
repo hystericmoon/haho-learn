@@ -142,6 +142,14 @@ test("Owner can sync child profiles, topic progress, and skill mastery matching 
     childRef.update({
       totalStars: 15,
       totalStickers: 5,
+      arabicEnabled: true,
+      schoolType: "swasta_islam",
+      updatedAt: updated,
+    })
+  );
+  await assertFails(
+    childRef.update({
+      schoolType: "invalid_track",
       updatedAt: updated,
     })
   );

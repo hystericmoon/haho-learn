@@ -1,0 +1,312 @@
+[
+  {
+    "id": "ipas-A-03-q1",
+    "skill_id": "ipas-A-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Manakah di bawah ini yang termasuk makhluk hidup?",
+    "audio_text": "Manakah di bawah ini yang termasuk makhluk hidup? Pilih: Pohon mangga, Batu sungai, Meja kayu, atau Pensil warna.",
+    "options": ["Pohon mangga", "Batu sungai", "Meja kayu", "Pensil warna"],
+    "answer": "Pohon mangga",
+    "hint": "Makhluk hidup dapat tumbuh makin besar dan butuh air.",
+    "explanation": "Pohon mangga adalah tumbuhan yang merupakan makhluk hidup karena dapat tumbuh dan membutuhkan air.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-03-q2",
+    "skill_id": "ipas-A-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Manakah di bawah ini yang termasuk benda tak hidup?",
+    "audio_text": "Manakah di bawah ini yang termasuk benda tak hidup? Pilih: Kursi plastik, Ikan mas, Bunga mawar, atau Burung pipit.",
+    "options": ["Kursi plastik", "Ikan mas", "Bunga mawar", "Burung pipit"],
+    "answer": "Kursi plastik",
+    "hint": "Benda tak hidup tidak bernapas dan tidak tumbuh besar.",
+    "explanation": "Kursi plastik adalah benda tak hidup buatan manusia.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-03-q3",
+    "skill_id": "ipas-A-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Salah satu ciri makhluk hidup adalah membutuhkan ... untuk bertahan hidup.",
+    "audio_text": "Salah satu ciri makhluk hidup adalah membutuhkan apa untuk bertahan hidup? Pilih: Air dan makanan, Tas sekolah, Sepatu roda, atau Payung.",
+    "options": ["Air dan makanan", "Tas sekolah", "Sepatu roda", "Payung"],
+    "answer": "Air dan makanan",
+    "hint": "Manusia, hewan, dan tumbuhan sama-sama membutuhkannya.",
+    "explanation": "Semua makhluk hidup memerlukan air dan nutrisi atau makanan agar tetap hidup.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-03-q4",
+    "skill_id": "ipas-A-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Biji kacang hijau yang ditanam dan disiram akan tumbuh menjadi kecambah lalu tanaman tinggi. Hal ini menunjukkan makhluk hidup dapat ...",
+    "audio_text": "Biji kacang hijau yang disiram makin lama makin tinggi. Ini menunjukkan makhluk hidup dapat apa? Pilih: Tumbuh, Membeku, Padam, atau Pecah.",
+    "options": ["Tumbuh", "Membeku", "Padam", "Pecah"],
+    "answer": "Tumbuh",
+    "hint": "Dari kecil menjadi besar dan tinggi.",
+    "explanation": "Tumbuh dari kecil menjadi besar adalah ciri utama makhluk hidup.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-03-q5",
+    "skill_id": "ipas-A-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Bagian tumbuhan yang biasanya berada di dalam tanah untuk menyerap air adalah ...",
+    "audio_text": "Bagian tumbuhan yang berada di dalam tanah untuk menyerap air adalah apa? Pilih: Akar, Daun, Bunga, atau Buah.",
+    "options": ["Akar", "Daun", "Bunga", "Buah"],
+    "answer": "Akar",
+    "hint": "Juga menguatkan pohon agar tidak mudah tumbang.",
+    "explanation": "Akar menyerap air dari tanah dan menopang tumbuhan berdiri kokoh.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-03-q6",
+    "skill_id": "ipas-A-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Bagian tumbuhan yang umumnya berwarna hijau dan menangkap cahaya matahari adalah ...",
+    "audio_text": "Bagian tumbuhan yang berwarna hijau dan menangkap cahaya matahari adalah apa? Pilih: Daun, Akar, Biji, atau Tanah.",
+    "options": ["Daun", "Akar", "Biji", "Tanah"],
+    "answer": "Daun",
+    "hint": "Tumbuh di ranting-ranting pohon.",
+    "explanation": "Daun hijau membantu tumbuhan membuat makanannya dengan cahaya matahari.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-03-q7",
+    "skill_id": "ipas-A-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Selain air, tumbuhan hijau sangat membutuhkan ... agar dapat tumbuh subur.",
+    "audio_text": "Selain air, tumbuhan hijau sangat membutuhkan apa agar tumbuh subur? Pilih: Cahaya matahari, Kertas lipat, Karet penghapus, atau Plastik.",
+    "options": [
+      "Cahaya matahari",
+      "Kertas lipat",
+      "Karet penghapus",
+      "Plastik"
+    ],
+    "answer": "Cahaya matahari",
+    "hint": "Datang dari langit pada siang hari.",
+    "explanation": "Tumbuhan membutuhkan cahaya matahari, air, dan udara untuk tumbuh sehat.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-03-q8",
+    "skill_id": "ipas-A-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Tiga kelompok besar makhluk hidup di bumi adalah manusia, hewan, dan ...",
+    "audio_text": "Tiga kelompok makhluk hidup di bumi adalah manusia, hewan, dan apa? Pilih: Tumbuhan, Batu, Pasir, atau Besi.",
+    "options": ["Tumbuhan", "Batu", "Pasir", "Besi"],
+    "answer": "Tumbuhan",
+    "hint": "Contohnya rumput, bunga, dan pohon kelapa.",
+    "explanation": "Manusia, hewan, dan tumbuhan adalah makhluk hidup ciptaan Allah.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-03-q9",
+    "skill_id": "ipas-A-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Jika pot bunga di teras tidak pernah disiram selama berhari-hari, daunnya akan menjadi ...",
+    "audio_text": "Jika pot bunga tidak pernah disiram berhari-hari, daunnya akan menjadi bagaimana? Pilih: Layu dan kering, Makin besar sekali, Berubah menjadi batu, atau Terbang ke langit.",
+    "options": [
+      "Layu dan kering",
+      "Makin besar sekali",
+      "Berubah menjadi batu",
+      "Terbang ke langit"
+    ],
+    "answer": "Layu dan kering",
+    "hint": "Tanaman sangat butuh air secara teratur.",
+    "explanation": "Tanpa air, tumbuhan akan layu lalu kering.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-03-q10",
+    "skill_id": "ipas-A-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Bola bisa menggelinding saat ditendang, tetapi bola bukan makhluk hidup karena bola ...",
+    "audio_text": "Mengapa bola bukan makhluk hidup walau bisa menggelinding? Pilih: Tidak bernapas dan tidak bisa tumbuh, Warnanya bulat, Bisa memantul, atau Terbuat dari udara.",
+    "options": [
+      "Tidak bernapas dan tidak bisa tumbuh",
+      "Warnanya bulat",
+      "Bisa memantul",
+      "Terbuat dari udara"
+    ],
+    "answer": "Tidak bernapas dan tidak bisa tumbuh",
+    "hint": "Bola hanya bergerak jika didorong atau ditendang.",
+    "explanation": "Bola adalah benda tak hidup karena tidak bernapas, tidak makan, dan tidak tumbuh.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-03-q11",
+    "skill_id": "ipas-A-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Tempat hidup alami ikan mas dan teratai adalah di ...",
+    "audio_text": "Tempat hidup alami ikan mas dan teratai adalah di mana? Pilih: Air, Gurun pasir, Atas awan, atau Dalam lemari.",
+    "options": ["Air", "Gurun pasir", "Atas awan", "Dalam lemari"],
+    "answer": "Air",
+    "hint": "Ikan berenang dan teratai mengapung di kolam.",
+    "explanation": "Ikan dan tanaman teratai hidup di lingkungan air.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-03-q12",
+    "skill_id": "ipas-A-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Cara merawat tanaman bunga di halaman rumah agar tumbuh subur adalah ...",
+    "audio_text": "Cara merawat tanaman bunga di halaman agar tumbuh subur adalah apa? Pilih: Menyiram secukupnya dan meletakkannya di tempat bercahaya, Menyimpannya di dalam lemari gelap, Mematahkan tangkainya, atau Menyiramnya dengan air sabun.",
+    "options": [
+      "Menyiram secukupnya dan meletakkannya di tempat bercahaya",
+      "Menyimpannya di dalam lemari gelap",
+      "Mematahkan tangkainya",
+      "Menyiramnya dengan air sabun"
+    ],
+    "answer": "Menyiram secukupnya dan meletakkannya di tempat bercahaya",
+    "hint": "Tanaman perlu air bersih dan sinar matahari.",
+    "explanation": "Air bersih dan sinar matahari membuat tanaman tumbuh segar dan berbunga.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-03-q13",
+    "skill_id": "ipas-A-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "match",
+    "prompt": "Pasangkan benda dengan kelompoknya: makhluk hidup atau benda tak hidup!",
+    "audio_text": "Pasangkan dengan kelompoknya: Pohon pisang, Batu kerikil, dan Burung merpati.",
+    "options": [
+      "Pohon pisang=Makhluk hidup tumbuhan",
+      "Batu kerikil=Benda tak hidup",
+      "Burung merpati=Makhluk hidup hewan"
+    ],
+    "answer": "Pohon pisang=Makhluk hidup tumbuhan|Batu kerikil=Benda tak hidup|Burung merpati=Makhluk hidup hewan",
+    "hint": "Bedakan tumbuhan, hewan, dan benda mati.",
+    "explanation": "Pohon pisang dan burung adalah makhluk hidup, sedangkan batu kerikil benda tak hidup.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-03-q14",
+    "skill_id": "ipas-A-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "match",
+    "prompt": "Pasangkan bagian tumbuhan dengan letak atau fungsinya!",
+    "audio_text": "Pasangkan bagian tumbuhan dengan fungsinya: Akar, Batang, dan Daun.",
+    "options": [
+      "Akar=Menyerap air dari tanah",
+      "Batang=Menopang dahan dan daun",
+      "Daun=Menangkap cahaya matahari"
+    ],
+    "answer": "Akar=Menyerap air dari tanah|Batang=Menopang dahan dan daun|Daun=Menangkap cahaya matahari",
+    "hint": "Mulai dari bawah tanah ke bagian atas pohon.",
+    "explanation": "Akar menyerap air, batang menopang, dan daun menangkap cahaya matahari.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-03-q15",
+    "skill_id": "ipas-A-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "order",
+    "prompt": "Urutkan pertumbuhan tanaman kacang dari awal ditanam!",
+    "audio_text": "Urutkan pertumbuhan tanaman kacang: Tanaman berdaun lebat, Biji kacang ditanam, Tunas kecil muncul.",
+    "options": [
+      "Tanaman berdaun lebat",
+      "Biji kacang ditanam",
+      "Tunas kecil muncul"
+    ],
+    "answer": "Biji kacang ditanam,Tunas kecil muncul,Tanaman berdaun lebat",
+    "hint": "Dimulai dari biji, lalu tunas kecil, lalu tumbuh besar.",
+    "explanation": "Tumbuhan tumbuh bertahap dari biji menjadi tunas lalu tanaman dewasa.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-03-q16",
+    "skill_id": "ipas-A-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "order",
+    "prompt": "Urutkan bagian pohon dari bawah ke atas!",
+    "audio_text": "Urutkan bagian pohon dari bawah ke atas: Daun, Akar, Batang.",
+    "options": ["Daun", "Akar", "Batang"],
+    "answer": "Akar,Batang,Daun",
+    "hint": "Akar di dalam tanah, lalu batang tegak, lalu daun di atas.",
+    "explanation": "Dari bawah ke atas, susunannya adalah akar, batang, dan daun.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-03-q17",
+    "skill_id": "ipas-A-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Pohon mangga dan meja kayu sama-sama berasal dari kayu. Perbedaan keduanya adalah ...",
+    "audio_text": "Apa perbedaan pohon mangga dan meja kayu? Pilih: Pohon mangga masih hidup dan tumbuh sedangkan meja tidak, Meja kayu bisa berbuah, Pohon mangga tidak butuh air, atau Keduanya makhluk hidup.",
+    "options": [
+      "Pohon mangga masih hidup dan tumbuh sedangkan meja tidak",
+      "Meja kayu bisa berbuah",
+      "Pohon mangga tidak butuh air",
+      "Keduanya makhluk hidup"
+    ],
+    "answer": "Pohon mangga masih hidup dan tumbuh sedangkan meja tidak",
+    "hint": "Meja dibuat dari kayu yang sudah tidak tumbuh lagi.",
+    "explanation": "Pohon mangga adalah makhluk hidup, sedangkan meja kayu sudah menjadi benda tak hidup.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-A-03-q18",
+    "skill_id": "ipas-A-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Rina meletakkan pot tanaman A di teras yang terang dan pot B di lemari tertutup. Setelah seminggu, tanaman yang tetap hijau segar adalah ...",
+    "audio_text": "Pot A diletakkan di teras terang dan pot B di lemari gelap. Setelah seminggu, mana yang tetap hijau segar? Pilih: Pot A karena mendapat cahaya matahari, Pot B karena gelap, Keduanya sama saja, atau Pot B karena di dalam lemari.",
+    "options": [
+      "Pot A karena mendapat cahaya matahari",
+      "Pot B karena gelap",
+      "Keduanya sama saja",
+      "Pot B karena di dalam lemari"
+    ],
+    "answer": "Pot A karena mendapat cahaya matahari",
+    "hint": "Ingat kebutuhan utama daun hijau.",
+    "explanation": "Tanaman di tempat terang tetap segar karena mendapatkan cahaya matahari untuk membuat makanan.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-A-03-q19",
+    "skill_id": "ipas-A-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "match",
+    "prompt": "Pasangkan hewan dengan cara bergeraknya!",
+    "audio_text": "Pasangkan hewan dengan cara bergeraknya: Ikan, Burung, dan Kuda.",
+    "options": [
+      "Ikan=Berenang di air",
+      "Burung=Terbang di udara",
+      "Kuda=Berlari di darat"
+    ],
+    "answer": "Ikan=Berenang di air|Burung=Terbang di udara|Kuda=Berlari di darat",
+    "hint": "Setiap hewan bergerak sesuai tempat hidupnya.",
+    "explanation": "Ikan berenang, burung terbang, dan kuda berlari.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-A-03-q20",
+    "skill_id": "ipas-A-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "order",
+    "prompt": "Urutkan langkah menanam bibit bunga di pot!",
+    "audio_text": "Urutkan langkah menanam bibit bunga di pot: Siram air secukupnya lalu taruh di tempat terang, Isi pot dengan tanah subur, Masukkan bibit bunga dengan hati-hati.",
+    "options": [
+      "Siram air secukupnya lalu taruh di tempat terang",
+      "Isi pot dengan tanah subur",
+      "Masukkan bibit bunga dengan hati-hati"
+    ],
+    "answer": "Isi pot dengan tanah subur,Masukkan bibit bunga dengan hati-hati,Siram air secukupnya lalu taruh di tempat terang",
+    "hint": "Siapkan tanah dahulu, tanam bibit, lalu siram.",
+    "explanation": "Menanam dimulai dari menyiapkan tanah, menanam bibit, lalu menyiram dan memberi cahaya matahari.",
+    "difficulty": 3
+  }
+]

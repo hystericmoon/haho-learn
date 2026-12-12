@@ -416,6 +416,7 @@ internal fun HahoAppContent(
                     onDeleteChild = viewModel::deleteChildProfile,
                     onTogglePaiApproved = viewModel::togglePaiParentApproved,
                     onToggleArabic = viewModel::setArabicEnabled,
+                    onSelectSchoolType = viewModel::setSchoolType,
                     onToggleAutoUpdate = viewModel::toggleAutoUpdate,
                     onSaveUpdateManifestUrl = viewModel::saveUpdateManifestUrl,
                     onCheckUpdatesNow = viewModel::checkUpdatesNow,

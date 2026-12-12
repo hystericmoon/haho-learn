@@ -369,6 +369,8 @@ def iter_strings(node, key, item_id, ctx, subject):
                 continue
             if k == "audio_text" and (lang not in (None, "id")):
                 continue
+            if k == "answer" and node.get("type") == "order":
+                continue  # setiap bagian sudah diperiksa pada 'options'; jawaban memakai pemisah koma tanpa spasi
             if k == "options" and isinstance(v, list):
                 ans_parts = set(answer.split("|")) if answer else set()
                 others = " ".join(str(node.get(x, "")) for x in ("prompt", "hint", "explanation", "audio_text"))

@@ -66,6 +66,7 @@ service cloud.firestore {
              data.totalStickers >= 0 &&
              data.totalStickers <= 10000 &&
              (!('arabicEnabled' in data) || data.arabicEnabled is bool) &&
+             (!('schoolType' in data) || (data.schoolType is string && data.schoolType in ['umum', 'swasta_islam'])) &&
              isValidTimestamp(data.createdAt) &&
              isValidTimestamp(data.updatedAt);
     }
@@ -169,7 +170,7 @@ service cloud.firestore {
                          isValidId(childDocId) &&
                          isValidChildProfile(incoming(), userId) &&
                          incoming().keys().hasAll(['userId', 'localId', 'name', 'selectedKelas', 'avatarColor', 'totalStars', 'totalStickers', 'createdAt', 'updatedAt']) &&
-                         incoming().keys().hasOnly(['userId', 'localId', 'name', 'selectedKelas', 'avatarColor', 'totalStars', 'totalStickers', 'arabicEnabled', 'createdAt', 'updatedAt']);
+                         incoming().keys().hasOnly(['userId', 'localId', 'name', 'selectedKelas', 'avatarColor', 'totalStars', 'totalStickers', 'arabicEnabled', 'schoolType', 'createdAt', 'updatedAt']);
 
         allow update: if isOwner(userId) &&
                          isValidId(childDocId) &&
@@ -177,7 +178,7 @@ service cloud.firestore {
                          incoming().userId == existing().userId &&
                          incoming().localId == existing().localId &&
                          incoming().createdAt == existing().createdAt &&
-                         incoming().diff(existing()).affectedKeys().hasOnly(['name', 'selectedKelas', 'avatarColor', 'totalStars', 'totalStickers', 'arabicEnabled', 'updatedAt']);
+                         incoming().diff(existing()).affectedKeys().hasOnly(['name', 'selectedKelas', 'avatarColor', 'totalStars', 'totalStickers', 'arabicEnabled', 'schoolType', 'updatedAt']);
 
         allow delete: if isOwner(userId) && isValidId(childDocId);
       }

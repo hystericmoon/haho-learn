@@ -49,7 +49,9 @@ data class ChildProfileEntity(
     /** Random per-child id used in the cloud (never the local Room id). See CloudKeys. */
     val cloudKey: Long = CloudKeys.generate(),
     /** Parent switch "Pelajaran tambahan: Bahasa Arab". Default off. */
-    val arabicEnabled: Boolean = false
+    val arabicEnabled: Boolean = false,
+    /** Per-child school track: "umum" (SD Umum) or "swasta_islam" (SD Swasta / Islam). */
+    val schoolType: String = "umum"
 )
 
 @Entity(
@@ -173,6 +175,9 @@ interface HahoDao {
 
     @Query("DELETE FROM portfolio_entries WHERE id = :id")
     suspend fun deletePortfolioEntry(id: Long)
+
+    @Query("UPDATE portfolio_entries SET childId = :toChildId WHERE childId = :fromChildId")
+    suspend fun reassignPortfolio(fromChildId: Long, toChildId: Long)
 }
 
 @Database(
@@ -183,7 +188,7 @@ interface HahoDao {
         SkillMasteryEntity::class,
         PortfolioEntryEntity::class
     ],
-    version = 8,
+    version = 9,
     exportSchema = false
 )
 abstract class HahoDatabase : RoomDatabase() {
@@ -340,6 +345,13 @@ abstract class HahoDatabase : RoomDatabase() {
             }
         }
 
+        /** Adds child_profiles.schoolType ("umum" | "swasta_islam") for SD Umum vs SD Swasta/Islam. */
+        internal val MIGRATION_8_9 = object : Migration(8, 9) {
+            override fun migrate(db: SupportSQLiteDatabase) {
+                db.execSQL("ALTER TABLE child_profiles ADD COLUMN schoolType TEXT NOT NULL DEFAULT 'umum'")
+            }
+        }
+
         fun getInstance(context: Context): HahoDatabase {
             return INSTANCE ?: synchronized(this) {
                 INSTANCE ?: Room.databaseBuilder(
@@ -347,7 +359,15 @@ abstract class HahoDatabase : RoomDatabase() {
                     HahoDatabase::class.java,
                     "haho_learn.db"
                 )
-                    .addMigrations(MIGRATION_2_3, MIGRATION_3_4, MIGRATION_4_5, MIGRATION_5_6, MIGRATION_6_7, MIGRATION_7_8)
+                    .addMigrations(
+                        MIGRATION_2_3,
+                        MIGRATION_3_4,
+                        MIGRATION_4_5,
+                        MIGRATION_5_6,
+                        MIGRATION_6_7,
+                        MIGRATION_7_8,
+                        MIGRATION_8_9
+                    )
                     .fallbackToDestructiveMigration(dropAllTables = true)
                     .build()
                     .also { INSTANCE = it }

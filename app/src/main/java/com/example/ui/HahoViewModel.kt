@@ -17,6 +17,7 @@ import com.example.data.NusantaraSticker
 import com.example.data.PhonicsCard
 import com.example.data.PhonicsEngine
 import com.example.data.PhonicsMode
+import com.example.data.SchoolType
 import com.example.data.SpacedRepetitionScheduler
 import com.example.data.SubjectKey
 import com.example.data.cloud.CloudChildProfileDoc
@@ -133,6 +134,7 @@ data class HomeUiState(
     val parentPinHash: String? = null,
     val paiParentApproved: Boolean = false,
     val arabicEnabled: Boolean = false,
+    val schoolType: String = SchoolType.UMUM.id,
     /** Null = not tried yet; true = no Arabic voice worked; false = Arabic was spoken. */
     val arabicVoiceMissing: Boolean = false,
     val arabicVoiceStatus: String = "",
@@ -401,7 +403,8 @@ class HahoViewModel(
                 val lastCheck = profile?.lastUpdateCheckAt ?: 0L
 
                 val arabicOn = activeChild?.arabicEnabled ?: false
-                val effectiveSubject = if (_homeState.value.activeSubject.isAvailableIn(fase, paiApproved, arabicOn)) {
+                val schoolType = SchoolType.fromId(activeChild?.schoolType).id
+                val effectiveSubject = if (_homeState.value.activeSubject.isAvailableIn(fase, paiApproved, arabicOn, schoolType)) {
                     _homeState.value.activeSubject
                 } else {
                     SubjectKey.MATEMATIKA
@@ -426,6 +429,7 @@ class HahoViewModel(
                         parentPinHash = profile?.parentPinHash,
                         paiParentApproved = paiApproved,
                         arabicEnabled = arabicOn,
+                        schoolType = schoolType,
                         autoUpdateEnabled = autoUpdate,
                         updateManifestUrl = manifestUrl,
                         contentVersion = contentVer,
@@ -440,12 +444,13 @@ class HahoViewModel(
                         showAllFase = _homeState.value.showAllFaseTopics,
                         paiApproved = paiApproved,
                         arabicEnabled = arabicOn,
+                        schoolType = schoolType,
                         progressMap = progressMap
                     )
                 }
 
                 if (currentScreen == AppScreen.PARENT_DASHBOARD && kelas in 1..6) {
-                    refreshParentDashboardData(fase, kelas, paiApproved, progressMap, masteryMap, arabicOn)
+                    refreshParentDashboardData(fase, kelas, paiApproved, progressMap, masteryMap, arabicOn, schoolType)
                 }
 
                 val desiredKey = "${effectiveSubject.id}_$fase"
@@ -467,11 +472,17 @@ class HahoViewModel(
         showAllFase: Boolean,
         paiApproved: Boolean,
         arabicEnabled: Boolean,
+        schoolType: String = SchoolType.UMUM.id,
         progressMap: Map<String, TopicProgressEntity>
     ) {
         viewModelScope.launch {
             try {
-                val all = repository.loadAllCurriculaForFase(fase, includePai = paiApproved, includeArabic = arabicEnabled)
+                val all = repository.loadAllCurriculaForFase(
+                    fase = fase,
+                    includePai = paiApproved,
+                    includeArabic = arabicEnabled,
+                    schoolType = schoolType
+                )
                 val counts = linkedMapOf<SubjectKey, Pair<Int, Int>>()
                 for ((subj, cur) in all) {
                     val allTopics = cur.elements.flatMap { it.topics }
@@ -510,6 +521,7 @@ class HahoViewModel(
                 showAllFase = showAll,
                 paiApproved = state.paiParentApproved,
                 arabicEnabled = state.arabicEnabled,
+                schoolType = state.schoolType,
                 progressMap = state.progressByTopic
             )
         }
@@ -688,10 +700,13 @@ class HahoViewModel(
             val progress = snap.progress ?: return
             val mastery = snap.mastery ?: return
             val result = repository.mergeRemoteSnapshot(children, progress, mastery)
+            if (result.deduplicatedCloudKeys.isNotEmpty()) {
+                retryPendingCloudDeletes()
+            }
             _homeState.update {
                 it.copy(cloudSyncStatus = CloudSyncStatus.Synced(System.currentTimeMillis()))
             }
-            if (!snap.pushedAfterFirstMerge || result.importedLegacy) {
+            if (!snap.pushedAfterFirstMerge || result.importedLegacy || result.deduplicatedCloudKeys.isNotEmpty()) {
                 snap.pushedAfterFirstMerge = true
                 syncAllToCloudNow()
             }
@@ -786,11 +801,21 @@ class HahoViewModel(
         }
     }
 
-    fun createChildProfile(name: String, kelas: Int, avatarColor: String) {
+    fun createChildProfile(
+        name: String,
+        kelas: Int,
+        avatarColor: String,
+        schoolType: String = SchoolType.UMUM.id
+    ) {
         speaker.stop()
         loadedKey = null
         viewModelScope.launch {
-            val newId = repository.createChildProfile(name = name, kelas = kelas, avatarColor = avatarColor)
+            val newId = repository.createChildProfile(
+                name = name,
+                kelas = kelas,
+                avatarColor = avatarColor,
+                schoolType = schoolType
+            )
             pushChildAndHouseholdInBackground(newId)
         }
     }
@@ -806,6 +831,14 @@ class HahoViewModel(
         val childId = _homeState.value.activeChildId
         viewModelScope.launch {
             repository.setArabicEnabled(childId, enabled)
+            pushChildAndHouseholdInBackground(childId)
+        }
+    }
+
+    fun setSchoolType(schoolType: SchoolType) {
+        val childId = _homeState.value.activeChildId
+        viewModelScope.launch {
+            repository.setSchoolType(childId, schoolType)
             pushChildAndHouseholdInBackground(childId)
         }
     }
@@ -1100,7 +1133,7 @@ class HahoViewModel(
             val fase = CurriculumRepository.kelasToFase(kelas)
             val paiApproved = _homeState.value.paiParentApproved
             val currentSubj = _homeState.value.activeSubject
-            val subject = if (currentSubj.isAvailableIn(fase, paiApproved, _homeState.value.arabicEnabled)) {
+            val subject = if (currentSubj.isAvailableIn(fase, paiApproved, _homeState.value.arabicEnabled, _homeState.value.schoolType)) {
                 currentSubj
             } else {
                 SubjectKey.MATEMATIKA
@@ -1255,7 +1288,8 @@ class HahoViewModel(
                 val allCurricula = repository.loadAllCurriculaForFase(
                     fase = state.activeFase,
                     includePai = state.paiParentApproved,
-                    includeArabic = state.arabicEnabled
+                    includeArabic = state.arabicEnabled,
+                    schoolType = state.schoolType
                 )
                 val collected = mutableListOf<PracticeItem>()
                 val usedSubjects = mutableListOf<SubjectKey>()
@@ -2231,7 +2265,8 @@ class HahoViewModel(
             paiApproved = home.paiParentApproved,
             progressMap = home.progressByTopic,
             masteryMap = home.masteryBySkill,
-            arabicEnabled = home.arabicEnabled
+            arabicEnabled = home.arabicEnabled,
+            schoolType = home.schoolType
         )
     }
 
@@ -2241,11 +2276,17 @@ class HahoViewModel(
         paiApproved: Boolean,
         progressMap: Map<String, TopicProgressEntity>,
         masteryMap: Map<String, SkillMasteryEntity>,
-        arabicEnabled: Boolean = false
+        arabicEnabled: Boolean = false,
+        schoolType: String = SchoolType.UMUM.id
     ) {
         viewModelScope.launch {
             try {
-                val allCurricula = repository.loadAllCurriculaForFase(fase, includePai = true, includeArabic = arabicEnabled)
+                val allCurricula = repository.loadAllCurriculaForFase(
+                    fase = fase,
+                    includePai = true,
+                    includeArabic = arabicEnabled,
+                    schoolType = schoolType
+                )
                 val summaries = mutableListOf<CpElementSummary>()
                 val upcoming = mutableListOf<UpcomingTopicItem>()
                 val paiReviewList = mutableListOf<UpcomingTopicItem>()
@@ -2336,7 +2377,7 @@ class HahoViewModel(
         elementName: String
     ) {
         val fase = _homeState.value.activeFase
-        if (subject.isAvailableIn(fase, _homeState.value.paiParentApproved, _homeState.value.arabicEnabled)) {
+        if (subject.isAvailableIn(fase, _homeState.value.paiParentApproved, _homeState.value.arabicEnabled, _homeState.value.schoolType)) {
             _homeState.update { it.copy(activeSubject = subject) }
             loadCurriculum(subject, fase)
         }

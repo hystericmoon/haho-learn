@@ -1,0 +1,80 @@
+{
+  "subject": "ipas",
+  "fase": "A",
+  "source": {
+    "cp": "046/H/KR/2025",
+    "book": "Sains Dini Kelas I (Pengayaan SD Swasta/Islam, fondasi IPAS BSKAP 046/H/KR/2025)"
+  },
+  "elements": [
+    {
+      "id": "ipas-A-tubuh",
+      "name": "Tubuhku & Pancaindra",
+      "cp_text": "Mengenal bagian tubuh dan kegunaan pancaindra secara sederhana serta membiasakan cara merawat kebersihan dan kesehatan tubuh setiap hari.",
+      "topics": [
+        {
+          "id": "ipas-A-01",
+          "title": "Mengenal Pancaindra dan Kegunaannya",
+          "kelas": 1,
+          "order": 1,
+          "skills": [
+            {
+              "id": "ipas-A-01-s1",
+              "desc": "Mengenal lima pancaindra (mata, telinga, hidung, lidah, kulit) serta fungsi dan cara merawatnya",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-A-01.json"
+        },
+        {
+          "id": "ipas-A-02",
+          "title": "Merawat Tubuh dan Makanan Sehat",
+          "kelas": 1,
+          "order": 2,
+          "skills": [
+            {
+              "id": "ipas-A-02-s1",
+              "desc": "Membiasakan cuci tangan, sikat gigi, istirahat cukup, dan memilih makanan bergizi",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-A-02.json"
+        }
+      ]
+    },
+    {
+      "id": "ipas-A-alam",
+      "name": "Benda & Alam Sekitar",
+      "cp_text": "Mengenal perbedaan makhluk hidup dan benda mati di sekitar, sifat sederhana benda, serta perubahan cuaca dan waktu siang malam.",
+      "topics": [
+        {
+          "id": "ipas-A-03",
+          "title": "Makhluk Hidup dan Benda Mati",
+          "kelas": 1,
+          "order": 3,
+          "skills": [
+            {
+              "id": "ipas-A-03-s1",
+              "desc": "Membedakan makhluk hidup dan benda tak hidup serta mengenal kebutuhan tumbuhan",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-A-03.json"
+        },
+        {
+          "id": "ipas-A-04",
+          "title": "Benda di Sekitar, Cuaca, dan Siang Malam",
+          "kelas": 1,
+          "order": 4,
+          "skills": [
+            {
+              "id": "ipas-A-04-s1",
+              "desc": "Mengenal sifat benda (keras, lunak, cair), tanda cuaca, dan benda langit siang serta malam",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-A-04.json"
+        }
+      ]
+    }
+  ]
+}

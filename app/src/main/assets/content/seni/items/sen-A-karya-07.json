@@ -1,0 +1,18 @@
+{
+  "id": "sen-A-karya-07",
+  "cp_ref": "046/H/KR/2025:sen-A-menciptakan",
+  "title": "Perahu Kertas dan Langit Senja",
+  "prompt": "Ayo menggambar Perahu Kertas berlayar di laut tenang! Gunakan bentuk segitiga untuk layar perahu, garis lengkung untuk ombak, serta bulan sabit dan bintang di langit.",
+  "audio_text": "Ayo menggambar perahu kertas di laut tenang! Buat badan perahu dan layar segitiga, lalu tambahkan ombak biru serta bulan sabit di langit.",
+  "steps": [
+    "Gambar garis gelombang biru di bagian bawah sebagai permukaan laut.",
+    "Buat badan perahu dan layar berbentuk segitiga besar di atas ombak.",
+    "Hiasi langit senja dengan awan lembut, bulan sabit, dan bintang kuning."
+  ],
+  "guide_type": "frame",
+  "reflection_prompts": [
+    "Ke pulau mana perahu kertasmu sedang berlayar?",
+    "Bagian mana dari gambar laut dan langitmu yang paling kamu sukai?"
+  ],
+  "reflection_tags": ["Perahunya gagah", "Langitnya indah", "Bentuk segitiga rapi", "Asyik berimajinasi!"]
+}

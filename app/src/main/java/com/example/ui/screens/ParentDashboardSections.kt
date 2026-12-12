@@ -52,6 +52,7 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import com.example.data.SchoolType
 import com.example.data.SubjectKey
 import com.example.data.cloud.CloudSyncStatus
 import com.example.data.local.PortfolioEntryEntity
@@ -854,14 +855,103 @@ internal fun UpcomingAndPaiSection(
     onLaunchTopic: (SubjectKey, CurriculumTopic, String, String) -> Unit,
     modifier: Modifier = Modifier,
     arabicEnabled: Boolean = false,
+    schoolType: String = SchoolType.UMUM.id,
     childName: String = "",
-    onToggleArabic: (Boolean) -> Unit = {}
+    onToggleArabic: (Boolean) -> Unit = {},
+    onSelectSchoolType: (SchoolType) -> Unit = {}
 ) {
+    val activeSchoolType = SchoolType.fromId(schoolType)
     Column(
         modifier = modifier,
         verticalArrangement = Arrangement.spacedBy(14.dp)
     ) {
-        // 0. Optional extra subject, per child
+        // 0. Per-child school track selector (SD Umum vs SD Swasta / Islam)
+        ParentSectionLabel(
+            title = "Jenis Sekolah",
+            subtitle = if (childName.isBlank()) {
+                "Menyesuaikan pelajaran untuk anak yang sedang aktif"
+            } else {
+                "Menyesuaikan pelajaran untuk $childName"
+            }
+        )
+        HahoTile(
+            fillColor = SurfaceWhite,
+            cornerRadius = HahoTokens.RadiusLarge,
+            shadowSize = HahoTokens.ShadowSmall,
+            contentPadding = PaddingValues(14.dp),
+            modifier = Modifier.fillMaxWidth()
+        ) {
+            Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    SchoolType.entries.forEach { option ->
+                        val selected = option == activeSchoolType
+                        val fill = if (selected) {
+                            if (option == SchoolType.SWASTA_ISLAM) PastelMint else SunYellow
+                        } else {
+                            PaperWarm
+                        }
+                        HahoTile(
+                            fillColor = fill,
+                            borderColor = if (selected) InkPurple else InkPurple.copy(alpha = 0.28f),
+                            cornerRadius = HahoTokens.RadiusMedium,
+                            shadowSize = if (selected) HahoTokens.ShadowSmall else 1.dp,
+                            contentPadding = PaddingValues(12.dp),
+                            onClick = { onSelectSchoolType(option) },
+                            modifier = Modifier
+                                .weight(1f)
+                                .heightIn(min = 68.dp)
+                                .testTag("school_type_${option.id}")
+                        ) {
+                            Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                                Row(
+                                    modifier = Modifier.fillMaxWidth(),
+                                    horizontalArrangement = Arrangement.SpaceBetween,
+                                    verticalAlignment = Alignment.CenterVertically
+                                ) {
+                                    Text(
+                                        text = option.label,
+                                        style = MaterialTheme.typography.titleSmall.copy(
+                                            fontWeight = FontWeight.ExtraBold
+                                        ),
+                                        color = InkPurple,
+                                        maxLines = 2,
+                                        overflow = TextOverflow.Ellipsis,
+                                        modifier = Modifier.weight(1f)
+                                    )
+                                    if (selected) {
+                                        Icon(
+                                            imageVector = Icons.Rounded.CheckCircle,
+                                            contentDescription = "Aktif",
+                                            tint = InkPurple,
+                                            modifier = Modifier.size(20.dp)
+                                        )
+                                    }
+                                }
+                                Text(
+                                    text = option.subtitle,
+                                    style = MaterialTheme.typography.labelSmall,
+                                    color = InkPurpleMuted,
+                                    maxLines = 2,
+                                    overflow = TextOverflow.Ellipsis
+                                )
+                            }
+                        }
+                    }
+                }
+                if (activeSchoolType == SchoolType.SWASTA_ISLAM && !paiParentApproved) {
+                    Text(
+                        text = "Tip: Aktifkan PAI dan Budi Pekerti di bagian Tinjauan Orang Tua di bawah agar semua materi Islam tampil di layar anak.",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = InkPurpleMuted
+                    )
+                }
+            }
+        }
+
+        // 0b. Optional extra subject, per child
         ParentSectionLabel(
             title = "Pelajaran tambahan",
             subtitle = if (childName.isBlank()) "Untuk anak yang sedang aktif" else "Untuk $childName"

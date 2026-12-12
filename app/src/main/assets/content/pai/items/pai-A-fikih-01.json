@@ -1,0 +1,308 @@
+[
+  {
+    "id": "pai-A-fikih-01-q1",
+    "skill_id": "pai-A-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "mcq",
+    "prompt": "Jumlah rukun Islam ada ...",
+    "audio_text": "Jumlah rukun Islam ada berapa? Pilih: Lima, Enam, Empat, atau Tiga.",
+    "options": ["Lima", "Enam", "Empat", "Tiga"],
+    "answer": "Lima",
+    "hint": "Syahadat, salat, zakat, puasa, dan haji.",
+    "explanation": "Rukun Islam berjumlah lima tiang utama agama Islam.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-fikih-01-q2",
+    "skill_id": "pai-A-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "mcq",
+    "prompt": "Rukun Islam yang pertama adalah mengucapkan ...",
+    "audio_text": "Rukun Islam yang pertama adalah mengucapkan apa? Pilih: Dua kalimat syahadat, Salam perpisahan, Cerita pagi, atau Janji bermain.",
+    "options": [
+      "Dua kalimat syahadat",
+      "Salam perpisahan",
+      "Cerita pagi",
+      "Janji bermain"
+    ],
+    "answer": "Dua kalimat syahadat",
+    "hint": "Persaksian bahwa tiada sesembahan yang hak selain Allah dan Nabi Muhammad utusan Allah.",
+    "explanation": "Rukun Islam pertama adalah bersyahadat.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-fikih-01-q3",
+    "skill_id": "pai-A-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "mcq",
+    "prompt": "Rukun Islam yang kedua adalah mendirikan ...",
+    "audio_text": "Rukun Islam yang kedua adalah mendirikan apa? Pilih: Salat lima waktu, Permainan sore, Rumah besar, atau Lomba lari.",
+    "options": [
+      "Salat lima waktu",
+      "Permainan sore",
+      "Rumah besar",
+      "Lomba lari"
+    ],
+    "answer": "Salat lima waktu",
+    "hint": "Subuh, Zuhur, Asar, Magrib, dan Isya.",
+    "explanation": "Mendirikan salat lima waktu adalah rukun Islam yang kedua.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-fikih-01-q4",
+    "skill_id": "pai-A-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "mcq",
+    "prompt": "Sebelum melaksanakan salat, kita wajib bersuci dengan cara ...",
+    "audio_text": "Sebelum melaksanakan salat, kita wajib bersuci dengan cara apa? Pilih: Berwudu, Berlari, Makan kenyang, atau Tidur sebentar.",
+    "options": ["Berwudu", "Berlari", "Makan kenyang", "Tidur sebentar"],
+    "answer": "Berwudu",
+    "hint": "Kita membasuh anggota wudu dengan air yang suci dan bersih.",
+    "explanation": "Wudu menyucikan kita dari hadas kecil sebelum menunaikan salat.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-fikih-01-q5",
+    "skill_id": "pai-A-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "mcq",
+    "prompt": "Air yang digunakan untuk berwudu harus air yang ...",
+    "audio_text": "Air yang digunakan untuk berwudu harus air yang bagaimana? Pilih: Suci dan menyucikan, Kotor dan berbau, Air teh manis, atau Air sabun pekat.",
+    "options": [
+      "Suci dan menyucikan",
+      "Kotor dan berbau",
+      "Air teh manis",
+      "Air sabun pekat"
+    ],
+    "answer": "Suci dan menyucikan",
+    "hint": "Seperti air keran yang bersih, air sumur, atau air hujan.",
+    "explanation": "Wudu hanya sah memakai air yang suci lagi menyucikan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-fikih-01-q6",
+    "skill_id": "pai-A-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "mcq",
+    "prompt": "Saat akan memulai berwudu, ucapan yang disunahkan adalah membaca ...",
+    "audio_text": "Saat akan memulai berwudu, ucapan yang disunahkan adalah membaca apa? Pilih: Bismillah, Alhamdulillah, Terima kasih, atau Selamat pagi.",
+    "options": ["Bismillah", "Alhamdulillah", "Terima kasih", "Selamat pagi"],
+    "answer": "Bismillah",
+    "hint": "Nabi Muhammad saw. mengajarkan menyebut nama Allah sebelum berwudu.",
+    "explanation": "Kita memulai wudu dengan niat di dalam hati dan mengucapkan Bismillah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-fikih-01-q7",
+    "skill_id": "pai-A-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "mcq",
+    "prompt": "Dalam rukun Islam, puasa wajib dilakukan pada bulan ...",
+    "audio_text": "Dalam rukun Islam, puasa wajib dilakukan pada bulan apa? Pilih: Ramadan, Muharam, Syawal, atau Safar.",
+    "options": ["Ramadan", "Muharam", "Syawal", "Safar"],
+    "answer": "Ramadan",
+    "hint": "Bulan penuh berkah sebelum Hari Raya Idulfitri.",
+    "explanation": "Puasa Ramadan adalah rukun Islam yang keempat.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-fikih-01-q8",
+    "skill_id": "pai-A-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "mcq",
+    "prompt": "Saat berwudu, membasuh kedua tangan dilakukan sampai ...",
+    "audio_text": "Saat berwudu, membasuh kedua tangan dilakukan sampai mana? Pilih: Siku, Jari saja, Bahu, atau Lutut.",
+    "options": ["Siku", "Jari saja", "Bahu", "Lutut"],
+    "answer": "Siku",
+    "hint": "Dimulai dari ujung jari hingga melewati siku.",
+    "explanation": "Dalam wudu, kedua tangan dibasuh mulai ujung jari sampai siku.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-fikih-01-q9",
+    "skill_id": "pai-A-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "mcq",
+    "prompt": "Saat berwudu, anggota tubuh terakhir yang dibasuh adalah kedua kaki sampai ...",
+    "audio_text": "Saat berwudu, anggota tubuh terakhir yang dibasuh adalah kedua kaki sampai mana? Pilih: Mata kaki, Lutut, Ujung kuku saja, atau Betis atas.",
+    "options": ["Mata kaki", "Lutut", "Ujung kuku saja", "Betis atas"],
+    "answer": "Mata kaki",
+    "hint": "Pastikan tumit dan sela jari kaki juga terkena air.",
+    "explanation": "Membasuh kedua kaki hingga mata kaki adalah bagian terakhir basuhan wudu.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-fikih-01-q10",
+    "skill_id": "pai-A-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "mcq",
+    "prompt": "Saat berwudu, kita mendahulukan anggota tubuh sebelah ...",
+    "audio_text": "Saat berwudu, kita mendahulukan anggota tubuh sebelah mana? Pilih: Kanan, Kiri, Belakang, atau Bawah.",
+    "options": ["Kanan", "Kiri", "Belakang", "Bawah"],
+    "answer": "Kanan",
+    "hint": "Nabi Muhammad saw. menyukai mendahulukan bagian kanan dalam kebaikan.",
+    "explanation": "Mendahulukan tangan kanan dan kaki kanan saat wudu adalah sunah Nabi saw.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-fikih-01-q11",
+    "skill_id": "pai-A-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "mcq",
+    "prompt": "Rukun Islam yang ketiga adalah menunaikan ... bagi yang mampu.",
+    "audio_text": "Rukun Islam yang ketiga adalah menunaikan apa bagi yang mampu? Pilih: Zakat, Lomba, Rekreasi, atau Belanja.",
+    "options": ["Zakat", "Lomba", "Rekreasi", "Belanja"],
+    "answer": "Zakat",
+    "hint": "Berbagi sebagian harta untuk membantu fakir miskin.",
+    "explanation": "Menunaikan zakat adalah rukun Islam ketiga yang membersihkan harta dan membantu sesama.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-fikih-01-q12",
+    "skill_id": "pai-A-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "mcq",
+    "prompt": "Rukun Islam yang kelima bagi muslim yang mampu adalah melaksanakan ...",
+    "audio_text": "Rukun Islam yang kelima bagi muslim yang mampu adalah melaksanakan apa? Pilih: Ibadah haji ke Baitullah, Liburan ke pantai, Berdagang di pasar, atau Bermain di taman.",
+    "options": [
+      "Ibadah haji ke Baitullah",
+      "Liburan ke pantai",
+      "Berdagang di pasar",
+      "Bermain di taman"
+    ],
+    "answer": "Ibadah haji ke Baitullah",
+    "hint": "Dilaksanakan di kota Makkah bagi yang mampu.",
+    "explanation": "Haji ke Baitullah di Makkah bagi yang mampu adalah rukun Islam kelima.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-fikih-01-q13",
+    "skill_id": "pai-A-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "match",
+    "prompt": "Pasangkan rukun Islam dengan urutannya!",
+    "audio_text": "Pasangkan rukun Islam dengan urutannya: Syahadat, Salat, dan Puasa Ramadan.",
+    "options": [
+      "Syahadat=Rukun Islam ke-1",
+      "Salat=Rukun Islam ke-2",
+      "Puasa Ramadan=Rukun Islam ke-4"
+    ],
+    "answer": "Syahadat=Rukun Islam ke-1|Salat=Rukun Islam ke-2|Puasa Ramadan=Rukun Islam ke-4",
+    "hint": "Ingat lima urutan rukun Islam.",
+    "explanation": "Syahadat pertama, salat kedua, zakat ketiga, puasa keempat, dan haji kelima.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-fikih-01-q14",
+    "skill_id": "pai-A-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "match",
+    "prompt": "Pasangkan anggota wudu dengan cara menyucikannya!",
+    "audio_text": "Pasangkan anggota wudu dengan cara menyucikannya: Wajah, Kepala dan telinga, serta Kedua kaki.",
+    "options": [
+      "Wajah=Dibasuh seluruhnya",
+      "Kepala dan telinga=Diusap dengan air",
+      "Kedua kaki=Dibasuh sampai mata kaki"
+    ],
+    "answer": "Wajah=Dibasuh seluruhnya|Kepala dan telinga=Diusap dengan air|Kedua kaki=Dibasuh sampai mata kaki",
+    "hint": "Kepala cukup diusap, sedangkan wajah dan kaki dibasuh.",
+    "explanation": "Wajah dan kaki dibasuh dengan air, sedangkan kepala dan telinga diusap.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-fikih-01-q15",
+    "skill_id": "pai-A-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "order",
+    "prompt": "Urutkan rukun wudu yang wajib dari awal sampai akhir!",
+    "audio_text": "Urutkan rukun wudu dari awal sampai akhir: Membasuh tangan sampai siku, Membasuh wajah, Membasuh kaki sampai mata kaki, Mengusap kepala.",
+    "options": [
+      "Membasuh tangan sampai siku",
+      "Membasuh wajah",
+      "Membasuh kaki sampai mata kaki",
+      "Mengusap kepala"
+    ],
+    "answer": "Membasuh wajah,Membasuh tangan sampai siku,Mengusap kepala,Membasuh kaki sampai mata kaki",
+    "hint": "Mulai dari wajah, lalu tangan, kepala, terakhir kaki.",
+    "explanation": "Urutan wajib wudu adalah wajah, tangan sampai siku, mengusap kepala, dan kaki sampai mata kaki.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-fikih-01-q16",
+    "skill_id": "pai-A-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "order",
+    "prompt": "Urutkan lima rukun Islam dari yang pertama!",
+    "audio_text": "Urutkan lima rukun Islam: Zakat, Syahadat, Haji, Salat, Puasa.",
+    "options": ["Zakat", "Syahadat", "Haji", "Salat", "Puasa"],
+    "answer": "Syahadat,Salat,Zakat,Puasa,Haji",
+    "hint": "Mulai dari Syahadat lalu Salat.",
+    "explanation": "Lima rukun Islam berurutan: Syahadat, Salat, Zakat, Puasa, dan Haji.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-fikih-01-q17",
+    "skill_id": "pai-A-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "mcq",
+    "prompt": "Saat berwudu, berapa kali jumlah maksimal yang disunahkan untuk membasuh wajah, tangan, dan kaki?",
+    "audio_text": "Saat berwudu, berapa kali jumlah maksimal yang disunahkan untuk membasuh wajah, tangan, dan kaki? Pilih: Tiga kali, Sepuluh kali, Enam kali, atau Lima kali.",
+    "options": ["Tiga kali", "Sepuluh kali", "Enam kali", "Lima kali"],
+    "answer": "Tiga kali",
+    "hint": "Boleh satu, dua, atau tiga kali, dan tidak boleh boros air.",
+    "explanation": "Nabi Muhammad saw. mencontohkan membasuh anggota wudu satu sampai tiga kali dan tidak berlebih-lebihan memakai air.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-A-fikih-01-q18",
+    "skill_id": "pai-A-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "mcq",
+    "prompt": "Saat membuka keran untuk berwudu, adab menjaga air yang diajarkan Islam adalah ...",
+    "audio_text": "Saat membuka keran untuk berwudu, adab menjaga air yang diajarkan Islam adalah apa? Pilih: Memakai air secukupnya dan tidak boros, Membuka keran besar-besar, Bermain cipratan air, atau Membiarkan keran menyala terus.",
+    "options": [
+      "Memakai air secukupnya dan tidak boros",
+      "Membuka keran besar-besar",
+      "Bermain cipratan air",
+      "Membiarkan keran menyala terus"
+    ],
+    "answer": "Memakai air secukupnya dan tidak boros",
+    "hint": "Islam melarang bersikap boros walau sedang berwudu.",
+    "explanation": "Hemat air saat wudu adalah teladan langsung dari Rasulullah saw.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-A-fikih-01-q19",
+    "skill_id": "pai-A-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "match",
+    "prompt": "Pasangkan hal yang membatalkan wudu dengan tindakan yang benar!",
+    "audio_text": "Pasangkan keadaan dengan tindakan yang benar: Setelah buang air, Sebelum salat, dan Setelah selesai wudu.",
+    "options": [
+      "Setelah buang air=Berwudu kembali sebelum salat",
+      "Sebelum salat=Pastikan badan dan pakaian suci",
+      "Setelah selesai wudu=Membaca syahadat doa wudu"
+    ],
+    "answer": "Setelah buang air=Berwudu kembali sebelum salat|Sebelum salat=Pastikan badan dan pakaian suci|Setelah selesai wudu=Membaca syahadat doa wudu",
+    "hint": "Buang air membatalkan wudu, dan setelah wudu disunahkan berdoa.",
+    "explanation": "Setelah buang air kita perlu berwudu lagi, lalu menutup wudu dengan doa syahadat yang diajarkan Nabi saw.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-A-fikih-01-q20",
+    "skill_id": "pai-A-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "order",
+    "prompt": "Urutkan adab masuk dan keluar kamar mandi sesuai sunah!",
+    "audio_text": "Urutkan adab kamar mandi sesuai sunah: Keluar dengan kaki kanan lalu ucap Ghufranaka, Masuk dengan kaki kiri setelah berdoa, Menjaga kebersihan setelah buang air.",
+    "options": [
+      "Keluar dengan kaki kanan lalu ucap Ghufranaka",
+      "Masuk dengan kaki kiri setelah berdoa",
+      "Menjaga kebersihan setelah buang air"
+    ],
+    "answer": "Masuk dengan kaki kiri setelah berdoa,Menjaga kebersihan setelah buang air,Keluar dengan kaki kanan lalu ucap Ghufranaka",
+    "hint": "Masuk kaki kiri, bersihkan diri, lalu keluar kaki kanan.",
+    "explanation": "Sunah kamar mandi: doa lalu masuk kaki kiri, bersuci bersih, dan keluar kaki kanan sambil mengucapkan Ghufranaka.",
+    "difficulty": 3
+  }
+]

@@ -26,10 +26,80 @@
           "items_file": "items/sen-A-karya-01.json"
         },
         {
+          "id": "sen-A-karya-03",
+          "title": "Garis Lurus, Lengkung, dan Zigzag",
+          "kelas": 1,
+          "order": 2,
+          "skills": [
+            {
+              "id": "sen-A-karya-03-s1",
+              "desc": "Mengenal aneka garis (lurus, lengkung, gelombang, dan zigzag) menjadi gambar gunung dan ombak",
+              "activity_type": "create"
+            }
+          ],
+          "items_file": "items/sen-A-karya-03.json"
+        },
+        {
+          "id": "sen-A-karya-04",
+          "title": "Hiasan Lipat Simetri Pelangi",
+          "kelas": 1,
+          "order": 3,
+          "skills": [
+            {
+              "id": "sen-A-karya-04-s1",
+              "desc": "Membuat hiasan simetris kanan dan kiri yang seimbang memakai warna cerah",
+              "activity_type": "create"
+            }
+          ],
+          "items_file": "items/sen-A-karya-04.json"
+        },
+        {
+          "id": "sen-A-karya-05",
+          "title": "Taman Bunga dan Keranjang Buah",
+          "kelas": 1,
+          "order": 4,
+          "skills": [
+            {
+              "id": "sen-A-karya-05-s1",
+              "desc": "Menggabungkan bentuk lingkaran, lonjong, dan warna primer menjadi gambar bunga serta buah",
+              "activity_type": "create"
+            }
+          ],
+          "items_file": "items/sen-A-karya-05.json"
+        },
+        {
+          "id": "sen-A-karya-06",
+          "title": "Anyaman Tikar Warna Nusantara",
+          "kelas": 1,
+          "order": 5,
+          "skills": [
+            {
+              "id": "sen-A-karya-06-s1",
+              "desc": "Menyusun garis mendatar dan tegak berselang-seling membentuk pola anyaman tikar",
+              "activity_type": "create"
+            }
+          ],
+          "items_file": "items/sen-A-karya-06.json"
+        },
+        {
+          "id": "sen-A-karya-07",
+          "title": "Perahu Kertas dan Langit Senja",
+          "kelas": 1,
+          "order": 6,
+          "skills": [
+            {
+              "id": "sen-A-karya-07-s1",
+              "desc": "Menggambar perahu kertas, ombak, awan, dan bulan sabit dari gabungan bangun datar",
+              "activity_type": "create"
+            }
+          ],
+          "items_file": "items/sen-A-karya-07.json"
+        },
+        {
           "id": "sen-A-karya-02",
           "title": "Rumah Impian dari Bangun Datar",
           "kelas": 2,
-          "order": 2,
+          "order": 7,
           "skills": [
             {
               "id": "sen-A-karya-02-s1",

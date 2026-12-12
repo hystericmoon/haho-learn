@@ -1,0 +1,347 @@
+[
+  {
+    "id": "pan-A-bhinneka-01-q1",
+    "skill_id": "pan-A-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "mcq",
+    "prompt": "Semboyan negara Indonesia yang tertulis pada pita Garuda Pancasila adalah ...",
+    "audio_text": "Semboyan negara Indonesia yang tertulis pada pita Garuda Pancasila adalah apa? Pilih: Bhinneka Tunggal Ika, Tut Wuri Handayani, Merdeka Belajar, atau Satu Nusa.",
+    "options": [
+      "Bhinneka Tunggal Ika",
+      "Tut Wuri Handayani",
+      "Merdeka Belajar",
+      "Satu Nusa"
+    ],
+    "answer": "Bhinneka Tunggal Ika",
+    "hint": "Artinya berbeda-beda tetapi tetap satu jua.",
+    "explanation": "Bhinneka Tunggal Ika adalah semboyan persatuan bangsa Indonesia.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-bhinneka-01-q2",
+    "skill_id": "pan-A-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "mcq",
+    "prompt": "Arti semboyan Bhinneka Tunggal Ika adalah ...",
+    "audio_text": "Arti semboyan Bhinneka Tunggal Ika adalah apa? Pilih: Berbeda-beda tetapi tetap satu, Semua harus sama persis, Bermain sendiri saja, atau Tidak mau berkenalan.",
+    "options": [
+      "Berbeda-beda tetapi tetap satu",
+      "Semua harus sama persis",
+      "Bermain sendiri saja",
+      "Tidak mau berkenalan"
+    ],
+    "answer": "Berbeda-beda tetapi tetap satu",
+    "hint": "Walau berbeda suku dan hobi, kita tetap bersatu.",
+    "explanation": "Bhinneka Tunggal Ika berarti berbeda-beda tetapi tetap satu jua.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-bhinneka-01-q3",
+    "skill_id": "pan-A-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "mcq",
+    "prompt": "Saat berkenalan dengan teman baru di kelas, kita menyebutkan ...",
+    "audio_text": "Saat berkenalan dengan teman baru di kelas, kita menyebutkan apa? Pilih: Nama lengkap dan panggilan, Nomor sepatu teman, Harga tas baru, atau Nama semua tetangga.",
+    "options": [
+      "Nama lengkap dan panggilan",
+      "Nomor sepatu teman",
+      "Harga tas baru",
+      "Nama semua tetangga"
+    ],
+    "answer": "Nama lengkap dan panggilan",
+    "hint": "Nama adalah bagian penting dari identitas diri kita.",
+    "explanation": "Menyebutkan nama dengan ramah membantu teman mengenal kita.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-bhinneka-01-q4",
+    "skill_id": "pan-A-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "mcq",
+    "prompt": "Alya suka menggambar, sedangkan Edo suka bermain bola. Perbedaan mereka adalah perbedaan ...",
+    "audio_text": "Alya suka menggambar, sedangkan Edo suka bermain bola. Perbedaan mereka adalah perbedaan apa? Pilih: Hobi, Warna baju, Umur, atau Nama sekolah.",
+    "options": ["Hobi", "Warna baju", "Umur", "Nama sekolah"],
+    "answer": "Hobi",
+    "hint": "Hobi adalah kegiatan yang kita sukai.",
+    "explanation": "Setiap anak boleh memiliki hobi atau kegemaran yang berbeda.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-bhinneka-01-q5",
+    "skill_id": "pan-A-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "mcq",
+    "prompt": "Sikap kita jika hobi teman berbeda dengan hobi kita adalah ...",
+    "audio_text": "Sikap kita jika hobi teman berbeda dengan hobi kita adalah apa? Pilih: Tetap menghargai dan berteman baik, Mengejek hobinya, Memaksa dia berubah, atau Tidak mau berbicara dengannya.",
+    "options": [
+      "Tetap menghargai dan berteman baik",
+      "Mengejek hobinya",
+      "Memaksa dia berubah",
+      "Tidak mau berbicara dengannya"
+    ],
+    "answer": "Tetap menghargai dan berteman baik",
+    "hint": "Perbedaan hobi tidak menghalangi persahabatan.",
+    "explanation": "Menghargai hobi teman membuat suasana kelas penuh persahabatan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-bhinneka-01-q6",
+    "skill_id": "pan-A-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "mcq",
+    "prompt": "Bahasa persatuan yang kita gunakan bersama teman dari berbagai daerah adalah ...",
+    "audio_text": "Bahasa persatuan yang kita gunakan bersama teman dari berbagai daerah adalah apa? Pilih: Bahasa Indonesia, Bahasa rahasia, Bahasa isyarat saja, atau Bahasa satu desa.",
+    "options": [
+      "Bahasa Indonesia",
+      "Bahasa rahasia",
+      "Bahasa isyarat saja",
+      "Bahasa satu desa"
+    ],
+    "answer": "Bahasa Indonesia",
+    "hint": "Dengan bahasa ini, anak dari Sabang sampai Merauke saling mengerti.",
+    "explanation": "Bahasa Indonesia menyatukan kita walau bahasa daerah di rumah berbeda-beda.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-bhinneka-01-q7",
+    "skill_id": "pan-A-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "mcq",
+    "prompt": "Di rumah, nenek Made berbicara memakai bahasa Bali. Sikap kita terhadap bahasa daerah teman adalah ...",
+    "audio_text": "Di rumah, nenek Made berbicara memakai bahasa Bali. Sikap kita terhadap bahasa daerah teman adalah apa? Pilih: Menghormati dan tidak menertawakan, Menertawakan logatnya, Melarangnya berbicara, atau Mengejeknya.",
+    "options": [
+      "Menghormati dan tidak menertawakan",
+      "Menertawakan logatnya",
+      "Melarangnya berbicara",
+      "Mengejeknya"
+    ],
+    "answer": "Menghormati dan tidak menertawakan",
+    "hint": "Bahasa daerah adalah kekayaan budaya Indonesia.",
+    "explanation": "Kita menghormati setiap bahasa daerah sebagai kekayaan bangsa Indonesia.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-bhinneka-01-q8",
+    "skill_id": "pan-A-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "mcq",
+    "prompt": "Di kelas ada teman laki-laki dan teman perempuan. Sikap kita saat belajar kelompok adalah ...",
+    "audio_text": "Di kelas ada teman laki-laki dan teman perempuan. Sikap kita saat belajar kelompok adalah apa? Pilih: Bekerja sama dengan sopan, Bertengkar memilih kursi, Saling mengejek, atau Tidak mau membantu.",
+    "options": [
+      "Bekerja sama dengan sopan",
+      "Bertengkar memilih kursi",
+      "Saling mengejek",
+      "Tidak mau membantu"
+    ],
+    "answer": "Bekerja sama dengan sopan",
+    "hint": "Semua teman berhak belajar dengan nyaman.",
+    "explanation": "Teman laki-laki dan perempuan sama-sama saling menghormati di sekolah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-bhinneka-01-q9",
+    "skill_id": "pan-A-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "mcq",
+    "prompt": "Saat teman sedang beribadah sesuai agamanya, sikap kita yang baik adalah ...",
+    "audio_text": "Saat teman sedang beribadah sesuai agamanya, sikap kita yang baik adalah apa? Pilih: Menjaga ketenangan dan tidak mengganggu, Berteriak di dekatnya, Menarik bajunya, atau Menertawakannya.",
+    "options": [
+      "Menjaga ketenangan dan tidak mengganggu",
+      "Berteriak di dekatnya",
+      "Menarik bajunya",
+      "Menertawakannya"
+    ],
+    "answer": "Menjaga ketenangan dan tidak mengganggu",
+    "hint": "Kita saling menghormati kebebasan beribadah.",
+    "explanation": "Tidak mengganggu teman yang sedang beribadah adalah wujud saling menghormati.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-bhinneka-01-q10",
+    "skill_id": "pan-A-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "mcq",
+    "prompt": "Teman sebelahmu membawa bekal makanan khas daerahnya. Ucapan yang santun adalah ...",
+    "audio_text": "Teman sebelahmu membawa bekal makanan khas daerahnya. Ucapan yang santun adalah apa? Pilih: Wah kelihatannya lezat sekali, Bekalmu aneh sekali, Aku tidak suka makananmu, atau Jangan makan di sini.",
+    "options": [
+      "Wah kelihatannya lezat sekali",
+      "Bekalmu aneh sekali",
+      "Aku tidak suka makananmu",
+      "Jangan makan di sini"
+    ],
+    "answer": "Wah kelihatannya lezat sekali",
+    "hint": "Gunakan kata-kata yang menyenangkan hati teman.",
+    "explanation": "Berkata sopan terhadap makanan daerah teman menjaga perasaan dan kerukunan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-bhinneka-01-q11",
+    "skill_id": "pan-A-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "mcq",
+    "prompt": "Rambut teman ada yang lurus dan ada yang ikal. Kulit ada yang sawo matang dan ada yang terang. Semua itu adalah ...",
+    "audio_text": "Rambut teman ada yang lurus dan ikal. Kulit ada yang sawo matang dan terang. Semua itu adalah apa? Pilih: Ciri khas yang indah untuk disyukuri, Bahan untuk saling mengejek, Alasan untuk bertengkar, atau Hal yang harus disembunyikan.",
+    "options": [
+      "Ciri khas yang indah untuk disyukuri",
+      "Bahan untuk saling mengejek",
+      "Alasan untuk bertengkar",
+      "Hal yang harus disembunyikan"
+    ],
+    "answer": "Ciri khas yang indah untuk disyukuri",
+    "hint": "Setiap anak diciptakan unik dan istimewa.",
+    "explanation": "Perbedaan ciri fisik adalah karunia yang harus disyukuri dan dihargai.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-bhinneka-01-q12",
+    "skill_id": "pan-A-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "mcq",
+    "prompt": "Manakah contoh identitas diri yang benar?",
+    "audio_text": "Manakah contoh identitas diri yang benar? Pilih: Nama alamat dan hobi, Warna awan di langit, Harga mainan di toko, atau Jumlah daun di taman.",
+    "options": [
+      "Nama alamat dan hobi",
+      "Warna awan di langit",
+      "Harga mainan di toko",
+      "Jumlah daun di taman"
+    ],
+    "answer": "Nama alamat dan hobi",
+    "hint": "Identitas diri menjelaskan tentang siapa diri kita.",
+    "explanation": "Nama, alamat rumah, dan hobi merupakan bagian dari identitas diri.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-bhinneka-01-q13",
+    "skill_id": "pan-A-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "match",
+    "prompt": "Pasangkan contoh keberagaman dengan jenisnya!",
+    "audio_text": "Pasangkan contoh keberagaman dengan jenisnya: Melukis dan membaca, Bahasa Sunda dan Jawa, serta Rendang dan Gudeg.",
+    "options": [
+      "Melukis dan membaca=Keberagaman hobi",
+      "Bahasa Sunda dan Jawa=Keberagaman bahasa",
+      "Rendang dan Gudeg=Keberagaman makanan"
+    ],
+    "answer": "Melukis dan membaca=Keberagaman hobi|Bahasa Sunda dan Jawa=Keberagaman bahasa|Rendang dan Gudeg=Keberagaman makanan",
+    "hint": "Cocokkan kegiatan, bahasa daerah, dan makanan khas.",
+    "explanation": "Di Indonesia ada keberagaman hobi, bahasa daerah, dan makanan khas.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-bhinneka-01-q14",
+    "skill_id": "pan-A-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "match",
+    "prompt": "Pasangkan sikap baik dengan hasil yang dirasakan di kelas!",
+    "audio_text": "Pasangkan sikap baik dengan hasil di kelas: Menyapa teman baru, Menghargai perbedaan, dan Berbagi pensil warna.",
+    "options": [
+      "Menyapa teman baru=Teman merasa disambut",
+      "Menghargai perbedaan=Kelas menjadi rukun",
+      "Berbagi pensil warna=Belajar makin senang"
+    ],
+    "answer": "Menyapa teman baru=Teman merasa disambut|Menghargai perbedaan=Kelas menjadi rukun|Berbagi pensil warna=Belajar makin senang",
+    "hint": "Pikirkan perasaan baik yang muncul dari setiap sikap ramah.",
+    "explanation": "Sikap ramah, menghargai, dan berbagi membuat kelas terasa hangat dan rukun.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-bhinneka-01-q15",
+    "skill_id": "pan-A-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "order",
+    "prompt": "Urutkan cara berkenalan yang sopan dengan teman baru!",
+    "audio_text": "Urutkan cara berkenalan yang sopan dengan teman baru: Menanyakan nama teman, Mengucap salam dan tersenyum, Menyebutkan nama sendiri.",
+    "options": [
+      "Menanyakan nama teman",
+      "Mengucap salam dan tersenyum",
+      "Menyebutkan nama sendiri"
+    ],
+    "answer": "Mengucap salam dan tersenyum,Menyebutkan nama sendiri,Menanyakan nama teman",
+    "hint": "Mulai dengan salam ramah, sebutkan namamu, lalu tanya nama teman.",
+    "explanation": "Berkenalan yang sopan diawali salam, lalu menyebut nama diri, dan menanyakan nama teman.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-bhinneka-01-q16",
+    "skill_id": "pan-A-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "order",
+    "prompt": "Urutkan kata agar menjadi semboyan persatuan Indonesia!",
+    "audio_text": "Urutkan kata agar menjadi semboyan persatuan Indonesia: Ika, Bhinneka, Tunggal.",
+    "options": ["Ika", "Bhinneka", "Tunggal"],
+    "answer": "Bhinneka,Tunggal,Ika",
+    "hint": "Mulai dari kata Bhinneka.",
+    "explanation": "Semboyan negara Indonesia adalah Bhinneka Tunggal Ika.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-bhinneka-01-q17",
+    "skill_id": "pan-A-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "mcq",
+    "prompt": "Di kelas ada siswa pindahan dari luar kota yang masih malu-malu. Sikap terbaikmu adalah ...",
+    "audio_text": "Di kelas ada siswa pindahan dari luar kota yang masih malu-malu. Sikap terbaikmu adalah apa? Pilih: Mengajaknya berkenalan dan bermain bersama, Membiarkannya duduk sendirian, Menertawakan cara bicaranya, atau Tidak mau duduk dekatnya.",
+    "options": [
+      "Mengajaknya berkenalan dan bermain bersama",
+      "Membiarkannya duduk sendirian",
+      "Menertawakan cara bicaranya",
+      "Tidak mau duduk dekatnya"
+    ],
+    "answer": "Mengajaknya berkenalan dan bermain bersama",
+    "hint": "Teman baru akan senang jika disambut dengan hangat.",
+    "explanation": "Menyambut teman baru dengan ramah menumbuhkan persatuan di kelas.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-A-bhinneka-01-q18",
+    "skill_id": "pan-A-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "mcq",
+    "prompt": "Mengapa kita perlu menghargai perbedaan di antara teman sekolah?",
+    "audio_text": "Mengapa kita perlu menghargai perbedaan di antara teman sekolah? Pilih: Agar semua hidup rukun dan damai, Agar teman merasa takut, Agar kita selalu menang, atau Agar kelas menjadi sepi.",
+    "options": [
+      "Agar semua hidup rukun dan damai",
+      "Agar teman merasa takut",
+      "Agar kita selalu menang",
+      "Agar kelas menjadi sepi"
+    ],
+    "answer": "Agar semua hidup rukun dan damai",
+    "hint": "Rasa saling menghargai mencegah pertengkaran.",
+    "explanation": "Menghargai perbedaan membuat sekolah menjadi tempat yang rukun dan menyenangkan.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-A-bhinneka-01-q19",
+    "skill_id": "pan-A-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "match",
+    "prompt": "Pasangkan situasi perbedaan dengan sikap yang paling bijak!",
+    "audio_text": "Pasangkan situasi perbedaan dengan sikap yang paling bijak: Teman berbeda hobi, Teman berbeda daerah, dan Teman berbeda agama.",
+    "options": [
+      "Teman berbeda hobi=Tetap bermain rukun",
+      "Teman berbeda daerah=Menggunakan bahasa Indonesia",
+      "Teman berbeda agama=Menghormati waktu ibadah"
+    ],
+    "answer": "Teman berbeda hobi=Tetap bermain rukun|Teman berbeda daerah=Menggunakan bahasa Indonesia|Teman berbeda agama=Menghormati waktu ibadah",
+    "hint": "Cocokkan setiap situasi dengan sikap persatuan yang tepat.",
+    "explanation": "Kita menerapkan Bhinneka Tunggal Ika dengan rukun, ramah, dan saling menghormati.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-A-bhinneka-01-q20",
+    "skill_id": "pan-A-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "order",
+    "prompt": "Urutkan langkah saat memilih permainan bersama teman yang hobinya berbeda!",
+    "audio_text": "Urutkan langkah saat memilih permainan bersama teman yang hobinya berbeda: Bermain bergantian dengan senang, Mendengarkan usul semua teman, Menyepakati aturan main bersama.",
+    "options": [
+      "Bermain bergantian dengan senang",
+      "Mendengarkan usul semua teman",
+      "Menyepakati aturan main bersama"
+    ],
+    "answer": "Mendengarkan usul semua teman,Menyepakati aturan main bersama,Bermain bergantian dengan senang",
+    "hint": "Dengarkan usul dahulu, buat kesepakatan, lalu main bersama.",
+    "explanation": "Mendengarkan usul dan sepakat bersama membuat semua teman merasa dihargai.",
+    "difficulty": 3
+  }
+]

@@ -3,18 +3,20 @@
 Last updated: 2026-12-12
 
 ## Next up
-Merged and published **v1.6 (build 8)** on `main` (full studio UI overhaul: Sour Gummy + Quicksand static fonts, Chicago Montessori/Bunky/Prespa/My Stella/Limbus palette, 100% inanimate origami paper-boat Komo + 6 compact WebP illustrations, calm Area Orang Tua). Voice plan: docs/voice-clips.md, docs/voice-pack.md.
-1. **Expand Kelas 1 (Fase A) to a full 1-month+ curriculum + "Jenis Sekolah" switch (SD Umum vs SD Swasta/Islam)** — fill out Pancasila (4–6 topics), PAI & Budi Pekerti (6–8 topics, Salafus Saleh–friendly), Bahasa Inggris (6 topics), Seni Rupa (4–6 projects), plus optional early Sains for private schools.
-2. Make the voice clips with **Gemini 3.8 Flash + 3.8 Flash-Lite TTS** (`gemini-3.8-flash-tts` + `gemini-3.8-flash-lite-tts`, voice `Kore`, free tier = 20 batches/day total, ~1,450 clips/day, \$0). Progress: **1,025 / 13,610 clips done** (`182` batches remaining = ~9 days, `0` stuck, `12.80 MB`). Scheduled automation **Daily Haho Voice Batches** is ON (runs daily at 15:15 WIB after the 15:00 WIB quota reset).
-3. `python3 scripts/voice/make_pack.py --clips build/voice/gemini/clips`, then upload to a GitHub release tagged `voice-pack` (tell user before uploading; must NOT be marked "latest" via `--latest=false`).
-4. Firestore rules: tests pass (6/6). User logs in with the account owning the AI Studio project, then `npx firebase-tools deploy --only firestore:rules --project <id>`.
-5. Duplicate child after v1.4 on two devices (Tab S2 + A55).
-6. Expand Kelas 2–6 thin subjects next (IPAS, Pancasila, B. Inggris, PAI, Seni).
+Merged and published **v1.7 (build 9)** on `main` (Kelas 1 full-month lessons, Jenis Sekolah switch `SD Umum` vs `SD Swasta / Islam`, and two-device duplicate-child sync fix). Firestore security rules are also live on `gen-lang-client-0988765384`.
+1. Let **Daily Haho Voice Batches** finish generating the offline voice clips (`gemini-3.8-flash-tts` + `gemini-3.8-flash-lite-tts`, voice `Kore`, 20 free batches/day, ~1,450 clips/day, \$0). After the current queue finishes, re-dump `texts.json` to add clips for the new Kelas 1 lessons too.
+2. `python3 scripts/voice/make_pack.py --clips build/voice/gemini/clips`, then upload to a GitHub release tagged `voice-pack` (ask user first; must NOT be marked "latest" via `--latest=false`).
+3. Expand Kelas 2–6 thin subjects next (IPAS, Pancasila, B. Inggris, PAI, Seni).
 
 First prompt to type:
-> Read docs/progress.md. Start Next up item 1: add the Jenis Sekolah switch and expand Kelas 1 (Pancasila, PAI, Bahasa Inggris, Seni Rupa) for a full month of learning.
+> Read docs/progress.md. Check offline voice clip progress, or start expanding Kelas 2–6 thin subjects.
 
 ## History
+- 2026-12-12: Released **v1.7 (build 9)** to `main` and deployed `firestore.rules` (6/6 emulator tests pass, live on `gen-lang-client-0988765384`):
+  - **Kelas 1 full-month curriculum**: +25 topics (+360 drill items, +2 scenarios, +5 inanimate Seni Rupa projects). Pancasila K1 `1 -> 6`, PAI K1 `1 -> 7` (Salafus Saleh–friendly, all `needs_parent_review: true`), Bahasa Inggris K1 `1 -> 6`, Seni Rupa K1 `1 -> 6`, plus new **Sains Dini** (`ipas/fase_a.json`, 4 K1 topics).
+  - **Jenis Sekolah switch** (`SD Umum` vs `SD Swasta / Islam`): Room DB v9 (`MIGRATION_8_9`), Cloud Sync + `firestore.rules`, Parent Area & New Child UI, unlocks Sains Dini in Kelas 1–2 and presets Bahasa Arab.
+  - **Two-device duplicate-child fix**: `CloudKeys.planDeduplication` + `CurriculumRepository.deduplicateLocalChildren` deterministically merges same-name/same-grade duplicates into the smallest `cloudKey` without losing progress, mastery, stars, stickers, or artwork, and deletes the duplicate doc from Firestore; blank `"Anak 1"` on a fresh second device is cleanly replaced on sign-in.
+  - Verified: `verify_content.py` (0 errors, 0 warnings), `periksa_bahasa.py` (0 findings), `check_coverage.py` (GATES PASS), `:app:testDebugUnitTest` (incl. `SchoolTypeTest` & `CloudKeysTest`) PASS, `firestore.test.js` (6/6 PASS).
 - 2026-12-12: Released **v1.6 (build 8)** to `main`: complete 13-screen studio UI overhaul (static Android 7.0-safe `Sour Gummy` + `Quicksand` fonts, bold Chicago Montessori/Bunky/Prespa/MY STELLA/Limbus palette, 100%-inanimate origami boat `KomoMascot`, 6 compact WebP illustrations = `322 KB` total, auto-contrast `HahoButton`, calm `#F6F7FA` Area Orang Tua). Verified with `periksa_bahasa.py` (0 findings), unit tests, debug build, and real `UiAuditTest` screenshots on `tabs2-land` and `phone`.
 - 2026-12-12: Added finalized UI redesign art direction & Google AI Studio / Nano Banana 3 Master Prompt (`docs/redesign-prompt.md`) plus 3 approved 100%-inanimate studio mockups (`refs/redesign/login-tablet.jpg`, `home-tablet.jpg`, `phone-screens.jpg`; `Sour Gummy` solid navy + `Quicksand`, Chicago Montessori/Bunky/Prespa/My Stella/Limbus direction).
 - 2026-12-12: Released **v1.5.1 (build 7)** to `main`: added `res/xml/network_security_config.xml` + `res/raw/modern_roots.pem` (ISRG Root X1/X2, Sectigo Root E46/R46, USERTrust, DigiCert G2/G3, GTS R1–R4) so Android 7.0 (Samsung Galaxy Tab S2) trusts GitHub's TLS certificates for in-app updates and future voice-pack downloads. Verified with `openssl s_client -tls1_2` and `NetworkTrustTest`.

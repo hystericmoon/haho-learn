@@ -236,6 +236,7 @@ class CloudSyncRepository(
             val safeColor = safeAvatarColor(child.avatarColor)
             val safeStars = child.totalStars.coerceIn(0, 1_000_000).toLong()
             val safeStickers = child.totalStickers.coerceIn(0, 10_000).toLong()
+            val safeSchoolType = if (child.schoolType == "swasta_islam") "swasta_islam" else "umum"
 
             val exists = docRef.get().await().exists()
             if (exists) {
@@ -247,6 +248,7 @@ class CloudSyncRepository(
                         "totalStars" to safeStars,
                         "totalStickers" to safeStickers,
                         "arabicEnabled" to child.arabicEnabled,
+                        "schoolType" to safeSchoolType,
                         "updatedAt" to FieldValue.serverTimestamp()
                     )
                 ).await()
@@ -261,6 +263,7 @@ class CloudSyncRepository(
                         "totalStars" to safeStars,
                         "totalStickers" to safeStickers,
                         "arabicEnabled" to child.arabicEnabled,
+                        "schoolType" to safeSchoolType,
                         "createdAt" to FieldValue.serverTimestamp(),
                         "updatedAt" to FieldValue.serverTimestamp()
                     )

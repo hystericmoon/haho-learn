@@ -25,6 +25,124 @@
             }
           ],
           "items_file": "items/pai-A-01.json"
+        },
+        {
+          "id": "pai-A-akhlak-02",
+          "title": "Adab Makan, Minum, dan Mengucap Salam",
+          "kelas": 1,
+          "order": 6,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-A-akhlak-02-s1",
+              "desc": "Membiasakan adab makan dan minum sesuai tuntunan Nabi serta mengucap salam dengan santun",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-A-akhlak-02.json"
+        }
+      ]
+    },
+    {
+      "id": "pai-A-quran",
+      "name": "Al-Qur'an & Hadis",
+      "cp_text": "Peserta didik mengenal huruf hijaiah dan harakatnya secara sederhana, mengenal surah-surah pendek Al-Qur'an seperti Al-Fatihah dan Al-Ikhlas, serta membiasakan adab terhadap Al-Qur'an.",
+      "topics": [
+        {
+          "id": "pai-A-quran-01",
+          "title": "Huruf Hijaiah dan Harakat Dasar",
+          "kelas": 1,
+          "order": 2,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-A-quran-01-s1",
+              "desc": "Mengenal huruf hijaiah dasar serta bunyi harakat fathah, kasrah, dan damah",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-A-quran-01.json"
+        },
+        {
+          "id": "pai-A-quran-02",
+          "title": "Mengenal Surah Al-Fatihah dan Al-Ikhlas",
+          "kelas": 1,
+          "order": 3,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-A-quran-02-s1",
+              "desc": "Mengenal isi pokok Surah Al-Fatihah dan Surah Al-Ikhlas serta adab membaca Al-Qur'an",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-A-quran-02.json"
+        }
+      ]
+    },
+    {
+      "id": "pai-A-akidah",
+      "name": "Akidah & Tauhid",
+      "cp_text": "Peserta didik mengenal enam rukun iman, keesaan Allah sebagai Pencipta alam semesta, serta dua kalimat syahadat dan sifat kasih sayang Allah (Ar-Rahman dan Ar-Rahim).",
+      "topics": [
+        {
+          "id": "pai-A-akidah-01",
+          "title": "Rukun Iman dan Mengenal Allah Pencipta",
+          "kelas": 1,
+          "order": 4,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-A-akidah-01-s1",
+              "desc": "Mengenal enam rukun iman, dua kalimat syahadat, serta Allah Yang Maha Esa dan Maha Pengasih",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-A-akidah-01.json"
+        }
+      ]
+    },
+    {
+      "id": "pai-A-fikih",
+      "name": "Fikih & Ibadah",
+      "cp_text": "Peserta didik mengenal lima rukun Islam, tata cara bersuci (taharah) dan wudu secara sederhana, serta menjaga kebersihan diri sebelum beribadah.",
+      "topics": [
+        {
+          "id": "pai-A-fikih-01",
+          "title": "Rukun Islam, Bersuci, dan Wudu",
+          "kelas": 1,
+          "order": 5,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-A-fikih-01-s1",
+              "desc": "Mengenal lima rukun Islam, menjaga kebersihan, dan urutan wudu yang benar",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-A-fikih-01.json"
+        }
+      ]
+    },
+    {
+      "id": "pai-A-sejarah",
+      "name": "Kisah Teladan Nabi",
+      "cp_text": "Peserta didik mengenal kisah keteladanan Nabi Adam a.s. sebagai manusia pertama dan akhlak mulia Nabi Muhammad saw. seperti jujur, amanah, dan penyayang.",
+      "topics": [
+        {
+          "id": "pai-A-sejarah-01",
+          "title": "Kisah Teladan Nabi Adam dan Nabi Muhammad",
+          "kelas": 1,
+          "order": 7,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-A-sejarah-01-s1",
+              "desc": "Meneladani sifat jujur, amanah, dan mudah memohon ampun dari kisah para nabi",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-A-sejarah-01.json"
         }
       ]
     }

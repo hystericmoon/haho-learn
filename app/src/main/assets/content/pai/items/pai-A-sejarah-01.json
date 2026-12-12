@@ -1,0 +1,331 @@
+[
+  {
+    "id": "pai-A-sejarah-01-q1",
+    "skill_id": "pai-A-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "mcq",
+    "prompt": "Siapakah manusia pertama sekaligus nabi pertama yang diciptakan Allah?",
+    "audio_text": "Siapakah manusia pertama sekaligus nabi pertama yang diciptakan Allah? Pilih: Nabi Adam, Nabi Nuh, Nabi Ibrahim, atau Nabi Musa.",
+    "options": ["Nabi Adam", "Nabi Nuh", "Nabi Ibrahim", "Nabi Musa"],
+    "answer": "Nabi Adam",
+    "hint": "Beliau adalah bapak seluruh umat manusia.",
+    "explanation": "Nabi Adam alaihissalam adalah manusia pertama dan nabi pertama yang diciptakan Allah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-sejarah-01-q2",
+    "skill_id": "pai-A-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "mcq",
+    "prompt": "Allah menciptakan Nabi Adam a.s. dari ...",
+    "audio_text": "Allah menciptakan Nabi Adam dari apa? Pilih: Tanah, Api, Cahaya, atau Batu bara.",
+    "options": ["Tanah", "Api", "Cahaya", "Batu bara"],
+    "answer": "Tanah",
+    "hint": "Malaikat dari cahaya, sedangkan Nabi Adam dari tanah.",
+    "explanation": "Allah menciptakan Nabi Adam a.s. dari tanah liat dengan kekuasaan-Nya.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-sejarah-01-q3",
+    "skill_id": "pai-A-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "mcq",
+    "prompt": "Ketika Nabi Adam a.s. melakukan kesalahan karena tergoda setan, beliau segera ...",
+    "audio_text": "Ketika Nabi Adam melakukan kesalahan, beliau segera melakukan apa? Pilih: Mengakui salah dan memohon ampun kepada Allah, Menyalahkan orang lain, Menyombongkan diri, atau Marah-marah.",
+    "options": [
+      "Mengakui salah dan memohon ampun kepada Allah",
+      "Menyalahkan orang lain",
+      "Menyombongkan diri",
+      "Marah-marah"
+    ],
+    "answer": "Mengakui salah dan memohon ampun kepada Allah",
+    "hint": "Inilah teladan bertaubat dan meminta maaf saat bersalah.",
+    "explanation": "Nabi Adam a.s. langsung mengakui kesalahannya dan bertaubat sehingga Allah mengampuninya.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-sejarah-01-q4",
+    "skill_id": "pai-A-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "mcq",
+    "prompt": "Nabi terakhir yang diutus Allah untuk seluruh umat manusia adalah ...",
+    "audio_text": "Nabi terakhir yang diutus Allah untuk seluruh umat manusia adalah siapa? Pilih: Nabi Muhammad, Nabi Isa, Nabi Daud, atau Nabi Yusuf.",
+    "options": ["Nabi Muhammad", "Nabi Isa", "Nabi Daud", "Nabi Yusuf"],
+    "answer": "Nabi Muhammad",
+    "hint": "Beliau penerima wahyu Al-Qur'an dan teladan terbaik kita.",
+    "explanation": "Nabi Muhammad saw. adalah penutup para nabi dan rasul.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-sejarah-01-q5",
+    "skill_id": "pai-A-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "mcq",
+    "prompt": "Di kota manakah Nabi Muhammad saw. dilahirkan?",
+    "audio_text": "Di kota manakah Nabi Muhammad dilahirkan? Pilih: Makkah, Jakarta, Mesir, atau Yaman.",
+    "options": ["Makkah", "Jakarta", "Mesir", "Yaman"],
+    "answer": "Makkah",
+    "hint": "Kota tempat berdirinya Ka'bah.",
+    "explanation": "Nabi Muhammad saw. lahir di kota Makkah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-sejarah-01-q6",
+    "skill_id": "pai-A-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "mcq",
+    "prompt": "Sejak muda, penduduk Makkah memberi Nabi Muhammad saw. gelar Al-Amin. Arti Al-Amin adalah ...",
+    "audio_text": "Arti gelar Al-Amin yang diberikan kepada Nabi Muhammad adalah apa? Pilih: Orang yang dapat dipercaya, Orang yang paling kaya, Orang yang paling tinggi, atau Orang yang suka marah.",
+    "options": [
+      "Orang yang dapat dipercaya",
+      "Orang yang paling kaya",
+      "Orang yang paling tinggi",
+      "Orang yang suka marah"
+    ],
+    "answer": "Orang yang dapat dipercaya",
+    "hint": "Beliau tidak pernah berdusta dan selalu menjaga amanah.",
+    "explanation": "Al-Amin berarti orang yang sangat jujur dan dapat dipercaya.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-sejarah-01-q7",
+    "skill_id": "pai-A-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "mcq",
+    "prompt": "Nama ayah dan ibu Nabi Muhammad saw. adalah ...",
+    "audio_text": "Nama ayah dan ibu Nabi Muhammad adalah siapa? Pilih: Abdullah dan Aminah, Ibrahim dan Hajar, Zakaria dan Maryam, atau Imran dan Khadijah.",
+    "options": [
+      "Abdullah dan Aminah",
+      "Ibrahim dan Hajar",
+      "Zakaria dan Maryam",
+      "Imran dan Khadijah"
+    ],
+    "answer": "Abdullah dan Aminah",
+    "hint": "Ayahnya Abdullah dan ibunya Aminah.",
+    "explanation": "Ayah Nabi Muhammad saw. bernama Abdullah dan ibunya bernama Aminah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-sejarah-01-q8",
+    "skill_id": "pai-A-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "mcq",
+    "prompt": "Sikap Nabi Muhammad saw. kepada anak-anak kecil adalah ...",
+    "audio_text": "Sikap Nabi Muhammad kepada anak-anak kecil adalah bagaimana? Pilih: Lembut menyapa dengan salam dan penyayang, Keras dan pemarah, Tidak mau menyapa, atau Menakut-nakuti.",
+    "options": [
+      "Lembut menyapa dengan salam dan penyayang",
+      "Keras dan pemarah",
+      "Tidak mau menyapa",
+      "Menakut-nakuti"
+    ],
+    "answer": "Lembut menyapa dengan salam dan penyayang",
+    "hint": "Beliau bahkan sering mendahului mengucap salam saat melewati anak-anak.",
+    "explanation": "Rasulullah saw. sangat menyayangi anak-anak, berbicara lembut, dan menyapa mereka dengan salam.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-sejarah-01-q9",
+    "skill_id": "pai-A-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "mcq",
+    "prompt": "Mengapa Allah memuliakan Nabi Adam a.s. di hadapan para malaikat?",
+    "audio_text": "Mengapa Allah memuliakan Nabi Adam di hadapan para malaikat? Pilih: Allah mengajarkan nama-nama segala benda kepadanya, Karena beliau paling kaya, Karena beliau sombong, atau Karena beliau punya istana.",
+    "options": [
+      "Allah mengajarkan nama-nama segala benda kepadanya",
+      "Karena beliau paling kaya",
+      "Karena beliau sombong",
+      "Karena beliau punya istana"
+    ],
+    "answer": "Allah mengajarkan nama-nama segala benda kepadanya",
+    "hint": "Kisah ini mengajarkan pentingnya ilmu yang bermanfaat.",
+    "explanation": "Allah mengajarkan ilmu kepada Nabi Adam a.s. sehingga kita pun semangat belajar ilmu yang baik.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-sejarah-01-q10",
+    "skill_id": "pai-A-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "mcq",
+    "prompt": "Siapakah kakek Nabi Muhammad saw. yang mengasuh beliau dengan penuh kasih sayang setelah ibunya wafat?",
+    "audio_text": "Siapakah kakek Nabi Muhammad yang mengasuh beliau setelah ibunya wafat? Pilih: Abdul Muthalib, Abu Lahab, Abu Jahal, atau Firaun.",
+    "options": ["Abdul Muthalib", "Abu Lahab", "Abu Jahal", "Firaun"],
+    "answer": "Abdul Muthalib",
+    "hint": "Setelah kakeknya wafat, beliau diasuh pamannya Abu Thalib.",
+    "explanation": "Kakek Nabi Muhammad saw. bernama Abdul Muthalib yang sangat menyayangi cucunya.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-sejarah-01-q11",
+    "skill_id": "pai-A-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "mcq",
+    "prompt": "Saat kamu meneladani sifat jujur Nabi Muhammad saw. di sekolah, yang kamu lakukan adalah ...",
+    "audio_text": "Saat meneladani sifat jujur Nabi Muhammad di sekolah, yang kamu lakukan adalah apa? Pilih: Berkata apa adanya dan mengembalikan barang temuan, Menyembunyikan pensil teman, Berbohong saat lupa tugas, atau Menyontek jawaban.",
+    "options": [
+      "Berkata apa adanya dan mengembalikan barang temuan",
+      "Menyembunyikan pensil teman",
+      "Berbohong saat lupa tugas",
+      "Menyontek jawaban"
+    ],
+    "answer": "Berkata apa adanya dan mengembalikan barang temuan",
+    "hint": "Orang jujur dipercaya teman dan dicintai Allah.",
+    "explanation": "Berkata jujur dan mengembalikan barang milik orang lain adalah cerminan sifat Al-Amin.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-sejarah-01-q12",
+    "skill_id": "pai-A-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "mcq",
+    "prompt": "Ketika mendengar nama Nabi Muhammad disebut, kita disunahkan berselawat dengan mengucapkan ...",
+    "audio_text": "Ketika mendengar nama Nabi Muhammad disebut, kita disunahkan mengucapkan apa? Pilih: Shallallahu alaihi wa sallam, Sampai jumpa, Selamat siang, atau Terima kasih.",
+    "options": [
+      "Shallallahu alaihi wa sallam",
+      "Sampai jumpa",
+      "Selamat siang",
+      "Terima kasih"
+    ],
+    "answer": "Shallallahu alaihi wa sallam",
+    "hint": "Ucapan doa selawat dan salam kepada Rasulullah.",
+    "explanation": "Mengucapkan Shallallahu 'alaihi wa sallam adalah bukti cinta dan penghormatan kita kepada Nabi Muhammad saw.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-sejarah-01-q13",
+    "skill_id": "pai-A-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "match",
+    "prompt": "Pasangkan kisah nabi dengan keteladanan yang kita pelajari!",
+    "audio_text": "Pasangkan kisah nabi dengan keteladanan: Nabi Adam bertaubat, Nabi Muhammad bergelar Al-Amin, dan Nabi Muhammad menyayangi anak.",
+    "options": [
+      "Nabi Adam bertaubat=Segera minta maaf saat salah",
+      "Nabi Muhammad bergelar Al-Amin=Selalu jujur dan dipercaya",
+      "Nabi Muhammad menyayangi anak=Berbicara lembut kepada teman"
+    ],
+    "answer": "Nabi Adam bertaubat=Segera minta maaf saat salah|Nabi Muhammad bergelar Al-Amin=Selalu jujur dan dipercaya|Nabi Muhammad menyayangi anak=Berbicara lembut kepada teman",
+    "hint": "Hubungkan sifat mulia nabi dengan kebiasaan baik kita.",
+    "explanation": "Dari para nabi kita belajar bertaubat, jujur, dan berkasih sayang.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-sejarah-01-q14",
+    "skill_id": "pai-A-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "match",
+    "prompt": "Pasangkan nama dalam keluarga Nabi Muhammad saw. dengan hubungannya!",
+    "audio_text": "Pasangkan nama keluarga Nabi Muhammad dengan hubungannya: Abdullah, Aminah, dan Abdul Muthalib.",
+    "options": [
+      "Abdullah=Ayah Nabi Muhammad",
+      "Aminah=Ibu Nabi Muhammad",
+      "Abdul Muthalib=Kakek Nabi Muhammad"
+    ],
+    "answer": "Abdullah=Ayah Nabi Muhammad|Aminah=Ibu Nabi Muhammad|Abdul Muthalib=Kakek Nabi Muhammad",
+    "hint": "Ingat ayah, ibu, dan kakek Nabi saw.",
+    "explanation": "Abdullah adalah ayah, Aminah adalah ibu, dan Abdul Muthalib adalah kakek Nabi Muhammad saw.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-sejarah-01-q15",
+    "skill_id": "pai-A-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "order",
+    "prompt": "Urutkan teladan yang benar ketika kamu tidak sengaja berbuat salah!",
+    "audio_text": "Urutkan teladan saat tidak sengaja berbuat salah: Berusaha tidak mengulangi kesalahan, Menyadari kesalahan yang dilakukan, Memohon ampun kepada Allah dan minta maaf.",
+    "options": [
+      "Berusaha tidak mengulangi kesalahan",
+      "Menyadari kesalahan yang dilakukan",
+      "Memohon ampun kepada Allah dan minta maaf"
+    ],
+    "answer": "Menyadari kesalahan yang dilakukan,Memohon ampun kepada Allah dan minta maaf,Berusaha tidak mengulangi kesalahan",
+    "hint": "Meneladani taubat Nabi Adam a.s.: sadar salah, minta ampun, lalu perbaiki diri.",
+    "explanation": "Sadar atas kesalahan, segera bertaubat dan minta maaf, lalu memperbaiki diri adalah akhlak mulia.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-sejarah-01-q16",
+    "skill_id": "pai-A-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "order",
+    "prompt": "Urutkan masa kecil Nabi Muhammad saw. dari lahir hingga diasuh paman!",
+    "audio_text": "Urutkan masa kecil Nabi Muhammad: Diasuh kakeknya Abdul Muthalib, Lahir di Makkah dalam keadaan yatim, Diasuh pamannya Abu Thalib.",
+    "options": [
+      "Diasuh kakeknya Abdul Muthalib",
+      "Lahir di Makkah dalam keadaan yatim",
+      "Diasuh pamannya Abu Thalib"
+    ],
+    "answer": "Lahir di Makkah dalam keadaan yatim,Diasuh kakeknya Abdul Muthalib,Diasuh pamannya Abu Thalib",
+    "hint": "Mulai saat lahir di Makkah, lalu diasuh kakek, lalu diasuh paman.",
+    "explanation": "Nabi lahir yatim di Makkah, lalu diasuh kakeknya Abdul Muthalib, kemudian pamannya Abu Thalib.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-sejarah-01-q17",
+    "skill_id": "pai-A-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "mcq",
+    "prompt": "Sifat buruk Iblis yang membuat Iblis diusir dari surga dan harus kita jauhi adalah ...",
+    "audio_text": "Sifat buruk Iblis yang harus kita jauhi adalah apa? Pilih: Sombong dan menolak perintah Allah, Rajin belajar, Suka menolong, atau Rendah hati.",
+    "options": [
+      "Sombong dan menolak perintah Allah",
+      "Rajin belajar",
+      "Suka menolong",
+      "Rendah hati"
+    ],
+    "answer": "Sombong dan menolak perintah Allah",
+    "hint": "Iblis merasa dirinya lebih baik daripada Nabi Adam a.s.",
+    "explanation": "Kesombongan membuat seseorang menolak kebenaran. Kita harus selalu rendah hati dan taat kepada Allah.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-A-sejarah-01-q18",
+    "skill_id": "pai-A-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "mcq",
+    "prompt": "Ketika dititipi penghapus oleh teman sampai pulang sekolah, sikap amanah meneladani Al-Amin adalah ...",
+    "audio_text": "Ketika dititipi penghapus oleh teman sampai pulang sekolah, sikap amanah adalah apa? Pilih: Menjaganya baik-baik dan mengembalikannya utuh, Menukarnya dengan yang rusak, Menghilangkannya lalu diam, atau Memakainya tanpa izin.",
+    "options": [
+      "Menjaganya baik-baik dan mengembalikannya utuh",
+      "Menukarnya dengan yang rusak",
+      "Menghilangkannya lalu diam",
+      "Memakainya tanpa izin"
+    ],
+    "answer": "Menjaganya baik-baik dan mengembalikannya utuh",
+    "hint": "Amanah berarti menjaga kepercayaan orang lain.",
+    "explanation": "Menjaga titipan dengan baik dan mengembalikannya utuh meneladani sifat amanah Rasulullah saw.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-A-sejarah-01-q19",
+    "skill_id": "pai-A-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "match",
+    "prompt": "Pasangkan sifat mulia dengan lawan sifat yang harus dijauhi!",
+    "audio_text": "Pasangkan sifat mulia dengan lawannya: Jujur, Rendah hati, dan Amanah.",
+    "options": [
+      "Jujur=Dusta",
+      "Rendah hati=Sombong",
+      "Amanah=Khianat"
+    ],
+    "answer": "Jujur=Dusta|Rendah hati=Sombong|Amanah=Khianat",
+    "hint": "Pilih sifat buruk yang berlawanan dengan tiap sifat mulia.",
+    "explanation": "Anak muslim memilih jujur, rendah hati, dan amanah serta menjauhi dusta, sombong, dan khianat.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-A-sejarah-01-q20",
+    "skill_id": "pai-A-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "order",
+    "prompt": "Urutkan cara meneladani sifat Nabi Muhammad saw. saat membantu di rumah!",
+    "audio_text": "Urutkan cara meneladani Nabi saat membantu di rumah: Mengucap Alhamdulillah setelah selesai, Mendengarkan permintaan orang tua dengan ramah, Melakukan tugas dengan jujur dan sungguh-sungguh.",
+    "options": [
+      "Mengucap Alhamdulillah setelah selesai",
+      "Mendengarkan permintaan orang tua dengan ramah",
+      "Melakukan tugas dengan jujur dan sungguh-sungguh"
+    ],
+    "answer": "Mendengarkan permintaan orang tua dengan ramah,Melakukan tugas dengan jujur dan sungguh-sungguh,Mengucap Alhamdulillah setelah selesai",
+    "hint": "Dengarkan dahulu, kerjakan sungguh-sungguh, lalu bersyukur.",
+    "explanation": "Menolong orang tua dengan ramah, sungguh-sungguh, dan bersyukur adalah akhlak mulia.",
+    "difficulty": 3
+  }
+]

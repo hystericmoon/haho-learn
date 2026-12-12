@@ -82,7 +82,7 @@ class CurriculumUnitTest {
             "bindonesia" to listOf("A", "B", "C"),
             "pancasila" to listOf("A", "B", "C"),
             "seni" to listOf("A", "B", "C"),
-            "ipas" to listOf("B", "C"),
+            "ipas" to listOf("A", "B", "C"),
             "binggris" to listOf("A", "B", "C"),
             "pai" to listOf("A", "B", "C")
         )

@@ -24,6 +24,55 @@
             }
           ],
           "items_file": "items/pan-A-simbol-01.json"
+        },
+        {
+          "id": "pan-A-pancasila-02",
+          "title": "Bendera, Lagu Kebangsaan, dan Sila di Rumah",
+          "kelas": 1,
+          "order": 2,
+          "skills": [
+            {
+              "id": "pan-A-pancasila-02-s1",
+              "desc": "Mengenal bendera Merah Putih, lagu Indonesia Raya, dan penerapan sila Pancasila di rumah",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pan-A-pancasila-02.json"
+        }
+      ]
+    },
+    {
+      "id": "pan-A-uud",
+      "name": "Aturan di Keluarga",
+      "cp_text": "Mengenal aturan di lingkungan keluarga; menunjukkan dan menceritakan sikap mematuhi aturan di lingkungan keluarga.",
+      "topics": [
+        {
+          "id": "pan-A-uud-01",
+          "title": "Mengenal Aturan di Rumah",
+          "kelas": 1,
+          "order": 3,
+          "skills": [
+            {
+              "id": "pan-A-uud-01-s1",
+              "desc": "Mengenali contoh aturan harian di rumah dan manfaat mematuhinya",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pan-A-uud-01.json"
+        },
+        {
+          "id": "pan-A-uud-02",
+          "title": "Patuh Aturan Bersama Keluarga",
+          "kelas": 1,
+          "order": 4,
+          "skills": [
+            {
+              "id": "pan-A-uud-02-s1",
+              "desc": "Memilih sikap tertib dan bertanggung jawab saat menjalankan aturan di rumah",
+              "activity_type": "scenario"
+            }
+          ],
+          "items_file": "items/pan-A-uud-02.json"
         }
       ]
     },
@@ -33,10 +82,24 @@
       "cp_text": "Mengenal semboyan Bhinneka Tunggal Ika; mengidentifikasi dan menghargai identitas dirinya sesuai dengan jenis kelamin, hobi, bahasa, serta agama dan kepercayaan di lingkungan sekitar.",
       "topics": [
         {
+          "id": "pan-A-bhinneka-01",
+          "title": "Aku, Teman, dan Bhinneka Tunggal Ika",
+          "kelas": 1,
+          "order": 5,
+          "skills": [
+            {
+              "id": "pan-A-bhinneka-01-s1",
+              "desc": "Mengenal identitas diri, keberagaman hobi dan bahasa teman, serta semboyan Bhinneka Tunggal Ika",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pan-A-bhinneka-01.json"
+        },
+        {
           "id": "pan-A-nilai-01",
           "title": "Bermain Rukun di Halaman Sekolah",
           "kelas": 2,
-          "order": 2,
+          "order": 6,
           "skills": [
             {
               "id": "pan-A-nilai-01-s1",
@@ -45,6 +108,27 @@
             }
           ],
           "items_file": "items/pan-A-nilai-01.json"
+        }
+      ]
+    },
+    {
+      "id": "pan-A-nkri",
+      "name": "Lingkungan & Kerja Sama",
+      "cp_text": "Mengenal karakteristik lingkungan tempat tinggal dan sekolah, sebagai bagian dari wilayah Negara Kesatuan Republik Indonesia; menceritakan dan mempraktikkan bekerja sama menjaga lingkungan sekitar dalam keberagaman.",
+      "topics": [
+        {
+          "id": "pan-A-nkri-01",
+          "title": "Kerja Sama Menjaga Rumah dan Sekolah",
+          "kelas": 1,
+          "order": 6,
+          "skills": [
+            {
+              "id": "pan-A-nkri-01-s1",
+              "desc": "Memilih sikap bekerja sama menjaga kebersihan rumah, kelas, dan lingkungan sekitar",
+              "activity_type": "scenario"
+            }
+          ],
+          "items_file": "items/pan-A-nkri-01.json"
         }
       ]
     }

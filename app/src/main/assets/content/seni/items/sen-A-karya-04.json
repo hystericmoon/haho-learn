@@ -1,0 +1,18 @@
+{
+  "id": "sen-A-karya-04",
+  "cp_ref": "046/H/KR/2025:sen-A-menciptakan",
+  "title": "Hiasan Lipat Simetri Pelangi",
+  "prompt": "Lihat garis putus-putus di tengah kanvas! Gambar bentuk bintang, lengkungan pelangi, atau lentera yang sama besar di sisi kiri dan sisi kanan.",
+  "audio_text": "Lihat garis tengah di kanvas! Ayo gambar hiasan bintang atau lentera warna pelangi yang sama indah di sebelah kiri dan kanan.",
+  "steps": [
+    "Gambar setengah bentuk lentera atau bunga besar di sebelah kiri garis tengah.",
+    "Tiru bentuk yang sama di sebelah kanan garis agar seimbang kiri dan kanan.",
+    "Hiasi kedua sisinya dengan titik dan lengkungan warna pelangi."
+  ],
+  "guide_type": "symmetry",
+  "reflection_prompts": [
+    "Apakah gambar di sisi kiri dan sisi kananmu sudah terlihat seimbang?",
+    "Hiasan apa yang kamu buat hari ini?"
+  ],
+  "reflection_tags": ["Seimbang kiri-kanan", "Warna pelangi", "Aku teliti", "Keren dan rapi!"]
+}
