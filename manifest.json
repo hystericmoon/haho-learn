@@ -1,9 +1,9 @@
 {
-  "latest_version_code": 5,
-  "latest_version_name": "1.4",
-  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.4/haho-learn-v1.4.apk",
+  "latest_version_code": 6,
+  "latest_version_name": "1.5",
+  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.5/haho-learn-v1.5.apk",
   "store_url": "https://github.com/hystericmoon/haho-learn/releases/latest",
-  "release_notes": "Pembaruan v1.4: jika suara Gemini belum bisa dipakai, aplikasi langsung beralih ke suara tablet tanpa menunggu. Orang tua bisa melihat status suara Gemini dan menekan \"Coba lagi\" di pengaturan suara.",
+  "release_notes": "Pembaruan v1.5: banyak materi baru Matematika (45 topik), Bahasa Indonesia (36 topik dan latihan menyimak), serta mata pelajaran baru Bahasa Arab (bisa diaktifkan di Area Orang Tua). Suara pelajaran kini siap diunduh terpisah di Area Orang Tua saat paket suara sudah tersedia.",
   "content_version": 1,
   "content_files": []
 }

@@ -1,80 +1,138 @@
 #!/usr/bin/env python3
-"""Step 2: send open batches to Gemini TTS. Key from env GEMINI_API_KEY only.
+"""Step 2: send open batches to Gemini TTS. Key from env GEMINI_API_KEY or .env.
 
-Saves build/voice/incoming/NNN.wav. Stops cleanly on HTTP 429.
-  --max N   send at most N batches
+Saves build/voice/gemini/incoming/NNN.wav. Stops cleanly on HTTP 429.
+  --max N      send at most N batches
+  --model ID   override model (default: gemini-3.8-flash-tts)
+  --voice NAME override voice (default: Kore)
+  --delay SEC  pause between requests to stay under RPM limits (default: 6.5)
 """
 import argparse
 import base64
 import json
-import os
 import sys
+import time
 import urllib.error
 import urllib.request
 import wave
 from common import *
 
-MODEL = "gemini-3.1-flash-tts-preview"
-VOICE_NAME = "Kore"
-URL = f"https://generativelanguage.googleapis.com/v1beta/models/{MODEL}:generateContent"
+DEFAULT_MODELS = "gemini-3.8-flash-tts,gemini-3.8-flash-lite-tts"
+DEFAULT_VOICE = "Kore"
 
 
-def synth(text, key):
+def synth(text, key, model, voice):
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
     body = {
         "contents": [{"parts": [{"text": text}]}],
         "generationConfig": {
             "responseModalities": ["AUDIO"],
-            "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOICE_NAME}}},
+            "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}},
         },
     }
     req = urllib.request.Request(
-        URL, data=json.dumps(body).encode(),
+        url, data=json.dumps(body).encode("utf-8"),
         headers={"Content-Type": "application/json", "x-goog-api-key": key})
     with urllib.request.urlopen(req, timeout=600) as r:
         data = json.load(r)
     part = data["candidates"][0]["content"]["parts"][0]["inlineData"]
-    return base64.b64decode(part["data"])
+    return base64.b64decode(part["data"]), part.get("mimeType", "")
 
 
-def write_wav(path, pcm):
-    with wave.open(str(path), "wb") as w:
-        w.setnchannels(1)
-        w.setsampwidth(2)
-        w.setframerate(SAMPLE_RATE)
-        w.writeframes(pcm)
+def write_audio(path, raw, mime):
+    tmp = path.with_suffix(".tmp.wav")
+    if raw[:4] == b"RIFF" or "wav" in mime.lower():
+        tmp.write_bytes(raw)
+    else:
+        with wave.open(str(tmp), "wb") as w:
+            w.setnchannels(1)
+            w.setsampwidth(2)
+            w.setframerate(SAMPLE_RATE)
+            w.writeframes(raw)
+    tmp.replace(path)
+
+
+def err_detail(e):
+    try:
+        body = json.loads(e.read().decode("utf-8", "replace"))
+        return body.get("error", {}).get("message", "")[:200]
+    except Exception:
+        return ""
 
 
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--max", type=int, default=None)
+    ap.add_argument("--model", default=None, help="single model override (deprecated; use --models)")
+    ap.add_argument("--models", default=DEFAULT_MODELS, help="comma-separated models to exhaust in order")
+    ap.add_argument("--voice", default=DEFAULT_VOICE)
+    ap.add_argument("--delay", type=float, default=6.5)
+    ap.add_argument("--batch", default=None, help="send one specific batch id like 001")
+    ap.add_argument("--split", action="store_true", help="run split_batch right after each WAV")
     args = ap.parse_args()
-    key = os.environ.get("GEMINI_API_KEY")
+    models = [args.model] if args.model else [m.strip() for m in args.models.split(",") if m.strip()]
+    if args.split:
+        import split_batch as sb
+        texts_by_key = {u["key"]: u for u in load_texts()}
+    key = load_api_key()
     if not key:
-        sys.exit("Set GEMINI_API_KEY in the environment.")
-    st = load_state()
+        sys.exit("Set GEMINI_API_KEY in the environment, .env, or build/voice/gemini/api_key.txt.")
+    st = load_gemini_state()
     INCOMING.mkdir(parents=True, exist_ok=True)
-    todo = [n for n, s in sorted(st["batches"].items())
-            if s == "open" and not (INCOMING / f"{n}.wav").exists()]
+    if args.batch:
+        todo = [args.batch] if not (INCOMING / f"{args.batch}.wav").exists() else []
+    else:
+        todo = [n for n, s in sorted(st["batches"].items())
+                if s == "open" and not (INCOMING / f"{n}.wav").exists()]
     sent = 0
-    for n in todo:
-        if args.max is not None and sent >= args.max:
+    pos = 0
+    for model in models:
+        if pos >= len(todo) or (args.max is not None and sent >= args.max):
             break
-        text = (BATCHES / f"{n}.txt").read_text()
-        try:
-            pcm = synth(text, key)
-        except urllib.error.HTTPError as e:
-            if e.code == 429:
-                print(f"Quota reached (429). Sent {sent}. Batches remaining: {len(todo) - sent}.")
+        print(f"=== Using model: {model} ===", flush=True)
+        model_sent = 0
+        while pos < len(todo):
+            if args.max is not None and sent >= args.max:
+                break
+            n = todo[pos]
+            if model_sent > 0 and args.delay > 0:
+                time.sleep(args.delay)
+            text = (BATCHES / f"{n}.txt").read_text(encoding="utf-8")
+            try:
+                raw, mime = synth(text, key, model, args.voice)
+            except urllib.error.HTTPError as e:
+                detail = err_detail(e)
+                if e.code == 429:
+                    print(f"Quota reached (429) on {model} after {model_sent} batches.", flush=True)
+                    if detail:
+                        print(f"  detail: {detail}", flush=True)
+                    break
+                print(f"Batch {n} ({model}): HTTP {e.code}. Stopping. Remaining: {len(todo) - pos}.", flush=True)
+                if detail:
+                    print(f"  detail: {detail}", flush=True)
                 return
-            print(f"Batch {n}: HTTP {e.code}. Stopping. Remaining: {len(todo) - sent}.")
-            return
-        except (urllib.error.URLError, KeyError, IndexError) as e:
-            print(f"Batch {n}: {type(e).__name__}. Stopping. Remaining: {len(todo) - sent}.")
-            return
-        write_wav(INCOMING / f"{n}.wav", pcm)
-        sent += 1
-        print(f"Batch {n} saved ({len(pcm) / 2 / SAMPLE_RATE:.0f} s).")
-    print(f"Sent {sent}. Batches remaining: {len(todo) - sent}.")
+            except (urllib.error.URLError, KeyError, IndexError) as e:
+                print(f"Batch {n} ({model}): {type(e).__name__}: {e}. Stopping. Remaining: {len(todo) - pos}.", flush=True)
+                return
+            write_audio(INCOMING / f"{n}.wav", raw, mime)
+            sent += 1
+            model_sent += 1
+            pos += 1
+            secs = len(raw) / 2 / SAMPLE_RATE
+            print(f"Batch {n} saved (~{secs:.0f} s, {mime or 'pcm'}, {model}).", flush=True)
+            if args.split:
+                st_live = load_gemini_state()
+                ok, msg = sb.process(n, st_live, texts_by_key)
+                if ok:
+                    st_live["batches"][n] = "done"
+                else:
+                    st_live["batches"][n] = "failed"
+                    for k in json.loads((BATCHES / f"{n}.json").read_text()):
+                        if k not in st_live["done"]:
+                            st_live["failed"][k] = st_live["failed"].get(k, 0) + 1
+                save_gemini_state(st_live)
+                print(f"  split {n}: {'OK' if ok else 'FAILED'} - {msg}", flush=True)
+    print(f"Total sent: {sent}. Batches remaining: {len(todo) - pos}.", flush=True)
 
 
 if __name__ == "__main__":

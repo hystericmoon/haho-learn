@@ -6,13 +6,20 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 VOICE = ROOT / "build" / "voice"
 TEXTS = VOICE / "texts.json"
-STATE = VOICE / "done.json"
-BATCHES = VOICE / "batches"
-INCOMING = VOICE / "incoming"
-CLIPS = ROOT / "app" / "src" / "main" / "assets" / "voice"
+STATE = VOICE / "done.json"               # OmniVoice pilot state (untouched by Gemini scripts)
+
+# Separate workspace for Gemini batches so existing OmniVoice pilot clips stay safe.
+GEMINI = VOICE / "gemini"
+GEMINI_STATE = GEMINI / "done.json"
+BATCHES = GEMINI / "batches"
+INCOMING = GEMINI / "incoming"
+CLIPS = GEMINI / "clips"
+
 FFMPEG = os.environ.get("FFMPEG", "/opt/homebrew/bin/ffmpeg")
 SAMPLE_RATE = 24000
-MAX_CHARS = 5000
+MAX_CHARS = 4800
+MAX_LINES = 75
+MAX_EST_SECS = 480
 
 PROMPTS = {
     "id": "Bacakan setiap baris di bawah ini dengan hangat dan jelas, untuk anak SD. "
@@ -33,9 +40,9 @@ def prompt(lang, slow):
     return p + " " + SLOW[lang] if slow else p
 
 
-def load_state():
-    if STATE.exists():
-        s = json.loads(STATE.read_text())
+def _load_state_file(path):
+    if path.exists():
+        s = json.loads(path.read_text())
     else:
         s = {}
     s.setdefault("done", {})      # key -> {"batch", "bytes"}
@@ -45,9 +52,47 @@ def load_state():
     return s
 
 
+def _save_state_file(path, s):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(s, ensure_ascii=False, indent=1, sort_keys=True))
+
+
+def load_state():
+    return _load_state_file(STATE)
+
+
 def save_state(s):
-    VOICE.mkdir(parents=True, exist_ok=True)
-    STATE.write_text(json.dumps(s, ensure_ascii=False, indent=1, sort_keys=True))
+    _save_state_file(STATE, s)
+
+
+def load_gemini_state():
+    return _load_state_file(GEMINI_STATE)
+
+
+def save_gemini_state(s):
+    _save_state_file(GEMINI_STATE, s)
+
+
+def load_api_key():
+    key = os.environ.get("GEMINI_API_KEY", "").strip()
+    if key:
+        return key
+    dotenv = ROOT / ".env"
+    if dotenv.exists():
+        for raw in dotenv.read_text(encoding="utf-8").splitlines():
+            line = raw.strip()
+            if not line or line.startswith("#") or "=" not in line:
+                continue
+            k, v = line.split("=", 1)
+            if k.strip() == "GEMINI_API_KEY" and v.strip():
+                return v.strip().strip('"').strip("'")
+    key_txt = GEMINI / "api_key.txt"
+    if key_txt.exists():
+        for raw in key_txt.read_text(encoding="utf-8").splitlines():
+            line = raw.strip()
+            if line and not line.startswith("#"):
+                return line.split("=", 1)[-1].strip().strip('"').strip("'")
+    return ""
 
 
 def load_texts():
