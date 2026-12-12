@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Bundles modern public root CAs (ISRG, Sectigo, USERTrust, DigiCert, Google Trust Services)
+  alongside the system trust store so older Android 7.0 devices (e.g. Samsung Galaxy Tab S2)
+  can securely connect to GitHub Releases and raw.githubusercontent.com for app and voice updates.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="@raw/modern_roots" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
