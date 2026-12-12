@@ -7,6 +7,55 @@
   },
   "elements": [
     {
+      "id": "pan-B-pancasila",
+      "name": "Pancasila & Perumusannya",
+      "cp_text": "Mengidentifikasi makna sila-sila Pancasila, dan penerapannya dalam kehidupan sehari-hari; mengenal karakter para perumus Pancasila; menunjukkan sikap bangga menjadi anak Indonesia yang memiliki bahasa Indonesia sebagai bahasa persatuan di lingkungan sekitar.",
+      "topics": [
+        {
+          "id": "pan-B-pancasila-01",
+          "title": "Makna Sila-Sila Pancasila dalam Keseharian",
+          "kelas": 3,
+          "order": 2,
+          "skills": [
+            {
+              "id": "pan-B-pancasila-01-s1",
+              "desc": "Mengidentifikasi makna sila-sila Pancasila dan penerapannya dalam kehidupan sehari-hari",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pan-B-pancasila-01.json"
+        },
+        {
+          "id": "pan-B-pancasila-02",
+          "title": "Karakter Para Perumus Pancasila dan Bahasa Persatuan",
+          "kelas": 4,
+          "order": 8,
+          "skills": [
+            {
+              "id": "pan-B-pancasila-02-s1",
+              "desc": "Mengenal karakter teladan para perumus Pancasila serta sikap bangga berbahasa Indonesia sebagai bahasa persatuan",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pan-B-pancasila-02.json"
+        },
+        {
+          "id": "pan-B-pancasila-03",
+          "title": "Bermusyawarah Memilih Ketua Regu Piket",
+          "kelas": 4,
+          "order": 12,
+          "skills": [
+            {
+              "id": "pan-B-pancasila-03-s1",
+              "desc": "Menerapkan nilai musyawarah, keadilan, dan sikap menghargai pendapat saat memilih ketua regu piket",
+              "activity_type": "scenario"
+            }
+          ],
+          "items_file": "items/pan-B-pancasila-03.json"
+        }
+      ]
+    },
+    {
       "id": "pan-B-uud",
       "name": "Aturan, Hak & Kewajiban",
       "cp_text": "Mengidentifikasi dan melaksanakan aturan di sekolah dan lingkungan tempat tinggal; mengidentifikasi dan menerapkan hak yang didapat dan kewajiban sebagai anggota keluarga dan sebagai warga sekolah.",
@@ -24,6 +73,34 @@
             }
           ],
           "items_file": "items/pan-B-aturan-01.json"
+        },
+        {
+          "id": "pan-B-uud-02",
+          "title": "Aturan di Sekolah dan Lingkungan Tempat Tinggal",
+          "kelas": 3,
+          "order": 3,
+          "skills": [
+            {
+              "id": "pan-B-uud-02-s1",
+              "desc": "Mengidentifikasi dan melaksanakan aturan di sekolah serta lingkungan tempat tinggal",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pan-B-uud-02.json"
+        },
+        {
+          "id": "pan-B-uud-03",
+          "title": "Hak dan Kewajiban Anak di Rumah dan Sekolah",
+          "kelas": 4,
+          "order": 9,
+          "skills": [
+            {
+              "id": "pan-B-uud-03-s1",
+              "desc": "Mengidentifikasi dan menerapkan hak serta kewajiban sebagai anggota keluarga dan warga sekolah",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pan-B-uud-03.json"
         }
       ]
     },
@@ -45,6 +122,83 @@
             }
           ],
           "items_file": "items/pan-B-nilai-01.json"
+        },
+        {
+          "id": "pan-B-bhinneka-01",
+          "title": "Keberagaman Budaya, Suku, dan Bahasa Daerah",
+          "kelas": 3,
+          "order": 4,
+          "skills": [
+            {
+              "id": "pan-B-bhinneka-01-s1",
+              "desc": "Membedakan dan menghargai keberagaman budaya, suku bangsa, dan bahasa daerah teman di lingkungan sekitar",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pan-B-bhinneka-01.json"
+        },
+        {
+          "id": "pan-B-bhinneka-02",
+          "title": "Toleransi Agama, Kepercayaan, dan Adat Nusantara",
+          "kelas": 4,
+          "order": 10,
+          "skills": [
+            {
+              "id": "pan-B-bhinneka-02-s1",
+              "desc": "Menghargai perbedaan agama, kepercayaan, dan adat istiadat teman di lingkungan sekitar",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pan-B-bhinneka-02.json"
+        }
+      ]
+    },
+    {
+      "id": "pan-B-nkri",
+      "name": "Lingkungan & NKRI",
+      "cp_text": "Mengidentifikasi lingkungan tempat tinggal (RT, RW, desa atau kelurahan, dan kecamatan) sebagai bagian dari wilayah Negara Kesatuan Republik Indonesia; menunjukkan perilaku bekerja sama dalam berbagai bentuk keberagaman suku bangsa, sosial, dan budaya di Indonesia yang terikat persatuan dan kesatuan di lingkungan sekitar.",
+      "topics": [
+        {
+          "id": "pan-B-nkri-01",
+          "title": "Mengenal RT, RW, Desa, dan Kelurahan",
+          "kelas": 3,
+          "order": 5,
+          "skills": [
+            {
+              "id": "pan-B-nkri-01-s1",
+              "desc": "Mengidentifikasi lingkungan tempat tinggal mulai dari RT, RW, desa, hingga kelurahan sebagai bagian dari NKRI",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pan-B-nkri-01.json"
+        },
+        {
+          "id": "pan-B-nkri-02",
+          "title": "Kerja Sama Menjaga Kebersihan Lingkungan RT",
+          "kelas": 3,
+          "order": 6,
+          "skills": [
+            {
+              "id": "pan-B-nkri-02-s1",
+              "desc": "Mempraktikkan perilaku bekerja sama dan menjaga persatuan saat membersihkan lingkungan RT",
+              "activity_type": "scenario"
+            }
+          ],
+          "items_file": "items/pan-B-nkri-02.json"
+        },
+        {
+          "id": "pan-B-nkri-03",
+          "title": "Mengenal Kecamatan dan Kerja Sama dalam Keberagaman",
+          "kelas": 4,
+          "order": 11,
+          "skills": [
+            {
+              "id": "pan-B-nkri-03-s1",
+              "desc": "Mengenal kecamatan sebagai bagian wilayah NKRI serta perilaku bekerja sama dalam keberagaman sosial dan budaya",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pan-B-nkri-03.json"
         }
       ]
     }

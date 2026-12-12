@@ -1,0 +1,359 @@
+[
+  {
+    "id": "pan-B-uud-02-q1",
+    "skill_id": "pan-B-uud-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Aturan dibuat di sekolah dan di lingkungan tempat tinggal dengan tujuan utama agar kehidupan bersama menjadi ...",
+    "audio_text": "Apa tujuan utama dibuatnya aturan di sekolah dan lingkungan tempat tinggal?",
+    "options": [
+      "Tertib, aman, dan nyaman bagi semua",
+      "Sepi dan tidak ada yang boleh bermain",
+      "Sulit diikuti oleh anak-anak",
+      "Menguntungkan satu kelompok saja"
+    ],
+    "answer": "Tertib, aman, dan nyaman bagi semua",
+    "hint": "Bayangkan apa yang terjadi jika semua warga mengikuti kesepakatan bersama.",
+    "explanation": "Aturan dibuat untuk menciptakan ketertiban, keamanan, keadilan, dan kenyamanan bersama.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-uud-02-q2",
+    "skill_id": "pan-B-uud-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Manakah contoh aturan tertulis yang biasanya dipasang di dinding kelas atau sekolah?",
+    "audio_text": "Manakah contoh aturan tertulis yang biasanya ada di kelas atau sekolah?",
+    "options": [
+      "Tata tertib siswa datang paling lambat pukul 07.00",
+      "Kebiasaan tersenyum saat bertemu tetangga di gang",
+      "Sopan santun mengetuk pintu sebelum masuk kamar",
+      "Berterima kasih saat dibantu teman sekelas"
+    ],
+    "answer": "Tata tertib siswa datang paling lambat pukul 07.00",
+    "hint": "Aturan tertulis dicetak atau dicatat secara resmi agar diketahui semua warga sekolah.",
+    "explanation": "Tata tertib sekolah merupakan aturan tertulis, sedangkan tersenyum dan mengetuk pintu adalah aturan tidak tertulis (norma kesopanan).",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-uud-02-q3",
+    "skill_id": "pan-B-uud-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Saat ingin meminjam buku cerita di perpustakaan sekolah, aturan yang harus dipatuhi adalah ...",
+    "audio_text": "Aturan apa yang harus dipatuhi saat meminjam buku di perpustakaan sekolah?",
+    "options": [
+      "Mencatat peminjaman dan mengembalikan buku tepat waktu",
+      "Melipat halaman buku yang paling disukai",
+      "Berbicara keras agar teman lain ikut mendengar",
+      "Membawa pulang buku tanpa memberi tahu petugas"
+    ],
+    "answer": "Mencatat peminjaman dan mengembalikan buku tepat waktu",
+    "hint": "Aturan perpustakaan menjaga agar semua siswa bisa membaca buku dengan rapi dan adil.",
+    "explanation": "Mencatat peminjaman dan mengembalikan buku tepat waktu menjaga agar buku tetap terawat dan dapat dipinjam teman lain.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-uud-02-q4",
+    "skill_id": "pan-B-uud-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Di lingkungan tempat tinggal, terdapat aturan \"Tamu wajib lapor 1x24 jam kepada Ketua RT\". Manfaat aturan tersebut adalah ...",
+    "audio_text": "Apa manfaat aturan tamu wajib lapor kepada Ketua RT di lingkungan tempat tinggal?",
+    "options": [
+      "Menjaga keamanan dan ketertiban warga sekitar",
+      "Melarang keluarga dari luar kota untuk berkunjung",
+      "Membuat warga tidak boleh keluar rumah",
+      "Menambah pekerjaan petugas kebersihan jalan"
+    ],
+    "answer": "Menjaga keamanan dan ketertiban warga sekitar",
+    "hint": "Ketua RT perlu mengenal siapa saja yang menginap di lingkungannya.",
+    "explanation": "Aturan tamu wajib lapor membantu Ketua RT dan warga menjaga keamanan lingkungan tempat tinggal.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-uud-02-q5",
+    "skill_id": "pan-B-uud-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Contoh aturan tidak tertulis di lingkungan tempat tinggal yang tetap wajib kita lakukan adalah ...",
+    "audio_text": "Manakah contoh aturan tidak tertulis di lingkungan tempat tinggal?",
+    "options": [
+      "Mengucap salam atau menyapa dengan sopan saat berpapasan dengan tetangga",
+      "Papan larangan membuang sampah ke sungai",
+      "Jadwal ronda malam yang ditempel di pos kamling",
+      "Rambu dilarang parkir di depan gerbang sekolah"
+    ],
+    "answer": "Mengucap salam atau menyapa dengan sopan saat berpapasan dengan tetangga",
+    "hint": "Aturan tidak tertulis tumbuh dari kebiasaan baik dan sopan santun masyarakat.",
+    "explanation": "Menyapa tetangga saat berpapasan adalah norma kesopanan yang tidak ditulis di papan, tetapi dijaga bersama.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-uud-02-q6",
+    "skill_id": "pan-B-uud-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Saat guru sedang menjelaskan pelajaran di depan kelas, Edo ingin menyampaikan pertanyaan. Cara mematuhi aturan kelas yang benar adalah ...",
+    "audio_text": "Saat guru sedang menjelaskan pelajaran, Edo ingin bertanya. Bagaimana cara Edo mematuhi aturan kelas?",
+    "options": [
+      "Mengangkat tangan dan menunggu dipersilakan berbicara",
+      "Langsung memotong pembicaraan guru dengan suara keras",
+      "Berjalan ke meja guru tanpa meminta izin",
+      "Mengetuk-ngetuk meja agar semua teman menoleh"
+    ],
+    "answer": "Mengangkat tangan dan menunggu dipersilakan berbicara",
+    "hint": "Ingat tata cara berbicara yang tertib di dalam kelas.",
+    "explanation": "Mengangkat tangan dan menunggu izin guru menjaga ketertiban kelas dan menghormati orang yang sedang berbicara.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-uud-02-q7",
+    "skill_id": "pan-B-uud-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Waktu sudah menunjukkan pukul 21.00. Warga sekitar mulai beristirahat. Sikap anak yang mematuhi aturan lingkungan adalah ...",
+    "audio_text": "Waktu sudah pukul sembilan malam dan warga mulai beristirahat. Apa sikap anak yang mematuhi aturan lingkungan?",
+    "options": [
+      "Mengecilkan suara televisi dan tidak berteriak di luar rumah",
+      "Mengajak teman bermain petasan di jalan kampung",
+      "Menyetel musik dengan pengeras suara tinggi",
+      "Membunyikan bel sepeda berulang kali di depan rumah tetangga"
+    ],
+    "answer": "Mengecilkan suara televisi dan tidak berteriak di luar rumah",
+    "hint": "Menjaga ketenangan pada malam hari menghormati hak tetangga untuk beristirahat.",
+    "explanation": "Tidak membuat kegaduhan pada jam istirahat warga menunjukkan kepedulian dan kepatuhan pada aturan lingkungan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-uud-02-q8",
+    "skill_id": "pan-B-uud-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Apa akibat yang mungkin terjadi jika warga sering membuang sampah ke selokan lingkungan?",
+    "audio_text": "Apa akibatnya jika warga sering membuang sampah ke selokan lingkungan?",
+    "options": [
+      "Aliran air tersumbat dan lingkungan mudah banjir saat hujan",
+      "Air selokan menjadi lebih jernih dan bebas bau",
+      "Jalan kampung menjadi lebih luas untuk bermain",
+      "Rumah warga terbebas dari nyamuk"
+    ],
+    "answer": "Aliran air tersumbat dan lingkungan mudah banjir saat hujan",
+    "hint": "Sampah menumpuk akan menghalangi jalan air saat hujan deras.",
+    "explanation": "Membuang sampah ke selokan menyumbat aliran air, menimbulkan bau, dan memicu banjir saat hujan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-uud-02-q9",
+    "skill_id": "pan-B-uud-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Di taman bermain komplek terpasang tulisan \"Dilarang menginjak rumput dan memetik bunga\". Meskipun tidak ada penjaga di sana, sikap kita sebaiknya ...",
+    "audio_text": "Di taman bermain ada tulisan dilarang menginjak rumput. Meski tidak ada penjaga, apa sikap kita?",
+    "options": [
+      "Tetap berjalan di jalur setapak agar tanaman terjaga",
+      "Menginjak rumput sebentar karena tidak ada yang melihat",
+      "Memetik satu bunga untuk dibawa pulang",
+      "Membiarkan adik berlari di tengah hamparan bunga"
+    ],
+    "answer": "Tetap berjalan di jalur setapak agar tanaman terjaga",
+    "hint": "Kepatuhan sejati dilakukan dari kesadaran diri, bukan karena takut diawasi.",
+    "explanation": "Mematuhi aturan meski tanpa pengawasan menunjukkan kesadaran dan tanggung jawab menjaga fasilitas umum.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-uud-02-q10",
+    "skill_id": "pan-B-uud-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Dina melihat lantai kamar mandi sekolah licin karena keran lupa ditutup oleh siswa sebelumnya. Tindakan paling tepat yang sesuai dengan aturan menjaga fasilitas sekolah adalah ...",
+    "audio_text": "Dina melihat keran kamar mandi sekolah lupa ditutup sehingga air meluber. Apa tindakan paling tepat?",
+    "options": [
+      "Segera menutup keran air dan melapor kepada petugas sekolah atau guru",
+      "Berlari keluar tanpa peduli karena bukan dirinya yang membuka keran",
+      "Membiarkan air mengalir sambil bermain air",
+      "Menunggu teman lain masuk untuk menutup keran itu"
+    ],
+    "answer": "Segera menutup keran air dan melapor kepada petugas sekolah atau guru",
+    "hint": "Fasilitas sekolah adalah milik bersama yang harus kita jaga bersama pula.",
+    "explanation": "Menutup keran menghemat air dan mencegah teman lain terpeleset. Melapor membantu lantai segera dibersihkan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-uud-02-q11",
+    "skill_id": "pan-B-uud-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Mengapa aturan di sekolah dan lingkungan tetap boleh diperbarui melalui kesepakatan bersama?",
+    "audio_text": "Mengapa aturan di sekolah dan lingkungan boleh diperbarui melalui kesepakatan bersama?",
+    "options": [
+      "Agar sesuai dengan kebutuhan dan kondisi terbaru semua warga",
+      "Supaya setiap anak bisa mengubah aturan sesuka hati",
+      "Agar aturan yang lama langsung dilupakan saja",
+      "Supaya tidak ada lagi sanksi bagi pelanggar"
+    ],
+    "answer": "Agar sesuai dengan kebutuhan dan kondisi terbaru semua warga",
+    "hint": "Kesepakatan kelas dapat ditinjau ulang bila situasi berubah.",
+    "explanation": "Aturan dibuat untuk kebaikan bersama sehingga dapat disesuaikan lewat musyawarah jika ada kebutuhan baru.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-B-uud-02-q12",
+    "skill_id": "pan-B-uud-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Saat bersepeda di jalan perumahan bersama teman-teman, aturan keselamatan yang wajib ditaati adalah ...",
+    "audio_text": "Saat bersepeda di jalan perumahan, aturan keselamatan apa yang wajib ditaati?",
+    "options": [
+      "Bersepeda di sisi kiri jalan dengan kecepatan wajar dan tidak berjajar memenuhi jalan",
+      "Berlomba balapan di tengah jalan saat banyak pejalan kaki",
+      "Melepas kedua tangan dari setang untuk pamer ke teman",
+      "Berhenti mendadak di tikungan jalan yang sempit"
+    ],
+    "answer": "Bersepeda di sisi kiri jalan dengan kecepatan wajar dan tidak berjajar memenuhi jalan",
+    "hint": "Jalan perumahan dipakai bersama oleh pejalan kaki dan pengendara lain.",
+    "explanation": "Bersepeda di sisi kiri dengan tertib melindungi keselamatan diri sendiri dan pengguna jalan lainnya.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-uud-02-q13",
+    "skill_id": "pan-B-uud-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Beni lupa membawa topi sekolah saat upacara hari Senin. Ia bersedia berdiri di barisan khusus dan berjanji menyiapkan seragam sejak malam sebelumnya. Sikap Beni menunjukkan ...",
+    "audio_text": "Beni lupa membawa topi saat upacara, lalu ia bersedia menerima aturan sekolah dan berjanji lebih teliti. Sikap Beni menunjukkan apa?",
+    "options": [
+      "Bertanggung jawab dan jujur mengakui kelalaian terhadap aturan",
+      "Suka melanggar aturan agar mendapat perhatian guru",
+      "Takut kepada teman-teman satu kelas",
+      "Tidak mau lagi mengikuti upacara bendera"
+    ],
+    "answer": "Bertanggung jawab dan jujur mengakui kelalaian terhadap aturan",
+    "hint": "Saat melanggar aturan secara tidak sengaja, kita perlu jujur dan memperbaikinya.",
+    "explanation": "Menerima konsekuensi dengan sportif dan memperbaiki kebiasaan menunjukkan sikap tanggung jawab terhadap aturan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-uud-02-q14",
+    "skill_id": "pan-B-uud-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Warga RT sepakat setiap rumah menaruh tempat sampah tertutup di depan pagar. Pak Tono tetap menaruh plastik terbuka hingga diacak kucing. Cara mengingatkan yang paling santun sesuai aturan warga adalah ...",
+    "audio_text": "Ada tetangga yang menaruh plastik sampah terbuka padahal aturan RT memakai tempat sampah tertutup. Bagaimana cara mengingatkan yang paling santun?",
+    "options": [
+      "Menyampaikan usulan dengan sopan melalui Ketua RT atau musyawarah warga",
+      "Membuang sampah itu kembali ke halaman rumah Pak Tono",
+      "Memarahi Pak Tono di depan semua anak yang lewat",
+      "Menulis sindiran kasar di dinding pos ronda"
+    ],
+    "answer": "Menyampaikan usulan dengan sopan melalui Ketua RT atau musyawarah warga",
+    "hint": "Menegur atau mengingatkan pelanggaran aturan harus dilakukan dengan cara beradab.",
+    "explanation": "Menyampaikan masukan dengan sopan atau melalui pengurus RT menjaga kerukunan sekaligus menegakkan aturan bersama.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-B-uud-02-q15",
+    "skill_id": "pan-B-uud-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "match",
+    "prompt": "Pasangkan aturan berikut dengan tempat berlakunya!",
+    "audio_text": "Pasangkan setiap aturan dengan tempat berlakunya.",
+    "options": [
+      "Memakai seragam rapi dan mengikuti upacara=Sekolah",
+      "Tamu menginap wajib melapor kepada Ketua RT=Lingkungan tempat tinggal",
+      "Merapikan tempat tidur setelah bangun pagi=Rumah"
+    ],
+    "answer": "Memakai seragam rapi dan mengikuti upacara=Sekolah|Tamu menginap wajib melapor kepada Ketua RT=Lingkungan tempat tinggal|Merapikan tempat tidur setelah bangun pagi=Rumah",
+    "hint": "Perhatikan kata kunci seragam, Ketua RT, dan tempat tidur.",
+    "explanation": "Setiap lingkungan—rumah, sekolah, dan masyarakat—memiliki aturan yang sesuai dengan kegiatannya.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-uud-02-q16",
+    "skill_id": "pan-B-uud-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "match",
+    "prompt": "Pasangkan jenis aturan dengan contohnya yang tepat!",
+    "audio_text": "Pasangkan jenis aturan dengan contohnya.",
+    "options": [
+      "Aturan tertulis di sekolah=Jadwal piket dan tata tertib kelas",
+      "Aturan tidak tertulis di masyarakat=Menyapa tetangga yang lebih tua dengan ramah",
+      "Aturan tertulis di lingkungan=Papan larangan membuang sampah di sungai"
+    ],
+    "answer": "Aturan tertulis di sekolah=Jadwal piket dan tata tertib kelas|Aturan tidak tertulis di masyarakat=Menyapa tetangga yang lebih tua dengan ramah|Aturan tertulis di lingkungan=Papan larangan membuang sampah di sungai",
+    "hint": "Aturan tertulis berbentuk tata tertib atau papan pengumuman, sedangkan tidak tertulis berupa kebiasaan sopan.",
+    "explanation": "Baik aturan tertulis maupun tidak tertulis sama-sama penting dipatuhi demi ketertiban.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-uud-02-q17",
+    "skill_id": "pan-B-uud-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "match",
+    "prompt": "Pasangkan perilaku di sekolah dengan manfaatnya bagi warga kelas!",
+    "audio_text": "Pasangkan perilaku mematuhi aturan di sekolah dengan manfaatnya.",
+    "options": [
+      "Datang tepat waktu sebelum bel berbunyi=Pelajaran dimulai tenang tanpa gangguan",
+      "Membuang sampah ke tempatnya=Ruang kelas bersih dan sehat",
+      "Mengangkat tangan sebelum berbicara=Diskusi kelas berjalan tertib"
+    ],
+    "answer": "Datang tepat waktu sebelum bel berbunyi=Pelajaran dimulai tenang tanpa gangguan|Membuang sampah ke tempatnya=Ruang kelas bersih dan sehat|Mengangkat tangan sebelum berbicara=Diskusi kelas berjalan tertib",
+    "hint": "Hubungkan tiap perbuatan baik dengan hasil positifnya di kelas.",
+    "explanation": "Setiap aturan di sekolah memiliki manfaat nyata bagi kelancaran belajar dan kenyamanan bersama.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-uud-02-q18",
+    "skill_id": "pan-B-uud-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "order",
+    "prompt": "Urutkan langkah yang benar saat meminjam dan mengembalikan buku di perpustakaan sekolah!",
+    "audio_text": "Urutkan langkah yang benar saat meminjam dan mengembalikan buku di perpustakaan sekolah.",
+    "options": [
+      "Mengembalikan buku tepat waktu ke petugas",
+      "Memilih buku yang ingin dibaca di rak",
+      "Membaca buku dengan hati-hati di rumah tanpa melipat halaman",
+      "Mencatat judul buku pada kartu atau buku peminjaman"
+    ],
+    "answer": "Memilih buku yang ingin dibaca di rak,Mencatat judul buku pada kartu atau buku peminjaman,Membaca buku dengan hati-hati di rumah tanpa melipat halaman,Mengembalikan buku tepat waktu ke petugas",
+    "hint": "Mulai dari memilih buku hingga mengembalikannya lagi ke perpustakaan.",
+    "explanation": "Aturan peminjaman perpustakaan: pilih buku, catat peminjaman, rawat buku saat dibaca, lalu kembalikan tepat waktu.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-uud-02-q19",
+    "skill_id": "pan-B-uud-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "order",
+    "prompt": "Urutkan cara membuat kesepakatan aturan kelas bersama guru dan teman!",
+    "audio_text": "Urutkan cara membuat kesepakatan aturan kelas bersama guru dan teman.",
+    "options": [
+      "Menempelkan kesepakatan kelas di dinding agar diingat bersama",
+      "Menyepakati aturan yang adil melalui musyawarah",
+      "Mengumpulkan usulan aturan dari seluruh siswa",
+      "Menjalankan aturan kelas setiap hari dengan penuh tanggung jawab"
+    ],
+    "answer": "Mengumpulkan usulan aturan dari seluruh siswa,Menyepakati aturan yang adil melalui musyawarah,Menempelkan kesepakatan kelas di dinding agar diingat bersama,Menjalankan aturan kelas setiap hari dengan penuh tanggung jawab",
+    "hint": "Mulai dari menampung usulan, menyepakati, memajang, lalu melaksanakannya.",
+    "explanation": "Kesepakatan kelas dibuat bersama lewat usulan dan musyawarah, lalu dipajang dan dijalankan bersama.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-B-uud-02-q20",
+    "skill_id": "pan-B-uud-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "order",
+    "prompt": "Urutkan aturan bertamu ke rumah tetangga dari awal datang hingga pulang!",
+    "audio_text": "Urutkan aturan bertamu ke rumah tetangga dari awal datang hingga pulang.",
+    "options": [
+      "Berpamitan dengan sopan sebelum meninggalkan rumah",
+      "Mengetuk pintu dan mengucap salam dengan ramah",
+      "Duduk setelah dipersilakan oleh tuan rumah",
+      "Berbicara seperlunya dan tidak gaduh"
+    ],
+    "answer": "Mengetuk pintu dan mengucap salam dengan ramah,Duduk setelah dipersilakan oleh tuan rumah,Berbicara seperlunya dan tidak gaduh,Berpamitan dengan sopan sebelum meninggalkan rumah",
+    "hint": "Ingat adab bertamu mulai dari mengetuk pintu sampai pamit pulang.",
+    "explanation": "Bertamu yang santun dimulai dengan mengetuk pintu dan salam, duduk setelah dipersilakan, menjaga sikap, dan berpamitan.",
+    "difficulty": 3
+  }
+]

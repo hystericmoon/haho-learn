@@ -1,0 +1,21 @@
+{
+  "id": "sen-C-karya-08",
+  "cp_ref": "046/H/KR/2025:sen-C-menciptakan",
+  "title": "Perspektif Satu Titik Hilang: Lorong Perpustakaan",
+  "prompt": "Gambar pemandangan lorong perpustakaan yang tampak dalam dan nyata menggunakan prinsip perspektif satu titik hilang!",
+  "audio_text": "Gambar lorong perpustakaan yang tampak dalam menggunakan prinsip perspektif satu titik hilang. Arahkan garis rak buku dan lantai menuju satu titik pusat.",
+  "steps": [
+    "Tentukan satu titik hilang tepat di tengah garis cakrawala, lalu tarik garis bantu tipis menuju keempat sudut bingkai.",
+    "Gambar deretan rak buku tinggi di dinding kiri dan kanan yang ukurannya makin mengecil mendekati titik hilang.",
+    "Tambahkan deretan buku berwarna-warni, lampu gantung, serta papan petunjuk di bagian langit-langit.",
+    "Buat garis ubin lantai dan jendela di ujung lorong agar kesan ruang terasa semakin jauh.",
+    "Berikan warna hangat seperti cokelat kayu pada rak dan bayangan lembut di sudut ruangan."
+  ],
+  "guide_type": "frame",
+  "reflection_prompts": [
+    "Bagaimana perubahan ukuran rak buku dan ubin lantai menciptakan kesan ruang yang dalam?",
+    "Apakah semua garis miring di gambarmu sudah mengarah ke satu titik hilang yang sama?",
+    "Detail benda perpustakaan apa yang paling memperkuat suasana ruangan?"
+  ],
+  "reflection_tags": ["Garis perspektif tepat", "Kesan ruang dalam", "Rak buku detail", "Pewarnaan hangat", "Teliti dan sabar"]
+}

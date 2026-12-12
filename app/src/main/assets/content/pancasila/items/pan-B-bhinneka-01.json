@@ -1,0 +1,349 @@
+[
+  {
+    "id": "pan-B-bhinneka-01-q1",
+    "skill_id": "pan-B-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "mcq",
+    "prompt": "Indonesia memiliki banyak suku bangsa, bahasa daerah, dan budaya. Semboyan pemersatu keberagaman tersebut adalah ...",
+    "audio_text": "Indonesia memiliki banyak suku bangsa dan budaya. Apa semboyan pemersatu keberagaman tersebut?",
+    "options": [
+      "Bhinneka Tunggal Ika",
+      "Tut Wuri Handayani",
+      "Ing Ngarsa Sung Tuladha",
+      "Gemah Ripah Loh Jinawi"
+    ],
+    "answer": "Bhinneka Tunggal Ika",
+    "hint": "Semboyan ini tertulis di pita yang dicengkeram burung Garuda.",
+    "explanation": "Bhinneka Tunggal Ika berarti berbeda-beda tetapi tetap satu jua, menjadi pengikat persatuan Indonesia.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-bhinneka-01-q2",
+    "skill_id": "pan-B-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "mcq",
+    "prompt": "Rumah adat bernama Rumah Gadang yang memiliki atap melengkung runcing seperti tanduk kerbau berasal dari suku ...",
+    "audio_text": "Rumah Gadang dengan atap melengkung runcing berasal dari suku apa?",
+    "options": [
+      "Minangkabau (Sumatra Barat)",
+      "Bugis (Sulawesi Selatan)",
+      "Dayak (Kalimantan Tengah)",
+      "Bali (Provinsi Bali)"
+    ],
+    "answer": "Minangkabau (Sumatra Barat)",
+    "hint": "Suku ini berasal dari Sumatra Barat dan terkenal dengan masakan rendang.",
+    "explanation": "Rumah Gadang merupakan rumah adat kebanggaan masyarakat suku Minangkabau di Sumatra Barat.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-bhinneka-01-q3",
+    "skill_id": "pan-B-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "mcq",
+    "prompt": "Alat musik tradisional angklung yang terbuat dari bambu dan dimainkan dengan cara digoyangkan berasal dari daerah ...",
+    "audio_text": "Alat musik tradisional angklung dari bambu berasal dari daerah mana?",
+    "options": [
+      "Jawa Barat (Sunda)",
+      "Nusa Tenggara Timur",
+      "Papua Barat",
+      "Aceh"
+    ],
+    "answer": "Jawa Barat (Sunda)",
+    "hint": "Masyarakat Sunda di Bandung dan sekitarnya melestarikan alat musik bambu ini.",
+    "explanation": "Angklung adalah alat musik tradisional Sunda dari Jawa Barat yang bahkan diakui sebagai warisan budaya dunia oleh UNESCO.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-bhinneka-01-q4",
+    "skill_id": "pan-B-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "mcq",
+    "prompt": "Udin bercerita bahwa keluarganya berasal dari suku Betawi. Makanan khas yang biasa disajikan pada acara keluarga Udin adalah ...",
+    "audio_text": "Udin berasal dari suku Betawi. Manakah makanan khas dari suku Betawi?",
+    "options": [
+      "Kerak telor dan soto Betawi",
+      "Pempek dan tekwan",
+      "Papeda dan ikan kuah kuning",
+      "Gudeg dan bakpia"
+    ],
+    "answer": "Kerak telor dan soto Betawi",
+    "hint": "Suku Betawi merupakan penduduk asli wilayah Jakarta.",
+    "explanation": "Kerak telor dan soto Betawi merupakan makanan khas suku Betawi dari Jakarta.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-bhinneka-01-q5",
+    "skill_id": "pan-B-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "mcq",
+    "prompt": "Teman barumu di kelas berbicara bahasa Indonesia dengan logat bahasa daerahnya yang khas. Sikap yang paling tepat adalah ...",
+    "audio_text": "Teman barumu berbicara bahasa Indonesia dengan logat daerahnya yang khas. Apa sikapmu?",
+    "options": [
+      "Mendengarkan dengan ramah dan mengajaknya bermain bersama",
+      "Menirukan logatnya sambil tertawa bersama teman lain",
+      "Memintanya diam sampai logatnya berubah",
+      "Menolak duduk satu meja dengannya"
+    ],
+    "answer": "Mendengarkan dengan ramah dan mengajaknya bermain bersama",
+    "hint": "Setiap daerah di Indonesia memiliki logat bahasa yang patut dihargai.",
+    "explanation": "Menghargai logat daerah teman membuat teman merasa diterima dan mempererat persahabatan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-bhinneka-01-q6",
+    "skill_id": "pan-B-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "mcq",
+    "prompt": "Di sekolah terdapat teman dari suku Jawa, Batak, Toraja, dan Maluku. Ketika mereka berbicara di halaman sekolah bersama teman dari daerah lain, bahasa pemersatu yang sebaiknya digunakan adalah ...",
+    "audio_text": "Ketika teman-teman dari berbagai suku berkumpul, bahasa apa yang sebaiknya digunakan agar semua saling mengerti?",
+    "options": [
+      "Bahasa Indonesia",
+      "Bahasa daerah sendiri saja",
+      "Bahasa isyarat sepanjang waktu",
+      "Bahasa asing"
+    ],
+    "answer": "Bahasa Indonesia",
+    "hint": "Ada satu bahasa nasional yang dipahami anak-anak dari Sabang sampai Merauke.",
+    "explanation": "Bahasa Indonesia adalah bahasa persatuan yang memudahkan warga dari beragam suku untuk berkomunikasi dengan akrab.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-bhinneka-01-q7",
+    "skill_id": "pan-B-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "mcq",
+    "prompt": "Tari Saman yang gerakannya cepat dan kompak dalam posisi duduk berbaris berasal dari daerah ...",
+    "audio_text": "Tari Saman yang gerakannya cepat dan kompak berasal dari daerah mana?",
+    "options": [
+      "Aceh",
+      "Jawa Tengah",
+      "Kalimantan Selatan",
+      "Maluku"
+    ],
+    "answer": "Aceh",
+    "hint": "Tari ini berasal dari provinsi paling barat di Pulau Sumatra.",
+    "explanation": "Tari Saman berasal dari masyarakat Gayo di Provinsi Aceh dan melambangkan kekompakan serta kerja sama.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-bhinneka-01-q8",
+    "skill_id": "pan-B-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "mcq",
+    "prompt": "Mengapa bahasa daerah yang dimiliki berbagai suku di Indonesia tetap harus kita lestarikan meskipun kita sudah pandai berbahasa Indonesia?",
+    "audio_text": "Mengapa bahasa daerah tetap harus dilestarikan meskipun kita menggunakan bahasa Indonesia?",
+    "options": [
+      "Karena bahasa daerah merupakan kekayaan budaya bangsa dan jati diri keluarga",
+      "Supaya teman dari daerah lain tidak mengerti pembicaraan kita",
+      "Karena bahasa Indonesia tidak boleh dipakai di rumah",
+      "Agar setiap provinsi membuat negara sendiri"
+    ],
+    "answer": "Karena bahasa daerah merupakan kekayaan budaya bangsa dan jati diri keluarga",
+    "hint": "Melestarikan bahasa daerah dan memakai bahasa persatuan berjalan beriringan.",
+    "explanation": "Bahasa daerah adalah warisan budaya leluhur yang memperkaya kebudayaan nasional Indonesia.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-bhinneka-01-q9",
+    "skill_id": "pan-B-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "mcq",
+    "prompt": "Rumah adat Honai berbentuk bundar beratap jerami untuk menjaga kehangatan tubuh di daerah pegunungan dingin. Rumah adat ini berasal dari ...",
+    "audio_text": "Rumah adat Honai yang berbentuk bundar dan hangat berasal dari wilayah mana?",
+    "options": [
+      "Papua",
+      "Bengkulu",
+      "Gorontalo",
+      "Bangka Belitung"
+    ],
+    "answer": "Papua",
+    "hint": "Wilayah ini berada di bagian paling timur Indonesia.",
+    "explanation": "Rumah adat Honai adalah rumah tradisional suku Dani dan masyarakat pegunungan di Papua.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-bhinneka-01-q10",
+    "skill_id": "pan-B-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "mcq",
+    "prompt": "Ibu dan ayah Made berasal dari suku yang berbeda, yaitu suku Bali dan suku Sunda. Saat liburan, keluarga Made mengunjungi kakek di Bandung dan nenek di Gianyar. Sikap Made yang tepat adalah ...",
+    "audio_text": "Orang tua Made berasal dari suku Bali dan Sunda. Apa sikap Made yang tepat terhadap dua budaya keluarganya?",
+    "options": [
+      "Bangga mengenal kedua budaya dan bahasa daerah keluarganya",
+      "Memilih hanya mengakui satu suku saja dan melupakan suku lainnya",
+      "Malu bercerita kepada teman tentang asal daerah orang tuanya",
+      "Menganggap budaya satu daerah lebih hebat daripada daerah lain"
+    ],
+    "answer": "Bangga mengenal kedua budaya dan bahasa daerah keluarganya",
+    "hint": "Keberagaman di dalam keluarga sendiri adalah anugerah yang indah.",
+    "explanation": "Mengenal dan menghargai budaya kedua orang tua menumbuhkan rasa bangga terhadap kekayaan budaya Nusantara.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-bhinneka-01-q11",
+    "skill_id": "pan-B-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "mcq",
+    "prompt": "Dalam lomba pakaian adat Hari Kartini di sekolah, Lani memakai baju Baju Bodo, sedangkan Togar memakai kain Ulos. Sikap siswa lain yang baik adalah ...",
+    "audio_text": "Saat lomba pakaian adat di sekolah, Lani memakai Baju Bodo dan Togar memakai kain Ulos. Apa sikap siswa lain yang baik?",
+    "options": [
+      "Memuji keindahan setiap pakaian adat dan bertanya artinya dengan santun",
+      "Hanya bertepuk tangan untuk teman yang berasal dari suku sendiri",
+      "Menganggap pakaian daerah lain terlihat aneh",
+      "Meminta semua siswa memakai baju yang sama saja"
+    ],
+    "answer": "Memuji keindahan setiap pakaian adat dan bertanya artinya dengan santun",
+    "hint": "Apresiasi terhadap budaya teman membuat acara sekolah meriah dan akrab.",
+    "explanation": "Baju Bodo (Bugis/Makassar) dan Ulos (Batak) adalah warisan budaya yang indah dan patut diapresiasi bersama.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-bhinneka-01-q12",
+    "skill_id": "pan-B-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "mcq",
+    "prompt": "Sasando adalah alat musik petik tradisional yang terbuat dari bambu dan daun lontar yang dilengkungkan. Alat musik ini berasal dari ...",
+    "audio_text": "Alat musik petik Sasando dari daun lontar berasal dari provinsi mana?",
+    "options": [
+      "Nusa Tenggara Timur",
+      "Jawa Timur",
+      "Kalimantan Barat",
+      "Sulawesi Utara"
+    ],
+    "answer": "Nusa Tenggara Timur",
+    "hint": "Sasando berasal dari Pulau Rote di bagian selatan timur Indonesia.",
+    "explanation": "Sasando merupakan alat musik petik khas masyarakat Rote, Nusa Tenggara Timur.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-bhinneka-01-q13",
+    "skill_id": "pan-B-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "mcq",
+    "prompt": "Ketika di kelas ada pameran budaya Nusantara, beberapa teman membawa makanan daerah yang belum pernah kamu cicipi dan baunya terasa asing bagimu. Apa cara bersikap paling beradab?",
+    "audio_text": "Saat pameran budaya di kelas, teman membawa makanan daerah yang belum pernah kamu cicipi. Bagaimana cara bersikap paling beradab?",
+    "options": [
+      "Mengucapkan terima kasih atas tawarannya dan berbicara sopan meski memilih tidak mencicipi banyak",
+      "Mengatakan makanannya tidak enak di depan teman yang membawanya",
+      "Menutup hidung sambil tertawa agar dilihat teman lain",
+      "Membuang makanan yang sudah diberikan ke tempat sampah"
+    ],
+    "answer": "Mengucapkan terima kasih atas tawarannya dan berbicara sopan meski memilih tidak mencicipi banyak",
+    "hint": "Kita boleh memiliki selera berbeda, tetapi tetap harus menjaga perasaan teman.",
+    "explanation": "Menghargai hidangan khas daerah teman dengan ucapan sopan menjaga persahabatan meski selera tiap orang berbeda.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-B-bhinneka-01-q14",
+    "skill_id": "pan-B-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "mcq",
+    "prompt": "Mengapa memahami identitas budaya diri sendiri membantu kita lebih mudah menghargai budaya teman?",
+    "audio_text": "Mengapa memahami identitas budaya diri sendiri membantu kita menghargai budaya teman?",
+    "options": [
+      "Karena kita sadar setiap keluarga punya tradisi unik yang sama berharganya",
+      "Karena budaya keluarga kita pasti lebih tua dari budaya lain",
+      "Agar kita dapat menyamakan semua tradisi menjadi satu bentuk saja",
+      "Supaya kita hanya mempelajari budaya daerah sendiri"
+    ],
+    "answer": "Karena kita sadar setiap keluarga punya tradisi unik yang sama berharganya",
+    "hint": "Jika kita mencintai tradisi keluarga sendiri, kita mengerti betapa berharganya tradisi bagi teman kita.",
+    "explanation": "Mengenal jati diri membuat kita mengerti bahwa sebagaimana kita bangga dengan budaya sendiri, teman juga mencintai budayanya.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-B-bhinneka-01-q15",
+    "skill_id": "pan-B-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "match",
+    "prompt": "Pasangkan rumah adat Indonesia berikut dengan daerah asalnya!",
+    "audio_text": "Pasangkan rumah adat Indonesia dengan daerah asalnya.",
+    "options": [
+      "Joglo=Jawa Tengah dan Yogyakarta",
+      "Tongkonan=Toraja Sulawesi Selatan",
+      "Rumah Gadang=Sumatra Barat"
+    ],
+    "answer": "Joglo=Jawa Tengah dan Yogyakarta|Tongkonan=Toraja Sulawesi Selatan|Rumah Gadang=Sumatra Barat",
+    "hint": "Ingat atap perahu Tongkonan dari Toraja dan atap tanduk Rumah Gadang dari Minangkabau.",
+    "explanation": "Joglo berasal dari Jawa, Tongkonan dari Sulawesi Selatan, dan Rumah Gadang dari Sumatra Barat.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-bhinneka-01-q16",
+    "skill_id": "pan-B-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "match",
+    "prompt": "Pasangkan kata sapaan terima kasih dalam bahasa daerah dengan asalnya!",
+    "audio_text": "Pasangkan ucapan terima kasih dalam bahasa daerah dengan asalnya.",
+    "options": [
+      "Matur nuwun=Bahasa Jawa",
+      "Hatur nuhun=Bahasa Sunda",
+      "Suksma=Bahasa Bali"
+    ],
+    "answer": "Matur nuwun=Bahasa Jawa|Hatur nuhun=Bahasa Sunda|Suksma=Bahasa Bali",
+    "hint": "Mengenal ucapan terima kasih dari daerah teman menumbuhkan keakraban.",
+    "explanation": "Matur nuwun berasal dari bahasa Jawa, hatur nuhun dari bahasa Sunda, dan suksma dari bahasa Bali.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-bhinneka-01-q17",
+    "skill_id": "pan-B-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "match",
+    "prompt": "Pasangkan tarian daerah berikut dengan provinsi asalnya!",
+    "audio_text": "Pasangkan tarian daerah dengan provinsi asalnya.",
+    "options": [
+      "Tari Kecak=Bali",
+      "Tari Piring=Sumatra Barat",
+      "Tari Jaipong=Jawa Barat"
+    ],
+    "answer": "Tari Kecak=Bali|Tari Piring=Sumatra Barat|Tari Jaipong=Jawa Barat",
+    "hint": "Tari Piring memakai piring khas Minangkabau dan Tari Kecak terkenal di Bali.",
+    "explanation": "Tari Kecak berasal dari Bali, Tari Piring dari Sumatra Barat, dan Tari Jaipong dari Jawa Barat.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-bhinneka-01-q18",
+    "skill_id": "pan-B-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "order",
+    "prompt": "Urutkan pulau-pulau besar di Indonesia berikut dari arah barat ke timur!",
+    "audio_text": "Urutkan pulau-pulau besar di Indonesia dari barat ke timur.",
+    "options": ["Sulawesi", "Kalimantan", "Sumatra", "Papua"],
+    "answer": "Sumatra,Kalimantan,Sulawesi,Papua",
+    "hint": "Ingat letak pulau di peta Indonesia mulai dari Aceh di paling barat sampai Papua di paling timur.",
+    "explanation": "Dari barat ke timur, letak pulau besar tersebut berurutan: Sumatra, Kalimantan, Sulawesi, lalu Papua.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-bhinneka-01-q19",
+    "skill_id": "pan-B-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "order",
+    "prompt": "Urutkan sikap yang baik saat berkenalan dengan teman baru dari suku dan daerah lain!",
+    "audio_text": "Urutkan sikap yang baik saat berkenalan dengan teman baru dari daerah lain.",
+    "options": [
+      "Mengajaknya bermain atau belajar bersama tanpa membeda-bedakan",
+      "Tersenyum ramah dan memperkenalkan nama diri",
+      "Mendengarkan cerita tentang daerah asalnya dengan antusias",
+      "Bertanya asal daerah dan bahasa daerahnya dengan sopan"
+    ],
+    "answer": "Tersenyum ramah dan memperkenalkan nama diri,Bertanya asal daerah dan bahasa daerahnya dengan sopan,Mendengarkan cerita tentang daerah asalnya dengan antusias,Mengajaknya bermain atau belajar bersama tanpa membeda-bedakan",
+    "hint": "Mulai dari menyapa, bertanya sopan, menyimak cerita teman, lalu bermain bersama.",
+    "explanation": "Berkenalan dengan ramah dan tertarik pada budaya teman membuat teman baru langsung merasa nyaman.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-B-bhinneka-01-q20",
+    "skill_id": "pan-B-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "order",
+    "prompt": "Urutkan kata-kata berikut menjadi arti lengkap semboyan Bhinneka Tunggal Ika!",
+    "audio_text": "Urutkan kata-kata berikut menjadi arti semboyan Bhinneka Tunggal Ika.",
+    "options": ["satu jua", "tetapi tetap", "Berbeda-beda"],
+    "answer": "Berbeda-beda,tetapi tetap,satu jua",
+    "hint": "Ingat kalimat terkenal yang menjelaskan arti semboyan pada pita Garuda.",
+    "explanation": "Arti semboyan Bhinneka Tunggal Ika adalah berbeda-beda tetapi tetap satu jua.",
+    "difficulty": 3
+  }
+]

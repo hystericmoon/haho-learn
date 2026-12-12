@@ -1,0 +1,362 @@
+[
+  {
+    "id": "ipas-B-11-q1",
+    "skill_id": "ipas-B-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Gambaran seluruh atau sebagian permukaan bumi yang digambar pada bidang datar menggunakan skala tertentu disebut ...",
+    "audio_text": "Gambaran seluruh atau sebagian permukaan bumi yang digambar pada bidang datar menggunakan skala tertentu disebut apa?",
+    "options": [
+      "Peta",
+      "Kompas",
+      "Kamus",
+      "Koran"
+    ],
+    "answer": "Peta",
+    "hint": "Kumpulan gambar ini sering dijilid menjadi buku atlas.",
+    "explanation": "Peta menggambarkan permukaan bumi secara diperkecil di bidang datar dengan skala dan simbol tertentu.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-11-q2",
+    "skill_id": "ipas-B-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Indonesia dikenal sebagai negara kepulauan karena wilayahnya terdiri atas ribuan pulau yang dikelilingi oleh ...",
+    "audio_text": "Indonesia dikenal sebagai negara kepulauan karena wilayahnya terdiri atas ribuan pulau yang dikelilingi oleh apa?",
+    "options": [
+      "Lautan yang luas",
+      "Gurun pasir beku",
+      "Gunung es kutub",
+      "Salju abadi"
+    ],
+    "answer": "Lautan yang luas",
+    "hint": "Lebih dari dua pertiga wilayah Indonesia berupa perairan laut.",
+    "explanation": "Indonesia merupakan negara kepulauan sekaligus negara maritim dengan wilayah lautan yang sangat luas di antara pulau-pulaunya.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-11-q3",
+    "skill_id": "ipas-B-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Pada peta konvensional, kenampakan alam dataran rendah yang subur biasanya ditunjukkan dengan warna ...",
+    "audio_text": "Pada peta konvensional, kenampakan alam dataran rendah yang subur biasanya ditunjukkan dengan warna apa?",
+    "options": [
+      "Hijau",
+      "Biru tua",
+      "Cokelat gelap",
+      "Ungu"
+    ],
+    "answer": "Hijau",
+    "hint": "Warna ini juga sering melambangkan pepohonan yang tumbuh subur.",
+    "explanation": "Warna hijau pada peta menggambarkan wilayah dataran rendah, sedangkan kuning hingga cokelat menunjukkan dataran tinggi dan pegunungan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-11-q4",
+    "skill_id": "ipas-B-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Pulau di Indonesia yang letaknya paling barat di antara lima pulau besar adalah Pulau ...",
+    "audio_text": "Pulau di Indonesia yang letaknya paling barat di antara lima pulau besar adalah Pulau apa?",
+    "options": [
+      "Sumatra",
+      "Kalimantan",
+      "Sulawesi",
+      "Papua"
+    ],
+    "answer": "Sumatra",
+    "hint": "Di ujung utara pulau ini terdapat Provinsi Aceh.",
+    "explanation": "Lima pulau utama Indonesia dari barat ke timur meliputi Sumatra, Jawa, Kalimantan, Sulawesi, dan Papua.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-11-q5",
+    "skill_id": "ipas-B-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Contoh sumber daya alam hayati yang melimpah dari perairan laut Indonesia adalah ...",
+    "audio_text": "Contoh sumber daya alam hayati yang melimpah dari perairan laut Indonesia adalah apa?",
+    "options": [
+      "Ikan tuna, udang, dan rumput laut",
+      "Batu bara, minyak bumi, dan emas",
+      "Kayu jati, rotan, dan damar",
+      "Kopi, teh, dan apel pegunungan"
+    ],
+    "answer": "Ikan tuna, udang, dan rumput laut",
+    "hint": "Sumber daya hayati berasal dari makhluk hidup di laut.",
+    "explanation": "Laut Indonesia kaya sumber daya hayati seperti ikan, udang, cumi-cumi, dan rumput laut.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-11-q6",
+    "skill_id": "ipas-B-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Untuk mengetahui isi dan wilayah yang digambarkan oleh sebuah peta, bagian pertama yang harus dibaca adalah ...",
+    "audio_text": "Untuk mengetahui isi dan wilayah yang digambarkan oleh sebuah peta, bagian pertama yang harus dibaca adalah apa?",
+    "options": [
+      "Judul peta",
+      "Garis tepi",
+      "Tahun cetak",
+      "Warna bingkai"
+    ],
+    "answer": "Judul peta",
+    "hint": "Bagian ini biasanya tertulis dengan huruf besar di bagian atas peta.",
+    "explanation": "Judul peta menerangkan nama wilayah atau topik yang digambarkan, misalnya Peta Provinsi Jawa Tengah.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-11-q7",
+    "skill_id": "ipas-B-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "match",
+    "prompt": "Pasangkan warna simbol pada peta dengan kenampakan alam yang diwakilinya!",
+    "audio_text": "Pasangkan warna simbol pada peta dengan kenampakan alam yang diwakilinya.",
+    "options": [
+      "Biru muda=Laut dangkal atau sungai",
+      "Biru tua=Lautan yang sangat dalam",
+      "Hijau=Dataran rendah",
+      "Cokelat tua=Pegunungan tinggi"
+    ],
+    "answer": "Biru muda=Laut dangkal atau sungai|Biru tua=Lautan yang sangat dalam|Hijau=Dataran rendah|Cokelat tua=Pegunungan tinggi",
+    "hint": "Makin gelap warna biru berarti makin dalam lautnya; makin gelap warna cokelat berarti makin tinggi gunungnya.",
+    "explanation": "Gradasi warna biru dan hijau-cokelat pada peta membantu pembaca membayangkan kedalaman laut dan ketinggian daratan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-11-q8",
+    "skill_id": "ipas-B-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "order",
+    "prompt": "Urutkan letak pulau besar Indonesia pada peta dari barat ke timur!",
+    "audio_text": "Urutkan letak pulau besar Indonesia pada peta dari barat ke timur.",
+    "options": [
+      "Sulawesi",
+      "Sumatra",
+      "Papua",
+      "Kalimantan"
+    ],
+    "answer": "Sumatra,Kalimantan,Sulawesi,Papua",
+    "hint": "Mulailah dari sisi paling kiri (barat) pada peta Indonesia menuju sisi paling kanan (timur).",
+    "explanation": "Urutan letak geografis pulau-pulau utama tersebut dari barat ke timur adalah Sumatra, Kalimantan, Sulawesi, lalu Papua.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-11-q9",
+    "skill_id": "ipas-B-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Komponen peta yang menunjukkan perbandingan antara jarak pada peta dengan jarak sebenarnya di permukaan bumi disebut ...",
+    "audio_text": "Komponen peta yang menunjukkan perbandingan antara jarak pada peta dengan jarak sebenarnya di permukaan bumi disebut apa?",
+    "options": [
+      "Skala peta",
+      "Simbol titik",
+      "Arah utara",
+      "Warna dasar"
+    ],
+    "answer": "Skala peta",
+    "hint": "Contoh penulisannya adalah 1 : 500.000.",
+    "explanation": "Skala peta memudahkan kita menghitung jarak asli antarkota atau ukuran wilayah sebenarnya berdasarkan gambar peta.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-11-q10",
+    "skill_id": "ipas-B-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Perairan laut sempit yang berada di antara dua pulau, seperti Selat Sunda antara Pulau Jawa dan Sumatra, disebut ...",
+    "audio_text": "Perairan laut sempit yang berada di antara dua pulau, seperti Selat Sunda antara Pulau Jawa dan Sumatra, disebut apa?",
+    "options": [
+      "Selat",
+      "Teluk",
+      "Danau",
+      "Tanjung"
+    ],
+    "answer": "Selat",
+    "hint": "Jalur ini sering dilalui kapal feri penyeberangan antarpulau.",
+    "explanation": "Selat adalah laut sempit yang memisahkan sekaligus menghubungkan dua pulau yang berdekatan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-11-q11",
+    "skill_id": "ipas-B-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Peta kecil tambahan yang digambar di sudut peta utama untuk menunjukkan posisi daerah tersebut terhadap wilayah yang lebih luas disebut ...",
+    "audio_text": "Peta kecil tambahan yang digambar di sudut peta utama untuk menunjukkan posisi daerah tersebut terhadap wilayah yang lebih luas disebut apa?",
+    "options": [
+      "Inset peta",
+      "Judul peta",
+      "Garis lintang",
+      "Arah mata angin"
+    ],
+    "answer": "Inset peta",
+    "hint": "Misalnya pada peta Provinsi Bali terdapat kotak peta kecil yang menunjukkan posisi Bali di Indonesia.",
+    "explanation": "Inset memperjelas letak suatu kabupaten atau provinsi terhadap pulau atau negara di sekitarnya.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-11-q12",
+    "skill_id": "ipas-B-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Abu vulkanik yang keluar dari gunung berapi di Indonesia dalam jangka panjang membuat tanah di sekitarnya sangat cocok untuk pertanian karena ...",
+    "audio_text": "Abu vulkanik yang keluar dari gunung berapi di Indonesia dalam jangka panjang membuat tanah di sekitarnya sangat cocok untuk pertanian karena apa?",
+    "options": [
+      "Kaya akan mineral hara yang menyuburkan tanah",
+      "Selalu tertutup garam laut sepanjang tahun",
+      "Mengandung plastik yang menahan pertumbuhan akar",
+      "Membuat tanah menjadi keras seperti beton"
+    ],
+    "answer": "Kaya akan mineral hara yang menyuburkan tanah",
+    "hint": "Material dari perut bumi membawa banyak zat mineral bagi tanaman.",
+    "explanation": "Tanah vulkanik mengandung mineral penting seperti kalium dan fosfor yang membuat lahan di sekitar gunung berapi sangat subur.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-11-q13",
+    "skill_id": "ipas-B-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Pulau Kalimantan memiliki banyak hutan hujan tropis dan tambang batu bara, sedangkan Kepulauan Maluku sejak dulu terkenal sebagai penghasil sumber daya berupa ...",
+    "audio_text": "Pulau Kalimantan memiliki banyak hutan hujan tropis dan tambang batu bara, sedangkan Kepulauan Maluku sejak dulu terkenal sebagai penghasil sumber daya berupa apa?",
+    "options": [
+      "Rempah-rempah seperti cengkih dan pala",
+      "Salju dan es abadi pegunungan",
+      "Gandum dari padang rumput dingin",
+      "Biji wol dari gurun pasir"
+    ],
+    "answer": "Rempah-rempah seperti cengkih dan pala",
+    "hint": "Hasil bumi wangi inilah yang membuat Maluku dijuluki Kepulauan Rempah.",
+    "explanation": "Kondisi tanah dan iklim di Maluku mendukung tumbuhnya rempah-rempah bernilai tinggi seperti cengkih dan pala.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-11-q14",
+    "skill_id": "ipas-B-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Keunggulan peta digital pada aplikasi navigasi dibandingkan peta kertas saat melakukan perjalanan antarprovinsi adalah ...",
+    "audio_text": "Keunggulan peta digital pada aplikasi navigasi dibandingkan peta kertas saat melakukan perjalanan antarprovinsi adalah apa?",
+    "options": [
+      "Dapat diperbesar serta langsung menunjukkan posisi kita dan kepadatan jalan",
+      "Tidak membutuhkan peta sama sekali untuk mengetahui arah",
+      "Hanya bisa dibuka saat listrik di seluruh kota padam",
+      "Mengubah jarak antarprovinsi menjadi lebih pendek secara nyata"
+    ],
+    "answer": "Dapat diperbesar serta langsung menunjukkan posisi kita dan kepadatan jalan",
+    "hint": "Peta digital dapat digeser, diperbesar, dan diperbarui informasinya secara langsung.",
+    "explanation": "Peta digital memudahkan pengguna menemukan letak kabupaten/kota, rute tercepat, dan memperbesar detail jalan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-11-q15",
+    "skill_id": "ipas-B-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "match",
+    "prompt": "Pasangkan komponen peta dengan fungsinya masing-masing!",
+    "audio_text": "Pasangkan komponen peta dengan fungsinya masing-masing.",
+    "options": [
+      "Judul peta=Menjelaskan wilayah atau isi peta",
+      "Skala peta=Membandingkan jarak di peta dan jarak asli",
+      "Legenda=Menerangkan arti simbol dan warna peta",
+      "Kompas mata angin=Menunjukkan arah utara dan arah lainnya"
+    ],
+    "answer": "Judul peta=Menjelaskan wilayah atau isi peta|Skala peta=Membandingkan jarak di peta dan jarak asli|Legenda=Menerangkan arti simbol dan warna peta|Kompas mata angin=Menunjukkan arah utara dan arah lainnya",
+    "hint": "Ingat keempat bagian penting yang hampir selalu ada pada peta lengkap.",
+    "explanation": "Membaca judul, skala, legenda, dan arah mata angin membuat kita mampu menafsirkan informasi peta secara tepat.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-11-q16",
+    "skill_id": "ipas-B-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "order",
+    "prompt": "Urutkan langkah membaca lokasi suatu kabupaten atau ibu kota provinsi di peta Indonesia!",
+    "audio_text": "Urutkan langkah membaca lokasi suatu kabupaten atau ibu kota provinsi di peta Indonesia.",
+    "options": [
+      "Periksa legenda untuk mengenali simbol ibu kota dan batas provinsi",
+      "Baca judul peta untuk memastikan peta menampilkan wilayah yang dicari",
+      "Tentukan posisi kota terhadap arah mata angin dan pulau sekitarnya",
+      "Temukan simbol ibu kota provinsi di dalam pulau yang dituju"
+    ],
+    "answer": "Baca judul peta untuk memastikan peta menampilkan wilayah yang dicari,Periksa legenda untuk mengenali simbol ibu kota dan batas provinsi,Temukan simbol ibu kota provinsi di dalam pulau yang dituju,Tentukan posisi kota terhadap arah mata angin dan pulau sekitarnya",
+    "hint": "Mulailah dari judul peta, pahami simbol di legenda, temukan kotanya, lalu baca posisinya.",
+    "explanation": "Langkah runtut membaca peta memastikan kita tidak keliru mengenali simbol batas daerah maupun posisi arah mata anginnya.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-11-q17",
+    "skill_id": "ipas-B-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Pada sebuah peta provinsi tertulis skala 1 : 500.000, artinya 1 cm di peta mewakili 5 km jarak sebenarnya. Jika jarak dua kota pada peta adalah 4 cm, maka jarak sebenarnya kedua kota itu adalah ...",
+    "audio_text": "Pada sebuah peta provinsi tertulis skala satu banding lima ratus ribu, artinya satu sentimeter di peta mewakili lima kilometer jarak sebenarnya. Jika jarak dua kota pada peta adalah empat sentimeter, maka jarak sebenarnya kedua kota itu adalah berapa?",
+    "options": [
+      "20 km",
+      "9 km",
+      "45 km",
+      "200 km"
+    ],
+    "answer": "20 km",
+    "hint": "Kalikan jarak pada peta (4 cm) dengan 5 km.",
+    "explanation": "Setiap 1 cm pada peta mewakili 5 km, sehingga jarak 4 cm sama dengan 4 dikali 5 km yaitu 20 km.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-B-11-q18",
+    "skill_id": "ipas-B-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Pada peta dunia, Indonesia terletak di antara Benua Asia dan Australia serta Samudra Hindia dan Pasifik. Keuntungan letak strategis tersebut bagi masyarakat Indonesia adalah ...",
+    "audio_text": "Pada peta dunia, Indonesia terletak di antara Benua Asia dan Australia serta Samudra Hindia dan Pasifik. Keuntungan letak strategis tersebut bagi masyarakat Indonesia adalah apa?",
+    "options": [
+      "Menjadi jalur pelayaran dan perdagangan dunia yang kaya pertukaran budaya dan ekonomi",
+      "Membuat semua wilayah Indonesia bersalju sepanjang tahun",
+      "Menutup akses kapal dagang agar tidak pernah singgah ke pelabuhan",
+      "Menjadikan seluruh pulau di Indonesia menyatu menjadi padang pasir"
+    ],
+    "answer": "Menjadi jalur pelayaran dan perdagangan dunia yang kaya pertukaran budaya dan ekonomi",
+    "hint": "Kapal-kapal antarbenua dan antarsamudra melewati perairan Indonesia.",
+    "explanation": "Posisi silang antara dua benua dan dua samudra menjadikan Indonesia jalur perdagangan internasional yang ramai serta kaya keberagaman budaya.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-B-11-q19",
+    "skill_id": "ipas-B-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "match",
+    "prompt": "Pasangkan istilah kenampakan alam daratan dan perairan dengan pengertiannya!",
+    "audio_text": "Pasangkan istilah kenampakan alam daratan dan perairan dengan pengertiannya.",
+    "options": [
+      "Selat=Laut sempit di antara dua pulau",
+      "Teluk=Bagian laut yang menjorok masuk ke daratan",
+      "Tanjung=Daratan yang menjorok ke arah laut",
+      "Delta=Daratan endapan lumpur di muara sungai"
+    ],
+    "answer": "Selat=Laut sempit di antara dua pulau|Teluk=Bagian laut yang menjorok masuk ke daratan|Tanjung=Daratan yang menjorok ke arah laut|Delta=Daratan endapan lumpur di muara sungai",
+    "hint": "Perhatikan mana yang menjorok ke darat (teluk) dan mana yang menjorok ke laut (tanjung).",
+    "explanation": "Mengenal istilah selat, teluk, tanjung, dan delta membantu kita membaca bentuk garis pantai dan muara pada peta Indonesia.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-B-11-q20",
+    "skill_id": "ipas-B-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "order",
+    "prompt": "Urutkan tahapan pemanfaatan sumber daya laut secara lestari oleh masyarakat pesisir!",
+    "audio_text": "Urutkan tahapan pemanfaatan sumber daya laut secara lestari oleh masyarakat pesisir.",
+    "options": [
+      "Mengolah ikan menjadi produk bernilai tambah seperti ikan asap",
+      "Menangkap ikan dewasa memakai jaring ramah lingkungan",
+      "Mengawasi kawasan laut agar terumbu karang tidak rusak",
+      "Menjual hasil olahan ke pasar lokal maupun antarpulau"
+    ],
+    "answer": "Mengawasi kawasan laut agar terumbu karang tidak rusak,Menangkap ikan dewasa memakai jaring ramah lingkungan,Mengolah ikan menjadi produk bernilai tambah seperti ikan asap,Menjual hasil olahan ke pasar lokal maupun antarpulau",
+    "hint": "Jaga kelestarian laut terlebih dahulu, tangkap ikan secara bijak, olah, lalu pasarkan.",
+    "explanation": "Pemanfaatan laut berkelanjutan dimulai dari menjaga habitat karang, penangkapan ramah lingkungan, pengolahan, hingga pemasaran.",
+    "difficulty": 3
+  }
+]

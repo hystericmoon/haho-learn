@@ -1,0 +1,358 @@
+[
+  {
+    "id": "eng-B-06-q1",
+    "skill_id": "eng-B-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Ruangan di sekolah tempat siswa membaca dan meminjam buku adalah ...",
+    "audio_text": "Students read books in the library.",
+    "options": [
+      "canteen",
+      "library",
+      "classroom",
+      "schoolyard"
+    ],
+    "answer": "library",
+    "hint": "Tempat yang dipenuhi rak buku cerita dan buku pelajaran.",
+    "explanation": "Library berarti perpustakaan. Canteen = kantin, classroom = ruang kelas, schoolyard = halaman sekolah.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-06-q2",
+    "skill_id": "eng-B-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "\"The pencil is in the pencil case.\" Kata 'in' pada kalimat tersebut berarti ...",
+    "audio_text": "The pencil is in the pencil case.",
+    "options": [
+      "di atas",
+      "di bawah",
+      "di dalam",
+      "di samping"
+    ],
+    "answer": "di dalam",
+    "hint": "Pensil diletakkan di bagian dalam kotak pensil.",
+    "explanation": "Preposisi 'in' berarti di dalam.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-06-q3",
+    "skill_id": "eng-B-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "match",
+    "prompt": "Pasangkan ruangan di sekolah berikut dengan artinya!",
+    "audio_text": "Match the school rooms: Classroom, Canteen, Toilet.",
+    "options": [
+      "Classroom=Ruang kelas",
+      "Canteen=Kantin sekolah",
+      "Toilet=Kamar kecil"
+    ],
+    "answer": "Classroom=Ruang kelas|Canteen=Kantin sekolah|Toilet=Kamar kecil",
+    "hint": "Class berarti kelas dan canteen adalah tempat membeli makanan.",
+    "explanation": "Classroom = ruang kelas, Canteen = kantin sekolah, dan Toilet = kamar kecil.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-06-q4",
+    "skill_id": "eng-B-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "\"The book is on the table.\" Arti kata 'on' dalam kalimat ini adalah ...",
+    "audio_text": "The book is on the table.",
+    "options": [
+      "di dalam",
+      "di atas",
+      "di bawah",
+      "di belakang"
+    ],
+    "answer": "di atas",
+    "hint": "Buku diletakkan menempel di permukaan meja.",
+    "explanation": "Preposisi 'on' berarti di atas (menempel pada permukaan benda).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-06-q5",
+    "skill_id": "eng-B-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Bola Budi menggelinding ke kolong kursi. Kalimat yang benar adalah \"The ball is ... the chair.\"",
+    "audio_text": "The ball is under the chair.",
+    "options": [
+      "in",
+      "on",
+      "under",
+      "between"
+    ],
+    "answer": "under",
+    "hint": "Kolong kursi berarti posisi di bawah kursi.",
+    "explanation": "Preposisi 'under' berarti di bawah.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-06-q6",
+    "skill_id": "eng-B-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "order",
+    "prompt": "Susunlah kata-kata berikut menjadi kalimat letak benda yang benar!",
+    "audio_text": "Arrange the words: The ruler is in the bag.",
+    "options": [
+      "the bag",
+      "in",
+      "The ruler",
+      "is"
+    ],
+    "answer": "The ruler,is,in,the bag",
+    "hint": "Mulai dari nama benda 'The ruler', diikuti 'is', preposisi, lalu tempatnya.",
+    "explanation": "Urutan kalimat yang tepat adalah 'The ruler is in the bag' (Penggaris ada di dalam tas).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-06-q7",
+    "skill_id": "eng-B-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Tempat siswa membeli makanan dan minuman saat jam istirahat di sekolah adalah ...",
+    "audio_text": "We buy snacks at the canteen.",
+    "options": [
+      "library",
+      "teacher's office",
+      "canteen",
+      "laboratory"
+    ],
+    "answer": "canteen",
+    "hint": "Nama ruangan ini mirip dengan bahasa Indonesianya.",
+    "explanation": "Canteen berarti kantin sekolah.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-06-q8",
+    "skill_id": "eng-B-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Ruang guru dalam bahasa Inggris disebut ...",
+    "audio_text": "The teachers rest in the teacher's office.",
+    "options": [
+      "teacher's office",
+      "classroom",
+      "school garden",
+      "library"
+    ],
+    "answer": "teacher's office",
+    "hint": "'Teacher' berarti guru dan 'office' berarti kantor.",
+    "explanation": "Teacher's office berarti ruang guru.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-06-q9",
+    "skill_id": "eng-B-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Baca teks pendek: \"Look at the desk. There is a dictionary on the desk, and a schoolbag under the desk.\" Letak kamus adalah ...",
+    "audio_text": "There is a dictionary on the desk, and a schoolbag under the desk.",
+    "options": [
+      "di dalam tas",
+      "di bawah meja",
+      "di atas meja",
+      "di sebelah lemari"
+    ],
+    "answer": "di atas meja",
+    "hint": "Perhatikan frasa 'a dictionary on the desk'.",
+    "explanation": "'On the desk' berarti di atas meja, sedangkan tas sekolah berada di bawah meja.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-06-q10",
+    "skill_id": "eng-B-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "match",
+    "prompt": "Pasangkan kata depan tempat berikut dengan gambar atau posisi yang tepat!",
+    "audio_text": "Match the prepositions: In, On, Under.",
+    "options": [
+      "In=Di dalam kotak",
+      "On=Di atas permukaan meja",
+      "Under=Di bawah kursi"
+    ],
+    "answer": "In=Di dalam kotak|On=Di atas permukaan meja|Under=Di bawah kursi",
+    "hint": "In = dalam, on = atas, under = bawah.",
+    "explanation": "In menunjukkan posisi di dalam, on di atas permukaan, dan under di bawah.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-06-q11",
+    "skill_id": "eng-B-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "\"Where is the globe?\" — \"It is ... the cupboard.\" Jika bola dunia berada di dalam lemari, kata yang tepat adalah ...",
+    "audio_text": "Where is the globe? It is in the cupboard.",
+    "options": [
+      "in",
+      "on",
+      "under",
+      "beside"
+    ],
+    "answer": "in",
+    "hint": "Pintu lemari tertutup sehingga benda berada di bagian dalam.",
+    "explanation": "'In the cupboard' berarti di dalam lemari.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-06-q12",
+    "skill_id": "eng-B-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "\"Students do flag ceremonies and play games in the schoolyard.\" Arti 'schoolyard' adalah ...",
+    "audio_text": "Students do flag ceremonies and play games in the schoolyard.",
+    "options": [
+      "ruang kesehatan",
+      "halaman sekolah",
+      "ruang musik",
+      "perpustakaan"
+    ],
+    "answer": "halaman sekolah",
+    "hint": "Upacara bendera diadakan di luar ruangan yang luas.",
+    "explanation": "Schoolyard berarti halaman atau lapangan sekolah.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-06-q13",
+    "skill_id": "eng-B-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "order",
+    "prompt": "Susunlah kata-kata berikut menjadi kalimat tentang letak sepatu!",
+    "audio_text": "Arrange the words: My shoes are under the bench.",
+    "options": [
+      "the bench",
+      "are",
+      "My shoes",
+      "under"
+    ],
+    "answer": "My shoes,are,under,the bench",
+    "hint": "Mulai dari 'My shoes', diikuti 'are' (karena sepasang/jamak), lalu 'under the bench'.",
+    "explanation": "Kalimat yang tepat adalah 'My shoes are under the bench' (Sepatuku ada di bawah bangku).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-06-q14",
+    "skill_id": "eng-B-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Baca kalimat: \"The infirmary (UKS) is clean. Sick students can rest there.\" Ruangan yang dibahas pada kalimat ini adalah ...",
+    "audio_text": "The infirmary is clean. Sick students can rest there.",
+    "options": [
+      "ruang kelas",
+      "ruang UKS",
+      "lapangan upacara",
+      "kantin sekolah"
+    ],
+    "answer": "ruang UKS",
+    "hint": "Siswa yang sakit beristirahat di tempat ini.",
+    "explanation": "Infirmary adalah ruang kesehatan sekolah atau ruang UKS.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-06-q15",
+    "skill_id": "eng-B-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "\"Where are the erasers?\" Karena kata 'erasers' berbentuk jamak (lebih dari satu), awal jawaban yang benar adalah ...",
+    "audio_text": "Where are the erasers? They are on the desk.",
+    "options": [
+      "It is",
+      "He is",
+      "They are",
+      "She is"
+    ],
+    "answer": "They are",
+    "hint": "Untuk benda lebih dari satu, gunakan kata ganti 'They' dan 'are'.",
+    "explanation": "Karena 'erasers' jamak, gunakan 'They are on the desk'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-06-q16",
+    "skill_id": "eng-B-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Baca teks singkat: \"In my classroom, the whiteboard is on the wall. The trash bin is under the teacher's table.\" Letak tempat sampah adalah ...",
+    "audio_text": "In my classroom, the whiteboard is on the wall. The trash bin is under the teacher's table.",
+    "options": [
+      "di dinding kelas",
+      "di atas meja guru",
+      "di bawah meja guru",
+      "di luar pintu kelas"
+    ],
+    "answer": "di bawah meja guru",
+    "hint": "Cari frasa 'The trash bin is under...'.",
+    "explanation": "'Under the teacher's table' berarti di bawah meja guru.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-06-q17",
+    "skill_id": "eng-B-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Baca teks: \"Budi puts his water bottle in his bag. He puts his notebook on the desk. Then he puts his sandals under the rack.\" Benda yang berada di atas meja adalah ...",
+    "audio_text": "Budi puts his water bottle in his bag. He puts his notebook on the desk. Then he puts his sandals under the rack.",
+    "options": [
+      "botol minum",
+      "buku catatan",
+      "sandal",
+      "tas sekolah"
+    ],
+    "answer": "buku catatan",
+    "hint": "Perhatikan kata 'on the desk' yang berarti di atas meja.",
+    "explanation": "'Notebook on the desk' berarti buku catatan berada di atas meja.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-B-06-q18",
+    "skill_id": "eng-B-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "match",
+    "prompt": "Pasangkan ruangan di sekolah berikut dengan aktivitas siswa yang tepat!",
+    "audio_text": "Match the rooms with activities: Library, Schoolyard, Laboratory.",
+    "options": [
+      "Library=Membaca buku dengan tenang",
+      "Schoolyard=Mengikuti upacara bendera",
+      "Laboratory=Melakukan percobaan IPA"
+    ],
+    "answer": "Library=Membaca buku dengan tenang|Schoolyard=Mengikuti upacara bendera|Laboratory=Melakukan percobaan IPA",
+    "hint": "Laboratory adalah laboratorium tempat percobaan.",
+    "explanation": "Di library siswa membaca buku, di schoolyard mengikuti upacara, dan di laboratory melakukan percobaan IPA.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-B-06-q19",
+    "skill_id": "eng-B-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "order",
+    "prompt": "Susunlah bagian kalimat berikut menjadi pertanyaan yang benar!",
+    "audio_text": "Arrange the words: Where is the red marker?",
+    "options": [
+      "marker?",
+      "the red",
+      "Where is"
+    ],
+    "answer": "Where is,the red,marker?",
+    "hint": "Pertanyaan menanyakan letak dimulai dengan 'Where is'.",
+    "explanation": "Pertanyaan yang benar adalah 'Where is the red marker?' (Di mana spidol merahnya?).",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-B-06-q20",
+    "skill_id": "eng-B-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Baca teks: \"Our school has six classrooms, one library, and a large canteen. The library is quiet, so we must not shout inside. Every morning, students read storybooks there.\" Pernyataan yang benar sesuai teks adalah ...",
+    "audio_text": "Our school has six classrooms, one library, and a large canteen. The library is quiet, so we must not shout inside. Every morning, students read storybooks there.",
+    "options": [
+      "Sekolah hanya memiliki satu ruang kelas",
+      "Siswa boleh berteriak di perpustakaan",
+      "Perpustakaan adalah tempat yang tenang untuk membaca",
+      "Kantin sekolah sangat kecil dan sempit"
+    ],
+    "answer": "Perpustakaan adalah tempat yang tenang untuk membaca",
+    "hint": "Perhatikan kalimat 'The library is quiet' dan 'students read storybooks there'.",
+    "explanation": "Teks menjelaskan bahwa perpustakaan tenang ('quiet'), tidak boleh berteriak, dan siswa membaca buku cerita di sana.",
+    "difficulty": 3
+  }
+]

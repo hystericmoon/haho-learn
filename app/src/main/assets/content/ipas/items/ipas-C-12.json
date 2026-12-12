@@ -1,0 +1,359 @@
+[
+  {
+    "id": "ipas-C-12-q1",
+    "skill_id": "ipas-C-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Proses mendunianya informasi, teknologi, perdagangan, dan budaya sehingga hubungan antarnegara terasa semakin dekat dan cepat disebut ...",
+    "audio_text": "Proses mendunianya informasi, teknologi, perdagangan, dan budaya antarnegara disebut apa?",
+    "options": [
+      "Globalisasi",
+      "Urbanisasi",
+      "Reboisasi",
+      "Transmigrasi"
+    ],
+    "answer": "Globalisasi",
+    "hint": "Kata dasarnya adalah global yang berarti mendunia atau menyeluruh.",
+    "explanation": "Globalisasi membuat manusia di berbagai belahan dunia dapat bertukar berita, ilmu, produk, dan budaya secara cepat melampaui batas negara.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-12-q2",
+    "skill_id": "ipas-C-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Kemajuan teknologi yang paling mendorong cepatnya arus informasi pada era globalisasi adalah ...",
+    "audio_text": "Kemajuan teknologi apa yang paling mendorong cepatnya arus informasi pada era globalisasi?",
+    "options": [
+      "Jaringan internet dan gawai komunikasi digital",
+      "Kapal layar tradisional bertenaga dayung",
+      "Mesin ketik manual dan surat pos berkuda",
+      "Lampu minyak tanah dan jam pasir"
+    ],
+    "answer": "Jaringan internet dan gawai komunikasi digital",
+    "hint": "Teknologi ini memungkinkan kabar dari benua lain terbaca dalam hitungan detik.",
+    "explanation": "Internet, satelit komunikasi, dan perangkat digital memangkas jarak dan waktu penyampaian informasi di seluruh dunia.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-12-q3",
+    "skill_id": "ipas-C-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "match",
+    "prompt": "Pasangkan seni budaya tradisional Nusantara berikut dengan daerah asalnya!",
+    "audio_text": "Pasangkan seni budaya tradisional Nusantara dengan daerah asalnya.",
+    "options": [
+      "Tari Saman=Aceh",
+      "Alat musik Angklung=Jawa Barat",
+      "Tari Kecak=Bali"
+    ],
+    "answer": "Tari Saman=Aceh|Alat musik Angklung=Jawa Barat|Tari Kecak=Bali",
+    "hint": "Ingat kekayaan budaya dari ujung barat Sumatra hingga Pulau Dewata.",
+    "explanation": "Tari Saman berasal dari Aceh, angklung dari Jawa Barat, dan Tari Kecak berasal dari Bali.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-12-q4",
+    "skill_id": "ipas-C-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Contoh sikap cinta produk dalam negeri yang dapat dilakukan keluarga Indonesia di era globalisasi adalah ...",
+    "audio_text": "Contoh sikap cinta produk dalam negeri di era globalisasi adalah?",
+    "options": [
+      "Bangga memakai batik, sepatu, dan kerajinan buatan perajin lokal",
+      "Menganggap semua barang buatan lokal pasti buruk kualitasnya",
+      "Membeli buah impor mahal padahal buah segar petani lokal melimpah",
+      "Menyembunyikan asal daerah produk saat dijual ke luar negeri"
+    ],
+    "answer": "Bangga memakai batik, sepatu, dan kerajinan buatan perajin lokal",
+    "hint": "Dukungan terhadap produk lokal membantu usaha kecil dan perajin Indonesia tumbuh.",
+    "explanation": "Membeli dan memakai produk lokal dengan bangga memperkuat ekonomi nasional serta melestarikan karya anak bangsa.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-12-q5",
+    "skill_id": "ipas-C-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Semboyan Bhinneka Tunggal Ika yang tercantum pada lambang negara Garuda Pancasila mengajarkan bangsa Indonesia untuk ...",
+    "audio_text": "Semboyan Bhinneka Tunggal Ika mengajarkan bangsa Indonesia untuk apa?",
+    "options": [
+      "Tetap bersatu padu menghargai keragaman suku, agama, bahasa, dan budaya",
+      "Menyeragamkan semua tarian dan rumah adat menjadi satu jenis",
+      "Memisahkan diri dari teman yang berasal dari pulau lain",
+      "Melupakan bahasa daerah agar hanya memakai bahasa asing"
+    ],
+    "answer": "Tetap bersatu padu menghargai keragaman suku, agama, bahasa, dan budaya",
+    "hint": "Artinya adalah berbeda-beda tetapi tetap satu jua.",
+    "explanation": "Bhinneka Tunggal Ika menjadi pedoman persatuan di tengah keragaman budaya dari Sabang sampai Merauke.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-12-q6",
+    "skill_id": "ipas-C-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "order",
+    "prompt": "Urutkan langkah bijak bagi pelajar sebelum membagikan berita atau video dari media sosial!",
+    "audio_text": "Urutkan langkah bijak bagi pelajar sebelum membagikan berita atau video dari media sosial.",
+    "options": [
+      "Bagikan hanya jika informasi terbukti benar dan bermanfaat",
+      "Baca isi berita secara utuh tidak hanya judulnya saja",
+      "Periksa sumber dan kebenaran fakta melalui media tepercaya"
+    ],
+    "answer": "Baca isi berita secara utuh tidak hanya judulnya saja,Periksa sumber dan kebenaran fakta melalui media tepercaya,Bagikan hanya jika informasi terbukti benar dan bermanfaat",
+    "hint": "Saring sebelum berbagi agar tidak menyebarkan kabar bohong.",
+    "explanation": "Membaca tuntas, memeriksa kebenaran sumber, dan memastikan manfaatnya mencegah penyebaran berita palsu (hoaks).",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-12-q7",
+    "skill_id": "ipas-C-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Salah satu dampak positif globalisasi bagi pelajar sekolah dasar di bidang pendidikan adalah ...",
+    "audio_text": "Salah satu dampak positif globalisasi bagi pelajar sekolah dasar di bidang pendidikan adalah?",
+    "options": [
+      "Mudah mengakses buku digital, ensiklopedia sains, dan video pembelajaran dunia",
+      "Berkurangnya waktu bermain dan berolahraga bersama teman di lapangan",
+      "Meningkatnya kebiasaan meniru gaya hidup boros dari iklan",
+      "Hilangnya minat membaca cerita rakyat daerah"
+    ],
+    "answer": "Mudah mengakses buku digital, ensiklopedia sains, dan video pembelajaran dunia",
+    "hint": "Pilih dampak yang memperluas ilmu pengetahuan dan kemudahan belajar.",
+    "explanation": "Globalisasi membuka akses sumber belajar yang luas dan cepat dari seluruh dunia untuk mendukung rasa ingin tahu pelajar.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-12-q8",
+    "skill_id": "ipas-C-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Sikap pelajar yang tepat ketika melihat pertunjukan budaya asing masuk ke Indonesia melalui media digital adalah ...",
+    "audio_text": "Bagaimana sikap pelajar yang tepat terhadap budaya asing yang masuk melalui media digital?",
+    "options": [
+      "Menyaringnya dengan mengambil hal positif dan tetap menjaga jati diri budaya bangsa",
+      "Meniru seluruh kebiasaan asing tanpa memikirkan norma sopan santun",
+      "Menolak belajar ilmu pengetahuan modern apa pun dari luar negeri",
+      "Mengejek teman yang mempelajari tarian daerah tradisional"
+    ],
+    "answer": "Menyaringnya dengan mengambil hal positif dan tetap menjaga jati diri budaya bangsa",
+    "hint": "Bersikap terbuka terhadap kemajuan, tetapi tetap berpegang pada nilai Pancasila.",
+    "explanation": "Pelajar perlu bersikap selektif: menyerap ilmu, disiplin, dan kreativitas positif sambil melestarikan tata krama dan budaya Indonesia.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-12-q9",
+    "skill_id": "ipas-C-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Dampak negatif globalisasi di bidang gaya hidup yang perlu dihindari oleh pelajar adalah sikap konsumtif, yaitu ...",
+    "audio_text": "Apa yang dimaksud sikap konsumtif sebagai dampak negatif globalisasi yang harus dihindari pelajar?",
+    "options": [
+      "Kebiasaan membeli barang secara berlebihan hanya demi gengsi bukan karena kebutuhan",
+      "Kebiasaan menabung sebagian uang saku di celengan setiap hari",
+      "Semangat bekerja sama membersihkan kelas bersama teman",
+      "Kegemaran membuat kerajinan dari barang bekas di rumah"
+    ],
+    "answer": "Kebiasaan membeli barang secara berlebihan hanya demi gengsi bukan karena kebutuhan",
+    "hint": "Konsumtif berkaitan dengan belanja boros tanpa mempertimbangkan manfaat utama.",
+    "explanation": "Paparan iklan global dapat mendorong perilaku boros dan konsumtif; pelajar perlu membedakan kebutuhan pokok dan keinginan sesaat.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-12-q10",
+    "skill_id": "ipas-C-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "match",
+    "prompt": "Pasangkan dampak globalisasi berikut dengan bidang pengaruhnya!",
+    "audio_text": "Pasangkan dampak globalisasi berikut dengan bidang pengaruhnya.",
+    "options": [
+      "Bidang komunikasi=Panggilan video lintas negara berlangsung seketika tanpa jeda jauh",
+      "Bidang transportasi=Perjalanan antarbenua memakai pesawat terbang menjadi jauh lebih singkat",
+      "Bidang ekonomi=Produk kerajinan desa dapat dipesan pembeli dari luar negeri lewat lokapasar"
+    ],
+    "answer": "Bidang komunikasi=Panggilan video lintas negara berlangsung seketika tanpa jeda jauh|Bidang transportasi=Perjalanan antarbenua memakai pesawat terbang menjadi jauh lebih singkat|Bidang ekonomi=Produk kerajinan desa dapat dipesan pembeli dari luar negeri lewat lokapasar",
+    "hint": "Kelompokkan contoh sesuai urusan bertukar kabar, bepergian, atau berdagang.",
+    "explanation": "Globalisasi memengaruhi berbagai bidang kehidupan, mulai dari kecepatan komunikasi, mobilitas transportasi, hingga perdagangan digital.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-12-q11",
+    "skill_id": "ipas-C-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Contoh cara kreatif pelajar memperkenalkan budaya daerah Indonesia di era digital tanpa meninggalkan nilai tradisional adalah ...",
+    "audio_text": "Contoh cara kreatif pelajar memperkenalkan budaya daerah di era digital adalah?",
+    "options": [
+      "Membuat video pendek yang menceritakan makna motif batik atau permainan tradisional daerah",
+      "Mengganti semua alat musik gamelan dengan suara mesin pabrik",
+      "Melarang wisatawan asing mengunjungi museum daerah",
+      "Menulis cerita rakyat dalam bahasa sandi yang tidak bisa dibaca siapa pun"
+    ],
+    "answer": "Membuat video pendek yang menceritakan makna motif batik atau permainan tradisional daerah",
+    "hint": "Manfaatkan teknologi digital sebagai media promosi budaya lokal yang menarik.",
+    "explanation": "Media digital memungkinkan pelajar mendokumentasikan dan membagikan kekayaan tarian, kuliner, permainan tradisional, serta cerita rakyat ke dunia.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-12-q12",
+    "skill_id": "ipas-C-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Mengapa penggunaan bahasa daerah oleh generasi muda di rumah tetap penting meskipun kita juga belajar bahasa Indonesia dan bahasa asing?",
+    "audio_text": "Mengapa penggunaan bahasa daerah oleh generasi muda tetap penting di era globalisasi?",
+    "options": [
+      "Bahasa daerah adalah identitas budaya dan penyimpan kearifan lokal yang terancam punah jika tidak dituturkan",
+      "Bahasa Indonesia tidak memiliki kata untuk menyebut benda-benda di sekolah",
+      "Bahasa asing dilarang dipelajari oleh anak sekolah dasar di Indonesia",
+      "Bahasa daerah berguna agar kita tidak bisa berkomunikasi dengan teman beda suku"
+    ],
+    "answer": "Bahasa daerah adalah identitas budaya dan penyimpan kearifan lokal yang terancam punah jika tidak dituturkan",
+    "hint": "Ingat semboyan pelestarian bahasa: utamakan bahasa Indonesia, lestarikan bahasa daerah, kuasai bahasa asing.",
+    "explanation": "Bahasa daerah menyimpan sejarah, pepatah, dan pengetahuan lokal; menggunakannya di keluarga menjaga bahasa tersebut tetap hidup.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-12-q13",
+    "skill_id": "ipas-C-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "order",
+    "prompt": "Urutkan langkah merancang proyek pameran budaya Nusantara oleh siswa kelas 6 di sekolah!",
+    "audio_text": "Urutkan langkah merancang proyek pameran budaya Nusantara di sekolah.",
+    "options": [
+      "Menampilkan pameran dan menjelaskan makna budaya kepada pengunjung",
+      "Membagi kelompok dan memilih budaya daerah yang akan dikenalkan",
+      "Menyiapkan poster dan kostum daerah secara kreatif",
+      "Mencari informasi tepercaya dari buku perpustakaan dan wawancara narasumber"
+    ],
+    "answer": "Membagi kelompok dan memilih budaya daerah yang akan dikenalkan,Mencari informasi tepercaya dari buku perpustakaan dan wawancara narasumber,Menyiapkan poster dan kostum daerah secara kreatif,Menampilkan pameran dan menjelaskan makna budaya kepada pengunjung",
+    "hint": "Mulai dari pembagian topik, riset sumber, pembuatan karya, lalu penyajian pameran.",
+    "explanation": "Proyek pameran yang baik diawali perencanaan pembagian topik, riset sumber tepercaya, pembuatan karya kreatif, lalu presentasi.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-12-q14",
+    "skill_id": "ipas-C-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Gotong royong dan musyawarah mufakat merupakan kearifan lokal bangsa Indonesia yang tetap relevan di era globalisasi karena ...",
+    "audio_text": "Mengapa gotong royong dan musyawarah tetap penting dipertahankan di era globalisasi?",
+    "options": [
+      "Menumbuhkan rasa peduli sosial dan menyelesaikan masalah bersama tanpa mementingkan diri sendiri",
+      "Membuat semua keputusan kelas ditentukan oleh satu anak yang paling kaya",
+      "Mengurangi rasa kebersamaan warga agar semua hidup sendiri-sendiri",
+      "Menghilangkan kesempatan teman lain untuk menyampaikan pendapat"
+    ],
+    "answer": "Menumbuhkan rasa peduli sosial dan menyelesaikan masalah bersama tanpa mementingkan diri sendiri",
+    "hint": "Nilai ini menjadi penyeimbang sikap individualistis di era serba digital.",
+    "explanation": "Di tengah kesibukan modern, gotong royong dan musyawarah menjaga kepedulian sosial, empati, serta persatuan masyarakat.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-12-q15",
+    "skill_id": "ipas-C-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Etika berkomunikasi yang baik bagi pelajar ketika berdiskusi di forum belajar daring atau grup pesan kelas adalah ...",
+    "audio_text": "Bagaimana etika berkomunikasi yang baik bagi pelajar di forum belajar daring?",
+    "options": [
+      "Menggunakan bahasa santun, menghargai pendapat teman, dan tidak menyebarkan ejekan",
+      "Menuliskan komentar kasar apabila pendapat teman berbeda",
+      "Mengirimkan pesan berulang-ulang tanpa tujuan yang jelas",
+      "Membagikan data pribadi alamat rumah dan nomor telepon teman sembarangan"
+    ],
+    "answer": "Menggunakan bahasa santun, menghargai pendapat teman, dan tidak menyebarkan ejekan",
+    "hint": "Sopan santun di dunia nyata juga wajib diterapkan di ruang digital.",
+    "explanation": "Etika digital melindungi kenyamanan bersama, menjaga privasi data pribadi, dan mencegah perundungan siber.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-12-q16",
+    "skill_id": "ipas-C-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Mengapa pelajar Indonesia perlu menguasai kemampuan berpikir kritis dan kreatif menghadapi perkembangan teknologi kecerdasan buatan serta robotika?",
+    "audio_text": "Mengapa pelajar perlu menguasai kemampuan berpikir kritis dan kreatif menghadapi perkembangan teknologi modern?",
+    "options": [
+      "Agar mampu memanfaatkan teknologi untuk memecahkan masalah nyata dan berinovasi bukan sekadar meniru",
+      "Supaya mesin dan komputer menggantikan seluruh kewajiban belajar di sekolah",
+      "Agar pelajar tidak perlu lagi bekerja sama dengan orang lain",
+      "Karena semua pekerjaan di masa depan tidak membutuhkan kejujuran dan empati"
+    ],
+    "answer": "Agar mampu memanfaatkan teknologi untuk memecahkan masalah nyata dan berinovasi bukan sekadar meniru",
+    "hint": "Teknologi hanyalah alat bantu; manusia tetap menjadi pengambil keputusan yang bijak.",
+    "explanation": "Keterampilan berpikir kritis, kreativitas, kolaborasi, serta karakter jujur membuat pelajar menjadi pengguna teknologi yang bijak dan inovatif.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-12-q17",
+    "skill_id": "ipas-C-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "match",
+    "prompt": "Pasangkan tantangan era globalisasi berikut dengan peran nyata pelajar untuk menghadapinya!",
+    "audio_text": "Pasangkan tantangan era globalisasi dengan peran nyata pelajar untuk menghadapinya.",
+    "options": [
+      "Serbuan produk luar negeri=Memilih dan mempromosikan produk kreatif karya usaha lokal",
+      "Lunturnya minat seni tradisional=Ikut berlatih tari daerah, membatik, atau bermain musik tradisional di sekolah",
+      "Banyaknya berita bohong daring=Membiasakan verifikasi fakta dan bertanya kepada guru atau orang tua",
+      "Pencemaran lingkungan akibat gaya hidup serba instan=Membawa tempat makan sendiri dan mengurangi plastik sekali pakai"
+    ],
+    "answer": "Serbuan produk luar negeri=Memilih dan mempromosikan produk kreatif karya usaha lokal|Lunturnya minat seni tradisional=Ikut berlatih tari daerah, membatik, atau bermain musik tradisional di sekolah|Banyaknya berita bohong daring=Membiasakan verifikasi fakta dan bertanya kepada guru atau orang tua|Pencemaran lingkungan akibat gaya hidup serba instan=Membawa tempat makan sendiri dan mengurangi plastik sekali pakai",
+    "hint": "Cocokkan tiap tantangan dengan aksi positif yang bisa dilakukan siswa.",
+    "explanation": "Pelajar dapat berperan aktif melalui pilihan sehari-hari yang mencintai budaya, bijak bermedia, dan peduli lingkungan.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-C-12-q18",
+    "skill_id": "ipas-C-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Sebuah desa wisata batik mengalami penurunan pengunjung muda karena motifnya dianggap kuno, sementara kain cetak pabrik dari luar negeri dijual sangat murah. Langkah inovasi terbaik yang memadukan pelestarian budaya dan semangat globalisasi adalah ...",
+    "audio_text": "Apa langkah inovasi terbaik agar desa wisata batik tetap diminati generasi muda di tengah persaingan kain cetak luar negeri?",
+    "options": [
+      "Merancang motif batik modern berakar tradisi setempat lalu memasarkannya lewat lokapasar digital dengan cerita filosofinya",
+      "Menutup semua sanggar batik dan menggantinya menjadi toko kain cetak impor",
+      "Melarang generasi muda memakai pakaian modern di seluruh desa",
+      "Menghapus semua motif tradisional agar persis sama dengan kain pabrik luar negeri"
+    ],
+    "answer": "Merancang motif batik modern berakar tradisi setempat lalu memasarkannya lewat lokapasar digital dengan cerita filosofinya",
+    "hint": "Pertahankan jiwa budaya tradisional sambil memanfaatkan desain segar dan pemasaran digital.",
+    "explanation": "Inovasi desain yang tetap menghormati pakem lokal dan dipadukan dengan pemasaran digital membuat produk budaya berdaya saing global.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-C-12-q19",
+    "skill_id": "ipas-C-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "order",
+    "prompt": "Urutkan langkah siswa saat berpartisipasi dalam proyek pertukaran budaya daring bersama sekolah sahabat di negara lain!",
+    "audio_text": "Urutkan langkah siswa saat berpartisipasi dalam proyek pertukaran budaya daring bersama sekolah sahabat di negara lain.",
+    "options": [
+      "Merefleksikan persamaan dan keragaman budaya dengan rasa saling hormat",
+      "Menyiapkan materi pengenalan rumah adat dan kuliner daerah Indonesia",
+      "Menyimak presentasi teman dari negara sahabat dengan sikap antusias dan santun",
+      "Mempresentasikan budaya Indonesia secara jelas dan percaya diri di ruang temu daring"
+    ],
+    "answer": "Menyiapkan materi pengenalan rumah adat dan kuliner daerah Indonesia,Mempresentasikan budaya Indonesia secara jelas dan percaya diri di ruang temu daring,Menyimak presentasi teman dari negara sahabat dengan sikap antusias dan santun,Merefleksikan persamaan dan keragaman budaya dengan rasa saling hormat",
+    "hint": "Mulai dari persiapan materi, presentasi, mendengarkan balik, hingga refleksi bersama.",
+    "explanation": "Pertukaran budaya berjalan dua arah: mengenalkan jati diri bangsa dengan bangga sekaligus menghormati keragaman bangsa lain.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-C-12-q20",
+    "skill_id": "ipas-C-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Seorang pelajar kelas 6 bercita-cita menjadi peneliti energi bersih agar daerah terpencil di Indonesia mendapat listrik ramah lingkungan. Sikap yang paling mencerminkan pelajar berwawasan global namun berakar kuat pada nilai kebangsaan adalah ...",
+    "audio_text": "Sikap manakah yang paling mencerminkan pelajar berwawasan global namun tetap berakar kuat pada nilai kebangsaan?",
+    "options": [
+      "Tekun mempelajari sains dan teknologi dunia sambil menumbuhkan kepedulian memajukan masyarakat Indonesia",
+      "Hanya mau mempelajari ilmu pengetahuan jika langsung pindah dan melupakan tanah air",
+      "Menolak seluruh buku sains modern karena berasal dari peneliti luar negeri",
+      "Mengabaikan pelajaran dasar di sekolah karena merasa teknologi akan bekerja sendiri"
+    ],
+    "answer": "Tekun mempelajari sains dan teknologi dunia sambil menumbuhkan kepedulian memajukan masyarakat Indonesia",
+    "hint": "Berpikir global berarti terbuka pada ilmu dunia, sedangkan berakar kebangsaan berarti berkarya bagi negeri.",
+    "explanation": "Pelajar masa depan memadukan penguasaan ilmu pengetahuan global dengan karakter Pancasila untuk memberi manfaat bagi sesama di tanah air.",
+    "difficulty": 3
+  }
+]

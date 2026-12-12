@@ -1,0 +1,361 @@
+[
+  {
+    "id": "eng-A-10-q1",
+    "skill_id": "eng-A-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Bahasa Inggris dari \"Ruang tamu\" adalah ...",
+    "audio_text": "Bahasa Inggris dari Ruang tamu adalah apa? Pilih: Living room, Bedroom, Kitchen, atau Bathroom.",
+    "options": [
+      "Living room",
+      "Bedroom",
+      "Kitchen",
+      "Bathroom"
+    ],
+    "answer": "Living room",
+    "hint": "Ruangan tempat keluarga berkumpul dan menerima tamu di rumah.",
+    "explanation": "Living room artinya ruang tamu.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-10-q2",
+    "skill_id": "eng-A-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Ruangan tempat kita tidur disebut ...",
+    "audio_text": "Ruangan tempat kita tidur disebut apa? Pilih: Bedroom, Kitchen, Garage, atau Dining room.",
+    "options": [
+      "Bedroom",
+      "Kitchen",
+      "Garage",
+      "Dining room"
+    ],
+    "answer": "Bedroom",
+    "hint": "Bed berarti tempat tidur.",
+    "explanation": "Bedroom artinya kamar tidur.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-10-q3",
+    "skill_id": "eng-A-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Arti kata \"Kitchen\" dalam bahasa Indonesia adalah ...",
+    "audio_text": "Arti kata Kitchen dalam bahasa Indonesia adalah apa? Pilih: Dapur, Kamar mandi, Ruang makan, atau Taman.",
+    "options": [
+      "Dapur",
+      "Kamar mandi",
+      "Ruang makan",
+      "Taman"
+    ],
+    "answer": "Dapur",
+    "hint": "Tempat orang tua memasak makanan di rumah.",
+    "explanation": "Kitchen artinya dapur.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-10-q4",
+    "skill_id": "eng-A-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Arti kata \"Bathroom\" dalam bahasa Indonesia adalah ...",
+    "audio_text": "Arti kata Bathroom dalam bahasa Indonesia adalah apa? Pilih: Kamar mandi, Kamar tidur, Garasi, atau Ruang tamu.",
+    "options": [
+      "Kamar mandi",
+      "Kamar tidur",
+      "Garasi",
+      "Ruang tamu"
+    ],
+    "answer": "Kamar mandi",
+    "hint": "Bath berarti mandi.",
+    "explanation": "Bathroom artinya kamar mandi.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-10-q5",
+    "skill_id": "eng-A-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Bahasa Inggris untuk \"Ruang makan\" adalah ...",
+    "audio_text": "Bahasa Inggris untuk Ruang makan adalah apa? Pilih: Dining room, Living room, Bedroom, atau Garden.",
+    "options": [
+      "Dining room",
+      "Living room",
+      "Bedroom",
+      "Garden"
+    ],
+    "answer": "Dining room",
+    "hint": "Di ruangan ini ada meja makan dan kursi.",
+    "explanation": "Dining room artinya ruang makan.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-10-q6",
+    "skill_id": "eng-A-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Tempat memarkir mobil atau sepeda motor di rumah disebut ...",
+    "audio_text": "Tempat memarkir mobil atau sepeda motor di rumah disebut apa? Pilih: Garage, Kitchen, Bedroom, atau Bathroom.",
+    "options": [
+      "Garage",
+      "Kitchen",
+      "Bedroom",
+      "Bathroom"
+    ],
+    "answer": "Garage",
+    "hint": "Bunyinya mirip dengan kata garasi.",
+    "explanation": "Garage artinya garasi.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-10-q7",
+    "skill_id": "eng-A-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Arti kata \"Garden\" di halaman rumah adalah ...",
+    "audio_text": "Arti kata Garden di halaman rumah adalah apa? Pilih: Taman, Dapur, Garasi, atau Atap.",
+    "options": [
+      "Taman",
+      "Dapur",
+      "Garasi",
+      "Atap"
+    ],
+    "answer": "Taman",
+    "hint": "Tempat menanam bunga dan pohon hijau.",
+    "explanation": "Garden artinya taman atau kebun.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-10-q8",
+    "skill_id": "eng-A-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Benda empuk untuk tidur di dalam kamar tidur adalah ...",
+    "audio_text": "Benda empuk untuk tidur di dalam kamar tidur adalah apa? Pilih: Bed, Stove, Sink, atau Car.",
+    "options": [
+      "Bed",
+      "Stove",
+      "Sink",
+      "Car"
+    ],
+    "answer": "Bed",
+    "hint": "Biasanya dilengkapi bantal dan selimut.",
+    "explanation": "Bed artinya tempat tidur atau ranjang.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-10-q9",
+    "skill_id": "eng-A-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Ibu sedang memasak sayur di dapur. Kalimat bahasa Inggrisnya adalah ...",
+    "audio_text": "Ibu sedang memasak sayur di dapur. Kalimat bahasa Inggrisnya adalah apa? Pilih: Mother is in the kitchen, Mother is in the bedroom, Mother is in the bathroom, atau Mother is in the garage.",
+    "options": [
+      "Mother is in the kitchen",
+      "Mother is in the bedroom",
+      "Mother is in the bathroom",
+      "Mother is in the garage"
+    ],
+    "answer": "Mother is in the kitchen",
+    "hint": "In the kitchen berarti di dapur.",
+    "explanation": "Mother is in the kitchen artinya Ibu berada di dapur.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-10-q10",
+    "skill_id": "eng-A-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Benda di ruang tamu yang nyaman untuk duduk bersama tamu adalah ...",
+    "audio_text": "Benda di ruang tamu yang nyaman untuk duduk bersama tamu adalah apa? Pilih: Sofa, Stove, Pillow, atau Toothbrush.",
+    "options": [
+      "Sofa",
+      "Stove",
+      "Pillow",
+      "Toothbrush"
+    ],
+    "answer": "Sofa",
+    "hint": "Kursi panjang yang empuk.",
+    "explanation": "Sofa digunakan untuk duduk di ruang tamu.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-10-q11",
+    "skill_id": "eng-A-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Arti kalimat \"I watch television in the living room\" adalah ...",
+    "audio_text": "Arti kalimat I watch television in the living room adalah apa? Pilih: Saya menonton televisi di ruang tamu, Saya tidur di kamar tidur, Saya makan di ruang makan, atau Saya mandi di kamar mandi.",
+    "options": [
+      "Saya menonton televisi di ruang tamu",
+      "Saya tidur di kamar tidur",
+      "Saya makan di ruang makan",
+      "Saya mandi di kamar mandi"
+    ],
+    "answer": "Saya menonton televisi di ruang tamu",
+    "hint": "Watch television berarti menonton televisi.",
+    "explanation": "I watch television in the living room artinya Saya menonton televisi di ruang tamu.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-10-q12",
+    "skill_id": "eng-A-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Untuk menanyakan \"Di mana Ayah?\" dalam bahasa Inggris, kita bertanya ...",
+    "audio_text": "Untuk menanyakan Di mana Ayah dalam bahasa Inggris, kita bertanya apa? Pilih: Where is Father?, Who is Father?, How is Father?, atau What is Father?.",
+    "options": [
+      "Where is Father?",
+      "Who is Father?",
+      "How is Father?",
+      "What is Father?"
+    ],
+    "answer": "Where is Father?",
+    "hint": "Kata tanya tempat adalah Where.",
+    "explanation": "Where is Father? artinya Di mana Ayah?.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-10-q13",
+    "skill_id": "eng-A-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan nama ruangan di rumah dengan arti bahasa Indonesianya!",
+    "audio_text": "Pasangkan nama ruangan dengan artinya: Living room, Bedroom, Kitchen, dan Bathroom.",
+    "options": [
+      "Living room=Ruang tamu",
+      "Bedroom=Kamar tidur",
+      "Kitchen=Dapur",
+      "Bathroom=Kamar mandi"
+    ],
+    "answer": "Living room=Ruang tamu|Bedroom=Kamar tidur|Kitchen=Dapur|Bathroom=Kamar mandi",
+    "hint": "Cocokkan setiap ruangan dengan kegunaannya di rumah.",
+    "explanation": "Living room = Ruang tamu, Bedroom = Kamar tidur, Kitchen = Dapur, dan Bathroom = Kamar mandi.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-10-q14",
+    "skill_id": "eng-A-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan benda di rumah berikut dengan artinya!",
+    "audio_text": "Pasangkan benda di rumah dengan artinya: Lamp, Door, Window, dan Table.",
+    "options": [
+      "Lamp=Lampu",
+      "Door=Pintu",
+      "Window=Jendela",
+      "Table=Meja"
+    ],
+    "answer": "Lamp=Lampu|Door=Pintu|Window=Jendela|Table=Meja",
+    "hint": "Benda-benda ini ada di hampir setiap ruangan di rumah.",
+    "explanation": "Lamp = Lampu, Door = Pintu, Window = Jendela, dan Table = Meja.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-10-q15",
+    "skill_id": "eng-A-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "order",
+    "prompt": "Susun kata berikut menjadi kalimat \"Saya tidur di kamar tidur\"!",
+    "audio_text": "Susun kata berikut menjadi kalimat Saya tidur di kamar tidur: in, sleep, I, the bedroom.",
+    "options": [
+      "in",
+      "sleep",
+      "I",
+      "the bedroom"
+    ],
+    "answer": "I,sleep,in,the bedroom",
+    "hint": "Mulai dengan kata I lalu kata kerja sleep.",
+    "explanation": "Kalimat yang benar adalah I sleep in the bedroom.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-10-q16",
+    "skill_id": "eng-A-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "order",
+    "prompt": "Susun kata berikut menjadi kalimat \"Ayah di ruang tamu\"!",
+    "audio_text": "Susun kata berikut menjadi kalimat Ayah di ruang tamu: is, Father, the living room, in.",
+    "options": [
+      "is",
+      "Father",
+      "the living room",
+      "in"
+    ],
+    "answer": "Father,is,in,the living room",
+    "hint": "Mulai dengan Father lalu is.",
+    "explanation": "Kalimat yang benar adalah Father is in the living room.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-10-q17",
+    "skill_id": "eng-A-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Kamu melihat lampu belajar berada di atas meja. Kata depan untuk \"di atas\" adalah ...",
+    "audio_text": "Kamu melihat lampu belajar berada di atas meja. Kata depan untuk di atas adalah apa? Pilih: On, In, Under, atau Behind.",
+    "options": [
+      "On",
+      "In",
+      "Under",
+      "Behind"
+    ],
+    "answer": "On",
+    "hint": "The lamp is ... the table.",
+    "explanation": "On artinya di atas permukaan benda, seperti on the table.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-A-10-q18",
+    "skill_id": "eng-A-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Kalimat \"The ball is under the sofa\" artinya bola berada ...",
+    "audio_text": "Kalimat The ball is under the sofa artinya bola berada di mana? Pilih: Di bawah sofa, Di atas sofa, Di dalam sofa, atau Di sebelah sofa.",
+    "options": [
+      "Di bawah sofa",
+      "Di atas sofa",
+      "Di dalam sofa",
+      "Di sebelah sofa"
+    ],
+    "answer": "Di bawah sofa",
+    "hint": "Under adalah lawan kata dari on.",
+    "explanation": "Under artinya di bawah, jadi bola berada di bawah sofa.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-A-10-q19",
+    "skill_id": "eng-A-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan kegiatan di rumah dengan ruangan yang tepat!",
+    "audio_text": "Pasangkan kegiatan dengan ruangannya: Cooking, Sleeping, dan Eating dinner.",
+    "options": [
+      "Cooking=Kitchen",
+      "Sleeping=Bedroom",
+      "Eating dinner=Dining room"
+    ],
+    "answer": "Cooking=Kitchen|Sleeping=Bedroom|Eating dinner=Dining room",
+    "hint": "Cooking artinya memasak, sleeping artinya tidur, dan eating dinner artinya makan malam.",
+    "explanation": "Memasak di dapur (Kitchen), tidur di kamar tidur (Bedroom), dan makan malam di ruang makan (Dining room).",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-A-10-q20",
+    "skill_id": "eng-A-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "order",
+    "prompt": "Susun kata berikut menjadi kalimat \"Kucing itu di bawah meja\"!",
+    "audio_text": "Susun kata berikut menjadi kalimat Kucing itu di bawah meja: under, is, The cat, the table.",
+    "options": [
+      "under",
+      "is",
+      "The cat",
+      "the table"
+    ],
+    "answer": "The cat,is,under,the table",
+    "hint": "Mulai dengan The cat lalu is.",
+    "explanation": "Kalimat yang benar adalah The cat is under the table.",
+    "difficulty": 3
+  }
+]

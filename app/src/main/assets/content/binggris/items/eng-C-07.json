@@ -1,0 +1,362 @@
+[
+  {
+    "id": "eng-C-07-q1",
+    "skill_id": "eng-C-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"An elephant is ... than a cat.\" Bentuk perbandingan lebih besar dalam bahasa Inggris adalah ...",
+    "audio_text": "An elephant is bigger than a cat.",
+    "options": [
+      "bigger",
+      "biggest",
+      "big",
+      "more big"
+    ],
+    "answer": "bigger",
+    "hint": "Ada kata 'than' (daripada), jadi kata sifat pendek 'big' mendapat akhiran -er dan menggandakan huruf g.",
+    "explanation": "Untuk membandingkan dua benda dengan kata sifat satu suku kata seperti big, gunakan bigger than.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-07-q2",
+    "skill_id": "eng-C-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"Beni is 145 cm tall. Edo is 140 cm tall. So Beni is ... than Edo.\"",
+    "audio_text": "Beni is taller than Edo.",
+    "options": [
+      "taller",
+      "tallest",
+      "shorter",
+      "smallest"
+    ],
+    "answer": "taller",
+    "hint": "Tinggi 145 cm lebih tinggi daripada 140 cm.",
+    "explanation": "Beni lebih tinggi dari Edo, maka kita menulis 'taller than'.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-07-q3",
+    "skill_id": "eng-C-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"The cheetah is the ... land animal in the world.\" Arti kata 'tercepat' adalah ...",
+    "audio_text": "The cheetah is the fastest land animal in the world.",
+    "options": [
+      "fastest",
+      "faster",
+      "fast",
+      "more fast"
+    ],
+    "answer": "fastest",
+    "hint": "Ada kata 'the' dan membandingkan di antara semua hewan darat (superlative).",
+    "explanation": "Superlative (paling/ter-) memakai 'the' + akhiran -est, jadi fastest berarti paling cepat.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-07-q4",
+    "skill_id": "eng-C-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"A bicycle is ... than a car.\" Sepeda lebih lambat daripada mobil. Kata yang tepat adalah ...",
+    "audio_text": "A bicycle is slower than a car.",
+    "options": [
+      "slower",
+      "slowest",
+      "faster",
+      "tallest"
+    ],
+    "answer": "slower",
+    "hint": "Slow + -er untuk menyatakan lebih lambat.",
+    "explanation": "Slower than berarti lebih lambat daripada.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-07-q5",
+    "skill_id": "eng-C-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"Mount Everest is the ... mountain on Earth.\" Gunung tertinggi di Bumi memakai kata sifat ...",
+    "audio_text": "Mount Everest is the highest mountain on Earth.",
+    "options": [
+      "highest",
+      "higher",
+      "high",
+      "tallest"
+    ],
+    "answer": "highest",
+    "hint": "Untuk ketinggian gunung, gunakan kata 'high' dalam bentuk paling (superlative).",
+    "explanation": "The highest berarti paling tinggi, tepat untuk puncak atau ketinggian gunung.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-07-q6",
+    "skill_id": "eng-C-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"My pencil is 15 cm. Siti's pencil is 10 cm. Siti's pencil is ... than mine.\"",
+    "audio_text": "Siti's pencil is shorter than mine.",
+    "options": [
+      "shorter",
+      "longer",
+      "shortest",
+      "longest"
+    ],
+    "answer": "shorter",
+    "hint": "Panjang 10 cm lebih pendek daripada 15 cm.",
+    "explanation": "Pensil Siti lebih pendek daripada pensilku, jadi jawabannya shorter.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-07-q7",
+    "skill_id": "eng-C-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan kata sifat dasar dengan bentuk perbandingannya (comparative)!",
+    "audio_text": "Match the adjectives with their comparative forms: small, old, fast, young.",
+    "options": [
+      "small=smaller",
+      "old=older",
+      "fast=faster",
+      "young=younger"
+    ],
+    "answer": "small=smaller|old=older|fast=faster|young=younger",
+    "hint": "Tambahkan akhiran -er pada kata sifat pendek.",
+    "explanation": "Kata sifat satu suku kata umumnya mendapat akhiran -er: smaller, older, faster, younger.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-07-q8",
+    "skill_id": "eng-C-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "order",
+    "prompt": "Susun kata-kata ini menjadi kalimat perbandingan yang benar!",
+    "audio_text": "Arrange the sentence: A bus is bigger than a bike.",
+    "options": [
+      "bigger than",
+      "A bus",
+      "a bike.",
+      "is"
+    ],
+    "answer": "A bus,is,bigger than,a bike.",
+    "hint": "Mulai dengan benda yang lebih besar (A bus), lalu 'is', lalu 'bigger than', dan 'a bike.'.",
+    "explanation": "Kalimat yang benar adalah \"A bus is bigger than a bike.\" (Bus lebih besar daripada sepeda.).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-07-q9",
+    "skill_id": "eng-C-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"This math problem is ... than the first one.\" Untuk kata sifat panjang 'difficult', bentuk perbandingannya adalah ...",
+    "audio_text": "This math problem is more difficult than the first one.",
+    "options": [
+      "more difficult",
+      "difficulter",
+      "most difficult",
+      "difficultest"
+    ],
+    "answer": "more difficult",
+    "hint": "Kata sifat dengan tiga suku kata atau lebih memakai kata 'more' di depannya.",
+    "explanation": "Difficult memiliki tiga suku kata, sehingga bentuk comparative-nya adalah 'more difficult', bukan ditambah -er.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-07-q10",
+    "skill_id": "eng-C-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"Siti's handwriting is ... than mine, but Dayu's is the ...\" Bentuk perbandingan tak beraturan dari 'good' adalah ...",
+    "audio_text": "Siti's handwriting is better than mine, but Dayu's is the best.",
+    "options": [
+      "better / best",
+      "gooder / goodest",
+      "more good / most good",
+      "worse / worst"
+    ],
+    "answer": "better / best",
+    "hint": "Good adalah kata sifat tak beraturan (irregular adjective).",
+    "explanation": "Bentuk perbandingan dari good adalah good → better → best.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-07-q11",
+    "skill_id": "eng-C-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"Today's homework is ... than yesterday's.\" Untuk kata sifat berakhiran -y seperti 'easy', bentuk perbandingannya adalah ...",
+    "audio_text": "Today's homework is easier than yesterday's.",
+    "options": [
+      "easier",
+      "easyer",
+      "more easy",
+      "easiest"
+    ],
+    "answer": "easier",
+    "hint": "Huruf y setelah huruf mati berubah menjadi i sebelum ditambah -er.",
+    "explanation": "Kata berakhiran konsonan + y seperti easy berubah menjadi easier (lebih mudah).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-07-q12",
+    "skill_id": "eng-C-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"Orchid is one of the ... flowers in the garden.\" Bentuk paling indah untuk kata 'beautiful' adalah ...",
+    "audio_text": "Orchid is one of the most beautiful flowers in the garden.",
+    "options": [
+      "most beautiful",
+      "more beautiful",
+      "beautifulest",
+      "beautifuler"
+    ],
+    "answer": "most beautiful",
+    "hint": "Superlative untuk kata sifat panjang memakai 'the most ...'.",
+    "explanation": "Beautiful terdiri dari tiga suku kata, sehingga bentuk palingnya adalah 'the most beautiful'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-07-q13",
+    "skill_id": "eng-C-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"Bag A is 3 kg. Bag B is 5 kg. Bag C is 2 kg.\" Kalimat yang benar berdasarkan berat tas tersebut adalah ...",
+    "audio_text": "Bag B is the heaviest of the three bags.",
+    "options": [
+      "Bag B is the heaviest bag.",
+      "Bag A is the lightest bag.",
+      "Bag C is heavier than Bag A.",
+      "Bag B is lighter than Bag C."
+    ],
+    "answer": "Bag B is the heaviest bag.",
+    "hint": "Berat 5 kg adalah yang paling berat (heavy → heaviest).",
+    "explanation": "Tas B paling berat (5 kg), sehingga kalimat yang tepat adalah \"Bag B is the heaviest bag.\".",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-07-q14",
+    "skill_id": "eng-C-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"Rani's bag costs Rp80.000. Lina's bag costs Rp60.000.\" Kalimat perbandingan harga yang tepat adalah ...",
+    "audio_text": "Rani's bag is more expensive than Lina's bag.",
+    "options": [
+      "Rani's bag is more expensive than Lina's bag.",
+      "Lina's bag is more expensive than Rani's bag.",
+      "Rani's bag is expensiver than Lina's bag.",
+      "Lina's bag is the most expensive bag."
+    ],
+    "answer": "Rani's bag is more expensive than Lina's bag.",
+    "hint": "Rp80.000 lebih mahal daripada Rp60.000. Mahal = expensive.",
+    "explanation": "Expensive adalah kata sifat panjang, jadi perbandingannya memakai 'more expensive than'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-07-q15",
+    "skill_id": "eng-C-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan kata sifat dasar dengan bentuk superlative (paling) yang benar!",
+    "audio_text": "Match the adjectives with their superlative forms: happy, hot, good, bad.",
+    "options": [
+      "happy=the happiest",
+      "hot=the hottest",
+      "good=the best",
+      "bad=the worst"
+    ],
+    "answer": "happy=the happiest|hot=the hottest|good=the best|bad=the worst",
+    "hint": "Perhatikan perubahan huruf y menjadi i, penggandaan t, serta bentuk tak beraturan.",
+    "explanation": "Happy → the happiest, hot → the hottest, good → the best, dan bad → the worst.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-07-q16",
+    "skill_id": "eng-C-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "order",
+    "prompt": "Susun menjadi kalimat superlative tentang siswa tertinggi di kelas!",
+    "audio_text": "Arrange the sentence: Udin is the tallest student.",
+    "options": [
+      "the tallest",
+      "Udin",
+      "student.",
+      "is"
+    ],
+    "answer": "Udin,is,the tallest,student.",
+    "hint": "Mulai dengan nama siswa (Udin) + is + the tallest + student.",
+    "explanation": "Kalimat yang benar adalah \"Udin is the tallest student.\" (Udin adalah murid yang paling tinggi.).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-07-q17",
+    "skill_id": "eng-C-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "Perhatikan data tinggi badan: \"Edo: 142 cm, Maya: 148 cm, Budi: 145 cm.\" Kalimat manakah yang SALAH?",
+    "audio_text": "Edo is 142 centimeters, Maya is 148 centimeters, and Budi is 145 centimeters. Which sentence is wrong?",
+    "options": [
+      "Budi is taller than Maya.",
+      "Maya is the tallest of all.",
+      "Edo is shorter than Budi.",
+      "Edo is the shortest student."
+    ],
+    "answer": "Budi is taller than Maya.",
+    "hint": "Bandingkan tinggi Budi (145 cm) dan Maya (148 cm).",
+    "explanation": "Budi (145 cm) lebih pendek daripada Maya (148 cm), jadi pernyataan \"Budi is taller than Maya\" salah.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-C-07-q18",
+    "skill_id": "eng-C-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kalimat tulisan bahasa Inggris yang tata bahasanya paling benar!",
+    "audio_text": "Choose the grammatically correct sentence: Reading books is more interesting than watching TV all day.",
+    "options": [
+      "Reading books is more interesting than watching TV.",
+      "Reading books is interestinger than watching TV.",
+      "Reading books is most interesting than watching TV.",
+      "Reading books is more interest than watching TV."
+    ],
+    "answer": "Reading books is more interesting than watching TV.",
+    "hint": "Interesting memiliki empat suku kata dan memakai 'than' untuk membandingkan dua hal.",
+    "explanation": "Kata sifat panjang seperti interesting memakai 'more ... than' untuk membandingkan dua kegiatan.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-C-07-q19",
+    "skill_id": "eng-C-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan arti kalimat perbandingan bahasa Indonesia dengan terjemahan bahasa Inggrisnya!",
+    "audio_text": "Match the Indonesian comparisons with their English sentences.",
+    "options": [
+      "Lebih besar dari=bigger than",
+      "Paling murah di toko=the cheapest in the shop",
+      "Lebih rajin daripada=more diligent than",
+      "Nilai paling bagus=the best score"
+    ],
+    "answer": "Lebih besar dari=bigger than|Paling murah di toko=the cheapest in the shop|Lebih rajin daripada=more diligent than|Nilai paling bagus=the best score",
+    "hint": "Diligent memakai 'more', cheap memakai '-est', good menjadi 'best'.",
+    "explanation": "Frasa tersebut menggabungkan aturan comparative (-er / more) dan superlative (-est / irregular).",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-C-07-q20",
+    "skill_id": "eng-C-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "order",
+    "prompt": "Susun kalimat perbandingan menggunakan kata sifat panjang!",
+    "audio_text": "Arrange the sentence: This story is more exciting.",
+    "options": [
+      "more",
+      "This story",
+      "exciting.",
+      "is"
+    ],
+    "answer": "This story,is,more,exciting.",
+    "hint": "Subjek (This story) + is + more + kata sifat.",
+    "explanation": "Kalimat yang benar adalah \"This story is more exciting.\" (Cerita ini lebih seru.).",
+    "difficulty": 3
+  }
+]

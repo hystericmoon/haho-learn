@@ -1,0 +1,362 @@
+[
+  {
+    "id": "ipas-B-10-q1",
+    "skill_id": "ipas-B-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Sumber daya alam yang dapat diperbarui kembali dalam waktu relatif singkat melalui siklus alam atau perkembangbiakan adalah ...",
+    "audio_text": "Sumber daya alam yang dapat diperbarui kembali dalam waktu relatif singkat melalui siklus alam atau perkembangbiakan adalah yang mana?",
+    "options": [
+      "Air, hutan tumbuhan, dan hewan ternak",
+      "Minyak bumi, gas alam, dan batu bara",
+      "Emas, perak, dan bijih timah",
+      "Besi, tembaga, dan aspal"
+    ],
+    "answer": "Air, hutan tumbuhan, dan hewan ternak",
+    "hint": "Bahan tambang membutuhkan jutaan tahun untuk terbentuk kembali.",
+    "explanation": "Air, tumbuhan, dan hewan tergolong sumber daya alam terbarukan, sedangkan bahan tambang dan minyak bumi tidak dapat diperbarui dengan cepat.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-10-q2",
+    "skill_id": "ipas-B-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Kegiatan menanam kembali pohon-pohon di lahan hutan yang telah gundul disebut ...",
+    "audio_text": "Kegiatan menanam kembali pohon-pohon di lahan hutan yang telah gundul disebut apa?",
+    "options": [
+      "Reboisasi",
+      "Abrasi",
+      "Erosi",
+      "Penguapan"
+    ],
+    "answer": "Reboisasi",
+    "hint": "Kegiatan ini membantu memulihkan fungsi hutan sebagai penyerap air dan karbon.",
+    "explanation": "Reboisasi adalah penghijauan kembali hutan gundul untuk mencegah banjir, longsor, dan mengurangi gas penyebab pemanasan bumi.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-10-q3",
+    "skill_id": "ipas-B-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Sampah organik seperti kulit buah, daun kering, dan sisa sayuran sebaiknya diolah menjadi ...",
+    "audio_text": "Sampah organik seperti kulit buah, daun kering, dan sisa sayuran sebaiknya diolah menjadi apa?",
+    "options": [
+      "Pupuk kompos untuk menyuburkan tanaman",
+      "Kantong plastik pembungkus makanan",
+      "Batu bata untuk dinding kelas",
+      "Asap pembakaran di pinggir jalan"
+    ],
+    "answer": "Pupuk kompos untuk menyuburkan tanaman",
+    "hint": "Sisa tumbuhan mudah terurai oleh mikroorganisme tanah.",
+    "explanation": "Sampah organik dapat diuraikan menjadi kompos yang menyuburkan tanah sekaligus mengurangi timbunan sampah.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-10-q4",
+    "skill_id": "ipas-B-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Salah satu peran penting hutan bagi iklim Bumi adalah menyerap gas karbon dioksida dan menghasilkan gas ...",
+    "audio_text": "Salah satu peran penting hutan bagi iklim Bumi adalah menyerap gas karbon dioksida dan menghasilkan gas apa?",
+    "options": [
+      "Oksigen",
+      "Asap pabrik",
+      "Metana",
+      "Uap bensin"
+    ],
+    "answer": "Oksigen",
+    "hint": "Gas ini sangat dibutuhkan manusia dan hewan untuk bernapas.",
+    "explanation": "Pohon-pohon di hutan berfotosintesis menyerap karbon dioksida dan melepaskan oksigen yang menyegarkan udara.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-10-q5",
+    "skill_id": "ipas-B-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Kebiasaan membawa botol minum isi ulang sendiri dari rumah membantu mengurangi limbah berupa ...",
+    "audio_text": "Kebiasaan membawa botol minum isi ulang sendiri dari rumah membantu mengurangi limbah berupa apa?",
+    "options": [
+      "Botol plastik sekali pakai",
+      "Air hujan yang bersih",
+      "Daun gugur di taman",
+      "Kertas bekas gambar"
+    ],
+    "answer": "Botol plastik sekali pakai",
+    "hint": "Plastik memerlukan ratusan tahun untuk hancur di dalam tanah.",
+    "explanation": "Membawa botol minum sendiri mengurangi sampah plastik sekali pakai yang sulit terurai di lingkungan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-10-q6",
+    "skill_id": "ipas-B-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Tindakan menutup keran air rapat-rapat setelah mencuci tangan termasuk upaya melestarikan sumber daya ...",
+    "audio_text": "Tindakan menutup keran air rapat-rapat setelah mencuci tangan termasuk upaya melestarikan sumber daya apa?",
+    "options": [
+      "Air bersih",
+      "Batu bara",
+      "Minyak bumi",
+      "Pasir besi"
+    ],
+    "answer": "Air bersih",
+    "hint": "Air tawar layak minum jumlahnya terbatas dan harus dihemat.",
+    "explanation": "Menghemat air dengan menutup keran setelah dipakai menjaga ketersediaan air bersih terutama saat musim kemarau.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-10-q7",
+    "skill_id": "ipas-B-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan contoh sumber daya alam dengan kelompoknya!",
+    "audio_text": "Pasangkan contoh sumber daya alam dengan kelompoknya.",
+    "options": [
+      "Sinar matahari=Energi terbarukan yang tidak habis",
+      "Pohon jati=Sumber daya hayati yang bisa ditanam ulang",
+      "Batu bara=Sumber daya tambang tidak terbarukan",
+      "Minyak bumi=Bahan bakar fosil yang persediaannya terbatas"
+    ],
+    "answer": "Sinar matahari=Energi terbarukan yang tidak habis|Pohon jati=Sumber daya hayati yang bisa ditanam ulang|Batu bara=Sumber daya tambang tidak terbarukan|Minyak bumi=Bahan bakar fosil yang persediaannya terbatas",
+    "hint": "Bedakan sumber daya hayati atau energi alam dengan bahan tambang fosil.",
+    "explanation": "Matahari dan tumbuhan dapat terus tersedia bila dijaga, sedangkan batu bara dan minyak bumi terbatas di perut bumi.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-10-q8",
+    "skill_id": "ipas-B-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan langkah pengelolaan sampah ramah lingkungan dari yang paling utama hingga langkah akhir!",
+    "audio_text": "Urutkan langkah pengelolaan sampah ramah lingkungan dari yang paling utama hingga langkah akhir.",
+    "options": [
+      "Mendaur ulang barang bekas menjadi karya atau bahan baru",
+      "Mengurangi pemakaian barang sekali pakai sejak awal",
+      "Membuang sisa yang tidak bisa diolah ke tempat sampah terpilah",
+      "Menggunakan ulang wadah atau tas belanja berkali-kali"
+    ],
+    "answer": "Mengurangi pemakaian barang sekali pakai sejak awal,Menggunakan ulang wadah atau tas belanja berkali-kali,Mendaur ulang barang bekas menjadi karya atau bahan baru,Membuang sisa yang tidak bisa diolah ke tempat sampah terpilah",
+    "hint": "Ingat urutan 3R: kurangi (reduce), pakai ulang (reuse), daur ulang (recycle), baru buang sisanya.",
+    "explanation": "Mengurangi sampah sejak awal adalah langkah terbaik, diikuti memakai ulang, mendaur ulang, lalu membuang residu dengan tertib.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-10-q9",
+    "skill_id": "ipas-B-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Meningkatnya suhu rata-rata permukaan Bumi akibat menumpuknya gas rumah kaca di atmosfer dari asap kendaraan, pabrik, dan kebakaran hutan disebut ...",
+    "audio_text": "Meningkatnya suhu rata-rata permukaan Bumi akibat menumpuknya gas rumah kaca di atmosfer dari asap kendaraan, pabrik, dan kebakaran hutan disebut apa?",
+    "options": [
+      "Pemanasan global",
+      "Pelestarian alam",
+      "Gerhana matahari",
+      "Reboisasi lahan"
+    ],
+    "answer": "Pemanasan global",
+    "hint": "Kenaikan suhu ini memicu perubahan iklim di seluruh dunia.",
+    "explanation": "Pemanasan global terjadi karena gas rumah kaca memerangkap panas matahari di atmosfer sehingga Bumi makin panas.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-10-q10",
+    "skill_id": "ipas-B-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Penanaman pohon bakau atau mangrove di sepanjang garis pantai sangat bermanfaat untuk ...",
+    "audio_text": "Penanaman pohon bakau atau mangrove di sepanjang garis pantai sangat bermanfaat untuk apa?",
+    "options": [
+      "Menahan ombak agar pantai tidak tergerus abrasi dan menyerap karbon",
+      "Mengubah air laut yang asin menjadi air es",
+      "Menutup pelabuhan agar kapal nelayan tidak bisa berlayar",
+      "Menggantikan semua sawah padi di pegunungan"
+    ],
+    "answer": "Menahan ombak agar pantai tidak tergerus abrasi dan menyerap karbon",
+    "hint": "Akar bakau yang kuat tumbuh di pesisir berlumpur dan menjadi rumah ikan kecil.",
+    "explanation": "Hutan bakau melindungi pantai dari abrasi dan gelombang pasang, sekaligus menyerap karbon dioksida dalam jumlah besar.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-10-q11",
+    "skill_id": "ipas-B-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Menghemat penggunaan kertas tulis di sekolah, misalnya memakai kedua sisi kertas, turut menjaga kelestarian hutan karena ...",
+    "audio_text": "Menghemat penggunaan kertas tulis di sekolah, misalnya memakai kedua sisi kertas, turut menjaga kelestarian hutan karena apa?",
+    "options": [
+      "Bahan baku utama kertas berasal dari serat kayu pohon",
+      "Kertas dibuat dari batu bara dan minyak tanah",
+      "Pemakaian kertas yang banyak mempercepat tumbuhnya akar",
+      "Buku tulis bekas bisa langsung berubah menjadi air bersih"
+    ],
+    "answer": "Bahan baku utama kertas berasal dari serat kayu pohon",
+    "hint": "Makin sedikit kertas yang terbuang, makin sedikit pohon yang perlu ditebang.",
+    "explanation": "Kertas diproduksi dari bubur kayu sehingga hemat kertas membantu mengurangi penebangan pohon di hutan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-10-q12",
+    "skill_id": "ipas-B-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Penggunaan bahan peledak atau pukat harimau untuk menangkap ikan harus dilarang karena dapat ...",
+    "audio_text": "Penggunaan bahan peledak atau pukat harimau untuk menangkap ikan harus dilarang karena dapat apa?",
+    "options": [
+      "Merusak terumbu karang dan membunuh ikan-ikan kecil",
+      "Membuat air laut menjadi lebih jernih dan sehat",
+      "Menambah jumlah penyu dan udang secara cepat",
+      "Memperkuat akar tanaman bakau di tepi pantai"
+    ],
+    "answer": "Merusak terumbu karang dan membunuh ikan-ikan kecil",
+    "hint": "Terumbu karang adalah tempat tinggal dan berkembang biaknya berbagai ikan laut.",
+    "explanation": "Bom ikan menghancurkan terumbu karang, sedangkan pukat bermata rapat menjaring ikan kecil sehingga persediaan ikan laut habis.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-10-q13",
+    "skill_id": "ipas-B-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Lubang resapan biopori yang dibuat di halaman rumah dan sekolah bermanfaat untuk ...",
+    "audio_text": "Lubang resapan biopori yang dibuat di halaman rumah dan sekolah bermanfaat untuk apa?",
+    "options": [
+      "Membantu air hujan cepat meresap ke tanah dan mengurangi genangan banjir",
+      "Menampung sampah plastik agar tidak perlu dibuang",
+      "Menyalurkan asap dapur langsung ke dalam tanah",
+      "Mengubah tanah subur menjadi lapisan beton keras"
+    ],
+    "answer": "Membantu air hujan cepat meresap ke tanah dan mengurangi genangan banjir",
+    "hint": "Lubang kecil berisi sampah organik ini menjaga cadangan air tanah.",
+    "explanation": "Biopori meningkatkan daya serap tanah terhadap air hujan sehingga mengurangi banjir dan menjaga cadangan air tanah.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-10-q14",
+    "skill_id": "ipas-B-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Kebiasaan membakar sampah plastik dan daun kering di pekarangan sebaiknya dihindari karena ...",
+    "audio_text": "Kebiasaan membakar sampah plastik dan daun kering di pekarangan sebaiknya dihindari karena apa?",
+    "options": [
+      "Menghasilkan asap beracun dan gas karbon yang mencemari udara",
+      "Membuat tanah menjadi terlalu basah saat kemarau",
+      "Mengubah abu plastik menjadi pupuk buah yang sehat",
+      "Menarik burung-burung langka untuk bersarang"
+    ],
+    "answer": "Menghasilkan asap beracun dan gas karbon yang mencemari udara",
+    "hint": "Asap pembakaran plastik berbahaya bagi paru-paru dan memperparah pemanasan global.",
+    "explanation": "Membakar sampah melepaskan asap beracun dan gas rumah kaca; daun sebaiknya dijadikan kompos dan plastik didaur ulang.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-10-q15",
+    "skill_id": "ipas-B-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan masalah lingkungan dengan solusi pelestarian yang tepat!",
+    "audio_text": "Pasangkan masalah lingkungan dengan solusi pelestarian yang tepat.",
+    "options": [
+      "Hutan lereng bukit gundul=Melakukan reboisasi dan tebang pilih",
+      "Garis pantai tergerus ombak=Menanam hutan bakau di pesisir",
+      "Tumpukan sampah plastik=Membawa tas kain dan mendaur ulang",
+      "Asap kendaraan bermotor padat=Bersepeda atau naik angkutan umum"
+    ],
+    "answer": "Hutan lereng bukit gundul=Melakukan reboisasi dan tebang pilih|Garis pantai tergerus ombak=Menanam hutan bakau di pesisir|Tumpukan sampah plastik=Membawa tas kain dan mendaur ulang|Asap kendaraan bermotor padat=Bersepeda atau naik angkutan umum",
+    "hint": "Cocokkan masalah di bukit, pantai, sampah kota, dan polusi udara dengan tindakannya.",
+    "explanation": "Setiap persoalan alam memiliki solusi mitigasi yang tepat guna menjaga keseimbangan ekosistem dan iklim.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-10-q16",
+    "skill_id": "ipas-B-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan langkah membuat kompos sederhana dari sampah organik di sekolah!",
+    "audio_text": "Urutkan langkah membuat kompos sederhana dari sampah organik di sekolah.",
+    "options": [
+      "Tutup wadah rapat dan aduk berkala hingga menjadi kompos gelap",
+      "Pisahkan sampah daun dan sisa buah dari sampah plastik",
+      "Taburkan pupuk kompos matang ke tanaman di kebun sekolah",
+      "Masukkan sampah organik ke wadah komposter bersama tanah dan air"
+    ],
+    "answer": "Pisahkan sampah daun dan sisa buah dari sampah plastik,Masukkan sampah organik ke wadah komposter bersama tanah dan air,Tutup wadah rapat dan aduk berkala hingga menjadi kompos gelap,Taburkan pupuk kompos matang ke tanaman di kebun sekolah",
+    "hint": "Mulailah dengan memilah sampah, mencampur di komposter, menunggu matang, lalu memakainya untuk tanaman.",
+    "explanation": "Pemilahan sampah organik dan pengolahan dalam komposter menghasilkan pupuk alami yang menyuburkan kebun sekolah.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-10-q17",
+    "skill_id": "ipas-B-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Setiap hujan deras selama 1 jam, halaman sekolah dan jalan di depannya sering tergenang banjir karena seluruh halaman tertutup semen dan selokan penuh sampah. Solusi mitigasi jangka panjang yang paling tepat adalah ...",
+    "audio_text": "Setiap hujan deras selama satu jam, halaman sekolah dan jalan di depannya sering tergenang banjir karena seluruh halaman tertutup semen dan selokan penuh sampah. Solusi mitigasi jangka panjang yang paling tepat adalah apa?",
+    "options": [
+      "Membersihkan selokan secara rutin, membuat lubang biopori, dan menambah area taman resapan",
+      "Meninggikan pagar tembok sekolah agar air masuk ke rumah tetangga",
+      "Menutup seluruh selokan dengan aspal supaya tidak ada air lewat",
+      "Membuang sampah daun ke sungai terdekat setiap sore"
+    ],
+    "answer": "Membersihkan selokan secara rutin, membuat lubang biopori, dan menambah area taman resapan",
+    "hint": "Air hujan butuh saluran lancar dan tanah terbuka agar dapat meresap.",
+    "explanation": "Kombinasi saluran air bersih, lubang biopori, dan ruang hijau resapan mengurangi genangan banjir saat hujan ekstrem.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-B-10-q18",
+    "skill_id": "ipas-B-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Mengurangi pemborosan makanan di piring saat makan siang juga termasuk tindakan mitigasi perubahan iklim. Mengapa demikian?",
+    "audio_text": "Mengurangi pemborosan makanan di piring saat makan siang juga termasuk tindakan mitigasi perubahan iklim. Mengapa demikian?",
+    "options": [
+      "Karena memproduksi hingga mengangkut makanan memakai banyak air dan energi serta sisa makanan membusuk menghasilkan gas metana",
+      "Karena piring yang bersih tidak perlu dicuci dengan air selamanya",
+      "Karena sisa nasi di piring berubah langsung menjadi batu bara",
+      "Karena makan terlalu sedikit menghentikan hembusan angin laut"
+    ],
+    "answer": "Karena memproduksi hingga mengangkut makanan memakai banyak air dan energi serta sisa makanan membusuk menghasilkan gas metana",
+    "hint": "Ingat proses panjang menanam, memasak, mengirim makanan, dan dampak timbunan sampah makanan.",
+    "explanation": "Mengambil makanan secukupnya menghemat air, lahan, serta energi distribusi dan mencegah sampah makanan menghasilkan gas rumah kaca metana.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-B-10-q19",
+    "skill_id": "ipas-B-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan tindakan mitigasi iklim oleh pelajar dengan dampak baiknya bagi Bumi!",
+    "audio_text": "Pasangkan tindakan mitigasi iklim oleh pelajar dengan dampak baiknya bagi Bumi.",
+    "options": [
+      "Menanam pohon di halaman sekolah=Menyerap karbon dioksida dan menyejukkan udara",
+      "Mematikan listrik kelas saat istirahat=Mengurangi pembakaran batu bara pembangkit listrik",
+      "Memilah sampah organik dan plastik=Mencegah gas metana dan memudahkan daur ulang",
+      "Berjalan kaki untuk jarak dekat=Mengurangi emisi asap bahan bakar minyak"
+    ],
+    "answer": "Menanam pohon di halaman sekolah=Menyerap karbon dioksida dan menyejukkan udara|Mematikan listrik kelas saat istirahat=Mengurangi pembakaran batu bara pembangkit listrik|Memilah sampah organik dan plastik=Mencegah gas metana dan memudahkan daur ulang|Berjalan kaki untuk jarak dekat=Mengurangi emisi asap bahan bakar minyak",
+    "hint": "Hubungkan kebiasaan harian di sekolah dengan dampaknya terhadap gas rumah kaca.",
+    "explanation": "Kebiasaan kecil siswa seperti menanam pohon, hemat listrik, memilah sampah, dan berjalan kaki nyata membantu mitigasi iklim.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-B-10-q20",
+    "skill_id": "ipas-B-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan langkah proyek kelas untuk mengatasi masalah sampah plastik di kantin sekolah!",
+    "audio_text": "Urutkan langkah proyek kelas untuk mengatasi masalah sampah plastik di kantin sekolah.",
+    "options": [
+      "Mengajak teman membawa wadah makan dan botol minum sendiri",
+      "Mengamati jenis sampah terbanyak yang menumpuk di tempat sampah kantin",
+      "Mengevaluasi apakah jumlah sampah plastik di kantin sudah berkurang",
+      "Menyediakan tempat sampah terpilah dan poster pengingat di kantin"
+    ],
+    "answer": "Mengamati jenis sampah terbanyak yang menumpuk di tempat sampah kantin,Menyediakan tempat sampah terpilah dan poster pengingat di kantin,Mengajak teman membawa wadah makan dan botol minum sendiri,Mengevaluasi apakah jumlah sampah plastik di kantin sudah berkurang",
+    "hint": "Mulailah dengan mengamati masalah, menyiapkan fasilitas, melakukan aksi bersama, lalu mengevaluasi hasil.",
+    "explanation": "Pemecahan masalah lingkungan dilakukan berurutan mulai dari observasi, penyediaan sarana, ajakan aksi nyata, dan evaluasi hasil.",
+    "difficulty": 3
+  }
+]

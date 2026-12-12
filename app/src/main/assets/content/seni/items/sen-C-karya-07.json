@@ -1,0 +1,19 @@
+{
+  "id": "sen-C-karya-07",
+  "cp_ref": "046/H/KR/2025:sen-C-menciptakan",
+  "title": "Poster Kampanye Pilah Sampah dan Daur Ulang",
+  "prompt": "Buat poster kampanye peduli lingkungan yang mengajak warga sekolah memilah sampah organik, anorganik, dan bahan daur ulang!",
+  "audio_text": "Buat poster kampanye peduli lingkungan untuk mengajak warga sekolah memilah sampah organik, anorganik, dan bahan daur ulang.",
+  "steps": [
+    "Tulis kalimat ajakan singkat dan tegas di bagian atas poster, misalnya Pilah Sampah, Bumi Bersih.",
+    "Gambar tiga tempat sampah berbeda warna beserta simbol daun, botol plastik, dan kertas untuk membedakan jenisnya.",
+    "Tambahkan simbol panah daur ulang melingkar dan ilustrasi pot tanaman hijau dari botol bekas.",
+    "Gunakan warna cerah yang bersih seperti hijau, biru, dan kuning agar pesan poster mudah ditangkap dari jauh."
+  ],
+  "guide_type": "frame",
+  "reflection_prompts": [
+    "Apakah pesan ajakan di postermu sudah singkat dan mudah dipahami dalam sekali lihat?",
+    "Simbol benda apa yang kamu gambar untuk menjelaskan jenis sampah yang harus dipilah?"
+  ],
+  "reflection_tags": ["Pesan singkat jelas", "Simbol mudah dipahami", "Warna cerah menarik", "Peduli lingkungan"]
+}

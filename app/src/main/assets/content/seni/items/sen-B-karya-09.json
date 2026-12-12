@@ -1,0 +1,27 @@
+{
+  "id": "sen-B-karya-09",
+  "cp_ref": "046/H/KR/2025:sen-B-menciptakan",
+  "title": "Desain Tekstur Anyaman Bambu dan Rotan",
+  "prompt": "Rancang pola anyaman bambu dan rotan di atas kotak kisi! Tunjukkan bilah mendatar dan bilah tegak yang saling menyilang bergantian di atas dan di bawah.",
+  "audio_text": "Ayo merancang tekstur anyaman bambu dan rotan! Gunakan garis kisi untuk menyusun bilah tegak dan mendatar yang saling bertumpuk secara bergantian.",
+  "steps": [
+    "Gunakan garis kisi untuk membuat jalur bilah-bilah tegak sejajar dengan lebar yang sama.",
+    "Buat jalur bilah-bilah mendatar yang menyilang jalur tegak membentuk petak-petak teratur.",
+    "Tentukan pola silang bergantian, misalnya dua langkah di atas lalu satu langkah di bawah, dan tandai garis batas tumpukannya.",
+    "Tambahkan garis serat halus memanjang pada setiap bilah agar tampak seperti bambu dan rotan asli.",
+    "Warnai bilah mendatar dengan krem bambu dan bilah tegak dengan cokelat rotan, lalu beri bayangan tipis di bagian yang masuk ke bawah."
+  ],
+  "guide_type": "grid",
+  "reflection_prompts": [
+    "Pola langkah anyaman seperti apa yang kamu gunakan pada desain ini?",
+    "Bagaimana efek bayangan tipis membantu menunjukkan bilah mana yang berada di atas?",
+    "Karya kerajinan apa di rumah atau di sekolah yang cocok memakai motif anyamanmu?"
+  ],
+  "reflection_tags": [
+    "Silang anyaman tepat",
+    "Serat bambu terlihat",
+    "Bayangan tumpukan jelas",
+    "Pola kisi sangat rapi",
+    "Siap jadi desain kerajinan"
+  ]
+}

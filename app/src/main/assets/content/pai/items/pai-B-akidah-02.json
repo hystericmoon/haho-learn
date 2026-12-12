@@ -1,0 +1,313 @@
+[
+  {
+    "id": "pai-B-akidah-02-q1",
+    "skill_id": "pai-B-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Allah menciptakan langit, bumi, matahari, dan seluruh makhluk tanpa bantuan siapa pun. Asmaul Husna yang menunjukkan Allah Maha Pencipta adalah ...",
+    "audio_text": "Allah menciptakan langit, bumi, matahari, dan seluruh makhluk tanpa bantuan siapa pun. Asmaul Husna yang menunjukkan Allah Maha Pencipta adalah apa? Pilih: Al-Khaliq, Al-Wahhab, As-Sami, atau Al-Alim.",
+    "options": ["Al-Khaliq", "Al-Wahhab", "As-Sami", "Al-Alim"],
+    "answer": "Al-Khaliq",
+    "hint": "Kata khalaqa artinya menciptakan.",
+    "explanation": "Al-Khaliq artinya Allah Maha Pencipta seluruh alam semesta dari ketiadaan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akidah-02-q2",
+    "skill_id": "pai-B-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Iman kepada kitab-kitab Allah termasuk rukun iman yang ...",
+    "audio_text": "Iman kepada kitab-kitab Allah termasuk rukun iman yang keberapa? Pilih: Ketiga, Kesatu, Kedua, atau Keenam.",
+    "options": ["Ketiga", "Kesatu", "Kedua", "Keenam"],
+    "answer": "Ketiga",
+    "hint": "Urutan rukun iman dimulai dari iman kepada Allah, malaikat, lalu kitab Allah.",
+    "explanation": "Iman kepada kitab-kitab Allah merupakan rukun iman yang ketiga.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akidah-02-q3",
+    "skill_id": "pai-B-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Jumlah kitab suci Allah yang wajib kita ketahui namanya dalam ajaran Islam ada ...",
+    "audio_text": "Jumlah kitab suci Allah yang wajib kita ketahui namanya dalam ajaran Islam ada berapa? Pilih: Empat kitab, Dua kitab, Tiga kitab, atau Lima kitab.",
+    "options": ["Empat kitab", "Dua kitab", "Tiga kitab", "Lima kitab"],
+    "answer": "Empat kitab",
+    "hint": "Taurat, Zabur, Injil, dan Al-Qur'an.",
+    "explanation": "Empat kitab Allah yang wajib diketahui umat Islam adalah Taurat, Zabur, Injil, dan Al-Qur'an.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akidah-02-q4",
+    "skill_id": "pai-B-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Kitab suci terakhir yang diturunkan Allah kepada Nabi Muhammad saw. sebagai pedoman hidup seluruh umat manusia adalah ...",
+    "audio_text": "Kitab suci terakhir yang diturunkan Allah kepada Nabi Muhammad saw. sebagai pedoman hidup seluruh umat manusia adalah apa? Pilih: Al-Qur'an, Taurat, Zabur, atau Injil.",
+    "options": ["Al-Qur'an", "Taurat", "Zabur", "Injil"],
+    "answer": "Al-Qur'an",
+    "hint": "Kitab ini berisi 30 juz dan 114 surah.",
+    "explanation": "Al-Qur'an adalah kitab terakhir yang menyempurnakan kitab-kitab sebelumnya dan dijaga Allah keasliannya.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akidah-02-q5",
+    "skill_id": "pai-B-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Kitab Taurat diturunkan oleh Allah kepada Nabi ...",
+    "audio_text": "Kitab Taurat diturunkan oleh Allah kepada Nabi siapa? Pilih: Musa a.s., Dawud a.s., Isa a.s., atau Ibrahim a.s.",
+    "options": ["Musa a.s.", "Dawud a.s.", "Isa a.s.", "Ibrahim a.s."],
+    "answer": "Musa a.s.",
+    "hint": "Nabi yang menerima wahyu di Bukit Sinai untuk Bani Israil.",
+    "explanation": "Kitab Taurat diturunkan Allah kepada Nabi Musa a.s. sebagai petunjuk bagi Bani Israil.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akidah-02-q6",
+    "skill_id": "pai-B-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Kitab Zabur diturunkan oleh Allah kepada Nabi ...",
+    "audio_text": "Kitab Zabur diturunkan oleh Allah kepada Nabi siapa? Pilih: Dawud a.s., Musa a.s., Isa a.s., atau Nuh a.s.",
+    "options": ["Dawud a.s.", "Musa a.s.", "Isa a.s.", "Nuh a.s."],
+    "answer": "Dawud a.s.",
+    "hint": "Nabi yang terkenal bersuara merdu saat bertasbih memuji Allah.",
+    "explanation": "Kitab Zabur diturunkan kepada Nabi Dawud a.s.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akidah-02-q7",
+    "skill_id": "pai-B-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Saat melihat keindahan gunung, laut, dan langit ciptaan Allah, ucapan zikir yang baik kita baca adalah ...",
+    "audio_text": "Saat melihat keindahan gunung, laut, dan langit ciptaan Allah, ucapan zikir yang baik kita baca adalah apa? Pilih: Masyaallah atau Subhanallah, Astagfirullah, Innalillahi, atau Aduh.",
+    "options": [
+      "Masyaallah atau Subhanallah",
+      "Astagfirullah",
+      "Innalillahi",
+      "Aduh"
+    ],
+    "answer": "Masyaallah atau Subhanallah",
+    "hint": "Ucapan ini memuji keagungan dan kesucian Allah atas ciptaan-Nya.",
+    "explanation": "Melihat keajaiban ciptaan Allah hendaknya mendorong kita bertasbih mengucap Subhanallah atau Masyaallah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akidah-02-q8",
+    "skill_id": "pai-B-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Kitab Injil diturunkan oleh Allah kepada Nabi ...",
+    "audio_text": "Kitab Injil diturunkan oleh Allah kepada Nabi siapa? Pilih: Isa a.s., Dawud a.s., Musa a.s., atau Yusuf a.s.",
+    "options": ["Isa a.s.", "Dawud a.s.", "Musa a.s.", "Yusuf a.s."],
+    "answer": "Isa a.s.",
+    "hint": "Putra Maryam yang Allah beri mukjizat berbicara saat masih bayi.",
+    "explanation": "Kitab Injil diturunkan Allah kepada Nabi Isa a.s.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akidah-02-q9",
+    "skill_id": "pai-B-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Karena Allah Maha Pencipta seluruh alam semesta, sikap tauhid yang benar adalah ...",
+    "audio_text": "Karena Allah Maha Pencipta seluruh alam semesta, sikap tauhid yang benar adalah bagaimana? Pilih: Beribadah dan berdoa hanya kepada Allah, Meminta pertolongan kepada jimat, Mengagungkan pohon keramat, atau Takut kepada ramalan bintang.",
+    "options": [
+      "Beribadah dan berdoa hanya kepada Allah",
+      "Meminta pertolongan kepada jimat",
+      "Mengagungkan pohon keramat",
+      "Takut kepada ramalan bintang"
+    ],
+    "answer": "Beribadah dan berdoa hanya kepada Allah",
+    "hint": "Hanya Sang Pencipta yang berhak disembah dan dimintai pertolongan.",
+    "explanation": "Meyakini Allah sebagai satu-satunya Pencipta membuat kita memurnikan ibadah dan doa hanya kepada-Nya.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akidah-02-q10",
+    "skill_id": "pai-B-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Wujud syukur kepada Allah yang telah menciptakan tubuh dan akal kita yang sempurna adalah ...",
+    "audio_text": "Wujud syukur kepada Allah yang telah menciptakan tubuh dan akal kita yang sempurna adalah apa? Pilih: Menggunakan tubuh untuk ibadah dan kebaikan, Membuang makanan sesuka hati, Malas belajar setiap hari, atau Merusak tanaman di halaman.",
+    "options": [
+      "Menggunakan tubuh untuk ibadah dan kebaikan",
+      "Membuang makanan sesuka hati",
+      "Malas belajar setiap hari",
+      "Merusak tanaman di halaman"
+    ],
+    "answer": "Menggunakan tubuh untuk ibadah dan kebaikan",
+    "hint": "Syukur dibuktikan dengan lisan dan perbuatan taat.",
+    "explanation": "Mensyukuri ciptaan Allah dilakukan dengan menjaga tubuh, rajin beribadah, dan melakukan amal saleh.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akidah-02-q11",
+    "skill_id": "pai-B-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Selain kitab suci, Allah juga menurunkan lembaran wahyu ringkas kepada nabi tertentu seperti Nabi Ibrahim a.s. dan Nabi Musa a.s. yang disebut ...",
+    "audio_text": "Selain kitab suci, Allah juga menurunkan lembaran wahyu ringkas kepada nabi tertentu seperti Nabi Ibrahim a.s. dan Nabi Musa a.s. yang disebut apa? Pilih: Suhuf, Hadis, Fatwa, atau Riwayat.",
+    "options": ["Suhuf", "Hadis", "Fatwa", "Riwayat"],
+    "answer": "Suhuf",
+    "hint": "Kata ini berarti lembaran-lembaran wahyu.",
+    "explanation": "Suhuf adalah lembaran wahyu Allah yang diturunkan kepada beberapa nabi, seperti Nabi Ibrahim a.s. dan Nabi Musa a.s.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akidah-02-q12",
+    "skill_id": "pai-B-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Peristiwa turunnya Al-Qur'an pertama kali pada bulan Ramadan diperingati umat Islam sebagai ...",
+    "audio_text": "Peristiwa turunnya Al-Qur'an pertama kali pada bulan Ramadan disebut apa? Pilih: Nuzulul Qur'an, Isra Mikraj, Hijrah Nabi, atau Fathu Makkah.",
+    "options": [
+      "Nuzulul Qur'an",
+      "Isra Mikraj",
+      "Hijrah Nabi",
+      "Fathu Makkah"
+    ],
+    "answer": "Nuzulul Qur'an",
+    "hint": "Nuzul berarti turunnya wahyu Al-Qur'an.",
+    "explanation": "Nuzulul Qur'an adalah peristiwa diturunkannya Al-Qur'an pertama kali pada bulan Ramadan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akidah-02-q13",
+    "skill_id": "pai-B-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "match",
+    "prompt": "Pasangkan empat kitab suci Allah dengan nabi penerimanya!",
+    "audio_text": "Pasangkan empat kitab suci Allah dengan nabi penerimanya: Taurat, Zabur, Injil, dan Al-Qur'an.",
+    "options": [
+      "Taurat=Nabi Musa a.s.",
+      "Zabur=Nabi Dawud a.s.",
+      "Injil=Nabi Isa a.s.",
+      "Al-Qur'an=Nabi Muhammad saw."
+    ],
+    "answer": "Taurat=Nabi Musa a.s.|Zabur=Nabi Dawud a.s.|Injil=Nabi Isa a.s.|Al-Qur'an=Nabi Muhammad saw.",
+    "hint": "Ingat urutan turunnya kitab dari zaman Nabi Musa hingga Nabi Muhammad saw.",
+    "explanation": "Taurat diturunkan kepada Nabi Musa a.s., Zabur kepada Nabi Dawud a.s., Injil kepada Nabi Isa a.s., dan Al-Qur'an kepada Nabi Muhammad saw.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akidah-02-q14",
+    "skill_id": "pai-B-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "match",
+    "prompt": "Pasangkan bukti kebesaran Allah sebagai Al-Khaliq dengan sikap yang tepat!",
+    "audio_text": "Pasangkan bukti kebesaran Allah sebagai Al-Khaliq dengan sikap yang tepat: Allah menciptakan alam sekitar, Allah memberi akal pikiran, dan Allah menurunkan hujan.",
+    "options": [
+      "Allah menciptakan alam sekitar=Menjaga kebersihan dan merawat tanaman",
+      "Allah memberi akal pikiran=Rajin belajar ilmu bermanfaat",
+      "Allah menurunkan hujan=Bersyukur dan berdoa saat hujan turun"
+    ],
+    "answer": "Allah menciptakan alam sekitar=Menjaga kebersihan dan merawat tanaman|Allah memberi akal pikiran=Rajin belajar ilmu bermanfaat|Allah menurunkan hujan=Bersyukur dan berdoa saat hujan turun",
+    "hint": "Setiap nikmat ciptaan Allah disyukuri dengan perbuatan baik.",
+    "explanation": "Mengenal Allah sebagai Al-Khaliq mendorong kita menjaga alam, menggunakan akal untuk belajar, dan bersyukur atas hujan rahmat-Nya.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akidah-02-q15",
+    "skill_id": "pai-B-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "order",
+    "prompt": "Urutkan empat kitab Allah sesuai urutan waktu diturunkannya!",
+    "audio_text": "Urutkan empat kitab Allah sesuai urutan waktu diturunkannya: Al-Qur'an, Zabur, Taurat, Injil.",
+    "options": ["Al-Qur'an", "Zabur", "Taurat", "Injil"],
+    "answer": "Taurat,Zabur,Injil,Al-Qur'an",
+    "hint": "Dimulai dari kitab untuk Nabi Musa a.s. dan diakhiri kitab untuk Nabi Muhammad saw.",
+    "explanation": "Urutan turunnya empat kitab Allah adalah Taurat, Zabur, Injil, dan terakhir Al-Qur'an.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akidah-02-q16",
+    "skill_id": "pai-B-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "order",
+    "prompt": "Urutkan tiga rukun iman yang pertama!",
+    "audio_text": "Urutkan tiga rukun iman yang pertama: Iman kepada kitab Allah, Iman kepada Allah, Iman kepada malaikat Allah.",
+    "options": [
+      "Iman kepada kitab Allah",
+      "Iman kepada Allah",
+      "Iman kepada malaikat Allah"
+    ],
+    "answer": "Iman kepada Allah,Iman kepada malaikat Allah,Iman kepada kitab Allah",
+    "hint": "Dimulai dari iman kepada Allah Yang Maha Pencipta.",
+    "explanation": "Tiga rukun iman pertama adalah iman kepada Allah, kepada malaikat Allah, dan kepada kitab-kitab Allah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akidah-02-q17",
+    "skill_id": "pai-B-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Keistimewaan Al-Qur'an dibandingkan kitab-kitab terdahulu adalah ...",
+    "audio_text": "Keistimewaan Al-Qur'an dibandingkan kitab-kitab terdahulu adalah apa? Pilih: Terjaga keasliannya oleh Allah dan berlaku hingga akhir zaman, Hanya berlaku untuk satu suku saja, Ditulis oleh manusia biasa, atau Boleh diubah isinya.",
+    "options": [
+      "Terjaga keasliannya oleh Allah dan berlaku hingga akhir zaman",
+      "Hanya berlaku untuk satu suku saja",
+      "Ditulis oleh manusia biasa",
+      "Boleh diubah isinya"
+    ],
+    "answer": "Terjaga keasliannya oleh Allah dan berlaku hingga akhir zaman",
+    "hint": "Allah berjanji memelihara Al-Qur'an sampai hari kiamat.",
+    "explanation": "Al-Qur'an dijaga kemurniannya oleh Allah dan menjadi pedoman seluruh manusia hingga akhir zaman.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-B-akidah-02-q18",
+    "skill_id": "pai-B-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Bukti nyata bahwa seorang anak beriman kepada Al-Qur'an dalam kehidupan sehari-hari adalah ...",
+    "audio_text": "Bukti nyata bahwa seorang anak beriman kepada Al-Qur'an dalam kehidupan sehari-hari adalah apa? Pilih: Membaca mempelajari dan mengamalkan ajaran Al-Qur'an, Menyimpan mushaf di lemari tanpa pernah dibuka, Menjadikan Al-Qur'an sekadar pajangan dinding, atau Merasa takut membuka Al-Qur'an.",
+    "options": [
+      "Membaca, mempelajari, dan mengamalkan ajaran Al-Qur'an",
+      "Menyimpan mushaf di lemari tanpa pernah dibuka",
+      "Menjadikan Al-Qur'an sekadar pajangan dinding",
+      "Merasa takut membuka Al-Qur'an"
+    ],
+    "answer": "Membaca, mempelajari, dan mengamalkan ajaran Al-Qur'an",
+    "hint": "Al-Qur'an diturunkan untuk dibaca, dipahami, dan diamalkan.",
+    "explanation": "Beriman kepada Al-Qur'an diwujudkan dengan rajin membacanya, memahami maknanya, dan mengamalkan petunjuknya.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-B-akidah-02-q19",
+    "skill_id": "pai-B-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "match",
+    "prompt": "Pasangkan sifat penciptaan Allah dengan perbedaannya dari buatan manusia!",
+    "audio_text": "Pasangkan sifat penciptaan Allah dengan perbedaannya dari buatan manusia: Penciptaan Allah, Buatan manusia, dan Pemeliharaan Al-Qur'an.",
+    "options": [
+      "Penciptaan Allah=Menciptakan dari ketiadaan tanpa bantuan",
+      "Buatan manusia=Membutuhkan bahan dan alat yang sudah ada",
+      "Pemeliharaan Al-Qur'an=Dijaga langsung oleh Allah sepanjang zaman"
+    ],
+    "answer": "Penciptaan Allah=Menciptakan dari ketiadaan tanpa bantuan|Buatan manusia=Membutuhkan bahan dan alat yang sudah ada|Pemeliharaan Al-Qur'an=Dijaga langsung oleh Allah sepanjang zaman",
+    "hint": "Manusia hanya merakit benda dari bahan ciptaan Allah.",
+    "explanation": "Allah menciptakan segala sesuatu dari ketiadaan tanpa contoh sebelumnya, sedangkan manusia hanya mengolah ciptaan Allah.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-B-akidah-02-q20",
+    "skill_id": "pai-B-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "order",
+    "prompt": "Urutkan langkah merenungi ciptaan Allah hingga bertindak syukur!",
+    "audio_text": "Urutkan langkah merenungi ciptaan Allah hingga bertindak syukur: Mengamati alam dan nikmat Allah, Menjaga dan merawat ciptaan Allah, Mengucapkan Subhanallah atau Masyaallah.",
+    "options": [
+      "Mengamati alam dan nikmat Allah",
+      "Menjaga dan merawat ciptaan Allah",
+      "Mengucapkan Subhanallah atau Masyaallah"
+    ],
+    "answer": "Mengamati alam dan nikmat Allah,Mengucapkan Subhanallah atau Masyaallah,Menjaga dan merawat ciptaan Allah",
+    "hint": "Dimulai dari melihat, lalu memuji Allah, lalu menjaga amanah alam.",
+    "explanation": "Tafakur dimulai dengan mengamati ciptaan Allah, memuji kebesaran-Nya, lalu merawat lingkungan sebagai wujud syukur.",
+    "difficulty": 3
+  }
+]

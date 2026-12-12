@@ -1,0 +1,132 @@
+{
+  "id": "pan-A-nkri-03",
+  "cp_ref": "046/H/KR/2025:pan-A-nkri",
+  "title": "Gotong Royong Membersihkan Kelas",
+  "closing_message": "Hebat! Dengan gotong royong dan saling menghargai, pekerjaan membersihkan kelas menjadi ringan, cepat selesai, dan penuh rasa persatuan.",
+  "steps": [
+    {
+      "id": "pan-A-nkri-03-s1",
+      "scene": "classroom",
+      "characters": ["Dina", "Raka", "Ibu Guru"],
+      "story": "Pagi hari sebelum pelajaran dimulai, Ibu Guru mengajak seluruh murid Kelas 2 bergotong royong membersihkan kelas untuk menyambut kegiatan lomba kelas bersih. Ada tugas menyapu lantai, mengelap kaca jendela, merapikan rak buku, dan menata meja.",
+      "audio_text": "Pagi hari sebelum pelajaran dimulai, Ibu Guru mengajak seluruh murid Kelas 2 bergotong royong membersihkan kelas. Ada tugas menyapu lantai, mengelap kaca, merapikan buku, dan menata meja. Apa yang akan kamu lakukan?",
+      "question": "Bagaimana cara kelompokmu memulai pembagian tugas bersih-bersih?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Bermusyawarah membagi tugas sesuai kemampuan masing-masing teman dengan adil",
+          "outcome": "Semua anak mendapat tugas yang jelas. Raka mengelap jendela, Dina menyapu, dan teman lain menata rak buku dengan gembira.",
+          "value_note": "Membagi tugas melalui musyawarah membuat semua anggota merasa dihargai dan bekerja dengan semangat.",
+          "sila": "Sila ke-4: Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan"
+        },
+        {
+          "id": "b",
+          "label": "Menawarkan diri mengerjakan bagian yang belum ada pemegangnya agar tidak ada yang keberatan",
+          "outcome": "Teman-teman merasa terbantu karena tidak ada tugas yang terlewat. Suasana kelas langsung kompak!",
+          "value_note": "Kesediaan membantu bagian yang kosong mencerminkan kepedulian dan sikap adil dalam kelompok.",
+          "sila": "Sila ke-5: Keadilan Sosial bagi Seluruh Rakyat Indonesia"
+        },
+        {
+          "id": "c",
+          "label": "Memilih tugas paling ringan sendiri lalu membiarkan teman lain berebut sapu",
+          "outcome": "Beberapa teman bingung menentukan tugas sehingga pekerjaan mulai terlambat dan suara di kelas jadi ramai.",
+          "value_note": "Gotong royong berjalan lancar jika kita mau berdiskusi dan memikirkan kenyamanan teman lain juga.",
+          "sila": "Refleksi Sila ke-4: Pentingnya Musyawarah Kelompok"
+        }
+      ]
+    },
+    {
+      "id": "pan-A-nkri-03-s2",
+      "scene": "classroom",
+      "characters": ["Dina", "Made", "Siti"],
+      "story": "Saat merapikan sudut baca kelas, Made dan Siti menemukan banyak buku cerita bercampur dengan kertas bekas prakarya. Meja di sudut baca juga sedikit miring dan berat jika digeser sendirian.",
+      "audio_text": "Saat merapikan sudut baca kelas, Made dan Siti menemukan buku cerita bercampur kertas bekas, dan meja sudut baca agak berat digeser sendirian. Apa sikap yang kamu pilih?",
+      "question": "Apa yang sebaiknya kamu lakukan untuk membantu Made dan Siti?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Mengajak teman mengangkat dan menggeser meja bersama-sama dengan hati-hati",
+          "outcome": "Meja berpindah dengan aman tanpa menggores lantai. Sudut baca kembali lapang dan rapi!",
+          "value_note": "Pekerjaan berat terasa jauh lebih ringan dan aman apabila dikerjakan bersama-sama.",
+          "sila": "Sila ke-3: Persatuan Indonesia"
+        },
+        {
+          "id": "b",
+          "label": "Membantu memilah buku cerita yang masih bagus dan mengumpulkan kertas bekas ke tempat daur ulang",
+          "outcome": "Made dan Siti tersenyum lega. Buku cerita tertata sesuai ukurannya dan kelas tampak jauh lebih rapi.",
+          "value_note": "Saling menolong tanpa diminta menumbuhkan rasa empati dan kepedulian terhadap lingkungan kelas.",
+          "sila": "Sila ke-2: Kemanusiaan yang Adil dan Beradab"
+        },
+        {
+          "id": "c",
+          "label": "Menonton saja dari kursi karena sudut baca bukan bagian tugas yang tadi dipilih",
+          "outcome": "Made dan Siti kelelahan merapikan sudut baca berdua hingga bel masuk hampir berbunyi.",
+          "value_note": "Meskipun tugas kita sudah selesai, membantu teman yang masih kerepotan membuat seluruh kelas cepat nyaman.",
+          "sila": "Refleksi Sila ke-2: Saling Menolong Sesama Teman"
+        }
+      ]
+    },
+    {
+      "id": "pan-A-nkri-03-s3",
+      "scene": "yard",
+      "characters": ["Raka", "Udin", "Mei"],
+      "story": "Sekarang giliran membersihkan teras dan taman kecil di depan kelas. Mei ingin langsung menyiram pot bunga, sedangkan Udin khawatir air siraman mengenai lantai teras yang baru disapu.",
+      "audio_text": "Sekarang giliran membersihkan teras dan taman depan kelas. Mei ingin menyiram pot bunga, sedangkan Udin khawatir lantai yang baru disapu menjadi basah. Apa pilihanmu?",
+      "question": "Bagaimana cara menyelesaikan perbedaan pendapat kecil ini?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Mendengarkan pendapat Udin dan Mei, lalu menyepakati menyiram bunga secukupnya setelah sampah teras diangkut",
+          "outcome": "Mei menyiram bagian tanah pot dengan gayung kecil, sementara Udin membuang sampah daun. Teras tetap bersih dan tanaman segar!",
+          "value_note": "Mengatur urutan kerja bersama menghindarkan perselisihan dan menjaga hasil kerja teman tetap rapi.",
+          "sila": "Sila ke-3: Persatuan Indonesia"
+        },
+        {
+          "id": "b",
+          "label": "Membantu Mei mengambil air seperlunya agar tidak tumpah ke teras dan mengingatkan semua agar hemat air",
+          "outcome": "Tanaman di depan kelas terlihat hijau segar, lantai tetap kering, dan tidak ada air bersih yang terbuang.",
+          "value_note": "Merawat tanaman ciptaan Tuhan sambil menghemat air merupakan wujud rasa syukur dan tanggung jawab.",
+          "sila": "Sila ke-1: Ketuhanan Yang Maha Esa"
+        },
+        {
+          "id": "c",
+          "label": "Membiarkan mereka berdebat sambil melempar daun kering ke teras sebelah",
+          "outcome": "Lantai teras menjadi kotor lagi dan kelompok kelas sebelah ikut bingung melihat daun berserakan.",
+          "value_note": "Menjaga kebersihan lingkungan sekolah berarti juga menghormati kerja keras kelas lain.",
+          "sila": "Refleksi Sila ke-5: Bersikap Adil kepada Sesama"
+        }
+      ]
+    },
+    {
+      "id": "pan-A-nkri-03-s4",
+      "scene": "classroom",
+      "characters": ["Dina", "Raka", "Made", "Ibu Guru"],
+      "story": "Kelas 2 kini sudah bersih, wangi, dan tertata rapi. Sebelum pelajaran dimulai, semua murid menyimpan kembali sapu, kemoceng, dan ember ke tempat alat kebersihan, lalu berdoa bersama.",
+      "audio_text": "Kelas 2 kini sudah bersih, wangi, dan rapi. Semua murid mengembalikan alat kebersihan sebelum pelajaran dimulai. Apa sikap penutup yang paling tepat?",
+      "question": "Bagaimana kamu menutup kegiatan gotong royong hari ini?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Mencuci tangan dengan sabun, berdoa sebelum belajar, dan berterima kasih kepada teman-teman",
+          "outcome": "Ibu Guru tersenyum bangga. Semua murid duduk dengan segar, tenang, dan siap belajar bersama.",
+          "value_note": "Bersyukur kepada Tuhan dan menghargai kerja sama teman menutup kegiatan gotong royong dengan indah.",
+          "sila": "Sila ke-1: Ketuhanan Yang Maha Esa"
+        },
+        {
+          "id": "b",
+          "label": "Mengajak teman merawat kebersihan kelas setiap hari dengan membuang sampah pada tempatnya",
+          "outcome": "Seluruh murid sepakat menjaga kelas tetap bersih bukan hanya saat lomba, tetapi setiap hari.",
+          "value_note": "Menjaga lingkungan sekolah secara terus-menerus menumbuhkan tanggung jawab sebagai warga Indonesia.",
+          "sila": "Sila ke-5: Keadilan Sosial bagi Seluruh Rakyat Indonesia"
+        },
+        {
+          "id": "c",
+          "label": "Meninggalkan ember dan kain lap di sudut kelas karena merasa lelah",
+          "outcome": "Lantai di sudut kelas menjadi basah dan hampir membuat teman terpeleset saat berjalan ke papan tulis.",
+          "value_note": "Mengembalikan alat kebersihan ke tempatnya menjaga keselamatan teman dan melatih tanggung jawab sampai tuntas.",
+          "sila": "Refleksi Sila ke-2: Peduli Keselamatan Teman"
+        }
+      ]
+    }
+  ]
+}

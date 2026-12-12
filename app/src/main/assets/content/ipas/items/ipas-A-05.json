@@ -1,0 +1,347 @@
+[
+  {
+    "id": "ipas-A-05-q1",
+    "skill_id": "ipas-A-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Tanda bahwa tubuh seorang anak mengalami pertumbuhan adalah ...",
+    "audio_text": "Tanda bahwa tubuh seorang anak mengalami pertumbuhan adalah apa? Pilih: Bertambah tinggi dan berat badan, Warna sepatu selalu sama, Buku tulis makin tipis, atau Suara bel makin pelan.",
+    "options": [
+      "Bertambah tinggi dan berat badan",
+      "Warna sepatu selalu sama",
+      "Buku tulis makin tipis",
+      "Suara bel makin pelan"
+    ],
+    "answer": "Bertambah tinggi dan berat badan",
+    "hint": "Bandingkan tinggi badanmu saat kelas 1 dan sekarang di kelas 2.",
+    "explanation": "Pertumbuhan tubuh ditandai dengan bertambahnya tinggi, berat, dan ukuran bagian tubuh.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-05-q2",
+    "skill_id": "ipas-A-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Alat yang digunakan untuk mengukur berat badan kita adalah ...",
+    "audio_text": "Alat yang digunakan untuk mengukur berat badan kita adalah apa? Pilih: Timbangan badan, Penggaris kayu, Termometer air, atau Jam dinding.",
+    "options": [
+      "Timbangan badan",
+      "Penggaris kayu",
+      "Termometer air",
+      "Jam dinding"
+    ],
+    "answer": "Timbangan badan",
+    "hint": "Kita berdiri di atas alat ini untuk melihat angka kilogram.",
+    "explanation": "Timbangan badan digunakan untuk mengukur berat tubuh dalam satuan kilogram.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-05-q3",
+    "skill_id": "ipas-A-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Saat masih bayi, manusia hanya bisa berbaring lalu belajar merangkak sebelum akhirnya bisa ...",
+    "audio_text": "Saat masih bayi, manusia hanya bisa berbaring lalu belajar merangkak sebelum akhirnya bisa apa? Pilih: Berjalan dan berlari, Terbang di udara, Bertelur di sarang, atau Hidup di dalam air.",
+    "options": [
+      "Berjalan dan berlari",
+      "Terbang di udara",
+      "Bertelur di sarang",
+      "Hidup di dalam air"
+    ],
+    "answer": "Berjalan dan berlari",
+    "hint": "Kaki bayi makin kuat seiring bertambahnya usia.",
+    "explanation": "Seiring pertumbuhan tulang dan otot kaki, anak berkembang dari merangkak hingga dapat berjalan dan berlari.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-05-q4",
+    "skill_id": "ipas-A-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Sepatu yang kamu pakai saat kelas 1 terasa sempit sekarang karena kakimu ...",
+    "audio_text": "Sepatu yang kamu pakai saat kelas 1 terasa sempit sekarang karena kakimu bagaimana? Pilih: Mengalami pertumbuhan ukuran, Menyusut menjadi kecil, Terbuat dari plastik, atau Jarang dicuci bersih.",
+    "options": [
+      "Mengalami pertumbuhan ukuran",
+      "Menyusut menjadi kecil",
+      "Terbuat dari plastik",
+      "Jarang dicuci bersih"
+    ],
+    "answer": "Mengalami pertumbuhan ukuran",
+    "hint": "Ukuran telapak kaki bertambah panjang dari tahun ke tahun.",
+    "explanation": "Pertumbuhan tubuh membuat ukuran kaki bertambah besar sehingga sepatu lama terasa sempit.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-05-q5",
+    "skill_id": "ipas-A-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Kegiatan berikut yang paling baik untuk melatih kekuatan otot dan menjaga napas tetap segar adalah ...",
+    "audio_text": "Kegiatan berikut yang paling baik untuk melatih kekuatan otot dan menjaga napas tetap segar adalah apa? Pilih: Berolahraga di pagi hari, Tidur sepanjang hari, Menonton televisi terlalu dekat, atau Makan permen sebelum tidur.",
+    "options": [
+      "Berolahraga di pagi hari",
+      "Tidur sepanjang hari",
+      "Menonton televisi terlalu dekat",
+      "Makan permen sebelum tidur"
+    ],
+    "answer": "Berolahraga di pagi hari",
+    "hint": "Contohnya senam pagi, berlari kecil, atau bersepeda bersama keluarga.",
+    "explanation": "Berolahraga di pagi hari melatih otot, tulang, dan pernapasan agar tubuh tetap bugar.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-05-q6",
+    "skill_id": "ipas-A-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Agar tubuh tidak mudah lemas saat bermain dan belajar, setiap hari kita harus cukup minum ...",
+    "audio_text": "Agar tubuh tidak mudah lemas saat bermain dan belajar, setiap hari kita harus cukup minum apa? Pilih: Air putih bersih, Sirup kental manis, Minuman bersoda, atau Kopi pahit.",
+    "options": [
+      "Air putih bersih",
+      "Sirup kental manis",
+      "Minuman bersoda",
+      "Kopi pahit"
+    ],
+    "answer": "Air putih bersih",
+    "hint": "Minuman bening yang sangat dibutuhkan tubuh setiap hari.",
+    "explanation": "Minum air putih bersih yang cukup menjaga cairan tubuh dan mencegah rasa haus berlebihan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-05-q7",
+    "skill_id": "ipas-A-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Posisi duduk yang benar saat menulis di kelas agar tulang punggung tumbuh lurus adalah ...",
+    "audio_text": "Posisi duduk yang benar saat menulis di kelas agar tulang punggung tumbuh lurus adalah bagaimana? Pilih: Duduk tegak dan tidak membungkuk, Berbaring di atas meja, Mencondongkan dagu ke buku, atau Duduk miring ke samping.",
+    "options": [
+      "Duduk tegak dan tidak membungkuk",
+      "Berbaring di atas meja",
+      "Mencondongkan dagu ke buku",
+      "Duduk miring ke samping"
+    ],
+    "answer": "Duduk tegak dan tidak membungkuk",
+    "hint": "Punggung lurus bersandar rapi pada kursi.",
+    "explanation": "Duduk tegak menjaga bentuk tulang punggung agar tetap sehat dan tidak mudah pegal.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-05-q8",
+    "skill_id": "ipas-A-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Tidur malam lebih awal, misalnya pada pukul 20.30, bermanfaat untuk ...",
+    "audio_text": "Tidur malam lebih awal, misalnya pada pukul 20.30, bermanfaat untuk apa? Pilih: Memulihkan tenaga dan membantu pertumbuhan, Membuat mata menjadi perih, Mengurangi tinggi badan anak, atau Menghilangkan rasa lapar pagi.",
+    "options": [
+      "Memulihkan tenaga dan membantu pertumbuhan",
+      "Membuat mata menjadi perih",
+      "Mengurangi tinggi badan anak",
+      "Menghilangkan rasa lapar pagi"
+    ],
+    "answer": "Memulihkan tenaga dan membantu pertumbuhan",
+    "hint": "Saat kita tidur nyenyak di malam hari, tubuh beristirahat dan bertumbuh.",
+    "explanation": "Istirahat cukup di malam hari memulihkan energi tubuh dan mendukung pertumbuhan anak.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-05-q9",
+    "skill_id": "ipas-A-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Saat usia sekitar enam sampai tujuh tahun, gigi susu yang goyang akan lepas lalu digantikan oleh ...",
+    "audio_text": "Saat usia sekitar enam sampai tujuh tahun, gigi susu yang goyang akan lepas lalu digantikan oleh apa? Pilih: Gigi tetap yang lebih kuat, Taring beruang, Gigi plastik, atau Tulang rahang baru.",
+    "options": [
+      "Gigi tetap yang lebih kuat",
+      "Taring beruang",
+      "Gigi plastik",
+      "Tulang rahang baru"
+    ],
+    "answer": "Gigi tetap yang lebih kuat",
+    "hint": "Gigi baru ini harus dirawat karena tidak tumbuh lagi jika patah.",
+    "explanation": "Gigi susu anak-anak tanggal satu per satu dan digantikan oleh gigi tetap yang harus dijaga kebersihannya.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-05-q10",
+    "skill_id": "ipas-A-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Tinggi badan Dani saat kelas 1 adalah 115 cm. Sekarang di kelas 2 tingginya menjadi 121 cm. Berapa cm pertambahan tinggi badan Dani?",
+    "audio_text": "Tinggi badan Dani saat kelas 1 adalah 115 sentimeter. Sekarang di kelas 2 tingginya menjadi 121 sentimeter. Berapa sentimeter pertambahan tinggi badan Dani? Pilih: 6 cm, 5 cm, 7 cm, atau 10 cm.",
+    "options": ["6 cm", "5 cm", "7 cm", "10 cm"],
+    "answer": "6 cm",
+    "hint": "Hitung selisih antara 121 cm dan 115 cm.",
+    "explanation": "Dari 115 cm menjadi 121 cm berarti tinggi badan Dani bertambah 6 cm.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-05-q11",
+    "skill_id": "ipas-A-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Salah satu cara mencegah penyakit menular agar tubuh tetap sehat di sekolah adalah ...",
+    "audio_text": "Salah satu cara mencegah penyakit menular agar tubuh tetap sehat di sekolah adalah apa? Pilih: Menutup mulut dan hidung saat batuk atau bersin, Meminjam handuk teman yang sedang flu, Tidak pernah mencuci tangan, atau Berbagi botol minum dengan semua orang.",
+    "options": [
+      "Menutup mulut dan hidung saat batuk atau bersin",
+      "Meminjam handuk teman yang sedang flu",
+      "Tidak pernah mencuci tangan",
+      "Berbagi botol minum dengan semua orang"
+    ],
+    "answer": "Menutup mulut dan hidung saat batuk atau bersin",
+    "hint": "Gunakan tisu atau lipatan siku bagian dalam saat bersin.",
+    "explanation": "Menutup mulut dan hidung saat batuk atau bersin mencegah kuman menyebar kepada teman.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-05-q12",
+    "skill_id": "ipas-A-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Jika merasa demam dan lemas di sekolah, hal yang paling tepat kamu lakukan adalah ...",
+    "audio_text": "Jika merasa demam dan lemas di sekolah, hal yang paling tepat kamu lakukan adalah apa? Pilih: Memberi tahu guru agar beristirahat di ruang UKS, Tetap berlari kencang di lapangan, Minum es sirup sebanyak mungkin, atau Menyembunyikan rasa sakit sampai pulang.",
+    "options": [
+      "Memberi tahu guru agar beristirahat di ruang UKS",
+      "Tetap berlari kencang di lapangan",
+      "Minum es sirup sebanyak mungkin",
+      "Menyembunyikan rasa sakit sampai pulang"
+    ],
+    "answer": "Memberi tahu guru agar beristirahat di ruang UKS",
+    "hint": "Guru dapat memeriksa suhu tubuhmu dan menghubungi orang tua.",
+    "explanation": "Melapor kepada guru membantu kamu segera mendapat perawatan dan istirahat yang aman.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-05-q13",
+    "skill_id": "ipas-A-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "match",
+    "prompt": "Pasangkan kebiasaan baik dengan manfaatnya bagi tubuh!",
+    "audio_text": "Pasangkan kebiasaan baik dengan manfaatnya bagi tubuh: Tidur cukup malam hari, Olahraga teratur, dan Sikat gigi pagi dan malam.",
+    "options": [
+      "Tidur cukup malam hari=Tubuh segar saat bangun pagi",
+      "Olahraga teratur=Otot kuat dan tidak mudah lelah",
+      "Sikat gigi pagi dan malam=Gigi bersih bebas dari lubang"
+    ],
+    "answer": "Tidur cukup malam hari=Tubuh segar saat bangun pagi|Olahraga teratur=Otot kuat dan tidak mudah lelah|Sikat gigi pagi dan malam=Gigi bersih bebas dari lubang",
+    "hint": "Cocokkan kegiatan dengan bagian tubuh atau akibat baiknya.",
+    "explanation": "Tidur memulihkan tenaga, olahraga menguatkan otot, dan sikat gigi menjaga kesehatan gigi.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-05-q14",
+    "skill_id": "ipas-A-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "match",
+    "prompt": "Pasangkan alat kesehatan dengan kegunaannya!",
+    "audio_text": "Pasangkan alat kesehatan dengan kegunaannya: Meteran badan, Timbangan, dan Termometer.",
+    "options": [
+      "Meteran badan=Mengukur tinggi tubuh",
+      "Timbangan=Mengukur berat tubuh",
+      "Termometer=Mengukur suhu tubuh"
+    ],
+    "answer": "Meteran badan=Mengukur tinggi tubuh|Timbangan=Mengukur berat tubuh|Termometer=Mengukur suhu tubuh",
+    "hint": "Pikirkan alat yang dipakai dokter atau petugas posyandu.",
+    "explanation": "Meteran mengukur tinggi, timbangan mengukur berat, dan termometer mengukur suhu tubuh.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-05-q15",
+    "skill_id": "ipas-A-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "order",
+    "prompt": "Urutkan tahapan pertumbuhan manusia dari paling muda hingga dewasa!",
+    "audio_text": "Urutkan tahapan pertumbuhan manusia dari paling muda hingga dewasa: Remaja, Bayi, Dewasa, Anak-anak.",
+    "options": ["Remaja", "Bayi", "Dewasa", "Anak-anak"],
+    "answer": "Bayi,Anak-anak,Remaja,Dewasa",
+    "hint": "Mulailah dari tahap saat manusia baru lahir.",
+    "explanation": "Manusia bertumbuh berurutan dari bayi, anak-anak, remaja, hingga dewasa.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-05-q16",
+    "skill_id": "ipas-A-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "order",
+    "prompt": "Urutkan kebiasaan pagi sebelum berangkat sekolah agar tubuh tetap bugar!",
+    "audio_text": "Urutkan kebiasaan pagi sebelum berangkat sekolah: Sarapan bergizi bersama keluarga, Bangun tidur dan merapikan kasur, Mandi bersih dan menggosok gigi.",
+    "options": [
+      "Sarapan bergizi bersama keluarga",
+      "Bangun tidur dan merapikan kasur",
+      "Mandi bersih dan menggosok gigi"
+    ],
+    "answer": "Bangun tidur dan merapikan kasur,Mandi bersih dan menggosok gigi,Sarapan bergizi bersama keluarga",
+    "hint": "Dimulai saat baru bangun tidur, lalu membersihkan diri sebelum makan.",
+    "explanation": "Merapikan tempat tidur, mandi bersih, lalu sarapan membuat tubuh siap belajar di sekolah.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-05-q17",
+    "skill_id": "ipas-A-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Berat badan Siti saat bayi 3 kg dan sekarang menjadi 23 kg. Perubahan ini menunjukkan bahwa makhluk hidup ...",
+    "audio_text": "Berat badan Siti saat bayi 3 kilogram dan sekarang menjadi 23 kilogram. Perubahan ini menunjukkan bahwa makhluk hidup bagaimana? Pilih: Tumbuh bertambah besar dan berat, Berubah menjadi benda mati, Selalu memiliki ukuran tetap, atau Tidak memerlukan makanan bergizi.",
+    "options": [
+      "Tumbuh bertambah besar dan berat",
+      "Berubah menjadi benda mati",
+      "Selalu memiliki ukuran tetap",
+      "Tidak memerlukan makanan bergizi"
+    ],
+    "answer": "Tumbuh bertambah besar dan berat",
+    "hint": "Salah satu ciri utama manusia sebagai makhluk hidup adalah tumbuh.",
+    "explanation": "Kenaikan berat badan dari bayi hingga anak-anak membuktikan bahwa manusia mengalami pertumbuhan.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-A-05-q18",
+    "skill_id": "ipas-A-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Raka sering tidur pukul 23.00 karena bermain gim. Akibat yang paling mungkin dirasakan Raka saat pelajaran pagi adalah ...",
+    "audio_text": "Raka sering tidur pukul 23.00 karena bermain gim. Akibat yang paling mungkin dirasakan Raka saat pelajaran pagi adalah apa? Pilih: Mengantuk dan sulit berkonsentrasi, Badan menjadi sangat tinggi dalam semalam, Gigi menjadi lebih putih, atau Napas terasa lebih kuat.",
+    "options": [
+      "Mengantuk dan sulit berkonsentrasi",
+      "Badan menjadi sangat tinggi dalam semalam",
+      "Gigi menjadi lebih putih",
+      "Napas terasa lebih kuat"
+    ],
+    "answer": "Mengantuk dan sulit berkonsentrasi",
+    "hint": "Kurang tidur membuat otak dan tubuh belum pulih di pagi hari.",
+    "explanation": "Kurang tidur menyebabkan tubuh lelah, mudah mengantuk, dan susah fokus belajar di kelas.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-A-05-q19",
+    "skill_id": "ipas-A-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "match",
+    "prompt": "Pasangkan kebiasaan kurang sehat dengan risiko gangguan kesehatannya!",
+    "audio_text": "Pasangkan kebiasaan kurang sehat dengan risiko gangguan kesehatannya: Membaca terlalu dekat, Duduk membungkuk terus-menerus, dan Malas menggosok gigi.",
+    "options": [
+      "Membaca terlalu dekat=Mata cepat lelah dan buram",
+      "Duduk membungkuk terus-menerus=Punggung pegal dan tulang miring",
+      "Malas menggosok gigi=Gigi berlubang dan sakit"
+    ],
+    "answer": "Membaca terlalu dekat=Mata cepat lelah dan buram|Duduk membungkuk terus-menerus=Punggung pegal dan tulang miring|Malas menggosok gigi=Gigi berlubang dan sakit",
+    "hint": "Cocokkan kebiasaan dengan bagian tubuh yang terkena dampaknya.",
+    "explanation": "Kebiasaan buruk merusak mata, tulang belakang, dan gigi sehingga harus dihindari.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-A-05-q20",
+    "skill_id": "ipas-A-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "order",
+    "prompt": "Urutkan perkembangan kemampuan gerak anak sejak bayi hingga usia sekolah!",
+    "audio_text": "Urutkan perkembangan kemampuan gerak anak sejak bayi hingga usia sekolah: Berdiri berpegangan kursi, Tengkurap dan merangkak, Berlari lincah di halaman.",
+    "options": [
+      "Berdiri berpegangan kursi",
+      "Tengkurap dan merangkak",
+      "Berlari lincah di halaman"
+    ],
+    "answer": "Tengkurap dan merangkak,Berdiri berpegangan kursi,Berlari lincah di halaman",
+    "hint": "Mulai dari gerak di lantai, lalu berdiri, hingga berlari.",
+    "explanation": "Kemampuan gerak anak berkembang bertahap dari tengkurap dan merangkak, berdiri, lalu berlari.",
+    "difficulty": 3
+  }
+]

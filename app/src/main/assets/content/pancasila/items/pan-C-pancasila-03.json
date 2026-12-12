@@ -1,0 +1,351 @@
+[
+  {
+    "id": "pan-C-pancasila-03-q1",
+    "skill_id": "pan-C-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Meskipun berasal dari beragam suku, agama, dan latar belakang, para perumus Pancasila tetap bersatu demi satu tujuan, yaitu ...",
+    "audio_text": "Meskipun berasal dari beragam latar belakang, para perumus Pancasila tetap bersatu demi tujuan apa?",
+    "options": [
+      "Kemerdekaan dan persatuan bangsa Indonesia",
+      "Keuntungan pribadi masing-masing anggota",
+      "Kemenangan daerah asalnya sendiri",
+      "Mendapat hadiah dari penjajah"
+    ],
+    "answer": "Kemerdekaan dan persatuan bangsa Indonesia",
+    "hint": "Para pendiri bangsa menempatkan kepentingan Indonesia di atas segalanya.",
+    "explanation": "Para perumus Pancasila mengutamakan kepentingan bangsa dan kemerdekaan Indonesia di atas kepentingan pribadi atau golongan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-pancasila-03-q2",
+    "skill_id": "pan-C-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Sikap utama yang ditunjukkan para anggota Panitia Sembilan saat merumuskan Piagam Jakarta adalah ...",
+    "audio_text": "Sikap utama apa yang ditunjukkan para anggota Panitia Sembilan saat merumuskan Piagam Jakarta?",
+    "options": [
+      "Bermusyawarah dengan kepala dingin dan saling menghormati",
+      "Memaksakan pendapat pribadi dengan marah",
+      "Meninggalkan ruangan saat berbeda pandangan",
+      "Menolak mendengarkan tokoh yang lebih muda"
+    ],
+    "answer": "Bermusyawarah dengan kepala dingin dan saling menghormati",
+    "hint": "Mereka berdiskusi sungguh-sungguh hingga tercapai kesepakatan.",
+    "explanation": "Panitia Sembilan menjadi teladan musyawarah yang mengedepankan dialog dan rasa saling menghargai.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-pancasila-03-q3",
+    "skill_id": "pan-C-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Sikap berjiwa besar dan rela mengalah demi persatuan bangsa terlihat jelas ketika para tokoh menyepakati perubahan rumusan sila pertama pada tanggal ...",
+    "audio_text": "Sikap berjiwa besar para tokoh terlihat saat menyepakati perubahan rumusan sila pertama pada tanggal berapa?",
+    "options": ["18 Agustus 1945", "20 Mei 1908", "28 Oktober 1928", "10 November 1945"],
+    "answer": "18 Agustus 1945",
+    "hint": "Tanggal ini bertepatan dengan sidang pengesahan UUD 1945 oleh PPKI.",
+    "explanation": "Pada 18 Agustus 1945, para tokoh berjiwa besar menyepakati sila pertama menjadi Ketuhanan Yang Maha Esa demi keutuhan bangsa.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-pancasila-03-q4",
+    "skill_id": "pan-C-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Keteladanan Drs. Mohammad Hatta dalam sejarah perumusan Pancasila adalah ...",
+    "audio_text": "Apa keteladanan Drs. Mohammad Hatta dalam sejarah perumusan Pancasila?",
+    "options": [
+      "Peka mendengar aspirasi rakyat daerah lain dan mencari jalan tengah demi persatuan",
+      "Menulis seluruh keputusan seorang diri tanpa rapat",
+      "Menunda sidang sampai waktu yang tidak ditentukan",
+      "Menolak berdiskusi dengan tokoh agama"
+    ],
+    "answer": "Peka mendengar aspirasi rakyat daerah lain dan mencari jalan tengah demi persatuan",
+    "hint": "Bung Hatta menjadi jembatan komunikasi dengan wakil dari Indonesia bagian timur.",
+    "explanation": "Bung Hatta mendengarkan aspirasi wakil rakyat dari Indonesia timur dan mengajak tokoh Islam bermusyawarah demi persatuan nasional.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-pancasila-03-q5",
+    "skill_id": "pan-C-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Contoh meneladani sikap cinta tanah air para perumus Pancasila di lingkungan sekolah adalah ...",
+    "audio_text": "Manakah contoh meneladani sikap cinta tanah air para perumus Pancasila di lingkungan sekolah?",
+    "options": [
+      "Belajar tekun, menjaga kebersihan sekolah, dan menghormati lagu kebangsaan",
+      "Datang terlambat saat upacara bendera",
+      "Memilih teman hanya dari satu daerah",
+      "Mencoret-coret meja dan kursi kelas"
+    ],
+    "answer": "Belajar tekun, menjaga kebersihan sekolah, dan menghormati lagu kebangsaan",
+    "hint": "Pilih sikap disiplin dan peduli sebagai pelajar Indonesia.",
+    "explanation": "Belajar sungguh-sungguh dan menghormati simbol negara adalah wujud cinta tanah air seorang pelajar.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-pancasila-03-q6",
+    "skill_id": "pan-C-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Para perumus Pancasila seperti Ir. Soekarno, Mohammad Yamin, dan Soepomo gemar membaca buku dan berpikir kritis. Sikap ini dapat kita teladani dengan cara ...",
+    "audio_text": "Bagaimana cara kita meneladani kegemaran membaca dan berpikir kritis para perumus Pancasila?",
+    "options": [
+      "Rajin membaca buku pengetahuan dan berdiskusi santun di kelas",
+      "Menghafal jawaban tanpa memahami artinya",
+      "Bermain sepanjang waktu tanpa belajar",
+      "Menolak bertanya saat belum paham pelajaran"
+    ],
+    "answer": "Rajin membaca buku pengetahuan dan berdiskusi santun di kelas",
+    "hint": "Ilmu pengetahuan membantu kita memberi gagasan yang bermanfaat.",
+    "explanation": "Membaca dan berdiskusi melatih wawasan luas seperti para pendiri bangsa.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-pancasila-03-q7",
+    "skill_id": "pan-C-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "match",
+    "prompt": "Pasangkan sikap teladan para perumus Pancasila dengan contoh penerapannya sekarang!",
+    "audio_text": "Pasangkan sikap teladan para perumus Pancasila dengan contoh penerapannya sekarang.",
+    "options": [
+      "Mengutamakan persatuan=Menerima teman dari suku dan agama mana pun",
+      "Lapang dada=Mengakui keputusan kelompok meski usul sendiri tidak terpilih",
+      "Kerja keras=Menyiapkan tugas sekolah dengan sungguh-sungguh"
+    ],
+    "answer": "Mengutamakan persatuan=Menerima teman dari suku dan agama mana pun|Lapang dada=Mengakui keputusan kelompok meski usul sendiri tidak terpilih|Kerja keras=Menyiapkan tugas sekolah dengan sungguh-sungguh",
+    "hint": "Cocokkan nilai sikap dengan kebiasaan pelajar sehari-hari.",
+    "explanation": "Sikap para perumus Pancasila tetap relevan dan bisa diterapkan langsung oleh anak-anak Indonesia.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-pancasila-03-q8",
+    "skill_id": "pan-C-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "order",
+    "prompt": "Urutkan sikap musyawarah yang meneladani para perumus Pancasila!",
+    "audio_text": "Urutkan sikap musyawarah yang meneladani para perumus Pancasila.",
+    "options": [
+      "Menjalankan keputusan bersama dengan penuh tanggung jawab",
+      "Menyampaikan pendapat dengan bahasa yang santun",
+      "Mendengarkan pandangan teman yang berbeda dengan sabar"
+    ],
+    "answer": "Menyampaikan pendapat dengan bahasa yang santun,Mendengarkan pandangan teman yang berbeda dengan sabar,Menjalankan keputusan bersama dengan penuh tanggung jawab",
+    "hint": "Mulai dari berpendapat santun, mendengarkan orang lain, lalu menjalankan hasil mufakat.",
+    "explanation": "Para perumus Pancasila memberi contoh berpendapat santun, saling mendengar, lalu kompak menjalankan hasil.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-pancasila-03-q9",
+    "skill_id": "pan-C-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Tokoh perumus Pancasila seperti Ki Bagus Hadikusumo dan K.H. Wahid Hasyim menunjukkan sikap toleransi tinggi saat menerima perubahan tujuh kata pada Piagam Jakarta. Sikap tersebut dinamakan ...",
+    "audio_text": "Sikap apakah yang ditunjukkan Ki Bagus Hadikusumo dan K.H. Wahid Hasyim saat menerima perubahan tujuh kata pada Piagam Jakarta?",
+    "options": [
+      "Rela berkorban dan mendahulukan kepentingan bangsa",
+      "Takut berdebat di ruang sidang",
+      "Tidak peduli terhadap hasil sidang",
+      "Ingin segera pulang ke daerah asal"
+    ],
+    "answer": "Rela berkorban dan mendahulukan kepentingan bangsa",
+    "hint": "Mereka mengikhlaskan usulan kelompok demi keutuhan negara yang baru merdeka.",
+    "explanation": "Kesediaan menaruh kepentingan bangsa di atas golongan menjadi bukti jiwa besar para tokoh perumus.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-pancasila-03-q10",
+    "skill_id": "pan-C-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Dalam sidang BPUPKI, Dr. K.R.T. Radjiman Wedyodiningrat memimpin rapat dengan adil sehingga setiap pembicara mendapat kesempatan berpendapat. Jika kamu menjadi ketua kelompok diskusi, sikap serupa adalah ...",
+    "audio_text": "Jika kamu menjadi ketua kelompok diskusi, bagaimana cara meneladani kepemimpinan Dr. Radjiman dalam sidang BPUPKI?",
+    "options": [
+      "Memberi giliran bicara yang adil kepada semua anggota termasuk yang pendiam",
+      "Hanya mendengar suara teman akrab sendiri",
+      "Memutuskan semua isi tugas sebelum rapat dimulai",
+      "Melarang anggota kelompok menyampaikan pertanyaan"
+    ],
+    "answer": "Memberi giliran bicara yang adil kepada semua anggota termasuk yang pendiam",
+    "hint": "Pemimpin yang adil menghargai suara setiap anggota.",
+    "explanation": "Memberi ruang bicara yang adil meneladani kepemimpinan bijak ketua BPUPKI.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-pancasila-03-q11",
+    "skill_id": "pan-C-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Meskipun hidup pada masa penjajahan yang penuh keterbatasan dan risiko, para perumus Pancasila tetap berani menyuarakan kemerdekaan. Nilai teladannya bagi kita adalah ...",
+    "audio_text": "Meskipun penuh risiko pada masa penjajahan, para perumus Pancasila tetap berani menyuarakan kemerdekaan. Nilai teladan apa yang bisa kita ambil?",
+    "options": [
+      "Berani membela kebenaran dan tidak mudah menyerah menghadapi kesulitan",
+      "Berani melanggar aturan lalu lintas di jalan",
+      "Mengabaikan nasihat orang tua dan guru",
+      "Mencari pertengkaran dengan teman baru"
+    ],
+    "answer": "Berani membela kebenaran dan tidak mudah menyerah menghadapi kesulitan",
+    "hint": "Keberanian mereka dilandasi tanggung jawab dan keteguhan hati.",
+    "explanation": "Semangat pantang menyerah dan berani membela kebenaran membantu kita menghadapi tantangan belajar.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-pancasila-03-q12",
+    "skill_id": "pan-C-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "K.H. Agus Salim dikenal ramah, rendah hati, dan menguasai banyak bahasa asing tanpa melupakan jati diri Indonesia. Sikap beliau mengajarkan kita untuk ...",
+    "audio_text": "Sikap K.H. Agus Salim yang menguasai banyak bahasa asing tanpa melupakan jati diri Indonesia mengajarkan kita untuk apa?",
+    "options": [
+      "Terbuka mempelajari ilmu luas namun tetap bangga menjadi anak Indonesia",
+      "Melupakan bahasa Indonesia setelah belajar bahasa asing",
+      "Merasa lebih hebat dari teman yang belum bisa bahasa asing",
+      "Menolak belajar ilmu dari negara lain"
+    ],
+    "answer": "Terbuka mempelajari ilmu luas namun tetap bangga menjadi anak Indonesia",
+    "hint": "Wawasan luas dan cinta tanah air berjalan seiring.",
+    "explanation": "Menguasai ilmu dan bahasa dunia membuat kita mampu membela nama baik Indonesia dengan tetap berpegang pada jati diri bangsa.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-pancasila-03-q13",
+    "skill_id": "pan-C-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Penerapan sikap saling menghargai seperti para perumus Pancasila di lingkungan tetangga adalah ...",
+    "audio_text": "Manakah penerapan sikap saling menghargai seperti para perumus Pancasila di lingkungan tetangga?",
+    "options": [
+      "Menjaga ketenangan saat tetangga berbeda agama sedang beribadah",
+      "Menyalakan musik keras-keras di tengah malam",
+      "Membuang sampah di depan halaman rumah tetangga",
+      "Tidak mau menyapa tetangga yang berbeda asal daerah"
+    ],
+    "answer": "Menjaga ketenangan saat tetangga berbeda agama sedang beribadah",
+    "hint": "Toleransi dimulai dari menghormati kenyamanan dan ibadah tetangga sekitar.",
+    "explanation": "Menghormati ibadah dan menjaga ketenteraman tetangga meneladani toleransi para pendiri bangsa.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-pancasila-03-q14",
+    "skill_id": "pan-C-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Mengapa para perumus Pancasila rela meluangkan waktu berminggu-minggu dan berdebat secara sehat demi menyusun dasar negara?",
+    "audio_text": "Mengapa para perumus Pancasila rela meluangkan waktu berdiskusi secara sehat demi menyusun dasar negara?",
+    "options": [
+      "Karena dasar negara yang kokoh menentukan masa depan generasi penerus Indonesia",
+      "Karena mereka ingin mendapatkan gelar pahlawan secepatnya",
+      "Karena mereka tidak memiliki pekerjaan lain",
+      "Karena sidang diwajibkan berlangsung sebulan penuh"
+    ],
+    "answer": "Karena dasar negara yang kokoh menentukan masa depan generasi penerus Indonesia",
+    "hint": "Mereka memikirkan nasib bangsa jauh ke depan, termasuk generasi kita hari ini.",
+    "explanation": "Para pendiri bangsa bekerja penuh tanggung jawab demi mewariskan negara merdeka yang adil bagi anak cucu.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-pancasila-03-q15",
+    "skill_id": "pan-C-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "match",
+    "prompt": "Pasangkan tokoh perumus Pancasila dengan contoh keteladanannya!",
+    "audio_text": "Pasangkan tokoh perumus Pancasila dengan contoh keteladanannya.",
+    "options": [
+      "Ir. Soekarno=Gigih menggali nilai asli bangsa Indonesia sebagai dasar negara",
+      "Drs. Mohammad Hatta=Mendengar aspirasi daerah demi menjaga keutuhan NKRI",
+      "Mr. Mohammad Yamin=Tekun menulis dan menyusun gagasan bagi bangsa"
+    ],
+    "answer": "Ir. Soekarno=Gigih menggali nilai asli bangsa Indonesia sebagai dasar negara|Drs. Mohammad Hatta=Mendengar aspirasi daerah demi menjaga keutuhan NKRI|Mr. Mohammad Yamin=Tekun menulis dan menyusun gagasan bagi bangsa",
+    "hint": "Ingat peran masing-masing tokoh dalam perumusan dasar negara.",
+    "explanation": "Setiap tokoh memiliki keahlian berbeda yang disumbangkan dengan tulus demi berdirinya Indonesia.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-pancasila-03-q16",
+    "skill_id": "pan-C-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "order",
+    "prompt": "Urutkan sikap bijak warga masyarakat saat terjadi perbedaan pendapat mengenai jadwal kerja bakti RT!",
+    "audio_text": "Urutkan sikap bijak warga masyarakat saat terjadi perbedaan pendapat mengenai jadwal kerja bakti RT.",
+    "options": [
+      "Melaksanakan kerja bakti bersama sesuai jadwal yang disepakati",
+      "Menyampaikan alasan waktu yang cocok dengan sopan di pertemuan warga",
+      "Menerima hasil kesepakatan terbanyak dengan lapang dada"
+    ],
+    "answer": "Menyampaikan alasan waktu yang cocok dengan sopan di pertemuan warga,Menerima hasil kesepakatan terbanyak dengan lapang dada,Melaksanakan kerja bakti bersama sesuai jadwal yang disepakati",
+    "hint": "Dimulai dari berpendapat di rapat, menerima keputusan, lalu melaksanakan.",
+    "explanation": "Berpendapat santun, berjiwa besar menerima mufakat, dan ikut bekerja sama adalah teladan nyata perumus Pancasila.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-pancasila-03-q17",
+    "skill_id": "pan-C-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Di lingkungan masyarakat, warga berencana membangun balai pertemuan dengan dana patungan. Namun ada warga kurang mampu yang cemas tidak bisa menyumbang uang. Sikap yang meneladani empati para perumus Pancasila adalah ...",
+    "audio_text": "Jika ada warga kurang mampu yang cemas tidak bisa menyumbang uang untuk pembangunan balai RT, sikap apa yang meneladani para perumus Pancasila?",
+    "options": [
+      "Membuka pilihan kontribusi sesuai kemampuan, misalnya tenaga atau doa, tanpa memaksa jumlah uang",
+      "Melarang warga tersebut ikut menggunakan balai pertemuan nanti",
+      "Mewajibkan semua keluarga membayar jumlah uang yang sama persis",
+      "Menyindir warga tersebut saat rapat berlangsung"
+    ],
+    "answer": "Membuka pilihan kontribusi sesuai kemampuan, misalnya tenaga atau doa, tanpa memaksa jumlah uang",
+    "hint": "Para perumus mengutamakan keadilan, kemanusiaan, dan menjaga persatuan semua warga.",
+    "explanation": "Mengakomodasi keadaan sesama warga menjaga martabat manusia dan mempererat persatuan kampung.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-C-pancasila-03-q18",
+    "skill_id": "pan-C-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Apa pelajaran terpenting dari keberagaman anggota Panitia Sembilan yang terdiri atas tokoh nasionalis dan tokoh Islam?",
+    "audio_text": "Apa pelajaran terpenting dari keberagaman anggota Panitia Sembilan yang terdiri atas tokoh nasionalis dan tokoh Islam?",
+    "options": [
+      "Perbedaan cara pandang dapat disatukan lewat dialog jujur dan tujuan bersama demi kebaikan rakyat",
+      "Kelompok yang berbeda pemikiran tidak mungkin bekerja dalam satu tim",
+      "Hanya satu kelompok yang boleh menentukan masa depan bangsa",
+      "Keputusan negara sebaiknya dibuat tanpa berdiskusi"
+    ],
+    "answer": "Perbedaan cara pandang dapat disatukan lewat dialog jujur dan tujuan bersama demi kebaikan rakyat",
+    "hint": "Meski berbeda latar pemikiran, mereka mampu menghasilkan Piagam Jakarta bersama.",
+    "explanation": "Panitia Sembilan membuktikan bahwa dialog yang saling menghormati mampu menjembatani perbedaan demi kepentingan bangsa.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-C-pancasila-03-q19",
+    "skill_id": "pan-C-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "match",
+    "prompt": "Pasangkan tantangan di masyarakat saat ini dengan sikap teladan perumus Pancasila yang menjadi solusinya!",
+    "audio_text": "Pasangkan tantangan di masyarakat saat ini dengan sikap teladan perumus Pancasila yang menjadi solusinya.",
+    "options": [
+      "Pertengkaran karena berita bohong dan perbedaan pendapat=Sabar memverifikasi kebenaran dan berdialog santun",
+      "Sikap mementingkan diri sendiri di lingkungan RT=Mendahulukan kepentingan bersama lewat gotong royong",
+      "Prasangka terhadap kelompok berbeda budaya=Membangun persahabatan dan empati lintas latar belakang"
+    ],
+    "answer": "Pertengkaran karena berita bohong dan perbedaan pendapat=Sabar memverifikasi kebenaran dan berdialog santun|Sikap mementingkan diri sendiri di lingkungan RT=Mendahulukan kepentingan bersama lewat gotong royong|Prasangka terhadap kelompok berbeda budaya=Membangun persahabatan dan empati lintas latar belakang",
+    "hint": "Cocokkan masalah sosial dengan sikap teladan yang langsung menyelesaikannya.",
+    "explanation": "Dialog santun, pengutamaan kepentingan umum, dan empati lintas budaya adalah warisan sikap para perumus Pancasila.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-C-pancasila-03-q20",
+    "skill_id": "pan-C-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "order",
+    "prompt": "Urutkan tahapan meneladani sikap perumus Pancasila dari diri sendiri hingga berdampak bagi masyarakat!",
+    "audio_text": "Urutkan tahapan meneladani sikap perumus Pancasila dari diri sendiri hingga berdampak bagi masyarakat.",
+    "options": [
+      "Mengajak teman dan warga bekerja sama membangun lingkungan rukun",
+      "Memahami nilai perjuangan dan keteladanan para tokoh perumus",
+      "Membiasakan sikap jujur dan toleran dalam perilaku harian"
+    ],
+    "answer": "Memahami nilai perjuangan dan keteladanan para tokoh perumus,Membiasakan sikap jujur dan toleran dalam perilaku harian,Mengajak teman dan warga bekerja sama membangun lingkungan rukun",
+    "hint": "Mulai dari belajar sejarahnya, membiasakan pada diri sendiri, lalu menularkan ke lingkungan.",
+    "explanation": "Meneladani perumus Pancasila dimulai dari memahami teladannya, mempraktikkannya tiap hari, lalu mengajak lingkungan ikut rukun.",
+    "difficulty": 3
+  }
+]

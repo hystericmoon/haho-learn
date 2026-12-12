@@ -1,0 +1,327 @@
+[
+  {
+    "id": "pai-B-quran-01-q1",
+    "skill_id": "pai-B-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "mcq",
+    "prompt": "Wahyu pertama yang diturunkan Allah kepada Nabi Muhammad saw. adalah Surah Al-Alaq ayat ...",
+    "audio_text": "Wahyu pertama yang diturunkan Allah kepada Nabi Muhammad saw. adalah Surah Al-Alaq ayat berapa? Pilih: Ayat 1 sampai 5, Ayat 6 sampai 10, Ayat 11 sampai 15, atau Ayat 16 sampai 19.",
+    "options": [
+      "Ayat 1 sampai 5",
+      "Ayat 6 sampai 10",
+      "Ayat 11 sampai 15",
+      "Ayat 16 sampai 19"
+    ],
+    "answer": "Ayat 1 sampai 5",
+    "hint": "Wahyu pertama diawali dengan kata Iqra.",
+    "explanation": "Surah Al-Alaq ayat 1 sampai 5 adalah wahyu pertama yang diterima Nabi Muhammad saw.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-quran-01-q2",
+    "skill_id": "pai-B-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "mcq",
+    "prompt": "Kata pertama dalam Surah Al-Alaq ayat 1 adalah \"Iqra\" yang artinya ...",
+    "audio_text": "Kata pertama dalam Surah Al-Alaq ayat 1 adalah Iqra yang artinya apa? Pilih: Bacalah, Tulislah, Berlarilah, atau Tidurlah.",
+    "options": ["Bacalah", "Tulislah", "Berlarilah", "Tidurlah"],
+    "answer": "Bacalah",
+    "hint": "Islam mendorong umatnya gemar membaca dan menuntut ilmu.",
+    "explanation": "Iqra artinya bacalah. Perintah membaca ini menjadi pembuka wahyu Al-Qur'an.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-quran-01-q3",
+    "skill_id": "pai-B-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "mcq",
+    "prompt": "Malaikat yang menyampaikan wahyu Surah Al-Alaq ayat 1-5 kepada Nabi Muhammad saw. adalah ...",
+    "audio_text": "Malaikat yang menyampaikan wahyu Surah Al-Alaq ayat 1 sampai 5 kepada Nabi Muhammad saw. adalah siapa? Pilih: Malaikat Jibril, Malaikat Mikail, Malaikat Israfil, atau Malaikat Ridwan.",
+    "options": [
+      "Malaikat Jibril",
+      "Malaikat Mikail",
+      "Malaikat Israfil",
+      "Malaikat Ridwan"
+    ],
+    "answer": "Malaikat Jibril",
+    "hint": "Malaikat ini bertugas menyampaikan wahyu Allah kepada para nabi.",
+    "explanation": "Malaikat Jibril a.s. bertugas menyampaikan wahyu dari Allah kepada Nabi Muhammad saw.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-quran-01-q4",
+    "skill_id": "pai-B-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "mcq",
+    "prompt": "Nabi Muhammad saw. menerima wahyu pertama Surah Al-Alaq ayat 1-5 di ...",
+    "audio_text": "Nabi Muhammad saw. menerima wahyu pertama Surah Al-Alaq ayat 1 sampai 5 di mana? Pilih: Gua Hira, Masjid Nabawi, Padang Arafah, atau Bukit Uhud.",
+    "options": ["Gua Hira", "Masjid Nabawi", "Padang Arafah", "Bukit Uhud"],
+    "answer": "Gua Hira",
+    "hint": "Tempat itu berada di Jabal Nur dekat kota Mekah.",
+    "explanation": "Nabi Muhammad saw. menerima wahyu pertama saat beribadah di Gua Hira.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-quran-01-q5",
+    "skill_id": "pai-B-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "mcq",
+    "prompt": "Arti nama Surah \"Al-Alaq\" adalah ...",
+    "audio_text": "Arti nama Surah Al-Alaq adalah apa? Pilih: Segumpal darah, Bintang yang bersinar, Cahaya pagi, atau Waktu subuh.",
+    "options": [
+      "Segumpal darah",
+      "Bintang yang bersinar",
+      "Cahaya pagi",
+      "Waktu subuh"
+    ],
+    "answer": "Segumpal darah",
+    "hint": "Kata ini disebut pada ayat kedua Surah Al-Alaq.",
+    "explanation": "Al-Alaq artinya segumpal darah yang melekat, yaitu salah satu tahap penciptaan manusia.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-quran-01-q6",
+    "skill_id": "pai-B-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "mcq",
+    "prompt": "Dalam ilmu tajwid, bacaan yang memantul saat huruf tertentu berharakat sukun disebut ...",
+    "audio_text": "Dalam ilmu tajwid, bacaan yang memantul saat huruf tertentu berharakat sukun disebut apa? Pilih: Qalqalah, Mad tabii, Izhar, atau Gunah.",
+    "options": ["Qalqalah", "Mad tabii", "Izhar", "Gunah"],
+    "answer": "Qalqalah",
+    "hint": "Hurufnya terkumpul dalam bunyi ba, jim, dal, tha, dan qaf.",
+    "explanation": "Qalqalah artinya memantulkan bunyi huruf qalqalah ketika berharakat sukun atau diwaqafkan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-quran-01-q7",
+    "skill_id": "pai-B-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "mcq",
+    "prompt": "Manakah kelompok yang seluruhnya termasuk huruf qalqalah?",
+    "audio_text": "Manakah kelompok yang seluruhnya termasuk huruf qalqalah? Pilih: Qaf tha ba jim dal, Alif ba ta tsa, Mim nun wau ha, atau Sin syin shad dhad.",
+    "options": [
+      "Qaf, tha, ba, jim, dal",
+      "Alif, ba, ta, tsa",
+      "Mim, nun, wau, ha",
+      "Sin, syin, shad, dhad"
+    ],
+    "answer": "Qaf, tha, ba, jim, dal",
+    "hint": "Lima huruf ini sering disingkat Qathbu Jadin.",
+    "explanation": "Lima huruf qalqalah adalah qaf, tha, ba, jim, dan dal.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-quran-01-q8",
+    "skill_id": "pai-B-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "mcq",
+    "prompt": "Panjang bacaan mad tabii atau mad asli dalam Al-Qur'an adalah ...",
+    "audio_text": "Panjang bacaan mad tabii atau mad asli dalam Al-Qur'an adalah berapa? Pilih: Dua harakat, Lima harakat, Enam harakat, atau Tidak dipanjangkan.",
+    "options": [
+      "Dua harakat",
+      "Lima harakat",
+      "Enam harakat",
+      "Tidak dipanjangkan"
+    ],
+    "answer": "Dua harakat",
+    "hint": "Satu alif sama dengan dua ketukan pendek.",
+    "explanation": "Mad tabii dibaca panjang dua harakat atau satu alif.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-quran-01-q9",
+    "skill_id": "pai-B-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "mcq",
+    "prompt": "Surah Al-Alaq ayat keempat berbunyi \"Alladzi 'allama bil qalam\". Ayat ini menjelaskan bahwa Allah mengajari manusia dengan perantara ...",
+    "audio_text": "Surah Al-Alaq ayat keempat berbunyi Alladzi allama bil qalam. Ayat ini menjelaskan bahwa Allah mengajari manusia dengan perantara apa? Pilih: Pena atau alat tulis, Pedang, Kapal layar, atau Kuda.",
+    "options": ["Pena atau alat tulis", "Pedang", "Kapal layar", "Kuda"],
+    "answer": "Pena atau alat tulis",
+    "hint": "Kata qalam berarti pena untuk menulis.",
+    "explanation": "Al-Qalam berarti pena. Melalui baca tulis, ilmu pengetahuan dapat dipelajari dan diwariskan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-quran-01-q10",
+    "skill_id": "pai-B-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "mcq",
+    "prompt": "Saat membaca Surah Al-Alaq ayat 1 \"Iqra' bismi rabbikalladzi khalaq\", huruf qaf yang dimatikan di akhir ayat dibaca dengan hukum ...",
+    "audio_text": "Saat membaca Surah Al-Alaq ayat 1 Iqra bismi rabbikalladzi khalaq, huruf qaf yang dimatikan di akhir ayat dibaca dengan hukum apa? Pilih: Qalqalah kubra, Gunah, Idgam bilagunah, atau Iqlab.",
+    "options": ["Qalqalah kubra", "Gunah", "Idgam bilagunah", "Iqlab"],
+    "answer": "Qalqalah kubra",
+    "hint": "Huruf qaf di akhir ayat berhenti sehingga pantulannya terdengar kuat.",
+    "explanation": "Huruf qaf pada akhir kata khalaq berhenti saat waqaf sehingga dibaca memantul kuat (qalqalah kubra).",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-quran-01-q11",
+    "skill_id": "pai-B-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "mcq",
+    "prompt": "Huruf mad tabii ada tiga, yaitu ...",
+    "audio_text": "Huruf mad tabii ada tiga, yaitu apa saja? Pilih: Alif wau ya, Ba ta tsa, Jim ha kha, atau Dal dzal ra.",
+    "options": [
+      "Alif, wau, dan ya",
+      "Ba, ta, dan tsa",
+      "Jim, ha, dan kha",
+      "Dal, dzal, dan ra"
+    ],
+    "answer": "Alif, wau, dan ya",
+    "hint": "Ketiga huruf ini memanjangkan bunyi fathah, damah, dan kasrah.",
+    "explanation": "Tiga huruf mad tabii adalah alif setelah fathah, wau sukun setelah damah, dan ya sukun setelah kasrah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-quran-01-q12",
+    "skill_id": "pai-B-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "mcq",
+    "prompt": "Sebelum menyentuh mushaf dan membaca Al-Qur'an, adab yang sebaiknya kita lakukan adalah ...",
+    "audio_text": "Sebelum menyentuh mushaf dan membaca Al-Qur'an, adab yang sebaiknya kita lakukan adalah apa? Pilih: Berwudu dan membaca taawuz, Berteriak keras, Bermain sambil makan, atau Meletakkan mushaf di lantai.",
+    "options": [
+      "Berwudu dan membaca taawuz",
+      "Berteriak keras",
+      "Bermain sambil makan",
+      "Meletakkan mushaf di lantai"
+    ],
+    "answer": "Berwudu dan membaca taawuz",
+    "hint": "Bersuci dan memohon perlindungan kepada Allah dari godaan setan.",
+    "explanation": "Menyentuh mushaf hendaknya dalam keadaan suci berwudu dan mengawali bacaan dengan taawuz serta basmalah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-quran-01-q13",
+    "skill_id": "pai-B-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "match",
+    "prompt": "Pasangkan potongan ayat Surah Al-Alaq berikut dengan artinya!",
+    "audio_text": "Pasangkan potongan ayat Surah Al-Alaq berikut dengan artinya: Iqra bismi rabbika, Khalaqal insana min alaq, dan Allama bil qalam.",
+    "options": [
+      "Iqra' bismi rabbika=Bacalah dengan menyebut nama Tuhanmu",
+      "Khalaqal insana min 'alaq=Dia menciptakan manusia dari segumpal darah",
+      "'Allama bil qalam=Dia mengajar manusia dengan pena"
+    ],
+    "answer": "Iqra' bismi rabbika=Bacalah dengan menyebut nama Tuhanmu|Khalaqal insana min 'alaq=Dia menciptakan manusia dari segumpal darah|'Allama bil qalam=Dia mengajar manusia dengan pena",
+    "hint": "Perhatikan kata kunci iqra, alaq, dan qalam.",
+    "explanation": "Ayat 1 memerintahkan membaca dengan nama Allah, ayat 2 menjelaskan penciptaan manusia, dan ayat 4 tentang pengajaran dengan pena.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-quran-01-q14",
+    "skill_id": "pai-B-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "match",
+    "prompt": "Pasangkan istilah tajwid berikut dengan pengertiannya!",
+    "audio_text": "Pasangkan istilah tajwid berikut dengan pengertiannya: Qalqalah sugra, Qalqalah kubra, dan Mad tabii.",
+    "options": [
+      "Qalqalah sugra=Pantulan ringan di tengah kata",
+      "Qalqalah kubra=Pantulan kuat di akhir bacaan",
+      "Mad tabii=Bacaan panjang dua harakat"
+    ],
+    "answer": "Qalqalah sugra=Pantulan ringan di tengah kata|Qalqalah kubra=Pantulan kuat di akhir bacaan|Mad tabii=Bacaan panjang dua harakat",
+    "hint": "Sugra berarti kecil, sedangkan kubra berarti besar.",
+    "explanation": "Qalqalah sugra memantul ringan di tengah kata, qalqalah kubra memantul kuat saat waqaf, dan mad tabii dibaca dua harakat.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-quran-01-q15",
+    "skill_id": "pai-B-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "order",
+    "prompt": "Urutkan adab membaca Al-Qur'an dari awal hingga selesai!",
+    "audio_text": "Urutkan adab membaca Al-Qur'an: Membaca dengan tartil dan tenang, Menutup mushaf dan merapikannya, Berwudu dan membaca taawuz.",
+    "options": [
+      "Membaca dengan tartil dan tenang",
+      "Menutup mushaf dan merapikannya",
+      "Berwudu dan membaca taawuz"
+    ],
+    "answer": "Berwudu dan membaca taawuz,Membaca dengan tartil dan tenang,Menutup mushaf dan merapikannya",
+    "hint": "Mulailah dari bersuci sebelum membuka mushaf.",
+    "explanation": "Adab membaca Al-Qur'an dimulai dengan berwudu dan taawuz, membaca tartil, lalu menutup dan meletakkan mushaf di tempat mulia.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-quran-01-q16",
+    "skill_id": "pai-B-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "order",
+    "prompt": "Urutkan tiga ayat pertama Surah Al-Alaq dari ayat kesatu sampai ketiga!",
+    "audio_text": "Urutkan tiga ayat pertama Surah Al-Alaq: Iqra wa rabbukal akram, Iqra bismi rabbikalladzi khalaq, Khalaqal insana min alaq.",
+    "options": [
+      "Iqra' wa rabbukal akram",
+      "Iqra' bismi rabbikalladzi khalaq",
+      "Khalaqal insana min 'alaq"
+    ],
+    "answer": "Iqra' bismi rabbikalladzi khalaq,Khalaqal insana min 'alaq,Iqra' wa rabbukal akram",
+    "hint": "Ayat kesatu berakhir dengan kata khalaq.",
+    "explanation": "Urutan ayat 1 sampai 3 adalah Iqra' bismi rabbikalladzi khalaq, Khalaqal insana min 'alaq, lalu Iqra' wa rabbukal akram.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-quran-01-q17",
+    "skill_id": "pai-B-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "mcq",
+    "prompt": "Perintah \"Bacalah dengan menyebut nama Tuhanmu\" pada Surah Al-Alaq ayat 1 mengajarkan bahwa saat belajar kita harus ...",
+    "audio_text": "Perintah Bacalah dengan menyebut nama Tuhanmu pada Surah Al-Alaq ayat 1 mengajarkan bahwa saat belajar kita harus bagaimana? Pilih: Berniat karena Allah dan memulai dengan basmalah, Sombong saat mendapat nilai bagus, Malas mencatat pelajaran, atau Menyontek pekerjaan teman.",
+    "options": [
+      "Berniat karena Allah dan memulai dengan basmalah",
+      "Sombong saat mendapat nilai bagus",
+      "Malas mencatat pelajaran",
+      "Menyontek pekerjaan teman"
+    ],
+    "answer": "Berniat karena Allah dan memulai dengan basmalah",
+    "hint": "Setiap kebaikan dan belajar diawali dengan mengingat Allah.",
+    "explanation": "Menuntut ilmu harus diniatkan ikhlas karena Allah dan dimulai dengan menyebut nama-Nya.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-B-quran-01-q18",
+    "skill_id": "pai-B-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "mcq",
+    "prompt": "Pada kata \"Insana\" dalam ayat kedua Surah Al-Alaq, bunyi \"saa\" dipanjangkan dua harakat karena ada huruf sin berharakat fathah diikuti alif. Hukum bacaan tersebut adalah ...",
+    "audio_text": "Pada kata Insana dalam ayat kedua Surah Al-Alaq, bunyi saa dipanjangkan dua harakat karena fathah diikuti alif. Hukum bacaan tersebut adalah apa? Pilih: Mad tabii, Qalqalah sugra, Qalqalah kubra, atau Izhar halqi.",
+    "options": ["Mad tabii", "Qalqalah sugra", "Qalqalah kubra", "Izhar halqi"],
+    "answer": "Mad tabii",
+    "hint": "Fathah diikuti alif yang dibaca dua harakat adalah bacaan panjang dasar.",
+    "explanation": "Fathah bertemu alif tanpa hamzah atau sukun setelahnya dibaca panjang dua harakat sebagai mad tabii.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-B-quran-01-q19",
+    "skill_id": "pai-B-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "match",
+    "prompt": "Pasangkan pesan Surah Al-Alaq ayat 1-5 dengan penerapan sikap sehari-hari!",
+    "audio_text": "Pasangkan pesan Surah Al-Alaq ayat 1 sampai 5 dengan penerapan sikap sehari-hari: Perintah membaca, Allah mengajarkan dengan pena, dan Allah Maha Pemurah.",
+    "options": [
+      "Perintah membaca=Rajin membaca buku yang bermanfaat",
+      "Allah mengajarkan dengan pena=Rapi mencatat ilmu pelajaran",
+      "Allah Maha Pemurah=Bersyukur atas nikmat akal dan ilmu"
+    ],
+    "answer": "Perintah membaca=Rajin membaca buku yang bermanfaat|Allah mengajarkan dengan pena=Rapi mencatat ilmu pelajaran|Allah Maha Pemurah=Bersyukur atas nikmat akal dan ilmu",
+    "hint": "Hubungkan setiap ayat dengan kebiasaan belajar anak saleh.",
+    "explanation": "Surah Al-Alaq ayat 1-5 memadukan keimanan kepada Allah dengan semangat membaca, menulis, dan bersyukur atas ilmu.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-B-quran-01-q20",
+    "skill_id": "pai-B-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "order",
+    "prompt": "Urutkan ayat kedua hingga kelima Surah Al-Alaq dengan tepat!",
+    "audio_text": "Urutkan ayat kedua hingga kelima Surah Al-Alaq: Allamal insana ma lam yalam, Alladzi allama bil qalam, Khalaqal insana min alaq, Iqra wa rabbukal akram.",
+    "options": [
+      "'Allamal insana ma lam ya'lam",
+      "Alladzi 'allama bil qalam",
+      "Khalaqal insana min 'alaq",
+      "Iqra' wa rabbukal akram"
+    ],
+    "answer": "Khalaqal insana min 'alaq,Iqra' wa rabbukal akram,Alladzi 'allama bil qalam,'Allamal insana ma lam ya'lam",
+    "hint": "Dimulai dari penciptaan manusia (min alaq) dan diakhiri ma lam yalam.",
+    "explanation": "Ayat 2 sampai 5 berurutan: Khalaqal insana min 'alaq, Iqra' wa rabbukal akram, Alladzi 'allama bil qalam, lalu 'Allamal insana ma lam ya'lam.",
+    "difficulty": 3
+  }
+]

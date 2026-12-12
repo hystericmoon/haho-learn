@@ -1,0 +1,307 @@
+[
+  {
+    "id": "eng-C-03-q1",
+    "skill_id": "eng-C-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "\"Mango juice is sweet, while lime juice is ...\" Rasa buah jeruk nipis dalam bahasa Inggris adalah ...",
+    "audio_text": "Mango juice is sweet, while lime juice is sour.",
+    "options": ["sour", "salty", "spicy", "bitter"],
+    "answer": "sour",
+    "hint": "Jeruk nipis memiliki rasa masam atau asam.",
+    "explanation": "Sour berarti asam atau masam, sedangkan sweet manis, salty asin, spicy pedas, dan bitter pahit.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-03-q2",
+    "skill_id": "eng-C-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "Siti makan kue cokelat manis saat istirahat. Kata bahasa Inggris untuk 'manis' adalah ...",
+    "audio_text": "Siti eats a sweet chocolate cake during break time.",
+    "options": ["sweet", "sour", "salty", "spicy"],
+    "answer": "sweet",
+    "hint": "Gula dan kue cokelat biasanya terasa manis.",
+    "explanation": "Sweet artinya manis. Cake rasa cokelat terasa manis (sweet).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-03-q3",
+    "skill_id": "eng-C-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "\"Edo eats a ... of chicken soup because it is raining.\" Satuan wadah yang tepat untuk semangkuk sup adalah ...",
+    "audio_text": "Edo eats a bowl of chicken soup because it is raining.",
+    "options": ["bowl", "glass", "slice", "bottle"],
+    "answer": "bowl",
+    "hint": "Sup hangat biasanya disajikan di dalam mangkuk.",
+    "explanation": "A bowl of berarti semangkuk, tepat untuk makanan berkuah seperti sup atau bakso.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-03-q4",
+    "skill_id": "eng-C-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "\"Mother drinks a ... of warm tea in the morning.\" Kata yang tepat untuk secangkir teh hangat adalah ...",
+    "audio_text": "Mother drinks a cup of warm tea in the morning.",
+    "options": ["cup", "plate", "bowl", "loaf"],
+    "answer": "cup",
+    "hint": "Teh atau kopi hangat diminum dari cangkir.",
+    "explanation": "A cup of berarti secangkir, dipakai untuk minuman hangat seperti tea atau coffee.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-03-q5",
+    "skill_id": "eng-C-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "Ibu menambahkan banyak cabai ke dalam sambal, jadi rasanya sangat ...",
+    "audio_text": "Mother adds many chilies to the sambal, so it tastes very spicy.",
+    "options": ["spicy", "sweet", "bland", "sour"],
+    "answer": "spicy",
+    "hint": "Cabai (chili) membuat makanan terasa pedas.",
+    "explanation": "Spicy berarti pedas. Makanan dengan banyak cabai terasa spicy.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-03-q6",
+    "skill_id": "eng-C-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "\"Beni orders a ... of fried rice at the canteen.\" Kata takaran untuk sepiring nasi goreng adalah ...",
+    "audio_text": "Beni orders a plate of fried rice at the canteen.",
+    "options": ["plate", "glass", "cup", "bottle"],
+    "answer": "plate",
+    "hint": "Nasi goreng disajikan di atas piring.",
+    "explanation": "A plate of berarti sepiring, cocok untuk nasi goreng, mi goreng, atau lauk di piring.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-03-q7",
+    "skill_id": "eng-C-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "match",
+    "prompt": "Pasangkan kata rasa dalam bahasa Inggris dengan artinya dalam bahasa Indonesia!",
+    "audio_text": "Match the food tastes: sweet, salty, sour, bitter.",
+    "options": [
+      "sweet=manis",
+      "salty=asin",
+      "sour=asam",
+      "bitter=pahit"
+    ],
+    "answer": "sweet=manis|salty=asin|sour=asam|bitter=pahit",
+    "hint": "Ingat rasa gula, garam, jeruk nipis, dan jamu.",
+    "explanation": "Sweet = manis, salty = asin, sour = asam, dan bitter = pahit.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-03-q8",
+    "skill_id": "eng-C-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "order",
+    "prompt": "Susun kata-kata ini menjadi frasa takaran minuman yang benar!",
+    "audio_text": "Arrange the words: a glass of cold water.",
+    "options": ["water", "a glass", "cold", "of"],
+    "answer": "a glass,of,cold,water",
+    "hint": "Mulai dengan satuan wadahnya (a glass), lalu 'of', sifatnya, dan minumannya.",
+    "explanation": "Urutan yang tepat adalah \"a glass of cold water\" (segelas air dingin).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-03-q9",
+    "skill_id": "eng-C-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "\"Lina has a ... of orange juice and a ... of bread for breakfast.\" Pasangan kata takaran yang tepat adalah ...",
+    "audio_text": "Lina has a glass of orange juice and a slice of bread for breakfast.",
+    "options": [
+      "glass / slice",
+      "bowl / cup",
+      "plate / bottle",
+      "cup / bowl"
+    ],
+    "answer": "glass / slice",
+    "hint": "Jus jeruk di dalam gelas, sedangkan roti tawar dihitung per lembar atau iris.",
+    "explanation": "Orange juice memakai a glass of (segelas), sedangkan roti tawar memakai a slice of (seiris).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-03-q10",
+    "skill_id": "eng-C-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "Baca teks: \"Udin eats dark chocolate medicine. It does not taste sweet, it tastes bitter.\" Apa rasa obat yang dimakan Udin?",
+    "audio_text": "Udin eats dark chocolate medicine. It does not taste sweet, it tastes bitter.",
+    "options": ["Pahit", "Manis", "Pedas", "Asin"],
+    "answer": "Pahit",
+    "hint": "Perhatikan kalimat terakhir: 'it tastes bitter'.",
+    "explanation": "Kata 'bitter' berarti pahit, jadi obat itu rasanya pahit.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-03-q11",
+    "skill_id": "eng-C-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "\"This soup needs more salt because it tastes ...\" Kata yang tepat untuk rasa hambar atau kurang garam adalah ...",
+    "audio_text": "This soup needs more salt because it tastes bland.",
+    "options": ["bland", "spicy", "sweet", "sour"],
+    "answer": "bland",
+    "hint": "Jika butuh lebih banyak garam (salt), berarti rasanya belum asin atau hambar.",
+    "explanation": "Bland berarti hambar atau kurang berasa, sehingga perlu tambahan garam.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-03-q12",
+    "skill_id": "eng-C-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "Dayu membeli dua botol air mineral setelah berolahraga di sekolah. Ungkapan yang tepat dalam bahasa Inggris adalah ...",
+    "audio_text": "Dayu buys two bottles of mineral water after exercising at school.",
+    "options": [
+      "two bottles of mineral water",
+      "two bowls of mineral water",
+      "two plates of mineral water",
+      "two slices of mineral water"
+    ],
+    "answer": "two bottles of mineral water",
+    "hint": "Karena jumlahnya dua botol, kata 'bottle' ditambah akhiran -s menjadi bottles.",
+    "explanation": "Dua botol air mineral ditulis 'two bottles of mineral water'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-03-q13",
+    "skill_id": "eng-C-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "Baca dialog: \"Waiter: What would you like to eat? Rani: I would like a bowl of soto, please.\" Apa yang dipesan Rani?",
+    "audio_text": "Waiter: What would you like to eat? Rani: I would like a bowl of soto, please.",
+    "options": [
+      "Semangkuk soto",
+      "Sepiring nasi putih",
+      "Segelas es teh",
+      "Seiris kue bolu"
+    ],
+    "answer": "Semangkuk soto",
+    "hint": "Perhatikan frasa 'a bowl of soto' pada jawaban Rani.",
+    "explanation": "A bowl of soto berarti semangkuk soto.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-03-q14",
+    "skill_id": "eng-C-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "\"How does salted fish taste?\" Jawaban yang paling tepat adalah ...",
+    "audio_text": "How does salted fish taste? It tastes salty.",
+    "options": [
+      "It tastes salty.",
+      "It tastes sweet.",
+      "It tastes sour.",
+      "It tastes spicy."
+    ],
+    "answer": "It tastes salty.",
+    "hint": "Salted fish adalah ikan asin.",
+    "explanation": "Salted fish adalah ikan asin, jadi rasanya salty (asin).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-03-q15",
+    "skill_id": "eng-C-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "match",
+    "prompt": "Pasangkan satuan takaran dengan makanan atau minuman yang paling sesuai!",
+    "audio_text": "Match the quantifiers with the right food or drink: a cup of, a bowl of, a slice of, a plate of.",
+    "options": [
+      "a cup of=coffee",
+      "a bowl of=meatballs",
+      "a slice of=pizza",
+      "a plate of=fried noodles"
+    ],
+    "answer": "a cup of=coffee|a bowl of=meatballs|a slice of=pizza|a plate of=fried noodles",
+    "hint": "Kopi di cangkir, bakso di mangkuk, piza per potong, mi goreng di piring.",
+    "explanation": "A cup of coffee (secangkir kopi), a bowl of meatballs (semangkuk bakso), a slice of pizza (sepotong piza), a plate of fried noodles (sepiring mi goreng).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-03-q16",
+    "skill_id": "eng-C-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "order",
+    "prompt": "Susun potongan kalimat ini agar menjadi kalimat bahasa Inggris yang benar!",
+    "audio_text": "Arrange the sentence: Budi wants a bowl of warm bakso.",
+    "options": ["a bowl of", "Budi", "warm bakso", "wants"],
+    "answer": "Budi,wants,a bowl of,warm bakso",
+    "hint": "Mulai dari subjek (Budi) + kata kerja (wants) + takaran + makanan.",
+    "explanation": "Kalimat yang benar adalah \"Budi wants a bowl of warm bakso\" (Budi ingin semangkuk bakso hangat).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-03-q17",
+    "skill_id": "eng-C-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "Baca teks: \"At the school canteen, Maya buys a plate of gado-gado and a glass of iced tea. The peanut sauce is sweet and a little spicy. She likes it very much.\" Bagaimana rasa bumbu kacang gado-gado Maya?",
+    "audio_text": "At the school canteen, Maya buys a plate of gado-gado and a glass of iced tea. The peanut sauce is sweet and a little spicy.",
+    "options": [
+      "Manis dan sedikit pedas",
+      "Asin dan sangat pahit",
+      "Asam dan hambar",
+      "Pahit dan dingin"
+    ],
+    "answer": "Manis dan sedikit pedas",
+    "hint": "Cari kalimat yang menyebut 'peanut sauce' dalam bacaan.",
+    "explanation": "\"The peanut sauce is sweet and a little spicy\" berarti bumbu kacangnya manis dan sedikit pedas.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-C-03-q18",
+    "skill_id": "eng-C-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "Baca catatan belanja ibu: \"2 loaves of bread, 1 carton of milk, 1 jar of strawberry jam.\" Berapa banyak susu dan selai yang dibeli ibu?",
+    "audio_text": "Mother's shopping list: two loaves of bread, one carton of milk, and one jar of strawberry jam.",
+    "options": [
+      "Satu kotak susu dan satu stoples selai stroberi",
+      "Dua kotak susu dan satu botol selai cokelat",
+      "Satu gelas susu dan dua potong roti",
+      "Dua kotak susu dan satu piring roti"
+    ],
+    "answer": "Satu kotak susu dan satu stoples selai stroberi",
+    "hint": "Carton adalah kemasan kotak minuman, sedangkan jar adalah stoples kaca.",
+    "explanation": "1 carton of milk = satu kotak susu, dan 1 jar of strawberry jam = satu stoples selai stroberi.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-C-03-q19",
+    "skill_id": "eng-C-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "match",
+    "prompt": "Pasangkan kalimat pendek dengan takaran makanan atau minuman yang tepat!",
+    "audio_text": "Match each sentence with the right phrase: a bar of chocolate, a loaf of bread, a spoonful of sugar, a bottle of milk.",
+    "options": [
+      "Camilan cokelat batangan=a bar of chocolate",
+      "Roti tawar satu bungkus besar=a loaf of bread",
+      "Satu sendok gula untuk teh=a spoonful of sugar",
+      "Susu dalam kemasan botol=a bottle of milk"
+    ],
+    "answer": "Camilan cokelat batangan=a bar of chocolate|Roti tawar satu bungkus besar=a loaf of bread|Satu sendok gula untuk teh=a spoonful of sugar|Susu dalam kemasan botol=a bottle of milk",
+    "hint": "Bar = batang, loaf = sebungkus roti utuh, spoonful = sesendok, bottle = botol.",
+    "explanation": "Masing-masing benda memakai satuan baku: a bar of chocolate, a loaf of bread, a spoonful of sugar, dan a bottle of milk.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-C-03-q20",
+    "skill_id": "eng-C-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "order",
+    "prompt": "Susun menjadi kalimat lengkap tentang rasa makanan kesukaan Sari!",
+    "audio_text": "Arrange the sentence: Sari likes sweet mango juice.",
+    "options": ["mango juice", "likes", "Sari", "sweet"],
+    "answer": "Sari,likes,sweet,mango juice",
+    "hint": "Mulai dari Sari, lalu kata kerja likes, lalu kata sifat rasanya, lalu minumannya.",
+    "explanation": "Kalimat yang benar adalah \"Sari likes sweet mango juice\" (Sari menyukai jus mangga yang manis).",
+    "difficulty": 3
+  }
+]

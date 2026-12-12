@@ -1,0 +1,339 @@
+[
+  {
+    "id": "pai-B-akidah-03-q1",
+    "skill_id": "pai-B-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Asmaul Husna \"Al-Malik\" artinya Allah Maha ...",
+    "audio_text": "Asmaul Husna Al-Malik artinya Allah Maha apa? Pilih: Merajai, Mengetahui, Mendengar, atau Melihat.",
+    "options": ["Merajai", "Mengetahui", "Mendengar", "Melihat"],
+    "answer": "Merajai",
+    "hint": "Allah adalah Raja yang menguasai seluruh langit dan bumi.",
+    "explanation": "Al-Malik berarti Allah Maha Merajai dan Penguasa mutlak atas seluruh alam semesta.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akidah-03-q2",
+    "skill_id": "pai-B-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Asmaul Husna \"Al-Aziz\" artinya Allah Maha ...",
+    "audio_text": "Asmaul Husna Al-Aziz artinya Allah Maha apa? Pilih: Mulia dan Perkasa, Lemah, Mengantuk, atau Terbatas.",
+    "options": ["Mulia dan Perkasa", "Lemah", "Mengantuk", "Terbatas"],
+    "answer": "Mulia dan Perkasa",
+    "hint": "Tidak ada satu makhluk pun yang mampu mengalahkan kekuasaan Allah.",
+    "explanation": "Al-Aziz berarti Allah Maha Mulia dan Maha Perkasa, pemilik segala kemuliaan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akidah-03-q3",
+    "skill_id": "pai-B-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Asmaul Husna \"Al-Quddus\" menunjukkan bahwa Allah Mahasuci dari ...",
+    "audio_text": "Asmaul Husna Al-Quddus menunjukkan bahwa Allah Mahasuci dari apa? Pilih: Segala kekurangan dan sifat tercela, Kemuliaan dan kesempurnaan, Ilmu yang luas, atau Kasih sayang.",
+    "options": [
+      "Segala kekurangan dan sifat tercela",
+      "Kemuliaan dan kesempurnaan",
+      "Ilmu yang luas",
+      "Kasih sayang"
+    ],
+    "answer": "Segala kekurangan dan sifat tercela",
+    "hint": "Allah sempurna dan bersih dari segala cacat atau sekutu.",
+    "explanation": "Al-Quddus artinya Allah Mahasuci dari segala kekurangan, aib, dan sifat yang tidak layak bagi keagungan-Nya.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akidah-03-q4",
+    "skill_id": "pai-B-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Asmaul Husna \"As-Salam\" artinya Allah Maha ...",
+    "audio_text": "Asmaul Husna As-Salam artinya Allah Maha apa? Pilih: Pemberi Keselamatan dan Sejahtera, Pencipta Hujan, Penghitung Amal, atau Pembagi Rezeki.",
+    "options": [
+      "Pemberi Keselamatan dan Sejahtera",
+      "Pencipta Hujan",
+      "Penghitung Amal",
+      "Pembagi Rezeki"
+    ],
+    "answer": "Pemberi Keselamatan dan Sejahtera",
+    "hint": "Ucapan salam sesama muslim berasal dari akar kata yang sama.",
+    "explanation": "As-Salam berarti Allah Mahasejahtera dari segala kekurangan serta Maha Pemberi keselamatan bagi hamba-Nya.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akidah-03-q5",
+    "skill_id": "pai-B-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Asmaul Husna \"Al-Mu'min\" artinya Allah Maha ...",
+    "audio_text": "Asmaul Husna Al-Mu'min artinya Allah Maha apa? Pilih: Pemberi Keamanan, Penyebab Rasa Takut, Penunda Janji, atau Pembuat Kerusakan.",
+    "options": [
+      "Pemberi Keamanan",
+      "Penyebab Rasa Takut",
+      "Penunda Janji",
+      "Pembuat Kerusakan"
+    ],
+    "answer": "Pemberi Keamanan",
+    "hint": "Dari Allah datang rasa aman dan ketenangan hati.",
+    "explanation": "Al-Mu'min berarti Allah Maha Pemberi rasa aman dan memelihara hamba-Nya dari rasa takut.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akidah-03-q6",
+    "skill_id": "pai-B-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Anak yang meneladani Asmaul Husna Al-Quddus akan selalu menjaga ...",
+    "audio_text": "Anak yang meneladani Asmaul Husna Al-Quddus akan selalu menjaga apa? Pilih: Kebersihan badan hati dan tempat salat, Kotoran di halaman sekolah, Perkataan kasar, atau Sikap sombong.",
+    "options": [
+      "Kebersihan badan, hati, dan tempat salat",
+      "Kotoran di halaman sekolah",
+      "Perkataan kasar",
+      "Sikap sombong"
+    ],
+    "answer": "Kebersihan badan, hati, dan tempat salat",
+    "hint": "Al-Quddus berkaitan erat dengan kesucian lahir dan batin.",
+    "explanation": "Mengimani Al-Quddus mendorong kita membersihkan diri dari hadas, najis, serta menjaga kebersihan hati dari iri dan dengki.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akidah-03-q7",
+    "skill_id": "pai-B-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Contoh sikap meneladani Asmaul Husna Al-Mu'min di sekolah adalah ...",
+    "audio_text": "Contoh sikap meneladani Asmaul Husna Al-Mu'min di sekolah adalah apa? Pilih: Membuat teman merasa aman dan tidak mengganggu mereka, Menyembunyikan tas teman, Menakut-nakuti adik kelas, atau Mengejek teman baru.",
+    "options": [
+      "Membuat teman merasa aman dan tidak mengganggu mereka",
+      "Menyembunyikan tas teman",
+      "Menakut-nakuti adik kelas",
+      "Mengejek teman baru"
+    ],
+    "answer": "Membuat teman merasa aman dan tidak mengganggu mereka",
+    "hint": "Seorang mukmin sejati membuat orang lain aman dari gangguan tangan dan lisannya.",
+    "explanation": "Menjaga keamanan teman dan tidak melakukan perundungan adalah teladan nyata dari iman kepada Al-Mu'min.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akidah-03-q8",
+    "skill_id": "pai-B-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Menebar ucapan salam dan mendamaikan dua teman yang bertengkar merupakan wujud meneladani Asmaul Husna ...",
+    "audio_text": "Menebar ucapan salam dan mendamaikan dua teman yang bertengkar merupakan wujud meneladani Asmaul Husna apa? Pilih: As-Salam, Al-Malik, Al-Khaliq, atau Al-Basir.",
+    "options": ["As-Salam", "Al-Malik", "Al-Khaliq", "Al-Basir"],
+    "answer": "As-Salam",
+    "hint": "Mengajak kepada kedamaian dan keselamatan.",
+    "explanation": "Menjaga kedamaian, mengucapkan salam, dan mendamaikan perselisihan meneladani makna As-Salam.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akidah-03-q9",
+    "skill_id": "pai-B-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Perbedaan kekuasaan Allah sebagai Al-Malik dengan kekuasaan seorang raja manusia adalah ...",
+    "audio_text": "Perbedaan kekuasaan Allah sebagai Al-Malik dengan kekuasaan seorang raja manusia adalah apa? Pilih: Kekuasaan Allah abadi dan meliputi seluruh alam sedangkan kekuasaan manusia terbatas, Raja manusia berkuasa selamanya, Kekuasaan Allah bergantung kepada rakyat, atau Raja manusia tidak pernah wafat.",
+    "options": [
+      "Kekuasaan Allah abadi dan meliputi seluruh alam, sedangkan kekuasaan manusia terbatas",
+      "Raja manusia berkuasa selamanya",
+      "Kekuasaan Allah bergantung kepada rakyat",
+      "Raja manusia tidak pernah wafat"
+    ],
+    "answer": "Kekuasaan Allah abadi dan meliputi seluruh alam, sedangkan kekuasaan manusia terbatas",
+    "hint": "Allah memberi dan mencabut kekuasaan dari siapa pun yang Dia kehendaki.",
+    "explanation": "Kekuasaan manusia hanyalah titipan sementara, sedangkan kekuasaan Allah sebagai Al-Malik kekal dan tidak terbatas.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akidah-03-q10",
+    "skill_id": "pai-B-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Sikap seorang anak yang meneladani Asmaul Husna Al-Aziz dalam kehidupan sehari-hari adalah ...",
+    "audio_text": "Sikap seorang anak yang meneladani Asmaul Husna Al-Aziz dalam kehidupan sehari-hari adalah bagaimana? Pilih: Tegar membela kebenaran dan tidak minder saat beribadah, Menyombongkan kekuatan badan di depan teman, Marah saat kalah bermain, atau Memaksa teman menuruti kemauan kita.",
+    "options": [
+      "Tegar membela kebenaran dan tidak minder saat beribadah",
+      "Menyombongkan kekuatan badan di depan teman",
+      "Marah saat kalah bermain",
+      "Memaksa teman menuruti kemauan kita"
+    ],
+    "answer": "Tegar membela kebenaran dan tidak minder saat beribadah",
+    "hint": "Kemuliaan sejati diraih dengan ketaatan kepada Allah, bukan kesombongan.",
+    "explanation": "Meneladani Al-Aziz berarti menjaga kehormatan diri, percaya diri dalam kebenaran, dan hanya memohon kemuliaan kepada Allah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akidah-03-q11",
+    "skill_id": "pai-B-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Ketika seseorang merasa takut di malam hari atau saat menghadapi ujian, cara memohon ketenangan kepada Allah Al-Mu'min yang benar adalah ...",
+    "audio_text": "Ketika seseorang merasa takut di malam hari atau saat menghadapi ujian, cara memohon ketenangan kepada Allah Al-Mu'min yang benar adalah bagaimana? Pilih: Berzikir membaca doa dan bertawakal hanya kepada Allah, Membawa benda keramat untuk jimat, Mempercayai ramalan nasib, atau Menangis sambil menyalahkan teman.",
+    "options": [
+      "Berzikir, membaca doa, dan bertawakal hanya kepada Allah",
+      "Membawa benda keramat untuk jimat",
+      "Mempercayai ramalan nasib",
+      "Menangis sambil menyalahkan teman"
+    ],
+    "answer": "Berzikir, membaca doa, dan bertawakal hanya kepada Allah",
+    "hint": "Hanya dengan mengingat Allah hati menjadi tenang dan aman.",
+    "explanation": "Rasa aman dan tenang sejati berasal dari Allah Al-Mu'min melalui doa, zikir, dan tawakal yang lurus.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akidah-03-q12",
+    "skill_id": "pai-B-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Seorang ketua kelas meneladani Asmaul Husna Al-Malik dengan cara ...",
+    "audio_text": "Seorang ketua kelas meneladani Asmaul Husna Al-Malik dengan cara bagaimana? Pilih: Memimpin dengan adil mengendalikan diri dari amarah dan bertanggung jawab, Menyuruh teman mengerjakan tugas pribadinya, Mengambil jajanan teman tanpa izin, atau Memilih teman piket secara pilih kasih.",
+    "options": [
+      "Memimpin dengan adil, mengendalikan diri dari amarah, dan bertanggung jawab",
+      "Menyuruh teman mengerjakan tugas pribadinya",
+      "Mengambil jajanan teman tanpa izin",
+      "Memilih teman piket secara pilih kasih"
+    ],
+    "answer": "Memimpin dengan adil, mengendalikan diri dari amarah, dan bertanggung jawab",
+    "hint": "Kendalikan hawa nafsu agar mampu bersikap adil.",
+    "explanation": "Meneladani Al-Malik dimulai dari mampu menguasai hawa nafsu sendiri serta bersikap adil ketika diberi amanah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akidah-03-q13",
+    "skill_id": "pai-B-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "match",
+    "prompt": "Pasangkan lima Asmaul Husna berikut dengan artinya yang tepat!",
+    "audio_text": "Pasangkan lima Asmaul Husna berikut dengan artinya: Al-Malik, Al-Aziz, Al-Quddus, As-Salam, dan Al-Mu'min.",
+    "options": [
+      "Al-Malik=Maha Merajai",
+      "Al-Aziz=Maha Mulia dan Perkasa",
+      "Al-Quddus=Mahasuci",
+      "As-Salam=Maha Pemberi Keselamatan"
+    ],
+    "answer": "Al-Malik=Maha Merajai|Al-Aziz=Maha Mulia dan Perkasa|Al-Quddus=Mahasuci|As-Salam=Maha Pemberi Keselamatan",
+    "hint": "Ingat arti masing-masing nama mulia Allah.",
+    "explanation": "Al-Malik Maha Merajai, Al-Aziz Maha Mulia dan Perkasa, Al-Quddus Mahasuci, dan As-Salam Maha Pemberi Keselamatan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akidah-03-q14",
+    "skill_id": "pai-B-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "match",
+    "prompt": "Pasangkan Asmaul Husna dengan perilaku yang mencerminkannya!",
+    "audio_text": "Pasangkan Asmaul Husna dengan perilaku yang mencerminkannya: Al-Quddus, As-Salam, dan Al-Mu'min.",
+    "options": [
+      "Al-Quddus=Menjaga kebersihan pakaian dan kesucian hati",
+      "As-Salam=Menebarkan salam dan hidup rukun tanpa bertengkar",
+      "Al-Mu'min=Melindungi adik dan tidak melakukan perundungan"
+    ],
+    "answer": "Al-Quddus=Menjaga kebersihan pakaian dan kesucian hati|As-Salam=Menebarkan salam dan hidup rukun tanpa bertengkar|Al-Mu'min=Melindungi adik dan tidak melakukan perundungan",
+    "hint": "Quddus terkait suci, Salam terkait damai, dan Mu'min terkait rasa aman.",
+    "explanation": "Setiap Asmaul Husna membimbing akhlak kita agar suci hati, cinta damai, dan memberi rasa aman.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akidah-03-q15",
+    "skill_id": "pai-B-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "order",
+    "prompt": "Urutkan kalimat dalam bacaan zikir singkat setelah salat yang memuat sifat As-Salam!",
+    "audio_text": "Urutkan potongan doa setelah salat: Wa minkas salam, Astagfirullahal azim, Allahumma antas salam, Tabarakta ya dzal jalali wal ikram.",
+    "options": [
+      "Wa minkas salam",
+      "Astagfirullahal azim",
+      "Allahumma antas salam",
+      "Tabarakta ya dzal jalali wal ikram"
+    ],
+    "answer": "Astagfirullahal azim,Allahumma antas salam,Wa minkas salam,Tabarakta ya dzal jalali wal ikram",
+    "hint": "Diawali istigfar tiga kali, lalu Allahumma antas salam.",
+    "explanation": "Sesudah salam salat, Rasulullah saw. membaca istigfar lalu Allahumma antas salam wa minkas salam tabarakta ya dzal jalali wal ikram.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akidah-03-q16",
+    "skill_id": "pai-B-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "order",
+    "prompt": "Urutkan langkah berdoa dengan Asmaul Husna sesuai tuntunan Al-Qur'an!",
+    "audio_text": "Urutkan langkah berdoa dengan Asmaul Husna: Mengucapkan tujuan doa dengan rendah hati, Mengawali dengan memuji Allah melalui Asmaul Husna, Menutup doa dengan selawat dan hamdalah.",
+    "options": [
+      "Mengucapkan tujuan doa dengan rendah hati",
+      "Mengawali dengan memuji Allah melalui Asmaul Husna",
+      "Menutup doa dengan selawat dan hamdalah"
+    ],
+    "answer": "Mengawali dengan memuji Allah melalui Asmaul Husna,Mengucapkan tujuan doa dengan rendah hati,Menutup doa dengan selawat dan hamdalah",
+    "hint": "Pujilah Allah terlebih dahulu sebelum memohon hajatmu.",
+    "explanation": "Allah memerintahkan kita berdoa dengan menyebut Asmaul Husna, memohon dengan khusyuk, lalu menutup dengan selawat dan hamdalah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akidah-03-q17",
+    "skill_id": "pai-B-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Dalam Surah Al-Hasyr ayat 23, kelima Asmaul Husna (Al-Malik, Al-Quddus, As-Salam, Al-Mu'min, dan Al-Aziz) disebut berdekatan. Keyakinan yang benar terhadap nama-nama Allah ini adalah ...",
+    "audio_text": "Keyakinan yang benar terhadap Asmaul Husna dalam Al-Qur'an adalah bagaimana? Pilih: Mengimaninya sesuai Al-Qur'an dan Sunnah tanpa menyamakan Allah dengan makhluk, Menganggap Allah punya kelemahan seperti manusia, Hanya menghafalnya tanpa mengamalkan akhlaknya, atau Mengarang nama Allah sesuka hati.",
+    "options": [
+      "Mengimaninya sesuai Al-Qur'an dan Sunnah tanpa menyamakan Allah dengan makhluk",
+      "Menganggap Allah punya kelemahan seperti manusia",
+      "Hanya menghafalnya tanpa mengamalkan akhlaknya",
+      "Mengarang nama Allah sesuka hati"
+    ],
+    "answer": "Mengimaninya sesuai Al-Qur'an dan Sunnah tanpa menyamakan Allah dengan makhluk",
+    "hint": "Tidak ada sesuatu pun yang serupa dengan Allah.",
+    "explanation": "Ahlus Sunnah menetapkan nama dan sifat Allah sebagaimana termaktub dalam Al-Qur'an dan Sunnah, sambil menyucikan-Nya dari penyerupaan dengan makhluk.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-B-akidah-03-q18",
+    "skill_id": "pai-B-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Mengapa seorang muslim yang mengenal Allah sebagai Al-Malik dan Al-Aziz tidak boleh merasa takut berlebihan kepada manusia yang berbuat zalim?",
+    "audio_text": "Mengapa seorang muslim yang mengenal Allah sebagai Al-Malik dan Al-Aziz tidak boleh merasa takut berlebihan kepada manusia? Pilih: Karena kekuasaan dan kekuatan mutlak hanya milik Allah sehingga Allah pasti menolong hamba yang taat, Karena manusia tidak perlu aturan sekolah, Karena kita boleh melawan dengan kata kasar, atau Karena setiap orang bebas berbuat sesuka hati.",
+    "options": [
+      "Karena kekuasaan dan kekuatan mutlak hanya milik Allah sehingga Allah pasti menolong hamba yang taat",
+      "Karena manusia tidak perlu aturan sekolah",
+      "Karena kita boleh melawan dengan kata kasar",
+      "Karena setiap orang bebas berbuat sesuka hati"
+    ],
+    "answer": "Karena kekuasaan dan kekuatan mutlak hanya milik Allah sehingga Allah pasti menolong hamba yang taat",
+    "hint": "Kekuasaan seluruh makhluk berada di bawah kehendak Allah.",
+    "explanation": "Beriman kepada Al-Malik dan Al-Aziz menumbuhkan keberanian dalam kebenaran dan tawakal penuh kepada Allah.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-B-akidah-03-q19",
+    "skill_id": "pai-B-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "match",
+    "prompt": "Pasangkan permohonan doa dengan Asmaul Husna yang paling tepat disebut saat berdoa!",
+    "audio_text": "Pasangkan permohonan doa dengan Asmaul Husna yang paling tepat disebut: Memohon perlindungan saat takut, Memohon keselamatan dalam perjalanan, dan Memohon kekuatan iman saat lemah.",
+    "options": [
+      "Memohon perlindungan saat takut=Ya Mu'min",
+      "Memohon keselamatan dalam perjalanan=Ya Salam",
+      "Memohon keteguhan saat menghadapi kesulitan=Ya Aziz"
+    ],
+    "answer": "Memohon perlindungan saat takut=Ya Mu'min|Memohon keselamatan dalam perjalanan=Ya Salam|Memohon keteguhan saat menghadapi kesulitan=Ya Aziz",
+    "hint": "Sesuaikan isi doa dengan makna Al-Mu'min, As-Salam, dan Al-Aziz.",
+    "explanation": "Menyebut Asmaul Husna yang sesuai dengan isi doa adalah adab berdoa yang diajarkan Al-Qur'an.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-B-akidah-03-q20",
+    "skill_id": "pai-B-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "order",
+    "prompt": "Urutkan empat Asmaul Husna sesuai urutan kemunculannya dalam Surah Al-Hasyr ayat 23!",
+    "audio_text": "Urutkan empat Asmaul Husna sesuai urutan kemunculannya dalam Surah Al-Hasyr ayat 23: As-Salam, Al-Malik, Al-Mu'min, Al-Quddus.",
+    "options": ["As-Salam", "Al-Malik", "Al-Mu'min", "Al-Quddus"],
+    "answer": "Al-Malik,Al-Quddus,As-Salam,Al-Mu'min",
+    "hint": "Ingat bacaan Al-Malikul Quddusus Salamul Mu'min.",
+    "explanation": "Dalam Surah Al-Hasyr ayat 23 urutannya adalah Al-Malik, Al-Quddus, As-Salam, Al-Mu'min (lalu Al-Muhaimin dan Al-Aziz).",
+    "difficulty": 3
+  }
+]

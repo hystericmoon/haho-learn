@@ -13,6 +13,39 @@ from common import *
 
 MAX_FAILS = 4
 LANG_ORDER = {"id": 0, "en": 1, "ar": 2}
+CONTENT_DIR = ROOT / "app" / "src" / "main" / "assets" / "content"
+
+
+def load_topic_kelas():
+    """Map 'subject/topic_id' and 'topic_id' -> kelas (1..6) from bundled curriculum JSON."""
+    mapping = {}
+    for path in sorted(CONTENT_DIR.glob("*/fase_*.json")):
+        data = json.loads(path.read_text(encoding="utf-8"))
+        subj = data.get("subject", "")
+        for el in data.get("elements", []):
+            for t in el.get("topics", []):
+                tid = t.get("id", "")
+                kelas = t.get("kelas")
+                if tid and isinstance(kelas, int):
+                    mapping[f"{subj}/{tid}"] = kelas
+                    mapping[tid] = kelas
+    return mapping
+
+
+def unit_priority(u, topic_kelas):
+    """Order batches so Kelas 1 + core clips finish first, then Kelas 2 -> 6."""
+    src = u.get("source", "")
+    prefix = src.split(":", 1)[0]
+    kelas = topic_kelas.get(prefix)
+    if kelas is not None:
+        return kelas - 1  # Kelas 1 -> 0, Kelas 2 -> 1, ..., Kelas 6 -> 5
+    if prefix in ("phonics", "adventure", "fixed", "number", "number-en"):
+        return 0
+    if prefix == "number-ribu":
+        return 2  # Kelas 3+
+    if prefix == "number-juta":
+        return 3  # Kelas 4+
+    return 6
 
 
 def main():
@@ -20,6 +53,7 @@ def main():
     ap.add_argument("--rebuild", action="store_true")
     args = ap.parse_args()
     st = load_gemini_state()
+    topic_kelas = load_topic_kelas()
     BATCHES.mkdir(parents=True, exist_ok=True)
 
     if args.rebuild:
@@ -42,11 +76,12 @@ def main():
         fails = st["failed"].get(k, 0)
         if fails >= MAX_FAILS:
             continue
-        groups.setdefault((u["lang"], bool(u["slow"]), fails), []).append(u)
+        prio = unit_priority(u, topic_kelas)
+        groups.setdefault((prio, u["lang"], bool(u["slow"]), fails), []).append(u)
 
     made = 0
-    order = lambda item: (item[0][2], LANG_ORDER.get(item[0][0], 9), item[0][1])
-    for (lang, slow, fails), units in sorted(groups.items(), key=order):
+    order = lambda item: (item[0][0], item[0][3], LANG_ORDER.get(item[0][1], 9), item[0][2])
+    for (prio, lang, slow, fails), units in sorted(groups.items(), key=order):
         char_cap = max(1, MAX_CHARS >> fails)
         line_cap = max(1, MAX_LINES >> fails)
         sec_cap = max(20, MAX_EST_SECS >> fails)

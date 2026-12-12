@@ -1,0 +1,362 @@
+[
+  {
+    "id": "ipas-B-05-q1",
+    "skill_id": "ipas-B-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Alat indra manusia yang berfungsi untuk melihat bentuk, warna, dan ukuran benda di sekitar kita adalah ...",
+    "audio_text": "Alat indra manusia yang berfungsi untuk melihat bentuk, warna, dan ukuran benda di sekitar kita adalah apa?",
+    "options": [
+      "Mata",
+      "Telinga",
+      "Hidung",
+      "Lidah"
+    ],
+    "answer": "Mata",
+    "hint": "Indra ini terletak di wajah bagian atas dan dilindungi oleh kelopak.",
+    "explanation": "Mata adalah indra penglihatan yang menangkap cahaya sehingga kita dapat mengenali bentuk, warna, dan jarak benda.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-05-q2",
+    "skill_id": "ipas-B-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Ketika mencium aroma masakan ibu dari dapur, alat indra yang bekerja adalah ...",
+    "audio_text": "Ketika mencium aroma masakan ibu dari dapur, alat indra yang bekerja adalah apa?",
+    "options": [
+      "Hidung",
+      "Kulit",
+      "Telinga",
+      "Lidah"
+    ],
+    "answer": "Hidung",
+    "hint": "Indra ini juga menjadi jalur keluar masuknya udara saat bernapas.",
+    "explanation": "Hidung adalah indra penciuman yang peka terhadap berbagai bau atau aroma di udara.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-05-q3",
+    "skill_id": "ipas-B-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Alat indra yang membantu kita merasakan permukaan batu yang kasar dan bulu kelinci yang halus adalah ...",
+    "audio_text": "Alat indra yang membantu kita merasakan permukaan batu yang kasar dan bulu kelinci yang halus adalah apa?",
+    "options": [
+      "Kulit",
+      "Mata",
+      "Lidah",
+      "Hidung"
+    ],
+    "answer": "Kulit",
+    "hint": "Indra ini membungkus seluruh permukaan tubuh kita.",
+    "explanation": "Kulit adalah indra peraba yang peka terhadap sentuhan, tekstur kasar atau halus, tekanan, serta suhu panas dan dingin.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-05-q4",
+    "skill_id": "ipas-B-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Saat menikmati potongan cokelat yang manis dan jeruk yang asam, kita menggunakan indra pengecap berupa ...",
+    "audio_text": "Saat menikmati potongan cokelat yang manis dan jeruk yang asam, kita menggunakan indra pengecap berupa apa?",
+    "options": [
+      "Lidah",
+      "Hidung",
+      "Telinga",
+      "Kulit"
+    ],
+    "answer": "Lidah",
+    "hint": "Alat indra ini berada di dalam rongga mulut.",
+    "explanation": "Lidah memiliki bintil pengecap yang membantu kita membedakan rasa manis, asam, asin, pahit, dan gurih.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-05-q5",
+    "skill_id": "ipas-B-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Kebiasaan membaca buku yang baik untuk menjaga kesehatan mata adalah ...",
+    "audio_text": "Kebiasaan membaca buku yang baik untuk menjaga kesehatan mata adalah yang mana?",
+    "options": [
+      "Duduk tegak di tempat yang cukup cahaya",
+      "Membaca sambil tengkurap di tempat gelap",
+      "Menatap layar terlalu dekat dalam waktu lama",
+      "Mengucek mata dengan tangan yang kotor"
+    ],
+    "answer": "Duduk tegak di tempat yang cukup cahaya",
+    "hint": "Pilih posisi tubuh dan penerangan yang membuat mata tidak cepat lelah.",
+    "explanation": "Membaca dengan posisi duduk tegak, jarak sekitar 30 cm, dan cahaya terang menjaga mata tetap sehat dan tidak cepat lelah.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-05-q6",
+    "skill_id": "ipas-B-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Alat indra yang kita gunakan untuk mendengarkan suara bel sekolah dan nasihat guru adalah ...",
+    "audio_text": "Alat indra yang kita gunakan untuk mendengarkan suara bel sekolah dan nasihat guru adalah apa?",
+    "options": [
+      "Telinga",
+      "Mata",
+      "Lidah",
+      "Kulit"
+    ],
+    "answer": "Telinga",
+    "hint": "Indra ini berada di sisi kanan dan kiri kepala.",
+    "explanation": "Telinga berfungsi sebagai indra pendengaran yang menangkap getaran bunyi di sekitar kita.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-05-q7",
+    "skill_id": "ipas-B-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan setiap pancaindra dengan rangsangan yang diterimanya!",
+    "audio_text": "Pasangkan setiap pancaindra dengan rangsangan yang diterimanya.",
+    "options": [
+      "Mata=Cahaya dan warna",
+      "Telinga=Getaran bunyi",
+      "Hidung=Bau dan aroma",
+      "Kulit=Suhu dan tekstur"
+    ],
+    "answer": "Mata=Cahaya dan warna|Telinga=Getaran bunyi|Hidung=Bau dan aroma|Kulit=Suhu dan tekstur",
+    "hint": "Cocokkan fungsi melihat, mendengar, mencium bau, dan meraba dengan indranya.",
+    "explanation": "Mata menangkap cahaya, telinga menerima getaran bunyi, hidung mengenali bau, dan kulit merasakan suhu serta tekstur.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-05-q8",
+    "skill_id": "ipas-B-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan langkah mencuci tangan yang benar untuk menjaga kebersihan indra peraba!",
+    "audio_text": "Urutkan langkah mencuci tangan yang benar untuk menjaga kebersihan indra peraba.",
+    "options": [
+      "Bilas tangan hingga busa hilang",
+      "Basahi tangan dengan air mengalir",
+      "Keringkan tangan dengan handuk bersih",
+      "Gosok telapak dan sela jari dengan sabun"
+    ],
+    "answer": "Basahi tangan dengan air mengalir,Gosok telapak dan sela jari dengan sabun,Bilas tangan hingga busa hilang,Keringkan tangan dengan handuk bersih",
+    "hint": "Mulailah dengan membasahi tangan, memakai sabun, membilas, lalu mengeringkan.",
+    "explanation": "Mencuci tangan dengan urutan air mengalir, sabun, bilas bersih, dan lap kering menjaga kulit bebas dari kuman.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-05-q9",
+    "skill_id": "ipas-B-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Bagian wajah yang berfungsi menahan aliran keringat dari dahi agar tidak langsung masuk ke mata adalah ...",
+    "audio_text": "Bagian wajah yang berfungsi menahan aliran keringat dari dahi agar tidak langsung masuk ke mata adalah apa?",
+    "options": [
+      "Alis mata",
+      "Bola mata",
+      "Bibir atas",
+      "Daun telinga"
+    ],
+    "answer": "Alis mata",
+    "hint": "Bagian ini berupa barisan rambut melengkung tepat di atas mata.",
+    "explanation": "Alis mata bertugas melindungi mata dengan menahan keringat atau tetesan air dari dahi agar tidak masuk ke mata.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-05-q10",
+    "skill_id": "ipas-B-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Rambut halus dan lendir di dalam rongga hidung memiliki fungsi penting untuk ...",
+    "audio_text": "Rambut halus dan lendir di dalam rongga hidung memiliki fungsi penting untuk apa?",
+    "options": [
+      "Menyaring debu dan kotoran dari udara yang dihirup",
+      "Mengubah suara menjadi lebih nyaring",
+      "Mengecap rasa manis dari makanan",
+      "Mengatur jumlah cahaya yang masuk ke kepala"
+    ],
+    "answer": "Menyaring debu dan kotoran dari udara yang dihirup",
+    "hint": "Pikirkan apa yang terbawa udara saat kita bernapas di jalan berdebu.",
+    "explanation": "Rambut hidung menyaring debu berukuran besar, sedangkan lendir menangkap kotoran halus sebelum udara masuk ke paru-paru.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-05-q11",
+    "skill_id": "ipas-B-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Cara yang aman untuk membersihkan telinga bagian luar adalah ...",
+    "audio_text": "Cara yang aman untuk membersihkan telinga bagian luar adalah bagaimana?",
+    "options": [
+      "Mengelap daun telinga dengan kain lembut yang bersih",
+      "Menusuk lubang telinga dengan lidi atau peniti",
+      "Memasukkan air sabun sebanyak mungkin ke liang telinga",
+      "Mengorek bagian dalam telinga sekuat tenaga"
+    ],
+    "answer": "Mengelap daun telinga dengan kain lembut yang bersih",
+    "hint": "Bagian dalam telinga sangat peka dan mudah terluka oleh benda keras.",
+    "explanation": "Membersihkan telinga cukup dengan mengelap bagian luar memakai kain lembap bersih dan tidak memasukkan benda tajam ke dalam liang telinga.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-05-q12",
+    "skill_id": "ipas-B-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Makanan atau minuman yang terlalu panas sebaiknya didinginkan dahulu sebelum diminum supaya ...",
+    "audio_text": "Makanan atau minuman yang terlalu panas sebaiknya didinginkan dahulu sebelum diminum supaya apa?",
+    "options": [
+      "Bintil pengecap pada lidah tidak rusak dan melepuh",
+      "Warna makanan tidak berubah menjadi pucat",
+      "Hidung bisa mencium bau lebih lama",
+      "Gigi menjadi lebih cepat tumbuh"
+    ],
+    "answer": "Bintil pengecap pada lidah tidak rusak dan melepuh",
+    "hint": "Permukaan lidah memiliki papila yang peka terhadap suhu.",
+    "explanation": "Suhu terlalu panas dapat melukai permukaan lidah dan menurunkan kepekaan bintil pengecap.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-05-q13",
+    "skill_id": "ipas-B-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Selain menjadi indra pendengaran, bagian dalam telinga juga berperan penting untuk menjaga ...",
+    "audio_text": "Selain menjadi indra pendengaran, bagian dalam telinga juga berperan penting untuk menjaga apa?",
+    "options": [
+      "Keseimbangan tubuh",
+      "Suhu tubuh tetap hangat",
+      "Kelembapan kulit tangan",
+      "Ketajaman penglihatan"
+    ],
+    "answer": "Keseimbangan tubuh",
+    "hint": "Tanpa fungsi ini, kita mudah pusing dan limbung saat berdiri atau berputar.",
+    "explanation": "Saluran setengah lingkaran di telinga bagian dalam berfungsi mengatur keseimbangan tubuh saat bergerak atau berdiri.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-05-q14",
+    "skill_id": "ipas-B-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Sayuran berwarna oranye seperti wortel banyak mengandung vitamin A yang sangat baik untuk kesehatan ...",
+    "audio_text": "Sayuran berwarna oranye seperti wortel banyak mengandung vitamin A yang sangat baik untuk kesehatan apa?",
+    "options": [
+      "Mata",
+      "Telinga",
+      "Kuku jari",
+      "Rambut kepala"
+    ],
+    "answer": "Mata",
+    "hint": "Vitamin A membantu penglihatan tetap jernih, terutama saat cahaya redup.",
+    "explanation": "Vitamin A pada wortel, bayam, dan pepaya membantu menjaga kesehatan retina dan ketajaman penglihatan mata.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-05-q15",
+    "skill_id": "ipas-B-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan kebiasaan merawat pancaindra dengan manfaatnya!",
+    "audio_text": "Pasangkan kebiasaan merawat pancaindra dengan manfaatnya.",
+    "options": [
+      "Menjaga jarak baca sekitar 30 cm=Mencegah mata cepat lelah dan rabun",
+      "Mengecilkan volume suara alat dengar=Melindungi gendang telinga dari kerusakan",
+      "Mandi dua kali sehari dengan sabun=Menjaga kulit bersih dan bebas gatal",
+      "Menyikat lidah perlahan saat sikat gigi=Menjaga kepekaan indra pengecap"
+    ],
+    "answer": "Menjaga jarak baca sekitar 30 cm=Mencegah mata cepat lelah dan rabun|Mengecilkan volume suara alat dengar=Melindungi gendang telinga dari kerusakan|Mandi dua kali sehari dengan sabun=Menjaga kulit bersih dan bebas gatal|Menyikat lidah perlahan saat sikat gigi=Menjaga kepekaan indra pengecap",
+    "hint": "Hubungkan setiap kebiasaan perawatan dengan bagian pancaindra yang dilindunginya.",
+    "explanation": "Setiap pancaindra memerlukan perawatan khusus agar fungsi melihat, mendengar, meraba, dan mengecap tetap optimal.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-05-q16",
+    "skill_id": "ipas-B-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan perjalanan cahaya hingga mata kita dapat melihat sebuah benda!",
+    "audio_text": "Urutkan perjalanan cahaya hingga mata kita dapat melihat sebuah benda.",
+    "options": [
+      "Cahaya pantulan masuk ke mata melalui pupil",
+      "Sumber cahaya menyinari permukaan benda",
+      "Otak menerjemahkan sinyal menjadi gambar benda",
+      "Benda memantulkan cahaya ke arah kita"
+    ],
+    "answer": "Sumber cahaya menyinari permukaan benda,Benda memantulkan cahaya ke arah kita,Cahaya pantulan masuk ke mata melalui pupil,Otak menerjemahkan sinyal menjadi gambar benda",
+    "hint": "Kita tidak dapat melihat di ruang gelap total karena proses ini dimulai dari sumber cahaya.",
+    "explanation": "Kita melihat karena cahaya dari sumbernya mengenai benda, dipantulkan masuk ke mata melalui pupil, lalu dikirim ke otak.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-05-q17",
+    "skill_id": "ipas-B-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Saat sedang flu dan hidung tersumbat, makanan yang kita makan sering terasa hambar. Hal ini terjadi karena ...",
+    "audio_text": "Saat sedang flu dan hidung tersumbat, makanan yang kita makan sering terasa hambar. Hal ini terjadi karena apa?",
+    "options": [
+      "Indra penciuman dan indra pengecap bekerja sama mengenali cita rasa",
+      "Lidah ikut membeku ketika suhu udara menjadi dingin",
+      "Telinga tidak bisa mendengar suara kunyahan makanan",
+      "Mata tidak dapat melihat warna makanan dengan jelas"
+    ],
+    "answer": "Indra penciuman dan indra pengecap bekerja sama mengenali cita rasa",
+    "hint": "Rasa enak makanan tidak hanya berasal dari lidah, tetapi juga dari aromanya.",
+    "explanation": "Cita rasa makanan terbentuk dari kerja sama lidah sebagai pengecap dan hidung sebagai pencium aroma.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-B-05-q18",
+    "skill_id": "ipas-B-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Dito sering mendengarkan musik dengan penyuara telinga pada volume maksimal setiap malam. Risiko yang paling mungkin dialami Dito adalah ...",
+    "audio_text": "Dito sering mendengarkan musik dengan penyuara telinga pada volume maksimal setiap malam. Risiko yang paling mungkin dialami Dito adalah apa?",
+    "options": [
+      "Pendengaran menurun dan telinga sering berdenging",
+      "Kulit wajah menjadi lebih cepat kering",
+      "Kemampuan membedakan rasa asin dan manis menghilang",
+      "Daya penciuman terhadap bau asap berkurang"
+    ],
+    "answer": "Pendengaran menurun dan telinga sering berdenging",
+    "hint": "Suara terlalu keras memberi tekanan berlebihan pada gendang telinga dan saraf pendengaran.",
+    "explanation": "Paparan suara bising secara terus-menerus dapat merusak sel pendengaran di telinga dalam dan menimbulkan denging.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-B-05-q19",
+    "skill_id": "ipas-B-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan bagian khusus pancaindra dengan tugas utamanya!",
+    "audio_text": "Pasangkan bagian khusus pancaindra dengan tugas utamanya.",
+    "options": [
+      "Pupil=Mengatur banyak sedikitnya cahaya masuk ke mata",
+      "Gendang telinga=Bergetar saat menerima gelombang bunyi",
+      "Papila lidah=Menampung saraf pengecap berbagai rasa",
+      "Pori-pori kulit=Mengeluarkan keringat dari dalam tubuh"
+    ],
+    "answer": "Pupil=Mengatur banyak sedikitnya cahaya masuk ke mata|Gendang telinga=Bergetar saat menerima gelombang bunyi|Papila lidah=Menampung saraf pengecap berbagai rasa|Pori-pori kulit=Mengeluarkan keringat dari dalam tubuh",
+    "hint": "Ingat kembali fungsi pupil di tengah mata dan selaput tipis di telinga.",
+    "explanation": "Pupil mengatur cahaya ke mata, gendang telinga bergetar oleh bunyi, papila mengecap rasa, dan pori-pori mengeluarkan keringat.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-B-05-q20",
+    "skill_id": "ipas-B-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan proses telinga menangkap bunyi hingga suara dikenali oleh otak!",
+    "audio_text": "Urutkan proses telinga menangkap bunyi hingga suara dikenali oleh otak.",
+    "options": [
+      "Getaran diteruskan ke rumah siput di telinga dalam",
+      "Daun telinga menangkap gelombang bunyi dari udara",
+      "Saraf mengirim sinyal bunyi menuju otak",
+      "Bunyi masuk ke liang dan menggetarkan gendang telinga"
+    ],
+    "answer": "Daun telinga menangkap gelombang bunyi dari udara,Bunyi masuk ke liang dan menggetarkan gendang telinga,Getaran diteruskan ke rumah siput di telinga dalam,Saraf mengirim sinyal bunyi menuju otak",
+    "hint": "Ikuti jalur bunyi dari bagian telinga paling luar hingga ke saraf menuju otak.",
+    "explanation": "Gelombang bunyi ditangkap daun telinga, menggetarkan gendang telinga, diteruskan ke rumah siput, lalu dikirim saraf ke otak.",
+    "difficulty": 3
+  }
+]

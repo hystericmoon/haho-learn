@@ -1,0 +1,362 @@
+[
+  {
+    "id": "ipas-B-09-q1",
+    "skill_id": "ipas-B-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Keadaan udara di suatu tempat dalam waktu singkat dan dapat cepat berubah, misalnya pagi cerah lalu siang hujan, disebut ...",
+    "audio_text": "Keadaan udara di suatu tempat dalam waktu singkat dan dapat cepat berubah, misalnya pagi cerah lalu siang hujan, disebut apa?",
+    "options": [
+      "Cuaca",
+      "Iklim",
+      "Musim",
+      "Bentang alam"
+    ],
+    "answer": "Cuaca",
+    "hint": "Kita sering melihat prakiraan keadaan ini setiap hari di televisi.",
+    "explanation": "Cuaca adalah keadaan udara di wilayah tertentu pada waktu singkat, seperti cerah, berawan, mendung, atau hujan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-09-q2",
+    "skill_id": "ipas-B-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Indonesia merupakan negara beriklim tropis yang mengalami dua musim utama dalam setahun, yaitu ...",
+    "audio_text": "Indonesia merupakan negara beriklim tropis yang mengalami dua musim utama dalam setahun, yaitu apa?",
+    "options": [
+      "Musim hujan dan musim kemarau",
+      "Musim salju dan musim semi",
+      "Musim gugur dan musim dingin",
+      "Musim panas dan musim salju"
+    ],
+    "answer": "Musim hujan dan musim kemarau",
+    "hint": "Satu musim banyak turun hujan, sedangkan musim lainnya terasa panas dan kering.",
+    "explanation": "Letak Indonesia di garis khatulistiwa membuat wilayahnya memiliki dua musim, yakni musim hujan dan musim kemarau.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-09-q3",
+    "skill_id": "ipas-B-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Penduduk yang tinggal di daerah pegunungan yang bersuhu dingin biasanya mengenakan pakaian yang ...",
+    "audio_text": "Penduduk yang tinggal di daerah pegunungan yang bersuhu dingin biasanya mengenakan pakaian yang bagaimana?",
+    "options": [
+      "Tebal dan hangat seperti jaket wol",
+      "Sangat tipis dan tanpa lengan",
+      "Terbuat dari plastik tahan air sepanjang hari",
+      "Basah agar terasa lebih sejuk"
+    ],
+    "answer": "Tebal dan hangat seperti jaket wol",
+    "hint": "Pilih pakaian yang membantu menjaga suhu tubuh tetap hangat.",
+    "explanation": "Suhu udara di pegunungan terasa dingin sehingga masyarakat mengenakan pakaian tebal untuk menjaga kehangatan tubuh.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-09-q4",
+    "skill_id": "ipas-B-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Kegiatan kerja sama warga membersihkan selokan dan jalan desa secara bersama-sama mencerminkan tradisi ...",
+    "audio_text": "Kegiatan kerja sama warga membersihkan selokan dan jalan desa secara bersama-sama mencerminkan tradisi apa?",
+    "options": [
+      "Gotong royong",
+      "Persaingan bebas",
+      "Belanja sendiri",
+      "Berlibur jauh"
+    ],
+    "answer": "Gotong royong",
+    "hint": "Tradisi ini meringankan pekerjaan berat karena dikerjakan bersama.",
+    "explanation": "Gotong royong adalah tradisi kerja sama sukarela masyarakat Indonesia untuk menyelesaikan kepentingan bersama.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-09-q5",
+    "skill_id": "ipas-B-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Di daerah pantai yang berudara panas dan angin laut cukup kencang, mata pencaharian yang paling banyak ditekuni warga adalah ...",
+    "audio_text": "Di daerah pantai yang berudara panas dan angin laut cukup kencang, mata pencaharian yang paling banyak ditekuni warga adalah apa?",
+    "options": [
+      "Nelayan penangkap ikan",
+      "Pemanjat pinus hutan",
+      "Penambang batu bara gunung",
+      "Petani apel dataran tinggi"
+    ],
+    "answer": "Nelayan penangkap ikan",
+    "hint": "Pekerjaan ini memanfaatkan hasil laut setiap hari.",
+    "explanation": "Wilayah pesisir berbatasan langsung dengan laut sehingga banyak penduduk bekerja sebagai nelayan dan pengolah hasil laut.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-09-q6",
+    "skill_id": "ipas-B-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Sikap kita ketika melihat pertunjukan tarian tradisional dari daerah lain di sekolah adalah ...",
+    "audio_text": "Sikap kita ketika melihat pertunjukan tarian tradisional dari daerah lain di sekolah adalah bagaimana?",
+    "options": [
+      "Menghargai dan menonton dengan tertib",
+      "Mengejek gerak tarian yang berbeda",
+      "Meninggalkan ruangan sambil berteriak",
+      "Melarang teman menampilkan budaya daerahnya"
+    ],
+    "answer": "Menghargai dan menonton dengan tertib",
+    "hint": "Keberagaman budaya daerah adalah kekayaan bangsa Indonesia.",
+    "explanation": "Menghormati dan mengapresiasi budaya daerah lain mempererat persatuan dalam keberagaman Indonesia.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-09-q7",
+    "skill_id": "ipas-B-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "match",
+    "prompt": "Pasangkan keadaan cuaca dengan perlengkapan yang paling sesuai dibawa!",
+    "audio_text": "Pasangkan keadaan cuaca dengan perlengkapan yang paling sesuai dibawa.",
+    "options": [
+      "Hujan deras=Payung atau jas hujan",
+      "Cerah terik=Topi dan botol air minum",
+      "Berangin dingin=Jaket atau sweter hangat",
+      "Cerah berawan=Sepatu nyaman untuk berjalan"
+    ],
+    "answer": "Hujan deras=Payung atau jas hujan|Cerah terik=Topi dan botol air minum|Berangin dingin=Jaket atau sweter hangat|Cerah berawan=Sepatu nyaman untuk berjalan",
+    "hint": "Sesuaikan perlengkapan dengan kondisi hujan, terik, dingin, atau sejuk.",
+    "explanation": "Menyesuaikan pakaian dan perlengkapan dengan kondisi cuaca menjaga kesehatan dan kenyamanan saat beraktivitas.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-09-q8",
+    "skill_id": "ipas-B-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "order",
+    "prompt": "Urutkan persiapan sebelum berangkat ke sekolah ketika langit terlihat mendung gelap!",
+    "audio_text": "Urutkan persiapan sebelum berangkat ke sekolah ketika langit terlihat mendung gelap.",
+    "options": [
+      "Membungkus buku di dalam tas dengan pelindung air",
+      "Melihat langit gelap dari jendela sebelum keluar rumah",
+      "Mengenakan jas hujan atau membawa payung saat berangkat",
+      "Berpamitan kepada orang tua dengan tenang"
+    ],
+    "answer": "Melihat langit gelap dari jendela sebelum keluar rumah,Membungkus buku di dalam tas dengan pelindung air,Mengenakan jas hujan atau membawa payung saat berangkat,Berpamitan kepada orang tua dengan tenang",
+    "hint": "Amati cuaca dulu, amankan isi tas, siapkan pelindung hujan, lalu berpamitan.",
+    "explanation": "Mengamati tanda mendung dan menyiapkan pelindung tas serta payung mencegah buku basah saat hujan turun di jalan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-09-q9",
+    "skill_id": "ipas-B-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Banyak rumah adat di kawasan rawa dan tepi sungai di Kalimantan dibangun berbentuk rumah panggung dengan tujuan ...",
+    "audio_text": "Banyak rumah adat di kawasan rawa dan tepi sungai di Kalimantan dibangun berbentuk rumah panggung dengan tujuan apa?",
+    "options": [
+      "Menghindari genangan air pasang dan binatang melata",
+      "Mempermudah menanam padi di ruang tamu",
+      "Menampung salju di bawah lantai rumah",
+      "Membuat atap rumah menjadi lebih rendah"
+    ],
+    "answer": "Menghindari genangan air pasang dan binatang melata",
+    "hint": "Tiang tinggi mengangkat lantai rumah dari permukaan air atau tanah lembap.",
+    "explanation": "Rumah panggung merupakan bentuk adaptasi arsitektur tradisional terhadap kondisi sungai pasang surut, rawa, dan satwa liar.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-09-q10",
+    "skill_id": "ipas-B-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Para petani garam di pesisir pantai sangat membutuhkan cuaca cerah dan panas terik karena panas matahari membantu ...",
+    "audio_text": "Para petani garam di pesisir pantai sangat membutuhkan cuaca cerah dan panas terik karena panas matahari membantu apa?",
+    "options": [
+      "Menguapkan air laut hingga tertinggal kristal garam",
+      "Membekukan air tambak menjadi balok es",
+      "Menghilangkan rasa asin pada air laut",
+      "Menarik ikan besar masuk ke petak tambak"
+    ],
+    "answer": "Menguapkan air laut hingga tertinggal kristal garam",
+    "hint": "Ketika air laut menguap, kandungan garamnya mengkristal di dasar tambak.",
+    "explanation": "Produksi garam tradisional mengandalkan panas matahari saat musim kemarau untuk menguapkan air laut di tambak.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-09-q11",
+    "skill_id": "ipas-B-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Awan berwarna abu-abu gelap yang menggumpal tebal disertai angin dingin biasanya menjadi pertanda akan turun ...",
+    "audio_text": "Awan berwarna abu-abu gelap yang menggumpal tebal disertai angin dingin biasanya menjadi pertanda akan turun apa?",
+    "options": [
+      "Hujan",
+      "Kabut debu",
+      "Embunan pagi",
+      "Gelombang panas"
+    ],
+    "answer": "Hujan",
+    "hint": "Awan gelap mengandung banyak titik air yang siap jatuh ke bumi.",
+    "explanation": "Awan mendung yang tebal dan gelap menandakan uap air sudah sangat padat dan akan segera turun sebagai hujan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-09-q12",
+    "skill_id": "ipas-B-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Petani di daerah perbukitan membuat lahan pertanian bertingkat-tingkat yang disebut terasering untuk ...",
+    "audio_text": "Petani di daerah perbukitan membuat lahan pertanian bertingkat-tingkat yang disebut terasering untuk apa?",
+    "options": [
+      "Mencegah tanah longsor dan menahan aliran air hujan",
+      "Mempermudah mobil balap melaju di sawah",
+      "Mengeringkan tanah sawah menjadi padang pasir",
+      "Membuat sungai mengalir naik ke puncak bukit"
+    ],
+    "answer": "Mencegah tanah longsor dan menahan aliran air hujan",
+    "hint": "Lahan miring akan mudah terkikis air hujan jika tidak dibuat bertingkat.",
+    "explanation": "Terasering atau sengkedan memperlambat aliran air di lereng miring sehingga mencegah erosi, longsor, dan menjaga air irigasi.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-09-q13",
+    "skill_id": "ipas-B-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Tradisi Sasi yang dijalankan masyarakat Maluku dan Papua melarang pengambilan hasil laut atau hutan selama waktu tertentu agar ...",
+    "audio_text": "Tradisi Sasi yang dijalankan masyarakat Maluku dan Papua melarang pengambilan hasil laut atau hutan selama waktu tertentu agar apa?",
+    "options": [
+      "Sumber daya alam sempat pulih dan terus lestari",
+      "Nelayan lupa cara mendayung perahu",
+      "Semua ikan pergi menjauh dari pulau",
+      "Pasar tradisional tutup sepanjang tahun"
+    ],
+    "answer": "Sumber daya alam sempat pulih dan terus lestari",
+    "hint": "Jika ikan atau teripang diberi waktu berkembang biak, panen berikutnya akan melimpah.",
+    "explanation": "Sasi adalah kearifan lokal yang memberi waktu jeda panen agar populasi ikan, kerang, dan hasil hutan pulih kembali.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-09-q14",
+    "skill_id": "ipas-B-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Cara sederhana yang dapat dilakukan siswa kelas 3 untuk ikut melestarikan budaya daerah adalah ...",
+    "audio_text": "Cara sederhana yang dapat dilakukan siswa kelas tiga untuk ikut melestarikan budaya daerah adalah yang mana?",
+    "options": [
+      "Mempelajari lagu daerah, tarian, atau permainan tradisional",
+      "Menganggap permainan tradisional sudah ketinggalan zaman",
+      "Hanya memakai bahasa asing saat berbicara dengan teman",
+      "Menyimpan alat musik tradisional di gudang tanpa dirawat"
+    ],
+    "answer": "Mempelajari lagu daerah, tarian, atau permainan tradisional",
+    "hint": "Pilih aktivitas nyata yang membuat budaya daerah tetap hidup di kalangan anak-anak.",
+    "explanation": "Mengenal, mempelajari, dan mempraktikkan lagu, tarian, atau permainan tradisional membantu menjaga warisan budaya agar tidak punah.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-09-q15",
+    "skill_id": "ipas-B-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "match",
+    "prompt": "Pasangkan bentang alam dengan cara penduduk menyesuaikan kehidupannya!",
+    "audio_text": "Pasangkan bentang alam dengan cara penduduk menyesuaikan kehidupannya.",
+    "options": [
+      "Pegunungan dingin=Memakai pakaian tebal dan menanam sayuran",
+      "Pantai berangin=Membuat perahu nelayan dan tambak garam",
+      "Tepi sungai pasang=Membangun rumah panggung bertiang tinggi",
+      "Dataran rendah subur=Mengolah sawah padi dan berdagang di pasar"
+    ],
+    "answer": "Pegunungan dingin=Memakai pakaian tebal dan menanam sayuran|Pantai berangin=Membuat perahu nelayan dan tambak garam|Tepi sungai pasang=Membangun rumah panggung bertiang tinggi|Dataran rendah subur=Mengolah sawah padi dan berdagang di pasar",
+    "hint": "Cocokkan kondisi alam dengan pekerjaan dan tempat tinggal penduduknya.",
+    "explanation": "Bentang alam memengaruhi cara masyarakat berpakaian, membangun rumah, dan memilih mata pencaharian.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-09-q16",
+    "skill_id": "ipas-B-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "order",
+    "prompt": "Urutkan proses terjadinya hujan secara alami!",
+    "audio_text": "Urutkan proses terjadinya hujan secara alami.",
+    "options": [
+      "Uap air naik ke langit lalu mendingin membentuk awan",
+      "Air laut dan sungai menguap karena panas matahari",
+      "Butiran air dalam awan jatuh ke bumi sebagai hujan",
+      "Awan berkumpul menjadi makin tebal dan berat"
+    ],
+    "answer": "Air laut dan sungai menguap karena panas matahari,Uap air naik ke langit lalu mendingin membentuk awan,Awan berkumpul menjadi makin tebal dan berat,Butiran air dalam awan jatuh ke bumi sebagai hujan",
+    "hint": "Mulailah dari penguapan air oleh matahari hingga titik air turun ke bumi.",
+    "explanation": "Panas matahari menguapkan air, uap mendingin menjadi awan, awan makin berat, lalu turun hujan ke permukaan bumi.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-09-q17",
+    "skill_id": "ipas-B-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Ketika musim kemarau berlangsung sangat panjang dan hujan tidak turun berbulan-bulan, akibat yang sering dirasakan petani sawah tadah hujan adalah ...",
+    "audio_text": "Ketika musim kemarau berlangsung sangat panjang dan hujan tidak turun berbulan-bulan, akibat yang sering dirasakan petani sawah tadah hujan adalah apa?",
+    "options": [
+      "Tanah sawah mengering dan tanaman padi terancam gagal panen",
+      "Sawah terendam banjir bandang setinggi atap rumah",
+      "Tanaman padi tumbuh jauh lebih cepat tanpa air",
+      "Ikan laut berenang masuk ke petak sawah di gunung"
+    ],
+    "answer": "Tanah sawah mengering dan tanaman padi terancam gagal panen",
+    "hint": "Sawah tadah hujan mengandalkan pasokan air hujan untuk mengairi tanaman.",
+    "explanation": "Kekeringan panjang membuat pasokan air berkurang drastis sehingga tanaman padi layu dan hasil panen menurun.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-B-09-q18",
+    "skill_id": "ipas-B-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Di sebuah desa terdapat warga dari beragam suku yang bersama-sama membangun jembatan bambu setelah rusak diterjang banjir. Nilai utama dari tradisi tersebut adalah ...",
+    "audio_text": "Di sebuah desa terdapat warga dari beragam suku yang bersama-sama membangun jembatan bambu setelah rusak diterjang banjir. Nilai utama dari tradisi tersebut adalah apa?",
+    "options": [
+      "Persatuan dan kepedulian sosial mengatasi kesulitan bersama",
+      "Keinginan bersaing menunjukkan siapa yang paling kaya",
+      "Kebiasaan menunda pekerjaan hingga datang bantuan kota",
+      "Upaya memisahkan tempat tinggal berdasarkan asal suku"
+    ],
+    "answer": "Persatuan dan kepedulian sosial mengatasi kesulitan bersama",
+    "hint": "Warga saling membantu tanpa membedakan asal suku demi fasilitas desa.",
+    "explanation": "Gotong royong lintas suku menumbuhkan solidaritas, mempercepat pemulihan fasilitas umum, dan memperkuat kerukunan.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-B-09-q19",
+    "skill_id": "ipas-B-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "match",
+    "prompt": "Pasangkan tradisi daerah di Indonesia dengan nilai kebaikannya!",
+    "audio_text": "Pasangkan tradisi daerah di Indonesia dengan nilai kebaikannya.",
+    "options": [
+      "Subak di Bali=Pembagian air irigasi sawah secara adil",
+      "Sasi di Maluku=Menjaga kelestarian hasil laut dan hutan",
+      "Sambatan di Jawa=Bergotong royong membangun rumah tetangga",
+      "Mapalus di Sulawesi Utara=Saling membantu mengolah lahan pertanian"
+    ],
+    "answer": "Subak di Bali=Pembagian air irigasi sawah secara adil|Sasi di Maluku=Menjaga kelestarian hasil laut dan hutan|Sambatan di Jawa=Bergotong royong membangun rumah tetangga|Mapalus di Sulawesi Utara=Saling membantu mengolah lahan pertanian",
+    "hint": "Setiap daerah memiliki nama tradisi gotong royong atau pelestarian alamnya sendiri.",
+    "explanation": "Beragam tradisi daerah seperti Subak, Sasi, Sambatan, dan Mapalus mengajarkan keadilan, kelestarian alam, dan kerja sama.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-B-09-q20",
+    "skill_id": "ipas-B-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "order",
+    "prompt": "Urutkan langkah nyata yang bisa dilakukan sekolah untuk mengenalkan dan melestarikan budaya daerah kepada siswa!",
+    "audio_text": "Urutkan langkah nyata yang bisa dilakukan sekolah untuk mengenalkan dan melestarikan budaya daerah kepada siswa.",
+    "options": [
+      "Menampilkan karya dan tarian daerah dalam pentas seni sekolah",
+      "Mengundang narasumber atau pelatih seni daerah setempat",
+      "Mengajak siswa berlatih lagu dan permainan tradisional bersama",
+      "Mendokumentasikan kegiatan agar siswa terus mengingatnya"
+    ],
+    "answer": "Mengundang narasumber atau pelatih seni daerah setempat,Mengajak siswa berlatih lagu dan permainan tradisional bersama,Menampilkan karya dan tarian daerah dalam pentas seni sekolah,Mendokumentasikan kegiatan agar siswa terus mengingatnya",
+    "hint": "Mulailah dari belajar kepada ahlinya, berlatih, tampil di pentas, lalu mendokumentasikannya.",
+    "explanation": "Pelestarian budaya di sekolah berjalan efektif lewat belajar bersama pelatih, berlatih rutin, pentas seni, dan dokumentasi.",
+    "difficulty": 3
+  }
+]

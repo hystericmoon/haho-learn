@@ -3,7 +3,7 @@
   "fase": "A",
   "source": {
     "cp": "046/H/KR/2025",
-    "book": "Sains Dini Kelas I (Pengayaan SD Swasta/Islam, fondasi IPAS BSKAP 046/H/KR/2025)"
+    "book": "Sains Dini Kelas I & II (Pengayaan SD Swasta/Islam, fondasi IPAS BSKAP 046/H/KR/2025)"
   },
   "elements": [
     {
@@ -38,6 +38,34 @@
             }
           ],
           "items_file": "items/ipas-A-02.json"
+        },
+        {
+          "id": "ipas-A-05",
+          "title": "Pertumbuhan dan Kesehatan Tubuh",
+          "kelas": 2,
+          "order": 5,
+          "skills": [
+            {
+              "id": "ipas-A-05-s1",
+              "desc": "Mengenal ciri pertumbuhan tubuh sejak bayi hingga anak-anak serta kebiasaan hidup sehat dan istirahat",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-A-05.json"
+        },
+        {
+          "id": "ipas-A-06",
+          "title": "Makanan Bergizi dan Kebersihan Lingkungan",
+          "kelas": 2,
+          "order": 6,
+          "skills": [
+            {
+              "id": "ipas-A-06-s1",
+              "desc": "Mengelompokkan makanan bergizi seimbang serta menjaga kebersihan makanan, rumah, dan sekolah",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-A-06.json"
         }
       ]
     },
@@ -73,6 +101,62 @@
             }
           ],
           "items_file": "items/ipas-A-04.json"
+        },
+        {
+          "id": "ipas-A-07",
+          "title": "Bagian Tumbuhan dan Hewan di Sekitar",
+          "kelas": 2,
+          "order": 7,
+          "skills": [
+            {
+              "id": "ipas-A-07-s1",
+              "desc": "Mengenal bagian utama tumbuhan dan hewan serta kegunaan dan cara merawatnya",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-A-07.json"
+        },
+        {
+          "id": "ipas-A-08",
+          "title": "Wujud Benda: Padat, Cair, dan Gas",
+          "kelas": 2,
+          "order": 8,
+          "skills": [
+            {
+              "id": "ipas-A-08-s1",
+              "desc": "Membedakan sifat benda padat, cair, dan gas serta perubahan wujud sederhana di sekitar",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-A-08.json"
+        },
+        {
+          "id": "ipas-A-09",
+          "title": "Sumber Energi Panas, Cahaya, dan Bunyi",
+          "kelas": 2,
+          "order": 9,
+          "skills": [
+            {
+              "id": "ipas-A-09-s1",
+              "desc": "Mengenal sumber energi panas, cahaya, dan bunyi dalam kehidupan sehari-hari serta cara menghematnya",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-A-09.json"
+        },
+        {
+          "id": "ipas-A-10",
+          "title": "Musim, Benda Langit, dan Menjaga Alam",
+          "kelas": 2,
+          "order": 10,
+          "skills": [
+            {
+              "id": "ipas-A-10-s1",
+              "desc": "Mengenal musim hujan dan kemarau, kenampakan bulan dan matahari, serta cara menjaga kelestarian alam",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-A-10.json"
         }
       ]
     }

@@ -1,0 +1,356 @@
+[
+  {
+    "id": "ipas-A-06-q1",
+    "skill_id": "ipas-A-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Makanan pokok seperti nasi, jagung, dan ubi berguna bagi tubuh sebagai sumber ...",
+    "audio_text": "Makanan pokok seperti nasi, jagung, dan ubi berguna bagi tubuh sebagai sumber apa? Pilih: Tenaga untuk beraktivitas, Pewarna kulit, Rasa haus, atau Debu ruangan.",
+    "options": [
+      "Tenaga untuk beraktivitas",
+      "Pewarna kulit",
+      "Rasa haus",
+      "Debu ruangan"
+    ],
+    "answer": "Tenaga untuk beraktivitas",
+    "hint": "Tanpa makan makanan pokok, badan terasa lemas saat bermain.",
+    "explanation": "Nasi, jagung, dan ubi mengandung karbohidrat sebagai sumber tenaga utama bagi tubuh.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-06-q2",
+    "skill_id": "ipas-A-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Kelompok lauk-pauk yang membantu pertumbuhan otot dan tubuh anak adalah ...",
+    "audio_text": "Kelompok lauk-pauk yang membantu pertumbuhan otot dan tubuh anak adalah apa? Pilih: Ikan telur tempe dan tahu, Permen karet dan es lilin, Kerupuk dan saus pedas, atau Gula pasir dan garam.",
+    "options": [
+      "Ikan telur tempe dan tahu",
+      "Permen karet dan es lilin",
+      "Kerupuk dan saus pedas",
+      "Gula pasir dan garam"
+    ],
+    "answer": "Ikan telur tempe dan tahu",
+    "hint": "Lauk-pauk ini kaya akan protein untuk membangun tubuh.",
+    "explanation": "Ikan, telur, tempe, dan tahu adalah lauk kaya protein yang mendukung pertumbuhan tubuh.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-06-q3",
+    "skill_id": "ipas-A-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Wortel, bayam, jeruk, dan pepaya banyak mengandung vitamin yang berguna untuk ...",
+    "audio_text": "Wortel, bayam, jeruk, dan pepaya banyak mengandung vitamin yang berguna untuk apa? Pilih: Menjaga daya tahan tubuh agar tidak mudah sakit, Membuat baju cepat kering, Mengurangi rasa kantuk saat malam, atau Mengganti fungsi air minum.",
+    "options": [
+      "Menjaga daya tahan tubuh agar tidak mudah sakit",
+      "Membuat baju cepat kering",
+      "Mengurangi rasa kantuk saat malam",
+      "Mengganti fungsi air minum"
+    ],
+    "answer": "Menjaga daya tahan tubuh agar tidak mudah sakit",
+    "hint": "Sayur dan buah berperan sebagai zat pengatur dan pelindung tubuh.",
+    "explanation": "Sayur dan buah mengandung vitamin dan serat yang menjaga tubuh tetap sehat dan kuat.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-06-q4",
+    "skill_id": "ipas-A-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Sebelum mengupas dan memakan buah mangga atau apel, sebaiknya buah tersebut ...",
+    "audio_text": "Sebelum mengupas dan memakan buah mangga atau apel, sebaiknya buah tersebut diapakan? Pilih: Dicuci bersih dengan air mengalir, Diletakkan di lantai kelas, Dibiarkan terkena asap kendaraan, atau Langsung digigit saat masih kotor.",
+    "options": [
+      "Dicuci bersih dengan air mengalir",
+      "Diletakkan di lantai kelas",
+      "Dibiarkan terkena asap kendaraan",
+      "Langsung digigit saat masih kotor"
+    ],
+    "answer": "Dicuci bersih dengan air mengalir",
+    "hint": "Air bersih membantu menghilangkan debu dan kotoran di kulit buah.",
+    "explanation": "Mencuci buah dengan air mengalir membersihkan kotoran dan kuman yang menempel.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-06-q5",
+    "skill_id": "ipas-A-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Lauk di meja makan di rumah sebaiknya ditutup dengan tudung saji agar tidak dihinggapi ...",
+    "audio_text": "Lauk di meja makan di rumah sebaiknya ditutup dengan tudung saji agar tidak dihinggapi apa? Pilih: Lalat pembawa kuman, Kupu-kupu taman, Ikan hias, atau Burung pipit.",
+    "options": [
+      "Lalat pembawa kuman",
+      "Kupu-kupu taman",
+      "Ikan hias",
+      "Burung pipit"
+    ],
+    "answer": "Lalat pembawa kuman",
+    "hint": "Serangga kecil ini sering hinggap di tempat kotor lalu terbang ke makanan.",
+    "explanation": "Menutup makanan melindungi hidangan dari debu dan lalat yang dapat membawa kuman penyakit.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-06-q6",
+    "skill_id": "ipas-A-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Setelah selesai makan bekal di sekolah, bungkus makanan sebaiknya kamu buang ke ...",
+    "audio_text": "Setelah selesai makan bekal di sekolah, bungkus makanan sebaiknya kamu buang ke mana? Pilih: Tempat sampah yang tertutup, Laci meja belajar, Halaman depan kelas, atau Selokan air sekolah.",
+    "options": [
+      "Tempat sampah yang tertutup",
+      "Laci meja belajar",
+      "Halaman depan kelas",
+      "Selokan air sekolah"
+    ],
+    "answer": "Tempat sampah yang tertutup",
+    "hint": "Menjaga ruang kelas tetap bersih dan bebas bau.",
+    "explanation": "Membuang sampah ke tempat sampah membuat lingkungan sekolah bersih, rapi, dan nyaman.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-06-q7",
+    "skill_id": "ipas-A-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Bekerja sama membersihkan ruang kelas bersama teman piket membuat kelas menjadi ...",
+    "audio_text": "Bekerja sama membersihkan ruang kelas bersama teman piket membuat kelas menjadi bagaimana? Pilih: Bersih rapi dan nyaman untuk belajar, Gelap dan penuh debu, Sempit dan panas, atau Bau dan berantakan.",
+    "options": [
+      "Bersih rapi dan nyaman untuk belajar",
+      "Gelap dan penuh debu",
+      "Sempit dan panas",
+      "Bau dan berantakan"
+    ],
+    "answer": "Bersih rapi dan nyaman untuk belajar",
+    "hint": "Pekerjaan berat terasa lebih ringan jika dikerjakan bersama-sama.",
+    "explanation": "Kerja sama dalam piket kelas menjaga kelas tetap bersih dan sehat bagi semua murid.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-06-q8",
+    "skill_id": "ipas-A-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Ciri jajanan sehat yang aman dibeli di kantin sekolah adalah ...",
+    "audio_text": "Ciri jajanan sehat yang aman dibeli di kantin sekolah adalah apa? Pilih: Disimpan di wadah bersih dan tertutup, Warnanya mencolok dan berbau menyengat, Dikerumuni lalat di pinggir jalan, atau Dijual tanpa penutup di tempat berdebu.",
+    "options": [
+      "Disimpan di wadah bersih dan tertutup",
+      "Warnanya mencolok dan berbau menyengat",
+      "Dikerumuni lalat di pinggir jalan",
+      "Dijual tanpa penutup di tempat berdebu"
+    ],
+    "answer": "Disimpan di wadah bersih dan tertutup",
+    "hint": "Pilih makanan yang terlindung dari debu dan serangga.",
+    "explanation": "Jajanan yang tertutup rapat di wadah bersih terhindar dari debu dan kuman.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-06-q9",
+    "skill_id": "ipas-A-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Dalam satu piring makan bergizi seimbang, selain nasi dan lauk tempe goreng, sebaiknya kita menambahkan ...",
+    "audio_text": "Dalam satu piring makan bergizi seimbang, selain nasi dan lauk tempe goreng, sebaiknya kita menambahkan apa? Pilih: Sayur bayam dan buah pisang, Kerupuk cokelat dan sirup, Mi instan dan permen manis, atau Es krim dan kue kering.",
+    "options": [
+      "Sayur bayam dan buah pisang",
+      "Kerupuk cokelat dan sirup",
+      "Mi instan dan permen manis",
+      "Es krim dan kue kering"
+    ],
+    "answer": "Sayur bayam dan buah pisang",
+    "hint": "Lengkapilah piringmu dengan sumber vitamin dan serat.",
+    "explanation": "Makanan bergizi seimbang memadukan makanan pokok, lauk-pauk, sayuran, dan buah-buahan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-06-q10",
+    "skill_id": "ipas-A-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Mengapa genangan air di kaleng bekas halaman rumah harus segera dikuras atau dikubur?",
+    "audio_text": "Mengapa genangan air di kaleng bekas halaman rumah harus segera dikuras atau dikubur? Pilih: Agar tidak menjadi sarang nyamuk pembawa penyakit, Supaya halaman berubah menjadi kolam renang, Agar kucing bisa minum setiap sore, atau Supaya tanah menjadi sangat kering.",
+    "options": [
+      "Agar tidak menjadi sarang nyamuk pembawa penyakit",
+      "Supaya halaman berubah menjadi kolam renang",
+      "Agar kucing bisa minum setiap sore",
+      "Supaya tanah menjadi sangat kering"
+    ],
+    "answer": "Agar tidak menjadi sarang nyamuk pembawa penyakit",
+    "hint": "Nyamuk bertelur di air yang tergenang diam.",
+    "explanation": "Menguras dan menutup tempat penampungan air mencegah nyamuk berkembang biak dan menurunkan risiko demam berdarah.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-06-q11",
+    "skill_id": "ipas-A-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Manfaat membuka jendela kamar dan ruang kelas pada pagi hari adalah ...",
+    "audio_text": "Manfaat membuka jendela kamar dan ruang kelas pada pagi hari adalah apa? Pilih: Udara segar dan cahaya matahari masuk ke ruangan, Debu jalanan makin menumpuk di meja, Suhu ruangan menjadi sangat gelap, atau Nyamuk makin senang bersembunyi.",
+    "options": [
+      "Udara segar dan cahaya matahari masuk ke ruangan",
+      "Debu jalanan makin menumpuk di meja",
+      "Suhu ruangan menjadi sangat gelap",
+      "Nyamuk makin senang bersembunyi"
+    ],
+    "answer": "Udara segar dan cahaya matahari masuk ke ruangan",
+    "hint": "Ruangan yang tidak lembap terasa lebih sehat untuk bernapas.",
+    "explanation": "Pertukaran udara dan cahaya matahari pagi membuat ruangan tidak pengap dan lebih sehat.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-06-q12",
+    "skill_id": "ipas-A-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Jika memakan jajanan manis dan cokelat terlalu banyak setiap hari tanpa sikat gigi, akibat yang paling cepat muncul adalah ...",
+    "audio_text": "Jika memakan jajanan manis dan cokelat terlalu banyak setiap hari tanpa sikat gigi, akibat yang paling cepat muncul adalah apa? Pilih: Gigi mudah berlubang dan terasa ngilu, Rambut tumbuh sangat panjang, Kaki menjadi lebih kuat berlari, atau Kulit tangan berubah halus.",
+    "options": [
+      "Gigi mudah berlubang dan terasa ngilu",
+      "Rambut tumbuh sangat panjang",
+      "Kaki menjadi lebih kuat berlari",
+      "Kulit tangan berubah halus"
+    ],
+    "answer": "Gigi mudah berlubang dan terasa ngilu",
+    "hint": "Sisa gula di gigi disukai kuman penyebab sakit gigi.",
+    "explanation": "Sisa makanan manis yang menempel di gigi dapat merusak lapisan gigi dan membuatnya berlubang.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-06-q13",
+    "skill_id": "ipas-A-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "match",
+    "prompt": "Pasangkan jenis makanan dengan perannya bagi tubuh!",
+    "audio_text": "Pasangkan jenis makanan dengan perannya bagi tubuh: Nasi dan roti, Telur dan ikan, serta Sayur kangkung dan jeruk.",
+    "options": [
+      "Nasi dan roti=Memberi tenaga untuk bergerak",
+      "Telur dan ikan=Membantu pertumbuhan tubuh",
+      "Sayur kangkung dan jeruk=Menjaga kesehatan dan daya tahan"
+    ],
+    "answer": "Nasi dan roti=Memberi tenaga untuk bergerak|Telur dan ikan=Membantu pertumbuhan tubuh|Sayur kangkung dan jeruk=Menjaga kesehatan dan daya tahan",
+    "hint": "Bedakan sumber tenaga, zat pembangun, dan sumber vitamin.",
+    "explanation": "Tubuh membutuhkan karbohidrat, protein, dan vitamin secara seimbang setiap hari.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-06-q14",
+    "skill_id": "ipas-A-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "match",
+    "prompt": "Pasangkan jenis sampah dengan tempat pemilahan yang tepat!",
+    "audio_text": "Pasangkan jenis sampah dengan tempat pemilahan yang tepat: Daun kering dan kulit pisang, Botol plastik bekas minum, dan Kardus bekas kue.",
+    "options": [
+      "Daun kering dan kulit pisang=Sampah organik untuk kompos",
+      "Botol plastik bekas minum=Sampah plastik untuk daur ulang",
+      "Kardus bekas kue=Sampah kertas yang dapat dilipat"
+    ],
+    "answer": "Daun kering dan kulit pisang=Sampah organik untuk kompos|Botol plastik bekas minum=Sampah plastik untuk daur ulang|Kardus bekas kue=Sampah kertas yang dapat dilipat",
+    "hint": "Sampah sisa tumbuhan mudah membusuk menjadi pupuk kompos.",
+    "explanation": "Memilah sampah organik, plastik, dan kertas memudahkan pengolahan sampah di lingkungan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-06-q15",
+    "skill_id": "ipas-A-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "order",
+    "prompt": "Urutkan langkah menyiapkan buah jeruk yang bersih untuk dimakan!",
+    "audio_text": "Urutkan langkah menyiapkan buah jeruk yang bersih untuk dimakan: Kupas kulit jeruk hingga bersih, Cuci tangan dan kulit buah jeruk, Buang kulit jeruk ke tempat sampah.",
+    "options": [
+      "Kupas kulit jeruk hingga bersih",
+      "Cuci tangan dan kulit buah jeruk",
+      "Buang kulit jeruk ke tempat sampah"
+    ],
+    "answer": "Cuci tangan dan kulit buah jeruk,Kupas kulit jeruk hingga bersih,Buang kulit jeruk ke tempat sampah",
+    "hint": "Bersihkan tangan dan buah lebih dahulu sebelum mengupasnya.",
+    "explanation": "Mencuci tangan dan buah sebelum makan menjaga kebersihan makanan dan lingkungan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-06-q16",
+    "skill_id": "ipas-A-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "order",
+    "prompt": "Urutkan kegiatan membersihkan ruang kelas saat piket berlangsung!",
+    "audio_text": "Urutkan kegiatan membersihkan ruang kelas saat piket berlangsung: Mengepel lantai hingga kering bersih, Mengangkat kursi ke atas meja, Menyapu debu dan sampah dari lantai.",
+    "options": [
+      "Mengepel lantai hingga kering bersih",
+      "Mengangkat kursi ke atas meja",
+      "Menyapu debu dan sampah dari lantai"
+    ],
+    "answer": "Mengangkat kursi ke atas meja,Menyapu debu dan sampah dari lantai,Mengepel lantai hingga kering bersih",
+    "hint": "Rapikan kursi dahulu agar lantai mudah disapu lalu dipel.",
+    "explanation": "Mengangkat kursi, menyapu debu, dan mengepel lantai membuat kelas bersih secara menyeluruh.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-06-q17",
+    "skill_id": "ipas-A-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Lani melihat selokan depan rumah tersumbat oleh sampah plastik saat hujan mulai turun. Masalah yang bisa terjadi jika sampah dibiarkan adalah ...",
+    "audio_text": "Lani melihat selokan depan rumah tersumbat oleh sampah plastik saat hujan mulai turun. Masalah yang bisa terjadi jika sampah dibiarkan adalah apa? Pilih: Air meluap menggenangi jalan dan menimbulkan bau, Air selokan berubah menjadi air minum bersih, Tanah di halaman menjadi semakin subur, atau Sampah plastik hilang sendiri dalam satu menit.",
+    "options": [
+      "Air meluap menggenangi jalan dan menimbulkan bau",
+      "Air selokan berubah menjadi air minum bersih",
+      "Tanah di halaman menjadi semakin subur",
+      "Sampah plastik hilang sendiri dalam satu menit"
+    ],
+    "answer": "Air meluap menggenangi jalan dan menimbulkan bau",
+    "hint": "Plastik tidak mudah hancur dan menyumbat aliran air hujan.",
+    "explanation": "Sampah plastik yang menyumbat selokan menghambat aliran air dan menyebabkan banjir kecil serta bau tidak sedap.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-A-06-q18",
+    "skill_id": "ipas-A-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Budi membawa bekal nasi, ayam goreng, dan sedikit sambal, tetapi tidak ada sayur atau buah. Agar bekal Budi lebih seimbang gizinya, ibu sebaiknya menambahkan ...",
+    "audio_text": "Budi membawa bekal nasi, ayam goreng, dan sedikit sambal, tetapi tidak ada sayur atau buah. Agar bekal Budi lebih seimbang gizinya, ibu sebaiknya menambahkan apa? Pilih: Tumis wortel dan potongan buah pepaya, Kerupuk bawang dan permen stroberi, Roti cokelat dan sirup melon, atau Kentang goreng dan saus tomat.",
+    "options": [
+      "Tumis wortel dan potongan buah pepaya",
+      "Kerupuk bawang dan permen stroberi",
+      "Roti cokelat dan sirup melon",
+      "Kentang goreng dan saus tomat"
+    ],
+    "answer": "Tumis wortel dan potongan buah pepaya",
+    "hint": "Bekal Budi sudah memiliki karbohidrat dan protein, yang kurang adalah sayur dan buah.",
+    "explanation": "Menambahkan tumis wortel dan buah pepaya melengkapi vitamin, mineral, dan serat dalam bekal Budi.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-A-06-q19",
+    "skill_id": "ipas-A-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "match",
+    "prompt": "Pasangkan kebiasaan di lingkungan dengan dampaknya bagi kesehatan!",
+    "audio_text": "Pasangkan kebiasaan di lingkungan dengan dampaknya bagi kesehatan: Membakar sampah plastik di halaman, Menanam tanaman di pot halaman, dan Menutup bak penampungan air.",
+    "options": [
+      "Membakar sampah plastik di halaman=Menimbulkan asap berbau yang mengganggu napas",
+      "Menanam tanaman di pot halaman=Membuat udara sekitar lebih sejuk dan asri",
+      "Menutup bak penampungan air=Mencegah nyamuk bertelur di dalam air"
+    ],
+    "answer": "Membakar sampah plastik di halaman=Menimbulkan asap berbau yang mengganggu napas|Menanam tanaman di pot halaman=Membuat udara sekitar lebih sejuk dan asri|Menutup bak penampungan air=Mencegah nyamuk bertelur di dalam air",
+    "hint": "Pikirkan akibat dari asap pembakaran, tanaman hijau, dan bak air tertutup.",
+    "explanation": "Lingkungan yang bebas asap, hijau, dan tidak ada air tergenang terbuka menjaga kesehatan seluruh keluarga.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-A-06-q20",
+    "skill_id": "ipas-A-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "order",
+    "prompt": "Urutkan cara mengolah sampah organik daun kering di kebun sekolah!",
+    "audio_text": "Urutkan cara mengolah sampah organik daun kering di kebun sekolah: Masukkan daun kering ke lubang atau tong kompos, Gunakan kompos matang untuk menyuburkan tanaman sekolah, Kumpulkan daun gugur dari halaman sekolah.",
+    "options": [
+      "Masukkan daun kering ke lubang atau tong kompos",
+      "Gunakan kompos matang untuk menyuburkan tanaman sekolah",
+      "Kumpulkan daun gugur dari halaman sekolah"
+    ],
+    "answer": "Kumpulkan daun gugur dari halaman sekolah,Masukkan daun kering ke lubang atau tong kompos,Gunakan kompos matang untuk menyuburkan tanaman sekolah",
+    "hint": "Kumpulkan daunnya terlebih dahulu sebelum diolah menjadi pupuk.",
+    "explanation": "Daun kering yang dikumpulkan dan diolah di tong kompos menjadi pupuk alami bagi tanaman.",
+    "difficulty": 3
+  }
+]

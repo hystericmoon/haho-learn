@@ -1,0 +1,326 @@
+[
+  {
+    "id": "ipas-A-09-q1",
+    "skill_id": "ipas-A-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Sumber energi panas dan cahaya terbesar yang menerangi bumi pada siang hari adalah ...",
+    "audio_text": "Sumber energi panas dan cahaya terbesar yang menerangi bumi pada siang hari adalah apa? Pilih: Matahari, Lampu meja, Lilin kecil, atau Bulan purnama.",
+    "options": ["Matahari", "Lampu meja", "Lilin kecil", "Bulan purnama"],
+    "answer": "Matahari",
+    "hint": "Terbit di sebelah timur setiap pagi.",
+    "explanation": "Matahari adalah sumber energi panas dan cahaya alami paling besar bagi kehidupan di bumi.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-09-q2",
+    "skill_id": "ipas-A-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Saat malam hari lampu kamar dinyalakan agar kita dapat membaca dengan jelas. Lampu termasuk sumber energi ...",
+    "audio_text": "Saat malam hari lampu kamar dinyalakan agar kita dapat membaca dengan jelas. Lampu termasuk sumber energi apa? Pilih: Cahaya, Bunyi, Angin, atau Air.",
+    "options": ["Cahaya", "Bunyi", "Angin", "Air"],
+    "answer": "Cahaya",
+    "hint": "Tanpa benda ini ruangan terasa gelap gulita.",
+    "explanation": "Lampu menghasilkan energi cahaya sehingga ruangan menjadi terang saat malam hari.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-09-q3",
+    "skill_id": "ipas-A-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Alat rumah tangga yang memanfaatkan energi panas untuk memasak nasi atau merebus sayur di dapur adalah ...",
+    "audio_text": "Alat rumah tangga yang memanfaatkan energi panas untuk memasak nasi atau merebus sayur di dapur adalah apa? Pilih: Kompor, Kipas angin, Jam dinding, atau Lemari es.",
+    "options": ["Kompor", "Kipas angin", "Jam dinding", "Lemari es"],
+    "answer": "Kompor",
+    "hint": "Menghasilkan api atau panas untuk mematangkan masakan.",
+    "explanation": "Kompor menghasilkan energi panas yang digunakan untuk memasak makanan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-09-q4",
+    "skill_id": "ipas-A-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Bunyi dapat terdengar oleh telinga kita karena berasal dari benda yang ...",
+    "audio_text": "Bunyi dapat terdengar oleh telinga kita karena berasal dari benda yang bagaimana? Pilih: Bergetar, Membeku, Mengapung, atau Menghilang.",
+    "options": ["Bergetar", "Membeku", "Mengapung", "Menghilang"],
+    "answer": "Bergetar",
+    "hint": "Cobalah pegang lehermu pelan saat bersuara atau petik tali karet yang kencang.",
+    "explanation": "Semua bunyi dihasilkan oleh benda yang bergetar, seperti senar gitar atau kulit gendang.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-09-q5",
+    "skill_id": "ipas-A-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Alat musik tradisional angklung menghasilkan bunyi yang merdu dengan cara ...",
+    "audio_text": "Alat musik tradisional angklung menghasilkan bunyi yang merdu dengan cara apa? Pilih: Digoyangkan bambunya, Ditiup ujungnya, Dipetik senarnya, atau Ditekan tutsnya.",
+    "options": [
+      "Digoyangkan bambunya",
+      "Ditiup ujungnya",
+      "Dipetik senarnya",
+      "Ditekan tutsnya"
+    ],
+    "answer": "Digoyangkan bambunya",
+    "hint": "Tabung bambu saling beradu dan bergetar ketika digerakkan.",
+    "explanation": "Angklung berbunyi saat digoyangkan sehingga tabung bambunya bergetar.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-09-q6",
+    "skill_id": "ipas-A-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Ketika listrik padam di malam hari, alat pembawa cahaya bertenaga baterai yang praktis digunakan di rumah adalah ...",
+    "audio_text": "Ketika listrik padam di malam hari, alat pembawa cahaya bertenaga baterai yang praktis digunakan di rumah adalah apa? Pilih: Senter, Setrika, Kompor gas, atau Gendang.",
+    "options": ["Senter", "Setrika", "Kompor gas", "Gendang"],
+    "answer": "Senter",
+    "hint": "Dapat digenggam dan diarahkan sinarnya ke jalan yang gelap.",
+    "explanation": "Senter menggunakan energi baterai untuk menyalakan lampu kecil sebagai sumber cahaya.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-09-q7",
+    "skill_id": "ipas-A-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Menggosok-gosokkan kedua telapak tangan dengan cepat saat udara dingin akan membuat telapak tangan terasa ...",
+    "audio_text": "Menggosok-gosokkan kedua telapak tangan dengan cepat saat udara dingin akan membuat telapak tangan terasa bagaimana? Pilih: Hangat karena gesekan menghasilkan panas, Sangat dingin seperti es batu, Basah seperti kehujanan, atau Kaku tidak bisa bergerak.",
+    "options": [
+      "Hangat karena gesekan menghasilkan panas",
+      "Sangat dingin seperti es batu",
+      "Basah seperti kehujanan",
+      "Kaku tidak bisa bergerak"
+    ],
+    "answer": "Hangat karena gesekan menghasilkan panas",
+    "hint": "Gesekan antara dua permukaan benda menghasilkan energi panas.",
+    "explanation": "Gesekan dua telapak tangan menghasilkan energi panas sehingga tangan terasa hangat.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-09-q8",
+    "skill_id": "ipas-A-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Agar menghemat energi listrik pada siang hari yang cerah, sebaiknya kita ...",
+    "audio_text": "Agar menghemat energi listrik pada siang hari yang cerah, sebaiknya kita apa? Pilih: Mematikan lampu kamar dan membuka tirai jendela, Menyalakan semua lampu sepanjang hari, Membiarkan televisi menyala saat tidak ditonton, atau Membuka pintu kulkas terlalu lama.",
+    "options": [
+      "Mematikan lampu kamar dan membuka tirai jendela",
+      "Menyalakan semua lampu sepanjang hari",
+      "Membiarkan televisi menyala saat tidak ditonton",
+      "Membuka pintu kulkas terlalu lama"
+    ],
+    "answer": "Mematikan lampu kamar dan membuka tirai jendela",
+    "hint": "Manfaatkan cahaya matahari alami agar listrik tidak boros.",
+    "explanation": "Membuka tirai jendela dan mematikan lampu saat siang hari menghemat energi listrik.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-09-q9",
+    "skill_id": "ipas-A-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Manfaat energi panas matahari bagi petani di desa saat musim panen padi adalah ...",
+    "audio_text": "Manfaat energi panas matahari bagi petani di desa saat musim panen padi adalah apa? Pilih: Mengeringkan gabah padi agar awet disimpan, Membekukan air sawah menjadi es, Membuat hujan turun lebih deras, atau Menghasilkan suara di ladang.",
+    "options": [
+      "Mengeringkan gabah padi agar awet disimpan",
+      "Membekukan air sawah menjadi es",
+      "Membuat hujan turun lebih deras",
+      "Menghasilkan suara di ladang"
+    ],
+    "answer": "Mengeringkan gabah padi agar awet disimpan",
+    "hint": "Gabah basah dijemur di halaman luas di bawah terik matahari.",
+    "explanation": "Panas matahari menguapkan air pada gabah padi sehingga padi kering dan tidak mudah busuk.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-09-q10",
+    "skill_id": "ipas-A-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Mengapa bayangan tubuh kita muncul di lantai halaman saat berdiri di bawah cahaya matahari atau lampu senter?",
+    "audio_text": "Mengapa bayangan tubuh kita muncul di lantai halaman saat berdiri di bawah cahaya matahari atau lampu senter? Pilih: Cahaya terhalang oleh tubuh kita yang tidak tembus cahaya, Tanah menyerap warna baju kita, Tubuh kita memancarkan sinar sendiri, atau Udara berubah warna menjadi hitam.",
+    "options": [
+      "Cahaya terhalang oleh tubuh kita yang tidak tembus cahaya",
+      "Tanah menyerap warna baju kita",
+      "Tubuh kita memancarkan sinar sendiri",
+      "Udara berubah warna menjadi hitam"
+    ],
+    "answer": "Cahaya terhalang oleh tubuh kita yang tidak tembus cahaya",
+    "hint": "Cahaya merambat lurus dan tidak dapat menembus tubuh kita.",
+    "explanation": "Bayangan terbentuk ketika cahaya terhalang oleh benda padat yang tidak tembus cahaya.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-09-q11",
+    "skill_id": "ipas-A-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Ibu menggunakan setrika listrik untuk merapikan seragam sekolah yang kusut. Perubahan energi yang terjadi pada setrika adalah dari listrik menjadi ...",
+    "audio_text": "Ibu menggunakan setrika listrik untuk merapikan seragam sekolah yang kusut. Perubahan energi yang terjadi pada setrika adalah dari listrik menjadi apa? Pilih: Panas, Bunyi keras, Angin dingin, atau Air hujan.",
+    "options": ["Panas", "Bunyi keras", "Angin dingin", "Air hujan"],
+    "answer": "Panas",
+    "hint": "Alas logam setrika menjadi hangat hingga panas untuk melicinkan kain.",
+    "explanation": "Setrika listrik mengubah energi listrik menjadi energi panas untuk merapikan pakaian.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-09-q12",
+    "skill_id": "ipas-A-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Hal yang harus dihindari saat menyalakan atau mematikan sakelar lampu di rumah agar aman adalah ...",
+    "audio_text": "Hal yang harus dihindari saat menyalakan atau mematikan sakelar lampu di rumah agar aman adalah apa? Pilih: Menyentuh sakelar dengan tangan yang basah, Menekan sakelar dengan jari kering, Mematikan lampu sebelum tidur malam, atau Meminta bantuan orang tua jika lampu rusak.",
+    "options": [
+      "Menyentuh sakelar dengan tangan yang basah",
+      "Menekan sakelar dengan jari kering",
+      "Mematikan lampu sebelum tidur malam",
+      "Meminta bantuan orang tua jika lampu rusak"
+    ],
+    "answer": "Menyentuh sakelar dengan tangan yang basah",
+    "hint": "Air dapat menghantarkan aliran listrik yang berbahaya bagi tubuh.",
+    "explanation": "Tangan harus dikeringkan sebelum menyentuh sakelar atau colokan listrik agar terhindar dari sengatan listrik.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-09-q13",
+    "skill_id": "ipas-A-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "match",
+    "prompt": "Pasangkan benda dengan energi utama yang dihasilkannya!",
+    "audio_text": "Pasangkan benda dengan energi utama yang dihasilkannya: Gendang dipukul, Senter menyala, dan Setrika listrik.",
+    "options": [
+      "Gendang dipukul=Energi bunyi",
+      "Senter menyala=Energi cahaya",
+      "Setrika listrik=Energi panas"
+    ],
+    "answer": "Gendang dipukul=Energi bunyi|Senter menyala=Energi cahaya|Setrika listrik=Energi panas",
+    "hint": "Pikirkan hasil yang bisa didengar, dilihat, atau dirasakan hangatnya.",
+    "explanation": "Gendang menghasilkan bunyi, senter menghasilkan cahaya, dan setrika menghasilkan panas.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-09-q14",
+    "skill_id": "ipas-A-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "match",
+    "prompt": "Pasangkan alat musik dengan cara membunyikannya!",
+    "audio_text": "Pasangkan alat musik dengan cara membunyikannya: Gitar, Seruling bambu, dan Gamelan saron.",
+    "options": [
+      "Gitar=Dipetik senarnya",
+      "Seruling bambu=Ditiup lubangnya",
+      "Gamelan saron=Dipukul bilahnya"
+    ],
+    "answer": "Gitar=Dipetik senarnya|Seruling bambu=Ditiup lubangnya|Gamelan saron=Dipukul bilahnya",
+    "hint": "Setiap alat musik menghasilkan getaran dengan cara yang berbeda.",
+    "explanation": "Gitar bergetar saat dipetik, seruling saat ditiup, dan saron saat dipukul.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-09-q15",
+    "skill_id": "ipas-A-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "order",
+    "prompt": "Urutkan proses terbentuknya bunyi saat bel sekolah dipukul hingga terdengar oleh murid!",
+    "audio_text": "Urutkan proses terbentuknya bunyi saat bel sekolah dipukul hingga terdengar oleh murid: Telinga menangkap suara bel, Logam bel dipukul dan bergetar, Getaran bunyi merambat lewat udara.",
+    "options": [
+      "Telinga menangkap suara bel",
+      "Logam bel dipukul dan bergetar",
+      "Getaran bunyi merambat lewat udara"
+    ],
+    "answer": "Logam bel dipukul dan bergetar,Getaran bunyi merambat lewat udara,Telinga menangkap suara bel",
+    "hint": "Dimulai dari benda yang bergetar, merambat di udara, lalu sampai ke telinga.",
+    "explanation": "Bunyi bermula dari benda bergetar, merambat melalui udara, dan diterima oleh telinga kita.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-09-q16",
+    "skill_id": "ipas-A-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "order",
+    "prompt": "Urutkan langkah aman saat selesai belajar malam dan hendak tidur untuk menghemat listrik!",
+    "audio_text": "Urutkan langkah aman saat selesai belajar malam dan hendak tidur untuk menghemat listrik: Matikan lampu belajar di meja, Tutup buku dan rapikan alat tulis, Nyalakan lampu tidur redup secukupnya.",
+    "options": [
+      "Matikan lampu belajar di meja",
+      "Tutup buku dan rapikan alat tulis",
+      "Nyalakan lampu tidur redup secukupnya"
+    ],
+    "answer": "Tutup buku dan rapikan alat tulis,Matikan lampu belajar di meja,Nyalakan lampu tidur redup secukupnya",
+    "hint": "Rapikan buku lebih dahulu selagi lampu belajar masih terang.",
+    "explanation": "Merapikan meja sebelum mematikan lampu belajar dan memakai lampu redup membantu keamanan serta hemat listrik.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-09-q17",
+    "skill_id": "ipas-A-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Mengapa kita masih dapat melihat warna-warni ikan di dalam akuarium kaca yang bening dengan jelas?",
+    "audio_text": "Mengapa kita masih dapat melihat warna-warni ikan di dalam akuarium kaca yang bening dengan jelas? Pilih: Kaca bening dan air jernih dapat ditembus cahaya, Kaca akuarium memancarkan panas matahari, Ikan di air menghasilkan bunyi sangat keras, atau Udara di luar akuarium berubah menjadi padat.",
+    "options": [
+      "Kaca bening dan air jernih dapat ditembus cahaya",
+      "Kaca akuarium memancarkan panas matahari",
+      "Ikan di air menghasilkan bunyi sangat keras",
+      "Udara di luar akuarium berubah menjadi padat"
+    ],
+    "answer": "Kaca bening dan air jernih dapat ditembus cahaya",
+    "hint": "Ingat sifat cahaya yang dapat menembus benda bening.",
+    "explanation": "Cahaya dapat menembus benda bening seperti kaca dan air jernih sehingga ikan tampak jelas.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-A-09-q18",
+    "skill_id": "ipas-A-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Saat senar gitar yang baru dipetik langsung disentuh dan ditahan dengan jari tangan, bunyi gitar langsung berhenti karena ...",
+    "audio_text": "Saat senar gitar yang baru dipetik langsung disentuh dan ditahan dengan jari tangan, bunyi gitar langsung berhenti karena apa? Pilih: Getaran pada senar gitar terhenti oleh jari, Cahaya di ruangan mendadak padam, Kayu gitar berubah menjadi benda cair, atau Udara di sekitar gitar habis seluruhnya.",
+    "options": [
+      "Getaran pada senar gitar terhenti oleh jari",
+      "Cahaya di ruangan mendadak padam",
+      "Kayu gitar berubah menjadi benda cair",
+      "Udara di sekitar gitar habis seluruhnya"
+    ],
+    "answer": "Getaran pada senar gitar terhenti oleh jari",
+    "hint": "Syarat utama munculnya bunyi adalah adanya getaran benda.",
+    "explanation": "Ketika getaran senar dihentikan oleh jari, tidak ada lagi getaran yang merambat menjadi bunyi.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-A-09-q19",
+    "skill_id": "ipas-A-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "match",
+    "prompt": "Pasangkan kebiasaan hemat energi dengan alasan yang tepat!",
+    "audio_text": "Pasangkan kebiasaan hemat energi dengan alasan yang tepat: Menjemur baju di luar saat cerah, Mematikan televisi saat tidak ditonton, dan Mematikan keran setelah mencuci tangan.",
+    "options": [
+      "Menjemur baju di luar saat cerah=Memanfaatkan panas matahari gratis pengganti mesin pengering",
+      "Mematikan televisi saat tidak ditonton=Menghemat listrik agar tagihan tidak boros",
+      "Mematikan keran setelah mencuci tangan=Menghemat listrik pompa air dan persediaan air bersih"
+    ],
+    "answer": "Menjemur baju di luar saat cerah=Memanfaatkan panas matahari gratis pengganti mesin pengering|Mematikan televisi saat tidak ditonton=Menghemat listrik agar tagihan tidak boros|Mematikan keran setelah mencuci tangan=Menghemat listrik pompa air dan persediaan air bersih",
+    "hint": "Hubungkan tiap tindakan hemat dengan sumber energi yang dijaga.",
+    "explanation": "Kebiasaan sederhana di rumah membantu menghemat energi listrik, panas, dan air bersih.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-A-09-q20",
+    "skill_id": "ipas-A-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "order",
+    "prompt": "Urutkan arah pergeseran bayangan tiang bendera di halaman sekolah dari pagi hingga siang hari!",
+    "audio_text": "Urutkan arah pergeseran bayangan tiang bendera di halaman sekolah dari pagi hingga siang hari: Bayangan sangat pendek tepat di bawah tiang saat tengah hari, Bayangan panjang mengarah ke barat saat matahari di timur, Bayangan mulai memendek saat pukul 10.00.",
+    "options": [
+      "Bayangan sangat pendek tepat di bawah tiang saat tengah hari",
+      "Bayangan panjang mengarah ke barat saat matahari di timur",
+      "Bayangan mulai memendek saat pukul 10.00"
+    ],
+    "answer": "Bayangan panjang mengarah ke barat saat matahari di timur,Bayangan mulai memendek saat pukul 10.00,Bayangan sangat pendek tepat di bawah tiang saat tengah hari",
+    "hint": "Pagi hari bayangan panjang ke arah barat, lalu makin pendek menjelang tengah hari.",
+    "explanation": "Saat matahari naik dari timur ke atas kepala, bayangan benda berubah dari panjang ke arah barat menjadi sangat pendek di tengah hari.",
+    "difficulty": 3
+  }
+]

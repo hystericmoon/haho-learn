@@ -1,0 +1,359 @@
+[
+  {
+    "id": "eng-A-11-q1",
+    "skill_id": "eng-A-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Bahasa Inggris dari bagian tubuh \"Kepala\" adalah ...",
+    "audio_text": "Bahasa Inggris dari bagian tubuh Kepala adalah apa? Pilih: Head, Hand, Foot, atau Nose.",
+    "options": [
+      "Head",
+      "Hand",
+      "Foot",
+      "Nose"
+    ],
+    "answer": "Head",
+    "hint": "Bagian tubuh paling atas tempat rambut tumbuh.",
+    "explanation": "Head artinya kepala.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-11-q2",
+    "skill_id": "eng-A-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Bagian tubuh untuk melihat adalah \"Eyes\". Arti kata \"Eyes\" adalah ...",
+    "audio_text": "Arti kata Eyes adalah apa? Pilih: Mata, Telinga, Hidung, atau Mulut.",
+    "options": [
+      "Mata",
+      "Telinga",
+      "Hidung",
+      "Mulut"
+    ],
+    "answer": "Mata",
+    "hint": "Kita memiliki dua bagian ini di wajah untuk membaca buku.",
+    "explanation": "Eyes artinya mata.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-11-q3",
+    "skill_id": "eng-A-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Kita mencium bau bunga yang harum menggunakan ...",
+    "audio_text": "Kita mencium bau bunga yang harum menggunakan apa? Pilih: Nose, Ear, Mouth, atau Hair.",
+    "options": [
+      "Nose",
+      "Ear",
+      "Mouth",
+      "Hair"
+    ],
+    "answer": "Nose",
+    "hint": "Letaknya di tengah wajah untuk bernapas.",
+    "explanation": "Nose artinya hidung.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-11-q4",
+    "skill_id": "eng-A-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Arti kata \"Hands\" dalam bahasa Indonesia adalah ...",
+    "audio_text": "Arti kata Hands dalam bahasa Indonesia adalah apa? Pilih: Tangan, Kaki, Rambut, atau Gigi.",
+    "options": [
+      "Tangan",
+      "Kaki",
+      "Rambut",
+      "Gigi"
+    ],
+    "answer": "Tangan",
+    "hint": "Kita menggunakannya untuk menulis dan bertepuk.",
+    "explanation": "Hands artinya tangan.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-11-q5",
+    "skill_id": "eng-A-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Bahasa Inggris dari pakaian \"Topi\" yang dipakai di kepala adalah ...",
+    "audio_text": "Bahasa Inggris dari pakaian Topi yang dipakai di kepala adalah apa? Pilih: Hat, Shoes, Shirt, atau Skirt.",
+    "options": [
+      "Hat",
+      "Shoes",
+      "Shirt",
+      "Skirt"
+    ],
+    "answer": "Hat",
+    "hint": "Melindungi kepala dari panas matahari.",
+    "explanation": "Hat artinya topi.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-11-q6",
+    "skill_id": "eng-A-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Arti kata \"Shoes\" dalam bahasa Indonesia adalah ...",
+    "audio_text": "Arti kata Shoes dalam bahasa Indonesia adalah apa? Pilih: Sepatu, Kaus kaki, Celana, atau Kemeja.",
+    "options": [
+      "Sepatu",
+      "Kaus kaki",
+      "Celana",
+      "Kemeja"
+    ],
+    "answer": "Sepatu",
+    "hint": "Dipakai di kaki saat berangkat ke sekolah.",
+    "explanation": "Shoes artinya sepatu.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-11-q7",
+    "skill_id": "eng-A-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Bahasa Inggris untuk \"Kemeja\" adalah ...",
+    "audio_text": "Bahasa Inggris untuk Kemeja adalah apa? Pilih: Shirt, Shorts, Socks, atau Dress.",
+    "options": [
+      "Shirt",
+      "Shorts",
+      "Socks",
+      "Dress"
+    ],
+    "answer": "Shirt",
+    "hint": "Baju berkerah dan berkancing yang dipakai ke sekolah.",
+    "explanation": "Shirt artinya kemeja.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-11-q8",
+    "skill_id": "eng-A-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Arti kata \"Ears\" pada anggota tubuh kita adalah ...",
+    "audio_text": "Arti kata Ears pada anggota tubuh kita adalah apa? Pilih: Telinga, Mulut, Hidung, atau Bahu.",
+    "options": [
+      "Telinga",
+      "Mulut",
+      "Hidung",
+      "Bahu"
+    ],
+    "answer": "Telinga",
+    "hint": "Kita mendengarkan suara guru dengan bagian tubuh ini.",
+    "explanation": "Ears artinya telinga.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-11-q9",
+    "skill_id": "eng-A-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Sebelum memakai sepatu ke sekolah, kita memakai \"Socks\". Arti kata \"Socks\" adalah ...",
+    "audio_text": "Arti kata Socks adalah apa? Pilih: Kaus kaki, Celana pendek, Rok, atau Jaket.",
+    "options": [
+      "Kaus kaki",
+      "Celana pendek",
+      "Rok",
+      "Jaket"
+    ],
+    "answer": "Kaus kaki",
+    "hint": "Dipakai di kaki sebelum mengenakan sepatu.",
+    "explanation": "Socks artinya kaus kaki.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-11-q10",
+    "skill_id": "eng-A-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Arti kalimat \"Wash your hands\" sebelum makan adalah ...",
+    "audio_text": "Arti kalimat Wash your hands sebelum makan adalah apa? Pilih: Cuci tanganmu, Sisir rambutmu, Pakai topimu, atau Tutup matamu.",
+    "options": [
+      "Cuci tanganmu",
+      "Sisir rambutmu",
+      "Pakai topimu",
+      "Tutup matamu"
+    ],
+    "answer": "Cuci tanganmu",
+    "hint": "Wash artinya mencuci.",
+    "explanation": "Wash your hands artinya Cuci tanganmu.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-11-q11",
+    "skill_id": "eng-A-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Pakaian seragam sekolah disebut \"School uniform\". Arti kata \"Skirt\" adalah ...",
+    "audio_text": "Arti kata Skirt adalah apa? Pilih: Rok, Kaus, Celana panjang, atau Topi.",
+    "options": [
+      "Rok",
+      "Kaus",
+      "Celana panjang",
+      "Topi"
+    ],
+    "answer": "Rok",
+    "hint": "Bawahan seragam yang biasa dipakai siswi perempuan.",
+    "explanation": "Skirt artinya rok.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-11-q12",
+    "skill_id": "eng-A-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Kalimat bahasa Inggris untuk \"Saya memakai kaus biru\" adalah ...",
+    "audio_text": "Kalimat bahasa Inggris untuk Saya memakai kaus biru adalah apa? Pilih: I wear a blue T-shirt, I wear blue shoes, I have a blue head, atau I wash a blue hat.",
+    "options": [
+      "I wear a blue T-shirt",
+      "I wear blue shoes",
+      "I have a blue head",
+      "I wash a blue hat"
+    ],
+    "answer": "I wear a blue T-shirt",
+    "hint": "Wear artinya memakai dan T-shirt artinya kaus.",
+    "explanation": "I wear a blue T-shirt artinya Saya memakai kaus biru.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-11-q13",
+    "skill_id": "eng-A-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan anggota tubuh dalam bahasa Inggris dengan artinya!",
+    "audio_text": "Pasangkan anggota tubuh dengan artinya: Mouth, Hair, Fingers, dan Foot.",
+    "options": [
+      "Mouth=Mulut",
+      "Hair=Rambut",
+      "Fingers=Jari tangan",
+      "Foot=Kaki"
+    ],
+    "answer": "Mouth=Mulut|Hair=Rambut|Fingers=Jari tangan|Foot=Kaki",
+    "hint": "Ingat letak setiap bagian tubuh dari kepala hingga kaki.",
+    "explanation": "Mouth = Mulut, Hair = Rambut, Fingers = Jari tangan, dan Foot = Kaki.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-11-q14",
+    "skill_id": "eng-A-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan nama pakaian dalam bahasa Inggris dengan artinya!",
+    "audio_text": "Pasangkan nama pakaian dengan artinya: T-shirt, Pants, Jacket, dan Hat.",
+    "options": [
+      "T-shirt=Kaus",
+      "Pants=Celana panjang",
+      "Jacket=Jaket",
+      "Hat=Topi"
+    ],
+    "answer": "T-shirt=Kaus|Pants=Celana panjang|Jacket=Jaket|Hat=Topi",
+    "hint": "Cocokkan pakaian yang biasa kamu kenakan setiap hari.",
+    "explanation": "T-shirt = Kaus, Pants = Celana panjang, Jacket = Jaket, dan Hat = Topi.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-11-q15",
+    "skill_id": "eng-A-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "order",
+    "prompt": "Susun kata berikut menjadi kalimat \"Saya punya dua mata\"!",
+    "audio_text": "Susun kata berikut menjadi kalimat Saya punya dua mata: two, I, eyes, have.",
+    "options": [
+      "two",
+      "I",
+      "eyes",
+      "have"
+    ],
+    "answer": "I,have,two,eyes",
+    "hint": "Mulai dengan kata I lalu have.",
+    "explanation": "Kalimat yang benar adalah I have two eyes.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-11-q16",
+    "skill_id": "eng-A-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "order",
+    "prompt": "Susun kata berikut menjadi kalimat \"Dia memakai topi merah\"!",
+    "audio_text": "Susun kata berikut menjadi kalimat Dia memakai topi merah: wears, He, a red hat.",
+    "options": [
+      "wears",
+      "He",
+      "a red hat"
+    ],
+    "answer": "He,wears,a red hat",
+    "hint": "Mulai dengan He lalu wears.",
+    "explanation": "Kalimat yang benar adalah He wears a red hat.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-11-q17",
+    "skill_id": "eng-A-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Kita memiliki sepuluh jari tangan. Dalam bahasa Inggris jumlah jari tangan adalah ...",
+    "audio_text": "Kita memiliki sepuluh jari tangan. Dalam bahasa Inggris jumlah jari tangan adalah apa? Pilih: Ten fingers, Two noses, Five heads, atau Ten mouths.",
+    "options": [
+      "Ten fingers",
+      "Two noses",
+      "Five heads",
+      "Ten mouths"
+    ],
+    "answer": "Ten fingers",
+    "hint": "Ten artinya sepuluh dan fingers artinya jari tangan.",
+    "explanation": "Kita mempunyai sepuluh jari tangan atau ten fingers.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-A-11-q18",
+    "skill_id": "eng-A-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Saat hujan turun dan udara dingin, pakaian yang paling tepat dipakai adalah ...",
+    "audio_text": "Saat hujan turun dan udara dingin, pakaian yang paling tepat dipakai adalah apa? Pilih: A warm jacket, A pair of shorts, Sunglasses, atau A small hat.",
+    "options": [
+      "A warm jacket",
+      "A pair of shorts",
+      "Sunglasses",
+      "A small hat"
+    ],
+    "answer": "A warm jacket",
+    "hint": "Warm artinya hangat.",
+    "explanation": "A warm jacket (jaket hangat) dipakai agar tubuh tetap hangat saat udara dingin.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-A-11-q19",
+    "skill_id": "eng-A-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan bagian tubuh dengan pakaian yang dipakai di sana!",
+    "audio_text": "Pasangkan bagian tubuh dengan pakaiannya: Head, Feet, dan Hands.",
+    "options": [
+      "Head=Hat",
+      "Feet=Shoes",
+      "Hands=Gloves"
+    ],
+    "answer": "Head=Hat|Feet=Shoes|Hands=Gloves",
+    "hint": "Hat di kepala, shoes di kaki, dan gloves adalah sarung tangan.",
+    "explanation": "Topi (Hat) di kepala, sepatu (Shoes) di kaki, dan sarung tangan (Gloves) di tangan.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-A-11-q20",
+    "skill_id": "eng-A-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "order",
+    "prompt": "Susun kata berikut menjadi kalimat \"Saya memakai sepatu hitam\"!",
+    "audio_text": "Susun kata berikut menjadi kalimat Saya memakai sepatu hitam: wear, I, black shoes.",
+    "options": [
+      "wear",
+      "I",
+      "black shoes"
+    ],
+    "answer": "I,wear,black shoes",
+    "hint": "Mulai dengan I lalu wear.",
+    "explanation": "Kalimat yang benar adalah I wear black shoes.",
+    "difficulty": 3
+  }
+]

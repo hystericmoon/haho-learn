@@ -1,0 +1,322 @@
+[
+  {
+    "id": "pai-B-akidah-04-q1",
+    "skill_id": "pai-B-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Iman kepada rasul-rasul Allah merupakan rukun iman yang ...",
+    "audio_text": "Iman kepada rasul-rasul Allah merupakan rukun iman yang keberapa? Pilih: Keempat, Kedua, Ketiga, atau Kelima.",
+    "options": ["Keempat", "Kedua", "Ketiga", "Kelima"],
+    "answer": "Keempat",
+    "hint": "Setelah iman kepada Allah, malaikat, dan kitab-kitab Allah.",
+    "explanation": "Rukun iman keempat adalah beriman kepada para rasul utusan Allah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akidah-04-q2",
+    "skill_id": "pai-B-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Jumlah nabi dan rasul yang namanya wajib kita ketahui dari Al-Qur'an ada ...",
+    "audio_text": "Jumlah nabi dan rasul yang namanya wajib kita ketahui dari Al-Qur'an ada berapa? Pilih: Dua puluh lima, Sepuluh, Lima belas, atau Dua belas.",
+    "options": [
+      "Dua puluh lima",
+      "Sepuluh",
+      "Lima belas",
+      "Dua belas"
+    ],
+    "answer": "Dua puluh lima",
+    "hint": "Dimulai dari Nabi Adam a.s. hingga Nabi Muhammad saw.",
+    "explanation": "Ada 25 nabi dan rasul yang namanya disebut dalam Al-Qur'an dan wajib kita ketahui.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akidah-04-q3",
+    "skill_id": "pai-B-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Sifat wajib bagi rasul yang berarti selalu berkata benar dan jujur adalah ...",
+    "audio_text": "Sifat wajib bagi rasul yang berarti selalu berkata benar dan jujur adalah apa? Pilih: Sidiq, Amanah, Tablig, atau Fatanah.",
+    "options": ["Sidiq", "Amanah", "Tablig", "Fatanah"],
+    "answer": "Sidiq",
+    "hint": "Lawan dari sifat ini adalah kizib yang berarti dusta.",
+    "explanation": "Sidiq artinya benar atau jujur. Para rasul mustahil berdusta dalam perkataan maupun penyampaian wahyu.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akidah-04-q4",
+    "skill_id": "pai-B-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Sifat wajib rasul \"Tablig\" memiliki arti ...",
+    "audio_text": "Sifat wajib rasul Tablig memiliki arti apa? Pilih: Menyampaikan wahyu Allah, Menyembunyikan kebenaran, Berkhianat, atau Malas bekerja.",
+    "options": [
+      "Menyampaikan wahyu Allah",
+      "Menyembunyikan kebenaran",
+      "Berkhianat",
+      "Malas bekerja"
+    ],
+    "answer": "Menyampaikan wahyu Allah",
+    "hint": "Tugas utama rasul adalah menyampaikan risalah kepada umatnya.",
+    "explanation": "Tablig berarti menyampaikan seluruh wahyu dan ajaran Allah kepada umat manusia tanpa menyembunyikan sedikit pun.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akidah-04-q5",
+    "skill_id": "pai-B-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Sifat wajib rasul \"Fatanah\" berarti para rasul memiliki sifat ...",
+    "audio_text": "Sifat wajib rasul Fatanah berarti para rasul memiliki sifat apa? Pilih: Cerdas dan bijaksana, Bodoh dan pelupa, Mudah marah, atau Penakut.",
+    "options": [
+      "Cerdas dan bijaksana",
+      "Bodoh dan pelupa",
+      "Mudah marah",
+      "Penakut"
+    ],
+    "answer": "Cerdas dan bijaksana",
+    "hint": "Lawan dari sifat ini adalah baladah.",
+    "explanation": "Fatanah artinya cerdas dan bijaksana dalam memahami wahyu serta membimbing umatnya.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akidah-04-q6",
+    "skill_id": "pai-B-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Nabi yang pertama kali diutus oleh Allah sekaligus manusia pertama di bumi adalah Nabi ...",
+    "audio_text": "Nabi yang pertama kali diutus oleh Allah sekaligus manusia pertama di bumi adalah Nabi siapa? Pilih: Adam a.s., Nuh a.s., Ibrahim a.s., atau Musa a.s.",
+    "options": ["Adam a.s.", "Nuh a.s.", "Ibrahim a.s.", "Musa a.s."],
+    "answer": "Adam a.s.",
+    "hint": "Beliau adalah ayah seluruh umat manusia.",
+    "explanation": "Nabi Adam a.s. adalah manusia pertama dan nabi pertama yang diutus Allah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akidah-04-q7",
+    "skill_id": "pai-B-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Nabi dan rasul penutup yang tidak ada lagi nabi sesudahnya adalah Nabi ...",
+    "audio_text": "Nabi dan rasul penutup yang tidak ada lagi nabi sesudahnya adalah Nabi siapa? Pilih: Muhammad saw., Isa a.s., Yusuf a.s., atau Sulaiman a.s.",
+    "options": ["Muhammad saw.", "Isa a.s.", "Yusuf a.s.", "Sulaiman a.s."],
+    "answer": "Muhammad saw.",
+    "hint": "Beliau mendapat gelar Khatamul Anbiya.",
+    "explanation": "Nabi Muhammad saw. adalah penutup para nabi (Khatamul Anbiya) yang diutus untuk seluruh umat manusia.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akidah-04-q8",
+    "skill_id": "pai-B-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Seluruh rasul Allah sejak Nabi Nuh a.s. hingga Nabi Muhammad saw. membawa ajaran inti yang sama, yaitu ...",
+    "audio_text": "Seluruh rasul Allah membawa ajaran inti yang sama, yaitu apa? Pilih: Menyembah hanya kepada Allah dan menjauhi syirik, Menyembah patung buatan sendiri, Mencari kekayaan dunia semata, atau Memusuhi tetangga.",
+    "options": [
+      "Menyembah hanya kepada Allah dan menjauhi syirik",
+      "Menyembah patung buatan sendiri",
+      "Mencari kekayaan dunia semata",
+      "Memusuhi tetangga"
+    ],
+    "answer": "Menyembah hanya kepada Allah dan menjauhi syirik",
+    "hint": "Dakwah tauhid merupakan pesan utama setiap rasul.",
+    "explanation": "Semua rasul mendakwahkan tauhid: mengajak umat beribadah hanya kepada Allah dan meninggalkan penyembahan selain-Nya.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akidah-04-q9",
+    "skill_id": "pai-B-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Perbedaan antara nabi dan rasul adalah ...",
+    "audio_text": "Perbedaan antara nabi dan rasul adalah apa? Pilih: Rasul menerima wahyu dan wajib menyampaikannya kepada umat sedangkan nabi belum tentu diperintah menyampaikan syariat baru, Nabi selalu berjumlah lebih sedikit dari rasul, Rasul tidak menerima wahyu dari Allah, atau Nabi bukan manusia biasa.",
+    "options": [
+      "Rasul menerima wahyu dan wajib menyampaikannya kepada umat, sedangkan nabi tidak selalu membawa syariat baru",
+      "Nabi selalu berjumlah lebih sedikit dari rasul",
+      "Rasul tidak menerima wahyu dari Allah",
+      "Nabi bukan manusia biasa"
+    ],
+    "answer": "Rasul menerima wahyu dan wajib menyampaikannya kepada umat, sedangkan nabi tidak selalu membawa syariat baru",
+    "hint": "Setiap rasul pasti seorang nabi, namun tidak setiap nabi menjadi rasul.",
+    "explanation": "Nabi diberi wahyu untuk diamalkan dan mengajarkan syariat sebelumnya, sedangkan rasul diutus menyampaikan syariat Allah kepada umat tertentu atau seluruh umat.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akidah-04-q10",
+    "skill_id": "pai-B-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Lima rasul pilihan yang memiliki keteguhan hati dan kesabaran luar biasa dalam berdakwah disebut ...",
+    "audio_text": "Lima rasul pilihan yang memiliki keteguhan hati dan kesabaran luar biasa dalam berdakwah disebut apa? Pilih: Ulul Azmi, Khulafaur Rasyidin, Al-Amin, atau As-Sabiqun.",
+    "options": [
+      "Ulul Azmi",
+      "Khulafaur Rasyidin",
+      "Al-Amin",
+      "As-Sabiqun"
+    ],
+    "answer": "Ulul Azmi",
+    "hint": "Mereka adalah Nabi Nuh, Ibrahim, Musa, Isa, dan Muhammad.",
+    "explanation": "Rasul Ulul Azmi adalah lima rasul yang memiliki keteguhan dan kesabaran paling tinggi dalam menghadapi ujian dakwah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akidah-04-q11",
+    "skill_id": "pai-B-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Sifat mustahil bagi rasul yang merupakan lawan dari sifat Amanah adalah ...",
+    "audio_text": "Sifat mustahil bagi rasul yang merupakan lawan dari sifat Amanah adalah apa? Pilih: Khianat, Kizib, Kitman, atau Baladah.",
+    "options": ["Khianat", "Kizib", "Kitman", "Baladah"],
+    "answer": "Khianat",
+    "hint": "Artinya tidak dapat dipercaya atau ingkar janji.",
+    "explanation": "Para rasul terjaga dari sifat khianat karena mereka selalu amanah menunaikan tugas dari Allah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akidah-04-q12",
+    "skill_id": "pai-B-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Meneladani sifat Fatanah para rasul ketika menjadi pelajar dapat dilakukan dengan cara ...",
+    "audio_text": "Meneladani sifat Fatanah para rasul ketika menjadi pelajar dapat dilakukan dengan cara bagaimana? Pilih: Belajar tekun berpikir teliti dan bertanya bila belum paham, Menyontek jawaban teman saat ujian, Menunda mengerjakan tugas hingga lupa, atau Malas membaca buku pelajaran.",
+    "options": [
+      "Belajar tekun, berpikir teliti, dan bertanya bila belum paham",
+      "Menyontek jawaban teman saat ujian",
+      "Menunda mengerjakan tugas hingga lupa",
+      "Malas membaca buku pelajaran"
+    ],
+    "answer": "Belajar tekun, berpikir teliti, dan bertanya bila belum paham",
+    "hint": "Kecerdasan dilatih dengan kesungguhan belajar dan berdoa.",
+    "explanation": "Tekun belajar, teliti, dan tidak malu bertanya adalah cara meneladani sifat fatanah rasul.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akidah-04-q13",
+    "skill_id": "pai-B-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "match",
+    "prompt": "Pasangkan sifat wajib rasul dengan sifat mustahil lawannya!",
+    "audio_text": "Pasangkan sifat wajib rasul dengan sifat mustahil lawannya: Sidiq, Amanah, Tablig, dan Fatanah.",
+    "options": [
+      "Sidiq=Kizib (dusta)",
+      "Amanah=Khianat (tidak dapat dipercaya)",
+      "Tablig=Kitman (menyembunyikan wahyu)",
+      "Fatanah=Baladah (bodoh)"
+    ],
+    "answer": "Sidiq=Kizib (dusta)|Amanah=Khianat (tidak dapat dipercaya)|Tablig=Kitman (menyembunyikan wahyu)|Fatanah=Baladah (bodoh)",
+    "hint": "Pasangkan masing-masing dari empat sifat wajib dengan lawannya.",
+    "explanation": "Empat sifat wajib rasul berpasangan dengan empat sifat mustahilnya: sidiq-kizib, amanah-khianat, tablig-kitman, fatanah-baladah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akidah-04-q14",
+    "skill_id": "pai-B-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "match",
+    "prompt": "Pasangkan Rasul Ulul Azmi berikut dengan mukjizat yang Allah berikan!",
+    "audio_text": "Pasangkan Rasul Ulul Azmi berikut dengan mukjizat yang Allah berikan: Nabi Nuh a.s., Nabi Ibrahim a.s., Nabi Musa a.s., dan Nabi Muhammad saw.",
+    "options": [
+      "Nabi Nuh a.s.=Membuat kapal besar atas petunjuk Allah",
+      "Nabi Ibrahim a.s.=Tidak terbakar oleh api yang panas",
+      "Nabi Musa a.s.=Tongkat berubah menjadi ular dan membelah laut",
+      "Nabi Muhammad saw.=Al-Qur'an sebagai mukjizat abadi"
+    ],
+    "answer": "Nabi Nuh a.s.=Membuat kapal besar atas petunjuk Allah|Nabi Ibrahim a.s.=Tidak terbakar oleh api yang panas|Nabi Musa a.s.=Tongkat berubah menjadi ular dan membelah laut|Nabi Muhammad saw.=Al-Qur'an sebagai mukjizat abadi",
+    "hint": "Ingat kisah masing-masing rasul Ulul Azmi.",
+    "explanation": "Allah menguatkan para rasul Ulul Azmi dengan mukjizat luar biasa sebagai bukti kebenaran risalah mereka.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akidah-04-q15",
+    "skill_id": "pai-B-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "order",
+    "prompt": "Urutkan nama empat nabi pertama dalam daftar 25 nabi!",
+    "audio_text": "Urutkan nama empat nabi pertama dalam daftar 25 nabi: Nuh a.s., Adam a.s., Hud a.s., Idris a.s.",
+    "options": ["Nuh a.s.", "Adam a.s.", "Hud a.s.", "Idris a.s."],
+    "answer": "Adam a.s.,Idris a.s.,Nuh a.s.,Hud a.s.",
+    "hint": "Dimulai dari Nabi Adam a.s., lalu Idris a.s.",
+    "explanation": "Urutan empat nabi pertama adalah Adam a.s., Idris a.s., Nuh a.s., dan Hud a.s.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akidah-04-q16",
+    "skill_id": "pai-B-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "order",
+    "prompt": "Urutkan nama empat Rasul Ulul Azmi yang diutus sebelum Nabi Muhammad saw.!",
+    "audio_text": "Urutkan nama empat Rasul Ulul Azmi sebelum Nabi Muhammad saw.: Musa a.s., Nuh a.s., Isa a.s., Ibrahim a.s.",
+    "options": ["Musa a.s.", "Nuh a.s.", "Isa a.s.", "Ibrahim a.s."],
+    "answer": "Nuh a.s.,Ibrahim a.s.,Musa a.s.,Isa a.s.",
+    "hint": "Dimulai dari zaman Nabi Nuh a.s. dan diakhiri Nabi Isa a.s.",
+    "explanation": "Urutan masa hidup Rasul Ulul Azmi sebelum Nabi Muhammad saw. adalah Nuh a.s., Ibrahim a.s., Musa a.s., dan Isa a.s.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akidah-04-q17",
+    "skill_id": "pai-B-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Para rasul memiliki sifat jaiz, yaitu sifat kemanusiaan seperti makan, minum, sakit, dan wafat. Hikmah rasul diutus dari golongan manusia adalah ...",
+    "audio_text": "Hikmah para rasul diutus dari golongan manusia adalah apa? Pilih: Agar ajaran dan akhlak rasul mudah diteladani manusia dalam kehidupan nyata, Agar manusia tidak mau mendengarkan rasul, Agar rasul bisa hidup tanpa makan dan tidur, atau Agar umat manusia menjadi malas beribadah.",
+    "options": [
+      "Agar ajaran dan akhlak rasul mudah diteladani manusia dalam kehidupan nyata",
+      "Agar manusia tidak mau mendengarkan rasul",
+      "Agar rasul bisa hidup tanpa makan dan tidur",
+      "Agar umat manusia menjadi malas beribadah"
+    ],
+    "answer": "Agar ajaran dan akhlak rasul mudah diteladani manusia dalam kehidupan nyata",
+    "hint": "Manusia membutuhkan contoh teladan nyata dari sesama manusia.",
+    "explanation": "Allah mengutus rasul dari kalangan manusia supaya umat mudah meniru ibadah, kesabaran, dan akhlak mulia mereka.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-B-akidah-04-q18",
+    "skill_id": "pai-B-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Mengimani seluruh rasul Allah tidak berarti membeda-bedakan sebagian dan mengingkari sebagian yang lain. Sikap seorang muslim terhadap Nabi Isa a.s. dan Nabi Musa a.s. adalah ...",
+    "audio_text": "Sikap seorang muslim terhadap Nabi Isa a.s. dan Nabi Musa a.s. adalah bagaimana? Pilih: Mengimani keduanya sebagai rasul Allah yang mulia dan mengikuti syariat Nabi Muhammad saw., Menolak kenabian mereka, Menganggap mereka sebagai tuhan selain Allah, atau Tidak perlu menghormati kisah mereka.",
+    "options": [
+      "Mengimani keduanya sebagai rasul Allah yang mulia dan mengikuti syariat Nabi Muhammad saw.",
+      "Menolak kenabian mereka",
+      "Menganggap mereka sebagai tuhan selain Allah",
+      "Tidak perlu menghormati kisah mereka"
+    ],
+    "answer": "Mengimani keduanya sebagai rasul Allah yang mulia dan mengikuti syariat Nabi Muhammad saw.",
+    "hint": "Kita memuliakan semua rasul sebagai hamba dan utusan Allah.",
+    "explanation": "Orang beriman meyakini seluruh rasul yang Allah utus tanpa membedakan keimanan kepada mereka, dan menjalankan syariat penutup dari Nabi Muhammad saw.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-B-akidah-04-q19",
+    "skill_id": "pai-B-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "match",
+    "prompt": "Pasangkan sifat wajib rasul dengan contoh penerapannya bagi siswa kelas 4!",
+    "audio_text": "Pasangkan sifat wajib rasul dengan contoh penerapannya bagi siswa kelas 4: Sidiq, Amanah, Tablig, dan Fatanah.",
+    "options": [
+      "Sidiq=Berkata jujur kepada orang tua dan guru",
+      "Amanah=Menjaga barang titipan teman dengan baik",
+      "Tablig=Berani mengingatkan teman pada kebaikan dengan santun",
+      "Fatanah=Cermat mencari cara belajar yang baik"
+    ],
+    "answer": "Sidiq=Berkata jujur kepada orang tua dan guru|Amanah=Menjaga barang titipan teman dengan baik|Tablig=Berani mengingatkan teman pada kebaikan dengan santun|Fatanah=Cermat mencari cara belajar yang baik",
+    "hint": "Terjemahkan setiap sifat rasul menjadi kebiasaan baik sehari-hari.",
+    "explanation": "Iman kepada rasul dibuktikan dengan meneladani kejujuran, amanah, dakwah santun, dan kecerdasan mereka.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-B-akidah-04-q20",
+    "skill_id": "pai-B-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "order",
+    "prompt": "Urutkan nama empat nabi terakhir dalam daftar 25 nabi hingga penutup para nabi!",
+    "audio_text": "Urutkan nama empat nabi terakhir dalam daftar 25 nabi: Yahya a.s., Muhammad saw., Zakaria a.s., Isa a.s.",
+    "options": ["Yahya a.s.", "Muhammad saw.", "Zakaria a.s.", "Isa a.s."],
+    "answer": "Zakaria a.s.,Yahya a.s.,Isa a.s.,Muhammad saw.",
+    "hint": "Nabi Zakaria a.s. adalah ayah Nabi Yahya a.s., lalu Nabi Isa a.s., dan penutupnya Nabi Muhammad saw.",
+    "explanation": "Empat nabi terakhir dalam urutan 25 nabi adalah Zakaria a.s., Yahya a.s., Isa a.s., dan penutupnya Muhammad saw.",
+    "difficulty": 3
+  }
+]

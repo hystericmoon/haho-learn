@@ -1,0 +1,345 @@
+[
+  {
+    "id": "pan-B-nkri-03-q1",
+    "skill_id": "pan-B-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "mcq",
+    "prompt": "Gabungan dari beberapa wilayah desa dan/atau kelurahan dalam satu daerah kabupaten atau kota disebut ...",
+    "audio_text": "Gabungan dari beberapa desa dan kelurahan disebut apa?",
+    "options": ["Kecamatan", "Rukun Warga", "Rukun Tetangga", "Provinsi"],
+    "answer": "Kecamatan",
+    "hint": "Wilayah ini berada tepat satu tingkat di atas desa dan kelurahan.",
+    "explanation": "Kecamatan merupakan bagian wilayah kabupaten/kota yang terdiri atas beberapa desa dan/atau kelurahan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-nkri-03-q2",
+    "skill_id": "pan-B-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "mcq",
+    "prompt": "Pemimpin wilayah pemerintahan di tingkat kecamatan adalah seorang ...",
+    "audio_text": "Siapakah pemimpin wilayah pemerintahan di tingkat kecamatan?",
+    "options": ["Camat", "Lurah", "Kepala Desa", "Bupati"],
+    "answer": "Camat",
+    "hint": "Namanya berasal dari kata dasar kecamatan.",
+    "explanation": "Kecamatan dipimpin oleh seorang Camat yang bertanggung jawab kepada bupati atau wali kota.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-nkri-03-q3",
+    "skill_id": "pan-B-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "mcq",
+    "prompt": "Kumpulan beberapa kecamatan yang berada dalam satu daerah yang lebih luas akan membentuk wilayah ...",
+    "audio_text": "Kumpulan beberapa kecamatan akan membentuk wilayah pemerintahan apa?",
+    "options": [
+      "Kabupaten atau Kota",
+      "Rukun Tetangga",
+      "Desa",
+      "Kelurahan"
+    ],
+    "answer": "Kabupaten atau Kota",
+    "hint": "Wilayah ini dipimpin oleh seorang bupati atau wali kota.",
+    "explanation": "Kecamatan merupakan bagian dari wilayah kabupaten atau kota di Indonesia.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-nkri-03-q4",
+    "skill_id": "pan-B-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "mcq",
+    "prompt": "Fasilitas kesehatan masyarakat yang biasanya berada di tingkat kecamatan untuk melayani warga desa dan kelurahan adalah ...",
+    "audio_text": "Apa nama fasilitas kesehatan masyarakat yang biasanya berada di tingkat kecamatan?",
+    "options": [
+      "Puskesmas (Pusat Kesehatan Masyarakat)",
+      "Pos Ronda",
+      "Kantor Pos",
+      "Perpustakaan Kelas"
+    ],
+    "answer": "Puskesmas (Pusat Kesehatan Masyarakat)",
+    "hint": "Singkatannya sering kita dengar saat pemeriksaan kesehatan warga dan imunisasi sekolah.",
+    "explanation": "Puskesmas berada di tingkat kecamatan untuk memberikan layanan kesehatan dasar bagi warga di desa dan kelurahan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-nkri-03-q5",
+    "skill_id": "pan-B-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "mcq",
+    "prompt": "Di tingkat kecamatan terdapat Polsek (Kepolisian Sektor). Tugas utama Polsek di wilayah kecamatan adalah ...",
+    "audio_text": "Apa tugas utama Polsek di wilayah kecamatan?",
+    "options": [
+      "Menjaga keamanan, ketertiban, dan melindungi warga di wilayah kecamatan",
+      "Mengeluarkan nilai ujian akhir sekolah dasar",
+      "Menanam padi di seluruh sawah desa",
+      "Mengatur jadwal piket kelas empat"
+    ],
+    "answer": "Menjaga keamanan, ketertiban, dan melindungi warga di wilayah kecamatan",
+    "hint": "Polsek adalah kantor kepolisian di tingkat kecamatan.",
+    "explanation": "Polsek bertugas memelihara keamanan dan ketertiban masyarakat di wilayah kecamatan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-nkri-03-q6",
+    "skill_id": "pan-B-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "mcq",
+    "prompt": "Salah satu peran penting Kantor Kecamatan bagi warga di berbagai desa dan kelurahan adalah ...",
+    "audio_text": "Apa salah satu peran penting Kantor Kecamatan bagi warga?",
+    "options": [
+      "Mengoordinasikan pelayanan warga seperti pembuatan KTP, kartu keluarga, dan pembangunan antardesa",
+      "Menentukan seragam sekolah untuk setiap anak di rumah",
+      "Menjual bahan makanan pokok dengan harga mahal",
+      "Mengatur jam tidur seluruh anak di desa"
+    ],
+    "answer": "Mengoordinasikan pelayanan warga seperti pembuatan KTP, kartu keluarga, dan pembangunan antardesa",
+    "hint": "Camat mengoordinasikan pemerintahan dan layanan administrasi warga di tingkat kecamatan.",
+    "explanation": "Kantor Kecamatan mengoordinasikan pelayanan administrasi kependudukan serta pembangunan antarwilayah desa dan kelurahan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-nkri-03-q7",
+    "skill_id": "pan-B-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "mcq",
+    "prompt": "Dalam sebuah kecamatan tinggal warga dengan beragam profesi seperti petani, nelayan, pedagang, guru, dan perawat. Agar kehidupan di kecamatan tetap makmur dan rukun, sikap antarwarga harus ...",
+    "audio_text": "Dalam sebuah kecamatan tinggal warga dengan beragam profesi. Agar kehidupan makmur dan rukun, bagaimana sikap antarwarga?",
+    "options": [
+      "Saling menghargai pekerjaan masing-masing dan bekerja sama menjaga kepentingan umum",
+      "Menganggap pekerjaan sendiri paling penting dibanding profesi lain",
+      "Hanya mau berbelanja dari tetangga satu suku saja",
+      "Bersaing tidak sehat saat membuka usaha di pasar kecamatan"
+    ],
+    "answer": "Saling menghargai pekerjaan masing-masing dan bekerja sama menjaga kepentingan umum",
+    "hint": "Setiap pekerjaan bermanfaat dan saling membutuhkan satu sama lain.",
+    "explanation": "Keberagaman sosial dan profesi di kecamatan saling melengkapi bila dijaga dengan rasa hormat dan kerja sama.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-nkri-03-q8",
+    "skill_id": "pan-B-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "mcq",
+    "prompt": "Saat musim hujan, wilayah Desa Mekar di Kecamatan Sukaraja terkena banjir, sedangkan Desa Sukaasih di kecamatan yang sama tidak terkena banjir. Wujud kerja sama dalam NKRI yang patut dilakukan warga Desa Sukaasih adalah ...",
+    "audio_text": "Desa Mekar terkena banjir, sementara desa tetangganya dalam satu kecamatan tidak terkena banjir. Apa wujud kerja sama yang tepat?",
+    "options": [
+      "Menggalang bantuan makanan, pakaian layak, dan ikut membersihkan lumpur setelah air surut",
+      "Bersyukur saja tanpa peduli pada kesulitan desa tetangga",
+      "Menutup jalan penghubung antar desa supaya pengungsi tidak lewat",
+      "Menyalahkan warga Desa Mekar di media sosial"
+    ],
+    "answer": "Menggalang bantuan makanan, pakaian layak, dan ikut membersihkan lumpur setelah air surut",
+    "hint": "Desa-desa dalam satu kecamatan dan seluruh NKRI adalah saudara sebangsa.",
+    "explanation": "Membantu desa tetangga yang tertimpa bencana menunjukkan solidaritas dan persatuan dalam bingkai NKRI.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-nkri-03-q9",
+    "skill_id": "pan-B-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "mcq",
+    "prompt": "Mengapa warga dari beragam suku dan budaya yang tinggal di satu kecamatan tetap terikat persatuan dan kesatuan?",
+    "audio_text": "Mengapa warga dari beragam suku dan budaya di satu kecamatan tetap terikat persatuan dan kesatuan?",
+    "options": [
+      "Karena sama-sama menjadi bagian bangsa Indonesia yang berpedoman pada Pancasila dan Bhinneka Tunggal Ika",
+      "Karena semua warga wajib memiliki bahasa daerah yang sama",
+      "Karena dilarang merayakan adat daerah masing-masing",
+      "Karena seluruh warga tinggal dalam satu rumah besar"
+    ],
+    "answer": "Karena sama-sama menjadi bagian bangsa Indonesia yang berpedoman pada Pancasila dan Bhinneka Tunggal Ika",
+    "hint": "Indonesia disatukan oleh Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika.",
+    "explanation": "Persatuan warga terikat oleh kesadaran sebagai bagian dari NKRI yang berlandaskan Pancasila dan semboyan Bhinneka Tunggal Ika.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-nkri-03-q10",
+    "skill_id": "pan-B-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "mcq",
+    "prompt": "Kantor polisi berada di tingkat kecamatan disebut Polsek, sedangkan satuan TNI di tingkat kecamatan yang ikut membantu keamanan dan ketahanan wilayah disebut ...",
+    "audio_text": "Apa nama satuan TNI di tingkat kecamatan yang ikut menjaga keamanan dan membantu warga?",
+    "options": ["Koramil", "Puskesmas", "Kelurahan", "Posyandu"],
+    "answer": "Koramil",
+    "hint": "Kepanjangannya adalah Komando Rayon Militer.",
+    "explanation": "Di tingkat kecamatan terdapat unsur pimpinan wilayah seperti Camat, Kapolsek, dan Danramil (Koramil).",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-nkri-03-q11",
+    "skill_id": "pan-B-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "mcq",
+    "prompt": "Contoh kegiatan di tingkat kecamatan yang mempererat persatuan dalam keberagaman adalah ...",
+    "audio_text": "Manakah contoh kegiatan di tingkat kecamatan yang mempererat persatuan dalam keberagaman?",
+    "options": [
+      "Festival budaya dan lomba gerak jalan peringatan Hari Kemerdekaan RI antar sekolah dan desa",
+      "Melarang warga desa lain memakai fasilitas alun-alun kecamatan",
+      "Pertengkaran antarpendukung lomba sepak bola",
+      "Menutup akses pasar kecamatan bagi pedagang dari kampung sebelah"
+    ],
+    "answer": "Festival budaya dan lomba gerak jalan peringatan Hari Kemerdekaan RI antar sekolah dan desa",
+    "hint": "Kegiatan bersama antarwarga desa/kelurahan menumbuhkan keakraban dan rasa cinta tanah air.",
+    "explanation": "Festival budaya dan lomba kemerdekaan di kecamatan menjadi ajang perjumpaan akrab warga lintas suku dan budaya.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-nkri-03-q12",
+    "skill_id": "pan-B-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "mcq",
+    "prompt": "Saat tim sekolahmu bertanding lomba kebersihan atau olahraga antar-SD se-kecamatan, sikap sportif dan menjaga persatuan NKRI adalah ...",
+    "audio_text": "Saat mengikuti lomba antar-SD se-kecamatan, bagaimana sikap sportif yang menjaga persatuan?",
+    "options": [
+      "Bermain jujur, menyemangati tim sendiri, dan memberi selamat kepada sekolah pemenang",
+      "Mengejek sekolah dari desa lain yang kalah bertanding",
+      "Mengotori lapangan setelah lomba selesai karena kecewa kalah",
+      "Menolak bersalaman dengan peserta dari sekolah lawan"
+    ],
+    "answer": "Bermain jujur, menyemangati tim sendiri, dan memberi selamat kepada sekolah pemenang",
+    "hint": "Lomba antarsekolah bertujuan mempererat persahabatan, bukan permusuhan.",
+    "explanation": "Sportivitas dan menghargai sekolah lain menjaga persatuan pelajar di seluruh kecamatan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-nkri-03-q13",
+    "skill_id": "pan-B-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "mcq",
+    "prompt": "Di alun-alun kecamatan akan diadakan acara pentas rakyat. Warga RW 01 menyiapkan tenda, warga RW 02 menjaga kebersihan, dan pemuda dari berbagai suku menjadi panitia keamanan. Kerja sama semacam ini sangat penting bagi NKRI karena ...",
+    "audio_text": "Warga berbagai RW dan suku bekerja sama menyukseskan acara kecamatan. Mengapa kerja sama ini penting bagi NKRI?",
+    "options": [
+      "Pekerjaan besar selesai lebih ringan dan persatuan antarwarga semakin kuat",
+      "Warga tidak perlu lagi mengenal nama pemimpin wilayahnya",
+      "Hanya satu kelompok saja yang terlihat berjasa di depan Camat",
+      "Acara menjadi berantakan karena terlalu banyak warga yang ikut"
+    ],
+    "answer": "Pekerjaan besar selesai lebih ringan dan persatuan antarwarga semakin kuat",
+    "hint": "Gotong royong adalah ciri khas bangsa Indonesia yang menjaga ketahanan sosial.",
+    "explanation": "Kerja sama lintas lingkungan dan budaya memperkuat persatuan sekaligus menyelesaikan tugas besar dengan cepat.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-B-nkri-03-q14",
+    "skill_id": "pan-B-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "mcq",
+    "prompt": "Desa Sukatani menghasilkan banyak sayuran segar, sementara Desa Muara Indah di kecamatan yang sama berada di pesisir dan menghasilkan ikan laut. Hubungan antardesa yang mencerminkan kerja sama dalam keberagaman adalah ...",
+    "audio_text": "Desa Sukatani menghasilkan sayuran, sedangkan Desa Muara Indah menghasilkan ikan. Bagaimana hubungan antardesa yang mencerminkan kerja sama?",
+    "options": [
+      "Kedua desa saling bertukar dan menjual hasil alam di pasar kecamatan agar kebutuhan semua warga terpenuhi",
+      "Desa Sukatani melarang warganya membeli ikan dari Desa Muara Indah",
+      "Desa Muara Indah merusak jalan menuju Desa Sukatani",
+      "Kedua desa bersaing menutup akses sungai yang mengalir di antara mereka"
+    ],
+    "answer": "Kedua desa saling bertukar dan menjual hasil alam di pasar kecamatan agar kebutuhan semua warga terpenuhi",
+    "hint": "Perbedaan wilayah alam membuat desa-desa di kecamatan saling melengkapi.",
+    "explanation": "Perbedaan bentang alam dan mata pencaharian antardesa justru menjadi kekuatan kerja sama yang menyejahterakan seluruh warga.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-B-nkri-03-q15",
+    "skill_id": "pan-B-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "match",
+    "prompt": "Pasangkan lembaga pelayanan umum di tingkat kecamatan berikut dengan tugasnya!",
+    "audio_text": "Pasangkan lembaga pelayanan di tingkat kecamatan dengan tugasnya.",
+    "options": [
+      "Kantor Kecamatan=Pusat layanan administrasi dan koordinasi pemerintahan kecamatan",
+      "Puskesmas=Pusat layanan kesehatan masyarakat kecamatan",
+      "Polsek=Penjaga keamanan dan ketertiban masyarakat kecamatan"
+    ],
+    "answer": "Kantor Kecamatan=Pusat layanan administrasi dan koordinasi pemerintahan kecamatan|Puskesmas=Pusat layanan kesehatan masyarakat kecamatan|Polsek=Penjaga keamanan dan ketertiban masyarakat kecamatan",
+    "hint": "Cocokkan nama kantor atau lembaga dengan bidang pelayanannya.",
+    "explanation": "Kantor Kecamatan mengurus pemerintahan, Puskesmas mengurus kesehatan, dan Polsek menjaga keamanan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-nkri-03-q16",
+    "skill_id": "pan-B-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "match",
+    "prompt": "Pasangkan wilayah pemerintahan berikut dengan sebutan pemimpinnya!",
+    "audio_text": "Pasangkan wilayah pemerintahan dengan sebutan pemimpinnya.",
+    "options": [
+      "Desa=Kepala Desa",
+      "Kelurahan=Lurah",
+      "Kecamatan=Camat"
+    ],
+    "answer": "Desa=Kepala Desa|Kelurahan=Lurah|Kecamatan=Camat",
+    "hint": "Ingat urutan pemimpin dari desa dan kelurahan hingga kecamatan.",
+    "explanation": "Desa dipimpin Kepala Desa, kelurahan dipimpin Lurah, dan kecamatan dipimpin Camat.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-nkri-03-q17",
+    "skill_id": "pan-B-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "match",
+    "prompt": "Pasangkan bentuk keberagaman di kecamatan dengan contoh kerja sama yang tepat!",
+    "audio_text": "Pasangkan bentuk keberagaman dengan contoh kerja sama yang tepat.",
+    "options": [
+      "Keberagaman suku dan budaya=Menggelar pentas seni Nusantara bersama saat HUT RI",
+      "Keberagaman pekerjaan warga=Petani, pedagang, dan pengrajin saling melengkapi di pasar kecamatan",
+      "Keberagaman lingkungan desa=Warga desa pegunungan dan desa pesisir bekerja sama menjaga aliran sungai"
+    ],
+    "answer": "Keberagaman suku dan budaya=Menggelar pentas seni Nusantara bersama saat HUT RI|Keberagaman pekerjaan warga=Petani, pedagang, dan pengrajin saling melengkapi di pasar kecamatan|Keberagaman lingkungan desa=Warga desa pegunungan dan desa pesisir bekerja sama menjaga aliran sungai",
+    "hint": "Perhatikan jenis keberagaman di sisi kiri dan kegiatan nyatanya di sisi kanan.",
+    "explanation": "Keberagaman suku, pekerjaan, maupun wilayah alam dapat bersatu melalui kerja sama yang saling menguntungkan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-nkri-03-q18",
+    "skill_id": "pan-B-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "order",
+    "prompt": "Urutkan susunan wilayah pemerintahan Indonesia berikut dari yang paling sempit hingga yang paling luas!",
+    "audio_text": "Urutkan susunan wilayah pemerintahan Indonesia dari yang paling sempit hingga yang paling luas.",
+    "options": [
+      "Kecamatan",
+      "RT",
+      "Kabupaten atau Kota",
+      "RW",
+      "Desa atau Kelurahan"
+    ],
+    "answer": "RT,RW,Desa atau Kelurahan,Kecamatan,Kabupaten atau Kota",
+    "hint": "Mulai dari lingkungan tetangga terdekat (RT) sampai gabungan kecamatan (Kabupaten atau Kota).",
+    "explanation": "Susunan wilayah berurutan dari kecil ke luas adalah RT, RW, Desa atau Kelurahan, Kecamatan, lalu Kabupaten atau Kota.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-nkri-03-q19",
+    "skill_id": "pan-B-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "order",
+    "prompt": "Urutkan alur warga yang ingin mengadakan kegiatan kebersihan sungai antardesa dalam satu kecamatan!",
+    "audio_text": "Urutkan alur warga mengadakan kegiatan kebersihan sungai antardesa dalam satu kecamatan.",
+    "options": [
+      "Melaksanakan gotong royong membersihkan bantaran sungai secara bersama",
+      "Menyampaikan rencana kepada Kepala Desa dan Camat untuk dikoordinasikan",
+      "Warga dari desa-desa yang dilalui sungai bermusyawarah menyusun jadwal",
+      "Membagi alat kebersihan dan tugas tiap kelompok secara adil"
+    ],
+    "answer": "Warga dari desa-desa yang dilalui sungai bermusyawarah menyusun jadwal,Menyampaikan rencana kepada Kepala Desa dan Camat untuk dikoordinasikan,Membagi alat kebersihan dan tugas tiap kelompok secara adil,Melaksanakan gotong royong membersihkan bantaran sungai secara bersama",
+    "hint": "Mulai dari musyawarah rencana, koordinasi ke pemimpin wilayah, bagi tugas, lalu aksi gotong royong.",
+    "explanation": "Kerja sama antardesa yang tertib dimulai dengan musyawarah, koordinasi pemerintah desa dan kecamatan, pembagian tugas, lalu pelaksanaan.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-B-nkri-03-q20",
+    "skill_id": "pan-B-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "order",
+    "prompt": "Urutkan cakupan wilayah Indonesia berikut dari lingkungan kecamatan hingga negara kesatuan!",
+    "audio_text": "Urutkan cakupan wilayah dari lingkungan kecamatan hingga negara kesatuan.",
+    "options": [
+      "Provinsi",
+      "Kecamatan",
+      "Negara Kesatuan Republik Indonesia",
+      "Kabupaten atau Kota"
+    ],
+    "answer": "Kecamatan,Kabupaten atau Kota,Provinsi,Negara Kesatuan Republik Indonesia",
+    "hint": "Beberapa kecamatan membentuk kabupaten/kota, lalu provinsi, hingga seluruh NKRI.",
+    "explanation": "Kecamatan berada di dalam kabupaten/kota, kabupaten/kota di dalam provinsi, dan seluruh provinsi membentuk NKRI.",
+    "difficulty": 3
+  }
+]

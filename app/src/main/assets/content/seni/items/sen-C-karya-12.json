@@ -1,0 +1,21 @@
+{
+  "id": "sen-C-karya-12",
+  "cp_ref": "046/H/KR/2025:sen-C-menciptakan",
+  "title": "Poster Pameran Karya Kelas dan Tipografi Kreatif",
+  "prompt": "Ciptakan poster undangan pameran seni kelas dengan gaya huruf kreatif, jadwal acara yang jelas, dan hiasan alat gambar tanpa garis bantu!",
+  "audio_text": "Ciptakan poster undangan pameran seni kelas dengan gaya huruf kreatif. Cantumkan informasi acara yang jelas serta hiasan alat gambar.",
+  "steps": [
+    "Rancang huruf judul Pameran Seni Kelas 6 dengan gaya tipografi unik, misalnya huruf tiga dimensi atau huruf berpola garis.",
+    "Tulis informasi penting secara rapi di bagian tengah atau bawah, seperti hari, tempat di ruang kelas, dan jam pameran.",
+    "Tambahkan ilustrasi benda pendukung seperti palet cat air, kuas, pensil warna, dan bingkai lukisan di sekeliling tulisan.",
+    "Atur ruang kosong agar tulisan tetap nyaman dibaca dan tidak bertumpuk dengan gambar hiasan.",
+    "Padukan warna latar lembut dengan warna huruf utama yang tegas agar seluruh informasi mudah dibaca."
+  ],
+  "guide_type": "none",
+  "reflection_prompts": [
+    "Gaya huruf kreatif seperti apa yang kamu ciptakan untuk judul poster pameran ini?",
+    "Apakah informasi waktu dan tempat pameran sudah cukup jelas dan mudah ditemukan pembaca?",
+    "Bagaimana pengalamanmu merancang tata letak poster secara bebas tanpa garis bantu?"
+  ],
+  "reflection_tags": ["Tipografi kreatif unik", "Informasi acara jelas", "Tata letak seimbang", "Ilustrasi alat seni", "Siap dipamerkan"]
+}

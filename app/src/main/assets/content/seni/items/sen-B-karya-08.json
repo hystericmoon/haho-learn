@@ -1,0 +1,27 @@
+{
+  "id": "sen-B-karya-08",
+  "cp_ref": "046/H/KR/2025:sen-B-menciptakan",
+  "title": "Sketsa Perspektif Jalan dan Pepohonan",
+  "prompt": "Buat sketsa pemandangan jalan lurus yang menyempit ke arah titik hilang di cakrawala! Gambar deretan pohon rindang, tiang lampu taman, dan pagar kayu yang makin mengecil di kejauhan.",
+  "audio_text": "Ayo menggambar sketsa perspektif jalan dan pepohonan! Tentukan satu titik di garis cakrawala, lalu tarik garis jalan dan barisan pohon yang makin kecil ke arah titik itu.",
+  "steps": [
+    "Tarik garis mendatar di tengah bingkai sebagai garis cakrawala dan tandai satu titik hilang di tengahnya.",
+    "Tarik dua garis miring dari titik hilang menuju bagian bawah bingkai untuk membentuk jalan yang melebar ke depan.",
+    "Gambar barisan batang pohon dan lampu taman di tepi kiri dan kanan jalan, makin tinggi dan besar saat mendekati tepi bawah.",
+    "Tambahkan kanopi daun pepohonan, batu tepi jalan, serta bukit atau gunung lembut di garis cakrawala.",
+    "Beri arsiran atau warna yang lebih pekat di bagian depan dan lebih lembut pada benda yang jauh."
+  ],
+  "guide_type": "frame",
+  "reflection_prompts": [
+    "Bagaimana letak titik hilang membantu jalan terlihat memanjang ke kejauhan?",
+    "Apa perbedaan ukuran pohon yang dekat dengan pohon yang paling jauh?",
+    "Detail pemandangan apa yang membuat jalan pada sketsamu tampak asri?"
+  ],
+  "reflection_tags": [
+    "Perspektif terasa dalam",
+    "Garis jalan menyatu tepat",
+    "Ukuran pohon bertahap",
+    "Arsiran jarak jelas",
+    "Pemandangan terasa sejuk"
+  ]
+}

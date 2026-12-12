@@ -1,0 +1,27 @@
+{
+  "id": "sen-B-karya-11",
+  "cp_ref": "046/H/KR/2025:sen-B-menciptakan",
+  "title": "Desain Bendera dan Spanduk Hari Kemerdekaan",
+  "prompt": "Rancang desain spanduk atau umbul-umbul perayaan Hari Kemerdekaan Indonesia untuk halaman sekolah! Padukan bendera merah putih berkibar, pita hias, bunga kertas, dan huruf judul yang tegas dan mudah dibaca.",
+  "audio_text": "Ayo merancang desain bendera dan spanduk Hari Kemerdekaan untuk sekolahmu! Susun gambar bendera merah putih, pita hias, dan tulisan perayaan dengan tata letak yang rapi.",
+  "steps": [
+    "Tentukan bentuk spanduk memanjang atau umbul-umbul bertingkat di dalam bingkai gambar.",
+    "Gambar bendera merah putih yang berkibar rapi beserta tiang atau tali gantungan di sisi kiri dan kanan.",
+    "Tulis kalimat singkat seperti Dirgahayu RI atau Merdeka dengan huruf balok tebal di bagian tengah.",
+    "Tambahkan ornamen bintang, bambu runcing hias, atau rangkaian bunga kertas di sudut spanduk.",
+    "Warnai dengan dominasi merah berani, putih bersih, serta aksen kuning emas agar tampak meriah."
+  ],
+  "guide_type": "frame",
+  "reflection_prompts": [
+    "Mengapa huruf pada spanduk perlu dibuat tebal dan kontras dengan warna dasarnya?",
+    "Hiasan apa yang paling mendukung suasana perayaan kemerdekaan pada desainmu?",
+    "Jika spanduk ini dipasang di gerbang sekolah, bagian mana yang langsung terlihat lebih dulu?"
+  ],
+  "reflection_tags": [
+    "Huruf tegas mudah dibaca",
+    "Tata letak seimbang",
+    "Warna merah putih cerah",
+    "Ornamen perayaan meriah",
+    "Siap jadi desain sekolah"
+  ]
+}

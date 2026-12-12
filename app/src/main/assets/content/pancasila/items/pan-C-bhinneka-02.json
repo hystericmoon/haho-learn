@@ -1,0 +1,346 @@
+[
+  {
+    "id": "pan-C-bhinneka-02-q1",
+    "skill_id": "pan-C-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "mcq",
+    "prompt": "Kata \"harmoni\" dalam keberagaman masyarakat Indonesia berarti ...",
+    "audio_text": "Apa arti kata harmoni dalam keberagaman masyarakat Indonesia?",
+    "options": [
+      "Keselarasan dan kerukunan hidup berdampingan meski berbeda-beda",
+      "Persamaan warna pakaian semua warga setiap hari",
+      "Menghilangkan adat daerah agar sama semua",
+      "Hidup menyendiri tanpa mengenal tetangga"
+    ],
+    "answer": "Keselarasan dan kerukunan hidup berdampingan meski berbeda-beda",
+    "hint": "Bayangkan alat musik berbeda yang dimainkan selaras menghasilkan lagu indah.",
+    "explanation": "Harmoni dalam keberagaman berarti perbedaan suku, agama, dan budaya saling melengkapi untuk menciptakan kehidupan rukun.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-bhinneka-02-q2",
+    "skill_id": "pan-C-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "mcq",
+    "prompt": "Sikap saling menghormati dan membiarkan orang lain beribadah atau berpendapat sesuai keyakinannya disebut ...",
+    "audio_text": "Disebut apakah sikap saling menghormati perbedaan keyakinan dan pendapat orang lain?",
+    "options": ["Toleransi", "Egoisme", "Persaingan", "Prasangka"],
+    "answer": "Toleransi",
+    "hint": "Kata ini sangat penting untuk menjaga kerukunan umat beragama dan antarsuku.",
+    "explanation": "Toleransi adalah sikap menghargai dan menghormati perbedaan demi terciptanya kedamaian bersama.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-bhinneka-02-q3",
+    "skill_id": "pan-C-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "mcq",
+    "prompt": "Contoh sikap menghargai keberagaman agama di lingkungan sekolah adalah ...",
+    "audio_text": "Manakah contoh sikap menghargai keberagaman agama di lingkungan sekolah?",
+    "options": [
+      "Mengucapkan selamat atau ikut menjaga ketenangan saat teman merayakan hari besar agamanya",
+      "Membanding-bandingkan agama teman saat jam istirahat",
+      "Memilih teman kelompok belajar hanya yang seagama",
+      "Mengganggu teman yang sedang berdoa sebelum belajar"
+    ],
+    "answer": "Mengucapkan selamat atau ikut menjaga ketenangan saat teman merayakan hari besar agamanya",
+    "hint": "Toleransi di sekolah ditunjukkan dengan menghormati ibadah dan kebahagiaan teman.",
+    "explanation": "Menjaga ketenangan saat berdoa dan saling menghormati hari besar agama mempererat persahabatan di sekolah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-bhinneka-02-q4",
+    "skill_id": "pan-C-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "mcq",
+    "prompt": "Saat berkomunikasi dengan teman dari berbagai provinsi di Indonesia, kita dipersatukan oleh ...",
+    "audio_text": "Saat berkomunikasi dengan teman dari berbagai provinsi di Indonesia, kita dipersatukan oleh apa?",
+    "options": [
+      "Bahasa Indonesia sebagai bahasa persatuan",
+      "Bahasa daerah satu kota saja",
+      "Isyarat tangan tanpa suara",
+      "Bahasa asing dari negara lain"
+    ],
+    "answer": "Bahasa Indonesia sebagai bahasa persatuan",
+    "hint": "Ingat ikrar ketiga Sumpah Pemuda tahun 1928.",
+    "explanation": "Bahasa Indonesia menjembatani komunikasi seluruh masyarakat Nusantara yang memiliki ratusan bahasa daerah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-bhinneka-02-q5",
+    "skill_id": "pan-C-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "mcq",
+    "prompt": "Salah satu manfaat keberagaman suku dan budaya bagi bangsa Indonesia adalah ...",
+    "audio_text": "Apa salah satu manfaat keberagaman suku dan budaya bagi bangsa Indonesia?",
+    "options": [
+      "Menjadi kekayaan budaya nasional yang membanggakan dan menarik wisatawan",
+      "Membuat warga sulit bekerja sama membangun desa",
+      "Menyebabkan peraturan lalu lintas berbeda tiap kilometer",
+      "Mengurangi jumlah makanan khas Nusantara"
+    ],
+    "answer": "Menjadi kekayaan budaya nasional yang membanggakan dan menarik wisatawan",
+    "hint": "Keberagaman tarian, kuliner, dan kerajinan membuat Indonesia kaya dan unik.",
+    "explanation": "Keragaman budaya merupakan aset bangsa yang memperkaya identitas Indonesia dan mendorong pariwisata.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-bhinneka-02-q6",
+    "skill_id": "pan-C-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "mcq",
+    "prompt": "Jika melihat teman diejek karena warna kulit atau logat bicaranya, tindakan yang tepat sesuai Bhinneka Tunggal Ika adalah ...",
+    "audio_text": "Jika melihat teman diejek karena warna kulit atau logat bicaranya, tindakan apa yang tepat?",
+    "options": [
+      "Membela teman yang diejek dan mengingatkan pelaku bahwa semua anak setara",
+      "Ikut tertawa agar dianggap kompak",
+      "Diam saja dan menjauhi teman yang diejek",
+      "Merekam kejadian itu untuk disebarluaskan"
+    ],
+    "answer": "Membela teman yang diejek dan mengingatkan pelaku bahwa semua anak setara",
+    "hint": "Setiap anak berhak diperlakukan ramah tanpa perundungan.",
+    "explanation": "Menolak ejekan terhadap perbedaan fisik atau logat menjaga kehormatan sesama dan keharmonisan kelas.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-bhinneka-02-q7",
+    "skill_id": "pan-C-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "match",
+    "prompt": "Pasangkan bentuk keberagaman di masyarakat dengan sikap harmoni yang tepat!",
+    "audio_text": "Pasangkan bentuk keberagaman di masyarakat dengan sikap harmoni yang tepat.",
+    "options": [
+      "Keberagaman agama=Saling menjaga ketenangan saat waktu ibadah berlangsung",
+      "Keberagaman suku dan bahasa=Menggunakan bahasa Indonesia yang santun saat berkumpul",
+      "Keberagaman pekerjaan orang tua=Menghargai setiap profesi yang halal dan bermanfaat"
+    ],
+    "answer": "Keberagaman agama=Saling menjaga ketenangan saat waktu ibadah berlangsung|Keberagaman suku dan bahasa=Menggunakan bahasa Indonesia yang santun saat berkumpul|Keberagaman pekerjaan orang tua=Menghargai setiap profesi yang halal dan bermanfaat",
+    "hint": "Cocokkan jenis perbedaan dengan cara menghormatinya.",
+    "explanation": "Sikap hormat pada agama, bahasa, dan profesi menciptakan lingkungan masyarakat yang damai.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-bhinneka-02-q8",
+    "skill_id": "pan-C-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "order",
+    "prompt": "Urutkan langkah membangun persahabatan harmonis saat baru mengenal teman dari daerah lain!",
+    "audio_text": "Urutkan langkah membangun persahabatan harmonis saat baru mengenal teman dari daerah lain.",
+    "options": [
+      "Bermain dan belajar bersama tanpa membedakan asal daerah",
+      "Menyapa dengan ramah dan menanyakan namanya",
+      "Mendengarkan cerita tentang kebiasaan daerahnya dengan antusias"
+    ],
+    "answer": "Menyapa dengan ramah dan menanyakan namanya,Mendengarkan cerita tentang kebiasaan daerahnya dengan antusias,Bermain dan belajar bersama tanpa membedakan asal daerah",
+    "hint": "Mulai dari menyapa, saling mengenal budaya, lalu beraktivitas bersama.",
+    "explanation": "Persahabatan tumbuh dari sapaan hangat, rasa ingin tahu yang santun, dan kebersamaan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-bhinneka-02-q9",
+    "skill_id": "pan-C-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "mcq",
+    "prompt": "Sikap menganggap suku atau budaya sendiri paling unggul sambil merendahkan budaya lain disebut sikap ...",
+    "audio_text": "Disebut apakah sikap menganggap budaya sendiri paling unggul sambil merendahkan budaya lain?",
+    "options": ["Etnosentrisme", "Nasionalisme", "Toleransi", "Gotong royong"],
+    "answer": "Etnosentrisme",
+    "hint": "Kata ini berawalan etno yang berarti suku atau etnis.",
+    "explanation": "Etnosentrisme berbahaya bagi persatuan karena memicu prasangka dan meremehkan budaya saudara sebangsa.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-bhinneka-02-q10",
+    "skill_id": "pan-C-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "mcq",
+    "prompt": "Saat bekerja dalam kelompok yang anggotanya memiliki kemampuan dan kebiasaan berbeda, cara agar kelompok tetap harmonis adalah ...",
+    "audio_text": "Saat bekerja dalam kelompok yang anggotanya berbeda kebiasaan, bagaimana cara agar kelompok tetap harmonis?",
+    "options": [
+      "Membagi tugas sesuai kelebihan masing-masing anggota dengan adil",
+      "Menyuruh satu anak yang paling pintar mengerjakan semuanya",
+      "Memisahkan anggota yang berbeda pendapat ke pojok kelas",
+      "Membiarkan tugas kelompok tidak selesai tepat waktu"
+    ],
+    "answer": "Membagi tugas sesuai kelebihan masing-masing anggota dengan adil",
+    "hint": "Perbedaan bakat justru membuat tim semakin kuat jika dipadukan.",
+    "explanation": "Menghargai keahlian tiap anggota membuat kerja kelompok terasa ringan, adil, dan kompak.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-bhinneka-02-q11",
+    "skill_id": "pan-C-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "mcq",
+    "prompt": "Di sebuah kampung, warga berasal dari berbagai suku. Setiap akhir bulan mereka mengadakan makan bersama dengan membawa masakan khas daerah masing-masing. Kegiatan ini bermanfaat untuk ...",
+    "audio_text": "Apa manfaat kegiatan makan bersama dengan masakan khas daerah masing-masing di lingkungan warga?",
+    "options": [
+      "Mempererat keakraban dan mengenalkan kekayaan budaya antarwarga",
+      "Mencari masakan daerah mana yang paling mahal harganya",
+      "Membuat warga hanya bergaul dengan sesama suku",
+      "Menghabiskan waktu tanpa hasil yang berguna"
+    ],
+    "answer": "Mempererat keakraban dan mengenalkan kekayaan budaya antarwarga",
+    "hint": "Berbagi hidangan membuat tetangga saling mengenal dengan hangat.",
+    "explanation": "Pertemuan lintas budaya seperti festival kuliner kampung menumbuhkan rasa kekeluargaan dan saling menghargai.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-bhinneka-02-q12",
+    "skill_id": "pan-C-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "mcq",
+    "prompt": "Mengapa perbedaan pendapat di antara warga yang berbeda latar belakang tidak seharusnya menimbulkan permusuhan?",
+    "audio_text": "Mengapa perbedaan pendapat di masyarakat tidak seharusnya menimbulkan permusuhan?",
+    "options": [
+      "Karena perbedaan dapat dibicarakan lewat musyawarah untuk mencari solusi terbaik",
+      "Karena hanya satu orang yang boleh berbicara di kampung",
+      "Karena semua warga wajib memiliki pendapat yang sama persis",
+      "Karena perbedaan pendapat tidak pernah terjadi di Indonesia"
+    ],
+    "answer": "Karena perbedaan dapat dibicarakan lewat musyawarah untuk mencari solusi terbaik",
+    "hint": "Banyak sudut pandang justru membantu menemukan ide yang lebih baik.",
+    "explanation": "Musyawarah yang santun mengubah perbedaan pandangan menjadi gagasan kaya demi kebaikan bersama.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-bhinneka-02-q13",
+    "skill_id": "pan-C-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "mcq",
+    "prompt": "Contoh menjaga harmoni keberagaman terhadap teman penyandang disabilitas di sekolah adalah ...",
+    "audio_text": "Manakah contoh menjaga harmoni keberagaman terhadap teman penyandang disabilitas di sekolah?",
+    "options": [
+      "Membantu akses jalan atau tempat duduk dengan tulus dan mengajak bermain bersama",
+      "Melarangnya ikut kegiatan kelas agar tidak merepotkan",
+      "Menatapnya terus-menerus sambil berbisik",
+      "Mengejek keterbatasannya saat jam istirahat"
+    ],
+    "answer": "Membantu akses jalan atau tempat duduk dengan tulus dan mengajak bermain bersama",
+    "hint": "Sekolah inklusif merangkul semua anak dengan hormat dan kasih sayang.",
+    "explanation": "Memberi dukungan tulus dan kesempatan setara membuat teman disabilitas merasa diterima sebagai bagian keluarga kelas.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-bhinneka-02-q14",
+    "skill_id": "pan-C-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "mcq",
+    "prompt": "Pada kitab Sutasoma karya Mpu Tantular, semboyan Bhinneka Tunggal Ika awalnya mengajarkan kerukunan antara ...",
+    "audio_text": "Pada kitab Sutasoma karya Mpu Tantular, semboyan Bhinneka Tunggal Ika awalnya mengajarkan kerukunan antara siapa?",
+    "options": [
+      "Pemeluk agama Hindu Siwa dan Buddha di masa Kerajaan Majapahit",
+      "Pedagang dari Eropa dan Asia Timur",
+      "Pelaut di wilayah Laut Jawa dan Selat Malaka",
+      "Petani padi dan nelayan pesisir saja"
+    ],
+    "answer": "Pemeluk agama Hindu Siwa dan Buddha di masa Kerajaan Majapahit",
+    "hint": "Semboyan ini lahir pada masa Kerajaan Majapahit abad ke-14.",
+    "explanation": "Mpu Tantular menulis kalimat Bhinneka Tunggal Ika Tan Hana Dharma Mangrwa untuk merukunkan umat Siwa dan Buddha di Majapahit.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-bhinneka-02-q15",
+    "skill_id": "pan-C-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "match",
+    "prompt": "Pasangkan istilah terkait keberagaman dengan artinya yang tepat!",
+    "audio_text": "Pasangkan istilah terkait keberagaman dengan artinya yang tepat.",
+    "options": [
+      "Toleransi=Sikap menghormati perbedaan keyakinan dan kebiasaan orang lain",
+      "Inklusif=Terbuka menerima semua orang tanpa membeda-bedakan",
+      "Prasangka=Penilaian buruk kepada seseorang sebelum mengenalnya"
+    ],
+    "answer": "Toleransi=Sikap menghormati perbedaan keyakinan dan kebiasaan orang lain|Inklusif=Terbuka menerima semua orang tanpa membeda-bedakan|Prasangka=Penilaian buruk kepada seseorang sebelum mengenalnya",
+    "hint": "Bedakan sikap positif (toleransi, inklusif) dan sikap negatif yang harus dihindari (prasangka).",
+    "explanation": "Toleransi dan sikap inklusif membangun harmoni, sedangkan prasangka harus dihindari agar tidak merusak kerukunan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-bhinneka-02-q16",
+    "skill_id": "pan-C-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "order",
+    "prompt": "Urutkan cara menyikapi kesalahpahaman akibat perbedaan kebiasaan adat antarteman!",
+    "audio_text": "Urutkan cara menyikapi kesalahpahaman akibat perbedaan kebiasaan adat antarteman.",
+    "options": [
+      "Saling meminta maaf dan tetap bersahabat rukun",
+      "Menanyakan maksud kebiasaan tersebut dengan nada ramah",
+      "Menahan diri agar tidak langsung marah atau berburuk sangka"
+    ],
+    "answer": "Menahan diri agar tidak langsung marah atau berburuk sangka,Menanyakan maksud kebiasaan tersebut dengan nada ramah,Saling meminta maaf dan tetap bersahabat rukun",
+    "hint": "Mulai dari menenangkan diri, bertanya baik-baik, lalu berdamai.",
+    "explanation": "Mengendalikan emosi dan bertanya dengan sopan mencegah kesalahpahaman berkembang menjadi pertengkaran.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-bhinneka-02-q17",
+    "skill_id": "pan-C-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "mcq",
+    "prompt": "Mengapa Bhinneka Tunggal Ika bukan berarti kita harus menghapus perbedaan agar menjadi seragam?",
+    "audio_text": "Mengapa Bhinneka Tunggal Ika bukan berarti menghapus perbedaan agar menjadi seragam?",
+    "options": [
+      "Karena kekayaan budaya dan jati diri tiap daerah tetap dihargai dalam satu ikatan bangsa",
+      "Karena masyarakat tidak mampu belajar hal baru",
+      "Karena aturan negara melarang adanya persamaan hak",
+      "Karena setiap daerah ingin berdiri menjadi negara sendiri"
+    ],
+    "answer": "Karena kekayaan budaya dan jati diri tiap daerah tetap dihargai dalam satu ikatan bangsa",
+    "hint": "Persatuan tidak sama dengan penyeragaman.",
+    "explanation": "Bhinneka Tunggal Ika mengakui keberagaman sebagai anugerah sambil mengikatnya dalam tujuan persatuan Indonesia.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-C-bhinneka-02-q18",
+    "skill_id": "pan-C-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "mcq",
+    "prompt": "Di media sosial atau grup percakapan kelas, beredar pesan ejekan terhadap adat suatu daerah. Sebagai pelajar kelas 6 yang memahami Bhinneka Tunggal Ika, sikap terbaikmu adalah ...",
+    "audio_text": "Jika beredar pesan ejekan terhadap adat suatu daerah di grup kelas, apa sikap terbaikmu?",
+    "options": [
+      "Tidak ikut menyebarkannya dan mengingatkan teman secara santun agar menjaga persatuan",
+      "Ikut mengirim stiker tertawa supaya dianggap seru",
+      "Meneruskan pesan tersebut ke grup sekolah lain",
+      "Membalas dengan mengejek adat daerah pengirim pesan"
+    ],
+    "answer": "Tidak ikut menyebarkannya dan mengingatkan teman secara santun agar menjaga persatuan",
+    "hint": "Memutus rantai ejekan dan mengingatkan dengan lembut menjaga ruang belajar tetap aman.",
+    "explanation": "Menolak menyebarkan ujaran kebencian dan menasihati dengan santun melindungi kerukunan di ruang digital maupun kelas.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-C-bhinneka-02-q19",
+    "skill_id": "pan-C-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "match",
+    "prompt": "Pasangkan situasi konflik kecil di sekolah dengan penyelesaian berlandaskan Bhinneka Tunggal Ika!",
+    "audio_text": "Pasangkan situasi konflik kecil di sekolah dengan penyelesaian berlandaskan Bhinneka Tunggal Ika.",
+    "options": [
+      "Perbedaan jadwal acara pentas dan waktu ibadah=Menyesuaikan jadwal pentas agar semua siswa tetap bisa beribadah",
+      "Bingung memilih lagu pembuka acara lintas kelas=Memilih lagu Indonesia Raya atau medley lagu daerah Nusantara",
+      "Siswa baru kesulitan memahami istilah daerah setempat=Menjelaskan artinya dengan ramah memakai bahasa Indonesia"
+    ],
+    "answer": "Perbedaan jadwal acara pentas dan waktu ibadah=Menyesuaikan jadwal pentas agar semua siswa tetap bisa beribadah|Bingung memilih lagu pembuka acara lintas kelas=Memilih lagu Indonesia Raya atau medley lagu daerah Nusantara|Siswa baru kesulitan memahami istilah daerah setempat=Menjelaskan artinya dengan ramah memakai bahasa Indonesia",
+    "hint": "Pilih solusi yang adil dan membuat semua pihak merasa dihargai.",
+    "explanation": "Penyelesaian yang adil dan inklusif menjaga kebahagiaan seluruh warga sekolah.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-C-bhinneka-02-q20",
+    "skill_id": "pan-C-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "order",
+    "prompt": "Urutkan proses mewujudkan harmoni keberagaman di lingkungan RT!",
+    "audio_text": "Urutkan proses mewujudkan harmoni keberagaman di lingkungan RT.",
+    "options": [
+      "Merayakan kedamaian kampung lewat kegiatan bersama yang inklusif",
+      "Mengenal tetangga sekitar dengan sapaan hangat tanpa pilih kasih",
+      "Saling menghormati aturan ibadah dan adat tiap keluarga"
+    ],
+    "answer": "Mengenal tetangga sekitar dengan sapaan hangat tanpa pilih kasih,Saling menghormati aturan ibadah dan adat tiap keluarga,Merayakan kedamaian kampung lewat kegiatan bersama yang inklusif",
+    "hint": "Mulai dari saling mengenal, saling menghormati, hingga berkegiatan bersama.",
+    "explanation": "Harmoni sosial dibangun bertahap dari perkenalan yang ramah, rasa hormat, hingga kebersamaan warga.",
+    "difficulty": 3
+  }
+]

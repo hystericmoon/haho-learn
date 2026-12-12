@@ -1,0 +1,341 @@
+[
+  {
+    "id": "pai-A-sejarah-02-q1",
+    "skill_id": "pai-A-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "mcq",
+    "prompt": "Nabi Nuh a.s. berdakwah mengajak kaumnya untuk meninggalkan berhala dan hanya menyembah ...",
+    "audio_text": "Nabi Nuh berdakwah mengajak kaumnya untuk meninggalkan berhala dan hanya menyembah siapa? Pilih: Allah Taala, Matahari, Patung batu, atau Raja.",
+    "options": ["Allah Taala", "Matahari", "Patung batu", "Raja"],
+    "answer": "Allah Taala",
+    "hint": "Semua nabi dan rasul mengajarkan tauhid, yaitu menyembah hanya kepada Allah.",
+    "explanation": "Dakwah utama Nabi Nuh a.s. adalah mengajak kaumnya beribadah hanya kepada Allah Taala.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-sejarah-02-q2",
+    "skill_id": "pai-A-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "mcq",
+    "prompt": "Meskipun sering diejek oleh kaumnya saat berdakwah selama ratusan tahun, sikap Nabi Nuh a.s. tetap ...",
+    "audio_text": "Meskipun sering diejek oleh kaumnya saat berdakwah selama ratusan tahun, sikap Nabi Nuh tetap bagaimana? Pilih: Sabar dan teguh hati, Mudah marah, Menyerah berdakwah, atau Ikut menyembah patung.",
+    "options": [
+      "Sabar dan teguh hati",
+      "Mudah marah",
+      "Menyerah berdakwah",
+      "Ikut menyembah patung"
+    ],
+    "answer": "Sabar dan teguh hati",
+    "hint": "Nabi Nuh termasuk rasul Ulul Azmi yang memiliki keteguhan luar biasa.",
+    "explanation": "Keteladanan utama Nabi Nuh a.s. adalah kesabaran dan keteguhan dalam berdakwah siang dan malam.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-sejarah-02-q3",
+    "skill_id": "pai-A-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "mcq",
+    "prompt": "Atas perintah Allah Taala, Nabi Nuh a.s. membuat sebuah ... yang sangat besar.",
+    "audio_text": "Atas perintah Allah Taala, Nabi Nuh membuat sebuah apa yang sangat besar? Pilih: Kapal atau bahtera, Istana tinggi, Menara batu, atau Jembatan panjang.",
+    "options": [
+      "Kapal atau bahtera",
+      "Istana tinggi",
+      "Menara batu",
+      "Jembatan panjang"
+    ],
+    "answer": "Kapal atau bahtera",
+    "hint": "Digunakan untuk menyelamatkan orang beriman ketika banjir besar datang.",
+    "explanation": "Nabi Nuh a.s. menaati perintah Allah membuat kapal besar meskipun kaumnya mengejeknya.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-sejarah-02-q4",
+    "skill_id": "pai-A-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "mcq",
+    "prompt": "Ketika banjir besar melanda kaum Nabi Nuh a.s., siapa saja yang diselamatkan Allah di dalam kapal?",
+    "audio_text": "Ketika banjir besar melanda kaum Nabi Nuh, siapa saja yang diselamatkan Allah di dalam kapal? Pilih: Nabi Nuh dan orang beriman, Orang yang sombong, Penyembah berhala, atau Orang yang mengejek nabi.",
+    "options": [
+      "Nabi Nuh dan orang beriman",
+      "Orang yang sombong",
+      "Penyembah berhala",
+      "Orang yang mengejek nabi"
+    ],
+    "answer": "Nabi Nuh dan orang beriman",
+    "hint": "Allah menolong hamba-hamba yang beriman dan taat kepada-Nya.",
+    "explanation": "Allah menyelamatkan Nabi Nuh a.s., orang-orang beriman, serta sepasang hewan dari berbagai jenis.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-sejarah-02-q5",
+    "skill_id": "pai-A-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "mcq",
+    "prompt": "Sejak kecil, Nabi Ibrahim a.s. gemar memperhatikan alam dan meyakini bahwa bintang, bulan, dan matahari bukanlah Tuhan karena semuanya bisa ...",
+    "audio_text": "Sejak kecil, Nabi Ibrahim gemar memperhatikan alam dan meyakini bahwa bintang, bulan, dan matahari bukanlah Tuhan karena semuanya bisa bagaimana? Pilih: Terbenam dan lenyap, Berbicara keras, Berjalan di darat, atau Membuat hujan sendiri.",
+    "options": [
+      "Terbenam dan lenyap",
+      "Berbicara keras",
+      "Berjalan di darat",
+      "Membuat hujan sendiri"
+    ],
+    "answer": "Terbenam dan lenyap",
+    "hint": "Aku tidak menyukai sesuatu yang tenggelam atau lenyap.",
+    "explanation": "Nabi Ibrahim a.s. memahami bahwa hanya Allah Pencipta langit dan bumi yang kekal dan berhak disembah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-sejarah-02-q6",
+    "skill_id": "pai-A-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "mcq",
+    "prompt": "Nabi Ibrahim a.s. menyampaikan dengan lembut kepada ayah dan kaumnya agar tidak menyembah patung berhala karena patung tidak bisa mendengar dan tidak bisa ...",
+    "audio_text": "Nabi Ibrahim menyampaikan dengan lembut kepada ayah dan kaumnya agar tidak menyembah patung berhala karena patung tidak bisa mendengar dan tidak bisa apa? Pilih: Memberi manfaat atau bahaya, Terbuat dari batu, Berdiri diam di tempat, atau Dilihat mata.",
+    "options": [
+      "Memberi manfaat atau bahaya",
+      "Terbuat dari batu",
+      "Berdiri diam di tempat",
+      "Dilihat mata"
+    ],
+    "answer": "Memberi manfaat atau bahaya",
+    "hint": "Patung hanyalah benda mati buatan manusia.",
+    "explanation": "Patung tidak dapat melihat, mendengar, ataupun menolong penyembahnya sedikit pun.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-sejarah-02-q7",
+    "skill_id": "pai-A-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "mcq",
+    "prompt": "Ketika Nabi Ibrahim a.s. dilemparkan oleh raja yang zalim ke dalam kobaran api besar, Allah Taala menyelamatkannya dengan menjadikan api itu ...",
+    "audio_text": "Ketika Nabi Ibrahim dilemparkan oleh raja yang zalim ke dalam kobaran api besar, Allah Taala menyelamatkannya dengan menjadikan api itu bagaimana? Pilih: Dingin dan menyelamatkan, Semakin panas membakar, Berubah menjadi batu, atau Terbang ke langit.",
+    "options": [
+      "Dingin dan menyelamatkan",
+      "Semakin panas membakar",
+      "Berubah menjadi batu",
+      "Terbang ke langit"
+    ],
+    "answer": "Dingin dan menyelamatkan",
+    "hint": "Qulna ya naru kuni bardan wa salaman 'ala Ibrahim.",
+    "explanation": "Atas kekuasaan Allah, api menjadi dingin dan membawa keselamatan bagi Nabi Ibrahim a.s.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-sejarah-02-q8",
+    "skill_id": "pai-A-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "mcq",
+    "prompt": "Bersama putranya yang bernama Nabi Ismail a.s., Nabi Ibrahim a.s. meninggikan fondasi bangunan suci di Makkah yaitu ...",
+    "audio_text": "Bersama putranya yang bernama Nabi Ismail, Nabi Ibrahim meninggikan fondasi bangunan suci di Makkah yaitu apa? Pilih: Ka'bah, Istana kerajaan, Pasar kota, atau Pelabuhan kapal.",
+    "options": [
+      "Ka'bah",
+      "Istana kerajaan",
+      "Pasar kota",
+      "Pelabuhan kapal"
+    ],
+    "answer": "Ka'bah",
+    "hint": "Bangunan ini menjadi kiblat salat umat Islam di seluruh dunia.",
+    "explanation": "Nabi Ibrahim a.s. dan Nabi Ismail a.s. bekerja sama membangun Ka'bah dan berdoa agar amal mereka diterima Allah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-sejarah-02-q9",
+    "skill_id": "pai-A-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "mcq",
+    "prompt": "Putra Nabi Nuh a.s. yang menolak ajakan ayahnya naik ke kapal dan memilih mendaki gunung karena mengira air tidak akan mencapainya akhirnya ...",
+    "audio_text": "Putra Nabi Nuh yang menolak ajakan ayahnya naik ke kapal dan memilih mendaki gunung karena mengira air tidak akan mencapainya akhirnya bagaimana? Pilih: Tenggelam dalam banjir besar, Selamat sampai ke puncak, Terbang di atas awan, atau Kembali pulang ke rumah.",
+    "options": [
+      "Tenggelam dalam banjir besar",
+      "Selamat sampai ke puncak",
+      "Terbang di atas awan",
+      "Kembali pulang ke rumah"
+    ],
+    "answer": "Tenggelam dalam banjir besar",
+    "hint": "Tidak ada pelindung dari ketetapan Allah kecuali dengan beriman dan taat.",
+    "explanation": "Kisah ini mengajarkan bahwa keselamatan hanya datang dengan keimanan dan ketaatan kepada Allah, bukan kesombongan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-sejarah-02-q10",
+    "skill_id": "pai-A-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "mcq",
+    "prompt": "Ucapan tawakal Nabi Ibrahim a.s. saat menghadapi cobaan berat berupa api yang menyala adalah Hasbunallahu wa ni'mal wakil yang artinya cukuplah ... sebagai penolong kami.",
+    "audio_text": "Ucapan tawakal Nabi Ibrahim saat menghadapi cobaan berat berupa api yang menyala adalah Hasbunallahu wa ni'mal wakil yang artinya cukuplah siapa sebagai penolong kami? Pilih: Allah, Pasukan tentara, Raja negeri, atau Harta benda.",
+    "options": ["Allah", "Pasukan tentara", "Raja negeri", "Harta benda"],
+    "answer": "Allah",
+    "hint": "Tawakal berarti berserah diri sepenuhnya kepada Allah.",
+    "explanation": "Nabi Ibrahim a.s. hanya bergantung kepada Allah dalam keadaan paling sulit sekalipun.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-sejarah-02-q11",
+    "skill_id": "pai-A-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "mcq",
+    "prompt": "Saat berdialog dengan ayahnya yang membuat patung berhala, cara berbicara Nabi Ibrahim a.s. kepada orang tua adalah ...",
+    "audio_text": "Saat berdialog dengan ayahnya yang membuat patung berhala, cara berbicara Nabi Ibrahim kepada orang tua adalah bagaimana? Pilih: Lembut santun dan penuh kasih, Keras dan membentak, Mengejek dan tertawa, atau Memaksa dengan marah.",
+    "options": [
+      "Lembut santun dan penuh kasih",
+      "Keras dan membentak",
+      "Mengejek dan tertawa",
+      "Memaksa dengan marah"
+    ],
+    "answer": "Lembut santun dan penuh kasih",
+    "hint": "Beliau memanggil ayahnya dengan sebutan wahai ayahku.",
+    "explanation": "Nabi Ibrahim a.s. tetap menjaga adab sopan santun kepada ayah meskipun berbeda keyakinan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-sejarah-02-q12",
+    "skill_id": "pai-A-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "mcq",
+    "prompt": "Keteladanan ketaatan Nabi Ibrahim a.s. dan Nabi Ismail a.s. saat Allah mengganti ujian penyembelihan dengan seekor domba kini dikenang umat Islam setiap Hari Raya ...",
+    "audio_text": "Keteladanan ketaatan Nabi Ibrahim dan Nabi Ismail saat Allah mengganti ujian penyembelihan dengan seekor domba kini dikenang umat Islam setiap Hari Raya apa? Pilih: Iduladha, Maulid, Tahun Baru, atau Hari Sekolah.",
+    "options": ["Iduladha", "Maulid", "Tahun Baru", "Hari Sekolah"],
+    "answer": "Iduladha",
+    "hint": "Pada hari raya ini umat Islam melaksanakan salat Id dan berkurban.",
+    "explanation": "Ibadah kurban pada Hari Raya Iduladha meneladani keikhlasan dan ketaatan Nabi Ibrahim a.s. serta Nabi Ismail a.s.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-sejarah-02-q13",
+    "skill_id": "pai-A-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "match",
+    "prompt": "Pasangkan kisah Nabi Nuh a.s. dan Nabi Ibrahim a.s. dengan peristiwanya!",
+    "audio_text": "Pasangkan kisah nabi dengan peristiwanya: Nabi Nuh a.s., Nabi Ibrahim a.s., dan Nabi Ismail a.s.",
+    "options": [
+      "Nabi Nuh a.s.=Membuat bahtera atas perintah Allah",
+      "Nabi Ibrahim a.s.=Diselamatkan dari kobaran api besar",
+      "Nabi Ismail a.s.=Membantu ayahnya membangun Ka'bah"
+    ],
+    "answer": "Nabi Nuh a.s.=Membuat bahtera atas perintah Allah|Nabi Ibrahim a.s.=Diselamatkan dari kobaran api besar|Nabi Ismail a.s.=Membantu ayahnya membangun Ka'bah",
+    "hint": "Cocokkan setiap nabi dengan peristiwa terkenal dalam Al-Qur'an.",
+    "explanation": "Kisah para nabi dalam Al-Qur'an penuh hikmah tentang kesabaran, tauhid, dan ketaatan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-sejarah-02-q14",
+    "skill_id": "pai-A-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "match",
+    "prompt": "Pasangkan sikap teladan para nabi dengan penerapannya di kehidupan kita!",
+    "audio_text": "Pasangkan sikap teladan para nabi dengan penerapannya: Sabar seperti Nabi Nuh, Tawakal seperti Nabi Ibrahim, dan Santun kepada orang tua.",
+    "options": [
+      "Sabar seperti Nabi Nuh=Tidak mudah putus asa saat belajar",
+      "Tawakal seperti Nabi Ibrahim=Berdoa dan yakin akan pertolongan Allah",
+      "Santun kepada orang tua=Berbicara lembut dan tidak membentak"
+    ],
+    "answer": "Sabar seperti Nabi Nuh=Tidak mudah putus asa saat belajar|Tawakal seperti Nabi Ibrahim=Berdoa dan yakin akan pertolongan Allah|Santun kepada orang tua=Berbicara lembut dan tidak membentak",
+    "hint": "Teladani akhlak mulia para nabi dalam kegiatan sehari-hari.",
+    "explanation": "Belajar sejarah nabi bertujuan meneladani kesabaran, tawakal, dan akhlak baik mereka.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-sejarah-02-q15",
+    "skill_id": "pai-A-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "order",
+    "prompt": "Urutkan peristiwa dalam kisah Nabi Nuh a.s. dari awal hingga akhir!",
+    "audio_text": "Urutkan peristiwa dalam kisah Nabi Nuh: Banjir besar datang dan kapal berlayar selamat, Nabi Nuh berdakwah dengan sabar, Nabi Nuh membuat bahtera atas perintah Allah.",
+    "options": [
+      "Banjir besar datang dan kapal berlayar selamat",
+      "Nabi Nuh berdakwah dengan sabar",
+      "Nabi Nuh membuat bahtera atas perintah Allah"
+    ],
+    "answer": "Nabi Nuh berdakwah dengan sabar,Nabi Nuh membuat bahtera atas perintah Allah,Banjir besar datang dan kapal berlayar selamat",
+    "hint": "Mulai dari berdakwah, lalu membangun kapal, kemudian banjir besar.",
+    "explanation": "Nabi Nuh berdakwah ratusan tahun, lalu membuat kapal atas perintah Allah hingga selamat dari banjir.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-sejarah-02-q16",
+    "skill_id": "pai-A-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "order",
+    "prompt": "Urutkan benda langit yang diamati Nabi Ibrahim a.s. dari malam hingga siang saat mencari kebenaran!",
+    "audio_text": "Urutkan benda langit yang diamati Nabi Ibrahim: Bulan yang lebih terang di malam hari, Matahari yang terbit di siang hari, Bintang yang muncul saat malam mulai gelap.",
+    "options": [
+      "Bulan yang lebih terang di malam hari",
+      "Matahari yang terbit di siang hari",
+      "Bintang yang muncul saat malam mulai gelap"
+    ],
+    "answer": "Bintang yang muncul saat malam mulai gelap,Bulan yang lebih terang di malam hari,Matahari yang terbit di siang hari",
+    "hint": "Mulai dari bintang, lalu bulan, kemudian matahari.",
+    "explanation": "Dalam Surah Al-An'am, Nabi Ibrahim melihat bintang, lalu bulan, lalu matahari, dan menyimpulkan semuanya ciptaan Allah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-sejarah-02-q17",
+    "skill_id": "pai-A-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "mcq",
+    "prompt": "Ketika kamu diejek teman karena rajin salat dan membaca Al-Qur'an, sikap yang meneladani kesabaran Nabi Nuh a.s. adalah ...",
+    "audio_text": "Ketika kamu diejek teman karena rajin salat dan membaca Al-Qur'an, sikap yang meneladani kesabaran Nabi Nuh adalah apa? Pilih: Tetap istikamah beribadah dan mendoakan kebaikan, Berhenti salat agar tidak diejek, Membalas dengan kata kasar, atau Merusak barang milik teman.",
+    "options": [
+      "Tetap istikamah beribadah dan mendoakan kebaikan",
+      "Berhenti salat agar tidak diejek",
+      "Membalas dengan kata kasar",
+      "Merusak barang milik teman"
+    ],
+    "answer": "Tetap istikamah beribadah dan mendoakan kebaikan",
+    "hint": "Nabi Nuh tetap teguh melaksanakan perintah Allah meski diejek kaumnya.",
+    "explanation": "Meneladani Nabi Nuh a.s. berarti tetap teguh dalam kebaikan dan tidak membalas ejekan dengan keburukan.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-A-sejarah-02-q18",
+    "skill_id": "pai-A-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "mcq",
+    "prompt": "Pelajaran tauhid terbesar dari kisah Nabi Ibrahim a.s. yang berani menolak penyembahan patung berhala adalah ...",
+    "audio_text": "Pelajaran tauhid terbesar dari kisah Nabi Ibrahim yang berani menolak penyembahan patung berhala adalah apa? Pilih: Hanya Allah Yang berhak disembah dan dimintai pertolongan, Benda pusaka memiliki kekuatan gaib, Manusia boleh menyembah matahari, atau Patung bisa mengabulkan doa.",
+    "options": [
+      "Hanya Allah Yang berhak disembah dan dimintai pertolongan",
+      "Benda pusaka memiliki kekuatan gaib",
+      "Manusia boleh menyembah matahari",
+      "Patung bisa mengabulkan doa"
+    ],
+    "answer": "Hanya Allah Yang berhak disembah dan dimintai pertolongan",
+    "hint": "Nabi Ibrahim a.s. adalah bapak para nabi yang menegakkan tauhid.",
+    "explanation": "Nabi Ibrahim a.s. mencontohkan keyakinan tauhid yang murni bahwa tiada sesembahan yang hak selain Allah.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-A-sejarah-02-q19",
+    "skill_id": "pai-A-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "match",
+    "prompt": "Pasangkan sifat terpuji Nabi Nuh a.s. dan Nabi Ibrahim a.s. dengan buktinya!",
+    "audio_text": "Pasangkan sifat terpuji para nabi dengan buktinya: Taat tanpa ragu, Tawakal penuh kepada Allah, dan Kerja sama dalam kebaikan.",
+    "options": [
+      "Taat tanpa ragu=Nabi Nuh membuat bahtera walau jauh dari laut",
+      "Tawakal penuh kepada Allah=Nabi Ibrahim tenang saat menghadapi api",
+      "Kerja sama dalam kebaikan=Nabi Ibrahim dan Ismail membangun Ka'bah"
+    ],
+    "answer": "Taat tanpa ragu=Nabi Nuh membuat bahtera walau jauh dari laut|Tawakal penuh kepada Allah=Nabi Ibrahim tenang saat menghadapi api|Kerja sama dalam kebaikan=Nabi Ibrahim dan Ismail membangun Ka'bah",
+    "hint": "Cocokkan sikap ketaatan, tawakal, dan kerja sama dengan kisahnya.",
+    "explanation": "Setiap peristiwa dalam kehidupan Nabi Nuh dan Nabi Ibrahim mengajarkan ketaatan dan ketawakalan kepada Allah.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-A-sejarah-02-q20",
+    "skill_id": "pai-A-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-sejarah",
+    "type": "order",
+    "prompt": "Urutkan kisah Nabi Ibrahim a.s. dari saat menentang berhala hingga membangun Ka'bah!",
+    "audio_text": "Urutkan kisah Nabi Ibrahim: Allah menyelamatkan Ibrahim dari api, Ibrahim mengajak kaumnya meninggalkan berhala, Ibrahim dan Ismail membangun Ka'bah di Makkah.",
+    "options": [
+      "Allah menyelamatkan Ibrahim dari api",
+      "Ibrahim mengajak kaumnya meninggalkan berhala",
+      "Ibrahim dan Ismail membangun Ka'bah di Makkah"
+    ],
+    "answer": "Ibrahim mengajak kaumnya meninggalkan berhala,Allah menyelamatkan Ibrahim dari api,Ibrahim dan Ismail membangun Ka'bah di Makkah",
+    "hint": "Dimulai saat Nabi Ibrahim muda berdakwah, lalu diselamatkan dari api, hingga di masa tua membangun Ka'bah.",
+    "explanation": "Nabi Ibrahim a.s. berdakwah menentang berhala, diselamatkan Allah dari api, lalu bersama Nabi Ismail a.s. membangun Ka'bah.",
+    "difficulty": 3
+  }
+]

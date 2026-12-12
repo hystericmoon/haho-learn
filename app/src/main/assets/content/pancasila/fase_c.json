@@ -24,6 +24,167 @@
             }
           ],
           "items_file": "items/pan-C-fakta-01.json"
+        },
+        {
+          "id": "pan-C-nkri-02",
+          "title": "Wilayah Kabupaten, Kota, dan Provinsi di Indonesia",
+          "kelas": 5,
+          "order": 5,
+          "skills": [
+            {
+              "id": "pan-C-nkri-02-s1",
+              "desc": "Mengenal pembagian wilayah kabupaten, kota, dan provinsi sebagai bagian dari NKRI",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pan-C-nkri-02.json"
+        },
+        {
+          "id": "pan-C-nkri-03",
+          "title": "Gotong Royong dan Persatuan di Negara Kesatuan RI",
+          "kelas": 6,
+          "order": 12,
+          "skills": [
+            {
+              "id": "pan-C-nkri-03-s1",
+              "desc": "Menunjukkan perilaku gotong royong dan bela negara untuk menjaga persatuan di lingkungan sekitar",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pan-C-nkri-03.json"
+        }
+      ]
+    },
+    {
+      "id": "pan-C-pancasila",
+      "name": "Sejarah & Kesatuan Pancasila",
+      "cp_text": "Memahami kronologi sejarah kelahiran Pancasila; meneladani sikap para perumus Pancasila dan menerapkan di lingkungan masyarakat; menghubungkan sila-sila dalam Pancasila sebagai suatu kesatuan yang utuh; menguraikan makna nilai-nilai Pancasila sebagai dasar negara, dan pandangan hidup bangsa.",
+      "topics": [
+        {
+          "id": "pan-C-pancasila-01",
+          "title": "Kronologi Sejarah Kelahiran Pancasila",
+          "kelas": 5,
+          "order": 2,
+          "skills": [
+            {
+              "id": "pan-C-pancasila-01-s1",
+              "desc": "Memahami rangkaian peristiwa perumusan hingga penetapan Pancasila sebagai dasar negara",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pan-C-pancasila-01.json"
+        },
+        {
+          "id": "pan-C-pancasila-02",
+          "title": "Pancasila sebagai Satu Kesatuan yang Utuh",
+          "kelas": 6,
+          "order": 8,
+          "skills": [
+            {
+              "id": "pan-C-pancasila-02-s1",
+              "desc": "Menghubungkan keterkaitan antarsila Pancasila sebagai dasar negara dan pandangan hidup bangsa",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pan-C-pancasila-02.json"
+        },
+        {
+          "id": "pan-C-pancasila-03",
+          "title": "Meneladani Sikap Para Perumus Pancasila",
+          "kelas": 6,
+          "order": 9,
+          "skills": [
+            {
+              "id": "pan-C-pancasila-03-s1",
+              "desc": "Meneladani nilai perjuangan, toleransi, dan musyawarah para perumus Pancasila di masyarakat",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pan-C-pancasila-03.json"
+        }
+      ]
+    },
+    {
+      "id": "pan-C-uud",
+      "name": "Norma, UUD 1945 & Musyawarah",
+      "cp_text": "Mengimplementasikan bentuk-bentuk norma, hak, dan kewajiban dalam kedudukannya sebagai warga negara; mengenal Pembukaan Undang-Undang Dasar Negara Republik Indonesia tahun 1945; mempraktikkan musyawarah untuk membuat kesepakatan dan aturan bersama, serta menerapkannya dalam lingkungan keluarga dan sekolah.",
+      "topics": [
+        {
+          "id": "pan-C-uud-01",
+          "title": "Norma Agama, Kesusilaan, Kesopanan, dan Hukum",
+          "kelas": 5,
+          "order": 3,
+          "skills": [
+            {
+              "id": "pan-C-uud-01-s1",
+              "desc": "Membedakan dan menerapkan empat macam norma dalam kehidupan sehari-hari",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pan-C-uud-01.json"
+        },
+        {
+          "id": "pan-C-uud-02",
+          "title": "Musyawarah Menyusun Aturan Perpustakaan Kelas",
+          "kelas": 5,
+          "order": 6,
+          "skills": [
+            {
+              "id": "pan-C-uud-02-s1",
+              "desc": "Mempraktikkan musyawarah untuk menyusun aturan bersama secara adil dan demokratis di kelas",
+              "activity_type": "scenario"
+            }
+          ],
+          "items_file": "items/pan-C-uud-02.json"
+        },
+        {
+          "id": "pan-C-uud-03",
+          "title": "Mengenal Pembukaan UUD 1945 dan Hak Warga Negara",
+          "kelas": 6,
+          "order": 10,
+          "skills": [
+            {
+              "id": "pan-C-uud-03-s1",
+              "desc": "Mengenal makna Pembukaan UUD 1945 serta keseimbangan hak dan kewajiban warga negara",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pan-C-uud-03.json"
+        }
+      ]
+    },
+    {
+      "id": "pan-C-bhinneka",
+      "name": "Pelestarian Budaya & Bhinneka",
+      "cp_text": "Menyajikan hasil identifikasi sikap menghormati, menjaga, dan melestarikan keberagaman budaya sesuai semboyan dalam bingkai Bhinneka Tunggal Ika di lingkungan sekitar.",
+      "topics": [
+        {
+          "id": "pan-C-bhinneka-01",
+          "title": "Menjaga dan Melestarikan Budaya Daerah",
+          "kelas": 5,
+          "order": 4,
+          "skills": [
+            {
+              "id": "pan-C-bhinneka-01-s1",
+              "desc": "Mengenal keragaman budaya daerah Indonesia dan cara menjaga kelestariannya",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pan-C-bhinneka-01.json"
+        },
+        {
+          "id": "pan-C-bhinneka-02",
+          "title": "Harmoni Keberagaman dalam Bingkai Bhinneka Tunggal Ika",
+          "kelas": 6,
+          "order": 11,
+          "skills": [
+            {
+              "id": "pan-C-bhinneka-02-s1",
+              "desc": "Menunjukkan sikap saling menghormati dan menjaga harmoni keberagaman budaya di masyarakat",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pan-C-bhinneka-02.json"
         }
       ]
     },

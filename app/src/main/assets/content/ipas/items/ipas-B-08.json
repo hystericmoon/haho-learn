@@ -1,0 +1,361 @@
+[
+  {
+    "id": "ipas-B-08-q1",
+    "skill_id": "ipas-B-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Gambar sederhana yang menunjukkan letak ruangan, bangunan, atau jalan di suatu lingkungan disebut ...",
+    "audio_text": "Gambar sederhana yang menunjukkan letak ruangan, bangunan, atau jalan di suatu lingkungan disebut apa?",
+    "options": [
+      "Denah",
+      "Kalender",
+      "Rapor",
+      "Grafik"
+    ],
+    "answer": "Denah",
+    "hint": "Gambar ini sering dipasang di papan informasi sekolah agar tamu tidak tersesat.",
+    "explanation": "Denah adalah gambar yang menunjukkan letak atau posisi bagian-bagian suatu tempat, seperti ruangan di sekolah atau rumah di desa.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-08-q2",
+    "skill_id": "ipas-B-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Setiap pagi kita melihat Matahari terbit dari arah ...",
+    "audio_text": "Setiap pagi kita melihat Matahari terbit dari arah mana?",
+    "options": [
+      "Timur",
+      "Barat",
+      "Utara",
+      "Selatan"
+    ],
+    "answer": "Timur",
+    "hint": "Arah ini berlawanan dengan arah Matahari terbenam pada sore hari.",
+    "explanation": "Matahari terbit di sebelah timur pada pagi hari dan terbenam di sebelah barat pada sore hari.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-08-q3",
+    "skill_id": "ipas-B-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Pada gambar denah atau peta, tanda panah yang menunjuk lurus ke bagian atas biasanya menunjukkan arah ...",
+    "audio_text": "Pada gambar denah atau peta, tanda panah yang menunjuk lurus ke bagian atas biasanya menunjukkan arah mana?",
+    "options": [
+      "Utara",
+      "Selatan",
+      "Timur",
+      "Barat"
+    ],
+    "answer": "Utara",
+    "hint": "Sering ditandai dengan huruf U.",
+    "explanation": "Secara umum, bagian atas pada denah dan peta menunjukkan arah utara.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-08-q4",
+    "skill_id": "ipas-B-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Alat yang memiliki jarum bermagnet dan selalu menunjuk ke arah utara serta selatan untuk menentukan arah adalah ...",
+    "audio_text": "Alat yang memiliki jarum bermagnet dan selalu menunjuk ke arah utara serta selatan untuk menentukan arah adalah apa?",
+    "options": [
+      "Kompas",
+      "Penggaris",
+      "Termometer",
+      "Timbangan"
+    ],
+    "answer": "Kompas",
+    "hint": "Alat ini sering dibawa pramuka saat berkemah atau berpetualang.",
+    "explanation": "Kompas adalah alat penunjuk arah mata angin menggunakan jarum magnet yang selalu mengarah ke utara dan selatan bumi.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-08-q5",
+    "skill_id": "ipas-B-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Garis-garis putih sejajar di permukaan jalan raya yang aman dipakai pejalan kaki untuk menyeberang disebut ...",
+    "audio_text": "Garis-garis putih sejajar di permukaan jalan raya yang aman dipakai pejalan kaki untuk menyeberang disebut apa?",
+    "options": [
+      "Zebra cross",
+      "Trotoar",
+      "Bundaran",
+      "Garis tepi"
+    ],
+    "answer": "Zebra cross",
+    "hint": "Coraknya hitam putih seperti kulit hewan zebra.",
+    "explanation": "Zebra cross adalah tempat penyeberangan jalan bagi pejalan kaki yang ditandai garis putih sejajar.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-08-q6",
+    "skill_id": "ipas-B-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Ketika lampu lalu lintas menyala berwarna merah, semua pengendara kendaraan di jalan harus ...",
+    "audio_text": "Ketika lampu lalu lintas menyala berwarna merah, semua pengendara kendaraan di jalan harus bagaimana?",
+    "options": [
+      "Berhenti di belakang garis batas",
+      "Berjalan lebih cepat melewati persimpangan",
+      "Membunyikan klakson terus-menerus",
+      "Memarkir kendaraan di tengah jalan"
+    ],
+    "answer": "Berhenti di belakang garis batas",
+    "hint": "Ingat arti tiga warna lampu lalu lintas: merah, kuning, dan hijau.",
+    "explanation": "Lampu merah berarti pengendara wajib berhenti agar pengguna jalan dari arah lain atau pejalan kaki dapat melintas dengan aman.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-08-q7",
+    "skill_id": "ipas-B-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "match",
+    "prompt": "Pasangkan empat arah mata angin utama dengan petunjuknya pada denah!",
+    "audio_text": "Pasangkan empat arah mata angin utama dengan petunjuknya pada denah.",
+    "options": [
+      "Utara=Arah atas pada denah",
+      "Selatan=Arah bawah pada denah",
+      "Timur=Arah kanan dan tempat Matahari terbit",
+      "Barat=Arah kiri dan tempat Matahari terbenam"
+    ],
+    "answer": "Utara=Arah atas pada denah|Selatan=Arah bawah pada denah|Timur=Arah kanan dan tempat Matahari terbit|Barat=Arah kiri dan tempat Matahari terbenam",
+    "hint": "Jika utara berada di atas denah, maka selatan di bawah, timur di kanan, dan barat di kiri.",
+    "explanation": "Keempat arah mata angin utama saling berpasangan: utara berlawanan dengan selatan, sedangkan timur berlawanan dengan barat.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-08-q8",
+    "skill_id": "ipas-B-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "order",
+    "prompt": "Urutkan langkah menyeberang jalan yang aman di zebra cross!",
+    "audio_text": "Urutkan langkah menyeberang jalan yang aman di zebra cross.",
+    "options": [
+      "Menyeberang dengan tenang setelah jalan aman",
+      "Berhenti di tepi trotoar sebelum turun ke jalan",
+      "Menoleh ke kanan dan ke kiri memastikan kendaraan berhenti"
+    ],
+    "answer": "Berhenti di tepi trotoar sebelum turun ke jalan,Menoleh ke kanan dan ke kiri memastikan kendaraan berhenti,Menyeberang dengan tenang setelah jalan aman",
+    "hint": "Berhenti dulu, lihat kanan kiri, baru melangkah menyeberang.",
+    "explanation": "Selalu berhenti di tepi jalan, tengok kanan dan kiri, lalu menyeberang saat kendaraan sudah berhenti.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-08-q9",
+    "skill_id": "ipas-B-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Jika di pagi hari kamu berdiri menghadap ke arah Matahari terbit (timur), maka arah di belakang punggungmu adalah ...",
+    "audio_text": "Jika di pagi hari kamu berdiri menghadap ke arah Matahari terbit yaitu timur, maka arah di belakang punggungmu adalah ke mana?",
+    "options": [
+      "Barat",
+      "Utara",
+      "Selatan",
+      "Timur laut"
+    ],
+    "answer": "Barat",
+    "hint": "Arah di belakang punggung selalu berlawanan dengan arah hadapmu.",
+    "explanation": "Jika menghadap ke timur, maka belakang punggung adalah barat, tangan kiri menunjuk utara, dan tangan kanan menunjuk selatan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-08-q10",
+    "skill_id": "ipas-B-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Jika kamu berdiri menghadap ke arah utara, maka sebelah kananmu menunjukkan arah ...",
+    "audio_text": "Jika kamu berdiri menghadap ke arah utara, maka sebelah kananmu menunjukkan arah mana?",
+    "options": [
+      "Timur",
+      "Barat",
+      "Selatan",
+      "Barat daya"
+    ],
+    "answer": "Timur",
+    "hint": "Bayangkan kamu melihat denah yang bagian atasnya utara.",
+    "explanation": "Saat menghadap ke utara, sisi kanan kita adalah arah timur dan sisi kiri adalah arah barat.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-08-q11",
+    "skill_id": "ipas-B-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Rambu lalu lintas berbentuk lingkaran dengan garis tepi merah dan huruf P yang dicoret miring memiliki arti ...",
+    "audio_text": "Rambu lalu lintas berbentuk lingkaran dengan garis tepi merah dan huruf P yang dicoret miring memiliki arti apa?",
+    "options": [
+      "Kendaraan dilarang parkir di area tersebut",
+      "Kendaraan wajib berbelok ke kanan",
+      "Pengendara diperbolehkan parkir bebas",
+      "Tempat khusus untuk penyeberangan pelajar"
+    ],
+    "answer": "Kendaraan dilarang parkir di area tersebut",
+    "hint": "Huruf P berasal dari kata parkir, dan coretan merah berarti larangan.",
+    "explanation": "Rambu huruf P dicoret merah adalah rambu larangan parkir agar arus jalan tidak terganggu.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-08-q12",
+    "skill_id": "ipas-B-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Rambu lalu lintas dengan warna dasar kuning dan gambar simbol hitam, seperti gambar jalan berkelok, berfungsi sebagai rambu ...",
+    "audio_text": "Rambu lalu lintas dengan warna dasar kuning dan gambar simbol hitam, seperti gambar jalan berkelok, berfungsi sebagai rambu apa?",
+    "options": [
+      "Peringatan bahaya agar pengendara berhati-hati",
+      "Larangan masuk bagi semua sepeda",
+      "Perintah untuk membunyikan klakson",
+      "Petunjuk letak rumah makan terdekat"
+    ],
+    "answer": "Peringatan bahaya agar pengendara berhati-hati",
+    "hint": "Warna kuning di jalan memberi tanda waspada terhadap kondisi jalan di depan.",
+    "explanation": "Rambu berwarna dasar kuning adalah rambu peringatan supaya pengendara lebih waspada menghadapi tikungan, turunan, atau jalan licin.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-08-q13",
+    "skill_id": "ipas-B-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Bagian pada denah yang menjelaskan arti setiap gambar simbol, seperti simbol puskesmas, sekolah, dan masjid, disebut ...",
+    "audio_text": "Bagian pada denah yang menjelaskan arti setiap gambar simbol, seperti simbol puskesmas, sekolah, dan masjid, disebut apa?",
+    "options": [
+      "Legenda",
+      "Daftar isi",
+      "Jadwal piket",
+      "Katalog buku"
+    ],
+    "answer": "Legenda",
+    "hint": "Kotak keterangan ini biasanya berada di sudut denah atau peta.",
+    "explanation": "Legenda berisi keterangan arti simbol atau warna yang dipakai pada denah dan peta agar pembaca mudah memahaminya.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-08-q14",
+    "skill_id": "ipas-B-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Lajur jalan yang ditinggikan di sebelah kiri dan kanan jalan raya serta khusus diperuntukkan bagi pejalan kaki disebut ...",
+    "audio_text": "Lajur jalan yang ditinggikan di sebelah kiri dan kanan jalan raya serta khusus diperuntukkan bagi pejalan kaki disebut apa?",
+    "options": [
+      "Trotoar",
+      "Jembatan layang",
+      "Halte bus",
+      "Persimpangan"
+    ],
+    "answer": "Trotoar",
+    "hint": "Pengendara sepeda motor tidak boleh naik ke jalur khusus pejalan kaki ini.",
+    "explanation": "Trotoar dibangun khusus untuk keselamatan dan kenyamanan pejalan kaki agar terpisah dari arus kendaraan bermotor.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-08-q15",
+    "skill_id": "ipas-B-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "match",
+    "prompt": "Pasangkan jenis rambu lalu lintas dengan warna ciri khasnya!",
+    "audio_text": "Pasangkan jenis rambu lalu lintas dengan warna ciri khasnya.",
+    "options": [
+      "Rambu peringatan=Warna dasar kuning dengan gambar hitam",
+      "Rambu larangan=Warna dasar putih dengan tepi merah",
+      "Rambu perintah=Warna dasar biru dengan gambar putih",
+      "Rambu petunjuk jurusan=Warna dasar hijau dengan tulisan putih"
+    ],
+    "answer": "Rambu peringatan=Warna dasar kuning dengan gambar hitam|Rambu larangan=Warna dasar putih dengan tepi merah|Rambu perintah=Warna dasar biru dengan gambar putih|Rambu petunjuk jurusan=Warna dasar hijau dengan tulisan putih",
+    "hint": "Ingat perbedaan warna rambu hati-hati (kuning), larangan (merah), perintah (biru), dan arah kota (hijau).",
+    "explanation": "Setiap jenis rambu memiliki warna khusus agar pengguna jalan langsung mengenali maksudnya dari kejauhan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-08-q16",
+    "skill_id": "ipas-B-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "order",
+    "prompt": "Urutkan empat arah mata angin utama searah putaran jarum jam dimulai dari utara!",
+    "audio_text": "Urutkan empat arah mata angin utama searah putaran jarum jam dimulai dari utara.",
+    "options": [
+      "Barat",
+      "Selatan",
+      "Utara",
+      "Timur"
+    ],
+    "answer": "Utara,Timur,Selatan,Barat",
+    "hint": "Mulailah dari atas (Utara), lalu putar ke kanan, ke bawah, dan ke kiri.",
+    "explanation": "Searah jarum jam pada kompas, urutan empat arah mata angin utama adalah Utara, Timur, Selatan, lalu Barat.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-08-q17",
+    "skill_id": "ipas-B-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Pada denah sekolah, ruang perpustakaan terletak tepat di sebelah timur lapangan upacara, sedangkan kantin terletak di sebelah selatan lapangan upacara. Jika Budi berada di lapangan upacara dan ingin ke perpustakaan, ia harus berjalan ke arah ...",
+    "audio_text": "Pada denah sekolah, ruang perpustakaan terletak tepat di sebelah timur lapangan upacara, sedangkan kantin terletak di sebelah selatan lapangan upacara. Jika Budi berada di lapangan upacara dan ingin ke perpustakaan, ia harus berjalan ke arah mana?",
+    "options": [
+      "Kanan pada gambar denah (timur)",
+      "Bawah pada gambar denah (selatan)",
+      "Kiri pada gambar denah (barat)",
+      "Atas pada gambar denah (utara)"
+    ],
+    "answer": "Kanan pada gambar denah (timur)",
+    "hint": "Perhatikan letak perpustakaan terhadap lapangan upacara.",
+    "explanation": "Karena perpustakaan berada di sebelah timur lapangan upacara, pada denah standar Budi berjalan ke arah timur atau kanan.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-B-08-q18",
+    "skill_id": "ipas-B-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Di depan gerbang sekolah dipasang rambu Zona Selamat Sekolah dan batas kecepatan 20 km/jam. Tujuan pemasangan rambu tersebut adalah ...",
+    "audio_text": "Di depan gerbang sekolah dipasang rambu Zona Selamat Sekolah dan batas kecepatan dua puluh kilometer per jam. Tujuan pemasangan rambu tersebut adalah apa?",
+    "options": [
+      "Melindungi siswa yang datang atau pulang sekolah agar pengendara melaju pelan",
+      "Mengizinkan pengendara memacu kendaraan lebih cepat di depan sekolah",
+      "Menutup jalan agar kendaraan tidak boleh lewat sama sekali",
+      "Menandai tempat parkir umum untuk truk besar"
+    ],
+    "answer": "Melindungi siswa yang datang atau pulang sekolah agar pengendara melaju pelan",
+    "hint": "Banyak anak-anak menyeberang di depan gerbang sekolah pada pagi dan siang hari.",
+    "explanation": "Zona Selamat Sekolah membatasi kecepatan kendaraan di sekitar sekolah demi keselamatan siswa saat menyeberang jalan.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-B-08-q19",
+    "skill_id": "ipas-B-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "match",
+    "prompt": "Pasangkan empat arah mata angin antara dengan posisi letaknya!",
+    "audio_text": "Pasangkan empat arah mata angin antara dengan posisi letaknya.",
+    "options": [
+      "Timur laut=Di antara utara dan timur",
+      "Tenggara=Di antara timur dan selatan",
+      "Barat daya=Di antara selatan dan barat",
+      "Barat laut=Di antara barat dan utara"
+    ],
+    "answer": "Timur laut=Di antara utara dan timur|Tenggara=Di antara timur dan selatan|Barat daya=Di antara selatan dan barat|Barat laut=Di antara barat dan utara",
+    "hint": "Delapan arah mata angin menggabungkan arah utama dan empat arah antara.",
+    "explanation": "Timur laut di antara utara-timur, tenggara di antara timur-selatan, barat daya di antara selatan-barat, dan barat laut di antara barat-utara.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-B-08-q20",
+    "skill_id": "ipas-B-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "order",
+    "prompt": "Urutkan rute perjalanan Rina dari rumah ke sekolah sesuai petunjuk denah berikut!",
+    "audio_text": "Urutkan rute perjalanan Rina dari rumah ke sekolah sesuai petunjuk denah berikut.",
+    "options": [
+      "Belok ke timur melewati jembatan kecil hingga gerbang sekolah",
+      "Keluar dari gerbang rumah di Jalan Melati menuju arah utara",
+      "Berjalan lurus melewati taman bermain di sisi kiri jalan",
+      "Berhenti di zebra cross tepat di depan gerbang sekolah untuk menyeberang"
+    ],
+    "answer": "Keluar dari gerbang rumah di Jalan Melati menuju arah utara,Berjalan lurus melewati taman bermain di sisi kiri jalan,Belok ke timur melewati jembatan kecil hingga gerbang sekolah,Berhenti di zebra cross tepat di depan gerbang sekolah untuk menyeberang",
+    "hint": "Mulailah dari gerbang rumah dan akhiri saat menyeberang masuk ke sekolah.",
+    "explanation": "Rina keluar rumah ke utara, melewati taman bermain, berbelok ke timur melewati jembatan, lalu menyeberang di zebra cross sekolah.",
+    "difficulty": 3
+  }
+]

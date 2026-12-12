@@ -1,0 +1,27 @@
+{
+  "id": "sen-B-karya-07",
+  "cp_ref": "046/H/KR/2025:sen-B-menciptakan",
+  "title": "Karya Mozaik Kertas Bentuk Rumah Adat",
+  "prompt": "Gambar salah satu rumah adat Nusantara, seperti Rumah Gadang atau Joglo, dengan gaya mozaik kepingan kertas! Pecah bidang atap, dinding, tiang, dan halaman menjadi potongan persegi dan segitiga warna-warni.",
+  "audio_text": "Ayo berkreasi membuat gambar mozaik bentuk rumah adat Nusantara! Bentuk atap dan dinding rumah adat menggunakan susunan kepingan kotak dan segitiga kecil di atas kisi.",
+  "steps": [
+    "Gunakan kotak kisi sebagai panduan menggambar siluet atap, dinding kayu, tangga, dan jendela rumah adat.",
+    "Bagi bidang atap dan dinding menjadi kepingan-kepingan kecil berbentuk persegi, trapesium, dan segitiga.",
+    "Beri celah tipis di antara setiap kepingan agar tampilannya menyerupai tempelan kertas mozaik.",
+    "Tambahkan tanaman hias, pot bunga, dan jalan setapak dari kepingan batu di depan rumah adat.",
+    "Warnai tiap kepingan dengan nuansa cokelat kayu, merah bata, hijau daun, dan biru langit cerah."
+  ],
+  "guide_type": "grid",
+  "reflection_prompts": [
+    "Rumah adat daerah mana yang menjadi inspirasi bentuk atap karyamu?",
+    "Bagaimana caramu mengatur ukuran kepingan mozaik pada bagian atap yang melengkung atau miring?",
+    "Kombinasi warna kepingan mana yang paling kamu sukai?"
+  ],
+  "reflection_tags": [
+    "Bentuk atap khas",
+    "Kepingan mozaik rapi",
+    "Bangunan terlihat kokoh",
+    "Warna kertas ceria",
+    "Bangga budaya Nusantara"
+  ]
+}

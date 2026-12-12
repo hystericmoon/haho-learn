@@ -1,0 +1,322 @@
+[
+  {
+    "id": "eng-C-12-q1",
+    "skill_id": "eng-C-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"Siti likes drawing ... painting in her free time.\" Kata hubung yang tepat untuk menggabungkan dua hal yang setara adalah ...",
+    "audio_text": "Siti likes drawing and painting in her free time.",
+    "options": ["and", "but", "because", "or"],
+    "answer": "and",
+    "hint": "Menggambar DAN melukis adalah dua hobi yang sejalan.",
+    "explanation": "And berarti 'dan', dipakai untuk menggabungkan dua kata atau gagasan yang setara.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-12-q2",
+    "skill_id": "eng-C-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"Beni wants to play outside, ... it is raining heavily.\" Kata hubung untuk dua hal yang berlawanan adalah ...",
+    "audio_text": "Beni wants to play outside, but it is raining heavily.",
+    "options": ["but", "and", "so", "because"],
+    "answer": "but",
+    "hint": "Ingin bermain di luar, TETAPI sedang hujan deras.",
+    "explanation": "But berarti 'tetapi', digunakan untuk menghubungkan dua hal yang bertentangan.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-12-q3",
+    "skill_id": "eng-C-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"Edo goes to bed early ... he has a test tomorrow.\" Kata hubung untuk menyatakan alasan atau sebab adalah ...",
+    "audio_text": "Edo goes to bed early because he has a test tomorrow.",
+    "options": ["because", "but", "or", "so"],
+    "answer": "because",
+    "hint": "Tidur lebih awal KARENA besok ada ulangan.",
+    "explanation": "Because berarti 'karena', dipakai sebelum menyebutkan alasan atau sebab.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-12-q4",
+    "skill_id": "eng-C-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"Would you like tea ... milk?\" Kata hubung untuk menanyakan pilihan adalah ...",
+    "audio_text": "Would you like tea or milk?",
+    "options": ["or", "and", "but", "because"],
+    "answer": "or",
+    "hint": "Teh ATAU susu?",
+    "explanation": "Or berarti 'atau', digunakan untuk memberikan pilihan.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-12-q5",
+    "skill_id": "eng-C-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"Dear Lina, Please come to my birthday party on Sunday at 10.00!\" Jenis teks singkat tersebut adalah ...",
+    "audio_text": "Dear Lina, please come to my birthday party on Sunday at ten o'clock.",
+    "options": [
+      "Kartu undangan",
+      "Resep makanan",
+      "Pengumuman kehilangan",
+      "Catatan belanja"
+    ],
+    "answer": "Kartu undangan",
+    "hint": "Ada kalimat ajakan 'Please come to my birthday party'.",
+    "explanation": "Teks yang mengajak teman datang ke acara ulang tahun disebut kartu undangan (invitation).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-12-q6",
+    "skill_id": "eng-C-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"I forgot my umbrella, ... my bag got wet.\" Kata hubung untuk menyatakan akibat (sehingga/jadi) adalah ...",
+    "audio_text": "I forgot my umbrella, so my bag got wet.",
+    "options": ["so", "because", "but", "or"],
+    "answer": "so",
+    "hint": "Lupa membawa payung, SEHINGGA tasku basah.",
+    "explanation": "So berarti 'sehingga' atau 'jadi', dipakai sebelum menyebutkan akibat.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-12-q7",
+    "skill_id": "eng-C-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan kata hubung (conjunctions) dengan fungsinya!",
+    "audio_text": "Match the conjunctions: and, but, because, so.",
+    "options": [
+      "and=menambah hal yang sejalan",
+      "but=menunjukkan hal yang berlawanan",
+      "because=menyebutkan alasan",
+      "so=menunjukkan akibat"
+    ],
+    "answer": "and=menambah hal yang sejalan|but=menunjukkan hal yang berlawanan|because=menyebutkan alasan|so=menunjukkan akibat",
+    "hint": "And = dan, but = tetapi, because = karena, so = sehingga.",
+    "explanation": "Keempat kata hubung ini membuat kalimat dalam paragraf mengalir jelas dan padu.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-12-q8",
+    "skill_id": "eng-C-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "order",
+    "prompt": "Susun kalimat ajakan untuk kartu undangan sederhana!",
+    "audio_text": "Arrange the invitation: Please come to my party.",
+    "options": ["to", "Please come", "my party."],
+    "answer": "Please come,to,my party.",
+    "hint": "Mulai dengan ungkapan sopan 'Please come', lalu 'to', lalu nama acaranya.",
+    "explanation": "Kalimat yang benar adalah \"Please come to my party.\" (Silakan datang ke pestaku.).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-12-q9",
+    "skill_id": "eng-C-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "Baca undangan: \"Hi Udin, You are invited to my 12th Birthday Party! Date: Saturday, 14 June. Time: 15.00 - 17.00. Place: Jalan Melati No. 8. See you there, Dayu.\" Kapan dan di mana pesta Dayu diadakan?",
+    "audio_text": "Dayu's 12th Birthday Party is on Saturday, 14 June, from three to five in the afternoon at Jalan Melati number 8.",
+    "options": [
+      "Sabtu, 14 Juni pukul 15.00 di Jalan Melati No. 8",
+      "Minggu, 14 Juni pukul 17.00 di Jalan Melati No. 12",
+      "Sabtu, 12 Juni pukul 15.00 di rumah Udin",
+      "Sabtu, 14 Juli pukul 08.00 di sekolah"
+    ],
+    "answer": "Sabtu, 14 Juni pukul 15.00 di Jalan Melati No. 8",
+    "hint": "Perhatikan bagian Date, Time, dan Place pada undangan.",
+    "explanation": "Undangan mencatat tanggal Sabtu, 14 Juni pukul 15.00 - 17.00 di Jalan Melati No. 8.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-12-q10",
+    "skill_id": "eng-C-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "Manakah ungkapan yang paling sopan untuk menerima undangan teman?",
+    "audio_text": "Sure, I would love to come. Thank you for inviting me.",
+    "options": [
+      "Sure, I would love to come!",
+      "No, I don't like parties.",
+      "Where is the free food?",
+      "I forgot your name."
+    ],
+    "answer": "Sure, I would love to come!",
+    "hint": "Pilih jawaban yang ramah dan antusias.",
+    "explanation": "\"Sure, I would love to come!\" berarti \"Tentu, saya sangat senang untuk datang!\".",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-12-q11",
+    "skill_id": "eng-C-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "Siti diundang ke acara kerja kelompok, tetapi ia harus mengantar ibunya ke dokter. Cara menolak undangan dengan sopan adalah ...",
+    "audio_text": "I'm sorry, I can't come because I have to accompany my mother.",
+    "options": [
+      "I'm sorry, I can't come because I have to help my mother.",
+      "I don't want to go there.",
+      "Your invitation is boring.",
+      "Never ask me again."
+    ],
+    "answer": "I'm sorry, I can't come because I have to help my mother.",
+    "hint": "Mulai dengan permintaan maaf (I'm sorry) lalu beri alasan yang jelas.",
+    "explanation": "Menolak ajakan sebaiknya diawali permintaan maaf dan alasan yang jujur dan sopan.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-12-q12",
+    "skill_id": "eng-C-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "Perhatikan dua kalimat berikut: (1) Beni practiced singing every day. (2) He won the school singing contest. Gabungan yang tepat memakai 'so' atau 'because' adalah ...",
+    "audio_text": "Beni practiced singing every day, so he won the school singing contest.",
+    "options": [
+      "Beni practiced singing every day, so he won the contest.",
+      "Beni practiced singing every day, because he won the contest.",
+      "Beni practiced singing every day, but he won the contest.",
+      "Beni practiced singing every day, or he won the contest."
+    ],
+    "answer": "Beni practiced singing every day, so he won the contest.",
+    "hint": "Berlatih setiap hari adalah sebab, memenangkan lomba adalah akibat.",
+    "explanation": "Karena kalimat kedua adalah akibat dari latihan rutin, kata hubung yang tepat adalah 'so'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-12-q13",
+    "skill_id": "eng-C-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "Dalam menulis undangan acara sekolah, bagian 'Venue' atau 'Place' berisi informasi tentang ...",
+    "audio_text": "Venue or Place tells where the event happens.",
+    "options": [
+      "Lokasi atau tempat acara berlangsung",
+      "Daftar makanan yang dibawa tamu",
+      "Nama pembuat kartu undangan",
+      "Waktu mulai dan selesai acara"
+    ],
+    "answer": "Lokasi atau tempat acara berlangsung",
+    "hint": "Place artinya tempat.",
+    "explanation": "Venue atau Place pada undangan menjelaskan tempat acara diadakan.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-12-q14",
+    "skill_id": "eng-C-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "Baca paragraf pendek: \"My hobby is gardening. Every morning I water the roses ... pull out dry leaves. It takes work, ... seeing the flowers bloom makes me happy.\" Pasangan kata hubung yang tepat adalah ...",
+    "audio_text": "Every morning I water the roses and pull out dry leaves. It takes work, but seeing the flowers bloom makes me happy.",
+    "options": [
+      "and / but",
+      "but / and",
+      "or / because",
+      "because / or"
+    ],
+    "answer": "and / but",
+    "hint": "Menyiram dan mencabut daun kering sejalan (and), sedangkan butuh kerja keras vs merasa senang berlawanan (but).",
+    "explanation": "Bagian pertama menggabungkan dua kegiatan (and), bagian kedua mempertentangkan usaha dengan rasa senang (but).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-12-q15",
+    "skill_id": "eng-C-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan bagian kartu undangan bahasa Inggris dengan isinya!",
+    "audio_text": "Match the invitation parts: Receiver, Event, Time, Sender.",
+    "options": [
+      "Receiver (Penerima)=Dear Maya",
+      "Event (Acara)=Class Picnic",
+      "Time (Waktu)=Sunday at 08.00",
+      "Sender (Pengirim)=Love from Siti"
+    ],
+    "answer": "Receiver (Penerima)=Dear Maya|Event (Acara)=Class Picnic|Time (Waktu)=Sunday at 08.00|Sender (Pengirim)=Love from Siti",
+    "hint": "Dear untuk menyapa penerima, Love from untuk menutup nama pengirim.",
+    "explanation": "Kartu undangan yang lengkap memuat penerima, nama acara, waktu, tempat, dan pengirim.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-12-q16",
+    "skill_id": "eng-C-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "order",
+    "prompt": "Susun menjadi kalimat yang memakai kata hubung 'because' dengan benar!",
+    "audio_text": "Arrange the sentence: I am happy because today is Sunday.",
+    "options": ["because", "I am happy", "today is Sunday."],
+    "answer": "I am happy,because,today is Sunday.",
+    "hint": "Akibatnya dulu (I am happy), lalu 'because', lalu alasannya.",
+    "explanation": "Kalimat yang benar adalah \"I am happy because today is Sunday.\" (Saya senang karena hari ini hari Minggu.).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-12-q17",
+    "skill_id": "eng-C-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "Perhatikan 4 kalimat acak untuk membuat paragraf tentang kegiatan kelas: (1) After that, we decorated the wall with paper stars. (2) Yesterday, Grade 6 students cleaned our classroom together. (3) Finally, our classroom looked bright and tidy. (4) First, we swept the floor and wiped the windows. Urutan paragraf yang paling runtut adalah ...",
+    "audio_text": "Order the paragraph: Yesterday, Grade 6 students cleaned our classroom. First, we swept the floor. After that, we decorated the wall. Finally, it looked tidy.",
+    "options": [
+      "(2) - (4) - (1) - (3)",
+      "(4) - (2) - (1) - (3)",
+      "(2) - (1) - (4) - (3)",
+      "(1) - (4) - (2) - (3)"
+    ],
+    "answer": "(2) - (4) - (1) - (3)",
+    "hint": "Mulai dengan kalimat pembuka topik, lalu First, After that, dan ditutup dengan Finally.",
+    "explanation": "Paragraf yang padu dimulai dari kalimat utama (2), langkah awal First (4), lanjutan After that (1), dan penutup Finally (3).",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-C-12-q18",
+    "skill_id": "eng-C-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "Rani menulis kalimat utama: \"Our school library is my favorite place to spend break time.\" Kalimat pendukung manakah yang TIDAK nyambung dengan paragraf tersebut?",
+    "audio_text": "Topic sentence: Our school library is my favorite place to spend break time. Which sentence does not fit?",
+    "options": [
+      "My mother bought fresh vegetables at the market yesterday.",
+      "It has many colorful storybooks and science magazines.",
+      "The room is quiet, cool, and has comfortable chairs.",
+      "I often borrow adventure novels with my friends there."
+    ],
+    "answer": "My mother bought fresh vegetables at the market yesterday.",
+    "hint": "Cari kalimat yang tidak membahas perpustakaan sekolah.",
+    "explanation": "Kalimat tentang ibu membeli sayur di pasar tidak berkaitan dengan topik perpustakaan sekolah.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-C-12-q19",
+    "skill_id": "eng-C-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan potongan kalimat agar menjadi kalimat majemuk yang padu dan masuk akal!",
+    "audio_text": "Match the clauses to make logical compound sentences.",
+    "options": [
+      "Udin felt sleepy=so he went to bed early",
+      "The bag is small=but it can hold many books",
+      "We brought raincoats=because the sky was dark",
+      "Siti washed the apples=and put them on a plate"
+    ],
+    "answer": "Udin felt sleepy=so he went to bed early|The bag is small=but it can hold many books|We brought raincoats=because the sky was dark|Siti washed the apples=and put them on a plate",
+    "hint": "Perhatikan hubungan sebab-akibat (so/because), pertentangan (but), dan urutan (and).",
+    "explanation": "Masing-masing klausa kedua melengkapi klausa pertama sesuai kata hubungnya.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-C-12-q20",
+    "skill_id": "eng-C-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "order",
+    "prompt": "Susun kalimat majemuk dengan kata hubung 'but' secara tepat!",
+    "audio_text": "Arrange the sentence: Budi likes swimming but Edo likes cycling.",
+    "options": ["but", "Budi likes swimming", "cycling.", "Edo likes"],
+    "answer": "Budi likes swimming,but,Edo likes,cycling.",
+    "hint": "Kalimat pertama (Budi likes swimming) + but + subjek kedua + hobi kedua.",
+    "explanation": "Kalimat yang benar adalah \"Budi likes swimming but Edo likes cycling.\" (Budi suka berenang, tetapi Edo suka bersepeda.).",
+    "difficulty": 3
+  }
+]

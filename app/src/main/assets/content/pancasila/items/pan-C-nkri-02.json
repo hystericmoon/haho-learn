@@ -1,0 +1,325 @@
+[
+  {
+    "id": "pan-C-nkri-02-q1",
+    "skill_id": "pan-C-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Wilayah Negara Kesatuan Republik Indonesia dibagi atas daerah provinsi, dan provinsi dibagi menjadi daerah ...",
+    "audio_text": "Wilayah Negara Kesatuan Republik Indonesia dibagi atas daerah provinsi. Provinsi dibagi menjadi daerah apa?",
+    "options": [
+      "Kabupaten dan kota",
+      "Negara bagian dan kerajaan",
+      "Rukun tetangga saja",
+      "Benua dan samudra"
+    ],
+    "answer": "Kabupaten dan kota",
+    "hint": "Di bawah provinsi terdapat dua jenis pemerintahan daerah tingkat dua.",
+    "explanation": "Sesuai UUD 1945, NKRI dibagi atas daerah provinsi dan provinsi dibagi lagi atas kabupaten dan kota.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-nkri-02-q2",
+    "skill_id": "pan-C-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Kepala daerah yang memimpin pemerintahan di tingkat provinsi disebut ...",
+    "audio_text": "Siapa nama jabatan kepala daerah yang memimpin pemerintahan di tingkat provinsi?",
+    "options": ["Gubernur", "Bupati", "Wali kota", "Camat"],
+    "answer": "Gubernur",
+    "hint": "Di bawahnya ada bupati untuk kabupaten dan wali kota untuk kota.",
+    "explanation": "Pemerintahan daerah provinsi dipimpin oleh seorang gubernur yang dibantu wakil gubernur.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-nkri-02-q3",
+    "skill_id": "pan-C-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Pemimpin pemerintahan daerah di tingkat kabupaten adalah ...",
+    "audio_text": "Siapakah pemimpin pemerintahan daerah di tingkat kabupaten?",
+    "options": ["Bupati", "Gubernur", "Lurah", "Wali kota"],
+    "answer": "Bupati",
+    "hint": "Jabatan ini memimpin wilayah kabupaten, sedangkan kota dipimpin wali kota.",
+    "explanation": "Kepala daerah kabupaten disebut bupati, yang bertugas membangun dan melayani masyarakat di kabupatennya.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-nkri-02-q4",
+    "skill_id": "pan-C-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Kepala daerah yang memimpin pemerintahan wilayah kota disebut ...",
+    "audio_text": "Disebut apakah kepala daerah yang memimpin pemerintahan wilayah kota?",
+    "options": ["Wali kota", "Bupati", "Kepala desa", "Gubernur"],
+    "answer": "Wali kota",
+    "hint": "Namanya mengandung kata kota.",
+    "explanation": "Pemerintahan daerah kota dipimpin oleh seorang wali kota.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-nkri-02-q5",
+    "skill_id": "pan-C-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Gabungan dari beberapa kecamatan yang memiliki pemerintahan daerah sendiri disebut ...",
+    "audio_text": "Gabungan dari beberapa kecamatan yang memiliki pemerintahan daerah sendiri disebut apa?",
+    "options": ["Kabupaten atau kota", "Desa atau kelurahan", "Rukun warga", "Dusun"],
+    "answer": "Kabupaten atau kota",
+    "hint": "Tingkatannya berada satu tingkat di atas kecamatan dan di bawah provinsi.",
+    "explanation": "Wilayah kabupaten atau kota terdiri atas beberapa kecamatan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-nkri-02-q6",
+    "skill_id": "pan-C-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Indonesia dikenal sebagai negara kepulauan yang wilayahnya dipersatukan oleh ...",
+    "audio_text": "Indonesia dikenal sebagai negara kepulauan yang wilayahnya dipersatukan oleh apa?",
+    "options": [
+      "Lautan dan persatuan seluruh rakyatnya",
+      "Tembok pembatas antarpulau",
+      "Bahasa asing yang seragam",
+      "Perbedaan iklim di setiap kota"
+    ],
+    "answer": "Lautan dan persatuan seluruh rakyatnya",
+    "hint": "Laut bukan pemisah, melainkan penghubung pulau-pulau Nusantara.",
+    "explanation": "Sebagai negara kepulauan, lautan menghubungkan pulau-pulau di Indonesia dalam satu kesatuan NKRI.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-nkri-02-q7",
+    "skill_id": "pan-C-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "match",
+    "prompt": "Pasangkan tingkatan wilayah pemerintahan dengan pemimpinnya!",
+    "audio_text": "Pasangkan tingkatan wilayah pemerintahan dengan pemimpinnya.",
+    "options": [
+      "Provinsi=Gubernur",
+      "Kabupaten=Bupati",
+      "Kota=Wali kota",
+      "Kecamatan=Camat"
+    ],
+    "answer": "Provinsi=Gubernur|Kabupaten=Bupati|Kota=Wali kota|Kecamatan=Camat",
+    "hint": "Cocokkan nama daerah dari tingkat provinsi hingga kecamatan.",
+    "explanation": "Provinsi dipimpin gubernur, kabupaten oleh bupati, kota oleh wali kota, dan kecamatan oleh camat.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-nkri-02-q8",
+    "skill_id": "pan-C-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "order",
+    "prompt": "Urutkan susunan wilayah pemerintahan Indonesia dari yang paling kecil hingga paling besar!",
+    "audio_text": "Urutkan susunan wilayah pemerintahan Indonesia dari yang paling kecil hingga paling besar.",
+    "options": ["Provinsi", "Desa atau kelurahan", "Kabupaten atau kota", "Kecamatan"],
+    "answer": "Desa atau kelurahan,Kecamatan,Kabupaten atau kota,Provinsi",
+    "hint": "Mulai dari lingkungan desa atau kelurahan tempat tinggal kita.",
+    "explanation": "Urutan dari lingkup terkecil hingga besar adalah desa atau kelurahan, kecamatan, kabupaten atau kota, lalu provinsi.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-nkri-02-q9",
+    "skill_id": "pan-C-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Perbedaan utama antara wilayah kabupaten dan wilayah kota umumnya terletak pada ...",
+    "audio_text": "Di manakah letak perbedaan utama antara wilayah kabupaten dan wilayah kota?",
+    "options": [
+      "Luas wilayah, kepadatan penduduk, dan kegiatan utama masyarakatnya",
+      "Bendera negaranya yang berbeda warna",
+      "Presiden yang memimpin setiap daerah",
+      "Dasar negara yang digunakan warganya"
+    ],
+    "answer": "Luas wilayah, kepadatan penduduk, dan kegiatan utama masyarakatnya",
+    "hint": "Kabupaten biasanya lebih luas dengan lahan pertanian atau pedesaan, sedangkan kota lebih padat dengan pusat jasa.",
+    "explanation": "Kabupaten umumnya memiliki wilayah lebih luas dan banyak kawasan pedesaan, sedangkan kota berpenduduk padat dengan kegiatan perdagangan dan jasa.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-nkri-02-q10",
+    "skill_id": "pan-C-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Mengapa Indonesia menerapkan pembagian pemerintahan daerah hingga provinsi, kabupaten, dan kota?",
+    "audio_text": "Mengapa Indonesia menerapkan pembagian pemerintahan daerah hingga provinsi, kabupaten, dan kota?",
+    "options": [
+      "Agar pelayanan masyarakat dan pembangunan daerah lebih cepat dan merata",
+      "Agar setiap daerah berpisah dari Indonesia",
+      "Supaya setiap kota memiliki lagu kebangsaan sendiri",
+      "Agar warga tidak boleh pindah ke provinsi lain"
+    ],
+    "answer": "Agar pelayanan masyarakat dan pembangunan daerah lebih cepat dan merata",
+    "hint": "Pemerintah daerah lebih dekat dengan kebutuhan warga setempat.",
+    "explanation": "Otonomi daerah membantu pemerintah melayani kebutuhan warga dan membangun fasilitas publik secara lebih tepat sasaran.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-nkri-02-q11",
+    "skill_id": "pan-C-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Saat ini, wilayah Negara Kesatuan Republik Indonesia terdiri atas ... provinsi.",
+    "audio_text": "Saat ini, wilayah Negara Kesatuan Republik Indonesia terdiri atas berapa provinsi?",
+    "options": ["38 provinsi", "27 provinsi", "15 provinsi", "50 provinsi"],
+    "answer": "38 provinsi",
+    "hint": "Jumlahnya bertambah setelah pemekaran empat provinsi baru di Tanah Papua.",
+    "explanation": "Sejak tahun 2022, Indonesia memiliki 38 provinsi dari Sabang sampai Merauke.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-nkri-02-q12",
+    "skill_id": "pan-C-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Salah satu provinsi di Indonesia yang memiliki keistimewaan sejarah sehingga dipimpin oleh Sultan sebagai gubernur adalah ...",
+    "audio_text": "Provinsi manakah di Indonesia yang memiliki keistimewaan sejarah dan budaya khas kesultanan?",
+    "options": [
+      "Daerah Istimewa Yogyakarta",
+      "Provinsi Lampung",
+      "Provinsi Jambi",
+      "Provinsi Bengkulu"
+    ],
+    "answer": "Daerah Istimewa Yogyakarta",
+    "hint": "Provinsi ini berada di bagian selatan Pulau Jawa dan beribu kota di Yogyakarta.",
+    "explanation": "Daerah Istimewa Yogyakarta mendapat pengakuan keistimewaan atas sejarah perjuangan dan tata pemerintahannya.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-nkri-02-q13",
+    "skill_id": "pan-C-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Lembaga perwakilan rakyat di tingkat provinsi dan kabupaten atau kota yang bekerja sama dengan kepala daerah membuat peraturan daerah adalah ...",
+    "audio_text": "Apa nama lembaga perwakilan rakyat di tingkat provinsi dan kabupaten atau kota?",
+    "options": ["DPRD", "MA", "KPK", "BPK"],
+    "answer": "DPRD",
+    "hint": "Singkatan dari Dewan Perwakilan Rakyat Daerah.",
+    "explanation": "DPRD bersama kepala daerah menyusun peraturan daerah dan mengawasi jalannya pembangunan di daerah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-nkri-02-q14",
+    "skill_id": "pan-C-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Contoh sikap siswa yang ikut menjaga fasilitas umum milik pemerintah kabupaten atau kota adalah ...",
+    "audio_text": "Manakah contoh sikap siswa yang ikut menjaga fasilitas umum milik pemerintah kabupaten atau kota?",
+    "options": [
+      "Tidak mencoret-coret halte, taman kota, dan dinding sekolah",
+      "Memetik bunga di taman kota untuk dibawa pulang",
+      "Membuang sampah ke selokan saat hujan",
+      "Merusak bangku perpustakaan daerah"
+    ],
+    "answer": "Tidak mencoret-coret halte, taman kota, dan dinding sekolah",
+    "hint": "Fasilitas umum dibangun dari uang bersama rakyat untuk kenyamanan semua warga.",
+    "explanation": "Menjaga kebersihan dan keutuhan fasilitas umum merupakan bentuk kepedulian terhadap daerah sendiri.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-nkri-02-q15",
+    "skill_id": "pan-C-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "match",
+    "prompt": "Pasangkan provinsi dengan kota ibu kotanya!",
+    "audio_text": "Pasangkan nama provinsi berikut dengan kota ibu kotanya.",
+    "options": [
+      "Jawa Barat=Bandung",
+      "Jawa Timur=Surabaya",
+      "Sumatera Utara=Medan",
+      "Sulawesi Selatan=Makassar"
+    ],
+    "answer": "Jawa Barat=Bandung|Jawa Timur=Surabaya|Sumatera Utara=Medan|Sulawesi Selatan=Makassar",
+    "hint": "Ingat kota besar yang menjadi pusat pemerintahan di tiap provinsi tersebut.",
+    "explanation": "Bandung ibu kota Jawa Barat, Surabaya ibu kota Jawa Timur, Medan ibu kota Sumatera Utara, dan Makassar ibu kota Sulawesi Selatan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-nkri-02-q16",
+    "skill_id": "pan-C-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "order",
+    "prompt": "Urutkan alamat lengkap tempat tinggal dari lingkup terkecil hingga negara!",
+    "audio_text": "Urutkan unsur alamat lengkap tempat tinggal dari lingkup terkecil hingga negara.",
+    "options": [
+      "Provinsi Jawa Tengah",
+      "Indonesia",
+      "Kecamatan Banyumanik",
+      "Kota Semarang"
+    ],
+    "answer": "Kecamatan Banyumanik,Kota Semarang,Provinsi Jawa Tengah,Indonesia",
+    "hint": "Mulai dari kecamatan, kota, provinsi, lalu negara.",
+    "explanation": "Kecamatan merupakan bagian dari kota, kota bagian dari provinsi, dan provinsi bagian dari NKRI.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-nkri-02-q17",
+    "skill_id": "pan-C-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Meskipun setiap kabupaten, kota, dan provinsi memiliki ciri khas dan aturan daerah sendiri, semua daerah tetap tunduk pada ...",
+    "audio_text": "Meskipun setiap daerah memiliki ciri khas sendiri, semua daerah di Indonesia tetap tunduk pada apa?",
+    "options": [
+      "Pancasila, UUD 1945, dan aturan pemerintah pusat dalam NKRI",
+      "Peraturan pribadi setiap kepala daerah tanpa batas",
+      "Keputusan daerah tetangga saja",
+      "Aturan negara lain di kawasan Asia"
+    ],
+    "answer": "Pancasila, UUD 1945, dan aturan pemerintah pusat dalam NKRI",
+    "hint": "Indonesia adalah negara kesatuan yang utuh, bukan kumpulan negara terpisah.",
+    "explanation": "Dalam negara kesatuan, pemerintahan daerah tetap berada dalam satu sistem hukum nasional berdasarkan Pancasila dan UUD 1945.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-C-nkri-02-q18",
+    "skill_id": "pan-C-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Jika sebuah daerah kabupaten mengalami bencana banjir dan kabupaten tetangga segera mengirim bantuan pangan serta relawan, tindakan itu menunjukkan ...",
+    "audio_text": "Jika kabupaten tetangga segera mengirim bantuan saat terjadi bencana banjir, tindakan itu menunjukkan nilai apa dalam NKRI?",
+    "options": [
+      "Solidaritas dan persatuan antardaerah sebagai bagian dari satu bangsa",
+      "Persaingan untuk merebut wilayah kabupaten lain",
+      "Campur tangan yang tidak perlu terhadap urusan daerah",
+      "Keinginan mengganti pemimpin daerah tetangga"
+    ],
+    "answer": "Solidaritas dan persatuan antardaerah sebagai bagian dari satu bangsa",
+    "hint": "Setiap daerah di Indonesia adalah saudara sebangsa dan setanah air.",
+    "explanation": "Saling membantu antardaerah memperkuat persatuan dan kesatuan dalam Negara Kesatuan Republik Indonesia.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-C-nkri-02-q19",
+    "skill_id": "pan-C-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "match",
+    "prompt": "Pasangkan ciri daerah di Indonesia dengan bentuk pengelolaannya!",
+    "audio_text": "Pasangkan ciri daerah di Indonesia dengan bentuk pengelolaannya.",
+    "options": [
+      "Urusan pertahanan negara dan mata uang=Kewenangan pemerintah pusat",
+      "Pengelolaan taman kota dan pasar daerah=Kewenangan pemerintah kabupaten atau kota",
+      "Koordinasi pembangunan antarkabupaten dalam satu wilayah=Kewenangan pemerintah provinsi"
+    ],
+    "answer": "Urusan pertahanan negara dan mata uang=Kewenangan pemerintah pusat|Pengelolaan taman kota dan pasar daerah=Kewenangan pemerintah kabupaten atau kota|Koordinasi pembangunan antarkabupaten dalam satu wilayah=Kewenangan pemerintah provinsi",
+    "hint": "Bedakan urusan nasional seluruh negeri, urusan tingkat provinsi, dan urusan setempat di kota/kabupaten.",
+    "explanation": "Pertahanan dan mata uang diurus pemerintah pusat, sedangkan layanan kota/kabupaten diurus pemda setempat dengan koordinasi provinsi.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-C-nkri-02-q20",
+    "skill_id": "pan-C-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "order",
+    "prompt": "Urutkan alur partisipasi warga dalam menjaga lingkungan kabupaten atau kota!",
+    "audio_text": "Urutkan alur partisipasi warga dalam menjaga lingkungan kabupaten atau kota.",
+    "options": [
+      "Menikmati lingkungan kota yang bersih dan nyaman bersama",
+      "Mengenali aturan kebersihan di lingkungan sekitar",
+      "Memilah sampah dan membuangnya pada tempat yang disediakan"
+    ],
+    "answer": "Mengenali aturan kebersihan di lingkungan sekitar,Memilah sampah dan membuangnya pada tempat yang disediakan,Menikmati lingkungan kota yang bersih dan nyaman bersama",
+    "hint": "Dimulai dari memahami aturan, melakukan kebiasaan baik, lalu merasakan manfaatnya.",
+    "explanation": "Kesadaran warga dimulai dari mengenal aturan, mempraktikkannya setiap hari, sehingga seluruh warga menikmati kota yang bersih.",
+    "difficulty": 3
+  }
+]

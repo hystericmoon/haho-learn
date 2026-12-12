@@ -1,0 +1,358 @@
+[
+  {
+    "id": "eng-B-11-q1",
+    "skill_id": "eng-B-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "\"I always brush my teeth before sleeping.\" Kata 'always' berarti ...",
+    "audio_text": "I always brush my teeth before sleeping.",
+    "options": [
+      "tidak pernah",
+      "kadang-kadang",
+      "selalu",
+      "jarang"
+    ],
+    "answer": "selalu",
+    "hint": "'Always' digunakan untuk kebiasaan yang dilakukan setiap hari tanpa terlewat.",
+    "explanation": "Always berarti selalu.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-11-q2",
+    "skill_id": "eng-B-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "\"Siti never comes late to school.\" Kalimat ini berarti Siti ...",
+    "audio_text": "Siti never comes late to school.",
+    "options": [
+      "selalu datang terlambat",
+      "tidak pernah datang terlambat",
+      "kadang datang terlambat",
+      "sering datang terlambat"
+    ],
+    "answer": "tidak pernah datang terlambat",
+    "hint": "Kata 'never' menunjukkan frekuensi 0 kali.",
+    "explanation": "Never berarti tidak pernah, jadi Siti tidak pernah datang terlambat ke sekolah.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-11-q3",
+    "skill_id": "eng-B-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "match",
+    "prompt": "Pasangkan kata keterangan frekuensi berikut dengan artinya!",
+    "audio_text": "Match the frequency words: Always, Usually, Sometimes.",
+    "options": [
+      "Always=Selalu",
+      "Usually=Biasanya",
+      "Sometimes=Kadang-kadang"
+    ],
+    "answer": "Always=Selalu|Usually=Biasanya|Sometimes=Kadang-kadang",
+    "hint": "Urutkan dari yang paling sering sampai yang sesekali saja.",
+    "explanation": "Always = selalu, Usually = biasanya, dan Sometimes = kadang-kadang.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-11-q4",
+    "skill_id": "eng-B-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Jika Raka bermain layang-layang hanya sesekali saat ada angin, kata yang tepat adalah ...",
+    "audio_text": "Raka sometimes flies a kite in the afternoon.",
+    "options": [
+      "always",
+      "sometimes",
+      "never",
+      "every"
+    ],
+    "answer": "sometimes",
+    "hint": "Kata ini berarti kadang-kadang.",
+    "explanation": "Sometimes berarti kadang-kadang.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-11-q5",
+    "skill_id": "eng-B-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "\"My mother usually cooks rice in the morning.\" Arti kata 'usually' adalah ...",
+    "audio_text": "My mother usually cooks rice in the morning.",
+    "options": [
+      "tidak pernah",
+      "biasanya",
+      "jarang sekali",
+      "hanya sekali"
+    ],
+    "answer": "biasanya",
+    "hint": "Kebiasaan yang sering dilakukan hampir setiap hari.",
+    "explanation": "Usually berarti biasanya.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-11-q6",
+    "skill_id": "eng-B-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "order",
+    "prompt": "Susunlah kata-kata berikut menjadi kalimat kebiasaan yang benar!",
+    "audio_text": "Arrange the words: I always wash my hands.",
+    "options": [
+      "my hands",
+      "wash",
+      "I",
+      "always"
+    ],
+    "answer": "I,always,wash,my hands",
+    "hint": "Kata keterangan 'always' diletakkan setelah subjek 'I' dan sebelum kata kerja 'wash'.",
+    "explanation": "Susunan yang benar adalah 'I always wash my hands' (Aku selalu mencuci tanganku).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-11-q7",
+    "skill_id": "eng-B-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Kegiatan harian 'merapikan tempat tidur' dalam bahasa Inggris adalah ...",
+    "audio_text": "I make my bed every morning.",
+    "options": [
+      "take a bath",
+      "make my bed",
+      "sweep the yard",
+      "wash the dishes"
+    ],
+    "answer": "make my bed",
+    "hint": "Ada kata 'bed' yang berarti tempat tidur.",
+    "explanation": "'Make my bed' berarti merapikan tempat tidur.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-11-q8",
+    "skill_id": "eng-B-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "\"Budi takes a bath twice a day.\" Arti frasa 'takes a bath' adalah ...",
+    "audio_text": "Budi takes a bath twice a day.",
+    "options": [
+      "sarapan pagi",
+      "mandi",
+      "tidur siang",
+      "menyisir rambut"
+    ],
+    "answer": "mandi",
+    "hint": "Kegiatan membersihkan badan dengan air dan sabun.",
+    "explanation": "'Takes a bath' berarti mandi.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-11-q9",
+    "skill_id": "eng-B-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Baca teks: \"Edo always prays before eating. He usually drinks water after lunch, and he never drinks soda.\" Minuman yang tidak pernah diminum Edo adalah ...",
+    "audio_text": "Edo always prays before eating. He usually drinks water after lunch, and he never drinks soda.",
+    "options": [
+      "air putih",
+      "teh hangat",
+      "minuman bersoda",
+      "jus buah"
+    ],
+    "answer": "minuman bersoda",
+    "hint": "Cari kata 'never' di akhir kalimat.",
+    "explanation": "Teks menyebutkan 'he never drinks soda', artinya Edo tidak pernah minum minuman bersoda.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-11-q10",
+    "skill_id": "eng-B-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "match",
+    "prompt": "Pasangkan kata keterangan dengan tingkat keseringannya dalam seminggu!",
+    "audio_text": "Match the frequency levels: Always, Usually, Never.",
+    "options": [
+      "Always=7 hari dalam seminggu",
+      "Usually=5 atau 6 hari dalam seminggu",
+      "Never=0 hari dalam seminggu"
+    ],
+    "answer": "Always=7 hari dalam seminggu|Usually=5 atau 6 hari dalam seminggu|Never=0 hari dalam seminggu",
+    "hint": "Always berarti penuh setiap hari, sedangkan never berarti tidak sama sekali.",
+    "explanation": "Always = setiap hari (7 hari), usually = sebagian besar hari (5-6 hari), never = tidak pernah (0 hari).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-11-q11",
+    "skill_id": "eng-B-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Pilih kalimat yang memiliki urutan kata yang benar!",
+    "audio_text": "Lani usually helps her mother.",
+    "options": [
+      "Lani helps usually her mother",
+      "Usually Lani helps not her mother",
+      "Lani usually helps her mother",
+      "Lani her mother usually helps"
+    ],
+    "answer": "Lani usually helps her mother",
+    "hint": "Letakkan 'usually' di antara subjek ('Lani') dan kata kerja ('helps').",
+    "explanation": "Kata frekuensi seperti 'usually' diletakkan sebelum kata kerja utama: 'Lani usually helps her mother'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-11-q12",
+    "skill_id": "eng-B-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "\"How often do you water the plants?\" — \"I ... water them every morning.\" Kata yang cocok untuk kegiatan setiap pagi adalah ...",
+    "audio_text": "How often do you water the plants? I always water them every morning.",
+    "options": [
+      "never",
+      "sometimes",
+      "always",
+      "seldom"
+    ],
+    "answer": "always",
+    "hint": "'Every morning' berarti dilakukan setiap pagi tanpa terlewat.",
+    "explanation": "Karena dilakukan setiap pagi ('every morning'), kata yang paling cocok adalah 'always'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-11-q13",
+    "skill_id": "eng-B-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "order",
+    "prompt": "Susunlah kata-kata berikut menjadi kalimat tentang rutinitas pagi!",
+    "audio_text": "Arrange the words: She usually wakes up at five.",
+    "options": [
+      "at five",
+      "wakes up",
+      "She",
+      "usually"
+    ],
+    "answer": "She,usually,wakes up,at five",
+    "hint": "Mulai dari 'She', diikuti 'usually', kata kerja 'wakes up', dan waktu.",
+    "explanation": "Susunan yang tepat adalah 'She usually wakes up at five' (Dia biasanya bangun pukul lima).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-11-q14",
+    "skill_id": "eng-B-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Baca kalimat: \"Ayu sometimes walks to school, but she usually goes by bicycle.\" Cara yang paling sering digunakan Ayu ke sekolah adalah ...",
+    "audio_text": "Ayu sometimes walks to school, but she usually goes by bicycle.",
+    "options": [
+      "berjalan kaki",
+      "naik sepeda",
+      "naik bus",
+      "diantar mobil"
+    ],
+    "answer": "naik sepeda",
+    "hint": "Bandingkan 'sometimes' (kadang-kadang) dengan 'usually' (biasanya).",
+    "explanation": "'Usually' lebih sering daripada 'sometimes', jadi Ayu lebih sering naik sepeda.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-11-q15",
+    "skill_id": "eng-B-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Kata kerja yang tepat untuk melengkapi kalimat \"Made always ... his homework in the evening.\" adalah ...",
+    "audio_text": "Made always does his homework in the evening.",
+    "options": [
+      "do",
+      "does",
+      "doing",
+      "did"
+    ],
+    "answer": "does",
+    "hint": "Subjeknya adalah satu orang ('Made'), dan ini kebiasaan sehari-hari.",
+    "explanation": "Untuk subjek tunggal ('Made') pada rutinitas sehari-hari, kata kerja 'do' menjadi 'does'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-11-q16",
+    "skill_id": "eng-B-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "\"We never throw rubbish in the river.\" Pesan baik dari kalimat ini adalah kita tidak pernah ...",
+    "audio_text": "We never throw rubbish in the river.",
+    "options": [
+      "membersihkan sungai",
+      "membuang sampah di sungai",
+      "bermain air di sungai",
+      "menanam pohon di sungai"
+    ],
+    "answer": "membuang sampah di sungai",
+    "hint": "'Throw' berarti melempar atau membuang, dan 'rubbish' berarti sampah.",
+    "explanation": "'Throw rubbish in the river' berarti membuang sampah di sungai.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-11-q17",
+    "skill_id": "eng-B-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Baca teks: \"On weekdays, Budi always wakes up at five o'clock. He takes a bath, gets dressed, and eats breakfast. On Sunday, he sometimes sleeps until seven o'clock.\" Pernyataan yang benar sesuai teks adalah ...",
+    "audio_text": "On weekdays, Budi always wakes up at five o'clock. On Sunday, he sometimes sleeps until seven o'clock.",
+    "options": [
+      "Budi tidak pernah bangun pukul lima",
+      "Budi selalu tidur sampai pukul tujuh setiap hari",
+      "Pada hari kerja Budi selalu bangun pukul lima",
+      "Pada hari Minggu Budi selalu sekolah pagi"
+    ],
+    "answer": "Pada hari kerja Budi selalu bangun pukul lima",
+    "hint": "'On weekdays' artinya pada hari-hari kerja/sekolah (Senin sampai Jumat).",
+    "explanation": "Teks menyatakan bahwa pada hari kerja ('on weekdays'), Budi selalu bangun pukul 05.00.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-B-11-q18",
+    "skill_id": "eng-B-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "match",
+    "prompt": "Pasangkan kalimat rutinitas berikut dengan artinya!",
+    "audio_text": "Match the routine sentences: He always studies at night, They sometimes play chess, I never forget my bag.",
+    "options": [
+      "He always studies at night=Dia selalu belajar pada malam hari",
+      "They sometimes play chess=Mereka kadang bermain catur",
+      "I never forget my bag=Aku tidak pernah lupa tasku"
+    ],
+    "answer": "He always studies at night=Dia selalu belajar pada malam hari|They sometimes play chess=Mereka kadang bermain catur|I never forget my bag=Aku tidak pernah lupa tasku",
+    "hint": "Perhatikan kata kerja 'studies', 'play', dan 'forget'.",
+    "explanation": "Studies = belajar, play chess = bermain catur, forget = lupa.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-B-11-q19",
+    "skill_id": "eng-B-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "order",
+    "prompt": "Susunlah bagian kalimat berikut menjadi kalimat lengkap yang benar!",
+    "audio_text": "Arrange the words: My father never drinks coffee at night.",
+    "options": [
+      "at night.",
+      "drinks coffee",
+      "My father never"
+    ],
+    "answer": "My father never,drinks coffee,at night.",
+    "hint": "Mulai dari 'My father never', lalu kegiatan dan waktunya.",
+    "explanation": "Kalimat yang benar adalah 'My father never drinks coffee at night.' (Ayahku tidak pernah minum kopi pada malam hari.).",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-B-11-q20",
+    "skill_id": "eng-B-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Baca tabel kebiasaan Tari: \"Make the bed: always | Watch TV before homework: never | Read storybooks: usually\". Apa yang selalu dilakukan Tari dan apa yang tidak pernah dilakukannya?",
+    "audio_text": "Tari always makes her bed, never watches TV before homework, and usually reads storybooks.",
+    "options": [
+      "Selalu membaca buku dan tidak pernah merapikan kasur",
+      "Selalu merapikan tempat tidur dan tidak pernah menonton TV sebelum PR",
+      "Selalu menonton TV dan tidak pernah membaca buku",
+      "Kadang merapikan tempat tidur dan selalu mengerjakan PR"
+    ],
+    "answer": "Selalu merapikan tempat tidur dan tidak pernah menonton TV sebelum PR",
+    "hint": "Cocokkan label 'always' dan 'never' pada bacaan.",
+    "explanation": "Tari 'always' merapikan tempat tidur (make the bed) dan 'never' menonton TV sebelum mengerjakan PR.",
+    "difficulty": 3
+  }
+]

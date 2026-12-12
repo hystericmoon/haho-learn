@@ -1,0 +1,358 @@
+[
+  {
+    "id": "eng-B-12-q1",
+    "skill_id": "eng-B-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "\"I can ride a bicycle.\" Kalimat tersebut menyatakan bahwa aku ...",
+    "audio_text": "I can ride a bicycle.",
+    "options": [
+      "tidak bisa naik sepeda",
+      "bisa mengendarai sepeda",
+      "ingin membeli sepeda",
+      "sedang mencuci sepeda"
+    ],
+    "answer": "bisa mengendarai sepeda",
+    "hint": "Kata 'can' berarti dapat atau bisa.",
+    "explanation": "'I can ride a bicycle' berarti 'Aku bisa mengendarai sepeda'.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-12-q2",
+    "skill_id": "eng-B-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Bentuk negatif dari 'can' untuk menyatakan ketidakmampuan adalah ...",
+    "audio_text": "A penguin cannot fly.",
+    "options": [
+      "can",
+      "cannot",
+      "do not",
+      "is not"
+    ],
+    "answer": "cannot",
+    "hint": "Gabungkan kata 'can' dan 'not'.",
+    "explanation": "'Cannot' (atau 'can't') berarti tidak bisa atau tidak dapat.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-12-q3",
+    "skill_id": "eng-B-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "match",
+    "prompt": "Pasangkan hewan berikut dengan kemampuannya!",
+    "audio_text": "Match the animals with abilities: Bird, Fish, Kangaroo.",
+    "options": [
+      "Bird=Can fly in the sky",
+      "Fish=Can swim in water",
+      "Kangaroo=Can jump high"
+    ],
+    "answer": "Bird=Can fly in the sky|Fish=Can swim in water|Kangaroo=Can jump high",
+    "hint": "Fly = terbang, swim = berenang, jump = melompat.",
+    "explanation": "Burung bisa terbang, ikan bisa berenang, dan kanguru bisa melompat tinggi.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-12-q4",
+    "skill_id": "eng-B-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "\"Can you swim, Bima?\" Jika Bima bisa berenang, jawaban yang benar adalah ...",
+    "audio_text": "Can you swim, Bima? Yes, I can.",
+    "options": [
+      "Yes, I do",
+      "Yes, I am",
+      "Yes, I can",
+      "Yes, he can"
+    ],
+    "answer": "Yes, I can",
+    "hint": "Pertanyaan yang diawali 'Can you...' dijawab dengan 'Yes, I can' atau 'No, I cannot'.",
+    "explanation": "Jawaban yang tepat untuk 'Can you swim?' adalah 'Yes, I can'.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-12-q5",
+    "skill_id": "eng-B-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Saat meminta teman membuka jendela dengan sopan, kalimat yang tepat adalah ...",
+    "audio_text": "Can you open the window, please?",
+    "options": [
+      "Open the window now!",
+      "Can you open the window, please?",
+      "I cannot open the window!",
+      "Where is the window?"
+    ],
+    "answer": "Can you open the window, please?",
+    "hint": "Gunakan kata 'Can you...' disertai kata sopan 'please'.",
+    "explanation": "'Can you open the window, please?' adalah permintaan bantuan yang sopan.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-12-q6",
+    "skill_id": "eng-B-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "order",
+    "prompt": "Susunlah kata-kata berikut menjadi kalimat kemampuan yang benar!",
+    "audio_text": "Arrange the words: She can play the piano.",
+    "options": [
+      "the piano",
+      "play",
+      "She",
+      "can"
+    ],
+    "answer": "She,can,play,the piano",
+    "hint": "Mulai dari 'She', diikuti 'can', kata kerja dasar 'play', lalu alat musik.",
+    "explanation": "Susunan kalimat yang benar adalah 'She can play the piano' (Dia bisa bermain piano).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-12-q7",
+    "skill_id": "eng-B-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "\"A turtle cannot run fast.\" Kalimat ini berarti kura-kura ...",
+    "audio_text": "A turtle cannot run fast.",
+    "options": [
+      "bisa berlari cepat",
+      "tidak bisa berlari cepat",
+      "bisa terbang tinggi",
+      "tidak bisa berjalan"
+    ],
+    "answer": "tidak bisa berlari cepat",
+    "hint": "Perhatikan kata 'cannot' dan 'run fast' (berlari cepat).",
+    "explanation": "'A turtle cannot run fast' berarti kura-kura tidak bisa berlari cepat.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-12-q8",
+    "skill_id": "eng-B-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Jika Siti ingin meminjam penggaris guru dengan sangat sopan, ia berkata ...",
+    "audio_text": "May I borrow your ruler, please?",
+    "options": [
+      "May I borrow your ruler, please?",
+      "Give me your ruler!",
+      "I can take your ruler",
+      "You must give your ruler"
+    ],
+    "answer": "May I borrow your ruler, please?",
+    "hint": "Gunakan ungkapan izin 'May I...' kepada orang yang lebih tua atau guru.",
+    "explanation": "'May I borrow your ruler, please?' adalah cara meminta izin yang sopan.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-12-q9",
+    "skill_id": "eng-B-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "\"Can Edo speak English?\" — \"No, he ... , but he can speak Javanese.\" Kata yang tepat adalah ...",
+    "audio_text": "Can Edo speak English? No, he cannot, but he can speak Javanese.",
+    "options": [
+      "can",
+      "cannot",
+      "does not",
+      "is not"
+    ],
+    "answer": "cannot",
+    "hint": "Pertanyaan dimulai dengan 'Can...', dan jawaban diawali 'No, he...'.",
+    "explanation": "Jawaban negatif untuk pertanyaan 'Can Edo...' adalah 'No, he cannot'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-12-q10",
+    "skill_id": "eng-B-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "match",
+    "prompt": "Pasangkan situasi berikut dengan ungkapan permintaan sopannya!",
+    "audio_text": "Match the situations with polite requests: Hot classroom, Carrying heavy books, Entering the classroom.",
+    "options": [
+      "Hot classroom=Could you turn on the fan, please?",
+      "Carrying heavy books=Can you help me carry these books, please?",
+      "Entering the classroom=May I come in, please?"
+    ],
+    "answer": "Hot classroom=Could you turn on the fan, please?|Carrying heavy books=Can you help me carry these books, please?|Entering the classroom=May I come in, please?",
+    "hint": "Turn on the fan = menyalakan kipas, come in = masuk.",
+    "explanation": "Ruang panas meminta menyalakan kipas, buku berat meminta bantuan membawa, masuk kelas meminta izin masuk.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-12-q11",
+    "skill_id": "eng-B-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Pilih kalimat yang tata bahasanya paling tepat!",
+    "audio_text": "Raka can draw a big mountain.",
+    "options": [
+      "Raka can drawing a big mountain",
+      "Raka cans draw a big mountain",
+      "Raka can draw a big mountain",
+      "Raka can to draw a big mountain"
+    ],
+    "answer": "Raka can draw a big mountain",
+    "hint": "Setelah kata 'can', kata kerja tetap dalam bentuk dasar (tanpa '-s', '-ing', atau 'to').",
+    "explanation": "Setelah 'can', selalu gunakan kata kerja dasar: 'Raka can draw...'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-12-q12",
+    "skill_id": "eng-B-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Baca dialog: \"Lani: Could you pass me the salt, please? Tari: Sure, here you are.\" Maksud kalimat Tari adalah ...",
+    "audio_text": "Could you pass me the salt, please? Sure, here you are.",
+    "options": [
+      "Tari menolak membantu Lani",
+      "Tari tidak menemukan garamnya",
+      "Tari bersedia memberikan garam itu",
+      "Tari meminta Lani mengambil sendiri"
+    ],
+    "answer": "Tari bersedia memberikan garam itu",
+    "hint": "'Sure, here you are' diucapkan sambil menyerahkan benda yang diminta.",
+    "explanation": "'Sure, here you are' berarti 'Tentu, ini dia', tanda Tari bersedia membantu.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-12-q13",
+    "skill_id": "eng-B-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "order",
+    "prompt": "Susunlah kata-kata berikut menjadi permintaan bantuan yang sopan!",
+    "audio_text": "Arrange the words: Can you please help me?",
+    "options": [
+      "help me?",
+      "you",
+      "Can",
+      "please"
+    ],
+    "answer": "Can,you,please,help me?",
+    "hint": "Awali dengan 'Can', lalu 'you', kata sopan 'please', dan akhiri dengan 'help me?'.",
+    "explanation": "Susunan yang benar adalah 'Can you please help me?' (Bisakah kamu membantuku?).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-12-q14",
+    "skill_id": "eng-B-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "\"May I go to the toilet, Ma'am?\" Siswa mengucapkan kalimat ini untuk ...",
+    "audio_text": "May I go to the toilet, Ma'am?",
+    "options": [
+      "meminjam buku cerita",
+      "meminta izin ke kamar kecil",
+      "mengajak teman bermain",
+      "menanyakan jam pulang"
+    ],
+    "answer": "meminta izin ke kamar kecil",
+    "hint": "'May I...' dipakai untuk meminta izin dan 'toilet' adalah kamar kecil.",
+    "explanation": "Kalimat ini digunakan siswa untuk meminta izin kepada ibu guru pergi ke kamar kecil.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-12-q15",
+    "skill_id": "eng-B-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Baca teks singkat: \"A duck can swim and walk, but it cannot climb a tree.\" Hal yang tidak bisa dilakukan bebek adalah ...",
+    "audio_text": "A duck can swim and walk, but it cannot climb a tree.",
+    "options": [
+      "berenang di air",
+      "berjalan di tanah",
+      "memanjat pohon",
+      "mencari makan"
+    ],
+    "answer": "memanjat pohon",
+    "hint": "Perhatikan kalimat setelah kata 'cannot': 'climb a tree'.",
+    "explanation": "'Cannot climb a tree' berarti tidak bisa memanjat pohon.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-12-q16",
+    "skill_id": "eng-B-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "\"Could you speak louder, please? I cannot hear you clearly.\" Kata 'Could you...' pada kalimat ini membuat permintaan terdengar ...",
+    "audio_text": "Could you speak louder, please? I cannot hear you clearly.",
+    "options": [
+      "lebih kasar",
+      "lebih sopan",
+      "lebih marah",
+      "lebih terburu-buru"
+    ],
+    "answer": "lebih sopan",
+    "hint": "'Could you ... please?' adalah bentuk yang sangat santun dari 'Can you...'.",
+    "explanation": "'Could you ... please?' membuat permintaan terdengar lebih halus dan sopan.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-12-q17",
+    "skill_id": "eng-B-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Baca teks: \"Nadia can sing well and play the guitar, but she cannot swim. Her brother, Made, can swim fast, and he can cook fried rice.\" Kemampuan yang dimiliki Nadia adalah ...",
+    "audio_text": "Nadia can sing well and play the guitar, but she cannot swim. Made can swim fast and cook fried rice.",
+    "options": [
+      "berenang cepat dan memasak",
+      "bernyanyi dan bermain gitar",
+      "berenang dan bermain gitar",
+      "memasak nasi goreng dan bernyanyi"
+    ],
+    "answer": "bernyanyi dan bermain gitar",
+    "hint": "Fokus pada kalimat pertama tentang Nadia sebelum kata 'but'.",
+    "explanation": "Nadia bisa bernyanyi dengan baik ('sing well') dan bermain gitar ('play the guitar').",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-B-12-q18",
+    "skill_id": "eng-B-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "match",
+    "prompt": "Pasangkan kalimat bahasa Inggris dengan fungsi atau maksudnya!",
+    "audio_text": "Match the sentences with their functions: I can fold paper boats, She cannot lift this heavy box, May I borrow your dictionary?",
+    "options": [
+      "I can fold paper boats=Menyatakan kemampuan",
+      "She cannot lift this heavy box=Menyatakan ketidakmampuan",
+      "May I borrow your dictionary?=Meminta izin dengan sopan"
+    ],
+    "answer": "I can fold paper boats=Menyatakan kemampuan|She cannot lift this heavy box=Menyatakan ketidakmampuan|May I borrow your dictionary?=Meminta izin dengan sopan",
+    "hint": "Can = mampu, cannot = tidak mampu, may I = meminta izin.",
+    "explanation": "'Can' menyatakan kemampuan, 'cannot' ketidakmampuan, dan 'May I' untuk meminta izin.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-B-12-q19",
+    "skill_id": "eng-B-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "order",
+    "prompt": "Susunlah bagian kalimat berikut menjadi permintaan sopan yang benar!",
+    "audio_text": "Arrange the words: Could you close the door please?",
+    "options": [
+      "the door please?",
+      "close",
+      "Could you"
+    ],
+    "answer": "Could you,close,the door please?",
+    "hint": "Mulai dengan 'Could you', lalu kata kerja 'close', kemudian objeknya.",
+    "explanation": "Susunan yang benar adalah 'Could you close the door please?' (Bisakah kamu menutup pintunya?).",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-B-12-q20",
+    "skill_id": "eng-B-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Baca percakapan: \"Teacher: Today we will clean the classroom together. Raka, can you sweep the floor? Raka: Yes, I can, Sir. Teacher: Good. Ayu, could you wipe the whiteboard, please? Ayu: Certainly, Sir.\" Tugas yang diterima Ayu adalah ...",
+    "audio_text": "Raka, can you sweep the floor? Yes, I can, Sir. Ayu, could you wipe the whiteboard, please? Certainly, Sir.",
+    "options": [
+      "menyapu lantai kelas",
+      "merapikan rak buku",
+      "membersihkan papan tulis",
+      "membuang sampah"
+    ],
+    "answer": "membersihkan papan tulis",
+    "hint": "Perhatikan kata 'wipe the whiteboard' yang ditujukan kepada Ayu.",
+    "explanation": "Guru meminta Ayu dengan sopan untuk membersihkan papan tulis ('wipe the whiteboard').",
+    "difficulty": 3
+  }
+]

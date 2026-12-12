@@ -1,0 +1,354 @@
+[
+  {
+    "id": "pan-B-nkri-01-q1",
+    "skill_id": "pan-B-nkri-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "mcq",
+    "prompt": "Gabungan dari beberapa keluarga atau rumah yang bertetangga dekat dalam satu wilayah disebut ...",
+    "audio_text": "Apa nama gabungan beberapa keluarga yang bertetangga dekat?",
+    "options": [
+      "RT (Rukun Tetangga)",
+      "Provinsi",
+      "Kabupaten",
+      "Kecamatan"
+    ],
+    "answer": "RT (Rukun Tetangga)",
+    "hint": "Singkatannya terdiri atas dua huruf, dipimpin oleh seorang ketua yang dipilih warga sekitar.",
+    "explanation": "Rukun Tetangga (RT) adalah organisasi masyarakat terkecil yang menghimpun beberapa keluarga yang bertetangga.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-nkri-01-q2",
+    "skill_id": "pan-B-nkri-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "mcq",
+    "prompt": "Beberapa wilayah RT yang berdekatan digabung menjadi satu kesatuan lingkungan yang disebut ...",
+    "audio_text": "Beberapa wilayah RT yang berdekatan bergabung membentuk apa?",
+    "options": [
+      "RW (Rukun Warga)",
+      "Desa",
+      "Kelurahan",
+      "Kecamatan"
+    ],
+    "answer": "RW (Rukun Warga)",
+    "hint": "Satu tingkat tepat di atas RT adalah RW.",
+    "explanation": "Rukun Warga (RW) terdiri atas beberapa RT yang saling berdekatan dan bekerja sama.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-nkri-01-q3",
+    "skill_id": "pan-B-nkri-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "mcq",
+    "prompt": "Siapakah yang memilih Ketua RT dan Ketua RW di lingkungan tempat tinggal?",
+    "audio_text": "Siapa yang memilih Ketua RT dan Ketua RW di lingkungan tempat tinggal?",
+    "options": [
+      "Warga masyarakat setempat melalui musyawarah atau pemilihan",
+      "Kepala sekolah di dekat rumah",
+      "Seluruh siswa sekolah dasar",
+      "Pengunjung pasar dari luar kota"
+    ],
+    "answer": "Warga masyarakat setempat melalui musyawarah atau pemilihan",
+    "hint": "Ketua RT dan RW adalah wakil warga yang dipilih dari dan oleh warga sendiri.",
+    "explanation": "Ketua RT dan Ketua RW dipilih oleh warga setempat melalui musyawarah atau pemilihan langsung warga.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-nkri-01-q4",
+    "skill_id": "pan-B-nkri-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "mcq",
+    "prompt": "Salah satu tugas penting Ketua RT di lingkungan tempat tinggal adalah ...",
+    "audio_text": "Manakah yang termasuk tugas penting Ketua RT?",
+    "options": [
+      "Menggerakkan warga kerja bakti dan membantu pengurusan surat pengantar warga",
+      "Menentukan nilai rapor siswa kelas tiga",
+      "Membuat undang-undang untuk seluruh negara",
+      "Mengatur jadwal kereta api antarkota"
+    ],
+    "answer": "Menggerakkan warga kerja bakti dan membantu pengurusan surat pengantar warga",
+    "hint": "Ketua RT melayani urusan harian warga di tingkat paling dekat dengan rumah kita.",
+    "explanation": "Ketua RT bertugas menjaga kerukunan, mengoordinasikan kerja bakti, keamanan lingkungan, serta melayani surat pengantar warga.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-nkri-01-q5",
+    "skill_id": "pan-B-nkri-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "mcq",
+    "prompt": "Wilayah gabungan beberapa RW di daerah perdesaan disebut desa. Desa dipimpin oleh seorang ...",
+    "audio_text": "Wilayah desa dipimpin oleh seorang apa?",
+    "options": [
+      "Kepala Desa",
+      "Lurah",
+      "Camat",
+      "Gubernur"
+    ],
+    "answer": "Kepala Desa",
+    "hint": "Namanya sesuai dengan nama wilayahnya, yaitu desa.",
+    "explanation": "Desa dipimpin oleh Kepala Desa yang dipilih langsung oleh warga desa dalam pemilihan kepala desa.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-nkri-01-q6",
+    "skill_id": "pan-B-nkri-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "mcq",
+    "prompt": "Di wilayah perkotaan, gabungan beberapa RW yang sejajar dengan desa disebut kelurahan. Pemimpin kelurahan adalah ...",
+    "audio_text": "Siapakah pemimpin wilayah kelurahan di perkotaan?",
+    "options": [
+      "Lurah",
+      "Kepala Desa",
+      "Ketua RW",
+      "Wali Kelas"
+    ],
+    "answer": "Lurah",
+    "hint": "Namanya berasal dari kata dasar kelurahan.",
+    "explanation": "Kelurahan dipimpin oleh seorang Lurah yang merupakan pegawai negeri sipil.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-nkri-01-q7",
+    "skill_id": "pan-B-nkri-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "mcq",
+    "prompt": "Perbedaan utama antara cara memilih Kepala Desa dan Lurah adalah ...",
+    "audio_text": "Apa perbedaan utama antara cara memilih Kepala Desa dan Lurah?",
+    "options": [
+      "Kepala Desa dipilih langsung oleh warga desa, sedangkan Lurah ditunjuk pemerintah sebagai pegawai negeri",
+      "Kepala Desa dipilih oleh anak sekolah, sedangkan Lurah dipilih oleh guru",
+      "Kepala Desa bertugas di kota besar, sedangkan Lurah di pulau terpencil",
+      "Kepala Desa hanya memimpin satu RT, sedangkan Lurah memimpin satu negara"
+    ],
+    "answer": "Kepala Desa dipilih langsung oleh warga desa, sedangkan Lurah ditunjuk pemerintah sebagai pegawai negeri",
+    "hint": "Desa memiliki pemerintahan yang dipilih rakyat desa, sementara kelurahan dipimpin aparatur sipil negara.",
+    "explanation": "Kepala Desa dipilih langsung oleh warga desanya, sedangkan Lurah adalah pegawai negeri yang diangkat oleh bupati atau wali kota.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-nkri-01-q8",
+    "skill_id": "pan-B-nkri-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "mcq",
+    "prompt": "Ayah Edo ingin mengurus surat pindah tempat tinggal ke kantor kelurahan. Sebelum pergi ke kantor kelurahan, langkah awal yang biasanya dilakukan di lingkungan rumah adalah meminta surat pengantar dari ...",
+    "audio_text": "Sebelum mengurus surat ke kantor kelurahan, warga biasanya meminta surat pengantar dari siapa?",
+    "options": [
+      "Ketua RT dan Ketua RW",
+      "Kepala Sekolah",
+      "Ketua Kelas",
+      "Petugas Perpustakaan"
+    ],
+    "answer": "Ketua RT dan Ketua RW",
+    "hint": "Pengurus lingkungan paling dekat dengan rumah mengetahui data warganya.",
+    "explanation": "Warga memulai pengurusan administrasi dari Ketua RT dan Ketua RW sebelum melanjutkan ke kantor desa atau kelurahan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-nkri-01-q9",
+    "skill_id": "pan-B-nkri-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "mcq",
+    "prompt": "Mengapa kita perlu mengenal wilayah RT, RW, dan desa atau kelurahan tempat kita tinggal?",
+    "audio_text": "Mengapa kita perlu mengenal wilayah RT, RW, dan desa atau kelurahan tempat tinggal kita?",
+    "options": [
+      "Agar mengenal lingkungan sendiri, ikut menjaga kebersihan, dan tahu alamat lengkap rumah",
+      "Supaya tidak perlu lagi bersekolah setiap pagi",
+      "Agar bisa bermain di jalan raya sesuka hati",
+      "Supaya tidak perlu menyapa tetangga sekitar"
+    ],
+    "answer": "Agar mengenal lingkungan sendiri, ikut menjaga kebersihan, dan tahu alamat lengkap rumah",
+    "hint": "Mengetahui alamat lengkap RT, RW, dan kelurahan berguna juga saat kondisi darurat.",
+    "explanation": "Mengenal RT, RW, dan desa atau kelurahan menumbuhkan rasa peduli lingkungan sekaligus penting untuk mengetahui alamat rumah kita.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-nkri-01-q10",
+    "skill_id": "pan-B-nkri-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "mcq",
+    "prompt": "Gedung tempat warga desa berkumpul membahas rencana pembangunan desa dan tempat Kepala Desa serta perangkatnya bekerja disebut ...",
+    "audio_text": "Apa nama tempat Kepala Desa bekerja dan warga berkumpul membahas urusan desa?",
+    "options": [
+      "Kantor Desa atau Balai Desa",
+      "Ruang Guru",
+      "Stasiun Kereta",
+      "Pos Penjaga Pantai"
+    ],
+    "answer": "Kantor Desa atau Balai Desa",
+    "hint": "Tempat ini berada di pusat pemerintahan desa.",
+    "explanation": "Balai Desa atau Kantor Desa merupakan pusat pelayanan masyarakat dan tempat musyawarah warga desa.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-nkri-01-q11",
+    "skill_id": "pan-B-nkri-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "mcq",
+    "prompt": "Kegiatan ronda malam atau siskamling di lingkungan RT dan RW diadakan bersama oleh warga untuk ...",
+    "audio_text": "Apa tujuan warga mengadakan ronda malam atau siskamling di lingkungan RT dan RW?",
+    "options": [
+      "Menjaga keamanan lingkungan tempat tinggal dari gangguan pencurian atau bahaya",
+      "Menunggu pedagang makanan lewat tengah malam",
+      "Mengadakan lomba lari di jalan kampung",
+      "Menggantikan tugas guru mengajar di sekolah"
+    ],
+    "answer": "Menjaga keamanan lingkungan tempat tinggal dari gangguan pencurian atau bahaya",
+    "hint": "Siskamling berarti Sistem Keamanan Lingkungan.",
+    "explanation": "Siskamling atau ronda malam menjaga keamanan dan ketenteraman lingkungan RT/RW secara gotong royong.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-nkri-01-q12",
+    "skill_id": "pan-B-nkri-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "mcq",
+    "prompt": "Di Desa Sukamaju terdapat posyandu, balai desa, dan sawah yang luas. Sebagai siswa Kelas 3, contoh peran nyata yang bisa kamu lakukan untuk menjaga desa atau kelurahanmu adalah ...",
+    "audio_text": "Sebagai siswa Kelas 3, contoh peran nyata apa yang bisa kamu lakukan untuk menjaga desa atau kelurahanmu?",
+    "options": [
+      "Tidak mencoret-coret fasilitas umum dan ikut menyapu halaman saat kerja bakti",
+      "Memimpin rapat pemilihan kepala desa sendirian",
+      "Menarik iuran keamanan dari seluruh warga",
+      "Mengubah batas jalan raya di depan balai desa"
+    ],
+    "answer": "Tidak mencoret-coret fasilitas umum dan ikut menyapu halaman saat kerja bakti",
+    "hint": "Anak-anak berperan sesuai kemampuannya dalam menjaga kebersihan dan ketertiban sekitar.",
+    "explanation": "Menjaga fasilitas umum dan ikut serta dalam kerja bakti ringan merupakan wujud cinta lingkungan oleh anak SD.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-nkri-01-q13",
+    "skill_id": "pan-B-nkri-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "mcq",
+    "prompt": "Mengapa desa dan kelurahan disebut sebagai bagian dari wilayah Negara Kesatuan Republik Indonesia (NKRI)?",
+    "audio_text": "Mengapa desa dan kelurahan disebut sebagai bagian dari wilayah Negara Kesatuan Republik Indonesia?",
+    "options": [
+      "Karena seluruh desa dan kelurahan di Indonesia berada dalam satu kesatuan wilayah negara Indonesia",
+      "Karena hanya kota besar yang masuk wilayah Indonesia",
+      "Karena setiap desa memiliki bendera negara yang berbeda",
+      "Karena desa dan kelurahan berdiri terpisah dari negara"
+    ],
+    "answer": "Karena seluruh desa dan kelurahan di Indonesia berada dalam satu kesatuan wilayah negara Indonesia",
+    "hint": "Wilayah NKRI tersusun dari bagian terkecil di sekitar kita hingga seluruh provinsi.",
+    "explanation": "Rumah, RT, RW, desa, dan kelurahan tempat kita tinggal adalah bagian nyata dari wilayah NKRI yang utuh.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-nkri-01-q14",
+    "skill_id": "pan-B-nkri-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "mcq",
+    "prompt": "Di RT 02 ada warga yang bekerja sebagai petani, pedagang, dan guru, serta berasal dari bermacam daerah. Jika sebuah selokan mampet di perbatasan RT 02 dan RT 03, sikap terbaik warga adalah ...",
+    "audio_text": "Selokan di perbatasan RT 02 dan RT 03 tersumbat. Apa sikap terbaik warga kedua RT?",
+    "options": [
+      "Kedua RT bekerja sama membersihkan selokan agar aliran air lancar bagi semua",
+      "RT 02 menyalahkan RT 03 karena sampah datang dari arah sana",
+      "Membiarkan selokan mampet sampai musim kemarau tiba",
+      "Menutup selokan dengan batu supaya air tidak lewat"
+    ],
+    "answer": "Kedua RT bekerja sama membersihkan selokan agar aliran air lancar bagi semua",
+    "hint": "Kerukunan antar-RT memperkuat persatuan di lingkungan RW.",
+    "explanation": "Bekerja sama membersihkan selokan perbatasan menyelesaikan masalah lebih cepat dan mempererat kerukunan antarwarga.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-B-nkri-01-q15",
+    "skill_id": "pan-B-nkri-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "match",
+    "prompt": "Pasangkan satuan wilayah lingkungan dengan pemimpinnya!",
+    "audio_text": "Pasangkan satuan wilayah lingkungan dengan pemimpinnya.",
+    "options": [
+      "Rukun Tetangga=Ketua RT",
+      "Desa=Kepala Desa",
+      "Kelurahan=Lurah"
+    ],
+    "answer": "Rukun Tetangga=Ketua RT|Desa=Kepala Desa|Kelurahan=Lurah",
+    "hint": "Perhatikan nama wilayah yang sama dengan sebutan pemimpinnya.",
+    "explanation": "RT dipimpin Ketua RT, desa dipimpin Kepala Desa, dan kelurahan dipimpin Lurah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-nkri-01-q16",
+    "skill_id": "pan-B-nkri-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "match",
+    "prompt": "Pasangkan fasilitas di lingkungan desa atau kelurahan dengan kegunaannya!",
+    "audio_text": "Pasangkan fasilitas di lingkungan desa atau kelurahan dengan kegunaannya.",
+    "options": [
+      "Pos Kamling=Tempat warga berjaga menjaga keamanan malam",
+      "Balai Desa=Tempat musyawarah warga dan layanan masyarakat",
+      "Posyandu=Tempat layanan kesehatan ibu dan balita"
+    ],
+    "answer": "Pos Kamling=Tempat warga berjaga menjaga keamanan malam|Balai Desa=Tempat musyawarah warga dan layanan masyarakat|Posyandu=Tempat layanan kesehatan ibu dan balita",
+    "hint": "Kamling berarti keamanan lingkungan, sedangkan posyandu berkaitan dengan pelayanan kesehatan.",
+    "explanation": "Pos kamling menjaga keamanan, balai desa melayani warga, dan posyandu membantu kesehatan ibu serta balita.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-nkri-01-q17",
+    "skill_id": "pan-B-nkri-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "match",
+    "prompt": "Pasangkan kepanjangan dari singkatan wilayah lingkungan berikut!",
+    "audio_text": "Pasangkan singkatan wilayah lingkungan dengan kepanjangannya.",
+    "options": [
+      "RT=Rukun Tetangga",
+      "RW=Rukun Warga",
+      "NKRI=Negara Kesatuan Republik Indonesia"
+    ],
+    "answer": "RT=Rukun Tetangga|RW=Rukun Warga|NKRI=Negara Kesatuan Republik Indonesia",
+    "hint": "RT dan RW diawali kata Rukun, sedangkan NKRI adalah nama resmi negara kita.",
+    "explanation": "RT adalah Rukun Tetangga, RW adalah Rukun Warga, dan NKRI adalah Negara Kesatuan Republik Indonesia.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-nkri-01-q18",
+    "skill_id": "pan-B-nkri-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "order",
+    "prompt": "Urutkan tingkatan lingkungan tempat tinggal berikut dari yang paling kecil ke yang lebih luas!",
+    "audio_text": "Urutkan tingkatan lingkungan tempat tinggal berikut dari yang paling kecil ke yang lebih luas.",
+    "options": ["RW", "Desa atau Kelurahan", "Keluarga", "RT"],
+    "answer": "Keluarga,RT,RW,Desa atau Kelurahan",
+    "hint": "Mulai dari rumah kita sendiri (keluarga), lalu tetangga dekat, warga lebih luas, hingga desa atau kelurahan.",
+    "explanation": "Susunan wilayah dari yang terkecil dimulai dari Keluarga, RT, RW, kemudian Desa atau Kelurahan.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-B-nkri-01-q19",
+    "skill_id": "pan-B-nkri-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "order",
+    "prompt": "Urutkan alur pengurusan surat keterangan tempat tinggal dari lingkungan rumah hingga ke kelurahan!",
+    "audio_text": "Urutkan alur pengurusan surat keterangan tempat tinggal dari rumah hingga kelurahan.",
+    "options": [
+      "Mengurus surat di kantor Kelurahan",
+      "Meminta tanda tangan pengantar kepada Ketua RW",
+      "Meminta surat pengantar terlebih dahulu kepada Ketua RT",
+      "Menyiapkan kartu keluarga di rumah"
+    ],
+    "answer": "Menyiapkan kartu keluarga di rumah,Meminta surat pengantar terlebih dahulu kepada Ketua RT,Meminta tanda tangan pengantar kepada Ketua RW,Mengurus surat di kantor Kelurahan",
+    "hint": "Mulai dari menyiapkan dokumen di rumah, ke RT, ke RW, lalu ke kantor Kelurahan.",
+    "explanation": "Alur tertib mengurus surat warga dimulai dari rumah, ke Ketua RT, ke Ketua RW, kemudian ke Kelurahan.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-B-nkri-01-q20",
+    "skill_id": "pan-B-nkri-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-nkri",
+    "type": "order",
+    "prompt": "Urutkan penulisan bagian alamat rumah berikut agar tersusun rapi dari jalan sampai desa!",
+    "audio_text": "Urutkan penulisan bagian alamat rumah berikut dari nama jalan sampai nama desa.",
+    "options": [
+      "RW 04",
+      "Desa Sukamaju",
+      "Jalan Melati Nomor 5",
+      "RT 02"
+    ],
+    "answer": "Jalan Melati Nomor 5,RT 02,RW 04,Desa Sukamaju",
+    "hint": "Mulai dari alamat rumah dan jalan, diikuti RT, RW, lalu nama desa.",
+    "explanation": "Penulisan alamat yang lengkap dan rapi dimulai dari nama jalan dan nomor rumah, RT, RW, kemudian desa.",
+    "difficulty": 3
+  }
+]

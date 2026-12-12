@@ -1,0 +1,338 @@
+[
+  {
+    "id": "pai-B-sejarah-02-q1",
+    "skill_id": "pai-B-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "mcq",
+    "prompt": "Peristiwa perpindahan Nabi Muhammad saw. beserta para sahabat dari kota Mekah ke Madinah demi menjaga agama Allah disebut ...",
+    "audio_text": "Peristiwa perpindahan Nabi Muhammad saw. beserta para sahabat dari kota Mekah ke Madinah disebut apa? Pilih: Hijrah, Fathu Makkah, Baiat Aqabah, atau Perang Badar.",
+    "options": ["Hijrah", "Fathu Makkah", "Baiat Aqabah", "Perang Badar"],
+    "answer": "Hijrah",
+    "hint": "Peristiwa ini juga menjadi awal penanggalan tahun kalender Islam.",
+    "explanation": "Hijrah adalah perpindahan Nabi Muhammad saw. dan kaum muslimin dari Mekah ke Madinah (Yatsrib) atas perintah Allah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-sejarah-02-q2",
+    "skill_id": "pai-B-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "mcq",
+    "prompt": "Sebelum Nabi Muhammad saw. berhijrah ke sana, kota Madinah dahulunya bernama ...",
+    "audio_text": "Sebelum Nabi Muhammad saw. berhijrah ke sana, kota Madinah dahulunya bernama apa? Pilih: Yatsrib, Thaif, Syam, atau Habasyah.",
+    "options": ["Yatsrib", "Thaif", "Syam", "Habasyah"],
+    "answer": "Yatsrib",
+    "hint": "Setelah kedatangan Nabi saw., kota ini dikenal sebagai Madinatur Rasul.",
+    "explanation": "Kota Madinah dahulu bernama Yatsrib, lalu berubah menjadi Madinah Al-Munawwarah setelah kedatangan Rasulullah saw.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-sejarah-02-q3",
+    "skill_id": "pai-B-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "mcq",
+    "prompt": "Sahabat setia yang menemani Nabi Muhammad saw. selama perjalanan hijrah dan bersembunyi di Gua Tsur adalah ...",
+    "audio_text": "Sahabat setia yang menemani Nabi Muhammad saw. selama perjalanan hijrah adalah siapa? Pilih: Abu Bakar ash-Shiddiq, Umar bin Khattab, Utsman bin Affan, atau Bilal bin Rabah.",
+    "options": [
+      "Abu Bakar ash-Shiddiq",
+      "Umar bin Khattab",
+      "Utsman bin Affan",
+      "Bilal bin Rabah"
+    ],
+    "answer": "Abu Bakar ash-Shiddiq",
+    "hint": "Beliau selalu menjaga keselamatan Rasulullah saw. sepanjang perjalanan.",
+    "explanation": "Abu Bakar ash-Shiddiq r.a. menemani Nabi Muhammad saw. sejak keluar dari Mekah, bersembunyi di Gua Tsur, hingga tiba di Madinah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-sejarah-02-q4",
+    "skill_id": "pai-B-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "mcq",
+    "prompt": "Kaum muslimin yang berhijrah dari Mekah ke Madinah disebut kaum ...",
+    "audio_text": "Kaum muslimin yang berhijrah dari Mekah ke Madinah disebut kaum apa? Pilih: Muhajirin, Ansar, Quraisy, atau Badui.",
+    "options": ["Muhajirin", "Ansar", "Quraisy", "Badui"],
+    "answer": "Muhajirin",
+    "hint": "Berasal dari kata yang sama dengan hijrah.",
+    "explanation": "Kaum Muhajirin adalah para sahabat yang rela meninggalkan rumah dan harta mereka di Mekah demi berhijrah ke Madinah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-sejarah-02-q5",
+    "skill_id": "pai-B-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "mcq",
+    "prompt": "Penduduk asli Madinah yang menyambut dan menolong Nabi Muhammad saw. beserta kaum Muhajirin disebut kaum ...",
+    "audio_text": "Penduduk asli Madinah yang menyambut dan menolong Nabi Muhammad saw. beserta kaum Muhajirin disebut kaum apa? Pilih: Ansar, Muhajirin, Yahudi, atau Persia.",
+    "options": ["Ansar", "Muhajirin", "Yahudi", "Persia"],
+    "answer": "Ansar",
+    "hint": "Kata ini berarti para penolong.",
+    "explanation": "Kaum Ansar terdiri atas penduduk Madinah dari suku Aus dan Khazraj yang memeluk Islam dan menolong kaum Muhajirin.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-sejarah-02-q6",
+    "skill_id": "pai-B-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "mcq",
+    "prompt": "Masjid pertama yang dibangun oleh Nabi Muhammad saw. saat singgah sebelum memasuki pusat kota Madinah adalah ...",
+    "audio_text": "Masjid pertama yang dibangun oleh Nabi Muhammad saw. saat singgah sebelum memasuki pusat kota Madinah adalah masjid apa? Pilih: Masjid Quba, Masjidilharam, Masjidilaqsa, atau Masjid Qiblatain.",
+    "options": [
+      "Masjid Quba",
+      "Masjidilharam",
+      "Masjidilaqsa",
+      "Masjid Qiblatain"
+    ],
+    "answer": "Masjid Quba",
+    "hint": "Dibangun di sebuah perkampungan bernama Quba di pinggiran Madinah.",
+    "explanation": "Masjid Quba adalah masjid pertama yang didirikan Rasulullah saw. di atas landasan takwa saat peristiwa hijrah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-sejarah-02-q7",
+    "skill_id": "pai-B-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "mcq",
+    "prompt": "Di tengah kota Madinah, Nabi Muhammad saw. membangun masjid besar sebagai pusat ibadah, belajar agama, dan musyawarah umat Islam, yaitu ...",
+    "audio_text": "Di tengah kota Madinah, Nabi Muhammad saw. membangun masjid besar sebagai pusat ibadah dan belajar agama, yaitu apa? Pilih: Masjid Nabawi, Masjid Quba, Masjid Jami Mekah, atau Masjid Kufah.",
+    "options": [
+      "Masjid Nabawi",
+      "Masjid Quba",
+      "Masjid Jami Mekah",
+      "Masjid Kufah"
+    ],
+    "answer": "Masjid Nabawi",
+    "hint": "Artinya masjid Nabi, yang dibangun di atas tanah tempat unta beliau berhenti.",
+    "explanation": "Masjid Nabawi dibangun oleh Rasulullah saw. bersama kaum Muhajirin dan Ansar sebagai pusat kegiatan umat Islam di Madinah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-sejarah-02-q8",
+    "skill_id": "pai-B-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "mcq",
+    "prompt": "Pada malam keberangkatan hijrah, sahabat pemberani yang bersedia tidur di tempat tidur Nabi Muhammad saw. untuk mengelabui pengepung Quraisy adalah ...",
+    "audio_text": "Pada malam keberangkatan hijrah, sahabat pemberani yang tidur di tempat tidur Nabi Muhammad saw. adalah siapa? Pilih: Ali bin Abi Thalib, Zaid bin Haritsah, Muadz bin Jabal, atau Saad bin Abi Waqqas.",
+    "options": [
+      "Ali bin Abi Thalib",
+      "Zaid bin Haritsah",
+      "Muadz bin Jabal",
+      "Saad bin Abi Waqqas"
+    ],
+    "answer": "Ali bin Abi Thalib",
+    "hint": "Sepupu Nabi yang juga bertugas mengembalikan barang titipan penduduk Mekah.",
+    "explanation": "Ali bin Abi Thalib r.a. menggantikan posisi tidur Nabi saw. dan kemudian mengembalikan seluruh amanah penduduk Mekah sebelum menyusul hijrah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-sejarah-02-q9",
+    "skill_id": "pai-B-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "mcq",
+    "prompt": "Salah satu sebab utama Nabi Muhammad saw. dan kaum muslimin diperintahkan hijrah ke Madinah adalah ...",
+    "audio_text": "Salah satu sebab utama Nabi Muhammad saw. dan kaum muslimin diperintahkan hijrah ke Madinah adalah apa? Pilih: Tekanan penyiksaan dan ancaman pembunuhan dari pemuka Quraisy di Mekah, Cuaca kota Mekah terlalu dingin, Ingin berwisata melihat kota baru, atau Kehabisan hewan ternak.",
+    "options": [
+      "Tekanan, penyiksaan, dan ancaman pembunuhan dari pemuka Quraisy di Mekah",
+      "Cuaca kota Mekah terlalu dingin",
+      "Ingin berwisata melihat kota baru",
+      "Kehabisan hewan ternak"
+    ],
+    "answer": "Tekanan, penyiksaan, dan ancaman pembunuhan dari pemuka Quraisy di Mekah",
+    "hint": "Di Madinah dakwah Islam mendapat perlindungan dan sambutan hangat.",
+    "explanation": "Kaum kafir Quraisy terus menyiksa kaum muslimin dan berencana membunuh Nabi saw., sementara penduduk Madinah siap beriman dan melindungi dakwah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-sejarah-02-q10",
+    "skill_id": "pai-B-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "mcq",
+    "prompt": "Selama Nabi Muhammad saw. dan Abu Bakar r.a. bersembunyi tiga malam di Gua Tsur, yang bertugas mengantarkan makanan secara sembunyi-sembunyi adalah ...",
+    "audio_text": "Selama Nabi Muhammad saw. dan Abu Bakar bersembunyi di Gua Tsur, yang bertugas mengantarkan makanan secara sembunyi-sembunyi adalah siapa? Pilih: Asma binti Abu Bakar, Khadijah binti Khuwailid, Fatimah binti Muhammad, atau Halimah As-Sa'diyah.",
+    "options": [
+      "Asma binti Abu Bakar",
+      "Khadijah binti Khuwailid",
+      "Fatimah binti Muhammad",
+      "Halimah As-Sa'diyah"
+    ],
+    "answer": "Asma binti Abu Bakar",
+    "hint": "Putri Abu Bakar yang diberi gelar Dzatun Nithaqain karena membelah ikat pinggangnya untuk membungkus bekal.",
+    "explanation": "Asma binti Abu Bakar r.a. mengantar bekal makanan, sedangkan saudaranya Abdullah menyampaikan berita kota Mekah pada malam hari.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-sejarah-02-q11",
+    "skill_id": "pai-B-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "mcq",
+    "prompt": "Di Madinah, Nabi Muhammad saw. mempersaudarakan sahabat Muhajirin dan Ansar agar ...",
+    "audio_text": "Di Madinah, Nabi Muhammad saw. mempersaudarakan sahabat Muhajirin dan Ansar agar bagaimana? Pilih: Hilang rasa asing saling menolong dan bersatu dalam ukhuwah Islamiah, Berkelahi memperebutkan kebun kurma, Terbagi menjadi dua kelompok terpisah, atau Tidak usah bekerja sama.",
+    "options": [
+      "Hilang rasa asing, saling menolong, dan bersatu dalam ukhuwah Islamiah",
+      "Berkelahi memperebutkan kebun kurma",
+      "Terbagi menjadi dua kelompok terpisah",
+      "Tidak usah bekerja sama"
+    ],
+    "answer": "Hilang rasa asing, saling menolong, dan bersatu dalam ukhuwah Islamiah",
+    "hint": "Persaudaraan atas dasar iman lebih kuat daripada ikatan daerah asal.",
+    "explanation": "Persaudaraan antara Muhajirin dan Ansar menumbuhkan kasih sayang, tolong-menolong, dan kemandirian ekonomi kaum muslimin.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-sejarah-02-q12",
+    "skill_id": "pai-B-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "mcq",
+    "prompt": "Contoh sikap mulia kaum Muhajirin ketika ditawari separuh harta dan kebun oleh saudara Ansarnya (seperti Abdurrahman bin Auf kepada Sa'ad bin Rabi') adalah ...",
+    "audio_text": "Contoh sikap mulia Abdurrahman bin Auf ketika ditawari separuh harta oleh Sa'ad bin Rabi' adalah bagaimana? Pilih: Mendoakan keberkahan lalu memilih ditunjukkan jalan ke pasar untuk berdagang mandiri, Langsung mengambil seluruh kebun saudaranya, Meminta uang tanpa mau berusaha, atau Marah karena merasa kurang banyak.",
+    "options": [
+      "Mendoakan keberkahan lalu memilih ditunjukkan jalan ke pasar untuk berdagang mandiri",
+      "Langsung mengambil seluruh kebun saudaranya",
+      "Meminta uang tanpa mau berusaha",
+      "Marah karena merasa kurang banyak"
+    ],
+    "answer": "Mendoakan keberkahan lalu memilih ditunjukkan jalan ke pasar untuk berdagang mandiri",
+    "hint": "Kemurahan hati kaum Ansar dibalas dengan kehormatan diri dan kerja keras kaum Muhajirin.",
+    "explanation": "Abdurrahman bin Auf r.a. menghargai ketulusan Sa'ad bin Rabi' r.a., mendoakan keluarganya, lalu bekerja mandiri di pasar Madinah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-sejarah-02-q13",
+    "skill_id": "pai-B-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "match",
+    "prompt": "Pasangkan tokoh dalam peristiwa hijrah Nabi Muhammad saw. dengan perannya!",
+    "audio_text": "Pasangkan tokoh dalam peristiwa hijrah Nabi Muhammad saw. dengan perannya: Abu Bakar ash-Shiddiq, Ali bin Abi Thalib, Asma binti Abu Bakar, dan Amir bin Fuhairah.",
+    "options": [
+      "Abu Bakar ash-Shiddiq=Menemani Nabi selama perjalanan hijrah dan di Gua Tsur",
+      "Ali bin Abi Thalib=Menggantikan tidur di ranjang Nabi dan menjaga titipan",
+      "Asma binti Abu Bakar=Mengantar bekal makanan ke Gua Tsur",
+      "Amir bin Fuhairah=Menggembalakan kambing untuk menghapus jejak kaki"
+    ],
+    "answer": "Abu Bakar ash-Shiddiq=Menemani Nabi selama perjalanan hijrah dan di Gua Tsur|Ali bin Abi Thalib=Menggantikan tidur di ranjang Nabi dan menjaga titipan|Asma binti Abu Bakar=Mengantar bekal makanan ke Gua Tsur|Amir bin Fuhairah=Menggembalakan kambing untuk menghapus jejak kaki",
+    "hint": "Setiap sahabat dan keluarga berperan sesuai tugasnya dengan penuh ketakwaan.",
+    "explanation": "Keberhasilan hijrah dipadukan oleh tawakal kepada Allah serta perencanaan dan kerja sama rapi para sahabat.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-sejarah-02-q14",
+    "skill_id": "pai-B-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "match",
+    "prompt": "Pasangkan istilah penting dalam sejarah hijrah ke Madinah dengan artinya!",
+    "audio_text": "Pasangkan istilah penting dalam sejarah hijrah ke Madinah dengan artinya: Muhajirin, Ansar, dan Piagam Madinah.",
+    "options": [
+      "Muhajirin=Kaum muslimin yang berhijrah dari Mekah ke Madinah",
+      "Ansar=Penduduk muslim Madinah yang menolong kaum Muhajirin",
+      "Piagam Madinah=Kesepakatan hidup damai dan adil seluruh warga Madinah"
+    ],
+    "answer": "Muhajirin=Kaum muslimin yang berhijrah dari Mekah ke Madinah|Ansar=Penduduk muslim Madinah yang menolong kaum Muhajirin|Piagam Madinah=Kesepakatan hidup damai dan adil seluruh warga Madinah",
+    "hint": "Ingat dua kelompok sahabat dan perjanjian damai di Madinah.",
+    "explanation": "Muhajirin, Ansar, dan Piagam Madinah menjadi fondasi masyarakat Madinah yang bersatu, rukun, dan adil.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-sejarah-02-q15",
+    "skill_id": "pai-B-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "order",
+    "prompt": "Urutkan perjalanan hijrah Nabi Muhammad saw. dari Mekah hingga Madinah!",
+    "audio_text": "Urutkan perjalanan hijrah Nabi Muhammad saw.: Singgah dan membangun Masjid Quba, Bersembunyi tiga malam di Gua Tsur, Tiba di Madinah dan membangun Masjid Nabawi, Keluar rumah pada malam hari bersama Abu Bakar.",
+    "options": [
+      "Singgah dan membangun Masjid Quba",
+      "Bersembunyi tiga malam di Gua Tsur",
+      "Tiba di Madinah dan membangun Masjid Nabawi",
+      "Keluar rumah pada malam hari bersama Abu Bakar"
+    ],
+    "answer": "Keluar rumah pada malam hari bersama Abu Bakar,Bersembunyi tiga malam di Gua Tsur,Singgah dan membangun Masjid Quba,Tiba di Madinah dan membangun Masjid Nabawi",
+    "hint": "Dimulai keluar dari Mekah, menuju Gua Tsur, Quba, lalu pusat Madinah.",
+    "explanation": "Perjalanan hijrah berjalan dari keluar rumah malam hari, Gua Tsur, singgah di Quba, lalu tiba di Madinah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-sejarah-02-q16",
+    "skill_id": "pai-B-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "order",
+    "prompt": "Urutkan langkah Nabi Muhammad saw. dalam membangun masyarakat Madinah setelah tiba di sana!",
+    "audio_text": "Urutkan langkah Nabi Muhammad saw. dalam membangun masyarakat Madinah: Menyusun Piagam Madinah bersama warga, Membangun Masjid Nabawi sebagai pusat ibadah, Mempersaudarakan kaum Muhajirin dan Ansar.",
+    "options": [
+      "Menyusun Piagam Madinah bersama warga",
+      "Membangun Masjid Nabawi sebagai pusat ibadah",
+      "Mempersaudarakan kaum Muhajirin dan Ansar"
+    ],
+    "answer": "Membangun Masjid Nabawi sebagai pusat ibadah,Mempersaudarakan kaum Muhajirin dan Ansar,Menyusun Piagam Madinah bersama warga",
+    "hint": "Rumah Allah dibangun terlebih dahulu, lalu persaudaraan umat, lalu perjanjian warga.",
+    "explanation": "Rasulullah saw. memulai dengan membangun Masjid Nabawi, mempersaudarakan Muhajirin dan Ansar, dan membuat Piagam Madinah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-sejarah-02-q17",
+    "skill_id": "pai-B-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "mcq",
+    "prompt": "Ketika pengejar Quraisy berdiri tepat di mulut Gua Tsur, Abu Bakar r.a. merasa khawatir. Kalimat ketenangan yang diucapkan Nabi Muhammad saw. sebagaimana tercatat dalam Al-Qur'an adalah ...",
+    "audio_text": "Kalimat ketenangan yang diucapkan Nabi Muhammad saw. kepada Abu Bakar di Gua Tsur adalah apa? Pilih: Jangan bersedih sesungguhnya Allah bersama kita, Kita pasti kalah di sini, Ayo kita menyerah sekarang, atau Jangan berdoa kepada siapa pun.",
+    "options": [
+      "Jangan bersedih, sesungguhnya Allah bersama kita",
+      "Kita pasti kalah di sini",
+      "Ayo kita menyerah sekarang",
+      "Jangan berdoa kepada siapa pun"
+    ],
+    "answer": "Jangan bersedih, sesungguhnya Allah bersama kita",
+    "hint": "La tahzan innallaha ma'ana dalam Surah At-Taubah ayat 40.",
+    "explanation": "Nabi saw. menenangkan Abu Bakar dengan keyakinan penuh kepada pertolongan Allah: La tahzan innallaha ma'ana.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-B-sejarah-02-q18",
+    "skill_id": "pai-B-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "mcq",
+    "prompt": "Makna \"hijrah\" yang dapat kita amalkan sebagai siswa kelas 4 dalam kehidupan sehari-hari saat ini adalah ...",
+    "audio_text": "Makna hijrah yang dapat kita amalkan sebagai siswa kelas 4 dalam kehidupan sehari-hari adalah apa? Pilih: Berpindah dari kebiasaan buruk menuju kebiasaan taat belajar dan berakhlak baik, Pindah rumah setiap bulan tanpa alasan, Memusuhi teman lama di kelas, atau Meninggalkan sekolah saat ujian.",
+    "options": [
+      "Berpindah dari kebiasaan buruk menuju kebiasaan taat, belajar, dan berakhlak baik",
+      "Pindah rumah setiap bulan tanpa alasan",
+      "Memusuhi teman lama di kelas",
+      "Meninggalkan sekolah saat ujian"
+    ],
+    "answer": "Berpindah dari kebiasaan buruk menuju kebiasaan taat, belajar, dan berakhlak baik",
+    "hint": "Rasulullah saw. bersabda bahwa orang yang berhijrah ialah orang yang meninggalkan perkara yang dilarang Allah.",
+    "explanation": "Hijrah maknawi berarti meninggalkan sifat malas, dusta, dan lalai salat menuju ketaatan, rajin belajar, dan akhlak mulia.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-B-sejarah-02-q19",
+    "skill_id": "pai-B-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "match",
+    "prompt": "Pasangkan sikap para sahabat saat hijrah dengan teladan untuk kehidupan sekolah!",
+    "audio_text": "Pasangkan sikap para sahabat saat hijrah dengan teladan untuk kehidupan sekolah: Tawakal di Gua Tsur, Kaum Ansar menyambut Muhajirin, dan Kemandirian Abdurrahman bin Auf.",
+    "options": [
+      "Tawakal di Gua Tsur=Berusaha cermat lalu berdoa meminta pertolongan Allah",
+      "Kaum Ansar menyambut Muhajirin=Menyambut murid pindahan baru dengan ramah dan menolongnya",
+      "Kemandirian Abdurrahman bin Auf=Tidak bergantung kepada orang lain dan rajin berusaha"
+    ],
+    "answer": "Tawakal di Gua Tsur=Berusaha cermat lalu berdoa meminta pertolongan Allah|Kaum Ansar menyambut Muhajirin=Menyambut murid pindahan baru dengan ramah dan menolongnya|Kemandirian Abdurrahman bin Auf=Tidak bergantung kepada orang lain dan rajin berusaha",
+    "hint": "Hubungkan peristiwa hijrah dengan sikap terpuji di kelas.",
+    "explanation": "Kisah hijrah mengajarkan tawakal yang disertai ikhtiar, keramahtamahan kepada pendatang baru, dan semangat mandiri.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-B-sejarah-02-q20",
+    "skill_id": "pai-B-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "order",
+    "prompt": "Urutkan hikmah persaudaraan Muhajirin dan Ansar dalam membangun kekuatan umat di Madinah!",
+    "audio_text": "Urutkan hikmah persaudaraan Muhajirin dan Ansar: Terbentuk masyarakat Madinah yang aman dan sejahtera, Kaum Muhajirin diterima penuh kasih oleh kaum Ansar, Mereka bekerja sama membangun masjid dan pasar.",
+    "options": [
+      "Terbentuk masyarakat Madinah yang aman dan sejahtera",
+      "Kaum Muhajirin diterima penuh kasih oleh kaum Ansar",
+      "Mereka bekerja sama membangun masjid dan pasar"
+    ],
+    "answer": "Kaum Muhajirin diterima penuh kasih oleh kaum Ansar,Mereka bekerja sama membangun masjid dan pasar,Terbentuk masyarakat Madinah yang aman dan sejahtera",
+    "hint": "Dimulai dari saling menerima, bekerja sama, lalu terwujud masyarakat yang damai.",
+    "explanation": "Sambutan tulus kaum Ansar melahirkan kerja sama nyata dalam ibadah dan ekonomi hingga terwujud kota Madinah yang sejahtera.",
+    "difficulty": 3
+  }
+]

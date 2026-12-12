@@ -1,0 +1,309 @@
+[
+  {
+    "id": "pan-C-pancasila-01-q1",
+    "skill_id": "pan-C-pancasila-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Badan yang dibentuk untuk menyelidiki persiapan kemerdekaan Indonesia dan merumuskan dasar negara adalah ...",
+    "audio_text": "Apa nama badan yang menyelidiki persiapan kemerdekaan Indonesia dan merumuskan dasar negara?",
+    "options": ["BPUPKI", "BKR", "KNIP", "TKR"],
+    "answer": "BPUPKI",
+    "hint": "Singkatan dari Badan Penyelidik Usaha-Usaha Persiapan Kemerdekaan Indonesia.",
+    "explanation": "BPUPKI bertugas menyelidiki hal-hal penting terkait persiapan kemerdekaan, termasuk merumuskan dasar negara.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-pancasila-01-q2",
+    "skill_id": "pan-C-pancasila-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Siapakah ketua BPUPKI saat sidang perumusan dasar negara berlangsung?",
+    "audio_text": "Siapakah ketua BPUPKI saat sidang perumusan dasar negara berlangsung?",
+    "options": [
+      "Dr. K.R.T. Radjiman Wedyodiningrat",
+      "Ir. Soekarno",
+      "Drs. Mohammad Hatta",
+      "Mr. Mohammad Yamin"
+    ],
+    "answer": "Dr. K.R.T. Radjiman Wedyodiningrat",
+    "hint": "Beliau adalah tokoh dokter dan pemimpin sidang BPUPKI yang mengajukan pertanyaan tentang dasar negara.",
+    "explanation": "Dr. K.R.T. Radjiman Wedyodiningrat menjabat sebagai ketua BPUPKI dan membuka sidang dengan menanyakan dasar negara Indonesia merdeka.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-pancasila-01-q3",
+    "skill_id": "pan-C-pancasila-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Tokoh yang pertama kali memperkenalkan nama Pancasila dalam pidatonya pada 1 Juni 1945 adalah ...",
+    "audio_text": "Siapakah tokoh yang pertama kali memperkenalkan nama Pancasila dalam pidatonya pada satu Juni seribu sembilan ratus empat puluh lima?",
+    "options": ["Ir. Soekarno", "Prof. Dr. Soepomo", "Mr. Ahmad Soebardjo", "K.H. Wahid Hasyim"],
+    "answer": "Ir. Soekarno",
+    "hint": "Beliau kelak menjadi Presiden pertama Republik Indonesia.",
+    "explanation": "Pada 1 Juni 1945, Ir. Soekarno berpidato tentang lima prinsip dasar negara dan menamainya Pancasila.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-pancasila-01-q4",
+    "skill_id": "pan-C-pancasila-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Arti kata \"Panca\" dan \"Sila\" dalam bahasa Sanskerta secara berturut-turut adalah ...",
+    "audio_text": "Apa arti kata panca dan sila dalam bahasa Sanskerta secara berturut-turut?",
+    "options": ["Lima dan dasar", "Satu dan aturan", "Empat dan tujuan", "Tiga dan pedoman"],
+    "answer": "Lima dan dasar",
+    "hint": "Pancasila berisi lima prinsip utama negara Indonesia.",
+    "explanation": "Panca berarti lima dan sila berarti dasar atau asas, sehingga Pancasila bermakna lima dasar.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-pancasila-01-q5",
+    "skill_id": "pan-C-pancasila-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Sidang pertama BPUPKI untuk membahas dasar negara Indonesia dilaksanakan pada tanggal ...",
+    "audio_text": "Kapan sidang pertama BPUPKI untuk membahas dasar negara Indonesia dilaksanakan?",
+    "options": [
+      "29 Mei sampai 1 Juni 1945",
+      "10 sampai 17 Juli 1945",
+      "17 sampai 18 Agustus 1945",
+      "20 sampai 22 Juni 1945"
+    ],
+    "answer": "29 Mei sampai 1 Juni 1945",
+    "hint": "Sidang ini berakhir bertepatan dengan hari lahirnya istilah Pancasila.",
+    "explanation": "Sidang pertama BPUPKI berlangsung dari 29 Mei hingga 1 Juni 1945 di Jakarta.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-pancasila-01-q6",
+    "skill_id": "pan-C-pancasila-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Rumusan resmi Pancasila sebagai dasar negara ditetapkan oleh PPKI pada tanggal ...",
+    "audio_text": "Pada tanggal berapakah rumusan resmi Pancasila sebagai dasar negara ditetapkan oleh PPKI?",
+    "options": ["18 Agustus 1945", "1 Juni 1945", "22 Juni 1945", "17 Agustus 1945"],
+    "answer": "18 Agustus 1945",
+    "hint": "Peristiwa ini terjadi sehari setelah Proklamasi Kemerdekaan Indonesia.",
+    "explanation": "Pada 18 Agustus 1945, PPKI mengesahkan UUD 1945 beserta rumusan Pancasila di dalam Pembukaannya.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-pancasila-01-q7",
+    "skill_id": "pan-C-pancasila-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "match",
+    "prompt": "Pasangkan tanggal penting kelahiran Pancasila dengan peristiwanya!",
+    "audio_text": "Pasangkan tanggal penting kelahiran Pancasila dengan peristiwanya.",
+    "options": [
+      "1 Juni 1945=Pidato Ir. Soekarno tentang Pancasila",
+      "22 Juni 1945=Penandatanganan Piagam Jakarta",
+      "18 Agustus 1945=Pengesahan Pancasila dalam UUD 1945"
+    ],
+    "answer": "1 Juni 1945=Pidato Ir. Soekarno tentang Pancasila|22 Juni 1945=Penandatanganan Piagam Jakarta|18 Agustus 1945=Pengesahan Pancasila dalam UUD 1945",
+    "hint": "Bulan Juni berkaitan dengan pidato dan Piagam Jakarta, sedangkan Agustus dengan pengesahan resmi.",
+    "explanation": "Pidato Soekarno terjadi 1 Juni 1945, Piagam Jakarta 22 Juni 1945, dan pengesahan oleh PPKI 18 Agustus 1945.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-pancasila-01-q8",
+    "skill_id": "pan-C-pancasila-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "order",
+    "prompt": "Urutkan peristiwa besar sejarah kelahiran Pancasila dari yang paling awal!",
+    "audio_text": "Urutkan peristiwa besar sejarah kelahiran Pancasila dari yang paling awal.",
+    "options": [
+      "Proklamasi Kemerdekaan RI",
+      "Pembentukan BPUPKI",
+      "Pengesahan Pancasila oleh PPKI",
+      "Pidato Pancasila 1 Juni 1945"
+    ],
+    "answer": "Pembentukan BPUPKI,Pidato Pancasila 1 Juni 1945,Proklamasi Kemerdekaan RI,Pengesahan Pancasila oleh PPKI",
+    "hint": "Mulai dari badan penyelidik yang dibentuk lebih dulu sebelum sidang dan kemerdekaan.",
+    "explanation": "Urutan sejarahnya adalah pembentukan BPUPKI, pidato Pancasila 1 Juni 1945, Proklamasi 17 Agustus, lalu pengesahan 18 Agustus 1945.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-pancasila-01-q9",
+    "skill_id": "pan-C-pancasila-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Panitia kecil beranggotakan sembilan tokoh yang bertugas merumuskan rancangan dasar negara setelah sidang pertama BPUPKI disebut ...",
+    "audio_text": "Apa nama panitia kecil beranggotakan sembilan tokoh yang merumuskan rancangan dasar negara setelah sidang pertama BPUPKI?",
+    "options": ["Panitia Sembilan", "Panitia Delapan", "Dewan Konstituante", "Panitia Persiapan"],
+    "answer": "Panitia Sembilan",
+    "hint": "Namanya sesuai dengan jumlah anggotanya.",
+    "explanation": "Panitia Sembilan dibentuk pada masa reses BPUPKI untuk merumuskan kompromi dasar negara yang menjadi Piagam Jakarta.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-pancasila-01-q10",
+    "skill_id": "pan-C-pancasila-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Naskah rancangan pembukaan hukum dasar yang disepakati Panitia Sembilan pada 22 Juni 1945 bernama ...",
+    "audio_text": "Apa nama naskah rancangan pembukaan hukum dasar yang disepakati Panitia Sembilan pada dua puluh dua Juni seribu sembilan ratus empat puluh lima?",
+    "options": ["Piagam Jakarta", "Sumpah Pemuda", "Teks Proklamasi", "Dekrit Presiden"],
+    "answer": "Piagam Jakarta",
+    "hint": "Nama lain naskah ini adalah Jakarta Charter.",
+    "explanation": "Panitia Sembilan menghasilkan rumusan dasar negara yang diberi nama Piagam Jakarta pada 22 Juni 1945.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-pancasila-01-q11",
+    "skill_id": "pan-C-pancasila-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Tiga tokoh yang menyampaikan gagasan dasar negara dalam sidang pertama BPUPKI secara berurutan adalah ...",
+    "audio_text": "Siapa saja tiga tokoh yang menyampaikan gagasan dasar negara dalam sidang pertama BPUPKI secara berurutan?",
+    "options": [
+      "Mohammad Yamin, Soepomo, dan Soekarno",
+      "Soekarno, Mohammad Hatta, dan Ki Hajar Dewantara",
+      "Radjiman, Ahmad Soebardjo, dan Agus Salim",
+      "Mohammad Hatta, Sutan Sjahrir, dan Soepomo"
+    ],
+    "answer": "Mohammad Yamin, Soepomo, dan Soekarno",
+    "hint": "Pidato disampaikan pada tanggal 29 Mei, 31 Mei, dan 1 Juni 1945.",
+    "explanation": "Ketiga tokoh yang menyampaikan usulan dasar negara pada sidang pertama BPUPKI adalah Mohammad Yamin, Soepomo, dan Ir. Soekarno.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-pancasila-01-q12",
+    "skill_id": "pan-C-pancasila-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Gedung tempat berlangsungnya sidang BPUPKI di Jakarta kini dikenal dengan nama ...",
+    "audio_text": "Gedung tempat berlangsungnya sidang BPUPKI di Jakarta sekarang dikenal dengan nama apa?",
+    "options": ["Gedung Pancasila", "Gedung Sate", "Lawang Sewu", "Istana Bogor"],
+    "answer": "Gedung Pancasila",
+    "hint": "Namanya diambil dari dasar negara yang dirumuskan di sana.",
+    "explanation": "Gedung Chuo Sangi In di Jalan Pejambon Jakarta kini disebut Gedung Pancasila untuk mengenang perumusan dasar negara.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-pancasila-01-q13",
+    "skill_id": "pan-C-pancasila-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Badan yang menggantikan BPUPKI pada 7 Agustus 1945 untuk menyiapkan kemerdekaan secara langsung adalah ...",
+    "audio_text": "Apa nama badan yang menggantikan BPUPKI pada tujuh Agustus seribu sembilan ratus empat puluh lima?",
+    "options": ["PPKI", "MPR", "DPR", "PETA"],
+    "answer": "PPKI",
+    "hint": "Singkatan dari Panitia Persiapan Kemerdekaan Indonesia.",
+    "explanation": "Setelah BPUPKI selesai bertugas, dibentuklah PPKI yang diketuai oleh Ir. Soekarno.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-pancasila-01-q14",
+    "skill_id": "pan-C-pancasila-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Rumusan Pancasila yang sah dan resmi tercantum di dalam dokumen negara, yaitu ...",
+    "audio_text": "Di dalam dokumen negara manakah rumusan Pancasila yang sah dan resmi tercantum?",
+    "options": [
+      "Pembukaan UUD 1945 alinea keempat",
+      "Piagam Jakarta alinea pertama",
+      "Naskah Sumpah Pemuda",
+      "Surat Perintah Sebelas Maret"
+    ],
+    "answer": "Pembukaan UUD 1945 alinea keempat",
+    "hint": "Dokumen ini disahkan oleh PPKI pada 18 Agustus 1945.",
+    "explanation": "Rumusan resmi lima sila Pancasila terdapat pada alinea keempat Pembukaan UUD Negara Republik Indonesia Tahun 1945.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-pancasila-01-q15",
+    "skill_id": "pan-C-pancasila-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "match",
+    "prompt": "Pasangkan tokoh perumus Pancasila dengan perannya dalam sejarah!",
+    "audio_text": "Pasangkan tokoh perumus Pancasila dengan perannya masing-masing dalam sejarah.",
+    "options": [
+      "Dr. K.R.T. Radjiman Wedyodiningrat=Ketua BPUPKI",
+      "Ir. Soekarno=Pengusul istilah Pancasila dan Ketua PPKI",
+      "Prof. Dr. Soepomo=Pengusul dasar negara pada 31 Mei 1945"
+    ],
+    "answer": "Dr. K.R.T. Radjiman Wedyodiningrat=Ketua BPUPKI|Ir. Soekarno=Pengusul istilah Pancasila dan Ketua PPKI|Prof. Dr. Soepomo=Pengusul dasar negara pada 31 Mei 1945",
+    "hint": "Ingat urutan pembicara sidang pertama BPUPKI dan pimpinan sidangnya.",
+    "explanation": "Radjiman memimpin BPUPKI, Soepomo berpidato 31 Mei, dan Soekarno mengusulkan nama Pancasila serta mengetuai PPKI.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-pancasila-01-q16",
+    "skill_id": "pan-C-pancasila-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "order",
+    "prompt": "Urutkan tiga tokoh yang berpidato menyampaikan usulan dasar negara di sidang pertama BPUPKI!",
+    "audio_text": "Urutkan tiga tokoh yang berpidato menyampaikan usulan dasar negara di sidang pertama BPUPKI dari yang paling awal.",
+    "options": ["Ir. Soekarno", "Mr. Mohammad Yamin", "Prof. Dr. Soepomo"],
+    "answer": "Mr. Mohammad Yamin,Prof. Dr. Soepomo,Ir. Soekarno",
+    "hint": "Pidato dimulai tanggal 29 Mei, dilanjutkan 31 Mei, lalu 1 Juni 1945.",
+    "explanation": "Mohammad Yamin berpidato pada 29 Mei, Soepomo pada 31 Mei, dan Ir. Soekarno pada 1 Juni 1945.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-pancasila-01-q17",
+    "skill_id": "pan-C-pancasila-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Mengapa pada 18 Agustus 1945 rumusan sila pertama dari Piagam Jakarta diubah menjadi \"Ketuhanan Yang Maha Esa\"?",
+    "audio_text": "Mengapa pada delapan belas Agustus seribu sembilan ratus empat puluh lima rumusan sila pertama diubah menjadi Ketuhanan Yang Maha Esa?",
+    "options": [
+      "Untuk menjaga persatuan seluruh rakyat Indonesia yang beragam agama",
+      "Karena waktu sidang PPKI terlalu singkat",
+      "Agar kalimatnya lebih mudah dihafal anak sekolah",
+      "Untuk mengikuti aturan negara lain di Asia"
+    ],
+    "answer": "Untuk menjaga persatuan seluruh rakyat Indonesia yang beragam agama",
+    "hint": "Drs. Mohammad Hatta menyampaikan aspirasi dari wakil rakyat Indonesia bagian timur.",
+    "explanation": "Perubahan itu dilakukan secara musyawarah demi menjaga keutuhan dan persatuan bangsa Indonesia yang majemuk.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-C-pancasila-01-q18",
+    "skill_id": "pan-C-pancasila-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Dalam pidatonya pada 1 Juni 1945, selain Pancasila, Ir. Soekarno juga menawarkan pemerasan menjadi Trisila dan Ekasila. Makna Ekasila yang beliau sampaikan adalah ...",
+    "audio_text": "Apa makna Ekasila yang disampaikan Ir. Soekarno dalam pidatonya pada satu Juni seribu sembilan ratus empat puluh lima?",
+    "options": ["Gotong royong", "Persaingan bebas", "Kedaulatan raja", "Kebebasan tanpa batas"],
+    "answer": "Gotong royong",
+    "hint": "Nilai ini mencerminkan kerja sama dan saling membantu seluruh warga bangsa.",
+    "explanation": "Bung Karno menyebut bahwa jika diperas menjadi satu sila (Ekasila), inti sari Pancasila adalah gotong royong.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-C-pancasila-01-q19",
+    "skill_id": "pan-C-pancasila-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "match",
+    "prompt": "Pasangkan lembaga atau panitia dengan hasil kerjanya dalam sejarah Pancasila!",
+    "audio_text": "Pasangkan lembaga atau panitia dengan hasil kerjanya dalam sejarah Pancasila.",
+    "options": [
+      "BPUPKI=Menampung gagasan dasar negara Indonesia merdeka",
+      "Panitia Sembilan=Menyusun rancangan Piagam Jakarta",
+      "PPKI=Mengesahkan UUD 1945 dan Pancasila resmi"
+    ],
+    "answer": "BPUPKI=Menampung gagasan dasar negara Indonesia merdeka|Panitia Sembilan=Menyusun rancangan Piagam Jakarta|PPKI=Mengesahkan UUD 1945 dan Pancasila resmi",
+    "hint": "Setiap badan bekerja secara bertahap dari penyelidikan, perumusan kompromi, hingga pengesahan.",
+    "explanation": "BPUPKI menghimpun gagasan, Panitia Sembilan merumuskan Piagam Jakarta, dan PPKI mengesahkan Pancasila secara resmi.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-C-pancasila-01-q20",
+    "skill_id": "pan-C-pancasila-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "order",
+    "prompt": "Urutkan tahapan perumusan Pancasila dari Juni hingga Agustus 1945!",
+    "audio_text": "Urutkan tahapan perumusan Pancasila dari bulan Juni hingga Agustus seribu sembilan ratus empat puluh lima.",
+    "options": [
+      "Pembentukan PPKI 7 Agustus 1945",
+      "Piagam Jakarta 22 Juni 1945",
+      "Pengesahan Pancasila 18 Agustus 1945",
+      "Pidato Pancasila 1 Juni 1945"
+    ],
+    "answer": "Pidato Pancasila 1 Juni 1945,Piagam Jakarta 22 Juni 1945,Pembentukan PPKI 7 Agustus 1945,Pengesahan Pancasila 18 Agustus 1945",
+    "hint": "Perhatikan urutan tanggal dari awal Juni, akhir Juni, awal Agustus, hingga setelah kemerdekaan.",
+    "explanation": "Tahapannya berurutan dari 1 Juni, 22 Juni, 7 Agustus, hingga pengesahan pada 18 Agustus 1945.",
+    "difficulty": 3
+  }
+]

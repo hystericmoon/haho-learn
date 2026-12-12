@@ -1,0 +1,359 @@
+[
+  {
+    "id": "pan-A-nkri-02-q1",
+    "skill_id": "pan-A-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-nkri",
+    "type": "mcq",
+    "prompt": "Lingkungan tempat tinggal dan sekolah kita berada di dalam wilayah negara ...",
+    "audio_text": "Lingkungan tempat tinggal dan sekolah kita berada di dalam wilayah negara apa? Pilih: Negara Kesatuan Republik Indonesia, Negara di luar bumi, Negara milik satu kelas saja, atau Pulau tanpa penghuni.",
+    "options": [
+      "Negara Kesatuan Republik Indonesia",
+      "Negara di luar bumi",
+      "Negara milik satu kelas saja",
+      "Pulau tanpa penghuni"
+    ],
+    "answer": "Negara Kesatuan Republik Indonesia",
+    "hint": "Singkatannya adalah NKRI.",
+    "explanation": "Rumah, kampung, dan sekolah kita merupakan bagian dari wilayah Negara Kesatuan Republik Indonesia.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-nkri-02-q2",
+    "skill_id": "pan-A-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-nkri",
+    "type": "mcq",
+    "prompt": "Bagian rumah yang digunakan bersama untuk menyambut tamu dan berkumpul keluarga adalah ...",
+    "audio_text": "Bagian rumah yang digunakan bersama untuk menyambut tamu dan berkumpul keluarga adalah apa? Pilih: Ruang tamu dan ruang keluarga, Kamar mandi, Gudang perkakas, atau Selokan depan rumah.",
+    "options": [
+      "Ruang tamu dan ruang keluarga",
+      "Kamar mandi",
+      "Gudang perkakas",
+      "Selokan depan rumah"
+    ],
+    "answer": "Ruang tamu dan ruang keluarga",
+    "hint": "Di ruangan ini biasanya ada kursi, meja, dan tempat duduk nyaman.",
+    "explanation": "Ruang tamu dipakai menerima tamu, sedangkan ruang keluarga menjadi tempat berkumpul bersama.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-nkri-02-q3",
+    "skill_id": "pan-A-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-nkri",
+    "type": "mcq",
+    "prompt": "Ruangan di sekolah yang berisi banyak buku cerita dan buku pelajaran untuk dibaca murid adalah ...",
+    "audio_text": "Ruangan di sekolah yang berisi banyak buku cerita dan buku pelajaran untuk dibaca murid adalah apa? Pilih: Perpustakaan, Lapangan upacara, Ruang parkir, atau Pos penjaga.",
+    "options": [
+      "Perpustakaan",
+      "Lapangan upacara",
+      "Ruang parkir",
+      "Pos penjaga"
+    ],
+    "answer": "Perpustakaan",
+    "hint": "Saat berada di sana, kita membaca dengan tenang agar tidak mengganggu teman.",
+    "explanation": "Perpustakaan adalah ruangan di sekolah tempat murid membaca dan meminjam buku.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-nkri-02-q4",
+    "skill_id": "pan-A-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-nkri",
+    "type": "mcq",
+    "prompt": "Jika seorang teman jatuh dan terluka ringan saat bermain di sekolah, kita membawanya ke ...",
+    "audio_text": "Jika seorang teman jatuh dan terluka ringan saat bermain di sekolah, kita membawanya ke mana? Pilih: Ruang UKS, Kantin sekolah, Gudang olahraga, atau Pagar belakang.",
+    "options": [
+      "Ruang UKS",
+      "Kantin sekolah",
+      "Gudang olahraga",
+      "Pagar belakang"
+    ],
+    "answer": "Ruang UKS",
+    "hint": "Di ruang ini tersedia kotak P3K dan tempat istirahat sementara.",
+    "explanation": "UKS atau Usaha Kesehatan Sekolah adalah tempat pertolongan pertama jika ada murid yang sakit atau terluka.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-nkri-02-q5",
+    "skill_id": "pan-A-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-nkri",
+    "type": "mcq",
+    "prompt": "Orang yang tinggal berdekatan dengan rumah kita disebut ...",
+    "audio_text": "Orang yang tinggal berdekatan dengan rumah kita disebut siapa? Pilih: Tetangga, Guru kelas, Penjaga perpustakaan, atau Penumpang bus.",
+    "options": [
+      "Tetangga",
+      "Guru kelas",
+      "Penjaga perpustakaan",
+      "Penumpang bus"
+    ],
+    "answer": "Tetangga",
+    "hint": "Saat menyapa mereka pada pagi hari, suasana lingkungan menjadi ramah.",
+    "explanation": "Tetangga adalah warga yang rumahnya berdekatan dengan rumah kita.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-nkri-02-q6",
+    "skill_id": "pan-A-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-nkri",
+    "type": "mcq",
+    "prompt": "Contoh lingkungan alam yang ada di sekitar tempat tinggal adalah ...",
+    "audio_text": "Contoh lingkungan alam yang ada di sekitar tempat tinggal adalah apa? Pilih: Sungai dan bukit, Gedung sekolah dan pagar, Jalan aspal dan jembatan, atau Meja dan kursi kelas.",
+    "options": [
+      "Sungai dan bukit",
+      "Gedung sekolah dan pagar",
+      "Jalan aspal dan jembatan",
+      "Meja dan kursi kelas"
+    ],
+    "answer": "Sungai dan bukit",
+    "hint": "Lingkungan alam adalah ciptaan Tuhan yang bukan dibuat oleh manusia.",
+    "explanation": "Sungai, bukit, gunung, dan pantai merupakan bagian dari lingkungan alam.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-nkri-02-q7",
+    "skill_id": "pan-A-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-nkri",
+    "type": "mcq",
+    "prompt": "Ciri lingkungan sekolah yang sehat dan nyaman untuk belajar adalah ...",
+    "audio_text": "Ciri lingkungan sekolah yang sehat dan nyaman untuk belajar adalah apa? Pilih: Bersih banyak pohon dan udara segar, Penuh sampah plastik di selokan, Lantai kelas berdebu dan licin, atau Toilet berbau dan gelap.",
+    "options": [
+      "Bersih banyak pohon dan udara segar",
+      "Penuh sampah plastik di selokan",
+      "Lantai kelas berdebu dan licin",
+      "Toilet berbau dan gelap"
+    ],
+    "answer": "Bersih banyak pohon dan udara segar",
+    "hint": "Lingkungan yang bersih dan rindang membuat kita semangat belajar.",
+    "explanation": "Sekolah yang bersih, rapi, dan memiliki tanaman hijau terasa sehat dan nyaman.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-nkri-02-q8",
+    "skill_id": "pan-A-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-nkri",
+    "type": "mcq",
+    "prompt": "Untuk menjaga kebersihan sekolah, sampah bekas bungkus jajanan sebaiknya dibuang ke ...",
+    "audio_text": "Untuk menjaga kebersihan sekolah, sampah bekas bungkus jajanan sebaiknya dibuang ke mana? Pilih: Tempat sampah sesuai jenisnya, Laci meja belajar, Bawah pot bunga, atau Selokan depan kelas.",
+    "options": [
+      "Tempat sampah sesuai jenisnya",
+      "Laci meja belajar",
+      "Bawah pot bunga",
+      "Selokan depan kelas"
+    ],
+    "answer": "Tempat sampah sesuai jenisnya",
+    "hint": "Memilah sampah organik dan anorganik memudahkan pengolahan sampah.",
+    "explanation": "Membuang sampah di tempat sampah sesuai jenisnya menjaga halaman sekolah tetap bersih.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-nkri-02-q9",
+    "skill_id": "pan-A-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-nkri",
+    "type": "mcq",
+    "prompt": "Mengenal arah dan batas lingkungan rumah seperti sebelah kanan, kiri, depan, dan belakang berguna agar kita ...",
+    "audio_text": "Mengenal arah dan batas lingkungan rumah seperti sebelah kanan, kiri, depan, dan belakang berguna agar kita bagaimana? Pilih: Hafal letak rumah dan tidak mudah tersesat, Selalu bermain terlalu jauh tanpa izin, Lupa nama jalan rumah sendiri, atau Tidak mau keluar rumah sama sekali.",
+    "options": [
+      "Hafal letak rumah dan tidak mudah tersesat",
+      "Selalu bermain terlalu jauh tanpa izin",
+      "Lupa nama jalan rumah sendiri",
+      "Tidak mau keluar rumah sama sekali"
+    ],
+    "answer": "Hafal letak rumah dan tidak mudah tersesat",
+    "hint": "Denah sederhana membantu kita mengenali letak rumah dan tetangga.",
+    "explanation": "Mengenal alamat dan ciri sekitar rumah membantu kita mengenali jalan pulang dengan aman.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-nkri-02-q10",
+    "skill_id": "pan-A-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-nkri",
+    "type": "mcq",
+    "prompt": "Jalan raya, jembatan, rumah warga, dan gedung sekolah termasuk lingkungan ...",
+    "audio_text": "Jalan raya, jembatan, rumah warga, dan gedung sekolah termasuk lingkungan apa? Pilih: Lingkungan buatan manusia, Lingkungan bawah laut, Lingkungan luar angkasa, atau Lingkungan hutan belantara.",
+    "options": [
+      "Lingkungan buatan manusia",
+      "Lingkungan bawah laut",
+      "Lingkungan luar angkasa",
+      "Lingkungan hutan belantara"
+    ],
+    "answer": "Lingkungan buatan manusia",
+    "hint": "Bangunan dan jalan dibangun oleh manusia untuk memudahkan kehidupan.",
+    "explanation": "Bangunan rumah, sekolah, jembatan, dan jalan adalah lingkungan buatan manusia.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-nkri-02-q11",
+    "skill_id": "pan-A-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-nkri",
+    "type": "mcq",
+    "prompt": "Di depan sekolah ada taman kecil yang ditanami bunga oleh murid. Sikap merawat lingkungan sekolah yang tepat adalah ...",
+    "audio_text": "Di depan sekolah ada taman kecil yang ditanami bunga oleh murid. Sikap merawat lingkungan sekolah yang tepat adalah apa? Pilih: Menyiram tanaman bergiliran dan tidak menginjak rumputnya, Memetik semua bunga untuk dibawa pulang, Menggambar coretan di pot bunga, atau Melempar bungkus permen ke tanah.",
+    "options": [
+      "Menyiram tanaman bergiliran dan tidak menginjak rumputnya",
+      "Memetik semua bunga untuk dibawa pulang",
+      "Menggambar coretan di pot bunga",
+      "Melempar bungkus permen ke tanah"
+    ],
+    "answer": "Menyiram tanaman bergiliran dan tidak menginjak rumputnya",
+    "hint": "Taman sekolah indah jika dirawat bersama dan tidak dirusak.",
+    "explanation": "Merawat tanaman bersama membuat lingkungan sekolah tetap hijau dan asri.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-nkri-02-q12",
+    "skill_id": "pan-A-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-nkri",
+    "type": "mcq",
+    "prompt": "Warga kampung bersama-sama membersihkan selokan menjelang musim hujan. Manfaat kerja sama menjaga lingkungan ini adalah ...",
+    "audio_text": "Warga kampung bersama-sama membersihkan selokan menjelang musim hujan. Manfaat kerja sama menjaga lingkungan ini adalah apa? Pilih: Aliran air lancar sehingga lingkungan terhindar dari banjir, Selokan menjadi penuh sampah plastik, Warga saling bermusuhan, atau Air hujan meluap masuk ke rumah.",
+    "options": [
+      "Aliran air lancar sehingga lingkungan terhindar dari banjir",
+      "Selokan menjadi penuh sampah plastik",
+      "Warga saling bermusuhan",
+      "Air hujan meluap masuk ke rumah"
+    ],
+    "answer": "Aliran air lancar sehingga lingkungan terhindar dari banjir",
+    "hint": "Selokan yang bersih mengalirkan air hujan dengan lancar.",
+    "explanation": "Membersihkan selokan bersama mencegah genangan air, banjir, dan sarang nyamuk.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-nkri-02-q13",
+    "skill_id": "pan-A-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-nkri",
+    "type": "match",
+    "prompt": "Pasangkan tempat di sekolah dengan kegunaannya!",
+    "audio_text": "Pasangkan tempat di sekolah dengan kegunaannya: Ruang kelas, Perpustakaan, Lapangan sekolah, dan Ruang UKS.",
+    "options": [
+      "Ruang kelas=Belajar bersama guru dan teman",
+      "Perpustakaan=Membaca dan meminjam buku",
+      "Lapangan sekolah=Upacara bendera dan olahraga",
+      "Ruang UKS=Istirahat jika kurang sehat"
+    ],
+    "answer": "Ruang kelas=Belajar bersama guru dan teman|Perpustakaan=Membaca dan meminjam buku|Lapangan sekolah=Upacara bendera dan olahraga|Ruang UKS=Istirahat jika kurang sehat",
+    "hint": "Ingat fungsi setiap ruangan dan area yang ada di sekolahmu.",
+    "explanation": "Setiap bagian di sekolah memiliki fungsi khusus yang harus kita jaga bersama.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-nkri-02-q14",
+    "skill_id": "pan-A-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-nkri",
+    "type": "match",
+    "prompt": "Pasangkan contoh lingkungan dengan jenisnya!",
+    "audio_text": "Pasangkan contoh lingkungan dengan jenisnya: Gunung, Sungai, Gedung sekolah, dan Jalan raya.",
+    "options": [
+      "Gunung=Lingkungan alam",
+      "Sungai=Lingkungan alam",
+      "Gedung sekolah=Lingkungan buatan",
+      "Jalan raya=Lingkungan buatan"
+    ],
+    "answer": "Gunung=Lingkungan alam|Sungai=Lingkungan alam|Gedung sekolah=Lingkungan buatan|Jalan raya=Lingkungan buatan",
+    "hint": "Alam tercipta secara alami, sedangkan buatan dibuat oleh manusia.",
+    "explanation": "Gunung dan sungai adalah lingkungan alam, sedangkan gedung sekolah dan jalan raya adalah lingkungan buatan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-nkri-02-q15",
+    "skill_id": "pan-A-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-nkri",
+    "type": "order",
+    "prompt": "Urutkan lingkungan dari yang paling dekat dengan dirimu hingga lebih luas!",
+    "audio_text": "Urutkan lingkungan dari yang paling dekat dengan dirimu hingga lebih luas: Lingkungan kampung atau desa, Lingkungan rumah sendiri, Lingkungan negara Indonesia.",
+    "options": [
+      "Lingkungan kampung atau desa",
+      "Lingkungan rumah sendiri",
+      "Lingkungan negara Indonesia"
+    ],
+    "answer": "Lingkungan rumah sendiri,Lingkungan kampung atau desa,Lingkungan negara Indonesia",
+    "hint": "Mulai dari tempat kita tidur dan makan, lalu lingkungan sekitar tetangga, lalu negara kita.",
+    "explanation": "Rumah berada di dalam kampung atau desa, dan seluruh daerah menjadi bagian dari negara Indonesia.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-nkri-02-q16",
+    "skill_id": "pan-A-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-nkri",
+    "type": "order",
+    "prompt": "Urutkan langkah menjaga kebersihan kantin sekolah setelah makan!",
+    "audio_text": "Urutkan langkah menjaga kebersihan kantin sekolah setelah makan: Mengembalikan piring atau gelas ke tempatnya, Membuang bungkus makanan ke tempat sampah, Merapikan kursi sebelum kembali ke kelas.",
+    "options": [
+      "Mengembalikan piring atau gelas ke tempatnya",
+      "Membuang bungkus makanan ke tempat sampah",
+      "Merapikan kursi sebelum kembali ke kelas"
+    ],
+    "answer": "Membuang bungkus makanan ke tempat sampah,Mengembalikan piring atau gelas ke tempatnya,Merapikan kursi sebelum kembali ke kelas",
+    "hint": "Buang sampah dahulu, taruh piring kotor, lalu rapikan kursi sebelum pergi.",
+    "explanation": "Kantin sekolah tetap bersih dan rapi jika setiap murid bertanggung jawab setelah makan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-nkri-02-q17",
+    "skill_id": "pan-A-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-nkri",
+    "type": "mcq",
+    "prompt": "Di jalan menuju sekolah ada sungai kecil yang mulai dipenuhi daun dan botol plastik. Sebagai warga lingkungan yang peduli, tindakan yang aman bagi anak Kelas 2 adalah ...",
+    "audio_text": "Di jalan menuju sekolah ada sungai kecil yang mulai dipenuhi daun dan botol plastik. Sebagai warga lingkungan yang peduli, tindakan yang aman bagi anak Kelas 2 adalah apa? Pilih: Memberi tahu orang tua atau guru agar warga bersama-sama membersihkannya dengan aman, Turun sendiri ke tengah sungai yang dalam, Melempar sampah tambahan ke air, atau Membiarkannya sampai banjir.",
+    "options": [
+      "Memberi tahu orang tua atau guru agar warga bersama-sama membersihkannya dengan aman",
+      "Turun sendiri ke tengah sungai yang dalam",
+      "Melempar sampah tambahan ke air",
+      "Membiarkannya sampai banjir"
+    ],
+    "answer": "Memberi tahu orang tua atau guru agar warga bersama-sama membersihkannya dengan aman",
+    "hint": "Anak tetap harus menjaga keselamatan diri saat peduli lingkungan.",
+    "explanation": "Melapor kepada orang dewasa untuk gotong royong membersihkan sungai adalah cara peduli yang aman.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-A-nkri-02-q18",
+    "skill_id": "pan-A-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-nkri",
+    "type": "mcq",
+    "prompt": "Mengapa menjaga kebersihan kelas dan halaman rumah ikut menunjukkan rasa cinta tanah air Indonesia?",
+    "audio_text": "Mengapa menjaga kebersihan kelas dan halaman rumah ikut menunjukkan rasa cinta tanah air Indonesia? Pilih: Karena rumah dan sekolah adalah bagian nyata dari wilayah Indonesia yang kita jaga setiap hari, Karena cinta tanah air hanya dilakukan saat lomba saja, Karena kebersihan hanya tugas petugas kebersihan, atau Karena rumah tidak termasuk wilayah Indonesia.",
+    "options": [
+      "Karena rumah dan sekolah adalah bagian nyata dari wilayah Indonesia yang kita jaga setiap hari",
+      "Karena cinta tanah air hanya dilakukan saat lomba saja",
+      "Karena kebersihan hanya tugas petugas kebersihan",
+      "Karena rumah tidak termasuk wilayah Indonesia"
+    ],
+    "answer": "Karena rumah dan sekolah adalah bagian nyata dari wilayah Indonesia yang kita jaga setiap hari",
+    "hint": "Merawat hal kecil di sekitar kita berarti ikut merawat negara Indonesia.",
+    "explanation": "Menjaga rumah dan sekolah tetap bersih dan rukun adalah wujud nyata cinta tanah air dari hal terdekat.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-A-nkri-02-q19",
+    "skill_id": "pan-A-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-nkri",
+    "type": "match",
+    "prompt": "Pasangkan keadaan di lingkungan rumah dan sekolah dengan tindakan menjaganya!",
+    "audio_text": "Pasangkan keadaan di lingkungan rumah dan sekolah dengan tindakan menjaganya: Dinding kelas terlihat kotor dicoret pensil, Selokan depan rumah tersumbat daun kering, dan Keran air di toilet sekolah menetes terus.",
+    "options": [
+      "Dinding kelas dicoret pensil=Menghapus coretan dengan lembut bersama teman",
+      "Selokan depan rumah tersumbat daun=Mengajak keluarga membersihkan memakai pengki",
+      "Keran air toilet sekolah menetes=Memutar keran hingga rapat dan melapor ke guru"
+    ],
+    "answer": "Dinding kelas dicoret pensil=Menghapus coretan dengan lembut bersama teman|Selokan depan rumah tersumbat daun=Mengajak keluarga membersihkan memakai pengki|Keran air toilet sekolah menetes=Memutar keran hingga rapat dan melapor ke guru",
+    "hint": "Pilih tindakan perbaikan yang aman dan tepat untuk tiap masalah.",
+    "explanation": "Kepedulian pada hal kecil di sekitar kita membuat rumah dan sekolah selalu terawat.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-A-nkri-02-q20",
+    "skill_id": "pan-A-nkri-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-nkri",
+    "type": "order",
+    "prompt": "Urutkan langkah membuat denah sederhana lingkungan sekitar rumah!",
+    "audio_text": "Urutkan langkah membuat denah sederhana lingkungan sekitar rumah: Menggambar rumah sendiri di bagian tengah kertas, Mengamati bangunan dan jalan di sekitar rumah bersama orang tua, Memberi keterangan arah atau nama tempat pada gambar, Menambahkan rumah tetangga dan jalan di kanan kiri rumah.",
+    "options": [
+      "Menggambar rumah sendiri di bagian tengah kertas",
+      "Mengamati bangunan dan jalan di sekitar rumah bersama orang tua",
+      "Memberi keterangan arah atau nama tempat pada gambar",
+      "Menambahkan rumah tetangga dan jalan di kanan kiri rumah"
+    ],
+    "answer": "Mengamati bangunan dan jalan di sekitar rumah bersama orang tua,Menggambar rumah sendiri di bagian tengah kertas,Menambahkan rumah tetangga dan jalan di kanan kiri rumah,Memberi keterangan arah atau nama tempat pada gambar",
+    "hint": "Amati dahulu keadaan nyata, gambar rumahmu, tambah bangunan sekitar, lalu beri label.",
+    "explanation": "Membuat denah dimulai dari mengamati sekitar, menggambar posisi rumah dan tetangga, lalu memberi nama tempat.",
+    "difficulty": 3
+  }
+]

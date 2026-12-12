@@ -1,0 +1,132 @@
+{
+  "id": "pan-B-nkri-02",
+  "cp_ref": "046/H/KR/2025:pan-B-nkri",
+  "title": "Kerja Sama Menjaga Kebersihan Lingkungan RT",
+  "closing_message": "Luar biasa! Kerja sama seluruh warga RT membuat lingkungan menjadi bersih, sehat, dan semakin rukun di tengah keberagaman.",
+  "steps": [
+    {
+      "id": "pan-B-nkri-02-s1",
+      "scene": "park",
+      "characters": ["Dimas", "Aisyah", "Ketut", "Nabila"],
+      "story": "Minggu pagi yang cerah, warga RT 03 berkumpul di taman kecil dekat pos kamling untuk kerja bakti. Ada keluarga yang berasal dari suku Jawa, Bali, Batak, dan Bugis. Pak RT mengajak anak-anak Kelas 3 ikut membantu sesuai kemampuan, seperti menyapu daun kering, merapikan pot bunga, dan mengumpulkan botol plastik.",
+      "audio_text": "Minggu pagi warga RT 03 berkumpul untuk kerja bakti membersihkan taman dekat pos kamling. Pak RT mengajak anak-anak ikut membantu sesuai kemampuan. Bagaimana kamu memulai kerja bakti bersama teman-teman?",
+      "question": "Bagaimana sikapmu saat memulai pembagian tugas bersama teman-teman di RT?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Berdiskusi singkat dengan ramah agar setiap anak memilih tugas sesuai tenaganya",
+          "outcome": "Semua anak tersenyum setuju. Aisyah dan Ketut menyapu daun, sementara Dimas dan Nabila mengambil kantong sampah.",
+          "value_note": "Membagi tugas lewat musyawarah membuat anak-anak bekerja dengan gembira tanpa ada yang merasa terbebani.",
+          "sila": "Sila ke-4: Musyawarah untuk Mufakat"
+        },
+        {
+          "id": "b",
+          "label": "Mengajak semua teman di gang tanpa membeda-bedakan asal daerah untuk bergabung bersama",
+          "outcome": "Teman-teman yang awalnya malu-malu langsung semangat ikut membantu. Barisan kerja bakti tampak kompak!",
+          "value_note": "Mengajak semua teman tanpa pilih-pilih memperkuat persatuan warga di lingkungan tempat tinggal.",
+          "sila": "Sila ke-3: Persatuan Indonesia"
+        },
+        {
+          "id": "c",
+          "label": "Mengambil sapu terbaik untuk diri sendiri lalu menyuruh teman baru memungut sampah dengan tangan kosong",
+          "outcome": "Teman baru merasa canggung dan pekerjaan menjadi lambat karena mereka bingung harus mulai dari mana.",
+          "value_note": "Dalam kerja sama, kita perlu bersikap adil dan memikirkan kenyamanan teman agar semuanya kompak.",
+          "sila": "Refleksi Sila ke-5: Keadilan dalam Bekerja Sama"
+        }
+      ]
+    },
+    {
+      "id": "pan-B-nkri-02-s2",
+      "scene": "park",
+      "characters": ["Ketut", "Nabila", "Dimas"],
+      "story": "Saat menyapu di sudut taman, anak-anak menemukan tumpukan daun kering bercampur botol plastik dan kaleng bekas minuman. Ketut mengusulkan langsung memasukkan semua sampah ke satu karung besar agar cepat selesai, sedangkan Nabila mengingatkan bahwa warga RT sudah menyediakan dua tempat sampah terpisah.",
+      "audio_text": "Anak-anak menemukan daun kering bercampur botol plastik. Ketut ingin memasukkannya ke satu karung saja, sedangkan Nabila mengingatkan ada dua tempat sampah terpisah. Apa pilihanmu?",
+      "question": "Bagaimana cara terbaik menanggapi perbedaan pendapat ini?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Menghargai usulan Ketut, lalu sepakat memilah sampah organik dan plastik sesuai aturan RT",
+          "outcome": "Ketut mengangguk setuju. Sampah daun dimasukkan ke tempat kompos, sedangkan botol plastik masuk ke tempat daur ulang.",
+          "value_note": "Mematuhi aturan pemilahan sampah di lingkungan RT menjaga kebersihan sekaligus memudahkan pengolahan sampah.",
+          "sila": "Sila ke-4 & Aturan RT: Patuh Kesepakatan Lingkungan"
+        },
+        {
+          "id": "b",
+          "label": "Membagi tugas berpasangan agar satu anak mengambil botol plastik dan satu anak menyapu daun",
+          "outcome": "Pemilahan sampah selesai jauh lebih cepat daripada perkiraan karena dikerjakan bersama dengan tertib.",
+          "value_note": "Bekerja sama dengan pembagian peran yang jelas membuat pekerjaan rapi dan terasa ringan.",
+          "sila": "Sila ke-3: Kerja Sama dalam Kebersihan"
+        },
+        {
+          "id": "c",
+          "label": "Menyembunyikan tumpukan sampah di balik semak bunga supaya tidak terlihat Pak RT",
+          "outcome": "Saat angin bertiup, plastik dan daun kering kembali beterbangan mengotori taman yang sudah disapu.",
+          "value_note": "Menjaga lingkungan butuh kejujuran dan tanggung jawab sampai tuntas, bukan sekadar terlihat bersih sebentar.",
+          "sila": "Refleksi Tanggung Jawab Warga RT"
+        }
+      ]
+    },
+    {
+      "id": "pan-B-nkri-02-s3",
+      "scene": "yard",
+      "characters": ["Dimas", "Aisyah", "Kakek Rudi"],
+      "story": "Ketika taman hampir bersih, Dimas melihat Kakek Rudi, tetangga yang sudah lanjut usia, sedang berusaha mengangkat dua pot tanaman berbahan tanah liat ke pinggir jalan agar tidak menghalangi orang lewat. Kakek Rudi tampak kelelahan.",
+      "audio_text": "Dimas melihat Kakek Rudi kesulitan mengangkat pot tanaman yang berat di pinggir taman. Apa yang sebaiknya kamu dan teman-teman lakukan?",
+      "question": "Apa tindakan paling tepat melihat Kakek Rudi kesusahan?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Segera menghampiri dengan sopan dan meminta izin membantu mengangkat pot bersama teman",
+          "outcome": "Kakek Rudi tersenyum lega dan berterima kasih. Dua anak mengangkat satu pot bersama dengan hati-hati.",
+          "value_note": "Menghormati dan menolong warga yang lebih tua menunjukkan kepedulian sosial yang tulus.",
+          "sila": "Sila ke-2: Kemanusiaan yang Adil dan Beradab"
+        },
+        {
+          "id": "b",
+          "label": "Memanggil orang dewasa di dekat situ jika pot terlalu berat agar aman saat dipindahkan",
+          "outcome": "Kakak karang taruna langsung datang membantu memindahkan pot dengan aman tanpa ada pot yang pecah.",
+          "value_note": "Mengukur kemampuan diri dan meminta bantuan orang dewasa saat diperlukan menjaga keselamatan bersama.",
+          "sila": "Sila ke-2 & ke-3: Peduli dan Kerja Sama Antarwarga"
+        },
+        {
+          "id": "c",
+          "label": "Melanjutkan menyapu bagian lain dan berpura-pura tidak melihat karena bukan tugas anak",
+          "outcome": "Kakek Rudi harus beristirahat lama di bangku taman karena tangannya pegal mengangkat pot sendirian.",
+          "value_note": "Saling menolong antarwarga tidak mengenal batas tugas. Bantuan kecil dari kita sangat berarti bagi tetangga.",
+          "sila": "Refleksi Sila ke-2: Kepedulian pada Sesama"
+        }
+      ]
+    },
+    {
+      "id": "pan-B-nkri-02-s4",
+      "scene": "park",
+      "characters": ["Aisyah", "Dimas", "Ketut", "Nabila"],
+      "story": "Taman RT 03 kini bersih, hijau, dan rapi. Warga dari berbagai suku membawa minuman hangat dan kudapan daerah seperti klepon, kue lapis, dan pisang goreng untuk dinikmati bersama. Sebelum pulang, Pak RT bertanya bagaimana agar taman tetap bersih setiap hari.",
+      "audio_text": "Taman RT kini bersih dan rapi. Warga menikmati jajanan bersama. Pak RT bertanya bagaimana menjaga kebersihan taman setiap hari. Apa usulanmu?",
+      "question": "Bagaimana cara terbaik menutup kegiatan kerja bakti hari ini?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Berterima kasih atas hidangan warga dan berjanji selalu membuang sampah pada tempatnya saat bermain di taman",
+          "outcome": "Pak RT dan seluruh warga bertepuk tangan bangga melihat kesadaran anak-anak RT 03.",
+          "value_note": "Menjaga kebersihan setiap hari adalah bentuk cinta lingkungan dan tanggung jawab sebagai warga NKRI.",
+          "sila": "Sila ke-5: Keadilan Sosial dan Tanggung Jawab Bersama"
+        },
+        {
+          "id": "b",
+          "label": "Mengusulkan jadwal jaga kebersihan taman secara bergiliran bagi anak-anak tiap sore saat bermain",
+          "outcome": "Semua anak sepakat saling mengingatkan jika ada sampah jajan yang tertinggal di bangku taman.",
+          "value_note": "Membuat kesepakatan ringan bersama menjaga hasil kerja bakti tetap awet dan bersih.",
+          "sila": "Sila ke-3 & ke-4: Persatuan dan Kesepakatan Warga"
+        },
+        {
+          "id": "c",
+          "label": "Mengambil kue sebanyak-banyaknya lalu meninggalkan bungkus plastiknya di bangku taman",
+          "outcome": "Sebagian teman tidak kebagian kue dan bangku taman yang baru disapu kembali terlihat kotor.",
+          "value_note": "Berbagi secara adil dan menjaga kebersihan setelah makan menjaga kenyamanan semua warga.",
+          "sila": "Refleksi Sila ke-5: Berbagi Adil dan Menjaga Kebersihan"
+        }
+      ]
+    }
+  ]
+}

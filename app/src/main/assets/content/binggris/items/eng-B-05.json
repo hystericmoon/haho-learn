@@ -1,0 +1,358 @@
+[
+  {
+    "id": "eng-B-05-q1",
+    "skill_id": "eng-B-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Makan pagi atau sarapan dalam bahasa Inggris disebut ...",
+    "audio_text": "I eat bread for breakfast.",
+    "options": [
+      "breakfast",
+      "lunch",
+      "dinner",
+      "snack"
+    ],
+    "answer": "breakfast",
+    "hint": "Waktu makan pertama di pagi hari sebelum ke sekolah.",
+    "explanation": "Breakfast berarti sarapan pagi. Lunch = makan siang, dinner = makan malam, dan snack = camilan.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-05-q2",
+    "skill_id": "eng-B-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "\"Siti drinks a glass of milk.\" Minuman yang diminum Siti adalah ...",
+    "audio_text": "Siti drinks a glass of milk.",
+    "options": [
+      "teh manis",
+      "jus jeruk",
+      "air putih",
+      "susu"
+    ],
+    "answer": "susu",
+    "hint": "Kata 'milk' berarti minuman berwarna putih yang bergizi.",
+    "explanation": "'A glass of milk' berarti segelas susu.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-05-q3",
+    "skill_id": "eng-B-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan waktu makan berikut dengan artinya!",
+    "audio_text": "Match the meals: Breakfast, Lunch, Dinner.",
+    "options": [
+      "Breakfast=Makan pagi",
+      "Lunch=Makan siang",
+      "Dinner=Makan malam"
+    ],
+    "answer": "Breakfast=Makan pagi|Lunch=Makan siang|Dinner=Makan malam",
+    "hint": "Urutkan dari pagi, siang, lalu malam.",
+    "explanation": "Breakfast = makan pagi, Lunch = makan siang, dan Dinner = makan malam.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-05-q4",
+    "skill_id": "eng-B-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Makanan pokok berupa nasi goreng dalam bahasa Inggris adalah ...",
+    "audio_text": "I like fried rice for lunch.",
+    "options": [
+      "fried chicken",
+      "fried rice",
+      "boiled egg",
+      "noodle soup"
+    ],
+    "answer": "fried rice",
+    "hint": "'Fried' artinya digoreng dan 'rice' artinya nasi.",
+    "explanation": "Fried rice berarti nasi goreng. Fried chicken = ayam goreng, boiled egg = telur rebus.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-05-q5",
+    "skill_id": "eng-B-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Jika kamu merasa haus, minuman segar dari perasan buah jeruk disebut ...",
+    "audio_text": "May I have orange juice, please?",
+    "options": [
+      "hot tea",
+      "orange juice",
+      "ice cream",
+      "mineral water"
+    ],
+    "answer": "orange juice",
+    "hint": "'Orange' adalah jeruk dan 'juice' adalah jus.",
+    "explanation": "Orange juice berarti jus jeruk.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-05-q6",
+    "skill_id": "eng-B-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "order",
+    "prompt": "Susunlah kata-kata berikut menjadi kalimat yang benar!",
+    "audio_text": "Arrange the words: I eat bread for breakfast.",
+    "options": [
+      "for breakfast",
+      "eat",
+      "I",
+      "bread"
+    ],
+    "answer": "I,eat,bread,for breakfast",
+    "hint": "Mulai dari subjek 'I', kata kerja 'eat', makanan, lalu waktu makan.",
+    "explanation": "Kalimat yang benar adalah 'I eat bread for breakfast' (Aku makan roti untuk sarapan).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-05-q7",
+    "skill_id": "eng-B-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "\"I am hungry. I want to eat chicken soup.\" Kata 'hungry' berarti ...",
+    "audio_text": "I am hungry. I want to eat chicken soup.",
+    "options": [
+      "haus",
+      "lapar",
+      "kenyang",
+      "mengantuk"
+    ],
+    "answer": "lapar",
+    "hint": "Orang yang ingin makan ('want to eat') biasanya merasa ...",
+    "explanation": "Hungry berarti lapar, sedangkan thirsty berarti haus.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-05-q8",
+    "skill_id": "eng-B-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Roti dan telur rebus adalah menu sarapan populer. Bahasa Inggris dari 'roti' adalah ...",
+    "audio_text": "He eats bread and egg in the morning.",
+    "options": [
+      "butter",
+      "bread",
+      "cheese",
+      "rice"
+    ],
+    "answer": "bread",
+    "hint": "Kata ini berawal huruf 'b' dan diucapkan mirip 'bred'.",
+    "explanation": "Bread berarti roti. Butter = mentega, cheese = keju, dan rice = nasi.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-05-q9",
+    "skill_id": "eng-B-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "\"Made is thirsty. He wants a glass of water.\" Keadaan Made saat ini adalah ...",
+    "audio_text": "Made is thirsty. He wants a glass of water.",
+    "options": [
+      "lapar",
+      "haus",
+      "kenyang",
+      "lelah"
+    ],
+    "answer": "haus",
+    "hint": "Made menginginkan segelas air ('a glass of water').",
+    "explanation": "Thirsty berarti haus.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-05-q10",
+    "skill_id": "eng-B-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan makanan dan minuman berikut dengan kata sifat atau takarannya!",
+    "audio_text": "Match the food and drinks: A plate of, A bowl of, A cup of.",
+    "options": [
+      "A plate of=Sepiring nasi goreng",
+      "A bowl of=Semangkuk sup ayam",
+      "A cup of=Secangkir teh hangat"
+    ],
+    "answer": "A plate of=Sepiring nasi goreng|A bowl of=Semangkuk sup ayam|A cup of=Secangkir teh hangat",
+    "hint": "Plate = piring, bowl = mangkuk, cup = cangkir.",
+    "explanation": "'A plate of' untuk piring, 'a bowl of' untuk mangkuk, dan 'a cup of' untuk cangkir.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-05-q11",
+    "skill_id": "eng-B-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "\"What do you want to eat for lunch?\" Jawaban yang tepat untuk pertanyaan tersebut adalah ...",
+    "audio_text": "What do you want to eat for lunch? I want fried chicken and rice.",
+    "options": [
+      "I want iced tea",
+      "I want fried chicken and rice",
+      "I go to school at seven",
+      "I drink warm milk"
+    ],
+    "answer": "I want fried chicken and rice",
+    "hint": "Pertanyaan menanyakan makanan ('eat'), bukan minuman.",
+    "explanation": "Karena ditanya 'eat' (makan), jawabannya menyebut makanan yaitu 'I want fried chicken and rice'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-05-q12",
+    "skill_id": "eng-B-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Keluarga Raka makan bersama pada pukul 19.00. Waktu makan pada malam hari tersebut disebut ...",
+    "audio_text": "Raka's family has dinner at seven in the evening.",
+    "options": [
+      "breakfast",
+      "lunch",
+      "dinner",
+      "morning tea"
+    ],
+    "answer": "dinner",
+    "hint": "Pukul 19.00 adalah malam hari.",
+    "explanation": "Makan malam pada malam hari disebut 'dinner'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-05-q13",
+    "skill_id": "eng-B-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "order",
+    "prompt": "Susunlah kata-kata berikut menjadi kalimat permintaan yang sopan!",
+    "audio_text": "Arrange the words: I want a bowl of noodles.",
+    "options": [
+      "of noodles",
+      "I",
+      "a bowl",
+      "want"
+    ],
+    "answer": "I,want,a bowl,of noodles",
+    "hint": "Mulai dari 'I want', lalu takaran 'a bowl', kemudian 'of noodles'.",
+    "explanation": "Kalimat yang benar adalah 'I want a bowl of noodles' (Aku mau semangkuk mi).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-05-q14",
+    "skill_id": "eng-B-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "\"Lani drinks warm tea, while Budi drinks cold water.\" Minuman yang diminum Budi adalah ...",
+    "audio_text": "Lani drinks warm tea, while Budi drinks cold water.",
+    "options": [
+      "teh hangat",
+      "air dingin",
+      "susu cokelat",
+      "jus mangga"
+    ],
+    "answer": "air dingin",
+    "hint": "'Cold' berarti dingin dan 'water' berarti air.",
+    "explanation": "Budi minum 'cold water' yang berarti air dingin.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-05-q15",
+    "skill_id": "eng-B-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Kata kerja yang tepat untuk kalimat \"My mother ... orange juice every morning.\" adalah ...",
+    "audio_text": "My mother drinks orange juice every morning.",
+    "options": [
+      "eat",
+      "eats",
+      "drink",
+      "drinks"
+    ],
+    "answer": "drinks",
+    "hint": "Jus jeruk diminum, dan subjeknya satu orang ('My mother').",
+    "explanation": "Untuk minuman gunakan 'drink', dan karena subjeknya tunggal ('My mother'), tambahkan '-s' menjadi 'drinks'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-05-q16",
+    "skill_id": "eng-B-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "\"Do you like meatballs?\" Jika kamu tidak menyukai bakso, jawaban yang tepat adalah ...",
+    "audio_text": "Do you like meatballs? No, I do not.",
+    "options": [
+      "Yes, I do",
+      "No, I do not",
+      "No, I am not",
+      "Yes, I can"
+    ],
+    "answer": "No, I do not",
+    "hint": "Jawaban negatif dari 'Do you...' adalah 'No, I do not'.",
+    "explanation": "Jika tidak suka, balas dengan 'No, I do not'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-05-q17",
+    "skill_id": "eng-B-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Simak teks lisan: \"At twelve o'clock, the students go to the canteen. Siti buys chicken noodles and iced tea.\" Waktu makan yang sedang dijalani Siti adalah ...",
+    "audio_text": "At twelve o'clock, the students go to the canteen. Siti buys chicken noodles and iced tea.",
+    "options": [
+      "breakfast",
+      "lunch",
+      "dinner",
+      "supper"
+    ],
+    "answer": "lunch",
+    "hint": "Pukul 12.00 siang adalah waktu makan siang di kantin sekolah.",
+    "explanation": "Pukul 12.00 siang adalah waktunya makan siang atau 'lunch'.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-B-05-q18",
+    "skill_id": "eng-B-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan makanan atau minuman dengan waktu makannya sesuai cerita umum!",
+    "audio_text": "Match the items: Cereal and milk, Rice and fish at noon, Soup at seven in the evening.",
+    "options": [
+      "Cereal and milk=Breakfast",
+      "Rice and fish at noon=Lunch",
+      "Soup at seven in the evening=Dinner"
+    ],
+    "answer": "Cereal and milk=Breakfast|Rice and fish at noon=Lunch|Soup at seven in the evening=Dinner",
+    "hint": "'At noon' artinya tengah hari, dan 'in the evening' artinya malam hari.",
+    "explanation": "Sereal cocok untuk breakfast (pagi), makanan tengah hari adalah lunch, dan pukul tujuh malam adalah dinner.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-B-05-q19",
+    "skill_id": "eng-B-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "order",
+    "prompt": "Susunlah bagian kalimat berikut menjadi kalimat lengkap yang benar!",
+    "audio_text": "Arrange the words: She has fried rice for dinner.",
+    "options": [
+      "for dinner.",
+      "fried rice",
+      "She has"
+    ],
+    "answer": "She has,fried rice,for dinner.",
+    "hint": "Awali dengan subjek dan kata kerja 'She has', lalu nama makanan dan waktu makannya.",
+    "explanation": "Susunan yang benar adalah 'She has fried rice for dinner.' (Dia makan malam dengan nasi goreng.).",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-B-05-q20",
+    "skill_id": "eng-B-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Simak dialog: \"Waiter: What would you like to drink? Edo: I would like a glass of mango juice, please. Waiter: Anything else? Edo: No, thank you.\" Pesanan Edo adalah ...",
+    "audio_text": "What would you like to drink? I would like a glass of mango juice, please. Anything else? No, thank you.",
+    "options": [
+      "sepiring nasi goreng",
+      "segelas jus mangga",
+      "semangkuk bakso",
+      "secangkir kopi hangat"
+    ],
+    "answer": "segelas jus mangga",
+    "hint": "Perhatikan bagian jawaban Edo: 'a glass of mango juice'.",
+    "explanation": "Edo memesan segelas jus mangga ('a glass of mango juice') dan tidak memesan tambahan apa pun.",
+    "difficulty": 3
+  }
+]

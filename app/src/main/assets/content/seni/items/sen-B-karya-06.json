@@ -1,0 +1,25 @@
+{
+  "id": "sen-B-karya-06",
+  "cp_ref": "046/H/KR/2025:sen-B-menciptakan",
+  "title": "Hiasan Bingkai Kaligrafi Geometris",
+  "prompt": "Rancang bingkai hiasan bergaya geometris yang simetris di kiri dan kanan garis tengah! Gabungkan bentuk belah ketupat, bintang delapan sudut, segitiga, dan pita sudut untuk membingkai papan tulisan di tengah.",
+  "audio_text": "Ayo merancang hiasan bingkai geometris yang simetris! Gunakan bentuk belah ketupat, bintang, dan garis tepi yang seimbang di sisi kiri dan sisi kanan.",
+  "steps": [
+    "Gunakan garis simetri di tengah untuk menggambar kotak atau lengkung kubah kosong di bagian pusat bingkai.",
+    "Tambahkan garis tepi ganda di sekeliling bingkai sebagai jalur pola hiasan.",
+    "Isi sudut-sudut bingkai dengan bentuk bintang geometris atau bunga delapan kelopak yang sama besar.",
+    "Sambungkan hiasan sudut dengan rangkaian segitiga, belah ketupat, atau garis jalinan di sisi kiri dan kanan.",
+    "Warnai pola geometris secara bergantian dengan warna biru laut, emas, dan hijau zamrud."
+  ],
+  "guide_type": "symmetry",
+  "reflection_prompts": [
+    "Bentuk geometris apa saja yang kamu gabungkan pada bingkai ini?",
+    "Apakah hiasan di sudut kiri dan kanan sudah terlihat sama dan seimbang?"
+  ],
+  "reflection_tags": [
+    "Bingkai simetris rapi",
+    "Pola bintang tajam",
+    "Perpaduan warna serasi",
+    "Siap diisi karya tulisan"
+  ]
+}

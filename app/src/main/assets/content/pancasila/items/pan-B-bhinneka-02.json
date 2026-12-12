@@ -1,0 +1,333 @@
+[
+  {
+    "id": "pan-B-bhinneka-02-q1",
+    "skill_id": "pan-B-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "mcq",
+    "prompt": "Sikap saling menghormati dan menghargai perbedaan agama, kepercayaan, dan adat istiadat orang lain disebut ...",
+    "audio_text": "Apa sebutan untuk sikap saling menghormati dan menghargai perbedaan agama, kepercayaan, serta adat istiadat?",
+    "options": ["Toleransi", "Persaingan", "Keseragaman", "Egois"],
+    "answer": "Toleransi",
+    "hint": "Kata ini diawali huruf T dan sangat penting untuk menjaga kerukunan bangsa Indonesia.",
+    "explanation": "Toleransi berarti sikap menghargai, menghormati, dan membiarkan orang lain menjalankan keyakinan serta adatnya dengan aman.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-bhinneka-02-q2",
+    "skill_id": "pan-B-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "mcq",
+    "prompt": "Berikut ini merupakan enam agama yang diakui secara resmi di Indonesia, yaitu ...",
+    "audio_text": "Sebutkan enam agama yang diakui secara resmi di Indonesia.",
+    "options": [
+      "Islam, Kristen, Katolik, Hindu, Buddha, dan Khonghucu",
+      "Islam, Kristen, Katolik, Hindu, Buddha, dan Sunda Wiwitan",
+      "Islam, Hindu, Buddha, Shinto, Sikh, dan Khonghucu",
+      "Islam, Kristen, Hindu, Buddha, Kejawen, dan Marapu"
+    ],
+    "answer": "Islam, Kristen, Katolik, Hindu, Buddha, dan Khonghucu",
+    "hint": "Selain enam agama resmi, Indonesia juga melindungi penghayat kepercayaan terhadap Tuhan Yang Maha Esa.",
+    "explanation": "Enam agama yang diakui di Indonesia adalah Islam, Kristen, Katolik, Hindu, Buddha, dan Khonghucu.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-bhinneka-02-q3",
+    "skill_id": "pan-B-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "mcq",
+    "prompt": "Umat Hindu merayakan Hari Raya Nyepi dengan melaksanakan Catur Brata Penyepian selama sehari penuh dalam suasana tenang. Jika kita bertetangga dengan warga beragama Hindu saat Nyepi, sikap toleransi yang benar adalah ...",
+    "audio_text": "Saat tetangga beragama Hindu merayakan Hari Raya Nyepi, sikap toleransi apa yang sebaiknya kita lakukan?",
+    "options": [
+      "Menjaga ketenangan lingkungan dan tidak menyalakan suara keras di dekat rumah mereka",
+      "Membunyikan petasan di depan rumah tetangga agar lebih meriah",
+      "Mengajak mereka bermain musik bersama di halaman rumah",
+      "Menganggap perayaan Nyepi menghalangi kegiatan warga lain"
+    ],
+    "answer": "Menjaga ketenangan lingkungan dan tidak menyalakan suara keras di dekat rumah mereka",
+    "hint": "Catur Brata Penyepian memerlukan ketenangan dan keheningan untuk beribadah.",
+    "explanation": "Menjaga ketenangan di sekitar saat umat Hindu menjalankan Nyepi menunjukkan penghormatan tulus terhadap ibadah mereka.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-bhinneka-02-q4",
+    "skill_id": "pan-B-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "mcq",
+    "prompt": "Tempat ibadah umat beragama Buddha disebut ...",
+    "audio_text": "Apa nama tempat ibadah umat beragama Buddha?",
+    "options": ["Vihara", "Pura", "Kelenteng", "Masjid"],
+    "answer": "Vihara",
+    "hint": "Di tempat ini umat Buddha berdoa dan merayakan Hari Raya Waisak.",
+    "explanation": "Umat Buddha beribadah di Vihara, umat Hindu di Pura, umat Islam di Masjid, dan umat Khonghucu di Kelenteng.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-bhinneka-02-q5",
+    "skill_id": "pan-B-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "mcq",
+    "prompt": "Pada bulan Ramadan, sebagian siswa di kelas menjalankan ibadah puasa. Sikap teman yang tidak sedang berpuasa saat jam istirahat sekolah sebaiknya ...",
+    "audio_text": "Saat sebagian teman berpuasa di bulan Ramadan, bagaimana sikap teman yang tidak berpuasa saat jam istirahat?",
+    "options": [
+      "Makan dan minum di tempat yang sopan tanpa sengaja memamerkan kepada teman yang berpuasa",
+      "Makan sambil mengejek teman yang tampak haus dan lelah",
+      "Melarang teman yang berpuasa masuk ke dalam kelas",
+      "Menggoda teman agar membatalkan puasanya"
+    ],
+    "answer": "Makan dan minum di tempat yang sopan tanpa sengaja memamerkan kepada teman yang berpuasa",
+    "hint": "Toleransi dapat ditunjukkan lewat empati dan menjaga perasaan teman.",
+    "explanation": "Menjaga sopan santun saat makan dan minum di depan teman yang berpuasa adalah wujud toleransi di sekolah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-bhinneka-02-q6",
+    "skill_id": "pan-B-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "mcq",
+    "prompt": "Hari Raya Waisak dirayakan oleh umat Buddha, sedangkan Hari Raya Imlek diperingati oleh umat ...",
+    "audio_text": "Hari Raya Waisak dirayakan umat Buddha, sedangkan Tahun Baru Imlek diperingati oleh umat agama apa?",
+    "options": ["Khonghucu", "Hindu", "Kristen", "Katolik"],
+    "answer": "Khonghucu",
+    "hint": "Umat agama ini biasa beribadah di Kelenteng atau Litang.",
+    "explanation": "Tahun Baru Imlek dan Cap Go Meh merupakan perayaan keagamaan penting bagi umat Khonghucu.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-bhinneka-02-q7",
+    "skill_id": "pan-B-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "mcq",
+    "prompt": "Selain pemeluk enam agama resmi, di Indonesia juga hidup saudara kita yang menganut kepercayaan kepada Tuhan Yang Maha Esa (penghayat kepercayaan). Sikap kita terhadap mereka adalah ...",
+    "audio_text": "Bagaimana sikap kita terhadap warga Indonesia yang menganut kepercayaan kepada Tuhan Yang Maha Esa?",
+    "options": [
+      "Menghormati hak beribadah mereka dan bergaul dengan rukun tanpa mengucilkan",
+      "Memaksa mereka mengikuti cara ibadah kita sendiri",
+      "Menganggap tradisi kepercayaan mereka tidak perlu dihargai",
+      "Menjauhi anak-anak dari keluarga penghayat kepercayaan"
+    ],
+    "answer": "Menghormati hak beribadah mereka dan bergaul dengan rukun tanpa mengucilkan",
+    "hint": "UUD 1945 menjamin kebebasan memeluk agama dan beribadat menurut agama dan kepercayaannya.",
+    "explanation": "Negara melindungi setiap warga negara dalam beribadah menurut agama maupun kepercayaannya, sehingga kita wajib saling menghormati.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-bhinneka-02-q8",
+    "skill_id": "pan-B-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "mcq",
+    "prompt": "Di Bali terdapat tradisi kerja sama mengatur pengairan sawah secara adil antarpetani yang disebut ...",
+    "audio_text": "Apa nama tradisi kerja sama mengatur pengairan sawah di Bali?",
+    "options": ["Subak", "Ngaben", "Sekaten", "Lompat Batu"],
+    "answer": "Subak",
+    "hint": "Sistem irigasi tradisional ini diakui UNESCO sebagai warisan budaya dunia.",
+    "explanation": "Subak adalah organisasi kemasyarakatan tradisional di Bali yang mengatur sistem pengairan sawah dengan semangat gotong royong.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-bhinneka-02-q9",
+    "skill_id": "pan-B-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "mcq",
+    "prompt": "Di Minahasa (Sulawesi Utara), terdapat tradisi tolong-menolong dan gotong royong warga saat membangun rumah atau mengolah ladang yang dikenal dengan sebutan ...",
+    "audio_text": "Apa nama tradisi gotong royong dan tolong-menolong masyarakat Minahasa di Sulawesi Utara?",
+    "options": ["Mapalus", "Rambu Solo", "Kasada", "Tabuik"],
+    "answer": "Mapalus",
+    "hint": "Tradisi ini berasal dari kata yang bermakna saling membantu dengan hati tulus.",
+    "explanation": "Mapalus merupakan budaya kerja sama tradisional masyarakat Minahasa untuk menyelesaikan pekerjaan bersama secara sukarela.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-bhinneka-02-q10",
+    "skill_id": "pan-B-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "mcq",
+    "prompt": "Keluarga Yosef yang beragama Katolik akan pergi beribadah ke gereja pada hari Minggu pagi, bertepatan dengan jadwal kerja bakti di kompleks rumah. Agar tetap adil dan penuh toleransi, sikap warga RT sebaiknya ...",
+    "audio_text": "Keluarga Yosef beribadah ke gereja pada Minggu pagi saat kerja bakti RT. Bagaimana sikap warga RT yang penuh toleransi?",
+    "options": [
+      "Mempersilakan keluarga Yosef beribadah dulu, dan mereka bisa membantu menyiapkan logistik atau menyusul sesudahnya",
+      "Melarang keluarga Yosef pergi ke gereja sebelum kerja bakti selesai",
+      "Menuduh keluarga Yosef malas bekerja sama dengan warga",
+      "Menjatuhkan denda tanpa mau mendengar alasan ibadah mereka"
+    ],
+    "answer": "Mempersilakan keluarga Yosef beribadah dulu, dan mereka bisa membantu menyiapkan logistik atau menyusul sesudahnya",
+    "hint": "Kerja sama warga yang bijak selalu menghormati waktu ibadah setiap pemeluk agama.",
+    "explanation": "Memberikan kesempatan beribadah sambil mengatur peran kerja bakti secara fleksibel mencerminkan sila ke-1 dan ke-5.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-bhinneka-02-q11",
+    "skill_id": "pan-B-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "mcq",
+    "prompt": "Manakah contoh sikap yang TIDAK boleh dilakukan dalam menjaga kerukunan antarumat beragama?",
+    "audio_text": "Manakah sikap yang tidak boleh dilakukan dalam menjaga kerukunan antarumat beragama?",
+    "options": [
+      "Membanding-bandingkan dan merendahkan tata cara ibadah agama teman",
+      "Mengunjungi teman yang sedang sakit meski berbeda agama",
+      "Menjaga keamanan lingkungan sekitar rumah ibadah saat hari besar keagamaan",
+      "Bekerja sama membersihkan selokan tanpa memandang agama"
+    ],
+    "answer": "Membanding-bandingkan dan merendahkan tata cara ibadah agama teman",
+    "hint": "Setiap agama mengajarkan kebaikan dan beribadah dengan caranya masing-masing.",
+    "explanation": "Merendahkan ibadah orang lain merusak persatuan dan bertentangan dengan nilai Pancasila.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-bhinneka-02-q12",
+    "skill_id": "pan-B-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "mcq",
+    "prompt": "Saat berlibur ke kampung halaman kakek di daerah lain, kamu melihat ada aturan adat setempat, seperti melepas alas kaki saat memasuki rumah adat. Sikap yang paling bijak adalah ...",
+    "audio_text": "Saat berkunjung ke daerah lain dan melihat aturan adat melepas alas kaki di rumah adat, apa sikapmu?",
+    "options": [
+      "Menghormati dan mengikuti aturan adat tersebut dengan sopan",
+      "Tetap memakai sepatu karena tidak terbiasa di rumah sendiri",
+      "Menertawakan aturan adat yang dianggap merepotkan",
+      "Mengubah aturan tuan rumah sesuai kebiasaan kita"
+    ],
+    "answer": "Menghormati dan mengikuti aturan adat tersebut dengan sopan",
+    "hint": "Ingat pepatah: Di mana bumi dipijak, di situ langit dijunjung.",
+    "explanation": "Mengikuti aturan sopan santun adat setempat menunjukkan sikap hormat terhadap budaya tuan rumah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-bhinneka-02-q13",
+    "skill_id": "pan-B-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "mcq",
+    "prompt": "Di sekolah dasar, panitia lomba membuat acara makan siang bersama setelah lomba olahraga. Beberapa siswa memiliki pantangan makanan tertentu sesuai ajaran agama atau adat keluarganya. Keputusan panitia yang paling toleran dan adil adalah ...",
+    "audio_text": "Panitia makan siang bersama di sekolah tahu beberapa siswa punya pantangan makanan sesuai agama. Apa keputusan yang paling adil?",
+    "options": [
+      "Menyediakan pilihan menu yang aman dan sesuai untuk semua siswa sambil memberi keterangan jelas",
+      "Membuat satu jenis menu saja dan memaksa semua siswa memakannya",
+      "Tidak mengundang siswa yang memiliki pantangan makanan",
+      "Menyuruh siswa yang punya pantangan makan pulang lebih awal"
+    ],
+    "answer": "Menyediakan pilihan menu yang aman dan sesuai untuk semua siswa sambil memberi keterangan jelas",
+    "hint": "Toleransi berarti memikirkan kebutuhan teman yang berbeda agar semua bisa ikut bergembira.",
+    "explanation": "Memastikan menu dapat dinikmati semua anak tanpa melanggar keyakinan masing-masing adalah bentuk toleransi nyata.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-B-bhinneka-02-q14",
+    "skill_id": "pan-B-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "mcq",
+    "prompt": "Mengapa sikap toleransi terhadap perbedaan agama, kepercayaan, dan adat Nusantara harus dibiasakan sejak usia sekolah dasar?",
+    "audio_text": "Mengapa sikap toleransi terhadap perbedaan agama dan adat harus dibiasakan sejak sekolah dasar?",
+    "options": [
+      "Agar anak tumbuh menjadi warga negara yang rukun, tidak mudah bermusuhan, dan menjaga keutuhan Indonesia",
+      "Supaya seluruh adat daerah berubah menjadi satu budaya yang seragam",
+      "Agar setiap anak hanya bergaul dengan teman yang sama keyakinannya",
+      "Supaya tidak perlu lagi belajar pelajaran lain di sekolah"
+    ],
+    "answer": "Agar anak tumbuh menjadi warga negara yang rukun, tidak mudah bermusuhan, dan menjaga keutuhan Indonesia",
+    "hint": "Kebiasaan menghargai perbedaan sejak kecil menjadi fondasi persatuan bangsa.",
+    "explanation": "Membiasakan toleransi sejak kecil membangun masyarakat Indonesia yang damai, saling menghormati, dan bersatu.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-B-bhinneka-02-q15",
+    "skill_id": "pan-B-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "match",
+    "prompt": "Pasangkan agama di Indonesia berikut dengan tempat ibadahnya!",
+    "audio_text": "Pasangkan setiap agama di Indonesia dengan tempat ibadahnya.",
+    "options": [
+      "Islam=Masjid",
+      "Hindu=Pura",
+      "Khonghucu=Kelenteng"
+    ],
+    "answer": "Islam=Masjid|Hindu=Pura|Khonghucu=Kelenteng",
+    "hint": "Kenali nama rumah ibadah umat Islam, Hindu, dan Khonghucu.",
+    "explanation": "Umat Islam beribadah di Masjid, umat Hindu di Pura, dan umat Khonghucu di Kelenteng.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-bhinneka-02-q16",
+    "skill_id": "pan-B-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "match",
+    "prompt": "Pasangkan hari raya keagamaan berikut dengan umat yang merayakannya!",
+    "audio_text": "Pasangkan hari raya keagamaan dengan umat yang merayakannya.",
+    "options": [
+      "Idulfitri=Umat Islam",
+      "Natal=Umat Kristen dan Katolik",
+      "Waisak=Umat Buddha"
+    ],
+    "answer": "Idulfitri=Umat Islam|Natal=Umat Kristen dan Katolik|Waisak=Umat Buddha",
+    "hint": "Ingat perayaan besar setiap agama yang sering menjadi hari libur nasional.",
+    "explanation": "Idulfitri dirayakan umat Islam, Natal oleh umat Kristen dan Katolik, serta Waisak oleh umat Buddha.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-bhinneka-02-q17",
+    "skill_id": "pan-B-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "match",
+    "prompt": "Pasangkan tradisi adat Nusantara berikut dengan daerah asalnya!",
+    "audio_text": "Pasangkan tradisi adat Nusantara dengan daerah asalnya.",
+    "options": [
+      "Peusijuek (tradisi doa syukur dan damai)=Aceh",
+      "Sekaten (perayaan budaya tahunan keraton)=Yogyakarta dan Surakarta",
+      "Ngayah (kerja bakti sukarela di pura atau desa)=Bali"
+    ],
+    "answer": "Peusijuek (tradisi doa syukur dan damai)=Aceh|Sekaten (perayaan budaya tahunan keraton)=Yogyakarta dan Surakarta|Ngayah (kerja bakti sukarela di pura atau desa)=Bali",
+    "hint": "Ingat tradisi gotong royong dan syukuran dari Aceh, Jawa, dan Bali.",
+    "explanation": "Peusijuek berasal dari Aceh, Sekaten dari Yogyakarta dan Surakarta, serta Ngayah dari Bali.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-bhinneka-02-q18",
+    "skill_id": "pan-B-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "order",
+    "prompt": "Urutkan kalimat berikut menjadi makna sikap toleransi beragama sesuai UUD 1945!",
+    "audio_text": "Urutkan kalimat berikut menjadi makna sikap toleransi beragama.",
+    "options": [
+      "dan beribadat menurut agama dan kepercayaannya",
+      "Setiap warga negara Indonesia",
+      "bebas memeluk agama masing-masing"
+    ],
+    "answer": "Setiap warga negara Indonesia,bebas memeluk agama masing-masing,dan beribadat menurut agama dan kepercayaannya",
+    "hint": "Mulai dari subjeknya, yaitu setiap warga negara Indonesia.",
+    "explanation": "Pasal 29 UUD 1945 menjamin kemerdekaan tiap penduduk memeluk agama masing-masing dan beribadat menurut agama serta kepercayaannya.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-bhinneka-02-q19",
+    "skill_id": "pan-B-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "order",
+    "prompt": "Urutkan sikap yang tepat saat mengunjungi tetangga yang sedang merayakan hari raya agamanya!",
+    "audio_text": "Urutkan sikap yang tepat saat mengunjungi tetangga yang sedang merayakan hari raya.",
+    "options": [
+      "Menikmati hidangan yang disajikan secukupnya dan berpamitan sopan",
+      "Berpakaian rapi dan sopan sebelum berkunjung",
+      "Mengucap salam dan selamat hari raya dengan ramah",
+      "Berbincang hangat sambil menjaga sopan santun di rumah tuan rumah"
+    ],
+    "answer": "Berpakaian rapi dan sopan sebelum berkunjung,Mengucap salam dan selamat hari raya dengan ramah,Berbincang hangat sambil menjaga sopan santun di rumah tuan rumah,Menikmati hidangan yang disajikan secukupnya dan berpamitan sopan",
+    "hint": "Mulai dari persiapan di rumah, saat tiba, saat mengobrol, hingga pamit pulang.",
+    "explanation": "Bersilaturahmi saat hari raya dengan pakaian rapi, ucapan hangat, dan sikap santun mempererat kerukunan bertetangga.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-B-bhinneka-02-q20",
+    "skill_id": "pan-B-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-bhinneka",
+    "type": "order",
+    "prompt": "Urutkan langkah bijak jika melihat perselisihan di kelas akibat perbedaan kebiasaan adat teman!",
+    "audio_text": "Urutkan langkah bijak jika terjadi perselisihan akibat perbedaan kebiasaan adat teman.",
+    "options": [
+      "Mengajak keduanya saling meminta maaf dan kembali bekerja sama",
+      "Mendengarkan cerita dari kedua teman tanpa langsung memihak",
+      "Menenangkan kedua teman agar tidak saling mengejek",
+      "Menjelaskan dengan ramah bahwa setiap daerah punya kebiasaan baik yang berbeda"
+    ],
+    "answer": "Menenangkan kedua teman agar tidak saling mengejek,Mendengarkan cerita dari kedua teman tanpa langsung memihak,Menjelaskan dengan ramah bahwa setiap daerah punya kebiasaan baik yang berbeda,Mengajak keduanya saling meminta maaf dan kembali bekerja sama",
+    "hint": "Mulai dari menenangkan suasana, mendengarkan dua sisi, memberi pemahaman, lalu berdamai.",
+    "explanation": "Menengahi perselisihan secara adil dan menumbuhkan pemahaman antarteman menjaga persatuan kelas.",
+    "difficulty": 3
+  }
+]

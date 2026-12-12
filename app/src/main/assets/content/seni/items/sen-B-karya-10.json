@@ -1,0 +1,27 @@
+{
+  "id": "sen-B-karya-10",
+  "cp_ref": "046/H/KR/2025:sen-B-menciptakan",
+  "title": "Ragam Hias Tumbuhan Melayu dan Mega Mendung",
+  "prompt": "Gabungkan keindahan lengkung awan Mega Mendung dengan sulur daun dan bunga pucuk rebung khas Melayu secara simetris! Mainkan garis lengkung luwes dan gradasi warna berlapis.",
+  "audio_text": "Ayo berkreasi memadukan ragam hias tumbuhan Melayu dan awan Mega Mendung! Gambar sulur daun yang simetris di kiri dan kanan, lalu lengkapi dengan lengkungan awan bergradasi warna.",
+  "steps": [
+    "Gambar bentuk dasar awan Mega Mendung dengan garis lengkung melingkar dan ujung runcing lembut di bagian atas.",
+    "Susun sulur batang dan daun pakis yang melengkung seimbang di sisi kiri dan sisi kanan garis simetri.",
+    "Tambahkan bunga kelopak mekar atau motif pucuk rebung segitiga hias di bagian tengah bawah.",
+    "Buat garis berlapis-lapis mengikuti bentuk awan agar siap diberi gradasi warna.",
+    "Warnai lapisan awan dari biru tua ke biru muda, dan warnai ragam hias tumbuhan dengan hijau zamrud dan kuning emas."
+  ],
+  "guide_type": "symmetry",
+  "reflection_prompts": [
+    "Bagaimana cara menyatukan garis awan Mega Mendung dengan sulur tumbuhan agar tampak menyatu?",
+    "Warna gradasi apa yang paling menonjol pada lapisan awan karyamu?",
+    "Bagian lengkungan mana yang menurutmu paling indah dan seimbang?"
+  ],
+  "reflection_tags": [
+    "Garis lengkung luwes",
+    "Gradasi warna halus",
+    "Paduan motif Nusantara",
+    "Simetris kiri dan kanan",
+    "Detail bunga menawan"
+  ]
+}

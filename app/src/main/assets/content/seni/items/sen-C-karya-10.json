@@ -1,0 +1,21 @@
+{
+  "id": "sen-C-karya-10",
+  "cp_ref": "046/H/KR/2025:sen-C-menciptakan",
+  "title": "Pola Mandala Flora dan Geometri Seimbang",
+  "prompt": "Buat pola mandala melingkar yang seimbang dengan memadukan kelopak bunga, daun, dan bentuk geometris dari pusat hingga tepi lingkaran!",
+  "audio_text": "Buat pola mandala melingkar yang seimbang. Padukan kelopak bunga, bentuk daun, dan pola geometris dari pusat hingga tepi.",
+  "steps": [
+    "Aktifkan garis bantu simetri dan mulai dari titik pusat dengan menggambar lingkaran kecil atau bunga teratai.",
+    "Tambahkan lapisan kedua di sekeliling pusat berupa kelopak bunga runcing yang tersusun melingkar sama besar.",
+    "Susun lapisan ketiga dengan bentuk geometris seperti segitiga, lengkungan, dan titik-titik berirama.",
+    "Lengkapi bagian terluar mandala dengan motif dedaunan yang simetris di setiap sisi.",
+    "Warnai setiap lapisan secara berurutan menggunakan gradasi warna sejuk atau perpaduan warna kontras yang harmonis."
+  ],
+  "guide_type": "symmetry",
+  "reflection_prompts": [
+    "Bagaimana cara kamu menjaga keseimbangan pola dari lingkaran tengah sampai lapisan terluar?",
+    "Perpaduan warna apa yang membuat mandalamu terasa harmonis?",
+    "Apa perasaanmu saat menyusun detail pola yang berulang secara teratur?"
+  ],
+  "reflection_tags": ["Keseimbangan radial", "Detail flora rapi", "Harmoni warna indah", "Pola berlapis kaya", "Fokus dan teliti"]
+}

@@ -1,0 +1,357 @@
+[
+  {
+    "id": "eng-B-08-q1",
+    "skill_id": "eng-B-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Angka 50 dalam bahasa Inggris adalah ...",
+    "audio_text": "There are fifty books in the box.",
+    "options": [
+      "fifteen",
+      "fifty",
+      "five",
+      "forty"
+    ],
+    "answer": "fifty",
+    "hint": "Akhiran '-ty' berarti puluhan, sedangkan '-teen' berarti belasan.",
+    "explanation": "50 dalam bahasa Inggris adalah 'fifty'. Fifteen = 15, forty = 40.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-08-q2",
+    "skill_id": "eng-B-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "\"One hundred\" berarti bilangan ...",
+    "audio_text": "One hundred is a three-digit number.",
+    "options": [
+      "10",
+      "50",
+      "90",
+      "100"
+    ],
+    "answer": "100",
+    "hint": "'Hundred' berarti seratus.",
+    "explanation": "'One hundred' berarti 100 (seratus).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-08-q3",
+    "skill_id": "eng-B-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan bilangan puluhan berikut dengan nama bahasa Inggrisnya!",
+    "audio_text": "Match the numbers: 60, 70, 80.",
+    "options": [
+      "60=sixty",
+      "70=seventy",
+      "80=eighty"
+    ],
+    "answer": "60=sixty|70=seventy|80=eighty",
+    "hint": "Gabungkan kata dasar six, seven, dan eight dengan akhiran '-ty'.",
+    "explanation": "60 = sixty, 70 = seventy, dan 80 = eighty.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-08-q4",
+    "skill_id": "eng-B-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Bilangan 65 dibaca dalam bahasa Inggris sebagai ...",
+    "audio_text": "My grandmother is sixty-five years old.",
+    "options": [
+      "six-five",
+      "fifty-six",
+      "sixty-five",
+      "sixteen-five"
+    ],
+    "answer": "sixty-five",
+    "hint": "Sebutkan puluhannya dulu ('sixty'), lalu satuannya ('five').",
+    "explanation": "Bilangan 65 dalam bahasa Inggris adalah 'sixty-five'.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-08-q5",
+    "skill_id": "eng-B-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Untuk menanyakan harga sebuah buku kepada penjual, kalimat yang benar adalah ...",
+    "audio_text": "How much is this book?",
+    "options": [
+      "How many is this book?",
+      "How old is this book?",
+      "How much is this book?",
+      "How tall is this book?"
+    ],
+    "answer": "How much is this book?",
+    "hint": "Gunakan 'How much' untuk menanyakan harga benda.",
+    "explanation": "'How much is this book?' berarti 'Berapa harga buku ini?'.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-08-q6",
+    "skill_id": "eng-B-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "order",
+    "prompt": "Susunlah kata-kata berikut menjadi pertanyaan harga yang benar!",
+    "audio_text": "Arrange the words: How much is the pen?",
+    "options": [
+      "the pen?",
+      "is",
+      "How much"
+    ],
+    "answer": "How much,is,the pen?",
+    "hint": "Mulai dengan kata tanya 'How much', lalu 'is', kemudian nama barang.",
+    "explanation": "Urutan yang benar adalah 'How much is the pen?' (Berapa harga pulpen itu?).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-08-q7",
+    "skill_id": "eng-B-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "\"This pencil is five thousand rupiahs.\" Harga pensil tersebut adalah ...",
+    "audio_text": "This pencil is five thousand rupiahs.",
+    "options": [
+      "Rp500",
+      "Rp5.000",
+      "Rp50.000",
+      "Rp15.000"
+    ],
+    "answer": "Rp5.000",
+    "hint": "'Thousand' berarti ribu, sehingga 'five thousand' berarti lima ribu.",
+    "explanation": "'Five thousand rupiahs' berarti lima ribu rupiah atau Rp5.000.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-08-q8",
+    "skill_id": "eng-B-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Angka 94 dalam bahasa Inggris adalah ...",
+    "audio_text": "The score is ninety-four.",
+    "options": [
+      "forty-nine",
+      "ninety-four",
+      "nineteen-four",
+      "eighty-four"
+    ],
+    "answer": "ninety-four",
+    "hint": "Bilangan 90 adalah 'ninety' dan 4 adalah 'four'.",
+    "explanation": "Bilangan 94 dalam bahasa Inggris disebut 'ninety-four'.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-08-q9",
+    "skill_id": "eng-B-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Dengarkan percakapan: \"Seller: The ruler is ten thousand rupiahs. Buyer: Here is the money.\" Harga penggaris tersebut adalah ...",
+    "audio_text": "The ruler is ten thousand rupiahs. Here is the money.",
+    "options": [
+      "Rp1.000",
+      "Rp10.000",
+      "Rp20.000",
+      "Rp100.000"
+    ],
+    "answer": "Rp10.000",
+    "hint": "'Ten' = sepuluh dan 'thousand' = ribu.",
+    "explanation": "'Ten thousand rupiahs' berarti Rp10.000.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-08-q10",
+    "skill_id": "eng-B-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan harga rupiah berikut dengan sebutannya dalam bahasa Inggris!",
+    "audio_text": "Match the prices: Rp2.000, Rp15.000, Rp50.000.",
+    "options": [
+      "Rp2.000=Two thousand rupiahs",
+      "Rp15.000=Fifteen thousand rupiahs",
+      "Rp50.000=Fifty thousand rupiahs"
+    ],
+    "answer": "Rp2.000=Two thousand rupiahs|Rp15.000=Fifteen thousand rupiahs|Rp50.000=Fifty thousand rupiahs",
+    "hint": "Bedakan 'fifteen' (15) dan 'fifty' (50).",
+    "explanation": "Rp2.000 = two thousand, Rp15.000 = fifteen thousand, dan Rp50.000 = fifty thousand rupiahs.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-08-q11",
+    "skill_id": "eng-B-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "\"How much are two notebooks?\" — \"... twenty thousand rupiahs.\" Kata pembuka yang tepat karena ada dua buku adalah ...",
+    "audio_text": "How much are two notebooks? They are twenty thousand rupiahs.",
+    "options": [
+      "It is",
+      "They are",
+      "He is",
+      "There is"
+    ],
+    "answer": "They are",
+    "hint": "Jumlah buku ada dua (jamak), sesuai pertanyaan 'How much are...'.",
+    "explanation": "Untuk benda lebih dari satu ('two notebooks'), jawab dengan 'They are...'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-08-q12",
+    "skill_id": "eng-B-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Raka memiliki 52 kelereng dan Edo memberinya 25 kelereng lagi. Jumlah kelereng Raka sekarang dalam bahasa Inggris adalah ...",
+    "audio_text": "Raka has fifty-two marbles and gets twenty-five more. What is the total?",
+    "options": [
+      "seventy-five",
+      "seventy-seven",
+      "sixty-seven",
+      "eighty-seven"
+    ],
+    "answer": "seventy-seven",
+    "hint": "Jumlahkan 52 + 25 terlebih dahulu, lalu ubah ke bahasa Inggris.",
+    "explanation": "52 + 25 = 77, dan 77 dalam bahasa Inggris adalah 'seventy-seven'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-08-q13",
+    "skill_id": "eng-B-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "order",
+    "prompt": "Susunlah kata-kata berikut menjadi kalimat jawaban harga yang benar!",
+    "audio_text": "Arrange the words: It is thirty thousand rupiahs.",
+    "options": [
+      "rupiahs",
+      "It",
+      "thirty thousand",
+      "is"
+    ],
+    "answer": "It,is,thirty thousand,rupiahs",
+    "hint": "Mulai dari 'It is', lalu nominalnya 'thirty thousand', dan akhiri dengan 'rupiahs'.",
+    "explanation": "Susunan kalimat yang benar adalah 'It is thirty thousand rupiahs' (Harganya tiga puluh ribu rupiah).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-08-q14",
+    "skill_id": "eng-B-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Dengarkan kalimat berikut: \"This schoolbag is seventy-five thousand rupiahs.\" Harga tas sekolah itu adalah ...",
+    "audio_text": "This schoolbag is seventy-five thousand rupiahs.",
+    "options": [
+      "Rp57.000",
+      "Rp70.500",
+      "Rp75.000",
+      "Rp85.000"
+    ],
+    "answer": "Rp75.000",
+    "hint": "'Seventy-five' adalah 75.",
+    "explanation": "'Seventy-five thousand rupiahs' berarti Rp75.000.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-08-q15",
+    "skill_id": "eng-B-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Jika satu porsi bakso berharga Rp12.000, sebutan harga yang tepat adalah ...",
+    "audio_text": "A bowl of meatballs is twelve thousand rupiahs.",
+    "options": [
+      "twenty thousand rupiahs",
+      "two thousand rupiahs",
+      "twelve thousand rupiahs",
+      "thirteen thousand rupiahs"
+    ],
+    "answer": "twelve thousand rupiahs",
+    "hint": "Angka 12 dalam bahasa Inggris adalah 'twelve'.",
+    "explanation": "Rp12.000 disebut 'twelve thousand rupiahs'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-08-q16",
+    "skill_id": "eng-B-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "\"Eighty-nine minus thirty-one equals ...\" Hasil pengurangan tersebut adalah ...",
+    "audio_text": "Eighty-nine minus thirty-one equals fifty-eight.",
+    "options": [
+      "fifty-eight",
+      "forty-eight",
+      "fifty-six",
+      "sixty-eight"
+    ],
+    "answer": "fifty-eight",
+    "hint": "'Minus' berarti dikurangi: 89 - 31.",
+    "explanation": "89 - 31 = 58, yang dalam bahasa Inggris disebut 'fifty-eight'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-08-q17",
+    "skill_id": "eng-B-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Simak dialog belanja: \"Lani: How much is a bottle of milk and a slice of bread? Seller: The milk is eight thousand rupiahs, and the bread is six thousand rupiahs.\" Total yang harus dibayar Lani adalah ...",
+    "audio_text": "The milk is eight thousand rupiahs, and the bread is six thousand rupiahs. What is the total?",
+    "options": [
+      "twelve thousand rupiahs",
+      "fourteen thousand rupiahs",
+      "fifteen thousand rupiahs",
+      "sixteen thousand rupiahs"
+    ],
+    "answer": "fourteen thousand rupiahs",
+    "hint": "Jumlahkan harga susu (8 ribu) dan roti (6 ribu).",
+    "explanation": "Rp8.000 + Rp6.000 = Rp14.000, yaitu 'fourteen thousand rupiahs'.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-B-08-q18",
+    "skill_id": "eng-B-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan bilangan berikut dengan urutan dari soal hitung bahasa Inggris!",
+    "audio_text": "Match the calculations: Fifty plus ten, Ninety minus five, Seventy plus twelve.",
+    "options": [
+      "Fifty plus ten=60",
+      "Ninety minus five=85",
+      "Seventy plus twelve=82"
+    ],
+    "answer": "Fifty plus ten=60|Ninety minus five=85|Seventy plus twelve=82",
+    "hint": "'Plus' berarti tambah dan 'minus' berarti kurang.",
+    "explanation": "50 + 10 = 60, 90 - 5 = 85, dan 70 + 12 = 82.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-B-08-q19",
+    "skill_id": "eng-B-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "order",
+    "prompt": "Susunlah bagian kalimat berikut menjadi kalimat belanja yang sopan!",
+    "audio_text": "Arrange the words: How much are three apples?",
+    "options": [
+      "three apples?",
+      "are",
+      "How much"
+    ],
+    "answer": "How much,are,three apples?",
+    "hint": "Gunakan 'How much are' untuk benda berjumlah lebih dari satu.",
+    "explanation": "Susunan yang benar adalah 'How much are three apples?' (Berapa harga tiga buah apel?).",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-B-08-q20",
+    "skill_id": "eng-B-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Simak percakapan: \"Budi buys a toy car for forty-five thousand rupiahs. He pays with a fifty-thousand-rupiah note.\" Uang kembalian yang diterima Budi adalah ...",
+    "audio_text": "Budi buys a toy car for forty-five thousand rupiahs. He pays with fifty thousand rupiahs. How much is the change?",
+    "options": [
+      "Rp5.000",
+      "Rp10.000",
+      "Rp15.000",
+      "Rp45.000"
+    ],
+    "answer": "Rp5.000",
+    "hint": "Kurangkan uang bayar (Rp50.000) dengan harga mainan (Rp45.000).",
+    "explanation": "Rp50.000 - Rp45.000 = Rp5.000.",
+    "difficulty": 3
+  }
+]

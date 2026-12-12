@@ -1,0 +1,362 @@
+[
+  {
+    "id": "eng-A-09-q1",
+    "skill_id": "eng-A-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Bahasa Inggris untuk angka 11 adalah ...",
+    "audio_text": "Bahasa Inggris untuk angka sebelas adalah apa? Pilih: Eleven, Twelve, Thirteen, atau Twenty.",
+    "options": [
+      "Eleven",
+      "Twelve",
+      "Thirteen",
+      "Twenty"
+    ],
+    "answer": "Eleven",
+    "hint": "Angka setelah ten atau sepuluh.",
+    "explanation": "Eleven artinya sebelas (11).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-09-q2",
+    "skill_id": "eng-A-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Bahasa Inggris untuk angka 12 adalah ...",
+    "audio_text": "Bahasa Inggris untuk angka dua belas adalah apa? Pilih: Twelve, Eleven, Fifteen, atau Twenty.",
+    "options": [
+      "Twelve",
+      "Eleven",
+      "Fifteen",
+      "Twenty"
+    ],
+    "answer": "Twelve",
+    "hint": "Angka setelah eleven.",
+    "explanation": "Twelve artinya dua belas (12).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-09-q3",
+    "skill_id": "eng-A-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Kata \"Fifteen\" menunjukkan bilangan ...",
+    "audio_text": "Kata Fifteen menunjukkan bilangan berapa? Pilih: 15, 13, 14, atau 16.",
+    "options": [
+      "15",
+      "13",
+      "14",
+      "16"
+    ],
+    "answer": "15",
+    "hint": "Mirip dengan five yang artinya lima.",
+    "explanation": "Fifteen artinya lima belas (15).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-09-q4",
+    "skill_id": "eng-A-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Kata \"Twenty\" artinya angka ...",
+    "audio_text": "Kata Twenty artinya angka berapa? Pilih: 20, 12, 18, atau 19.",
+    "options": [
+      "20",
+      "12",
+      "18",
+      "19"
+    ],
+    "answer": "20",
+    "hint": "Bilangan paling besar di antara angka 11 sampai 20.",
+    "explanation": "Twenty artinya dua puluh (20).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-09-q5",
+    "skill_id": "eng-A-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Bahasa Inggris untuk angka 13 adalah ...",
+    "audio_text": "Bahasa Inggris untuk angka tiga belas adalah apa? Pilih: Thirteen, Fourteen, Sixteen, atau Seventeen.",
+    "options": [
+      "Thirteen",
+      "Fourteen",
+      "Sixteen",
+      "Seventeen"
+    ],
+    "answer": "Thirteen",
+    "hint": "Diawali bunyi thir seperti pada kata third.",
+    "explanation": "Thirteen artinya tiga belas (13).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-09-q6",
+    "skill_id": "eng-A-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Kata \"Fourteen\" menunjukkan angka ...",
+    "audio_text": "Kata Fourteen menunjukkan angka berapa? Pilih: 14, 15, 17, atau 19.",
+    "options": [
+      "14",
+      "15",
+      "17",
+      "19"
+    ],
+    "answer": "14",
+    "hint": "Terdiri dari kata four (empat) dan akhiran teen (belas).",
+    "explanation": "Fourteen artinya empat belas (14).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-09-q7",
+    "skill_id": "eng-A-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Angka setelah \"seventeen\" (17) adalah ...",
+    "audio_text": "Angka setelah seventeen tujuh belas adalah apa? Pilih: Eighteen, Sixteen, Nineteen, atau Fifteen.",
+    "options": [
+      "Eighteen",
+      "Sixteen",
+      "Nineteen",
+      "Fifteen"
+    ],
+    "answer": "Eighteen",
+    "hint": "Setelah 17 adalah 18.",
+    "explanation": "Setelah 17 (seventeen) adalah 18 (eighteen).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-09-q8",
+    "skill_id": "eng-A-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Angka sebelum \"twenty\" (20) adalah ...",
+    "audio_text": "Angka sebelum twenty dua puluh adalah apa? Pilih: Nineteen, Eighteen, Sixteen, atau Eleven.",
+    "options": [
+      "Nineteen",
+      "Eighteen",
+      "Sixteen",
+      "Eleven"
+    ],
+    "answer": "Nineteen",
+    "hint": "Sebelum 20 adalah 19.",
+    "explanation": "Sebelum 20 (twenty) adalah 19 (nineteen).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-09-q9",
+    "skill_id": "eng-A-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Di atas meja ada 16 buah pensil. Dalam bahasa Inggris jumlahnya adalah ...",
+    "audio_text": "Di atas meja ada enam belas buah pensil. Dalam bahasa Inggris jumlahnya adalah apa? Pilih: Sixteen pencils, Seventeen pencils, Twelve pencils, atau Fourteen pencils.",
+    "options": [
+      "Sixteen pencils",
+      "Seventeen pencils",
+      "Twelve pencils",
+      "Fourteen pencils"
+    ],
+    "answer": "Sixteen pencils",
+    "hint": "Six berarti enam, sehingga sixteen adalah enam belas.",
+    "explanation": "Sebanyak 16 pensil dalam bahasa Inggris disebut sixteen pencils.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-09-q10",
+    "skill_id": "eng-A-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Untuk menanyakan jumlah buku di dalam tas, kita bertanya ...",
+    "audio_text": "Untuk menanyakan jumlah buku di dalam tas, kita bertanya apa? Pilih: How many books are there?, What color is the book?, Where is my book?, atau What is your name?.",
+    "options": [
+      "How many books are there?",
+      "What color is the book?",
+      "Where is my book?",
+      "What is your name?"
+    ],
+    "answer": "How many books are there?",
+    "hint": "Gunakan kata tanya How many untuk menanyakan jumlah benda.",
+    "explanation": "How many books are there? artinya Ada berapa banyak buku di sana?.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-09-q11",
+    "skill_id": "eng-A-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Ten plus seven equals ... (10 + 7 = ...)",
+    "audio_text": "Ten plus seven equals berapa? Sepuluh ditambah tujuh sama dengan berapa? Pilih: Seventeen, Sixteen, Eighteen, atau Nineteen.",
+    "options": [
+      "Seventeen",
+      "Sixteen",
+      "Eighteen",
+      "Nineteen"
+    ],
+    "answer": "Seventeen",
+    "hint": "Hitung 10 ditambah 7.",
+    "explanation": "10 + 7 = 17, dalam bahasa Inggris disebut seventeen.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-09-q12",
+    "skill_id": "eng-A-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Arti kalimat \"There are twelve apples\" adalah ...",
+    "audio_text": "Arti kalimat There are twelve apples adalah apa? Pilih: Ada dua belas apel, Ada sebelas apel, Ada dua puluh apel, atau Ada lima belas apel.",
+    "options": [
+      "Ada dua belas apel",
+      "Ada sebelas apel",
+      "Ada dua puluh apel",
+      "Ada lima belas apel"
+    ],
+    "answer": "Ada dua belas apel",
+    "hint": "Twelve berarti dua belas.",
+    "explanation": "There are twelve apples artinya Ada dua belas apel.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-09-q13",
+    "skill_id": "eng-A-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan angka dengan kata bahasa Inggrisnya!",
+    "audio_text": "Pasangkan angka dengan kata bahasa Inggrisnya: Eleven, Twelve, Thirteen, dan Fourteen.",
+    "options": [
+      "Eleven=11",
+      "Twelve=12",
+      "Thirteen=13",
+      "Fourteen=14"
+    ],
+    "answer": "Eleven=11|Twelve=12|Thirteen=13|Fourteen=14",
+    "hint": "Urutkan dari angka 11 sampai 14.",
+    "explanation": "Eleven = 11, Twelve = 12, Thirteen = 13, dan Fourteen = 14.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-09-q14",
+    "skill_id": "eng-A-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan nama angka 15 sampai 20 dengan lambang bilangannya!",
+    "audio_text": "Pasangkan nama angka dengan lambang bilangannya: Fifteen, Sixteen, Eighteen, dan Twenty.",
+    "options": [
+      "Fifteen=15",
+      "Sixteen=16",
+      "Eighteen=18",
+      "Twenty=20"
+    ],
+    "answer": "Fifteen=15|Sixteen=16|Eighteen=18|Twenty=20",
+    "hint": "Perhatikan bagian awal kata seperti five, six, dan eight.",
+    "explanation": "Fifteen = 15, Sixteen = 16, Eighteen = 18, dan Twenty = 20.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-09-q15",
+    "skill_id": "eng-A-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "order",
+    "prompt": "Urutkan angka berikut dari yang paling kecil ke paling besar!",
+    "audio_text": "Urutkan angka berikut dari yang paling kecil: fourteen, eleven, thirteen, twelve.",
+    "options": [
+      "fourteen",
+      "eleven",
+      "thirteen",
+      "twelve"
+    ],
+    "answer": "eleven,twelve,thirteen,fourteen",
+    "hint": "Mulai dari angka 11 (eleven).",
+    "explanation": "Urutan dari kecil ke besar adalah eleven (11), twelve (12), thirteen (13), fourteen (14).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-09-q16",
+    "skill_id": "eng-A-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "order",
+    "prompt": "Susun kata berikut menjadi kalimat \"Ada lima belas buku\"!",
+    "audio_text": "Susun kata berikut menjadi kalimat Ada lima belas buku: books, are, fifteen, There.",
+    "options": [
+      "books",
+      "are",
+      "fifteen",
+      "There"
+    ],
+    "answer": "There,are,fifteen,books",
+    "hint": "Mulai kalimat dengan kata There are.",
+    "explanation": "Kalimat yang benar adalah There are fifteen books.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-09-q17",
+    "skill_id": "eng-A-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Twenty minus two equals ... (20 - 2 = ...)",
+    "audio_text": "Twenty minus two equals berapa? Dua puluh dikurangi dua sama dengan berapa? Pilih: Eighteen, Nineteen, Seventeen, atau Sixteen.",
+    "options": [
+      "Eighteen",
+      "Nineteen",
+      "Seventeen",
+      "Sixteen"
+    ],
+    "answer": "Eighteen",
+    "hint": "Hitung 20 dikurangi 2.",
+    "explanation": "20 - 2 = 18, dalam bahasa Inggris disebut eighteen.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-A-09-q18",
+    "skill_id": "eng-A-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Bima memiliki 11 kelereng merah dan 8 kelereng biru. Jumlah seluruh kelereng Bima dalam bahasa Inggris adalah ...",
+    "audio_text": "Bima memiliki sebelas kelereng merah dan delapan kelereng biru. Jumlah seluruh kelereng Bima dalam bahasa Inggris adalah apa? Pilih: Nineteen, Eighteen, Seventeen, atau Twenty.",
+    "options": [
+      "Nineteen",
+      "Eighteen",
+      "Seventeen",
+      "Twenty"
+    ],
+    "answer": "Nineteen",
+    "hint": "Jumlahkan 11 dan 8.",
+    "explanation": "11 + 8 = 19, dalam bahasa Inggris disebut nineteen.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-A-09-q19",
+    "skill_id": "eng-A-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan penjumlahan berikut dengan hasil bahasa Inggrisnya!",
+    "audio_text": "Pasangkan penjumlahan dengan hasilnya: 10 + 3, 10 + 5, 10 + 7, dan 10 + 10.",
+    "options": [
+      "10 + 3=Thirteen",
+      "10 + 5=Fifteen",
+      "10 + 7=Seventeen",
+      "10 + 10=Twenty"
+    ],
+    "answer": "10 + 3=Thirteen|10 + 5=Fifteen|10 + 7=Seventeen|10 + 10=Twenty",
+    "hint": "Hitung setiap penjumlahan terlebih dahulu lalu cocokkan nama angkanya.",
+    "explanation": "13 = Thirteen, 15 = Fifteen, 17 = Seventeen, dan 20 = Twenty.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-A-09-q20",
+    "skill_id": "eng-A-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "order",
+    "prompt": "Urutkan angka berikut dari yang paling besar ke paling kecil!",
+    "audio_text": "Urutkan angka berikut dari yang paling besar: seventeen, twenty, eighteen, nineteen.",
+    "options": [
+      "seventeen",
+      "twenty",
+      "eighteen",
+      "nineteen"
+    ],
+    "answer": "twenty,nineteen,eighteen,seventeen",
+    "hint": "Mulai dari angka 20 (twenty) lalu hitung mundur.",
+    "explanation": "Urutan mundur dari 20 adalah twenty, nineteen, eighteen, seventeen.",
+    "difficulty": 3
+  }
+]

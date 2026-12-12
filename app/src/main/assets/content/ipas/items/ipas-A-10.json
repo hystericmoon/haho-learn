@@ -1,0 +1,341 @@
+[
+  {
+    "id": "ipas-A-10-q1",
+    "skill_id": "ipas-A-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Indonesia memiliki dua musim utama sepanjang tahun, yaitu musim hujan dan musim ...",
+    "audio_text": "Indonesia memiliki dua musim utama sepanjang tahun, yaitu musim hujan dan musim apa? Pilih: Kemarau, Salju, Gugur, atau Semi.",
+    "options": ["Kemarau", "Salju", "Gugur", "Semi"],
+    "answer": "Kemarau",
+    "hint": "Saat musim ini langit sering cerah dan hujan jarang turun.",
+    "explanation": "Sebagai negara tropis, Indonesia mengenal dua musim utama: musim hujan dan musim kemarau.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-10-q2",
+    "skill_id": "ipas-A-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Pada pagi hari yang cerah, matahari tampak terbit dari arah sebelah ...",
+    "audio_text": "Pada pagi hari yang cerah, matahari tampak terbit dari arah sebelah mana? Pilih: Timur, Barat, Selatan, atau Utara.",
+    "options": ["Timur", "Barat", "Selatan", "Utara"],
+    "answer": "Timur",
+    "hint": "Kebalikan dari arah terbenamnya matahari pada sore hari.",
+    "explanation": "Matahari tampak terbit di sebelah timur pada pagi hari dan terbenam di barat pada sore hari.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-10-q3",
+    "skill_id": "ipas-A-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Bentuk bulan yang tampak bulat penuh dan bersinar terang di langit malam disebut bulan ...",
+    "audio_text": "Bentuk bulan yang tampak bulat penuh dan bersinar terang di langit malam disebut bulan apa? Pilih: Purnama, Sabit, Separuh, atau Gerhana.",
+    "options": ["Purnama", "Sabit", "Separuh", "Gerhana"],
+    "answer": "Purnama",
+    "hint": "Bentuknya bundar sempurna seperti piring.",
+    "explanation": "Bulan purnama adalah saat seluruh permukaan bulan yang menghadap bumi tampak bulat penuh.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-10-q4",
+    "skill_id": "ipas-A-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Saat musim hujan udara terasa dingin dan sejuk. Pakaian yang paling nyaman dipakai ketika keluar rumah adalah ...",
+    "audio_text": "Saat musim hujan udara terasa dingin dan sejuk. Pakaian yang paling nyaman dipakai ketika keluar rumah adalah apa? Pilih: Jaket hangat atau baju lengan panjang, Kaus tanpa lengan yang tipis, Baju renang pantai, atau Topi kertas.",
+    "options": [
+      "Jaket hangat atau baju lengan panjang",
+      "Kaus tanpa lengan yang tipis",
+      "Baju renang pantai",
+      "Topi kertas"
+    ],
+    "answer": "Jaket hangat atau baju lengan panjang",
+    "hint": "Pilih pakaian yang menjaga tubuh tetap hangat.",
+    "explanation": "Jaket dan pakaian lengan panjang menjaga tubuh tetap hangat saat udara dingin di musim hujan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-10-q5",
+    "skill_id": "ipas-A-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Salah satu ciri datangnya musim kemarau di sekitar kita adalah ...",
+    "audio_text": "Salah satu ciri datangnya musim kemarau di sekitar kita adalah apa? Pilih: Hujan jarang turun dan tanah terasa kering, Langit selalu mendung sepanjang pekan, Jalanan selalu tergenang air setiap sore, atau Udara bersalju di pegunungan.",
+    "options": [
+      "Hujan jarang turun dan tanah terasa kering",
+      "Langit selalu mendung sepanjang pekan",
+      "Jalanan selalu tergenang air setiap sore",
+      "Udara bersalju di pegunungan"
+    ],
+    "answer": "Hujan jarang turun dan tanah terasa kering",
+    "hint": "Sinar matahari terasa lebih terik dan air sungai sedikit menyusut.",
+    "explanation": "Musim kemarau ditandai oleh sedikitnya curah hujan, langit cerah, dan tanah yang lebih kering.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-10-q6",
+    "skill_id": "ipas-A-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Sikap yang benar untuk menjaga kebersihan sungai dan pantai saat berwisata adalah ...",
+    "audio_text": "Sikap yang benar untuk menjaga kebersihan sungai dan pantai saat berwisata adalah apa? Pilih: Membawa pulang atau membuang sampah ke tempat sampah, Melempar botol plastik ke air sungai, Mencabut tanaman bakau di pantai, atau Membiarkan sisa makanan di pasir.",
+    "options": [
+      "Membawa pulang atau membuang sampah ke tempat sampah",
+      "Melempar botol plastik ke air sungai",
+      "Mencabut tanaman bakau di pantai",
+      "Membiarkan sisa makanan di pasir"
+    ],
+    "answer": "Membawa pulang atau membuang sampah ke tempat sampah",
+    "hint": "Jangan biarkan sampah mengotori perairan tempat ikan hidup.",
+    "explanation": "Membuang sampah di tempatnya menjaga sungai dan pantai tetap bersih serta melindungi hewan air.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-10-q7",
+    "skill_id": "ipas-A-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Kegiatan berikut yang membantu menjaga udara lingkungan sekolah tetap sejuk dan segar adalah ...",
+    "audio_text": "Kegiatan berikut yang membantu menjaga udara lingkungan sekolah tetap sejuk dan segar adalah apa? Pilih: Menanam dan merawat pohon di halaman sekolah, Memetik semua daun pohon di taman, Membakar daun kering dekat jendela kelas, atau Menutup tanah halaman dengan plastik.",
+    "options": [
+      "Menanam dan merawat pohon di halaman sekolah",
+      "Memetik semua daun pohon di taman",
+      "Membakar daun kering dekat jendela kelas",
+      "Menutup tanah halaman dengan plastik"
+    ],
+    "answer": "Menanam dan merawat pohon di halaman sekolah",
+    "hint": "Tumbuhan hijau menghasilkan udara segar dan memberi keteduhan.",
+    "explanation": "Menanam dan merawat pohon membuat lingkungan sekolah teduh, asri, dan kaya udara bersih.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-10-q8",
+    "skill_id": "ipas-A-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Saat musim kemarau persediaan air sumur berkurang. Cara menghemat air bersih di rumah adalah ...",
+    "audio_text": "Saat musim kemarau persediaan air sumur berkurang. Cara menghemat air bersih di rumah adalah apa? Pilih: Menutup keran air dengan rapat setelah dipakai, Bermain semprotan air sepanjang siang, Membiarkan ember meluap terus-menerus, atau Mencuci sepeda dua kali setiap jam.",
+    "options": [
+      "Menutup keran air dengan rapat setelah dipakai",
+      "Bermain semprotan air sepanjang siang",
+      "Membiarkan ember meluap terus-menerus",
+      "Mencuci sepeda dua kali setiap jam"
+    ],
+    "answer": "Menutup keran air dengan rapat setelah dipakai",
+    "hint": "Gunakan air secukupnya dan jangan biarkan terbuang percuma.",
+    "explanation": "Menutup keran rapat setelah digunakan membantu menjaga ketersediaan air bersih selama kemarau.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-10-q9",
+    "skill_id": "ipas-A-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Mengapa bulan tampak bersinar terang di langit malam meskipun bukan bintang?",
+    "audio_text": "Mengapa bulan tampak bersinar terang di langit malam meskipun bukan bintang? Pilih: Bulan memantulkan cahaya dari matahari, Bulan memiliki api besar di dalamnya, Bulan menyala menggunakan baterai raksasa, atau Bulan mengambil cahaya lampu kota.",
+    "options": [
+      "Bulan memantulkan cahaya dari matahari",
+      "Bulan memiliki api besar di dalamnya",
+      "Bulan menyala menggunakan baterai raksasa",
+      "Bulan mengambil cahaya lampu kota"
+    ],
+    "answer": "Bulan memantulkan cahaya dari matahari",
+    "hint": "Bulan tidak menghasilkan cahaya sendiri seperti matahari.",
+    "explanation": "Bulan tampak bercahaya di malam hari karena memantulkan sinar matahari yang jatuh ke permukaannya.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-10-q10",
+    "skill_id": "ipas-A-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Petani padi tadah hujan di Indonesia biasanya mulai menanam bibit padi di sawah pada awal musim ...",
+    "audio_text": "Petani padi tadah hujan di Indonesia biasanya mulai menanam bibit padi di sawah pada awal musim apa? Pilih: Hujan karena sawah membutuhkan banyak air, Kemarau panjang karena tanah retak, Panas terik tanpa awan, atau Dingin bersalju.",
+    "options": [
+      "Hujan karena sawah membutuhkan banyak air",
+      "Kemarau panjang karena tanah retak",
+      "Panas terik tanpa awan",
+      "Dingin bersalju"
+    ],
+    "answer": "Hujan karena sawah membutuhkan banyak air",
+    "hint": "Tanaman padi muda membutuhkan tanah sawah yang cukup berair.",
+    "explanation": "Musim hujan menyediakan pasokan air yang cukup untuk mengolah tanah dan menanam padi di sawah.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-10-q11",
+    "skill_id": "ipas-A-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Menghemat penggunaan kertas tulis dan buku di sekolah ikut menjaga kelestarian hutan karena kertas dibuat dari ...",
+    "audio_text": "Menghemat penggunaan kertas tulis dan buku di sekolah ikut menjaga kelestarian hutan karena kertas dibuat dari apa? Pilih: Serat kayu pohon di hutan, Pasir pantai dan kerikil, Besi tua dari bengkel, atau Air laut yang asin.",
+    "options": [
+      "Serat kayu pohon di hutan",
+      "Pasir pantai dan kerikil",
+      "Besi tua dari bengkel",
+      "Air laut yang asin"
+    ],
+    "answer": "Serat kayu pohon di hutan",
+    "hint": "Makin sedikit kertas yang dibuang percuma, makin banyak pohon terselamatkan.",
+    "explanation": "Kertas diolah dari serat kayu sehingga menghemat kertas membantu mengurangi penebangan pohon.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-10-q12",
+    "skill_id": "ipas-A-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Pelangi yang indah berwarna-warni biasanya muncul di langit ketika ...",
+    "audio_text": "Pelangi yang indah berwarna-warni biasanya muncul di langit ketika kapan? Pilih: Sinar matahari menembus titik-titik air hujan, Malam gelap gulita tanpa bulan, Tengah malam saat semua lampu mati, atau Di dalam ruang kelas yang tertutup.",
+    "options": [
+      "Sinar matahari menembus titik-titik air hujan",
+      "Malam gelap gulita tanpa bulan",
+      "Tengah malam saat semua lampu mati",
+      "Di dalam ruang kelas yang tertutup"
+    ],
+    "answer": "Sinar matahari menembus titik-titik air hujan",
+    "hint": "Pelangi terlihat setelah hujan reda saat matahari mulai bersinar lagi.",
+    "explanation": "Pelangi terbentuk saat cahaya matahari dibiaskan dan dipantulkan oleh titik-titik air hujan di udara.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-10-q13",
+    "skill_id": "ipas-A-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "match",
+    "prompt": "Pasangkan benda langit dengan waktu atau ciri kemunculannya!",
+    "audio_text": "Pasangkan benda langit dengan waktu atau ciri kemunculannya: Matahari, Bulan sabit, dan Bintang-bintang.",
+    "options": [
+      "Matahari=Memberi cahaya hangat pada siang hari",
+      "Bulan sabit=Tampak melengkung tipis pada malam hari",
+      "Bintang-bintang=Berkelap-kelip jauh di langit malam cerah"
+    ],
+    "answer": "Matahari=Memberi cahaya hangat pada siang hari|Bulan sabit=Tampak melengkung tipis pada malam hari|Bintang-bintang=Berkelap-kelip jauh di langit malam cerah",
+    "hint": "Bedakan benda langit siang dan malam serta bentuknya.",
+    "explanation": "Matahari tampak di siang hari, sedangkan bulan dan bintang menghiasi langit malam yang cerah.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-10-q14",
+    "skill_id": "ipas-A-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "match",
+    "prompt": "Pasangkan musim dengan kegiatan atau perlengkapan yang sesuai!",
+    "audio_text": "Pasangkan musim dengan kegiatan atau perlengkapan yang sesuai: Musim hujan, Musim kemarau, dan Cuaca berangin di pantai.",
+    "options": [
+      "Musim hujan=Menyiapkan payung dan jas hujan",
+      "Musim kemarau=Memakai baju tipis menyerap keringat",
+      "Cuaca berangin di pantai=Bermain layang-layang bersama teman"
+    ],
+    "answer": "Musim hujan=Menyiapkan payung dan jas hujan|Musim kemarau=Memakai baju tipis menyerap keringat|Cuaca berangin di pantai=Bermain layang-layang bersama teman",
+    "hint": "Cocokkan keadaan cuaca dengan pakaian atau aktivitas yang tepat.",
+    "explanation": "Manusia menyesuaikan pakaian, perlengkapan, dan kegiatan dengan kondisi musim dan cuaca.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-10-q15",
+    "skill_id": "ipas-A-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "order",
+    "prompt": "Urutkan perjalanan tampak matahari dari pagi hingga sore hari!",
+    "audio_text": "Urutkan perjalanan tampak matahari dari pagi hingga sore hari: Matahari tinggi di tengah langit saat siang, Matahari terbit di timur saat pagi, Matahari terbenam di barat saat senja.",
+    "options": [
+      "Matahari tinggi di tengah langit saat siang",
+      "Matahari terbit di timur saat pagi",
+      "Matahari terbenam di barat saat senja"
+    ],
+    "answer": "Matahari terbit di timur saat pagi,Matahari tinggi di tengah langit saat siang,Matahari terbenam di barat saat senja",
+    "hint": "Dimulai saat pagi hari, lanjut ke siang hari, lalu berakhir di sore senja.",
+    "explanation": "Dari pagi hingga sore, matahari tampak bergerak dari timur ke atas kepala lalu terbenam di barat.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-10-q16",
+    "skill_id": "ipas-A-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "order",
+    "prompt": "Urutkan perubahan kenampakan bulan dari awal bulan baru hingga purnama!",
+    "audio_text": "Urutkan perubahan kenampakan bulan dari awal bulan baru hingga purnama: Bulan separuh terang, Bulan purnama bulat penuh, Bulan sabit tipis.",
+    "options": [
+      "Bulan separuh terang",
+      "Bulan purnama bulat penuh",
+      "Bulan sabit tipis"
+    ],
+    "answer": "Bulan sabit tipis,Bulan separuh terang,Bulan purnama bulat penuh",
+    "hint": "Mulai dari bagian bulan yang terlihat paling tipis hingga bulat penuh.",
+    "explanation": "Kenampakan bulan membesar bertahap dari sabit tipis, separuh, lalu purnama bulat penuh.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-10-q17",
+    "skill_id": "ipas-A-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Di sebuah bukit, banyak pohon ditebang sembarangan tanpa ditanam kembali. Ketika musim hujan lebat tiba, bencana yang paling berisiko terjadi adalah ...",
+    "audio_text": "Di sebuah bukit, banyak pohon ditebang sembarangan tanpa ditanam kembali. Ketika musim hujan lebat tiba, bencana yang paling berisiko terjadi adalah apa? Pilih: Tanah longsor dan banjir di hilir, Kekeringan salju di lembah, Gunung berubah menjadi pulau pasir, atau Bintang jatuh di halaman.",
+    "options": [
+      "Tanah longsor dan banjir di hilir",
+      "Kekeringan salju di lembah",
+      "Gunung berubah menjadi pulau pasir",
+      "Bintang jatuh di halaman"
+    ],
+    "answer": "Tanah longsor dan banjir di hilir",
+    "hint": "Akar pohon berfungsi mengikat tanah dan menyerap air hujan.",
+    "explanation": "Tanpa akar pohon penahan tanah dan penyerap air, hujan deras mudah memicu tanah longsor dan banjir.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-A-10-q18",
+    "skill_id": "ipas-A-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Mengapa bintang-bintang di langit tetap ada pada siang hari tetapi tidak tampak oleh mata kita?",
+    "audio_text": "Mengapa bintang-bintang di langit tetap ada pada siang hari tetapi tidak tampak oleh mata kita? Pilih: Cahaya matahari di siang hari jauh lebih terang di langit, Bintang-bintang bersembunyi di balik gunung, Semua bintang padam setiap pukul 06.00 pagi, atau Bintang turun ke laut saat siang.",
+    "options": [
+      "Cahaya matahari di siang hari jauh lebih terang di langit",
+      "Bintang-bintang bersembunyi di balik gunung",
+      "Semua bintang padam setiap pukul 06.00 pagi",
+      "Bintang turun ke laut saat siang"
+    ],
+    "answer": "Cahaya matahari di siang hari jauh lebih terang di langit",
+    "hint": "Sinar matahari membuat langit tampak biru terang sehingga sinar bintang kalah terang.",
+    "explanation": "Bintang selalu ada di luar angkasa, tetapi cahayanya tertutup oleh terangnya sinar matahari pada siang hari.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-A-10-q19",
+    "skill_id": "ipas-A-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "match",
+    "prompt": "Pasangkan tindakan menjaga alam dengan manfaat jangka panjangnya!",
+    "audio_text": "Pasangkan tindakan menjaga alam dengan manfaat jangka panjangnya: Menanam pohon bakau di pesisir, Membuang sampah pada tempatnya, dan Menggunakan tas kain saat berbelanja.",
+    "options": [
+      "Menanam pohon bakau di pesisir=Menahan ombak agar pantai tidak terkikis",
+      "Membuang sampah pada tempatnya=Menjaga sungai tetap lancar bebas banjir",
+      "Menggunakan tas kain saat berbelanja=Mengurangi tumpukan sampah plastik"
+    ],
+    "answer": "Menanam pohon bakau di pesisir=Menahan ombak agar pantai tidak terkikis|Membuang sampah pada tempatnya=Menjaga sungai tetap lancar bebas banjir|Menggunakan tas kain saat berbelanja=Mengurangi tumpukan sampah plastik",
+    "hint": "Pikirkan dampak baik setiap kebiasaan ramah lingkungan bagi bumi.",
+    "explanation": "Menanam bakau, membuang sampah pada tempatnya, dan memakai tas kain membantu menjaga kelestarian alam.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-A-10-q20",
+    "skill_id": "ipas-A-10-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "order",
+    "prompt": "Urutkan proses terjadinya hujan secara sederhana di alam!",
+    "audio_text": "Urutkan proses terjadinya hujan secara sederhana di alam: Awan tebal menampung titik air lalu turun hujan, Air laut dan sungai menguap terkena panas matahari, Uap air naik lalu mengembun membentuk awan.",
+    "options": [
+      "Awan tebal menampung titik air lalu turun hujan",
+      "Air laut dan sungai menguap terkena panas matahari",
+      "Uap air naik lalu mengembun membentuk awan"
+    ],
+    "answer": "Air laut dan sungai menguap terkena panas matahari,Uap air naik lalu mengembun membentuk awan,Awan tebal menampung titik air lalu turun hujan",
+    "hint": "Mulai dari penguapan air di permukaan bumi, menjadi awan, lalu turun sebagai hujan.",
+    "explanation": "Air menguap karena panas matahari, mengembun menjadi awan di langit, lalu turun kembali sebagai hujan.",
+    "difficulty": 3
+  }
+]

@@ -1,0 +1,343 @@
+[
+  {
+    "id": "pai-B-sejarah-01-q1",
+    "skill_id": "pai-B-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "mcq",
+    "prompt": "Nabi Muhammad saw. lahir di kota ...",
+    "audio_text": "Nabi Muhammad saw. lahir di kota mana? Pilih: Mekah, Madinah, Yerusalem, atau Mesir.",
+    "options": ["Mekah", "Madinah", "Yerusalem", "Mesir"],
+    "answer": "Mekah",
+    "hint": "Kota tempat berdirinya Kakbah.",
+    "explanation": "Nabi Muhammad saw. lahir di kota Mekah pada tahun Gajah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-sejarah-01-q2",
+    "skill_id": "pai-B-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "mcq",
+    "prompt": "Nama ayah dan ibu Nabi Muhammad saw. adalah ...",
+    "audio_text": "Nama ayah dan ibu Nabi Muhammad saw. adalah siapa? Pilih: Abdullah dan Aminah, Abu Thalib dan Fatimah, Abdul Muthalib dan Khadijah, atau Hamzah dan Aisyah.",
+    "options": [
+      "Abdullah dan Aminah",
+      "Abu Thalib dan Fatimah",
+      "Abdul Muthalib dan Khadijah",
+      "Hamzah dan Aisyah"
+    ],
+    "answer": "Abdullah dan Aminah",
+    "hint": "Ayahnya wafat sebelum Nabi Muhammad saw. lahir.",
+    "explanation": "Ayah Nabi Muhammad saw. bernama Abdullah bin Abdul Muthalib dan ibunya bernama Aminah binti Wahb.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-sejarah-01-q3",
+    "skill_id": "pai-B-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "mcq",
+    "prompt": "Sejak kecil hingga dewasa, Nabi Muhammad saw. diberi gelar \"Al-Amin\" oleh penduduk Mekah yang artinya ...",
+    "audio_text": "Sejak kecil hingga dewasa, Nabi Muhammad saw. diberi gelar Al-Amin oleh penduduk Mekah yang artinya apa? Pilih: Orang yang dapat dipercaya, Orang yang paling kaya, Penguasa kota, atau Penulis syair.",
+    "options": [
+      "Orang yang dapat dipercaya",
+      "Orang yang paling kaya",
+      "Penguasa kota",
+      "Penulis syair"
+    ],
+    "answer": "Orang yang dapat dipercaya",
+    "hint": "Beliau tidak pernah berdusta atau mengkhianati titipan.",
+    "explanation": "Al-Amin berarti orang yang jujur dan sangat dapat dipercaya oleh seluruh penduduk Mekah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-sejarah-01-q4",
+    "skill_id": "pai-B-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "mcq",
+    "prompt": "Setelah kakeknya Abdul Muthalib wafat, Nabi Muhammad saw. diasuh dengan penuh kasih sayang oleh pamannya yang bernama ...",
+    "audio_text": "Setelah kakeknya Abdul Muthalib wafat, Nabi Muhammad saw. diasuh oleh pamannya yang bernama siapa? Pilih: Abu Thalib, Abu Lahab, Abu Jahal, atau Al-Walid.",
+    "options": ["Abu Thalib", "Abu Lahab", "Abu Jahal", "Al-Walid"],
+    "answer": "Abu Thalib",
+    "hint": "Paman beliau ini juga merupakan ayah dari Ali bin Abi Thalib.",
+    "explanation": "Setelah Abdul Muthalib wafat saat Nabi berusia delapan tahun, beliau diasuh oleh pamannya Abu Thalib.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-sejarah-01-q5",
+    "skill_id": "pai-B-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "mcq",
+    "prompt": "Pada masa kecilnya, pekerjaan yang pernah dilakukan Nabi Muhammad saw. untuk melatih kemandirian adalah ...",
+    "audio_text": "Pada masa kecilnya, pekerjaan yang pernah dilakukan Nabi Muhammad saw. untuk melatih kemandirian adalah apa? Pilih: Menggembalakan kambing, Membuat patung, Menjadi raja, atau Menarik pajak.",
+    "options": [
+      "Menggembalakan kambing",
+      "Membuat patung",
+      "Menjadi raja",
+      "Menarik pajak"
+    ],
+    "answer": "Menggembalakan kambing",
+    "hint": "Semua nabi pernah melakukan pekerjaan ini untuk melatih kesabaran.",
+    "explanation": "Nabi Muhammad saw. menggembalakan kambing milik penduduk Mekah dan membantu meringankan beban pamannya.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-sejarah-01-q6",
+    "skill_id": "pai-B-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "mcq",
+    "prompt": "Ketika beranjak dewasa, Nabi Muhammad saw. bekerja sebagai pedagang yang membawa barang dagangan milik ...",
+    "audio_text": "Ketika beranjak dewasa, Nabi Muhammad saw. bekerja sebagai pedagang yang membawa barang dagangan milik siapa? Pilih: Khadijah binti Khuwailid, Halimah As-Sa'diyah, Fatimah az-Zahra, atau Aisyah.",
+    "options": [
+      "Khadijah binti Khuwailid",
+      "Halimah As-Sa'diyah",
+      "Fatimah az-Zahra",
+      "Aisyah"
+    ],
+    "answer": "Khadijah binti Khuwailid",
+    "hint": "Seorang saudagar mulia di Mekah yang kemudian menjadi istri beliau.",
+    "explanation": "Khadijah memercayakan dagangannya kepada Nabi Muhammad saw. karena kejujuran dan amanah beliau.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-sejarah-01-q7",
+    "skill_id": "pai-B-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "mcq",
+    "prompt": "Pada masa bayi dan kanak-kanak awal, Nabi Muhammad saw. disusui dan dibesarkan di perkampungan Bani Sa'ad oleh ...",
+    "audio_text": "Pada masa bayi dan kanak-kanak awal, Nabi Muhammad saw. disusui dan dibesarkan di perkampungan Bani Sa'ad oleh siapa? Pilih: Halimah As-Sa'diyah, Aminah, Khadijah, atau Ummu Aiman.",
+    "options": [
+      "Halimah As-Sa'diyah",
+      "Aminah",
+      "Khadijah",
+      "Ummu Aiman"
+    ],
+    "answer": "Halimah As-Sa'diyah",
+    "hint": "Beliau berasal dari kabilah Bani Sa'ad yang udaranya sejuk dan bahasanya fasih.",
+    "explanation": "Halimah As-Sa'diyah adalah ibu susuan Nabi Muhammad saw. yang merawat beliau di desa Bani Sa'ad.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-sejarah-01-q8",
+    "skill_id": "pai-B-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "mcq",
+    "prompt": "Nabi Muhammad saw. dikenal sangat menjaga diri dari kebiasaan buruk masyarakat jahiliah, seperti ...",
+    "audio_text": "Nabi Muhammad saw. dikenal sangat menjaga diri dari kebiasaan buruk masyarakat jahiliah, seperti apa? Pilih: Menyembah berhala dan berkata dusta, Menolong orang miskin, Menepati janji, atau Berkata jujur.",
+    "options": [
+      "Menyembah berhala dan berkata dusta",
+      "Menolong orang miskin",
+      "Menepati janji",
+      "Berkata jujur"
+    ],
+    "answer": "Menyembah berhala dan berkata dusta",
+    "hint": "Allah menjaga beliau sejak muda dari perbuatan syirik dan maksiat.",
+    "explanation": "Sejak muda, Nabi Muhammad saw. tidak pernah menyembah berhala, tidak minum khamar, dan tidak pernah berdusta.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-sejarah-01-q9",
+    "skill_id": "pai-B-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "mcq",
+    "prompt": "Pada usia 12 tahun, Nabi Muhammad saw. diajak pamannya Abu Thalib berdagang ke negeri ...",
+    "audio_text": "Pada usia 12 tahun, Nabi Muhammad saw. diajak pamannya Abu Thalib berdagang ke negeri mana? Pilih: Syam, Yaman, Mesir, atau Irak.",
+    "options": ["Syam", "Yaman", "Mesir", "Irak"],
+    "answer": "Syam",
+    "hint": "Perjalanan kafilah dagang menuju wilayah sebelah utara Jazirah Arab.",
+    "explanation": "Abu Thalib mengajak Nabi Muhammad saw. yang berusia 12 tahun ikut berdagang menuju negeri Syam.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-sejarah-01-q10",
+    "skill_id": "pai-B-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "mcq",
+    "prompt": "Saat terjadi perselisihan pemuka Quraisy tentang siapa yang berhak meletakkan Hajar Aswad di Kakbah, Nabi Muhammad saw. menyelesaikannya dengan cara ...",
+    "audio_text": "Saat terjadi perselisihan pemuka Quraisy tentang peletakan Hajar Aswad, Nabi Muhammad saw. menyelesaikannya dengan cara bagaimana? Pilih: Meletakkan batu di atas kain dan memegangnya bersama-sama, Membiarkan mereka bertengkar, Mengambil batu untuk diri sendiri, atau Menentukan hanya satu suku saja.",
+    "options": [
+      "Meletakkan batu di atas kain dan memegangnya bersama-sama",
+      "Membiarkan mereka bertengkar",
+      "Mengambil batu untuk diri sendiri",
+      "Menentukan hanya satu suku saja"
+    ],
+    "answer": "Meletakkan batu di atas kain dan memegangnya bersama-sama",
+    "hint": "Semua kepala kabilah memegang ujung kain secara adil.",
+    "explanation": "Nabi Muhammad saw. membentangkan kain, menaruh Hajar Aswad di tengahnya, lalu setiap wakil suku memegang ujung kain bersama.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-sejarah-01-q11",
+    "skill_id": "pai-B-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "mcq",
+    "prompt": "Sikap bijaksana Nabi Muhammad saw. saat mendamaikan perselisihan peletakan Hajar Aswad berhasil mencegah ...",
+    "audio_text": "Sikap bijaksana Nabi Muhammad saw. saat mendamaikan perselisihan peletakan Hajar Aswad berhasil mencegah apa? Pilih: Pertumpahan darah antarsuku Quraisy, Banjir bandang di Mekah, Kemarau panjang, atau Runtuhnya bukit.",
+    "options": [
+      "Pertumpahan darah antarsuku Quraisy",
+      "Banjir bandang di Mekah",
+      "Kemarau panjang",
+      "Runtuhnya bukit"
+    ],
+    "answer": "Pertumpahan darah antarsuku Quraisy",
+    "hint": "Sebelum usulan Nabi, para pemuka suku hampir berperang karena berebut kehormatan.",
+    "explanation": "Kebijaksanaan Nabi Muhammad saw. sebagai Al-Amin diterima seluruh kabilah sehingga persaudaraan tetap terjaga.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-sejarah-01-q12",
+    "skill_id": "pai-B-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "mcq",
+    "prompt": "Sebelum diangkat menjadi rasul, Nabi Muhammad saw. senang menyendiri dan beribadah di Gua Hira karena ...",
+    "audio_text": "Sebelum diangkat menjadi rasul, Nabi Muhammad saw. senang menyendiri dan beribadah di Gua Hira karena apa? Pilih: Ingin menjauhi penyembahan berhala dan merenungi kebesaran Allah, Takut bertemu dengan pamannya, Mencari harta karun di gunung, atau Menghindari pekerjaan dagang.",
+    "options": [
+      "Ingin menjauhi penyembahan berhala dan merenungi kebesaran Allah",
+      "Takut bertemu dengan pamannya",
+      "Mencari harta karun di gunung",
+      "Menghindari pekerjaan dagang"
+    ],
+    "answer": "Ingin menjauhi penyembahan berhala dan merenungi kebesaran Allah",
+    "hint": "Beliau beribadah mengikuti ajaran lurus Nabi Ibrahim a.s.",
+    "explanation": "Nabi Muhammad saw. menyukai ketenangan di Gua Hira untuk bertafakur dan beribadah hanya kepada Allah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-sejarah-01-q13",
+    "skill_id": "pai-B-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "match",
+    "prompt": "Pasangkan tokoh dalam masa kecil dan muda Nabi Muhammad saw. dengan perannya!",
+    "audio_text": "Pasangkan tokoh dalam masa kecil dan muda Nabi Muhammad saw. dengan perannya: Halimah As-Sa'diyah, Abdul Muthalib, dan Abu Thalib.",
+    "options": [
+      "Halimah As-Sa'diyah=Ibu susuan Nabi di perkampungan Bani Sa'ad",
+      "Abdul Muthalib=Kakek yang mengasuh Nabi setelah ibunya wafat",
+      "Abu Thalib=Paman yang mengasuh Nabi sejak usia delapan tahun"
+    ],
+    "answer": "Halimah As-Sa'diyah=Ibu susuan Nabi di perkampungan Bani Sa'ad|Abdul Muthalib=Kakek yang mengasuh Nabi setelah ibunya wafat|Abu Thalib=Paman yang mengasuh Nabi sejak usia delapan tahun",
+    "hint": "Urutkan perjalanan pengasuhan Nabi dari masa bayi hingga remaja.",
+    "explanation": "Nabi Muhammad saw. disusui Halimah As-Sa'diyah, lalu diasuh kakeknya Abdul Muthalib, dan kemudian pamannya Abu Thalib.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-sejarah-01-q14",
+    "skill_id": "pai-B-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "match",
+    "prompt": "Pasangkan sifat Nabi Muhammad saw. di masa muda dengan teladan untuk anak muslim!",
+    "audio_text": "Pasangkan sifat Nabi Muhammad saw. di masa muda dengan teladan untuk anak muslim: Gelar Al-Amin, Menggembalakan kambing, dan Mendamaikan peletakan Hajar Aswad.",
+    "options": [
+      "Gelar Al-Amin=Selalu berkata jujur dan menjaga amanah teman",
+      "Menggembalakan kambing=Belajar mandiri sabar dan membantu orang tua",
+      "Mendamaikan peletakan Hajar Aswad=Bersikap adil dan cinta damai saat berbeda pendapat"
+    ],
+    "answer": "Gelar Al-Amin=Selalu berkata jujur dan menjaga amanah teman|Menggembalakan kambing=Belajar mandiri sabar dan membantu orang tua|Mendamaikan peletakan Hajar Aswad=Bersikap adil dan cinta damai saat berbeda pendapat",
+    "hint": "Hubungkan setiap kisah Nabi dengan sikap baik di sekolah dan rumah.",
+    "explanation": "Masa muda Nabi Muhammad saw. memberi teladan kejujuran, kemandirian, kesabaran, dan keadilan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-sejarah-01-q15",
+    "skill_id": "pai-B-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "order",
+    "prompt": "Urutkan perjalanan pengasuhan Nabi Muhammad saw. dari masa bayi hingga remaja!",
+    "audio_text": "Urutkan perjalanan pengasuhan Nabi Muhammad saw. dari masa bayi hingga remaja: Diasuh paman Abu Thalib, Disusui Halimah As-Sa'diyah, Diasuh kakek Abdul Muthalib, Diasuh ibu kandung Aminah.",
+    "options": [
+      "Diasuh paman Abu Thalib",
+      "Disusui Halimah As-Sa'diyah",
+      "Diasuh kakek Abdul Muthalib",
+      "Diasuh ibu kandung Aminah"
+    ],
+    "answer": "Disusui Halimah As-Sa'diyah,Diasuh ibu kandung Aminah,Diasuh kakek Abdul Muthalib,Diasuh paman Abu Thalib",
+    "hint": "Dimulai dari masa menyusui di Bani Sa'ad, kembali ke ibunya, lalu kakek, lalu paman.",
+    "explanation": "Setelah disusui Halimah, Nabi kembali bersama ibunya Aminah, lalu diasuh kakeknya Abdul Muthalib, dan kemudian Abu Thalib.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-sejarah-01-q16",
+    "skill_id": "pai-B-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "order",
+    "prompt": "Urutkan peristiwa peletakan Hajar Aswad yang dipimpin Nabi Muhammad saw.!",
+    "audio_text": "Urutkan peristiwa peletakan Hajar Aswad: Nabi meletakkan batu ke dinding Kakbah, Nabi membentangkan kain di tengah pemuka suku, Para pemuka suku mengangkat ujung kain bersama.",
+    "options": [
+      "Nabi meletakkan batu ke dinding Kakbah",
+      "Nabi membentangkan kain di tengah pemuka suku",
+      "Para pemuka suku mengangkat ujung kain bersama"
+    ],
+    "answer": "Nabi membentangkan kain di tengah pemuka suku,Para pemuka suku mengangkat ujung kain bersama,Nabi meletakkan batu ke dinding Kakbah",
+    "hint": "Kain dibentangkan dulu, diangkat bersama, lalu Hajar Aswad diletakkan di tempatnya.",
+    "explanation": "Nabi membentangkan kain dan menaruh batu di atasnya, setiap wakil suku mengangkat bersama, lalu Nabi memasang Hajar Aswad.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-sejarah-01-q17",
+    "skill_id": "pai-B-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "mcq",
+    "prompt": "Mengapa Khadijah binti Khuwailid sangat yakin memercayakan perniagaannya kepada Nabi Muhammad saw.?",
+    "audio_text": "Mengapa Khadijah binti Khuwailid sangat yakin memercayakan perniagaannya kepada Nabi Muhammad saw.? Pilih: Karena kejujuran akhlak mulia dan amanahnya dalam berdagang, Karena beliau suka berdebat dengan pembeli, Karena beliau menyembunyikan barang cacat, atau Karena beliau menjual barang secara paksa.",
+    "options": [
+      "Karena kejujuran, akhlak mulia, dan amanahnya dalam berdagang",
+      "Karena beliau suka berdebat dengan pembeli",
+      "Karena beliau menyembunyikan barang cacat",
+      "Karena beliau menjual barang secara paksa"
+    ],
+    "answer": "Karena kejujuran, akhlak mulia, dan amanahnya dalam berdagang",
+    "hint": "Sifat Al-Amin membuat orang lain tenang bekerja sama dengan beliau.",
+    "explanation": "Kejujuran dan amanah Nabi Muhammad saw. membuat dagangan membawa berkah dan kepercayaan penuh dari Khadijah.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-B-sejarah-01-q18",
+    "skill_id": "pai-B-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "mcq",
+    "prompt": "Pelajaran penting yang bisa kita tiru dari kisah Nabi Muhammad saw. yang pernah menggembalakan kambing sejak kecil adalah ...",
+    "audio_text": "Pelajaran penting yang bisa kita tiru dari kisah Nabi Muhammad saw. yang menggembalakan kambing sejak kecil adalah apa? Pilih: Tidak malu bekerja halal dan rajin membantu keluarga, Malu mengerjakan tugas rumah sendiri, Hanya mau bekerja jika dibayar mahal, atau Meminta orang lain mengerjakan semua tugas kita.",
+    "options": [
+      "Tidak malu bekerja halal dan rajin membantu keluarga",
+      "Malu mengerjakan tugas rumah sendiri",
+      "Hanya mau bekerja jika dibayar mahal",
+      "Meminta orang lain mengerjakan semua tugas kita"
+    ],
+    "answer": "Tidak malu bekerja halal dan rajin membantu keluarga",
+    "hint": "Kemandirian dan kerendahan hati membentuk karakter tangguh.",
+    "explanation": "Nabi Muhammad saw. mengajarkan kemandirian, kesabaran, dan tanggung jawab sejak usia muda.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-B-sejarah-01-q19",
+    "skill_id": "pai-B-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "match",
+    "prompt": "Pasangkan peristiwa hidup Nabi Muhammad saw. dengan usianya saat itu!",
+    "audio_text": "Pasangkan peristiwa hidup Nabi Muhammad saw. dengan usianya saat itu: Ibunda Aminah wafat, Ikut paman berdagang ke Syam, dan Menyelesaikan sengketa Hajar Aswad.",
+    "options": [
+      "Ibunda Aminah wafat=Sekitar usia enam tahun",
+      "Ikut paman berdagang ke Syam=Usia dua belas tahun",
+      "Menyelesaikan sengketa Hajar Aswad=Usia tiga puluh lima tahun"
+    ],
+    "answer": "Ibunda Aminah wafat=Sekitar usia enam tahun|Ikut paman berdagang ke Syam=Usia dua belas tahun|Menyelesaikan sengketa Hajar Aswad=Usia tiga puluh lima tahun",
+    "hint": "Ingat urutan usia 6 tahun, 12 tahun, dan 35 tahun.",
+    "explanation": "Aminah wafat saat Nabi berusia enam tahun, perjalanan dagang ke Syam terjadi pada usia 12 tahun, dan peristiwa Hajar Aswad pada usia 35 tahun.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-B-sejarah-01-q20",
+    "skill_id": "pai-B-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-sejarah",
+    "type": "order",
+    "prompt": "Urutkan tahap kehidupan Nabi Muhammad saw. sebelum diangkat menjadi rasul!",
+    "audio_text": "Urutkan tahap kehidupan Nabi Muhammad saw. sebelum menjadi rasul: Berdagang membawa barang Khadijah, Menggembalakan kambing saat kecil, Memimpin peletakan Hajar Aswad, Menyendiri beribadah di Gua Hira.",
+    "options": [
+      "Berdagang membawa barang Khadijah",
+      "Menggembalakan kambing saat kecil",
+      "Memimpin peletakan Hajar Aswad",
+      "Menyendiri beribadah di Gua Hira"
+    ],
+    "answer": "Menggembalakan kambing saat kecil,Berdagang membawa barang Khadijah,Memimpin peletakan Hajar Aswad,Menyendiri beribadah di Gua Hira",
+    "hint": "Mulai dari masa kanak-kanak hingga menjelang turunnya wahyu pertama pada usia 40 tahun.",
+    "explanation": "Nabi menggembalakan kambing saat kecil, berdagang di masa muda, mendamaikan Hajar Aswad pada usia 35 tahun, lalu bertafakur di Gua Hira menjelang usia 40 tahun.",
+    "difficulty": 3
+  }
+]

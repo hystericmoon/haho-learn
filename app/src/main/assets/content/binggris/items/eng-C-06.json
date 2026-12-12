@@ -1,0 +1,302 @@
+[
+  {
+    "id": "eng-C-06-q1",
+    "skill_id": "eng-C-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"On Mondays, Indonesian primary students wear a white shirt and a red ...\" Bagian bawah seragam sekolah dasar adalah ...",
+    "audio_text": "On Mondays, Indonesian primary students wear a white shirt and a red skirt or shorts.",
+    "options": ["shorts", "hat", "jacket", "tie"],
+    "answer": "shorts",
+    "hint": "Seragam SD terdiri atas kemeja putih dan celana pendek atau rok merah.",
+    "explanation": "Shorts berarti celana pendek. Anak SD memakai seragam putih merah saat upacara hari Senin.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-06-q2",
+    "skill_id": "eng-C-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"It is raining outside. Beni puts on his ...\" Pakaian yang dipakai saat cuaca dingin atau hujan adalah ...",
+    "audio_text": "It is raining outside. Beni puts on his raincoat.",
+    "options": ["raincoat", "sunglasses", "sandals", "swimsuit"],
+    "answer": "raincoat",
+    "hint": "Rain = hujan, coat = mantel atau jaket pelindung.",
+    "explanation": "Raincoat berarti jas hujan, cocok dipakai saat hujan turun.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-06-q3",
+    "skill_id": "eng-C-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "Siti memakai sepasang sepatu hitam ke sekolah. Bahasa Inggris dari 'sepatu' adalah ...",
+    "audio_text": "Siti wears a pair of black shoes to school.",
+    "options": ["shoes", "socks", "gloves", "belts"],
+    "answer": "shoes",
+    "hint": "Socks adalah kaus kaki, sedangkan alas kaki untuk berjalan adalah ...",
+    "explanation": "Shoes berarti sepatu. Sepasang sepatu disebut a pair of shoes.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-06-q4",
+    "skill_id": "eng-C-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"Udin has short, black, and curly hair.\" Arti kata 'curly' untuk menggambarkan rambut Udin adalah ...",
+    "audio_text": "Udin has short, black, and curly hair.",
+    "options": ["Keriting", "Lurus", "Pirang", "Panjang"],
+    "answer": "Keriting",
+    "hint": "Lawan kata dari straight (lurus) adalah curly.",
+    "explanation": "Curly hair artinya rambut keriting, sedangkan straight hair artinya rambut lurus.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-06-q5",
+    "skill_id": "eng-C-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"Look at the basketball player. He is very ...\" Kata sifat untuk tubuh yang tinggi adalah ...",
+    "audio_text": "Look at the basketball player. He is very tall.",
+    "options": ["tall", "round", "heavy", "soft"],
+    "answer": "tall",
+    "hint": "Pemain basket umumnya bertubuh tinggi.",
+    "explanation": "Tall digunakan untuk menyebut tinggi badan orang atau bangunan yang menjulang ke atas.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-06-q6",
+    "skill_id": "eng-C-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "Benda berbentuk bulat seperti bola digambarkan dengan kata sifat ...",
+    "audio_text": "A football is round.",
+    "options": ["round", "square", "triangle", "flat"],
+    "answer": "round",
+    "hint": "Square = persegi, round = bulat.",
+    "explanation": "Round berarti bulat atau bundar, sesuai bentuk bola sepak.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-06-q7",
+    "skill_id": "eng-C-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan nama pakaian dalam bahasa Inggris dengan artinya!",
+    "audio_text": "Match the clothes: shirt, trousers, skirt, socks.",
+    "options": [
+      "shirt=kemeja",
+      "trousers=celana panjang",
+      "skirt=rok",
+      "socks=kaus kaki"
+    ],
+    "answer": "shirt=kemeja|trousers=celana panjang|skirt=rok|socks=kaus kaki",
+    "hint": "Shirt untuk atasan, trousers untuk celana panjang, skirt untuk rok.",
+    "explanation": "Shirt = kemeja, trousers = celana panjang, skirt = rok, dan socks = kaus kaki.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-06-q8",
+    "skill_id": "eng-C-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "order",
+    "prompt": "Susun kata-kata ini menjadi kalimat deskripsi pakaian yang benar!",
+    "audio_text": "Arrange the sentence: She is wearing a blue dress.",
+    "options": ["a blue dress.", "She", "wearing", "is"],
+    "answer": "She,is,wearing,a blue dress.",
+    "hint": "Subjek (She) + is + wearing + nama pakaian.",
+    "explanation": "Kalimat yang benar adalah \"She is wearing a blue dress.\" (Ia sedang memakai gaun biru.).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-06-q9",
+    "skill_id": "eng-C-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "Urutan kata sifat yang tepat untuk frasa 'tas ransel baru berwarna merah' dalam bahasa Inggris adalah ...",
+    "audio_text": "Dayu has a new red backpack.",
+    "options": [
+      "a new red backpack",
+      "a red new backpack",
+      "a backpack red new",
+      "new a red backpack"
+    ],
+    "answer": "a new red backpack",
+    "hint": "Dalam bahasa Inggris, urutan sifatnya: baru/lama (age) dulu, baru warna (color), lalu bendanya.",
+    "explanation": "Urutan yang tepat adalah kata sandang + usia benda + warna + kata benda: \"a new red backpack\".",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-06-q10",
+    "skill_id": "eng-C-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"My grandfather wears ... to read the newspaper clearly.\" Benda yang dipakai di mata untuk membantu membaca adalah ...",
+    "audio_text": "My grandfather wears glasses to read the newspaper clearly.",
+    "options": ["glasses", "earphones", "mittens", "slippers"],
+    "answer": "glasses",
+    "hint": "Dalam bahasa Indonesia disebut kacamata.",
+    "explanation": "Glasses berarti kacamata, dipakai untuk membantu melihat atau membaca lebih jelas.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-06-q11",
+    "skill_id": "eng-C-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"What does Edo look like?\" Kalimat jawaban yang tepat untuk menanyakan ciri fisik seseorang adalah ...",
+    "audio_text": "What does Edo look like? He is slim and has wavy hair.",
+    "options": [
+      "He is slim and has wavy hair.",
+      "He likes eating fried chicken.",
+      "He lives on Jalan Merpati.",
+      "He goes to school by bus."
+    ],
+    "answer": "He is slim and has wavy hair.",
+    "hint": "\"What does he look like?\" menanyakan penampilan fisik.",
+    "explanation": "Pertanyaan tentang ciri fisik dijawab dengan bentuk tubuh, tinggi, atau jenis rambut, seperti \"He is slim and has wavy hair.\".",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-06-q12",
+    "skill_id": "eng-C-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"This wooden table is very ...; one child cannot lift it alone.\" Kata sifat yang tepat adalah ...",
+    "audio_text": "This wooden table is very heavy; one child cannot lift it alone.",
+    "options": ["heavy", "light", "thin", "narrow"],
+    "answer": "heavy",
+    "hint": "Jika seorang anak tidak kuat mengangkatnya sendiri, berarti meja itu berat.",
+    "explanation": "Heavy berarti berat, lawan kata dari light (ringan).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-06-q13",
+    "skill_id": "eng-C-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "Rani memakai kebaya dan kain batik saat peringatan Hari Kartini. Kalimat deskripsi yang tepat adalah ...",
+    "audio_text": "Rani wears a traditional kebaya and batik skirt on Kartini Day.",
+    "options": [
+      "Rani wears a traditional kebaya and batik skirt.",
+      "Rani wear a traditional kebaya and batik skirt.",
+      "Rani wearing a traditional kebaya and batik skirt.",
+      "Rani is wear a traditional kebaya and batik skirt."
+    ],
+    "answer": "Rani wears a traditional kebaya and batik skirt.",
+    "hint": "Subjek tunggal 'Rani' memerlukan akhiran -s pada kata kerja 'wear'.",
+    "explanation": "Untuk subjek tunggal (Rani), kalimat simple present memakai 'wears' atau 'is wearing'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-06-q14",
+    "skill_id": "eng-C-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"My pencil case is made of soft cloth and has a zipper.\" Bahan pembuat tempat pensil tersebut adalah ...",
+    "audio_text": "My pencil case is made of soft cloth and has a zipper.",
+    "options": ["Kain lembut", "Kayu keras", "Kaca bening", "Batu bata"],
+    "answer": "Kain lembut",
+    "hint": "Soft = lembut, cloth = kain.",
+    "explanation": "\"Made of soft cloth\" artinya terbuat dari kain yang lembut.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-06-q15",
+    "skill_id": "eng-C-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan kata sifat berlawanan untuk mendeskripsikan benda atau penampilan!",
+    "audio_text": "Match the opposite adjectives: tall, thick, clean, smooth.",
+    "options": [
+      "tall=short",
+      "thick=thin",
+      "clean=dirty",
+      "smooth=rough"
+    ],
+    "answer": "tall=short|thick=thin|clean=dirty|smooth=rough",
+    "hint": "Tinggi-pendek, tebal-tipis, bersih-kotor, halus-kasar.",
+    "explanation": "Tall >< short, thick >< thin, clean >< dirty, dan smooth >< rough.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-06-q16",
+    "skill_id": "eng-C-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "order",
+    "prompt": "Susun menjadi kalimat deskripsi tentang ciri rambut temanmu!",
+    "audio_text": "Arrange the sentence: Lina has long straight hair.",
+    "options": ["straight hair.", "Lina", "long", "has"],
+    "answer": "Lina,has,long,straight hair.",
+    "hint": "Mulai dari subjek (Lina) + has + ukuran (long) + bentuk rambut.",
+    "explanation": "Kalimat yang benar adalah \"Lina has long straight hair.\" (Lina memiliki rambut panjang yang lurus.).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-06-q17",
+    "skill_id": "eng-C-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "Budi kehilangan botol minumnya. Ia menulis pengumuman: \"It is a tall green bottle with a white lid and a star sticker.\" Manakah botol milik Budi?",
+    "audio_text": "Lost bottle: It is a tall green bottle with a white lid and a star sticker.",
+    "options": [
+      "Botol hijau tinggi bertutup putih dengan stiker bintang",
+      "Botol biru pendek bertutup hitam dengan stiker bunga",
+      "Botol hijau pendek bertutup hijau tanpa stiker",
+      "Botol putih tinggi bertutup merah dengan gambar bulan"
+    ],
+    "answer": "Botol hijau tinggi bertutup putih dengan stiker bintang",
+    "hint": "Perhatikan empat ciri: tall, green, white lid, dan star sticker.",
+    "explanation": "Tall green bottle = botol hijau tinggi, white lid = tutup putih, star sticker = stiker bintang.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-C-06-q18",
+    "skill_id": "eng-C-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kalimat deskripsi yang paling tepat dan lengkap untuk menggambarkan jaket olahraga milik sekolah!",
+    "audio_text": "Choose the best descriptive sentence: Our school jacket is thick, dark blue, and has a yellow pocket.",
+    "options": [
+      "Our school jacket is thick, dark blue, and has a yellow pocket.",
+      "Our school jacket are thick, blue dark, and have pocket yellow.",
+      "Our school jacket thick, dark blue, and has pocket yellow.",
+      "Our school jacket is thickly, blue dark, and having a yellow pocket."
+    ],
+    "answer": "Our school jacket is thick, dark blue, and has a yellow pocket.",
+    "hint": "Cek kata kerja 'is' untuk subjek tunggal serta urutan sifat sebelum kata benda.",
+    "explanation": "Subjek tunggal memakai 'is' dan 'has', serta frasa benda yang benar adalah 'a yellow pocket'.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-C-06-q19",
+    "skill_id": "eng-C-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan deskripsi benda dengan nama benda yang paling sesuai!",
+    "audio_text": "Match the descriptions with the objects: umbrella, backpack, belt, scarf.",
+    "options": [
+      "Used to keep rain off your head=umbrella",
+      "Carried on your back for school books=backpack",
+      "Worn around the waist of trousers=belt",
+      "Wrapped around the neck in cold weather=scarf"
+    ],
+    "answer": "Used to keep rain off your head=umbrella|Carried on your back for school books=backpack|Worn around the waist of trousers=belt|Wrapped around the neck in cold weather=scarf",
+    "hint": "Cocokkan fungsinya: pelindung hujan, tas punggung, ikat pinggang, syal.",
+    "explanation": "Umbrella = payung, backpack = tas punggung, belt = ikat pinggang, dan scarf = syal.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-C-06-q20",
+    "skill_id": "eng-C-06-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "order",
+    "prompt": "Susun menjadi kalimat deskripsi tentang benda kesayangan di tas sekolahmu!",
+    "audio_text": "Arrange the sentence: My new pencil case is rectangular.",
+    "options": ["pencil case", "My new", "rectangular.", "is"],
+    "answer": "My new,pencil case,is,rectangular.",
+    "hint": "Mulai dari subjek 'My new pencil case', lalu 'is', lalu bentuknya.",
+    "explanation": "Kalimat yang benar adalah \"My new pencil case is rectangular.\" (Tempat pensil baruku berbentuk persegi panjang.).",
+    "difficulty": 3
+  }
+]

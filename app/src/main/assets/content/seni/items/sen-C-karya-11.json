@@ -1,0 +1,20 @@
+{
+  "id": "sen-C-karya-11",
+  "cp_ref": "046/H/KR/2025:sen-C-menciptakan",
+  "title": "Ilustrasi Jembatan, Perahu, dan Sungai Kota",
+  "prompt": "Gambar pemandangan sungai kota yang tenang dengan jembatan lengkung, deretan perahu kayu tambat, pepohonan rindang, dan bangunan di tepian!",
+  "audio_text": "Gambar pemandangan sungai kota yang tenang dengan jembatan lengkung, deretan perahu kayu, pepohonan, dan bangunan di tepi sungai.",
+  "steps": [
+    "Gambar aliran sungai yang melebar dari bagian depan menuju bagian tengah bingkai untuk memberi kesan jarak.",
+    "Tambahkan bentuk jembatan lengkung atau jembatan gantung yang menyeberangi sungai di bagian tengah.",
+    "Gambar beberapa perahu kayu tradisional tertambat di tepi dermaga beserta pantulan bayangannya di air.",
+    "Lengkapi latar belakang dengan deretan bangunan kota, menara jam, serta pepohonan hijau di sepanjang bantaran sungai.",
+    "Warnai air sungai dengan sapuan biru kehijauan dan tambahkan garis pantulan cahaya pada permukaan air."
+  ],
+  "guide_type": "frame",
+  "reflection_prompts": [
+    "Bagaimana kamu mengatur ukuran perahu yang dekat dengan jembatan yang lebih jauh?",
+    "Bagian detail bangunan atau pantulan air mana yang membuat gambarmu tampak hidup?"
+  ],
+  "reflection_tags": ["Komposisi lanskap kuat", "Pantulan air alami", "Struktur jembatan rapi", "Detail kota lengkap"]
+}

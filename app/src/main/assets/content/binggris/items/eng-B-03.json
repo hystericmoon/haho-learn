@@ -1,0 +1,358 @@
+[
+  {
+    "id": "eng-B-03-q1",
+    "skill_id": "eng-B-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "\"My hobby is reading books.\" Arti kalimat tersebut dalam bahasa Indonesia adalah ...",
+    "audio_text": "My hobby is reading books.",
+    "options": [
+      "Hobiku adalah menggambar",
+      "Hobiku adalah membaca buku",
+      "Hobiku adalah berenang",
+      "Hobiku adalah bernyanyi"
+    ],
+    "answer": "Hobiku adalah membaca buku",
+    "hint": "Kata 'reading' berasal dari 'read' yang berarti membaca.",
+    "explanation": "'My hobby is reading books' berarti 'Hobiku adalah membaca buku'.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-03-q2",
+    "skill_id": "eng-B-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Siti senang bersepeda setiap sore. Bahasa Inggris dari 'bersepeda' adalah ...",
+    "audio_text": "Siti likes cycling every afternoon.",
+    "options": [
+      "swimming",
+      "cooking",
+      "cycling",
+      "dancing"
+    ],
+    "answer": "cycling",
+    "hint": "Ingat kata 'bicycle' yang berarti sepeda.",
+    "explanation": "Cycling berarti bersepeda. Swimming = berenang, cooking = memasak, dan dancing = menari.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-03-q3",
+    "skill_id": "eng-B-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan nama hobi berikut dengan artinya!",
+    "audio_text": "Match the hobbies: Drawing, Singing, Swimming.",
+    "options": [
+      "Drawing=Menggambar",
+      "Singing=Bernyanyi",
+      "Swimming=Berenang"
+    ],
+    "answer": "Drawing=Menggambar|Singing=Bernyanyi|Swimming=Berenang",
+    "hint": "Ingat kata dasarnya: draw, sing, dan swim.",
+    "explanation": "Drawing berarti menggambar, singing berarti bernyanyi, dan swimming berarti berenang.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-03-q4",
+    "skill_id": "eng-B-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "\"I like playing football.\" Kalimat ini menyatakan bahwa pembicara ...",
+    "audio_text": "I like playing football.",
+    "options": [
+      "tidak suka sepak bola",
+      "suka bermain sepak bola",
+      "sedang menonton bola",
+      "takut bermain bola"
+    ],
+    "answer": "suka bermain sepak bola",
+    "hint": "Kata 'like' menunjukkan rasa suka terhadap sesuatu.",
+    "explanation": "'I like playing football' berarti 'Aku suka bermain sepak bola'.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-03-q5",
+    "skill_id": "eng-B-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Jika kamu tidak menyukai durian, ungkapan bahasa Inggris yang tepat adalah ...",
+    "audio_text": "I do not like durian.",
+    "options": [
+      "I like durian",
+      "I love durian",
+      "I do not like durian",
+      "I want durian"
+    ],
+    "answer": "I do not like durian",
+    "hint": "Gunakan 'do not like' untuk menyatakan tidak suka.",
+    "explanation": "'I do not like durian' berarti 'Aku tidak suka durian'.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-03-q6",
+    "skill_id": "eng-B-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "order",
+    "prompt": "Susunlah kata-kata berikut menjadi kalimat yang benar!",
+    "audio_text": "Arrange the words: I like painting pictures.",
+    "options": [
+      "pictures",
+      "like",
+      "I",
+      "painting"
+    ],
+    "answer": "I,like,painting,pictures",
+    "hint": "Mulai dari subjek 'I', lalu kata 'like', kemudian kegiatannya.",
+    "explanation": "Urutan kalimat yang tepat adalah 'I like painting pictures' (Aku suka melukis gambar).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-03-q7",
+    "skill_id": "eng-B-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Bima suka memancing bersama ayah di kolam. Bahasa Inggris dari 'memancing' adalah ...",
+    "audio_text": "Bima likes fishing with his father.",
+    "options": [
+      "fishing",
+      "gardening",
+      "painting",
+      "running"
+    ],
+    "answer": "fishing",
+    "hint": "Kata dasarnya adalah 'fish' yang berarti ikan.",
+    "explanation": "Fishing berarti memancing. Gardening = berkebun, painting = melukis, dan running = berlari.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-03-q8",
+    "skill_id": "eng-B-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "\"Do you like dancing?\" Jawaban yang tepat jika kamu suka menari adalah ...",
+    "audio_text": "Do you like dancing? Yes, I do.",
+    "options": [
+      "Yes, I am",
+      "Yes, I do",
+      "No, I do",
+      "Yes, she is"
+    ],
+    "answer": "Yes, I do",
+    "hint": "Pertanyaan yang dimulai dengan 'Do you...' dijawab dengan 'Yes, I do' atau 'No, I do not'.",
+    "explanation": "Untuk pertanyaan 'Do you like dancing?', jawaban setuju yang tepat adalah 'Yes, I do'.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-03-q9",
+    "skill_id": "eng-B-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Lani suka memasak kue cokelat bersama ibu. Kalimat bahasa Inggris yang benar adalah ...",
+    "audio_text": "Lani likes cooking chocolate cake with her mother.",
+    "options": [
+      "Lani like cook chocolate cake",
+      "Lani likes cooking chocolate cake",
+      "Lani liking cooking chocolate cake",
+      "Lani do not likes chocolate cake"
+    ],
+    "answer": "Lani likes cooking chocolate cake",
+    "hint": "Untuk satu orang (Lani/she), gunakan 'likes' diikuti kata kerja berakhiran '-ing'.",
+    "explanation": "Subjek tunggal 'Lani' memakai 'likes' lalu kata kerja '-ing': 'Lani likes cooking chocolate cake'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-03-q10",
+    "skill_id": "eng-B-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan hobi berikut dengan perlengkapan yang cocok!",
+    "audio_text": "Match the hobbies with their tools: Photography, Gardening, Painting.",
+    "options": [
+      "Photography=Kamera",
+      "Gardening=Pot dan tanaman",
+      "Painting=Kuas dan cat"
+    ],
+    "answer": "Photography=Kamera|Gardening=Pot dan tanaman|Painting=Kuas dan cat",
+    "hint": "Garden berarti taman atau kebun, sedangkan paint berarti cat.",
+    "explanation": "Photography memakai kamera, gardening memakai pot dan tanaman, sedangkan painting memakai kuas dan cat.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-03-q11",
+    "skill_id": "eng-B-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "\"What is your hobby, Made?\" Kalimat jawaban yang paling tepat adalah ...",
+    "audio_text": "What is your hobby, Made? My hobby is playing badminton.",
+    "options": [
+      "My name is Made",
+      "I am nine years old",
+      "My hobby is playing badminton",
+      "I live in Denpasar"
+    ],
+    "answer": "My hobby is playing badminton",
+    "hint": "Pertanyaan menanyakan hobi ('hobby'), bukan nama atau umur.",
+    "explanation": "'What is your hobby?' dijawab dengan menyebutkan hobi, yaitu 'My hobby is playing badminton'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-03-q12",
+    "skill_id": "eng-B-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "\"Raka does not like playing chess.\" Kalimat ini berarti Raka ...",
+    "audio_text": "Raka does not like playing chess.",
+    "options": [
+      "sangat gemar bermain catur",
+      "tidak suka bermain catur",
+      "selalu menang bermain catur",
+      "ingin belajar bermain catur"
+    ],
+    "answer": "tidak suka bermain catur",
+    "hint": "Perhatikan kata 'does not like' dan 'chess' (catur).",
+    "explanation": "'Does not like' artinya tidak suka, dan 'playing chess' artinya bermain catur.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-03-q13",
+    "skill_id": "eng-B-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "order",
+    "prompt": "Susunlah kata-kata berikut menjadi pertanyaan yang sopan tentang kesukaan!",
+    "audio_text": "Arrange the words: Do you like playing guitar?",
+    "options": [
+      "guitar?",
+      "Do",
+      "playing",
+      "you like"
+    ],
+    "answer": "Do,you like,playing,guitar?",
+    "hint": "Kalimat tanya dimulai dengan kata 'Do', diikuti 'you like'.",
+    "explanation": "Susunan pertanyaan yang tepat adalah 'Do you like playing guitar?' (Apakah kamu suka bermain gitar?).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-03-q14",
+    "skill_id": "eng-B-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Dengarkan kalimat berikut: \"Edo likes swimming, but he does not like singing.\" Hobi yang disukai Edo adalah ...",
+    "audio_text": "Edo likes swimming, but he does not like singing.",
+    "options": [
+      "bernyanyi",
+      "berenang",
+      "menari",
+      "memasak"
+    ],
+    "answer": "berenang",
+    "hint": "Perhatikan kegiatan yang disebut setelah kata 'likes'.",
+    "explanation": "Edo menyukai 'swimming' (berenang) dan tidak menyukai 'singing' (bernyanyi).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-03-q15",
+    "skill_id": "eng-B-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Pasangan kata yang tepat untuk melengkapi kalimat \"She ... playing the piano.\" adalah ...",
+    "audio_text": "She likes playing the piano.",
+    "options": [
+      "like",
+      "likes",
+      "are like",
+      "do like"
+    ],
+    "answer": "likes",
+    "hint": "Subjek 'She' selalu memakai tambahan huruf '-s' pada kata kerja 'like'.",
+    "explanation": "Untuk subjek 'he', 'she', atau 'it', kata 'like' berubah menjadi 'likes'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-03-q16",
+    "skill_id": "eng-B-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "\"My brother and I love playing basketball together.\" Kata 'love' pada kalimat ini memiliki arti yang dekat dengan ...",
+    "audio_text": "My brother and I love playing basketball together.",
+    "options": [
+      "membenci",
+      "menolak",
+      "sangat menyukai",
+      "melupakan"
+    ],
+    "answer": "sangat menyukai",
+    "hint": "Dalam hobi, kata 'love' menunjukkan rasa suka yang lebih kuat daripada 'like'.",
+    "explanation": "'Love' pada konteks hobi berarti sangat menyukai atau gemar.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-03-q17",
+    "skill_id": "eng-B-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Baca percakapan: \"Nadia: Does Budi like collecting stamps? Tari: No, he ... He likes riding a bike.\" Kata yang tepat untuk mengisi titik-titik adalah ...",
+    "audio_text": "Does Budi like collecting stamps? No, he does not. He likes riding a bike.",
+    "options": [
+      "do not",
+      "does not",
+      "is not",
+      "are not"
+    ],
+    "answer": "does not",
+    "hint": "Lihat kata bantu di awal pertanyaan: 'Does Budi...'",
+    "explanation": "Pertanyaan yang diawali 'Does' dijawab negatif dengan 'No, he does not'.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-B-03-q18",
+    "skill_id": "eng-B-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan kalimat bahasa Inggris dengan artinya yang tepat!",
+    "audio_text": "Match the sentences: I like reading, She does not like cooking, They love dancing.",
+    "options": [
+      "I like reading=Aku suka membaca",
+      "She does not like cooking=Dia tidak suka memasak",
+      "They love dancing=Mereka gemar menari"
+    ],
+    "answer": "I like reading=Aku suka membaca|She does not like cooking=Dia tidak suka memasak|They love dancing=Mereka gemar menari",
+    "hint": "Perhatikan subjek 'I', 'She', dan 'They' serta arti kata kerjanya.",
+    "explanation": "I = aku, She = dia perempuan, dan They = mereka.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-B-03-q19",
+    "skill_id": "eng-B-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "order",
+    "prompt": "Susunlah bagian kalimat berikut menjadi kalimat negatif yang benar!",
+    "audio_text": "Arrange the words: My sister does not like swimming.",
+    "options": [
+      "like swimming.",
+      "does not",
+      "My sister"
+    ],
+    "answer": "My sister,does not,like swimming.",
+    "hint": "Mulai dari subjek 'My sister', diikuti kata sangkal 'does not'.",
+    "explanation": "Kalimat yang benar adalah 'My sister does not like swimming.' (Adik perempuanku tidak suka berenang.).",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-B-03-q20",
+    "skill_id": "eng-B-03-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Simak teks lisan: \"On Sunday morning, Ayu and her parents do gardening together. Ayu waters the flowers, and her father plants a mango tree.\" Aktivitas Ayu di kebun adalah ...",
+    "audio_text": "On Sunday morning, Ayu and her parents do gardening together. Ayu waters the flowers, and her father plants a mango tree.",
+    "options": [
+      "menanam pohon mangga",
+      "menyiram bunga",
+      "memetik buah jeruk",
+      "membersihkan kamar"
+    ],
+    "answer": "menyiram bunga",
+    "hint": "Perhatikan kalimat 'Ayu waters the flowers'.",
+    "explanation": "'Waters the flowers' berarti menyiram bunga, sedangkan ayahnya yang menanam pohon mangga.",
+    "difficulty": 3
+  }
+]

@@ -1,0 +1,358 @@
+[
+  {
+    "id": "eng-B-09-q1",
+    "skill_id": "eng-B-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Kendaraan beroda dua yang dikayuh dengan kaki dalam bahasa Inggris adalah ...",
+    "audio_text": "I go to school by bicycle.",
+    "options": [
+      "car",
+      "bus",
+      "bicycle",
+      "train"
+    ],
+    "answer": "bicycle",
+    "hint": "Kendaraan ini tidak memakai mesin dan memiliki dua roda.",
+    "explanation": "Bicycle berarti sepeda. Car = mobil, bus = bus, train = kereta api.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-09-q2",
+    "skill_id": "eng-B-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "\"My father goes to the office by car.\" Ayah pergi ke kantor naik ...",
+    "audio_text": "My father goes to the office by car.",
+    "options": [
+      "sepeda motor",
+      "mobil",
+      "pesawat",
+      "kapal laut"
+    ],
+    "answer": "mobil",
+    "hint": "'Car' adalah kendaraan roda empat di jalan raya.",
+    "explanation": "'By car' berarti naik mobil.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-09-q3",
+    "skill_id": "eng-B-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan nama kendaraan berikut dengan artinya!",
+    "audio_text": "Match the vehicles: Train, Plane, Ship.",
+    "options": [
+      "Train=Kereta api",
+      "Plane=Pesawat terbang",
+      "Ship=Kapal laut"
+    ],
+    "answer": "Train=Kereta api|Plane=Pesawat terbang|Ship=Kapal laut",
+    "hint": "Train berjalan di rel, plane terbang di udara, dan ship berlayar di laut.",
+    "explanation": "Train = kereta api, Plane = pesawat terbang, dan Ship = kapal laut.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-09-q4",
+    "skill_id": "eng-B-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Jika Siti pergi ke sekolah berjalan kaki, ungkapan yang tepat adalah ...",
+    "audio_text": "Siti goes to school on foot.",
+    "options": [
+      "by foot",
+      "on foot",
+      "in foot",
+      "with foot"
+    ],
+    "answer": "on foot",
+    "hint": "Berjalan kaki memakai kata depan khusus 'on', bukan 'by'.",
+    "explanation": "Dalam bahasa Inggris, berjalan kaki selalu ditulis 'on foot' (bukan 'by foot').",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-09-q5",
+    "skill_id": "eng-B-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Sepeda motor dalam bahasa Inggris disebut ...",
+    "audio_text": "Uncle rides a motorcycle to the market.",
+    "options": [
+      "bicycle",
+      "motorcycle",
+      "truck",
+      "pedicab"
+    ],
+    "answer": "motorcycle",
+    "hint": "Kata ini gabungan dari 'motor' dan 'cycle'.",
+    "explanation": "Motorcycle berarti sepeda motor. Pedicab adalah becak dan truck adalah truk.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-09-q6",
+    "skill_id": "eng-B-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "order",
+    "prompt": "Susunlah kata-kata berikut menjadi kalimat perjalanan yang benar!",
+    "audio_text": "Arrange the words: I go to school by bus.",
+    "options": [
+      "by bus",
+      "go",
+      "I",
+      "to school"
+    ],
+    "answer": "I,go,to school,by bus",
+    "hint": "Mulai dari 'I go', lalu tempat tujuan, kemudian kendaraannya.",
+    "explanation": "Urutan kalimat yang tepat adalah 'I go to school by bus' (Aku pergi ke sekolah naik bus).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-09-q7",
+    "skill_id": "eng-B-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Tempat pemberhentian kereta api disebut stasiun. Bahasa Inggris dari stasiun kereta adalah ...",
+    "audio_text": "The train stops at the railway station.",
+    "options": [
+      "airport",
+      "harbor",
+      "railway station",
+      "bus stop"
+    ],
+    "answer": "railway station",
+    "hint": "'Railway' berkaitan dengan rel kereta api.",
+    "explanation": "Railway station berarti stasiun kereta api. Airport = bandara, harbor = pelabuhan.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-09-q8",
+    "skill_id": "eng-B-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "\"Look! There is a plane in the sky.\" Kendaraan yang dimaksud sedang berada di ...",
+    "audio_text": "Look! There is a plane in the sky.",
+    "options": [
+      "jalan raya",
+      "rel kereta",
+      "udara",
+      "lautan"
+    ],
+    "answer": "udara",
+    "hint": "'Plane' berarti pesawat terbang dan 'sky' berarti langit.",
+    "explanation": "Pesawat terbang ('plane') bergerak di langit atau udara.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-09-q9",
+    "skill_id": "eng-B-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "\"How do you go to Surabaya?\" — \"I go there ... train.\" Kata depan sebelum nama kendaraan adalah ...",
+    "audio_text": "How do you go to Surabaya? I go there by train.",
+    "options": [
+      "on",
+      "in",
+      "by",
+      "at"
+    ],
+    "answer": "by",
+    "hint": "Untuk menyatakan naik kendaraan, gunakan kata depan dua huruf yang diawali 'b'.",
+    "explanation": "Sebelum alat transportasi seperti car, bus, atau train, digunakan 'by' (contoh: 'by train').",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-09-q10",
+    "skill_id": "eng-B-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan alat transportasi berikut dengan tempat pemberhentiannya!",
+    "audio_text": "Match the vehicles with stations: Plane, Ship, Bus.",
+    "options": [
+      "Plane=Airport (Bandara)",
+      "Ship=Harbor (Pelabuhan)",
+      "Bus=Bus terminal (Terminal bus)"
+    ],
+    "answer": "Plane=Airport (Bandara)|Ship=Harbor (Pelabuhan)|Bus=Bus terminal (Terminal bus)",
+    "hint": "Air = udara (airport), harbor = pelabuhan laut.",
+    "explanation": "Pesawat mendarat di airport, kapal berlabuh di harbor, dan bus berhenti di bus terminal.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-09-q11",
+    "skill_id": "eng-B-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Baca kalimat: \"Made goes to Bali by ship, while Ayu goes to Bali by plane.\" Kendaraan yang dipilih Ayu adalah ...",
+    "audio_text": "Made goes to Bali by ship, while Ayu goes to Bali by plane.",
+    "options": [
+      "kapal laut",
+      "kereta api",
+      "pesawat terbang",
+      "bus antarkota"
+    ],
+    "answer": "pesawat terbang",
+    "hint": "Perhatikan kata 'by plane' pada bagian Ayu.",
+    "explanation": "Ayu pergi ke Bali dengan 'plane' (pesawat terbang).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-09-q12",
+    "skill_id": "eng-B-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "\"Does your sister go to school by bicycle?\" Jika adikmu pergi naik sepeda, jawaban yang tepat adalah ...",
+    "audio_text": "Does your sister go to school by bicycle? Yes, she does.",
+    "options": [
+      "Yes, he does",
+      "Yes, she does",
+      "Yes, she is",
+      "No, she does"
+    ],
+    "answer": "Yes, she does",
+    "hint": "'Your sister' adalah perempuan (she), dan pertanyaan memakai 'Does'.",
+    "explanation": "Jawaban setuju untuk 'Does your sister...' adalah 'Yes, she does'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-09-q13",
+    "skill_id": "eng-B-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "order",
+    "prompt": "Susunlah kata-kata berikut menjadi pertanyaan yang tepat!",
+    "audio_text": "Arrange the words: How does Raka go to school?",
+    "options": [
+      "go to school?",
+      "does",
+      "How",
+      "Raka"
+    ],
+    "answer": "How,does,Raka,go to school?",
+    "hint": "Mulai dengan kata tanya 'How', lalu 'does', subjek, dan kata kerja.",
+    "explanation": "Urutan yang benar adalah 'How does Raka go to school?' (Bagaimana Raka pergi ke sekolah?).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-09-q14",
+    "skill_id": "eng-B-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Kendaraan tradisional beroda tiga yang dikayuh pengemudi di Indonesia disebut 'pedicab' atau dalam bahasa Indonesia adalah ...",
+    "audio_text": "Grandma rides a pedicab to the traditional market.",
+    "options": [
+      "delman",
+      "becak",
+      "perahu",
+      "bajaj"
+    ],
+    "answer": "becak",
+    "hint": "Kendaraan roda tiga yang menggunakan tenaga kayuhan kaki pengemudi.",
+    "explanation": "Pedicab adalah istilah bahasa Inggris untuk becak.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-09-q15",
+    "skill_id": "eng-B-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Pilih kalimat yang penulisan tata bahasanya paling tepat!",
+    "audio_text": "Bima goes to the library on foot.",
+    "options": [
+      "Bima go to the library on foot",
+      "Bima goes to the library by foot",
+      "Bima goes to the library on foot",
+      "Bima going to the library on foot"
+    ],
+    "answer": "Bima goes to the library on foot",
+    "hint": "Subjek tunggal 'Bima' memakai 'goes', dan berjalan kaki memakai 'on foot'.",
+    "explanation": "'Bima' (subjek tunggal) memakai 'goes', dan berjalan kaki menggunakan 'on foot'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-09-q16",
+    "skill_id": "eng-B-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "\"A boat is smaller than a ship. Both of them move on water.\" Kalimat ini menjelaskan bahwa perahu dan kapal bergerak di ...",
+    "audio_text": "A boat is smaller than a ship. Both of them move on water.",
+    "options": [
+      "darat",
+      "udara",
+      "air",
+      "bawah tanah"
+    ],
+    "answer": "air",
+    "hint": "Kata 'water' berarti air.",
+    "explanation": "Perahu ('boat') dan kapal ('ship') sama-sama bergerak di atas air ('on water').",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-09-q17",
+    "skill_id": "eng-B-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Simak teks lisan: \"Tari's house is very close to her school, so she walks there every morning. Her friend Nadia lives five kilometers away, so Nadia goes by motorcycle with her father.\" Cara Tari berangkat ke sekolah adalah ...",
+    "audio_text": "Tari's house is very close to her school, so she walks there every morning. Nadia lives five kilometers away, so Nadia goes by motorcycle.",
+    "options": [
+      "by motorcycle",
+      "by bicycle",
+      "on foot",
+      "by school bus"
+    ],
+    "answer": "on foot",
+    "hint": "Rumah Tari dekat dan ia 'walks there' (berjalan kaki ke sana).",
+    "explanation": "Berjalan kaki ('walks') sama artinya dengan 'on foot'.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-B-09-q18",
+    "skill_id": "eng-B-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan jenis transportasi berikut dengan kategorinya!",
+    "audio_text": "Match the transport categories: Land transport, Water transport, Air transport.",
+    "options": [
+      "Land transport=Train and bus",
+      "Water transport=Ship and boat",
+      "Air transport=Plane and helicopter"
+    ],
+    "answer": "Land transport=Train and bus|Water transport=Ship and boat|Air transport=Plane and helicopter",
+    "hint": "Land = darat, water = air, air = udara.",
+    "explanation": "Darat (land): kereta dan bus; air (water): kapal dan perahu; udara (air): pesawat dan helikopter.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-B-09-q19",
+    "skill_id": "eng-B-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "order",
+    "prompt": "Susunlah bagian kalimat berikut menjadi kalimat lengkap yang benar!",
+    "audio_text": "Arrange the words: My uncle goes to Jakarta by train.",
+    "options": [
+      "by train.",
+      "to Jakarta",
+      "My uncle goes"
+    ],
+    "answer": "My uncle goes,to Jakarta,by train.",
+    "hint": "Awali dengan subjek dan kata kerja 'My uncle goes', lalu tujuan dan kendaraan.",
+    "explanation": "Kalimat yang benar adalah 'My uncle goes to Jakarta by train.' (Pamanku pergi ke Jakarta naik kereta api.).",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-B-09-q20",
+    "skill_id": "eng-B-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Simak percakapan: \"Edo: Are we going to the zoo by car, Dad? Father: No, the road is crowded. Let's take the city bus instead. It stops right in front of the zoo gate.\" Kendaraan yang akhirnya mereka pilih ke kebun binatang adalah ...",
+    "audio_text": "Are we going to the zoo by car, Dad? No, the road is crowded. Let's take the city bus instead.",
+    "options": [
+      "mobil pribadi",
+      "sepeda motor",
+      "bus kota",
+      "kereta api"
+    ],
+    "answer": "bus kota",
+    "hint": "Perhatikan ajakan ayah: 'Let's take the city bus instead'.",
+    "explanation": "Karena jalan ramai, ayah mengajak naik bus kota ('city bus') yang berhenti di depan gerbang kebun binatang.",
+    "difficulty": 3
+  }
+]

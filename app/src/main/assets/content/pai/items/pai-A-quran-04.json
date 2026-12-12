@@ -1,0 +1,321 @@
+[
+  {
+    "id": "pai-A-quran-04-q1",
+    "skill_id": "pai-A-quran-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "mcq",
+    "prompt": "Arti nama Surah Al-Falaq adalah ...",
+    "audio_text": "Arti nama Surah Al-Falaq adalah apa? Pilih: Waktu subuh, Waktu malam, Manusia, atau Matahari terbenam.",
+    "options": ["Waktu subuh", "Waktu malam", "Manusia", "Matahari terbenam"],
+    "answer": "Waktu subuh",
+    "hint": "Kata Al-Falaq terdapat pada ayat pertama: Qul a'udzu birabbil falaq.",
+    "explanation": "Al-Falaq berarti waktu subuh atau cahaya pagi yang membelah gelapnya malam.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-quran-04-q2",
+    "skill_id": "pai-A-quran-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "mcq",
+    "prompt": "Jumlah ayat dalam Surah Al-Falaq ada ...",
+    "audio_text": "Jumlah ayat dalam Surah Al-Falaq ada berapa? Pilih: Lima ayat, Tiga ayat, Enam ayat, atau Tujuh ayat.",
+    "options": ["Lima ayat", "Tiga ayat", "Enam ayat", "Tujuh ayat"],
+    "answer": "Lima ayat",
+    "hint": "Jumlahnya lebih sedikit satu ayat daripada Surah An-Nas.",
+    "explanation": "Surah Al-Falaq adalah surah ke-113 dalam Al-Qur'an yang terdiri atas lima ayat.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-quran-04-q3",
+    "skill_id": "pai-A-quran-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "mcq",
+    "prompt": "Dalam Surah Al-Falaq, kita memohon perlindungan dari segala kejahatan makhluk hanya kepada ...",
+    "audio_text": "Dalam Surah Al-Falaq, kita memohon perlindungan dari segala kejahatan makhluk hanya kepada siapa? Pilih: Allah Taala, Bintang di langit, Benda pusaka, atau Orang sakti.",
+    "options": ["Allah Taala", "Bintang di langit", "Benda pusaka", "Orang sakti"],
+    "answer": "Allah Taala",
+    "hint": "Hanya Allah Tuhan penguasa waktu subuh yang mampu melindungi hamba-Nya.",
+    "explanation": "Meminta perlindungan hanya kepada Allah adalah bentuk tauhid yang diajarkan dalam Surah Al-Falaq.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-quran-04-q4",
+    "skill_id": "pai-A-quran-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "mcq",
+    "prompt": "Surah terpendek dalam Al-Qur'an yang hanya terdiri atas tiga ayat adalah Surah ...",
+    "audio_text": "Surah terpendek dalam Al-Qur'an yang hanya terdiri atas tiga ayat adalah Surah apa? Pilih: Al-Kautsar, Al-Falaq, An-Nas, atau Al-Fatihah.",
+    "options": ["Al-Kautsar", "Al-Falaq", "An-Nas", "Al-Fatihah"],
+    "answer": "Al-Kautsar",
+    "hint": "Ayat pertamanya berbunyi Inna a'thainakal kautsar.",
+    "explanation": "Surah Al-Kautsar adalah surah ke-108 yang memiliki tiga ayat dan menjadi surah terpendek.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-quran-04-q5",
+    "skill_id": "pai-A-quran-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "mcq",
+    "prompt": "Arti nama Surah Al-Kautsar adalah ...",
+    "audio_text": "Arti nama Surah Al-Kautsar adalah apa? Pilih: Nikmat yang banyak, Waktu subuh, Pertolongan Allah, atau Gajah yang besar.",
+    "options": ["Nikmat yang banyak", "Waktu subuh", "Pertolongan Allah", "Gajah yang besar"],
+    "answer": "Nikmat yang banyak",
+    "hint": "Al-Kautsar juga nama telaga indah milik Nabi Muhammad saw. di surga.",
+    "explanation": "Al-Kautsar berarti nikmat atau karunia kebaikan yang sangat banyak dari Allah Taala.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-quran-04-q6",
+    "skill_id": "pai-A-quran-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "mcq",
+    "prompt": "Pada ayat kedua Surah Al-Kautsar, Allah memerintahkan Nabi Muhammad saw. dan umatnya untuk mendirikan salat dan ...",
+    "audio_text": "Pada ayat kedua Surah Al-Kautsar, Allah memerintahkan Nabi Muhammad dan umatnya untuk mendirikan salat dan apa? Pilih: Berkurban, Berjalan jauh, Tidur siang, atau Berdagang.",
+    "options": ["Berkurban", "Berjalan jauh", "Tidur siang", "Berdagang"],
+    "answer": "Berkurban",
+    "hint": "Fashalli lirabbika wanhar artinya maka dirikanlah salat karena Tuhanmu dan berkurbanlah.",
+    "explanation": "Ayat kedua Surah Al-Kautsar berisi perintah salat ikhlas karena Allah dan menyembelih hewan kurban.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-quran-04-q7",
+    "skill_id": "pai-A-quran-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "mcq",
+    "prompt": "Bunyi ayat pertama Surah Al-Kautsar adalah ...",
+    "audio_text": "Bunyi ayat pertama Surah Al-Kautsar adalah apa? Pilih: Inna a'thainakal kautsar, Qul a'udzu birabbil falaq, Qul huwallahu ahad, atau Bismillahirrahmanirrahim.",
+    "options": [
+      "Inna a'thainakal kautsar",
+      "Qul a'udzu birabbil falaq",
+      "Qul huwallahu ahad",
+      "Bismillahirrahmanirrahim"
+    ],
+    "answer": "Inna a'thainakal kautsar",
+    "hint": "Artinya: Sungguh, Kami telah memberimu nikmat yang banyak.",
+    "explanation": "Surah Al-Kautsar diawali dengan ayat Inna a'thainakal kautsar.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-quran-04-q8",
+    "skill_id": "pai-A-quran-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "mcq",
+    "prompt": "Saat membaca Surah Al-Falaq, Al-Kautsar, atau surah Al-Qur'an lainnya, kita wajib menjaga kebersihan diri dan membaca dengan ...",
+    "audio_text": "Saat membaca Surah Al-Falaq, Al-Kautsar, atau surah Al-Qur'an lainnya, kita wajib menjaga kebersihan diri dan membaca dengan bagaimana? Pilih: Tartil dan tenang, Terburu-buru, Sambil bercanda, atau Berteriak keras.",
+    "options": [
+      "Tartil dan tenang",
+      "Terburu-buru",
+      "Sambil bercanda",
+      "Berteriak keras"
+    ],
+    "answer": "Tartil dan tenang",
+    "hint": "Tartil berarti membaca Al-Qur'an dengan perlahan dan jelas.",
+    "explanation": "Adab membaca Al-Qur'an adalah membacanya dengan tartil, tenang, dan memperhatikan panjang pendeknya.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-quran-04-q9",
+    "skill_id": "pai-A-quran-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "mcq",
+    "prompt": "Surah Al-Falaq ayat keempat mengajarkan kita berlindung kepada Allah dari kejahatan para ...",
+    "audio_text": "Surah Al-Falaq ayat keempat mengajarkan kita berlindung kepada Allah dari kejahatan para siapa? Pilih: Penyihir yang meniup buhul, Pedagang di pasar, Petani di sawah, atau Pelari di lapangan.",
+    "options": [
+      "Penyihir yang meniup buhul",
+      "Pedagang di pasar",
+      "Petani di sawah",
+      "Pelari di lapangan"
+    ],
+    "answer": "Penyihir yang meniup buhul",
+    "hint": "An-naffatsati fil uqad berarti para penyihir yang meniup pada ikatan tali.",
+    "explanation": "Ayat keempat Surah Al-Falaq menyebut kejahatan tukang sihir yang membahayakan manusia, sehingga kita berlindung kepada Allah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-quran-04-q10",
+    "skill_id": "pai-A-quran-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "mcq",
+    "prompt": "Pada ayat kelima Surah Al-Falaq, sifat buruk yang membuat seseorang tidak senang melihat temannya mendapat nikmat disebut ...",
+    "audio_text": "Pada ayat kelima Surah Al-Falaq, sifat buruk yang membuat seseorang tidak senang melihat temannya mendapat nikmat disebut apa? Pilih: Dengki atau hasad, Amanah, Sabar, atau Dermawan.",
+    "options": ["Dengki atau hasad", "Amanah", "Sabar", "Dermawan"],
+    "answer": "Dengki atau hasad",
+    "hint": "Wa min syarri hasidin idza hasad.",
+    "explanation": "Hasad atau dengki adalah sikap membenci nikmat yang Allah berikan kepada orang lain.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-quran-04-q11",
+    "skill_id": "pai-A-quran-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "mcq",
+    "prompt": "Surah Al-Falaq dan Surah An-Nas dikenal bersama sebagai Al-Mu'awwidzatain yang berarti dua surah untuk ...",
+    "audio_text": "Surah Al-Falaq dan Surah An-Nas dikenal bersama sebagai Al-Mu'awwidzatain yang berarti dua surah untuk apa? Pilih: Memohon perlindungan kepada Allah, Menghitung waktu salat, Mengingat kisah perang, atau Belajar berhitung.",
+    "options": [
+      "Memohon perlindungan kepada Allah",
+      "Menghitung waktu salat",
+      "Mengingat kisah perang",
+      "Belajar berhitung"
+    ],
+    "answer": "Memohon perlindungan kepada Allah",
+    "hint": "Keduanya diawali bacaan Qul a'udzu yang berarti katakanlah aku berlindung.",
+    "explanation": "Al-Mu'awwidzatain berarti dua surah perlindungan yang sangat dianjurkan dibaca setiap hari.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-quran-04-q12",
+    "skill_id": "pai-A-quran-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "mcq",
+    "prompt": "Dalam ayat ketiga Surah Al-Kautsar, siapa yang terputus dari rahmat dan kebaikan?",
+    "audio_text": "Dalam ayat ketiga Surah Al-Kautsar, siapa yang terputus dari rahmat dan kebaikan? Pilih: Orang yang membenci Nabi Muhammad, Orang yang rajin salat, Orang yang suka bersedekah, atau Orang yang bersyukur.",
+    "options": [
+      "Orang yang membenci Nabi Muhammad",
+      "Orang yang rajin salat",
+      "Orang yang suka bersedekah",
+      "Orang yang bersyukur"
+    ],
+    "answer": "Orang yang membenci Nabi Muhammad",
+    "hint": "Inna syani'aka huwal abtar.",
+    "explanation": "Ayat ketiga menegaskan bahwa orang yang membenci Nabi Muhammad saw. itulah yang terputus dari kebaikan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-quran-04-q13",
+    "skill_id": "pai-A-quran-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "match",
+    "prompt": "Pasangkan nama surah dengan arti dan jumlah ayatnya!",
+    "audio_text": "Pasangkan nama surah dengan artinya: Surah Al-Falaq, Surah Al-Kautsar, dan Surah An-Nas.",
+    "options": [
+      "Surah Al-Falaq=Waktu subuh dan lima ayat",
+      "Surah Al-Kautsar=Nikmat yang banyak dan tiga ayat",
+      "Surah An-Nas=Manusia dan enam ayat"
+    ],
+    "answer": "Surah Al-Falaq=Waktu subuh dan lima ayat|Surah Al-Kautsar=Nikmat yang banyak dan tiga ayat|Surah An-Nas=Manusia dan enam ayat",
+    "hint": "Al-Kautsar tiga ayat, Al-Falaq lima ayat, dan An-Nas enam ayat.",
+    "explanation": "Setiap surah pendek memiliki nama yang khas dan jumlah ayat yang berbeda.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-quran-04-q14",
+    "skill_id": "pai-A-quran-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "match",
+    "prompt": "Pasangkan ayat Surah Al-Kautsar dengan artinya!",
+    "audio_text": "Pasangkan ayat Surah Al-Kautsar dengan artinya: Inna a'thainakal kautsar, Fashalli lirabbika wanhar, dan Inna syani'aka huwal abtar.",
+    "options": [
+      "Inna a'thainakal kautsar=Sungguh Kami memberimu nikmat banyak",
+      "Fashalli lirabbika wanhar=Dirikanlah salat dan berkurbanlah",
+      "Inna syani'aka huwal abtar=Pembencimu itulah yang terputus"
+    ],
+    "answer": "Inna a'thainakal kautsar=Sungguh Kami memberimu nikmat banyak|Fashalli lirabbika wanhar=Dirikanlah salat dan berkurbanlah|Inna syani'aka huwal abtar=Pembencimu itulah yang terputus",
+    "hint": "Ingat tiga pesan utama Surah Al-Kautsar: bersyukur atas nikmat, salat, dan berkurban.",
+    "explanation": "Tiga ayat Surah Al-Kautsar mengajarkan syukur atas nikmat Allah melalui salat dan kurban.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-quran-04-q15",
+    "skill_id": "pai-A-quran-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "order",
+    "prompt": "Urutkan seluruh ayat Surah Al-Kautsar dari ayat pertama hingga ketiga!",
+    "audio_text": "Urutkan seluruh ayat Surah Al-Kautsar: Inna syani'aka huwal abtar, Inna a'thainakal kautsar, Fashalli lirabbika wanhar.",
+    "options": [
+      "Inna syani'aka huwal abtar",
+      "Inna a'thainakal kautsar",
+      "Fashalli lirabbika wanhar"
+    ],
+    "answer": "Inna a'thainakal kautsar,Fashalli lirabbika wanhar,Inna syani'aka huwal abtar",
+    "hint": "Mulai dengan ayat yang menyebut kata Al-Kautsar.",
+    "explanation": "Urutan lengkap Surah Al-Kautsar adalah ayat 1 Inna a'thainakal kautsar, ayat 2 Fashalli lirabbika wanhar, ayat 3 Inna syani'aka huwal abtar.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-quran-04-q16",
+    "skill_id": "pai-A-quran-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "order",
+    "prompt": "Urutkan tiga ayat pertama Surah Al-Falaq dengan benar!",
+    "audio_text": "Urutkan tiga ayat pertama Surah Al-Falaq: Min syarri ma khalaq, Qul a'udzu birabbil falaq, Wa min syarri ghasiqin idza waqab.",
+    "options": [
+      "Min syarri ma khalaq",
+      "Qul a'udzu birabbil falaq",
+      "Wa min syarri ghasiqin idza waqab"
+    ],
+    "answer": "Qul a'udzu birabbil falaq,Min syarri ma khalaq,Wa min syarri ghasiqin idza waqab",
+    "hint": "Diawali dengan Qul a'udzu birabbil falaq.",
+    "explanation": "Tiga ayat awal Surah Al-Falaq mengajarkan berlindung kepada Allah dari kejahatan makhluk dan gelapnya malam.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-quran-04-q17",
+    "skill_id": "pai-A-quran-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "mcq",
+    "prompt": "Ketika malam terasa gelap dan kamu mulai merasa takut di rumah, sikap yang sesuai dengan Surah Al-Falaq adalah ...",
+    "audio_text": "Ketika malam terasa gelap dan kamu mulai merasa takut di rumah, sikap yang sesuai dengan Surah Al-Falaq adalah apa? Pilih: Berdoa dan membaca Al-Falaq kepada Allah, Memercayai benda jimat, Berteriak marah, atau Tidak mau tidur selamanya.",
+    "options": [
+      "Berdoa dan membaca Al-Falaq kepada Allah",
+      "Memercayai benda jimat",
+      "Berteriak marah",
+      "Tidak mau tidur selamanya"
+    ],
+    "answer": "Berdoa dan membaca Al-Falaq kepada Allah",
+    "hint": "Allah melindungi hamba-Nya yang memohon pertolongan kepada-Nya.",
+    "explanation": "Mengamalkan Surah Al-Falaq berarti memohon penjagaan hanya kepada Allah saat takut di waktu malam.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-A-quran-04-q18",
+    "skill_id": "pai-A-quran-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "mcq",
+    "prompt": "Cara meneladani pesan Surah Al-Kautsar sebagai anak muslim di sekolah dan di rumah adalah ...",
+    "audio_text": "Cara meneladani pesan Surah Al-Kautsar sebagai anak muslim di sekolah dan di rumah adalah apa? Pilih: Bersyukur dan rajin mendirikan salat karena Allah, Sombong saat mendapat nilai bagus, Malas salat saat bermain, atau Iri kepada teman.",
+    "options": [
+      "Bersyukur dan rajin mendirikan salat karena Allah",
+      "Sombong saat mendapat nilai bagus",
+      "Malas salat saat bermain",
+      "Iri kepada teman"
+    ],
+    "answer": "Bersyukur dan rajin mendirikan salat karena Allah",
+    "hint": "Syukur atas nikmat Allah dibuktikan dengan ikhlas beribadah.",
+    "explanation": "Surah Al-Kautsar mengingatkan kita untuk selalu bersyukur atas nikmat Allah dengan menjaga salat dan berbagi kebaikan.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-A-quran-04-q19",
+    "skill_id": "pai-A-quran-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "match",
+    "prompt": "Pasangkan isi Surah Al-Falaq dengan sikap perlindungan yang tepat!",
+    "audio_text": "Pasangkan isi Surah Al-Falaq dengan sikap perlindungan yang tepat: Takut gelapnya malam, Menjauhi sihir dan perdukunan, dan Menghindari sifat dengki.",
+    "options": [
+      "Takut gelapnya malam=Membaca Al-Falaq dan berdoa kepada Allah",
+      "Menjauhi sihir dan perdukunan=Yakin hanya Allah yang berkuasa",
+      "Menghindari sifat dengki=Turut senang saat teman berprestasi"
+    ],
+    "answer": "Takut gelapnya malam=Membaca Al-Falaq dan berdoa kepada Allah|Menjauhi sihir dan perdukunan=Yakin hanya Allah yang berkuasa|Menghindari sifat dengki=Turut senang saat teman berprestasi",
+    "hint": "Tauhid menjaga kita dari ketakutan, syirik sihir, dan rasa iri.",
+    "explanation": "Kandungan Surah Al-Falaq membentengi diri kita dengan doa kepada Allah dan hati yang bersih dari dengki.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-A-quran-04-q20",
+    "skill_id": "pai-A-quran-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-quran",
+    "type": "order",
+    "prompt": "Urutkan tiga surah perlindungan (Al-Mu'awwidzat) sesuai susunan dalam mushaf Al-Qur'an!",
+    "audio_text": "Urutkan tiga surah perlindungan sesuai susunan dalam mushaf Al-Qur'an: Surah An-Nas, Surah Al-Ikhlas, Surah Al-Falaq.",
+    "options": [
+      "Surah An-Nas",
+      "Surah Al-Ikhlas",
+      "Surah Al-Falaq"
+    ],
+    "answer": "Surah Al-Ikhlas,Surah Al-Falaq,Surah An-Nas",
+    "hint": "Dimulai dari surah ke-112, lalu ke-113, dan diakhiri surah ke-114.",
+    "explanation": "Urutan surah dalam Al-Qur'an adalah Surah Al-Ikhlas (112), Surah Al-Falaq (113), dan Surah An-Nas (114).",
+    "difficulty": 3
+  }
+]

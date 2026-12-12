@@ -24,6 +24,76 @@
             }
           ],
           "items_file": "items/eng-B-01.json"
+        },
+        {
+          "id": "eng-B-03",
+          "title": "Hobbies, Likes & Dislikes (Hobi & Kesukaan)",
+          "kelas": 3,
+          "order": 2,
+          "skills": [
+            {
+              "id": "eng-B-03-s1",
+              "desc": "Menyebutkan hobi serta ungkapan suka dan tidak suka dalam bahasa Inggris",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-B-03.json"
+        },
+        {
+          "id": "eng-B-04",
+          "title": "Days of the Week & School Subjects (Hari & Pelajaran)",
+          "kelas": 3,
+          "order": 3,
+          "skills": [
+            {
+              "id": "eng-B-04-s1",
+              "desc": "Mengenal nama hari dalam seminggu dan mata pelajaran sekolah dalam bahasa Inggris",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-B-04.json"
+        },
+        {
+          "id": "eng-B-05",
+          "title": "Meals & Drinks: Breakfast, Lunch & Dinner",
+          "kelas": 3,
+          "order": 4,
+          "skills": [
+            {
+              "id": "eng-B-05-s1",
+              "desc": "Mengenal waktu makan dan nama makanan serta minuman sehari-hari dalam bahasa Inggris",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-B-05.json"
+        },
+        {
+          "id": "eng-B-08",
+          "title": "Numbers 50-100 & Shopping Prices (Angka & Harga)",
+          "kelas": 4,
+          "order": 8,
+          "skills": [
+            {
+              "id": "eng-B-08-s1",
+              "desc": "Menyebutkan angka 50 sampai 100 dan menanyakan harga barang dalam bahasa Inggris",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-B-08.json"
+        },
+        {
+          "id": "eng-B-09",
+          "title": "Transportation & Going to Places (Kendaraan)",
+          "kelas": 4,
+          "order": 9,
+          "skills": [
+            {
+              "id": "eng-B-09-s1",
+              "desc": "Mengenal nama alat transportasi dan cara pergi ke suatu tempat dalam bahasa Inggris",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-B-09.json"
         }
       ]
     },
@@ -45,6 +115,76 @@
             }
           ],
           "items_file": "items/eng-B-02.json"
+        },
+        {
+          "id": "eng-B-06",
+          "title": "Rooms at School & Prepositions (in, on, under)",
+          "kelas": 3,
+          "order": 5,
+          "skills": [
+            {
+              "id": "eng-B-06-s1",
+              "desc": "Mengenal ruangan di sekolah serta kata depan letak in, on, dan under dalam bahasa Inggris",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-B-06.json"
+        },
+        {
+          "id": "eng-B-07",
+          "title": "Present Continuous: What Are You Doing?",
+          "kelas": 3,
+          "order": 6,
+          "skills": [
+            {
+              "id": "eng-B-07-s1",
+              "desc": "Memahami kalimat tentang kegiatan yang sedang berlangsung menggunakan bentuk -ing",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-B-07.json"
+        },
+        {
+          "id": "eng-B-10",
+          "title": "Telling Time: Half Past & Quarter (Waktu & Jadwal)",
+          "kelas": 4,
+          "order": 10,
+          "skills": [
+            {
+              "id": "eng-B-10-s1",
+              "desc": "Membaca waktu dengan half past, quarter past, dan quarter to serta memahami jadwal kegiatan",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-B-10.json"
+        },
+        {
+          "id": "eng-B-11",
+          "title": "Always, Usually, Sometimes & Daily Routines",
+          "kelas": 4,
+          "order": 11,
+          "skills": [
+            {
+              "id": "eng-B-11-s1",
+              "desc": "Memahami kata keterangan frekuensi always, usually, sometimes, dan never dalam rutinitas harian",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-B-11.json"
+        },
+        {
+          "id": "eng-B-12",
+          "title": "Can & Cannot: Abilities & Polite Requests",
+          "kelas": 4,
+          "order": 12,
+          "skills": [
+            {
+              "id": "eng-B-12-s1",
+              "desc": "Memahami ungkapan kemampuan (can/cannot) dan permintaan sopan dalam teks pendek",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-B-12.json"
         }
       ]
     }

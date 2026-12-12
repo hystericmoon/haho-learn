@@ -1,0 +1,344 @@
+[
+  {
+    "id": "pan-A-bhinneka-02-q1",
+    "skill_id": "pan-A-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "mcq",
+    "prompt": "Semboyan Bhinneka Tunggal Ika mengingatkan kita bahwa meskipun berbeda-beda, kita tetap ...",
+    "audio_text": "Semboyan Bhinneka Tunggal Ika mengingatkan kita bahwa meskipun berbeda-beda, kita tetap bagaimana? Pilih: Satu jua dan bersatu, Harus memilih satu hobi saja, Tidak boleh berteman beda suku, atau Selalu bersaing agar menang sendiri.",
+    "options": [
+      "Satu jua dan bersatu",
+      "Harus memilih satu hobi saja",
+      "Tidak boleh berteman beda suku",
+      "Selalu bersaing agar menang sendiri"
+    ],
+    "answer": "Satu jua dan bersatu",
+    "hint": "Perbedaan membuat persahabatan kita semakin kaya.",
+    "explanation": "Bhinneka Tunggal Ika berarti berbeda-beda tetapi tetap satu jua.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-bhinneka-02-q2",
+    "skill_id": "pan-A-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "mcq",
+    "prompt": "Fajar gemar bermain bulu tangkis, sedangkan Tari gemar membaca komik sejarah. Sikap saling menghargai mereka terlihat saat ...",
+    "audio_text": "Fajar gemar bermain bulu tangkis, sedangkan Tari gemar membaca komik sejarah. Sikap saling menghargai mereka terlihat saat apa? Pilih: Fajar memuji cerita Tari dan Tari menyemangati Fajar berlatih, Fajar menyobek buku milik Tari, Tari menertawakan raket Fajar, atau Mereka tidak mau duduk berdekatan.",
+    "options": [
+      "Fajar memuji cerita Tari dan Tari menyemangati Fajar berlatih",
+      "Fajar menyobek buku milik Tari",
+      "Tari menertawakan raket Fajar",
+      "Mereka tidak mau duduk berdekatan"
+    ],
+    "answer": "Fajar memuji cerita Tari dan Tari menyemangati Fajar berlatih",
+    "hint": "Menghargai hobi teman berarti mendukung kegemaran baiknya.",
+    "explanation": "Saling mendukung hobi teman membuat persahabatan di kelas tetap hangat dan akrab.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-bhinneka-02-q3",
+    "skill_id": "pan-A-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "mcq",
+    "prompt": "Di Indonesia ada banyak bahasa daerah, seperti bahasa Sunda, Jawa, dan Minang. Agar teman dari semua daerah saling mengerti, kita berbicara memakai ...",
+    "audio_text": "Di Indonesia ada banyak bahasa daerah, seperti bahasa Sunda, Jawa, dan Minang. Agar teman dari semua daerah saling mengerti, kita berbicara memakai apa? Pilih: Bahasa Indonesia, Bahasa satu kampung saja, Bahasa yang dibuat sendiri, atau Tidak usah berbicara sama sekali.",
+    "options": [
+      "Bahasa Indonesia",
+      "Bahasa satu kampung saja",
+      "Bahasa yang dibuat sendiri",
+      "Tidak usah berbicara sama sekali"
+    ],
+    "answer": "Bahasa Indonesia",
+    "hint": "Bahasa ini adalah bahasa persatuan bangsa Indonesia.",
+    "explanation": "Bahasa Indonesia mempersatukan anak-anak dari berbagai daerah agar saling memahami.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-bhinneka-02-q4",
+    "skill_id": "pan-A-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "mcq",
+    "prompt": "Made beragama Hindu dan beribadah di pura, sedangkan Hasan beragama Islam dan beribadah di ...",
+    "audio_text": "Made beragama Hindu dan beribadah di pura, sedangkan Hasan beragama Islam dan beribadah di mana? Pilih: Masjid, Gereja, Wihara, atau Kelenteng.",
+    "options": ["Masjid", "Gereja", "Wihara", "Kelenteng"],
+    "answer": "Masjid",
+    "hint": "Tempat salat berjamaah umat Islam adalah masjid.",
+    "explanation": "Umat Islam beribadah di masjid, sedangkan umat Hindu beribadah di pura.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-bhinneka-02-q5",
+    "skill_id": "pan-A-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "mcq",
+    "prompt": "Umat Kristen dan Katolik melaksanakan ibadah bersama di ...",
+    "audio_text": "Umat Kristen dan Katolik melaksanakan ibadah bersama di mana? Pilih: Gereja, Pura, Wihara, atau Masjid.",
+    "options": ["Gereja", "Pura", "Wihara", "Masjid"],
+    "answer": "Gereja",
+    "hint": "Tempat ibadah umat Kristen dan Katolik disebut gereja.",
+    "explanation": "Gereja adalah tempat ibadah bagi umat agama Kristen dan Katolik.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-bhinneka-02-q6",
+    "skill_id": "pan-A-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "mcq",
+    "prompt": "Saat teman sedang berdoa menurut agamanya sebelum makan bekal di kelas, sikap kita sebaiknya ...",
+    "audio_text": "Saat teman sedang berdoa menurut agamanya sebelum makan bekal di kelas, sikap kita sebaiknya bagaimana? Pilih: Tenang dan tidak mengganggu, Menepuk mejanya dengan keras, Menertawakan cara doanya, atau Mengajak berbicara saat ia berdoa.",
+    "options": [
+      "Tenang dan tidak mengganggu",
+      "Menepuk mejanya dengan keras",
+      "Menertawakan cara doanya",
+      "Mengajak berbicara saat ia berdoa"
+    ],
+    "answer": "Tenang dan tidak mengganggu",
+    "hint": "Memberi ketenangan saat orang lain berdoa adalah tanda saling menghormati.",
+    "explanation": "Bersikap tenang saat teman berdoa menunjukkan toleransi antarumat beragama.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-bhinneka-02-q7",
+    "skill_id": "pan-A-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "mcq",
+    "prompt": "Tempat ibadah umat agama Buddha adalah ...",
+    "audio_text": "Tempat ibadah umat agama Buddha adalah apa? Pilih: Wihara, Pura, Masjid, atau Gereja.",
+    "options": ["Wihara", "Pura", "Masjid", "Gereja"],
+    "answer": "Wihara",
+    "hint": "Umat Buddha beribadah di wihara, sedangkan umat Khonghucu di kelenteng.",
+    "explanation": "Wihara merupakan tempat ibadah bagi umat beragama Buddha.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-bhinneka-02-q8",
+    "skill_id": "pan-A-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "mcq",
+    "prompt": "Ada murid pindahan di kelas yang logat bahasanya terdengar berbeda dari teman-teman lain. Sikap yang baik adalah ...",
+    "audio_text": "Ada murid pindahan di kelas yang logat bahasanya terdengar berbeda dari teman-teman lain. Sikap yang baik adalah apa? Pilih: Menyapa dengan ramah dan mengajaknya bermain, Menirukan logatnya untuk bahan tertawaan, Menjauhinya saat jam istirahat, atau Melarangnya ikut kerja kelompok.",
+    "options": [
+      "Menyapa dengan ramah dan mengajaknya bermain",
+      "Menirukan logatnya untuk bahan tertawaan",
+      "Menjauhinya saat jam istirahat",
+      "Melarangnya ikut kerja kelompok"
+    ],
+    "answer": "Menyapa dengan ramah dan mengajaknya bermain",
+    "hint": "Setiap daerah di Indonesia memiliki logat bicara yang khas dan baik untuk dihormati.",
+    "explanation": "Menyambut teman baru dengan ramah tanpa mengejek logatnya mencerminkan persatuan dan kebaikan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-bhinneka-02-q9",
+    "skill_id": "pan-A-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "mcq",
+    "prompt": "Umat agama Khonghucu beribadah di kelenteng. Salah satu hari besar agama Khonghucu adalah ...",
+    "audio_text": "Umat agama Khonghucu beribadah di kelenteng. Salah satu hari besar agama Khonghucu adalah apa? Pilih: Tahun Baru Imlek, Hari Raya Nyepi, Hari Natal, atau Hari Waisak.",
+    "options": [
+      "Tahun Baru Imlek",
+      "Hari Raya Nyepi",
+      "Hari Natal",
+      "Hari Waisak"
+    ],
+    "answer": "Tahun Baru Imlek",
+    "hint": "Nyepi untuk Hindu, Natal untuk Kristen dan Katolik, Waisak untuk Buddha.",
+    "explanation": "Tahun Baru Imlek merupakan hari besar keagamaan yang dirayakan umat Khonghucu.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-bhinneka-02-q10",
+    "skill_id": "pan-A-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "mcq",
+    "prompt": "Saat bekerja kelompok membuat hiasan kelas, Lani suka menggambar dan Bima pandai menggunting kertas. Cara terbaik membagi tugas adalah ...",
+    "audio_text": "Saat bekerja kelompok membuat hiasan kelas, Lani suka menggambar dan Bima pandai menggunting kertas. Cara terbaik membagi tugas adalah apa? Pilih: Lani menggambar pola dan Bima menggunting kertas dengan rapi, Lani disuruh menyapu saja di luar kelas, Bima mengerjakan semua tugas sendirian, atau Mereka bertengkar memperebutkan gunting.",
+    "options": [
+      "Lani menggambar pola dan Bima menggunting kertas dengan rapi",
+      "Lani disuruh menyapu saja di luar kelas",
+      "Bima mengerjakan semua tugas sendirian",
+      "Mereka bertengkar memperebutkan gunting"
+    ],
+    "answer": "Lani menggambar pola dan Bima menggunting kertas dengan rapi",
+    "hint": "Perbedaan bakat dan hobi justru membuat kerja kelompok semakin bagus.",
+    "explanation": "Menggabungkan kemampuan masing-masing teman membuat pekerjaan selesai lebih rapi dan menyenangkan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-bhinneka-02-q11",
+    "skill_id": "pan-A-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "mcq",
+    "prompt": "Di sekolah ada teman yang sedang berpuasa sesuai ajaran agamanya. Sikap teman lain saat istirahat adalah ...",
+    "audio_text": "Di sekolah ada teman yang sedang berpuasa sesuai ajaran agamanya. Sikap teman lain saat istirahat adalah apa? Pilih: Menghormati dengan tidak menggoda atau mengejeknya, Menawarkan makanan di depan wajahnya untuk menggoda, Menyuruhnya berhenti berpuasa, atau Mengajak bermain lari sampai ia kelelahan.",
+    "options": [
+      "Menghormati dengan tidak menggoda atau mengejeknya",
+      "Menawarkan makanan di depan wajahnya untuk menggoda",
+      "Menyuruhnya berhenti berpuasa",
+      "Mengajak bermain lari sampai ia kelelahan"
+    ],
+    "answer": "Menghormati dengan tidak menggoda atau mengejeknya",
+    "hint": "Toleransi berarti menghormati ibadah yang sedang dijalankan teman.",
+    "explanation": "Tidak menggoda teman yang berpuasa adalah contoh nyata saling menghargai perbedaan agama.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-bhinneka-02-q12",
+    "skill_id": "pan-A-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "mcq",
+    "prompt": "Mengapa belajar arti beberapa kata sapaan dari bahasa daerah teman itu bermanfaat?",
+    "audio_text": "Mengapa belajar arti beberapa kata sapaan dari bahasa daerah teman itu bermanfaat? Pilih: Agar kita makin akrab dan mengenal kekayaan budaya Indonesia, Agar kita lupa bahasa Indonesia, Supaya bisa mengejek teman lain, atau Supaya tidak perlu belajar di kelas.",
+    "options": [
+      "Agar kita makin akrab dan mengenal kekayaan budaya Indonesia",
+      "Agar kita lupa bahasa Indonesia",
+      "Supaya bisa mengejek teman lain",
+      "Supaya tidak perlu belajar di kelas"
+    ],
+    "answer": "Agar kita makin akrab dan mengenal kekayaan budaya Indonesia",
+    "hint": "Mengetahui sapaan ramah seperti 'kumaha damang' atau 'piye kabare' membuat teman senang.",
+    "explanation": "Mengenal kata sapaan daerah lain mempererat persahabatan dan menumbuhkan cinta budaya Nusantara.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-bhinneka-02-q13",
+    "skill_id": "pan-A-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "match",
+    "prompt": "Pasangkan agama di Indonesia dengan tempat ibadahnya!",
+    "audio_text": "Pasangkan agama di Indonesia dengan tempat ibadahnya: Islam, Hindu, Buddha, dan Khonghucu.",
+    "options": [
+      "Islam=Masjid",
+      "Hindu=Pura",
+      "Buddha=Wihara",
+      "Khonghucu=Kelenteng"
+    ],
+    "answer": "Islam=Masjid|Hindu=Pura|Buddha=Wihara|Khonghucu=Kelenteng",
+    "hint": "Cocokkan nama agama dengan nama tempat ibadah yang tepat.",
+    "explanation": "Umat Islam beribadah di masjid, Hindu di pura, Buddha di wihara, dan Khonghucu di kelenteng.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-bhinneka-02-q14",
+    "skill_id": "pan-A-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "match",
+    "prompt": "Pasangkan agama di Indonesia dengan salah satu hari besarnya!",
+    "audio_text": "Pasangkan agama di Indonesia dengan salah satu hari besarnya: Islam, Kristen dan Katolik, Hindu, dan Buddha.",
+    "options": [
+      "Islam=Idulfitri",
+      "Kristen dan Katolik=Hari Natal",
+      "Hindu=Hari Raya Nyepi",
+      "Buddha=Hari Raya Waisak"
+    ],
+    "answer": "Islam=Idulfitri|Kristen dan Katolik=Hari Natal|Hindu=Hari Raya Nyepi|Buddha=Hari Raya Waisak",
+    "hint": "Ingat hari raya yang dirayakan masing-masing umat beragama di Indonesia.",
+    "explanation": "Idulfitri dirayakan umat Islam, Natal umat Kristen dan Katolik, Nyepi umat Hindu, dan Waisak umat Buddha.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-bhinneka-02-q15",
+    "skill_id": "pan-A-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "order",
+    "prompt": "Urutkan cara sopan saat ingin tahu tentang kebiasaan daerah teman!",
+    "audio_text": "Urutkan cara sopan saat ingin tahu tentang kebiasaan daerah teman: Mengucapkan terima kasih setelah dijelaskan, Mendengarkan cerita teman dengan ramah, Bertanya dengan kalimat yang santun.",
+    "options": [
+      "Mengucapkan terima kasih setelah dijelaskan",
+      "Mendengarkan cerita teman dengan ramah",
+      "Bertanya dengan kalimat yang santun"
+    ],
+    "answer": "Bertanya dengan kalimat yang santun,Mendengarkan cerita teman dengan ramah,Mengucapkan terima kasih setelah dijelaskan",
+    "hint": "Bertanya sopan dahulu, lalu dengarkan baik-baik, lalu ucapkan terima kasih.",
+    "explanation": "Bertanya santun, mendengarkan dengan ramah, dan berterima kasih menunjukkan sikap menghargai teman.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-bhinneka-02-q16",
+    "skill_id": "pan-A-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "order",
+    "prompt": "Urutkan langkah menyepakati permainan saat teman-teman memiliki hobi yang berbeda!",
+    "audio_text": "Urutkan langkah menyepakati permainan saat teman-teman memiliki hobi yang berbeda: Bermain bersama dengan gembira, Menanyakan permainan yang disukai semua teman, Memilih permainan secara bergantian dan adil.",
+    "options": [
+      "Bermain bersama dengan gembira",
+      "Menanyakan permainan yang disukai semua teman",
+      "Memilih permainan secara bergantian dan adil"
+    ],
+    "answer": "Menanyakan permainan yang disukai semua teman,Memilih permainan secara bergantian dan adil,Bermain bersama dengan gembira",
+    "hint": "Tanyakan dahulu keinginan teman, pilih secara adil dan bergantian, lalu main bersama.",
+    "explanation": "Menampung keinginan teman dan bermain bergantian membuat semua anak merasa dihargai.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-bhinneka-02-q17",
+    "skill_id": "pan-A-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "mcq",
+    "prompt": "Saat kelompok tari sekolah berlatih, Putu mengusulkan gerak dari Bali dan Siti mengusulkan musik dari Jawa. Jika kedua ide dipadukan dengan rukun, maka kelompok menunjukkan ...",
+    "audio_text": "Saat kelompok tari sekolah berlatih, Putu mengusulkan gerak dari Bali dan Siti mengusulkan musik dari Jawa. Jika kedua ide dipadukan dengan rukun, maka kelompok menunjukkan apa? Pilih: Kerja sama yang menghargai keberagaman budaya, Pertengkaran karena berbeda daerah, Penolakan terhadap budaya teman, atau Sikap memilih-milih teman.",
+    "options": [
+      "Kerja sama yang menghargai keberagaman budaya",
+      "Pertengkaran karena berbeda daerah",
+      "Penolakan terhadap budaya teman",
+      "Sikap memilih-milih teman"
+    ],
+    "answer": "Kerja sama yang menghargai keberagaman budaya",
+    "hint": "Perpaduan gerak dan musik daerah menunjukkan Bhinneka Tunggal Ika dalam berkarya.",
+    "explanation": "Memadukan ide budaya yang berbeda dengan rukun menghasilkan karya indah dan memperkuat persatuan.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-A-bhinneka-02-q18",
+    "skill_id": "pan-A-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "mcq",
+    "prompt": "Mengapa di kelas yang muridnya berasal dari berbagai agama dan suku, setiap anak tetap memiliki hak dan kewajiban yang sama?",
+    "audio_text": "Mengapa di kelas yang muridnya berasal dari berbagai agama dan suku, setiap anak tetap memiliki hak dan kewajiban yang sama? Pilih: Karena semua warga negara setara dan dilindungi aturan sekolah, Karena hanya ketua kelas yang boleh berpendapat, Karena perbedaan membuat teman harus dipisah, atau Karena aturan hanya berlaku untuk murid tertentu.",
+    "options": [
+      "Karena semua warga negara setara dan dilindungi aturan sekolah",
+      "Karena hanya ketua kelas yang boleh berpendapat",
+      "Karena perbedaan membuat teman harus dipisah",
+      "Karena aturan hanya berlaku untuk murid tertentu"
+    ],
+    "answer": "Karena semua warga negara setara dan dilindungi aturan sekolah",
+    "hint": "Ingat bahwa semua anak memiliki kedudukan yang sama di sekolah.",
+    "explanation": "Setiap anak setara dan berhak mendapat perlakuan adil tanpa membedakan suku, bahasa, atau agama.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-A-bhinneka-02-q19",
+    "skill_id": "pan-A-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "match",
+    "prompt": "Pasangkan perbedaan teman di sekolah dengan sikap menghargai yang tepat!",
+    "audio_text": "Pasangkan perbedaan teman di sekolah dengan sikap menghargai yang tepat: Teman berbicara dengan bahasa daerah kepada ibunya, Teman meminta izin pergi beribadah pada hari raya, dan Teman memiliki hobi menggambar yang berbeda dari kita.",
+    "options": [
+      "Teman berbicara bahasa daerah=Menghormati tanpa menertawakan",
+      "Teman merayakan hari besar agama=Mengucapkan selamat dengan tulus",
+      "Teman gemar menggambar=Memberi pujian dan tidak memaksa hobi sama"
+    ],
+    "answer": "Teman berbicara bahasa daerah=Menghormati tanpa menertawakan|Teman merayakan hari besar agama=Mengucapkan selamat dengan tulus|Teman gemar menggambar=Memberi pujian dan tidak memaksa hobi sama",
+    "hint": "Pilih sikap santun yang membuat teman merasa diterima.",
+    "explanation": "Menghargai bahasa, ibadah, dan hobi teman adalah wujud nyata hidup rukun dalam keberagaman.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-A-bhinneka-02-q20",
+    "skill_id": "pan-A-bhinneka-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-bhinneka",
+    "type": "order",
+    "prompt": "Urutkan sikap yang tepat ketika melihat teman diejek karena perbedaan logat atau hobinya!",
+    "audio_text": "Urutkan sikap yang tepat ketika melihat teman diejek karena perbedaan logat atau hobinya: Melapor kepada guru jika ejekan terus berlanjut, Menenangkan teman yang bersedih, Mengingatkan teman yang mengejek dengan kata yang baik, Mengajak semuanya kembali bermain bersama.",
+    "options": [
+      "Melapor kepada guru jika ejekan terus berlanjut",
+      "Menenangkan teman yang bersedih",
+      "Mengingatkan teman yang mengejek dengan kata yang baik",
+      "Mengajak semuanya kembali bermain bersama"
+    ],
+    "answer": "Menenangkan teman yang bersedih,Mengingatkan teman yang mengejek dengan kata yang baik,Mengajak semuanya kembali bermain bersama,Melapor kepada guru jika ejekan terus berlanjut",
+    "hint": "Dampingi teman dulu, tegur dengan sopan, ajak berdamai, dan minta bantuan guru jika masih berulang.",
+    "explanation": "Kita membela teman dengan cara santun, mendamaikan suasana, dan melapor ke guru bila perlu.",
+    "difficulty": 3
+  }
+]

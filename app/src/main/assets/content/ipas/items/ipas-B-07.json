@@ -1,0 +1,361 @@
+[
+  {
+    "id": "ipas-B-07-q1",
+    "skill_id": "ipas-B-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Sumber energi terbesar bagi kehidupan di Bumi yang memberi panas dan cahaya adalah ...",
+    "audio_text": "Sumber energi terbesar bagi kehidupan di Bumi yang memberi panas dan cahaya adalah apa?",
+    "options": [
+      "Matahari",
+      "Bulan",
+      "Baterai jam",
+      "Lilin kecil"
+    ],
+    "answer": "Matahari",
+    "hint": "Benda langit ini bersinar terang pada siang hari.",
+    "explanation": "Matahari merupakan sumber energi panas dan cahaya terbesar yang membantu tumbuhan berfotosintesis dan menghangatkan Bumi.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-07-q2",
+    "skill_id": "ipas-B-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Manusia memperoleh energi untuk berjalan, belajar, dan bermain setiap hari dari ...",
+    "audio_text": "Manusia memperoleh energi untuk berjalan, belajar, dan bermain setiap hari dari apa?",
+    "options": [
+      "Makanan dan minuman bergizi",
+      "Aliran listrik di dinding rumah",
+      "Angin kencang di halaman",
+      "Batu baterai di dalam senter"
+    ],
+    "answer": "Makanan dan minuman bergizi",
+    "hint": "Energi kimia ini kita konsumsi saat sarapan, makan siang, dan makan malam.",
+    "explanation": "Makanan mengandung energi kimia yang diolah tubuh menjadi tenaga untuk bergerak dan berpikir.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-07-q3",
+    "skill_id": "ipas-B-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Ibu menjemur pakaian basah di halaman pada siang hari dengan memanfaatkan energi ...",
+    "audio_text": "Ibu menjemur pakaian basah di halaman pada siang hari dengan memanfaatkan energi apa?",
+    "options": [
+      "Panas matahari",
+      "Bunyi petir",
+      "Listrik rumah",
+      "Cahaya bulan"
+    ],
+    "answer": "Panas matahari",
+    "hint": "Energi hangat ini membuat air pada kain cepat menguap.",
+    "explanation": "Energi panas dari sinar matahari mempercepat penguapan air sehingga pakaian basah menjadi kering.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-07-q4",
+    "skill_id": "ipas-B-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Bentuk energi utama yang dihasilkan ketika adik memetik senar gitar adalah energi ...",
+    "audio_text": "Bentuk energi utama yang dihasilkan ketika adik memetik senar gitar adalah energi apa?",
+    "options": [
+      "Bunyi",
+      "Panas",
+      "Kimia",
+      "Cahaya"
+    ],
+    "answer": "Bunyi",
+    "hint": "Getaran senar menghasilkan suara yang terdengar oleh telinga.",
+    "explanation": "Benda yang bergetar seperti senar gitar menghasilkan energi bunyi.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-07-q5",
+    "skill_id": "ipas-B-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Bentuk energi yang membuat baling-baling kipas angin berputar saat dicolokkan ke stopkontak adalah energi ...",
+    "audio_text": "Bentuk energi yang membuat baling-baling kipas angin berputar saat dicolokkan ke stopkontak adalah energi apa?",
+    "options": [
+      "Listrik menjadi gerak",
+      "Panas menjadi cahaya",
+      "Bunyi menjadi panas",
+      "Cahaya menjadi kimia"
+    ],
+    "answer": "Listrik menjadi gerak",
+    "hint": "Kipas membutuhkan aliran listrik agar baling-balingnya berputar.",
+    "explanation": "Kipas angin menggunakan energi listrik dan mengubahnya menjadi energi gerak putar untuk mengembuskan udara.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-07-q6",
+    "skill_id": "ipas-B-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Tindakan sederhana menghemat energi listrik di rumah adalah ...",
+    "audio_text": "Tindakan sederhana menghemat energi listrik di rumah adalah yang mana?",
+    "options": [
+      "Mematikan lampu kamar saat keluar pada siang hari",
+      "Menyalakan televisi meskipun tidak ada yang menonton",
+      "Membiarkan keran air mengalir terus-menerus",
+      "Membuka pintu kulkas terlalu lama"
+    ],
+    "answer": "Mematikan lampu kamar saat keluar pada siang hari",
+    "hint": "Gunakan alat listrik hanya ketika memang sedang dibutuhkan.",
+    "explanation": "Mematikan lampu dan peralatan elektronik yang tidak terpakai membantu menghemat energi listrik setiap hari.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-07-q7",
+    "skill_id": "ipas-B-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan peralatan listrik dengan bentuk energi utama yang dihasilkannya!",
+    "audio_text": "Pasangkan peralatan listrik dengan bentuk energi utama yang dihasilkannya.",
+    "options": [
+      "Lampu belajar=Energi cahaya",
+      "Setrika pakaian=Energi panas",
+      "Kipas angin=Energi gerak",
+      "Pengeras suara=Energi bunyi"
+    ],
+    "answer": "Lampu belajar=Energi cahaya|Setrika pakaian=Energi panas|Kipas angin=Energi gerak|Pengeras suara=Energi bunyi",
+    "hint": "Perhatikan kegunaan masing-masing alat saat dinyalakan.",
+    "explanation": "Lampu menghasilkan cahaya, setrika menghasilkan panas, kipas menghasilkan gerak, dan pengeras suara menghasilkan bunyi.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-07-q8",
+    "skill_id": "ipas-B-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan kebiasaan hemat energi sebelum tidur di malam hari!",
+    "audio_text": "Urutkan kebiasaan hemat energi sebelum tidur di malam hari.",
+    "options": [
+      "Matikan lampu utama kamar yang sudah tidak dipakai",
+      "Tutup keran air setelah menyikat gigi",
+      "Matikan televisi di ruang keluarga setelah selesai menonton"
+    ],
+    "answer": "Matikan televisi di ruang keluarga setelah selesai menonton,Tutup keran air setelah menyikat gigi,Matikan lampu utama kamar yang sudah tidak dipakai",
+    "hint": "Dimulai dari ruang keluarga, ke kamar mandi, lalu bersiap tidur di kamar.",
+    "explanation": "Mematikan televisi, menutup keran, dan memadamkan lampu kamar sebelum tidur menghemat listrik dan air bersih.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-07-q9",
+    "skill_id": "ipas-B-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Batu baterai pada jam dinding dan senter menyimpan energi dalam bentuk energi ...",
+    "audio_text": "Batu baterai pada jam dinding dan senter menyimpan energi dalam bentuk energi apa?",
+    "options": [
+      "Kimia",
+      "Angin",
+      "Bunyi",
+      "Air"
+    ],
+    "answer": "Kimia",
+    "hint": "Di dalam baterai terdapat bahan kimia yang menghasilkan arus listrik saat terhubung.",
+    "explanation": "Baterai menyimpan energi kimia yang berubah menjadi energi listrik ketika dipasang pada senter atau jam dinding.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-07-q10",
+    "skill_id": "ipas-B-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Alat yang dipasang di atap rumah untuk mengubah energi cahaya matahari langsung menjadi energi listrik adalah ...",
+    "audio_text": "Alat yang dipasang di atap rumah untuk mengubah energi cahaya matahari langsung menjadi energi listrik adalah apa?",
+    "options": [
+      "Panel surya",
+      "Kincir kayu",
+      "Kompor gas",
+      "Termometer"
+    ],
+    "answer": "Panel surya",
+    "hint": "Kata surya berarti matahari.",
+    "explanation": "Panel surya menangkap sinar matahari dan mengubahnya menjadi tenaga listrik yang ramah lingkungan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-07-q11",
+    "skill_id": "ipas-B-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Kelompok sumber energi terbarukan yang tidak cepat habis jika digunakan secara bijak adalah ...",
+    "audio_text": "Kelompok sumber energi terbarukan yang tidak cepat habis jika digunakan secara bijak adalah yang mana?",
+    "options": [
+      "Matahari, angin, dan aliran air",
+      "Bensin, solar, dan batu bara",
+      "Minyak tanah dan gas alam",
+      "Plastik bekas dan batu bara"
+    ],
+    "answer": "Matahari, angin, dan aliran air",
+    "hint": "Pilih sumber energi alami yang terus tersedia oleh alam setiap hari.",
+    "explanation": "Energi matahari, angin, dan air termasuk energi terbarukan, sedangkan bahan bakar fosil seperti bensin dan batu bara terbatas jumlahnya.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-07-q12",
+    "skill_id": "ipas-B-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Sepeda motor dapat melaju di jalan karena mesinnya mengubah energi kimia dari bensin menjadi energi ...",
+    "audio_text": "Sepeda motor dapat melaju di jalan karena mesinnya mengubah energi kimia dari bensin menjadi energi apa?",
+    "options": [
+      "Gerak",
+      "Cahaya bulan",
+      "Air laut",
+      "Gravitasi"
+    ],
+    "answer": "Gerak",
+    "hint": "Pembakaran bensin mendorong mesin sehingga roda berputar.",
+    "explanation": "Bensin menyimpan energi kimia yang dibakar mesin untuk menghasilkan energi gerak pada roda kendaraan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-07-q13",
+    "skill_id": "ipas-B-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Di daerah perbukitan yang berangin kencang, masyarakat dapat memutar turbin pembangkit listrik dengan memanfaatkan energi ...",
+    "audio_text": "Di daerah perbukitan yang berangin kencang, masyarakat dapat memutar turbin pembangkit listrik dengan memanfaatkan energi apa?",
+    "options": [
+      "Gerak angin",
+      "Panas lilin",
+      "Bunyi petir",
+      "Kimia gula"
+    ],
+    "answer": "Gerak angin",
+    "hint": "Udara yang bergerak kencang mampu mendorong bilah kincir raksasa.",
+    "explanation": "Energi gerak dari hembusan angin memutar baling-baling turbin angin sehingga generator menghasilkan listrik.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-07-q14",
+    "skill_id": "ipas-B-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Ketika berjalan atau bersepeda untuk jarak dekat ke sekolah, kita sebenarnya sedang menghemat sumber energi berupa ...",
+    "audio_text": "Ketika berjalan atau bersepeda untuk jarak dekat ke sekolah, kita sebenarnya sedang menghemat sumber energi berupa apa?",
+    "options": [
+      "Bahan bakar minyak",
+      "Cahaya matahari pagi",
+      "Udara bersih",
+      "Energi angin"
+    ],
+    "answer": "Bahan bakar minyak",
+    "hint": "Mengurangi penggunaan kendaraan bermotor menghemat bensin.",
+    "explanation": "Bersepeda atau berjalan kaki mengurangi pemakaian bahan bakar minyak sekaligus menjaga tubuh sehat dan udara bersih.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-07-q15",
+    "skill_id": "ipas-B-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan sumber energi dengan contoh pemanfaatannya di kehidupan sehari-hari!",
+    "audio_text": "Pasangkan sumber energi dengan contoh pemanfaatannya di kehidupan sehari-hari.",
+    "options": [
+      "Matahari=Mengeringkan ikan asin dan padi",
+      "Aliran air=Memutar turbin pembangkit listrik",
+      "Angin=Menggerakkan perahu layar nelayan",
+      "Gas elpiji=Menyalakan api kompor untuk memasak"
+    ],
+    "answer": "Matahari=Mengeringkan ikan asin dan padi|Aliran air=Memutar turbin pembangkit listrik|Angin=Menggerakkan perahu layar nelayan|Gas elpiji=Menyalakan api kompor untuk memasak",
+    "hint": "Cocokkan sumber energi alam dan bahan bakar dengan kegiatan yang memakainya.",
+    "explanation": "Matahari mengeringkan panen, air memutar turbin, angin mendorong perahu layar, dan gas elpiji menghasilkan panas kompor.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-07-q16",
+    "skill_id": "ipas-B-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan proses perubahan energi pada pembangkit listrik tenaga air sederhana!",
+    "audio_text": "Urutkan proses perubahan energi pada pembangkit listrik tenaga air sederhana.",
+    "options": [
+      "Turbin berputar memutar generator",
+      "Aliran air terjun menumbuk bilah turbin",
+      "Listrik disalurkan melalui kabel ke rumah warga",
+      "Generator menghasilkan arus listrik"
+    ],
+    "answer": "Aliran air terjun menumbuk bilah turbin,Turbin berputar memutar generator,Generator menghasilkan arus listrik,Listrik disalurkan melalui kabel ke rumah warga",
+    "hint": "Mulailah dari tenaga air mengalir hingga listrik sampai di rumah.",
+    "explanation": "Air mengalir memutar turbin, turbin menggerakkan generator penghasil listrik, lalu listrik dialirkan ke rumah-rumah.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-07-q17",
+    "skill_id": "ipas-B-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Pada pukul 10.00 ruang kelas tampak terang karena sinar matahari masuk lewat jendela, tetapi semua lampu masih menyala. Tindakan hemat energi yang paling bijak adalah ...",
+    "audio_text": "Pada pukul sepuluh lewat nol menit ruang kelas tampak terang karena sinar matahari masuk lewat jendela, tetapi semua lampu masih menyala. Tindakan hemat energi yang paling bijak adalah apa?",
+    "options": [
+      "Mematikan lampu kelas dan membuka tirai jendela secukupnya",
+      "Menutup semua tirai jendela agar lampu dipakai terus",
+      "Menambah jumlah lampu di sudut ruang kelas",
+      "Mematikan lampu hanya setelah pulang pukul 13.00"
+    ],
+    "answer": "Mematikan lampu kelas dan membuka tirai jendela secukupnya",
+    "hint": "Manfaatkan cahaya alami matahari pada siang hari.",
+    "explanation": "Saat cahaya matahari sudah cukup menerangi kelas, kita dapat mematikan lampu agar pemakaian listrik berkurang.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-B-07-q18",
+    "skill_id": "ipas-B-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Mengapa penggunaan energi terbarukan seperti tenaga surya dan angin perlu terus dikembangkan menggantikan batu bara?",
+    "audio_text": "Mengapa penggunaan energi terbarukan seperti tenaga surya dan angin perlu terus dikembangkan menggantikan batu bara?",
+    "options": [
+      "Karena jumlahnya tidak habis dan tidak mencemari udara dengan asap tebal",
+      "Karena batu bara hanya bisa ditemukan di dasar laut dalam",
+      "Karena tenaga surya hanya dapat digunakan pada malam hari",
+      "Karena angin membuat harga makanan pokok menjadi mahal"
+    ],
+    "answer": "Karena jumlahnya tidak habis dan tidak mencemari udara dengan asap tebal",
+    "hint": "Bandingkan ketersediaan dan dampak lingkungan kedua sumber energi tersebut.",
+    "explanation": "Energi surya dan angin selalu tersedia serta jauh lebih bersih dibandingkan pembakaran batu bara yang menghasilkan polusi udara.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-B-07-q19",
+    "skill_id": "ipas-B-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan alat di rumah dengan perubahan energi yang terjadi saat digunakan!",
+    "audio_text": "Pasangkan alat di rumah dengan perubahan energi yang terjadi saat digunakan.",
+    "options": [
+      "Penanak nasi listrik=Listrik menjadi panas",
+      "Blender buah=Listrik menjadi gerak",
+      "Senter baterai=Kimia menjadi cahaya",
+      "Televisi=Listrik menjadi cahaya dan bunyi"
+    ],
+    "answer": "Penanak nasi listrik=Listrik menjadi panas|Blender buah=Listrik menjadi gerak|Senter baterai=Kimia menjadi cahaya|Televisi=Listrik menjadi cahaya dan bunyi",
+    "hint": "Perhatikan sumber energinya (listrik atau baterai) dan hasil akhirnya.",
+    "explanation": "Alat listrik dan baterai mengubah energi masukan menjadi bentuk energi lain sesuai kegunaan alat tersebut.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-B-07-q20",
+    "skill_id": "ipas-B-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan proses kerja sistem panel surya hingga mampu menyalakan lampu rumah pada malam hari!",
+    "audio_text": "Urutkan proses kerja sistem panel surya hingga mampu menyalakan lampu rumah pada malam hari.",
+    "options": [
+      "Energi listrik disimpan ke dalam baterai penyimpan",
+      "Lampu menyala pada malam hari memakai daya baterai",
+      "Cahaya matahari menyinari permukaan panel surya",
+      "Panel surya mengubah cahaya matahari menjadi listrik"
+    ],
+    "answer": "Cahaya matahari menyinari permukaan panel surya,Panel surya mengubah cahaya matahari menjadi listrik,Energi listrik disimpan ke dalam baterai penyimpan,Lampu menyala pada malam hari memakai daya baterai",
+    "hint": "Siang hari cahaya ditangkap dan disimpan dahulu sebelum dipakai pada malam hari.",
+    "explanation": "Panel surya menangkap sinar matahari pada siang hari, menghasilkan listrik yang disimpan di baterai, lalu digunakan menyalakan lampu malam hari.",
+    "difficulty": 3
+  }
+]

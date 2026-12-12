@@ -108,6 +108,76 @@
             }
           ],
           "items_file": "items/sen-A-karya-02.json"
+        },
+        {
+          "id": "sen-A-karya-08",
+          "title": "Pemandangan Gunung, Awan, dan Sawah",
+          "kelas": 2,
+          "order": 8,
+          "skills": [
+            {
+              "id": "sen-A-karya-08-s1",
+              "desc": "Menggambar pemandangan gunung, awan lembut, dan petak sawah dengan susunan latar depan dan latar belakang",
+              "activity_type": "create"
+            }
+          ],
+          "items_file": "items/sen-A-karya-08.json"
+        },
+        {
+          "id": "sen-A-karya-09",
+          "title": "Kolase Daun Kering dan Bunga Taman",
+          "kelas": 2,
+          "order": 9,
+          "skills": [
+            {
+              "id": "sen-A-karya-09-s1",
+              "desc": "Merancang dan menyusun bentuk kolase daun kering serta bunga taman yang beragam bentuk dan warna",
+              "activity_type": "create"
+            }
+          ],
+          "items_file": "items/sen-A-karya-09.json"
+        },
+        {
+          "id": "sen-A-karya-10",
+          "title": "Stempel Pola Geometris Warna Primer dan Sekunder",
+          "kelas": 2,
+          "order": 10,
+          "skills": [
+            {
+              "id": "sen-A-karya-10-s1",
+              "desc": "Menyusun pola berulang bangun datar seperti cap stempel memakai warna primer dan warna sekunder",
+              "activity_type": "create"
+            }
+          ],
+          "items_file": "items/sen-A-karya-10.json"
+        },
+        {
+          "id": "sen-A-karya-11",
+          "title": "Vas Bunga Keramik dan Motif Garis Simetris",
+          "kelas": 2,
+          "order": 11,
+          "skills": [
+            {
+              "id": "sen-A-karya-11-s1",
+              "desc": "Menggambar vas bunga keramik seimbang kiri dan kanan serta menghiasnya dengan motif garis simetris",
+              "activity_type": "create"
+            }
+          ],
+          "items_file": "items/sen-A-karya-11.json"
+        },
+        {
+          "id": "sen-A-karya-12",
+          "title": "Lampion Kertas dan Hiasan Bintang Langit",
+          "kelas": 2,
+          "order": 12,
+          "skills": [
+            {
+              "id": "sen-A-karya-12-s1",
+              "desc": "Merancang gambar lampion kertas bercahaya, rumbai, bulan sabit, dan hiasan bintang di langit malam",
+              "activity_type": "create"
+            }
+          ],
+          "items_file": "items/sen-A-karya-12.json"
         }
       ]
     }

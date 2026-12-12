@@ -38,6 +38,146 @@
             }
           ],
           "items_file": "items/sen-C-karya-02.json"
+        },
+        {
+          "id": "sen-C-karya-03",
+          "title": "Prinsip Ritme pada Pola Ubin Geometris",
+          "kelas": 5,
+          "order": 2,
+          "skills": [
+            {
+              "id": "sen-C-karya-03-s1",
+              "desc": "Menerapkan prinsip ritme pengulangan bentuk dan warna pada desain pola ubin geometris",
+              "activity_type": "create"
+            }
+          ],
+          "items_file": "items/sen-C-karya-03.json"
+        },
+        {
+          "id": "sen-C-karya-04",
+          "title": "Gradasi Warna Senja di Pantai dan Mercusuar",
+          "kelas": 5,
+          "order": 3,
+          "skills": [
+            {
+              "id": "sen-C-karya-04-s1",
+              "desc": "Memadukan gradasi warna hangat dan gelap pada ilustrasi pemandangan senja pantai dan mercusuar",
+              "activity_type": "create"
+            }
+          ],
+          "items_file": "items/sen-C-karya-04.json"
+        },
+        {
+          "id": "sen-C-karya-05",
+          "title": "Desain Sampul Buku Cerita Nusantara",
+          "kelas": 5,
+          "order": 4,
+          "skills": [
+            {
+              "id": "sen-C-karya-05-s1",
+              "desc": "Merancang tata letak judul, ilustrasi alam atau bangunan, dan ornamen bingkai pada sampul buku",
+              "activity_type": "create"
+            }
+          ],
+          "items_file": "items/sen-C-karya-05.json"
+        },
+        {
+          "id": "sen-C-karya-06",
+          "title": "Ragam Hias Songket Simetris Emas dan Merah",
+          "kelas": 5,
+          "order": 5,
+          "skills": [
+            {
+              "id": "sen-C-karya-06-s1",
+              "desc": "Menyusun ragam hias simetris motif pucuk rebung dan bunga bintang terinspirasi kain songket",
+              "activity_type": "create"
+            }
+          ],
+          "items_file": "items/sen-C-karya-06.json"
+        },
+        {
+          "id": "sen-C-karya-07",
+          "title": "Poster Kampanye Pilah Sampah dan Daur Ulang",
+          "kelas": 5,
+          "order": 6,
+          "skills": [
+            {
+              "id": "sen-C-karya-07-s1",
+              "desc": "Merancang poster ajakan memilah sampah dan daur ulang dengan pesan singkat serta simbol yang jelas",
+              "activity_type": "create"
+            }
+          ],
+          "items_file": "items/sen-C-karya-07.json"
+        },
+        {
+          "id": "sen-C-karya-08",
+          "title": "Perspektif Satu Titik Hilang: Lorong Perpustakaan",
+          "kelas": 6,
+          "order": 8,
+          "skills": [
+            {
+              "id": "sen-C-karya-08-s1",
+              "desc": "Menggambar ruang interior lorong perpustakaan menggunakan prinsip perspektif satu titik hilang",
+              "activity_type": "create"
+            }
+          ],
+          "items_file": "items/sen-C-karya-08.json"
+        },
+        {
+          "id": "sen-C-karya-09",
+          "title": "Desain Kemasan Kue Tradisional Ramah Lingkungan",
+          "kelas": 6,
+          "order": 9,
+          "skills": [
+            {
+              "id": "sen-C-karya-09-s1",
+              "desc": "Merancang pola jaring-jaring dan tampilan visual kemasan kue tradisional ramah lingkungan",
+              "activity_type": "create"
+            }
+          ],
+          "items_file": "items/sen-C-karya-09.json"
+        },
+        {
+          "id": "sen-C-karya-10",
+          "title": "Pola Mandala Flora dan Geometri Seimbang",
+          "kelas": 6,
+          "order": 10,
+          "skills": [
+            {
+              "id": "sen-C-karya-10-s1",
+              "desc": "Menciptakan komposisi pola mandala simetris radial dengan unsur flora dan bentuk geometris",
+              "activity_type": "create"
+            }
+          ],
+          "items_file": "items/sen-C-karya-10.json"
+        },
+        {
+          "id": "sen-C-karya-11",
+          "title": "Ilustrasi Jembatan, Perahu, dan Sungai Kota",
+          "kelas": 6,
+          "order": 11,
+          "skills": [
+            {
+              "id": "sen-C-karya-11-s1",
+              "desc": "Menggambar komposisi lanskap sungai kota dengan jembatan lengkung, perahu kayu, dan bangunan tepi sungai",
+              "activity_type": "create"
+            }
+          ],
+          "items_file": "items/sen-C-karya-11.json"
+        },
+        {
+          "id": "sen-C-karya-12",
+          "title": "Poster Pameran Karya Kelas dan Tipografi Kreatif",
+          "kelas": 6,
+          "order": 12,
+          "skills": [
+            {
+              "id": "sen-C-karya-12-s1",
+              "desc": "Merancang poster informasi pameran seni kelas dengan eksplorasi tipografi kreatif dan tata letak bebas",
+              "activity_type": "create"
+            }
+          ],
+          "items_file": "items/sen-C-karya-12.json"
         }
       ]
     }

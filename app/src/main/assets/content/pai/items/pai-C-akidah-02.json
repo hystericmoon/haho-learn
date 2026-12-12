@@ -1,0 +1,339 @@
+[
+  {
+    "id": "pai-C-akidah-02-q1",
+    "skill_id": "pai-C-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Iman kepada hari akhir termasuk rukun iman yang ke-...",
+    "audio_text": "Iman kepada hari akhir termasuk rukun iman yang ke berapa?",
+    "options": ["Lima", "Tiga", "Empat", "Enam"],
+    "answer": "Lima",
+    "hint": "Urutannya setelah iman kepada rasul Allah.",
+    "explanation": "Rukun iman kelima adalah beriman kepada hari akhir atau hari kiamat.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akidah-02-q2",
+    "skill_id": "pai-C-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Peristiwa hancurnya sebagian alam seperti meninggalnya seseorang, banjir bandang, atau gempa bumi disebut kiamat ...",
+    "audio_text": "Peristiwa hancurnya sebagian alam seperti meninggalnya seseorang atau bencana alam disebut kiamat apa?",
+    "options": ["Sugra", "Kubra", "Azim", "Akbar"],
+    "answer": "Sugra",
+    "hint": "Sugra artinya kecil.",
+    "explanation": "Kiamat sugra adalah kiamat kecil, misalnya kematian makhluk hidup atau kerusakan di sebagian wilayah bumi.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akidah-02-q3",
+    "skill_id": "pai-C-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Hancurnya seluruh alam semesta beserta isinya secara serentak atas kehendak Allah disebut kiamat ...",
+    "audio_text": "Hancurnya seluruh alam semesta beserta isinya secara serentak atas kehendak Allah disebut kiamat apa?",
+    "options": ["Kubra", "Sugra", "Kecil", "Sebagian"],
+    "answer": "Kubra",
+    "hint": "Kubra artinya besar.",
+    "explanation": "Kiamat kubra adalah kiamat besar ketika seluruh alam semesta berakhir dan kehidupan akhirat dimulai.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akidah-02-q4",
+    "skill_id": "pai-C-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Malaikat Allah yang bertugas meniup sangkakala sebagai tanda dimulainya kiamat dan kebangkitan adalah ...",
+    "audio_text": "Malaikat Allah yang bertugas meniup sangkakala sebagai tanda dimulainya kiamat dan kebangkitan adalah siapa?",
+    "options": ["Israfil", "Jibril", "Mikail", "Izrail"],
+    "answer": "Israfil",
+    "hint": "Malaikat ini sudah bersiap menunggu perintah Allah.",
+    "explanation": "Malaikat Israfil bertugas meniup sangkakala pada hari kiamat dan saat manusia dibangkitkan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akidah-02-q5",
+    "skill_id": "pai-C-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Hari dikumpulkannya seluruh manusia di padang yang luas setelah dibangkitkan disebut ...",
+    "audio_text": "Hari dikumpulkannya seluruh manusia di padang yang luas setelah dibangkitkan disebut apa?",
+    "options": [
+      "Yaumul Mahsyar",
+      "Yaumul Qiyamah",
+      "Yaumul Jumat",
+      "Yaumul Milad"
+    ],
+    "answer": "Yaumul Mahsyar",
+    "hint": "Tempat berkumpulnya manusia disebut Padang Mahsyar.",
+    "explanation": "Yaumul Mahsyar adalah hari berkumpulnya seluruh manusia di Padang Mahsyar untuk menanti hisab.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akidah-02-q6",
+    "skill_id": "pai-C-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Hari ditimbangnya amal kebaikan dan amal keburukan manusia dengan sangat adil disebut ...",
+    "audio_text": "Hari ditimbangnya amal kebaikan dan amal keburukan manusia dengan sangat adil disebut apa?",
+    "options": [
+      "Yaumul Mizan",
+      "Yaumul Ba'ats",
+      "Yaumul Fasl",
+      "Yaumut Taghabun"
+    ],
+    "answer": "Yaumul Mizan",
+    "hint": "Mizan berarti timbangan.",
+    "explanation": "Yaumul Mizan adalah hari penimbangan seluruh amal manusia tanpa ada yang dizalimi sedikit pun.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akidah-02-q7",
+    "skill_id": "pai-C-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Siapakah yang mengetahui secara pasti kapan waktu terjadinya hari kiamat?",
+    "audio_text": "Siapakah yang mengetahui secara pasti kapan waktu terjadinya hari kiamat?",
+    "options": [
+      "Hanya Allah semata",
+      "Para nabi dan rasul saja",
+      "Para ilmuwan dan ahli bintang",
+      "Malaikat Jibril dan Mikail"
+    ],
+    "answer": "Hanya Allah semata",
+    "hint": "Pengetahuan tentang waktu kiamat adalah perkara gaib milik Allah.",
+    "explanation": "Tidak ada satu pun malaikat maupun nabi yang mengetahui kapan kiamat terjadi; hanya Allah yang mengetahuinya.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akidah-02-q8",
+    "skill_id": "pai-C-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Bekal terbaik yang harus kita siapkan untuk menghadapi hari akhir adalah ...",
+    "audio_text": "Bekal terbaik yang harus kita siapkan untuk menghadapi hari akhir adalah apa?",
+    "options": [
+      "Iman yang benar dan amal saleh",
+      "Harta benda yang ditimbun di lemari",
+      "Koleksi mainan yang paling mahal",
+      "Pujian dari teman-teman di sekolah"
+    ],
+    "answer": "Iman yang benar dan amal saleh",
+    "hint": "Harta yang kita bawa bukanlah uang, melainkan ketakwaan.",
+    "explanation": "Bekal menuju akhirat adalah ketakwaan, iman yang lurus, ibadah yang ikhlas, dan amal kebaikan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akidah-02-q9",
+    "skill_id": "pai-C-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Jika seseorang mengaku bisa meramalkan tanggal pasti terjadinya kiamat, sikap seorang muslim adalah ...",
+    "audio_text": "Jika seseorang mengaku bisa meramalkan tanggal pasti terjadinya kiamat, sikap seorang muslim adalah bagaimana?",
+    "options": [
+      "Tidak memercayainya karena waktu kiamat hanya Allah yang tahu",
+      "Menyebarkan ramalan itu ke seluruh grup kelas",
+      "Berhenti belajar dan menunggu tanggal tersebut",
+      "Membeli jimat agar terhindar dari kiamat"
+    ],
+    "answer": "Tidak memercayainya karena waktu kiamat hanya Allah yang tahu",
+    "hint": "Al-Qur'an dan hadis menjelaskan bahwa ilmu tentang waktu kiamat hanya milik Allah.",
+    "explanation": "Ramalan tanggal kiamat tidak dibenarkan dalam Islam karena kepastian waktunya adalah rahasia Allah semata.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akidah-02-q10",
+    "skill_id": "pai-C-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Amal yang pahalanya terus mengalir meskipun seorang muslim telah meninggal dunia disebut ...",
+    "audio_text": "Amal yang pahalanya terus mengalir meskipun seorang muslim telah meninggal dunia disebut apa?",
+    "options": [
+      "Amal jariah",
+      "Amal sementara",
+      "Amal tersembunyi",
+      "Amal duniawi"
+    ],
+    "answer": "Amal jariah",
+    "hint": "Contohnya sedekah jariah, ilmu yang bermanfaat, dan anak saleh yang mendoakan orang tuanya.",
+    "explanation": "Nabi saw. menjelaskan bahwa sedekah jariah, ilmu bermanfaat, dan doa anak saleh terus mengalirkan pahala.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akidah-02-q11",
+    "skill_id": "pai-C-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Manakah contoh sikap siswa yang mencerminkan keimanan kepada Yaumul Hisab (hari perhitungan amal)?",
+    "audio_text": "Manakah contoh sikap siswa yang mencerminkan keimanan kepada Yaumul Hisab atau hari perhitungan amal?",
+    "options": [
+      "Berani berkata jujur dan tidak menyontek meski tidak diawasi guru",
+      "Hanya rajin berbuat baik ketika ada kamera atau penilaian",
+      "Menunda salat karena menganggap masih berusia anak-anak",
+      "Mengambil barang milik teman saat kelas sedang sepi"
+    ],
+    "answer": "Berani berkata jujur dan tidak menyontek meski tidak diawasi guru",
+    "hint": "Semua perbuatan kita dicatat dan akan dipertanggungjawabkan di hadapan Allah.",
+    "explanation": "Iman kepada hari hisab menumbuhkan sifat jujur dan takut berbuat curang walaupun tidak ada manusia yang melihat.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akidah-02-q12",
+    "skill_id": "pai-C-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Menurut Surah Al-Zalzalah ayat 7 dan 8, di hari akhir kelak manusia akan melihat balasan dari ...",
+    "audio_text": "Menurut Surah Al-Zalzalah ayat tujuh dan delapan, di hari akhir kelak manusia akan melihat balasan dari apa?",
+    "options": [
+      "Setiap kebaikan dan keburukan sekecil zarah sekali pun",
+      "Perbuatan besar yang tercatat di surat kabar saja",
+      "Kebaikan yang dilakukan oleh orang kaya saja",
+      "Hanya amal yang diingat oleh manusia lain"
+    ],
+    "answer": "Setiap kebaikan dan keburukan sekecil zarah sekali pun",
+    "hint": "Zarah berarti sesuatu yang amat kecil seperti debu halus.",
+    "explanation": "Keadilan Allah sangat sempurna sehingga kebaikan atau keburukan sekecil zarah pun akan mendapatkan balasannya.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akidah-02-q13",
+    "skill_id": "pai-C-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "match",
+    "prompt": "Pasangkan nama lain hari akhir dengan maknanya!",
+    "audio_text": "Pasangkan nama lain hari akhir dengan maknanya.",
+    "options": [
+      "Yaumul Ba'ats=Hari kebangkitan manusia dari kubur",
+      "Yaumul Mahsyar=Hari berkumpulnya manusia di padang luas",
+      "Yaumul Hisab=Hari perhitungan seluruh amal perbuatan",
+      "Yaumul Jaza=Hari pembalasan amal baik dan buruk"
+    ],
+    "answer": "Yaumul Ba'ats=Hari kebangkitan manusia dari kubur|Yaumul Mahsyar=Hari berkumpulnya manusia di padang luas|Yaumul Hisab=Hari perhitungan seluruh amal perbuatan|Yaumul Jaza=Hari pembalasan amal baik dan buruk",
+    "hint": "Hubungkan setiap istilah Arab dengan peristiwa di hari akhir.",
+    "explanation": "Ba'ats berarti bangkit, Mahsyar tempat berkumpul, Hisab berarti perhitungan, dan Jaza berarti pembalasan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akidah-02-q14",
+    "skill_id": "pai-C-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "match",
+    "prompt": "Pasangkan jenis amal di dunia dengan manfaatnya bagi bekal akhirat!",
+    "audio_text": "Pasangkan jenis amal di dunia dengan manfaatnya bagi bekal akhirat.",
+    "options": [
+      "Salat lima waktu tepat waktu=Tiang agama dan amal yang pertama dihisab",
+      "Mendoakan orang tua yang wafat=Kebaikan anak saleh yang pahalanya sampai",
+      "Menjaga lisan dari dusta=Menyelamatkan catatan amal dari dosa"
+    ],
+    "answer": "Salat lima waktu tepat waktu=Tiang agama dan amal yang pertama dihisab|Mendoakan orang tua yang wafat=Kebaikan anak saleh yang pahalanya sampai|Menjaga lisan dari dusta=Menyelamatkan catatan amal dari dosa",
+    "hint": "Cocokkan amalan dengan perannya pada hari perhitungan.",
+    "explanation": "Salat adalah amal pertama yang dihisab, doa anak saleh terus mengalir, dan menjaga lisan melindungi pahala.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akidah-02-q15",
+    "skill_id": "pai-C-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "order",
+    "prompt": "Urutkan tahapan peristiwa hari akhir yang benar setelah kiamat terjadi!",
+    "audio_text": "Urutkan tahapan peristiwa hari akhir yang benar setelah kiamat terjadi.",
+    "options": [
+      "Yaumul Hisab dan Mizan",
+      "Yaumul Ba'ats",
+      "Surga atau neraka sebagai tempat pembalasan",
+      "Yaumul Mahsyar"
+    ],
+    "answer": "Yaumul Ba'ats,Yaumul Mahsyar,Yaumul Hisab dan Mizan,Surga atau neraka sebagai tempat pembalasan",
+    "hint": "Dimulai dari kebangkitan, lalu berkumpul, dihitung dan ditimbang, lalu balasan.",
+    "explanation": "Urutan peristiwa akhirat: dibangkitkan (Ba'ats), dikumpulkan (Mahsyar), dihisab dan ditimbang, lalu masuk surga atau neraka.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akidah-02-q16",
+    "skill_id": "pai-C-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "order",
+    "prompt": "Urutkan langkah segera bertobat ketika menyadari telah berbuat salah!",
+    "audio_text": "Urutkan langkah segera bertobat ketika menyadari telah berbuat salah.",
+    "options": [
+      "Bertekad tidak mengulangi dan mengganti dengan kebaikan",
+      "Menyesali kesalahan dan berhenti melakukannya",
+      "Memohon ampun kepada Allah dan meminta maaf jika menyakiti orang lain"
+    ],
+    "answer": "Menyesali kesalahan dan berhenti melakukannya,Memohon ampun kepada Allah dan meminta maaf jika menyakiti orang lain,Bertekad tidak mengulangi dan mengganti dengan kebaikan",
+    "hint": "Awali dengan berhenti dan menyesal, lalu memohon ampun, lalu bertekad memperbaiki diri.",
+    "explanation": "Tobat yang benar meliputi menyesal dan berhenti berbuat salah, beristigfar serta meminta maaf kepada sesama, dan bertekad tidak mengulangi.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akidah-02-q17",
+    "skill_id": "pai-C-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Rasulullah saw. bersabda bahwa apabila kiamat hampir tiba sementara di tangan salah seorang kamu ada bibit pohon, maka ...",
+    "audio_text": "Rasulullah saw. bersabda bahwa apabila kiamat hampir tiba sementara di tangan salah seorang kamu ada bibit pohon, maka apa yang dianjurkan?",
+    "options": [
+      "Hendaklah ia tetap menanamnya jika masih sempat",
+      "Buanglah bibit itu karena sudah tidak ada gunanya",
+      "Duduklah diam dan tinggalkan seluruh pekerjaan baik",
+      "Berhentilah berbuat baik kepada tetangga sekitar"
+    ],
+    "answer": "Hendaklah ia tetap menanamnya jika masih sempat",
+    "hint": "Islam mengajarkan untuk terus beramal saleh hingga akhir hayat.",
+    "explanation": "Hadis tersebut mengajarkan agar kita tidak pernah berhenti berbuat baik dan memakmurkan bumi sampai akhir waktu.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-akidah-02-q18",
+    "skill_id": "pai-C-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Mengapa seorang muslim yang beriman kepada hari akhir tidak mudah iri atau sedih jika kebaikannya tidak dipuji orang lain?",
+    "audio_text": "Mengapa seorang muslim yang beriman kepada hari akhir tidak mudah iri atau sedih jika kebaikannya tidak dipuji orang lain?",
+    "options": [
+      "Karena ia mengharapkan pahala sempurna dari Allah pada hari pembalasan",
+      "Karena ia yakin manusia pasti akan memberinya hadiah uang",
+      "Karena kebaikan hanya dicatat jika diumumkan di depan kelas",
+      "Karena di akhirat nanti amal manusia tidak diperiksa lagi"
+    ],
+    "answer": "Karena ia mengharapkan pahala sempurna dari Allah pada hari pembalasan",
+    "hint": "Balasan dari Allah jauh lebih kekal dan mulia daripada pujian sesaat.",
+    "explanation": "Keimanan pada hari akhir melatih keikhlasan dan ketenangan hati karena balasan sejati ada di sisi Allah.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-akidah-02-q19",
+    "skill_id": "pai-C-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "match",
+    "prompt": "Pasangkan peristiwa di dunia dengan pelajaran keimanan kepada hari akhir!",
+    "audio_text": "Pasangkan peristiwa di dunia dengan pelajaran keimanan kepada hari akhir.",
+    "options": [
+      "Takziah ke rumah tetangga yang wafat=Mengingat kiamat sugra dan menyiapkan amal",
+      "Melihat gunung meletus atau banjir=Sadar manusia lemah di hadapan kuasa Allah",
+      "Menemukan dompet jatuh di jalan=Jujur mengembalikan karena takut hisab Allah",
+      "Menyumbang buku untuk taman baca=Menanam amal jariah yang pahalanya kekal"
+    ],
+    "answer": "Takziah ke rumah tetangga yang wafat=Mengingat kiamat sugra dan menyiapkan amal|Melihat gunung meletus atau banjir=Sadar manusia lemah di hadapan kuasa Allah|Menemukan dompet jatuh di jalan=Jujur mengembalikan karena takut hisab Allah|Menyumbang buku untuk taman baca=Menanam amal jariah yang pahalanya kekal",
+    "hint": "Hubungkan kejadian sehari-hari dengan hikmah beriman kepada hari akhir.",
+    "explanation": "Setiap peristiwa dunia mengingatkan kita pada kefanaan hidup, keagungan Allah, hisab, dan pentingnya amal jariah.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-akidah-02-q20",
+    "skill_id": "pai-C-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "order",
+    "prompt": "Urutkan kebiasaan harian anak saleh dalam menyiapkan bekal menghadapi hari akhir!",
+    "audio_text": "Urutkan kebiasaan harian anak saleh dalam menyiapkan bekal menghadapi hari akhir.",
+    "options": [
+      "Mengevaluasi diri sebelum tidur dan beristigfar",
+      "Memulai hari dengan salat Subuh dan doa",
+      "Menjaga kejujuran dan menolong sesama sepanjang hari"
+    ],
+    "answer": "Memulai hari dengan salat Subuh dan doa,Menjaga kejujuran dan menolong sesama sepanjang hari,Mengevaluasi diri sebelum tidur dan beristigfar",
+    "hint": "Urutkan dari pagi hari, aktivitas siang, hingga malam sebelum tidur.",
+    "explanation": "Menjaga salat sejak pagi, berakhlak baik sepanjang hari, dan bermuhasabah sebelum tidur membentuk bekal amal yang kuat.",
+    "difficulty": 3
+  }
+]

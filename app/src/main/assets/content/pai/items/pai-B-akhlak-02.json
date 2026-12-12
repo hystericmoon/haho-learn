@@ -1,0 +1,341 @@
+[
+  {
+    "id": "pai-B-akhlak-02-q1",
+    "skill_id": "pai-B-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "mcq",
+    "prompt": "Rasulullah saw. bersabda bahwa barang siapa beriman kepada Allah dan hari akhir, hendaklah ia berkata baik atau ...",
+    "audio_text": "Rasulullah saw. bersabda bahwa barang siapa beriman kepada Allah dan hari akhir, hendaklah ia berkata baik atau bagaimana? Pilih: Diam, Berteriak, Mengejek, atau Mengeluh.",
+    "options": ["Diam", "Berteriak", "Mengejek", "Mengeluh"],
+    "answer": "Diam",
+    "hint": "Jika ucapan kita tidak baik atau menyakiti orang lain, lebih baik menahan lisan.",
+    "explanation": "Hadis sahih riwayat Bukhari dan Muslim mengajarkan agar kita menjaga lisan: berbicara yang baik atau diam.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akhlak-02-q2",
+    "skill_id": "pai-B-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "mcq",
+    "prompt": "Sikap saling menghargai pendapat teman saat berdiskusi kelompok di kelas disebut ...",
+    "audio_text": "Sikap saling menghargai pendapat teman saat berdiskusi kelompok di kelas disebut apa? Pilih: Toleransi atau tasamuh, Egois, Sombong, atau Acuh tak acuh.",
+    "options": [
+      "Toleransi atau tasamuh",
+      "Egois",
+      "Sombong",
+      "Acuh tak acuh"
+    ],
+    "answer": "Toleransi atau tasamuh",
+    "hint": "Lapang dada menerima perbedaan dengan santun.",
+    "explanation": "Tasamuh atau saling menghargai berarti bersikap lapang dada, santun, dan tidak memaksakan kehendak kepada orang lain.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akhlak-02-q3",
+    "skill_id": "pai-B-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "mcq",
+    "prompt": "Membicarakan keburukan orang lain saat orang tersebut tidak ada, meskipun hal itu benar, dalam Islam disebut ...",
+    "audio_text": "Membicarakan keburukan orang lain saat orang tersebut tidak ada disebut apa? Pilih: Gibah, Sedekah, Musyawarah, atau Nasihat.",
+    "options": ["Gibah", "Sedekah", "Musyawarah", "Nasihat"],
+    "answer": "Gibah",
+    "hint": "Perbuatan ini dilarang keras dalam Surah Al-Hujurat ayat 12.",
+    "explanation": "Gibah adalah menggunjing atau membicarakan aib saudara kita di belakangnya, dan hal ini termasuk dosa besar.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akhlak-02-q4",
+    "skill_id": "pai-B-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "mcq",
+    "prompt": "Contoh menjaga lisan yang tepat saat bermain bersama teman adalah ...",
+    "audio_text": "Contoh menjaga lisan yang tepat saat bermain bersama teman adalah apa? Pilih: Memanggil teman dengan nama baiknya dan tidak mengejek, Memberi julukan buruk kepada teman, Membentak ketika kalah bermain, atau Menyebarkan rahasia teman.",
+    "options": [
+      "Memanggil teman dengan nama baiknya dan tidak mengejek",
+      "Memberi julukan buruk kepada teman",
+      "Membentak ketika kalah bermain",
+      "Menyebarkan rahasia teman"
+    ],
+    "answer": "Memanggil teman dengan nama baiknya dan tidak mengejek",
+    "hint": "Islam melarang memanggil orang lain dengan julukan yang buruk.",
+    "explanation": "Memanggil teman dengan namanya yang baik serta menghindari ejekan menjaga persaudaraan dan hati teman.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akhlak-02-q5",
+    "skill_id": "pai-B-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "mcq",
+    "prompt": "Ketika ada teman yang sedang berbicara atau menyampaikan pendapat di depan kelas, sikap menghargai yang benar adalah ...",
+    "audio_text": "Ketika ada teman yang sedang berbicara atau menyampaikan pendapat di depan kelas, sikap menghargai yang benar adalah bagaimana? Pilih: Mendengarkan hingga selesai tanpa memotong ucapannya, Menertawakan jika ada kata yang salah, Berbicara sendiri dengan keras, atau Melempar kertas ke arahnya.",
+    "options": [
+      "Mendengarkan hingga selesai tanpa memotong ucapannya",
+      "Menertawakan jika ada kata yang salah",
+      "Berbicara sendiri dengan keras",
+      "Melempar kertas ke arahnya"
+    ],
+    "answer": "Mendengarkan hingga selesai tanpa memotong ucapannya",
+    "hint": "Berikan perhatian sebagaimana kita juga ingin didengarkan.",
+    "explanation": "Mendengarkan teman berbicara sampai selesai menunjukkan adab menghargai sesama.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akhlak-02-q6",
+    "skill_id": "pai-B-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "mcq",
+    "prompt": "Menuduh orang lain melakukan keburukan tanpa bukti atau mengarang cerita bohong tentangnya disebut ...",
+    "audio_text": "Menuduh orang lain melakukan keburukan tanpa bukti atau mengarang cerita bohong tentangnya disebut apa? Pilih: Fitnah, Jujur, Amanah, atau Taawun.",
+    "options": ["Fitnah", "Jujur", "Amanah", "Taawun"],
+    "answer": "Fitnah",
+    "hint": "Perkataan bohong yang merusak nama baik orang lain.",
+    "explanation": "Fitnah atau tuduhan dusta sangat berbahaya karena menyakiti hati orang lain dan merusak kerukunan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akhlak-02-q7",
+    "skill_id": "pai-B-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "mcq",
+    "prompt": "Menurut hadis Nabi Muhammad saw., seorang muslim yang baik adalah orang yang kaum muslimin lainnya selamat dari gangguan ...",
+    "audio_text": "Menurut hadis Nabi Muhammad saw., seorang muslim yang baik adalah orang yang kaum muslimin lainnya selamat dari gangguan apa? Pilih: Lisan dan tangannya, Sepatu dan tasnya, Rumah dan halamannya, atau Buku dan pensilnya.",
+    "options": [
+      "Lisan dan tangannya",
+      "Sepatu dan tasnya",
+      "Rumah dan halamannya",
+      "Buku dan pensilnya"
+    ],
+    "answer": "Lisan dan tangannya",
+    "hint": "Tidak menyakiti lewat ucapan maupun perbuatan fisik.",
+    "explanation": "Muslim sejati menjaga ucapan (lisan) dan perbuatan (tangan) agar tidak menyakiti orang lain.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akhlak-02-q8",
+    "skill_id": "pai-B-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "mcq",
+    "prompt": "Dalam bergaul dengan teman yang berbeda agama di lingkungan sekolah atau rumah, batas toleransi yang benar menurut Islam adalah ...",
+    "audio_text": "Dalam bergaul dengan teman yang berbeda agama, batas toleransi yang benar menurut Islam adalah apa? Pilih: Tetap berbuat baik dalam kerja sama sosial tanpa mencampuradukkan ibadah dan akidah, Ikut menjalankan ibadah agama lain, Memusuhi dan mengejek mereka, atau Meninggalkan salat agar sama dengan mereka.",
+    "options": [
+      "Tetap berbuat baik dalam kerja sama sosial tanpa mencampuradukkan ibadah dan akidah",
+      "Ikut menjalankan ibadah agama lain",
+      "Memusuhi dan mengejek mereka",
+      "Meninggalkan salat agar sama dengan mereka"
+    ],
+    "answer": "Tetap berbuat baik dalam kerja sama sosial tanpa mencampuradukkan ibadah dan akidah",
+    "hint": "Ingat ajaran Surah Al-Kafirun: bagimu agamamu, dan bagiku agamaku.",
+    "explanation": "Islam mengajarkan berbuat adil, ramah, dan bekerja sama dalam kebaikan sosial tanpa mencampuradukkan keyakinan dan ibadah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akhlak-02-q9",
+    "skill_id": "pai-B-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "mcq",
+    "prompt": "Seseorang mengajakmu ikut mengejek teman yang kurang pandai berhitung. Sikap menjaga lisan yang paling tepat adalah ...",
+    "audio_text": "Seseorang mengajakmu ikut mengejek teman yang kurang pandai berhitung. Sikap menjaga lisan yang paling tepat adalah bagaimana? Pilih: Menolak dengan sopan membela teman yang diejek dan mengajaknya belajar bersama, Ikut tertawa agar dianggap kompak, Diam lalu ikut menyebarkannya ke kelas lain, atau Membalas mengejek teman yang mengajak.",
+    "options": [
+      "Menolak dengan sopan, membela teman yang diejek, dan mengajaknya belajar bersama",
+      "Ikut tertawa agar dianggap kompak",
+      "Diam lalu ikut menyebarkannya ke kelas lain",
+      "Membalas mengejek teman yang mengajak"
+    ],
+    "answer": "Menolak dengan sopan, membela teman yang diejek, dan mengajaknya belajar bersama",
+    "hint": "Hentikan gibah dan ejekan dengan cara yang santun serta menolong teman.",
+    "explanation": "Menolak ejekan, membela kehormatan teman, dan membantunya belajar adalah akhlak terpuji.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akhlak-02-q10",
+    "skill_id": "pai-B-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "mcq",
+    "prompt": "Pada masa sekarang, menjaga lisan juga berarti menjaga ucapan saat mengetik pesan atau komentar di perangkat digital, yaitu dengan cara ...",
+    "audio_text": "Menjaga lisan pada masa sekarang juga berarti menjaga ucapan saat mengetik pesan atau komentar, yaitu dengan cara bagaimana? Pilih: Memeriksa kebenaran kabar sebelum mengirim dan memakai kata santun, Mengirim kata kasar saat marah, Menyebar kabar bohong supaya ramai, atau Mengejek foto orang lain.",
+    "options": [
+      "Memeriksa kebenaran kabar sebelum mengirim dan memakai kata santun",
+      "Mengirim kata kasar saat marah",
+      "Menyebar kabar bohong supaya ramai",
+      "Mengejek foto orang lain"
+    ],
+    "answer": "Memeriksa kebenaran kabar sebelum mengirim dan memakai kata santun",
+    "hint": "Perintah tabayun atau memeriksa kebenaran berita terdapat dalam Surah Al-Hujurat ayat 6.",
+    "explanation": "Tulisan di pesan sama pertanggungjawabannya dengan lisan; pastikan isinya benar, bermanfaat, dan santun.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akhlak-02-q11",
+    "skill_id": "pai-B-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "mcq",
+    "prompt": "Ketika berbeda pendapat dalam menentukan jadwal piket kelas, cara penyelesaian terbaik menurut Islam adalah ...",
+    "audio_text": "Ketika berbeda pendapat dalam menentukan jadwal piket kelas, cara penyelesaian terbaik menurut Islam adalah apa? Pilih: Musyawarah dengan kepala dingin dan menghargai suara bersama, Memaksakan pendapat sendiri dengan marah, Memboikot tugas piket, atau Menyuruh guru memarahi teman lain.",
+    "options": [
+      "Musyawarah dengan kepala dingin dan menghargai suara bersama",
+      "Memaksakan pendapat sendiri dengan marah",
+      "Memboikot tugas piket",
+      "Menyuruh guru memarahi teman lain"
+    ],
+    "answer": "Musyawarah dengan kepala dingin dan menghargai suara bersama",
+    "hint": "Syura adalah cara mulia untuk mencapai kesepakatan adil.",
+    "explanation": "Bermusyawarah dengan sikap saling menghargai melatih kedewasaan dan menjaga persatuan kelas.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akhlak-02-q12",
+    "skill_id": "pai-B-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "mcq",
+    "prompt": "Allah berfirman dalam Surah Qaf ayat 18 bahwa tiada suatu ucapan pun yang diucapkan manusia melainkan di dekatnya ada ...",
+    "audio_text": "Allah berfirman dalam Surah Qaf ayat 18 bahwa tiada suatu ucapan pun yang diucapkan manusia melainkan di dekatnya ada siapa? Pilih: Malaikat pengawas yang selalu siap mencatat, Angin yang meniupnya hilang, Pohon yang mendengarkannya, atau Batu yang menyimpannya.",
+    "options": [
+      "Malaikat pengawas yang selalu siap mencatat",
+      "Angin yang meniupnya hilang",
+      "Pohon yang mendengarkannya",
+      "Batu yang menyimpannya"
+    ],
+    "answer": "Malaikat pengawas yang selalu siap mencatat",
+    "hint": "Malaikat Raqib dan Atid mencatat semua amal dan ucapan manusia.",
+    "explanation": "Setiap kata yang keluar dari lisan kita dicatat oleh malaikat dan akan dimintai pertanggungjawaban oleh Allah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akhlak-02-q13",
+    "skill_id": "pai-B-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "match",
+    "prompt": "Pasangkan penyakit lisan berikut dengan pengertiannya agar kita bisa menjauhinya!",
+    "audio_text": "Pasangkan penyakit lisan berikut dengan pengertiannya: Dusta, Gibah, dan Namimah.",
+    "options": [
+      "Dusta=Mengucapkan berita yang tidak sesuai kenyataan",
+      "Gibah=Membicarakan aib orang lain saat ia tidak hadir",
+      "Namimah=Mengadu domba agar dua orang bermusuhan"
+    ],
+    "answer": "Dusta=Mengucapkan berita yang tidak sesuai kenyataan|Gibah=Membicarakan aib orang lain saat ia tidak hadir|Namimah=Mengadu domba agar dua orang bermusuhan",
+    "hint": "Kenali tiga ucapan tercela yang merusak ukhuwah.",
+    "explanation": "Dusta adalah kebohongan, gibah menggunjing aib saudara, dan namimah mengadu domba sesama.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akhlak-02-q14",
+    "skill_id": "pai-B-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "match",
+    "prompt": "Pasangkan sikap terpuji lisan dengan situasi yang tepat!",
+    "audio_text": "Pasangkan sikap terpuji lisan dengan situasi yang tepat: Menasihati teman yang keliru, Meminta bantuan teman, dan Mendengar kabar yang belum jelas.",
+    "options": [
+      "Menasihati teman yang keliru=Berbicara empat mata dengan kata lembut",
+      "Meminta bantuan teman=Mengucapkan tolong dan terima kasih",
+      "Mendengar kabar yang belum jelas=Memeriksa kebenaran kabar lebih dahulu"
+    ],
+    "answer": "Menasihati teman yang keliru=Berbicara empat mata dengan kata lembut|Meminta bantuan teman=Mengucapkan tolong dan terima kasih|Mendengar kabar yang belum jelas=Memeriksa kebenaran kabar lebih dahulu",
+    "hint": "Pilih adab berbicara yang menjaga perasaan dan kebenaran.",
+    "explanation": "Nasihat lembut menjaga kehormatan teman, kata santun menumbuhkan keakraban, dan tabayun mencegah fitnah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akhlak-02-q15",
+    "skill_id": "pai-B-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "order",
+    "prompt": "Urutkan saringan berpikir sebelum mengucapkan sesuatu kepada orang lain!",
+    "audio_text": "Urutkan saringan berpikir sebelum berbicara: Mengucapkannya dengan nada lembut, Memastikan ucapan itu benar, Memastikan ucapan itu bermanfaat dan tidak menyakiti.",
+    "options": [
+      "Mengucapkannya dengan nada lembut",
+      "Memastikan ucapan itu benar",
+      "Memastikan ucapan itu bermanfaat dan tidak menyakiti"
+    ],
+    "answer": "Memastikan ucapan itu benar,Memastikan ucapan itu bermanfaat dan tidak menyakiti,Mengucapkannya dengan nada lembut",
+    "hint": "Periksa kebenarannya, periksa manfaatnya, baru ucapkan dengan santun.",
+    "explanation": "Sebelum berbicara, pastikan kalimat kita benar, bermanfaat serta tidak melukai hati, lalu sampaikan dengan lembut.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akhlak-02-q16",
+    "skill_id": "pai-B-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "order",
+    "prompt": "Urutkan cara meminta maaf yang tulus jika lisan kita sempat menyakiti teman!",
+    "audio_text": "Urutkan cara meminta maaf jika lisan kita menyakiti teman: Mengganti dengan ucapan yang baik, Menyadari kesalahan ucapan kita, Mengucapkan maaf dengan tulus tanpa alasan berbelit.",
+    "options": [
+      "Mengganti dengan ucapan yang baik",
+      "Menyadari kesalahan ucapan kita",
+      "Mengucapkan maaf dengan tulus tanpa alasan berbelit"
+    ],
+    "answer": "Menyadari kesalahan ucapan kita,Mengucapkan maaf dengan tulus tanpa alasan berbelit,Mengganti dengan ucapan yang baik",
+    "hint": "Sadari kesalahanmu, ucapkan maaf dengan tulus, lalu perbaiki sikap.",
+    "explanation": "Mengakui salah, meminta maaf tulus, dan menjaga ucapan selanjutnya mengembalikan keharmonisan pertemanan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akhlak-02-q17",
+    "skill_id": "pai-B-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "mcq",
+    "prompt": "Dalam Surah Al-Hujurat ayat 12, perbuatan menggunjing atau gibah diumpamakan Allah seperti ...",
+    "audio_text": "Dalam Surah Al-Hujurat ayat 12, perbuatan menggunjing atau gibah diumpamakan Allah seperti apa? Pilih: Memakan daging saudaranya yang sudah mati, Menanam pohon di padang pasir, Menyalakan pelita di malam hari, atau Mengalirkan air di sungai.",
+    "options": [
+      "Memakan daging saudaranya yang sudah mati",
+      "Menanam pohon di padang pasir",
+      "Menyalakan pelita di malam hari",
+      "Mengalirkan air di sungai"
+    ],
+    "answer": "Memakan daging saudaranya yang sudah mati",
+    "hint": "Perumpamaan ini menunjukkan betapa menjijikkannya perbuatan gibah.",
+    "explanation": "Allah menggambarkan gibah seperti memakan daging saudara sendiri yang telah mati agar manusia merasa jijik dan menjauhinya.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-B-akhlak-02-q18",
+    "skill_id": "pai-B-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "mcq",
+    "prompt": "Mengapa menjaga lisan lebih sulit dibandingkan hanya diam tanpa berpikir, dan bagaimana cara melatihnya?",
+    "audio_text": "Bagaimana cara melatih lisan agar terbiasa mengucapkan kalimat yang baik? Pilih: Membiasakan zikir membaca Al-Qur'an dan berpikir sebelum berbicara, Menghindari berbicara dengan siapa pun selamanya, Selalu berdebat agar menang bicara, atau Mengikuti ucapan kasar yang sering didengar.",
+    "options": [
+      "Membiasakan zikir, membaca Al-Qur'an, dan berpikir sebelum berbicara",
+      "Menghindari berbicara dengan siapa pun selamanya",
+      "Selalu berdebat agar menang bicara",
+      "Mengikuti ucapan kasar yang sering didengar"
+    ],
+    "answer": "Membiasakan zikir, membaca Al-Qur'an, dan berpikir sebelum berbicara",
+    "hint": "Lisan yang basah dengan zikir dan doa terjaga dari kata sia-sia.",
+    "explanation": "Lisan akan terlatih baik jika kita membiasakan zikir, membaca Al-Qur'an, berkata jujur, dan menahan emosi saat marah.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-B-akhlak-02-q19",
+    "skill_id": "pai-B-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "match",
+    "prompt": "Pasangkan larangan dalam Surah Al-Hujurat ayat 11-12 dengan hikmahnya!",
+    "audio_text": "Pasangkan larangan dalam Surah Al-Hujurat ayat 11 sampai 12 dengan hikmahnya: Larangan mengolok-olok, Larangan berprasangka buruk, dan Larangan mencari-cari kesalahan orang lain.",
+    "options": [
+      "Larangan mengolok-olok=Menjaga harga diri sesama dan mencegah sakit hati",
+      "Larangan berprasangka buruk=Menjaga hati tetap bersih dan penuh ketenangan",
+      "Larangan mencari kesalahan=Melindungi privasi saudara dan menjaga kerukunan"
+    ],
+    "answer": "Larangan mengolok-olok=Menjaga harga diri sesama dan mencegah sakit hati|Larangan berprasangka buruk=Menjaga hati tetap bersih dan penuh ketenangan|Larangan mencari kesalahan=Melindungi privasi saudara dan menjaga kerukunan",
+    "hint": "Setiap larangan Allah melindungi kehormatan dan kedamaian umat.",
+    "explanation": "Menjauhi olok-olok, suuzan (prasangka buruk), dan tajassus (memata-matai) menjaga persaudaraan umat tetap kokoh.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-B-akhlak-02-q20",
+    "skill_id": "pai-B-akhlak-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "order",
+    "prompt": "Urutkan langkah menyelesaikan perselisihan pendapat antarteman di kelas!",
+    "audio_text": "Urutkan langkah menyelesaikan perselisihan pendapat antarteman di kelas: Menerima keputusan bersama dengan lapang dada, Mendengarkan alasan teman sampai selesai, Menyampaikan pendapat sendiri dengan santun.",
+    "options": [
+      "Menerima keputusan bersama dengan lapang dada",
+      "Mendengarkan alasan teman sampai selesai",
+      "Menyampaikan pendapat sendiri dengan santun"
+    ],
+    "answer": "Mendengarkan alasan teman sampai selesai,Menyampaikan pendapat sendiri dengan santun,Menerima keputusan bersama dengan lapang dada",
+    "hint": "Dengarkan dulu, utarakan pendapat dengan baik, lalu terima hasil musyawarah.",
+    "explanation": "Mendengarkan, berbicara santun, dan berlapang dada menerima kesepakatan menjaga persahabatan tetap erat.",
+    "difficulty": 3
+  }
+]

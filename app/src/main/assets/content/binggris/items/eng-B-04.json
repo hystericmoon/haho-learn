@@ -1,0 +1,357 @@
+[
+  {
+    "id": "eng-B-04-q1",
+    "skill_id": "eng-B-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Hari Senin dalam bahasa Inggris adalah ...",
+    "audio_text": "Today is Monday.",
+    "options": [
+      "Sunday",
+      "Monday",
+      "Tuesday",
+      "Friday"
+    ],
+    "answer": "Monday",
+    "hint": "Hari pertama masuk sekolah setelah Minggu.",
+    "explanation": "Monday berarti Senin. Sunday = Minggu, Tuesday = Selasa, dan Friday = Jumat.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-04-q2",
+    "skill_id": "eng-B-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Mata pelajaran Matematika dalam bahasa Inggris disebut ...",
+    "audio_text": "My favorite subject is Math.",
+    "options": [
+      "Science",
+      "English",
+      "Math",
+      "Art"
+    ],
+    "answer": "Math",
+    "hint": "Pelajaran berhitung dengan angka dan rumus.",
+    "explanation": "Math (Mathematics) berarti Matematika. Science = IPA, English = Bahasa Inggris, dan Art = Seni.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-04-q3",
+    "skill_id": "eng-B-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan nama hari berikut dengan artinya!",
+    "audio_text": "Match the days: Tuesday, Wednesday, Thursday.",
+    "options": [
+      "Tuesday=Selasa",
+      "Wednesday=Rabu",
+      "Thursday=Kamis"
+    ],
+    "answer": "Tuesday=Selasa|Wednesday=Rabu|Thursday=Kamis",
+    "hint": "Urutan harinya setelah Monday adalah Selasa, Rabu, lalu Kamis.",
+    "explanation": "Tuesday = Selasa, Wednesday = Rabu, dan Thursday = Kamis.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-04-q4",
+    "skill_id": "eng-B-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "\"We have a flag ceremony on Monday.\" Hari apakah upacara bendera diadakan?",
+    "audio_text": "We have a flag ceremony on Monday.",
+    "options": [
+      "Minggu",
+      "Senin",
+      "Selasa",
+      "Rabu"
+    ],
+    "answer": "Senin",
+    "hint": "Lihat nama hari di akhir kalimat: 'Monday'.",
+    "explanation": "'On Monday' berarti pada hari Senin.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-04-q5",
+    "skill_id": "eng-B-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Mata pelajaran IPA (Ilmu Pengetahuan Alam) dalam bahasa Inggris adalah ...",
+    "audio_text": "We learn about plants in Science class.",
+    "options": [
+      "Social Studies",
+      "Science",
+      "Music",
+      "Civic Education"
+    ],
+    "answer": "Science",
+    "hint": "Pelajaran yang mempelajari tumbuhan, hewan, dan alam.",
+    "explanation": "Science berarti Ilmu Pengetahuan Alam (IPA).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-04-q6",
+    "skill_id": "eng-B-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "order",
+    "prompt": "Susunlah nama hari berikut secara berurutan mulai dari hari Jumat!",
+    "audio_text": "Order the days starting from Friday: Friday, Saturday, Sunday.",
+    "options": [
+      "Sunday",
+      "Friday",
+      "Saturday"
+    ],
+    "answer": "Friday,Saturday,Sunday",
+    "hint": "Setelah Jumat adalah Sabtu, lalu Minggu.",
+    "explanation": "Urutan hari yang benar adalah Friday (Jumat), Saturday (Sabtu), lalu Sunday (Minggu).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-04-q7",
+    "skill_id": "eng-B-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "\"Today is Saturday. Tomorrow is ...\" Hari setelah Sabtu adalah ...",
+    "audio_text": "Today is Saturday. Tomorrow is Sunday.",
+    "options": [
+      "Friday",
+      "Monday",
+      "Sunday",
+      "Thursday"
+    ],
+    "answer": "Sunday",
+    "hint": "'Tomorrow' berarti besok. Setelah hari Sabtu adalah hari libur akhir pekan.",
+    "explanation": "Setelah Saturday (Sabtu) adalah Sunday (Minggu).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-04-q8",
+    "skill_id": "eng-B-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Pelajaran Seni Budaya atau menggambar dalam bahasa Inggris disebut ...",
+    "audio_text": "Rina likes Art class.",
+    "options": [
+      "Art",
+      "Math",
+      "Physical Education",
+      "History"
+    ],
+    "answer": "Art",
+    "hint": "Kata ini pendek dan berarti seni.",
+    "explanation": "Art berarti seni. Physical Education adalah PJOK dan History adalah Sejarah.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-04-q9",
+    "skill_id": "eng-B-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "\"I have English on Wednesday.\" Kalimat ini berarti aku belajar bahasa Inggris pada hari ...",
+    "audio_text": "I have English on Wednesday.",
+    "options": [
+      "Selasa",
+      "Rabu",
+      "Kamis",
+      "Jumat"
+    ],
+    "answer": "Rabu",
+    "hint": "Urutan hari: Monday, Tuesday, Wednesday.",
+    "explanation": "Wednesday berarti hari Rabu.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-04-q10",
+    "skill_id": "eng-B-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan mata pelajaran berikut dengan kegiatannya!",
+    "audio_text": "Match the school subjects: Math, Physical Education, Music.",
+    "options": [
+      "Math=Menghitung angka",
+      "Physical Education=Berolahraga di lapangan",
+      "Music=Bernyanyi dan bermain alat musik"
+    ],
+    "answer": "Math=Menghitung angka|Physical Education=Berolahraga di lapangan|Music=Bernyanyi dan bermain alat musik",
+    "hint": "Physical Education adalah pendidikan jasmani dan olahraga.",
+    "explanation": "Math untuk berhitung, Physical Education untuk olahraga, dan Music untuk bernyanyi atau bermain musik.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-04-q11",
+    "skill_id": "eng-B-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Jika hari ini hari Kamis (Thursday), kemarin (yesterday) adalah hari ...",
+    "audio_text": "Today is Thursday. Yesterday was Wednesday.",
+    "options": [
+      "Tuesday",
+      "Wednesday",
+      "Friday",
+      "Saturday"
+    ],
+    "answer": "Wednesday",
+    "hint": "Hari sebelum Kamis adalah Rabu.",
+    "explanation": "Sebelum Thursday (Kamis) adalah Wednesday (Rabu).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-04-q12",
+    "skill_id": "eng-B-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "\"What is your favorite subject?\" Jawaban yang sesuai untuk pertanyaan ini adalah ...",
+    "audio_text": "What is your favorite subject? My favorite subject is Science.",
+    "options": [
+      "My favorite day is Sunday",
+      "My favorite food is noodles",
+      "My favorite subject is Science",
+      "My favorite color is blue"
+    ],
+    "answer": "My favorite subject is Science",
+    "hint": "'Subject' berarti mata pelajaran di sekolah.",
+    "explanation": "Pertanyaan menanyakan mata pelajaran favorit, sehingga jawabannya adalah 'My favorite subject is Science'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-04-q13",
+    "skill_id": "eng-B-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "order",
+    "prompt": "Susunlah kata-kata berikut menjadi kalimat jadwal pelajaran yang benar!",
+    "audio_text": "Arrange the words: We study Math on Tuesday.",
+    "options": [
+      "on Tuesday",
+      "Math",
+      "We",
+      "study"
+    ],
+    "answer": "We,study,Math,on Tuesday",
+    "hint": "Mulai dari subjek 'We', kata kerja 'study', mata pelajaran, lalu hari.",
+    "explanation": "Susunan kalimat yang benar adalah 'We study Math on Tuesday' (Kami belajar Matematika pada hari Selasa).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-04-q14",
+    "skill_id": "eng-B-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Kata depan (preposisi) yang tepat sebelum nama hari dalam bahasa Inggris adalah ...",
+    "audio_text": "I play football on Sunday.",
+    "options": [
+      "in",
+      "at",
+      "on",
+      "under"
+    ],
+    "answer": "on",
+    "hint": "Untuk nama hari seperti Monday atau Sunday, bahasa Inggris memakai preposisi tertentu.",
+    "explanation": "Sebelum nama hari dalam bahasa Inggris selalu digunakan kata depan 'on', misalnya 'on Monday'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-04-q15",
+    "skill_id": "eng-B-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Dengarkan jadwal Andi: \"On Friday, Andi has Religion and Art.\" Pelajaran Andi pada hari Jumat adalah ...",
+    "audio_text": "On Friday, Andi has Religion and Art.",
+    "options": [
+      "Matematika dan IPA",
+      "Agama dan Seni",
+      "Olahraga dan Musik",
+      "Bahasa Inggris dan IPS"
+    ],
+    "answer": "Agama dan Seni",
+    "hint": "'Religion' berarti Pendidikan Agama dan 'Art' berarti Seni.",
+    "explanation": "Pada hari Jumat (Friday), Andi belajar Religion (Agama) dan Art (Seni).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-04-q16",
+    "skill_id": "eng-B-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "\"Do you have English on Thursday?\" Jika kamu tidak ada pelajaran bahasa Inggris pada hari Kamis, jawaban yang tepat adalah ...",
+    "audio_text": "Do you have English on Thursday? No, I do not.",
+    "options": [
+      "No, I do not",
+      "No, I am not",
+      "Yes, I am",
+      "No, it is not"
+    ],
+    "answer": "No, I do not",
+    "hint": "Pertanyaan memakai kata bantu 'Do you...', jadi jawabannya memakai 'do'.",
+    "explanation": "Jawaban negatif yang tepat untuk 'Do you...' adalah 'No, I do not'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-04-q17",
+    "skill_id": "eng-B-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Simak pernyataan berikut: \"Yesterday was Monday. Tomorrow is Wednesday.\" Hari ini adalah ...",
+    "audio_text": "Yesterday was Monday. Tomorrow is Wednesday. What day is today?",
+    "options": [
+      "Sunday",
+      "Tuesday",
+      "Thursday",
+      "Friday"
+    ],
+    "answer": "Tuesday",
+    "hint": "Cari hari di antara Senin (Monday) dan Rabu (Wednesday).",
+    "explanation": "Di antara Monday (kemarin) dan Wednesday (besok) adalah Tuesday (Selasa).",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-B-04-q18",
+    "skill_id": "eng-B-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan nama hari dan keterangan waktu berikut dengan tepat!",
+    "audio_text": "Match the days with the clues: Monday, Friday, Sunday.",
+    "options": [
+      "Monday=Hari setelah Minggu",
+      "Friday=Hari sebelum Sabtu",
+      "Sunday=Hari libur akhir pekan"
+    ],
+    "answer": "Monday=Hari setelah Minggu|Friday=Hari sebelum Sabtu|Sunday=Hari libur akhir pekan",
+    "hint": "Ingat urutan tujuh hari dalam seminggu.",
+    "explanation": "Monday datang setelah Sunday, Friday tepat sebelum Saturday, dan Sunday adalah hari libur akhir pekan.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-B-04-q19",
+    "skill_id": "eng-B-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "order",
+    "prompt": "Susunlah bagian kalimat berikut menjadi kalimat yang lengkap dan benar!",
+    "audio_text": "Arrange the words: My favorite subject is English.",
+    "options": [
+      "is English.",
+      "subject",
+      "My favorite"
+    ],
+    "answer": "My favorite,subject,is English.",
+    "hint": "Gabungkan frasa 'My favorite subject' terlebih dahulu.",
+    "explanation": "Urutan yang tepat adalah 'My favorite subject is English.' (Mata pelajaran kesukaanku adalah Bahasa Inggris.).",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-B-04-q20",
+    "skill_id": "eng-B-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Simak cerita singkat: \"Bima studies Science on Monday and Wednesday. On Tuesday, he has Math and Music. Today is Tuesday.\" Pelajaran yang diikuti Bima hari ini adalah ...",
+    "audio_text": "Bima studies Science on Monday and Wednesday. On Tuesday, he has Math and Music. Today is Tuesday.",
+    "options": [
+      "Science dan Math",
+      "Math dan Music",
+      "Science dan Music",
+      "English dan Math"
+    ],
+    "answer": "Math dan Music",
+    "hint": "Perhatikan kalimat kedua yang menyebut jadwal hari Selasa (Tuesday).",
+    "explanation": "Karena hari ini hari Selasa (Tuesday), pelajaran Bima adalah Math dan Music.",
+    "difficulty": 3
+  }
+]

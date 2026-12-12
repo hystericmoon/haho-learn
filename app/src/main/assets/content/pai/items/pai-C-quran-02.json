@@ -1,0 +1,348 @@
+[
+  {
+    "id": "pai-C-quran-02-q1",
+    "skill_id": "pai-C-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "mcq",
+    "prompt": "Nama Surah Ad-Duha diambil dari kata pada ayat pertama yang artinya ...",
+    "audio_text": "Nama Surah Ad-Duha diambil dari kata pada ayat pertama yang artinya apa?",
+    "options": [
+      "Waktu matahari naik sepenggalah di pagi hari",
+      "Waktu tengah malam yang sangat gelap",
+      "Waktu tenggelamnya matahari di ufuk barat",
+      "Waktu turunnya hujan deras di pegunungan"
+    ],
+    "answer": "Waktu matahari naik sepenggalah di pagi hari",
+    "hint": "Ad-Duha merujuk pada waktu pagi yang cerah.",
+    "explanation": "Ad-Duha berarti waktu duha, yaitu waktu pagi ketika matahari mulai naik dan cahayanya terang.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-quran-02-q2",
+    "skill_id": "pai-C-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "mcq",
+    "prompt": "Surah Ad-Duha terdiri atas sebelas ayat dan diturunkan di kota Makkah sehingga termasuk surah ...",
+    "audio_text": "Surah Ad-Duha terdiri atas sebelas ayat dan diturunkan di kota Makkah sehingga termasuk surah apa?",
+    "options": ["Makkiyah", "Madaniyah", "Muqaddimah", "Tafsilah"],
+    "answer": "Makkiyah",
+    "hint": "Surah yang turun sebelum hijrah ke Madinah.",
+    "explanation": "Surah Ad-Duha termasuk golongan surah Makkiyah dan merupakan surah ke-93 dalam Al-Qur'an.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-quran-02-q3",
+    "skill_id": "pai-C-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "mcq",
+    "prompt": "Ketika wahyu sempat terhenti sejenak dan kaum musyrik mengejek Nabi saw., Surah Ad-Duha turun untuk menegaskan bahwa Allah ...",
+    "audio_text": "Ketika wahyu sempat terhenti sejenak dan kaum musyrik mengejek Nabi saw., Surah Ad-Duha turun untuk menegaskan bahwa Allah bagaimana?",
+    "options": [
+      "Tidak pernah meninggalkan dan tidak membenci Nabi Muhammad saw.",
+      "Memerintahkan Nabi meninggalkan seluruh penduduk Makkah",
+      "Menunda turunnya Al-Qur'an selama seratus tahun",
+      "Menghapus kewajiban salat bagi umat Islam"
+    ],
+    "answer": "Tidak pernah meninggalkan dan tidak membenci Nabi Muhammad saw.",
+    "hint": "Terdapat pada ayat ketiga: Ma wadda'aka rabbuka wa ma qala.",
+    "explanation": "Ayat ketiga Surah Ad-Duha menghibur Nabi saw. bahwa Tuhanmu tidak meninggalkanmu dan tidak pula membencimu.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-quran-02-q4",
+    "skill_id": "pai-C-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "mcq",
+    "prompt": "Pada ayat keempat Surah Ad-Duha, Allah mengingatkan bahwa kehidupan akhirat lebih baik daripada ...",
+    "audio_text": "Pada ayat keempat Surah Ad-Duha, Allah mengingatkan bahwa kehidupan akhirat lebih baik daripada apa?",
+    "options": [
+      "Kehidupan dunia yang sementara",
+      "Kehidupan di surga yang abadi",
+      "Amal kebaikan di masjid",
+      "Ilmu pengetahuan yang bermanfaat"
+    ],
+    "answer": "Kehidupan dunia yang sementara",
+    "hint": "Walal-akhiratu khairul laka minal ula.",
+    "explanation": "Akhirat jauh lebih baik dan lebih kekal dibandingkan kehidupan dunia yang fana.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-quran-02-q5",
+    "skill_id": "pai-C-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "mcq",
+    "prompt": "Menurut ayat kesembilan dan kesepuluh Surah Ad-Duha, terhadap anak yatim dan orang yang meminta bantuan kita dilarang ...",
+    "audio_text": "Menurut ayat kesembilan dan kesepuluh Surah Ad-Duha, terhadap anak yatim dan orang yang meminta bantuan kita dilarang melakukan apa?",
+    "options": [
+      "Berlaku sewenang-wenang dan menghardiknya",
+      "Memberikan senyuman dan bantuan yang layak",
+      "Mengajaknya belajar bersama di sekolah",
+      "Mendoakan kebaikan bagi mereka setiap hari"
+    ],
+    "answer": "Berlaku sewenang-wenang dan menghardiknya",
+    "hint": "Allah memerintahkan kita menyayangi anak yatim dan bersikap santun kepada peminta bantuan.",
+    "explanation": "Surah Ad-Duha melarang keras berbuat kasar kepada anak yatim serta menghardik orang yang meminta pertolongan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-quran-02-q6",
+    "skill_id": "pai-C-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "mcq",
+    "prompt": "Surah Al-A'la merupakan surah ke-87 dalam Al-Qur'an. Kata Al-A'la artinya Yang Maha ...",
+    "audio_text": "Surah Al-A'la merupakan surah kedelapan puluh tujuh dalam Al-Qur'an. Kata Al-A'la artinya Yang Maha apa?",
+    "options": ["Tinggi", "Pengampun", "Penyayang", "Mendengar"],
+    "answer": "Tinggi",
+    "hint": "Ayat pertamanya berbunyi: Sabbihisma rabbikal a'la.",
+    "explanation": "Al-A'la berarti Yang Maha Tinggi, yakni perintah menyucikan nama Allah Tuhan Yang Maha Tinggi.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-quran-02-q7",
+    "skill_id": "pai-C-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "mcq",
+    "prompt": "Ayat pertama Surah Al-A'la memerintahkan umat Islam untuk menyucikan nama Allah. Bacaan tasbih yang sesuai ketika sujud adalah ...",
+    "audio_text": "Ayat pertama Surah Al-A'la memerintahkan umat Islam untuk menyucikan nama Allah. Bacaan tasbih yang sesuai ketika sujud adalah apa?",
+    "options": [
+      "Subhana rabbiyal a'la",
+      "Alhamdulillahi rabbil alamin",
+      "Astaghfirullahal azim",
+      "Inna lillahi wa inna ilaihi raji'un"
+    ],
+    "answer": "Subhana rabbiyal a'la",
+    "hint": "Dibaca saat sujud dalam salat.",
+    "explanation": "Ketika ayat pertama Surah Al-A'la turun, Rasulullah saw. bersabda agar menjadikannya bacaan di dalam sujud.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-quran-02-q8",
+    "skill_id": "pai-C-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "mcq",
+    "prompt": "Pada ayat 14 dan 15 Surah Al-A'la, Allah menyatakan bahwa orang yang beruntung adalah orang yang menyucikan diri, berzikir, dan ...",
+    "audio_text": "Pada ayat empat belas dan lima belas Surah Al-A'la, Allah menyatakan bahwa orang yang beruntung adalah orang yang menyucikan diri, berzikir, dan melakukan apa?",
+    "options": [
+      "Mengerjakan salat",
+      "Menimbun harta sebanyak mungkin",
+      "Membanggakan diri di hadapan teman",
+      "Tidur sepanjang hari tanpa belajar"
+    ],
+    "answer": "Mengerjakan salat",
+    "hint": "Qad aflaha man tazakka, wa dzakarasma rabbihi fa shalla.",
+    "explanation": "Keberuntungan sejati diraih oleh orang yang menyucikan jiwa dari syirik dan akhlak buruk, mengingat Allah, lalu mendirikan salat.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-quran-02-q9",
+    "skill_id": "pai-C-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "mcq",
+    "prompt": "Mengapa Allah bersumpah dengan waktu duha dan waktu malam yang tenang di awal Surah Ad-Duha?",
+    "audio_text": "Mengapa Allah bersumpah dengan waktu duha dan waktu malam yang tenang di awal Surah Ad-Duha?",
+    "options": [
+      "Menunjukkan pergantian terang dan gelap sebagai tanda kasih sayang dan harapan dari Allah",
+      "Menyuruh manusia tidur di waktu pagi hingga sore hari",
+      "Melarang umat Islam bekerja di luar rumah pada siang hari",
+      "Menunjukkan bahwa malam hari lebih mulia daripada ibadah salat"
+    ],
+    "answer": "Menunjukkan pergantian terang dan gelap sebagai tanda kasih sayang dan harapan dari Allah",
+    "hint": "Setelah kesulitan yang gelap, Allah pasti menghadirkan cahaya kemudahan.",
+    "explanation": "Pergantian malam yang sunyi dan pagi yang cerah menjadi pengingat bahwa pertolongan Allah selalu datang bagi hamba yang beriman.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-quran-02-q10",
+    "skill_id": "pai-C-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "mcq",
+    "prompt": "Ayat terakhir Surah Ad-Duha berbunyi 'Wa amma bini'mati rabbika fahaddits'. Maksud menyebut-nyebut nikmat Allah adalah ...",
+    "audio_text": "Ayat terakhir Surah Ad-Duha berbunyi Wa amma bini'mati rabbika fahaddits. Maksud menyebut-nyebut nikmat Allah adalah apa?",
+    "options": [
+      "Bersyukur dengan lisan dan berbagi manfaat nikmat tanpa menyombongkan diri",
+      "Memamerkan barang mahal agar teman merasa iri",
+      "Mengeluh setiap kali mendapat nilai ujian bagus",
+      "Menghitung kebaikan sendiri untuk diungkit-ungkit"
+    ],
+    "answer": "Bersyukur dengan lisan dan berbagi manfaat nikmat tanpa menyombongkan diri",
+    "hint": "Mensyukuri nikmat dilakukan dengan mengakui karunia Allah dan berbuat baik.",
+    "explanation": "Mengingat dan menceritakan nikmat Allah adalah tanda syukur dan pengakuan bahwa semua kebaikan berasal dari Allah, bukan kesombongan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-quran-02-q11",
+    "skill_id": "pai-C-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "mcq",
+    "prompt": "Pada ayat 16 dan 17 Surah Al-A'la, Allah mengingatkan kekeliruan manusia yang lebih mementingkan dunia padahal ...",
+    "audio_text": "Pada ayat enam belas dan tujuh belas Surah Al-A'la, Allah mengingatkan kekeliruan manusia yang lebih mementingkan dunia padahal bagaimana?",
+    "options": [
+      "Kehidupan akhirat lebih baik dan lebih kekal",
+      "Dunia akan bertahan abadi tanpa pernah rusak",
+      "Manusia tidak boleh berusaha mencari rezeki halal",
+      "Semua nikmat dunia tidak perlu disyukuri"
+    ],
+    "answer": "Kehidupan akhirat lebih baik dan lebih kekal",
+    "hint": "Wal-akhiratu khairun wa abqa.",
+    "explanation": "Allah menegur sikap mengutamakan dunia secara berlebihan karena akhirat jauh lebih baik dan kekal abadi.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-quran-02-q12",
+    "skill_id": "pai-C-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "mcq",
+    "prompt": "Di akhir Surah Al-A'la, Allah menyebut bahwa pesan ketakwaan dan keberuntungan akhirat tersebut juga tercantum dalam suhuf (lembaran kitab) terdahulu, yaitu suhuf ...",
+    "audio_text": "Di akhir Surah Al-A'la, Allah menyebut bahwa pesan ketakwaan tersebut juga tercantum dalam suhuf terdahulu, yaitu suhuf siapa?",
+    "options": [
+      "Nabi Ibrahim a.s. dan Nabi Musa a.s.",
+      "Nabi Sulaiman a.s. dan Nabi Yunus a.s.",
+      "Nabi Nuh a.s. dan Nabi Yusuf a.s.",
+      "Nabi Zakaria a.s. dan Nabi Yahya a.s."
+    ],
+    "answer": "Nabi Ibrahim a.s. dan Nabi Musa a.s.",
+    "hint": "Disebutkan pada ayat terakhir: Suhufi Ibrahima wa Musa.",
+    "explanation": "Ayat ke-19 Surah Al-A'la menegaskan kesatuan ajaran tauhid dan akhlak dalam suhuf Nabi Ibrahim a.s. dan Nabi Musa a.s.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-quran-02-q13",
+    "skill_id": "pai-C-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "match",
+    "prompt": "Pasangkan nikmat yang Allah ingatkan kepada Nabi Muhammad saw. dalam Surah Ad-Duha!",
+    "audio_text": "Pasangkan nikmat yang Allah ingatkan kepada Nabi Muhammad saw. dalam Surah Ad-Duha.",
+    "options": [
+      "Dahulu yatim=Lalu Allah melindungi dan memelihara beliau",
+      "Dahulu bingung mencari kebenaran=Lalu Allah memberi petunjuk wahyu",
+      "Dahulu serba kekurangan=Lalu Allah memberikan kecukupan"
+    ],
+    "answer": "Dahulu yatim=Lalu Allah melindungi dan memelihara beliau|Dahulu bingung mencari kebenaran=Lalu Allah memberi petunjuk wahyu|Dahulu serba kekurangan=Lalu Allah memberikan kecukupan",
+    "hint": "Perhatikan ayat 6 hingga 8 dalam Surah Ad-Duha.",
+    "explanation": "Allah mengingatkan tiga nikmat besar kepada Nabi saw. agar beliau selalu bersyukur dan menyayangi sesama.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-quran-02-q14",
+    "skill_id": "pai-C-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "match",
+    "prompt": "Pasangkan isi pokok Surah Al-A'la dengan penjelasan yang sesuai!",
+    "audio_text": "Pasangkan isi pokok Surah Al-A'la dengan penjelasan yang sesuai.",
+    "options": [
+      "Sabbihisma rabbikal a'la=Perintah bertasbih menyucikan nama Allah",
+      "Alladzi khalaqa fasawwa=Allah menciptakan lalu menyempurnakan ciptaan-Nya",
+      "Sanuqri'uka fala tansa=Allah menjamin Nabi saw. hafal wahyu Al-Qur'an",
+      "Wal-akhiratu khairun wa abqa=Akhirat lebih baik dan lebih kekal daripada dunia"
+    ],
+    "answer": "Sabbihisma rabbikal a'la=Perintah bertasbih menyucikan nama Allah|Alladzi khalaqa fasawwa=Allah menciptakan lalu menyempurnakan ciptaan-Nya|Sanuqri'uka fala tansa=Allah menjamin Nabi saw. hafal wahyu Al-Qur'an|Wal-akhiratu khairun wa abqa=Akhirat lebih baik dan lebih kekal daripada dunia",
+    "hint": "Hubungkan penggalan ayat Surah Al-A'la dengan kandungan maknanya.",
+    "explanation": "Surah Al-A'la mencakup perintah bertasbih, bukti kekuasaan Allah, jaminan hafalan wahyu, dan keutamaan akhirat.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-quran-02-q15",
+    "skill_id": "pai-C-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "order",
+    "prompt": "Urutkan tiga perintah akhlak di bagian akhir Surah Ad-Duha (ayat 9 hingga 11)!",
+    "audio_text": "Urutkan tiga perintah akhlak di bagian akhir Surah Ad-Duha dari ayat sembilan hingga sebelas.",
+    "options": [
+      "Terhadap nikmat Allah hendaklah engkau syukuri dan nyatakan",
+      "Terhadap anak yatim janganlah berlaku sewenang-wenang",
+      "Terhadap orang yang meminta janganlah engkau menghardik"
+    ],
+    "answer": "Terhadap anak yatim janganlah berlaku sewenang-wenang,Terhadap orang yang meminta janganlah engkau menghardik,Terhadap nikmat Allah hendaklah engkau syukuri dan nyatakan",
+    "hint": "Dimulai dari larangan menyakiti anak yatim, lalu peminta-minta, lalu bersyukur.",
+    "explanation": "Tiga pesan penutup Surah Ad-Duha berurutan: sayangi anak yatim, santuni peminta bantuan, dan syukuri nikmat Allah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-quran-02-q16",
+    "skill_id": "pai-C-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "order",
+    "prompt": "Urutkan tiga syarat orang yang beruntung menurut Surah Al-A'la ayat 14 dan 15!",
+    "audio_text": "Urutkan tiga syarat orang yang beruntung menurut Surah Al-A'la ayat empat belas dan lima belas.",
+    "options": [
+      "Lalu ia mengerjakan salat",
+      "Menyucikan diri dari dosa dan syirik",
+      "Mengingat dan menyebut nama Allah"
+    ],
+    "answer": "Menyucikan diri dari dosa dan syirik,Mengingat dan menyebut nama Allah,Lalu ia mengerjakan salat",
+    "hint": "Tazakka (menyucikan diri), dzakara (berzikir), lalu shalla (salat).",
+    "explanation": "Dalam Surah Al-A'la ayat 14-15 urutannya adalah menyucikan diri, berzikir kepada Allah, kemudian melaksanakan salat.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-quran-02-q17",
+    "skill_id": "pai-C-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "mcq",
+    "prompt": "Alya merasa sedih karena nilai ulangan matematikanya turun meskipun sudah belajar. Pelajaran dari Surah Ad-Duha yang tepat untuk menguatkan Alya adalah ...",
+    "audio_text": "Alya merasa sedih karena nilai ulangan matematikanya turun meskipun sudah belajar. Pelajaran dari Surah Ad-Duha yang tepat untuk menguatkan Alya adalah apa?",
+    "options": [
+      "Tetap optimis berdoa dan berusaha karena Allah tidak meninggalkan hamba yang bersungguh-sungguh",
+      "Berhenti belajar matematika karena hasilnya pasti sama saja",
+      "Menyalahkan teman sebangku yang mendapat nilai lebih tinggi",
+      "Menyembunyikan kertas ulangan agar tidak diketahui orang tua"
+    ],
+    "answer": "Tetap optimis berdoa dan berusaha karena Allah tidak meninggalkan hamba yang bersungguh-sungguh",
+    "hint": "Surah Ad-Duha menanamkan harapan bahwa hari esok bisa lebih baik.",
+    "explanation": "Surah Ad-Duha menumbuhkan optimisme dan prasangka baik kepada Allah saat menghadapi kesulitan.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-quran-02-q18",
+    "skill_id": "pai-C-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "mcq",
+    "prompt": "Hubungan antara pesan Surah Ad-Duha ayat 4 dan Surah Al-A'la ayat 17 yang paling tepat adalah ...",
+    "audio_text": "Hubungan antara pesan Surah Ad-Duha ayat empat dan Surah Al-A'la ayat tujuh belas yang paling tepat adalah apa?",
+    "options": [
+      "Keduanya menegaskan bahwa akhirat lebih baik dan lebih kekal dibandingkan dunia sehingga kita rajin beramal saleh",
+      "Keduanya melarang umat Islam menuntut ilmu pengetahuan di sekolah",
+      "Keduanya menyuruh manusia meninggalkan keluarga dan tinggal di hutan",
+      "Keduanya mengajarkan bahwa dunia dan akhirat tidak ada hubungannya"
+    ],
+    "answer": "Keduanya menegaskan bahwa akhirat lebih baik dan lebih kekal dibandingkan dunia sehingga kita rajin beramal saleh",
+    "hint": "Perhatikan kata khairun dalam kedua ayat tersebut.",
+    "explanation": "Surah Ad-Duha ayat 4 dan Al-A'la ayat 17 sama-sama mengarahkan hati mukmin agar tidak terlena oleh dunia dan mengutamakan akhirat.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-quran-02-q19",
+    "skill_id": "pai-C-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "match",
+    "prompt": "Pasangkan situasi sehari-hari dengan pengamalan pesan Surah Ad-Duha dan Al-A'la!",
+    "audio_text": "Pasangkan situasi sehari-hari dengan pengamalan pesan Surah Ad-Duha dan Al-A'la.",
+    "options": [
+      "Melihat pemandangan alam yang indah=Bertasbih menyucikan nama Allah Yang Maha Tinggi",
+      "Bertemu teman yang kehilangan ayahnya=Menyayangi dan menjaganya tanpa menyakiti hati",
+      "Mendapat rezeki atau prestasi baru=Mengucap Alhamdulillah dan berbagi kebaikan",
+      "Tergoda bermain terus hingga lupa waktu salat=Mengingat akhirat dan segera berwudu untuk salat"
+    ],
+    "answer": "Melihat pemandangan alam yang indah=Bertasbih menyucikan nama Allah Yang Maha Tinggi|Bertemu teman yang kehilangan ayahnya=Menyayangi dan menjaganya tanpa menyakiti hati|Mendapat rezeki atau prestasi baru=Mengucap Alhamdulillah dan berbagi kebaikan|Tergoda bermain terus hingga lupa waktu salat=Mengingat akhirat dan segera berwudu untuk salat",
+    "hint": "Cocokkan kejadian dengan sikap Islami berdasarkan kedua surah.",
+    "explanation": "Pengamalan Surah Ad-Duha dan Al-A'la tampak pada kebiasaan bertasbih, menyayangi yatim, bersyukur, dan menjaga salat.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-quran-02-q20",
+    "skill_id": "pai-C-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "order",
+    "prompt": "Urutkan adab menyikapi nikmat dan ujian hidup sesuai pesan Surah Ad-Duha dan Al-A'la!",
+    "audio_text": "Urutkan adab menyikapi nikmat dan ujian hidup sesuai pesan Surah Ad-Duha dan Al-A'la.",
+    "options": [
+      "Menjadikan setiap nikmat sebagai sarana menolong sesama dan bekal akhirat",
+      "Menyadari bahwa segala nikmat datang dari Allah Yang Maha Tinggi",
+      "Menjaga salat dan zikir baik saat lapang maupun saat diuji"
+    ],
+    "answer": "Menyadari bahwa segala nikmat datang dari Allah Yang Maha Tinggi,Menjaga salat dan zikir baik saat lapang maupun saat diuji,Menjadikan setiap nikmat sebagai sarana menolong sesama dan bekal akhirat",
+    "hint": "Mulai dari kesadaran tauhid, lalu menjaga ibadah, lalu berbagi manfaat.",
+    "explanation": "Kesadaran bahwa semua berasal dari Allah menguatkan ibadah dan mendorong kita berbagi kebaikan untuk bekal akhirat.",
+    "difficulty": 3
+  }
+]

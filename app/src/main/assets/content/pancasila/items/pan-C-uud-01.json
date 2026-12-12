@@ -1,0 +1,324 @@
+[
+  {
+    "id": "pan-C-uud-01-q1",
+    "skill_id": "pan-C-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "mcq",
+    "prompt": "Aturan hidup yang bersumber dari wahyu Tuhan Yang Maha Esa disebut norma ...",
+    "audio_text": "Aturan hidup yang bersumber dari wahyu Tuhan Yang Maha Esa disebut norma apa?",
+    "options": ["Norma agama", "Norma hukum", "Norma kesopanan", "Norma kesusilaan"],
+    "answer": "Norma agama",
+    "hint": "Norma ini berkaitan erat dengan ibadah dan ajaran iman.",
+    "explanation": "Norma agama bersumber dari kitab suci atau wahyu Tuhan sebagai pedoman hidup umat beragama.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-uud-01-q2",
+    "skill_id": "pan-C-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "mcq",
+    "prompt": "Norma yang bersumber dari suara hati nurani manusia tentang baik dan buruk adalah norma ...",
+    "audio_text": "Norma yang bersumber dari suara hati nurani manusia tentang baik dan buruk adalah norma apa?",
+    "options": ["Norma kesusilaan", "Norma hukum", "Norma kesopanan", "Norma adat"],
+    "answer": "Norma kesusilaan",
+    "hint": "Jika dilanggar, orang akan merasa bersalah atau menyesal dalam hatinya.",
+    "explanation": "Norma kesusilaan lahir dari hati nurani manusia, misalnya berkata jujur dan tidak menyakiti orang lain.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-uud-01-q3",
+    "skill_id": "pan-C-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "mcq",
+    "prompt": "Mengucapkan permisi saat berjalan melewati orang yang lebih tua merupakan contoh penerapan norma ...",
+    "audio_text": "Mengucapkan permisi saat berjalan melewati orang yang lebih tua merupakan contoh penerapan norma apa?",
+    "options": ["Norma kesopanan", "Norma hukum", "Norma agama", "Norma kesusilaan"],
+    "answer": "Norma kesopanan",
+    "hint": "Norma ini lahir dari kebiasaan pergaulan dan tata krama masyarakat setempat.",
+    "explanation": "Tata krama dalam bergaul, seperti mengucapkan salam dan permisi, termasuk norma kesopanan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-uud-01-q4",
+    "skill_id": "pan-C-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "mcq",
+    "prompt": "Norma yang dibuat oleh lembaga negara resmi, bersifat memaksa, dan memiliki sanksi tegas adalah norma ...",
+    "audio_text": "Norma yang dibuat oleh lembaga negara resmi, bersifat memaksa, dan memiliki sanksi tegas adalah norma apa?",
+    "options": ["Norma hukum", "Norma kesopanan", "Norma kesusilaan", "Norma agama"],
+    "answer": "Norma hukum",
+    "hint": "Contohnya adalah undang-undang lalu lintas yang pelanggarnya bisa didenda.",
+    "explanation": "Norma hukum ditetapkan negara dengan aturan tertulis dan sanksi tegas bagi siapa pun yang melanggar.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-uud-01-q5",
+    "skill_id": "pan-C-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "mcq",
+    "prompt": "Berhenti saat lampu lalu lintas menyala merah merupakan wujud ketaatan terhadap ...",
+    "audio_text": "Berhenti saat lampu lalu lintas menyala merah merupakan wujud ketaatan terhadap norma apa?",
+    "options": ["Norma hukum", "Norma kesusilaan", "Norma kesopanan", "Norma kebiasaan"],
+    "answer": "Norma hukum",
+    "hint": "Aturan jalan raya diatur dalam undang-undang lalu lintas negara.",
+    "explanation": "Mematuhi rambu lalu lintas adalah pelaksanaan norma hukum demi keselamatan bersama di jalan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-uud-01-q6",
+    "skill_id": "pan-C-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "mcq",
+    "prompt": "Manfaat utama adanya norma dalam kehidupan bermasyarakat adalah ...",
+    "audio_text": "Apa manfaat utama adanya norma dalam kehidupan bermasyarakat?",
+    "options": [
+      "Menciptakan ketertiban, keamanan, dan keharmonisan",
+      "Membatasi anak bermain di lingkungan rumah",
+      "Menambah jumlah hukuman bagi warga",
+      "Membuat semua warga memiliki pekerjaan yang sama"
+    ],
+    "answer": "Menciptakan ketertiban, keamanan, dan keharmonisan",
+    "hint": "Bayangkan apa yang terjadi jika di jalan raya tidak ada aturan.",
+    "explanation": "Norma menjadi pedoman perilaku agar masyarakat hidup tertib, aman, adil, dan rukun.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-uud-01-q7",
+    "skill_id": "pan-C-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "match",
+    "prompt": "Pasangkan keempat norma dengan sumber aturannya!",
+    "audio_text": "Pasangkan keempat jenis norma dengan sumber aturannya.",
+    "options": [
+      "Norma agama=Kitab suci dan ajaran Tuhan",
+      "Norma kesusilaan=Hati nurani manusia",
+      "Norma kesopanan=Tata krama pergaulan masyarakat",
+      "Norma hukum=Peraturan resmi lembaga negara"
+    ],
+    "answer": "Norma agama=Kitab suci dan ajaran Tuhan|Norma kesusilaan=Hati nurani manusia|Norma kesopanan=Tata krama pergaulan masyarakat|Norma hukum=Peraturan resmi lembaga negara",
+    "hint": "Bedakan antara sumber dari Tuhan, hati nurani, masyarakat, dan negara.",
+    "explanation": "Setiap norma memiliki sumber berbeda: Tuhan (agama), hati nurani (kesusilaan), masyarakat (kesopanan), dan negara (hukum).",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-uud-01-q8",
+    "skill_id": "pan-C-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "order",
+    "prompt": "Urutkan langkah bersikap tertib saat mengantre membeli makanan di kantin sekolah!",
+    "audio_text": "Urutkan langkah bersikap tertib saat mengantre membeli makanan di kantin sekolah.",
+    "options": [
+      "Mengambil makanan setelah dilayani dengan sopan",
+      "Berdiri di barisan paling belakang",
+      "Menunggu giliran dengan sabar tanpa menyerobot",
+      "Mengucapkan terima kasih kepada penjual"
+    ],
+    "answer": "Berdiri di barisan paling belakang,Menunggu giliran dengan sabar tanpa menyerobot,Mengambil makanan setelah dilayani dengan sopan,Mengucapkan terima kasih kepada penjual",
+    "hint": "Mulai saat baru tiba di kantin hingga selesai dilayani.",
+    "explanation": "Antre yang tertib dan ucapan terima kasih mencerminkan norma kesopanan dan keadilan di sekolah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-uud-01-q9",
+    "skill_id": "pan-C-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "mcq",
+    "prompt": "Sanksi yang langsung dirasakan oleh pelanggar norma kesusilaan adalah ...",
+    "audio_text": "Apa sanksi yang langsung dirasakan oleh pelanggar norma kesusilaan?",
+    "options": [
+      "Rasa bersalah dan penyesalan di dalam hati",
+      "Denda uang dari petugas lalu lintas",
+      "Hukuman penjara dari pengadilan",
+      "Dikeluarkan dari negara"
+    ],
+    "answer": "Rasa bersalah dan penyesalan di dalam hati",
+    "hint": "Norma kesusilaan berasal dari hati nurani.",
+    "explanation": "Pelanggar norma kesusilaan mengalami sanksi batin berupa rasa bersalah, malu, atau gelisah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-uud-01-q10",
+    "skill_id": "pan-C-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "mcq",
+    "prompt": "Sanksi sosial seperti teguran atau cemoohan masyarakat biasanya diterima oleh pelanggar ...",
+    "audio_text": "Sanksi sosial seperti teguran atau cemoohan masyarakat biasanya diterima oleh pelanggar norma apa?",
+    "options": ["Norma kesopanan", "Norma hukum", "Norma lalu lintas", "Norma perundang-undangan"],
+    "answer": "Norma kesopanan",
+    "hint": "Norma ini dijaga oleh kebiasaan pergaulan masyarakat setempat.",
+    "explanation": "Pelanggar norma kesopanan mendapat sanksi sosial dari lingkungan sekitar, seperti teguran atau rasa malu.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-uud-01-q11",
+    "skill_id": "pan-C-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "mcq",
+    "prompt": "Rani menemukan dompet terjatuh di halaman sekolah, lalu segera menyerahkannya kepada guru untuk dikembalikan. Sikap Rani sesuai dengan ...",
+    "audio_text": "Rani menemukan dompet terjatuh di halaman sekolah dan menyerahkannya kepada guru. Sikap Rani sesuai dengan norma apa?",
+    "options": ["Norma kesusilaan", "Norma lalu lintas", "Norma berpakaian", "Norma olahraga"],
+    "answer": "Norma kesusilaan",
+    "hint": "Kejujuran muncul dari bisikan hati nurani yang baik.",
+    "explanation": "Mengembalikan barang milik orang lain dengan jujur adalah cerminan nyata norma kesusilaan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-uud-01-q12",
+    "skill_id": "pan-C-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "mcq",
+    "prompt": "Mengapa aturan kesopanan bisa berbeda antara satu daerah dan daerah lainnya?",
+    "audio_text": "Mengapa aturan kesopanan bisa berbeda antara satu daerah dan daerah lainnya?",
+    "options": [
+      "Karena norma kesopanan lahir dari kebiasaan dan adat masyarakat setempat",
+      "Karena setiap daerah memiliki kitab suci yang berbeda-beda",
+      "Karena norma kesopanan ditulis oleh pemerintah kota saja",
+      "Karena anak-anak bebas mengubah aturan setiap hari"
+    ],
+    "answer": "Karena norma kesopanan lahir dari kebiasaan dan adat masyarakat setempat",
+    "hint": "Setiap daerah memiliki adat dan tata krama khas yang dihormati warganya.",
+    "explanation": "Norma kesopanan tumbuh dari kebiasaan pergaulan suatu masyarakat sehingga caranya dapat berbeda antarwilayah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-uud-01-q13",
+    "skill_id": "pan-C-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "mcq",
+    "prompt": "Contoh pelaksanaan kewajiban siswa terhadap norma aturan di sekolah adalah ...",
+    "audio_text": "Manakah contoh pelaksanaan kewajiban siswa terhadap norma aturan di sekolah?",
+    "options": [
+      "Datang tepat waktu dan mengikuti tata tertib sekolah",
+      "Memilih teman bermain dari satu daerah saja",
+      "Membawa mainan mahal ke dalam ruang kelas",
+      "Menunda tugas piket kebersihan sampai minggu depan"
+    ],
+    "answer": "Datang tepat waktu dan mengikuti tata tertib sekolah",
+    "hint": "Pilih sikap yang mendukung ketertiban belajar bersama di sekolah.",
+    "explanation": "Datang tepat waktu dan menaati tata tertib adalah wujud kepatuhan siswa pada aturan sekolah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-uud-01-q14",
+    "skill_id": "pan-C-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "mcq",
+    "prompt": "Ciri khusus yang membedakan norma hukum dari tiga norma lainnya adalah ...",
+    "audio_text": "Apa ciri khusus yang membedakan norma hukum dari tiga norma lainnya?",
+    "options": [
+      "Tertulis secara resmi dan memiliki sanksi tegas yang dapat dipaksakan negara",
+      "Hanya berlaku di lingkungan keluarga inti saja",
+      "Sanksinya berupa rasa menyesal tanpa aturan tertulis",
+      "Boleh diikuti atau ditinggalkan sesuai keinginan warga"
+    ],
+    "answer": "Tertulis secara resmi dan memiliki sanksi tegas yang dapat dipaksakan negara",
+    "hint": "Penegakan norma hukum dibantu oleh aparat seperti polisi dan pengadilan.",
+    "explanation": "Norma hukum bersifat mengikat semua warga negara dengan sanksi tegas dan nyata.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-uud-01-q15",
+    "skill_id": "pan-C-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "match",
+    "prompt": "Pasangkan contoh perilaku berikut dengan jenis normanya!",
+    "audio_text": "Pasangkan contoh perilaku berikut dengan jenis normanya.",
+    "options": [
+      "Berdoa sebelum makan sesuai ajaran iman=Norma agama",
+      "Meminta maaf dengan tulus setelah berbuat salah=Norma kesusilaan",
+      "Mengetuk pintu sebelum masuk ruangan=Norma kesopanan",
+      "Membayar pajak tepat waktu=Norma hukum"
+    ],
+    "answer": "Berdoa sebelum makan sesuai ajaran iman=Norma agama|Meminta maaf dengan tulus setelah berbuat salah=Norma kesusilaan|Mengetuk pintu sebelum masuk ruangan=Norma kesopanan|Membayar pajak tepat waktu=Norma hukum",
+    "hint": "Cocokkan perilaku dengan sumbernya: ibadah, hati nurani, tata krama, dan aturan negara.",
+    "explanation": "Berdoa termasuk norma agama, meminta maaf tulus norma kesusilaan, mengetuk pintu norma kesopanan, dan membayar pajak norma hukum.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-uud-01-q16",
+    "skill_id": "pan-C-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "order",
+    "prompt": "Urutkan langkah penyelesaian yang baik saat kamu tidak sengaja melanggar aturan di rumah!",
+    "audio_text": "Urutkan langkah penyelesaian yang baik saat kamu tidak sengaja melanggar aturan di rumah.",
+    "options": [
+      "Memperbaiki kesalahan agar tidak terulang",
+      "Menyadari kesalahan dengan jujur",
+      "Meminta maaf kepada orang tua"
+    ],
+    "answer": "Menyadari kesalahan dengan jujur,Meminta maaf kepada orang tua,Memperbaiki kesalahan agar tidak terulang",
+    "hint": "Dimulai dari kejujuran pada diri sendiri, lalu ucapan, lalu tindakan nyata.",
+    "explanation": "Mengakui kesalahan, meminta maaf kepada orang tua, dan memperbaiki sikap mencerminkan kematangan mematuhi norma.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-uud-01-q17",
+    "skill_id": "pan-C-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "mcq",
+    "prompt": "Perbuatan mencuri barang milik orang lain melanggar beberapa norma sekaligus, yaitu ...",
+    "audio_text": "Perbuatan mencuri barang milik orang lain melanggar beberapa norma sekaligus. Norma apa sajakah itu?",
+    "options": [
+      "Norma agama, norma kesusilaan, dan norma hukum",
+      "Norma kesopanan dan aturan olahraga saja",
+      "Norma lalu lintas dan norma berpakaian saja",
+      "Tidak melanggar norma apa pun jika tidak ketahuan"
+    ],
+    "answer": "Norma agama, norma kesusilaan, dan norma hukum",
+    "hint": "Mencuri dilarang ajaran agama, bertentangan dengan hati nurani, dan diancam pidana negara.",
+    "explanation": "Keempat norma saling mendukung; mencuri melanggar larangan agama, hati nurani (kesusilaan), serta hukum negara.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-C-uud-01-q18",
+    "skill_id": "pan-C-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "mcq",
+    "prompt": "Ketika di kelas ada teman yang lupa membawa pensil, meminjamkan pensil cadangan menunjukkan bahwa aturan kebaikan hati telah menjadi ...",
+    "audio_text": "Ketika di kelas ada teman yang lupa membawa pensil, meminjamkan pensil cadangan menunjukkan sikap sesuai norma apa?",
+    "options": [
+      "Kesadaran dari hati nurani sesuai norma kesusilaan",
+      "Kewajiban hukum yang diawasi polisi",
+      "Paksaan dari papan pengumuman sekolah",
+      "Aturan baru yang hanya berlaku saat ujian"
+    ],
+    "answer": "Kesadaran dari hati nurani sesuai norma kesusilaan",
+    "hint": "Membantu teman lahir dari kepedulian hati nurani tanpa perlu dipaksa.",
+    "explanation": "Kepedulian menolong sesama menunjukkan norma kesusilaan telah tumbuh sebagai kesadaran diri.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-C-uud-01-q19",
+    "skill_id": "pan-C-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "match",
+    "prompt": "Pasangkan setiap norma dengan contoh akibat jika norma tersebut diabaikan!",
+    "audio_text": "Pasangkan setiap norma dengan contoh akibat jika norma tersebut diabaikan.",
+    "options": [
+      "Norma hukum=Mendapat surat tilang saat menerobos lampu merah",
+      "Norma kesopanan=Ditegur karena berbicara kasar kepada tamu",
+      "Norma kesusilaan=Merasa gelisah karena berbohong kepada teman"
+    ],
+    "answer": "Norma hukum=Mendapat surat tilang saat menerobos lampu merah|Norma kesopanan=Ditegur karena berbicara kasar kepada tamu|Norma kesusilaan=Merasa gelisah karena berbohong kepada teman",
+    "hint": "Perhatikan jenis sanksinya: tilang dari petugas, teguran masyarakat, dan gelisah di hati.",
+    "explanation": "Setiap norma memiliki sanksi khas sesuai sifat dan sumber aturannya.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-C-uud-01-q20",
+    "skill_id": "pan-C-uud-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "order",
+    "prompt": "Urutkan penerapan norma dari lingkungan terdekat hingga lingkup negara!",
+    "audio_text": "Urutkan penerapan norma dari lingkungan terdekat hingga lingkup negara.",
+    "options": [
+      "Menaati rambu lalu lintas di jalan raya",
+      "Menjaga tata tertib piket di kelas",
+      "Merapikan kamar dan menghormati orang tua di rumah"
+    ],
+    "answer": "Merapikan kamar dan menghormati orang tua di rumah,Menjaga tata tertib piket di kelas,Menaati rambu lalu lintas di jalan raya",
+    "hint": "Mulai dari lingkungan keluarga, lalu sekolah, lalu masyarakat luas/negara.",
+    "explanation": "Kepatuhan terhadap norma dimulai dari rumah, berlanjut ke sekolah, dan meluas ke aturan negara di jalan raya.",
+    "difficulty": 3
+  }
+]

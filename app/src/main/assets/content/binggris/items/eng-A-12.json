@@ -1,0 +1,358 @@
+[
+  {
+    "id": "eng-A-12-q1",
+    "skill_id": "eng-A-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Bahasa Inggris dari hewan \"Kucing\" adalah ...",
+    "audio_text": "Bahasa Inggris dari hewan Kucing adalah apa? Pilih: Cat, Dog, Bird, atau Fish.",
+    "options": [
+      "Cat",
+      "Dog",
+      "Bird",
+      "Fish"
+    ],
+    "answer": "Cat",
+    "hint": "Hewan peliharaan berbulu yang mengeong.",
+    "explanation": "Cat artinya kucing.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-12-q2",
+    "skill_id": "eng-A-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Hewan yang bertelinga panjang dan suka makan wortel disebut \"Rabbit\". Artinya adalah ...",
+    "audio_text": "Arti kata Rabbit dalam bahasa Indonesia adalah apa? Pilih: Kelinci, Bebek, Sapi, atau Ayam.",
+    "options": [
+      "Kelinci",
+      "Bebek",
+      "Sapi",
+      "Ayam"
+    ],
+    "answer": "Kelinci",
+    "hint": "Hewan ini bergerak dengan cara melompat.",
+    "explanation": "Rabbit artinya kelinci.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-12-q3",
+    "skill_id": "eng-A-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Bahasa Inggris untuk \"Burung\" yang bisa terbang di langit adalah ...",
+    "audio_text": "Bahasa Inggris untuk Burung yang bisa terbang di langit adalah apa? Pilih: Bird, Duck, Goat, atau Cow.",
+    "options": [
+      "Bird",
+      "Duck",
+      "Goat",
+      "Cow"
+    ],
+    "answer": "Bird",
+    "hint": "Memiliki dua sayap dan paruh.",
+    "explanation": "Bird artinya burung.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-12-q4",
+    "skill_id": "eng-A-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Arti kata \"Elephant\" dalam bahasa Indonesia adalah ...",
+    "audio_text": "Arti kata Elephant dalam bahasa Indonesia adalah apa? Pilih: Gajah, Singa, Monyet, atau Harimau.",
+    "options": [
+      "Gajah",
+      "Singa",
+      "Monyet",
+      "Harimau"
+    ],
+    "answer": "Gajah",
+    "hint": "Hewan darat berukuran besar yang memiliki belalai panjang.",
+    "explanation": "Elephant artinya gajah.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-12-q5",
+    "skill_id": "eng-A-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Hewan penghasil susu yang dalam bahasa Inggris disebut \"Cow\" adalah ...",
+    "audio_text": "Arti kata Cow dalam bahasa Indonesia adalah apa? Pilih: Sapi, Kambing, Bebek, atau Anjing.",
+    "options": [
+      "Sapi",
+      "Kambing",
+      "Bebek",
+      "Anjing"
+    ],
+    "answer": "Sapi",
+    "hint": "Suaranya berbunyi moo.",
+    "explanation": "Cow artinya sapi.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-12-q6",
+    "skill_id": "eng-A-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Bahasa Inggris dari hewan air \"Ikan\" adalah ...",
+    "audio_text": "Bahasa Inggris dari hewan air Ikan adalah apa? Pilih: Fish, Frog, Duck, atau Cat.",
+    "options": [
+      "Fish",
+      "Frog",
+      "Duck",
+      "Cat"
+    ],
+    "answer": "Fish",
+    "hint": "Berenang di kolam atau laut memakai sirip.",
+    "explanation": "Fish artinya ikan.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-12-q7",
+    "skill_id": "eng-A-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Arti kata \"Duck\" dalam bahasa Indonesia adalah ...",
+    "audio_text": "Arti kata Duck dalam bahasa Indonesia adalah apa? Pilih: Bebek, Ayam, Burung, atau Kambing.",
+    "options": [
+      "Bebek",
+      "Ayam",
+      "Burung",
+      "Kambing"
+    ],
+    "answer": "Bebek",
+    "hint": "Hewan bersayap yang suka berenang di kolam dan bersuara kwek-kwek.",
+    "explanation": "Duck artinya bebek atau itik.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-12-q8",
+    "skill_id": "eng-A-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Arti kata \"Monkey\" adalah ...",
+    "audio_text": "Arti kata Monkey adalah apa? Pilih: Monyet, Singa, Semut, atau Kupu-kupu.",
+    "options": [
+      "Monyet",
+      "Singa",
+      "Semut",
+      "Kupu-kupu"
+    ],
+    "answer": "Monyet",
+    "hint": "Hewan yang pandai memanjat pohon dan suka makan pisang.",
+    "explanation": "Monkey artinya monyet atau kera.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-12-q9",
+    "skill_id": "eng-A-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Kalimat \"The bird can fly\" artinya burung bisa ...",
+    "audio_text": "Kalimat The bird can fly artinya burung bisa apa? Pilih: Terbang, Berenang, Melompat, atau Berlari.",
+    "options": [
+      "Terbang",
+      "Berenang",
+      "Melompat",
+      "Berlari"
+    ],
+    "answer": "Terbang",
+    "hint": "Fly berarti terbang menggunakan sayap.",
+    "explanation": "The bird can fly artinya Burung itu bisa terbang.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-12-q10",
+    "skill_id": "eng-A-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Ikan hidup di air. Kalimat yang benar adalah \"The fish can ...\"",
+    "audio_text": "Lengkapi kalimat The fish can titik-titik. Pilih: Swim, Fly, Climb, atau Sing.",
+    "options": [
+      "Swim",
+      "Fly",
+      "Climb",
+      "Sing"
+    ],
+    "answer": "Swim",
+    "hint": "Kata swim berarti berenang.",
+    "explanation": "The fish can swim artinya Ikan itu bisa berenang.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-12-q11",
+    "skill_id": "eng-A-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Arti kalimat \"An elephant is big\" adalah ...",
+    "audio_text": "Arti kalimat An elephant is big adalah apa? Pilih: Gajah itu besar, Semut itu kecil, Kucing itu lucu, atau Singa itu cepat.",
+    "options": [
+      "Gajah itu besar",
+      "Semut itu kecil",
+      "Kucing itu lucu",
+      "Singa itu cepat"
+    ],
+    "answer": "Gajah itu besar",
+    "hint": "Big artinya besar.",
+    "explanation": "An elephant is big artinya Seekor gajah itu besar.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-12-q12",
+    "skill_id": "eng-A-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Kalimat bahasa Inggris untuk \"Saya mempunyai seekor kucing\" adalah ...",
+    "audio_text": "Kalimat bahasa Inggris untuk Saya mempunyai seekor kucing adalah apa? Pilih: I have a cat, I am a cat, I like a cow, atau It is a dog.",
+    "options": [
+      "I have a cat",
+      "I am a cat",
+      "I like a cow",
+      "It is a dog"
+    ],
+    "answer": "I have a cat",
+    "hint": "Have artinya mempunyai.",
+    "explanation": "I have a cat artinya Saya mempunyai seekor kucing.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-12-q13",
+    "skill_id": "eng-A-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan nama hewan dalam bahasa Inggris dengan artinya!",
+    "audio_text": "Pasangkan nama hewan dengan artinya: Dog, Goat, Lion, dan Butterfly.",
+    "options": [
+      "Dog=Anjing",
+      "Goat=Kambing",
+      "Lion=Singa",
+      "Butterfly=Kupu-kupu"
+    ],
+    "answer": "Dog=Anjing|Goat=Kambing|Lion=Singa|Butterfly=Kupu-kupu",
+    "hint": "Ingat ciri khas masing-masing hewan.",
+    "explanation": "Dog = Anjing, Goat = Kambing, Lion = Singa, dan Butterfly = Kupu-kupu.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-12-q14",
+    "skill_id": "eng-A-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan hewan dengan kemampuannya dalam bahasa Inggris!",
+    "audio_text": "Pasangkan hewan dengan kemampuannya: Bird, Fish, dan Rabbit.",
+    "options": [
+      "Bird=Can fly",
+      "Fish=Can swim",
+      "Rabbit=Can jump"
+    ],
+    "answer": "Bird=Can fly|Fish=Can swim|Rabbit=Can jump",
+    "hint": "Fly = terbang, swim = berenang, jump = melompat.",
+    "explanation": "Burung bisa terbang (can fly), ikan bisa berenang (can swim), dan kelinci bisa melompat (can jump).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-12-q15",
+    "skill_id": "eng-A-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "order",
+    "prompt": "Susun kata berikut menjadi kalimat \"Itu adalah seekor gajah\"!",
+    "audio_text": "Susun kata berikut menjadi kalimat Itu adalah seekor gajah: an, is, It, elephant.",
+    "options": [
+      "an",
+      "is",
+      "It",
+      "elephant"
+    ],
+    "answer": "It,is,an,elephant",
+    "hint": "Mulai dengan kata It lalu is.",
+    "explanation": "Kalimat yang benar adalah It is an elephant.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-12-q16",
+    "skill_id": "eng-A-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "order",
+    "prompt": "Susun kata berikut menjadi kalimat \"Burung itu bisa terbang\"!",
+    "audio_text": "Susun kata berikut menjadi kalimat Burung itu bisa terbang: fly, can, The bird.",
+    "options": [
+      "fly",
+      "can",
+      "The bird"
+    ],
+    "answer": "The bird,can,fly",
+    "hint": "Mulai dengan The bird lalu can.",
+    "explanation": "Kalimat yang benar adalah The bird can fly.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-12-q17",
+    "skill_id": "eng-A-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Kalimat \"A cow has four legs\" artinya seekor sapi mempunyai ...",
+    "audio_text": "Kalimat A cow has four legs artinya seekor sapi mempunyai apa? Pilih: Empat kaki, Dua sayap, Empat telinga, atau Dua tanduk.",
+    "options": [
+      "Empat kaki",
+      "Dua sayap",
+      "Empat telinga",
+      "Dua tanduk"
+    ],
+    "answer": "Empat kaki",
+    "hint": "Four artinya empat dan legs artinya kaki.",
+    "explanation": "A cow has four legs artinya Seekor sapi mempunyai empat kaki.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-A-12-q18",
+    "skill_id": "eng-A-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Pilih kalimat deskripsi yang paling benar tentang semut (ant)!",
+    "audio_text": "Pilih kalimat deskripsi yang paling benar tentang semut atau ant! Pilih: An ant is small, An ant is big, An ant can swim, atau An ant has two wings.",
+    "options": [
+      "An ant is small",
+      "An ant is big",
+      "An ant can swim",
+      "An ant has two wings"
+    ],
+    "answer": "An ant is small",
+    "hint": "Small adalah lawan kata dari big.",
+    "explanation": "Semut berukuran kecil sehingga kalimat yang tepat adalah An ant is small.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-A-12-q19",
+    "skill_id": "eng-A-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan kalimat sederhana berikut dengan arti bahasa Indonesianya!",
+    "audio_text": "Pasangkan kalimat berikut dengan artinya: The rabbit eats carrots, The monkey climbs a tree, dan The duck swims in the pond.",
+    "options": [
+      "The rabbit eats carrots=Kelinci makan wortel",
+      "The monkey climbs a tree=Monyet memanjat pohon",
+      "The duck swims in the pond=Bebek berenang di kolam"
+    ],
+    "answer": "The rabbit eats carrots=Kelinci makan wortel|The monkey climbs a tree=Monyet memanjat pohon|The duck swims in the pond=Bebek berenang di kolam",
+    "hint": "Eats = makan, climbs = memanjat, swims = berenang.",
+    "explanation": "Rabbit makan wortel, monkey memanjat pohon, dan duck berenang di kolam.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-A-12-q20",
+    "skill_id": "eng-A-12-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "order",
+    "prompt": "Susun kata berikut menjadi kalimat \"Kelinci itu makan wortel\"!",
+    "audio_text": "Susun kata berikut menjadi kalimat Kelinci itu makan wortel: eats, The rabbit, carrots.",
+    "options": [
+      "eats",
+      "The rabbit",
+      "carrots"
+    ],
+    "answer": "The rabbit,eats,carrots",
+    "hint": "Mulai dengan The rabbit lalu eats.",
+    "explanation": "Kalimat yang benar adalah The rabbit eats carrots.",
+    "difficulty": 3
+  }
+]

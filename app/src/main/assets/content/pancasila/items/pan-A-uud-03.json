@@ -1,0 +1,358 @@
+[
+  {
+    "id": "pan-A-uud-03-q1",
+    "skill_id": "pan-A-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "mcq",
+    "prompt": "Aturan di rumah harus dipatuhi oleh ...",
+    "audio_text": "Aturan di rumah harus dipatuhi oleh siapa? Pilih: Seluruh anggota keluarga, Anak bungsu saja, Ayah dan ibu saja, atau Tamu yang datang sebentar.",
+    "options": [
+      "Seluruh anggota keluarga",
+      "Anak bungsu saja",
+      "Ayah dan ibu saja",
+      "Tamu yang datang sebentar"
+    ],
+    "answer": "Seluruh anggota keluarga",
+    "hint": "Ayah, ibu, kakak, dan adik sama-sama tinggal di rumah.",
+    "explanation": "Setiap anggota keluarga wajib mematuhi aturan agar kehidupan di rumah berjalan tertib dan rukun.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-uud-03-q2",
+    "skill_id": "pan-A-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "mcq",
+    "prompt": "Contoh tanggung jawab anak Kelas 2 di rumah pada pagi hari adalah ...",
+    "audio_text": "Contoh tanggung jawab anak Kelas 2 di rumah pada pagi hari adalah apa? Pilih: Merapikan selimut dan bantal sendiri, Menunggu ibu membereskan tas, Membuang sampah ke bawah kasur, atau Bermain gim sampai siang.",
+    "options": [
+      "Merapikan selimut dan bantal sendiri",
+      "Menunggu ibu membereskan tas",
+      "Membuang sampah ke bawah kasur",
+      "Bermain gim sampai siang"
+    ],
+    "answer": "Merapikan selimut dan bantal sendiri",
+    "hint": "Tugas ringan di kamar dapat dikerjakan sendiri tanpa disuruh.",
+    "explanation": "Merapikan tempat tidur sendiri melatih anak Kelas 2 menjadi mandiri dan bertanggung jawab.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-uud-03-q3",
+    "skill_id": "pan-A-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "mcq",
+    "prompt": "Ketika ayah sedang berbicara memberi nasihat, sikap anak yang santun adalah ...",
+    "audio_text": "Ketika ayah sedang berbicara memberi nasihat, sikap anak yang santun adalah apa? Pilih: Mendengarkan dengan tenang dan menatap ayah, Pergi berlari ke dapur, Menutup telinga sambil bernyanyi, atau Memotong ucapan ayah.",
+    "options": [
+      "Mendengarkan dengan tenang dan menatap ayah",
+      "Pergi berlari ke dapur",
+      "Menutup telinga sambil bernyanyi",
+      "Memotong ucapan ayah"
+    ],
+    "answer": "Mendengarkan dengan tenang dan menatap ayah",
+    "hint": "Orang tua memberi nasihat untuk kebaikan kita.",
+    "explanation": "Mendengarkan nasihat orang tua dengan tenang menunjukkan rasa hormat dan sopan santun.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-uud-03-q4",
+    "skill_id": "pan-A-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "mcq",
+    "prompt": "Manfaat menaruh handuk basah di jemuran setelah mandi adalah ...",
+    "audio_text": "Manfaat menaruh handuk basah di jemuran setelah mandi adalah apa? Pilih: Handuk cepat kering dan kasur tetap bersih, Kamar menjadi lembap dan bau, Adik terpeleset di lantai, atau Ibu harus mencarinya ke mana-mana.",
+    "options": [
+      "Handuk cepat kering dan kasur tetap bersih",
+      "Kamar menjadi lembap dan bau",
+      "Adik terpeleset di lantai",
+      "Ibu harus mencarinya ke mana-mana"
+    ],
+    "answer": "Handuk cepat kering dan kasur tetap bersih",
+    "hint": "Handuk basah yang ditaruh di kasur bisa membuat seprai basah.",
+    "explanation": "Menjemur handuk setelah mandi menjaga kamar tetap rapi, bersih, dan sehat.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-uud-03-q5",
+    "skill_id": "pan-A-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "mcq",
+    "prompt": "Aturan menjaga keselamatan saat berada di dapur rumah adalah ...",
+    "audio_text": "Aturan menjaga keselamatan saat berada di dapur rumah adalah apa? Pilih: Tidak bermain dekat kompor yang menyala, Berlari membawa piring kaca, Mengambil pisau tajam untuk mainan, atau Menyentuh panci panas tanpa izin.",
+    "options": [
+      "Tidak bermain dekat kompor yang menyala",
+      "Berlari membawa piring kaca",
+      "Mengambil pisau tajam untuk mainan",
+      "Menyentuh panci panas tanpa izin"
+    ],
+    "answer": "Tidak bermain dekat kompor yang menyala",
+    "hint": "Kompor yang menyala sangat panas dan berbahaya jika didekati sambil bermain.",
+    "explanation": "Menjauhi kompor yang menyala dan benda tajam menjaga keselamatan anak di rumah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-uud-03-q6",
+    "skill_id": "pan-A-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "mcq",
+    "prompt": "Jika ingin meminjam pensil warna milik kakak di rumah, kita sebaiknya ...",
+    "audio_text": "Jika ingin meminjam pensil warna milik kakak di rumah, kita sebaiknya melakukan apa? Pilih: Meminta izin dahulu dan merapikannya kembali, Mengambil diam-diam dari tas kakak, Mematahkan ujung pensilnya, atau Menyembunyikan kotaknya.",
+    "options": [
+      "Meminta izin dahulu dan merapikannya kembali",
+      "Mengambil diam-diam dari tas kakak",
+      "Mematahkan ujung pensilnya",
+      "Menyembunyikan kotaknya"
+    ],
+    "answer": "Meminta izin dahulu dan merapikannya kembali",
+    "hint": "Meminta izin menunjukkan sikap jujur dan menghargai milik orang lain.",
+    "explanation": "Meminta izin sebelum meminjam dan mengembalikan barang menjaga kerukunan di rumah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-uud-03-q7",
+    "skill_id": "pan-A-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "mcq",
+    "prompt": "Setelah selesai menonton televisi bersama keluarga, sikap bertanggung jawab yang kita lakukan adalah ...",
+    "audio_text": "Setelah selesai menonton televisi bersama keluarga, sikap bertanggung jawab yang kita lakukan adalah apa? Pilih: Mematikan televisi dan menaruh pengendali di tempatnya, Membiarkan televisi menyala semalaman, Melempar bantal sofa ke lantai, atau Menonton terus sampai lupa belajar.",
+    "options": [
+      "Mematikan televisi dan menaruh pengendali di tempatnya",
+      "Membiarkan televisi menyala semalaman",
+      "Melempar bantal sofa ke lantai",
+      "Menonton terus sampai lupa belajar"
+    ],
+    "answer": "Mematikan televisi dan menaruh pengendali di tempatnya",
+    "hint": "Menghemat listrik adalah bagian dari tanggung jawab di rumah.",
+    "explanation": "Mematikan televisi setelah ditonton menghemat listrik dan menjaga ruang keluarga tetap rapi.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-uud-03-q8",
+    "skill_id": "pan-A-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "mcq",
+    "prompt": "Anak yang terbiasa mematuhi aturan belajar di rumah akan merasakan manfaat berupa ...",
+    "audio_text": "Anak yang terbiasa mematuhi aturan belajar di rumah akan merasakan manfaat berupa apa? Pilih: Pelajaran lebih mudah dipahami saat di kelas, Tugas sekolah selalu tertinggal di rumah, Sering mengantuk saat belajar, atau Buku pelajaran hilang semua.",
+    "options": [
+      "Pelajaran lebih mudah dipahami saat di kelas",
+      "Tugas sekolah selalu tertinggal di rumah",
+      "Sering mengantuk saat belajar",
+      "Buku pelajaran hilang semua"
+    ],
+    "answer": "Pelajaran lebih mudah dipahami saat di kelas",
+    "hint": "Mengulang pelajaran setiap sore membuat kita makin siap belajar.",
+    "explanation": "Mematuhi jadwal belajar di rumah membantu kita memahami materi pelajaran dengan baik.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-uud-03-q9",
+    "skill_id": "pan-A-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "mcq",
+    "prompt": "Sinta tidak sengaja menjatuhkan gelas air minum di ruang makan. Sikap bertanggung jawab yang tepat adalah ...",
+    "audio_text": "Sinta tidak sengaja menjatuhkan gelas air minum di ruang makan. Sikap bertanggung jawab yang tepat adalah apa? Pilih: Jujur memberi tahu orang tua dan membantu mengelap air, Menyalahkan adik yang sedang duduk, Berlari masuk ke kamar agar tidak terlihat, atau Membiarkan lantai licin begitu saja.",
+    "options": [
+      "Jujur memberi tahu orang tua dan membantu mengelap air",
+      "Menyalahkan adik yang sedang duduk",
+      "Berlari masuk ke kamar agar tidak terlihat",
+      "Membiarkan lantai licin begitu saja"
+    ],
+    "answer": "Jujur memberi tahu orang tua dan membantu mengelap air",
+    "hint": "Kalau ada pecahan kaca, orang tua perlu membantu agar aman, lalu kita bantu membersihkan air.",
+    "explanation": "Berani berkata jujur dan ikut membereskan kesalahan menunjukkan anak yang bertanggung jawab.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-uud-03-q10",
+    "skill_id": "pan-A-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "mcq",
+    "prompt": "Di rumah Rafi ada jadwal menyiram tanaman setiap sore pukul 16.30. Jika suatu hari Rafi ingin bermain bola pada jam itu, sebaiknya ia ...",
+    "audio_text": "Di rumah Rafi ada jadwal menyiram tanaman setiap sore pukul 16.30. Jika suatu hari Rafi ingin bermain bola pada jam itu, sebaiknya ia melakukan apa? Pilih: Menyiram tanaman lebih awal sebelum pamit bermain, Melupakan tugas menyiram tanaman, Memaksa adik menggantikan tanpa bertanya, atau Pergi bermain tanpa memberi tahu siapa pun.",
+    "options": [
+      "Menyiram tanaman lebih awal sebelum pamit bermain",
+      "Melupakan tugas menyiram tanaman",
+      "Memaksa adik menggantikan tanpa bertanya",
+      "Pergi bermain tanpa memberi tahu siapa pun"
+    ],
+    "answer": "Menyiram tanaman lebih awal sebelum pamit bermain",
+    "hint": "Kewajiban diselesaikan dulu agar bermain terasa tenang.",
+    "explanation": "Menunaikan tugas sebelum bermain melatih kedisiplinan dan membuat hati tenang.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-uud-03-q11",
+    "skill_id": "pan-A-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "mcq",
+    "prompt": "Keluarga membuat aturan bersama tentang penggunaan ponsel dan tablet di rumah, yaitu hanya dipakai setelah belajar. Tujuan aturan ini adalah ...",
+    "audio_text": "Keluarga membuat aturan bersama tentang penggunaan ponsel dan tablet di rumah, yaitu hanya dipakai setelah belajar. Tujuan aturan ini adalah apa? Pilih: Menjaga kesehatan mata dan waktu belajar anak, Agar anak tidak pernah mengenal buku, Supaya layar menyala sepanjang malam, atau Agar anak lupa berolahraga di halaman.",
+    "options": [
+      "Menjaga kesehatan mata dan waktu belajar anak",
+      "Agar anak tidak pernah mengenal buku",
+      "Supaya layar menyala sepanjang malam",
+      "Agar anak lupa berolahraga di halaman"
+    ],
+    "answer": "Menjaga kesehatan mata dan waktu belajar anak",
+    "hint": "Menatap layar terlalu lama membuat mata lelah dan waktu belajar berkurang.",
+    "explanation": "Aturan pembatasan layar dibuat demi kesehatan mata, waktu istirahat, dan kedisiplinan belajar.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-uud-03-q12",
+    "skill_id": "pan-A-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "mcq",
+    "prompt": "Apa akibat yang terjadi jika setiap orang di rumah tidak mau mematuhi aturan menaruh barang pada tempatnya?",
+    "audio_text": "Apa akibat yang terjadi jika setiap orang di rumah tidak mau mematuhi aturan menaruh barang pada tempatnya? Pilih: Rumah berantakan dan barang sulit ditemukan, Rumah menjadi sangat bersih dan wangi, Semua tugas selesai lebih cepat, atau Keluarga tidak pernah kehilangan kunci.",
+    "options": [
+      "Rumah berantakan dan barang sulit ditemukan",
+      "Rumah menjadi sangat bersih dan wangi",
+      "Semua tugas selesai lebih cepat",
+      "Keluarga tidak pernah kehilangan kunci"
+    ],
+    "answer": "Rumah berantakan dan barang sulit ditemukan",
+    "hint": "Bayangkan jika sepatu, tas, dan buku ditaruh sembarangan setiap hari.",
+    "explanation": "Melanggar aturan kerapian membuat rumah berantakan, tidak nyaman, dan barang mudah hilang.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-uud-03-q13",
+    "skill_id": "pan-A-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "match",
+    "prompt": "Pasangkan waktu di rumah dengan aturan yang sesuai!",
+    "audio_text": "Pasangkan waktu di rumah dengan aturan yang sesuai: Pagi hari, Pulang sekolah, dan Malam hari.",
+    "options": [
+      "Pagi hari=Merapikan tempat tidur",
+      "Pulang sekolah=Menaruh sepatu di rak",
+      "Malam hari=Menyiapkan buku untuk besok"
+    ],
+    "answer": "Pagi hari=Merapikan tempat tidur|Pulang sekolah=Menaruh sepatu di rak|Malam hari=Menyiapkan buku untuk besok",
+    "hint": "Ingat urutan kegiatan anak sekolah dari bangun pagi hingga menjelang tidur.",
+    "explanation": "Merapikan kasur dilakukan pagi hari, menaruh sepatu saat pulang sekolah, dan menyiapkan tas pada malam hari.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-uud-03-q14",
+    "skill_id": "pan-A-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "match",
+    "prompt": "Pasangkan aturan di rumah dengan manfaatnya bagi keluarga!",
+    "audio_text": "Pasangkan aturan di rumah dengan manfaatnya bagi keluarga: Mematikan keran setelah dipakai, Mencuci tangan sebelum makan, Meminta izin sebelum keluar rumah, dan Mengucapkan terima kasih saat dibantu.",
+    "options": [
+      "Mematikan keran setelah dipakai=Menghemat air bersih",
+      "Mencuci tangan sebelum makan=Menjaga tubuh tetap sehat",
+      "Meminta izin sebelum keluar rumah=Orang tua merasa tenang",
+      "Mengucapkan terima kasih saat dibantu=Suasana rumah makin hangat"
+    ],
+    "answer": "Mematikan keran setelah dipakai=Menghemat air bersih|Mencuci tangan sebelum makan=Menjaga tubuh tetap sehat|Meminta izin sebelum keluar rumah=Orang tua merasa tenang|Mengucapkan terima kasih saat dibantu=Suasana rumah makin hangat",
+    "hint": "Pikirkan kebaikan yang muncul saat aturan tersebut dijalankan.",
+    "explanation": "Setiap aturan di rumah membawa manfaat bagi kesehatan, keamanan, penghematan, dan kerukunan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-uud-03-q15",
+    "skill_id": "pan-A-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "order",
+    "prompt": "Urutkan kegiatan tertib setelah pulang sekolah hingga sore hari!",
+    "audio_text": "Urutkan kegiatan tertib setelah pulang sekolah hingga sore hari: Berganti pakaian dan mencuci tangan, Meletakkan sepatu di rak, Mengerjakan tugas sekolah lalu bermain.",
+    "options": [
+      "Berganti pakaian dan mencuci tangan",
+      "Meletakkan sepatu di rak",
+      "Mengerjakan tugas sekolah lalu bermain"
+    ],
+    "answer": "Meletakkan sepatu di rak,Berganti pakaian dan mencuci tangan,Mengerjakan tugas sekolah lalu bermain",
+    "hint": "Mulai saat baru sampai di depan pintu rumah, lalu bersih-bersih, lalu belajar.",
+    "explanation": "Urutan tertib pulang sekolah: menaruh sepatu di rak, ganti baju dan cuci tangan, lalu belajar sebelum bermain.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-uud-03-q16",
+    "skill_id": "pan-A-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "order",
+    "prompt": "Urutkan sikap yang tepat saat kamu lupa menjalankan aturan di rumah!",
+    "audio_text": "Urutkan sikap yang tepat saat kamu lupa menjalankan aturan di rumah: Meminta maaf dengan tulus kepada orang tua, Segera mengerjakan tugas yang tertinggal, Mengakui kesalahan tanpa menyalahkan orang lain.",
+    "options": [
+      "Meminta maaf dengan tulus kepada orang tua",
+      "Segera mengerjakan tugas yang tertinggal",
+      "Mengakui kesalahan tanpa menyalahkan orang lain"
+    ],
+    "answer": "Mengakui kesalahan tanpa menyalahkan orang lain,Meminta maaf dengan tulus kepada orang tua,Segera mengerjakan tugas yang tertinggal",
+    "hint": "Akui dahulu dengan jujur, minta maaf, lalu perbaiki dengan tindakan.",
+    "explanation": "Saat melanggar aturan, anak bertanggung jawab mengakui kesalahannya, meminta maaf, dan segera memperbaikinya.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-uud-03-q17",
+    "skill_id": "pan-A-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "mcq",
+    "prompt": "Ibu meminta tolong agar halaman disapu, tetapi kaki adik sedang terkilir. Tanggung jawab terbaik yang kamu pilih adalah ...",
+    "audio_text": "Ibu meminta tolong agar halaman disapu, tetapi kaki adik sedang terkilir. Tanggung jawab terbaik yang kamu pilih adalah apa? Pilih: Membantu menyapu halaman dan menemani adik beristirahat, Menyuruh adik tetap menyapu sendirian, Pergi bermain karena itu tugas adik, atau Membiarkan daun kering menumpuk di teras.",
+    "options": [
+      "Membantu menyapu halaman dan menemani adik beristirahat",
+      "Menyuruh adik tetap menyapu sendirian",
+      "Pergi bermain karena itu tugas adik",
+      "Membiarkan daun kering menumpuk di teras"
+    ],
+    "answer": "Membantu menyapu halaman dan menemani adik beristirahat",
+    "hint": "Dalam keluarga, kita saling menggantikan saat ada yang sedang sakit.",
+    "explanation": "Menggantikan tugas saudara yang sedang sakit menunjukkan tanggung jawab sekaligus kasih sayang keluarga.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-A-uud-03-q18",
+    "skill_id": "pan-A-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "mcq",
+    "prompt": "Mengapa aturan di satu rumah bisa sedikit berbeda dengan aturan di rumah temanmu?",
+    "audio_text": "Mengapa aturan di satu rumah bisa sedikit berbeda dengan aturan di rumah temanmu? Pilih: Karena disesuaikan dengan kebutuhan dan kebiasaan keluarga masing-masing, Karena ada keluarga yang tidak butuh aturan, Karena aturan dibuat hanya untuk anak kecil, atau Karena aturan berubah setiap jam.",
+    "options": [
+      "Karena disesuaikan dengan kebutuhan dan kebiasaan keluarga masing-masing",
+      "Karena ada keluarga yang tidak butuh aturan",
+      "Karena aturan dibuat hanya untuk anak kecil",
+      "Karena aturan berubah setiap jam"
+    ],
+    "answer": "Karena disesuaikan dengan kebutuhan dan kebiasaan keluarga masing-masing",
+    "hint": "Setiap keluarga memiliki jadwal kerja, jumlah anggota, dan kesepakatan yang berbeda.",
+    "explanation": "Aturan keluarga disusun bersama sesuai kebutuhan tiap rumah, tetapi tujuannya sama: hidup tertib dan nyaman.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-A-uud-03-q19",
+    "skill_id": "pan-A-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "match",
+    "prompt": "Pasangkan pelanggaran aturan di rumah dengan perbaikan yang tepat!",
+    "audio_text": "Pasangkan pelanggaran aturan di rumah dengan perbaikan yang tepat: Lupa mematikan keran, Berbicara terlalu keras saat malam, dan Meninggalkan mainan di tangga.",
+    "options": [
+      "Lupa mematikan keran=Segera menutup keran agar air tidak terbuang",
+      "Berbicara terlalu keras saat malam=Mengecilkan suara agar keluarga bisa istirahat",
+      "Meninggalkan mainan di tangga=Memasukkan mainan ke keranjang supaya aman"
+    ],
+    "answer": "Lupa mematikan keran=Segera menutup keran agar air tidak terbuang|Berbicara terlalu keras saat malam=Mengecilkan suara agar keluarga bisa istirahat|Meninggalkan mainan di tangga=Memasukkan mainan ke keranjang supaya aman",
+    "hint": "Setiap kesalahan dapat langsung diperbaiki dengan tindakan nyata.",
+    "explanation": "Mengetahui cara memperbaiki kesalahan membantu kita menjadi anak yang makin tertib dan peduli.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-A-uud-03-q20",
+    "skill_id": "pan-A-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-uud",
+    "type": "order",
+    "prompt": "Urutkan langkah membuat kesepakatan aturan baru di rumah bersama keluarga!",
+    "audio_text": "Urutkan langkah membuat kesepakatan aturan baru di rumah bersama keluarga: Menjalankan aturan baru bersama dengan konsisten, Menuliskan atau mengingat aturan yang disepakati, Berdiskusi bersama ayah ibu dan saudara, Mencari alasan mengapa aturan itu diperlukan.",
+    "options": [
+      "Menjalankan aturan baru bersama dengan konsisten",
+      "Menuliskan atau mengingat aturan yang disepakati",
+      "Berdiskusi bersama ayah ibu dan saudara",
+      "Mencari alasan mengapa aturan itu diperlukan"
+    ],
+    "answer": "Mencari alasan mengapa aturan itu diperlukan,Berdiskusi bersama ayah ibu dan saudara,Menuliskan atau mengingat aturan yang disepakati,Menjalankan aturan baru bersama dengan konsisten",
+    "hint": "Pahami dulu tujuannya, diskusikan bersama, tetapkan aturannya, lalu jalankan.",
+    "explanation": "Aturan keluarga yang disepakati bersama dipahami manfaatnya, dicatat atau diingat, lalu dijalankan bersama.",
+    "difficulty": 3
+  }
+]

@@ -1,0 +1,307 @@
+[
+  {
+    "id": "eng-C-11-q1",
+    "skill_id": "eng-C-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "Tempat umum untuk mengirim surat dan paket adalah ...",
+    "audio_text": "We send letters and packages at the post office.",
+    "options": ["post office", "library", "bakery", "hospital"],
+    "answer": "post office",
+    "hint": "Dalam bahasa Indonesia disebut kantor pos.",
+    "explanation": "Post office adalah kantor pos, tempat mengirim surat dan paket.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-11-q2",
+    "skill_id": "eng-C-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"Go straight along Jalan Sudirman.\" Arti petunjuk arah 'go straight' adalah ...",
+    "audio_text": "Go straight along Jalan Sudirman.",
+    "options": ["Jalan lurus", "Belok kiri", "Belok kanan", "Putar balik"],
+    "answer": "Jalan lurus",
+    "hint": "Straight artinya lurus ke depan.",
+    "explanation": "Go straight berarti berjalan atau melaju lurus.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-11-q3",
+    "skill_id": "eng-C-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"Turn left at the traffic light.\" Arti petunjuk arah 'turn left' adalah ...",
+    "audio_text": "Turn left at the traffic light.",
+    "options": ["Belok kiri", "Belok kanan", "Jalan terus", "Berhenti di sini"],
+    "answer": "Belok kiri",
+    "hint": "Right = kanan, sedangkan left = ...",
+    "explanation": "Turn left artinya belok ke kiri.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-11-q4",
+    "skill_id": "eng-C-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "Siti ingin membeli obat sesuai resep dokter. Tempat yang harus ia tuju adalah ...",
+    "audio_text": "Siti goes to the pharmacy to buy medicine.",
+    "options": ["pharmacy", "mosque", "stadium", "museum"],
+    "answer": "pharmacy",
+    "hint": "Dalam bahasa Indonesia disebut apotek.",
+    "explanation": "Pharmacy (atau drugstore) berarti apotek, tempat membeli obat-obatan.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-11-q5",
+    "skill_id": "eng-C-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"The bank is ... the school and the bookstore.\" Kata depan untuk posisi 'di antara' dua tempat adalah ...",
+    "audio_text": "The bank is between the school and the bookstore.",
+    "options": ["between", "behind", "under", "inside"],
+    "answer": "between",
+    "hint": "Posisi di tengah-tengah dua tempat (school dan bookstore).",
+    "explanation": "Between artinya di antara dua benda atau tempat.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-11-q6",
+    "skill_id": "eng-C-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"Excuse me, ... is the train station?\" Kata tanya untuk menanyakan letak suatu tempat adalah ...",
+    "audio_text": "Excuse me, where is the train station?",
+    "options": ["where", "who", "when", "why"],
+    "answer": "where",
+    "hint": "Kata tanya yang berarti 'di mana'.",
+    "explanation": "Where digunakan untuk menanyakan lokasi atau letak suatu tempat.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-11-q7",
+    "skill_id": "eng-C-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan nama tempat umum dengan artinya dalam bahasa Indonesia!",
+    "audio_text": "Match the public places: library, market, hospital, police station.",
+    "options": [
+      "library=perpustakaan",
+      "market=pasar",
+      "hospital=rumah sakit",
+      "police station=kantor polisi"
+    ],
+    "answer": "library=perpustakaan|market=pasar|hospital=rumah sakit|police station=kantor polisi",
+    "hint": "Library tempat meminjam buku, market tempat berbelanja bahan makanan.",
+    "explanation": "Library = perpustakaan, market = pasar, hospital = rumah sakit, police station = kantor polisi.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-11-q8",
+    "skill_id": "eng-C-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "order",
+    "prompt": "Susun menjadi kalimat petunjuk arah yang benar!",
+    "audio_text": "Arrange the direction: Turn right at the corner.",
+    "options": ["at", "Turn right", "the corner."],
+    "answer": "Turn right,at,the corner.",
+    "hint": "Mulai dari perintah arah (Turn right), lalu kata depan 'at', lalu 'the corner.'.",
+    "explanation": "Kalimat yang benar adalah \"Turn right at the corner.\" (Belok kanan di tikungan/pojok jalan.).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-11-q9",
+    "skill_id": "eng-C-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"The park is across from the mosque.\" Arti kata depan 'across from' adalah ...",
+    "audio_text": "The park is across from the mosque.",
+    "options": [
+      "Di seberang",
+      "Di belakang",
+      "Di dalam",
+      "Di atas"
+    ],
+    "answer": "Di seberang",
+    "hint": "Dipisahkan oleh jalan raya, saling berhadapan.",
+    "explanation": "Across from (sama dengan opposite) berarti di seberang.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-11-q10",
+    "skill_id": "eng-C-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"Walk past the bakery, then you will see the museum on your left.\" Arti 'walk past' adalah ...",
+    "audio_text": "Walk past the bakery, then you will see the museum on your left.",
+    "options": [
+      "Berjalan melewati",
+      "Berhenti di depan",
+      "Masuk ke dalam",
+      "Duduk di samping"
+    ],
+    "answer": "Berjalan melewati",
+    "hint": "Kamu terus berjalan melewati toko roti tersebut.",
+    "explanation": "Walk past berarti berjalan melewati suatu bangunan atau tanda jalan.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-11-q11",
+    "skill_id": "eng-C-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "Seorang turis bertanya kepada Budi: \"Could you tell me the way to the bus stop?\" Maksud pertanyaan tersebut adalah ...",
+    "audio_text": "Could you tell me the way to the bus stop?",
+    "options": [
+      "Bisakah kamu menunjukkan jalan menuju halte bus?",
+      "Jam berapa bus pertama berangkat pagi ini?",
+      "Berapa harga tiket naik bus kota?",
+      "Apakah halte bus itu tutup hari Minggu?"
+    ],
+    "answer": "Bisakah kamu menunjukkan jalan menuju halte bus?",
+    "hint": "'The way to ...' berarti jalan menuju ke suatu tempat.",
+    "explanation": "\"Could you tell me the way to ...?\" adalah ungkapan sopan untuk menanyakan arah.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-11-q12",
+    "skill_id": "eng-C-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "Jika sebuah jalan memiliki persimpangan empat atau perempatan dengan lampu lalu lintas, dalam bahasa Inggris disebut ...",
+    "audio_text": "Turn left at the crossroads.",
+    "options": ["crossroads", "roundabout", "bridge", "tunnel"],
+    "answer": "crossroads",
+    "hint": "Cross = menyilang, roads = jalan.",
+    "explanation": "Crossroads adalah perempatan jalan, sedangkan roundabout adalah bundaran.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-11-q13",
+    "skill_id": "eng-C-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"The bookstore is next to the café.\" Kalimat lain yang artinya paling mirip dengan 'next to' adalah ...",
+    "audio_text": "The bookstore is next to the cafe.",
+    "options": ["beside", "behind", "far from", "inside"],
+    "answer": "beside",
+    "hint": "Next to berarti bersebelahan atau di samping.",
+    "explanation": "Next to dan beside sama-sama berarti di samping atau bersebelahan.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-11-q14",
+    "skill_id": "eng-C-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "Perhatikan rambu belok kanan yang dicoret atau kalimat: \"Don't turn right here!\" Arti kalimat larangan itu adalah ...",
+    "audio_text": "Don't turn right here!",
+    "options": [
+      "Dilarang belok kanan di sini!",
+      "Silakan belok kiri sekarang!",
+      "Terus jalan lurus ke depan!",
+      "Hati-hati ada penyeberangan jalan!"
+    ],
+    "answer": "Dilarang belok kanan di sini!",
+    "hint": "Don't = jangan / dilarang.",
+    "explanation": "\"Don't turn right here!\" artinya jangan atau dilarang belok kanan di sini.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-11-q15",
+    "skill_id": "eng-C-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan istilah jalan dan arah dalam bahasa Inggris dengan artinya!",
+    "audio_text": "Match the direction terms: traffic light, T-junction, zebra crossing, roundabout.",
+    "options": [
+      "traffic light=lampu lalu lintas",
+      "T-junction=pertigaan",
+      "zebra crossing=tempat penyeberangan pejalan kaki",
+      "roundabout=bundaran jalan"
+    ],
+    "answer": "traffic light=lampu lalu lintas|T-junction=pertigaan|zebra crossing=tempat penyeberangan pejalan kaki|roundabout=bundaran jalan",
+    "hint": "T-junction berbentuk huruf T, zebra crossing bergaris putih untuk menyeberang.",
+    "explanation": "Mengenal kosakata rambu dan persimpangan sangat membantu saat menulis petunjuk arah.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-11-q16",
+    "skill_id": "eng-C-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "order",
+    "prompt": "Susun menjadi kalimat yang menjelaskan letak kantor pos!",
+    "audio_text": "Arrange the sentence: The post office is beside the bank.",
+    "options": ["beside", "The post office", "the bank.", "is"],
+    "answer": "The post office,is,beside,the bank.",
+    "hint": "Subjek (The post office) + is + kata depan posisi + tempat pembanding.",
+    "explanation": "Kalimat yang benar adalah \"The post office is beside the bank.\" (Kantor pos berada di samping bank.).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-11-q17",
+    "skill_id": "eng-C-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "Ikuti petunjuk rute dari sekolah: \"Walk straight for two blocks, turn left at the T-junction, and the library is on your right, across from the park.\" Di mana letak perpustakaan menurut petunjuk itu?",
+    "audio_text": "Walk straight for two blocks, turn left at the T-junction, and the library is on your right, across from the park.",
+    "options": [
+      "Di sebelah kanan setelah belok kiri di pertigaan, di seberang taman",
+      "Di sebelah kiri sebelum pertigaan, di belakang pasar",
+      "Lurus dua blok lalu belok kanan, di samping bank",
+      "Di tengah taman kota setelah melewati jembatan"
+    ],
+    "answer": "Di sebelah kanan setelah belok kiri di pertigaan, di seberang taman",
+    "hint": "Cek tiga detail: belok kiri di T-junction, on your right, dan across from the park.",
+    "explanation": "Setelah belok kiri di pertigaan, perpustakaan berada di kanan jalan (on your right) dan di seberang taman (across from the park).",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-C-11-q18",
+    "skill_id": "eng-C-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "Pilih cara penulisan petunjuk arah yang paling jelas, sopan, dan benar untuk turis yang menanyakan letak alun-alun (town square)!",
+    "audio_text": "Go straight along this street, then turn left at the traffic light. The town square is on your right.",
+    "options": [
+      "Go straight along this street, then turn left at the traffic light.",
+      "Going straight this street, then turning left in traffic light.",
+      "You go straightly street, after turn left on the traffic light.",
+      "Walk straightly along street, then left turn at traffic light."
+    ],
+    "answer": "Go straight along this street, then turn left at the traffic light.",
+    "hint": "Kalimat perintah petunjuk arah memakai kata kerja dasar (Go, turn) dan kata depan 'at'.",
+    "explanation": "Petunjuk arah memakai imperative verb (Go straight, turn left) dan kata depan yang tepat (along, at).",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-C-11-q19",
+    "skill_id": "eng-C-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan situasi yang dihadapi orang dengan tempat umum yang harus dituju!",
+    "audio_text": "Match the needs with the public places: airport, fire station, bakery, town hall.",
+    "options": [
+      "Rani wants to catch a flight to Makassar=airport",
+      "We buy fresh warm bread and cakes here=bakery",
+      "The mayor and city staff work here=town hall",
+      "Fire engines are parked ready here=fire station"
+    ],
+    "answer": "Rani wants to catch a flight to Makassar=airport|We buy fresh warm bread and cakes here=bakery|The mayor and city staff work here=town hall|Fire engines are parked ready here=fire station",
+    "hint": "Flight = penerbangan, bread = roti, mayor = wali kota, fire engines = mobil pemadam.",
+    "explanation": "Airport (bandara), bakery (toko roti), town hall (balai kota), dan fire station (pos pemadam kebakaran).",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-C-11-q20",
+    "skill_id": "eng-C-11-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "order",
+    "prompt": "Susun menjadi kalimat petunjuk arah lengkap untuk menolong pengunjung!",
+    "audio_text": "Arrange the direction: Walk straight then turn left.",
+    "options": ["turn left.", "Walk straight", "then"],
+    "answer": "Walk straight,then,turn left.",
+    "hint": "Mulai dari langkah pertama (Walk straight), kata hubung urutan (then), lalu langkah kedua.",
+    "explanation": "Kalimat yang benar adalah \"Walk straight then turn left.\" (Berjalan lurus lalu belok kiri.).",
+    "difficulty": 3
+  }
+]

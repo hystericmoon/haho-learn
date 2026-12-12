@@ -3,15 +3,23 @@
 Last updated: 2026-12-12
 
 ## Next up
-Merged and published **v1.7 (build 9)** on `main` (Kelas 1 full-month lessons, Jenis Sekolah switch `SD Umum` vs `SD Swasta / Islam`, and two-device duplicate-child sync fix). Firestore security rules are also live on `gen-lang-client-0988765384`.
-1. Let **Daily Haho Voice Batches** finish generating the offline voice clips (`gemini-3.8-flash-tts` + `gemini-3.8-flash-lite-tts`, voice `Kore`, 20 free batches/day, ~1,450 clips/day, \$0). After the current queue finishes, re-dump `texts.json` to add clips for the new Kelas 1 lessons too.
-2. `python3 scripts/voice/make_pack.py --clips build/voice/gemini/clips`, then upload to a GitHub release tagged `voice-pack` (ask user first; must NOT be marked "latest" via `--latest=false`).
-3. Expand Kelas 2–6 thin subjects next (IPAS, Pancasila, B. Inggris, PAI, Seni).
+Merged and published **v1.8 (build 10)** on `main` (full Kelas 2–6 expansion across Bahasa Inggris, IPAS/Sains Dini, PAI, Pancasila, and Seni Rupa: **+125 topics**, **+1,920 drill items**, **+4 scenarios**, **+25 inanimate Seni Rupa projects**; total **274 topics, 4,476 items**).
+1. Let **Daily Haho Voice Batches** finish **P0 Kelas 1 + Core** (**63 batches left** = ~3–4 days on free tier; `2,013 / 22,859` done, `331` open batches, `0` stuck, `25.26 MB`), then pack & upload the initial **Kelas 1 voice pack** (`python3 scripts/voice/make_pack.py --clips build/voice/gemini/clips`, GitHub release tagged `voice-pack` with `--latest=false`, ask user first).
+2. Continue daily batches for **Kelas 2 → 6** (`268` remaining batches after Kelas 1) and update `voice-pack` incrementally as each grade finishes.
 
 First prompt to type:
-> Read docs/progress.md. Check offline voice clip progress, or start expanding Kelas 2–6 thin subjects.
+> Read docs/progress.md. Check Kelas 1 offline voice batch progress (and pack/upload the Kelas 1 voice pack once P0 hits 0 batches).
 
 ## History
+- 2026-12-12: Released **v1.8 (build 10)** to `main`: expanded ALL Kelas 2–6 thin subjects (**+125 topics**, **+1,920 drill items**, **+4 Pancasila scenarios**, **+25 inanimate Seni Rupa projects**; total app curriculum now **274 topics, 4,476 items**):
+  - **Bahasa Inggris**: Kelas 2–6 each `1 -> 6` topics (+25 drill topics, +500 items).
+  - **IPAS** (incl. Sains Dini K2): K2 `0 -> 6`, K3 `1 -> 6`, K4 `3 -> 6`, K5 `2 -> 6`, K6 `2 -> 6` (+22 drill topics, +440 items).
+  - **PAI** (Salafus Saleh–friendly, all `needs_parent_review: true`, 5 elements across Fase A–C): K2 `0 -> 6`, K3 `1 -> 6`, K4 `0 -> 6`, K5 `1 -> 6`, K6 `0 -> 6` (+28 drill topics, +560 items).
+  - **Pancasila** (all 4 BSKAP elements across Fase A–C): Kelas 2–6 each `1 -> 6` topics (+25 topics: 21 drills / 420 items + 4 scenarios).
+  - **Seni Rupa** (100% inanimate subjects): Kelas 2–6 each `1 -> 6` topics (+25 `create` projects).
+  - **Voice queue prioritized for Kelas 1 first**: updated `scripts/voice/make_batches.py` (grade-ordered P0–P5) and `scripts/voice/tts_api.py` (numeric batch sort), re-dumped `build/voice/texts.json` (`22,859` units total, `2,013` done preserved, `331` open batches), putting **P0 Kelas 1 + Phonics + Adventure + small Numbers** at the front (**63 batches = ~3–4 days**).
+  - Verified: `verify_content.py` (0 errors, 0 warnings), `periksa_bahasa.py` (0 errors, 0 warnings across 298 files), `verify_math_curriculum.py` (0 errors), `check_coverage.py` (GATES PASS, 0 new-topic drill warnings), `:app:testDebugUnitTest` PASS.
+- 2026-12-12: Finished today's full free Gemini TTS quota (10/10 Flash + 10/10 Flash-Lite) and updated `scripts/voice/tts_api.py` to auto-wait on per-minute rate limits (`PerMinute`) and only stop on true daily quota (`PerDay`). Total: **2,013 / 13,610 clips done** (+988 clips since Day 1, `172` open batches remaining, `0` stuck, `25.26 MB`).
 - 2026-12-12: Released **v1.7 (build 9)** to `main` and deployed `firestore.rules` (6/6 emulator tests pass, live on `gen-lang-client-0988765384`):
   - **Kelas 1 full-month curriculum**: +25 topics (+360 drill items, +2 scenarios, +5 inanimate Seni Rupa projects). Pancasila K1 `1 -> 6`, PAI K1 `1 -> 7` (Salafus Saleh–friendly, all `needs_parent_review: true`), Bahasa Inggris K1 `1 -> 6`, Seni Rupa K1 `1 -> 6`, plus new **Sains Dini** (`ipas/fase_a.json`, 4 K1 topics).
   - **Jenis Sekolah switch** (`SD Umum` vs `SD Swasta / Islam`): Room DB v9 (`MIGRATION_8_9`), Cloud Sync + `firestore.rules`, Parent Area & New Child UI, unlocks Sains Dini in Kelas 1–2 and presets Bahasa Arab.

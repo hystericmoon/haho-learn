@@ -1,0 +1,312 @@
+[
+  {
+    "id": "eng-C-05-q1",
+    "skill_id": "eng-C-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "\"Budi ate too many candies, so now he has a ...\" Sakit gigi dalam bahasa Inggris adalah ...",
+    "audio_text": "Budi ate too many candies, so now he has a toothache.",
+    "options": ["toothache", "headache", "earache", "backache"],
+    "answer": "toothache",
+    "hint": "Kata 'tooth' berarti gigi, ditambah 'ache' yang berarti sakit.",
+    "explanation": "Toothache artinya sakit gigi. Terlalu banyak makan permen bisa membuat gigi sakit.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-05-q2",
+    "skill_id": "eng-C-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "Siti memegang perutnya karena makan sambal terlalu pedas. Keluhan yang dialami Siti adalah ...",
+    "audio_text": "Siti has a stomachache because she ate very spicy food.",
+    "options": ["stomachache", "headache", "fever", "cough"],
+    "answer": "stomachache",
+    "hint": "Stomach artinya perut.",
+    "explanation": "Stomachache berarti sakit perut.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-05-q3",
+    "skill_id": "eng-C-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "\"Edo's forehead feels very hot. He has a ...\" Arti kata demam dalam bahasa Inggris adalah ...",
+    "audio_text": "Edo's forehead feels very hot. He has a fever.",
+    "options": ["fever", "sore throat", "toothache", "cut"],
+    "answer": "fever",
+    "hint": "Dahi terasa panas adalah tanda demam.",
+    "explanation": "Fever berarti demam, kondisi saat suhu tubuh naik dan terasa panas.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-05-q4",
+    "skill_id": "eng-C-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "\"Dayu has a headache. She ... take a rest.\" Kata yang tepat untuk memberi saran adalah ...",
+    "audio_text": "Dayu has a headache. She should take a rest.",
+    "options": ["should", "shouldn't", "cannot", "never"],
+    "answer": "should",
+    "hint": "Sakit kepala sebaiknya beristirahat. 'Sebaiknya' dalam bahasa Inggris adalah ...",
+    "explanation": "Should artinya sebaiknya atau seharusnya, digunakan untuk memberi nasihat yang baik.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-05-q5",
+    "skill_id": "eng-C-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "Jika temanmu mengalami 'cough', artinya ia sedang mengalami ...",
+    "audio_text": "My brother has a cough.",
+    "options": ["Batuk", "Pilek", "Sakit telinga", "Patah tulang"],
+    "answer": "Batuk",
+    "hint": "Penyakit yang membuat tenggorokan gatal dan mengeluarkan suara batuk.",
+    "explanation": "Cough artinya batuk.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-05-q6",
+    "skill_id": "eng-C-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "\"You have a sore throat. You ... drink iced water.\" Saran larangan yang tepat adalah ...",
+    "audio_text": "You have a sore throat. You shouldn't drink iced water.",
+    "options": ["shouldn't", "should", "must", "will"],
+    "answer": "shouldn't",
+    "hint": "Saat sakit tenggorokan, sebaiknya jangan minum air es.",
+    "explanation": "Shouldn't (should not) berarti sebaiknya tidak, cocok untuk nasihat agar tidak minum air es.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-05-q7",
+    "skill_id": "eng-C-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "match",
+    "prompt": "Pasangkan nama penyakit dalam bahasa Inggris dengan artinya!",
+    "audio_text": "Match the illnesses: headache, fever, toothache, cold.",
+    "options": [
+      "headache=sakit kepala",
+      "fever=demam",
+      "toothache=sakit gigi",
+      "cold=pilek"
+    ],
+    "answer": "headache=sakit kepala|fever=demam|toothache=sakit gigi|cold=pilek",
+    "hint": "Head = kepala, tooth = gigi, fever = panas tinggi, cold = masuk angin atau pilek.",
+    "explanation": "Headache = sakit kepala, fever = demam, toothache = sakit gigi, cold = pilek.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-05-q8",
+    "skill_id": "eng-C-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "order",
+    "prompt": "Susun menjadi kalimat saran kesehatan yang benar!",
+    "audio_text": "Arrange the advice: You should drink warm water.",
+    "options": ["drink", "You", "warm water.", "should"],
+    "answer": "You,should,drink,warm water.",
+    "hint": "Subjek (You) + should + kata kerja (drink) + objek.",
+    "explanation": "Kalimat yang benar adalah \"You should drink warm water.\" (Kamu sebaiknya minum air hangat.).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-05-q9",
+    "skill_id": "eng-C-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "\"What's the matter with Udin?\" Maksud pertanyaan dokter tersebut adalah ...",
+    "audio_text": "Doctor: What's the matter with Udin?",
+    "options": [
+      "Apa keluhan atau sakit yang dialami Udin?",
+      "Di mana rumah sakit terdekat?",
+      "Berapa umur Udin sekarang?",
+      "Kapan Udin berangkat sekolah?"
+    ],
+    "answer": "Apa keluhan atau sakit yang dialami Udin?",
+    "hint": "\"What's the matter?\" dipakai untuk menanyakan keadaan atau masalah seseorang.",
+    "explanation": "\"What's the matter with ...?\" artinya \"Ada masalah atau sakit apa dengan ...?\".",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-05-q10",
+    "skill_id": "eng-C-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "Baca dialog: \"Lina: I have a sore eyes. Beni: You shouldn't look at the screen too long.\" Apa saran Beni kepada Lina?",
+    "audio_text": "Lina: I have sore eyes. Beni: You shouldn't look at the screen too long.",
+    "options": [
+      "Jangan menatap layar terlalu lama",
+      "Harus menonton televisi semalaman",
+      "Sebaiknya memakai kacamata hitam",
+      "Harus minum obat sakit perut"
+    ],
+    "answer": "Jangan menatap layar terlalu lama",
+    "hint": "Look at the screen too long = menatap layar terlalu lama.",
+    "explanation": "Beni menyarankan Lina untuk tidak menatap layar terlalu lama karena matanya sakit.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-05-q11",
+    "skill_id": "eng-C-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "Jika seseorang mengalami 'earache', bagian tubuh mana yang sakit?",
+    "audio_text": "Rani cannot hear clearly because she has an earache.",
+    "options": ["Telinga", "Lutut", "Punggung", "Hidung"],
+    "answer": "Telinga",
+    "hint": "Kata 'ear' berarti telinga.",
+    "explanation": "Ear = telinga dan ache = sakit, jadi earache artinya sakit telinga.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-05-q12",
+    "skill_id": "eng-C-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "\"Beni fell off his bicycle and got a cut on his knee.\" Tempat yang harus dituju Beni di sekolah untuk membersihkan luka adalah ...",
+    "audio_text": "Beni fell off his bicycle and got a cut on his knee. He goes to the school clinic.",
+    "options": [
+      "The school clinic",
+      "The library",
+      "The canteen",
+      "The parking lot"
+    ],
+    "answer": "The school clinic",
+    "hint": "Dalam bahasa Indonesia, tempat ini disebut UKS.",
+    "explanation": "The school clinic adalah UKS atau ruang kesehatan sekolah untuk mengobati luka.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-05-q13",
+    "skill_id": "eng-C-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "Temanmu terkena demam (fever) sejak kemarin malam. Kalimat nasihat paling tepat yang bisa kamu ucapkan adalah ...",
+    "audio_text": "If your friend has a fever, say: You should see a doctor and take a rest.",
+    "options": [
+      "You should see a doctor and take a rest.",
+      "You should play in the rain.",
+      "You should eat spicy snacks.",
+      "You shouldn't drink any water."
+    ],
+    "answer": "You should see a doctor and take a rest.",
+    "hint": "Pilih nasihat yang membantu orang demam cepat sembuh.",
+    "explanation": "Saat demam, nasihat yang tepat adalah pergi ke dokter (see a doctor) dan beristirahat (take a rest).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-05-q14",
+    "skill_id": "eng-C-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "Ketika ayah sakit gigi, kita sebaiknya menyarankan ayah pergi ke ...",
+    "audio_text": "My father has a toothache. He should go to the dentist.",
+    "options": [
+      "the dentist",
+      "the chef",
+      "the pilot",
+      "the postman"
+    ],
+    "answer": "the dentist",
+    "hint": "Profesi yang memeriksa dan merawat gigi disebut dokter gigi.",
+    "explanation": "Dentist adalah dokter gigi, tempat yang tepat untuk berobat saat sakit gigi.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-05-q15",
+    "skill_id": "eng-C-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "match",
+    "prompt": "Pasangkan keluhan kesehatan dengan saran yang paling sesuai!",
+    "audio_text": "Match each illness with the right advice: toothache, fever, cough, tired.",
+    "options": [
+      "toothache=go to the dentist",
+      "fever=check temperature and rest",
+      "cough=drink warm honey water",
+      "tired=sleep early tonight"
+    ],
+    "answer": "toothache=go to the dentist|fever=check temperature and rest|cough=drink warm honey water|tired=sleep early tonight",
+    "hint": "Sakit gigi ke dokter gigi, demam ukur suhu, batuk minum air hangat, lelah tidur lebih awal.",
+    "explanation": "Setiap keluhan memiliki penanganan yang sesuai untuk menjaga kesehatan.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-05-q16",
+    "skill_id": "eng-C-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "order",
+    "prompt": "Susun menjadi kalimat larangan agar tetap sehat!",
+    "audio_text": "Arrange the advice: We shouldn't eat too much candy.",
+    "options": ["shouldn't", "too much candy.", "We", "eat"],
+    "answer": "We,shouldn't,eat,too much candy.",
+    "hint": "Mulai dengan 'We', lalu 'shouldn't', kata kerja 'eat', dan objeknya.",
+    "explanation": "Kalimat yang benar adalah \"We shouldn't eat too much candy.\" (Kita sebaiknya tidak makan terlalu banyak permen.).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-05-q17",
+    "skill_id": "eng-C-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "Baca teks: \"Yesterday, Mira forgot to bring her umbrella. She walked home in the heavy rain. Today she is sneezing and has a runny nose.\" Penyakit apa yang dialami Mira?",
+    "audio_text": "Mira walked home in the heavy rain. Today she is sneezing and has a runny nose.",
+    "options": [
+      "She has a cold.",
+      "She has a toothache.",
+      "She has a backache.",
+      "She has a broken arm."
+    ],
+    "answer": "She has a cold.",
+    "hint": "Sneezing (bersin) dan runny nose (hidung berair) adalah gejala pilek.",
+    "explanation": "Kehujanan lalu bersin dan hidung berair menunjukkan Mira terkena pilek (a cold).",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-C-05-q18",
+    "skill_id": "eng-C-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "Baca catatan dokter: \"Take this medicine three times a day after meals. Drink plenty of water.\" Kapan pasien harus meminum obat tersebut?",
+    "audio_text": "Doctor's note: Take this medicine three times a day after meals.",
+    "options": [
+      "Tiga kali sehari sesudah makan",
+      "Dua kali sehari sebelum tidur",
+      "Satu kali seminggu saat bangun tidur",
+      "Tiga kali sehari sebelum makan"
+    ],
+    "answer": "Tiga kali sehari sesudah makan",
+    "hint": "Three times a day = tiga kali sehari; after meals = sesudah makan.",
+    "explanation": "Instruksi dokter menyatakan obat diminum tiga kali sehari sesudah makan (after meals).",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-C-05-q19",
+    "skill_id": "eng-C-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "match",
+    "prompt": "Pasangkan kosakata kesehatan dengan maknanya dalam bahasa Indonesia!",
+    "audio_text": "Match the health words: prescription, thermometer, bandage, medicine.",
+    "options": [
+      "prescription=resep dokter",
+      "thermometer=pengukur suhu badan",
+      "bandage=perban penutup luka",
+      "medicine=obat"
+    ],
+    "answer": "prescription=resep dokter|thermometer=pengukur suhu badan|bandage=perban penutup luka|medicine=obat",
+    "hint": "Thermometer mengukur panas (thermo), bandage membalut luka, medicine adalah obat.",
+    "explanation": "Keempat istilah ini sering dijumpai saat pergi ke klinik atau apotek.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-C-05-q20",
+    "skill_id": "eng-C-05-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "order",
+    "prompt": "Susun kalimat ucapan semoga cepat sembuh untuk teman yang sedang sakit!",
+    "audio_text": "Arrange the wish: I hope you get well soon.",
+    "options": ["get well", "I", "soon.", "hope you"],
+    "answer": "I,hope you,get well,soon.",
+    "hint": "Mulai dengan 'I', lalu 'hope you', kemudian 'get well', dan 'soon.'.",
+    "explanation": "Kalimat yang benar adalah \"I hope you get well soon.\" (Saya harap kamu lekas sembuh.).",
+    "difficulty": 3
+  }
+]

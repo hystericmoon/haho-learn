@@ -1,0 +1,349 @@
+[
+  {
+    "id": "pan-A-pancasila-03-q1",
+    "skill_id": "pan-A-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "mcq",
+    "prompt": "Simbol bintang emas pada perisai Garuda Pancasila melambangkan sila ke-...",
+    "audio_text": "Simbol bintang emas pada perisai Garuda Pancasila melambangkan sila ke berapa? Pilih: Kesatu, Kedua, Ketiga, atau Keempat.",
+    "options": ["Kesatu", "Kedua", "Ketiga", "Keempat"],
+    "answer": "Kesatu",
+    "hint": "Bintang bercahaya melambangkan Ketuhanan Yang Maha Esa.",
+    "explanation": "Bintang emas di tengah perisai melambangkan sila kesatu, Ketuhanan Yang Maha Esa.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-pancasila-03-q2",
+    "skill_id": "pan-A-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "mcq",
+    "prompt": "Makna simbol rantai emas yang saling menyambung pada sila kedua adalah ...",
+    "audio_text": "Makna simbol rantai emas yang saling menyambung pada sila kedua adalah apa? Pilih: Manusia saling membutuhkan dan menolong, Pohon tempat berteduh saat hujan, Hewan yang suka berkumpul bersama, atau Makanan dan pakaian untuk rakyat.",
+    "options": [
+      "Manusia saling membutuhkan dan menolong",
+      "Pohon tempat berteduh saat hujan",
+      "Hewan yang suka berkumpul bersama",
+      "Makanan dan pakaian untuk rakyat"
+    ],
+    "answer": "Manusia saling membutuhkan dan menolong",
+    "hint": "Mata rantai terhubung erat karena manusia hidup bersama.",
+    "explanation": "Rantai emas yang saling menyambung bermakna manusia saling terhubung, menyayangi, dan menolong.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-pancasila-03-q3",
+    "skill_id": "pan-A-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "mcq",
+    "prompt": "Pohon beringin yang rindang menjadi simbol sila ketiga karena melambangkan ...",
+    "audio_text": "Pohon beringin yang rindang menjadi simbol sila ketiga karena melambangkan apa? Pilih: Tempat berteduh dan bersatu bagi semua, Cahaya di langit malam hari, Hasil panen sawah yang melimpah, atau Keberanian melawan rasa takut.",
+    "options": [
+      "Tempat berteduh dan bersatu bagi semua",
+      "Cahaya di langit malam hari",
+      "Hasil panen sawah yang melimpah",
+      "Keberanian melawan rasa takut"
+    ],
+    "answer": "Tempat berteduh dan bersatu bagi semua",
+    "hint": "Akar pohon beringin kuat dan daunnya menaungi banyak orang.",
+    "explanation": "Pohon beringin melambangkan negara Indonesia sebagai tempat berteduh dan bersatu seluruh rakyat.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-pancasila-03-q4",
+    "skill_id": "pan-A-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "mcq",
+    "prompt": "Kepala banteng dipilih sebagai simbol sila keempat karena banteng merupakan hewan yang ...",
+    "audio_text": "Kepala banteng dipilih sebagai simbol sila keempat karena banteng merupakan hewan yang bagaimana? Pilih: Suka berkumpul seperti orang bermusyawarah, Selalu hidup sendirian di hutan, Terbang tinggi di atas awan, atau Tinggal di dalam air laut.",
+    "options": [
+      "Suka berkumpul seperti orang bermusyawarah",
+      "Selalu hidup sendirian di hutan",
+      "Terbang tinggi di atas awan",
+      "Tinggal di dalam air laut"
+    ],
+    "answer": "Suka berkumpul seperti orang bermusyawarah",
+    "hint": "Saat bermusyawarah, keluarga atau warga berkumpul membicarakan keputusan.",
+    "explanation": "Banteng adalah hewan sosial yang suka berkumpul, melambangkan kebiasaan bermusyawarah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-pancasila-03-q5",
+    "skill_id": "pan-A-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "mcq",
+    "prompt": "Simbol padi dan kapas pada sila kelima melambangkan kebutuhan pokok manusia berupa ...",
+    "audio_text": "Simbol padi dan kapas pada sila kelima melambangkan kebutuhan pokok manusia berupa apa? Pilih: Pangan dan sandang, Mainan dan sepatu, Sepeda dan buku gambar, atau Lampu dan jam dinding.",
+    "options": [
+      "Pangan dan sandang",
+      "Mainan dan sepatu",
+      "Sepeda dan buku gambar",
+      "Lampu dan jam dinding"
+    ],
+    "answer": "Pangan dan sandang",
+    "hint": "Padi diolah menjadi beras untuk makan, kapas diolah menjadi kain untuk pakaian.",
+    "explanation": "Padi melambangkan pangan (makanan) dan kapas melambangkan sandang (pakaian) bagi keadilan sosial.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-pancasila-03-q6",
+    "skill_id": "pan-A-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "mcq",
+    "prompt": "Setiap pagi sebelum berangkat ke sekolah, Rania berpamitan dan berdoa bersama orang tua. Sikap Rania mencerminkan sila ...",
+    "audio_text": "Setiap pagi sebelum berangkat ke sekolah, Rania berpamitan dan berdoa bersama orang tua. Sikap Rania mencerminkan sila apa? Pilih: Ketuhanan Yang Maha Esa, Persatuan Indonesia, Keadilan sosial, atau Kerakyatan yang dipimpin hikmat.",
+    "options": [
+      "Ketuhanan Yang Maha Esa",
+      "Persatuan Indonesia",
+      "Keadilan sosial",
+      "Kerakyatan yang dipimpin hikmat"
+    ],
+    "answer": "Ketuhanan Yang Maha Esa",
+    "hint": "Berdoa kepada Tuhan adalah wujud iman dan rasa syukur.",
+    "explanation": "Berdoa sebelum beraktivitas merupakan penerapan sila kesatu, Ketuhanan Yang Maha Esa.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-pancasila-03-q7",
+    "skill_id": "pan-A-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "mcq",
+    "prompt": "Saat ibu sedang sakit, Dito membantu membawakan air minum dan merawat ibu dengan sabar. Perilaku Dito sesuai simbol ...",
+    "audio_text": "Saat ibu sedang sakit, Dito membantu membawakan air minum dan merawat ibu dengan sabar. Perilaku Dito sesuai simbol apa? Pilih: Rantai emas, Bintang emas, Kepala banteng, atau Pohon beringin.",
+    "options": ["Rantai emas", "Bintang emas", "Kepala banteng", "Pohon beringin"],
+    "answer": "Rantai emas",
+    "hint": "Simbol ini melambangkan sila kedua tentang kasih sayang dan menolong sesama.",
+    "explanation": "Merawat ibu yang sedang sakit mencerminkan sila kedua yang bersimbol rantai emas.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-pancasila-03-q8",
+    "skill_id": "pan-A-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "mcq",
+    "prompt": "Contoh sikap tidak boros di rumah yang sesuai dengan sila kelima Pancasila adalah ...",
+    "audio_text": "Contoh sikap tidak boros di rumah yang sesuai dengan sila kelima Pancasila adalah apa? Pilih: Mematikan lampu kamar saat siang hari, Membiarkan keran air terus mengalir, Membeli mainan baru setiap hari, atau Membuang makanan yang masih bersih.",
+    "options": [
+      "Mematikan lampu kamar saat siang hari",
+      "Membiarkan keran air terus mengalir",
+      "Membeli mainan baru setiap hari",
+      "Membuang makanan yang masih bersih"
+    ],
+    "answer": "Mematikan lampu kamar saat siang hari",
+    "hint": "Sila kelima mengajarkan hidup hemat dan menghargai hasil kerja keras.",
+    "explanation": "Menghemat listrik dan tidak hidup boros merupakan pengamalan sila kelima di rumah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-pancasila-03-q9",
+    "skill_id": "pan-A-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "mcq",
+    "prompt": "Pada simbol rantai emas terdapat bentuk segi empat dan lingkaran yang saling mengait. Maknanya adalah ...",
+    "audio_text": "Pada simbol rantai emas terdapat bentuk segi empat dan lingkaran yang saling mengait. Maknanya adalah apa? Pilih: Laki-laki dan perempuan saling menghormati, Hanya anak sulung yang harus bekerja, Semua orang harus tinggal di kota, atau Keluarga tidak perlu saling menyapa.",
+    "options": [
+      "Laki-laki dan perempuan saling menghormati",
+      "Hanya anak sulung yang harus bekerja",
+      "Semua orang harus tinggal di kota",
+      "Keluarga tidak perlu saling menyapa"
+    ],
+    "answer": "Laki-laki dan perempuan saling menghormati",
+    "hint": "Mata rantai segi empat melambangkan laki-laki dan lingkaran melambangkan perempuan.",
+    "explanation": "Mata rantai segi empat dan lingkaran melambangkan laki-laki dan perempuan yang setara dan saling menolong.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-pancasila-03-q10",
+    "skill_id": "pan-A-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "mcq",
+    "prompt": "Keluarga Bagas bermusyawarah membagi tugas bersih-bersih rumah pada hari Minggu. Jika usul Bagas belum terpilih, sikap terbaiknya adalah ...",
+    "audio_text": "Keluarga Bagas bermusyawarah membagi tugas bersih-bersih rumah pada hari Minggu. Jika usul Bagas belum terpilih, sikap terbaiknya adalah apa? Pilih: Menerima hasil musyawarah dengan lapang dada, Marah dan meninggalkan ruang keluarga, Menolak menyapu teras rumah, atau Mengejek usul kakak.",
+    "options": [
+      "Menerima hasil musyawarah dengan lapang dada",
+      "Marah dan meninggalkan ruang keluarga",
+      "Menolak menyapu teras rumah",
+      "Mengejek usul kakak"
+    ],
+    "answer": "Menerima hasil musyawarah dengan lapang dada",
+    "hint": "Dalam sila keempat, keputusan bersama dijalankan dengan ikhlas.",
+    "explanation": "Menerima dan menjalankan hasil musyawarah keluarga dengan ikhlas mencerminkan sila keempat.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-pancasila-03-q11",
+    "skill_id": "pan-A-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "mcq",
+    "prompt": "Di rumah ada nenek yang sedang beribadah dengan tenang. Tindakan anggota keluarga yang sesuai sila kesatu adalah ...",
+    "audio_text": "Di rumah ada nenek yang sedang beribadah dengan tenang. Tindakan anggota keluarga yang sesuai sila kesatu adalah apa? Pilih: Mengecilkan suara televisi agar tidak mengganggu, Menyalakan musik dengan suara keras, Berlari mengelilingi ruang tamu, atau Mengajak nenek mengobrol saat berdoa.",
+    "options": [
+      "Mengecilkan suara televisi agar tidak mengganggu",
+      "Menyalakan musik dengan suara keras",
+      "Berlari mengelilingi ruang tamu",
+      "Mengajak nenek mengobrol saat berdoa"
+    ],
+    "answer": "Mengecilkan suara televisi agar tidak mengganggu",
+    "hint": "Menjaga ketenangan saat anggota keluarga beribadah adalah sikap hormat.",
+    "explanation": "Menghormati anggota keluarga yang sedang beribadah merupakan wujud nyata sila kesatu.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-pancasila-03-q12",
+    "skill_id": "pan-A-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "mcq",
+    "prompt": "Ayah dan ibu memuji karya gambar adik yang masih belajar mewarnai, lalu memajangnya di dinding bersama gambar kakak. Sikap ini mencerminkan sila ...",
+    "audio_text": "Ayah dan ibu memuji karya gambar adik yang masih belajar mewarnai, lalu memajangnya di dinding bersama gambar kakak. Sikap ini mencerminkan sila apa? Pilih: Kelima karena menghargai karya secara adil, Kesatu karena membaca buku cerita, Keempat karena memilih menu makan malam, atau Ketiga karena menyiram tanaman.",
+    "options": [
+      "Kelima karena menghargai karya secara adil",
+      "Kesatu karena membaca buku cerita",
+      "Keempat karena memilih menu makan malam",
+      "Ketiga karena menyiram tanaman"
+    ],
+    "answer": "Kelima karena menghargai karya secara adil",
+    "hint": "Menghargai hasil karya setiap anggota keluarga adalah bagian dari sikap adil.",
+    "explanation": "Menghargai karya orang lain dan bersikap adil terhadap kakak dan adik sesuai sila kelima.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-pancasila-03-q13",
+    "skill_id": "pan-A-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "match",
+    "prompt": "Pasangkan simbol Pancasila dengan makna dasarnya!",
+    "audio_text": "Pasangkan simbol Pancasila dengan makna dasarnya: Bintang emas, Rantai emas, Pohon beringin, dan Padi dan kapas.",
+    "options": [
+      "Bintang emas=Cahaya Ketuhanan",
+      "Rantai emas=Saling menolong",
+      "Pohon beringin=Persatuan bangsa",
+      "Padi dan kapas=Keadilan dan makmur"
+    ],
+    "answer": "Bintang emas=Cahaya Ketuhanan|Rantai emas=Saling menolong|Pohon beringin=Persatuan bangsa|Padi dan kapas=Keadilan dan makmur",
+    "hint": "Ingat arti tiap gambar pada perisai Garuda Pancasila.",
+    "explanation": "Bintang berarti Ketuhanan, rantai berarti kemanusiaan, beringin berarti persatuan, dan padi kapas berarti keadilan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-pancasila-03-q14",
+    "skill_id": "pan-A-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "match",
+    "prompt": "Pasangkan perilaku anak di rumah dengan sila Pancasila yang tepat!",
+    "audio_text": "Pasangkan perilaku anak di rumah dengan sila Pancasila yang tepat: Mengakui kesalahan dengan jujur, Bermain rukun dengan adik, dan Membagi tugas piket keluarga.",
+    "options": [
+      "Mengakui kesalahan dengan jujur=Sila kedua",
+      "Bermain rukun dengan adik=Sila ketiga",
+      "Membagi tugas piket keluarga=Sila keempat"
+    ],
+    "answer": "Mengakui kesalahan dengan jujur=Sila kedua|Bermain rukun dengan adik=Sila ketiga|Membagi tugas piket keluarga=Sila keempat",
+    "hint": "Jujur termasuk akhlak adil dan beradab, rukun untuk persatuan, dan membagi tugas lewat musyawarah.",
+    "explanation": "Jujur sesuai sila kedua, rukun sesuai sila ketiga, dan musyawarah membagi tugas sesuai sila keempat.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-pancasila-03-q15",
+    "skill_id": "pan-A-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "order",
+    "prompt": "Urutkan makna lima simbol Pancasila dari sila kesatu hingga keempat!",
+    "audio_text": "Urutkan makna lima simbol Pancasila dari sila kesatu hingga keempat: Persatuan Indonesia, Ketuhanan Yang Maha Esa, Musyawarah mufakat, Kemanusiaan yang adil.",
+    "options": [
+      "Persatuan Indonesia",
+      "Ketuhanan Yang Maha Esa",
+      "Musyawarah mufakat",
+      "Kemanusiaan yang adil"
+    ],
+    "answer": "Ketuhanan Yang Maha Esa,Kemanusiaan yang adil,Persatuan Indonesia,Musyawarah mufakat",
+    "hint": "Mulai dari Ketuhanan, lalu kemanusiaan, persatuan, dan musyawarah.",
+    "explanation": "Urutan nilai sila kesatu hingga keempat adalah Ketuhanan, kemanusiaan, persatuan, dan musyawarah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-pancasila-03-q16",
+    "skill_id": "pan-A-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "order",
+    "prompt": "Urutkan langkah bermusyawarah di rumah dengan tertib!",
+    "audio_text": "Urutkan langkah bermusyawarah di rumah dengan tertib: Menjalankan hasil kesepakatan bersama, Berkumpul bersama anggota keluarga, Menyampaikan pendapat dengan sopan.",
+    "options": [
+      "Menjalankan hasil kesepakatan bersama",
+      "Berkumpul bersama anggota keluarga",
+      "Menyampaikan pendapat dengan sopan"
+    ],
+    "answer": "Berkumpul bersama anggota keluarga,Menyampaikan pendapat dengan sopan,Menjalankan hasil kesepakatan bersama",
+    "hint": "Keluarga berkumpul dahulu, lalu berbicara bergantian dengan sopan, baru menjalankan hasil bersama.",
+    "explanation": "Musyawarah dimulai dengan berkumpul, saling mendengarkan pendapat, lalu melaksanakan keputusan bersama.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-pancasila-03-q17",
+    "skill_id": "pan-A-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "mcq",
+    "prompt": "Nadia menyisihkan sebagian uang jajannya di celengan, lalu ikut menyumbang buku cerita untuk anak panti asuhan. Nadia mengamalkan sila ...",
+    "audio_text": "Nadia menyisihkan sebagian uang jajannya di celengan, lalu ikut menyumbang buku cerita untuk anak panti asuhan. Nadia mengamalkan sila apa? Pilih: Kedua dan kelima karena peduli dan hemat, Ketiga saja karena suka membaca, Keempat saja karena berdiskusi, atau Kesatu saja karena bangun pagi.",
+    "options": [
+      "Kedua dan kelima karena peduli dan hemat",
+      "Ketiga saja karena suka membaca",
+      "Keempat saja karena berdiskusi",
+      "Kesatu saja karena bangun pagi"
+    ],
+    "answer": "Kedua dan kelima karena peduli dan hemat",
+    "hint": "Menabung menunjukkan hidup hemat, sedangkan menyumbang menunjukkan kepedulian kepada sesama.",
+    "explanation": "Menabung adalah hidup hemat (sila kelima) dan berbagi dengan yang membutuhkan adalah kepedulian (sila kedua).",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-A-pancasila-03-q18",
+    "skill_id": "pan-A-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "mcq",
+    "prompt": "Akar pohon beringin menggantung banyak tetapi tetap tumbuh dari satu pohon yang sama. Pelajaran bagi keluarga di rumah adalah ...",
+    "audio_text": "Akar pohon beringin menggantung banyak tetapi tetap tumbuh dari satu pohon yang sama. Pelajaran bagi keluarga di rumah adalah apa? Pilih: Walau kesukaan berbeda keluarga tetap bersatu, Semua anak harus memiliki hobi yang sama, Kakak tidak perlu mendengarkan adik, atau Rumah harus selalu sepi tanpa bicara.",
+    "options": [
+      "Walau kesukaan berbeda keluarga tetap bersatu",
+      "Semua anak harus memiliki hobi yang sama",
+      "Kakak tidak perlu mendengarkan adik",
+      "Rumah harus selalu sepi tanpa bicara"
+    ],
+    "answer": "Walau kesukaan berbeda keluarga tetap bersatu",
+    "hint": "Ingat pesan persatuan dalam keberagaman pada sila ketiga.",
+    "explanation": "Meskipun anggota keluarga punya sifat dan hobi berbeda, rasa saling menyayangi menjaga keluarga tetap bersatu.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-A-pancasila-03-q19",
+    "skill_id": "pan-A-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "match",
+    "prompt": "Pasangkan kondisi di rumah dengan cara menerapkan sila Pancasila yang tepat!",
+    "audio_text": "Pasangkan kondisi di rumah dengan cara menerapkan sila Pancasila yang tepat: Adik kesulitan mengikat tali sepatu, Keluarga memilih menu makan malam, dan Anggota keluarga berbeda waktu ibadah.",
+    "options": [
+      "Adik kesulitan mengikat tali sepatu=Membantu dengan ramah",
+      "Keluarga memilih menu makan malam=Berdiskusi mencari mufakat",
+      "Anggota keluarga berbeda waktu ibadah=Saling memberi ketenangan"
+    ],
+    "answer": "Adik kesulitan mengikat tali sepatu=Membantu dengan ramah|Keluarga memilih menu makan malam=Berdiskusi mencari mufakat|Anggota keluarga berbeda waktu ibadah=Saling memberi ketenangan",
+    "hint": "Sesuaikan masalah di rumah dengan tindakan penuh kasih, musyawarah, atau toleransi.",
+    "explanation": "Menolong adik, bermusyawarah memilih menu, dan menjaga ketenangan ibadah adalah penerapan Pancasila di rumah.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-A-pancasila-03-q20",
+    "skill_id": "pan-A-pancasila-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "order",
+    "prompt": "Urutkan penerapan nilai Pancasila saat ada anggota keluarga yang berbeda pendapat!",
+    "audio_text": "Urutkan penerapan nilai Pancasila saat ada anggota keluarga yang berbeda pendapat: Mengambil keputusan yang adil bagi semua, Mendengarkan pendapat anggota keluarga sampai selesai, Menahan diri untuk tidak memotong pembicaraan, Melaksanakan hasil kesepakatan dengan gembira.",
+    "options": [
+      "Mengambil keputusan yang adil bagi semua",
+      "Mendengarkan pendapat anggota keluarga sampai selesai",
+      "Menahan diri untuk tidak memotong pembicaraan",
+      "Melaksanakan hasil kesepakatan dengan gembira"
+    ],
+    "answer": "Menahan diri untuk tidak memotong pembicaraan,Mendengarkan pendapat anggota keluarga sampai selesai,Mengambil keputusan yang adil bagi semua,Melaksanakan hasil kesepakatan dengan gembira",
+    "hint": "Dimulai dari sikap sabar mendengar, lalu memutuskan bersama dengan adil, dan menjalankannya.",
+    "explanation": "Musyawarah berjalan baik jika kita sabar mendengar, memutuskan secara adil, dan melaksanakan hasilnya bersama.",
+    "difficulty": 3
+  }
+]

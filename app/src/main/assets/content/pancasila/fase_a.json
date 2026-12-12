@@ -38,6 +38,20 @@
             }
           ],
           "items_file": "items/pan-A-pancasila-02.json"
+        },
+        {
+          "id": "pan-A-pancasila-03",
+          "title": "Makna Simbol dan Penerapan Sila di Rumah",
+          "kelas": 2,
+          "order": 8,
+          "skills": [
+            {
+              "id": "pan-A-pancasila-03-s1",
+              "desc": "Memahami makna lima simbol Pancasila dan menerapkannya dalam kehidupan keluarga di rumah",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pan-A-pancasila-03.json"
         }
       ]
     },
@@ -73,6 +87,20 @@
             }
           ],
           "items_file": "items/pan-A-uud-02.json"
+        },
+        {
+          "id": "pan-A-uud-03",
+          "title": "Aturan di Rumah dan Tanggung Jawab Anak",
+          "kelas": 2,
+          "order": 9,
+          "skills": [
+            {
+              "id": "pan-A-uud-03-s1",
+              "desc": "Mengenal aturan harian di rumah, manfaat mematuhinya, dan tanggung jawab anak dalam keluarga",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pan-A-uud-03.json"
         }
       ]
     },
@@ -108,6 +136,20 @@
             }
           ],
           "items_file": "items/pan-A-nilai-01.json"
+        },
+        {
+          "id": "pan-A-bhinneka-02",
+          "title": "Menghargai Keberagaman Hobi, Bahasa, dan Agama",
+          "kelas": 2,
+          "order": 10,
+          "skills": [
+            {
+              "id": "pan-A-bhinneka-02-s1",
+              "desc": "Mengidentifikasi dan menghargai perbedaan hobi, bahasa daerah, serta agama dan kepercayaan teman",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pan-A-bhinneka-02.json"
         }
       ]
     },
@@ -129,6 +171,34 @@
             }
           ],
           "items_file": "items/pan-A-nkri-01.json"
+        },
+        {
+          "id": "pan-A-nkri-02",
+          "title": "Mengenal Lingkungan Rumah dan Sekolah",
+          "kelas": 2,
+          "order": 11,
+          "skills": [
+            {
+              "id": "pan-A-nkri-02-s1",
+              "desc": "Mengenal bagian dan ciri lingkungan rumah serta sekolah sebagai bagian dari NKRI dan cara menjaganya",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pan-A-nkri-02.json"
+        },
+        {
+          "id": "pan-A-nkri-03",
+          "title": "Gotong Royong Membersihkan Kelas",
+          "kelas": 2,
+          "order": 12,
+          "skills": [
+            {
+              "id": "pan-A-nkri-03-s1",
+              "desc": "Memilih sikap gotong royong dan bekerja sama menjaga kebersihan kelas dalam keberagaman",
+              "activity_type": "scenario"
+            }
+          ],
+          "items_file": "items/pan-A-nkri-03.json"
         }
       ]
     }

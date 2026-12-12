@@ -1,0 +1,356 @@
+[
+  {
+    "id": "pai-B-akhlak-01-q1",
+    "skill_id": "pai-B-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "mcq",
+    "prompt": "Perilaku berbakti dan berbuat baik kepada kedua orang tua dalam Islam disebut ...",
+    "audio_text": "Perilaku berbakti dan berbuat baik kepada kedua orang tua dalam Islam disebut apa? Pilih: Birrul walidain, Silaturahmi, Ikhtiar, atau Tawakal.",
+    "options": [
+      "Birrul walidain",
+      "Silaturahmi",
+      "Ikhtiar",
+      "Tawakal"
+    ],
+    "answer": "Birrul walidain",
+    "hint": "Walidain artinya kedua orang tua.",
+    "explanation": "Birrul walidain berarti berbakti, taat dalam kebaikan, dan bersikap lembut kepada ayah serta ibu.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akhlak-01-q2",
+    "skill_id": "pai-B-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "mcq",
+    "prompt": "Al-Qur'an melarang kita mengucapkan kata \"ah\" atau membentak orang tua. Saat berbicara kepada mereka, kita harus memakai ...",
+    "audio_text": "Al-Qur'an melarang kita mengucapkan kata ah atau membentak orang tua. Saat berbicara kepada mereka, kita harus memakai apa? Pilih: Kata-kata yang lembut dan sopan, Suara keras sambil cemberut, Nada mengejek, atau Diam sambil membanting pintu.",
+    "options": [
+      "Kata-kata yang lembut dan sopan",
+      "Suara keras sambil cemberut",
+      "Nada mengejek",
+      "Diam sambil membanting pintu"
+    ],
+    "answer": "Kata-kata yang lembut dan sopan",
+    "hint": "Allah memerintahkan bertutur kata mulia kepada ayah dan ibu.",
+    "explanation": "Berbicara santun dan lemah lembut kepada orang tua adalah perintah Allah dalam Al-Qur'an.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akhlak-01-q3",
+    "skill_id": "pai-B-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "mcq",
+    "prompt": "Guru adalah orang yang mendidik dan mengajarkan ilmu kepada kita. Adab yang tepat saat guru menjelaskan pelajaran di kelas adalah ...",
+    "audio_text": "Adab yang tepat saat guru menjelaskan pelajaran di kelas adalah bagaimana? Pilih: Menyimak dengan tenang dan memperhatikan, Mengobrol dengan teman sebangku, Bermain mainan di bawah meja, atau Berjalan keluar tanpa izin.",
+    "options": [
+      "Menyimak dengan tenang dan memperhatikan",
+      "Mengobrol dengan teman sebangku",
+      "Bermain mainan di bawah meja",
+      "Berjalan keluar tanpa izin"
+    ],
+    "answer": "Menyimak dengan tenang dan memperhatikan",
+    "hint": "Mendengarkan dengan baik adalah tanda menghormati guru dan ilmu.",
+    "explanation": "Menyimak penjelasan guru dengan tenang membuat ilmu mudah dipahami dan menjadi berkah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akhlak-01-q4",
+    "skill_id": "pai-B-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "mcq",
+    "prompt": "Rasulullah saw. bersabda bahwa barang siapa beriman kepada Allah dan hari akhir, hendaklah ia memuliakan ...",
+    "audio_text": "Rasulullah saw. bersabda bahwa barang siapa beriman kepada Allah dan hari akhir, hendaklah ia memuliakan siapa? Pilih: Tetangganya, Mainannya, Sepedanya, atau Pakaiannya.",
+    "options": [
+      "Tetangganya",
+      "Mainannya",
+      "Sepedanya",
+      "Pakaiannya"
+    ],
+    "answer": "Tetangganya",
+    "hint": "Orang yang tinggal paling dekat dengan rumah kita.",
+    "explanation": "Memuliakan dan berbuat baik kepada tetangga merupakan tanda keimanan yang diajarkan Rasulullah saw.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akhlak-01-q5",
+    "skill_id": "pai-B-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "mcq",
+    "prompt": "Contoh sikap berbakti kepada orang tua saat di rumah adalah ...",
+    "audio_text": "Contoh sikap berbakti kepada orang tua saat di rumah adalah apa? Pilih: Membantu merapikan rumah dan segera menaati nasihatnya, Menunda perintah ibu agar bisa bermain terus, Membiarkan kamar berantakan, atau Merengek ketika disuruh belajar.",
+    "options": [
+      "Membantu merapikan rumah dan segera menaati nasihatnya",
+      "Menunda perintah ibu agar bisa bermain terus",
+      "Membiarkan kamar berantakan",
+      "Merengek ketika disuruh belajar"
+    ],
+    "answer": "Membantu merapikan rumah dan segera menaati nasihatnya",
+    "hint": "Ringankan pekerjaan orang tua sesuai kemampuanmu.",
+    "explanation": "Membantu pekerjaan ringan di rumah dan menaati nasihat orang tua adalah wujud bakti anak.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akhlak-01-q6",
+    "skill_id": "pai-B-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "mcq",
+    "prompt": "Ketika bertemu guru di luar sekolah, sikap santun yang harus kamu lakukan adalah ...",
+    "audio_text": "Ketika bertemu guru di luar sekolah, sikap santun yang harus kamu lakukan adalah apa? Pilih: Tersenyum dan mengucapkan salam, Pura-pura tidak melihat, Membuang muka, atau Berlari menjauh sambil tertawa.",
+    "options": [
+      "Tersenyum dan mengucapkan salam",
+      "Pura-pura tidak melihat",
+      "Membuang muka",
+      "Berlari menjauh sambil tertawa"
+    ],
+    "answer": "Tersenyum dan mengucapkan salam",
+    "hint": "Menyapa guru dengan salam saat bertemu adalah akhlak terpuji.",
+    "explanation": "Menghormati guru berlaku di sekolah maupun di luar sekolah dengan menyapa dan mengucap salam.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akhlak-01-q7",
+    "skill_id": "pai-B-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "mcq",
+    "prompt": "Ibu memasak makanan yang harum di rumah. Adab bertetangga yang baik sesuai sunah Nabi saw. adalah ...",
+    "audio_text": "Ibu memasak makanan yang harum di rumah. Adab bertetangga yang baik sesuai sunah Nabi saw. adalah bagaimana? Pilih: Berbagi sebagian masakan kepada tetangga, Memamerkannya dari depan pagar, Membuang sisa makanan ke halaman tetangga, atau Menutup pintu dengan kasar.",
+    "options": [
+      "Berbagi sebagian masakan kepada tetangga",
+      "Memamerkannya dari depan pagar",
+      "Membuang sisa makanan ke halaman tetangga",
+      "Menutup pintu dengan kasar"
+    ],
+    "answer": "Berbagi sebagian masakan kepada tetangga",
+    "hint": "Rasulullah saw. menganjurkan memperbanyak kuah masakan agar bisa berbagi dengan tetangga.",
+    "explanation": "Berbagi makanan kepada tetangga mempererat kasih sayang dan meneladani anjuran Rasulullah saw.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akhlak-01-q8",
+    "skill_id": "pai-B-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "mcq",
+    "prompt": "Doa yang diajarkan dalam Al-Qur'an untuk memohonkan ampunan dan kasih sayang Allah bagi kedua orang tua diawali dengan kalimat ...",
+    "audio_text": "Doa untuk memohonkan ampunan dan kasih sayang Allah bagi kedua orang tua diawali dengan kalimat apa? Pilih: Rabbighfirli waliwalidayya warhamhuma, Allahumma barik lana, Subhanakallahumma, atau Bismikallahumma.",
+    "options": [
+      "Rabbighfirli waliwalidayya warhamhuma",
+      "Allahumma barik lana",
+      "Subhanakallahumma",
+      "Bismikallahumma"
+    ],
+    "answer": "Rabbighfirli waliwalidayya warhamhuma",
+    "hint": "Artinya Ya Rabb, ampunilah aku dan kedua orang tuaku serta sayangilah mereka.",
+    "explanation": "Mendoakan ampunan dan rahmat bagi kedua orang tua adalah bukti bakti yang terus mengalir pahalanya.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-akhlak-01-q9",
+    "skill_id": "pai-B-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "mcq",
+    "prompt": "Dalam hadis riwayat Bukhari dan Muslim, rida Allah bergantung pada rida ...",
+    "audio_text": "Dalam hadis sahih, rida Allah bergantung pada rida siapa? Pilih: Kedua orang tua, Teman bermain, Tetangga jauh, atau Ketua kelas.",
+    "options": [
+      "Kedua orang tua",
+      "Teman bermain",
+      "Tetangga jauh",
+      "Ketua kelas"
+    ],
+    "answer": "Kedua orang tua",
+    "hint": "Kemurkaan Allah juga terkait dengan kemurkaan mereka jika anak durhaka.",
+    "explanation": "Rasulullah saw. mengingatkan bahwa rida Allah terletak pada rida orang tua, selama tidak mengajak pada maksiat.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akhlak-01-q10",
+    "skill_id": "pai-B-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "mcq",
+    "prompt": "Seorang muslim dilarang menyakiti tetangganya. Contoh perbuatan yang menyakiti tetangga dan harus dihindari adalah ...",
+    "audio_text": "Contoh perbuatan yang menyakiti tetangga dan harus dihindari adalah apa? Pilih: Bermain bola hingga mengenai kaca rumah tetangga, Menyapa tetangga pada pagi hari, Membantu membawakan barang belanjaan tetangga, atau Menjaga ketenangan saat malam.",
+    "options": [
+      "Bermain bola hingga mengenai kaca rumah tetangga",
+      "Menyapa tetangga pada pagi hari",
+      "Membantu membawakan barang belanjaan tetangga",
+      "Menjaga ketenangan saat malam"
+    ],
+    "answer": "Bermain bola hingga mengenai kaca rumah tetangga",
+    "hint": "Hindari perbuatan yang merusak barang atau mengganggu ketenangan tetangga.",
+    "explanation": "Menjaga ketenangan dan tidak merusak milik tetangga adalah bagian dari akhlak mulia.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akhlak-01-q11",
+    "skill_id": "pai-B-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "mcq",
+    "prompt": "Jika ingin bertanya kepada guru di tengah pelajaran, adab yang santun adalah ...",
+    "audio_text": "Jika ingin bertanya kepada guru di tengah pelajaran, adab yang santun adalah bagaimana? Pilih: Mengangkat tangan dan menunggu dipersilakan, Berteriak memotong ucapan guru, Mengetuk meja dengan penggaris, atau Langsung berdiri di depan papan tulis.",
+    "options": [
+      "Mengangkat tangan dan menunggu dipersilakan",
+      "Berteriak memotong ucapan guru",
+      "Mengetuk meja dengan penggaris",
+      "Langsung berdiri di depan papan tulis"
+    ],
+    "answer": "Mengangkat tangan dan menunggu dipersilakan",
+    "hint": "Jangan memotong pembicaraan guru sebelum selesai.",
+    "explanation": "Mengangkat tangan dan berbicara setelah dipersilakan menunjukkan kesopanan kepada guru dan teman.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akhlak-01-q12",
+    "skill_id": "pai-B-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "mcq",
+    "prompt": "Saat orang tua menasihati kita karena kita melakukan kesalahan, sikap yang benar adalah ...",
+    "audio_text": "Saat orang tua menasihati kita karena kita melakukan kesalahan, sikap yang benar adalah bagaimana? Pilih: Mendengarkan dengan rendah hati dan meminta maaf, Membantah dengan suara tinggi, Pergi meninggalkan ruangan, atau Menyalahkan adik.",
+    "options": [
+      "Mendengarkan dengan rendah hati dan meminta maaf",
+      "Membantah dengan suara tinggi",
+      "Pergi meninggalkan ruangan",
+      "Menyalahkan adik"
+    ],
+    "answer": "Mendengarkan dengan rendah hati dan meminta maaf",
+    "hint": "Orang tua menasihati karena menyayangi dan ingin kita menjadi baik.",
+    "explanation": "Menerima nasihat orang tua dengan lapang dada dan memperbaiki diri mencerminkan sikap birrul walidain.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akhlak-01-q13",
+    "skill_id": "pai-B-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "match",
+    "prompt": "Pasangkan pihak yang harus dimuliakan dengan contoh sikap terbaiknya!",
+    "audio_text": "Pasangkan pihak yang harus dimuliakan dengan contoh sikap terbaiknya: Orang tua, Guru, dan Tetangga.",
+    "options": [
+      "Orang tua=Menaati nasihat dan mendoakan mereka setiap hari",
+      "Guru=Menyimak pelajaran dengan tenang dan mengerjakan tugas",
+      "Tetangga=Menjaga ketenangan dan menjenguk saat sakit"
+    ],
+    "answer": "Orang tua=Menaati nasihat dan mendoakan mereka setiap hari|Guru=Menyimak pelajaran dengan tenang dan mengerjakan tugas|Tetangga=Menjaga ketenangan dan menjenguk saat sakit",
+    "hint": "Cocokkan peran orang tua di rumah, guru di sekolah, dan tetangga di lingkungan.",
+    "explanation": "Setiap orang di sekitar kita memiliki hak untuk diperlakukan dengan adab dan kasih sayang.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akhlak-01-q14",
+    "skill_id": "pai-B-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "match",
+    "prompt": "Pasangkan keadaan berikut dengan adab yang sesuai tuntunan Islam!",
+    "audio_text": "Pasangkan keadaan berikut dengan adab yang sesuai tuntunan Islam: Ibu lelah sepulang kerja, Tetangga sedang beristirahat, dan Guru masuk ke ruang kelas.",
+    "options": [
+      "Ibu lelah sepulang kerja=Membawakan minum dan tidak rewel",
+      "Tetangga sedang beristirahat=Mengecilkan suara saat bermain",
+      "Guru masuk ke ruang kelas=Duduk rapi dan menjawab salam"
+    ],
+    "answer": "Ibu lelah sepulang kerja=Membawakan minum dan tidak rewel|Tetangga sedang beristirahat=Mengecilkan suara saat bermain|Guru masuk ke ruang kelas=Duduk rapi dan menjawab salam",
+    "hint": "Pikirkan cara berbuat baik yang paling tepat pada tiap situasi.",
+    "explanation": "Peka terhadap keadaan orang lain adalah bagian dari akhlak mulia seorang muslim.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akhlak-01-q15",
+    "skill_id": "pai-B-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "order",
+    "prompt": "Urutkan adab berpamitan kepada orang tua sebelum berangkat ke sekolah!",
+    "audio_text": "Urutkan adab berpamitan kepada orang tua sebelum berangkat ke sekolah: Mencium tangan orang tua, Mengucap salam dengan lembut, Berdoa memohon perlindungan Allah.",
+    "options": [
+      "Berdoa memohon perlindungan Allah",
+      "Mencium tangan orang tua",
+      "Mengucap salam dengan lembut"
+    ],
+    "answer": "Mencium tangan orang tua,Mengucap salam dengan lembut,Berdoa memohon perlindungan Allah",
+    "hint": "Pamitlah kepada ayah dan ibu dengan salam lalu berdoa keluar rumah.",
+    "explanation": "Berpamitan dengan mencium tangan orang tua, mengucap salam, dan membaca doa keluar rumah membawa keberkahan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akhlak-01-q16",
+    "skill_id": "pai-B-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "order",
+    "prompt": "Urutkan sikap yang tepat ketika tetangga sedang sakit!",
+    "audio_text": "Urutkan sikap yang tepat ketika tetangga sedang sakit: Mendoakan kesembuhannya, Menanyakan kabar dengan sopan, Menjenguk sebentar dan tidak berisik.",
+    "options": [
+      "Mendoakan kesembuhannya",
+      "Menanyakan kabar dengan sopan",
+      "Menjenguk sebentar dan tidak berisik"
+    ],
+    "answer": "Menanyakan kabar dengan sopan,Menjenguk sebentar dan tidak berisik,Mendoakan kesembuhannya",
+    "hint": "Tanyakan kabar dahulu, jenguk dengan tenang, lalu doakan agar lekas sembuh.",
+    "explanation": "Menjenguk tetangga yang sakit dilakukan dengan tenang, tidak berlama-lama, dan mendoakan kesembuhan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-akhlak-01-q17",
+    "skill_id": "pai-B-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "mcq",
+    "prompt": "Ada orang berkata bahwa berbuat baik kepada tetangga hanya untuk yang satu suku saja. Sikap yang sesuai ajaran Islam adalah ...",
+    "audio_text": "Bagaimana sikap yang sesuai ajaran Islam dalam bertetangga dengan orang yang berbeda suku atau latar belakang? Pilih: Tetap bersikap baik santun dan adil kepada semua tetangga, Tidak mau menyapa tetangga yang berbeda suku, Membuang sampah ke depan rumah tetangga, atau Menjauhi mereka tanpa alasan.",
+    "options": [
+      "Tetap bersikap baik, santun, dan adil kepada semua tetangga",
+      "Tidak mau menyapa tetangga yang berbeda suku",
+      "Membuang sampah ke depan rumah tetangga",
+      "Menjauhi mereka tanpa alasan"
+    ],
+    "answer": "Tetap bersikap baik, santun, dan adil kepada semua tetangga",
+    "hint": "Islam mengajarkan berbuat baik dan menjaga hak setiap tetangga.",
+    "explanation": "Rasulullah saw. mencontohkan akhlak mulia dan adil kepada seluruh tetangga tanpa membeda-bedakan suku.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-B-akhlak-01-q18",
+    "skill_id": "pai-B-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "mcq",
+    "prompt": "Bagaimana cara seorang anak tetap berbakti kepada orang tua apabila salah satu atau keduanya telah wafat?",
+    "audio_text": "Bagaimana cara seorang anak tetap berbakti kepada orang tua apabila salah satu atau keduanya telah wafat? Pilih: Mendoakan ampunan bagi mereka dan menjaga silaturahmi kerabatnya, Melupakan mereka sepenuhnya, Merasa putus asa setiap hari, atau Tidak mau menolong keluarga.",
+    "options": [
+      "Mendoakan ampunan bagi mereka dan menjaga silaturahmi kerabatnya",
+      "Melupakan mereka sepenuhnya",
+      "Merasa putus asa setiap hari",
+      "Tidak mau menolong keluarga"
+    ],
+    "answer": "Mendoakan ampunan bagi mereka dan menjaga silaturahmi kerabatnya",
+    "hint": "Doa anak saleh adalah amal yang terus sampai kepada orang tua.",
+    "explanation": "Bakti kepada orang tua berlanjut dengan mendoakan ampunan mereka, bersedekah atas nama mereka, dan menyambung silaturahmi.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-B-akhlak-01-q19",
+    "skill_id": "pai-B-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "match",
+    "prompt": "Pasangkan hadis dan ajaran akhlak dengan buah kebaikannya!",
+    "audio_text": "Pasangkan ajaran akhlak dengan buah kebaikannya: Birrul walidain, Memuliakan guru, dan Berbuat baik kepada tetangga.",
+    "options": [
+      "Birrul walidain=Mendapat rida Allah dan keberkahan hidup",
+      "Memuliakan guru=Ilmu yang dipelajari mudah dipahami dan bermanfaat",
+      "Berbuat baik kepada tetangga=Lingkungan rumah menjadi rukun dan damai"
+    ],
+    "answer": "Birrul walidain=Mendapat rida Allah dan keberkahan hidup|Memuliakan guru=Ilmu yang dipelajari mudah dipahami dan bermanfaat|Berbuat baik kepada tetangga=Lingkungan rumah menjadi rukun dan damai",
+    "hint": "Setiap akhlak mulia mendatangkan kebaikan bagi diri sendiri dan sekitar.",
+    "explanation": "Berbakti kepada orang tua, menghormati guru, dan memuliakan tetangga membawa keberkahan, ilmu bermanfaat, dan kedamaian.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-B-akhlak-01-q20",
+    "skill_id": "pai-B-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akhlak",
+    "type": "order",
+    "prompt": "Urutkan langkah bertanggung jawab jika tanpa sengaja mematahkan penggaris milik teman di depan guru!",
+    "audio_text": "Urutkan langkah bertanggung jawab jika tanpa sengaja mematahkan penggaris teman: Mengakui kesalahan dengan jujur, Mengganti atau memperbaiki dengan baik, Meminta maaf kepada teman.",
+    "options": [
+      "Mengakui kesalahan dengan jujur",
+      "Mengganti atau memperbaiki dengan baik",
+      "Meminta maaf kepada teman"
+    ],
+    "answer": "Mengakui kesalahan dengan jujur,Meminta maaf kepada teman,Mengganti atau memperbaiki dengan baik",
+    "hint": "Akui dahulu kesalahanmu, ucapkan maaf, lalu bertanggung jawab.",
+    "explanation": "Anak yang berakhlak mulia berani jujur mengakui kesalahan, segera meminta maaf, dan mengganti kerusakan.",
+    "difficulty": 3
+  }
+]

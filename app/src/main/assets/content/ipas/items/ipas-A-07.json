@@ -1,0 +1,333 @@
+[
+  {
+    "id": "ipas-A-07-q1",
+    "skill_id": "ipas-A-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Bagian tumbuhan yang berada di dalam tanah dan berfungsi menyerap air adalah ...",
+    "audio_text": "Bagian tumbuhan yang berada di dalam tanah dan berfungsi menyerap air adalah apa? Pilih: Akar, Bunga, Buah, atau Kelopak.",
+    "options": ["Akar", "Bunga", "Buah", "Kelopak"],
+    "answer": "Akar",
+    "hint": "Bagian ini juga menahan pohon agar tidak mudah tumbang.",
+    "explanation": "Akar menyerap air dan zat hara dari tanah serta menopang berdirinya tumbuhan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-07-q2",
+    "skill_id": "ipas-A-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Bagian tumbuhan yang biasanya berwarna hijau dan menjadi tempat membuat makanan bagi tumbuhan adalah ...",
+    "audio_text": "Bagian tumbuhan yang biasanya berwarna hijau dan menjadi tempat membuat makanan bagi tumbuhan adalah apa? Pilih: Daun, Akar, Duri, atau Ranting kering.",
+    "options": ["Daun", "Akar", "Duri", "Ranting kering"],
+    "answer": "Daun",
+    "hint": "Di bagian ini tumbuhan mengolah air dan udara dengan bantuan cahaya matahari.",
+    "explanation": "Daun hijau memiliki zat hijau daun untuk membuat makanan bagi tumbuhan dengan bantuan cahaya matahari.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-07-q3",
+    "skill_id": "ipas-A-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Bagian tubuh burung merpati dan kupu-kupu yang digunakan untuk terbang di udara adalah ...",
+    "audio_text": "Bagian tubuh burung merpati dan kupu-kupu yang digunakan untuk terbang di udara adalah apa? Pilih: Sayap, Sirip, Ekor pendek, atau Cangkang.",
+    "options": ["Sayap", "Sirip", "Ekor pendek", "Cangkang"],
+    "answer": "Sayap",
+    "hint": "Ada sepasang di sisi kanan dan kiri tubuhnya.",
+    "explanation": "Sayap membantu burung dan kupu-kupu mengepak dan terbang di udara.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-07-q4",
+    "skill_id": "ipas-A-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Bagian tubuh ikan mas yang membantunya berenang dan menjaga keseimbangan di dalam air adalah ...",
+    "audio_text": "Bagian tubuh ikan mas yang membantunya berenang dan menjaga keseimbangan di dalam air adalah apa? Pilih: Sirip dan ekor, Paruh dan cakar, Tanduk dan kuku, atau Belalai dan telinga.",
+    "options": [
+      "Sirip dan ekor",
+      "Paruh dan cakar",
+      "Tanduk dan kuku",
+      "Belalai dan telinga"
+    ],
+    "answer": "Sirip dan ekor",
+    "hint": "Ikan menggerakkan bagian ini ke kanan dan kiri di kolam.",
+    "explanation": "Sirip dan ekor membantu ikan mendorong tubuh dan berbelok saat berenang.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-07-q5",
+    "skill_id": "ipas-A-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Di dalam buah mangga dan pepaya terdapat bagian keras kecil yang dapat ditanam menjadi pohon baru. Bagian itu disebut ...",
+    "audio_text": "Di dalam buah mangga dan pepaya terdapat bagian keras kecil yang dapat ditanam menjadi pohon baru. Bagian itu disebut apa? Pilih: Biji, Batang, Mahkota, atau Ranting.",
+    "options": ["Biji", "Batang", "Mahkota", "Ranting"],
+    "answer": "Biji",
+    "hint": "Bagian ini tersimpan di dalam daging buah.",
+    "explanation": "Biji adalah calon tumbuhan baru yang terlindungi di dalam buah.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-07-q6",
+    "skill_id": "ipas-A-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Hewan pemeliharaan di sekitar rumah seperti ayam dan bebek berkembang biak dengan cara ...",
+    "audio_text": "Hewan pemeliharaan di sekitar rumah seperti ayam dan bebek berkembang biak dengan cara apa? Pilih: Bertelur, Membelah batang, Berakar serabut, atau Tumbuh dari biji.",
+    "options": [
+      "Bertelur",
+      "Membelah batang",
+      "Berakar serabut",
+      "Tumbuh dari biji"
+    ],
+    "answer": "Bertelur",
+    "hint": "Induk ayam mengerami benda bulat bercangkang di sarangnya.",
+    "explanation": "Ayam dan bebek berkembang biak dengan bertelur lalu menetas menjadi anak ayam atau itik.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-07-q7",
+    "skill_id": "ipas-A-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Hewan berkaki empat yang membantu petani atau menghasilkan susu dan daging di peternakan adalah ...",
+    "audio_text": "Hewan berkaki empat yang membantu petani atau menghasilkan susu dan daging di peternakan adalah apa? Pilih: Sapi dan kambing, Ikan lele dan udang, Burung pipit dan elang, atau Cacing dan siput.",
+    "options": [
+      "Sapi dan kambing",
+      "Ikan lele dan udang",
+      "Burung pipit dan elang",
+      "Cacing dan siput"
+    ],
+    "answer": "Sapi dan kambing",
+    "hint": "Hewan ini memakan rumput dan daun-daunan hijau.",
+    "explanation": "Sapi dan kambing adalah hewan berkaki empat yang bermanfaat menghasilkan susu dan daging.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-07-q8",
+    "skill_id": "ipas-A-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Bagian keras yang menutupi punggung siput dan kura-kura berguna untuk ...",
+    "audio_text": "Bagian keras yang menutupi punggung siput dan kura-kura berguna untuk apa? Pilih: Melindungi tubuh yang lunak dari bahaya, Terbang melintasi awan, Menyerap air dari dalam tanah, atau Mengganti fungsi mata.",
+    "options": [
+      "Melindungi tubuh yang lunak dari bahaya",
+      "Terbang melintasi awan",
+      "Menyerap air dari dalam tanah",
+      "Mengganti fungsi mata"
+    ],
+    "answer": "Melindungi tubuh yang lunak dari bahaya",
+    "hint": "Saat terkejut, kepala siput masuk ke dalam rumah kerasnya.",
+    "explanation": "Cangkang atau tempurung keras melindungi tubuh lunak siput dan kura-kura.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-07-q9",
+    "skill_id": "ipas-A-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Fungsi utama batang pada tumbuhan mangga atau cabai adalah ...",
+    "audio_text": "Fungsi utama batang pada tumbuhan mangga atau cabai adalah apa? Pilih: Menyalurkan air dari akar ke daun dan menopang ranting, Menghasilkan suara kicauan di pagi hari, Mengubah warna tanah menjadi merah, atau Melindungi ikan di kolam.",
+    "options": [
+      "Menyalurkan air dari akar ke daun dan menopang ranting",
+      "Menghasilkan suara kicauan di pagi hari",
+      "Mengubah warna tanah menjadi merah",
+      "Melindungi ikan di kolam"
+    ],
+    "answer": "Menyalurkan air dari akar ke daun dan menopang ranting",
+    "hint": "Batang menghubungkan bagian akar di bawah dengan daun di atas.",
+    "explanation": "Batang menyalurkan air dan zat makanan ke seluruh bagian tumbuhan sekaligus menopang daun dan bunga.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-07-q10",
+    "skill_id": "ipas-A-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Ikan dapat bernapas dengan lancar di dalam air karena memiliki organ pernapasan khusus bernama ...",
+    "audio_text": "Ikan dapat bernapas dengan lancar di dalam air karena memiliki organ pernapasan khusus bernama apa? Pilih: Insang, Paruh, Kuku, atau Kelopak bunga.",
+    "options": ["Insang", "Paruh", "Kuku", "Kelopak bunga"],
+    "answer": "Insang",
+    "hint": "Terletak di bagian kanan dan kiri belakang kepala ikan yang terus membuka dan menutup.",
+    "explanation": "Ikan bernapas menggunakan insang yang menyaring oksigen terlarut di dalam air.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-07-q11",
+    "skill_id": "ipas-A-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Bunga mawar dan bunga matahari memiliki kelopak berwarna cerah dan bau harum agar menarik perhatian ...",
+    "audio_text": "Bunga mawar dan bunga matahari memiliki kelopak berwarna cerah dan bau harum agar menarik perhatian apa? Pilih: Lebah dan kupu-kupu untuk membantu penyerbukan, Batu dan pasir di sungai, Awan mendung di langit, atau Ikan di dasar laut.",
+    "options": [
+      "Lebah dan kupu-kupu untuk membantu penyerbukan",
+      "Batu dan pasir di sungai",
+      "Awan mendung di langit",
+      "Ikan di dasar laut"
+    ],
+    "answer": "Lebah dan kupu-kupu untuk membantu penyerbukan",
+    "hint": "Serangga datang mencari sari manis lalu membawa serbuk sari ke bunga lain.",
+    "explanation": "Warna cerah dan aroma bunga menarik serangga penyerbuk agar tumbuhan dapat menghasilkan buah dan biji.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-07-q12",
+    "skill_id": "ipas-A-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Kaki belakang katak berukuran lebih panjang dan berotot kuat karena katak bergerak dengan cara ...",
+    "audio_text": "Kaki belakang katak berukuran lebih panjang dan berotot kuat karena katak bergerak dengan cara apa? Pilih: Melompat jauh di darat dan berenang, Terbang tinggi di awan, Merayap dengan perut tanpa kaki, atau Menggelinding seperti bola.",
+    "options": [
+      "Melompat jauh di darat dan berenang",
+      "Terbang tinggi di awan",
+      "Merayap dengan perut tanpa kaki",
+      "Menggelinding seperti bola"
+    ],
+    "answer": "Melompat jauh di darat dan berenang",
+    "hint": "Di antara jari kaki katak juga terdapat selaput untuk berenang.",
+    "explanation": "Kaki belakang yang panjang dan berselaput membantu katak melompat di darat dan berenang di air.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-07-q13",
+    "skill_id": "ipas-A-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "match",
+    "prompt": "Pasangkan bagian tumbuhan dengan kegunaannya!",
+    "audio_text": "Pasangkan bagian tumbuhan dengan kegunaannya: Akar, Batang, dan Daun.",
+    "options": [
+      "Akar=Menyerap air dari dalam tanah",
+      "Batang=Menyalurkan air ke daun dan bunga",
+      "Daun=Membuat makanan bagi tumbuhan"
+    ],
+    "answer": "Akar=Menyerap air dari dalam tanah|Batang=Menyalurkan air ke daun dan bunga|Daun=Membuat makanan bagi tumbuhan",
+    "hint": "Ingat perjalanan air dari tanah naik ke atas tumbuhan.",
+    "explanation": "Akar menyerap air, batang menyalurkannya, dan daun mengolah makanan bagi tumbuhan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-07-q14",
+    "skill_id": "ipas-A-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "match",
+    "prompt": "Pasangkan hewan dengan cara bergeraknya!",
+    "audio_text": "Pasangkan hewan dengan cara bergeraknya: Kupu-kupu, Katak sawah, dan Ikan nila.",
+    "options": [
+      "Kupu-kupu=Terbang memakai sayap",
+      "Katak sawah=Melompat dengan kaki panjang",
+      "Ikan nila=Berenang memakai sirip"
+    ],
+    "answer": "Kupu-kupu=Terbang memakai sayap|Katak sawah=Melompat dengan kaki panjang|Ikan nila=Berenang memakai sirip",
+    "hint": "Cocokkan tempat hidup hewan dengan alat geraknya.",
+    "explanation": "Setiap hewan memiliki bagian tubuh yang sesuai dengan cara bergerak dan tempat hidupnya.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-07-q15",
+    "skill_id": "ipas-A-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "order",
+    "prompt": "Urutkan perjalanan air dari tanah hingga sampai ke daun tumbuhan!",
+    "audio_text": "Urutkan perjalanan air dari tanah hingga sampai ke daun tumbuhan: Air naik melewati batang, Air diserap oleh akar di tanah, Air sampai di daun.",
+    "options": [
+      "Air naik melewati batang",
+      "Air diserap oleh akar di tanah",
+      "Air sampai di daun"
+    ],
+    "answer": "Air diserap oleh akar di tanah,Air naik melewati batang,Air sampai di daun",
+    "hint": "Mulailah dari bagian paling bawah yang menyentuh tanah.",
+    "explanation": "Air diserap oleh akar, mengalir ke atas melalui batang, lalu sampai ke daun.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-07-q16",
+    "skill_id": "ipas-A-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "order",
+    "prompt": "Urutkan tahapan pertumbuhan tanaman kacang hijau dari biji hingga berbuah!",
+    "audio_text": "Urutkan tahapan pertumbuhan tanaman kacang hijau dari biji hingga berbuah: Kecambah berakar dan berdaun kecil, Tanaman berbunga dan berbuah, Biji ditanam di tanah basah, Tanaman tumbuh tinggi berbatang kuat.",
+    "options": [
+      "Kecambah berakar dan berdaun kecil",
+      "Tanaman berbunga dan berbuah",
+      "Biji ditanam di tanah basah",
+      "Tanaman tumbuh tinggi berbatang kuat"
+    ],
+    "answer": "Biji ditanam di tanah basah,Kecambah berakar dan berdaun kecil,Tanaman tumbuh tinggi berbatang kuat,Tanaman berbunga dan berbuah",
+    "hint": "Dimulai dari biji, tumbuh kecambah, batang makin besar, lalu berbunga.",
+    "explanation": "Tanaman kacang hijau tumbuh mulai dari biji menjadi kecambah, tanaman muda, lalu berbunga dan berbuah.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-07-q17",
+    "skill_id": "ipas-A-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Jika seluruh daun pada tanaman pot dicabut habis, apa yang kemungkinan besar terjadi pada tanaman itu?",
+    "audio_text": "Jika seluruh daun pada tanaman pot dicabut habis, apa yang kemungkinan besar terjadi pada tanaman itu? Pilih: Tanaman kesulitan membuat makanan dan bisa mati, Tanaman langsung menghasilkan banyak buah manis, Akar tanaman berubah menjadi sayap, atau Batang tanaman tumbuh tanpa memerlukan air.",
+    "options": [
+      "Tanaman kesulitan membuat makanan dan bisa mati",
+      "Tanaman langsung menghasilkan banyak buah manis",
+      "Akar tanaman berubah menjadi sayap",
+      "Batang tanaman tumbuh tanpa memerlukan air"
+    ],
+    "answer": "Tanaman kesulitan membuat makanan dan bisa mati",
+    "hint": "Ingat bahwa daun adalah dapur tempat tumbuhan membuat makanannya.",
+    "explanation": "Tanpa daun, tumbuhan tidak dapat membuat makanan dengan cahaya matahari sehingga pertumbuhannya terhenti.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-A-07-q18",
+    "skill_id": "ipas-A-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Bebek mudah mencari makan di lumpur dan berenang di kolam dibandingkan ayam karena kaki bebek memiliki ...",
+    "audio_text": "Bebek mudah mencari makan di lumpur dan berenang di kolam dibandingkan ayam karena kaki bebek memiliki apa? Pilih: Selaput di antara jari kakinya, Kuku panjang untuk memanjat pohon, Bulu lebat di telapak kaki, atau Sepatu karet alami.",
+    "options": [
+      "Selaput di antara jari kakinya",
+      "Kuku panjang untuk memanjat pohon",
+      "Bulu lebat di telapak kaki",
+      "Sepatu karet alami"
+    ],
+    "answer": "Selaput di antara jari kakinya",
+    "hint": "Bentuk kaki ini bekerja seperti dayung saat bebek berenang.",
+    "explanation": "Selaput pada jari kaki bebek membantunya mendayung di air dan tidak mudah terperosok di lumpur.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-A-07-q19",
+    "skill_id": "ipas-A-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "match",
+    "prompt": "Pasangkan tumbuhan atau hewan dengan manfaatnya bagi manusia!",
+    "audio_text": "Pasangkan tumbuhan atau hewan dengan manfaatnya bagi manusia: Pohon kelapa, Lebah madu, dan Domba.",
+    "options": [
+      "Pohon kelapa=Buah dan airnya segar untuk diminum",
+      "Lebah madu=Menghasilkan madu manis dan membantu penyerbukan",
+      "Domba=Bulunya diolah menjadi benang wol hangat"
+    ],
+    "answer": "Pohon kelapa=Buah dan airnya segar untuk diminum|Lebah madu=Menghasilkan madu manis dan membantu penyerbukan|Domba=Bulunya diolah menjadi benang wol hangat",
+    "hint": "Cocokkan hasil alami dari tiap makhluk hidup tersebut.",
+    "explanation": "Tumbuhan dan hewan memberi banyak manfaat pangan, sandang, dan keseimbangan alam bagi manusia.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-A-07-q20",
+    "skill_id": "ipas-A-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "order",
+    "prompt": "Urutkan daur hidup kupu-kupu dari telur hingga menjadi kupu-kupu dewasa!",
+    "audio_text": "Urutkan daur hidup kupu-kupu dari telur hingga menjadi kupu-kupu dewasa: Kepompong diam di ranting, Kupu-kupu indah bersayap, Telur di permukaan daun, Ulat makan daun hijau.",
+    "options": [
+      "Kepompong diam di ranting",
+      "Kupu-kupu indah bersayap",
+      "Telur di permukaan daun",
+      "Ulat makan daun hijau"
+    ],
+    "answer": "Telur di permukaan daun,Ulat makan daun hijau,Kepompong diam di ranting,Kupu-kupu indah bersayap",
+    "hint": "Mulai dari telur kecil di daun, menetas jadi ulat, lalu menjadi kepompong.",
+    "explanation": "Kupu-kupu mengalami perubahan bentuk berurutan dari telur, ulat, kepompong, hingga kupu-kupu dewasa.",
+    "difficulty": 3
+  }
+]

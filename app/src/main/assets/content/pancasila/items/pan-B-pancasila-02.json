@@ -1,0 +1,356 @@
+[
+  {
+    "id": "pan-B-pancasila-02-q1",
+    "skill_id": "pan-B-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-pancasila",
+    "type": "mcq",
+    "prompt": "Badan yang dibentuk untuk menyelidiki dan mempersiapkan kemerdekaan Indonesia sekaligus merumuskan dasar negara adalah ...",
+    "audio_text": "Apa nama badan yang merumuskan dasar negara Indonesia sebelum kemerdekaan?",
+    "options": [
+      "BPUPK (Badan Penyelidik Usaha-Usaha Persiapan Kemerdekaan)",
+      "Koperasi Unit Desa",
+      "Organisasi Pramuka Indonesia",
+      "Dewan Guru Sekolah Dasar"
+    ],
+    "answer": "BPUPK (Badan Penyelidik Usaha-Usaha Persiapan Kemerdekaan)",
+    "hint": "Sidang pertamanya berlangsung pada 29 Mei sampai 1 Juni 1945.",
+    "explanation": "BPUPK (sering disebut BPUPKI) bersidang pada Mei hingga Juli 1945 untuk membahas dasar negara Indonesia.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-pancasila-02-q2",
+    "skill_id": "pan-B-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-pancasila",
+    "type": "mcq",
+    "prompt": "Hari Lahir Pancasila diperingati setiap tanggal 1 Juni karena pada tanggal 1 Juni 1945 tokoh yang menyampaikan gagasan dasar negara bernama Pancasila adalah ...",
+    "audio_text": "Siapakah tokoh yang menyampaikan gagasan dasar negara bernama Pancasila pada 1 Juni 1945?",
+    "options": [
+      "Ir. Soekarno",
+      "Ki Hajar Dewantara",
+      "R.A. Kartini",
+      "Pangeran Diponegoro"
+    ],
+    "answer": "Ir. Soekarno",
+    "hint": "Beliau kelak menjadi Presiden pertama Republik Indonesia.",
+    "explanation": "Pada 1 Juni 1945 dalam sidang BPUPK, Ir. Soekarno berpidato dan mengusulkan nama Pancasila bagi lima dasar negara.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-pancasila-02-q3",
+    "skill_id": "pan-B-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-pancasila",
+    "type": "mcq",
+    "prompt": "Selain Ir. Soekarno, dua tokoh lain yang turut menyampaikan rumusan dasar negara dalam sidang pertama BPUPK tahun 1945 adalah ...",
+    "audio_text": "Selain Ir. Soekarno, siapa dua tokoh lain yang menyampaikan rumusan dasar negara dalam sidang pertama BPUPK?",
+    "options": [
+      "Mr. Muhammad Yamin dan Prof. Dr. Soepomo",
+      "Cut Nyak Dien dan Dewi Sartika",
+      "Tuanku Imam Bonjol dan Pattimura",
+      "Wage Rudolf Supratman dan Chairil Anwar"
+    ],
+    "answer": "Mr. Muhammad Yamin dan Prof. Dr. Soepomo",
+    "hint": "Mereka berpidato pada 29 Mei dan 31 Mei 1945 sebelum Ir. Soekarno.",
+    "explanation": "Mr. Muhammad Yamin, Prof. Dr. Soepomo, dan Ir. Soekarno adalah tiga tokoh perumus yang berpidato tentang dasar negara di sidang BPUPK.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-pancasila-02-q4",
+    "skill_id": "pan-B-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-pancasila",
+    "type": "mcq",
+    "prompt": "Rumusan Pancasila yang sah dan tercantum dalam Pembukaan UUD Negara Republik Indonesia Tahun 1945 ditetapkan oleh PPKI pada tanggal ...",
+    "audio_text": "Pada tanggal berapakah rumusan Pancasila yang sah ditetapkan oleh PPKI?",
+    "options": [
+      "18 Agustus 1945",
+      "17 Agustus 1945",
+      "28 Oktober 1928",
+      "10 November 1945"
+    ],
+    "answer": "18 Agustus 1945",
+    "hint": "Penetapannya terjadi sehari setelah Proklamasi Kemerdekaan Indonesia.",
+    "explanation": "Pada 18 Agustus 1945, PPKI mengesahkan UUD NRI Tahun 1945 yang memuat rumusan resmi Pancasila di bagian Pembukaan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-pancasila-02-q5",
+    "skill_id": "pan-B-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-pancasila",
+    "type": "mcq",
+    "prompt": "Sikap terpuji para perumus Pancasila ketika mendengar adanya keberatan dari wakil rakyat Indonesia bagian timur atas tujuh kata pada sila pertama Piagam Jakarta adalah ...",
+    "audio_text": "Apa sikap terpuji para perumus Pancasila saat ada keberatan mengenai kalimat sila pertama Piagam Jakarta?",
+    "options": [
+      "Bermusyawarah dengan lapang dada dan mengubahnya demi menjaga persatuan bangsa",
+      "Memaksakan pendapat kelompok mayoritas tanpa berdiskusi",
+      "Membubarkan sidang tanpa mencari jalan keluar",
+      "Mengabaikan masukan dari daerah lain di Indonesia"
+    ],
+    "answer": "Bermusyawarah dengan lapang dada dan mengubahnya demi menjaga persatuan bangsa",
+    "hint": "Drs. Mohammad Hatta bersama tokoh lainnya berdiskusi demi keutuhan seluruh wilayah Indonesia.",
+    "explanation": "Para pendiri bangsa rela mengubah kalimat sila pertama menjadi Ketuhanan Yang Maha Esa agar seluruh bangsa Indonesia tetap bersatu.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-pancasila-02-q6",
+    "skill_id": "pan-B-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-pancasila",
+    "type": "mcq",
+    "prompt": "Karakter teladan para perumus Pancasila yang sangat patut kita tiru saat berbeda pendapat dalam diskusi kelompok di kelas adalah ...",
+    "audio_text": "Karakter teladan para perumus Pancasila apa yang patut kita tiru saat berbeda pendapat di kelas?",
+    "options": [
+      "Mengutamakan kepentingan bersama dan menghargai pendapat teman",
+      "Berbicara paling keras agar pendapat sendiri selalu menang",
+      "Meninggalkan kelompok saat usulan tidak diterima",
+      "Menyindir teman yang punya gagasan berbeda"
+    ],
+    "answer": "Mengutamakan kepentingan bersama dan menghargai pendapat teman",
+    "hint": "Ingat cara anggota Panitia Sembilan berdiskusi meski memiliki latar belakang berbeda.",
+    "explanation": "Menghargai pendapat orang lain dan mengutamakan persatuan adalah karakter utama para perumus Pancasila.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-pancasila-02-q7",
+    "skill_id": "pan-B-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-pancasila",
+    "type": "mcq",
+    "prompt": "Salah satu anggota Panitia Sembilan yang juga menjadi Wakil Presiden pertama Indonesia dan terkenal jujur, sederhana, serta tekun membaca adalah ...",
+    "audio_text": "Siapa tokoh Panitia Sembilan yang menjadi Wakil Presiden pertama Indonesia dan terkenal jujur serta sederhana?",
+    "options": [
+      "Drs. Mohammad Hatta",
+      "Ki Bagus Hadikusumo",
+      "Mr. Achmad Soebardjo",
+      "K.H. Wahid Hasyim"
+    ],
+    "answer": "Drs. Mohammad Hatta",
+    "hint": "Beliau dikenal sebagai Bapak Koperasi Indonesia dan tokoh Proklamator bersama Ir. Soekarno.",
+    "explanation": "Drs. Mohammad Hatta dikenal jujur, disiplin, sederhana, dan sangat mengutamakan persatuan bangsa.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-pancasila-02-q8",
+    "skill_id": "pan-B-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-pancasila",
+    "type": "mcq",
+    "prompt": "Bahasa Indonesia resmi dijunjung tinggi sebagai bahasa persatuan oleh para pemuda dari berbagai daerah dalam peristiwa ...",
+    "audio_text": "Dalam peristiwa sejarah apakah bahasa Indonesia dijunjung sebagai bahasa persatuan?",
+    "options": [
+      "Sumpah Pemuda 28 Oktober 1928",
+      "Hari Pendidikan Nasional 2 Mei",
+      "Hari Kartini 21 April",
+      "Hari Pahlawan 10 November"
+    ],
+    "answer": "Sumpah Pemuda 28 Oktober 1928",
+    "hint": "Ingat ikrar ketiga para pemuda: Kami putra dan putri Indonesia menjunjung bahasa persatuan, bahasa Indonesia.",
+    "explanation": "Pada Kongres Pemuda II tanggal 28 Oktober 1928, para pemuda mengikrarkan bahasa Indonesia sebagai bahasa persatuan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-pancasila-02-q9",
+    "skill_id": "pan-B-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-pancasila",
+    "type": "mcq",
+    "prompt": "Manakah contoh sikap bangga menggunakan bahasa Indonesia sebagai bahasa persatuan di lingkungan sekolah?",
+    "audio_text": "Manakah contoh sikap bangga menggunakan bahasa Indonesia di lingkungan sekolah?",
+    "options": [
+      "Berbicara bahasa Indonesia dengan baik dan santun saat berdiskusi bersama teman dari berbagai suku",
+      "Mencampur kata kasar agar terdengar keren di depan teman",
+      "Melarang teman menggunakan bahasa daerah di rumah bersama keluarganya",
+      "Menolak belajar menulis karangan dalam bahasa Indonesia"
+    ],
+    "answer": "Berbicara bahasa Indonesia dengan baik dan santun saat berdiskusi bersama teman dari berbagai suku",
+    "hint": "Bahasa persatuan memudahkan komunikasi yang ramah dan saling menghormati di sekolah.",
+    "explanation": "Menggunakan bahasa Indonesia yang baik dan santun saat belajar bersama teman menunjukkan rasa bangga sebagai anak Indonesia.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-pancasila-02-q10",
+    "skill_id": "pan-B-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-pancasila",
+    "type": "mcq",
+    "prompt": "Meskipun memiliki latar belakang agama dan suku yang berbeda, sembilan tokoh dalam Panitia Sembilan berhasil menyusun Piagam Jakarta. Hal itu menunjukkan karakter ...",
+    "audio_text": "Panitia Sembilan memiliki latar belakang berbeda namun berhasil menyusun Piagam Jakarta. Hal ini menunjukkan karakter apa?",
+    "options": [
+      "Semangat kerja sama, toleransi, dan jiwa besar untuk Indonesia",
+      "Sikap mementingkan kelompok asal masing-masing",
+      "Keinginan agar sidang segera selesai tanpa membaca ulang",
+      "Persaingan untuk menjadi pemimpin paling berkuasa"
+    ],
+    "answer": "Semangat kerja sama, toleransi, dan jiwa besar untuk Indonesia",
+    "hint": "Panitia Sembilan terdiri atas tokoh golongan nasionalis dan golongan Islam yang bekerja sama.",
+    "explanation": "Panitia Sembilan membuktikan bahwa perbedaan pandangan dapat disatukan dengan toleransi, musyawarah, dan cinta tanah air.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-pancasila-02-q11",
+    "skill_id": "pan-B-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-pancasila",
+    "type": "mcq",
+    "prompt": "Cara tepat meneladani semangat pantang menyerah dan cinta tanah air para perumus Pancasila bagi siswa Kelas 4 adalah ...",
+    "audio_text": "Bagaimana cara siswa Kelas 4 meneladani semangat pantang menyerah para perumus Pancasila?",
+    "options": [
+      "Belajar dengan tekun dan tidak mudah putus asa saat menemui soal yang sulit",
+      "Menghafal tanggal tanpa mau memahami maknanya",
+      "Menyerah jika kalah dalam lomba olahraga antar kelas",
+      "Menunggu jawaban teman setiap kali ada tugas kelompok"
+    ],
+    "answer": "Belajar dengan tekun dan tidak mudah putus asa saat menemui soal yang sulit",
+    "hint": "Para perumus Pancasila tetap belajar dan berjuang meski dalam masa sulit sebelum kemerdekaan.",
+    "explanation": "Tekun belajar, berusaha sendiri, dan tidak cepat menyerah adalah bentuk perjuangan anak Indonesia masa kini.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-pancasila-02-q12",
+    "skill_id": "pan-B-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-pancasila",
+    "type": "mcq",
+    "prompt": "Pada suatu sore, Edo bermain bersama teman dari suku Madura, Minang, dan Ambon. Jika mereka berbicara memakai bahasa Indonesia yang santun, manfaat paling nyata yang dirasakan adalah ...",
+    "audio_text": "Edo bermain bersama teman dari berbagai daerah dengan berbahasa Indonesia yang santun. Apa manfaatnya?",
+    "options": [
+      "Semua anak saling memahami maksud pembicaraan dan tidak terjadi salah paham",
+      "Permainan hanya bisa diikuti oleh anak yang berasal dari kota",
+      "Semua anak harus melupakan bahasa ibunya di rumah",
+      "Tidak ada lagi cerita budaya daerah yang diceritakan"
+    ],
+    "answer": "Semua anak saling memahami maksud pembicaraan dan tidak terjadi salah paham",
+    "hint": "Bahasa persatuan berfungsi sebagai jembatan komunikasi antarsuku.",
+    "explanation": "Bahasa Indonesia menjembatani anak-anak dari berbagai suku agar dapat bermain dan bekerja sama tanpa salah paham.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-pancasila-02-q13",
+    "skill_id": "pan-B-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-pancasila",
+    "type": "mcq",
+    "prompt": "H. Agus Salim adalah salah satu tokoh perumus dalam Panitia Sembilan yang menguasai banyak bahasa asing, tetapi hidup amat sederhana. Sikap teladan beliau yang relevan dengan kehidupan pelajar sekarang adalah ...",
+    "audio_text": "H. Agus Salim menguasai banyak bahasa namun tetap hidup sederhana dan cinta bangsa. Apa sikap teladan yang bisa ditiru pelajar?",
+    "options": [
+      "Rajin menuntut ilmu untuk memajukan bangsa sambil tetap rendah hati dan sederhana",
+      "Membanggakan diri karena menguasai banyak bahasa asing",
+      "Menggunakan bahasa asing saja agar terlihat lebih pintar daripada teman",
+      "Menolak bergaul dengan teman yang belum fasih berbahasa asing"
+    ],
+    "answer": "Rajin menuntut ilmu untuk memajukan bangsa sambil tetap rendah hati dan sederhana",
+    "hint": "Ilmu yang tinggi akan lebih mulia bila disertai kerendahan hati.",
+    "explanation": "H. Agus Salim mengajarkan bahwa kecerdasan dan wawasan luas harus disertai kerendahan hati dan pengabdian bagi bangsa.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-B-pancasila-02-q14",
+    "skill_id": "pan-B-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-pancasila",
+    "type": "mcq",
+    "prompt": "Di sekolahmu ada peraturan \"Hari Berbahasa Indonesia yang Baik dan Santun\". Sementara itu, ada anak baru dari kampung yang masih terbiasa menyisipkan kata daerahnya. Jika meneladani sikap perumus Pancasila, langkahmu adalah ...",
+    "audio_text": "Ada anak baru yang masih menyisipkan kata daerahnya saat belajar berbahasa Indonesia. Apa langkahmu?",
+    "options": [
+      "Membantunya mengenal padanan kata bahasa Indonesia dengan ramah tanpa menertawakan",
+      "Melaporkan kesalahannya terus-menerus agar ia mendapat hukuman",
+      "Membiarkannya berbicara sendiri tanpa ada teman yang mau menjawab",
+      "Mengejeknya setiap kali ia salah mengucapkan kata baku"
+    ],
+    "answer": "Membantunya mengenal padanan kata bahasa Indonesia dengan ramah tanpa menertawakan",
+    "hint": "Membantu dengan empati dan menghormati latar belakang teman memperkuat persatuan.",
+    "explanation": "Membantu teman belajar bahasa Indonesia dengan ramah mewujudkan semangat bahasa persatuan sekaligus sikap saling menghargai.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-B-pancasila-02-q15",
+    "skill_id": "pan-B-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-pancasila",
+    "type": "match",
+    "prompt": "Pasangkan tokoh perumus Pancasila berikut dengan perannya dalam sejarah!",
+    "audio_text": "Pasangkan tokoh perumus Pancasila dengan perannya dalam sejarah.",
+    "options": [
+      "Ir. Soekarno=Mengusulkan nama Pancasila pada 1 Juni 1945",
+      "Drs. Mohammad Hatta=Membantu musyawarah perubahan sila pertama demi persatuan",
+      "Mr. Muhammad Yamin=Menyampaikan gagasan dasar negara pada hari pertama sidang BPUPK"
+    ],
+    "answer": "Ir. Soekarno=Mengusulkan nama Pancasila pada 1 Juni 1945|Drs. Mohammad Hatta=Membantu musyawarah perubahan sila pertama demi persatuan|Mr. Muhammad Yamin=Menyampaikan gagasan dasar negara pada hari pertama sidang BPUPK",
+    "hint": "Cocokkan masing-masing tokoh dengan peristiwa penting pada tahun 1945.",
+    "explanation": "Ketiga tokoh ini memiliki peran besar dalam perumusan dan penyempurnaan dasar negara Indonesia.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-pancasila-02-q16",
+    "skill_id": "pan-B-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-pancasila",
+    "type": "match",
+    "prompt": "Pasangkan karakter teladan para perumus Pancasila dengan contoh penerapannya di sekolah!",
+    "audio_text": "Pasangkan karakter teladan para perumus Pancasila dengan contoh penerapannya di sekolah.",
+    "options": [
+      "Rela berkorban=Berbagi alat tulis dengan teman yang lupa membawa",
+      "Mengutamakan persatuan=Mengajak teman dari berbagai suku bekerja kelompok bersama",
+      "Musyawarah=Memilih ketua kelas lewat diskusi terbuka yang adil"
+    ],
+    "answer": "Rela berkorban=Berbagi alat tulis dengan teman yang lupa membawa|Mengutamakan persatuan=Mengajak teman dari berbagai suku bekerja kelompok bersama|Musyawarah=Memilih ketua kelas lewat diskusi terbuka yang adil",
+    "hint": "Hubungkan tiap karakter mulia dengan tindakan nyata anak di sekolah.",
+    "explanation": "Nilai rela berkorban, persatuan, dan musyawarah dapat langsung kita praktikkan setiap hari di sekolah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-pancasila-02-q17",
+    "skill_id": "pan-B-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-pancasila",
+    "type": "match",
+    "prompt": "Pasangkan tanggal bersejarah perumusan bangsa dan Pancasila berikut dengan peristiwanya!",
+    "audio_text": "Pasangkan tanggal bersejarah dengan peristiwanya.",
+    "options": [
+      "28 Oktober 1928=Ikrar Sumpah Pemuda tentang bahasa persatuan",
+      "1 Juni 1945=Pidato Soekarno tentang lahirnya Pancasila",
+      "18 Agustus 1945=Pengesahan UUD 1945 dan Pancasila oleh PPKI"
+    ],
+    "answer": "28 Oktober 1928=Ikrar Sumpah Pemuda tentang bahasa persatuan|1 Juni 1945=Pidato Soekarno tentang lahirnya Pancasila|18 Agustus 1945=Pengesahan UUD 1945 dan Pancasila oleh PPKI",
+    "hint": "Perhatikan tahun 1928 dan dua tanggal penting di tahun 1945.",
+    "explanation": "Tanggal 28 Oktober 1928 adalah Sumpah Pemuda, 1 Juni 1945 Hari Lahir Pancasila, dan 17 Agustus 1945 Hari Kemerdekaan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-pancasila-02-q18",
+    "skill_id": "pan-B-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-pancasila",
+    "type": "order",
+    "prompt": "Urutkan peristiwa sejarah perumusan Pancasila berikut dari yang paling awal hingga pengesahannya!",
+    "audio_text": "Urutkan peristiwa sejarah perumusan Pancasila dari yang paling awal hingga pengesahannya.",
+    "options": [
+      "Pengesahan Pancasila oleh PPKI pada 18 Agustus 1945",
+      "Penyusunan Piagam Jakarta oleh Panitia Sembilan pada 22 Juni 1945",
+      "Pidato usulan dasar negara di sidang pertama BPUPK pada 29 Mei hingga 1 Juni 1945"
+    ],
+    "answer": "Pidato usulan dasar negara di sidang pertama BPUPK pada 29 Mei hingga 1 Juni 1945,Penyusunan Piagam Jakarta oleh Panitia Sembilan pada 22 Juni 1945,Pengesahan Pancasila oleh PPKI pada 18 Agustus 1945",
+    "hint": "Susun berdasarkan urutan bulan: akhir Mei/awal Juni, lalu akhir Juni, kemudian Agustus 1945.",
+    "explanation": "Perumusan Pancasila berawal di sidang pertama BPUPK, berlanjut ke Piagam Jakarta, lalu disahkan PPKI pada 18 Agustus 1945.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-pancasila-02-q19",
+    "skill_id": "pan-B-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-pancasila",
+    "type": "order",
+    "prompt": "Urutkan tiga tokoh yang menyampaikan pidato usulan dasar negara pada sidang pertama BPUPK dari tanggal paling awal!",
+    "audio_text": "Urutkan tiga tokoh penyampai pidato dasar negara pada sidang pertama BPUPK dari tanggal paling awal.",
+    "options": [
+      "Ir. Soekarno (1 Juni 1945)",
+      "Mr. Muhammad Yamin (29 Mei 1945)",
+      "Prof. Dr. Soepomo (31 Mei 1945)"
+    ],
+    "answer": "Mr. Muhammad Yamin (29 Mei 1945),Prof. Dr. Soepomo (31 Mei 1945),Ir. Soekarno (1 Juni 1945)",
+    "hint": "Perhatikan tanggal pada akhir bulan Mei sampai 1 Juni 1945.",
+    "explanation": "Muhammad Yamin berpidato pada 29 Mei, Soepomo pada 31 Mei, dan Soekarno pada 1 Juni 1945.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-B-pancasila-02-q20",
+    "skill_id": "pan-B-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-pancasila",
+    "type": "order",
+    "prompt": "Urutkan kalimat berikut menjadi ikrar ketiga Sumpah Pemuda tentang bahasa persatuan!",
+    "audio_text": "Urutkan kalimat berikut menjadi ikrar ketiga Sumpah Pemuda tentang bahasa persatuan.",
+    "options": [
+      "bahasa Indonesia",
+      "Kami putra dan putri Indonesia",
+      "menjunjung bahasa persatuan"
+    ],
+    "answer": "Kami putra dan putri Indonesia,menjunjung bahasa persatuan,bahasa Indonesia",
+    "hint": "Mulai dengan sebutan putra dan putri Indonesia.",
+    "explanation": "Bunyi ikrar ketiga Sumpah Pemuda adalah: Kami putra dan putri Indonesia, menjunjung bahasa persatuan, bahasa Indonesia.",
+    "difficulty": 3
+  }
+]

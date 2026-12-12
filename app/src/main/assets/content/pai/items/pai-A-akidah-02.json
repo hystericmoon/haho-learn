@@ -1,0 +1,348 @@
+[
+  {
+    "id": "pai-A-akidah-02-q1",
+    "skill_id": "pai-A-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akidah",
+    "type": "mcq",
+    "prompt": "Beriman kepada malaikat Allah merupakan rukun iman yang ke-...",
+    "audio_text": "Beriman kepada malaikat Allah merupakan rukun iman yang keberapa? Pilih: Kedua, Pertama, Keempat, atau Kelima.",
+    "options": ["Kedua", "Pertama", "Keempat", "Kelima"],
+    "answer": "Kedua",
+    "hint": "Rukun iman pertama adalah iman kepada Allah.",
+    "explanation": "Iman kepada para malaikat adalah rukun iman yang kedua setelah iman kepada Allah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-akidah-02-q2",
+    "skill_id": "pai-A-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akidah",
+    "type": "mcq",
+    "prompt": "Allah Taala menciptakan para malaikat dari ...",
+    "audio_text": "Allah Taala menciptakan para malaikat dari apa? Pilih: Cahaya, Tanah liat, Air laut, atau Api yang menyala.",
+    "options": ["Cahaya", "Tanah liat", "Air laut", "Api yang menyala"],
+    "answer": "Cahaya",
+    "hint": "Manusia diciptakan dari tanah, sedangkan malaikat dari nur.",
+    "explanation": "Dalam hadis sahih dijelaskan bahwa malaikat diciptakan Allah dari cahaya dan selalu taat kepada-Nya.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-akidah-02-q3",
+    "skill_id": "pai-A-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akidah",
+    "type": "mcq",
+    "prompt": "Malaikat yang bertugas menyampaikan wahyu Allah kepada para nabi dan rasul adalah ...",
+    "audio_text": "Malaikat yang bertugas menyampaikan wahyu Allah kepada para nabi dan rasul adalah siapa? Pilih: Malaikat Jibril, Malaikat Mikail, Malaikat Israfil, atau Malaikat Raqib.",
+    "options": [
+      "Malaikat Jibril",
+      "Malaikat Mikail",
+      "Malaikat Israfil",
+      "Malaikat Raqib"
+    ],
+    "answer": "Malaikat Jibril",
+    "hint": "Beliau menyampaikan Al-Qur'an kepada Nabi Muhammad saw.",
+    "explanation": "Malaikat Jibril bertugas menyampaikan wahyu dari Allah kepada para nabi dan rasul.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-akidah-02-q4",
+    "skill_id": "pai-A-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akidah",
+    "type": "mcq",
+    "prompt": "Malaikat yang bertugas mengatur turunnya hujan dan membagikan rezeki atas izin Allah adalah ...",
+    "audio_text": "Malaikat yang bertugas mengatur turunnya hujan dan membagikan rezeki atas izin Allah adalah siapa? Pilih: Malaikat Mikail, Malaikat Jibril, Malaikat Atid, atau Malaikat Israfil.",
+    "options": [
+      "Malaikat Mikail",
+      "Malaikat Jibril",
+      "Malaikat Atid",
+      "Malaikat Israfil"
+    ],
+    "answer": "Malaikat Mikail",
+    "hint": "Air hujan yang menyuburkan tanaman adalah rezeki dari Allah.",
+    "explanation": "Malaikat Mikail diberi tugas oleh Allah mengatur hujan dan menyalurkan rezeki kepada makhluk.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-akidah-02-q5",
+    "skill_id": "pai-A-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akidah",
+    "type": "mcq",
+    "prompt": "Arti nama indah Allah Al-Hafiz adalah ...",
+    "audio_text": "Arti nama indah Allah Al-Hafiz adalah apa? Pilih: Maha Memelihara, Maha Pemberi Rezeki, Maha Mendengar, atau Maha Lembut.",
+    "options": [
+      "Maha Memelihara",
+      "Maha Pemberi Rezeki",
+      "Maha Mendengar",
+      "Maha Lembut"
+    ],
+    "answer": "Maha Memelihara",
+    "hint": "Allah menjaga langit, bumi, dan hamba-Nya agar tidak binasa.",
+    "explanation": "Al-Hafiz artinya Allah Yang Maha Memelihara dan menjaga seluruh makhluk-Nya.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-akidah-02-q6",
+    "skill_id": "pai-A-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akidah",
+    "type": "mcq",
+    "prompt": "Arti nama indah Allah Al-Wali adalah ...",
+    "audio_text": "Arti nama indah Allah Al-Wali adalah apa? Pilih: Maha Melindungi, Maha Melihat, Maha Pencipta, atau Maha Kaya.",
+    "options": [
+      "Maha Melindungi",
+      "Maha Melihat",
+      "Maha Pencipta",
+      "Maha Kaya"
+    ],
+    "answer": "Maha Melindungi",
+    "hint": "Allah adalah Pelindung dan Penolong bagi orang-orang beriman.",
+    "explanation": "Al-Wali berarti Allah Yang Maha Melindungi serta menolong hamba-hamba-Nya yang beriman.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-akidah-02-q7",
+    "skill_id": "pai-A-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akidah",
+    "type": "mcq",
+    "prompt": "Arti nama indah Allah Al-Alim adalah ...",
+    "audio_text": "Arti nama indah Allah Al-Alim adalah apa? Pilih: Maha Mengetahui, Maha Kuat, Maha Pengampun, atau Maha Mulia.",
+    "options": [
+      "Maha Mengetahui",
+      "Maha Kuat",
+      "Maha Pengampun",
+      "Maha Mulia"
+    ],
+    "answer": "Maha Mengetahui",
+    "hint": "Ilmu Allah meliputi segala sesuatu yang tampak maupun tersembunyi.",
+    "explanation": "Al-Alim artinya Allah Maha Mengetahui segala sesuatu tanpa ada yang terlewat.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-akidah-02-q8",
+    "skill_id": "pai-A-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akidah",
+    "type": "mcq",
+    "prompt": "Arti nama indah Allah Al-Khabir adalah ...",
+    "audio_text": "Arti nama indah Allah Al-Khabir adalah apa? Pilih: Maha Teliti, Maha Tinggi, Maha Pengasih, atau Maha Besar.",
+    "options": [
+      "Maha Teliti",
+      "Maha Tinggi",
+      "Maha Pengasih",
+      "Maha Besar"
+    ],
+    "answer": "Maha Teliti",
+    "hint": "Allah mengetahui hal-hal yang paling halus dan rahasia di dalam hati.",
+    "explanation": "Al-Khabir berarti Allah Maha Teliti dan Maha Mengetahui perkara batin yang paling tersembunyi.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-akidah-02-q9",
+    "skill_id": "pai-A-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akidah",
+    "type": "mcq",
+    "prompt": "Malaikat yang bertugas meniup sangkakala sebagai tanda datangnya hari kiamat adalah ...",
+    "audio_text": "Malaikat yang bertugas meniup sangkakala sebagai tanda datangnya hari kiamat adalah siapa? Pilih: Malaikat Israfil, Malaikat Mikail, Malaikat Raqib, atau Malaikat Jibril.",
+    "options": [
+      "Malaikat Israfil",
+      "Malaikat Mikail",
+      "Malaikat Raqib",
+      "Malaikat Jibril"
+    ],
+    "answer": "Malaikat Israfil",
+    "hint": "Beliau siap meniup sangkakala ketika diperintah Allah.",
+    "explanation": "Malaikat Israfil bertugas meniup sangkakala pada hari kiamat dan hari kebangkitan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-akidah-02-q10",
+    "skill_id": "pai-A-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akidah",
+    "type": "mcq",
+    "prompt": "Malaikat yang bertugas mencabut nyawa makhluk hidup atas perintah Allah adalah ...",
+    "audio_text": "Malaikat yang bertugas mencabut nyawa makhluk hidup atas perintah Allah adalah siapa? Pilih: Malaikat Maut atau Izrail, Malaikat Jibril, Malaikat Mikail, atau Malaikat Raqib.",
+    "options": [
+      "Malaikat Maut atau Izrail",
+      "Malaikat Jibril",
+      "Malaikat Mikail",
+      "Malaikat Raqib"
+    ],
+    "answer": "Malaikat Maut atau Izrail",
+    "hint": "Dalam Al-Qur'an disebut Malakul Maut.",
+    "explanation": "Malaikat Maut yang juga dikenal sebagai Izrail bertugas mencabut nyawa setiap makhluk sesuai ketetapan Allah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-akidah-02-q11",
+    "skill_id": "pai-A-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akidah",
+    "type": "mcq",
+    "prompt": "Dua malaikat yang selalu mengawasi dan mencatat amal kebaikan serta amal keburukan manusia adalah ...",
+    "audio_text": "Dua malaikat yang selalu mengawasi dan mencatat amal kebaikan serta amal keburukan manusia adalah siapa? Pilih: Malaikat Raqib dan Atid, Malaikat Jibril dan Mikail, Malaikat Israfil dan Izrail, atau Malaikat Malik dan Ridwan.",
+    "options": [
+      "Malaikat Raqib dan Atid",
+      "Malaikat Jibril dan Mikail",
+      "Malaikat Israfil dan Izrail",
+      "Malaikat Malik dan Ridwan"
+    ],
+    "answer": "Malaikat Raqib dan Atid",
+    "hint": "Satu mencatat amal baik, satu lagi mencatat amal buruk.",
+    "explanation": "Malaikat Raqib dan Atid senantiasa mencatat setiap ucapan dan perbuatan manusia.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-akidah-02-q12",
+    "skill_id": "pai-A-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akidah",
+    "type": "mcq",
+    "prompt": "Berbeda dengan manusia yang terkadang lalai, sifat para malaikat Allah adalah ...",
+    "audio_text": "Berbeda dengan manusia yang terkadang lalai, sifat para malaikat Allah adalah bagaimana? Pilih: Selalu taat dan tidak pernah bermaksiat, Suka makan dan minum, Sering lupa perintah, atau Bisa tidur siang.",
+    "options": [
+      "Selalu taat dan tidak pernah bermaksiat",
+      "Suka makan dan minum",
+      "Sering lupa perintah",
+      "Bisa tidur siang"
+    ],
+    "answer": "Selalu taat dan tidak pernah bermaksiat",
+    "hint": "Malaikat tidak memiliki hawa nafsu dan selalu patuh kepada Allah.",
+    "explanation": "Para malaikat tidak makan, tidak minum, dan tidak pernah mendurhakai perintah Allah Taala.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-akidah-02-q13",
+    "skill_id": "pai-A-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akidah",
+    "type": "match",
+    "prompt": "Pasangkan empat Asmaul Husna dengan artinya yang benar!",
+    "audio_text": "Pasangkan empat Asmaul Husna dengan artinya: Al-Hafiz, Al-Wali, Al-Alim, dan Al-Khabir.",
+    "options": [
+      "Al-Hafiz=Allah Maha Memelihara",
+      "Al-Wali=Allah Maha Melindungi",
+      "Al-Alim=Allah Maha Mengetahui",
+      "Al-Khabir=Allah Maha Teliti"
+    ],
+    "answer": "Al-Hafiz=Allah Maha Memelihara|Al-Wali=Allah Maha Melindungi|Al-Alim=Allah Maha Mengetahui|Al-Khabir=Allah Maha Teliti",
+    "hint": "Ingat arti masing-masing sifat mulia Allah tersebut.",
+    "explanation": "Al-Hafiz Maha Memelihara, Al-Wali Maha Melindungi, Al-Alim Maha Mengetahui, dan Al-Khabir Maha Teliti.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-akidah-02-q14",
+    "skill_id": "pai-A-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akidah",
+    "type": "match",
+    "prompt": "Pasangkan nama malaikat Allah dengan tugasnya masing-masing!",
+    "audio_text": "Pasangkan nama malaikat Allah dengan tugasnya: Malaikat Jibril, Malaikat Mikail, Malaikat Israfil, dan Malaikat Raqib.",
+    "options": [
+      "Malaikat Jibril=Menyampaikan wahyu",
+      "Malaikat Mikail=Mengatur hujan dan rezeki",
+      "Malaikat Israfil=Meniup sangkakala",
+      "Malaikat Raqib=Mencatat amal kebaikan"
+    ],
+    "answer": "Malaikat Jibril=Menyampaikan wahyu|Malaikat Mikail=Mengatur hujan dan rezeki|Malaikat Israfil=Meniup sangkakala|Malaikat Raqib=Mencatat amal kebaikan",
+    "hint": "Jibril pembawa wahyu, Mikail pengatur hujan, Israfil peniup sangkakala.",
+    "explanation": "Setiap malaikat melaksanakan tugas khusus dari Allah dengan penuh ketaatan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-akidah-02-q15",
+    "skill_id": "pai-A-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akidah",
+    "type": "order",
+    "prompt": "Urutkan tiga rukun iman pertama dengan benar!",
+    "audio_text": "Urutkan tiga rukun iman pertama: Iman kepada kitab Allah, Iman kepada Allah, Iman kepada malaikat Allah.",
+    "options": [
+      "Iman kepada kitab Allah",
+      "Iman kepada Allah",
+      "Iman kepada malaikat Allah"
+    ],
+    "answer": "Iman kepada Allah,Iman kepada malaikat Allah,Iman kepada kitab Allah",
+    "hint": "Pertama Allah, kedua malaikat, ketiga kitab Allah.",
+    "explanation": "Urutan rukun iman ke-1 sampai ke-3 adalah iman kepada Allah, malaikat-Nya, dan kitab-kitab-Nya.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-akidah-02-q16",
+    "skill_id": "pai-A-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akidah",
+    "type": "order",
+    "prompt": "Urutkan sikap yang tepat saat menyadari Allah Al-Alim dan Al-Khabir ketika melihat barang teman tertinggal!",
+    "audio_text": "Urutkan sikap yang tepat ketika melihat barang teman tertinggal: Mengembalikan kepada pemiliknya, Mengingat bahwa Allah Maha Mengetahui, Tidak mengambil barang tersebut.",
+    "options": [
+      "Mengembalikan kepada pemiliknya",
+      "Mengingat bahwa Allah Maha Mengetahui",
+      "Tidak mengambil barang tersebut"
+    ],
+    "answer": "Mengingat bahwa Allah Maha Mengetahui,Tidak mengambil barang tersebut,Mengembalikan kepada pemiliknya",
+    "hint": "Awali dengan mengingat pengawasan Allah di dalam hati.",
+    "explanation": "Mengingat Allah Al-Alim dan Al-Khabir mendorong kita jujur tidak mengambil barang orang lain dan mengembalikannya.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-akidah-02-q17",
+    "skill_id": "pai-A-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akidah",
+    "type": "mcq",
+    "prompt": "Ketika sendirian di kamar dan terlintas niat berbohong kepada orang tua, keimanan kepada Malaikat Raqib dan Atid serta Allah Al-Alim membuat kita ...",
+    "audio_text": "Ketika sendirian di kamar dan terlintas niat berbohong kepada orang tua, keimanan kepada Malaikat Raqib dan Atid serta Allah Al-Alim membuat kita bagaimana? Pilih: Takut kepada Allah dan tetap berkata jujur, Berbohong karena tidak ada orang, Menyalahkan teman sebangku, atau Diam tanpa menjawab.",
+    "options": [
+      "Takut kepada Allah dan tetap berkata jujur",
+      "Berbohong karena tidak ada orang",
+      "Menyalahkan teman sebangku",
+      "Diam tanpa menjawab"
+    ],
+    "answer": "Takut kepada Allah dan tetap berkata jujur",
+    "hint": "Meski tidak ada manusia melihat, Allah Maha Mengetahui dan malaikat mencatat amal kita.",
+    "explanation": "Meyakini Allah Al-Alim dan adanya malaikat pencatat amal menjaga kita tetap jujur meski sendirian.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-A-akidah-02-q18",
+    "skill_id": "pai-A-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akidah",
+    "type": "mcq",
+    "prompt": "Manakah contoh meneladani sifat Allah Al-Hafiz dalam kehidupan sehari-hari di rumah dan di sekolah?",
+    "audio_text": "Manakah contoh meneladani sifat Allah Al-Hafiz dalam kehidupan sehari-hari di rumah dan di sekolah? Pilih: Menjaga kebersihan diri dan merawat buku pelajaran, Mencoret tembok kelas dengan kapur, Membuang makanan yang tersisa, atau Merusak mainan adik.",
+    "options": [
+      "Menjaga kebersihan diri dan merawat buku pelajaran",
+      "Mencoret tembok kelas dengan kapur",
+      "Membuang makanan yang tersisa",
+      "Merusak mainan adik"
+    ],
+    "answer": "Menjaga kebersihan diri dan merawat buku pelajaran",
+    "hint": "Al-Hafiz berarti memelihara dan menjaga dengan baik.",
+    "explanation": "Menjaga kesehatan diri, merawat barang milik sendiri, dan menjaga amanah adalah wujud meneladani Al-Hafiz.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-A-akidah-02-q19",
+    "skill_id": "pai-A-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akidah",
+    "type": "match",
+    "prompt": "Pasangkan sifat Asmaul Husna dengan sikap yang mencerminkannya!",
+    "audio_text": "Pasangkan sifat Asmaul Husna dengan sikap yang mencerminkannya: Al-Hafiz, Al-Wali, dan Al-Khabir.",
+    "options": [
+      "Al-Hafiz=Menjaga hafalan Al-Qur'an dan kebersihan lingkungan",
+      "Al-Wali=Berdoa memohon perlindungan hanya kepada Allah",
+      "Al-Khabir=Belajar sungguh-sungguh dan tidak mencontek"
+    ],
+    "answer": "Al-Hafiz=Menjaga hafalan Al-Qur'an dan kebersihan lingkungan|Al-Wali=Berdoa memohon perlindungan hanya kepada Allah|Al-Khabir=Belajar sungguh-sungguh dan tidak mencontek",
+    "hint": "Hafiz menjaga, Wali melindungi, Khabir teliti terhadap perbuatan tersembunyi.",
+    "explanation": "Mengenal Asmaul Husna menumbuhkan sikap menjaga amanah, bertawakal kepada Allah, dan jujur.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-A-akidah-02-q20",
+    "skill_id": "pai-A-akidah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akidah",
+    "type": "order",
+    "prompt": "Urutkan perjalanan wahyu Al-Qur'an dari Allah hingga sampai kepada umat Islam!",
+    "audio_text": "Urutkan perjalanan wahyu Al-Qur'an: Disampaikan Nabi Muhammad kepada umatnya, Diturunkan Allah Taala, Dibawa oleh Malaikat Jibril.",
+    "options": [
+      "Disampaikan Nabi Muhammad kepada umatnya",
+      "Diturunkan Allah Taala",
+      "Dibawa oleh Malaikat Jibril"
+    ],
+    "answer": "Diturunkan Allah Taala,Dibawa oleh Malaikat Jibril,Disampaikan Nabi Muhammad kepada umatnya",
+    "hint": "Mulai dari Allah sebagai sumber wahyu, lalu malaikat perantara, lalu rasul.",
+    "explanation": "Al-Qur'an adalah kalam Allah yang diturunkan melalui Malaikat Jibril kepada Nabi Muhammad saw. untuk disampaikan kepada umat.",
+    "difficulty": 3
+  }
+]

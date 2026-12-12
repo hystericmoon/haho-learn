@@ -1,0 +1,344 @@
+[
+  {
+    "id": "pai-C-quran-01-q1",
+    "skill_id": "pai-C-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "mcq",
+    "prompt": "Kata Al-Ma'un yang menjadi nama surah ke-107 dalam Al-Qur'an berarti ...",
+    "audio_text": "Kata Al-Ma'un yang menjadi nama surah ke-107 dalam Al-Qur'an berarti apa?",
+    "options": [
+      "Barang-barang yang berguna",
+      "Waktu duha yang terang",
+      "Nikmat yang sangat banyak",
+      "Pertolongan di medan perang"
+    ],
+    "answer": "Barang-barang yang berguna",
+    "hint": "Kata ini disebut pada ayat terakhir Surah Al-Ma'un.",
+    "explanation": "Al-Ma'un berarti barang-barang yang berguna atau bantuan kecil yang bermanfaat bagi sesama.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-quran-01-q2",
+    "skill_id": "pai-C-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "mcq",
+    "prompt": "Surah Al-Ma'un terdiri atas tujuh ayat dan termasuk golongan surah ...",
+    "audio_text": "Surah Al-Ma'un terdiri atas tujuh ayat dan termasuk golongan surah apa?",
+    "options": ["Makkiyah", "Madaniyah", "Muqaddimah", "Tafsiriyah"],
+    "answer": "Makkiyah",
+    "hint": "Surah ini diturunkan sebelum Nabi Muhammad saw. hijrah ke Madinah.",
+    "explanation": "Surah Al-Ma'un termasuk surah Makkiyah karena ayat-ayatnya diturunkan di Makkah sebelum hijrah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-quran-01-q3",
+    "skill_id": "pai-C-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "mcq",
+    "prompt": "Menurut Surah Al-Ma'un ayat kedua, salah satu ciri orang yang mendustakan agama adalah ...",
+    "audio_text": "Menurut Surah Al-Ma'un ayat kedua, salah satu ciri orang yang mendustakan agama adalah apa?",
+    "options": [
+      "Menghardik dan menyakiti anak yatim",
+      "Rajin berbagi makanan kepada tetangga",
+      "Menjaga kebersihan masjid setiap pagi",
+      "Membantu teman yang kesulitan belajar"
+    ],
+    "answer": "Menghardik dan menyakiti anak yatim",
+    "hint": "Islam memerintahkan kita menyayangi dan memuliakan anak yatim.",
+    "explanation": "Surah Al-Ma'un menegaskan bahwa orang yang menghardik anak yatim termasuk ciri pendusta agama.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-quran-01-q4",
+    "skill_id": "pai-C-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "mcq",
+    "prompt": "Dalam Surah Al-Ma'un ayat keempat dan kelima, Allah mencela orang yang salat tetapi ...",
+    "audio_text": "Dalam Surah Al-Ma'un ayat keempat dan kelima, Allah mencela orang yang salat tetapi bersikap bagaimana?",
+    "options": [
+      "Lalai terhadap salatnya",
+      "Khusyuk dalam bacaannya",
+      "Berwudu dengan sempurna",
+      "Datang lebih awal ke masjid"
+    ],
+    "answer": "Lalai terhadap salatnya",
+    "hint": "Misalnya menunda-nunda waktu salat tanpa alasan atau tidak sungguh-sungguh.",
+    "explanation": "Celaka bagi orang yang lalai dari salatnya, seperti mengakhirkan waktu salat atau tidak memerhatikan kekhusyukan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-quran-01-q5",
+    "skill_id": "pai-C-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "mcq",
+    "prompt": "Beribadah atau berbuat baik hanya agar dipuji dan dilihat orang lain disebut ...",
+    "audio_text": "Beribadah atau berbuat baik hanya agar dipuji dan dilihat orang lain disebut apa?",
+    "options": ["Ria", "Ikhlas", "Tawakal", "Syukur"],
+    "answer": "Ria",
+    "hint": "Sifat ini disebut pada ayat keenam Surah Al-Ma'un.",
+    "explanation": "Ria adalah melakukan amal agar dilihat dan dipuji manusia, bukan ikhlas karena Allah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-quran-01-q6",
+    "skill_id": "pai-C-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "mcq",
+    "prompt": "Pesan utama Surah Ali 'Imran ayat 64 adalah ajakan untuk memegang prinsip tauhid yang disebut ...",
+    "audio_text": "Pesan utama Surah Ali 'Imran ayat 64 adalah ajakan untuk memegang prinsip tauhid yang disebut apa?",
+    "options": [
+      "Kalimatun sawa",
+      "Su'ul khatimah",
+      "Khabar ahad",
+      "Amal jariah"
+    ],
+    "answer": "Kalimatun sawa",
+    "hint": "Artinya kalimat atau pegangan yang sama dan adil, yaitu hanya menyembah Allah.",
+    "explanation": "Surah Ali 'Imran ayat 64 menyeru ahli kitab menuju kalimatun sawa, yaitu beribadah hanya kepada Allah semata.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-quran-01-q7",
+    "skill_id": "pai-C-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "mcq",
+    "prompt": "Berdasarkan Surah Ali 'Imran ayat 64, kita hanya boleh menyembah Allah dan dilarang ...",
+    "audio_text": "Berdasarkan Surah Ali 'Imran ayat 64, kita hanya boleh menyembah Allah dan dilarang melakukan apa?",
+    "options": [
+      "Menyekutukan Allah dengan sesuatu apa pun",
+      "Membantu tetangga yang berbeda suku",
+      "Belajar ilmu pengetahuan yang bermanfaat",
+      "Mengucap salam saat bertemu teman"
+    ],
+    "answer": "Menyekutukan Allah dengan sesuatu apa pun",
+    "hint": "Perbuatan menyekutukan Allah disebut syirik.",
+    "explanation": "Inti ajaran Islam pada Surah Ali 'Imran ayat 64 adalah mengesakan Allah dan tidak menyekutukan-Nya dengan apa pun.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-quran-01-q8",
+    "skill_id": "pai-C-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "mcq",
+    "prompt": "Surah Ali 'Imran merupakan surah ke-3 dalam Al-Qur'an dan termasuk golongan surah ...",
+    "audio_text": "Surah Ali 'Imran merupakan surah ketiga dalam Al-Qur'an dan termasuk golongan surah apa?",
+    "options": ["Madaniyah", "Makkiyah", "Muqaddasah", "Mufassal"],
+    "answer": "Madaniyah",
+    "hint": "Surah ini diturunkan setelah Rasulullah saw. hijrah ke Madinah.",
+    "explanation": "Surah Ali 'Imran diturunkan di Madinah sehingga digolongkan sebagai surah Madaniyah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-quran-01-q9",
+    "skill_id": "pai-C-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "mcq",
+    "prompt": "Saat teman di kelas lupa membawa penggaris, sikap yang sesuai dengan pesan Surah Al-Ma'un ayat 7 adalah ...",
+    "audio_text": "Saat teman di kelas lupa membawa penggaris, sikap yang sesuai dengan pesan Surah Al-Ma'un ayat tujuh adalah apa?",
+    "options": [
+      "Meminjamkan penggaris cadangan dengan tulus",
+      "Menyembunyikan penggaris agar tidak dipinjam",
+      "Mengejek teman yang ceroboh di depan kelas",
+      "Meminta bayaran sebelum meminjamkan alat tulis"
+    ],
+    "answer": "Meminjamkan penggaris cadangan dengan tulus",
+    "hint": "Ayat ketujuh mencela orang yang enggan menolong dengan barang berguna.",
+    "explanation": "Gemar menolong teman dengan barang yang berguna adalah wujud pengamalan Surah Al-Ma'un.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-quran-01-q10",
+    "skill_id": "pai-C-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "mcq",
+    "prompt": "Dalam Surah Al-Ma'un ayat ketiga, selain menghardik anak yatim, pendusta agama juga tidak mau ...",
+    "audio_text": "Dalam Surah Al-Ma'un ayat ketiga, selain menghardik anak yatim, pendusta agama juga tidak mau melakukan apa?",
+    "options": [
+      "Menganjurkan memberi makan orang miskin",
+      "Menulis cerita tentang kekayaan pribadi",
+      "Berjalan cepat menuju pasar",
+      "Menghafal nama-nama kota besar"
+    ],
+    "answer": "Menganjurkan memberi makan orang miskin",
+    "hint": "Ayat ketiga membahas kepedulian terhadap pangan kaum miskin.",
+    "explanation": "Surah Al-Ma'un ayat 3 menyebut ciri pendusta agama yang tidak mau menganjurkan memberi makan orang miskin.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-quran-01-q11",
+    "skill_id": "pai-C-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "mcq",
+    "prompt": "Mengapa Surah Al-Ma'un menghubungkan ibadah salat dengan kepedulian sosial?",
+    "audio_text": "Mengapa Surah Al-Ma'un menghubungkan ibadah salat dengan kepedulian sosial?",
+    "options": [
+      "Karena salat yang benar melahirkan akhlak peduli dan ikhlas kepada sesama",
+      "Karena ibadah hanya perlu dilakukan saat ada orang miskin saja",
+      "Karena membantu sesama dapat menggantikan kewajiban salat lima waktu",
+      "Karena orang kaya tidak perlu mengerjakan salat berjemaah"
+    ],
+    "answer": "Karena salat yang benar melahirkan akhlak peduli dan ikhlas kepada sesama",
+    "hint": "Ibadah kepada Allah harus tampak pada kebaikan sikap terhadap manusia.",
+    "explanation": "Islam mengajarkan keseimbangan antara ibadah yang ikhlas kepada Allah dan kasih sayang kepada sesama.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-quran-01-q12",
+    "skill_id": "pai-C-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "mcq",
+    "prompt": "Dalam Surah Ali 'Imran ayat 64, jika orang yang diajak berdialog menolak tauhid, umat Islam diperintahkan mengatakan ...",
+    "audio_text": "Dalam Surah Ali 'Imran ayat 64, jika orang yang diajak berdialog menolak tauhid, umat Islam diperintahkan mengatakan apa?",
+    "options": [
+      "Saksikanlah bahwa kami adalah orang-orang muslim yang berserah diri kepada Allah",
+      "Kami akan memaksa kalian mengikuti pendapat kami sekarang juga",
+      "Mari kita bertengkar sampai salah satu pihak menyerah",
+      "Kita tidak perlu lagi bertegur sapa dalam urusan dunia"
+    ],
+    "answer": "Saksikanlah bahwa kami adalah orang-orang muslim yang berserah diri kepada Allah",
+    "hint": "Dakwah dilakukan dengan tegas menjaga akidah tanpa memaksa.",
+    "explanation": "Bagian akhir ayat 64 mengajarkan keteguhan iman dengan berkata: 'Saksikanlah bahwa kami adalah orang-orang muslim.'",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-quran-01-q13",
+    "skill_id": "pai-C-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "match",
+    "prompt": "Pasangkan penggalan sikap dalam Surah Al-Ma'un dengan maknanya!",
+    "audio_text": "Pasangkan penggalan sikap dalam Surah Al-Ma'un dengan maknanya.",
+    "options": [
+      "Yadu''ul yatim=Menghardik anak yatim",
+      "Yura'un=Berbuat ria ingin dipuji",
+      "Al-Ma'un=Barang yang berguna",
+      "Sahun=Lalai dalam salat"
+    ],
+    "answer": "Yadu''ul yatim=Menghardik anak yatim|Yura'un=Berbuat ria ingin dipuji|Al-Ma'un=Barang yang berguna|Sahun=Lalai dalam salat",
+    "hint": "Hubungkan istilah Arab dari Surah Al-Ma'un dengan artinya dalam bahasa Indonesia.",
+    "explanation": "Yadu''ul yatim berarti menghardik anak yatim, sahun berarti lalai, yura'un berarti ria, dan Al-Ma'un berarti barang berguna.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-quran-01-q14",
+    "skill_id": "pai-C-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "match",
+    "prompt": "Pasangkan ajaran pada Surah Ali 'Imran ayat 64 dengan penerapannya!",
+    "audio_text": "Pasangkan ajaran pada Surah Ali 'Imran ayat 64 dengan penerapannya.",
+    "options": [
+      "Hanya menyembah Allah=Berdoa dan memohon pertolongan kepada Allah semata",
+      "Tidak menyekutukan Allah=Menjauhi jimat dan perbuatan syirik",
+      "Tidak menuhankan sesama=Menghormati guru tanpa menganggapnya suci mutlak"
+    ],
+    "answer": "Hanya menyembah Allah=Berdoa dan memohon pertolongan kepada Allah semata|Tidak menyekutukan Allah=Menjauhi jimat dan perbuatan syirik|Tidak menuhankan sesama=Menghormati guru tanpa menganggapnya suci mutlak",
+    "hint": "Sesuaikan setiap pokok tauhid dengan sikap yang benar.",
+    "explanation": "Surah Ali 'Imran ayat 64 menegakkan tauhid murni dalam ibadah dan penghormatan yang wajar kepada manusia.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-quran-01-q15",
+    "skill_id": "pai-C-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "order",
+    "prompt": "Urutkan pesan Surah Al-Ma'un dari ayat awal hingga ayat terakhir!",
+    "audio_text": "Urutkan pesan Surah Al-Ma'un dari ayat awal hingga ayat terakhir.",
+    "options": [
+      "Larangan lalai salat dan ria",
+      "Ancaman bagi penghardik anak yatim",
+      "Larangan enggan memberi bantuan berguna",
+      "Celaan bagi yang tidak membantu orang miskin"
+    ],
+    "answer": "Ancaman bagi penghardik anak yatim,Celaan bagi yang tidak membantu orang miskin,Larangan lalai salat dan ria,Larangan enggan memberi bantuan berguna",
+    "hint": "Dimulai dari ayat 2 tentang anak yatim hingga ayat 7 tentang al-ma'un.",
+    "explanation": "Urutan pesan Surah Al-Ma'un: ayat 2 tentang anak yatim, ayat 3 tentang orang miskin, ayat 5-6 tentang lalai dan ria, lalu ayat 7 tentang al-ma'un.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-quran-01-q16",
+    "skill_id": "pai-C-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "order",
+    "prompt": "Urutkan langkah berdakwah atau berdialog dengan santun sesuai Surah Ali 'Imran ayat 64!",
+    "audio_text": "Urutkan langkah berdakwah atau berdialog dengan santun sesuai Surah Ali 'Imran ayat 64.",
+    "options": [
+      "Teguh memegang Islam jika ajakan ditolak",
+      "Mengajak dengan tutur kata yang baik",
+      "Menekankan titik temu untuk menyembah Allah semata"
+    ],
+    "answer": "Mengajak dengan tutur kata yang baik,Menekankan titik temu untuk menyembah Allah semata,Teguh memegang Islam jika ajakan ditolak",
+    "hint": "Awali dengan ajakan santun, sampaikan inti tauhid, lalu bersikap tegas tanpa memaksa.",
+    "explanation": "Dialog dakwah dimulai dengan ajakan santun, menyampaikan tauhid sebagai kalimatun sawa, dan tetap teguh berislam.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-quran-01-q17",
+    "skill_id": "pai-C-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "mcq",
+    "prompt": "Salman menabung uang jajannya lalu menyumbangkannya ke panti asuhan secara diam-diam agar tidak diketahui teman. Sikap Salman mencerminkan ...",
+    "audio_text": "Salman menabung uang jajannya lalu menyumbangkannya ke panti asuhan secara diam-diam agar tidak diketahui teman. Sikap Salman mencerminkan apa?",
+    "options": [
+      "Ikhlas dan peduli kepada anak yatim sesuai Surah Al-Ma'un",
+      "Ria dan ingin dipuji oleh pengurus panti asuhan",
+      "Lalai terhadap kewajiban menabung untuk diri sendiri",
+      "Menolak ajakan kerja sama di lingkungan sekolah"
+    ],
+    "answer": "Ikhlas dan peduli kepada anak yatim sesuai Surah Al-Ma'un",
+    "hint": "Memberi secara diam-diam menjauhkan hati dari sifat ria.",
+    "explanation": "Bersedekah kepada anak yatim dengan niat ikhlas adalah pengamalan nyata pesan Surah Al-Ma'un.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-quran-01-q18",
+    "skill_id": "pai-C-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "mcq",
+    "prompt": "Mengajak hidup rukun antarumat beragama menurut Surah Ali 'Imran ayat 64 tetap harus menjaga batas akidah, yaitu ...",
+    "audio_text": "Mengajak hidup rukun antarumat beragama menurut Surah Ali 'Imran ayat 64 tetap harus menjaga batas akidah, yaitu apa?",
+    "options": [
+      "Tidak mencampuradukkan ibadah dan tetap mengesakan Allah",
+      "Mengikuti semua ritual ibadah umat lain setiap pekan",
+      "Menyembunyikan keyakinan Islam saat berada di tempat umum",
+      "Membenarkan penyembahan kepada selain Allah"
+    ],
+    "answer": "Tidak mencampuradukkan ibadah dan tetap mengesakan Allah",
+    "hint": "Rukun dalam muamalah sosial tidak berarti mencampuradukkan akidah.",
+    "explanation": "Islam mengajarkan toleransi sosial yang santun sekaligus keteguhan tauhid tanpa menyekutukan Allah.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-quran-01-q19",
+    "skill_id": "pai-C-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "match",
+    "prompt": "Pasangkan perilaku buruk dalam Surah Al-Ma'un dengan kebaikan lawannya!",
+    "audio_text": "Pasangkan perilaku buruk dalam Surah Al-Ma'un dengan kebaikan lawannya.",
+    "options": [
+      "Menghardik anak yatim=Menyantuni dan menyayangi anak yatim",
+      "Lalai dalam salat=Salat tepat waktu dengan khusyuk",
+      "Berbuat ria=Beramal ikhlas mengharap rida Allah",
+      "Kikir barang berguna=Gemar meminjamkan dan menolong sesama"
+    ],
+    "answer": "Menghardik anak yatim=Menyantuni dan menyayangi anak yatim|Lalai dalam salat=Salat tepat waktu dengan khusyuk|Berbuat ria=Beramal ikhlas mengharap rida Allah|Kikir barang berguna=Gemar meminjamkan dan menolong sesama",
+    "hint": "Cari sikap terpuji yang berlawanan dengan setiap celaan pada Surah Al-Ma'un.",
+    "explanation": "Dengan menjauhi sifat tercela pada Surah Al-Ma'un, seorang muslim berakhlak penyayang, khusyuk, ikhlas, dan ringan tangan.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-quran-01-q20",
+    "skill_id": "pai-C-quran-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-quran",
+    "type": "order",
+    "prompt": "Urutkan tahapan pengamalan iman dan amal saleh yang memadukan Ali 'Imran ayat 64 dan Al-Ma'un!",
+    "audio_text": "Urutkan tahapan pengamalan iman dan amal saleh yang memadukan Ali 'Imran ayat 64 dan Al-Ma'un.",
+    "options": [
+      "Menjaga salat tepat waktu tanpa ria",
+      "Menyembah hanya kepada Allah dengan tauhid lurus",
+      "Menolong fakir miskin dan anak yatim dengan tulus"
+    ],
+    "answer": "Menyembah hanya kepada Allah dengan tauhid lurus,Menjaga salat tepat waktu tanpa ria,Menolong fakir miskin dan anak yatim dengan tulus",
+    "hint": "Mulai dari fondasi tauhid, lalu ibadah salat, lalu kepedulian sosial.",
+    "explanation": "Tauhid yang lurus melahirkan ibadah salat yang ikhlas dan berbuah kepedulian nyata kepada sesama.",
+    "difficulty": 3
+  }
+]

@@ -1,0 +1,344 @@
+[
+  {
+    "id": "pai-C-akhlak-01-q1",
+    "skill_id": "pai-C-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akhlak",
+    "type": "mcq",
+    "prompt": "Sikap lapang dada merelakan kesalahan orang lain tanpa menyimpan rasa dendam disebut ...",
+    "audio_text": "Sikap lapang dada merelakan kesalahan orang lain tanpa menyimpan rasa dendam disebut apa?",
+    "options": ["Memaafkan", "Menghardik", "Mengungkit", "Membalas"],
+    "answer": "Memaafkan",
+    "hint": "Salah satu sifat mulia yang sangat dicintai Allah.",
+    "explanation": "Memaafkan berarti menghapus rasa marah dan dendam serta mendoakan kebaikan bagi orang yang berbuat salah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akhlak-01-q2",
+    "skill_id": "pai-C-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akhlak",
+    "type": "mcq",
+    "prompt": "Menurut Surah Ali 'Imran ayat 134, di antara ciri orang bertakwa adalah mampu menahan amarah dan ...",
+    "audio_text": "Menurut Surah Ali 'Imran ayat seratus tiga puluh empat, di antara ciri orang bertakwa adalah mampu menahan amarah dan melakukan apa?",
+    "options": [
+      "Memaafkan kesalahan orang lain",
+      "Membalas ejekan dengan suara keras",
+      "Memutus persahabatan selamanya",
+      "Menceritakan keburukan teman"
+    ],
+    "answer": "Memaafkan kesalahan orang lain",
+    "hint": "Wal-'afina 'anin-nas.",
+    "explanation": "Surah Ali 'Imran ayat 134 memuji orang-orang yang menahan amarah, memaafkan manusia, dan berbuat baik.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akhlak-01-q3",
+    "skill_id": "pai-C-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akhlak",
+    "type": "mcq",
+    "prompt": "Membicarakan keburukan atau aib orang lain di belakangnya, meskipun hal itu benar terjadi, disebut ...",
+    "audio_text": "Membicarakan keburukan atau aib orang lain di belakangnya, meskipun hal itu benar terjadi, disebut apa?",
+    "options": ["Ghibah", "Nasihat", "Tabayun", "Musyawarah"],
+    "answer": "Ghibah",
+    "hint": "Jika keburukan itu tidak benar atau mengada-ada, disebut fitnah.",
+    "explanation": "Ghibah adalah membicarakan keburukan saudara kita saat ia tidak ada dan tidak menyukai jika mendengarnya.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akhlak-01-q4",
+    "skill_id": "pai-C-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akhlak",
+    "type": "mcq",
+    "prompt": "Dalam Surah Al-Hujurat ayat 12, Allah mengumpamakan orang yang berbuat ghibah seperti orang yang memakan ...",
+    "audio_text": "Dalam Surah Al-Hujurat ayat dua belas, Allah mengumpamakan orang yang berbuat ghibah seperti orang yang memakan apa?",
+    "options": [
+      "Daging saudaranya yang sudah mati",
+      "Buah yang masih mentah dan pahit",
+      "Roti tawar tanpa mentega",
+      "Sayuran segar dari kebun"
+    ],
+    "answer": "Daging saudaranya yang sudah mati",
+    "hint": "Perumpamaan ini menunjukkan betapa menjijikkan dan tercelanya perbuatan ghibah.",
+    "explanation": "Allah menggambarkan ghibah seperti memakan bangkai saudara sendiri agar kita merasa jijik dan menjauhinya.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akhlak-01-q5",
+    "skill_id": "pai-C-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akhlak",
+    "type": "mcq",
+    "prompt": "Contoh sikap peduli lingkungan yang bisa dilakukan siswa setiap hari di sekolah adalah ...",
+    "audio_text": "Contoh sikap peduli lingkungan yang bisa dilakukan siswa setiap hari di sekolah adalah apa?",
+    "options": [
+      "Membuang sampah di tempatnya dan mematikan keran air setelah wudu",
+      "Mencoret-coret meja kelas saat jam istirahat",
+      "Memetik bunga di taman sekolah sembarangan",
+      "Membiarkan lampu kelas menyala saat ruang kosong"
+    ],
+    "answer": "Membuang sampah di tempatnya dan mematikan keran air setelah wudu",
+    "hint": "Islam melarang sikap boros dan merusak fasilitas umum.",
+    "explanation": "Menjaga kebersihan dan menghemat air serta listrik merupakan akhlak mulia peduli lingkungan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akhlak-01-q6",
+    "skill_id": "pai-C-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akhlak",
+    "type": "mcq",
+    "prompt": "Dalam Al-Qur'an Surah Al-A'raf ayat 56, Allah melarang manusia membuat kerusakan di muka bumi karena bumi telah Allah ciptakan dengan ...",
+    "audio_text": "Dalam Surah Al-A'raf ayat lima puluh enam, Allah melarang manusia membuat kerusakan di muka bumi karena bumi telah Allah ciptakan dengan bagaimana?",
+    "options": [
+      "Baik dan seimbang",
+      "Kotor dan penuh asap",
+      "Tandus tanpa air sedikit pun",
+      "Boleh dirusak sesuka hati"
+    ],
+    "answer": "Baik dan seimbang",
+    "hint": "Allah memperbaikinya agar menjadi tempat tinggal nyaman bagi makhluk.",
+    "explanation": "Bumi telah Allah ciptakan dalam keadaan baik dan teratur sehingga manusia wajib merawatnya, bukan merusaknya.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akhlak-01-q7",
+    "skill_id": "pai-C-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akhlak",
+    "type": "mcq",
+    "prompt": "Jika kita tidak sengaja menjatuhkan kotak pensil teman hingga rusak, langkah pertama yang berakhlak baik adalah ...",
+    "audio_text": "Jika kita tidak sengaja menjatuhkan kotak pensil teman hingga rusak, langkah pertama yang berakhlak baik adalah apa?",
+    "options": [
+      "Segera meminta maaf dengan jujur dan berusaha bertanggung jawab",
+      "Berlari menjauh agar tidak ketahuan siapa pelakunya",
+      "Menuduh teman lain yang duduk di dekat meja",
+      "Tertawa keras dan meninggalkan barang itu di lantai"
+    ],
+    "answer": "Segera meminta maaf dengan jujur dan berusaha bertanggung jawab",
+    "hint": "Selain memaafkan, kita juga harus berani meminta maaf jika bersalah.",
+    "explanation": "Mengakui kesalahan, meminta maaf dengan santun, dan bertanggung jawab adalah ciri anak berakhlak mulia.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akhlak-01-q8",
+    "skill_id": "pai-C-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akhlak",
+    "type": "mcq",
+    "prompt": "Rasulullah saw. bersabda bahwa kebersihan adalah sebagian dari ...",
+    "audio_text": "Rasulullah saw. bersabda bahwa kebersihan adalah sebagian dari apa?",
+    "options": ["Iman", "Permainan", "Perdebatan", "Kesombongan"],
+    "answer": "Iman",
+    "hint": "At-thuhuru syathrul iman.",
+    "explanation": "Menjaga kebersihan diri dan lingkungan termasuk cabang keimanan seorang muslim.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akhlak-01-q9",
+    "skill_id": "pai-C-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akhlak",
+    "type": "mcq",
+    "prompt": "Sebagian orang mengira memaafkan akan membuat seseorang tampak lemah. Padahal menurut hadis Nabi saw., Allah akan menambah kepada hamba yang pemaaf berupa ...",
+    "audio_text": "Menurut hadis Nabi saw., Allah akan menambah kepada hamba yang pemaaf berupa apa?",
+    "options": [
+      "Kemuliaan",
+      "Kerugian",
+      "Musuh baru",
+      "Ketakutan"
+    ],
+    "answer": "Kemuliaan",
+    "hint": "Wa ma zadallahu 'abdan bi'afwin illa 'izza.",
+    "explanation": "Rasulullah saw. menegaskan bahwa sikap pemaaf tidak merendahkan derajat, justru Allah menambah kemuliaannya.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akhlak-01-q10",
+    "skill_id": "pai-C-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akhlak",
+    "type": "mcq",
+    "prompt": "Saat teman-teman mulai membicarakan kekurangan teman lain yang tidak hadir, sikap yang paling tepat adalah ...",
+    "audio_text": "Saat teman-teman mulai membicarakan kekurangan teman lain yang tidak hadir, sikap yang paling tepat adalah apa?",
+    "options": [
+      "Mengingatkan dengan lembut agar berhenti bergunjing dan mengganti topik yang baik",
+      "Ikut mendengarkan sambil tertawa agar dianggap kompak",
+      "Merekam pembicaraan itu lalu menyebarkannya di grup kelas",
+      "Menambahkan cerita buruk lain supaya makin seru"
+    ],
+    "answer": "Mengingatkan dengan lembut agar berhenti bergunjing dan mengganti topik yang baik",
+    "hint": "Membela kehormatan saudara yang tidak hadir mendatangkan pahala.",
+    "explanation": "Kita dilarang ikut bergunjing; sebaiknya mengingatkan teman dengan santun dan mengalihkan obrolan ke hal bermanfaat.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akhlak-01-q11",
+    "skill_id": "pai-C-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akhlak",
+    "type": "mcq",
+    "prompt": "Bentuk kepedulian lingkungan dalam ajaran Rasulullah saw. ketika menanam pohon atau merawat hewan adalah ...",
+    "audio_text": "Bentuk kepedulian lingkungan dalam ajaran Rasulullah saw. ketika menanam pohon atau merawat hewan adalah apa?",
+    "options": [
+      "Menanam pohon bernilai sedekah apabila buah atau teduhnya dimanfaatkan makhluk lain",
+      "Hewan peliharaan boleh dibiarkan kelaparan di dalam kandang",
+      "Air sungai boleh dipakai untuk membuang seluruh sampah rumah tangga",
+      "Menebang semua pohon di halaman agar terlihat kosong"
+    ],
+    "answer": "Menanam pohon bernilai sedekah apabila buah atau teduhnya dimanfaatkan makhluk lain",
+    "hint": "Setiap kebaikan kepada makhluk bernyawa bernilai pahala sedekah.",
+    "explanation": "Menanam pohon yang memberi keteduhan atau buah bagi manusia dan burung dinilai sebagai sedekah oleh Rasulullah saw.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akhlak-01-q12",
+    "skill_id": "pai-C-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akhlak",
+    "type": "mcq",
+    "prompt": "Apa perbedaan penting antara memberi nasihat yang dibolehkan dan ghibah yang diharamkan?",
+    "audio_text": "Apa perbedaan penting antara memberi nasihat yang dibolehkan dan ghibah yang diharamkan?",
+    "options": [
+      "Nasihat disampaikan langsung dengan niat memperbaiki dan santun, sedangkan ghibah membicarakan aib di belakang untuk merendahkan",
+      "Nasihat diucapkan di belakang orangnya, sedangkan ghibah diucapkan langsung",
+      "Ghibah dilakukan untuk kebaikan teman, sedangkan nasihat untuk menyakiti",
+      "Keduanya sama saja selama yang dibicarakan adalah fakta"
+    ],
+    "answer": "Nasihat disampaikan langsung dengan niat memperbaiki dan santun, sedangkan ghibah membicarakan aib di belakang untuk merendahkan",
+    "hint": "Niat yang tulus dan cara penyampaian yang menjaga kehormatan menjadi pembedanya.",
+    "explanation": "Nasihat bertujuan kebaikan dan disampaikan dengan adab yang menjaga kehormatan saudara, sedangkan ghibah membuka aib di belakangnya.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akhlak-01-q13",
+    "skill_id": "pai-C-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akhlak",
+    "type": "match",
+    "prompt": "Pasangkan istilah akhlak dengan arti yang tepat!",
+    "audio_text": "Pasangkan istilah akhlak dengan arti yang tepat.",
+    "options": [
+      "Al-'Afwu=Sikap lapang dada memaafkan kesalahan",
+      "Ghibah=Membicarakan keburukan orang lain di belakangnya",
+      "Tabayun=Memeriksa kebenaran berita sebelum percaya",
+      "Fasad=Perbuatan merusak alam atau ketertiban di bumi"
+    ],
+    "answer": "Al-'Afwu=Sikap lapang dada memaafkan kesalahan|Ghibah=Membicarakan keburukan orang lain di belakangnya|Tabayun=Memeriksa kebenaran berita sebelum percaya|Fasad=Perbuatan merusak alam atau ketertiban di bumi",
+    "hint": "Cocokkan kata-kata dari Al-Qur'an dan akhlak dengan maknanya.",
+    "explanation": "Al-'afwu artinya memaafkan, ghibah bergunjing, tabayun meneliti berita, dan fasad artinya kerusakan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akhlak-01-q14",
+    "skill_id": "pai-C-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akhlak",
+    "type": "match",
+    "prompt": "Pasangkan kebiasaan menjaga lingkungan dengan manfaatnya!",
+    "audio_text": "Pasangkan kebiasaan menjaga lingkungan dengan manfaatnya.",
+    "options": [
+      "Memilah sampah organik dan plastik=Memudahkan daur ulang dan menjaga kebersihan",
+      "Menghemat air saat berwudu=Menjaga ketersediaan air dan menjauhi sifat mubazir",
+      "Menanam pohon di halaman sekolah=Membuat udara sejuk dan menjadi sedekah alam",
+      "Membersihkan selokan bersama warga=Mencegah genangan air dan penyakit"
+    ],
+    "answer": "Memilah sampah organik dan plastik=Memudahkan daur ulang dan menjaga kebersihan|Menghemat air saat berwudu=Menjaga ketersediaan air dan menjauhi sifat mubazir|Menanam pohon di halaman sekolah=Membuat udara sejuk dan menjadi sedekah alam|Membersihkan selokan bersama warga=Mencegah genangan air dan penyakit",
+    "hint": "Hubungkan tindakan peduli lingkungan dengan dampaknya.",
+    "explanation": "Setiap langkah menjaga kebersihan dan kelestarian alam mendatangkan kesehatan serta pahala.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akhlak-01-q15",
+    "skill_id": "pai-C-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akhlak",
+    "type": "order",
+    "prompt": "Urutkan tahapan menyelesaikan kesalahpahaman antarteman dengan akhlak mulia!",
+    "audio_text": "Urutkan tahapan menyelesaikan kesalahpahaman antarteman dengan akhlak mulia.",
+    "options": [
+      "Saling memaafkan dan kembali bersahabat",
+      "Menahan amarah dan tabayun mencari kejelasan",
+      "Mengakui bagian salah masing-masing dengan jujur"
+    ],
+    "answer": "Menahan amarah dan tabayun mencari kejelasan,Mengakui bagian salah masing-masing dengan jujur,Saling memaafkan dan kembali bersahabat",
+    "hint": "Tahan emosi dan cek fakta dahulu, jujur mengakui salah, lalu saling memaafkan.",
+    "explanation": "Tabayun, kejujuran, dan saling memaafkan adalah kunci menjaga persaudaraan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akhlak-01-q16",
+    "skill_id": "pai-C-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akhlak",
+    "type": "order",
+    "prompt": "Urutkan langkah menjaga lisan dari ghibah saat berkumpul dengan teman!",
+    "audio_text": "Urutkan langkah menjaga lisan dari ghibah saat berkumpul dengan teman.",
+    "options": [
+      "Memilih kata yang baik atau diam jika tidak bermanfaat",
+      "Mengingat bahwa setiap ucapan dicatat oleh malaikat",
+      "Mengalihkan obrolan ke hal positif jika ada yang mulai bergunjing"
+    ],
+    "answer": "Mengingat bahwa setiap ucapan dicatat oleh malaikat,Memilih kata yang baik atau diam jika tidak bermanfaat,Mengalihkan obrolan ke hal positif jika ada yang mulai bergunjing",
+    "hint": "Sadari pengawasan Allah dahulu, jaga lisan pribadi, lalu bantu teman beralih ke topik baik.",
+    "explanation": "Kesadaran bahwa malaikat Raqib dan Atid mencatat ucapan membantu kita menjaga lisan dari ghibah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akhlak-01-q17",
+    "skill_id": "pai-C-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akhlak",
+    "type": "mcq",
+    "prompt": "Menulis komentar mengejek kekurangan fisik seseorang di media sosial saat orang itu tidak tahu termasuk perbuatan yang menyerupai ...",
+    "audio_text": "Menulis komentar mengejek kekurangan fisik seseorang di media sosial saat orang itu tidak tahu termasuk perbuatan yang menyerupai apa?",
+    "options": [
+      "Ghibah dan perundungan yang menyakiti kehormatan sesama",
+      "Nasihat mulia yang dianjurkan oleh Al-Qur'an",
+      "Bentuk kerja sama menjaga keamanan digital",
+      "Cara bersyukur atas nikmat yang Allah berikan"
+    ],
+    "answer": "Ghibah dan perundungan yang menyakiti kehormatan sesama",
+    "hint": "Menulis di layar juga termasuk ucapan yang dipertanggungjawabkan di akhirat.",
+    "explanation": "Lisan dan jari sama-sama harus dijaga dari ghibah, ejekan, dan ujaran yang menyakiti saudara seiman.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-akhlak-01-q18",
+    "skill_id": "pai-C-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akhlak",
+    "type": "mcq",
+    "prompt": "Apabila seseorang terlanjur melakukan ghibah terhadap temannya, cara terbaik menebus kesalahan tersebut selain bertobat kepada Allah adalah ...",
+    "audio_text": "Apabila seseorang terlanjur melakukan ghibah terhadap temannya, cara terbaik menebus kesalahan tersebut selain bertobat kepada Allah adalah apa?",
+    "options": [
+      "Memohonkan ampunan untuknya, menyebut kebaikannya di tempat tadi, atau meminta maaf jika ia mengetahuinya",
+      "Mengulangi ghibah di tempat lain agar semakin banyak yang tahu",
+      "Menjauhi teman itu selamanya tanpa beristigfar",
+      "Membela diri bahwa semua yang dikatakan memang benar"
+    ],
+    "answer": "Memohonkan ampunan untuknya, menyebut kebaikannya di tempat tadi, atau meminta maaf jika ia mengetahuinya",
+    "hint": "Tobat dari ghibah meliputi penyesalan dan memperbaiki nama baik saudara yang digunjing.",
+    "explanation": "Para ulama menjelaskan bahwa menebus ghibah dilakukan dengan beristigfar, mendoakan orang yang digunjing, serta meminta maaf bila ia mengetahuinya.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-akhlak-01-q19",
+    "skill_id": "pai-C-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akhlak",
+    "type": "match",
+    "prompt": "Pasangkan ayat atau hadis akhlak dengan pesan utamanya!",
+    "audio_text": "Pasangkan ayat atau hadis akhlak dengan pesan utamanya.",
+    "options": [
+      "Surah Ali 'Imran ayat 134=Menahan amarah dan mudah memaafkan sesama",
+      "Surah Al-Hujurat ayat 12=Menjauhi prasangka buruk dan ghibah",
+      "Surah Ar-Rum ayat 41=Kerusakan darat dan laut akibat ulah manusia",
+      "Hadis tentang kata baik=Berkata yang baik atau diam"
+    ],
+    "answer": "Surah Ali 'Imran ayat 134=Menahan amarah dan mudah memaafkan sesama|Surah Al-Hujurat ayat 12=Menjauhi prasangka buruk dan ghibah|Surah Ar-Rum ayat 41=Kerusakan darat dan laut akibat ulah manusia|Hadis tentang kata baik=Berkata yang baik atau diam",
+    "hint": "Hubungkan dalil Al-Qur'an dan hadis dengan pokok pembahasannya.",
+    "explanation": "Dalil-dalil tersebut menjadi landasan akhlak pemaaf, menjaga lisan, dan merawat kelestarian lingkungan.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-akhlak-01-q20",
+    "skill_id": "pai-C-akhlak-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akhlak",
+    "type": "order",
+    "prompt": "Urutkan aksi nyata kelas peduli lingkungan sebagai khalifah di bumi!",
+    "audio_text": "Urutkan aksi nyata kelas peduli lingkungan sebagai khalifah di bumi.",
+    "options": [
+      "Merawat kebersihan dan tanaman secara rutin setiap hari",
+      "Menyadari amanah Allah untuk tidak berbuat kerusakan",
+      "Menyusun jadwal piket dan tempat sampah terpilah"
+    ],
+    "answer": "Menyadari amanah Allah untuk tidak berbuat kerusakan,Menyusun jadwal piket dan tempat sampah terpilah,Merawat kebersihan dan tanaman secara rutin setiap hari",
+    "hint": "Mulai dari kesadaran iman, lalu perencanaan bersama, lalu pelaksanaan istikamah.",
+    "explanation": "Kepedulian lingkungan bertahan lama bila dilandasi niat ibadah, perencanaan rapi, dan pembiasaan rutin.",
+    "difficulty": 3
+  }
+]

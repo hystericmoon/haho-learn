@@ -1,0 +1,347 @@
+[
+  {
+    "id": "pan-C-nkri-03-q1",
+    "skill_id": "pan-C-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Bekerja bersama-sama secara sukarela untuk mencapai tujuan bersama demi kebaikan lingkungan disebut ...",
+    "audio_text": "Disebut apakah kegiatan bekerja bersama-sama secara sukarela demi kebaikan lingkungan?",
+    "options": ["Gotong royong", "Kompetisi pribadi", "Kerja lembur", "Perdebatan"],
+    "answer": "Gotong royong",
+    "hint": "Tradisi khas bangsa Indonesia yang membuat pekerjaan berat terasa ringan.",
+    "explanation": "Gotong royong adalah kepribadian asli bangsa Indonesia yang menekankan kerja sama tulus untuk kepentingan bersama.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-nkri-03-q2",
+    "skill_id": "pan-C-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Peribahasa Indonesia yang menggambarkan manfaat gotong royong adalah ...",
+    "audio_text": "Peribahasa Indonesia manakah yang menggambarkan manfaat gotong royong?",
+    "options": [
+      "Berat sama dipikul, ringan sama dijinjing",
+      "Bagai air di daun talas",
+      "Tong kosong nyaring bunyinya",
+      "Kacang lupa akan kulitnya"
+    ],
+    "answer": "Berat sama dipikul, ringan sama dijinjing",
+    "hint": "Artinya suka dan duka atau tugas berat dihadapi bersama-sama.",
+    "explanation": "Peribahasa berat sama dipikul, ringan sama dijinjing menunjukkan pekerjaan berat menjadi mudah bila dikerjakan bersama.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-nkri-03-q3",
+    "skill_id": "pan-C-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Contoh kegiatan gotong royong yang paling sering dilakukan siswa di sekolah adalah ...",
+    "audio_text": "Manakah contoh kegiatan gotong royong yang sering dilakukan siswa di sekolah?",
+    "options": [
+      "Melaksanakan piket kebersihan kelas dan taman sekolah bersama regu",
+      "Mengerjakan soal ujian ulangan secara berbisik-bisik",
+      "Membawa pulang alat tulis milik teman",
+      "Berlomba mengotori papan tulis saat jam istirahat"
+    ],
+    "answer": "Melaksanakan piket kebersihan kelas dan taman sekolah bersama regu",
+    "hint": "Gotong royong dilakukan untuk tugas kebaikan bersama, bukan mencontek saat ujian.",
+    "explanation": "Piket kelas dan kerja bakti taman adalah wujud gotong royong siswa menjaga lingkungan belajar.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-nkri-03-q4",
+    "skill_id": "pan-C-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Sikap dan perilaku warga negara yang dijiwai kecintaan kepada NKRI untuk menjaga keutuhan bangsa disebut ...",
+    "audio_text": "Disebut apakah sikap warga negara yang dijiwai kecintaan kepada NKRI untuk menjaga keutuhan bangsa?",
+    "options": ["Bela negara", "Pariwisata", "Perdagangan", "Olahraga"],
+    "answer": "Bela negara",
+    "hint": "Bela negara bukan hanya tugas tentara, melainkan kewajiban seluruh warga sesuai perannya.",
+    "explanation": "Bela negara adalah tekad, sikap, dan tindakan warga negara yang mencintai tanah air untuk menjaga persatuan dan kedaulatan NKRI.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-nkri-03-q5",
+    "skill_id": "pan-C-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Wujud bela negara yang paling sesuai bagi siswa kelas 6 SD di lingkungan sekolah adalah ...",
+    "audio_text": "Manakah wujud bela negara yang paling sesuai bagi siswa sekolah dasar?",
+    "options": [
+      "Belajar tekun, menjaga kerukunan, dan menghormati simbol negara",
+      "Membawa senjata mainan ke dalam kelas",
+      "Menolak berteman dengan siswa dari kelas lain",
+      "Meninggalkan sekolah sebelum bel pulang berbunyi"
+    ],
+    "answer": "Belajar tekun, menjaga kerukunan, dan menghormati simbol negara",
+    "hint": "Tugas utama pelajar untuk membela negara adalah berprestasi dan menjaga persatuan.",
+    "explanation": "Belajar rajin, menjaga persatuan teman, dan mencintai budaya bangsa merupakan bentuk bela negara seorang pelajar.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-nkri-03-q6",
+    "skill_id": "pan-C-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Kegiatan gotong royong membersihkan selokan sebelum musim hujan di lingkungan warga bertujuan untuk ...",
+    "audio_text": "Apa tujuan kegiatan gotong royong membersihkan selokan sebelum musim hujan di lingkungan warga?",
+    "options": [
+      "Mencegah banjir dan menjaga kesehatan warga bersama",
+      "Menambah tumpukan sampah di pinggir jalan",
+      "Membuat warga kelelahan di akhir pekan",
+      "Mengisi selokan dengan daun kering"
+    ],
+    "answer": "Mencegah banjir dan menjaga kesehatan warga bersama",
+    "hint": "Aliran air yang lancar melindungi seluruh rumah warga dari genangan dan nyamuk.",
+    "explanation": "Kerja bakti membersihkan saluran air melindungi keselamatan dan kesehatan seluruh warga kampung.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-nkri-03-q7",
+    "skill_id": "pan-C-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "match",
+    "prompt": "Pasangkan tradisi gotong royong di berbagai daerah Indonesia dengan namanya!",
+    "audio_text": "Pasangkan tradisi gotong royong di berbagai daerah Indonesia dengan namanya.",
+    "options": [
+      "Jawa=Sambatan atau gugur gunung",
+      "Bali=Ngayah",
+      "Minahasa Sulawesi Utara=Mapalus",
+      "Sumatera Utara=Marsialapari"
+    ],
+    "answer": "Jawa=Sambatan atau gugur gunung|Bali=Ngayah|Minahasa Sulawesi Utara=Mapalus|Sumatera Utara=Marsialapari",
+    "hint": "Di Jawa ada sambatan, di Bali ngayah, di Minahasa mapalus, dan di Mandailing Sumatera Utara marsialapari.",
+    "explanation": "Tradisi gotong royong hidup di seluruh Nusantara dengan beragam sebutan daerah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-nkri-03-q8",
+    "skill_id": "pan-C-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "order",
+    "prompt": "Urutkan tahapan pelaksanaan kerja bakti membersihkan taman sekolah!",
+    "audio_text": "Urutkan tahapan pelaksanaan kerja bakti membersihkan taman sekolah.",
+    "options": [
+      "Mengumpulkan alat dan beristirahat bersama setelah taman bersih",
+      "Membagi tugas menyapu dan menyiram tanaman secara adil",
+      "Bekerja sama menyelesaikan tugas sesuai bagian masing-masing"
+    ],
+    "answer": "Membagi tugas menyapu dan menyiram tanaman secara adil,Bekerja sama menyelesaikan tugas sesuai bagian masing-masing,Mengumpulkan alat dan beristirahat bersama setelah taman bersih",
+    "hint": "Mulai dari pembagian tugas, bekerja bersama, lalu merapikan alat.",
+    "explanation": "Pembagian tugas yang adil membuat kerja bakti selesai cepat dan menyenangkan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-nkri-03-q9",
+    "skill_id": "pan-C-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Nilai persatuan yang paling terasa saat warga dari berbagai suku ikut serta dalam kegiatan siskamling atau ronda malam adalah ...",
+    "audio_text": "Nilai persatuan apa yang terasa saat warga dari berbagai suku ikut menjaga keamanan lingkungan bersama?",
+    "options": [
+      "Rasa aman bersama dan saling percaya antarwarga",
+      "Keinginan bersaing menunjukkan rumah paling mewah",
+      "Kebiasaan begadang tanpa menjaga lingkungan",
+      "Pemisahan wilayah berdasarkan asal daerah"
+    ],
+    "answer": "Rasa aman bersama dan saling percaya antarwarga",
+    "hint": "Keamanan kampung dijaga bersama demi ketenteraman semua keluarga.",
+    "explanation": "Menjaga keamanan lingkungan secara bergiliran mempererat kepercayaan dan persatuan warga.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-nkri-03-q10",
+    "skill_id": "pan-C-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Mengapa gotong royong tidak boleh dilakukan untuk hal yang melanggar aturan, seperti bekerja sama saat ulangan atau merusak fasilitas umum?",
+    "audio_text": "Mengapa bekerja sama saat ulangan atau merusak fasilitas tidak termasuk gotong royong?",
+    "options": [
+      "Karena gotong royong sejati selalu bertujuan pada kebaikan, kejujuran, dan kemanfaatan bersama",
+      "Karena ulangan selalu dikerjakan di luar kelas",
+      "Karena gotong royong hanya boleh dilakukan oleh orang dewasa",
+      "Karena siswa kelas 6 belum boleh bekerja sama"
+    ],
+    "answer": "Karena gotong royong sejati selalu bertujuan pada kebaikan, kejujuran, dan kemanfaatan bersama",
+    "hint": "Kerja sama dalam perbuatan curang merugikan diri sendiri dan orang lain.",
+    "explanation": "Gotong royong berlandaskan nilai moral Pancasila sehingga hanya dilakukan untuk tujuan yang baik dan jujur.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-nkri-03-q11",
+    "skill_id": "pan-C-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Salah satu ancaman yang dapat melemahkan persatuan NKRI di lingkungan sekolah maupun masyarakat adalah ...",
+    "audio_text": "Manakah sikap yang dapat melemahkan persatuan di lingkungan sekolah maupun masyarakat?",
+    "options": [
+      "Menyebarkan berita bohong dan membeda-bedakan teman berdasarkan suku atau agama",
+      "Menolong teman yang sedang sakit di ruang UKS",
+      "Mengadakan lomba kebersihan antarkelas secara sportif",
+      "Menggalang bantuan untuk korban bencana alam"
+    ],
+    "answer": "Menyebarkan berita bohong dan membeda-bedakan teman berdasarkan suku atau agama",
+    "hint": "Pilih tindakan yang memicu perpecahan dan permusuhan.",
+    "explanation": "Hoaks dan sikap diskriminatif merusak kepercayaan serta mengancam keutuhan persatuan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-nkri-03-q12",
+    "skill_id": "pan-C-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Menjaga kelestarian hutan, sungai, dan laut Indonesia termasuk bentuk bela negara karena ...",
+    "audio_text": "Mengapa menjaga kelestarian alam Indonesia termasuk bentuk bela negara?",
+    "options": [
+      "Kekayaan alam adalah bagian penting wilayah NKRI bagi kehidupan rakyat masa kini dan mendatang",
+      "Hutan dan sungai tidak memerlukan perawatan manusia",
+      "Sampah plastik membuat sungai menjadi lebih indah",
+      "Negara lain akan mengganti seluruh pohon yang ditebang"
+    ],
+    "answer": "Kekayaan alam adalah bagian penting wilayah NKRI bagi kehidupan rakyat masa kini dan mendatang",
+    "hint": "Melindungi tanah air berarti menjaga manusia sekaligus alamnya.",
+    "explanation": "Merawat lingkungan dan sumber daya alam melindungi keberlangsungan hidup bangsa Indonesia di masa depan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-nkri-03-q13",
+    "skill_id": "pan-C-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Ketika sekolah mengadakan penggalangan donasi buku bacaan untuk sekolah dasar di daerah terpencil, partisipasi siswa merupakan cerminan ...",
+    "audio_text": "Penggalangan donasi buku bacaan untuk sekolah di daerah terpencil merupakan cerminan sikap apa?",
+    "options": [
+      "Kepedulian sosial dan persatuan antarsesama anak bangsa di NKRI",
+      "Keinginan memamerkan koleksi buku baru",
+      "Upaya mengurangi jumlah buku di rumah tanpa izin",
+      "Persaingan antarkelas mencari hadiah"
+    ],
+    "answer": "Kepedulian sosial dan persatuan antarsesama anak bangsa di NKRI",
+    "hint": "Anak-anak di seluruh penjuru Indonesia adalah saudara sebangsa.",
+    "explanation": "Berbagi ilmu dan kepedulian lintas wilayah memperkokoh persaudaraan dan pemerataan kemajuan bangsa.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-nkri-03-q14",
+    "skill_id": "pan-C-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Hubungan erat antara gotong royong dan ketahanan Negara Kesatuan Republik Indonesia adalah ...",
+    "audio_text": "Bagaimana hubungan erat antara gotong royong dan ketahanan Negara Kesatuan Republik Indonesia?",
+    "options": [
+      "Gotong royong mempererat solidaritas rakyat sehingga bangsa tidak mudah dipecah belah",
+      "Gotong royong membuat pemerintah pusat tidak perlu bekerja",
+      "Gotong royong hanya berguna saat lomba tujuh belas Agustus",
+      "Gotong royong menggantikan seluruh aturan undang-undang"
+    ],
+    "answer": "Gotong royong mempererat solidaritas rakyat sehingga bangsa tidak mudah dipecah belah",
+    "hint": "Masyarakat yang kompak dan saling percaya lebih tangguh menghadapi tantangan.",
+    "explanation": "Persaudaraan yang lahir dari gotong royong menjadi kekuatan utama menjaga keutuhan NKRI.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-nkri-03-q15",
+    "skill_id": "pan-C-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "match",
+    "prompt": "Pasangkan lingkungan kehidupan dengan bentuk gotong royong yang sesuai!",
+    "audio_text": "Pasangkan lingkungan kehidupan dengan bentuk gotong royong yang sesuai.",
+    "options": [
+      "Keluarga di rumah=Membersihkan halaman dan merapikan rumah bersama di akhir pekan",
+      "Sekolah=Menghias kelas bersama menjelang peringatan kemerdekaan",
+      "Masyarakat sekitar=Menanam pohon penghijauan di sepanjang jalan kampung"
+    ],
+    "answer": "Keluarga di rumah=Membersihkan halaman dan merapikan rumah bersama di akhir pekan|Sekolah=Menghias kelas bersama menjelang peringatan kemerdekaan|Masyarakat sekitar=Menanam pohon penghijauan di sepanjang jalan kampung",
+    "hint": "Cocokkan kegiatan dengan tempat berlangsungnya: rumah, sekolah, atau kampung.",
+    "explanation": "Gotong royong dapat dipraktikkan di berbagai tempat mulai dari rumah, sekolah, hingga lingkungan masyarakat.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-nkri-03-q16",
+    "skill_id": "pan-C-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "order",
+    "prompt": "Urutkan aksi gotong royong siswa membantu teman yang rumahnya terdampak banjir!",
+    "audio_text": "Urutkan aksi gotong royong siswa membantu teman yang rumahnya terdampak banjir.",
+    "options": [
+      "Menyalurkan bantuan bersama guru dengan hangat dan sopan",
+      "Mengumpulkan perlengkapan sekolah dan pakaian layak pakai",
+      "Mengetahui kabar musibah yang dialami teman dengan penuh empati"
+    ],
+    "answer": "Mengetahui kabar musibah yang dialami teman dengan penuh empati,Mengumpulkan perlengkapan sekolah dan pakaian layak pakai,Menyalurkan bantuan bersama guru dengan hangat dan sopan",
+    "hint": "Mulai dari rasa empati, menghimpun bantuan, lalu menyalurkannya dengan santun.",
+    "explanation": "Empati mendorong tindakan nyata gotong royong untuk meringankan beban sesama.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-nkri-03-q17",
+    "skill_id": "pan-C-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Mengapa penggunaan produk buatan dalam negeri dan pelestarian bahasa Indonesia juga termasuk wujud bela negara di era modern?",
+    "audio_text": "Mengapa memakai produk buatan dalam negeri dan merawat bahasa Indonesia termasuk wujud bela negara?",
+    "options": [
+      "Karena memperkuat kemandirian ekonomi rakyat sekaligus menjaga jati diri bangsa",
+      "Karena negara Indonesia melarang warga mengenal negara lain",
+      "Karena semua barang buatan luar negeri tidak pernah bermanfaat",
+      "Karena bahasa daerah harus diganti seluruhnya"
+    ],
+    "answer": "Karena memperkuat kemandirian ekonomi rakyat sekaligus menjaga jati diri bangsa",
+    "hint": "Bangga karya bangsa membuat usaha kecil warga Indonesia ikut berkembang.",
+    "explanation": "Mencintai produk dalam negeri dan berbahasa Indonesia yang baik memperkuat ketahanan ekonomi serta persatuan nasional.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-C-nkri-03-q18",
+    "skill_id": "pan-C-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Saat bekerja bakti memperbaiki lapangan bermain kampung, seorang anak melihat lansia kesulitan mengangkat kantong sampah daun. Tindakan yang memadukan gotong royong dan adab adalah ...",
+    "audio_text": "Saat kerja bakti, kamu melihat warga lansia kesulitan mengangkat kantong sampah daun. Tindakan apa yang paling tepat?",
+    "options": [
+      "Segera menawarkan bantuan dengan sopan dan membawanya bersama teman",
+      "Membiarkannya karena tiap orang sudah memiliki bagian masing-masing",
+      "Menunjuk orang lain untuk membantunya sambil bermain",
+      "Meminta warga lansia tersebut pulang karena dianggap lambat"
+    ],
+    "answer": "Segera menawarkan bantuan dengan sopan dan membawanya bersama teman",
+    "hint": "Gotong royong sejati peka terhadap kondisi teman atau orang yang lebih tua.",
+    "explanation": "Membantu sesama yang membutuhkan di tengah kerja bakti menunjukkan kepedulian, adab, dan semangat persatuan.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-C-nkri-03-q19",
+    "skill_id": "pan-C-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "match",
+    "prompt": "Pasangkan tantangan kehidupan masa kini dengan sikap bela negara pelajar yang tepat!",
+    "audio_text": "Pasangkan tantangan kehidupan masa kini dengan sikap bela negara pelajar yang tepat.",
+    "options": [
+      "Beredarnya kabar bohong yang memecah belah=Memeriksa fakta dan tidak menyebarkan kabar palsu",
+      "Sampah plastik menumpuk di lingkungan sekolah=Mengurangi plastik sekali pakai dan memilah sampah",
+      "Kurangnya minat generasi muda pada karya lokal=Mengenal, memakai, dan mempromosikan produk Nusantara"
+    ],
+    "answer": "Beredarnya kabar bohong yang memecah belah=Memeriksa fakta dan tidak menyebarkan kabar palsu|Sampah plastik menumpuk di lingkungan sekolah=Mengurangi plastik sekali pakai dan memilah sampah|Kurangnya minat generasi muda pada karya lokal=Mengenal, memakai, dan mempromosikan produk Nusantara",
+    "hint": "Cocokkan masalah literasi digital, lingkungan, dan ekonomi lokal dengan aksinya.",
+    "explanation": "Bela negara pelajar diwujudkan lewat kecerdasan menyaring informasi, kepedulian lingkungan, dan cinta produk lokal.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-C-nkri-03-q20",
+    "skill_id": "pan-C-nkri-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "order",
+    "prompt": "Urutkan dampak berantai dari kebiasaan gotong royong bagi kekuatan Negara Kesatuan Republik Indonesia!",
+    "audio_text": "Urutkan dampak berantai dari kebiasaan gotong royong bagi kekuatan Negara Kesatuan Republik Indonesia.",
+    "options": [
+      "Persatuan dan ketahanan bangsa Indonesia semakin kokoh",
+      "Warga saling mengenal dan percaya lewat kerja sama di lingkungan",
+      "Lingkungan sekitar menjadi bersih aman dan nyaman ditinggali"
+    ],
+    "answer": "Warga saling mengenal dan percaya lewat kerja sama di lingkungan,Lingkungan sekitar menjadi bersih aman dan nyaman ditinggali,Persatuan dan ketahanan bangsa Indonesia semakin kokoh",
+    "hint": "Mulai dari interaksi warga, hasil nyata di kampung, hingga dampaknya bagi seluruh Indonesia.",
+    "explanation": "Kerja sama harian membangun kepercayaan warga, menciptakan lingkungan nyaman, dan memperkokoh persatuan NKRI.",
+    "difficulty": 3
+  }
+]

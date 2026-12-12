@@ -1,0 +1,21 @@
+{
+  "id": "sen-C-karya-04",
+  "cp_ref": "046/H/KR/2025:sen-C-menciptakan",
+  "title": "Gradasi Warna Senja di Pantai dan Mercusuar",
+  "prompt": "Gambar pemandangan pantai saat matahari terbenam dengan mercusuar di atas karang serta gradasi warna langit dari kuning, jingga, hingga ungu!",
+  "audio_text": "Gambar pemandangan pantai saat matahari terbenam dengan mercusuar di atas karang. Buat gradasi warna langit dari kuning, jingga, hingga ungu.",
+  "steps": [
+    "Tarik garis cakrawala yang memisahkan langit dan laut di sepertiga bagian bawah bingkai.",
+    "Buat sketsa bukit karang dan menara mercusuar yang berdiri tegak di salah satu sisi pantai.",
+    "Tambahkan bentuk matahari terbenam di dekat garis laut serta riak ombak yang tenang.",
+    "Warnai langit dengan gradasi halus dari kuning keemasan, jingga, merah muda, hingga ungu tua di bagian atas.",
+    "Berikan warna gelap pada siluet karang serta pancaran cahaya putih kekuningan dari lampu mercusuar."
+  ],
+  "guide_type": "frame",
+  "reflection_prompts": [
+    "Bagaimana cara kamu mencampur atau memadukan warna agar transisi langit senja terlihat halus?",
+    "Bagian mana yang paling menonjol karena kontras warna terang dan gelap?",
+    "Suasana apa yang ingin kamu sampaikan melalui warna senja pilihanmu?"
+  ],
+  "reflection_tags": ["Gradasi langit halus", "Siluet mercusuar jelas", "Kontras terang gelap", "Suasana senja hangat", "Komposisi rapi"]
+}

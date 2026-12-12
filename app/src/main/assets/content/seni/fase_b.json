@@ -38,6 +38,146 @@
             }
           ],
           "items_file": "items/sen-B-karya-02.json"
+        },
+        {
+          "id": "sen-B-karya-03",
+          "title": "Pola Motif Parang dan Garis Diagonal",
+          "kelas": 3,
+          "order": 2,
+          "skills": [
+            {
+              "id": "sen-B-karya-03-s1",
+              "desc": "Menggambar pola motif batik Parang dengan susunan garis diagonal dan lengkung berulang di atas kisi",
+              "activity_type": "create"
+            }
+          ],
+          "items_file": "items/sen-B-karya-03.json"
+        },
+        {
+          "id": "sen-B-karya-04",
+          "title": "Tekstur Alam: Batu, Kulit Kayu, dan Daun",
+          "kelas": 3,
+          "order": 3,
+          "skills": [
+            {
+              "id": "sen-B-karya-04-s1",
+              "desc": "Mengeksplorasi garis dan arsiran untuk menggambarkan tekstur semu batu, kulit kayu, dan tulang daun",
+              "activity_type": "create"
+            }
+          ],
+          "items_file": "items/sen-B-karya-04.json"
+        },
+        {
+          "id": "sen-B-karya-05",
+          "title": "Komposisi Buah Nusantara di Atas Meja",
+          "kelas": 3,
+          "order": 4,
+          "skills": [
+            {
+              "id": "sen-B-karya-05-s1",
+              "desc": "Menyusun gambar alam benda buah Nusantara dengan memperhatikan ukuran, tumpukan, dan bayangan di atas meja",
+              "activity_type": "create"
+            }
+          ],
+          "items_file": "items/sen-B-karya-05.json"
+        },
+        {
+          "id": "sen-B-karya-06",
+          "title": "Hiasan Bingkai Kaligrafi Geometris",
+          "kelas": 3,
+          "order": 5,
+          "skills": [
+            {
+              "id": "sen-B-karya-06-s1",
+              "desc": "Merancang bingkai dekoratif simetris dengan pola bangun datar geometris dan hiasan sudut",
+              "activity_type": "create"
+            }
+          ],
+          "items_file": "items/sen-B-karya-06.json"
+        },
+        {
+          "id": "sen-B-karya-07",
+          "title": "Karya Mozaik Kertas Bentuk Rumah Adat",
+          "kelas": 3,
+          "order": 6,
+          "skills": [
+            {
+              "id": "sen-B-karya-07-s1",
+              "desc": "Merancang ilustrasi bangunan rumah adat Nusantara dengan gaya kepingan mozaik geometris warna-warni",
+              "activity_type": "create"
+            }
+          ],
+          "items_file": "items/sen-B-karya-07.json"
+        },
+        {
+          "id": "sen-B-karya-08",
+          "title": "Sketsa Perspektif Jalan dan Pepohonan",
+          "kelas": 4,
+          "order": 8,
+          "skills": [
+            {
+              "id": "sen-B-karya-08-s1",
+              "desc": "Menggambar pemandangan jalan dan deretan pohon dengan prinsip perspektif satu titik hilang",
+              "activity_type": "create"
+            }
+          ],
+          "items_file": "items/sen-B-karya-08.json"
+        },
+        {
+          "id": "sen-B-karya-09",
+          "title": "Desain Tekstur Anyaman Bambu dan Rotan",
+          "kelas": 4,
+          "order": 9,
+          "skills": [
+            {
+              "id": "sen-B-karya-09-s1",
+              "desc": "Merancang pola struktur anyaman sasag atau bilik dengan aturan silang atas-bawah yang konsisten",
+              "activity_type": "create"
+            }
+          ],
+          "items_file": "items/sen-B-karya-09.json"
+        },
+        {
+          "id": "sen-B-karya-10",
+          "title": "Ragam Hias Tumbuhan Melayu dan Mega Mendung",
+          "kelas": 4,
+          "order": 10,
+          "skills": [
+            {
+              "id": "sen-B-karya-10-s1",
+              "desc": "Mengombinasikan ragam hias sulur tumbuhan Melayu dengan gradasi lengkung awan Mega Mendung secara simetris",
+              "activity_type": "create"
+            }
+          ],
+          "items_file": "items/sen-B-karya-10.json"
+        },
+        {
+          "id": "sen-B-karya-11",
+          "title": "Desain Bendera dan Spanduk Hari Kemerdekaan",
+          "kelas": 4,
+          "order": 11,
+          "skills": [
+            {
+              "id": "sen-B-karya-11-s1",
+              "desc": "Merancang desain grafis bendera hias dan spanduk bertema Hari Kemerdekaan dengan tata letak seimbang",
+              "activity_type": "create"
+            }
+          ],
+          "items_file": "items/sen-B-karya-11.json"
+        },
+        {
+          "id": "sen-B-karya-12",
+          "title": "Maket Taman Baca dan Rak Buku Impian",
+          "kelas": 4,
+          "order": 12,
+          "skills": [
+            {
+              "id": "sen-B-karya-12-s1",
+              "desc": "Merancang sketsa tata ruang tiga dimensi taman baca dan rak buku kreatif tanpa garis bantu",
+              "activity_type": "create"
+            }
+          ],
+          "items_file": "items/sen-B-karya-12.json"
         }
       ]
     }

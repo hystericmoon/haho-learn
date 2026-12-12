@@ -1,0 +1,360 @@
+[
+  {
+    "id": "ipas-C-07-q1",
+    "skill_id": "ipas-C-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Lapisan batuan paling luar tempat manusia, hewan, dan tumbuhan hidup disebut ...",
+    "audio_text": "Lapisan batuan paling luar tempat makhluk hidup tinggal disebut apa?",
+    "options": [
+      "Kerak bumi",
+      "Inti dalam bumi",
+      "Mantel luar",
+      "Atmosfer atas"
+    ],
+    "answer": "Kerak bumi",
+    "hint": "Lapisan ini merupakan kulit bumi yang paling tipis di bagian luar.",
+    "explanation": "Kerak bumi adalah lapisan padat paling luar dari struktur bumi yang membentuk benua dan dasar samudra.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-07-q2",
+    "skill_id": "ipas-C-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Lapisan udara yang menyelimuti bumi dan melindungi kita dari radiasi panas matahari berlebih adalah ...",
+    "audio_text": "Lapisan udara yang menyelimuti bumi disebut apa?",
+    "options": [
+      "Atmosfer",
+      "Litosfer",
+      "Hidrosfer",
+      "Mantel bumi"
+    ],
+    "answer": "Atmosfer",
+    "hint": "Lapisan ini mengandung oksigen, nitrogen, dan gas pelindung bumi.",
+    "explanation": "Atmosfer adalah selimut gas yang mengelilingi bumi, menyediakan udara untuk bernapas, dan menjaga suhu bumi tetap stabil.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-07-q3",
+    "skill_id": "ipas-C-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan istilah dalam siklus air dengan peristiwa yang terjadi!",
+    "audio_text": "Pasangkan istilah dalam siklus air dengan peristiwa yang terjadi.",
+    "options": [
+      "Evaporasi=Penguapan air laut dan sungai karena panas matahari",
+      "Kondensasi=Uap air dingin mengembun membentuk awan",
+      "Presipitasi=Titik-titik air di awan jatuh sebagai hujan"
+    ],
+    "answer": "Evaporasi=Penguapan air laut dan sungai karena panas matahari|Kondensasi=Uap air dingin mengembun membentuk awan|Presipitasi=Titik-titik air di awan jatuh sebagai hujan",
+    "hint": "Ingat urutan uap naik, menjadi awan, lalu turun sebagai hujan.",
+    "explanation": "Siklus air melibatkan penguapan (evaporasi), pengembunan menjadi awan (kondensasi), dan turunnya air hujan (presipitasi).",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-07-q4",
+    "skill_id": "ipas-C-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Seluruh perairan di bumi, seperti laut, danau, sungai, dan air tanah, termasuk ke dalam bagian ...",
+    "audio_text": "Seluruh perairan di bumi seperti laut, danau, dan sungai termasuk bagian apa?",
+    "options": [
+      "Hidrosfer",
+      "Litosfer",
+      "Atmosfer",
+      "Inti bumi"
+    ],
+    "answer": "Hidrosfer",
+    "hint": "Kata hidro berarti air.",
+    "explanation": "Hidrosfer mencakup seluruh lapisan air yang ada di permukaan maupun di bawah permukaan bumi.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-07-q5",
+    "skill_id": "ipas-C-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Sumber energi utama yang menggerakkan proses penguapan air laut pada siklus air di bumi adalah ...",
+    "audio_text": "Sumber energi utama yang menggerakkan penguapan air pada siklus air adalah?",
+    "options": [
+      "Panas cahaya matahari",
+      "Pantulan cahaya bulan",
+      "Arus listrik pembangkit",
+      "Gempa di dasar laut"
+    ],
+    "answer": "Panas cahaya matahari",
+    "hint": "Energi panas dari langit membuat air permukaan berubah menjadi uap.",
+    "explanation": "Panas matahari memanaskan permukaan laut, sungai, dan danau sehingga air menguap naik ke atmosfer.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-07-q6",
+    "skill_id": "ipas-C-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan lapisan struktur bumi dari lapisan paling luar menuju bagian terdalam!",
+    "audio_text": "Urutkan lapisan struktur bumi dari bagian paling luar menuju bagian terdalam.",
+    "options": [
+      "Inti luar",
+      "Kerak bumi",
+      "Inti dalam",
+      "Mantel bumi"
+    ],
+    "answer": "Kerak bumi,Mantel bumi,Inti luar,Inti dalam",
+    "hint": "Bayangkan mengupas telur dari kulit luar hingga ke kuningnya.",
+    "explanation": "Struktur bumi dari luar ke dalam tersusun atas kerak bumi, mantel bumi, inti luar yang cair, dan inti dalam yang padat.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-07-q7",
+    "skill_id": "ipas-C-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Pengikisan tanah di tebing pantai akibat hantaman gelombang laut terus-menerus disebut ...",
+    "audio_text": "Pengikisan tebing pantai akibat hantaman gelombang laut disebut peristiwa apa?",
+    "options": [
+      "Abrasi",
+      "Erupsi",
+      "Transpirasi",
+      "Infiltrasi"
+    ],
+    "answer": "Abrasi",
+    "hint": "Peristiwa ini dapat dicegah dengan menanam hutan bakau di pesisir.",
+    "explanation": "Abrasi adalah pengikisan daratan pantai oleh tenaga gelombang laut dan arus laut yang berlangsung terus-menerus.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-07-q8",
+    "skill_id": "ipas-C-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Contoh kenampakan alam buatan di permukaan bumi yang dibangun manusia untuk menampung air hujan dan irigasi adalah ...",
+    "audio_text": "Contoh kenampakan alam buatan yang dibangun manusia untuk menampung air dan irigasi adalah?",
+    "options": [
+      "Waduk atau bendungan",
+      "Gunung berapi aktif",
+      "Palung laut dalam",
+      "Sungai bawah tanah alami"
+    ],
+    "answer": "Waduk atau bendungan",
+    "hint": "Dibuat dengan membendung aliran sungai agar air terkumpul.",
+    "explanation": "Waduk merupakan bentukan buatan manusia untuk menyimpan cadangan air, mengairi sawah, serta membangkitkan listrik.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-07-q9",
+    "skill_id": "ipas-C-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Proses meresapnya air hujan ke dalam pori-pori tanah untuk menjadi cadangan air tanah disebut ...",
+    "audio_text": "Proses meresapnya air hujan ke dalam pori-pori tanah disebut apa?",
+    "options": [
+      "Infiltrasi",
+      "Evaporasi",
+      "Kondensasi",
+      "Sublimasi"
+    ],
+    "answer": "Infiltrasi",
+    "hint": "Akar pohon membantu mempercepat proses peresapan air ke tanah.",
+    "explanation": "Infiltrasi adalah tahap siklus air saat air hujan meresap masuk ke dalam tanah untuk mengisi cadangan air tanah dan mata air.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-07-q10",
+    "skill_id": "ipas-C-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan proses perubahan permukaan bumi dengan penyebab utamanya!",
+    "audio_text": "Pasangkan proses perubahan permukaan bumi dengan penyebab utamanya.",
+    "options": [
+      "Gempa bumi tektonik=Pergeseran lempeng kerak bumi",
+      "Erupsi gunung berapi=Magma dari mantel terdorong keluar ke permukaan",
+      "Tanah longsor=Lereng gundul jenuh air hujan sehingga tanah meluncur"
+    ],
+    "answer": "Gempa bumi tektonik=Pergeseran lempeng kerak bumi|Erupsi gunung berapi=Magma dari mantel terdorong keluar ke permukaan|Tanah longsor=Lereng gundul jenuh air hujan sehingga tanah meluncur",
+    "hint": "Bedakan tenaga dari dalam bumi dengan peristiwa di permukaan lereng.",
+    "explanation": "Gempa tektonik dan erupsi dipicu oleh tenaga dari dalam bumi, sedangkan tanah longsor sering terjadi di lereng terjal saat hujan deras.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-07-q11",
+    "skill_id": "ipas-C-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Mengapa permukaan halaman sekolah yang seluruhnya ditutup aspal dan beton sering tergenang saat hujan deras?",
+    "audio_text": "Mengapa halaman yang seluruhnya ditutup aspal dan beton sering tergenang saat hujan deras?",
+    "options": [
+      "Air hujan tidak dapat meresap ke dalam tanah sehingga mengalir menjadi genangan",
+      "Beton menghasilkan uap air baru ketika terkena angin dingin",
+      "Aspal menarik lebih banyak awan mendung untuk turun di satu tempat",
+      "Tanah di bawah beton berubah menjadi es batu"
+    ],
+    "answer": "Air hujan tidak dapat meresap ke dalam tanah sehingga mengalir menjadi genangan",
+    "hint": "Penutup kedap air menghalangi tahap infiltrasi.",
+    "explanation": "Permukaan aspal dan beton menghambat proses infiltrasi air ke dalam tanah, sehingga air hujan tertahan di permukaan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-07-q12",
+    "skill_id": "ipas-C-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Tumbuhan hijau ikut berperan dalam siklus air melalui proses penguapan uap air dari daun yang disebut ...",
+    "audio_text": "Proses penguapan uap air dari daun tumbuhan dalam siklus air disebut apa?",
+    "options": [
+      "Transpirasi",
+      "Abrasi",
+      "Sedimentasi",
+      "Kristalisasi"
+    ],
+    "answer": "Transpirasi",
+    "hint": "Air keluar melalui mulut daun (stomata) saat tumbuhan terkena panas matahari.",
+    "explanation": "Transpirasi adalah penguapan air dari jaringan tumbuhan, terutama melalui stomata daun, ke atmosfer.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-07-q13",
+    "skill_id": "ipas-C-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan tahapan siklus air dari penguapan di laut hingga kembali mengalir ke laut!",
+    "audio_text": "Urutkan tahapan siklus air dari penguapan di laut hingga kembali mengalir ke laut.",
+    "options": [
+      "Hujan turun membasahi daratan dan hutan",
+      "Air laut menguap terkena panas matahari",
+      "Air meresap ke tanah dan mengalir melalui sungai ke laut",
+      "Uap air mendingin menjadi awan tebal"
+    ],
+    "answer": "Air laut menguap terkena panas matahari,Uap air mendingin menjadi awan tebal,Hujan turun membasahi daratan dan hutan,Air meresap ke tanah dan mengalir melalui sungai ke laut",
+    "hint": "Ikuti alur evaporasi, kondensasi, presipitasi, lalu infiltrasi dan aliran sungai.",
+    "explanation": "Siklus air berputar terus-menerus mulai dari penguapan, pembentukan awan, turunnya hujan, hingga kembali ke lautan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-07-q14",
+    "skill_id": "ipas-C-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Pembuatan lubang resapan biopori dan sumur resapan di lingkungan rumah sangat bermanfaat untuk ...",
+    "audio_text": "Apa manfaat pembuatan lubang resapan biopori dan sumur resapan di lingkungan rumah?",
+    "options": [
+      "Mempercepat penyerapan air hujan ke tanah dan mencegah banjir",
+      "Mengubah air sumur menjadi air laut yang asin",
+      "Menghentikan proses penguapan air dari sungai",
+      "Membuat halaman rumah selalu kering tanpa tanaman"
+    ],
+    "answer": "Mempercepat penyerapan air hujan ke tanah dan mencegah banjir",
+    "hint": "Lubang ini membantu tahap infiltrasi tetap berjalan di daerah permukiman.",
+    "explanation": "Biopori dan sumur resapan memberi jalan bagi air hujan agar masuk ke tanah sehingga genangan berkurang dan cadangan air tanah terjaga.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-07-q15",
+    "skill_id": "ipas-C-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Batuan panas cair yang berada di bawah permukaan bumi sebelum keluar saat gunung meletus disebut ...",
+    "audio_text": "Batuan panas cair di dalam perut bumi sebelum keluar saat gunung meletus disebut?",
+    "options": [
+      "Magma",
+      "Abu vulkanik",
+      "Batu kapur",
+      "Pasir kuarsa"
+    ],
+    "answer": "Magma",
+    "hint": "Ketika sudah mengalir di permukaan bumi, cairan panas ini disebut lava.",
+    "explanation": "Magma adalah lelehan batuan bersuhu sangat tinggi di dalam lapisan bumi; saat keluar ke permukaan disebut lava.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-07-q16",
+    "skill_id": "ipas-C-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Tindakan penyelamatan diri yang paling tepat apabila tiba-tiba terjadi gempa bumi saat kamu sedang belajar di dalam kelas adalah ...",
+    "audio_text": "Tindakan yang paling tepat jika terjadi gempa bumi saat kamu berada di dalam kelas adalah?",
+    "options": [
+      "Merunduk, berlindung di bawah meja yang kokoh sambil melindungi kepala",
+      "Berlari berdesakan di tangga sempit tanpa melihat sekitar",
+      "Berdiri tepat di dekat jendela kaca yang lebar",
+      "Mengambil barang di lemari tinggi sambil menunggu gempa selesai"
+    ],
+    "answer": "Merunduk, berlindung di bawah meja yang kokoh sambil melindungi kepala",
+    "hint": "Ingat langkah aman saat gempa: merunduk, berlindung, dan bertahan hingga guncangan reda.",
+    "explanation": "Berlindung di bawah meja kokoh melindungi kepala dari reruntuhan plafon atau benda jatuh sebelum keluar menuju titik kumpul dengan tertib.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-07-q17",
+    "skill_id": "ipas-C-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan lapisan bumi dan kenampakan berikut dengan ciri khasnya!",
+    "audio_text": "Pasangkan lapisan bumi dan kenampakan berikut dengan ciri khasnya.",
+    "options": [
+      "Mantel bumi=Lapisan tebal di bawah kerak berisi batuan panas dan kental",
+      "Inti dalam bumi=Pusat bumi berbahan besi dan nikel padat bersuhu sangat tinggi",
+      "Delta sungai=Endapan lumpur dan pasir yang terbentuk di muara sungai",
+      "Terasering=Pertanian bertingkat di lereng bukit untuk mencegah erosi tanah"
+    ],
+    "answer": "Mantel bumi=Lapisan tebal di bawah kerak berisi batuan panas dan kental|Inti dalam bumi=Pusat bumi berbahan besi dan nikel padat bersuhu sangat tinggi|Delta sungai=Endapan lumpur dan pasir yang terbentuk di muara sungai|Terasering=Pertanian bertingkat di lereng bukit untuk mencegah erosi tanah",
+    "hint": "Cocokkan ciri setiap lapisan bumi serta bentuk permukaan daratan.",
+    "explanation": "Mantel berada di bawah kerak, inti dalam tersusun atas logam padat, delta terbentuk dari pengendapan di muara, dan terasering menahan erosi lereng.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-C-07-q18",
+    "skill_id": "ipas-C-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Meskipun letusan gunung berapi menimbulkan kerusakan pada awalnya, dalam jangka panjang tanah di sekitar gunung berapi menjadi sangat subur karena ...",
+    "audio_text": "Mengapa dalam jangka panjang tanah di sekitar gunung berapi menjadi sangat subur setelah letusan?",
+    "options": [
+      "Abu vulkanik mengandung banyak mineral alami yang menyuburkan tanah pertanian",
+      "Lava membakar seluruh air tanah hingga tidak tersisa lagi",
+      "Letusan membuat gunung kehilangan semua batuan kerasnya",
+      "Awan panas mengubah pasir menjadi plastik alami"
+    ],
+    "answer": "Abu vulkanik mengandung banyak mineral alami yang menyuburkan tanah pertanian",
+    "hint": "Material dari perut bumi membawa unsur hara penting bagi tumbuhan.",
+    "explanation": "Pelapukan abu vulkanik melepaskan mineral seperti kalium, fosfor, dan magnesium yang sangat baik bagi pertumbuhan tanaman.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-C-07-q19",
+    "skill_id": "ipas-C-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan proses perubahan permukaan bumi akibat pengendapan (sedimentasi) di aliran sungai!",
+    "audio_text": "Urutkan proses perubahan permukaan bumi akibat pengendapan di aliran sungai.",
+    "options": [
+      "Lumpur dan pasir mengendap membentuk dataran delta di muara",
+      "Air hujan mengikis butiran tanah dan batuan di daerah hulu",
+      "Kecepatan arus melambat saat sungai mencapai muara yang landai",
+      "Material kikisan terbawa arus sungai menuju bagian hilir"
+    ],
+    "answer": "Air hujan mengikis butiran tanah dan batuan di daerah hulu,Material kikisan terbawa arus sungai menuju bagian hilir,Kecepatan arus melambat saat sungai mencapai muara yang landai,Lumpur dan pasir mengendap membentuk dataran delta di muara",
+    "hint": "Mulai dari pengikisan di hulu, pengangkutan oleh arus, hingga pengendapan di muara.",
+    "explanation": "Proses erosi di hulu, transportasi oleh sungai, dan sedimentasi di muara perlahan-lahan mengubah bentuk garis pantai dan daratan.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-C-07-q20",
+    "skill_id": "ipas-C-07-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Mengapa warga di daerah hulu pegunungan dan warga di kota hilir harus bekerja sama menjaga kelestarian daerah aliran sungai?",
+    "audio_text": "Mengapa warga di hulu pegunungan dan di kota hilir harus bekerja sama menjaga daerah aliran sungai?",
+    "options": [
+      "Kerusakan hutan dan pembuangan sampah di hulu berdampak langsung pada ketersediaan air bersih serta risiko banjir di hilir",
+      "Air sungai selalu mengalir dari laut menuju puncak gunung setiap pagi",
+      "Warga di hilir tidak memerlukan air sungai untuk kehidupan sehari-hari",
+      "Menjaga sungai hanya bertugas menjaga warna air agar selalu cokelat"
+    ],
+    "answer": "Kerusakan hutan dan pembuangan sampah di hulu berdampak langsung pada ketersediaan air bersih serta risiko banjir di hilir",
+    "hint": "Air mengalir mengikuti gravitasi dari dataran tinggi menuju daerah rendah.",
+    "explanation": "Hulu dan hilir merupakan satu kesatuan siklus air daratan; penghijauan di hulu serta kebersihan sungai di hilir saling memengaruhi keselamatan bersama.",
+    "difficulty": 3
+  }
+]

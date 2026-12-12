@@ -52,6 +52,76 @@
             }
           ],
           "items_file": "items/ipas-C-03.json"
+        },
+        {
+          "id": "ipas-C-05",
+          "title": "Komponen Ekosistem dan Keseimbangan Alam",
+          "kelas": 5,
+          "order": 3,
+          "skills": [
+            {
+              "id": "ipas-C-05-s1",
+              "desc": "Menganalisis interaksi komponen biotik, abiotik, simbiosis, serta dampak perubahan lingkungan terhadap keseimbangan ekosistem",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-C-05.json"
+        },
+        {
+          "id": "ipas-C-06",
+          "title": "Listrik, Magnet, dan Teknologi Sederhana",
+          "kelas": 5,
+          "order": 4,
+          "skills": [
+            {
+              "id": "ipas-C-06-s1",
+              "desc": "Menjelaskan sifat magnet, rangkaian listrik sederhana, serta pemanfaatannya dalam teknologi sehari-hari",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-C-06.json"
+        },
+        {
+          "id": "ipas-C-07",
+          "title": "Struktur Bumi, Siklus Air, dan Perubahan Alam",
+          "kelas": 5,
+          "order": 5,
+          "skills": [
+            {
+              "id": "ipas-C-07-s1",
+              "desc": "Mengidentifikasi lapisan bumi, tahapan siklus air, dan faktor penyebab perubahan permukaan bumi",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-C-07.json"
+        },
+        {
+          "id": "ipas-C-09",
+          "title": "Sistem Gerak, Saraf, dan Kesehatan Tubuh",
+          "kelas": 6,
+          "order": 9,
+          "skills": [
+            {
+              "id": "ipas-C-09-s1",
+              "desc": "Menjelaskan kerja sama rangka, otot, dan sistem saraf serta cara menjaga kesehatan organ gerak",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-C-09.json"
+        },
+        {
+          "id": "ipas-C-10",
+          "title": "Energi Terbarukan dan Pelestarian Bumi",
+          "kelas": 6,
+          "order": 10,
+          "skills": [
+            {
+              "id": "ipas-C-10-s1",
+              "desc": "Membandingkan energi fosil dengan energi terbarukan serta merancang upaya hemat energi dan mitigasi iklim",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-C-10.json"
         }
       ]
     },
@@ -73,6 +143,48 @@
             }
           ],
           "items_file": "items/ipas-C-04.json"
+        },
+        {
+          "id": "ipas-C-08",
+          "title": "Letak Geografis Indonesia, Maritim, dan Ekonomi Daerah",
+          "kelas": 5,
+          "order": 6,
+          "skills": [
+            {
+              "id": "ipas-C-08-s1",
+              "desc": "Menjelaskan posisi strategis Indonesia sebagai negara maritim dan agraris serta keragaman ekonomi daerah",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-C-08.json"
+        },
+        {
+          "id": "ipas-C-11",
+          "title": "Mengenal Benua, Samudra, dan Kerja Sama Dunia",
+          "kelas": 6,
+          "order": 11,
+          "skills": [
+            {
+              "id": "ipas-C-11-s1",
+              "desc": "Mengenal benua dan samudra di dunia serta peran Indonesia dalam kerja sama internasional",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-C-11.json"
+        },
+        {
+          "id": "ipas-C-12",
+          "title": "Globalisasi, Budaya Indonesia, dan Peran Pelajar",
+          "kelas": 6,
+          "order": 12,
+          "skills": [
+            {
+              "id": "ipas-C-12-s1",
+              "desc": "Menganalisis dampak globalisasi, pelestarian budaya lokal, dan peran pelajar di era modern",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-C-12.json"
         }
       ]
     }

@@ -1,0 +1,132 @@
+{
+  "id": "pan-B-pancasila-03",
+  "cp_ref": "046/H/KR/2025:pan-B-pancasila",
+  "title": "Bermusyawarah Memilih Ketua Regu Piket",
+  "closing_message": "Selamat! Kalian sudah bermusyawarah dengan adil, menghargai pendapat teman, dan siap menjaga kebersihan kelas bersama.",
+  "steps": [
+    {
+      "id": "pan-B-pancasila-03-s1",
+      "scene": "classroom",
+      "characters": ["Dimas", "Aisyah", "Ketut", "Butet", "Nabila"],
+      "story": "Pagi ini Bu Guru Sari meminta regu piket hari Rabu di Kelas 4 memilih ketua regu untuk satu bulan ke depan. Anggota regu itu adalah Dimas, Aisyah, Ketut, Butet, dan Nabila. Semua anak terlihat bersemangat mengusulkan teman yang dianggap paling cocok memimpin regu.",
+      "audio_text": "Bu Guru Sari meminta regu piket hari Rabu di Kelas 4 memilih ketua regu. Semua anggota regu bersemangat mengusulkan nama teman. Bagaimana kamu memulai musyawarah pemilihan ketua regu piket?",
+      "question": "Bagaimana cara terbaik memulai musyawarah pemilihan ketua regu piket?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Mengajak semua anggota duduk melingkar dan memberi kesempatan tiap anak mengusulkan nama beserta alasannya",
+          "outcome": "Semua anak duduk tertib. Aisyah mengusulkan Nabila yang teliti, sedangkan Dimas mengusulkan Ketut yang disiplin datang pagi.",
+          "value_note": "Memberi ruang bagi setiap anggota untuk berbicara dengan alasan jelas adalah inti musyawarah yang sehat.",
+          "sila": "Sila ke-4: Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan"
+        },
+        {
+          "id": "b",
+          "label": "Menyepakati aturan diskusi dulu agar semua berbicara bergantian tanpa memotong ucapan teman",
+          "outcome": "Suasana diskusi langsung terasa tenang dan adil. Semua anggota merasa suaranya dihormati.",
+          "value_note": "Membuat tata tertib sederhana sebelum berdiskusi melatih sikap adil dan beradab.",
+          "sila": "Sila ke-2 & ke-4: Sopan Santun dan Musyawarah"
+        },
+        {
+          "id": "c",
+          "label": "Langsung menunjuk teman akrab sendiri sebagai ketua tanpa bertanya kepada anggota lain",
+          "outcome": "Beberapa anggota regu terlihat bingung dan berbisik-bisik karena tidak diberi kesempatan berpendapat.",
+          "value_note": "Keputusan regu menyangkut semua anggota, sehingga semua teman berhak diajak berdiskusi terlebih dahulu.",
+          "sila": "Refleksi Sila ke-4: Menghargai Hak Pendapat Teman"
+        }
+      ]
+    },
+    {
+      "id": "pan-B-pancasila-03-s2",
+      "scene": "classroom",
+      "characters": ["Dimas", "Aisyah", "Ketut", "Nabila"],
+      "story": "Saat diskusi berjalan, Dimas dan Aisyah mulai berbicara dengan suara agak keras karena masing-masing yakin calon pilihannya paling baik. Ketut dan Nabila menjadi canggung, sementara Butet mengangkat tangan ingin menengahi.",
+      "audio_text": "Saat diskusi, Dimas dan Aisyah berbicara agak keras membela calon pilihannya masing-masing. Apa sikap terbaikmu untuk menengahi perbedaan pendapat ini?",
+      "question": "Bagaimana cara terbaik menengahi perbedaan pendapat dalam regu?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Mengingatkan dengan ramah agar berbicara pelan, lalu menuliskan kelebihan kedua calon di kertas",
+          "outcome": "Dimas dan Aisyah menurunkan nada bicaranya. Semua melihat bahwa baik Ketut maupun Nabila punya kelebihan masing-masing.",
+          "value_note": "Menengahi perselisihan dengan tenang dan objektif meneladani sikap bijaksana para perumus Pancasila.",
+          "sila": "Sila ke-3 & ke-4: Menjaga Persatuan dalam Musyawarah"
+        },
+        {
+          "id": "b",
+          "label": "Mengusulkan mendengar kesediaan Ketut dan Nabila dulu, lalu memilih secara mufakat atau pemungutan suara",
+          "outcome": "Ketut dan Nabila tersenyum dan berbicara dengan santun. Regu sepakat melakukan pemungutan suara secara terbuka dan adil.",
+          "value_note": "Jika mufakat langsung belum tercapai, pemungutan suara yang adil dan jujur adalah jalan keluar yang disepakati bersama.",
+          "sila": "Sila ke-4: Keputusan Adil dan Demokratis"
+        },
+        {
+          "id": "c",
+          "label": "Ikut berteriak membela salah satu teman agar diskusi cepat selesai",
+          "outcome": "Suasana kelas menjadi gaduh sehingga Bu Guru Sari harus datang menenangkan kelompok yang berdebat.",
+          "value_note": "Berbicara keras saat berbeda pendapat justru menjauhkan mufakat. Ketenangan membantu kita mendengar alasan teman.",
+          "sila": "Refleksi Sila ke-2: Berkomunikasi dengan Beradab"
+        }
+      ]
+    },
+    {
+      "id": "pan-B-pancasila-03-s3",
+      "scene": "classroom",
+      "characters": ["Dimas", "Ketut", "Nabila", "Butet"],
+      "story": "Hasil pemungutan suara menunjukkan Nabila memperoleh 3 suara dan Ketut memperoleh 2 suara. Nabila resmi menjadi ketua regu piket bulan ini. Namun, Dimas terlihat murung karena usulannya tidak terpilih.",
+      "audio_text": "Nabila terpilih menjadi ketua regu piket dengan tiga suara, sedangkan Ketut mendapat dua suara. Dimas tampak murung karena usulannya tidak menang. Apa yang kamu lakukan?",
+      "question": "Bagaimana sikap yang tepat setelah hasil musyawarah ditetapkan?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Memberi selamat kepada Nabila, mengapresiasi Ketut, dan mengajak Dimas tetap kompak membantu regu",
+          "outcome": "Ketut langsung menjabat tangan Nabila dengan sportif, dan Dimas kembali tersenyum siap bekerja sama.",
+          "value_note": "Menerima hasil musyawarah dengan lapang dada adalah karakter mulia yang menjaga persatuan kelas.",
+          "sila": "Sila ke-3 & ke-4: Lapang Dada dan Persatuan"
+        },
+        {
+          "id": "b",
+          "label": "Mengusulkan Ketut menjadi wakil ketua regu agar keduanya dapat saling membantu memimpin piket",
+          "outcome": "Semua anggota bertepuk tangan setuju! Dimas ikut senang melihat Nabila dan Ketut bekerja berpasangan dengan kompak.",
+          "value_note": "Merangkul semua teman setelah pemilihan menunjukkan kebesaran hati dan semangat kerja sama.",
+          "sila": "Sila ke-3: Kebersamaan Regu Piket"
+        },
+        {
+          "id": "c",
+          "label": "Mengejek Dimas karena pilihannya kalah suara dan menyuruhnya bekerja paling berat",
+          "outcome": "Dimas merasa sedih dan suasana regu piket menjadi tidak nyaman sebelum mulai bertugas.",
+          "value_note": "Dalam musyawarah tidak ada pihak yang kalah untuk direndahkan; semua anggota tetap satu tim yang setara.",
+          "sila": "Refleksi Sila ke-2: Saling Menghormati dalam Tim"
+        }
+      ]
+    },
+    {
+      "id": "pan-B-pancasila-03-s4",
+      "scene": "classroom",
+      "characters": ["Nabila", "Ketut", "Butet", "Aisyah", "Dimas"],
+      "story": "Setelah terpilih, Nabila mengajak seluruh anggota membagi tugas piket: menyapu lantai, menghapus papan tulis, merapikan meja guru, dan membuang sampah ke tempat luar. Butet baru sembuh dari demam sehingga belum kuat mengangkat tong sampah yang berat.",
+      "audio_text": "Nabila mengajak anggota membagi tugas piket kelas. Butet baru sembuh dari demam dan belum kuat mengangkat tong sampah berat. Bagaimana pembagian tugas yang paling adil?",
+      "question": "Bagaimana cara regu piket membagi tugas secara adil?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Memberi Butet tugas ringan seperti menghapus papan tulis dan merapikan buku, sementara teman lain menangani tong sampah",
+          "outcome": "Butet sangat berterima kasih dan bersemangat menjalankan tugasnya dengan rapi tanpa kelelahan.",
+          "value_note": "Adil tidak selalu berarti sama persis, melainkan sesuai kondisi dan kemampuan masing-masing anggota.",
+          "sila": "Sila ke-5: Keadilan Sosial dan Kepedulian"
+        },
+        {
+          "id": "b",
+          "label": "Menyusun jadwal rotasi tugas yang jelas setiap minggu agar semua anggota ikut bertanggung jawab menjaga kelas",
+          "outcome": "Semua anak sepakat pada jadwal tersebut dan mulai membersihkan kelas dengan gembira sebelum bel berbunyi.",
+          "value_note": "Pembagian tugas yang jelas dan disepakati bersama menumbuhkan tanggung jawab setiap anggota regu.",
+          "sila": "Sila ke-4 & ke-5: Tanggung Jawab dan Keadilan"
+        },
+        {
+          "id": "c",
+          "label": "Memaksa Butet tetap mengangkat tong sampah berat dengan alasan semua harus mendapat tugas yang sama persis",
+          "outcome": "Butet tampak pucat dan hampir menumpahkan tong sampah di depan pintu kelas karena masih lemas.",
+          "value_note": "Bersikap adil berarti peka terhadap keadaan teman yang baru sakit agar semua bisa berkontribusi dengan aman.",
+          "sila": "Refleksi Sila ke-2 & ke-5: Empati dan Keadilan"
+        }
+      ]
+    }
+  ]
+}

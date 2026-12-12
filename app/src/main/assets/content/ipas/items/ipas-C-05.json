@@ -1,0 +1,360 @@
+[
+  {
+    "id": "ipas-C-05-q1",
+    "skill_id": "ipas-C-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Dalam suatu ekosistem taman sekolah, yang termasuk komponen biotik adalah ...",
+    "audio_text": "Dalam suatu ekosistem taman sekolah, yang termasuk komponen biotik adalah apa?",
+    "options": [
+      "Rumput, kupu-kupu, dan cacing tanah",
+      "Batu, cahaya matahari, dan suhu udara",
+      "Tanah liat, air kolam, dan angin",
+      "Pasir, kerikil, dan kelembapan"
+    ],
+    "answer": "Rumput, kupu-kupu, dan cacing tanah",
+    "hint": "Komponen biotik berasal dari makhluk hidup.",
+    "explanation": "Komponen biotik meliputi seluruh makhluk hidup seperti tumbuhan, hewan, dan mikroorganisme, sedangkan batu, air, dan cahaya termasuk komponen abiotik.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-05-q2",
+    "skill_id": "ipas-C-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Air, tanah, udara, dan cahaya matahari di dalam ekosistem disebut komponen ...",
+    "audio_text": "Air, tanah, udara, dan cahaya matahari di dalam ekosistem disebut komponen apa?",
+    "options": [
+      "Abiotik",
+      "Biotik",
+      "Produsen",
+      "Pengurai"
+    ],
+    "answer": "Abiotik",
+    "hint": "Komponen ini berupa benda tak hidup yang mendukung kehidupan.",
+    "explanation": "Komponen abiotik adalah seluruh benda tak hidup di lingkungan, seperti air, tanah, udara, suhu, dan cahaya matahari.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-05-q3",
+    "skill_id": "ipas-C-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan satuan makhluk hidup dalam ekosistem dengan pengertiannya!",
+    "audio_text": "Pasangkan satuan makhluk hidup dalam ekosistem dengan pengertiannya.",
+    "options": [
+      "Individu=Satu makhluk hidup tunggal seperti seekor katak",
+      "Populasi=Kumpulan individu sejenis di tempat tertentu",
+      "Komunitas=Kumpulan berbagai populasi yang hidup bersama"
+    ],
+    "answer": "Individu=Satu makhluk hidup tunggal seperti seekor katak|Populasi=Kumpulan individu sejenis di tempat tertentu|Komunitas=Kumpulan berbagai populasi yang hidup bersama",
+    "hint": "Urutannya dimulai dari satu makhluk hidup hingga kumpulan berbagai jenis.",
+    "explanation": "Individu adalah makhluk tunggal, populasi adalah kelompok makhluk sejenis, dan komunitas adalah gabungan beberapa populasi di suatu habitat.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-05-q4",
+    "skill_id": "ipas-C-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Hubungan antara kupu-kupu dan bunga yang mekar termasuk simbiosis mutualisme karena ...",
+    "audio_text": "Mengapa hubungan antara kupu-kupu dan bunga termasuk simbiosis mutualisme?",
+    "options": [
+      "Keduanya saling mendapat keuntungan",
+      "Kupu-kupu dirugikan oleh nektar bunga",
+      "Bunga menjadi layu setelah dihinggapi",
+      "Hanya kupu-kupu yang diuntungkan"
+    ],
+    "answer": "Keduanya saling mendapat keuntungan",
+    "hint": "Kupu-kupu memperoleh makanan, sedangkan bunga dibantu proses penyerbukannya.",
+    "explanation": "Pada simbiosis mutualisme, kedua pihak sama-sama untung: kupu-kupu mendapat nektar dan bunga terbantu penyerbukannya.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-05-q5",
+    "skill_id": "ipas-C-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Tumbuhan tali putri yang melilit batang inang dan menyerap makanannya menunjukkan contoh simbiosis ...",
+    "audio_text": "Tumbuhan tali putri yang melilit dan menyerap makanan dari inangnya menunjukkan contoh simbiosis apa?",
+    "options": [
+      "Parasitisme",
+      "Mutualisme",
+      "Komensalisme",
+      "Predasi"
+    ],
+    "answer": "Parasitisme",
+    "hint": "Satu pihak untung karena mendapat makanan, sementara pohon inang dirugikan.",
+    "explanation": "Tali putri mengambil sari makanan dari tumbuhan inang sehingga inangnya merugi dan lama-kelamaan bisa layu. Hubungan ini disebut parasitisme.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-05-q6",
+    "skill_id": "ipas-C-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan tingkatan penyusun ekosistem berikut dari yang paling kecil hingga yang paling luas!",
+    "audio_text": "Urutkan tingkatan penyusun ekosistem dari yang paling kecil hingga yang paling luas.",
+    "options": [
+      "Ekosistem",
+      "Populasi",
+      "Individu",
+      "Komunitas"
+    ],
+    "answer": "Individu,Populasi,Komunitas,Ekosistem",
+    "hint": "Mulai dari satu makhluk hidup tunggal, lalu bertambah luas.",
+    "explanation": "Tingkatan organisasi kehidupan dalam ekologi berurutan dari individu, populasi, komunitas, hingga ekosistem.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-05-q7",
+    "skill_id": "ipas-C-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Ikan remora yang berenang di dekat ikan hiu untuk mendapat sisa makanan tanpa mengganggu hiu adalah contoh simbiosis ...",
+    "audio_text": "Ikan remora yang berenang di dekat ikan hiu untuk mendapat sisa makanan adalah contoh simbiosis apa?",
+    "options": [
+      "Komensalisme",
+      "Parasitisme",
+      "Mutualisme",
+      "Kompetisi"
+    ],
+    "answer": "Komensalisme",
+    "hint": "Ikan remora untung, sedangkan ikan hiu tidak untung dan tidak rugi.",
+    "explanation": "Simbiosis komensalisme terjadi ketika satu makhluk hidup diuntungkan dan makhluk hidup lain tidak dirugikan maupun diuntungkan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-05-q8",
+    "skill_id": "ipas-C-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Ekosistem buatan yang sengaja dibuat manusia untuk budi daya ikan dan padi sekaligus adalah ...",
+    "audio_text": "Ekosistem buatan yang dibuat manusia untuk budi daya ikan dan padi sekaligus disebut apa?",
+    "options": [
+      "Sawah mina padi",
+      "Hutan hujan tropis",
+      "Terumbu karang alami",
+      "Padang savana"
+    ],
+    "answer": "Sawah mina padi",
+    "hint": "Gabungan usaha tani padi dan pemeliharaan ikan di sawah yang tergenang air.",
+    "explanation": "Sawah merupakan ekosistem buatan, sedangkan hutan hujan, terumbu karang, dan savana terbentuk secara alami.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-05-q9",
+    "skill_id": "ipas-C-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Jika populasi ular di sawah diburu secara berlebihan hingga hampir punah, akibat yang paling mungkin terjadi adalah ...",
+    "audio_text": "Jika populasi ular di sawah diburu hingga hampir punah, akibat apa yang paling mungkin terjadi?",
+    "options": [
+      "Populasi tikus meningkat pesat dan merusak tanaman padi",
+      "Populasi padi langsung bertambah subur tanpa hama",
+      "Populasi elang meningkat drastis karena kekurangan mangsa",
+      "Semua katak di sawah berubah menjadi produsen"
+    ],
+    "answer": "Populasi tikus meningkat pesat dan merusak tanaman padi",
+    "hint": "Ular merupakan pemangsa alami tikus di sawah.",
+    "explanation": "Berkurangnya pemangsa membuat populasi tikus melonjak sehingga hasil panen padi terancam gagal.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-05-q10",
+    "skill_id": "ipas-C-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan contoh hubungan antarmakhluk hidup dengan jenis simbiosisnya!",
+    "audio_text": "Pasangkan contoh hubungan antarmakhluk hidup dengan jenis simbiosisnya.",
+    "options": [
+      "Burung jalak dan kerbau=Simbiosis mutualisme",
+      "Anggrek menempel di pohon mangga=Simbiosis komensalisme",
+      "Benalu di batang pohon jambu=Simbiosis parasitisme"
+    ],
+    "answer": "Burung jalak dan kerbau=Simbiosis mutualisme|Anggrek menempel di pohon mangga=Simbiosis komensalisme|Benalu di batang pohon jambu=Simbiosis parasitisme",
+    "hint": "Perhatikan siapa yang untung, rugi, atau tidak terpengaruh.",
+    "explanation": "Jalak memakan kutu kerbau (mutualisme), anggrek hanya menumpang tempat (komensalisme), dan benalu menyerap nutrisi inang (parasitisme).",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-05-q11",
+    "skill_id": "ipas-C-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Pada piramida makanan, kelompok makhluk hidup yang menempati bagian paling bawah dengan jumlah energi terbesar adalah ...",
+    "audio_text": "Pada piramida makanan, kelompok makhluk hidup yang menempati bagian paling bawah adalah?",
+    "options": [
+      "Produsen seperti tumbuhan hijau dan fitoplankton",
+      "Konsumen tingkat I seperti belalang dan kelinci",
+      "Konsumen tingkat II seperti katak dan kadal",
+      "Konsumen puncak seperti elang dan harimau"
+    ],
+    "answer": "Produsen seperti tumbuhan hijau dan fitoplankton",
+    "hint": "Kelompok ini mampu membuat makanannya sendiri melalui fotosintesis.",
+    "explanation": "Produsen menampung energi terbanyak dari matahari sehingga jumlah dan massanya harus paling besar di dasar piramida makanan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-05-q12",
+    "skill_id": "ipas-C-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Mengapa pohon bakau (mangrove) di tepi pantai sangat penting bagi keseimbangan ekosistem pesisir?",
+    "audio_text": "Mengapa pohon bakau di tepi pantai sangat penting bagi keseimbangan ekosistem pesisir?",
+    "options": [
+      "Menahan abrasi ombak dan menjadi tempat berlindung anak ikan",
+      "Mengubah air laut menjadi air tawar yang siap diminum",
+      "Menghilangkan seluruh makhluk hidup di dasar laut",
+      "Menyerap semua cahaya matahari agar pantai menjadi gelap"
+    ],
+    "answer": "Menahan abrasi ombak dan menjadi tempat berlindung anak ikan",
+    "hint": "Akar bakau yang kuat mencengkeram lumpur pantai.",
+    "explanation": "Hutan bakau meredam hempasan gelombang, mencegah pengikisan pantai, sekaligus menjadi habitat penting bagi kepiting, udang, dan ikan kecil.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-05-q13",
+    "skill_id": "ipas-C-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan proses terjadinya kerusakan ekosistem sungai akibat limbah pabrik hingga ikan mati!",
+    "audio_text": "Urutkan proses terjadinya kerusakan ekosistem sungai akibat limbah pabrik.",
+    "options": [
+      "Oksigen terlarut di air berkurang drastis",
+      "Limbah cair tanpa diolah dibuang ke sungai",
+      "Banyak ikan dan hewan air mati lemas",
+      "Air sungai menjadi keruh dan berbau"
+    ],
+    "answer": "Limbah cair tanpa diolah dibuang ke sungai,Air sungai menjadi keruh dan berbau,Oksigen terlarut di air berkurang drastis,Banyak ikan dan hewan air mati lemas",
+    "hint": "Awali dari sumber pencemaran hingga akibat akhirnya bagi ikan.",
+    "explanation": "Limbah yang dibuang langsung mencemari air, menurunkan kadar oksigen terlarut, lalu menyebabkan kematian organisme air.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-05-q14",
+    "skill_id": "ipas-C-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Tindakan siswa di sekolah yang membantu menjaga keseimbangan ekosistem lingkungan sekitar adalah ...",
+    "audio_text": "Tindakan siswa di sekolah yang membantu menjaga keseimbangan ekosistem adalah?",
+    "options": [
+      "Menanam pohon di taman sekolah dan memilah sampah organik untuk kompos",
+      "Membuang plastik bekas jajan ke selokan sekolah",
+      "Memetik bunga di taman setiap jam istirahat",
+      "Menyiram tanaman dengan air bekas sabun cuci"
+    ],
+    "answer": "Menanam pohon di taman sekolah dan memilah sampah organik untuk kompos",
+    "hint": "Pilih kebiasaan yang menyuburkan tanah dan menambah tumbuhan hijau.",
+    "explanation": "Menanam pohon menjaga pasokan oksigen dan tempat hidup serangga, sedangkan kompos menyuburkan tanah secara alami.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-05-q15",
+    "skill_id": "ipas-C-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Kaktus memiliki daun berbentuk duri dan batang tebal berair. Bentuk adaptasi ini menunjukkan hubungan erat komponen biotik dengan komponen abiotik berupa ...",
+    "audio_text": "Bentuk tubuh kaktus dengan daun duri dan batang berair menunjukkan adaptasi terhadap komponen abiotik apa?",
+    "options": [
+      "Suhu panas dan curah hujan yang sangat rendah",
+      "Tiupan angin laut yang kencang sepanjang hari",
+      "Air sungai yang selalu menggenangi tanah",
+      "Kurangnya cahaya matahari di dasar hutan"
+    ],
+    "answer": "Suhu panas dan curah hujan yang sangat rendah",
+    "hint": "Kaktus hidup di daerah kering seperti gurun.",
+    "explanation": "Daun berbentuk duri mengurangi penguapan dan batang tebal berfungsi menyimpan air agar kaktus bertahan di lingkungan kering.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-05-q16",
+    "skill_id": "ipas-C-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Penggunaan pestisida kimia secara berlebihan di kebun sayur dapat mengganggu keseimbangan ekosistem karena ...",
+    "audio_text": "Mengapa penggunaan pestisida kimia secara berlebihan dapat mengganggu keseimbangan ekosistem?",
+    "options": [
+      "Ikut membunuh serangga penyerbuk seperti lebah dan mencemari tanah",
+      "Membuat tanah langsung berubah menjadi pasir putih",
+      "Mengubah semua ulat menjadi burung pemakan biji",
+      "Menghilangkan kandungan air di awan"
+    ],
+    "answer": "Ikut membunuh serangga penyerbuk seperti lebah dan mencemari tanah",
+    "hint": "Racun kimia tidak hanya mengenai hama, tetapi juga hewan yang bermanfaat.",
+    "explanation": "Pestisida berlebihan mematikan lebah penyerbuk serta cacing penyubur tanah, bahkan residunya bisa terbawa air ke sungai.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-05-q17",
+    "skill_id": "ipas-C-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan peran komponen ekosistem berikut dengan dampak jika komponen tersebut hilang!",
+    "audio_text": "Pasangkan peran komponen ekosistem dengan dampak jika komponen tersebut hilang.",
+    "options": [
+      "Pengurai di tanah=Sisa daun dan bangkai menumpuk tidak terurai",
+      "Lebah penyerbuk=Banyak tanaman buah gagal menghasilkan biji",
+      "Cahaya matahari=Tumbuhan tidak dapat melakukan fotosintesis",
+      "Harimau di hutan=Populasi rusa dan babi hutan melonjak tak terkendali"
+    ],
+    "answer": "Pengurai di tanah=Sisa daun dan bangkai menumpuk tidak terurai|Lebah penyerbuk=Banyak tanaman buah gagal menghasilkan biji|Cahaya matahari=Tumbuhan tidak dapat melakukan fotosintesis|Harimau di hutan=Populasi rusa dan babi hutan melonjak tak terkendali",
+    "hint": "Hubungkan tugas utama setiap komponen dengan akibat ketiadaannya.",
+    "explanation": "Setiap komponen biotik dan abiotik memiliki peran khusus; hilangnya satu komponen akan memicu gangguan berantai dalam ekosistem.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-C-05-q18",
+    "skill_id": "ipas-C-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Di sebuah kolam, pupuk tanaman dari ladang terbawa hujan masuk ke air sehingga ganggang tumbuh menutupi seluruh permukaan kolam. Mengapa ikan di kolam tersebut banyak yang mati?",
+    "audio_text": "Mengapa ikan di kolam banyak yang mati ketika ganggang tumbuh menutupi seluruh permukaan air?",
+    "options": [
+      "Cahaya matahari terhalang masuk ke dasar dan oksigen di air menipis saat ganggang mati membusuk",
+      "Ikan tidak menyukai warna hijau daun tanaman di tepi ladang",
+      "Pupuk langsung membekukan air kolam menjadi padat",
+      "Semua ikan melompat keluar karena air menjadi terlalu jernih"
+    ],
+    "answer": "Cahaya matahari terhalang masuk ke dasar dan oksigen di air menipis saat ganggang mati membusuk",
+    "hint": "Bakteri pengurai membutuhkan banyak oksigen terlarut ketika menguraikan ganggang yang mati.",
+    "explanation": "Ledakan ganggang (eutrofikasi) menutup cahaya ke tumbuhan dasar dan saat ganggang mati, pembusukannya menghabiskan oksigen di air.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-C-05-q19",
+    "skill_id": "ipas-C-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan dampak berantai akibat penebangan hutan di lereng gunung hingga terjadi banjir bandang!",
+    "audio_text": "Urutkan dampak berantai akibat penebangan hutan di lereng gunung hingga terjadi banjir bandang.",
+    "options": [
+      "Air hujan mengalir deras di permukaan membawa lumpur",
+      "Akar pohon penahan air dan tanah berkurang drastis",
+      "Penebangan liar terjadi di hutan lereng gunung",
+      "Air sungai meluap menimbulkan banjir bandang di hilir"
+    ],
+    "answer": "Penebangan liar terjadi di hutan lereng gunung,Akar pohon penahan air dan tanah berkurang drastis,Air hujan mengalir deras di permukaan membawa lumpur,Air sungai meluap menimbulkan banjir bandang di hilir",
+    "hint": "Ikuti urutan sebab dan akibat dari hulu gunung menuju daerah hilir.",
+    "explanation": "Tanpa akar pohon di lereng gunung, air hujan tidak terserap tanah sehingga mengalir cepat membawa lumpur dan memicu banjir bandang.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-C-05-q20",
+    "skill_id": "ipas-C-05-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Dalam jaring-jaring makanan di kebun, belalang dimakan oleh katak dan burung kutilang. Apabila burung kutilang berkurang karena perburuan, manakah cara alami yang tepat agar populasi belalang tetap terkendali?",
+    "audio_text": "Jika burung kutilang berkurang, manakah cara alami yang tepat agar populasi belalang tetap terkendali?",
+    "options": [
+      "Melindungi habitat katak dan menghentikan perburuan burung kutilang",
+      "Menebang semua pohon di kebun agar belalang tidak bertelur",
+      "Membakar semak-semak setiap pekan agar kebun bersih",
+      "Menangkap seluruh katak agar belalang tidak terganggu"
+    ],
+    "answer": "Melindungi habitat katak dan menghentikan perburuan burung kutilang",
+    "hint": "Jaga pemangsa alami belalang agar rantai makanan pulih kembali.",
+    "explanation": "Menjaga kelestarian katak sebagai pemangsa lain dan menghentikan perburuan burung akan memulihkan keseimbangan jaring-jaring makanan.",
+    "difficulty": 3
+  }
+]

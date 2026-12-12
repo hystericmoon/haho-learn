@@ -1,0 +1,336 @@
+[
+  {
+    "id": "ipas-A-08-q1",
+    "skill_id": "ipas-A-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Tiga wujud benda yang kita pelajari di sekitar kita adalah padat, cair, dan ...",
+    "audio_text": "Tiga wujud benda yang kita pelajari di sekitar kita adalah padat, cair, dan apa? Pilih: Gas, Asap kayu, Cahaya lampu, atau Bayangan.",
+    "options": ["Gas", "Asap kayu", "Cahaya lampu", "Bayangan"],
+    "answer": "Gas",
+    "hint": "Contohnya udara di dalam balon tiup.",
+    "explanation": "Benda di sekitar kita dikelompokkan menjadi tiga wujud: padat, cair, dan gas.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-08-q2",
+    "skill_id": "ipas-A-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Contoh benda berwujud padat yang ada di dalam tas sekolah adalah ...",
+    "audio_text": "Contoh benda berwujud padat yang ada di dalam tas sekolah adalah apa? Pilih: Buku tulis dan pensil kayu, Air mineral di gelas terbuka, Udara di dalam ban sepeda, atau Uap air panas.",
+    "options": [
+      "Buku tulis dan pensil kayu",
+      "Air mineral di gelas terbuka",
+      "Udara di dalam ban sepeda",
+      "Uap air panas"
+    ],
+    "answer": "Buku tulis dan pensil kayu",
+    "hint": "Benda padat memiliki bentuk yang tetap dan tidak mengalir.",
+    "explanation": "Buku tulis dan pensil kayu adalah benda padat karena bentuknya tetap saat dipindahkan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-08-q3",
+    "skill_id": "ipas-A-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Manakah kelompok benda berikut yang semuanya berwujud cair?",
+    "audio_text": "Manakah kelompok benda berikut yang semuanya berwujud cair? Pilih: Air putih minyak goreng dan madu, Batu kerikil sendok dan piring, Balon udara angin dan asap, atau Penghapus karet penggaris dan kapur.",
+    "options": [
+      "Air putih minyak goreng dan madu",
+      "Batu kerikil sendok dan piring",
+      "Balon udara angin dan asap",
+      "Penghapus karet penggaris dan kapur"
+    ],
+    "answer": "Air putih minyak goreng dan madu",
+    "hint": "Benda-benda ini dapat dituangkan dan mengalir.",
+    "explanation": "Air putih, minyak goreng, dan madu adalah benda cair yang mengalir dan mengikuti bentuk wadahnya.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-08-q4",
+    "skill_id": "ipas-A-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Saat kita meniup balon hingga menggelembung besar, benda yang mengisi bagian dalam balon adalah ...",
+    "audio_text": "Saat kita meniup balon hingga menggelembung besar, benda yang mengisi bagian dalam balon adalah apa? Pilih: Udara berwujud gas, Tanah berwujud padat, Sirup berwujud cair, atau Es batu dingin.",
+    "options": [
+      "Udara berwujud gas",
+      "Tanah berwujud padat",
+      "Sirup berwujud cair",
+      "Es batu dingin"
+    ],
+    "answer": "Udara berwujud gas",
+    "hint": "Benda ini keluar dari mulut saat kita mengembuskan napas.",
+    "explanation": "Udara yang ditiupkan ke balon berwujud gas dan mengisi seluruh ruang di dalam balon.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-08-q5",
+    "skill_id": "ipas-A-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Jika sebuah penghapus dipindahkan dari kotak pensil ke atas piring, bentuk penghapus itu akan ...",
+    "audio_text": "Jika sebuah penghapus dipindahkan dari kotak pensil ke atas piring, bentuk penghapus itu akan bagaimana? Pilih: Tetap sama seperti semula, Berubah menjadi bulat seperti piring, Mengalir memenuhi piring, atau Menghilang ke udara.",
+    "options": [
+      "Tetap sama seperti semula",
+      "Berubah menjadi bulat seperti piring",
+      "Mengalir memenuhi piring",
+      "Menghilang ke udara"
+    ],
+    "answer": "Tetap sama seperti semula",
+    "hint": "Penghapus adalah benda padat yang bentuknya tidak berubah oleh wadah.",
+    "explanation": "Benda padat mempertahankan bentuk dan ukurannya meskipun dipindahkan ke tempat lain.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-08-q6",
+    "skill_id": "ipas-A-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Air yang dituang dari botol ke dalam mangkuk bentuknya akan ...",
+    "audio_text": "Air yang dituang dari botol ke dalam mangkuk bentuknya akan bagaimana? Pilih: Mengikuti bentuk mangkuk, Tetap panjang seperti botol, Berubah menjadi keras seperti batu, atau Terbang ke langit.",
+    "options": [
+      "Mengikuti bentuk mangkuk",
+      "Tetap panjang seperti botol",
+      "Berubah menjadi keras seperti batu",
+      "Terbang ke langit"
+    ],
+    "answer": "Mengikuti bentuk mangkuk",
+    "hint": "Benda cair selalu menyesuaikan bentuk tempat yang menampungnya.",
+    "explanation": "Salah satu sifat benda cair adalah bentuknya berubah mengikuti bentuk wadahnya.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-08-q7",
+    "skill_id": "ipas-A-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Es batu yang dibiarkan di dalam gelas di bawah sinar matahari lama-kelamaan akan berubah menjadi air. Peristiwa itu disebut ...",
+    "audio_text": "Es batu yang dibiarkan di dalam gelas di bawah sinar matahari lama-kelamaan akan berubah menjadi air. Peristiwa itu disebut apa? Pilih: Mencair, Membeku, Menyublim, atau Mengkristal.",
+    "options": ["Mencair", "Membeku", "Menyublim", "Mengkristal"],
+    "answer": "Mencair",
+    "hint": "Perubahan dari benda padat menjadi benda cair karena panas.",
+    "explanation": "Mencair adalah perubahan wujud benda padat menjadi cair akibat terkena panas.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-08-q8",
+    "skill_id": "ipas-A-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Air matang yang dimasukkan ke bagian pembeku lemari es beberapa jam akan berubah menjadi es batu. Peristiwa ini disebut ...",
+    "audio_text": "Air matang yang dimasukkan ke bagian pembeku lemari es beberapa jam akan berubah menjadi es batu. Peristiwa ini disebut apa? Pilih: Membeku, Mencair, Menguap, atau Mengalir.",
+    "options": ["Membeku", "Mencair", "Menguap", "Mengalir"],
+    "answer": "Membeku",
+    "hint": "Perubahan dari benda cair menjadi benda padat karena didinginkan.",
+    "explanation": "Membeku adalah perubahan wujud benda cair menjadi benda padat akibat suhu dingin.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-08-q9",
+    "skill_id": "ipas-A-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Bagaimana arah aliran air sungai atau air yang tumpah dari gelas di meja?",
+    "audio_text": "Bagaimana arah aliran air sungai atau air yang tumpah dari gelas di meja? Pilih: Mengalir dari tempat tinggi ke tempat rendah, Mengalir dari tempat rendah naik ke atas, Selalu diam seperti balok kayu, atau Hanya bergerak ke arah utara.",
+    "options": [
+      "Mengalir dari tempat tinggi ke tempat rendah",
+      "Mengalir dari tempat rendah naik ke atas",
+      "Selalu diam seperti balok kayu",
+      "Hanya bergerak ke arah utara"
+    ],
+    "answer": "Mengalir dari tempat tinggi ke tempat rendah",
+    "hint": "Lihatlah air hujan yang jatuh ke genteng lalu turun ke selokan.",
+    "explanation": "Benda cair selalu mengalir dari tempat yang lebih tinggi menuju tempat yang lebih rendah.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-08-q10",
+    "skill_id": "ipas-A-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Baju basah yang dijemur di halaman saat cuaca terik menjadi kering karena air di baju berubah menjadi uap air. Proses ini disebut ...",
+    "audio_text": "Baju basah yang dijemur di halaman saat cuaca terik menjadi kering karena air di baju berubah menjadi uap air. Proses ini disebut apa? Pilih: Menguap, Membeku, Mencair, atau Mengendap.",
+    "options": ["Menguap", "Membeku", "Mencair", "Mengendap"],
+    "answer": "Menguap",
+    "hint": "Air cair menerima panas matahari lalu berubah menjadi gas di udara.",
+    "explanation": "Menguap adalah perubahan wujud benda cair menjadi gas atau uap air karena panas.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-08-q11",
+    "skill_id": "ipas-A-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Mengapa di bagian luar gelas yang berisi air dingin sering muncul titik-titik air halus?",
+    "audio_text": "Mengapa di bagian luar gelas yang berisi air dingin sering muncul titik-titik air halus? Pilih: Uap air di udara mengembun saat menyentuh dinding gelas dingin, Air dari dalam gelas menembus kaca yang utuh, Gelas tersebut sedang mencair perlahan, atau Garam dapur berubah menjadi tetesan air.",
+    "options": [
+      "Uap air di udara mengembun saat menyentuh dinding gelas dingin",
+      "Air dari dalam gelas menembus kaca yang utuh",
+      "Gelas tersebut sedang mencair perlahan",
+      "Garam dapur berubah menjadi tetesan air"
+    ],
+    "answer": "Uap air di udara mengembun saat menyentuh dinding gelas dingin",
+    "hint": "Peristiwa perubahan gas di udara menjadi titik air disebut mengembun.",
+    "explanation": "Uap air di udara sekitar gelas mendingin saat menyentuh permukaan gelas dan mengembun menjadi titik air.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-08-q12",
+    "skill_id": "ipas-A-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Cokelat batangan yang dipegang terlalu lama di tangan hangat atau dipanaskan akan berubah wujud menjadi lunak dan cair karena ...",
+    "audio_text": "Cokelat batangan yang dipegang terlalu lama di tangan hangat atau dipanaskan akan berubah wujud menjadi lunak dan cair karena apa? Pilih: Menerima panas sehingga mengalami proses mencair, Menyerap udara dingin dari ruangan, Terkena tiupan angin kencang, atau Mengalami proses pembekuan.",
+    "options": [
+      "Menerima panas sehingga mengalami proses mencair",
+      "Menyerap udara dingin dari ruangan",
+      "Terkena tiupan angin kencang",
+      "Mengalami proses pembekuan"
+    ],
+    "answer": "Menerima panas sehingga mengalami proses mencair",
+    "hint": "Panas dapat mengubah wujud beberapa benda padat seperti mentega dan cokelat.",
+    "explanation": "Panas dari tangan atau kompor mengubah cokelat padat menjadi cair melalui peristiwa mencair.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-08-q13",
+    "skill_id": "ipas-A-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "match",
+    "prompt": "Pasangkan benda dengan wujudnya masing-masing!",
+    "audio_text": "Pasangkan benda dengan wujudnya masing-masing: Kursi kayu, Kecap manis, dan Udara dalam ban.",
+    "options": [
+      "Kursi kayu=Benda padat",
+      "Kecap manis=Benda cair",
+      "Udara dalam ban=Benda gas"
+    ],
+    "answer": "Kursi kayu=Benda padat|Kecap manis=Benda cair|Udara dalam ban=Benda gas",
+    "hint": "Bedakan benda keras tetap, benda yang mengalir, dan benda pengisi ruang tak terlihat.",
+    "explanation": "Kursi berwujud padat, kecap berwujud cair, dan udara dalam ban berwujud gas.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-08-q14",
+    "skill_id": "ipas-A-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "match",
+    "prompt": "Pasangkan perubahan wujud benda dengan contohnya!",
+    "audio_text": "Pasangkan perubahan wujud benda dengan contohnya: Mencair, Membeku, dan Menguap.",
+    "options": [
+      "Mencair=Mentega di wajan panas menjadi cair",
+      "Membeku=Air sirup menjadi es lilin keras",
+      "Menguap=Air di panci mendidih menjadi uap"
+    ],
+    "answer": "Mencair=Mentega di wajan panas menjadi cair|Membeku=Air sirup menjadi es lilin keras|Menguap=Air di panci mendidih menjadi uap",
+    "hint": "Cocokkan perubahan padat ke cair, cair ke padat, dan cair ke gas.",
+    "explanation": "Mentega meleleh adalah mencair, es lilin mengeras adalah membeku, dan air mendidih menghasilkan uap adalah menguap.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-08-q15",
+    "skill_id": "ipas-A-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "order",
+    "prompt": "Urutkan proses membuat es batu di rumah!",
+    "audio_text": "Urutkan proses membuat es batu di rumah: Air dingin membeku menjadi es padat, Tuang air bersih ke cetakan es, Masukkan cetakan ke ruang pembeku.",
+    "options": [
+      "Air dingin membeku menjadi es padat",
+      "Tuang air bersih ke cetakan es",
+      "Masukkan cetakan ke ruang pembeku"
+    ],
+    "answer": "Tuang air bersih ke cetakan es,Masukkan cetakan ke ruang pembeku,Air dingin membeku menjadi es padat",
+    "hint": "Isi cetakannya dulu, lalu dinginkan di lemari es hingga membeku.",
+    "explanation": "Air cair dalam cetakan didinginkan di ruang pembeku hingga berubah menjadi es padat.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-08-q16",
+    "skill_id": "ipas-A-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "order",
+    "prompt": "Urutkan peristiwa mencair dan menguapnya es batu saat dipanaskan di panci!",
+    "audio_text": "Urutkan peristiwa mencair dan menguapnya es batu saat dipanaskan di panci: Es mencair menjadi air dingin, Air menjadi panas lalu menguap, Es batu padat ditaruh di panci.",
+    "options": [
+      "Es mencair menjadi air dingin",
+      "Air menjadi panas lalu menguap",
+      "Es batu padat ditaruh di panci"
+    ],
+    "answer": "Es batu padat ditaruh di panci,Es mencair menjadi air dingin,Air menjadi panas lalu menguap",
+    "hint": "Mulai dari wujud padat, berubah menjadi cair, lalu berubah menjadi uap gas.",
+    "explanation": "Pemanasan mengubah wujud es dari padat menjadi cair lalu menguap menjadi gas.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-08-q17",
+    "skill_id": "ipas-A-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Siti memindahkan 200 ml air dari botol tinggi ke baskom lebar. Pernyataan yang paling tepat tentang air itu adalah ...",
+    "audio_text": "Siti memindahkan 200 mililiter air dari botol tinggi ke baskom lebar. Pernyataan yang paling tepat tentang air itu adalah apa? Pilih: Bentuk air berubah seperti baskom tetapi isinya tetap 200 ml, Bentuk dan isi air berubah menjadi 400 ml, Air berubah menjadi benda padat keras, atau Air tidak mengikuti bentuk baskom.",
+    "options": [
+      "Bentuk air berubah seperti baskom tetapi isinya tetap 200 ml",
+      "Bentuk dan isi air berubah menjadi 400 ml",
+      "Air berubah menjadi benda padat keras",
+      "Air tidak mengikuti bentuk baskom"
+    ],
+    "answer": "Bentuk air berubah seperti baskom tetapi isinya tetap 200 ml",
+    "hint": "Wadah hanya mengubah bentuk cairan, tidak menambah jumlah airnya.",
+    "explanation": "Benda cair berubah bentuk mengikuti wadahnya, sedangkan volume atau isinya tetap sama.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-A-08-q18",
+    "skill_id": "ipas-A-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Pada pagi hari yang sejuk, sering terlihat titik-titik air di ujung daun rumput padahal semalam tidak turun hujan. Hal ini terjadi karena ...",
+    "audio_text": "Pada pagi hari yang sejuk, sering terlihat titik-titik air di ujung daun rumput padahal semalam tidak turun hujan. Hal ini terjadi karena apa? Pilih: Uap air di udara mengembun karena suhu malam yang dingin, Rumput memancarkan air dari batangnya seperti keran, Tanah di halaman mencair pada malam hari, atau Awan jatuh menempel di rumput.",
+    "options": [
+      "Uap air di udara mengembun karena suhu malam yang dingin",
+      "Rumput memancarkan air dari batangnya seperti keran",
+      "Tanah di halaman mencair pada malam hari",
+      "Awan jatuh menempel di rumput"
+    ],
+    "answer": "Uap air di udara mengembun karena suhu malam yang dingin",
+    "hint": "Ini adalah proses mengembun yang sama seperti pada gelas air es.",
+    "explanation": "Udara malam yang dingin membuat uap air mengembun menjadi titik-titik embun di permukaan daun.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-A-08-q19",
+    "skill_id": "ipas-A-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "match",
+    "prompt": "Pasangkan sifat benda dengan bukti pengamatannya di rumah!",
+    "audio_text": "Pasangkan sifat benda dengan bukti pengamatannya di rumah: Benda padat bentuknya tetap, Benda cair permukaannya datar, dan Benda gas mengisi seluruh ruang.",
+    "options": [
+      "Benda padat bentuknya tetap=Sendok tetap sama walau ditaruh di gelas atau piring",
+      "Benda cair permukaannya datar=Air dalam botol miring tetap memiliki permukaan mendatar",
+      "Benda gas mengisi seluruh ruang=Aroma masakan dapur menyebar ke seluruh ruang tamu"
+    ],
+    "answer": "Benda padat bentuknya tetap=Sendok tetap sama walau ditaruh di gelas atau piring|Benda cair permukaannya datar=Air dalam botol miring tetap memiliki permukaan mendatar|Benda gas mengisi seluruh ruang=Aroma masakan dapur menyebar ke seluruh ruang tamu",
+    "hint": "Hubungkan tiap sifat benda dengan contoh kejadian nyatanya.",
+    "explanation": "Pengamatan sederhana di rumah membuktikan sifat khusus benda padat, cair, dan gas.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-A-08-q20",
+    "skill_id": "ipas-A-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "order",
+    "prompt": "Urutkan perubahan air hujan yang menggenang di halaman hingga mengering lalu menjadi embun pagi!",
+    "audio_text": "Urutkan perubahan air hujan yang menggenang di halaman hingga mengering lalu menjadi embun pagi: Uap air mengembun di daun saat subuh, Genangan air terkena panas matahari, Air menguap menjadi gas di udara.",
+    "options": [
+      "Uap air mengembun di daun saat subuh",
+      "Genangan air terkena panas matahari",
+      "Air menguap menjadi gas di udara"
+    ],
+    "answer": "Genangan air terkena panas matahari,Air menguap menjadi gas di udara,Uap air mengembun di daun saat subuh",
+    "hint": "Panas matahari membuat air menguap lebih dulu sebelum mengembun saat udara dingin.",
+    "explanation": "Genangan air menguap saat terkena panas matahari lalu uap air di udara mengembun ketika suhu dingin di waktu subuh.",
+    "difficulty": 3
+  }
+]

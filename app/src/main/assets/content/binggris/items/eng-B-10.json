@@ -1,0 +1,358 @@
+[
+  {
+    "id": "eng-B-10-q1",
+    "skill_id": "eng-B-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "\"It is half past seven.\" Jam yang ditunjukkan kalimat tersebut adalah ...",
+    "audio_text": "It is half past seven.",
+    "options": [
+      "07.00",
+      "07.15",
+      "07.30",
+      "07.45"
+    ],
+    "answer": "07.30",
+    "hint": "'Half past' berarti lewat 30 menit (setengah jam).",
+    "explanation": "'Half past seven' berarti pukul 07.30 (tujuh lewat tiga puluh menit).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-10-q2",
+    "skill_id": "eng-B-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "\"It is a quarter past nine.\" Jam yang dimaksud adalah ...",
+    "audio_text": "It is a quarter past nine.",
+    "options": [
+      "08.45",
+      "09.15",
+      "09.30",
+      "09.45"
+    ],
+    "answer": "09.15",
+    "hint": "'A quarter' berarti seperempat jam (15 menit), dan 'past' berarti lewat.",
+    "explanation": "'A quarter past nine' berarti pukul 09.15 (sembilan lewat lima belas menit).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-10-q3",
+    "skill_id": "eng-B-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "match",
+    "prompt": "Pasangkan ungkapan waktu berikut dengan angka jamnya!",
+    "audio_text": "Match the times: Half past six, A quarter past eight, Ten o'clock.",
+    "options": [
+      "Half past six=06.30",
+      "A quarter past eight=08.15",
+      "Ten o'clock=10.00"
+    ],
+    "answer": "Half past six=06.30|A quarter past eight=08.15|Ten o'clock=10.00",
+    "hint": "Half past = lewat 30 menit, quarter past = lewat 15 menit, o'clock = tepat.",
+    "explanation": "Half past six = 06.30, a quarter past eight = 08.15, dan ten o'clock = 10.00.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-10-q4",
+    "skill_id": "eng-B-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Jika jam menunjukkan pukul 06.15, kalimat bahasa Inggris yang benar adalah ...",
+    "audio_text": "It is a quarter past six.",
+    "options": [
+      "It is a quarter to six",
+      "It is a quarter past six",
+      "It is half past six",
+      "It is six o'clock"
+    ],
+    "answer": "It is a quarter past six",
+    "hint": "Lewat 15 menit dari pukul enam memakai kata 'past'.",
+    "explanation": "Pukul 06.15 berarti lewat 15 menit dari jam 6, jadi disebut 'It is a quarter past six'.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-10-q5",
+    "skill_id": "eng-B-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "\"It is a quarter to ten.\" Waktu yang ditunjukkan oleh kalimat ini adalah ...",
+    "audio_text": "It is a quarter to ten.",
+    "options": [
+      "10.15",
+      "10.30",
+      "09.45",
+      "09.15"
+    ],
+    "answer": "09.45",
+    "hint": "'To' berarti kurang menuju jam berikutnya (15 menit sebelum pukul 10.00).",
+    "explanation": "'A quarter to ten' berarti kurang 15 menit menuju jam 10, yaitu pukul 09.45.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-10-q6",
+    "skill_id": "eng-B-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "order",
+    "prompt": "Susunlah kata-kata berikut menjadi kalimat penunjuk waktu yang benar!",
+    "audio_text": "Arrange the words: It is half past four.",
+    "options": [
+      "four",
+      "half past",
+      "is",
+      "It"
+    ],
+    "answer": "It,is,half past,four",
+    "hint": "Mulai dari 'It is', lalu 'half past', kemudian angkanya.",
+    "explanation": "Kalimat yang benar adalah 'It is half past four' (Sekarang pukul 04.30).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-10-q7",
+    "skill_id": "eng-B-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Untuk menanyakan jam saat ini kepada teman, pertanyaan yang benar adalah ...",
+    "audio_text": "What time is it?",
+    "options": [
+      "What day is it?",
+      "What color is it?",
+      "What time is it?",
+      "What food is it?"
+    ],
+    "answer": "What time is it?",
+    "hint": "'Time' berarti waktu atau jam.",
+    "explanation": "'What time is it?' adalah pertanyaan standar untuk menanyakan pukul berapa sekarang.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-10-q8",
+    "skill_id": "eng-B-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Bel sekolah berbunyi pukul 07.15 pagi. Dalam bahasa Inggris, 07.15 disebut ...",
+    "audio_text": "The school bell rings at a quarter past seven.",
+    "options": [
+      "a quarter past seven",
+      "a quarter to seven",
+      "half past seven",
+      "seven o'clock"
+    ],
+    "answer": "a quarter past seven",
+    "hint": "Pukul 07.15 adalah jam 7 lewat seperempat (15 menit).",
+    "explanation": "Pukul 07.15 disebut 'a quarter past seven'.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-10-q9",
+    "skill_id": "eng-B-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Baca kalimat: \"Siti eats dinner at a quarter to seven in the evening.\" Siti makan malam pada pukul ...",
+    "audio_text": "Siti eats dinner at a quarter to seven in the evening.",
+    "options": [
+      "06.45",
+      "07.15",
+      "07.30",
+      "07.45"
+    ],
+    "answer": "06.45",
+    "hint": "Lima belas menit sebelum pukul 07.00 adalah pukul 06.45.",
+    "explanation": "'A quarter to seven' berarti pukul 7 kurang 15 menit, yaitu pukul 06.45 malam.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-10-q10",
+    "skill_id": "eng-B-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "match",
+    "prompt": "Pasangkan jam berikut dengan ungkapan bahasa Inggrisnya!",
+    "audio_text": "Match the clocks: 03.45, 11.30, 05.15.",
+    "options": [
+      "03.45=A quarter to four",
+      "11.30=Half past eleven",
+      "05.15=A quarter past five"
+    ],
+    "answer": "03.45=A quarter to four|11.30=Half past eleven|05.15=A quarter past five",
+    "hint": "Pukul 03.45 berarti 15 menit menuju jam 4 ('to four').",
+    "explanation": "03.45 = a quarter to four, 11.30 = half past eleven, dan 05.15 = a quarter past five.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-10-q11",
+    "skill_id": "eng-B-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "\"What time does Budi go to bed?\" — \"He goes to bed ... half past nine.\" Kata depan yang tepat sebelum jam adalah ...",
+    "audio_text": "What time does Budi go to bed? He goes to bed at half past nine.",
+    "options": [
+      "in",
+      "on",
+      "at",
+      "under"
+    ],
+    "answer": "at",
+    "hint": "Untuk menunjukkan jam tertentu, selalu gunakan preposisi pendek dua huruf.",
+    "explanation": "Sebelum penyebutan jam (pukul), bahasa Inggris menggunakan kata depan 'at'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-10-q12",
+    "skill_id": "eng-B-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Baca jadwal Raka: \"06.00: Wake up | 06.30: Have breakfast | 06.45: Go to school\". Pada pukul berapakah Raka berangkat ke sekolah?",
+    "audio_text": "Raka goes to school at a quarter to seven.",
+    "options": [
+      "half past six",
+      "a quarter past six",
+      "a quarter to seven",
+      "seven o'clock"
+    ],
+    "answer": "a quarter to seven",
+    "hint": "Raka berangkat pukul 06.45, yaitu 15 menit sebelum jam 7.",
+    "explanation": "Pukul 06.45 dalam bahasa Inggris adalah 'a quarter to seven'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-10-q13",
+    "skill_id": "eng-B-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "order",
+    "prompt": "Susunlah kata-kata berikut menjadi kalimat jadwal yang benar!",
+    "audio_text": "Arrange the words: Class starts at half past seven.",
+    "options": [
+      "half past seven",
+      "at",
+      "Class",
+      "starts"
+    ],
+    "answer": "Class,starts,at,half past seven",
+    "hint": "Mulai dari 'Class starts', diikuti preposisi 'at', lalu waktunya.",
+    "explanation": "Kalimat yang tepat adalah 'Class starts at half past seven' (Pelajaran dimulai pukul 07.30).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-10-q14",
+    "skill_id": "eng-B-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Baca teks: \"Break time starts at a quarter past nine and ends at half past nine.\" Berapa menit lama waktu istirahatnya?",
+    "audio_text": "Break time starts at a quarter past nine and ends at half past nine.",
+    "options": [
+      "10 menit",
+      "15 menit",
+      "30 menit",
+      "45 menit"
+    ],
+    "answer": "15 menit",
+    "hint": "Hitung selisih antara pukul 09.15 dan pukul 09.30.",
+    "explanation": "Dari pukul 09.15 (a quarter past nine) ke pukul 09.30 (half past nine) lamanya adalah 15 menit.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-10-q15",
+    "skill_id": "eng-B-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "\"It is fifteen minutes before twelve.\" Ungkapan jam lain yang sama artinya dengan kalimat tersebut adalah ...",
+    "audio_text": "It is fifteen minutes before twelve, or a quarter to twelve.",
+    "options": [
+      "a quarter past twelve",
+      "half past eleven",
+      "a quarter to twelve",
+      "twelve o'clock"
+    ],
+    "answer": "a quarter to twelve",
+    "hint": "Lima belas menit sebelum pukul 12.00 berarti pukul 11.45.",
+    "explanation": "Lima belas menit sebelum jam 12 sama dengan 'a quarter to twelve' (pukul 11.45).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-10-q16",
+    "skill_id": "eng-B-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Baca kalimat: \"Ayu plays badminton from four o'clock to half past five.\" Kapan Ayu selesai bermain bulu tangkis?",
+    "audio_text": "Ayu plays badminton from four o'clock to half past five.",
+    "options": [
+      "04.00",
+      "04.30",
+      "05.15",
+      "05.30"
+    ],
+    "answer": "05.30",
+    "hint": "Perhatikan waktu setelah kata 'to': 'half past five'.",
+    "explanation": "'Half past five' berarti pukul 05.30.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-10-q17",
+    "skill_id": "eng-B-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Baca jadwal pelajaran: \"English: 07.30 - 08.45 | Break: 08.45 - 09.15 | Math: 09.15 - 10.30\". Pelajaran apa yang sedang berlangsung pada pukul 'nine o'clock'?",
+    "audio_text": "English is from half past seven to a quarter to nine. Break is from a quarter to nine to a quarter past nine. Math starts at a quarter past nine.",
+    "options": [
+      "English",
+      "Break (Istirahat)",
+      "Math",
+      "Science"
+    ],
+    "answer": "Break (Istirahat)",
+    "hint": "Pukul 09.00 berada di antara 08.45 dan 09.15.",
+    "explanation": "Pada pukul 09.00 (nine o'clock), jadwal menunjukkan waktu istirahat (08.45 - 09.15).",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-B-10-q18",
+    "skill_id": "eng-B-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "match",
+    "prompt": "Pasangkan petunjuk waktu dengan jam yang sesuai!",
+    "audio_text": "Match the time clues: Thirty minutes after one, Fifteen minutes before eight, Fifteen minutes after ten.",
+    "options": [
+      "Thirty minutes after one=Half past one",
+      "Fifteen minutes before eight=A quarter to eight",
+      "Fifteen minutes after ten=A quarter past ten"
+    ],
+    "answer": "Thirty minutes after one=Half past one|Fifteen minutes before eight=A quarter to eight|Fifteen minutes after ten=A quarter past ten",
+    "hint": "'After' berarti lewat (past), sedangkan 'before' berarti kurang menuju (to).",
+    "explanation": "30 menit setelah jam 1 = half past one; 15 menit sebelum jam 8 = a quarter to eight; 15 menit setelah jam 10 = a quarter past ten.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-B-10-q19",
+    "skill_id": "eng-B-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "order",
+    "prompt": "Susunlah bagian kalimat berikut menjadi pertanyaan jadwal yang benar!",
+    "audio_text": "Arrange the words: What time does the library open?",
+    "options": [
+      "open?",
+      "the library",
+      "What time does"
+    ],
+    "answer": "What time does,the library,open?",
+    "hint": "Mulai dengan frasa tanya 'What time does', lalu subjek 'the library'.",
+    "explanation": "Pertanyaan yang benar adalah 'What time does the library open?' (Jam berapa perpustakaan buka?).",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-B-10-q20",
+    "skill_id": "eng-B-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Baca teks: \"Bima leaves home at a quarter to seven. It takes thirty minutes to reach school by bicycle.\" Pada pukul berapakah Bima tiba di sekolah?",
+    "audio_text": "Bima leaves home at a quarter to seven. It takes thirty minutes to reach school by bicycle.",
+    "options": [
+      "half past six",
+      "seven o'clock",
+      "a quarter past seven",
+      "half past seven"
+    ],
+    "answer": "a quarter past seven",
+    "hint": "Bima berangkat pukul 06.45 dan menempuh perjalanan 30 menit.",
+    "explanation": "Pukul 06.45 ditambah 30 menit menjadi pukul 07.15, yaitu 'a quarter past seven'.",
+    "difficulty": 3
+  }
+]

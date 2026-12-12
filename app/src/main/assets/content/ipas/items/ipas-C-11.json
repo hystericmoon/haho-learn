@@ -1,0 +1,360 @@
+[
+  {
+    "id": "ipas-C-11-q1",
+    "skill_id": "ipas-C-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Benua terbesar di dunia berdasarkan luas wilayah maupun jumlah penduduknya adalah ...",
+    "audio_text": "Benua terbesar di dunia berdasarkan luas wilayah maupun jumlah penduduknya adalah?",
+    "options": [
+      "Benua Asia",
+      "Benua Afrika",
+      "Benua Eropa",
+      "Benua Australia"
+    ],
+    "answer": "Benua Asia",
+    "hint": "Indonesia berada di kawasan tenggara benua ini.",
+    "explanation": "Benua Asia merupakan benua terluas dan berpenduduk terbanyak di bumi, mencakup sekitar sepertiga daratan dunia.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-11-q2",
+    "skill_id": "ipas-C-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Benua terkecil di dunia yang seluruh daratan utamanya ditempati oleh satu negara persemakmuran dan terletak di sebelah selatan Indonesia adalah ...",
+    "audio_text": "Benua terkecil di dunia yang terletak di sebelah selatan Indonesia adalah?",
+    "options": [
+      "Benua Australia",
+      "Benua Amerika",
+      "Benua Afrika",
+      "Benua Eropa"
+    ],
+    "answer": "Benua Australia",
+    "hint": "Benua ini terkenal dengan satwa kanguru dan koala.",
+    "explanation": "Benua Australia adalah benua terkecil di bumi dan berbatasan laut langsung dengan bagian selatan-timur Indonesia.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-11-q3",
+    "skill_id": "ipas-C-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "match",
+    "prompt": "Pasangkan nama benua dengan ciri khas geografisnya yang terkenal!",
+    "audio_text": "Pasangkan nama benua dengan ciri khas geografisnya yang terkenal.",
+    "options": [
+      "Benua Afrika=Memiliki Gurun Sahara dan Sungai Nil yang panjang",
+      "Benua Antarktika=Hampir seluruh permukaannya tertutup lapisan es abadi",
+      "Benua Amerika=Membentang dari belahan utara hingga selatan melewati Sungai Amazon"
+    ],
+    "answer": "Benua Afrika=Memiliki Gurun Sahara dan Sungai Nil yang panjang|Benua Antarktika=Hampir seluruh permukaannya tertutup lapisan es abadi|Benua Amerika=Membentang dari belahan utara hingga selatan melewati Sungai Amazon",
+    "hint": "Ingat letak Gurun Sahara, kutub selatan, serta hutan Sungai Amazon.",
+    "explanation": "Setiap benua memiliki keunikan bentang alam, seperti Sahara dan Nil di Afrika, es tebal di Antarktika, serta lembah Amazon di Amerika Selatan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-11-q4",
+    "skill_id": "ipas-C-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Samudra terluas dan terdalam di dunia yang memiliki Palung Mariana adalah ...",
+    "audio_text": "Samudra terluas dan terdalam di dunia adalah?",
+    "options": [
+      "Samudra Pasifik",
+      "Samudra Hindia",
+      "Samudra Atlantik",
+      "Samudra Arktik"
+    ],
+    "answer": "Samudra Pasifik",
+    "hint": "Samudra ini membentang luas di sebelah timur Asia hingga benua Amerika.",
+    "explanation": "Samudra Pasifik mencakup hampir sepertiga permukaan bumi dan menjadi lokasi Palung Mariana sebagai titik laut terdalam.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-11-q5",
+    "skill_id": "ipas-C-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Organisasi kerja sama antarnegara di kawasan Asia Tenggara yang didirikan pada 8 Agustus 1967 adalah ...",
+    "audio_text": "Organisasi kerja sama antarnegara di kawasan Asia Tenggara disebut apa?",
+    "options": [
+      "ASEAN",
+      "UNESCO",
+      "UNICEF",
+      "WHO"
+    ],
+    "answer": "ASEAN",
+    "hint": "Indonesia merupakan salah satu dari lima negara pendirinya melalui Deklarasi Bangkok.",
+    "explanation": "ASEAN (Association of Southeast Asian Nations) dibentuk untuk memelihara perdamaian, stabilitas, dan kerja sama ekonomi budaya di Asia Tenggara.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-11-q6",
+    "skill_id": "ipas-C-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "order",
+    "prompt": "Urutkan empat samudra terbesar di dunia mulai dari yang paling luas hingga yang paling sempit!",
+    "audio_text": "Urutkan empat samudra di dunia mulai dari yang paling luas hingga yang paling sempit.",
+    "options": [
+      "Samudra Hindia",
+      "Samudra Pasifik",
+      "Samudra Arktik",
+      "Samudra Atlantik"
+    ],
+    "answer": "Samudra Pasifik,Samudra Atlantik,Samudra Hindia,Samudra Arktik",
+    "hint": "Pasifik paling luas, disusul pemisah Amerika-Eropa, lalu samudra di selatan Indonesia, dan samudra di kutub utara.",
+    "explanation": "Urutan luas samudra utama dari terbesar adalah Samudra Pasifik, Samudra Atlantik, Samudra Hindia, dan Samudra Arktik.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-11-q7",
+    "skill_id": "ipas-C-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Salah satu negara pendiri ASEAN selain Indonesia yang terletak berbatasan darat langsung di Pulau Kalimantan dan Semenanjung Malaya adalah ...",
+    "audio_text": "Salah satu negara pendiri ASEAN selain Indonesia yang berbatasan darat langsung di Pulau Kalimantan adalah?",
+    "options": [
+      "Malaysia",
+      "Jepang",
+      "Australia",
+      "Korea Selatan"
+    ],
+    "answer": "Malaysia",
+    "hint": "Ibu kotanya adalah Kuala Lumpur.",
+    "explanation": "Lima negara pendiri ASEAN ialah Indonesia, Malaysia, Singapura, Thailand, dan Filipina.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-11-q8",
+    "skill_id": "ipas-C-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Kegiatan menjual barang buatan Indonesia seperti kopi, rempah-rempah, dan batik ke negara lain di dunia disebut ...",
+    "audio_text": "Kegiatan menjual barang buatan Indonesia ke negara lain disebut apa?",
+    "options": [
+      "Ekspor",
+      "Impor",
+      "Transmigrasi",
+      "Konsumsi"
+    ],
+    "answer": "Ekspor",
+    "hint": "Barang keluar dari dalam negeri menuju pasar luar negeri.",
+    "explanation": "Ekspor adalah penjualan barang atau jasa ke luar negeri, sedangkan mendatangkan barang dari luar negeri disebut impor.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-11-q9",
+    "skill_id": "ipas-C-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Mengapa antarnegara di berbagai benua perlu menjalin kerja sama di bidang ekonomi dan perdagangan?",
+    "audio_text": "Mengapa antarnegara di berbagai benua perlu menjalin kerja sama di bidang ekonomi?",
+    "options": [
+      "Karena setiap negara memiliki sumber daya alam dan teknologi berbeda sehingga saling melengkapi kebutuhan",
+      "Karena seluruh negara di dunia memiliki iklim dan hasil tambang yang persis sama",
+      "Supaya setiap negara menutup pelabuhan dari kedatangan kapal asing",
+      "Agar semua penduduk dunia pindah ke satu benua saja"
+    ],
+    "answer": "Karena setiap negara memiliki sumber daya alam dan teknologi berbeda sehingga saling melengkapi kebutuhan",
+    "hint": "Tidak ada satu negara pun yang dapat memenuhi seluruh kebutuhannya seorang diri.",
+    "explanation": "Perbedaan sumber daya alam, iklim, dan keahlian industri mendorong kerja sama perdagangan antarnegara agar kebutuhan rakyat terpenuhi.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-11-q10",
+    "skill_id": "ipas-C-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "match",
+    "prompt": "Pasangkan bentuk kerja sama antarnegara dengan jumlah pihak yang terlibat!",
+    "audio_text": "Pasangkan bentuk kerja sama antarnegara dengan jumlah pihak yang terlibat.",
+    "options": [
+      "Kerja sama bilateral=Dilakukan antara dua negara seperti Indonesia dan Jepang",
+      "Kerja sama regional=Dilakukan oleh negara-negara dalam satu kawasan seperti ASEAN",
+      "Kerja sama multilateral=Melibatkan banyak negara lintas benua seperti PBB"
+    ],
+    "answer": "Kerja sama bilateral=Dilakukan antara dua negara seperti Indonesia dan Jepang|Kerja sama regional=Dilakukan oleh negara-negara dalam satu kawasan seperti ASEAN|Kerja sama multilateral=Melibatkan banyak negara lintas benua seperti PBB",
+    "hint": "Kata bi berarti dua, region berarti kawasan, dan multi berarti banyak.",
+    "explanation": "Bilateral melibatkan dua negara, regional mencakup satu kawasan geografis, dan multilateral diikuti banyak negara di dunia.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-11-q11",
+    "skill_id": "ipas-C-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Contoh warisan budaya Indonesia yang telah diakui dunia melalui badan PBB UNESCO sebagai warisan budaya takbenda adalah ...",
+    "audio_text": "Contoh warisan budaya Indonesia yang diakui UNESCO sebagai warisan budaya takbenda dunia adalah?",
+    "options": [
+      "Batik, wayang kulit, angklung, dan pencak silat",
+      "Menara Eiffel dan Patung Liberty",
+      "Piramida Giza dan Tembok Besar Tiongkok",
+      "Tari Tango dan Opera Sydney"
+    ],
+    "answer": "Batik, wayang kulit, angklung, dan pencak silat",
+    "hint": "Pilih karya tradisi asli Nusantara yang diakui secara internasional.",
+    "explanation": "UNESCO mengakui berbagai tradisi Indonesia seperti batik, wayang, keris, angklung, tari Saman, dan pencak silat sebagai warisan dunia.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-11-q12",
+    "skill_id": "ipas-C-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Peran aktif Indonesia di Perserikatan Bangsa-Bangsa (PBB) untuk membantu menjaga perdamaian dunia diwujudkan melalui ...",
+    "audio_text": "Peran aktif Indonesia menjaga perdamaian dunia bersama PBB diwujudkan melalui pengiriman apa?",
+    "options": [
+      "Pengiriman Pasukan Penjaga Perdamaian Kontingen Garuda ke wilayah konflik",
+      "Pembangunan tembok pembatas tinggi di tengah Samudra Hindia",
+      "Pelarangan warga Indonesia belajar bahasa asing di sekolah",
+      "Penghentian kerja sama kemanusiaan saat terjadi bencana alam"
+    ],
+    "answer": "Pengiriman Pasukan Penjaga Perdamaian Kontingen Garuda ke wilayah konflik",
+    "hint": "Pasukan perdamaian Indonesia ini dikenal dengan nama Kontingen Garuda.",
+    "explanation": "Sejak tahun 1957, Indonesia rutin mengirim Kontingen Garuda dalam misi penjaga perdamaian PBB sesuai amanat konstitusi.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-11-q13",
+    "skill_id": "ipas-C-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "order",
+    "prompt": "Urutkan proses pengiriman komoditas ekspor kopi nusantara dari petani hingga dinikmati di luar negeri!",
+    "audio_text": "Urutkan proses pengiriman komoditas ekspor kopi nusantara dari petani hingga ke luar negeri.",
+    "options": [
+      "Kopi dikapalkan melalui pelabuhan menuju negara tujuan ekspor",
+      "Petani memanen dan mengeringkan biji kopi pilihan",
+      "Kedai di luar negeri menyeduh kopi nusantara untuk pelanggan",
+      "Koperasi mengemas kopi dan mengurus dokumen bea cukai"
+    ],
+    "answer": "Petani memanen dan mengeringkan biji kopi pilihan,Koperasi mengemas kopi dan mengurus dokumen bea cukai,Kopi dikapalkan melalui pelabuhan menuju negara tujuan ekspor,Kedai di luar negeri menyeduh kopi nusantara untuk pelanggan",
+    "hint": "Ikuti alur dari kebun petani di Indonesia hingga sampai ke meja pelanggan luar negeri.",
+    "explanation": "Proses ekspor dimulai dari panen petani, pengemasan dan pengurusan dokumen, pengapalan melalui pelabuhan, hingga penyajian di negara tujuan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-11-q14",
+    "skill_id": "ipas-C-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Politik luar negeri Indonesia yang tidak memihak blok kekuatan mana pun tetapi aktif memperjuangkan perdamaian dan keadilan dunia disebut politik ...",
+    "audio_text": "Politik luar negeri Indonesia yang tidak memihak blok mana pun tetapi aktif memperjuangkan perdamaian disebut apa?",
+    "options": [
+      "Bebas aktif",
+      "Tertutup rapat",
+      "Sepihak mutlak",
+      "Isolasi mandiri"
+    ],
+    "answer": "Bebas aktif",
+    "hint": "Bebas menentukan sikap sendiri dan aktif berkontribusi bagi dunia.",
+    "explanation": "Prinsip bebas aktif artinya Indonesia bebas menentukan arah persahabatan tanpa terikat pakta militer serta aktif menciptakan ketertiban dunia.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-11-q15",
+    "skill_id": "ipas-C-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Contoh kerja sama ASEAN di bidang pendidikan dan kebudayaan yang bermanfaat bagi pelajar adalah ...",
+    "audio_text": "Contoh kerja sama ASEAN di bidang pendidikan dan kebudayaan yang bermanfaat bagi pelajar adalah?",
+    "options": [
+      "Program pertukaran pelajar dan festival seni budaya Asia Tenggara",
+      "Penutupan seluruh perpustakaan sekolah di wilayah perbatasan",
+      "Kewajiban mengganti bahasa nasional dengan satu bahasa tunggal",
+      "Penghentian beasiswa penelitian sains bagi mahasiswa"
+    ],
+    "answer": "Program pertukaran pelajar dan festival seni budaya Asia Tenggara",
+    "hint": "Kegiatan ini mempertemukan siswa antarnegara tetangga untuk saling belajar.",
+    "explanation": "Pertukaran pelajar, olimpiade sains regional, dan festival budaya mempererat persahabatan serta saling pengertian antarbangsa ASEAN.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-11-q16",
+    "skill_id": "ipas-C-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Mengapa Benua Antarktika tidak memiliki negara berdaulat dan hanya digunakan untuk stasiun penelitian ilmiah internasional?",
+    "audio_text": "Mengapa Benua Antarktika hanya digunakan untuk stasiun penelitian ilmiah internasional?",
+    "options": [
+      "Suhunya sangat ekstrem dingin dan dilindungi perjanjian internasional untuk riset damai",
+      "Benua Antarktika terletak tepat di garis khatulistiwa yang panas terik",
+      "Seluruh wilayahnya tenggelam dua kilometer di bawah Samudra Atlantik",
+      "Tidak ada es maupun air di seluruh daratan Antarktika"
+    ],
+    "answer": "Suhunya sangat ekstrem dingin dan dilindungi perjanjian internasional untuk riset damai",
+    "hint": "Traktat Antarktika menjaga benua es ini khusus bagi ilmu pengetahuan dan pelestarian alam.",
+    "explanation": "Antarktika bersuhu ekstrem di kutub selatan sehingga tidak dihuni penduduk tetap dan dijaga melalui Traktat Antarktika sebagai kawasan penelitian damai.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-11-q17",
+    "skill_id": "ipas-C-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "match",
+    "prompt": "Pasangkan badan internasional di bawah PBB berikut dengan bidang kerja sama utamanya!",
+    "audio_text": "Pasangkan badan internasional PBB berikut dengan bidang kerja sama utamanya.",
+    "options": [
+      "UNESCO=Pendidikan, ilmu pengetahuan, dan pelestarian warisan budaya dunia",
+      "UNICEF=Perlindungan hak, gizi, dan pendidikan anak-anak dunia",
+      "WHO=Kesehatan masyarakat global dan penanganan wabah penyakit",
+      "FAO=Ketahanan pangan, pertanian, dan pengentasan kelaparan"
+    ],
+    "answer": "UNESCO=Pendidikan, ilmu pengetahuan, dan pelestarian warisan budaya dunia|UNICEF=Perlindungan hak, gizi, dan pendidikan anak-anak dunia|WHO=Kesehatan masyarakat global dan penanganan wabah penyakit|FAO=Ketahanan pangan, pertanian, dan pengentasan kelaparan",
+    "hint": "Cocokkan nama badan PBB dengan fokus bidang budaya, anak, kesehatan, atau pangan.",
+    "explanation": "Melalui badan-badan khusus PBB, berbagai negara bekerja sama menangani isu pendidikan, anak, kesehatan, dan pangan dunia.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-C-11-q18",
+    "skill_id": "ipas-C-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Bentuk geografis wilayah Eropa dan Asia sebenarnya berada dalam satu daratan besar (Eurasia). Mengapa keduanya tetap dipisahkan menjadi dua benua berbeda dalam geografi?",
+    "audio_text": "Mengapa Eropa dan Asia tetap dipisahkan sebagai dua benua berbeda meskipun menyatu dalam satu daratan besar?",
+    "options": [
+      "Karena dibatasi Pegunungan Ural serta memiliki sejarah, budaya, dan peradaban yang berkembang berbeda",
+      "Karena Samudra Pasifik membelah tepat di antara Prancis dan Jerman",
+      "Karena penduduk Asia dan Eropa tidak pernah melakukan perdagangan jalur darat",
+      "Karena Eropa sebenarnya merupakan pulau kecil di sebelah selatan Australia"
+    ],
+    "answer": "Karena dibatasi Pegunungan Ural serta memiliki sejarah, budaya, dan peradaban yang berkembang berbeda",
+    "hint": "Selain batas alam pegunungan, faktor sejarah dan kebudayaan ikut menjadi pembeda.",
+    "explanation": "Pegunungan Ural dan Laut Kaspia menjadi batas geografis tradisional, diperkuat perbedaan perkembangan sejarah serta budaya antara Eropa dan Asia.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-C-11-q19",
+    "skill_id": "ipas-C-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "order",
+    "prompt": "Urutkan tahapan kerja sama internasional saat terjadi bencana besar di sebuah negara sahabat!",
+    "audio_text": "Urutkan tahapan kerja sama internasional saat terjadi bencana besar di sebuah negara sahabat.",
+    "options": [
+      "Proses pemulihan rumah sakit dan sekolah dijalankan bersama",
+      "Negara terdampak melaporkan kondisi darurat dan kebutuhan bantuan",
+      "Tim penyelamat dan logistik medis tiba di lokasi bencana",
+      "Negara sahabat dan badan kemanusiaan menyiapkan bantuan sesuai kebutuhan"
+    ],
+    "answer": "Negara terdampak melaporkan kondisi darurat dan kebutuhan bantuan,Negara sahabat dan badan kemanusiaan menyiapkan bantuan sesuai kebutuhan,Tim penyelamat dan logistik medis tiba di lokasi bencana,Proses pemulihan rumah sakit dan sekolah dijalankan bersama",
+    "hint": "Mulai dari laporan kebutuhan, persiapan negara sahabat, pengiriman tim, hingga pemulihan.",
+    "explanation": "Koordinasi bantuan kemanusiaan antarnegara berjalan tertib mulai dari pendataan kebutuhan darurat hingga tahap rekonstruksi.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-C-11-q20",
+    "skill_id": "ipas-C-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Indonesia memiliki banyak hutan hujan tropis dan terumbu karang luas di antara Samudra Hindia dan Pasifik. Mengapa peran Indonesia sangat penting dalam kerja sama lingkungan global?",
+    "audio_text": "Mengapa peran Indonesia sangat penting dalam kerja sama pelestarian lingkungan global?",
+    "options": [
+      "Hutan tropis dan laut Indonesia menyerap karbon dunia serta menyimpan keanekaragaman hayati yang tinggi",
+      "Indonesia satu-satunya negara di dunia yang memiliki salju abadi di seluruh pulau",
+      "Hutan Indonesia hanya bermanfaat bagi burung yang tinggal di Antarktika",
+      "Kerusakan laut di Asia Tenggara tidak pernah memengaruhi iklim samudra lain"
+    ],
+    "answer": "Hutan tropis dan laut Indonesia menyerap karbon dunia serta menyimpan keanekaragaman hayati yang tinggi",
+    "hint": "Indonesia dikenal sebagai salah satu paru-paru dunia dan pusat segitiga terumbu karang.",
+    "explanation": "Kelestarian hutan tropis, lahan gambut, dan ekosistem laut Indonesia membantu menstabilkan iklim global sekaligus melindungi ribuan spesies dunia.",
+    "difficulty": 3
+  }
+]

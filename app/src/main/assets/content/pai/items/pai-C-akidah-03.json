@@ -1,0 +1,345 @@
+[
+  {
+    "id": "pai-C-akidah-03-q1",
+    "skill_id": "pai-C-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Asmaul Husna Al-Ghaffar berarti Allah Yang Maha ...",
+    "audio_text": "Asmaul Husna Al-Ghaffar berarti Allah Yang Maha apa?",
+    "options": ["Pengampun", "Penghukum", "Pemaksa", "Pencari"],
+    "answer": "Pengampun",
+    "hint": "Allah mengampuni dan menutupi dosa hamba-Nya yang bertobat.",
+    "explanation": "Al-Ghaffar berarti Allah Maha Pengampun yang berulang kali mengampuni dosa hamba yang sungguh-sungguh bertobat.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akidah-03-q2",
+    "skill_id": "pai-C-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Asmaul Husna Al-Afuw artinya Allah Yang Maha ...",
+    "audio_text": "Asmaul Husna Al-Afuw artinya Allah Yang Maha apa?",
+    "options": [
+      "Pemaaf dan penghapus kesalahan",
+      "Pembentuk rupa makhluk",
+      "Pemberi rezeki di lautan",
+      "Penghisab di padang luas"
+    ],
+    "answer": "Pemaaf dan penghapus kesalahan",
+    "hint": "Kata afuw dekat maknanya dengan memaafkan dan menghapus dosa hingga bersih.",
+    "explanation": "Al-Afuw berarti Allah Maha Pemaaf yang menghapuskan kesalahan hamba-Nya sehingga tidak meninggalkan bekas dosa.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akidah-03-q3",
+    "skill_id": "pai-C-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Asmaul Husna Al-Wahid berarti Allah Yang Maha ...",
+    "audio_text": "Asmaul Husna Al-Wahid berarti Allah Yang Maha apa?",
+    "options": ["Esa atau Tunggal", "Kuat", "Melihat", "Mendengar"],
+    "answer": "Esa atau Tunggal",
+    "hint": "Tidak ada sekutu bagi Allah dalam menciptakan maupun disembah.",
+    "explanation": "Al-Wahid artinya Allah Maha Esa dalam zat, sifat, perbuatan, dan hak untuk disembah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akidah-03-q4",
+    "skill_id": "pai-C-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Asmaul Husna As-Samad yang terdapat dalam Surah Al-Ikhlas ayat kedua artinya Allah Maha ...",
+    "audio_text": "Asmaul Husna As-Samad yang terdapat dalam Surah Al-Ikhlas ayat kedua artinya Allah Maha apa?",
+    "options": [
+      "Dibutuhkan dan menjadi tempat bergantung seluruh makhluk",
+      "Menciptakan siang dan malam secara bergantian",
+      "Melihat perbuatan semut di atas batu hitam",
+      "Mengetahui isi lautan yang terdalam"
+    ],
+    "answer": "Dibutuhkan dan menjadi tempat bergantung seluruh makhluk",
+    "hint": "Allahu-s-Samad berarti segala sesuatu bergantung kepada-Nya.",
+    "explanation": "As-Samad berarti Allah tempat bergantung dan memohon seluruh makhluk, sedangkan Allah tidak membutuhkan siapa pun.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akidah-03-q5",
+    "skill_id": "pai-C-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Kalimat zikir yang paling sering diucapkan untuk memohon ampunan kepada Allah Al-Ghaffar adalah ...",
+    "audio_text": "Kalimat zikir yang paling sering diucapkan untuk memohon ampunan kepada Allah Al-Ghaffar adalah apa?",
+    "options": [
+      "Astaghfirullahal azim",
+      "Alhamdulillahi rabbil alamin",
+      "Allahu akbar kabira",
+      "Bismillahirrahmanirrahim"
+    ],
+    "answer": "Astaghfirullahal azim",
+    "hint": "Artinya: Aku memohon ampun kepada Allah Yang Maha Agung.",
+    "explanation": "Membaca istigfar adalah wujud pengakuan bahwa hanya Allah Al-Ghaffar yang mengampuni dosa.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akidah-03-q6",
+    "skill_id": "pai-C-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Meneladani sifat Al-Afuw dalam pergaulan di sekolah dilakukan dengan cara ...",
+    "audio_text": "Meneladani sifat Al-Afuw dalam pergaulan di sekolah dilakukan dengan cara apa?",
+    "options": [
+      "Memaafkan teman yang tidak sengaja berbuat salah dan melupakan dendam",
+      "Mencatat setiap kesalahan teman untuk dibalas suatu hari nanti",
+      "Mendiamkan teman selama satu bulan penuh",
+      "Menertawakan teman yang sedang meminta maaf"
+    ],
+    "answer": "Memaafkan teman yang tidak sengaja berbuat salah dan melupakan dendam",
+    "hint": "Sifat Al-Afuw mengajarkan kita berlapang dada menghapus rasa marah.",
+    "explanation": "Meneladani Al-Afuw berarti mudah memaafkan kesalahan sesama dan tidak menyimpan dendam di hati.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akidah-03-q7",
+    "skill_id": "pai-C-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Karena mengimani Allah bersifat Al-Wahid, seorang muslim wajib beribadah dan berdoa ...",
+    "audio_text": "Karena mengimani Allah bersifat Al-Wahid, seorang muslim wajib beribadah dan berdoa kepada siapa?",
+    "options": [
+      "Hanya kepada Allah semata",
+      "Kepada pohon besar agar mendapat berkah",
+      "Kepada benda keramat sebelum ujian",
+      "Kepada bintang saat malam hari"
+    ],
+    "answer": "Hanya kepada Allah semata",
+    "hint": "Tauhid berarti mengesakan Allah dalam seluruh ibadah.",
+    "explanation": "Al-Wahid menuntut kita memurnikan ibadah dan doa hanya kepada Allah dan menjauhi segala bentuk syirik.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akidah-03-q8",
+    "skill_id": "pai-C-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Contoh meneladani sifat As-Samad di lingkungan rumah adalah menjadi anak yang ...",
+    "audio_text": "Contoh meneladani sifat As-Samad di lingkungan rumah adalah menjadi anak yang bagaimana?",
+    "options": [
+      "Bermanfaat dan siap membantu anggota keluarga saat dibutuhkan",
+      "Selalu menolak dimintai tolong oleh ibu atau ayah",
+      "Mengandalkan teman untuk menyelesaikan seluruh tugas",
+      "Menyembunyikan mainan agar tidak dipinjam adik"
+    ],
+    "answer": "Bermanfaat dan siap membantu anggota keluarga saat dibutuhkan",
+    "hint": "Sebaik-baik manusia adalah yang paling bermanfaat bagi sesama.",
+    "explanation": "Hamba yang meneladani As-Samad selalu bergantung kepada Allah dan berusaha menjadi pribadi yang ringan membantu sesama.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akidah-03-q9",
+    "skill_id": "pai-C-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Rasulullah saw. mengajarkan doa pada sepuluh malam terakhir Ramadan: 'Allahumma innaka 'afuwwun tuhibbul 'afwa fa'fu 'anni'. Doa ini menyebut Asmaul Husna ...",
+    "audio_text": "Rasulullah saw. mengajarkan doa pada malam Lailatulqadar yang berbunyi Allahumma innaka afuwwun tuhibbul afwa fa'fu anni. Doa ini menyebut Asmaul Husna apa?",
+    "options": ["Al-Afuw", "Al-Wahid", "Al-Mumit", "Al-Qawiyyu"],
+    "answer": "Al-Afuw",
+    "hint": "Artinya: Ya Allah, Engkau Maha Pemaaf dan mencintai maaf, maka maafkanlah aku.",
+    "explanation": "Doa mulia yang diajarkan kepada Aisyah r.a. ini memohon ampunan dengan bertawasul melalui nama Allah Al-Afuw.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akidah-03-q10",
+    "skill_id": "pai-C-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Apa perbedaan halus antara makna Al-Ghaffar dan Al-Afuw?",
+    "audio_text": "Apa perbedaan halus antara makna Al-Ghaffar dan Al-Afuw?",
+    "options": [
+      "Al-Ghaffar berarti mengampuni dan menutupi dosa, sedangkan Al-Afuw menghapus dosa hingga tidak tersisa",
+      "Al-Ghaffar hanya untuk malaikat, sedangkan Al-Afuw hanya untuk binatang",
+      "Al-Afuw artinya memberi rezeki, sedangkan Al-Ghaffar artinya mencabut nyawa",
+      "Keduanya berarti Allah tidak pernah menerima tobat manusia"
+    ],
+    "answer": "Al-Ghaffar berarti mengampuni dan menutupi dosa, sedangkan Al-Afuw menghapus dosa hingga tidak tersisa",
+    "hint": "Maghfirah menutupi aib dosa, sedangkan afwu menghapus catatan kesalahannya.",
+    "explanation": "Para ulama menjelaskan bahwa Al-Ghaffar menutupi dan mengampuni dosa, sementara Al-Afuw melenyapkan bekas dosa tersebut seluruhnya.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akidah-03-q11",
+    "skill_id": "pai-C-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Saat menghadapi ujian sekolah atau masalah sulit, wujud keyakinan kepada Asmaul Husna As-Samad adalah ...",
+    "audio_text": "Saat menghadapi ujian sekolah atau masalah sulit, wujud keyakinan kepada Asmaul Husna As-Samad adalah apa?",
+    "options": [
+      "Berdoa memohon pertolongan kepada Allah terlebih dahulu baru berusaha sungguh-sungguh",
+      "Menggantungkan harapan sepenuhnya kepada jimat keberuntungan",
+      "Menyontek buku catatan saat guru tidak melihat",
+      "Meminta bantuan dukun agar mendapat nilai sempurna"
+    ],
+    "answer": "Berdoa memohon pertolongan kepada Allah terlebih dahulu baru berusaha sungguh-sungguh",
+    "hint": "Hanya Allah tempat bergantung dan memohon pertolongan yang hakiki.",
+    "explanation": "Meyakini As-Samad berarti menyandarkan seluruh harapan kepada Allah disertai usaha yang halal.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akidah-03-q12",
+    "skill_id": "pai-C-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Mengapa Allah Maha Esa (Al-Wahid) dapat dilihat dari keteraturan alam semesta?",
+    "audio_text": "Mengapa Allah Maha Esa Al-Wahid dapat dilihat dari keteraturan alam semesta?",
+    "options": [
+      "Karena matahari, bulan, dan bumi berjalan teratur tanpa tabrakan di bawah kendali satu Pencipta",
+      "Karena setiap gunung memiliki penguasa yang saling bertengkar",
+      "Karena musim hujan dan kemarau terjadi tanpa aturan sama sekali",
+      "Karena manusia dapat mengubah arah perputaran planet"
+    ],
+    "answer": "Karena matahari, bulan, dan bumi berjalan teratur tanpa tabrakan di bawah kendali satu Pencipta",
+    "hint": "Seandainya ada dua tuhan, tentu alam semesta akan kacau.",
+    "explanation": "Keselarasan dan keteraturan ciptaan di langit dan bumi menjadi bukti nyata keesaan Allah Al-Wahid.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akidah-03-q13",
+    "skill_id": "pai-C-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "match",
+    "prompt": "Pasangkan empat Asmaul Husna berikut dengan artinya yang tepat!",
+    "audio_text": "Pasangkan empat Asmaul Husna berikut dengan artinya yang tepat.",
+    "options": [
+      "Al-Ghaffar=Maha Pengampun",
+      "Al-Afuw=Maha Pemaaf",
+      "Al-Wahid=Maha Esa",
+      "As-Samad=Maha Dibutuhkan"
+    ],
+    "answer": "Al-Ghaffar=Maha Pengampun|Al-Afuw=Maha Pemaaf|Al-Wahid=Maha Esa|As-Samad=Maha Dibutuhkan",
+    "hint": "Cocokkan nama Allah dengan maknanya.",
+    "explanation": "Al-Ghaffar Maha Pengampun, Al-Afuw Maha Pemaaf, Al-Wahid Maha Esa, dan As-Samad Maha Dibutuhkan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akidah-03-q14",
+    "skill_id": "pai-C-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "match",
+    "prompt": "Pasangkan Asmaul Husna dengan sikap meneladaninya dalam keseharian!",
+    "audio_text": "Pasangkan Asmaul Husna dengan sikap meneladaninya dalam keseharian.",
+    "options": [
+      "Al-Ghaffar=Menutupi aib teman dan tidak menyebarkan kesalahannya",
+      "Al-Afuw=Berlapang dada memaafkan teman yang menyakiti",
+      "Al-Wahid=Menjaga tauhid dan bersatu dalam kebaikan",
+      "As-Samad=Berdoa kepada Allah dan gemar menolong sesama"
+    ],
+    "answer": "Al-Ghaffar=Menutupi aib teman dan tidak menyebarkan kesalahannya|Al-Afuw=Berlapang dada memaafkan teman yang menyakiti|Al-Wahid=Menjaga tauhid dan bersatu dalam kebaikan|As-Samad=Berdoa kepada Allah dan gemar menolong sesama",
+    "hint": "Hubungkan setiap sifat Allah dengan akhlak mulia yang sesuai.",
+    "explanation": "Meneladani keempat Asmaul Husna melahirkan pribadi yang menjaga aib sesama, pemaaf, bertauhid lurus, dan bermanfaat.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akidah-03-q15",
+    "skill_id": "pai-C-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "order",
+    "prompt": "Urutkan adab memohon ampunan kepada Allah Al-Ghaffar saat merasa berbuat salah!",
+    "audio_text": "Urutkan adab memohon ampunan kepada Allah Al-Ghaffar saat merasa berbuat salah.",
+    "options": [
+      "Memperbanyak amal saleh dan tidak mengulangi dosa",
+      "Mengakui kesalahan dan menyesal dalam hati",
+      "Mengucapkan istigfar dengan tulus kepada Allah"
+    ],
+    "answer": "Mengakui kesalahan dan menyesal dalam hati,Mengucapkan istigfar dengan tulus kepada Allah,Memperbanyak amal saleh dan tidak mengulangi dosa",
+    "hint": "Sadari dan sesali dahulu, lalu beristigfar, lalu buktikan dengan amal baik.",
+    "explanation": "Tobat sejati dimulai dari penyesalan, memohon ampun kepada Allah Al-Ghaffar, dan memperbaiki perbuatan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akidah-03-q16",
+    "skill_id": "pai-C-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "order",
+    "prompt": "Urutkan susunan kandungan Surah Al-Ikhlas yang menonjolkan Al-Wahid dan As-Samad!",
+    "audio_text": "Urutkan susunan kandungan Surah Al-Ikhlas yang menonjolkan Al-Wahid dan As-Samad.",
+    "options": [
+      "Tidak ada sesuatu pun yang setara dengan-Nya",
+      "Allah adalah Tuhan Yang Maha Esa",
+      "Allah tidak beranak dan tidak pula diperanakkan",
+      "Allah tempat bergantung seluruh makhluk"
+    ],
+    "answer": "Allah adalah Tuhan Yang Maha Esa,Allah tempat bergantung seluruh makhluk,Allah tidak beranak dan tidak pula diperanakkan,Tidak ada sesuatu pun yang setara dengan-Nya",
+    "hint": "Ingat urutan ayat 1 sampai ayat 4 Surah Al-Ikhlas.",
+    "explanation": "Surah Al-Ikhlas berurutan menegaskan Allah Maha Esa (Ahad/Wahid), As-Samad, tidak beranak dan diperanakkan, serta tiada yang setara.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akidah-03-q17",
+    "skill_id": "pai-C-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Orang yang pernah berbuat banyak dosa kadang merasa putus asa dan mengira Allah tidak akan mengampuninya. Pemahaman tentang Al-Ghaffar dan Al-Afuw meluruskan pikiran itu karena ...",
+    "audio_text": "Orang yang pernah berbuat banyak dosa kadang merasa putus asa. Pemahaman tentang Al-Ghaffar dan Al-Afuw meluruskan pikiran itu karena apa?",
+    "options": [
+      "Rahmat dan ampunan Allah jauh lebih luas daripada dosa hamba-Nya selama ia bertobat sebelum ajal",
+      "Dosa apa pun boleh terus dilakukan tanpa perlu bertobat",
+      "Manusia tidak perlu memohon ampun karena semua dosa hilang sendiri",
+      "Ampunan Allah hanya diberikan kepada orang yang tidak pernah salah"
+    ],
+    "answer": "Rahmat dan ampunan Allah jauh lebih luas daripada dosa hamba-Nya selama ia bertobat sebelum ajal",
+    "hint": "Allah melarang hamba-Nya berputus asa dari rahmat-Nya.",
+    "explanation": "Mengenal Al-Ghaffar dan Al-Afuw menumbuhkan harapan untuk segera bertobat dan tidak berputus asa dari kasih sayang Allah.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-akidah-03-q18",
+    "skill_id": "pai-C-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Seorang anak berkata, 'Aku meneladani As-Samad dengan suka menolong teman, tetapi aku tidak pernah berdoa kepada Allah karena merasa sudah pintar.' Kekeliruan sikap tersebut adalah ...",
+    "audio_text": "Seorang anak suka menolong teman tetapi tidak pernah berdoa kepada Allah karena merasa sudah pintar. Kekeliruan sikap tersebut adalah apa?",
+    "options": [
+      "Ia lupa bahwa sifat As-Samad sejati hanya milik Allah dan manusia tetap makhluk lemah yang butuh Allah",
+      "Ia terlalu sering membantu teman di sekolah",
+      "Berdoa hanya diperlukan oleh anak yang nilainya rendah",
+      "Menolong teman tidak termasuk akhlak terpuji dalam Islam"
+    ],
+    "answer": "Ia lupa bahwa sifat As-Samad sejati hanya milik Allah dan manusia tetap makhluk lemah yang butuh Allah",
+    "hint": "Manusia selalu bergantung kepada Allah dalam setiap napas dan usaha.",
+    "explanation": "Meneladani As-Samad bukan berarti merasa tidak butuh Allah, melainkan tetap berdoa kepada-Nya sambil bermanfaat bagi sesama.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-akidah-03-q19",
+    "skill_id": "pai-C-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "match",
+    "prompt": "Pasangkan ayat atau zikir dengan Asmaul Husna yang dikandungnya!",
+    "audio_text": "Pasangkan ayat atau zikir dengan Asmaul Husna yang dikandungnya.",
+    "options": [
+      "La ilaha illallah wahdahu la syarika lah=Al-Wahid",
+      "Allahu-s-Samad=As-Samad",
+      "Astaghfirullahal azim wa atubu ilaih=Al-Ghaffar",
+      "Allahumma innaka 'afuwwun tuhibbul 'afwa=Al-Afuw"
+    ],
+    "answer": "La ilaha illallah wahdahu la syarika lah=Al-Wahid|Allahu-s-Samad=As-Samad|Astaghfirullahal azim wa atubu ilaih=Al-Ghaffar|Allahumma innaka 'afuwwun tuhibbul 'afwa=Al-Afuw",
+    "hint": "Perhatikan akar kata Arab di setiap bacaan.",
+    "explanation": "Setiap bacaan zikir dan ayat tersebut mengajarkan kita mengenal sifat Al-Wahid, As-Samad, Al-Ghaffar, dan Al-Afuw.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-akidah-03-q20",
+    "skill_id": "pai-C-akidah-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "order",
+    "prompt": "Urutkan langkah berakhlak baik ketika teman tidak sengaja merusak bukumu!",
+    "audio_text": "Urutkan langkah berakhlak baik ketika teman tidak sengaja merusak bukumu.",
+    "options": [
+      "Memaafkan dengan tulus tanpa menyimpan dendam seperti ajaran Al-Afuw",
+      "Menahan marah dan mengucapkan istigfar dalam hati",
+      "Menerima permintaan maafnya dan tetap berteman dengan baik"
+    ],
+    "answer": "Menahan marah dan mengucapkan istigfar dalam hati,Memaafkan dengan tulus tanpa menyimpan dendam seperti ajaran Al-Afuw,Menerima permintaan maafnya dan tetap berteman dengan baik",
+    "hint": "Tenangkan hati dahulu, maafkan dengan ikhlas, lalu jaga persaudaraan.",
+    "explanation": "Menahan amarah, memaafkan tulus, dan menjaga persahabatan mencerminkan pengamalan sifat Al-Ghaffar dan Al-Afuw.",
+    "difficulty": 3
+  }
+]

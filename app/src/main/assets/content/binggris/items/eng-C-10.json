@@ -1,0 +1,302 @@
+[
+  {
+    "id": "eng-C-10-q1",
+    "skill_id": "eng-C-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"Tomorrow, Beni ... visit his grandparents in Solo.\" Kata bantu untuk menyatakan rencana masa depan adalah ...",
+    "audio_text": "Tomorrow, Beni will visit his grandparents in Solo.",
+    "options": ["will", "did", "was", "yesterday"],
+    "answer": "will",
+    "hint": "Tomorrow berarti besok. Kata 'akan' dalam bahasa Inggris adalah ...",
+    "explanation": "Will berarti akan, digunakan untuk menyatakan rencana atau kejadian di masa depan.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-10-q2",
+    "skill_id": "eng-C-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "Siti ingin menjadi seorang guru saat besar nanti. Profesi guru dalam bahasa Inggris adalah ...",
+    "audio_text": "Siti wants to be a teacher when she grows up.",
+    "options": ["teacher", "doctor", "pilot", "farmer"],
+    "answer": "teacher",
+    "hint": "Teach berarti mengajar, sehingga orang yang mengajar disebut ...",
+    "explanation": "Teacher artinya guru atau pengajar.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-10-q3",
+    "skill_id": "eng-C-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"Edo likes helping sick people. He wants to be a ...\" Pekerjaan yang memeriksa pasien di rumah sakit adalah ...",
+    "audio_text": "Edo likes helping sick people. He wants to be a doctor.",
+    "options": ["doctor", "chef", "driver", "singer"],
+    "answer": "doctor",
+    "hint": "Profesi yang merawat dan mengobati orang sakit.",
+    "explanation": "Doctor adalah dokter yang bertugas menolong dan mengobati pasien.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-10-q4",
+    "skill_id": "eng-C-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"Next week, we will ... a science project at school.\" Setelah kata 'will', kata kerja harus dalam bentuk ...",
+    "audio_text": "Next week, we will make a science project at school.",
+    "options": ["make", "made", "making", "makes"],
+    "answer": "make",
+    "hint": "Setelah 'will', selalu gunakan kata kerja dasar (V1) tanpa tambahan apa pun.",
+    "explanation": "Rumus future tense adalah subjek + will + kata kerja dasar (make).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-10-q5",
+    "skill_id": "eng-C-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"My cousin flies an airplane across Indonesia. He is a ...\" Bahasa Inggris dari penerbang pesawat adalah ...",
+    "audio_text": "My cousin flies an airplane. He is a pilot.",
+    "options": ["pilot", "sailor", "baker", "painter"],
+    "answer": "pilot",
+    "hint": "Orang yang mengemudikan pesawat terbang.",
+    "explanation": "Pilot adalah orang yang menerbangkan pesawat terbang.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-10-q6",
+    "skill_id": "eng-C-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"Lina loves cooking delicious food. She wants to be a ...\" Profesi juru masak profesional disebut ...",
+    "audio_text": "Lina loves cooking delicious food. She wants to be a chef.",
+    "options": ["chef", "nurse", "architect", "firefighter"],
+    "answer": "chef",
+    "hint": "Pekerjaan yang memasak makanan di restoran.",
+    "explanation": "Chef berarti koki atau juru masak.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-10-q7",
+    "skill_id": "eng-C-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan nama profesi dalam bahasa Inggris dengan tempat kerjanya!",
+    "audio_text": "Match the jobs with their workplaces: doctor, teacher, chef, farmer.",
+    "options": [
+      "doctor=hospital",
+      "teacher=school",
+      "chef=restaurant",
+      "farmer=rice field"
+    ],
+    "answer": "doctor=hospital|teacher=school|chef=restaurant|farmer=rice field",
+    "hint": "Hospital = rumah sakit, restaurant = restoran, rice field = sawah.",
+    "explanation": "Doctor bekerja di hospital, teacher di school, chef di restaurant, dan farmer di rice field.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-10-q8",
+    "skill_id": "eng-C-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "order",
+    "prompt": "Susun menjadi kalimat rencana masa depan yang benar!",
+    "audio_text": "Arrange the sentence: I will study hard tomorrow.",
+    "options": ["study hard", "I", "tomorrow.", "will"],
+    "answer": "I,will,study hard,tomorrow.",
+    "hint": "Subjek (I) + will + kegiatan + keterangan waktu.",
+    "explanation": "Kalimat yang benar adalah \"I will study hard tomorrow.\" (Saya akan belajar giat besok.).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-10-q9",
+    "skill_id": "eng-C-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"What will you do this Sunday?\" Kalimat jawaban yang paling tepat adalah ...",
+    "audio_text": "What will you do this Sunday? I will clean my bicycle.",
+    "options": [
+      "I will clean my bicycle.",
+      "I cleaned my bicycle yesterday.",
+      "I am in the sixth grade.",
+      "It is on Jalan Kartini."
+    ],
+    "answer": "I will clean my bicycle.",
+    "hint": "Pertanyaan memakai 'will', maka jawabannya juga memakai 'will'.",
+    "explanation": "Pertanyaan tentang rencana hari Minggu dijawab menggunakan 'I will ...'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-10-q10",
+    "skill_id": "eng-C-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"It is going to rain soon. We ... play outside.\" Bentuk negatif dari 'will' (tidak akan) adalah ...",
+    "audio_text": "It is going to rain soon. We won't play outside.",
+    "options": ["won't", "didn't", "don't", "weren't"],
+    "answer": "won't",
+    "hint": "Singkatan dari 'will not' adalah ...",
+    "explanation": "Won't adalah bentuk singkat dari 'will not' yang berarti tidak akan.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-10-q11",
+    "skill_id": "eng-C-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"Udin wants to design tall buildings and bridges. His dream job is to be an ...\"",
+    "audio_text": "Udin wants to design tall buildings and bridges. He wants to be an architect.",
+    "options": ["architect", "astronaut", "veterinarian", "journalist"],
+    "answer": "architect",
+    "hint": "Profesi yang merancang gambar bangunan dan jembatan disebut arsitek.",
+    "explanation": "Architect adalah arsitek yang merancang bangunan, rumah, dan jembatan.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-10-q12",
+    "skill_id": "eng-C-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "Dayu sangat menyayangi hewan dan ingin mengobati kucing atau anjing yang sakit. Cita-cita Dayu adalah menjadi ...",
+    "audio_text": "Dayu loves animals and wants to be a veterinarian.",
+    "options": [
+      "a veterinarian",
+      "a librarian",
+      "a photographer",
+      "a carpenter"
+    ],
+    "answer": "a veterinarian",
+    "hint": "Dalam bahasa Inggris, dokter hewan sering disingkat vet atau lengkapnya ...",
+    "explanation": "Veterinarian (vet) adalah dokter hewan.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-10-q13",
+    "skill_id": "eng-C-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"... Rani join the English club next semester?\" Kata bantu yang tepat di awal kalimat tanya masa depan adalah ...",
+    "audio_text": "Will Rani join the English club next semester?",
+    "options": ["Will", "Did", "Does", "Is"],
+    "answer": "Will",
+    "hint": "Perhatikan penanda waktu 'next semester' (semester depan) dan kata kerja dasar 'join'.",
+    "explanation": "Kalimat tanya untuk rencana masa depan dimulai dengan 'Will + subjek + V1'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-10-q14",
+    "skill_id": "eng-C-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"A firefighter puts out fires and rescues people.\" Tugas utama seorang 'firefighter' adalah ...",
+    "audio_text": "A firefighter puts out fires and rescues people.",
+    "options": [
+      "Memadamkan api dan menyelamatkan orang",
+      "Mengantarkan surat ke rumah warga",
+      "Membuat roti dan kue di toko",
+      "Menulis berita untuk surat kabar"
+    ],
+    "answer": "Memadamkan api dan menyelamatkan orang",
+    "hint": "Fire = api, fighter = pemadam atau pejuang.",
+    "explanation": "Firefighter adalah petugas pemadam kebakaran.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-10-q15",
+    "skill_id": "eng-C-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan cita-cita profesi dengan tugas utamanya!",
+    "audio_text": "Match the dream jobs with their tasks: astronaut, journalist, programmer, librarian.",
+    "options": [
+      "astronaut=explores outer space",
+      "journalist=writes news reports",
+      "programmer=builds computer apps",
+      "librarian=takes care of books"
+    ],
+    "answer": "astronaut=explores outer space|journalist=writes news reports|programmer=builds computer apps|librarian=takes care of books",
+    "hint": "Outer space = luar angkasa, news = berita, apps = aplikasi, books = buku.",
+    "explanation": "Astronaut ke luar angkasa, journalist menulis berita, programmer membuat aplikasi, librarian mengelola perpustakaan.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-10-q16",
+    "skill_id": "eng-C-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "order",
+    "prompt": "Susun menjadi kalimat tentang cita-cita profesi di masa depan!",
+    "audio_text": "Arrange the sentence: I will become a scientist.",
+    "options": ["a scientist.", "I", "become", "will"],
+    "answer": "I,will,become,a scientist.",
+    "hint": "Subjek (I) + will + become + nama profesi.",
+    "explanation": "Kalimat yang benar adalah \"I will become a scientist.\" (Saya akan menjadi seorang ilmuwan.).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-10-q17",
+    "skill_id": "eng-C-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "Baca paragraf rencana Budi: \"Next month, my school will hold a clean-up day. My classmates and I will bring brooms and trash bags. We will work together to make our schoolyard clean.\" Apa kalimat yang paling tepat untuk melanjutkan rencana tersebut?",
+    "audio_text": "Next month, my school will hold a clean-up day. We will work together to make our schoolyard clean.",
+    "options": [
+      "After that, we will plant new flowers near the gate.",
+      "Yesterday, we planted flowers near the gate.",
+      "Last week, the schoolyard was very muddy.",
+      "We do not brought brooms to school."
+    ],
+    "answer": "After that, we will plant new flowers near the gate.",
+    "hint": "Pilih kalimat yang tetap menggunakan 'will' karena seluruh paragraf berisi rencana bulan depan.",
+    "explanation": "Paragraf memakai future tense (will), sehingga kalimat lanjutannya juga harus memakai 'will'.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-C-10-q18",
+    "skill_id": "eng-C-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "Pilih kalimat bahasa Inggris tentang cita-cita yang paling benar secara tata bahasa dan ejaan!",
+    "audio_text": "Choose the best sentence: When I grow up, I will be an engineer and build safe bridges.",
+    "options": [
+      "When I grow up, I will be an engineer.",
+      "When I grow up, I will becoming a engineer.",
+      "When I grew up, I will be an engineer.",
+      "When I grow up, I will to be an engineer."
+    ],
+    "answer": "When I grow up, I will be an engineer.",
+    "hint": "Setelah 'will' gunakan kata kerja dasar 'be', dan sebelum huruf vokal 'engineer' gunakan 'an'.",
+    "explanation": "\"When I grow up, I will be an engineer.\" benar karena memakai 'grow up', 'will be', dan 'an engineer'.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-C-10-q19",
+    "skill_id": "eng-C-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan langkah mewujudkan cita-cita dalam bahasa Indonesia dan bahasa Inggris!",
+    "audio_text": "Match the future plans with their English translations.",
+    "options": [
+      "Saya akan berlatih setiap hari=I will practice every day",
+      "Dia akan membaca banyak buku=She will read many books",
+      "Kami tidak akan menyerah=We will not give up",
+      "Mereka akan bekerja sama=They will work together"
+    ],
+    "answer": "Saya akan berlatih setiap hari=I will practice every day|Dia akan membaca banyak buku=She will read many books|Kami tidak akan menyerah=We will not give up|Mereka akan bekerja sama=They will work together",
+    "hint": "Practice = berlatih, give up = menyerah, work together = bekerja sama.",
+    "explanation": "Semua kalimat menggunakan pola subjek + will (+ not) + V1 untuk menyatakan tekad masa depan.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-C-10-q20",
+    "skill_id": "eng-C-10-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "order",
+    "prompt": "Susun menjadi kalimat tanya tentang rencana liburan temanmu!",
+    "audio_text": "Arrange the question: What will you bring next Friday?",
+    "options": ["you bring", "What", "next Friday?", "will"],
+    "answer": "What,will,you bring,next Friday?",
+    "hint": "Kata tanya 'What' + 'will' + subjek dan kata kerja + keterangan waktu.",
+    "explanation": "Kalimat tanya yang benar adalah \"What will you bring next Friday?\" (Apa yang akan kamu bawa Jumat depan?).",
+    "difficulty": 3
+  }
+]

@@ -52,6 +52,62 @@
             }
           ],
           "items_file": "items/ipas-B-03.json"
+        },
+        {
+          "id": "ipas-B-05",
+          "title": "Pancaindra dan Cara Merawatnya",
+          "kelas": 3,
+          "order": 2,
+          "skills": [
+            {
+              "id": "ipas-B-05-s1",
+              "desc": "Mengidentifikasi fungsi bagian pancaindra manusia dan cara merawat kesehatannya",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-B-05.json"
+        },
+        {
+          "id": "ipas-B-06",
+          "title": "Siklus Hidup Hewan dan Tumbuhan",
+          "kelas": 3,
+          "order": 3,
+          "skills": [
+            {
+              "id": "ipas-B-06-s1",
+              "desc": "Membedakan tahapan siklus hidup hewan dan tumbuhan serta upaya pelestariannya",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-B-06.json"
+        },
+        {
+          "id": "ipas-B-07",
+          "title": "Sumber dan Bentuk Energi di Sekitar Kita",
+          "kelas": 3,
+          "order": 4,
+          "skills": [
+            {
+              "id": "ipas-B-07-s1",
+              "desc": "Mengenal berbagai sumber dan bentuk energi serta cara menghematnya dalam kehidupan sehari-hari",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-B-07.json"
+        },
+        {
+          "id": "ipas-B-10",
+          "title": "Pelestarian Sumber Daya Alam dan Mitigasi Iklim",
+          "kelas": 4,
+          "order": 10,
+          "skills": [
+            {
+              "id": "ipas-B-10-s1",
+              "desc": "Menjelaskan pelestarian sumber daya alam dan tindakan mitigasi perubahan iklim di lingkungan sekitar",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-B-10.json"
         }
       ]
     },
@@ -73,6 +129,62 @@
             }
           ],
           "items_file": "items/ipas-B-04.json"
+        },
+        {
+          "id": "ipas-B-08",
+          "title": "Denah Lingkungan, Arah Mata Angin, dan Rambu",
+          "kelas": 3,
+          "order": 5,
+          "skills": [
+            {
+              "id": "ipas-B-08-s1",
+              "desc": "Membaca denah sederhana, menentukan arah mata angin, dan memahami arti rambu di lingkungan sekitar",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-B-08.json"
+        },
+        {
+          "id": "ipas-B-09",
+          "title": "Bentang Alam, Cuaca, dan Tradisi Daerah",
+          "kelas": 3,
+          "order": 6,
+          "skills": [
+            {
+              "id": "ipas-B-09-s1",
+              "desc": "Mengenal pengaruh bentang alam dan cuaca terhadap kehidupan serta tradisi daerah di Indonesia",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-B-09.json"
+        },
+        {
+          "id": "ipas-B-11",
+          "title": "Peta Indonesia, Kenampakan Alam, dan Sumber Daya",
+          "kelas": 4,
+          "order": 11,
+          "skills": [
+            {
+              "id": "ipas-B-11-s1",
+              "desc": "Menggunakan komponen peta Indonesia untuk mengenali letak wilayah, kenampakan alam, dan sumber daya",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-B-11.json"
+        },
+        {
+          "id": "ipas-B-12",
+          "title": "Kebutuhan Ekonomi, Uang, dan Kegiatan Jual Beli",
+          "kelas": 4,
+          "order": 12,
+          "skills": [
+            {
+              "id": "ipas-B-12-s1",
+              "desc": "Memahami kebutuhan manusia, fungsi nilai uang, kegiatan jual beli, dan cara mengelola uang dengan bijak",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-B-12.json"
         }
       ]
     }

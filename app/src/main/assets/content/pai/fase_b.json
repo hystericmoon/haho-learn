@@ -25,6 +25,199 @@
             }
           ],
           "items_file": "items/pai-B-01.json"
+        },
+        {
+          "id": "pai-B-akidah-02",
+          "title": "Mengenal Allah Maha Pencipta dan Iman kepada Kitab Allah",
+          "kelas": 3,
+          "order": 3,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-B-akidah-02-s1",
+              "desc": "Memahami kebesaran Allah sebagai Maha Pencipta dan mengimani empat kitab suci yang diturunkan Allah",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-B-akidah-02.json"
+        },
+        {
+          "id": "pai-B-akidah-03",
+          "title": "Asmaul Husna: Al-Malik, Al-Aziz, Al-Quddus, As-Salam, Al-Mu'min",
+          "kelas": 4,
+          "order": 8,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-B-akidah-03-s1",
+              "desc": "Mengenal arti dan keteladanan lima Asmaul Husna: Al-Malik, Al-Aziz, Al-Quddus, As-Salam, dan Al-Mu'min",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-B-akidah-03.json"
+        },
+        {
+          "id": "pai-B-akidah-04",
+          "title": "Iman kepada Rasul-Rasul Allah dan Sifat Mulianya",
+          "kelas": 4,
+          "order": 9,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-B-akidah-04-s1",
+              "desc": "Memahami makna iman kepada rasul Allah serta mengenal sifat wajib, sifat mustahil, dan rasul Ulul Azmi",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-B-akidah-04.json"
+        }
+      ]
+    },
+    {
+      "id": "pai-B-quran",
+      "name": "Al-Qur'an & Hadis",
+      "cp_text": "Peserta didik mampu membaca, memahami pesan pokok surah-surah pendek dan ayat pilihan dalam Al-Qur'an, serta mengenal kaidah tajwid dasar sebagai pedoman hidup seorang muslim.",
+      "topics": [
+        {
+          "id": "pai-B-quran-01",
+          "title": "Mengenal Surah Al-Alaq Ayat 1-5 dan Tajwid Dasar",
+          "kelas": 3,
+          "order": 2,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-B-quran-01-s1",
+              "desc": "Memahami kandungan Surah Al-Alaq ayat 1 sampai 5 serta mengenal hukum bacaan qalqalah dan mad tabii",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-B-quran-01.json"
+        },
+        {
+          "id": "pai-B-quran-02",
+          "title": "Pesan Pokok Surah Al-Hujurat Ayat 13 dan At-Tin",
+          "kelas": 4,
+          "order": 7,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-B-quran-02-s1",
+              "desc": "Memahami pesan pokok Surah Al-Hujurat ayat 13 tentang kemuliaan takwa dan Surah At-Tin tentang penciptaan manusia",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-B-quran-02.json"
+        }
+      ]
+    },
+    {
+      "id": "pai-B-akhlak",
+      "name": "Akhlak & Budi Pekerti",
+      "cp_text": "Peserta didik membiasakan perilaku berbakti kepada orang tua, menghormati guru dan tetangga, saling menghargai dalam keberagaman, serta menjaga lisan sesuai tuntunan Nabi Muhammad saw.",
+      "topics": [
+        {
+          "id": "pai-B-akhlak-01",
+          "title": "Berbakti kepada Orang Tua, Guru, dan Hormat Tetangga",
+          "kelas": 3,
+          "order": 4,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-B-akhlak-01-s1",
+              "desc": "Menerapkan adab berbakti kepada orang tua, memuliakan guru, dan berbuat baik kepada tetangga",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-B-akhlak-01.json"
+        },
+        {
+          "id": "pai-B-akhlak-02",
+          "title": "Indahnya Saling Menghargai dan Menjaga Lisan",
+          "kelas": 4,
+          "order": 10,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-B-akhlak-02-s1",
+              "desc": "Membiasakan sikap saling menghargai sesama dan menjaga lisan dari perkataan buruk",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-B-akhlak-02.json"
+        }
+      ]
+    },
+    {
+      "id": "pai-B-fikih",
+      "name": "Fikih & Ibadah",
+      "cp_text": "Peserta didik memahami ketentuan ibadah puasa Ramadan, tanda-tanda balig dan kewajibannya, serta tata cara salat Jumat dan salat sunah rawatib secara sahih.",
+      "topics": [
+        {
+          "id": "pai-B-fikih-01",
+          "title": "Puasa Ramadan: Syarat, Rukun, dan Hikmahnya",
+          "kelas": 3,
+          "order": 5,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-B-fikih-01-s1",
+              "desc": "Memahami syarat wajib, syarat sah, rukun, hal yang membatalkan, dan hikmah puasa Ramadan",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-B-fikih-01.json"
+        },
+        {
+          "id": "pai-B-fikih-02",
+          "title": "Tanda Balig, Salat Jumat, dan Salat Sunah Rawatib",
+          "kelas": 4,
+          "order": 11,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-B-fikih-02-s1",
+              "desc": "Mengenal tanda-tanda balig dan tanggung jawab ibadah serta ketentuan salat Jumat dan salat sunah rawatib",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-B-fikih-02.json"
+        }
+      ]
+    },
+    {
+      "id": "pai-B-sejarah",
+      "name": "Sejarah Peradaban Islam",
+      "cp_text": "Peserta didik mengenal kisah keteladanan Nabi Muhammad saw. pada masa muda hingga peristiwa hijrah ke Madinah dan membangun persaudaraan umat.",
+      "topics": [
+        {
+          "id": "pai-B-sejarah-01",
+          "title": "Kisah Nabi Muhammad di Masa Muda dan Gelar Al-Amin",
+          "kelas": 3,
+          "order": 6,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-B-sejarah-01-s1",
+              "desc": "Meneladani kejujuran, kemandirian, dan kasih sayang Nabi Muhammad saw. di masa muda",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-B-sejarah-01.json"
+        },
+        {
+          "id": "pai-B-sejarah-02",
+          "title": "Hijrah Nabi Muhammad ke Madinah dan Persaudaraan",
+          "kelas": 4,
+          "order": 12,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-B-sejarah-02-s1",
+              "desc": "Memahami kisah hijrah Nabi Muhammad saw. ke Madinah dan persaudaraan kaum Muhajirin serta Ansar",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-B-sejarah-02.json"
         }
       ]
     }

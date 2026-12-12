@@ -1,0 +1,27 @@
+{
+  "id": "sen-B-karya-05",
+  "cp_ref": "046/H/KR/2025:sen-B-menciptakan",
+  "title": "Komposisi Buah Nusantara di Atas Meja",
+  "prompt": "Susun gambar buah-buahan Nusantara seperti mangga, pisang, manggis, dan salak di dalam piring atau keranjang anyaman di atas meja! Atur benda yang lebih dekat agar tampak di depan.",
+  "audio_text": "Ayo menggambar komposisi buah Nusantara di atas meja! Susun mangga, pisang, dan manggis di dalam keranjang atau piring agar terlihat seimbang dan segar.",
+  "steps": [
+    "Tarik garis mendatar di bagian bawah bingkai sebagai tepi meja tempat wadah diletakkan.",
+    "Gambar mangkuk keramik atau keranjang anyaman di bagian tengah agak ke bawah.",
+    "Susun buah mangga, sisir pisang, dan manggis dengan sebagian buah berada di depan buah lainnya.",
+    "Tambahkan garis lipatan taplak meja atau pola anyaman pada keranjang agar tampak menarik.",
+    "Warnai buah dengan warna khasnya dan beri bayangan tipis di permukaan meja tepat di bawah wadah."
+  ],
+  "guide_type": "frame",
+  "reflection_prompts": [
+    "Buah apa saja yang kamu pilih dan bagaimana caramu menatanya agar seimbang?",
+    "Bagaimana bagian buah yang saling menutupi membuat gambarmu terlihat bertumpuk rapi?",
+    "Warna apa yang paling menonjol dalam susunan buah karyamu?"
+  ],
+  "reflection_tags": [
+    "Susunan buah seimbang",
+    "Warna buah segar",
+    "Ada efek bayangan",
+    "Keranjang terlihat detail",
+    "Karya alam benda rapi"
+  ]
+}

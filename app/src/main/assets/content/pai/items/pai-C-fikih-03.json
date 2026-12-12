@@ -1,0 +1,339 @@
+[
+  {
+    "id": "pai-C-fikih-03-q1",
+    "skill_id": "pai-C-fikih-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Dalam hukum Islam, sesuatu yang diperbolehkan oleh syariat Allah untuk dikonsumsi atau dilakukan disebut ...",
+    "audio_text": "Dalam hukum Islam, sesuatu yang diperbolehkan oleh syariat Allah untuk dikonsumsi atau dilakukan disebut apa?",
+    "options": ["Halal", "Haram", "Makruh", "Batil"],
+    "answer": "Halal",
+    "hint": "Lawan dari haram.",
+    "explanation": "Halal adalah segala sesuatu yang dibolehkan oleh Allah dan Rasul-Nya dalam syariat Islam.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-fikih-03-q2",
+    "skill_id": "pai-C-fikih-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Segala perbuatan atau makanan yang dilarang tegas oleh syariat Islam dan pelakunya berdosa disebut ...",
+    "audio_text": "Segala perbuatan atau makanan yang dilarang tegas oleh syariat Islam dan pelakunya berdosa disebut apa?",
+    "options": ["Haram", "Halal", "Sunah", "Mubah"],
+    "answer": "Haram",
+    "hint": "Menjauhinya mendapat pahala, mengerjakannya mendapat dosa.",
+    "explanation": "Haram adalah larangan tegas Allah yang wajib ditinggalkan oleh setiap muslim.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-fikih-03-q3",
+    "skill_id": "pai-C-fikih-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Menurut Surah Al-Baqarah ayat 168, makanan yang dikonsumsi umat Islam hendaknya memenuhi dua syarat, yaitu ...",
+    "audio_text": "Menurut Surah Al-Baqarah ayat seratus enam puluh delapan, makanan yang dikonsumsi umat Islam hendaknya memenuhi dua syarat, yaitu apa?",
+    "options": [
+      "Halal dan tayib (baik serta menyehatkan)",
+      "Mahal dan berasal dari luar negeri",
+      "Pedas dan berwarna mencolok",
+      "Cepat saji dan banyak pengawet"
+    ],
+    "answer": "Halal dan tayib (baik serta menyehatkan)",
+    "hint": "Halalan thayyiban.",
+    "explanation": "Islam memerintahkan kita mengonsumsi makanan yang halal secara syariat dan tayib (bersih, aman, serta bergizi).",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-fikih-03-q4",
+    "skill_id": "pai-C-fikih-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Manakah contoh makanan atau minuman yang hukumnya haram dimakan menurut Al-Qur'an?",
+    "audio_text": "Manakah contoh makanan atau minuman yang hukumnya haram dimakan menurut Al-Qur'an?",
+    "options": [
+      "Daging babi, darah, bangkai, dan minuman keras",
+      "Daging ayam yang disembelih dengan menyebut nama Allah",
+      "Ikan laut segar dan buah-buahan manis",
+      "Roti gandum dan madu lebah asli"
+    ],
+    "answer": "Daging babi, darah, bangkai, dan minuman keras",
+    "hint": "Disebutkan dalam Surah Al-Ma'idah ayat 3 dan ayat 90.",
+    "explanation": "Al-Qur'an mengharamkan bangkai, darah, daging babi, hewan yang disembelih bukan atas nama Allah, dan khamar.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-fikih-03-q5",
+    "skill_id": "pai-C-fikih-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Ibadah puasa yang dianjurkan oleh Rasulullah saw. di luar bulan Ramadan dan mendatangkan pahala jika dikerjakan disebut puasa ...",
+    "audio_text": "Ibadah puasa yang dianjurkan oleh Rasulullah saw. di luar bulan Ramadan dan mendatangkan pahala jika dikerjakan disebut puasa apa?",
+    "options": ["Sunah", "Wajib", "Qada", "Kafarat"],
+    "answer": "Sunah",
+    "hint": "Dikerjakan mendapat pahala, tidak dikerjakan tidak berdosa.",
+    "explanation": "Puasa sunah adalah puasa di luar Ramadan yang dicontohkan oleh Nabi Muhammad saw. untuk mendekatkan diri kepada Allah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-fikih-03-q6",
+    "skill_id": "pai-C-fikih-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Puasa sunah mingguan yang sering dilakukan Rasulullah saw. karena amal manusia diangkat pada dua hari tersebut adalah puasa ...",
+    "audio_text": "Puasa sunah mingguan yang sering dilakukan Rasulullah saw. karena amal manusia diangkat pada dua hari tersebut adalah puasa apa?",
+    "options": [
+      "Senin dan Kamis",
+      "Sabtu dan Minggu",
+      "Rabu dan Jumat",
+      "Selasa dan Sabtu"
+    ],
+    "answer": "Senin dan Kamis",
+    "hint": "Dilaksanakan setiap pekan pada hari pertama dan keempat kerja.",
+    "explanation": "Puasa Senin dan Kamis adalah puasa sunah mingguan yang sangat rutin dijalankan oleh Rasulullah saw.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-fikih-03-q7",
+    "skill_id": "pai-C-fikih-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Puasa sunah pada tanggal 9 Zulhijah bagi kaum muslimin yang tidak sedang melaksanakan ibadah haji disebut puasa ...",
+    "audio_text": "Puasa sunah pada tanggal sembilan Zulhijah bagi kaum muslimin yang tidak sedang melaksanakan ibadah haji disebut puasa apa?",
+    "options": ["Arafah", "Syawal", "Asyura", "Ayyamul Bidh"],
+    "answer": "Arafah",
+    "hint": "Dilaksanakan sehari sebelum Hari Raya Iduladha.",
+    "explanation": "Puasa Arafah dilaksanakan pada 9 Zulhijah dan memiliki keutamaan menghapus dosa setahun yang lalu dan setahun yang akan datang.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-fikih-03-q8",
+    "skill_id": "pai-C-fikih-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Hari yang diharamkan untuk berpuasa meskipun niatnya beribadah adalah ...",
+    "audio_text": "Hari yang diharamkan untuk berpuasa meskipun niatnya beribadah adalah hari apa?",
+    "options": [
+      "Hari Raya Idulfitri, Iduladha, dan hari tasyrik",
+      "Hari Senin dan hari Kamis di bulan Rajab",
+      "Tanggal 13, 14, dan 15 bulan Hijriah",
+      "Enam hari pada bulan Syawal"
+    ],
+    "answer": "Hari Raya Idulfitri, Iduladha, dan hari tasyrik",
+    "hint": "Hari raya dan tanggal 11, 12, 13 Zulhijah adalah hari makan dan minum serta zikir.",
+    "explanation": "Umat Islam diharamkan berpuasa pada dua hari raya (1 Syawal dan 10 Zulhijah) serta tiga hari tasyrik (11-13 Zulhijah).",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-fikih-03-q9",
+    "skill_id": "pai-C-fikih-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Seseorang membeli roti yang bahan bakunya halal, tetapi dibeli memakai uang hasil mencuri. Status roti tersebut bagi si pencuri adalah ...",
+    "audio_text": "Seseorang membeli roti yang bahan bakunya halal, tetapi dibeli memakai uang hasil mencuri. Status roti tersebut bagi si pencuri adalah bagaimana?",
+    "options": [
+      "Haram karena diperoleh melalui cara yang haram",
+      "Tetap halal sepenuhnya selama rotinya bersih",
+      "Sunah dimakan agar tidak mubazir",
+      "Wajib dibagikan kepada teman di kelas"
+    ],
+    "answer": "Haram karena diperoleh melalui cara yang haram",
+    "hint": "Kehalalan dilihat dari zat makanannya sekaligus cara memperolehnya.",
+    "explanation": "Makanan menjadi haram bukan hanya karena zatnya (haram lizatihi), tetapi juga karena cara mendapatkannya tidak sah (haram lighairihi).",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-fikih-03-q10",
+    "skill_id": "pai-C-fikih-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Puasa sunah Ayyamul Bidh dilaksanakan setiap bulan Hijriah pada tanggal ...",
+    "audio_text": "Puasa sunah Ayyamul Bidh dilaksanakan setiap bulan Hijriah pada tanggal berapa?",
+    "options": [
+      "13, 14, dan 15",
+      "1, 2, dan 3",
+      "10, 11, dan 12",
+      "27, 28, dan 29"
+    ],
+    "answer": "13, 14, dan 15",
+    "hint": "Disebut hari-hari putih karena bertepatan dengan bulan purnama.",
+    "explanation": "Puasa Ayyamul Bidh tiga hari setiap bulan pada tanggal 13, 14, dan 15 Hijriah pahalanya seperti berpuasa sepanjang masa.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-fikih-03-q11",
+    "skill_id": "pai-C-fikih-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Puasa sunah enam hari pada bulan Syawal setelah puasa Ramadan memiliki keutamaan pahala setara dengan ...",
+    "audio_text": "Puasa sunah enam hari pada bulan Syawal setelah puasa Ramadan memiliki keutamaan pahala setara dengan apa?",
+    "options": [
+      "Berpuasa selama satu tahun penuh",
+      "Berpuasa satu hari saja",
+      "Sedekah satu buah kurma",
+      "Membaca satu halaman buku"
+    ],
+    "answer": "Berpuasa selama satu tahun penuh",
+    "hint": "Satu kebaikan dibalas sepuluh kali lipat: 30 tambah 6 dikali 10 sama dengan 360 hari.",
+    "explanation": "Rasulullah saw. bersabda bahwa siapa yang berpuasa Ramadan lalu mengikutinya dengan enam hari di bulan Syawal seperti berpuasa setahun penuh.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-fikih-03-q12",
+    "skill_id": "pai-C-fikih-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Dalam kaidah fikih Islam, hukum asal segala makanan dan minuman di bumi yang bermanfaat adalah ...",
+    "audio_text": "Dalam kaidah fikih Islam, hukum asal segala makanan dan minuman di bumi yang bermanfaat adalah apa?",
+    "options": [
+      "Halal hingga ada dalil yang mengharamkannya",
+      "Haram hingga ada stempel dari guru",
+      "Makruh sepanjang tahun",
+      "Wajib dimakan setiap malam"
+    ],
+    "answer": "Halal hingga ada dalil yang mengharamkannya",
+    "hint": "Berbeda dengan ibadah khusus yang harus menunggu tuntunan dalil.",
+    "explanation": "Hukum asal muamalah dan makanan adalah mubah/halal kecuali ada dalil Al-Qur'an atau hadis yang melarangnya.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-fikih-03-q13",
+    "skill_id": "pai-C-fikih-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "match",
+    "prompt": "Pasangkan nama puasa sunah dengan waktu pelaksanaannya!",
+    "audio_text": "Pasangkan nama puasa sunah dengan waktu pelaksanaannya.",
+    "options": [
+      "Puasa Arafah=Tanggal 9 Zulhijah",
+      "Puasa Asyura=Tanggal 10 Muharam",
+      "Puasa Syawal=Enam hari setelah Idulfitri",
+      "Puasa Ayyamul Bidh=Tanggal 13 sampai 15 setiap bulan Hijriah"
+    ],
+    "answer": "Puasa Arafah=Tanggal 9 Zulhijah|Puasa Asyura=Tanggal 10 Muharam|Puasa Syawal=Enam hari setelah Idulfitri|Puasa Ayyamul Bidh=Tanggal 13 sampai 15 setiap bulan Hijriah",
+    "hint": "Cocokkan nama puasa sunah dengan kalender Hijriah.",
+    "explanation": "Arafah pada 9 Zulhijah, Asyura pada 10 Muharam, Syawal enam hari di bulan Syawal, dan Ayyamul Bidh pada tanggal 13-15 Hijriah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-fikih-03-q14",
+    "skill_id": "pai-C-fikih-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "match",
+    "prompt": "Pasangkan contoh makanan atau minuman dengan status hukumnya dalam Islam!",
+    "audio_text": "Pasangkan contoh makanan atau minuman dengan status hukumnya dalam Islam.",
+    "options": [
+      "Ikan laut dan belalang=Halal meskipun mati tanpa disembelih",
+      "Ayam disembelih membaca basmalah=Halal dan baik dikonsumsi",
+      "Minuman keras memabukkan=Haram karena merusak akal",
+      "Buah di pohon tetangga tanpa izin=Haram karena mengambil hak orang lain"
+    ],
+    "answer": "Ikan laut dan belalang=Halal meskipun mati tanpa disembelih|Ayam disembelih membaca basmalah=Halal dan baik dikonsumsi|Minuman keras memabukkan=Haram karena merusak akal|Buah di pohon tetangga tanpa izin=Haram karena mengambil hak orang lain",
+    "hint": "Ingat dua bangkai yang halal serta syarat cara memperoleh makanan.",
+    "explanation": "Ikan dan belalang halal, ayam sembelihan syar'i halal, sedangkan khamar dan harta rampasan berhukum haram.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-fikih-03-q15",
+    "skill_id": "pai-C-fikih-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "order",
+    "prompt": "Urutkan kalender waktu pelaksanaan puasa penting sepanjang tahun Hijriah dari Muharam hingga Zulhijah!",
+    "audio_text": "Urutkan kalender waktu pelaksanaan puasa penting sepanjang tahun Hijriah dari Muharam hingga Zulhijah.",
+    "options": [
+      "Puasa Arafah di bulan Zulhijah",
+      "Puasa Asyura di bulan Muharam",
+      "Puasa wajib Ramadan lalu puasa sunah Syawal"
+    ],
+    "answer": "Puasa Asyura di bulan Muharam,Puasa wajib Ramadan lalu puasa sunah Syawal,Puasa Arafah di bulan Zulhijah",
+    "hint": "Muharam adalah bulan ke-1, Ramadan ke-9, Syawal ke-10, dan Zulhijah ke-12.",
+    "explanation": "Urutan dalam kalender Hijriah adalah Muharam (Asyura), Ramadan-Syawal, kemudian Zulhijah (Arafah).",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-fikih-03-q16",
+    "skill_id": "pai-C-fikih-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "order",
+    "prompt": "Urutkan adab memilih jajanan kemasan di toko agar terjamin halal dan tayib!",
+    "audio_text": "Urutkan adab memilih jajanan kemasan di toko agar terjamin halal dan tayib.",
+    "options": [
+      "Membaca basmalah sebelum makan dengan tangan kanan",
+      "Memeriksa label halal resmi dan tanggal kedaluwarsa",
+      "Membeli dengan uang halal milik sendiri"
+    ],
+    "answer": "Memeriksa label halal resmi dan tanggal kedaluwarsa,Membeli dengan uang halal milik sendiri,Membaca basmalah sebelum makan dengan tangan kanan",
+    "hint": "Periksa kehalalan dan kelayakan produk, bayar dengan jujur, lalu berdoa saat makan.",
+    "explanation": "Teliti memeriksa logo halal dan tanggal kedaluwarsa menjaga tubuh dari makanan haram dan tidak sehat.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-fikih-03-q17",
+    "skill_id": "pai-C-fikih-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Jika seseorang lupa bahwa ia sedang berpuasa sunah lalu tidak sengaja makan atau minum, menurut tuntunan Rasulullah saw. puasanya adalah ...",
+    "audio_text": "Jika seseorang lupa bahwa ia sedang berpuasa sunah lalu tidak sengaja makan atau minum, menurut tuntunan Rasulullah saw. puasanya bagaimana?",
+    "options": [
+      "Tetap sah dan hendaknya ia berhenti makan lalu melanjutkan puasanya",
+      "Batal seketika dan wajib membayar denda besar",
+      "Boleh langsung makan lagi sampai sore hari",
+      "Harus mengulang niat puasa dari malam berikutnya saja"
+    ],
+    "answer": "Tetap sah dan hendaknya ia berhenti makan lalu melanjutkan puasanya",
+    "hint": "Allah memberi makan dan minum kepada orang yang benar-benar lupa.",
+    "explanation": "Makan atau minum karena benar-benar lupa tidak membatalkan puasa wajib maupun puasa sunah.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-fikih-03-q18",
+    "skill_id": "pai-C-fikih-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Mengapa Rasulullah saw. menganjurkan puasa sunah Tasu'a (9 Muharam) bersama puasa Asyura (10 Muharam)?",
+    "audio_text": "Mengapa Rasulullah saw. menganjurkan puasa sunah Tasu'a pada sembilan Muharam bersama puasa Asyura pada sepuluh Muharam?",
+    "options": [
+      "Untuk menyelisihi dan membedakan ibadah umat Islam dari kebiasaan kaum Yahudi pada hari itu",
+      "Karena puasa pada tanggal 10 Muharam saja tidak sah sama sekali",
+      "Agar umat Islam tidak perlu melaksanakan puasa Ramadan",
+      "Karena bulan Muharam adalah satu-satunya bulan yang ada puasanya"
+    ],
+    "answer": "Untuk menyelisihi dan membedakan ibadah umat Islam dari kebiasaan kaum Yahudi pada hari itu",
+    "hint": "Rasulullah saw. bersabda jika aku masih hidup tahun depan aku akan berpuasa pada tanggal sembilan juga.",
+    "explanation": "Mengiringi puasa Asyura (10 Muharam) dengan Tasu'a (9 Muharam) merupakan sunah untuk menjaga kekhasan ibadah umat Islam.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-fikih-03-q19",
+    "skill_id": "pai-C-fikih-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "match",
+    "prompt": "Pasangkan hikmah syariat halal-haram dan puasa sunah dengan penjelasannya!",
+    "audio_text": "Pasangkan hikmah syariat halal-haram dan puasa sunah dengan penjelasannya.",
+    "options": [
+      "Menjaga makanan halal dan tayib=Menyehatkan badan dan membuat doa mudah dikabulkan",
+      "Menjauhi khamar dan makanan haram=Melindungi akal dan menjaga kesucian hati",
+      "Membiasakan puasa sunah=Melatih sabar dan menjaga empati pada kaum miskin",
+      "Menahan diri di hari biasa=Memperkuat ketakwaan di luar bulan Ramadan"
+    ],
+    "answer": "Menjaga makanan halal dan tayib=Menyehatkan badan dan membuat doa mudah dikabulkan|Menjauhi khamar dan makanan haram=Melindungi akal dan menjaga kesucian hati|Membiasakan puasa sunah=Melatih sabar dan menjaga empati pada kaum miskin|Menahan diri di hari biasa=Memperkuat ketakwaan di luar bulan Ramadan",
+    "hint": "Cocokkan amalan dengan hikmah rohani dan jasmaninya.",
+    "explanation": "Syariat halal-haram dan puasa sunah menjaga kesucian jiwa, kesehatan raga, dan kedekatan dengan Allah.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-fikih-03-q20",
+    "skill_id": "pai-C-fikih-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "order",
+    "prompt": "Urutkan adab melaksanakan puasa sunah dari sahur hingga berbuka!",
+    "audio_text": "Urutkan adab melaksanakan puasa sunah dari sahur hingga berbuka.",
+    "options": [
+      "Menyegerakan berbuka saat magrib dan membaca doa berbuka",
+      "Makan sahur sebelum fajar disertai niat karena Allah",
+      "Menahan diri dari makan dan minum serta ucapan sia-sia sepanjang hari"
+    ],
+    "answer": "Makan sahur sebelum fajar disertai niat karena Allah,Menahan diri dari makan dan minum serta ucapan sia-sia sepanjang hari,Menyegerakan berbuka saat magrib dan membaca doa berbuka",
+    "hint": "Sahur di waktu dini hari, menjaga puasa di siang hari, lalu berbuka saat magrib.",
+    "explanation": "Sahur mengandung keberkahan, menjaga lisan menyempurnakan pahala puasa, dan menyegerakan berbuka adalah sunah Nabi saw.",
+    "difficulty": 3
+  }
+]

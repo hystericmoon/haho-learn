@@ -1,0 +1,362 @@
+[
+  {
+    "id": "ipas-B-12-q1",
+    "skill_id": "ipas-B-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Tiga kebutuhan pokok atau kebutuhan primer yang wajib dipenuhi manusia untuk bertahan hidup adalah ...",
+    "audio_text": "Tiga kebutuhan pokok atau kebutuhan primer yang wajib dipenuhi manusia untuk bertahan hidup adalah apa?",
+    "options": [
+      "Makanan, pakaian, dan tempat tinggal",
+      "Mainan, sepeda balap, dan televisi",
+      "Jam tangan mewah, perhiasan, dan tiket liburan",
+      "Konsol gim, kamera, dan sepatu baru"
+    ],
+    "answer": "Makanan, pakaian, dan tempat tinggal",
+    "hint": "Dikenal juga dengan sebutan pangan, sandang, dan papan.",
+    "explanation": "Kebutuhan primer adalah kebutuhan paling mendasar untuk hidup layak, yaitu pangan (makanan), sandang (pakaian), dan papan (rumah).",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-12-q2",
+    "skill_id": "ipas-B-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Sebelum mengenal uang, masyarakat zaman dahulu memenuhi kebutuhan dengan cara tukar-menukar barang secara langsung yang disebut ...",
+    "audio_text": "Sebelum mengenal uang, masyarakat zaman dahulu memenuhi kebutuhan dengan cara tukar-menukar barang secara langsung yang disebut apa?",
+    "options": [
+      "Barter",
+      "Menabung",
+      "Kredit",
+      "Sewa"
+    ],
+    "answer": "Barter",
+    "hint": "Misalnya menukar satu karung beras dengan dua ekor ayam.",
+    "explanation": "Barter adalah sistem jual beli tanpa uang dengan menukarkan barang atau jasa secara langsung antardua pihak.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-12-q3",
+    "skill_id": "ipas-B-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Mata uang resmi yang sah digunakan untuk bertransaksi jual beli di seluruh wilayah Indonesia adalah ...",
+    "audio_text": "Mata uang resmi yang sah digunakan untuk bertransaksi jual beli di seluruh wilayah Indonesia adalah apa?",
+    "options": [
+      "Rupiah",
+      "Ringgit",
+      "Dolar",
+      "Yen"
+    ],
+    "answer": "Rupiah",
+    "hint": "Singkatan penulisannya di depan angka harga adalah Rp.",
+    "explanation": "Rupiah adalah alat pembayaran resmi negara Indonesia yang diterbitkan oleh Bank Indonesia.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-12-q4",
+    "skill_id": "ipas-B-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Dalam kegiatan jual beli di pasar tradisional, orang yang menawarkan barang dagangan untuk memperoleh uang disebut ...",
+    "audio_text": "Dalam kegiatan jual beli di pasar tradisional, orang yang menawarkan barang dagangan untuk memperoleh uang disebut apa?",
+    "options": [
+      "Penjual",
+      "Pembeli",
+      "Penonton",
+      "Penumpang"
+    ],
+    "answer": "Penjual",
+    "hint": "Lawan transaksinya yang membayar uang untuk mendapatkan barang adalah pembeli.",
+    "explanation": "Jual beli melibatkan penjual yang menyediakan barang atau jasa dan pembeli yang membayar untuk mendapatkannya.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-12-q5",
+    "skill_id": "ipas-B-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Jika kamu membeli sebuah buku tulis seharga Rp6.000 dengan membayar selembar uang Rp10.000, maka uang kembalian yang harus kamu terima adalah ...",
+    "audio_text": "Jika kamu membeli sebuah buku tulis seharga enam ribu rupiah dengan membayar selembar uang sepuluh ribu rupiah, maka uang kembalian yang harus kamu terima adalah berapa?",
+    "options": [
+      "Rp4.000",
+      "Rp3.000",
+      "Rp5.000",
+      "Rp16.000"
+    ],
+    "answer": "Rp4.000",
+    "hint": "Kurangkan Rp10.000 dengan harga buku Rp6.000.",
+    "explanation": "Uang kembalian dihitung dari uang yang dibayarkan dikurangi harga barang: Rp10.000 dikurangi Rp6.000 sama dengan Rp4.000.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-12-q6",
+    "skill_id": "ipas-B-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Menyisihkan sebagian uang saku secara teratur ke dalam celengan atau tabungan bermanfaat untuk ...",
+    "audio_text": "Menyisihkan sebagian uang saku secara teratur ke dalam celengan atau tabungan bermanfaat untuk apa?",
+    "options": [
+      "Memiliki cadangan dana untuk kebutuhan penting di masa depan",
+      "Menghabiskan seluruh uang dalam satu hari saja",
+      "Membuat uang cepat hilang dan rusak",
+      "Membeli semua mainan meskipun tidak dibutuhkan"
+    ],
+    "answer": "Memiliki cadangan dana untuk kebutuhan penting di masa depan",
+    "hint": "Menabung melatih hidup hemat dan siap menghadapi keperluan mendadak.",
+    "explanation": "Menabung membantu kita menyiapkan dana cadangan untuk kebutuhan pendidikan atau keadaan darurat tanpa berutang.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-12-q7",
+    "skill_id": "ipas-B-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "match",
+    "prompt": "Pasangkan tingkat kebutuhan manusia dengan contohnya!",
+    "audio_text": "Pasangkan tingkat kebutuhan manusia dengan contohnya.",
+    "options": [
+      "Kebutuhan primer=Nasi, air minum, baju seragam, dan rumah",
+      "Kebutuhan sekunder=Sepeda sekolah, lemari buku, dan kipas angin",
+      "Kebutuhan tersier=Liburan ke luar negeri dan perhiasan mahal",
+      "Kebutuhan mendesak=Obat saat demam tinggi"
+    ],
+    "answer": "Kebutuhan primer=Nasi, air minum, baju seragam, dan rumah|Kebutuhan sekunder=Sepeda sekolah, lemari buku, dan kipas angin|Kebutuhan tersier=Liburan ke luar negeri dan perhiasan mahal|Kebutuhan mendesak=Obat saat demam tinggi",
+    "hint": "Urutkan dari yang wajib untuk hidup, pelengkap kenyamanan, barang mewah, dan kondisi darurat.",
+    "explanation": "Mengelompokkan kebutuhan primer, sekunder, tersier, dan mendesak membantu kita menentukan mana yang harus didahulukan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-12-q8",
+    "skill_id": "ipas-B-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "order",
+    "prompt": "Urutkan perkembangan alat tukar ekonomi manusia dari masa paling awal hingga masa kini!",
+    "audio_text": "Urutkan perkembangan alat tukar ekonomi manusia dari masa paling awal hingga masa kini.",
+    "options": [
+      "Uang barang seperti garam dan kulit kerang",
+      "Sistem barter tukar barang langsung",
+      "Pembayaran nontunai dengan kartu dan pindai kode",
+      "Uang logam dan uang kertas resmi negara"
+    ],
+    "answer": "Sistem barter tukar barang langsung,Uang barang seperti garam dan kulit kerang,Uang logam dan uang kertas resmi negara,Pembayaran nontunai dengan kartu dan pindai kode",
+    "hint": "Dimulai dari tukar barang langsung tanpa alat perantara hingga transaksi digital modern.",
+    "explanation": "Alat tukar berkembang dari barter, uang barang, uang logam dan kertas, hingga pembayaran nontunai masa kini.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-12-q9",
+    "skill_id": "ipas-B-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Salah satu kelemahan utama sistem barter sehingga masyarakat beralih menggunakan uang adalah ...",
+    "audio_text": "Salah satu kelemahan utama sistem barter sehingga masyarakat beralih menggunakan uang adalah apa?",
+    "options": [
+      "Sulit menemukan dua orang yang sama-sama saling membutuhkan barang masing-masing",
+      "Barang yang ditukar selalu berharga terlalu murah",
+      "Tidak ada makanan yang boleh ditukar di pasar",
+      "Semua barang mudah dibawa di dalam dompet kecil"
+    ],
+    "answer": "Sulit menemukan dua orang yang sama-sama saling membutuhkan barang masing-masing",
+    "hint": "Bagaimana jika pemilik ikan butuh beras, tetapi pemilik beras tidak butuh ikan?",
+    "explanation": "Barter sulit dilakukan karena menuntut kesamaan kebutuhan pada waktu bersamaan dan sulit menentukan nilai tukar yang adil.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-12-q10",
+    "skill_id": "ipas-B-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Perajin kayu membuat meja dan kursi belajar untuk dijual. Kegiatan membuat barang agar memiliki nilai guna lebih tinggi tersebut termasuk kegiatan ...",
+    "audio_text": "Perajin kayu membuat meja dan kursi belajar untuk dijual. Kegiatan membuat barang agar memiliki nilai guna lebih tinggi tersebut termasuk kegiatan apa?",
+    "options": [
+      "Produksi",
+      "Konsumsi",
+      "Tabungan",
+      "Pembelian"
+    ],
+    "answer": "Produksi",
+    "hint": "Pelakunya disebut produsen.",
+    "explanation": "Produksi adalah kegiatan menghasilkan atau menambah nilai guna suatu barang dan jasa.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-12-q11",
+    "skill_id": "ipas-B-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Kurir pengantar dan pedagang grosir yang menyalurkan buah-buahan dari kebun petani ke toko-toko di kota melakukan kegiatan ekonomi berupa ...",
+    "audio_text": "Kurir pengantar dan pedagang grosir yang menyalurkan buah-buahan dari kebun petani ke toko-toko di kota melakukan kegiatan ekonomi berupa apa?",
+    "options": [
+      "Distribusi",
+      "Produksi",
+      "Konsumsi",
+      "Barter"
+    ],
+    "answer": "Distribusi",
+    "hint": "Kegiatan ini menjembatani pembuat barang dan pemakainya.",
+    "explanation": "Distribusi adalah kegiatan menyalurkan barang atau jasa dari produsen hingga sampai ke tangan konsumen.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-12-q12",
+    "skill_id": "ipas-B-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Sari ingin membeli penghapus yang sudah habis dan pensil warna baru padahal pensil warna lamanya masih lengkap. Agar bijak mengelola uang, Sari sebaiknya ...",
+    "audio_text": "Sari ingin membeli penghapus yang sudah habis dan pensil warna baru padahal pensil warna lamanya masih lengkap. Agar bijak mengelola uang, Sari sebaiknya bagaimana?",
+    "options": [
+      "Mendahulukan membeli penghapus yang dibutuhkan dan menunda membeli pensil warna",
+      "Membeli pensil warna terlebih dahulu lalu meminjam penghapus teman",
+      "Membeli kedua barang dengan uang tabungan darurat",
+      "Tidak membeli penghapus agar uangnya langsung habis"
+    ],
+    "answer": "Mendahulukan membeli penghapus yang dibutuhkan dan menunda membeli pensil warna",
+    "hint": "Bedakan antara barang yang benar-benar diperlukan untuk belajar dan sekadar keinginan.",
+    "explanation": "Pengelolaan uang yang bijak selalu memprioritaskan kebutuhan nyata dibandingkan keinginan sesaat.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-12-q13",
+    "skill_id": "ipas-B-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Cara memeriksa keaslian uang kertas rupiah yang diajarkan oleh Bank Indonesia dikenal dengan metode 3D, yaitu ...",
+    "audio_text": "Cara memeriksa keaslian uang kertas rupiah yang diajarkan oleh Bank Indonesia dikenal dengan metode tiga D, yaitu apa?",
+    "options": [
+      "Dilihat, diraba, dan diterawang",
+      "Dilipat, dicuci, dan dijemur",
+      "Ditulis, digunting, dan ditempel",
+      "Ditimbang, diukur, dan dicium"
+    ],
+    "answer": "Dilihat, diraba, dan diterawang",
+    "hint": "Perhatikan warna cerah, bagian kasar pada angka nominal, serta tanda air di bawah cahaya.",
+    "explanation": "Metode 3D (Dilihat, Diraba, Diterawang) membantu masyarakat mengenali ciri pengaman uang rupiah asli.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-12-q14",
+    "skill_id": "ipas-B-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Ketika berbelanja di kantin sekolah saat jam istirahat yang ramai, sikap pembeli yang baik dan tertib adalah ...",
+    "audio_text": "Ketika berbelanja di kantin sekolah saat jam istirahat yang ramai, sikap pembeli yang baik dan tertib adalah bagaimana?",
+    "options": [
+      "Antre dengan tertib dan membayar sesuai harga barang",
+      "Menyerobot barisan depan agar cepat dilayani",
+      "Mengambil jajanan dahulu tanpa memberi tahu penjual",
+      "Berteriak keras memaksa penjual menurunkan harga"
+    ],
+    "answer": "Antre dengan tertib dan membayar sesuai harga barang",
+    "hint": "Menghormati giliran orang lain membuat transaksi di kantin berjalan lancar.",
+    "explanation": "Sikap jujur membayar sesuai harga dan mau antre mencerminkan etika jual beli yang baik di lingkungan sekolah.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-12-q15",
+    "skill_id": "ipas-B-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "match",
+    "prompt": "Pasangkan kegiatan ekonomi dengan contoh aktivitas pelakunya!",
+    "audio_text": "Pasangkan kegiatan ekonomi dengan contoh aktivitas pelakunya.",
+    "options": [
+      "Produksi=Penjahit membuat seragam sekolah baru",
+      "Distribusi=Sopir truk mengantar sayuran ke pasar induk",
+      "Konsumsi=Siswa makan bekal roti dan susu di kelas",
+      "Transaksi jual beli=Pembeli menyerahkan uang kepada pedagang sayur"
+    ],
+    "answer": "Produksi=Penjahit membuat seragam sekolah baru|Distribusi=Sopir truk mengantar sayuran ke pasar induk|Konsumsi=Siswa makan bekal roti dan susu di kelas|Transaksi jual beli=Pembeli menyerahkan uang kepada pedagang sayur",
+    "hint": "Cocokkan kegiatan membuat, menyalurkan, memakai, dan menukar dengan uang.",
+    "explanation": "Produksi menghasilkan barang, distribusi menyalurkannya, konsumsi menggunakannya, dan jual beli menjadi sarana pertukarannya.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-12-q16",
+    "skill_id": "ipas-B-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "order",
+    "prompt": "Urutkan perjalanan beras dari kegiatan produksi hingga konsumsi di rumah!",
+    "audio_text": "Urutkan perjalanan beras dari kegiatan produksi hingga konsumsi di rumah.",
+    "options": [
+      "Keluarga memasak nasi dan menyantapnya di meja makan",
+      "Petani menanam dan memanen padi di sawah",
+      "Pedagang mengirim karung beras ke warung dan pasar",
+      "Penggilingan padi mengolah gabah menjadi beras bersih"
+    ],
+    "answer": "Petani menanam dan memanen padi di sawah,Penggilingan padi mengolah gabah menjadi beras bersih,Pedagang mengirim karung beras ke warung dan pasar,Keluarga memasak nasi dan menyantapnya di meja makan",
+    "hint": "Ikuti jalur dari sawah (produksi), pengolahan, distribusi ke pasar, hingga konsumsi keluarga.",
+    "explanation": "Kegiatan ekonomi saling terhubung mulai dari petani sebagai produsen, penggilingan, distributor/pedagang, hingga keluarga sebagai konsumen.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-12-q17",
+    "skill_id": "ipas-B-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Bima memiliki uang saku Rp15.000 setiap hari. Ia ingin membeli tas sekolah baru seharga Rp90.000 dalam sebulan tanpa meminta tambahan kepada orang tua. Cara paling bijak yang dapat dilakukan Bima adalah ...",
+    "audio_text": "Bima memiliki uang saku lima belas ribu rupiah setiap hari. Ia ingin membeli tas sekolah baru seharga sembilan puluh ribu rupiah dalam sebulan tanpa meminta tambahan kepada orang tua. Cara paling bijak yang dapat dilakukan Bima adalah apa?",
+    "options": [
+      "Membawa bekal dari rumah dan menyisihkan Rp5.000 per hari ke celengan",
+      "Tidak makan sama sekali selama sebulan penuh di sekolah",
+      "Meminjam uang dari banyak teman kelas lalu lupa mengembalikan",
+      "Membelanjakan seluruh uang saku untuk jajanan berhadiah stiker"
+    ],
+    "answer": "Membawa bekal dari rumah dan menyisihkan Rp5.000 per hari ke celengan",
+    "hint": "Jika menyisihkan Rp5.000 sehari, dalam 18 hari sekolah Bima sudah mengumpulkan Rp90.000.",
+    "explanation": "Membawa bekal sehat dari rumah menghemat pengeluaran jajan sehingga Bima bisa menabung secara teratur dan tetap sehat.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-B-12-q18",
+    "skill_id": "ipas-B-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Mengapa bahan pembuatan uang seperti kertas khusus dan logam tahan karat lebih dipilih masyarakat daripada memakai daun atau es batu sebagai alat tukar?",
+    "audio_text": "Mengapa bahan pembuatan uang seperti kertas khusus dan logam tahan karat lebih dipilih masyarakat daripada memakai daun atau es batu sebagai alat tukar?",
+    "options": [
+      "Karena uang harus tahan lama, mudah dibawa, nilainya stabil, dan tidak cepat rusak",
+      "Karena daun dan es batu hanya ada di pulau yang berpenduduk padat",
+      "Karena uang logam dapat dimakan saat perjalanan jauh",
+      "Karena kertas uang bisa tumbuh sendiri di halaman rumah"
+    ],
+    "answer": "Karena uang harus tahan lama, mudah dibawa, nilainya stabil, dan tidak cepat rusak",
+    "hint": "Pikirkan syarat benda yang dipakai bertransaksi setiap hari oleh jutaan orang.",
+    "explanation": "Syarat utama uang adalah diterima umum, tahan lama, mudah dibawa, mudah dibagi menjadi pecahan kecil, dan nilainya terjaga.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-B-12-q19",
+    "skill_id": "ipas-B-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "match",
+    "prompt": "Pasangkan istilah keuangan sehari-hari dengan artinya bagi pelajar!",
+    "audio_text": "Pasangkan istilah keuangan sehari-hari dengan artinya bagi pelajar.",
+    "options": [
+      "Skala prioritas=Daftar urutan kebutuhan dari yang paling penting",
+      "Anggaran belanja=Rencana pembagian uang untuk pos pengeluaran dan tabungan",
+      "Keinginan=Sesuatu yang diinginkan tetapi tidak mengganggu hidup jika ditunda",
+      "Dana darurat=Uang simpanan khusus untuk keperluan mendadak"
+    ],
+    "answer": "Skala prioritas=Daftar urutan kebutuhan dari yang paling penting|Anggaran belanja=Rencana pembagian uang untuk pos pengeluaran dan tabungan|Keinginan=Sesuatu yang diinginkan tetapi tidak mengganggu hidup jika ditunda|Dana darurat=Uang simpanan khusus untuk keperluan mendadak",
+    "hint": "Pahami empat konsep dasar kecakapan mengatur keuangan pribadi.",
+    "explanation": "Membuat anggaran, menyusun skala prioritas, menahan keinginan, dan menyiapkan dana darurat melatih kebiasaan finansial bijak sejak dini.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-B-12-q20",
+    "skill_id": "ipas-B-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "order",
+    "prompt": "Urutkan langkah bijak mengelola uang setelah menerima uang saku mingguan dari orang tua!",
+    "audio_text": "Urutkan langkah bijak mengelola uang setelah menerima uang saku mingguan dari orang tua.",
+    "options": [
+      "Membelanjakan sisa anggaran hanya sesuai daftar kebutuhan yang sudah dicatat",
+      "Menyisihkan sebagian uang langsung di awal untuk ditabung dan berbagi",
+      "Mencatat jumlah uang yang diterima dan kebutuhan wajib selama seminggu",
+      "Mengevaluasi sisa uang di akhir minggu sebagai catatan minggu berikutnya"
+    ],
+    "answer": "Mencatat jumlah uang yang diterima dan kebutuhan wajib selama seminggu,Menyisihkan sebagian uang langsung di awal untuk ditabung dan berbagi,Membelanjakan sisa anggaran hanya sesuai daftar kebutuhan yang sudah dicatat,Mengevaluasi sisa uang di akhir minggu sebagai catatan minggu berikutnya",
+    "hint": "Catat dulu uang dan kebutuhan, sisihkan tabungan di awal, belanja sesuai rencana, lalu evaluasi.",
+    "explanation": "Menyisihkan tabungan di awal sebelum berbelanja memastikan uang tidak habis hanya untuk keinginan sesaat.",
+    "difficulty": 3
+  }
+]

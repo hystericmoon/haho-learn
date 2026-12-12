@@ -1,0 +1,19 @@
+{
+  "id": "sen-C-karya-05",
+  "cp_ref": "046/H/KR/2025:sen-C-menciptakan",
+  "title": "Desain Sampul Buku Cerita Nusantara",
+  "prompt": "Buat desain sampul depan buku cerita bertema keindahan alam Nusantara lengkap dengan judul yang jelas, ornamen tepi, dan ilustrasi pemandangan!",
+  "audio_text": "Buat desain sampul depan buku cerita bertema keindahan alam Nusantara. Lengkapi dengan judul yang jelas, ornamen tepi, dan ilustrasi pemandangan.",
+  "steps": [
+    "Sisakan ruang di bagian atas atau tengah bingkai khusus untuk menulis judul buku dengan huruf tebal yang mudah dibaca.",
+    "Gambar ilustrasi utama bertema Nusantara, seperti perahu layar, gunung berapi, atau rumah adat di tengah pepohonan.",
+    "Tambahkan bingkai dekoratif bermotif sulur daun atau pola batik sederhana di sekeliling tepi sampul.",
+    "Warnai latar belakang dan huruf judul dengan warna yang saling kontras agar judul buku langsung terlihat."
+  ],
+  "guide_type": "frame",
+  "reflection_prompts": [
+    "Mengapa kamu memilih susunan tata letak dan warna judul tersebut untuk sampul bukumu?",
+    "Unsur alam atau bangunan Nusantara apa yang menjadi fokus utama pada sampulmu?"
+  ],
+  "reflection_tags": ["Judul mudah dibaca", "Tata letak seimbang", "Nuansa Nusantara kuat", "Ilustrasi menarik"]
+}

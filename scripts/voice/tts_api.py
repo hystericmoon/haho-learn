@@ -55,9 +55,31 @@ def write_audio(path, raw, mime):
 def err_detail(e):
     try:
         body = json.loads(e.read().decode("utf-8", "replace"))
-        return body.get("error", {}).get("message", "")[:200]
+        return body.get("error", {}).get("message", "")[:500]
     except Exception:
         return ""
+
+
+def parse_429(e):
+    try:
+        body = json.loads(e.read().decode("utf-8", "replace"))
+    except Exception:
+        return "", [], None
+    err = body.get("error", {})
+    msg = err.get("message", "")
+    quota_ids = []
+    retry_sec = None
+    for d in err.get("details", []):
+        for v in d.get("violations", []):
+            qid = v.get("quotaId", "")
+            if qid:
+                quota_ids.append(qid)
+        if "retryDelay" in d:
+            try:
+                retry_sec = float(str(d["retryDelay"]).rstrip("s"))
+            except ValueError:
+                pass
+    return msg, quota_ids, retry_sec
 
 
 def main():
@@ -82,7 +104,7 @@ def main():
     if args.batch:
         todo = [args.batch] if not (INCOMING / f"{args.batch}.wav").exists() else []
     else:
-        todo = [n for n, s in sorted(st["batches"].items())
+        todo = [n for n, s in sorted(st["batches"].items(), key=lambda kv: int(kv[0]))
                 if s == "open" and not (INCOMING / f"{n}.wav").exists()]
     sent = 0
     pos = 0
@@ -91,6 +113,7 @@ def main():
             break
         print(f"=== Using model: {model} ===", flush=True)
         model_sent = 0
+        rpm_retries = 0
         while pos < len(todo):
             if args.max is not None and sent >= args.max:
                 break
@@ -100,13 +123,28 @@ def main():
             text = (BATCHES / f"{n}.txt").read_text(encoding="utf-8")
             try:
                 raw, mime = synth(text, key, model, args.voice)
+                rpm_retries = 0
             except urllib.error.HTTPError as e:
-                detail = err_detail(e)
                 if e.code == 429:
+                    msg, qids, retry_sec = parse_429(e)
+                    is_daily = any("perday" in q.lower() or "per_day" in q.lower() for q in qids)
+                    is_minute = (not is_daily) and (
+                        any("perminute" in q.lower() or "minute" in q.lower() for q in qids)
+                        or (retry_sec is not None and retry_sec <= 120)
+                    )
+                    if is_minute and rpm_retries < 3:
+                        wait = max(retry_sec or 65.0, 15.0) + 2.0
+                        rpm_retries += 1
+                        print(f"Rate limit (per-minute) on {model} ({', '.join(qids) or '429'}); waiting {wait:.0f}s (retry {rpm_retries}/3)...", flush=True)
+                        time.sleep(wait)
+                        continue
                     print(f"Quota reached (429) on {model} after {model_sent} batches.", flush=True)
-                    if detail:
-                        print(f"  detail: {detail}", flush=True)
+                    if qids:
+                        print(f"  quotaIds: {', '.join(qids)}", flush=True)
+                    if msg:
+                        print(f"  detail: {msg[:400]}", flush=True)
                     break
+                detail = err_detail(e)
                 print(f"Batch {n} ({model}): HTTP {e.code}. Stopping. Remaining: {len(todo) - pos}.", flush=True)
                 if detail:
                     print(f"  detail: {detail}", flush=True)

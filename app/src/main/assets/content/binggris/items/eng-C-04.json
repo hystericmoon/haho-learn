@@ -1,0 +1,317 @@
+[
+  {
+    "id": "eng-C-04-q1",
+    "skill_id": "eng-C-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "\"How much is a bowl of bakso?\" Arti kalimat tanya tersebut adalah ...",
+    "audio_text": "How much is a bowl of bakso?",
+    "options": [
+      "Berapa harga semangkuk bakso?",
+      "Di mana warung bakso itu?",
+      "Siapa yang suka makan bakso?",
+      "Apa rasa semangkuk bakso itu?"
+    ],
+    "answer": "Berapa harga semangkuk bakso?",
+    "hint": "Ungkapan \"How much is ...\" digunakan untuk menanyakan harga.",
+    "explanation": "\"How much is ...?\" dipakai saat menanyakan harga sebuah barang atau makanan.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-04-q2",
+    "skill_id": "eng-C-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "Harga segelas es teh adalah Rp3.000. Dalam bahasa Inggris, 3.000 disebut ...",
+    "audio_text": "A glass of iced tea is three thousand rupiahs.",
+    "options": [
+      "three thousand",
+      "three hundred",
+      "thirteen thousand",
+      "thirty thousand"
+    ],
+    "answer": "three thousand",
+    "hint": "Kata 'thousand' berarti ribu.",
+    "explanation": "Three = 3 dan thousand = ribu, jadi three thousand adalah tiga ribu (3.000).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-04-q3",
+    "skill_id": "eng-C-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "\"A plate of fried rice is ten thousand rupiahs.\" Harga sepiring nasi goreng tersebut adalah ...",
+    "audio_text": "A plate of fried rice is ten thousand rupiahs.",
+    "options": ["Rp10.000", "Rp1.000", "Rp12.000", "Rp20.000"],
+    "answer": "Rp10.000",
+    "hint": "Ten = sepuluh, thousand = ribu.",
+    "explanation": "Ten thousand rupiahs berarti sepuluh ribu rupiah atau Rp10.000.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-04-q4",
+    "skill_id": "eng-C-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "Di kantin sekolah, penjual menyerahkan makanan sambil berkata: \"Here you are.\" Jawaban sopan yang tepat adalah ...",
+    "audio_text": "Seller: Here you are. Buyer: Thank you.",
+    "options": ["Thank you.", "How much?", "No, I don't.", "Excuse me."],
+    "answer": "Thank you.",
+    "hint": "Saat menerima makanan dari penjual, ucapkan terima kasih.",
+    "explanation": "Ketika seseorang berkata \"Here you are\" (Ini pesananmu), jawaban sopan adalah \"Thank you\" (Terima kasih).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-04-q5",
+    "skill_id": "eng-C-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "Lima ribu rupiah dalam bahasa Inggris ditulis ...",
+    "audio_text": "Five thousand rupiahs.",
+    "options": [
+      "five thousand rupiahs",
+      "five hundred rupiahs",
+      "fifteen thousand rupiahs",
+      "fifty thousand rupiahs"
+    ],
+    "answer": "five thousand rupiahs",
+    "hint": "Lima = five, ribu = thousand.",
+    "explanation": "Lima ribu rupiah dalam bahasa Inggris adalah five thousand rupiahs.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-04-q6",
+    "skill_id": "eng-C-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "\"Edo buys a pencil for two thousand rupiahs.\" Di mana Edo biasanya membeli makanan saat jam istirahat sekolah?",
+    "audio_text": "Where do students usually buy snacks during school break? At the canteen.",
+    "options": ["At the canteen", "In the bathroom", "On the roof", "At the hospital"],
+    "answer": "At the canteen",
+    "hint": "Tempat siswa membeli jajanan dan minuman di sekolah adalah kantin.",
+    "explanation": "Canteen berarti kantin, tempat siswa membeli makanan dan minuman di sekolah.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-04-q7",
+    "skill_id": "eng-C-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "match",
+    "prompt": "Pasangkan angka harga dalam bahasa Inggris dengan nominal rupiahnya!",
+    "audio_text": "Match the prices: two thousand, five thousand, ten thousand, twenty thousand.",
+    "options": [
+      "two thousand=Rp2.000",
+      "five thousand=Rp5.000",
+      "ten thousand=Rp10.000",
+      "twenty thousand=Rp20.000"
+    ],
+    "answer": "two thousand=Rp2.000|five thousand=Rp5.000|ten thousand=Rp10.000|twenty thousand=Rp20.000",
+    "hint": "Two = 2, five = 5, ten = 10, twenty = 20, dan thousand = ribu.",
+    "explanation": "Two thousand = Rp2.000, five thousand = Rp5.000, ten thousand = Rp10.000, dan twenty thousand = Rp20.000.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-04-q8",
+    "skill_id": "eng-C-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "order",
+    "prompt": "Susun kata-kata ini menjadi kalimat tanya harga yang benar!",
+    "audio_text": "Arrange the question: How much is the bread?",
+    "options": ["is", "How much", "the bread?"],
+    "answer": "How much,is,the bread?",
+    "hint": "Mulai dari kata tanya 'How much', lalu 'is', kemudian nama barangnya.",
+    "explanation": "Kalimat tanya yang benar adalah \"How much is the bread?\" (Berapa harga roti itu?).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-04-q9",
+    "skill_id": "eng-C-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "\"A glass of orange juice is seven thousand five hundred rupiahs.\" Nominal harga jus jeruk tersebut adalah ...",
+    "audio_text": "A glass of orange juice is seven thousand five hundred rupiahs.",
+    "options": ["Rp7.500", "Rp7.000", "Rp5.700", "Rp17.500"],
+    "answer": "Rp7.500",
+    "hint": "Seven thousand = 7.000, five hundred = 500.",
+    "explanation": "Seven thousand five hundred rupiahs berarti tujuh ribu lima ratus rupiah atau Rp7.500.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-04-q10",
+    "skill_id": "eng-C-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "Baca dialog: \"Siti: Can I have a bowl of soto, please? Seller: Sure, it is twelve thousand rupiahs.\" Berapa uang yang harus Siti bayar?",
+    "audio_text": "Siti: Can I have a bowl of soto, please? Seller: Sure, it is twelve thousand rupiahs.",
+    "options": ["Rp12.000", "Rp2.000", "Rp20.000", "Rp11.000"],
+    "answer": "Rp12.000",
+    "hint": "Twelve berarti dua belas.",
+    "explanation": "Twelve thousand rupiahs berarti dua belas ribu rupiah (Rp12.000).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-04-q11",
+    "skill_id": "eng-C-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "Jika sebuah buku harganya 'expensive', artinya harga buku itu ...",
+    "audio_text": "The book is expensive.",
+    "options": ["Mahal", "Murah", "Gratis", "Rusak"],
+    "answer": "Mahal",
+    "hint": "Lawan kata dari cheap (murah) adalah expensive.",
+    "explanation": "Expensive artinya mahal, sedangkan cheap artinya murah.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-04-q12",
+    "skill_id": "eng-C-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "Beni membeli dua roti seharga Rp4.000 per buah. Kalimat bahasa Inggris yang benar untuk total harganya adalah ...",
+    "audio_text": "Beni buys two breads. The total price is eight thousand rupiahs.",
+    "options": [
+      "The total is eight thousand rupiahs.",
+      "The total is four thousand rupiahs.",
+      "The total is six thousand rupiahs.",
+      "The total is eighteen thousand rupiahs."
+    ],
+    "answer": "The total is eight thousand rupiahs.",
+    "hint": "2 × 4.000 = 8.000. Delapan = eight.",
+    "explanation": "Dua roti masing-masing Rp4.000 berjumlah Rp8.000 (eight thousand rupiahs).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-04-q13",
+    "skill_id": "eng-C-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "Udin ingin membeli dua gelas es jeruk. Karena bendanya lebih dari satu (jamak), kalimat tanyanya memakai ...",
+    "audio_text": "How much are two glasses of iced orange?",
+    "options": [
+      "How much are two glasses of iced orange?",
+      "How much is two glass of iced orange?",
+      "How many is two glasses of iced orange?",
+      "What time is two glasses of iced orange?"
+    ],
+    "answer": "How much are two glasses of iced orange?",
+    "hint": "Untuk benda jamak (two glasses), gunakan 'are', bukan 'is'.",
+    "explanation": "Menanyakan harga benda jamak memakai \"How much are ...?\", dan kata glass menjadi glasses.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-04-q14",
+    "skill_id": "eng-C-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "\"Here is your change, five thousand rupiahs.\" Arti kata 'change' dalam jual beli di kantin adalah ...",
+    "audio_text": "Here is your change, five thousand rupiahs.",
+    "options": [
+      "Uang kembalian",
+      "Uang saku",
+      "Daftar menu",
+      "Bon belanja"
+    ],
+    "answer": "Uang kembalian",
+    "hint": "Penjual mengembalikan sisa uang setelah kamu membayar.",
+    "explanation": "Dalam konteks belanja, 'change' berarti uang kembalian.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-04-q15",
+    "skill_id": "eng-C-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "match",
+    "prompt": "Pasangkan ungkapan saat berbelanja di kantin dengan artinya!",
+    "audio_text": "Match the canteen expressions: How much is it, Can I have, Here is the money, Keep the change.",
+    "options": [
+      "How much is it?=Berapa harganya?",
+      "Can I have a sandwich?=Bolehkah saya beli roti lapis?",
+      "Here is the money.=Ini uangnya.",
+      "Keep the change.=Ambil saja kembaliannya."
+    ],
+    "answer": "How much is it?=Berapa harganya?|Can I have a sandwich?=Bolehkah saya beli roti lapis?|Here is the money.=Ini uangnya.|Keep the change.=Ambil saja kembaliannya.",
+    "hint": "Cocokkan kata kunci seperti much (harga), money (uang), dan change (kembalian).",
+    "explanation": "Keempat ungkapan ini sangat berguna saat melakukan transaksi di kantin sekolah.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-04-q16",
+    "skill_id": "eng-C-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "order",
+    "prompt": "Susun menjadi kalimat lengkap tentang harga semangkuk bakso!",
+    "audio_text": "Arrange the sentence: It is fifteen thousand rupiahs.",
+    "options": ["fifteen thousand", "is", "It", "rupiahs."],
+    "answer": "It,is,fifteen thousand,rupiahs.",
+    "hint": "Mulai dengan 'It', lalu 'is', diikuti angkanya dan kata 'rupiahs.'.",
+    "explanation": "Kalimat yang benar adalah \"It is fifteen thousand rupiahs.\" (Harganya lima belas ribu rupiah.).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-04-q17",
+    "skill_id": "eng-C-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "Baca menu kantin: \"Fried rice: Rp12.000, Chicken noodles: Rp10.000, Iced tea: Rp3.000, Mineral water: Rp2.500.\" Dayu memesan semangkuk mi ayam dan segelas es teh. Berapa total bayarnya?",
+    "audio_text": "Menu: Fried rice twelve thousand, Chicken noodles ten thousand, Iced tea three thousand. Dayu orders chicken noodles and iced tea.",
+    "options": [
+      "Thirteen thousand rupiahs",
+      "Fifteen thousand rupiahs",
+      "Twelve thousand five hundred rupiahs",
+      "Ten thousand three hundred rupiahs"
+    ],
+    "answer": "Thirteen thousand rupiahs",
+    "hint": "Chicken noodles Rp10.000 + Iced tea Rp3.000 = Rp13.000.",
+    "explanation": "Rp10.000 + Rp3.000 = Rp13.000, yang dalam bahasa Inggris disebut thirteen thousand rupiahs.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-C-04-q18",
+    "skill_id": "eng-C-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "Baca cerita: \"Rani has twenty thousand rupiahs. She buys a plate of fried rice for twelve thousand rupiahs and a bottle of water for three thousand rupiahs.\" Berapa sisa uang kembalian Rani?",
+    "audio_text": "Rani has twenty thousand rupiahs. She spends twelve thousand and three thousand rupiahs.",
+    "options": [
+      "Five thousand rupiahs",
+      "Eight thousand rupiahs",
+      "Fifteen thousand rupiahs",
+      "Three thousand rupiahs"
+    ],
+    "answer": "Five thousand rupiahs",
+    "hint": "Total belanja: Rp12.000 + Rp3.000 = Rp15.000. Kurangkan dari Rp20.000.",
+    "explanation": "Rp20.000 - (Rp12.000 + Rp3.000) = Rp5.000 atau five thousand rupiahs.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-C-04-q19",
+    "skill_id": "eng-C-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "match",
+    "prompt": "Pasangkan nominal rupiah yang lebih rumit dengan penulisan bahasa Inggrisnya!",
+    "audio_text": "Match the prices: Rp11.500, Rp14.000, Rp25.000, Rp50.000.",
+    "options": [
+      "Rp11.500=eleven thousand five hundred",
+      "Rp14.000=fourteen thousand",
+      "Rp25.000=twenty-five thousand",
+      "Rp50.000=fifty thousand"
+    ],
+    "answer": "Rp11.500=eleven thousand five hundred|Rp14.000=fourteen thousand|Rp25.000=twenty-five thousand|Rp50.000=fifty thousand",
+    "hint": "Eleven = 11, fourteen = 14, twenty-five = 25, fifty = 50.",
+    "explanation": "Rp11.500 = eleven thousand five hundred, Rp14.000 = fourteen thousand, Rp25.000 = twenty-five thousand, Rp50.000 = fifty thousand.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-C-04-q20",
+    "skill_id": "eng-C-04-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "order",
+    "prompt": "Susun menjadi kalimat sopan saat memesan makanan di kantin!",
+    "audio_text": "Arrange the polite order: May I have two fried bananas?",
+    "options": ["two", "May I", "fried bananas?", "have"],
+    "answer": "May I,have,two,fried bananas?",
+    "hint": "Mulai dengan ungkapan izin 'May I', lalu 'have', jumlahnya, dan makanannya.",
+    "explanation": "Kalimat yang benar adalah \"May I have two fried bananas?\" (Bolehkah saya memesan dua pisang goreng?).",
+    "difficulty": 3
+  }
+]

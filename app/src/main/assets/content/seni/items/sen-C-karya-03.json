@@ -1,0 +1,19 @@
+{
+  "id": "sen-C-karya-03",
+  "cp_ref": "046/H/KR/2025:sen-C-menciptakan",
+  "title": "Prinsip Ritme pada Pola Ubin Geometris",
+  "prompt": "Rancang pola ubin lantai bermotif geometris yang memiliki ritme teratur dari pengulangan persegi, segitiga, dan lengkungan!",
+  "audio_text": "Rancang pola ubin lantai bermotif geometris yang memiliki ritme teratur. Padukan pengulangan persegi, segitiga, dan garis lengkung.",
+  "steps": [
+    "Gunakan garis bantu kotak untuk membagi bidang gambar menjadi beberapa petak ubin berukuran sama.",
+    "Buat satu motif dasar di petak pertama dari gabungan persegi, belah ketupat, atau garis lengkung.",
+    "Ulangi motif dasar tersebut secara teratur ke seluruh petak agar terbentuk ritme yang rapi.",
+    "Warnai pola dengan dua hingga tiga warna kontras secara bergantian, misalnya biru tua, kuning emas, dan cokelat."
+  ],
+  "guide_type": "grid",
+  "reflection_prompts": [
+    "Jenis ritme apa yang kamu gunakan pada pola ubinmu, pengulangan sama persis atau selang-seling?",
+    "Bagaimana perpaduan warna membantu pola ubinmu terlihat lebih rapi dan menarik?"
+  ],
+  "reflection_tags": ["Ritme ubin teratur", "Bentuk geometris rapi", "Perpaduan warna kontras", "Desain seimbang"]
+}

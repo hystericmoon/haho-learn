@@ -1,0 +1,21 @@
+{
+  "id": "sen-A-karya-10",
+  "cp_ref": "046/H/KR/2025:sen-A-menciptakan",
+  "title": "Stempel Pola Geometris Warna Primer dan Sekunder",
+  "prompt": "Lihat kotak-kotak kisi di kanvas! Ayo membuat karya seperti cap stempel pola geometris dengan mengulang bentuk segitiga, persegi, dan lingkaran memakai warna primer dan sekunder.",
+  "audio_text": "Lihat kotak-kotak kisi di kanvas! Ayo membuat pola stempel bangun datar yang berulang memakai warna merah, kuning, biru, serta warna campurannya.",
+  "steps": [
+    "Perhatikan petak-petak kisi sebagai tempat menempelkan cap stempel geometris secara teratur.",
+    "Gambar bentuk lingkaran, segitiga, dan persegi di beberapa kotak sebagai cap warna primer: merah, kuning, dan biru.",
+    "Tambahkan bentuk yang sama di kotak sebelahnya dengan warna sekunder: hijau, jingga, dan ungu.",
+    "Ulangi susunan warna primer dan sekunder secara berselang-seling hingga semua petak terisi penuh.",
+    "Periksa kembali pola barismu agar jarak dan ukurannya tampak serasi."
+  ],
+  "guide_type": "grid",
+  "reflection_prompts": [
+    "Bentuk bangun datar apa saja yang kamu ulang pada pola stempelmu?",
+    "Warna primer dan warna sekunder apa yang terlihat paling kontras di karyamu?",
+    "Apakah susunan polamu sudah teratur dari baris ke baris?"
+  ],
+  "reflection_tags": ["Polanya teratur", "Warna primer cerah", "Warna sekunder serasi", "Bentuk geometris rapi", "Teliti mengisi kisi"]
+}

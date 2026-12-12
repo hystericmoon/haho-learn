@@ -1,0 +1,21 @@
+{
+  "id": "sen-C-karya-06",
+  "cp_ref": "046/H/KR/2025:sen-C-menciptakan",
+  "title": "Ragam Hias Songket Simetris Emas dan Merah",
+  "prompt": "Ciptakan pola kain songket simetris dengan memadukan motif pucuk rebung, bunga bintang delapan sudut, dan warna merah marun serta kuning emas!",
+  "audio_text": "Ciptakan pola kain songket simetris dengan motif pucuk rebung dan bunga bintang delapan sudut. Gunakan paduan warna merah marun dan kuning emas.",
+  "steps": [
+    "Manfaatkan garis bantu simetri di tengah layar untuk menjaga keseimbangan sisi kiri dan kanan pola.",
+    "Gambar deretan segitiga pucuk rebung berderet rapi di bagian atas dan bawah bidang kain.",
+    "Buat motif bunga bintang delapan sudut atau belah ketupat bertingkat tepat di bagian tengah.",
+    "Isi ruang di sela-sela motif utama dengan titik-titik kecil dan garis sejajar berirama.",
+    "Warnai motif hiasan dengan kuning emas cerah di atas dasar kain berwarna merah marun atau cokelat tua."
+  ],
+  "guide_type": "symmetry",
+  "reflection_prompts": [
+    "Bagaimana garis bantu simetri membantumu menjaga kesamaan motif di sisi kiri dan kanan?",
+    "Motif songket mana yang paling menantang untuk digambar secara rapi?",
+    "Mengapa warna kuning emas terlihat menonjol di atas warna merah marun?"
+  ],
+  "reflection_tags": ["Simetri kanan kiri rapi", "Motif songket detail", "Warna emas menonjol", "Kaya ragam hias", "Bangga budaya lokal"]
+}

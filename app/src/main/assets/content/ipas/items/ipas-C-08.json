@@ -1,0 +1,359 @@
+[
+  {
+    "id": "ipas-C-08-q1",
+    "skill_id": "ipas-C-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Secara geografis, wilayah Indonesia terletak di posisi silang antara dua benua, yaitu ...",
+    "audio_text": "Secara geografis, wilayah Indonesia terletak di antara dua benua apa?",
+    "options": [
+      "Benua Asia dan Benua Australia",
+      "Benua Eropa dan Benua Afrika",
+      "Benua Amerika dan Benua Eropa",
+      "Benua Afrika dan Benua Antarktika"
+    ],
+    "answer": "Benua Asia dan Benua Australia",
+    "hint": "Satu benua berada di sebelah utara-barat laut Indonesia, satu lagi di selatan-tenggara.",
+    "explanation": "Letak geografis Indonesia diapit oleh Benua Asia di sebelah barat laut dan Benua Australia di sebelah tenggara.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-08-q2",
+    "skill_id": "ipas-C-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Dua samudra luas yang mengapit wilayah kepulauan Indonesia adalah ...",
+    "audio_text": "Dua samudra luas yang mengapit wilayah kepulauan Indonesia adalah?",
+    "options": [
+      "Samudra Hindia dan Samudra Pasifik",
+      "Samudra Atlantik dan Samudra Arktik",
+      "Samudra Pasifik dan Samudra Atlantik",
+      "Samudra Hindia dan Samudra Arktik"
+    ],
+    "answer": "Samudra Hindia dan Samudra Pasifik",
+    "hint": "Satu samudra di selatan-barat Pulau Sumatra dan Jawa, satu lagi di timur laut Papua.",
+    "explanation": "Indonesia diapit oleh Samudra Hindia di sebelah barat dan selatan serta Samudra Pasifik di sebelah timur laut.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-08-q3",
+    "skill_id": "ipas-C-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "match",
+    "prompt": "Pasangkan julukan bagi negara Indonesia dengan alasan geografisnya!",
+    "audio_text": "Pasangkan julukan bagi negara Indonesia dengan alasan geografisnya.",
+    "options": [
+      "Negara maritim=Sebagian besar wilayahnya berupa perairan laut yang menghubungkan ribuan pulau",
+      "Negara agraris=Tanahnya subur sehingga banyak penduduk bermata pencaharian sebagai petani",
+      "Negara kepulauan=Terdiri atas belasan ribu pulau yang tersebar dari Sabang sampai Merauke"
+    ],
+    "answer": "Negara maritim=Sebagian besar wilayahnya berupa perairan laut yang menghubungkan ribuan pulau|Negara agraris=Tanahnya subur sehingga banyak penduduk bermata pencaharian sebagai petani|Negara kepulauan=Terdiri atas belasan ribu pulau yang tersebar dari Sabang sampai Merauke",
+    "hint": "Maritim berkaitan dengan laut, sedangkan agraris berkaitan dengan pertanian.",
+    "explanation": "Indonesia memiliki wilayah laut yang luas sekaligus daratan subur di antara ribuan pulau sehingga dikenal sebagai negara kepulauan, maritim, dan agraris.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-08-q4",
+    "skill_id": "ipas-C-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Komponen peta yang berfungsi menjelaskan arti gambar atau warna seperti garis biru sungai dan segitiga gunung disebut ...",
+    "audio_text": "Komponen peta yang menjelaskan arti simbol, gambar, atau warna pada peta disebut apa?",
+    "options": [
+      "Legenda",
+      "Skala peta",
+      "Arah mata angin",
+      "Garis lintang"
+    ],
+    "answer": "Legenda",
+    "hint": "Kotak keterangan ini biasanya berada di sudut bawah peta.",
+    "explanation": "Legenda memuat daftar simbol beserta keterangannya agar pembaca mudah memahami isi peta.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-08-q5",
+    "skill_id": "ipas-C-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Pada peta berwarna, wilayah perairan laut dalam umumnya digambarkan menggunakan warna ...",
+    "audio_text": "Pada peta berwarna, wilayah perairan laut dalam umumnya digambarkan memakai warna apa?",
+    "options": [
+      "Biru tua",
+      "Hijau muda",
+      "Kuning cerah",
+      "Cokelat tua"
+    ],
+    "answer": "Biru tua",
+    "hint": "Semakin dalam laut, warna birunya semakin gelap.",
+    "explanation": "Dalam tata warna peta, hijau menandakan dataran rendah, cokelat menandakan pegunungan tinggi, dan biru tua menandakan laut dalam.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-08-q6",
+    "skill_id": "ipas-C-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "order",
+    "prompt": "Urutkan kegiatan ekonomi mulai dari menghasilkan barang hingga barang dipakai oleh pembeli!",
+    "audio_text": "Urutkan kegiatan ekonomi dari menghasilkan barang hingga barang dipakai oleh pembeli.",
+    "options": [
+      "Konsumsi",
+      "Produksi",
+      "Distribusi"
+    ],
+    "answer": "Produksi,Distribusi,Konsumsi",
+    "hint": "Barang dibuat dahulu, disalurkan ke pasar, lalu digunakan.",
+    "explanation": "Tiga kegiatan ekonomi utama berurutan mulai dari produksi (membuat barang), distribusi (menyalurkan), hingga konsumsi (menggunakan).",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-08-q7",
+    "skill_id": "ipas-C-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Penduduk yang tinggal di daerah dataran tinggi berhawa sejuk umumnya memanfaatkan lahannya untuk usaha ekonomi berupa ...",
+    "audio_text": "Penduduk di daerah dataran tinggi berhawa sejuk umumnya memanfaatkan lahannya untuk usaha ekonomi apa?",
+    "options": [
+      "Perkebunan teh, kopi, dan sayur-mayur",
+      "Tambak garam dan penangkapan tuna laut dalam",
+      "Budi daya rumput laut di terumbu karang",
+      "Pelabuhan kapal peti kemas antarpulau"
+    ],
+    "answer": "Perkebunan teh, kopi, dan sayur-mayur",
+    "hint": "Tanaman seperti teh dan kubis tumbuh baik di udara sejuk pegunungan.",
+    "explanation": "Kondisi geografis dataran tinggi yang sejuk dan subur sangat cocok untuk perkebunan teh, kopi, stroberi, serta sayuran.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-08-q8",
+    "skill_id": "ipas-C-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Orang atau pihak yang menyalurkan hasil tangkapan ikan dari nelayan di pelabuhan menuju pasar-pasar di kota disebut ...",
+    "audio_text": "Pihak yang menyalurkan barang dari produsen menuju pasar dan pembeli disebut apa?",
+    "options": [
+      "Distributor",
+      "Produsen",
+      "Konsumen",
+      "Kolektor"
+    ],
+    "answer": "Distributor",
+    "hint": "Mereka menjalankan kegiatan penyaluran atau distribusi.",
+    "explanation": "Distributor bertugas mengantar dan menyalurkan barang dari produsen (seperti nelayan atau petani) agar sampai ke tangan konsumen.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-08-q9",
+    "skill_id": "ipas-C-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Mengapa letak geografis Indonesia di persimpangan dua benua dan dua samudra memberi keuntungan besar bagi perekonomian bangsa?",
+    "audio_text": "Mengapa letak geografis Indonesia di persimpangan dua benua dan dua samudra memberi keuntungan ekonomi?",
+    "options": [
+      "Menjadi jalur pelayaran dan perdagangan internasional yang ramai dilewati kapal dunia",
+      "Membuat Indonesia tidak pernah mengalami musim hujan sepanjang tahun",
+      "Menjadikan seluruh wilayah daratan Indonesia tertutup salju abadi",
+      "Menutup akses kapal dagang agar tidak masuk ke perairan Nusantara"
+    ],
+    "answer": "Menjadi jalur pelayaran dan perdagangan internasional yang ramai dilewati kapal dunia",
+    "hint": "Kapal dagang antara Asia Timur, Australia, dan Eropa sering melewati perairan Indonesia.",
+    "explanation": "Posisi silang menjadikan perairan Indonesia jalur perdagangan laut yang strategis sehingga pelabuhan dan sektor maritim berkembang pesat.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-08-q10",
+    "skill_id": "ipas-C-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "match",
+    "prompt": "Pasangkan wilayah bentang alam berikut dengan potensi ekonomi unggulannya!",
+    "audio_text": "Pasangkan wilayah bentang alam dengan potensi ekonomi unggulannya.",
+    "options": [
+      "Pesisir pantai=Nelayan, tambak garam, dan budi daya rumput laut",
+      "Dataran rendah=Pertanian padi, industri, dan pusat perdagangan",
+      "Dataran tinggi=Perkebunan teh, sayuran, dan wisata alam pegunungan"
+    ],
+    "answer": "Pesisir pantai=Nelayan, tambak garam, dan budi daya rumput laut|Dataran rendah=Pertanian padi, industri, dan pusat perdagangan|Dataran tinggi=Perkebunan teh, sayuran, dan wisata alam pegunungan",
+    "hint": "Sesuaikan jenis usaha dengan bentuk permukaan bumi dan iklim setempat.",
+    "explanation": "Keadaan geografis tiap daerah melahirkan corak mata pencaharian yang berbeda dan saling melengkapi kebutuhan antardaerah.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-08-q11",
+    "skill_id": "ipas-C-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Pada sebuah peta tertulis skala 1:200.000. Jika jarak dua kota pada peta adalah 5 cm, jarak sebenarnya kedua kota tersebut adalah ...",
+    "audio_text": "Jika skala peta 1 banding 200.000 dan jarak pada peta 5 sentimeter, berapa jarak sebenarnya?",
+    "options": [
+      "10 km",
+      "1 km",
+      "100 km",
+      "20 km"
+    ],
+    "answer": "10 km",
+    "hint": "Kalikan 5 cm dengan 200.000 cm, lalu ubah satuan sentimeter ke kilometer.",
+    "explanation": "5 x 200.000 cm = 1.000.000 cm. Karena 1 km sama dengan 100.000 cm, maka jarak sebenarnya adalah 10 km.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-08-q12",
+    "skill_id": "ipas-C-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Pelabuhan besar, kapal perintis tol laut, dan kapal feri sangat dibutuhkan oleh Indonesia sebagai negara maritim karena ...",
+    "audio_text": "Mengapa pelabuhan besar dan kapal tol laut sangat dibutuhkan Indonesia sebagai negara maritim?",
+    "options": [
+      "Menghubungkan pulau-pulau dan memperlancar pengiriman barang pokok ke daerah terpencil",
+      "Menggantikan seluruh jalan raya di Pulau Jawa dengan sungai buatan",
+      "Mencegah ikan-ikan berpindah dari satu pulau ke pulau lainnya",
+      "Mengurangi jumlah petani padi di daerah dataran rendah"
+    ],
+    "answer": "Menghubungkan pulau-pulau dan memperlancar pengiriman barang pokok ke daerah terpencil",
+    "hint": "Negara kepulauan memerlukan transportasi laut yang terjangkau dan teratur.",
+    "explanation": "Transportasi laut seperti tol laut membantu pemerataan distribusi barang sehingga harga kebutuhan pokok antarpulau lebih terjangkau.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-08-q13",
+    "skill_id": "ipas-C-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "order",
+    "prompt": "Urutkan perjalanan ekonomi kerajinan batik khas daerah hingga dipakai oleh siswa di sekolah!",
+    "audio_text": "Urutkan perjalanan ekonomi kerajinan batik khas daerah hingga dipakai oleh siswa di sekolah.",
+    "options": [
+      "Toko seragam menjual baju batik ke orang tua siswa",
+      "Perajin membatik kain dan penjahit menjadikannya baju",
+      "Siswa mengenakan seragam batik daerah di sekolah",
+      "Distributor mengirimkan paket seragam ke berbagai toko"
+    ],
+    "answer": "Perajin membatik kain dan penjahit menjadikannya baju,Distributor mengirimkan paket seragam ke berbagai toko,Toko seragam menjual baju batik ke orang tua siswa,Siswa mengenakan seragam batik daerah di sekolah",
+    "hint": "Mulai dari tahap pembuatan oleh perajin hingga pemakaian oleh siswa.",
+    "explanation": "Rantai ekonomi berjalan dari produksi oleh perajin dan penjahit, distribusi ke toko, pembelian, hingga konsumsi oleh pemakai.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-08-q14",
+    "skill_id": "ipas-C-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Kegiatan menangkap ikan di laut dengan pukat harimau atau bahan peledak harus dilarang karena ...",
+    "audio_text": "Mengapa menangkap ikan dengan pukat harimau atau bahan peledak harus dilarang?",
+    "options": [
+      "Merusak terumbu karang dan membunuh ikan-ikan kecil sehingga hasil tangkapan masa depan terancam",
+      "Membuat harga ikan di pasar langsung menjadi nol rupiah",
+      "Menjadikan air laut berubah menjadi tawar dalam semalam",
+      "Mempermudah pertumbuhan hutan bakau di tengah samudra"
+    ],
+    "answer": "Merusak terumbu karang dan membunuh ikan-ikan kecil sehingga hasil tangkapan masa depan terancam",
+    "hint": "Terumbu karang adalah rumah tempat ikan berkembang biak.",
+    "explanation": "Bahan peledak dan jaring bermata sangat kecil menghancurkan ekosistem karang serta menangkap bibit ikan sehingga sumber daya laut bisa habis.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-08-q15",
+    "skill_id": "ipas-C-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Wilayah Negara Kesatuan Republik Indonesia yang luas terbagi menjadi tiga zona waktu, yaitu ...",
+    "audio_text": "Wilayah Indonesia terbagi menjadi tiga zona waktu, yaitu apa saja?",
+    "options": [
+      "WIB, WITA, dan WIT",
+      "WIB, WIM, dan WIT",
+      "WITA, WIT, dan WIS",
+      "WIB, WIP, dan WITA"
+    ],
+    "answer": "WIB, WITA, dan WIT",
+    "hint": "Singkatan untuk Waktu Indonesia Barat, Tengah, dan Timur.",
+    "explanation": "Karena bentangan garis bujur yang panjang dari barat ke timur, Indonesia memiliki Waktu Indonesia Barat (WIB), Tengah (WITA), dan Timur (WIT).",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-08-q16",
+    "skill_id": "ipas-C-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Contoh usaha ekonomi kreatif berbasis kearifan lokal yang banyak dikembangkan masyarakat daerah wisata di Indonesia adalah ...",
+    "audio_text": "Contoh usaha ekonomi kreatif berbasis kearifan lokal di daerah wisata adalah?",
+    "options": [
+      "Kerajinan tenun ikat, anyaman bambu, dan kuliner tradisional kemasan",
+      "Penambangan batu bara secara terbuka di halaman sekolah",
+      "Penebangan pohon langka untuk dijual ke luar negeri",
+      "Pembuangan sampah plastik di sekitar pantai wisata"
+    ],
+    "answer": "Kerajinan tenun ikat, anyaman bambu, dan kuliner tradisional kemasan",
+    "hint": "Produk ini memadukan kreativitas warga, budaya daerah, dan nilai jual tinggi.",
+    "explanation": "Tenun, batik, anyaman, dan kuliner khas menggerakkan ekonomi daerah sekaligus melestarikan warisan budaya setempat.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-08-q17",
+    "skill_id": "ipas-C-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "match",
+    "prompt": "Pasangkan badan usaha ekonomi masyarakat dengan ciri utamanya!",
+    "audio_text": "Pasangkan badan usaha ekonomi masyarakat dengan ciri utamanya.",
+    "options": [
+      "Koperasi=Usaha bersama berdasar asas kekeluargaan untuk menyejahterakan anggota",
+      "Usaha perseorangan=Dikelola satu pemilik dengan modal kecil seperti warung atau bengkel",
+      "Firma=Persekutuan dua orang atau lebih yang menjalankan usaha dengan nama bersama",
+      "BUMN=Perusahaan milik negara yang mengelola layanan penting bagi masyarakat"
+    ],
+    "answer": "Koperasi=Usaha bersama berdasar asas kekeluargaan untuk menyejahterakan anggota|Usaha perseorangan=Dikelola satu pemilik dengan modal kecil seperti warung atau bengkel|Firma=Persekutuan dua orang atau lebih yang menjalankan usaha dengan nama bersama|BUMN=Perusahaan milik negara yang mengelola layanan penting bagi masyarakat",
+    "hint": "Perhatikan siapa pemilik dan tujuan utama dari setiap jenis usaha.",
+    "explanation": "Berbagai bentuk usaha di masyarakat ada yang dimiliki individu, kelompok anggota (koperasi), sekutu dagang (firma), maupun negara (BUMN).",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-C-08-q18",
+    "skill_id": "ipas-C-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Ibu Sari tinggal di daerah pegunungan dan menghasilkan sayuran segar, sedangkan Pak Budi tinggal di pesisir pantai dan menghasilkan ikan laut. Mengapa kedua daerah ini saling membutuhkan dalam kegiatan ekonomi?",
+    "audio_text": "Mengapa daerah pegunungan penghasil sayuran dan daerah pesisir penghasil ikan saling membutuhkan?",
+    "options": [
+      "Karena perbedaan kondisi geografis membuat hasil alam berbeda sehingga pertukaran barang memenuhi kebutuhan gizi warga",
+      "Karena sayuran hanya bisa dimakan jika dimasak di atas perahu nelayan",
+      "Karena daerah pesisir dilarang menanam segala jenis tumbuhan darat",
+      "Karena warga pegunungan tidak menyukai makanan yang berasal dari tumbuhan"
+    ],
+    "answer": "Karena perbedaan kondisi geografis membuat hasil alam berbeda sehingga pertukaran barang memenuhi kebutuhan gizi warga",
+    "hint": "Setiap bentang alam memiliki keunggulan sumber daya alam masing-masing.",
+    "explanation": "Perbedaan bentang alam mendorong perdagangan antardaerah: pesisir memasok ikan ke pegunungan dan pegunungan memasok sayuran ke pesisir.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-C-08-q19",
+    "skill_id": "ipas-C-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "order",
+    "prompt": "Urutkan dampak positif pembangunan pelabuhan perikanan modern dan pabrik es di desa pesisir!",
+    "audio_text": "Urutkan dampak positif pembangunan pelabuhan perikanan modern dan pabrik es di desa pesisir.",
+    "options": [
+      "Pendapatan keluarga nelayan dan ekonomi desa pesisir meningkat",
+      "Pelabuhan modern dan pabrik es mulai beroperasi di pesisir",
+      "Ikan hasil tangkapan tetap segar hingga dikirim ke pasar kota",
+      "Nelayan memiliki pasokan es cukup untuk menyimpan ikan tangkapan"
+    ],
+    "answer": "Pelabuhan modern dan pabrik es mulai beroperasi di pesisir,Nelayan memiliki pasokan es cukup untuk menyimpan ikan tangkapan,Ikan hasil tangkapan tetap segar hingga dikirim ke pasar kota,Pendapatan keluarga nelayan dan ekonomi desa pesisir meningkat",
+    "hint": "Ikuti alur dari pembangunan sarana hingga meningkatnya kesejahteraan warga.",
+    "explanation": "Fasilitas pabrik es menjaga mutu ikan tetap segar lebih lama sehingga jangkauan pasar meluas dan pendapatan nelayan meningkat.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-C-08-q20",
+    "skill_id": "ipas-C-08-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Rani di Jakarta (WIB) mengikuti rapat kelas daring bersama temannya di Makassar (WITA) dan Jayapura (WIT). Jika rapat dimulai pukul 09.00 WIB, pukul berapakah waktu di Jayapura?",
+    "audio_text": "Jika rapat dimulai pukul 09.00 WIB di Jakarta, pukul berapakah waktu di Jayapura yang berada di zona WIT?",
+    "options": [
+      "Pukul 11.00 WIT",
+      "Pukul 10.00 WIT",
+      "Pukul 08.00 WIT",
+      "Pukul 07.00 WIT"
+    ],
+    "answer": "Pukul 11.00 WIT",
+    "hint": "Selisih antara WIB dan WITA adalah 1 jam, sedangkan antara WIB dan WIT adalah 2 jam lebih awal.",
+    "explanation": "WIT lebih cepat 2 jam daripada WIB, jadi pukul 09.00 WIB sama dengan pukul 10.00 WITA di Makassar dan pukul 11.00 WIT di Jayapura.",
+    "difficulty": 3
+  }
+]

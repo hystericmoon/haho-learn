@@ -1,0 +1,342 @@
+[
+  {
+    "id": "pai-B-fikih-01-q1",
+    "skill_id": "pai-B-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "mcq",
+    "prompt": "Puasa pada bulan Ramadan termasuk rukun Islam yang ...",
+    "audio_text": "Puasa pada bulan Ramadan termasuk rukun Islam yang keberapa? Pilih: Keempat, Kesatu, Kedua, atau Kelima.",
+    "options": ["Keempat", "Kesatu", "Kedua", "Kelima"],
+    "answer": "Keempat",
+    "hint": "Urutannya: syahadat, salat, zakat, puasa, lalu haji.",
+    "explanation": "Puasa Ramadan adalah rukun Islam keempat yang wajib dikerjakan umat Islam.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-fikih-01-q2",
+    "skill_id": "pai-B-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "mcq",
+    "prompt": "Secara bahasa, kata puasa atau \"shaum\" artinya ...",
+    "audio_text": "Secara bahasa, kata puasa atau shaum artinya apa? Pilih: Menahan diri, Berjalan jauh, Tidur siang, atau Berbicara keras.",
+    "options": [
+      "Menahan diri",
+      "Berjalan jauh",
+      "Tidur siang",
+      "Berbicara keras"
+    ],
+    "answer": "Menahan diri",
+    "hint": "Saat berpuasa kita menahan diri dari makan, minum, dan hal yang membatalkan.",
+    "explanation": "Puasa (shaum) berarti menahan diri dari makan, minum, dan segala pembatal puasa sejak fajar hingga magrib.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-fikih-01-q3",
+    "skill_id": "pai-B-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "mcq",
+    "prompt": "Waktu pelaksanaan ibadah puasa dimulai sejak terbit fajar subuh hingga ...",
+    "audio_text": "Waktu pelaksanaan ibadah puasa dimulai sejak terbit fajar subuh hingga kapan? Pilih: Terbenam matahari atau waktu magrib, Tengah hari atau waktu zuhur, Waktu asar, atau Tengah malam.",
+    "options": [
+      "Terbenam matahari atau waktu magrib",
+      "Tengah hari atau waktu zuhur",
+      "Waktu asar",
+      "Tengah malam"
+    ],
+    "answer": "Terbenam matahari atau waktu magrib",
+    "hint": "Saat azan magrib berkumandang, kita disunahkan segera berbuka.",
+    "explanation": "Puasa dikerjakan mulai terbit fajar sadiq (subuh) sampai matahari terbenam (magrib).",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-fikih-01-q4",
+    "skill_id": "pai-B-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "mcq",
+    "prompt": "Makan dan minum pada waktu menjelang subuh sebelum berpuasa disebut ...",
+    "audio_text": "Makan dan minum pada waktu menjelang subuh sebelum berpuasa disebut apa? Pilih: Sahur, Berbuka, Tarawih, atau Tadarus.",
+    "options": ["Sahur", "Berbuka", "Tarawih", "Tadarus"],
+    "answer": "Sahur",
+    "hint": "Rasulullah saw. bersabda bahwa dalam makanan ini terdapat keberkahan.",
+    "explanation": "Sahur adalah makan dan minum menjelang fajar sebelum berpuasa, dan merupakan sunah yang penuh berkah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-fikih-01-q5",
+    "skill_id": "pai-B-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "mcq",
+    "prompt": "Berikut ini yang merupakan rukun puasa adalah ...",
+    "audio_text": "Berikut ini yang merupakan rukun puasa adalah apa? Pilih: Berniat puasa dan menahan diri dari pembatal puasa, Makan sahur dengan lauk mahal, Tidur sepanjang hari, atau Membeli baju baru.",
+    "options": [
+      "Berniat puasa dan menahan diri dari pembatal puasa",
+      "Makan sahur dengan lauk mahal",
+      "Tidur sepanjang hari",
+      "Membeli baju baru"
+    ],
+    "answer": "Berniat puasa dan menahan diri dari pembatal puasa",
+    "hint": "Ada dua hal pokok agar puasa kita sah sebagai ibadah.",
+    "explanation": "Rukun puasa ada dua: berniat dalam hati karena Allah sebelum fajar dan menahan diri dari segala pembatal puasa.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-fikih-01-q6",
+    "skill_id": "pai-B-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "mcq",
+    "prompt": "Salah satu hal yang membatalkan puasa jika dilakukan dengan sengaja di siang hari adalah ...",
+    "audio_text": "Salah satu hal yang membatalkan puasa jika dilakukan dengan sengaja di siang hari adalah apa? Pilih: Makan dan minum dengan sengaja, Berkumur saat berwudu tanpa menelan air, Tidur siang sebentar, atau Menyikat gigi pada pagi hari tanpa tertelan.",
+    "options": [
+      "Makan dan minum dengan sengaja",
+      "Berkumur saat berwudu tanpa menelan air",
+      "Tidur siang sebentar",
+      "Menyikat gigi pada pagi hari tanpa tertelan"
+    ],
+    "answer": "Makan dan minum dengan sengaja",
+    "hint": "Jika dilakukan karena benar-benar lupa, puasanya tetap sah.",
+    "explanation": "Makan atau minum dengan sengaja pada siang hari membatalkan puasa.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-fikih-01-q7",
+    "skill_id": "pai-B-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "mcq",
+    "prompt": "Tujuan utama ibadah puasa Ramadan sebagaimana disebut dalam Surah Al-Baqarah ayat 183 adalah agar kita menjadi orang yang ...",
+    "audio_text": "Tujuan utama ibadah puasa Ramadan adalah agar kita menjadi orang yang bagaimana? Pilih: Bertakwa, Paling kaya, Paling terkenal, atau Paling kuat berlari.",
+    "options": [
+      "Bertakwa",
+      "Paling kaya",
+      "Paling terkenal",
+      "Paling kuat berlari"
+    ],
+    "answer": "Bertakwa",
+    "hint": "La'allakum tattaqun artinya agar kamu bertakwa.",
+    "explanation": "Allah mewajibkan puasa Ramadan agar hamba-Nya meraih derajat takwa, yaitu taat menjalankan perintah Allah dan menjauhi larangan-Nya.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-fikih-01-q8",
+    "skill_id": "pai-B-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "mcq",
+    "prompt": "Saat berbuka puasa, sunah yang dicontohkan Rasulullah saw. adalah ...",
+    "audio_text": "Saat berbuka puasa, sunah yang dicontohkan Rasulullah saw. adalah apa? Pilih: Menyegerakan berbuka dengan kurma atau air putih lalu berdoa, Menunda berbuka sampai tengah malam, Makan berlebihan hingga kekenyangan, atau Berbuka sebelum azan magrib.",
+    "options": [
+      "Menyegerakan berbuka dengan kurma atau air putih lalu berdoa",
+      "Menunda berbuka sampai tengah malam",
+      "Makan berlebihan hingga kekenyangan",
+      "Berbuka sebelum azan magrib"
+    ],
+    "answer": "Menyegerakan berbuka dengan kurma atau air putih lalu berdoa",
+    "hint": "Awali dengan basmalah, makan kurma atau minum air, lalu ucapkan doa berbuka.",
+    "explanation": "Rasulullah saw. menganjurkan menyegerakan berbuka ketika waktu magrib tiba dengan kurma atau air.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-fikih-01-q9",
+    "skill_id": "pai-B-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "mcq",
+    "prompt": "Manakah yang termasuk syarat wajib puasa Ramadan?",
+    "audio_text": "Manakah yang termasuk syarat wajib puasa Ramadan? Pilih: Beragama Islam berakal sehat balig dan mampu, Sudah pandai berenang, Memiliki rumah yang besar, atau Tinggal di dekat masjid.",
+    "options": [
+      "Beragama Islam, berakal sehat, balig, dan mampu",
+      "Sudah pandai berenang",
+      "Memiliki rumah yang besar",
+      "Tinggal di dekat masjid"
+    ],
+    "answer": "Beragama Islam, berakal sehat, balig, dan mampu",
+    "hint": "Syarat ini menentukan siapa yang sudah dikenai kewajiban puasa.",
+    "explanation": "Syarat wajib puasa adalah Islam, balig, berakal sehat, dan mampu menjalankannya. Anak kecil belum wajib, namun dilatih berpuasa.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-fikih-01-q10",
+    "skill_id": "pai-B-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "mcq",
+    "prompt": "Raka sedang berpuasa, lalu karena benar-benar lupa ia minum seteguk air, kemudian langsung ingat dan berhenti. Hukum puasa Raka adalah ...",
+    "audio_text": "Raka sedang berpuasa, lalu karena benar-benar lupa ia minum seteguk air, kemudian langsung ingat dan berhenti. Hukum puasa Raka adalah bagaimana? Pilih: Tetap sah dan dilanjutkan sampai magrib, Batal dan harus langsung makan lagi, Tidak sah karena bernapas, atau Harus membayar denda uang.",
+    "options": [
+      "Tetap sah dan dilanjutkan sampai magrib",
+      "Batal dan harus langsung makan lagi",
+      "Tidak sah karena bernapas",
+      "Harus membayar denda uang"
+    ],
+    "answer": "Tetap sah dan dilanjutkan sampai magrib",
+    "hint": "Rasulullah saw. bersabda bahwa orang yang lupa makan atau minum berarti Allah memberinya rezeki.",
+    "explanation": "Makan atau minum karena benar-benar lupa tidak membatalkan puasa; segeralah berhenti dan lanjutkan puasanya.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-fikih-01-q11",
+    "skill_id": "pai-B-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "mcq",
+    "prompt": "Salat sunah malam yang dikerjakan secara khusus pada malam-malam bulan Ramadan adalah salat ...",
+    "audio_text": "Salat sunah malam yang dikerjakan secara khusus pada malam-malam bulan Ramadan adalah salat apa? Pilih: Tarawih, Dhuha, Rawatib, atau Istikharah.",
+    "options": ["Tarawih", "Dhuha", "Rawatib", "Istikharah"],
+    "answer": "Tarawih",
+    "hint": "Dikerjakan setelah salat Isya pada bulan Ramadan dan ditutup dengan witir.",
+    "explanation": "Salat tarawih atau qiyam Ramadan adalah ibadah sunah malam yang sangat dianjurkan selama bulan Ramadan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-fikih-01-q12",
+    "skill_id": "pai-B-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "mcq",
+    "prompt": "Selain menahan lapar dan haus, sikap yang harus dijaga agar pahala puasa tidak berkurang adalah ...",
+    "audio_text": "Selain menahan lapar dan haus, sikap yang harus dijaga agar pahala puasa tidak berkurang adalah apa? Pilih: Menahan amarah dusta dan ucapan kasar, Tidur sepanjang pagi sampai sore, Marah kepada adik ketika lapar, atau Mengeluh terus di rumah.",
+    "options": [
+      "Menahan amarah, dusta, dan ucapan kasar",
+      "Tidur sepanjang pagi sampai sore",
+      "Marah kepada adik ketika lapar",
+      "Mengeluh terus di rumah"
+    ],
+    "answer": "Menahan amarah, dusta, dan ucapan kasar",
+    "hint": "Puasa melatih kesabaran, kejujuran, dan akhlak mulia.",
+    "explanation": "Rasulullah saw. mengingatkan agar orang yang berpuasa menjauhi perkataan dusta, pertengkaran, dan amarah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-fikih-01-q13",
+    "skill_id": "pai-B-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "match",
+    "prompt": "Pasangkan istilah dalam ibadah puasa Ramadan dengan artinya!",
+    "audio_text": "Pasangkan istilah dalam ibadah puasa Ramadan dengan artinya: Sahur, Imsak, dan Iftar.",
+    "options": [
+      "Sahur=Makan dan minum menjelang fajar subuh",
+      "Imsak=Menahan diri dari segala pembatal puasa",
+      "Iftar=Berbuka puasa saat matahari terbenam"
+    ],
+    "answer": "Sahur=Makan dan minum menjelang fajar subuh|Imsak=Menahan diri dari segala pembatal puasa|Iftar=Berbuka puasa saat matahari terbenam",
+    "hint": "Ingat waktu sebelum subuh, sepanjang siang, dan saat magrib.",
+    "explanation": "Sahur dilakukan menjelang fajar, imsak berarti menahan diri sepanjang waktu puasa, dan iftar adalah berbuka saat magrib.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-fikih-01-q14",
+    "skill_id": "pai-B-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "match",
+    "prompt": "Pasangkan amalan Ramadan dengan keutamaannya!",
+    "audio_text": "Pasangkan amalan Ramadan dengan keutamaannya: Membaca Al-Qur'an, Bersedekah, dan Melatih diri saat berpuasa.",
+    "options": [
+      "Membaca Al-Qur'an=Mendapat pahala berlipat pada bulan turunnya wahyu",
+      "Bersedekah=Membantu fakir miskin dan menumbuhkan kepedulian",
+      "Melatih diri saat berpuasa=Membiasakan sikap jujur dan sabar"
+    ],
+    "answer": "Membaca Al-Qur'an=Mendapat pahala berlipat pada bulan turunnya wahyu|Bersedekah=Membantu fakir miskin dan menumbuhkan kepedulian|Melatih diri saat berpuasa=Membiasakan sikap jujur dan sabar",
+    "hint": "Bulan Ramadan adalah bulan Al-Qur'an, sedekah, dan kesabaran.",
+    "explanation": "Puasa Ramadan melatih kesabaran dan kejujuran, sekaligus mendorong kita gemar membaca Al-Qur'an dan bersedekah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-fikih-01-q15",
+    "skill_id": "pai-B-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "order",
+    "prompt": "Urutkan kegiatan ibadah harian saat menjalankan puasa Ramadan!",
+    "audio_text": "Urutkan kegiatan ibadah harian saat menjalankan puasa Ramadan: Berbuka puasa saat magrib, Bangun sahur dan niat puasa, Menjalankan salat Subuh dan menahan diri.",
+    "options": [
+      "Berbuka puasa saat magrib",
+      "Bangun sahur dan niat puasa",
+      "Menjalankan salat Subuh dan menahan diri"
+    ],
+    "answer": "Bangun sahur dan niat puasa,Menjalankan salat Subuh dan menahan diri,Berbuka puasa saat magrib",
+    "hint": "Mulailah dari waktu sebelum subuh hingga terbenam matahari.",
+    "explanation": "Urutan hari puasa adalah sahur dan berniat sebelum fajar, salat Subuh dan menahan diri sepanjang siang, lalu berbuka saat magrib.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-fikih-01-q16",
+    "skill_id": "pai-B-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "order",
+    "prompt": "Urutkan adab berbuka puasa yang sesuai sunah Nabi saw.!",
+    "audio_text": "Urutkan adab berbuka puasa: Membaca doa berbuka setelah minum, Mengucapkan basmalah saat magrib tiba, Menyantap kurma atau minum air secukupnya.",
+    "options": [
+      "Membaca doa berbuka setelah minum",
+      "Mengucapkan basmalah saat magrib tiba",
+      "Menyantap kurma atau minum air secukupnya"
+    ],
+    "answer": "Mengucapkan basmalah saat magrib tiba,Menyantap kurma atau minum air secukupnya,Membaca doa berbuka setelah minum",
+    "hint": "Awali dengan basmalah, minum atau makan kurma, lalu baca doa Dzahabazh zhama'u.",
+    "explanation": "Saat berbuka, ucapkan basmalah, minum air atau makan kurma, kemudian membaca doa berbuka puasa.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-fikih-01-q17",
+    "skill_id": "pai-B-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "mcq",
+    "prompt": "Mengapa puasa melatih seorang anak menjadi pribadi yang jujur dan bertakwa kepada Allah?",
+    "audio_text": "Mengapa puasa melatih seorang anak menjadi pribadi yang jujur dan bertakwa kepada Allah? Pilih: Karena ia tetap menjaga puasa meski tidak dilihat orang lain sebab yakin Allah Maha Melihat, Karena ada teman yang mengawasi terus, Karena takut dimarahi tetangga, atau Karena selalu diawasi kamera.",
+    "options": [
+      "Karena ia tetap menjaga puasa meski tidak dilihat orang lain sebab yakin Allah Maha Melihat",
+      "Karena ada teman yang mengawasi terus",
+      "Karena takut dimarahi tetangga",
+      "Karena selalu diawasi kamera"
+    ],
+    "answer": "Karena ia tetap menjaga puasa meski tidak dilihat orang lain sebab yakin Allah Maha Melihat",
+    "hint": "Puasa adalah ibadah rahasia antara hamba dengan Allah.",
+    "explanation": "Saat sendirian pun orang yang berpuasa tidak minum karena yakin Allah Maha Melihat (muraqabah).",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-B-fikih-01-q18",
+    "skill_id": "pai-B-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "mcq",
+    "prompt": "Orang yang sedang sakit parah atau dalam perjalanan jauh (musafir) mendapat keringanan dari Allah untuk tidak berpuasa Ramadan dengan syarat ...",
+    "audio_text": "Orang yang sedang sakit parah atau dalam perjalanan jauh mendapat keringanan untuk tidak berpuasa Ramadan dengan syarat apa? Pilih: Menggantinya pada hari lain di luar Ramadan, Tidak perlu berpuasa selamanya, Membayar ke teman bermain, atau Menggantinya dengan bernyanyi.",
+    "options": [
+      "Menggantinya pada hari lain di luar Ramadan",
+      "Tidak perlu berpuasa selamanya",
+      "Membayar ke teman bermain",
+      "Menggantinya dengan bernyanyi"
+    ],
+    "answer": "Menggantinya pada hari lain di luar Ramadan",
+    "hint": "Mengganti puasa pada hari lain disebut qada puasa.",
+    "explanation": "Allah memberi kemudahan bagi orang sakit dan musafir untuk berbuka lalu mengqada puasanya di hari lain.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-B-fikih-01-q19",
+    "skill_id": "pai-B-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "match",
+    "prompt": "Pasangkan keadaan orang saat Ramadan dengan ketentuan fikihnya!",
+    "audio_text": "Pasangkan keadaan orang saat Ramadan dengan ketentuan fikihnya: Musafir jarak jauh, Makan karena benar-benar lupa, dan Muntah dengan sengaja.",
+    "options": [
+      "Musafir jarak jauh=Boleh berbuka lalu mengganti pada hari lain",
+      "Makan karena benar-benar lupa=Puasa tetap sah dan dilanjutkan",
+      "Muntah dengan sengaja=Puasa batal dan wajib diganti"
+    ],
+    "answer": "Musafir jarak jauh=Boleh berbuka lalu mengganti pada hari lain|Makan karena benar-benar lupa=Puasa tetap sah dan dilanjutkan|Muntah dengan sengaja=Puasa batal dan wajib diganti",
+    "hint": "Bedakan keringanan syariat, ketidaksengajaan, dan hal yang membatalkan puasa.",
+    "explanation": "Islam memudahkan musafir dengan qada, memaafkan orang yang lupa, dan membatalkan puasa orang yang muntah dengan sengaja.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-B-fikih-01-q20",
+    "skill_id": "pai-B-fikih-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "order",
+    "prompt": "Urutkan rangkaian ibadah bulan Ramadan dari awal hingga akhir bulan!",
+    "audio_text": "Urutkan rangkaian ibadah bulan Ramadan dari awal hingga akhir bulan: Salat Idulfitri pada 1 Syawal, Menahan puasa dan tadarus di siang hari, Sahur dan tarawih pada awal Ramadan, Memperbanyak ibadah pada sepuluh malam terakhir.",
+    "options": [
+      "Salat Idulfitri pada 1 Syawal",
+      "Menahan puasa dan tadarus di siang hari",
+      "Sahur dan tarawih pada awal Ramadan",
+      "Memperbanyak ibadah pada sepuluh malam terakhir"
+    ],
+    "answer": "Sahur dan tarawih pada awal Ramadan,Menahan puasa dan tadarus di siang hari,Memperbanyak ibadah pada sepuluh malam terakhir,Salat Idulfitri pada 1 Syawal",
+    "hint": "Dimulai dari awal Ramadan, keseharian puasa, sepuluh malam terakhir, hingga 1 Syawal.",
+    "explanation": "Rangkaian ibadah Ramadan diawali di malam pertama, diisi puasa dan tadarus, ditingkatkan pada sepuluh malam terakhir, dan ditutup salat Idulfitri.",
+    "difficulty": 3
+  }
+]

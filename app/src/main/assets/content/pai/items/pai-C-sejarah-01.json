@@ -1,0 +1,355 @@
+[
+  {
+    "id": "pai-C-sejarah-01-q1",
+    "skill_id": "pai-C-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "mcq",
+    "prompt": "Peristiwa Fathu Makkah artinya ...",
+    "audio_text": "Peristiwa Fathu Makkah artinya apa?",
+    "options": [
+      "Pembebasan kota Makkah oleh kaum muslimin",
+      "Hijrah pertama sahabat ke negeri Habasyah",
+      "Pembangunan Masjid Nabawi di Madinah",
+      "Pengiriman surat dakwah ke negeri Cina"
+    ],
+    "answer": "Pembebasan kota Makkah oleh kaum muslimin",
+    "hint": "Kata fath berarti pembukaan atau pembebasan.",
+    "explanation": "Fathu Makkah adalah peristiwa dibebaskannya kota Makkah oleh Rasulullah saw. dan kaum muslimin secara damai.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-sejarah-01-q2",
+    "skill_id": "pai-C-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "mcq",
+    "prompt": "Peristiwa Fathu Makkah terjadi pada bulan Ramadan tahun ...",
+    "audio_text": "Peristiwa Fathu Makkah terjadi pada bulan Ramadan tahun ke berapa Hijriah?",
+    "options": ["8 Hijriah", "2 Hijriah", "5 Hijriah", "11 Hijriah"],
+    "answer": "8 Hijriah",
+    "hint": "Terjadi dua tahun setelah Perjanjian Hudaibiyah pada 6 Hijriah.",
+    "explanation": "Fathu Makkah berlangsung pada bulan Ramadan tahun 8 Hijriah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-sejarah-01-q3",
+    "skill_id": "pai-C-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "mcq",
+    "prompt": "Sebab utama terjadinya Fathu Makkah adalah kaum Quraisy dan sekutunya melanggar isi ...",
+    "audio_text": "Sebab utama terjadinya Fathu Makkah adalah kaum Quraisy dan sekutunya melanggar isi perjanjian apa?",
+    "options": [
+      "Perjanjian Hudaibiyah",
+      "Piagam Madinah",
+      "Perjanjian Aqabah Pertama",
+      "Perjanjian Perdagangan Syam"
+    ],
+    "answer": "Perjanjian Hudaibiyah",
+    "hint": "Perjanjian damai ini disepakati pada tahun 6 Hijriah.",
+    "explanation": "Sekutu Quraisy, Bani Bakr, menyerang Bani Khuza'ah yang bersekutu dengan kaum muslimin sehingga melanggar Perjanjian Hudaibiyah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-sejarah-01-q4",
+    "skill_id": "pai-C-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "mcq",
+    "prompt": "Saat memasuki kota Makkah pada peristiwa Fathu Makkah, sikap Rasulullah saw. terhadap penduduk Makkah yang dulu memusuhi beliau adalah ...",
+    "audio_text": "Saat memasuki kota Makkah pada peristiwa Fathu Makkah, sikap Rasulullah saw. terhadap penduduk Makkah yang dulu memusuhi beliau adalah bagaimana?",
+    "options": [
+      "Memaafkan mereka dan memberi jaminan keamanan",
+      "Membalas dendam dengan merampas seluruh rumah warga",
+      "Mengusir semua penduduk keluar dari Tanah Haram",
+      "Menutup akses Ka'bah selama sepuluh tahun"
+    ],
+    "answer": "Memaafkan mereka dan memberi jaminan keamanan",
+    "hint": "Rasulullah saw. bersabda kepada mereka: 'Pergilah, kalian semua bebas!'",
+    "explanation": "Rasulullah saw. menunjukkan akhlak mulia dengan memberi pengampunan umum sehingga penduduk Makkah berbondong-bondong masuk Islam.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-sejarah-01-q5",
+    "skill_id": "pai-C-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "mcq",
+    "prompt": "Tindakan pertama Rasulullah saw. di sekitar Ka'bah saat Fathu Makkah adalah membersihkan berhala sebagai simbol tegaknya ...",
+    "audio_text": "Tindakan pertama Rasulullah saw. di sekitar Ka'bah saat Fathu Makkah adalah membersihkan berhala sebagai simbol tegaknya apa?",
+    "options": [
+      "Tauhid menyembah hanya kepada Allah",
+      "Pasar dagang di dalam masjid",
+      "Kekuasaan suku Quraisy atas bangsa lain",
+      "Lomba panahan di halaman Ka'bah"
+    ],
+    "answer": "Tauhid menyembah hanya kepada Allah",
+    "hint": "Ka'bah dibangun Nabi Ibrahim a.s. dan Nabi Ismail a.s. untuk beribadah kepada Allah semata.",
+    "explanation": "Membersihkan Ka'bah dari berhala mengembalikan fungsi Masjidilharam sebagai pusat ibadah tauhid.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-sejarah-01-q6",
+    "skill_id": "pai-C-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "mcq",
+    "prompt": "Sahabat yang diperintahkan Rasulullah saw. mengumandangkan azan di atas Ka'bah pada saat Fathu Makkah adalah ...",
+    "audio_text": "Sahabat yang diperintahkan Rasulullah saw. mengumandangkan azan di atas Ka'bah pada saat Fathu Makkah adalah siapa?",
+    "options": [
+      "Bilal bin Rabah",
+      "Khalid bin Walid",
+      "Salman Al-Farisi",
+      "Abdurrahman bin Auf"
+    ],
+    "answer": "Bilal bin Rabah",
+    "hint": "Ia adalah muazin pertama dalam sejarah Islam.",
+    "explanation": "Bilal bin Rabah mengumandangkan azan di atas Ka'bah yang menandai kemenangan tauhid dan kesetaraan manusia.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-sejarah-01-q7",
+    "skill_id": "pai-C-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "mcq",
+    "prompt": "Ibadah haji terakhir yang dilaksanakan Rasulullah saw. bersama ratusan ribu sahabat pada tahun 10 Hijriah disebut ...",
+    "audio_text": "Ibadah haji terakhir yang dilaksanakan Rasulullah saw. bersama ratusan ribu sahabat pada tahun sepuluh Hijriah disebut apa?",
+    "options": [
+      "Haji Wada",
+      "Haji Ifrad",
+      "Umrah Qada",
+      "Hijrah Kubra"
+    ],
+    "answer": "Haji Wada",
+    "hint": "Wada artinya perpisahan.",
+    "explanation": "Haji Wada atau haji perpisahan terjadi pada tahun 10 Hijriah dan menjadi satu-satunya haji yang beliau tunaikan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-sejarah-01-q8",
+    "skill_id": "pai-C-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "mcq",
+    "prompt": "Ketika peristiwa Haji Wada berlangsung, Allah menurunkan ayat tentang kesempurnaan agama Islam dalam ...",
+    "audio_text": "Ketika peristiwa Haji Wada berlangsung, Allah menurunkan ayat tentang kesempurnaan agama Islam dalam surah apa?",
+    "options": [
+      "Surah Al-Ma'idah ayat 3",
+      "Surah Al-Lahab ayat 1",
+      "Surah Al-Fil ayat 5",
+      "Surah Al-Asr ayat 2"
+    ],
+    "answer": "Surah Al-Ma'idah ayat 3",
+    "hint": "Artinya: Pada hari ini telah Aku sempurnakan agamamu untukmu...",
+    "explanation": "Surah Al-Ma'idah ayat 3 turun pada hari Arafah saat Haji Wada sebagai tanda kesempurnaan syariat Islam.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-sejarah-01-q9",
+    "skill_id": "pai-C-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "mcq",
+    "prompt": "Dalam Fathu Makkah, Rasulullah saw. mengumumkan siapa saja penduduk Makkah yang aman. Salah satu tempat perlindungan yang disebutkan beliau adalah ...",
+    "audio_text": "Dalam Fathu Makkah, Rasulullah saw. mengumumkan siapa saja penduduk Makkah yang aman. Salah satu tempat perlindungan yang disebutkan beliau adalah mana?",
+    "options": [
+      "Masjidilharam, rumah sendiri dengan pintu tertutup, dan rumah Abu Sufyan",
+      "Benteng pertahanan di luar kota Makkah saja",
+      "Pasar malam di lembah Mina",
+      "Kebun kurma di wilayah Madinah"
+    ],
+    "answer": "Masjidilharam, rumah sendiri dengan pintu tertutup, dan rumah Abu Sufyan",
+    "hint": "Ini menunjukkan dakwah damai dan menghindari pertumpahan darah.",
+    "explanation": "Rasulullah saw. memberikan tiga jaminan keamanan agar penduduk tidak ketakutan dan pembebasan Makkah berjalan damai.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-sejarah-01-q10",
+    "skill_id": "pai-C-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "mcq",
+    "prompt": "Dalam khotbah Haji Wada, Rasulullah saw. menegaskan bahwa orang Arab tidak lebih mulia daripada non-Arab, yang membedakan derajat manusia di sisi Allah hanyalah ...",
+    "audio_text": "Dalam khotbah Haji Wada, Rasulullah saw. menegaskan bahwa yang membedakan derajat manusia di sisi Allah hanyalah apa?",
+    "options": [
+      "Ketakwaannya",
+      "Warna kulitnya",
+      "Jumlah hartanya",
+      "Bahasa daerahnya"
+    ],
+    "answer": "Ketakwaannya",
+    "hint": "Pesan ini sesuai dengan Surah Al-Hujurat ayat 13.",
+    "explanation": "Khotbah Haji Wada mengajarkan persaudaraan dan kesetaraan manusia; kemuliaan hanya diukur dari takwa.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-sejarah-01-q11",
+    "skill_id": "pai-C-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "mcq",
+    "prompt": "Dua pusaka utama yang diwasiatkan Rasulullah saw. dalam Haji Wada agar umat Islam tidak tersesat selamanya adalah ...",
+    "audio_text": "Dua pusaka utama yang diwasiatkan Rasulullah saw. dalam Haji Wada agar umat Islam tidak tersesat selamanya adalah apa?",
+    "options": [
+      "Al-Qur'an dan Sunah Nabi",
+      "Istana dan perbendaharaan emas",
+      "Pedang perang dan kuda tunggangan",
+      "Peta perjalanan dan kapal dagang"
+    ],
+    "answer": "Al-Qur'an dan Sunah Nabi",
+    "hint": "Kedua sumber utama ajaran Islam.",
+    "explanation": "Rasulullah saw. berpesan agar umat Islam berpegang teguh pada Kitabullah (Al-Qur'an) dan Sunah beliau.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-sejarah-01-q12",
+    "skill_id": "pai-C-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "mcq",
+    "prompt": "Surah Al-Qur'an yang turun berkaitan dengan kemenangan Fathu Makkah dan banyaknya manusia masuk Islam adalah ...",
+    "audio_text": "Surah Al-Qur'an yang turun berkaitan dengan kemenangan Fathu Makkah dan banyaknya manusia masuk Islam adalah surah apa?",
+    "options": [
+      "Surah An-Nasr",
+      "Surah Al-Kafirun",
+      "Surah Al-Qari'ah",
+      "Surah At-Takasur"
+    ],
+    "answer": "Surah An-Nasr",
+    "hint": "Artinya: Apabila telah datang pertolongan Allah dan kemenangan.",
+    "explanation": "Surah An-Nasr mengingatkan untuk bertasbih, memuji Allah, dan beristigfar saat memperoleh kemenangan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-sejarah-01-q13",
+    "skill_id": "pai-C-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "match",
+    "prompt": "Pasangkan peristiwa bersejarah dengan waktu atau tempat terjadinya!",
+    "audio_text": "Pasangkan peristiwa bersejarah dengan waktu atau tempat terjadinya.",
+    "options": [
+      "Perjanjian Hudaibiyah=Tahun 6 Hijriah",
+      "Fathu Makkah=Bulan Ramadan tahun 8 Hijriah",
+      "Haji Wada=Bulan Zulhijah tahun 10 Hijriah",
+      "Khotbah Wada=Lembah Uranah di Padang Arafah"
+    ],
+    "answer": "Perjanjian Hudaibiyah=Tahun 6 Hijriah|Fathu Makkah=Bulan Ramadan tahun 8 Hijriah|Haji Wada=Bulan Zulhijah tahun 10 Hijriah|Khotbah Wada=Lembah Uranah di Padang Arafah",
+    "hint": "Urutkan tahun 6, 8, dan 10 Hijriah beserta lokasinya.",
+    "explanation": "Perjanjian Hudaibiyah pada 6 H, Fathu Makkah pada Ramadan 8 H, dan Haji Wada disertai khotbah Arafah pada 10 H.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-sejarah-01-q14",
+    "skill_id": "pai-C-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "match",
+    "prompt": "Pasangkan pesan penting Haji Wada dengan teladan penerapannya di sekolah!",
+    "audio_text": "Pasangkan pesan penting Haji Wada dengan teladan penerapannya di sekolah.",
+    "options": [
+      "Kesetaraan manusia=Berteman baik tanpa membedakan suku atau kekayaan",
+      "Larangan menzalimi sesama=Tidak merundung atau mengambil hak teman",
+      "Memegang Al-Qur'an dan Sunah=Rajin mengaji dan meneladani akhlak Nabi",
+      "Menjaga amanah=Mengembalikan buku pinjaman perpustakaan tepat waktu"
+    ],
+    "answer": "Kesetaraan manusia=Berteman baik tanpa membedakan suku atau kekayaan|Larangan menzalimi sesama=Tidak merundung atau mengambil hak teman|Memegang Al-Qur'an dan Sunah=Rajin mengaji dan meneladani akhlak Nabi|Menjaga amanah=Mengembalikan buku pinjaman perpustakaan tepat waktu",
+    "hint": "Cocokkan isi khotbah Rasulullah saw. dengan kebiasaan baik pelajar.",
+    "explanation": "Pesan Haji Wada tetap relevan dalam pergaulan siswa: adil, setara, amanah, dan berpedoman pada wahyu.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-sejarah-01-q15",
+    "skill_id": "pai-C-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "order",
+    "prompt": "Urutkan rangkaian sejarah dari Hudaibiyah hingga Haji Wada!",
+    "audio_text": "Urutkan rangkaian sejarah dari Hudaibiyah hingga Haji Wada.",
+    "options": [
+      "Pelaksanaan Haji Wada dan khotbah perpisahan",
+      "Pembebasan kota Makkah secara damai",
+      "Penandatanganan Perjanjian Hudaibiyah",
+      "Pelanggaran perjanjian oleh sekutu Quraisy"
+    ],
+    "answer": "Penandatanganan Perjanjian Hudaibiyah,Pelanggaran perjanjian oleh sekutu Quraisy,Pembebasan kota Makkah secara damai,Pelaksanaan Haji Wada dan khotbah perpisahan",
+    "hint": "Mulai dari tahun 6 H hingga tahun 10 H.",
+    "explanation": "Setelah Perjanjian Hudaibiyah dilanggar oleh Bani Bakr dan Quraisy, terjadilah Fathu Makkah pada 8 H dan Haji Wada pada 10 H.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-sejarah-01-q16",
+    "skill_id": "pai-C-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "order",
+    "prompt": "Urutkan adab kepemimpinan Rasulullah saw. saat memasuki Makkah pada Fathu Makkah!",
+    "audio_text": "Urutkan adab kepemimpinan Rasulullah saw. saat memasuki Makkah pada Fathu Makkah.",
+    "options": [
+      "Membersihkan Ka'bah dari berhala dan memaafkan penduduk",
+      "Menundukkan kepala rendah hati sambil berzikir",
+      "Mengumumkan jaminan keamanan bagi warga yang tidak melawan"
+    ],
+    "answer": "Mengumumkan jaminan keamanan bagi warga yang tidak melawan,Menundukkan kepala rendah hati sambil berzikir,Membersihkan Ka'bah dari berhala dan memaafkan penduduk",
+    "hint": "Beliau memberi jaminan aman, masuk dengan tawaduk, lalu menegakkan tauhid dan memaafkan.",
+    "explanation": "Kerendahan hati Rasulullah saw. tampak saat menunduk di atas unta, menjamin keamanan warga, dan memberi maaf.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-sejarah-01-q17",
+    "skill_id": "pai-C-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "mcq",
+    "prompt": "Kunci Ka'bah setelah Fathu Makkah dikembalikan oleh Rasulullah saw. kepada keluarga Utsman bin Talhah sebagai penjaganya. Hal ini meneladankan sikap ...",
+    "audio_text": "Kunci Ka'bah setelah Fathu Makkah dikembalikan oleh Rasulullah saw. kepada keluarga Utsman bin Talhah. Hal ini meneladankan sikap apa?",
+    "options": [
+      "Menunaikan amanah secara adil kepada ahlinya",
+      "Membalas keburukan dengan kebencian",
+      "Mengambil hak orang lain setelah menang",
+      "Menutup pintu Ka'bah untuk selamanya"
+    ],
+    "answer": "Menunaikan amanah secara adil kepada ahlinya",
+    "hint": "Peristiwa ini berkaitan dengan turunnya Surah An-Nisa ayat 58 tentang amanah.",
+    "explanation": "Rasulullah saw. menegakkan keadilan dan menunaikan amanah dengan mengembalikan kunci Ka'bah kepada pemegangnya yang sah.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-sejarah-01-q18",
+    "skill_id": "pai-C-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "mcq",
+    "prompt": "Ketika memenangkan lomba antarkelas, sikap pelajar yang meneladani Surah An-Nasr dan Fathu Makkah adalah ...",
+    "audio_text": "Ketika memenangkan lomba antarkelas, sikap pelajar yang meneladani Surah An-Nasr dan Fathu Makkah adalah bagaimana?",
+    "options": [
+      "Mengucapkan Alhamdulillah, tetap rendah hati, dan menghargai lawan lomba",
+      "Mengejek tim yang kalah di halaman sekolah",
+      "Mengaku kemenangan diraih tanpa pertolongan Allah",
+      "Membuang piala karena tidak suka bekerja sama"
+    ],
+    "answer": "Mengucapkan Alhamdulillah, tetap rendah hati, dan menghargai lawan lomba",
+    "hint": "Kemenangan dalam Islam disambut dengan syukur, tawaduk, dan istigfar.",
+    "explanation": "Rasulullah saw. mencontohkan bahwa saat meraih keberhasilan, seorang muslim justru semakin rendah hati dan bersyukur kepada Allah.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-sejarah-01-q19",
+    "skill_id": "pai-C-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "match",
+    "prompt": "Pasangkan tokoh dalam peristiwa Fathu Makkah dan Haji Wada dengan perannya!",
+    "audio_text": "Pasangkan tokoh dalam peristiwa Fathu Makkah dan Haji Wada dengan perannya.",
+    "options": [
+      "Nabi Muhammad saw.=Pemimpin yang pemaaf dan berwasiat tauhid",
+      "Bilal bin Rabah=Mengumandangkan azan pertama di atas Ka'bah",
+      "Utsman bin Talhah=Menerima kembali amanah kunci Ka'bah",
+      "Abu Sufyan=Masuk Islam dan rumahnya dijadikan tempat aman"
+    ],
+    "answer": "Nabi Muhammad saw.=Pemimpin yang pemaaf dan berwasiat tauhid|Bilal bin Rabah=Mengumandangkan azan pertama di atas Ka'bah|Utsman bin Talhah=Menerima kembali amanah kunci Ka'bah|Abu Sufyan=Masuk Islam dan rumahnya dijadikan tempat aman",
+    "hint": "Ingat kembali peran masing-masing sahabat pada tahun 8 H.",
+    "explanation": "Setiap tokoh memperlihatkan sisi penting Fathu Makkah: dakwah damai, persaudaraan, dan amanah.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-sejarah-01-q20",
+    "skill_id": "pai-C-sejarah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "order",
+    "prompt": "Urutkan cara meneladani dakwah damai Rasulullah saw. saat menyelesaikan perselisihan teman!",
+    "audio_text": "Urutkan cara meneladani dakwah damai Rasulullah saw. saat menyelesaikan perselisihan teman.",
+    "options": [
+      "Saling memaafkan dan kembali bekerja sama dengan baik",
+      "Menahan amarah dan tidak membalas dengan kata kasar",
+      "Mendengarkan penjelasan dengan adil dan kepala dingin"
+    ],
+    "answer": "Menahan amarah dan tidak membalas dengan kata kasar,Mendengarkan penjelasan dengan adil dan kepala dingin,Saling memaafkan dan kembali bekerja sama dengan baik",
+    "hint": "Kendalikan emosi dahulu, dengarkan dengan adil, lalu berdamai.",
+    "explanation": "Menahan amarah, bersikap adil, dan memberi maaf mencerminkan keteladanan akhlak Rasulullah saw.",
+    "difficulty": 3
+  }
+]

@@ -1,0 +1,358 @@
+[
+  {
+    "id": "pan-C-pancasila-02-q1",
+    "skill_id": "pan-C-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Kelima sila dalam Pancasila tidak dapat dipisah-pisahkan karena merupakan ...",
+    "audio_text": "Mengapa kelima sila dalam Pancasila tidak dapat dipisah-pisahkan?",
+    "options": [
+      "Satu kesatuan yang utuh dan saling berkaitan",
+      "Aturan yang hanya berlaku di ibu kota negara",
+      "Daftar pilihan yang boleh dipakai salah satunya saja",
+      "Kebiasaan daerah yang berbeda setiap tahun"
+    ],
+    "answer": "Satu kesatuan yang utuh dan saling berkaitan",
+    "hint": "Setiap sila menjiwai dan melengkapi sila lainnya.",
+    "explanation": "Pancasila merupakan satu kesatuan organis yang bulat dan utuh sehingga kelima silanya saling berkaitan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-pancasila-02-q2",
+    "skill_id": "pan-C-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Kedudukan Pancasila sebagai dasar negara Indonesia berarti Pancasila menjadi ...",
+    "audio_text": "Apa arti kedudukan Pancasila sebagai dasar negara Indonesia?",
+    "options": [
+      "Sumber dari segala sumber hukum dan pedoman penyelenggaraan negara",
+      "Lagu penyemangat saat perlombaan olahraga",
+      "Buku pelajaran khusus tingkat sekolah dasar",
+      "Aturan lalu lintas di jalan raya saja"
+    ],
+    "answer": "Sumber dari segala sumber hukum dan pedoman penyelenggaraan negara",
+    "hint": "Dasar negara ibarat fondasi rumah bagi seluruh aturan di Indonesia.",
+    "explanation": "Sebagai dasar negara, seluruh undang-undang dan kebijakan negara harus berlandaskan nilai-nilai Pancasila.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-pancasila-02-q3",
+    "skill_id": "pan-C-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Kedudukan Pancasila sebagai pandangan hidup bangsa artinya Pancasila menjadi ...",
+    "audio_text": "Apa arti kedudukan Pancasila sebagai pandangan hidup bangsa?",
+    "options": [
+      "Pedoman bersikap dan bertindak warga Indonesia dalam kehidupan sehari-hari",
+      "Pemandangan alam di pulau-pulau Indonesia",
+      "Daftar nama pahlawan kemerdekaan Indonesia",
+      "Syarat mengikuti upacara di sekolah saja"
+    ],
+    "answer": "Pedoman bersikap dan bertindak warga Indonesia dalam kehidupan sehari-hari",
+    "hint": "Pandangan hidup membimbing cara berpikir, berbicara, dan berbuat setiap hari.",
+    "explanation": "Sebagai pandangan hidup bangsa, nilai Pancasila menuntun perilaku rakyat Indonesia di rumah, sekolah, dan masyarakat.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-pancasila-02-q4",
+    "skill_id": "pan-C-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Sila pertama, Ketuhanan Yang Maha Esa, menjiwai sila-sila lainnya. Contoh perilaku yang memadukan sila pertama dan sila kedua adalah ...",
+    "audio_text": "Manakah contoh perilaku yang memadukan sila pertama dan sila kedua Pancasila?",
+    "options": [
+      "Menolong korban bencana tanpa membeda-bedakan agama sebagai wujud syukur kepada Tuhan",
+      "Hanya berteman dengan orang yang berasal dari satu kampung",
+      "Menunda pekerjaan kelompok sampai selesai bermain",
+      "Membeli barang mewah melebihi kebutuhan keluarga"
+    ],
+    "answer": "Menolong korban bencana tanpa membeda-bedakan agama sebagai wujud syukur kepada Tuhan",
+    "hint": "Beriman kepada Tuhan mendorong kita menyayangi sesama manusia dengan adil.",
+    "explanation": "Keyakinan kepada Tuhan Yang Maha Esa diwujudkan lewat kasih sayang dan kemanusiaan yang adil kepada sesama.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-pancasila-02-q5",
+    "skill_id": "pan-C-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Dalam lambang negara Garuda Pancasila, kelima simbol sila diletakkan di dalam ...",
+    "audio_text": "Dalam lambang negara Garuda Pancasila, di manakah kelima simbol sila diletakkan?",
+    "options": [
+      "Perisai di dada burung Garuda",
+      "Sayap kiri burung Garuda",
+      "Ekor burung Garuda",
+      "Cakar kaki burung Garuda"
+    ],
+    "answer": "Perisai di dada burung Garuda",
+    "hint": "Bagian ini melambangkan pertahanan dan perlindungan bangsa.",
+    "explanation": "Kelima simbol sila menyatu di dalam perisai di dada Garuda Pancasila sebagai lambang kesatuan dasar negara.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-pancasila-02-q6",
+    "skill_id": "pan-C-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Tujuan akhir yang ingin dicapai dari pelaksanaan sila kesatu hingga keempat adalah terwujudnya ...",
+    "audio_text": "Tujuan akhir yang ingin dicapai dari pelaksanaan sila kesatu hingga keempat adalah terwujudnya apa?",
+    "options": [
+      "Keadilan sosial bagi seluruh rakyat Indonesia",
+      "Kemakmuran untuk satu kelompok tertentu",
+      "Persaingan bebas antarkampung",
+      "Penyeragaman semua budaya daerah"
+    ],
+    "answer": "Keadilan sosial bagi seluruh rakyat Indonesia",
+    "hint": "Lihat bunyi sila kelima Pancasila.",
+    "explanation": "Sila pertama hingga keempat mengarah pada tujuan mulia sila kelima, yaitu keadilan sosial bagi seluruh rakyat Indonesia.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-pancasila-02-q7",
+    "skill_id": "pan-C-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "match",
+    "prompt": "Pasangkan setiap sila Pancasila dengan nilai pokok yang saling menguatkan!",
+    "audio_text": "Pasangkan setiap sila Pancasila dengan nilai pokoknya.",
+    "options": [
+      "Sila kesatu=Ketuhanan dan toleransi beragama",
+      "Sila kedua=Kemanusiaan dan kesetaraan martabat",
+      "Sila ketiga=Persatuan dalam keberagaman",
+      "Sila keempat=Musyawarah dan kebijaksanaan"
+    ],
+    "answer": "Sila kesatu=Ketuhanan dan toleransi beragama|Sila kedua=Kemanusiaan dan kesetaraan martabat|Sila ketiga=Persatuan dalam keberagaman|Sila keempat=Musyawarah dan kebijaksanaan",
+    "hint": "Ingat kata kunci utama di awal setiap sila Pancasila.",
+    "explanation": "Keempat nilai pokok ini saling terhubung dan bermuara pada keadilan sosial pada sila kelima.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-pancasila-02-q8",
+    "skill_id": "pan-C-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "order",
+    "prompt": "Urutkan bunyi sila Pancasila dari sila kedua hingga sila kelima!",
+    "audio_text": "Urutkan bunyi sila Pancasila dari sila kedua hingga sila kelima.",
+    "options": [
+      "Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan",
+      "Kemanusiaan yang Adil dan Beradab",
+      "Keadilan Sosial bagi Seluruh Rakyat Indonesia",
+      "Persatuan Indonesia"
+    ],
+    "answer": "Kemanusiaan yang Adil dan Beradab,Persatuan Indonesia,Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan,Keadilan Sosial bagi Seluruh Rakyat Indonesia",
+    "hint": "Mulai dari kemanusiaan, persatuan, kerakyatan, lalu keadilan sosial.",
+    "explanation": "Urutan sila kedua hingga kelima menunjukkan alur logis dari kemanusiaan, persatuan, musyawarah, hingga keadilan sosial.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-pancasila-02-q9",
+    "skill_id": "pan-C-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Apa yang terjadi jika sila keempat (musyawarah) dijalankan tanpa dilandasi sila pertama dan sila kedua?",
+    "audio_text": "Apa yang dapat terjadi jika musyawarah dijalankan tanpa dilandasi ketuhanan dan kemanusiaan?",
+    "options": [
+      "Keputusan bisa menjadi egois dan merugikan orang lain yang lemah",
+      "Musyawarah akan selalu menghasilkan keputusan terbaik",
+      "Semua peserta otomatis merasa puas tanpa berdiskusi",
+      "Peraturan menjadi lebih adil bagi seluruh rakyat"
+    ],
+    "answer": "Keputusan bisa menjadi egois dan merugikan orang lain yang lemah",
+    "hint": "Tanpa hati nurani dan nilai moral, suara terbanyak bisa menindas pihak lain.",
+    "explanation": "Musyawarah membutuhkan landasan moral ketuhanan (sila ke-1) dan kemanusiaan (sila ke-2) agar hasilnya bijak dan adil.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-pancasila-02-q10",
+    "skill_id": "pan-C-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Kegiatan kerja bakti memperbaiki jembatan kampung dengan pembagian tugas adil memadukan nilai ...",
+    "audio_text": "Kegiatan kerja bakti memperbaiki jembatan kampung dengan pembagian tugas adil memadukan nilai sila ke berapa saja?",
+    "options": [
+      "Sila ketiga (persatuan) dan sila kelima (keadilan sosial)",
+      "Hanya sila kesatu tanpa sila lainnya",
+      "Sila kedua tanpa kerja sama",
+      "Tidak berkaitan dengan sila Pancasila mana pun"
+    ],
+    "answer": "Sila ketiga (persatuan) dan sila kelima (keadilan sosial)",
+    "hint": "Warga bersatu padu bergotong royong dan berbagi beban tugas secara adil.",
+    "explanation": "Satu tindakan baik sehari-hari sering kali mencerminkan beberapa sila Pancasila sekaligus secara utuh.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-pancasila-02-q11",
+    "skill_id": "pan-C-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Mengapa persatuan pada sila ketiga tidak boleh menghilangkan keadilan pada sila kelima?",
+    "audio_text": "Mengapa persatuan pada sila ketiga harus berjalan bersama keadilan pada sila kelima?",
+    "options": [
+      "Karena persatuan sejati hanya bertahan jika setiap warga diperlakukan adil",
+      "Karena sila kelima lebih penting daripada sila lainnya",
+      "Karena rakyat tidak boleh menyampaikan pendapat saat bersatu",
+      "Karena keadilan hanya berlaku di lingkungan sekolah"
+    ],
+    "answer": "Karena persatuan sejati hanya bertahan jika setiap warga diperlakukan adil",
+    "hint": "Jika ada ketidakadilan, persatuan mudah retak oleh rasa kecewa.",
+    "explanation": "Kelima sila saling menopang: persatuan menumbuhkan gotong royong, dan keadilan menjaga persatuan tetap kokoh.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-pancasila-02-q12",
+    "skill_id": "pan-C-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Siswa yang menabung sebagian uang jajannya untuk membantu teman yang sakit dan tidak boros telah mempraktikkan kesatuan nilai ...",
+    "audio_text": "Siswa yang menabung sebagian uang jajannya untuk membantu teman yang sakit telah mempraktikkan kesatuan nilai sila ke berapa saja?",
+    "options": [
+      "Kemanusiaan (sila kedua) dan hidup hemat serta peduli (sila kelima)",
+      "Ketuhanan tanpa peduli sesama",
+      "Persaingan antarsiswa di kelas",
+      "Keinginan dipuji di depan guru"
+    ],
+    "answer": "Kemanusiaan (sila kedua) dan hidup hemat serta peduli (sila kelima)",
+    "hint": "Hemat adalah nilai sila kelima, sedangkan menolong teman adalah nilai sila kedua.",
+    "explanation": "Perilaku hemat dan peduli membuktikan sila kedua dan kelima saling menguatkan dalam tindakan sederhana.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-pancasila-02-q13",
+    "skill_id": "pan-C-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Perumpamaan hubungan antarsila Pancasila yang paling tepat adalah ...",
+    "audio_text": "Manakah perumpamaan hubungan antarsila Pancasila yang paling tepat?",
+    "options": [
+      "Seperti lima jari pada satu tangan yang bekerja bersama saling melengkapi",
+      "Seperti lima batu terpisah yang tidak saling menyentuh",
+      "Seperti daftar menu yang boleh dipilih satu saja",
+      "Seperti anak tangga yang bagian bawahnya dibuang setelah naik"
+    ],
+    "answer": "Seperti lima jari pada satu tangan yang bekerja bersama saling melengkapi",
+    "hint": "Kelima jari memiliki fungsi berbeda, tetapi menyatu untuk menggenggam erat.",
+    "explanation": "Setiap sila memiliki penekanan nilai sendiri, tetapi kelimanya menyatu agar fungsi Pancasila sebagai dasar negara utuh.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-pancasila-02-q14",
+    "skill_id": "pan-C-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Saat bermusyawarah memilih ketua kelas, seluruh siswa menghormati perbedaan agama calon ketua dan menerima hasil dengan lapang dada. Sikap ini memadukan ...",
+    "audio_text": "Saat memilih ketua kelas secara musyawarah tanpa membeda-bedakan agama calon ketua, sikap ini memadukan sila apa saja?",
+    "options": [
+      "Sila kesatu, ketiga, dan keempat secara bersamaan",
+      "Sila keempat saja tanpa nilai persatuan",
+      "Sila kelima tanpa melibatkan pendapat siswa",
+      "Aturan pribadi ketua kelas sebelumnya"
+    ],
+    "answer": "Sila kesatu, ketiga, dan keempat secara bersamaan",
+    "hint": "Ada penghormatan agama (sila ke-1), kebersamaan kelas (sila ke-3), dan musyawarah (sila ke-4).",
+    "explanation": "Pemilihan yang adil dan rukun memadukan nilai ketuhanan, persatuan, dan demokrasi Pancasila.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-pancasila-02-q15",
+    "skill_id": "pan-C-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "match",
+    "prompt": "Pasangkan fungsi Pancasila dengan contoh nyatanya dalam kehidupan berbangsa!",
+    "audio_text": "Pasangkan fungsi Pancasila dengan contoh nyatanya dalam kehidupan berbangsa.",
+    "options": [
+      "Dasar negara=Menjadi landasan penyusunan undang-undang negara",
+      "Pandangan hidup bangsa=Menuntun warga bersikap jujur, rukun, dan adil setiap hari",
+      "Pemersatu bangsa=Menghubungkan seluruh suku dan agama dalam satu Indonesia"
+    ],
+    "answer": "Dasar negara=Menjadi landasan penyusunan undang-undang negara|Pandangan hidup bangsa=Menuntun warga bersikap jujur, rukun, dan adil setiap hari|Pemersatu bangsa=Menghubungkan seluruh suku dan agama dalam satu Indonesia",
+    "hint": "Bedakan fungsi untuk hukum negara, perilaku sehari-hari, dan persatuan rakyat.",
+    "explanation": "Pancasila berfungsi sebagai dasar hukum negara, pedoman perilaku sehari-hari, dan pengikat persatuan bangsa.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-pancasila-02-q16",
+    "skill_id": "pan-C-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "order",
+    "prompt": "Urutkan keterkaitan logis nilai Pancasila saat warga desa membangun pos ronda!",
+    "audio_text": "Urutkan keterkaitan logis nilai Pancasila saat warga desa membangun pos ronda.",
+    "options": [
+      "Warga menikmati lingkungan yang aman dan adil secara merata",
+      "Warga berkumpul bermusyawarah menentukan lokasi pos ronda",
+      "Warga bergotong royong membangun pos ronda dengan rukun"
+    ],
+    "answer": "Warga berkumpul bermusyawarah menentukan lokasi pos ronda,Warga bergotong royong membangun pos ronda dengan rukun,Warga menikmati lingkungan yang aman dan adil secara merata",
+    "hint": "Mulai dari musyawarah (sila ke-4), gotong royong (sila ke-3), hingga hasil adil untuk semua (sila ke-5).",
+    "explanation": "Musyawarah melahirkan persatuan dalam gotong royong, dan hasilnya mewujudkan rasa aman bagi seluruh warga.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-pancasila-02-q17",
+    "skill_id": "pan-C-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Dalam konsep kesatuan sila Pancasila, sila kesatu \"menjiwai\" sila kedua sampai kelima, sedangkan sila kelima \"dijiwai\" oleh sila kesatu sampai keempat. Makna pernyataan ini adalah ...",
+    "audio_text": "Dalam konsep kesatuan Pancasila, apa makna bahwa sila kesatu menjiwai sila kedua hingga kelima?",
+    "options": [
+      "Nilai ketuhanan menjadi dasar moral yang mengarahkan kemanusiaan, persatuan, musyawarah, dan keadilan",
+      "Hanya sila kesatu yang wajib dijalankan oleh warga negara",
+      "Sila kelima boleh dijalankan tanpa memikirkan persatuan bangsa",
+      "Urutan sila boleh ditukar sesuka hati setiap saat"
+    ],
+    "answer": "Nilai ketuhanan menjadi dasar moral yang mengarahkan kemanusiaan, persatuan, musyawarah, dan keadilan",
+    "hint": "Setiap sila di atas memberi ruh moral bagi sila di bawahnya, membentuk piramida nilai yang utuh.",
+    "explanation": "Kesatuan sila bersifat hierarkis dan saling mengualifikasi: ketuhanan menjiwai kemanusiaan, persatuan, kerakyatan, hingga keadilan sosial.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-C-pancasila-02-q18",
+    "skill_id": "pan-C-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "mcq",
+    "prompt": "Jika sebuah kelompok pelajar sangat kompak bersatu, tetapi kekompakan itu dipakai untuk mengejek kelas lain, sila Pancasila manakah yang sedang diabaikan?",
+    "audio_text": "Jika sebuah kelompok kompak bersatu tetapi memakai kekompakan itu untuk mengejek kelas lain, sila Pancasila mana yang diabaikan?",
+    "options": [
+      "Sila kedua tentang kemanusiaan yang adil dan beradab serta nilai persatuan yang luas",
+      "Hanya sila keempat tentang musyawarah",
+      "Tidak ada sila yang dilanggar karena mereka kompak",
+      "Hanya aturan olahraga sekolah"
+    ],
+    "answer": "Sila kedua tentang kemanusiaan yang adil dan beradab serta nilai persatuan yang luas",
+    "hint": "Persatuan yang sejati menghormati martabat sesama manusia dan tidak memecah belah.",
+    "explanation": "Persatuan dalam Pancasila harus selalu dijiwai nilai kemanusiaan yang beradab dan tidak merendahkan orang lain.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-C-pancasila-02-q19",
+    "skill_id": "pan-C-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "match",
+    "prompt": "Pasangkan kasus sehari-hari dengan paduan sila Pancasila yang tercermin di dalamnya!",
+    "audio_text": "Pasangkan kasus sehari-hari dengan paduan sila Pancasila yang tercermin di dalamnya.",
+    "options": [
+      "Berdoa bersama lintas agama saat bakti sosial bencana=Sila kesatu dan sila kedua",
+      "Rapat karang taruna membagi tugas kerja bakti secara adil=Sila keempat dan sila kelima",
+      "Tim kelas lintas suku berlatih kompak untuk lomba kebersihan=Sila kedua dan sila ketiga"
+    ],
+    "answer": "Berdoa bersama lintas agama saat bakti sosial bencana=Sila kesatu dan sila kedua|Rapat karang taruna membagi tugas kerja bakti secara adil=Sila keempat dan sila kelima|Tim kelas lintas suku berlatih kompak untuk lomba kebersihan=Sila kedua dan sila ketiga",
+    "hint": "Amati nilai utama yang berpasangan di setiap kegiatan.",
+    "explanation": "Setiap peristiwa kehidupan nyata memadukan beberapa sila Pancasila secara harmonis.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-C-pancasila-02-q20",
+    "skill_id": "pan-C-pancasila-02-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-pancasila",
+    "type": "order",
+    "prompt": "Urutkan proses menerapkan Pancasila sebagai pandangan hidup saat melihat teman berbeda pendapat di kelompok!",
+    "audio_text": "Urutkan proses menerapkan Pancasila sebagai pandangan hidup saat melihat teman berbeda pendapat di kelompok.",
+    "options": [
+      "Menjalankan hasil keputusan kelompok dengan kompak dan adil",
+      "Menahan emosi dan menghargai martabat teman yang berbeda pendapat",
+      "Mengajak teman bermusyawarah mencari jalan keluar terbaik"
+    ],
+    "answer": "Menahan emosi dan menghargai martabat teman yang berbeda pendapat,Mengajak teman bermusyawarah mencari jalan keluar terbaik,Menjalankan hasil keputusan kelompok dengan kompak dan adil",
+    "hint": "Mulai dari sikap kemanusiaan, lanjut ke musyawarah, lalu persatuan dalam aksi.",
+    "explanation": "Menghargai sesama, bermusyawarah, dan kompak melaksanakan hasil adalah wujud nyata kesatuan nilai Pancasila.",
+    "difficulty": 3
+  }
+]

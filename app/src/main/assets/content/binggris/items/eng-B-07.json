@@ -1,0 +1,358 @@
+[
+  {
+    "id": "eng-B-07-q1",
+    "skill_id": "eng-B-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "\"I am reading a comic book.\" Kalimat ini berarti aku sedang ...",
+    "audio_text": "I am reading a comic book.",
+    "options": [
+      "menulis buku komik",
+      "membaca buku komik",
+      "membeli buku komik",
+      "menyimpan buku komik"
+    ],
+    "answer": "membaca buku komik",
+    "hint": "Kata 'reading' berasal dari 'read' yang berarti membaca.",
+    "explanation": "'I am reading a comic book' berarti 'Aku sedang membaca buku komik'.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-07-q2",
+    "skill_id": "eng-B-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "\"What is Raka doing?\" — \"He is ... a picture.\" Kata kerja berakhiran '-ing' untuk menggambar adalah ...",
+    "audio_text": "What is Raka doing? He is drawing a picture.",
+    "options": [
+      "drawing",
+      "sleeping",
+      "eating",
+      "jumping"
+    ],
+    "answer": "drawing",
+    "hint": "Kata dasar menggambar adalah 'draw'.",
+    "explanation": "Drawing berarti sedang menggambar. Sleeping = tidur, eating = makan, dan jumping = melompat.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-07-q3",
+    "skill_id": "eng-B-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "match",
+    "prompt": "Pasangkan kata kerja '-ing' berikut dengan artinya!",
+    "audio_text": "Match the actions: Writing, Running, Sleeping.",
+    "options": [
+      "Writing=Sedang menulis",
+      "Running=Sedang berlari",
+      "Sleeping=Sedang tidur"
+    ],
+    "answer": "Writing=Sedang menulis|Running=Sedang berlari|Sleeping=Sedang tidur",
+    "hint": "Write = menulis, run = berlari, sleep = tidur.",
+    "explanation": "Writing = sedang menulis, running = sedang berlari, dan sleeping = sedang tidur.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-07-q4",
+    "skill_id": "eng-B-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Pasangan 'to be' yang tepat untuk subjek 'I' pada kalimat \"I ... studying English now.\" adalah ...",
+    "audio_text": "I am studying English now.",
+    "options": [
+      "is",
+      "am",
+      "are",
+      "be"
+    ],
+    "answer": "am",
+    "hint": "Subjek 'I' selalu berpasangan dengan 'am'.",
+    "explanation": "Dalam pola Present Continuous, subjek 'I' selalu memakai 'am': 'I am studying'.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-07-q5",
+    "skill_id": "eng-B-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "\"They are playing tag in the yard.\" Arti kata 'playing' adalah ...",
+    "audio_text": "They are playing tag in the yard.",
+    "options": [
+      "sedang belajar",
+      "sedang bermain",
+      "sedang menyapu",
+      "sedang duduk"
+    ],
+    "answer": "sedang bermain",
+    "hint": "Kata dasarnya adalah 'play'.",
+    "explanation": "Playing berarti sedang bermain.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-07-q6",
+    "skill_id": "eng-B-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "order",
+    "prompt": "Susunlah kata-kata berikut menjadi kalimat yang benar!",
+    "audio_text": "Arrange the words: She is cooking dinner.",
+    "options": [
+      "dinner",
+      "is",
+      "She",
+      "cooking"
+    ],
+    "answer": "She,is,cooking,dinner",
+    "hint": "Mulai dari subjek 'She', lalu 'is', kata kerja '-ing', dan objeknya.",
+    "explanation": "Susunan yang benar adalah 'She is cooking dinner' (Dia sedang memasak makan malam).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-07-q7",
+    "skill_id": "eng-B-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Pasangan 'to be' yang tepat untuk kalimat \"Nadia ... washing her hands.\" adalah ...",
+    "audio_text": "Nadia is washing her hands.",
+    "options": [
+      "am",
+      "are",
+      "is",
+      "do"
+    ],
+    "answer": "is",
+    "hint": "Nadia adalah satu orang perempuan (sama seperti 'she').",
+    "explanation": "Subjek tunggal seperti Nadia, he, atau she memakai 'is'.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-07-q8",
+    "skill_id": "eng-B-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "\"Budi and Edo are sweeping the classroom.\" Kegiatan yang sedang mereka lakukan adalah ...",
+    "audio_text": "Budi and Edo are sweeping the classroom.",
+    "options": [
+      "mengepel lantai",
+      "menyapu kelas",
+      "menghapus papan",
+      "merapikan buku"
+    ],
+    "answer": "menyapu kelas",
+    "hint": "'Sweeping' berarti menyapu dengan sapu.",
+    "explanation": "'Sweeping the classroom' berarti sedang menyapu ruang kelas.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-07-q9",
+    "skill_id": "eng-B-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "\"Look! The boys ... running in the field.\" Kata yang tepat untuk mengisi titik-titik adalah ...",
+    "audio_text": "Look! The boys are running in the field.",
+    "options": [
+      "am",
+      "is",
+      "are",
+      "was"
+    ],
+    "answer": "are",
+    "hint": "'The boys' berakhiran '-s', artinya lebih dari satu anak laki-laki.",
+    "explanation": "Subjek jamak ('the boys', 'we', 'they') memakai 'are'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-07-q10",
+    "skill_id": "eng-B-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "match",
+    "prompt": "Pasangkan kalimat berikut dengan kegiatan yang sedang berlangsung!",
+    "audio_text": "Match the sentences: He is watering plants, She is singing a song, We are cleaning the board.",
+    "options": [
+      "He is watering plants=Dia menyiram tanaman",
+      "She is singing a song=Dia menyanyikan lagu",
+      "We are cleaning the board=Kami membersihkan papan tulis"
+    ],
+    "answer": "He is watering plants=Dia menyiram tanaman|She is singing a song=Dia menyanyikan lagu|We are cleaning the board=Kami membersihkan papan tulis",
+    "hint": "Perhatikan kata kerja 'water', 'sing', dan 'clean'.",
+    "explanation": "Watering plants = menyiram tanaman, singing a song = menyanyikan lagu, cleaning the board = membersihkan papan tulis.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-07-q11",
+    "skill_id": "eng-B-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Baca dialog: \"Mother: What are you doing, Tari? Tari: I am ... my homework.\" Kata yang tepat adalah ...",
+    "audio_text": "What are you doing, Tari? I am doing my homework.",
+    "options": [
+      "do",
+      "does",
+      "doing",
+      "did"
+    ],
+    "answer": "doing",
+    "hint": "Setelah 'I am', gunakan kata kerja bentuk '-ing'.",
+    "explanation": "Kalimat Present Continuous memakai kata kerja '-ing': 'I am doing my homework' (Aku sedang mengerjakan PR).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-07-q12",
+    "skill_id": "eng-B-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "\"Is Made sleeping?\" Jika Made sedang bangun dan belajar, jawaban yang benar adalah ...",
+    "audio_text": "Is Made sleeping? No, he is not.",
+    "options": [
+      "Yes, he is",
+      "No, he is not",
+      "No, he does not",
+      "Yes, he does"
+    ],
+    "answer": "No, he is not",
+    "hint": "Pertanyaan dimulai dengan 'Is Made...', jadi jawabannya juga memakai 'is'.",
+    "explanation": "Jawaban negatif dari 'Is Made...' adalah 'No, he is not'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-07-q13",
+    "skill_id": "eng-B-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "order",
+    "prompt": "Susunlah kata-kata berikut menjadi kalimat tanya yang benar!",
+    "audio_text": "Arrange the words: What are you doing now?",
+    "options": [
+      "doing now?",
+      "are",
+      "What",
+      "you"
+    ],
+    "answer": "What,are,you,doing now?",
+    "hint": "Pertanyaan dimulai dengan 'What', lalu 'are', subjek 'you', dan 'doing now?'.",
+    "explanation": "Urutan yang tepat adalah 'What are you doing now?' (Apa yang sedang kamu lakukan sekarang?).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-07-q14",
+    "skill_id": "eng-B-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Baca teks: \"It is break time. Ayu is eating fried banana, and Sinta is drinking water.\" Apa yang sedang diminum Sinta?",
+    "audio_text": "It is break time. Ayu is eating fried banana, and Sinta is drinking water.",
+    "options": [
+      "pisang goreng",
+      "teh hangat",
+      "air putih",
+      "jus jeruk"
+    ],
+    "answer": "air putih",
+    "hint": "Lihat bagian tentang Sinta: 'Sinta is drinking water'.",
+    "explanation": "Sinta sedang minum air putih ('drinking water').",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-07-q15",
+    "skill_id": "eng-B-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Penulisan bentuk '-ing' yang benar untuk kata kerja 'write' (menulis) adalah ...",
+    "audio_text": "She is writing a letter.",
+    "options": [
+      "writeing",
+      "writting",
+      "writing",
+      "writes"
+    ],
+    "answer": "writing",
+    "hint": "Huruf 'e' di akhir kata 'write' dihilangkan sebelum ditambah '-ing'.",
+    "explanation": "Kata 'write' berubah menjadi 'writing' (tanpa huruf 'e' dan hanya satu 't').",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-07-q16",
+    "skill_id": "eng-B-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "\"We are not watching TV. We are reading together.\" Kalimat pertama berarti ...",
+    "audio_text": "We are not watching TV. We are reading together.",
+    "options": [
+      "Kami sedang menonton TV",
+      "Kami tidak sedang menonton TV",
+      "Kami ingin membeli TV",
+      "Kami suka menonton TV"
+    ],
+    "answer": "Kami tidak sedang menonton TV",
+    "hint": "Kata 'not' setelah 'are' menunjukkan kegiatan yang tidak sedang dilakukan.",
+    "explanation": "'We are not watching TV' berarti 'Kami tidak sedang menonton TV'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-07-q17",
+    "skill_id": "eng-B-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Baca teks pendek: \"Right now, my father is washing the car in the yard. My mother is cooking soup in the kitchen, and my little sister is playing with her doll in the living room.\" Kegiatan yang dilakukan ibu saat ini adalah ...",
+    "audio_text": "Right now, my father is washing the car in the yard. My mother is cooking soup in the kitchen, and my little sister is playing with her doll in the living room.",
+    "options": [
+      "mencuci mobil di halaman",
+      "memasak sup di dapur",
+      "bermain boneka di ruang tamu",
+      "membaca buku di kamar"
+    ],
+    "answer": "memasak sup di dapur",
+    "hint": "Cari kalimat yang memuat kata 'My mother'.",
+    "explanation": "'My mother is cooking soup in the kitchen' berarti ibu sedang memasak sup di dapur.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-B-07-q18",
+    "skill_id": "eng-B-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "match",
+    "prompt": "Pasangkan subjek dan bentuk kalimat yang tepat!",
+    "audio_text": "Match the subjects with the verbs: I, He, They.",
+    "options": [
+      "I=am listening to music",
+      "He=is riding a bicycle",
+      "They=are cleaning the classroom"
+    ],
+    "answer": "I=am listening to music|He=is riding a bicycle|They=are cleaning the classroom",
+    "hint": "Ingat pasangan 'to be': I am, He is, They are.",
+    "explanation": "I berpasangan dengan am, He berpasangan dengan is, dan They berpasangan dengan are.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-B-07-q19",
+    "skill_id": "eng-B-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "order",
+    "prompt": "Susunlah bagian kalimat berikut menjadi kalimat negatif yang benar!",
+    "audio_text": "Arrange the words: The students are not playing outside.",
+    "options": [
+      "playing outside.",
+      "are not",
+      "The students"
+    ],
+    "answer": "The students,are not,playing outside.",
+    "hint": "Mulai dari subjek jamak 'The students', lalu 'are not', kemudian kegiatan.",
+    "explanation": "Susunan yang benar adalah 'The students are not playing outside.' (Para siswa tidak sedang bermain di luar.).",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-B-07-q20",
+    "skill_id": "eng-B-07-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Baca teks: \"It is Sunday morning at City Park. Many people are exercising. Pak Danu is jogging slowly. Two children are flying a kite, while Ibu Sari is sitting on a bench and drinking water.\" Orang yang sedang duduk dan minum air adalah ...",
+    "audio_text": "It is Sunday morning at City Park. Many people are exercising. Pak Danu is jogging slowly. Two children are flying a kite, while Ibu Sari is sitting on a bench and drinking water.",
+    "options": [
+      "Pak Danu",
+      "dua anak kecil",
+      "Ibu Sari",
+      "penjaga taman"
+    ],
+    "answer": "Ibu Sari",
+    "hint": "Perhatikan kalimat terakhir pada kata 'sitting on a bench and drinking water'.",
+    "explanation": "Ibu Sari sedang duduk di bangku ('sitting on a bench') dan minum air ('drinking water').",
+    "difficulty": 3
+  }
+]

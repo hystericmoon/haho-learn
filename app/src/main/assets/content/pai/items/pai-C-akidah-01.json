@@ -1,0 +1,349 @@
+[
+  {
+    "id": "pai-C-akidah-01-q1",
+    "skill_id": "pai-C-akidah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Asmaul Husna Al-Qawiyyu artinya Allah Yang Maha ...",
+    "audio_text": "Asmaul Husna Al-Qawiyyu artinya Allah Yang Maha apa?",
+    "options": ["Kuat", "Mematikan", "Mendengar", "Melihat"],
+    "answer": "Kuat",
+    "hint": "Kekuatan Allah tidak ada batasnya dan tidak pernah melemah.",
+    "explanation": "Al-Qawiyyu berarti Allah Maha Kuat; kekuatan-Nya sempurna dan tidak membutuhkan bantuan siapa pun.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akidah-01-q2",
+    "skill_id": "pai-C-akidah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Asmaul Husna Al-Qayyum berarti Allah Maha ...",
+    "audio_text": "Asmaul Husna Al-Qayyum berarti Allah Yang Maha apa?",
+    "options": [
+      "Mandiri atau berdiri sendiri mengurus seluruh makhluk",
+      "Pemaaf atas kesalahan hamba-Nya",
+      "Penghitung amal perbuatan manusia",
+      "Pencipta warna-warna di alam"
+    ],
+    "answer": "Mandiri atau berdiri sendiri mengurus seluruh makhluk",
+    "hint": "Nama ini disebut juga dalam Ayat Kursi: Al-Hayyul Qayyum.",
+    "explanation": "Al-Qayyum berarti Allah berdiri sendiri, tidak bergantung pada siapa pun, dan terus mengurus seluruh alam semesta.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akidah-01-q3",
+    "skill_id": "pai-C-akidah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Asmaul Husna Al-Muhyi memiliki arti Allah Yang Maha ...",
+    "audio_text": "Asmaul Husna Al-Muhyi memiliki arti Allah Yang Maha apa?",
+    "options": [
+      "Menghidupkan",
+      "Mematikan",
+      "Melupakan",
+      "Menunda"
+    ],
+    "answer": "Menghidupkan",
+    "hint": "Allah memberi kehidupan kepada manusia, hewan, dan tumbuhan.",
+    "explanation": "Al-Muhyi berarti Allah Maha Menghidupkan semua makhluk dan menghidupkan tanah yang gersang dengan hujan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akidah-01-q4",
+    "skill_id": "pai-C-akidah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Allah Yang Maha Mematikan seluruh makhluk bernyawa disebut dengan nama ...",
+    "audio_text": "Allah Yang Maha Mematikan seluruh makhluk bernyawa disebut dengan nama apa?",
+    "options": ["Al-Mumit", "Al-Muhyi", "Al-Ba'is", "Al-Qawiyyu"],
+    "answer": "Al-Mumit",
+    "hint": "Kata dasar maut berkaitan dengan kematian.",
+    "explanation": "Al-Mumit berarti Allah Maha Mematikan; setiap makhluk yang bernyawa pasti mengalami kematian atas kehendak-Nya.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akidah-01-q5",
+    "skill_id": "pai-C-akidah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Asmaul Husna Al-Ba'is artinya Allah Yang Maha ...",
+    "audio_text": "Asmaul Husna Al-Ba'is artinya Allah Yang Maha apa?",
+    "options": [
+      "Membangkitkan manusia dari alam kubur",
+      "Mengabulkan doa orang yang sombong",
+      "Menghukum tanpa memberi peringatan",
+      "Menciptakan lautan yang dangkal"
+    ],
+    "answer": "Membangkitkan manusia dari alam kubur",
+    "hint": "Berkaitan dengan Yaumul Ba'ats atau hari kebangkitan.",
+    "explanation": "Al-Ba'is berarti Allah Maha Membangkitkan manusia setelah mati untuk dimintai pertanggungjawaban amal.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akidah-01-q6",
+    "skill_id": "pai-C-akidah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Contoh sikap meneladani Asmaul Husna Al-Qayyum bagi seorang siswa di rumah adalah ...",
+    "audio_text": "Contoh sikap meneladani Asmaul Husna Al-Qayyum bagi seorang siswa di rumah adalah apa?",
+    "options": [
+      "Merapikan tempat tidur dan menyiapkan tas sekolah sendiri",
+      "Menunggu orang tua mengerjakan seluruh tugas sekolah",
+      "Memaksa adik membersihkan mainan yang kita pakai",
+      "Malas mandi sebelum berangkat ke sekolah"
+    ],
+    "answer": "Merapikan tempat tidur dan menyiapkan tas sekolah sendiri",
+    "hint": "Al-Qayyum mengajarkan kita berlatih hidup mandiri sesuai kemampuan.",
+    "explanation": "Meneladani Al-Qayyum dilakukan dengan melatih kemandirian dan tidak membebani orang lain untuk hal yang mampu kita kerjakan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akidah-01-q7",
+    "skill_id": "pai-C-akidah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Jika seorang muslim meyakini Allah bersifat Al-Qawiyyu, saat menghadapi kesulitan ia akan ...",
+    "audio_text": "Jika seorang muslim meyakini Allah bersifat Al-Qawiyyu, saat menghadapi kesulitan ia akan bersikap bagaimana?",
+    "options": [
+      "Berdoa memohon kekuatan kepada Allah dan tetap berusaha",
+      "Menyerah sebelum mencoba karena merasa lemah",
+      "Menyombongkan tenaga kepada teman yang lebih kecil",
+      "Meminta bantuan dukun agar cepat berhasil"
+    ],
+    "answer": "Berdoa memohon kekuatan kepada Allah dan tetap berusaha",
+    "hint": "Mukmin yang kuat selalu bersandar kepada Allah Yang Maha Kuat.",
+    "explanation": "Meyakini Al-Qawiyyu membuat kita hanya meminta pertolongan kepada Allah serta kuat dalam kebaikan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akidah-01-q8",
+    "skill_id": "pai-C-akidah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Menyadari bahwa Allah bersifat Al-Mumit mendorong kita untuk ...",
+    "audio_text": "Menyadari bahwa Allah bersifat Al-Mumit mendorong kita untuk melakukan apa?",
+    "options": [
+      "Rajin beramal saleh sebelum kematian datang",
+      "Bermalas-malasan karena waktu masih panjang",
+      "Menyakiti hewan peliharaan tanpa alasan",
+      "Mengabaikan nasihat orang tua dan guru"
+    ],
+    "answer": "Rajin beramal saleh sebelum kematian datang",
+    "hint": "Kematian bisa datang kapan saja sehingga kita perlu menyiapkan bekal amal.",
+    "explanation": "Mengingat kematian dan sifat Al-Mumit membuat seorang muslim berhati-hati dari dosa dan rajin berbuat baik.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akidah-01-q9",
+    "skill_id": "pai-C-akidah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Bukti kekuasaan Allah sebagai Al-Muhyi di alam sekitar yang bisa kita amati adalah ...",
+    "audio_text": "Bukti kekuasaan Allah sebagai Al-Muhyi di alam sekitar yang bisa kita amati adalah apa?",
+    "options": [
+      "Biji yang kering tumbuh menjadi tanaman subur setelah disiram hujan",
+      "Air sungai selalu mengalir dari tempat rendah ke gunung",
+      "Batu besar berubah menjadi emas dengan sendirinya",
+      "Matahari terbit dari arah barat setiap pagi"
+    ],
+    "answer": "Biji yang kering tumbuh menjadi tanaman subur setelah disiram hujan",
+    "hint": "Tanah tandus menjadi hidup dan hijau dengan izin Allah.",
+    "explanation": "Allah menghidupkan tanah yang mati dan menumbuhkan biji-bijian menjadi tanaman yang bermanfaat.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akidah-01-q10",
+    "skill_id": "pai-C-akidah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Dalam sabda Nabi Muhammad saw., mukmin yang kuat lebih baik dan lebih dicintai Allah daripada mukmin yang lemah. Maksud kuat di sini terutama kuat dalam ...",
+    "audio_text": "Dalam sabda Nabi Muhammad saw., mukmin yang kuat lebih baik dan lebih dicintai Allah daripada mukmin yang lemah. Maksud kuat di sini terutama kuat dalam hal apa?",
+    "options": [
+      "Iman, semangat beribadah, dan keberanian membela kebenaran",
+      "Kebiasaan berkelahi untuk menakuti teman sekolah",
+      "Suara keras saat membentak orang yang lebih tua",
+      "Menumpuk harta tanpa pernah bersedekah"
+    ],
+    "answer": "Iman, semangat beribadah, dan keberanian membela kebenaran",
+    "hint": "Kekuatan sejati seorang mukmin adalah keteguhan iman dan amal saleh.",
+    "explanation": "Meneladani Al-Qawiyyu berarti memiliki iman yang kokoh, tekad belajar yang kuat, dan membantu yang lemah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akidah-01-q11",
+    "skill_id": "pai-C-akidah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Mengimani Asmaul Husna Al-Ba'is menjadikan hati kita tenang sekaligus waspada karena ...",
+    "audio_text": "Mengimani Asmaul Husna Al-Ba'is menjadikan hati kita tenang sekaligus waspada karena apa?",
+    "options": [
+      "Setiap amal kebaikan sekecil apa pun akan dibalas setelah dibangkitkan",
+      "Semua perbuatan manusia akan dilupakan begitu saja setelah wafat",
+      "Hanya orang terkenal yang akan dibangkitkan di hari akhir",
+      "Amal buruk bisa disembunyikan dari catatan malaikat"
+    ],
+    "answer": "Setiap amal kebaikan sekecil apa pun akan dibalas setelah dibangkitkan",
+    "hint": "Allah membangkitkan manusia untuk menerima balasan yang adil.",
+    "explanation": "Karena Allah Al-Ba'is membangkitkan semua manusia, setiap amal saleh tidak akan pernah sia-sia.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akidah-01-q12",
+    "skill_id": "pai-C-akidah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Perbedaan antara kemandirian Allah (Al-Qayyum) dan kemandirian manusia adalah ...",
+    "audio_text": "Perbedaan antara kemandirian Allah Al-Qayyum dan kemandirian manusia adalah apa?",
+    "options": [
+      "Allah sama sekali tidak butuh apa pun, sedangkan manusia tetap butuh pertolongan Allah dan sesama",
+      "Manusia bisa hidup abadi tanpa makan dan minum sepanjang waktu",
+      "Allah membutuhkan bantuan malaikat agar bisa mengatur alam",
+      "Manusia tidak perlu berdoa kepada Allah jika sudah bekerja keras"
+    ],
+    "answer": "Allah sama sekali tidak butuh apa pun, sedangkan manusia tetap butuh pertolongan Allah dan sesama",
+    "hint": "Sifat Al-Qayyum Allah sempurna dan mutlak.",
+    "explanation": "Allah Maha Mandiri secara mutlak, sedangkan kemandirian manusia terbatas dan tetap bergantung kepada Allah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akidah-01-q13",
+    "skill_id": "pai-C-akidah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "match",
+    "prompt": "Pasangkan lima Asmaul Husna berikut dengan artinya yang tepat!",
+    "audio_text": "Pasangkan lima Asmaul Husna berikut dengan artinya yang tepat.",
+    "options": [
+      "Al-Qawiyyu=Maha Kuat",
+      "Al-Qayyum=Maha Mandiri",
+      "Al-Muhyi=Maha Menghidupkan",
+      "Al-Mumit=Maha Mematikan"
+    ],
+    "answer": "Al-Qawiyyu=Maha Kuat|Al-Qayyum=Maha Mandiri|Al-Muhyi=Maha Menghidupkan|Al-Mumit=Maha Mematikan",
+    "hint": "Cocokkan nama Allah dengan arti bahasa Indonesianya.",
+    "explanation": "Al-Qawiyyu Maha Kuat, Al-Qayyum Maha Mandiri, Al-Muhyi Maha Menghidupkan, dan Al-Mumit Maha Mematikan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akidah-01-q14",
+    "skill_id": "pai-C-akidah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "match",
+    "prompt": "Pasangkan Asmaul Husna dengan sikap meneladaninya dalam kehidupan!",
+    "audio_text": "Pasangkan Asmaul Husna dengan sikap meneladaninya dalam kehidupan.",
+    "options": [
+      "Al-Qawiyyu=Menolong teman yang lemah dengan tenaga dan semangat",
+      "Al-Qayyum=Mengerjakan tugas sekolah sendiri dengan jujur",
+      "Al-Muhyi=Merawat tanaman dan menjaga kelestarian alam",
+      "Al-Ba'is=Semangat belajar dan beramal sebagai bekal akhirat"
+    ],
+    "answer": "Al-Qawiyyu=Menolong teman yang lemah dengan tenaga dan semangat|Al-Qayyum=Mengerjakan tugas sekolah sendiri dengan jujur|Al-Muhyi=Merawat tanaman dan menjaga kelestarian alam|Al-Ba'is=Semangat belajar dan beramal sebagai bekal akhirat",
+    "hint": "Perhatikan kaitan makna setiap nama Allah dengan perbuatan baik siswa.",
+    "explanation": "Setiap Asmaul Husna membimbing kita berakhlak kuat, mandiri, menyayangi makhluk hidup, dan menyiapkan bekal akhirat.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akidah-01-q15",
+    "skill_id": "pai-C-akidah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "order",
+    "prompt": "Urutkan perjalanan kehidupan makhluk sesuai kuasa Allah Al-Muhyi, Al-Mumit, dan Al-Ba'is!",
+    "audio_text": "Urutkan perjalanan kehidupan makhluk sesuai kuasa Allah Al-Muhyi, Al-Mumit, dan Al-Ba'is.",
+    "options": [
+      "Dibangkitkan kembali oleh Al-Ba'is",
+      "Dihidupkan di dunia oleh Al-Muhyi",
+      "Diwafatkan saat ajal tiba oleh Al-Mumit"
+    ],
+    "answer": "Dihidupkan di dunia oleh Al-Muhyi,Diwafatkan saat ajal tiba oleh Al-Mumit,Dibangkitkan kembali oleh Al-Ba'is",
+    "hint": "Hidup di dunia terlebih dahulu, lalu wafat, lalu dibangkitkan.",
+    "explanation": "Manusia dihidupkan Allah di dunia, diwafatkan saat ajalnya tiba, kemudian dibangkitkan pada hari kebangkitan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akidah-01-q16",
+    "skill_id": "pai-C-akidah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "order",
+    "prompt": "Urutkan cara meneladani sifat Al-Qayyum saat belajar mandiri di rumah!",
+    "audio_text": "Urutkan cara meneladani sifat Al-Qayyum saat belajar mandiri di rumah.",
+    "options": [
+      "Memeriksa kembali jawaban sebelum dikumpulkan",
+      "Membaca doa memohon kemudahan kepada Allah",
+      "Mengerjakan latihan sendiri tanpa menyontek"
+    ],
+    "answer": "Membaca doa memohon kemudahan kepada Allah,Mengerjakan latihan sendiri tanpa menyontek,Memeriksa kembali jawaban sebelum dikumpulkan",
+    "hint": "Awali dengan berdoa, lalu berusaha sendiri, lalu meneliti hasil kerja.",
+    "explanation": "Kemandirian seorang muslim dimulai dengan berdoa kepada Allah, berusaha jujur, dan teliti.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akidah-01-q17",
+    "skill_id": "pai-C-akidah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Ketika ditimpa musibah sakit, seorang anak tetap bersabar, minum obat, dan berdoa sembuh kepada Allah. Sikap itu menunjukkan keyakinan bahwa ...",
+    "audio_text": "Ketika ditimpa musibah sakit, seorang anak tetap bersabar, minum obat, dan berdoa sembuh kepada Allah. Sikap itu menunjukkan keyakinan apa?",
+    "options": [
+      "Allah Al-Muhyi yang memberi kehidupan dan kesehatan, sedangkan obat hanyalah ikhtiar",
+      "Obat memiliki kekuatan mutlak tanpa izin dari Allah",
+      "Penyakit tidak perlu diobati karena pasti sembuh sendiri",
+      "Berdoa saja sudah cukup tanpa perlu menjaga kesehatan"
+    ],
+    "answer": "Allah Al-Muhyi yang memberi kehidupan dan kesehatan, sedangkan obat hanyalah ikhtiar",
+    "hint": "Tauhid mengajarkan bahwa kesembuhan datang dari Allah, sementara berobat adalah ikhtiar.",
+    "explanation": "Meyakini Asmaul Husna menumbuhkan tawakal kepada Allah disertai ikhtiar yang halal dan baik.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-akidah-01-q18",
+    "skill_id": "pai-C-akidah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Sebagian orang zaman dahulu meragukan kebangkitan tulang-belulang yang telah hancur. Keyakinan terhadap Asmaul Husna Al-Ba'is menjawab keraguan itu karena ...",
+    "audio_text": "Sebagian orang zaman dahulu meragukan kebangkitan tulang-belulang yang telah hancur. Keyakinan terhadap Asmaul Husna Al-Ba'is menjawab keraguan itu karena apa?",
+    "options": [
+      "Allah yang menciptakan manusia dari tiada tentu sangat mudah membangkitkannya kembali",
+      "Manusia dapat menghidupkan dirinya sendiri menggunakan teknologi",
+      "Tulang-belulang tidak pernah hancur sampai kapan pun",
+      "Hanya jiwa yang baik yang bisa dilihat oleh manusia"
+    ],
+    "answer": "Allah yang menciptakan manusia dari tiada tentu sangat mudah membangkitkannya kembali",
+    "hint": "Menciptakan pertama kali jauh lebih menunjukkan kuasa daripada mengulangi.",
+    "explanation": "Allah Al-Ba'is Mahakuasa membangkitkan seluruh manusia sebagaimana Dia menciptakannya pertama kali dari tiada.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-akidah-01-q19",
+    "skill_id": "pai-C-akidah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "match",
+    "prompt": "Pasangkan sifat terpuji yang sesuai dengan Asmaul Husna dan lawannya yang harus dihindari!",
+    "audio_text": "Pasangkan sifat terpuji yang sesuai dengan Asmaul Husna dan lawannya yang harus dihindari.",
+    "options": [
+      "Al-Qawiyyu=Bukan sombong melainkan kuat membela kebenaran",
+      "Al-Qayyum=Bukan pemalas melainkan ringan tangan dan mandiri",
+      "Al-Mumit=Bukan lalai melainkan ingat ajal dan giat beramal",
+      "Al-Ba'is=Bukan putus asa melainkan yakin kebaikan akan dibalas"
+    ],
+    "answer": "Al-Qawiyyu=Bukan sombong melainkan kuat membela kebenaran|Al-Qayyum=Bukan pemalas melainkan ringan tangan dan mandiri|Al-Mumit=Bukan lalai melainkan ingat ajal dan giat beramal|Al-Ba'is=Bukan putus asa melainkan yakin kebaikan akan dibalas",
+    "hint": "Cocokkan pemahaman yang benar atas tiap Asmaul Husna.",
+    "explanation": "Memahami Asmaul Husna menjauhkan kita dari sifat sombong, malas, lalai, dan putus asa.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-akidah-01-q20",
+    "skill_id": "pai-C-akidah-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "order",
+    "prompt": "Urutkan renungan akidah yang benar saat melihat tanaman layu lalu tumbuh segar setelah hujan!",
+    "audio_text": "Urutkan renungan akidah yang benar saat melihat tanaman layu lalu tumbuh segar setelah hujan.",
+    "options": [
+      "Mengucapkan Masyaallah dan bersyukur kepada Allah",
+      "Mengingat kuasa Allah Al-Muhyi dan Al-Ba'is",
+      "Merawat tanaman sebagai wujud syukur kepada Pencipta"
+    ],
+    "answer": "Mengingat kuasa Allah Al-Muhyi dan Al-Ba'is,Mengucapkan Masyaallah dan bersyukur kepada Allah,Merawat tanaman sebagai wujud syukur kepada Pencipta",
+    "hint": "Mulai dari tafakur mengenal kuasa Allah, lalu berzikir, lalu bertindak nyata.",
+    "explanation": "Mengamati alam menguatkan iman kepada Allah Al-Muhyi dan Al-Ba'is, melahirkan syukur dan kepedulian.",
+    "difficulty": 3
+  }
+]

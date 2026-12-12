@@ -1,0 +1,350 @@
+[
+  {
+    "id": "pai-B-quran-02-q1",
+    "skill_id": "pai-B-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "mcq",
+    "prompt": "Dalam Surah Al-Hujurat ayat 13, Allah menjelaskan bahwa manusia diciptakan dari seorang laki-laki dan seorang perempuan, kemudian dijadikan berbangsa-bangsa dan bersuku-suku supaya ...",
+    "audio_text": "Dalam Surah Al-Hujurat ayat 13, Allah menjadikan manusia berbangsa-bangsa dan bersuku-suku supaya apa? Pilih: Saling mengenal, Saling membanggakan diri, Saling bermusuhan, atau Saling menjauh.",
+    "options": [
+      "Saling mengenal",
+      "Saling membanggakan diri",
+      "Saling bermusuhan",
+      "Saling menjauh"
+    ],
+    "answer": "Saling mengenal",
+    "hint": "Kata lita'arafu berarti agar kalian saling mengenal.",
+    "explanation": "Surah Al-Hujurat ayat 13 mengajarkan bahwa keberagaman suku dan bangsa bertujuan agar manusia saling mengenal dan berbuat baik.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-quran-02-q2",
+    "skill_id": "pai-B-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "mcq",
+    "prompt": "Menurut Surah Al-Hujurat ayat 13, manusia yang paling mulia di sisi Allah adalah orang yang paling ...",
+    "audio_text": "Menurut Surah Al-Hujurat ayat 13, manusia yang paling mulia di sisi Allah adalah orang yang paling bagaimana? Pilih: Bertakwa, Kaya raya, Tinggi badannya, atau Pandai menyanyi.",
+    "options": ["Bertakwa", "Kaya raya", "Tinggi badannya", "Pandai menyanyi"],
+    "answer": "Bertakwa",
+    "hint": "Inna akramakum 'indallahi atqakum.",
+    "explanation": "Kemuliaan manusia di sisi Allah dinilai dari ketakwaannya, bukan harta, rupa, atau asal suku.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-quran-02-q3",
+    "skill_id": "pai-B-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "mcq",
+    "prompt": "Arti nama Surah \"At-Tin\" adalah ...",
+    "audio_text": "Arti nama Surah At-Tin adalah apa? Pilih: Buah tin, Buah kurma, Gunung tinggi, atau Cahaya pagi.",
+    "options": [
+      "Buah tin",
+      "Buah kurma",
+      "Gunung tinggi",
+      "Cahaya pagi"
+    ],
+    "answer": "Buah tin",
+    "hint": "Diambil dari kata pertama dalam ayat pembuka wat-tini waz-zaitun.",
+    "explanation": "Surah At-Tin artinya buah tin. Surah ini dibuka dengan sumpah Allah atas buah tin dan buah zaitun.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-quran-02-q4",
+    "skill_id": "pai-B-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "mcq",
+    "prompt": "Jumlah ayat dalam Surah At-Tin ada ...",
+    "audio_text": "Jumlah ayat dalam Surah At-Tin ada berapa? Pilih: Delapan ayat, Lima ayat, Sepuluh ayat, atau Sebelas ayat.",
+    "options": [
+      "Delapan ayat",
+      "Lima ayat",
+      "Sepuluh ayat",
+      "Sebelas ayat"
+    ],
+    "answer": "Delapan ayat",
+    "hint": "Diawali Wat-tini waz-zaitun dan diakhiri Alaisallahu bi ahkamil hakimin.",
+    "explanation": "Surah At-Tin adalah surah ke-95 dalam Al-Qur'an yang terdiri atas delapan ayat.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-quran-02-q5",
+    "skill_id": "pai-B-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "mcq",
+    "prompt": "Dalam Surah At-Tin ayat 4, Allah menegaskan bahwa manusia diciptakan dalam bentuk yang ...",
+    "audio_text": "Dalam Surah At-Tin ayat 4, Allah menegaskan bahwa manusia diciptakan dalam bentuk yang bagaimana? Pilih: Sebaik-baiknya, Paling lemah di antara batu, Tidak memiliki akal, atau Sama persis dengan tumbuhan.",
+    "options": [
+      "Sebaik-baiknya",
+      "Paling lemah di antara batu",
+      "Tidak memiliki akal",
+      "Sama persis dengan tumbuhan"
+    ],
+    "answer": "Sebaik-baiknya",
+    "hint": "Ahsanu taqwim berarti bentuk penciptaan yang terbaik.",
+    "explanation": "Allah menciptakan manusia dalam bentuk yang sebaik-baiknya (ahsanu taqwim), lengkap dengan akal dan jasmani yang serasi.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-quran-02-q6",
+    "skill_id": "pai-B-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "mcq",
+    "prompt": "\"Negeri yang aman\" yang disebut dalam Surah At-Tin ayat ketiga (wa hadzal baladil amin) adalah kota ...",
+    "audio_text": "Negeri yang aman yang disebut dalam Surah At-Tin ayat ketiga adalah kota mana? Pilih: Mekah, Kairo, Damaskus, atau Baghdad.",
+    "options": ["Mekah", "Kairo", "Damaskus", "Baghdad"],
+    "answer": "Mekah",
+    "hint": "Kota suci tempat berdirinya Masjidilharam dan Kakbah.",
+    "explanation": "Al-Balad al-Amin dalam Surah At-Tin ayat 3 merujuk kepada kota suci Mekah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-quran-02-q7",
+    "skill_id": "pai-B-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "mcq",
+    "prompt": "Ayat keenam Surah At-Tin menjelaskan bahwa golongan manusia yang tidak akan jatuh ke tempat serendah-rendahnya dan mendapat pahala tidak putus-putus adalah orang yang ...",
+    "audio_text": "Ayat keenam Surah At-Tin menjelaskan bahwa golongan yang mendapat pahala tidak putus-putus adalah orang yang bagaimana? Pilih: Beriman dan beramal saleh, Sombong dan malas berdoa, Suka mengejek teman, atau Mengabaikan salat.",
+    "options": [
+      "Beriman dan beramal saleh",
+      "Sombong dan malas berdoa",
+      "Suka mengejek teman",
+      "Mengabaikan salat"
+    ],
+    "answer": "Beriman dan beramal saleh",
+    "hint": "Illalladzina amanu wa 'amilush shalihat.",
+    "explanation": "Iman yang lurus dan amal saleh menjaga kemuliaan manusia serta membuahkan pahala yang terus mengalir.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-quran-02-q8",
+    "skill_id": "pai-B-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "mcq",
+    "prompt": "Arti nama Surah \"Al-Hujurat\" adalah ...",
+    "audio_text": "Arti nama Surah Al-Hujurat adalah apa? Pilih: Kamar-kamar, Lembah pasir, Pohon zaitun, atau Bukit Sinai.",
+    "options": [
+      "Kamar-kamar",
+      "Lembah pasir",
+      "Pohon zaitun",
+      "Bukit Sinai"
+    ],
+    "answer": "Kamar-kamar",
+    "hint": "Merujuk pada kamar-kamar kediaman Nabi Muhammad saw. di Madinah.",
+    "explanation": "Al-Hujurat berarti kamar-kamar, yaitu surah ke-49 dalam Al-Qur'an.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-quran-02-q9",
+    "skill_id": "pai-B-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "mcq",
+    "prompt": "Dalam Surah At-Tin ayat 2, Allah bersumpah dengan \"Wa thuri sinin\" yang artinya ...",
+    "audio_text": "Dalam Surah At-Tin ayat 2, Allah bersumpah dengan Wa thuri sinin yang artinya apa? Pilih: Demi Bukit Sinai, Demi Laut Merah, Demi Sungai Nil, atau Demi Padang Pasir.",
+    "options": [
+      "Demi Bukit Sinai",
+      "Demi Laut Merah",
+      "Demi Sungai Nil",
+      "Demi Padang Pasir"
+    ],
+    "answer": "Demi Bukit Sinai",
+    "hint": "Bukit tempat Nabi Musa a.s. menerima wahyu Allah.",
+    "explanation": "Thuri Sinin adalah Gunung atau Bukit Sinai, tempat Nabi Musa a.s. diajak berbicara langsung oleh Allah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-quran-02-q10",
+    "skill_id": "pai-B-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "mcq",
+    "prompt": "Ayat terakhir Surah At-Tin berbunyi \"Alaisallahu bi ahkamil hakimin\", yang menegaskan bahwa Allah adalah ...",
+    "audio_text": "Ayat terakhir Surah At-Tin berbunyi Alaisallahu bi ahkamil hakimin, yang menegaskan bahwa Allah adalah apa? Pilih: Hakim yang paling adil, Makhluk yang butuh makan, Raja yang hanya berkuasa di satu negeri, atau Hakim yang bisa keliru.",
+    "options": [
+      "Hakim yang paling adil",
+      "Makhluk yang butuh makan",
+      "Raja yang hanya berkuasa di satu negeri",
+      "Hakim yang bisa keliru"
+    ],
+    "answer": "Hakim yang paling adil",
+    "hint": "Allah memberi balasan seadil-adilnya atas setiap perbuatan manusia.",
+    "explanation": "Ahkamul hakimin berarti Hakim yang paling adil. Allah pasti membalas setiap amal baik dan buruk dengan adil.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-quran-02-q11",
+    "skill_id": "pai-B-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "mcq",
+    "prompt": "Penerapan pesan Surah Al-Hujurat ayat 13 ketika kamu memiliki teman baru dari daerah yang berbeda bahasa daerahnya adalah ...",
+    "audio_text": "Penerapan pesan Surah Al-Hujurat ayat 13 ketika kamu memiliki teman baru dari daerah yang berbeda bahasa daerahnya adalah apa? Pilih: Menyapa dengan ramah berkenalan dan bekerja sama dengan baik, Menertawakan logat bicaranya, Menolak duduk di dekatnya, atau Menghindari saat bermain.",
+    "options": [
+      "Menyapa dengan ramah, berkenalan, dan bekerja sama dengan baik",
+      "Menertawakan logat bicaranya",
+      "Menolak duduk di dekatnya",
+      "Menghindari saat bermain"
+    ],
+    "answer": "Menyapa dengan ramah, berkenalan, dan bekerja sama dengan baik",
+    "hint": "Keberagaman diciptakan agar kita saling mengenal dan menyayangi.",
+    "explanation": "Mengenal teman dari daerah lain dengan ramah dan hormat mengamalkan perintah taaruf dalam Surah Al-Hujurat ayat 13.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-quran-02-q12",
+    "skill_id": "pai-B-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "mcq",
+    "prompt": "Bagaimana cara mensyukuri nikmat Allah yang telah menciptakan kita dalam bentuk sebaik-baiknya menurut Surah At-Tin?",
+    "audio_text": "Bagaimana cara mensyukuri nikmat Allah yang telah menciptakan kita dalam bentuk sebaik-baiknya menurut Surah At-Tin? Pilih: Menjaga akal dan tubuh untuk beribadah serta beramal saleh, Mengubah ciptaan Allah tanpa keperluan medis, Merasa lebih hebat daripada teman, atau Malas salat dan belajar.",
+    "options": [
+      "Menjaga akal dan tubuh untuk beribadah serta beramal saleh",
+      "Mengubah ciptaan Allah tanpa keperluan medis",
+      "Merasa lebih hebat daripada teman",
+      "Malas salat dan belajar"
+    ],
+    "answer": "Menjaga akal dan tubuh untuk beribadah serta beramal saleh",
+    "hint": "Gabungkan rasa syukur dengan iman dan amal saleh.",
+    "explanation": "Ahsanu taqwim disyukuri dengan menjaga tubuh dan akal agar selalu taat kepada Allah serta berbuat kebaikan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-quran-02-q13",
+    "skill_id": "pai-B-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "match",
+    "prompt": "Pasangkan empat hal yang dijadikan sumpah Allah dalam Surah At-Tin ayat 1-3 dengan maknanya!",
+    "audio_text": "Pasangkan hal yang dijadikan sumpah Allah dalam Surah At-Tin ayat 1 sampai 3 dengan maknanya: Wat-tini, Waz-zaituni, Wa thuri sinin, dan Hadzal baladil amin.",
+    "options": [
+      "Wat-tini=Demi buah tin",
+      "Waz-zaituni=Demi buah zaitun",
+      "Wa thuri sinin=Demi Bukit Sinai",
+      "Hadzal baladil amin=Negeri yang aman yaitu Mekah"
+    ],
+    "answer": "Wat-tini=Demi buah tin|Waz-zaituni=Demi buah zaitun|Wa thuri sinin=Demi Bukit Sinai|Hadzal baladil amin=Negeri yang aman yaitu Mekah",
+    "hint": "Urutan tiga ayat pertama Surah At-Tin.",
+    "explanation": "Surah At-Tin dibuka dengan empat sumpah mulia sebelum menegaskan kesempurnaan penciptaan manusia.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-quran-02-q14",
+    "skill_id": "pai-B-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "match",
+    "prompt": "Pasangkan potongan ayat Surah Al-Hujurat ayat 13 dengan pesan pokoknya!",
+    "audio_text": "Pasangkan potongan ayat Surah Al-Hujurat ayat 13 dengan pesan pokoknya: Syu'uban wa qabaila, Lita'arafu, dan Atqakum.",
+    "options": [
+      "Syu'uban wa qabaila=Manusia berbangsa-bangsa dan bersuku-suku",
+      "Lita'arafu=Agar kalian saling mengenal dengan baik",
+      "Atqakum=Orang yang paling bertakwa di antara kalian"
+    ],
+    "answer": "Syu'uban wa qabaila=Manusia berbangsa-bangsa dan bersuku-suku|Lita'arafu=Agar kalian saling mengenal dengan baik|Atqakum=Orang yang paling bertakwa di antara kalian",
+    "hint": "Ingat tiga kata kunci: bangsa dan suku, saling mengenal, dan takwa.",
+    "explanation": "Potongan ayat tersebut merangkum pesan persaudaraan manusia dan ukuran kemuliaan berupa takwa.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-quran-02-q15",
+    "skill_id": "pai-B-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "order",
+    "prompt": "Urutkan empat ayat pertama Surah At-Tin dari ayat kesatu hingga keempat!",
+    "audio_text": "Urutkan empat ayat pertama Surah At-Tin: Wa hadzal baladil amin, Wat-tini waz-zaitun, Laqad khalaqnal insana fi ahsani taqwim, Wa thuri sinin.",
+    "options": [
+      "Wa hadzal baladil amin",
+      "Wat-tini waz-zaitun",
+      "Laqad khalaqnal insana fi ahsani taqwim",
+      "Wa thuri sinin"
+    ],
+    "answer": "Wat-tini waz-zaitun,Wa thuri sinin,Wa hadzal baladil amin,Laqad khalaqnal insana fi ahsani taqwim",
+    "hint": "Dimulai dari Wat-tini waz-zaitun dan diakhiri ahsani taqwim.",
+    "explanation": "Empat ayat pertama Surah At-Tin: Wat-tini waz-zaitun, Wa thuri sinin, Wa hadzal baladil amin, Laqad khalaqnal insana fi ahsani taqwim.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-quran-02-q16",
+    "skill_id": "pai-B-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "order",
+    "prompt": "Urutkan ayat kelima hingga kedelapan Surah At-Tin dengan benar!",
+    "audio_text": "Urutkan ayat kelima hingga kedelapan Surah At-Tin: Fama yukadzdzibuka ba'du biddin, Tsumma radadnahu asfala safilin, Alaisallahu bi ahkamil hakimin, Illalladzina amanu wa 'amilush shalihat.",
+    "options": [
+      "Fama yukadzdzibuka ba'du biddin",
+      "Tsumma radadnahu asfala safilin",
+      "Alaisallahu bi ahkamil hakimin",
+      "Illalladzina amanu wa 'amilush shalihat"
+    ],
+    "answer": "Tsumma radadnahu asfala safilin,Illalladzina amanu wa 'amilush shalihat,Fama yukadzdzibuka ba'du biddin,Alaisallahu bi ahkamil hakimin",
+    "hint": "Dimulai dari asfala safilin dan ditutup dengan ahkamil hakimin.",
+    "explanation": "Urutan ayat 5 sampai 8 Surah At-Tin: Tsumma radadnahu asfala safilin, Illalladzina amanu..., Fama yukadzdzibuka..., lalu Alaisallahu bi ahkamil hakimin.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-quran-02-q17",
+    "skill_id": "pai-B-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "mcq",
+    "prompt": "Mengapa Allah menegaskan dalam Surah Al-Hujurat ayat 13 bahwa seluruh manusia berasal dari laki-laki dan perempuan yang satu, yaitu Nabi Adam dan Hawa?",
+    "audio_text": "Mengapa Allah menegaskan dalam Surah Al-Hujurat ayat 13 bahwa seluruh manusia berasal dari satu asal keturunan? Pilih: Agar tidak ada manusia yang menyombongkan asal keturunan dan merendahkan orang lain, Agar manusia tidak mau bekerja sama, Agar setiap suku memusuhi suku lain, atau Agar orang kaya tidak perlu menolong orang miskin.",
+    "options": [
+      "Agar tidak ada manusia yang menyombongkan asal keturunan dan merendahkan orang lain",
+      "Agar manusia tidak mau bekerja sama",
+      "Agar setiap suku memusuhi suku lain",
+      "Agar orang kaya tidak perlu menolong orang miskin"
+    ],
+    "answer": "Agar tidak ada manusia yang menyombongkan asal keturunan dan merendahkan orang lain",
+    "hint": "Semua manusia setara derajat penciptaannya, pembedanya hanya ketakwaan.",
+    "explanation": "Asal usul manusia yang sama menghapus kesombongan suku dan menegaskan bahwa takwa adalah satu-satunya ukuran kemuliaan.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-B-quran-02-q18",
+    "skill_id": "pai-B-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "mcq",
+    "prompt": "Dalam Surah At-Tin ayat 5, manusia yang telah diciptakan dalam bentuk terbaik dapat dikembalikan ke tempat yang serendah-rendahnya (asfala safilin) apabila ...",
+    "audio_text": "Dalam Surah At-Tin ayat 5, manusia dapat dikembalikan ke tempat yang serendah-rendahnya apabila bagaimana? Pilih: Tidak beriman dan mengingkari perintah Allah serta berbuat maksiat, Rajin salat berjamaah di masjid, Gemar membaca Al-Qur'an setiap hari, atau Berbakti kepada kedua orang tua.",
+    "options": [
+      "Tidak beriman dan mengingkari perintah Allah serta berbuat maksiat",
+      "Rajin salat berjamaah di masjid",
+      "Gemar membaca Al-Qur'an setiap hari",
+      "Berbakti kepada kedua orang tua"
+    ],
+    "answer": "Tidak beriman dan mengingkari perintah Allah serta berbuat maksiat",
+    "hint": "Perhatikan pengecualian pada ayat keenam: kecuali orang yang beriman dan beramal saleh.",
+    "explanation": "Orang yang berpaling dari iman dan amal saleh akan jatuh kehormatannya di akhirat menuju tempat serendah-rendahnya.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-B-quran-02-q19",
+    "skill_id": "pai-B-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "match",
+    "prompt": "Pasangkan ayat Al-Qur'an dengan perilaku nyata anak bertakwa di sekolah!",
+    "audio_text": "Pasangkan ayat Al-Qur'an dengan perilaku nyata anak bertakwa di sekolah: Al-Hujurat ayat 13 tentang takwa, Al-Hujurat ayat 13 tentang taaruf, dan At-Tin ayat 6 tentang iman dan amal saleh.",
+    "options": [
+      "Al-Hujurat 13 tentang takwa=Menjaga salat dan kejujuran tanpa merasa lebih unggul",
+      "Al-Hujurat 13 tentang taaruf=Berteman baik dengan siapa saja tanpa memandang suku",
+      "At-Tin 6 tentang amal saleh=Rajin menolong teman dan tidak membalas kejahatan"
+    ],
+    "answer": "Al-Hujurat 13 tentang takwa=Menjaga salat dan kejujuran tanpa merasa lebih unggul|Al-Hujurat 13 tentang taaruf=Berteman baik dengan siapa saja tanpa memandang suku|At-Tin 6 tentang amal saleh=Rajin menolong teman dan tidak membalas kejahatan",
+    "hint": "Hubungkan nilai inti ayat dengan sikap sehari-hari di sekolah.",
+    "explanation": "Kedua surah ini membentuk pribadi yang bertakwa kepada Allah, ramah dalam keberagaman, dan tekun beramal saleh.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-B-quran-02-q20",
+    "skill_id": "pai-B-quran-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-quran",
+    "type": "order",
+    "prompt": "Urutkan kandungan pesan Surah Al-Hujurat ayat 13 dari awal hingga akhir ayat!",
+    "audio_text": "Urutkan kandungan pesan Surah Al-Hujurat ayat 13: Allah Maha Mengetahui lagi Maha Teliti, Manusia diciptakan dari laki-laki dan perempuan, Paling mulia ialah yang paling bertakwa, Dijadikan berbangsa dan bersuku agar saling mengenal.",
+    "options": [
+      "Allah Maha Mengetahui lagi Maha Teliti",
+      "Manusia diciptakan dari laki-laki dan perempuan",
+      "Paling mulia ialah yang paling bertakwa",
+      "Dijadikan berbangsa dan bersuku agar saling mengenal"
+    ],
+    "answer": "Manusia diciptakan dari laki-laki dan perempuan,Dijadikan berbangsa dan bersuku agar saling mengenal,Paling mulia ialah yang paling bertakwa,Allah Maha Mengetahui lagi Maha Teliti",
+    "hint": "Mulai dari asal penciptaan, tujuan keberagaman, ukuran kemuliaan, hingga penutup sifat Allah.",
+    "explanation": "Al-Hujurat ayat 13 diawali penciptaan manusia, tujuan berbangsa-bangsa untuk saling mengenal, kemuliaan takwa, dan ditutup sifat Allah Al-Alim Al-Khabir.",
+    "difficulty": 3
+  }
+]

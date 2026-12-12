@@ -25,6 +25,199 @@
             }
           ],
           "items_file": "items/pai-C-01.json"
+        },
+        {
+          "id": "pai-C-fikih-02",
+          "title": "Zakat Fitrah, Infak, Sedekah, dan Ibadah Haji",
+          "kelas": 5,
+          "order": 5,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-C-fikih-02-s1",
+              "desc": "Memahami ketentuan zakat fitrah, infak, sedekah, serta rukun dan tata cara ibadah haji",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-C-fikih-02.json"
+        },
+        {
+          "id": "pai-C-fikih-03",
+          "title": "Hukum Halal dan Haram serta Puasa Sunah",
+          "kelas": 6,
+          "order": 11,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-C-fikih-03-s1",
+              "desc": "Membedakan hukum halal dan haram dalam Islam serta memahami keutamaan dan ketentuan puasa sunah",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-C-fikih-03.json"
+        }
+      ]
+    },
+    {
+      "id": "pai-C-quran",
+      "name": "Al-Qur'an & Hadis",
+      "cp_text": "Peserta didik mampu membaca, memahami pesan pokok Surah Al-Ma'un, Ali Imran ayat 64, Ad-Duha, dan Al-A'la, serta membiasakan pengamalan kandungan Al-Qur'an dalam kehidupan sehari-hari.",
+      "topics": [
+        {
+          "id": "pai-C-quran-01",
+          "title": "Pesan Pokok Surah Al-Ma'un dan Ali Imran Ayat 64",
+          "kelas": 5,
+          "order": 2,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-C-quran-01-s1",
+              "desc": "Memahami pesan pokok Surah Al-Ma'un tentang kepedulian sosial dan Surah Ali Imran ayat 64 tentang kalimatun sawa dan tauhid",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-C-quran-01.json"
+        },
+        {
+          "id": "pai-C-quran-02",
+          "title": "Pesan Pokok Surah Ad-Duha dan Al-A'la",
+          "kelas": 6,
+          "order": 7,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-C-quran-02-s1",
+              "desc": "Memahami pesan pokok Surah Ad-Duha tentang optimisme dan bersyukur serta Surah Al-A'la tentang menyucikan nama Allah",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-C-quran-02.json"
+        }
+      ]
+    },
+    {
+      "id": "pai-C-akidah",
+      "name": "Akidah & Tauhid",
+      "cp_text": "Peserta didik memahami Asmaul Husna Al-Qawiyyu, Al-Qayyum, Al-Muhyi, Al-Mumit, Al-Ba'is, Al-Ghaffar, Al-Afuw, Al-Wahid, dan As-Samad, serta mengimani hari akhir dan qada serta qadar dengan lurus.",
+      "topics": [
+        {
+          "id": "pai-C-akidah-01",
+          "title": "Asmaul Husna: Al-Qawiyyu, Al-Qayyum, Al-Muhyi, Al-Mumit, Al-Ba'is",
+          "kelas": 5,
+          "order": 3,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-C-akidah-01-s1",
+              "desc": "Memahami makna dan keteladanan Asmaul Husna Al-Qawiyyu, Al-Qayyum, Al-Muhyi, Al-Mumit, dan Al-Ba'is",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-C-akidah-01.json"
+        },
+        {
+          "id": "pai-C-akidah-02",
+          "title": "Iman kepada Hari Akhir dan Mempersiapkan Amal Saleh",
+          "kelas": 5,
+          "order": 4,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-C-akidah-02-s1",
+              "desc": "Memahami makna iman kepada hari akhir, peristiwa alam akhirat, dan pentingnya menyiapkan bekal amal saleh",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-C-akidah-02.json"
+        },
+        {
+          "id": "pai-C-akidah-03",
+          "title": "Asmaul Husna: Al-Ghaffar, Al-Afuw, Al-Wahid, As-Samad",
+          "kelas": 6,
+          "order": 8,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-C-akidah-03-s1",
+              "desc": "Memahami makna tauhid dalam Asmaul Husna Al-Ghaffar, Al-Afuw, Al-Wahid, dan As-Samad",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-C-akidah-03.json"
+        },
+        {
+          "id": "pai-C-akidah-04",
+          "title": "Iman kepada Qada dan Qadar dengan Sabar dan Ikhtiar",
+          "kelas": 6,
+          "order": 9,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-C-akidah-04-s1",
+              "desc": "Memahami makna iman kepada qada dan qadar Allah serta menerapkannya melalui ikhtiar, doa, tawakal, dan sabar",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-C-akidah-04.json"
+        }
+      ]
+    },
+    {
+      "id": "pai-C-akhlak",
+      "name": "Akhlak & Budi Pekerti",
+      "cp_text": "Peserta didik membiasakan akhlak terpuji dalam pergaulan meliputi sikap mudah memaafkan, peduli kelestarian lingkungan, serta menjauhi perilaku ghibah dan ucapan yang menyakiti sesama.",
+      "topics": [
+        {
+          "id": "pai-C-akhlak-01",
+          "title": "Memaafkan, Peduli Lingkungan, dan Menjauhi Ghibah",
+          "kelas": 6,
+          "order": 10,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-C-akhlak-01-s1",
+              "desc": "Menerapkan sikap lapang dada memaafkan, menjaga kelestarian lingkungan, dan menjauhi ghibah",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-C-akhlak-01.json"
+        }
+      ]
+    },
+    {
+      "id": "pai-C-sejarah",
+      "name": "Sejarah Peradaban Islam",
+      "cp_text": "Peserta didik mengenal kisah keteladanan Nabi Muhammad saw. pada peristiwa Fathu Makkah dan Haji Wada serta meneladani perjuangan dan akhlak Khulafaur Rasyidin.",
+      "topics": [
+        {
+          "id": "pai-C-sejarah-01",
+          "title": "Fathu Makkah, Haji Wada, dan Dakwah Damai",
+          "kelas": 5,
+          "order": 6,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-C-sejarah-01-s1",
+              "desc": "Memahami peristiwa Fathu Makkah, Haji Wada, serta pesan dakwah damai dan pemaaf Rasulullah saw.",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-C-sejarah-01.json"
+        },
+        {
+          "id": "pai-C-sejarah-02",
+          "title": "Keteladanan Khulafaur Rasyidin: Abu Bakar, Umar, Utsman, dan Ali",
+          "kelas": 6,
+          "order": 12,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-C-sejarah-02-s1",
+              "desc": "Mengenal jasa dan keteladanan empat Khulafaur Rasyidin: Abu Bakar Ash-Shiddiq, Umar bin Khattab, Utsman bin Affan, dan Ali bin Abi Thalib",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-C-sejarah-02.json"
         }
       ]
     }

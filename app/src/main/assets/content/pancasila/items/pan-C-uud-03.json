@@ -1,0 +1,344 @@
+[
+  {
+    "id": "pan-C-uud-03-q1",
+    "skill_id": "pan-C-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "mcq",
+    "prompt": "Konstitusi atau hukum dasar tertulis yang berlaku di negara Indonesia adalah ...",
+    "audio_text": "Apa nama konstitusi atau hukum dasar tertulis yang berlaku di negara Indonesia?",
+    "options": [
+      "UUD Negara Republik Indonesia Tahun 1945",
+      "Sumpah Pemuda Tahun 1928",
+      "Piagam Jakarta Tahun 1945",
+      "Peraturan Tata Tertib Sekolah"
+    ],
+    "answer": "UUD Negara Republik Indonesia Tahun 1945",
+    "hint": "Singkatannya adalah UUD 1945.",
+    "explanation": "UUD Negara Republik Indonesia Tahun 1945 adalah hukum dasar tertulis tertinggi di Indonesia.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-uud-03-q2",
+    "skill_id": "pan-C-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "mcq",
+    "prompt": "Jumlah alinea atau paragraf yang terdapat di dalam Pembukaan UUD 1945 adalah ...",
+    "audio_text": "Ada berapa jumlah alinea di dalam Pembukaan UUD seribu sembilan ratus empat puluh lima?",
+    "options": ["Empat alinea", "Dua alinea", "Lima alinea", "Tiga alinea"],
+    "answer": "Empat alinea",
+    "hint": "Alinea terakhir memuat tujuan negara dan dasar negara Pancasila.",
+    "explanation": "Pembukaan UUD 1945 terdiri atas empat alinea yang mengandung pokok pikiran berdirinya negara Indonesia.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-uud-03-q3",
+    "skill_id": "pan-C-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "mcq",
+    "prompt": "Alinea pertama Pembukaan UUD 1945 menegaskan bahwa kemerdekaan adalah hak segala bangsa dan penjajahan harus dihapuskan karena tidak sesuai dengan ...",
+    "audio_text": "Mengapa penjajahan di atas dunia harus dihapuskan menurut alinea pertama Pembukaan UUD 1945?",
+    "options": [
+      "Perikemanusiaan dan perikeadilan",
+      "Keuntungan perdagangan semata",
+      "Keinginan negara penjajah",
+      "Peraturan daerah tertentu"
+    ],
+    "answer": "Perikemanusiaan dan perikeadilan",
+    "hint": "Ingat kalimat terkenal: tidak sesuai dengan peri... dan peri...",
+    "explanation": "Alinea pertama Pembukaan UUD 1945 menyatakan penjajahan tidak sesuai dengan perikemanusiaan dan perikeadilan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-uud-03-q4",
+    "skill_id": "pan-C-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "mcq",
+    "prompt": "Segala sesuatu yang mutlak kita terima atau peroleh sebagai warga negara disebut ...",
+    "audio_text": "Disebut apakah segala sesuatu yang layak kita terima sebagai warga negara?",
+    "options": ["Hak warga negara", "Kewajiban warga negara", "Sanksi hukum", "Tugas piket"],
+    "answer": "Hak warga negara",
+    "hint": "Pasangannya adalah kewajiban yang harus kita laksanakan.",
+    "explanation": "Hak adalah sesuatu yang semestinya diterima setiap warga negara, seperti hak mendapat pendidikan dan perlindungan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-uud-03-q5",
+    "skill_id": "pan-C-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "mcq",
+    "prompt": "Segala sesuatu yang harus kita lakukan dengan penuh tanggung jawab sebagai warga negara disebut ...",
+    "audio_text": "Disebut apakah segala sesuatu yang harus kita lakukan dengan penuh tanggung jawab sebagai warga negara?",
+    "options": ["Kewajiban warga negara", "Hak warga negara", "Hadiah lomba", "Kebebasan pribadi"],
+    "answer": "Kewajiban warga negara",
+    "hint": "Contohnya adalah menaati hukum dan menjaga kebersihan lingkungan.",
+    "explanation": "Kewajiban adalah tugas atau tanggung jawab yang wajib dijalankan warga negara.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-uud-03-q6",
+    "skill_id": "pan-C-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "mcq",
+    "prompt": "Contoh hak anak sebagai warga negara Indonesia yang dijamin dalam UUD 1945 adalah ...",
+    "audio_text": "Manakah contoh hak anak sebagai warga negara Indonesia yang dijamin dalam UUD 1945?",
+    "options": [
+      "Mendapatkan pendidikan dan pengajaran yang layak",
+      "Melanggar rambu lalu lintas saat terburu-buru",
+      "Tidak mengikuti peraturan sekolah",
+      "Membuang sampah di sungai kota"
+    ],
+    "answer": "Mendapatkan pendidikan dan pengajaran yang layak",
+    "hint": "Pasal 31 UUD 1945 menjamin setiap warga negara berhak mendapat pendidikan.",
+    "explanation": "Setiap anak Indonesia berhak memperoleh pendidikan serta perlindungan untuk tumbuh dan berkembang.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-uud-03-q7",
+    "skill_id": "pan-C-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "match",
+    "prompt": "Pasangkan hak warga negara dengan kewajiban yang menyertainya!",
+    "audio_text": "Pasangkan hak warga negara dengan kewajiban yang menyertainya.",
+    "options": [
+      "Hak belajar di kelas yang nyaman=Menjaga kebersihan dan ketertiban kelas",
+      "Hak mendapat pelayanan kesehatan=Menjaga kesehatan diri dan lingkungan",
+      "Hak menyampaikan pendapat=Mendengarkan pendapat orang lain dengan santun"
+    ],
+    "answer": "Hak belajar di kelas yang nyaman=Menjaga kebersihan dan ketertiban kelas|Hak mendapat pelayanan kesehatan=Menjaga kesehatan diri dan lingkungan|Hak menyampaikan pendapat=Mendengarkan pendapat orang lain dengan santun",
+    "hint": "Setiap hak selalu berdampingan dengan tanggung jawab kewajibannya.",
+    "explanation": "Hak dan kewajiban harus dijalankan seimbang agar kehidupan bersama berjalan adil dan nyaman.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-uud-03-q8",
+    "skill_id": "pan-C-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "order",
+    "prompt": "Urutkan isi pokok Pembukaan UUD 1945 dari alinea pertama hingga keempat!",
+    "audio_text": "Urutkan isi pokok Pembukaan UUD 1945 dari alinea pertama hingga keempat.",
+    "options": [
+      "Tujuan negara dan dasar negara Pancasila",
+      "Keteguhan bahwa kemerdekaan ialah hak segala bangsa",
+      "Pernyataan rasa syukur atas rahmat Tuhan Yang Maha Kuasa",
+      "Perjuangan pergerakan kemerdekaan yang sampai ke depan pintu gerbang"
+    ],
+    "answer": "Keteguhan bahwa kemerdekaan ialah hak segala bangsa,Perjuangan pergerakan kemerdekaan yang sampai ke depan pintu gerbang,Pernyataan rasa syukur atas rahmat Tuhan Yang Maha Kuasa,Tujuan negara dan dasar negara Pancasila",
+    "hint": "Alinea satu tentang hak merdeka, alinea dua tentang perjuangan, alinea tiga tentang rahmat Tuhan, alinea empat tentang tujuan negara.",
+    "explanation": "Keempat alinea Pembukaan UUD 1945 tersusun berurutan dari prinsip anti-penjajahan hingga tujuan bernegara dan Pancasila.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-uud-03-q9",
+    "skill_id": "pan-C-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "mcq",
+    "prompt": "Salah satu tujuan negara Indonesia yang tercantum dalam alinea keempat Pembukaan UUD 1945 adalah ...",
+    "audio_text": "Sebutkan salah satu tujuan negara Indonesia yang tercantum dalam alinea keempat Pembukaan UUD 1945.",
+    "options": [
+      "Mencerdaskan kehidupan bangsa",
+      "Menguasai wilayah negara tetangga",
+      "Membangun kerajaan baru di Asia",
+      "Menyeragamkan semua bahasa daerah"
+    ],
+    "answer": "Mencerdaskan kehidupan bangsa",
+    "hint": "Tujuan negara meliputi melindungi rakyat, memajukan kesejahteraan, mencerdaskan bangsa, dan ikut menjaga perdamaian dunia.",
+    "explanation": "Alinea keempat Pembukaan UUD 1945 memuat empat tujuan negara, salah satunya mencerdaskan kehidupan bangsa.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-uud-03-q10",
+    "skill_id": "pan-C-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "mcq",
+    "prompt": "Alinea ketiga Pembukaan UUD 1945 menyatakan kemerdekaan Indonesia terjadi \"Atas berkat rahmat Allah Yang Maha Kuasa\". Maknanya adalah ...",
+    "audio_text": "Apa makna pernyataan atas berkat rahmat Allah Yang Maha Kuasa pada alinea ketiga Pembukaan UUD 1945?",
+    "options": [
+      "Bangsa Indonesia mengakui kemerdekaan merupakan perjuangan rakyat yang juga mendapat karunia Tuhan",
+      "Kemerdekaan datang tanpa perjuangan para pahlawan",
+      "Hanya satu agama yang ikut berjuang merebut kemerdekaan",
+      "Negara melarang warga bekerja keras membangun bangsa"
+    ],
+    "answer": "Bangsa Indonesia mengakui kemerdekaan merupakan perjuangan rakyat yang juga mendapat karunia Tuhan",
+    "hint": "Para pendiri bangsa memadukan usaha lahiriah dengan keyakinan kepada Tuhan.",
+    "explanation": "Alinea ketiga menunjukkan rasa syukur dan kesadaran spiritual bangsa Indonesia atas anugerah kemerdekaan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-uud-03-q11",
+    "skill_id": "pan-C-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "mcq",
+    "prompt": "Mengapa Pembukaan UUD 1945 disebut tidak boleh diubah oleh siapa pun?",
+    "audio_text": "Mengapa Pembukaan UUD 1945 tidak boleh diubah?",
+    "options": [
+      "Karena memuat dasar negara Pancasila, tujuan negara, dan jati diri berdirinya NKRI",
+      "Karena kertas naskahnya sudah disimpan di museum",
+      "Karena jumlah katanya sudah paling pendek",
+      "Karena tidak ada alat tulis untuk mencatat perubahan"
+    ],
+    "answer": "Karena memuat dasar negara Pancasila, tujuan negara, dan jati diri berdirinya NKRI",
+    "hint": "Mengubah Pembukaan UUD 1945 berarti membubarkan negara hasil proklamasi 1945.",
+    "explanation": "Pembukaan UUD 1945 berisi pokok kaidah fundamental berdirinya negara Indonesia merdeka sehingga tetap dipertahankan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-uud-03-q12",
+    "skill_id": "pan-C-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "mcq",
+    "prompt": "Hak kebebasan memeluk agama dan beribadah menurut agama dan kepercayaannya dijamin oleh UUD 1945. Kewajiban kita terhadap hak tersebut adalah ...",
+    "audio_text": "Apa kewajiban kita terhadap jaminan hak kebebasan beragama dalam UUD 1945?",
+    "options": [
+      "Menghormati tetangga atau teman yang sedang beribadah sesuai keyakinannya",
+      "Memaksa teman mengikuti cara ibadah kita",
+      "Mengganggu suasana ibadah warga lain",
+      "Melarang perayaan hari besar agama teman"
+    ],
+    "answer": "Menghormati tetangga atau teman yang sedang beribadah sesuai keyakinannya",
+    "hint": "Kebebasan beragama berjalan seiring dengan kewajiban saling menghormati.",
+    "explanation": "Menghormati umat beragama lain menjaga kerukunan dan menjamin hak beribadah setiap warga negara.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-uud-03-q13",
+    "skill_id": "pan-C-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "mcq",
+    "prompt": "Bagaimana hubungan yang tepat antara pelaksanaan kewajiban dan pemenuhan hak di sekolah maupun di masyarakat?",
+    "audio_text": "Bagaimana hubungan yang tepat antara pelaksanaan kewajiban dan pemenuhan hak?",
+    "options": [
+      "Menjalankan kewajiban dengan tanggung jawab terlebih dahulu sebelum menuntut hak",
+      "Menuntut semua hak tanpa mau melakukan kewajiban",
+      "Mengabaikan kewajiban jika tidak dilihat orang lain",
+      "Hak hanya diberikan kepada orang yang paling kaya"
+    ],
+    "answer": "Menjalankan kewajiban dengan tanggung jawab terlebih dahulu sebelum menuntut hak",
+    "hint": "Hak dan kewajiban berjalan seimbang seperti dua sisi mata uang.",
+    "explanation": "Mendahulukan kewajiban sebelum menuntut hak menciptakan ketertiban dan keadilan bagi semua orang.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-uud-03-q14",
+    "skill_id": "pan-C-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "mcq",
+    "prompt": "Warga negara Indonesia memiliki kedudukan yang sama di hadapan hukum. Artinya ...",
+    "audio_text": "Apa arti pernyataan bahwa warga negara Indonesia memiliki kedudukan yang sama di hadapan hukum?",
+    "options": [
+      "Setiap warga wajib menaati hukum dan berhak mendapat perlindungan hukum secara adil",
+      "Pejabat daerah bebas dari aturan lalu lintas",
+      "Hukum hanya berlaku untuk anak sekolah dasar",
+      "Warga kaya boleh memilih hukuman yang lebih ringan"
+    ],
+    "answer": "Setiap warga wajib menaati hukum dan berhak mendapat perlindungan hukum secara adil",
+    "hint": "Tidak ada perlakuan istimewa di mata hukum.",
+    "explanation": "Kesamaan kedudukan di hadapan hukum menjamin keadilan dan kepatuhan bagi semua warga negara tanpa kecuali.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-uud-03-q15",
+    "skill_id": "pan-C-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "match",
+    "prompt": "Pasangkan alinea Pembukaan UUD 1945 dengan pesan utamanya!",
+    "audio_text": "Pasangkan alinea Pembukaan UUD 1945 dengan pesan utamanya.",
+    "options": [
+      "Alinea kesatu=Penolakan terhadap segala bentuk penjajahan",
+      "Alinea kedua=Cita-cita Indonesia yang merdeka dan berdaulat",
+      "Alinea ketiga=Pengakuan kemerdekaan sebagai rahmat Tuhan",
+      "Alinea keempat=Tujuan negara dan rumusan dasar negara Pancasila"
+    ],
+    "answer": "Alinea kesatu=Penolakan terhadap segala bentuk penjajahan|Alinea kedua=Cita-cita Indonesia yang merdeka dan berdaulat|Alinea ketiga=Pengakuan kemerdekaan sebagai rahmat Tuhan|Alinea keempat=Tujuan negara dan rumusan dasar negara Pancasila",
+    "hint": "Ingat pokok bahasan dari paragraf pertama hingga keempat Pembukaan UUD 1945.",
+    "explanation": "Keempat alinea saling melengkapi dari alasan menentang penjajahan sampai tujuan negara dan Pancasila.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-uud-03-q16",
+    "skill_id": "pan-C-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "order",
+    "prompt": "Urutkan keempat tujuan negara Indonesia seperti tercantum dalam alinea keempat Pembukaan UUD 1945!",
+    "audio_text": "Urutkan keempat tujuan negara Indonesia seperti tercantum dalam alinea keempat Pembukaan UUD 1945.",
+    "options": [
+      "Mencerdaskan kehidupan bangsa",
+      "Melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia",
+      "Ikut melaksanakan ketertiban dunia",
+      "Memajukan kesejahteraan umum"
+    ],
+    "answer": "Melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia,Memajukan kesejahteraan umum,Mencerdaskan kehidupan bangsa,Ikut melaksanakan ketertiban dunia",
+    "hint": "Mulai dari melindungi bangsa, lalu memajukan kesejahteraan, mencerdaskan bangsa, hingga ketertiban dunia.",
+    "explanation": "Urutan tujuan negara dalam Pembukaan UUD 1945 adalah melindungi bangsa, memajukan kesejahteraan, mencerdaskan bangsa, dan ikut menjaga ketertiban dunia.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-uud-03-q17",
+    "skill_id": "pan-C-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "mcq",
+    "prompt": "Salah satu tujuan negara dalam Pembukaan UUD 1945 adalah \"ikut melaksanakan ketertiban dunia yang berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial\". Wujud nyata sikap tersebut bagi pelajar adalah ...",
+    "audio_text": "Manakah wujud nyata bagi pelajar dari tujuan negara untuk ikut melaksanakan perdamaian dunia?",
+    "options": [
+      "Menjaga sikap damai tanpa perundungan di sekolah dan menghormati teman lintas bangsa",
+      "Mengabaikan berita tentang bencana di negara tetangga",
+      "Menyebarkan komentar kasar di internet",
+      "Membenci semua budaya dari luar negeri"
+    ],
+    "answer": "Menjaga sikap damai tanpa perundungan di sekolah dan menghormati teman lintas bangsa",
+    "hint": "Perdamaian dimulai dari cara kita memperlakukan sesama di lingkungan terdekat.",
+    "explanation": "Hidup damai, menolak perundungan, dan bersikap ramah merupakan kontribusi awal pelajar menuju masyarakat dunia yang damai.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-C-uud-03-q18",
+    "skill_id": "pan-C-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "mcq",
+    "prompt": "Seorang warga menuntut lingkungan rumahnya selalu bersih dari sampah, tetapi ia sendiri sering membuang plastik ke selokan. Sikap tersebut keliru karena ...",
+    "audio_text": "Mengapa sikap warga yang menuntut lingkungan bersih tetapi masih membuang sampah ke selokan disebut keliru?",
+    "options": [
+      "Ia menuntut hak atas lingkungan sehat sambil melalaikan kewajiban menjaga kebersihan",
+      "Ia terlalu rajin membersihkan halaman rumah",
+      "Selokan memang tempat resmi membuang sampah plastik",
+      "Kebersihan kampung hanya tugas petugas kebersihan saja"
+    ],
+    "answer": "Ia menuntut hak atas lingkungan sehat sambil melalaikan kewajiban menjaga kebersihan",
+    "hint": "Perhatikan keseimbangan antara hak yang diminta dan kewajiban yang dilakukan.",
+    "explanation": "Hak atas lingkungan bersih hanya terwujud bila setiap warga menjalankan kewajiban membuang sampah pada tempatnya.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-C-uud-03-q19",
+    "skill_id": "pan-C-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "match",
+    "prompt": "Pasangkan tujuan negara dalam Pembukaan UUD 1945 dengan program nyata yang mendukungnya!",
+    "audio_text": "Pasangkan tujuan negara dalam Pembukaan UUD 1945 dengan program nyata yang mendukungnya.",
+    "options": [
+      "Mencerdaskan kehidupan bangsa=Menyediakan sekolah dan perpustakaan untuk anak Indonesia",
+      "Memajukan kesejahteraan umum=Membangun fasilitas air bersih dan layanan kesehatan warga",
+      "Melindungi segenap bangsa Indonesia=Menjaga keamanan wilayah dan membantu korban bencana"
+    ],
+    "answer": "Mencerdaskan kehidupan bangsa=Menyediakan sekolah dan perpustakaan untuk anak Indonesia|Memajukan kesejahteraan umum=Membangun fasilitas air bersih dan layanan kesehatan warga|Melindungi segenap bangsa Indonesia=Menjaga keamanan wilayah dan membantu korban bencana",
+    "hint": "Cocokkan kata kunci mencerdaskan, kesejahteraan, dan melindungi.",
+    "explanation": "Sekolah mendukung kecerdasan bangsa, fasilitas air dan kesehatan meningkatkan kesejahteraan, dan penanggulangan bencana melindungi rakyat.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-C-uud-03-q20",
+    "skill_id": "pan-C-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-uud",
+    "type": "order",
+    "prompt": "Urutkan sikap bertanggung jawab saat menggunakan fasilitas perpustakaan umum sebagai hak warga negara!",
+    "audio_text": "Urutkan sikap bertanggung jawab saat menggunakan fasilitas perpustakaan umum sebagai hak warga negara.",
+    "options": [
+      "Mengembalikan buku tepat waktu dalam keadaan rapi",
+      "Membaca buku dengan tenang tanpa merusak halaman",
+      "Mendaftar dan meminjam buku sesuai aturan petugas"
+    ],
+    "answer": "Mendaftar dan meminjam buku sesuai aturan petugas,Membaca buku dengan tenang tanpa merusak halaman,Mengembalikan buku tepat waktu dalam keadaan rapi",
+    "hint": "Mulai dari proses meminjam, saat membaca, hingga mengembalikan buku.",
+    "explanation": "Menggunakan hak fasilitas umum selalu diiringi kewajiban menaati aturan dan merawat buku bersama.",
+    "difficulty": 3
+  }
+]

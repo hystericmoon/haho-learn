@@ -1,0 +1,360 @@
+[
+  {
+    "id": "pai-C-sejarah-02-q1",
+    "skill_id": "pai-C-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "mcq",
+    "prompt": "Istilah Khulafaur Rasyidin berarti para khalifah pengganti kepemimpinan Rasulullah saw. yang ...",
+    "audio_text": "Istilah Khulafaur Rasyidin berarti para khalifah pengganti kepemimpinan Rasulullah saw. yang bagaimana?",
+    "options": [
+      "Mendapat petunjuk dan berjalan lurus di atas sunah",
+      "Memerintah tanpa bermusyawarah dengan sahabat",
+      "Mengubah seluruh hukum Al-Qur'an sesuai selera",
+      "Mengumpulkan harta negara untuk keluarga sendiri"
+    ],
+    "answer": "Mendapat petunjuk dan berjalan lurus di atas sunah",
+    "hint": "Ar-Rasyidin berarti yang terbimbing di jalan kebenaran.",
+    "explanation": "Khulafaur Rasyidin adalah empat khalifah utama setelah wafatnya Nabi Muhammad saw. yang bijaksana dan mendapat petunjuk.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-sejarah-02-q2",
+    "skill_id": "pai-C-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "mcq",
+    "prompt": "Khalifah pertama dari kalangan Khulafaur Rasyidin setelah Rasulullah saw. wafat adalah ...",
+    "audio_text": "Khalifah pertama dari kalangan Khulafaur Rasyidin setelah Rasulullah saw. wafat adalah siapa?",
+    "options": [
+      "Abu Bakar Ash-Shiddiq",
+      "Umar bin Khattab",
+      "Utsman bin Affan",
+      "Ali bin Abi Thalib"
+    ],
+    "answer": "Abu Bakar Ash-Shiddiq",
+    "hint": "Beliau adalah sahabat yang menemani Nabi saw. di Gua Tsur saat hijrah.",
+    "explanation": "Abu Bakar Ash-Shiddiq terpilih sebagai khalifah pertama pada tahun 11 Hijriah setelah musyawarah kaum muslimin.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-sejarah-02-q3",
+    "skill_id": "pai-C-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "mcq",
+    "prompt": "Abu Bakar mendapat gelar Ash-Shiddiq yang berarti orang yang sangat membenarkan karena beliau langsung memercayai peristiwa ...",
+    "audio_text": "Abu Bakar mendapat gelar Ash-Shiddiq karena beliau langsung memercayai peristiwa apa?",
+    "options": [
+      "Isra Mikraj Nabi Muhammad saw.",
+      "Perang Badar Kubra",
+      "Fathu Makkah tahun 8 H",
+      "Haji Wada di Arafah"
+    ],
+    "answer": "Isra Mikraj Nabi Muhammad saw.",
+    "hint": "Ketika penduduk Makkah meragukan perjalanan malam Nabi ke Baitulmaqdis dan Sidratulmuntaha, Abu Bakar langsung membenarkannya.",
+    "explanation": "Keimanan Abu Bakar yang teguh saat membenarkan Isra Mikraj membuatnya digelari Ash-Shiddiq.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-sejarah-02-q4",
+    "skill_id": "pai-C-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "mcq",
+    "prompt": "Khalifah kedua yang terkenal dengan ketegasan, keadilan, kesederhanaan, dan bergelar Al-Faruq adalah ...",
+    "audio_text": "Khalifah kedua yang terkenal dengan ketegasan, keadilan, kesederhanaan, dan bergelar Al-Faruq adalah siapa?",
+    "options": [
+      "Umar bin Khattab",
+      "Abu Bakar Ash-Shiddiq",
+      "Utsman bin Affan",
+      "Ali bin Abi Thalib"
+    ],
+    "answer": "Umar bin Khattab",
+    "hint": "Al-Faruq artinya pembeda antara yang hak (benar) dan batil.",
+    "explanation": "Umar bin Khattab menjabat khalifah kedua dan sangat terkenal dengan keadilan serta kepeduliannya kepada rakyat kecil.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-sejarah-02-q5",
+    "skill_id": "pai-C-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "mcq",
+    "prompt": "Penetapan kalender tahun Hijriah yang dimulai dari peristiwa hijrah Nabi Muhammad saw. dilakukan pada masa khalifah ...",
+    "audio_text": "Penetapan kalender tahun Hijriah yang dimulai dari peristiwa hijrah Nabi Muhammad saw. dilakukan pada masa khalifah siapa?",
+    "options": [
+      "Umar bin Khattab",
+      "Abu Bakar Ash-Shiddiq",
+      "Utsman bin Affan",
+      "Ali bin Abi Thalib"
+    ],
+    "answer": "Umar bin Khattab",
+    "hint": "Salah satu kebijakan administrasi pemerintahan khalifah kedua.",
+    "explanation": "Khalifah Umar bin Khattab menetapkan penanggalan Hijriah agar pencatatan surat resmi dan sejarah umat Islam tertib.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-sejarah-02-q6",
+    "skill_id": "pai-C-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "mcq",
+    "prompt": "Khalifah ketiga yang sangat dermawan, pemalu, dan bergelar Dzun Nurain (pemilik dua cahaya) adalah ...",
+    "audio_text": "Khalifah ketiga yang sangat dermawan, pemalu, dan bergelar Dzun Nurain adalah siapa?",
+    "options": [
+      "Utsman bin Affan",
+      "Abu Bakar Ash-Shiddiq",
+      "Umar bin Khattab",
+      "Ali bin Abi Thalib"
+    ],
+    "answer": "Utsman bin Affan",
+    "hint": "Beliau menikahi dua putri Rasulullah saw., yaitu Ruqayyah r.a. dan setelah wafatnya menikahi Ummu Kultsum r.a.",
+    "explanation": "Utsman bin Affan terkenal dermawan seperti membeli sumur Raumah dan mewakafkannya untuk warga Madinah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-sejarah-02-q7",
+    "skill_id": "pai-C-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "mcq",
+    "prompt": "Khalifah keempat yang merupakan sepupu sekaligus menantu Rasulullah saw. serta dikenal sangat cerdas dan pemberani adalah ...",
+    "audio_text": "Khalifah keempat yang merupakan sepupu sekaligus menantu Rasulullah saw. serta dikenal sangat cerdas dan pemberani adalah siapa?",
+    "options": [
+      "Ali bin Abi Thalib",
+      "Abu Bakar Ash-Shiddiq",
+      "Umar bin Khattab",
+      "Utsman bin Affan"
+    ],
+    "answer": "Ali bin Abi Thalib",
+    "hint": "Beliau adalah golongan anak-anak yang pertama masuk Islam dan suami Fatimah az-Zahra r.a.",
+    "explanation": "Ali bin Abi Thalib merupakan khalifah keempat yang terkenal pemberani, amanah, dan sangat luas ilmunya.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-sejarah-02-q8",
+    "skill_id": "pai-C-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "mcq",
+    "prompt": "Pada malam hijrah Nabi Muhammad saw. ke Madinah, sahabat yang berani menggantikan tidur di tempat tidur beliau untuk mengelabui pengepung Quraisy adalah ...",
+    "audio_text": "Pada malam hijrah Nabi Muhammad saw. ke Madinah, sahabat yang berani menggantikan tidur di tempat tidur beliau adalah siapa?",
+    "options": [
+      "Ali bin Abi Thalib",
+      "Utsman bin Affan",
+      "Muawiyah bin Abi Sufyan",
+      "Zaid bin Tsabit"
+    ],
+    "answer": "Ali bin Abi Thalib",
+    "hint": "Beliau juga bertugas mengembalikan barang titipan warga Makkah setelah Nabi pergi.",
+    "explanation": "Ali bin Abi Thalib rela mempertaruhkan nyawanya dan menjaga amanah mengembalikan titipan penduduk Makkah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-sejarah-02-q9",
+    "skill_id": "pai-C-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "mcq",
+    "prompt": "Atas usulan Umar bin Khattab setelah banyak penghafal Al-Qur'an gugur di Perang Yamamah, Khalifah Abu Bakar memerintahkan pengumpulan lembaran Al-Qur'an yang dipimpin oleh ...",
+    "audio_text": "Khalifah Abu Bakar memerintahkan pengumpulan lembaran Al-Qur'an yang dipimpin oleh siapa?",
+    "options": [
+      "Zaid bin Tsabit",
+      "Bilal bin Rabah",
+      "Abu Hurairah",
+      "Sa'ad bin Abi Waqqas"
+    ],
+    "answer": "Zaid bin Tsabit",
+    "hint": "Ia adalah penulis wahyu muda yang cerdas dan sangat teliti.",
+    "explanation": "Zaid bin Tsabit memimpin penyusunan naskah Al-Qur'an pertama pada masa Abu Bakar r.a. agar ayat-ayat suci terjaga.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-sejarah-02-q10",
+    "skill_id": "pai-C-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "mcq",
+    "prompt": "Mengapa Khalifah Utsman bin Affan menyatukan penulisan mushaf Al-Qur'an standar (Mushaf Utsmani) dan mengirimkannya ke berbagai daerah?",
+    "audio_text": "Mengapa Khalifah Utsman bin Affan menyatukan penulisan mushaf Al-Qur'an standar dan mengirimkannya ke berbagai daerah?",
+    "options": [
+      "Untuk mencegah perselisihan cara baca Al-Qur'an di wilayah Islam yang semakin luas",
+      "Untuk mengurangi jumlah surah agar mudah dihafal dalam sehari",
+      "Untuk mengganti bahasa Al-Qur'an menjadi bahasa daerah lain",
+      "Untuk melarang umat Islam membaca Al-Qur'an di rumah"
+    ],
+    "answer": "Untuk mencegah perselisihan cara baca Al-Qur'an di wilayah Islam yang semakin luas",
+    "hint": "Usulan ini disampaikan oleh sahabat Hudzaifah bin Al-Yaman.",
+    "explanation": "Penyeragaman mushaf pada masa Utsman bin Affan menjaga keutuhan Al-Qur'an dan persatuan umat Islam hingga kini.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-sejarah-02-q11",
+    "skill_id": "pai-C-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "mcq",
+    "prompt": "Salah satu keteladanan Khalifah Umar bin Khattab ketika malam hari adalah berkeliling Madinah secara diam-diam untuk ...",
+    "audio_text": "Salah satu keteladanan Khalifah Umar bin Khattab ketika malam hari adalah berkeliling Madinah secara diam-diam untuk apa?",
+    "options": [
+      "Memastikan keadaan rakyat dan langsung menolong warga yang kelaparan",
+      "Mencari rumah mewah untuk ditinggali bersama keluarganya",
+      "Memungut pajak tambahan dari anak-anak yatim",
+      "Menutup seluruh masjid sebelum waktu Subuh"
+    ],
+    "answer": "Memastikan keadaan rakyat dan langsung menolong warga yang kelaparan",
+    "hint": "Pernah beliau sendiri memanggul karung gandum untuk ibu dan anak-anaknya yang kelaparan.",
+    "explanation": "Umar bin Khattab meneladankan pemimpin yang bertanggung jawab, rendah hati, dan sigap membantu rakyat kecil.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-sejarah-02-q12",
+    "skill_id": "pai-C-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "mcq",
+    "prompt": "Pada masa Khalifah Ali bin Abi Thalib, penyusunan dasar ilmu tata bahasa Arab (nahwu) digagas bersama Abu Al-Aswad Ad-Du'ali dengan tujuan agar ...",
+    "audio_text": "Pada masa Khalifah Ali bin Abi Thalib, penyusunan dasar ilmu tata bahasa Arab digagas dengan tujuan apa?",
+    "options": [
+      "Umat Islam dari berbagai bangsa tetap benar membaca Al-Qur'an tanpa salah harakat",
+      "Semua warga Madinah berhenti berbicara bahasa sehari-hari",
+      "Penduduk non-Arab dilarang belajar membaca kitab suci",
+      "Surat resmi pemerintah ditulis tanpa tanda baca"
+    ],
+    "answer": "Umat Islam dari berbagai bangsa tetap benar membaca Al-Qur'an tanpa salah harakat",
+    "hint": "Ilmu tata bahasa Arab sangat membantu menjaga ketepatan membaca Al-Qur'an.",
+    "explanation": "Kecintaan Ali bin Abi Thalib pada ilmu mendorong lahirnya kaidah bahasa Arab demi menjaga kemurnian bacaan Al-Qur'an.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-sejarah-02-q13",
+    "skill_id": "pai-C-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "match",
+    "prompt": "Pasangkan setiap Khulafaur Rasyidin dengan gelar atau julukannya yang terkenal!",
+    "audio_text": "Pasangkan setiap Khulafaur Rasyidin dengan gelar atau julukannya yang terkenal.",
+    "options": [
+      "Abu Bakar=Ash-Shiddiq (yang selalu membenarkan)",
+      "Umar bin Khattab=Al-Faruq (pembeda hak dan batil)",
+      "Utsman bin Affan=Dzun Nurain (pemilik dua cahaya)",
+      "Ali bin Abi Thalib=Pemuda pemberani dan cerdas berilmu"
+    ],
+    "answer": "Abu Bakar=Ash-Shiddiq (yang selalu membenarkan)|Umar bin Khattab=Al-Faruq (pembeda hak dan batil)|Utsman bin Affan=Dzun Nurain (pemilik dua cahaya)|Ali bin Abi Thalib=Pemuda pemberani dan cerdas berilmu",
+    "hint": "Cocokkan nama sahabat dengan keistimewaan masing-masing.",
+    "explanation": "Keempat Khulafaur Rasyidin memiliki karakter dan gelar yang mencerminkan keteguhan iman dan pengabdian mereka.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-sejarah-02-q14",
+    "skill_id": "pai-C-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "match",
+    "prompt": "Pasangkan setiap khalifah dengan jasa besarnya bagi umat Islam!",
+    "audio_text": "Pasangkan setiap khalifah dengan jasa besarnya bagi umat Islam.",
+    "options": [
+      "Abu Bakar Ash-Shiddiq=Mengumpulkan lembaran Al-Qur'an pertama kali",
+      "Umar bin Khattab=Menetapkan kalender Hijriah dan tata kelola pemerintahan",
+      "Utsman bin Affan=Menyatukan penulisan Mushaf Utsmani dan armada laut",
+      "Ali bin Abi Thalib=Mengembangkan ilmu tata bahasa Arab dan menjaga amanah"
+    ],
+    "answer": "Abu Bakar Ash-Shiddiq=Mengumpulkan lembaran Al-Qur'an pertama kali|Umar bin Khattab=Menetapkan kalender Hijriah dan tata kelola pemerintahan|Utsman bin Affan=Menyatukan penulisan Mushaf Utsmani dan armada laut|Ali bin Abi Thalib=Mengembangkan ilmu tata bahasa Arab dan menjaga amanah",
+    "hint": "Hubungkan masing-masing khalifah dengan sumbangsih bersejarahnya.",
+    "explanation": "Setiap Khulafaur Rasyidin berjasa besar menjaga Al-Qur'an, persatuan umat, keadilan, dan ilmu pengetahuan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-sejarah-02-q15",
+    "skill_id": "pai-C-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "order",
+    "prompt": "Urutkan keempat Khulafaur Rasyidin berdasarkan masa kepemimpinannya!",
+    "audio_text": "Urutkan keempat Khulafaur Rasyidin berdasarkan masa kepemimpinannya.",
+    "options": [
+      "Utsman bin Affan",
+      "Abu Bakar Ash-Shiddiq",
+      "Ali bin Abi Thalib",
+      "Umar bin Khattab"
+    ],
+    "answer": "Abu Bakar Ash-Shiddiq,Umar bin Khattab,Utsman bin Affan,Ali bin Abi Thalib",
+    "hint": "Dimulai dari Abu Bakar, lalu Umar, lalu Utsman, lalu Ali.",
+    "explanation": "Urutan masa kekhalifahan yang benar adalah Abu Bakar, Umar bin Khattab, Utsman bin Affan, lalu Ali bin Abi Thalib.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-sejarah-02-q16",
+    "skill_id": "pai-C-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "order",
+    "prompt": "Urutkan sejarah pemeliharaan Al-Qur'an dari masa Nabi hingga Utsman bin Affan!",
+    "audio_text": "Urutkan sejarah pemeliharaan Al-Qur'an dari masa Nabi hingga Utsman bin Affan.",
+    "options": [
+      "Penulisan dan penyeragaman Mushaf Utsmani di masa Utsman bin Affan",
+      "Penulisan wahyu pada pelepah dan kulit serta hafalan di masa Nabi saw.",
+      "Pengumpulan satu bundel mushaf pada masa Abu Bakar Ash-Shiddiq"
+    ],
+    "answer": "Penulisan wahyu pada pelepah dan kulit serta hafalan di masa Nabi saw.,Pengumpulan satu bundel mushaf pada masa Abu Bakar Ash-Shiddiq,Penulisan dan penyeragaman Mushaf Utsmani di masa Utsman bin Affan",
+    "hint": "Dimulai dari zaman Nabi saw., lalu khalifah ke-1, lalu khalifah ke-3.",
+    "explanation": "Allah menjaga kemurnian Al-Qur'an melalui hafalan dan catatan masa Nabi, kodifikasi Abu Bakar, serta penyeragaman mushaf Utsman.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-sejarah-02-q17",
+    "skill_id": "pai-C-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "mcq",
+    "prompt": "Saat menjadi khalifah, Ali bin Abi Thalib pernah kehilangan baju zirahnya lalu menemukannya di tangan seorang warga nonmuslim. Keduanya menghadap hakim, dan hakim memutuskan perkara secara adil karena bukti kurang. Pelajaran berharga dari kisah ini adalah ...",
+    "audio_text": "Saat menjadi khalifah, Ali bin Abi Thalib menghadap hakim untuk perkara baju zirahnya dan hakim memutuskan adil tanpa memihak jabatan. Pelajaran berharga dari kisah ini adalah apa?",
+    "options": [
+      "Di hadapan hukum yang adil, seorang pemimpin dan rakyat biasa memiliki kedudukan yang setara",
+      "Pemimpin berhak memaksa hakim agar selalu memenangkan dirinya",
+      "Baju zirah tidak perlu dibawa ke pengadilan mana pun",
+      "Umat Islam tidak boleh berbuat adil kepada warga yang berbeda agama"
+    ],
+    "answer": "Di hadapan hukum yang adil, seorang pemimpin dan rakyat biasa memiliki kedudukan yang setara",
+    "hint": "Keadilan hukum Islam membuat pihak lawan terkesan hingga akhirnya masuk Islam.",
+    "explanation": "Kisah Ali bin Abi Thalib menunjukkan keagungan keadilan Islam: khalifah sekalipun tunduk pada hukum dan bukti yang sah.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-sejarah-02-q18",
+    "skill_id": "pai-C-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "mcq",
+    "prompt": "Setelah Abu Bakar Ash-Shiddiq wafat, sebagian orang terkejut karena rumah pemimpin besar itu hampir tidak menyimpan harta peninggalan dan seluruh gajinya dikembalikan ke Baitul Mal. Teladan utama Abu Bakar di sini adalah ...",
+    "audio_text": "Abu Bakar Ash-Shiddiq hidup sederhana dan mengembalikan sisa gajinya ke Baitul Mal. Teladan utama Abu Bakar di sini adalah apa?",
+    "options": [
+      "Amanah menjaga harta umat dan hidup zuhud tidak serakah terhadap kekuasaan",
+      "Malas bekerja sehingga tidak memiliki tabungan sama sekali",
+      "Menolak menerima gaji dari pekerjaan yang halal",
+      "Melarang keluarganya memiliki rumah sendiri"
+    ],
+    "answer": "Amanah menjaga harta umat dan hidup zuhud tidak serakah terhadap kekuasaan",
+    "hint": "Harta negara adalah amanah rakyat yang harus dijaga dengan sangat hati-hati.",
+    "explanation": "Abu Bakar dan para Khulafaur Rasyidin memandang kepemimpinan sebagai amanah berat di akhirat, bukan sarana memperkaya diri.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-sejarah-02-q19",
+    "skill_id": "pai-C-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "match",
+    "prompt": "Pasangkan sifat teladan Khulafaur Rasyidin dengan penerapannya bagi ketua kelas atau siswa!",
+    "audio_text": "Pasangkan sifat teladan Khulafaur Rasyidin dengan penerapannya bagi ketua kelas atau siswa.",
+    "options": [
+      "Keteguhan dan kelembutan Abu Bakar=Memegang kebenaran sambil menyayangi teman",
+      "Keadilan Umar bin Khattab=Membagi tugas piket kelas tanpa pilih kasih",
+      "Kedermawanan Utsman bin Affan=Berbagi alat tulis atau donasi untuk teman yang kesulitan",
+      "Kecerdasan dan keberanian Ali bin Abi Thalib=Giat belajar ilmu dan berani jujur mengakui kesalahan"
+    ],
+    "answer": "Keteguhan dan kelembutan Abu Bakar=Memegang kebenaran sambil menyayangi teman|Keadilan Umar bin Khattab=Membagi tugas piket kelas tanpa pilih kasih|Kedermawanan Utsman bin Affan=Berbagi alat tulis atau donasi untuk teman yang kesulitan|Kecerdasan dan keberanian Ali bin Abi Thalib=Giat belajar ilmu dan berani jujur mengakui kesalahan",
+    "hint": "Hubungkan akhlak masing-masing sahabat dengan kehidupan pelajar.",
+    "explanation": "Keteladanan Khulafaur Rasyidin sangat nyata diterapkan dalam kepemimpinan sederhana di kelas dan keluarga.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-sejarah-02-q20",
+    "skill_id": "pai-C-sejarah-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-sejarah",
+    "type": "order",
+    "prompt": "Urutkan adab menjadi pemimpin kelompok atau ketua kelas yang meneladani Khulafaur Rasyidin!",
+    "audio_text": "Urutkan adab menjadi pemimpin kelompok atau ketua kelas yang meneladani Khulafaur Rasyidin.",
+    "options": [
+      "Mengevaluasi tugas bersama dengan jujur dan rendah hati",
+      "Bermusyawarah dengan anggota kelompok sebelum memutuskan",
+      "Membagi tugas secara adil dan memberi teladan kerja nyata"
+    ],
+    "answer": "Bermusyawarah dengan anggota kelompok sebelum memutuskan,Membagi tugas secara adil dan memberi teladan kerja nyata,Mengevaluasi tugas bersama dengan jujur dan rendah hati",
+    "hint": "Musyawarah terlebih dahulu, lalu adil dalam pelaksanaan, lalu evaluasi yang rendah hati.",
+    "explanation": "Musyawarah, keadilan, keteladanan kerja, dan kerendahan hati merupakan ciri kepemimpinan Khulafaur Rasyidin.",
+    "difficulty": 3
+  }
+]

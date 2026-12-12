@@ -1,0 +1,20 @@
+{
+  "id": "sen-C-karya-09",
+  "cp_ref": "046/H/KR/2025:sen-C-menciptakan",
+  "title": "Desain Kemasan Kue Tradisional Ramah Lingkungan",
+  "prompt": "Rancang desain kotak kemasan kue tradisional Nusantara berbahan kertas kraft dan daun pisang lengkap dengan pola lipatan serta label produk!",
+  "audio_text": "Rancang desain kotak kemasan kue tradisional Nusantara berbahan ramah lingkungan. Susun pola lipatan kotak beserta label produk yang menarik.",
+  "steps": [
+    "Gunakan garis bantu kotak untuk menggambar jaring-jaring kemasan terbuka yang terdiri dari alas, empat sisi, dan tutup kotak.",
+    "Tandai garis putus-putus sebagai batas lipatan dan tambahkan lidah pengunci di sisi penutup.",
+    "Rancang bagian tutup depan dengan nama kue tradisional, misalnya Kue Klepon Nusantara, serta gambar kue di atas alas daun pisang.",
+    "Hiasi sisi samping kemasan dengan motif batik sederhana atau stempel tanda ramah lingkungan.",
+    "Warnai kemasan dengan nuansa alami seperti cokelat kertas daur ulang, hijau daun, dan putih gading."
+  ],
+  "guide_type": "grid",
+  "reflection_prompts": [
+    "Bagian mana dari desain kemasanmu yang menunjukkan bahwa kotak ini ramah lingkungan?",
+    "Bagaimana penempatan gambar kue dan nama produk membuat kemasan terlihat menarik?"
+  ],
+  "reflection_tags": ["Pola lipatan jelas", "Desain ramah lingkungan", "Label produk rapi", "Kreativitas desain"]
+}

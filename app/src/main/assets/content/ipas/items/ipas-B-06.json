@@ -1,0 +1,362 @@
+[
+  {
+    "id": "ipas-B-06-q1",
+    "skill_id": "ipas-B-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Rangkaian perubahan bentuk dan pertumbuhan yang dialami makhluk hidup sejak lahir hingga dewasa dan berkembang biak disebut ...",
+    "audio_text": "Rangkaian perubahan bentuk dan pertumbuhan yang dialami makhluk hidup sejak lahir hingga dewasa dan berkembang biak disebut apa?",
+    "options": [
+      "Siklus hidup",
+      "Rantai makanan",
+      "Gerak refleks",
+      "Pencernaan"
+    ],
+    "answer": "Siklus hidup",
+    "hint": "Kata siklus berarti perputaran tahapan yang berulang dari generasi ke generasi.",
+    "explanation": "Siklus hidup atau daur hidup adalah tahapan pertumbuhan dan perkembangan makhluk hidup dari awal kehidupan hingga menghasilkan keturunan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-06-q2",
+    "skill_id": "ipas-B-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Contoh hewan yang berkembang biak dengan cara bertelur adalah ...",
+    "audio_text": "Contoh hewan yang berkembang biak dengan cara bertelur adalah yang mana?",
+    "options": [
+      "Ayam dan bebek",
+      "Kucing dan kelinci",
+      "Sapi dan kambing",
+      "Kuda dan kerbau"
+    ],
+    "answer": "Ayam dan bebek",
+    "hint": "Hewan ini tergolong unggas dan tidak memiliki daun telinga yang lebar.",
+    "explanation": "Ayam dan bebek berkembang biak dengan bertelur, sedangkan kucing, sapi, dan kuda berkembang biak dengan melahirkan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-06-q3",
+    "skill_id": "ipas-B-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Hewan yang baru menetas dari telur katak dan bernapas dengan insang di dalam air disebut ...",
+    "audio_text": "Hewan yang baru menetas dari telur katak dan bernapas dengan insang di dalam air disebut apa?",
+    "options": [
+      "Berudu",
+      "Ulat",
+      "Nimfa",
+      "Jentik"
+    ],
+    "answer": "Berudu",
+    "hint": "Nama lainnya adalah kecebong dan bentuknya berekor tanpa kaki.",
+    "explanation": "Telur katak menetas menjadi berudu atau kecebong yang hidup di air dan bernapas dengan insang sebelum tumbuh kaki.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-06-q4",
+    "skill_id": "ipas-B-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Sebagian besar tumbuhan seperti mangga, kacang hijau, dan jagung memulai siklus hidupnya dari ...",
+    "audio_text": "Sebagian besar tumbuhan seperti mangga, kacang hijau, dan jagung memulai siklus hidupnya dari apa?",
+    "options": [
+      "Biji",
+      "Duri",
+      "Ranting kering",
+      "Kulit batang"
+    ],
+    "answer": "Biji",
+    "hint": "Bagian ini berada di dalam buah dan akan tumbuh menjadi kecambah jika mendapat air.",
+    "explanation": "Tumbuhan berbiji memulai siklus hidupnya dari biji yang berkecambah menjadi tanaman muda lalu dewasa.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-06-q5",
+    "skill_id": "ipas-B-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Tahap kepompong atau pupa pada siklus hidup kupu-kupu memiliki ciri khas yaitu ...",
+    "audio_text": "Tahap kepompong atau pupa pada siklus hidup kupu-kupu memiliki ciri khas yaitu apa?",
+    "options": [
+      "Berdiam diri terbungkus selubung tanpa makan",
+      "Terbang tinggi mencari nektar bunga",
+      "Makan daun muda terus-menerus sepanjang hari",
+      "Berenang lincah di permukaan air kolam"
+    ],
+    "answer": "Berdiam diri terbungkus selubung tanpa makan",
+    "hint": "Pada tahap ini tubuh ulat perlahan berubah menjadi kupu-kupu.",
+    "explanation": "Saat menjadi kepompong, ulat berhenti makan dan membungkus diri hingga tumbuh sayap dan keluar sebagai kupu-kupu.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-06-q6",
+    "skill_id": "ipas-B-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Kelompok hewan berikut yang bentuk anaknya saat lahir sudah mirip dengan induknya adalah ...",
+    "audio_text": "Kelompok hewan berikut yang bentuk anaknya saat lahir sudah mirip dengan induknya adalah yang mana?",
+    "options": [
+      "Kucing dan kambing",
+      "Kupu-kupu dan nyamuk",
+      "Katak dan lalat",
+      "Capung dan kumbang"
+    ],
+    "answer": "Kucing dan kambing",
+    "hint": "Anak hewan ini tidak mengalami perubahan bentuk tubuh yang jauh berbeda seperti ulat.",
+    "explanation": "Kucing dan kambing tidak bermetamorfosis; anaknya lahir dengan bentuk yang mirip induknya dan hanya bertambah besar.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-06-q7",
+    "skill_id": "ipas-B-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan hewan dewasa dengan bentuk mudanya!",
+    "audio_text": "Pasangkan hewan dewasa dengan bentuk mudanya.",
+    "options": [
+      "Kupu-kupu=Ulat",
+      "Katak=Berudu",
+      "Nyamuk=Jentik",
+      "Kucing=Anak kucing"
+    ],
+    "answer": "Kupu-kupu=Ulat|Katak=Berudu|Nyamuk=Jentik|Kucing=Anak kucing",
+    "hint": "Ingat hewan yang bermetamorfosis memiliki nama fase muda yang berbeda dengan induknya.",
+    "explanation": "Kupu-kupu berasal dari ulat, katak dari berudu, nyamuk dari jentik air, dan kucing melahirkan anak kucing.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-06-q8",
+    "skill_id": "ipas-B-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan tahapan siklus hidup ayam dari awal hingga dewasa!",
+    "audio_text": "Urutkan tahapan siklus hidup ayam dari awal hingga dewasa.",
+    "options": [
+      "Ayam dewasa",
+      "Anak ayam",
+      "Telur ayam",
+      "Ayam muda"
+    ],
+    "answer": "Telur ayam,Anak ayam,Ayam muda,Ayam dewasa",
+    "hint": "Mulailah dari tahap sebelum menetas hingga siap bertelur lagi.",
+    "explanation": "Ayam bertelur, telur menetas menjadi anak ayam, tumbuh menjadi ayam muda, lalu menjadi ayam dewasa.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-06-q9",
+    "skill_id": "ipas-B-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Perubahan bentuk tubuh hewan secara bertahap dari menetas hingga dewasa, seperti pada kupu-kupu dan katak, disebut ...",
+    "audio_text": "Perubahan bentuk tubuh hewan secara bertahap dari menetas hingga dewasa, seperti pada kupu-kupu dan katak, disebut apa?",
+    "options": [
+      "Metamorfosis",
+      "Fotosintesis",
+      "Adaptasi warna",
+      "Penyerbukan"
+    ],
+    "answer": "Metamorfosis",
+    "hint": "Istilah ilmiah ini berarti perubahan bentuk dalam siklus hidup hewan.",
+    "explanation": "Metamorfosis adalah proses perkembangan biologis pada hewan yang melibatkan perubahan bentuk tubuh di setiap tahapnya.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-06-q10",
+    "skill_id": "ipas-B-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Perbedaan utama metamorfosis tidak sempurna pada belalang dibandingkan kupu-kupu adalah ...",
+    "audio_text": "Perbedaan utama metamorfosis tidak sempurna pada belalang dibandingkan kupu-kupu adalah apa?",
+    "options": [
+      "Belalang tidak melewati tahap kepompong atau pupa",
+      "Belalang hidup di dalam air saat masih kecil",
+      "Belalang melahirkan anak tanpa bertelur",
+      "Belalang tidak pernah mengalami pergantian kulit"
+    ],
+    "answer": "Belalang tidak melewati tahap kepompong atau pupa",
+    "hint": "Belalang muda yang disebut nimfa sudah mirip induknya, hanya belum bersayap.",
+    "explanation": "Belalang mengalami metamorfosis tidak sempurna (telur, nimfa, imago) tanpa tahap kepompong.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-06-q11",
+    "skill_id": "ipas-B-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Agar biji kacang hijau cepat berkecambah saat percobaan di kelas, hal pertama yang dibutuhkan biji adalah ...",
+    "audio_text": "Agar biji kacang hijau cepat berkecambah saat percobaan di kelas, hal pertama yang dibutuhkan biji adalah apa?",
+    "options": [
+      "Air yang cukup untuk melunakkan kulit biji",
+      "Pupuk kimia dalam jumlah sangat banyak",
+      "Cahaya lampu sorot yang sangat panas",
+      "Batu kerikil untuk menindih biji"
+    ],
+    "answer": "Air yang cukup untuk melunakkan kulit biji",
+    "hint": "Coba ingat kapas basah yang digunakan saat menanam kecambah.",
+    "explanation": "Air masuk ke dalam biji untuk melunakkan kulitnya dan mengaktifkan pertumbuhan embrio menjadi kecambah.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-06-q12",
+    "skill_id": "ipas-B-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Lebah dan kupu-kupu membantu kelestarian siklus hidup tumbuhan berbunga karena membantu proses ...",
+    "audio_text": "Lebah dan kupu-kupu membantu kelestarian siklus hidup tumbuhan berbunga karena membantu proses apa?",
+    "options": [
+      "Penyerbukan bunga agar terbentuk buah dan biji",
+      "Penyerapan air oleh akar di dalam tanah",
+      "Pengguguran daun saat musim kemarau",
+      "Pengubahan kayu menjadi arang"
+    ],
+    "answer": "Penyerbukan bunga agar terbentuk buah dan biji",
+    "hint": "Serbuk sari menempel di tubuh serangga lalu berpindah ke putik bunga.",
+    "explanation": "Serangga penyerbuk memindahkan serbuk sari ke kepala putik sehingga bunga dapat menghasilkan buah dan biji baru.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-06-q13",
+    "skill_id": "ipas-B-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Selain ditanam dari biji, beberapa tumbuhan seperti singkong dan mawar dapat dikembangbiakkan manusia dengan cara ...",
+    "audio_text": "Selain ditanam dari biji, beberapa tumbuhan seperti singkong dan mawar dapat dikembangbiakkan manusia dengan cara apa?",
+    "options": [
+      "Menanam potongan batangnya",
+      "Menjemur daunnya sampai kering",
+      "Merendam akarnya di air laut",
+      "Menghancurkan kelopak bunganya"
+    ],
+    "answer": "Menanam potongan batangnya",
+    "hint": "Cara ini disebut setek batang.",
+    "explanation": "Singkong dan mawar mudah tumbuh menjadi tanaman baru jika potongan batangnya ditancapkan ke tanah yang subur.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-06-q14",
+    "skill_id": "ipas-B-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Upaya yang tepat untuk menjaga siklus hidup penyu laut agar tidak punah adalah ...",
+    "audio_text": "Upaya yang tepat untuk menjaga siklus hidup penyu laut agar tidak punah adalah yang mana?",
+    "options": [
+      "Melindungi pantai tempat penyu bertelur dan menjaga laut tetap bersih",
+      "Mengambil semua telur penyu di pantai untuk dijual",
+      "Membuang kantong plastik ke perairan dekat karang",
+      "Menangkap tukik untuk dipelihara di akuarium sempit"
+    ],
+    "answer": "Melindungi pantai tempat penyu bertelur dan menjaga laut tetap bersih",
+    "hint": "Penyu membutuhkan pantai yang tenang untuk bertelur dan laut bebas plastik.",
+    "explanation": "Menjaga keamanan sarang telur penyu di pantai dan kebersihan laut memastikan tukik dapat tumbuh hingga dewasa.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-06-q15",
+    "skill_id": "ipas-B-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan setiap tahap siklus hidup kupu-kupu dengan aktivitas utamanya!",
+    "audio_text": "Pasangkan setiap tahap siklus hidup kupu-kupu dengan aktivitas utamanya.",
+    "options": [
+      "Telur=Menempel di permukaan daun hingga menetas",
+      "Ulat=Aktif makan dedaunan agar cepat besar",
+      "Kepompong=Berdiam diri untuk bermetamorfosis",
+      "Kupu-kupu=Terbang mengisap nektar dan bertelur"
+    ],
+    "answer": "Telur=Menempel di permukaan daun hingga menetas|Ulat=Aktif makan dedaunan agar cepat besar|Kepompong=Berdiam diri untuk bermetamorfosis|Kupu-kupu=Terbang mengisap nektar dan bertelur",
+    "hint": "Cocokkan kegiatan khas dari fase telur, larva, pupa, hingga dewasa.",
+    "explanation": "Kupu-kupu melalui fase telur di daun, ulat yang rakus makan, kepompong yang diam berubah bentuk, dan kupu-kupu dewasa bersayap.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-06-q16",
+    "skill_id": "ipas-B-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan siklus hidup tumbuhan berbiji dari awal hingga menghasilkan biji baru!",
+    "audio_text": "Urutkan siklus hidup tumbuhan berbiji dari awal hingga menghasilkan biji baru.",
+    "options": [
+      "Tumbuhan dewasa berbunga dan berbuah",
+      "Biji menyerap air lalu berkecambah",
+      "Tumbuhan muda menumbuhkan batang dan daun",
+      "Buah matang menghasilkan biji baru"
+    ],
+    "answer": "Biji menyerap air lalu berkecambah,Tumbuhan muda menumbuhkan batang dan daun,Tumbuhan dewasa berbunga dan berbuah,Buah matang menghasilkan biji baru",
+    "hint": "Ikuti pertumbuhan tanaman dari biji di tanah hingga berbuah.",
+    "explanation": "Tumbuhan berbiji tumbuh dari kecambah menjadi tumbuhan muda, dewasa berbunga, lalu menghasilkan buah berisi biji baru.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-06-q17",
+    "skill_id": "ipas-B-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Di halaman sekolah terdapat bak penampungan air yang jarang dikuras dan dipenuhi jentik nyamuk. Cara paling tepat memutus siklus hidup nyamuk tersebut adalah ...",
+    "audio_text": "Di halaman sekolah terdapat bak penampungan air yang jarang dikuras dan dipenuhi jentik nyamuk. Cara paling tepat memutus siklus hidup nyamuk tersebut adalah apa?",
+    "options": [
+      "Menguras dan menyikat dinding bak secara rutin serta menutupnya rapat",
+      "Menambahkan lebih banyak air bersih setiap pagi",
+      "Menaruh pot bunga di atas bak terbuka",
+      "Menyemprotkan parfum ruangan di sekitar pintu kelas"
+    ],
+    "answer": "Menguras dan menyikat dinding bak secara rutin serta menutupnya rapat",
+    "hint": "Nyamuk bertelur di air tergenang; bersihkan wadah agar telur dan jentik tidak bertahan.",
+    "explanation": "Menguras, menyikat dinding bak untuk membuang telur nyamuk, dan menutup wadah rapat memutus fase jentik sebelum menjadi nyamuk dewasa.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-B-06-q18",
+    "skill_id": "ipas-B-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Jika habitat hutan tempat burung rangkong bersarang habis ditebang, dampak jangka panjang terhadap siklus hidup burung tersebut adalah ...",
+    "audio_text": "Jika habitat hutan tempat burung rangkong bersarang habis ditebang, dampak jangka panjang terhadap siklus hidup burung tersebut adalah apa?",
+    "options": [
+      "Burung kesulitan bertelur dan membesarkan anak sehingga jumlahnya terancam punah",
+      "Burung berubah cara berkembang biak menjadi melahirkan di sungai",
+      "Telur burung menetas lebih cepat tanpa perlu dierami",
+      "Burung akan langsung berubah menjadi hewan pemakan rumput"
+    ],
+    "answer": "Burung kesulitan bertelur dan membesarkan anak sehingga jumlahnya terancam punah",
+    "hint": "Setiap hewan membutuhkan tempat aman untuk berkembang biak agar siklus hidup berlanjut.",
+    "explanation": "Rusaknya pohon sarang memutus tahap bertelur dan merawat anak sehingga populasi satwa menurun drastis hingga terancam punah.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-B-06-q19",
+    "skill_id": "ipas-B-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan hewan dengan kategori siklus hidupnya!",
+    "audio_text": "Pasangkan hewan dengan kategori siklus hidupnya.",
+    "options": [
+      "Kupu-kupu=Metamorfosis sempurna melalui kepompong",
+      "Belalang=Metamorfosis tidak sempurna melalui nimfa",
+      "Katak=Metamorfosis di air lalu ke darat",
+      "Sapi=Tanpa metamorfosis dan melahirkan anak"
+    ],
+    "answer": "Kupu-kupu=Metamorfosis sempurna melalui kepompong|Belalang=Metamorfosis tidak sempurna melalui nimfa|Katak=Metamorfosis di air lalu ke darat|Sapi=Tanpa metamorfosis dan melahirkan anak",
+    "hint": "Bedakan hewan dengan kepompong, nimfa, amfibi, dan mamalia.",
+    "explanation": "Kupu-kupu melewati kepompong, belalang melewati nimfa, katak bermetamorfosis dari air ke darat, sedangkan sapi tanpa metamorfosis.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-B-06-q20",
+    "skill_id": "ipas-B-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan perkembangan siklus hidup katak dari awal menetas hingga hidup di darat!",
+    "audio_text": "Urutkan perkembangan siklus hidup katak dari awal menetas hingga hidup di darat.",
+    "options": [
+      "Berudu berkaki yang ekornya mulai memendek",
+      "Telur katak di dalam air kolam",
+      "Katak dewasa yang bernapas dengan paru-paru",
+      "Berudu berekor tanpa kaki yang berenang"
+    ],
+    "answer": "Telur katak di dalam air kolam,Berudu berekor tanpa kaki yang berenang,Berudu berkaki yang ekornya mulai memendek,Katak dewasa yang bernapas dengan paru-paru",
+    "hint": "Mulailah dari telur di air, lalu berudu tanpa kaki, berudu berkaki, hingga katak dewasa.",
+    "explanation": "Siklus hidup katak berjalan berurutan dari telur, berudu berekor, berudu berkaki dengan ekor memendek, lalu katak dewasa.",
+    "difficulty": 3
+  }
+]

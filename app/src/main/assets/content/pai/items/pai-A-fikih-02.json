@@ -1,0 +1,302 @@
+[
+  {
+    "id": "pai-A-fikih-02-q1",
+    "skill_id": "pai-A-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "mcq",
+    "prompt": "Panggilan yang dikumandangkan untuk memberitahukan bahwa waktu salat fardu telah masuk disebut ...",
+    "audio_text": "Panggilan yang dikumandangkan untuk memberitahukan bahwa waktu salat fardu telah masuk disebut apa? Pilih: Azan, Ikamah, Salam, atau Khotbah.",
+    "options": ["Azan", "Ikamah", "Salam", "Khotbah"],
+    "answer": "Azan",
+    "hint": "Dikumandangkan oleh muazin saat tiba waktu Subuh hingga Isya.",
+    "explanation": "Azan adalah seruan tanda masuknya waktu salat fardu dan ajakan menunaikan salat.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-fikih-02-q2",
+    "skill_id": "pai-A-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "mcq",
+    "prompt": "Seruan yang dikumandangkan sebagai tanda bahwa salat fardu akan segera dimulai disebut ...",
+    "audio_text": "Seruan yang dikumandangkan sebagai tanda bahwa salat fardu akan segera dimulai disebut apa? Pilih: Ikamah, Azan, Wudu, atau Takbir.",
+    "options": ["Ikamah", "Azan", "Wudu", "Takbir"],
+    "answer": "Ikamah",
+    "hint": "Di dalamnya terdapat bacaan Qad qamatish shalah.",
+    "explanation": "Ikamah dikumandangkan tepat sebelum salat berjemaah dimulai agar makmum segera meluruskan saf.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-fikih-02-q3",
+    "skill_id": "pai-A-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "mcq",
+    "prompt": "Orang yang bertugas mengumandangkan azan dan ikamah disebut ...",
+    "audio_text": "Orang yang bertugas mengumandangkan azan dan ikamah disebut siapa? Pilih: Muazin, Imam, Makmum, atau Khatib.",
+    "options": ["Muazin", "Imam", "Makmum", "Khatib"],
+    "answer": "Muazin",
+    "hint": "Muazin pertama dalam Islam adalah Bilal bin Rabah r.a.",
+    "explanation": "Muazin adalah sebutan bagi orang yang menyerukan azan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-fikih-02-q4",
+    "skill_id": "pai-A-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "mcq",
+    "prompt": "Ketika melaksanakan salat fardu, badan kita harus berdiri menghadap ke arah ...",
+    "audio_text": "Ketika melaksanakan salat fardu, badan kita harus berdiri menghadap ke arah mana? Pilih: Kiblat, Utara, Selatan, atau Timur.",
+    "options": ["Kiblat", "Utara", "Selatan", "Timur"],
+    "answer": "Kiblat",
+    "hint": "Arah Ka'bah di Masjidilharam, Makkah.",
+    "explanation": "Menghadap kiblat adalah salah satu syarat sah melaksanakan salat bagi yang mampu.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-fikih-02-q5",
+    "skill_id": "pai-A-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "mcq",
+    "prompt": "Gerakan mengangkat kedua tangan sambil mengucapkan Allahu Akbar untuk memulai salat disebut ...",
+    "audio_text": "Gerakan mengangkat kedua tangan sambil mengucapkan Allahu Akbar untuk memulai salat disebut apa? Pilih: Takbiratulihram, Rukuk, Iktidal, atau Salam.",
+    "options": ["Takbiratulihram", "Rukuk", "Iktidal", "Salam"],
+    "answer": "Takbiratulihram",
+    "hint": "Salat diawali dengan takbir dan diakhiri dengan salam.",
+    "explanation": "Takbiratulihram adalah takbir pembuka yang menjadi rukun pertama gerakan salat.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-fikih-02-q6",
+    "skill_id": "pai-A-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "mcq",
+    "prompt": "Gerakan membungkukkan badan hingga punggung rata dan kedua tangan memegang lutut disebut ...",
+    "audio_text": "Gerakan membungkukkan badan hingga punggung rata dan kedua tangan memegang lutut disebut apa? Pilih: Rukuk, Sujud, Iktidal, atau Duduk tasyahud.",
+    "options": ["Rukuk", "Sujud", "Iktidal", "Duduk tasyahud"],
+    "answer": "Rukuk",
+    "hint": "Di dalam gerakan ini kita membaca Subhana rabbiyal azhim.",
+    "explanation": "Rukuk dilakukan dengan membungkukkan badan rata serta meletakkan telapak tangan di atas lutut dengan tumaninah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-fikih-02-q7",
+    "skill_id": "pai-A-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "mcq",
+    "prompt": "Gerakan bangkit berdiri tegak setelah rukuk sambil mengucapkan Sami'allahu liman hamidah disebut ...",
+    "audio_text": "Gerakan bangkit berdiri tegak setelah rukuk sambil mengucapkan Sami'allahu liman hamidah disebut apa? Pilih: Iktidal, Sujud, Takbiratulihram, atau Salam.",
+    "options": ["Iktidal", "Sujud", "Takbiratulihram", "Salam"],
+    "answer": "Iktidal",
+    "hint": "Saat berdiri tegak kembali, kita membaca Rabbana walakal hamdu.",
+    "explanation": "Iktidal adalah bangun dari rukuk hingga berdiri tegak kembali dengan tenang.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-fikih-02-q8",
+    "skill_id": "pai-A-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "mcq",
+    "prompt": "Gerakan menempelkan dahi, hidung, kedua telapak tangan, kedua lutut, dan ujung jari kaki ke lantai dalam salat disebut ...",
+    "audio_text": "Gerakan menempelkan dahi, hidung, kedua telapak tangan, kedua lutut, dan ujung jari kaki ke lantai dalam salat disebut apa? Pilih: Sujud, Rukuk, Iktidal, atau Duduk istirahat.",
+    "options": ["Sujud", "Rukuk", "Iktidal", "Duduk istirahat"],
+    "answer": "Sujud",
+    "hint": "Dalam setiap rakaat salat, gerakan ini dilakukan dua kali.",
+    "explanation": "Sujud dilakukan dengan menempelkan tujuh anggota sujud ke tempat salat dengan tumaninah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-fikih-02-q9",
+    "skill_id": "pai-A-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "mcq",
+    "prompt": "Saat mendengar muazin mengumandangkan azan Subuh dan mengucap Ash-shalatu khairum minan naum, kalimat tersebut artinya salat itu lebih baik daripada ...",
+    "audio_text": "Saat mendengar muazin mengumandangkan azan Subuh dan mengucap Ash-shalatu khairum minan naum, kalimat tersebut artinya salat itu lebih baik daripada apa? Pilih: Tidur, Bermain, Makan, atau Berjalan.",
+    "options": ["Tidur", "Bermain", "Makan", "Berjalan"],
+    "answer": "Tidur",
+    "hint": "Tambahan bacaan ini hanya ada pada azan Subuh.",
+    "explanation": "Pada azan Subuh terdapat seruan bahwa salat lebih baik daripada tidur.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-fikih-02-q10",
+    "skill_id": "pai-A-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "mcq",
+    "prompt": "Ketika muazin mengumandangkan lafal azan Hayya 'alash shalah, jawaban sunah yang diucapkan oleh pendengar adalah ...",
+    "audio_text": "Ketika muazin mengumandangkan lafal azan Hayya 'alash shalah, jawaban sunah yang diucapkan oleh pendengar adalah apa? Pilih: La haula wa la quwwata illa billah, Alhamdulillah, Masyaallah, atau Subhanallah.",
+    "options": [
+      "La haula wa la quwwata illa billah",
+      "Alhamdulillah",
+      "Masyaallah",
+      "Subhanallah"
+    ],
+    "answer": "La haula wa la quwwata illa billah",
+    "hint": "Lafal lain dijawab sesuai bacaan muazin, kecuali seruan menuju salat dan kemenangan.",
+    "explanation": "Saat mendengar Hayya 'alash shalah dan Hayya 'alal falah, kita menjawab La haula wa la quwwata illa billah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-fikih-02-q11",
+    "skill_id": "pai-A-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "mcq",
+    "prompt": "Sikap tenang sejenak pada setiap gerakan salat seperti rukuk, iktidal, dan sujud sehingga tidak tergesa-gesa disebut ...",
+    "audio_text": "Sikap tenang sejenak pada setiap gerakan salat seperti rukuk, iktidal, dan sujud sehingga tidak tergesa-gesa disebut apa? Pilih: Tumaninah, Saf, Berjemaah, atau Muazin.",
+    "options": ["Tumaninah", "Saf", "Berjemaah", "Muazin"],
+    "answer": "Tumaninah",
+    "hint": "Tumaninah termasuk rukun salat yang membuat salat khusyuk.",
+    "explanation": "Tumaninah adalah berdiam tenang sebentar di setiap gerakan agar salat sah dan khusyuk.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-fikih-02-q12",
+    "skill_id": "pai-A-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "mcq",
+    "prompt": "Rangkaian salat fardu ditutup dengan gerakan menoleh ke kanan lalu ke kiri sambil mengucapkan ...",
+    "audio_text": "Rangkaian salat fardu ditutup dengan gerakan menoleh ke kanan lalu ke kiri sambil mengucapkan apa? Pilih: Salam, Basmalah, Takbir, atau Istigfar.",
+    "options": ["Salam", "Basmalah", "Takbir", "Istigfar"],
+    "answer": "Salam",
+    "hint": "Assalamu'alaikum warahmatullah.",
+    "explanation": "Salam ke kanan dan ke kiri menjadi penutup seluruh rangkaian gerakan salat.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-fikih-02-q13",
+    "skill_id": "pai-A-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "match",
+    "prompt": "Pasangkan nama salat fardu dengan jumlah rakaatnya!",
+    "audio_text": "Pasangkan nama salat fardu dengan jumlah rakaatnya: Salat Subuh, Salat Zuhur, dan Salat Magrib.",
+    "options": [
+      "Salat Subuh=Dua rakaat",
+      "Salat Zuhur=Empat rakaat",
+      "Salat Magrib=Tiga rakaat"
+    ],
+    "answer": "Salat Subuh=Dua rakaat|Salat Zuhur=Empat rakaat|Salat Magrib=Tiga rakaat",
+    "hint": "Subuh paling sedikit, Magrib ganjil tiga rakaat, Zuhur empat rakaat.",
+    "explanation": "Jumlah rakaat salat Subuh dua, Magrib tiga, serta Zuhur, Asar, dan Isya masing-masing empat.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-fikih-02-q14",
+    "skill_id": "pai-A-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "match",
+    "prompt": "Pasangkan gerakan salat dengan bacaan yang tepat!",
+    "audio_text": "Pasangkan gerakan salat dengan bacaannya: Takbiratulihram, Rukuk, dan Sujud.",
+    "options": [
+      "Takbiratulihram=Allahu Akbar",
+      "Rukuk=Subhana rabbiyal azhim",
+      "Sujud=Subhana rabbiyal a'la"
+    ],
+    "answer": "Takbiratulihram=Allahu Akbar|Rukuk=Subhana rabbiyal azhim|Sujud=Subhana rabbiyal a'la",
+    "hint": "Saat rukuk menyebut Maha Agung, saat sujud menyebut Maha Tinggi.",
+    "explanation": "Setiap gerakan salat memiliki bacaan zikir khusus yang diajarkan Rasulullah saw.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-fikih-02-q15",
+    "skill_id": "pai-A-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "order",
+    "prompt": "Urutkan gerakan salat mulai dari berdiri hingga iktidal!",
+    "audio_text": "Urutkan gerakan salat mulai dari berdiri hingga iktidal: Rukuk dengan tumaninah, Takbiratulihram, Iktidal berdiri tegak, Membaca Surah Al-Fatihah.",
+    "options": [
+      "Rukuk dengan tumaninah",
+      "Takbiratulihram",
+      "Iktidal berdiri tegak",
+      "Membaca Surah Al-Fatihah"
+    ],
+    "answer": "Takbiratulihram,Membaca Surah Al-Fatihah,Rukuk dengan tumaninah,Iktidal berdiri tegak",
+    "hint": "Dimulai takbir, membaca Al-Fatihah, rukuk, lalu bangkit iktidal.",
+    "explanation": "Setelah takbiratulihram dan membaca Al-Fatihah, kita rukuk lalu bangkit iktidal.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-fikih-02-q16",
+    "skill_id": "pai-A-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "order",
+    "prompt": "Urutkan kegiatan dari masuk waktu salat hingga memulai salat berjemaah di masjid!",
+    "audio_text": "Urutkan kegiatan memulai salat berjemaah: Imam takbiratulihram, Muazin mengumandangkan azan, Muazin mengumandangkan ikamah.",
+    "options": [
+      "Imam takbiratulihram",
+      "Muazin mengumandangkan azan",
+      "Muazin mengumandangkan ikamah"
+    ],
+    "answer": "Muazin mengumandangkan azan,Muazin mengumandangkan ikamah,Imam takbiratulihram",
+    "hint": "Azan lebih dulu saat masuk waktu, lalu ikamah saat salat akan dimulai.",
+    "explanation": "Azan dikumandangkan saat masuk waktu, kemudian ikamah sebelum imam memulai salat dengan takbiratulihram.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-fikih-02-q17",
+    "skill_id": "pai-A-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "mcq",
+    "prompt": "Ketika asyik bermain di halaman rumah lalu terdengar suara azan Zuhur dari masjid, sikap terbaik seorang anak muslim adalah ...",
+    "audio_text": "Ketika asyik bermain di halaman rumah lalu terdengar suara azan Zuhur dari masjid, sikap terbaik seorang anak muslim adalah apa? Pilih: Menghentikan permainan dan menjawab azan lalu bersiap salat, Melanjutkan bermain sampai sore, Berteriak agar tidak mendengar azan, atau Menunda salat hingga malam.",
+    "options": [
+      "Menghentikan permainan dan menjawab azan lalu bersiap salat",
+      "Melanjutkan bermain sampai sore",
+      "Berteriak agar tidak mendengar azan",
+      "Menunda salat hingga malam"
+    ],
+    "answer": "Menghentikan permainan dan menjawab azan lalu bersiap salat",
+    "hint": "Amalan yang paling dicintai Allah adalah salat tepat pada waktunya.",
+    "explanation": "Mendengarkan azan dengan tenang, menjawabnya, dan segera bersiap berwudu untuk salat tepat waktu adalah adab yang mulia.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-A-fikih-02-q18",
+    "skill_id": "pai-A-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "mcq",
+    "prompt": "Dalam satu rakaat salat fardu, setelah melakukan sujud yang pertama dan sebelum sujud yang kedua, kita wajib melakukan ...",
+    "audio_text": "Dalam satu rakaat salat fardu, setelah melakukan sujud yang pertama dan sebelum sujud yang kedua, kita wajib melakukan apa? Pilih: Duduk di antara dua sujud, Rukuk kedua kali, Salam ke kanan, atau Takbiratulihram lagi.",
+    "options": [
+      "Duduk di antara dua sujud",
+      "Rukuk kedua kali",
+      "Salam ke kanan",
+      "Takbiratulihram lagi"
+    ],
+    "answer": "Duduk di antara dua sujud",
+    "hint": "Saat duduk ini kita membaca doa Rabbighfirli warhamni.",
+    "explanation": "Di antara sujud pertama dan sujud kedua, kita bangkit duduk sejenak dengan tumaninah.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-A-fikih-02-q19",
+    "skill_id": "pai-A-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "match",
+    "prompt": "Pasangkan istilah seputar azan dan salat berjemaah dengan artinya!",
+    "audio_text": "Pasangkan istilah seputar azan dan salat berjemaah: Imam, Makmum, dan Saf.",
+    "options": [
+      "Imam=Pemimpin gerakan salat berjemaah",
+      "Makmum=Jamaah yang mengikuti gerakan imam",
+      "Saf=Barisan salat yang lurus dan rapat"
+    ],
+    "answer": "Imam=Pemimpin gerakan salat berjemaah|Makmum=Jamaah yang mengikuti gerakan imam|Saf=Barisan salat yang lurus dan rapat",
+    "hint": "Sebelum imam takbir, barisan makmum dirapikan dan dirapatkan.",
+    "explanation": "Dalam salat berjemaah, makmum meluruskan saf dan mengikuti gerakan imam tanpa mendahuluinya.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-A-fikih-02-q20",
+    "skill_id": "pai-A-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-fikih",
+    "type": "order",
+    "prompt": "Urutkan gerakan salat bagian akhir dari sujud hingga selesai salat!",
+    "audio_text": "Urutkan gerakan salat bagian akhir: Salam ke kanan dan kiri, Sujud kedua, Duduk tasyahud akhir.",
+    "options": [
+      "Salam ke kanan dan kiri",
+      "Sujud kedua",
+      "Duduk tasyahud akhir"
+    ],
+    "answer": "Sujud kedua,Duduk tasyahud akhir,Salam ke kanan dan kiri",
+    "hint": "Setelah sujud kedua di rakaat terakhir, kita duduk tasyahud lalu salam.",
+    "explanation": "Rangkaian penutup rakaat terakhir adalah sujud kedua, duduk tasyahud akhir membaca salawat dan doa, lalu salam.",
+    "difficulty": 3
+  }
+]

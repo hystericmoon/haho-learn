@@ -108,6 +108,76 @@
             }
           ],
           "items_file": "items/eng-A-02.json"
+        },
+        {
+          "id": "eng-A-08",
+          "title": "Fruits & Favorite Food (Buah & Makanan)",
+          "kelas": 2,
+          "order": 8,
+          "skills": [
+            {
+              "id": "eng-A-08-s1",
+              "desc": "Menyebutkan nama buah, makanan, minuman, dan ungkapan suka atau tidak suka dalam bahasa Inggris",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-A-08.json"
+        },
+        {
+          "id": "eng-A-09",
+          "title": "Numbers 11-20 & Counting (Angka 11-20)",
+          "kelas": 2,
+          "order": 9,
+          "skills": [
+            {
+              "id": "eng-A-09-s1",
+              "desc": "Mengenal, menghitung, dan mengurutkan bilangan sebelas sampai dua puluh dalam bahasa Inggris",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-A-09.json"
+        },
+        {
+          "id": "eng-A-10",
+          "title": "Rooms in My House (Ruangan di Rumah)",
+          "kelas": 2,
+          "order": 10,
+          "skills": [
+            {
+              "id": "eng-A-10-s1",
+              "desc": "Mengenal nama ruangan, benda di rumah, dan kata depan letak sederhana dalam bahasa Inggris",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-A-10.json"
+        },
+        {
+          "id": "eng-A-11",
+          "title": "Parts of My Body & Clothes (Tubuh & Pakaian)",
+          "kelas": 2,
+          "order": 11,
+          "skills": [
+            {
+              "id": "eng-A-11-s1",
+              "desc": "Menyebutkan bagian tubuh dan pakaian sehari-hari dalam kalimat sederhana bahasa Inggris",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-A-11.json"
+        },
+        {
+          "id": "eng-A-12",
+          "title": "Animals & Simple Sentences (Hewan & Kalimat Sederhana)",
+          "kelas": 2,
+          "order": 12,
+          "skills": [
+            {
+              "id": "eng-A-12-s1",
+              "desc": "Mengenal nama hewan dan menyusun kalimat sederhana tentang ciri dan kemampuannya",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-A-12.json"
         }
       ]
     }

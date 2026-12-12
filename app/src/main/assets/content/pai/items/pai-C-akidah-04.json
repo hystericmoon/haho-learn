@@ -1,0 +1,334 @@
+[
+  {
+    "id": "pai-C-akidah-04-q1",
+    "skill_id": "pai-C-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Iman kepada qada dan qadar Allah termasuk rukun iman yang ke-...",
+    "audio_text": "Iman kepada qada dan qadar Allah termasuk rukun iman yang ke berapa?",
+    "options": ["Enam", "Tiga", "Empat", "Lima"],
+    "answer": "Enam",
+    "hint": "Merupakan rukun iman terakhir setelah iman kepada hari akhir.",
+    "explanation": "Rukun iman keenam adalah beriman kepada qada dan qadar atau takdir Allah yang baik maupun yang buruk menurut pandangan manusia.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akidah-04-q2",
+    "skill_id": "pai-C-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Ketetapan atau keputusan Allah terhadap segala sesuatu sejak zaman azali (sebelum makhluk diciptakan) disebut ...",
+    "audio_text": "Ketetapan atau keputusan Allah terhadap segala sesuatu sejak zaman azali disebut apa?",
+    "options": ["Qada", "Qadar", "Ikhtiar", "Tawakal"],
+    "answer": "Qada",
+    "hint": "Qada berarti ketetapan atau keputusan Allah sejak dahulu.",
+    "explanation": "Qada adalah ketetapan Allah atas segala sesuatu sebelum terjadi, sedangkan qadar adalah perwujudannya sesuai ukuran.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akidah-04-q3",
+    "skill_id": "pai-C-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Perwujudan ketetapan Allah yang terjadi sesuai ukuran, waktu, dan ketentuan-Nya pada makhluk disebut ...",
+    "audio_text": "Perwujudan ketetapan Allah yang terjadi sesuai ukuran, waktu, dan ketentuan-Nya pada makhluk disebut apa?",
+    "options": ["Qadar", "Qada", "Syukur", "Musibah"],
+    "answer": "Qadar",
+    "hint": "Kata qadar bermakna ukuran atau ketetapan yang terwujud.",
+    "explanation": "Qadar adalah pelaksanaan dan ukuran ketetapan Allah dalam kehidupan nyata di alam semesta.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akidah-04-q4",
+    "skill_id": "pai-C-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Usaha sungguh-sungguh manusia dengan cara yang halal dan baik untuk meraih tujuan disebut ...",
+    "audio_text": "Usaha sungguh-sungguh manusia dengan cara yang halal dan baik untuk meraih tujuan disebut apa?",
+    "options": ["Ikhtiar", "Tawakal", "Takabur", "Putus asa"],
+    "answer": "Ikhtiar",
+    "hint": "Contohnya rajin belajar sebelum ujian dan berobat ketika sakit.",
+    "explanation": "Ikhtiar adalah usaha maksimal manusia disertai doa sebelum menyerahkan hasilnya kepada Allah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akidah-04-q5",
+    "skill_id": "pai-C-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Menyerahkan hasil akhir sepenuhnya kepada Allah setelah berdoa dan berusaha sungguh-sungguh disebut ...",
+    "audio_text": "Menyerahkan hasil akhir sepenuhnya kepada Allah setelah berdoa dan berusaha sungguh-sungguh disebut apa?",
+    "options": ["Tawakal", "Ria", "Iri hati", "Ghibah"],
+    "answer": "Tawakal",
+    "hint": "Tawakal bukan berarti diam tanpa usaha.",
+    "explanation": "Tawakal adalah menyandarkan hati dan menyerahkan hasil usaha kepada Allah setelah berikhtiar dan berdoa.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akidah-04-q6",
+    "skill_id": "pai-C-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Sikap seorang muslim ketika menerima takdir yang menyenangkan seperti juara lomba atau sembuh dari sakit adalah ...",
+    "audio_text": "Sikap seorang muslim ketika menerima takdir yang menyenangkan seperti juara lomba adalah bagaimana?",
+    "options": [
+      "Bersyukur kepada Allah dan tetap rendah hati",
+      "Menyombongkan kepintaran di depan teman",
+      "Lupa beribadah karena merasa sudah hebat",
+      "Mengejek teman yang belum berhasil"
+    ],
+    "answer": "Bersyukur kepada Allah dan tetap rendah hati",
+    "hint": "Ucapkan Alhamdulillah atas segala keberhasilan.",
+    "explanation": "Nikmat keberhasilan harus disyukuri kepada Allah dan tidak boleh membuat hati menjadi sombong.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akidah-04-q7",
+    "skill_id": "pai-C-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Ketika ditimpa musibah atau ujian berat, kalimat istirja yang dianjurkan untuk diucapkan adalah ...",
+    "audio_text": "Ketika ditimpa musibah atau ujian berat, kalimat istirja yang dianjurkan untuk diucapkan adalah apa?",
+    "options": [
+      "Inna lillahi wa inna ilaihi raji'un",
+      "Subhanallahil azim",
+      "Masyaallah la quwwata illa billah",
+      "Jazakallahu khairan"
+    ],
+    "answer": "Inna lillahi wa inna ilaihi raji'un",
+    "hint": "Artinya: Sesungguhnya kami milik Allah dan kepada-Nyalah kami kembali.",
+    "explanation": "Mengucapkan kalimat istirja saat tertimpa musibah menunjukkan kesabaran dan kerelaan terhadap takdir Allah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akidah-04-q8",
+    "skill_id": "pai-C-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Dalam ajaran Islam, manusia tidak mengetahui takdir apa yang akan terjadi besok sehingga kita diperintahkan untuk ...",
+    "audio_text": "Dalam ajaran Islam, manusia tidak mengetahui takdir apa yang akan terjadi besok sehingga kita diperintahkan untuk melakukan apa?",
+    "options": [
+      "Terus berdoa dan berikhtiar melakukan yang terbaik",
+      "Bermalas-malasan menunggu nasib datang sendiri",
+      "Mempercayai ramalan zodiak atau kartu nasib",
+      "Berhenti sekolah karena semua sudah tertulis"
+    ],
+    "answer": "Terus berdoa dan berikhtiar melakukan yang terbaik",
+    "hint": "Ikhtiar dan doa adalah jalan menjemput kebaikan yang Allah ridai.",
+    "explanation": "Karena takdir masa depan bersifat gaib, muslim wajib berikhtiar dan berdoa memohon kebaikan kepada Allah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-akidah-04-q9",
+    "skill_id": "pai-C-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Manakah contoh ketetapan Allah yang mutlak tidak dapat diubah oleh usaha manusia (takdir mubram)?",
+    "audio_text": "Manakah contoh ketetapan Allah yang mutlak tidak dapat diubah oleh usaha manusia?",
+    "options": [
+      "Waktu kelahiran, jenis kelamin bawaan, dan saat ajal tiba",
+      "Nilai ulangan Matematika di akhir semester",
+      "Keterampilan membaca Al-Qur'an dengan tartil",
+      "Kebersihan kamar tidur dan ruang belajar"
+    ],
+    "answer": "Waktu kelahiran, jenis kelamin bawaan, dan saat ajal tiba",
+    "hint": "Bedakan antara ketetapan mutlak Allah dengan hasil usaha manusia.",
+    "explanation": "Kapan lahir, siapa orang tua kita, dan kapan ajal tiba merupakan ketetapan mutlak Allah, sedangkan kepandaian dan kesehatan perlu diikhtiarkan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akidah-04-q10",
+    "skill_id": "pai-C-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Manakah contoh perkara yang sangat berkaitan dengan ikhtiar dan doa manusia (takdir mu'allaq)?",
+    "audio_text": "Manakah contoh perkara yang sangat berkaitan dengan ikhtiar dan doa manusia?",
+    "options": [
+      "Menjadi anak cerdas karena rajin belajar dan berdoa kepada Allah",
+      "Matahari terbit dari arah timur setiap pagi",
+      "Air laut berasa asin secara alami",
+      "Pergantian siang dan malam sepanjang tahun"
+    ],
+    "answer": "Menjadi anak cerdas karena rajin belajar dan berdoa kepada Allah",
+    "hint": "Allah memberi hasil sesuai kesungguhan usaha dan doa hamba-Nya.",
+    "explanation": "Kepandaian, kesembuhan, dan prestasi adalah hal-hal yang diperintahkan untuk diperjuangkan lewat ikhtiar dan doa.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akidah-04-q11",
+    "skill_id": "pai-C-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Rasulullah saw. berpesan kepada sahabat yang membiarkan untanya tanpa diikat sambil berkata 'aku bertawakal'. Nasihat Nabi saw. kepada sahabat tersebut adalah ...",
+    "audio_text": "Rasulullah saw. menasihati sahabat yang membiarkan untanya tanpa diikat. Nasihat Nabi saw. tersebut adalah apa?",
+    "options": [
+      "Ikatlah untamu terlebih dahulu, baru kemudian bertawakallah kepada Allah",
+      "Biarkan saja unta itu pergi karena tawakal tidak butuh ikatan",
+      "Jual unta itu agar tidak perlu mengurusnya lagi",
+      "Tidurlah di dekat unta tanpa berdoa"
+    ],
+    "answer": "Ikatlah untamu terlebih dahulu, baru kemudian bertawakallah kepada Allah",
+    "hint": "Hadis terkenal: I'qilha wa tawakkal.",
+    "explanation": "Hadis 'ikatlah untamu lalu bertawakallah' mengajarkan bahwa tawakal sejati selalu didahului oleh ikhtiar yang sungguh-sungguh.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akidah-04-q12",
+    "skill_id": "pai-C-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Menurut Surah Ar-Ra'd ayat 11, Allah tidak akan mengubah keadaan suatu kaum sampai ...",
+    "audio_text": "Menurut Surah Ar-Ra'd ayat sebelas, Allah tidak akan mengubah keadaan suatu kaum sampai bagaimana?",
+    "options": [
+      "Mereka sendiri berusaha mengubah sikap dan keadaan dirinya",
+      "Mereka menunggu keajaiban datang sambil tidur",
+      "Orang lain datang menggantikan tugas mereka",
+      "Bulan purnama muncul sebanyak dua belas kali"
+    ],
+    "answer": "Mereka sendiri berusaha mengubah sikap dan keadaan dirinya",
+    "hint": "Ayat ini mendorong umat Islam untuk giat memperbaiki diri dan berikhtiar.",
+    "explanation": "Surah Ar-Ra'd ayat 11 menegaskan pentingnya ikhtiar dan perbaikan diri untuk meraih kebaikan atas izin Allah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akidah-04-q13",
+    "skill_id": "pai-C-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "match",
+    "prompt": "Pasangkan istilah seputar iman kepada takdir dengan pengertiannya!",
+    "audio_text": "Pasangkan istilah seputar iman kepada takdir dengan pengertiannya.",
+    "options": [
+      "Qada=Ketetapan Allah sejak zaman azali",
+      "Qadar=Pelaksanaan ketetapan Allah sesuai ukuran dan waktu",
+      "Ikhtiar=Usaha sungguh-sungguh dengan cara yang baik",
+      "Tawakal=Berserah diri kepada Allah setelah berusaha dan berdoa"
+    ],
+    "answer": "Qada=Ketetapan Allah sejak zaman azali|Qadar=Pelaksanaan ketetapan Allah sesuai ukuran dan waktu|Ikhtiar=Usaha sungguh-sungguh dengan cara yang baik|Tawakal=Berserah diri kepada Allah setelah berusaha dan berdoa",
+    "hint": "Cocokkan masing-masing konsep akidah dengan artinya.",
+    "explanation": "Iman kepada qada dan qadar berjalan beriringan dengan ikhtiar yang rajin dan tawakal yang tenang.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akidah-04-q14",
+    "skill_id": "pai-C-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "match",
+    "prompt": "Pasangkan peristiwa hidup dengan sikap beriman kepada qada dan qadar yang benar!",
+    "audio_text": "Pasangkan peristiwa hidup dengan sikap beriman kepada qada dan qadar yang benar.",
+    "options": [
+      "Akan menghadapi ujian akhir=Belajar teratur lalu berdoa kepada Allah",
+      "Meraih juara pertama lomba=Mengucap Alhamdulillah dan tidak sombong",
+      "Gagal masuk tim lomba yang diinginkan=Bersabar dan berlatih lebih giat lagi",
+      "Sepeda rusak di perjalanan=Mengucap istirja dan memperbaikinya dengan sabar"
+    ],
+    "answer": "Akan menghadapi ujian akhir=Belajar teratur lalu berdoa kepada Allah|Meraih juara pertama lomba=Mengucap Alhamdulillah dan tidak sombong|Gagal masuk tim lomba yang diinginkan=Bersabar dan berlatih lebih giat lagi|Sepeda rusak di perjalanan=Mengucap istirja dan memperbaikinya dengan sabar",
+    "hint": "Sesuaikan keadaan dengan respons syukur, sabar, ikhtiar, atau tawakal.",
+    "explanation": "Seorang mukmin selalu berada dalam kebaikan: bersyukur saat senang dan bersabar saat diuji.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akidah-04-q15",
+    "skill_id": "pai-C-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "order",
+    "prompt": "Urutkan langkah menyikapi keinginan meraih prestasi di sekolah sesuai akidah Islam!",
+    "audio_text": "Urutkan langkah menyikapi keinginan meraih prestasi di sekolah sesuai akidah Islam.",
+    "options": [
+      "Bertawakal menerima hasil dari Allah dengan syukur atau sabar",
+      "Memulai dengan niat ikhlas dan doa memohon pertolongan Allah",
+      "Berikhtiar belajar rajin dan disiplin setiap hari"
+    ],
+    "answer": "Memulai dengan niat ikhlas dan doa memohon pertolongan Allah,Berikhtiar belajar rajin dan disiplin setiap hari,Bertawakal menerima hasil dari Allah dengan syukur atau sabar",
+    "hint": "Niat dan doa dahulu, lalu ikhtiar sungguh-sungguh, lalu tawakal.",
+    "explanation": "Urutan ikhtiar seorang mukmin adalah berniat lurus dan berdoa, berusaha maksimal, lalu bertawakal atas ketetapan Allah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akidah-04-q16",
+    "skill_id": "pai-C-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "order",
+    "prompt": "Urutkan sikap yang benar saat rencana piknik keluarga tertunda karena hujan deras!",
+    "audio_text": "Urutkan sikap yang benar saat rencana piknik keluarga tertunda karena hujan deras.",
+    "options": [
+      "Mengisi waktu di rumah dengan kegiatan bermanfaat bersama keluarga",
+      "Menahan keluhan dan rida terhadap ketentuan Allah",
+      "Mendoakan agar hujan membawa berkah bagi alam"
+    ],
+    "answer": "Menahan keluhan dan rida terhadap ketentuan Allah,Mendoakan agar hujan membawa berkah bagi alam,Mengisi waktu di rumah dengan kegiatan bermanfaat bersama keluarga",
+    "hint": "Bersabar terlebih dahulu, berdoa, lalu mencari kebaikan di rumah.",
+    "explanation": "Menahan keluh kesah, berdoa saat hujan (Allahumma shayyiban nafi'an), dan tetap ceria mencerminkan rida pada qadar Allah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-akidah-04-q17",
+    "skill_id": "pai-C-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Mengapa seorang muslim yang beriman kepada qada dan qadar dilarang berkata 'Seandainya tadi aku begini, pasti tidak terjadi begitu' sambil menyesali nasib?",
+    "audio_text": "Mengapa seorang muslim yang beriman kepada qada dan qadar dilarang berandai-andai menyesali nasib saat musibah sudah terjadi?",
+    "options": [
+      "Karena kata seandainya membuka pintu godaan setan dan membuat hati gelisah menolak takdir",
+      "Karena musibah hanya menimpa orang yang tidak pernah bersekolah",
+      "Karena Islam melarang manusia mengevaluasi kesalahannya untuk masa depan",
+      "Karena semua musibah terjadi secara kebetulan tanpa kehendak Allah"
+    ],
+    "answer": "Karena kata seandainya membuka pintu godaan setan dan membuat hati gelisah menolak takdir",
+    "hint": "Rasulullah saw. menganjurkan kita mengucapkan 'Qaddarallahu wa ma sya-a fa'ala'.",
+    "explanation": "Rasulullah saw. bersabda bahwa jika musibah menimpa setelah kita berusaha, ucapkanlah 'Allah telah menakdirkannya dan apa yang Dia kehendaki pasti terjadi.'",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-akidah-04-q18",
+    "skill_id": "pai-C-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "mcq",
+    "prompt": "Raka malas belajar lalu mendapat nilai rendah, kemudian ia berkata 'Memang sudah takdir Allah aku dapat nilai jelek.' Mengapa alasan Raka keliru?",
+    "audio_text": "Raka malas belajar lalu mendapat nilai rendah, kemudian ia menyalahkan takdir Allah. Mengapa alasan Raka keliru?",
+    "options": [
+      "Karena ia meninggalkan kewajiban ikhtiar dan menyalahkan takdir atas kemalasannya sendiri",
+      "Karena nilai sekolah tidak termasuk ketetapan Allah sama sekali",
+      "Karena hanya anak kelas lima yang boleh malas belajar",
+      "Karena belajar tidak ada gunanya jika sudah berdoa"
+    ],
+    "answer": "Karena ia meninggalkan kewajiban ikhtiar dan menyalahkan takdir atas kemalasannya sendiri",
+    "hint": "Takdir bukan alasan untuk bermalas-malasan sebelum berusaha.",
+    "explanation": "Allah memerintahkan kita berikhtiar terlebih dahulu; menyalahkan takdir atas kemalasan adalah pemahaman yang keliru.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-akidah-04-q19",
+    "skill_id": "pai-C-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "match",
+    "prompt": "Pasangkan kisah atau teladan dengan nilai iman kepada qada dan qadar!",
+    "audio_text": "Pasangkan kisah atau teladan dengan nilai iman kepada qada dan qadar.",
+    "options": [
+      "Nabi Ayub a.s. tabah menghadapi sakit bertahun-tahun=Sabar dan rida atas ujian takdir",
+      "Nabi Nuh a.s. membuat perahu di daratan atas perintah Allah=Ikhtiar taat dan tawakal",
+      "Sahabat mengikat unta sebelum beribadah=Keseimbangan ikhtiar dan tawakal",
+      "Ucapan Qaddarallahu wa ma sya-a fa'ala=Menenangkan hati dan menolak sikap putus asa"
+    ],
+    "answer": "Nabi Ayub a.s. tabah menghadapi sakit bertahun-tahun=Sabar dan rida atas ujian takdir|Nabi Nuh a.s. membuat perahu di daratan atas perintah Allah=Ikhtiar taat dan tawakal|Sahabat mengikat unta sebelum beribadah=Keseimbangan ikhtiar dan tawakal|Ucapan Qaddarallahu wa ma sya-a fa'ala=Menenangkan hati dan menolak sikap putus asa",
+    "hint": "Hubungkan setiap teladan dengan sikap hati seorang mukmin.",
+    "explanation": "Para nabi dan sahabat menunjukkan keteladanan sempurna dalam sabar, ikhtiar, dan tawakal terhadap takdir Allah.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-akidah-04-q20",
+    "skill_id": "pai-C-akidah-04-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-akidah",
+    "type": "order",
+    "prompt": "Urutkan siklus sikap mukmin yang hebat sesuai hadis tentang ketenangan menghadapi takdir!",
+    "audio_text": "Urutkan siklus sikap mukmin yang hebat sesuai hadis tentang ketenangan menghadapi takdir.",
+    "options": [
+      "Evaluasi kekurangan untuk ikhtiar lebih baik di masa depan",
+      "Berusaha sungguh-sungguh disertai doa dan tawakal",
+      "Menerima hasil dengan bersyukur jika berhasil atau bersabar jika belum berhasil"
+    ],
+    "answer": "Berusaha sungguh-sungguh disertai doa dan tawakal,Menerima hasil dengan bersyukur jika berhasil atau bersabar jika belum berhasil,Evaluasi kekurangan untuk ikhtiar lebih baik di masa depan",
+    "hint": "Awali dengan usaha dan doa, lalu terima hasil dengan syukur atau sabar, lalu perbaiki langkah.",
+    "explanation": "Sikap mukmin sejati selalu produktif: berikhtiar, bersyukur atau bersabar atas hasil, dan terus memperbaiki diri.",
+    "difficulty": 3
+  }
+]

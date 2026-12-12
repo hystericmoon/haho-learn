@@ -40,6 +40,21 @@
             }
           ],
           "items_file": "items/pai-A-akhlak-02.json"
+        },
+        {
+          "id": "pai-A-akhlak-03",
+          "title": "Jujur, Sayang Sesama, dan Adab Bertamu",
+          "kelas": 2,
+          "order": 11,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-A-akhlak-03-s1",
+              "desc": "Membiasakan perilaku jujur, menyayangi sesama, serta adab bertamu sesuai tuntunan Islam",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-A-akhlak-03.json"
         }
       ]
     },
@@ -77,6 +92,36 @@
             }
           ],
           "items_file": "items/pai-A-quran-02.json"
+        },
+        {
+          "id": "pai-A-quran-03",
+          "title": "Huruf Hijaiah Bersambung dan Surah An-Nas",
+          "kelas": 2,
+          "order": 8,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-A-quran-03-s1",
+              "desc": "Mengenal cara menyambung huruf hijaiah serta pesan pokok Surah An-Nas",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-A-quran-03.json"
+        },
+        {
+          "id": "pai-A-quran-04",
+          "title": "Mengenal Surah Al-Falaq dan Al-Kautsar",
+          "kelas": 2,
+          "order": 9,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-A-quran-04-s1",
+              "desc": "Mengenal isi pokok Surah Al-Falaq dan Surah Al-Kautsar serta mengamalkannya",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-A-quran-04.json"
         }
       ]
     },
@@ -99,6 +144,21 @@
             }
           ],
           "items_file": "items/pai-A-akidah-01.json"
+        },
+        {
+          "id": "pai-A-akidah-02",
+          "title": "Malaikat Allah dan Asmaul Husna",
+          "kelas": 2,
+          "order": 10,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-A-akidah-02-s1",
+              "desc": "Mengenal iman kepada malaikat Allah beserta tugasnya dan Asmaul Husna Al-Hafiz, Al-Wali, Al-Alim, dan Al-Khabir",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-A-akidah-02.json"
         }
       ]
     },
@@ -121,6 +181,21 @@
             }
           ],
           "items_file": "items/pai-A-fikih-01.json"
+        },
+        {
+          "id": "pai-A-fikih-02",
+          "title": "Azan, Ikamah, dan Gerakan Salat Fardu",
+          "kelas": 2,
+          "order": 12,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-A-fikih-02-s1",
+              "desc": "Mengenal fungsi azan dan ikamah serta urutan gerakan salat fardu yang benar",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-A-fikih-02.json"
         }
       ]
     },
@@ -143,6 +218,21 @@
             }
           ],
           "items_file": "items/pai-A-sejarah-01.json"
+        },
+        {
+          "id": "pai-A-sejarah-02",
+          "title": "Kisah Teladan Nabi Nuh dan Nabi Ibrahim",
+          "kelas": 2,
+          "order": 13,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-A-sejarah-02-s1",
+              "desc": "Meneladani kesabaran, keteguhan tauhid, dan ketawakalan dari kisah Nabi Nuh a.s. dan Nabi Ibrahim a.s.",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/pai-A-sejarah-02.json"
         }
       ]
     }

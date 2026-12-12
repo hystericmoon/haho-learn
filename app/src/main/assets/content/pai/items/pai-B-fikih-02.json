@@ -1,0 +1,342 @@
+[
+  {
+    "id": "pai-B-fikih-02-q1",
+    "skill_id": "pai-B-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "mcq",
+    "prompt": "Dalam fikih Islam, batas usia atau keadaan ketika seorang anak mulai dewasa dan wajib menjalankan seluruh syariat ibadah disebut ...",
+    "audio_text": "Dalam fikih Islam, keadaan ketika seorang anak mulai dewasa dan wajib menjalankan syariat ibadah disebut apa? Pilih: Balig, Mumayiz, Musafir, atau Bayi.",
+    "options": ["Balig", "Mumayiz", "Musafir", "Bayi"],
+    "answer": "Balig",
+    "hint": "Setelah mencapai tahap ini, seseorang disebut mukalaf.",
+    "explanation": "Balig berarti sampai pada usia dewasa menurut syariat sehingga mulai dibebani kewajiban agama (mukalaf).",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-fikih-02-q2",
+    "skill_id": "pai-B-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "mcq",
+    "prompt": "Tanda balig khusus yang dialami oleh anak laki-laki menurut ilmu fikih adalah ...",
+    "audio_text": "Tanda balig khusus yang dialami oleh anak laki-laki menurut ilmu fikih adalah apa? Pilih: Mimpi basah atau ihtilam, Gigi susu tanggal semua, Bisa naik sepeda, atau Naik ke kelas empat.",
+    "options": [
+      "Mimpi basah atau ihtilam",
+      "Gigi susu tanggal semua",
+      "Bisa naik sepeda",
+      "Naik ke kelas empat"
+    ],
+    "answer": "Mimpi basah atau ihtilam",
+    "hint": "Keluarnya air mani saat bermimpi atau terjaga, yang mewajibkan mandi besar.",
+    "explanation": "Ihtilam (mimpi basah) adalah tanda balig bagi anak laki-laki dan mewajibkan mandi junub sebelum salat.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-fikih-02-q3",
+    "skill_id": "pai-B-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "mcq",
+    "prompt": "Tanda balig khusus yang dialami oleh anak perempuan menurut ilmu fikih adalah ...",
+    "audio_text": "Tanda balig khusus yang dialami oleh anak perempuan menurut ilmu fikih adalah apa? Pilih: Haid atau menstruasi, Rambut bertambah panjang, Suka memasak, atau Suara menjadi kecil.",
+    "options": [
+      "Haid atau menstruasi",
+      "Rambut bertambah panjang",
+      "Suka memasak",
+      "Suara menjadi kecil"
+    ],
+    "answer": "Haid atau menstruasi",
+    "hint": "Saat mengalaminya, perempuan tidak salat dan tidak berpuasa hingga suci lalu mandi wajib.",
+    "explanation": "Haid merupakan tanda balig bagi anak perempuan. Setelah selesai haid, ia wajib mandi besar untuk bersuci.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-fikih-02-q4",
+    "skill_id": "pai-B-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "mcq",
+    "prompt": "Apabila seorang anak laki-laki atau perempuan belum mengalami mimpi basah maupun haid, ia tetap dianggap balig ketika mencapai usia ...",
+    "audio_text": "Apabila seorang anak belum mengalami mimpi basah maupun haid, ia tetap dianggap balig ketika mencapai usia berapa? Pilih: Lima belas tahun hijriah, Tujuh tahun, Sepuluh tahun, atau Dua puluh lima tahun.",
+    "options": [
+      "Lima belas tahun hijriah",
+      "Tujuh tahun",
+      "Sepuluh tahun",
+      "Dua puluh lima tahun"
+    ],
+    "answer": "Lima belas tahun hijriah",
+    "hint": "Berdasarkan usia sahabat Ibnu Umar saat diizinkan ikut dalam barisan pasukan.",
+    "explanation": "Menurut mayoritas ulama, batas usia balig jika tanda biologis belum tampak adalah 15 tahun kalender hijriah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-fikih-02-q5",
+    "skill_id": "pai-B-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "mcq",
+    "prompt": "Salat Jumat dilaksanakan secara berjamaah pada hari Jumat sebagai pengganti salat ...",
+    "audio_text": "Salat Jumat dilaksanakan secara berjamaah pada hari Jumat sebagai pengganti salat apa? Pilih: Zuhur, Subuh, Asar, atau Magrib.",
+    "options": ["Zuhur", "Subuh", "Asar", "Magrib"],
+    "answer": "Zuhur",
+    "hint": "Waktunya sama dengan waktu masuknya salat tengah hari.",
+    "explanation": "Salat Jumat dikerjakan pada waktu Zuhur sebanyak dua rakaat berjamaah setelah dua khotbah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-fikih-02-q6",
+    "skill_id": "pai-B-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "mcq",
+    "prompt": "Jumlah rakaat salat Jumat adalah ...",
+    "audio_text": "Jumlah rakaat salat Jumat adalah berapa? Pilih: Dua rakaat, Empat rakaat, Tiga rakaat, atau Satu rakaat.",
+    "options": [
+      "Dua rakaat",
+      "Empat rakaat",
+      "Tiga rakaat",
+      "Satu rakaat"
+    ],
+    "answer": "Dua rakaat",
+    "hint": "Didahului dengan dua khotbah Jumat yang wajib didengarkan.",
+    "explanation": "Salat Jumat terdiri atas dua rakaat berjamaah dengan bacaan jahr (dinyaringkan imam).",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-fikih-02-q7",
+    "skill_id": "pai-B-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "mcq",
+    "prompt": "Salat sunah yang dikerjakan sebelum atau sesudah salat wajib lima waktu disebut salat sunah ...",
+    "audio_text": "Salat sunah yang dikerjakan sebelum atau sesudah salat wajib lima waktu disebut salat sunah apa? Pilih: Rawatib, Tarawih, Idain, atau Gerhana.",
+    "options": ["Rawatib", "Tarawih", "Idain", "Gerhana"],
+    "answer": "Rawatib",
+    "hint": "Dibagi menjadi qabliyah (sebelum) dan bakdiyah (sesudah).",
+    "explanation": "Salat sunah rawatib adalah salat sunah yang mengiringi salat fardu, baik sebelumnya maupun sesudahnya.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-fikih-02-q8",
+    "skill_id": "pai-B-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "mcq",
+    "prompt": "Salat sunah rawatib yang paling utama dan tidak pernah ditinggalkan Nabi Muhammad saw. adalah dua rakaat ...",
+    "audio_text": "Salat sunah rawatib yang paling utama dan tidak pernah ditinggalkan Nabi Muhammad saw. adalah dua rakaat kapan? Pilih: Sebelum salat Subuh, Sesudah salat Subuh, Sesudah salat Asar, atau Sebelum salat Magrib.",
+    "options": [
+      "Sebelum salat Subuh",
+      "Sesudah salat Subuh",
+      "Sesudah salat Asar",
+      "Sebelum salat Magrib"
+    ],
+    "answer": "Sebelum salat Subuh",
+    "hint": "Rasulullah saw. bersabda dua rakaat fajar ini lebih baik dari dunia dan seisinya.",
+    "explanation": "Dua rakaat qabliyah Subuh (salat fajar) adalah salat rawatib yang paling utama nilainya.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-fikih-02-q9",
+    "skill_id": "pai-B-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "mcq",
+    "prompt": "Ketika khatib sedang menyampaikan khotbah Jumat di mimbar, sikap jamaah yang sesuai dengan sunah adalah ...",
+    "audio_text": "Ketika khatib sedang menyampaikan khotbah Jumat di mimbar, sikap jamaah yang sesuai dengan sunah adalah bagaimana? Pilih: Diam mendengarkan khotbah dengan saksama dan tidak mengobrol, Mengobrol pelan dengan teman di sebelah, Bermain ponsel sambil melihat berita, atau Berjalan melangkahi pundak jamaah lain.",
+    "options": [
+      "Diam mendengarkan khotbah dengan saksama dan tidak mengobrol",
+      "Mengobrol pelan dengan teman di sebelah",
+      "Bermain ponsel sambil melihat berita",
+      "Berjalan melangkahi pundak jamaah lain"
+    ],
+    "answer": "Diam mendengarkan khotbah dengan saksama dan tidak mengobrol",
+    "hint": "Berbicara saat khotbah Jumat dapat menghilangkan pahala Jumat.",
+    "explanation": "Rasulullah saw. melarang jamaah berbicara saat khotbah Jumat berlangsung, bahkan sekadar menyuruh orang lain diam dengan ucapan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-fikih-02-q10",
+    "skill_id": "pai-B-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "mcq",
+    "prompt": "Manakah amalan sunah yang sangat dianjurkan sebelum berangkat menunaikan salat Jumat?",
+    "audio_text": "Manakah amalan sunah yang sangat dianjurkan sebelum berangkat menunaikan salat Jumat? Pilih: Mandi Jumat memakai pakaian bersih serta wewangian dan datang lebih awal, Berlari kencang ke masjid setelah iqamah, Tidur siang lalu tidak menghadiri khotbah, atau Memakai pakaian olahraga yang berkeringat.",
+    "options": [
+      "Mandi Jumat, memakai pakaian bersih serta wewangian, dan datang lebih awal",
+      "Berlari kencang ke masjid setelah iqamah",
+      "Tidur siang lalu tidak menghadiri khotbah",
+      "Memakai pakaian olahraga yang berkeringat"
+    ],
+    "answer": "Mandi Jumat, memakai pakaian bersih serta wewangian, dan datang lebih awal",
+    "hint": "Hari Jumat adalah hari raya mingguan umat Islam sehingga dianjurkan tampil bersih dan rapi.",
+    "explanation": "Sunah sebelum salat Jumat meliputi mandi, bersiwak atau menyikat gigi, memakai baju terbaik dan wewangian, serta berangkat awal.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-fikih-02-q11",
+    "skill_id": "pai-B-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "mcq",
+    "prompt": "Manakah pasangan salat sunah rawatib mu'akkadah (sangat dianjurkan) yang tepat jumlah rakaatnya?",
+    "audio_text": "Manakah pasangan salat sunah rawatib mu'akkadah yang tepat jumlah rakaatnya? Pilih: Dua rakaat sebelum Subuh dan dua rakaat sesudah Magrib, Dua rakaat sesudah Subuh dan dua rakaat sesudah Asar, Empat rakaat sesudah Isya, atau Tiga rakaat sebelum Magrib.",
+    "options": [
+      "Dua rakaat sebelum Subuh dan dua rakaat sesudah Magrib",
+      "Dua rakaat sesudah Subuh dan dua rakaat sesudah Asar",
+      "Empat rakaat sesudah Isya",
+      "Tiga rakaat sebelum Magrib"
+    ],
+    "answer": "Dua rakaat sebelum Subuh dan dua rakaat sesudah Magrib",
+    "hint": "Ingat bahwa tidak ada salat sunah rawatib bakdiyah sesudah Subuh dan sesudah Asar.",
+    "explanation": "Rawatib mu'akkadah berjumlah 12 rakaat: 2 sebelum Subuh, 4 sebelum Zuhur, 2 sesudah Zuhur, 2 sesudah Magrib, dan 2 sesudah Isya.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-fikih-02-q12",
+    "skill_id": "pai-B-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "mcq",
+    "prompt": "Siapakah yang tidak diwajibkan mengikuti salat Jumat di masjid, sehingga cukup melaksanakan salat Zuhur di rumah?",
+    "audio_text": "Siapakah yang tidak diwajibkan mengikuti salat Jumat di masjid sehingga cukup salat Zuhur di rumah? Pilih: Perempuan anak-anak yang belum balig dan orang sakit berat, Laki-laki balig yang sehat dan bermukim, Pemuda yang sedang bersantai di rumah, atau Ayah yang sehat dan tidak dalam perjalanan.",
+    "options": [
+      "Perempuan, anak-anak yang belum balig, dan orang sakit berat",
+      "Laki-laki balig yang sehat dan bermukim",
+      "Pemuda yang sedang bersantai di rumah",
+      "Ayah yang sehat dan tidak dalam perjalanan"
+    ],
+    "answer": "Perempuan, anak-anak yang belum balig, dan orang sakit berat",
+    "hint": "Salat Jumat wajib atas laki-laki muslim yang balig, sehat, merdeka, dan bermukim.",
+    "explanation": "Perempuan, anak belum balig, musafir, dan orang sakit mendapat keringanan tidak wajib salat Jumat, namun tetap wajib salat Zuhur.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-fikih-02-q13",
+    "skill_id": "pai-B-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "match",
+    "prompt": "Pasangkan kewajiban setelah memasuki usia balig dengan penjelasannya!",
+    "audio_text": "Pasangkan kewajiban setelah memasuki usia balig dengan penjelasannya: Salat lima waktu, Menutup aurat, dan Mandi wajib setelah hadas besar.",
+    "options": [
+      "Salat lima waktu=Wajib dikerjakan tepat waktu dan tidak boleh ditinggalkan",
+      "Menutup aurat=Menjaga pakaian sopan sesuai batasan syariat",
+      "Mandi wajib=Bersuci dengan mengalirkan air ke seluruh tubuh setelah haid atau ihtilam"
+    ],
+    "answer": "Salat lima waktu=Wajib dikerjakan tepat waktu dan tidak boleh ditinggalkan|Menutup aurat=Menjaga pakaian sopan sesuai batasan syariat|Mandi wajib=Bersuci dengan mengalirkan air ke seluruh tubuh setelah haid atau ihtilam",
+    "hint": "Pahami tanggung jawab mukalaf dalam ibadah dan kebersihan diri.",
+    "explanation": "Memasuki usia balig berarti setiap muslim bertanggung jawab penuh atas salat, menutup aurat, dan bersuci dari hadas besar.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-fikih-02-q14",
+    "skill_id": "pai-B-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "match",
+    "prompt": "Pasangkan waktu salat fardu dengan salat sunah rawatib mu'akkadah-nya!",
+    "audio_text": "Pasangkan waktu salat fardu dengan salat sunah rawatib mu'akkadah-nya: Subuh, Zuhur, Magrib, dan Isya.",
+    "options": [
+      "Subuh=Dua rakaat sebelumnya",
+      "Zuhur=Empat rakaat sebelumnya dan dua rakaat sesudahnya",
+      "Magrib=Dua rakaat sesudahnya",
+      "Isya=Dua rakaat sesudahnya"
+    ],
+    "answer": "Subuh=Dua rakaat sebelumnya|Zuhur=Empat rakaat sebelumnya dan dua rakaat sesudahnya|Magrib=Dua rakaat sesudahnya|Isya=Dua rakaat sesudahnya",
+    "hint": "Total seluruh rawatib mu'akkadah adalah 12 rakaat sehari semalam.",
+    "explanation": "Nabi Muhammad saw. bersabda bahwa Allah membangunkan rumah di surga bagi orang yang rutin menjaga 12 rakaat rawatib.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-fikih-02-q15",
+    "skill_id": "pai-B-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "order",
+    "prompt": "Urutkan kegiatan dalam pelaksanaan ibadah salat Jumat di masjid!",
+    "audio_text": "Urutkan kegiatan dalam pelaksanaan ibadah salat Jumat di masjid: Melaksanakan salat Jumat dua rakaat berjamaah, Mendengarkan dua khotbah Jumat dengan tenang, Melaksanakan salat sunah tahiyatul masjid saat masuk masjid.",
+    "options": [
+      "Melaksanakan salat Jumat dua rakaat berjamaah",
+      "Mendengarkan dua khotbah Jumat dengan tenang",
+      "Melaksanakan salat sunah tahiyatul masjid saat masuk masjid"
+    ],
+    "answer": "Melaksanakan salat sunah tahiyatul masjid saat masuk masjid,Mendengarkan dua khotbah Jumat dengan tenang,Melaksanakan salat Jumat dua rakaat berjamaah",
+    "hint": "Salat dua rakaat dulu saat masuk masjid, lalu simak khotbah, baru salat Jumat.",
+    "explanation": "Setibanya di masjid kita salat tahiyatul masjid dua rakaat, menyimak dua khotbah, lalu salat Jumat dua rakaat berjamaah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-fikih-02-q16",
+    "skill_id": "pai-B-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "order",
+    "prompt": "Urutkan pelaksanaan salat sunah rawatib Zuhur beserta salat fardunya!",
+    "audio_text": "Urutkan pelaksanaan salat sunah rawatib Zuhur beserta salat fardunya: Salat fardu Zuhur empat rakaat, Salat rawatib bakdiyah dua rakaat, Salat rawatib qabliyah dua atau empat rakaat.",
+    "options": [
+      "Salat fardu Zuhur empat rakaat",
+      "Salat rawatib bakdiyah dua rakaat",
+      "Salat rawatib qabliyah dua atau empat rakaat"
+    ],
+    "answer": "Salat rawatib qabliyah dua atau empat rakaat,Salat fardu Zuhur empat rakaat,Salat rawatib bakdiyah dua rakaat",
+    "hint": "Qabliyah artinya sebelum, bakdiyah artinya sesudah.",
+    "explanation": "Salat Zuhur didahului qabliyah (dua atau empat rakaat salam setiap dua rakaat), lalu salat fardu Zuhur, dan ditutup bakdiyah dua rakaat.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-B-fikih-02-q17",
+    "skill_id": "pai-B-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "mcq",
+    "prompt": "Jika seseorang lupa tidak mandi besar setelah mimpi basah atau selesai haid lalu langsung melaksanakan salat, hukum salatnya adalah ...",
+    "audio_text": "Jika seseorang belum mandi besar setelah mimpi basah atau selesai haid lalu langsung melaksanakan salat, hukum salatnya adalah bagaimana? Pilih: Tidak sah karena masih berhadas besar dan harus mandi wajib lalu mengulang salatnya, Tetap sah jika bajunya harum, Cukup berwudu saja tanpa mandi, atau Boleh diganti dengan membaca doa.",
+    "options": [
+      "Tidak sah karena masih berhadas besar dan harus mandi wajib lalu mengulang salatnya",
+      "Tetap sah jika bajunya harum",
+      "Cukup berwudu saja tanpa mandi",
+      "Boleh diganti dengan membaca doa"
+    ],
+    "answer": "Tidak sah karena masih berhadas besar dan harus mandi wajib lalu mengulang salatnya",
+    "hint": "Suci dari hadas kecil dan hadas besar adalah syarat sah salat.",
+    "explanation": "Hadas besar hanya bisa disucikan dengan mandi wajib (mandi junub) sebelum mengerjakan salat.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-B-fikih-02-q18",
+    "skill_id": "pai-B-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "mcq",
+    "prompt": "Salah satu hikmah disyariatkannya salat sunah rawatib sebelum dan sesudah salat fardu menurut hadis sahih adalah ...",
+    "audio_text": "Salah satu hikmah disyariatkannya salat sunah rawatib adalah apa? Pilih: Menyempurnakan kekurangan kekhusyukan pada salat fardu dan menambah pahala, Menggantikan kewajiban salat lima waktu, Membuat kita tidak perlu berpuasa Ramadan, atau Memperbolehkan kita meninggalkan salat Jumat.",
+    "options": [
+      "Menyempurnakan kekurangan kekhusyukan pada salat fardu dan menambah pahala",
+      "Menggantikan kewajiban salat lima waktu",
+      "Membuat kita tidak perlu berpuasa Ramadan",
+      "Memperbolehkan kita meninggalkan salat Jumat"
+    ],
+    "answer": "Menyempurnakan kekurangan kekhusyukan pada salat fardu dan menambah pahala",
+    "hint": "Ibadah sunah menambal kekurangan ibadah wajib pada hari kiamat.",
+    "explanation": "Pada hari hisab, salat sunah menyempurnakan kekurangan yang mungkin terjadi saat kita melaksanakan salat fardu.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-B-fikih-02-q19",
+    "skill_id": "pai-B-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "match",
+    "prompt": "Pasangkan keadaan pada hari Jumat dengan ketentuan fikihnya!",
+    "audio_text": "Pasangkan keadaan pada hari Jumat dengan ketentuan fikihnya: Datang saat khotbah sedang berlangsung, Orang sakit atau musafir tidak hadir Jumat, dan Azan Jumat mulai berkumandang.",
+    "options": [
+      "Datang saat khotbah berlangsung=Tetap salat tahiyatul masjid dua rakaat secara ringkas sebelum duduk",
+      "Orang sakit atau musafir=Melaksanakan salat Zuhur empat rakaat",
+      "Azan Jumat berkumandang=Menghentikan jual beli dan bersegera mengingat Allah"
+    ],
+    "answer": "Datang saat khotbah berlangsung=Tetap salat tahiyatul masjid dua rakaat secara ringkas sebelum duduk|Orang sakit atau musafir=Melaksanakan salat Zuhur empat rakaat|Azan Jumat berkumandang=Menghentikan jual beli dan bersegera mengingat Allah",
+    "hint": "Ingat tuntunan Surah Al-Jumuah ayat 9 dan hadis tentang salat dua rakaat ringkas saat masuk masjid.",
+    "explanation": "Rasulullah saw. memerintahkan orang yang masuk masjid saat khotbah Jumat agar salat dua rakaat ringkas sebelum duduk menyimak khotbah.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-B-fikih-02-q20",
+    "skill_id": "pai-B-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-fikih",
+    "type": "order",
+    "prompt": "Urutkan tata cara mandi wajib setelah haid atau mimpi basah agar sah untuk salat!",
+    "audio_text": "Urutkan tata cara mandi wajib: Menyiram dan meratakan air ke seluruh tubuh hingga kulit dan pangkal rambut, Membaca basmalah dan berniat mandi wajib menghilangkan hadas besar, Mencuci kedua tangan dan membersihkan bagian tubuh yang kotor.",
+    "options": [
+      "Menyiram dan meratakan air ke seluruh tubuh hingga kulit dan pangkal rambut",
+      "Membaca basmalah dan berniat mandi wajib menghilangkan hadas besar",
+      "Mencuci kedua tangan dan membersihkan bagian tubuh yang kotor"
+    ],
+    "answer": "Membaca basmalah dan berniat mandi wajib menghilangkan hadas besar,Mencuci kedua tangan dan membersihkan bagian tubuh yang kotor,Menyiram dan meratakan air ke seluruh tubuh hingga kulit dan pangkal rambut",
+    "hint": "Dimulai dari niat dan basmalah, membersihkan diri, berwudu, lalu meratakan air ke seluruh badan.",
+    "explanation": "Rukun mandi wajib yang utama adalah niat menghilangkan hadas besar dan meratakan air suci ke seluruh tubuh.",
+    "difficulty": 3
+  }
+]

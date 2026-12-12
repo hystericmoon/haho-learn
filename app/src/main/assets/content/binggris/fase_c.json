@@ -24,6 +24,76 @@
             }
           ],
           "items_file": "items/eng-C-01.json"
+        },
+        {
+          "id": "eng-C-03",
+          "title": "Tastes, Food & Quantifiers (a cup of, a bowl of)",
+          "kelas": 5,
+          "order": 2,
+          "skills": [
+            {
+              "id": "eng-C-03-s1",
+              "desc": "Memahami rasa makanan dan minuman serta satuan takaran (a cup of, a bowl of, a glass of, a plate of)",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-C-03.json"
+        },
+        {
+          "id": "eng-C-04",
+          "title": "Prices, Money & At the Canteen",
+          "kelas": 5,
+          "order": 3,
+          "skills": [
+            {
+              "id": "eng-C-04-s1",
+              "desc": "Memahami harga makanan, angka ribuan, serta percakapan jual beli sederhana di kantin",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-C-04.json"
+        },
+        {
+          "id": "eng-C-05",
+          "title": "Health, Illnesses & Giving Advice",
+          "kelas": 5,
+          "order": 4,
+          "skills": [
+            {
+              "id": "eng-C-05-s1",
+              "desc": "Memahami kosakata keluhan kesehatan serta ungkapan memberi saran sederhana (should / shouldn't)",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-C-05.json"
+        },
+        {
+          "id": "eng-C-08",
+          "title": "Simple Past Tense: Regular & Irregular Verbs",
+          "kelas": 6,
+          "order": 8,
+          "skills": [
+            {
+              "id": "eng-C-08-s1",
+              "desc": "Memahami kalimat lampau sederhana dengan kata kerja beraturan (-ed) dan tidak beraturan (V2)",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-C-08.json"
+        },
+        {
+          "id": "eng-C-09",
+          "title": "Holiday Stories & Past Time Expressions",
+          "kelas": 6,
+          "order": 9,
+          "skills": [
+            {
+              "id": "eng-C-09-s1",
+              "desc": "Memahami teks cerita liburan dan penanda waktu lampau (yesterday, last week, ago)",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-C-09.json"
         }
       ]
     },
@@ -45,6 +115,76 @@
             }
           ],
           "items_file": "items/eng-C-02.json"
+        },
+        {
+          "id": "eng-C-06",
+          "title": "Clothes, Appearance & Describing Objects",
+          "kelas": 5,
+          "order": 5,
+          "skills": [
+            {
+              "id": "eng-C-06-s1",
+              "desc": "Menulis dan menyusun kalimat deskripsi pakaian, penampilan, serta ciri benda sehari-hari",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-C-06.json"
+        },
+        {
+          "id": "eng-C-07",
+          "title": "Comparative & Superlative Adjectives (Bigger, Tallest)",
+          "kelas": 5,
+          "order": 6,
+          "skills": [
+            {
+              "id": "eng-C-07-s1",
+              "desc": "Menggunakan kata sifat perbandingan (-er / more ... than) dan paling (-est / the most)",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-C-07.json"
+        },
+        {
+          "id": "eng-C-10",
+          "title": "Future Tense with Will & My Dream Job",
+          "kelas": 6,
+          "order": 10,
+          "skills": [
+            {
+              "id": "eng-C-10-s1",
+              "desc": "Menulis kalimat rencana masa depan menggunakan 'will' dan kosakata cita-cita profesi",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-C-10.json"
+        },
+        {
+          "id": "eng-C-11",
+          "title": "Giving Directions & Public Places in Town",
+          "kelas": 6,
+          "order": 11,
+          "skills": [
+            {
+              "id": "eng-C-11-s1",
+              "desc": "Menyusun petunjuk arah sederhana dan menyebutkan letak tempat umum di kota",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-C-11.json"
+        },
+        {
+          "id": "eng-C-12",
+          "title": "Short Paragraphs, Conjunctions & Invitations",
+          "kelas": 6,
+          "order": 12,
+          "skills": [
+            {
+              "id": "eng-C-12-s1",
+              "desc": "Menyusun paragraf pendek dengan kata hubung (and, but, because, so) serta undangan sederhana",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/eng-C-12.json"
         }
       ]
     }

@@ -1,0 +1,360 @@
+[
+  {
+    "id": "eng-A-08-q1",
+    "skill_id": "eng-A-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Bahasa Inggris dari buah \"Semangka\" adalah ...",
+    "audio_text": "Bahasa Inggris dari buah Semangka adalah apa? Pilih: Watermelon, Pineapple, Papaya, atau Strawberry.",
+    "options": [
+      "Watermelon",
+      "Pineapple",
+      "Papaya",
+      "Strawberry"
+    ],
+    "answer": "Watermelon",
+    "hint": "Buah besar berkulit hijau dan daging buah berwarna merah berair.",
+    "explanation": "Watermelon artinya semangka.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-08-q2",
+    "skill_id": "eng-A-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Arti kata \"Grape\" dalam bahasa Indonesia adalah ...",
+    "audio_text": "Arti kata Grape dalam bahasa Indonesia adalah apa? Pilih: Anggur, Jeruk, Nanas, atau Alpukat.",
+    "options": [
+      "Anggur",
+      "Jeruk",
+      "Nanas",
+      "Alpukat"
+    ],
+    "answer": "Anggur",
+    "hint": "Buah kecil bulat yang tumbuh bergerombol berwarna ungu atau hijau.",
+    "explanation": "Grape artinya anggur.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-08-q3",
+    "skill_id": "eng-A-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Bahasa Inggris untuk makanan \"Roti\" adalah ...",
+    "audio_text": "Bahasa Inggris untuk makanan Roti adalah apa? Pilih: Bread, Rice, Egg, atau Noodle.",
+    "options": [
+      "Bread",
+      "Rice",
+      "Egg",
+      "Noodle"
+    ],
+    "answer": "Bread",
+    "hint": "Sering dimakan saat sarapan dengan selai atau keju.",
+    "explanation": "Bread artinya roti.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-08-q4",
+    "skill_id": "eng-A-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Arti kata \"Egg\" dalam bahasa Indonesia adalah ...",
+    "audio_text": "Arti kata Egg dalam bahasa Indonesia adalah apa? Pilih: Telur, Ayam, Ikan, atau Daging.",
+    "options": [
+      "Telur",
+      "Ayam",
+      "Ikan",
+      "Daging"
+    ],
+    "answer": "Telur",
+    "hint": "Bentuknya lonjong dan bisa direbus atau digoreng.",
+    "explanation": "Egg artinya telur.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-08-q5",
+    "skill_id": "eng-A-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Bahasa Inggris dari buah \"Nanas\" yang kulitnya bersisik kuning adalah ...",
+    "audio_text": "Bahasa Inggris dari buah Nanas adalah apa? Pilih: Pineapple, Mango, Orange, atau Avocado.",
+    "options": [
+      "Pineapple",
+      "Mango",
+      "Orange",
+      "Avocado"
+    ],
+    "answer": "Pineapple",
+    "hint": "Di bagian atasnya terdapat mahkota daun hijau yang runcing.",
+    "explanation": "Pineapple artinya nanas.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-08-q6",
+    "skill_id": "eng-A-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Minuman rasa cokelat atau buah yang diblender disebut ...",
+    "audio_text": "Kata bahasa Inggris untuk jus adalah apa? Pilih: Juice, Tea, Coffee, atau Water.",
+    "options": [
+      "Juice",
+      "Tea",
+      "Coffee",
+      "Water"
+    ],
+    "answer": "Juice",
+    "hint": "Contohnya orange juice atau mango juice.",
+    "explanation": "Juice artinya jus atau sari buah.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-08-q7",
+    "skill_id": "eng-A-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Arti kata \"Chicken\" pada menu makanan adalah ...",
+    "audio_text": "Arti kata Chicken pada menu makanan adalah apa? Pilih: Ayam, Ikan, Keju, atau Kue.",
+    "options": [
+      "Ayam",
+      "Ikan",
+      "Keju",
+      "Kue"
+    ],
+    "answer": "Ayam",
+    "hint": "Fried chicken artinya ayam goreng.",
+    "explanation": "Chicken artinya ayam.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-08-q8",
+    "skill_id": "eng-A-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Kata bahasa Inggris untuk \"Kue\" ulang tahun adalah ...",
+    "audio_text": "Kata bahasa Inggris untuk Kue adalah apa? Pilih: Cake, Cheese, Soup, atau Chocolate.",
+    "options": [
+      "Cake",
+      "Cheese",
+      "Soup",
+      "Chocolate"
+    ],
+    "answer": "Cake",
+    "hint": "Biasanya manis dan dihias krim cokelat atau stroberi.",
+    "explanation": "Cake artinya kue.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-08-q9",
+    "skill_id": "eng-A-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Jika kamu menyukai buah stroberi, kalimat bahasa Inggris yang tepat adalah ...",
+    "audio_text": "Jika kamu menyukai buah stroberi, kalimat bahasa Inggris yang tepat adalah apa? Pilih: I like strawberry, I eat water, I am strawberry, atau She likes bread.",
+    "options": [
+      "I like strawberry",
+      "I eat water",
+      "I am strawberry",
+      "She likes bread"
+    ],
+    "answer": "I like strawberry",
+    "hint": "Gunakan kata I like untuk menyatakan saya suka.",
+    "explanation": "I like strawberry artinya Saya suka stroberi.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-08-q10",
+    "skill_id": "eng-A-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Arti kalimat \"Rina likes fried rice\" dalam bahasa Indonesia adalah ...",
+    "audio_text": "Arti kalimat Rina likes fried rice dalam bahasa Indonesia adalah apa? Pilih: Rina suka nasi goreng, Rina suka roti bakar, Rina makan mi goreng, atau Rina minum susu cokelat.",
+    "options": [
+      "Rina suka nasi goreng",
+      "Rina suka roti bakar",
+      "Rina makan mi goreng",
+      "Rina minum susu cokelat"
+    ],
+    "answer": "Rina suka nasi goreng",
+    "hint": "Fried berarti goreng dan rice berarti nasi.",
+    "explanation": "Rina likes fried rice artinya Rina suka nasi goreng.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-08-q11",
+    "skill_id": "eng-A-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Nadia tidak menyukai rasa durian. Dalam bahasa Inggris, ia berkata ...",
+    "audio_text": "Nadia tidak menyukai rasa durian. Dalam bahasa Inggris ia berkata apa? Pilih: I do not like durian, I like durian, I drink durian, atau Durian is my name.",
+    "options": [
+      "I do not like durian",
+      "I like durian",
+      "I drink durian",
+      "Durian is my name"
+    ],
+    "answer": "I do not like durian",
+    "hint": "Do not like artinya tidak suka.",
+    "explanation": "I do not like durian artinya Saya tidak suka durian.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-08-q12",
+    "skill_id": "eng-A-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Makanan kesukaan Edo adalah mi dan keju. Arti kata \"Noodle\" adalah ...",
+    "audio_text": "Arti kata Noodle dalam bahasa Indonesia adalah apa? Pilih: Mi, Nasi, Sup, atau Keju.",
+    "options": [
+      "Mi",
+      "Nasi",
+      "Sup",
+      "Keju"
+    ],
+    "answer": "Mi",
+    "hint": "Bentuknya panjang seperti tali dan biasa dimasak kuah atau goreng.",
+    "explanation": "Noodle artinya mi.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-08-q13",
+    "skill_id": "eng-A-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan nama buah dalam bahasa Inggris dengan artinya!",
+    "audio_text": "Pasangkan nama buah dengan artinya: Orange, Papaya, Watermelon, dan Avocado.",
+    "options": [
+      "Orange=Jeruk",
+      "Papaya=Pepaya",
+      "Watermelon=Semangka",
+      "Avocado=Alpukat"
+    ],
+    "answer": "Orange=Jeruk|Papaya=Pepaya|Watermelon=Semangka|Avocado=Alpukat",
+    "hint": "Ingat warna dan bentuk masing-masing buah.",
+    "explanation": "Orange = Jeruk, Papaya = Pepaya, Watermelon = Semangka, dan Avocado = Alpukat.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-08-q14",
+    "skill_id": "eng-A-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan nama makanan berikut dengan arti bahasa Indonesianya!",
+    "audio_text": "Pasangkan makanan dengan artinya: Bread, Cheese, Fish, dan Chocolate.",
+    "options": [
+      "Bread=Roti",
+      "Cheese=Keju",
+      "Fish=Ikan",
+      "Chocolate=Cokelat"
+    ],
+    "answer": "Bread=Roti|Cheese=Keju|Fish=Ikan|Chocolate=Cokelat",
+    "hint": "Cocokkan makanan yang biasa ada di meja makan.",
+    "explanation": "Bread = Roti, Cheese = Keju, Fish = Ikan, dan Chocolate = Cokelat.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-08-q15",
+    "skill_id": "eng-A-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "order",
+    "prompt": "Susun kata berikut menjadi kalimat \"Saya suka mangga\" dalam bahasa Inggris!",
+    "audio_text": "Susun kata berikut menjadi kalimat Saya suka mangga: mango, I, like.",
+    "options": [
+      "mango",
+      "I",
+      "like"
+    ],
+    "answer": "I,like,mango",
+    "hint": "Mulai dengan kata I lalu like.",
+    "explanation": "Urutan kalimat yang benar adalah I like mango.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-08-q16",
+    "skill_id": "eng-A-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "order",
+    "prompt": "Susun kata berikut menjadi kalimat tanya tentang kesukaan buah!",
+    "audio_text": "Susun kata berikut menjadi kalimat tanya: you, like, Do, orange?.",
+    "options": [
+      "you",
+      "like",
+      "Do",
+      "orange?"
+    ],
+    "answer": "Do,you,like,orange?",
+    "hint": "Kalimat tanya diawali kata Do.",
+    "explanation": "Kalimat tanya yang benar adalah Do you like orange? (Apakah kamu suka jeruk?).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-08-q17",
+    "skill_id": "eng-A-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Ibu bertanya: \"Do you like milk?\" Jika kamu menyukainya, jawaban yang tepat adalah ...",
+    "audio_text": "Ibu bertanya Do you like milk? Jika kamu menyukainya, jawaban yang tepat adalah apa? Pilih: Yes I do, No I do not, I am milk, atau Thank you milk.",
+    "options": [
+      "Yes I do",
+      "No I do not",
+      "I am milk",
+      "Thank you milk"
+    ],
+    "answer": "Yes I do",
+    "hint": "Pertanyaan Do you dijawab dengan Yes I do jika ya.",
+    "explanation": "Untuk menjawab pertanyaan Do you like ...? saat setuju, gunakan Yes I do.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-A-08-q18",
+    "skill_id": "eng-A-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Kalimat yang benar untuk menyatakan \"Dia (perempuan) suka pisang dan apel\" adalah ...",
+    "audio_text": "Kalimat yang benar untuk menyatakan Dia perempuan suka pisang dan apel adalah apa? Pilih: She likes banana and apple, She like water and bag, He likes banana and book, atau I likes banana and apple.",
+    "options": [
+      "She likes banana and apple",
+      "She like water and bag",
+      "He likes banana and book",
+      "I likes banana and apple"
+    ],
+    "answer": "She likes banana and apple",
+    "hint": "Untuk kata She, kata kerja like mendapat akhiran s menjadi likes.",
+    "explanation": "She digunakan untuk perempuan, diikuti likes menjadi She likes banana and apple.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-A-08-q19",
+    "skill_id": "eng-A-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan kalimat bahasa Inggris berikut dengan artinya dalam bahasa Indonesia!",
+    "audio_text": "Pasangkan kalimat berikut dengan artinya: I like fried rice, I do not like coffee, dan She drinks orange juice.",
+    "options": [
+      "I like fried rice=Saya suka nasi goreng",
+      "I do not like coffee=Saya tidak suka kopi",
+      "She drinks orange juice=Dia minum jus jeruk"
+    ],
+    "answer": "I like fried rice=Saya suka nasi goreng|I do not like coffee=Saya tidak suka kopi|She drinks orange juice=Dia minum jus jeruk",
+    "hint": "Perhatikan kata like, do not like, dan drinks.",
+    "explanation": "Like = suka, do not like = tidak suka, dan drinks = minum.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-A-08-q20",
+    "skill_id": "eng-A-08-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "order",
+    "prompt": "Susun kata berikut menjadi kalimat \"Saya tidak suka kopi\" dalam bahasa Inggris!",
+    "audio_text": "Susun kata berikut menjadi kalimat Saya tidak suka kopi: do not, I, coffee, like.",
+    "options": [
+      "do not",
+      "I",
+      "like",
+      "coffee"
+    ],
+    "answer": "I,do not,like,coffee",
+    "hint": "Mulai dari I, lalu do not, lalu like.",
+    "explanation": "Urutan kalimat yang benar adalah I do not like coffee.",
+    "difficulty": 3
+  }
+]

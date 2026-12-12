@@ -1,0 +1,27 @@
+{
+  "id": "sen-B-karya-03",
+  "cp_ref": "046/H/KR/2025:sen-B-menciptakan",
+  "title": "Pola Motif Parang dan Garis Diagonal",
+  "prompt": "Buat pola motif batik Parang yang tersusun rapi mengikuti garis diagonal pada kotak kisi! Padukan garis miring, lengkung ombak, dan titik hias dengan warna cokelat soga dan krem.",
+  "audio_text": "Ayo menggambar pola motif batik Parang! Gunakan garis miring yang berulang di atas kotak bantu, lalu tambahkan lengkungan rapi dan warna cokelat hangat.",
+  "steps": [
+    "Amati garis kisi pada kanvas sebagai pemandu arah miring dari pojok ke pojok.",
+    "Tarik beberapa garis diagonal sejajar dengan jarak yang sama dan rapi.",
+    "Gambar bentuk lengkungan berulang menyerupai ombak atau huruf S di antara garis diagonal.",
+    "Tambahkan titik-titik kecil atau belah ketupat mungil sebagai isian sela motif.",
+    "Warnai motif Parang dengan perpaduan cokelat tua, cokelat muda, dan kuning keemasan."
+  ],
+  "guide_type": "grid",
+  "reflection_prompts": [
+    "Bagaimana caramu menjaga jarak antar garis diagonal agar tetap rapi?",
+    "Bagian motif Parang mana yang paling seru untuk diulang-ulang?",
+    "Perpaduan warna apa yang membuat motif batikmu tampak hidup?"
+  ],
+  "reflection_tags": [
+    "Garis miring rapi",
+    "Pola berulang seimbang",
+    "Warna batik hangat",
+    "Detail titik menarik",
+    "Siap berkarya lagi"
+  ]
+}

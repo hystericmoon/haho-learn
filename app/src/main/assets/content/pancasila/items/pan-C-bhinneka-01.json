@@ -1,0 +1,327 @@
+[
+  {
+    "id": "pan-C-bhinneka-01-q1",
+    "skill_id": "pan-C-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "mcq",
+    "prompt": "Semboyan bangsa Indonesia yang berarti \"Berbeda-beda tetapi tetap satu\" adalah ...",
+    "audio_text": "Apa semboyan bangsa Indonesia yang berarti berbeda-beda tetapi tetap satu?",
+    "options": [
+      "Bhinneka Tunggal Ika",
+      "Tut Wuri Handayani",
+      "Bersatu Kita Teguh",
+      "Gemah Ripah Loh Jinawi"
+    ],
+    "answer": "Bhinneka Tunggal Ika",
+    "hint": "Semboyan ini tertulis pada pita yang dicengkeram burung Garuda Pancasila.",
+    "explanation": "Bhinneka Tunggal Ika diambil dari kitab Sutasoma karya Mpu Tantular yang berarti berbeda-beda tetapi tetap satu jua.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-bhinneka-01-q2",
+    "skill_id": "pan-C-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "mcq",
+    "prompt": "Kain tradisional Indonesia yang proses pembuatannya memakai malam dan canting serta diakui UNESCO adalah ...",
+    "audio_text": "Apa nama kain tradisional Indonesia yang dibuat memakai malam dan canting serta diakui oleh UNESCO?",
+    "options": ["Batik", "Ulama", "Sari", "Kimono"],
+    "answer": "Batik",
+    "hint": "Hari perayaan nasionalnya diperingati setiap 2 Oktober.",
+    "explanation": "Batik adalah warisan budaya Indonesia yang telah diakui UNESCO sebagai warisan budaya takbenda dunia.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-bhinneka-01-q3",
+    "skill_id": "pan-C-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "mcq",
+    "prompt": "Alat musik tradisional dari Jawa Barat yang terbuat dari bambu dan dimainkan dengan cara digoyangkan adalah ...",
+    "audio_text": "Apa nama alat musik tradisional dari Jawa Barat yang terbuat dari bambu dan dimainkan dengan cara digoyangkan?",
+    "options": ["Angklung", "Sasando", "Gamelan", "Tifa"],
+    "answer": "Angklung",
+    "hint": "Setiap tabung bambunya menghasilkan satu nada tertentu saat digetarkan.",
+    "explanation": "Angklung adalah alat musik bambu khas Jawa Barat yang dimainkan secara berkelompok untuk menghasilkan harmoni nada.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-bhinneka-01-q4",
+    "skill_id": "pan-C-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "mcq",
+    "prompt": "Tari Saman yang kompak dimainkan sambil duduk dan menepuk dada serta tangan berasal dari provinsi ...",
+    "audio_text": "Tari Saman yang dimainkan dengan gerakan kompak berasal dari provinsi mana?",
+    "options": ["Aceh", "Bali", "Sulawesi Selatan", "Kalimantan Timur"],
+    "answer": "Aceh",
+    "hint": "Provinsi ini berada di ujung paling barat Pulau Sumatera.",
+    "explanation": "Tari Saman berasal dari suku Gayo di Provinsi Aceh dan dikenal dengan gerakan tangan yang sangat cepat dan kompak.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-bhinneka-01-q5",
+    "skill_id": "pan-C-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "mcq",
+    "prompt": "Contoh sikap pelajar dalam menjaga kelestarian bahasa daerah adalah ...",
+    "audio_text": "Manakah contoh sikap pelajar dalam menjaga kelestarian bahasa daerah?",
+    "options": [
+      "Belajar menggunakan bahasa daerah dengan sopan di keluarga dan tetap memakai bahasa Indonesia saat belajar bersama",
+      "Mengejek logat bicara teman yang berbeda daerah",
+      "Melarang teman menggunakan bahasa daerah di rumah mereka",
+      "Melupakan bahasa daerah karena dianggap kuno"
+    ],
+    "answer": "Belajar menggunakan bahasa daerah dengan sopan di keluarga dan tetap memakai bahasa Indonesia saat belajar bersama",
+    "hint": "Bahasa daerah adalah kekayaan budaya, sedangkan bahasa Indonesia adalah bahasa persatuan.",
+    "explanation": "Kita melestarikan bahasa daerah di lingkungan keluarga atau acara budaya tanpa melupakan bahasa Indonesia sebagai pemersatu.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-bhinneka-01-q6",
+    "skill_id": "pan-C-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "mcq",
+    "prompt": "Rumah adat Honai yang berbentuk bulat dan beratap jerami hangat berasal dari wilayah ...",
+    "audio_text": "Rumah adat Honai yang berbentuk bulat dan beratap jerami berasal dari wilayah mana?",
+    "options": ["Papua", "Sumatera Utara", "Jawa Timur", "Bangka Belitung"],
+    "answer": "Papua",
+    "hint": "Bentuknya dibuat hangat untuk menghadapi suhu dingin pegunungan di timur Indonesia.",
+    "explanation": "Honai adalah rumah adat masyarakat pegunungan di Papua yang dirancang menjaga kehangatan di dalam rumah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-bhinneka-01-q7",
+    "skill_id": "pan-C-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "match",
+    "prompt": "Pasangkan tarian daerah dengan provinsi asalnya!",
+    "audio_text": "Pasangkan tarian daerah berikut dengan provinsi asalnya.",
+    "options": [
+      "Tari Kecak=Bali",
+      "Tari Piring=Sumatera Barat",
+      "Tari Saman=Aceh",
+      "Tari Jaipong=Jawa Barat"
+    ],
+    "answer": "Tari Kecak=Bali|Tari Piring=Sumatera Barat|Tari Saman=Aceh|Tari Jaipong=Jawa Barat",
+    "hint": "Ingat ciri khas masing-masing tarian dan daerah asalnya.",
+    "explanation": "Tari Kecak dari Bali, Tari Piring dari Sumatera Barat, Tari Saman dari Aceh, dan Tari Jaipong dari Jawa Barat.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-bhinneka-01-q8",
+    "skill_id": "pan-C-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "order",
+    "prompt": "Urutkan langkah menyiapkan pentas budaya daerah di kelas!",
+    "audio_text": "Urutkan langkah menyiapkan pentas budaya daerah di kelas.",
+    "options": [
+      "Menampilkan tarian dengan percaya diri di depan kelas",
+      "Berlatih gerakan tari bersama kelompok",
+      "Memilih tarian daerah yang akan dipelajari bersama"
+    ],
+    "answer": "Memilih tarian daerah yang akan dipelajari bersama,Berlatih gerakan tari bersama kelompok,Menampilkan tarian dengan percaya diri di depan kelas",
+    "hint": "Dimulai dari memilih tarian, berlatih, lalu tampil.",
+    "explanation": "Persiapan pentas budaya berjalan tertib dari memilih karya, berlatih bersama, hingga tampil penuh percaya diri.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-bhinneka-01-q9",
+    "skill_id": "pan-C-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "mcq",
+    "prompt": "Alat musik petik berbentuk unik dengan daun lontar sebagai resonator dari Nusa Tenggara Timur bernama ...",
+    "audio_text": "Apa nama alat musik petik dengan daun lontar dari Nusa Tenggara Timur?",
+    "options": ["Sasando", "Kolintang", "Gendang", "Seruling"],
+    "answer": "Sasando",
+    "hint": "Alat musik ini berasal dari Pulau Rote di NTT.",
+    "explanation": "Sasando adalah alat musik petik tradisional Pulau Rote, Nusa Tenggara Timur, yang menggunakan daun lontar.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-bhinneka-01-q10",
+    "skill_id": "pan-C-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "mcq",
+    "prompt": "Mengapa kita perlu bangga memakai produk kerajinan tradisional daerah Indonesia?",
+    "audio_text": "Mengapa kita perlu bangga memakai produk kerajinan tradisional daerah Indonesia?",
+    "options": [
+      "Karena turut melestarikan budaya bangsa dan membantu pengrajin lokal",
+      "Karena produk luar negeri tidak boleh masuk sekolah",
+      "Karena semua kerajinan daerah harganya gratis",
+      "Karena hanya ada satu jenis kerajinan di Indonesia"
+    ],
+    "answer": "Karena turut melestarikan budaya bangsa dan membantu pengrajin lokal",
+    "hint": "Membeli dan memakai karya lokal membuat pengrajin tetap semangat berkarya.",
+    "explanation": "Menggunakan kerajinan tradisional membantu pelestarian warisan budaya sekaligus mendukung ekonomi pengrajin Indonesia.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-bhinneka-01-q11",
+    "skill_id": "pan-C-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "mcq",
+    "prompt": "Ketika sekolah mengadakan Festival Makanan Nusantara, sikap terbaik terhadap makanan khas daerah teman yang baru kamu lihat adalah ...",
+    "audio_text": "Ketika sekolah mengadakan Festival Makanan Nusantara, bagaimana sikap terbaikmu terhadap makanan khas daerah teman?",
+    "options": [
+      "Menghargai, bertanya tentang bahannya, dan mencicipinya dengan sopan jika sesuai",
+      "Menertawakan warna atau bentuk makanan tersebut",
+      "Mengatakan makanan daerah sendiri paling enak sedunia",
+      "Menghindari stan makanan daerah lain"
+    ],
+    "answer": "Menghargai, bertanya tentang bahannya, dan mencicipinya dengan sopan jika sesuai",
+    "hint": "Rasa ingin tahu yang santun membuat kita makin mengenal kekayaan kuliner Nusantara.",
+    "explanation": "Menghargai kuliner daerah lain menumbuhkan rasa saling menghormati dalam keberagaman.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-bhinneka-01-q12",
+    "skill_id": "pan-C-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "mcq",
+    "prompt": "Lagu daerah \"Ampar-Ampar Pisang\" yang riang dan sering mengiringi permainan anak berasal dari ...",
+    "audio_text": "Lagu daerah Ampar-Ampar Pisang berasal dari provinsi mana?",
+    "options": ["Kalimantan Selatan", "Papua Barat", "Banten", "Gorontalo"],
+    "answer": "Kalimantan Selatan",
+    "hint": "Provinsi ini terkenal dengan pasar terapung di sungai.",
+    "explanation": "Ampar-Ampar Pisang merupakan lagu rakyat yang populer dari Provinsi Kalimantan Selatan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-bhinneka-01-q13",
+    "skill_id": "pan-C-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "mcq",
+    "prompt": "Apa yang bisa terjadi jika generasi muda enggan mengenal dan menjaga budaya daerahnya sendiri?",
+    "audio_text": "Apa akibatnya jika generasi muda enggan mengenal dan menjaga budaya daerahnya sendiri?",
+    "options": [
+      "Warisan budaya daerah berisiko punah atau hilang ditelan zaman",
+      "Budaya daerah akan otomatis berkembang tanpa latihan",
+      "Semua bahasa daerah berubah menjadi bahasa yang sama",
+      "Lagu tradisional semakin banyak dinyanyikan anak muda"
+    ],
+    "answer": "Warisan budaya daerah berisiko punah atau hilang ditelan zaman",
+    "hint": "Budaya hanya tetap hidup jika ada penerus yang mempelajarinya.",
+    "explanation": "Tanpa penerus yang mempelajari dan mempraktikkannya, kesenian dan bahasa daerah berisiko punah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-bhinneka-01-q14",
+    "skill_id": "pan-C-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "mcq",
+    "prompt": "Permainan tradisional seperti congklak, egrang, dan gobak sodor layak dilestarikan karena melatih ...",
+    "audio_text": "Mengapa permainan tradisional seperti congklak, egrang, dan gobak sodor layak dilestarikan?",
+    "options": [
+      "Kerja sama, ketangkasan, dan keakraban bersama teman",
+      "Kebiasaan bermain sendiri sepanjang hari",
+      "Ketergantungan pada layar perangkat elektronik",
+      "Persaingan yang membuat teman saling bermusuhan"
+    ],
+    "answer": "Kerja sama, ketangkasan, dan keakraban bersama teman",
+    "hint": "Permainan tradisional dimainkan bersama secara langsung di halaman.",
+    "explanation": "Permainan tradisional melatih gerak tubuh, strategi, sportivitas, dan kebersamaan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-bhinneka-01-q15",
+    "skill_id": "pan-C-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "match",
+    "prompt": "Pasangkan rumah adat Indonesia dengan daerah asalnya!",
+    "audio_text": "Pasangkan rumah adat Indonesia dengan daerah asalnya.",
+    "options": [
+      "Rumah Tongkonan=Sulawesi Selatan",
+      "Rumah Joglo=Jawa Tengah dan Jawa Timur",
+      "Rumah Bolon=Sumatera Utara"
+    ],
+    "answer": "Rumah Tongkonan=Sulawesi Selatan|Rumah Joglo=Jawa Tengah dan Jawa Timur|Rumah Bolon=Sumatera Utara",
+    "hint": "Tongkonan khas suku Toraja, Bolon khas suku Batak, dan Joglo khas masyarakat Jawa.",
+    "explanation": "Tongkonan berasal dari Sulawesi Selatan, Joglo dari Jawa, dan Rumah Bolon dari Sumatera Utara.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-bhinneka-01-q16",
+    "skill_id": "pan-C-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "order",
+    "prompt": "Urutkan kegiatan mengenal budaya daerah teman melalui proyek kelas!",
+    "audio_text": "Urutkan kegiatan mengenal budaya daerah teman melalui proyek kelas.",
+    "options": [
+      "Menyajikan cerita atau gambar budaya tersebut di depan kelas",
+      "Mencari informasi atau bertanya kepada teman dan orang tua",
+      "Menentukan budaya daerah yang ingin dipelajari"
+    ],
+    "answer": "Menentukan budaya daerah yang ingin dipelajari,Mencari informasi atau bertanya kepada teman dan orang tua,Menyajikan cerita atau gambar budaya tersebut di depan kelas",
+    "hint": "Pilih topik lebih dulu, kumpulkan bahan cerita, baru sajikan hasilnya.",
+    "explanation": "Proyek budaya dimulai dari memilih topik, menggali informasi, lalu mempresentasikannya dengan bangga.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-bhinneka-01-q17",
+    "skill_id": "pan-C-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "mcq",
+    "prompt": "Di sekolahmu ada siswa baru pindahan dari luar pulau yang memiliki logat dan makanan kesukaan berbeda. Cara terbaik menerapkan Bhinneka Tunggal Ika adalah ...",
+    "audio_text": "Di sekolahmu ada siswa baru pindahan dari luar pulau dengan logat berbeda. Bagaimana cara terbaik menerapkan Bhinneka Tunggal Ika?",
+    "options": [
+      "Menyambutnya dengan ramah, mengajaknya bermain, dan saling mengenal budaya",
+      "Menunggu sampai dia bisa berbahasa daerah setempat dulu",
+      "Hanya berbicara kepadanya saat diminta guru",
+      "Meniru logatnya untuk bahan tertawaan kelas"
+    ],
+    "answer": "Menyambutnya dengan ramah, mengajaknya bermain, dan saling mengenal budaya",
+    "hint": "Keberagaman menjadi indah saat kita membuka diri dan berteman tulus.",
+    "explanation": "Menyambut teman baru dengan ramah mencerminkan sikap menghargai perbedaan dalam persatuan.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-C-bhinneka-01-q18",
+    "skill_id": "pan-C-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "mcq",
+    "prompt": "Bagaimana cara melestarikan budaya daerah agar tetap menarik bagi anak-anak masa kini tanpa menghilangkan ciri aslinya?",
+    "audio_text": "Bagaimana cara melestarikan budaya daerah agar tetap menarik bagi anak-anak masa kini tanpa menghilangkan ciri aslinya?",
+    "options": [
+      "Mengemas pertunjukan dan cerita budaya secara kreatif dalam kegiatan sekolah atau media belajar",
+      "Mengganti seluruh lagu daerah dengan lagu asing",
+      "Menyimpan benda budaya di gudang tertutup agar tidak disentuh siapa pun",
+      "Melarang anak-anak mempelajari alat musik modern"
+    ],
+    "answer": "Mengemas pertunjukan dan cerita budaya secara kreatif dalam kegiatan sekolah atau media belajar",
+    "hint": "Budaya perlu dikenalkan dengan cara yang dekat dengan dunia anak.",
+    "explanation": "Inovasi yang tetap menghormati nilai asli membuat budaya daerah dicintai generasi muda.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-C-bhinneka-01-q19",
+    "skill_id": "pan-C-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "match",
+    "prompt": "Pasangkan tindakan pelestarian budaya dengan bentuk nyatanya di sekolah!",
+    "audio_text": "Pasangkan tindakan pelestarian budaya dengan bentuk nyatanya di sekolah.",
+    "options": [
+      "Menjaga bahasa daerah=Membuat kamus mini kata sapaan Nusantara",
+      "Merawat seni musik tradisional=Mengikuti ekstrakurikuler angklung atau gamelan",
+      "Menghargai busana adat=Memakai batik atau pakaian daerah saat peringatan hari nasional"
+    ],
+    "answer": "Menjaga bahasa daerah=Membuat kamus mini kata sapaan Nusantara|Merawat seni musik tradisional=Mengikuti ekstrakurikuler angklung atau gamelan|Menghargai busana adat=Memakai batik atau pakaian daerah saat peringatan hari nasional",
+    "hint": "Cocokkan bidang budaya (bahasa, musik, busana) dengan kegiatannya.",
+    "explanation": "Pelestarian budaya dapat dilakukan lewat kegiatan sederhana yang menyenangkan di sekolah.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-C-bhinneka-01-q20",
+    "skill_id": "pan-C-bhinneka-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-bhinneka",
+    "type": "order",
+    "prompt": "Urutkan sikap menjaga keberagaman budaya mulai dari kesadaran diri hingga aksi bersama!",
+    "audio_text": "Urutkan sikap menjaga keberagaman budaya mulai dari kesadaran diri hingga aksi bersama.",
+    "options": [
+      "Mengajak teman merawat dan mempromosikan karya budaya bersama",
+      "Mengenal keunikan budaya daerah sendiri dan daerah lain",
+      "Menghormati perbedaan adat dan kebiasaan teman"
+    ],
+    "answer": "Mengenal keunikan budaya daerah sendiri dan daerah lain,Menghormati perbedaan adat dan kebiasaan teman,Mengajak teman merawat dan mempromosikan karya budaya bersama",
+    "hint": "Mulai dari mengenal, lalu menghormati, lalu bergerak bersama melestarikan.",
+    "explanation": "Tahap pelestarian budaya dimulai dari mengenal, menghormati perbedaan, lalu bekerja sama melestarikannya.",
+    "difficulty": 3
+  }
+]

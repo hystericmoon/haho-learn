@@ -1,0 +1,132 @@
+{
+  "id": "pan-C-uud-02",
+  "cp_ref": "046/H/KR/2025:pan-C-uud",
+  "title": "Musyawarah Menyusun Aturan Perpustakaan Kelas",
+  "closing_message": "Musyawarah yang adil membuat setiap siswa merasa didengar dan bersemangat menjaga aturan perpustakaan kelas bersama!",
+  "steps": [
+    {
+      "id": "pan-C-uud-02-s1",
+      "scene": "classroom",
+      "characters": ["Bima", "Siti", "Made"],
+      "story": "Kelas 5 baru saja menerima rak buku baru untuk sudut baca kelas. Beberapa teman langsung berebut meminjam buku cerita bergambar, sementara ada juga siswa yang belum kebagian dan mulai bersuara keras.",
+      "audio_text": "Kelas lima menerima rak buku baru untuk sudut baca. Beberapa teman berebut buku cerita bergambar. Bagaimana sebaiknya cara memulai pembahasan aturan sudut baca ini?",
+      "question": "Langkah awal apa yang paling baik kamu usulkan kepada teman-teman sekelas?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Mengajak seluruh kelas duduk melingkar untuk bermusyawarah menyusun aturan bersama",
+          "outcome": "Semua siswa berhenti berebut dan bersedia mendengarkan usul aturan yang adil bagi kelas!",
+          "value_note": "Musyawarah memberi kesempatan yang setara bagi semua anggota untuk menyampaikan pendapat.",
+          "sila": "Sila ke-4: Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan"
+        },
+        {
+          "id": "b",
+          "label": "Mengajak teman menenangkan diri dulu dan mendata jumlah buku yang tersedia",
+          "outcome": "Kelas menjadi tenang dan semua tahu jumlah buku sehingga pembagian pinjaman lebih mudah diatur.",
+          "value_note": "Data dan ketenangan membantu musyawarah berjalan tertib dan terarah.",
+          "sila": "Sila ke-4: Hikmat Kebijaksanaan dalam Bermusyawarah"
+        },
+        {
+          "id": "c",
+          "label": "Membiarkan yang datang paling cepat mengambil buku sesukanya tanpa aturan",
+          "outcome": "Hanya sebagian kecil siswa yang bisa membaca buku bagus, sedangkan teman lain kecewa.",
+          "value_note": "Tanpa kesepakatan bersama, hak teman lain untuk menikmati buku menjadi terabaikan.",
+          "sila": "Refleksi Sila ke-5: Keadilan Akses Bersama"
+        }
+      ]
+    },
+    {
+      "id": "pan-C-uud-02-s2",
+      "scene": "library",
+      "characters": ["Siti", "Tari", "Rizal"],
+      "story": "Saat musyawarah membahas lama waktu meminjam buku, Rizal ingin meminjam buku selama dua minggu, sedangkan Tari mengusulkan cukup tiga hari agar teman lain tidak menunggu terlalu lama.",
+      "audio_text": "Saat musyawarah, Rizal ingin meminjam buku dua minggu, sedangkan Tari mengusulkan tiga hari agar teman lain tidak menunggu lama. Bagaimana cara menyikapi perbedaan pendapat ini?",
+      "question": "Sikap mana yang paling bijaksana untuk menjembatani dua usul tersebut?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Mencari titik tengah yang disepakati bersama, misalnya batas pinjam lima hari dengan izin perpanjangan jika tidak ada antrean",
+          "outcome": "Rizal dan Tari sama-sama tersenyum puas karena usul keduanya dipertimbangkan secara adil!",
+          "value_note": "Mufakat berarti mencari jalan tengah terbaik bagi kepentingan bersama, bukan menang sendiri.",
+          "sila": "Sila ke-4: Musyawarah untuk Mufakat"
+        },
+        {
+          "id": "b",
+          "label": "Mendengarkan alasan Rizal dan Tari sampai selesai sebelum kelas mengambil keputusan",
+          "outcome": "Semua siswa memahami bahwa buku tebal memang butuh waktu lebih lama, sedangkan komik cepat selesai dibaca.",
+          "value_note": "Menghargai pendapat orang lain adalah kunci utama keberhasilan musyawarah.",
+          "sila": "Sila ke-2 & ke-4: Menghargai Sesama dalam Musyawarah"
+        },
+        {
+          "id": "c",
+          "label": "Meminta teman dekatmu saja yang menentukan aturan tanpa mendengar Rizal dan Tari",
+          "outcome": "Keputusan terasa berat sebelah dan teman lain enggan mematuhi aturan tersebut.",
+          "value_note": "Keputusan sepihak merusak rasa kebersamaan dan semangat keadilan di kelas.",
+          "sila": "Refleksi Sila ke-4: Menghindari Sikap Memaksakan Kehendak"
+        }
+      ]
+    },
+    {
+      "id": "pan-C-uud-02-s3",
+      "scene": "library",
+      "characters": ["Made", "Bima", "Tari"],
+      "story": "Aturan peminjaman sudah disepakati, tetapi Made bertanya bagaimana jika ada siswa yang tidak sengaja menumpahkan air ke buku atau terlambat mengembalikan buku.",
+      "audio_text": "Made bertanya bagaimana jika ada siswa yang tidak sengaja menumpahkan air ke buku atau terlambat mengembalikan. Aturan tanggung jawab seperti apa yang sebaiknya disepakati?",
+      "question": "Konsekuensi atau aturan tanggung jawab mana yang paling mendidik dan adil?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Menyepakati aturan menjaga buku tetap bersih, dan jika rusak harus melapor jujur lalu memperbaiki atau menggantinya sesuai kemampuan",
+          "outcome": "Siswa belajar jujur dan berhati-hati merawat buku karena merasa ikut menjaga milik bersama.",
+          "value_note": "Aturan yang mendidik melatih kejujuran dan tanggung jawab tanpa membuat anak takut melapor.",
+          "sila": "Sila ke-2 & ke-5: Tanggung Jawab dan Keadilan"
+        },
+        {
+          "id": "b",
+          "label": "Membuat daftar piket harian pustakawan cilik secara bergiliran untuk merapikan rak dan mencatat peminjam",
+          "outcome": "Rak buku selalu rapi dan semua siswa belajar mempraktikkan rasa memiliki secara bergantian!",
+          "value_note": "Pembagian tugas bergiliran menumbuhkan gotong royong dan keadilan di lingkungan kelas.",
+          "sila": "Sila ke-3 & ke-5: Gotong Royong dan Keadilan"
+        },
+        {
+          "id": "c",
+          "label": "Melarang siswa meminjam buku untuk selamanya jika pernah terlambat satu hari saja",
+          "outcome": "Teman-teman takut meminjam buku sehingga rak buku kelas hanya menjadi pajangan.",
+          "value_note": "Sanksi seharusnya membina kebiasaan baik, bukan menghilangkan hak belajar siswa.",
+          "sila": "Refleksi Sila ke-2: Kemanusiaan yang Adil dan Beradab"
+        }
+      ]
+    },
+    {
+      "id": "pan-C-uud-02-s4",
+      "scene": "classroom",
+      "characters": ["Bima", "Siti", "Rizal"],
+      "story": "Setelah semua poin aturan disepakati, kelas harus menuliskan aturan tersebut dan mulai menjalankannya. Ternyata ada dua siswa yang usul awalnya tidak terpilih.",
+      "audio_text": "Semua aturan sudah disepakati bersama. Ada dua siswa yang usul awalnya tidak terpilih. Bagaimana sikap kelas selanjutnya agar kesepakatan berjalan lancar?",
+      "question": "Apa yang sebaiknya dilakukan kelas setelah musyawarah selesai?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Menulis poster aturan bersama di dinding sudut baca dan menjalankannya dengan ikhlas meski usul pribadi belum terpilih",
+          "outcome": "Poster aturan tampil indah dengan tanda tangan seluruh siswa dan sudut baca kelas menjadi ramai serta tertib!",
+          "value_note": "Hasil musyawarah wajib dilaksanakan dengan lapang dada dan tanggung jawab oleh seluruh peserta.",
+          "sila": "Sila ke-4: Melaksanakan Keputusan Musyawarah dengan Tanggung Jawab"
+        },
+        {
+          "id": "b",
+          "label": "Mengucapkan terima kasih atas semua usulan dan mengajak dua siswa tadi menghias poster aturan bersama",
+          "outcome": "Semua siswa merasa dihargai kontribusinya dan kompak menjaga kebersihan sudut baca.",
+          "value_note": "Merangkul semua teman setelah musyawarah menjaga persatuan kelas tetap erat.",
+          "sila": "Sila ke-3: Persatuan Indonesia"
+        },
+        {
+          "id": "c",
+          "label": "Membiarkan siswa yang usulnya kalah menolak mematuhi jadwal peminjaman buku",
+          "outcome": "Aturan tidak berjalan baik dan antrean peminjaman buku kembali kacau.",
+          "value_note": "Kesepakatan bersama tidak akan berhasil jika tiap orang hanya mau menaati keinginannya sendiri.",
+          "sila": "Refleksi Sila ke-4: Kepatuhan pada Kesepakatan Bersama"
+        }
+      ]
+    }
+  ]
+}

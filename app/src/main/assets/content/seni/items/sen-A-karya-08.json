@@ -1,0 +1,20 @@
+{
+  "id": "sen-A-karya-08",
+  "cp_ref": "046/H/KR/2025:sen-A-menciptakan",
+  "title": "Pemandangan Gunung, Awan, dan Sawah",
+  "prompt": "Ayo menggambar pemandangan alam yang sejuk! Buatlah gunung yang menjulang di bagian belakang, awan di langit, serta petak sawah bertingkat di bagian depan.",
+  "audio_text": "Ayo menggambar pemandangan alam yang sejuk! Buatlah gunung tinggi di latar belakang, awan lembut di langit, dan petak sawah hijau di bagian depan.",
+  "steps": [
+    "Buat garis mendatar di tengah bingkai untuk memisahkan langit dan hamparan sawah.",
+    "Gambar dua puncak gunung besar di belakang garis mendatar beserta awan putih di langit.",
+    "Tambahkan garis lengkung bertingkat di bagian depan untuk membentuk petak-petak sawah dan jalan setapak.",
+    "Warnai gunung dengan biru atau hijau tua, sawah dengan hijau muda dan kuning keemasan, lalu langit dengan biru cerah."
+  ],
+  "guide_type": "frame",
+  "reflection_prompts": [
+    "Bagian mana yang tampak paling jauh dan paling dekat di gambarmu?",
+    "Warna apa yang kamu pilih untuk petak sawah dan langitnya?",
+    "Apakah pemandangan buatanmu terasa sejuk dan rapi?"
+  ],
+  "reflection_tags": ["Gunungnya megah", "Sawahnya bertingkat", "Warna alam sejuk", "Komposisinya rapi", "Aku suka menggambar"]
+}

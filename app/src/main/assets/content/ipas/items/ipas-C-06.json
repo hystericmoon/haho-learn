@@ -1,0 +1,359 @@
+[
+  {
+    "id": "ipas-C-06-q1",
+    "skill_id": "ipas-C-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Benda di rumah berikut yang dapat ditarik kuat oleh magnet adalah ...",
+    "audio_text": "Benda di rumah berikut yang dapat ditarik kuat oleh magnet adalah apa?",
+    "options": [
+      "Paku besi dan jarum jahit",
+      "Penghapus karet dan penggaris plastik",
+      "Sendok kayu dan kertas buku",
+      "Gelas kaca dan batu kerikil"
+    ],
+    "answer": "Paku besi dan jarum jahit",
+    "hint": "Magnet menarik benda feromagnetik yang terbuat dari besi atau baja.",
+    "explanation": "Paku besi dan jarum jahit terbuat dari logam besi/baja yang termasuk benda magnetis, sedangkan karet, kayu, plastik, dan kaca tidak ditarik magnet.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-06-q2",
+    "skill_id": "ipas-C-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Jika dua kutub magnet yang senama, misalnya kutub utara dan kutub utara, didekatkan maka kedua magnet akan ...",
+    "audio_text": "Jika dua kutub magnet yang senama didekatkan, apa yang akan terjadi?",
+    "options": [
+      "Tolak-menolak",
+      "Tarik-menarik kuat",
+      "Melekat permanen",
+      "Kehilangan gaya magnet"
+    ],
+    "answer": "Tolak-menolak",
+    "hint": "Ingat sifat kutub magnet: senama menolak, berbeda menarik.",
+    "explanation": "Kutub magnet yang sama (utara-utara atau selatan-selatan) saling tolak-menolak, sedangkan kutub yang berbeda saling tarik-menarik.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-06-q3",
+    "skill_id": "ipas-C-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan alat rumah tangga berikut dengan perubahan bentuk energi listrik yang terjadi!",
+    "audio_text": "Pasangkan alat rumah tangga dengan perubahan bentuk energi listrik yang terjadi.",
+    "options": [
+      "Setrika listrik=Energi listrik menjadi energi panas",
+      "Lampu belajar=Energi listrik menjadi energi cahaya",
+      "Kipas angin=Energi listrik menjadi energi gerak"
+    ],
+    "answer": "Setrika listrik=Energi listrik menjadi energi panas|Lampu belajar=Energi listrik menjadi energi cahaya|Kipas angin=Energi listrik menjadi energi gerak",
+    "hint": "Amati hasil kerja masing-masing alat saat dinyalakan.",
+    "explanation": "Setrika menghasilkan panas untuk merapikan pakaian, lampu menghasilkan cahaya untuk menerangi ruangan, dan kipas angin menggerakkan baling-baling.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-06-q4",
+    "skill_id": "ipas-C-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Bagian magnet yang memiliki gaya tarik paling kuat berada pada bagian ...",
+    "audio_text": "Bagian magnet yang memiliki gaya tarik paling kuat berada di bagian mana?",
+    "options": [
+      "Kedua kutub magnet",
+      "Tengah batang magnet",
+      "Seluruh sisi sama rata",
+      "Bagian luar garis gaya"
+    ],
+    "answer": "Kedua kutub magnet",
+    "hint": "Lihat serbuk besi yang paling banyak menempel di ujung magnet batang.",
+    "explanation": "Gaya tarik magnet terkuat terletak pada kedua ujungnya yang disebut kutub utara dan kutub selatan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-06-q5",
+    "skill_id": "ipas-C-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Jarum kompas selalu menunjuk ke arah utara dan selatan bumi karena ...",
+    "audio_text": "Mengapa jarum kompas selalu menunjuk ke arah utara dan selatan bumi?",
+    "options": [
+      "Bumi memiliki medan magnet alami yang memengaruhi jarum magnet kompas",
+      "Jarum kompas ditarik oleh tiupan angin laut dari selatan",
+      "Semua logam di dunia selalu mengarah ke matahari terbit",
+      "Kaca kompas membiaskan cahaya dari kutub utara"
+    ],
+    "answer": "Bumi memiliki medan magnet alami yang memengaruhi jarum magnet kompas",
+    "hint": "Jarum kompas sebenarnya adalah magnet kecil yang bisa berputar bebas.",
+    "explanation": "Bumi bertindak seperti magnet raksasa sehingga jarum kompas yang bermagnet akan selalu sejajar dengan arah utara-selatan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-06-q6",
+    "skill_id": "ipas-C-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan langkah membuat magnet sederhana dengan cara menggosok paku besi!",
+    "audio_text": "Urutkan langkah membuat magnet sederhana dengan cara menggosok paku besi.",
+    "options": [
+      "Dekatkan paku besi pada klip kertas untuk mengujinya",
+      "Siapkan paku besi dan satu buah magnet batang",
+      "Gosokkan ujung magnet pada paku secara searah berulang kali"
+    ],
+    "answer": "Siapkan paku besi dan satu buah magnet batang,Gosokkan ujung magnet pada paku secara searah berulang kali,Dekatkan paku besi pada klip kertas untuk mengujinya",
+    "hint": "Mulai dari menyiapkan alat, menggosok searah, lalu menguji hasilnya.",
+    "explanation": "Menggosok besi dengan magnet harus dilakukan searah berulang kali agar magnet elementer di dalam paku menjadi teratur sebelum diuji.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-06-q7",
+    "skill_id": "ipas-C-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Arus listrik hanya dapat mengalir menyalakan lampu senter apabila sakelar berada pada posisi tertutup sehingga terbentuk ...",
+    "audio_text": "Arus listrik hanya dapat mengalir menyalakan lampu senter apabila terbentuk rangkaian apa?",
+    "options": [
+      "Rangkaian tertutup",
+      "Rangkaian terbuka",
+      "Rangkaian terputus",
+      "Rangkaian hampa"
+    ],
+    "answer": "Rangkaian tertutup",
+    "hint": "Jalur kabel dari baterai ke lampu hingga kembali ke baterai harus tersambung penuh.",
+    "explanation": "Listrik mengalir dari kutub positif ke kutub negatif hanya ketika semua komponen terhubung tanpa celah dalam rangkaian tertutup.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-06-q8",
+    "skill_id": "ipas-C-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Alat teknologi sederhana yang memanfaatkan gaya magnet di sekolah atau di rumah untuk menutup pintu lemari es secara rapat adalah ...",
+    "audio_text": "Alat di rumah yang memanfaatkan gaya magnet untuk menutup pintunya secara rapat adalah?",
+    "options": [
+      "Karet berpita magnet pada pintu kulkas",
+      "Roda katrol timba di sumur",
+      "Tuas pengungkit pada gunting kertas",
+      "Pegas pada pulpen tekan"
+    ],
+    "answer": "Karet berpita magnet pada pintu kulkas",
+    "hint": "Pintu lemari pendingin langsung menempel rapat saat didorong mendekat.",
+    "explanation": "Di dalam karet pintu kulkas terdapat strip magnet yang menempel erat ke badan kulkas berbahan logam agar udara dingin tidak keluar.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-06-q9",
+    "skill_id": "ipas-C-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Mengapa kabel listrik di rumah dilapisi bahan plastik atau karet pada bagian luarnya?",
+    "audio_text": "Mengapa kabel listrik di rumah dilapisi bahan plastik atau karet pada bagian luarnya?",
+    "options": [
+      "Plastik dan karet bersifat isolator sehingga mencegah sengatan listrik",
+      "Plastik dapat memperbesar tegangan baterai di dalam kabel",
+      "Karet membuat tembaga berubah menjadi magnet permanen",
+      "Plastik mampu menghasilkan listrik sendiri tanpa baterai"
+    ],
+    "answer": "Plastik dan karet bersifat isolator sehingga mencegah sengatan listrik",
+    "hint": "Bahan yang tidak menghantarkan listrik disebut isolator.",
+    "explanation": "Bagian dalam kabel memakai tembaga (konduktor) untuk mengalirkan listrik, sedangkan luarnya dilapisi isolator plastik agar aman disentuh.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-06-q10",
+    "skill_id": "ipas-C-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan cara pembuatan magnet dengan prinsip kerjanya!",
+    "audio_text": "Pasangkan cara pembuatan magnet dengan prinsip kerjanya.",
+    "options": [
+      "Induksi=Mendekatkan besi pada magnet kuat tanpa bersentuhan",
+      "Menggosok=Mengusapkan kutub magnet ke besi secara searah",
+      "Elektromagnetik=Melilitkan kawat berarus listrik pada paku besi"
+    ],
+    "answer": "Induksi=Mendekatkan besi pada magnet kuat tanpa bersentuhan|Menggosok=Mengusapkan kutub magnet ke besi secara searah|Elektromagnetik=Melilitkan kawat berarus listrik pada paku besi",
+    "hint": "Ingat tiga cara membuat magnet buatan: gosok, induksi, dan aliran listrik.",
+    "explanation": "Magnet buatan dapat dibuat melalui induksi (didekatkan), penggosokan searah, atau elektromagnetik menggunakan kumparan berarus listrik.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-06-q11",
+    "skill_id": "ipas-C-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Di rumah, lampu ruang tamu tetap dapat menyala meskipun lampu kamar mandi dimatikan. Hal ini menunjukkan instalasi lampu di rumah dipasang menggunakan ...",
+    "audio_text": "Mengapa lampu ruang tamu tetap menyala saat lampu kamar mandi dimatikan?",
+    "options": [
+      "Rangkaian paralel karena setiap lampu memiliki cabang arus sendiri",
+      "Rangkaian seri karena semua lampu berada pada satu kabel tunggal",
+      "Rangkaian terbuka karena arus listrik berhenti di sakelar",
+      "Rangkaian induksi karena lampu tidak memakai kabel"
+    ],
+    "answer": "Rangkaian paralel karena setiap lampu memiliki cabang arus sendiri",
+    "hint": "Jika satu cabang diputus pada rangkaian bercabang, cabang lain tetap teraliri listrik.",
+    "explanation": "Rangkaian paralel menyusun beban secara bercabang sehingga mematikan satu lampu tidak memutus arus ke lampu ruangan lainnya.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-06-q12",
+    "skill_id": "ipas-C-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Cara yang paling mudah untuk memperkuat daya tarik elektromagnet pada percobaan paku yang dililiti kawat tembaga adalah ...",
+    "audio_text": "Bagaimana cara memperkuat daya tarik elektromagnet pada percobaan paku yang dililiti kawat?",
+    "options": [
+      "Menambah jumlah lilitan kawat dan jumlah baterai",
+      "Mengganti paku besi dengan pensil kayu",
+      "Mengurangi jumlah baterai hingga habis",
+      "Membasahi kabel tembaga dengan minyak goreng"
+    ],
+    "answer": "Menambah jumlah lilitan kawat dan jumlah baterai",
+    "hint": "Semakin banyak lilitan dan semakin besar arus listrik, medan magnet semakin kuat.",
+    "explanation": "Kekuatan elektromagnet bergantung pada kerapatan jumlah lilitan kawat serta besarnya arus listrik dari baterai.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-06-q13",
+    "skill_id": "ipas-C-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan perjalanan listrik dari pembangkit hingga sampai ke stopkontak di rumah!",
+    "audio_text": "Urutkan perjalanan listrik dari pembangkit hingga sampai ke stopkontak di rumah.",
+    "options": [
+      "Jaringan kabel distribusi ke tiang permukiman",
+      "Pembangkit listrik menghasilkan arus bertegangan tinggi",
+      "Stopkontak di rumah warga dialiri listrik aman",
+      "Gardu induk dan transformator menurunkan tegangan"
+    ],
+    "answer": "Pembangkit listrik menghasilkan arus bertegangan tinggi,Gardu induk dan transformator menurunkan tegangan,Jaringan kabel distribusi ke tiang permukiman,Stopkontak di rumah warga dialiri listrik aman",
+    "hint": "Mulai dari sumber pembangkit, lalu diturunkan tegangannya sebelum masuk ke rumah.",
+    "explanation": "Listrik dari pembangkit disalurkan lewat transmisi, diturunkan tegangannya di gardu/trafo, lalu didistribusikan ke rumah-rumah.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-06-q14",
+    "skill_id": "ipas-C-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Salah satu sifat magnet yang dapat dibuktikan dengan meletakkan klip kertas di atas buku tulis dan menggerakkan magnet di bawah buku adalah ...",
+    "audio_text": "Menggerakkan klip kertas di atas buku tulis memakai magnet di bawahnya membuktikan sifat magnet apa?",
+    "options": [
+      "Gaya magnet dapat menembus benda tipis nonmagnetis",
+      "Kertas dapat berubah menjadi besi jika disentuh magnet",
+      "Magnet hanya bekerja di dalam air tawar",
+      "Gaya magnet akan hilang bila melewati kertas"
+    ],
+    "answer": "Gaya magnet dapat menembus benda tipis nonmagnetis",
+    "hint": "Buku adalah penghalang tipis antara magnet dan klip.",
+    "explanation": "Medan magnet dapat menembus penghalang tipis seperti kertas, karton, plastik, dan kaca untuk menarik benda besi di baliknya.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-06-q15",
+    "skill_id": "ipas-C-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Perlakuan berikut yang dapat menyebabkan sebuah magnet batang kehilangan sifat kemagnetannya adalah ...",
+    "audio_text": "Perlakuan apa yang dapat menyebabkan magnet batang kehilangan sifat kemagnetannya?",
+    "options": [
+      "Dibakar pada suhu tinggi atau dipukul berulang kali dengan palu",
+      "Disimpan di dalam kotak kayu yang kering",
+      "Digunakan untuk mengambil jarum jahit yang terjatuh",
+      "Didekatkan dengan paku besi yang berukuran kecil"
+    ],
+    "answer": "Dibakar pada suhu tinggi atau dipukul berulang kali dengan palu",
+    "hint": "Panas tinggi dan benturan keras mengacaukan susunan magnet elementer.",
+    "explanation": "Sifat kemagnetan melemah atau hilang jika magnet dipanaskan hingga membara, dipukul-pukul keras, atau dialiri arus bolak-balik.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-06-q16",
+    "skill_id": "ipas-C-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Tindakan keselamatan listrik yang benar saat hendak mencabut steker televisi di rumah adalah ...",
+    "audio_text": "Tindakan keselamatan listrik yang benar saat mencabut steker televisi di rumah adalah?",
+    "options": [
+      "Memastikan tangan dalam keadaan kering dan memegang bagian plastiknya",
+      "Menarik kabelnya dari jarak jauh dengan tangan basah",
+      "Menusuk lubang stopkontak dengan obeng logam terlebih dahulu",
+      "Menyiram stopkontak sebelum mencabut kabel"
+    ],
+    "answer": "Memastikan tangan dalam keadaan kering dan memegang bagian plastiknya",
+    "hint": "Air adalah penghantar listrik, sedangkan kepala steker terbuat dari isolator.",
+    "explanation": "Tangan kering dan memegang kepala steker berbahan isolator plastik mencegah risiko tersengat arus listrik atau kabel putus di dalam.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-06-q17",
+    "skill_id": "ipas-C-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan teknologi di sekitar kita dengan prinsip listrik atau magnet yang digunakannya!",
+    "audio_text": "Pasangkan teknologi di sekitar kita dengan prinsip listrik atau magnet yang digunakannya.",
+    "options": [
+      "Dinamo sepeda=Mengubah energi gerak putaran roda menjadi listrik",
+      "Bel listrik sekolah=Memanfaatkan elektromagnetik untuk memukul lonceng",
+      "Kereta maglev=Memanfaatkan gaya tolak magnet agar melayang di atas rel",
+      "Pembangkit listrik tenaga air=Turbin berputar memutar generator penghasil listrik"
+    ],
+    "answer": "Dinamo sepeda=Mengubah energi gerak putaran roda menjadi listrik|Bel listrik sekolah=Memanfaatkan elektromagnetik untuk memukul lonceng|Kereta maglev=Memanfaatkan gaya tolak magnet agar melayang di atas rel|Pembangkit listrik tenaga air=Turbin berputar memutar generator penghasil listrik",
+    "hint": "Perhatikan komponen utama gerak, magnet, dan listrik pada tiap alat.",
+    "explanation": "Teknologi modern banyak menggabungkan prinsip magnet dan listrik, seperti dinamo, generator, bel elektromagnetik, serta kereta maglev.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-C-06-q18",
+    "skill_id": "ipas-C-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Raka membuat rangkaian seri dengan dua lampu identik (L1 dan L2) dan satu baterai. Ketika bola lampu L1 dilepas dari dudukannya, yang terjadi pada lampu L2 adalah ...",
+    "audio_text": "Pada rangkaian seri dua lampu, jika lampu pertama dilepas dari dudukannya, apa yang terjadi pada lampu kedua?",
+    "options": [
+      "Ikut padam karena aliran listrik dalam rangkaian menjadi terputus",
+      "Menyala dua kali lebih terang dari sebelumnya",
+      "Tetap menyala normal seperti tidak terjadi apa-apa",
+      "Menyala redup lalu berubah warna menjadi biru"
+    ],
+    "answer": "Ikut padam karena aliran listrik dalam rangkaian menjadi terputus",
+    "hint": "Pada rangkaian seri, arus hanya melewati satu jalur tanpa cabang.",
+    "explanation": "Jika satu lampu pada rangkaian seri dilepas atau putus, jalur arus terputus menjadi rangkaian terbuka sehingga seluruh lampu ikut padam.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-C-06-q19",
+    "skill_id": "ipas-C-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan cara kerja alat pengangkat besi tua berbasis elektromagnetik di pelabuhan barang!",
+    "audio_text": "Urutkan cara kerja alat pengangkat besi tua berbasis elektromagnetik di pelabuhan barang.",
+    "options": [
+      "Arus listrik diputus agar besi jatuh ke wadah penampungan",
+      "Sakelar dinyalakan sehingga kumparan menjadi magnet kuat",
+      "Lengan derek digerakkan ke atas bak truk pengangkut",
+      "Tumpukan besi tua tertarik menempel pada pelat pengangkat"
+    ],
+    "answer": "Sakelar dinyalakan sehingga kumparan menjadi magnet kuat,Tumpukan besi tua tertarik menempel pada pelat pengangkat,Lengan derek digerakkan ke atas bak truk pengangkut,Arus listrik diputus agar besi jatuh ke wadah penampungan",
+    "hint": "Elektromagnet hanya bersifat magnet saat arus listrik mengalir.",
+    "explanation": "Keunggulan elektromagnet adalah sifat magnetnya dapat dinyalakan untuk menarik besi dan dimatikan saat besi hendak dilepaskan.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-C-06-q20",
+    "skill_id": "ipas-C-06-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Sebuah batang magnet jatuh keras di lantai dan patah menjadi dua bagian sama panjang. Bagaimana kondisi kutub pada kedua potongan magnet tersebut?",
+    "audio_text": "Jika sebuah batang magnet patah menjadi dua bagian, bagaimana kondisi kutub pada kedua potongan itu?",
+    "options": [
+      "Setiap potongan langsung memiliki kutub utara dan kutub selatan sendiri",
+      "Potongan pertama hanya punya kutub utara tanpa kutub selatan",
+      "Potongan kedua hanya punya kutub selatan tanpa kutub utara",
+      "Kedua potongan langsung berubah menjadi plastik biasa"
+    ],
+    "answer": "Setiap potongan langsung memiliki kutub utara dan kutub selatan sendiri",
+    "hint": "Magnet tidak pernah memiliki satu kutub saja walaupun dipotong kecil-kecil.",
+    "explanation": "Setiap bagian magnet yang patah tetap membentuk dua kutub berlawanan, yaitu kutub utara dan kutub selatan baru.",
+    "difficulty": 3
+  }
+]

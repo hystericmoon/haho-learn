@@ -1,0 +1,19 @@
+{
+  "id": "sen-A-karya-11",
+  "cp_ref": "046/H/KR/2025:sen-A-menciptakan",
+  "title": "Vas Bunga Keramik dan Motif Garis Simetris",
+  "prompt": "Perhatikan garis putus-putus di tengah kanvas! Gambar sebuah vas bunga keramik yang seimbang antara sisi kiri dan kanan, lalu hiasi permukaannya dengan motif garis dan lengkungan simetris.",
+  "audio_text": "Lihat garis tengah di kanvas! Ayo gambar vas bunga keramik yang sama bentuknya di sisi kiri dan kanan, lalu hiasi dengan motif garis yang simetris.",
+  "steps": [
+    "Gambar lengkungan bagian atas dan bagian tengah vas di sisi kiri garis tengah dari atas ke bawah.",
+    "Tiru lengkungan yang sama persis di sisi kanan garis tengah sehingga bentuk vas menjadi simetris.",
+    "Hiasi permukaan vas dengan motif garis mendatar, lengkung, dan segitiga kecil yang sama di kedua sisinya.",
+    "Tambahkan beberapa tangkai daun dan bunga di bagian atas vas, lalu warnai keramikmu dengan warna cokelat tanah atau biru porselen."
+  ],
+  "guide_type": "symmetry",
+  "reflection_prompts": [
+    "Apakah sisi kiri dan sisi kanan vas bungamu sudah terlihat seimbang?",
+    "Motif garis apa yang paling indah menghiasi vas keramikmu?"
+  ],
+  "reflection_tags": ["Vasnya simetris", "Motif garis rapi", "Warna keramiknya indah", "Tangan semakin terampil"]
+}

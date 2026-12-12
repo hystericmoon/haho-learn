@@ -1,0 +1,360 @@
+[
+  {
+    "id": "ipas-C-09-q1",
+    "skill_id": "ipas-C-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Dalam sistem gerak manusia, tulang disebut sebagai alat gerak pasif karena ...",
+    "audio_text": "Mengapa tulang disebut sebagai alat gerak pasif dalam sistem gerak manusia?",
+    "options": [
+      "Tulang tidak dapat bergerak sendiri tanpa tarikan dari otot",
+      "Tulang hanya terdapat pada bagian kepala manusia",
+      "Tulang selalu lunak seperti daging sepanjang hidup",
+      "Tulang dapat berpindah tempat tanpa bantuan saraf dan otot"
+    ],
+    "answer": "Tulang tidak dapat bergerak sendiri tanpa tarikan dari otot",
+    "hint": "Yang menggerakkan tulang dengan cara berkontraksi dan berelaksasi adalah otot.",
+    "explanation": "Tulang adalah alat gerak pasif yang membentuk rangka tubuh, sedangkan otot berperan sebagai alat gerak aktif yang menggerakkan tulang.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-09-q2",
+    "skill_id": "ipas-C-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Pusat kendali utama seluruh aktivitas tubuh, pikiran, ingatan, dan gerakan manusia terletak pada ...",
+    "audio_text": "Pusat kendali utama seluruh aktivitas tubuh, pikiran, dan gerakan manusia terletak pada organ apa?",
+    "options": [
+      "Otak",
+      "Lambung",
+      "Jantung",
+      "Ginjal"
+    ],
+    "answer": "Otak",
+    "hint": "Organ ini terlindungi dengan aman di dalam rongga tulang tengkorak.",
+    "explanation": "Otak merupakan pusat sistem saraf yang mengolah informasi dari pancaindra, menyimpan ingatan, dan mengatur kerja otot serta organ tubuh.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-09-q3",
+    "skill_id": "ipas-C-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan jenis sendi gerak pada tubuh manusia dengan contoh letaknya!",
+    "audio_text": "Pasangkan jenis sendi gerak pada tubuh manusia dengan contoh letaknya.",
+    "options": [
+      "Sendi peluru=Bahu dan pangkal paha yang bisa bergerak ke segala arah",
+      "Sendi engsel=Siku dan lutut yang bergerak satu arah",
+      "Sendi putar=Tulang leher yang memungkinkan kepala menengok kanan-kiri"
+    ],
+    "answer": "Sendi peluru=Bahu dan pangkal paha yang bisa bergerak ke segala arah|Sendi engsel=Siku dan lutut yang bergerak satu arah|Sendi putar=Tulang leher yang memungkinkan kepala menengok kanan-kiri",
+    "hint": "Coba gerakkan lengan di bahu, tekuk siku, dan gelengkan kepala perlahan.",
+    "explanation": "Setiap sendi memiliki bentuk berbeda sesuai arah gerakan yang dibutuhkan tubuh, seperti peluru, engsel, dan putar.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-09-q4",
+    "skill_id": "ipas-C-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Rangka kepala atau tulang tengkorak memiliki fungsi utama yang sangat penting bagi tubuh, yaitu ...",
+    "audio_text": "Apa fungsi utama tulang tengkorak bagi tubuh manusia?",
+    "options": [
+      "Melindungi otak serta organ mata dan telinga bagian dalam",
+      "Memompa darah bersih ke seluruh pembuluh arteri",
+      "Mengolah makanan sebelum masuk ke usus halus",
+      "Menyaring udara kotor sebelum mencapai paru-paru"
+    ],
+    "answer": "Melindungi otak serta organ mata dan telinga bagian dalam",
+    "hint": "Tengkorak berbentuk keras dan membulat mengelilingi bagian atas kepala.",
+    "explanation": "Tulang tengkorak melindungi organ lunak paling vital di kepala, yakni otak serta sebagian alat indra.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-09-q5",
+    "skill_id": "ipas-C-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Jenis otot yang menempel pada rangka tubuh dan bekerja sesuai kehendak atau kesadaran kita saat berjalan dan menulis adalah ...",
+    "audio_text": "Jenis otot yang menempel pada rangka dan bekerja sesuai kesadaran kita disebut apa?",
+    "options": [
+      "Otot lurik",
+      "Otot jantung",
+      "Otot polos",
+      "Tulang rawan"
+    ],
+    "answer": "Otot lurik",
+    "hint": "Disebut juga otot rangka karena melekat pada tulang dan mudah lelah bila bekerja berat.",
+    "explanation": "Otot lurik (otot rangka) bergerak atas perintah otak secara sadar untuk menggerakkan tangan, kaki, dan bagian rangka lainnya.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-09-q6",
+    "skill_id": "ipas-C-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan jalannya rangsangan gerak sadar ketika kamu melihat bola datang lalu menendangnya!",
+    "audio_text": "Urutkan jalannya rangsangan gerak sadar ketika kamu melihat bola datang lalu menendangnya.",
+    "options": [
+      "Otak mengolah informasi dan mengirim perintah gerak ke kaki",
+      "Saraf sensorik meneruskan sinyal gambar bola menuju otak",
+      "Otot kaki berkontraksi menendang bola",
+      "Mata melihat bola menggelinding ke arahmu"
+    ],
+    "answer": "Mata melihat bola menggelinding ke arahmu,Saraf sensorik meneruskan sinyal gambar bola menuju otak,Otak mengolah informasi dan mengirim perintah gerak ke kaki,Otot kaki berkontraksi menendang bola",
+    "hint": "Dimulai dari alat indra menerima rangsangan hingga otot melaksanakan perintah otak.",
+    "explanation": "Pada gerak sadar, rangsangan ditangkap indra, diteruskan ke otak untuk diputuskan, lalu dikirim lewat saraf motorik ke otot.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-09-q7",
+    "skill_id": "ipas-C-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Vitamin yang sangat dibutuhkan tubuh untuk membantu penyerapan kalsium sehingga tulang tumbuh kuat dan tidak rapuh adalah ...",
+    "audio_text": "Vitamin apa yang dibutuhkan tubuh untuk membantu penyerapan kalsium bagi kesehatan tulang?",
+    "options": [
+      "Vitamin D",
+      "Vitamin C",
+      "Vitamin K",
+      "Vitamin B1"
+    ],
+    "answer": "Vitamin D",
+    "hint": "Tubuh dapat membentuk vitamin ini dengan bantuan sinar matahari pagi yang hangat.",
+    "explanation": "Vitamin D membantu usus menyerap kalsium secara optimal sehingga tulang kuat dan terhindar dari penyakit rakitis atau osteoporosis.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-09-q8",
+    "skill_id": "ipas-C-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Bagian rangka tubuh yang melindungi jantung dan paru-paru di dalam rongga dada adalah ...",
+    "audio_text": "Bagian rangka tubuh yang melindungi jantung dan paru-paru adalah?",
+    "options": [
+      "Tulang rusuk dan tulang dada",
+      "Tulang paha dan tulang betis",
+      "Tulang pergelangan tangan",
+      "Tulang jari-jari kaki"
+    ],
+    "answer": "Tulang rusuk dan tulang dada",
+    "hint": "Tulang-tulang ini melengkung membentuk sangkar pelindung di bagian dada.",
+    "explanation": "Rongga dada dibentuk oleh tulang rusuk, tulang dada, dan sebagian tulang belakang untuk melindungi jantung serta paru-paru.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-09-q9",
+    "skill_id": "ipas-C-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Kebiasaan duduk miring terus-menerus atau membawa tas ransel sangat berat hanya di satu bahu dapat menyebabkan kelainan tulang belakang melengkung ke samping yang disebut ...",
+    "audio_text": "Kelainan tulang belakang yang melengkung ke samping seperti huruf S disebut apa?",
+    "options": [
+      "Skoliosis",
+      "Kifosis",
+      "Lordosis",
+      "Osteoporosis"
+    ],
+    "answer": "Skoliosis",
+    "hint": "Huruf depan S pada nama kelainan ini mirip bentuk lengkungan ke kiri atau ke kanan.",
+    "explanation": "Skoliosis adalah kelainan tulang belakang melengkung ke arah samping, sedangkan kifosis melengkung ke belakang (bungkuk) dan lordosis ke depan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-09-q10",
+    "skill_id": "ipas-C-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan ketiga jenis otot manusia dengan cara kerjanya!",
+    "audio_text": "Pasangkan ketiga jenis otot manusia dengan cara kerjanya.",
+    "options": [
+      "Otot lurik=Bekerja secara sadar melekat pada rangka tubuh",
+      "Otot polos=Bekerja tidak sadar melapisi organ dalam seperti usus",
+      "Otot jantung=Bekerja terus-menerus tidak sadar memompa darah"
+    ],
+    "answer": "Otot lurik=Bekerja secara sadar melekat pada rangka tubuh|Otot polos=Bekerja tidak sadar melapisi organ dalam seperti usus|Otot jantung=Bekerja terus-menerus tidak sadar memompa darah",
+    "hint": "Bedakan otot yang mengikuti perintah sadar dan otot yang bekerja otomatis.",
+    "explanation": "Otot lurik digerakkan secara sadar, sedangkan otot polos di saluran cerna dan otot jantung bekerja otomatis tanpa perlu kita perintah.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-09-q11",
+    "skill_id": "ipas-C-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Ketika jari tangan tidak sengaja menyentuh tutup panci panas, tangan langsung tertarik mundur dengan cepat sebelum kita sempat berpikir lama. Gerakan cepat ini dikendalikan melalui ...",
+    "audio_text": "Gerak refleks menarik tangan dari benda panas dikendalikan secara cepat oleh bagian apa?",
+    "options": [
+      "Sumsum tulang belakang melalui gerak refleks",
+      "Usus besar melalui gerak peristaltik",
+      "Sendi pelana pada pergelangan kaki",
+      "Otot perut tanpa melibatkan jaringan saraf"
+    ],
+    "answer": "Sumsum tulang belakang melalui gerak refleks",
+    "hint": "Jalur saraf pendek ini membantu tubuh menghindari cedera lebih parah.",
+    "explanation": "Gerak refleks merupakan respons cepat dan otomatis yang diproses oleh sumsum tulang belakang untuk melindungi tubuh dari bahaya mendadak.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-09-q12",
+    "skill_id": "ipas-C-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Saat kamu menekuk lengan bawah ke atas untuk mengangkat buku, otot lengan atas bekerja secara berpasangan (antagonis), yaitu ...",
+    "audio_text": "Saat kamu menekuk lengan bawah ke atas, bagaimana kerja otot bisep dan trisep di lengan atas?",
+    "options": [
+      "Otot bisep berkontraksi (mengeras) dan otot trisep berelaksasi (mengendur)",
+      "Otot bisep berelaksasi dan otot trisep ikut mengendur bersama",
+      "Kedua otot menghilang sementara tulang lengan memendek",
+      "Otot trisep berkontraksi kuat mendorong lengan lurus ke bawah"
+    ],
+    "answer": "Otot bisep berkontraksi (mengeras) dan otot trisep berelaksasi (mengendur)",
+    "hint": "Pegang bagian depan lengan atas saat melipat siku ke atas, rasanya menegang.",
+    "explanation": "Otot bisep di bagian depan lengan berkontraksi menarik tulang lengan bawah naik, sementara otot trisep di bagian belakang berelaksasi.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-09-q13",
+    "skill_id": "ipas-C-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan proses gerak refleks saat kaki tanpa sengaja menginjak duri tajam!",
+    "audio_text": "Urutkan proses gerak refleks saat kaki tanpa sengaja menginjak duri tajam.",
+    "options": [
+      "Sumsum tulang belakang langsung mengirim sinyal balik lewat saraf motorik",
+      "Kulit telapak kaki merasakan rangsangan nyeri dari duri",
+      "Otot kaki berkontraksi mengangkat telapak kaki dengan cepat",
+      "Saraf sensorik membawa impuls nyeri menuju sumsum tulang belakang"
+    ],
+    "answer": "Kulit telapak kaki merasakan rangsangan nyeri dari duri,Saraf sensorik membawa impuls nyeri menuju sumsum tulang belakang,Sumsum tulang belakang langsung mengirim sinyal balik lewat saraf motorik,Otot kaki berkontraksi mengangkat telapak kaki dengan cepat",
+    "hint": "Ingat lengkung refleks berpusat di sumsum tulang belakang.",
+    "explanation": "Pada gerak refleks, impuls nyeri melewati reseptor kulit, saraf sensorik, sumsum tulang belakang, saraf motorik, lalu segera menggerakkan otot.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-09-q14",
+    "skill_id": "ipas-C-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Mengapa sebelum berolahraga lari atau bermain bola kita perlu melakukan pemanasan dan peregangan otot selama 5 sampai 10 menit?",
+    "audio_text": "Mengapa sebelum berolahraga kita perlu melakukan pemanasan dan peregangan otot?",
+    "options": [
+      "Meningkatkan aliran darah ke otot dan sendi agar terhindar dari kram atau keseleo",
+      "Membuat tulang paha menjadi lunak agar mudah ditekuk",
+      "Menghentikan kerja jantung sebelum tubuh bergerak cepat",
+      "Mengurangi pasokan oksigen ke paru-paru saat berlari"
+    ],
+    "answer": "Meningkatkan aliran darah ke otot dan sendi agar terhindar dari kram atau keseleo",
+    "hint": "Otot yang dingin dan kaku lebih mudah cedera jika langsung dipaksa bergerak cepat.",
+    "explanation": "Pemanasan menaikkan suhu tubuh secara bertahap, melenturkan otot serta sendi, dan menurunkan risiko cedera saat berolahraga.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-09-q15",
+    "skill_id": "ipas-C-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Penyakit pengeroposan tulang yang membuat kepadatan tulang menurun sehingga mudah patah akibat kekurangan kalsium disebut ...",
+    "audio_text": "Penyakit pengeroposan tulang akibat menurunnya kepadatan tulang disebut apa?",
+    "options": [
+      "Osteoporosis",
+      "Influenza",
+      "Asma",
+      "Rabun jauh"
+    ],
+    "answer": "Osteoporosis",
+    "hint": "Kata osteo berarti tulang, dan porosis berarti berpori atau keropos.",
+    "explanation": "Osteoporosis terjadi ketika jaringan tulang kehilangan mineral kalsium sehingga menjadi rapuh; dicegah dengan gizi seimbang dan olahraga rutin.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-09-q16",
+    "skill_id": "ipas-C-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Mengapa anak usia sekolah membutuhkan waktu tidur cukup sekitar 8 hingga 10 jam setiap malam bagi kesehatan sistem saraf?",
+    "audio_text": "Mengapa tidur cukup sekitar 8 hingga 10 jam setiap malam penting bagi kesehatan sistem saraf?",
+    "options": [
+      "Membantu otak beristirahat, menguatkan ingatan pelajaran, dan memperbaiki sel tubuh",
+      "Membuat otak berhenti bernapas sampai matahari terbit",
+      "Menyebabkan tulang berhenti tumbuh hingga pagi hari",
+      "Menghilangkan seluruh cadangan energi di dalam otot"
+    ],
+    "answer": "Membantu otak beristirahat, menguatkan ingatan pelajaran, dan memperbaiki sel tubuh",
+    "hint": "Saat tidur pulas, otak merapikan informasi yang dipelajari seharian.",
+    "explanation": "Tidur berkualitas memulihkan kelelahan saraf, mendukung konsolidasi daya ingat, dan menjaga konsentrasi belajar keesokan harinya.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-09-q17",
+    "skill_id": "ipas-C-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan gangguan kesehatan pada sistem gerak dan saraf berikut dengan cara pencegahannya!",
+    "audio_text": "Pasangkan gangguan kesehatan sistem gerak dan saraf dengan cara pencegahannya.",
+    "options": [
+      "Kifosis atau bungkuk=Menjaga posisi duduk tegak dan meja belajar setinggi siku",
+      "Kram otot saat berenang=Melakukan pemanasan dan minum air cukup sebelum berlatih",
+      "Rakitis pada masa pertumbuhan=Mencukupi asupan vitamin D, kalsium, dan berjemur pagi",
+      "Kelelahan saraf mata=Membatasi waktu menatap layar dan mengistirahatkan mata tiap 20 menit"
+    ],
+    "answer": "Kifosis atau bungkuk=Menjaga posisi duduk tegak dan meja belajar setinggi siku|Kram otot saat berenang=Melakukan pemanasan dan minum air cukup sebelum berlatih|Rakitis pada masa pertumbuhan=Mencukupi asupan vitamin D, kalsium, dan berjemur pagi|Kelelahan saraf mata=Membatasi waktu menatap layar dan mengistirahatkan mata tiap 20 menit",
+    "hint": "Hubungkan penyebab gangguan dengan kebiasaan sehat yang mencegahnya.",
+    "explanation": "Postur benar, pemanasan, gizi seimbang, serta jeda istirahat layar menjaga tulang, otot, dan saraf tetap sehat jangka panjang.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-C-09-q18",
+    "skill_id": "ipas-C-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Seorang atlet sepeda mengalami kecelakaan hingga tulang belakang bagian pinggangnya cedera dan menekan saraf di dalamnya. Akibatnya, kakinya sulit digerakkan meski tulang kakinya utuh. Mengapa hal ini terjadi?",
+    "audio_text": "Mengapa cedera tulang belakang dapat membuat kaki sulit digerakkan meskipun tulang kaki tetap utuh?",
+    "options": [
+      "Jalur perintah gerak dari otak menuju otot kaki melalui sumsum tulang belakang terputus atau terhambat",
+      "Tulang belakang adalah satu-satunya tempat darah diproduksi untuk kaki",
+      "Otot kaki hanya bisa bergerak jika tulang kaki dipotong terlebih dahulu",
+      "Saraf di kepala tidak memiliki hubungan apa pun dengan otot kaki"
+    ],
+    "answer": "Jalur perintah gerak dari otak menuju otot kaki melalui sumsum tulang belakang terputus atau terhambat",
+    "hint": "Sumsum tulang belakang berfungsi seperti kabel utama penghubung otak dengan anggota tubuh bawah.",
+    "explanation": "Otot dan tulang kaki yang sehat tetap tidak dapat bergerak apabila sinyal perintah dari otak terhambat di sumsum tulang belakang.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-C-09-q19",
+    "skill_id": "ipas-C-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan pertolongan pertama yang tepat ketika temanmu mengalami keseleo ringan pada pergelangan kaki saat berolahraga!",
+    "audio_text": "Urutkan pertolongan pertama yang tepat ketika temanmu mengalami keseleo ringan pada pergelangan kaki.",
+    "options": [
+      "Kompres pergelangan kaki dengan es terbungkus kain selama 15 menit",
+      "Hentikan permainan dan istirahatkan kaki agar tidak menumpu beban",
+      "Tinggikan posisi kaki di atas bantal dan periksa ke petugas kesehatan bila bengkak berlanjut",
+      "Balut ringan dengan perban elastis yang tidak terlalu ketat"
+    ],
+    "answer": "Hentikan permainan dan istirahatkan kaki agar tidak menumpu beban,Kompres pergelangan kaki dengan es terbungkus kain selama 15 menit,Balut ringan dengan perban elastis yang tidak terlalu ketat,Tinggikan posisi kaki di atas bantal dan periksa ke petugas kesehatan bila bengkak berlanjut",
+    "hint": "Ingat prinsip RICE: istirahat, kompres dingin, balut ringan, dan tinggikan kaki.",
+    "explanation": "Mengistirahatkan kaki, mengompres dingin, membalut ringan, serta meninggikan kaki membantu meredakan pembengkakan akibat keseleo.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-C-09-q20",
+    "skill_id": "ipas-C-09-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Saat berolahraga lari cepat, kamu merasakan napas memburu, jantung berdetak kencang, dan otot kaki bekerja keras. Bagaimana kerja sama sistem tubuh pada situasi tersebut?",
+    "audio_text": "Saat berlari cepat, bagaimana kerja sama sistem gerak, saraf, pernapasan, dan peredaran darah?",
+    "options": [
+      "Otak mengatur gerak otot kaki sekaligus memerintahkan paru-paru dan jantung memasok oksigen lebih banyak melalui darah",
+      "Otot kaki bekerja sendiri tanpa memerlukan oksigen maupun perintah dari otak",
+      "Jantung berhenti berdetak agar seluruh darah terkumpul di kepala saja",
+      "Paru-paru mengambil alih tugas tulang untuk menopang berat badan"
+    ],
+    "answer": "Otak mengatur gerak otot kaki sekaligus memerintahkan paru-paru dan jantung memasok oksigen lebih banyak melalui darah",
+    "hint": "Otot yang aktif bergerak membakar lebih banyak energi sehingga butuh pasokan oksigen tinggi.",
+    "explanation": "Tubuh bekerja terpadu: sistem saraf mengoordinasikan gerakan, pernapasan menyerap lebih banyak oksigen, dan peredaran darah mengantarnya ke otot.",
+    "difficulty": 3
+  }
+]

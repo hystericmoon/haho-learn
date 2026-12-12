@@ -1,0 +1,21 @@
+{
+  "id": "sen-A-karya-12",
+  "cp_ref": "046/H/KR/2025:sen-A-menciptakan",
+  "title": "Lampion Kertas dan Hiasan Bintang Langit",
+  "prompt": "Bebaskan imajinasimu di kanvas kosong! Gambar deretan lampion kertas gantung lengkap dengan rumbai bawahnya, ditemani bulan sabit dan bintang berkilau di langit malam.",
+  "audio_text": "Bebaskan imajinasimu di kanvas kosong! Gambar lampion kertas yang cantik dengan rumbai di bawahnya, lalu tambahkan bulan sabit dan bintang di langit malam.",
+  "steps": [
+    "Gambar tali gantungan di bagian atas kanvas untuk menggantung dua atau tiga lampion kertas.",
+    "Buat bentuk lampion yang lonjong atau persegi panjang bersudut lembut dengan garis kerangka melengkung.",
+    "Tambahkan hiasan rumbai-rumbai kecil di bagian bawah setiap lampion.",
+    "Gambar bulan sabit dan bintang-bintang berbagai ukuran di sela-sela langit malam.",
+    "Warnai lampion dengan warna hangat seperti merah, kuning, dan jingga agar tampak bercahaya di langit gelap."
+  ],
+  "guide_type": "none",
+  "reflection_prompts": [
+    "Berapa jumlah lampion kertas yang kamu gantung di gambarmu?",
+    "Warna apa yang membuat lampionmu tampak paling bercahaya?",
+    "Hiasan bintang dan bulan mana yang menjadi favoritmu?"
+  ],
+  "reflection_tags": ["Lampionnya bercahaya", "Rumbainya cantik", "Bintangnya berkilau", "Imajinasi bebas", "Karya yang hangat"]
+}

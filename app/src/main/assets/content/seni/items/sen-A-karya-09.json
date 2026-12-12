@@ -1,0 +1,20 @@
+{
+  "id": "sen-A-karya-09",
+  "cp_ref": "046/H/KR/2025:sen-A-menciptakan",
+  "title": "Kolase Daun Kering dan Bunga Taman",
+  "prompt": "Bayangkan kamu menyusun kolase dari daun kering dan bunga taman di dalam bingkai! Gambar berbagai bentuk daun cokelat, ranting kecil, dan kelopak bunga warna-warni yang tertata indah.",
+  "audio_text": "Ayo merancang kolase daun kering dan bunga taman di dalam bingkai! Gambar susunan daun cokelat, ranting, dan kelopak bunga warna-warni agar tampak indah.",
+  "steps": [
+    "Gambar bingkai taman sederhana atau ranting melengkung sebagai tempat menata daun dan bunga.",
+    "Buat beberapa bentuk daun kering yang lonjong, bergerigi, atau runcing dengan warna cokelat dan jingga.",
+    "Tambahkan gambar kelopak bunga mekar berwarna merah, kuning, dan ungu di sela-sela daun.",
+    "Lengkapi dengan tulang daun halus serta titik-titik serbuk sari supaya kolasemu tampak indah dan penuh detail."
+  ],
+  "guide_type": "frame",
+  "reflection_prompts": [
+    "Bentuk daun dan bunga apa saja yang kamu susun di kolasemu?",
+    "Bagaimana caramu memadukan warna daun cokelat dengan warna bunga yang cerah?",
+    "Bagian kolase mana yang paling kamu banggakan?"
+  ],
+  "reflection_tags": ["Daun cokelat rapi", "Bunganya mekar", "Paduan warna indah", "Detail tulang daun", "Karya penuh kreativitas"]
+}

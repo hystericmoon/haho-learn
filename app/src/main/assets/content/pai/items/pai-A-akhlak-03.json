@@ -1,0 +1,346 @@
+[
+  {
+    "id": "pai-A-akhlak-03-q1",
+    "skill_id": "pai-A-akhlak-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Berkata dan berbuat sesuai dengan kenyataan yang sebenarnya disebut sikap ...",
+    "audio_text": "Berkata dan berbuat sesuai dengan kenyataan yang sebenarnya disebut sikap apa? Pilih: Jujur, Sombong, Malas, atau Iri hati.",
+    "options": ["Jujur", "Sombong", "Malas", "Iri hati"],
+    "answer": "Jujur",
+    "hint": "Lawan kata dari jujur adalah dusta atau bohong.",
+    "explanation": "Jujur berarti berkata benar sesuai kenyataan dan tidak menipu orang lain.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-akhlak-03-q2",
+    "skill_id": "pai-A-akhlak-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Sejak muda sebelum menjadi rasul, Nabi Muhammad saw. mendapat gelar Al-Amin yang artinya ...",
+    "audio_text": "Sejak muda sebelum menjadi rasul, Nabi Muhammad mendapat gelar Al-Amin yang artinya apa? Pilih: Dapat dipercaya, Paling kaya, Paling cepat, atau Paling tinggi.",
+    "options": [
+      "Dapat dipercaya",
+      "Paling kaya",
+      "Paling cepat",
+      "Paling tinggi"
+    ],
+    "answer": "Dapat dipercaya",
+    "hint": "Beliau selalu jujur dan amanah sehingga semua orang memercayainya.",
+    "explanation": "Al-Amin berarti orang yang terpercaya karena kejujuran dan amanahnya.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-akhlak-03-q3",
+    "skill_id": "pai-A-akhlak-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Manfaat membiasakan perilaku jujur di rumah dan di sekolah adalah ...",
+    "audio_text": "Manfaat membiasakan perilaku jujur di rumah dan di sekolah adalah apa? Pilih: Dipercaya orang lain dan hati tenang, Dijauhi banyak teman, Sering merasa gelisah, atau Mendapat hukuman guru.",
+    "options": [
+      "Dipercaya orang lain dan hati tenang",
+      "Dijauhi banyak teman",
+      "Sering merasa gelisah",
+      "Mendapat hukuman guru"
+    ],
+    "answer": "Dipercaya orang lain dan hati tenang",
+    "hint": "Orang jujur disukai Allah dan dipercaya oleh keluarga serta teman.",
+    "explanation": "Kejujuran membawa ketenangan hati, kepercayaan orang lain, dan rida Allah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-akhlak-03-q4",
+    "skill_id": "pai-A-akhlak-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Nabi Muhammad saw. bersabda bahwa orang yang tidak menyayangi sesama maka ia tidak akan ...",
+    "audio_text": "Nabi Muhammad bersabda bahwa orang yang tidak menyayangi sesama maka ia tidak akan bagaimana? Pilih: Disayangi Allah, Dikenal tetangga, Diberi hadiah, atau Diajak bermain.",
+    "options": [
+      "Disayangi Allah",
+      "Dikenal tetangga",
+      "Diberi hadiah",
+      "Diajak bermain"
+    ],
+    "answer": "Disayangi Allah",
+    "hint": "Sayangilah makhluk di bumi, niscaya Allah Yang di langit menyayangimu.",
+    "explanation": "Islam mengajarkan kasih sayang kepada sesama agar kita meraih rahmat dan kasih sayang Allah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-akhlak-03-q5",
+    "skill_id": "pai-A-akhlak-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Contoh sikap sayang kepada adik atau teman yang lebih kecil adalah ...",
+    "audio_text": "Contoh sikap sayang kepada adik atau teman yang lebih kecil adalah apa? Pilih: Berbicara lembut dan mau berbagi, Merebut mainannya, Mengejek saat ia jatuh, atau Berteriak marah kepadanya.",
+    "options": [
+      "Berbicara lembut dan mau berbagi",
+      "Merebut mainannya",
+      "Mengejek saat ia jatuh",
+      "Berteriak marah kepadanya"
+    ],
+    "answer": "Berbicara lembut dan mau berbagi",
+    "hint": "Orang yang lebih tua hendaknya membimbing dan menyayangi yang muda.",
+    "explanation": "Menyayangi yang lebih muda ditunjukkan dengan tutur kata lembut, sabar, dan senang berbagi.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-akhlak-03-q6",
+    "skill_id": "pai-A-akhlak-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Saat tiba di depan pintu rumah orang lain untuk bertamu, hal pertama yang kita lakukan adalah mengetuk pintu dengan sopan dan mengucap ...",
+    "audio_text": "Saat tiba di depan pintu rumah orang lain untuk bertamu, hal pertama yang kita lakukan adalah mengetuk pintu dengan sopan dan mengucap apa? Pilih: Salam, Teriakan keras, Keluhan, atau Candaan.",
+    "options": ["Salam", "Teriakan keras", "Keluhan", "Candaan"],
+    "answer": "Salam",
+    "hint": "Ucapkan Assalamu'alaikum warahmatullahi wabarakatuh.",
+    "explanation": "Sunah Nabi saw. ketika bertamu adalah mengucapkan salam dan meminta izin sebelum masuk.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-akhlak-03-q7",
+    "skill_id": "pai-A-akhlak-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Menurut tuntunan Nabi Muhammad saw., batas maksimal mengetuk pintu dan mengucap salam saat bertamu adalah ...",
+    "audio_text": "Menurut tuntunan Nabi Muhammad, batas maksimal mengetuk pintu dan mengucap salam saat bertamu adalah berapa kali? Pilih: Tiga kali, Sepuluh kali, Dua puluh kali, atau Terus tanpa henti.",
+    "options": [
+      "Tiga kali",
+      "Sepuluh kali",
+      "Dua puluh kali",
+      "Terus tanpa henti"
+    ],
+    "answer": "Tiga kali",
+    "hint": "Jika sudah tiga kali belum ada jawaban, hendaknya pulang dengan lapang dada.",
+    "explanation": "Nabi saw. mengajarkan meminta izin maksimal tiga kali; jika belum diizinkan, kita pulang tanpa marah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-akhlak-03-q8",
+    "skill_id": "pai-A-akhlak-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Ketika menjadi tuan rumah dan ada tamu datang berkunjung, sikap seorang muslim yang baik adalah ...",
+    "audio_text": "Ketika menjadi tuan rumah dan ada tamu datang berkunjung, sikap seorang muslim yang baik adalah bagaimana? Pilih: Menyambut ramah dan memuliakan tamu, Menutup pintu rapat, Bermuka masam, atau Membiarkan tamu berdiri di luar.",
+    "options": [
+      "Menyambut ramah dan memuliakan tamu",
+      "Menutup pintu rapat",
+      "Bermuka masam",
+      "Membiarkan tamu berdiri di luar"
+    ],
+    "answer": "Menyambut ramah dan memuliakan tamu",
+    "hint": "Barang siapa beriman kepada Allah dan hari akhir, hendaklah memuliakan tamunya.",
+    "explanation": "Memuliakan tamu dengan senyum, salam, dan jamuan sesuai kemampuan termasuk ajaran Islam.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-akhlak-03-q9",
+    "skill_id": "pai-A-akhlak-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Saat mengerjakan ulangan di kelas, wujud sikap jujur adalah ...",
+    "audio_text": "Saat mengerjakan ulangan di kelas, wujud sikap jujur adalah apa? Pilih: Mengerjakan sendiri tanpa mencontek, Melihat buku catatan sembunyi-sembunyi, Bertanya jawaban kepada teman, atau Menukar kertas jawaban.",
+    "options": [
+      "Mengerjakan sendiri tanpa mencontek",
+      "Melihat buku catatan sembunyi-sembunyi",
+      "Bertanya jawaban kepada teman",
+      "Menukar kertas jawaban"
+    ],
+    "answer": "Mengerjakan sendiri tanpa mencontek",
+    "hint": "Mencontek termasuk perbuatan tidak jujur.",
+    "explanation": "Anak yang jujur mengerjakan ujian sesuai kemampuannya sendiri dan tidak mencontek.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-akhlak-03-q10",
+    "skill_id": "pai-A-akhlak-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Ketika berdiri di depan pintu rumah orang lain, adab bertamu yang benar terhadap arah pandangan mata kita adalah ...",
+    "audio_text": "Ketika berdiri di depan pintu rumah orang lain, adab bertamu yang benar terhadap arah pandangan mata kita adalah bagaimana? Pilih: Berdiri di samping pintu dan tidak mengintip, Mengintip dari jendela kaca, Membuka pintu sendiri tanpa izin, atau Masuk langsung ke ruang tamu.",
+    "options": [
+      "Berdiri di samping pintu dan tidak mengintip",
+      "Mengintip dari jendela kaca",
+      "Membuka pintu sendiri tanpa izin",
+      "Masuk langsung ke ruang tamu"
+    ],
+    "answer": "Berdiri di samping pintu dan tidak mengintip",
+    "hint": "Menjaga pandangan menghormati privasi tuan rumah.",
+    "explanation": "Nabi saw. mencontohkan berdiri agak ke samping pintu agar pandangan tidak langsung masuk ke dalam rumah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-akhlak-03-q11",
+    "skill_id": "pai-A-akhlak-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Waktu bertamu yang sebaiknya dihindari agar tidak mengganggu tuan rumah adalah ...",
+    "audio_text": "Waktu bertamu yang sebaiknya dihindari agar tidak mengganggu tuan rumah adalah kapan? Pilih: Larut malam saat jam istirahat, Pagi hari setelah berjanji, Sore hari setelah izin, atau Waktu yang disepakati bersama.",
+    "options": [
+      "Larut malam saat jam istirahat",
+      "Pagi hari setelah berjanji",
+      "Sore hari setelah izin",
+      "Waktu yang disepakati bersama"
+    ],
+    "answer": "Larut malam saat jam istirahat",
+    "hint": "Jangan datang ketika tuan rumah sedang tidur atau beristirahat.",
+    "explanation": "Adab bertamu adalah memilih waktu yang pantas dan tidak merepotkan tuan rumah di waktu istirahat.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-akhlak-03-q12",
+    "skill_id": "pai-A-akhlak-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Ketika melihat seekor kucing kehausan di halaman rumah, sikap menyayangi sesama makhluk Allah adalah ...",
+    "audio_text": "Ketika melihat seekor kucing kehausan di halaman rumah, sikap menyayangi sesama makhluk Allah adalah apa? Pilih: Memberinya air minum di wadah bersih, Mengusirnya dengan batu, Menendang wadah makannya, atau Membiarkannya kepanasan.",
+    "options": [
+      "Memberinya air minum di wadah bersih",
+      "Mengusirnya dengan batu",
+      "Menendang wadah makannya",
+      "Membiarkannya kepanasan"
+    ],
+    "answer": "Memberinya air minum di wadah bersih",
+    "hint": "Menolong hewan yang kehausan mendatangkan pahala besar dari Allah.",
+    "explanation": "Kasih sayang dalam Islam juga mencakup menyayangi hewan dan tidak menyakitinya.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-akhlak-03-q13",
+    "skill_id": "pai-A-akhlak-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "match",
+    "prompt": "Pasangkan akhlak terpuji dengan contoh perbuatannya!",
+    "audio_text": "Pasangkan akhlak terpuji dengan contoh perbuatannya: Jujur, Sayang sesama, dan Adab bertamu.",
+    "options": [
+      "Jujur=Mengembalikan kembalian uang belanja kepada ibu",
+      "Sayang sesama=Menjenguk teman yang sedang sakit",
+      "Adab bertamu=Mengucap salam sebelum masuk rumah"
+    ],
+    "answer": "Jujur=Mengembalikan kembalian uang belanja kepada ibu|Sayang sesama=Menjenguk teman yang sedang sakit|Adab bertamu=Mengucap salam sebelum masuk rumah",
+    "hint": "Cocokkan masing-masing perilaku mulia dengan situasinya.",
+    "explanation": "Jujur, menyayangi sesama, dan menjaga adab bertamu mempererat persaudaraan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-akhlak-03-q14",
+    "skill_id": "pai-A-akhlak-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "match",
+    "prompt": "Pasangkan situasi saat bertamu dengan adab yang tepat!",
+    "audio_text": "Pasangkan situasi saat bertamu dengan adab yang tepat: Tiba di depan pintu, Sudah dipersilakan masuk, dan Selesai keperluan bertamu.",
+    "options": [
+      "Tiba di depan pintu=Mengetuk pelan dan memberi salam",
+      "Sudah dipersilakan masuk=Duduk sopan di tempat yang ditunjuk",
+      "Selesai keperluan bertamu=Berpamitan dan mengucap salam"
+    ],
+    "answer": "Tiba di depan pintu=Mengetuk pelan dan memberi salam|Sudah dipersilakan masuk=Duduk sopan di tempat yang ditunjuk|Selesai keperluan bertamu=Berpamitan dan mengucap salam",
+    "hint": "Ingat adab dari awal datang, saat duduk, hingga pulang.",
+    "explanation": "Bertamu memiliki adab lengkap dari saat datang hingga berpamitan pulang.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-akhlak-03-q15",
+    "skill_id": "pai-A-akhlak-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "order",
+    "prompt": "Urutkan langkah bertamu yang santun dari awal hingga selesai!",
+    "audio_text": "Urutkan langkah bertamu yang santun: Berpamitan setelah keperluan selesai, Mengetuk pintu dan mengucap salam, Masuk setelah mendapat izin tuan rumah.",
+    "options": [
+      "Berpamitan setelah keperluan selesai",
+      "Mengetuk pintu dan mengucap salam",
+      "Masuk setelah mendapat izin tuan rumah"
+    ],
+    "answer": "Mengetuk pintu dan mengucap salam,Masuk setelah mendapat izin tuan rumah,Berpamitan setelah keperluan selesai",
+    "hint": "Dimulai dari mengetuk pintu, izin masuk, lalu berpamitan.",
+    "explanation": "Urutan bertamu yang benar adalah memberi salam, masuk sesudah diizinkan, dan berpamitan ketika pulang.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-akhlak-03-q16",
+    "skill_id": "pai-A-akhlak-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "order",
+    "prompt": "Urutkan sikap jujur ketika tidak sengaja memecahkan gelas di rumah!",
+    "audio_text": "Urutkan sikap jujur ketika tidak sengaja memecahkan gelas di rumah: Meminta maaf kepada orang tua, Mengakui kesalahan dengan jujur, Membantu membersihkan pecahan kaca.",
+    "options": [
+      "Meminta maaf kepada orang tua",
+      "Mengakui kesalahan dengan jujur",
+      "Membantu membersihkan pecahan kaca"
+    ],
+    "answer": "Mengakui kesalahan dengan jujur,Meminta maaf kepada orang tua,Membantu membersihkan pecahan kaca",
+    "hint": "Mulai dari berkata jujur, meminta maaf, lalu bertanggung jawab.",
+    "explanation": "Anak yang jujur berani mengakui kesalahan, meminta maaf, dan ikut bertanggung jawab.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-akhlak-03-q17",
+    "skill_id": "pai-A-akhlak-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Kamu menemukan pensil bagus terjatuh di lantai kelas saat jam istirahat. Tindakan anak yang jujur dan amanah adalah ...",
+    "audio_text": "Kamu menemukan pensil bagus terjatuh di lantai kelas saat jam istirahat. Tindakan anak yang jujur dan amanah adalah apa? Pilih: Menyerahkan ke guru atau menanyakan pemiliknya, Memasukkan ke tas sendiri, Membuangnya ke luar kelas, atau Menyembunyikannya di laci.",
+    "options": [
+      "Menyerahkan ke guru atau menanyakan pemiliknya",
+      "Memasukkan ke tas sendiri",
+      "Membuangnya ke luar kelas",
+      "Menyembunyikannya di laci"
+    ],
+    "answer": "Menyerahkan ke guru atau menanyakan pemiliknya",
+    "hint": "Barang yang bukan milik kita tidak boleh diambil.",
+    "explanation": "Mengembalikan barang temuan kepada pemilik atau guru merupakan bukti kejujuran dan amanah.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-A-akhlak-03-q18",
+    "skill_id": "pai-A-akhlak-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Kamu sudah mengetuk pintu rumah teman dan mengucap salam tiga kali, tetapi belum ada yang membukakan pintu. Sikap terbaik sesuai adab Islam adalah ...",
+    "audio_text": "Kamu sudah mengetuk pintu rumah teman dan mengucap salam tiga kali, tetapi belum ada yang membukakan pintu. Sikap terbaik sesuai adab Islam adalah apa? Pilih: Pulang dengan lapang dada tanpa marah, Mengetuk pintu lebih keras lagi, Membuka pagar dan masuk halaman, atau Mengintip lewat jendela kamar.",
+    "options": [
+      "Pulang dengan lapang dada tanpa marah",
+      "Mengetuk pintu lebih keras lagi",
+      "Membuka pagar dan masuk halaman",
+      "Mengintip lewat jendela kamar"
+    ],
+    "answer": "Pulang dengan lapang dada tanpa marah",
+    "hint": "Mungkin tuan rumah sedang keluar atau belum sempat membukakan pintu.",
+    "explanation": "Setelah salam tiga kali tanpa jawaban, adab Islam mengajarkan kita pulang dengan baik dan berprasangka baik.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-A-akhlak-03-q19",
+    "skill_id": "pai-A-akhlak-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "match",
+    "prompt": "Pasangkan kelompok orang di sekitar kita dengan cara menyayanginya!",
+    "audio_text": "Pasangkan kelompok orang di sekitar kita dengan cara menyayanginya: Orang tua di rumah, Adik atau teman kecil, dan Tetangga sekitar.",
+    "options": [
+      "Orang tua di rumah=Mendoakan dan menaati nasihat baiknya",
+      "Adik atau teman kecil=Menjaga dan bermain bersama dengan ramah",
+      "Tetangga sekitar=Berbagi makanan dan menjaga ketenangan"
+    ],
+    "answer": "Orang tua di rumah=Mendoakan dan menaati nasihat baiknya|Adik atau teman kecil=Menjaga dan bermain bersama dengan ramah|Tetangga sekitar=Berbagi makanan dan menjaga ketenangan",
+    "hint": "Kasih sayang diwujudkan sesuai kedudukan masing-masing.",
+    "explanation": "Menyayangi orang tua, adik, dan tetangga menjadikan suasana rumah dan lingkungan penuh kedamaian.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-A-akhlak-03-q20",
+    "skill_id": "pai-A-akhlak-03-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "order",
+    "prompt": "Urutkan adab menjadi tuan rumah yang baik saat menerima tamu!",
+    "audio_text": "Urutkan adab menjadi tuan rumah yang baik: Mengantarkan tamu hingga depan pintu saat pulang, Menyambut dengan senyum dan menjawab salam, Menyediakan tempat duduk dan jamuan seadanya.",
+    "options": [
+      "Mengantarkan tamu hingga depan pintu saat pulang",
+      "Menyambut dengan senyum dan menjawab salam",
+      "Menyediakan tempat duduk dan jamuan seadanya"
+    ],
+    "answer": "Menyambut dengan senyum dan menjawab salam,Menyediakan tempat duduk dan jamuan seadanya,Mengantarkan tamu hingga depan pintu saat pulang",
+    "hint": "Mulai saat tamu datang, lalu menjamu, dan terakhir melepas kepulangan.",
+    "explanation": "Tuan rumah yang mulia menyambut ramah, menjamu sesuai kemampuan, dan mengantar tamu ketika berpamitan.",
+    "difficulty": 3
+  }
+]

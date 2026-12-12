@@ -1,0 +1,330 @@
+[
+  {
+    "id": "pai-C-fikih-02-q1",
+    "skill_id": "pai-C-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Hukum menunaikan zakat fitrah bagi setiap muslim yang mampu menjelang Idulfitri adalah ...",
+    "audio_text": "Hukum menunaikan zakat fitrah bagi setiap muslim yang mampu menjelang Idulfitri adalah apa?",
+    "options": ["Wajib", "Sunah", "Mubah", "Makruh"],
+    "answer": "Wajib",
+    "hint": "Zakat termasuk rukun Islam yang wajib dilaksanakan.",
+    "explanation": "Zakat fitrah hukumnya wajib atas setiap muslim yang memiliki kelebihan makanan untuk hari raya.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-fikih-02-q2",
+    "skill_id": "pai-C-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Takaran zakat fitrah untuk satu orang dalam makanan pokok seperti beras adalah sekitar ...",
+    "audio_text": "Takaran zakat fitrah untuk satu orang dalam makanan pokok seperti beras adalah sekitar berapa?",
+    "options": [
+      "Dua koma lima kilogram atau satu sha'",
+      "Setengah kilogram saja",
+      "Sepuluh kilogram per minggu",
+      "Seratus gram makanan ringan"
+    ],
+    "answer": "Dua koma lima kilogram atau satu sha'",
+    "hint": "Dalam ukuran berat di Indonesia umumnya dibulatkan 2,5 kg atau 3,5 liter beras.",
+    "explanation": "Takaran zakat fitrah adalah satu sha' makanan pokok, setara sekitar 2,5 kg beras.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-fikih-02-q3",
+    "skill_id": "pai-C-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Waktu paling utama membayar zakat fitrah adalah pada akhir Ramadan sebelum ...",
+    "audio_text": "Waktu paling utama membayar zakat fitrah adalah pada akhir Ramadan sebelum apa?",
+    "options": [
+      "Salat Idulfitri dilaksanakan",
+      "Puasa Ramadan dimulai",
+      "Hari raya Iduladha tiba",
+      "Bulan Muharam berakhir"
+    ],
+    "answer": "Salat Idulfitri dilaksanakan",
+    "hint": "Agar fakir miskin bisa ikut bergembira pada pagi hari raya.",
+    "explanation": "Zakat fitrah wajib ditunaikan sebelum salat Idulfitri agar segera dirasakan manfaatnya oleh kaum fakir dan miskin.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-fikih-02-q4",
+    "skill_id": "pai-C-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Orang yang berhak menerima zakat disebut ...",
+    "audio_text": "Orang yang berhak menerima zakat disebut apa?",
+    "options": ["Mustahik", "Muzaki", "Amilin khusus", "Musafir biasa"],
+    "answer": "Mustahik",
+    "hint": "Ada delapan golongan penerima zakat yang disebut dalam Surah At-Taubah ayat 60.",
+    "explanation": "Muzaki adalah orang yang membayar zakat, sedangkan mustahik adalah orang yang berhak menerima zakat.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-fikih-02-q5",
+    "skill_id": "pai-C-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Mengeluarkan sebagian harta untuk kebaikan secara sukarela tanpa batas jumlah tertentu disebut ...",
+    "audio_text": "Mengeluarkan sebagian harta untuk kebaikan secara sukarela tanpa batas jumlah tertentu disebut apa?",
+    "options": ["Infak", "Zakat mal", "Fidyah", "Denda"],
+    "answer": "Infak",
+    "hint": "Berbeda dengan zakat yang memiliki takaran dan nisab tertentu.",
+    "explanation": "Infak adalah pemberian harta di jalan kebaikan sesuai kemampuan, misalnya menyumbang pembangunan masjid.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-fikih-02-q6",
+    "skill_id": "pai-C-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Ibadah haji merupakan rukun Islam yang kelima dan diwajibkan sekali seumur hidup bagi muslim yang ...",
+    "audio_text": "Ibadah haji merupakan rukun Islam yang kelima dan diwajibkan sekali seumur hidup bagi muslim yang bagaimana?",
+    "options": [
+      "Mampu secara fisik, biaya, dan keamanan perjalanan",
+      "Sudah berusia di atas delapan puluh tahun saja",
+      "Tinggal di dekat pelabuhan laut saja",
+      "Memiliki gelar pendidikan tertinggi"
+    ],
+    "answer": "Mampu secara fisik, biaya, dan keamanan perjalanan",
+    "hint": "Dalam fikih disebut istita'ah.",
+    "explanation": "Haji wajib satu kali seumur hidup bagi muslim yang balig, berakal, dan mampu (istita'ah).",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-fikih-02-q7",
+    "skill_id": "pai-C-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Puncak ibadah haji berupa berdiam diri, berzikir, dan berdoa pada tanggal 9 Zulhijah dilaksanakan di ...",
+    "audio_text": "Puncak ibadah haji berupa berdiam diri, berzikir, dan berdoa pada tanggal sembilan Zulhijah dilaksanakan di mana?",
+    "options": [
+      "Padang Arafah",
+      "Kota Madinah",
+      "Bukit Uhud",
+      "Lembah Thaif"
+    ],
+    "answer": "Padang Arafah",
+    "hint": "Kegiatan ini disebut wukuf.",
+    "explanation": "Wukuf di Padang Arafah pada tanggal 9 Zulhijah merupakan rukun haji yang paling utama.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-fikih-02-q8",
+    "skill_id": "pai-C-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Mengelilingi Ka'bah sebanyak tujuh kali putaran berlawanan arah jarum jam disebut ...",
+    "audio_text": "Mengelilingi Ka'bah sebanyak tujuh kali putaran berlawanan arah jarum jam disebut apa?",
+    "options": ["Tawaf", "Sa'i", "Wukuf", "Mabit"],
+    "answer": "Tawaf",
+    "hint": "Dimulai dari arah Hajar Aswad.",
+    "explanation": "Tawaf adalah ibadah mengelilingi Ka'bah tujuh kali putaran dengan posisi Ka'bah di sebelah kiri.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-fikih-02-q9",
+    "skill_id": "pai-C-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Perbedaan mendasar antara zakat fitrah dan sedekah adalah ...",
+    "audio_text": "Perbedaan mendasar antara zakat fitrah dan sedekah adalah apa?",
+    "options": [
+      "Zakat fitrah wajib dengan takaran dan penerima tertentu, sedangkan sedekah sunah tanpa batas bentuk",
+      "Zakat fitrah hanya untuk orang kaya, sedangkan sedekah dilarang bagi anak-anak",
+      "Sedekah wajib dibayar sebelum Idulfitri saja",
+      "Zakat fitrah tidak boleh diberikan kepada fakir miskin"
+    ],
+    "answer": "Zakat fitrah wajib dengan takaran dan penerima tertentu, sedangkan sedekah sunah tanpa batas bentuk",
+    "hint": "Sedekah bahkan dapat berupa senyum tulus, ilmu, atau tenaga.",
+    "explanation": "Zakat memiliki ketentuan hukum wajib, takaran, dan delapan golongan penerima, sedangkan sedekah bersifat sukarela dan luas bentuknya.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-fikih-02-q10",
+    "skill_id": "pai-C-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Berjalan dan berlari-lari kecil antara Bukit Safa dan Bukit Marwah sebanyak tujuh kali perjalanan dalam haji atau umrah disebut ...",
+    "audio_text": "Berjalan dan berlari-lari kecil antara Bukit Safa dan Bukit Marwah sebanyak tujuh kali perjalanan dalam haji atau umrah disebut apa?",
+    "options": ["Sa'i", "Tawaf", "Tahalul", "Ihram"],
+    "answer": "Sa'i",
+    "hint": "Mengenang perjuangan ibunda Hajar saat mencari air untuk Nabi Ismail a.s.",
+    "explanation": "Sa'i adalah berjalan dari Safa ke Marwah sebanyak tujuh kali perjalanan sebagai salah satu rukun haji dan umrah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-fikih-02-q11",
+    "skill_id": "pai-C-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Tahapan mengakhiri ihram dalam ibadah haji atau umrah dengan mencukur atau memotong sebagian rambut disebut ...",
+    "audio_text": "Tahapan mengakhiri ihram dalam ibadah haji atau umrah dengan mencukur atau memotong sebagian rambut disebut apa?",
+    "options": ["Tahalul", "Wukuf", "Miqat", "Dam"],
+    "answer": "Tahalul",
+    "hint": "Setelah tahalul, larangan selama ihram menjadi halal kembali.",
+    "explanation": "Tahalul menandai selesainya keadaan ihram dengan memotong rambut sesuai tuntunan syariat.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-fikih-02-q12",
+    "skill_id": "pai-C-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Bacaan talbiyah yang sering dilafalkan jemaah haji sejak berniat ihram dimulai dengan kalimat ...",
+    "audio_text": "Bacaan talbiyah yang sering dilafalkan jemaah haji sejak berniat ihram dimulai dengan kalimat apa?",
+    "options": [
+      "Labbaikallahumma labbaik",
+      "Subhanallahil azim",
+      "Bismillahi tawakkaltu",
+      "Inna lillahi wa inna ilaihi raji'un"
+    ],
+    "answer": "Labbaikallahumma labbaik",
+    "hint": "Artinya: Aku penuhi panggilan-Mu ya Allah, aku penuhi panggilan-Mu.",
+    "explanation": "Talbiyah berbunyi 'Labbaikallahumma labbaik' sebagai ungkapan tauhid dan ketaatan memenuhi panggilan Allah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-fikih-02-q13",
+    "skill_id": "pai-C-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "match",
+    "prompt": "Pasangkan istilah seputar zakat dan berbagi dengan artinya!",
+    "audio_text": "Pasangkan istilah seputar zakat dan berbagi dengan artinya.",
+    "options": [
+      "Muzaki=Orang yang berkewajiban membayar zakat",
+      "Mustahik=Orang yang berhak menerima zakat",
+      "Amil=Petugas pengelola dan penyalur zakat",
+      "Infak=Pengeluaran harta sukarela di jalan kebaikan"
+    ],
+    "answer": "Muzaki=Orang yang berkewajiban membayar zakat|Mustahik=Orang yang berhak menerima zakat|Amil=Petugas pengelola dan penyalur zakat|Infak=Pengeluaran harta sukarela di jalan kebaikan",
+    "hint": "Bedakan pembayar, penerima, dan pengelola zakat.",
+    "explanation": "Muzaki membayar zakat, mustahik menerima zakat, amil mengelola zakat, dan infak adalah sumbangan harta sukarela.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-fikih-02-q14",
+    "skill_id": "pai-C-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "match",
+    "prompt": "Pasangkan rukun ibadah haji dengan kegiatannya!",
+    "audio_text": "Pasangkan rukun ibadah haji dengan kegiatannya.",
+    "options": [
+      "Ihram=Berniat memulai ibadah haji dari miqat",
+      "Wukuf=Berdiam diri berdoa di Padang Arafah",
+      "Tawaf=Mengelilingi Ka'bah tujuh kali",
+      "Sa'i=Berjalan antara Bukit Safa dan Marwah"
+    ],
+    "answer": "Ihram=Berniat memulai ibadah haji dari miqat|Wukuf=Berdiam diri berdoa di Padang Arafah|Tawaf=Mengelilingi Ka'bah tujuh kali|Sa'i=Berjalan antara Bukit Safa dan Marwah",
+    "hint": "Cocokkan nama rukun haji dengan lokasi dan tata caranya.",
+    "explanation": "Ihram adalah niat dari miqat, wukuf di Arafah, tawaf di Ka'bah, dan sa'i antara Safa serta Marwah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-fikih-02-q15",
+    "skill_id": "pai-C-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "order",
+    "prompt": "Urutkan sebagian rukun ibadah haji sesuai pelaksanaannya!",
+    "audio_text": "Urutkan sebagian rukun ibadah haji sesuai pelaksanaannya.",
+    "options": [
+      "Tawaf ifadah dan sa'i",
+      "Ihram disertai niat haji",
+      "Tahalul mencukur rambut",
+      "Wukuf di Padang Arafah"
+    ],
+    "answer": "Ihram disertai niat haji,Wukuf di Padang Arafah,Tawaf ifadah dan sa'i,Tahalul mencukur rambut",
+    "hint": "Dimulai dengan niat ihram, lalu wukuf pada 9 Zulhijah, lalu tawaf dan sa'i, diakhiri tahalul.",
+    "explanation": "Urutan rukun haji adalah ihram, wukuf di Arafah, tawaf ifadah, sa'i, lalu tahalul secara tertib.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-fikih-02-q16",
+    "skill_id": "pai-C-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "order",
+    "prompt": "Urutkan langkah menyalurkan zakat fitrah keluarga dengan tertib!",
+    "audio_text": "Urutkan langkah menyalurkan zakat fitrah keluarga dengan tertib.",
+    "options": [
+      "Membaca niat dan menyerahkan sebelum salat Idulfitri",
+      "Menyiapkan beras yang baik sebanyak satu sha' per jiwa",
+      "Menghitung jumlah anggota keluarga yang wajib dizakati"
+    ],
+    "answer": "Menghitung jumlah anggota keluarga yang wajib dizakati,Menyiapkan beras yang baik sebanyak satu sha' per jiwa,Membaca niat dan menyerahkan sebelum salat Idulfitri",
+    "hint": "Hitung jiwa dahulu, siapkan berasnya, lalu salurkan tepat waktu.",
+    "explanation": "Zakat fitrah disiapkan sesuai jumlah anggota keluarga dan dibayarkan sebelum salat Idulfitri.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-fikih-02-q17",
+    "skill_id": "pai-C-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Jika seseorang baru menyerahkan zakat fitrah setelah salat Idulfitri selesai tanpa alasan darurat, menurut tuntunan Rasulullah saw. zakat itu dihitung sebagai ...",
+    "audio_text": "Jika seseorang baru menyerahkan zakat fitrah setelah salat Idulfitri selesai tanpa alasan darurat, menurut tuntunan Rasulullah saw. zakat itu dihitung sebagai apa?",
+    "options": [
+      "Sedekah biasa dan tidak bernilai zakat fitrah",
+      "Zakat mal untuk tahun berikutnya",
+      "Kurban yang sah pada bulan Zulhijah",
+      "Hadiah wajib bagi pengurus masjid"
+    ],
+    "answer": "Sedekah biasa dan tidak bernilai zakat fitrah",
+    "hint": "Batas waktu zakat fitrah adalah sebelum salat Idulfitri dimulai.",
+    "explanation": "Rasulullah saw. menjelaskan bahwa zakat fitrah yang ditunaikan sebelum salat Id diterima sebagai zakat, sedangkan sesudahnya hanya dihitung sedekah biasa.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-fikih-02-q18",
+    "skill_id": "pai-C-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Dalam ibadah haji, jutaan jemaah dari berbagai bangsa memakai pakaian ihram putih yang sederhana. Hikmah utama dari pakaian ihram adalah ...",
+    "audio_text": "Dalam ibadah haji, jutaan jemaah dari berbagai bangsa memakai pakaian ihram putih yang sederhana. Hikmah utama dari pakaian ihram adalah apa?",
+    "options": [
+      "Menunjukkan kesetaraan seluruh manusia di hadapan Allah tanpa membedakan kekayaan atau jabatan",
+      "Mempermudah jemaah membeli oleh-oleh di kota Makkah",
+      "Menunjukkan perbedaan status sosial antara orang kaya dan miskin",
+      "Menggantikan kewajiban menjaga kebersihan selama perjalanan"
+    ],
+    "answer": "Menunjukkan kesetaraan seluruh manusia di hadapan Allah tanpa membedakan kekayaan atau jabatan",
+    "hint": "Semua manusia sama di hadapan Allah kecuali ketakwaannya.",
+    "explanation": "Pakaian ihram mengajarkan kerendahan hati, persaudaraan Islam, dan kesamaan derajat di hadapan Allah.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-fikih-02-q19",
+    "skill_id": "pai-C-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "match",
+    "prompt": "Pasangkan contoh kebaikan dengan jenis ibadah harta yang paling tepat!",
+    "audio_text": "Pasangkan contoh kebaikan dengan jenis ibadah harta yang paling tepat.",
+    "options": [
+      "Menyerahkan beras 2,5 kg pada akhir Ramadan=Zakat fitrah",
+      "Menyumbang dana pembangunan musala sekolah=Infak",
+      "Berbagi bekal makan siang dengan teman=Sedekah",
+      "Menabung halal agar suatu saat berangkat ke Baitullah=Persiapan ibadah haji"
+    ],
+    "answer": "Menyerahkan beras 2,5 kg pada akhir Ramadan=Zakat fitrah|Menyumbang dana pembangunan musala sekolah=Infak|Berbagi bekal makan siang dengan teman=Sedekah|Menabung halal agar suatu saat berangkat ke Baitullah=Persiapan ibadah haji",
+    "hint": "Cocokkan contoh nyata dengan kategori fikihnya.",
+    "explanation": "Zakat fitrah berupa makanan pokok akhir Ramadan, infak untuk fasilitas kebaikan, sedekah berbagi harian, dan niat haji disiapkan dengan rezeki halal.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-fikih-02-q20",
+    "skill_id": "pai-C-fikih-02-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "order",
+    "prompt": "Urutkan adab memberi infak atau sedekah agar bernilai pahala penuh di sisi Allah!",
+    "audio_text": "Urutkan adab memberi infak atau sedekah agar bernilai pahala penuh di sisi Allah.",
+    "options": [
+      "Tidak mengungkit-ungkit pemberian di kemudian hari",
+      "Memastikan harta atau barang berasal dari cara yang halal",
+      "Memberikan dengan ikhlas dan wajah ramah"
+    ],
+    "answer": "Memastikan harta atau barang berasal dari cara yang halal,Memberikan dengan ikhlas dan wajah ramah,Tidak mengungkit-ungkit pemberian di kemudian hari",
+    "hint": "Sumbernya harus halal, diberi dengan ikhlas, dan dijaga dari sifat mengungkit-ungkit.",
+    "explanation": "Allah hanya menerima sedekah yang baik dan halal, diberikan secara ikhlas, serta tidak dirusak dengan ucapan menyakitkan.",
+    "difficulty": 3
+  }
+]

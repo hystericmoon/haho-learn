@@ -1,0 +1,349 @@
+[
+  {
+    "id": "pan-B-uud-03-q1",
+    "skill_id": "pan-B-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Sesuatu yang harus kita terima atau peroleh secara adil setelah menjalankan peran kita disebut ...",
+    "audio_text": "Apa sebutan untuk sesuatu yang berhak kita terima atau peroleh secara adil?",
+    "options": ["Hak", "Kewajiban", "Hukuman", "Sanksi"],
+    "answer": "Hak",
+    "hint": "Kebalikannya adalah kewajiban, yaitu sesuatu yang harus dikerjakan.",
+    "explanation": "Hak adalah segala sesuatu yang semestinya diterima oleh seseorang secara wajar dan adil.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-uud-03-q2",
+    "skill_id": "pan-B-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Manakah yang merupakan HAK anak sebagai anggota keluarga di rumah?",
+    "audio_text": "Manakah contoh hak anak sebagai anggota keluarga di rumah?",
+    "options": [
+      "Mendapat kasih sayang, perlindungan, dan makanan bergizi dari orang tua",
+      "Membersihkan kamar tidur sendiri setiap pagi",
+      "Mematuhi nasihat orang tua dengan penuh hormat",
+      "Membantu mencuci piring setelah makan malam"
+    ],
+    "answer": "Mendapat kasih sayang, perlindungan, dan makanan bergizi dari orang tua",
+    "hint": "Hak adalah hal yang diterima anak dari keluarga, bukan tugas yang harus dikerjakan.",
+    "explanation": "Mendapat kasih sayang, rasa aman, dan makanan bergizi adalah hak anak di rumah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-uud-03-q3",
+    "skill_id": "pan-B-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Contoh KEWAJIBAN anak di rumah yang melatih kemandirian sejak Kelas 4 adalah ...",
+    "audio_text": "Manakah contoh kewajiban anak di rumah yang melatih kemandirian?",
+    "options": [
+      "Merapikan buku pelajaran dan membersihkan tempat tidur sendiri",
+      "Meminta dibelikan mainan baru setiap minggu",
+      "Mendapatkan waktu istirahat yang cukup",
+      "Diberi kesempatan menyampaikan pendapat di keluarga"
+    ],
+    "answer": "Merapikan buku pelajaran dan membersihkan tempat tidur sendiri",
+    "hint": "Kewajiban merupakan tugas yang dilakukan anak dengan penuh tanggung jawab.",
+    "explanation": "Merapikan perlengkapan sekolah dan kamar tidur merupakan kewajiban anak membantu menjaga kerapian rumah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-uud-03-q4",
+    "skill_id": "pan-B-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Di sekolah, setiap siswa memiliki HAK untuk belajar dalam suasana kelas yang bersih dan tenang. Agar hak tersebut terwujud, KEWAJIBAN siswa adalah ...",
+    "audio_text": "Siswa berhak belajar di kelas yang bersih dan tenang. Apa kewajiban siswa agar hak itu terwujud?",
+    "options": [
+      "Menjalankan piket kebersihan dan tidak membuat keributan di kelas",
+      "Menunggu petugas sekolah menyapu kolong meja kita setiap hari",
+      "Berteriak saat jam pelajaran agar didengar teman",
+      "Mengotori lantai kelas lalu pulang lebih awal"
+    ],
+    "answer": "Menjalankan piket kebersihan dan tidak membuat keributan di kelas",
+    "hint": "Hak kelas yang bersih baru tercapai jika semua siswa menjalankan kewajiban menjaga kebersihan.",
+    "explanation": "Hak dan kewajiban berjalan berpasangan; kelas bersih terwujud jika siswa melaksanakan piket dan tertib.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-uud-03-q5",
+    "skill_id": "pan-B-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Mendapat penjelasan materi pelajaran dari guru dan bertanya jika belum paham termasuk ... siswa di sekolah.",
+    "audio_text": "Mendapat penjelasan materi pelajaran dan bertanya saat belum paham termasuk apa bagi siswa?",
+    "options": ["Hak", "Kewajiban", "Pelanggaran", "Larangan"],
+    "answer": "Hak",
+    "hint": "Setiap siswa berhak memperoleh ilmu dan bimbingan belajar dari guru.",
+    "explanation": "Memperoleh pengajaran dan bimbingan dari guru adalah hak setiap peserta didik di sekolah.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-uud-03-q6",
+    "skill_id": "pan-B-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Manakah contoh sikap menunaikan kewajiban terlebih dahulu sebelum menuntut hak di rumah?",
+    "audio_text": "Manakah contoh menunaikan kewajiban terlebih dahulu sebelum menuntut hak di rumah?",
+    "options": [
+      "Menyelesaikan pekerjaan rumah dari sekolah dulu, baru bermain bersama teman",
+      "Menonton televisi sepanjang sore lalu lupa mengerjakan tugas sekolah",
+      "Meminta uang saku tambahan padahal belum merapikan kamar",
+      "Menuntut dibelikan sepeda baru sebelum belajar dengan rajin"
+    ],
+    "answer": "Menyelesaikan pekerjaan rumah dari sekolah dulu, baru bermain bersama teman",
+    "hint": "Bermain adalah hak anak, sedangkan belajar dan mengerjakan tugas adalah kewajiban.",
+    "explanation": "Menyelesaikan tugas sekolah sebelum bermain menunjukkan sikap bertanggung jawab dan seimbang antara kewajiban dan hak.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-uud-03-q7",
+    "skill_id": "pan-B-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Saat sedang sakit perut di sekolah, Nabila berhak mendapat pertolongan pertama di ruang UKS. Setelah dirawat dengan baik, kewajiban Nabila terhadap fasilitas UKS adalah ...",
+    "audio_text": "Nabila berhak mendapat pertolongan di ruang UKS. Apa kewajiban Nabila setelah menggunakan fasilitas UKS?",
+    "options": [
+      "Menjaga kebersihan tempat tidur UKS dan berterima kasih kepada petugas",
+      "Membawa pulang obat dan selimut UKS tanpa izin",
+      "Mencoret-coret dinding ruang UKS agar dikenang teman",
+      "Memakai ruang UKS untuk bermain bersama teman meski sudah sembuh"
+    ],
+    "answer": "Menjaga kebersihan tempat tidur UKS dan berterima kasih kepada petugas",
+    "hint": "Fasilitas sekolah yang kita pakai wajib dirawat agar bisa dipakai teman lain juga.",
+    "explanation": "Merawat kebersihan fasilitas UKS dan berterima kasih adalah kewajiban setelah menikmati hak layanan kesehatan sekolah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-uud-03-q8",
+    "skill_id": "pan-B-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Mengapa hak dan kewajiban di rumah dan di sekolah harus dijalankan secara seimbang?",
+    "audio_text": "Mengapa hak dan kewajiban di rumah dan sekolah harus dijalankan secara seimbang?",
+    "options": [
+      "Agar tidak ada pihak yang dirugikan dan kehidupan bersama berjalan adil serta harmonis",
+      "Supaya anak hanya menerima hak tanpa pernah bekerja",
+      "Agar semua pekerjaan rumah hanya dikerjakan oleh orang tua",
+      "Supaya siswa boleh memilih pelajaran yang disukai saja"
+    ],
+    "answer": "Agar tidak ada pihak yang dirugikan dan kehidupan bersama berjalan adil serta harmonis",
+    "hint": "Jika semua orang hanya menuntut hak tanpa melakukan kewajiban, ketertiban akan rusak.",
+    "explanation": "Keseimbangan hak dan kewajiban menjamin keadilan dan keharmonisan di rumah maupun di sekolah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-uud-03-q9",
+    "skill_id": "pan-B-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Semua siswa berhak merasa aman dan diperlakukan baik di sekolah tanpa diejek atau diganggu. Untuk menjaga hak itu bagi seluruh teman, kewajiban kita adalah ...",
+    "audio_text": "Semua siswa berhak merasa aman di sekolah tanpa diejek. Apa kewajiban kita agar teman-teman merasa aman?",
+    "options": [
+      "Berkata santun, tidak mengejek, dan tidak melakukan perundungan kepada siapa pun",
+      "Membela hanya teman akrab saja saat ada yang diejek",
+      "Ikut tertawa jika ada teman yang tersandung di koridor",
+      "Menyembunyikan kotak pensil teman untuk bercanda"
+    ],
+    "answer": "Berkata santun, tidak mengejek, dan tidak melakukan perundungan kepada siapa pun",
+    "hint": "Hak kita untuk aman juga menjadi hak setiap teman di sekolah.",
+    "explanation": "Menghindari ejekan dan perundungan adalah kewajiban setiap warga sekolah agar seluruh siswa merasa aman.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-uud-03-q10",
+    "skill_id": "pan-B-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Di rumah, orang tua sedang berdiskusi menentukan kegiatan liburan keluarga. Salah satu hak anak dalam situasi tersebut adalah ...",
+    "audio_text": "Saat keluarga berdiskusi menentukan liburan, apa salah satu hak anak dalam keluarga?",
+    "options": [
+      "Menyampaikan pendapat atau usulan dengan sopan dan didengarkan keluarga",
+      "Memaksa tujuan wisata pilihannya harus disetujui saat itu juga",
+      "Marah dan tidak mau ikut jika pendapatnya berbeda",
+      "Menentukan seluruh anggaran belanja keluarga"
+    ],
+    "answer": "Menyampaikan pendapat atau usulan dengan sopan dan didengarkan keluarga",
+    "hint": "Anak berhak mengemukakan pendapat secara sopan dalam keluarga.",
+    "explanation": "Didengar pendapatnya adalah hak anak di rumah, sedangkan berbicara sopan dan menerima keputusan bersama adalah kewajibannya.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-uud-03-q11",
+    "skill_id": "pan-B-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Bima selalu menggunakan fasilitas lapangan olahraga sekolah, tetapi ia sering meninggalkan botol air minum kosong di pinggir lapangan. Sikap Bima menunjukkan ia ...",
+    "audio_text": "Bima sering memakai lapangan sekolah tetapi meninggalkan botol kosong di sana. Sikap Bima menunjukkan ia bagaimana?",
+    "options": [
+      "Sudah mengambil haknya memakai lapangan, tetapi melalaikan kewajiban menjaga kebersihan",
+      "Sudah menjalankan hak dan kewajiban dengan seimbang",
+      "Belum menerima haknya sebagai siswa di sekolah",
+      "Sedang membantu tugas petugas kebersihan sekolah"
+    ],
+    "answer": "Sudah mengambil haknya memakai lapangan, tetapi melalaikan kewajiban menjaga kebersihan",
+    "hint": "Menggunakan fasilitas adalah hak, sedangkan merawat kebersihannya adalah kewajiban.",
+    "explanation": "Menggunakan lapangan adalah hak siswa, namun membuang sampah pada tempatnya adalah kewajiban yang tidak boleh dilupakan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-uud-03-q12",
+    "skill_id": "pan-B-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Manakah pasangan yang tepat antara peran warga sekolah dan kewajibannya?",
+    "audio_text": "Manakah pasangan yang tepat antara peran warga sekolah dan kewajibannya?",
+    "options": [
+      "Guru berkewajiban mengajar dan membimbing, sedangkan siswa berkewajiban belajar dengan tekun",
+      "Siswa berkewajiban memberi nilai rapor, sedangkan guru berkewajiban menyapu lapangan",
+      "Penjaga sekolah berkewajiban memimpin upacara, sedangkan siswa berkewajiban membuat peraturan negara",
+      "Guru berkewajiban mengikuti piket kelas anak, sedangkan siswa hanya bermain"
+    ],
+    "answer": "Guru berkewajiban mengajar dan membimbing, sedangkan siswa berkewajiban belajar dengan tekun",
+    "hint": "Setiap warga sekolah memiliki peran serta kewajiban masing-masing yang saling melengkapi.",
+    "explanation": "Kewajiban guru adalah mengajar dan membimbing siswa, sementara kewajiban siswa adalah belajar dan menghormati guru.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-uud-03-q13",
+    "skill_id": "pan-B-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Ibu dan ayah bekerja keras setiap hari untuk memenuhi kebutuhan keluarga. Sebagai anak Kelas 4, cara paling bijak menghargai hak memperoleh tempat tinggal dan makanan di rumah adalah ...",
+    "audio_text": "Bagaimana cara paling bijak anak Kelas 4 menghargai hak memperoleh tempat tinggal dan makanan di rumah?",
+    "options": [
+      "Menghabiskan makanan yang diambil secukupnya, bersyukur, dan membantu pekerjaan ringan di rumah",
+      "Menyisakan nasi di piring setiap kali merasa bosan",
+      "Meminta makanan mahal setiap hari meski di rumah sudah ada masakan ibu",
+      "Menyerahkan semua kerapian meja makan kepada orang tua"
+    ],
+    "answer": "Menghabiskan makanan yang diambil secukupnya, bersyukur, dan membantu pekerjaan ringan di rumah",
+    "hint": "Rasa syukur atas hak yang diterima diwujudkan lewat sikap hemat dan rajin membantu.",
+    "explanation": "Tidak membuang makanan, bersyukur, dan membantu orang tua menunjukkan kesadaran anak akan kewajibannya di keluarga.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-B-uud-03-q14",
+    "skill_id": "pan-B-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Rani mendapat nilai ulangan Matematika lebih rendah daripada perkiraannya padahal ia merasa sudah menjawab beberapa soal dengan benar. Langkah yang paling tepat untuk memperjuangkan hak mendapat nilai adil adalah ...",
+    "audio_text": "Rani merasa ada hitungan nilai ulangannya yang keliru. Bagaimana cara paling tepat meminta pemeriksaan ulang kepada guru?",
+    "options": [
+      "Menemui guru setelah pelajaran dengan sopan untuk menanyakan bagian jawaban yang keliru",
+      "Menuduh guru tidak adil di depan seluruh teman sekelas",
+      "Mengubah sendiri angka nilai di lembar ulangan sebelum dibawa pulang",
+      "Merobek kertas ulangan karena merasa kecewa"
+    ],
+    "answer": "Menemui guru setelah pelajaran dengan sopan untuk menanyakan bagian jawaban yang keliru",
+    "hint": "Siswa berhak mendapat penjelasan nilai, namun wajib menyampaikannya dengan etika sopan.",
+    "explanation": "Bertanya kepada guru secara santun menggunakan hak memperoleh penilaian adil sekaligus menjalankan kewajiban menghormati guru.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-B-uud-03-q15",
+    "skill_id": "pan-B-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "match",
+    "prompt": "Pasangkan kegiatan anak di rumah berikut dengan jenisnya (Hak atau Kewajiban)!",
+    "audio_text": "Pasangkan kegiatan anak di rumah dengan Hak atau Kewajiban.",
+    "options": [
+      "Mendapat perawatan saat sedang demam=Hak anak di rumah",
+      "Membantu ibu merapikan meja makan=Kewajiban anak di rumah",
+      "Mematuhi nasihat orang tua=Kewajiban di keluarga"
+    ],
+    "answer": "Mendapat perawatan saat sedang demam=Hak anak di rumah|Membantu ibu merapikan meja makan=Kewajiban anak di rumah|Mematuhi nasihat orang tua=Kewajiban di keluarga",
+    "hint": "Bedakan hal yang diterima anak dan hal yang harus dilakukan anak.",
+    "explanation": "Mendapat perawatan adalah hak anak, sedangkan membantu orang tua dan mematuhi nasihat adalah kewajiban.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-uud-03-q16",
+    "skill_id": "pan-B-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "match",
+    "prompt": "Pasangkan hak siswa di sekolah berikut dengan kewajiban pasangannya!",
+    "audio_text": "Pasangkan setiap hak siswa di sekolah dengan kewajiban pasangannya.",
+    "options": [
+      "Meminjam buku perpustakaan=Merawat dan mengembalikan buku tepat waktu",
+      "Belajar di ruang kelas yang nyaman=Menjaga kebersihan dan ketenangan kelas",
+      "Mendapat pengajaran dari guru=Memperhatikan penjelasan guru dengan tertib"
+    ],
+    "answer": "Meminjam buku perpustakaan=Merawat dan mengembalikan buku tepat waktu|Belajar di ruang kelas yang nyaman=Menjaga kebersihan dan ketenangan kelas|Mendapat pengajaran dari guru=Memperhatikan penjelasan guru dengan tertib",
+    "hint": "Cocokkan masing-masing hak dengan tanggung jawab yang menjaganya.",
+    "explanation": "Setiap hak siswa di sekolah membutuhkan kewajiban siswa agar tetap berjalan adil bagi semua.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-uud-03-q17",
+    "skill_id": "pan-B-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "match",
+    "prompt": "Pasangkan pernyataan berikut dengan contoh sikap yang tepat di sekolah atau rumah!",
+    "audio_text": "Pasangkan pernyataan tentang hak dan kewajiban dengan contoh sikap yang tepat.",
+    "options": [
+      "Menjalankan kewajiban sebelum hak=Mengerjakan PR dulu sebelum bermain sepeda",
+      "Hak didengar pendapatnya=Mengusulkan ide lomba kelas dalam musyawarah",
+      "Menjaga fasilitas sekolah=Mematikan kipas angin kelas saat jam pulang"
+    ],
+    "answer": "Menjalankan kewajiban sebelum hak=Mengerjakan PR dulu sebelum bermain sepeda|Hak didengar pendapatnya=Mengusulkan ide lomba kelas dalam musyawarah|Menjaga fasilitas sekolah=Mematikan kipas angin kelas saat jam pulang",
+    "hint": "Perhatikan contoh tindakan di setiap pilihan kanan.",
+    "explanation": "Contoh nyata membantu kita mempraktikkan keseimbangan hak dan kewajiban setiap hari.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-uud-03-q18",
+    "skill_id": "pan-B-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "order",
+    "prompt": "Urutkan kegiatan anak sepulang sekolah agar kewajiban dan hak berjalan seimbang!",
+    "audio_text": "Urutkan kegiatan anak sepulang sekolah agar kewajiban dan hak berjalan seimbang.",
+    "options": [
+      "Bermain bersama teman setelah izin orang tua",
+      "Mengucap salam dan menyimpan sepatu serta tas pada tempatnya",
+      "Mengerjakan tugas sekolah atau mengulang pelajaran",
+      "Makan siang dan beristirahat sebentar"
+    ],
+    "answer": "Mengucap salam dan menyimpan sepatu serta tas pada tempatnya,Makan siang dan beristirahat sebentar,Mengerjakan tugas sekolah atau mengulang pelajaran,Bermain bersama teman setelah izin orang tua",
+    "hint": "Mulai saat tiba di rumah, istirahat dan makan, selesaikan tugas belajar, baru bermain.",
+    "explanation": "Urutan seimbang sepulang sekolah: merapikan perlengkapan, makan dan istirahat, belajar, lalu menikmati hak bermain.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-uud-03-q19",
+    "skill_id": "pan-B-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "order",
+    "prompt": "Urutkan langkah bertanggung jawab jika secara tidak sengaja memecahkan pot bunga di sekolah!",
+    "audio_text": "Urutkan langkah bertanggung jawab jika tidak sengaja memecahkan pot bunga di sekolah.",
+    "options": [
+      "Membersihkan pecahan pot dengan aman bersama teman atau petugas",
+      "Mengakui kesalahan dengan jujur kepada guru atau petugas sekolah",
+      "Berusaha mengganti atau merawat kembali tanaman bersama teman",
+      "Berhenti bermain di dekat pot dan mengamankan agar tidak ada yang terluka"
+    ],
+    "answer": "Berhenti bermain di dekat pot dan mengamankan agar tidak ada yang terluka,Mengakui kesalahan dengan jujur kepada guru atau petugas sekolah,Membersihkan pecahan pot dengan aman bersama teman atau petugas,Berusaha mengganti atau merawat kembali tanaman bersama teman",
+    "hint": "Utamakan keselamatan di sekitar pecahan, akui jujur, bersihkan, lalu perbaiki kerusakan.",
+    "explanation": "Tanggung jawab dimulai dari menjaga keselamatan teman, jujur melapor, membersihkan, dan memperbaiki kesalahan.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-B-uud-03-q20",
+    "skill_id": "pan-B-uud-03-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "order",
+    "prompt": "Urutkan tahapan menjalankan tugas piket kelas sebelum jam pelajaran dimulai!",
+    "audio_text": "Urutkan tahapan menjalankan tugas piket kelas sebelum pelajaran dimulai.",
+    "options": [
+      "Mencuci tangan dan duduk siap belajar bersama kelas",
+      "Datang lebih awal sebelum bel masuk berbunyi",
+      "Menyapu lantai serta merapikan papan tulis dan bangku",
+      "Membuang sampah yang terkumpul ke tempat sampah luar kelas"
+    ],
+    "answer": "Datang lebih awal sebelum bel masuk berbunyi,Menyapu lantai serta merapikan papan tulis dan bangku,Membuang sampah yang terkumpul ke tempat sampah luar kelas,Mencuci tangan dan duduk siap belajar bersama kelas",
+    "hint": "Mulai dari kedatangan di pagi hari hingga duduk rapi saat jam belajar.",
+    "explanation": "Urutan piket kelas yang rapi dimulai dari datang lebih awal, membersihkan ruang kelas, membuang sampah, lalu siap belajar.",
+    "difficulty": 3
+  }
+]

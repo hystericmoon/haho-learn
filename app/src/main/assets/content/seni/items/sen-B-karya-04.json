@@ -1,0 +1,27 @@
+{
+  "id": "sen-B-karya-04",
+  "cp_ref": "046/H/KR/2025:sen-B-menciptakan",
+  "title": "Tekstur Alam: Batu, Kulit Kayu, dan Daun",
+  "prompt": "Gambar tiga benda alam di dalam bingkai: batu kali halus, potongan kulit kayu kasar, dan sehelai daun bertulang jelas. Bedakan teksturnya menggunakan garis, titik, dan arsiran!",
+  "audio_text": "Ayo menggambar tiga tekstur alam di dalam bingkai! Tunjukkan perbedaan permukaan batu yang halus, kulit kayu yang berserat kasar, dan daun dengan urat yang rapi.",
+  "steps": [
+    "Bagi area di dalam bingkai menjadi tiga ruang untuk batu, batang kayu, dan daun.",
+    "Gambar bentuk batu bulat lonjong dan beri arsiran lembut agar permukaannya tampak halus.",
+    "Gambar potongan batang pohon, lalu isi dengan garis-garis panjang melengkung dan retakan kecil untuk tekstur kulit kayu.",
+    "Gambar sehelai daun lebar lengkap dengan tulang daun utama dan cabang urat daun yang simetris.",
+    "Warnai dengan gradasi abu-abu batu, cokelat kulit kayu, dan hijau segar pada daun."
+  ],
+  "guide_type": "frame",
+  "reflection_prompts": [
+    "Teknik garis apa yang kamu gunakan untuk membedakan kulit kayu dan batu halus?",
+    "Tekstur benda alam mana yang paling mirip dengan aslinya di sekolah atau di rumah?",
+    "Bagaimana warna gradasi membantu tekstur gambarmu terlihat nyata?"
+  ],
+  "reflection_tags": [
+    "Tekstur kayu terasa kasar",
+    "Tulang daun jelas",
+    "Arsiran batu lembut",
+    "Komposisi rapi",
+    "Suka eksplorasi alam"
+  ]
+}

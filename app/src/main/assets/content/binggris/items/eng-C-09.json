@@ -1,0 +1,322 @@
+[
+  {
+    "id": "eng-C-09-q1",
+    "skill_id": "eng-C-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "\"Last week, Siti went to Bandung.\" Arti ungkapan waktu 'last week' adalah ...",
+    "audio_text": "Last week, Siti went to Bandung.",
+    "options": ["Minggu lalu", "Minggu depan", "Hari ini", "Besok pagi"],
+    "answer": "Minggu lalu",
+    "hint": "'Last' menunjukkan waktu yang sudah lewat.",
+    "explanation": "Last week artinya minggu lalu, digunakan sebagai penanda waktu kalimat lampau.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-09-q2",
+    "skill_id": "eng-C-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "\"Two days ..., Udin visited his uncle's farm.\" Kata penanda lampau yang berarti 'yang lalu' adalah ...",
+    "audio_text": "Two days ago, Udin visited his uncle's farm.",
+    "options": ["ago", "next", "soon", "tomorrow"],
+    "answer": "ago",
+    "hint": "Kata ini diletakkan setelah jumlah waktu (two days ...).",
+    "explanation": "Ago berarti yang lalu. Two days ago = dua hari yang lalu.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-09-q3",
+    "skill_id": "eng-C-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "Dalam cerita liburan, frasa 'on the beach' berarti ...",
+    "audio_text": "We played sandcastles on the beach.",
+    "options": ["Di pantai", "Di gunung", "Di kebun teh", "Di museum"],
+    "answer": "Di pantai",
+    "hint": "Tempat dengan pasir dan ombak laut.",
+    "explanation": "Beach berarti pantai, jadi 'on the beach' artinya di pantai.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-09-q4",
+    "skill_id": "eng-C-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "\"We took many pictures at Borobudur Temple.\" Arti kata kerja 'took pictures' adalah ...",
+    "audio_text": "We took many pictures at Borobudur Temple.",
+    "options": [
+      "Mengambil foto",
+      "Menggambar peta",
+      "Membeli tiket",
+      "Menulis surat"
+    ],
+    "answer": "Mengambil foto",
+    "hint": "Pictures di tempat wisata artinya foto kenang-kenangan.",
+    "explanation": "Take pictures (lampau: took pictures) artinya mengambil foto atau memotret.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-09-q5",
+    "skill_id": "eng-C-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "Manakah ungkapan waktu yang cocok untuk kalimat Simple Past Tense (masa lampau)?",
+    "audio_text": "Which time expression is for the past tense? Yesterday.",
+    "options": ["Yesterday", "Next month", "Tomorrow", "Next year"],
+    "answer": "Yesterday",
+    "hint": "Pilih kata yang berarti hari sebelum hari ini.",
+    "explanation": "Yesterday (kemarin) dipakai untuk kejadian lampau, sedangkan yang lain untuk masa depan.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-09-q6",
+    "skill_id": "eng-C-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "\"My holiday in Malang was wonderful.\" Kata sifat 'wonderful' menunjukkan perasaan liburan yang ...",
+    "audio_text": "My holiday in Malang was wonderful.",
+    "options": [
+      "Sangat menyenangkan dan luar biasa",
+      "Sangat membosankan",
+      "Sangat melelahkan dan sedih",
+      "Sangat menakutkan"
+    ],
+    "answer": "Sangat menyenangkan dan luar biasa",
+    "hint": "Wonderful bernada positif untuk memuji pengalaman liburan.",
+    "explanation": "Wonderful berarti luar biasa atau sangat menyenangkan.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-09-q7",
+    "skill_id": "eng-C-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "match",
+    "prompt": "Pasangkan penanda waktu lampau (past time expressions) dengan artinya!",
+    "audio_text": "Match the past time expressions: yesterday, last night, last month, three years ago.",
+    "options": [
+      "yesterday=kemarin",
+      "last night=tadi malam",
+      "last month=bulan lalu",
+      "three years ago=tiga tahun yang lalu"
+    ],
+    "answer": "yesterday=kemarin|last night=tadi malam|last month=bulan lalu|three years ago=tiga tahun yang lalu",
+    "hint": "Night = malam, month = bulan, years = tahun.",
+    "explanation": "Keempat penanda waktu ini menandakan kegiatan sudah selesai di masa lalu.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-09-q8",
+    "skill_id": "eng-C-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "order",
+    "prompt": "Susun menjadi kalimat pembuka cerita liburan yang benar!",
+    "audio_text": "Arrange the sentence: Last holiday we visited Bali.",
+    "options": ["we", "Last holiday", "Bali.", "visited"],
+    "answer": "Last holiday,we,visited,Bali.",
+    "hint": "Mulai dari keterangan waktu 'Last holiday', lalu subjek, kata kerja lampau, dan nama tempat.",
+    "explanation": "Kalimat yang benar adalah \"Last holiday we visited Bali.\" (Liburan lalu kami mengunjungi Bali.).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-09-q9",
+    "skill_id": "eng-C-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "Baca cerita: \"Last holiday, Beni and his cousin went camping in the mountains. At night, they sat around a campfire and sang songs.\" Apa yang dilakukan Beni pada malam hari?",
+    "audio_text": "Beni and his cousin went camping. At night, they sat around a campfire and sang songs.",
+    "options": [
+      "Duduk di sekitar api unggun dan bernyanyi",
+      "Berenang di sungai yang dingin",
+      "Memancing ikan di danau",
+      "Tidur di dalam hotel berbintang"
+    ],
+    "answer": "Duduk di sekitar api unggun dan bernyanyi",
+    "hint": "Campfire adalah api unggun, sang adalah bentuk lampau dari sing.",
+    "explanation": "Pada malam hari (at night), mereka duduk mengelilingi api unggun (campfire) dan bernyanyi.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-09-q10",
+    "skill_id": "eng-C-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "Baca teks: \"On Sunday morning, Lina went to her grandmother's village in Solo. She fed the chickens and picked fresh vegetables in the garden.\" Kegiatan mana yang TIDAK dilakukan Lina?",
+    "audio_text": "Lina went to her grandmother's village. She fed the chickens and picked fresh vegetables.",
+    "options": [
+      "Menonton film di bioskop",
+      "Memberi makan ayam",
+      "Memetik sayuran segar",
+      "Mengunjungi desa neneknya"
+    ],
+    "answer": "Menonton film di bioskop",
+    "hint": "Fed the chickens = memberi makan ayam; picked fresh vegetables = memetik sayuran segar.",
+    "explanation": "Dalam bacaan, Lina ke desa nenek, memberi makan ayam, dan memetik sayur, tidak menonton bioskop.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-09-q11",
+    "skill_id": "eng-C-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "Dalam teks cerita (recount text), kata penghubung urutan kejadian seperti 'First', 'Next', dan 'Finally' berguna untuk ...",
+    "audio_text": "Time connectors like First, Next, and Finally show the order of events.",
+    "options": [
+      "Menunjukkan urutan peristiwa dari awal sampai akhir",
+      "Menanyakan harga tiket masuk tempat wisata",
+      "Menyebutkan ukuran dan berat oleh-oleh",
+      "Menolak ajakan teman dengan sopan"
+    ],
+    "answer": "Menunjukkan urutan peristiwa dari awal sampai akhir",
+    "hint": "First = pertama, Next = berikutnya, Finally = akhirnya.",
+    "explanation": "Kata penghubung urutan membantu pembaca memahami alur cerita liburan secara runtut.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-09-q12",
+    "skill_id": "eng-C-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "\"We stayed at a cozy homestay near the waterfall for two nights.\" Berapa lama mereka menginap?",
+    "audio_text": "We stayed at a cozy homestay near the waterfall for two nights.",
+    "options": ["Dua malam", "Dua minggu", "Satu malam", "Tiga hari"],
+    "answer": "Dua malam",
+    "hint": "Perhatikan frasa 'for two nights' di akhir kalimat.",
+    "explanation": "For two nights berarti selama dua malam.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-09-q13",
+    "skill_id": "eng-C-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "\"How was your trip to Semarang?\" Jawaban yang paling sesuai untuk pertanyaan tersebut adalah ...",
+    "audio_text": "How was your trip to Semarang? It was great and memorable.",
+    "options": [
+      "It was great and memorable.",
+      "I will go there next week.",
+      "It is five thousand rupiahs.",
+      "I go there every Monday."
+    ],
+    "answer": "It was great and memorable.",
+    "hint": "Pertanyaan memakai 'was' (lampau), jadi jawabannya juga memakai 'was'.",
+    "explanation": "\"How was your trip?\" menanyakan kesan perjalanan yang sudah berlalu, dijawab dengan \"It was great and memorable.\".",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-09-q14",
+    "skill_id": "eng-C-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "\"Before leaving Surabaya, Edo bought some lapis kukus as souvenirs.\" Kapan Edo membeli lapis kukus?",
+    "audio_text": "Before leaving Surabaya, Edo bought some lapis kukus as souvenirs.",
+    "options": [
+      "Sebelum meninggalkan Surabaya",
+      "Sesudah tiba di rumah",
+      "Saat baru tiba di stasiun awal",
+      "Dua minggu sebelum berangkat"
+    ],
+    "answer": "Sebelum meninggalkan Surabaya",
+    "hint": "Before = sebelum, leaving = meninggalkan.",
+    "explanation": "\"Before leaving Surabaya\" berarti sebelum meninggalkan Kota Surabaya.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-09-q15",
+    "skill_id": "eng-C-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "match",
+    "prompt": "Pasangkan kegiatan liburan dengan tempat wisatanya yang sesuai!",
+    "audio_text": "Match the holiday activities with the places: zoo, beach, museum, mountain.",
+    "options": [
+      "saw giraffes and elephants=at the zoo",
+      "built a sandcastle=on the beach",
+      "learned about old history=in the museum",
+      "enjoyed cool fresh air=on the mountain"
+    ],
+    "answer": "saw giraffes and elephants=at the zoo|built a sandcastle=on the beach|learned about old history=in the museum|enjoyed cool fresh air=on the mountain",
+    "hint": "Jerapah di kebun binatang, istana pasir di pantai, sejarah di museum, udara sejuk di gunung.",
+    "explanation": "Setiap tempat wisata memiliki kegiatan khas yang sering diceritakan dalam kisah liburan.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-09-q16",
+    "skill_id": "eng-C-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "order",
+    "prompt": "Susun menjadi kalimat penutup cerita liburan yang benar!",
+    "audio_text": "Arrange the sentence: We arrived home at 07.30 in the evening.",
+    "options": ["at 07.30", "We", "in the evening.", "arrived home"],
+    "answer": "We,arrived home,at 07.30,in the evening.",
+    "hint": "Mulai dengan 'We' + kata kerja + jam + keterangan malam.",
+    "explanation": "Kalimat yang benar adalah \"We arrived home at 07.30 in the evening.\" (Kami tiba di rumah pukul 07.30 malam.).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-09-q17",
+    "skill_id": "eng-C-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "Baca cerita: \"Last month, Dayu visited her aunt in Batu. First, they went to an apple orchard and picked red apples. Next, they ate warm bakso for lunch. Finally, they bought apple chips to bring home.\" Apa urutan kegiatan Dayu yang benar?",
+    "audio_text": "First, Dayu and her aunt picked red apples. Next, they ate warm bakso. Finally, they bought apple chips.",
+    "options": [
+      "Memetik apel → makan bakso → membeli keripik apel",
+      "Makan bakso → memetik apel → membeli keripik apel",
+      "Membeli keripik apel → memetik apel → makan bakso",
+      "Memetik apel → membeli keripik apel → makan bakso"
+    ],
+    "answer": "Memetik apel → makan bakso → membeli keripik apel",
+    "hint": "Ikuti kata penunjuk urutan: First, Next, dan Finally.",
+    "explanation": "Urutannya adalah memetik apel (first), makan bakso (next), lalu membeli keripik apel (finally).",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-C-09-q18",
+    "skill_id": "eng-C-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "mcq",
+    "prompt": "Baca kartu pos: \"Dear Rani, I had a great time in Lombok three days ago. The sea water was so clear that I could see colorful fish while snorkeling. Wish you were here! Love, Maya.\" Di mana Maya menulis cerita liburan ini dan apa yang membuatnya kagum?",
+    "audio_text": "Maya had a great time in Lombok three days ago. The sea water was clear and she saw colorful fish while snorkeling.",
+    "options": [
+      "Di Lombok, ia kagum pada air laut yang jernih dan ikan warna-warni",
+      "Di Bali, ia kagum pada ombak besar untuk berselancar",
+      "Di Lombok, ia sedih karena hujan turun sepanjang hari",
+      "Di Surabaya, ia melihat ikan di akuarium kota"
+    ],
+    "answer": "Di Lombok, ia kagum pada air laut yang jernih dan ikan warna-warni",
+    "hint": "Perhatikan nama pulau (Lombok) serta kalimat tentang 'sea water' dan 'colorful fish'.",
+    "explanation": "Maya berlibur di Lombok dan kagum melihat air laut jernih serta ikan warna-warni saat snorkeling.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-C-09-q19",
+    "skill_id": "eng-C-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "match",
+    "prompt": "Pasangkan bagian cerita liburan (recount text) dengan contoh kalimatnya!",
+    "audio_text": "Match the story parts: Orientation, Event 1, Event 2, Reorientation.",
+    "options": [
+      "Pembukaan (kapan dan ke mana)=Last Sunday, we went to Ragunan Zoo.",
+      "Kejadian pertama=First, we bought tickets at the gate.",
+      "Kejadian berikutnya=After that, we saw orangutans and tigers.",
+      "Penutup dan kesan=We were tired but very happy."
+    ],
+    "answer": "Pembukaan (kapan dan ke mana)=Last Sunday, we went to Ragunan Zoo.|Kejadian pertama=First, we bought tickets at the gate.|Kejadian berikutnya=After that, we saw orangutans and tigers.|Penutup dan kesan=We were tired but very happy.",
+    "hint": "Cerita liburan dimulai dari latar waktu/tempat, rangkaian kejadian, lalu perasaan penutup.",
+    "explanation": "Struktur recount text terdiri dari pembukaan (orientation), urutan kejadian (events), dan penutup (reorientation).",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-C-09-q20",
+    "skill_id": "eng-C-09-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-membaca",
+    "type": "order",
+    "prompt": "Susun potongan kalimat menjadi cerita liburan dengan keterangan waktu di akhir kalimat!",
+    "audio_text": "Arrange the sentence: My family went to Surabaya two weeks ago.",
+    "options": ["went to", "two weeks ago.", "My family", "Surabaya"],
+    "answer": "My family,went to,Surabaya,two weeks ago.",
+    "hint": "Subjek (My family) + went to + nama kota + keterangan waktu lampau.",
+    "explanation": "Kalimat yang benar adalah \"My family went to Surabaya two weeks ago.\" (Keluargaku pergi ke Surabaya dua minggu yang lalu.).",
+    "difficulty": 3
+  }
+]
