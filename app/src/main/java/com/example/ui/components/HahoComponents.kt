@@ -1,11 +1,15 @@
 package com.example.ui.components
 
 import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.core.CubicBezierEasing
 import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
 import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.scaleIn
 import androidx.compose.animation.slideInVertically
+import androidx.compose.animation.slideOutVertically
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -22,14 +26,13 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.defaultMinSize
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.offset
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.sizeIn
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
@@ -49,48 +52,133 @@ import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.graphics.vector.ImageVector
-import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.stateDescription
-import androidx.compose.ui.semantics.selected
+import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.example.ui.theme.AquaPrimary
+import com.example.ui.theme.BlushPeach
+import com.example.ui.theme.BorderWarm
+import com.example.ui.theme.ChartreuseLime
 import com.example.ui.theme.DisabledFill
 import com.example.ui.theme.DisabledInk
-import com.example.ui.theme.FeedbackCorrectAccent
 import com.example.ui.theme.FeedbackCorrectBg
 import com.example.ui.theme.FeedbackRetryAccent
 import com.example.ui.theme.FeedbackRetryBg
+import com.example.ui.theme.FiveStripeColors
 import com.example.ui.theme.HahoTokens
-import com.example.ui.theme.InkPurple
-import com.example.ui.theme.InkPurpleMuted
-import com.example.ui.theme.KomoGreen
-import com.example.ui.theme.PastelButter
-import com.example.ui.theme.PastelSky
-import com.example.ui.theme.PaperWarm
-import com.example.ui.theme.SunYellow
+import com.example.ui.theme.InkBlack
+import com.example.ui.theme.InkMuted
+import com.example.ui.theme.InkNavy
+import com.example.ui.theme.MarigoldAmber
+import com.example.ui.theme.PeriwinkleBlue
+import com.example.ui.theme.SunnyYellow
 import com.example.ui.theme.SurfaceMuted
 import com.example.ui.theme.SurfaceWhite
+import com.example.ui.theme.TerracottaCoral
+
+// Emil Design Eng strong ease-out curve for crisp, responsive micro-interactions
+val StudioEaseOut = CubicBezierEasing(0.23f, 1f, 0.32f, 1f)
 
 /**
- * Tactile Ransel Stiker Tile (Card) with thick #2A1B4A outline and hard offset shadow.
- * Supports clickable press-down shift or static presentation.
+ * Signature MY STELLA 5-color segmented divider stripe placed cleanly beneath crisp white headers.
+ */
+@Composable
+fun FiveColorStripe(
+    modifier: Modifier = Modifier,
+    height: Dp = HahoTokens.StripeHeight
+) {
+    Row(modifier = modifier.fillMaxWidth().height(height)) {
+        FiveStripeColors.forEach { color ->
+            Box(
+                modifier = Modifier
+                    .weight(1f)
+                    .fillMaxHeight()
+                    .background(color)
+            )
+        }
+    }
+}
+
+/**
+ * Minimalist 4-shape Bauhaus brand emblem paired with the plain solid-navy Sour Gummy wordmark.
+ */
+@Composable
+fun HahoBrandMark(
+    modifier: Modifier = Modifier,
+    iconSize: Dp = 26.dp,
+    titleStyle: TextStyle = MaterialTheme.typography.titleLarge,
+    titleColor: Color = InkNavy
+) {
+    Row(
+        modifier = modifier,
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(10.dp)
+    ) {
+        Canvas(modifier = Modifier.size(iconSize)) {
+            val half = size.minDimension / 2f
+            val gap = size.minDimension * 0.08f
+            val cell = half - gap / 2f
+            // Top-left: Aqua rounded square
+            drawRoundRect(
+                color = AquaPrimary,
+                topLeft = Offset.Zero,
+                size = Size(cell, cell),
+                cornerRadius = CornerRadius(cell * 0.25f, cell * 0.25f)
+            )
+            // Top-right: Terracotta circle
+            drawCircle(
+                color = TerracottaCoral,
+                radius = cell / 2f,
+                center = Offset(half + gap / 2f + cell / 2f, cell / 2f)
+            )
+            // Bottom-left: Marigold quarter/rounded square
+            drawRoundRect(
+                color = MarigoldAmber,
+                topLeft = Offset(0f, half + gap / 2f),
+                size = Size(cell, cell),
+                cornerRadius = CornerRadius(cell * 0.5f, cell * 0.5f)
+            )
+            // Bottom-right: Periwinkle triangle
+            val tri = Path().apply {
+                moveTo(half + gap / 2f + cell / 2f, half + gap / 2f)
+                lineTo(size.width, size.height)
+                lineTo(half + gap / 2f, size.height)
+                close()
+            }
+            drawPath(tri, color = PeriwinkleBlue)
+        }
+        Text(
+            text = "Haho Learn",
+            style = titleStyle,
+            color = titleColor,
+            maxLines = 1
+        )
+    }
+}
+
+/**
+ * Clean flat studio card/tile with subtle border & optional instant touch-down press physics.
  */
 @Composable
 fun HahoTile(
     modifier: Modifier = Modifier,
     fillColor: Color = SurfaceWhite,
-    borderColor: Color = InkPurple,
+    borderColor: Color = BorderWarm,
     cornerRadius: Dp = HahoTokens.RadiusMedium,
-    shadowSize: Dp = HahoTokens.ShadowMedium,
+    shadowSize: Dp = HahoTokens.ShadowSmall,
     contentPadding: PaddingValues = PaddingValues(16.dp),
     enabled: Boolean = true,
     onClick: (() -> Unit)? = null,
@@ -98,20 +186,30 @@ fun HahoTile(
 ) {
     val interactionSource = remember { MutableInteractionSource() }
     val isPressed by interactionSource.collectIsPressedAsState()
+    val scale by animateFloatAsState(
+        targetValue = if (isPressed && onClick != null && enabled) 0.98f else 1f,
+        animationSpec = tween(durationMillis = 110, easing = StudioEaseOut),
+        label = "tile_scale"
+    )
     val pressOffset by animateDpAsState(
-        targetValue = if (isPressed && onClick != null && enabled) shadowSize - 1.dp else 0.dp,
-        animationSpec = tween(durationMillis = 70),
+        targetValue = if (isPressed && onClick != null && enabled) shadowSize.coerceAtMost(2.dp) else 0.dp,
+        animationSpec = tween(durationMillis = 100, easing = StudioEaseOut),
         label = "tile_press"
     )
 
     val effectiveFill = if (enabled) fillColor else DisabledFill
+    val effectiveShadow = if (onClick != null) shadowSize else shadowSize.coerceAtMost(2.dp)
+    val lipColor = if (borderColor == InkNavy) InkNavy.copy(alpha = 0.85f) else BorderWarm
 
     Box(
         modifier = modifier
-            .padding(end = shadowSize, bottom = shadowSize)
+            .graphicsLayer {
+                scaleX = scale
+                scaleY = scale
+            }
+            .padding(bottom = effectiveShadow)
             .then(
                 if (onClick != null) {
-                    // sizeIn (not defaultMinSize) so an outer heightIn() cannot shrink the target below 48dp
                     Modifier.sizeIn(minWidth = HahoTokens.TouchTargetMin, minHeight = HahoTokens.TouchTargetMin)
                 } else {
                     Modifier.defaultMinSize(minWidth = HahoTokens.TouchTargetMin, minHeight = HahoTokens.TouchTargetMin)
@@ -120,10 +218,11 @@ fun HahoTile(
             .ranselStickerSurface(
                 fillColor = effectiveFill,
                 borderColor = borderColor,
-                shadowColor = borderColor,
+                shadowColor = lipColor,
                 cornerRadius = cornerRadius,
-                shadowOffsetX = shadowSize,
-                shadowOffsetY = shadowSize,
+                borderWidth = if (borderColor == InkNavy) HahoTokens.OutlineStandard else HahoTokens.OutlineThin,
+                shadowOffsetX = 0.dp,
+                shadowOffsetY = effectiveShadow,
                 pressedOffset = pressOffset
             )
             .clip(RoundedCornerShape(cornerRadius))
@@ -140,7 +239,6 @@ fun HahoTile(
                     Modifier
                 }
             )
-            .offset(x = pressOffset, y = pressOffset)
             .padding(contentPadding)
     ) {
         content()
@@ -148,43 +246,64 @@ fun HahoTile(
 }
 
 /**
- * Chunky tactile Ransel Stiker Button with press-down depth.
+ * Tactile studio pill button (Chicago Montessori / Bunky / Limbus spirit).
+ * Responds instantaneously on pointer-down with scale(0.97f) + tactile lip press.
  */
 @Composable
 fun HahoButton(
     text: String,
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
-    fillColor: Color = SunYellow,
-    textColor: Color = InkPurple,
+    fillColor: Color = InkBlack,
+    textColor: Color = Color.Unspecified,
     leadingIcon: ImageVector? = null,
     trailingIcon: ImageVector? = null,
     enabled: Boolean = true,
-    shadowSize: Dp = HahoTokens.ShadowMedium,
-    cornerRadius: Dp = HahoTokens.RadiusMedium,
-    contentPadding: PaddingValues = PaddingValues(horizontal = 22.dp, vertical = 14.dp)
+    shadowSize: Dp = HahoTokens.ShadowSmall,
+    cornerRadius: Dp = HahoTokens.RadiusPill,
+    contentPadding: PaddingValues = PaddingValues(horizontal = 24.dp, vertical = 14.dp),
+    borderColor: Color? = null
 ) {
     val interactionSource = remember { MutableInteractionSource() }
     val isPressed by interactionSource.collectIsPressedAsState()
-    val pressOffset by animateDpAsState(
-        targetValue = if (isPressed && enabled) shadowSize - 1.dp else 0.dp,
-        animationSpec = tween(durationMillis = 65),
-        label = "btn_press"
+    val scale by animateFloatAsState(
+        targetValue = if (isPressed && enabled) 0.97f else 1f,
+        animationSpec = tween(durationMillis = 120, easing = StudioEaseOut),
+        label = "btn_scale"
     )
     val bgColor = if (enabled) fillColor else DisabledFill
-    val fgColor = if (enabled) textColor else DisabledInk
+    val resolvedTextColor = if (textColor != Color.Unspecified) {
+        textColor
+    } else {
+        if (fillColor.luminance() > 0.34f) InkNavy else SurfaceWhite
+    }
+    val fgColor = if (enabled) resolvedTextColor else DisabledInk
+    val isDarkSolid = bgColor == InkBlack || bgColor == InkNavy
+    val effectiveBorder = borderColor ?: if (isDarkSolid) Color.Transparent else InkNavy
+    val effectiveBorderWidth = if (effectiveBorder == Color.Transparent) 0.dp else HahoTokens.OutlineStandard
+    val effectiveLip = if (isDarkSolid || !enabled) 0.dp else shadowSize.coerceAtMost(3.dp)
+    val pressOffset by animateDpAsState(
+        targetValue = if (isPressed && enabled && effectiveLip > 0.dp) effectiveLip - 1.dp else 0.dp,
+        animationSpec = tween(durationMillis = 100, easing = StudioEaseOut),
+        label = "btn_lip"
+    )
 
     Box(
         modifier = modifier
-            .padding(end = shadowSize, bottom = shadowSize)
+            .graphicsLayer {
+                scaleX = scale
+                scaleY = scale
+            }
+            .padding(bottom = effectiveLip)
             .sizeIn(minWidth = HahoTokens.TouchTargetMin, minHeight = 52.dp)
             .ranselStickerSurface(
                 fillColor = bgColor,
-                borderColor = InkPurple,
-                shadowColor = InkPurple,
+                borderColor = effectiveBorder,
+                shadowColor = InkNavy,
                 cornerRadius = cornerRadius,
-                shadowOffsetX = shadowSize,
-                shadowOffsetY = shadowSize,
+                borderWidth = effectiveBorderWidth,
+                shadowOffsetX = 0.dp,
+                shadowOffsetY = effectiveLip,
                 pressedOffset = pressOffset
             )
             .clip(RoundedCornerShape(cornerRadius))
@@ -195,7 +314,6 @@ fun HahoButton(
                 role = Role.Button,
                 onClick = onClick
             )
-            .offset(x = pressOffset, y = pressOffset)
             .padding(contentPadding),
         contentAlignment = Alignment.Center
     ) {
@@ -208,7 +326,7 @@ fun HahoButton(
                     imageVector = leadingIcon,
                     contentDescription = null,
                     tint = fgColor,
-                    modifier = Modifier.size(22.dp)
+                    modifier = Modifier.size(20.dp)
                 )
                 Spacer(Modifier.width(8.dp))
             }
@@ -226,7 +344,7 @@ fun HahoButton(
                     imageVector = trailingIcon,
                     contentDescription = null,
                     tint = fgColor,
-                    modifier = Modifier.size(22.dp)
+                    modifier = Modifier.size(20.dp)
                 )
             }
         }
@@ -234,7 +352,7 @@ fun HahoButton(
 }
 
 /**
- * Circular tactile sticker icon button (minimum 48dp touch target).
+ * Limbus Studio Electro style circular icon button (minimum 48dp touch target, instant touch-down).
  */
 @Composable
 fun HahoIconButton(
@@ -243,68 +361,67 @@ fun HahoIconButton(
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
     fillColor: Color = SurfaceWhite,
-    iconTint: Color = InkPurple,
+    iconTint: Color = InkNavy,
     size: Dp = 48.dp,
     enabled: Boolean = true
 ) {
     val interactionSource = remember { MutableInteractionSource() }
     val isPressed by interactionSource.collectIsPressedAsState()
-    val shadow = HahoTokens.ShadowSmall
-    val pressOffset by animateDpAsState(
-        targetValue = if (isPressed && enabled) shadow - 1.dp else 0.dp,
-        animationSpec = tween(durationMillis = 65),
-        label = "icon_btn_press"
+    val scale by animateFloatAsState(
+        targetValue = if (isPressed && enabled) 0.94f else 1f,
+        animationSpec = tween(durationMillis = 110, easing = StudioEaseOut),
+        label = "icon_scale"
     )
+    val bgColor = if (enabled) fillColor else DisabledFill
+    val showBorder = bgColor == SurfaceWhite || bgColor == Color(0xFFFEF9EB)
+
     Box(
         modifier = modifier
-            .padding(end = shadow, bottom = shadow)
+            .graphicsLayer {
+                scaleX = scale
+                scaleY = scale
+            }
             .size(size)
-            .ranselStickerSurface(
-                fillColor = if (enabled) fillColor else DisabledFill,
-                borderColor = InkPurple,
-                shadowColor = InkPurple,
-                cornerRadius = size / 2,
-                borderWidth = 2.5.dp,
-                shadowOffsetX = shadow,
-                shadowOffsetY = shadow,
-                pressedOffset = pressOffset
-            )
             .clip(CircleShape)
+            .background(bgColor, CircleShape)
+            .then(
+                if (showBorder) Modifier.border(HahoTokens.OutlineStandard, InkNavy, CircleShape)
+                else Modifier
+            )
             .clickable(
                 interactionSource = interactionSource,
                 indication = null,
                 enabled = enabled,
                 role = Role.Button,
                 onClick = onClick
-            )
-            .offset(x = pressOffset, y = pressOffset),
+            ),
         contentAlignment = Alignment.Center
     ) {
         Icon(
             imageVector = icon,
             contentDescription = contentDescription,
             tint = if (enabled) iconTint else DisabledInk,
-            modifier = Modifier.size(24.dp)
+            modifier = Modifier.size(22.dp)
         )
     }
 }
 
 /**
- * Thick-outlined Ransel Stiker Progress Bar with subtle highlight band.
+ * Clean Bauhaus pill progress bar (zero heavy offset shadows, crisp smooth fill).
  */
 @Composable
 fun HahoProgressBar(
     progress: Float,
     modifier: Modifier = Modifier,
-    fillColor: Color = KomoGreen,
-    trackColor: Color = SurfaceWhite,
-    height: Dp = 20.dp,
+    fillColor: Color = PeriwinkleBlue,
+    trackColor: Color = SurfaceMuted,
+    height: Dp = 14.dp,
     label: String? = null
 ) {
     val clamped = progress.coerceIn(0f, 1f)
     val animatedProgress by animateFloatAsState(
         targetValue = clamped,
-        animationSpec = tween(durationMillis = 260),
+        animationSpec = tween(durationMillis = 240, easing = StudioEaseOut),
         label = "progress_fill"
     )
 
@@ -319,92 +436,54 @@ fun HahoProgressBar(
                 .height(height)
                 .semantics { contentDescription = "Capaian ${(clamped * 100).toInt()} persen" }
         ) {
-            val strokePx = 2.8.dp.toPx()
-            val shadowPx = 3.dp.toPx()
             val radius = CornerRadius(size.height / 2f, size.height / 2f)
-
-            // Offset hard shadow
-            drawRoundRect(
-                color = InkPurple,
-                topLeft = Offset(shadowPx, shadowPx),
-                size = Size(size.width - shadowPx, size.height - shadowPx),
-                cornerRadius = radius
-            )
-
-            val barWidth = size.width - shadowPx
-            val barHeight = size.height - shadowPx
-
-            // Track
             drawRoundRect(
                 color = trackColor,
                 topLeft = Offset.Zero,
-                size = Size(barWidth, barHeight),
+                size = size,
                 cornerRadius = radius
             )
-
-            // Fill
-            val fillWidth = (barWidth * animatedProgress).coerceAtLeast(
-                if (animatedProgress > 0f) barHeight else 0f
+            val fillWidth = (size.width * animatedProgress).coerceAtLeast(
+                if (animatedProgress > 0f) size.height else 0f
             )
             if (fillWidth > 0f) {
                 drawRoundRect(
                     color = fillColor,
                     topLeft = Offset.Zero,
-                    size = Size(fillWidth.coerceAtMost(barWidth), barHeight),
+                    size = Size(fillWidth.coerceAtMost(size.width), size.height),
                     cornerRadius = radius
                 )
-                // Crisp sticker shine stripe
-                drawRoundRect(
-                    color = Color.White.copy(alpha = 0.35f),
-                    topLeft = Offset(barHeight * 0.35f, barHeight * 0.22f),
-                    size = Size(
-                        (fillWidth - barHeight * 0.7f).coerceAtLeast(0f),
-                        barHeight * 0.22f
-                    ),
-                    cornerRadius = CornerRadius(barHeight * 0.15f, barHeight * 0.15f)
-                )
             }
-
-            // Thick border
-            drawRoundRect(
-                color = InkPurple,
-                topLeft = Offset(strokePx / 2f, strokePx / 2f),
-                size = Size(barWidth - strokePx, barHeight - strokePx),
-                cornerRadius = radius,
-                style = Stroke(width = strokePx)
-            )
         }
 
         if (label != null) {
             Text(
                 text = label,
-                style = MaterialTheme.typography.labelLarge,
-                color = InkPurple
+                style = MaterialTheme.typography.labelMedium,
+                color = InkNavy
             )
         }
     }
 }
 
 /**
- * Die-cut white-bordered sticker pill badge for CP tags, stars, kelas, and rewards.
+ * Crisp flat studio pill badge (zero noisy double borders).
  */
 @Composable
 fun HahoStickerBadge(
     text: String,
     modifier: Modifier = Modifier,
-    fillColor: Color = PastelButter,
+    fillColor: Color = SunnyYellow,
     icon: ImageVector? = null,
-    iconTint: Color = InkPurple
+    iconTint: Color = InkNavy,
+    textColor: Color = InkNavy
 ) {
     Row(
         modifier = modifier
-            .background(SurfaceWhite, RoundedCornerShape(HahoTokens.RadiusPill))
-            .padding(2.dp)
-            .background(fillColor, RoundedCornerShape(HahoTokens.RadiusPill))
-            .border(2.dp, InkPurple, RoundedCornerShape(HahoTokens.RadiusPill))
-            .padding(horizontal = 12.dp, vertical = 5.dp),
+            .background(fillColor, CircleShape)
+            .padding(horizontal = 13.dp, vertical = 6.dp),
         verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(5.dp)
+        horizontalArrangement = Arrangement.spacedBy(6.dp)
     ) {
         if (icon != null) {
             Icon(
@@ -417,7 +496,7 @@ fun HahoStickerBadge(
         Text(
             text = text,
             style = MaterialTheme.typography.labelMedium,
-            color = InkPurple,
+            color = textColor,
             maxLines = 1,
             overflow = TextOverflow.Ellipsis
         )
@@ -425,9 +504,9 @@ fun HahoStickerBadge(
 }
 
 /**
- * Ransel Stiker Feedback Sheet shown after answering a practice item.
- * Includes Komo's faceless reaction pose, encouraging message, step-by-step explanation,
- * CP reference badge, and Next/Finish button.
+ * Energetic Chartreuse Lime (#DDE062) / Blush Peach (#F5C5A8) Feedback Banner.
+ * Enters from scale 0.96f + slide in 220ms ease-out; exits faster (150ms).
+ * Pairs 100%-inanimate Perahu Kertas Komo + icon + clear Bahasa Indonesia + sharp Jet Black pill CTA.
  */
 @Composable
 fun HahoFeedbackSheet(
@@ -438,34 +517,42 @@ fun HahoFeedbackSheet(
     buttonLabel: String,
     onContinue: () -> Unit,
     modifier: Modifier = Modifier,
-    /** Tablet layouts ask for a bigger continue button. */
     buttonMinHeight: Dp = Dp.Unspecified,
-    /** Tablet layouts: 22sp title, 18sp explanation, 72dp Komo; narrow sheets stack the button below. */
     large: Boolean = false
 ) {
     val buttonSize = if (buttonMinHeight != Dp.Unspecified) {
-        Modifier.heightIn(min = buttonMinHeight + HahoTokens.ShadowMedium)
+        Modifier.heightIn(min = buttonMinHeight)
     } else Modifier
+
     AnimatedVisibility(
         visible = visible,
-        enter = slideInVertically(initialOffsetY = { it / 2 }) + fadeIn(tween(180)),
+        enter = slideInVertically(
+            initialOffsetY = { it / 3 },
+            animationSpec = tween(220, easing = StudioEaseOut)
+        ) + scaleIn(
+            initialScale = 0.96f,
+            animationSpec = tween(220, easing = StudioEaseOut)
+        ) + fadeIn(tween(180)),
+        exit = slideOutVertically(
+            targetOffsetY = { it / 3 },
+            animationSpec = tween(150, easing = StudioEaseOut)
+        ) + fadeOut(tween(140)),
         modifier = modifier
     ) {
         val sheetBg = if (isCorrect) FeedbackCorrectBg else FeedbackRetryBg
-        val buttonBg = if (isCorrect) FeedbackCorrectAccent else FeedbackRetryAccent
-        val title = if (isCorrect) "Masyaallah, tepat!" else "Hampir tepat! Yuk, lihat caranya."
+        val title = if (isCorrect) "Hebat sekali!" else "Hampir tepat! Yuk, lihat caranya."
 
-        HahoTile(
-            fillColor = sheetBg,
-            cornerRadius = HahoTokens.RadiusLarge,
-            shadowSize = HahoTokens.ShadowLarge,
-            contentPadding = PaddingValues(horizontal = 16.dp, vertical = 14.dp),
+        Box(
             modifier = Modifier
                 .fillMaxWidth()
+                .clip(RoundedCornerShape(HahoTokens.RadiusLarge))
+                .background(sheetBg)
+                .border(HahoTokens.OutlineStandard, InkNavy, RoundedCornerShape(HahoTokens.RadiusLarge))
+                .padding(horizontal = 20.dp, vertical = 16.dp)
                 .testTag("feedback_sheet")
         ) {
             BoxWithConstraints(modifier = Modifier.fillMaxWidth()) {
-                val isWide = maxWidth >= (if (large) 640.dp else 520.dp)
+                val isWide = maxWidth >= (if (large) 620.dp else 500.dp)
                 if (isWide) {
                     Row(
                         modifier = Modifier.fillMaxWidth(),
@@ -474,9 +561,9 @@ fun HahoFeedbackSheet(
                     ) {
                         KomoMascot(
                             pose = if (isCorrect) KomoPose.CHEERING else KomoPose.TRY_AGAIN,
-                            size = 72.dp,
+                            size = 64.dp,
                             animate = false,
-                            contentDesc = if (isCorrect) "Komo bersorak" else "Komo menyemangati"
+                            contentDesc = if (isCorrect) "Perahu Komo bersinar" else "Perahu Komo menyemangati"
                         )
 
                         Column(
@@ -490,38 +577,38 @@ fun HahoFeedbackSheet(
                                 Icon(
                                     imageVector = if (isCorrect) Icons.Rounded.CheckCircle else Icons.Rounded.Lightbulb,
                                     contentDescription = null,
-                                    tint = if (isCorrect) KomoGreen else FeedbackRetryAccent,
+                                    tint = if (isCorrect) InkBlack else FeedbackRetryAccent,
                                     modifier = Modifier.size(22.dp)
                                 )
                                 Text(
                                     text = title,
-                                    style = if (large) MaterialTheme.typography.headlineSmall.copy(fontSize = 24.sp, lineHeight = 30.sp)
+                                    style = if (large) MaterialTheme.typography.headlineSmall.copy(fontSize = 24.sp, lineHeight = 29.sp)
                                     else MaterialTheme.typography.headlineSmall,
-                                    color = InkPurple
+                                    color = InkBlack
                                 )
                             }
                             Text(
                                 text = explanation,
                                 style = (if (large) MaterialTheme.typography.bodyLarge.copy(fontSize = 18.sp, lineHeight = 26.sp)
                                 else MaterialTheme.typography.bodyMedium).copy(fontWeight = FontWeight.SemiBold),
-                                color = InkPurple
+                                color = InkNavy
                             )
                         }
 
                         HahoButton(
                             text = buttonLabel,
                             onClick = onContinue,
-                            fillColor = buttonBg,
-                            textColor = InkPurple,
+                            fillColor = InkBlack,
+                            textColor = SurfaceWhite,
                             modifier = buttonSize
-                                .then(if (large) Modifier.widthIn(min = 200.dp) else Modifier)
+                                .then(if (large) Modifier.widthIn(min = 180.dp) else Modifier)
                                 .testTag("feedback_continue_button")
                         )
                     }
                 } else {
                     Column(
                         modifier = Modifier.fillMaxWidth(),
-                        verticalArrangement = Arrangement.spacedBy(10.dp)
+                        verticalArrangement = Arrangement.spacedBy(12.dp)
                     ) {
                         Row(
                             modifier = Modifier.fillMaxWidth(),
@@ -530,9 +617,9 @@ fun HahoFeedbackSheet(
                         ) {
                             KomoMascot(
                                 pose = if (isCorrect) KomoPose.CHEERING else KomoPose.TRY_AGAIN,
-                                size = if (large) 72.dp else 54.dp,
+                                size = if (large) 62.dp else 50.dp,
                                 animate = false,
-                                contentDesc = if (isCorrect) "Komo bersorak" else "Komo menyemangati"
+                                contentDesc = if (isCorrect) "Perahu Komo bersinar" else "Perahu Komo menyemangati"
                             )
                             Column(
                                 modifier = Modifier.weight(1f),
@@ -545,29 +632,29 @@ fun HahoFeedbackSheet(
                                     Icon(
                                         imageVector = if (isCorrect) Icons.Rounded.CheckCircle else Icons.Rounded.Lightbulb,
                                         contentDescription = null,
-                                        tint = if (isCorrect) KomoGreen else FeedbackRetryAccent,
-                                        modifier = Modifier.size(if (large) 26.dp else 20.dp)
+                                        tint = if (isCorrect) InkBlack else FeedbackRetryAccent,
+                                        modifier = Modifier.size(if (large) 24.dp else 20.dp)
                                     )
                                     Text(
                                         text = title,
-                                        style = if (large) MaterialTheme.typography.titleLarge.copy(fontSize = 22.sp, lineHeight = 28.sp)
+                                        style = if (large) MaterialTheme.typography.titleLarge.copy(fontSize = 22.sp, lineHeight = 27.sp)
                                         else MaterialTheme.typography.titleMedium,
-                                        color = InkPurple
+                                        color = InkBlack
                                     )
                                 }
                                 Text(
                                     text = explanation,
                                     style = (if (large) MaterialTheme.typography.bodyLarge.copy(fontSize = 18.sp, lineHeight = 26.sp)
                                     else MaterialTheme.typography.bodySmall).copy(fontWeight = FontWeight.SemiBold),
-                                    color = InkPurple
+                                    color = InkNavy
                                 )
                             }
                         }
                         HahoButton(
                             text = buttonLabel,
                             onClick = onContinue,
-                            fillColor = buttonBg,
-                            textColor = InkPurple,
+                            fillColor = InkBlack,
+                            textColor = SurfaceWhite,
                             modifier = buttonSize
                                 .fillMaxWidth()
                                 .testTag("feedback_continue_button")
@@ -579,14 +666,12 @@ fun HahoFeedbackSheet(
     }
 }
 
-
 /** Visual state of one answer option after (or before) the answer is checked. */
 enum class AnswerOptionState { IDLE, SELECTED, CORRECT, WRONG, DIMMED }
 
 /**
- * Shared multiple-choice option tile. After checking, the correct option gets a green tint plus a
- * check icon, the child's wrong pick gets an orange tint plus a close icon, and the rest fade back.
- * Colour is never the only signal: icon and semantics state carry the same information.
+ * Crisp Bauhaus multiple-choice answer tile (Limbus + Chicago Montessori aesthetic).
+ * Selected & correct tiles pop into vibrant Sunlit Aqua (#74C0C0) paired with a crisp checkmark circle.
  */
 @Composable
 fun HahoAnswerOption(
@@ -597,28 +682,34 @@ fun HahoAnswerOption(
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
     textStyle: TextStyle = MaterialTheme.typography.titleLarge,
-    badgeSize: Dp = 34.dp,
-    contentPadding: PaddingValues = PaddingValues(horizontal = 16.dp, vertical = 14.dp),
-    /** Tablet tiles: minimum visible height; content is centred vertically inside it. */
+    badgeSize: Dp = 36.dp,
+    contentPadding: PaddingValues = PaddingValues(horizontal = 18.dp, vertical = 14.dp),
     minHeight: Dp = Dp.Unspecified
 ) {
     val fill = when (optionState) {
-        AnswerOptionState.CORRECT -> FeedbackCorrectBg
-        AnswerOptionState.WRONG -> FeedbackRetryBg
-        AnswerOptionState.SELECTED -> PastelSky
+        AnswerOptionState.CORRECT -> AquaPrimary
+        AnswerOptionState.WRONG -> BlushPeach
+        AnswerOptionState.SELECTED -> AquaPrimary
         AnswerOptionState.DIMMED -> SurfaceMuted
         AnswerOptionState.IDLE -> SurfaceWhite
     }
-    val inkColor = if (optionState == AnswerOptionState.DIMMED) InkPurpleMuted else InkPurple
+    val borderColor = when (optionState) {
+        AnswerOptionState.DIMMED -> BorderWarm
+        AnswerOptionState.WRONG -> TerracottaCoral
+        else -> InkNavy
+    }
+    val inkColor = if (optionState == AnswerOptionState.DIMMED) InkMuted else InkNavy
     val stateText = when (optionState) {
         AnswerOptionState.CORRECT -> "Jawaban benar"
         AnswerOptionState.WRONG -> "Jawabanmu, belum tepat"
         else -> null
     }
+
     HahoTile(
         fillColor = fill,
+        borderColor = borderColor,
         cornerRadius = HahoTokens.RadiusMedium,
-        shadowSize = if (optionState == AnswerOptionState.DIMMED) 2.dp else HahoTokens.ShadowSmall,
+        shadowSize = if (optionState == AnswerOptionState.DIMMED) 0.dp else HahoTokens.ShadowSmall,
         contentPadding = contentPadding,
         onClick = if (locked) null else onClick,
         modifier = modifier
@@ -641,13 +732,17 @@ fun HahoAnswerOption(
                 modifier = Modifier
                     .size(badgeSize)
                     .background(
-                        if (optionState == AnswerOptionState.SELECTED) SunYellow else PaperWarm,
+                        when (optionState) {
+                            AnswerOptionState.SELECTED, AnswerOptionState.CORRECT -> SurfaceWhite
+                            AnswerOptionState.WRONG -> SurfaceWhite
+                            else -> Color(0xFFFEF9EB)
+                        },
                         CircleShape
                     )
-                    .border(2.dp, InkPurple, CircleShape),
+                    .border(HahoTokens.OutlineThin, InkNavy, CircleShape),
                 contentAlignment = Alignment.Center
             ) {
-                Text(text = letter, style = MaterialTheme.typography.titleMedium, color = InkPurple)
+                Text(text = letter, style = MaterialTheme.typography.titleMedium, color = InkNavy)
             }
             ScriptText(
                 text = text,
@@ -659,13 +754,13 @@ fun HahoAnswerOption(
                 AnswerOptionState.CORRECT -> Icon(
                     imageVector = Icons.Rounded.CheckCircle,
                     contentDescription = null,
-                    tint = InkPurple,
+                    tint = InkNavy,
                     modifier = Modifier.size(28.dp)
                 )
                 AnswerOptionState.WRONG -> Icon(
                     imageVector = Icons.Rounded.Close,
                     contentDescription = null,
-                    tint = InkPurple,
+                    tint = TerracottaCoral,
                     modifier = Modifier.size(28.dp)
                 )
                 else -> Unit

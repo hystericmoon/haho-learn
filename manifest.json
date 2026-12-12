@@ -1,9 +1,9 @@
 {
-  "latest_version_code": 7,
-  "latest_version_name": "1.5.1",
-  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.5.1/haho-learn-v1.5.1.apk",
+  "latest_version_code": 8,
+  "latest_version_name": "1.6",
+  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.6/haho-learn-v1.6.apk",
   "store_url": "https://github.com/hystericmoon/haho-learn/releases/latest",
-  "release_notes": "Pembaruan v1.5.1: perbaikan sambungan aman untuk tablet Android lama (seperti Galaxy Tab S2) agar pembaruan otomatis dan unduhan paket suara berjalan lancar, plus materi baru Matematika, Bahasa Indonesia, dan Bahasa Arab.",
+  "release_notes": "Pembaruan v1.6: tampilan baru seluruh layar yang lebih segar, ringan, dan cepat (huruf Sour Gummy dan Quicksand, warna ceria, ilustrasi pemandangan tanpa gambar makhluk hidup, serta Area Orang Tua yang lebih rapi).",
   "content_version": 1,
   "content_files": []
 }

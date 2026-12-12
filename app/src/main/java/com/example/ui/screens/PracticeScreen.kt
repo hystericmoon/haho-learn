@@ -83,13 +83,17 @@ import com.example.ui.components.SPLIT_MIN_WIDTH
 import com.example.ui.components.MathVisualCard
 import com.example.ui.components.answerOptionState
 import com.example.ui.components.notebookDotBackground
+import com.example.ui.theme.CanvasCream
 import com.example.ui.theme.FeedbackCorrectBg
 import com.example.ui.theme.FeedbackRetryBg
 import com.example.ui.theme.HahoTokens
+import com.example.ui.theme.InkBlack
+import com.example.ui.theme.InkNavy
 import com.example.ui.theme.InkPurple
 import com.example.ui.theme.InkPurpleMuted
 import com.example.ui.theme.KomoGreen
 import com.example.ui.theme.KomoOrange
+import com.example.ui.theme.MarigoldAmber
 import com.example.ui.theme.PaperWarm
 import com.example.ui.theme.PastelButter
 import com.example.ui.theme.PastelLilac
@@ -97,6 +101,7 @@ import com.example.ui.theme.PastelMint
 import com.example.ui.theme.PastelPeach
 import com.example.ui.theme.PastelPink
 import com.example.ui.theme.PastelSky
+import com.example.ui.theme.PeriwinkleBlue
 import com.example.ui.theme.SunYellow
 import com.example.ui.theme.SurfaceWhite
 
@@ -143,7 +148,7 @@ fun PracticeScreen(
     BoxWithConstraints(
         modifier = modifier
             .fillMaxSize()
-            .notebookDotBackground()
+            .background(SurfaceWhite)
             .windowInsetsPadding(WindowInsets.safeDrawing)
     ) {
         val layout = hahoLayout(maxWidth, maxHeight)
@@ -168,7 +173,8 @@ fun PracticeScreen(
                     icon = Icons.AutoMirrored.Rounded.ArrowBack,
                     contentDescription = stringResource(R.string.cd_back),
                     onClick = onExit,
-                    fillColor = SurfaceWhite,
+                    fillColor = InkBlack,
+                    iconTint = SurfaceWhite,
                     modifier = Modifier.testTag("practice_back_button")
                 )
 
@@ -180,7 +186,7 @@ fun PracticeScreen(
                         Text(
                             text = state.topic?.title.orEmpty(),
                             style = MaterialTheme.typography.titleMedium,
-                            color = InkPurple,
+                            color = InkNavy,
                             maxLines = 2,
                             overflow = TextOverflow.Ellipsis,
                             modifier = Modifier.weight(1f, fill = false)
@@ -194,8 +200,8 @@ fun PracticeScreen(
                     }
                     HahoProgressBar(
                         progress = progressRatio,
-                        fillColor = KomoGreen,
-                        height = 16.dp,
+                        fillColor = PeriwinkleBlue,
+                        height = 14.dp,
                         label = "${state.currentIndex + 1}/${state.items.size}"
                     )
                 }
@@ -204,7 +210,8 @@ fun PracticeScreen(
                     HahoButton(
                         text = stringResource(R.string.practice_listen),
                         onClick = onSpeakPrompt,
-                        fillColor = SunYellow,
+                        fillColor = MarigoldAmber,
+                        textColor = InkNavy,
                         leadingIcon = Icons.AutoMirrored.Rounded.VolumeUp,
                         shadowSize = HahoTokens.ShadowSmall,
                         contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
@@ -215,7 +222,8 @@ fun PracticeScreen(
                         icon = Icons.AutoMirrored.Rounded.VolumeUp,
                         contentDescription = stringResource(R.string.cd_listen_audio),
                         onClick = onSpeakPrompt,
-                        fillColor = SunYellow,
+                        fillColor = MarigoldAmber,
+                        iconTint = InkNavy,
                         modifier = Modifier.testTag("practice_audio_button")
                     )
                 }
@@ -455,9 +463,10 @@ private fun QuestionStagePane(
         verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
         HahoTile(
-            fillColor = SurfaceWhite,
+            fillColor = CanvasCream,
+            borderColor = InkNavy,
             cornerRadius = HahoTokens.RadiusLarge,
-            shadowSize = HahoTokens.ShadowMedium,
+            shadowSize = HahoTokens.ShadowSmall,
             contentPadding = PaddingValues(20.dp),
             modifier = Modifier.fillMaxWidth()
         ) {

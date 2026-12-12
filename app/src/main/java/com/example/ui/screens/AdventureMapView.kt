@@ -6,11 +6,27 @@ import androidx.compose.animation.core.infiniteRepeatable
 import androidx.compose.animation.core.rememberInfiniteTransition
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.painterResource
+import com.example.R
+import com.example.ui.components.FiveColorStripe
+import com.example.ui.theme.AquaPrimary
+import com.example.ui.theme.BorderWarm
+import com.example.ui.theme.BunkyTangerine
+import com.example.ui.theme.CanvasCream
+import com.example.ui.theme.ChartreuseLime
+import com.example.ui.theme.InkBlack
+import com.example.ui.theme.InkNavy
+import com.example.ui.theme.MarigoldAmber
+import com.example.ui.theme.PeriwinkleBlue
+import com.example.ui.theme.SunnyYellow
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -283,140 +299,226 @@ private fun ActiveQuestStoryCard(
     onSpeakStory: () -> Unit
 ) {
     val allDone = activeStop.status == AdventureStopStatus.COMPLETED && completedTotal >= totalStops
-    HahoTile(
-        fillColor = PastelButter,
-        cornerRadius = HahoTokens.RadiusLarge,
-        shadowSize = HahoTokens.ShadowLarge,
-        contentPadding = PaddingValues(16.dp),
+    val headlineText = if (allDone) {
+        "Semua misi Kelas $selectedKelas tuntas, $childName!"
+    } else {
+        activeStop.topic.title
+    }
+
+    BoxWithConstraints(
         modifier = Modifier
             .fillMaxWidth()
+            .clip(RoundedCornerShape(HahoTokens.RadiusLarge))
+            .background(SunnyYellow)
+            .border(HahoTokens.OutlineStandard, InkNavy, RoundedCornerShape(HahoTokens.RadiusLarge))
             .testTag("adventure_active_quest_card")
     ) {
-        Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+        val isWide = maxWidth >= 460.dp
+        if (isWide) {
             Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.SpaceBetween,
-                verticalAlignment = Alignment.CenterVertically
-            ) {
-                HahoStickerBadge(
-                    text = if (allDone) "Semua Misi Tuntas!" else "Misi #${activeStop.stepNumber} • ${activeStop.landmarkName}",
-                    fillColor = SurfaceWhite,
-                    icon = Icons.Rounded.Explore
-                )
-                HahoIconButton(
-                    icon = Icons.AutoMirrored.Rounded.VolumeUp,
-                    contentDescription = "Dengarkan cerita misi",
-                    onClick = onSpeakStory,
-                    fillColor = SurfaceWhite,
-                    size = HahoTokens.TouchTargetMin,
-                    modifier = Modifier.testTag("adventure_speak_story_button")
-                )
-            }
-
-            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(18.dp),
                 verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(12.dp)
+                horizontalArrangement = Arrangement.spacedBy(16.dp)
             ) {
-                KomoMascot(
-                    pose = if (allDone) KomoPose.CHEERING else KomoPose.IDLE,
-                    size = 72.dp,
-                    animate = true
-                )
                 Column(
                     modifier = Modifier.weight(1f),
-                    verticalArrangement = Arrangement.spacedBy(4.dp)
+                    verticalArrangement = Arrangement.spacedBy(10.dp)
                 ) {
-                    Text(
-                        text = if (allDone) {
-                            "Alhamdulillah, $childName! Semua misi Kelas $selectedKelas sudah tuntas!"
-                        } else {
-                            activeStop.topic.title
-                        },
-                        style = MaterialTheme.typography.titleLarge,
-                        color = InkPurple,
-                        maxLines = 2,
-                        overflow = TextOverflow.Ellipsis
-                    )
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        Text(
+                            text = headlineText,
+                            style = MaterialTheme.typography.headlineMedium,
+                            color = InkNavy,
+                            maxLines = 2,
+                            overflow = TextOverflow.Ellipsis,
+                            modifier = Modifier.weight(1f)
+                        )
+                        HahoIconButton(
+                            icon = Icons.AutoMirrored.Rounded.VolumeUp,
+                            contentDescription = "Dengarkan cerita misi",
+                            onClick = onSpeakStory,
+                            fillColor = SurfaceWhite,
+                            iconTint = InkNavy,
+                            size = HahoTokens.TouchTargetMin,
+                            modifier = Modifier.testTag("adventure_speak_story_button")
+                        )
+                    }
+
                     Text(
                         text = activeStop.storyPrompt,
                         style = MaterialTheme.typography.bodySmall,
-                        color = InkPurpleMuted,
-                        maxLines = 4,
+                        color = InkNavy.copy(alpha = 0.85f),
+                        maxLines = 3,
                         overflow = TextOverflow.Ellipsis
                     )
+
+                    HahoProgressBar(
+                        progress = overallProgress,
+                        fillColor = PeriwinkleBlue,
+                        trackColor = SurfaceWhite,
+                        height = 12.dp,
+                        label = "$completedTotal/$totalStops"
+                    )
+
+                    HahoButton(
+                        text = if (allDone) "Ulangi Misi" else "Mulai Belajar",
+                        onClick = onPlayActive,
+                        fillColor = InkBlack,
+                        textColor = SurfaceWhite,
+                        leadingIcon = Icons.Rounded.PlayArrow,
+                        modifier = Modifier.testTag("adventure_play_active_button")
+                    )
                 }
+
+                Image(
+                    painter = painterResource(id = R.drawable.ill_home_hero),
+                    contentDescription = null,
+                    contentScale = ContentScale.Crop,
+                    modifier = Modifier
+                        .size(width = 160.dp, height = 128.dp)
+                        .clip(RoundedCornerShape(HahoTokens.RadiusMedium))
+                )
             }
-
-            HahoProgressBar(
-                progress = overallProgress,
-                fillColor = KomoGreen,
-                height = 14.dp,
-                label = "$completedTotal/$totalStops misi"
-            )
-
-            HahoButton(
-                text = if (allDone) "Ulangi Misi dengan Soal Baru" else "Mulai Misi #${activeStop.stepNumber} (${activeStop.subject.label})",
-                onClick = onPlayActive,
-                fillColor = SunYellow,
-                leadingIcon = Icons.Rounded.PlayArrow,
-                shadowSize = HahoTokens.ShadowSmall,
+        } else {
+            // Compact phone layout: full-width title + tidy side-by-side story & thumbnail + full-width button
+            Column(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .testTag("adventure_play_active_button")
-            )
+                    .padding(16.dp),
+                verticalArrangement = Arrangement.spacedBy(10.dp)
+            ) {
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    Text(
+                        text = headlineText,
+                        style = MaterialTheme.typography.headlineSmall,
+                        color = InkNavy,
+                        maxLines = 2,
+                        overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier.weight(1f)
+                    )
+                    HahoIconButton(
+                        icon = Icons.AutoMirrored.Rounded.VolumeUp,
+                        contentDescription = "Dengarkan cerita misi",
+                        onClick = onSpeakStory,
+                        fillColor = SurfaceWhite,
+                        iconTint = InkNavy,
+                        size = HahoTokens.TouchTargetMin,
+                        modifier = Modifier.testTag("adventure_speak_story_button")
+                    )
+                }
+
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    Text(
+                        text = activeStop.storyPrompt,
+                        style = MaterialTheme.typography.bodySmall,
+                        color = InkNavy.copy(alpha = 0.85f),
+                        maxLines = 3,
+                        overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier.weight(1f)
+                    )
+                    Image(
+                        painter = painterResource(id = R.drawable.ill_home_hero),
+                        contentDescription = null,
+                        contentScale = ContentScale.Crop,
+                        modifier = Modifier
+                            .size(width = 88.dp, height = 72.dp)
+                            .clip(RoundedCornerShape(HahoTokens.RadiusSmall))
+                    )
+                }
+
+                HahoProgressBar(
+                    progress = overallProgress,
+                    fillColor = PeriwinkleBlue,
+                    trackColor = SurfaceWhite,
+                    height = 10.dp,
+                    label = "$completedTotal/$totalStops"
+                )
+
+                HahoButton(
+                    text = if (allDone) "Ulangi Misi" else "Mulai Belajar",
+                    onClick = onPlayActive,
+                    fillColor = InkBlack,
+                    textColor = SurfaceWhite,
+                    leadingIcon = Icons.Rounded.PlayArrow,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .testTag("adventure_play_active_button")
+                )
+            }
         }
     }
 }
 
 @Composable
 private fun ChapterBannerCard(chapter: AdventureChapter) {
-    HahoTile(
-        fillColor = avatarPastelColor(chapter.colorKey),
-        cornerRadius = HahoTokens.RadiusLarge,
-        shadowSize = HahoTokens.ShadowSmall,
-        contentPadding = PaddingValues(horizontal = 14.dp, vertical = 12.dp),
+    Box(
         modifier = Modifier
             .fillMaxWidth()
-            .padding(top = 4.dp)
+            .padding(top = 6.dp)
+            .clip(RoundedCornerShape(HahoTokens.RadiusLarge))
+            .border(HahoTokens.OutlineThin, BorderWarm, RoundedCornerShape(HahoTokens.RadiusLarge))
             .testTag("adventure_chapter_${chapter.index}")
     ) {
-        Row(
-            modifier = Modifier.fillMaxWidth(),
-            verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(10.dp)
+        // Exploring Prespa sunlit archipelago vista banner behind the chapter pill
+        Image(
+            painter = painterResource(id = R.drawable.ill_map_bg),
+            contentDescription = null,
+            contentScale = ContentScale.Crop,
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(92.dp)
+        )
+        Column(
+            modifier = Modifier
+                .align(Alignment.Center)
+                .padding(horizontal = 14.dp, vertical = 10.dp)
+                .clip(RoundedCornerShape(HahoTokens.RadiusMedium))
+                .background(SurfaceWhite.copy(alpha = 0.94f))
+                .border(HahoTokens.OutlineThin, InkNavy, RoundedCornerShape(HahoTokens.RadiusMedium))
         ) {
-            Box(
+            FiveColorStripe(height = 3.dp)
+            Row(
                 modifier = Modifier
-                    .size(40.dp)
-                    .background(SurfaceWhite, RoundedCornerShape(12.dp))
-                    .border(2.dp, InkPurple, RoundedCornerShape(12.dp)),
-                contentAlignment = Alignment.Center
+                    .fillMaxWidth()
+                    .padding(horizontal = 14.dp, vertical = 8.dp),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(10.dp)
             ) {
-                Icon(
-                    imageVector = Icons.Rounded.Flag,
-                    contentDescription = null,
-                    tint = InkPurple,
-                    modifier = Modifier.size(22.dp)
+                Column(modifier = Modifier.weight(1f)) {
+                    Text(
+                        text = chapter.title,
+                        style = MaterialTheme.typography.titleMedium,
+                        color = InkNavy,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                    Text(
+                        text = chapter.subtitle,
+                        style = MaterialTheme.typography.labelSmall,
+                        color = InkNavy.copy(alpha = 0.72f),
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                }
+                HahoStickerBadge(
+                    text = "${chapter.completedCount}/${chapter.stops.size}",
+                    fillColor = if (chapter.isChapterComplete) ChartreuseLime else SunnyYellow,
+                    textColor = InkNavy
                 )
             }
-            Column(modifier = Modifier.weight(1f)) {
-                Text(
-                    text = chapter.title,
-                    style = MaterialTheme.typography.titleMedium,
-                    color = InkPurple
-                )
-                Text(
-                    text = chapter.subtitle,
-                    style = MaterialTheme.typography.labelSmall,
-                    color = InkPurpleMuted,
-                    maxLines = 3,
-                    overflow = TextOverflow.Ellipsis
-                )
-            }
-            HahoStickerBadge(
-                text = "${chapter.completedCount}/${chapter.stops.size}",
-                fillColor = if (chapter.isChapterComplete) PastelMint else SurfaceWhite
-            )
         }
     }
 }
@@ -449,15 +551,15 @@ private fun AdventurePathNodeRow(
     } else 1f
 
     val nodeFill = when (stop.status) {
-        AdventureStopStatus.COMPLETED -> KomoGreen
-        AdventureStopStatus.CURRENT -> SunYellow
-        AdventureStopStatus.LOCKED -> DisabledFill
+        AdventureStopStatus.COMPLETED -> MarigoldAmber
+        AdventureStopStatus.CURRENT -> PeriwinkleBlue
+        AdventureStopStatus.LOCKED -> SurfaceWhite
     }
 
     val cardFill = when (stop.status) {
         AdventureStopStatus.COMPLETED -> SurfaceWhite
-        AdventureStopStatus.CURRENT -> PaperWarm
-        AdventureStopStatus.LOCKED -> SurfaceWhite.copy(alpha = 0.78f)
+        AdventureStopStatus.CURRENT -> CanvasCream
+        AdventureStopStatus.LOCKED -> SurfaceWhite.copy(alpha = 0.85f)
     }
 
     Column(modifier = Modifier.fillMaxWidth()) {
@@ -502,15 +604,15 @@ private fun AdventurePathNodeRow(
                         Icon(
                             imageVector = Icons.Rounded.Check,
                             contentDescription = "Selesai",
-                            tint = InkPurple,
-                            modifier = Modifier.size(30.dp)
+                            tint = SurfaceWhite,
+                            modifier = Modifier.size(28.dp)
                         )
                     }
                     AdventureStopStatus.CURRENT -> {
                         Text(
                             text = "${stop.stepNumber}",
                             style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
-                            color = InkPurple
+                            color = SurfaceWhite
                         )
                     }
                     AdventureStopStatus.LOCKED -> {
@@ -537,12 +639,14 @@ private fun AdventurePathNodeRow(
                 Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     Row(
                         modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.SpaceBetween,
+                        horizontalArrangement = Arrangement.spacedBy(8.dp),
                         verticalAlignment = Alignment.CenterVertically
                     ) {
                         HahoStickerBadge(
-                            text = "${stop.landmarkName} • ${stop.subject.label}",
-                            fillColor = if (isLocked) DisabledFill else subjectAccentColor(stop.subject)
+                            text = "${stop.landmarkName} · ${stop.subject.label}",
+                            fillColor = if (isLocked) DisabledFill else subjectAccentColor(stop.subject),
+                            textColor = if (isLocked) DisabledInk else subjectOnAccentColor(stop.subject),
+                            modifier = Modifier.weight(1f, fill = false)
                         )
                         if (isCompleted) {
                             Row(horizontalArrangement = Arrangement.spacedBy(1.dp)) {

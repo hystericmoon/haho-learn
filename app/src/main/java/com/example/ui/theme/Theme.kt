@@ -1,56 +1,61 @@
 package com.example.ui.theme
 
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.selection.LocalTextSelectionColors
+import androidx.compose.foundation.text.selection.TextSelectionColors
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Shapes
 import androidx.compose.material3.lightColorScheme
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.CompositionLocalProvider
 import androidx.compose.ui.unit.dp
 
 object HahoTokens {
-    val OutlineThin = 2.dp
-    val OutlineStandard = 3.dp
-    val OutlineThick = 3.5.dp
+    val OutlineHairline = 1.dp
+    val OutlineThin = 1.5.dp
+    val OutlineStandard = 2.dp
+    val OutlineThick = 2.5.dp
 
-    val ShadowSmall = 3.dp
-    val ShadowMedium = 5.dp
-    val ShadowLarge = 6.dp
+    val ShadowSmall = 2.dp
+    val ShadowMedium = 3.dp
+    val ShadowLarge = 4.dp
 
-    val RadiusSmall = 12.dp
-    val RadiusMedium = 18.dp
-    val RadiusLarge = 24.dp
-    val RadiusSheet = 28.dp
+    val RadiusSmall = 14.dp
+    val RadiusMedium = 20.dp
+    val RadiusLarge = 26.dp
+    val RadiusSheet = 30.dp
     val RadiusPill = 999.dp
 
+    val StripeHeight = 4.dp
     val GridUnit = 8.dp
     val TouchTargetMin = 48.dp
 }
 
 private val HahoLightColorScheme = lightColorScheme(
-    primary = KomoGreen,
+    primary = BunkyTangerine,
     onPrimary = SurfaceWhite,
-    primaryContainer = PastelMint,
-    onPrimaryContainer = InkPurple,
-    secondary = KomoOrange,
+    primaryContainer = SunnyYellow,
+    onPrimaryContainer = InkNavy,
+    secondary = PeriwinkleBlue,
     onSecondary = SurfaceWhite,
-    secondaryContainer = PastelPeach,
-    onSecondaryContainer = InkPurple,
-    tertiary = SunYellow,
-    onTertiary = InkPurple,
-    tertiaryContainer = PastelButter,
-    onTertiaryContainer = InkPurple,
+    secondaryContainer = LavenderMist,
+    onSecondaryContainer = InkNavy,
+    tertiary = AquaPrimary,
+    onTertiary = InkNavy,
+    tertiaryContainer = AquaSeafoam,
+    onTertiaryContainer = InkNavy,
     background = CanvasCream,
-    onBackground = InkPurple,
+    onBackground = InkNavy,
     surface = SurfaceWhite,
-    onSurface = InkPurple,
+    onSurface = InkNavy,
     surfaceVariant = SurfaceMuted,
-    onSurfaceVariant = InkPurpleMuted,
-    outline = InkPurple,
-    outlineVariant = PaperDot,
-    error = KomoOrange,
+    onSurfaceVariant = InkMuted,
+    outline = BorderWarm,
+    outlineVariant = BorderCool,
+    error = TerracottaCoral,
     onError = SurfaceWhite,
-    errorContainer = FeedbackRetryBg,
-    onErrorContainer = InkPurple
+    errorContainer = BlushPeach,
+    onErrorContainer = InkNavy
 )
 
 private val HahoShapes = Shapes(
@@ -60,14 +65,21 @@ private val HahoShapes = Shapes(
     extraLarge = RoundedCornerShape(HahoTokens.RadiusSheet)
 )
 
+private val HahoSelectionColors = TextSelectionColors(
+    handleColor = PeriwinkleBlue,
+    backgroundColor = AquaSeafoam.copy(alpha = 0.45f)
+)
+
 @Composable
 fun HahoLearnTheme(
     content: @Composable () -> Unit
 ) {
-    MaterialTheme(
-        colorScheme = HahoLightColorScheme,
-        typography = HahoTypography,
-        shapes = HahoShapes,
-        content = content
-    )
+    CompositionLocalProvider(LocalTextSelectionColors provides HahoSelectionColors) {
+        MaterialTheme(
+            colorScheme = HahoLightColorScheme,
+            typography = HahoTypography,
+            shapes = HahoShapes,
+            content = content
+        )
+    }
 }

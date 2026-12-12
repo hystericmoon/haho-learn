@@ -6,10 +6,12 @@ import android.content.ContextWrapper
 import android.util.Log
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -29,17 +31,9 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material.icons.rounded.CloudDone
-import androidx.compose.material.icons.rounded.Devices
-import androidx.compose.material.icons.rounded.People
-import androidx.compose.material.icons.rounded.VerifiedUser
-import androidx.compose.material3.Button
-import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.CircularProgressIndicator
-import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -51,33 +45,29 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import androidx.credentials.ClearCredentialStateRequest
 import androidx.credentials.CredentialManager
 import androidx.credentials.CustomCredential
 import androidx.credentials.GetCredentialRequest
 import androidx.credentials.exceptions.GetCredentialCancellationException
 import com.example.R
+import com.example.ui.components.HahoButton
 import com.example.ui.components.HahoStickerBadge
-import com.example.ui.components.HahoTile
-import com.example.ui.components.KomoMascot
-import com.example.ui.components.KomoPose
-import com.example.ui.components.notebookDotBackground
+import com.example.ui.theme.AquaSeafoam
+import com.example.ui.theme.BlushPeach
+import com.example.ui.theme.BunkyTangerine
+import com.example.ui.theme.ChartreuseLime
 import com.example.ui.theme.HahoTokens
-import com.example.ui.theme.InkPurple
-import com.example.ui.theme.InkPurpleMuted
-import com.example.ui.theme.KomoGreen
-import com.example.ui.theme.PaperWarm
-import com.example.ui.theme.PastelButter
-import com.example.ui.theme.PastelMint
-import com.example.ui.theme.PastelPeach
-import com.example.ui.theme.PastelSky
-import com.example.ui.theme.SunYellow
+import com.example.ui.theme.InkNavy
+import com.example.ui.theme.MarigoldAmber
 import com.example.ui.theme.SurfaceWhite
 import com.google.android.libraries.identity.googleid.GetGoogleIdOption
 import com.google.android.libraries.identity.googleid.GetSignInWithGoogleOption
@@ -281,110 +271,134 @@ fun AuthScreen(
         )
     }
 
-    Box(
+    BoxWithConstraints(
         modifier = modifier
             .fillMaxSize()
-            .notebookDotBackground()
-            .windowInsetsPadding(WindowInsets.safeDrawing)
-            .padding(horizontal = 20.dp, vertical = 16.dp),
-        contentAlignment = Alignment.Center
+            .background(AquaSeafoam)
     ) {
+        val isWide = maxWidth >= 600.dp
+
+        // Full-bleed 100%-inanimate Prespa/Bunky sunlit aqua shoreline world
+        Image(
+            painter = painterResource(id = R.drawable.ill_login_world),
+            contentDescription = null,
+            contentScale = ContentScale.Crop,
+            modifier = Modifier.fillMaxSize()
+        )
+
         Column(
             modifier = Modifier
-                .widthIn(max = 460.dp)
-                .fillMaxWidth()
-                .verticalScroll(rememberScrollState()),
-            horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.spacedBy(16.dp)
+                .fillMaxSize()
+                .windowInsetsPadding(WindowInsets.safeDrawing)
+                .padding(horizontal = if (isWide) 28.dp else 18.dp, vertical = 14.dp),
+            horizontalAlignment = Alignment.CenterHorizontally
         ) {
-            HahoTile(
-                fillColor = SurfaceWhite,
-                cornerRadius = HahoTokens.RadiusLarge,
-                shadowSize = HahoTokens.ShadowLarge,
-                contentPadding = PaddingValues(22.dp),
-                modifier = Modifier.fillMaxWidth()
+            // Top corner floating pills (Prespa + Bunky style)
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.SpaceBetween,
+                verticalAlignment = Alignment.CenterVertically
             ) {
-                Column(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalAlignment = Alignment.CenterHorizontally,
-                    verticalArrangement = Arrangement.spacedBy(14.dp)
-                ) {
+                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     HahoStickerBadge(
-                        text = "Haho Learn • SD Kelas 1–6",
-                        fillColor = PastelButter,
-                        icon = Icons.Rounded.AutoAwesome
+                        text = "Tanpa Internet",
+                        fillColor = ChartreuseLime,
+                        textColor = InkNavy
                     )
+                    if (isWide) {
+                        HahoStickerBadge(
+                            text = "8 Pelajaran",
+                            fillColor = MarigoldAmber,
+                            textColor = InkNavy
+                        )
+                    }
+                }
+                HahoStickerBadge(
+                    text = "Aman untuk Anak",
+                    fillColor = SurfaceWhite,
+                    textColor = InkNavy
+                )
+            }
 
-                    KomoMascot(
-                        pose = KomoPose.IDLE,
-                        size = 104.dp,
-                        animate = true
-                    )
+            // Centered open-sky hero (Sour Gummy plain solid navy + Quicksand + Bunky pills)
+            Column(
+                modifier = Modifier
+                    .weight(1f)
+                    .widthIn(max = 380.dp)
+                    .fillMaxWidth()
+                    .verticalScroll(rememberScrollState()),
+                horizontalAlignment = Alignment.CenterHorizontally,
+                verticalArrangement = Arrangement.Center
+            ) {
+                Text(
+                    text = "Haho Learn",
+                    style = MaterialTheme.typography.displayLarge.copy(
+                        fontSize = if (isWide) 52.sp else 42.sp,
+                        lineHeight = if (isWide) 56.sp else 46.sp
+                    ),
+                    color = InkNavy,
+                    textAlign = TextAlign.Center
+                )
 
-                    Text(
-                        text = "Assalamu'alaikum!\nSimpan Catatan Belajarmu",
-                        style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
-                        color = InkPurple,
-                        textAlign = TextAlign.Center
-                    )
+                Spacer(modifier = Modifier.height(6.dp))
 
-                    Text(
-                        text = "Masuk dengan akun Google orang tua agar profil anak, bintang, stiker, dan misi tersimpan aman di ponsel maupun tablet.",
-                        style = MaterialTheme.typography.bodyMedium,
-                        color = InkPurpleMuted,
-                        textAlign = TextAlign.Center
-                    )
+                Text(
+                    text = "Belajar seru setiap hari",
+                    style = MaterialTheme.typography.bodyLarge.copy(
+                        fontSize = if (isWide) 19.sp else 17.sp,
+                        fontWeight = FontWeight.SemiBold
+                    ),
+                    color = InkNavy,
+                    textAlign = TextAlign.Center
+                )
 
-                    // Calm 3-point highlights
-                    Column(
+                if (!errorMessage.isNullOrBlank()) {
+                    Spacer(modifier = Modifier.height(14.dp))
+                    Box(
                         modifier = Modifier
                             .fillMaxWidth()
-                            .background(PaperWarm, RoundedCornerShape(HahoTokens.RadiusMedium))
-                            .border(1.5.dp, InkPurple.copy(alpha = 0.2f), RoundedCornerShape(HahoTokens.RadiusMedium))
-                            .padding(14.dp),
-                        verticalArrangement = Arrangement.spacedBy(10.dp)
+                            .background(BlushPeach, RoundedCornerShape(HahoTokens.RadiusMedium))
+                            .border(HahoTokens.OutlineStandard, InkNavy, RoundedCornerShape(HahoTokens.RadiusMedium))
+                            .padding(horizontal = 14.dp, vertical = 10.dp)
                     ) {
-                        AuthBenefitRow(
-                            icon = Icons.Rounded.Devices,
-                            tintBg = PastelSky,
-                            title = "Lanjut di Perangkat Mana Saja",
-                            subtitle = "Buka catatan belajar dari ponsel ayah, ibu, atau tablet tanpa takut hilang."
-                        )
-                        AuthBenefitRow(
-                            icon = Icons.Rounded.People,
-                            tintBg = PastelMint,
-                            title = "Profil Terpisah untuk Tiap Anak",
-                            subtitle = "Kakak dan adik punya kelas, bintang, dan koleksi stiker masing-masing."
-                        )
-                        AuthBenefitRow(
-                            icon = Icons.Rounded.VerifiedUser,
-                            tintBg = PastelPeach,
-                            title = "Gratis Sepenuhnya & Tanpa Iklan",
-                            subtitle = "Aman untuk keluarga muslim dan tetap bisa dipakai tanpa internet."
+                        Text(
+                            text = errorMessage.orEmpty(),
+                            style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.Bold),
+                            color = InkNavy,
+                            textAlign = TextAlign.Center,
+                            modifier = Modifier.fillMaxWidth()
                         )
                     }
+                }
 
-                    if (!errorMessage.isNullOrBlank()) {
-                        Box(
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .background(PastelPeach, RoundedCornerShape(HahoTokens.RadiusMedium))
-                                .border(1.5.dp, InkPurple, RoundedCornerShape(HahoTokens.RadiusMedium))
-                                .padding(12.dp)
-                        ) {
-                            Text(
-                                text = errorMessage.orEmpty(),
-                                style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.SemiBold),
-                                color = InkPurple,
-                                textAlign = TextAlign.Center,
-                                modifier = Modifier.fillMaxWidth()
-                            )
-                        }
+                Spacer(modifier = Modifier.height(if (isWide) 28.dp else 22.dp))
+
+                if (isSigningIn || isCheckingSilent) {
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .heightIn(min = 56.dp)
+                            .background(BunkyTangerine, CircleShape)
+                            .border(HahoTokens.OutlineStandard, InkNavy, CircleShape)
+                            .padding(horizontal = 20.dp, vertical = 14.dp)
+                            .testTag("google_sign_in_button"),
+                        horizontalArrangement = Arrangement.Center,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        CircularProgressIndicator(
+                            modifier = Modifier.size(20.dp),
+                            color = SurfaceWhite,
+                            strokeWidth = 2.5.dp
+                        )
+                        Text(
+                            text = if (isCheckingSilent) "  Memeriksa akun..." else "  Menghubungkan...",
+                            style = MaterialTheme.typography.labelLarge,
+                            color = SurfaceWhite
+                        )
                     }
-
-                    Spacer(modifier = Modifier.height(2.dp))
-
-                    Button(
+                } else {
+                    HahoButton(
+                        text = "Masuk dengan Google",
                         onClick = {
                             errorMessage = null
                             isSigningIn = true
@@ -405,117 +419,37 @@ fun AuthScreen(
                                 }
                             )
                         },
-                        enabled = !isSigningIn && !isCheckingSilent,
-                        shape = RoundedCornerShape(HahoTokens.RadiusPill),
-                        colors = ButtonDefaults.buttonColors(
-                            containerColor = SunYellow,
-                            contentColor = InkPurple,
-                            disabledContainerColor = SunYellow.copy(alpha = 0.6f),
-                            disabledContentColor = InkPurple
-                        ),
-                        contentPadding = PaddingValues(horizontal = 20.dp, vertical = 14.dp),
+                        fillColor = BunkyTangerine,
+                        textColor = SurfaceWhite,
+                        borderColor = InkNavy,
+                        leadingIcon = Icons.Rounded.CloudDone,
+                        shadowSize = HahoTokens.ShadowMedium,
                         modifier = Modifier
                             .fillMaxWidth()
-                            .heightIn(min = 54.dp)
-                            .border(2.5.dp, InkPurple, RoundedCornerShape(HahoTokens.RadiusPill))
+                            .heightIn(min = 56.dp)
                             .testTag("google_sign_in_button")
-                    ) {
-                        if (isSigningIn || isCheckingSilent) {
-                            CircularProgressIndicator(
-                                modifier = Modifier.size(22.dp),
-                                color = InkPurple,
-                                strokeWidth = 2.5.dp
-                            )
-                            Text(
-                                text = if (isCheckingSilent) "  Memeriksa akun..." else "  Menghubungkan akun Google...",
-                                style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
-                                color = InkPurple
-                            )
-                        } else {
-                            Icon(
-                                imageVector = Icons.Rounded.CloudDone,
-                                contentDescription = null,
-                                tint = InkPurple,
-                                modifier = Modifier.size(22.dp)
-                            )
-                            Text(
-                                text = "  Masuk dengan Google",
-                                style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
-                                color = InkPurple
-                            )
-                        }
-                    }
-
-                    OutlinedButton(
-                        onClick = onContinueWithoutLogin,
-                        enabled = !isSigningIn,
-                        shape = RoundedCornerShape(HahoTokens.RadiusPill),
-                        border = BorderStroke(2.dp, InkPurple),
-                        colors = ButtonDefaults.outlinedButtonColors(
-                            containerColor = PaperWarm,
-                            contentColor = InkPurple
-                        ),
-                        contentPadding = PaddingValues(horizontal = 20.dp, vertical = 12.dp),
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .heightIn(min = 50.dp)
-                            .testTag("continue_without_login_button")
-                    ) {
-                        Text(
-                            text = if (showBackToLocal) "Kembali ke Mode Tanpa Akun" else "Lanjut Tanpa Masuk",
-                            style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
-                            color = InkPurple
-                        )
-                    }
-
-                    Text(
-                        text = "Tanpa masuk pun semua pelajaran bisa langsung dipakai. Data belajar tersimpan di perangkat ini dan bisa disinkronkan kapan saja di Area Orang Tua.",
-                        style = MaterialTheme.typography.labelSmall,
-                        color = InkPurpleMuted,
-                        textAlign = TextAlign.Center
                     )
                 }
-            }
-        }
-    }
-}
 
-@Composable
-private fun AuthBenefitRow(
-    icon: ImageVector,
-    tintBg: Color,
-    title: String,
-    subtitle: String
-) {
-    Row(
-        verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(10.dp)
-    ) {
-        Box(
-            modifier = Modifier
-                .size(34.dp)
-                .background(tintBg, CircleShape)
-                .border(1.5.dp, InkPurple, CircleShape),
-            contentAlignment = Alignment.Center
-        ) {
-            Icon(
-                imageVector = icon,
-                contentDescription = null,
-                tint = InkPurple,
-                modifier = Modifier.size(18.dp)
-            )
-        }
-        Column(modifier = Modifier.weight(1f)) {
-            Text(
-                text = title,
-                style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
-                color = InkPurple
-            )
-            Text(
-                text = subtitle,
-                style = MaterialTheme.typography.labelSmall,
-                color = InkPurpleMuted
-            )
+                Spacer(modifier = Modifier.height(12.dp))
+
+                HahoButton(
+                    text = if (showBackToLocal) "Kembali ke Mode Tanpa Akun" else "Lanjut tanpa masuk",
+                    onClick = onContinueWithoutLogin,
+                    enabled = !isSigningIn,
+                    fillColor = SurfaceWhite,
+                    textColor = InkNavy,
+                    borderColor = InkNavy,
+                    shadowSize = HahoTokens.ShadowMedium,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .heightIn(min = 54.dp)
+                        .testTag("continue_without_login_button")
+                )
+
+                // Keep generous bottom clear space so shoreline toys & boat shine cleanly
+                Spacer(modifier = Modifier.height(if (isWide) 64.dp else 44.dp))
+            }
         }
     }
 }

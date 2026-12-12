@@ -36,7 +36,7 @@ import androidx.compose.material.icons.rounded.School
 import androidx.compose.material.icons.rounded.Share
 import androidx.compose.material.icons.rounded.Star
 import androidx.compose.material.icons.rounded.Sync
-import androidx.compose.material.icons.rounded.TrendingUp
+import androidx.compose.material.icons.automirrored.rounded.TrendingUp
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -138,7 +138,7 @@ internal fun ParentSummaryMetricsCard(
                     modifier = Modifier.weight(1f)
                 )
                 MetricCell(
-                    icon = Icons.Rounded.TrendingUp,
+                    icon = Icons.AutoMirrored.Rounded.TrendingUp,
                     iconBg = PastelSky,
                     value = "$avgMastery%",
                     label = "Rata-rata Penguasaan",

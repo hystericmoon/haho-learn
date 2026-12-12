@@ -11,10 +11,12 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.WindowInsetsSides
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.only
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
@@ -55,7 +57,12 @@ import com.example.ui.ParentUiState
 import com.example.ui.components.AutoUpdateCard
 import com.example.ui.components.VoicePackCard
 import com.example.ui.components.ChildProfileDialog
+import com.example.ui.components.FiveColorStripe
 import com.example.ui.components.HahoIconButton
+import com.example.ui.theme.CanvasParent
+import com.example.ui.theme.InkBlack
+import com.example.ui.theme.InkNavy
+import com.example.ui.theme.PeriwinkleBlue
 import com.example.ui.components.VoiceSettingsCard
 import com.example.ui.components.avatarPastelColor
 import com.example.ui.components.HahoLayout
@@ -177,92 +184,101 @@ fun ParentDashboardScreen(
     BoxWithConstraints(
         modifier = modifier
             .fillMaxSize()
-            .notebookDotBackground()
-            .windowInsetsPadding(WindowInsets.safeDrawing)
+            .background(CanvasParent)
     ) {
-        // Two dense columns only on TABLET_LANDSCAPE; everything smaller gets one column + tabs.
         val isWide = hahoLayout(maxWidth, maxHeight) == HahoLayout.TABLET_LANDSCAPE
         val padH = if (isWide) 24.dp else 16.dp
 
-        Column(
-            modifier = Modifier
-                .fillMaxSize()
-                .padding(horizontal = padH, vertical = 12.dp),
-            verticalArrangement = Arrangement.spacedBy(14.dp)
-        ) {
-            // 1. Clean Single-Row Top Header (Back + Title + Active Child Switcher Pill)
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(12.dp)
+        Column(modifier = Modifier.fillMaxSize()) {
+            // Calm adult white top header + signature 5-color stripe
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .background(SurfaceWhite)
+                    .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Top + WindowInsetsSides.Horizontal))
             ) {
-                HahoIconButton(
-                    icon = Icons.AutoMirrored.Rounded.ArrowBack,
-                    contentDescription = "Kembali ke layar anak",
-                    onClick = onExitToChild,
-                    fillColor = SurfaceWhite,
-                    modifier = Modifier.testTag("parent_dashboard_back")
-                )
-
-                Column(modifier = Modifier.weight(1f)) {
-                    Text(
-                        text = "Area Orang Tua",
-                        style = if (isWide) MaterialTheme.typography.headlineSmall else MaterialTheme.typography.titleLarge,
-                        color = InkPurple,
-                        maxLines = 2,
-                        overflow = TextOverflow.Ellipsis
-                    )
-                    Text(
-                        text = "Kelas ${homeState.selectedKelas} SD • Fase ${homeState.activeFase}",
-                        style = MaterialTheme.typography.labelMedium,
-                        color = InkPurpleMuted,
-                        maxLines = 1,
-                        overflow = TextOverflow.Ellipsis
-                    )
-                }
-
-                // Single clean child switcher pill
                 Row(
                     modifier = Modifier
-                        .heightIn(min = HahoTokens.TouchTargetMin)
-                        .clip(RoundedCornerShape(HahoTokens.RadiusPill))
-                        .background(SurfaceWhite)
-                        .border(2.dp, InkPurple, RoundedCornerShape(HahoTokens.RadiusPill))
-                        .clickable { showProfileDialog = true }
-                        .padding(start = 6.dp, end = 10.dp, top = 6.dp, bottom = 6.dp)
-                        .testTag("parent_header_child_pill"),
+                        .fillMaxWidth()
+                        .padding(horizontal = padH, vertical = 12.dp),
                     verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(6.dp)
+                    horizontalArrangement = Arrangement.spacedBy(12.dp)
                 ) {
-                    Box(
-                        modifier = Modifier
-                            .size(28.dp)
-                            .background(avatarPastelColor(homeState.activeChildAvatarColor), CircleShape)
-                            .border(1.5.dp, InkPurple, CircleShape),
-                        contentAlignment = Alignment.Center
-                    ) {
+                    HahoIconButton(
+                        icon = Icons.AutoMirrored.Rounded.ArrowBack,
+                        contentDescription = "Kembali ke layar anak",
+                        onClick = onExitToChild,
+                        fillColor = InkBlack,
+                        iconTint = SurfaceWhite,
+                        modifier = Modifier.testTag("parent_dashboard_back")
+                    )
+
+                    Column(modifier = Modifier.weight(1f)) {
                         Text(
-                            text = homeState.activeChildName.take(1).uppercase(),
-                            style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
-                            color = InkPurple
+                            text = "Area Orang Tua",
+                            style = if (isWide) MaterialTheme.typography.headlineSmall else MaterialTheme.typography.titleLarge,
+                            color = InkNavy,
+                            maxLines = 2,
+                            overflow = TextOverflow.Ellipsis
+                        )
+                        Text(
+                            text = "Kelas ${homeState.selectedKelas} SD · Fase ${homeState.activeFase}",
+                            style = MaterialTheme.typography.labelMedium,
+                            color = InkPurpleMuted,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis
                         )
                     }
-                    Text(
-                        text = homeState.activeChildName,
-                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
-                        color = InkPurple,
-                        maxLines = 1,
-                        overflow = TextOverflow.Ellipsis
-                    )
-                    Icon(
-                        imageVector = Icons.Rounded.ExpandMore,
-                        contentDescription = "Ganti profil anak",
-                        tint = InkPurple,
-                        modifier = Modifier.size(18.dp)
-                    )
+
+                    Row(
+                        modifier = Modifier
+                            .heightIn(min = HahoTokens.TouchTargetMin)
+                            .clip(RoundedCornerShape(HahoTokens.RadiusPill))
+                            .background(PeriwinkleBlue)
+                            .clickable { showProfileDialog = true }
+                            .padding(start = 6.dp, end = 12.dp, top = 6.dp, bottom = 6.dp)
+                            .testTag("parent_header_child_pill"),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(6.dp)
+                    ) {
+                        Box(
+                            modifier = Modifier
+                                .size(28.dp)
+                                .background(SurfaceWhite, CircleShape),
+                            contentAlignment = Alignment.Center
+                        ) {
+                            Text(
+                                text = homeState.activeChildName.take(1).uppercase(),
+                                style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
+                                color = InkNavy
+                            )
+                        }
+                        Text(
+                            text = homeState.activeChildName,
+                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
+                            color = SurfaceWhite,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis
+                        )
+                        Icon(
+                            imageVector = Icons.Rounded.ExpandMore,
+                            contentDescription = "Ganti profil anak",
+                            tint = SurfaceWhite,
+                            modifier = Modifier.size(18.dp)
+                        )
+                    }
                 }
+                FiveColorStripe()
             }
 
+            Column(
+                modifier = Modifier
+                    .weight(1f)
+                    .fillMaxWidth()
+                    .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal + WindowInsetsSides.Bottom))
+                    .padding(horizontal = padH, vertical = 14.dp),
+                verticalArrangement = Arrangement.spacedBy(14.dp)
+            ) {
             // 2. Responsive Body: Spacious 2-column split on tablets, clean 3-tab segmented layout on phones
             if (isWide) {
                 Row(
@@ -511,6 +527,7 @@ fun ParentDashboardScreen(
                     }
                 }
             }
+            }
         }
     }
 }
@@ -525,7 +542,7 @@ private fun ParentSegmentedTabBar(
         modifier = Modifier
             .fillMaxWidth()
             .background(SurfaceWhite, RoundedCornerShape(HahoTokens.RadiusPill))
-            .border(2.dp, InkPurple, RoundedCornerShape(HahoTokens.RadiusPill))
+            .border(HahoTokens.OutlineThin, InkNavy.copy(alpha = 0.2f), RoundedCornerShape(HahoTokens.RadiusPill))
             .padding(4.dp),
         horizontalArrangement = Arrangement.spacedBy(4.dp)
     ) {
@@ -571,12 +588,7 @@ private fun SegmentedTabItem(
         modifier = modifier
             .heightIn(min = HahoTokens.TouchTargetMin)
             .clip(RoundedCornerShape(HahoTokens.RadiusPill))
-            .background(if (selected) SunYellow else PaperWarm.copy(alpha = 0f))
-            .then(
-                if (selected) {
-                    Modifier.border(1.5.dp, InkPurple, RoundedCornerShape(HahoTokens.RadiusPill))
-                } else Modifier
-            )
+            .background(if (selected) InkBlack else PaperWarm.copy(alpha = 0f))
             .clickable(onClick = onClick)
             .padding(horizontal = 4.dp, vertical = 8.dp),
         horizontalArrangement = Arrangement.Center,
@@ -585,9 +597,9 @@ private fun SegmentedTabItem(
         Text(
             text = label,
             style = MaterialTheme.typography.labelLarge.copy(
-                fontWeight = if (selected) FontWeight.ExtraBold else FontWeight.SemiBold
+                fontWeight = if (selected) FontWeight.Bold else FontWeight.SemiBold
             ),
-            color = if (selected) InkPurple else InkPurpleMuted,
+            color = if (selected) SurfaceWhite else InkPurpleMuted,
             maxLines = 2
         )
         if (showDot) {

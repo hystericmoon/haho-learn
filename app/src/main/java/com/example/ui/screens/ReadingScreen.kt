@@ -31,8 +31,8 @@ import androidx.compose.material.icons.automirrored.rounded.VolumeUp
 import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.Home
+import androidx.compose.material.icons.automirrored.rounded.MenuBook
 import androidx.compose.material.icons.rounded.Lightbulb
-import androidx.compose.material.icons.rounded.MenuBook
 import androidx.compose.material.icons.rounded.Refresh
 import androidx.compose.material.icons.rounded.Star
 import androidx.compose.material.icons.rounded.StarOutline
@@ -89,6 +89,8 @@ import com.example.ui.components.notebookDotBackground
 import com.example.ui.theme.FeedbackCorrectBg
 import com.example.ui.theme.FeedbackRetryBg
 import com.example.ui.theme.HahoTokens
+import com.example.ui.theme.InkBlack
+import com.example.ui.theme.InkNavy
 import com.example.ui.theme.InkPurple
 import com.example.ui.theme.InkPurpleMuted
 import com.example.ui.theme.KomoGreen
@@ -98,6 +100,7 @@ import com.example.ui.theme.PastelButter
 import com.example.ui.theme.PastelMint
 import com.example.ui.theme.PastelPeach
 import com.example.ui.theme.PastelSky
+import com.example.ui.theme.PeriwinkleBlue
 import com.example.ui.theme.SunYellow
 import com.example.ui.theme.SurfaceWhite
 
@@ -136,7 +139,7 @@ fun ReadingScreen(
     BoxWithConstraints(
         modifier = modifier
             .fillMaxSize()
-            .notebookDotBackground()
+            .background(SurfaceWhite)
             .windowInsetsPadding(WindowInsets.safeDrawing)
     ) {
     val layout = hahoLayout(maxWidth, maxHeight)
@@ -157,6 +160,8 @@ fun ReadingScreen(
                 icon = Icons.AutoMirrored.Rounded.ArrowBack,
                 contentDescription = stringResource(R.string.cd_back),
                 onClick = onExit,
+                fillColor = InkBlack,
+                iconTint = SurfaceWhite,
                 modifier = Modifier.testTag("reading_back_button")
             )
             Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
@@ -180,13 +185,13 @@ fun ReadingScreen(
                             else -> "Membaca"
                         },
                         fillColor = PastelSky,
-                        icon = Icons.Rounded.MenuBook
+                        icon = Icons.AutoMirrored.Rounded.MenuBook
                     )
                 }
                 HahoProgressBar(
                     progress = progress,
-                    fillColor = KomoGreen,
-                    height = 16.dp,
+                    fillColor = PeriwinkleBlue,
+                    height = 14.dp,
                     label = "${state.currentIndex + 1}/${lesson.questions.size}"
                 )
             }
@@ -367,7 +372,7 @@ private fun ReadingPassagePane(
                         text = "Lihat teks cerita",
                         onClick = { revealed = true },
                         fillColor = PastelSky,
-                        leadingIcon = Icons.Rounded.MenuBook,
+                        leadingIcon = Icons.AutoMirrored.Rounded.MenuBook,
                         modifier = Modifier
                             .fillMaxWidth()
                             .heightIn(min = HahoTokens.TouchTargetMin)

@@ -48,6 +48,8 @@ import com.example.ui.components.HahoTile
 import com.example.ui.components.PadlockKeyIllustration
 import com.example.ui.components.notebookDotBackground
 import com.example.ui.theme.FeedbackRetryBg
+import com.example.ui.theme.CanvasParent
+import com.example.ui.theme.InkBlack
 import com.example.ui.theme.HahoTokens
 import com.example.ui.theme.InkPurple
 import com.example.ui.theme.InkPurpleMuted
@@ -98,7 +100,7 @@ fun ParentPinGateScreen(
     BoxWithConstraints(
         modifier = modifier
             .fillMaxSize()
-            .notebookDotBackground()
+            .background(CanvasParent)
             .windowInsetsPadding(WindowInsets.safeDrawing)
             .padding(20.dp),
         contentAlignment = Alignment.Center

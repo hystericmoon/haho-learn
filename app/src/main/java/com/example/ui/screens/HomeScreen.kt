@@ -33,12 +33,13 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.automirrored.rounded.FormatListBulleted
+import androidx.compose.material.icons.automirrored.rounded.MenuBook
 import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material.icons.rounded.AutoStories
 import androidx.compose.material.icons.rounded.Calculate
 import androidx.compose.material.icons.rounded.Favorite
 import androidx.compose.material.icons.rounded.Lock
-import androidx.compose.material.icons.rounded.MenuBook
 import androidx.compose.material.icons.rounded.Palette
 import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.Replay
@@ -80,11 +81,15 @@ import com.example.data.model.CurriculumElement
 import com.example.data.model.CurriculumTopic
 import com.example.data.update.UpdateCheckResult
 import com.example.ui.HomeUiState
-import androidx.compose.material.icons.rounded.FormatListBulleted
 import androidx.compose.material.icons.rounded.Hearing
 import androidx.compose.material.icons.rounded.People
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.ui.draw.clip
+import androidx.compose.foundation.clickable
 import com.example.ui.components.ChildProfileDialog
+import com.example.ui.components.FiveColorStripe
+import com.example.ui.components.HahoBrandMark
 import com.example.ui.components.HahoButton
 import com.example.ui.components.HahoProgressBar
 import com.example.ui.components.HahoTabletTypography
@@ -95,11 +100,23 @@ import com.example.ui.components.HahoTile
 import com.example.ui.components.KomoMascot
 import com.example.ui.components.KomoPose
 import com.example.ui.components.notebookDotBackground
+import com.example.ui.theme.AquaPrimary
+import com.example.ui.theme.BlushPeach
+import com.example.ui.theme.BorderWarm
+import com.example.ui.theme.BunkyTangerine
+import com.example.ui.theme.CanvasCream
+import com.example.ui.theme.ChartreuseLime
+import com.example.ui.theme.DeepBerry
+import com.example.ui.theme.ForestTeal
 import com.example.ui.theme.HahoTokens
+import com.example.ui.theme.InkBlack
+import com.example.ui.theme.InkMuted
+import com.example.ui.theme.InkNavy
 import com.example.ui.theme.InkPurple
 import com.example.ui.theme.InkPurpleMuted
 import com.example.ui.theme.KomoGreen
 import com.example.ui.theme.KomoOrange
+import com.example.ui.theme.MarigoldAmber
 import com.example.ui.theme.PaperWarm
 import com.example.ui.theme.PastelButter
 import com.example.ui.theme.PastelLilac
@@ -107,8 +124,11 @@ import com.example.ui.theme.PastelMint
 import com.example.ui.theme.PastelPeach
 import com.example.ui.theme.PastelPink
 import com.example.ui.theme.PastelSky
+import com.example.ui.theme.PeriwinkleBlue
 import com.example.ui.theme.SunYellow
+import com.example.ui.theme.SunnyYellow
 import com.example.ui.theme.SurfaceWhite
+import com.example.ui.theme.TerracottaCoral
 import androidx.compose.material.icons.rounded.Map
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.semantics.selected
@@ -230,88 +250,208 @@ fun HomeScreen(
 
         HahoTabletTypography(windowLayout) {
         if (isTabletLandscape) {
-            Row(
+            Column(
                 modifier = Modifier
                     .fillMaxSize()
-                    .windowInsetsPadding(WindowInsets.safeDrawing)
-                    .padding(horizontal = 20.dp, vertical = 16.dp),
-                horizontalArrangement = Arrangement.spacedBy(20.dp)
+                    .background(CanvasCream)
             ) {
-                RanselSidebar(
-                    state = state,
-                    availableSubjects = availableSubjects,
-                    subjectProgress = subjectProgress,
-                    completedCount = completedInSubject,
-                    totalTopics = allTopicEntries.size,
-                    unlockedStickers = unlockedStickers,
-                    hasAppUpdate = hasAppUpdate,
-                    onOpenProfileSwitcher = { showProfileDialog = true },
-                    onChangeGrade = onChangeGrade,
-                    onOpenParentArea = onOpenParentArea,
-                    onOpenPhonicsStudio = onOpenPhonicsStudio,
-                    onSelectSubject = { subj ->
-                        onSelectSubject(subj)
-                        useAdventureMode = false
-                    },
-                    modifier = Modifier
-                        .width(308.dp)
-                        .fillMaxHeight()
-                        .verticalScroll(rememberScrollState())
-                )
-
+                // Crisp MY STELLA / Chicago Montessori white top navbar + 5-color stripe
                 Column(
                     modifier = Modifier
-                        .weight(1f)
-                        .fillMaxHeight(),
-                    verticalArrangement = Arrangement.spacedBy(10.dp)
+                        .fillMaxWidth()
+                        .background(SurfaceWhite)
+                        .windowInsetsPadding(WindowInsets.statusBars)
+                        .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal))
                 ) {
-                    StudyModeToggleRow(
-                        useAdventureMode = useAdventureMode,
-                        onSelectAdventure = { useAdventureMode = it }
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(horizontal = 24.dp, vertical = 12.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.SpaceBetween
+                    ) {
+                        HahoBrandMark(
+                            iconSize = 28.dp,
+                            titleStyle = MaterialTheme.typography.headlineSmall
+                        )
+
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(10.dp)
+                        ) {
+                            // Periwinkle active child switcher pill
+                            Row(
+                                modifier = Modifier
+                                    .clip(CircleShape)
+                                    .background(PeriwinkleBlue, CircleShape)
+                                    .clickable { showProfileDialog = true }
+                                    .padding(horizontal = 16.dp, vertical = 10.dp)
+                                    .testTag("tablet_profile_switcher"),
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.spacedBy(6.dp)
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Rounded.People,
+                                    contentDescription = null,
+                                    tint = SurfaceWhite,
+                                    modifier = Modifier.size(18.dp)
+                                )
+                                Text(
+                                    text = "${state.activeChildName} · Kelas ${state.selectedKelas}",
+                                    style = MaterialTheme.typography.labelLarge,
+                                    color = SurfaceWhite,
+                                    maxLines = 1,
+                                    overflow = TextOverflow.Ellipsis
+                                )
+                            }
+
+                            // Marigold stars badge
+                            HahoStickerBadge(
+                                text = "${state.totalStars} Bintang",
+                                fillColor = MarigoldAmber,
+                                icon = Icons.Rounded.Star,
+                                iconTint = InkNavy,
+                                textColor = InkNavy
+                            )
+
+                            // Tappable grade switcher pill
+                            Row(
+                                modifier = Modifier
+                                    .clip(CircleShape)
+                                    .background(CanvasCream, CircleShape)
+                                    .border(HahoTokens.OutlineThin, BorderWarm, CircleShape)
+                                    .clickable(onClick = onChangeGrade)
+                                    .padding(horizontal = 14.dp, vertical = 10.dp)
+                                    .testTag("change_grade_button"),
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.spacedBy(5.dp)
+                            ) {
+                                Icon(
+                                    imageVector = Icons.Rounded.SwapHoriz,
+                                    contentDescription = stringResource(R.string.home_change_grade),
+                                    tint = InkNavy,
+                                    modifier = Modifier.size(16.dp)
+                                )
+                                Text(
+                                    text = "Kelas",
+                                    style = MaterialTheme.typography.labelMedium,
+                                    color = InkNavy
+                                )
+                            }
+                        }
+
+                        // Sharp solid Jet Black Parent Area pill (Chicago Montessori / Limbus style)
+                        Row(
+                            modifier = Modifier
+                                .clip(CircleShape)
+                                .background(InkBlack, CircleShape)
+                                .clickable(onClick = onOpenParentArea)
+                                .padding(horizontal = 16.dp, vertical = 10.dp)
+                                .testTag("open_parent_area_button"),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(6.dp)
+                        ) {
+                            Text(
+                                text = if (hasAppUpdate) "Area Orang Tua · Baru" else "Area Orang Tua",
+                                style = MaterialTheme.typography.labelLarge,
+                                color = SurfaceWhite,
+                                maxLines = 1
+                            )
+                            Icon(
+                                imageVector = Icons.Rounded.Lock,
+                                contentDescription = null,
+                                tint = if (hasAppUpdate) SunnyYellow else SurfaceWhite,
+                                modifier = Modifier.size(16.dp)
+                            )
+                        }
+                    }
+                    FiveColorStripe()
+                }
+
+                Row(
+                    modifier = Modifier
+                        .weight(1f)
+                        .fillMaxWidth()
+                        .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal + WindowInsetsSides.Bottom))
+                        .padding(horizontal = 24.dp, vertical = 16.dp),
+                    horizontalArrangement = Arrangement.spacedBy(20.dp)
+                ) {
+                    RanselSidebar(
+                        state = state,
+                        availableSubjects = availableSubjects,
+                        subjectProgress = subjectProgress,
+                        completedCount = completedInSubject,
+                        totalTopics = allTopicEntries.size,
+                        unlockedStickers = unlockedStickers,
+                        hasAppUpdate = hasAppUpdate,
+                        onOpenProfileSwitcher = { showProfileDialog = true },
+                        onChangeGrade = onChangeGrade,
+                        onOpenParentArea = onOpenParentArea,
+                        onOpenPhonicsStudio = onOpenPhonicsStudio,
+                        onSelectSubject = { subj ->
+                            onSelectSubject(subj)
+                            useAdventureMode = false
+                        },
+                        modifier = Modifier
+                            .width(268.dp)
+                            .fillMaxHeight()
+                            .verticalScroll(rememberScrollState())
                     )
-                    if (useAdventureMode && state.adventureChapters.isNotEmpty()) {
-                        AdventureMapView(
-                            childName = state.activeChildName,
-                            selectedKelas = state.selectedKelas,
-                            activeFase = state.activeFase,
-                            chapters = state.adventureChapters,
-                            dueReviewCount = state.dueReviewSkills.size,
-                            onStartStop = onStartAdventureStop,
-                            onSpeakStory = onSpeakAdventureStory,
-                            onStartSpacedReview = onStartSpacedReview,
-                            compactHero = shortScreen,
-                            modifier = Modifier.weight(1f)
+
+                    Column(
+                        modifier = Modifier
+                            .weight(1f)
+                            .fillMaxHeight(),
+                        verticalArrangement = Arrangement.spacedBy(12.dp)
+                    ) {
+                        StudyModeToggleRow(
+                            useAdventureMode = useAdventureMode,
+                            onSelectAdventure = { useAdventureMode = it }
                         )
-                    } else {
-                        val isLanguageSubject = state.activeSubject == SubjectKey.BINDONESIA ||
-                            state.activeSubject == SubjectKey.BINGGRIS
-                        val hasQuickStrip = state.dueReviewSkills.isNotEmpty() || isLanguageSubject
-                        SubjectBoard(
-                            state = state,
-                            elements = visibleElements,
-                            visibleEntries = visibleEntries,
-                            hasGradeScopeToggle = hasExactGradeTopics && hasOtherGradeInFase,
-                            decodeStrokes = decodeStrokes,
-                            showHeader = true,
-                            quickActionStrip = if (hasQuickStrip) {
-                                {
-                                    Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                                        UlangPintarBanner(
-                                            dueCount = state.dueReviewSkills.size,
-                                            onStartSpacedReview = onStartSpacedReview
-                                        )
-                                        ContextualPhonicsBanner(
-                                            subject = state.activeSubject,
-                                            onOpenPhonics = onOpenPhonicsStudio
-                                        )
+                        if (useAdventureMode && state.adventureChapters.isNotEmpty()) {
+                            AdventureMapView(
+                                childName = state.activeChildName,
+                                selectedKelas = state.selectedKelas,
+                                activeFase = state.activeFase,
+                                chapters = state.adventureChapters,
+                                dueReviewCount = state.dueReviewSkills.size,
+                                onStartStop = onStartAdventureStop,
+                                onSpeakStory = onSpeakAdventureStory,
+                                onStartSpacedReview = onStartSpacedReview,
+                                compactHero = shortScreen,
+                                modifier = Modifier.weight(1f)
+                            )
+                        } else {
+                            val isLanguageSubject = state.activeSubject == SubjectKey.BINDONESIA ||
+                                state.activeSubject == SubjectKey.BINGGRIS
+                            val hasQuickStrip = state.dueReviewSkills.isNotEmpty() || isLanguageSubject
+                            SubjectBoard(
+                                state = state,
+                                elements = visibleElements,
+                                visibleEntries = visibleEntries,
+                                hasGradeScopeToggle = hasExactGradeTopics && hasOtherGradeInFase,
+                                decodeStrokes = decodeStrokes,
+                                showHeader = true,
+                                quickActionStrip = if (hasQuickStrip) {
+                                    {
+                                        Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                                            UlangPintarBanner(
+                                                dueCount = state.dueReviewSkills.size,
+                                                onStartSpacedReview = onStartSpacedReview
+                                            )
+                                            ContextualPhonicsBanner(
+                                                subject = state.activeSubject,
+                                                onOpenPhonics = onOpenPhonicsStudio
+                                            )
+                                        }
                                     }
-                                }
-                            } else null,
-                            onSelectElement = onSelectElement,
-                            onToggleShowAllFase = onToggleShowAllFase,
-                            onStartTopic = onStartTopic,
-                            modifier = Modifier.weight(1f)
-                        )
+                                } else null,
+                                onSelectElement = onSelectElement,
+                                onToggleShowAllFase = onToggleShowAllFase,
+                                onStartTopic = onStartTopic,
+                                modifier = Modifier.weight(1f)
+                            )
+                        }
                     }
                 }
             }
@@ -484,158 +624,37 @@ private fun RanselSidebar(
     completedCount: Int,
     totalTopics: Int,
     unlockedStickers: List<String>,
-    hasAppUpdate: Boolean,
-    onOpenProfileSwitcher: () -> Unit,
-    onChangeGrade: () -> Unit,
-    onOpenParentArea: () -> Unit,
+    @Suppress("UNUSED_PARAMETER") hasAppUpdate: Boolean,
+    @Suppress("UNUSED_PARAMETER") onOpenProfileSwitcher: () -> Unit,
+    @Suppress("UNUSED_PARAMETER") onChangeGrade: () -> Unit,
+    @Suppress("UNUSED_PARAMETER") onOpenParentArea: () -> Unit,
     onOpenPhonicsStudio: (PhonicsMode) -> Unit,
     onSelectSubject: (SubjectKey) -> Unit,
     modifier: Modifier = Modifier
 ) {
     Column(
         modifier = modifier,
-        verticalArrangement = Arrangement.spacedBy(12.dp)
+        verticalArrangement = Arrangement.spacedBy(10.dp)
     ) {
-        // Komo Greeting, Active Child & Grade Card
-        HahoTile(
-            fillColor = PastelButter,
-            cornerRadius = HahoTokens.RadiusLarge,
-            shadowSize = HahoTokens.ShadowLarge,
-            contentPadding = PaddingValues(16.dp),
-            modifier = Modifier.fillMaxWidth()
-        ) {
-            Column(
-                modifier = Modifier.fillMaxWidth(),
-                verticalArrangement = Arrangement.spacedBy(10.dp)
-            ) {
-                Row(
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(12.dp)
-                ) {
-                    KomoMascot(
-                        pose = KomoPose.IDLE,
-                        size = 80.dp,
-                        animate = true,
-                        contentDesc = stringResource(R.string.cd_komo_mascot)
-                    )
-                    Column(
-                        modifier = Modifier.weight(1f),
-                        verticalArrangement = Arrangement.spacedBy(6.dp)
-                    ) {
-                        Text(
-                            text = state.activeChildName,
-                            style = MaterialTheme.typography.headlineSmall,
-                            color = InkPurple,
-                            maxLines = 1,
-                            overflow = TextOverflow.Ellipsis
-                        )
-                        HahoStickerBadge(
-                            text = "Kelas ${state.selectedKelas} • Fase ${state.activeFase}",
-                            fillColor = SurfaceWhite
-                        )
-                    }
-                }
+        // Bold Chicago Montessori color-blocked subject navigation list
+        availableSubjects.forEach { subject ->
+            val active = state.activeSubject == subject
+            val accent = subjectAccentColor(subject)
+            val onAccent = subjectOnAccentColor(subject)
+            val fill = if (active) accent else SurfaceWhite
+            val textColor = if (active) onAccent else InkNavy
+            val subTextColor = if (active) onAccent.copy(alpha = 0.85f) else InkMuted
 
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
-                ) {
-                    HahoButton(
-                        text = "Profil Anak",
-                        onClick = onOpenProfileSwitcher,
-                        fillColor = PastelMint,
-                        leadingIcon = Icons.Rounded.People,
-                        shadowSize = HahoTokens.ShadowSmall,
-                        contentPadding = PaddingValues(horizontal = 10.dp, vertical = 8.dp),
-                        modifier = Modifier
-                            .weight(1f)
-                            .testTag("tablet_profile_switcher")
-                    )
-                    HahoButton(
-                        text = "Kelas",
-                        onClick = onChangeGrade,
-                        fillColor = SurfaceWhite,
-                        leadingIcon = Icons.Rounded.SwapHoriz,
-                        shadowSize = HahoTokens.ShadowSmall,
-                        contentPadding = PaddingValues(horizontal = 10.dp, vertical = 8.dp),
-                        modifier = Modifier
-                            .weight(1f)
-                            .testTag("change_grade_button")
-                    )
-                }
-            }
-        }
-
-        // Active Subject Switcher Tiles for current Fase
-        Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-            Text(
-                text = "Mata Pelajaran (${availableSubjects.size})",
-                style = MaterialTheme.typography.titleSmall,
-                color = InkPurpleMuted
-            )
-            availableSubjects.forEach { subject ->
-                val active = state.activeSubject == subject
-                val fill = if (active) subjectAccentColor(subject) else SurfaceWhite
-                HahoTile(
-                    fillColor = fill,
-                    cornerRadius = HahoTokens.RadiusMedium,
-                    shadowSize = if (active) HahoTokens.ShadowSmall else 2.dp,
-                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
-                    onClick = { onSelectSubject(subject) },
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .testTag("subject_tab_${subject.id}")
-                ) {
-                    Row(
-                        verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.spacedBy(10.dp)
-                    ) {
-                        Box(
-                            modifier = Modifier
-                                .size(34.dp)
-                                .background(SurfaceWhite, RoundedCornerShape(10.dp))
-                                .border(2.dp, InkPurple, RoundedCornerShape(10.dp)),
-                            contentAlignment = Alignment.Center
-                        ) {
-                            Icon(
-                                imageVector = subjectIcon(subject),
-                                contentDescription = null,
-                                tint = InkPurple,
-                                modifier = Modifier.size(20.dp)
-                            )
-                        }
-                        Column(modifier = Modifier.weight(1f)) {
-                            Text(
-                                text = subject.label,
-                                style = MaterialTheme.typography.titleMedium,
-                                color = InkPurple
-                            )
-                            Text(
-                                text = subjectSubtitle(subject),
-                                style = MaterialTheme.typography.labelSmall,
-                                color = InkPurpleMuted
-                            )
-                        }
-                    }
-                }
-            }
-
-            // Dedicated Extra Language Practice tile in Tablet Sidebar
-            Text(
-                text = "Latihan Tambahan",
-                style = MaterialTheme.typography.titleSmall,
-                color = InkPurpleMuted,
-                modifier = Modifier.padding(top = 4.dp)
-            )
             HahoTile(
-                fillColor = PastelPink,
+                fillColor = fill,
+                borderColor = if (active) InkNavy else BorderWarm,
                 cornerRadius = HahoTokens.RadiusMedium,
-                shadowSize = HahoTokens.ShadowSmall,
+                shadowSize = if (active) HahoTokens.ShadowSmall else 1.dp,
                 contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
-                onClick = { onOpenPhonicsStudio(PhonicsMode.INDONESIAN_SYLLABLES) },
+                onClick = { onSelectSubject(subject) },
                 modifier = Modifier
                     .fillMaxWidth()
-                    .testTag("tablet_phonics_studio_button")
+                    .testTag("subject_tab_${subject.id}")
             ) {
                 Row(
                     verticalAlignment = Alignment.CenterVertically,
@@ -643,128 +662,127 @@ private fun RanselSidebar(
                 ) {
                     Box(
                         modifier = Modifier
-                            .size(34.dp)
-                            .background(SurfaceWhite, RoundedCornerShape(10.dp))
-                            .border(2.dp, InkPurple, RoundedCornerShape(10.dp)),
+                            .size(36.dp)
+                            .background(
+                                if (active) SurfaceWhite else accent,
+                                RoundedCornerShape(10.dp)
+                            ),
                         contentAlignment = Alignment.Center
                     ) {
-                                Icon(
-                                    imageVector = Icons.Rounded.Hearing,
-                                    contentDescription = "Latihan Eja & Lafal",
-                                    tint = InkPurple,
-                                    modifier = Modifier.size(20.dp)
-                                )
-                            }
-                            Column(modifier = Modifier.weight(1f)) {
-                                Text(
-                                    text = "Latihan Eja & Lafal",
-                                    style = MaterialTheme.typography.titleMedium,
-                                    color = InkPurple
-                                )
-                                Text(
-                                    text = "Eja kata & lafal Inggris",
-                                    style = MaterialTheme.typography.labelSmall,
-                                    color = InkPurpleMuted
-                                )
-                            }
+                        Icon(
+                            imageVector = subjectIcon(subject),
+                            contentDescription = null,
+                            tint = if (active) InkNavy else onAccent,
+                            modifier = Modifier.size(20.dp)
+                        )
+                    }
+                    Column(modifier = Modifier.weight(1f)) {
+                        Text(
+                            text = subject.label,
+                            style = MaterialTheme.typography.titleMedium,
+                            color = textColor,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis
+                        )
+                        Text(
+                            text = subjectSubtitle(subject),
+                            style = MaterialTheme.typography.labelSmall,
+                            color = subTextColor,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis
+                        )
+                    }
                 }
             }
         }
 
-        // Progress & Stars Card
+        // Extra Phonics Practice tile
+        HahoTile(
+            fillColor = ChartreuseLime,
+            borderColor = InkNavy,
+            cornerRadius = HahoTokens.RadiusMedium,
+            shadowSize = HahoTokens.ShadowSmall,
+            contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+            onClick = { onOpenPhonicsStudio(PhonicsMode.INDONESIAN_SYLLABLES) },
+            modifier = Modifier
+                .fillMaxWidth()
+                .testTag("tablet_phonics_studio_button")
+        ) {
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(10.dp)
+            ) {
+                Box(
+                    modifier = Modifier
+                        .size(36.dp)
+                        .background(SurfaceWhite, RoundedCornerShape(10.dp)),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Icon(
+                        imageVector = Icons.Rounded.Hearing,
+                        contentDescription = "Latihan Eja & Lafal",
+                        tint = InkNavy,
+                        modifier = Modifier.size(20.dp)
+                    )
+                }
+                Column(modifier = Modifier.weight(1f)) {
+                    Text(
+                        text = "Latihan Eja & Lafal",
+                        style = MaterialTheme.typography.titleMedium,
+                        color = InkNavy
+                    )
+                    Text(
+                        text = "Eja kata & lafal Inggris",
+                        style = MaterialTheme.typography.labelSmall,
+                        color = InkNavy.copy(alpha = 0.78f)
+                    )
+                }
+            }
+        }
+
+        // Clean Progress & Stickers card
         HahoTile(
             fillColor = SurfaceWhite,
+            borderColor = BorderWarm,
             cornerRadius = HahoTokens.RadiusLarge,
-            shadowSize = HahoTokens.ShadowMedium,
+            shadowSize = 1.dp,
             contentPadding = PaddingValues(14.dp),
             modifier = Modifier.fillMaxWidth()
         ) {
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.SpaceBetween,
-                    verticalAlignment = Alignment.CenterVertically
-                ) {
-                    HahoStickerBadge(
-                        text = "${state.totalStars} Bintang",
-                        fillColor = SunYellow,
-                        icon = Icons.Rounded.Star
-                    )
-                    HahoStickerBadge(
-                        text = "${state.totalStickers} Stiker",
-                        fillColor = PastelPink,
-                        icon = Icons.Rounded.AutoAwesome
-                    )
-                }
-
                 Text(
-                    text = "Capaian ${state.activeSubject.label} Fase ${state.activeFase}",
-                    style = MaterialTheme.typography.labelLarge,
-                    color = InkPurple
+                    text = "Capaian ${state.activeSubject.label}",
+                    style = MaterialTheme.typography.titleSmall,
+                    color = InkNavy
                 )
                 HahoProgressBar(
                     progress = subjectProgress,
-                    fillColor = KomoGreen,
+                    fillColor = PeriwinkleBlue,
                     label = "$completedCount/$totalTopics"
                 )
-            }
-        }
-
-        // Sticker Album Mini-Tray
-        HahoTile(
-            fillColor = SurfaceWhite,
-            cornerRadius = HahoTokens.RadiusLarge,
-            shadowSize = HahoTokens.ShadowMedium,
-            contentPadding = PaddingValues(14.dp),
-            modifier = Modifier.fillMaxWidth()
-        ) {
-            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                Text(
-                    text = "Koleksi Stikerku",
-                    style = MaterialTheme.typography.titleMedium,
-                    color = InkPurple
-                )
-                if (unlockedStickers.isEmpty()) {
-                    Text(
-                        text = "Selesaikan 1 topik untuk membuka stiker Nusantara pertamamu!",
-                        style = MaterialTheme.typography.bodySmall,
-                        color = InkPurpleMuted
-                    )
-                } else {
+                if (unlockedStickers.isNotEmpty()) {
                     FlowRow(
                         horizontalArrangement = Arrangement.spacedBy(6.dp),
                         verticalArrangement = Arrangement.spacedBy(6.dp)
                     ) {
-                        unlockedStickers.take(8).forEachIndexed { idx, sticker ->
+                        unlockedStickers.take(6).forEachIndexed { idx, sticker ->
                             val chipColor = when (idx % 4) {
-                                0 -> PastelSky
-                                1 -> PastelPeach
-                                2 -> PastelMint
-                                else -> PastelLilac
+                                0 -> AquaPrimary
+                                1 -> SunnyYellow
+                                2 -> ChartreuseLime
+                                else -> BlushPeach
                             }
                             HahoStickerBadge(
                                 text = sticker,
                                 fillColor = chipColor,
-                                icon = Icons.Rounded.AutoAwesome
+                                icon = Icons.Rounded.AutoAwesome,
+                                textColor = InkNavy
                             )
                         }
                     }
                 }
             }
         }
-
-        // Parent Area Gate Button
-        HahoButton(
-            text = if (hasAppUpdate) "Area Orang Tua • Baru" else "Area Orang Tua",
-            onClick = onOpenParentArea,
-            fillColor = if (hasAppUpdate) PastelButter else PaperWarm,
-            leadingIcon = Icons.Rounded.Lock,
-            shadowSize = HahoTokens.ShadowSmall,
-            contentPadding = PaddingValues(horizontal = 16.dp, vertical = 10.dp),
-            modifier = Modifier
-                .fillMaxWidth()
-                .testTag("open_parent_area_button")
-        )
     }
 }
 
@@ -1078,18 +1096,17 @@ private fun TopicStickerCard(
                 Row(
                     modifier = Modifier
                         .background(
-                            if (isDone) PastelButter else SunYellow,
+                            InkBlack,
                             RoundedCornerShape(HahoTokens.RadiusPill)
                         )
-                        .border(2.dp, InkPurple, RoundedCornerShape(HahoTokens.RadiusPill))
-                        .padding(horizontal = 12.dp, vertical = 6.dp),
+                        .padding(horizontal = 14.dp, vertical = 7.dp),
                     verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(4.dp)
+                    horizontalArrangement = Arrangement.spacedBy(5.dp)
                 ) {
                     Icon(
                         imageVector = if (isDone) Icons.Rounded.Replay else Icons.Rounded.PlayArrow,
                         contentDescription = null,
-                        tint = InkPurple,
+                        tint = SurfaceWhite,
                         modifier = Modifier.size(16.dp)
                     )
                     Text(
@@ -1098,10 +1115,10 @@ private fun TopicStickerCard(
                             activityType == "scenario" -> "Jelajahi"
                             activityType == "read" -> "Baca"
                             isDone -> "Ulangi"
-                            else -> "Mulai"
+                            else -> "Buka"
                         },
                         style = MaterialTheme.typography.labelMedium,
-                        color = InkPurple
+                        color = SurfaceWhite
                     )
                 }
             }
@@ -1117,14 +1134,19 @@ private fun activityLabel(type: String): String = when (type) {
 }
 
 internal fun subjectAccentColor(subject: SubjectKey): Color = when (subject) {
-    SubjectKey.MATEMATIKA -> PastelMint
-    SubjectKey.BINDONESIA -> PastelSky
-    SubjectKey.IPAS -> PastelButter
-    SubjectKey.PANCASILA -> PastelPeach
-    SubjectKey.SENI -> PastelLilac
-    SubjectKey.BINGGRIS -> PastelPink
-    SubjectKey.PAI -> PastelMint
-    SubjectKey.BARAB -> PastelButter
+    SubjectKey.MATEMATIKA -> AquaPrimary
+    SubjectKey.BINDONESIA -> TerracottaCoral
+    SubjectKey.BARAB -> PeriwinkleBlue
+    SubjectKey.IPAS -> MarigoldAmber
+    SubjectKey.PANCASILA -> BunkyTangerine
+    SubjectKey.BINGGRIS -> DeepBerry
+    SubjectKey.PAI -> ForestTeal
+    SubjectKey.SENI -> ChartreuseLime
+}
+
+internal fun subjectOnAccentColor(subject: SubjectKey): Color = when (subject) {
+    SubjectKey.MATEMATIKA, SubjectKey.IPAS, SubjectKey.SENI -> InkNavy
+    SubjectKey.BINDONESIA, SubjectKey.BARAB, SubjectKey.PANCASILA, SubjectKey.BINGGRIS, SubjectKey.PAI -> SurfaceWhite
 }
 
 /** Same shape as res/drawable/ic_subject_arabic.xml, as an ImageVector for the subject tiles. */
@@ -1144,7 +1166,7 @@ private val arabicSubjectIcon: ImageVector by lazy {
 
 internal fun subjectIcon(subject: SubjectKey): ImageVector = when (subject) {
     SubjectKey.MATEMATIKA -> Icons.Rounded.Calculate
-    SubjectKey.BINDONESIA -> Icons.Rounded.MenuBook
+    SubjectKey.BINDONESIA -> Icons.AutoMirrored.Rounded.MenuBook
     SubjectKey.IPAS -> Icons.Rounded.Science
     SubjectKey.PANCASILA -> Icons.Rounded.Favorite
     SubjectKey.SENI -> Icons.Rounded.Palette
@@ -1171,68 +1193,62 @@ private fun StudyModeToggleRow(
     modifier: Modifier = Modifier
 ) {
     Row(
-        modifier = modifier.fillMaxWidth(),
-        horizontalArrangement = Arrangement.spacedBy(8.dp)
+        modifier = modifier
+            .fillMaxWidth()
+            .background(SurfaceWhite, CircleShape)
+            .border(HahoTokens.OutlineThin, BorderWarm, CircleShape)
+            .padding(4.dp),
+        horizontalArrangement = Arrangement.spacedBy(6.dp)
     ) {
-        HahoTile(
-            fillColor = if (useAdventureMode) SunYellow else SurfaceWhite,
-            cornerRadius = HahoTokens.RadiusPill,
-            shadowSize = if (useAdventureMode) HahoTokens.ShadowSmall else 2.dp,
-            contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
-            onClick = { onSelectAdventure(true) },
+        Row(
             modifier = Modifier
                 .weight(1f)
+                .clip(CircleShape)
+                .background(if (useAdventureMode) InkBlack else Color.Transparent, CircleShape)
+                .clickable { onSelectAdventure(true) }
+                .padding(horizontal = 12.dp, vertical = 10.dp)
                 .semantics { selected = useAdventureMode; role = Role.Tab }
-                .testTag("mode_toggle_adventure")
+                .testTag("mode_toggle_adventure"),
+            horizontalArrangement = Arrangement.Center,
+            verticalAlignment = Alignment.CenterVertically
         ) {
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.Center,
-                verticalAlignment = Alignment.CenterVertically
-            ) {
-                Icon(
-                    imageVector = Icons.Rounded.Map,
-                    contentDescription = null,
-                    tint = InkPurple,
-                    modifier = Modifier.size(24.dp)
-                )
-                Text(
-                    text = " Peta Misi",
-                    style = MaterialTheme.typography.labelLarge,
-                    color = InkPurple,
-                    maxLines = 1
-                )
-            }
+            Icon(
+                imageVector = Icons.Rounded.Map,
+                contentDescription = null,
+                tint = if (useAdventureMode) SurfaceWhite else InkNavy,
+                modifier = Modifier.size(20.dp)
+            )
+            Text(
+                text = " Peta Misi",
+                style = MaterialTheme.typography.labelLarge,
+                color = if (useAdventureMode) SurfaceWhite else InkNavy,
+                maxLines = 1
+            )
         }
-        HahoTile(
-            fillColor = if (!useAdventureMode) PastelMint else SurfaceWhite,
-            cornerRadius = HahoTokens.RadiusPill,
-            shadowSize = if (!useAdventureMode) HahoTokens.ShadowSmall else 2.dp,
-            contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
-            onClick = { onSelectAdventure(false) },
+        Row(
             modifier = Modifier
                 .weight(1f)
+                .clip(CircleShape)
+                .background(if (!useAdventureMode) InkBlack else Color.Transparent, CircleShape)
+                .clickable { onSelectAdventure(false) }
+                .padding(horizontal = 12.dp, vertical = 10.dp)
                 .semantics { selected = !useAdventureMode; role = Role.Tab }
-                .testTag("mode_toggle_topics")
+                .testTag("mode_toggle_topics"),
+            horizontalArrangement = Arrangement.Center,
+            verticalAlignment = Alignment.CenterVertically
         ) {
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.Center,
-                verticalAlignment = Alignment.CenterVertically
-            ) {
-                Icon(
-                    imageVector = Icons.Rounded.FormatListBulleted,
-                    contentDescription = null,
-                    tint = InkPurple,
-                    modifier = Modifier.size(24.dp)
-                )
-                Text(
-                    text = " Semua Materi",
-                    style = MaterialTheme.typography.labelLarge,
-                    color = InkPurple,
-                    maxLines = 1
-                )
-            }
+            Icon(
+                imageVector = Icons.AutoMirrored.Rounded.FormatListBulleted,
+                contentDescription = null,
+                tint = if (!useAdventureMode) SurfaceWhite else InkNavy,
+                modifier = Modifier.size(20.dp)
+            )
+            Text(
+                text = " Semua Materi",
+                style = MaterialTheme.typography.labelLarge,
+                color = if (!useAdventureMode) SurfaceWhite else InkNavy,
+                maxLines = 1
+            )
         }
     }
 }

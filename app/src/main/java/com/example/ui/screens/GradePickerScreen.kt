@@ -42,32 +42,37 @@ import com.example.ui.components.KomoPose
 import com.example.ui.components.hahoLayout
 import com.example.ui.components.hahoUseSplit
 import com.example.ui.components.notebookDotBackground
+import com.example.ui.theme.AquaPrimary
+import com.example.ui.theme.ChartreuseLime
 import com.example.ui.theme.HahoTokens
+import com.example.ui.theme.InkBlack
+import com.example.ui.theme.InkNavy
 import com.example.ui.theme.InkPurple
 import com.example.ui.theme.InkPurpleMuted
+import com.example.ui.theme.MarigoldAmber
 import com.example.ui.theme.PastelButter
-import com.example.ui.theme.PastelLilac
 import com.example.ui.theme.PastelMint
-import com.example.ui.theme.PastelPeach
-import com.example.ui.theme.PastelPink
-import com.example.ui.theme.PastelSky
+import com.example.ui.theme.PeriwinkleBlue
 import com.example.ui.theme.SunYellow
+import com.example.ui.theme.SunnyYellow
 import com.example.ui.theme.SurfaceWhite
+import com.example.ui.theme.TerracottaCoral
 
 private data class GradeOption(
     val kelas: Int,
     val fase: String,
     val subtitle: String,
-    val color: Color
+    val color: Color,
+    val onColor: Color
 )
 
 private val GRADE_OPTIONS = listOf(
-    GradeOption(1, "Fase A", "Berhitung & penjumlahan sampai 20", PastelMint),
-    GradeOption(2, "Fase A", "Pecahan sederhana, jam & uang", PastelSky),
-    GradeOption(3, "Fase B", "Hitung bersusun & perkalian", PastelButter),
-    GradeOption(4, "Fase B", "Pecahan, sudut & membaca data", PastelPeach),
-    GradeOption(5, "Fase C", "KPK, FPB & luas bangun datar", PastelLilac),
-    GradeOption(6, "Fase C", "Rasio, volume & peluang", PastelPink)
+    GradeOption(1, "Fase A", "Berhitung & penjumlahan sampai 20", AquaPrimary, InkNavy),
+    GradeOption(2, "Fase A", "Pecahan sederhana, jam & uang", SunnyYellow, InkNavy),
+    GradeOption(3, "Fase B", "Hitung bersusun & perkalian", PeriwinkleBlue, SurfaceWhite),
+    GradeOption(4, "Fase B", "Pecahan, sudut & membaca data", TerracottaCoral, SurfaceWhite),
+    GradeOption(5, "Fase C", "KPK, FPB & luas bangun datar", ChartreuseLime, InkNavy),
+    GradeOption(6, "Fase C", "Rasio, volume & peluang", MarigoldAmber, InkNavy)
 )
 
 @Composable
@@ -187,15 +192,16 @@ private fun WelcomeHeroCard(
                         icon = Icons.AutoMirrored.Rounded.ArrowBack,
                         contentDescription = stringResource(R.string.cd_back),
                         onClick = onCancel,
-                        fillColor = PastelButter,
+                        fillColor = InkBlack,
+                        iconTint = SurfaceWhite,
                         modifier = Modifier.testTag("grade_picker_back")
                     )
                 } else {
                     Spacer(Modifier.height(1.dp))
                 }
                 HahoStickerBadge(
-                    text = "Kurikulum Merdeka • Tanpa Internet",
-                    fillColor = PastelMint,
+                    text = "Kurikulum Merdeka · Tanpa Internet",
+                    fillColor = ChartreuseLime,
                     icon = Icons.Rounded.AutoAwesome
                 )
             }
@@ -248,8 +254,9 @@ private fun GradeGrid(
                     val isSelected = currentKelas == option.kelas
                     HahoTile(
                         fillColor = option.color,
+                        borderColor = if (isSelected) InkBlack else Color.Transparent,
                         cornerRadius = HahoTokens.RadiusLarge,
-                        shadowSize = HahoTokens.ShadowMedium,
+                        shadowSize = if (isSelected) HahoTokens.ShadowMedium else 0.dp,
                         contentPadding = PaddingValues(16.dp),
                         onClick = { onSelectKelas(option.kelas) },
                         modifier = Modifier
@@ -264,18 +271,20 @@ private fun GradeGrid(
                         ) {
                             HahoStickerBadge(
                                 text = option.fase,
-                                fillColor = if (isSelected) SunYellow else SurfaceWhite,
-                                icon = Icons.Rounded.School
+                                fillColor = if (isSelected) InkBlack else SurfaceWhite,
+                                icon = Icons.Rounded.School,
+                                iconTint = if (isSelected) SurfaceWhite else InkNavy,
+                                textColor = if (isSelected) SurfaceWhite else InkNavy
                             )
                             Text(
                                 text = "Kelas ${option.kelas}",
                                 style = if (large) MaterialTheme.typography.headlineLarge else MaterialTheme.typography.headlineMedium,
-                                color = InkPurple
+                                color = option.onColor
                             )
                             Text(
                                 text = option.subtitle,
                                 style = if (large) MaterialTheme.typography.bodyLarge else MaterialTheme.typography.bodyMedium,
-                                color = InkPurple,
+                                color = option.onColor.copy(alpha = 0.92f),
                                 textAlign = TextAlign.Center,
                                 maxLines = if (large) 3 else 2
                             )

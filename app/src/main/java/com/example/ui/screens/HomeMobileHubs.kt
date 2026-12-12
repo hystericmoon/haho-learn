@@ -1,6 +1,18 @@
 package com.example.ui.screens
 
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.painterResource
+import com.example.ui.components.FiveColorStripe
+import com.example.ui.theme.BorderWarm
+import com.example.ui.theme.CanvasCream
+import com.example.ui.theme.ChartreuseLime
+import com.example.ui.theme.InkBlack
+import com.example.ui.theme.InkNavy
+import com.example.ui.theme.MarigoldAmber
+import com.example.ui.theme.PeriwinkleBlue
+import com.example.ui.theme.SunnyYellow
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -30,8 +42,8 @@ import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.GridView
 import androidx.compose.material.icons.rounded.Hearing
 import androidx.compose.material.icons.rounded.HistoryEdu
+import androidx.compose.material.icons.automirrored.rounded.MenuBook
 import androidx.compose.material.icons.rounded.Lock
-import androidx.compose.material.icons.rounded.MenuBook
 import androidx.compose.material.icons.rounded.Palette
 import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.Star
@@ -89,134 +101,129 @@ internal fun MobileStudyHeader(
     onOpenSubjectsTab: () -> Unit,
     modifier: Modifier = Modifier
 ) {
-    Row(
+    Column(
         modifier = modifier
             .fillMaxWidth()
-            .padding(horizontal = 14.dp, vertical = 8.dp),
-        verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(8.dp)
+            .background(SurfaceWhite)
     ) {
-        // Active child avatar pill (tap to switch/add siblings!)
-        HahoTile(
-            fillColor = avatarPastelColor(state.activeChildAvatarColor),
-            cornerRadius = HahoTokens.RadiusPill,
-            shadowSize = 2.dp,
-            contentPadding = PaddingValues(horizontal = 10.dp, vertical = 8.dp),
-            onClick = onOpenProfileSwitcher,
+        Row(
             modifier = Modifier
-                .heightIn(min = 48.dp)
-                .testTag("mobile_profile_switcher")
+                .fillMaxWidth()
+                .padding(horizontal = 14.dp, vertical = 10.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(8.dp)
         ) {
+            // Periwinkle active child pill (Bunky / MY STELLA style)
             Row(
+                modifier = Modifier
+                    .heightIn(min = 48.dp)
+                    .clip(CircleShape)
+                    .background(PeriwinkleBlue, CircleShape)
+                    .clickable(onClick = onOpenProfileSwitcher)
+                    .padding(horizontal = 12.dp, vertical = 8.dp)
+                    .testTag("mobile_profile_switcher"),
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(6.dp)
             ) {
                 Box(
                     modifier = Modifier
                         .size(26.dp)
-                        .background(SurfaceWhite, CircleShape)
-                        .border(2.dp, InkPurple, CircleShape),
+                        .background(SurfaceWhite, CircleShape),
                     contentAlignment = Alignment.Center
                 ) {
                     Text(
                         text = state.activeChildName.take(1).uppercase(),
                         style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                        color = InkPurple
+                        color = InkNavy
                     )
                 }
                 Text(
                     text = state.activeChildName,
                     style = MaterialTheme.typography.labelLarge,
-                    color = InkPurple,
+                    color = SurfaceWhite,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis
                 )
             }
-        }
 
-        Column(
-            modifier = Modifier
-                .weight(1f)
-                .heightIn(min = HahoTokens.TouchTargetMin)
-                .clip(RoundedCornerShape(HahoTokens.RadiusSmall))
-                .clickable(onClick = onOpenSubjectsTab)
-                .padding(vertical = 2.dp),
-            verticalArrangement = Arrangement.Center
-        ) {
-            Text(
-                text = state.activeSubject.label,
-                style = MaterialTheme.typography.titleMedium,
-                color = InkPurple,
-                maxLines = 2,
-                overflow = TextOverflow.Ellipsis
-            )
-            Text(
-                text = if (state.showAllFaseTopics) {
-                    "Fase ${state.activeFase} • Pelajaran"
-                } else {
-                    "Kelas ${state.selectedKelas} • Pelajaran"
-                },
-                style = MaterialTheme.typography.labelSmall,
-                color = InkPurpleMuted,
-                maxLines = 1,
-                overflow = TextOverflow.Ellipsis
-            )
-        }
+            Column(
+                modifier = Modifier
+                    .weight(1f)
+                    .heightIn(min = HahoTokens.TouchTargetMin)
+                    .clip(RoundedCornerShape(HahoTokens.RadiusSmall))
+                    .clickable(onClick = onOpenSubjectsTab)
+                    .padding(vertical = 2.dp),
+                verticalArrangement = Arrangement.Center
+            ) {
+                Text(
+                    text = state.activeSubject.label,
+                    style = MaterialTheme.typography.titleMedium,
+                    color = InkNavy,
+                    maxLines = 2,
+                    overflow = TextOverflow.Ellipsis
+                )
+                Text(
+                    text = if (state.showAllFaseTopics) {
+                        "Fase ${state.activeFase} · Pelajaran"
+                    } else {
+                        "Kelas ${state.selectedKelas} · Pelajaran"
+                    },
+                    style = MaterialTheme.typography.labelSmall,
+                    color = InkPurpleMuted,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis
+                )
+            }
 
-        // Tappable Grade Pill
-        HahoTile(
-            fillColor = PastelButter,
-            cornerRadius = HahoTokens.RadiusPill,
-            shadowSize = 2.dp,
-            contentPadding = PaddingValues(horizontal = 10.dp, vertical = 10.dp),
-            onClick = onChangeGrade,
-            modifier = Modifier
-                .heightIn(min = 48.dp)
-                .testTag("change_grade_button")
-        ) {
+            // Clean Grade Pill
             Row(
+                modifier = Modifier
+                    .heightIn(min = 48.dp)
+                    .clip(CircleShape)
+                    .background(CanvasCream, CircleShape)
+                    .border(HahoTokens.OutlineThin, BorderWarm, CircleShape)
+                    .clickable(onClick = onChangeGrade)
+                    .padding(horizontal = 10.dp, vertical = 10.dp)
+                    .testTag("change_grade_button"),
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(4.dp)
             ) {
                 Icon(
                     imageVector = Icons.Rounded.SwapHoriz,
                     contentDescription = stringResource(R.string.home_change_grade),
-                    tint = InkPurple,
-                    modifier = Modifier.size(16.dp)
+                    tint = InkNavy,
+                    modifier = Modifier.size(15.dp)
                 )
                 Text(
                     text = "Kelas ${state.selectedKelas}",
                     style = MaterialTheme.typography.labelMedium,
-                    color = InkPurple
+                    color = InkNavy
                 )
             }
-        }
 
-        // Stars badge
-        HahoTile(
-            fillColor = SunYellow,
-            cornerRadius = HahoTokens.RadiusPill,
-            shadowSize = 2.dp,
-            contentPadding = PaddingValues(horizontal = 9.dp, vertical = 10.dp),
-            modifier = Modifier.heightIn(min = 48.dp)
-        ) {
+            // Marigold Stars Pill
             Row(
+                modifier = Modifier
+                    .heightIn(min = 48.dp)
+                    .background(MarigoldAmber, CircleShape)
+                    .padding(horizontal = 10.dp, vertical = 10.dp),
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(3.dp)
             ) {
                 Icon(
                     imageVector = Icons.Rounded.Star,
                     contentDescription = "Total bintang",
-                    tint = InkPurple,
+                    tint = InkNavy,
                     modifier = Modifier.size(15.dp)
                 )
                 Text(
                     text = "${state.totalStars}",
                     style = MaterialTheme.typography.labelMedium,
-                    color = InkPurple
+                    color = InkNavy
                 )
             }
         }
+        FiveColorStripe()
     }
 }
 
@@ -359,77 +366,75 @@ internal fun ResumeLearningHeroCard(
     onResumeClick: () -> Unit,
     modifier: Modifier = Modifier
 ) {
-    HahoTile(
-        fillColor = subjectAccentColor(subject),
-        cornerRadius = HahoTokens.RadiusLarge,
-        shadowSize = HahoTokens.ShadowMedium,
-        contentPadding = PaddingValues(14.dp),
-        onClick = onResumeClick,
+    Box(
         modifier = modifier
             .fillMaxWidth()
+            .clip(RoundedCornerShape(HahoTokens.RadiusLarge))
+            .background(SunnyYellow)
+            .border(HahoTokens.OutlineStandard, InkNavy, RoundedCornerShape(HahoTokens.RadiusLarge))
+            .clickable(onClick = onResumeClick)
+            .padding(16.dp)
             .testTag("resume_learning_button")
     ) {
         Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
             Row(
                 modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.SpaceBetween,
-                verticalAlignment = Alignment.CenterVertically
-            ) {
-                HahoStickerBadge(
-                    text = if (isCompleted) "Ulangi Topik" else "Lanjutkan Belajar",
-                    fillColor = SurfaceWhite,
-                    icon = subjectIcon(subject)
-                )
-                Text(
-                    text = "$completedCount/$totalTopics selesai",
-                    style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold),
-                    color = InkPurple
-                )
-            }
-
-            Row(
-                modifier = Modifier.fillMaxWidth(),
                 verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(10.dp)
+                horizontalArrangement = Arrangement.spacedBy(12.dp)
             ) {
-                Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                     Text(
                         text = topic.title,
-                        style = MaterialTheme.typography.titleLarge,
-                        color = InkPurple,
+                        style = MaterialTheme.typography.headlineSmall,
+                        color = InkNavy,
                         maxLines = 2,
                         overflow = TextOverflow.Ellipsis
                     )
                     Text(
-                        text = "$elementName • Kelas ${topic.kelas}",
+                        text = "$elementName · $completedCount/$totalTopics selesai",
                         style = MaterialTheme.typography.labelMedium,
-                        color = InkPurpleMuted,
+                        color = InkNavy.copy(alpha = 0.8f),
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis
                     )
                 }
 
-                Box(
+                Image(
+                    painter = painterResource(id = R.drawable.ill_home_hero),
+                    contentDescription = null,
+                    contentScale = ContentScale.Crop,
                     modifier = Modifier
-                        .size(48.dp)
-                        .background(SunYellow, CircleShape)
-                        .border(2.5.dp, InkPurple, CircleShape),
-                    contentAlignment = Alignment.Center
-                ) {
-                    Icon(
-                        imageVector = Icons.Rounded.PlayArrow,
-                        contentDescription = "Mulai belajar",
-                        tint = InkPurple,
-                        modifier = Modifier.size(28.dp)
-                    )
-                }
+                        .size(width = 88.dp, height = 72.dp)
+                        .clip(RoundedCornerShape(HahoTokens.RadiusSmall))
+                )
             }
 
             HahoProgressBar(
                 progress = subjectProgress,
-                fillColor = KomoGreen,
-                height = 14.dp
+                fillColor = PeriwinkleBlue,
+                trackColor = SurfaceWhite,
+                height = 10.dp
             )
+
+            Row(
+                modifier = Modifier
+                    .background(InkBlack, CircleShape)
+                    .padding(horizontal = 16.dp, vertical = 9.dp),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(6.dp)
+            ) {
+                Icon(
+                    imageVector = Icons.Rounded.PlayArrow,
+                    contentDescription = null,
+                    tint = SurfaceWhite,
+                    modifier = Modifier.size(18.dp)
+                )
+                Text(
+                    text = if (isCompleted) "Ulangi Topik" else "Mulai Belajar",
+                    style = MaterialTheme.typography.labelLarge,
+                    color = SurfaceWhite
+                )
+            }
         }
     }
 }
@@ -507,17 +512,20 @@ internal fun MobileSubjectGridHub(
                 val total = counts?.second ?: 0
                 val progress = if (total > 0) done.toFloat() / total else 0f
 
+                val accent = subjectAccentColor(subject)
+                val onAccent = subjectOnAccentColor(subject)
                 HahoTile(
-                    fillColor = if (isSelected) subjectAccentColor(subject) else SurfaceWhite,
+                    fillColor = accent,
+                    borderColor = if (isSelected) InkBlack else Color.Transparent,
                     cornerRadius = HahoTokens.RadiusLarge,
-                    shadowSize = if (isSelected) HahoTokens.ShadowMedium else HahoTokens.ShadowSmall,
-                    contentPadding = PaddingValues(14.dp),
+                    shadowSize = if (isSelected) HahoTokens.ShadowMedium else 0.dp,
+                    contentPadding = PaddingValues(16.dp),
                     onClick = { onSelectSubjectAndOpen(subject) },
                     modifier = Modifier
                         .fillMaxWidth()
                         .testTag("subject_tab_${subject.id}")
                 ) {
-                    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
                         Row(
                             modifier = Modifier.fillMaxWidth(),
                             horizontalArrangement = Arrangement.SpaceBetween,
@@ -526,25 +534,21 @@ internal fun MobileSubjectGridHub(
                             Box(
                                 modifier = Modifier
                                     .size(44.dp)
-                                    .background(
-                                        if (isSelected) SurfaceWhite else subjectAccentColor(subject),
-                                        RoundedCornerShape(14.dp)
-                                    )
-                                    .border(2.dp, InkPurple, RoundedCornerShape(14.dp)),
+                                    .background(SurfaceWhite.copy(alpha = 0.25f), RoundedCornerShape(14.dp)),
                                 contentAlignment = Alignment.Center
                             ) {
                                 Icon(
                                     imageVector = subjectIcon(subject),
                                     contentDescription = null,
-                                    tint = InkPurple,
-                                    modifier = Modifier.size(24.dp)
+                                    tint = onAccent,
+                                    modifier = Modifier.size(26.dp)
                                 )
                             }
                             if (isSelected) {
                                 Icon(
                                     imageVector = Icons.Rounded.CheckCircle,
                                     contentDescription = "Aktif",
-                                    tint = KomoGreen,
+                                    tint = onAccent,
                                     modifier = Modifier.size(22.dp)
                                 )
                             }
@@ -552,25 +556,32 @@ internal fun MobileSubjectGridHub(
 
                         Text(
                             text = subject.label,
-                            style = MaterialTheme.typography.titleMedium,
-                            color = InkPurple,
+                            style = MaterialTheme.typography.titleLarge,
+                            color = onAccent,
                             maxLines = 1,
                             overflow = TextOverflow.Ellipsis
                         )
                         Text(
                             text = subjectSubtitle(subject),
                             style = MaterialTheme.typography.labelSmall,
-                            color = InkPurpleMuted,
+                            color = onAccent.copy(alpha = 0.88f),
                             maxLines = 2,
                             overflow = TextOverflow.Ellipsis
                         )
 
-                        if (total > 0) {
-                            HahoProgressBar(
-                                progress = progress,
-                                fillColor = KomoGreen,
-                                height = 12.dp,
-                                label = "$done/$total"
+                        // Sharp Chicago Montessori solid Jet Black "Buka" pill
+                        Row(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .background(InkBlack, CircleShape)
+                                .padding(horizontal = 12.dp, vertical = 7.dp),
+                            horizontalArrangement = Arrangement.Center,
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Text(
+                                text = if (total > 0) "Buka · $done/$total" else "Buka",
+                                style = MaterialTheme.typography.labelMedium,
+                                color = SurfaceWhite
                             )
                         }
                     }
@@ -848,7 +859,7 @@ internal fun MobileBottomNavBar(
         ) {
             BottomNavTabItem(
                 label = "Belajar",
-                icon = Icons.Rounded.MenuBook,
+                icon = Icons.AutoMirrored.Rounded.MenuBook,
                 selected = selectedTab == 0,
                 activeColor = PastelMint,
                 showDot = false,
