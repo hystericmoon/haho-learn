@@ -13,7 +13,7 @@
       "4"
     ],
     "answer": "4",
-    "hint": "Angka di kiri adalah puluhan.",
+    "hint": "Perhatikan angka 40 pada soal: angka di kiri adalah puluhan.",
     "explanation": "40 = 4 puluhan dan 0 satuan.",
     "difficulty": 1,
     "check": {
@@ -35,7 +35,7 @@
       "59"
     ],
     "answer": "95",
-    "hint": "Puluhan ditulis di kiri, satuan di kanan.",
+    "hint": "Susun angka nilai tempat pada soal (9, 5) berurutan dari kiri ke kanan.",
     "explanation": "9 puluhan = 90, ditambah 5 = 95.",
     "difficulty": 1,
     "check": {
@@ -57,7 +57,7 @@
       "30"
     ],
     "answer": "90",
-    "hint": "Angka di kiri bernilai puluhan.",
+    "hint": "Tentukan posisi angka 9 pada bilangan 93 (satuan, puluhan, ratusan, atau ribuan).",
     "explanation": "Angka 9 ada di tempat puluhan, nilainya 90.",
     "difficulty": 1,
     "check": {
@@ -74,7 +74,7 @@
     "audio_text": "Empat puluh ditambah delapan sama dengan titik-titik",
     "options": [],
     "answer": "48",
-    "hint": "Puluhan ditambah satuan.",
+    "hint": "Susun 40 dan 8 sejajar dari satuan, lalu jumlahkan bertahap.",
     "explanation": "40 + 8 = 48.",
     "difficulty": 1,
     "check": {
@@ -96,7 +96,7 @@
       "66"
     ],
     "answer": "65",
-    "hint": "Puluhan bertambah atau berkurang satu, satuannya tetap.",
+    "hint": "Tambahkan 10 pada bilangan 55 untuk menemukan hasilnya.",
     "explanation": "55 + 10 = 65.",
     "difficulty": 1,
     "check": {
@@ -118,7 +118,7 @@
       "41"
     ],
     "answer": "41",
-    "hint": "Bandingkan puluhan dulu. Jika sama, bandingkan satuan.",
+    "hint": "Perhatikan angka 22 dan 25 pada soal: bandingkan puluhan dulu. Jika sama, bandingkan satuan.",
     "explanation": "Bilangan 41 paling besar.",
     "difficulty": 1,
     "check": {
@@ -140,7 +140,7 @@
       "57"
     ],
     "answer": "58",
-    "hint": "Hitung maju satu dari bilangan kecil.",
+    "hint": "Perhatikan angka 57 dan 59 pada soal: hitung maju satu dari bilangan kecil.",
     "explanation": "57, 58, 59.",
     "difficulty": 1,
     "check": {
@@ -162,7 +162,7 @@
       "8"
     ],
     "answer": "1",
-    "hint": "Angka di kiri adalah puluhan.",
+    "hint": "Perhatikan angka 18 pada soal: angka di kiri adalah puluhan.",
     "explanation": "18 = 1 puluhan dan 8 satuan.",
     "difficulty": 1,
     "check": {
@@ -206,7 +206,7 @@
       "90"
     ],
     "answer": "60",
-    "hint": "Angka di kiri bernilai puluhan.",
+    "hint": "Tentukan posisi angka 6 pada bilangan 69 (satuan, puluhan, ratusan, atau ribuan).",
     "explanation": "Angka 6 ada di tempat puluhan, nilainya 60.",
     "difficulty": 1,
     "check": {
@@ -223,7 +223,7 @@
     "audio_text": "Sembilan puluh ditambah tujuh sama dengan titik-titik",
     "options": [],
     "answer": "97",
-    "hint": "Puluhan ditambah satuan.",
+    "hint": "Susun 90 dan 7 sejajar dari satuan, lalu jumlahkan bertahap.",
     "explanation": "90 + 7 = 97.",
     "difficulty": 1,
     "check": {
@@ -245,7 +245,7 @@
       "78"
     ],
     "answer": "78",
-    "hint": "Puluhan bertambah atau berkurang satu, satuannya tetap.",
+    "hint": "Tambahkan 10 pada bilangan 68 untuk menemukan hasilnya.",
     "explanation": "68 + 10 = 78.",
     "difficulty": 1,
     "check": {
@@ -267,7 +267,7 @@
       "68"
     ],
     "answer": "68",
-    "hint": "Bandingkan puluhan dulu. Jika sama, bandingkan satuan.",
+    "hint": "Perhatikan angka 14 dan 68 pada soal: bandingkan puluhan dulu. Jika sama, bandingkan satuan.",
     "explanation": "Bilangan 68 paling besar.",
     "difficulty": 1,
     "check": {
@@ -289,7 +289,7 @@
       "38"
     ],
     "answer": "37",
-    "hint": "Hitung maju satu dari bilangan kecil.",
+    "hint": "Perhatikan angka 36 dan 38 pada soal: hitung maju satu dari bilangan kecil.",
     "explanation": "36, 37, 38.",
     "difficulty": 1,
     "check": {
@@ -311,7 +311,7 @@
       "2"
     ],
     "answer": "2",
-    "hint": "Angka di kiri adalah puluhan.",
+    "hint": "Perhatikan angka 23 pada soal: angka di kiri adalah puluhan.",
     "explanation": "23 = 2 puluhan dan 3 satuan.",
     "difficulty": 1,
     "check": {
@@ -333,7 +333,7 @@
       "69"
     ],
     "answer": "96",
-    "hint": "Puluhan ditulis di kiri, satuan di kanan.",
+    "hint": "Susun angka nilai tempat pada soal (9, 6) berurutan dari kiri ke kanan.",
     "explanation": "9 puluhan = 90, ditambah 6 = 96.",
     "difficulty": 1,
     "check": {
@@ -355,7 +355,7 @@
       "45"
     ],
     "answer": "45",
-    "hint": "Puluhan ditulis di kiri, satuan di kanan.",
+    "hint": "Susun angka nilai tempat pada soal (4, 5) berurutan dari kiri ke kanan.",
     "explanation": "4 puluhan = 40, ditambah 5 = 45.",
     "difficulty": 2,
     "check": {
@@ -377,7 +377,7 @@
       "4"
     ],
     "answer": "60",
-    "hint": "Angka di kiri bernilai puluhan.",
+    "hint": "Tentukan posisi angka 6 pada bilangan 64 (satuan, puluhan, ratusan, atau ribuan).",
     "explanation": "Angka 6 ada di tempat puluhan, nilainya 60.",
     "difficulty": 2,
     "check": {
@@ -399,7 +399,7 @@
       "48"
     ],
     "answer": "49",
-    "hint": "Puluhan bertambah atau berkurang satu, satuannya tetap.",
+    "hint": "Kurangi bilangan 59 sebanyak 10 untuk menemukan hasilnya.",
     "explanation": "59 - 10 = 49.",
     "difficulty": 2,
     "check": {
@@ -421,7 +421,7 @@
       "62"
     ],
     "answer": "37",
-    "hint": "Bandingkan puluhan dulu. Jika sama, bandingkan satuan.",
+    "hint": "Perhatikan angka 46 dan 37 pada soal: bandingkan puluhan dulu. Jika sama, bandingkan satuan.",
     "explanation": "Bilangan 37 paling kecil.",
     "difficulty": 2,
     "check": {
@@ -438,7 +438,7 @@
     "audio_text": "Bilangan mana yang paling besar: dua puluh, dua puluh tujuh, dua puluh dua?",
     "options": [],
     "answer": "27",
-    "hint": "Puluhannya sama. Bandingkan satuannya.",
+    "hint": "Perhatikan angka 20 dan 27 pada soal: puluhannya sama. Bandingkan satuannya.",
     "explanation": "Bilangan 27 punya satuan terbesar.",
     "difficulty": 2,
     "check": {
@@ -460,7 +460,7 @@
       "92"
     ],
     "answer": "43,44,92,95",
-    "hint": "Bandingkan puluhan dulu, lalu satuan.",
+    "hint": "Bandingkan bilangan 44, 43, 95, 92, lalu susun berurutan dari terkecil ke terbesar.",
     "explanation": "Urutan: 43, 44, 92, 95.",
     "difficulty": 2,
     "check": {
@@ -477,7 +477,7 @@
     "audio_text": "Lengkapi: dua puluh dua, tiga puluh dua, empat puluh dua, titik-titik",
     "options": [],
     "answer": "52",
-    "hint": "Setiap langkah naik 10.",
+    "hint": "Amati urutan 22, 32, 42 untuk menemukan selisih tetap antarbilangan yang berdekatan.",
     "explanation": "42 + 10 = 52.",
     "difficulty": 2,
     "check": {
@@ -499,7 +499,7 @@
       "13"
     ],
     "answer": "85",
-    "hint": "Satu kantong berisi 10. Hitung puluhan lalu tambah sisanya.",
+    "hint": "Perhatikan angka 8 dan 10 pada soal: satu kantong berisi 10. Hitung puluhan lalu tambah sisanya.",
     "explanation": "8 kantong = 80, ditambah 5 = 85.",
     "difficulty": 2,
     "check": {
@@ -521,7 +521,7 @@
       "76"
     ],
     "answer": "76",
-    "hint": "Puluhan bertambah atau berkurang satu, satuannya tetap.",
+    "hint": "Kurangi bilangan 86 sebanyak 10 untuk menemukan hasilnya.",
     "explanation": "86 - 10 = 76.",
     "difficulty": 2,
     "check": {
@@ -543,7 +543,7 @@
       "95"
     ],
     "answer": "32",
-    "hint": "Bandingkan puluhan dulu. Jika sama, bandingkan satuan.",
+    "hint": "Perhatikan angka 32 dan 70 pada soal: bandingkan puluhan dulu. Jika sama, bandingkan satuan.",
     "explanation": "Bilangan 32 paling kecil.",
     "difficulty": 2,
     "check": {
@@ -560,7 +560,7 @@
     "audio_text": "Bilangan mana yang paling besar: lima puluh empat, lima puluh lima, lima puluh tiga?",
     "options": [],
     "answer": "55",
-    "hint": "Puluhannya sama. Bandingkan satuannya.",
+    "hint": "Perhatikan angka 54 dan 55 pada soal: puluhannya sama. Bandingkan satuannya.",
     "explanation": "Bilangan 55 punya satuan terbesar.",
     "difficulty": 2,
     "check": {
@@ -577,7 +577,7 @@
     "audio_text": "Lengkapi: lima puluh enam, enam puluh enam, tujuh puluh enam, titik-titik",
     "options": [],
     "answer": "86",
-    "hint": "Setiap langkah naik 10.",
+    "hint": "Amati urutan 56, 66, 76 untuk menemukan selisih tetap antarbilangan yang berdekatan.",
     "explanation": "76 + 10 = 86.",
     "difficulty": 2,
     "check": {
@@ -599,7 +599,7 @@
       "27"
     ],
     "answer": "72",
-    "hint": "Satu kantong berisi 10. Hitung puluhan lalu tambah sisanya.",
+    "hint": "Perhatikan angka 7 dan 10 pada soal: satu kantong berisi 10. Hitung puluhan lalu tambah sisanya.",
     "explanation": "7 kantong = 70, ditambah 2 = 72.",
     "difficulty": 2,
     "check": {
@@ -621,7 +621,7 @@
       "13"
     ],
     "answer": "85",
-    "hint": "Puluhan ditulis di kiri, satuan di kanan.",
+    "hint": "Susun angka nilai tempat pada soal (8, 5) berurutan dari kiri ke kanan.",
     "explanation": "8 puluhan = 80, ditambah 5 = 85.",
     "difficulty": 2,
     "check": {
@@ -643,7 +643,7 @@
       "7"
     ],
     "answer": "90",
-    "hint": "Angka di kiri bernilai puluhan.",
+    "hint": "Tentukan posisi angka 9 pada bilangan 97 (satuan, puluhan, ratusan, atau ribuan).",
     "explanation": "Angka 9 ada di tempat puluhan, nilainya 90.",
     "difficulty": 2,
     "check": {
@@ -665,7 +665,7 @@
       "72"
     ],
     "answer": "72",
-    "hint": "Puluhan bertambah atau berkurang satu, satuannya tetap.",
+    "hint": "Kurangi bilangan 82 sebanyak 10 untuk menemukan hasilnya.",
     "explanation": "82 - 10 = 72.",
     "difficulty": 2,
     "check": {
@@ -687,7 +687,7 @@
       "6"
     ],
     "answer": "61",
-    "hint": "Taruh angka yang lebih besar di tempat puluhan.",
+    "hint": "Perhatikan angka 1 dan 6 pada soal: taruh angka yang lebih besar di tempat puluhan.",
     "explanation": "Bilangan 61 lebih besar dari 16.",
     "difficulty": 3,
     "check": {
@@ -709,7 +709,7 @@
       "1"
     ],
     "answer": "13",
-    "hint": "Taruh angka yang lebih kecil di tempat puluhan.",
+    "hint": "Perhatikan angka 3 dan 1 pada soal: taruh angka yang lebih kecil di tempat puluhan.",
     "explanation": "Bilangan 13 lebih kecil dari 31.",
     "difficulty": 3,
     "check": {
@@ -731,7 +731,7 @@
       "32"
     ],
     "answer": "59,52,36,32",
-    "hint": "Bandingkan puluhan dulu, lalu satuan.",
+    "hint": "Bandingkan bilangan 36, 52, 59, 32, lalu susun berurutan dari terbesar ke terkecil.",
     "explanation": "Urutan: 59, 52, 36, 32.",
     "difficulty": 3,
     "check": {
@@ -753,7 +753,7 @@
       "20"
     ],
     "answer": "22",
-    "hint": "Satu kantong berisi 10. Hitung puluhan lalu tambah sisanya.",
+    "hint": "Perhatikan angka 2 dan 10 pada soal: satu kantong berisi 10. Hitung puluhan lalu tambah sisanya.",
     "explanation": "2 kantong = 20, ditambah 2 = 22.",
     "difficulty": 3,
     "check": {
@@ -770,7 +770,7 @@
     "audio_text": "Bilangan mana yang paling besar: empat puluh satu, empat puluh delapan, empat puluh enam?",
     "options": [],
     "answer": "48",
-    "hint": "Puluhannya sama. Bandingkan satuannya.",
+    "hint": "Perhatikan angka 41 dan 48 pada soal: puluhannya sama. Bandingkan satuannya.",
     "explanation": "Bilangan 48 punya satuan terbesar.",
     "difficulty": 3,
     "check": {
@@ -787,7 +787,7 @@
     "audio_text": "Lengkapi: lima puluh, enam puluh, tujuh puluh, titik-titik",
     "options": [],
     "answer": "80",
-    "hint": "Setiap langkah naik 10.",
+    "hint": "Amati urutan 50, 60, 70 untuk menemukan selisih tetap antarbilangan yang berdekatan.",
     "explanation": "70 + 10 = 80.",
     "difficulty": 3,
     "check": {
@@ -809,7 +809,7 @@
       "6"
     ],
     "answer": "42",
-    "hint": "Taruh angka yang lebih besar di tempat puluhan.",
+    "hint": "Perhatikan angka 2 dan 4 pada soal: taruh angka yang lebih besar di tempat puluhan.",
     "explanation": "Bilangan 42 lebih besar dari 24.",
     "difficulty": 3,
     "check": {
@@ -831,7 +831,7 @@
       "3"
     ],
     "answer": "34",
-    "hint": "Taruh angka yang lebih kecil di tempat puluhan.",
+    "hint": "Perhatikan angka 4 dan 3 pada soal: taruh angka yang lebih kecil di tempat puluhan.",
     "explanation": "Bilangan 34 lebih kecil dari 43.",
     "difficulty": 3,
     "check": {

@@ -11,7 +11,21 @@
     "hint": "Jumlahkan keempat nilai lalu bagi dengan 4.",
     "explanation": "(80 + 90 + 70 + 80) ÷ 4 = 320 ÷ 4 = 80.",
     "difficulty": 1,
-    "visual": { "kind": "bar_chart", "labels": ["UH1", "UH2", "UH3", "UH4"], "counts": [80, 90, 70, 80] }
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "UH1",
+        "UH2",
+        "UH3",
+        "UH4"
+      ],
+      "counts": [
+        80,
+        90,
+        70,
+        80
+      ]
+    }
   },
   {
     "id": "mat-C-data-01-q2",
@@ -20,7 +34,12 @@
     "type": "mcq",
     "prompt": "Data ukuran sepatu 7 siswa: 35, 36, 37, 36, 38, 36, 37. Berapakah modus (nilai paling sering muncul) data tersebut?",
     "audio_text": "Ukuran sepatu tujuh siswa adalah tiga puluh lima, tiga puluh enam, tiga puluh tujuh, tiga puluh enam, tiga puluh delapan, tiga puluh enam, tiga puluh tujuh. Mana modusnya?",
-    "options": ["36", "37", "35", "38"],
+    "options": [
+      "36",
+      "37",
+      "35",
+      "38"
+    ],
     "answer": "36",
     "hint": "Hitung berapa kali masing-masing ukuran muncul.",
     "explanation": "Ukuran 36 muncul 3 kali (paling sering), sedangkan 37 muncul 2 kali, 35 dan 38 masing-masing 1 kali.",
@@ -33,7 +52,12 @@
     "type": "mcq",
     "prompt": "Di dalam kantong tertutup ada 6 bola hijau, 2 bola kuning, dan 1 bola merah. Jika diambil 1 bola acak, warna apa yang PALING BESAR peluangnya terambil?",
     "audio_text": "Di dalam kantong ada enam bola hijau, dua bola kuning, dan satu bola merah. Jika diambil satu bola secara acak, warna apa yang paling besar peluangnya?",
-    "options": ["Hijau", "Kuning", "Merah", "Semua sama besar"],
+    "options": [
+      "Hijau",
+      "Kuning",
+      "Merah",
+      "Semua sama besar"
+    ],
     "answer": "Hijau",
     "hint": "Benda dengan jumlah paling banyak di kantong memiliki peluang terambil paling besar.",
     "explanation": "Bola hijau paling banyak (6 dari 9 bola), sehingga peluangnya paling besar.",
@@ -51,7 +75,23 @@
     "hint": "Jumlahkan kelima bilangan lalu bagi dengan 5.",
     "explanation": "(4 + 6 + 8 + 5 + 7) ÷ 5 = 30 ÷ 5 = 6 buku.",
     "difficulty": 2,
-    "visual": { "kind": "bar_chart", "labels": ["H1", "H2", "H3", "H4", "H5"], "counts": [4, 6, 8, 5, 7] }
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "H1",
+        "H2",
+        "H3",
+        "H4",
+        "H5"
+      ],
+      "counts": [
+        4,
+        6,
+        8,
+        5,
+        7
+      ]
+    }
   },
   {
     "id": "mat-C-data-01-q5",
@@ -60,10 +100,389 @@
     "type": "order",
     "prompt": "Urutkan data nilai berikut dari TERKECIL ke TERBESAR untuk mencari nilai tengahnya!",
     "audio_text": "Urutkan nilai delapan puluh lima, tujuh puluh, sembilan puluh, dan tujuh puluh lima dari yang terkecil ke terbesar.",
-    "options": ["85", "70", "90", "75"],
+    "options": [
+      "85",
+      "70",
+      "90",
+      "75"
+    ],
     "answer": "70,75,85,90",
     "hint": "Mulai dari 70, lalu 75.",
     "explanation": "Urutan data dari terkecil ke terbesar adalah 70, 75, 85, 90.",
     "difficulty": 2
+  },
+  {
+    "id": "mat-C-data-01-q6",
+    "skill_id": "mat-C-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Lihat diagram nilai ulangan di atas (75, 85, 80, 90, 80). Berapakah modus dari data nilai tersebut?",
+    "audio_text": "Dari data nilai 75, 85, 80, 90, dan 80, berapakah modusnya?",
+    "options": [
+      "80",
+      "85",
+      "90",
+      "75"
+    ],
+    "answer": "80",
+    "hint": "Modus adalah nilai yang paling sering muncul. Nilai 80 muncul 2 kali, sedangkan lainnya 1 kali.",
+    "explanation": "Nilai yang paling sering muncul adalah 80, sehingga modusnya 80.",
+    "difficulty": 1,
+    "check": {
+      "expr": "80",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "UH1",
+        "UH2",
+        "UH3",
+        "UH4",
+        "UH5"
+      ],
+      "counts": [
+        75,
+        85,
+        80,
+        90,
+        80
+      ]
+    }
+  },
+  {
+    "id": "mat-C-data-01-q7",
+    "skill_id": "mat-C-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "input",
+    "prompt": "Lihat diagram nilai ulangan di atas (75, 85, 80, 90, 80). Berapa rata-rata (mean) nilai tersebut?",
+    "audio_text": "Hitung rata-rata dari lima nilai ulangan: 75, 85, 80, 90, dan 80.",
+    "options": [],
+    "answer": "82",
+    "hint": "Jumlahkan kelima nilai dulu (75 + 85 + 80 + 90 + 80 = 410), lalu bagi 5.",
+    "explanation": "Jumlah semua nilai 410, dibagi 5 menjadi 410 ÷ 5 = 82.",
+    "difficulty": 1,
+    "check": {
+      "expr": "sum([75, 85, 80, 90, 80]) // 5",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "UH1",
+        "UH2",
+        "UH3",
+        "UH4",
+        "UH5"
+      ],
+      "counts": [
+        75,
+        85,
+        80,
+        90,
+        80
+      ]
+    }
+  },
+  {
+    "id": "mat-C-data-01-q8",
+    "skill_id": "mat-C-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Di dalam kotak ada 5 kartu merah, 3 kartu biru, dan 7 kartu kuning. Jika diambil 1 kartu acak, warna apa yang PALING KECIL peluangnya terambil?",
+    "audio_text": "Di kotak ada lima kartu merah, tiga biru, dan tujuh kuning. Warna apa yang paling kecil peluangnya terambil?",
+    "options": [
+      "Biru",
+      "Merah",
+      "Kuning",
+      "Sama besar"
+    ],
+    "answer": "Biru",
+    "hint": "Peluang terkecil dimiliki oleh warna yang jumlah kartunya paling sedikit, yaitu Biru (3 kartu).",
+    "explanation": "Karena kartu biru paling sedikit (3 kartu), peluang terambilnya paling kecil.",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"Biru\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-C-data-01-q9",
+    "skill_id": "mat-C-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "input",
+    "prompt": "Lihat diagram tinggi badan di atas (Ayu 140 cm, Budi 148 cm, Cici 144 cm, Deni 152 cm). Berapa cm rata-rata tinggi badan mereka?",
+    "audio_text": "Hitung rata-rata tinggi badan empat siswa: 140, 148, 144, dan 152 sentimeter.",
+    "options": [],
+    "answer": "146",
+    "hint": "Jumlahkan semua tinggi badan (140 + 148 + 144 + 152 = 584), lalu bagi 4.",
+    "explanation": "Rata-rata tinggi badan mereka adalah 584 ÷ 4 = 146 cm.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sum([140, 148, 144, 152]) // 4",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Ayu",
+        "Budi",
+        "Cici",
+        "Deni"
+      ],
+      "counts": [
+        140,
+        148,
+        144,
+        152
+      ]
+    }
+  },
+  {
+    "id": "mat-C-data-01-q10",
+    "skill_id": "mat-C-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Data berat badan (kg) 7 siswa: 32, 35, 34, 38, 36, 33, 37. Berapakah median (nilai tengah) data tersebut?",
+    "audio_text": "Data berat badan tujuh siswa adalah 32, 35, 34, 38, 36, 33, dan 37. Berapakah median atau nilai tengahnya?",
+    "options": [
+      "35",
+      "34",
+      "36",
+      "38"
+    ],
+    "answer": "35",
+    "hint": "Urutkan dulu dari kecil ke besar: 32, 33, 34, 35, 36, 37, 38. Ambil data ke-4 yang di tengah.",
+    "explanation": "Setelah diurutkan, nilai tengah (data ke-4 dari 7) adalah 35.",
+    "difficulty": 2,
+    "check": {
+      "expr": "(32 + 38) // 2",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-data-01-q11",
+    "skill_id": "mat-C-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Lihat diagram penjualan kue harian (Sen 20, Sel 24, Rab 18, Kam 28, Jum 30). Berapa rata-rata kue terjual per hari?",
+    "audio_text": "Penjualan kue lima hari adalah 20, 24, 18, 28, dan 30 buah. Berapa rata-ratanya per hari?",
+    "options": [
+      "24 kue",
+      "22 kue",
+      "25 kue",
+      "26 kue"
+    ],
+    "answer": "24 kue",
+    "hint": "Jumlahkan penjualan 5 hari (20 + 24 + 18 + 28 + 30 = 120), lalu bagi 5.",
+    "explanation": "Total penjualan 120 kue, jadi rata-ratanya 120 ÷ 5 = 24 kue per hari.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sum([20, 24, 18, 28, 30]) // 5",
+      "fmt": "unit:kue"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam",
+        "Jum"
+      ],
+      "counts": [
+        20,
+        24,
+        18,
+        28,
+        30
+      ]
+    }
+  },
+  {
+    "id": "mat-C-data-01-q12",
+    "skill_id": "mat-C-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "input",
+    "prompt": "Sebuah dadu bersisi 6 (angka 1 sampai 6) dilempar sekali. Berapa banyak sisi yang menunjukkan bilangan genap?",
+    "audio_text": "Sebuah dadu bersisi angka satu sampai enam dilempar sekali. Ada berapa sisi yang angkanya genap?",
+    "options": [],
+    "answer": "3",
+    "hint": "Daftar angka genap antara 1 sampai 6, yaitu 2, 4, dan 6.",
+    "explanation": "Bilangan genap pada dadu adalah 2, 4, dan 6, sehingga ada 3 sisi.",
+    "difficulty": 2,
+    "check": {
+      "expr": "3",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-data-01-q13",
+    "skill_id": "mat-C-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Pada pelemparan 1 koin uang logam (sisi Angka dan sisi Gambar), bagaimana peluang muncul sisi Angka dibanding sisi Gambar?",
+    "audio_text": "Saat melempar satu koin logam, bagaimana peluang muncul sisi Angka dibanding sisi Gambar?",
+    "options": [
+      "Sama besar",
+      "Angka lebih besar",
+      "Gambar lebih besar",
+      "Tidak mungkin muncul"
+    ],
+    "answer": "Sama besar",
+    "hint": "Koin hanya punya 2 sisi yang seimbang: 1 sisi Angka dan 1 sisi Gambar.",
+    "explanation": "Peluang muncul sisi Angka dan sisi Gambar sama besar (masing-masing 1 dari 2).",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"Sama besar\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-C-data-01-q14",
+    "skill_id": "mat-C-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "order",
+    "prompt": "Urutkan data nilai berikut dari TERBESAR ke TERKECIL: 78, 92, 84, 88!",
+    "audio_text": "Urutkan nilai 78, 92, 84, dan 88 dari terbesar ke terkecil.",
+    "options": [
+      "78",
+      "92",
+      "84",
+      "88"
+    ],
+    "answer": "92,88,84,78",
+    "hint": "Mulai dari nilai tertinggi 92, diikuti 88, lalu 84, dan terendah 78.",
+    "explanation": "Urutan dari terbesar ke terkecil adalah 92, 88, 84, 78.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sorted_desc([78, 92, 84, 88])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-C-data-01-q15",
+    "skill_id": "mat-C-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "match",
+    "prompt": "Pasangkan istilah statistika di kiri dengan artinya di kanan!",
+    "audio_text": "Pasangkan istilah statistika di kiri dengan artinya di kanan.",
+    "options": [
+      "Mean=Nilai rata-rata",
+      "Modus=Nilai paling sering muncul",
+      "Median=Nilai tengah data terurut"
+    ],
+    "answer": "Mean=Nilai rata-rata|Modus=Nilai paling sering muncul|Median=Nilai tengah data terurut",
+    "hint": "Ingat definisinya: mean adalah rata-rata, modus yang paling sering muncul, dan median nilai tengah.",
+    "explanation": "Pasangan yang benar: Mean = rata-rata, Modus = paling sering muncul, Median = nilai tengah.",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"Mean=Nilai rata-rata|Modus=Nilai paling sering muncul|Median=Nilai tengah data terurut\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-C-data-01-q16",
+    "skill_id": "mat-C-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Rata-rata nilai 4 ulangan Sari adalah 85. Berapa jumlah seluruh nilai dari 4 ulangan Sari?",
+    "audio_text": "Rata-rata empat ulangan Sari adalah delapan puluh lima. Berapa jumlah seluruh nilai keempat ulangan itu?",
+    "options": [
+      "340",
+      "320",
+      "350",
+      "330"
+    ],
+    "answer": "340",
+    "hint": "Jumlah seluruh nilai = rata-rata × banyak data, yaitu 85 × 4.",
+    "explanation": "Jumlah nilai Sari adalah 85 × 4 = 340.",
+    "difficulty": 3,
+    "check": {
+      "expr": "85 * 4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-data-01-q17",
+    "skill_id": "mat-C-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "input",
+    "prompt": "Nilai 3 ulangan Edo adalah 78, 84, dan 82. Berapa nilai ulangan ke-4 yang harus didapat Edo agar rata-ratanya tepat 84?",
+    "audio_text": "Nilai tiga ulangan Edo adalah 78, 84, dan 82. Berapa nilai ulangan keempat agar rata-ratanya tepat 84?",
+    "options": [],
+    "answer": "92",
+    "hint": "Target jumlah 4 ulangan adalah 84 × 4 = 336. Jumlah 3 ulangan sudah 78 + 84 + 82 = 244. Hitung 336 - 244.",
+    "explanation": "Target total 336 dikurangi 244 menghasilkan nilai ulangan ke-4 sebesar 92.",
+    "difficulty": 3,
+    "check": {
+      "expr": "84 * 4 - (78 + 84 + 82)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-data-01-q18",
+    "skill_id": "mat-C-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Data nilai 6 siswa setelah diurutkan: 70, 74, 78, 82, 86, 90. Berapakah median data genap tersebut?",
+    "audio_text": "Data enam nilai terurut adalah 70, 74, 78, 82, 86, dan 90. Berapakah mediannya?",
+    "options": [
+      "80",
+      "78",
+      "82",
+      "79"
+    ],
+    "answer": "80",
+    "hint": "Untuk 6 data (genap), median adalah rata-rata data ke-3 dan ke-4: (78 + 82) ÷ 2.",
+    "explanation": "Median data tersebut adalah (78 + 82) ÷ 2 = 160 ÷ 2 = 80.",
+    "difficulty": 3,
+    "check": {
+      "expr": "(78 + 82) // 2",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-data-01-q19",
+    "skill_id": "mat-C-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "mcq",
+    "prompt": "Dalam kantong ada 4 kelereng merah, 4 kelereng biru, dan 2 kelereng hijau. Jika ditambah 3 kelereng hijau, warna apa yang sekarang PALING BESAR peluangnya terambil?",
+    "audio_text": "Di kantong ada empat merah, empat biru, dan dua hijau. Jika ditambah tiga hijau, warna apa yang paling besar peluangnya terambil?",
+    "options": [
+      "Hijau",
+      "Merah",
+      "Biru",
+      "Sama besar"
+    ],
+    "answer": "Hijau",
+    "hint": "Hitung jumlah hijau yang baru: 2 + 3 = 5 kelereng, lebih banyak dari merah (4) dan biru (4).",
+    "explanation": "Hijau menjadi 5 kelereng (paling banyak), sehingga peluang terambilnya paling besar.",
+    "difficulty": 3,
+    "check": {
+      "expr": "\"Hijau\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-C-data-01-q20",
+    "skill_id": "mat-C-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-data",
+    "type": "match",
+    "prompt": "Pasangkan kumpulan data di kiri dengan nilai rata-ratanya di kanan!",
+    "audio_text": "Pasangkan kumpulan data di kiri dengan nilai rata-ratanya di kanan.",
+    "options": [
+      "60, 70, 80=70",
+      "75, 85, 80=80",
+      "84, 90, 96=90"
+    ],
+    "answer": "60, 70, 80=70|75, 85, 80=80|84, 90, 96=90",
+    "hint": "Jumlahkan tiap kelompok lalu bagi 3: 210 ÷ 3 = 70, 240 ÷ 3 = 80, dan 270 ÷ 3 = 90.",
+    "explanation": "Pasangan yang benar: rata-rata 70, 80, dan 90.",
+    "difficulty": 3,
+    "check": {
+      "expr": "\"60, 70, 80=70|75, 85, 80=80|84, 90, 96=90\"",
+      "fmt": "text"
+    }
   }
 ]

@@ -15,7 +15,11 @@
     "answer": "Kerak bumi",
     "hint": "Lapisan ini merupakan kulit bumi yang paling tipis di bagian luar.",
     "explanation": "Kerak bumi adalah lapisan padat paling luar dari struktur bumi yang membentuk benua dan dasar samudra.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-C-07-q2",
@@ -33,7 +37,11 @@
     "answer": "Atmosfer",
     "hint": "Lapisan ini mengandung oksigen, nitrogen, dan gas pelindung bumi.",
     "explanation": "Atmosfer adalah selimut gas yang mengelilingi bumi, menyediakan udara untuk bernapas, dan menjaga suhu bumi tetap stabil.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "tata_surya"
+    }
   },
   {
     "id": "ipas-C-07-q3",
@@ -50,7 +58,11 @@
     "answer": "Evaporasi=Penguapan air laut dan sungai karena panas matahari|Kondensasi=Uap air dingin mengembun membentuk awan|Presipitasi=Titik-titik air di awan jatuh sebagai hujan",
     "hint": "Ingat urutan uap naik, menjadi awan, lalu turun sebagai hujan.",
     "explanation": "Siklus air melibatkan penguapan (evaporasi), pengembunan menjadi awan (kondensasi), dan turunnya air hujan (presipitasi).",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "siklus_air"
+    }
   },
   {
     "id": "ipas-C-07-q4",
@@ -86,7 +98,11 @@
     "answer": "Panas cahaya matahari",
     "hint": "Energi panas dari langit membuat air permukaan berubah menjadi uap.",
     "explanation": "Panas matahari memanaskan permukaan laut, sungai, dan danau sehingga air menguap naik ke atmosfer.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "siklus_air"
+    }
   },
   {
     "id": "ipas-C-07-q6",
@@ -140,7 +156,11 @@
     "answer": "Waduk atau bendungan",
     "hint": "Dibuat dengan membendung aliran sungai agar air terkumpul.",
     "explanation": "Waduk merupakan bentukan buatan manusia untuk menyimpan cadangan air, mengairi sawah, serta membangkitkan listrik.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "siklus_air"
+    }
   },
   {
     "id": "ipas-C-07-q9",
@@ -158,7 +178,11 @@
     "answer": "Infiltrasi",
     "hint": "Akar pohon membantu mempercepat proses peresapan air ke tanah.",
     "explanation": "Infiltrasi adalah tahap siklus air saat air hujan meresap masuk ke dalam tanah untuk mengisi cadangan air tanah dan mata air.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "siklus_air"
+    }
   },
   {
     "id": "ipas-C-07-q10",
@@ -193,7 +217,11 @@
     "answer": "Air hujan tidak dapat meresap ke dalam tanah sehingga mengalir menjadi genangan",
     "hint": "Penutup kedap air menghalangi tahap infiltrasi.",
     "explanation": "Permukaan aspal dan beton menghambat proses infiltrasi air ke dalam tanah, sehingga air hujan tertahan di permukaan.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "siklus_air"
+    }
   },
   {
     "id": "ipas-C-07-q12",
@@ -211,7 +239,11 @@
     "answer": "Transpirasi",
     "hint": "Air keluar melalui mulut daun (stomata) saat tumbuhan terkena panas matahari.",
     "explanation": "Transpirasi adalah penguapan air dari jaringan tumbuhan, terutama melalui stomata daun, ke atmosfer.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-C-07-q13",
@@ -229,7 +261,11 @@
     "answer": "Air laut menguap terkena panas matahari,Uap air mendingin menjadi awan tebal,Hujan turun membasahi daratan dan hutan,Air meresap ke tanah dan mengalir melalui sungai ke laut",
     "hint": "Ikuti alur evaporasi, kondensasi, presipitasi, lalu infiltrasi dan aliran sungai.",
     "explanation": "Siklus air berputar terus-menerus mulai dari penguapan, pembentukan awan, turunnya hujan, hingga kembali ke lautan.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "siklus_air"
+    }
   },
   {
     "id": "ipas-C-07-q14",
@@ -265,7 +301,11 @@
     "answer": "Magma",
     "hint": "Ketika sudah mengalir di permukaan bumi, cairan panas ini disebut lava.",
     "explanation": "Magma adalah lelehan batuan bersuhu sangat tinggi di dalam lapisan bumi; saat keluar ke permukaan disebut lava.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
   },
   {
     "id": "ipas-C-07-q16",

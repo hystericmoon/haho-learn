@@ -6,7 +6,12 @@
     "type": "mcq",
     "prompt": "Sesuatu yang harus kita terima atau peroleh secara adil setelah menjalankan peran kita disebut ...",
     "audio_text": "Apa sebutan untuk sesuatu yang berhak kita terima atau peroleh secara adil?",
-    "options": ["Hak", "Kewajiban", "Hukuman", "Sanksi"],
+    "options": [
+      "Hak",
+      "Kewajiban",
+      "Hukuman",
+      "Sanksi"
+    ],
     "answer": "Hak",
     "hint": "Kebalikannya adalah kewajiban, yaitu sesuatu yang harus dikerjakan.",
     "explanation": "Hak adalah segala sesuatu yang semestinya diterima oleh seseorang secara wajar dan adil.",
@@ -28,7 +33,13 @@
     "answer": "Mendapat kasih sayang, perlindungan, dan makanan bergizi dari orang tua",
     "hint": "Hak adalah hal yang diterima anak dari keluarga, bukan tugas yang harus dikerjakan.",
     "explanation": "Mendapat kasih sayang, rasa aman, dan makanan bergizi adalah hak anak di rumah.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-B-uud-03-q3",
@@ -46,7 +57,13 @@
     "answer": "Merapikan buku pelajaran dan membersihkan tempat tidur sendiri",
     "hint": "Kewajiban merupakan tugas yang dilakukan anak dengan penuh tanggung jawab.",
     "explanation": "Merapikan perlengkapan sekolah dan kamar tidur merupakan kewajiban anak membantu menjaga kerapian rumah.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-B-uud-03-q4",
@@ -64,7 +81,13 @@
     "answer": "Menjalankan piket kebersihan dan tidak membuat keributan di kelas",
     "hint": "Hak kelas yang bersih baru tercapai jika semua siswa menjalankan kewajiban menjaga kebersihan.",
     "explanation": "Hak dan kewajiban berjalan berpasangan; kelas bersih terwujud jika siswa melaksanakan piket dan tertib.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-B-uud-03-q5",
@@ -73,7 +96,12 @@
     "type": "mcq",
     "prompt": "Mendapat penjelasan materi pelajaran dari guru dan bertanya jika belum paham termasuk ... siswa di sekolah.",
     "audio_text": "Mendapat penjelasan materi pelajaran dan bertanya saat belum paham termasuk apa bagi siswa?",
-    "options": ["Hak", "Kewajiban", "Pelanggaran", "Larangan"],
+    "options": [
+      "Hak",
+      "Kewajiban",
+      "Pelanggaran",
+      "Larangan"
+    ],
     "answer": "Hak",
     "hint": "Setiap siswa berhak memperoleh ilmu dan bimbingan belajar dari guru.",
     "explanation": "Memperoleh pengajaran dan bimbingan dari guru adalah hak setiap peserta didik di sekolah.",
@@ -95,7 +123,13 @@
     "answer": "Menyelesaikan pekerjaan rumah dari sekolah dulu, baru bermain bersama teman",
     "hint": "Bermain adalah hak anak, sedangkan belajar dan mengerjakan tugas adalah kewajiban.",
     "explanation": "Menyelesaikan tugas sekolah sebelum bermain menunjukkan sikap bertanggung jawab dan seimbang antara kewajiban dan hak.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-B-uud-03-q7",
@@ -113,7 +147,13 @@
     "answer": "Menjaga kebersihan tempat tidur UKS dan berterima kasih kepada petugas",
     "hint": "Fasilitas sekolah yang kita pakai wajib dirawat agar bisa dipakai teman lain juga.",
     "explanation": "Merawat kebersihan fasilitas UKS dan berterima kasih adalah kewajiban setelah menikmati hak layanan kesehatan sekolah.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-B-uud-03-q8",
@@ -131,7 +171,13 @@
     "answer": "Agar tidak ada pihak yang dirugikan dan kehidupan bersama berjalan adil serta harmonis",
     "hint": "Jika semua orang hanya menuntut hak tanpa melakukan kewajiban, ketertiban akan rusak.",
     "explanation": "Keseimbangan hak dan kewajiban menjamin keadilan dan keharmonisan di rumah maupun di sekolah.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-B-uud-03-q9",
@@ -149,7 +195,13 @@
     "answer": "Berkata santun, tidak mengejek, dan tidak melakukan perundungan kepada siapa pun",
     "hint": "Hak kita untuk aman juga menjadi hak setiap teman di sekolah.",
     "explanation": "Menghindari ejekan dan perundungan adalah kewajiban setiap warga sekolah agar seluruh siswa merasa aman.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-B-uud-03-q10",
@@ -167,7 +219,13 @@
     "answer": "Menyampaikan pendapat atau usulan dengan sopan dan didengarkan keluarga",
     "hint": "Anak berhak mengemukakan pendapat secara sopan dalam keluarga.",
     "explanation": "Didengar pendapatnya adalah hak anak di rumah, sedangkan berbicara sopan dan menerima keputusan bersama adalah kewajibannya.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-B-uud-03-q11",
@@ -203,7 +261,13 @@
     "answer": "Guru berkewajiban mengajar dan membimbing, sedangkan siswa berkewajiban belajar dengan tekun",
     "hint": "Setiap warga sekolah memiliki peran serta kewajiban masing-masing yang saling melengkapi.",
     "explanation": "Kewajiban guru adalah mengajar dan membimbing siswa, sementara kewajiban siswa adalah belajar dan menghormati guru.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-B-uud-03-q13",
@@ -221,7 +285,13 @@
     "answer": "Menghabiskan makanan yang diambil secukupnya, bersyukur, dan membantu pekerjaan ringan di rumah",
     "hint": "Rasa syukur atas hak yang diterima diwujudkan lewat sikap hemat dan rajin membantu.",
     "explanation": "Tidak membuang makanan, bersyukur, dan membantu orang tua menunjukkan kesadaran anak akan kewajibannya di keluarga.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-B-uud-03-q14",
@@ -239,7 +309,13 @@
     "answer": "Menemui guru setelah pelajaran dengan sopan untuk menanyakan bagian jawaban yang keliru",
     "hint": "Siswa berhak mendapat penjelasan nilai, namun wajib menyampaikannya dengan etika sopan.",
     "explanation": "Bertanya kepada guru secara santun menggunakan hak memperoleh penilaian adil sekaligus menjalankan kewajiban menghormati guru.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-B-uud-03-q15",
@@ -256,7 +332,13 @@
     "answer": "Mendapat perawatan saat sedang demam=Hak anak di rumah|Membantu ibu merapikan meja makan=Kewajiban anak di rumah|Mematuhi nasihat orang tua=Kewajiban di keluarga",
     "hint": "Bedakan hal yang diterima anak dan hal yang harus dilakukan anak.",
     "explanation": "Mendapat perawatan adalah hak anak, sedangkan membantu orang tua dan mematuhi nasihat adalah kewajiban.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-B-uud-03-q16",
@@ -273,7 +355,13 @@
     "answer": "Meminjam buku perpustakaan=Merawat dan mengembalikan buku tepat waktu|Belajar di ruang kelas yang nyaman=Menjaga kebersihan dan ketenangan kelas|Mendapat pengajaran dari guru=Memperhatikan penjelasan guru dengan tertib",
     "hint": "Cocokkan masing-masing hak dengan tanggung jawab yang menjaganya.",
     "explanation": "Setiap hak siswa di sekolah membutuhkan kewajiban siswa agar tetap berjalan adil bagi semua.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-B-uud-03-q17",
@@ -308,7 +396,13 @@
     "answer": "Mengucap salam dan menyimpan sepatu serta tas pada tempatnya,Makan siang dan beristirahat sebentar,Mengerjakan tugas sekolah atau mengulang pelajaran,Bermain bersama teman setelah izin orang tua",
     "hint": "Mulai saat tiba di rumah, istirahat dan makan, selesaikan tugas belajar, baru bermain.",
     "explanation": "Urutan seimbang sepulang sekolah: merapikan perlengkapan, makan dan istirahat, belajar, lalu menikmati hak bermain.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-B-uud-03-q19",

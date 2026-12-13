@@ -6,11 +6,20 @@
     "type": "mcq",
     "prompt": "Bagian tumbuhan yang berada di dalam tanah dan berfungsi menyerap air adalah ...",
     "audio_text": "Bagian tumbuhan yang berada di dalam tanah dan berfungsi menyerap air adalah apa? Pilih: Akar, Bunga, Buah, atau Kelopak.",
-    "options": ["Akar", "Bunga", "Buah", "Kelopak"],
+    "options": [
+      "Akar",
+      "Bunga",
+      "Buah",
+      "Kelopak"
+    ],
     "answer": "Akar",
     "hint": "Bagian ini juga menahan pohon agar tidak mudah tumbang.",
     "explanation": "Akar menyerap air dan zat hara dari tanah serta menopang berdirinya tumbuhan.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-A-07-q2",
@@ -19,11 +28,20 @@
     "type": "mcq",
     "prompt": "Bagian tumbuhan yang biasanya berwarna hijau dan menjadi tempat membuat makanan bagi tumbuhan adalah ...",
     "audio_text": "Bagian tumbuhan yang biasanya berwarna hijau dan menjadi tempat membuat makanan bagi tumbuhan adalah apa? Pilih: Daun, Akar, Duri, atau Ranting kering.",
-    "options": ["Daun", "Akar", "Duri", "Ranting kering"],
+    "options": [
+      "Daun",
+      "Akar",
+      "Duri",
+      "Ranting kering"
+    ],
     "answer": "Daun",
     "hint": "Di bagian ini tumbuhan mengolah air dan udara dengan bantuan cahaya matahari.",
     "explanation": "Daun hijau memiliki zat hijau daun untuk membuat makanan bagi tumbuhan dengan bantuan cahaya matahari.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-A-07-q3",
@@ -32,7 +50,12 @@
     "type": "mcq",
     "prompt": "Bagian tubuh burung merpati dan kupu-kupu yang digunakan untuk terbang di udara adalah ...",
     "audio_text": "Bagian tubuh burung merpati dan kupu-kupu yang digunakan untuk terbang di udara adalah apa? Pilih: Sayap, Sirip, Ekor pendek, atau Cangkang.",
-    "options": ["Sayap", "Sirip", "Ekor pendek", "Cangkang"],
+    "options": [
+      "Sayap",
+      "Sirip",
+      "Ekor pendek",
+      "Cangkang"
+    ],
     "answer": "Sayap",
     "hint": "Ada sepasang di sisi kanan dan kiri tubuhnya.",
     "explanation": "Sayap membantu burung dan kupu-kupu mengepak dan terbang di udara.",
@@ -63,7 +86,12 @@
     "type": "mcq",
     "prompt": "Di dalam buah mangga dan pepaya terdapat bagian keras kecil yang dapat ditanam menjadi pohon baru. Bagian itu disebut ...",
     "audio_text": "Di dalam buah mangga dan pepaya terdapat bagian keras kecil yang dapat ditanam menjadi pohon baru. Bagian itu disebut apa? Pilih: Biji, Batang, Mahkota, atau Ranting.",
-    "options": ["Biji", "Batang", "Mahkota", "Ranting"],
+    "options": [
+      "Biji",
+      "Batang",
+      "Mahkota",
+      "Ranting"
+    ],
     "answer": "Biji",
     "hint": "Bagian ini tersimpan di dalam daging buah.",
     "explanation": "Biji adalah calon tumbuhan baru yang terlindungi di dalam buah.",
@@ -139,7 +167,11 @@
     "answer": "Menyalurkan air dari akar ke daun dan menopang ranting",
     "hint": "Batang menghubungkan bagian akar di bawah dengan daun di atas.",
     "explanation": "Batang menyalurkan air dan zat makanan ke seluruh bagian tumbuhan sekaligus menopang daun dan bunga.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-A-07-q10",
@@ -148,7 +180,12 @@
     "type": "mcq",
     "prompt": "Ikan dapat bernapas dengan lancar di dalam air karena memiliki organ pernapasan khusus bernama ...",
     "audio_text": "Ikan dapat bernapas dengan lancar di dalam air karena memiliki organ pernapasan khusus bernama apa? Pilih: Insang, Paruh, Kuku, atau Kelopak bunga.",
-    "options": ["Insang", "Paruh", "Kuku", "Kelopak bunga"],
+    "options": [
+      "Insang",
+      "Paruh",
+      "Kuku",
+      "Kelopak bunga"
+    ],
     "answer": "Insang",
     "hint": "Terletak di bagian kanan dan kiri belakang kepala ikan yang terus membuka dan menutup.",
     "explanation": "Ikan bernapas menggunakan insang yang menyaring oksigen terlarut di dalam air.",
@@ -170,7 +207,11 @@
     "answer": "Lebah dan kupu-kupu untuk membantu penyerbukan",
     "hint": "Serangga datang mencari sari manis lalu membawa serbuk sari ke bunga lain.",
     "explanation": "Warna cerah dan aroma bunga menarik serangga penyerbuk agar tumbuhan dapat menghasilkan buah dan biji.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "tata_surya"
+    }
   },
   {
     "id": "ipas-A-07-q12",
@@ -205,7 +246,11 @@
     "answer": "Akar=Menyerap air dari dalam tanah|Batang=Menyalurkan air ke daun dan bunga|Daun=Membuat makanan bagi tumbuhan",
     "hint": "Ingat perjalanan air dari tanah naik ke atas tumbuhan.",
     "explanation": "Akar menyerap air, batang menyalurkannya, dan daun mengolah makanan bagi tumbuhan.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-A-07-q14",
@@ -239,7 +284,11 @@
     "answer": "Air diserap oleh akar di tanah,Air naik melewati batang,Air sampai di daun",
     "hint": "Mulailah dari bagian paling bawah yang menyentuh tanah.",
     "explanation": "Air diserap oleh akar, mengalir ke atas melalui batang, lalu sampai ke daun.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-A-07-q16",
@@ -257,7 +306,11 @@
     "answer": "Biji ditanam di tanah basah,Kecambah berakar dan berdaun kecil,Tanaman tumbuh tinggi berbatang kuat,Tanaman berbunga dan berbuah",
     "hint": "Dimulai dari biji, tumbuh kecambah, batang makin besar, lalu berbunga.",
     "explanation": "Tanaman kacang hijau tumbuh mulai dari biji menjadi kecambah, tanaman muda, lalu berbunga dan berbuah.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-A-07-q17",
@@ -275,7 +328,11 @@
     "answer": "Tanaman kesulitan membuat makanan dan bisa mati",
     "hint": "Ingat bahwa daun adalah dapur tempat tumbuhan membuat makanannya.",
     "explanation": "Tanpa daun, tumbuhan tidak dapat membuat makanan dengan cahaya matahari sehingga pertumbuhannya terhenti.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-A-07-q18",
@@ -310,7 +367,11 @@
     "answer": "Pohon kelapa=Buah dan airnya segar untuk diminum|Lebah madu=Menghasilkan madu manis dan membantu penyerbukan|Domba=Bulunya diolah menjadi benang wol hangat",
     "hint": "Cocokkan hasil alami dari tiap makhluk hidup tersebut.",
     "explanation": "Tumbuhan dan hewan memberi banyak manfaat pangan, sandang, dan keseimbangan alam bagi manusia.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-A-07-q20",

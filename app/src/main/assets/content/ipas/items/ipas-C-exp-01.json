@@ -1,0 +1,101 @@
+{
+  "id": "ipas-C-exp-01",
+  "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+  "title": "Percobaan Mini: Pembiasan dan Pemantulan Cahaya",
+  "closing_message": "Masyaallah! Dengan alat sederhana di rumah, kamu sudah menguji sifat pembiasan dan pemantulan cahaya. Semoga ilmu ini membuatmu makin bersyukur atas nikmat penglihatan dari Allah.",
+  "steps": [
+    {
+      "id": "ipas-C-exp-01-s1",
+      "scene": "classroom",
+      "characters": ["Umar", "Maryam"],
+      "story": "Umar dan Maryam menyiapkan gelas kaca bening berisi air jernih setengah penuh dan sebatang pensil kayu. Sebelum mencelupkan pensil secara miring ke dalam gelas, mereka menuliskan dugaan ilmiah terlebih dahulu.",
+      "audio_text": "Umar dan Maryam menyiapkan gelas bening berisi air setengah penuh dan sebatang pensil. Jika pensil dimasukkan miring dan dilihat dari samping gelas, bagaimana tampaknya nanti?",
+      "question": "Langkah Prediksi: Apa yang akan terlihat saat pensil miring di dalam air diamati dari samping gelas?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Pensil tampak seolah patah atau bengkok di batas permukaan air karena cahaya dibelokkan saat melewati udara dan air",
+          "outcome": "Saat dicoba, benar saja! Bagian pensil di dalam air tampak bergeser dari bagian atasnya, padahal pensil tetap lurus.",
+          "value_note": "Pembelokan arah rambat cahaya saat melewati dua medium berbeda kerapatan disebut pembiasan cahaya atau refraksi.",
+          "sila": "Prediksi Sains: Pembiasan Cahaya"
+        },
+        {
+          "id": "b",
+          "label": "Membandingkan tampilan pensil saat diletakkan tegak lurus di tengah gelas dengan saat dimiringkan",
+          "outcome": "Umar menemukan bahwa pensil tegak lurus hampir tidak tampak bengkok, sedangkan pensil miring tampak jelas patahnya.",
+          "value_note": "Menguji posisi tegak dan miring membantu kita memahami bahwa sudut datang cahaya memengaruhi besar pembiasan.",
+          "sila": "Eksperimen Sudut Cahaya"
+        },
+        {
+          "id": "c",
+          "label": "Memprediksi pensil kayu benar-benar melengkung di dalam air lalu kembali lurus jika diangkat",
+          "outcome": "Ketika diraba dan diangkat dari air, pensil ternyata keras dan lurus. Yang berubah hanyalah arah cahaya menuju mata kita.",
+          "value_note": "Pembiasan membuat letak benda terlihat bergeser, seperti dasar kolam jernih yang tampak lebih dangkal dari aslinya.",
+          "sila": "Refleksi Ilusi Pembiasan"
+        }
+      ]
+    },
+    {
+      "id": "ipas-C-exp-01-s2",
+      "scene": "yard",
+      "characters": ["Umar", "Maryam", "Salman"],
+      "story": "Selanjutnya, mereka membawa baskom berisi air, cermin datar kecil, dan kertas putih ke halaman rumah yang terkena cahaya matahari pagi. Cermin diletakkan miring sebagian di dalam air menghadap matahari, lalu pantulannya diarahkan ke kertas putih di sisi teduh.",
+      "audio_text": "Di halaman rumah, mereka meletakkan cermin datar miring di dalam baskom berisi air di bawah cahaya matahari, lalu mengarahkan pantulannya ke kertas putih. Apa yang teramati?",
+      "question": "Langkah Pengamatan: Fenomena cahaya apa yang muncul di kertas putih saat sudut cermin digeser perlahan?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Cermin memantulkan cahaya matahari ke kertas dan baji air membiaskannya menjadi garis warna pelangi",
+          "outcome": "Masyaallah! Di kertas putih muncul berkas cahaya terpantul sekaligus spektrum warna merah hingga ungu seperti pelangi kecil.",
+          "value_note": "Cermin datar memantulkan cahaya secara teratur, sementara air dan cermin menguraikan cahaya putih menjadi beragam warna.",
+          "sila": "Pengamatan: Pemantulan & Penguraian"
+        },
+        {
+          "id": "b",
+          "label": "Menguji sudut cermin dengan mengubah kemiringannya dan melihat bayangan cahaya ikut berpindah di kertas",
+          "outcome": "Salman mengamati bahwa sudut pantul selalu mengikuti sudut datang cahaya matahari yang mengenai permukaan cermin.",
+          "value_note": "Hukum pemantulan cahaya bekerja sangat rapi dan terukur pada permukaan yang halus dan rata seperti cermin.",
+          "sila": "Keterampilan Uji Sudut Pantul"
+        },
+        {
+          "id": "c",
+          "label": "Menutup cermin dengan kain gelap dan berharap warna pelangi tetap muncul di kertas putih",
+          "outcome": "Ketika permukaan cermin tertutup kain gelap, cahaya tidak dipantulkan dengan baik sehingga kertas hanya tampak redup.",
+          "value_note": "Permukaan kasar dan gelap menyerap sebagian besar cahaya, sedangkan permukaan halus memantulkannya dengan teratur.",
+          "sila": "Refleksi Permukaan Pemantul"
+        }
+      ]
+    },
+    {
+      "id": "ipas-C-exp-01-s3",
+      "scene": "library",
+      "characters": ["Umar", "Maryam"],
+      "story": "Setelah merapikan baskom dan mengeringkan cermin, Umar dan Maryam mencatat hasil pengamatan dua percobaan cahaya tersebut di ruang baca rumah sambil mengaitkannya dengan peristiwa alam.",
+      "audio_text": "Setelah merapikan alat percobaan, Umar dan Maryam mencatat hasilnya di ruang baca. Kesimpulan apa yang paling tepat tentang pembiasan dan pemantulan cahaya?",
+      "question": "Langkah Kesimpulan: Bagaimana kesimpulan ilmiah dan tadabbur alam dari kedua percobaan cahaya ini?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Cahaya memantul teratur di cermin, membiaskan arah di batas udara-air, dan terurai menjadi pelangi atas ketentuan Allah",
+          "outcome": "Kesimpulan yang sangat baik! Mereka bersyukur kepada Allah yang menciptakan cahaya sehingga manusia dapat melihat keindahan alam.",
+          "value_note": "Pemantulan membantu kita bercermin dan melihat benda, sedangkan pembiasan oleh tetes air hujan melahirkan pelangi di langit.",
+          "sila": "Tadabbur Alam: Hikmah Cahaya"
+        },
+        {
+          "id": "b",
+          "label": "Menyimpulkan bahwa arah gerak cahaya dapat berubah akibat pemantulan pada permukaan rata dan pembiasan antarmedium",
+          "outcome": "Maryam merangkum perbedaan pemantulan dan pembiasan ke dalam dua kolom catatan yang mudah dipelajari ulang.",
+          "value_note": "Membedakan pemantulan dan pembiasan membantu kita memahami cara kerja kacamata, kaca spion, dan lup.",
+          "sila": "Kesimpulan Sifat Cahaya"
+        },
+        {
+          "id": "c",
+          "label": "Menyimpulkan bahwa cahaya hanya bergerak di dalam air dan tidak bisa melewati udara",
+          "outcome": "Saat melihat cahaya matahari sampai dari langit ke bumi melewati udara, mereka mengoreksi catatan bahwa cahaya merambat di kedua medium.",
+          "value_note": "Cahaya dapat merambat melalui ruang hampa, udara, dan air, bahkan kecepatannya berubah saat berpindah medium.",
+          "sila": "Refleksi Rambat Cahaya"
+        }
+      ]
+    }
+  ]
+}

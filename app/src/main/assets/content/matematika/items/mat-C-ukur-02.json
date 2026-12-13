@@ -8,7 +8,7 @@
     "audio_text": "Trapesium memiliki sisi sejajar enam sentimeter dan dua puluh sentimeter, serta tinggi sepuluh sentimeter. Luasnya titik-titik sentimeter persegi.",
     "options": [],
     "answer": "130",
-    "hint": "Luas trapesium = ½ × jumlah sisi sejajar × tinggi.",
+    "hint": "Perhatikan angka 6 dan 20 pada soal: luas trapesium = ½ × jumlah sisi sejajar × tinggi.",
     "explanation": "½ × (6 + 20) × 10 = 130 cm².",
     "difficulty": 1,
     "check": {
@@ -30,7 +30,7 @@
       "144 cm²"
     ],
     "answer": "108 cm²",
-    "hint": "Luas jajar genjang = alas × tinggi (bukan sisi miring).",
+    "hint": "Perhatikan angka 9 dan 12 pada soal: luas jajar genjang = alas × tinggi (bukan sisi miring).",
     "explanation": "9 × 12 = 108 cm².",
     "difficulty": 1,
     "check": {
@@ -52,7 +52,7 @@
       "52 cm²"
     ],
     "answer": "168 cm²",
-    "hint": "Luas = panjang × lebar.",
+    "hint": "Kalikan panjang (12) dengan lebar (14) untuk mendapatkan luasnya.",
     "explanation": "12 × 14 = 168 cm².",
     "difficulty": 1,
     "check": {
@@ -74,7 +74,7 @@
       "154 cm²"
     ],
     "answer": "153 cm²",
-    "hint": "Luas = panjang × lebar.",
+    "hint": "Kalikan panjang (17) dengan lebar (9) untuk mendapatkan luasnya.",
     "explanation": "17 × 9 = 153 cm².",
     "difficulty": 1,
     "check": {
@@ -91,7 +91,7 @@
     "audio_text": "Luas persegi panjang dengan panjang tujuh sentimeter dan lebar sembilan sentimeter adalah titik-titik sentimeter persegi.",
     "options": [],
     "answer": "63",
-    "hint": "Luas = panjang × lebar.",
+    "hint": "Kalikan panjang (7) dengan lebar (9) untuk mendapatkan luasnya.",
     "explanation": "7 × 9 = 63 cm².",
     "difficulty": 1,
     "check": {
@@ -113,7 +113,7 @@
       "30 cm²"
     ],
     "answer": "78 cm²",
-    "hint": "Hitung luas tiap bagian, lalu jumlahkan.",
+    "hint": "Hitung luas kedua bangun (8 × 6 dan 5 × 6), jumlahkan, lalu kurangi luas tumpang tindih sekali.",
     "explanation": "8×6 + 5×6 = 78 cm².",
     "difficulty": 1,
     "check": {
@@ -135,7 +135,7 @@
       "42 cm²"
     ],
     "answer": "62 cm²",
-    "hint": "Hitung luas tiap bagian, lalu jumlahkan.",
+    "hint": "Hitung luas kedua bangun (6 × 7 dan 5 × 4), jumlahkan, lalu kurangi luas tumpang tindih sekali.",
     "explanation": "6×7 + 5×4 = 62 cm².",
     "difficulty": 1,
     "check": {
@@ -157,7 +157,7 @@
       "77 cm²"
     ],
     "answer": "92 cm²",
-    "hint": "Hitung luas tiap bagian, lalu jumlahkan.",
+    "hint": "Hitung luas kedua bangun (11 × 7 dan 5 × 3), jumlahkan, lalu kurangi luas tumpang tindih sekali.",
     "explanation": "11×7 + 5×3 = 92 cm².",
     "difficulty": 1,
     "check": {
@@ -179,7 +179,7 @@
       "70 cm²"
     ],
     "answer": "102 cm²",
-    "hint": "Hitung luas tiap bagian, lalu jumlahkan.",
+    "hint": "Hitung luas kedua bangun (14 × 5 dan 4 × 8), jumlahkan, lalu kurangi luas tumpang tindih sekali.",
     "explanation": "14×5 + 4×8 = 102 cm².",
     "difficulty": 1,
     "check": {
@@ -201,7 +201,7 @@
       "187 cm²"
     ],
     "answer": "174 cm²",
-    "hint": "Luas besar dikurangi luas bagian yang dipotong.",
+    "hint": "Hitung dulu luas bidang besar (18 × 11), lalu kurangi dengan luas bagian yang dipotong.",
     "explanation": "18×11 − 8×3 = 174 cm².",
     "difficulty": 1,
     "check": {
@@ -223,7 +223,7 @@
       "160 cm²"
     ],
     "answer": "148 cm²",
-    "hint": "Luas besar dikurangi luas bagian yang dipotong.",
+    "hint": "Hitung dulu luas bidang besar (14 × 11), lalu kurangi dengan luas bagian yang dipotong.",
     "explanation": "14×11 − 2×3 = 148 cm².",
     "difficulty": 1,
     "check": {
@@ -240,7 +240,7 @@
     "audio_text": "Papan berbentuk persegi panjang tiga belas sentimeter dikali lima belas sentimeter. Salah satu pojoknya dipotong persegi panjang dua sentimeter dikali enam sentimeter. Luas papan yang tersisa titik-titik sentimeter persegi.",
     "options": [],
     "answer": "183",
-    "hint": "Luas besar dikurangi luas bagian yang dipotong.",
+    "hint": "Hitung dulu luas bidang besar (13 × 15), lalu kurangi dengan luas bagian yang dipotong.",
     "explanation": "13×15 − 2×6 = 183 cm².",
     "difficulty": 1,
     "check": {
@@ -257,7 +257,7 @@
     "audio_text": "Bangun berbentuk huruf L dibuat dari persegi panjang dua puluh sentimeter dikali delapan sentimeter yang salah satu pojoknya dipotong persegi panjang tiga sentimeter dikali dua sentimeter. Keliling bangun L itu titik-titik sentimeter.",
     "options": [],
     "answer": "56",
-    "hint": "Potongan di pojok tidak mengubah keliling. Keliling sama dengan persegi panjang aslinya.",
+    "hint": "Hitung dulu luas bidang besar (20 × 8), lalu kurangi dengan luas bagian yang dipotong.",
     "explanation": "Keliling = 2 × (20 + 8) = 56 cm.",
     "difficulty": 1,
     "check": {
@@ -279,7 +279,7 @@
       "31 cm"
     ],
     "answer": "62 cm",
-    "hint": "Potongan di pojok tidak mengubah keliling. Keliling sama dengan persegi panjang aslinya.",
+    "hint": "Hitung dulu luas bidang besar (16 × 15), lalu kurangi dengan luas bagian yang dipotong.",
     "explanation": "Keliling = 2 × (16 + 15) = 62 cm.",
     "difficulty": 1,
     "check": {
@@ -296,7 +296,7 @@
     "audio_text": "Bangun berbentuk huruf L dibuat dari persegi panjang sebelas sentimeter dikali dua belas sentimeter yang salah satu pojoknya dipotong persegi panjang empat sentimeter dikali dua sentimeter. Keliling bangun L itu titik-titik sentimeter.",
     "options": [],
     "answer": "46",
-    "hint": "Potongan di pojok tidak mengubah keliling. Keliling sama dengan persegi panjang aslinya.",
+    "hint": "Hitung dulu luas bidang besar (11 × 12), lalu kurangi dengan luas bagian yang dipotong.",
     "explanation": "Keliling = 2 × (11 + 12) = 46 cm.",
     "difficulty": 1,
     "check": {
@@ -318,7 +318,7 @@
       "56 cm"
     ],
     "answer": "40 cm",
-    "hint": "Potongan di pojok tidak mengubah keliling. Keliling sama dengan persegi panjang aslinya.",
+    "hint": "Hitung dulu luas bidang besar (12 × 8), lalu kurangi dengan luas bagian yang dipotong.",
     "explanation": "Keliling = 2 × (12 + 8) = 40 cm.",
     "difficulty": 1,
     "check": {
@@ -340,7 +340,7 @@
       "177 cm²"
     ],
     "answer": "177 cm²",
-    "hint": "Luas besar dikurangi luas bagian yang dipotong.",
+    "hint": "Hitung dulu luas bidang besar (12 × 16), lalu kurangi dengan luas bagian yang dipotong.",
     "explanation": "12×16 − 5×3 = 177 cm².",
     "difficulty": 2,
     "check": {
@@ -357,7 +357,7 @@
     "audio_text": "Papan berbentuk persegi panjang delapan belas sentimeter dikali empat belas sentimeter. Salah satu pojoknya dipotong persegi panjang sembilan sentimeter dikali enam sentimeter. Luas papan yang tersisa titik-titik sentimeter persegi.",
     "options": [],
     "answer": "198",
-    "hint": "Luas besar dikurangi luas bagian yang dipotong.",
+    "hint": "Hitung dulu luas bidang besar (18 × 14), lalu kurangi dengan luas bagian yang dipotong.",
     "explanation": "18×14 − 9×6 = 198 cm².",
     "difficulty": 2,
     "check": {
@@ -379,7 +379,7 @@
       "249 cm²"
     ],
     "answer": "220 cm²",
-    "hint": "Luas besar dikurangi luas bagian yang dipotong.",
+    "hint": "Hitung dulu luas bidang besar (22 × 12), lalu kurangi dengan luas bagian yang dipotong.",
     "explanation": "22×12 − 11×4 = 220 cm².",
     "difficulty": 2,
     "check": {
@@ -401,7 +401,7 @@
       "320 m²"
     ],
     "answer": "104 m²",
-    "hint": "Luas segitiga = ½ × alas × tinggi. Jumlahkan dengan luas persegi panjang.",
+    "hint": "Hitung luas persegi panjang (16 × 4) lalu tambah luas segitiga atap (1/2 × 16 × tinggi).",
     "explanation": "16×4 + ½×16×5 = 104 m².",
     "difficulty": 2,
     "check": {
@@ -423,7 +423,7 @@
       "91 m²"
     ],
     "answer": "91 m²",
-    "hint": "Luas segitiga = ½ × alas × tinggi. Jumlahkan dengan luas persegi panjang.",
+    "hint": "Hitung luas persegi panjang (14 × 4) lalu tambah luas segitiga atap (1/2 × 14 × tinggi).",
     "explanation": "14×4 + ½×14×5 = 91 m².",
     "difficulty": 2,
     "check": {
@@ -445,7 +445,7 @@
       "224 m²"
     ],
     "answer": "72 m²",
-    "hint": "Luas segitiga = ½ × alas × tinggi. Jumlahkan dengan luas persegi panjang.",
+    "hint": "Hitung luas persegi panjang (8 × 7) lalu tambah luas segitiga atap (1/2 × 8 × tinggi).",
     "explanation": "8×7 + ½×8×4 = 72 m².",
     "difficulty": 2,
     "check": {
@@ -462,7 +462,7 @@
     "audio_text": "Gambar rumah terdiri atas persegi panjang sepuluh meter dikali enam meter dan segitiga atap beralas sepuluh meter dengan tinggi tiga meter. Luas seluruh gambar titik-titik meter persegi.",
     "options": [],
     "answer": "75",
-    "hint": "Luas segitiga = ½ × alas × tinggi. Jumlahkan dengan luas persegi panjang.",
+    "hint": "Hitung luas persegi panjang (10 × 6) lalu tambah luas segitiga atap (1/2 × 10 × tinggi).",
     "explanation": "10×6 + ½×10×3 = 75 m².",
     "difficulty": 2,
     "check": {
@@ -479,7 +479,7 @@
     "audio_text": "Gambar rumah terdiri atas persegi panjang enam belas meter dikali lima meter dan segitiga atap beralas enam belas meter dengan tinggi dua meter. Luas seluruh gambar titik-titik meter persegi.",
     "options": [],
     "answer": "96",
-    "hint": "Luas segitiga = ½ × alas × tinggi. Jumlahkan dengan luas persegi panjang.",
+    "hint": "Hitung luas persegi panjang (16 × 5) lalu tambah luas segitiga atap (1/2 × 16 × tinggi).",
     "explanation": "16×5 + ½×16×2 = 96 m².",
     "difficulty": 2,
     "check": {
@@ -501,7 +501,7 @@
       "113 cm²"
     ],
     "answer": "118 cm²",
-    "hint": "Daerah yang tumpang tindih terhitung dua kali, jadi harus dikurangi sekali.",
+    "hint": "Hitung luas kedua bangun (12 × 5 dan 9 × 7), jumlahkan, lalu kurangi luas tumpang tindih sekali.",
     "explanation": "60 + 63 − 5 = 118 cm².",
     "difficulty": 2,
     "check": {
@@ -518,7 +518,7 @@
     "audio_text": "Dua persegi panjang berukuran lima belas sentimeter dikali lima sentimeter dan sebelas sentimeter dikali lima sentimeter saling menumpuk. Daerah yang tumpang tindih luasnya enam sentimeter persegi. Luas gabungan seluruh bangun titik-titik sentimeter persegi.",
     "options": [],
     "answer": "124",
-    "hint": "Daerah yang tumpang tindih terhitung dua kali, jadi harus dikurangi sekali.",
+    "hint": "Hitung luas kedua bangun (15 × 5 dan 11 × 5), jumlahkan, lalu kurangi luas tumpang tindih sekali.",
     "explanation": "75 + 55 − 6 = 124 cm².",
     "difficulty": 2,
     "check": {
@@ -540,7 +540,7 @@
       "75 cm²"
     ],
     "answer": "109 cm²",
-    "hint": "Daerah yang tumpang tindih terhitung dua kali, jadi harus dikurangi sekali.",
+    "hint": "Hitung luas kedua bangun (15 × 5 dan 10 × 4), jumlahkan, lalu kurangi luas tumpang tindih sekali.",
     "explanation": "75 + 40 − 6 = 109 cm².",
     "difficulty": 2,
     "check": {
@@ -557,7 +557,7 @@
     "audio_text": "Dua persegi panjang berukuran enam belas sentimeter dikali enam sentimeter dan enam sentimeter dikali delapan sentimeter saling menumpuk. Daerah yang tumpang tindih luasnya sembilan sentimeter persegi. Luas gabungan seluruh bangun titik-titik sentimeter persegi.",
     "options": [],
     "answer": "135",
-    "hint": "Daerah yang tumpang tindih terhitung dua kali, jadi harus dikurangi sekali.",
+    "hint": "Hitung luas kedua bangun (16 × 6 dan 6 × 8), jumlahkan, lalu kurangi luas tumpang tindih sekali.",
     "explanation": "96 + 48 − 9 = 135 cm².",
     "difficulty": 2,
     "check": {
@@ -579,7 +579,7 @@
       "120 cm²"
     ],
     "answer": "170 cm²",
-    "hint": "Daerah yang tumpang tindih terhitung dua kali, jadi harus dikurangi sekali.",
+    "hint": "Hitung luas kedua bangun (15 × 8 dan 9 × 6), jumlahkan, lalu kurangi luas tumpang tindih sekali.",
     "explanation": "120 + 54 − 4 = 170 cm².",
     "difficulty": 2,
     "check": {
@@ -601,7 +601,7 @@
       "30 cm²"
     ],
     "answer": "100 cm²",
-    "hint": "Luas belah ketupat = ½ × diagonal 1 × diagonal 2.",
+    "hint": "Perhatikan angka 20 dan 10 pada soal: luas belah ketupat = ½ × diagonal 1 × diagonal 2.",
     "explanation": "½ × 20 × 10 = 100 cm².",
     "difficulty": 2,
     "check": {
@@ -623,7 +623,7 @@
       "30 cm²"
     ],
     "answer": "15 cm²",
-    "hint": "Luas belah ketupat = ½ × diagonal 1 × diagonal 2.",
+    "hint": "Perhatikan angka 6 dan 5 pada soal: luas belah ketupat = ½ × diagonal 1 × diagonal 2.",
     "explanation": "½ × 6 × 5 = 15 cm².",
     "difficulty": 2,
     "check": {
@@ -640,7 +640,7 @@
     "audio_text": "Trapesium memiliki sisi sejajar empat sentimeter dan tiga belas sentimeter, serta tinggi dua belas sentimeter. Luasnya titik-titik sentimeter persegi.",
     "options": [],
     "answer": "102",
-    "hint": "Luas trapesium = ½ × jumlah sisi sejajar × tinggi.",
+    "hint": "Perhatikan angka 4 dan 13 pada soal: luas trapesium = ½ × jumlah sisi sejajar × tinggi.",
     "explanation": "½ × (4 + 13) × 12 = 102 cm².",
     "difficulty": 2,
     "check": {
@@ -662,7 +662,7 @@
       "160 cm²"
     ],
     "answer": "140 cm²",
-    "hint": "Luas jajar genjang = alas × tinggi (bukan sisi miring).",
+    "hint": "Perhatikan angka 20 dan 7 pada soal: luas jajar genjang = alas × tinggi (bukan sisi miring).",
     "explanation": "20 × 7 = 140 cm².",
     "difficulty": 2,
     "check": {
@@ -684,7 +684,7 @@
       "Rp1.560.000"
     ],
     "answer": "Rp1.200.000",
-    "hint": "Cari luas lantai lebih dahulu, lalu kalikan dengan harga per m².",
+    "hint": "Hitung luas persegi panjang pertama (4 × 3) dan kedua (4 × 2), lalu jumlahkan.",
     "explanation": "Luas = 4×3 + 4×2 = 20 m². 20 × Rp60.000 = Rp1.200.000.",
     "difficulty": 3,
     "check": {
@@ -706,7 +706,7 @@
       "Rp3.520.000"
     ],
     "answer": "Rp3.520.000",
-    "hint": "Cari luas lantai lebih dahulu, lalu kalikan dengan harga per m².",
+    "hint": "Hitung luas persegi panjang pertama (4 × 6) dan kedua (5 × 4), lalu jumlahkan.",
     "explanation": "Luas = 4×6 + 5×4 = 44 m². 44 × Rp80.000 = Rp3.520.000.",
     "difficulty": 3,
     "check": {
@@ -728,7 +728,7 @@
       "Rp1.875.000"
     ],
     "answer": "Rp1.875.000",
-    "hint": "Cari luas lantai lebih dahulu, lalu kalikan dengan harga per m².",
+    "hint": "Hitung luas persegi panjang pertama (7 × 3) dan kedua (2 × 2), lalu jumlahkan.",
     "explanation": "Luas = 7×3 + 2×2 = 25 m². 25 × Rp75.000 = Rp1.875.000.",
     "difficulty": 3,
     "check": {
@@ -750,7 +750,7 @@
       "Rp3.900.000"
     ],
     "answer": "Rp3.825.000",
-    "hint": "Cari luas lantai lebih dahulu, lalu kalikan dengan harga per m².",
+    "hint": "Hitung luas persegi panjang pertama (9 × 5) dan kedua (3 × 2), lalu jumlahkan.",
     "explanation": "Luas = 9×5 + 3×2 = 51 m². 51 × Rp75.000 = Rp3.825.000.",
     "difficulty": 3,
     "check": {
@@ -772,7 +772,7 @@
       "Rp840.000"
     ],
     "answer": "Rp4.280.000",
-    "hint": "Kurangi luas taman dengan luas kolam, lalu kalikan dengan harga rumput.",
+    "hint": "Perhatikan angka 23 dan 19 pada soal: kurangi luas taman dengan luas kolam, lalu kalikan dengan harga rumput.",
     "explanation": "Luas rumput = 23×19 − 3×3 = 428 m². 428 × Rp10.000 = Rp4.280.000.",
     "difficulty": 3,
     "check": {
@@ -794,7 +794,7 @@
       "Rp2.065.000"
     ],
     "answer": "Rp1.575.000",
-    "hint": "Kurangi luas taman dengan luas kolam, lalu kalikan dengan harga rumput.",
+    "hint": "Perhatikan angka 28 dan 13 pada soal: kurangi luas taman dengan luas kolam, lalu kalikan dengan harga rumput.",
     "explanation": "Luas rumput = 28×13 − 7×7 = 315 m². 315 × Rp5.000 = Rp1.575.000.",
     "difficulty": 3,
     "check": {
@@ -816,7 +816,7 @@
       "Rp189.000"
     ],
     "answer": "Rp1.890.000",
-    "hint": "Kurangi luas taman dengan luas kolam, lalu kalikan dengan harga rumput.",
+    "hint": "Perhatikan angka 23 dan 11 pada soal: kurangi luas taman dengan luas kolam, lalu kalikan dengan harga rumput.",
     "explanation": "Luas rumput = 23×11 − 8×8 = 189 m². 189 × Rp10.000 = Rp1.890.000.",
     "difficulty": 3,
     "check": {

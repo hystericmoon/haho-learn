@@ -59,7 +59,9 @@ import com.example.ui.components.KomoMascot
 import com.example.ui.components.KomoPose
 import com.example.ui.components.PopUpBookOpeningOverlay
 import com.example.ui.components.notebookDotBackground
+import com.example.ui.screens.CoPlayScreen
 import com.example.ui.screens.CreateReflectScreen
+import com.example.ui.screens.FlashcardScreen
 import com.example.ui.screens.GradePickerScreen
 import com.example.ui.screens.HomeScreen
 import com.example.ui.screens.ParentDashboardScreen
@@ -68,6 +70,9 @@ import com.example.ui.screens.PhonicsScreen
 import com.example.ui.screens.PracticeScreen
 import com.example.ui.screens.ReadingScreen
 import com.example.ui.screens.ScenarioScreen
+import com.example.ui.screens.ScrapbookScreen
+import com.example.ui.screens.SpeakingPracticeScreen
+import com.example.ui.screens.TracingScreen
 import com.example.ui.theme.HahoLearnTheme
 import com.example.ui.theme.HahoTokens
 import com.example.ui.theme.InkPurple
@@ -313,6 +318,14 @@ internal fun HahoAppContent(
                     onStartAdventureStop = viewModel::startAdventureStop,
                     onSpeakAdventureStory = viewModel::speakAdventureStory,
                     onStartSpacedReview = viewModel::startSpacedRepetitionReview,
+                    onStartDailyMission = viewModel::startDailyMission,
+                    onStartMistakeReview = viewModel::startMistakePocketReview,
+                    onOpenFlashcards = viewModel::openFlashcards,
+                    onOpenTracing = viewModel::openTracing,
+                    onOpenSpeaking = viewModel::openSpeaking,
+                    onOpenScrapbook = viewModel::openScrapbook,
+                    onOpenCoPlay = viewModel::openCoPlay,
+                    onLaunchPinnedTopic = viewModel::launchPinnedTopic,
                     onOpenPhonicsStudio = viewModel::openPhonicsStudio,
                     onSwitchChild = viewModel::switchChildProfile,
                     onCreateChild = viewModel::createChildProfile,
@@ -338,7 +351,11 @@ internal fun HahoAppContent(
                     onSelectMatchRight = viewModel::selectMatchRight,
                     onSubmit = viewModel::submitAnswer,
                     onContinue = viewModel::continueToNextItem,
-                    onReplay = viewModel::replayCurrentTopic
+                    onReplay = viewModel::replayCurrentTopic,
+                    onDismissLearnFirst = viewModel::dismissLearnFirst,
+                    onOpenLearnFirst = viewModel::openLearnFirst,
+                    onToggleScratchpad = viewModel::toggleScratchpad,
+                    onSpeakStudyCard = viewModel::speakStudyCard
                 )
             }
 
@@ -400,6 +417,53 @@ internal fun HahoAppContent(
                 )
             }
 
+            AppScreen.FLASHCARDS -> {
+                FlashcardScreen(
+                    decks = homeState.flashcardDecks,
+                    onExit = viewModel::exitActivity,
+                    onSpeakCard = viewModel::speakFlashcard,
+                    onDeckMastered = viewModel::onFlashcardDeckMastered
+                )
+            }
+
+            AppScreen.TRACING -> {
+                TracingScreen(
+                    onExit = viewModel::exitActivity,
+                    onSpeakCharacter = viewModel::speakTracingCharacter,
+                    onTraceCompleted = viewModel::awardStudioStar
+                )
+            }
+
+            AppScreen.SPEAKING -> {
+                SpeakingPracticeScreen(
+                    kelas = homeState.selectedKelas.coerceIn(1, 6),
+                    arabicEnabled = homeState.arabicEnabled,
+                    bainaYadaikEnabled = homeState.bainaYadaikEnabled,
+                    onExit = viewModel::exitActivity,
+                    onSpeakModel = viewModel::speakSpeakingPhrase,
+                    onCompletedTrack = viewModel::awardStudioStar
+                )
+            }
+
+            AppScreen.SCRAPBOOK -> {
+                ScrapbookScreen(
+                    totalStars = homeState.totalStars,
+                    selectedSceneId = homeState.scrapbookSceneId,
+                    placements = homeState.scrapbookPlacements,
+                    onSelectScene = viewModel::selectScrapbookScene,
+                    onUpdatePlacements = viewModel::updateScrapbookPlacements,
+                    onExit = viewModel::exitActivity
+                )
+            }
+
+            AppScreen.COPLAY -> {
+                CoPlayScreen(
+                    childName = homeState.activeChildName,
+                    onSpeakText = viewModel::speakCoPlayText,
+                    onExit = viewModel::exitActivity
+                )
+            }
+
             AppScreen.PARENT_PIN_GATE -> {
                 ParentPinGateScreen(
                     state = parentState,
@@ -451,6 +515,18 @@ internal fun HahoAppContent(
                         )
                     },
                     onLaunchUpcomingTopic = viewModel::launchTopicFromParent,
+                    onTogglePinnedTopic = viewModel::togglePinnedTopic,
+                    onOpenCoPlay = viewModel::openCoPlay,
+                    onPrintWeeklyWorksheet = {
+                        viewModel.printCustomWeeklyWorksheet { questions ->
+                            com.example.report.WeeklyReportGenerator.printWeeklyWorksheet(
+                                context = context,
+                                childName = homeState.activeChildName,
+                                kelas = homeState.selectedKelas.coerceIn(1, 6),
+                                questions = questions
+                            )
+                        }
+                    },
                     onSelectTab = viewModel::selectParentTab,
                     onDownloadAndInstallUpdate = startInAppApkUpdate
                 )

@@ -6,7 +6,12 @@
     "type": "mcq",
     "prompt": "\"Last week, Siti went to Bandung.\" Arti ungkapan waktu 'last week' adalah ...",
     "audio_text": "Last week, Siti went to Bandung.",
-    "options": ["Minggu lalu", "Minggu depan", "Hari ini", "Besok pagi"],
+    "options": [
+      "Minggu lalu",
+      "Minggu depan",
+      "Hari ini",
+      "Besok pagi"
+    ],
     "answer": "Minggu lalu",
     "hint": "'Last' menunjukkan waktu yang sudah lewat.",
     "explanation": "Last week artinya minggu lalu, digunakan sebagai penanda waktu kalimat lampau.",
@@ -19,7 +24,12 @@
     "type": "mcq",
     "prompt": "\"Two days ..., Udin visited his uncle's farm.\" Kata penanda lampau yang berarti 'yang lalu' adalah ...",
     "audio_text": "Two days ago, Udin visited his uncle's farm.",
-    "options": ["ago", "next", "soon", "tomorrow"],
+    "options": [
+      "ago",
+      "next",
+      "soon",
+      "tomorrow"
+    ],
     "answer": "ago",
     "hint": "Kata ini diletakkan setelah jumlah waktu (two days ...).",
     "explanation": "Ago berarti yang lalu. Two days ago = dua hari yang lalu.",
@@ -32,7 +42,12 @@
     "type": "mcq",
     "prompt": "Dalam cerita liburan, frasa 'on the beach' berarti ...",
     "audio_text": "We played sandcastles on the beach.",
-    "options": ["Di pantai", "Di gunung", "Di kebun teh", "Di museum"],
+    "options": [
+      "Di pantai",
+      "Di gunung",
+      "Di kebun teh",
+      "Di museum"
+    ],
     "answer": "Di pantai",
     "hint": "Tempat dengan pasir dan ombak laut.",
     "explanation": "Beach berarti pantai, jadi 'on the beach' artinya di pantai.",
@@ -63,7 +78,12 @@
     "type": "mcq",
     "prompt": "Manakah ungkapan waktu yang cocok untuk kalimat Simple Past Tense (masa lampau)?",
     "audio_text": "Which time expression is for the past tense? Yesterday.",
-    "options": ["Yesterday", "Next month", "Tomorrow", "Next year"],
+    "options": [
+      "Yesterday",
+      "Next month",
+      "Tomorrow",
+      "Next year"
+    ],
     "answer": "Yesterday",
     "hint": "Pilih kata yang berarti hari sebelum hari ini.",
     "explanation": "Yesterday (kemarin) dipakai untuk kejadian lampau, sedangkan yang lain untuk masa depan.",
@@ -112,7 +132,12 @@
     "type": "order",
     "prompt": "Susun menjadi kalimat pembuka cerita liburan yang benar!",
     "audio_text": "Arrange the sentence: Last holiday we visited Bali.",
-    "options": ["we", "Last holiday", "Bali.", "visited"],
+    "options": [
+      "we",
+      "Last holiday",
+      "Bali.",
+      "visited"
+    ],
     "answer": "Last holiday,we,visited,Bali.",
     "hint": "Mulai dari keterangan waktu 'Last holiday', lalu subjek, kata kerja lampau, dan nama tempat.",
     "explanation": "Kalimat yang benar adalah \"Last holiday we visited Bali.\" (Liburan lalu kami mengunjungi Bali.).",
@@ -152,7 +177,13 @@
     "answer": "Menonton film di bioskop",
     "hint": "Fed the chickens = memberi makan ayam; picked fresh vegetables = memetik sayuran segar.",
     "explanation": "Dalam bacaan, Lina ke desa nenek, memberi makan ayam, dan memetik sayur, tidak menonton bioskop.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "sky",
+      "badge_text": "Greetings",
+      "subtitle": "Sapaan Santun"
+    }
   },
   {
     "id": "eng-C-09-q11",
@@ -179,7 +210,12 @@
     "type": "mcq",
     "prompt": "\"We stayed at a cozy homestay near the waterfall for two nights.\" Berapa lama mereka menginap?",
     "audio_text": "We stayed at a cozy homestay near the waterfall for two nights.",
-    "options": ["Dua malam", "Dua minggu", "Satu malam", "Tiga hari"],
+    "options": [
+      "Dua malam",
+      "Dua minggu",
+      "Satu malam",
+      "Tiga hari"
+    ],
     "answer": "Dua malam",
     "hint": "Perhatikan frasa 'for two nights' di akhir kalimat.",
     "explanation": "For two nights berarti selama dua malam.",
@@ -246,7 +282,12 @@
     "type": "order",
     "prompt": "Susun menjadi kalimat penutup cerita liburan yang benar!",
     "audio_text": "Arrange the sentence: We arrived home at 07.30 in the evening.",
-    "options": ["at 07.30", "We", "in the evening.", "arrived home"],
+    "options": [
+      "at 07.30",
+      "We",
+      "in the evening.",
+      "arrived home"
+    ],
     "answer": "We,arrived home,at 07.30,in the evening.",
     "hint": "Mulai dengan 'We' + kata kerja + jam + keterangan malam.",
     "explanation": "Kalimat yang benar adalah \"We arrived home at 07.30 in the evening.\" (Kami tiba di rumah pukul 07.30 malam.).",
@@ -268,7 +309,13 @@
     "answer": "Memetik apel → makan bakso → membeli keripik apel",
     "hint": "Ikuti kata penunjuk urutan: First, Next, dan Finally.",
     "explanation": "Urutannya adalah memetik apel (first), makan bakso (next), lalu membeli keripik apel (finally).",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "red",
+      "badge_text": "Colors",
+      "subtitle": "Warna dalam Bahasa Inggris"
+    }
   },
   {
     "id": "eng-C-09-q18",
@@ -313,7 +360,12 @@
     "type": "order",
     "prompt": "Susun potongan kalimat menjadi cerita liburan dengan keterangan waktu di akhir kalimat!",
     "audio_text": "Arrange the sentence: My family went to Surabaya two weeks ago.",
-    "options": ["went to", "two weeks ago.", "My family", "Surabaya"],
+    "options": [
+      "went to",
+      "two weeks ago.",
+      "My family",
+      "Surabaya"
+    ],
     "answer": "My family,went to,Surabaya,two weeks ago.",
     "hint": "Subjek (My family) + went to + nama kota + keterangan waktu lampau.",
     "explanation": "Kalimat yang benar adalah \"My family went to Surabaya two weeks ago.\" (Keluargaku pergi ke Surabaya dua minggu yang lalu.).",

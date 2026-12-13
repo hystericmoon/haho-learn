@@ -15,7 +15,11 @@
     "answer": "Cuaca",
     "hint": "Kita sering melihat prakiraan keadaan ini setiap hari di televisi.",
     "explanation": "Cuaca adalah keadaan udara di wilayah tertentu pada waktu singkat, seperti cerah, berawan, mendung, atau hujan.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "siklus_air"
+    }
   },
   {
     "id": "ipas-B-09-q2",
@@ -33,7 +37,11 @@
     "answer": "Musim hujan dan musim kemarau",
     "hint": "Satu musim banyak turun hujan, sedangkan musim lainnya terasa panas dan kering.",
     "explanation": "Letak Indonesia di garis khatulistiwa membuat wilayahnya memiliki dua musim, yakni musim hujan dan musim kemarau.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "cuaca_siang_malam"
+    }
   },
   {
     "id": "ipas-B-09-q3",
@@ -69,7 +77,11 @@
     "answer": "Gotong royong",
     "hint": "Tradisi ini meringankan pekerjaan berat karena dikerjakan bersama.",
     "explanation": "Gotong royong adalah tradisi kerja sama sukarela masyarakat Indonesia untuk menyelesaikan kepentingan bersama.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "sifat_cahaya"
+    }
   },
   {
     "id": "ipas-B-09-q5",
@@ -123,7 +135,11 @@
     "answer": "Hujan deras=Payung atau jas hujan|Cerah terik=Topi dan botol air minum|Berangin dingin=Jaket atau sweter hangat|Cerah berawan=Sepatu nyaman untuk berjalan",
     "hint": "Sesuaikan perlengkapan dengan kondisi hujan, terik, dingin, atau sejuk.",
     "explanation": "Menyesuaikan pakaian dan perlengkapan dengan kondisi cuaca menjaga kesehatan dan kenyamanan saat beraktivitas.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "cuaca_siang_malam"
+    }
   },
   {
     "id": "ipas-B-09-q8",
@@ -177,7 +193,11 @@
     "answer": "Menguapkan air laut hingga tertinggal kristal garam",
     "hint": "Ketika air laut menguap, kandungan garamnya mengkristal di dasar tambak.",
     "explanation": "Produksi garam tradisional mengandalkan panas matahari saat musim kemarau untuk menguapkan air laut di tambak.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "tata_surya"
+    }
   },
   {
     "id": "ipas-B-09-q11",
@@ -195,7 +215,11 @@
     "answer": "Hujan",
     "hint": "Awan gelap mengandung banyak titik air yang siap jatuh ke bumi.",
     "explanation": "Awan mendung yang tebal dan gelap menandakan uap air sudah sangat padat dan akan segera turun sebagai hujan.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "siklus_air"
+    }
   },
   {
     "id": "ipas-B-09-q12",
@@ -213,7 +237,11 @@
     "answer": "Mencegah tanah longsor dan menahan aliran air hujan",
     "hint": "Lahan miring akan mudah terkikis air hujan jika tidak dibuat bertingkat.",
     "explanation": "Terasering atau sengkedan memperlambat aliran air di lereng miring sehingga mencegah erosi, longsor, dan menjaga air irigasi.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "rangkaian_listrik"
+    }
   },
   {
     "id": "ipas-B-09-q13",
@@ -285,7 +313,11 @@
     "answer": "Air laut dan sungai menguap karena panas matahari,Uap air naik ke langit lalu mendingin membentuk awan,Awan berkumpul menjadi makin tebal dan berat,Butiran air dalam awan jatuh ke bumi sebagai hujan",
     "hint": "Mulailah dari penguapan air oleh matahari hingga titik air turun ke bumi.",
     "explanation": "Panas matahari menguapkan air, uap mendingin menjadi awan, awan makin berat, lalu turun hujan ke permukaan bumi.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "siklus_air"
+    }
   },
   {
     "id": "ipas-B-09-q17",
@@ -303,7 +335,11 @@
     "answer": "Tanah sawah mengering dan tanaman padi terancam gagal panen",
     "hint": "Sawah tadah hujan mengandalkan pasokan air hujan untuk mengairi tanaman.",
     "explanation": "Kekeringan panjang membuat pasokan air berkurang drastis sehingga tanaman padi layu dan hasil panen menurun.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "siklus_air"
+    }
   },
   {
     "id": "ipas-B-09-q18",

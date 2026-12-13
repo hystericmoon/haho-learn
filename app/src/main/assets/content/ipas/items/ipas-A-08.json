@@ -6,11 +6,20 @@
     "type": "mcq",
     "prompt": "Tiga wujud benda yang kita pelajari di sekitar kita adalah padat, cair, dan ...",
     "audio_text": "Tiga wujud benda yang kita pelajari di sekitar kita adalah padat, cair, dan apa? Pilih: Gas, Asap kayu, Cahaya lampu, atau Bayangan.",
-    "options": ["Gas", "Asap kayu", "Cahaya lampu", "Bayangan"],
+    "options": [
+      "Gas",
+      "Asap kayu",
+      "Cahaya lampu",
+      "Bayangan"
+    ],
     "answer": "Gas",
     "hint": "Contohnya udara di dalam balon tiup.",
     "explanation": "Benda di sekitar kita dikelompokkan menjadi tiga wujud: padat, cair, dan gas.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
   },
   {
     "id": "ipas-A-08-q2",
@@ -28,7 +37,11 @@
     "answer": "Buku tulis dan pensil kayu",
     "hint": "Benda padat memiliki bentuk yang tetap dan tidak mengalir.",
     "explanation": "Buku tulis dan pensil kayu adalah benda padat karena bentuknya tetap saat dipindahkan.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
   },
   {
     "id": "ipas-A-08-q3",
@@ -46,7 +59,11 @@
     "answer": "Air putih minyak goreng dan madu",
     "hint": "Benda-benda ini dapat dituangkan dan mengalir.",
     "explanation": "Air putih, minyak goreng, dan madu adalah benda cair yang mengalir dan mengikuti bentuk wadahnya.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
   },
   {
     "id": "ipas-A-08-q4",
@@ -109,11 +126,20 @@
     "type": "mcq",
     "prompt": "Es batu yang dibiarkan di dalam gelas di bawah sinar matahari lama-kelamaan akan berubah menjadi air. Peristiwa itu disebut ...",
     "audio_text": "Es batu yang dibiarkan di dalam gelas di bawah sinar matahari lama-kelamaan akan berubah menjadi air. Peristiwa itu disebut apa? Pilih: Mencair, Membeku, Menyublim, atau Mengkristal.",
-    "options": ["Mencair", "Membeku", "Menyublim", "Mengkristal"],
+    "options": [
+      "Mencair",
+      "Membeku",
+      "Menyublim",
+      "Mengkristal"
+    ],
     "answer": "Mencair",
     "hint": "Perubahan dari benda padat menjadi benda cair karena panas.",
     "explanation": "Mencair adalah perubahan wujud benda padat menjadi cair akibat terkena panas.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "tata_surya"
+    }
   },
   {
     "id": "ipas-A-08-q8",
@@ -122,7 +148,12 @@
     "type": "mcq",
     "prompt": "Air matang yang dimasukkan ke bagian pembeku lemari es beberapa jam akan berubah menjadi es batu. Peristiwa ini disebut ...",
     "audio_text": "Air matang yang dimasukkan ke bagian pembeku lemari es beberapa jam akan berubah menjadi es batu. Peristiwa ini disebut apa? Pilih: Membeku, Mencair, Menguap, atau Mengalir.",
-    "options": ["Membeku", "Mencair", "Menguap", "Mengalir"],
+    "options": [
+      "Membeku",
+      "Mencair",
+      "Menguap",
+      "Mengalir"
+    ],
     "answer": "Membeku",
     "hint": "Perubahan dari benda cair menjadi benda padat karena didinginkan.",
     "explanation": "Membeku adalah perubahan wujud benda cair menjadi benda padat akibat suhu dingin.",
@@ -153,11 +184,20 @@
     "type": "mcq",
     "prompt": "Baju basah yang dijemur di halaman saat cuaca terik menjadi kering karena air di baju berubah menjadi uap air. Proses ini disebut ...",
     "audio_text": "Baju basah yang dijemur di halaman saat cuaca terik menjadi kering karena air di baju berubah menjadi uap air. Proses ini disebut apa? Pilih: Menguap, Membeku, Mencair, atau Mengendap.",
-    "options": ["Menguap", "Membeku", "Mencair", "Mengendap"],
+    "options": [
+      "Menguap",
+      "Membeku",
+      "Mencair",
+      "Mengendap"
+    ],
     "answer": "Menguap",
     "hint": "Air cair menerima panas matahari lalu berubah menjadi gas di udara.",
     "explanation": "Menguap adalah perubahan wujud benda cair menjadi gas atau uap air karena panas.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "cuaca_siang_malam"
+    }
   },
   {
     "id": "ipas-A-08-q11",
@@ -175,7 +215,11 @@
     "answer": "Uap air di udara mengembun saat menyentuh dinding gelas dingin",
     "hint": "Peristiwa perubahan gas di udara menjadi titik air disebut mengembun.",
     "explanation": "Uap air di udara sekitar gelas mendingin saat menyentuh permukaan gelas dan mengembun menjadi titik air.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "rangkaian_listrik"
+    }
   },
   {
     "id": "ipas-A-08-q12",
@@ -193,7 +237,11 @@
     "answer": "Menerima panas sehingga mengalami proses mencair",
     "hint": "Panas dapat mengubah wujud beberapa benda padat seperti mentega dan cokelat.",
     "explanation": "Panas dari tangan atau kompor mengubah cokelat padat menjadi cair melalui peristiwa mencair.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-A-08-q13",
@@ -210,7 +258,11 @@
     "answer": "Kursi kayu=Benda padat|Kecap manis=Benda cair|Udara dalam ban=Benda gas",
     "hint": "Bedakan benda keras tetap, benda yang mengalir, dan benda pengisi ruang tak terlihat.",
     "explanation": "Kursi berwujud padat, kecap berwujud cair, dan udara dalam ban berwujud gas.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
   },
   {
     "id": "ipas-A-08-q14",
@@ -227,7 +279,11 @@
     "answer": "Mencair=Mentega di wajan panas menjadi cair|Membeku=Air sirup menjadi es lilin keras|Menguap=Air di panci mendidih menjadi uap",
     "hint": "Cocokkan perubahan padat ke cair, cair ke padat, dan cair ke gas.",
     "explanation": "Mentega meleleh adalah mencair, es lilin mengeras adalah membeku, dan air mendidih menghasilkan uap adalah menguap.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
   },
   {
     "id": "ipas-A-08-q15",
@@ -261,7 +317,11 @@
     "answer": "Es batu padat ditaruh di panci,Es mencair menjadi air dingin,Air menjadi panas lalu menguap",
     "hint": "Mulai dari wujud padat, berubah menjadi cair, lalu berubah menjadi uap gas.",
     "explanation": "Pemanasan mengubah wujud es dari padat menjadi cair lalu menguap menjadi gas.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
   },
   {
     "id": "ipas-A-08-q17",
@@ -297,7 +357,11 @@
     "answer": "Uap air di udara mengembun karena suhu malam yang dingin",
     "hint": "Ini adalah proses mengembun yang sama seperti pada gelas air es.",
     "explanation": "Udara malam yang dingin membuat uap air mengembun menjadi titik-titik embun di permukaan daun.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-A-08-q19",
@@ -331,6 +395,10 @@
     "answer": "Genangan air terkena panas matahari,Air menguap menjadi gas di udara,Uap air mengembun di daun saat subuh",
     "hint": "Panas matahari membuat air menguap lebih dulu sebelum mengembun saat udara dingin.",
     "explanation": "Genangan air menguap saat terkena panas matahari lalu uap air di udara mengembun ketika suhu dingin di waktu subuh.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "siklus_air"
+    }
   }
 ]

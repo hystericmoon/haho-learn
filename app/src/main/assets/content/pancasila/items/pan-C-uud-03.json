@@ -24,7 +24,12 @@
     "type": "mcq",
     "prompt": "Jumlah alinea atau paragraf yang terdapat di dalam Pembukaan UUD 1945 adalah ...",
     "audio_text": "Ada berapa jumlah alinea di dalam Pembukaan UUD seribu sembilan ratus empat puluh lima?",
-    "options": ["Empat alinea", "Dua alinea", "Lima alinea", "Tiga alinea"],
+    "options": [
+      "Empat alinea",
+      "Dua alinea",
+      "Lima alinea",
+      "Tiga alinea"
+    ],
     "answer": "Empat alinea",
     "hint": "Alinea terakhir memuat tujuan negara dan dasar negara Pancasila.",
     "explanation": "Pembukaan UUD 1945 terdiri atas empat alinea yang mengandung pokok pikiran berdirinya negara Indonesia.",
@@ -46,7 +51,13 @@
     "answer": "Perikemanusiaan dan perikeadilan",
     "hint": "Ingat kalimat terkenal: tidak sesuai dengan peri... dan peri...",
     "explanation": "Alinea pertama Pembukaan UUD 1945 menyatakan penjajahan tidak sesuai dengan perikemanusiaan dan perikeadilan.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-C-uud-03-q4",
@@ -55,7 +66,12 @@
     "type": "mcq",
     "prompt": "Segala sesuatu yang mutlak kita terima atau peroleh sebagai warga negara disebut ...",
     "audio_text": "Disebut apakah segala sesuatu yang layak kita terima sebagai warga negara?",
-    "options": ["Hak warga negara", "Kewajiban warga negara", "Sanksi hukum", "Tugas piket"],
+    "options": [
+      "Hak warga negara",
+      "Kewajiban warga negara",
+      "Sanksi hukum",
+      "Tugas piket"
+    ],
     "answer": "Hak warga negara",
     "hint": "Pasangannya adalah kewajiban yang harus kita laksanakan.",
     "explanation": "Hak adalah sesuatu yang semestinya diterima setiap warga negara, seperti hak mendapat pendidikan dan perlindungan.",
@@ -68,7 +84,12 @@
     "type": "mcq",
     "prompt": "Segala sesuatu yang harus kita lakukan dengan penuh tanggung jawab sebagai warga negara disebut ...",
     "audio_text": "Disebut apakah segala sesuatu yang harus kita lakukan dengan penuh tanggung jawab sebagai warga negara?",
-    "options": ["Kewajiban warga negara", "Hak warga negara", "Hadiah lomba", "Kebebasan pribadi"],
+    "options": [
+      "Kewajiban warga negara",
+      "Hak warga negara",
+      "Hadiah lomba",
+      "Kebebasan pribadi"
+    ],
     "answer": "Kewajiban warga negara",
     "hint": "Contohnya adalah menaati hukum dan menjaga kebersihan lingkungan.",
     "explanation": "Kewajiban adalah tugas atau tanggung jawab yang wajib dijalankan warga negara.",
@@ -90,7 +111,13 @@
     "answer": "Mendapatkan pendidikan dan pengajaran yang layak",
     "hint": "Pasal 31 UUD 1945 menjamin setiap warga negara berhak mendapat pendidikan.",
     "explanation": "Setiap anak Indonesia berhak memperoleh pendidikan serta perlindungan untuk tumbuh dan berkembang.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-C-uud-03-q7",
@@ -107,7 +134,13 @@
     "answer": "Hak belajar di kelas yang nyaman=Menjaga kebersihan dan ketertiban kelas|Hak mendapat pelayanan kesehatan=Menjaga kesehatan diri dan lingkungan|Hak menyampaikan pendapat=Mendengarkan pendapat orang lain dengan santun",
     "hint": "Setiap hak selalu berdampingan dengan tanggung jawab kewajibannya.",
     "explanation": "Hak dan kewajiban harus dijalankan seimbang agar kehidupan bersama berjalan adil dan nyaman.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-C-uud-03-q8",
@@ -197,7 +230,13 @@
     "answer": "Menghormati tetangga atau teman yang sedang beribadah sesuai keyakinannya",
     "hint": "Kebebasan beragama berjalan seiring dengan kewajiban saling menghormati.",
     "explanation": "Menghormati umat beragama lain menjaga kerukunan dan menjamin hak beribadah setiap warga negara.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-C-uud-03-q13",
@@ -215,7 +254,13 @@
     "answer": "Menjalankan kewajiban dengan tanggung jawab terlebih dahulu sebelum menuntut hak",
     "hint": "Hak dan kewajiban berjalan seimbang seperti dua sisi mata uang.",
     "explanation": "Mendahulukan kewajiban sebelum menuntut hak menciptakan ketertiban dan keadilan bagi semua orang.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-C-uud-03-q14",
@@ -339,6 +384,12 @@
     "answer": "Mendaftar dan meminjam buku sesuai aturan petugas,Membaca buku dengan tenang tanpa merusak halaman,Mengembalikan buku tepat waktu dalam keadaan rapi",
     "hint": "Mulai dari proses meminjam, saat membaca, hingga mengembalikan buku.",
     "explanation": "Menggunakan hak fasilitas umum selalu diiringi kewajiban menaati aturan dan merawat buku bersama.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   }
 ]

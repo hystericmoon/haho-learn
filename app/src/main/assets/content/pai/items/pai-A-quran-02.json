@@ -6,7 +6,12 @@
     "type": "mcq",
     "prompt": "Surah pembuka yang berada pada urutan pertama dalam Al-Qur'an adalah ...",
     "audio_text": "Surah pembuka yang berada pada urutan pertama dalam Al-Qur'an adalah apa? Pilih: Al-Fatihah, Al-Ikhlas, Al-Falaq, atau An-Nas.",
-    "options": ["Al-Fatihah", "Al-Ikhlas", "Al-Falaq", "An-Nas"],
+    "options": [
+      "Al-Fatihah",
+      "Al-Ikhlas",
+      "Al-Falaq",
+      "An-Nas"
+    ],
     "answer": "Al-Fatihah",
     "hint": "Kata Al-Fatihah artinya pembukaan.",
     "explanation": "Surah Al-Fatihah adalah surah pertama dan pembuka dalam Al-Qur'an.",
@@ -19,7 +24,12 @@
     "type": "mcq",
     "prompt": "Jumlah ayat dalam Surah Al-Fatihah ada ...",
     "audio_text": "Jumlah ayat dalam Surah Al-Fatihah ada berapa? Pilih: Tujuh ayat, Empat ayat, Lima ayat, atau Tiga ayat.",
-    "options": ["Tujuh ayat", "Empat ayat", "Lima ayat", "Tiga ayat"],
+    "options": [
+      "Tujuh ayat",
+      "Empat ayat",
+      "Lima ayat",
+      "Tiga ayat"
+    ],
     "answer": "Tujuh ayat",
     "hint": "Surah ini wajib dibaca pada setiap rakaat salat.",
     "explanation": "Surah Al-Fatihah terdiri atas tujuh ayat.",
@@ -32,7 +42,12 @@
     "type": "mcq",
     "prompt": "Arti nama Surah Al-Fatihah adalah ...",
     "audio_text": "Arti nama Surah Al-Fatihah adalah apa? Pilih: Pembukaan, Waktu subuh, Pertolongan, atau Manusia.",
-    "options": ["Pembukaan", "Waktu subuh", "Pertolongan", "Manusia"],
+    "options": [
+      "Pembukaan",
+      "Waktu subuh",
+      "Pertolongan",
+      "Manusia"
+    ],
     "answer": "Pembukaan",
     "hint": "Surah ini membuka mushaf Al-Qur'an.",
     "explanation": "Al-Fatihah artinya pembukaan.",
@@ -45,7 +60,12 @@
     "type": "mcq",
     "prompt": "Surah Al-Fatihah wajib kita baca pada setiap rakaat saat ...",
     "audio_text": "Surah Al-Fatihah wajib kita baca pada setiap rakaat saat apa? Pilih: Salat, Bermain, Tidur, atau Berlari.",
-    "options": ["Salat", "Bermain", "Tidur", "Berlari"],
+    "options": [
+      "Salat",
+      "Bermain",
+      "Tidur",
+      "Berlari"
+    ],
     "answer": "Salat",
     "hint": "Salat tidak sah tanpa membaca Al-Fatihah.",
     "explanation": "Membaca Surah Al-Fatihah adalah salah satu rukun dalam setiap rakaat salat.",
@@ -58,7 +78,12 @@
     "type": "mcq",
     "prompt": "Jumlah ayat dalam Surah Al-Ikhlas ada ...",
     "audio_text": "Jumlah ayat dalam Surah Al-Ikhlas ada berapa? Pilih: Empat ayat, Tujuh ayat, Enam ayat, atau Delapan ayat.",
-    "options": ["Empat ayat", "Tujuh ayat", "Enam ayat", "Delapan ayat"],
+    "options": [
+      "Empat ayat",
+      "Tujuh ayat",
+      "Enam ayat",
+      "Delapan ayat"
+    ],
     "answer": "Empat ayat",
     "hint": "Dimulai dari Qul huwallahu ahad.",
     "explanation": "Surah Al-Ikhlas terdiri atas empat ayat yang singkat dan mulia.",
@@ -71,7 +96,12 @@
     "type": "mcq",
     "prompt": "Ayat pertama Surah Al-Ikhlas berbunyi Qul huwallahu ahad. Artinya adalah Katakanlah, Dialah Allah ...",
     "audio_text": "Ayat pertama Surah Al-Ikhlas artinya Katakanlah, Dialah Allah Yang apa? Pilih: Maha Esa, Maha Besar, Maha Mendengar, atau Maha Melihat.",
-    "options": ["Maha Esa", "Maha Besar", "Maha Mendengar", "Maha Melihat"],
+    "options": [
+      "Maha Esa",
+      "Maha Besar",
+      "Maha Mendengar",
+      "Maha Melihat"
+    ],
     "answer": "Maha Esa",
     "hint": "Ahad artinya satu atau Maha Esa.",
     "explanation": "Surah Al-Ikhlas menegaskan bahwa Allah itu Maha Esa dan tidak ada sekutu bagi-Nya.",
@@ -129,7 +159,13 @@
     "answer": "Allah Tuhan seluruh alam",
     "hint": "Rabbil 'alamin berarti Tuhan semesta alam.",
     "explanation": "Segala puji hanya milik Allah, Tuhan yang menciptakan dan memelihara seluruh alam.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "mint",
+      "badge_text": "Kalimat Thayyibah",
+      "subtitle": "Ucapan baik setiap hari"
+    }
   },
   {
     "id": "pai-A-quran-02-q10",

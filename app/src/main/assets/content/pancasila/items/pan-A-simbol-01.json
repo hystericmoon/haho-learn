@@ -5,12 +5,25 @@
     "cp_ref": "046/H/KR/2025:pan-A-pancasila",
     "type": "mcq",
     "prompt": "Apakah lambang dari Sila Pertama Pancasila (Ketuhanan Yang Maha Esa)?",
-    "audio_text": "Apakah lambang dari Sila Pertama Pancasila, Ketuhanan Yang Maha Esa?",
-    "options": ["Bintang emas", "Pohon beringin", "Rantai emas", "Padi dan kapas"],
+    "audio_text": "Apakah lambang dari Sila Pertama Pancasila, Ketuhanan Yang Maha Esa? Pilih: Bintang emas, Pohon beringin, Rantai emas, atau Padi dan kapas.",
+    "options": [
+      "Bintang emas",
+      "Pohon beringin",
+      "Rantai emas",
+      "Padi dan kapas"
+    ],
     "answer": "Bintang emas",
     "hint": "Lambangnya bersinar terang di tengah perisai Garuda.",
     "explanation": "Sila pertama dilambangkan oleh Bintang emas di tengah perisai Garuda Pancasila.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "1. Bintang • 2. Rantai",
+        "3. Pohon Beringin • 4. Kepala Banteng",
+        "5. Padi dan Kapas"
+      ]
+    }
   },
   {
     "id": "pan-A-simbol-01-q2",
@@ -18,12 +31,25 @@
     "cp_ref": "046/H/KR/2025:pan-A-pancasila",
     "type": "mcq",
     "prompt": "Pohon beringin yang rindang dan berakar kuat adalah lambang sila ke-...",
-    "audio_text": "Pohon beringin yang rindang adalah lambang sila ke berapa?",
-    "options": ["Sila ke-3", "Sila ke-2", "Sila ke-4", "Sila ke-5"],
+    "audio_text": "Pohon beringin yang rindang adalah lambang sila ke berapa? Pilih: Sila ke-3, Sila ke-2, Sila ke-4, atau Sila ke-5.",
+    "options": [
+      "Sila ke-3",
+      "Sila ke-2",
+      "Sila ke-4",
+      "Sila ke-5"
+    ],
     "answer": "Sila ke-3",
     "hint": "Pohon beringin tempat semua orang berteduh bersama melambangkan persatuan.",
     "explanation": "Pohon beringin melambangkan Sila ke-3, Persatuan Indonesia.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "1. Bintang • 2. Rantai",
+        "3. Pohon Beringin • 4. Kepala Banteng",
+        "5. Padi dan Kapas"
+      ]
+    }
   },
   {
     "id": "pan-A-simbol-01-q3",
@@ -31,12 +57,24 @@
     "cp_ref": "046/H/KR/2025:pan-A-pancasila",
     "type": "match",
     "prompt": "Pasangkan lambang perisai Garuda dengan urutan silanya!",
-    "audio_text": "Pasangkan Rantai, Kepala Banteng, dan Padi Kapas dengan nomor silanya.",
-    "options": ["Rantai emas=Sila ke-2", "Kepala banteng=Sila ke-4", "Padi dan kapas=Sila ke-5"],
+    "audio_text": "Pasangkan Rantai emas, Kepala banteng, dan Padi dan kapas dengan nomor silanya.",
+    "options": [
+      "Rantai emas=Sila ke-2",
+      "Kepala banteng=Sila ke-4",
+      "Padi dan kapas=Sila ke-5"
+    ],
     "answer": "Rantai emas=Sila ke-2|Kepala banteng=Sila ke-4|Padi dan kapas=Sila ke-5",
     "hint": "Padi dan kapas adalah lambang kemakmuran pada sila terakhir (ke-5).",
     "explanation": "Rantai emas = Sila ke-2, Kepala banteng = Sila ke-4, serta padi dan kapas = Sila ke-5.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "1. Bintang • 2. Rantai",
+        "3. Pohon Beringin • 4. Kepala Banteng",
+        "5. Padi dan Kapas"
+      ]
+    }
   },
   {
     "id": "pan-A-simbol-01-q4",
@@ -44,11 +82,364 @@
     "cp_ref": "046/H/KR/2025:pan-A-pancasila",
     "type": "mcq",
     "prompt": "Warna bendera kebangsaan Indonesia adalah ...",
-    "audio_text": "Apa warna bendera kebangsaan Indonesia?",
-    "options": ["Merah dan putih", "Merah dan kuning", "Biru dan putih", "Hijau dan putih"],
+    "audio_text": "Apa warna bendera kebangsaan Indonesia? Pilih: Merah dan putih, Merah dan kuning, Biru dan putih, atau Hijau dan putih.",
+    "options": [
+      "Merah dan putih",
+      "Merah dan kuning",
+      "Biru dan putih",
+      "Hijau dan putih"
+    ],
     "answer": "Merah dan putih",
     "hint": "Merah artinya berani, putih artinya suci.",
     "explanation": "Bendera Indonesia bernama Sang Saka Merah Putih.",
     "difficulty": 1
+  },
+  {
+    "id": "pan-A-simbol-01-q5",
+    "skill_id": "pan-A-simbol-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "mcq",
+    "prompt": "Lambang Sila Kedua Pancasila (Kemanusiaan yang Adil dan Beradab) adalah ...",
+    "audio_text": "Lambang Sila Kedua Pancasila adalah apa? Pilih: Rantai emas, Bintang emas, Kepala banteng, atau Pohon beringin.",
+    "options": [
+      "Rantai emas",
+      "Bintang emas",
+      "Kepala banteng",
+      "Pohon beringin"
+    ],
+    "answer": "Rantai emas",
+    "hint": "Mata rantainya saling menyambung erat melambangkan persaudaraan.",
+    "explanation": "Sila kedua dilambangkan oleh rantai emas yang tersusun atas mata rantai persegi dan lingkaran.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "1. Bintang • 2. Rantai",
+        "3. Pohon Beringin • 4. Kepala Banteng",
+        "5. Padi dan Kapas"
+      ]
+    }
+  },
+  {
+    "id": "pan-A-simbol-01-q6",
+    "skill_id": "pan-A-simbol-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "mcq",
+    "prompt": "Lambang Sila Keempat Pancasila adalah ...",
+    "audio_text": "Lambang Sila Keempat Pancasila adalah apa? Pilih: Kepala banteng, Padi dan kapas, Bintang emas, atau Rantai emas.",
+    "options": [
+      "Kepala banteng",
+      "Padi dan kapas",
+      "Bintang emas",
+      "Rantai emas"
+    ],
+    "answer": "Kepala banteng",
+    "hint": "Hewan ini suka berkumpul bersama seperti warga yang bermusyawarah.",
+    "explanation": "Kepala banteng melambangkan Sila Keempat Pancasila yang mengajarkan musyawarah.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "1. Bintang • 2. Rantai",
+        "3. Pohon Beringin • 4. Kepala Banteng",
+        "5. Padi dan Kapas"
+      ]
+    }
+  },
+  {
+    "id": "pan-A-simbol-01-q7",
+    "skill_id": "pan-A-simbol-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "mcq",
+    "prompt": "Lambang Sila Kelima Pancasila (Keadilan Sosial bagi Seluruh Rakyat Indonesia) adalah ...",
+    "audio_text": "Lambang Sila Kelima Pancasila adalah apa? Pilih: Padi dan kapas, Pohon beringin, Kepala banteng, atau Bintang emas.",
+    "options": [
+      "Padi dan kapas",
+      "Pohon beringin",
+      "Kepala banteng",
+      "Bintang emas"
+    ],
+    "answer": "Padi dan kapas",
+    "hint": "Tumbuhan yang menjadi bahan makanan dan pakaian rakyat.",
+    "explanation": "Padi dan kapas melambangkan kebutuhan pokok rakyat serta keadilan sosial pada sila kelima.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "1. Bintang • 2. Rantai",
+        "3. Pohon Beringin • 4. Kepala Banteng",
+        "5. Padi dan Kapas"
+      ]
+    }
+  },
+  {
+    "id": "pan-A-simbol-01-q8",
+    "skill_id": "pan-A-simbol-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "mcq",
+    "prompt": "Lima simbol sila Pancasila terdapat pada bagian dada Garuda Pancasila yang berbentuk ...",
+    "audio_text": "Lima simbol sila Pancasila terdapat pada bagian dada Garuda Pancasila yang berbentuk apa? Pilih: Perisai, Lingkaran kecil, Topi baja, atau Pita panjang.",
+    "options": [
+      "Perisai",
+      "Lingkaran kecil",
+      "Topi baja",
+      "Pita panjang"
+    ],
+    "answer": "Perisai",
+    "hint": "Bentuknya menyerupai tameng pelindung prajurit.",
+    "explanation": "Di dada burung Garuda terdapat perisai yang memuat lima gambar simbol Pancasila.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-simbol-01-q9",
+    "skill_id": "pan-A-simbol-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "mcq",
+    "prompt": "Bunyi Sila Pertama Pancasila adalah ...",
+    "audio_text": "Bunyi Sila Pertama Pancasila adalah apa? Pilih: Ketuhanan Yang Maha Esa, Persatuan Indonesia, Kemanusiaan yang Adil dan Beradab, atau Keadilan Sosial bagi Seluruh Rakyat Indonesia.",
+    "options": [
+      "Ketuhanan Yang Maha Esa",
+      "Persatuan Indonesia",
+      "Kemanusiaan yang Adil dan Beradab",
+      "Keadilan Sosial bagi Seluruh Rakyat Indonesia"
+    ],
+    "answer": "Ketuhanan Yang Maha Esa",
+    "hint": "Sila pertama mengingatkan kita untuk beriman dan berdoa kepada Tuhan.",
+    "explanation": "Sila pertama berbunyi Ketuhanan Yang Maha Esa dengan lambang bintang emas.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-A-simbol-01-q10",
+    "skill_id": "pan-A-simbol-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "mcq",
+    "prompt": "Bunyi Sila Kedua Pancasila yang berlambang rantai emas adalah ...",
+    "audio_text": "Bunyi Sila Kedua Pancasila yang berlambang rantai emas adalah apa? Pilih: Kemanusiaan yang Adil dan Beradab, Ketuhanan Yang Maha Esa, Persatuan Indonesia, atau Keadilan Sosial bagi Seluruh Rakyat Indonesia.",
+    "options": [
+      "Kemanusiaan yang Adil dan Beradab",
+      "Ketuhanan Yang Maha Esa",
+      "Persatuan Indonesia",
+      "Keadilan Sosial bagi Seluruh Rakyat Indonesia"
+    ],
+    "answer": "Kemanusiaan yang Adil dan Beradab",
+    "hint": "Ingat kata kemanusiaan yang mengajarkan saling menyayangi.",
+    "explanation": "Sila kedua berbunyi Kemanusiaan yang Adil dan Beradab dengan simbol rantai emas.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "1. Bintang • 2. Rantai",
+        "3. Pohon Beringin • 4. Kepala Banteng",
+        "5. Padi dan Kapas"
+      ]
+    }
+  },
+  {
+    "id": "pan-A-simbol-01-q11",
+    "skill_id": "pan-A-simbol-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "mcq",
+    "prompt": "Bunyi Sila Keempat Pancasila diawali dengan kata ...",
+    "audio_text": "Bunyi Sila Keempat Pancasila diawali dengan kata apa? Pilih: Kerakyatan, Ketuhanan, Persatuan, atau Keadilan.",
+    "options": [
+      "Kerakyatan",
+      "Ketuhanan",
+      "Persatuan",
+      "Keadilan"
+    ],
+    "answer": "Kerakyatan",
+    "hint": "Lengkapnya: Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan.",
+    "explanation": "Sila keempat berbunyi Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-simbol-01-q12",
+    "skill_id": "pan-A-simbol-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "mcq",
+    "prompt": "Pada pita putih yang dicengkeram kedua kaki Garuda Pancasila terdapat tulisan ...",
+    "audio_text": "Pada pita putih yang dicengkeram kedua kaki Garuda Pancasila terdapat tulisan apa? Pilih: Bhinneka Tunggal Ika, Indonesia Raya, Tanah Airku, atau Merdeka Selamanya.",
+    "options": [
+      "Bhinneka Tunggal Ika",
+      "Indonesia Raya",
+      "Tanah Airku",
+      "Merdeka Selamanya"
+    ],
+    "answer": "Bhinneka Tunggal Ika",
+    "hint": "Semboyan bangsa kita yang artinya berbeda-beda tetapi tetap satu.",
+    "explanation": "Kaki Garuda Pancasila mencengkeram pita bertuliskan semboyan Bhinneka Tunggal Ika.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-simbol-01-q13",
+    "skill_id": "pan-A-simbol-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "mcq",
+    "prompt": "Warna latar belakang perisai tepat di belakang gambar bintang emas adalah ...",
+    "audio_text": "Warna latar belakang perisai tepat di belakang gambar bintang emas adalah apa? Pilih: Hitam, Hijau, Biru, atau Ungu.",
+    "options": [
+      "Hitam",
+      "Hijau",
+      "Biru",
+      "Ungu"
+    ],
+    "answer": "Hitam",
+    "hint": "Warna gelap yang membuat bintang emas tampak bersinar terang di tengah perisai.",
+    "explanation": "Perisai bagian tengah berlatar warna hitam dengan bintang emas bersudut lima di dalamnya.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "1. Bintang • 2. Rantai",
+        "3. Pohon Beringin • 4. Kepala Banteng",
+        "5. Padi dan Kapas"
+      ]
+    }
+  },
+  {
+    "id": "pan-A-simbol-01-q14",
+    "skill_id": "pan-A-simbol-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "mcq",
+    "prompt": "Padi dan kapas dipilih menjadi lambang sila kelima karena melambangkan kebutuhan pokok rakyat berupa ...",
+    "audio_text": "Padi dan kapas dipilih menjadi lambang sila kelima karena melambangkan kebutuhan pokok rakyat berupa apa? Pilih: Pangan dan sandang, Mainan dan sepatu, Emas dan perak, atau Kertas dan pensil.",
+    "options": [
+      "Pangan dan sandang",
+      "Mainan dan sepatu",
+      "Emas dan perak",
+      "Kertas dan pensil"
+    ],
+    "answer": "Pangan dan sandang",
+    "hint": "Padi menghasilkan beras sebagai makanan, kapas dibuat benang menjadi pakaian.",
+    "explanation": "Padi melambangkan pangan (makanan) dan kapas melambangkan sandang (pakaian) bagi seluruh rakyat.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "1. Bintang • 2. Rantai",
+        "3. Pohon Beringin • 4. Kepala Banteng",
+        "5. Padi dan Kapas"
+      ]
+    }
+  },
+  {
+    "id": "pan-A-simbol-01-q15",
+    "skill_id": "pan-A-simbol-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "match",
+    "prompt": "Pasangkan simbol pada perisai Garuda dengan bunyi silanya!",
+    "audio_text": "Pasangkan Bintang emas, Rantai emas, dan Pohon beringin dengan bunyi silanya.",
+    "options": [
+      "Bintang emas=Ketuhanan Yang Maha Esa",
+      "Rantai emas=Kemanusiaan yang Adil dan Beradab",
+      "Pohon beringin=Persatuan Indonesia"
+    ],
+    "answer": "Bintang emas=Ketuhanan Yang Maha Esa|Rantai emas=Kemanusiaan yang Adil dan Beradab|Pohon beringin=Persatuan Indonesia",
+    "hint": "Cocokkan lambang sila ke-1, ke-2, dan ke-3 dengan bunyinya.",
+    "explanation": "Bintang emas melambangkan sila ke-1, rantai emas sila ke-2, dan pohon beringin sila ke-3.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-A-simbol-01-q16",
+    "skill_id": "pan-A-simbol-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "match",
+    "prompt": "Pasangkan lambang sila ke-3, ke-4, dan ke-5 dengan alasan pemilihannya!",
+    "audio_text": "Pasangkan Pohon beringin, Kepala banteng, dan Padi dan kapas dengan alasan pemilihannya.",
+    "options": [
+      "Pohon beringin=Tempat berteduh bersama",
+      "Kepala banteng=Hewan sosial suka berkumpul",
+      "Padi dan kapas=Kebutuhan makanan dan pakaian"
+    ],
+    "answer": "Pohon beringin=Tempat berteduh bersama|Kepala banteng=Hewan sosial suka berkumpul|Padi dan kapas=Kebutuhan makanan dan pakaian",
+    "hint": "Ingat ciri pohon besar, sifat banteng, serta manfaat padi dan kapas.",
+    "explanation": "Setiap simbol Pancasila dipilih karena maknanya sesuai dengan nilai luhur tiap sila.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "1. Bintang • 2. Rantai",
+        "3. Pohon Beringin • 4. Kepala Banteng",
+        "5. Padi dan Kapas"
+      ]
+    }
+  },
+  {
+    "id": "pan-A-simbol-01-q17",
+    "skill_id": "pan-A-simbol-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "match",
+    "prompt": "Pasangkan simbol pada perisai Garuda dengan warna dasar perisainya!",
+    "audio_text": "Pasangkan Bintang emas, Rantai emas, dan Pohon beringin dengan warna dasar perisainya.",
+    "options": [
+      "Bintang emas=Hitam",
+      "Rantai emas=Merah",
+      "Pohon beringin=Putih"
+    ],
+    "answer": "Bintang emas=Hitam|Rantai emas=Merah|Pohon beringin=Putih",
+    "hint": "Bintang emas di tengah berlatar hitam, rantai emas berlatar merah, dan beringin berlatar putih.",
+    "explanation": "Perisai Garuda memakai warna merah, putih, dan hitam sebagai warna dasar di balik lima simbol.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-A-simbol-01-q18",
+    "skill_id": "pan-A-simbol-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "order",
+    "prompt": "Urutkan tiga lambang pertama Pancasila dari sila ke-1 sampai sila ke-3!",
+    "audio_text": "Urutkan tiga lambang pertama Pancasila dari sila ke satu sampai sila ke tiga: Pohon beringin, Bintang emas, Rantai emas.",
+    "options": [
+      "Pohon beringin",
+      "Bintang emas",
+      "Rantai emas"
+    ],
+    "answer": "Bintang emas,Rantai emas,Pohon beringin",
+    "hint": "Dimulai dari bintang emas di tengah perisai.",
+    "explanation": "Urutan lambang sila ke-1 sampai ke-3 adalah bintang emas, rantai emas, dan pohon beringin.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "1. Bintang • 2. Rantai",
+        "3. Pohon Beringin • 4. Kepala Banteng",
+        "5. Padi dan Kapas"
+      ]
+    }
+  },
+  {
+    "id": "pan-A-simbol-01-q19",
+    "skill_id": "pan-A-simbol-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "order",
+    "prompt": "Urutkan bunyi tiga sila pertama Pancasila secara berurutan!",
+    "audio_text": "Urutkan bunyi tiga sila pertama Pancasila: Persatuan Indonesia, Ketuhanan Yang Maha Esa, Kemanusiaan yang Adil dan Beradab.",
+    "options": [
+      "Persatuan Indonesia",
+      "Ketuhanan Yang Maha Esa",
+      "Kemanusiaan yang Adil dan Beradab"
+    ],
+    "answer": "Ketuhanan Yang Maha Esa,Kemanusiaan yang Adil dan Beradab,Persatuan Indonesia",
+    "hint": "Mulai dari sila Ketuhanan, lalu Kemanusiaan, kemudian Persatuan.",
+    "explanation": "Urutan sila ke-1 hingga ke-3 adalah Ketuhanan Yang Maha Esa, Kemanusiaan yang Adil dan Beradab, dan Persatuan Indonesia.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-A-simbol-01-q20",
+    "skill_id": "pan-A-simbol-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-A-pancasila",
+    "type": "order",
+    "prompt": "Urutkan kelima simbol Pancasila dari sila ke-1 sampai sila ke-5!",
+    "audio_text": "Urutkan kelima simbol Pancasila dari sila ke satu sampai sila ke lima: Padi dan kapas, Rantai emas, Bintang emas, Kepala banteng, Pohon beringin.",
+    "options": [
+      "Padi dan kapas",
+      "Rantai emas",
+      "Bintang emas",
+      "Kepala banteng",
+      "Pohon beringin"
+    ],
+    "answer": "Bintang emas,Rantai emas,Pohon beringin,Kepala banteng,Padi dan kapas",
+    "hint": "Ingat urutannya: bintang, rantai, pohon, banteng, lalu padi dan kapas.",
+    "explanation": "Urutan lengkap simbol Pancasila dari sila ke-1 hingga ke-5 adalah bintang emas, rantai emas, pohon beringin, kepala banteng, dan padi dan kapas.",
+    "difficulty": 3
   }
 ]

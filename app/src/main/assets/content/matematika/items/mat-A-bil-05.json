@@ -8,7 +8,7 @@
     "audio_text": "Andi punya empat pensil. Bayu memberi delapan lagi. Berapa pensil Andi sekarang?",
     "options": [],
     "answer": "12",
-    "hint": "Menambah berarti menghitung maju.",
+    "hint": "Mula-mula ada 4 lalu bertambah 8; hitung maju dari 4 sebanyak 8.",
     "explanation": "4 + 8 = 12.",
     "difficulty": 1,
     "check": {
@@ -25,7 +25,7 @@
     "audio_text": "Rahmat punya dua belas buah mangga. Sebanyak empat buah mangga diberikan kepada adik. Berapa sisanya?",
     "options": [],
     "answer": "8",
-    "hint": "Memberi berarti jumlahnya berkurang. Hitung mundur.",
+    "hint": "Mula-mula ada 12 lalu diberikan 4; hitung pengurangan 12 dikurangi 4.",
     "explanation": "12 - 4 = 8.",
     "difficulty": 1,
     "check": {
@@ -42,7 +42,7 @@
     "audio_text": "Di dalam angkot ada delapan penumpang. Lalu sepuluh penumpang naik. Berapa penumpang di angkot sekarang?",
     "options": [],
     "answer": "18",
-    "hint": "Penumpang naik berarti jumlah bertambah.",
+    "hint": "Mula-mula ada 8 penumpang lalu naik 10; hitung maju 10 dari 8.",
     "explanation": "8 + 10 = 18 penumpang.",
     "difficulty": 1,
     "check": {
@@ -59,7 +59,7 @@
     "audio_text": "Di dalam angkot ada empat belas penumpang. Lalu sebelas penumpang turun. Berapa penumpang yang masih di angkot?",
     "options": [],
     "answer": "3",
-    "hint": "Penumpang turun berarti jumlah berkurang.",
+    "hint": "Mula-mula ada 14 penumpang lalu turun 11; hitung mundur 11 dari 14.",
     "explanation": "14 - 11 = 3 penumpang.",
     "difficulty": 1,
     "check": {
@@ -81,7 +81,7 @@
       "8"
     ],
     "answer": "17",
-    "hint": "Gabungkan kedua jumlah.",
+    "hint": "Perhatikan angka 9 dan 8 pada soal: gabungkan kedua jumlah.",
     "explanation": "9 + 8 = 17.",
     "difficulty": 1,
     "check": {
@@ -103,7 +103,7 @@
       "19"
     ],
     "answer": "20",
-    "hint": "Menambah berarti menghitung maju.",
+    "hint": "Mula-mula ada 3 lalu bertambah 17; hitung maju dari 3 sebanyak 17.",
     "explanation": "3 + 17 = 20.",
     "difficulty": 1,
     "check": {
@@ -120,7 +120,7 @@
     "audio_text": "Made punya sepuluh buah rambutan. Sebanyak empat buah rambutan diberikan kepada adik. Berapa sisanya?",
     "options": [],
     "answer": "6",
-    "hint": "Memberi berarti jumlahnya berkurang. Hitung mundur.",
+    "hint": "Mula-mula ada 10 lalu diberikan 4; hitung pengurangan 10 dikurangi 4.",
     "explanation": "10 - 4 = 6.",
     "difficulty": 1,
     "check": {
@@ -142,7 +142,7 @@
       "11"
     ],
     "answer": "7",
-    "hint": "Penumpang turun berarti jumlah berkurang.",
+    "hint": "Mula-mula ada 18 penumpang lalu turun 11; hitung mundur 11 dari 18.",
     "explanation": "18 - 11 = 7 penumpang.",
     "difficulty": 1,
     "check": {
@@ -159,7 +159,7 @@
     "audio_text": "Joko punya lima buah jeruk. Rani memberi tiga belas lagi. Berapa buah jeruk Joko sekarang?",
     "options": [],
     "answer": "18",
-    "hint": "Menambah berarti menghitung maju.",
+    "hint": "Mula-mula ada 5 lalu bertambah 13; hitung maju dari 5 sebanyak 13.",
     "explanation": "5 + 13 = 18.",
     "difficulty": 1,
     "check": {
@@ -176,7 +176,7 @@
     "audio_text": "Tika punya dua belas buah jeruk. Sebanyak delapan buah jeruk diberikan kepada adik. Berapa sisanya?",
     "options": [],
     "answer": "4",
-    "hint": "Memberi berarti jumlahnya berkurang. Hitung mundur.",
+    "hint": "Mula-mula ada 12 lalu diberikan 8; hitung pengurangan 12 dikurangi 8.",
     "explanation": "12 - 8 = 4.",
     "difficulty": 1,
     "check": {
@@ -193,7 +193,7 @@
     "audio_text": "Di dalam angkot ada tujuh penumpang. Lalu tujuh penumpang naik. Berapa penumpang di angkot sekarang?",
     "options": [],
     "answer": "14",
-    "hint": "Penumpang naik berarti jumlah bertambah.",
+    "hint": "Mula-mula ada 7 penumpang lalu naik 7; hitung maju 7 dari 7.",
     "explanation": "7 + 7 = 14 penumpang.",
     "difficulty": 1,
     "check": {
@@ -210,7 +210,7 @@
     "audio_text": "Di dalam angkot ada empat belas penumpang. Lalu dua penumpang turun. Berapa penumpang yang masih di angkot?",
     "options": [],
     "answer": "12",
-    "hint": "Penumpang turun berarti jumlah berkurang.",
+    "hint": "Mula-mula ada 14 penumpang lalu turun 2; hitung mundur 2 dari 14.",
     "explanation": "14 - 2 = 12 penumpang.",
     "difficulty": 1,
     "check": {
@@ -232,7 +232,7 @@
       "11"
     ],
     "answer": "11",
-    "hint": "Gabungkan kedua jumlah.",
+    "hint": "Perhatikan angka 6 dan 5 pada soal: gabungkan kedua jumlah.",
     "explanation": "6 + 5 = 11.",
     "difficulty": 1,
     "check": {
@@ -254,7 +254,7 @@
       "20"
     ],
     "answer": "19",
-    "hint": "Menambah berarti menghitung maju.",
+    "hint": "Mula-mula ada 5 lalu bertambah 14; hitung maju dari 5 sebanyak 14.",
     "explanation": "5 + 14 = 19.",
     "difficulty": 1,
     "check": {
@@ -271,7 +271,7 @@
     "audio_text": "Budi punya sepuluh balon. Sebanyak lima balon diberikan kepada adik. Berapa sisanya?",
     "options": [],
     "answer": "5",
-    "hint": "Memberi berarti jumlahnya berkurang. Hitung mundur.",
+    "hint": "Mula-mula ada 10 lalu diberikan 5; hitung pengurangan 10 dikurangi 5.",
     "explanation": "10 - 5 = 5.",
     "difficulty": 1,
     "check": {
@@ -293,7 +293,7 @@
       "14"
     ],
     "answer": "10",
-    "hint": "Penumpang turun berarti jumlah berkurang.",
+    "hint": "Mula-mula ada 14 penumpang lalu turun 4; hitung mundur 4 dari 14.",
     "explanation": "14 - 4 = 10 penumpang.",
     "difficulty": 1,
     "check": {
@@ -310,7 +310,7 @@
     "audio_text": "Rahmat punya dua belas kue lapis. Maria punya lima lebih banyak dari Rahmat. Berapa kue lapis milik Maria?",
     "options": [],
     "answer": "17",
-    "hint": "Lebih banyak berarti ditambah.",
+    "hint": "Tambahkan 12 pada bilangan 5 untuk menemukan hasilnya.",
     "explanation": "12 + 5 = 17.",
     "difficulty": 2,
     "check": {
@@ -332,7 +332,7 @@
       "4"
     ],
     "answer": "5",
-    "hint": "Cari selisih dengan pengurangan.",
+    "hint": "Tambahkan 9 pada bilangan 4 untuk menemukan hasilnya.",
     "explanation": "9 - 4 = 5.",
     "difficulty": 2,
     "check": {
@@ -354,7 +354,7 @@
       "14"
     ],
     "answer": "2",
-    "hint": "Hitung maju dari bilangan kecil sampai bilangan besar.",
+    "hint": "Perhatikan angka 6 dan 8 pada soal: hitung maju dari bilangan kecil sampai bilangan besar.",
     "explanation": "6 + 2 = 8, jadi harus ditambah 2.",
     "difficulty": 2,
     "check": {
@@ -376,7 +376,7 @@
       "17"
     ],
     "answer": "16",
-    "hint": "Jumlahkan dua bilangan dulu, lalu tambah yang ketiga.",
+    "hint": "Perhatikan angka 5 dan 7 pada soal: jumlahkan dua bilangan dulu, lalu tambah yang ketiga (lihat juga angka 4).",
     "explanation": "5 + 7 = 12, lalu 12 + 4 = 16.",
     "difficulty": 2,
     "check": {
@@ -398,7 +398,7 @@
       "11"
     ],
     "answer": "17",
-    "hint": "Penumpang naik berarti jumlah bertambah.",
+    "hint": "Mula-mula ada 6 penumpang lalu naik 11; hitung maju 11 dari 6.",
     "explanation": "6 + 11 = 17 penumpang.",
     "difficulty": 2,
     "check": {
@@ -415,7 +415,7 @@
     "audio_text": "Budi punya dua puluh buah jeruk. Sebanyak enam belas buah jeruk diberikan kepada adik. Berapa sisanya?",
     "options": [],
     "answer": "4",
-    "hint": "Memberi berarti jumlahnya berkurang. Hitung mundur.",
+    "hint": "Mula-mula ada 20 lalu diberikan 16; hitung pengurangan 20 dikurangi 16.",
     "explanation": "20 - 16 = 4.",
     "difficulty": 2,
     "check": {
@@ -437,7 +437,7 @@
       "11"
     ],
     "answer": "11",
-    "hint": "Gabungkan kedua jumlah.",
+    "hint": "Perhatikan angka 8 dan 3 pada soal: gabungkan kedua jumlah.",
     "explanation": "8 + 3 = 11.",
     "difficulty": 2,
     "check": {
@@ -459,7 +459,7 @@
       "14"
     ],
     "answer": "12",
-    "hint": "Penumpang turun berarti jumlah berkurang.",
+    "hint": "Mula-mula ada 17 penumpang lalu turun 5; hitung mundur 5 dari 17.",
     "explanation": "17 - 5 = 12 penumpang.",
     "difficulty": 2,
     "check": {
@@ -476,7 +476,7 @@
     "audio_text": "Agus punya empat buah jeruk. Udin punya empat lebih banyak dari Agus. Berapa buah jeruk milik Udin?",
     "options": [],
     "answer": "8",
-    "hint": "Lebih banyak berarti ditambah.",
+    "hint": "Tambahkan 4 pada bilangan 4 untuk menemukan hasilnya.",
     "explanation": "4 + 4 = 8.",
     "difficulty": 2,
     "check": {
@@ -498,7 +498,7 @@
       "14"
     ],
     "answer": "13",
-    "hint": "Cari selisih dengan pengurangan.",
+    "hint": "Tambahkan 17 pada bilangan 4 untuk menemukan hasilnya.",
     "explanation": "17 - 4 = 13.",
     "difficulty": 2,
     "check": {
@@ -520,7 +520,7 @@
       "9"
     ],
     "answer": "8",
-    "hint": "Hitung maju dari bilangan kecil sampai bilangan besar.",
+    "hint": "Perhatikan angka 10 dan 18 pada soal: hitung maju dari bilangan kecil sampai bilangan besar.",
     "explanation": "10 + 8 = 18, jadi harus ditambah 8.",
     "difficulty": 2,
     "check": {
@@ -542,7 +542,7 @@
       "18"
     ],
     "answer": "17",
-    "hint": "Jumlahkan dua bilangan dulu, lalu tambah yang ketiga.",
+    "hint": "Perhatikan angka 8 dan 5 pada soal: jumlahkan dua bilangan dulu, lalu tambah yang ketiga.",
     "explanation": "8 + 5 = 13, lalu 13 + 4 = 17.",
     "difficulty": 2,
     "check": {
@@ -564,7 +564,7 @@
       "7"
     ],
     "answer": "8",
-    "hint": "Penumpang naik berarti jumlah bertambah.",
+    "hint": "Mula-mula ada 4 penumpang lalu naik 4; hitung maju 4 dari 4.",
     "explanation": "4 + 4 = 8 penumpang.",
     "difficulty": 2,
     "check": {
@@ -581,7 +581,7 @@
     "audio_text": "Ayu punya empat belas bola kasti. Sebanyak dua belas bola kasti diberikan kepada adik. Berapa sisanya?",
     "options": [],
     "answer": "2",
-    "hint": "Memberi berarti jumlahnya berkurang. Hitung mundur.",
+    "hint": "Mula-mula ada 14 lalu diberikan 12; hitung pengurangan 14 dikurangi 12.",
     "explanation": "14 - 12 = 2.",
     "difficulty": 2,
     "check": {
@@ -603,7 +603,7 @@
       "19"
     ],
     "answer": "19",
-    "hint": "Gabungkan kedua jumlah.",
+    "hint": "Perhatikan angka 9 dan 10 pada soal: gabungkan kedua jumlah.",
     "explanation": "9 + 10 = 19.",
     "difficulty": 2,
     "check": {
@@ -625,7 +625,7 @@
       "18"
     ],
     "answer": "4",
-    "hint": "Penumpang turun berarti jumlah berkurang.",
+    "hint": "Mula-mula ada 11 penumpang lalu turun 7; hitung mundur 7 dari 11.",
     "explanation": "11 - 7 = 4 penumpang.",
     "difficulty": 2,
     "check": {
@@ -647,7 +647,7 @@
       "7"
     ],
     "answer": "7",
-    "hint": "Tambah dulu yang naik, lalu kurangi yang turun.",
+    "hint": "Mula-mula ada 6 penumpang lalu turun 4; hitung mundur 4 dari 6.",
     "explanation": "6 + 4 = 10, lalu 10 - 3 = 7.",
     "difficulty": 3,
     "check": {
@@ -669,7 +669,7 @@
       "10"
     ],
     "answer": "16",
-    "hint": "Kurangi dulu, lalu tambah.",
+    "hint": "Mula-mula ada 15 lalu bertambah 2; hitung maju dari 15 sebanyak 2.",
     "explanation": "15 - 2 = 13, lalu 13 + 3 = 16.",
     "difficulty": 3,
     "check": {
@@ -708,7 +708,7 @@
       "12"
     ],
     "answer": "16",
-    "hint": "Jumlahkan dua bilangan dulu, lalu tambah yang ketiga.",
+    "hint": "Perhatikan angka 5 dan 7 pada soal: jumlahkan dua bilangan dulu, lalu tambah yang ketiga.",
     "explanation": "5 + 7 = 12, lalu 12 + 4 = 16.",
     "difficulty": 3,
     "check": {
@@ -730,7 +730,7 @@
       "6"
     ],
     "answer": "5",
-    "hint": "Tambah dulu yang naik, lalu kurangi yang turun.",
+    "hint": "Mula-mula ada 10 penumpang lalu turun 8; hitung mundur 8 dari 10.",
     "explanation": "10 + 8 = 18, lalu 18 - 13 = 5.",
     "difficulty": 3,
     "check": {
@@ -752,7 +752,7 @@
       "19"
     ],
     "answer": "20",
-    "hint": "Kurangi dulu, lalu tambah.",
+    "hint": "Mula-mula ada 13 lalu bertambah 8; hitung maju dari 13 sebanyak 8.",
     "explanation": "13 - 8 = 5, lalu 5 + 15 = 20.",
     "difficulty": 3,
     "check": {
@@ -774,7 +774,7 @@
       "12"
     ],
     "answer": "12",
-    "hint": "Tambah dulu yang naik, lalu kurangi yang turun.",
+    "hint": "Mula-mula ada 11 penumpang lalu turun 7; hitung mundur 7 dari 11 (lihat juga angka 6).",
     "explanation": "11 + 7 = 18, lalu 18 - 6 = 12.",
     "difficulty": 3,
     "check": {
@@ -796,7 +796,7 @@
       "16"
     ],
     "answer": "8",
-    "hint": "Kurangi dulu, lalu tambah.",
+    "hint": "Mula-mula ada 10 lalu bertambah 4; hitung maju dari 10 sebanyak 4.",
     "explanation": "10 - 4 = 6, lalu 6 + 2 = 8.",
     "difficulty": 3,
     "check": {

@@ -73,5 +73,318 @@
     "hint": "Bagi 18.000 dengan 4 (atau bagi 2 dua kali).",
     "explanation": "18.000 ÷ 4 = 4.500 rupiah per buku.",
     "difficulty": 2
+  },
+  {
+    "id": "mat-C-alj-01-q6",
+    "skill_id": "mat-C-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Bentuk paling sederhana dari rasio 15 : 25 adalah ...",
+    "audio_text": "Bentuk paling sederhana dari rasio lima belas banding dua puluh lima adalah berapa?",
+    "options": [
+      "3 : 5",
+      "5 : 3",
+      "1 : 2",
+      "3 : 4"
+    ],
+    "answer": "3 : 5",
+    "hint": "Bagi kedua bilangan (15 dan 25) dengan FPB-nya, yaitu 5: (15 ÷ 5) : (25 ÷ 5).",
+    "explanation": "Rasio 15 : 25 disederhanakan dengan membagi 5 menjadi 3 : 5.",
+    "difficulty": 1,
+    "check": {
+      "expr": "\"3 : 5\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-C-alj-01-q7",
+    "skill_id": "mat-C-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "input",
+    "prompt": "Temukan nilai kotak pada kalimat matematika: 9 × [?] = 108",
+    "audio_text": "Sembilan dikali berapa hasilnya seratus delapan?",
+    "options": [],
+    "answer": "12",
+    "hint": "Gunakan operasi kebalikan perkalian: bagi 108 dengan 9.",
+    "explanation": "Karena 108 ÷ 9 = 12, nilai kotak adalah 12.",
+    "difficulty": 1,
+    "check": {
+      "expr": "108 // 9",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-01-q8",
+    "skill_id": "mat-C-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Harga 3 pensil adalah Rp9.000. Berapa harga 5 pensil yang sama?",
+    "audio_text": "Harga tiga pensil sembilan ribu rupiah. Berapa harga lima pensil yang sama?",
+    "options": [
+      "Rp15.000",
+      "Rp12.000",
+      "Rp18.000",
+      "Rp14.000"
+    ],
+    "answer": "Rp15.000",
+    "hint": "Cari harga 1 pensil dulu (9.000 ÷ 3 = 3.000), lalu kalikan dengan 5.",
+    "explanation": "Harga 1 pensil Rp3.000, jadi harga 5 pensil adalah 5 × Rp3.000 = Rp15.000.",
+    "difficulty": 1,
+    "check": {
+      "expr": "(9000 // 3) * 5",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-alj-01-q9",
+    "skill_id": "mat-C-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Untuk membuat 2 loyang kue dibutuhkan 6 butir telur. Berapa butir telur yang dibutuhkan untuk 5 loyang kue?",
+    "audio_text": "Dua loyang kue butuh enam telur. Berapa telur untuk lima loyang kue?",
+    "options": [
+      "15 butir",
+      "12 butir",
+      "18 butir",
+      "10 butir"
+    ],
+    "answer": "15 butir",
+    "hint": "Hitung kebutuhan 1 loyang dulu (6 ÷ 2 = 3 telur), lalu kalikan 5.",
+    "explanation": "Setiap loyang butuh 3 telur, jadi 5 loyang butuh 5 × 3 = 15 butir telur.",
+    "difficulty": 2,
+    "check": {
+      "expr": "(6 // 2) * 5",
+      "fmt": "unit:butir"
+    }
+  },
+  {
+    "id": "mat-C-alj-01-q10",
+    "skill_id": "mat-C-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "input",
+    "prompt": "Temukan nilai kotak pada kalimat matematika: [?] ÷ 7 = 14",
+    "audio_text": "Berapa dibagi tujuh hasilnya empat belas?",
+    "options": [],
+    "answer": "98",
+    "hint": "Kebalikan pembagian adalah perkalian: hitung 14 × 7.",
+    "explanation": "Hasil 14 × 7 = 98, jadi 98 ÷ 7 = 14.",
+    "difficulty": 2,
+    "check": {
+      "expr": "14 * 7",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-01-q11",
+    "skill_id": "mat-C-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Rasio banyak apel dan jeruk di keranjang adalah 3 : 4. Jika apel ada 18 buah, berapa banyak jeruk?",
+    "audio_text": "Rasio apel dan jeruk adalah tiga banding empat. Jika apel ada delapan belas buah, berapa banyak jeruk?",
+    "options": [
+      "24 buah",
+      "21 buah",
+      "16 buah",
+      "27 buah"
+    ],
+    "answer": "24 buah",
+    "hint": "Cari nilai 1 bagian rasio: 18 ÷ 3 = 6. Kalikan 4 bagian jeruk dengan 6.",
+    "explanation": "Satu bagian bernilai 6 buah, jadi banyak jeruk 4 × 6 = 24 buah.",
+    "difficulty": 2,
+    "check": {
+      "expr": "(18 // 3) * 4",
+      "fmt": "unit:buah"
+    }
+  },
+  {
+    "id": "mat-C-alj-01-q12",
+    "skill_id": "mat-C-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Lanjutkan pola perkalian berikut: 3, 6, 12, 24, ...",
+    "audio_text": "Lanjutkan pola tiga, enam, dua belas, dua puluh empat, lalu berapa?",
+    "options": [
+      "48",
+      "36",
+      "42",
+      "54"
+    ],
+    "answer": "48",
+    "hint": "Setiap bilangan dikali 2 dari bilangan sebelumnya. Hitung 24 × 2.",
+    "explanation": "Pola selalu dikali 2, sehingga setelah 24 adalah 24 × 2 = 48.",
+    "difficulty": 2,
+    "check": {
+      "expr": "24 * 2",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-01-q13",
+    "skill_id": "mat-C-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Sebuah sepeda motor menempuh 90 km dalam 2 jam dengan kecepatan tetap. Berapa km jarak yang ditempuh dalam 5 jam?",
+    "audio_text": "Sepeda motor menempuh sembilan puluh kilometer dalam dua jam. Berapa kilometer dalam lima jam?",
+    "options": [
+      "225 km",
+      "180 km",
+      "200 km",
+      "250 km"
+    ],
+    "answer": "225 km",
+    "hint": "Cari jarak per 1 jam dulu (90 ÷ 2 = 45 km), lalu kalikan dengan 5 jam.",
+    "explanation": "Dalam 1 jam menempuh 45 km, jadi dalam 5 jam menempuh 45 × 5 = 225 km.",
+    "difficulty": 2,
+    "check": {
+      "expr": "(90 // 2) * 5",
+      "fmt": "unit:km"
+    }
+  },
+  {
+    "id": "mat-C-alj-01-q14",
+    "skill_id": "mat-C-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "order",
+    "prompt": "Urutkan hasil nilai satuan berikut (harga 1 barang) dari TERKECIL ke TERBESAR: Rp24.000 untuk 4 buku, Rp15.000 untuk 3 buku, Rp42.000 untuk 6 buku, Rp32.000 untuk 4 buku!",
+    "audio_text": "Urutkan harga satuan 6000, 5000, 7000, dan 8000 dari terkecil ke terbesar.",
+    "options": [
+      "6000",
+      "5000",
+      "7000",
+      "8000"
+    ],
+    "answer": "5000,6000,7000,8000",
+    "hint": "Bagi tiap harga dengan banyak buku: 5.000, 6.000, 7.000, dan 8.000, lalu urutkan dari 5.000.",
+    "explanation": "Urutan harga satuan dari terkecil adalah 5.000, 6.000, 7.000, 8.000.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sorted_asc([24000 // 4, 15000 // 3, 42000 // 6, 32000 // 4])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-C-alj-01-q15",
+    "skill_id": "mat-C-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "match",
+    "prompt": "Pasangkan rasio di kiri dengan bentuk paling sederhananya di kanan!",
+    "audio_text": "Pasangkan rasio di kiri dengan bentuk paling sederhananya di kanan.",
+    "options": [
+      "8 : 12=2 : 3",
+      "10 : 25=2 : 5",
+      "18 : 24=3 : 4"
+    ],
+    "answer": "8 : 12=2 : 3|10 : 25=2 : 5|18 : 24=3 : 4",
+    "hint": "Bagi tiap pasang dengan FPB-nya: 8 : 12 dibagi 4, 10 : 25 dibagi 5, dan 18 : 24 dibagi 6.",
+    "explanation": "Pasangan yang benar: 8 : 12 = 2 : 3, 10 : 25 = 2 : 5, dan 18 : 24 = 3 : 4.",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"8 : 12=2 : 3|10 : 25=2 : 5|18 : 24=3 : 4\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-C-alj-01-q16",
+    "skill_id": "mat-C-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Lanjutkan pola pembagian mengecil: 160, 80, 40, 20, ...",
+    "audio_text": "Lanjutkan pola seratus enam puluh, delapan puluh, empat puluh, dua puluh, lalu berapa?",
+    "options": [
+      "10",
+      "15",
+      "5",
+      "12"
+    ],
+    "answer": "10",
+    "hint": "Setiap langkah bilangan dibagi 2 (160 ÷ 2 = 80). Hitung 20 ÷ 2.",
+    "explanation": "Pola selalu dibagi 2, sehingga setelah 20 adalah 20 ÷ 2 = 10.",
+    "difficulty": 2,
+    "check": {
+      "expr": "20 // 2",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-01-q17",
+    "skill_id": "mat-C-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "input",
+    "prompt": "Rasio kelereng Raka dan Bima adalah 3 : 5. Jika jumlah kelereng mereka berdua adalah 48 butir, berapa kelereng Bima?",
+    "audio_text": "Rasio kelereng Raka dan Bima adalah tiga banding lima dan jumlahnya empat puluh delapan butir. Berapa kelereng Bima?",
+    "options": [],
+    "answer": "30",
+    "hint": "Jumlahkan perbandingan dulu (3 + 5 = 8 bagian). Nilai 1 bagian = 48 ÷ 8 = 6, lalu Bima punya 5 × 6.",
+    "explanation": "Satu bagian bernilai 6 butir, sehingga kelereng Bima 5 × 6 = 30 butir.",
+    "difficulty": 3,
+    "check": {
+      "expr": "(48 // (3 + 5)) * 5",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-alj-01-q18",
+    "skill_id": "mat-C-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "mcq",
+    "prompt": "Pada peta berskala 1 : 200.000, jarak kota A ke kota B adalah 4 cm. Berapa km jarak sebenarnya?",
+    "audio_text": "Pada peta berskala satu banding dua ratus ribu, jarak dua kota empat sentimeter. Berapa kilometer jarak sebenarnya?",
+    "options": [
+      "8 km",
+      "80 km",
+      "4 km",
+      "16 km"
+    ],
+    "answer": "8 km",
+    "hint": "Kalikan 4 cm × 200.000 = 800.000 cm. Ingat 1 km = 100.000 cm, jadi bagi 100.000.",
+    "explanation": "Jarak sebenarnya 800.000 cm = 8 km.",
+    "difficulty": 3,
+    "check": {
+      "expr": "(4 * 200000) // 100000",
+      "fmt": "unit:km"
+    }
+  },
+  {
+    "id": "mat-C-alj-01-q19",
+    "skill_id": "mat-C-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "order",
+    "prompt": "Urutkan nilai kotak [?] dari TERBESAR ke TERKECIL: 6 × [?] = 138, 8 × [?] = 120, 5 × [?] = 145, 7 × [?] = 133!",
+    "audio_text": "Urutkan nilai kotak 23, 15, 29, dan 19 dari terbesar ke terkecil.",
+    "options": [
+      "23",
+      "15",
+      "29",
+      "19"
+    ],
+    "answer": "29,23,19,15",
+    "hint": "Hitung pembagiannya: 145 ÷ 5 = 29, 138 ÷ 6 = 23, 133 ÷ 7 = 19, dan 120 ÷ 8 = 15.",
+    "explanation": "Urutan dari terbesar ke terkecil adalah 29, 23, 19, 15.",
+    "difficulty": 3,
+    "check": {
+      "expr": "sorted_desc([138 // 6, 120 // 8, 145 // 5, 133 // 7])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-C-alj-01-q20",
+    "skill_id": "mat-C-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-aljabar",
+    "type": "match",
+    "prompt": "Pasangkan masalah perbandingan senilai di kiri dengan jawabannya di kanan!",
+    "audio_text": "Pasangkan masalah perbandingan senilai di kiri dengan jawabannya di kanan.",
+    "options": [
+      "2 kg beras Rp28.000, maka 3 kg=Rp42.000",
+      "4 pena Rp12.000, maka 6 pena=Rp18.000",
+      "5 buku Rp35.000, maka 4 buku=Rp28.000"
+    ],
+    "answer": "2 kg beras Rp28.000, maka 3 kg=Rp42.000|4 pena Rp12.000, maka 6 pena=Rp18.000|5 buku Rp35.000, maka 4 buku=Rp28.000",
+    "hint": "Cari harga 1 satuan dulu: 1 kg beras Rp14.000 (×3 = Rp42.000), 1 pena Rp3.000 (×6 = Rp18.000), 1 buku Rp7.000 (×4 = Rp28.000).",
+    "explanation": "Pasangan yang benar: Rp42.000, Rp18.000, dan Rp28.000.",
+    "difficulty": 3,
+    "check": {
+      "expr": "\"2 kg beras Rp28.000, maka 3 kg=Rp42.000|4 pena Rp12.000, maka 6 pena=Rp18.000|5 buku Rp35.000, maka 4 buku=Rp28.000\"",
+      "fmt": "text"
+    }
   }
 ]

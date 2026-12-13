@@ -15,7 +15,11 @@
     "answer": "Siklus hidup",
     "hint": "Kata siklus berarti perputaran tahapan yang berulang dari generasi ke generasi.",
     "explanation": "Siklus hidup atau daur hidup adalah tahapan pertumbuhan dan perkembangan makhluk hidup dari awal kehidupan hingga menghasilkan keturunan.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-B-06-q2",
@@ -69,7 +73,11 @@
     "answer": "Biji",
     "hint": "Bagian ini berada di dalam buah dan akan tumbuh menjadi kecambah jika mendapat air.",
     "explanation": "Tumbuhan berbiji memulai siklus hidupnya dari biji yang berkecambah menjadi tanaman muda lalu dewasa.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-B-06-q5",
@@ -213,7 +221,11 @@
     "answer": "Penyerbukan bunga agar terbentuk buah dan biji",
     "hint": "Serbuk sari menempel di tubuh serangga lalu berpindah ke putik bunga.",
     "explanation": "Serangga penyerbuk memindahkan serbuk sari ke kepala putik sehingga bunga dapat menghasilkan buah dan biji baru.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-B-06-q13",
@@ -231,7 +243,11 @@
     "answer": "Menanam potongan batangnya",
     "hint": "Cara ini disebut setek batang.",
     "explanation": "Singkong dan mawar mudah tumbuh menjadi tanaman baru jika potongan batangnya ditancapkan ke tanah yang subur.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-B-06-q14",
@@ -285,7 +301,11 @@
     "answer": "Biji menyerap air lalu berkecambah,Tumbuhan muda menumbuhkan batang dan daun,Tumbuhan dewasa berbunga dan berbuah,Buah matang menghasilkan biji baru",
     "hint": "Ikuti pertumbuhan tanaman dari biji di tanah hingga berbuah.",
     "explanation": "Tumbuhan berbiji tumbuh dari kecambah menjadi tumbuhan muda, dewasa berbunga, lalu menghasilkan buah berisi biji baru.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-B-06-q17",

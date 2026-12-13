@@ -6,12 +6,20 @@
     "type": "mcq",
     "prompt": "Berapa bilangan yang ditunjukkan oleh balok nilai tempat di atas?",
     "audio_text": "Lihat balok nilai tempat di layar. Ada dua ratusan, empat puluhan, dan enam satuan. Bilangan berapakah itu?",
-    "options": ["246", "264", "426", "240"],
+    "options": [
+      "246",
+      "264",
+      "426",
+      "240"
+    ],
     "answer": "246",
     "hint": "Gabungkan ratusan, puluhan, lalu satuan secara berurutan.",
     "explanation": "2 ratusan (200) + 4 puluhan (40) + 6 satuan (6) = 246.",
     "difficulty": 1,
-    "visual": { "kind": "base_ten", "value": 246 }
+    "visual": {
+      "kind": "base_ten",
+      "value": 246
+    }
   },
   {
     "id": "mat-B-bil-01-q2",
@@ -20,7 +28,12 @@
     "type": "mcq",
     "prompt": "Hitung penjumlahan bersusun: 348 + 275 = ...",
     "audio_text": "Berapa hasil penjumlahan bersusun tiga ratus empat puluh delapan ditambah dua ratus tujuh puluh lima?",
-    "options": ["623", "513", "613", "523"],
+    "options": [
+      "623",
+      "513",
+      "613",
+      "523"
+    ],
     "answer": "623",
     "hint": "Jumlahkan satuan 8 + 5 = 13, simpan 1 ke puluhan!",
     "explanation": "Satuan: 8+5=13 (tulis 3, simpan 1). Puluhan: 4+7+1=12 (tulis 2, simpan 1). Ratusan: 3+2+1=6. Hasilnya 623.",
@@ -46,7 +59,12 @@
     "type": "mcq",
     "prompt": "Pada bilangan 4.782, angka 7 menempati nilai tempat ...",
     "audio_text": "Pada bilangan empat ribu tujuh ratus delapan puluh dua, angka tujuh menempati nilai tempat apa?",
-    "options": ["Ratusan", "Ribuan", "Puluhan", "Satuan"],
+    "options": [
+      "Ratusan",
+      "Ribuan",
+      "Puluhan",
+      "Satuan"
+    ],
     "answer": "Ratusan",
     "hint": "Baca dari kanan: 2 satuan, 8 puluhan, 7 ..., 4 ribuan.",
     "explanation": "Angka 7 berada di posisi ketiga dari kanan, yaitu ratusan (nilainya 700).",
@@ -59,10 +77,342 @@
     "type": "order",
     "prompt": "Urutkan bilangan berikut dari yang TERKECIL ke TERBESAR!",
     "audio_text": "Urutkan bilangan enam ratus dua puluh, lima ratus sembilan puluh delapan, enam ratus lima, dan tujuh ratus dua belas dari yang terkecil ke terbesar.",
-    "options": ["620", "598", "605", "712"],
+    "options": [
+      "620",
+      "598",
+      "605",
+      "712"
+    ],
     "answer": "598,605,620,712",
     "hint": "Bandingkan ratusan dulu, lalu puluhan jika ratusannya sama.",
     "explanation": "Urutan dari terkecil ke terbesar adalah 598, 605, 620, 712.",
     "difficulty": 2
+  },
+  {
+    "id": "mat-B-bil-01-q6",
+    "skill_id": "mat-B-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Amati susunan balok ratusan, puluhan, dan satuan di atas. Bilangan berapakah yang ditunjukkan?",
+    "audio_text": "Lihat balok nilai tempat di atas. Hitung ratusan, puluhan, dan satuannya.",
+    "options": [
+      "352",
+      "325",
+      "532",
+      "253"
+    ],
+    "answer": "352",
+    "hint": "Hitung 3 papan ratusan (300), 5 batang puluhan (50), dan 2 kubus satuan (2).",
+    "explanation": "Gabungan 300 + 50 + 2 menghasilkan bilangan 352.",
+    "difficulty": 1,
+    "check": {
+      "expr": "3*100 + 5*10 + 2",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "base_ten",
+      "value": 352
+    }
+  },
+  {
+    "id": "mat-B-bil-01-q7",
+    "skill_id": "mat-B-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "prompt": "Lihat balok nilai tempat di atas. Tulis bilangan yang ditunjukkan!",
+    "audio_text": "Lihat balok nilai tempat di atas. Ada empat ratusan, satu puluhan, dan tujuh satuan. Tulis bilangannya.",
+    "options": [],
+    "answer": "417",
+    "hint": "Gabungkan 4 ratusan (400), 1 puluhan (10), dan 7 satuan (7).",
+    "explanation": "Bilangan yang ditunjukkan balok adalah 400 + 10 + 7 = 417.",
+    "difficulty": 1,
+    "check": {
+      "expr": "4*100 + 1*10 + 7",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "base_ten",
+      "value": 417
+    }
+  },
+  {
+    "id": "mat-B-bil-01-q8",
+    "skill_id": "mat-B-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Pada bilangan 6.495, angka 4 bernilai berapa?",
+    "audio_text": "Pada bilangan enam ribu empat ratus sembilan puluh lima, angka empat bernilai berapa?",
+    "options": [
+      "400",
+      "40",
+      "4.000",
+      "4"
+    ],
+    "answer": "400",
+    "hint": "Angka 4 pada 6.495 menempati nilai tempat ratusan, jadi 4 × 100.",
+    "explanation": "Karena angka 4 ada di tempat ratusan, nilainya 400.",
+    "difficulty": 1,
+    "check": {
+      "expr": "4*100",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-01-q9",
+    "skill_id": "mat-B-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "prompt": "Hitung penjumlahan bersusun: 235 + 142 = ...",
+    "audio_text": "Hitung penjumlahan dua ratus tiga puluh lima ditambah seratus empat puluh dua.",
+    "options": [],
+    "answer": "377",
+    "hint": "Jumlahkan dari belakang: satuan 5 + 2 = 7, puluhan 3 + 4 = 7, ratusan 2 + 1 = 3.",
+    "explanation": "Hasil 235 + 142 = 377.",
+    "difficulty": 2,
+    "check": {
+      "expr": "235 + 142",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "base_ten",
+      "value": 377
+    }
+  },
+  {
+    "id": "mat-B-bil-01-q10",
+    "skill_id": "mat-B-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Hitung penjumlahan bersusun dengan menyimpan: 278 + 156 = ...",
+    "audio_text": "Hitung penjumlahan dua ratus tujuh puluh delapan ditambah seratus lima puluh enam.",
+    "options": [
+      "434",
+      "424",
+      "334",
+      "444"
+    ],
+    "answer": "434",
+    "hint": "Jumlahkan satuan 8 + 6 = 14 (tulis 4, simpan 1), puluhan 1 + 7 + 5 = 13 (tulis 3, simpan 1), ratusan 1 + 2 + 1 = 4.",
+    "explanation": "Hasil 278 + 156 = 434.",
+    "difficulty": 2,
+    "check": {
+      "expr": "278 + 156",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "base_ten",
+      "value": 434
+    }
+  },
+  {
+    "id": "mat-B-bil-01-q11",
+    "skill_id": "mat-B-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "prompt": "Toko kue membuat 386 roti cokelat dan 247 roti keju. Berapa jumlah semua roti yang dibuat?",
+    "audio_text": "Toko kue membuat tiga ratus delapan puluh enam roti cokelat dan dua ratus empat puluh tujuh roti keju. Berapa jumlah semua roti?",
+    "options": [],
+    "answer": "633",
+    "hint": "Satuan 6 + 7 = 13 (simpan 1), puluhan 1 + 8 + 4 = 13 (simpan 1), ratusan 1 + 3 + 2 = 6.",
+    "explanation": "Jumlah semua roti adalah 386 + 247 = 633 buah.",
+    "difficulty": 2,
+    "check": {
+      "expr": "386 + 247",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-01-q12",
+    "skill_id": "mat-B-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Lihat balok nilai tempat di atas (528). Jika ditambah 100 lagi, berapa bilangannya sekarang?",
+    "audio_text": "Lihat balok nilai tempat lima ratus dua puluh delapan. Jika ditambah seratus lagi, berapa bilangannya?",
+    "options": [
+      "628",
+      "538",
+      "529",
+      "428"
+    ],
+    "answer": "628",
+    "hint": "Menambah 100 menaikkan angka ratusan dari 5 menjadi 6, puluhan dan satuan tetap 28.",
+    "explanation": "Hasil 528 + 100 = 628.",
+    "difficulty": 2,
+    "check": {
+      "expr": "528 + 100",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "base_ten",
+      "value": 528
+    }
+  },
+  {
+    "id": "mat-B-bil-01-q13",
+    "skill_id": "mat-B-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Bentuk panjang dari bilangan 509 adalah ...",
+    "audio_text": "Bentuk panjang dari bilangan lima ratus sembilan adalah berapa?",
+    "options": [
+      "500 + 0 + 9",
+      "500 + 90 + 0",
+      "50 + 0 + 9",
+      "500 + 90 + 9"
+    ],
+    "answer": "500 + 0 + 9",
+    "hint": "Angka 5 bernilai 500, angka 0 bernilai 0 di puluhan, dan angka 9 bernilai 9 di satuan.",
+    "explanation": "Bentuk panjang 509 adalah 500 + 0 + 9.",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"500 + 0 + 9\"",
+      "fmt": "text"
+    },
+    "visual": {
+      "kind": "base_ten",
+      "value": 509
+    }
+  },
+  {
+    "id": "mat-B-bil-01-q14",
+    "skill_id": "mat-B-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "order",
+    "prompt": "Urutkan bilangan berikut dari yang TERBESAR ke TERKECIL!",
+    "audio_text": "Urutkan bilangan 489, 512, 498, dan 504 dari yang terbesar ke terkecil.",
+    "options": [
+      "489",
+      "512",
+      "498",
+      "504"
+    ],
+    "answer": "512,504,498,489",
+    "hint": "Bandingkan angka ratusan dulu (5 lebih besar dari 4): 512 dan 504, lalu 498 dan 489.",
+    "explanation": "Urutan dari terbesar ke terkecil adalah 512, 504, 498, 489.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sorted_desc([489, 512, 498, 504])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-B-bil-01-q15",
+    "skill_id": "mat-B-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "match",
+    "prompt": "Pasangkan penjumlahan di kiri dengan hasilnya di kanan!",
+    "audio_text": "Pasangkan setiap penjumlahan di kiri dengan hasilnya di kanan.",
+    "options": [
+      "165 + 135=300",
+      "248 + 152=400",
+      "327 + 173=500"
+    ],
+    "answer": "165 + 135=300|248 + 152=400|327 + 173=500",
+    "hint": "Cek satuannya: 5 + 5 = 10, 8 + 2 = 10, 7 + 3 = 10, semua membentuk ratusan bulat 300, 400, dan 500.",
+    "explanation": "Pasangan yang benar: 165 + 135 = 300, 248 + 152 = 400, dan 327 + 173 = 500.",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"165 + 135=300|248 + 152=400|327 + 173=500\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-B-bil-01-q16",
+    "skill_id": "mat-B-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Di gudang ada 478 karung beras. Pagi ini datang 265 karung dan siang datang 149 karung. Berapa total karung beras sekarang?",
+    "audio_text": "Di gudang ada empat ratus tujuh puluh delapan karung beras, lalu datang dua ratus enam puluh lima dan seratus empat puluh sembilan karung. Berapa totalnya?",
+    "options": [
+      "892",
+      "882",
+      "902",
+      "792"
+    ],
+    "answer": "892",
+    "hint": "Jumlahkan bertahap: 478 + 265 = 743, kemudian 743 + 149.",
+    "explanation": "Total beras adalah 478 + 265 + 149 = 892 karung.",
+    "difficulty": 3,
+    "check": {
+      "expr": "478 + 265 + 149",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-01-q17",
+    "skill_id": "mat-B-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "prompt": "Hitung penjumlahan bersusun: 567 + 389 = ...",
+    "audio_text": "Berapakah hasil lima ratus enam puluh tujuh ditambah tiga ratus delapan puluh sembilan?",
+    "options": [],
+    "answer": "956",
+    "hint": "Satuan 7 + 9 = 16 (tulis 6, simpan 1), puluhan 1 + 6 + 8 = 15 (tulis 5, simpan 1), ratusan 1 + 5 + 3 = 9.",
+    "explanation": "Hasil 567 + 389 = 956.",
+    "difficulty": 3,
+    "check": {
+      "expr": "567 + 389",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-01-q18",
+    "skill_id": "mat-B-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Selisih nilai angka 8 dan nilai angka 3 pada bilangan 4.835 adalah ...",
+    "audio_text": "Berapa selisih nilai angka delapan dan nilai angka tiga pada bilangan empat ribu delapan ratus tiga puluh lima?",
+    "options": [
+      "770",
+      "830",
+      "797",
+      "500"
+    ],
+    "answer": "770",
+    "hint": "Angka 8 di ratusan bernilai 800, sedangkan angka 3 di puluhan bernilai 30. Hitung 800 - 30.",
+    "explanation": "Selisih nilainya adalah 800 - 30 = 770.",
+    "difficulty": 3,
+    "check": {
+      "expr": "800 - 30",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-01-q19",
+    "skill_id": "mat-B-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "prompt": "Sebuah stadion menampung 485 penonton di sisi utara dan 476 penonton di sisi selatan. Berapa seluruh penonton di stadion?",
+    "audio_text": "Stadion menampung empat ratus delapan puluh lima penonton di utara dan empat ratus tujuh puluh enam di selatan. Berapa seluruh penonton?",
+    "options": [],
+    "answer": "961",
+    "hint": "Satuan 5 + 6 = 11 (simpan 1), puluhan 1 + 8 + 7 = 16 (simpan 1), ratusan 1 + 4 + 4 = 9.",
+    "explanation": "Jumlah seluruh penonton adalah 485 + 476 = 961 orang.",
+    "difficulty": 3,
+    "check": {
+      "expr": "485 + 476",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-01-q20",
+    "skill_id": "mat-B-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "match",
+    "prompt": "Pasangkan uraian nilai tempat di kiri dengan bilangannya di kanan!",
+    "audio_text": "Pasangkan uraian nilai tempat di kiri dengan bilangannya di kanan.",
+    "options": [
+      "6 ratusan + 4 puluhan + 8 satuan=648",
+      "7 ratusan + 0 puluhan + 5 satuan=705",
+      "8 ratusan + 9 puluhan + 2 satuan=892"
+    ],
+    "answer": "6 ratusan + 4 puluhan + 8 satuan=648|7 ratusan + 0 puluhan + 5 satuan=705|8 ratusan + 9 puluhan + 2 satuan=892",
+    "hint": "Susun angka ratusan, puluhan, dan satuan secara berurutan untuk masing-masing: 648, 705, dan 892.",
+    "explanation": "Pasangan yang benar: 648, 705, dan 892.",
+    "difficulty": 3,
+    "check": {
+      "expr": "\"6 ratusan + 4 puluhan + 8 satuan=648|7 ratusan + 0 puluhan + 5 satuan=705|8 ratusan + 9 puluhan + 2 satuan=892\"",
+      "fmt": "text"
+    }
   }
 ]

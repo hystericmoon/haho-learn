@@ -1,0 +1,101 @@
+{
+  "id": "pai-C-adab-01",
+  "cp_ref": "BKPDM 020/2026:pai-C-akhlak",
+  "title": "Menjaga Lisan, Peduli, dan Rendah Hati",
+  "closing_message": "Masyaallah! Lisan yang terjaga dari ghibah, hati yang rendah hati, dan tangan yang ringan menolong sesama adalah cerminan akhlak mulia seorang muslim.",
+  "steps": [
+    {
+      "id": "pai-C-adab-01-s1",
+      "scene": "yard",
+      "characters": ["Zaid", "Salman", "Umar"],
+      "story": "Saat duduk di bangku halaman sekolah, Salman mulai membicarakan kekurangan baju dan cara bicara seorang teman kelas yang sedang tidak hadir. Beberapa anak di sekitar ikut tertawa mendengar cerita itu.",
+      "audio_text": "Di halaman sekolah, Salman mulai membicarakan kekurangan teman yang sedang tidak hadir sehingga beberapa anak tertawa. Bagaimana sikap Zaid untuk menjaga lisan?",
+      "question": "Apa yang sebaiknya kamu lakukan saat teman mulai bergunjing?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Mengajak teman berhenti membicarakan aib orang lain dengan santun dan mengalihkan ke obrolan yang baik",
+          "outcome": "Salman terdiam sejenak lalu menyadari kekeliruannya. Mereka pun membahas persiapan kerja kelompok kelas.",
+          "value_note": "Al-Qur'an melarang perbuatan ghibah, dan Rasulullah saw. berpesan agar kita berkata yang baik atau diam.",
+          "sila": "Menjaga Lisan dan Jauhi Ghibah"
+        },
+        {
+          "id": "b",
+          "label": "Mengingat kebaikan teman yang sedang dibicarakan agar suasana berubah menjadi saling menghargai",
+          "outcome": "Teman-teman ingat bahwa anak yang dibicarakan itu sering membantu piket kelas, sehingga ejekan pun terhenti.",
+          "value_note": "Membela kehormatan saudara muslim saat ia tidak ada merupakan akhlak terpuji yang sangat mulia.",
+          "sila": "Menjaga Kehormatan Sesama"
+        },
+        {
+          "id": "c",
+          "label": "Ikut menimpali cerita itu agar dianggap seru oleh teman-teman di bangku halaman",
+          "outcome": "Hati terasa gersang dan teman yang tidak hadir merasa sedih ketika mendengar kabar ejekan tersebut keesokan harinya.",
+          "value_note": "Lisan yang tajam bisa melukai perasaan jauh lebih dalam. Selalu jaga ucapan sebelum terucap.",
+          "sila": "Refleksi Adab Berbicara"
+        }
+      ]
+    },
+    {
+      "id": "pai-C-adab-01-s2",
+      "scene": "classroom",
+      "characters": ["Hafshah", "Bilal", "Aisyah"],
+      "story": "Hasil ujian matematika baru saja dibagikan. Hafshah meraih nilai tertinggi di kelas, sedangkan Bilal duduk murung karena nilainya belum tuntas meski sudah berusaha belajar semalaman.",
+      "audio_text": "Hafshah meraih nilai tertinggi di kelas, sedangkan Bilal murung karena nilainya belum tuntas. Bagaimana sikap rendah hati dan peduli yang seharusnya ditunjukkan Hafshah?",
+      "question": "Sikap apa yang mencerminkan tawaduk dan kepedulian?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Mengucap Alhamdulillah dengan rendah hati lalu menawarkan diri belajar bersama Bilal di waktu luang",
+          "outcome": "Bilal merasa bersemangat kembali dan tidak malu bertanya. Mereka belajar bersama dengan suasana penuh ukhuwah.",
+          "value_note": "Ilmu adalah karunia Allah. Sikap tawaduk membuat kita bersyukur tanpa merendahkan orang lain.",
+          "sila": "Tawaduk dan Peduli Teman"
+        },
+        {
+          "id": "b",
+          "label": "Menghibur Bilal bahwa usaha jujurnya sudah bernilai pahala dan mengajak tetap istiqamah berlatih",
+          "outcome": "Bilal tersenyum lega karena merasa dihargai usahanya dan siap mencoba memperbaiki kekeliruannya.",
+          "value_note": "Memberi semangat kepada teman yang sedang kesulitan adalah sedekah kata-kata yang menyejukkan hati.",
+          "sila": "Empati dan Saling Menguatkan"
+        },
+        {
+          "id": "c",
+          "label": "Memamerkan kertas ujian ke seluruh kelas dan mengejek soal yang dianggap sangat mudah",
+          "outcome": "Teman-teman menjauh karena merasa direndahkan dan suasana persaudaraan di kelas menjadi renggang.",
+          "value_note": "Kesombongan menjauhkan kita dari rahmat Allah dan kasih sayang teman. Rendah hati selalu lebih indah.",
+          "sila": "Refleksi Menjauhi Sifat Sombong"
+        }
+      ]
+    },
+    {
+      "id": "pai-C-adab-01-s3",
+      "scene": "beach",
+      "characters": ["Aisyah", "Maryam", "Fatimah"],
+      "story": "Pada kegiatan kerja bakti membersihkan area pantai bersama keluarga dan warga, Maryam tanpa sengaja menjatuhkan kantong sampah milik Aisyah hingga sebagian botol plastik berserakan lagi di pasir.",
+      "audio_text": "Saat kerja bakti di pantai, Maryam tidak sengaja menjatuhkan kantong sampah milik Aisyah hingga botol plastik berserakan lagi. Apa sikap yang paling mulia?",
+      "question": "Bagaimana cara menyikapi kejadian tersebut dengan lapang dada?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Tersenyum memaafkan Maryam, lalu memungut botol-botol itu bersama sambil menjaga kebersihan alam",
+          "outcome": "Maryam merasa lega dan langsung membantu lebih cepat. Area pantai kembali bersih sebelum matahari terik.",
+          "value_note": "Mudah memaafkan kesalahan tanpa sengaja menjaga ukhuwah dan merawat bumi sebagai amanah khalifah.",
+          "sila": "Lapang Dada dan Peduli Lingkungan"
+        },
+        {
+          "id": "b",
+          "label": "Menenangkan Maryam bahwa hal itu tidak disengaja dan mengajak membagi tugas mengikat kantong sampah",
+          "outcome": "Kerja bakti terasa ringan karena mereka saling menolong tanpa menyalahkan satu sama lain.",
+          "value_note": "Menahan amarah dan memaafkan adalah sifat hamba Allah yang bertakwa.",
+          "sila": "Menahan Amarah dan Memaafkan"
+        },
+        {
+          "id": "c",
+          "label": "Memarahi Maryam dengan suara keras dan membiarkannya memungut semuanya sendirian",
+          "outcome": "Suasana kerja bakti menjadi tegang dan kegiatan bersih pantai selesai lebih lama dari jadwal.",
+          "value_note": "Amarahlah yang sering memperbesar masalah kecil. Memaafkan jauh lebih menenangkan jiwa.",
+          "sila": "Refleksi Pengendalian Diri"
+        }
+      ]
+    }
+  ]
+}

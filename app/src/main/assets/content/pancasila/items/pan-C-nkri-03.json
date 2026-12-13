@@ -6,7 +6,12 @@
     "type": "mcq",
     "prompt": "Bekerja bersama-sama secara sukarela untuk mencapai tujuan bersama demi kebaikan lingkungan disebut ...",
     "audio_text": "Disebut apakah kegiatan bekerja bersama-sama secara sukarela demi kebaikan lingkungan?",
-    "options": ["Gotong royong", "Kompetisi pribadi", "Kerja lembur", "Perdebatan"],
+    "options": [
+      "Gotong royong",
+      "Kompetisi pribadi",
+      "Kerja lembur",
+      "Perdebatan"
+    ],
     "answer": "Gotong royong",
     "hint": "Tradisi khas bangsa Indonesia yang membuat pekerjaan berat terasa ringan.",
     "explanation": "Gotong royong adalah kepribadian asli bangsa Indonesia yang menekankan kerja sama tulus untuk kepentingan bersama.",
@@ -55,7 +60,12 @@
     "type": "mcq",
     "prompt": "Sikap dan perilaku warga negara yang dijiwai kecintaan kepada NKRI untuk menjaga keutuhan bangsa disebut ...",
     "audio_text": "Disebut apakah sikap warga negara yang dijiwai kecintaan kepada NKRI untuk menjaga keutuhan bangsa?",
-    "options": ["Bela negara", "Pariwisata", "Perdagangan", "Olahraga"],
+    "options": [
+      "Bela negara",
+      "Pariwisata",
+      "Perdagangan",
+      "Olahraga"
+    ],
     "answer": "Bela negara",
     "hint": "Bela negara bukan hanya tugas tentara, melainkan kewajiban seluruh warga sesuai perannya.",
     "explanation": "Bela negara adalah tekad, sikap, dan tindakan warga negara yang mencintai tanah air untuk menjaga persatuan dan kedaulatan NKRI.",
@@ -166,7 +176,13 @@
     "answer": "Karena gotong royong sejati selalu bertujuan pada kebaikan, kejujuran, dan kemanfaatan bersama",
     "hint": "Kerja sama dalam perbuatan curang merugikan diri sendiri dan orang lain.",
     "explanation": "Gotong royong berlandaskan nilai moral Pancasila sehingga hanya dilakukan untuk tujuan yang baik dan jujur.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-C-nkri-03-q11",
@@ -342,6 +358,14 @@
     "answer": "Warga saling mengenal dan percaya lewat kerja sama di lingkungan,Lingkungan sekitar menjadi bersih aman dan nyaman ditinggali,Persatuan dan ketahanan bangsa Indonesia semakin kokoh",
     "hint": "Mulai dari interaksi warga, hasil nyata di kampung, hingga dampaknya bagi seluruh Indonesia.",
     "explanation": "Kerja sama harian membangun kepercayaan warga, menciptakan lingkungan nyaman, dan memperkokoh persatuan NKRI.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "1. Bintang • 2. Rantai",
+        "3. Pohon Beringin • 4. Kepala Banteng",
+        "5. Padi dan Kapas"
+      ]
+    }
   }
 ]

@@ -354,6 +354,10 @@
     "answer": "Tekun mempelajari sains dan teknologi dunia sambil menumbuhkan kepedulian memajukan masyarakat Indonesia",
     "hint": "Berpikir global berarti terbuka pada ilmu dunia, sedangkan berakar kebangsaan berarti berkarya bagi negeri.",
     "explanation": "Pelajar masa depan memadukan penguasaan ilmu pengetahuan global dengan karakter Pancasila untuk memberi manfaat bagi sesama di tanah air.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   }
 ]

@@ -13,12 +13,16 @@
       "10"
     ],
     "answer": "6",
-    "hint": "Bayangkan kotak atau dadu, lalu hitung satu per satu.",
+    "hint": "Untuk sebuah kubus, bayangkan kotak atau dadu, lalu hitung satu per satu. Cek pilihan seperti 8 dan 6.",
     "explanation": "Kubus dan balok sama-sama memiliki 6 sisi, 12 rusuk, dan 8 titik sudut. Jadi jawabannya 6.",
     "difficulty": 1,
     "check": {
       "expr": "6",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -35,12 +39,16 @@
       "14"
     ],
     "answer": "8",
-    "hint": "Bayangkan kotak atau dadu, lalu hitung satu per satu.",
+    "hint": "Untuk sebuah kubus, bayangkan kotak atau dadu, lalu hitung satu per satu. Cek pilihan seperti 8 dan 12.",
     "explanation": "Kubus dan balok sama-sama memiliki 6 sisi, 12 rusuk, dan 8 titik sudut. Jadi jawabannya 8.",
     "difficulty": 1,
     "check": {
       "expr": "8",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -52,12 +60,16 @@
     "audio_text": "Sebuah kubus memiliki titik-titik rusuk.",
     "options": [],
     "answer": "12",
-    "hint": "Bayangkan kotak atau dadu, lalu hitung satu per satu.",
+    "hint": "Untuk sebuah kubus, bayangkan kotak atau dadu, lalu hitung satu per satu.",
     "explanation": "Kubus dan balok sama-sama memiliki 6 sisi, 12 rusuk, dan 8 titik sudut. Jadi jawabannya 12.",
     "difficulty": 1,
     "check": {
       "expr": "12",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -74,12 +86,16 @@
       "14"
     ],
     "answer": "6",
-    "hint": "Bayangkan kotak atau dadu, lalu hitung satu per satu.",
+    "hint": "Untuk sebuah balok, bayangkan kotak atau dadu, lalu hitung satu per satu. Cek pilihan seperti 10 dan 8.",
     "explanation": "Kubus dan balok sama-sama memiliki 6 sisi, 12 rusuk, dan 8 titik sudut. Jadi jawabannya 6.",
     "difficulty": 1,
     "check": {
       "expr": "6",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -96,12 +112,16 @@
       "8"
     ],
     "answer": "8",
-    "hint": "Bayangkan kotak atau dadu, lalu hitung satu per satu.",
+    "hint": "Untuk sebuah balok, bayangkan kotak atau dadu, lalu hitung satu per satu. Cek pilihan seperti 12 dan 6.",
     "explanation": "Kubus dan balok sama-sama memiliki 6 sisi, 12 rusuk, dan 8 titik sudut. Jadi jawabannya 8.",
     "difficulty": 1,
     "check": {
       "expr": "8",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -118,12 +138,16 @@
       "4"
     ],
     "answer": "12",
-    "hint": "Bayangkan kotak atau dadu, lalu hitung satu per satu.",
+    "hint": "Untuk sebuah balok, bayangkan kotak atau dadu, lalu hitung satu per satu. Cek pilihan seperti 14 dan 10.",
     "explanation": "Kubus dan balok sama-sama memiliki 6 sisi, 12 rusuk, dan 8 titik sudut. Jadi jawabannya 12.",
     "difficulty": 1,
     "check": {
       "expr": "12",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -140,12 +164,16 @@
       "18 cm²"
     ],
     "answer": "81 cm²",
-    "hint": "Satu sisi kubus berbentuk persegi.",
+    "hint": "Perhatikan angka 9 pada soal: satu sisi kubus berbentuk persegi.",
     "explanation": "Luas persegi = sisi × sisi = 9 × 9 = 81 cm².",
     "difficulty": 1,
     "check": {
       "expr": "9*9",
       "fmt": "unit:cm²"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -157,12 +185,16 @@
     "audio_text": "Sebuah kubus mempunyai rusuk empat sentimeter. Luas satu sisinya adalah titik-titik sentimeter persegi.",
     "options": [],
     "answer": "16",
-    "hint": "Satu sisi kubus berbentuk persegi.",
+    "hint": "Perhatikan angka 4 pada soal: satu sisi kubus berbentuk persegi.",
     "explanation": "Luas persegi = sisi × sisi = 4 × 4 = 16 cm².",
     "difficulty": 1,
     "check": {
       "expr": "4*4",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -179,12 +211,16 @@
       "25 cm²"
     ],
     "answer": "25 cm²",
-    "hint": "Satu sisi kubus berbentuk persegi.",
+    "hint": "Perhatikan angka 5 pada soal: satu sisi kubus berbentuk persegi.",
     "explanation": "Luas persegi = sisi × sisi = 5 × 5 = 25 cm².",
     "difficulty": 1,
     "check": {
       "expr": "5*5",
       "fmt": "unit:cm²"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -201,12 +237,16 @@
       "14 cm²"
     ],
     "answer": "49 cm²",
-    "hint": "Satu sisi kubus berbentuk persegi.",
+    "hint": "Perhatikan angka 7 pada soal: satu sisi kubus berbentuk persegi.",
     "explanation": "Luas persegi = sisi × sisi = 7 × 7 = 49 cm².",
     "difficulty": 1,
     "check": {
       "expr": "7*7",
       "fmt": "unit:cm²"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -223,12 +263,16 @@
       "64 cm"
     ],
     "answer": "96 cm",
-    "hint": "Kubus memiliki 12 rusuk yang sama panjang.",
+    "hint": "Perhatikan angka 8 pada soal: kubus memiliki 12 rusuk yang sama panjang.",
     "explanation": "12 × 8 = 96 cm.",
     "difficulty": 1,
     "check": {
       "expr": "12*8",
       "fmt": "unit:cm"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -245,12 +289,16 @@
       "66 cm"
     ],
     "answer": "132 cm",
-    "hint": "Kubus memiliki 12 rusuk yang sama panjang.",
+    "hint": "Perhatikan angka 11 pada soal: kubus memiliki 12 rusuk yang sama panjang.",
     "explanation": "12 × 11 = 132 cm.",
     "difficulty": 1,
     "check": {
       "expr": "12*11",
       "fmt": "unit:cm"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -267,12 +315,16 @@
       "180 cm"
     ],
     "answer": "180 cm",
-    "hint": "Kubus memiliki 12 rusuk yang sama panjang.",
+    "hint": "Perhatikan angka 15 pada soal: kubus memiliki 12 rusuk yang sama panjang.",
     "explanation": "12 × 15 = 180 cm.",
     "difficulty": 1,
     "check": {
       "expr": "12*15",
       "fmt": "unit:cm"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -295,6 +347,10 @@
     "check": {
       "expr": "4*(20+15+5)",
       "fmt": "unit:cm"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -311,12 +367,16 @@
       "4"
     ],
     "answer": "4",
-    "hint": "Dalam satu deret empat persegi, persegi pertama berhadapan dengan ketiga, dan kedua dengan keempat. Persegi atas berhadapan dengan persegi bawah.",
+    "hint": "Gabungkan panjang benda pertama (1) dan benda kedua (2) dengan penjumlahan.",
     "explanation": "Sisi yang berhadapan dengan sisi 6 adalah sisi 4.",
     "difficulty": 2,
     "check": {
       "expr": "4",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "persegi"
     }
   },
   {
@@ -333,12 +393,16 @@
       "4"
     ],
     "answer": "6",
-    "hint": "Dalam satu deret empat persegi, persegi pertama berhadapan dengan ketiga, dan kedua dengan keempat. Persegi atas berhadapan dengan persegi bawah.",
+    "hint": "Gabungkan panjang benda pertama (5) dan benda kedua (6) dengan penjumlahan.",
     "explanation": "Sisi yang berhadapan dengan sisi 2 adalah sisi 6.",
     "difficulty": 2,
     "check": {
       "expr": "6",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "persegi"
     }
   },
   {
@@ -355,12 +419,16 @@
       "5"
     ],
     "answer": "2",
-    "hint": "Dalam satu deret empat persegi, persegi pertama berhadapan dengan ketiga, dan kedua dengan keempat. Persegi atas berhadapan dengan persegi bawah.",
+    "hint": "Gabungkan panjang benda pertama (2) dan benda kedua (1) dengan penjumlahan.",
     "explanation": "Sisi yang berhadapan dengan sisi 6 adalah sisi 2.",
     "difficulty": 2,
     "check": {
       "expr": "2",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "persegi"
     }
   },
   {
@@ -377,12 +445,16 @@
       "5"
     ],
     "answer": "6",
-    "hint": "Dalam satu deret empat persegi, persegi pertama berhadapan dengan ketiga, dan kedua dengan keempat. Persegi atas berhadapan dengan persegi bawah.",
+    "hint": "Gabungkan panjang benda pertama (6) dan benda kedua (5) dengan penjumlahan.",
     "explanation": "Sisi yang berhadapan dengan sisi 1 adalah sisi 6.",
     "difficulty": 2,
     "check": {
       "expr": "6",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "persegi"
     }
   },
   {
@@ -394,12 +466,16 @@
     "audio_text": "Luas permukaan kubus dengan panjang rusuk sembilan sentimeter adalah titik-titik sentimeter persegi.",
     "options": [],
     "answer": "486",
-    "hint": "Kubus punya 6 sisi persegi yang sama.",
+    "hint": "Kubus rusuk 9 cm punya 6 sisi persegi; hitung luas 1 sisi (9 × 9) lalu kali 6.",
     "explanation": "6 × 9 × 9 = 486 cm².",
     "difficulty": 2,
     "check": {
       "expr": "6*9*9",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -411,12 +487,16 @@
     "audio_text": "Luas permukaan kubus dengan panjang rusuk delapan sentimeter adalah titik-titik sentimeter persegi.",
     "options": [],
     "answer": "384",
-    "hint": "Kubus punya 6 sisi persegi yang sama.",
+    "hint": "Kubus rusuk 8 cm punya 6 sisi persegi; hitung luas 1 sisi (8 × 8) lalu kali 6.",
     "explanation": "6 × 8 × 8 = 384 cm².",
     "difficulty": 2,
     "check": {
       "expr": "6*8*8",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -433,12 +513,16 @@
       "169 cm²"
     ],
     "answer": "1.014 cm²",
-    "hint": "Kubus punya 6 sisi persegi yang sama.",
+    "hint": "Kubus rusuk 13 cm punya 6 sisi persegi; hitung luas 1 sisi (13 × 13) lalu kali 6.",
     "explanation": "6 × 13 × 13 = 1.014 cm².",
     "difficulty": 2,
     "check": {
       "expr": "6*13*13",
       "fmt": "unit:cm²"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -455,12 +539,16 @@
       "64 cm²"
     ],
     "answer": "96 cm²",
-    "hint": "Kubus punya 6 sisi persegi yang sama.",
+    "hint": "Kubus rusuk 4 cm punya 6 sisi persegi; hitung luas 1 sisi (4 × 4) lalu kali 6.",
     "explanation": "6 × 4 × 4 = 96 cm².",
     "difficulty": 2,
     "check": {
       "expr": "6*4*4",
       "fmt": "unit:cm²"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -477,12 +565,16 @@
       "294 cm²"
     ],
     "answer": "294 cm²",
-    "hint": "Kubus punya 6 sisi persegi yang sama.",
+    "hint": "Kubus rusuk 7 cm punya 6 sisi persegi; hitung luas 1 sisi (7 × 7) lalu kali 6.",
     "explanation": "6 × 7 × 7 = 294 cm².",
     "difficulty": 2,
     "check": {
       "expr": "6*7*7",
       "fmt": "unit:cm²"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -494,12 +586,16 @@
     "audio_text": "Luas permukaan kubus dengan panjang rusuk enam sentimeter adalah titik-titik sentimeter persegi.",
     "options": [],
     "answer": "216",
-    "hint": "Kubus punya 6 sisi persegi yang sama.",
+    "hint": "Kubus rusuk 6 cm punya 6 sisi persegi; hitung luas 1 sisi (6 × 6) lalu kali 6.",
     "explanation": "6 × 6 × 6 = 216 cm².",
     "difficulty": 2,
     "check": {
       "expr": "6*6*6",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -511,12 +607,16 @@
     "audio_text": "Balok berukuran panjang tujuh belas sentimeter, lebar lima sentimeter, dan tinggi lima sentimeter. Luas permukaan balok itu titik-titik sentimeter persegi.",
     "options": [],
     "answer": "390",
-    "hint": "Hitung tiga pasang sisi yang sama: alas-atas, depan-belakang, kiri-kanan.",
+    "hint": "Untuk balok 17 × 5 × 5, hitung luas tiga pasang sisi yang berbeda, jumlahkan, lalu kali 2.",
     "explanation": "2 × (17×5 + 17×5 + 5×5) = 390 cm².",
     "difficulty": 2,
     "check": {
       "expr": "2*(17*5+17*5+5*5)",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -533,12 +633,16 @@
       "504 cm²"
     ],
     "answer": "396 cm²",
-    "hint": "Hitung tiga pasang sisi yang sama: alas-atas, depan-belakang, kiri-kanan.",
+    "hint": "Untuk balok 6 × 12 × 7, hitung luas tiga pasang sisi yang berbeda, jumlahkan, lalu kali 2.",
     "explanation": "2 × (6×12 + 6×7 + 12×7) = 396 cm².",
     "difficulty": 2,
     "check": {
       "expr": "2*(6*12+6*7+12*7)",
       "fmt": "unit:cm²"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -555,12 +659,16 @@
       "64 cm²"
     ],
     "answer": "584 cm²",
-    "hint": "Hitung tiga pasang sisi yang sama: alas-atas, depan-belakang, kiri-kanan.",
+    "hint": "Untuk balok 18 × 10 × 4, hitung luas tiga pasang sisi yang berbeda, jumlahkan, lalu kali 2.",
     "explanation": "2 × (18×10 + 18×4 + 10×4) = 584 cm².",
     "difficulty": 2,
     "check": {
       "expr": "2*(18*10+18*4+10*4)",
       "fmt": "unit:cm²"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -577,12 +685,16 @@
       "297 cm²"
     ],
     "answer": "594 cm²",
-    "hint": "Hitung tiga pasang sisi yang sama: alas-atas, depan-belakang, kiri-kanan.",
+    "hint": "Untuk balok 9 × 12 × 9, hitung luas tiga pasang sisi yang berbeda, jumlahkan, lalu kali 2.",
     "explanation": "2 × (9×12 + 9×9 + 12×9) = 594 cm².",
     "difficulty": 2,
     "check": {
       "expr": "2*(9*12+9*9+12*9)",
       "fmt": "unit:cm²"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -594,12 +706,16 @@
     "audio_text": "Balok berukuran panjang tujuh sentimeter, lebar tujuh sentimeter, dan tinggi delapan sentimeter. Luas permukaan balok itu titik-titik sentimeter persegi.",
     "options": [],
     "answer": "322",
-    "hint": "Hitung tiga pasang sisi yang sama: alas-atas, depan-belakang, kiri-kanan.",
+    "hint": "Untuk balok 7 × 7 × 8, hitung luas tiga pasang sisi yang berbeda, jumlahkan, lalu kali 2.",
     "explanation": "2 × (7×7 + 7×8 + 7×8) = 322 cm².",
     "difficulty": 2,
     "check": {
       "expr": "2*(7*7+7*8+7*8)",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -611,12 +727,16 @@
     "audio_text": "Balok berukuran panjang empat belas sentimeter, lebar dua belas sentimeter, dan tinggi tujuh sentimeter. Luas permukaan balok itu titik-titik sentimeter persegi.",
     "options": [],
     "answer": "700",
-    "hint": "Hitung tiga pasang sisi yang sama: alas-atas, depan-belakang, kiri-kanan.",
+    "hint": "Untuk balok 14 × 12 × 7, hitung luas tiga pasang sisi yang berbeda, jumlahkan, lalu kali 2.",
     "explanation": "2 × (14×12 + 14×7 + 12×7) = 700 cm².",
     "difficulty": 2,
     "check": {
       "expr": "2*(14*12+14*7+12*7)",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -633,12 +753,16 @@
       "3.451 cm²"
     ],
     "answer": "5.530 cm²",
-    "hint": "Tanpa tutup berarti hanya ada 5 sisi.",
+    "hint": "Perhatikan angka 49 dan 28 pada soal: tanpa tutup berarti hanya ada 5 sisi.",
     "explanation": "Alas 49×28 ditambah 4 sisi tegak 2×(49×27 + 28×27) = 5.530 cm².",
     "difficulty": 3,
     "check": {
       "expr": "49*28+2*(49*27+28*27)",
       "fmt": "unit:cm²"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -661,6 +785,10 @@
     "check": {
       "expr": "5*44*44",
       "fmt": "unit:cm²"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -677,12 +805,16 @@
       "Rp240.000"
     ],
     "answer": "Rp2.400",
-    "hint": "Cari luas permukaan, lalu bagi 100 cm² dan kalikan harga.",
+    "hint": "Ingat jumlah rusuk atau sifat bangun pada soal (Kotak kayu kubus berusuk 20 cm dicat seluruh...), lalu hitung dengan teliti.",
     "explanation": "Luas permukaan = 2.400 cm². 2.400 : 100 = 24. 24 × Rp100 = Rp2.400.",
     "difficulty": 3,
     "check": {
       "expr": "6*20*20//100*100",
       "fmt": "rp"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -699,12 +831,16 @@
       "Rp28.800"
     ],
     "answer": "Rp28.800",
-    "hint": "Cari luas permukaan, lalu bagi 100 cm² dan kalikan harga.",
+    "hint": "Ingat jumlah rusuk atau sifat bangun pada soal (Kotak kayu kubus berusuk 40 cm dicat seluruh...), lalu hitung dengan teliti.",
     "explanation": "Luas permukaan = 9.600 cm². 9.600 : 100 = 96. 96 × Rp300 = Rp28.800.",
     "difficulty": 3,
     "check": {
       "expr": "6*40*40//100*300",
       "fmt": "rp"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -721,12 +857,16 @@
       "2.411 cm²"
     ],
     "answer": "3.741 cm²",
-    "hint": "Tanpa tutup berarti hanya ada 5 sisi.",
+    "hint": "Perhatikan angka 47 dan 23 pada soal: tanpa tutup berarti hanya ada 5 sisi.",
     "explanation": "Alas 47×23 ditambah 4 sisi tegak 2×(47×19 + 23×19) = 3.741 cm².",
     "difficulty": 3,
     "check": {
       "expr": "47*23+2*(47*19+23*19)",
       "fmt": "unit:cm²"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -743,12 +883,16 @@
       "3.890 cm²"
     ],
     "answer": "5.978 cm²",
-    "hint": "Tanpa tutup berarti hanya ada 5 sisi.",
+    "hint": "Perhatikan angka 53 dan 34 pada soal: tanpa tutup berarti hanya ada 5 sisi.",
     "explanation": "Alas 53×34 ditambah 4 sisi tegak 2×(53×24 + 34×24) = 5.978 cm².",
     "difficulty": 3,
     "check": {
       "expr": "53*34+2*(53*24+34*24)",
       "fmt": "unit:cm²"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -765,12 +909,16 @@
       "22 cm"
     ],
     "answer": "15 cm",
-    "hint": "Kubus punya 12 rusuk sama panjang.",
+    "hint": "Perhatikan angka 180 pada soal: kubus punya 12 rusuk sama panjang.",
     "explanation": "180 : 12 = 15 cm.",
     "difficulty": 3,
     "check": {
       "expr": "180//12",
       "fmt": "unit:cm"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -782,12 +930,16 @@
     "audio_text": "Luas satu sisi sebuah kubus adalah empat puluh sembilan sentimeter persegi. Panjang rusuk kubus itu titik-titik sentimeter.",
     "options": [],
     "answer": "7",
-    "hint": "Sisi kubus berbentuk persegi. Cari bilangan yang jika dikali dirinya sendiri hasilnya sama dengan luas.",
+    "hint": "Perhatikan angka 49 pada soal: sisi kubus berbentuk persegi. Cari bilangan yang jika dikali dirinya sendiri hasilnya sama dengan luas.",
     "explanation": "7 × 7 = 49, jadi rusuknya 7 cm.",
     "difficulty": 3,
     "check": {
       "expr": "7",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -799,12 +951,16 @@
     "audio_text": "Jumlah panjang seluruh rusuk sebuah kubus adalah seratus lima puluh enam sentimeter. Panjang satu rusuknya titik-titik sentimeter.",
     "options": [],
     "answer": "13",
-    "hint": "Kubus punya 12 rusuk sama panjang.",
+    "hint": "Perhatikan angka 156 pada soal: kubus punya 12 rusuk sama panjang.",
     "explanation": "156 : 12 = 13 cm.",
     "difficulty": 3,
     "check": {
       "expr": "156//12",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -816,12 +972,16 @@
     "audio_text": "Luas satu sisi sebuah kubus adalah seratus enam puluh sembilan sentimeter persegi. Panjang rusuk kubus itu titik-titik sentimeter.",
     "options": [],
     "answer": "13",
-    "hint": "Sisi kubus berbentuk persegi. Cari bilangan yang jika dikali dirinya sendiri hasilnya sama dengan luas.",
+    "hint": "Perhatikan angka 169 pada soal: sisi kubus berbentuk persegi. Cari bilangan yang jika dikali dirinya sendiri hasilnya sama dengan luas.",
     "explanation": "13 × 13 = 169, jadi rusuknya 13 cm.",
     "difficulty": 3,
     "check": {
       "expr": "13",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   }
 ]

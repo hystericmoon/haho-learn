@@ -105,7 +105,13 @@
     "answer": "shorter",
     "hint": "Panjang 10 cm lebih pendek daripada 15 cm.",
     "explanation": "Pensil Siti lebih pendek daripada pensilku, jadi jawabannya shorter.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "mint",
+      "badge_text": "Classroom",
+      "subtitle": "Benda di Kelas"
+    }
   },
   {
     "id": "eng-C-07-q7",
@@ -285,7 +291,13 @@
     "answer": "Udin,is,the tallest,student.",
     "hint": "Mulai dengan nama siswa (Udin) + is + the tallest + student.",
     "explanation": "Kalimat yang benar adalah \"Udin is the tallest student.\" (Udin adalah murid yang paling tinggi.).",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "mint",
+      "badge_text": "Classroom",
+      "subtitle": "Benda di Kelas"
+    }
   },
   {
     "id": "eng-C-07-q17",

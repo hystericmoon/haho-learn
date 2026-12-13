@@ -6,7 +6,12 @@
     "type": "mcq",
     "prompt": "Manakah di bawah ini yang termasuk makhluk hidup?",
     "audio_text": "Manakah di bawah ini yang termasuk makhluk hidup? Pilih: Pohon mangga, Batu sungai, Meja kayu, atau Pensil warna.",
-    "options": ["Pohon mangga", "Batu sungai", "Meja kayu", "Pensil warna"],
+    "options": [
+      "Pohon mangga",
+      "Batu sungai",
+      "Meja kayu",
+      "Pensil warna"
+    ],
     "answer": "Pohon mangga",
     "hint": "Makhluk hidup dapat tumbuh makin besar dan butuh air.",
     "explanation": "Pohon mangga adalah tumbuhan yang merupakan makhluk hidup karena dapat tumbuh dan membutuhkan air.",
@@ -19,7 +24,12 @@
     "type": "mcq",
     "prompt": "Manakah di bawah ini yang termasuk benda tak hidup?",
     "audio_text": "Manakah di bawah ini yang termasuk benda tak hidup? Pilih: Kursi plastik, Ikan mas, Bunga mawar, atau Burung pipit.",
-    "options": ["Kursi plastik", "Ikan mas", "Bunga mawar", "Burung pipit"],
+    "options": [
+      "Kursi plastik",
+      "Ikan mas",
+      "Bunga mawar",
+      "Burung pipit"
+    ],
     "answer": "Kursi plastik",
     "hint": "Benda tak hidup tidak bernapas dan tidak tumbuh besar.",
     "explanation": "Kursi plastik adalah benda tak hidup buatan manusia.",
@@ -32,7 +42,12 @@
     "type": "mcq",
     "prompt": "Salah satu ciri makhluk hidup adalah membutuhkan ... untuk bertahan hidup.",
     "audio_text": "Salah satu ciri makhluk hidup adalah membutuhkan apa untuk bertahan hidup? Pilih: Air dan makanan, Tas sekolah, Sepatu roda, atau Payung.",
-    "options": ["Air dan makanan", "Tas sekolah", "Sepatu roda", "Payung"],
+    "options": [
+      "Air dan makanan",
+      "Tas sekolah",
+      "Sepatu roda",
+      "Payung"
+    ],
     "answer": "Air dan makanan",
     "hint": "Manusia, hewan, dan tumbuhan sama-sama membutuhkannya.",
     "explanation": "Semua makhluk hidup memerlukan air dan nutrisi atau makanan agar tetap hidup.",
@@ -45,11 +60,20 @@
     "type": "mcq",
     "prompt": "Biji kacang hijau yang ditanam dan disiram akan tumbuh menjadi kecambah lalu tanaman tinggi. Hal ini menunjukkan makhluk hidup dapat ...",
     "audio_text": "Biji kacang hijau yang disiram makin lama makin tinggi. Ini menunjukkan makhluk hidup dapat apa? Pilih: Tumbuh, Membeku, Padam, atau Pecah.",
-    "options": ["Tumbuh", "Membeku", "Padam", "Pecah"],
+    "options": [
+      "Tumbuh",
+      "Membeku",
+      "Padam",
+      "Pecah"
+    ],
     "answer": "Tumbuh",
     "hint": "Dari kecil menjadi besar dan tinggi.",
     "explanation": "Tumbuh dari kecil menjadi besar adalah ciri utama makhluk hidup.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-A-03-q5",
@@ -58,11 +82,20 @@
     "type": "mcq",
     "prompt": "Bagian tumbuhan yang biasanya berada di dalam tanah untuk menyerap air adalah ...",
     "audio_text": "Bagian tumbuhan yang berada di dalam tanah untuk menyerap air adalah apa? Pilih: Akar, Daun, Bunga, atau Buah.",
-    "options": ["Akar", "Daun", "Bunga", "Buah"],
+    "options": [
+      "Akar",
+      "Daun",
+      "Bunga",
+      "Buah"
+    ],
     "answer": "Akar",
     "hint": "Juga menguatkan pohon agar tidak mudah tumbang.",
     "explanation": "Akar menyerap air dari tanah dan menopang tumbuhan berdiri kokoh.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-A-03-q6",
@@ -71,11 +104,20 @@
     "type": "mcq",
     "prompt": "Bagian tumbuhan yang umumnya berwarna hijau dan menangkap cahaya matahari adalah ...",
     "audio_text": "Bagian tumbuhan yang berwarna hijau dan menangkap cahaya matahari adalah apa? Pilih: Daun, Akar, Biji, atau Tanah.",
-    "options": ["Daun", "Akar", "Biji", "Tanah"],
+    "options": [
+      "Daun",
+      "Akar",
+      "Biji",
+      "Tanah"
+    ],
     "answer": "Daun",
     "hint": "Tumbuh di ranting-ranting pohon.",
     "explanation": "Daun hijau membantu tumbuhan membuat makanannya dengan cahaya matahari.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-A-03-q7",
@@ -93,7 +135,11 @@
     "answer": "Cahaya matahari",
     "hint": "Datang dari langit pada siang hari.",
     "explanation": "Tumbuhan membutuhkan cahaya matahari, air, dan udara untuk tumbuh sehat.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-A-03-q8",
@@ -102,7 +148,12 @@
     "type": "mcq",
     "prompt": "Tiga kelompok besar makhluk hidup di bumi adalah manusia, hewan, dan ...",
     "audio_text": "Tiga kelompok makhluk hidup di bumi adalah manusia, hewan, dan apa? Pilih: Tumbuhan, Batu, Pasir, atau Besi.",
-    "options": ["Tumbuhan", "Batu", "Pasir", "Besi"],
+    "options": [
+      "Tumbuhan",
+      "Batu",
+      "Pasir",
+      "Besi"
+    ],
     "answer": "Tumbuhan",
     "hint": "Contohnya rumput, bunga, dan pohon kelapa.",
     "explanation": "Manusia, hewan, dan tumbuhan adalah makhluk hidup ciptaan Allah.",
@@ -124,7 +175,11 @@
     "answer": "Layu dan kering",
     "hint": "Tanaman sangat butuh air secara teratur.",
     "explanation": "Tanpa air, tumbuhan akan layu lalu kering.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-A-03-q10",
@@ -151,7 +206,12 @@
     "type": "mcq",
     "prompt": "Tempat hidup alami ikan mas dan teratai adalah di ...",
     "audio_text": "Tempat hidup alami ikan mas dan teratai adalah di mana? Pilih: Air, Gurun pasir, Atas awan, atau Dalam lemari.",
-    "options": ["Air", "Gurun pasir", "Atas awan", "Dalam lemari"],
+    "options": [
+      "Air",
+      "Gurun pasir",
+      "Atas awan",
+      "Dalam lemari"
+    ],
     "answer": "Air",
     "hint": "Ikan berenang dan teratai mengapung di kolam.",
     "explanation": "Ikan dan tanaman teratai hidup di lingkungan air.",
@@ -173,7 +233,11 @@
     "answer": "Menyiram secukupnya dan meletakkannya di tempat bercahaya",
     "hint": "Tanaman perlu air bersih dan sinar matahari.",
     "explanation": "Air bersih dan sinar matahari membuat tanaman tumbuh segar dan berbunga.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-A-03-q13",
@@ -207,7 +271,11 @@
     "answer": "Akar=Menyerap air dari tanah|Batang=Menopang dahan dan daun|Daun=Menangkap cahaya matahari",
     "hint": "Mulai dari bawah tanah ke bagian atas pohon.",
     "explanation": "Akar menyerap air, batang menopang, dan daun menangkap cahaya matahari.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-A-03-q15",
@@ -224,7 +292,11 @@
     "answer": "Biji kacang ditanam,Tunas kecil muncul,Tanaman berdaun lebat",
     "hint": "Dimulai dari biji, lalu tunas kecil, lalu tumbuh besar.",
     "explanation": "Tumbuhan tumbuh bertahap dari biji menjadi tunas lalu tanaman dewasa.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-A-03-q16",
@@ -233,7 +305,11 @@
     "type": "order",
     "prompt": "Urutkan bagian pohon dari bawah ke atas!",
     "audio_text": "Urutkan bagian pohon dari bawah ke atas: Daun, Akar, Batang.",
-    "options": ["Daun", "Akar", "Batang"],
+    "options": [
+      "Daun",
+      "Akar",
+      "Batang"
+    ],
     "answer": "Akar,Batang,Daun",
     "hint": "Akar di dalam tanah, lalu batang tegak, lalu daun di atas.",
     "explanation": "Dari bawah ke atas, susunannya adalah akar, batang, dan daun.",
@@ -273,7 +349,11 @@
     "answer": "Pot A karena mendapat cahaya matahari",
     "hint": "Ingat kebutuhan utama daun hijau.",
     "explanation": "Tanaman di tempat terang tetap segar karena mendapatkan cahaya matahari untuk membuat makanan.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-A-03-q19",

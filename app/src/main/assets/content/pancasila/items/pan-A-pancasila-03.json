@@ -6,11 +6,24 @@
     "type": "mcq",
     "prompt": "Simbol bintang emas pada perisai Garuda Pancasila melambangkan sila ke-...",
     "audio_text": "Simbol bintang emas pada perisai Garuda Pancasila melambangkan sila ke berapa? Pilih: Kesatu, Kedua, Ketiga, atau Keempat.",
-    "options": ["Kesatu", "Kedua", "Ketiga", "Keempat"],
+    "options": [
+      "Kesatu",
+      "Kedua",
+      "Ketiga",
+      "Keempat"
+    ],
     "answer": "Kesatu",
     "hint": "Bintang bercahaya melambangkan Ketuhanan Yang Maha Esa.",
     "explanation": "Bintang emas di tengah perisai melambangkan sila kesatu, Ketuhanan Yang Maha Esa.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "1. Bintang • 2. Rantai",
+        "3. Pohon Beringin • 4. Kepala Banteng",
+        "5. Padi dan Kapas"
+      ]
+    }
   },
   {
     "id": "pan-A-pancasila-03-q2",
@@ -28,7 +41,15 @@
     "answer": "Manusia saling membutuhkan dan menolong",
     "hint": "Mata rantai terhubung erat karena manusia hidup bersama.",
     "explanation": "Rantai emas yang saling menyambung bermakna manusia saling terhubung, menyayangi, dan menolong.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "1. Bintang • 2. Rantai",
+        "3. Pohon Beringin • 4. Kepala Banteng",
+        "5. Padi dan Kapas"
+      ]
+    }
   },
   {
     "id": "pan-A-pancasila-03-q3",
@@ -46,7 +67,15 @@
     "answer": "Tempat berteduh dan bersatu bagi semua",
     "hint": "Akar pohon beringin kuat dan daunnya menaungi banyak orang.",
     "explanation": "Pohon beringin melambangkan negara Indonesia sebagai tempat berteduh dan bersatu seluruh rakyat.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "1. Bintang • 2. Rantai",
+        "3. Pohon Beringin • 4. Kepala Banteng",
+        "5. Padi dan Kapas"
+      ]
+    }
   },
   {
     "id": "pan-A-pancasila-03-q4",
@@ -64,7 +93,15 @@
     "answer": "Suka berkumpul seperti orang bermusyawarah",
     "hint": "Saat bermusyawarah, keluarga atau warga berkumpul membicarakan keputusan.",
     "explanation": "Banteng adalah hewan sosial yang suka berkumpul, melambangkan kebiasaan bermusyawarah.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "1. Bintang • 2. Rantai",
+        "3. Pohon Beringin • 4. Kepala Banteng",
+        "5. Padi dan Kapas"
+      ]
+    }
   },
   {
     "id": "pan-A-pancasila-03-q5",
@@ -82,7 +119,15 @@
     "answer": "Pangan dan sandang",
     "hint": "Padi diolah menjadi beras untuk makan, kapas diolah menjadi kain untuk pakaian.",
     "explanation": "Padi melambangkan pangan (makanan) dan kapas melambangkan sandang (pakaian) bagi keadilan sosial.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "1. Bintang • 2. Rantai",
+        "3. Pohon Beringin • 4. Kepala Banteng",
+        "5. Padi dan Kapas"
+      ]
+    }
   },
   {
     "id": "pan-A-pancasila-03-q6",
@@ -109,7 +154,12 @@
     "type": "mcq",
     "prompt": "Saat ibu sedang sakit, Dito membantu membawakan air minum dan merawat ibu dengan sabar. Perilaku Dito sesuai simbol ...",
     "audio_text": "Saat ibu sedang sakit, Dito membantu membawakan air minum dan merawat ibu dengan sabar. Perilaku Dito sesuai simbol apa? Pilih: Rantai emas, Bintang emas, Kepala banteng, atau Pohon beringin.",
-    "options": ["Rantai emas", "Bintang emas", "Kepala banteng", "Pohon beringin"],
+    "options": [
+      "Rantai emas",
+      "Bintang emas",
+      "Kepala banteng",
+      "Pohon beringin"
+    ],
     "answer": "Rantai emas",
     "hint": "Simbol ini melambangkan sila kedua tentang kasih sayang dan menolong sesama.",
     "explanation": "Merawat ibu yang sedang sakit mencerminkan sila kedua yang bersimbol rantai emas.",
@@ -149,7 +199,15 @@
     "answer": "Laki-laki dan perempuan saling menghormati",
     "hint": "Mata rantai segi empat melambangkan laki-laki dan lingkaran melambangkan perempuan.",
     "explanation": "Mata rantai segi empat dan lingkaran melambangkan laki-laki dan perempuan yang setara dan saling menolong.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "1. Bintang • 2. Rantai",
+        "3. Pohon Beringin • 4. Kepala Banteng",
+        "5. Padi dan Kapas"
+      ]
+    }
   },
   {
     "id": "pan-A-pancasila-03-q10",
@@ -309,7 +367,15 @@
     "answer": "Walau kesukaan berbeda keluarga tetap bersatu",
     "hint": "Ingat pesan persatuan dalam keberagaman pada sila ketiga.",
     "explanation": "Meskipun anggota keluarga punya sifat dan hobi berbeda, rasa saling menyayangi menjaga keluarga tetap bersatu.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "1. Bintang • 2. Rantai",
+        "3. Pohon Beringin • 4. Kepala Banteng",
+        "5. Padi dan Kapas"
+      ]
+    }
   },
   {
     "id": "pan-A-pancasila-03-q19",

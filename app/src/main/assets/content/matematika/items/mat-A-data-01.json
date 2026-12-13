@@ -6,12 +6,31 @@
     "type": "mcq",
     "prompt": "Lihat diagram buah kesukaan kelas 2. Buah apa yang paling banyak disukai?",
     "audio_text": "Lihat diagram buah kesukaan. Mangga ada delapan, jeruk ada lima, pisang ada tujuh, apel ada empat. Buah apa yang paling banyak disukai?",
-    "options": ["Mangga", "Pisang", "Jeruk", "Apel"],
+    "options": [
+      "Mangga",
+      "Pisang",
+      "Jeruk",
+      "Apel"
+    ],
     "answer": "Mangga",
     "hint": "Cari batang yang paling tinggi pada gambar.",
     "explanation": "Mangga memiliki batang tertinggi yaitu 8 siswa.",
     "difficulty": 1,
-    "visual": { "kind": "bar_chart", "labels": ["Mangga", "Jeruk", "Pisang", "Apel"], "counts": [8, 5, 7, 4] }
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Mangga",
+        "Jeruk",
+        "Pisang",
+        "Apel"
+      ],
+      "counts": [
+        8,
+        5,
+        7,
+        4
+      ]
+    }
   },
   {
     "id": "mat-A-data-01-q2",
@@ -19,13 +38,32 @@
     "cp_ref": "046/H/KR/2025:mat-A-data",
     "type": "mcq",
     "prompt": "Dari diagram yang sama, buah apa yang paling sedikit disukai?",
-    "audio_text": "Dari diagram buah tadi, buah apa yang paling sedikit disukai?",
-    "options": ["Apel", "Jeruk", "Pisang", "Mangga"],
+    "audio_text": "Dari diagram buah tadi, buah apa yang paling sedikit disukai? Pilihannya: Apel, Jeruk, Pisang, atau Mangga.",
+    "options": [
+      "Apel",
+      "Jeruk",
+      "Pisang",
+      "Mangga"
+    ],
     "answer": "Apel",
-    "hint": "Cari batang yang paling pendek.",
+    "hint": "Bandingkan batang Mangga, Jeruk, Pisang, Apel pada diagram, lalu cari batang yang paling pendek.",
     "explanation": "Apel memiliki jumlah paling sedikit yaitu 4 siswa.",
     "difficulty": 1,
-    "visual": { "kind": "bar_chart", "labels": ["Mangga", "Jeruk", "Pisang", "Apel"], "counts": [8, 5, 7, 4] }
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Mangga",
+        "Jeruk",
+        "Pisang",
+        "Apel"
+      ],
+      "counts": [
+        8,
+        5,
+        7,
+        4
+      ]
+    }
   },
   {
     "id": "mat-A-data-01-q3",
@@ -39,7 +77,21 @@
     "hint": "Selisih artinya angka besar dikurangi angka kecil.",
     "explanation": "8 - 4 = 4 orang.",
     "difficulty": 2,
-    "visual": { "kind": "bar_chart", "labels": ["Mangga", "Jeruk", "Pisang", "Apel"], "counts": [8, 5, 7, 4] }
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Mangga",
+        "Jeruk",
+        "Pisang",
+        "Apel"
+      ],
+      "counts": [
+        8,
+        5,
+        7,
+        4
+      ]
+    }
   },
   {
     "id": "mat-A-data-01-q4",
@@ -53,7 +105,21 @@
     "hint": "Jumlahkan 5 + 7.",
     "explanation": "5 + 7 = 12 siswa.",
     "difficulty": 2,
-    "visual": { "kind": "bar_chart", "labels": ["Mangga", "Jeruk", "Pisang", "Apel"], "counts": [8, 5, 7, 4] }
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Mangga",
+        "Jeruk",
+        "Pisang",
+        "Apel"
+      ],
+      "counts": [
+        8,
+        5,
+        7,
+        4
+      ]
+    }
   },
   {
     "id": "mat-A-data-01-q5",
@@ -62,10 +128,548 @@
     "type": "order",
     "prompt": "Urutkan jumlah buah dari yang PALING SEDIKIT ke PALING BANYAK!",
     "audio_text": "Urutkan angka empat, lima, tujuh, dan delapan dari yang paling sedikit ke paling banyak.",
-    "options": ["8", "5", "7", "4"],
+    "options": [
+      "8",
+      "5",
+      "7",
+      "4"
+    ],
     "answer": "4,5,7,8",
     "hint": "Mulai dari Apel (4), lalu Jeruk, Pisang, dan Mangga.",
     "explanation": "Urutan dari paling sedikit adalah 4, 5, 7, 8.",
     "difficulty": 2
+  },
+  {
+    "id": "mat-A-data-01-q6",
+    "skill_id": "mat-A-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "mcq",
+    "prompt": "Lihat diagram warna kesukaan siswa kelas 2. Warna apa yang paling banyak disukai?",
+    "audio_text": "Lihat diagram warna kesukaan: Merah enam, Biru sembilan, Hijau empat, Kuning tujuh. Warna apa yang paling banyak disukai?",
+    "options": [
+      "Biru",
+      "Merah",
+      "Kuning",
+      "Hijau"
+    ],
+    "answer": "Biru",
+    "hint": "Cari batang yang paling tinggi pada diagram: Biru setinggi 9.",
+    "explanation": "Batang tertinggi adalah Biru dengan 9 siswa.",
+    "difficulty": 1,
+    "check": {
+      "expr": "\"Biru\"",
+      "fmt": "text"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Merah",
+        "Biru",
+        "Hijau",
+        "Kuning"
+      ],
+      "counts": [
+        6,
+        9,
+        4,
+        7
+      ]
+    }
+  },
+  {
+    "id": "mat-A-data-01-q7",
+    "skill_id": "mat-A-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "mcq",
+    "prompt": "Dari diagram warna kesukaan di atas, warna apa yang paling sedikit disukai?",
+    "audio_text": "Dari diagram warna kesukaan tadi, warna apa yang paling sedikit disukai? Pilihannya: Hijau, Merah, Kuning, atau Biru.",
+    "options": [
+      "Hijau",
+      "Merah",
+      "Kuning",
+      "Biru"
+    ],
+    "answer": "Hijau",
+    "hint": "Cari batang yang paling pendek pada diagram: Hijau hanya 4.",
+    "explanation": "Batang terpendek adalah Hijau dengan 4 siswa.",
+    "difficulty": 1,
+    "check": {
+      "expr": "\"Hijau\"",
+      "fmt": "text"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Merah",
+        "Biru",
+        "Hijau",
+        "Kuning"
+      ],
+      "counts": [
+        6,
+        9,
+        4,
+        7
+      ]
+    }
+  },
+  {
+    "id": "mat-A-data-01-q8",
+    "skill_id": "mat-A-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "input",
+    "prompt": "Lihat diagram warna kesukaan di atas. Berapa selisih penyuka Biru (9) dan Hijau (4)?",
+    "audio_text": "Dari diagram warna kesukaan, berapa selisih penyuka Biru sembilan dan Hijau empat?",
+    "options": [],
+    "answer": "5",
+    "hint": "Kurangi tinggi batang Biru (9) dengan tinggi batang Hijau (4): 9 - 4.",
+    "explanation": "Selisih penyuka Biru dan Hijau adalah 9 - 4 = 5 siswa.",
+    "difficulty": 1,
+    "check": {
+      "expr": "9 - 4",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Merah",
+        "Biru",
+        "Hijau",
+        "Kuning"
+      ],
+      "counts": [
+        6,
+        9,
+        4,
+        7
+      ]
+    }
+  },
+  {
+    "id": "mat-A-data-01-q9",
+    "skill_id": "mat-A-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "mcq",
+    "prompt": "Lihat diagram alat tulis di kelas (Pensil 10, Buku 6, Penggaris 3, Krayon 8). Berapa banyak Krayon?",
+    "audio_text": "Lihat diagram alat tulis: Pensil sepuluh, Buku enam, Penggaris tiga, Krayon delapan. Berapa banyak Krayon? Pilihannya: 8, 10, 6, atau 3.",
+    "options": [
+      "8",
+      "10",
+      "6",
+      "3"
+    ],
+    "answer": "8",
+    "hint": "Cari batang berlabel Krayon pada diagram lalu baca angkanya.",
+    "explanation": "Batang Krayon menunjukkan angka 8 buah.",
+    "difficulty": 2,
+    "check": {
+      "expr": "8",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Pensil",
+        "Buku",
+        "Penggaris",
+        "Krayon"
+      ],
+      "counts": [
+        10,
+        6,
+        3,
+        8
+      ]
+    }
+  },
+  {
+    "id": "mat-A-data-01-q10",
+    "skill_id": "mat-A-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "input",
+    "prompt": "Dari diagram alat tulis di atas, berapa jumlah Pensil (10) ditambah Buku (6)?",
+    "audio_text": "Dari diagram alat tulis, berapa jumlah sepuluh pensil ditambah enam buku?",
+    "options": [],
+    "answer": "16",
+    "hint": "Tambahkan tinggi batang Pensil (10) dengan tinggi batang Buku (6).",
+    "explanation": "Jumlah Pensil dan Buku adalah 10 + 6 = 16 buah.",
+    "difficulty": 2,
+    "check": {
+      "expr": "10 + 6",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Pensil",
+        "Buku",
+        "Penggaris",
+        "Krayon"
+      ],
+      "counts": [
+        10,
+        6,
+        3,
+        8
+      ]
+    }
+  },
+  {
+    "id": "mat-A-data-01-q11",
+    "skill_id": "mat-A-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "mcq",
+    "prompt": "Dari diagram alat tulis di atas, berapa lebih banyak Pensil (10) dibanding Penggaris (3)?",
+    "audio_text": "Dari diagram alat tulis, berapa lebih banyak sepuluh pensil dibanding tiga penggaris? Pilihannya: 7, 6, 8, atau 5.",
+    "options": [
+      "7",
+      "6",
+      "8",
+      "5"
+    ],
+    "answer": "7",
+    "hint": "Cari selisih antara Pensil (10) dan Penggaris (3) dengan menghitung 10 - 3.",
+    "explanation": "Pensil lebih banyak 10 - 3 = 7 buah dibanding Penggaris.",
+    "difficulty": 2,
+    "check": {
+      "expr": "10 - 3",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Pensil",
+        "Buku",
+        "Penggaris",
+        "Krayon"
+      ],
+      "counts": [
+        10,
+        6,
+        3,
+        8
+      ]
+    }
+  },
+  {
+    "id": "mat-A-data-01-q12",
+    "skill_id": "mat-A-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "mcq",
+    "prompt": "Lihat diagram hewan peliharaan (Kucing 7, Ikan 11, Kelinci 5, Burung 4). Berapa jumlah Kucing dan Kelinci?",
+    "audio_text": "Lihat diagram hewan peliharaan: Kucing tujuh, Ikan sebelas, Kelinci lima, Burung empat. Berapa jumlah Kucing dan Kelinci? Pilihannya: 12, 11, 13, atau 10.",
+    "options": [
+      "12",
+      "11",
+      "13",
+      "10"
+    ],
+    "answer": "12",
+    "hint": "Jumlahkan batang Kucing (7) dan batang Kelinci (5): 7 + 5.",
+    "explanation": "Jumlah Kucing dan Kelinci adalah 7 + 5 = 12 ekor.",
+    "difficulty": 2,
+    "check": {
+      "expr": "7 + 5",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Kucing",
+        "Ikan",
+        "Kelinci",
+        "Burung"
+      ],
+      "counts": [
+        7,
+        11,
+        5,
+        4
+      ]
+    }
+  },
+  {
+    "id": "mat-A-data-01-q13",
+    "skill_id": "mat-A-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "input",
+    "prompt": "Dari diagram hewan peliharaan di atas, berapa selisih jumlah Ikan (11) dan Burung (4)?",
+    "audio_text": "Dari diagram hewan peliharaan, berapa selisih sebelas ikan dan empat burung?",
+    "options": [],
+    "answer": "7",
+    "hint": "Kurangi tinggi batang Ikan (11) dengan batang Burung (4): 11 - 4.",
+    "explanation": "Selisih jumlah Ikan dan Burung adalah 11 - 4 = 7 ekor.",
+    "difficulty": 2,
+    "check": {
+      "expr": "11 - 4",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Kucing",
+        "Ikan",
+        "Kelinci",
+        "Burung"
+      ],
+      "counts": [
+        7,
+        11,
+        5,
+        4
+      ]
+    }
+  },
+  {
+    "id": "mat-A-data-01-q14",
+    "skill_id": "mat-A-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "order",
+    "prompt": "Urutkan jumlah alat tulis (Pensil 10, Buku 6, Penggaris 3, Krayon 8) dari yang TERBESAR ke TERKECIL!",
+    "audio_text": "Urutkan jumlah alat tulis sepuluh, enam, tiga, dan delapan dari yang terbesar ke terkecil.",
+    "options": [
+      "6",
+      "10",
+      "3",
+      "8"
+    ],
+    "answer": "10,8,6,3",
+    "hint": "Mulai dari batang tertinggi 10, lalu 8, kemudian 6, dan paling pendek 3.",
+    "explanation": "Urutan dari terbesar ke terkecil adalah 10, 8, 6, 3.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sorted_desc([10, 6, 3, 8])",
+      "fmt": "list"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Pensil",
+        "Buku",
+        "Penggaris",
+        "Krayon"
+      ],
+      "counts": [
+        10,
+        6,
+        3,
+        8
+      ]
+    }
+  },
+  {
+    "id": "mat-A-data-01-q15",
+    "skill_id": "mat-A-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "match",
+    "prompt": "Pasangkan warna pada diagram (Merah 6, Biru 9, Hijau 4, Kuning 7) dengan jumlah penyukanya!",
+    "audio_text": "Pasangkan warna Merah, Biru, dan Kuning dengan jumlah penyukanya.",
+    "options": [
+      "Merah=6",
+      "Biru=9",
+      "Kuning=7"
+    ],
+    "answer": "Merah=6|Biru=9|Kuning=7",
+    "hint": "Baca tinggi tiap batang di diagram: Merah 6, Biru 9, dan Kuning 7.",
+    "explanation": "Pasangan yang benar: Merah = 6, Biru = 9, dan Kuning = 7.",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"Merah=6|Biru=9|Kuning=7\"",
+      "fmt": "text"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Merah",
+        "Biru",
+        "Hijau",
+        "Kuning"
+      ],
+      "counts": [
+        6,
+        9,
+        4,
+        7
+      ]
+    }
+  },
+  {
+    "id": "mat-A-data-01-q16",
+    "skill_id": "mat-A-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "mcq",
+    "prompt": "Berapa jumlah SEMUA siswa pada diagram warna kesukaan (Merah 6, Biru 9, Hijau 4, Kuning 7)?",
+    "audio_text": "Berapa jumlah semua siswa pada diagram warna kesukaan: enam ditambah sembilan ditambah empat ditambah tujuh? Pilihannya: 26, 24, 25, atau 27.",
+    "options": [
+      "26",
+      "24",
+      "25",
+      "27"
+    ],
+    "answer": "26",
+    "hint": "Pasangkan angka yang mudah jadi 10: 6 + 4 = 10, lalu 9 + 7 = 16, kemudian 10 + 16.",
+    "explanation": "Jumlah seluruh siswa adalah 6 + 9 + 4 + 7 = 26 siswa.",
+    "difficulty": 3,
+    "check": {
+      "expr": "sum([6, 9, 4, 7])",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Merah",
+        "Biru",
+        "Hijau",
+        "Kuning"
+      ],
+      "counts": [
+        6,
+        9,
+        4,
+        7
+      ]
+    }
+  },
+  {
+    "id": "mat-A-data-01-q17",
+    "skill_id": "mat-A-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "input",
+    "prompt": "Berapa jumlah SEMUA alat tulis pada diagram (Pensil 10, Buku 6, Penggaris 3, Krayon 8)?",
+    "audio_text": "Berapa jumlah semua alat tulis pada diagram: sepuluh ditambah enam ditambah tiga ditambah delapan?",
+    "options": [],
+    "answer": "27",
+    "hint": "Jumlahkan bertahap: 10 + 6 = 16, lalu 16 + 3 = 19, kemudian 19 + 8.",
+    "explanation": "Total semua alat tulis adalah 10 + 6 + 3 + 8 = 27 buah.",
+    "difficulty": 3,
+    "check": {
+      "expr": "sum([10, 6, 3, 8])",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Pensil",
+        "Buku",
+        "Penggaris",
+        "Krayon"
+      ],
+      "counts": [
+        10,
+        6,
+        3,
+        8
+      ]
+    }
+  },
+  {
+    "id": "mat-A-data-01-q18",
+    "skill_id": "mat-A-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "mcq",
+    "prompt": "Pada diagram hewan (Kucing 7, Ikan 11, Kelinci 5, Burung 4), jika 3 siswa lagi suka Kelinci, hewan apa yang jadi kedua terbanyak?",
+    "audio_text": "Pada diagram hewan: Kucing tujuh, Ikan sebelas, Kelinci lima, Burung empat. Jika tiga siswa lagi suka Kelinci, hewan apa yang jadi kedua terbanyak?",
+    "options": [
+      "Kelinci",
+      "Kucing",
+      "Ikan",
+      "Burung"
+    ],
+    "answer": "Kelinci",
+    "hint": "Tambahkan 5 + 3 = 8 untuk Kelinci. Bandingkan urutan baru: Ikan 11, Kelinci 8, Kucing 7, Burung 4.",
+    "explanation": "Kelinci menjadi 5 + 3 = 8, tepat di bawah Ikan (11) dan di atas Kucing (7), jadi Kelinci kedua terbanyak.",
+    "difficulty": 3,
+    "check": {
+      "expr": "\"Kelinci\"",
+      "fmt": "text"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Kucing",
+        "Ikan",
+        "Kelinci",
+        "Burung"
+      ],
+      "counts": [
+        7,
+        11,
+        5,
+        4
+      ]
+    }
+  },
+  {
+    "id": "mat-A-data-01-q19",
+    "skill_id": "mat-A-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "mcq",
+    "prompt": "Pada diagram warna (Merah 6, Biru 9, Hijau 4, Kuning 7), berapa jumlah siswa yang menyukai warna yang jumlahnya LEBIH DARI 6?",
+    "audio_text": "Pada diagram warna: Merah enam, Biru sembilan, Hijau empat, Kuning tujuh. Berapa jumlah siswa untuk warna yang lebih dari enam? Pilihannya: 16, 15, 13, atau 22.",
+    "options": [
+      "16",
+      "15",
+      "13",
+      "22"
+    ],
+    "answer": "16",
+    "hint": "Pilih batang yang lebih dari 6 saja, yaitu Biru (9) dan Kuning (7), lalu jumlahkan 9 + 7.",
+    "explanation": "Warna yang lebih dari 6 adalah Biru (9) dan Kuning (7), jumlahnya 9 + 7 = 16 siswa.",
+    "difficulty": 3,
+    "check": {
+      "expr": "9 + 7",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Merah",
+        "Biru",
+        "Hijau",
+        "Kuning"
+      ],
+      "counts": [
+        6,
+        9,
+        4,
+        7
+      ]
+    }
+  },
+  {
+    "id": "mat-A-data-01-q20",
+    "skill_id": "mat-A-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-data",
+    "type": "match",
+    "prompt": "Pasangkan pertanyaan tentang diagram hewan (Kucing 7, Ikan 11, Kelinci 5, Burung 4) dengan jawabannya!",
+    "audio_text": "Pasangkan pertanyaan tentang diagram hewan dengan jawabannya.",
+    "options": [
+      "Jumlah paling banyak=11",
+      "Jumlah paling sedikit=4",
+      "Kucing + Kelinci=12"
+    ],
+    "answer": "Jumlah paling banyak=11|Jumlah paling sedikit=4|Kucing + Kelinci=12",
+    "hint": "Ikan terbanyak (11), Burung tersedikit (4), dan Kucing + Kelinci = 7 + 5 = 12.",
+    "explanation": "Pasangan yang benar: terbanyak 11 (Ikan), tersedikit 4 (Burung), dan Kucing + Kelinci = 12.",
+    "difficulty": 3,
+    "check": {
+      "expr": "\"Jumlah paling banyak=11|Jumlah paling sedikit=4|Kucing + Kelinci=12\"",
+      "fmt": "text"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Kucing",
+        "Ikan",
+        "Kelinci",
+        "Burung"
+      ],
+      "counts": [
+        7,
+        11,
+        5,
+        4
+      ]
+    }
   }
 ]

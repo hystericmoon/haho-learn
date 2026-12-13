@@ -33,7 +33,11 @@
     "answer": "Abiotik",
     "hint": "Komponen ini berupa benda tak hidup yang mendukung kehidupan.",
     "explanation": "Komponen abiotik adalah seluruh benda tak hidup di lingkungan, seperti air, tanah, udara, suhu, dan cahaya matahari.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "tata_surya"
+    }
   },
   {
     "id": "ipas-C-05-q3",
@@ -86,7 +90,11 @@
     "answer": "Parasitisme",
     "hint": "Satu pihak untung karena mendapat makanan, sementara pohon inang dirugikan.",
     "explanation": "Tali putri mengambil sari makanan dari tumbuhan inang sehingga inangnya merugi dan lama-kelamaan bisa layu. Hubungan ini disebut parasitisme.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-C-05-q6",
@@ -265,7 +273,11 @@
     "answer": "Suhu panas dan curah hujan yang sangat rendah",
     "hint": "Kaktus hidup di daerah kering seperti gurun.",
     "explanation": "Daun berbentuk duri mengurangi penguapan dan batang tebal berfungsi menyimpan air agar kaktus bertahan di lingkungan kering.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-C-05-q16",
@@ -319,7 +331,11 @@
     "answer": "Cahaya matahari terhalang masuk ke dasar dan oksigen di air menipis saat ganggang mati membusuk",
     "hint": "Bakteri pengurai membutuhkan banyak oksigen terlarut ketika menguraikan ganggang yang mati.",
     "explanation": "Ledakan ganggang (eutrofikasi) menutup cahaya ke tumbuhan dasar dan saat ganggang mati, pembusukannya menghabiskan oksigen di air.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-C-05-q19",

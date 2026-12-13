@@ -13,7 +13,7 @@
       "10"
     ],
     "answer": "90",
-    "hint": "Lihat angka itu ada di tempat satuan, puluhan, ratusan, ribuan, dan seterusnya.",
+    "hint": "Tentukan posisi angka 9 pada bilangan 771.194 (satuan, puluhan, ratusan, atau ribuan).",
     "explanation": "Angka 9 berada di tempat bernilai 10, jadi nilainya 9 × 10 = 90.",
     "difficulty": 1,
     "check": {
@@ -30,7 +30,7 @@
     "audio_text": "Nilai angka empat pada bilangan tujuh ratus tiga puluh empat ribu sembilan ratus lima puluh satu adalah titik-titik",
     "options": [],
     "answer": "4.000",
-    "hint": "Lihat angka itu ada di tempat satuan, puluhan, ratusan, ribuan, dan seterusnya.",
+    "hint": "Tentukan posisi angka 4 pada bilangan 734.951 (satuan, puluhan, ratusan, atau ribuan).",
     "explanation": "Angka 4 berada di tempat bernilai 1.000, jadi nilainya 4 × 1.000 = 4.000.",
     "difficulty": 1,
     "check": {
@@ -47,7 +47,7 @@
     "audio_text": "Nilai angka enam pada bilangan seratus tiga puluh tujuh ribu empat ratus empat puluh enam adalah titik-titik",
     "options": [],
     "answer": "6",
-    "hint": "Lihat angka itu ada di tempat satuan, puluhan, ratusan, ribuan, dan seterusnya.",
+    "hint": "Tentukan posisi angka 6 pada bilangan 137.446 (satuan, puluhan, ratusan, atau ribuan).",
     "explanation": "Angka 6 berada di tempat bernilai 1, jadi nilainya 6 × 1 = 6.",
     "difficulty": 1,
     "check": {
@@ -69,7 +69,7 @@
       "80.000"
     ],
     "answer": "8.000",
-    "hint": "Lihat angka itu ada di tempat satuan, puluhan, ratusan, ribuan, dan seterusnya.",
+    "hint": "Tentukan posisi angka 8 pada bilangan 418.797 (satuan, puluhan, ratusan, atau ribuan).",
     "explanation": "Angka 8 berada di tempat bernilai 1.000, jadi nilainya 8 × 1.000 = 8.000.",
     "difficulty": 1,
     "check": {
@@ -91,7 +91,7 @@
       "10"
     ],
     "answer": "60",
-    "hint": "Lihat angka itu ada di tempat satuan, puluhan, ratusan, ribuan, dan seterusnya.",
+    "hint": "Tentukan posisi angka 6 pada bilangan 389.365 (satuan, puluhan, ratusan, atau ribuan).",
     "explanation": "Angka 6 berada di tempat bernilai 10, jadi nilainya 6 × 10 = 60.",
     "difficulty": 1,
     "check": {
@@ -113,7 +113,7 @@
       "52.560"
     ],
     "answer": "52.550",
-    "hint": "Lihat angka di tempat sebelah kanan. Jika 5 atau lebih, naik. Jika kurang dari 5, tetap.",
+    "hint": "Pada bilangan 52.547, lihat angka tepat di kanan puluhan: jika 5 atau lebih naik, jika kurang tetap.",
     "explanation": "Pembulatan ke puluhan terdekat memberi 52.550.",
     "difficulty": 1,
     "check": {
@@ -135,7 +135,7 @@
       "610.000"
     ],
     "answer": "620.000",
-    "hint": "Lihat angka di tempat sebelah kanan. Jika 5 atau lebih, naik. Jika kurang dari 5, tetap.",
+    "hint": "Pada bilangan 616.724, lihat angka tepat di kanan ribuan: jika 5 atau lebih naik, jika kurang tetap.",
     "explanation": "Pembulatan ke puluh ribuan terdekat memberi 620.000.",
     "difficulty": 1,
     "check": {
@@ -157,7 +157,7 @@
       "73.700"
     ],
     "answer": "70.000",
-    "hint": "Lihat angka di tempat sebelah kanan. Jika 5 atau lebih, naik. Jika kurang dari 5, tetap.",
+    "hint": "Pada bilangan 73.661, lihat angka tepat di kanan ribuan: jika 5 atau lebih naik, jika kurang tetap.",
     "explanation": "Pembulatan ke puluh ribuan terdekat memberi 70.000.",
     "difficulty": 1,
     "check": {
@@ -179,7 +179,7 @@
       "269.000"
     ],
     "answer": "269.200",
-    "hint": "Lihat angka di tempat sebelah kanan. Jika 5 atau lebih, naik. Jika kurang dari 5, tetap.",
+    "hint": "Pada bilangan 269.163, lihat angka tepat di kanan ratusan: jika 5 atau lebih naik, jika kurang tetap.",
     "explanation": "Pembulatan ke ratusan terdekat memberi 269.200.",
     "difficulty": 1,
     "check": {
@@ -201,7 +201,7 @@
       "486.300"
     ],
     "answer": "486.000",
-    "hint": "Lihat angka di tempat sebelah kanan. Jika 5 atau lebih, naik. Jika kurang dari 5, tetap.",
+    "hint": "Pada bilangan 486.317, lihat angka tepat di kanan ribuan: jika 5 atau lebih naik, jika kurang tetap.",
     "explanation": "Pembulatan ke ribuan terdekat memberi 486.000.",
     "difficulty": 1,
     "check": {
@@ -223,7 +223,7 @@
       "827.208"
     ],
     "answer": "827.208",
-    "hint": "Jumlahkan dari satuan. Jangan lupa angka simpanan.",
+    "hint": "Susun 444.897 dan 382.311 sejajar dari satuan, lalu jumlahkan bertahap.",
     "explanation": "444.897 + 382.311 = 827.208.",
     "difficulty": 1,
     "check": {
@@ -240,7 +240,7 @@
     "audio_text": "Hitunglah: dua ratus enam puluh tujuh ribu delapan ratus tujuh puluh satu ditambah tujuh puluh enam ribu seratus empat puluh satu sama dengan titik-titik",
     "options": [],
     "answer": "344.012",
-    "hint": "Jumlahkan dari satuan. Jangan lupa angka simpanan.",
+    "hint": "Susun 267.871 dan 76.141 sejajar dari satuan, lalu jumlahkan bertahap.",
     "explanation": "267.871 + 76.141 = 344.012.",
     "difficulty": 1,
     "check": {
@@ -262,7 +262,7 @@
       "649.420"
     ],
     "answer": "649.420",
-    "hint": "Jumlahkan dari satuan. Jangan lupa angka simpanan.",
+    "hint": "Susun 431.248 dan 218.172 sejajar dari satuan, lalu jumlahkan bertahap.",
     "explanation": "431.248 + 218.172 = 649.420.",
     "difficulty": 1,
     "check": {
@@ -284,7 +284,7 @@
       "470.731"
     ],
     "answer": "470.731",
-    "hint": "Jumlahkan dari satuan. Jangan lupa angka simpanan.",
+    "hint": "Susun 212.673 dan 258.058 sejajar dari satuan, lalu jumlahkan bertahap.",
     "explanation": "212.673 + 258.058 = 470.731.",
     "difficulty": 1,
     "check": {
@@ -306,7 +306,7 @@
       "339.448"
     ],
     "answer": "339.448",
-    "hint": "Bandingkan angka dari tempat paling kiri.",
+    "hint": "Perhatikan angka 393.484 dan 394.348 pada soal: bandingkan angka dari tempat paling kiri.",
     "explanation": "Bandingkan dari angka paling kiri. Bilangan terkecil adalah 339.448.",
     "difficulty": 1,
     "check": {
@@ -328,7 +328,7 @@
       "855.808"
     ],
     "answer": "585.088",
-    "hint": "Bandingkan angka dari tempat paling kiri.",
+    "hint": "Perhatikan angka 855.088 dan 850.588 pada soal: bandingkan angka dari tempat paling kiri.",
     "explanation": "Bandingkan dari angka paling kiri. Bilangan terkecil adalah 585.088.",
     "difficulty": 1,
     "check": {
@@ -350,7 +350,7 @@
       "862.619"
     ],
     "answer": "682.619",
-    "hint": "Bandingkan angka dari tempat paling kiri.",
+    "hint": "Perhatikan angka 682.619 dan 862.169 pada soal: bandingkan angka dari tempat paling kiri.",
     "explanation": "Bandingkan dari angka paling kiri. Bilangan terkecil adalah 682.619.",
     "difficulty": 1,
     "check": {
@@ -372,7 +372,7 @@
       "12.735"
     ],
     "answer": "8.665",
-    "hint": "Jika angka atas lebih kecil, pinjam dari angka di sebelah kiri.",
+    "hint": "Susun 214.824 di atas 206.159 sejajar nilai tempatnya, lalu kurangi dari satuan.",
     "explanation": "214.824 − 206.159 = 8.665.",
     "difficulty": 2,
     "check": {
@@ -389,7 +389,7 @@
     "audio_text": "Hitunglah: delapan ratus tujuh puluh dua ribu empat ratus tujuh puluh delapan dikurangi seratus sembilan ribu empat ratus sembilan belas sama dengan titik-titik",
     "options": [],
     "answer": "763.059",
-    "hint": "Jika angka atas lebih kecil, pinjam dari angka di sebelah kiri.",
+    "hint": "Susun 872.478 di atas 109.419 sejajar nilai tempatnya, lalu kurangi dari satuan.",
     "explanation": "872.478 − 109.419 = 763.059.",
     "difficulty": 2,
     "check": {
@@ -406,7 +406,7 @@
     "audio_text": "Hitunglah: delapan ratus tiga puluh tiga ribu tiga ratus tujuh belas dikurangi tujuh ratus tujuh puluh dua ribu sembilan ratus dua puluh sama dengan titik-titik",
     "options": [],
     "answer": "60.397",
-    "hint": "Jika angka atas lebih kecil, pinjam dari angka di sebelah kiri.",
+    "hint": "Susun 833.317 di atas 772.920 sejajar nilai tempatnya, lalu kurangi dari satuan.",
     "explanation": "833.317 − 772.920 = 60.397.",
     "difficulty": 2,
     "check": {
@@ -423,7 +423,7 @@
     "audio_text": "Hitunglah: enam ratus dua puluh enam ribu enam ratus empat dikurangi lima ratus enam puluh ribu empat ratus sembilan puluh lima sama dengan titik-titik",
     "options": [],
     "answer": "66.109",
-    "hint": "Jika angka atas lebih kecil, pinjam dari angka di sebelah kiri.",
+    "hint": "Susun 626.604 di atas 560.495 sejajar nilai tempatnya, lalu kurangi dari satuan.",
     "explanation": "626.604 − 560.495 = 66.109.",
     "difficulty": 2,
     "check": {
@@ -440,7 +440,7 @@
     "audio_text": "Hitunglah: tujuh ratus dua puluh enam ribu tiga ratus dua puluh dua dikurangi enam ratus sembilan puluh ribu seratus satu sama dengan titik-titik",
     "options": [],
     "answer": "36.221",
-    "hint": "Jika angka atas lebih kecil, pinjam dari angka di sebelah kiri.",
+    "hint": "Susun 726.322 di atas 690.101 sejajar nilai tempatnya, lalu kurangi dari satuan.",
     "explanation": "726.322 − 690.101 = 36.221.",
     "difficulty": 2,
     "check": {
@@ -462,7 +462,7 @@
       "980"
     ],
     "answer": "1.015",
-    "hint": "Banyak kelompok dikali isi tiap kelompok.",
+    "hint": "Kalikan banyak kelompok (29) dengan isi tiap kelompok (35).",
     "explanation": "29 × 35 = 1.015.",
     "difficulty": 2,
     "check": {
@@ -484,7 +484,7 @@
       "170"
     ],
     "answer": "1.700",
-    "hint": "Banyak kelompok dikali isi tiap kelompok.",
+    "hint": "Perhatikan angka 25 dan 68 pada soal: banyak kelompok dikali isi tiap kelompok.",
     "explanation": "25 × 68 = 1.700.",
     "difficulty": 2,
     "check": {
@@ -506,7 +506,7 @@
       "18.800"
     ],
     "answer": "1.880",
-    "hint": "Banyak kelompok dikali isi tiap kelompok.",
+    "hint": "Perhatikan angka 47 dan 40 pada soal: banyak kelompok dikali isi tiap kelompok.",
     "explanation": "47 × 40 = 1.880.",
     "difficulty": 2,
     "check": {
@@ -523,7 +523,7 @@
     "audio_text": "Toko Bu Dewi menerima dua puluh tiga peti jeruk. Setiap peti berisi delapan puluh buah. Berapa buah jeruk seluruhnya?",
     "options": [],
     "answer": "1.840",
-    "hint": "Banyak kelompok dikali isi tiap kelompok.",
+    "hint": "Perhatikan angka 23 dan 80 pada soal: banyak kelompok dikali isi tiap kelompok.",
     "explanation": "23 × 80 = 1.840.",
     "difficulty": 2,
     "check": {
@@ -540,7 +540,7 @@
     "audio_text": "Toko Bu Citra menerima tiga puluh empat peti jeruk. Setiap peti berisi lima puluh tiga buah. Berapa buah jeruk seluruhnya?",
     "options": [],
     "answer": "1.802",
-    "hint": "Banyak kelompok dikali isi tiap kelompok.",
+    "hint": "Perhatikan angka 34 dan 53 pada soal: banyak kelompok dikali isi tiap kelompok.",
     "explanation": "34 × 53 = 1.802.",
     "difficulty": 2,
     "check": {
@@ -562,7 +562,7 @@
       "6.000"
     ],
     "answer": "5.000",
-    "hint": "Bulatkan dulu tiap bilangan ke ribuan terdekat, baru hitung.",
+    "hint": "Pada bilangan 6.829, lihat angka tepat di kanan ribuan: jika 5 atau lebih naik, jika kurang tetap.",
     "explanation": "6.829 ≈ 7.000 dan 1.563 ≈ 2.000. Hasil taksiran: 5.000.",
     "difficulty": 2,
     "check": {
@@ -584,7 +584,7 @@
       "9.000"
     ],
     "answer": "10.000",
-    "hint": "Bulatkan dulu tiap bilangan ke ribuan terdekat, baru hitung.",
+    "hint": "Pada bilangan 6.139, lihat angka tepat di kanan ribuan: jika 5 atau lebih naik, jika kurang tetap.",
     "explanation": "6.139 ≈ 6.000 dan 3.865 ≈ 4.000. Hasil taksiran: 10.000.",
     "difficulty": 2,
     "check": {
@@ -606,7 +606,7 @@
       "1.600"
     ],
     "answer": "1.000",
-    "hint": "Bulatkan dulu tiap bilangan ke ribuan terdekat, baru hitung.",
+    "hint": "Pada bilangan 4.294, lihat angka tepat di kanan ribuan: jika 5 atau lebih naik, jika kurang tetap.",
     "explanation": "4.294 ≈ 4.000 dan 2.747 ≈ 3.000. Hasil taksiran: 1.000.",
     "difficulty": 2,
     "check": {
@@ -628,7 +628,7 @@
       "1.000"
     ],
     "answer": "1.000",
-    "hint": "Bulatkan dulu tiap bilangan ke ribuan terdekat, baru hitung.",
+    "hint": "Pada bilangan 9.199, lihat angka tepat di kanan ribuan: jika 5 atau lebih naik, jika kurang tetap.",
     "explanation": "9.199 ≈ 9.000 dan 7.788 ≈ 8.000. Hasil taksiran: 1.000.",
     "difficulty": 2,
     "check": {
@@ -645,7 +645,7 @@
     "audio_text": "Sebanyak sepuluh ribu delapan puluh delapan butir telur dibagi sama banyak ke tiga belas warung. Setiap warung mendapat titik-titik butir.",
     "options": [],
     "answer": "776",
-    "hint": "Gunakan pembagian bersusun.",
+    "hint": "Perhatikan angka 10.088 dan 13 pada soal: gunakan pembagian bersusun.",
     "explanation": "10.088 : 13 = 776.",
     "difficulty": 2,
     "check": {
@@ -667,7 +667,7 @@
       "272"
     ],
     "answer": "235",
-    "hint": "Gunakan pembagian bersusun.",
+    "hint": "Perhatikan angka 8.695 dan 37 pada soal: gunakan pembagian bersusun.",
     "explanation": "8.695 : 37 = 235.",
     "difficulty": 2,
     "check": {
@@ -689,7 +689,7 @@
       "1.460"
     ],
     "answer": "146",
-    "hint": "Gunakan pembagian bersusun.",
+    "hint": "Perhatikan angka 4.380 dan 30 pada soal: gunakan pembagian bersusun.",
     "explanation": "4.380 : 30 = 146.",
     "difficulty": 2,
     "check": {
@@ -711,7 +711,7 @@
       "17.014"
     ],
     "answer": "17.014",
-    "hint": "Jumlahkan dua hasil panen dulu, lalu kurangi yang dijual.",
+    "hint": "Perhatikan angka 62.255 dan 29.259 pada soal: jumlahkan dua hasil panen dulu, lalu kurangi yang dijual.",
     "explanation": "62.255 + 29.259 = 91.514. Lalu 91.514 − 74.500 = 17.014.",
     "difficulty": 3,
     "check": {
@@ -733,7 +733,7 @@
       "Rp30.817"
     ],
     "answer": "Rp325.606",
-    "hint": "Jumlahkan tabungan dulu, lalu kurangi uang yang diambil.",
+    "hint": "Bandingkan nominal Rp160.817 dan Rp294.789 pada soal, lalu hitung selisih atau jumlahnya sesuai cerita.",
     "explanation": "Rp160.817 + Rp294.789 = Rp455.606. Lalu Rp455.606 − Rp130.000 = Rp325.606.",
     "difficulty": 3,
     "check": {
@@ -750,7 +750,7 @@
     "audio_text": "Pak Joko memanen tujuh puluh satu ribu tiga ratus tujuh puluh sembilan kilogram padi pada minggu pertama dan lima puluh delapan ribu sembilan ratus delapan puluh dua kilogram pada minggu kedua. Sebanyak dua puluh delapan ribu kilogram dijual ke koperasi. Berapa kg padi yang tersisa?",
     "options": [],
     "answer": "102.361",
-    "hint": "Jumlahkan dua hasil panen dulu, lalu kurangi yang dijual.",
+    "hint": "Perhatikan angka 71.379 dan 58.982 pada soal: jumlahkan dua hasil panen dulu, lalu kurangi yang dijual.",
     "explanation": "71.379 + 58.982 = 130.361. Lalu 130.361 − 28.000 = 102.361.",
     "difficulty": 3,
     "check": {
@@ -772,7 +772,7 @@
       "Rp278.778"
     ],
     "answer": "Rp278.778",
-    "hint": "Jumlahkan tabungan dulu, lalu kurangi uang yang diambil.",
+    "hint": "Bandingkan nominal Rp152.220 dan Rp216.558 pada soal, lalu hitung selisih atau jumlahnya sesuai cerita.",
     "explanation": "Rp152.220 + Rp216.558 = Rp368.778. Lalu Rp368.778 − Rp90.000 = Rp278.778.",
     "difficulty": 3,
     "check": {
@@ -794,7 +794,7 @@
       "Rp448.134"
     ],
     "answer": "Rp438.134",
-    "hint": "Jumlahkan tabungan dulu, lalu kurangi uang yang diambil.",
+    "hint": "Bandingkan nominal Rp301.947 dan Rp251.187 pada soal, lalu hitung selisih atau jumlahnya sesuai cerita.",
     "explanation": "Rp301.947 + Rp251.187 = Rp553.134. Lalu Rp553.134 − Rp115.000 = Rp438.134.",
     "difficulty": 3,
     "check": {
@@ -816,7 +816,7 @@
       "Rp107.606"
     ],
     "answer": "Rp381.099",
-    "hint": "Jumlahkan tabungan dulu, lalu kurangi uang yang diambil.",
+    "hint": "Bandingkan nominal Rp262.606 dan Rp273.493 pada soal, lalu hitung selisih atau jumlahnya sesuai cerita.",
     "explanation": "Rp262.606 + Rp273.493 = Rp536.099. Lalu Rp536.099 − Rp155.000 = Rp381.099.",
     "difficulty": 3,
     "check": {

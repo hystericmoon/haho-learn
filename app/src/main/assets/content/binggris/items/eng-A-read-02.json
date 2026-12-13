@@ -1,0 +1,129 @@
+{
+  "id": "eng-A-read-02",
+  "skill_id": "eng-A-read-02-s1",
+  "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+  "title": "At the Fruit Stall",
+  "scene": "market",
+  "audio_text": "On Saturday morning, Dina goes to the market with her mother and her little brother, Bima. They stop at a neat fruit stall. There are sweet yellow bananas, fresh oranges, and red apples. \"Do you like apples, Dina?\" asks Mother. \"Yes, I like apples! May I have twelve apples, please?\" says Dina politely. \"Sure, here you go,\" says the friendly seller. Bima chooses five bananas because he likes bananas. Mother pays for the fruit. \"Thank you, Pak!\" says Dina. They walk home together with happy hearts.",
+  "paragraphs": [
+    "On Saturday morning, Dina goes to the market with her mother and her little brother, Bima.",
+    "They stop at a neat fruit stall. There are sweet yellow bananas, fresh oranges, and red apples.",
+    "\"Do you like apples, Dina?\" asks Mother. \"Yes, I like apples! May I have twelve apples, please?\" says Dina politely.",
+    "\"Sure, here you go,\" says the friendly seller. Bima chooses five bananas because he likes bananas.",
+    "Mother pays for the fruit. \"Thank you, Pak!\" says Dina. They walk home together with happy hearts."
+  ],
+  "vocabulary": [
+    {
+      "word": "market",
+      "meaning": "pasar"
+    },
+    {
+      "word": "fruit stall",
+      "meaning": "kios atau lapak buah"
+    },
+    {
+      "word": "politely",
+      "meaning": "dengan sopan"
+    },
+    {
+      "word": "seller",
+      "meaning": "penjual"
+    },
+    {
+      "word": "twelve",
+      "meaning": "dua belas"
+    }
+  ],
+  "questions": [
+    {
+      "id": "eng-A-read-02-q1",
+      "skill_id": "eng-A-read-02-s1",
+      "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+      "type": "mcq",
+      "prompt": "Where does Dina go on Saturday morning?",
+      "audio_text": "Where does Dina go on Saturday morning? Choose: To the market, To the library, To the beach, or To the classroom.",
+      "options": [
+        "To the market",
+        "To the library",
+        "To the beach",
+        "To the classroom"
+      ],
+      "answer": "To the market",
+      "hint": "Look at the first sentence of the story.",
+      "explanation": "Pada Sabtu pagi, Dina pergi ke pasar (to the market) bersama ibu dan adiknya.",
+      "difficulty": 1
+    },
+    {
+      "id": "eng-A-read-02-q2",
+      "skill_id": "eng-A-read-02-s1",
+      "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+      "type": "mcq",
+      "prompt": "Who goes to the market with Dina?",
+      "audio_text": "Who goes to the market with Dina? Choose: Her mother and little brother, Her teacher and friend, Her aunt and cousin, or Her grandfather and sister.",
+      "options": [
+        "Her mother and little brother",
+        "Her teacher and friend",
+        "Her aunt and cousin",
+        "Her grandfather and sister"
+      ],
+      "answer": "Her mother and little brother",
+      "hint": "Read the end of the first paragraph.",
+      "explanation": "Dina pergi ke pasar bersama ibunya dan adik laki-lakinya, Bima (her mother and her little brother).",
+      "difficulty": 1
+    },
+    {
+      "id": "eng-A-read-02-q3",
+      "skill_id": "eng-A-read-02-s1",
+      "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+      "type": "mcq",
+      "prompt": "How many apples does Dina ask for?",
+      "audio_text": "How many apples does Dina ask for? Choose: Twelve, Five, Eight, or Twenty.",
+      "options": [
+        "Twelve",
+        "Five",
+        "Eight",
+        "Twenty"
+      ],
+      "answer": "Twelve",
+      "hint": "Check what Dina says to her mother in paragraph 3.",
+      "explanation": "Dina meminta dua belas buah apel (twelve apples) dengan sopan.",
+      "difficulty": 2
+    },
+    {
+      "id": "eng-A-read-02-q4",
+      "skill_id": "eng-A-read-02-s1",
+      "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+      "type": "mcq",
+      "prompt": "Why does Bima choose five bananas?",
+      "audio_text": "Why does Bima choose five bananas? Choose: Because he likes bananas, Because bananas are red, Because he wants to sell them, or Because there are no apples.",
+      "options": [
+        "Because he likes bananas",
+        "Because bananas are red",
+        "Because he wants to sell them",
+        "Because there are no apples"
+      ],
+      "answer": "Because he likes bananas",
+      "hint": "Read the fourth paragraph about Bima.",
+      "explanation": "Bima memilih lima buah pisang karena ia suka pisang (because he likes bananas).",
+      "difficulty": 2
+    },
+    {
+      "id": "eng-A-read-02-q5",
+      "skill_id": "eng-A-read-02-s1",
+      "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+      "type": "mcq",
+      "prompt": "What does Dina say after Mother pays for the fruit?",
+      "audio_text": "What does Dina say after Mother pays for the fruit? Choose: Thank you, Pak!, Good night, Pak!, I am hungry!, or Please sit down!.",
+      "options": [
+        "Thank you, Pak!",
+        "Good night, Pak!",
+        "I am hungry!",
+        "Please sit down!"
+      ],
+      "answer": "Thank you, Pak!",
+      "hint": "Look at the last paragraph.",
+      "explanation": "Setelah ibu membayar, Dina mengucapkan terima kasih dengan sopan: \"Thank you, Pak!\".",
+      "difficulty": 2
+    }
+  ]
+}

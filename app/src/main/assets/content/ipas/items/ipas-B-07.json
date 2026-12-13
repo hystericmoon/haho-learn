@@ -15,7 +15,11 @@
     "answer": "Matahari",
     "hint": "Benda langit ini bersinar terang pada siang hari.",
     "explanation": "Matahari merupakan sumber energi panas dan cahaya terbesar yang membantu tumbuhan berfotosintesis dan menghangatkan Bumi.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "sifat_cahaya"
+    }
   },
   {
     "id": "ipas-B-07-q2",
@@ -51,7 +55,11 @@
     "answer": "Panas matahari",
     "hint": "Energi hangat ini membuat air pada kain cepat menguap.",
     "explanation": "Energi panas dari sinar matahari mempercepat penguapan air sehingga pakaian basah menjadi kering.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "cuaca_siang_malam"
+    }
   },
   {
     "id": "ipas-B-07-q4",
@@ -105,7 +113,11 @@
     "answer": "Mematikan lampu kamar saat keluar pada siang hari",
     "hint": "Gunakan alat listrik hanya ketika memang sedang dibutuhkan.",
     "explanation": "Mematikan lampu dan peralatan elektronik yang tidak terpakai membantu menghemat energi listrik setiap hari.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "rangkaian_listrik"
+    }
   },
   {
     "id": "ipas-B-07-q7",
@@ -123,7 +135,11 @@
     "answer": "Lampu belajar=Energi cahaya|Setrika pakaian=Energi panas|Kipas angin=Energi gerak|Pengeras suara=Energi bunyi",
     "hint": "Perhatikan kegunaan masing-masing alat saat dinyalakan.",
     "explanation": "Lampu menghasilkan cahaya, setrika menghasilkan panas, kipas menghasilkan gerak, dan pengeras suara menghasilkan bunyi.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "rangkaian_listrik"
+    }
   },
   {
     "id": "ipas-B-07-q8",
@@ -140,7 +156,11 @@
     "answer": "Matikan televisi di ruang keluarga setelah selesai menonton,Tutup keran air setelah menyikat gigi,Matikan lampu utama kamar yang sudah tidak dipakai",
     "hint": "Dimulai dari ruang keluarga, ke kamar mandi, lalu bersiap tidur di kamar.",
     "explanation": "Mematikan televisi, menutup keran, dan memadamkan lampu kamar sebelum tidur menghemat listrik dan air bersih.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "cuaca_siang_malam"
+    }
   },
   {
     "id": "ipas-B-07-q9",
@@ -158,7 +178,11 @@
     "answer": "Kimia",
     "hint": "Di dalam baterai terdapat bahan kimia yang menghasilkan arus listrik saat terhubung.",
     "explanation": "Baterai menyimpan energi kimia yang berubah menjadi energi listrik ketika dipasang pada senter atau jam dinding.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "rangkaian_listrik"
+    }
   },
   {
     "id": "ipas-B-07-q10",
@@ -176,7 +200,11 @@
     "answer": "Panel surya",
     "hint": "Kata surya berarti matahari.",
     "explanation": "Panel surya menangkap sinar matahari dan mengubahnya menjadi tenaga listrik yang ramah lingkungan.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "tata_surya"
+    }
   },
   {
     "id": "ipas-B-07-q11",
@@ -230,7 +258,11 @@
     "answer": "Gerak angin",
     "hint": "Udara yang bergerak kencang mampu mendorong bilah kincir raksasa.",
     "explanation": "Energi gerak dari hembusan angin memutar baling-baling turbin angin sehingga generator menghasilkan listrik.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "rangkaian_listrik"
+    }
   },
   {
     "id": "ipas-B-07-q14",
@@ -284,7 +316,11 @@
     "answer": "Aliran air terjun menumbuk bilah turbin,Turbin berputar memutar generator,Generator menghasilkan arus listrik,Listrik disalurkan melalui kabel ke rumah warga",
     "hint": "Mulailah dari tenaga air mengalir hingga listrik sampai di rumah.",
     "explanation": "Air mengalir memutar turbin, turbin menggerakkan generator penghasil listrik, lalu listrik dialirkan ke rumah-rumah.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "rangkaian_listrik"
+    }
   },
   {
     "id": "ipas-B-07-q17",
@@ -302,7 +338,11 @@
     "answer": "Mematikan lampu kelas dan membuka tirai jendela secukupnya",
     "hint": "Manfaatkan cahaya alami matahari pada siang hari.",
     "explanation": "Saat cahaya matahari sudah cukup menerangi kelas, kita dapat mematikan lampu agar pemakaian listrik berkurang.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "tata_surya"
+    }
   },
   {
     "id": "ipas-B-07-q18",
@@ -356,6 +396,10 @@
     "answer": "Cahaya matahari menyinari permukaan panel surya,Panel surya mengubah cahaya matahari menjadi listrik,Energi listrik disimpan ke dalam baterai penyimpan,Lampu menyala pada malam hari memakai daya baterai",
     "hint": "Siang hari cahaya ditangkap dan disimpan dahulu sebelum dipakai pada malam hari.",
     "explanation": "Panel surya menangkap sinar matahari pada siang hari, menghasilkan listrik yang disimpan di baterai, lalu digunakan menyalakan lampu malam hari.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "cuaca_siang_malam"
+    }
   }
 ]

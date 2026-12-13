@@ -5,7 +5,7 @@
     "cp_ref": "046/H/KR/2025:mat-A-bilangan",
     "type": "mcq",
     "prompt": "Bagian berwarna hijau pada pita di atas menunjukkan pecahan berapa?",
-    "audio_text": "Lihat pita yang dibagi menjadi dua bagian sama besar. Satu bagian diwarnai hijau. Itu pecahan berapa?",
+    "audio_text": "Lihat pita yang dibagi menjadi dua bagian sama besar. Satu bagian diwarnai hijau. Itu pecahan berapa? Pilihannya: 1/2, 1/4, 2/2, atau 1/3.",
     "options": [
       "1/2",
       "1/4",
@@ -28,7 +28,7 @@
     "cp_ref": "046/H/KR/2025:mat-A-bilangan",
     "type": "mcq",
     "prompt": "Sebuah martabak dipotong menjadi 4 bagian sama besar. Butet makan 1 potong. Bagian yang dimakan Butet adalah ...",
-    "audio_text": "Sebuah martabak dipotong menjadi empat bagian sama besar. Butet makan satu potong. Berapa bagian yang dimakan Butet?",
+    "audio_text": "Sebuah martabak dipotong menjadi empat bagian sama besar. Butet makan satu potong. Berapa bagian yang dimakan Butet? Pilihannya: 1/4, 1/2, 4/1, atau 3/4.",
     "options": [
       "1/4",
       "1/2",
@@ -64,7 +64,7 @@
     "cp_ref": "046/H/KR/2025:mat-A-bilangan",
     "type": "mcq",
     "prompt": "Bandingkan dua pita di atas: manakah yang lebih besar, 1/2 atau 1/4?",
-    "audio_text": "Bandingkan pita hijau setengah dengan pita oranye seperempat. Mana bagian yang lebih besar?",
+    "audio_text": "Bandingkan pita hijau setengah dengan pita oranye seperempat. Mana bagian yang lebih besar? Pilihannya: 1/2, 1/4, Sama besar, atau Tidak bisa dibandingkan.",
     "options": [
       "1/2",
       "1/4",
@@ -95,5 +95,347 @@
     "hint": "Bagi 12 mangga menjadi 4 kantong sama banyak.",
     "explanation": "Seperempat dari 12 adalah 12 dibagi 4 = 3 buah mangga.",
     "difficulty": 3
+  },
+  {
+    "id": "mat-A-bil-03-q6",
+    "skill_id": "mat-A-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Lihat pita pecahan di atas. Tiga bagian dari empat bagian sama besar menunjukkan pecahan ...",
+    "audio_text": "Lihat pita pecahan di atas. Tiga bagian dari empat bagian sama besar menunjukkan pecahan berapa? Pilihannya: 3/4, 1/4, 1/2, atau 2/4.",
+    "options": [
+      "3/4",
+      "1/4",
+      "1/2",
+      "2/4"
+    ],
+    "answer": "3/4",
+    "hint": "Hitung bagian berwarna hijau (3) sebagai pembilang dan semua bagian pita (4) sebagai penyebut.",
+    "explanation": "Ada 3 dari 4 bagian sama besar yang berwarna, jadi pecahannya 3/4.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(3, 4)",
+      "fmt": "frac"
+    },
+    "visual": {
+      "kind": "fraction_bar",
+      "numerator": 3,
+      "denominator": 4
+    }
+  },
+  {
+    "id": "mat-A-bil-03-q7",
+    "skill_id": "mat-A-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Sebuah kue bolu dipotong menjadi 2 bagian sama besar. Satu potong disebut ...",
+    "audio_text": "Sebuah kue bolu dipotong menjadi dua bagian sama besar. Satu potong disebut pecahan berapa? Pilihannya: 1/2, 1/4, 2/1, atau 3/4.",
+    "options": [
+      "1/2",
+      "1/4",
+      "2/1",
+      "3/4"
+    ],
+    "answer": "1/2",
+    "hint": "Satu dari dua bagian sama besar ditulis 1 per 2 atau setengah.",
+    "explanation": "Membagi 1 kue menjadi 2 bagian sama besar menghasilkan pecahan 1/2.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(1, 2)",
+      "fmt": "frac"
+    },
+    "visual": {
+      "kind": "fraction_bar",
+      "numerator": 1,
+      "denominator": 2
+    }
+  },
+  {
+    "id": "mat-A-bil-03-q8",
+    "skill_id": "mat-A-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Di piring ada 10 buah stroberi. Setengahnya (1/2) diberikan kepada Aisyah. Berapa stroberi yang diterima Aisyah?",
+    "audio_text": "Di piring ada sepuluh buah stroberi. Setengahnya diberikan kepada Aisyah. Berapa stroberi yang diterima Aisyah?",
+    "options": [],
+    "answer": "5",
+    "hint": "Setengah dari 10 artinya membagi 10 menjadi 2 kelompok sama banyak: 10 dibagi 2.",
+    "explanation": "Setengah dari 10 adalah 10 ÷ 2 = 5 stroberi.",
+    "difficulty": 1,
+    "check": {
+      "expr": "10 // 2",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-03-q9",
+    "skill_id": "mat-A-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Lihat pita di atas. Manakah yang lebih besar, 3/4 atau 1/2?",
+    "audio_text": "Lihat dua pita di atas. Manakah yang lebih besar, tiga per empat atau satu per dua? Pilihannya: 3/4, 1/2, Sama besar, atau 1/4.",
+    "options": [
+      "3/4",
+      "1/2",
+      "Sama besar",
+      "1/4"
+    ],
+    "answer": "3/4",
+    "hint": "Bandingkan panjang warna hijau (3/4) dan warna oranye (1/2): pita 3/4 lebih panjang.",
+    "explanation": "Pecahan 3/4 lebih besar daripada 1/2 karena 1/2 sama dengan 2/4.",
+    "difficulty": 2,
+    "check": {
+      "expr": "max([F(3, 4), F(1, 2)])",
+      "fmt": "frac"
+    },
+    "visual": {
+      "kind": "fraction_bar",
+      "numerator": 3,
+      "denominator": 4,
+      "second_numerator": 1,
+      "second_denominator": 2
+    }
+  },
+  {
+    "id": "mat-A-bil-03-q10",
+    "skill_id": "mat-A-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Ada 16 buah jeruk di keranjang. Seperempat (1/4) bagian dibuat jus. Berapa jeruk yang dibuat jus?",
+    "audio_text": "Ada enam belas buah jeruk di keranjang. Seperempat bagian dibuat jus. Berapa jeruk yang dibuat jus?",
+    "options": [],
+    "answer": "4",
+    "hint": "Seperempat dari 16 artinya membagi 16 menjadi 4 kelompok sama banyak: 16 ÷ 4.",
+    "explanation": "Seperempat dari 16 adalah 16 ÷ 4 = 4 jeruk.",
+    "difficulty": 2,
+    "check": {
+      "expr": "16 // 4",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "fraction_bar",
+      "numerator": 1,
+      "denominator": 4
+    }
+  },
+  {
+    "id": "mat-A-bil-03-q11",
+    "skill_id": "mat-A-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Lihat dua pita pecahan di atas (1/2 dan 2/4). Bagaimana perbandingan besar keduanya?",
+    "audio_text": "Lihat dua pita pecahan di atas, yaitu satu per dua dan dua per empat. Bagaimana perbandingan besar keduanya? Pilihannya: Sama besar, 1/2 lebih besar, 2/4 lebih besar, atau 1/2 lebih kecil.",
+    "options": [
+      "Sama besar",
+      "1/2 lebih besar",
+      "2/4 lebih besar",
+      "1/2 lebih kecil"
+    ],
+    "answer": "Sama besar",
+    "hint": "Perhatikan ujung warna pada kedua pita: 1 bagian dari 2 sama panjang dengan 2 bagian dari 4.",
+    "explanation": "Pecahan 1/2 dan 2/4 memiliki panjang bagian berwarna yang sama, jadi keduanya sama besar.",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"Sama besar\"",
+      "fmt": "text"
+    },
+    "visual": {
+      "kind": "fraction_bar",
+      "numerator": 1,
+      "denominator": 2,
+      "second_numerator": 2,
+      "second_denominator": 4
+    }
+  },
+  {
+    "id": "mat-A-bil-03-q12",
+    "skill_id": "mat-A-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Dimas punya 14 kelereng. Setengah (1/2) kelerengnya berwarna biru. Berapa kelereng biru Dimas?",
+    "audio_text": "Dimas punya empat belas kelereng. Setengah kelerengnya berwarna biru. Berapa kelereng biru Dimas?",
+    "options": [],
+    "answer": "7",
+    "hint": "Bagi 14 kelereng menjadi 2 bagian sama banyak: 14 ÷ 2.",
+    "explanation": "Setengah dari 14 adalah 14 ÷ 2 = 7 kelereng biru.",
+    "difficulty": 2,
+    "check": {
+      "expr": "14 // 2",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-03-q13",
+    "skill_id": "mat-A-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Sebuah semangka dibagi menjadi 4 bagian sama besar. Jika 1 bagian dimakan, berapa bagian yang masih tersisa?",
+    "audio_text": "Sebuah semangka dibagi menjadi empat bagian sama besar. Jika satu bagian dimakan, berapa bagian yang masih tersisa? Pilihannya: 3/4, 1/4, 2/4, atau 1/2.",
+    "options": [
+      "3/4",
+      "1/4",
+      "2/4",
+      "1/2"
+    ],
+    "answer": "3/4",
+    "hint": "Mula-mula ada 4 dari 4 bagian. Kurangi 1 bagian yang dimakan: 4 - 1 = 3 bagian dari 4.",
+    "explanation": "Sisa semangka adalah 4/4 - 1/4 = 3/4 bagian.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(4, 4) - F(1, 4)",
+      "fmt": "frac"
+    },
+    "visual": {
+      "kind": "fraction_bar",
+      "numerator": 3,
+      "denominator": 4
+    }
+  },
+  {
+    "id": "mat-A-bil-03-q14",
+    "skill_id": "mat-A-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "order",
+    "prompt": "Urutkan pecahan berikut dari yang TERKECIL ke TERBESAR!",
+    "audio_text": "Urutkan pecahan satu per dua, satu per empat, tiga per empat, dan satu utuh dari yang terkecil ke terbesar.",
+    "options": [
+      "1/2",
+      "1/4",
+      "1",
+      "3/4"
+    ],
+    "answer": "1/4,1/2,3/4,1",
+    "hint": "Ingat 1/2 = 2/4 dan 1 = 4/4. Jadi urutkan 1/4, 2/4 (1/2), 3/4, lalu 1.",
+    "explanation": "Urutan dari terkecil ke terbesar adalah 1/4, 1/2, 3/4, 1.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sorted_asc([F(1, 2), F(1, 4), F(1, 1), F(3, 4)])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-A-bil-03-q15",
+    "skill_id": "mat-A-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "match",
+    "prompt": "Pasangkan pecahan di kiri dengan nama pecahannya di kanan!",
+    "audio_text": "Pasangkan pecahan di kiri dengan nama pecahannya di kanan.",
+    "options": [
+      "1/2=Setengah",
+      "1/4=Seperempat",
+      "3/4=Tiga perempat"
+    ],
+    "answer": "1/2=Setengah|1/4=Seperempat|3/4=Tiga perempat",
+    "hint": "Ingat arti tiap lambang: 1/2 dibaca setengah, 1/4 dibaca seperempat, dan 3/4 dibaca tiga perempat.",
+    "explanation": "Pasangan yang benar: 1/2 = Setengah, 1/4 = Seperempat, dan 3/4 = Tiga perempat.",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"1/2=Setengah|1/4=Seperempat|3/4=Tiga perempat\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-bil-03-q16",
+    "skill_id": "mat-A-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Ada 20 buah apel di meja. Seperempat (1/4) apel dimasukkan ke kulkas. Berapa apel yang masih di meja?",
+    "audio_text": "Ada dua puluh buah apel di meja. Seperempat apel dimasukkan ke kulkas. Berapa apel yang masih di meja? Pilihannya: 15, 5, 10, atau 16.",
+    "options": [
+      "15",
+      "5",
+      "10",
+      "16"
+    ],
+    "answer": "15",
+    "hint": "Cari dulu seperempat dari 20 (20 ÷ 4 = 5), lalu kurangi 20 dengan 5.",
+    "explanation": "Apel yang masuk kulkas 5 buah, jadi yang masih di meja 20 - 5 = 15 apel.",
+    "difficulty": 3,
+    "check": {
+      "expr": "20 - 20 // 4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-03-q17",
+    "skill_id": "mat-A-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Ibu membuat 16 kue donat. Setengahnya (1/2) rasa cokelat, dan seperempatnya (1/4) rasa keju. Berapa jumlah donat cokelat dan keju?",
+    "audio_text": "Ibu membuat enam belas kue donat. Setengahnya rasa cokelat dan seperempatnya rasa keju. Berapa jumlah donat cokelat dan keju?",
+    "options": [],
+    "answer": "12",
+    "hint": "Hitung donat cokelat (16 ÷ 2 = 8) dan donat keju (16 ÷ 4 = 4), lalu jumlahkan 8 + 4.",
+    "explanation": "Donat cokelat 8 buah dan donat keju 4 buah, jadi semuanya 8 + 4 = 12 donat.",
+    "difficulty": 3,
+    "check": {
+      "expr": "16 // 2 + 16 // 4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-03-q18",
+    "skill_id": "mat-A-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Ketut mempunyai 24 pensil. Setengahnya diberikan ke adik, lalu setengah dari sisanya diberikan ke teman. Berapa pensil Ketut sekarang?",
+    "audio_text": "Ketut punya dua puluh empat pensil. Setengahnya diberikan ke adik, lalu setengah dari sisanya diberikan ke teman. Berapa pensil Ketut sekarang? Pilihannya: 6, 12, 8, atau 4.",
+    "options": [
+      "6",
+      "12",
+      "8",
+      "4"
+    ],
+    "answer": "6",
+    "hint": "Cari setengah dari 24 dulu (12), lalu cari lagi setengah dari 12.",
+    "explanation": "Setelah diberi ke adik sisa 12 pensil; setengah dari 12 adalah 6 pensil.",
+    "difficulty": 3,
+    "check": {
+      "expr": "(24 // 2) // 2",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-03-q19",
+    "skill_id": "mat-A-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "order",
+    "prompt": "Urutkan pecahan berikut dari yang TERBESAR ke TERKECIL!",
+    "audio_text": "Urutkan pecahan satu per empat, satu utuh, satu per dua, dan tiga per empat dari yang terbesar ke terkecil.",
+    "options": [
+      "1/4",
+      "1",
+      "1/2",
+      "3/4"
+    ],
+    "answer": "1,3/4,1/2,1/4",
+    "hint": "Mulai dari 1 utuh (4/4), diikuti 3/4, lalu 1/2 (2/4), dan paling kecil 1/4.",
+    "explanation": "Urutan dari terbesar ke terkecil adalah 1, 3/4, 1/2, 1/4.",
+    "difficulty": 3,
+    "check": {
+      "expr": "sorted_desc([F(1, 4), F(1, 1), F(1, 2), F(3, 4)])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-A-bil-03-q20",
+    "skill_id": "mat-A-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "match",
+    "prompt": "Pasangkan soal pecahan di kiri dengan jawabannya di kanan!",
+    "audio_text": "Pasangkan soal pecahan di kiri dengan jawabannya di kanan.",
+    "options": [
+      "Setengah dari 12=6",
+      "Seperempat dari 20=5",
+      "Setengah dari 18=9"
+    ],
+    "answer": "Setengah dari 12=6|Seperempat dari 20=5|Setengah dari 18=9",
+    "hint": "Hitung pembagiannya: 12 ÷ 2 = 6, 20 ÷ 4 = 5, dan 18 ÷ 2 = 9.",
+    "explanation": "Pasangan yang benar: setengah dari 12 = 6, seperempat dari 20 = 5, setengah dari 18 = 9.",
+    "difficulty": 3,
+    "check": {
+      "expr": "\"Setengah dari 12=6|Seperempat dari 20=5|Setengah dari 18=9\"",
+      "fmt": "text"
+    }
   }
 ]

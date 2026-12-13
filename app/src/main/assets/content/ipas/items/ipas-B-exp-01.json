@@ -1,0 +1,101 @@
+{
+  "id": "ipas-B-exp-01",
+  "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+  "title": "Percobaan Mini: Es Mencair dan Air Menguap",
+  "closing_message": "Masyaallah! Kamu telah menuntaskan percobaan perubahan wujud zat di rumah. Dari es yang mencair hingga air yang menguap, semuanya bagian dari siklus air karunia Allah di bumi.",
+  "steps": [
+    {
+      "id": "ipas-B-exp-01-s1",
+      "scene": "yard",
+      "characters": ["Fatimah", "Bilal"],
+      "story": "Fatimah dan Bilal menyiapkan dua piring kecil yang masing-masing diisi satu buah es batu berukuran sama. Piring pertama diletakkan di teras halaman yang terkena cahaya matahari pagi, sedangkan piring kedua diletakkan di meja teduh dalam rumah.",
+      "audio_text": "Fatimah dan Bilal menaruh dua es batu berukuran sama pada dua piring. Piring pertama di teras yang terkena matahari, piring kedua di tempat teduh. Menurutmu, apa yang akan terjadi lebih cepat?",
+      "question": "Langkah Prediksi: Es batu di piring manakah yang lebih cepat mencair, dan mengapa?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Es di teras lebih cepat mencair karena menerima lebih banyak energi panas dari cahaya matahari",
+          "outcome": "Prediksi yang tepat! Energi panas dari matahari berpindah ke es batu sehingga ikatan zat padatnya lebih cepat berubah menjadi cair.",
+          "value_note": "Perubahan wujud padat menjadi cair disebut mencair dan membutuhkan penyerapan kalor atau panas.",
+          "sila": "Prediksi Sains: Proses Mencair"
+        },
+        {
+          "id": "b",
+          "label": "Memprediksi suhu udara di sekitar piring menentukan kecepatan es menyerap panas hingga menjadi air",
+          "outcome": "Bilal mencatat waktu mulai percobaan untuk membandingkan selisih lama mencairnya kedua es batu tersebut.",
+          "value_note": "Membuat dugaan berdasarkan perbedaan suhu dan mencatat waktu adalah langkah penting dalam metode ilmiah.",
+          "sila": "Metode Ilmiah: Variabel Panas"
+        },
+        {
+          "id": "c",
+          "label": "Memprediksi es di tempat teduh mencair lebih cepat karena tidak terkena angin halaman",
+          "outcome": "Setelah ditunggu beberapa menit, ternyata es di bawah terik matahari jauh lebih cepat mengecil dan berair.",
+          "value_note": "Panas matahari memberi energi jauh lebih besar daripada ruang teduh sehingga es di luar lebih cepat mencair.",
+          "sila": "Belajar dari Hasil Uji"
+        }
+      ]
+    },
+    {
+      "id": "ipas-B-exp-01-s2",
+      "scene": "yard",
+      "characters": ["Fatimah", "Bilal", "Ibu"],
+      "story": "Setelah 15 menit, es batu di piring teras telah mencair seluruhnya menjadi genangan air tipis. Mereka juga melihat bagian luar gelas es dingin yang baru dikeluarkan dari kulkas mulai dipenuhi titik-titik air. Piring berisi air tipis itu lalu dibiarkan di teras hangat selama satu jam.",
+      "audio_text": "Setelah lima belas menit, es di teras mencair menjadi air, dan bagian luar gelas dingin tampak berembun. Piring air tipis dibiarkan di teras hangat selama satu jam. Apa yang kamu amati?",
+      "question": "Langkah Pengamatan: Perubahan wujud apa yang terjadi pada genangan air di piring dan pada dinding luar gelas dingin?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Air di piring berkurang karena menguap menjadi gas, sedangkan uap air di udara mengembun di luar gelas dingin",
+          "outcome": "Tepat! Air di piring menyusut karena panas matahari mengubahnya menjadi uap air, sementara dinding gelas dingin mendinginkan uap udara.",
+          "value_note": "Menguap terjadi saat zat cair menyerap panas menjadi gas, sedangkan mengembun terjadi saat gas melepaskan panas menjadi cair.",
+          "sila": "Pengamatan: Menguap & Mengembun"
+        },
+        {
+          "id": "b",
+          "label": "Mengukur tinggi air di piring sebelum dan sesudah satu jam serta menyentuh dinding gelas untuk membuktikan gelas tidak bocor",
+          "outcome": "Air di dalam gelas masih utuh dan tidak merembes, membuktikan titik air di luar gelas berasal dari uap air di udara.",
+          "value_note": "Memastikan gelas tidak bocor adalah cara pembuktian cermat untuk memahami proses pengembunan.",
+          "sila": "Pembuktian Pengamatan Cermat"
+        },
+        {
+          "id": "c",
+          "label": "Mengira air di piring hilang karena diminum semut dan air di luar gelas merembes menembus kaca",
+          "outcome": "Ketika diamati bersama Ibu, tidak ada semut di piring dan permukaan kaca tetap rapat tanpa retakan.",
+          "value_note": "Uap air tidak terlihat oleh mata, namun pengurangan volume air membuktikan penguapan benar-benar terjadi.",
+          "sila": "Refleksi Perubahan Wujud Zat"
+        }
+      ]
+    },
+    {
+      "id": "ipas-B-exp-01-s3",
+      "scene": "classroom",
+      "characters": ["Fatimah", "Bilal"],
+      "story": "Di buku catatan belajar, Fatimah dan Bilal menuliskan ringkasan tiga peristiwa yang baru saja mereka amati: es batu mencair, air tipis di teras menguap, dan uap air mengembun di dinding gelas dingin.",
+      "audio_text": "Fatimah dan Bilal menulis ringkasan percobaan hari ini: es mencair, air menguap, dan uap air mengembun. Apa kesimpulan utama tentang peran panas dalam perubahan wujud?",
+      "question": "Langkah Kesimpulan: Bagaimana kesimpulan yang tepat tentang peran kalor dan manfaatnya bagi alam?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Menyerap panas membuat es mencair dan air menguap, sedangkan melepas panas membuat uap mengembun membentuk awan dan hujan",
+          "outcome": "Kesimpulan yang lengkap! Fatimah dan Bilal mengucap Subhanallah melihat bagaimana percobaan kecil ini menjelaskan turunnya hujan.",
+          "value_note": "Allah mengatur panas matahari untuk menguapkan air laut dan mendinginkannya di langit menjadi awan dan hujan yang menyuburkan bumi.",
+          "sila": "Tadabbur Alam: Siklus Air Allah"
+        },
+        {
+          "id": "b",
+          "label": "Menyimpulkan bahwa benda padat, cair, dan gas dapat berubah wujud secara bolak-balik saat menerima atau melepas panas",
+          "outcome": "Mereka menggambar panah perubahan wujud dengan rapi untuk dipresentasikan saat pelajaran IPAS di kelas.",
+          "value_note": "Perubahan wujud mencair, menguap, membeku, dan mengembun bersifat dapat balik karena jenis zatnya tetap air.",
+          "sila": "Kesimpulan Konsep Zat"
+        },
+        {
+          "id": "c",
+          "label": "Menyimpulkan bahwa es hanya berubah jika diaduk sendok, bukan karena pengaruh panas",
+          "outcome": "Saat mengingat piring di teras yang tidak diaduk tetapi tetap mencair habis, mereka sadar bahwa panaslah penyebab utamanya.",
+          "value_note": "Kesimpulan ilmiah harus selalu sesuai dengan data pengamatan yang benar-benar terjadi saat percobaan.",
+          "sila": "Refleksi Bukti Percobaan"
+        }
+      ]
+    }
+  ]
+}

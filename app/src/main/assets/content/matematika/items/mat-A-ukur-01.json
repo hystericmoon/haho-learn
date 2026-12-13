@@ -5,13 +5,22 @@
     "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
     "type": "mcq",
     "prompt": "Jam di atas menunjukkan pukul berapa?",
-    "audio_text": "Lihat jam di layar. Jarum pendek menunjuk angka tujuh, jarum panjang menunjuk angka dua belas. Pukul berapa itu?",
-    "options": ["07.00", "12.07", "07.30", "06.00"],
+    "audio_text": "Lihat jam di layar. Jarum pendek menunjuk angka tujuh, jarum panjang menunjuk angka dua belas. Pukul berapa itu? Pilihannya: 07.00, 12.07, 07.30, atau 06.00.",
+    "options": [
+      "07.00",
+      "12.07",
+      "07.30",
+      "06.00"
+    ],
     "answer": "07.00",
     "hint": "Jika jarum panjang di angka 12, berarti tepat (00 menit).",
     "explanation": "Jarum pendek di angka 7 dan jarum panjang di angka 12 menunjukkan pukul 07.00 tepat.",
     "difficulty": 1,
-    "visual": { "kind": "clock", "hour": 7, "minute": 0 }
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
   },
   {
     "id": "mat-A-ukur-01-q2",
@@ -19,13 +28,22 @@
     "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
     "type": "mcq",
     "prompt": "Lihat jarum jam di atas. Pukul berapakah itu?",
-    "audio_text": "Jarum pendek di antara tiga dan empat, jarum panjang di angka enam. Pukul berapa sekarang?",
-    "options": ["03.30", "03.06", "04.30", "06.15"],
+    "audio_text": "Jarum pendek di antara tiga dan empat, jarum panjang di angka enam. Pukul berapa sekarang? Pilihannya: 03.30, 03.06, 04.30, atau 06.15.",
+    "options": [
+      "03.30",
+      "03.06",
+      "04.30",
+      "06.15"
+    ],
     "answer": "03.30",
     "hint": "Jarum panjang di angka 6 berarti lewat 30 menit (setengah jam).",
     "explanation": "Jarum pendek melewati angka 3 dan jarum panjang di angka 6 menunjukkan pukul 03.30.",
     "difficulty": 2,
-    "visual": { "kind": "clock", "hour": 3, "minute": 30 }
+    "visual": {
+      "kind": "clock",
+      "hour": 3,
+      "minute": 30
+    }
   },
   {
     "id": "mat-A-ukur-01-q3",
@@ -39,7 +57,14 @@
     "hint": "Jumlahkan 500 + 200 dulu, lalu tambah 100.",
     "explanation": "500 + 200 + 100 = 800 rupiah.",
     "difficulty": 1,
-    "visual": { "kind": "coins", "values": [500, 200, 100] }
+    "visual": {
+      "kind": "coins",
+      "values": [
+        500,
+        200,
+        100
+      ]
+    }
   },
   {
     "id": "mat-A-ukur-01-q4",
@@ -47,8 +72,13 @@
     "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
     "type": "mcq",
     "prompt": "Pensil panjangnya 15 cm, penghapus panjangnya 4 cm. Mana yang lebih panjang dan berapa selisihnya?",
-    "audio_text": "Pensil panjangnya lima belas sentimeter, penghapus panjangnya empat sentimeter. Berapa sentimeter pensil lebih panjang dari penghapus?",
-    "options": ["Pensil, lebih panjang 11 cm", "Penghapus, lebih panjang 11 cm", "Pensil, lebih panjang 19 cm", "Pensil, lebih panjang 10 cm"],
+    "audio_text": "Pensil panjangnya lima belas sentimeter, penghapus panjangnya empat sentimeter. Berapa sentimeter pensil lebih panjang dari penghapus? Pilihannya: Pensil, lebih panjang 11 cm; Penghapus, lebih panjang 11 cm; Pensil, lebih panjang 19 cm; atau Pensil, lebih panjang 10 cm.",
+    "options": [
+      "Pensil, lebih panjang 11 cm",
+      "Penghapus, lebih panjang 11 cm",
+      "Pensil, lebih panjang 19 cm",
+      "Pensil, lebih panjang 10 cm"
+    ],
     "answer": "Pensil, lebih panjang 11 cm",
     "hint": "Kurangkan panjang pensil dengan panjang penghapus: 15 - 4.",
     "explanation": "15 cm - 4 cm = 11 cm, jadi pensil lebih panjang 11 cm.",
@@ -66,6 +96,384 @@
     "hint": "Dua koin 500 sama dengan 1.000, lalu tambahkan 1.000 lagi.",
     "explanation": "500 + 500 + 1.000 = 2.000 rupiah.",
     "difficulty": 2,
-    "visual": { "kind": "coins", "values": [500, 500, 1000] }
+    "visual": {
+      "kind": "coins",
+      "values": [
+        500,
+        500,
+        1000
+      ]
+    }
+  },
+  {
+    "id": "mat-A-ukur-01-q6",
+    "skill_id": "mat-A-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "mcq",
+    "prompt": "Lihat jam di atas. Jarum pendek di angka 9 dan jarum panjang di angka 12. Pukul berapa itu?",
+    "audio_text": "Lihat jam di atas. Jarum pendek di angka sembilan dan jarum panjang di angka dua belas. Pukul berapa itu? Pilihannya: 09.00, 09.30, 12.09, atau 08.00.",
+    "options": [
+      "09.00",
+      "09.30",
+      "12.09",
+      "08.00"
+    ],
+    "answer": "09.00",
+    "hint": "Jarum panjang di angka 12 berarti tepat 00 menit, sedangkan jarum pendek menunjuk pukul 9.",
+    "explanation": "Jam tersebut menunjukkan pukul 09.00.",
+    "difficulty": 1,
+    "check": {
+      "expr": "9*60",
+      "fmt": "time"
+    },
+    "visual": {
+      "kind": "clock",
+      "hour": 9,
+      "minute": 0
+    }
+  },
+  {
+    "id": "mat-A-ukur-01-q7",
+    "skill_id": "mat-A-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "mcq",
+    "prompt": "Lihat jam di atas. Pukul berapakah yang ditunjukkan?",
+    "audio_text": "Lihat jam di atas. Jarum pendek di antara lima dan enam, jarum panjang di angka enam. Pukul berapa itu? Pilihannya: 05.30, 06.30, 05.06, atau 04.30.",
+    "options": [
+      "05.30",
+      "06.30",
+      "05.06",
+      "04.30"
+    ],
+    "answer": "05.30",
+    "hint": "Jarum panjang di angka 6 berarti lewat 30 menit, dan jarum pendek baru melewati angka 5.",
+    "explanation": "Jam menunjukkan pukul 05.30 (setengah enam).",
+    "difficulty": 1,
+    "check": {
+      "expr": "5*60 + 30",
+      "fmt": "time"
+    },
+    "visual": {
+      "kind": "clock",
+      "hour": 5,
+      "minute": 30
+    }
+  },
+  {
+    "id": "mat-A-ukur-01-q8",
+    "skill_id": "mat-A-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "input",
+    "prompt": "Hitung jumlah nilai seluruh koin Rupiah di atas (tulis angka saja)!",
+    "audio_text": "Hitung jumlah nilai seluruh koin di atas: dua ratus, dua ratus, dan seratus rupiah.",
+    "options": [],
+    "answer": "500",
+    "hint": "Jumlahkan nilai koinnya satu per satu: 200 + 200 = 400, lalu ditambah 100.",
+    "explanation": "Total nilai koin adalah 200 + 200 + 100 = Rp500.",
+    "difficulty": 1,
+    "check": {
+      "expr": "200 + 200 + 100",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "coins",
+      "values": [
+        200,
+        200,
+        100
+      ]
+    }
+  },
+  {
+    "id": "mat-A-ukur-01-q9",
+    "skill_id": "mat-A-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "mcq",
+    "prompt": "Lihat jam di atas. Aisyah mulai makan siang pada pukul berapa?",
+    "audio_text": "Lihat jam di atas. Aisyah mulai makan siang pada pukul berapa? Pilihannya: 12.00, 12.30, 01.00, atau 11.00.",
+    "options": [
+      "12.00",
+      "12.30",
+      "01.00",
+      "11.00"
+    ],
+    "answer": "12.00",
+    "hint": "Kedua jarum jam menunjuk tepat ke angka 12.",
+    "explanation": "Kedua jarum berada di angka 12, artinya pukul 12.00.",
+    "difficulty": 2,
+    "check": {
+      "expr": "12*60",
+      "fmt": "time"
+    },
+    "visual": {
+      "kind": "clock",
+      "hour": 12,
+      "minute": 0
+    }
+  },
+  {
+    "id": "mat-A-ukur-01-q10",
+    "skill_id": "mat-A-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "input",
+    "prompt": "Berapa jumlah nilai seluruh koin di atas (tulis angka saja)?",
+    "audio_text": "Hitung jumlah nilai koin di atas: lima ratus, dua ratus, dan dua ratus rupiah.",
+    "options": [],
+    "answer": "900",
+    "hint": "Tambahkan 500 + 200 = 700, lalu tambah 200 lagi.",
+    "explanation": "Jumlah semua koin adalah 500 + 200 + 200 = Rp900.",
+    "difficulty": 2,
+    "check": {
+      "expr": "500 + 200 + 200",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "coins",
+      "values": [
+        500,
+        200,
+        200
+      ]
+    }
+  },
+  {
+    "id": "mat-A-ukur-01-q11",
+    "skill_id": "mat-A-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "mcq",
+    "prompt": "Lihat jam di atas. Jarum pendek di antara 8 dan 9, jarum panjang di angka 6. Pukul berapa itu?",
+    "audio_text": "Lihat jam di atas. Jarum pendek di antara delapan dan sembilan, jarum panjang di angka enam. Pukul berapa itu? Pilihannya: 08.30, 09.30, 08.06, atau 07.30.",
+    "options": [
+      "08.30",
+      "09.30",
+      "08.06",
+      "07.30"
+    ],
+    "answer": "08.30",
+    "hint": "Jarum pendek melewati angka 8 dan jarum panjang di angka 6 (30 menit).",
+    "explanation": "Jam menunjukkan pukul 08.30.",
+    "difficulty": 2,
+    "check": {
+      "expr": "8*60 + 30",
+      "fmt": "time"
+    },
+    "visual": {
+      "kind": "clock",
+      "hour": 8,
+      "minute": 30
+    }
+  },
+  {
+    "id": "mat-A-ukur-01-q12",
+    "skill_id": "mat-A-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "mcq",
+    "prompt": "Pita merah panjangnya 18 cm dan pita biru panjangnya 11 cm. Berapa cm selisih panjang kedua pita?",
+    "audio_text": "Pita merah panjangnya delapan belas sentimeter dan pita biru sebelas sentimeter. Berapa sentimeter selisih panjangnya? Pilihannya: 7 cm, 6 cm, 8 cm, atau 9 cm.",
+    "options": [
+      "7 cm",
+      "6 cm",
+      "8 cm",
+      "9 cm"
+    ],
+    "answer": "7 cm",
+    "hint": "Kurangi panjang pita merah dengan pita biru: 18 - 11.",
+    "explanation": "Selisih panjang kedua pita adalah 18 - 11 = 7 cm.",
+    "difficulty": 2,
+    "check": {
+      "expr": "18 - 11",
+      "fmt": "unit:cm"
+    }
+  },
+  {
+    "id": "mat-A-ukur-01-q13",
+    "skill_id": "mat-A-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "order",
+    "prompt": "Urutkan nilai uang koin berikut dari yang TERKECIL ke TERBESAR!",
+    "audio_text": "Urutkan nilai koin lima ratus, seratus, seribu, dan dua ratus dari yang terkecil ke terbesar.",
+    "options": [
+      "500",
+      "100",
+      "1000",
+      "200"
+    ],
+    "answer": "100,200,500,1000",
+    "hint": "Bandingkan nilainya: 100 paling kecil, lalu 200, 500, dan paling besar 1000.",
+    "explanation": "Urutan nilai koin dari terkecil adalah 100, 200, 500, 1000.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sorted_asc([500, 100, 1000, 200])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-A-ukur-01-q14",
+    "skill_id": "mat-A-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "input",
+    "prompt": "Dimas punya satu koin Rp500 dan tiga koin Rp100. Berapa jumlah uang Dimas?",
+    "audio_text": "Dimas punya satu koin lima ratus rupiah dan tiga koin seratus rupiah. Berapa jumlah uang Dimas?",
+    "options": [],
+    "answer": "800",
+    "hint": "Tiga koin 100 nilainya 300. Tambahkan 500 + 300.",
+    "explanation": "Jumlah uang Dimas adalah 500 + 300 = Rp800.",
+    "difficulty": 2,
+    "check": {
+      "expr": "500 + 100 + 100 + 100",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "coins",
+      "values": [
+        500,
+        100,
+        100,
+        100
+      ]
+    }
+  },
+  {
+    "id": "mat-A-ukur-01-q15",
+    "skill_id": "mat-A-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "match",
+    "prompt": "Pasangkan nama waktu di kiri dengan angka jam yang tepat di kanan!",
+    "audio_text": "Pasangkan nama waktu di kiri dengan angka jam yang tepat di kanan.",
+    "options": [
+      "Pukul dua tepat=02.00",
+      "Pukul empat lewat tiga puluh=04.30",
+      "Pukul sepuluh tepat=10.00"
+    ],
+    "answer": "Pukul dua tepat=02.00|Pukul empat lewat tiga puluh=04.30|Pukul sepuluh tepat=10.00",
+    "hint": "Waktu tepat berakhir .00, sedangkan lewat tiga puluh berakhir .30.",
+    "explanation": "Pasangan yang benar: pukul dua tepat = 02.00, pukul empat lewat tiga puluh = 04.30, pukul sepuluh tepat = 10.00.",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"Pukul dua tepat=02.00|Pukul empat lewat tiga puluh=04.30|Pukul sepuluh tepat=10.00\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-ukur-01-q16",
+    "skill_id": "mat-A-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "mcq",
+    "prompt": "Nabila mulai membaca buku pukul 04.00 dan berhenti pukul 06.00. Berapa jam Nabila membaca buku?",
+    "audio_text": "Nabila mulai membaca buku pukul empat tepat dan berhenti pukul enam tepat. Berapa jam Nabila membaca buku? Pilihannya: 2 jam, 1 jam, 3 jam, atau 4 jam.",
+    "options": [
+      "2 jam",
+      "1 jam",
+      "3 jam",
+      "4 jam"
+    ],
+    "answer": "2 jam",
+    "hint": "Hitung lama waktunya dari pukul 4 ke pukul 6 dengan mengurangkan 6 - 4.",
+    "explanation": "Lama Nabila membaca adalah 6 - 4 = 2 jam.",
+    "difficulty": 3,
+    "check": {
+      "expr": "6 - 4",
+      "fmt": "unit:jam"
+    },
+    "visual": {
+      "kind": "clock",
+      "hour": 4,
+      "minute": 0
+    }
+  },
+  {
+    "id": "mat-A-ukur-01-q17",
+    "skill_id": "mat-A-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "input",
+    "prompt": "Butet membawa koin seperti pada gambar (Rp1.000, Rp500, Rp200). Ia membeli penghapus seharga Rp1.200. Berapa uang kembalian Butet?",
+    "audio_text": "Butet punya koin seribu, lima ratus, dan dua ratus rupiah. Ia membeli penghapus seharga seribu dua ratus rupiah. Berapa kembaliannya?",
+    "options": [],
+    "answer": "500",
+    "hint": "Jumlahkan dulu uang Butet: 1.000 + 500 + 200 = 1.700. Lalu kurangi 1.200.",
+    "explanation": "Uang Butet Rp1.700 dikurangi harga Rp1.200, kembaliannya Rp500.",
+    "difficulty": 3,
+    "check": {
+      "expr": "(1000 + 500 + 200) - 1200",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "coins",
+      "values": [
+        1000,
+        500,
+        200
+      ]
+    }
+  },
+  {
+    "id": "mat-A-ukur-01-q18",
+    "skill_id": "mat-A-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "mcq",
+    "prompt": "Dua jam setelah pukul 07.30 adalah pukul berapa?",
+    "audio_text": "Dua jam setelah pukul tujuh lewat tiga puluh adalah pukul berapa? Pilihannya: 09.30, 08.30, 10.30, atau 09.00.",
+    "options": [
+      "09.30",
+      "08.30",
+      "10.30",
+      "09.00"
+    ],
+    "answer": "09.30",
+    "hint": "Tambahkan 2 pada angka jam (7 + 2 = 9), sedangkan menitnya tetap 30.",
+    "explanation": "Dua jam setelah pukul 07.30 adalah pukul 09.30.",
+    "difficulty": 3,
+    "check": {
+      "expr": "7*60 + 30 + 2*60",
+      "fmt": "time"
+    },
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 30
+    }
+  },
+  {
+    "id": "mat-A-ukur-01-q19",
+    "skill_id": "mat-A-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "order",
+    "prompt": "Urutkan waktu berikut dari yang PALING PAGI ke PALING SIANG!",
+    "audio_text": "Urutkan waktu pukul 11.00, 06.30, 09.00, dan 07.30 dari yang paling pagi ke paling siang.",
+    "options": [
+      "11.00",
+      "06.30",
+      "09.00",
+      "07.30"
+    ],
+    "answer": "06.30,07.30,09.00,11.00",
+    "hint": "Bandingkan angka jamnya: 06 paling pagi, lalu 07, 09, dan 11 paling siang.",
+    "explanation": "Urutan waktu dari paling pagi adalah 06.30, 07.30, 09.00, 11.00.",
+    "difficulty": 3,
+    "check": {
+      "expr": "sorted_asc([\"11.00\", \"06.30\", \"09.00\", \"07.30\"])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-A-ukur-01-q20",
+    "skill_id": "mat-A-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-pengukuran",
+    "type": "match",
+    "prompt": "Pasangkan kumpulan koin di kiri dengan total nilainya di kanan!",
+    "audio_text": "Pasangkan kumpulan koin di kiri dengan total nilainya di kanan.",
+    "options": [
+      "Rp500 + Rp500=Rp1.000",
+      "Rp200 + Rp200 + Rp200=Rp600",
+      "Rp1.000 + Rp500=Rp1.500"
+    ],
+    "answer": "Rp500 + Rp500=Rp1.000|Rp200 + Rp200 + Rp200=Rp600|Rp1.000 + Rp500=Rp1.500",
+    "hint": "Jumlahkan tiap kelompok: 500 + 500 = 1.000, 200 + 200 + 200 = 600, dan 1.000 + 500 = 1.500.",
+    "explanation": "Pasangan yang benar: Rp500 + Rp500 = Rp1.000, tiga koin Rp200 = Rp600, Rp1.000 + Rp500 = Rp1.500.",
+    "difficulty": 3,
+    "check": {
+      "expr": "\"Rp500 + Rp500=Rp1.000|Rp200 + Rp200 + Rp200=Rp600|Rp1.000 + Rp500=Rp1.500\"",
+      "fmt": "text"
+    }
   }
 ]

@@ -62,7 +62,30 @@ data class MathVisual(
     val minute: Int? = null,
     val values: List<Int>? = null,
     val labels: List<String>? = null,
-    val counts: List<Int>? = null
+    val counts: List<Int>? = null,
+    /** Geometry visual key: segitiga, persegi, persegi_panjang, lingkaran, kubus, balok, tabung, kerucut, sudut_lancip, sudut_siku, sudut_tumpul. */
+    val shape: String? = null,
+    /** Science diagram key: bagian_tumbuhan, siklus_air, wujud_zat, tata_surya, rangkaian_listrik, sifat_cahaya, cuaca_siang_malam. */
+    val diagram: String? = null,
+    /** Ordered visual steps for PAI, Pancasila, or process sequences. */
+    val steps: List<String>? = null,
+    /** Optional inanimate vocab card metadata (English / Arabic). */
+    @Json(name = "swatch_color") val swatchColor: String? = null,
+    @Json(name = "badge_text") val badgeText: String? = null,
+    val subtitle: String? = null,
+    /** Enables touch-and-explore manipulative controls (clock hands, fraction shading, base-ten blocks). */
+    val interactive: Boolean = false
+)
+
+/**
+ * Bite-sized "Belajar Dulu" concept card shown before a drill session or via the study button.
+ */
+data class StudyCard(
+    val title: String,
+    val body: String,
+    val example: String,
+    val audioText: String,
+    val visual: MathVisual? = null
 )
 
 @JsonClass(generateAdapter = true)

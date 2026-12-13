@@ -6,7 +6,12 @@
     "type": "mcq",
     "prompt": "\"Siti likes drawing ... painting in her free time.\" Kata hubung yang tepat untuk menggabungkan dua hal yang setara adalah ...",
     "audio_text": "Siti likes drawing and painting in her free time.",
-    "options": ["and", "but", "because", "or"],
+    "options": [
+      "and",
+      "but",
+      "because",
+      "or"
+    ],
     "answer": "and",
     "hint": "Menggambar DAN melukis adalah dua hobi yang sejalan.",
     "explanation": "And berarti 'dan', dipakai untuk menggabungkan dua kata atau gagasan yang setara.",
@@ -19,7 +24,12 @@
     "type": "mcq",
     "prompt": "\"Beni wants to play outside, ... it is raining heavily.\" Kata hubung untuk dua hal yang berlawanan adalah ...",
     "audio_text": "Beni wants to play outside, but it is raining heavily.",
-    "options": ["but", "and", "so", "because"],
+    "options": [
+      "but",
+      "and",
+      "so",
+      "because"
+    ],
     "answer": "but",
     "hint": "Ingin bermain di luar, TETAPI sedang hujan deras.",
     "explanation": "But berarti 'tetapi', digunakan untuk menghubungkan dua hal yang bertentangan.",
@@ -32,7 +42,12 @@
     "type": "mcq",
     "prompt": "\"Edo goes to bed early ... he has a test tomorrow.\" Kata hubung untuk menyatakan alasan atau sebab adalah ...",
     "audio_text": "Edo goes to bed early because he has a test tomorrow.",
-    "options": ["because", "but", "or", "so"],
+    "options": [
+      "because",
+      "but",
+      "or",
+      "so"
+    ],
     "answer": "because",
     "hint": "Tidur lebih awal KARENA besok ada ulangan.",
     "explanation": "Because berarti 'karena', dipakai sebelum menyebutkan alasan atau sebab.",
@@ -45,7 +60,12 @@
     "type": "mcq",
     "prompt": "\"Would you like tea ... milk?\" Kata hubung untuk menanyakan pilihan adalah ...",
     "audio_text": "Would you like tea or milk?",
-    "options": ["or", "and", "but", "because"],
+    "options": [
+      "or",
+      "and",
+      "but",
+      "because"
+    ],
     "answer": "or",
     "hint": "Teh ATAU susu?",
     "explanation": "Or berarti 'atau', digunakan untuk memberikan pilihan.",
@@ -76,7 +96,12 @@
     "type": "mcq",
     "prompt": "\"I forgot my umbrella, ... my bag got wet.\" Kata hubung untuk menyatakan akibat (sehingga/jadi) adalah ...",
     "audio_text": "I forgot my umbrella, so my bag got wet.",
-    "options": ["so", "because", "but", "or"],
+    "options": [
+      "so",
+      "because",
+      "but",
+      "or"
+    ],
     "answer": "so",
     "hint": "Lupa membawa payung, SEHINGGA tasku basah.",
     "explanation": "So berarti 'sehingga' atau 'jadi', dipakai sebelum menyebutkan akibat.",
@@ -107,7 +132,11 @@
     "type": "order",
     "prompt": "Susun kalimat ajakan untuk kartu undangan sederhana!",
     "audio_text": "Arrange the invitation: Please come to my party.",
-    "options": ["to", "Please come", "my party."],
+    "options": [
+      "to",
+      "Please come",
+      "my party."
+    ],
     "answer": "Please come,to,my party.",
     "hint": "Mulai dengan ungkapan sopan 'Please come', lalu 'to', lalu nama acaranya.",
     "explanation": "Kalimat yang benar adalah \"Please come to my party.\" (Silakan datang ke pestaku.).",
@@ -219,7 +248,13 @@
     "answer": "and / but",
     "hint": "Menyiram dan mencabut daun kering sejalan (and), sedangkan butuh kerja keras vs merasa senang berlawanan (but).",
     "explanation": "Bagian pertama menggabungkan dua kegiatan (and), bagian kedua mempertentangkan usaha dengan rasa senang (but).",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "sky",
+      "badge_text": "Greetings",
+      "subtitle": "Sapaan Santun"
+    }
   },
   {
     "id": "eng-C-12-q15",
@@ -246,7 +281,11 @@
     "type": "order",
     "prompt": "Susun menjadi kalimat yang memakai kata hubung 'because' dengan benar!",
     "audio_text": "Arrange the sentence: I am happy because today is Sunday.",
-    "options": ["because", "I am happy", "today is Sunday."],
+    "options": [
+      "because",
+      "I am happy",
+      "today is Sunday."
+    ],
     "answer": "I am happy,because,today is Sunday.",
     "hint": "Akibatnya dulu (I am happy), lalu 'because', lalu alasannya.",
     "explanation": "Kalimat yang benar adalah \"I am happy because today is Sunday.\" (Saya senang karena hari ini hari Minggu.).",
@@ -268,7 +307,13 @@
     "answer": "(2) - (4) - (1) - (3)",
     "hint": "Mulai dengan kalimat pembuka topik, lalu First, After that, dan ditutup dengan Finally.",
     "explanation": "Paragraf yang padu dimulai dari kalimat utama (2), langkah awal First (4), lanjutan After that (1), dan penutup Finally (3).",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "mint",
+      "badge_text": "Classroom",
+      "subtitle": "Benda di Kelas"
+    }
   },
   {
     "id": "eng-C-12-q18",
@@ -313,7 +358,12 @@
     "type": "order",
     "prompt": "Susun kalimat majemuk dengan kata hubung 'but' secara tepat!",
     "audio_text": "Arrange the sentence: Budi likes swimming but Edo likes cycling.",
-    "options": ["but", "Budi likes swimming", "cycling.", "Edo likes"],
+    "options": [
+      "but",
+      "Budi likes swimming",
+      "cycling.",
+      "Edo likes"
+    ],
     "answer": "Budi likes swimming,but,Edo likes,cycling.",
     "hint": "Kalimat pertama (Budi likes swimming) + but + subjek kedua + hobi kedua.",
     "explanation": "Kalimat yang benar adalah \"Budi likes swimming but Edo likes cycling.\" (Budi suka berenang, tetapi Edo suka bersepeda.).",

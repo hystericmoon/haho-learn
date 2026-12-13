@@ -104,6 +104,38 @@ data class PortfolioEntryEntity(
     val createdAt: Long = System.currentTimeMillis()
 )
 
+/**
+ * Pocket of recently missed items ("Yuk Coba Lagi") per child.
+ * Cleared automatically once the child answers the item correctly.
+ */
+@Entity(
+    tableName = "mistake_items",
+    primaryKeys = ["childId", "itemId"]
+)
+data class MistakeItemEntity(
+    val childId: Long = 1L,
+    val itemId: String,
+    val topicId: String,
+    val subject: String,
+    val fase: String,
+    val missCount: Int = 1,
+    val lastMissedAt: Long = System.currentTimeMillis()
+)
+
+/**
+ * Records completed 5-minute daily missions ("Misi Harian") per child per local calendar day.
+ */
+@Entity(
+    tableName = "daily_mission_log",
+    primaryKeys = ["childId", "dateKey"]
+)
+data class DailyMissionLogEntity(
+    val childId: Long = 1L,
+    val dateKey: String, // "YYYY-MM-DD"
+    val completedAt: Long = System.currentTimeMillis(),
+    val starsEarned: Int = 1
+)
+
 @Dao
 interface HahoDao {
     @Query("SELECT * FROM learner_profile WHERE id = 1 LIMIT 1")
@@ -178,6 +210,37 @@ interface HahoDao {
 
     @Query("UPDATE portfolio_entries SET childId = :toChildId WHERE childId = :fromChildId")
     suspend fun reassignPortfolio(fromChildId: Long, toChildId: Long)
+
+    // --- Mistake Pocket ("Yuk Coba Lagi") ---
+
+    @Query("SELECT * FROM mistake_items WHERE childId = :childId ORDER BY lastMissedAt DESC")
+    fun observeMistakesForChild(childId: Long): Flow<List<MistakeItemEntity>>
+
+    @Query("SELECT * FROM mistake_items WHERE childId = :childId ORDER BY lastMissedAt DESC")
+    suspend fun getMistakesForChildOnce(childId: Long): List<MistakeItemEntity>
+
+    @Query("SELECT * FROM mistake_items WHERE childId = :childId AND itemId = :itemId LIMIT 1")
+    suspend fun getMistakeOnce(childId: Long, itemId: String): MistakeItemEntity?
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun upsertMistake(mistake: MistakeItemEntity)
+
+    @Query("DELETE FROM mistake_items WHERE childId = :childId AND itemId = :itemId")
+    suspend fun deleteMistake(childId: Long, itemId: String)
+
+    @Query("DELETE FROM mistake_items WHERE childId = :childId")
+    suspend fun deleteChildMistakes(childId: Long)
+
+    // --- Daily Mission ("Misi Harian") ---
+
+    @Query("SELECT * FROM daily_mission_log WHERE childId = :childId ORDER BY dateKey DESC")
+    fun observeDailyMissionsForChild(childId: Long): Flow<List<DailyMissionLogEntity>>
+
+    @Insert(onConflict = OnConflictStrategy.REPLACE)
+    suspend fun upsertDailyMission(log: DailyMissionLogEntity)
+
+    @Query("DELETE FROM daily_mission_log WHERE childId = :childId")
+    suspend fun deleteChildDailyMissions(childId: Long)
 }
 
 @Database(
@@ -186,9 +249,11 @@ interface HahoDao {
         ChildProfileEntity::class,
         TopicProgressEntity::class,
         SkillMasteryEntity::class,
-        PortfolioEntryEntity::class
+        PortfolioEntryEntity::class,
+        MistakeItemEntity::class,
+        DailyMissionLogEntity::class
     ],
-    version = 9,
+    version = 10,
     exportSchema = false
 )
 abstract class HahoDatabase : RoomDatabase() {
@@ -352,6 +417,37 @@ abstract class HahoDatabase : RoomDatabase() {
             }
         }
 
+        /** Adds mistake_items (Yuk Coba Lagi) and daily_mission_log (Misi Harian). */
+        internal val MIGRATION_9_10 = object : Migration(9, 10) {
+            override fun migrate(db: SupportSQLiteDatabase) {
+                db.execSQL(
+                    """
+                    CREATE TABLE IF NOT EXISTS mistake_items (
+                        childId INTEGER NOT NULL,
+                        itemId TEXT NOT NULL,
+                        topicId TEXT NOT NULL,
+                        subject TEXT NOT NULL,
+                        fase TEXT NOT NULL,
+                        missCount INTEGER NOT NULL,
+                        lastMissedAt INTEGER NOT NULL,
+                        PRIMARY KEY(childId, itemId)
+                    )
+                    """.trimIndent()
+                )
+                db.execSQL(
+                    """
+                    CREATE TABLE IF NOT EXISTS daily_mission_log (
+                        childId INTEGER NOT NULL,
+                        dateKey TEXT NOT NULL,
+                        completedAt INTEGER NOT NULL,
+                        starsEarned INTEGER NOT NULL,
+                        PRIMARY KEY(childId, dateKey)
+                    )
+                    """.trimIndent()
+                )
+            }
+        }
+
         fun getInstance(context: Context): HahoDatabase {
             return INSTANCE ?: synchronized(this) {
                 INSTANCE ?: Room.databaseBuilder(
@@ -366,7 +462,8 @@ abstract class HahoDatabase : RoomDatabase() {
                         MIGRATION_5_6,
                         MIGRATION_6_7,
                         MIGRATION_7_8,
-                        MIGRATION_8_9
+                        MIGRATION_8_9,
+                        MIGRATION_9_10
                     )
                     .fallbackToDestructiveMigration(dropAllTables = true)
                     .build()

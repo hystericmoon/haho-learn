@@ -6,11 +6,20 @@
     "type": "mcq",
     "prompt": "Indonesia memiliki dua musim utama sepanjang tahun, yaitu musim hujan dan musim ...",
     "audio_text": "Indonesia memiliki dua musim utama sepanjang tahun, yaitu musim hujan dan musim apa? Pilih: Kemarau, Salju, Gugur, atau Semi.",
-    "options": ["Kemarau", "Salju", "Gugur", "Semi"],
+    "options": [
+      "Kemarau",
+      "Salju",
+      "Gugur",
+      "Semi"
+    ],
     "answer": "Kemarau",
     "hint": "Saat musim ini langit sering cerah dan hujan jarang turun.",
     "explanation": "Sebagai negara tropis, Indonesia mengenal dua musim utama: musim hujan dan musim kemarau.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "siklus_air"
+    }
   },
   {
     "id": "ipas-A-10-q2",
@@ -19,11 +28,20 @@
     "type": "mcq",
     "prompt": "Pada pagi hari yang cerah, matahari tampak terbit dari arah sebelah ...",
     "audio_text": "Pada pagi hari yang cerah, matahari tampak terbit dari arah sebelah mana? Pilih: Timur, Barat, Selatan, atau Utara.",
-    "options": ["Timur", "Barat", "Selatan", "Utara"],
+    "options": [
+      "Timur",
+      "Barat",
+      "Selatan",
+      "Utara"
+    ],
     "answer": "Timur",
     "hint": "Kebalikan dari arah terbenamnya matahari pada sore hari.",
     "explanation": "Matahari tampak terbit di sebelah timur pada pagi hari dan terbenam di barat pada sore hari.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "tata_surya"
+    }
   },
   {
     "id": "ipas-A-10-q3",
@@ -32,11 +50,20 @@
     "type": "mcq",
     "prompt": "Bentuk bulan yang tampak bulat penuh dan bersinar terang di langit malam disebut bulan ...",
     "audio_text": "Bentuk bulan yang tampak bulat penuh dan bersinar terang di langit malam disebut bulan apa? Pilih: Purnama, Sabit, Separuh, atau Gerhana.",
-    "options": ["Purnama", "Sabit", "Separuh", "Gerhana"],
+    "options": [
+      "Purnama",
+      "Sabit",
+      "Separuh",
+      "Gerhana"
+    ],
     "answer": "Purnama",
     "hint": "Bentuknya bundar sempurna seperti piring.",
     "explanation": "Bulan purnama adalah saat seluruh permukaan bulan yang menghadap bumi tampak bulat penuh.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "cuaca_siang_malam"
+    }
   },
   {
     "id": "ipas-A-10-q4",
@@ -54,7 +81,11 @@
     "answer": "Jaket hangat atau baju lengan panjang",
     "hint": "Pilih pakaian yang menjaga tubuh tetap hangat.",
     "explanation": "Jaket dan pakaian lengan panjang menjaga tubuh tetap hangat saat udara dingin di musim hujan.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "siklus_air"
+    }
   },
   {
     "id": "ipas-A-10-q5",
@@ -72,7 +103,11 @@
     "answer": "Hujan jarang turun dan tanah terasa kering",
     "hint": "Sinar matahari terasa lebih terik dan air sungai sedikit menyusut.",
     "explanation": "Musim kemarau ditandai oleh sedikitnya curah hujan, langit cerah, dan tanah yang lebih kering.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "cuaca_siang_malam"
+    }
   },
   {
     "id": "ipas-A-10-q6",
@@ -126,7 +161,11 @@
     "answer": "Menutup keran air dengan rapat setelah dipakai",
     "hint": "Gunakan air secukupnya dan jangan biarkan terbuang percuma.",
     "explanation": "Menutup keran rapat setelah digunakan membantu menjaga ketersediaan air bersih selama kemarau.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "cuaca_siang_malam"
+    }
   },
   {
     "id": "ipas-A-10-q9",
@@ -144,7 +183,11 @@
     "answer": "Bulan memantulkan cahaya dari matahari",
     "hint": "Bulan tidak menghasilkan cahaya sendiri seperti matahari.",
     "explanation": "Bulan tampak bercahaya di malam hari karena memantulkan sinar matahari yang jatuh ke permukaannya.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "cuaca_siang_malam"
+    }
   },
   {
     "id": "ipas-A-10-q10",
@@ -162,7 +205,11 @@
     "answer": "Hujan karena sawah membutuhkan banyak air",
     "hint": "Tanaman padi muda membutuhkan tanah sawah yang cukup berair.",
     "explanation": "Musim hujan menyediakan pasokan air yang cukup untuk mengolah tanah dan menanam padi di sawah.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "siklus_air"
+    }
   },
   {
     "id": "ipas-A-10-q11",
@@ -232,7 +279,11 @@
     "answer": "Musim hujan=Menyiapkan payung dan jas hujan|Musim kemarau=Memakai baju tipis menyerap keringat|Cuaca berangin di pantai=Bermain layang-layang bersama teman",
     "hint": "Cocokkan keadaan cuaca dengan pakaian atau aktivitas yang tepat.",
     "explanation": "Manusia menyesuaikan pakaian, perlengkapan, dan kegiatan dengan kondisi musim dan cuaca.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "cuaca_siang_malam"
+    }
   },
   {
     "id": "ipas-A-10-q15",
@@ -249,7 +300,11 @@
     "answer": "Matahari terbit di timur saat pagi,Matahari tinggi di tengah langit saat siang,Matahari terbenam di barat saat senja",
     "hint": "Dimulai saat pagi hari, lanjut ke siang hari, lalu berakhir di sore senja.",
     "explanation": "Dari pagi hingga sore, matahari tampak bergerak dari timur ke atas kepala lalu terbenam di barat.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "tata_surya"
+    }
   },
   {
     "id": "ipas-A-10-q16",
@@ -266,7 +321,11 @@
     "answer": "Bulan sabit tipis,Bulan separuh terang,Bulan purnama bulat penuh",
     "hint": "Mulai dari bagian bulan yang terlihat paling tipis hingga bulat penuh.",
     "explanation": "Kenampakan bulan membesar bertahap dari sabit tipis, separuh, lalu purnama bulat penuh.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "cuaca_siang_malam"
+    }
   },
   {
     "id": "ipas-A-10-q17",
@@ -284,7 +343,11 @@
     "answer": "Tanah longsor dan banjir di hilir",
     "hint": "Akar pohon berfungsi mengikat tanah dan menyerap air hujan.",
     "explanation": "Tanpa akar pohon penahan tanah dan penyerap air, hujan deras mudah memicu tanah longsor dan banjir.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "siklus_air"
+    }
   },
   {
     "id": "ipas-A-10-q18",
@@ -302,7 +365,11 @@
     "answer": "Cahaya matahari di siang hari jauh lebih terang di langit",
     "hint": "Sinar matahari membuat langit tampak biru terang sehingga sinar bintang kalah terang.",
     "explanation": "Bintang selalu ada di luar angkasa, tetapi cahayanya tertutup oleh terangnya sinar matahari pada siang hari.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "cuaca_siang_malam"
+    }
   },
   {
     "id": "ipas-A-10-q19",
@@ -336,6 +403,10 @@
     "answer": "Air laut dan sungai menguap terkena panas matahari,Uap air naik lalu mengembun membentuk awan,Awan tebal menampung titik air lalu turun hujan",
     "hint": "Mulai dari penguapan air di permukaan bumi, menjadi awan, lalu turun sebagai hujan.",
     "explanation": "Air menguap karena panas matahari, mengembun menjadi awan di langit, lalu turun kembali sebagai hujan.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "siklus_air"
+    }
   }
 ]

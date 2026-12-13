@@ -15,7 +15,12 @@
     "answer": "It is six o'clock",
     "hint": "Kata o'clock dipakai untuk jam tepat tanpa lewat menit.",
     "explanation": "Jam 06.00 tepat dalam bahasa Inggris disebut 'It is six o'clock'.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
   },
   {
     "id": "eng-B-01-q2",
@@ -41,7 +46,12 @@
     "type": "order",
     "prompt": "Susunlah kata-kata berikut menjadi kalimat bahasa Inggris yang benar!",
     "audio_text": "Arrange the words into a correct sentence: I study English every day.",
-    "options": ["English", "I", "every day", "study"],
+    "options": [
+      "English",
+      "I",
+      "every day",
+      "study"
+    ],
     "answer": "I,study,English,every day",
     "hint": "Mulai dari subjek (I), kata kerja (study), objek (English), lalu keterangan waktu.",
     "explanation": "Susunan kalimat yang tepat adalah: \"I study English every day\" (Saya belajar bahasa Inggris setiap hari).",
@@ -54,10 +64,359 @@
     "type": "mcq",
     "prompt": "\"What is Siti doing in the library?\" — \"She is ... a storybook.\"",
     "audio_text": "What is Siti doing in the library? She is reading a storybook.",
-    "options": ["reading", "cooking", "swimming", "sleeping"],
+    "options": [
+      "reading",
+      "cooking",
+      "swimming",
+      "sleeping"
+    ],
     "answer": "reading",
     "hint": "Kegiatan utama yang dilakukan dengan buku cerita di perpustakaan.",
     "explanation": "Di perpustakaan (library), Siti sedang membaca (reading) buku cerita.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "mint",
+      "badge_text": "Classroom",
+      "subtitle": "Benda di Kelas"
+    }
+  },
+  {
+    "id": "eng-B-01-q5",
+    "skill_id": "eng-B-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Bel masuk sekolah berbunyi pukul 07.00 tepat. Dalam bahasa Inggris, pukul 07.00 disebut ...",
+    "audio_text": "The school bell rings at seven o'clock.",
+    "options": [
+      "It is seven o'clock",
+      "It is half past seven",
+      "It is five o'clock",
+      "It is nine o'clock"
+    ],
+    "answer": "It is seven o'clock",
+    "hint": "Seven berarti tujuh dan o'clock berarti tepat.",
+    "explanation": "Pukul 07.00 tepat dalam bahasa Inggris adalah 'It is seven o'clock'.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
+  },
+  {
+    "id": "eng-B-01-q6",
+    "skill_id": "eng-B-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "\"I brush my teeth every morning.\" Arti kata \"brush my teeth\" adalah ...",
+    "audio_text": "I brush my teeth every morning.",
+    "options": [
+      "menggosok gigi",
+      "mencuci tangan",
+      "menyisir rambut",
+      "merapikan tempat tidur"
+    ],
+    "answer": "menggosok gigi",
+    "hint": "Teeth berarti gigi dan brush berarti menyikat atau menggosok.",
+    "explanation": "Brush my teeth berarti menggosok gigi.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "sky",
+      "badge_text": "Greetings",
+      "subtitle": "Sapaan Santun"
+    }
+  },
+  {
+    "id": "eng-B-01-q7",
+    "skill_id": "eng-B-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Setelah bangun tidur, Edo mandi sebelum memakai seragam. Bahasa Inggris dari \"mandi\" adalah ...",
+    "audio_text": "Edo takes a bath before wearing his uniform.",
+    "options": [
+      "take a bath",
+      "go to sleep",
+      "watch TV",
+      "study math"
+    ],
+    "answer": "take a bath",
+    "hint": "Kata bath berhubungan dengan kamar mandi.",
+    "explanation": "Take a bath berarti mandi.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-01-q8",
+    "skill_id": "eng-B-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "\"It is half past six.\" Jarum jam tersebut menunjukkan pukul ...",
+    "audio_text": "It is half past six.",
+    "options": [
+      "06.30",
+      "06.00",
+      "07.30",
+      "05.30"
+    ],
+    "answer": "06.30",
+    "hint": "Half past berarti lewat 30 menit (setengah jam).",
+    "explanation": "Half past six berarti pukul 6 lewat 30 menit, yaitu 06.30.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
+  },
+  {
+    "id": "eng-B-01-q9",
+    "skill_id": "eng-B-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Arti ungkapan \"Go to sleep\" dalam bahasa Indonesia adalah ...",
+    "audio_text": "What does go to sleep mean?",
+    "options": [
+      "Pergi tidur",
+      "Bangun tidur",
+      "Sarapan pagi",
+      "Pulang sekolah"
+    ],
+    "answer": "Pergi tidur",
+    "hint": "Sleep artinya tidur.",
+    "explanation": "Go to sleep berarti pergi tidur.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-01-q10",
+    "skill_id": "eng-B-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Sebelum berangkat ke sekolah pada pagi hari, kita makan pagi atau ...",
+    "audio_text": "We have breakfast before going to school.",
+    "options": [
+      "have breakfast",
+      "have dinner",
+      "take a nap",
+      "go home"
+    ],
+    "answer": "have breakfast",
+    "hint": "Makanan pagi dalam bahasa Inggris adalah breakfast.",
+    "explanation": "Have breakfast berarti sarapan atau makan pagi.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-01-q11",
+    "skill_id": "eng-B-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "Jam dinding di kelas menunjukkan pukul 09.30. Kalimat bahasa Inggris yang tepat adalah ...",
+    "audio_text": "The clock shows nine thirty or half past nine.",
+    "options": [
+      "It is half past nine",
+      "It is nine o'clock",
+      "It is half past ten",
+      "It is half past eight"
+    ],
+    "answer": "It is half past nine",
+    "hint": "Lewat 30 menit dari pukul sembilan (nine).",
+    "explanation": "Pukul 09.30 dalam bahasa Inggris disebut 'It is half past nine'.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
+  },
+  {
+    "id": "eng-B-01-q12",
+    "skill_id": "eng-B-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "\"What time does Rina go to bed?\" — \"She goes to bed at nine o'clock at night.\" Jam berapa Rina tidur?",
+    "audio_text": "She goes to bed at nine o'clock at night.",
+    "options": [
+      "Pukul sembilan malam",
+      "Pukul tujuh pagi",
+      "Pukul sembilan pagi",
+      "Pukul sepuluh malam"
+    ],
+    "answer": "Pukul sembilan malam",
+    "hint": "Nine berarti sembilan dan at night berarti pada malam hari.",
+    "explanation": "Nine o'clock at night artinya pukul sembilan malam.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
+  },
+  {
+    "id": "eng-B-01-q13",
+    "skill_id": "eng-B-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan kegiatan sehari-hari berikut dengan artinya!",
+    "audio_text": "Match the daily activities: Take a bath, Brush teeth, Have lunch.",
+    "options": [
+      "Take a bath=Mandi",
+      "Brush teeth=Menggosok gigi",
+      "Have lunch=Makan siang"
+    ],
+    "answer": "Take a bath=Mandi|Brush teeth=Menggosok gigi|Have lunch=Makan siang",
+    "hint": "Lunch berarti makan siang, teeth berarti gigi.",
+    "explanation": "Take a bath = Mandi, Brush teeth = Menggosok gigi, dan Have lunch = Makan siang.",
     "difficulty": 2
+  },
+  {
+    "id": "eng-B-01-q14",
+    "skill_id": "eng-B-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan pukul berikut dengan penyebutan bahasa Inggrisnya!",
+    "audio_text": "Match the times: five o'clock, half past seven, ten o'clock.",
+    "options": [
+      "05.00=Five o'clock",
+      "07.30=Half past seven",
+      "10.00=Ten o'clock"
+    ],
+    "answer": "05.00=Five o'clock|07.30=Half past seven|10.00=Ten o'clock",
+    "hint": "Pakai o'clock untuk jam tepat dan half past untuk lewat 30 menit.",
+    "explanation": "05.00 = Five o'clock, 07.30 = Half past seven, dan 10.00 = Ten o'clock.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
+  },
+  {
+    "id": "eng-B-01-q15",
+    "skill_id": "eng-B-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "order",
+    "prompt": "Susun kata-kata ini menjadi kalimat \"Saya bangun pukul lima tepat\"!",
+    "audio_text": "Arrange the words: I wake up at five o'clock.",
+    "options": [
+      "at",
+      "I",
+      "five o'clock",
+      "wake up"
+    ],
+    "answer": "I,wake up,at,five o'clock",
+    "hint": "Mulai dari subjek (I), kegiatan (wake up), lalu kata depan waktu (at).",
+    "explanation": "Kalimat yang benar adalah: I wake up at five o'clock.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
+  },
+  {
+    "id": "eng-B-01-q16",
+    "skill_id": "eng-B-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "\"At 12.30, Edo eats his lunch in the dining room.\" Arti kata \"lunch\" pada kalimat itu adalah ...",
+    "audio_text": "At twelve thirty, Edo eats his lunch in the dining room.",
+    "options": [
+      "Makan siang",
+      "Sarapan pagi",
+      "Makan malam",
+      "Camilan sore"
+    ],
+    "answer": "Makan siang",
+    "hint": "Waktu menunjukkan pukul 12.30 siang.",
+    "explanation": "Lunch berarti makan siang, breakfast sarapan pagi, dan dinner makan malam.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-01-q17",
+    "skill_id": "eng-B-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "\"Lani takes a nap at half past one in the afternoon.\" Pukul berapa Lani tidur siang?",
+    "audio_text": "Lani takes a nap at half past one in the afternoon.",
+    "options": [
+      "Pukul 01.30 siang",
+      "Pukul 01.00 siang",
+      "Pukul 02.30 siang",
+      "Pukul 12.30 siang"
+    ],
+    "answer": "Pukul 01.30 siang",
+    "hint": "Half past one berarti pukul satu lewat tiga puluh menit.",
+    "explanation": "Half past one in the afternoon berarti pukul 01.30 siang.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
+  },
+  {
+    "id": "eng-B-01-q18",
+    "skill_id": "eng-B-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "mcq",
+    "prompt": "\"Every evening, Budi ... his hands before eating dinner.\" Kata kerja yang tepat untuk melengkapi kalimat tersebut adalah ...",
+    "audio_text": "Every evening, Budi washes his hands before eating dinner.",
+    "options": [
+      "washes",
+      "wash",
+      "washing",
+      "washed"
+    ],
+    "answer": "washes",
+    "hint": "Subjek tunggal (Budi) pada kegiatan rutin memakai akhiran -es pada kata wash.",
+    "explanation": "Untuk subjek orang ketiga tunggal seperti Budi, kata kerja wash ditambah -es menjadi washes.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "sky",
+      "badge_text": "Greetings",
+      "subtitle": "Sapaan Santun"
+    }
+  },
+  {
+    "id": "eng-B-01-q19",
+    "skill_id": "eng-B-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan keterangan waktu berikut dengan artinya dalam bahasa Indonesia!",
+    "audio_text": "Match the time expressions: In the morning, In the afternoon, In the evening.",
+    "options": [
+      "In the morning=Pada pagi hari",
+      "In the afternoon=Pada siang hari",
+      "In the evening=Pada malam hari"
+    ],
+    "answer": "In the morning=Pada pagi hari|In the afternoon=Pada siang hari|In the evening=Pada malam hari",
+    "hint": "Morning untuk pagi, afternoon untuk siang hingga sore, evening untuk petang atau malam.",
+    "explanation": "In the morning = Pada pagi hari, In the afternoon = Pada siang hari, dan In the evening = Pada malam hari.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-B-01-q20",
+    "skill_id": "eng-B-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-menyimak",
+    "type": "order",
+    "prompt": "Susun kata berikut menjadi kalimat \"Dia pergi ke sekolah pukul tujuh\"!",
+    "audio_text": "Arrange the words: She goes to school at seven.",
+    "options": [
+      "school",
+      "goes",
+      "at seven",
+      "to",
+      "She"
+    ],
+    "answer": "She,goes,to,school,at seven",
+    "hint": "Mulai dengan She, lalu kata kerja goes, lalu tempat dan waktu.",
+    "explanation": "Kalimat yang benar adalah: She goes to school at seven.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
   }
 ]

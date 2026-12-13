@@ -13,7 +13,7 @@
       "3/4"
     ],
     "answer": "4 1/2",
-    "hint": "Kalikan pembilang dengan bilangan bulat.",
+    "hint": "Hitung perkalian 8 dengan 6 secara bersusun atau dengan menguraikan bilangan.",
     "explanation": "6/8 × 6 = 36/8 = 4 1/2.",
     "difficulty": 1,
     "check": {
@@ -35,7 +35,7 @@
       "3 1/5"
     ],
     "answer": "3 1/5",
-    "hint": "Kalikan pembilang dengan bilangan bulat.",
+    "hint": "Hitung perkalian 5 dengan 4 secara bersusun atau dengan menguraikan bilangan.",
     "explanation": "4/5 × 4 = 16/5 = 3 1/5.",
     "difficulty": 1,
     "check": {
@@ -57,7 +57,7 @@
       "1 2/3"
     ],
     "answer": "1 1/3",
-    "hint": "Kalikan pembilang dengan bilangan bulat.",
+    "hint": "Hitung perkalian 3 dengan 4 secara bersusun atau dengan menguraikan bilangan.",
     "explanation": "1/3 × 4 = 4/3 = 1 1/3.",
     "difficulty": 1,
     "check": {
@@ -79,7 +79,7 @@
       "2/3"
     ],
     "answer": "2 2/3",
-    "hint": "Kalikan pembilang dengan bilangan bulat.",
+    "hint": "Hitung perkalian 6 dengan 4 secara bersusun atau dengan menguraikan bilangan.",
     "explanation": "4/6 × 4 = 16/6 = 2 2/3.",
     "difficulty": 1,
     "check": {
@@ -96,7 +96,7 @@
     "audio_text": "Hitunglah: satu koma lima dikali sembilan sama dengan titik-titik",
     "options": [],
     "answer": "13,5",
-    "hint": "Kalikan tanpa koma, lalu letakkan koma kembali.",
+    "hint": "Hitung perkalian 5 dengan 9 secara bersusun atau dengan menguraikan bilangan.",
     "explanation": "1,5 × 9 = 13,5.",
     "difficulty": 1,
     "check": {
@@ -118,7 +118,7 @@
       "3,4"
     ],
     "answer": "1,2",
-    "hint": "Kalikan tanpa koma, lalu letakkan koma kembali.",
+    "hint": "Hitung perkalian 4 dengan 3 secara bersusun atau dengan menguraikan bilangan.",
     "explanation": "0,4 × 3 = 1,2.",
     "difficulty": 1,
     "check": {
@@ -140,7 +140,7 @@
       "2,4"
     ],
     "answer": "2,4",
-    "hint": "Kalikan tanpa koma, lalu letakkan koma kembali.",
+    "hint": "Hitung perkalian 8 dengan 3 secara bersusun atau dengan menguraikan bilangan.",
     "explanation": "0,8 × 3 = 2,4.",
     "difficulty": 1,
     "check": {
@@ -162,7 +162,7 @@
       "22,4"
     ],
     "answer": "22,4",
-    "hint": "Kalikan tanpa koma, lalu letakkan koma kembali.",
+    "hint": "Hitung perkalian 2 dengan 7 secara bersusun atau dengan menguraikan bilangan.",
     "explanation": "3,2 × 7 = 22,4.",
     "difficulty": 1,
     "check": {
@@ -184,7 +184,7 @@
       "0,92"
     ],
     "answer": "0,45",
-    "hint": "Ubah penyebut menjadi 10, 100, atau bagi pembilang dengan penyebut.",
+    "hint": "Perhatikan angka 9/20 pada soal: ubah penyebut menjadi 10, 100, atau bagi pembilang dengan penyebut.",
     "explanation": "9 : 20 = 0,45.",
     "difficulty": 1,
     "check": {
@@ -201,7 +201,7 @@
     "audio_text": "Bentuk desimal dari satu per dua adalah titik-titik",
     "options": [],
     "answer": "0,5",
-    "hint": "Ubah penyebut menjadi 10, 100, atau bagi pembilang dengan penyebut.",
+    "hint": "Perhatikan angka 1/2 pada soal: ubah penyebut menjadi 10, 100, atau bagi pembilang dengan penyebut.",
     "explanation": "1 : 2 = 0,5.",
     "difficulty": 1,
     "check": {
@@ -223,7 +223,7 @@
       "1/6"
     ],
     "answer": "1/6",
-    "hint": "Kalikan pembilang dengan pembilang, penyebut dengan penyebut.",
+    "hint": "Kalikan pembilang dan penyebut pada 2/3 × 1/4, lalu sederhanakan.",
     "explanation": "2 × 1 = 2 dan 3 × 4 = 12. Hasil: 1/6.",
     "difficulty": 1,
     "check": {
@@ -240,7 +240,7 @@
     "audio_text": "Hitunglah: satu per tiga dikali satu per delapan sama dengan titik-titik",
     "options": [],
     "answer": "1/24",
-    "hint": "Kalikan pembilang dengan pembilang, penyebut dengan penyebut.",
+    "hint": "Kalikan pembilang dan penyebut pada 1/3 × 1/8, lalu sederhanakan.",
     "explanation": "1 × 1 = 1 dan 3 × 8 = 24. Hasil: 1/24.",
     "difficulty": 1,
     "check": {
@@ -257,7 +257,7 @@
     "audio_text": "Hitunglah: satu per tiga dikali tiga per lima sama dengan titik-titik",
     "options": [],
     "answer": "1/5",
-    "hint": "Kalikan pembilang dengan pembilang, penyebut dengan penyebut.",
+    "hint": "Kalikan pembilang dan penyebut pada 1/3 × 3/5, lalu sederhanakan.",
     "explanation": "1 × 3 = 3 dan 3 × 5 = 15. Hasil: 1/5.",
     "difficulty": 1,
     "check": {
@@ -279,7 +279,7 @@
       "24/25"
     ],
     "answer": "2/3",
-    "hint": "Kalikan pembilang dengan pembilang, penyebut dengan penyebut.",
+    "hint": "Kalikan pembilang dan penyebut pada 4/5 × 5/6, lalu sederhanakan.",
     "explanation": "4 × 5 = 20 dan 5 × 6 = 30. Hasil: 2/3.",
     "difficulty": 1,
     "check": {
@@ -296,7 +296,7 @@
     "audio_text": "Hitunglah: dua per tiga dibagi dua per lima sama dengan titik-titik",
     "options": [],
     "answer": "1 2/3",
-    "hint": "Mengubah pembagian menjadi perkalian dengan kebalikan pecahan kedua.",
+    "hint": "Ubah pembagian 2/3 ÷ 2/5 menjadi perkalian dengan kebalikan 2/5.",
     "explanation": "2/3 ÷ 2/5 = 2/3 × 5/2 = 1 2/3.",
     "difficulty": 2,
     "check": {
@@ -318,7 +318,7 @@
       "1 3/10"
     ],
     "answer": "5/6",
-    "hint": "Mengubah pembagian menjadi perkalian dengan kebalikan pecahan kedua.",
+    "hint": "Ubah pembagian 1/2 ÷ 3/5 menjadi perkalian dengan kebalikan 3/5.",
     "explanation": "1/2 ÷ 3/5 = 1/2 × 5/3 = 5/6.",
     "difficulty": 2,
     "check": {
@@ -340,7 +340,7 @@
       "1"
     ],
     "answer": "3/4",
-    "hint": "Mengubah pembagian menjadi perkalian dengan kebalikan pecahan kedua.",
+    "hint": "Ubah pembagian 1/2 ÷ 2/3 menjadi perkalian dengan kebalikan 2/3.",
     "explanation": "1/2 ÷ 2/3 = 1/2 × 3/2 = 3/4.",
     "difficulty": 2,
     "check": {
@@ -362,7 +362,7 @@
       "1 1/10"
     ],
     "answer": "3 3/5",
-    "hint": "Mengubah pembagian menjadi perkalian dengan kebalikan pecahan kedua.",
+    "hint": "Ubah pembagian 3/5 ÷ 1/6 menjadi perkalian dengan kebalikan 1/6.",
     "explanation": "3/5 ÷ 1/6 = 3/5 × 6/1 = 3 3/5.",
     "difficulty": 2,
     "check": {
@@ -384,7 +384,7 @@
       "1 1/5"
     ],
     "answer": "1 1/5",
-    "hint": "Mengubah pembagian menjadi perkalian dengan kebalikan pecahan kedua.",
+    "hint": "Ubah pembagian 1/5 ÷ 1/6 menjadi perkalian dengan kebalikan 1/6.",
     "explanation": "1/5 ÷ 1/6 = 1/5 × 6/1 = 1 1/5.",
     "difficulty": 2,
     "check": {
@@ -406,7 +406,7 @@
       "0,12"
     ],
     "answer": "0,12",
-    "hint": "Kalikan tanpa koma, lalu hitung jumlah angka di belakang koma kedua bilangan.",
+    "hint": "Kalikan angka dari 0,4 dan 0,3 tanpa koma dulu, lalu pasang koma sesuai total angka di belakang koma.",
     "explanation": "0,4 × 0,3 = 0,12.",
     "difficulty": 2,
     "check": {
@@ -423,7 +423,7 @@
     "audio_text": "Hitunglah: nol koma delapan dikali nol koma dua sama dengan titik-titik",
     "options": [],
     "answer": "0,16",
-    "hint": "Kalikan tanpa koma, lalu hitung jumlah angka di belakang koma kedua bilangan.",
+    "hint": "Kalikan angka dari 0,8 dan 0,2 tanpa koma dulu, lalu pasang koma sesuai total angka di belakang koma.",
     "explanation": "0,8 × 0,2 = 0,16.",
     "difficulty": 2,
     "check": {
@@ -445,7 +445,7 @@
       "0,6"
     ],
     "answer": "0,6",
-    "hint": "Kalikan tanpa koma, lalu hitung jumlah angka di belakang koma kedua bilangan.",
+    "hint": "Kalikan angka dari 1,2 dan 0,5 tanpa koma dulu, lalu pasang koma sesuai total angka di belakang koma.",
     "explanation": "1,2 × 0,5 = 0,6.",
     "difficulty": 2,
     "check": {
@@ -467,7 +467,7 @@
       "0,036"
     ],
     "answer": "0,36",
-    "hint": "Kalikan tanpa koma, lalu hitung jumlah angka di belakang koma kedua bilangan.",
+    "hint": "Kalikan angka dari 0,6 dan 0,6 tanpa koma dulu, lalu pasang koma sesuai total angka di belakang koma.",
     "explanation": "0,6 × 0,6 = 0,36.",
     "difficulty": 2,
     "check": {
@@ -489,7 +489,7 @@
       "1"
     ],
     "answer": "1",
-    "hint": "Kalikan tanpa koma, lalu hitung jumlah angka di belakang koma kedua bilangan.",
+    "hint": "Kalikan angka dari 2,5 dan 0,4 tanpa koma dulu, lalu pasang koma sesuai total angka di belakang koma.",
     "explanation": "2,5 × 0,4 = 1.",
     "difficulty": 2,
     "check": {
@@ -511,7 +511,7 @@
       "Rp32.000"
     ],
     "answer": "Rp24.000",
-    "hint": "Kalikan harga satu kg dengan banyak kg.",
+    "hint": "Kalikan harga satuan Rp16.000 dengan banyaknya (1,5) untuk mendapatkan total bayar.",
     "explanation": "Rp16.000 × 1,5 = Rp24.000.",
     "difficulty": 2,
     "check": {
@@ -533,7 +533,7 @@
       "Rp400.000"
     ],
     "answer": "Rp40.000",
-    "hint": "Kalikan harga satu kg dengan banyak kg.",
+    "hint": "Kalikan harga satuan Rp16.000 dengan banyaknya (2,5) untuk mendapatkan total bayar.",
     "explanation": "Rp16.000 × 2,5 = Rp40.000.",
     "difficulty": 2,
     "check": {
@@ -555,7 +555,7 @@
       "Rp42.750"
     ],
     "answer": "Rp42.750",
-    "hint": "Kalikan harga satu kg dengan banyak kg.",
+    "hint": "Kalikan harga satuan Rp9.500 dengan banyaknya (4,5) untuk mendapatkan total bayar.",
     "explanation": "Rp9.500 × 4,5 = Rp42.750.",
     "difficulty": 2,
     "check": {
@@ -577,7 +577,7 @@
       "Rp287.500"
     ],
     "answer": "Rp28.750",
-    "hint": "Kalikan harga satu kg dengan banyak kg.",
+    "hint": "Kalikan harga satuan Rp11.500 dengan banyaknya (2,5) untuk mendapatkan total bayar.",
     "explanation": "Rp11.500 × 2,5 = Rp28.750.",
     "difficulty": 2,
     "check": {
@@ -599,7 +599,7 @@
       "Rp107.500"
     ],
     "answer": "Rp96.750",
-    "hint": "Kalikan harga satu kg dengan banyak kg.",
+    "hint": "Kalikan harga satuan Rp21.500 dengan banyaknya (4,5) untuk mendapatkan total bayar.",
     "explanation": "Rp21.500 × 4,5 = Rp96.750.",
     "difficulty": 2,
     "check": {
@@ -616,7 +616,7 @@
     "audio_text": "Hitunglah: dua belas dibagi satu koma lima sama dengan titik-titik",
     "options": [],
     "answer": "8",
-    "hint": "Kalikan kedua bilangan dengan 10 supaya pembagi menjadi bilangan bulat.",
+    "hint": "Perhatikan angka 12 dan 1,5 pada soal: kalikan kedua bilangan dengan 10 supaya pembagi menjadi bilangan bulat.",
     "explanation": "12 ÷ 1,5 = 8.",
     "difficulty": 2,
     "check": {
@@ -638,7 +638,7 @@
       "7"
     ],
     "answer": "6",
-    "hint": "Kalikan kedua bilangan dengan 10 supaya pembagi menjadi bilangan bulat.",
+    "hint": "Perhatikan angka 3 dan 0,5 pada soal: kalikan kedua bilangan dengan 10 supaya pembagi menjadi bilangan bulat.",
     "explanation": "3 ÷ 0,5 = 6.",
     "difficulty": 2,
     "check": {
@@ -660,7 +660,7 @@
       "9"
     ],
     "answer": "8",
-    "hint": "Kalikan kedua bilangan dengan 10 supaya pembagi menjadi bilangan bulat.",
+    "hint": "Perhatikan angka 4 dan 0,5 pada soal: kalikan kedua bilangan dengan 10 supaya pembagi menjadi bilangan bulat.",
     "explanation": "4 ÷ 0,5 = 8.",
     "difficulty": 2,
     "check": {
@@ -677,7 +677,7 @@
     "audio_text": "Kebun Pak Oka seluas dua per empat hektare. Sebanyak dua per sembilan bagian kebun ditanami cabai. Berapa ha luas kebun cabai?",
     "options": [],
     "answer": "1/9",
-    "hint": "Kata \"bagian dari\" berarti kalikan kedua pecahan.",
+    "hint": "Kata bagian dari artinya kalikan pecahan 2/4 dengan 2/9, lalu sederhanakan.",
     "explanation": "2/4 × 2/9 = 1/9 ha.",
     "difficulty": 3,
     "check": {
@@ -699,7 +699,7 @@
       "3/10"
     ],
     "answer": "9/20",
-    "hint": "Kata \"bagian dari\" berarti kalikan kedua pecahan.",
+    "hint": "Samakan penyebut 3/4 dan 3/5, lalu kurangi yang besar dengan yang kecil.",
     "explanation": "3/4 × 3/5 = 9/20 kg.",
     "difficulty": 3,
     "check": {
@@ -721,7 +721,7 @@
       "17/20"
     ],
     "answer": "3/20",
-    "hint": "Kata \"bagian dari\" berarti kalikan kedua pecahan.",
+    "hint": "Samakan penyebut 1/4 dan 3/5, lalu kurangi yang besar dengan yang kecil.",
     "explanation": "1/4 × 3/5 = 3/20 kg.",
     "difficulty": 3,
     "check": {
@@ -738,7 +738,7 @@
     "audio_text": "Kebun Pak Udin seluas satu per tiga hektare. Sebanyak satu per empat bagian kebun ditanami cabai. Berapa ha luas kebun cabai?",
     "options": [],
     "answer": "1/12",
-    "hint": "Kata \"bagian dari\" berarti kalikan kedua pecahan.",
+    "hint": "Kata bagian dari artinya kalikan pecahan 1/3 dengan 1/4, lalu sederhanakan.",
     "explanation": "1/3 × 1/4 = 1/12 ha.",
     "difficulty": 3,
     "check": {
@@ -760,7 +760,7 @@
       "1/18"
     ],
     "answer": "1/18",
-    "hint": "Kata \"bagian dari\" berarti kalikan kedua pecahan.",
+    "hint": "Samakan penyebut 2/4 dan 1/9, lalu kurangi yang besar dengan yang kecil.",
     "explanation": "2/4 × 1/9 = 1/18 kg.",
     "difficulty": 3,
     "check": {
@@ -777,7 +777,7 @@
     "audio_text": "Tali sepanjang dua per tiga meter dipotong menjadi tiga bagian sama panjang. Berapa m panjang tiap potongan?",
     "options": [],
     "answer": "2/9",
-    "hint": "Membagi pecahan dengan bilangan bulat sama dengan mengalikan dengan 1/bilangan itu.",
+    "hint": "Semua potongan ada 2/3 (penyebut) dan yang diambil ada 3 (pembilang).",
     "explanation": "2/3 ÷ 3 = 2/9 m.",
     "difficulty": 3,
     "check": {
@@ -794,7 +794,7 @@
     "audio_text": "Tali sepanjang tiga per empat meter dipotong menjadi enam bagian sama panjang. Berapa m panjang tiap potongan?",
     "options": [],
     "answer": "1/8",
-    "hint": "Membagi pecahan dengan bilangan bulat sama dengan mengalikan dengan 1/bilangan itu.",
+    "hint": "Semua potongan ada 3/4 (penyebut) dan yang diambil ada 6 (pembilang).",
     "explanation": "3/4 ÷ 6 = 1/8 m.",
     "difficulty": 3,
     "check": {
@@ -816,7 +816,7 @@
       "7/10"
     ],
     "answer": "1/10",
-    "hint": "Membagi pecahan dengan bilangan bulat sama dengan mengalikan dengan 1/bilangan itu.",
+    "hint": "Semua potongan ada 1/2 (penyebut) dan yang diambil ada 5 (pembilang).",
     "explanation": "1/2 ÷ 5 = 1/10 m.",
     "difficulty": 3,
     "check": {

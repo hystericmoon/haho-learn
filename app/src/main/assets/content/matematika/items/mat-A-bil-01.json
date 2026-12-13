@@ -5,7 +5,7 @@
     "cp_ref": "046/H/KR/2025:mat-A-bilangan",
     "type": "mcq",
     "prompt": "Berapa jumlah semua balok pada gambar di atas?",
-    "audio_text": "Lihat balok pada layar. Ada dua puluhan dan empat satuan. Berapa jumlah semua balok?",
+    "audio_text": "Lihat balok pada layar. Ada dua puluhan dan empat satuan. Berapa jumlah semua balok? Pilihannya: 24, 42, 20, atau 14.",
     "options": [
       "24",
       "42",
@@ -27,7 +27,7 @@
     "cp_ref": "046/H/KR/2025:mat-A-bilangan",
     "type": "mcq",
     "prompt": "Bilangan 37 terdiri dari berapa puluhan dan satuan?",
-    "audio_text": "Bilangan tiga puluh tujuh terdiri dari berapa puluhan dan berapa satuan?",
+    "audio_text": "Bilangan tiga puluh tujuh terdiri dari berapa puluhan dan berapa satuan? Pilihannya: 3 puluhan dan 7 satuan, 7 puluhan dan 3 satuan, 3 puluhan dan 3 satuan, atau 30 puluhan dan 7 satuan.",
     "options": [
       "3 puluhan dan 7 satuan",
       "7 puluhan dan 3 satuan",
@@ -84,7 +84,7 @@
     "cp_ref": "046/H/KR/2025:mat-A-bilangan",
     "type": "mcq",
     "prompt": "Bilangan manakah yang lebih besar dari 43?",
-    "audio_text": "Bilangan manakah yang lebih besar dari empat puluh tiga?",
+    "audio_text": "Bilangan manakah yang lebih besar dari empat puluh tiga? Pilihannya: 48, 39, 41, atau 34.",
     "options": [
       "48",
       "39",
@@ -95,5 +95,344 @@
     "hint": "Cari bilangan dengan puluhan 4 dan satuan lebih dari 3.",
     "explanation": "Bilangan 48 memiliki satuan 8 yang lebih besar dari 3, sehingga 48 > 43.",
     "difficulty": 2
+  },
+  {
+    "id": "mat-A-bil-01-q6",
+    "skill_id": "mat-A-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Berapa jumlah semua balok nilai tempat pada gambar di atas?",
+    "audio_text": "Lihat balok nilai tempat di layar. Hitung puluhan dan satuannya. Berapa jumlah semua balok? Pilihannya: 35, 53, 30, atau 25.",
+    "options": [
+      "35",
+      "53",
+      "30",
+      "25"
+    ],
+    "answer": "35",
+    "hint": "Hitung dulu 3 batang puluhan (30), lalu tambahkan 5 balok satuan.",
+    "explanation": "Ada 3 puluhan (30) dan 5 satuan (5), jadi jumlahnya 30 + 5 = 35.",
+    "difficulty": 1,
+    "check": {
+      "expr": "3*10 + 5",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "base_ten",
+      "value": 35
+    }
+  },
+  {
+    "id": "mat-A-bil-01-q7",
+    "skill_id": "mat-A-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Lihat balok nilai tempat di atas. Tulis bilangan yang ditunjukkan!",
+    "audio_text": "Lihat balok nilai tempat di atas. Ada empat puluhan dan dua satuan. Tulis bilangannya.",
+    "options": [],
+    "answer": "42",
+    "hint": "Ada 4 batang puluhan artinya 40, lalu tambah 2 balok satuan.",
+    "explanation": "Bilangan dari 4 puluhan (40) dan 2 satuan adalah 42.",
+    "difficulty": 1,
+    "check": {
+      "expr": "4*10 + 2",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "base_ten",
+      "value": 42
+    }
+  },
+  {
+    "id": "mat-A-bil-01-q8",
+    "skill_id": "mat-A-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Bilangan 46 terdiri dari berapa puluhan dan satuan?",
+    "audio_text": "Bilangan empat puluh enam terdiri dari berapa puluhan dan satuan? Pilihannya: 4 puluhan dan 6 satuan, 6 puluhan dan 4 satuan, 4 puluhan dan 4 satuan, atau 40 puluhan dan 6 satuan.",
+    "options": [
+      "4 puluhan dan 6 satuan",
+      "6 puluhan dan 4 satuan",
+      "4 puluhan dan 4 satuan",
+      "40 puluhan dan 6 satuan"
+    ],
+    "answer": "4 puluhan dan 6 satuan",
+    "hint": "Angka di depan pada 46 adalah 4 (puluhan) dan angka di belakang adalah 6 (satuan).",
+    "explanation": "Pada bilangan 46, angka 4 menempati puluhan dan angka 6 menempati satuan.",
+    "difficulty": 1,
+    "check": {
+      "expr": "\"4 puluhan dan 6 satuan\"",
+      "fmt": "text"
+    },
+    "visual": {
+      "kind": "base_ten",
+      "value": 46
+    }
+  },
+  {
+    "id": "mat-A-bil-01-q9",
+    "skill_id": "mat-A-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Bima mengumpulkan 2 puluhan dan 9 satuan stik es krim. Berapa jumlah stik es krim Bima?",
+    "audio_text": "Bima mengumpulkan dua puluhan dan sembilan satuan stik es krim. Berapa jumlah semuanya?",
+    "options": [],
+    "answer": "29",
+    "hint": "Gabungkan 2 puluhan (20) dengan 9 satuan: 20 + 9.",
+    "explanation": "Nilai 2 puluhan adalah 20, ditambah 9 satuan menjadi 29.",
+    "difficulty": 2,
+    "check": {
+      "expr": "2*10 + 9",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "base_ten",
+      "value": 29
+    }
+  },
+  {
+    "id": "mat-A-bil-01-q10",
+    "skill_id": "mat-A-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Pada bilangan 53, angka 5 bernilai berapa?",
+    "audio_text": "Pada bilangan lima puluh tiga, angka lima bernilai berapa? Pilihannya: 50, 5, 53, atau 30.",
+    "options": [
+      "50",
+      "5",
+      "53",
+      "30"
+    ],
+    "answer": "50",
+    "hint": "Angka 5 pada 53 berada di tempat puluhan, jadi dikali 10.",
+    "explanation": "Karena 5 berada di tempat puluhan pada bilangan 53, nilainya 50.",
+    "difficulty": 2,
+    "check": {
+      "expr": "5*10",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "base_ten",
+      "value": 53
+    }
+  },
+  {
+    "id": "mat-A-bil-01-q11",
+    "skill_id": "mat-A-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Bilangan manakah yang lebih kecil dari 32?",
+    "audio_text": "Bilangan manakah yang lebih kecil dari tiga puluh dua? Pilihannya: 28, 35, 41, atau 33.",
+    "options": [
+      "28",
+      "35",
+      "41",
+      "33"
+    ],
+    "answer": "28",
+    "hint": "Bandingkan puluhannya dulu: 2 puluhan pada 28 lebih kecil dari 3 puluhan pada 32.",
+    "explanation": "Di antara pilihan, 28 lebih kecil dari 32 karena puluhannya 2.",
+    "difficulty": 2,
+    "check": {
+      "expr": "min([28, 35, 41, 33])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-01-q12",
+    "skill_id": "mat-A-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Ada 5 puluhan dan 0 satuan balok pada gambar. Berapa bilangan yang terbentuk?",
+    "audio_text": "Ada lima puluhan dan nol satuan balok pada gambar. Berapa bilangan yang terbentuk?",
+    "options": [],
+    "answer": "50",
+    "hint": "Hitung 5 batang puluhan: 10, 20, 30, 40, 50, tanpa satuan tambahan.",
+    "explanation": "Nilai 5 puluhan dan 0 satuan adalah 50.",
+    "difficulty": 2,
+    "check": {
+      "expr": "5*10 + 0",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "base_ten",
+      "value": 50
+    }
+  },
+  {
+    "id": "mat-A-bil-01-q13",
+    "skill_id": "mat-A-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "order",
+    "prompt": "Urutkan bilangan berikut dari yang TERBESAR ke yang TERKECIL!",
+    "audio_text": "Urutkan bilangan empat puluh satu, dua puluh sembilan, tiga puluh enam, dan empat puluh delapan dari yang terbesar ke yang terkecil.",
+    "options": [
+      "41",
+      "29",
+      "36",
+      "48"
+    ],
+    "answer": "48,41,36,29",
+    "hint": "Cari puluhan terbesar dulu: antara 41 dan 48, angka 48 lebih besar, lalu 41, 36, dan 29.",
+    "explanation": "Urutan dari terbesar ke terkecil adalah 48, 41, 36, 29.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sorted_desc([41, 29, 36, 48])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-A-bil-01-q14",
+    "skill_id": "mat-A-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "match",
+    "prompt": "Pasangkan uraian puluhan dan satuan dengan bilangannya!",
+    "audio_text": "Pasangkan uraian puluhan dan satuan di kiri dengan bilangannya di kanan.",
+    "options": [
+      "3 puluhan 1 satuan=31",
+      "1 puluhan 9 satuan=19",
+      "4 puluhan 5 satuan=45"
+    ],
+    "answer": "3 puluhan 1 satuan=31|1 puluhan 9 satuan=19|4 puluhan 5 satuan=45",
+    "hint": "Tulis angka puluhan di depan dan satuan di belakang: 3 dan 1 menjadi 31, 1 dan 9 menjadi 19, 4 dan 5 menjadi 45.",
+    "explanation": "Pasangan yang benar: 3 puluhan 1 satuan = 31, 1 puluhan 9 satuan = 19, dan 4 puluhan 5 satuan = 45.",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"3 puluhan 1 satuan=31|1 puluhan 9 satuan=19|4 puluhan 5 satuan=45\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-bil-01-q15",
+    "skill_id": "mat-A-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Siti mempunyai 38 biji congklak. Jika ia menambah 1 puluhan lagi, berapa banyak biji congklak Siti?",
+    "audio_text": "Siti mempunyai tiga puluh delapan biji congklak. Jika ia menambah satu puluhan lagi, berapa banyak biji congklak Siti? Pilihannya: 48, 39, 28, atau 40.",
+    "options": [
+      "48",
+      "39",
+      "28",
+      "40"
+    ],
+    "answer": "48",
+    "hint": "Menambah 1 puluhan berarti menambah 10 pada 38: angka puluhannya naik dari 3 menjadi 4.",
+    "explanation": "Hasil 38 + 10 = 48 biji congklak.",
+    "difficulty": 2,
+    "check": {
+      "expr": "38 + 10",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "base_ten",
+      "value": 48
+    }
+  },
+  {
+    "id": "mat-A-bil-01-q16",
+    "skill_id": "mat-A-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Aku adalah bilangan antara 40 dan 50. Angka satuanku adalah 7. Bilangan berapakah aku?",
+    "audio_text": "Aku adalah bilangan antara empat puluh dan lima puluh. Angka satuanku adalah tujuh. Bilangan berapakah aku? Pilihannya: 47, 37, 74, atau 57.",
+    "options": [
+      "47",
+      "37",
+      "74",
+      "57"
+    ],
+    "answer": "47",
+    "hint": "Bilangan antara 40 dan 50 punya angka puluhan 4. Pasangkan dengan satuan 7.",
+    "explanation": "Puluhan 4 dan satuan 7 membentuk bilangan 47.",
+    "difficulty": 3,
+    "check": {
+      "expr": "4*10 + 7",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-01-q17",
+    "skill_id": "mat-A-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Rani punya 4 puluhan dan 12 satuan kancing. Jika 10 satuan ditukar menjadi 1 puluhan, berapa jumlah semua kancing Rani?",
+    "audio_text": "Rani punya empat puluhan dan dua belas satuan kancing. Jika sepuluh satuan ditukar menjadi satu puluhan, berapa jumlah semua kancing Rani?",
+    "options": [],
+    "answer": "52",
+    "hint": "Tambahkan 40 dengan 12: 4 puluhan ditambah 1 puluhan menjadi 5 puluhan, sisa 2 satuan.",
+    "explanation": "Hasil 40 + 12 = 52 kancing (5 puluhan dan 2 satuan).",
+    "difficulty": 3,
+    "check": {
+      "expr": "4*10 + 12",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "base_ten",
+      "value": 52
+    }
+  },
+  {
+    "id": "mat-A-bil-01-q18",
+    "skill_id": "mat-A-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Di rak ada 45 buku, 54 buku, 39 buku, dan 49 buku. Mana bilangan yang punya puluhan paling kecil?",
+    "audio_text": "Di rak ada empat puluh lima, lima puluh empat, tiga puluh sembilan, dan empat puluh sembilan buku. Mana bilangan yang punya puluhan paling kecil? Pilihannya: 39, 45, 49, atau 54.",
+    "options": [
+      "39",
+      "45",
+      "49",
+      "54"
+    ],
+    "answer": "39",
+    "hint": "Lihat angka di depan setiap bilangan: 4, 5, 3, dan 4. Mana yang paling kecil?",
+    "explanation": "Angka puluhan terkecil adalah 3, yaitu pada bilangan 39.",
+    "difficulty": 3,
+    "check": {
+      "expr": "min([45, 54, 39, 49])",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-01-q19",
+    "skill_id": "mat-A-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Sebuah bilangan terdiri dari 6 puluhan dan 4 satuan. Jika diambil 2 puluhan, tinggal berapa bilangan itu?",
+    "audio_text": "Sebuah bilangan terdiri dari enam puluhan dan empat satuan. Jika diambil dua puluhan, tinggal berapa bilangan itu?",
+    "options": [],
+    "answer": "44",
+    "hint": "Mula-mula bilangannya 64. Kurangi puluhannya sebanyak 2: 64 dikurangi 20.",
+    "explanation": "Hasil 64 - 20 = 44 (4 puluhan dan 4 satuan).",
+    "difficulty": 3,
+    "check": {
+      "expr": "64 - 20",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "base_ten",
+      "value": 44
+    }
+  },
+  {
+    "id": "mat-A-bil-01-q20",
+    "skill_id": "mat-A-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "match",
+    "prompt": "Pasangkan bilangan di kiri dengan hasil tambah 10 di kanan!",
+    "audio_text": "Pasangkan bilangan di kiri dengan hasil tambah sepuluh di kanan.",
+    "options": [
+      "17 + 10=27",
+      "26 + 10=36",
+      "39 + 10=49"
+    ],
+    "answer": "17 + 10=27|26 + 10=36|39 + 10=49",
+    "hint": "Tambah 1 pada angka puluhan masing-masing: 17 jadi 27, 26 jadi 36, 39 jadi 49.",
+    "explanation": "Menambah 10 menaikkan angka puluhan sebanyak 1: 17 + 10 = 27, 26 + 10 = 36, dan 39 + 10 = 49.",
+    "difficulty": 3,
+    "check": {
+      "expr": "\"17 + 10=27|26 + 10=36|39 + 10=49\"",
+      "fmt": "text"
+    }
   }
 ]

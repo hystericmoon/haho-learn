@@ -108,6 +108,20 @@
             }
           ],
           "items_file": "items/ipas-B-10.json"
+        },
+        {
+          "id": "ipas-B-exp-01",
+          "title": "Percobaan Mini: Es Mencair dan Air Menguap",
+          "kelas": 4,
+          "order": 13,
+          "skills": [
+            {
+              "id": "ipas-B-exp-01-s1",
+              "desc": "Memprediksi, mengamati, dan menyimpulkan perubahan wujud zat mencair, menguap, dan mengembun melalui percobaan sederhana",
+              "activity_type": "scenario"
+            }
+          ],
+          "items_file": "items/ipas-B-exp-01.json"
         }
       ]
     },

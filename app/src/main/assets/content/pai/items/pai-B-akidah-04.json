@@ -6,7 +6,12 @@
     "type": "mcq",
     "prompt": "Iman kepada rasul-rasul Allah merupakan rukun iman yang ...",
     "audio_text": "Iman kepada rasul-rasul Allah merupakan rukun iman yang keberapa? Pilih: Keempat, Kedua, Ketiga, atau Kelima.",
-    "options": ["Keempat", "Kedua", "Ketiga", "Kelima"],
+    "options": [
+      "Keempat",
+      "Kedua",
+      "Ketiga",
+      "Kelima"
+    ],
     "answer": "Keempat",
     "hint": "Setelah iman kepada Allah, malaikat, dan kitab-kitab Allah.",
     "explanation": "Rukun iman keempat adalah beriman kepada para rasul utusan Allah.",
@@ -37,11 +42,22 @@
     "type": "mcq",
     "prompt": "Sifat wajib bagi rasul yang berarti selalu berkata benar dan jujur adalah ...",
     "audio_text": "Sifat wajib bagi rasul yang berarti selalu berkata benar dan jujur adalah apa? Pilih: Sidiq, Amanah, Tablig, atau Fatanah.",
-    "options": ["Sidiq", "Amanah", "Tablig", "Fatanah"],
+    "options": [
+      "Sidiq",
+      "Amanah",
+      "Tablig",
+      "Fatanah"
+    ],
     "answer": "Sidiq",
     "hint": "Lawan dari sifat ini adalah kizib yang berarti dusta.",
     "explanation": "Sidiq artinya benar atau jujur. Para rasul mustahil berdusta dalam perkataan maupun penyampaian wahyu.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-B-akidah-04-q4",
@@ -86,7 +102,12 @@
     "type": "mcq",
     "prompt": "Nabi yang pertama kali diutus oleh Allah sekaligus manusia pertama di bumi adalah Nabi ...",
     "audio_text": "Nabi yang pertama kali diutus oleh Allah sekaligus manusia pertama di bumi adalah Nabi siapa? Pilih: Adam a.s., Nuh a.s., Ibrahim a.s., atau Musa a.s.",
-    "options": ["Adam a.s.", "Nuh a.s.", "Ibrahim a.s.", "Musa a.s."],
+    "options": [
+      "Adam a.s.",
+      "Nuh a.s.",
+      "Ibrahim a.s.",
+      "Musa a.s."
+    ],
     "answer": "Adam a.s.",
     "hint": "Beliau adalah ayah seluruh umat manusia.",
     "explanation": "Nabi Adam a.s. adalah manusia pertama dan nabi pertama yang diutus Allah.",
@@ -99,7 +120,12 @@
     "type": "mcq",
     "prompt": "Nabi dan rasul penutup yang tidak ada lagi nabi sesudahnya adalah Nabi ...",
     "audio_text": "Nabi dan rasul penutup yang tidak ada lagi nabi sesudahnya adalah Nabi siapa? Pilih: Muhammad saw., Isa a.s., Yusuf a.s., atau Sulaiman a.s.",
-    "options": ["Muhammad saw.", "Isa a.s.", "Yusuf a.s.", "Sulaiman a.s."],
+    "options": [
+      "Muhammad saw.",
+      "Isa a.s.",
+      "Yusuf a.s.",
+      "Sulaiman a.s."
+    ],
     "answer": "Muhammad saw.",
     "hint": "Beliau mendapat gelar Khatamul Anbiya.",
     "explanation": "Nabi Muhammad saw. adalah penutup para nabi (Khatamul Anbiya) yang diutus untuk seluruh umat manusia.",
@@ -166,11 +192,22 @@
     "type": "mcq",
     "prompt": "Sifat mustahil bagi rasul yang merupakan lawan dari sifat Amanah adalah ...",
     "audio_text": "Sifat mustahil bagi rasul yang merupakan lawan dari sifat Amanah adalah apa? Pilih: Khianat, Kizib, Kitman, atau Baladah.",
-    "options": ["Khianat", "Kizib", "Kitman", "Baladah"],
+    "options": [
+      "Khianat",
+      "Kizib",
+      "Kitman",
+      "Baladah"
+    ],
     "answer": "Khianat",
     "hint": "Artinya tidak dapat dipercaya atau ingkar janji.",
     "explanation": "Para rasul terjaga dari sifat khianat karena mereka selalu amanah menunaikan tugas dari Allah.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-B-akidah-04-q12",
@@ -233,7 +270,12 @@
     "type": "order",
     "prompt": "Urutkan nama empat nabi pertama dalam daftar 25 nabi!",
     "audio_text": "Urutkan nama empat nabi pertama dalam daftar 25 nabi: Nuh a.s., Adam a.s., Hud a.s., Idris a.s.",
-    "options": ["Nuh a.s.", "Adam a.s.", "Hud a.s.", "Idris a.s."],
+    "options": [
+      "Nuh a.s.",
+      "Adam a.s.",
+      "Hud a.s.",
+      "Idris a.s."
+    ],
     "answer": "Adam a.s.,Idris a.s.,Nuh a.s.,Hud a.s.",
     "hint": "Dimulai dari Nabi Adam a.s., lalu Idris a.s.",
     "explanation": "Urutan empat nabi pertama adalah Adam a.s., Idris a.s., Nuh a.s., dan Hud a.s.",
@@ -246,7 +288,12 @@
     "type": "order",
     "prompt": "Urutkan nama empat Rasul Ulul Azmi yang diutus sebelum Nabi Muhammad saw.!",
     "audio_text": "Urutkan nama empat Rasul Ulul Azmi sebelum Nabi Muhammad saw.: Musa a.s., Nuh a.s., Isa a.s., Ibrahim a.s.",
-    "options": ["Musa a.s.", "Nuh a.s.", "Isa a.s.", "Ibrahim a.s."],
+    "options": [
+      "Musa a.s.",
+      "Nuh a.s.",
+      "Isa a.s.",
+      "Ibrahim a.s."
+    ],
     "answer": "Nuh a.s.,Ibrahim a.s.,Musa a.s.,Isa a.s.",
     "hint": "Dimulai dari zaman Nabi Nuh a.s. dan diakhiri Nabi Isa a.s.",
     "explanation": "Urutan masa hidup Rasul Ulul Azmi sebelum Nabi Muhammad saw. adalah Nuh a.s., Ibrahim a.s., Musa a.s., dan Isa a.s.",
@@ -313,7 +360,12 @@
     "type": "order",
     "prompt": "Urutkan nama empat nabi terakhir dalam daftar 25 nabi hingga penutup para nabi!",
     "audio_text": "Urutkan nama empat nabi terakhir dalam daftar 25 nabi: Yahya a.s., Muhammad saw., Zakaria a.s., Isa a.s.",
-    "options": ["Yahya a.s.", "Muhammad saw.", "Zakaria a.s.", "Isa a.s."],
+    "options": [
+      "Yahya a.s.",
+      "Muhammad saw.",
+      "Zakaria a.s.",
+      "Isa a.s."
+    ],
     "answer": "Zakaria a.s.,Yahya a.s.,Isa a.s.,Muhammad saw.",
     "hint": "Nabi Zakaria a.s. adalah ayah Nabi Yahya a.s., lalu Nabi Isa a.s., dan penutupnya Nabi Muhammad saw.",
     "explanation": "Empat nabi terakhir dalam urutan 25 nabi adalah Zakaria a.s., Yahya a.s., Isa a.s., dan penutupnya Muhammad saw.",

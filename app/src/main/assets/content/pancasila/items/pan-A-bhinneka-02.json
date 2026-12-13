@@ -60,7 +60,12 @@
     "type": "mcq",
     "prompt": "Made beragama Hindu dan beribadah di pura, sedangkan Hasan beragama Islam dan beribadah di ...",
     "audio_text": "Made beragama Hindu dan beribadah di pura, sedangkan Hasan beragama Islam dan beribadah di mana? Pilih: Masjid, Gereja, Wihara, atau Kelenteng.",
-    "options": ["Masjid", "Gereja", "Wihara", "Kelenteng"],
+    "options": [
+      "Masjid",
+      "Gereja",
+      "Wihara",
+      "Kelenteng"
+    ],
     "answer": "Masjid",
     "hint": "Tempat salat berjamaah umat Islam adalah masjid.",
     "explanation": "Umat Islam beribadah di masjid, sedangkan umat Hindu beribadah di pura.",
@@ -73,7 +78,12 @@
     "type": "mcq",
     "prompt": "Umat Kristen dan Katolik melaksanakan ibadah bersama di ...",
     "audio_text": "Umat Kristen dan Katolik melaksanakan ibadah bersama di mana? Pilih: Gereja, Pura, Wihara, atau Masjid.",
-    "options": ["Gereja", "Pura", "Wihara", "Masjid"],
+    "options": [
+      "Gereja",
+      "Pura",
+      "Wihara",
+      "Masjid"
+    ],
     "answer": "Gereja",
     "hint": "Tempat ibadah umat Kristen dan Katolik disebut gereja.",
     "explanation": "Gereja adalah tempat ibadah bagi umat agama Kristen dan Katolik.",
@@ -104,7 +114,12 @@
     "type": "mcq",
     "prompt": "Tempat ibadah umat agama Buddha adalah ...",
     "audio_text": "Tempat ibadah umat agama Buddha adalah apa? Pilih: Wihara, Pura, Masjid, atau Gereja.",
-    "options": ["Wihara", "Pura", "Masjid", "Gereja"],
+    "options": [
+      "Wihara",
+      "Pura",
+      "Masjid",
+      "Gereja"
+    ],
     "answer": "Wihara",
     "hint": "Umat Buddha beribadah di wihara, sedangkan umat Khonghucu di kelenteng.",
     "explanation": "Wihara merupakan tempat ibadah bagi umat beragama Buddha.",
@@ -304,7 +319,13 @@
     "answer": "Karena semua warga negara setara dan dilindungi aturan sekolah",
     "hint": "Ingat bahwa semua anak memiliki kedudukan yang sama di sekolah.",
     "explanation": "Setiap anak setara dan berhak mendapat perlakuan adil tanpa membedakan suku, bahasa, atau agama.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-A-bhinneka-02-q19",

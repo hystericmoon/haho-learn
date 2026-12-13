@@ -15,7 +15,13 @@
     "answer": "Hobiku adalah membaca buku",
     "hint": "Kata 'reading' berasal dari 'read' yang berarti membaca.",
     "explanation": "'My hobby is reading books' berarti 'Hobiku adalah membaca buku'.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "mint",
+      "badge_text": "Classroom",
+      "subtitle": "Benda di Kelas"
+    }
   },
   {
     "id": "eng-B-03-q2",
@@ -353,6 +359,12 @@
     "answer": "menyiram bunga",
     "hint": "Perhatikan kalimat 'Ayu waters the flowers'.",
     "explanation": "'Waters the flowers' berarti menyiram bunga, sedangkan ayahnya yang menanam pohon mangga.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "sky",
+      "badge_text": "Greetings",
+      "subtitle": "Sapaan Santun"
+    }
   }
 ]

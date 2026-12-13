@@ -8,7 +8,7 @@
     "prompt": "Pecahan 3/10 ditulis dalam bentuk desimal menjadi ...",
     "audio_text": "Pecahan tiga per sepuluh ditulis dalam bentuk desimal menjadi titik-titik",
     "answer": "0,3",
-    "hint": "Penyebut 10 berarti satu angka di belakang koma.",
+    "hint": "Perhatikan angka 3/10 pada soal: penyebut 10 berarti satu angka di belakang koma.",
     "explanation": "3/10 dibaca 3 per 10, ditulis 0,3.",
     "difficulty": 1,
     "check": {
@@ -30,7 +30,7 @@
     "prompt": "Bentuk pecahan paling sederhana dari 0,8 adalah ...",
     "audio_text": "Bentuk pecahan paling sederhana dari nol koma delapan adalah titik-titik",
     "answer": "4/5",
-    "hint": "Baca desimal sebagai pecahan persepuluhan atau perseratusan, lalu sederhanakan.",
+    "hint": "Ubah 0,8 ke pecahan persepuluhan atau perseratusan dulu, lalu sederhanakan.",
     "explanation": "0,8 = 80/100 = 4/5.",
     "difficulty": 3,
     "check": {
@@ -47,7 +47,7 @@
     "prompt": "Berat jeruk adalah 0,17 kg dan yang lainnya 0,47 kg. Mana yang lebih besar?",
     "audio_text": "Berat jeruk adalah nol koma satu tujuh kilogram dan yang lainnya nol koma empat tujuh kilogram. Mana yang lebih besar?",
     "answer": "0,47",
-    "hint": "Samakan jumlah angka di belakang koma, lalu bandingkan.",
+    "hint": "Samakan banyak angka di belakang koma pada 0,17, 0,47, lalu bandingkan dari depan.",
     "explanation": "Bandingkan 0,17 dan 0,47: yang lebih besar adalah 0,47.",
     "difficulty": 2,
     "check": {
@@ -64,7 +64,7 @@
     "prompt": "Markus mencatat tinggi tiga tanaman cabai: 0,3, 1, 0,9 m. Tanaman yang paling tinggi adalah ... m.",
     "audio_text": "Markus mencatat tinggi tiga tanaman cabai: nol koma tiga, satu, nol koma sembilan meter. Tanaman yang paling tinggi adalah titik-titik meter.",
     "answer": "1",
-    "hint": "Bandingkan bagian bulat dulu, lalu angka di belakang koma.",
+    "hint": "Samakan banyak angka di belakang koma pada 0,3, 0,9, lalu bandingkan dari depan.",
     "explanation": "Yang paling besar adalah 1.",
     "difficulty": 1,
     "check": {
@@ -113,7 +113,7 @@
     "prompt": "Koperasi sekolah memberi potongan harga 0,25 dari harga Rp1.000. Berapa rupiah potongan harganya?",
     "audio_text": "Koperasi sekolah memberi potongan harga nol koma dua lima dari harga seribu rupiah. Berapa rupiah potongan harganya?",
     "answer": "Rp250",
-    "hint": "Desimal sama dengan pecahan per seratus. Kalikan harga dengan pecahan itu.",
+    "hint": "Ubah 0,25 menjadi pecahan per seratus, lalu kalikan dengan harga Rp1.000.",
     "explanation": "0,25 = 25/100. Rp1.000 x 25/100 = Rp250.",
     "difficulty": 3,
     "check": {
@@ -135,7 +135,7 @@
     "prompt": "Panjang 75 cm sama dengan ... meter.",
     "audio_text": "Panjang tujuh puluh lima sentimeter sama dengan titik-titik meter.",
     "answer": "0,75",
-    "hint": "1 cm = 1/100 m. Bagi dengan 100, bukan 10.",
+    "hint": "Perhatikan angka 75 pada soal: 1 cm = 1/100 m. Bagi dengan 100, bukan 10.",
     "explanation": "75 cm = 75/100 m = 0,75 m.",
     "difficulty": 2,
     "check": {
@@ -152,7 +152,7 @@
     "prompt": "Pecahan 4/10 ditulis dalam bentuk desimal menjadi ...",
     "audio_text": "Pecahan empat per sepuluh ditulis dalam bentuk desimal menjadi titik-titik",
     "answer": "0,4",
-    "hint": "Penyebut 10 berarti satu angka di belakang koma.",
+    "hint": "Perhatikan angka 4/10 pada soal: penyebut 10 berarti satu angka di belakang koma.",
     "explanation": "4/10 dibaca 4 per 10, ditulis 0,4.",
     "difficulty": 1,
     "check": {
@@ -174,7 +174,7 @@
     "prompt": "Bentuk pecahan paling sederhana dari 0,94 adalah ...",
     "audio_text": "Bentuk pecahan paling sederhana dari nol koma sembilan empat adalah titik-titik",
     "answer": "47/50",
-    "hint": "Baca desimal sebagai pecahan persepuluhan atau perseratusan, lalu sederhanakan.",
+    "hint": "Ubah 0,94 ke pecahan persepuluhan atau perseratusan dulu, lalu sederhanakan.",
     "explanation": "0,94 = 94/100 = 47/50.",
     "difficulty": 3,
     "check": {
@@ -196,7 +196,7 @@
     "prompt": "Tinggi tanaman jagung adalah 0,8 m dan yang lainnya 0,7 m. Mana yang lebih kecil?",
     "audio_text": "Tinggi tanaman jagung adalah nol koma delapan meter dan yang lainnya nol koma tujuh meter. Mana yang lebih kecil?",
     "answer": "0,7",
-    "hint": "Samakan jumlah angka di belakang koma, lalu bandingkan.",
+    "hint": "Samakan banyak angka di belakang koma pada 0,8, 0,7, lalu bandingkan dari depan.",
     "explanation": "Bandingkan 0,8 dan 0,7: yang lebih kecil adalah 0,7.",
     "difficulty": 1,
     "check": {
@@ -213,7 +213,7 @@
     "prompt": "Maria mencatat tinggi tiga tanaman cabai: 0,18, 0,56, 0,8 m. Tanaman yang paling pendek adalah ... m.",
     "audio_text": "Maria mencatat tinggi tiga tanaman cabai: nol koma satu delapan, nol koma lima enam, nol koma delapan meter. Tanaman yang paling pendek adalah titik-titik meter.",
     "answer": "0,18",
-    "hint": "Bandingkan bagian bulat dulu, lalu angka di belakang koma.",
+    "hint": "Samakan banyak angka di belakang koma pada 0,18, 0,56, 0,8, lalu bandingkan dari depan.",
     "explanation": "Yang paling kecil adalah 0,18.",
     "difficulty": 3,
     "check": {
@@ -235,7 +235,7 @@
     "prompt": "Koperasi sekolah memberi potongan harga 0,8 dari harga Rp10.000. Berapa rupiah potongan harganya?",
     "audio_text": "Koperasi sekolah memberi potongan harga nol koma delapan dari harga sepuluh ribu rupiah. Berapa rupiah potongan harganya?",
     "answer": "Rp8.000",
-    "hint": "Desimal sama dengan pecahan per seratus. Kalikan harga dengan pecahan itu.",
+    "hint": "Ubah 0,8 menjadi pecahan per seratus, lalu kalikan dengan harga Rp10.000.",
     "explanation": "0,8 = 80/100. Rp10.000 x 80/100 = Rp8.000.",
     "difficulty": 1,
     "check": {
@@ -257,7 +257,7 @@
     "prompt": "Bentuk pecahan paling sederhana dari 0,6 adalah ...",
     "audio_text": "Bentuk pecahan paling sederhana dari nol koma enam adalah titik-titik",
     "answer": "3/5",
-    "hint": "Baca desimal sebagai pecahan persepuluhan atau perseratusan, lalu sederhanakan.",
+    "hint": "Ubah 0,6 ke pecahan persepuluhan atau perseratusan dulu, lalu sederhanakan.",
     "explanation": "0,6 = 6/10 = 3/5.",
     "difficulty": 2,
     "check": {
@@ -274,7 +274,7 @@
     "prompt": "Tinggi tanaman jagung adalah 0,9 m dan yang lainnya 0,95 m. Mana yang lebih kecil?",
     "audio_text": "Tinggi tanaman jagung adalah nol koma sembilan meter dan yang lainnya nol koma sembilan lima meter. Mana yang lebih kecil?",
     "answer": "0,9",
-    "hint": "Samakan jumlah angka di belakang koma, lalu bandingkan.",
+    "hint": "Samakan banyak angka di belakang koma pada 0,9, 0,95, lalu bandingkan dari depan.",
     "explanation": "Bandingkan 0,9 dan 0,95: yang lebih kecil adalah 0,9.",
     "difficulty": 3,
     "check": {
@@ -296,7 +296,7 @@
     "prompt": "Putu mencatat tinggi tiga tanaman cabai: 0,35, 0,69, 0,4 m. Tanaman yang paling pendek adalah ... m.",
     "audio_text": "Putu mencatat tinggi tiga tanaman cabai: nol koma tiga lima, nol koma enam sembilan, nol koma empat meter. Tanaman yang paling pendek adalah titik-titik meter.",
     "answer": "0,35",
-    "hint": "Bandingkan bagian bulat dulu, lalu angka di belakang koma.",
+    "hint": "Samakan banyak angka di belakang koma pada 0,35, 0,69, 0,4, lalu bandingkan dari depan.",
     "explanation": "Yang paling kecil adalah 0,35.",
     "difficulty": 2,
     "check": {
@@ -318,7 +318,7 @@
     "prompt": "Koperasi sekolah memberi potongan harga 0,1 dari harga Rp1.000. Berapa rupiah potongan harganya?",
     "audio_text": "Koperasi sekolah memberi potongan harga nol koma satu dari harga seribu rupiah. Berapa rupiah potongan harganya?",
     "answer": "Rp100",
-    "hint": "Desimal sama dengan pecahan per seratus. Kalikan harga dengan pecahan itu.",
+    "hint": "Ubah 0,1 menjadi pecahan per seratus, lalu kalikan dengan harga Rp1.000.",
     "explanation": "0,1 = 10/100. Rp1.000 x 10/100 = Rp100.",
     "difficulty": 2,
     "check": {
@@ -335,7 +335,7 @@
     "prompt": "Panjang 5 cm sama dengan ... meter.",
     "audio_text": "Panjang lima sentimeter sama dengan titik-titik meter.",
     "answer": "0,05",
-    "hint": "1 cm = 1/100 m. Bagi dengan 100, bukan 10.",
+    "hint": "Perhatikan angka 5 pada soal: 1 cm = 1/100 m. Bagi dengan 100, bukan 10.",
     "explanation": "5 cm = 5/100 m = 0,05 m.",
     "difficulty": 1,
     "check": {
@@ -352,7 +352,7 @@
     "prompt": "Pecahan 65/100 ditulis dalam bentuk desimal menjadi ...",
     "audio_text": "Pecahan enam puluh lima per seratus ditulis dalam bentuk desimal menjadi titik-titik",
     "answer": "0,65",
-    "hint": "Penyebut 100 berarti dua angka di belakang koma.",
+    "hint": "Perhatikan angka 65/100 pada soal: penyebut 100 berarti dua angka di belakang koma.",
     "explanation": "65/100 dibaca 65 per 100, ditulis 0,65.",
     "difficulty": 2,
     "check": {
@@ -369,7 +369,7 @@
     "prompt": "Bentuk pecahan paling sederhana dari 0,7 adalah ...",
     "audio_text": "Bentuk pecahan paling sederhana dari nol koma tujuh adalah titik-titik",
     "answer": "7/10",
-    "hint": "Baca desimal sebagai pecahan persepuluhan atau perseratusan, lalu sederhanakan.",
+    "hint": "Ubah 0,7 ke pecahan persepuluhan atau perseratusan dulu, lalu sederhanakan.",
     "explanation": "0,7 = 7/10.",
     "difficulty": 2,
     "check": {
@@ -386,7 +386,7 @@
     "prompt": "Panjang tali merah adalah 0,88 m dan yang lainnya 0,8 m. Mana yang lebih besar?",
     "audio_text": "Panjang tali merah adalah nol koma delapan delapan meter dan yang lainnya nol koma delapan meter. Mana yang lebih besar?",
     "answer": "0,88",
-    "hint": "Samakan jumlah angka di belakang koma, lalu bandingkan.",
+    "hint": "Samakan banyak angka di belakang koma pada 0,88, 0,8, lalu bandingkan dari depan.",
     "explanation": "Bandingkan 0,88 dan 0,8: yang lebih besar adalah 0,88.",
     "difficulty": 2,
     "check": {
@@ -408,7 +408,7 @@
     "prompt": "Dian mencatat tinggi tiga tanaman cabai: 0,79, 0,86, 0,6 m. Tanaman yang paling pendek adalah ... m.",
     "audio_text": "Dian mencatat tinggi tiga tanaman cabai: nol koma tujuh sembilan, nol koma delapan enam, nol koma enam meter. Tanaman yang paling pendek adalah titik-titik meter.",
     "answer": "0,6",
-    "hint": "Bandingkan bagian bulat dulu, lalu angka di belakang koma.",
+    "hint": "Samakan banyak angka di belakang koma pada 0,79, 0,86, 0,6, lalu bandingkan dari depan.",
     "explanation": "Yang paling kecil adalah 0,6.",
     "difficulty": 2,
     "check": {
@@ -430,7 +430,7 @@
     "prompt": "Koperasi sekolah memberi potongan harga 0,75 dari harga Rp10.000. Berapa rupiah potongan harganya?",
     "audio_text": "Koperasi sekolah memberi potongan harga nol koma tujuh lima dari harga sepuluh ribu rupiah. Berapa rupiah potongan harganya?",
     "answer": "Rp7.500",
-    "hint": "Desimal sama dengan pecahan per seratus. Kalikan harga dengan pecahan itu.",
+    "hint": "Ubah 0,75 menjadi pecahan per seratus, lalu kalikan dengan harga Rp10.000.",
     "explanation": "0,75 = 75/100. Rp10.000 x 75/100 = Rp7.500.",
     "difficulty": 1,
     "check": {
@@ -452,7 +452,7 @@
     "prompt": "Panjang 35 cm sama dengan ... meter.",
     "audio_text": "Panjang tiga puluh lima sentimeter sama dengan titik-titik meter.",
     "answer": "0,35",
-    "hint": "1 cm = 1/100 m. Bagi dengan 100, bukan 10.",
+    "hint": "Perhatikan angka 35 pada soal: 1 cm = 1/100 m. Bagi dengan 100, bukan 10.",
     "explanation": "35 cm = 35/100 m = 0,35 m.",
     "difficulty": 1,
     "check": {
@@ -474,7 +474,7 @@
     "prompt": "Pecahan 6/10 ditulis dalam bentuk desimal menjadi ...",
     "audio_text": "Pecahan enam per sepuluh ditulis dalam bentuk desimal menjadi titik-titik",
     "answer": "0,6",
-    "hint": "Penyebut 10 berarti satu angka di belakang koma.",
+    "hint": "Perhatikan angka 6/10 pada soal: penyebut 10 berarti satu angka di belakang koma.",
     "explanation": "6/10 dibaca 6 per 10, ditulis 0,6.",
     "difficulty": 1,
     "check": {
@@ -491,7 +491,7 @@
     "prompt": "Bentuk pecahan paling sederhana dari 0,2 adalah ...",
     "audio_text": "Bentuk pecahan paling sederhana dari nol koma dua adalah titik-titik",
     "answer": "1/5",
-    "hint": "Baca desimal sebagai pecahan persepuluhan atau perseratusan, lalu sederhanakan.",
+    "hint": "Ubah 0,2 ke pecahan persepuluhan atau perseratusan dulu, lalu sederhanakan.",
     "explanation": "0,2 = 2/10 = 1/5.",
     "difficulty": 2,
     "check": {
@@ -508,7 +508,7 @@
     "prompt": "Berat jeruk adalah 0,66 kg dan yang lainnya 0,76 kg. Mana yang lebih besar?",
     "audio_text": "Berat jeruk adalah nol koma enam enam kilogram dan yang lainnya nol koma tujuh enam kilogram. Mana yang lebih besar?",
     "answer": "0,76",
-    "hint": "Samakan jumlah angka di belakang koma, lalu bandingkan.",
+    "hint": "Samakan banyak angka di belakang koma pada 0,66, 0,76, lalu bandingkan dari depan.",
     "explanation": "Bandingkan 0,66 dan 0,76: yang lebih besar adalah 0,76.",
     "difficulty": 2,
     "check": {
@@ -525,7 +525,7 @@
     "prompt": "Siti mencatat tinggi tiga tanaman cabai: 0,2, 0,5, 0,7 m. Tanaman yang paling pendek adalah ... m.",
     "audio_text": "Siti mencatat tinggi tiga tanaman cabai: nol koma dua, nol koma lima, nol koma tujuh meter. Tanaman yang paling pendek adalah titik-titik meter.",
     "answer": "0,2",
-    "hint": "Bandingkan bagian bulat dulu, lalu angka di belakang koma.",
+    "hint": "Samakan banyak angka di belakang koma pada 0,2, 0,5, 0,7, lalu bandingkan dari depan.",
     "explanation": "Yang paling kecil adalah 0,2.",
     "difficulty": 1,
     "check": {
@@ -547,7 +547,7 @@
     "prompt": "Koperasi sekolah memberi potongan harga 0,5 dari harga Rp5.000. Berapa rupiah potongan harganya?",
     "audio_text": "Koperasi sekolah memberi potongan harga nol koma lima dari harga lima ribu rupiah. Berapa rupiah potongan harganya?",
     "answer": "Rp2.500",
-    "hint": "Desimal sama dengan pecahan per seratus. Kalikan harga dengan pecahan itu.",
+    "hint": "Ubah 0,5 menjadi pecahan per seratus, lalu kalikan dengan harga Rp5.000.",
     "explanation": "0,5 = 50/100. Rp5.000 x 50/100 = Rp2.500.",
     "difficulty": 3,
     "check": {
@@ -569,7 +569,7 @@
     "prompt": "Panjang 60 cm sama dengan ... meter.",
     "audio_text": "Panjang enam puluh sentimeter sama dengan titik-titik meter.",
     "answer": "0,6",
-    "hint": "1 cm = 1/100 m. Bagi dengan 100, bukan 10.",
+    "hint": "Perhatikan angka 60 pada soal: 1 cm = 1/100 m. Bagi dengan 100, bukan 10.",
     "explanation": "60 cm = 60/100 m = 0,6 m.",
     "difficulty": 2,
     "check": {
@@ -586,7 +586,7 @@
     "prompt": "Pecahan 45/100 ditulis dalam bentuk desimal menjadi ...",
     "audio_text": "Pecahan empat puluh lima per seratus ditulis dalam bentuk desimal menjadi titik-titik",
     "answer": "0,45",
-    "hint": "Penyebut 100 berarti dua angka di belakang koma.",
+    "hint": "Perhatikan angka 45/100 pada soal: penyebut 100 berarti dua angka di belakang koma.",
     "explanation": "45/100 dibaca 45 per 100, ditulis 0,45.",
     "difficulty": 2,
     "check": {
@@ -603,7 +603,7 @@
     "prompt": "Berat jeruk adalah 0,62 kg dan yang lainnya 0,2 kg. Mana yang lebih besar?",
     "audio_text": "Berat jeruk adalah nol koma enam dua kilogram dan yang lainnya nol koma dua kilogram. Mana yang lebih besar?",
     "answer": "0,62",
-    "hint": "Samakan jumlah angka di belakang koma, lalu bandingkan.",
+    "hint": "Samakan banyak angka di belakang koma pada 0,62, 0,2, lalu bandingkan dari depan.",
     "explanation": "Bandingkan 0,62 dan 0,2: yang lebih besar adalah 0,62.",
     "difficulty": 2,
     "check": {
@@ -620,7 +620,7 @@
     "prompt": "Kadek mencatat tinggi tiga tanaman cabai: 0,25, 0,27, 0,8 m. Tanaman yang paling pendek adalah ... m.",
     "audio_text": "Kadek mencatat tinggi tiga tanaman cabai: nol koma dua lima, nol koma dua tujuh, nol koma delapan meter. Tanaman yang paling pendek adalah titik-titik meter.",
     "answer": "0,25",
-    "hint": "Bandingkan bagian bulat dulu, lalu angka di belakang koma.",
+    "hint": "Samakan banyak angka di belakang koma pada 0,25, 0,27, 0,8, lalu bandingkan dari depan.",
     "explanation": "Yang paling kecil adalah 0,25.",
     "difficulty": 2,
     "check": {
@@ -642,7 +642,7 @@
     "prompt": "Koperasi sekolah memberi potongan harga 0,8 dari harga Rp5.000. Berapa rupiah potongan harganya?",
     "audio_text": "Koperasi sekolah memberi potongan harga nol koma delapan dari harga lima ribu rupiah. Berapa rupiah potongan harganya?",
     "answer": "Rp4.000",
-    "hint": "Desimal sama dengan pecahan per seratus. Kalikan harga dengan pecahan itu.",
+    "hint": "Ubah 0,8 menjadi pecahan per seratus, lalu kalikan dengan harga Rp5.000.",
     "explanation": "0,8 = 80/100. Rp5.000 x 80/100 = Rp4.000.",
     "difficulty": 1,
     "check": {
@@ -664,7 +664,7 @@
     "prompt": "Bentuk pecahan paling sederhana dari 0,68 adalah ...",
     "audio_text": "Bentuk pecahan paling sederhana dari nol koma enam delapan adalah titik-titik",
     "answer": "17/25",
-    "hint": "Baca desimal sebagai pecahan persepuluhan atau perseratusan, lalu sederhanakan.",
+    "hint": "Ubah 0,68 ke pecahan persepuluhan atau perseratusan dulu, lalu sederhanakan.",
     "explanation": "0,68 = 68/100 = 17/25.",
     "difficulty": 2,
     "check": {
@@ -686,7 +686,7 @@
     "prompt": "Tinggi tanaman jagung adalah 0,9 m dan yang lainnya 0,3 m. Mana yang lebih kecil?",
     "audio_text": "Tinggi tanaman jagung adalah nol koma sembilan meter dan yang lainnya nol koma tiga meter. Mana yang lebih kecil?",
     "answer": "0,3",
-    "hint": "Samakan jumlah angka di belakang koma, lalu bandingkan.",
+    "hint": "Samakan banyak angka di belakang koma pada 0,9, 0,3, lalu bandingkan dari depan.",
     "explanation": "Bandingkan 0,9 dan 0,3: yang lebih kecil adalah 0,3.",
     "difficulty": 1,
     "check": {
@@ -703,7 +703,7 @@
     "prompt": "Fatma mencatat tinggi tiga tanaman cabai: 0,1, 1,2, 1,5 m. Tanaman yang paling tinggi adalah ... m.",
     "audio_text": "Fatma mencatat tinggi tiga tanaman cabai: nol koma satu, satu koma dua, satu koma lima meter. Tanaman yang paling tinggi adalah titik-titik meter.",
     "answer": "1,5",
-    "hint": "Bandingkan bagian bulat dulu, lalu angka di belakang koma.",
+    "hint": "Samakan banyak angka di belakang koma pada 0,1, 1,2, 1,5, lalu bandingkan dari depan.",
     "explanation": "Yang paling besar adalah 1,5.",
     "difficulty": 1,
     "check": {
@@ -725,7 +725,7 @@
     "prompt": "Koperasi sekolah memberi potongan harga 0,3 dari harga Rp5.000. Berapa rupiah potongan harganya?",
     "audio_text": "Koperasi sekolah memberi potongan harga nol koma tiga dari harga lima ribu rupiah. Berapa rupiah potongan harganya?",
     "answer": "Rp1.500",
-    "hint": "Desimal sama dengan pecahan per seratus. Kalikan harga dengan pecahan itu.",
+    "hint": "Ubah 0,3 menjadi pecahan per seratus, lalu kalikan dengan harga Rp5.000.",
     "explanation": "0,3 = 30/100. Rp5.000 x 30/100 = Rp1.500.",
     "difficulty": 1,
     "check": {
@@ -747,7 +747,7 @@
     "prompt": "Panjang 10 cm sama dengan ... meter.",
     "audio_text": "Panjang sepuluh sentimeter sama dengan titik-titik meter.",
     "answer": "0,1",
-    "hint": "1 cm = 1/100 m. Bagi dengan 100, bukan 10.",
+    "hint": "Perhatikan angka 10 pada soal: 1 cm = 1/100 m. Bagi dengan 100, bukan 10.",
     "explanation": "10 cm = 10/100 m = 0,1 m.",
     "difficulty": 1,
     "check": {
@@ -769,7 +769,7 @@
     "prompt": "Pecahan 13/100 ditulis dalam bentuk desimal menjadi ...",
     "audio_text": "Pecahan tiga belas per seratus ditulis dalam bentuk desimal menjadi titik-titik",
     "answer": "0,13",
-    "hint": "Penyebut 100 berarti dua angka di belakang koma.",
+    "hint": "Perhatikan angka 13/100 pada soal: penyebut 100 berarti dua angka di belakang koma.",
     "explanation": "13/100 dibaca 13 per 100, ditulis 0,13.",
     "difficulty": 3,
     "check": {
@@ -791,7 +791,7 @@
     "prompt": "Berat jeruk adalah 0,82 kg dan yang lainnya 0,14 kg. Mana yang lebih kecil?",
     "audio_text": "Berat jeruk adalah nol koma delapan dua kilogram dan yang lainnya nol koma satu empat kilogram. Mana yang lebih kecil?",
     "answer": "0,14",
-    "hint": "Samakan jumlah angka di belakang koma, lalu bandingkan.",
+    "hint": "Samakan banyak angka di belakang koma pada 0,82, 0,14, lalu bandingkan dari depan.",
     "explanation": "Bandingkan 0,82 dan 0,14: yang lebih kecil adalah 0,14.",
     "difficulty": 3,
     "check": {

@@ -13,7 +13,7 @@
       "bola"
     ],
     "answer": "bola",
-    "hint": "Kanan adalah arah tangan yang dipakai untuk menulis.",
+    "hint": "Bandingkan pilihan tas, gelas, jam, bola: kanan adalah arah tangan yang dipakai untuk menulis.",
     "explanation": "Setelah tas ada bola.",
     "difficulty": 1,
     "check": {
@@ -35,12 +35,16 @@
       "7"
     ],
     "answer": "12",
-    "hint": "Jumlahkan persegi pada tiap baris.",
+    "hint": "Hitung banyak baris (3) dikali banyak isi tiap baris (4).",
     "explanation": "4 + 4 + 4 = 12.",
     "difficulty": 1,
     "check": {
       "expr": "4+4+4",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "persegi_panjang"
     }
   },
   {
@@ -52,12 +56,16 @@
     "audio_text": "Ada lima segitiga. Berapa jumlah semua sisi segitiga itu?",
     "options": [],
     "answer": "15",
-    "hint": "Satu segitiga punya 3 sisi. Jumlahkan berulang.",
+    "hint": "Satu segitiga punya 3 sisi, jadi untuk 5 segitiga hitung penjumlahan 3 sebanyak 5 kali.",
     "explanation": "3 + 3 + 3 + 3 + 3 = 15.",
     "difficulty": 1,
     "check": {
       "expr": "3+3+3+3+3",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "segitiga"
     }
   },
   {
@@ -74,7 +82,7 @@
       "sendok"
     ],
     "answer": "sendok",
-    "hint": "Atas ada di bagian paling tinggi, bawah paling rendah.",
+    "hint": "Untuk rak punya tiga tingkat, atas ada di bagian paling tinggi, bawah paling rendah.",
     "explanation": "Sendok ada di tengah.",
     "difficulty": 1,
     "check": {
@@ -91,7 +99,7 @@
     "audio_text": "Sebuah papan terdiri dari dua baris dan setiap baris ada tiga petak. Sebanyak satu petak sudah diwarnai. Berapa petak yang belum diwarnai?",
     "options": [],
     "answer": "5",
-    "hint": "Cari jumlah semua petak dulu, lalu kurangi.",
+    "hint": "Hitung jumlah semua petak dulu (2 × 3), lalu kurangi 1 petak yang sudah dipakai.",
     "explanation": "6 - 1 = 5.",
     "difficulty": 1,
     "check": {
@@ -113,12 +121,16 @@
       "9"
     ],
     "answer": "6",
-    "hint": "Satu segitiga punya 3 sisi. Jumlahkan berulang.",
+    "hint": "Satu segitiga punya 3 sisi, jadi untuk 2 segitiga hitung penjumlahan 3 sebanyak 2 kali. Cek pilihan seperti 5 dan 6.",
     "explanation": "3 + 3 = 6.",
     "difficulty": 1,
     "check": {
       "expr": "3+3",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "segitiga"
     }
   },
   {
@@ -130,12 +142,16 @@
     "audio_text": "Sebuah persegi panjang disusun dari persegi kecil: empat baris, setiap baris ada lima persegi kecil. Ada berapa persegi kecil semuanya?",
     "options": [],
     "answer": "20",
-    "hint": "Jumlahkan persegi pada tiap baris.",
+    "hint": "Hitung banyak baris (4) dikali banyak isi tiap baris (5).",
     "explanation": "5 + 5 + 5 + 5 = 20.",
     "difficulty": 1,
     "check": {
       "expr": "5+5+5+5",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "persegi_panjang"
     }
   },
   {
@@ -152,7 +168,7 @@
       "sepatu"
     ],
     "answer": "gelas",
-    "hint": "Kanan adalah arah tangan yang dipakai untuk menulis.",
+    "hint": "Bandingkan pilihan gelas, buku, payung, sepatu: kanan adalah arah tangan yang dipakai untuk menulis.",
     "explanation": "Setelah sepatu ada gelas.",
     "difficulty": 1,
     "check": {
@@ -169,12 +185,16 @@
     "audio_text": "Ada empat segitiga. Berapa jumlah semua sisi segitiga itu?",
     "options": [],
     "answer": "12",
-    "hint": "Satu segitiga punya 3 sisi. Jumlahkan berulang.",
+    "hint": "Satu segitiga punya 3 sisi, jadi untuk 4 segitiga hitung penjumlahan 3 sebanyak 4 kali.",
     "explanation": "3 + 3 + 3 + 3 = 12.",
     "difficulty": 1,
     "check": {
       "expr": "3+3+3+3",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "segitiga"
     }
   },
   {
@@ -191,7 +211,7 @@
       "payung"
     ],
     "answer": "payung",
-    "hint": "Atas ada di bagian paling tinggi, bawah paling rendah.",
+    "hint": "Untuk rak punya tiga tingkat, atas ada di bagian paling tinggi, bawah paling rendah. Cek pilihan seperti buku dan gelas.",
     "explanation": "Payung ada paling bawah.",
     "difficulty": 1,
     "check": {
@@ -208,7 +228,7 @@
     "audio_text": "Sebuah papan terdiri dari tiga baris dan setiap baris ada tiga petak. Sebanyak satu petak sudah diwarnai. Berapa petak yang belum diwarnai?",
     "options": [],
     "answer": "8",
-    "hint": "Cari jumlah semua petak dulu, lalu kurangi.",
+    "hint": "Hitung jumlah semua petak dulu (3 × 3), lalu kurangi 1 petak yang sudah dipakai.",
     "explanation": "9 - 1 = 8.",
     "difficulty": 1,
     "check": {
@@ -230,7 +250,7 @@
       "sendok"
     ],
     "answer": "buku",
-    "hint": "Kanan adalah arah tangan yang dipakai untuk menulis.",
+    "hint": "Bandingkan pilihan buku, bola, payung, sendok: kanan adalah arah tangan yang dipakai untuk menulis.",
     "explanation": "Setelah payung ada buku.",
     "difficulty": 1,
     "check": {
@@ -252,7 +272,7 @@
       "bola"
     ],
     "answer": "sepatu",
-    "hint": "Atas ada di bagian paling tinggi, bawah paling rendah.",
+    "hint": "Untuk rak punya tiga tingkat, atas ada di bagian paling tinggi, bawah paling rendah. Cek pilihan seperti sepatu dan buku.",
     "explanation": "Sepatu ada paling atas.",
     "difficulty": 1,
     "check": {
@@ -269,7 +289,7 @@
     "audio_text": "Sebuah papan terdiri dari dua baris dan setiap baris ada lima petak. Sebanyak lima petak sudah diwarnai. Berapa petak yang belum diwarnai?",
     "options": [],
     "answer": "5",
-    "hint": "Cari jumlah semua petak dulu, lalu kurangi.",
+    "hint": "Hitung jumlah semua petak dulu (2 × 5), lalu kurangi 5 petak yang sudah dipakai.",
     "explanation": "10 - 5 = 5.",
     "difficulty": 1,
     "check": {
@@ -291,12 +311,16 @@
       "12"
     ],
     "answer": "8",
-    "hint": "Satu persegi punya 4 sisi. Jumlahkan berulang.",
+    "hint": "Perhatikan angka 2 pada soal: satu persegi punya 4 sisi. Jumlahkan berulang.",
     "explanation": "4 + 4 = 8.",
     "difficulty": 1,
     "check": {
       "expr": "4+4",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "persegi"
     }
   },
   {
@@ -308,12 +332,16 @@
     "audio_text": "Sebuah persegi panjang disusun dari persegi kecil: dua baris, setiap baris ada tiga persegi kecil. Ada berapa persegi kecil semuanya?",
     "options": [],
     "answer": "6",
-    "hint": "Jumlahkan persegi pada tiap baris.",
+    "hint": "Hitung banyak baris (2) dikali banyak isi tiap baris (3).",
     "explanation": "3 + 3 = 6.",
     "difficulty": 1,
     "check": {
       "expr": "3+3",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "persegi_panjang"
     }
   },
   {
@@ -330,7 +358,7 @@
       "tas"
     ],
     "answer": "tas",
-    "hint": "Cari benda yang berada di tengah keduanya.",
+    "hint": "Bandingkan pilihan buku, topi, sendok, tas: cari benda yang berada di tengah keduanya.",
     "explanation": "Tas ada di antara sendok dan topi.",
     "difficulty": 2,
     "check": {
@@ -347,12 +375,16 @@
     "audio_text": "Gambar rumah dibuat dari dua persegi dan lima segitiga. Ada berapa bangun datar semuanya?",
     "options": [],
     "answer": "7",
-    "hint": "Gabungkan jumlah kedua bangun.",
+    "hint": "Perhatikan angka 2 dan 5 pada soal: gabungkan jumlah kedua bangun.",
     "explanation": "2 + 5 = 7.",
     "difficulty": 2,
     "check": {
       "expr": "2 + 5",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "segitiga"
     }
   },
   {
@@ -364,12 +396,16 @@
     "audio_text": "Satu persegi dipotong lurus dari sudut ke sudut menjadi dua segitiga. Sebanyak empat persegi dipotong dengan cara yang sama. Ada berapa segitiga?",
     "options": [],
     "answer": "8",
-    "hint": "Setiap persegi menjadi 2 segitiga.",
+    "hint": "Jumlah ketiga sudut segitiga adalah 180°; jumlahkan 2° + 4° dulu, lalu kurangi dari 180°.",
     "explanation": "2 + 2 + 2 + 2 = 8.",
     "difficulty": 2,
     "check": {
       "expr": "2+2+2+2",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "segitiga"
     }
   },
   {
@@ -386,12 +422,16 @@
       "lingkaran"
     ],
     "answer": "persegi panjang",
-    "hint": "Bayangkan potongan kertas yang digabung.",
+    "hint": "Bandingkan pilihan segitiga, persegi panjang, persegi, lingkaran: bayangkan potongan kertas yang digabung.",
     "explanation": "Hasilnya persegi panjang.",
     "difficulty": 2,
     "check": {
       "expr": "\"persegi panjang\"",
       "fmt": "text"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "persegi"
     }
   },
   {
@@ -408,7 +448,7 @@
       "16"
     ],
     "answer": "4",
-    "hint": "Cari jumlah semua petak dulu, lalu kurangi.",
+    "hint": "Hitung jumlah semua petak dulu (4 × 4), lalu kurangi 12 petak yang sudah dipakai.",
     "explanation": "16 - 12 = 4.",
     "difficulty": 2,
     "check": {
@@ -425,12 +465,16 @@
     "audio_text": "Ada tiga persegi. Berapa jumlah semua sisi persegi itu?",
     "options": [],
     "answer": "12",
-    "hint": "Satu persegi punya 4 sisi. Jumlahkan berulang.",
+    "hint": "Perhatikan angka 3 pada soal: satu persegi punya 4 sisi. Jumlahkan berulang.",
     "explanation": "4 + 4 + 4 = 12.",
     "difficulty": 2,
     "check": {
       "expr": "4+4+4",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "persegi"
     }
   },
   {
@@ -447,7 +491,7 @@
       "tas"
     ],
     "answer": "topi",
-    "hint": "Cari benda yang berada di tengah keduanya.",
+    "hint": "Bandingkan pilihan payung, gelas, topi, tas: cari benda yang berada di tengah keduanya.",
     "explanation": "Topi ada di antara gelas dan payung.",
     "difficulty": 2,
     "check": {
@@ -464,12 +508,16 @@
     "audio_text": "Sebuah persegi panjang disusun dari persegi kecil: dua baris, setiap baris ada empat persegi kecil. Ada berapa persegi kecil semuanya?",
     "options": [],
     "answer": "8",
-    "hint": "Jumlahkan persegi pada tiap baris.",
+    "hint": "Hitung banyak baris (2) dikali banyak isi tiap baris (4).",
     "explanation": "4 + 4 = 8.",
     "difficulty": 2,
     "check": {
       "expr": "4+4",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "persegi_panjang"
     }
   },
   {
@@ -486,12 +534,16 @@
       "16"
     ],
     "answer": "16",
-    "hint": "Satu persegi punya 4 sisi. Jumlahkan berulang.",
+    "hint": "Perhatikan angka 4 pada soal: satu persegi punya 4 sisi. Jumlahkan berulang.",
     "explanation": "4 + 4 + 4 + 4 = 16.",
     "difficulty": 2,
     "check": {
       "expr": "4+4+4+4",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "persegi"
     }
   },
   {
@@ -503,12 +555,16 @@
     "audio_text": "Gambar rumah dibuat dari lima persegi dan enam segitiga. Ada berapa bangun datar semuanya?",
     "options": [],
     "answer": "11",
-    "hint": "Gabungkan jumlah kedua bangun.",
+    "hint": "Perhatikan angka 5 dan 6 pada soal: gabungkan jumlah kedua bangun.",
     "explanation": "5 + 6 = 11.",
     "difficulty": 2,
     "check": {
       "expr": "5 + 6",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "segitiga"
     }
   },
   {
@@ -520,12 +576,16 @@
     "audio_text": "Satu persegi dipotong lurus dari sudut ke sudut menjadi dua segitiga. Sebanyak tiga persegi dipotong dengan cara yang sama. Ada berapa segitiga?",
     "options": [],
     "answer": "6",
-    "hint": "Setiap persegi menjadi 2 segitiga.",
+    "hint": "Jumlah ketiga sudut segitiga adalah 180°; jumlahkan 2° + 3° dulu, lalu kurangi dari 180°.",
     "explanation": "2 + 2 + 2 = 6.",
     "difficulty": 2,
     "check": {
       "expr": "2+2+2",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "segitiga"
     }
   },
   {
@@ -542,12 +602,16 @@
       "tabung"
     ],
     "answer": "persegi",
-    "hint": "Bayangkan potongan kertas yang digabung.",
+    "hint": "Bandingkan pilihan persegi, lingkaran, segitiga, tabung: bayangkan potongan kertas yang digabung.",
     "explanation": "Hasilnya persegi.",
     "difficulty": 2,
     "check": {
       "expr": "\"persegi\"",
       "fmt": "text"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "segitiga"
     }
   },
   {
@@ -564,7 +628,7 @@
       "19"
     ],
     "answer": "5",
-    "hint": "Cari jumlah semua petak dulu, lalu kurangi.",
+    "hint": "Hitung jumlah semua petak dulu (3 × 4), lalu kurangi 7 petak yang sudah dipakai.",
     "explanation": "12 - 7 = 5.",
     "difficulty": 2,
     "check": {
@@ -581,12 +645,16 @@
     "audio_text": "Ada tiga segitiga. Berapa jumlah semua sisi segitiga itu?",
     "options": [],
     "answer": "9",
-    "hint": "Satu segitiga punya 3 sisi. Jumlahkan berulang.",
+    "hint": "Satu segitiga punya 3 sisi, jadi untuk 3 segitiga hitung penjumlahan 3 sebanyak 3 kali.",
     "explanation": "3 + 3 + 3 = 9.",
     "difficulty": 2,
     "check": {
       "expr": "3+3+3",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "segitiga"
     }
   },
   {
@@ -603,7 +671,7 @@
       "topi"
     ],
     "answer": "topi",
-    "hint": "Cari benda yang berada di tengah keduanya.",
+    "hint": "Bandingkan pilihan kunci, payung, sepatu, topi: cari benda yang berada di tengah keduanya.",
     "explanation": "Topi ada di antara kunci dan sepatu.",
     "difficulty": 2,
     "check": {
@@ -620,12 +688,16 @@
     "audio_text": "Sebuah persegi panjang disusun dari persegi kecil: empat baris, setiap baris ada tiga persegi kecil. Ada berapa persegi kecil semuanya?",
     "options": [],
     "answer": "12",
-    "hint": "Jumlahkan persegi pada tiap baris.",
+    "hint": "Hitung banyak baris (4) dikali banyak isi tiap baris (3).",
     "explanation": "3 + 3 + 3 + 3 = 12.",
     "difficulty": 2,
     "check": {
       "expr": "3+3+3+3",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "persegi_panjang"
     }
   },
   {
@@ -659,12 +731,16 @@
       "17"
     ],
     "answer": "17",
-    "hint": "Segitiga punya 3 sisi, persegi punya 4 sisi.",
+    "hint": "Satu segitiga punya 3 sisi, jadi untuk 3 segitiga hitung penjumlahan 3 sebanyak 3 kali. Cek pilihan seperti 15 dan 5.",
     "explanation": "3 x 3 = 9, 2 x 4 = 8, jumlahnya 17.",
     "difficulty": 3,
     "check": {
       "expr": "3 * 3 + 2 * 4",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "segitiga"
     }
   },
   {
@@ -676,7 +752,7 @@
     "audio_text": "Sebuah papan terdiri dari dua baris dan setiap baris ada tiga petak. Sebanyak dua petak sudah diwarnai. Berapa petak yang belum diwarnai?",
     "options": [],
     "answer": "4",
-    "hint": "Cari jumlah semua petak dulu, lalu kurangi.",
+    "hint": "Hitung jumlah semua petak dulu (2 × 3), lalu kurangi 2 petak yang sudah dipakai.",
     "explanation": "6 - 2 = 4.",
     "difficulty": 3,
     "check": {
@@ -720,7 +796,7 @@
       "jam"
     ],
     "answer": "tas",
-    "hint": "Cari benda yang berada di tengah keduanya.",
+    "hint": "Bandingkan pilihan sendok, buku, tas, jam: cari benda yang berada di tengah keduanya.",
     "explanation": "Tas ada di antara jam dan sendok.",
     "difficulty": 3,
     "check": {
@@ -759,12 +835,16 @@
       "14"
     ],
     "answer": "14",
-    "hint": "Segitiga punya 3 sisi, persegi punya 4 sisi.",
+    "hint": "Satu segitiga punya 3 sisi, jadi untuk 2 segitiga hitung penjumlahan 3 sebanyak 2 kali. Cek pilihan seperti 16 dan 4.",
     "explanation": "2 x 3 = 6, 2 x 4 = 8, jumlahnya 14.",
     "difficulty": 3,
     "check": {
       "expr": "2 * 3 + 2 * 4",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "segitiga"
     }
   },
   {
@@ -776,7 +856,7 @@
     "audio_text": "Sebuah papan terdiri dari empat baris dan setiap baris ada tiga petak. Sebanyak tujuh petak sudah diwarnai. Berapa petak yang belum diwarnai?",
     "options": [],
     "answer": "5",
-    "hint": "Cari jumlah semua petak dulu, lalu kurangi.",
+    "hint": "Hitung jumlah semua petak dulu (4 × 3), lalu kurangi 7 petak yang sudah dipakai.",
     "explanation": "12 - 7 = 5.",
     "difficulty": 3,
     "check": {

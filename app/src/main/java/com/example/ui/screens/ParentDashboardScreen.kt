@@ -105,6 +105,9 @@ fun ParentDashboardScreen(
     onSignInGoogle: () -> Unit,
     onSignOutGoogle: () -> Unit,
     onLaunchUpcomingTopic: (SubjectKey, CurriculumTopic, String, String) -> Unit,
+    onTogglePinnedTopic: (String) -> Unit = {},
+    onOpenCoPlay: () -> Unit = {},
+    onPrintWeeklyWorksheet: () -> Unit = {},
     onSelectTab: (Int) -> Unit = {},
     onDownloadAndInstallUpdate: () -> Unit = {},
     modifier: Modifier = Modifier
@@ -316,6 +319,9 @@ fun ParentDashboardScreen(
                         decodeStrokes = decodeStrokes,
                         onShareText = { WeeklyReportGenerator.shareTextReport(context, weeklyReport) },
                         onPrintPdf = { WeeklyReportGenerator.printOrSavePdfReport(context, weeklyReport) },
+                        onPrintWorksheet = onPrintWeeklyWorksheet,
+                        onPrintCertificate = { WeeklyReportGenerator.printAchievementCertificate(context, weeklyReport) },
+                        onOpenCoPlay = onOpenCoPlay,
                         onGoToKurikulum = { onSelectTab(1) },
                         onGoToPai = { onSelectTab(2) },
                         onSyncNow = onSyncCloudNow,
@@ -333,6 +339,7 @@ fun ParentDashboardScreen(
                         onToggleArabic = onToggleArabic,
                         onToggleBainaYadaik = onToggleBainaYadaik,
                         onLaunchTopic = onLaunchUpcomingTopic,
+                        onTogglePinnedTopic = onTogglePinnedTopic,
                         modifier = Modifier.weight(1f)
                     )
 
@@ -385,6 +392,9 @@ private fun SummaryTabBody(
     decodeStrokes: (String) -> List<CanvasStroke>,
     onShareText: () -> Unit,
     onPrintPdf: () -> Unit,
+    onPrintWorksheet: () -> Unit,
+    onPrintCertificate: () -> Unit,
+    onOpenCoPlay: () -> Unit,
     onGoToKurikulum: () -> Unit,
     onGoToPai: () -> Unit,
     onSyncNow: () -> Unit,
@@ -435,6 +445,12 @@ private fun SummaryTabBody(
                     onShareText = onShareText,
                     onPrintPdf = onPrintPdf
                 )
+                FamilyPrintAndCoPlayCard(
+                    childName = weeklyReport.childName,
+                    onPrintWorksheet = onPrintWorksheet,
+                    onPrintCertificate = onPrintCertificate,
+                    onOpenCoPlay = onOpenCoPlay
+                )
                 ParentPortfolioPreviewSection(
                     portfolio = homeState.portfolioEntries,
                     decodeStrokes = decodeStrokes
@@ -471,6 +487,12 @@ private fun SummaryTabBody(
                 onShareText = onShareText,
                 onPrintPdf = onPrintPdf
             )
+            FamilyPrintAndCoPlayCard(
+                childName = weeklyReport.childName,
+                onPrintWorksheet = onPrintWorksheet,
+                onPrintCertificate = onPrintCertificate,
+                onOpenCoPlay = onOpenCoPlay
+            )
             CloudSyncAccountCard(
                 isSignedIn = homeState.isSignedIn,
                 displayName = homeState.signedInDisplayName,
@@ -499,6 +521,7 @@ private fun CurriculumTabBody(
     onToggleArabic: (Boolean) -> Unit,
     onToggleBainaYadaik: (Boolean) -> Unit,
     onLaunchTopic: (SubjectKey, CurriculumTopic, String, String) -> Unit,
+    onTogglePinnedTopic: (String) -> Unit = {},
     modifier: Modifier = Modifier
 ) {
     Column(
@@ -538,6 +561,8 @@ private fun CurriculumTabBody(
                 UpcomingTopicsCard(
                     upcoming = parentState.upcomingTopics,
                     onLaunchTopic = onLaunchTopic,
+                    pinnedTopicIds = homeState.pinnedTopicIds,
+                    onTogglePin = onTogglePinnedTopic,
                     modifier = Modifier.weight(1f)
                 )
                 CpProgressAccordionSection(
@@ -562,7 +587,9 @@ private fun CurriculumTabBody(
             )
             UpcomingTopicsCard(
                 upcoming = parentState.upcomingTopics,
-                onLaunchTopic = onLaunchTopic
+                onLaunchTopic = onLaunchTopic,
+                pinnedTopicIds = homeState.pinnedTopicIds,
+                onTogglePin = onTogglePinnedTopic
             )
             CpProgressAccordionSection(
                 availableSubjects = availableSubjects,

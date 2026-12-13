@@ -6,11 +6,24 @@
     "type": "mcq",
     "prompt": "Zakat yang wajib ditunaikan umat Islam menjelang Idulfitri berupa makanan pokok (seperti beras) disebut ...",
     "audio_text": "Zakat yang wajib ditunaikan umat Islam menjelang Idulfitri berupa makanan pokok disebut?",
-    "options": ["Zakat fitrah", "Hadiah lomba", "Pajak kendaraan", "Uang saku"],
+    "options": [
+      "Zakat fitrah",
+      "Hadiah lomba",
+      "Pajak kendaraan",
+      "Uang saku"
+    ],
     "answer": "Zakat fitrah",
     "hint": "Ditunaikan pada bulan Ramadan sebelum salat Idulfitri.",
     "explanation": "Zakat fitrah adalah zakat jiwa yang wajib ditunaikan menjelang hari raya Idulfitri untuk membantu kaum yang membutuhkan.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "Zakat: wajib bagi yang mampu",
+        "Infak & Sedekah: berbagi sukarela",
+        "Ikhlas mengharap rida Allah"
+      ]
+    }
   },
   {
     "id": "pai-C-01-q2",
@@ -28,7 +41,15 @@
     "answer": "Menyingkirkan duri atau sampah dari jalan dan tersenyum ramah",
     "hint": "Setiap kebaikan tulus kepada sesama bernilai sedekah.",
     "explanation": "Senyum tulus, membantu teman, serta menyingkirkan gangguan di jalan merupakan sedekah yang mulia.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "Zakat: wajib bagi yang mampu",
+        "Infak & Sedekah: berbagi sukarela",
+        "Ikhlas mengharap rida Allah"
+      ]
+    }
   },
   {
     "id": "pai-C-01-q3",
@@ -37,10 +58,401 @@
     "type": "mcq",
     "prompt": "Menjaga kebersihan sungai, menghemat air, dan menanam pohon mencerminkan tanggung jawab manusia di bumi sebagai ...",
     "audio_text": "Menjaga kebersihan sungai, menghemat air, dan menanam pohon mencerminkan tanggung jawab manusia di bumi sebagai apa?",
-    "options": ["Khalifah yang merawat alam", "Perusak lingkungan", "Penonton saja", "Pemilik mutlak air"],
+    "options": [
+      "Khalifah yang merawat alam",
+      "Perusak lingkungan",
+      "Penonton saja",
+      "Pemilik mutlak air"
+    ],
     "answer": "Khalifah yang merawat alam",
     "hint": "Manusia diberi amanah untuk memakmurkan dan menjaga kelestarian bumi.",
     "explanation": "Sebagai khalifah di bumi, kita berkewajiban merawat lingkungan, menghemat sumber daya, dan tidak berbuat kerusakan.",
     "difficulty": 2
+  },
+  {
+    "id": "pai-C-01-q4",
+    "skill_id": "pai-C-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Zakat atas harta kekayaan seperti tabungan, emas, atau hasil perdagangan yang telah mencapai batas nisab dan haul disebut ...",
+    "audio_text": "Zakat atas harta kekayaan yang telah mencapai batas nisab dan haul disebut apa?",
+    "options": [
+      "Zakat mal",
+      "Infak pembangunan",
+      "Hadiah ucapan",
+      "Upah kerja"
+    ],
+    "answer": "Zakat mal",
+    "hint": "Kata mal dalam bahasa Arab berarti harta.",
+    "explanation": "Zakat mal adalah kewajiban mengeluarkan sebagian harta tertentu apabila sudah memenuhi batas minimal (nisab) dan masa kepemilikan satu tahun (haul).",
+    "difficulty": 1,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "Zakat: wajib bagi yang mampu",
+        "Infak & Sedekah: berbagi sukarela",
+        "Ikhlas mengharap rida Allah"
+      ]
+    }
+  },
+  {
+    "id": "pai-C-01-q5",
+    "skill_id": "pai-C-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Menyisihkan sebagian uang jajan secara sukarela ke kotak amal masjid termasuk amalan ...",
+    "audio_text": "Menyisihkan sebagian uang jajan secara sukarela ke kotak amal masjid termasuk amalan apa?",
+    "options": [
+      "Infak",
+      "Zakat fitrah",
+      "Utang piutang",
+      "Denda pelanggaran"
+    ],
+    "answer": "Infak",
+    "hint": "Pemberian harta di jalan kebaikan yang tidak terikat batas nisab.",
+    "explanation": "Infak adalah membelanjakan atau menyumbangkan sebagian harta di jalan Allah secara sukarela sesuai kemampuan.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-01-q6",
+    "skill_id": "pai-C-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Dalam delapan golongan penerima zakat (mustahik), orang yang sangat sengsara dan tidak memiliki harta maupun penghasilan layak disebut ...",
+    "audio_text": "Golongan penerima zakat yang tidak memiliki harta maupun penghasilan layak disebut apa?",
+    "options": [
+      "Fakir",
+      "Amil",
+      "Muzaki",
+      "Dermawan"
+    ],
+    "answer": "Fakir",
+    "hint": "Golongan pertama yang disebut dalam Surah At-Taubah ayat 60.",
+    "explanation": "Fakir adalah orang yang hampir tidak memiliki apa-apa sehingga tidak mampu memenuhi kebutuhan pokok hidupnya.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "Zakat: wajib bagi yang mampu",
+        "Infak & Sedekah: berbagi sukarela",
+        "Ikhlas mengharap rida Allah"
+      ]
+    }
+  },
+  {
+    "id": "pai-C-01-q7",
+    "skill_id": "pai-C-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Sikap yang diajarkan Rasulullah saw. terhadap anak yatim adalah ...",
+    "audio_text": "Bagaimana sikap yang diajarkan Rasulullah terhadap anak yatim?",
+    "options": [
+      "Menyayangi, menghormati, dan membantu memenuhi kebutuhannya",
+      "Menghardik dan merampas hak miliknya",
+      "Menjauhinya karena berbeda keadaan keluarga",
+      "Membiarkannya kesulitan tanpa peduli"
+    ],
+    "answer": "Menyayangi, menghormati, dan membantu memenuhi kebutuhannya",
+    "hint": "Nabi Muhammad saw. menjanjikan kedekatan di surga bagi orang yang menyantuni anak yatim.",
+    "explanation": "Islam sangat memuliakan anak yatim dan melarang keras menghardik atau mengabaikan hak mereka.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-01-q8",
+    "skill_id": "pai-C-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Seorang muslim menanam pohon buah di pinggir jalan umum lalu buah dan keteduhannya dinikmati manusia serta hewan. Amal tersebut bernilai ...",
+    "audio_text": "Menanam pohon yang manfaatnya terus dinikmati manusia dan hewan bernilai apa?",
+    "options": [
+      "Sedekah jariyah yang pahalanya terus mengalir",
+      "Perbuatan sia-sia tanpa balasan",
+      "Kewajiban zakat pertanian saja",
+      "Kesalahan karena memakan ruang jalan"
+    ],
+    "answer": "Sedekah jariyah yang pahalanya terus mengalir",
+    "hint": "Rasulullah saw. menyebutkan bahwa tanaman yang dimakan burung atau manusia bernilai sedekah bagi penanamnya.",
+    "explanation": "Menanam pohon yang bermanfaat bagi makhluk hidup menjadi sedekah dan amal kebaikan yang terus dirasakan manfaatnya.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-C-01-q9",
+    "skill_id": "pai-C-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Saat berwudu di tempat wudu sekolah, perilaku peduli lingkungan sesuai sunah Nabi saw. adalah ...",
+    "audio_text": "Saat berwudu di sekolah, perilaku peduli lingkungan sesuai sunah Nabi adalah?",
+    "options": [
+      "Menggunakan air secukupnya dan segera menutup keran setelah selesai",
+      "Membuka keran sebesar mungkin agar cepat selesai",
+      "Membiarkan air terus mengalir sambil mengobrol",
+      "Bermain menyemprotkan air ke lantai"
+    ],
+    "answer": "Menggunakan air secukupnya dan segera menutup keran setelah selesai",
+    "hint": "Rasulullah saw. melarang berlebih-lebihan memakai air meskipun berada di sungai yang mengalir.",
+    "explanation": "Berhemat air saat berwudu adalah teladan langsung dari Rasulullah saw. agar sumber daya alam tetap terjaga.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "Niat & Basmalah",
+        "Cuci tangan, berkumur & basuh wajah",
+        "Basuh lengan, usap kepala & basuh kaki"
+      ]
+    }
+  },
+  {
+    "id": "pai-C-01-q10",
+    "skill_id": "pai-C-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Perbedaan utama antara zakat dan infak dari sisi hukum serta takarannya adalah ...",
+    "audio_text": "Apa perbedaan utama antara zakat dan infak dari sisi hukum dan takarannya?",
+    "options": [
+      "Zakat hukumnya wajib dengan takaran tertentu sedangkan infak bersifat sukarela",
+      "Infak hanya diberikan saat Idulfitri sedangkan zakat setiap hari",
+      "Zakat boleh diberikan kepada orang kaya sedangkan infak tidak",
+      "Infak memiliki nisab emas sedangkan zakat tidak memiliki aturan"
+    ],
+    "answer": "Zakat hukumnya wajib dengan takaran tertentu sedangkan infak bersifat sukarela",
+    "hint": "Zakat merupakan rukun Islam yang memiliki syarat dan penerima khusus.",
+    "explanation": "Zakat wajib bagi yang memenuhi syarat dengan takaran dan penerima yang ditentukan syariat, sedangkan infak bersifat sukarela.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "Zakat: wajib bagi yang mampu",
+        "Infak & Sedekah: berbagi sukarela",
+        "Ikhlas mengharap rida Allah"
+      ]
+    }
+  },
+  {
+    "id": "pai-C-01-q11",
+    "skill_id": "pai-C-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Perbedaan antara infak dan sedekah dalam ajaran Islam adalah ...",
+    "audio_text": "Apa perbedaan antara infak dan sedekah dalam ajaran Islam?",
+    "options": [
+      "Infak khusus berupa pemberian harta benda sedangkan sedekah mencakup harta dan kebaikan nonharta",
+      "Sedekah hanya boleh berupa makanan pokok sedangkan infak berupa pakaian",
+      "Infak wajib dilakukan setiap Jumat sedangkan sedekah setahun sekali",
+      "Sedekah hanya untuk keluarga sendiri sedangkan infak untuk hewan"
+    ],
+    "answer": "Infak khusus berupa pemberian harta benda sedangkan sedekah mencakup harta dan kebaikan nonharta",
+    "hint": "Senyuman, bantuan tenaga, dan kata-kata baik termasuk sedekah.",
+    "explanation": "Infak berkaitan dengan pengeluaran harta, sedangkan sedekah cakupannya lebih luas meliputi harta maupun sikap baik kepada sesama.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "Zakat: wajib bagi yang mampu",
+        "Infak & Sedekah: berbagi sukarela",
+        "Ikhlas mengharap rida Allah"
+      ]
+    }
+  },
+  {
+    "id": "pai-C-01-q12",
+    "skill_id": "pai-C-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Dalam Surah Al-Baqarah ayat 264, hal yang dapat merusak dan menghapus pahala sedekah seseorang adalah ...",
+    "audio_text": "Dalam Surah Al-Baqarah ayat dua ratus enam puluh empat, apa yang dapat menghapus pahala sedekah?",
+    "options": [
+      "Mengungkit-ungkit pemberian dan menyakiti perasaan penerimanya",
+      "Memberikan bantuan secara diam-diam tanpa diketahui orang lain",
+      "Memilih barang yang masih bagus dan layak dipakai",
+      "Menyalurkan bantuan melalui lembaga amil zakat"
+    ],
+    "answer": "Mengungkit-ungkit pemberian dan menyakiti perasaan penerimanya",
+    "hint": "Sedekah harus disertai keikhlasan dan menjaga kehormatan penerima.",
+    "explanation": "Allah melarang merusak sedekah dengan menyebut-nyebut pemberian (mann) dan menyakiti hati penerima (adza).",
+    "difficulty": 2,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "Zakat: wajib bagi yang mampu",
+        "Infak & Sedekah: berbagi sukarela",
+        "Ikhlas mengharap rida Allah"
+      ]
+    }
+  },
+  {
+    "id": "pai-C-01-q13",
+    "skill_id": "pai-C-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Petugas resmi yang diberi amanah untuk mengumpulkan, mengelola, dan menyalurkan zakat kepada yang berhak disebut ...",
+    "audio_text": "Petugas resmi yang mengelola dan menyalurkan zakat disebut apa?",
+    "options": [
+      "Amil zakat",
+      "Ibnu sabil",
+      "Gharim",
+      "Mualaf"
+    ],
+    "answer": "Amil zakat",
+    "hint": "Termasuk salah satu dari delapan golongan yang berhak menerima bagian zakat.",
+    "explanation": "Amil zakat bertugas mendata, menghimpun, dan mendistribusikan zakat agar tepat sasaran kepada para mustahik.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "Zakat: wajib bagi yang mampu",
+        "Infak & Sedekah: berbagi sukarela",
+        "Ikhlas mengharap rida Allah"
+      ]
+    }
+  },
+  {
+    "id": "pai-C-01-q14",
+    "skill_id": "pai-C-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "mcq",
+    "prompt": "Mengapa membuang sampah ke sungai dan merusak hutan bertentangan dengan ajaran Islam?",
+    "audio_text": "Mengapa membuang sampah ke sungai dan merusak hutan bertentangan dengan ajaran Islam?",
+    "options": [
+      "Karena Allah melarang berbuat kerusakan di bumi dan mewajibkan manusia menjaga kelestarian alam",
+      "Karena sungai hanya boleh dipakai oleh penduduk desa tertentu",
+      "Karena pohon hanya berguna untuk hiasan halaman rumah",
+      "Karena Islam hanya mengatur ibadah di dalam masjid saja"
+    ],
+    "answer": "Karena Allah melarang berbuat kerusakan di bumi dan mewajibkan manusia menjaga kelestarian alam",
+    "hint": "Ingat larangan Allah berbuat fasad (kerusakan) di muka bumi.",
+    "explanation": "Al-Qur'an melarang berbuat kerusakan di bumi karena pencemaran dan perusakan alam membahayakan manusia serta makhluk hidup lainnya.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-01-q15",
+    "skill_id": "pai-C-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "match",
+    "prompt": "Pasangkan istilah berbagi dalam Islam dengan pengertiannya yang tepat!",
+    "audio_text": "Pasangkan zakat, infak, dan sedekah dengan pengertiannya.",
+    "options": [
+      "Zakat=Kewajiban harta dengan syarat dan takaran tertentu",
+      "Infak=Pemberian harta sukarela di jalan kebaikan",
+      "Sedekah=Kebaikan harta maupun sikap mulia tanpa batas"
+    ],
+    "answer": "Zakat=Kewajiban harta dengan syarat dan takaran tertentu|Infak=Pemberian harta sukarela di jalan kebaikan|Sedekah=Kebaikan harta maupun sikap mulia tanpa batas",
+    "hint": "Bedakan mana yang wajib bertakaran, sukarela berupa harta, dan paling luas cakupannya.",
+    "explanation": "Ketiga amalan ini melatih kepedulian sosial sekaligus membersihkan hati dari sifat kikir.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-C-01-q16",
+    "skill_id": "pai-C-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "match",
+    "prompt": "Pasangkan golongan penerima zakat (mustahik) dengan penjelasannya!",
+    "audio_text": "Pasangkan golongan mustahik fakir, miskin, dan ibnu sabil dengan penjelasannya.",
+    "options": [
+      "Fakir=Tidak memiliki harta dan penghasilan layak",
+      "Miskin=Penghasilan tidak mencukupi kebutuhan pokok",
+      "Ibnu sabil=Musafir kehabisan bekal dalam perjalanan baik"
+    ],
+    "answer": "Fakir=Tidak memiliki harta dan penghasilan layak|Miskin=Penghasilan tidak mencukupi kebutuhan pokok|Ibnu sabil=Musafir kehabisan bekal dalam perjalanan baik",
+    "hint": "Cocokkan kondisi masing-masing golongan sesuai Surah At-Taubah ayat 60.",
+    "explanation": "Mengenal golongan mustahik membantu umat Islam menyalurkan zakat tepat kepada yang berhak menerimanya.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "Zakat: wajib bagi yang mampu",
+        "Infak & Sedekah: berbagi sukarela",
+        "Ikhlas mengharap rida Allah"
+      ]
+    }
+  },
+  {
+    "id": "pai-C-01-q17",
+    "skill_id": "pai-C-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "match",
+    "prompt": "Pasangkan bentuk kepedulian dengan manfaatnya bagi sesama dan kelestarian alam!",
+    "audio_text": "Pasangkan bentuk kepedulian terhadap anak yatim, penanaman pohon, dan penghematan air dengan manfaatnya.",
+    "options": [
+      "Menyantuni anak yatim=Menguatkan persaudaraan dan meringankan beban hidup",
+      "Menanam pohon di lahan gersang=Menjaga udara bersih dan memberi naungan",
+      "Menghemat air saat wudu=Meneladani sunah dan menjaga sumber daya alam"
+    ],
+    "answer": "Menyantuni anak yatim=Menguatkan persaudaraan dan meringankan beban hidup|Menanam pohon di lahan gersang=Menjaga udara bersih dan memberi naungan|Menghemat air saat wudu=Meneladani sunah dan menjaga sumber daya alam",
+    "hint": "Hubungkan tiap perbuatan baik dengan dampak positifnya.",
+    "explanation": "Islam mengajarkan kepedulian menyeluruh, baik kepada sesama manusia yang membutuhkan maupun kepada alam sekitar.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-C-01-q18",
+    "skill_id": "pai-C-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "order",
+    "prompt": "Urutkan langkah menyalurkan infak kelas bagi warga terdampak banjir secara amanah!",
+    "audio_text": "Urutkan langkah menyalurkan infak kelas bagi warga terdampak banjir secara amanah.",
+    "options": [
+      "Mencatat jumlah dana secara terbuka",
+      "Mengumpulkan sumbangan sukarela dengan ikhlas",
+      "Menyerahkan bantuan kepada warga terdampak"
+    ],
+    "answer": "Mengumpulkan sumbangan sukarela dengan ikhlas,Mencatat jumlah dana secara terbuka,Menyerahkan bantuan kepada warga terdampak",
+    "hint": "Mulai dari pengumpulan, pencatatan agar amanah, lalu penyaluran.",
+    "explanation": "Pengelolaan infak membutuhkan keikhlasan pemberi serta kejujuran dan keterbukaan dalam mencatat dan menyalurkannya.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "Zakat: wajib bagi yang mampu",
+        "Infak & Sedekah: berbagi sukarela",
+        "Ikhlas mengharap rida Allah"
+      ]
+    }
+  },
+  {
+    "id": "pai-C-01-q19",
+    "skill_id": "pai-C-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "order",
+    "prompt": "Urutkan tahapan menunaikan zakat mal agar sah dan tepat sasaran!",
+    "audio_text": "Urutkan tahapan menunaikan zakat mal agar sah dan tepat sasaran.",
+    "options": [
+      "Menentukan bagian zakat sebesar dua koma lima persen",
+      "Menyalurkan zakat kepada golongan mustahik",
+      "Menghitung harta yang mencapai nisab dan haul"
+    ],
+    "answer": "Menghitung harta yang mencapai nisab dan haul,Menentukan bagian zakat sebesar dua koma lima persen,Menyalurkan zakat kepada golongan mustahik",
+    "hint": "Periksa syarat nisab dan haul terlebih dahulu sebelum menghitung dan menyalurkan.",
+    "explanation": "Zakat mal dihitung setelah harta mencapai nisab dan haul, lalu dikeluarkan sesuai kadarnya kepada para mustahik.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "Zakat: wajib bagi yang mampu",
+        "Infak & Sedekah: berbagi sukarela",
+        "Ikhlas mengharap rida Allah"
+      ]
+    }
+  },
+  {
+    "id": "pai-C-01-q20",
+    "skill_id": "pai-C-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-C-fikih-akhlak",
+    "type": "order",
+    "prompt": "Urutkan langkah nyata merawat lingkungan sekolah sebagai amanah khalifah di bumi!",
+    "audio_text": "Urutkan langkah nyata merawat lingkungan sekolah sebagai amanah khalifah di bumi.",
+    "options": [
+      "Merawat tanaman di halaman sekolah",
+      "Memilah sampah sesuai jenisnya",
+      "Menutup keran air setelah digunakan"
+    ],
+    "answer": "Memilah sampah sesuai jenisnya,Merawat tanaman di halaman sekolah,Menutup keran air setelah digunakan",
+    "hint": "Dimulai dari menjaga kebersihan sampah, menghijaukan tanaman, dan menghemat air.",
+    "explanation": "Merawat kebersihan, menjaga tumbuhan, dan menghemat air merupakan wujud syukur serta amanah menjaga bumi.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   }
 ]

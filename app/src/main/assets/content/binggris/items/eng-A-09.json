@@ -321,7 +321,13 @@
     "answer": "Nineteen",
     "hint": "Jumlahkan 11 dan 8.",
     "explanation": "11 + 8 = 19, dalam bahasa Inggris disebut nineteen.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "red",
+      "badge_text": "Colors",
+      "subtitle": "Warna dalam Bahasa Inggris"
+    }
   },
   {
     "id": "eng-A-09-q19",

@@ -211,7 +211,11 @@
     "answer": "Pengiriman Pasukan Penjaga Perdamaian Kontingen Garuda ke wilayah konflik",
     "hint": "Pasukan perdamaian Indonesia ini dikenal dengan nama Kontingen Garuda.",
     "explanation": "Sejak tahun 1957, Indonesia rutin mengirim Kontingen Garuda dalam misi penjaga perdamaian PBB sesuai amanat konstitusi.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
   },
   {
     "id": "ipas-C-11-q13",
@@ -355,6 +359,10 @@
     "answer": "Hutan tropis dan laut Indonesia menyerap karbon dunia serta menyimpan keanekaragaman hayati yang tinggi",
     "hint": "Indonesia dikenal sebagai salah satu paru-paru dunia dan pusat segitiga terumbu karang.",
     "explanation": "Kelestarian hutan tropis, lahan gambut, dan ekosistem laut Indonesia membantu menstabilkan iklim global sekaligus melindungi ribuan spesies dunia.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "siklus_air"
+    }
   }
 ]

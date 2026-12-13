@@ -13,7 +13,7 @@
       "254 menit"
     ],
     "answer": "254 menit",
-    "hint": "Ubah jam menjadi menit, atau hitung ke jam penuh dulu.",
+    "hint": "Hitung selisih waktu dari pukul 06.45 sampai pukul 10.59 dengan memecah ke jam penuh dulu.",
     "explanation": "Dari 06.45 sampai 10.59 lamanya 4 jam 14 menit = 254 menit.",
     "difficulty": 1,
     "check": {
@@ -30,7 +30,7 @@
     "audio_text": "Kereta api berangkat pukul delapan empat puluh lima dan tiba pukul sepuluh lima puluh empat. Lama perjalanan titik-titik menit.",
     "options": [],
     "answer": "129",
-    "hint": "Ubah jam menjadi menit, atau hitung ke jam penuh dulu.",
+    "hint": "Hitung selisih waktu dari pukul 08.45 sampai pukul 10.54 dengan memecah ke jam penuh dulu.",
     "explanation": "Dari 08.45 sampai 10.54 lamanya 2 jam 9 menit = 129 menit.",
     "difficulty": 1,
     "check": {
@@ -47,7 +47,7 @@
     "audio_text": "Kereta api berangkat pukul sembilan lima puluh lima dan tiba pukul tiga belas delapan. Lama perjalanan titik-titik menit.",
     "options": [],
     "answer": "193",
-    "hint": "Ubah jam menjadi menit, atau hitung ke jam penuh dulu.",
+    "hint": "Hitung selisih waktu dari pukul 09.55 sampai pukul 13.08 dengan memecah ke jam penuh dulu.",
     "explanation": "Dari 09.55 sampai 13.08 lamanya 3 jam 13 menit = 193 menit.",
     "difficulty": 1,
     "check": {
@@ -69,7 +69,7 @@
       "288 menit"
     ],
     "answer": "288 menit",
-    "hint": "Ubah jam menjadi menit, atau hitung ke jam penuh dulu.",
+    "hint": "Hitung selisih waktu dari pukul 05.30 sampai pukul 10.18 dengan memecah ke jam penuh dulu.",
     "explanation": "Dari 05.30 sampai 10.18 lamanya 4 jam 48 menit = 288 menit.",
     "difficulty": 1,
     "check": {
@@ -91,7 +91,7 @@
       "145 menit"
     ],
     "answer": "105 menit",
-    "hint": "Ubah jam menjadi menit, atau hitung ke jam penuh dulu.",
+    "hint": "Hitung selisih waktu dari pukul 12.05 sampai pukul 13.50 dengan memecah ke jam penuh dulu.",
     "explanation": "Dari 12.05 sampai 13.50 lamanya 1 jam 45 menit = 105 menit.",
     "difficulty": 1,
     "check": {
@@ -113,7 +113,7 @@
       "20.15"
     ],
     "answer": "19.15",
-    "hint": "Tambahkan jam dan menit. Jika menit lebih dari 59, ubah 60 menit menjadi 1 jam.",
+    "hint": "Perhatikan angka 16.50 dan 2 pada soal: tambahkan jam dan menit. Jika menit lebih dari 59, ubah 60 menit menjadi 1 jam.",
     "explanation": "16.50 + 2 jam 25 menit = 19.15.",
     "difficulty": 1,
     "check": {
@@ -135,7 +135,7 @@
       "14.00"
     ],
     "answer": "14.00",
-    "hint": "Tambahkan jam dan menit. Jika menit lebih dari 59, ubah 60 menit menjadi 1 jam.",
+    "hint": "Perhatikan angka 10.15 dan 3 pada soal: tambahkan jam dan menit. Jika menit lebih dari 59, ubah 60 menit menjadi 1 jam.",
     "explanation": "10.15 + 3 jam 45 menit = 14.00.",
     "difficulty": 1,
     "check": {
@@ -157,7 +157,7 @@
       "22.30"
     ],
     "answer": "22.20",
-    "hint": "Tambahkan jam dan menit. Jika menit lebih dari 59, ubah 60 menit menjadi 1 jam.",
+    "hint": "Perhatikan angka 17.45 dan 4 pada soal: tambahkan jam dan menit. Jika menit lebih dari 59, ubah 60 menit menjadi 1 jam.",
     "explanation": "17.45 + 4 jam 35 menit = 22.20.",
     "difficulty": 1,
     "check": {
@@ -179,7 +179,7 @@
       "15.95"
     ],
     "answer": "16.35",
-    "hint": "Tambahkan jam dan menit. Jika menit lebih dari 59, ubah 60 menit menjadi 1 jam.",
+    "hint": "Perhatikan angka 13.50 dan 2 pada soal: tambahkan jam dan menit. Jika menit lebih dari 59, ubah 60 menit menjadi 1 jam.",
     "explanation": "13.50 + 2 jam 45 menit = 16.35.",
     "difficulty": 1,
     "check": {
@@ -196,7 +196,7 @@
     "audio_text": "Dua jam sepuluh menit sama dengan titik-titik menit",
     "options": [],
     "answer": "130",
-    "hint": "Satu jam sama dengan 60 menit.",
+    "hint": "Perhatikan angka 2 dan 10 pada soal: satu jam sama dengan 60 menit.",
     "explanation": "2 × 60 = 120. 120 + 10 = 130 menit.",
     "difficulty": 1,
     "check": {
@@ -218,7 +218,7 @@
       "14 menit"
     ],
     "answer": "250 menit",
-    "hint": "Satu jam sama dengan 60 menit.",
+    "hint": "Perhatikan angka 4 dan 10 pada soal: satu jam sama dengan 60 menit.",
     "explanation": "4 × 60 = 240. 240 + 10 = 250 menit.",
     "difficulty": 1,
     "check": {
@@ -235,7 +235,7 @@
     "audio_text": "Tiga jam dua puluh lima menit sama dengan titik-titik menit",
     "options": [],
     "answer": "205",
-    "hint": "Satu jam sama dengan 60 menit.",
+    "hint": "Perhatikan angka 3 dan 25 pada soal: satu jam sama dengan 60 menit.",
     "explanation": "3 × 60 = 180. 180 + 25 = 205 menit.",
     "difficulty": 1,
     "check": {
@@ -257,7 +257,7 @@
       "70 derajat"
     ],
     "answer": "160 derajat",
-    "hint": "Dua sudut berpelurus jumlahnya 180°.",
+    "hint": "Dua sudut berpelurus berjumlah 180°, jadi kurangi 180° dengan 20°.",
     "explanation": "180° − 20° = 160°.",
     "difficulty": 1,
     "check": {
@@ -274,7 +274,7 @@
     "audio_text": "Dua sudut saling berpelurus. Satu sudut besarnya empat puluh derajat. Sudut yang lain titik-titik derajat.",
     "options": [],
     "answer": "140",
-    "hint": "Dua sudut berpelurus jumlahnya 180°.",
+    "hint": "Dua sudut berpelurus berjumlah 180°, jadi kurangi 180° dengan 40°.",
     "explanation": "180° − 40° = 140°.",
     "difficulty": 1,
     "check": {
@@ -296,7 +296,7 @@
       "60 derajat"
     ],
     "answer": "150 derajat",
-    "hint": "Dua sudut berpelurus jumlahnya 180°.",
+    "hint": "Dua sudut berpelurus berjumlah 180°, jadi kurangi 180° dengan 30°.",
     "explanation": "180° − 30° = 150°.",
     "difficulty": 1,
     "check": {
@@ -318,7 +318,7 @@
       "325 derajat"
     ],
     "answer": "35 derajat",
-    "hint": "Dua sudut berpelurus jumlahnya 180°.",
+    "hint": "Dua sudut berpelurus berjumlah 180°, jadi kurangi 180° dengan 145°.",
     "explanation": "180° − 145° = 35°.",
     "difficulty": 1,
     "check": {
@@ -340,7 +340,7 @@
       "145 derajat"
     ],
     "answer": "145 derajat",
-    "hint": "Dua sudut berpelurus jumlahnya 180°.",
+    "hint": "Dua sudut berpelurus berjumlah 180°, jadi kurangi 180° dengan 35°.",
     "explanation": "180° − 35° = 145°.",
     "difficulty": 1,
     "check": {
@@ -357,7 +357,7 @@
     "audio_text": "Dua sudut sebuah segitiga besarnya tujuh puluh derajat dan empat puluh delapan derajat. Sudut ketiga titik-titik derajat.",
     "options": [],
     "answer": "62",
-    "hint": "Jumlah ketiga sudut segitiga adalah 180°.",
+    "hint": "Jumlah ketiga sudut segitiga adalah 180°; jumlahkan 70° + 48° dulu, lalu kurangi dari 180°.",
     "explanation": "180° − 70° − 48° = 62°.",
     "difficulty": 2,
     "check": {
@@ -374,7 +374,7 @@
     "audio_text": "Dua sudut sebuah segitiga besarnya delapan puluh derajat dan tiga puluh enam derajat. Sudut ketiga titik-titik derajat.",
     "options": [],
     "answer": "64",
-    "hint": "Jumlah ketiga sudut segitiga adalah 180°.",
+    "hint": "Jumlah ketiga sudut segitiga adalah 180°; jumlahkan 80° + 36° dulu, lalu kurangi dari 180°.",
     "explanation": "180° − 80° − 36° = 64°.",
     "difficulty": 2,
     "check": {
@@ -396,7 +396,7 @@
       "47 derajat"
     ],
     "answer": "47 derajat",
-    "hint": "Jumlah ketiga sudut segitiga adalah 180°.",
+    "hint": "Jumlah ketiga sudut segitiga adalah 180°; jumlahkan 61° + 72° dulu, lalu kurangi dari 180°.",
     "explanation": "180° − 61° − 72° = 47°.",
     "difficulty": 2,
     "check": {
@@ -413,7 +413,7 @@
     "audio_text": "Dua sudut sebuah segitiga besarnya empat puluh tujuh derajat dan tujuh puluh sembilan derajat. Sudut ketiga titik-titik derajat.",
     "options": [],
     "answer": "54",
-    "hint": "Jumlah ketiga sudut segitiga adalah 180°.",
+    "hint": "Jumlah ketiga sudut segitiga adalah 180°; jumlahkan 47° + 79° dulu, lalu kurangi dari 180°.",
     "explanation": "180° − 47° − 79° = 54°.",
     "difficulty": 2,
     "check": {
@@ -435,7 +435,7 @@
       "88 derajat"
     ],
     "answer": "88 derajat",
-    "hint": "Jumlah ketiga sudut segitiga adalah 180°.",
+    "hint": "Jumlah ketiga sudut segitiga adalah 180°; jumlahkan 62° + 30° dulu, lalu kurangi dari 180°.",
     "explanation": "180° − 62° − 30° = 88°.",
     "difficulty": 2,
     "check": {
@@ -457,7 +457,7 @@
       "30 derajat"
     ],
     "answer": "60 derajat",
-    "hint": "Satu angka pada jam berjarak 30°. Hitung sudut terkecil.",
+    "hint": "Perhatikan angka 02.00 pada soal: satu angka pada jam berjarak 30°. Hitung sudut terkecil.",
     "explanation": "Jarum menit di angka 12 dan jarum jam di angka 2. Sudutnya 2 × 30° = 60°.",
     "difficulty": 2,
     "check": {
@@ -484,7 +484,7 @@
       "60 derajat"
     ],
     "answer": "60 derajat",
-    "hint": "Satu angka pada jam berjarak 30°. Hitung sudut terkecil.",
+    "hint": "Perhatikan angka 10.00 pada soal: satu angka pada jam berjarak 30°. Hitung sudut terkecil.",
     "explanation": "Jarum menit di angka 12 dan jarum jam di angka 10. Sudutnya 2 × 30° = 60°.",
     "difficulty": 2,
     "check": {
@@ -506,7 +506,7 @@
     "audio_text": "Perhatikan jam. Pukul empat jarum jam dan jarum menit membentuk sudut terkecil titik-titik derajat.",
     "options": [],
     "answer": "120",
-    "hint": "Satu angka pada jam berjarak 30°. Hitung sudut terkecil.",
+    "hint": "Perhatikan angka 04.00 pada soal: satu angka pada jam berjarak 30°. Hitung sudut terkecil.",
     "explanation": "Jarum menit di angka 12 dan jarum jam di angka 4. Sudutnya 4 × 30° = 120°.",
     "difficulty": 2,
     "check": {
@@ -533,7 +533,7 @@
       "150 derajat"
     ],
     "answer": "150 derajat",
-    "hint": "Satu angka pada jam berjarak 30°. Hitung sudut terkecil.",
+    "hint": "Perhatikan angka 05.00 pada soal: satu angka pada jam berjarak 30°. Hitung sudut terkecil.",
     "explanation": "Jarum menit di angka 12 dan jarum jam di angka 5. Sudutnya 5 × 30° = 150°.",
     "difficulty": 2,
     "check": {
@@ -560,7 +560,7 @@
       "120 derajat"
     ],
     "answer": "120 derajat",
-    "hint": "Satu angka pada jam berjarak 30°. Hitung sudut terkecil.",
+    "hint": "Perhatikan angka 08.00 pada soal: satu angka pada jam berjarak 30°. Hitung sudut terkecil.",
     "explanation": "Jarum menit di angka 12 dan jarum jam di angka 8. Sudutnya 4 × 30° = 120°.",
     "difficulty": 2,
     "check": {
@@ -587,7 +587,7 @@
       "115 derajat"
     ],
     "answer": "25 derajat",
-    "hint": "Dua sudut berpenyiku jumlahnya 90°.",
+    "hint": "Dua sudut berpenyiku berjumlah 90°, jadi kurangi 90° dengan 65°.",
     "explanation": "90° − 65° = 25°.",
     "difficulty": 2,
     "check": {
@@ -609,7 +609,7 @@
       "70 derajat"
     ],
     "answer": "70 derajat",
-    "hint": "Dua sudut berpenyiku jumlahnya 90°.",
+    "hint": "Dua sudut berpenyiku berjumlah 90°, jadi kurangi 90° dengan 20°.",
     "explanation": "90° − 20° = 70°.",
     "difficulty": 2,
     "check": {
@@ -631,7 +631,7 @@
       "170 derajat"
     ],
     "answer": "10 derajat",
-    "hint": "Dua sudut berpenyiku jumlahnya 90°.",
+    "hint": "Dua sudut berpenyiku berjumlah 90°, jadi kurangi 90° dengan 80°.",
     "explanation": "90° − 80° = 10°.",
     "difficulty": 2,
     "check": {
@@ -648,7 +648,7 @@
     "audio_text": "Dua sudut saling berpenyiku. Satu sudut besarnya tujuh puluh lima derajat. Sudut yang lain titik-titik derajat.",
     "options": [],
     "answer": "15",
-    "hint": "Dua sudut berpenyiku jumlahnya 90°.",
+    "hint": "Dua sudut berpenyiku berjumlah 90°, jadi kurangi 90° dengan 75°.",
     "explanation": "90° − 75° = 15°.",
     "difficulty": 2,
     "check": {
@@ -670,7 +670,7 @@
       "17.10"
     ],
     "answer": "18.10",
-    "hint": "Tambahkan jam dan menit secara terpisah, lalu ubah jika menit lebih dari 59.",
+    "hint": "Perhatikan angka 15.40 dan 2 pada soal: tambahkan jam dan menit secara terpisah, lalu ubah jika menit lebih dari 59.",
     "explanation": "15.40 + 2 jam 30 menit = 18.10.",
     "difficulty": 3,
     "check": {
@@ -692,7 +692,7 @@
       "19.00"
     ],
     "answer": "20.00",
-    "hint": "Tambahkan jam dan menit secara terpisah, lalu ubah jika menit lebih dari 59.",
+    "hint": "Perhatikan angka 16.15 dan 3 pada soal: tambahkan jam dan menit secara terpisah, lalu ubah jika menit lebih dari 59.",
     "explanation": "16.15 + 3 jam 45 menit = 20.00.",
     "difficulty": 3,
     "check": {
@@ -714,7 +714,7 @@
       "19.70"
     ],
     "answer": "20.10",
-    "hint": "Tambahkan jam dan menit secara terpisah, lalu ubah jika menit lebih dari 59.",
+    "hint": "Perhatikan angka 16.30 dan 3 pada soal: tambahkan jam dan menit secara terpisah, lalu ubah jika menit lebih dari 59.",
     "explanation": "16.30 + 3 jam 40 menit = 20.10.",
     "difficulty": 3,
     "check": {
@@ -736,7 +736,7 @@
       "294 menit"
     ],
     "answer": "234 menit",
-    "hint": "Hitung lama perjalanan, lalu kurangi waktu istirahat.",
+    "hint": "Hitung selisih waktu dari pukul 05.15 sampai pukul 09.39 dengan memecah ke jam penuh dulu.",
     "explanation": "Lama perjalanan 264 menit. 264 − 30 = 234 menit.",
     "difficulty": 3,
     "check": {
@@ -758,7 +758,7 @@
       "644 menit"
     ],
     "answer": "364 menit",
-    "hint": "Hitung lama perjalanan, lalu kurangi waktu istirahat.",
+    "hint": "Hitung selisih waktu dari pukul 05.30 sampai pukul 12.04 dengan memecah ke jam penuh dulu.",
     "explanation": "Lama perjalanan 394 menit. 394 − 30 = 364 menit.",
     "difficulty": 3,
     "check": {
@@ -780,7 +780,7 @@
       "191 menit"
     ],
     "answer": "191 menit",
-    "hint": "Hitung lama perjalanan, lalu kurangi waktu istirahat.",
+    "hint": "Hitung selisih waktu dari pukul 08.45 sampai pukul 12.16 dengan memecah ke jam penuh dulu.",
     "explanation": "Lama perjalanan 211 menit. 211 − 20 = 191 menit.",
     "difficulty": 3,
     "check": {
@@ -797,7 +797,7 @@
     "audio_text": "Sebuah segitiga sama kaki memiliki sudut puncak seratus derajat. Besar masing-masing sudut alasnya titik-titik derajat.",
     "options": [],
     "answer": "40",
-    "hint": "Jumlah sudut 180°. Sudut alas sama besar, jadi sisa sudut dibagi dua.",
+    "hint": "Perhatikan angka 100 pada soal: jumlah sudut 180°. Sudut alas sama besar, jadi sisa sudut dibagi dua.",
     "explanation": "180° − 100° = 80°. 80° ÷ 2 = 40°.",
     "difficulty": 3,
     "check": {
@@ -819,7 +819,7 @@
       "60 derajat"
     ],
     "answer": "60 derajat",
-    "hint": "Jumlah sudut 180°. Sudut alas sama besar, jadi sisa sudut dibagi dua.",
+    "hint": "Perhatikan angka 60 pada soal: jumlah sudut 180°. Sudut alas sama besar, jadi sisa sudut dibagi dua.",
     "explanation": "180° − 60° = 120°. 120° ÷ 2 = 60°.",
     "difficulty": 3,
     "check": {
@@ -841,7 +841,7 @@
       "155 derajat"
     ],
     "answer": "65 derajat",
-    "hint": "Jumlah sudut 180°. Sudut alas sama besar, jadi sisa sudut dibagi dua.",
+    "hint": "Perhatikan angka 50 pada soal: jumlah sudut 180°. Sudut alas sama besar, jadi sisa sudut dibagi dua.",
     "explanation": "180° − 50° = 130°. 130° ÷ 2 = 65°.",
     "difficulty": 3,
     "check": {

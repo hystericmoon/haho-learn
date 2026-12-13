@@ -1,0 +1,101 @@
+{
+  "id": "ipas-A-exp-01",
+  "cp_ref": "046/H/KR/2025:ipas-A-alam",
+  "title": "Percobaan Mini: Bayangan dan Cahaya Matahari",
+  "closing_message": "Masyaallah, hebat sekali pengamatanmu! Matahari terbit dan terbenam dengan teratur atas izin Allah, sehingga kita bisa belajar membaca arah dan ukuran bayangan setiap hari.",
+  "steps": [
+    {
+      "id": "ipas-A-exp-01-s1",
+      "scene": "yard",
+      "characters": ["Zaid", "Aisyah"],
+      "story": "Pagi cerah pukul 08.00 di halaman rumah, Zaid dan Aisyah meletakkan botol minum warna biru berdiri tegak di atas ubin yang terkena sinar matahari dari arah timur. Sebelum mengukur, mereka membuat dugaan awal.",
+      "audio_text": "Pagi pukul delapan di halaman rumah, Zaid dan Aisyah meletakkan botol minum di tempat terkena sinar matahari dari arah timur. Menurutmu, ke arah mana bayangan botol akan jatuh?",
+      "question": "Langkah Prediksi: Di sebelah mana bayangan botol terbentuk saat matahari bersinar dari timur?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Memprediksi bayangan jatuh ke arah barat karena botol menghalangi cahaya matahari dari timur",
+          "outcome": "Tepat sekali! Saat mereka melihat ke ubin, bayangan gelap botol memanjang ke arah barat, berlawanan dengan arah datangnya cahaya.",
+          "value_note": "Bayangan terbentuk ketika benda padat menghalangi cahaya, dan arahnya selalu berlawanan dengan sumber cahaya.",
+          "sila": "Prediksi Sains: Arah Bayangan"
+        },
+        {
+          "id": "b",
+          "label": "Memprediksi bayangan botol muncul memanjang ke arah timur, tepat menuju matahari",
+          "outcome": "Ketika dicek bersama, ternyata bayangan tidak mengarah ke matahari, melainkan menjauhi matahari ke sisi barat.",
+          "value_note": "Tidak apa-apa salah menebak! Dalam percobaan ilmiah, memeriksa langsung membantu kita menemukan fakta sebenarnya.",
+          "sila": "Belajar dari Prediksi Awal"
+        },
+        {
+          "id": "c",
+          "label": "Memprediksi tidak ada bayangan sama sekali karena hari masih pagi",
+          "outcome": "Saat diamati, bayangan justru terlihat panjang dan jelas karena cahaya matahari pagi datang miring dari timur.",
+          "value_note": "Selama ada sumber cahaya terang dan benda penghalang cahaya, bayangan pasti terbentuk.",
+          "sila": "Konsep Sumber Cahaya & Bayangan"
+        }
+      ]
+    },
+    {
+      "id": "ipas-A-exp-01-s2",
+      "scene": "yard",
+      "characters": ["Zaid", "Aisyah", "Ibu"],
+      "story": "Sekarang pukul 12.00 siang ketika matahari berada hampir tepat di atas kepala. Zaid dan Aisyah mengamati kembali botol minum tadi, lalu menaruh gelas kaca bening di sebelah buku tebal di bawah cahaya matahari.",
+      "audio_text": "Sekarang pukul dua belas siang saat matahari berada tinggi di atas kepala. Zaid menaruh buku tebal dan gelas kaca bening di halaman. Bagaimana hasil pengamatan bayangannya?",
+      "question": "Langkah Pengamatan: Apa yang terlihat pada panjang bayangan botol dan bayangan gelas bening?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Bayangan botol menjadi sangat pendek dan bayangan gelas kaca tampak jauh lebih samar daripada buku",
+          "outcome": "Benar! Cahaya menembus gelas bening sehingga bayangannya tipis, sedangkan buku gelap menahan cahaya dan membuat bayangan pekat.",
+          "value_note": "Benda gelap menahan cahaya sehingga bayangannya jelas, sedangkan benda bening meneruskan sebagian besar cahaya.",
+          "sila": "Pengamatan: Benda Bening vs Gelap"
+        },
+        {
+          "id": "b",
+          "label": "Mengukur bayangan botol dengan jengkal tangan dan mencatat bahwa bayangan siang lebih pendek dari pagi",
+          "outcome": "Hasil ukur Zaid menunjukkan panjang bayangan siang tinggal setengah jengkal, jauh lebih pendek daripada saat pagi hari.",
+          "value_note": "Mengukur dengan jengkal dan mencatat perubahan posisi matahari adalah cara ilmuwan cilik mengamati alam.",
+          "sila": "Keterampilan Mengamati & Mengukur"
+        },
+        {
+          "id": "c",
+          "label": "Mengira bayangan buku dan gelas kaca sama-sama hitam pekat dan panjangnya tidak berubah",
+          "outcome": "Saat melihat lebih dekat bersama Ibu, ternyata bayangan gelas bening tembus cahaya dan bayangan siang memendek.",
+          "value_note": "Mengamati dengan cermat membantu kita membedakan sifat benda bening dan benda tidak tembus cahaya.",
+          "sila": "Refleksi Pengamatan Teliti"
+        }
+      ]
+    },
+    {
+      "id": "ipas-A-exp-01-s3",
+      "scene": "yard",
+      "characters": ["Zaid", "Aisyah"],
+      "story": "Sore hari pukul 16.00, matahari bergeser ke arah barat sehingga bayangan botol kembali memanjang ke arah timur. Zaid dan Aisyah merapikan botol dan buku catatan pengamatan mereka.",
+      "audio_text": "Sore pukul empat, matahari berada di arah barat dan bayangan botol memanjang ke arah timur. Apa kesimpulan percobaan bayangan dan cahaya matahari hari ini?",
+      "question": "Langkah Kesimpulan: Apa yang dapat disimpulkan dari percobaan pagi, siang, dan sore hari ini?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Panjang dan arah bayangan berubah mengikuti posisi matahari, dan kita bersyukur atas keteraturan ciptaan Allah",
+          "outcome": "Hebat! Zaid dan Aisyah mengucap Alhamdulillah karena memahami cara alam bekerja dengan teratur setiap hari.",
+          "value_note": "Posisi sumber cahaya menentukan panjang dan arah bayangan, tanda kebesaran Allah yang mengatur peredaran siang dan malam.",
+          "sila": "Tadabbur Alam: Keteraturan Cahaya"
+        },
+        {
+          "id": "b",
+          "label": "Menyimpulkan bahwa bayangan terpendek terjadi saat matahari di atas dan bayangan panjang saat pagi serta sore",
+          "outcome": "Aisyah menggambar tiga ukuran bayangan di bukunya: panjang ke barat, pendek di tengah, dan panjang ke timur.",
+          "value_note": "Merangkum hasil pengamatan ke dalam gambar sederhana membuat ilmu sains mudah diingat.",
+          "sila": "Kesimpulan Ilmiah Sederhana"
+        },
+        {
+          "id": "c",
+          "label": "Menyimpulkan bahwa bayangan berasal dari botol yang bergerak sendiri tanpa pengaruh matahari",
+          "outcome": "Ketika Aisyah membawa botol masuk ke tempat teduh, bayangan tajamnya menghilang. Artinya cahayalah yang membentuk bayangan.",
+          "value_note": "Membandingkan tempat terang dan tempat teduh membuktikan bahwa cahaya matahari diperlukan untuk membentuk bayangan.",
+          "sila": "Refleksi Sebab dan Akibat"
+        }
+      ]
+    }
+  ]
+}

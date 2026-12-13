@@ -1,0 +1,101 @@
+{
+  "id": "pai-A-adab-01",
+  "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+  "title": "Kisah Adab di Rumah dan Sekolah",
+  "closing_message": "Masyaallah, alhamdulillah! Membiasakan adab yang baik kepada orang tua, saat makan, dan kepada guru membuat Allah rida serta hati terasa tenang.",
+  "steps": [
+    {
+      "id": "pai-A-adab-01-s1",
+      "scene": "yard",
+      "characters": ["Zaid", "Aisyah", "Ibu"],
+      "story": "Pagi hari di halaman rumah, Ibu sedang menyapu daun-daun kering sambil membawa keranjang sampah. Zaid dan adiknya, Aisyah, baru saja selesai menyiapkan tas untuk berangkat ke sekolah.",
+      "audio_text": "Pagi hari di halaman rumah, Ibu sedang menyapu daun kering sambil membawa keranjang. Zaid dan Aisyah baru selesai menyiapkan tas sekolah. Sikap adab apa yang paling baik?",
+      "question": "Jika kamu menjadi Zaid, apa yang sebaiknya kamu lakukan?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Mengucap salam dengan lembut, mencium tangan Ibu, lalu membantu membawakan keranjang daun",
+          "outcome": "Ibu tersenyum hangat dan mendoakan Zaid serta Aisyah agar mendapat ilmu yang bermanfaat di sekolah.",
+          "value_note": "Berbakti dan meringankan pekerjaan orang tua adalah akhlak mulia yang sangat dicintai Allah.",
+          "sila": "Adab Berbakti kepada Orang Tua"
+        },
+        {
+          "id": "b",
+          "label": "Menghampiri Ibu untuk pamit dengan sopan dan memohon doa sebelum berangkat",
+          "outcome": "Ibu merasa dihargai, mengusap kepala Zaid dengan penuh kasih sayang, dan mendoakan keselamatan di jalan.",
+          "value_note": "Berpamitan dengan suara lembut dan memohon doa orang tua menunjukkan rasa hormat anak saleh.",
+          "sila": "Adab Pamit dan Doa Orang Tua"
+        },
+        {
+          "id": "c",
+          "label": "Langsung berlari keluar pagar tanpa menyapa Ibu karena takut terlambat",
+          "outcome": "Ibu tampak terkejut melihat Zaid pergi begitu saja tanpa mengucap salam maupun berpamitan.",
+          "value_note": "Walaupun sedang terburu-buru, menyapa dan berpamitan dengan santun tidak memakan waktu lama.",
+          "sila": "Refleksi Adab kepada Orang Tua"
+        }
+      ]
+    },
+    {
+      "id": "pai-A-adab-01-s2",
+      "scene": "yard",
+      "characters": ["Bilal", "Fatimah", "Zaid"],
+      "story": "Saat jam istirahat di halaman sekolah, Bilal, Fatimah, dan Zaid duduk bersama untuk menyantap bekal. Bilal baru saja selesai bermain bola dan langsung ingin mengambil roti dengan tangan kirinya.",
+      "audio_text": "Saat jam istirahat di halaman sekolah, Bilal, Fatimah, dan Zaid duduk menyantap bekal. Bilal baru selesai bermain bola dan langsung ingin mengambil roti dengan tangan kiri. Apa yang kamu pilih?",
+      "question": "Bagaimana adab makan yang sesuai tuntunan Rasulullah saw.?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Mencuci tangan lebih dahulu, duduk tenang, membaca Basmalah, lalu makan dengan tangan kanan",
+          "outcome": "Bekal terasa nikmat, tangan bersih dari debu lapangan, dan teman-teman ikut meniru kebiasaan baik itu.",
+          "value_note": "Rasulullah saw. mengajarkan kita membaca nama Allah dan makan menggunakan tangan kanan dalam keadaan duduk.",
+          "sila": "Sunnah Adab Makan dan Minum"
+        },
+        {
+          "id": "b",
+          "label": "Mengingatkan Bilal dengan lembut agar mencuci tangan dan membaca Basmalah bersama sebelum makan",
+          "outcome": "Bilal berterima kasih karena diingatkan dengan ramah, lalu mereka berdoa bersama sebelum menyantap bekal.",
+          "value_note": "Saling mengingatkan dalam kebaikan dengan kata-kata lembut menumbuhkan persaudaraan.",
+          "sila": "Saling Menasihati dengan Lembut"
+        },
+        {
+          "id": "c",
+          "label": "Langsung memakan bekal dengan tangan kiri sambil berdiri agar cepat kembali bermain",
+          "outcome": "Roti hampir jatuh dan perut terasa kurang nyaman karena makan tergesa-gesa sambil berdiri.",
+          "value_note": "Makan sambil duduk dengan tangan kanan dan tidak terburu-buru membuat makanan lebih berkah dan menyehatkan.",
+          "sila": "Refleksi Adab Makan"
+        }
+      ]
+    },
+    {
+      "id": "pai-A-adab-01-s3",
+      "scene": "classroom",
+      "characters": ["Umar", "Hafshah", "Ibu Guru"],
+      "story": "Bel masuk berbunyi. Di dalam kelas, Ibu Guru mulai menjelaskan pelajaran dengan suara lembut. Namun, ada teman yang mengajak Umar mengobrol pelan di bangku belakang.",
+      "audio_text": "Di dalam kelas, Ibu Guru mulai menjelaskan pelajaran. Ada teman yang mengajak Umar mengobrol di bangku belakang. Apa sikap yang paling beradab?",
+      "question": "Apa yang sebaiknya kamu lakukan di kelas saat guru sedang menerangkan?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Mendengarkan penjelasan Ibu Guru dengan tenang dan mengangkat tangan jika ingin bertanya",
+          "outcome": "Umar dan Hafshah cepat memahami pelajaran, dan suasana kelas terasa tertib serta nyaman.",
+          "value_note": "Memperhatikan guru saat berbicara adalah wujud adab menuntut ilmu dan menghormati pendidik.",
+          "sila": "Adab Menuntut Ilmu"
+        },
+        {
+          "id": "b",
+          "label": "Memberi isyarat ramah kepada teman agar menyimak dulu dan mengobrol saat istirahat nanti",
+          "outcome": "Teman Umar mengangguk paham dan kembali memperhatikan papan tulis tanpa menimbulkan keributan.",
+          "value_note": "Menjaga ketenangan kelas membantu semua teman mendengar ilmu dengan jelas.",
+          "sila": "Menghormati Guru dan Teman"
+        },
+        {
+          "id": "c",
+          "label": "Ikut berbisik-bisik dan tertawa kecil saat Ibu Guru sedang menulis di papan tulis",
+          "outcome": "Umar tertinggal penjelasan penting dan Ibu Guru terpaksa berhenti sejenak untuk menenangkan kelas.",
+          "value_note": "Ilmu akan mudah masuk ke hati apabila kita duduk tenang dan menghormati guru yang mengajar.",
+          "sila": "Refleksi Adab di Kelas"
+        }
+      ]
+    }
+  ]
+}

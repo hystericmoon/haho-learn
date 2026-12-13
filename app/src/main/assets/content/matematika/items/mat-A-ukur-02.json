@@ -13,7 +13,7 @@
       "kunci"
     ],
     "answer": "jalan raya",
-    "hint": "Bayangkan benda itu di depanmu, lalu bandingkan.",
+    "hint": "Bayangkan ukuran nyata tongkat, pohon kelapa, jalan raya, kunci, lalu pilih yang paling sesuai.",
     "explanation": "Jalan raya adalah yang paling panjang.",
     "difficulty": 1,
     "check": {
@@ -35,7 +35,7 @@
       "penggaris"
     ],
     "answer": "jalan raya",
-    "hint": "Bayangkan keduanya berdampingan.",
+    "hint": "Bandingkan pilihan tiang bendera, tongkat, jalan raya, penggaris: bayangkan keduanya berdampingan.",
     "explanation": "Jalan raya lebih panjang daripada tiang bendera.",
     "difficulty": 1,
     "check": {
@@ -57,7 +57,7 @@
       "buku tulis"
     ],
     "answer": "sepeda motor",
-    "hint": "Bayangkan keduanya berdampingan.",
+    "hint": "Bandingkan pilihan batu besar, karung beras, sepeda motor, buku tulis: bayangkan keduanya berdampingan.",
     "explanation": "Sepeda motor lebih berat daripada batu besar.",
     "difficulty": 1,
     "check": {
@@ -74,7 +74,7 @@
     "audio_text": "Panjang buku diukur dengan klip kertas. Ada dua belas klip kertas yang berderet pas dari ujung ke ujung. Panjang buku berapa klip kertas?",
     "options": [],
     "answer": "12",
-    "hint": "Hitung semua yang berderet.",
+    "hint": "Perhatikan angka 12 pada soal: hitung semua yang berderet.",
     "explanation": "Ada 12 klip kertas.",
     "difficulty": 1,
     "check": {
@@ -91,7 +91,7 @@
     "audio_text": "Panjang meja sembilan jengkal. Panjang kursi lima jengkal. Jika diletakkan berderet, panjang semuanya berapa jengkal?",
     "options": [],
     "answer": "14",
-    "hint": "Gabungkan dengan penjumlahan.",
+    "hint": "Gabungkan panjang benda pertama (9) dan benda kedua (5) dengan penjumlahan.",
     "explanation": "9 + 5 = 14 jengkal.",
     "difficulty": 1,
     "check": {
@@ -113,7 +113,7 @@
       "batu besar"
     ],
     "answer": "buku tulis",
-    "hint": "Bayangkan benda itu di depanmu, lalu bandingkan.",
+    "hint": "Bayangkan ukuran nyata buku tulis, semangka, sepeda motor, batu besar, lalu pilih yang paling sesuai.",
     "explanation": "Buku tulis adalah yang paling ringan.",
     "difficulty": 1,
     "check": {
@@ -135,7 +135,7 @@
       "11"
     ],
     "answer": "2",
-    "hint": "Cari selisih: kurangkan.",
+    "hint": "Perhatikan angka 11 dan 9 pada soal: cari selisih, kurangkan.",
     "explanation": "11 - 9 = 2 klip.",
     "difficulty": 1,
     "check": {
@@ -157,7 +157,7 @@
       "3"
     ],
     "answer": "6",
-    "hint": "Dua buah berarti berat satu buah dihitung dua kali.",
+    "hint": "Perhatikan angka 3 pada soal: dua buah berarti berat satu buah dihitung dua kali.",
     "explanation": "3 + 3 = 6 kelereng.",
     "difficulty": 1,
     "check": {
@@ -179,7 +179,7 @@
       "kancing"
     ],
     "answer": "tiang bendera",
-    "hint": "Bayangkan benda itu di depanmu, lalu bandingkan.",
+    "hint": "Bayangkan ukuran nyata penggaris, tongkat, tiang bendera, kancing, lalu pilih yang paling sesuai.",
     "explanation": "Tiang bendera adalah yang paling panjang.",
     "difficulty": 1,
     "check": {
@@ -201,7 +201,7 @@
       "tiang bendera"
     ],
     "answer": "tiang bendera",
-    "hint": "Bayangkan keduanya berdampingan.",
+    "hint": "Bandingkan pilihan penggaris, kunci, pohon kelapa, tiang bendera: bayangkan keduanya berdampingan.",
     "explanation": "Tiang bendera lebih panjang daripada kunci.",
     "difficulty": 1,
     "check": {
@@ -223,7 +223,7 @@
       "pensil"
     ],
     "answer": "semangka",
-    "hint": "Bayangkan keduanya berdampingan.",
+    "hint": "Bandingkan pilihan semangka, buku tulis, batu besar, pensil: bayangkan keduanya berdampingan.",
     "explanation": "Semangka lebih berat daripada pensil.",
     "difficulty": 1,
     "check": {
@@ -240,7 +240,7 @@
     "audio_text": "Panjang buku diukur dengan kancing. Ada dua belas kancing yang berderet pas dari ujung ke ujung. Panjang buku berapa kancing?",
     "options": [],
     "answer": "12",
-    "hint": "Hitung semua yang berderet.",
+    "hint": "Perhatikan angka 12 pada soal: hitung semua yang berderet.",
     "explanation": "Ada 12 kancing.",
     "difficulty": 1,
     "check": {
@@ -257,7 +257,7 @@
     "audio_text": "Panjang meja tiga jengkal. Panjang kursi tiga jengkal. Jika diletakkan berderet, panjang semuanya berapa jengkal?",
     "options": [],
     "answer": "6",
-    "hint": "Gabungkan dengan penjumlahan.",
+    "hint": "Gabungkan panjang benda pertama (3) dan benda kedua (3) dengan penjumlahan.",
     "explanation": "3 + 3 = 6 jengkal.",
     "difficulty": 1,
     "check": {
@@ -279,7 +279,7 @@
       "bulu ayam"
     ],
     "answer": "kapas",
-    "hint": "Bayangkan benda itu di depanmu, lalu bandingkan.",
+    "hint": "Bayangkan ukuran nyata kapas, sepeda motor, buku tulis, bulu ayam, lalu pilih yang paling sesuai.",
     "explanation": "Kapas adalah yang paling ringan.",
     "difficulty": 1,
     "check": {
@@ -301,7 +301,7 @@
       "11"
     ],
     "answer": "3",
-    "hint": "Cari selisih: kurangkan.",
+    "hint": "Perhatikan angka 7 dan 4 pada soal: cari selisih, kurangkan.",
     "explanation": "7 - 4 = 3 klip.",
     "difficulty": 1,
     "check": {
@@ -323,7 +323,7 @@
       "kancing"
     ],
     "answer": "jalan raya",
-    "hint": "Bayangkan benda itu di depanmu, lalu bandingkan.",
+    "hint": "Bayangkan ukuran nyata tongkat, penggaris, jalan raya, kancing, lalu pilih yang paling sesuai.",
     "explanation": "Jalan raya adalah yang paling panjang.",
     "difficulty": 1,
     "check": {
@@ -340,7 +340,7 @@
     "audio_text": "Tali sepatu merah panjangnya tiga belas klip kertas. Tali sepatu biru enam klip kertas. Tali sepatu merah lebih panjang berapa klip?",
     "options": [],
     "answer": "7",
-    "hint": "Cari selisih: kurangkan.",
+    "hint": "Perhatikan angka 13 dan 6 pada soal: cari selisih, kurangkan.",
     "explanation": "13 - 6 = 7 klip.",
     "difficulty": 2,
     "check": {
@@ -401,7 +401,7 @@
     "audio_text": "Timbangan kiri berisi delapan kelereng. Timbangan kanan berisi enam kelereng. Agar seimbang, kanan perlu ditambah berapa kelereng?",
     "options": [],
     "answer": "2",
-    "hint": "Cari selisih kedua sisi.",
+    "hint": "Cari selisih antara 8 di satu sisi dan 6 di sisi lainnya agar timbangan seimbang.",
     "explanation": "8 - 6 = 2 kelereng.",
     "difficulty": 2,
     "check": {
@@ -418,7 +418,7 @@
     "audio_text": "Panjang meja tujuh jengkal. Panjang kursi empat jengkal. Jika diletakkan berderet, panjang semuanya berapa jengkal?",
     "options": [],
     "answer": "11",
-    "hint": "Gabungkan dengan penjumlahan.",
+    "hint": "Gabungkan panjang benda pertama (7) dan benda kedua (4) dengan penjumlahan.",
     "explanation": "7 + 4 = 11 jengkal.",
     "difficulty": 2,
     "check": {
@@ -440,7 +440,7 @@
       "9"
     ],
     "answer": "8",
-    "hint": "Dua buah berarti berat satu buah dihitung dua kali.",
+    "hint": "Perhatikan angka 4 pada soal: dua buah berarti berat satu buah dihitung dua kali.",
     "explanation": "4 + 4 = 8 kelereng.",
     "difficulty": 2,
     "check": {
@@ -462,7 +462,7 @@
       "12"
     ],
     "answer": "14",
-    "hint": "Cari bilangan jengkal yang paling besar.",
+    "hint": "Bayangkan ukuran nyata 14, 15, 6, 12, lalu pilih yang paling sesuai.",
     "explanation": "Jengkal terbanyak adalah 14, jadi tali itu paling panjang.",
     "difficulty": 2,
     "check": {
@@ -484,7 +484,7 @@
       "jalan raya"
     ],
     "answer": "pensil",
-    "hint": "Bayangkan benda itu di depanmu, lalu bandingkan.",
+    "hint": "Bayangkan ukuran nyata tongkat, pohon kelapa, pensil, jalan raya, lalu pilih yang paling sesuai.",
     "explanation": "Pensil adalah yang paling pendek.",
     "difficulty": 2,
     "check": {
@@ -501,7 +501,7 @@
     "audio_text": "Timbangan kiri berisi dua belas kelereng. Timbangan kanan berisi enam kelereng. Agar seimbang, kanan perlu ditambah berapa kelereng?",
     "options": [],
     "answer": "6",
-    "hint": "Cari selisih kedua sisi.",
+    "hint": "Cari selisih antara 12 di satu sisi dan 6 di sisi lainnya agar timbangan seimbang.",
     "explanation": "12 - 6 = 6 kelereng.",
     "difficulty": 2,
     "check": {
@@ -518,7 +518,7 @@
     "audio_text": "Panjang meja tiga jengkal. Panjang kursi dua jengkal. Jika diletakkan berderet, panjang semuanya berapa jengkal?",
     "options": [],
     "answer": "5",
-    "hint": "Gabungkan dengan penjumlahan.",
+    "hint": "Gabungkan panjang benda pertama (3) dan benda kedua (2) dengan penjumlahan.",
     "explanation": "3 + 2 = 5 jengkal.",
     "difficulty": 2,
     "check": {
@@ -540,7 +540,7 @@
       "6"
     ],
     "answer": "8",
-    "hint": "Dua buah berarti berat satu buah dihitung dua kali.",
+    "hint": "Perhatikan angka 4 pada soal: dua buah berarti berat satu buah dihitung dua kali.",
     "explanation": "4 + 4 = 8 kelereng.",
     "difficulty": 2,
     "check": {
@@ -562,7 +562,7 @@
       "14"
     ],
     "answer": "13",
-    "hint": "Cari bilangan jengkal yang paling besar.",
+    "hint": "Bayangkan ukuran nyata 3, 11, 13, 14, lalu pilih yang paling sesuai.",
     "explanation": "Jengkal terbanyak adalah 13, jadi tali itu paling panjang.",
     "difficulty": 2,
     "check": {
@@ -584,7 +584,7 @@
       "jalan raya"
     ],
     "answer": "kancing",
-    "hint": "Bayangkan benda itu di depanmu, lalu bandingkan.",
+    "hint": "Bayangkan ukuran nyata pensil, tiang bendera, kancing, jalan raya, lalu pilih yang paling sesuai.",
     "explanation": "Kancing adalah yang paling pendek.",
     "difficulty": 2,
     "check": {
@@ -601,7 +601,7 @@
     "audio_text": "Tali rafia merah panjangnya tujuh klip kertas. Tali rafia biru empat klip kertas. Tali rafia merah lebih panjang berapa klip?",
     "options": [],
     "answer": "3",
-    "hint": "Cari selisih: kurangkan.",
+    "hint": "Perhatikan angka 7 dan 4 pada soal: cari selisih, kurangkan.",
     "explanation": "7 - 4 = 3 klip.",
     "difficulty": 2,
     "check": {
@@ -618,7 +618,7 @@
     "audio_text": "Timbangan kiri berisi lima belas kelereng. Timbangan kanan berisi sebelas kelereng. Agar seimbang, kanan perlu ditambah berapa kelereng?",
     "options": [],
     "answer": "4",
-    "hint": "Cari selisih kedua sisi.",
+    "hint": "Cari selisih antara 15 di satu sisi dan 11 di sisi lainnya agar timbangan seimbang.",
     "explanation": "15 - 11 = 4 kelereng.",
     "difficulty": 2,
     "check": {
@@ -635,7 +635,7 @@
     "audio_text": "Panjang meja delapan jengkal. Panjang kursi sembilan jengkal. Jika diletakkan berderet, panjang semuanya berapa jengkal?",
     "options": [],
     "answer": "17",
-    "hint": "Gabungkan dengan penjumlahan.",
+    "hint": "Gabungkan panjang benda pertama (8) dan benda kedua (9) dengan penjumlahan.",
     "explanation": "8 + 9 = 17 jengkal.",
     "difficulty": 2,
     "check": {
@@ -652,7 +652,7 @@
     "audio_text": "Mangga sama berat dengan empat kelereng, jeruk tiga kelereng, dan apel empat kelereng. Ketiganya sama berat dengan berapa kelereng?",
     "options": [],
     "answer": "11",
-    "hint": "Jumlahkan ketiga berat.",
+    "hint": "Perhatikan angka 4 dan 3 pada soal: jumlahkan ketiga berat.",
     "explanation": "4 + 3 + 4 = 11.",
     "difficulty": 3,
     "check": {
@@ -674,7 +674,7 @@
       "9"
     ],
     "answer": "15",
-    "hint": "Cari bilangan jengkal yang paling besar.",
+    "hint": "Bayangkan ukuran nyata 12, 15, 16, 9, lalu pilih yang paling sesuai.",
     "explanation": "Jengkal terbanyak adalah 15, jadi tali itu paling panjang.",
     "difficulty": 3,
     "check": {
@@ -691,7 +691,7 @@
     "audio_text": "Timbangan kiri berisi delapan belas kelereng. Timbangan kanan berisi empat kelereng. Agar seimbang, kanan perlu ditambah berapa kelereng?",
     "options": [],
     "answer": "14",
-    "hint": "Cari selisih kedua sisi.",
+    "hint": "Cari selisih antara 18 di satu sisi dan 4 di sisi lainnya agar timbangan seimbang.",
     "explanation": "18 - 4 = 14 kelereng.",
     "difficulty": 3,
     "check": {
@@ -713,7 +713,7 @@
       "4"
     ],
     "answer": "16",
-    "hint": "Jumlahkan ketiga berat.",
+    "hint": "Perhatikan angka 5 dan 5 pada soal: jumlahkan ketiga berat.",
     "explanation": "5 + 5 + 6 = 16.",
     "difficulty": 3,
     "check": {
@@ -730,7 +730,7 @@
     "audio_text": "Mangga sama berat dengan tujuh kelereng, jeruk delapan kelereng, dan apel empat kelereng. Ketiganya sama berat dengan berapa kelereng?",
     "options": [],
     "answer": "19",
-    "hint": "Jumlahkan ketiga berat.",
+    "hint": "Perhatikan angka 7 dan 8 pada soal: jumlahkan ketiga berat.",
     "explanation": "7 + 8 + 4 = 19.",
     "difficulty": 3,
     "check": {
@@ -752,7 +752,7 @@
       "16"
     ],
     "answer": "15",
-    "hint": "Cari bilangan jengkal yang paling besar.",
+    "hint": "Bayangkan ukuran nyata 8, 7, 15, 16, lalu pilih yang paling sesuai.",
     "explanation": "Jengkal terbanyak adalah 15, jadi tali itu paling panjang.",
     "difficulty": 3,
     "check": {
@@ -769,7 +769,7 @@
     "audio_text": "Timbangan kiri berisi sebelas kelereng. Timbangan kanan berisi delapan kelereng. Agar seimbang, kanan perlu ditambah berapa kelereng?",
     "options": [],
     "answer": "3",
-    "hint": "Cari selisih kedua sisi.",
+    "hint": "Cari selisih antara 11 di satu sisi dan 8 di sisi lainnya agar timbangan seimbang.",
     "explanation": "11 - 8 = 3 kelereng.",
     "difficulty": 3,
     "check": {
@@ -791,7 +791,7 @@
       "11"
     ],
     "answer": "14",
-    "hint": "Jumlahkan ketiga berat.",
+    "hint": "Perhatikan angka 5 dan 6 pada soal: jumlahkan ketiga berat.",
     "explanation": "5 + 6 + 3 = 14.",
     "difficulty": 3,
     "check": {

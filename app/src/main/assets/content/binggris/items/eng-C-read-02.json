@@ -1,0 +1,156 @@
+{
+  "id": "eng-C-read-02",
+  "skill_id": "eng-C-read-02-s1",
+  "cp_ref": "046/H/KR/2025:eng-C-membaca",
+  "title": "A Clean-Up Day at the Beach",
+  "scene": "beach",
+  "audio_text": "Last Saturday, the sixth-grade students of SD Harapan joined a coastal clean-up project at a peaceful beach near their town. They arrived by school bus at seven o'clock because the morning sun was not too hot yet. Each student wore a wide hat and strong gloves so they could work safely along the sandy shore. At first, the beach looked clean from far away, but closer to the rocks there were plastic bottles, food wrappers, and tangled ropes. Pak Rudi, their Science teacher, gathered the class near a wooden signpost and explained the plan clearly. \"Walk straight past the tall palm trees, then turn left toward the fisherman's pier,\" Pak Rudi instructed. \"Team A will collect plastic waste, and Team B will gather dry branches. Remember to sort everything carefully.\" Nadia and her partner, Yusuf, worked quickly along the sand. \"Look, Yusuf, this blue bottle is bigger than the ones we found earlier!\" Nadia said as she placed it into a large woven sack. Yusuf nodded and picked up two old cups near a small crab hole. \"If we keep the shore tidy, sea creatures will stay safe,\" Yusuf replied. By ten o'clock, the students had filled twelve big sacks. Everyone drank cool coconut water under the shade of the palm trees. Nadia thought the beach looked much cleaner and brighter than before. Even the local fishermen came over and thanked the children for caring about the environment. Before boarding the bus, Pak Rudi asked the class about their next goal. \"Next month, we will build wooden signs to remind visitors to use the trash bins,\" Nadia answered with excitement. Riding home, she wrote down three ideas in her notebook so her class could protect the beach even better in the future.",
+  "paragraphs": [
+    "Last Saturday, the sixth-grade students of SD Harapan joined a coastal clean-up project at a peaceful beach near their town. They arrived by school bus at seven o'clock because the morning sun was not too hot yet. Each student wore a wide hat and strong gloves so they could work safely along the sandy shore.",
+    "At first, the beach looked clean from far away, but closer to the rocks there were plastic bottles, food wrappers, and tangled ropes. Pak Rudi, their Science teacher, gathered the class near a wooden signpost and explained the plan clearly.",
+    "\"Walk straight past the tall palm trees, then turn left toward the fisherman's pier,\" Pak Rudi instructed. \"Team A will collect plastic waste, and Team B will gather dry branches. Remember to sort everything carefully.\"",
+    "Nadia and her partner, Yusuf, worked quickly along the sand. \"Look, Yusuf, this blue bottle is bigger than the ones we found earlier!\" Nadia said as she placed it into a large woven sack. Yusuf nodded and picked up two old cups near a small crab hole. \"If we keep the shore tidy, sea creatures will stay safe,\" Yusuf replied.",
+    "By ten o'clock, the students had filled twelve big sacks. Everyone drank cool coconut water under the shade of the palm trees. Nadia thought the beach looked much cleaner and brighter than before. Even the local fishermen came over and thanked the children for caring about the environment.",
+    "Before boarding the bus, Pak Rudi asked the class about their next goal. \"Next month, we will build wooden signs to remind visitors to use the trash bins,\" Nadia answered with excitement. Riding home, she wrote down three ideas in her notebook so her class could protect the beach even better in the future."
+  ],
+  "vocabulary": [
+    {
+      "word": "coastal",
+      "meaning": "pesisir atau daerah tepi pantai"
+    },
+    {
+      "word": "gloves",
+      "meaning": "sarung tangan"
+    },
+    {
+      "word": "tangled",
+      "meaning": "kusut atau terbelit"
+    },
+    {
+      "word": "pier",
+      "meaning": "dermaga kecil tempat perahu bersandar"
+    },
+    {
+      "word": "woven sack",
+      "meaning": "karung anyaman"
+    },
+    {
+      "word": "shade",
+      "meaning": "tempat teduh yang terlindung dari terik matahari"
+    },
+    {
+      "word": "environment",
+      "meaning": "lingkungan alam sekitar"
+    }
+  ],
+  "questions": [
+    {
+      "id": "eng-C-read-02-q1",
+      "skill_id": "eng-C-read-02-s1",
+      "cp_ref": "046/H/KR/2025:eng-C-membaca",
+      "type": "mcq",
+      "prompt": "Why did the students arrive at the beach at seven o'clock?",
+      "audio_text": "Why did the students arrive at the beach at seven o'clock?",
+      "options": [
+        "Because the morning sun was not too hot yet",
+        "Because the school bus broke down earlier",
+        "Because the fishermen invited them for dinner",
+        "Because it was raining heavily in town"
+      ],
+      "answer": "Because the morning sun was not too hot yet",
+      "hint": "Check the second sentence of the first paragraph.",
+      "explanation": "Mereka tiba pukul tujuh pagi karena sinar matahari pagi belum terlalu panas (because the morning sun was not too hot yet).",
+      "difficulty": 1
+    },
+    {
+      "id": "eng-C-read-02-q2",
+      "skill_id": "eng-C-read-02-s1",
+      "cp_ref": "046/H/KR/2025:eng-C-membaca",
+      "type": "mcq",
+      "prompt": "What did each student wear to work safely along the sandy shore?",
+      "audio_text": "What did each student wear to work safely along the sandy shore?",
+      "options": [
+        "A wide hat and strong gloves",
+        "A raincoat and rubber boots",
+        "A warm jacket and thick scarf",
+        "A school tie and white shoes"
+      ],
+      "answer": "A wide hat and strong gloves",
+      "hint": "Read the last sentence of the first paragraph.",
+      "explanation": "Setiap siswa memakai topi lebar dan sarung tangan yang kuat (a wide hat and strong gloves) agar aman saat membersihkan pantai.",
+      "difficulty": 1
+    },
+    {
+      "id": "eng-C-read-02-q3",
+      "skill_id": "eng-C-read-02-s1",
+      "cp_ref": "046/H/KR/2025:eng-C-membaca",
+      "type": "mcq",
+      "prompt": "How could the students reach the fisherman's pier from the signpost?",
+      "audio_text": "How could the students reach the fisherman's pier from the signpost?",
+      "options": [
+        "Walk straight past the palm trees, then turn left",
+        "Turn right behind the school bus, then go back",
+        "Cross the river near the market, then turn right",
+        "Walk straight into the town library, then stop"
+      ],
+      "answer": "Walk straight past the palm trees, then turn left",
+      "hint": "Read Pak Rudi's directions in the third paragraph.",
+      "explanation": "Pak Rudi memberi petunjuk arah: berjalan lurus melewati pohon palem tinggi, lalu belok kiri menuju dermaga nelayan (walk straight past the tall palm trees, then turn left).",
+      "difficulty": 2
+    },
+    {
+      "id": "eng-C-read-02-q4",
+      "skill_id": "eng-C-read-02-s1",
+      "cp_ref": "046/H/KR/2025:eng-C-membaca",
+      "type": "mcq",
+      "prompt": "What was Team B's task during the clean-up?",
+      "audio_text": "What was Team B's task during the clean-up?",
+      "options": [
+        "To gather dry branches",
+        "To paint the wooden pier",
+        "To sell coconut water",
+        "To count crab holes"
+      ],
+      "answer": "To gather dry branches",
+      "hint": "Look at Pak Rudi's instruction in paragraph 3.",
+      "explanation": "Tim A mengumpulkan sampah plastik, sedangkan Tim B bertugas mengumpulkan ranting kering (Team B will gather dry branches).",
+      "difficulty": 2
+    },
+    {
+      "id": "eng-C-read-02-q5",
+      "skill_id": "eng-C-read-02-s1",
+      "cp_ref": "046/H/KR/2025:eng-C-membaca",
+      "type": "mcq",
+      "prompt": "In paragraph 5, why did the local fishermen thank the children?",
+      "audio_text": "In paragraph 5, why did the local fishermen thank the children?",
+      "options": [
+        "For caring about the environment",
+        "For fixing their fishing nets",
+        "For bringing twelve sacks of rice",
+        "For driving the school bus"
+      ],
+      "answer": "For caring about the environment",
+      "hint": "Read the last sentence of paragraph 5.",
+      "explanation": "Para nelayan berterima kasih kepada anak-anak karena telah peduli terhadap lingkungan (for caring about the environment).",
+      "difficulty": 2
+    },
+    {
+      "id": "eng-C-read-02-q6",
+      "skill_id": "eng-C-read-02-s1",
+      "cp_ref": "046/H/KR/2025:eng-C-membaca",
+      "type": "mcq",
+      "prompt": "What will the class do next month to help keep the beach clean?",
+      "audio_text": "What will the class do next month to help keep the beach clean?",
+      "options": [
+        "Build wooden signs to remind visitors to use trash bins",
+        "Travel to another island by a large wooden boat",
+        "Plant twelve mango trees near the school yard",
+        "Open a drink stall beside the fisherman's pier"
+      ],
+      "answer": "Build wooden signs to remind visitors to use trash bins",
+      "hint": "Check Nadia's answer in the last paragraph.",
+      "explanation": "Nadia menjawab bahwa bulan depan mereka akan membuat papan penanda kayu untuk mengingatkan pengunjung agar membuang sampah di tempat sampah.",
+      "difficulty": 3
+    }
+  ]
+}

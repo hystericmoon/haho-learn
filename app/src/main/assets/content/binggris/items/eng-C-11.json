@@ -6,7 +6,12 @@
     "type": "mcq",
     "prompt": "Tempat umum untuk mengirim surat dan paket adalah ...",
     "audio_text": "We send letters and packages at the post office.",
-    "options": ["post office", "library", "bakery", "hospital"],
+    "options": [
+      "post office",
+      "library",
+      "bakery",
+      "hospital"
+    ],
     "answer": "post office",
     "hint": "Dalam bahasa Indonesia disebut kantor pos.",
     "explanation": "Post office adalah kantor pos, tempat mengirim surat dan paket.",
@@ -19,7 +24,12 @@
     "type": "mcq",
     "prompt": "\"Go straight along Jalan Sudirman.\" Arti petunjuk arah 'go straight' adalah ...",
     "audio_text": "Go straight along Jalan Sudirman.",
-    "options": ["Jalan lurus", "Belok kiri", "Belok kanan", "Putar balik"],
+    "options": [
+      "Jalan lurus",
+      "Belok kiri",
+      "Belok kanan",
+      "Putar balik"
+    ],
     "answer": "Jalan lurus",
     "hint": "Straight artinya lurus ke depan.",
     "explanation": "Go straight berarti berjalan atau melaju lurus.",
@@ -32,7 +42,12 @@
     "type": "mcq",
     "prompt": "\"Turn left at the traffic light.\" Arti petunjuk arah 'turn left' adalah ...",
     "audio_text": "Turn left at the traffic light.",
-    "options": ["Belok kiri", "Belok kanan", "Jalan terus", "Berhenti di sini"],
+    "options": [
+      "Belok kiri",
+      "Belok kanan",
+      "Jalan terus",
+      "Berhenti di sini"
+    ],
     "answer": "Belok kiri",
     "hint": "Right = kanan, sedangkan left = ...",
     "explanation": "Turn left artinya belok ke kiri.",
@@ -45,7 +60,12 @@
     "type": "mcq",
     "prompt": "Siti ingin membeli obat sesuai resep dokter. Tempat yang harus ia tuju adalah ...",
     "audio_text": "Siti goes to the pharmacy to buy medicine.",
-    "options": ["pharmacy", "mosque", "stadium", "museum"],
+    "options": [
+      "pharmacy",
+      "mosque",
+      "stadium",
+      "museum"
+    ],
     "answer": "pharmacy",
     "hint": "Dalam bahasa Indonesia disebut apotek.",
     "explanation": "Pharmacy (atau drugstore) berarti apotek, tempat membeli obat-obatan.",
@@ -58,11 +78,22 @@
     "type": "mcq",
     "prompt": "\"The bank is ... the school and the bookstore.\" Kata depan untuk posisi 'di antara' dua tempat adalah ...",
     "audio_text": "The bank is between the school and the bookstore.",
-    "options": ["between", "behind", "under", "inside"],
+    "options": [
+      "between",
+      "behind",
+      "under",
+      "inside"
+    ],
     "answer": "between",
     "hint": "Posisi di tengah-tengah dua tempat (school dan bookstore).",
     "explanation": "Between artinya di antara dua benda atau tempat.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "mint",
+      "badge_text": "Classroom",
+      "subtitle": "Benda di Kelas"
+    }
   },
   {
     "id": "eng-C-11-q6",
@@ -71,7 +102,12 @@
     "type": "mcq",
     "prompt": "\"Excuse me, ... is the train station?\" Kata tanya untuk menanyakan letak suatu tempat adalah ...",
     "audio_text": "Excuse me, where is the train station?",
-    "options": ["where", "who", "when", "why"],
+    "options": [
+      "where",
+      "who",
+      "when",
+      "why"
+    ],
     "answer": "where",
     "hint": "Kata tanya yang berarti 'di mana'.",
     "explanation": "Where digunakan untuk menanyakan lokasi atau letak suatu tempat.",
@@ -102,7 +138,11 @@
     "type": "order",
     "prompt": "Susun menjadi kalimat petunjuk arah yang benar!",
     "audio_text": "Arrange the direction: Turn right at the corner.",
-    "options": ["at", "Turn right", "the corner."],
+    "options": [
+      "at",
+      "Turn right",
+      "the corner."
+    ],
     "answer": "Turn right,at,the corner.",
     "hint": "Mulai dari perintah arah (Turn right), lalu kata depan 'at', lalu 'the corner.'.",
     "explanation": "Kalimat yang benar adalah \"Turn right at the corner.\" (Belok kanan di tikungan/pojok jalan.).",
@@ -169,7 +209,12 @@
     "type": "mcq",
     "prompt": "Jika sebuah jalan memiliki persimpangan empat atau perempatan dengan lampu lalu lintas, dalam bahasa Inggris disebut ...",
     "audio_text": "Turn left at the crossroads.",
-    "options": ["crossroads", "roundabout", "bridge", "tunnel"],
+    "options": [
+      "crossroads",
+      "roundabout",
+      "bridge",
+      "tunnel"
+    ],
     "answer": "crossroads",
     "hint": "Cross = menyilang, roads = jalan.",
     "explanation": "Crossroads adalah perempatan jalan, sedangkan roundabout adalah bundaran.",
@@ -182,11 +227,22 @@
     "type": "mcq",
     "prompt": "\"The bookstore is next to the café.\" Kalimat lain yang artinya paling mirip dengan 'next to' adalah ...",
     "audio_text": "The bookstore is next to the cafe.",
-    "options": ["beside", "behind", "far from", "inside"],
+    "options": [
+      "beside",
+      "behind",
+      "far from",
+      "inside"
+    ],
     "answer": "beside",
     "hint": "Next to berarti bersebelahan atau di samping.",
     "explanation": "Next to dan beside sama-sama berarti di samping atau bersebelahan.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "mint",
+      "badge_text": "Classroom",
+      "subtitle": "Benda di Kelas"
+    }
   },
   {
     "id": "eng-C-11-q14",
@@ -231,7 +287,12 @@
     "type": "order",
     "prompt": "Susun menjadi kalimat yang menjelaskan letak kantor pos!",
     "audio_text": "Arrange the sentence: The post office is beside the bank.",
-    "options": ["beside", "The post office", "the bank.", "is"],
+    "options": [
+      "beside",
+      "The post office",
+      "the bank.",
+      "is"
+    ],
     "answer": "The post office,is,beside,the bank.",
     "hint": "Subjek (The post office) + is + kata depan posisi + tempat pembanding.",
     "explanation": "Kalimat yang benar adalah \"The post office is beside the bank.\" (Kantor pos berada di samping bank.).",
@@ -298,7 +359,11 @@
     "type": "order",
     "prompt": "Susun menjadi kalimat petunjuk arah lengkap untuk menolong pengunjung!",
     "audio_text": "Arrange the direction: Walk straight then turn left.",
-    "options": ["turn left.", "Walk straight", "then"],
+    "options": [
+      "turn left.",
+      "Walk straight",
+      "then"
+    ],
     "answer": "Walk straight,then,turn left.",
     "hint": "Mulai dari langkah pertama (Walk straight), kata hubung urutan (then), lalu langkah kedua.",
     "explanation": "Kalimat yang benar adalah \"Walk straight then turn left.\" (Berjalan lurus lalu belok kiri.).",

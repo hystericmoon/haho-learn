@@ -249,7 +249,13 @@
     "answer": "Membantunya mengenal padanan kata bahasa Indonesia dengan ramah tanpa menertawakan",
     "hint": "Membantu dengan empati dan menghormati latar belakang teman memperkuat persatuan.",
     "explanation": "Membantu teman belajar bahasa Indonesia dengan ramah mewujudkan semangat bahasa persatuan sekaligus sikap saling menghargai.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-B-pancasila-02-q15",

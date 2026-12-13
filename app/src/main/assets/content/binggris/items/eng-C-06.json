@@ -6,11 +6,22 @@
     "type": "mcq",
     "prompt": "\"On Mondays, Indonesian primary students wear a white shirt and a red ...\" Bagian bawah seragam sekolah dasar adalah ...",
     "audio_text": "On Mondays, Indonesian primary students wear a white shirt and a red skirt or shorts.",
-    "options": ["shorts", "hat", "jacket", "tie"],
+    "options": [
+      "shorts",
+      "hat",
+      "jacket",
+      "tie"
+    ],
     "answer": "shorts",
     "hint": "Seragam SD terdiri atas kemeja putih dan celana pendek atau rok merah.",
     "explanation": "Shorts berarti celana pendek. Anak SD memakai seragam putih merah saat upacara hari Senin.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "red",
+      "badge_text": "Colors",
+      "subtitle": "Warna dalam Bahasa Inggris"
+    }
   },
   {
     "id": "eng-C-06-q2",
@@ -19,7 +30,12 @@
     "type": "mcq",
     "prompt": "\"It is raining outside. Beni puts on his ...\" Pakaian yang dipakai saat cuaca dingin atau hujan adalah ...",
     "audio_text": "It is raining outside. Beni puts on his raincoat.",
-    "options": ["raincoat", "sunglasses", "sandals", "swimsuit"],
+    "options": [
+      "raincoat",
+      "sunglasses",
+      "sandals",
+      "swimsuit"
+    ],
     "answer": "raincoat",
     "hint": "Rain = hujan, coat = mantel atau jaket pelindung.",
     "explanation": "Raincoat berarti jas hujan, cocok dipakai saat hujan turun.",
@@ -32,7 +48,12 @@
     "type": "mcq",
     "prompt": "Siti memakai sepasang sepatu hitam ke sekolah. Bahasa Inggris dari 'sepatu' adalah ...",
     "audio_text": "Siti wears a pair of black shoes to school.",
-    "options": ["shoes", "socks", "gloves", "belts"],
+    "options": [
+      "shoes",
+      "socks",
+      "gloves",
+      "belts"
+    ],
     "answer": "shoes",
     "hint": "Socks adalah kaus kaki, sedangkan alas kaki untuk berjalan adalah ...",
     "explanation": "Shoes berarti sepatu. Sepasang sepatu disebut a pair of shoes.",
@@ -45,7 +66,12 @@
     "type": "mcq",
     "prompt": "\"Udin has short, black, and curly hair.\" Arti kata 'curly' untuk menggambarkan rambut Udin adalah ...",
     "audio_text": "Udin has short, black, and curly hair.",
-    "options": ["Keriting", "Lurus", "Pirang", "Panjang"],
+    "options": [
+      "Keriting",
+      "Lurus",
+      "Pirang",
+      "Panjang"
+    ],
     "answer": "Keriting",
     "hint": "Lawan kata dari straight (lurus) adalah curly.",
     "explanation": "Curly hair artinya rambut keriting, sedangkan straight hair artinya rambut lurus.",
@@ -58,7 +84,12 @@
     "type": "mcq",
     "prompt": "\"Look at the basketball player. He is very ...\" Kata sifat untuk tubuh yang tinggi adalah ...",
     "audio_text": "Look at the basketball player. He is very tall.",
-    "options": ["tall", "round", "heavy", "soft"],
+    "options": [
+      "tall",
+      "round",
+      "heavy",
+      "soft"
+    ],
     "answer": "tall",
     "hint": "Pemain basket umumnya bertubuh tinggi.",
     "explanation": "Tall digunakan untuk menyebut tinggi badan orang atau bangunan yang menjulang ke atas.",
@@ -71,7 +102,12 @@
     "type": "mcq",
     "prompt": "Benda berbentuk bulat seperti bola digambarkan dengan kata sifat ...",
     "audio_text": "A football is round.",
-    "options": ["round", "square", "triangle", "flat"],
+    "options": [
+      "round",
+      "square",
+      "triangle",
+      "flat"
+    ],
     "answer": "round",
     "hint": "Square = persegi, round = bulat.",
     "explanation": "Round berarti bulat atau bundar, sesuai bentuk bola sepak.",
@@ -102,7 +138,12 @@
     "type": "order",
     "prompt": "Susun kata-kata ini menjadi kalimat deskripsi pakaian yang benar!",
     "audio_text": "Arrange the sentence: She is wearing a blue dress.",
-    "options": ["a blue dress.", "She", "wearing", "is"],
+    "options": [
+      "a blue dress.",
+      "She",
+      "wearing",
+      "is"
+    ],
     "answer": "She,is,wearing,a blue dress.",
     "hint": "Subjek (She) + is + wearing + nama pakaian.",
     "explanation": "Kalimat yang benar adalah \"She is wearing a blue dress.\" (Ia sedang memakai gaun biru.).",
@@ -124,7 +165,13 @@
     "answer": "a new red backpack",
     "hint": "Dalam bahasa Inggris, urutan sifatnya: baru/lama (age) dulu, baru warna (color), lalu bendanya.",
     "explanation": "Urutan yang tepat adalah kata sandang + usia benda + warna + kata benda: \"a new red backpack\".",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "red",
+      "badge_text": "Colors",
+      "subtitle": "Warna dalam Bahasa Inggris"
+    }
   },
   {
     "id": "eng-C-06-q10",
@@ -133,7 +180,12 @@
     "type": "mcq",
     "prompt": "\"My grandfather wears ... to read the newspaper clearly.\" Benda yang dipakai di mata untuk membantu membaca adalah ...",
     "audio_text": "My grandfather wears glasses to read the newspaper clearly.",
-    "options": ["glasses", "earphones", "mittens", "slippers"],
+    "options": [
+      "glasses",
+      "earphones",
+      "mittens",
+      "slippers"
+    ],
     "answer": "glasses",
     "hint": "Dalam bahasa Indonesia disebut kacamata.",
     "explanation": "Glasses berarti kacamata, dipakai untuk membantu melihat atau membaca lebih jelas.",
@@ -164,7 +216,12 @@
     "type": "mcq",
     "prompt": "\"This wooden table is very ...; one child cannot lift it alone.\" Kata sifat yang tepat adalah ...",
     "audio_text": "This wooden table is very heavy; one child cannot lift it alone.",
-    "options": ["heavy", "light", "thin", "narrow"],
+    "options": [
+      "heavy",
+      "light",
+      "thin",
+      "narrow"
+    ],
     "answer": "heavy",
     "hint": "Jika seorang anak tidak kuat mengangkatnya sendiri, berarti meja itu berat.",
     "explanation": "Heavy berarti berat, lawan kata dari light (ringan).",
@@ -195,11 +252,22 @@
     "type": "mcq",
     "prompt": "\"My pencil case is made of soft cloth and has a zipper.\" Bahan pembuat tempat pensil tersebut adalah ...",
     "audio_text": "My pencil case is made of soft cloth and has a zipper.",
-    "options": ["Kain lembut", "Kayu keras", "Kaca bening", "Batu bata"],
+    "options": [
+      "Kain lembut",
+      "Kayu keras",
+      "Kaca bening",
+      "Batu bata"
+    ],
     "answer": "Kain lembut",
     "hint": "Soft = lembut, cloth = kain.",
     "explanation": "\"Made of soft cloth\" artinya terbuat dari kain yang lembut.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "mint",
+      "badge_text": "Classroom",
+      "subtitle": "Benda di Kelas"
+    }
   },
   {
     "id": "eng-C-06-q15",
@@ -226,7 +294,12 @@
     "type": "order",
     "prompt": "Susun menjadi kalimat deskripsi tentang ciri rambut temanmu!",
     "audio_text": "Arrange the sentence: Lina has long straight hair.",
-    "options": ["straight hair.", "Lina", "long", "has"],
+    "options": [
+      "straight hair.",
+      "Lina",
+      "long",
+      "has"
+    ],
     "answer": "Lina,has,long,straight hair.",
     "hint": "Mulai dari subjek (Lina) + has + ukuran (long) + bentuk rambut.",
     "explanation": "Kalimat yang benar adalah \"Lina has long straight hair.\" (Lina memiliki rambut panjang yang lurus.).",
@@ -248,7 +321,13 @@
     "answer": "Botol hijau tinggi bertutup putih dengan stiker bintang",
     "hint": "Perhatikan empat ciri: tall, green, white lid, dan star sticker.",
     "explanation": "Tall green bottle = botol hijau tinggi, white lid = tutup putih, star sticker = stiker bintang.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "green",
+      "badge_text": "Colors",
+      "subtitle": "Warna dalam Bahasa Inggris"
+    }
   },
   {
     "id": "eng-C-06-q18",
@@ -293,7 +372,12 @@
     "type": "order",
     "prompt": "Susun menjadi kalimat deskripsi tentang benda kesayangan di tas sekolahmu!",
     "audio_text": "Arrange the sentence: My new pencil case is rectangular.",
-    "options": ["pencil case", "My new", "rectangular.", "is"],
+    "options": [
+      "pencil case",
+      "My new",
+      "rectangular.",
+      "is"
+    ],
     "answer": "My new,pencil case,is,rectangular.",
     "hint": "Mulai dari subjek 'My new pencil case', lalu 'is', lalu bentuknya.",
     "explanation": "Kalimat yang benar adalah \"My new pencil case is rectangular.\" (Tempat pensil baruku berbentuk persegi panjang.).",

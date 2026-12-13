@@ -265,7 +265,11 @@
     "answer": "Osteoporosis",
     "hint": "Kata osteo berarti tulang, dan porosis berarti berpori atau keropos.",
     "explanation": "Osteoporosis terjadi ketika jaringan tulang kehilangan mineral kalsium sehingga menjadi rapuh; dicegah dengan gizi seimbang dan olahraga rutin.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
   },
   {
     "id": "ipas-C-09-q16",
@@ -283,7 +287,11 @@
     "answer": "Membantu otak beristirahat, menguatkan ingatan pelajaran, dan memperbaiki sel tubuh",
     "hint": "Saat tidur pulas, otak merapikan informasi yang dipelajari seharian.",
     "explanation": "Tidur berkualitas memulihkan kelelahan saraf, mendukung konsolidasi daya ingat, dan menjaga konsentrasi belajar keesokan harinya.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "cuaca_siang_malam"
+    }
   },
   {
     "id": "ipas-C-09-q17",

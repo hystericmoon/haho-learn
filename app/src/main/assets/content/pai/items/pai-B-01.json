@@ -6,11 +6,22 @@
     "type": "mcq",
     "prompt": "Asmaul Husna \"Al-Wahhab\" menunjukkan bahwa Allah Maha ...",
     "audio_text": "Asmaul Husna Al-Wahhab menunjukkan bahwa Allah Maha apa?",
-    "options": ["Pemberi Karunia", "Lupa", "Terbatas", "Lemah"],
+    "options": [
+      "Pemberi Karunia",
+      "Lupa",
+      "Terbatas",
+      "Lemah"
+    ],
     "answer": "Pemberi Karunia",
     "hint": "Allah memberi nikmat dan karunia tanpa pamrih kepada seluruh makhluk-Nya.",
     "explanation": "Al-Wahhab berarti Allah Maha Pemberi Karunia kepada semua makhluk-Nya tanpa mengharap balasan.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-B-01-q2",
@@ -28,7 +39,13 @@
     "answer": "Menjaga buku dengan baik dan mengembalikannya tepat waktu",
     "hint": "Amanah artinya dapat dipercaya dan bertanggung jawab atas titipan.",
     "explanation": "Amanah adalah sikap bertanggung jawab menjaga kepercayaan dan titipan orang lain dengan sebaik-baiknya.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-B-01-q3",
@@ -45,6 +62,402 @@
     "answer": "Al-Alim=Maha Mengetahui|As-Sami=Maha Mendengar|Al-Basir=Maha Melihat",
     "hint": "Al-Alim terkait ilmu, As-Sami terkait pendengaran, Al-Basir terkait penglihatan.",
     "explanation": "Al-Alim artinya Maha Mengetahui, As-Sami Maha Mendengar, dan Al-Basir Maha Melihat.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
+  },
+  {
+    "id": "pai-B-01-q4",
+    "skill_id": "pai-B-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Jumlah Asmaul Husna yang disebutkan dalam hadis sahih riwayat Bukhari dan Muslim adalah ...",
+    "audio_text": "Berapa jumlah Asmaul Husna yang disebutkan dalam hadis sahih?",
+    "options": [
+      "Sembilan puluh sembilan nama",
+      "Sepuluh nama",
+      "Dua puluh lima nama",
+      "Lima puluh nama"
+    ],
+    "answer": "Sembilan puluh sembilan nama",
+    "hint": "Angkanya kurang satu dari seratus.",
+    "explanation": "Rasulullah saw. bersabda bahwa Allah memiliki sembilan puluh sembilan nama yang indah; siapa menghafal dan mengamalkannya akan masuk surga.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
+  },
+  {
+    "id": "pai-B-01-q5",
+    "skill_id": "pai-B-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Asmaul Husna \"Ar-Razzaq\" memiliki arti bahwa Allah Maha ...",
+    "audio_text": "Asmaul Husna Ar-Razzaq memiliki arti bahwa Allah Maha apa?",
+    "options": [
+      "Pemberi Rezeki",
+      "Pengubah Warna",
+      "Penunggu Waktu",
+      "Pencari Berita"
+    ],
+    "answer": "Pemberi Rezeki",
+    "hint": "Makanan, kesehatan, dan udara yang kita nikmati termasuk rezeki dari Allah.",
+    "explanation": "Ar-Razzaq berarti Allah Maha Pemberi Rezeki kepada seluruh makhluk di langit dan di bumi.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
+  },
+  {
+    "id": "pai-B-01-q6",
+    "skill_id": "pai-B-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Lawan dari sifat amanah (dapat dipercaya) adalah ...",
+    "audio_text": "Apakah lawan dari sifat amanah atau dapat dipercaya?",
+    "options": [
+      "Khianat",
+      "Sabar",
+      "Syukur",
+      "Santun"
+    ],
+    "answer": "Khianat",
+    "hint": "Perbuatan mengingkari kepercayaan dan menyalahgunakan titipan.",
+    "explanation": "Khianat adalah sifat tercela karena tidak menjaga kepercayaan yang diberikan orang lain.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
+  },
+  {
+    "id": "pai-B-01-q7",
+    "skill_id": "pai-B-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Saat menemukan penghapus atau uang milik teman yang terjatuh di lantai kelas, sikap jujur dan amanah adalah ...",
+    "audio_text": "Saat menemukan barang milik teman yang terjatuh di kelas, sikap jujur dan amanah adalah?",
+    "options": [
+      "Mengembalikannya kepada pemiliknya atau menyerahkan ke guru",
+      "Memasukkannya ke dalam tas sendiri secara diam-diam",
+      "Membuangnya ke luar jendela kelas",
+      "Menukarnya dengan barang lain milik teman"
+    ],
+    "answer": "Mengembalikannya kepada pemiliknya atau menyerahkan ke guru",
+    "hint": "Barang temuan bukan milik kita dan wajib dikembalikan kepada pemiliknya.",
+    "explanation": "Mengembalikan barang temuan menunjukkan hati yang jujur, amanah, dan takut kepada pengawasan Allah.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
+  },
+  {
+    "id": "pai-B-01-q8",
+    "skill_id": "pai-B-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Keyakinan bahwa Allah bersifat As-Sami (Maha Mendengar) mendorong seorang siswa untuk selalu ...",
+    "audio_text": "Keyakinan bahwa Allah bersifat As-Sami mendorong siswa untuk selalu berbuat apa?",
+    "options": [
+      "Menjaga ucapan dari dusta dan kata-kata menyakitkan",
+      "Berbisik membicarakan keburukan teman",
+      "Berbicara kasar ketika guru tidak ada di dekatnya",
+      "Mengabaikan panggilan orang tua di rumah"
+    ],
+    "answer": "Menjaga ucapan dari dusta dan kata-kata menyakitkan",
+    "hint": "Allah mendengar setiap kata yang keluar dari lisan kita, baik keras maupun pelan.",
+    "explanation": "Mengimani As-Sami melatih kita berhati-hati dalam berucap karena Allah selalu mendengar suara pelan sekalipun.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-B-01-q9",
+    "skill_id": "pai-B-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Asmaul Husna \"Al-Kabir\" mengajarkan kepada kita bahwa Allah bersifat ...",
+    "audio_text": "Asmaul Husna Al-Kabir mengajarkan bahwa Allah bersifat apa?",
+    "options": [
+      "Mahabesar dan tidak ada yang menandingi keagungan-Nya",
+      "Membutuhkan bantuan makhluk untuk menciptakan bumi",
+      "Sama seperti manusia biasa yang mudah lelah",
+      "Hanya menguasai satu tempat saja"
+    ],
+    "answer": "Mahabesar dan tidak ada yang menandingi keagungan-Nya",
+    "hint": "Ingat kalimat takbir Allahu Akbar yang berasal dari akar kata yang sama.",
+    "explanation": "Al-Kabir artinya Allah Mahabesar, sehingga seorang muslim tidak pantas bersikap sombong di hadapan sesama.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
+  },
+  {
+    "id": "pai-B-01-q10",
+    "skill_id": "pai-B-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Menurut hadis sahih Nabi Muhammad saw., membiasakan berkata jujur akan membimbing seorang muslim menuju ...",
+    "audio_text": "Menurut hadis sahih Nabi Muhammad, membiasakan berkata jujur akan membimbing muslim menuju ke mana?",
+    "options": [
+      "Kebaikan dan surga Allah",
+      "Kerugian dan permusuhan",
+      "Kesombongan di antara teman",
+      "Kelemahan dalam belajar"
+    ],
+    "answer": "Kebaikan dan surga Allah",
+    "hint": "Kejujuran membawa kepada kebaikan (al-birr) dan kebaikan membawa ke surga.",
+    "explanation": "Rasulullah saw. bersabda bahwa kejujuran membimbing kepada kebaikan, dan kebaikan membimbing menuju surga.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
+  },
+  {
+    "id": "pai-B-01-q11",
+    "skill_id": "pai-B-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Kamu ditunjuk menjadi ketua regu piket kelas hari Rabu. Wujud sikap amanah dalam tugas tersebut adalah ...",
+    "audio_text": "Kamu ditunjuk menjadi ketua regu piket kelas. Wujud sikap amanah dalam tugas tersebut adalah?",
+    "options": [
+      "Membagi tugas secara adil dan ikut membersihkan kelas hingga selesai",
+      "Menyuruh teman bekerja sementara kamu duduk santai",
+      "Pulang lebih cepat sebelum papan tulis dibersihkan",
+      "Menyembunyikan daftar jadwal piket kelas"
+    ],
+    "answer": "Membagi tugas secara adil dan ikut membersihkan kelas hingga selesai",
+    "hint": "Pemimpin regu yang amanah ikut bertanggung jawab bersama anggotanya.",
+    "explanation": "Menjalankan amanah tugas kelas berarti bersikap adil, memberi teladan, dan menuntaskan kewajiban dengan baik.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
+  },
+  {
+    "id": "pai-B-01-q12",
+    "skill_id": "pai-B-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Cara meneladani Asmaul Husna Al-Wahhab (Maha Pemberi Karunia) di lingkungan sekolah adalah ...",
+    "audio_text": "Bagaimana cara meneladani Asmaul Husna Al-Wahhab di lingkungan sekolah?",
+    "options": [
+      "Gemar berbagi bekal atau meminjamkan alat tulis dengan tulus",
+      "Meminta imbalan setiap kali membantu teman",
+      "Menyimpan semua barang agar tidak dipakai orang lain",
+      "Memilih memberi bantuan hanya jika dilihat guru"
+    ],
+    "answer": "Gemar berbagi bekal atau meminjamkan alat tulis dengan tulus",
+    "hint": "Allah memberi karunia tanpa pamrih, maka kita pun belajar berbagi dengan ikhlas.",
+    "explanation": "Meneladani Al-Wahhab dilakukan dengan ringan tangan berbagi kepada teman tanpa mengharap balasan atau pujian.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
+  },
+  {
+    "id": "pai-B-01-q13",
+    "skill_id": "pai-B-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Seorang teman bercerita tentang kesulitan keluarganya dan memintamu menjaga rahasia tersebut. Sikap amanah yang benar adalah ...",
+    "audio_text": "Teman memintamu menjaga rahasia pribadinya. Sikap amanah yang benar adalah?",
+    "options": [
+      "Menjaga rahasia itu dan tidak menceritakannya kepada siapa pun",
+      "Menceritakannya kepada teman sebangku agar seru",
+      "Menuliskannya di papan tulis kelas",
+      "Menertawakannya saat jam istirahat"
+    ],
+    "answer": "Menjaga rahasia itu dan tidak menceritakannya kepada siapa pun",
+    "hint": "Menjaga pembicaraan yang dipercayakan kepada kita termasuk bagian dari amanah.",
+    "explanation": "Amanah tidak hanya berupa barang titipan, tetapi juga menjaga rahasia orang lain selama bukan berupa kejahatan.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
+  },
+  {
+    "id": "pai-B-01-q14",
+    "skill_id": "pai-B-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "mcq",
+    "prompt": "Mengapa seorang anak beriman tetap menolak menyontek saat ujian meskipun pengawas tidak melihat?",
+    "audio_text": "Mengapa anak beriman tetap menolak menyontek meski pengawas tidak melihat?",
+    "options": [
+      "Karena ia yakin Allah Al-Basir dan Al-Alim selalu melihat serta mengetahui perbuatannya",
+      "Karena takut teman di sebelahnya memiliki jawaban salah",
+      "Karena soal ujian tersebut terlalu mudah untuk dijawab",
+      "Karena ingin dipuji sebagai siswa paling cepat selesai"
+    ],
+    "answer": "Karena ia yakin Allah Al-Basir dan Al-Alim selalu melihat serta mengetahui perbuatannya",
+    "hint": "Sifat ini disebut muraqabah atau merasa selalu diawasi oleh Allah.",
+    "explanation": "Iman kepada Allah Al-Basir (Maha Melihat) dan Al-Alim (Maha Mengetahui) menumbuhkan kejujuran sejati meski sendirian.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-B-01-q15",
+    "skill_id": "pai-B-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "match",
+    "prompt": "Pasangkan Asmaul Husna berikut dengan artinya yang tepat!",
+    "audio_text": "Pasangkan Al-Wahhab, Ar-Razzaq, dan Al-Kabir dengan artinya.",
+    "options": [
+      "Al-Wahhab=Maha Pemberi Karunia",
+      "Ar-Razzaq=Maha Pemberi Rezeki",
+      "Al-Kabir=Mahabesar"
+    ],
+    "answer": "Al-Wahhab=Maha Pemberi Karunia|Ar-Razzaq=Maha Pemberi Rezeki|Al-Kabir=Mahabesar",
+    "hint": "Perhatikan makna kata dasar wahaba, razaqa, dan kabura.",
+    "explanation": "Al-Wahhab berarti Maha Pemberi Karunia, Ar-Razzaq Maha Pemberi Rezeki, dan Al-Kabir Mahabesar.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
+  },
+  {
+    "id": "pai-B-01-q16",
+    "skill_id": "pai-B-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "match",
+    "prompt": "Pasangkan Asmaul Husna dengan sikap meneladaninya dalam keseharian!",
+    "audio_text": "Pasangkan Asmaul Husna dengan sikap meneladaninya dalam keseharian.",
+    "options": [
+      "Al-Alim=Rajin menuntut ilmu yang bermanfaat",
+      "As-Sami=Menjaga lisan dari ucapan dusta",
+      "Al-Basir=Menghindari perbuatan curang meski sendiri"
+    ],
+    "answer": "Al-Alim=Rajin menuntut ilmu yang bermanfaat|As-Sami=Menjaga lisan dari ucapan dusta|Al-Basir=Menghindari perbuatan curang meski sendiri",
+    "hint": "Cocokkan sifat ilmu, pendengaran, dan penglihatan Allah dengan amal nyata.",
+    "explanation": "Mengimani Asmaul Husna diwujudkan melalui semangat belajar, menjaga lisan, dan menjauhi kecurangan.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
+  },
+  {
+    "id": "pai-B-01-q17",
+    "skill_id": "pai-B-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "match",
+    "prompt": "Pasangkan bentuk amanah dengan contoh perilaku yang sesuai!",
+    "audio_text": "Pasangkan bentuk amanah titipan barang, tugas kelas, dan ucapan dengan contoh perilakunya.",
+    "options": [
+      "Amanah titipan barang=Mengembalikan pinjaman tepat waktu",
+      "Amanah tugas kelas=Mengerjakan piket hingga tuntas",
+      "Amanah ucapan=Tidak membocorkan rahasia teman"
+    ],
+    "answer": "Amanah titipan barang=Mengembalikan pinjaman tepat waktu|Amanah tugas kelas=Mengerjakan piket hingga tuntas|Amanah ucapan=Tidak membocorkan rahasia teman",
+    "hint": "Amanah mencakup menjaga barang, tugas, serta pembicaraan orang lain.",
+    "explanation": "Setiap bentuk kepercayaan wajib dijaga dengan tanggung jawab agar terhindar dari sifat khianat.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
+  },
+  {
+    "id": "pai-B-01-q18",
+    "skill_id": "pai-B-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "order",
+    "prompt": "Urutkan langkah sikap amanah saat ibu memintamu membeli bahan makanan di warung!",
+    "audio_text": "Urutkan langkah sikap amanah saat ibu memintamu membeli bahan makanan di warung.",
+    "options": [
+      "Membeli barang sesuai daftar pesanan",
+      "Menerima uang dan pesan belanja dengan teliti",
+      "Menyerahkan barang dan seluruh uang kembalian"
+    ],
+    "answer": "Menerima uang dan pesan belanja dengan teliti,Membeli barang sesuai daftar pesanan,Menyerahkan barang dan seluruh uang kembalian",
+    "hint": "Mulai dari mendengarkan pesan ibu, membeli barang, lalu melapor dan mengembalikan sisa uang.",
+    "explanation": "Mengembalikan uang kembalian tanpa mengambil sepeser pun tanpa izin adalah ciri anak jujur dan amanah.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
+  },
+  {
+    "id": "pai-B-01-q19",
+    "skill_id": "pai-B-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "order",
+    "prompt": "Urutkan tindakan jujur dan bertanggung jawab saat tidak sengaja menjatuhkan gelas di rumah!",
+    "audio_text": "Urutkan tindakan jujur saat tidak sengaja menjatuhkan gelas di rumah.",
+    "options": [
+      "Meminta maaf atas kelalaian yang terjadi",
+      "Membantu membersihkan pecahan dengan hati-hati",
+      "Mengakui kejadian kepada orang tua dengan jujur"
+    ],
+    "answer": "Mengakui kejadian kepada orang tua dengan jujur,Meminta maaf atas kelalaian yang terjadi,Membantu membersihkan pecahan dengan hati-hati",
+    "hint": "Katakan kebenaran terlebih dahulu sebelum meminta maaf dan merapikan.",
+    "explanation": "Berani mengakui kesalahan dengan jujur, meminta maaf, dan ikut bertanggung jawab mencerminkan akhlak mulia.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
+  },
+  {
+    "id": "pai-B-01-q20",
+    "skill_id": "pai-B-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+    "type": "order",
+    "prompt": "Urutkan rangkaian kebaikan dari sifat jujur sebagaimana dijelaskan dalam hadis Nabi saw.!",
+    "audio_text": "Urutkan rangkaian kebaikan dari sifat jujur menurut hadis Nabi Muhammad.",
+    "options": [
+      "Terbimbing menuju amal kebaikan",
+      "Mendapat rida Allah dan balasan surga",
+      "Membiasakan berkata dan bertindak jujur"
+    ],
+    "answer": "Membiasakan berkata dan bertindak jujur,Terbimbing menuju amal kebaikan,Mendapat rida Allah dan balasan surga",
+    "hint": "Dimulai dari membiasakan kejujuran dalam diri hingga balasan akhirat.",
+    "explanation": "Kejujuran menuntun seseorang melakukan kebaikan, dan amal kebaikan mengantarkannya menuju surga.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   }
 ]

@@ -6,11 +6,22 @@
     "type": "mcq",
     "prompt": "Asmaul Husna Al-Qawiyyu artinya Allah Yang Maha ...",
     "audio_text": "Asmaul Husna Al-Qawiyyu artinya Allah Yang Maha apa?",
-    "options": ["Kuat", "Mematikan", "Mendengar", "Melihat"],
+    "options": [
+      "Kuat",
+      "Mematikan",
+      "Mendengar",
+      "Melihat"
+    ],
     "answer": "Kuat",
     "hint": "Kekuatan Allah tidak ada batasnya dan tidak pernah melemah.",
     "explanation": "Al-Qawiyyu berarti Allah Maha Kuat; kekuatan-Nya sempurna dan tidak membutuhkan bantuan siapa pun.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-C-akidah-01-q2",
@@ -28,7 +39,13 @@
     "answer": "Mandiri atau berdiri sendiri mengurus seluruh makhluk",
     "hint": "Nama ini disebut juga dalam Ayat Kursi: Al-Hayyul Qayyum.",
     "explanation": "Al-Qayyum berarti Allah berdiri sendiri, tidak bergantung pada siapa pun, dan terus mengurus seluruh alam semesta.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-C-akidah-01-q3",
@@ -46,7 +63,13 @@
     "answer": "Menghidupkan",
     "hint": "Allah memberi kehidupan kepada manusia, hewan, dan tumbuhan.",
     "explanation": "Al-Muhyi berarti Allah Maha Menghidupkan semua makhluk dan menghidupkan tanah yang gersang dengan hujan.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-C-akidah-01-q4",
@@ -55,7 +78,12 @@
     "type": "mcq",
     "prompt": "Allah Yang Maha Mematikan seluruh makhluk bernyawa disebut dengan nama ...",
     "audio_text": "Allah Yang Maha Mematikan seluruh makhluk bernyawa disebut dengan nama apa?",
-    "options": ["Al-Mumit", "Al-Muhyi", "Al-Ba'is", "Al-Qawiyyu"],
+    "options": [
+      "Al-Mumit",
+      "Al-Muhyi",
+      "Al-Ba'is",
+      "Al-Qawiyyu"
+    ],
     "answer": "Al-Mumit",
     "hint": "Kata dasar maut berkaitan dengan kematian.",
     "explanation": "Al-Mumit berarti Allah Maha Mematikan; setiap makhluk yang bernyawa pasti mengalami kematian atas kehendak-Nya.",
@@ -77,7 +105,13 @@
     "answer": "Membangkitkan manusia dari alam kubur",
     "hint": "Berkaitan dengan Yaumul Ba'ats atau hari kebangkitan.",
     "explanation": "Al-Ba'is berarti Allah Maha Membangkitkan manusia setelah mati untuk dimintai pertanggungjawaban amal.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-C-akidah-01-q6",
@@ -95,7 +129,13 @@
     "answer": "Merapikan tempat tidur dan menyiapkan tas sekolah sendiri",
     "hint": "Al-Qayyum mengajarkan kita berlatih hidup mandiri sesuai kemampuan.",
     "explanation": "Meneladani Al-Qayyum dilakukan dengan melatih kemandirian dan tidak membebani orang lain untuk hal yang mampu kita kerjakan.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-C-akidah-01-q7",
@@ -185,7 +225,13 @@
     "answer": "Setiap amal kebaikan sekecil apa pun akan dibalas setelah dibangkitkan",
     "hint": "Allah membangkitkan manusia untuk menerima balasan yang adil.",
     "explanation": "Karena Allah Al-Ba'is membangkitkan semua manusia, setiap amal saleh tidak akan pernah sia-sia.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-C-akidah-01-q12",
@@ -221,7 +267,13 @@
     "answer": "Al-Qawiyyu=Maha Kuat|Al-Qayyum=Maha Mandiri|Al-Muhyi=Maha Menghidupkan|Al-Mumit=Maha Mematikan",
     "hint": "Cocokkan nama Allah dengan arti bahasa Indonesianya.",
     "explanation": "Al-Qawiyyu Maha Kuat, Al-Qayyum Maha Mandiri, Al-Muhyi Maha Menghidupkan, dan Al-Mumit Maha Mematikan.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-C-akidah-01-q14",
@@ -239,7 +291,13 @@
     "answer": "Al-Qawiyyu=Menolong teman yang lemah dengan tenaga dan semangat|Al-Qayyum=Mengerjakan tugas sekolah sendiri dengan jujur|Al-Muhyi=Merawat tanaman dan menjaga kelestarian alam|Al-Ba'is=Semangat belajar dan beramal sebagai bekal akhirat",
     "hint": "Perhatikan kaitan makna setiap nama Allah dengan perbuatan baik siswa.",
     "explanation": "Setiap Asmaul Husna membimbing kita berakhlak kuat, mandiri, menyayangi makhluk hidup, dan menyiapkan bekal akhirat.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-C-akidah-01-q15",
@@ -309,7 +367,13 @@
     "answer": "Allah yang menciptakan manusia dari tiada tentu sangat mudah membangkitkannya kembali",
     "hint": "Menciptakan pertama kali jauh lebih menunjukkan kuasa daripada mengulangi.",
     "explanation": "Allah Al-Ba'is Mahakuasa membangkitkan seluruh manusia sebagaimana Dia menciptakannya pertama kali dari tiada.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-C-akidah-01-q19",
@@ -327,7 +391,13 @@
     "answer": "Al-Qawiyyu=Bukan sombong melainkan kuat membela kebenaran|Al-Qayyum=Bukan pemalas melainkan ringan tangan dan mandiri|Al-Mumit=Bukan lalai melainkan ingat ajal dan giat beramal|Al-Ba'is=Bukan putus asa melainkan yakin kebaikan akan dibalas",
     "hint": "Cocokkan pemahaman yang benar atas tiap Asmaul Husna.",
     "explanation": "Memahami Asmaul Husna menjauhkan kita dari sifat sombong, malas, lalai, dan putus asa.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-C-akidah-01-q20",

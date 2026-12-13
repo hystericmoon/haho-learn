@@ -6,11 +6,20 @@
     "type": "mcq",
     "prompt": "Benda langit yang menyinari bumi dengan cahaya terang pada siang hari adalah ...",
     "audio_text": "Benda langit yang menyinari bumi dengan cahaya terang pada siang hari adalah apa? Pilih: Matahari, Bulan sabit, Bintang kecil, atau Awan gelap.",
-    "options": ["Matahari", "Bulan sabit", "Bintang kecil", "Awan gelap"],
+    "options": [
+      "Matahari",
+      "Bulan sabit",
+      "Bintang kecil",
+      "Awan gelap"
+    ],
     "answer": "Matahari",
     "hint": "Terbit di pagi hari dan terbenam pada sore hari.",
     "explanation": "Matahari memberi cahaya dan kehangatan bagi bumi pada siang hari.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "sifat_cahaya"
+    }
   },
   {
     "id": "ipas-A-04-q2",
@@ -19,11 +28,20 @@
     "type": "mcq",
     "prompt": "Benda langit yang tampak berkelap-kelip indah saat langit malam cerah adalah ...",
     "audio_text": "Benda langit yang tampak berkelap-kelip saat malam cerah adalah apa? Pilih: Bintang, Pelangi, Hujan, atau Tanah.",
-    "options": ["Bintang", "Pelangi", "Hujan", "Tanah"],
+    "options": [
+      "Bintang",
+      "Pelangi",
+      "Hujan",
+      "Tanah"
+    ],
     "answer": "Bintang",
     "hint": "Terlihat bersama bulan saat malam tidak berawan.",
     "explanation": "Bulan dan bintang tampak di langit pada malam hari yang cerah.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "cuaca_siang_malam"
+    }
   },
   {
     "id": "ipas-A-04-q3",
@@ -32,11 +50,20 @@
     "type": "mcq",
     "prompt": "Saat awan di langit berubah menjadi gelap dan kelabu, itu adalah tanda akan turun ...",
     "audio_text": "Saat awan berubah gelap dan kelabu, itu adalah tanda akan turun apa? Pilih: Hujan, Batu, Daun, atau Pasir.",
-    "options": ["Hujan", "Batu", "Daun", "Pasir"],
+    "options": [
+      "Hujan",
+      "Batu",
+      "Daun",
+      "Pasir"
+    ],
     "answer": "Hujan",
     "hint": "Kita biasanya menyiapkan payung atau jas hujan.",
     "explanation": "Awan mendung yang gelap menandakan cuaca akan turun hujan.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "siklus_air"
+    }
   },
   {
     "id": "ipas-A-04-q4",
@@ -54,7 +81,11 @@
     "answer": "Payung atau jas hujan",
     "hint": "Melindungi kepala dan baju dari tetesan air hujan.",
     "explanation": "Payung dan jas hujan menjaga tubuh kita tetap kering saat hujan.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "siklus_air"
+    }
   },
   {
     "id": "ipas-A-04-q5",
@@ -90,7 +121,11 @@
     "answer": "Air minum dan susu",
     "hint": "Dapat mengalir dan mengikuti bentuk gelas atau botolnya.",
     "explanation": "Air minum dan susu adalah benda cair yang bisa mengalir.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
   },
   {
     "id": "ipas-A-04-q7",
@@ -117,11 +152,20 @@
     "type": "mcq",
     "prompt": "Arah terbitnya matahari setiap pagi adalah dari sebelah ...",
     "audio_text": "Arah terbitnya matahari setiap pagi adalah dari sebelah mana? Pilih: Timur, Barat, Utara, atau Selatan.",
-    "options": ["Timur", "Barat", "Utara", "Selatan"],
+    "options": [
+      "Timur",
+      "Barat",
+      "Utara",
+      "Selatan"
+    ],
     "answer": "Timur",
     "hint": "Terbit di timur pada pagi hari, lalu terbenam di barat pada sore hari.",
     "explanation": "Matahari selalu terbit dari arah timur dan terbenam di arah barat.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "tata_surya"
+    }
   },
   {
     "id": "ipas-A-04-q9",
@@ -175,7 +219,11 @@
     "answer": "Cerah bersinar matahari",
     "hint": "Panas matahari membantu air di baju cepat menguap.",
     "explanation": "Sinar matahari pada cuaca cerah mengeringkan pakaian basah dengan cepat.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "cuaca_siang_malam"
+    }
   },
   {
     "id": "ipas-A-04-q12",
@@ -184,11 +232,20 @@
     "type": "mcq",
     "prompt": "Udara yang bergerak dan membuat daun pohon bergoyang serta layang-layang terbang disebut ...",
     "audio_text": "Udara yang bergerak dan membuat daun bergoyang disebut apa? Pilih: Angin, Awan, Tanah, atau Api.",
-    "options": ["Angin", "Awan", "Tanah", "Api"],
+    "options": [
+      "Angin",
+      "Awan",
+      "Tanah",
+      "Api"
+    ],
     "answer": "Angin",
     "hint": "Tidak terlihat oleh mata, tetapi terasa sejuk di kulit.",
     "explanation": "Angin adalah udara yang bergerak.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-A-04-q13",
@@ -222,7 +279,11 @@
     "answer": "Cerah=Langit biru dan matahari terang|Mendung=Awan tebal berwarna kelabu|Hujan=Tetesan air turun dari langit",
     "hint": "Bayangkan suasana langit saat cerah, mendung, dan hujan.",
     "explanation": "Kita dapat mengenali cuaca dengan mengamati langit dan awan.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "cuaca_siang_malam"
+    }
   },
   {
     "id": "ipas-A-04-q15",
@@ -231,11 +292,20 @@
     "type": "order",
     "prompt": "Urutkan perjalanan waktu dalam satu hari dari matahari terbit!",
     "audio_text": "Urutkan waktu dalam satu hari: Sore, Pagi, Malam, Siang.",
-    "options": ["Sore", "Pagi", "Malam", "Siang"],
+    "options": [
+      "Sore",
+      "Pagi",
+      "Malam",
+      "Siang"
+    ],
     "answer": "Pagi,Siang,Sore,Malam",
     "hint": "Mulai dari pagi saat bangun tidur hingga malam saat tidur.",
     "explanation": "Urutan waktu dalam sehari adalah pagi, siang, sore, lalu malam.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "tata_surya"
+    }
   },
   {
     "id": "ipas-A-04-q16",
@@ -252,7 +322,11 @@
     "answer": "Awan putih berkumpul makin gelap,Langit menjadi teduh dan berangin,Turun titik air hujan",
     "hint": "Awan berkumpul gelap dulu, udara berangin, lalu turun hujan.",
     "explanation": "Hujan diawali awan mendung, langit teduh berangin, lalu turun titik-titik hujan.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "siklus_air"
+    }
   },
   {
     "id": "ipas-A-04-q17",
@@ -270,7 +344,11 @@
     "answer": "Mencair menjadi air",
     "hint": "Panas matahari membuat es meleleh.",
     "explanation": "Es batu yang terkena panas berubah wujud dari padat menjadi cair.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "tata_surya"
+    }
   },
   {
     "id": "ipas-A-04-q18",
@@ -314,7 +392,11 @@
     "type": "order",
     "prompt": "Urutkan benda dari yang paling ringan ke yang paling berat!",
     "audio_text": "Urutkan benda dari paling ringan ke paling berat: Buku tebal, Helai daun kering, Batu bata.",
-    "options": ["Buku tebal", "Helai daun kering", "Batu bata"],
+    "options": [
+      "Buku tebal",
+      "Helai daun kering",
+      "Batu bata"
+    ],
     "answer": "Helai daun kering,Buku tebal,Batu bata",
     "hint": "Daun kering sangat ringan, batu bata paling berat.",
     "explanation": "Urutan dari paling ringan adalah helai daun kering, buku tebal, lalu batu bata.",

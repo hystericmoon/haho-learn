@@ -42,7 +42,12 @@
     "type": "mcq",
     "prompt": "Sistem pengairan sawah bersama secara adil dan gotong royong yang menjadi kearifan lokal terkenal di Bali disebut ...",
     "audio_text": "Sistem pengairan sawah bersama secara adil dan gotong royong yang menjadi kearifan lokal terkenal di Bali disebut?",
-    "options": ["Subak", "Lumbung", "Ronda", "Siskamling"],
+    "options": [
+      "Subak",
+      "Lumbung",
+      "Ronda",
+      "Siskamling"
+    ],
     "answer": "Subak",
     "hint": "Kearifan lokal irigasi tradisional Bali yang diakui UNESCO.",
     "explanation": "Subak adalah organisasi tradisional masyarakat Bali untuk mengatur pengairan sawah secara adil dan harmonis.",
@@ -64,5 +69,300 @@
     "hint": "Sesuaikan hasil alam dengan kondisi pantai, dataran rendah, dan gunung.",
     "explanation": "Bentang alam memengaruhi pekerjaan penduduk: nelayan di pantai, sawah dan perdagangan di dataran rendah, serta perkebunan teh di pegunungan.",
     "difficulty": 2
+  },
+  {
+    "id": "ipas-B-04-q5",
+    "skill_id": "ipas-B-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Pada peta konvensional, warna hijau melambangkan wilayah bentang alam berupa ...",
+    "audio_text": "Pada peta konvensional, warna hijau melambangkan wilayah bentang alam berupa apa?",
+    "options": [
+      "Dataran rendah yang landai",
+      "Puncak gunung berapi",
+      "Laut dalam dan samudra",
+      "Sungai di pegunungan"
+    ],
+    "answer": "Dataran rendah yang landai",
+    "hint": "Wilayah dengan ketinggian antara 0 sampai 200 meter di atas permukaan laut.",
+    "explanation": "Simbol warna hijau pada peta menggambarkan wilayah dataran rendah yang umumnya subur dan padat penduduk.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-04-q6",
+    "skill_id": "ipas-B-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Petunjuk arah mata angin pada peta standar selalu mengarahkan anak panah ke atas untuk menunjukkan arah ...",
+    "audio_text": "Petunjuk arah mata angin pada peta standar mengarahkan anak panah ke atas untuk menunjukkan arah apa?",
+    "options": [
+      "Utara",
+      "Selatan",
+      "Timur",
+      "Barat"
+    ],
+    "answer": "Utara",
+    "hint": "Jika bagian atas utara, bagian bawah peta adalah selatan.",
+    "explanation": "Pada hampir semua peta dunia dan peta Indonesia, sisi atas adalah arah utara.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-04-q7",
+    "skill_id": "ipas-B-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Sebagian besar rumah tradisional di Kalimantan dan Sumatra dibangun berbentuk rumah panggung tinggi untuk ...",
+    "audio_text": "Mengapa sebagian besar rumah tradisional di Kalimantan dan Sumatra dibangun berbentuk rumah panggung tinggi?",
+    "options": [
+      "Menghindari luapan air sungai dan menjaga keselamatan dari hewan liar",
+      "Agar lebih mudah terkena tiupan angin kencang",
+      "Supaya atap rumah menyentuh awan hujan",
+      "Karena penduduk tidak mengenal bahan batu dan kayu"
+    ],
+    "answer": "Menghindari luapan air sungai dan menjaga keselamatan dari hewan liar",
+    "hint": "Banyak wilayah permukiman awal berada di dekat sungai besar dan hutan.",
+    "explanation": "Rumah panggung merupakan bentuk kearifan arsitektur daerah dalam menyesuaikan diri dengan lingkungan berair dan hutan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-04-q8",
+    "skill_id": "ipas-B-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Bentang alam berupa laut sempit yang berada di antara dua pulau, seperti antara Pulau Jawa dan Sumatra, disebut ...",
+    "audio_text": "Bentang alam berupa laut sempit di antara dua pulau, seperti antara Jawa dan Sumatra, disebut apa?",
+    "options": [
+      "Selat",
+      "Danau",
+      "Teluk",
+      "Tanjung"
+    ],
+    "answer": "Selat",
+    "hint": "Contohnya adalah Selat Sunda dan Selat Bali.",
+    "explanation": "Selat adalah perairan laut sempit yang memisahkan sekaligus menghubungkan dua pulau berdekatan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-04-q9",
+    "skill_id": "ipas-B-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Kebiasaan masyarakat desa bekerja sama membersihkan selokan dan memperbaiki jalan kampung tanpa mengharap upah disebut ...",
+    "audio_text": "Kebiasaan masyarakat desa bekerja sama membersihkan selokan dan jalan kampung tanpa upah disebut apa?",
+    "options": [
+      "Gotong royong atau kerja bakti",
+      "Perdagangan antarpulau",
+      "Penambangan terbuka",
+      "Pertukaran barang"
+    ],
+    "answer": "Gotong royong atau kerja bakti",
+    "hint": "Kearifan sosial yang meringankan pekerjaan berat secara bersama-sama.",
+    "explanation": "Gotong royong merupakan nilai luhur bangsa Indonesia untuk menjaga kebersihan dan kerukunan warga.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-04-q10",
+    "skill_id": "ipas-B-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Contoh sumber daya alam hayati yang banyak dimanfaatkan masyarakat pesisir pantai adalah ...",
+    "audio_text": "Contoh sumber daya alam hayati yang banyak dimanfaatkan masyarakat pesisir pantai adalah apa?",
+    "options": [
+      "Ikan laut, kepiting, dan rumput laut",
+      "Teh hijau, kentang, dan apel",
+      "Batu bara dan minyak bumi",
+      "Kayu jati dari puncak bukit"
+    ],
+    "answer": "Ikan laut, kepiting, dan rumput laut",
+    "hint": "Makhluk hidup yang berasal dari perairan laut dangkal maupun dalam.",
+    "explanation": "Laut Indonesia kaya akan ikan, udang, dan rumput laut yang menopang ekonomi masyarakat pesisir.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-04-q11",
+    "skill_id": "ipas-B-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Petani di lereng bukit yang curam menanam padi dengan cara membuat sawah bertingkat (terasering) bertujuan untuk ...",
+    "audio_text": "Petani di lereng bukit menanam padi dengan membuat sawah bertingkat atau terasering dengan tujuan apa?",
+    "options": [
+      "Menahan air hujan agar tidak mengikis tanah dan mencegah longsor",
+      "Membuat aliran air sungai mengalir jauh lebih deras",
+      "Mengubah tanah subur menjadi batu kapur keras",
+      "Mempermudah ikan laut berenang naik ke bukit"
+    ],
+    "answer": "Menahan air hujan agar tidak mengikis tanah dan mencegah longsor",
+    "hint": "Bentuk tangga menahan laju aliran air dari atas lereng.",
+    "explanation": "Terasering mengurangi kecepatan aliran air di lahan miring sehingga erosi tanah dan longsor dapat dicegah.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "rangkaian_listrik"
+    }
+  },
+  {
+    "id": "ipas-B-04-q12",
+    "skill_id": "ipas-B-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "match",
+    "prompt": "Pasangkan kearifan lokal Nusantara dengan daerah asalnya!",
+    "audio_text": "Pasangkan kearifan lokal Nusantara dengan daerah asalnya.",
+    "options": [
+      "Sasi laut menjaga ikan tetap lestari=Maluku dan Papua",
+      "Hutan larangan adat menjaga mata air=Riau dan Jambi",
+      "Subak mengatur irigasi sawah=Bali",
+      "Rumah panggung di tepi sungai=Kalimantan"
+    ],
+    "answer": "Sasi laut menjaga ikan tetap lestari=Maluku dan Papua|Hutan larangan adat menjaga mata air=Riau dan Jambi|Subak mengatur irigasi sawah=Bali|Rumah panggung di tepi sungai=Kalimantan",
+    "hint": "Ingat tradisi pelestarian alam di tiap pulau Indonesia.",
+    "explanation": "Kearifan lokal di berbagai daerah Indonesia lahir dari pengalaman panjang masyarakat menjaga alam tetap seimbang.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-04-q13",
+    "skill_id": "ipas-B-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "match",
+    "prompt": "Pasangkan warna pada peta topografi dengan arti ketinggian wilayahnya!",
+    "audio_text": "Pasangkan warna pada peta topografi dengan arti ketinggian wilayahnya.",
+    "options": [
+      "Biru tua=Laut dalam",
+      "Hijau=Dataran rendah",
+      "Kuning=Dataran tinggi dan perbukitan",
+      "Cokelat tua=Pegunungan tinggi"
+    ],
+    "answer": "Biru tua=Laut dalam|Hijau=Dataran rendah|Kuning=Dataran tinggi dan perbukitan|Cokelat tua=Pegunungan tinggi",
+    "hint": "Semakin gelap warna cokelat berarti wilayah daratannya semakin tinggi.",
+    "explanation": "Gradasi warna pada peta memudahkan pembaca mengenali perbedaan ketinggian daratan dan kedalaman laut.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-04-q14",
+    "skill_id": "ipas-B-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "order",
+    "prompt": "Urutkan bentang alam daratan mulai dari wilayah yang paling tinggi hingga paling rendah!",
+    "audio_text": "Urutkan bentang alam daratan mulai dari wilayah yang paling tinggi hingga paling rendah.",
+    "options": [
+      "Dataran rendah",
+      "Puncak gunung",
+      "Pesisir pantai",
+      "Lereng perbukitan"
+    ],
+    "answer": "Puncak gunung,Lereng perbukitan,Dataran rendah,Pesisir pantai",
+    "hint": "Mulai dari puncak tertinggi menuju tepi laut.",
+    "explanation": "Permukaan bumi berjenjang dari puncak gunung, turun ke perbukitan, dataran rendah, lalu bertemu pesisir pantai.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-04-q15",
+    "skill_id": "ipas-B-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "order",
+    "prompt": "Urutkan langkah melestarikan pesisir dengan menanam pohon bakau (mangrove)!",
+    "audio_text": "Urutkan langkah melestarikan pesisir dengan menanam pohon bakau atau mangrove.",
+    "options": [
+      "Pasang penyangga bambu agar bibit tidak roboh terkena ombak",
+      "Siapkan bibit bakau muda yang sehat",
+      "Akar bakau tumbuh kuat menahan ombak dan mencegah abrasi",
+      "Tanam bibit di tanah berlumpur tepi pantai saat air surut"
+    ],
+    "answer": "Siapkan bibit bakau muda yang sehat,Tanam bibit di tanah berlumpur tepi pantai saat air surut,Pasang penyangga bambu agar bibit tidak roboh terkena ombak,Akar bakau tumbuh kuat menahan ombak dan mencegah abrasi",
+    "hint": "Siapkan bibit dahulu, tanam di lumpur saat surut, beri penyangga, hingga akarnya tumbuh.",
+    "explanation": "Hutan bakau melindungi daratan pantai dari pengikisan ombak sekaligus menjadi rumah aman bagi ikan kecil dan kepiting.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-04-q16",
+    "skill_id": "ipas-B-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "order",
+    "prompt": "Urutkan aliran sumber daya pangan hasil tani dari desa dataran tinggi hingga sampai ke dapur rumah!",
+    "audio_text": "Urutkan aliran hasil tani dari desa dataran tinggi hingga sampai ke dapur rumah.",
+    "options": [
+      "Hasil panen dibawa ke pasar induk di dataran rendah",
+      "Petani memetik sayuran segar di kebun pegunungan",
+      "Ibu memasak sayuran bersih untuk hidangan keluarga"
+    ],
+    "answer": "Petani memetik sayuran segar di kebun pegunungan,Hasil panen dibawa ke pasar induk di dataran rendah,Ibu memasak sayuran bersih untuk hidangan keluarga",
+    "hint": "Dimulai dari proses panen di kebun lalu distribusi ke pasar.",
+    "explanation": "Perbedaan bentang alam mendorong masyarakat pegunungan dan dataran rendah saling melengkapi kebutuhan pangan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-04-q17",
+    "skill_id": "ipas-B-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Jika hutan di kawasan hulu pegunungan ditebangi secara liar hingga gundul, dampak langsung yang sering dirasakan warga di dataran rendah adalah ...",
+    "audio_text": "Jika hutan di kawasan hulu pegunungan ditebangi secara liar, dampak langsung apa yang sering dirasakan warga di dataran rendah?",
+    "options": [
+      "Banjir saat musim hujan karena akar pohon tidak lagi menyerap air",
+      "Tanah dataran rendah berubah menjadi sangat dingin bersalju",
+      "Air sungai menjadi lebih jernih sepanjang tahun",
+      "Tumbuhan teh tiba-tiba tumbuh subur di tengah laut"
+    ],
+    "answer": "Banjir saat musim hujan karena akar pohon tidak lagi menyerap air",
+    "hint": "Akar pohon di hulu bekerja seperti spons raksasa penyimpan air hujan.",
+    "explanation": "Hutan gundul membuat air hujan langsung meluncur ke sungai dan memicu banjir di wilayah hilir dataran rendah.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "rangkaian_listrik"
+    }
+  },
+  {
+    "id": "ipas-B-04-q18",
+    "skill_id": "ipas-B-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "mcq",
+    "prompt": "Aturan adat Sasi di Maluku melarang warga memanen ikan atau hasil laut tertentu pada waktu tertentu. Manfaat ilmiah dari kearifan lokal ini adalah ...",
+    "audio_text": "Aturan adat Sasi di Maluku melarang warga memanen hasil laut pada waktu tertentu. Apa manfaat ilmiah dari kearifan lokal ini?",
+    "options": [
+      "Memberi kesempatan ikan berkembang biak sehingga stok ikan tetap terjaga",
+      "Membuat air laut menjadi tawar seperti air sungai",
+      "Menghentikan ombak laut sepanjang musim hujan",
+      "Mengubah ikan laut menjadi ikan air tawar"
+    ],
+    "answer": "Memberi kesempatan ikan berkembang biak sehingga stok ikan tetap terjaga",
+    "hint": "Jika ikan kecil terus ditangkap sebelum dewasa, jumlah ikan akan habis.",
+    "explanation": "Masa jeda tangkap memberi waktu bagi hewan laut tumbuh dewasa dan bertelur agar tidak punah.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-B-04-q19",
+    "skill_id": "ipas-B-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "match",
+    "prompt": "Pasangkan tantangan alam di berbagai wilayah dengan solusi kearifan lokalnya!",
+    "audio_text": "Pasangkan tantangan alam di berbagai wilayah dengan solusi kearifan lokalnya.",
+    "options": [
+      "Lahan bukit miring rawan erosi=Membuat sawah bertingkat terasering",
+      "Pantai terancam abrasi ombak=Menjaga sabuk hijau hutan bakau",
+      "Sumber air berkurang saat kemarau=Melindungi hutan larangan di hulu",
+      "Pembagian air sawah sering berebut=Mengelola irigasi adil lewat Subak"
+    ],
+    "answer": "Lahan bukit miring rawan erosi=Membuat sawah bertingkat terasering|Pantai terancam abrasi ombak=Menjaga sabuk hijau hutan bakau|Sumber air berkurang saat kemarau=Melindungi hutan larangan di hulu|Pembagian air sawah sering berebut=Mengelola irigasi adil lewat Subak",
+    "hint": "Cocokkan masalah lereng, pantai, mata air, dan irigasi sawah dengan solusinya.",
+    "explanation": "Kearifan lokal Indonesia memadukan kepedulian sosial dengan pelestarian lingkungan hidup.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-B-04-q20",
+    "skill_id": "ipas-B-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-sosial",
+    "type": "order",
+    "prompt": "Urutkan perjalanan aliran sungai mulai dari daerah hulu hingga bermuara di laut!",
+    "audio_text": "Urutkan perjalanan aliran sungai mulai dari daerah hulu hingga bermuara di laut.",
+    "options": [
+      "Aliran air melebar dan tenang melewati persawahan dataran rendah",
+      "Mata air muncul dari hutan pegunungan yang tinggi",
+      "Air sungai bertemu air laut di muara pesisir pantai",
+      "Aliran deras mengalir melewati lembah berbatu"
+    ],
+    "answer": "Mata air muncul dari hutan pegunungan yang tinggi,Aliran deras mengalir melewati lembah berbatu,Aliran air melebar dan tenang melewati persawahan dataran rendah,Air sungai bertemu air laut di muara pesisir pantai",
+    "hint": "Mulai dari mata air di gunung hingga muara di tepi laut.",
+    "explanation": "Sungai mengalir dari tempat tinggi di hulu pegunungan menuju bagian hilir yang datar hingga bermuara di laut.",
+    "difficulty": 3
   }
 ]

@@ -6,11 +6,22 @@
     "type": "mcq",
     "prompt": "Aturan di rumah dibuat agar seluruh anggota keluarga hidup ...",
     "audio_text": "Aturan di rumah dibuat agar seluruh anggota keluarga hidup bagaimana? Pilih: Tertib dan nyaman, Bingung dan sedih, Selalu ribut, atau Tidak rukun.",
-    "options": ["Tertib dan nyaman", "Bingung dan sedih", "Selalu ribut", "Tidak rukun"],
+    "options": [
+      "Tertib dan nyaman",
+      "Bingung dan sedih",
+      "Selalu ribut",
+      "Tidak rukun"
+    ],
     "answer": "Tertib dan nyaman",
     "hint": "Aturan membantu semua orang merasa tenang di rumah.",
     "explanation": "Aturan di rumah menjaga suasana tetap tertib, aman, dan nyaman.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-A-uud-01-q2",
@@ -28,7 +39,13 @@
     "answer": "Merapikan tempat tidur",
     "hint": "Kamar akan terlihat rapi sejak pagi.",
     "explanation": "Merapikan tempat tidur melatih kita menjadi anak yang mandiri dan disiplin.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-A-uud-01-q3",
@@ -100,7 +117,13 @@
     "answer": "Mencuci tangan dengan sabun",
     "hint": "Tangan bersih mencegah kuman masuk ke perut.",
     "explanation": "Mencuci tangan sebelum makan menjaga kesehatan tubuh kita.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-A-uud-01-q7",
@@ -118,7 +141,13 @@
     "answer": "Tidur tepat waktu",
     "hint": "Tidur cukup membuat tubuh segar pada pagi hari.",
     "explanation": "Tidur tepat waktu membantu kita bangun pagi dengan bugar dan semangat.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-A-uud-01-q8",
@@ -136,7 +165,13 @@
     "answer": "Semua anggota keluarga",
     "hint": "Ayah, ibu, kakak, dan adik sama-sama menjaga rumah.",
     "explanation": "Aturan di rumah berlaku bagi semua anggota keluarga agar adil dan tertib.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-A-uud-01-q9",
@@ -172,7 +207,13 @@
     "answer": "Rumah berantakan dan barang sulit dicari",
     "hint": "Bayangkan mencari pensil di meja yang penuh barang berserakan.",
     "explanation": "Tidak merapikan barang membuat rumah berantakan dan menyulitkan kita sendiri.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-A-uud-01-q11",
@@ -190,7 +231,13 @@
     "answer": "Tidak bermain dekat kompor menyala",
     "hint": "Api dan panci panas sangat berbahaya untuk disentuh.",
     "explanation": "Menjauhi kompor menyala melindungi kita dari luka bakar.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-A-uud-01-q12",
@@ -225,7 +272,13 @@
     "answer": "Pagi hari=Merapikan tempat tidur|Sore hari=Mandi dan merapikan mainan|Malam hari=Belajar dan tidur tepat waktu",
     "hint": "Cocokkan kegiatan dengan waktunya masing-masing.",
     "explanation": "Pagi merapikan kasur, sore mandi setelah bermain, dan malam tidur tepat waktu.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-A-uud-01-q14",
@@ -242,7 +295,13 @@
     "answer": "Sebelum makan=Cuci tangan|Sebelum keluar rumah=Pamit orang tua|Setelah belajar=Rapikan buku",
     "hint": "Ingat kebiasaan baik sebelum makan, keluar rumah, dan setelah belajar.",
     "explanation": "Cuci tangan sebelum makan, pamit sebelum keluar, dan rapikan buku seusai belajar.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-A-uud-01-q15",
@@ -259,7 +318,13 @@
     "answer": "Mengucap salam saat masuk,Menyimpan sepatu di rak,Mencuci tangan dan kaki",
     "hint": "Mulai saat tiba di pintu, lalu lepas sepatu, lalu cuci tangan.",
     "explanation": "Sepulang sekolah kita mengucap salam, menaruh sepatu di rak, lalu mencuci tangan dan kaki.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-A-uud-01-q16",
@@ -276,7 +341,13 @@
     "answer": "Menyiapkan tas sekolah,Menyikat gigi sampai bersih,Berdoa sebelum tidur",
     "hint": "Siapkan barang sekolah dahulu, lalu ke kamar mandi, lalu naik ke kasur.",
     "explanation": "Kita menyiapkan tas sekolah, menyikat gigi, lalu berdoa sebelum tidur.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-A-uud-01-q17",
@@ -312,7 +383,13 @@
     "answer": "Segera memberi tahu ibu dengan jujur",
     "hint": "Pecahan gelas tajam dan berbahaya jika tidak segera dibersihkan orang dewasa.",
     "explanation": "Berkata jujur membuat ibu bisa segera membersihkan pecahan gelas dengan aman.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-A-uud-01-q19",
@@ -329,7 +406,13 @@
     "answer": "Mematikan keran air=Hemat air bersih|Menyikat gigi malam=Gigi tetap sehat|Merapikan mainan=Lantai aman dilalui",
     "hint": "Hubungkan kebiasaan baik dengan hasil baiknya.",
     "explanation": "Setiap aturan di rumah membawa manfaat bagi kesehatan, keselamatan, dan penghematan.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-A-uud-01-q20",

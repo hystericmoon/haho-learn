@@ -6,7 +6,12 @@
     "type": "mcq",
     "prompt": "Sudut yang besarnya tepat 90 derajat seperti pojok buku tulis disebut sudut ...",
     "audio_text": "Sudut yang besarnya tepat sembilan puluh derajat seperti pojok buku tulis disebut sudut apa?",
-    "options": ["Siku-siku", "Lancip", "Tumpul", "Lurus"],
+    "options": [
+      "Siku-siku",
+      "Lancip",
+      "Tumpul",
+      "Lurus"
+    ],
     "answer": "Siku-siku",
     "hint": "Bentuknya tegak lurus seperti huruf L.",
     "explanation": "Sudut tepat 90° disebut sudut siku-siku.",
@@ -19,12 +24,21 @@
     "type": "mcq",
     "prompt": "Pukul 03.00 pada jam analog membentuk sudut jenis apa?",
     "audio_text": "Lihat jam pukul tiga tepat. Sudut yang dibentuk jarum jam dan jarum menit termasuk sudut apa?",
-    "options": ["Sudut siku-siku", "Sudut lancip", "Sudut tumpul", "Sudut lurus"],
+    "options": [
+      "Sudut siku-siku",
+      "Sudut lancip",
+      "Sudut tumpul",
+      "Sudut lurus"
+    ],
     "answer": "Sudut siku-siku",
     "hint": "Jarum panjang lurus ke atas (12) dan jarum pendek lurus ke kanan (3).",
     "explanation": "Jarum di angka 12 dan 3 membentuk sudut tegak lurus 90° (siku-siku).",
     "difficulty": 1,
-    "visual": { "kind": "clock", "hour": 3, "minute": 0 }
+    "visual": {
+      "kind": "clock",
+      "hour": 3,
+      "minute": 0
+    }
   },
   {
     "id": "mat-B-geo-01-q3",
@@ -33,7 +47,12 @@
     "type": "mcq",
     "prompt": "Bangun datar manakah yang keempat sisinya sama panjang dan keempat sudutnya siku-siku?",
     "audio_text": "Bangun datar manakah yang keempat sisinya sama panjang dan keempat sudutnya siku-siku?",
-    "options": ["Persegi", "Persegi panjang", "Trapesium", "Jajar genjang"],
+    "options": [
+      "Persegi",
+      "Persegi panjang",
+      "Trapesium",
+      "Jajar genjang"
+    ],
     "answer": "Persegi",
     "hint": "Pada persegi panjang, hanya sisi yang berhadapan yang sama panjang.",
     "explanation": "Persegi memiliki 4 sisi sama panjang dan 4 sudut siku-siku (90°).",
@@ -46,7 +65,11 @@
     "type": "match",
     "prompt": "Pasangkan besar sudut dengan jenis sudutnya!",
     "audio_text": "Pasangkan besar sudut berikut dengan jenis sudut yang benar.",
-    "options": ["45°=Lancip", "90°=Siku-siku", "130°=Tumpul"],
+    "options": [
+      "45°=Lancip",
+      "90°=Siku-siku",
+      "130°=Tumpul"
+    ],
     "answer": "45°=Lancip|90°=Siku-siku|130°=Tumpul",
     "hint": "Kurang dari 90° = lancip, lebih dari 90° = tumpul.",
     "explanation": "45° < 90° (lancip), 90° (siku-siku), dan 130° > 90° (tumpul).",
@@ -63,6 +86,362 @@
     "answer": "27",
     "hint": "Ketiga sisinya sama panjang: 9 + 9 + 9.",
     "explanation": "Keliling segitiga sama sisi = 3 × 9 cm = 27 cm.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "segitiga"
+    }
+  },
+  {
+    "id": "mat-B-geo-01-q6",
+    "skill_id": "mat-B-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-geometri",
+    "type": "mcq",
+    "prompt": "Lihat jam pukul 02.00 di atas. Sudut terkecil yang dibentuk kedua jarum jam adalah sudut ...",
+    "audio_text": "Lihat jam pukul dua tepat di atas. Sudut terkecil kedua jarum jam adalah sudut apa?",
+    "options": [
+      "Sudut lancip",
+      "Sudut siku-siku",
+      "Sudut tumpul",
+      "Sudut lurus"
+    ],
+    "answer": "Sudut lancip",
+    "hint": "Setiap 1 angka pada jam bernilai 30 derajat. Pukul 02.00 membentuk 2 × 30° = 60° (kurang dari 90°).",
+    "explanation": "Besar sudut pukul 02.00 adalah 60°, yang kurang dari 90° sehingga disebut sudut lancip.",
+    "difficulty": 1,
+    "check": {
+      "expr": "\"Sudut lancip\"",
+      "fmt": "text"
+    },
+    "visual": {
+      "kind": "clock",
+      "hour": 2,
+      "minute": 0
+    }
+  },
+  {
+    "id": "mat-B-geo-01-q7",
+    "skill_id": "mat-B-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-geometri",
+    "type": "mcq",
+    "prompt": "Lihat jam pukul 04.00 di atas. Sudut terkecil yang dibentuk kedua jarum jam adalah sudut ...",
+    "audio_text": "Lihat jam pukul empat tepat di atas. Sudut terkecil kedua jarum jam adalah sudut apa?",
+    "options": [
+      "Sudut tumpul",
+      "Sudut lancip",
+      "Sudut siku-siku",
+      "Sudut lurus"
+    ],
+    "answer": "Sudut tumpul",
+    "hint": "Pukul 04.00 melewati 4 angka dari 12: 4 × 30° = 120° (lebih besar dari 90° dan kurang dari 180°).",
+    "explanation": "Besar sudut pukul 04.00 adalah 120°, yang lebih dari 90° sehingga disebut sudut tumpul.",
+    "difficulty": 1,
+    "check": {
+      "expr": "\"Sudut tumpul\"",
+      "fmt": "text"
+    },
+    "visual": {
+      "kind": "clock",
+      "hour": 4,
+      "minute": 0
+    }
+  },
+  {
+    "id": "mat-B-geo-01-q8",
+    "skill_id": "mat-B-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-geometri",
+    "type": "input",
+    "prompt": "Berapa banyak sudut siku-siku yang dimiliki oleh bangun datar persegi panjang?",
+    "audio_text": "Berapa banyak sudut siku-siku pada bangun datar persegi panjang?",
+    "options": [],
+    "answer": "4",
+    "hint": "Perhatikan keempat pojok buku tulis atau pintu yang berbentuk persegi panjang.",
+    "explanation": "Persegi panjang memiliki 4 sudut yang semuanya siku-siku (90°).",
+    "difficulty": 2,
+    "check": {
+      "expr": "4",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "sudut_siku"
+    }
+  },
+  {
+    "id": "mat-B-geo-01-q9",
+    "skill_id": "mat-B-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-geometri",
+    "type": "input",
+    "prompt": "Sebuah persegi panjang sisinya 12 cm. Berapa keliling persegi tersebut (dalam cm)?",
+    "audio_text": "Sebuah persegi panjang sisinya dua belas sentimeter. Berapa keliling persegi tersebut?",
+    "options": [],
+    "answer": "48",
+    "hint": "Keempat sisi persegi sama panjang, jadi hitung 4 × 12.",
+    "explanation": "Keliling persegi adalah 4 × 12 = 48 cm.",
+    "difficulty": 2,
+    "check": {
+      "expr": "4 * 12",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "persegi_panjang"
+    }
+  },
+  {
+    "id": "mat-B-geo-01-q10",
+    "skill_id": "mat-B-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-geometri",
+    "type": "mcq",
+    "prompt": "Berapa besar sudut terkecil pada jam analog saat menunjukkan pukul 03.00?",
+    "audio_text": "Berapa derajat sudut terkecil pada jam analog saat pukul tiga tepat?",
+    "options": [
+      "90 derajat",
+      "60 derajat",
+      "120 derajat",
+      "45 derajat"
+    ],
+    "answer": "90 derajat",
+    "hint": "Setiap jarak 1 angka jam bernilai 30 derajat. Dari 12 ke 3 ada 3 langkah: 3 × 30.",
+    "explanation": "Sudut pada pukul 03.00 adalah 3 × 30 = 90 derajat (sudut siku-siku).",
+    "difficulty": 2,
+    "check": {
+      "expr": "3 * 30",
+      "fmt": "unit:derajat"
+    },
+    "visual": {
+      "kind": "clock",
+      "hour": 3,
+      "minute": 0
+    }
+  },
+  {
+    "id": "mat-B-geo-01-q11",
+    "skill_id": "mat-B-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-geometri",
+    "type": "mcq",
+    "prompt": "Sebuah bangun segi enam beraturan memiliki panjang tiap sisi 7 cm. Berapa kelilingnya?",
+    "audio_text": "Segi enam beraturan panjang tiap sisinya tujuh sentimeter. Berapa kelilingnya?",
+    "options": [
+      "42 cm",
+      "35 cm",
+      "49 cm",
+      "36 cm"
+    ],
+    "answer": "42 cm",
+    "hint": "Segi enam punya 6 sisi yang sama panjang, jadi hitung 6 × 7.",
+    "explanation": "Keliling segi enam beraturan adalah 6 × 7 = 42 cm.",
+    "difficulty": 2,
+    "check": {
+      "expr": "6 * 7",
+      "fmt": "unit:cm"
+    }
+  },
+  {
+    "id": "mat-B-geo-01-q12",
+    "skill_id": "mat-B-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-geometri",
+    "type": "input",
+    "prompt": "Sebuah segitiga sama kaki panjang alasnya 10 cm dan kedua sisi lainnya masing-masing 13 cm. Berapa keliling segitiga itu (dalam cm)?",
+    "audio_text": "Segitiga sama kaki alasnya sepuluh sentimeter dan dua sisi lainnya masing-masing tiga belas sentimeter. Berapa kelilingnya?",
+    "options": [],
+    "answer": "36",
+    "hint": "Jumlahkan ketiga sisinya: 10 + 13 + 13.",
+    "explanation": "Keliling segitiga sama kaki itu adalah 10 + 13 + 13 = 36 cm.",
+    "difficulty": 2,
+    "check": {
+      "expr": "10 + 13 + 13",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "segitiga"
+    }
+  },
+  {
+    "id": "mat-B-geo-01-q13",
+    "skill_id": "mat-B-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-geometri",
+    "type": "mcq",
+    "prompt": "Bangun datar segiempat yang memiliki sepasang sisi sejajar dan dua sisi lain tidak sejajar disebut ...",
+    "audio_text": "Bangun datar segiempat yang memiliki tepat sepasang sisi sejajar disebut apa?",
+    "options": [
+      "Trapesium",
+      "Persegi",
+      "Belah ketupat",
+      "Layang-layang"
+    ],
+    "answer": "Trapesium",
+    "hint": "Ingat ciri khusus bangun datar: trapesium punya tepat satu pasang sisi yang sejajar.",
+    "explanation": "Segiempat dengan sepasang sisi sejajar disebut trapesium.",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"Trapesium\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-B-geo-01-q14",
+    "skill_id": "mat-B-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-geometri",
+    "type": "order",
+    "prompt": "Urutkan banyak sisi bangun datar berikut dari TERSEDIKIT ke TERBANYAK: segi lima (5), segitiga (3), segi delapan (8), segiempat (4)!",
+    "audio_text": "Urutkan banyak sisi 5, 3, 8, dan 4 dari yang tersedikit ke terbanyak.",
+    "options": [
+      "5",
+      "3",
+      "8",
+      "4"
+    ],
+    "answer": "3,4,5,8",
+    "hint": "Mulai dari segitiga (3 sisi), segiempat (4), segi lima (5), dan segi delapan (8).",
+    "explanation": "Urutan banyak sisi dari tersedikit adalah 3, 4, 5, 8.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sorted_asc([5, 3, 8, 4])",
+      "fmt": "list"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "segitiga"
+    }
+  },
+  {
+    "id": "mat-B-geo-01-q15",
+    "skill_id": "mat-B-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-geometri",
+    "type": "mcq",
+    "prompt": "Sebuah persegi panjang mempunyai panjang 14 cm dan lebar 9 cm. Berapa kelilingnya?",
+    "audio_text": "Persegi panjang panjangnya empat belas sentimeter dan lebar sembilan sentimeter. Berapa kelilingnya?",
+    "options": [
+      "46 cm",
+      "23 cm",
+      "38 cm",
+      "44 cm"
+    ],
+    "answer": "46 cm",
+    "hint": "Jumlahkan panjang dan lebar dulu (14 + 9 = 23), lalu kalikan 2.",
+    "explanation": "Keliling persegi panjang adalah 2 × (14 + 9) = 2 × 23 = 46 cm.",
+    "difficulty": 2,
+    "check": {
+      "expr": "2 * (14 + 9)",
+      "fmt": "unit:cm"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "persegi_panjang"
+    }
+  },
+  {
+    "id": "mat-B-geo-01-q16",
+    "skill_id": "mat-B-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-geometri",
+    "type": "input",
+    "prompt": "Lihat jam pukul 05.00 di atas. Berapa derajat besar sudut terkecil yang dibentuk kedua jarum jam (tulis angka saja)?",
+    "audio_text": "Lihat jam pukul lima tepat di atas. Berapa derajat besar sudut terkecil kedua jarum jam?",
+    "options": [],
+    "answer": "150",
+    "hint": "Setiap 1 jam pada jarum pendek bernilai 30°. Untuk pukul 05.00, hitung 5 × 30.",
+    "explanation": "Sudut pada pukul 05.00 adalah 5 × 30° = 150° (sudut tumpul).",
+    "difficulty": 3,
+    "check": {
+      "expr": "5 * 30",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "clock",
+      "hour": 5,
+      "minute": 0
+    }
+  },
+  {
+    "id": "mat-B-geo-01-q17",
+    "skill_id": "mat-B-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-geometri",
+    "type": "mcq",
+    "prompt": "Dua buah persegi identik bersisi 6 cm ditempel rapat berdampingan membentuk satu persegi panjang. Berapa keliling persegi panjang gabungan itu?",
+    "audio_text": "Dua persegi bersisi enam sentimeter ditempel berdampingan menjadi satu persegi panjang. Berapa keliling gabungannya?",
+    "options": [
+      "36 cm",
+      "48 cm",
+      "30 cm",
+      "24 cm"
+    ],
+    "answer": "36 cm",
+    "hint": "Panjang gabungannya menjadi 6 + 6 = 12 cm dan lebarnya tetap 6 cm. Hitung 2 × (12 + 6).",
+    "explanation": "Persegi panjang gabungan berukuran 12 cm × 6 cm, sehingga kelilingnya 2 × (12 + 6) = 36 cm.",
+    "difficulty": 3,
+    "check": {
+      "expr": "2 * (12 + 6)",
+      "fmt": "unit:cm"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "persegi_panjang"
+    }
+  },
+  {
+    "id": "mat-B-geo-01-q18",
+    "skill_id": "mat-B-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-geometri",
+    "type": "input",
+    "prompt": "Keliling sebuah persegi adalah 52 cm. Berapa cm panjang satu sisi persegi itu?",
+    "audio_text": "Keliling sebuah persegi adalah lima puluh dua sentimeter. Berapa sentimeter panjang satu sisinya?",
+    "options": [],
+    "answer": "13",
+    "hint": "Karena keempat sisi persegi sama panjang, bagi keliling dengan 4: 52 ÷ 4.",
+    "explanation": "Panjang satu sisi persegi adalah 52 ÷ 4 = 13 cm.",
+    "difficulty": 3,
+    "check": {
+      "expr": "52 // 4",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "persegi"
+    }
+  },
+  {
+    "id": "mat-B-geo-01-q19",
+    "skill_id": "mat-B-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-geometri",
+    "type": "order",
+    "prompt": "Urutkan besar sudut berikut dari yang TERBESAR ke TERKECIL (dalam derajat): 35, 140, 90, 65!",
+    "audio_text": "Urutkan besar sudut 35, 140, 90, dan 65 derajat dari yang terbesar ke terkecil.",
+    "options": [
+      "35",
+      "140",
+      "90",
+      "65"
+    ],
+    "answer": "140,90,65,35",
+    "hint": "Mulai dari sudut tumpul (140), lalu siku-siku (90), diikuti sudut lancip (65 dan 35).",
+    "explanation": "Urutan besar sudut dari terbesar adalah 140, 90, 65, 35.",
+    "difficulty": 3,
+    "check": {
+      "expr": "sorted_desc([35, 140, 90, 65])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-B-geo-01-q20",
+    "skill_id": "mat-B-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-geometri",
+    "type": "match",
+    "prompt": "Pasangkan bangun datar di kiri dengan ciri khususnya di kanan!",
+    "audio_text": "Pasangkan bangun datar di kiri dengan ciri khususnya di kanan.",
+    "options": [
+      "Segitiga sama sisi=3 sisi sama panjang",
+      "Persegi panjang=2 pasang sisi sejajar sama panjang",
+      "Lingkaran=Tidak memiliki titik sudut"
+    ],
+    "answer": "Segitiga sama sisi=3 sisi sama panjang|Persegi panjang=2 pasang sisi sejajar sama panjang|Lingkaran=Tidak memiliki titik sudut",
+    "hint": "Cocokkan sifat masing-masing: segitiga sama sisi (3 sisi sama), persegi panjang (2 pasang sisi sejajar), lingkaran (tanpa titik sudut).",
+    "explanation": "Pasangan yang benar sesuai ciri masing-masing bangun datar.",
+    "difficulty": 3,
+    "check": {
+      "expr": "\"Segitiga sama sisi=3 sisi sama panjang|Persegi panjang=2 pasang sisi sejajar sama panjang|Lingkaran=Tidak memiliki titik sudut\"",
+      "fmt": "text"
+    }
   }
 ]

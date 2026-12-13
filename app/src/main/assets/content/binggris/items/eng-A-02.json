@@ -14,7 +14,13 @@
     "answer": "Book=Buku|Pencil=Pensil|Bag=Tas sekolah",
     "hint": "Benda-benda ini selalu ada di dalam ransel sekolahmu.",
     "explanation": "Book adalah buku, Pencil adalah pensil, dan Bag adalah tas sekolah.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "mint",
+      "badge_text": "Classroom",
+      "subtitle": "Benda di Kelas"
+    }
   },
   {
     "id": "eng-A-02-q2",
@@ -22,8 +28,13 @@
     "cp_ref": "046/H/KR/2025:eng-A-menyimak",
     "type": "mcq",
     "prompt": "Dalam bahasa Inggris, kata \"Mother\" berarti ...",
-    "audio_text": "What does Mother mean in Indonesian?",
-    "options": ["Ibu", "Ayah", "Kakak laki-laki", "Kakek"],
+    "audio_text": "Dalam bahasa Inggris, kata Mother berarti apa? Pilih: Ibu, Ayah, Kakak laki-laki, atau Kakek.",
+    "options": [
+      "Ibu",
+      "Ayah",
+      "Kakak laki-laki",
+      "Kakek"
+    ],
     "answer": "Ibu",
     "hint": "Mother adalah orang tua perempuan kita.",
     "explanation": "Mother berarti Ibu, sedangkan Father berarti Ayah.",
@@ -35,12 +46,23 @@
     "cp_ref": "046/H/KR/2025:eng-A-menyimak",
     "type": "mcq",
     "prompt": "\"This is a ruler.\" Benda yang ditunjuk pada kalimat itu adalah ...",
-    "audio_text": "This is a ruler. What classroom object is a ruler?",
-    "options": ["Penggaris", "Penghapus", "Kursi", "Papan tulis"],
+    "audio_text": "This is a ruler. Benda yang ditunjuk pada kalimat itu adalah apa? Pilih: Penggaris, Penghapus, Kursi, atau Papan tulis.",
+    "options": [
+      "Penggaris",
+      "Penghapus",
+      "Kursi",
+      "Papan tulis"
+    ],
     "answer": "Penggaris",
     "hint": "Alat untuk mengukur panjang garis lurus di buku tulis.",
     "explanation": "Ruler berarti penggaris, Eraser berarti penghapus, dan Chair berarti kursi.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "mint",
+      "badge_text": "Classroom",
+      "subtitle": "Benda di Kelas"
+    }
   },
   {
     "id": "eng-A-02-q4",
@@ -58,5 +80,315 @@
     "hint": "Father adalah ayah, Sister saudara perempuan, Brother saudara laki-laki.",
     "explanation": "Kita menyebut Ayah = Father, saudara perempuan = Sister, dan saudara laki-laki = Brother.",
     "difficulty": 2
+  },
+  {
+    "id": "eng-A-02-q5",
+    "skill_id": "eng-A-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Arti kata \"Grandfather\" dalam bahasa Indonesia adalah ...",
+    "audio_text": "Arti kata Grandfather dalam bahasa Indonesia adalah apa? Pilih: Kakek, Nenek, Paman, atau Sepupu.",
+    "options": [
+      "Kakek",
+      "Nenek",
+      "Paman",
+      "Sepupu"
+    ],
+    "answer": "Kakek",
+    "hint": "Father berarti ayah, sedangkan Grandfather adalah ayah dari orang tua kita.",
+    "explanation": "Grandfather artinya kakek.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-02-q6",
+    "skill_id": "eng-A-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Arti kata \"Grandmother\" dalam bahasa Indonesia adalah ...",
+    "audio_text": "Arti kata Grandmother dalam bahasa Indonesia adalah apa? Pilih: Nenek, Ibu, Bibi, atau Kakek.",
+    "options": [
+      "Nenek",
+      "Ibu",
+      "Bibi",
+      "Kakek"
+    ],
+    "answer": "Nenek",
+    "hint": "Pasangan dari Grandfather.",
+    "explanation": "Grandmother artinya nenek.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-02-q7",
+    "skill_id": "eng-A-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Di kelas, kamu duduk di atas \"Chair\". Arti kata Chair adalah ...",
+    "audio_text": "Di kelas kamu duduk di atas Chair. Arti kata Chair adalah apa? Pilih: Kursi, Meja, Pintu, atau Jendela.",
+    "options": [
+      "Kursi",
+      "Meja",
+      "Pintu",
+      "Jendela"
+    ],
+    "answer": "Kursi",
+    "hint": "Benda di kelas tempat kita duduk.",
+    "explanation": "Chair artinya kursi.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "mint",
+      "badge_text": "Classroom",
+      "subtitle": "Benda di Kelas"
+    }
+  },
+  {
+    "id": "eng-A-02-q8",
+    "skill_id": "eng-A-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Kamu meletakkan buku di atas \"Table\". Arti kata Table adalah ...",
+    "audio_text": "Kamu meletakkan buku di atas Table. Arti kata Table adalah apa? Pilih: Meja, Kursi, Buku, atau Tas.",
+    "options": [
+      "Meja",
+      "Kursi",
+      "Buku",
+      "Tas"
+    ],
+    "answer": "Meja",
+    "hint": "Benda yang biasanya berpasangan dengan kursi.",
+    "explanation": "Table artinya meja.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-02-q9",
+    "skill_id": "eng-A-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Alat untuk menghapus tulisan pensil yang salah dalam bahasa Inggris adalah ...",
+    "audio_text": "Alat untuk menghapus tulisan pensil dalam bahasa Inggris adalah apa? Pilih: Eraser, Ruler, Pencil, atau Sharpener.",
+    "options": [
+      "Eraser",
+      "Ruler",
+      "Pencil",
+      "Sharpener"
+    ],
+    "answer": "Eraser",
+    "hint": "Berasal dari kata erase yang berarti menghapus.",
+    "explanation": "Eraser artinya penghapus.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-02-q10",
+    "skill_id": "eng-A-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Ibu Guru menulis pelajaran di depan kelas pada \"Whiteboard\". Arti Whiteboard adalah ...",
+    "audio_text": "Ibu Guru menulis di depan kelas pada Whiteboard. Arti Whiteboard adalah apa? Pilih: Papan tulis, Jendela, Lemari, atau Jam dinding.",
+    "options": [
+      "Papan tulis",
+      "Jendela",
+      "Lemari",
+      "Jam dinding"
+    ],
+    "answer": "Papan tulis",
+    "hint": "White artinya putih dan board artinya papan.",
+    "explanation": "Whiteboard artinya papan tulis putih.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "mint",
+      "badge_text": "Classroom",
+      "subtitle": "Benda di Kelas"
+    }
+  },
+  {
+    "id": "eng-A-02-q11",
+    "skill_id": "eng-A-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Saudara laki-laki dari ayah atau ibu kita disebut \"Uncle\". Arti Uncle adalah ...",
+    "audio_text": "Arti kata Uncle dalam bahasa Indonesia adalah apa? Pilih: Paman, Bibi, Ayah, atau Adik.",
+    "options": [
+      "Paman",
+      "Bibi",
+      "Ayah",
+      "Adik"
+    ],
+    "answer": "Paman",
+    "hint": "Sebutan untuk om atau paman.",
+    "explanation": "Uncle artinya paman.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-02-q12",
+    "skill_id": "eng-A-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Saudara perempuan dari ayah atau ibu kita disebut \"Aunt\". Arti Aunt adalah ...",
+    "audio_text": "Arti kata Aunt dalam bahasa Indonesia adalah apa? Pilih: Bibi, Nenek, Kakak, atau Paman.",
+    "options": [
+      "Bibi",
+      "Nenek",
+      "Kakak",
+      "Paman"
+    ],
+    "answer": "Bibi",
+    "hint": "Sebutan untuk tante atau bibi.",
+    "explanation": "Aunt artinya bibi.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-02-q13",
+    "skill_id": "eng-A-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan benda-benda di dalam kelas berikut dengan artinya!",
+    "audio_text": "Pasangkan benda di kelas dengan artinya: Table, Chair, dan Eraser.",
+    "options": [
+      "Table=Meja",
+      "Chair=Kursi",
+      "Eraser=Penghapus"
+    ],
+    "answer": "Table=Meja|Chair=Kursi|Eraser=Penghapus",
+    "hint": "Cocokkan meja, kursi, dan penghapus.",
+    "explanation": "Table = Meja, Chair = Kursi, dan Eraser = Penghapus.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "mint",
+      "badge_text": "Classroom",
+      "subtitle": "Benda di Kelas"
+    }
+  },
+  {
+    "id": "eng-A-02-q14",
+    "skill_id": "eng-A-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan nama anggota keluarga berikut dengan artinya!",
+    "audio_text": "Pasangkan anggota keluarga dengan artinya: Grandfather, Grandmother, dan Uncle.",
+    "options": [
+      "Grandfather=Kakek",
+      "Grandmother=Nenek",
+      "Uncle=Paman"
+    ],
+    "answer": "Grandfather=Kakek|Grandmother=Nenek|Uncle=Paman",
+    "hint": "Grandfather dan Grandmother adalah kakek dan nenek.",
+    "explanation": "Grandfather = Kakek, Grandmother = Nenek, dan Uncle = Paman.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-02-q15",
+    "skill_id": "eng-A-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "order",
+    "prompt": "Susun kata berikut menjadi kalimat \"Ini adalah ayahku\"!",
+    "audio_text": "Susun kata berikut menjadi kalimat Ini adalah ayahku: my, This, father, is.",
+    "options": [
+      "my",
+      "This",
+      "father",
+      "is"
+    ],
+    "answer": "This,is,my,father",
+    "hint": "Mulai dengan kata This lalu is.",
+    "explanation": "Kalimat yang benar adalah This is my father.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-02-q16",
+    "skill_id": "eng-A-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "order",
+    "prompt": "Susun kata berikut menjadi kalimat \"Saya punya sebuah pensil\"!",
+    "audio_text": "Susun kata berikut menjadi kalimat Saya punya sebuah pensil: a, have, pencil, I.",
+    "options": [
+      "a",
+      "have",
+      "pencil",
+      "I"
+    ],
+    "answer": "I,have,a,pencil",
+    "hint": "Mulai dengan kata I lalu have.",
+    "explanation": "Kalimat yang benar adalah I have a pencil.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-02-q17",
+    "skill_id": "eng-A-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Ibu dari ibumu dalam bahasa Inggris disebut ...",
+    "audio_text": "Ibu dari ibumu dalam bahasa Inggris disebut apa? Pilih: Grandmother, Grandfather, Sister, atau Aunt.",
+    "options": [
+      "Grandmother",
+      "Grandfather",
+      "Sister",
+      "Aunt"
+    ],
+    "answer": "Grandmother",
+    "hint": "Artinya nenek.",
+    "explanation": "Ibu dari ibu kita adalah nenek, dalam bahasa Inggris disebut Grandmother.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-A-02-q18",
+    "skill_id": "eng-A-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Benda di ruang kelas yang menempel di dinding untuk melihat waktu adalah ...",
+    "audio_text": "Benda di ruang kelas untuk melihat waktu adalah apa? Pilih: Clock, Eraser, Bag, atau Ruler.",
+    "options": [
+      "Clock",
+      "Eraser",
+      "Bag",
+      "Ruler"
+    ],
+    "answer": "Clock",
+    "hint": "Benda yang menunjukkan jam dan menit.",
+    "explanation": "Clock artinya jam dinding.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "mint",
+      "badge_text": "Classroom",
+      "subtitle": "Benda di Kelas"
+    }
+  },
+  {
+    "id": "eng-A-02-q19",
+    "skill_id": "eng-A-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Dina melihat dua buku di atas meja. Kalimat bahasa Inggris yang tepat adalah: \"There are two ... on the table.\"",
+    "audio_text": "There are two apa on the table untuk dua buku? Pilih: books, book, chair, atau eraser.",
+    "options": [
+      "books",
+      "book",
+      "chair",
+      "eraser"
+    ],
+    "answer": "books",
+    "hint": "Karena jumlahnya dua, kata book ditambah huruf s.",
+    "explanation": "Untuk jumlah lebih dari satu (two), kata benda ditambah -s menjadi books.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-A-02-q20",
+    "skill_id": "eng-A-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "order",
+    "prompt": "Susun kata berikut menjadi kalimat \"Itu adalah sebuah papan tulis\"!",
+    "audio_text": "Susun kata berikut menjadi kalimat Itu adalah sebuah papan tulis: whiteboard, is, That, a.",
+    "options": [
+      "whiteboard",
+      "is",
+      "That",
+      "a"
+    ],
+    "answer": "That,is,a,whiteboard",
+    "hint": "Mulai dari kata That lalu is lalu a.",
+    "explanation": "Kalimat yang benar adalah That is a whiteboard.",
+    "difficulty": 3
   }
 ]

@@ -6,7 +6,12 @@
     "type": "mcq",
     "prompt": "\"Yesterday, Siti ... her room before going to sleep.\" Bentuk lampau dari kata kerja beraturan 'clean' adalah ...",
     "audio_text": "Yesterday, Siti cleaned her room before going to sleep.",
-    "options": ["cleaned", "clean", "cleans", "cleaning"],
+    "options": [
+      "cleaned",
+      "clean",
+      "cleans",
+      "cleaning"
+    ],
     "answer": "cleaned",
     "hint": "Tambahkan akhiran -ed pada kata kerja beraturan (regular verb).",
     "explanation": "Clean adalah regular verb, sehingga bentuk lampaunya menjadi cleaned.",
@@ -19,7 +24,12 @@
     "type": "mcq",
     "prompt": "\"Last Sunday, my family ... to the zoo.\" Bentuk lampau dari kata kerja tak beraturan 'go' adalah ...",
     "audio_text": "Last Sunday, my family went to the zoo.",
-    "options": ["went", "goed", "goes", "going"],
+    "options": [
+      "went",
+      "goed",
+      "goes",
+      "going"
+    ],
     "answer": "went",
     "hint": "Go adalah irregular verb (kata kerja tak beraturan).",
     "explanation": "Bentuk lampau (V2) dari 'go' adalah 'went', bukan goed.",
@@ -32,11 +42,22 @@
     "type": "mcq",
     "prompt": "\"Edo ... a glass of milk this morning.\" Bentuk V2 dari kata kerja 'drink' adalah ...",
     "audio_text": "Edo drank a glass of milk this morning.",
-    "options": ["drank", "drinked", "drinks", "drinking"],
+    "options": [
+      "drank",
+      "drinked",
+      "drinks",
+      "drinking"
+    ],
     "answer": "drank",
     "hint": "Huruf i pada 'drink' berubah menjadi a pada bentuk lampaunya.",
     "explanation": "Drink → drank adalah kata kerja tak beraturan.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "sky",
+      "badge_text": "Greetings",
+      "subtitle": "Sapaan Santun"
+    }
   },
   {
     "id": "eng-C-08-q4",
@@ -45,7 +66,12 @@
     "type": "mcq",
     "prompt": "\"We ... a funny cartoon movie last night.\" Bentuk lampau dari 'watch' adalah ...",
     "audio_text": "We watched a funny cartoon movie last night.",
-    "options": ["watched", "watch", "watching", "watches"],
+    "options": [
+      "watched",
+      "watch",
+      "watching",
+      "watches"
+    ],
     "answer": "watched",
     "hint": "Watch termasuk regular verb yang cukup ditambah -ed.",
     "explanation": "Karena terjadi tadi malam (last night), kata 'watch' berubah menjadi 'watched'.",
@@ -58,7 +84,12 @@
     "type": "mcq",
     "prompt": "\"Mother ... a delicious birthday cake for me yesterday.\" Bentuk V2 dari 'make' adalah ...",
     "audio_text": "Mother made a delicious birthday cake for me yesterday.",
-    "options": ["made", "maked", "makes", "making"],
+    "options": [
+      "made",
+      "maked",
+      "makes",
+      "making"
+    ],
     "answer": "made",
     "hint": "Bentuk lampau dari make berakhiran huruf d.",
     "explanation": "Make berubah menjadi made dalam bentuk lampau.",
@@ -71,7 +102,12 @@
     "type": "mcq",
     "prompt": "\"Budi ... his bicycle to school two days ago.\" Bentuk lampau dari 'ride' adalah ...",
     "audio_text": "Budi rode his bicycle to school two days ago.",
-    "options": ["rode", "rided", "rides", "riding"],
+    "options": [
+      "rode",
+      "rided",
+      "rides",
+      "riding"
+    ],
     "answer": "rode",
     "hint": "Huruf i pada 'ride' berubah menjadi o pada bentuk V2.",
     "explanation": "Ride → rode adalah irregular verb yang berarti mengendarai atau menaiki.",
@@ -102,7 +138,12 @@
     "type": "order",
     "prompt": "Susun menjadi kalimat lampau yang benar!",
     "audio_text": "Arrange the sentence: Dayu studied English last night.",
-    "options": ["English", "Dayu", "last night.", "studied"],
+    "options": [
+      "English",
+      "Dayu",
+      "last night.",
+      "studied"
+    ],
     "answer": "Dayu,studied,English,last night.",
     "hint": "Subjek (Dayu) + kata kerja lampau (studied) + objek + keterangan waktu.",
     "explanation": "Kalimat yang benar adalah \"Dayu studied English last night.\" (Dayu belajar bahasa Inggris tadi malam.).",
@@ -115,7 +156,12 @@
     "type": "mcq",
     "prompt": "\"Siti did not ... to the market yesterday.\" Pada kalimat negatif dengan 'did not', kata kerja kembali ke bentuk ...",
     "audio_text": "Siti did not go to the market yesterday.",
-    "options": ["go", "went", "gone", "going"],
+    "options": [
+      "go",
+      "went",
+      "gone",
+      "going"
+    ],
     "answer": "go",
     "hint": "Setelah 'did not', gunakan kata kerja dasar (V1).",
     "explanation": "Karena sudah ada 'did', kata kerja setelah 'did not' kembali ke bentuk dasar yaitu 'go'.",
@@ -128,11 +174,22 @@
     "type": "mcq",
     "prompt": "\"Did Udin ... his homework last evening?\" Kalimat tanya lampau yang benar memakai kata kerja ...",
     "audio_text": "Did Udin finish his homework last evening?",
-    "options": ["finish", "finished", "finishes", "finishing"],
+    "options": [
+      "finish",
+      "finished",
+      "finishes",
+      "finishing"
+    ],
     "answer": "finish",
     "hint": "Sama seperti kalimat negatif, kalimat tanya dengan 'Did' di depan memakai V1.",
     "explanation": "Setelah 'Did + subjek', kata kerja kembali ke bentuk pertama (finish).",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "sky",
+      "badge_text": "Greetings",
+      "subtitle": "Sapaan Santun"
+    }
   },
   {
     "id": "eng-C-08-q11",
@@ -141,7 +198,12 @@
     "type": "mcq",
     "prompt": "\"Yesterday, I ... very happy because I met my old friend.\" Kata bantu lampau (to be) untuk subjek 'I' adalah ...",
     "audio_text": "Yesterday, I was very happy because I met my old friend.",
-    "options": ["was", "were", "am", "is"],
+    "options": [
+      "was",
+      "were",
+      "am",
+      "is"
+    ],
     "answer": "was",
     "hint": "Untuk subjek I, he, she, it pada masa lampau, gunakan 'was'.",
     "explanation": "Bentuk lampau dari 'am' adalah 'was'. Jadi \"I was very happy\" berarti \"Saya sangat senang\".",
@@ -154,11 +216,21 @@
     "type": "mcq",
     "prompt": "\"Beni and Lina ... at the library an hour ago.\" Kata bantu lampau yang tepat untuk subjek jamak adalah ...",
     "audio_text": "Beni and Lina were at the library an hour ago.",
-    "options": ["were", "was", "are", "been"],
+    "options": [
+      "were",
+      "was",
+      "are",
+      "been"
+    ],
     "answer": "were",
     "hint": "Beni and Lina berjumlah dua orang (jamak), setara dengan 'they'.",
     "explanation": "Subjek jamak (you, we, they) pada kalimat lampau tanpa kata kerja memakai 'were'.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
   },
   {
     "id": "eng-C-08-q13",
@@ -167,7 +239,12 @@
     "type": "mcq",
     "prompt": "Baca catatan harian: \"On Saturday, Rani helped her mother wash the dishes and swept the floor.\" Apa arti kata 'swept'?",
     "audio_text": "On Saturday, Rani helped her mother wash the dishes and swept the floor.",
-    "options": ["Menyapu", "Mengepel", "Memasak", "Melipat"],
+    "options": [
+      "Menyapu",
+      "Mengepel",
+      "Memasak",
+      "Melipat"
+    ],
     "answer": "Menyapu",
     "hint": "Swept adalah bentuk lampau dari kata kerja 'sweep'.",
     "explanation": "Sweep → swept berarti menyapu (lantai).",
@@ -216,7 +293,11 @@
     "type": "order",
     "prompt": "Susun menjadi kalimat negatif lampau yang benar!",
     "audio_text": "Arrange the negative sentence: We did not play football.",
-    "options": ["did not", "play football.", "We"],
+    "options": [
+      "did not",
+      "play football.",
+      "We"
+    ],
     "answer": "We,did not,play football.",
     "hint": "Subjek (We) + did not + kata kerja V1 + objek.",
     "explanation": "Kalimat yang benar adalah \"We did not play football.\" (Kami tidak bermain sepak bola.).",
@@ -238,7 +319,13 @@
     "answer": "Karena ia bangun kesiangan dan ketinggalan bus sekolah",
     "hint": "Cari kalimat sebelum 'so her father drove her to school'.",
     "explanation": "Maya bangun terlambat (woke up late) dan ketinggalan bus sekolah (missed the school bus), sehingga ayahnya mengantarnya.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "sky",
+      "badge_text": "Greetings",
+      "subtitle": "Sapaan Santun"
+    }
   },
   {
     "id": "eng-C-08-q18",
@@ -283,7 +370,12 @@
     "type": "order",
     "prompt": "Susun menjadi kalimat tanya lampau yang benar!",
     "audio_text": "Arrange the question: Did you visit your grandma?",
-    "options": ["visit", "Did", "your grandma?", "you"],
+    "options": [
+      "visit",
+      "Did",
+      "your grandma?",
+      "you"
+    ],
     "answer": "Did,you,visit,your grandma?",
     "hint": "Mulai dari 'Did' + subjek 'you' + kata kerja V1 'visit' + objek.",
     "explanation": "Kalimat tanya yang benar adalah \"Did you visit your grandma?\" (Apakah kamu mengunjungi nenekmu?).",

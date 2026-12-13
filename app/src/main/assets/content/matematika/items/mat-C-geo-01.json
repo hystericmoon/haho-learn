@@ -8,9 +8,13 @@
     "audio_text": "Sebuah kubus memiliki panjang rusuk lima sentimeter. Berapa volume kubus tersebut?",
     "options": [],
     "answer": "125",
-    "hint": "Volume kubus = rusuk × rusuk × rusuk.",
+    "hint": "Ingat jumlah rusuk atau sifat bangun pada soal (Sebuah kubus memiliki panjang rusuk 5 cm. Ber...), lalu hitung dengan teliti.",
     "explanation": "Volume = 5 × 5 × 5 = 125 cm³.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
+    }
   },
   {
     "id": "mat-C-geo-01-q2",
@@ -19,11 +23,20 @@
     "type": "mcq",
     "prompt": "Akuarium berbentuk balok berukuran panjang 8 dm, lebar 4 dm, dan tinggi 5 dm. Berapa volumenya?",
     "audio_text": "Balok berukuran panjang delapan desimeter, lebar empat desimeter, dan tinggi lima desimeter. Berapa volumenya?",
-    "options": ["160 dm³", "17 dm³", "80 dm³", "320 dm³"],
+    "options": [
+      "160 dm³",
+      "17 dm³",
+      "80 dm³",
+      "320 dm³"
+    ],
     "answer": "160 dm³",
-    "hint": "Volume balok = panjang × lebar × tinggi.",
+    "hint": "Perhatikan angka 8 dan 4 pada soal: volume balok = panjang × lebar × tinggi.",
     "explanation": "Volume = 8 × 4 × 5 = 32 × 5 = 160 dm³.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
+    }
   },
   {
     "id": "mat-C-geo-01-q3",
@@ -32,11 +45,20 @@
     "type": "mcq",
     "prompt": "Berapakah banyak rusuk dan titik sudut yang dimiliki bangun ruang balok?",
     "audio_text": "Berapakah banyak rusuk dan titik sudut pada bangun ruang balok?",
-    "options": ["12 rusuk dan 8 titik sudut", "8 rusuk dan 12 titik sudut", "6 rusuk dan 8 titik sudut", "12 rusuk dan 6 titik sudut"],
+    "options": [
+      "12 rusuk dan 8 titik sudut",
+      "8 rusuk dan 12 titik sudut",
+      "6 rusuk dan 8 titik sudut",
+      "12 rusuk dan 6 titik sudut"
+    ],
     "answer": "12 rusuk dan 8 titik sudut",
     "hint": "Ada 4 rusuk bawah, 4 rusuk atas, dan 4 rusuk tegak.",
     "explanation": "Balok (dan kubus) memiliki 6 sisi, 12 rusuk, dan 8 titik sudut.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
+    }
   },
   {
     "id": "mat-C-geo-01-q4",
@@ -45,7 +67,12 @@
     "type": "mcq",
     "prompt": "Pada peta berpetak, perpustakaan ada di (B, 2). Jika Butet berjalan 3 petak ke kanan (B→C→D→E) dan 2 petak ke atas (2→3→4), di mana posisi Butet sekarang?",
     "audio_text": "Mulai dari petak B koma dua, berjalan tiga petak ke kanan dan dua petak ke atas. Di petak mana posisi Butet sekarang?",
-    "options": ["(E, 4)", "(D, 4)", "(E, 5)", "(C, 4)"],
+    "options": [
+      "(E, 4)",
+      "(D, 4)",
+      "(E, 5)",
+      "(C, 4)"
+    ],
     "answer": "(E, 4)",
     "hint": "3 langkah huruf setelah B adalah C, D, E. Lalu 2 + 2 = 4.",
     "explanation": "Kolom B maju 3 langkah menjadi E, dan baris 2 naik 2 langkah menjadi 4, jadi (E, 4).",
@@ -62,6 +89,366 @@
     "answer": "4",
     "hint": "Tinggi = Volume ÷ (panjang × lebar) = 240 ÷ 60.",
     "explanation": "Luas alas = 10 × 6 = 60 cm². Tinggi = 240 ÷ 60 = 4 cm.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
+    }
+  },
+  {
+    "id": "mat-C-geo-01-q6",
+    "skill_id": "mat-C-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Sebuah kubus memiliki panjang rusuk 6 cm. Berapa volume kubus tersebut?",
+    "audio_text": "Sebuah kubus panjang rusuknya enam sentimeter. Berapa volumenya?",
+    "options": [
+      "216 cm³",
+      "36 cm³",
+      "180 cm³",
+      "256 cm³"
+    ],
+    "answer": "216 cm³",
+    "hint": "Volume kubus = rusuk × rusuk × rusuk: hitung 6 × 6 = 36, lalu 36 × 6.",
+    "explanation": "Volume kubus adalah 6 × 6 × 6 = 216 cm³.",
+    "difficulty": 1,
+    "check": {
+      "expr": "6 ** 3",
+      "fmt": "unit:cm³"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
+    }
+  },
+  {
+    "id": "mat-C-geo-01-q7",
+    "skill_id": "mat-C-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "input",
+    "prompt": "Sebuah kotak sepatu berbentuk balok berukuran panjang 10 cm, lebar 5 cm, dan tinggi 4 cm. Berapa cm³ volumenya (tulis angka saja)?",
+    "audio_text": "Balok panjang sepuluh sentimeter, lebar lima sentimeter, dan tinggi empat sentimeter. Berapa volumenya?",
+    "options": [],
+    "answer": "200",
+    "hint": "Kalikan panjang, lebar, dan tingginya: 10 × 5 × 4.",
+    "explanation": "Volume kotak sepatu adalah 10 × 5 × 4 = 200 cm³.",
+    "difficulty": 1,
+    "check": {
+      "expr": "10 * 5 * 4",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
+    }
+  },
+  {
+    "id": "mat-C-geo-01-q8",
+    "skill_id": "mat-C-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Berapa banyak sisi berbentuk persegi yang menyusun jaring-jaring sebuah kubus?",
+    "audio_text": "Berapa banyak sisi berbentuk persegi yang menyusun jaring-jaring kubus?",
+    "options": [
+      "6",
+      "4",
+      "8",
+      "12"
+    ],
+    "answer": "6",
+    "hint": "Bayangkan dadu: ada sisi atas, bawah, depan, belakang, kiri, dan kanan.",
+    "explanation": "Kubus tersusun dari 6 sisi persegi yang sama besar.",
+    "difficulty": 1,
+    "check": {
+      "expr": "6",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "persegi"
+    }
+  },
+  {
+    "id": "mat-C-geo-01-q9",
+    "skill_id": "mat-C-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Pada peta berpetak, taman berada di titik (C, 3). Jika Bima berjalan 2 petak ke kanan dan 3 petak ke atas, di titik mana Bima sekarang?",
+    "audio_text": "Pada peta berpetak, taman di C koma 3. Bima berjalan dua petak ke kanan dan tiga petak ke atas. Di titik mana Bima sekarang?",
+    "options": [
+      "(E, 6)",
+      "(D, 6)",
+      "(E, 5)",
+      "(A, 6)"
+    ],
+    "answer": "(E, 6)",
+    "hint": "Huruf C maju 2 langkah ke kanan menjadi E (C -> D -> E), dan angka 3 naik 3 menjadi 6.",
+    "explanation": "Posisi baru Bima berada di koordinat (E, 6).",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"(E, 6)\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-C-geo-01-q10",
+    "skill_id": "mat-C-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "input",
+    "prompt": "Sebuah kubus memiliki panjang rusuk 8 cm. Berapa cm³ volume kubus tersebut?",
+    "audio_text": "Kubus memiliki panjang rusuk delapan sentimeter. Berapa sentimeter kubik volumenya?",
+    "options": [],
+    "answer": "512",
+    "hint": "Hitung 8 × 8 = 64, kemudian kalikan 64 × 8.",
+    "explanation": "Volume kubus adalah 8 × 8 × 8 = 512 cm³.",
+    "difficulty": 2,
+    "check": {
+      "expr": "8 ** 3",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
+    }
+  },
+  {
+    "id": "mat-C-geo-01-q11",
+    "skill_id": "mat-C-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Sebuah bak mandi berbentuk balok berukuran panjang 12 dm, lebar 6 dm, dan tinggi 5 dm. Berapa liter volume bak mandi jika penuh (1 dm³ = 1 liter)?",
+    "audio_text": "Bak mandi balok berukuran panjang dua belas desimeter, lebar enam desimeter, dan tinggi lima desimeter. Berapa liter volumenya?",
+    "options": [
+      "360 liter",
+      "300 liter",
+      "420 liter",
+      "240 liter"
+    ],
+    "answer": "360 liter",
+    "hint": "Hitung 6 × 5 = 30 dulu supaya mudah, lalu kalikan 12 × 30.",
+    "explanation": "Volume bak mandi adalah 12 × 6 × 5 = 360 dm³ = 360 liter.",
+    "difficulty": 2,
+    "check": {
+      "expr": "12 * 6 * 5",
+      "fmt": "unit:liter"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
+    }
+  },
+  {
+    "id": "mat-C-geo-01-q12",
+    "skill_id": "mat-C-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Pada peta berpetak, sekolah ada di (F, 5). Jika Raka berjalan 4 petak ke kiri dan 2 petak ke bawah, di mana posisi Raka sekarang?",
+    "audio_text": "Sekolah di F koma 5. Raka berjalan empat petak ke kiri dan dua petak ke bawah. Di titik mana Raka sekarang?",
+    "options": [
+      "(B, 3)",
+      "(C, 3)",
+      "(B, 2)",
+      "(A, 3)"
+    ],
+    "answer": "(B, 3)",
+    "hint": "Dari huruf F mundur 4 huruf ke kiri (E, D, C, B) dan dari angka 5 turun 2 menjadi 3.",
+    "explanation": "Posisi baru Raka adalah (B, 3).",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"(B, 3)\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-C-geo-01-q13",
+    "skill_id": "mat-C-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "input",
+    "prompt": "Volume sebuah kubus adalah 343 cm³. Berapa cm panjang rusuk kubus tersebut?",
+    "audio_text": "Volume sebuah kubus adalah tiga ratus empat puluh tiga sentimeter kubik. Berapa sentimeter panjang rusuknya?",
+    "options": [],
+    "answer": "7",
+    "hint": "Cari bilangan yang jika dipangkatkan tiga hasilnya 343: coba 7 × 7 × 7.",
+    "explanation": "Karena 7 × 7 × 7 = 343, panjang rusuk kubus adalah 7 cm.",
+    "difficulty": 2,
+    "check": {
+      "expr": "7",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
+    }
+  },
+  {
+    "id": "mat-C-geo-01-q14",
+    "skill_id": "mat-C-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "order",
+    "prompt": "Urutkan volume balok berikut dari TERKECIL ke TERBESAR (dalam cm³): (6×4×5), (8×3×4), (7×5×4), (9×3×5)!",
+    "audio_text": "Urutkan volume 120, 96, 140, dan 135 dari terkecil ke terbesar.",
+    "options": [
+      "120",
+      "96",
+      "140",
+      "135"
+    ],
+    "answer": "96,120,135,140",
+    "hint": "Hitung volumenya: 8 × 3 × 4 = 96, 6 × 4 × 5 = 120, 9 × 3 × 5 = 135, dan 7 × 5 × 4 = 140.",
+    "explanation": "Urutan volume dari terkecil adalah 96, 120, 135, 140 cm³.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sorted_asc([6 * 4 * 5, 8 * 3 * 4, 7 * 5 * 4, 9 * 3 * 5])",
+      "fmt": "list"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
+    }
+  },
+  {
+    "id": "mat-C-geo-01-q15",
+    "skill_id": "mat-C-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "match",
+    "prompt": "Pasangkan ukuran kubus di kiri dengan volumenya di kanan!",
+    "audio_text": "Pasangkan panjang rusuk kubus di kiri dengan volumenya di kanan.",
+    "options": [
+      "Rusuk 3 cm=27 cm³",
+      "Rusuk 4 cm=64 cm³",
+      "Rusuk 9 cm=729 cm³"
+    ],
+    "answer": "Rusuk 3 cm=27 cm³|Rusuk 4 cm=64 cm³|Rusuk 9 cm=729 cm³",
+    "hint": "Hitung pangkat tiga tiap rusuk: 3³ = 27, 4³ = 64, dan 9³ = 729.",
+    "explanation": "Pasangan yang benar: 27 cm³, 64 cm³, dan 729 cm³.",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"Rusuk 3 cm=27 cm³|Rusuk 4 cm=64 cm³|Rusuk 9 cm=729 cm³\"",
+      "fmt": "text"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
+    }
+  },
+  {
+    "id": "mat-C-geo-01-q16",
+    "skill_id": "mat-C-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Sebuah balok mempunyai volume 480 cm³, panjang 12 cm, dan tinggi 5 cm. Berapa lebar balok itu?",
+    "audio_text": "Volume balok empat ratus delapan puluh sentimeter kubik, panjang dua belas sentimeter, dan tinggi lima sentimeter. Berapa lebarnya?",
+    "options": [
+      "8 cm",
+      "6 cm",
+      "10 cm",
+      "9 cm"
+    ],
+    "answer": "8 cm",
+    "hint": "Kalikan panjang dan tinggi dulu (12 × 5 = 60), lalu bagi volume 480 dengan 60.",
+    "explanation": "Lebar balok adalah 480 ÷ (12 × 5) = 480 ÷ 60 = 8 cm.",
+    "difficulty": 2,
+    "check": {
+      "expr": "480 // (12 * 5)",
+      "fmt": "unit:cm"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
+    }
+  },
+  {
+    "id": "mat-C-geo-01-q17",
+    "skill_id": "mat-C-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "input",
+    "prompt": "Sebuah kubus bersisi 4 cm ditempel di atas balok berukuran 10 cm × 5 cm × 4 cm. Berapa cm³ volume gabungan kedua bangun ruang itu?",
+    "audio_text": "Kubus rusuk empat sentimeter digabung dengan balok sepuluh kali lima kali empat sentimeter. Berapa volume gabungannya?",
+    "options": [],
+    "answer": "264",
+    "hint": "Hitung volume kubus (4 × 4 × 4 = 64) dan volume balok (10 × 5 × 4 = 200), lalu jumlahkan.",
+    "explanation": "Volume gabungan adalah 64 + 200 = 264 cm³.",
+    "difficulty": 3,
+    "check": {
+      "expr": "4 ** 3 + 10 * 5 * 4",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
+    }
+  },
+  {
+    "id": "mat-C-geo-01-q18",
+    "skill_id": "mat-C-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "mcq",
+    "prompt": "Sebuah akuarium balok berukuran panjang 10 dm, lebar 5 dm, dan tinggi 6 dm baru terisi air setengahnya. Berapa liter air di dalam akuarium itu?",
+    "audio_text": "Akuarium berukuran sepuluh kali lima kali enam desimeter terisi air setengahnya. Berapa liter air di dalamnya?",
+    "options": [
+      "150 liter",
+      "300 liter",
+      "200 liter",
+      "120 liter"
+    ],
+    "answer": "150 liter",
+    "hint": "Hitung volume penuh dulu (10 × 5 × 6 = 300 liter), lalu bagi 2 karena hanya terisi setengah.",
+    "explanation": "Volume penuh 300 liter, jadi setengahnya adalah 300 ÷ 2 = 150 liter.",
+    "difficulty": 3,
+    "check": {
+      "expr": "(10 * 5 * 6) // 2",
+      "fmt": "unit:liter"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
+    }
+  },
+  {
+    "id": "mat-C-geo-01-q19",
+    "skill_id": "mat-C-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "order",
+    "prompt": "Urutkan volume kubus berikut dari TERBESAR ke TERKECIL: rusuk 5 cm, rusuk 7 cm, rusuk 4 cm, rusuk 6 cm!",
+    "audio_text": "Urutkan volume kubus 125, 343, 64, dan 216 dari terbesar ke terkecil.",
+    "options": [
+      "125",
+      "343",
+      "64",
+      "216"
+    ],
+    "answer": "343,216,125,64",
+    "hint": "Hitung volumenya: 7³ = 343, 6³ = 216, 5³ = 125, dan 4³ = 64.",
+    "explanation": "Urutan volume dari terbesar ke terkecil adalah 343, 216, 125, 64 cm³.",
+    "difficulty": 3,
+    "check": {
+      "expr": "sorted_desc([5 ** 3, 7 ** 3, 4 ** 3, 6 ** 3])",
+      "fmt": "list"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
+    }
+  },
+  {
+    "id": "mat-C-geo-01-q20",
+    "skill_id": "mat-C-geo-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-geometri",
+    "type": "match",
+    "prompt": "Pasangkan unsur bangun ruang di kiri dengan jumlahnya di kanan!",
+    "audio_text": "Pasangkan unsur bangun ruang di kiri dengan jumlahnya di kanan.",
+    "options": [
+      "Jumlah rusuk kubus=12 buah",
+      "Jumlah titik sudut balok=8 buah",
+      "Jumlah sisi balok=6 buah"
+    ],
+    "answer": "Jumlah rusuk kubus=12 buah|Jumlah titik sudut balok=8 buah|Jumlah sisi balok=6 buah",
+    "hint": "Ingat ciri kubus dan balok: 6 sisi, 8 titik sudut, dan 12 rusuk.",
+    "explanation": "Pasangan yang benar: 12 rusuk, 8 titik sudut, dan 6 sisi.",
+    "difficulty": 3,
+    "check": {
+      "expr": "\"Jumlah rusuk kubus=12 buah|Jumlah titik sudut balok=8 buah|Jumlah sisi balok=6 buah\"",
+      "fmt": "text"
+    }
   }
 ]

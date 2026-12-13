@@ -5,13 +5,24 @@
     "cp_ref": "046/H/KR/2025:mat-A-bilangan",
     "type": "mcq",
     "prompt": "Hitunglah: 7 + 5 = ...",
-    "audio_text": "Berapa hasil dari tujuh ditambah lima? Mulai dari tujuh lalu lompat maju lima langkah.",
-    "options": ["12", "11", "13", "10"],
+    "audio_text": "Berapa hasil dari tujuh ditambah lima? Mulai dari tujuh lalu lompat maju lima langkah. Pilihannya: 12, 11, 13, atau 10.",
+    "options": [
+      "12",
+      "11",
+      "13",
+      "10"
+    ],
     "answer": "12",
     "hint": "Mulai dari 7, lalu hitung maju 5 langkah: 8, 9, 10, 11, 12.",
     "explanation": "7 + 3 = 10, lalu ditambah sisa 2 menjadi 12.",
     "difficulty": 1,
-    "visual": { "kind": "number_line", "start": 0, "end": 15, "mark": 7, "jump": 5 }
+    "visual": {
+      "kind": "number_line",
+      "start": 0,
+      "end": 15,
+      "mark": 7,
+      "jump": 5
+    }
   },
   {
     "id": "mat-A-bil-02-q2",
@@ -25,7 +36,13 @@
     "hint": "Lengkapi 9 menjadi 10 dengan 1, lalu tambahkan sisa 5.",
     "explanation": "9 + 6 = 9 + 1 + 5 = 10 + 5 = 15 pensil.",
     "difficulty": 1,
-    "visual": { "kind": "number_line", "start": 5, "end": 20, "mark": 9, "jump": 6 }
+    "visual": {
+      "kind": "number_line",
+      "start": 5,
+      "end": 20,
+      "mark": 9,
+      "jump": 6
+    }
   },
   {
     "id": "mat-A-bil-02-q3",
@@ -33,13 +50,24 @@
     "cp_ref": "046/H/KR/2025:mat-A-bilangan",
     "type": "mcq",
     "prompt": "Di meja ada 14 jeruk. Dimakan 6 jeruk. Berapa sisa jeruk sekarang?",
-    "audio_text": "Di meja ada empat belas jeruk. Dimakan enam jeruk. Berapa sisa jeruk sekarang?",
-    "options": ["8", "9", "7", "10"],
+    "audio_text": "Di meja ada empat belas jeruk. Dimakan enam jeruk. Berapa sisa jeruk sekarang? Pilihannya: 8, 9, 7, atau 10.",
+    "options": [
+      "8",
+      "9",
+      "7",
+      "10"
+    ],
     "answer": "8",
     "hint": "Hitung mundur 6 langkah dari 14 pada garis bilangan.",
     "explanation": "14 - 4 = 10, lalu dikurangi sisa 2 menjadi 8 jeruk.",
     "difficulty": 2,
-    "visual": { "kind": "number_line", "start": 0, "end": 16, "mark": 14, "jump": -6 }
+    "visual": {
+      "kind": "number_line",
+      "start": 0,
+      "end": 16,
+      "mark": 14,
+      "jump": -6
+    }
   },
   {
     "id": "mat-A-bil-02-q4",
@@ -61,10 +89,386 @@
     "type": "match",
     "prompt": "Pasangkan penjumlahan di kiri dengan hasilnya di kanan!",
     "audio_text": "Pasangkan setiap penjumlahan dengan hasil yang benar.",
-    "options": ["6 + 5=11", "8 + 7=15", "9 + 9=18"],
+    "options": [
+      "6 + 5=11",
+      "8 + 7=15",
+      "9 + 9=18"
+    ],
     "answer": "6 + 5=11|8 + 7=15|9 + 9=18",
     "hint": "Hitung satu per satu mulai dari yang paling mudah.",
     "explanation": "6 + 5 = 11, 8 + 7 = 15, dan 9 + 9 = 18.",
     "difficulty": 2
+  },
+  {
+    "id": "mat-A-bil-02-q6",
+    "skill_id": "mat-A-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah dengan bantuan garis bilangan di atas: 8 + 4 = ...",
+    "audio_text": "Hitunglah dengan garis bilangan: delapan ditambah empat sama dengan berapa? Pilihannya: 12, 11, 13, atau 14.",
+    "options": [
+      "12",
+      "11",
+      "13",
+      "14"
+    ],
+    "answer": "12",
+    "hint": "Mulai dari titik 8 pada garis bilangan, lalu lompat maju 4 langkah: 9, 10, 11, 12.",
+    "explanation": "Dari 8 maju 4 langkah sampai di 12, jadi 8 + 4 = 12.",
+    "difficulty": 1,
+    "check": {
+      "expr": "8 + 4",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "number_line",
+      "start": 0,
+      "end": 15,
+      "mark": 8,
+      "jump": 4
+    }
+  },
+  {
+    "id": "mat-A-bil-02-q7",
+    "skill_id": "mat-A-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Hitunglah: 6 + 7 = ...",
+    "audio_text": "Berapakah hasil dari enam ditambah tujuh?",
+    "options": [],
+    "answer": "13",
+    "hint": "Pecah 7 menjadi 4 + 3 supaya 6 + 4 = 10, lalu tambah 3.",
+    "explanation": "Hasil 6 + 7 = 13.",
+    "difficulty": 1,
+    "check": {
+      "expr": "6 + 7",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "number_line",
+      "start": 0,
+      "end": 16,
+      "mark": 6,
+      "jump": 7
+    }
+  },
+  {
+    "id": "mat-A-bil-02-q8",
+    "skill_id": "mat-A-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Lihat garis bilangan di atas. Hitunglah: 13 - 5 = ...",
+    "audio_text": "Lihat garis bilangan. Tiga belas dikurangi lima sama dengan berapa? Pilihannya: 8, 7, 9, atau 6.",
+    "options": [
+      "8",
+      "7",
+      "9",
+      "6"
+    ],
+    "answer": "8",
+    "hint": "Mulai dari 13 lalu lompat mundur 5 langkah: 12, 11, 10, 9, 8.",
+    "explanation": "Dari 13 mundur 5 langkah berhenti di 8, jadi 13 - 5 = 8.",
+    "difficulty": 1,
+    "check": {
+      "expr": "13 - 5",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "number_line",
+      "start": 0,
+      "end": 16,
+      "mark": 13,
+      "jump": -5
+    }
+  },
+  {
+    "id": "mat-A-bil-02-q9",
+    "skill_id": "mat-A-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Lani punya 8 jepit rambut. Ibu membelikan 9 jepit rambut lagi. Berapa jepit rambut Lani sekarang?",
+    "audio_text": "Lani punya delapan jepit rambut. Ibu membelikan sembilan jepit rambut lagi. Berapa jepit rambut Lani sekarang? Pilihannya: 17, 16, 18, atau 15.",
+    "options": [
+      "17",
+      "16",
+      "18",
+      "15"
+    ],
+    "answer": "17",
+    "hint": "Lengkapi 9 menjadi 10 dengan meminjam 1 dari 8: 10 + 7.",
+    "explanation": "Jumlah jepit rambut Lani adalah 8 + 9 = 17 buah.",
+    "difficulty": 2,
+    "check": {
+      "expr": "8 + 9",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "number_line",
+      "start": 5,
+      "end": 20,
+      "mark": 8,
+      "jump": 9
+    }
+  },
+  {
+    "id": "mat-A-bil-02-q10",
+    "skill_id": "mat-A-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Di keranjang ada 15 buah salak. Sebanyak 7 salak dimakan keluarga. Berapa sisa salak di keranjang?",
+    "audio_text": "Di keranjang ada lima belas buah salak. Tujuh salak dimakan keluarga. Berapa sisa salak di keranjang?",
+    "options": [],
+    "answer": "8",
+    "hint": "Kurangi 15 dengan 5 dulu menjadi 10, lalu kurangi 2 lagi.",
+    "explanation": "Sisa salak adalah 15 - 7 = 8 buah.",
+    "difficulty": 2,
+    "check": {
+      "expr": "15 - 7",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "number_line",
+      "start": 0,
+      "end": 18,
+      "mark": 15,
+      "jump": -7
+    }
+  },
+  {
+    "id": "mat-A-bil-02-q11",
+    "skill_id": "mat-A-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah: 11 + 8 = ...",
+    "audio_text": "Berapakah hasil sebelas ditambah delapan? Pilihannya: 19, 18, 20, atau 17.",
+    "options": [
+      "19",
+      "18",
+      "20",
+      "17"
+    ],
+    "answer": "19",
+    "hint": "Simpan 10 dari 11, lalu jumlahkan satuannya: 1 + 8 = 9, gabungkan dengan 10.",
+    "explanation": "Hasil 11 + 8 = 19.",
+    "difficulty": 2,
+    "check": {
+      "expr": "11 + 8",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "number_line",
+      "start": 5,
+      "end": 20,
+      "mark": 11,
+      "jump": 8
+    }
+  },
+  {
+    "id": "mat-A-bil-02-q12",
+    "skill_id": "mat-A-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Di rak kelas ada 16 buku dongeng. Dipinjam teman sebanyak 9 buku. Berapa buku yang masih di rak?",
+    "audio_text": "Di rak kelas ada enam belas buku dongeng. Dipinjam teman sembilan buku. Berapa buku yang masih di rak? Pilihannya: 7, 6, 8, atau 5.",
+    "options": [
+      "7",
+      "6",
+      "8",
+      "5"
+    ],
+    "answer": "7",
+    "hint": "Mulai dari 16, mundur 6 ke 10, lalu mundur 3 lagi.",
+    "explanation": "Buku yang tersisa di rak adalah 16 - 9 = 7 buku.",
+    "difficulty": 2,
+    "check": {
+      "expr": "16 - 9",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "number_line",
+      "start": 0,
+      "end": 18,
+      "mark": 16,
+      "jump": -9
+    }
+  },
+  {
+    "id": "mat-A-bil-02-q13",
+    "skill_id": "mat-A-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "order",
+    "prompt": "Urutkan hasil hitung berikut dari yang TERKECIL ke TERBESAR: 14 - 8, 5 + 6, 17 - 9, 9 + 5!",
+    "audio_text": "Urutkan hasil hitung enam, delapan, sebelas, dan empat belas dari yang terkecil ke terbesar.",
+    "options": [
+      "11",
+      "6",
+      "14",
+      "8"
+    ],
+    "answer": "6,8,11,14",
+    "hint": "Hitung tiap soal: 14 - 8 = 6, 17 - 9 = 8, 5 + 6 = 11, dan 9 + 5 = 14, lalu urutkan dari 6.",
+    "explanation": "Urutan hasilnya dari terkecil adalah 6, 8, 11, 14.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sorted_asc([14 - 8, 5 + 6, 17 - 9, 9 + 5])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-A-bil-02-q14",
+    "skill_id": "mat-A-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Edo membawa 12 balon. Saat di taman, 4 balon meletus. Berapa balon Edo yang tersisa?",
+    "audio_text": "Edo membawa dua belas balon. Empat balon meletus. Berapa balon Edo yang tersisa?",
+    "options": [],
+    "answer": "8",
+    "hint": "Mulai dari 12, hitung mundur 4 langkah: 11, 10, 9, 8.",
+    "explanation": "Sisa balon Edo adalah 12 - 4 = 8 balon.",
+    "difficulty": 2,
+    "check": {
+      "expr": "12 - 4",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "number_line",
+      "start": 0,
+      "end": 15,
+      "mark": 12,
+      "jump": -4
+    }
+  },
+  {
+    "id": "mat-A-bil-02-q15",
+    "skill_id": "mat-A-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Hitunglah hasil pengurangan: 20 - 7 = ...",
+    "audio_text": "Berapa hasil dua puluh dikurangi tujuh? Pilihannya: 13, 12, 14, atau 15.",
+    "options": [
+      "13",
+      "12",
+      "14",
+      "15"
+    ],
+    "answer": "13",
+    "hint": "Ingat pasangan 10: 10 - 7 = 3, jadi 20 - 7 = 10 + 3.",
+    "explanation": "Hasil 20 - 7 = 13.",
+    "difficulty": 2,
+    "check": {
+      "expr": "20 - 7",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "number_line",
+      "start": 5,
+      "end": 20,
+      "mark": 20,
+      "jump": -7
+    }
+  },
+  {
+    "id": "mat-A-bil-02-q16",
+    "skill_id": "mat-A-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Udin punya 6 kelereng, lalu mendapat 7 kelereng lagi, tetapi 4 kelereng diberikan ke adiknya. Berapa kelereng Udin sekarang?",
+    "audio_text": "Udin punya enam kelereng, mendapat tujuh kelereng lagi, lalu empat diberikan ke adiknya. Berapa kelereng Udin sekarang? Pilihannya: 9, 8, 10, atau 11.",
+    "options": [
+      "9",
+      "8",
+      "10",
+      "11"
+    ],
+    "answer": "9",
+    "hint": "Hitung dulu 6 + 7 = 13, kemudian kurangi 4 kelereng yang diberikan.",
+    "explanation": "Mula-mula 6 + 7 = 13, lalu 13 - 4 = 9 kelereng.",
+    "difficulty": 3,
+    "check": {
+      "expr": "6 + 7 - 4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-02-q17",
+    "skill_id": "mat-A-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "input",
+    "prompt": "Di piring ada 19 kue lapis. Dimakan Dayu 5 kue dan dimakan Siti 6 kue. Berapa sisa kue lapis di piring?",
+    "audio_text": "Di piring ada sembilan belas kue lapis. Dimakan Dayu lima kue dan dimakan Siti enam kue. Berapa sisa kue lapis?",
+    "options": [],
+    "answer": "8",
+    "hint": "Kurangi 19 dengan 5 dulu (14), lalu kurangi 6 lagi.",
+    "explanation": "Sisa kue lapis adalah 19 - 5 = 14, lalu 14 - 6 = 8 kue.",
+    "difficulty": 3,
+    "check": {
+      "expr": "19 - 5 - 6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-bil-02-q18",
+    "skill_id": "mat-A-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "mcq",
+    "prompt": "Pasangan bilangan manakah yang jika dijumlahkan hasilnya tepat 16?",
+    "audio_text": "Pasangan bilangan manakah yang jika dijumlahkan hasilnya tepat enam belas? Pilihannya: 9 + 7, 8 + 7, 9 + 6, atau 6 + 8.",
+    "options": [
+      "9 + 7",
+      "8 + 7",
+      "9 + 6",
+      "6 + 8"
+    ],
+    "answer": "9 + 7",
+    "hint": "Coba hitung satu per satu: 8 + 7 = 15, 9 + 6 = 15, 6 + 8 = 14, dan 9 + 7 = 16.",
+    "explanation": "Penjumlahan yang hasilnya 16 adalah 9 + 7.",
+    "difficulty": 3,
+    "check": {
+      "expr": "\"9 + 7\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-bil-02-q19",
+    "skill_id": "mat-A-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "match",
+    "prompt": "Pasangkan setiap pengurangan di kiri dengan hasilnya di kanan!",
+    "audio_text": "Pasangkan setiap pengurangan di kiri dengan hasilnya di kanan.",
+    "options": [
+      "17 - 8=9",
+      "19 - 6=13",
+      "20 - 9=11"
+    ],
+    "answer": "17 - 8=9|19 - 6=13|20 - 9=11",
+    "hint": "Hitung satu per satu: 17 - 8 = 9, 19 - 6 = 13, dan 20 - 9 = 11.",
+    "explanation": "Pasangan yang benar: 17 - 8 = 9, 19 - 6 = 13, dan 20 - 9 = 11.",
+    "difficulty": 3,
+    "check": {
+      "expr": "\"17 - 8=9|19 - 6=13|20 - 9=11\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-bil-02-q20",
+    "skill_id": "mat-A-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-bilangan",
+    "type": "order",
+    "prompt": "Urutkan hasil hitung berikut dari yang TERBESAR ke TERKECIL: 8 + 9, 20 - 8, 19 - 4, 7 + 3!",
+    "audio_text": "Urutkan hasil hitung tujuh belas, dua belas, lima belas, dan sepuluh dari yang terbesar ke terkecil.",
+    "options": [
+      "12",
+      "17",
+      "10",
+      "15"
+    ],
+    "answer": "17,15,12,10",
+    "hint": "Hitung hasilnya dulu: 8 + 9 = 17, 19 - 4 = 15, 20 - 8 = 12, 7 + 3 = 10, lalu urutkan dari 17.",
+    "explanation": "Urutan dari terbesar ke terkecil adalah 17, 15, 12, 10.",
+    "difficulty": 3,
+    "check": {
+      "expr": "sorted_desc([8 + 9, 20 - 8, 19 - 4, 7 + 3])",
+      "fmt": "list"
+    }
   }
 ]

@@ -6,11 +6,20 @@
     "type": "order",
     "prompt": "Urutkan 4 planet dalam (planet berbatu) mulai dari yang paling dekat dengan Matahari!",
     "audio_text": "Urutkan empat planet dalam mulai dari yang paling dekat dengan Matahari.",
-    "options": ["Bumi", "Merkurius", "Mars", "Venus"],
+    "options": [
+      "Bumi",
+      "Merkurius",
+      "Mars",
+      "Venus"
+    ],
     "answer": "Merkurius,Venus,Bumi,Mars",
     "hint": "Merkurius paling dekat, lalu Venus, kemudian planet tempat tinggal kita, dan planet merah Mars.",
     "explanation": "Urutan planet dalam dari Matahari adalah Merkurius, Venus, Bumi, dan Mars.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "tata_surya"
+    }
   },
   {
     "id": "ipas-C-03-q2",
@@ -28,7 +37,11 @@
     "answer": "Rotasi Bumi pada porosnya",
     "hint": "Bumi berputar pada porosnya setiap 24 jam sekali.",
     "explanation": "Rotasi Bumi selama 24 jam menyebabkan pergantian siang-malam dan pembagian zona waktu seperti WIB, WITA, dan WIT.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "cuaca_siang_malam"
+    }
   },
   {
     "id": "ipas-C-03-q3",
@@ -46,7 +59,11 @@
     "answer": "Pergantian musim dan penentuan kalender Masehi",
     "hint": "Revolusi Bumi ditempuh dalam satu tahun kalender.",
     "explanation": "Revolusi Bumi dengan kemiringan sumbu 23,5 derajat mengakibatkan pergantian musim dan menjadi dasar kalender Masehi.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "tata_surya"
+    }
   },
   {
     "id": "ipas-C-03-q4",
@@ -55,10 +72,354 @@
     "type": "mcq",
     "prompt": "Planet terbesar dalam Tata Surya kita yang sebagian besar tersusun atas gas adalah ...",
     "audio_text": "Planet terbesar dalam Tata Surya kita yang sebagian besar tersusun atas gas adalah?",
-    "options": ["Yupiter", "Saturnus", "Merkurius", "Neptunus"],
+    "options": [
+      "Yupiter",
+      "Saturnus",
+      "Merkurius",
+      "Neptunus"
+    ],
     "answer": "Yupiter",
     "hint": "Planet kelima dari Matahari dan paling raksasa ukurannya.",
     "explanation": "Yupiter adalah planet terbesar di Tata Surya, diikuti oleh Saturnus yang terkenal dengan cincinnya.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
+  },
+  {
+    "id": "ipas-C-03-q5",
+    "skill_id": "ipas-C-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Pusat Tata Surya yang berupa bintang raksasa dan memancarkan cahaya serta panas sendiri adalah ...",
+    "audio_text": "Pusat Tata Surya yang berupa bintang raksasa dan memancarkan cahaya serta panas sendiri adalah apa?",
+    "options": [
+      "Matahari",
+      "Bumi",
+      "Bulan",
+      "Komet"
+    ],
+    "answer": "Matahari",
+    "hint": "Semua planet beredar mengelilingi benda langit ini karena gaya gravitasinya yang besar.",
+    "explanation": "Matahari adalah satu-satunya bintang di Tata Surya kita yang menghasilkan cahaya sendiri, sedangkan planet dan bulan hanya memantulkan cahayanya.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "tata_surya"
+    }
+  },
+  {
+    "id": "ipas-C-03-q6",
+    "skill_id": "ipas-C-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Satelit alami milik Bumi yang terus beredar mengelilingi Bumi dan ikut mengitari Matahari adalah ...",
+    "audio_text": "Satelit alami milik Bumi yang terus beredar mengelilingi Bumi adalah apa?",
+    "options": [
+      "Bulan",
+      "Venus",
+      "Mars",
+      "Asteroid"
+    ],
+    "answer": "Bulan",
+    "hint": "Tampak bersinar di langit malam dengan bentuk berubah-ubah dari sabit ke purnama.",
+    "explanation": "Bulan adalah satelit alami Bumi yang memantulkan cahaya Matahari dan memengaruhi pasang surut air laut.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "tata_surya"
+    }
+  },
+  {
+    "id": "ipas-C-03-q7",
+    "skill_id": "ipas-C-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Planet keenam dari Matahari yang sangat terkenal karena memiliki cincin megah tersusun dari es dan batuan adalah ...",
+    "audio_text": "Planet keenam dari Matahari yang terkenal memiliki cincin megah dari es dan batuan adalah apa?",
+    "options": [
+      "Saturnus",
+      "Merkurius",
+      "Mars",
+      "Venus"
+    ],
+    "answer": "Saturnus",
+    "hint": "Letaknya tepat setelah planet Yupiter.",
+    "explanation": "Saturnus memiliki sistem cincin paling lebar dan terang sehingga mudah diamati lewat teleskop.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "tata_surya"
+    }
+  },
+  {
+    "id": "ipas-C-03-q8",
+    "skill_id": "ipas-C-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Benda langit kecil tersusun atas es, debu, dan gas yang tampak memiliki ekor panjang bercahaya saat mendekati Matahari adalah ...",
+    "audio_text": "Benda langit tersusun atas es dan debu yang memiliki ekor panjang saat mendekati Matahari adalah apa?",
+    "options": [
+      "Komet",
+      "Meteor",
+      "Asteroid",
+      "Satelit"
+    ],
+    "answer": "Komet",
+    "hint": "Ekornya selalu mengarah menjauhi Matahari karena dorongan angin surya.",
+    "explanation": "Komet sering disebut bintang berekor, padahal bukan bintang melainkan gumpalan es dan debu yang menguap dekat Matahari.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
+  },
+  {
+    "id": "ipas-C-03-q9",
+    "skill_id": "ipas-C-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Matahari tampak terbit dari arah timur dan bergerak ke barat setiap hari karena arah rotasi Bumi berputar dari ...",
+    "audio_text": "Matahari tampak terbit di timur dan terbenam di barat setiap hari karena Bumi berotasi dari arah mana ke mana?",
+    "options": [
+      "Barat ke timur",
+      "Timur ke barat",
+      "Utara ke selatan",
+      "Selatan ke utara"
+    ],
+    "answer": "Barat ke timur",
+    "hint": "Gerak semu harian Matahari berlawanan arah dengan putaran Bumi.",
+    "explanation": "Karena Bumi berotasi dari barat ke timur, wilayah timur seperti Papua lebih dahulu menerima sinar pagi daripada Sumatra.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "tata_surya"
+    }
+  },
+  {
+    "id": "ipas-C-03-q10",
+    "skill_id": "ipas-C-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Jika di Jakarta menunjukkan pukul 07.00 WIB, maka waktu di Jayapura (WIT) yang berada dua zona lebih ke timur menunjukkan pukul ...",
+    "audio_text": "Jika di Jakarta menunjukkan pukul tujuh waktu Indonesia barat, maka di Jayapura waktu Indonesia timur menunjukkan pukul berapa?",
+    "options": [
+      "Pukul 09.00 WIT",
+      "Pukul 05.00 WIT",
+      "Pukul 06.00 WIT",
+      "Pukul 12.00 WIT"
+    ],
+    "answer": "Pukul 09.00 WIT",
+    "hint": "Setiap berpindah satu zona waktu ke timur di Indonesia, waktu bertambah satu jam.",
+    "explanation": "Selisih WIB ke WITA adalah 1 jam, dan WIB ke WIT adalah 2 jam lebih awal.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
+  },
+  {
+    "id": "ipas-C-03-q11",
+    "skill_id": "ipas-C-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Sabuk asteroid yang berisi ribuan batuan angkasa terletak di antara orbit planet ...",
+    "audio_text": "Sabuk asteroid di Tata Surya terletak di antara orbit dua planet mana?",
+    "options": [
+      "Mars dan Yupiter",
+      "Merkurius dan Venus",
+      "Bumi dan Mars",
+      "Uranus dan Neptunus"
+    ],
+    "answer": "Mars dan Yupiter",
+    "hint": "Sabuk ini memisahkan kelompok empat planet dalam yang berbatu dengan planet luar raksasa.",
+    "explanation": "Sabuk asteroid berada di antara lintasan Mars dan Yupiter, menjadi batas antara planet dalam dan planet luar.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "tata_surya"
+    }
+  },
+  {
+    "id": "ipas-C-03-q12",
+    "skill_id": "ipas-C-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan planet Tata Surya dengan julukan atau ciri utamanya!",
+    "audio_text": "Pasangkan planet Tata Surya dengan julukan atau ciri utamanya.",
+    "options": [
+      "Venus=Planet paling terang yang tampak saat fajar dan senja",
+      "Mars=Planet merah akibat debu kaya besi di permukaannya",
+      "Bumi=Satu-satunya planet dengan air cair melimpah dan kehidupan",
+      "Neptunus=Planet terjauh dari Matahari berwarna biru gelap"
+    ],
+    "answer": "Venus=Planet paling terang yang tampak saat fajar dan senja|Mars=Planet merah akibat debu kaya besi di permukaannya|Bumi=Satu-satunya planet dengan air cair melimpah dan kehidupan|Neptunus=Planet terjauh dari Matahari berwarna biru gelap",
+    "hint": "Ingat ciri warna dan kedudukan tiap planet tersebut.",
+    "explanation": "Setiap planet memiliki ciri unik yang membedakannya dalam susunan Tata Surya.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "tata_surya"
+    }
+  },
+  {
+    "id": "ipas-C-03-q13",
+    "skill_id": "ipas-C-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan gerakan benda langit dengan dampak utamanya yang dapat kita rasakan!",
+    "audio_text": "Pasangkan gerakan benda langit dengan dampak utamanya yang dapat kita rasakan.",
+    "options": [
+      "Rotasi Bumi=Pergantian siang malam dan pembagian zona waktu",
+      "Revolusi Bumi=Pergantian musim dan tahun kalender Masehi",
+      "Revolusi Bulan mengelilingi Bumi=Perubahan bentuk kenampakan fase Bulan",
+      "Gravitasi Bulan dan Matahari=Pasang naik dan pasang surut air laut"
+    ],
+    "answer": "Rotasi Bumi=Pergantian siang malam dan pembagian zona waktu|Revolusi Bumi=Pergantian musim dan tahun kalender Masehi|Revolusi Bulan mengelilingi Bumi=Perubahan bentuk kenampakan fase Bulan|Gravitasi Bulan dan Matahari=Pasang naik dan pasang surut air laut",
+    "hint": "Bedakan akibat putaran Bumi pada porosnya dengan peredaran Bumi dan Bulan.",
+    "explanation": "Keteraturan rotasi dan revolusi benda langit menunjukkan ketelitian aturan alam ciptaan Allah.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-03-q14",
+    "skill_id": "ipas-C-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan istilah batuan luar angkasa dengan posisinya saat melintas menuju Bumi!",
+    "audio_text": "Pasangkan istilah batuan luar angkasa dengan posisinya saat melintas menuju Bumi.",
+    "options": [
+      "Meteoroid=Batuan kecil yang masih melayang di ruang angkasa",
+      "Meteor=Batuan yang bergesekan dan berpijar habis di atmosfer",
+      "Meteorit=Sisa batuan luar angkasa yang berhasil jatuh ke permukaan Bumi"
+    ],
+    "answer": "Meteoroid=Batuan kecil yang masih melayang di ruang angkasa|Meteor=Batuan yang bergesekan dan berpijar habis di atmosfer|Meteorit=Sisa batuan luar angkasa yang berhasil jatuh ke permukaan Bumi",
+    "hint": "Perhatikan tahapnya: di angkasa, di atmosfer, lalu sampai di tanah.",
+    "explanation": "Atmosfer Bumi melindungi kita dengan membakar sebagian besar meteoroid menjadi meteor sebelum mencapai tanah.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-03-q15",
+    "skill_id": "ipas-C-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan 4 planet luar (planet raksasa gas dan es) mulai dari yang paling dekat dengan Matahari!",
+    "audio_text": "Urutkan empat planet luar mulai dari yang paling dekat dengan Matahari.",
+    "options": [
+      "Neptunus",
+      "Saturnus",
+      "Yupiter",
+      "Uranus"
+    ],
+    "answer": "Yupiter,Saturnus,Uranus,Neptunus",
+    "hint": "Mulai dari planet terbesar setelah sabuk asteroid hingga planet paling ujung.",
+    "explanation": "Keempat planet luar secara berurutan dari Matahari adalah Yupiter, Saturnus, Uranus, dan Neptunus.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
+  },
+  {
+    "id": "ipas-C-03-q16",
+    "skill_id": "ipas-C-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan perubahan fase kenampakan Bulan dari awal bulan Hijriah hingga tengah bulan!",
+    "audio_text": "Urutkan perubahan fase kenampakan Bulan dari awal bulan Hijriah hingga tengah bulan.",
+    "options": [
+      "Bulan purnama bulat penuh",
+      "Bulan mati (gelap)",
+      "Bulan separuh",
+      "Bulan sabit awal"
+    ],
+    "answer": "Bulan mati (gelap),Bulan sabit awal,Bulan separuh,Bulan purnama bulat penuh",
+    "hint": "Dimulai saat Bulan belum terlihat lalu muncul sabit tipis hingga bulat penuh.",
+    "explanation": "Fase Bulan berubah teratur mengikuti sudut pantulan cahaya Matahari selama Bulan mengitari Bumi.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "cuaca_siang_malam"
+    }
+  },
+  {
+    "id": "ipas-C-03-q17",
+    "skill_id": "ipas-C-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Gerhana Matahari total terjadi pada siang hari ketika posisi benda langit berada dalam satu garis lurus dengan urutan ...",
+    "audio_text": "Gerhana Matahari total terjadi ketika tiga benda langit berada dalam satu garis lurus dengan urutan apa?",
+    "options": [
+      "Matahari, Bulan, dan Bumi sehingga bayangan Bulan jatuh menutupi sebagian Bumi",
+      "Matahari, Bumi, dan Bulan sehingga bayangan Bumi menutupi Bulan",
+      "Bulan, Matahari, dan Mars sehingga Bumi menjadi gelap",
+      "Bumi, Saturnus, dan Matahari dalam lintasan sejajar"
+    ],
+    "answer": "Matahari, Bulan, dan Bumi sehingga bayangan Bulan jatuh menutupi sebagian Bumi",
+    "hint": "Bulan menghalangi cahaya Matahari yang seharusnya menuju ke permukaan Bumi.",
+    "explanation": "Saat Bulan tepat di tengah antara Matahari dan Bumi pada fase bulan baru, bayangan umbra Bulan menyebabkan gerhana Matahari.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "tata_surya"
+    }
+  },
+  {
+    "id": "ipas-C-03-q18",
+    "skill_id": "ipas-C-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Mengapa jumlah hari dalam satu tahun kalender Hijriah (354 hari) lebih sedikit sekitar 11 hari dibandingkan kalender Masehi (365 hari)?",
+    "audio_text": "Mengapa jumlah hari dalam satu tahun kalender Hijriah lebih sedikit sekitar sebelas hari dibandingkan kalender Masehi?",
+    "options": [
+      "Hijriah dihitung dari 12 kali revolusi Bulan mengelilingi Bumi, sedangkan Masehi dari revolusi Bumi mengelilingi Matahari",
+      "Bulan berhenti berotasi selama 11 hari setiap akhir tahun",
+      "Bumi berputar dua kali lebih cepat pada bulan Syawal dan Dzulhijjah",
+      "Kalender Masehi tidak memasukkan bulan Februari di dalamnya"
+    ],
+    "answer": "Hijriah dihitung dari 12 kali revolusi Bulan mengelilingi Bumi, sedangkan Masehi dari revolusi Bumi mengelilingi Matahari",
+    "hint": "Satu siklus fase Bulan berlangsung sekitar 29,5 hari.",
+    "explanation": "Dua belas bulan Qamariyah berjumlah sekitar 354 hari, sedangkan satu tahun Syamsiyah (revolusi Bumi) sekitar 365 hari.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-C-03-q19",
+    "skill_id": "ipas-C-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan fenomena langit dengan alasan ilmiah yang menyebabkannya!",
+    "audio_text": "Pasangkan fenomena langit dengan alasan ilmiah yang menyebabkannya.",
+    "options": [
+      "Gerhana Bulan total=Bumi berada tepat di antara Matahari dan Bulan",
+      "Tahun kabisat 366 hari=Kelebihan seperempat hari per tahun dari revolusi Bumi 365,25 hari",
+      "Planet dalam beredar lebih cepat=Jaraknya lebih dekat ke pusat gravitasi Matahari",
+      "Matahari bergeser ke utara-selatan sepanjang tahun=Sumbu rotasi Bumi miring 23,5 derajat"
+    ],
+    "answer": "Gerhana Bulan total=Bumi berada tepat di antara Matahari dan Bulan|Tahun kabisat 366 hari=Kelebihan seperempat hari per tahun dari revolusi Bumi 365,25 hari|Planet dalam beredar lebih cepat=Jaraknya lebih dekat ke pusat gravitasi Matahari|Matahari bergeser ke utara-selatan sepanjang tahun=Sumbu rotasi Bumi miring 23,5 derajat",
+    "hint": "Cocokkan posisi gerhana, kelebihan 0,25 hari, jarak orbit, dan kemiringan sumbu Bumi.",
+    "explanation": "Berbagai fenomena tahunan di langit dapat dijelaskan melalui geometri orbit dan kemiringan sumbu Bumi.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-C-03-q20",
+    "skill_id": "ipas-C-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan lama kala revolusi planet berikut mengelilingi Matahari dari yang PALING SINGKAT hingga PALING LAMA!",
+    "audio_text": "Urutkan lama kala revolusi planet berikut dari yang paling singkat hingga paling lama.",
+    "options": [
+      "Bumi (365 hari)",
+      "Saturnus (sekitar 29 tahun)",
+      "Merkurius (88 hari)",
+      "Yupiter (sekitar 12 tahun)"
+    ],
+    "answer": "Merkurius (88 hari),Bumi (365 hari),Yupiter (sekitar 12 tahun),Saturnus (sekitar 29 tahun)",
+    "hint": "Semakin jauh orbit sebuah planet dari Matahari, semakin panjang lintasannya dan semakin lama waktu revolusinya.",
+    "explanation": "Merkurius paling cepat mengitari Matahari dalam 88 hari, disusul Bumi 1 tahun, Yupiter 12 tahun, dan Saturnus 29 tahun.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "tata_surya"
+    }
   }
 ]

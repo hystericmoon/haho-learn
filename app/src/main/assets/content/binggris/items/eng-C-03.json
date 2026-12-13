@@ -6,7 +6,12 @@
     "type": "mcq",
     "prompt": "\"Mango juice is sweet, while lime juice is ...\" Rasa buah jeruk nipis dalam bahasa Inggris adalah ...",
     "audio_text": "Mango juice is sweet, while lime juice is sour.",
-    "options": ["sour", "salty", "spicy", "bitter"],
+    "options": [
+      "sour",
+      "salty",
+      "spicy",
+      "bitter"
+    ],
     "answer": "sour",
     "hint": "Jeruk nipis memiliki rasa masam atau asam.",
     "explanation": "Sour berarti asam atau masam, sedangkan sweet manis, salty asin, spicy pedas, dan bitter pahit.",
@@ -19,7 +24,12 @@
     "type": "mcq",
     "prompt": "Siti makan kue cokelat manis saat istirahat. Kata bahasa Inggris untuk 'manis' adalah ...",
     "audio_text": "Siti eats a sweet chocolate cake during break time.",
-    "options": ["sweet", "sour", "salty", "spicy"],
+    "options": [
+      "sweet",
+      "sour",
+      "salty",
+      "spicy"
+    ],
     "answer": "sweet",
     "hint": "Gula dan kue cokelat biasanya terasa manis.",
     "explanation": "Sweet artinya manis. Cake rasa cokelat terasa manis (sweet).",
@@ -32,7 +42,12 @@
     "type": "mcq",
     "prompt": "\"Edo eats a ... of chicken soup because it is raining.\" Satuan wadah yang tepat untuk semangkuk sup adalah ...",
     "audio_text": "Edo eats a bowl of chicken soup because it is raining.",
-    "options": ["bowl", "glass", "slice", "bottle"],
+    "options": [
+      "bowl",
+      "glass",
+      "slice",
+      "bottle"
+    ],
     "answer": "bowl",
     "hint": "Sup hangat biasanya disajikan di dalam mangkuk.",
     "explanation": "A bowl of berarti semangkuk, tepat untuk makanan berkuah seperti sup atau bakso.",
@@ -45,11 +60,22 @@
     "type": "mcq",
     "prompt": "\"Mother drinks a ... of warm tea in the morning.\" Kata yang tepat untuk secangkir teh hangat adalah ...",
     "audio_text": "Mother drinks a cup of warm tea in the morning.",
-    "options": ["cup", "plate", "bowl", "loaf"],
+    "options": [
+      "cup",
+      "plate",
+      "bowl",
+      "loaf"
+    ],
     "answer": "cup",
     "hint": "Teh atau kopi hangat diminum dari cangkir.",
     "explanation": "A cup of berarti secangkir, dipakai untuk minuman hangat seperti tea atau coffee.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "sky",
+      "badge_text": "Greetings",
+      "subtitle": "Sapaan Santun"
+    }
   },
   {
     "id": "eng-C-03-q5",
@@ -58,7 +84,12 @@
     "type": "mcq",
     "prompt": "Ibu menambahkan banyak cabai ke dalam sambal, jadi rasanya sangat ...",
     "audio_text": "Mother adds many chilies to the sambal, so it tastes very spicy.",
-    "options": ["spicy", "sweet", "bland", "sour"],
+    "options": [
+      "spicy",
+      "sweet",
+      "bland",
+      "sour"
+    ],
     "answer": "spicy",
     "hint": "Cabai (chili) membuat makanan terasa pedas.",
     "explanation": "Spicy berarti pedas. Makanan dengan banyak cabai terasa spicy.",
@@ -71,7 +102,12 @@
     "type": "mcq",
     "prompt": "\"Beni orders a ... of fried rice at the canteen.\" Kata takaran untuk sepiring nasi goreng adalah ...",
     "audio_text": "Beni orders a plate of fried rice at the canteen.",
-    "options": ["plate", "glass", "cup", "bottle"],
+    "options": [
+      "plate",
+      "glass",
+      "cup",
+      "bottle"
+    ],
     "answer": "plate",
     "hint": "Nasi goreng disajikan di atas piring.",
     "explanation": "A plate of berarti sepiring, cocok untuk nasi goreng, mi goreng, atau lauk di piring.",
@@ -102,7 +138,12 @@
     "type": "order",
     "prompt": "Susun kata-kata ini menjadi frasa takaran minuman yang benar!",
     "audio_text": "Arrange the words: a glass of cold water.",
-    "options": ["water", "a glass", "cold", "of"],
+    "options": [
+      "water",
+      "a glass",
+      "cold",
+      "of"
+    ],
     "answer": "a glass,of,cold,water",
     "hint": "Mulai dengan satuan wadahnya (a glass), lalu 'of', sifatnya, dan minumannya.",
     "explanation": "Urutan yang tepat adalah \"a glass of cold water\" (segelas air dingin).",
@@ -133,7 +174,12 @@
     "type": "mcq",
     "prompt": "Baca teks: \"Udin eats dark chocolate medicine. It does not taste sweet, it tastes bitter.\" Apa rasa obat yang dimakan Udin?",
     "audio_text": "Udin eats dark chocolate medicine. It does not taste sweet, it tastes bitter.",
-    "options": ["Pahit", "Manis", "Pedas", "Asin"],
+    "options": [
+      "Pahit",
+      "Manis",
+      "Pedas",
+      "Asin"
+    ],
     "answer": "Pahit",
     "hint": "Perhatikan kalimat terakhir: 'it tastes bitter'.",
     "explanation": "Kata 'bitter' berarti pahit, jadi obat itu rasanya pahit.",
@@ -146,7 +192,12 @@
     "type": "mcq",
     "prompt": "\"This soup needs more salt because it tastes ...\" Kata yang tepat untuk rasa hambar atau kurang garam adalah ...",
     "audio_text": "This soup needs more salt because it tastes bland.",
-    "options": ["bland", "spicy", "sweet", "sour"],
+    "options": [
+      "bland",
+      "spicy",
+      "sweet",
+      "sour"
+    ],
     "answer": "bland",
     "hint": "Jika butuh lebih banyak garam (salt), berarti rasanya belum asin atau hambar.",
     "explanation": "Bland berarti hambar atau kurang berasa, sehingga perlu tambahan garam.",
@@ -231,7 +282,12 @@
     "type": "order",
     "prompt": "Susun potongan kalimat ini agar menjadi kalimat bahasa Inggris yang benar!",
     "audio_text": "Arrange the sentence: Budi wants a bowl of warm bakso.",
-    "options": ["a bowl of", "Budi", "warm bakso", "wants"],
+    "options": [
+      "a bowl of",
+      "Budi",
+      "warm bakso",
+      "wants"
+    ],
     "answer": "Budi,wants,a bowl of,warm bakso",
     "hint": "Mulai dari subjek (Budi) + kata kerja (wants) + takaran + makanan.",
     "explanation": "Kalimat yang benar adalah \"Budi wants a bowl of warm bakso\" (Budi ingin semangkuk bakso hangat).",
@@ -271,7 +327,12 @@
     "answer": "Satu kotak susu dan satu stoples selai stroberi",
     "hint": "Carton adalah kemasan kotak minuman, sedangkan jar adalah stoples kaca.",
     "explanation": "1 carton of milk = satu kotak susu, dan 1 jar of strawberry jam = satu stoples selai stroberi.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
   },
   {
     "id": "eng-C-03-q19",
@@ -298,7 +359,12 @@
     "type": "order",
     "prompt": "Susun menjadi kalimat lengkap tentang rasa makanan kesukaan Sari!",
     "audio_text": "Arrange the sentence: Sari likes sweet mango juice.",
-    "options": ["mango juice", "likes", "Sari", "sweet"],
+    "options": [
+      "mango juice",
+      "likes",
+      "Sari",
+      "sweet"
+    ],
     "answer": "Sari,likes,sweet,mango juice",
     "hint": "Mulai dari Sari, lalu kata kerja likes, lalu kata sifat rasanya, lalu minumannya.",
     "explanation": "Kalimat yang benar adalah \"Sari likes sweet mango juice\" (Sari menyukai jus mangga yang manis).",

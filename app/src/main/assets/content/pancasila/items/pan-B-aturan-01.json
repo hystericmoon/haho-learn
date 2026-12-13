@@ -6,11 +6,22 @@
     "type": "mcq",
     "prompt": "Manakah yang termasuk KEWAJIBAN siswa di sekolah?",
     "audio_text": "Manakah contoh kewajiban siswa di sekolah?",
-    "options": ["Melaksanakan piket kebersihan kelas sesuai jadwal", "Mendapat nilai ulangan dari guru", "Meminjam buku di perpustakaan", "Menggunakan lapangan saat olahraga"],
+    "options": [
+      "Melaksanakan piket kebersihan kelas sesuai jadwal",
+      "Mendapat nilai ulangan dari guru",
+      "Meminjam buku di perpustakaan",
+      "Menggunakan lapangan saat olahraga"
+    ],
     "answer": "Melaksanakan piket kebersihan kelas sesuai jadwal",
     "hint": "Kewajiban adalah sesuatu yang harus kita lakukan dengan penuh tanggung jawab.",
     "explanation": "Melaksanakan piket kelas adalah kewajiban, sedangkan mendapat nilai dan memakai fasilitas adalah hak.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-B-aturan-01-q2",
@@ -19,7 +30,12 @@
     "type": "mcq",
     "prompt": "Semboyan \"Bhinneka Tunggal Ika\" yang tertulis pada pita Garuda Pancasila artinya ...",
     "audio_text": "Apa arti semboyan Bhinneka Tunggal Ika pada pita Garuda Pancasila?",
-    "options": ["Berbeda-beda tetapi tetap satu jua", "Bersatu kita teguh bercerai kita runtuh", "Maju terus pantang mundur", "Satu nusa satu bangsa satu bahasa"],
+    "options": [
+      "Berbeda-beda tetapi tetap satu jua",
+      "Bersatu kita teguh bercerai kita runtuh",
+      "Maju terus pantang mundur",
+      "Satu nusa satu bangsa satu bahasa"
+    ],
     "answer": "Berbeda-beda tetapi tetap satu jua",
     "hint": "Semboyan ini mengingatkan kita agar tetap bersatu meski berbeda suku dan budaya.",
     "explanation": "Bhinneka Tunggal Ika berasal dari kitab Sutasoma dan berarti \"Berbeda-beda tetapi tetap satu jua\".",
@@ -32,11 +48,21 @@
     "type": "match",
     "prompt": "Pasangkan contoh tindakan dengan jenisnya (Hak atau Kewajiban)!",
     "audio_text": "Pasangkan setiap contoh tindakan dengan Hak atau Kewajiban.",
-    "options": ["Belajar dengan tenang di kelas=Hak siswa", "Datang tepat waktu ke sekolah=Kewajiban siswa", "Mendapat kasih sayang keluarga=Hak di rumah"],
+    "options": [
+      "Belajar dengan tenang di kelas=Hak siswa",
+      "Datang tepat waktu ke sekolah=Kewajiban siswa",
+      "Mendapat kasih sayang keluarga=Hak di rumah"
+    ],
     "answer": "Belajar dengan tenang di kelas=Hak siswa|Datang tepat waktu ke sekolah=Kewajiban siswa|Mendapat kasih sayang keluarga=Hak di rumah",
     "hint": "Hak adalah hal yang kita terima, kewajiban adalah hal yang kita kerjakan.",
     "explanation": "Hak diterima setelah atau seiring kita menjalankan kewajiban dengan baik.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-B-aturan-01-q4",
@@ -45,10 +71,381 @@
     "type": "mcq",
     "prompt": "Musyawarah untuk memilih ketua kelas mencerminkan pengamalan sila ke-...",
     "audio_text": "Musyawarah memilih ketua kelas mencerminkan pengamalan Pancasila sila ke berapa?",
-    "options": ["Sila ke-4", "Sila ke-1", "Sila ke-2", "Sila ke-5"],
+    "options": [
+      "Sila ke-4",
+      "Sila ke-1",
+      "Sila ke-2",
+      "Sila ke-5"
+    ],
     "answer": "Sila ke-4",
     "hint": "Ingat bunyi sila ke-4 yang menyebut \"permusyawaratan/perwakilan\".",
     "explanation": "Bermusyawarah untuk mufakat adalah pengamalan Sila ke-4 Pancasila.",
     "difficulty": 1
+  },
+  {
+    "id": "pan-B-aturan-01-q5",
+    "skill_id": "pan-B-aturan-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Segala sesuatu yang layak kita terima atau peroleh sesuai aturan disebut ...",
+    "audio_text": "Segala sesuatu yang layak kita terima atau peroleh sesuai aturan disebut apa?",
+    "options": [
+      "Hak",
+      "Kewajiban",
+      "Hukuman",
+      "Larangan"
+    ],
+    "answer": "Hak",
+    "hint": "Contohnya mendapat bimbingan guru dan memperoleh perlindungan di rumah.",
+    "explanation": "Hak adalah sesuatu yang semestinya diterima oleh setiap orang dengan tetap menghormati hak orang lain.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
+  },
+  {
+    "id": "pan-B-aturan-01-q6",
+    "skill_id": "pan-B-aturan-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Segala sesuatu yang harus kita kerjakan dengan penuh tanggung jawab disebut ...",
+    "audio_text": "Segala sesuatu yang harus kita kerjakan dengan penuh tanggung jawab disebut apa?",
+    "options": [
+      "Kewajiban",
+      "Hak istimewa",
+      "Hadiah",
+      "Pilihan bebas"
+    ],
+    "answer": "Kewajiban",
+    "hint": "Misalnya menaati tata tertib sekolah dan menghormati guru.",
+    "explanation": "Kewajiban adalah tugas atau aturan yang wajib dilaksanakan sebelum menuntut hak.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-B-aturan-01-q7",
+    "skill_id": "pan-B-aturan-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Manakah contoh HAK seorang siswa saat berada di sekolah?",
+    "audio_text": "Manakah contoh hak seorang siswa saat berada di sekolah?",
+    "options": [
+      "Mendapat bimbingan belajar dan perlakuan adil dari guru",
+      "Mengenakan seragam sesuai jadwal hari sekolah",
+      "Membuang sampah ke tempat sampah kelas",
+      "Menjaga ketenangan saat upacara bendera"
+    ],
+    "answer": "Mendapat bimbingan belajar dan perlakuan adil dari guru",
+    "hint": "Cari pilihan yang menunjukkan sesuatu yang diterima oleh siswa.",
+    "explanation": "Mendapat pengajaran dan perlakuan adil adalah hak siswa, sedangkan berseragam rapi dan menjaga kebersihan adalah kewajiban.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
+  },
+  {
+    "id": "pan-B-aturan-01-q8",
+    "skill_id": "pan-B-aturan-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Manakah contoh KEWAJIBAN seorang anak di lingkungan rumah?",
+    "audio_text": "Manakah contoh kewajiban seorang anak di lingkungan rumah?",
+    "options": [
+      "Merapikan tempat tidur dan menghormati orang tua",
+      "Mendapat makanan sehat dan tempat tinggal layak",
+      "Memperoleh waktu istirahat dan bermain yang cukup",
+      "Menerima kasih sayang dari ayah dan ibu"
+    ],
+    "answer": "Merapikan tempat tidur dan menghormati orang tua",
+    "hint": "Kewajiban adalah hal yang harus dilakukan anak untuk membantu ketertiban keluarga.",
+    "explanation": "Merapikan kamar dan menghormati orang tua adalah kewajiban anak di rumah.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
+  },
+  {
+    "id": "pan-B-aturan-01-q9",
+    "skill_id": "pan-B-aturan-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Simbol rantai emas pada Sila ke-2 memiliki mata rantai berbentuk lingkaran dan persegi yang tersambung tanpa putus. Hal itu bermakna ...",
+    "audio_text": "Mengapa mata rantai emas pada sila kedua saling tersambung tanpa putus?",
+    "options": [
+      "Persaudaraan dan sikap saling menolong antarsesama manusia",
+      "Keinginan untuk hidup sendiri tanpa bantuan orang lain",
+      "Persaingan agar menjadi kelompok paling berkuasa",
+      "Larangan bekerja sama dengan warga dari daerah lain"
+    ],
+    "answer": "Persaudaraan dan sikap saling menolong antarsesama manusia",
+    "hint": "Ikatan yang tersambung melambangkan hubungan erat laki-laki dan perempuan dalam kemanusiaan.",
+    "explanation": "Rantai emas yang menyambung tanpa putus melambangkan hubungan kemanusiaan yang saling membutuhkan dan tolong-menolong.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "1. Bintang • 2. Rantai",
+        "3. Pohon Beringin • 4. Kepala Banteng",
+        "5. Padi dan Kapas"
+      ]
+    }
+  },
+  {
+    "id": "pan-B-aturan-01-q10",
+    "skill_id": "pan-B-aturan-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Mengapa hak dan kewajiban di sekolah harus dilaksanakan secara seimbang?",
+    "audio_text": "Mengapa hak dan kewajiban di sekolah harus dilaksanakan secara seimbang?",
+    "options": [
+      "Agar tercipta ketertiban, kenyamanan, dan keadilan bagi seluruh warga sekolah",
+      "Agar siswa boleh datang terlambat setiap hari ke sekolah",
+      "Agar hanya pengurus kelas yang bekerja membersihkan ruangan",
+      "Agar peraturan sekolah tidak perlu dipatuhi oleh siapa pun"
+    ],
+    "answer": "Agar tercipta ketertiban, kenyamanan, dan keadilan bagi seluruh warga sekolah",
+    "hint": "Jika semua menuntut hak tanpa menjalankan kewajiban, lingkungan menjadi tidak tertib.",
+    "explanation": "Keseimbangan hak dan kewajiban membuat suasana belajar tertib, nyaman, dan adil bagi semua siswa.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
+  },
+  {
+    "id": "pan-B-aturan-01-q11",
+    "skill_id": "pan-B-aturan-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Simbol kepala banteng dipilih untuk Sila ke-4 Pancasila karena sifat banteng yang ...",
+    "audio_text": "Mengapa simbol kepala banteng dipilih untuk sila keempat Pancasila?",
+    "options": [
+      "Suka berkumpul bersama seperti manusia bermusyawarah mencari mufakat",
+      "Selalu hidup menyendiri di puncak gunung",
+      "Mudah marah kepada setiap hewan yang lewat",
+      "Tidak pernah bekerja sama dengan kawanannya"
+    ],
+    "answer": "Suka berkumpul bersama seperti manusia bermusyawarah mencari mufakat",
+    "hint": "Banteng dikenal sebagai hewan sosial yang kuat saat berkumpul bersama.",
+    "explanation": "Sifat banteng yang suka berkumpul melambangkan rakyat Indonesia yang berkumpul bermusyawarah untuk mengambil keputusan bersama.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "1. Bintang • 2. Rantai",
+        "3. Pohon Beringin • 4. Kepala Banteng",
+        "5. Padi dan Kapas"
+      ]
+    }
+  },
+  {
+    "id": "pan-B-aturan-01-q12",
+    "skill_id": "pan-B-aturan-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Jika seorang siswa menggunakan haknya meminjam buku dari perpustakaan sekolah, kewajiban yang menyertainya adalah ...",
+    "audio_text": "Jika siswa meminjam buku perpustakaan, kewajiban apa yang harus dilakukan?",
+    "options": [
+      "Menjaga kebersihan buku dan mengembalikannya tepat waktu",
+      "Menyimpan buku di rumah selamanya tanpa melapor",
+      "Melipat sudut halaman sebagai penanda bacaan",
+      "Menuliskan nama sendiri di sampul buku sekolah"
+    ],
+    "answer": "Menjaga kebersihan buku dan mengembalikannya tepat waktu",
+    "hint": "Buku perpustakaan adalah milik bersama yang harus dijaga agar teman lain juga dapat membacanya.",
+    "explanation": "Merawat buku pinjaman dan mengembalikan tepat waktu merupakan kewajiban agar hak siswa lain ikut terjaga.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
+  },
+  {
+    "id": "pan-B-aturan-01-q13",
+    "skill_id": "pan-B-aturan-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Makna simbol padi dan kapas pada Sila ke-5 Pancasila berkaitan erat dengan hak warga negara untuk ...",
+    "audio_text": "Apa kaitan simbol padi dan kapas pada sila kelima dengan hak warga negara?",
+    "options": [
+      "Memperoleh kesejahteraan pangan dan sandang secara adil dan merata",
+      "Menguasai seluruh hasil panen desa untuk diri sendiri",
+      "Menghindari kewajiban bekerja sama di lingkungan masyarakat",
+      "Mengutamakan kepentingan pribadi di atas kepentingan umum"
+    ],
+    "answer": "Memperoleh kesejahteraan pangan dan sandang secara adil dan merata",
+    "hint": "Padi lambang pangan dan kapas lambang sandang tanpa membedakan status sosial.",
+    "explanation": "Padi dan kapas melambangkan tujuan keadilan sosial agar seluruh rakyat sejahtera secara adil.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "1. Bintang • 2. Rantai",
+        "3. Pohon Beringin • 4. Kepala Banteng",
+        "5. Padi dan Kapas"
+      ]
+    }
+  },
+  {
+    "id": "pan-B-aturan-01-q14",
+    "skill_id": "pan-B-aturan-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "mcq",
+    "prompt": "Ada teman baru di kelas yang berasal dari suku lain dan logat bicaranya berbeda. Cara menyeimbangkan hak dan kewajiban sesuai sila ke-2 dan ke-3 adalah ...",
+    "audio_text": "Ada teman baru yang berbeda suku dan logat bicara. Bagaimana cara menyeimbangkan hak dan kewajiban?",
+    "options": [
+      "Menghargai haknya untuk belajar dengan nyaman serta mengajaknya bekerja sama dengan ramah",
+      "Menertawakan logat bicaranya saat ia membaca di depan kelas",
+      "Memintanya duduk terpisah dari kelompok belajar lain",
+      "Mengabaikannya saat kerja kelompok karena baru mengenal"
+    ],
+    "answer": "Menghargai haknya untuk belajar dengan nyaman serta mengajaknya bekerja sama dengan ramah",
+    "hint": "Setiap siswa berhak merasa aman dan diterima di sekolah.",
+    "explanation": "Menjaga sikap ramah dan menghormati keberagaman memenuhi kewajiban kita sekaligus menjaga hak teman untuk merasa nyaman.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
+  },
+  {
+    "id": "pan-B-aturan-01-q15",
+    "skill_id": "pan-B-aturan-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "match",
+    "prompt": "Pasangkan simbol Pancasila berikut dengan makna utamanya!",
+    "audio_text": "Pasangkan Bintang emas, Pohon beringin, dan Padi dan kapas dengan makna utamanya.",
+    "options": [
+      "Bintang emas=Cahaya kerohanian dari Tuhan Yang Maha Esa",
+      "Pohon beringin=Persatuan bangsa di tengah keberagaman",
+      "Padi dan kapas=Kesejahteraan pangan dan sandang yang adil"
+    ],
+    "answer": "Bintang emas=Cahaya kerohanian dari Tuhan Yang Maha Esa|Pohon beringin=Persatuan bangsa di tengah keberagaman|Padi dan kapas=Kesejahteraan pangan dan sandang yang adil",
+    "hint": "Ingat nilai ketuhanan, persatuan, dan keadilan sosial.",
+    "explanation": "Bintang melambangkan ketuhanan, pohon beringin persatuan, serta padi dan kapas keadilan sosial.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-aturan-01-q16",
+    "skill_id": "pan-B-aturan-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "match",
+    "prompt": "Pasangkan hak siswa di sekolah dengan kewajiban pasangannya!",
+    "audio_text": "Pasangkan hak siswa di sekolah dengan kewajiban yang harus dilakukan.",
+    "options": [
+      "Belajar di ruang kelas bersih=Melaksanakan piket kelas",
+      "Didengar saat bertanya=Menyimak saat teman berbicara",
+      "Meminjam buku perpustakaan=Merawat buku agar tidak rusak"
+    ],
+    "answer": "Belajar di ruang kelas bersih=Melaksanakan piket kelas|Didengar saat bertanya=Menyimak saat teman berbicara|Meminjam buku perpustakaan=Merawat buku agar tidak rusak",
+    "hint": "Setiap hak yang kita nikmati berkaitan dengan kewajiban yang kita jalankan.",
+    "explanation": "Hak dan kewajiban selalu berdampingan agar lingkungan sekolah tetap tertib dan nyaman.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
+  },
+  {
+    "id": "pan-B-aturan-01-q17",
+    "skill_id": "pan-B-aturan-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "match",
+    "prompt": "Pasangkan aturan sekolah berikut dengan manfaat baik saat mematuhinya!",
+    "audio_text": "Pasangkan aturan memakai seragam rapi, hadir sebelum bel, dan antre di kantin dengan manfaatnya.",
+    "options": [
+      "Memakai seragam sesuai jadwal=Melatih kerapian dan kedisiplinan",
+      "Hadir sebelum bel masuk=Dapat mengikuti pelajaran sejak awal",
+      "Antre dengan tertib di kantin=Mencegah dorong-dorongan dan bersikap adil"
+    ],
+    "answer": "Memakai seragam sesuai jadwal=Melatih kerapian dan kedisiplinan|Hadir sebelum bel masuk=Dapat mengikuti pelajaran sejak awal|Antre dengan tertib di kantin=Mencegah dorong-dorongan dan bersikap adil",
+    "hint": "Pikirkan dampak baik setiap aturan bagi diri sendiri dan teman.",
+    "explanation": "Mematuhi tata tertib sekolah melatih kedisiplinan sekaligus menjaga kenyamanan bersama.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
+  },
+  {
+    "id": "pan-B-aturan-01-q18",
+    "skill_id": "pan-B-aturan-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "order",
+    "prompt": "Urutkan adab bermusyawarah saat memilih jadwal piket kelas sesuai Sila ke-4!",
+    "audio_text": "Urutkan adab bermusyawarah saat memilih jadwal piket kelas sesuai sila keempat.",
+    "options": [
+      "Menyampaikan usulan sendiri dengan sopan",
+      "Mendengarkan pendapat teman sampai selesai",
+      "Menjalankan keputusan bersama dengan ikhlas"
+    ],
+    "answer": "Mendengarkan pendapat teman sampai selesai,Menyampaikan usulan sendiri dengan sopan,Menjalankan keputusan bersama dengan ikhlas",
+    "hint": "Hargai pembicara terlebih dahulu, berpendapat santun, lalu laksanakan hasil kesepakatan.",
+    "explanation": "Musyawarah berjalan rukun bila kita mau mendengar, berpendapat sopan, dan menaati hasil mufakat.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-B-aturan-01-q19",
+    "skill_id": "pan-B-aturan-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "order",
+    "prompt": "Urutkan pelaksanaan kewajiban saat memanfaatkan fasilitas perpustakaan sekolah!",
+    "audio_text": "Urutkan pelaksanaan kewajiban saat memanfaatkan fasilitas perpustakaan sekolah.",
+    "options": [
+      "Membaca buku tanpa mencoret halaman",
+      "Masuk ruang perpustakaan dengan tenang",
+      "Mengembalikan buku tepat pada waktunya"
+    ],
+    "answer": "Masuk ruang perpustakaan dengan tenang,Membaca buku tanpa mencoret halaman,Mengembalikan buku tepat pada waktunya",
+    "hint": "Mulai dari masuk ruangan, saat membaca buku, hingga selesai meminjam.",
+    "explanation": "Menjalankan kewajiban menjaga ketenangan dan merawat buku membuat semua siswa dapat menikmati hak belajar di perpustakaan.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
+  },
+  {
+    "id": "pan-B-aturan-01-q20",
+    "skill_id": "pan-B-aturan-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-B-uud",
+    "type": "order",
+    "prompt": "Urutkan keseimbangan antara kewajiban dan hak saat mengerjakan tugas kelompok di kelas!",
+    "audio_text": "Urutkan keseimbangan antara kewajiban dan hak saat mengerjakan tugas kelompok di kelas.",
+    "options": [
+      "Menyelesaikan bagian tugas masing-masing dengan sungguh-sungguh",
+      "Membagi peran kerja kelompok secara adil",
+      "Menerima hasil penilaian kerja sama dari guru"
+    ],
+    "answer": "Membagi peran kerja kelompok secara adil,Menyelesaikan bagian tugas masing-masing dengan sungguh-sungguh,Menerima hasil penilaian kerja sama dari guru",
+    "hint": "Mulai dari pembagian peran yang adil, pelaksanaan tugas, baru menerima penilaian.",
+    "explanation": "Hak mendapat nilai yang baik diperoleh setelah anggota kelompok menunaikan kewajiban bekerja sama dengan adil.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   }
 ]

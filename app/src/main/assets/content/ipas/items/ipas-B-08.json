@@ -33,7 +33,11 @@
     "answer": "Timur",
     "hint": "Arah ini berlawanan dengan arah Matahari terbenam pada sore hari.",
     "explanation": "Matahari terbit di sebelah timur pada pagi hari dan terbenam di sebelah barat pada sore hari.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "tata_surya"
+    }
   },
   {
     "id": "ipas-B-08-q3",
@@ -69,7 +73,11 @@
     "answer": "Kompas",
     "hint": "Alat ini sering dibawa pramuka saat berkemah atau berpetualang.",
     "explanation": "Kompas adalah alat penunjuk arah mata angin menggunakan jarum magnet yang selalu mengarah ke utara dan selatan bumi.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "rangkaian_listrik"
+    }
   },
   {
     "id": "ipas-B-08-q5",
@@ -158,7 +166,11 @@
     "answer": "Barat",
     "hint": "Arah di belakang punggung selalu berlawanan dengan arah hadapmu.",
     "explanation": "Jika menghadap ke timur, maka belakang punggung adalah barat, tangan kiri menunjuk utara, dan tangan kanan menunjuk selatan.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "tata_surya"
+    }
   },
   {
     "id": "ipas-B-08-q10",

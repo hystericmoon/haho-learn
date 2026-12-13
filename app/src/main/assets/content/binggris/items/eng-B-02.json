@@ -32,7 +32,12 @@
     "answer": "May I borrow your eraser, please?",
     "hint": "Gunakan ungkapan izin \"May I ...\" dan kata sopan \"please\".",
     "explanation": "\"May I borrow your eraser, please?\" berarti \"Bolehkah aku meminjam penghapusmu?\" Kata \"please\" membuatnya sangat sopan.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
   },
   {
     "id": "eng-B-02-q3",
@@ -69,5 +74,311 @@
     "hint": "Perhatikan frasa \"near the window\".",
     "explanation": "\"Near the window\" berarti di dekat jendela.",
     "difficulty": 2
+  },
+  {
+    "id": "eng-B-02-q5",
+    "skill_id": "eng-B-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Ruangan di rumah tempat keluarga makan bersama disebut \"Dining room\". Arti Dining room adalah ...",
+    "audio_text": "What does dining room mean?",
+    "options": [
+      "Ruang makan",
+      "Kamar tidur",
+      "Kamar mandi",
+      "Teras depan"
+    ],
+    "answer": "Ruang makan",
+    "hint": "Dining berkaitan dengan kegiatan makan.",
+    "explanation": "Dining room artinya ruang makan.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-02-q6",
+    "skill_id": "eng-B-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Arti kata \"Bathroom\" dalam bahasa Indonesia adalah ...",
+    "audio_text": "What does bathroom mean in Indonesian?",
+    "options": [
+      "Kamar mandi",
+      "Dapur",
+      "Ruang tamu",
+      "Garasi"
+    ],
+    "answer": "Kamar mandi",
+    "hint": "Bath artinya mandi, room artinya ruangan.",
+    "explanation": "Bathroom artinya kamar mandi.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-02-q7",
+    "skill_id": "eng-B-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "\"Dafa eats bread and drinks milk every morning.\" Menu sarapan Dafa adalah ...",
+    "audio_text": "Dafa eats bread and drinks milk every morning.",
+    "options": [
+      "Roti dan susu",
+      "Nasi dan teh",
+      "Buah dan air putih",
+      "Telur dan kopi"
+    ],
+    "answer": "Roti dan susu",
+    "hint": "Bread = roti, milk = susu.",
+    "explanation": "Bread artinya roti dan milk artinya susu.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "sky",
+      "badge_text": "Greetings",
+      "subtitle": "Sapaan Santun"
+    }
+  },
+  {
+    "id": "eng-B-02-q8",
+    "skill_id": "eng-B-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Di kelas, kamu berkata kepada guru: \"May I go to the toilet, please?\" Kalimat ini berarti ...",
+    "audio_text": "May I go to the toilet, please?",
+    "options": [
+      "Bolehkah saya pergi ke toilet?",
+      "Bolehkah saya pulang sekarang?",
+      "Di mana letak perpustakaan?",
+      "Saya ingin makan siang."
+    ],
+    "answer": "Bolehkah saya pergi ke toilet?",
+    "hint": "May I digunakan untuk meminta izin dengan sopan.",
+    "explanation": "\"May I go to the toilet, please?\" artinya \"Bolehkah saya pergi ke toilet?\".",
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "mint",
+      "badge_text": "Classroom",
+      "subtitle": "Benda di Kelas"
+    }
+  },
+  {
+    "id": "eng-B-02-q9",
+    "skill_id": "eng-B-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Arti nama makanan \"Chicken soup\" dalam bahasa Indonesia adalah ...",
+    "audio_text": "What does chicken soup mean?",
+    "options": [
+      "Sup ayam",
+      "Ayam goreng",
+      "Mi ayam",
+      "Sate ayam"
+    ],
+    "answer": "Sup ayam",
+    "hint": "Chicken artinya ayam dan soup artinya sup.",
+    "explanation": "Chicken soup berarti sup ayam.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-B-02-q10",
+    "skill_id": "eng-B-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Ayah memarkir sepeda motor dan mobil di \"Garage\". Arti kata Garage adalah ...",
+    "audio_text": "Father parks the car in the garage.",
+    "options": [
+      "Garasi",
+      "Taman",
+      "Dapur",
+      "Gudang"
+    ],
+    "answer": "Garasi",
+    "hint": "Tempat menyimpan kendaraan di rumah.",
+    "explanation": "Garage artinya garasi.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-02-q11",
+    "skill_id": "eng-B-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Dalam kalimat \"Could you pass me the water, please?\", kata \"please\" digunakan untuk menunjukkan ...",
+    "audio_text": "Could you pass me the water, please?",
+    "options": [
+      "kesopanan",
+      "kemarahan",
+      "keheranan",
+      "ketakutan"
+    ],
+    "answer": "kesopanan",
+    "hint": "Kata please sama artinya dengan tolong atau silakan.",
+    "explanation": "Menambahkan kata \"please\" membuat permintaan terdengar ramah dan sopan.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-02-q12",
+    "skill_id": "eng-B-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Baca teks singkat: \"Mother is in the kitchen. She is making noodles and hot tea.\" Di mana Ibu berada?",
+    "audio_text": "Mother is in the kitchen. She is making noodles and hot tea.",
+    "options": [
+      "Di dapur",
+      "Di ruang tamu",
+      "Di kamar tidur",
+      "Di halaman depan"
+    ],
+    "answer": "Di dapur",
+    "hint": "Perhatikan kata kitchen pada kalimat pertama.",
+    "explanation": "Kitchen berarti dapur, tempat Ibu membuat mi dan teh hangat.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-02-q13",
+    "skill_id": "eng-B-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "match",
+    "prompt": "Pasangkan nama bagian rumah berikut dengan artinya!",
+    "audio_text": "Match the parts of a house: Bathroom, Dining room, Garden.",
+    "options": [
+      "Bathroom=Kamar mandi",
+      "Dining room=Ruang makan",
+      "Garden=Taman"
+    ],
+    "answer": "Bathroom=Kamar mandi|Dining room=Ruang makan|Garden=Taman",
+    "hint": "Garden adalah area hijau penuh tanaman di rumah.",
+    "explanation": "Bathroom = Kamar mandi, Dining room = Ruang makan, dan Garden = Taman.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-02-q14",
+    "skill_id": "eng-B-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "match",
+    "prompt": "Pasangkan nama makanan dan minuman dengan artinya!",
+    "audio_text": "Match the food and drinks: Noodles, Bread, Milk, Tea.",
+    "options": [
+      "Noodles=Mi",
+      "Bread=Roti",
+      "Milk=Susu",
+      "Tea=Teh"
+    ],
+    "answer": "Noodles=Mi|Bread=Roti|Milk=Susu|Tea=Teh",
+    "hint": "Ingat pasangan sarapan dan minuman sehari-hari.",
+    "explanation": "Noodles = Mi, Bread = Roti, Milk = Susu, dan Tea = Teh.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-02-q15",
+    "skill_id": "eng-B-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "order",
+    "prompt": "Susun kata-kata ini menjadi kalimat permintaan izin yang sopan!",
+    "audio_text": "Arrange the words: May I borrow your pen?",
+    "options": [
+      "borrow",
+      "May",
+      "your pen?",
+      "I"
+    ],
+    "answer": "May,I,borrow,your pen?",
+    "hint": "Mulai dari kata May, diikuti subjek I.",
+    "explanation": "Kalimat yang benar adalah: May I borrow your pen? (Bolehkah aku meminjam pulpenmu?).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-02-q16",
+    "skill_id": "eng-B-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "order",
+    "prompt": "Susun kata-kata berikut menjadi kalimat \"Saya makan nasi di ruang makan\"!",
+    "audio_text": "Arrange the words: I eat rice in the dining room.",
+    "options": [
+      "in",
+      "rice",
+      "I",
+      "the dining room",
+      "eat"
+    ],
+    "answer": "I,eat,rice,in,the dining room",
+    "hint": "Mulai dengan I eat rice, lalu tambahkan tempatnya.",
+    "explanation": "Kalimat yang benar adalah: I eat rice in the dining room.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-B-02-q17",
+    "skill_id": "eng-B-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Baca teks singkat: \"Today is Sunday. Father washes the car in the yard, while Sinta waters the flowers.\" Apa yang dilakukan Sinta?",
+    "audio_text": "Today is Sunday. Father washes the car in the yard, while Sinta waters the flowers.",
+    "options": [
+      "Menyiram bunga",
+      "Mencuci mobil",
+      "Memasak nasi goreng",
+      "Membersihkan kamar"
+    ],
+    "answer": "Menyiram bunga",
+    "hint": "Perhatikan frasa \"waters the flowers\".",
+    "explanation": "\"Waters the flowers\" berarti menyiram bunga.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-B-02-q18",
+    "skill_id": "eng-B-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "mcq",
+    "prompt": "Ibu Guru berkata: \"May I see your drawing book?\" Jawaban sopan saat kamu menyerahkan buku gambarmu adalah ...",
+    "audio_text": "Teacher asks: May I see your drawing book? Reply politely.",
+    "options": [
+      "Yes, here you are.",
+      "No, go away.",
+      "I am hungry.",
+      "It is a kitchen."
+    ],
+    "answer": "Yes, here you are.",
+    "hint": "Ungkapan bahasa Inggris saat menyerahkan sesuatu kepada orang lain.",
+    "explanation": "\"Yes, here you are\" artinya \"Ya, ini dia\" dan diucapkan dengan sopan saat memberikan barang.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "mint",
+      "badge_text": "Classroom",
+      "subtitle": "Benda di Kelas"
+    }
+  },
+  {
+    "id": "eng-B-02-q19",
+    "skill_id": "eng-B-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "match",
+    "prompt": "Pasangkan ungkapan sopan berikut dengan artinya!",
+    "audio_text": "Match the polite expressions: May I come in?, Please sit down, Excuse me.",
+    "options": [
+      "May I come in?=Bolehkah saya masuk?",
+      "Please sit down=Silakan duduk",
+      "Excuse me=Permisi"
+    ],
+    "answer": "May I come in?=Bolehkah saya masuk?|Please sit down=Silakan duduk|Excuse me=Permisi",
+    "hint": "Cocokkan izin masuk, mempersilakan duduk, dan kata permisi.",
+    "explanation": "May I come in? = Bolehkah saya masuk?, Please sit down = Silakan duduk, dan Excuse me = Permisi.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-B-02-q20",
+    "skill_id": "eng-B-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-B-membaca",
+    "type": "order",
+    "prompt": "Susun kata-kata ini menjadi kalimat permintaan sopan yang benar!",
+    "audio_text": "Arrange the words: Could you help me today?",
+    "options": [
+      "help",
+      "you",
+      "today?",
+      "Could",
+      "me"
+    ],
+    "answer": "Could,you,help,me,today?",
+    "hint": "Mulai dengan kata Could lalu you.",
+    "explanation": "Kalimat yang benar adalah: Could you help me today? (Bisakah kamu membantuku hari ini?).",
+    "difficulty": 3
   }
 ]

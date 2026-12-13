@@ -227,7 +227,7 @@ object WeeklyReportGenerator {
                         val printManager = context.getSystemService(Context.PRINT_SERVICE) as? PrintManager
                             ?: return
                         val safeName = report.childName.replace(Regex("[^A-Za-z0-9]"), "_")
-                        val jobName = "Laporan_HahoLearn_${safeName}_Kls${report.kelas}"
+                        val jobName = "Laporan_HahoLearn_${safeName}_Kelas${report.kelas}"
                         val adapter = view.createPrintDocumentAdapter(jobName)
                         printManager.print(jobName, adapter, PrintAttributes.Builder().build())
                     } catch (_: Exception) {
@@ -235,6 +235,144 @@ object WeeklyReportGenerator {
                 }
             }
             val html = buildPrintableHtml(report)
+            webView.loadDataWithBaseURL(null, html, "text/HTML", "UTF-8", null)
+        } catch (_: Exception) {
+        }
+    }
+
+    /**
+     * Builds a clean A4 printable practice worksheet HTML from weak-spot / pinned questions,
+     * with writing space and a compact parent answer key at the bottom.
+     */
+    fun buildWorksheetHtml(
+        childName: String,
+        kelas: Int,
+        dateLabel: String,
+        questions: List<Pair<String, String>> // prompt to answer
+    ): String {
+        val itemsHtml = questions.mapIndexed { idx, (prompt, _) ->
+            """
+            <div class="qbox">
+              <div class="qnum">${idx + 1}. ${escapeHtml(prompt)}</div>
+              <div class="answer-line">Jawaban: ________________________________________________</div>
+            </div>
+            """.trimIndent()
+        }.joinToString("\n")
+        val keyHtml = questions.mapIndexed { idx, (_, ans) ->
+            "<span><strong>${idx + 1}.</strong> ${escapeHtml(ans)}</span>"
+        }.joinToString(" &nbsp;•&nbsp; ")
+
+        return """
+            <!DOCTYPE html>
+            <html lang="id">
+            <head>
+              <meta charset="utf-8"/>
+              <style>
+                body { font-family: sans-serif; color: #1B2436; padding: 24px; line-height: 1.45; }
+                .header { border: 3px solid #1B2436; border-radius: 14px; padding: 14px 18px; background: #FFFDF7; margin-bottom: 18px; }
+                h1 { margin: 0 0 4px 0; font-size: 20px; }
+                .meta { font-size: 13px; color: #525B76; }
+                .qbox { border: 1.5px solid #D5DCE8; border-radius: 10px; padding: 10px 14px; margin-bottom: 10px; page-break-inside: avoid; }
+                .qnum { font-weight: bold; font-size: 14px; margin-bottom: 10px; }
+                .answer-line { font-size: 13px; color: #6B7280; }
+                .key { margin-top: 18px; padding: 10px 14px; border-top: 2px dashed #9CA3AF; font-size: 11px; color: #4B5563; }
+              </style>
+            </head>
+            <body>
+              <div class="header">
+                <h1>Lembar Latihan Mingguan — Haho Learn</h1>
+                <div class="meta">Nama: <strong>${escapeHtml(childName)}</strong> • Kelas $kelas SD • Tanggal: ${escapeHtml(dateLabel)}</div>
+              </div>
+              $itemsHtml
+              <div class="key">
+                <strong>Kunci Jawaban Orang Tua:</strong> $keyHtml
+              </div>
+            </body>
+            </html>
+        """.trimIndent()
+    }
+
+    /**
+     * Builds a 100%-inanimate geometric A4 Achievement Certificate ("Sertifikat Pencari Ilmu").
+     */
+    fun buildCertificateHtml(report: WeeklyReportData): String {
+        return """
+            <!DOCTYPE html>
+            <html lang="id">
+            <head>
+              <meta charset="utf-8"/>
+              <style>
+                body { font-family: Georgia, serif; color: #1B2436; padding: 28px; text-align: center; background: #FFFDF7; }
+                .frame { border: 8px double #1B2436; border-radius: 18px; padding: 34px 28px; background: #FFFFFF; }
+                .tag { display: inline-block; background: #FFE082; border: 2px solid #1B2436; border-radius: 999px; padding: 4px 16px; font-family: sans-serif; font-size: 12px; font-weight: bold; letter-spacing: 1px; }
+                h1 { font-size: 32px; margin: 14px 0 6px 0; color: #1B2436; }
+                .sub { font-family: sans-serif; font-size: 14px; color: #525B76; margin-bottom: 20px; }
+                .name { font-size: 36px; font-weight: bold; color: #3D5AFE; border-bottom: 2px solid #1B2436; display: inline-block; padding: 0 24px 6px 24px; margin: 10px 0 18px 0; }
+                .desc { font-family: sans-serif; font-size: 15px; max-width: 520px; margin: 0 auto 22px auto; line-height: 1.6; }
+                .stats { font-family: sans-serif; font-size: 14px; font-weight: bold; background: #E8F5E9; border: 2px solid #1B2436; border-radius: 12px; padding: 10px 18px; display: inline-block; margin-bottom: 26px; }
+                .sig { display: flex; justify-content: space-between; margin-top: 28px; font-family: sans-serif; font-size: 13px; color: #525B76; padding: 0 24px; }
+                .sig-line { border-top: 1.5px solid #1B2436; width: 170px; padding-top: 6px; margin-top: 34px; }
+              </style>
+            </head>
+            <body>
+              <div class="frame">
+                <div class="tag">HAHO LEARN • SERTIFIKAT APRESIASI</div>
+                <h1>Sertifikat Pencari Ilmu</h1>
+                <div class="sub">Diberikan dengan bangga atas semangat belajar dan ketekunan kepada:</div>
+                <div class="name">${escapeHtml(report.childName)}</div>
+                <div class="desc">
+                  Siswa Kelas ${report.kelas} SD (Fase ${report.fase}) yang telah berlatih dengan tekun,
+                  jujur, dan penuh semangat menuntut ilmu yang bermanfaat.
+                </div>
+                <div class="stats">
+                  ★ ${report.totalStars} Bintang &nbsp;•&nbsp; ${report.topicsCompletedTotal} Topik Tuntas &nbsp;•&nbsp; Penguasaan ${report.averageMasteryPercent}%
+                </div>
+                <div class="sig">
+                  <div>
+                    <div>Tanggal: ${escapeHtml(report.generatedDateLabel)}</div>
+                    <div class="sig-line">Orang Tua / Pendamping</div>
+                  </div>
+                  <div>
+                    <div>Semoga ilmunya berkah!</div>
+                    <div class="sig-line">Haho Learn Nusantara</div>
+                  </div>
+                </div>
+              </div>
+            </body>
+            </html>
+        """.trimIndent()
+    }
+
+    fun printWeeklyWorksheet(
+        context: Context,
+        childName: String,
+        kelas: Int,
+        questions: List<Pair<String, String>>
+    ) {
+        val dateLabel = SimpleDateFormat("dd MMM yyyy", Locale("id", "ID")).format(Date())
+        val html = buildWorksheetHtml(childName, kelas, dateLabel, questions)
+        printHtmlDocument(context, html, "Lembar_Latihan_${childName.replace(Regex("[^A-Za-z0-9]"), "_")}")
+    }
+
+    fun printAchievementCertificate(context: Context, report: WeeklyReportData) {
+        val html = buildCertificateHtml(report)
+        printHtmlDocument(context, html, "Sertifikat_${report.childName.replace(Regex("[^A-Za-z0-9]"), "_")}")
+    }
+
+    private fun printHtmlDocument(context: Context, html: String, jobName: String) {
+        try {
+            val webView = WebView(context)
+            webView.webViewClient = object : WebViewClient() {
+                override fun onPageFinished(view: WebView, url: String?) {
+                    try {
+                        val printManager = context.getSystemService(Context.PRINT_SERVICE) as? PrintManager
+                            ?: return
+                        val adapter = view.createPrintDocumentAdapter(jobName)
+                        printManager.print(jobName, adapter, PrintAttributes.Builder().build())
+                    } catch (_: Exception) {
+                    }
+                }
+            }
             webView.loadDataWithBaseURL(null, html, "text/HTML", "UTF-8", null)
         } catch (_: Exception) {
         }

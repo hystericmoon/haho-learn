@@ -285,7 +285,11 @@
     "answer": "Sumber cahaya menyinari permukaan benda,Benda memantulkan cahaya ke arah kita,Cahaya pantulan masuk ke mata melalui pupil,Otak menerjemahkan sinyal menjadi gambar benda",
     "hint": "Kita tidak dapat melihat di ruang gelap total karena proses ini dimulai dari sumber cahaya.",
     "explanation": "Kita melihat karena cahaya dari sumbernya mengenai benda, dipantulkan masuk ke mata melalui pupil, lalu dikirim ke otak.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "sifat_cahaya"
+    }
   },
   {
     "id": "ipas-B-05-q17",
@@ -303,7 +307,11 @@
     "answer": "Indra penciuman dan indra pengecap bekerja sama mengenali cita rasa",
     "hint": "Rasa enak makanan tidak hanya berasal dari lidah, tetapi juga dari aromanya.",
     "explanation": "Cita rasa makanan terbentuk dari kerja sama lidah sebagai pengecap dan hidung sebagai pencium aroma.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "rangkaian_listrik"
+    }
   },
   {
     "id": "ipas-B-05-q18",
@@ -321,7 +329,11 @@
     "answer": "Pendengaran menurun dan telinga sering berdenging",
     "hint": "Suara terlalu keras memberi tekanan berlebihan pada gendang telinga dan saraf pendengaran.",
     "explanation": "Paparan suara bising secara terus-menerus dapat merusak sel pendengaran di telinga dalam dan menimbulkan denging.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "rangkaian_listrik"
+    }
   },
   {
     "id": "ipas-B-05-q19",
@@ -339,7 +351,11 @@
     "answer": "Pupil=Mengatur banyak sedikitnya cahaya masuk ke mata|Gendang telinga=Bergetar saat menerima gelombang bunyi|Papila lidah=Menampung saraf pengecap berbagai rasa|Pori-pori kulit=Mengeluarkan keringat dari dalam tubuh",
     "hint": "Ingat kembali fungsi pupil di tengah mata dan selaput tipis di telinga.",
     "explanation": "Pupil mengatur cahaya ke mata, gendang telinga bergetar oleh bunyi, papila mengecap rasa, dan pori-pori mengeluarkan keringat.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
   },
   {
     "id": "ipas-B-05-q20",
@@ -357,6 +373,10 @@
     "answer": "Daun telinga menangkap gelombang bunyi dari udara,Bunyi masuk ke liang dan menggetarkan gendang telinga,Getaran diteruskan ke rumah siput di telinga dalam,Saraf mengirim sinyal bunyi menuju otak",
     "hint": "Ikuti jalur bunyi dari bagian telinga paling luar hingga ke saraf menuju otak.",
     "explanation": "Gelombang bunyi ditangkap daun telinga, menggetarkan gendang telinga, diteruskan ke rumah siput, lalu dikirim saraf ke otak.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "sifat_cahaya"
+    }
   }
 ]

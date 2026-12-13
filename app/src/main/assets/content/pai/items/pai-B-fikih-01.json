@@ -6,7 +6,12 @@
     "type": "mcq",
     "prompt": "Puasa pada bulan Ramadan termasuk rukun Islam yang ...",
     "audio_text": "Puasa pada bulan Ramadan termasuk rukun Islam yang keberapa? Pilih: Keempat, Kesatu, Kedua, atau Kelima.",
-    "options": ["Keempat", "Kesatu", "Kedua", "Kelima"],
+    "options": [
+      "Keempat",
+      "Kesatu",
+      "Kedua",
+      "Kelima"
+    ],
     "answer": "Keempat",
     "hint": "Urutannya: syahadat, salat, zakat, puasa, lalu haji.",
     "explanation": "Puasa Ramadan adalah rukun Islam keempat yang wajib dikerjakan umat Islam.",
@@ -55,7 +60,12 @@
     "type": "mcq",
     "prompt": "Makan dan minum pada waktu menjelang subuh sebelum berpuasa disebut ...",
     "audio_text": "Makan dan minum pada waktu menjelang subuh sebelum berpuasa disebut apa? Pilih: Sahur, Berbuka, Tarawih, atau Tadarus.",
-    "options": ["Sahur", "Berbuka", "Tarawih", "Tadarus"],
+    "options": [
+      "Sahur",
+      "Berbuka",
+      "Tarawih",
+      "Tadarus"
+    ],
     "answer": "Sahur",
     "hint": "Rasulullah saw. bersabda bahwa dalam makanan ini terdapat keberkahan.",
     "explanation": "Sahur adalah makan dan minum menjelang fajar sebelum berpuasa, dan merupakan sunah yang penuh berkah.",
@@ -176,7 +186,12 @@
     "type": "mcq",
     "prompt": "Salat sunah malam yang dikerjakan secara khusus pada malam-malam bulan Ramadan adalah salat ...",
     "audio_text": "Salat sunah malam yang dikerjakan secara khusus pada malam-malam bulan Ramadan adalah salat apa? Pilih: Tarawih, Dhuha, Rawatib, atau Istikharah.",
-    "options": ["Tarawih", "Dhuha", "Rawatib", "Istikharah"],
+    "options": [
+      "Tarawih",
+      "Dhuha",
+      "Rawatib",
+      "Istikharah"
+    ],
     "answer": "Tarawih",
     "hint": "Dikerjakan setelah salat Isya pada bulan Ramadan dan ditutup dengan witir.",
     "explanation": "Salat tarawih atau qiyam Ramadan adalah ibadah sunah malam yang sangat dianjurkan selama bulan Ramadan.",
@@ -284,7 +299,13 @@
     "answer": "Karena ia tetap menjaga puasa meski tidak dilihat orang lain sebab yakin Allah Maha Melihat",
     "hint": "Puasa adalah ibadah rahasia antara hamba dengan Allah.",
     "explanation": "Saat sendirian pun orang yang berpuasa tidak minum karena yakin Allah Maha Melihat (muraqabah).",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-B-fikih-01-q18",

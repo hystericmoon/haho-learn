@@ -15,7 +15,12 @@
     "answer": "library",
     "hint": "Tempat yang dipenuhi rak buku cerita dan buku pelajaran.",
     "explanation": "Library berarti perpustakaan. Canteen = kantin, classroom = ruang kelas, schoolyard = halaman sekolah.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
   },
   {
     "id": "eng-B-06-q2",
@@ -33,7 +38,13 @@
     "answer": "di dalam",
     "hint": "Pensil diletakkan di bagian dalam kotak pensil.",
     "explanation": "Preposisi 'in' berarti di dalam.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "mint",
+      "badge_text": "Classroom",
+      "subtitle": "Benda di Kelas"
+    }
   },
   {
     "id": "eng-B-06-q3",
@@ -68,7 +79,13 @@
     "answer": "di atas",
     "hint": "Buku diletakkan menempel di permukaan meja.",
     "explanation": "Preposisi 'on' berarti di atas (menempel pada permukaan benda).",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "mint",
+      "badge_text": "Classroom",
+      "subtitle": "Benda di Kelas"
+    }
   },
   {
     "id": "eng-B-06-q5",
@@ -122,7 +139,12 @@
     "answer": "canteen",
     "hint": "Nama ruangan ini mirip dengan bahasa Indonesianya.",
     "explanation": "Canteen berarti kantin sekolah.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
   },
   {
     "id": "eng-B-06-q8",
@@ -265,7 +287,12 @@
     "answer": "They are",
     "hint": "Untuk benda lebih dari satu, gunakan kata ganti 'They' dan 'are'.",
     "explanation": "Karena 'erasers' jamak, gunakan 'They are on the desk'.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
   },
   {
     "id": "eng-B-06-q16",
@@ -283,7 +310,13 @@
     "answer": "di bawah meja guru",
     "hint": "Cari frasa 'The trash bin is under...'.",
     "explanation": "'Under the teacher's table' berarti di bawah meja guru.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "mint",
+      "badge_text": "Classroom",
+      "subtitle": "Benda di Kelas"
+    }
   },
   {
     "id": "eng-B-06-q17",
@@ -301,7 +334,13 @@
     "answer": "buku catatan",
     "hint": "Perhatikan kata 'on the desk' yang berarti di atas meja.",
     "explanation": "'Notebook on the desk' berarti buku catatan berada di atas meja.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "mint",
+      "badge_text": "Classroom",
+      "subtitle": "Benda di Kelas"
+    }
   },
   {
     "id": "eng-B-06-q18",
@@ -353,6 +392,12 @@
     "answer": "Perpustakaan adalah tempat yang tenang untuk membaca",
     "hint": "Perhatikan kalimat 'The library is quiet' dan 'students read storybooks there'.",
     "explanation": "Teks menjelaskan bahwa perpustakaan tenang ('quiet'), tidak boleh berteriak, dan siswa membaca buku cerita di sana.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "sky",
+      "badge_text": "Greetings",
+      "subtitle": "Sapaan Santun"
+    }
   }
 ]

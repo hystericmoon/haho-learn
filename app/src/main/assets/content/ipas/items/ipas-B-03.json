@@ -68,6 +68,317 @@
     "answer": "Saling tolak-menolak",
     "hint": "Kutub senama saling menjauh, sedangkan kutub berbeda saling mendekat.",
     "explanation": "Sifat magnet: kutub yang sama (U-U atau S-S) akan tolak-menolak, sedangkan kutub berbeda (U-S) akan tarik-menarik.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "rangkaian_listrik"
+    }
+  },
+  {
+    "id": "ipas-B-03-q5",
+    "skill_id": "ipas-B-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Dalam ilmu pengetahuan alam, tarikan atau dorongan yang dapat menggerakkan atau mengubah bentuk benda disebut ...",
+    "audio_text": "Dalam ilmu pengetahuan alam, tarikan atau dorongan yang dapat menggerakkan atau mengubah bentuk benda disebut apa?",
+    "options": [
+      "Gaya",
+      "Massa",
+      "Suhu",
+      "Wujud"
+    ],
+    "answer": "Gaya",
+    "hint": "Kita memberikannya saat mendorong meja atau menarik pintu.",
+    "explanation": "Gaya berupa tarikan atau dorongan yang memengaruhi gerak, arah, kecepatan, dan bentuk suatu benda.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-03-q6",
+    "skill_id": "ipas-B-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Buah mangga yang sudah matang terlepas dari tangkainya dan jatuh ke permukaan tanah karena pengaruh ...",
+    "audio_text": "Buah mangga yang sudah matang jatuh ke permukaan tanah karena pengaruh gaya apa?",
+    "options": [
+      "Gaya gravitasi bumi",
+      "Gaya magnet bumi",
+      "Gaya pegas karet",
+      "Gaya listrik statis"
+    ],
+    "answer": "Gaya gravitasi bumi",
+    "hint": "Gaya tarik bumi menuju ke pusat bumi.",
+    "explanation": "Gaya gravitasi menarik semua benda di sekitar bumi sehingga jatuh ke arah bawah.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-03-q7",
+    "skill_id": "ipas-B-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Saat Umar mengangkat tas sekolah dan mendorong gerbang rumah, jenis gaya yang paling banyak bekerja adalah ...",
+    "audio_text": "Saat Umar mengangkat tas sekolah dan mendorong gerbang rumah, jenis gaya yang bekerja adalah apa?",
+    "options": [
+      "Gaya otot",
+      "Gaya magnet",
+      "Gaya pegas",
+      "Gaya cahaya"
+    ],
+    "answer": "Gaya otot",
+    "hint": "Gaya yang dihasilkan oleh kekuatan otot tubuh manusia atau hewan.",
+    "explanation": "Otot tangan dan kaki menghasilkan gaya otot untuk mengangkat, menarik, dan mendorong benda.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-03-q8",
+    "skill_id": "ipas-B-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Benda di bawah ini yang dapat ditarik kuat oleh magnet adalah ...",
+    "audio_text": "Benda di bawah ini yang dapat ditarik kuat oleh magnet adalah yang mana?",
+    "options": [
+      "Paku besi dan klip kertas baja",
+      "Penggaris plastik dan penghapus karet",
+      "Sendok kayu dan kertas lipat",
+      "Gelas kaca dan batu kerikil"
+    ],
+    "answer": "Paku besi dan klip kertas baja",
+    "hint": "Magnet menarik benda logam tertentu seperti besi, baja, dan nikel.",
+    "explanation": "Paku besi dan klip baja termasuk benda magnetis yang dapat ditarik magnet, sedangkan plastik, kayu, dan kaca tidak.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "rangkaian_listrik"
+    }
+  },
+  {
+    "id": "ipas-B-03-q9",
+    "skill_id": "ipas-B-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Panel surya yang dipasang di atap sekolah mengubah energi cahaya matahari langsung menjadi ...",
+    "audio_text": "Panel surya yang dipasang di atap sekolah mengubah energi cahaya matahari langsung menjadi energi apa?",
+    "options": [
+      "Energi listrik",
+      "Energi bunyi",
+      "Energi pegas",
+      "Energi gravitasi"
+    ],
+    "answer": "Energi listrik",
+    "hint": "Energi bersih ini dapat menyalakan lampu dan kipas kelas.",
+    "explanation": "Panel surya menangkap cahaya matahari dan mengubahnya menjadi energi listrik ramah lingkungan.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "tata_surya"
+    }
+  },
+  {
+    "id": "ipas-B-03-q10",
+    "skill_id": "ipas-B-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Makanan sehat yang kita makan mengandung energi kimia yang di dalam tubuh diubah menjadi panas tubuh dan ...",
+    "audio_text": "Makanan sehat yang kita makan mengandung energi kimia yang diubah di dalam tubuh menjadi panas tubuh dan energi apa?",
+    "options": [
+      "Energi gerak untuk beraktivitas",
+      "Energi listrik untuk lampu",
+      "Energi magnet di telapak tangan",
+      "Energi cahaya dari mata"
+    ],
+    "answer": "Energi gerak untuk beraktivitas",
+    "hint": "Setelah sarapan, tubuh bertenaga untuk berjalan, berlari, dan belajar.",
+    "explanation": "Energi kimia dalam makanan diolah tubuh menjadi energi gerak dan panas agar kita tetap bugar.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-03-q11",
+    "skill_id": "ipas-B-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Ketika plastisin atau adonan tanah liat ditekan dengan kedua telapak tangan hingga menjadi pipih seperti piring, hal itu menunjukkan bahwa gaya dapat ...",
+    "audio_text": "Ketika adonan tanah liat ditekan hingga pipih seperti piring, hal itu menunjukkan bahwa gaya dapat melakukan apa?",
+    "options": [
+      "Mengubah bentuk suatu benda",
+      "Menambah massa jenis benda",
+      "Menghilangkan warna benda",
+      "Mengubah wujud padat menjadi gas"
+    ],
+    "answer": "Mengubah bentuk suatu benda",
+    "hint": "Bentuk bulatnya berubah menjadi pipih setelah ditekan.",
+    "explanation": "Gaya tekan mampu mengubah bentuk benda lunak seperti tanah liat, plastisin, atau kaleng yang diremas.",
     "difficulty": 2
+  },
+  {
+    "id": "ipas-B-03-q12",
+    "skill_id": "ipas-B-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan kegiatan berikut dengan jenis gaya yang paling utama bekerja!",
+    "audio_text": "Pasangkan kegiatan berikut dengan jenis gaya yang paling utama bekerja.",
+    "options": [
+      "Merentangkan karet gelang=Gaya pegas",
+      "Mengerem sepeda hingga berhenti=Gaya gesek",
+      "Menutup pintu kulkas hingga menempel=Gaya magnet",
+      "Daun kering jatuh ke tanah=Gaya gravitasi"
+    ],
+    "answer": "Merentangkan karet gelang=Gaya pegas|Mengerem sepeda hingga berhenti=Gaya gesek|Menutup pintu kulkas hingga menempel=Gaya magnet|Daun kering jatuh ke tanah=Gaya gravitasi",
+    "hint": "Ingat sifat karet elastis, kampas rem roda, pintu kulkas, dan benda jatuh.",
+    "explanation": "Karet memakai gaya pegas, rem memakai gaya gesek, pintu kulkas memiliki magnet, dan daun jatuh karena gravitasi.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-03-q13",
+    "skill_id": "ipas-B-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan peristiwa atau benda dengan transformasi energi yang terjadi!",
+    "audio_text": "Pasangkan peristiwa atau benda dengan transformasi energi yang terjadi.",
+    "options": [
+      "Senter memakai baterai=Kimia menjadi cahaya",
+      "Kincir angin pembangkit=Gerak menjadi listrik",
+      "Kompor gas menyala=Kimia menjadi panas dan cahaya",
+      "Fotosintesis tumbuhan=Cahaya menjadi kimia"
+    ],
+    "answer": "Senter memakai baterai=Kimia menjadi cahaya|Kincir angin pembangkit=Gerak menjadi listrik|Kompor gas menyala=Kimia menjadi panas dan cahaya|Fotosintesis tumbuhan=Cahaya menjadi kimia",
+    "hint": "Perhatikan energi sumber di awal lalu energi yang dihasilkan.",
+    "explanation": "Energi tidak dapat diciptakan atau dimusnahkan, melainkan berubah bentuk dari satu energi ke energi lain.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-03-q14",
+    "skill_id": "ipas-B-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan proses perubahan energi saat anak menarik ketapel karet lalu melepaskan kerikil!",
+    "audio_text": "Urutkan proses perubahan energi saat anak menarik ketapel karet lalu melepaskan kerikil.",
+    "options": [
+      "Karet dilepaskan dan mendorong batu kerikil",
+      "Tangan menarik karet ketapel dengan gaya otot",
+      "Kerikil melesat ke depan membawa energi gerak",
+      "Karet ketapel menegang menyimpan energi pegas"
+    ],
+    "answer": "Tangan menarik karet ketapel dengan gaya otot,Karet ketapel menegang menyimpan energi pegas,Karet dilepaskan dan mendorong batu kerikil,Kerikil melesat ke depan membawa energi gerak",
+    "hint": "Mulai dari tarikan tangan, karet menegang, dilepas, hingga kerikil meluncur.",
+    "explanation": "Gaya otot mengubah posisi karet sehingga tersimpan energi pegas, lalu diubah menjadi energi gerak pada kerikil.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-03-q15",
+    "skill_id": "ipas-B-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan cara memperkecil gaya gesek pada rantai sepeda yang seret dan berbunyi!",
+    "audio_text": "Urutkan cara memperkecil gaya gesek pada rantai sepeda yang seret dan berbunyi.",
+    "options": [
+      "Teteskan oli pelumas secara merata di mata rantai",
+      "Bersihkan kotoran debu dan pasir pada rantai",
+      "Kayuhan sepeda menjadi ringan dan rantai tidak berdecit",
+      "Putar pedal perlahan agar pelumas melapisi roda gigi"
+    ],
+    "answer": "Bersihkan kotoran debu dan pasir pada rantai,Teteskan oli pelumas secara merata di mata rantai,Putar pedal perlahan agar pelumas melapisi roda gigi,Kayuhan sepeda menjadi ringan dan rantai tidak berdecit",
+    "hint": "Bersihkan debu dahulu sebelum meneteskan pelumas.",
+    "explanation": "Membersihkan debu dan memberi pelumas memperlicin permukaan logam sehingga gaya gesek dan keausan berkurang.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "sifat_cahaya"
+    }
+  },
+  {
+    "id": "ipas-B-03-q16",
+    "skill_id": "ipas-B-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan pengaruh gaya saat pemain sepak bola menendang bola yang awalnya diam!",
+    "audio_text": "Urutkan pengaruh gaya saat pemain sepak bola menendang bola yang awalnya diam.",
+    "options": [
+      "Bola melaju cepat ke arah gawang",
+      "Kaki mengayun memberikan gaya dorong pada bola diam",
+      "Penjaga gawang menangkap bola hingga berhenti"
+    ],
+    "answer": "Kaki mengayun memberikan gaya dorong pada bola diam,Bola melaju cepat ke arah gawang,Penjaga gawang menangkap bola hingga berhenti",
+    "hint": "Bola diam diberi gaya agar bergerak, lalu dihentikan oleh gaya tahan penjaga gawang.",
+    "explanation": "Gaya dapat membuat benda diam menjadi bergerak dan membuat benda bergerak menjadi berhenti.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-03-q17",
+    "skill_id": "ipas-B-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Kelereng digelindingkan dengan tenaga yang sama di dua lintasan berbeda: lantai keramik licin dan halaman berumput tebal. Di halaman berumput, kelereng berhenti jauh lebih cepat karena ...",
+    "audio_text": "Kelereng digelindingkan dengan tenaga sama di lantai keramik dan halaman berumput. Mengapa di rumput kelereng berhenti jauh lebih cepat?",
+    "options": [
+      "Permukaan rumput kasar menghasilkan gaya gesek jauh lebih besar yang menghambat gerak",
+      "Gaya gravitasi hanya bekerja di atas rumput dan hilang di keramik",
+      "Kelereng kehilangan seluruh massanya saat menyentuh rumput hijau",
+      "Lantai keramik memiliki gaya magnet yang mendorong kelereng"
+    ],
+    "answer": "Permukaan rumput kasar menghasilkan gaya gesek jauh lebih besar yang menghambat gerak",
+    "hint": "Gaya gesek selalu berlawanan arah dengan gerakan benda.",
+    "explanation": "Semakin kasar permukaan lintasan, semakin besar gaya gesek yang memperlambat dan menghentikan gerak kelereng.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-B-03-q18",
+    "skill_id": "ipas-B-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Dalam permainan bulu tangkis, pemain memukul kok yang sedang meluncur ke arahnya sehingga kok berbalik arah ke lapangan lawan dengan cepat. Peristiwa ini membuktikan gaya dapat ...",
+    "audio_text": "Pemain bulu tangkis memukul kok yang datang sehingga berbalik arah dengan cepat. Peristiwa ini membuktikan gaya dapat melakukan apa?",
+    "options": [
+      "Mengubah arah gerak dan kecepatan benda",
+      "Mengubah wujud padat kok menjadi cair",
+      "Menghilangkan gaya tarik bumi pada kok",
+      "Mengubah energi listrik menjadi energi magnet"
+    ],
+    "answer": "Mengubah arah gerak dan kecepatan benda",
+    "hint": "Perhatikan arah datang kok sebelum dipukul dan setelah dipukul raket.",
+    "explanation": "Pukulan raket memberi gaya berlawanan sehingga mengubah arah gerak serta mempercepat laju kok.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "siklus_air"
+    }
+  },
+  {
+    "id": "ipas-B-03-q19",
+    "skill_id": "ipas-B-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan masalah gaya gesek sehari-hari dengan solusi ilmiah yang paling tepat!",
+    "audio_text": "Pasangkan masalah gaya gesek sehari-hari dengan solusi ilmiah yang paling tepat.",
+    "options": [
+      "Lantai kamar mandi licin=Memasang keset karet beralur kasar",
+      "Engsel pintu berbunyi keras=Mengoleskan minyak pelumas pada engsel",
+      "Lemari kayu berat sulit digeser=Memasang roda kecil di bawah kaki lemari",
+      "Ban sepeda sudah gundul=Mengganti ban dengan alur yang dalam"
+    ],
+    "answer": "Lantai kamar mandi licin=Memasang keset karet beralur kasar|Engsel pintu berbunyi keras=Mengoleskan minyak pelumas pada engsel|Lemari kayu berat sulit digeser=Memasang roda kecil di bawah kaki lemari|Ban sepeda sudah gundul=Mengganti ban dengan alur yang dalam",
+    "hint": "Pikirkan kapan gesekan perlu diperbesar demi keselamatan dan kapan perlu diperkecil agar lancar.",
+    "explanation": "Gesekan diperbesar pada keset dan ban agar tidak terpeleset, serta diperkecil dengan pelumas dan roda agar gerak mudah.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-B-03-q20",
+    "skill_id": "ipas-B-03-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan perubahan energi pada Pembangkit Listrik Tenaga Air (PLTA) hingga menyalakan lampu rumah!",
+    "audio_text": "Urutkan perubahan energi pada Pembangkit Listrik Tenaga Air hingga menyalakan lampu rumah.",
+    "options": [
+      "Turbin yang berputar menggerakkan generator menghasilkan listrik",
+      "Air bendungan mengalir deras memutar baling-baling turbin",
+      "Listrik disalurkan lewat kabel ke rumah dan menyalakan lampu",
+      "Air tersimpan di waduk ketinggian memiliki energi potensial"
+    ],
+    "answer": "Air tersimpan di waduk ketinggian memiliki energi potensial,Air bendungan mengalir deras memutar baling-baling turbin,Turbin yang berputar menggerakkan generator menghasilkan listrik,Listrik disalurkan lewat kabel ke rumah dan menyalakan lampu",
+    "hint": "Ikuti aliran air dari waduk atas, memutar turbin dan generator, hingga menjadi cahaya lampu.",
+    "explanation": "PLTA mengubah energi potensial air tinggi menjadi energi gerak turbin, lalu menjadi listrik yang dipakai di rumah.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "rangkaian_listrik"
+    }
   }
 ]

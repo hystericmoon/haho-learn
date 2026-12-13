@@ -8,7 +8,7 @@
     "prompt": "Bilangan yang terdiri dari 8 ribuan, 2 ratusan, 0 puluhan, dan 0 satuan adalah ...",
     "audio_text": "Bilangan yang terdiri dari delapan ribuan, dua ratusan, nol puluhan, dan nol satuan adalah titik-titik",
     "answer": "8.200",
-    "hint": "Tulis angka ribuan, ratusan, puluhan, lalu satuan dari kiri ke kanan.",
+    "hint": "Susun angka nilai tempat pada soal (8, 2, 0, 0) berurutan dari kiri ke kanan.",
     "explanation": "8.000 + 200 + 0 + 0 = 8.200.",
     "difficulty": 3,
     "check": {
@@ -30,7 +30,7 @@
     "prompt": "Banyak pengunjung pasar pada empat hari adalah 4.585, 4.615, 4.558, 4.515. Manakah bilangan yang paling besar?",
     "audio_text": "Banyak pengunjung pasar pada empat hari adalah empat ribu lima ratus delapan puluh lima, empat ribu enam ratus lima belas, empat ribu lima ratus lima puluh delapan, empat ribu lima ratus lima belas. Manakah bilangan yang paling besar?",
     "answer": "4.615",
-    "hint": "Bandingkan ribuan dulu, lalu ratusan, puluhan, dan satuan.",
+    "hint": "Perhatikan angka 4.585 dan 4.615 pada soal: bandingkan ribuan dulu, lalu ratusan, puluhan, dan satuan.",
     "explanation": "Setelah dibandingkan dari ribuan, bilangan terbesar 4.615 dan terkecil 4.515.",
     "difficulty": 2,
     "check": {
@@ -52,7 +52,7 @@
     "prompt": "Urutkan bilangan berikut dari yang TERKECIL ke TERBESAR!",
     "audio_text": "Urutkan bilangan berikut dari yang TERKECIL ke TERBESAR!",
     "answer": "6537,6600,6608,6651",
-    "hint": "Lihat angka ribuan dulu. Jika sama, lihat ratusan.",
+    "hint": "Bandingkan bilangan 6537, 6600, 6651, 6608, lalu susun berurutan dari terkecil ke terbesar.",
     "explanation": "Urutannya: 6.537, 6.600, 6.608, 6.651.",
     "difficulty": 2,
     "check": {
@@ -74,7 +74,7 @@
     "prompt": "Bulatkan 8.079 ke ratusan terdekat. Hasilnya ...",
     "audio_text": "Bulatkan delapan ribu tujuh puluh sembilan ke ratusan terdekat. Hasilnya titik-titik",
     "answer": "8.100",
-    "hint": "Lihat angka di sebelah kanan tempat ratusan. Jika 5 atau lebih, naik.",
+    "hint": "Pada bilangan 8.079, lihat angka tepat di kanan ratusan: jika 5 atau lebih naik, jika kurang tetap.",
     "explanation": "Bilangan 8.079 berada di antara 8.000 dan 8.100. Yang terdekat adalah 8.100.",
     "difficulty": 1,
     "check": {
@@ -96,7 +96,7 @@
     "prompt": "Koperasi sekolah menjual 8.858 buku tulis dalam setahun. Dibulatkan ke ribuan terdekat, banyaknya kira-kira ...",
     "audio_text": "Koperasi sekolah menjual delapan ribu delapan ratus lima puluh delapan buku tulis dalam setahun. Dibulatkan ke ribuan terdekat, banyaknya kira-kira titik-titik",
     "answer": "9.000",
-    "hint": "Bulatkan: angka kanan 5 atau lebih, naik. Kurang dari 5, turun.",
+    "hint": "Pada bilangan 8.858, lihat angka tepat di kanan ribuan: jika 5 atau lebih naik, jika kurang tetap.",
     "explanation": "Bilangan 8.858 dibulatkan menjadi 9.000.",
     "difficulty": 2,
     "check": {
@@ -118,7 +118,7 @@
     "prompt": "Bilangan yang 1.000 lebih besar dari 6.550 adalah ...",
     "audio_text": "Bilangan yang seribu lebih besar dari enam ribu lima ratus lima puluh adalah titik-titik",
     "answer": "7.550",
-    "hint": "Hanya satu angka yang berubah, yaitu angka di tempat yang sesuai.",
+    "hint": "Bandingkan setiap pilihan dengan 1.000; cari bilangan yang ada setelah 1.000 saat menghitung maju. Cek pilihan seperti 6.650 dan 7.550.",
     "explanation": "6.550 + 1.000 = 7.550.",
     "difficulty": 1,
     "check": {
@@ -135,7 +135,7 @@
     "prompt": "Bilangan tepat sesudah 9.000 adalah ...",
     "audio_text": "Bilangan tepat sesudah sembilan ribu adalah titik-titik",
     "answer": "9.001",
-    "hint": "Hitung mundur 1 jika sebelum, maju 1 jika sesudah. Perhatikan angka nol.",
+    "hint": "Perhatikan angka 9.000 pada soal: hitung mundur 1 jika sebelum, maju 1 jika sesudah. Perhatikan angka nol.",
     "explanation": "9.000 + 1 = 9.001.",
     "difficulty": 1,
     "check": {
@@ -152,7 +152,7 @@
     "prompt": "Lengkapi pola bilangan: 3.600, 4.600, 5.600, 6.600, ...",
     "audio_text": "Lengkapi pola bilangan: tiga ribu enam ratus, empat ribu enam ratus, lima ribu enam ratus, enam ribu enam ratus, titik-titik",
     "answer": "7.600",
-    "hint": "Cari selisih tiap dua bilangan berurutan. Selisihnya 1.000.",
+    "hint": "Amati urutan 3.600, 4.600, 5.600, 6.600 untuk menemukan selisih tetap antarbilangan yang berdekatan.",
     "explanation": "Pola bertambah 1.000. Setelah 6.600 adalah 7.600.",
     "difficulty": 2,
     "check": {
@@ -169,7 +169,7 @@
     "prompt": "Bilangan yang terdiri dari 5 ribuan, 3 ratusan, 7 puluhan, dan 8 satuan adalah ...",
     "audio_text": "Bilangan yang terdiri dari lima ribuan, tiga ratusan, tujuh puluhan, dan delapan satuan adalah titik-titik",
     "answer": "5.378",
-    "hint": "Tulis angka ribuan, ratusan, puluhan, lalu satuan dari kiri ke kanan.",
+    "hint": "Susun angka nilai tempat pada soal (5, 3, 7, 8) berurutan dari kiri ke kanan.",
     "explanation": "5.000 + 300 + 70 + 8 = 5.378.",
     "difficulty": 1,
     "check": {
@@ -186,7 +186,7 @@
     "prompt": "Hasil panen padi empat petak sawah (kg) adalah 8.692, 8.702, 8.629, 8.642. Manakah bilangan yang paling besar?",
     "audio_text": "Hasil panen padi empat petak sawah (kg) adalah delapan ribu enam ratus sembilan puluh dua, delapan ribu tujuh ratus dua, delapan ribu enam ratus dua puluh sembilan, delapan ribu enam ratus empat puluh dua. Manakah bilangan yang paling besar?",
     "answer": "8.702",
-    "hint": "Bandingkan ribuan dulu, lalu ratusan, puluhan, dan satuan.",
+    "hint": "Perhatikan angka 8.692 dan 8.702 pada soal: bandingkan ribuan dulu, lalu ratusan, puluhan, dan satuan.",
     "explanation": "Setelah dibandingkan dari ribuan, bilangan terbesar 8.702 dan terkecil 8.629.",
     "difficulty": 3,
     "check": {
@@ -208,7 +208,7 @@
     "prompt": "Urutkan bilangan berikut dari yang TERBESAR ke TERKECIL!",
     "audio_text": "Urutkan bilangan berikut dari yang TERBESAR ke TERKECIL!",
     "answer": "5618,5606,5600,5568",
-    "hint": "Lihat angka ribuan dulu. Jika sama, lihat ratusan.",
+    "hint": "Bandingkan bilangan 5618, 5600, 5568, 5606, lalu susun berurutan dari terbesar ke terkecil.",
     "explanation": "Urutannya: 5.618, 5.606, 5.600, 5.568.",
     "difficulty": 3,
     "check": {
@@ -230,7 +230,7 @@
     "prompt": "Bulatkan 3.278 ke puluhan terdekat. Hasilnya ...",
     "audio_text": "Bulatkan tiga ribu dua ratus tujuh puluh delapan ke puluhan terdekat. Hasilnya titik-titik",
     "answer": "3.280",
-    "hint": "Lihat angka di sebelah kanan tempat puluhan. Jika 5 atau lebih, naik.",
+    "hint": "Pada bilangan 3.278, lihat angka tepat di kanan puluhan: jika 5 atau lebih naik, jika kurang tetap.",
     "explanation": "Bilangan 3.278 berada di antara 3.270 dan 3.280. Yang terdekat adalah 3.280.",
     "difficulty": 2,
     "check": {
@@ -252,7 +252,7 @@
     "prompt": "Koperasi sekolah menjual 2.857 buku tulis dalam setahun. Dibulatkan ke ribuan terdekat, banyaknya kira-kira ...",
     "audio_text": "Koperasi sekolah menjual dua ribu delapan ratus lima puluh tujuh buku tulis dalam setahun. Dibulatkan ke ribuan terdekat, banyaknya kira-kira titik-titik",
     "answer": "3.000",
-    "hint": "Bulatkan: angka kanan 5 atau lebih, naik. Kurang dari 5, turun.",
+    "hint": "Pada bilangan 2.857, lihat angka tepat di kanan ribuan: jika 5 atau lebih naik, jika kurang tetap.",
     "explanation": "Bilangan 2.857 dibulatkan menjadi 3.000.",
     "difficulty": 3,
     "check": {
@@ -269,7 +269,7 @@
     "prompt": "Bilangan yang 100 lebih besar dari 6.226 adalah ...",
     "audio_text": "Bilangan yang seratus lebih besar dari enam ribu dua ratus dua puluh enam adalah titik-titik",
     "answer": "6.326",
-    "hint": "Hanya satu angka yang berubah, yaitu angka di tempat yang sesuai.",
+    "hint": "Bandingkan setiap pilihan dengan 100; cari bilangan yang ada setelah 100 saat menghitung maju.",
     "explanation": "6.226 + 100 = 6.326.",
     "difficulty": 1,
     "check": {
@@ -286,7 +286,7 @@
     "prompt": "Bilangan tepat sebelum 6.100 adalah ...",
     "audio_text": "Bilangan tepat sebelum enam ribu seratus adalah titik-titik",
     "answer": "6.099",
-    "hint": "Hitung mundur 1 jika sebelum, maju 1 jika sesudah. Perhatikan angka nol.",
+    "hint": "Perhatikan angka 6.100 pada soal: hitung mundur 1 jika sebelum, maju 1 jika sesudah. Perhatikan angka nol.",
     "explanation": "6.100 - 1 = 6.099.",
     "difficulty": 1,
     "check": {
@@ -308,7 +308,7 @@
     "prompt": "Lengkapi pola bilangan: 1.600, 1.850, 2.100, 2.350, ...",
     "audio_text": "Lengkapi pola bilangan: seribu enam ratus, seribu delapan ratus lima puluh, dua ribu seratus, dua ribu tiga ratus lima puluh, titik-titik",
     "answer": "2.600",
-    "hint": "Cari selisih tiap dua bilangan berurutan. Selisihnya 250.",
+    "hint": "Amati urutan 1.600, 1.850, 2.100, 2.350 untuk menemukan selisih tetap antarbilangan yang berdekatan.",
     "explanation": "Pola bertambah 250. Setelah 2.350 adalah 2.600.",
     "difficulty": 3,
     "check": {
@@ -330,7 +330,7 @@
     "prompt": "Bilangan yang terdiri dari 7 ribuan, 0 ratusan, 3 puluhan, dan 0 satuan adalah ...",
     "audio_text": "Bilangan yang terdiri dari tujuh ribuan, nol ratusan, tiga puluhan, dan nol satuan adalah titik-titik",
     "answer": "7.030",
-    "hint": "Tulis angka ribuan, ratusan, puluhan, lalu satuan dari kiri ke kanan.",
+    "hint": "Susun angka nilai tempat pada soal (7, 0, 3, 0) berurutan dari kiri ke kanan.",
     "explanation": "7.000 + 0 + 30 + 0 = 7.030.",
     "difficulty": 2,
     "check": {
@@ -352,7 +352,7 @@
     "prompt": "Pada bilangan 5.488, angka 8 berada di tempat puluhan. Berapa nilai angka 8 itu?",
     "audio_text": "Pada bilangan lima ribu empat ratus delapan puluh delapan, angka delapan berada di tempat puluhan. Berapa nilai angka delapan itu?",
     "answer": "80",
-    "hint": "Nilai angka = angka itu dikali nilai tempatnya.",
+    "hint": "Perhatikan angka 5.488 dan 8 pada soal: nilai angka = angka itu dikali nilai tempatnya.",
     "explanation": "Angka 8 di tempat puluhan, nilainya 8 x 10 = 80.",
     "difficulty": 2,
     "check": {
@@ -374,7 +374,7 @@
     "prompt": "Banyak pengunjung pasar pada empat hari adalah 6.892, 7.692, 6.829, 6.852. Manakah bilangan yang paling kecil?",
     "audio_text": "Banyak pengunjung pasar pada empat hari adalah enam ribu delapan ratus sembilan puluh dua, tujuh ribu enam ratus sembilan puluh dua, enam ribu delapan ratus dua puluh sembilan, enam ribu delapan ratus lima puluh dua. Manakah bilangan yang paling kecil?",
     "answer": "6.829",
-    "hint": "Bandingkan ribuan dulu, lalu ratusan, puluhan, dan satuan.",
+    "hint": "Perhatikan angka 6.892 dan 7.692 pada soal: bandingkan ribuan dulu, lalu ratusan, puluhan, dan satuan.",
     "explanation": "Setelah dibandingkan dari ribuan, bilangan terbesar 7.692 dan terkecil 6.829.",
     "difficulty": 2,
     "check": {
@@ -396,7 +396,7 @@
     "prompt": "Bulatkan 4.576 ke puluhan terdekat. Hasilnya ...",
     "audio_text": "Bulatkan empat ribu lima ratus tujuh puluh enam ke puluhan terdekat. Hasilnya titik-titik",
     "answer": "4.580",
-    "hint": "Lihat angka di sebelah kanan tempat puluhan. Jika 5 atau lebih, naik.",
+    "hint": "Pada bilangan 4.576, lihat angka tepat di kanan puluhan: jika 5 atau lebih naik, jika kurang tetap.",
     "explanation": "Bilangan 4.576 berada di antara 4.570 dan 4.580. Yang terdekat adalah 4.580.",
     "difficulty": 2,
     "check": {
@@ -413,7 +413,7 @@
     "prompt": "Koperasi sekolah menjual 4.596 buku tulis dalam setahun. Dibulatkan ke ratusan terdekat, banyaknya kira-kira ...",
     "audio_text": "Koperasi sekolah menjual empat ribu lima ratus sembilan puluh enam buku tulis dalam setahun. Dibulatkan ke ratusan terdekat, banyaknya kira-kira titik-titik",
     "answer": "4.600",
-    "hint": "Bulatkan: angka kanan 5 atau lebih, naik. Kurang dari 5, turun.",
+    "hint": "Pada bilangan 4.596, lihat angka tepat di kanan ratusan: jika 5 atau lebih naik, jika kurang tetap.",
     "explanation": "Bilangan 4.596 dibulatkan menjadi 4.600.",
     "difficulty": 1,
     "check": {
@@ -435,7 +435,7 @@
     "prompt": "Bilangan yang 1.000 lebih besar dari 6.619 adalah ...",
     "audio_text": "Bilangan yang seribu lebih besar dari enam ribu enam ratus sembilan belas adalah titik-titik",
     "answer": "7.619",
-    "hint": "Hanya satu angka yang berubah, yaitu angka di tempat yang sesuai.",
+    "hint": "Bandingkan setiap pilihan dengan 1.000; cari bilangan yang ada setelah 1.000 saat menghitung maju. Cek pilihan seperti 7.619 dan 6.719.",
     "explanation": "6.619 + 1.000 = 7.619.",
     "difficulty": 2,
     "check": {
@@ -452,7 +452,7 @@
     "prompt": "Bilangan tepat sebelum 1.000 adalah ...",
     "audio_text": "Bilangan tepat sebelum seribu adalah titik-titik",
     "answer": "999",
-    "hint": "Hitung mundur 1 jika sebelum, maju 1 jika sesudah. Perhatikan angka nol.",
+    "hint": "Perhatikan angka 1.000 pada soal: hitung mundur 1 jika sebelum, maju 1 jika sesudah. Perhatikan angka nol.",
     "explanation": "1.000 - 1 = 999.",
     "difficulty": 1,
     "check": {
@@ -474,7 +474,7 @@
     "prompt": "Lengkapi pola bilangan: 5.400, 6.400, 7.400, 8.400, ...",
     "audio_text": "Lengkapi pola bilangan: lima ribu empat ratus, enam ribu empat ratus, tujuh ribu empat ratus, delapan ribu empat ratus, titik-titik",
     "answer": "9.400",
-    "hint": "Cari selisih tiap dua bilangan berurutan. Selisihnya 1.000.",
+    "hint": "Amati urutan 5.400, 6.400, 7.400, 8.400 untuk menemukan selisih tetap antarbilangan yang berdekatan.",
     "explanation": "Pola bertambah 1.000. Setelah 8.400 adalah 9.400.",
     "difficulty": 2,
     "check": {
@@ -491,7 +491,7 @@
     "prompt": "Bilangan yang terdiri dari 2 ribuan, 7 ratusan, 8 puluhan, dan 2 satuan adalah ...",
     "audio_text": "Bilangan yang terdiri dari dua ribuan, tujuh ratusan, delapan puluhan, dan dua satuan adalah titik-titik",
     "answer": "2.782",
-    "hint": "Tulis angka ribuan, ratusan, puluhan, lalu satuan dari kiri ke kanan.",
+    "hint": "Susun angka nilai tempat pada soal (2, 7, 8, 2) berurutan dari kiri ke kanan.",
     "explanation": "2.000 + 700 + 80 + 2 = 2.782.",
     "difficulty": 2,
     "check": {
@@ -508,7 +508,7 @@
     "prompt": "Pada bilangan 1.098, angka 1 berada di tempat ribuan. Berapa nilai angka 1 itu?",
     "audio_text": "Pada bilangan seribu sembilan puluh delapan, angka satu berada di tempat ribuan. Berapa nilai angka satu itu?",
     "answer": "1.000",
-    "hint": "Nilai angka = angka itu dikali nilai tempatnya.",
+    "hint": "Perhatikan angka 1.098 dan 1 pada soal: nilai angka = angka itu dikali nilai tempatnya.",
     "explanation": "Angka 1 di tempat ribuan, nilainya 1 x 1.000 = 1.000.",
     "difficulty": 1,
     "check": {
@@ -530,7 +530,7 @@
     "prompt": "Banyak pengunjung pasar pada empat hari adalah 9.769, 4.515, 1.555, 6.957. Manakah bilangan yang paling besar?",
     "audio_text": "Banyak pengunjung pasar pada empat hari adalah sembilan ribu tujuh ratus enam puluh sembilan, empat ribu lima ratus lima belas, seribu lima ratus lima puluh lima, enam ribu sembilan ratus lima puluh tujuh. Manakah bilangan yang paling besar?",
     "answer": "9.769",
-    "hint": "Bandingkan ribuan dulu, lalu ratusan, puluhan, dan satuan.",
+    "hint": "Perhatikan angka 9.769 dan 4.515 pada soal: bandingkan ribuan dulu, lalu ratusan, puluhan, dan satuan.",
     "explanation": "Setelah dibandingkan dari ribuan, bilangan terbesar 9.769 dan terkecil 1.555.",
     "difficulty": 1,
     "check": {
@@ -574,7 +574,7 @@
     "prompt": "Koperasi sekolah menjual 1.824 buku tulis dalam setahun. Dibulatkan ke ribuan terdekat, banyaknya kira-kira ...",
     "audio_text": "Koperasi sekolah menjual seribu delapan ratus dua puluh empat buku tulis dalam setahun. Dibulatkan ke ribuan terdekat, banyaknya kira-kira titik-titik",
     "answer": "2.000",
-    "hint": "Bulatkan: angka kanan 5 atau lebih, naik. Kurang dari 5, turun.",
+    "hint": "Pada bilangan 1.824, lihat angka tepat di kanan ribuan: jika 5 atau lebih naik, jika kurang tetap.",
     "explanation": "Bilangan 1.824 dibulatkan menjadi 2.000.",
     "difficulty": 3,
     "check": {
@@ -596,7 +596,7 @@
     "prompt": "Bilangan yang 10 lebih kecil dari 5.752 adalah ...",
     "audio_text": "Bilangan yang sepuluh lebih kecil dari lima ribu tujuh ratus lima puluh dua adalah titik-titik",
     "answer": "5.742",
-    "hint": "Hanya satu angka yang berubah, yaitu angka di tempat yang sesuai.",
+    "hint": "Bandingkan setiap pilihan dengan 10; cari bilangan yang disebut lebih dulu sebelum 10. Cek pilihan seperti 5.751 dan 5.762.",
     "explanation": "5.752 - 10 = 5.742.",
     "difficulty": 2,
     "check": {
@@ -618,7 +618,7 @@
     "prompt": "Bilangan tepat sesudah 1.000 adalah ...",
     "audio_text": "Bilangan tepat sesudah seribu adalah titik-titik",
     "answer": "1.001",
-    "hint": "Hitung mundur 1 jika sebelum, maju 1 jika sesudah. Perhatikan angka nol.",
+    "hint": "Perhatikan angka 1.000 pada soal: hitung mundur 1 jika sebelum, maju 1 jika sesudah. Perhatikan angka nol. Cek pilihan seperti 1.010 dan 1.001.",
     "explanation": "1.000 + 1 = 1.001.",
     "difficulty": 3,
     "check": {
@@ -640,7 +640,7 @@
     "prompt": "Lengkapi pola bilangan: 2.800, 3.800, 4.800, 5.800, ...",
     "audio_text": "Lengkapi pola bilangan: dua ribu delapan ratus, tiga ribu delapan ratus, empat ribu delapan ratus, lima ribu delapan ratus, titik-titik",
     "answer": "6.800",
-    "hint": "Cari selisih tiap dua bilangan berurutan. Selisihnya 1.000.",
+    "hint": "Amati urutan 2.800, 3.800, 4.800, 5.800 untuk menemukan selisih tetap antarbilangan yang berdekatan.",
     "explanation": "Pola bertambah 1.000. Setelah 5.800 adalah 6.800.",
     "difficulty": 1,
     "check": {
@@ -662,7 +662,7 @@
     "prompt": "Bilangan yang terdiri dari 1 ribuan, 3 ratusan, 6 puluhan, dan 2 satuan adalah ...",
     "audio_text": "Bilangan yang terdiri dari satu ribuan, tiga ratusan, enam puluhan, dan dua satuan adalah titik-titik",
     "answer": "1.362",
-    "hint": "Tulis angka ribuan, ratusan, puluhan, lalu satuan dari kiri ke kanan.",
+    "hint": "Susun angka nilai tempat pada soal (1, 3, 6, 2) berurutan dari kiri ke kanan.",
     "explanation": "1.000 + 300 + 60 + 2 = 1.362.",
     "difficulty": 1,
     "check": {
@@ -684,7 +684,7 @@
     "prompt": "Pada bilangan 7.064, angka 6 berada di tempat puluhan. Berapa nilai angka 6 itu?",
     "audio_text": "Pada bilangan tujuh ribu enam puluh empat, angka enam berada di tempat puluhan. Berapa nilai angka enam itu?",
     "answer": "60",
-    "hint": "Nilai angka = angka itu dikali nilai tempatnya.",
+    "hint": "Perhatikan angka 7.064 dan 6 pada soal: nilai angka = angka itu dikali nilai tempatnya.",
     "explanation": "Angka 6 di tempat puluhan, nilainya 6 x 10 = 60.",
     "difficulty": 1,
     "check": {
@@ -701,7 +701,7 @@
     "prompt": "Banyak pengunjung pasar pada empat hari adalah 3.627, 8.807, 6.846, 6.439. Manakah bilangan yang paling kecil?",
     "audio_text": "Banyak pengunjung pasar pada empat hari adalah tiga ribu enam ratus dua puluh tujuh, delapan ribu delapan ratus tujuh, enam ribu delapan ratus empat puluh enam, enam ribu empat ratus tiga puluh sembilan. Manakah bilangan yang paling kecil?",
     "answer": "3.627",
-    "hint": "Bandingkan ribuan dulu, lalu ratusan, puluhan, dan satuan.",
+    "hint": "Perhatikan angka 3.627 dan 8.807 pada soal: bandingkan ribuan dulu, lalu ratusan, puluhan, dan satuan.",
     "explanation": "Setelah dibandingkan dari ribuan, bilangan terbesar 8.807 dan terkecil 3.627.",
     "difficulty": 1,
     "check": {
@@ -723,7 +723,7 @@
     "prompt": "Bulatkan 3.324 ke ratusan terdekat. Hasilnya ...",
     "audio_text": "Bulatkan tiga ribu tiga ratus dua puluh empat ke ratusan terdekat. Hasilnya titik-titik",
     "answer": "3.300",
-    "hint": "Lihat angka di sebelah kanan tempat ratusan. Jika 5 atau lebih, naik.",
+    "hint": "Pada bilangan 3.324, lihat angka tepat di kanan ratusan: jika 5 atau lebih naik, jika kurang tetap.",
     "explanation": "Bilangan 3.324 berada di antara 3.300 dan 3.400. Yang terdekat adalah 3.300.",
     "difficulty": 1,
     "check": {
@@ -740,7 +740,7 @@
     "prompt": "Pak Made memanen 7.191 butir kelapa. Jika dibulatkan ke ribuan terdekat, hasil panennya kira-kira ...",
     "audio_text": "Pak Made memanen tujuh ribu seratus sembilan puluh satu butir kelapa. Jika dibulatkan ke ribuan terdekat, hasil panennya kira-kira titik-titik",
     "answer": "7.000",
-    "hint": "Bulatkan: angka kanan 5 atau lebih, naik. Kurang dari 5, turun.",
+    "hint": "Pada bilangan 7.191, lihat angka tepat di kanan ribuan: jika 5 atau lebih naik, jika kurang tetap.",
     "explanation": "Bilangan 7.191 dibulatkan menjadi 7.000.",
     "difficulty": 1,
     "check": {
@@ -757,7 +757,7 @@
     "prompt": "Bilangan yang 1.000 lebih kecil dari 6.103 adalah ...",
     "audio_text": "Bilangan yang seribu lebih kecil dari enam ribu seratus tiga adalah titik-titik",
     "answer": "5.103",
-    "hint": "Hanya satu angka yang berubah, yaitu angka di tempat yang sesuai.",
+    "hint": "Bandingkan setiap pilihan dengan 1.000; cari bilangan yang disebut lebih dulu sebelum 1.000.",
     "explanation": "6.103 - 1.000 = 5.103.",
     "difficulty": 3,
     "check": {
@@ -779,7 +779,7 @@
     "prompt": "Bilangan tepat sesudah 8.000 adalah ...",
     "audio_text": "Bilangan tepat sesudah delapan ribu adalah titik-titik",
     "answer": "8.001",
-    "hint": "Hitung mundur 1 jika sebelum, maju 1 jika sesudah. Perhatikan angka nol.",
+    "hint": "Perhatikan angka 8.000 pada soal: hitung mundur 1 jika sebelum, maju 1 jika sesudah. Perhatikan angka nol.",
     "explanation": "8.000 + 1 = 8.001.",
     "difficulty": 2,
     "check": {
@@ -801,7 +801,7 @@
     "prompt": "Lengkapi pola bilangan: 2.600, 2.850, 3.100, 3.350, ...",
     "audio_text": "Lengkapi pola bilangan: dua ribu enam ratus, dua ribu delapan ratus lima puluh, tiga ribu seratus, tiga ribu tiga ratus lima puluh, titik-titik",
     "answer": "3.600",
-    "hint": "Cari selisih tiap dua bilangan berurutan. Selisihnya 250.",
+    "hint": "Amati urutan 2.600, 2.850, 3.100, 3.350 untuk menemukan selisih tetap antarbilangan yang berdekatan.",
     "explanation": "Pola bertambah 250. Setelah 3.350 adalah 3.600.",
     "difficulty": 2,
     "check": {

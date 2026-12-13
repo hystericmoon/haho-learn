@@ -55,6 +55,21 @@
             }
           ],
           "items_file": "items/pai-A-akhlak-03.json"
+        },
+        {
+          "id": "pai-A-adab-01",
+          "title": "Kisah Adab di Rumah dan Sekolah",
+          "kelas": 2,
+          "order": 14,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-A-adab-01-s1",
+              "desc": "Memilih sikap adab yang baik saat berbakti kepada orang tua, makan bersama, dan menghormati guru di sekolah",
+              "activity_type": "scenario"
+            }
+          ],
+          "items_file": "items/pai-A-adab-01.json"
         }
       ]
     },

@@ -6,12 +6,23 @@
     "type": "mcq",
     "prompt": "Lihat dua pita pecahan di atas (2/4 dan 1/2). Manakah pecahan yang senilai dengan 1/2?",
     "audio_text": "Lihat dua pita pecahan di layar. Pecahan manakah yang senilai dengan setengah?",
-    "options": ["2/4", "2/3", "1/4", "3/4"],
+    "options": [
+      "2/4",
+      "2/3",
+      "1/4",
+      "3/4"
+    ],
     "answer": "2/4",
     "hint": "Kalikan pembilang dan penyebut 1/2 dengan angka 2.",
     "explanation": "1/2 = (1×2)/(2×2) = 2/4. Kedua pita memiliki panjang bagian berwarna yang sama.",
     "difficulty": 1,
-    "visual": { "kind": "fraction_bar", "numerator": 1, "denominator": 2, "second_numerator": 2, "second_denominator": 4 }
+    "visual": {
+      "kind": "fraction_bar",
+      "numerator": 1,
+      "denominator": 2,
+      "second_numerator": 2,
+      "second_denominator": 4
+    }
   },
   {
     "id": "mat-B-bil-04-q2",
@@ -20,12 +31,23 @@
     "type": "mcq",
     "prompt": "Pecahan manakah yang senilai dengan 2/3?",
     "audio_text": "Pecahan manakah yang senilai dengan dua per tiga?",
-    "options": ["6/9", "4/9", "6/6", "3/6"],
+    "options": [
+      "6/9",
+      "4/9",
+      "6/6",
+      "3/6"
+    ],
     "answer": "6/9",
     "hint": "Kalikan pembilang dan penyebut dengan angka yang sama, misalnya 3.",
     "explanation": "(2 × 3) / (3 × 3) = 6/9, sehingga 2/3 senilai dengan 6/9.",
     "difficulty": 2,
-    "visual": { "kind": "fraction_bar", "numerator": 2, "denominator": 3, "second_numerator": 6, "second_denominator": 9 }
+    "visual": {
+      "kind": "fraction_bar",
+      "numerator": 2,
+      "denominator": 3,
+      "second_numerator": 6,
+      "second_denominator": 9
+    }
   },
   {
     "id": "mat-B-bil-04-q3",
@@ -34,12 +56,21 @@
     "type": "mcq",
     "prompt": "Bentuk desimal dari pecahan 7/10 adalah ...",
     "audio_text": "Berapa bentuk desimal dari pecahan tujuh per sepuluh?",
-    "options": ["0,7", "7,0", "0,07", "1,7"],
+    "options": [
+      "0,7",
+      "7,0",
+      "0,07",
+      "1,7"
+    ],
     "answer": "0,7",
     "hint": "Persepuluhan memiliki 1 angka di belakang koma.",
     "explanation": "7/10 dibaca tujuh persepuluh dan ditulis dalam desimal sebagai 0,7.",
     "difficulty": 1,
-    "visual": { "kind": "fraction_bar", "numerator": 7, "denominator": 10 }
+    "visual": {
+      "kind": "fraction_bar",
+      "numerator": 7,
+      "denominator": 10
+    }
   },
   {
     "id": "mat-B-bil-04-q4",
@@ -48,7 +79,12 @@
     "type": "mcq",
     "prompt": "Bentuk persen dari pecahan 35/100 adalah ...",
     "audio_text": "Berapa bentuk persen dari pecahan tiga puluh lima per seratus?",
-    "options": ["35%", "3,5%", "350%", "65%"],
+    "options": [
+      "35%",
+      "3,5%",
+      "350%",
+      "65%"
+    ],
     "answer": "35%",
     "hint": "Persen artinya perseratus (%).",
     "explanation": "Karena persen berarti perseratus, maka 35/100 = 35%.",
@@ -61,10 +97,368 @@
     "type": "order",
     "prompt": "Urutkan pecahan berpenyebut sama ini dari yang TERKECIL ke TERBESAR!",
     "audio_text": "Urutkan pecahan lima per delapan, dua per delapan, tujuh per delapan, dan tiga per delapan dari yang terkecil ke terbesar.",
-    "options": ["5/8", "2/8", "7/8", "3/8"],
+    "options": [
+      "5/8",
+      "2/8",
+      "7/8",
+      "3/8"
+    ],
     "answer": "2/8,3/8,5/8,7/8",
     "hint": "Karena angka bawahnya semua 8, cukup urutkan angka atasnya (pembilang).",
     "explanation": "2 < 3 < 5 < 7, jadi urutannya adalah 2/8, 3/8, 5/8, 7/8.",
     "difficulty": 2
+  },
+  {
+    "id": "mat-B-bil-04-q6",
+    "skill_id": "mat-B-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Lihat dua pita pecahan di atas (1/3 dan 2/6). Pecahan manakah yang senilai dengan 1/3?",
+    "audio_text": "Lihat dua pita pecahan di atas. Pecahan manakah yang senilai dengan satu per tiga?",
+    "options": [
+      "2/6",
+      "2/5",
+      "3/6",
+      "1/6"
+    ],
+    "answer": "2/6",
+    "hint": "Kalikan pembilang dan penyebut 1/3 dengan 2: (1 × 2)/(3 × 2) = 2/6.",
+    "explanation": "Pecahan 1/3 senilai dengan 2/6 karena bagian berwarna pada kedua pita sama panjang.",
+    "difficulty": 1,
+    "check": {
+      "expr": "\"2/6\"",
+      "fmt": "text"
+    },
+    "visual": {
+      "kind": "fraction_bar",
+      "numerator": 1,
+      "denominator": 3,
+      "second_numerator": 2,
+      "second_denominator": 6
+    }
+  },
+  {
+    "id": "mat-B-bil-04-q7",
+    "skill_id": "mat-B-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "prompt": "Ubah pecahan 3/10 menjadi bilangan desimal (pakai tanda koma)!",
+    "audio_text": "Ubah pecahan tiga per sepuluh menjadi bilangan desimal.",
+    "options": [],
+    "answer": "0,3",
+    "hint": "Penyebut 10 artinya ada satu angka di belakang koma: 0,3.",
+    "explanation": "Pecahan 3/10 dalam bentuk desimal adalah 0,3.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(3, 10)",
+      "fmt": "dec"
+    },
+    "visual": {
+      "kind": "fraction_bar",
+      "numerator": 3,
+      "denominator": 10
+    }
+  },
+  {
+    "id": "mat-B-bil-04-q8",
+    "skill_id": "mat-B-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Bentuk persen dari pecahan 45/100 adalah ...",
+    "audio_text": "Bentuk persen dari pecahan empat puluh lima per seratus adalah berapa?",
+    "options": [
+      "45%",
+      "4,5%",
+      "54%",
+      "450%"
+    ],
+    "answer": "45%",
+    "hint": "Persen artinya per seratus, jadi 45/100 langsung ditulis 45%.",
+    "explanation": "Pecahan 45/100 sama dengan 45%.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(45, 100) * 100",
+      "fmt": "pct"
+    }
+  },
+  {
+    "id": "mat-B-bil-04-q9",
+    "skill_id": "mat-B-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "prompt": "Lihat pita pecahan di atas (3/4 = [?]/8). Berapa pembilang yang tepat agar senilai?",
+    "audio_text": "Tiga per empat sama dengan berapa per delapan?",
+    "options": [],
+    "answer": "6",
+    "hint": "Penyebut 4 dikali 2 menjadi 8, maka pembilang 3 juga dikali 2.",
+    "explanation": "Karena 4 × 2 = 8, maka 3 × 2 = 6, sehingga 3/4 = 6/8.",
+    "difficulty": 2,
+    "check": {
+      "expr": "3 * 2",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "fraction_bar",
+      "numerator": 3,
+      "denominator": 4,
+      "second_numerator": 6,
+      "second_denominator": 8
+    }
+  },
+  {
+    "id": "mat-B-bil-04-q10",
+    "skill_id": "mat-B-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Lihat pita perbandingan 5/8 dan 3/4 di atas. Pecahan manakah yang lebih besar?",
+    "audio_text": "Bandingkan lima per delapan dan tiga per empat pada pita di atas. Manakah yang lebih besar?",
+    "options": [
+      "3/4",
+      "5/8",
+      "Sama besar",
+      "1/2"
+    ],
+    "answer": "3/4",
+    "hint": "Ubah 3/4 menjadi per delapan: 3/4 = 6/8. Bandingkan 6/8 dengan 5/8.",
+    "explanation": "Karena 3/4 = 6/8 lebih besar dari 5/8, maka 3/4 lebih besar.",
+    "difficulty": 2,
+    "check": {
+      "expr": "max([F(5, 8), F(3, 4)])",
+      "fmt": "frac"
+    },
+    "visual": {
+      "kind": "fraction_bar",
+      "numerator": 5,
+      "denominator": 8,
+      "second_numerator": 3,
+      "second_denominator": 4
+    }
+  },
+  {
+    "id": "mat-B-bil-04-q11",
+    "skill_id": "mat-B-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "prompt": "Bentuk desimal dari pecahan 1/2 adalah ... (tulis memakai tanda koma)",
+    "audio_text": "Bentuk desimal dari pecahan satu per dua adalah berapa?",
+    "options": [],
+    "answer": "0,5",
+    "hint": "Ubah penyebut 2 menjadi 10 dengan mengali 5: 1/2 = 5/10 = 0,5.",
+    "explanation": "Pecahan 1/2 = 5/10, sehingga bentuk desimalnya 0,5.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(1, 2)",
+      "fmt": "dec"
+    },
+    "visual": {
+      "kind": "fraction_bar",
+      "numerator": 1,
+      "denominator": 2,
+      "second_numerator": 5,
+      "second_denominator": 10
+    }
+  },
+  {
+    "id": "mat-B-bil-04-q12",
+    "skill_id": "mat-B-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Bentuk pecahan paling sederhana dari 8/12 adalah ...",
+    "audio_text": "Bentuk pecahan paling sederhana dari delapan per dua belas adalah berapa?",
+    "options": [
+      "2/3",
+      "4/6",
+      "3/4",
+      "1/3"
+    ],
+    "answer": "2/3",
+    "hint": "Bagi pembilang 8 dan penyebut 12 dengan FPB-nya, yaitu 4: (8 ÷ 4)/(12 ÷ 4).",
+    "explanation": "Pecahan 8/12 disederhanakan dengan membagi 4 menjadi 2/3.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(8, 12)",
+      "fmt": "frac"
+    },
+    "visual": {
+      "kind": "fraction_bar",
+      "numerator": 8,
+      "denominator": 12,
+      "second_numerator": 2,
+      "second_denominator": 3
+    }
+  },
+  {
+    "id": "mat-B-bil-04-q13",
+    "skill_id": "mat-B-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "prompt": "Ubah pecahan 1/4 menjadi bentuk desimal (pakai tanda koma)!",
+    "audio_text": "Ubah pecahan satu per empat menjadi bentuk desimal.",
+    "options": [],
+    "answer": "0,25",
+    "hint": "Kalikan pembilang dan penyebut dengan 25 agar penyebut jadi 100: 1/4 = 25/100.",
+    "explanation": "Pecahan 1/4 = 25/100 = 0,25.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(1, 4)",
+      "fmt": "dec"
+    },
+    "visual": {
+      "kind": "fraction_bar",
+      "numerator": 1,
+      "denominator": 4
+    }
+  },
+  {
+    "id": "mat-B-bil-04-q14",
+    "skill_id": "mat-B-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "order",
+    "prompt": "Urutkan pecahan berikut dari yang TERKECIL ke TERBESAR!",
+    "audio_text": "Urutkan pecahan satu per dua, satu per empat, lima per enam, dan dua per tiga dari yang terkecil ke terbesar.",
+    "options": [
+      "1/2",
+      "1/4",
+      "5/6",
+      "2/3"
+    ],
+    "answer": "1/4,1/2,2/3,5/6",
+    "hint": "Ubah semua ke penyebut 12: 1/4 = 3/12, 1/2 = 6/12, 2/3 = 8/12, dan 5/6 = 10/12.",
+    "explanation": "Urutan pecahan dari terkecil adalah 1/4, 1/2, 2/3, 5/6.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sorted_asc([F(1, 2), F(1, 4), F(5, 6), F(2, 3)])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-B-bil-04-q15",
+    "skill_id": "mat-B-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "match",
+    "prompt": "Pasangkan pecahan di kiri dengan bentuk desimalnya di kanan!",
+    "audio_text": "Pasangkan pecahan di kiri dengan bentuk desimalnya di kanan.",
+    "options": [
+      "1/5=0,2",
+      "3/5=0,6",
+      "9/10=0,9"
+    ],
+    "answer": "1/5=0,2|3/5=0,6|9/10=0,9",
+    "hint": "Ubah ke persepuluhan: 1/5 = 2/10 = 0,2; 3/5 = 6/10 = 0,6; dan 9/10 = 0,9.",
+    "explanation": "Pasangan yang benar: 1/5 = 0,2, 3/5 = 0,6, dan 9/10 = 0,9.",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"1/5=0,2|3/5=0,6|9/10=0,9\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-B-bil-04-q16",
+    "skill_id": "mat-B-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Bentuk persen dari pecahan 3/5 adalah ...",
+    "audio_text": "Bentuk persen dari pecahan tiga per lima adalah berapa?",
+    "options": [
+      "60%",
+      "35%",
+      "30%",
+      "75%"
+    ],
+    "answer": "60%",
+    "hint": "Kalikan penyebut 5 dengan 20 agar menjadi 100, lalu pembilang 3 × 20 = 60.",
+    "explanation": "Pecahan 3/5 = 60/100 = 60%.",
+    "difficulty": 3,
+    "check": {
+      "expr": "F(3, 5) * 100",
+      "fmt": "pct"
+    },
+    "visual": {
+      "kind": "fraction_bar",
+      "numerator": 3,
+      "denominator": 5
+    }
+  },
+  {
+    "id": "mat-B-bil-04-q17",
+    "skill_id": "mat-B-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "prompt": "Jika 4/5 = 12/[?], berapa bilangan penyebut yang hilang?",
+    "audio_text": "Empat per lima sama dengan dua belas per berapa?",
+    "options": [],
+    "answer": "15",
+    "hint": "Pembilang 4 dikali 3 menjadi 12, maka penyebut 5 juga harus dikali 3.",
+    "explanation": "Karena 4 × 3 = 12, maka penyebutnya 5 × 3 = 15.",
+    "difficulty": 3,
+    "check": {
+      "expr": "5 * (12 // 4)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-04-q18",
+    "skill_id": "mat-B-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Bentuk pecahan paling sederhana dari 60% adalah ...",
+    "audio_text": "Bentuk pecahan paling sederhana dari enam puluh persen adalah berapa?",
+    "options": [
+      "3/5",
+      "6/10",
+      "2/5",
+      "3/4"
+    ],
+    "answer": "3/5",
+    "hint": "Tulis 60% sebagai 60/100, lalu bagi pembilang dan penyebut dengan 20.",
+    "explanation": "Pecahan 60/100 dibagi 20 menjadi 3/5.",
+    "difficulty": 3,
+    "check": {
+      "expr": "F(60, 100)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-B-bil-04-q19",
+    "skill_id": "mat-B-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "prompt": "Ubah pecahan 3/4 menjadi bilangan desimal (pakai tanda koma)!",
+    "audio_text": "Ubah pecahan tiga per empat menjadi bilangan desimal.",
+    "options": [],
+    "answer": "0,75",
+    "hint": "Kalikan 3 dan 4 dengan 25 menjadi 75/100, lalu tulis sebagai desimal dua angka di belakang koma.",
+    "explanation": "Pecahan 3/4 = 75/100 = 0,75.",
+    "difficulty": 3,
+    "check": {
+      "expr": "F(3, 4)",
+      "fmt": "dec"
+    },
+    "visual": {
+      "kind": "fraction_bar",
+      "numerator": 3,
+      "denominator": 4
+    }
+  },
+  {
+    "id": "mat-B-bil-04-q20",
+    "skill_id": "mat-B-bil-04-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "match",
+    "prompt": "Pasangkan pecahan di kiri dengan bentuk persennya di kanan!",
+    "audio_text": "Pasangkan pecahan di kiri dengan bentuk persennya di kanan.",
+    "options": [
+      "1/4=25%",
+      "1/2=50%",
+      "4/5=80%"
+    ],
+    "answer": "1/4=25%|1/2=50%|4/5=80%",
+    "hint": "Ubah ke per seratus: 1/4 = 25/100 (25%), 1/2 = 50/100 (50%), dan 4/5 = 80/100 (80%).",
+    "explanation": "Pasangan yang benar: 1/4 = 25%, 1/2 = 50%, dan 4/5 = 80%.",
+    "difficulty": 3,
+    "check": {
+      "expr": "\"1/4=25%|1/2=50%|4/5=80%\"",
+      "fmt": "text"
+    }
   }
 ]

@@ -185,6 +185,34 @@
             }
           ],
           "items_file": "items/eng-B-12.json"
+        },
+        {
+          "id": "eng-B-read-01",
+          "title": "Reading: Afternoon in the School Yard",
+          "kelas": 3,
+          "order": 13,
+          "skills": [
+            {
+              "id": "eng-B-read-01-s1",
+              "desc": "Membaca cerita dan dialog pendek tentang kegiatan sore, hobi, waktu, serta letak benda di sekolah",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/eng-B-read-01.json"
+        },
+        {
+          "id": "eng-B-read-02",
+          "title": "Reading: Helping Grandpa in the Rice Field",
+          "kelas": 4,
+          "order": 14,
+          "skills": [
+            {
+              "id": "eng-B-read-02-s1",
+              "desc": "Membaca cerita dan dialog pendek tentang rutinitas akhir pekan, waktu, transportasi, serta ungkapan kemampuan",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/eng-B-read-02.json"
         }
       ]
     }

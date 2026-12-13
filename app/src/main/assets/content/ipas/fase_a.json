@@ -66,6 +66,20 @@
             }
           ],
           "items_file": "items/ipas-A-06.json"
+        },
+        {
+          "id": "ipas-A-11",
+          "title": "Kebiasaan Sehat di Rumah dan Sekolah",
+          "kelas": 1,
+          "order": 5,
+          "skills": [
+            {
+              "id": "ipas-A-11-s1",
+              "desc": "Membiasakan kebersihan diri, adab makan minum sehat, menjaga kebersihan kamar dan kelas, serta istirahat cukup",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-A-11.json"
         }
       ]
     },
@@ -157,6 +171,34 @@
             }
           ],
           "items_file": "items/ipas-A-10.json"
+        },
+        {
+          "id": "ipas-A-12",
+          "title": "Air, Udara, dan Merawat Tanaman",
+          "kelas": 1,
+          "order": 6,
+          "skills": [
+            {
+              "id": "ipas-A-12-s1",
+              "desc": "Mengenal kegunaan air dan udara bersih, menghemat air, serta cara sederhana merawat tanaman di sekitar",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/ipas-A-12.json"
+        },
+        {
+          "id": "ipas-A-exp-01",
+          "title": "Percobaan Mini: Bayangan dan Cahaya Matahari",
+          "kelas": 2,
+          "order": 11,
+          "skills": [
+            {
+              "id": "ipas-A-exp-01-s1",
+              "desc": "Memprediksi, mengamati, dan menyimpulkan terbentuknya bayangan oleh cahaya matahari di halaman rumah",
+              "activity_type": "scenario"
+            }
+          ],
+          "items_file": "items/ipas-A-exp-01.json"
         }
       ]
     }

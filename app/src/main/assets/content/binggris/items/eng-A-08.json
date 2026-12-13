@@ -87,7 +87,13 @@
     "answer": "Pineapple",
     "hint": "Di bagian atasnya terdapat mahkota daun hijau yang runcing.",
     "explanation": "Pineapple artinya nanas.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "yellow",
+      "badge_text": "Colors",
+      "subtitle": "Warna dalam Bahasa Inggris"
+    }
   },
   {
     "id": "eng-A-08-q6",

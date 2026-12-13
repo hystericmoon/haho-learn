@@ -94,5 +94,333 @@
     "hint": "Ubah penyebut menjadi 10 atau 100 (misal 3/5 = 6/10 = 0,6).",
     "explanation": "1/2 = 0,5; 1/4 = 25/100 = 0,25; dan 3/5 = 6/10 = 0,6.",
     "difficulty": 3
+  },
+  {
+    "id": "mat-C-bil-02-q6",
+    "skill_id": "mat-C-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitung penjumlahan pecahan pada pita di atas: 1/3 + 1/6 = ...",
+    "audio_text": "Hitung penjumlahan satu per tiga ditambah satu per enam.",
+    "options": [
+      "1/2",
+      "2/9",
+      "2/6",
+      "5/6"
+    ],
+    "answer": "1/2",
+    "hint": "Samakan penyebutnya ke 6: 1/3 = 2/6, lalu 2/6 + 1/6 = 3/6 = 1/2.",
+    "explanation": "Hasil 1/3 + 1/6 = 2/6 + 1/6 = 3/6, disederhanakan menjadi 1/2.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(1, 3) + F(1, 6)",
+      "fmt": "frac"
+    },
+    "visual": {
+      "kind": "fraction_bar",
+      "numerator": 2,
+      "denominator": 6,
+      "second_numerator": 1,
+      "second_denominator": 6
+    }
+  },
+  {
+    "id": "mat-C-bil-02-q7",
+    "skill_id": "mat-C-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Berapakah 50% dari 64?",
+    "audio_text": "Berapakah lima puluh persen dari enam puluh empat?",
+    "options": [],
+    "answer": "32",
+    "hint": "Ingat 50% sama dengan setengah (1/2), jadi bagi 64 dengan 2.",
+    "explanation": "Nilai 50% dari 64 adalah 1/2 × 64 = 32.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(50, 100) * 64",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "fraction_bar",
+      "numerator": 1,
+      "denominator": 2
+    }
+  },
+  {
+    "id": "mat-C-bil-02-q8",
+    "skill_id": "mat-C-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Bentuk persen dari pecahan 4/5 adalah ...",
+    "audio_text": "Bentuk persen dari pecahan empat per lima adalah berapa?",
+    "options": [
+      "80%",
+      "45%",
+      "40%",
+      "75%"
+    ],
+    "answer": "80%",
+    "hint": "Kalikan pembilang dan penyebut 4/5 dengan 20 agar penyebut menjadi 100: 80/100.",
+    "explanation": "Pecahan 4/5 = 80/100 = 80%.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(4, 5) * 100",
+      "fmt": "pct"
+    },
+    "visual": {
+      "kind": "fraction_bar",
+      "numerator": 4,
+      "denominator": 5
+    }
+  },
+  {
+    "id": "mat-C-bil-02-q9",
+    "skill_id": "mat-C-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Hitung perkalian pecahan: 3/4 × 20 = ...",
+    "audio_text": "Hitung tiga per empat dikali dua puluh.",
+    "options": [],
+    "answer": "15",
+    "hint": "Bagi 20 dengan penyebut 4 dulu (20 ÷ 4 = 5), lalu kalikan dengan pembilang 3.",
+    "explanation": "Hasil 3/4 × 20 = 3 × 5 = 15.",
+    "difficulty": 1,
+    "check": {
+      "expr": "F(3, 4) * 20",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-02-q10",
+    "skill_id": "mat-C-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitung pengurangan pecahan: 5/6 - 1/4 = ...",
+    "audio_text": "Hitung lima per enam dikurangi satu per empat.",
+    "options": [
+      "7/12",
+      "4/2",
+      "1/3",
+      "5/12"
+    ],
+    "answer": "7/12",
+    "hint": "KPK dari 6 dan 4 adalah 12. Ubah menjadi 10/12 - 3/12.",
+    "explanation": "Hasil 5/6 - 1/4 = 10/12 - 3/12 = 7/12.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(5, 6) - F(1, 4)",
+      "fmt": "frac"
+    },
+    "visual": {
+      "kind": "fraction_bar",
+      "numerator": 10,
+      "denominator": 12,
+      "second_numerator": 3,
+      "second_denominator": 12
+    }
+  },
+  {
+    "id": "mat-C-bil-02-q11",
+    "skill_id": "mat-C-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Berapakah 20% dari 150?",
+    "audio_text": "Berapakah dua puluh persen dari seratus lima puluh?",
+    "options": [],
+    "answer": "30",
+    "hint": "Ubah 20% menjadi 1/5, lalu hitung 150 ÷ 5.",
+    "explanation": "Nilai 20% dari 150 adalah 1/5 × 150 = 30.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(20, 100) * 150",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-02-q12",
+    "skill_id": "mat-C-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitung perkalian pecahan: 3/5 × 2/3 = ...",
+    "audio_text": "Hitung tiga per lima dikali dua per tiga.",
+    "options": [
+      "2/5",
+      "6/8",
+      "5/8",
+      "3/10"
+    ],
+    "answer": "2/5",
+    "hint": "Kalikan pembilang dengan pembilang (3 × 2 = 6) dan penyebut dengan penyebut (5 × 3 = 15), lalu bagi 3.",
+    "explanation": "Hasil 3/5 × 2/3 = 6/15, disederhanakan menjadi 2/5.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(3, 5) * F(2, 3)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-02-q13",
+    "skill_id": "mat-C-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Hitung penjumlahan desimal: 2,4 + 1,85 = ... (pakai tanda koma)",
+    "audio_text": "Hitung dua koma empat ditambah satu koma delapan lima.",
+    "options": [],
+    "answer": "4,25",
+    "hint": "Sejajarkan tanda komanya: tulis 2,40 + 1,85 lalu jumlahkan dari belakang.",
+    "explanation": "Hasil 2,40 + 1,85 = 4,25.",
+    "difficulty": 2,
+    "check": {
+      "expr": "D(\"2.4\") + D(\"1.85\")",
+      "fmt": "dec"
+    }
+  },
+  {
+    "id": "mat-C-bil-02-q14",
+    "skill_id": "mat-C-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "order",
+    "prompt": "Urutkan pecahan berikut dari TERKECIL ke TERBESAR!",
+    "audio_text": "Urutkan pecahan 3/4, 2/5, 7/10, dan 1/2 dari terkecil ke terbesar.",
+    "options": [
+      "3/4",
+      "2/5",
+      "7/10",
+      "1/2"
+    ],
+    "answer": "2/5,1/2,7/10,3/4",
+    "hint": "Ubah semua ke persen atau penyebut 20: 2/5 = 40%, 1/2 = 50%, 7/10 = 70%, 3/4 = 75%.",
+    "explanation": "Urutan dari terkecil ke terbesar adalah 2/5, 1/2, 7/10, 3/4.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sorted_asc([F(3, 4), F(2, 5), F(7, 10), F(1, 2)])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-C-bil-02-q15",
+    "skill_id": "mat-C-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitung pembagian pecahan: 3/4 ÷ 1/2 = ...",
+    "audio_text": "Hitung tiga per empat dibagi satu per dua.",
+    "options": [
+      "1 1/2",
+      "3/8",
+      "2/3",
+      "1 1/4"
+    ],
+    "answer": "1 1/2",
+    "hint": "Ubah pembagian pecahan menjadi perkalian dengan kebalikannya: 3/4 × 2/1 = 6/4 = 3/2.",
+    "explanation": "Hasil 3/4 ÷ 1/2 = 3/4 × 2 = 6/4 = 1 1/2.",
+    "difficulty": 2,
+    "check": {
+      "expr": "F(3, 4) / F(1, 2)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-02-q16",
+    "skill_id": "mat-C-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Sebuah tas berharga Rp120.000 mendapat diskon 25%. Berapa harga tas setelah diskon?",
+    "audio_text": "Tas seharga seratus dua puluh ribu rupiah mendapat diskon dua puluh lima persen. Berapa harga setelah diskon?",
+    "options": [
+      "Rp90.000",
+      "Rp30.000",
+      "Rp95.000",
+      "Rp85.000"
+    ],
+    "answer": "Rp90.000",
+    "hint": "Hitung diskonnya dulu: 25% = 1/4 dari 120.000 adalah 30.000. Lalu 120.000 - 30.000.",
+    "explanation": "Diskon Rp30.000, sehingga harga setelah diskon Rp120.000 - Rp30.000 = Rp90.000.",
+    "difficulty": 3,
+    "check": {
+      "expr": "120000 - F(25, 100) * 120000",
+      "fmt": "rp"
+    }
+  },
+  {
+    "id": "mat-C-bil-02-q17",
+    "skill_id": "mat-C-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Di kelas 6 ada 40 siswa. Sebanyak 35% siswa mengikuti klub sains. Berapa banyak siswa yang mengikuti klub sains?",
+    "audio_text": "Di kelas enam ada empat puluh siswa dan tiga puluh lima persen ikut klub sains. Berapa banyak siswa itu?",
+    "options": [],
+    "answer": "14",
+    "hint": "Hitung (35 × 40) ÷ 100 = 1.400 ÷ 100.",
+    "explanation": "Banyak siswa di klub sains adalah 35% × 40 = 14 siswa.",
+    "difficulty": 3,
+    "check": {
+      "expr": "F(35, 100) * 40",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-02-q18",
+    "skill_id": "mat-C-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Ibu membeli 2 1/2 kg tepung, lalu memakai 3/4 kg untuk membuat kue. Berapa kg sisa tepung Ibu?",
+    "audio_text": "Ibu membeli dua setengah kilogram tepung lalu memakai tiga per empat kilogram. Berapa kilogram sisanya?",
+    "options": [
+      "1 3/4",
+      "1 1/4",
+      "2 1/4",
+      "1 1/2"
+    ],
+    "answer": "1 3/4",
+    "hint": "Ubah 2 1/2 menjadi 5/2 = 10/4, lalu hitung 10/4 - 3/4 = 7/4 = 1 3/4.",
+    "explanation": "Sisa tepung adalah 10/4 - 3/4 = 7/4 = 1 3/4 kg.",
+    "difficulty": 3,
+    "check": {
+      "expr": "F(5, 2) - F(3, 4)",
+      "fmt": "frac"
+    }
+  },
+  {
+    "id": "mat-C-bil-02-q19",
+    "skill_id": "mat-C-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "order",
+    "prompt": "Urutkan pecahan berikut dari TERBESAR ke TERKECIL!",
+    "audio_text": "Urutkan pecahan 5/8, 3/4, 1/2, dan 7/8 dari terbesar ke terkecil.",
+    "options": [
+      "5/8",
+      "3/4",
+      "1/2",
+      "7/8"
+    ],
+    "answer": "7/8,3/4,5/8,1/2",
+    "hint": "Ubah ke penyebut 8: 7/8, 3/4 (6/8), 5/8, dan 1/2 (4/8).",
+    "explanation": "Urutan dari terbesar ke terkecil adalah 7/8, 3/4, 5/8, 1/2.",
+    "difficulty": 3,
+    "check": {
+      "expr": "sorted_desc([F(5, 8), F(3, 4), F(1, 2), F(7, 8)])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-C-bil-02-q20",
+    "skill_id": "mat-C-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "match",
+    "prompt": "Pasangkan persen di kiri dengan bentuk pecahan paling sederhananya di kanan!",
+    "audio_text": "Pasangkan persen di kiri dengan pecahan paling sederhananya di kanan.",
+    "options": [
+      "25%=1/4",
+      "40%=2/5",
+      "75%=3/4"
+    ],
+    "answer": "25%=1/4|40%=2/5|75%=3/4",
+    "hint": "Sederhanakan per seratusnya: 25/100 = 1/4, 40/100 = 2/5, dan 75/100 = 3/4.",
+    "explanation": "Pasangan yang benar: 25% = 1/4, 40% = 2/5, dan 75% = 3/4.",
+    "difficulty": 3,
+    "check": {
+      "expr": "\"25%=1/4|40%=2/5|75%=3/4\"",
+      "fmt": "text"
+    }
   }
 ]

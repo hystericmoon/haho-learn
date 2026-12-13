@@ -6,7 +6,12 @@
     "type": "mcq",
     "prompt": "Sikap saling menghormati dan menghargai perbedaan agama, kepercayaan, dan adat istiadat orang lain disebut ...",
     "audio_text": "Apa sebutan untuk sikap saling menghormati dan menghargai perbedaan agama, kepercayaan, serta adat istiadat?",
-    "options": ["Toleransi", "Persaingan", "Keseragaman", "Egois"],
+    "options": [
+      "Toleransi",
+      "Persaingan",
+      "Keseragaman",
+      "Egois"
+    ],
     "answer": "Toleransi",
     "hint": "Kata ini diawali huruf T dan sangat penting untuk menjaga kerukunan bangsa Indonesia.",
     "explanation": "Toleransi berarti sikap menghargai, menghormati, dan membiarkan orang lain menjalankan keyakinan serta adatnya dengan aman.",
@@ -55,7 +60,12 @@
     "type": "mcq",
     "prompt": "Tempat ibadah umat beragama Buddha disebut ...",
     "audio_text": "Apa nama tempat ibadah umat beragama Buddha?",
-    "options": ["Vihara", "Pura", "Kelenteng", "Masjid"],
+    "options": [
+      "Vihara",
+      "Pura",
+      "Kelenteng",
+      "Masjid"
+    ],
     "answer": "Vihara",
     "hint": "Di tempat ini umat Buddha berdoa dan merayakan Hari Raya Waisak.",
     "explanation": "Umat Buddha beribadah di Vihara, umat Hindu di Pura, umat Islam di Masjid, dan umat Khonghucu di Kelenteng.",
@@ -86,7 +96,12 @@
     "type": "mcq",
     "prompt": "Hari Raya Waisak dirayakan oleh umat Buddha, sedangkan Hari Raya Imlek diperingati oleh umat ...",
     "audio_text": "Hari Raya Waisak dirayakan umat Buddha, sedangkan Tahun Baru Imlek diperingati oleh umat agama apa?",
-    "options": ["Khonghucu", "Hindu", "Kristen", "Katolik"],
+    "options": [
+      "Khonghucu",
+      "Hindu",
+      "Kristen",
+      "Katolik"
+    ],
     "answer": "Khonghucu",
     "hint": "Umat agama ini biasa beribadah di Kelenteng atau Litang.",
     "explanation": "Tahun Baru Imlek dan Cap Go Meh merupakan perayaan keagamaan penting bagi umat Khonghucu.",
@@ -117,7 +132,12 @@
     "type": "mcq",
     "prompt": "Di Bali terdapat tradisi kerja sama mengatur pengairan sawah secara adil antarpetani yang disebut ...",
     "audio_text": "Apa nama tradisi kerja sama mengatur pengairan sawah di Bali?",
-    "options": ["Subak", "Ngaben", "Sekaten", "Lompat Batu"],
+    "options": [
+      "Subak",
+      "Ngaben",
+      "Sekaten",
+      "Lompat Batu"
+    ],
     "answer": "Subak",
     "hint": "Sistem irigasi tradisional ini diakui UNESCO sebagai warisan budaya dunia.",
     "explanation": "Subak adalah organisasi kemasyarakatan tradisional di Bali yang mengatur sistem pengairan sawah dengan semangat gotong royong.",
@@ -130,7 +150,12 @@
     "type": "mcq",
     "prompt": "Di Minahasa (Sulawesi Utara), terdapat tradisi tolong-menolong dan gotong royong warga saat membangun rumah atau mengolah ladang yang dikenal dengan sebutan ...",
     "audio_text": "Apa nama tradisi gotong royong dan tolong-menolong masyarakat Minahasa di Sulawesi Utara?",
-    "options": ["Mapalus", "Rambu Solo", "Kasada", "Tabuik"],
+    "options": [
+      "Mapalus",
+      "Rambu Solo",
+      "Kasada",
+      "Tabuik"
+    ],
     "answer": "Mapalus",
     "hint": "Tradisi ini berasal dari kata yang bermakna saling membantu dengan hati tulus.",
     "explanation": "Mapalus merupakan budaya kerja sama tradisional masyarakat Minahasa untuk menyelesaikan pekerjaan bersama secara sukarela.",
@@ -188,7 +213,13 @@
     "answer": "Menghormati dan mengikuti aturan adat tersebut dengan sopan",
     "hint": "Ingat pepatah: Di mana bumi dipijak, di situ langit dijunjung.",
     "explanation": "Mengikuti aturan sopan santun adat setempat menunjukkan sikap hormat terhadap budaya tuan rumah.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-B-bhinneka-02-q13",

@@ -1,0 +1,152 @@
+{
+  "id": "eng-B-read-02",
+  "skill_id": "eng-B-read-02-s1",
+  "cp_ref": "046/H/KR/2025:eng-B-membaca",
+  "title": "Helping Grandpa in the Rice Field",
+  "scene": "ricefield",
+  "audio_text": "Every Sunday morning, Farhan visits his grandfather's village. He usually goes there by bicycle with his father because the road is quiet and green. They leave home at a quarter past six so they can enjoy the cool morning breeze. Grandpa always wakes up early to check his rice field. When Farhan arrives, the golden rice stalks are swaying gently in the wind. \"Assalamu'alaikum, Grandpa! Can I help you today?\" asks Farhan politely. \"Wa'alaikumussalam, Farhan! Of course you can,\" Grandpa answers warmly. \"I cannot carry all these heavy baskets alone. Could you bring the small watering can, please?\" Farhan nods happily. He carries the small watering can to the vegetable row beside the rice field, while his father helps Grandpa stack sixty neat bundles of dry straw. At half past nine, they rest inside a wooden hut near the field. Grandmother brings warm cassava and sweet tea for everyone. Farhan sometimes feels tired after working, but he is always proud to help his grandparents. Before noon, Farhan and his father ride their bicycles back home with a basket of fresh spinach from Grandpa.",
+  "paragraphs": [
+    "Every Sunday morning, Farhan visits his grandfather's village. He usually goes there by bicycle with his father because the road is quiet and green. They leave home at a quarter past six so they can enjoy the cool morning breeze.",
+    "Grandpa always wakes up early to check his rice field. When Farhan arrives, the golden rice stalks are swaying gently in the wind. \"Assalamu'alaikum, Grandpa! Can I help you today?\" asks Farhan politely.",
+    "\"Wa'alaikumussalam, Farhan! Of course you can,\" Grandpa answers warmly. \"I cannot carry all these heavy baskets alone. Could you bring the small watering can, please?\"",
+    "Farhan nods happily. He carries the small watering can to the vegetable row beside the rice field, while his father helps Grandpa stack sixty neat bundles of dry straw.",
+    "At half past nine, they rest inside a wooden hut near the field. Grandmother brings warm cassava and sweet tea for everyone. Farhan sometimes feels tired after working, but he is always proud to help his grandparents.",
+    "Before noon, Farhan and his father ride their bicycles back home with a basket of fresh spinach from Grandpa."
+  ],
+  "vocabulary": [
+    {
+      "word": "breeze",
+      "meaning": "angin sepoi-sepoi yang sejuk"
+    },
+    {
+      "word": "rice stalks",
+      "meaning": "batang tanaman padi"
+    },
+    {
+      "word": "watering can",
+      "meaning": "alat penyiram tanaman"
+    },
+    {
+      "word": "bundles",
+      "meaning": "ikatan (misalnya ikatan jerami kering)"
+    },
+    {
+      "word": "hut",
+      "meaning": "gubuk atau saung di sawah"
+    },
+    {
+      "word": "proud",
+      "meaning": "bangga"
+    }
+  ],
+  "questions": [
+    {
+      "id": "eng-B-read-02-q1",
+      "skill_id": "eng-B-read-02-s1",
+      "cp_ref": "046/H/KR/2025:eng-B-membaca",
+      "type": "mcq",
+      "prompt": "How does Farhan usually go to his grandfather's village?",
+      "audio_text": "How does Farhan usually go to his grandfather's village?",
+      "options": [
+        "By bicycle",
+        "By train",
+        "By bus",
+        "By boat"
+      ],
+      "answer": "By bicycle",
+      "hint": "Check the second sentence of the first paragraph.",
+      "explanation": "Farhan biasanya pergi ke desa kakeknya naik sepeda (by bicycle) bersama ayahnya.",
+      "difficulty": 1
+    },
+    {
+      "id": "eng-B-read-02-q2",
+      "skill_id": "eng-B-read-02-s1",
+      "cp_ref": "046/H/KR/2025:eng-B-membaca",
+      "type": "mcq",
+      "prompt": "What time do Farhan and his father leave home?",
+      "audio_text": "What time do Farhan and his father leave home?",
+      "options": [
+        "At a quarter past six",
+        "At half past nine",
+        "At seven o'clock",
+        "At a quarter to twelve"
+      ],
+      "answer": "At a quarter past six",
+      "hint": "Look at the end of the first paragraph.",
+      "explanation": "Mereka berangkat dari rumah pada pukul enam lewat seperempat (at a quarter past six).",
+      "difficulty": 1
+    },
+    {
+      "id": "eng-B-read-02-q3",
+      "skill_id": "eng-B-read-02-s1",
+      "cp_ref": "046/H/KR/2025:eng-B-membaca",
+      "type": "mcq",
+      "prompt": "Why does Grandpa need help in paragraph 3?",
+      "audio_text": "Why does Grandpa need help in paragraph 3?",
+      "options": [
+        "He cannot carry all the heavy baskets alone",
+        "He cannot ride a bicycle to the village",
+        "He forgot to bring the warm cassava",
+        "He does not know where the hut is"
+      ],
+      "answer": "He cannot carry all the heavy baskets alone",
+      "hint": "Read what Grandpa says in the third paragraph.",
+      "explanation": "Kakek mengatakan bahwa beliau tidak sanggup mengangkat semua keranjang berat itu sendirian (cannot carry all these heavy baskets alone).",
+      "difficulty": 2
+    },
+    {
+      "id": "eng-B-read-02-q4",
+      "skill_id": "eng-B-read-02-s1",
+      "cp_ref": "046/H/KR/2025:eng-B-membaca",
+      "type": "mcq",
+      "prompt": "How many bundles of dry straw do Grandpa and Father stack?",
+      "audio_text": "How many bundles of dry straw do Grandpa and Father stack?",
+      "options": [
+        "Sixty",
+        "Sixteen",
+        "Fifty",
+        "Seventy"
+      ],
+      "answer": "Sixty",
+      "hint": "Look at the fourth paragraph.",
+      "explanation": "Ayah membantu kakek menumpuk enam puluh ikat jerami kering (sixty neat bundles of dry straw).",
+      "difficulty": 2
+    },
+    {
+      "id": "eng-B-read-02-q5",
+      "skill_id": "eng-B-read-02-s1",
+      "cp_ref": "046/H/KR/2025:eng-B-membaca",
+      "type": "mcq",
+      "prompt": "What do they eat and drink while resting at half past nine?",
+      "audio_text": "What do they eat and drink while resting at half past nine?",
+      "options": [
+        "Warm cassava and sweet tea",
+        "Fried rice and orange juice",
+        "Fresh apples and cold milk",
+        "Steamed corn and plain water"
+      ],
+      "answer": "Warm cassava and sweet tea",
+      "hint": "Check paragraph 5 when Grandmother arrives.",
+      "explanation": "Saat beristirahat di saung, nenek membawakan singkong hangat dan teh manis (warm cassava and sweet tea).",
+      "difficulty": 2
+    },
+    {
+      "id": "eng-B-read-02-q6",
+      "skill_id": "eng-B-read-02-s1",
+      "cp_ref": "046/H/KR/2025:eng-B-membaca",
+      "type": "mcq",
+      "prompt": "How does Farhan feel about helping his grandparents?",
+      "audio_text": "How does Farhan feel about helping his grandparents?",
+      "options": [
+        "He is always proud to help them",
+        "He never wants to visit the village",
+        "He is afraid of the morning wind",
+        "He only likes resting in the hut"
+      ],
+      "answer": "He is always proud to help them",
+      "hint": "Read the last sentence of paragraph 5.",
+      "explanation": "Meskipun kadang merasa lelah, Farhan selalu merasa bangga dapat membantu kakek dan neneknya (he is always proud to help his grandparents).",
+      "difficulty": 3
+    }
+  ]
+}

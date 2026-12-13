@@ -42,7 +42,12 @@
     "type": "mcq",
     "prompt": "\"A plate of fried rice is ten thousand rupiahs.\" Harga sepiring nasi goreng tersebut adalah ...",
     "audio_text": "A plate of fried rice is ten thousand rupiahs.",
-    "options": ["Rp10.000", "Rp1.000", "Rp12.000", "Rp20.000"],
+    "options": [
+      "Rp10.000",
+      "Rp1.000",
+      "Rp12.000",
+      "Rp20.000"
+    ],
     "answer": "Rp10.000",
     "hint": "Ten = sepuluh, thousand = ribu.",
     "explanation": "Ten thousand rupiahs berarti sepuluh ribu rupiah atau Rp10.000.",
@@ -55,7 +60,12 @@
     "type": "mcq",
     "prompt": "Di kantin sekolah, penjual menyerahkan makanan sambil berkata: \"Here you are.\" Jawaban sopan yang tepat adalah ...",
     "audio_text": "Seller: Here you are. Buyer: Thank you.",
-    "options": ["Thank you.", "How much?", "No, I don't.", "Excuse me."],
+    "options": [
+      "Thank you.",
+      "How much?",
+      "No, I don't.",
+      "Excuse me."
+    ],
     "answer": "Thank you.",
     "hint": "Saat menerima makanan dari penjual, ucapkan terima kasih.",
     "explanation": "Ketika seseorang berkata \"Here you are\" (Ini pesananmu), jawaban sopan adalah \"Thank you\" (Terima kasih).",
@@ -86,11 +96,21 @@
     "type": "mcq",
     "prompt": "\"Edo buys a pencil for two thousand rupiahs.\" Di mana Edo biasanya membeli makanan saat jam istirahat sekolah?",
     "audio_text": "Where do students usually buy snacks during school break? At the canteen.",
-    "options": ["At the canteen", "In the bathroom", "On the roof", "At the hospital"],
+    "options": [
+      "At the canteen",
+      "In the bathroom",
+      "On the roof",
+      "At the hospital"
+    ],
     "answer": "At the canteen",
     "hint": "Tempat siswa membeli jajanan dan minuman di sekolah adalah kantin.",
     "explanation": "Canteen berarti kantin, tempat siswa membeli makanan dan minuman di sekolah.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
   },
   {
     "id": "eng-C-04-q7",
@@ -117,7 +137,11 @@
     "type": "order",
     "prompt": "Susun kata-kata ini menjadi kalimat tanya harga yang benar!",
     "audio_text": "Arrange the question: How much is the bread?",
-    "options": ["is", "How much", "the bread?"],
+    "options": [
+      "is",
+      "How much",
+      "the bread?"
+    ],
     "answer": "How much,is,the bread?",
     "hint": "Mulai dari kata tanya 'How much', lalu 'is', kemudian nama barangnya.",
     "explanation": "Kalimat tanya yang benar adalah \"How much is the bread?\" (Berapa harga roti itu?).",
@@ -130,11 +154,22 @@
     "type": "mcq",
     "prompt": "\"A glass of orange juice is seven thousand five hundred rupiahs.\" Nominal harga jus jeruk tersebut adalah ...",
     "audio_text": "A glass of orange juice is seven thousand five hundred rupiahs.",
-    "options": ["Rp7.500", "Rp7.000", "Rp5.700", "Rp17.500"],
+    "options": [
+      "Rp7.500",
+      "Rp7.000",
+      "Rp5.700",
+      "Rp17.500"
+    ],
     "answer": "Rp7.500",
     "hint": "Seven thousand = 7.000, five hundred = 500.",
     "explanation": "Seven thousand five hundred rupiahs berarti tujuh ribu lima ratus rupiah atau Rp7.500.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "red",
+      "badge_text": "Colors",
+      "subtitle": "Warna dalam Bahasa Inggris"
+    }
   },
   {
     "id": "eng-C-04-q10",
@@ -143,7 +178,12 @@
     "type": "mcq",
     "prompt": "Baca dialog: \"Siti: Can I have a bowl of soto, please? Seller: Sure, it is twelve thousand rupiahs.\" Berapa uang yang harus Siti bayar?",
     "audio_text": "Siti: Can I have a bowl of soto, please? Seller: Sure, it is twelve thousand rupiahs.",
-    "options": ["Rp12.000", "Rp2.000", "Rp20.000", "Rp11.000"],
+    "options": [
+      "Rp12.000",
+      "Rp2.000",
+      "Rp20.000",
+      "Rp11.000"
+    ],
     "answer": "Rp12.000",
     "hint": "Twelve berarti dua belas.",
     "explanation": "Twelve thousand rupiahs berarti dua belas ribu rupiah (Rp12.000).",
@@ -156,7 +196,12 @@
     "type": "mcq",
     "prompt": "Jika sebuah buku harganya 'expensive', artinya harga buku itu ...",
     "audio_text": "The book is expensive.",
-    "options": ["Mahal", "Murah", "Gratis", "Rusak"],
+    "options": [
+      "Mahal",
+      "Murah",
+      "Gratis",
+      "Rusak"
+    ],
     "answer": "Mahal",
     "hint": "Lawan kata dari cheap (murah) adalah expensive.",
     "explanation": "Expensive artinya mahal, sedangkan cheap artinya murah.",
@@ -196,7 +241,12 @@
     "answer": "How much are two glasses of iced orange?",
     "hint": "Untuk benda jamak (two glasses), gunakan 'are', bukan 'is'.",
     "explanation": "Menanyakan harga benda jamak memakai \"How much are ...?\", dan kata glass menjadi glasses.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
   },
   {
     "id": "eng-C-04-q14",
@@ -241,7 +291,12 @@
     "type": "order",
     "prompt": "Susun menjadi kalimat lengkap tentang harga semangkuk bakso!",
     "audio_text": "Arrange the sentence: It is fifteen thousand rupiahs.",
-    "options": ["fifteen thousand", "is", "It", "rupiahs."],
+    "options": [
+      "fifteen thousand",
+      "is",
+      "It",
+      "rupiahs."
+    ],
     "answer": "It,is,fifteen thousand,rupiahs.",
     "hint": "Mulai dengan 'It', lalu 'is', diikuti angkanya dan kata 'rupiahs.'.",
     "explanation": "Kalimat yang benar adalah \"It is fifteen thousand rupiahs.\" (Harganya lima belas ribu rupiah.).",
@@ -308,7 +363,12 @@
     "type": "order",
     "prompt": "Susun menjadi kalimat sopan saat memesan makanan di kantin!",
     "audio_text": "Arrange the polite order: May I have two fried bananas?",
-    "options": ["two", "May I", "fried bananas?", "have"],
+    "options": [
+      "two",
+      "May I",
+      "fried bananas?",
+      "have"
+    ],
     "answer": "May I,have,two,fried bananas?",
     "hint": "Mulai dengan ungkapan izin 'May I', lalu 'have', jumlahnya, dan makanannya.",
     "explanation": "Kalimat yang benar adalah \"May I have two fried bananas?\" (Bolehkah saya memesan dua pisang goreng?).",

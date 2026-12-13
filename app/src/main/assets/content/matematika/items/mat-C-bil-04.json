@@ -13,7 +13,7 @@
       "1/12"
     ],
     "answer": "3/4",
-    "hint": "Samakan penyebutnya lebih dulu.",
+    "hint": "Samakan penyebut 1/12 dan 2/3 memakai KPK-nya, lalu jumlahkan pembilangnya.",
     "explanation": "Penyebut disamakan jadi 12: 1/12 + 8/12. Hasilnya 3/4.",
     "difficulty": 1,
     "check": {
@@ -30,7 +30,7 @@
     "audio_text": "Hitunglah: delapan per sembilan ditambah satu per tiga sama dengan titik-titik",
     "options": [],
     "answer": "1 2/9",
-    "hint": "Samakan penyebutnya lebih dulu.",
+    "hint": "Samakan penyebut 8/9 dan 1/3 memakai KPK-nya, lalu jumlahkan pembilangnya.",
     "explanation": "Penyebut disamakan jadi 9: 8/9 + 3/9. Hasilnya 1 2/9.",
     "difficulty": 1,
     "check": {
@@ -52,7 +52,7 @@
       "5/12"
     ],
     "answer": "3/4",
-    "hint": "Samakan penyebutnya lebih dulu.",
+    "hint": "Samakan penyebut 4/8 dan 1/4 memakai KPK-nya, lalu jumlahkan pembilangnya.",
     "explanation": "Penyebut disamakan jadi 8: 4/8 + 2/8. Hasilnya 3/4.",
     "difficulty": 1,
     "check": {
@@ -69,7 +69,7 @@
     "audio_text": "Hitunglah: tiga per delapan ditambah tiga per empat sama dengan titik-titik",
     "options": [],
     "answer": "1 1/8",
-    "hint": "Samakan penyebutnya lebih dulu.",
+    "hint": "Samakan penyebut 3/8 dan 3/4 memakai KPK-nya, lalu jumlahkan pembilangnya.",
     "explanation": "Penyebut disamakan jadi 8: 3/8 + 6/8. Hasilnya 1 1/8.",
     "difficulty": 1,
     "check": {
@@ -86,7 +86,7 @@
     "audio_text": "Hitunglah: empat per sembilan ditambah satu per tiga sama dengan titik-titik",
     "options": [],
     "answer": "7/9",
-    "hint": "Samakan penyebutnya lebih dulu.",
+    "hint": "Samakan penyebut 4/9 dan 1/3 memakai KPK-nya, lalu jumlahkan pembilangnya.",
     "explanation": "Penyebut disamakan jadi 9: 4/9 + 3/9. Hasilnya 7/9.",
     "difficulty": 1,
     "check": {
@@ -108,7 +108,7 @@
       "1 1/3"
     ],
     "answer": "1/2",
-    "hint": "Samakan penyebutnya lebih dulu.",
+    "hint": "Samakan penyebut 5/6 dan 1/3 memakai KPK-nya, lalu kurangi pembilangnya.",
     "explanation": "Setelah penyebut disamakan, selisihnya adalah 1/2.",
     "difficulty": 1,
     "check": {
@@ -130,7 +130,7 @@
       "3/8"
     ],
     "answer": "3/8",
-    "hint": "Samakan penyebutnya lebih dulu.",
+    "hint": "Samakan penyebut 2/4 dan 1/8 memakai KPK-nya, lalu kurangi pembilangnya.",
     "explanation": "Setelah penyebut disamakan, selisihnya adalah 3/8.",
     "difficulty": 1,
     "check": {
@@ -147,7 +147,7 @@
     "audio_text": "Hitunglah: tiga per delapan dikurangi satu per empat sama dengan titik-titik",
     "options": [],
     "answer": "1/8",
-    "hint": "Samakan penyebutnya lebih dulu.",
+    "hint": "Samakan penyebut 3/8 dan 1/4 memakai KPK-nya, lalu kurangi pembilangnya.",
     "explanation": "Setelah penyebut disamakan, selisihnya adalah 1/8.",
     "difficulty": 1,
     "check": {
@@ -169,7 +169,7 @@
       "3/10"
     ],
     "answer": "7/10",
-    "hint": "Samakan penyebutnya lebih dulu.",
+    "hint": "Samakan penyebut 4/5 dan 1/10 memakai KPK-nya, lalu kurangi pembilangnya.",
     "explanation": "Setelah penyebut disamakan, selisihnya adalah 7/10.",
     "difficulty": 1,
     "check": {
@@ -191,7 +191,7 @@
       "24"
     ],
     "answer": "24",
-    "hint": "Cari KPK dari kedua penyebut.",
+    "hint": "Samakan penyebut 1/8 dan 1/12 dulu, lalu jumlahkan keduanya.",
     "explanation": "KPK dari 8 dan 12 adalah 24.",
     "difficulty": 1,
     "check": {
@@ -213,7 +213,7 @@
       "6"
     ],
     "answer": "12",
-    "hint": "Cari KPK dari kedua penyebut.",
+    "hint": "Samakan penyebut 1/4 dan 1/6 dulu, lalu jumlahkan keduanya.",
     "explanation": "KPK dari 4 dan 6 adalah 12.",
     "difficulty": 1,
     "check": {
@@ -235,7 +235,7 @@
       "2"
     ],
     "answer": "20",
-    "hint": "Cari KPK dari kedua penyebut.",
+    "hint": "Samakan penyebut 1/4 dan 1/10 dulu, lalu jumlahkan keduanya.",
     "explanation": "KPK dari 4 dan 10 adalah 20.",
     "difficulty": 1,
     "check": {
@@ -257,7 +257,7 @@
       "25"
     ],
     "answer": "5",
-    "hint": "Kalikan penyebut dan pembilang dengan bilangan yang sama.",
+    "hint": "Perhatikan angka 1/6 dan 30 pada soal: kalikan penyebut dan pembilang dengan bilangan yang sama.",
     "explanation": "6 × 5 = 30, jadi pembilang juga dikali 5: 1 × 5 = 5.",
     "difficulty": 1,
     "check": {
@@ -279,7 +279,7 @@
       "10"
     ],
     "answer": "2",
-    "hint": "Kalikan penyebut dan pembilang dengan bilangan yang sama.",
+    "hint": "Perhatikan angka 1/5 dan 10 pada soal: kalikan penyebut dan pembilang dengan bilangan yang sama.",
     "explanation": "5 × 2 = 10, jadi pembilang juga dikali 2: 1 × 2 = 2.",
     "difficulty": 1,
     "check": {
@@ -301,7 +301,7 @@
       "12"
     ],
     "answer": "9",
-    "hint": "Kalikan penyebut dan pembilang dengan bilangan yang sama.",
+    "hint": "Perhatikan angka 3/4 dan 12 pada soal: kalikan penyebut dan pembilang dengan bilangan yang sama.",
     "explanation": "4 × 3 = 12, jadi pembilang juga dikali 3: 3 × 3 = 9.",
     "difficulty": 1,
     "check": {
@@ -318,7 +318,7 @@
     "audio_text": "Bentuk paling sederhana dari delapan belas per dua puluh satu adalah titik-titik",
     "options": [],
     "answer": "6/7",
-    "hint": "Bagi pembilang dan penyebut dengan FPB.",
+    "hint": "Cari FPB pembilang dan penyebut 18/21, lalu bagi keduanya dengan FPB itu.",
     "explanation": "FPB 18 dan 21 adalah 3, jadi 18/21 = 6/7.",
     "difficulty": 2,
     "check": {
@@ -340,7 +340,7 @@
       "0"
     ],
     "answer": "1/3",
-    "hint": "Bagi pembilang dan penyebut dengan FPB.",
+    "hint": "Cari FPB pembilang dan penyebut 5/15, lalu bagi keduanya dengan FPB itu. Cek pilihan seperti 1/15 dan 1/3.",
     "explanation": "FPB 5 dan 15 adalah 5, jadi 5/15 = 1/3.",
     "difficulty": 2,
     "check": {
@@ -362,7 +362,7 @@
       "29/40"
     ],
     "answer": "29/40",
-    "hint": "Cari KPK penyebut, lalu samakan penyebutnya.",
+    "hint": "Samakan penyebut 1/8 dan 3/5 memakai KPK-nya, lalu jumlahkan pembilangnya.",
     "explanation": "Hasil penjumlahan 1/8 + 3/5 adalah 29/40.",
     "difficulty": 2,
     "check": {
@@ -384,7 +384,7 @@
       "1"
     ],
     "answer": "1 8/21",
-    "hint": "Cari KPK penyebut, lalu samakan penyebutnya.",
+    "hint": "Samakan penyebut 5/7 dan 2/3 memakai KPK-nya, lalu jumlahkan pembilangnya.",
     "explanation": "Hasil penjumlahan 5/7 + 2/3 adalah 1 8/21.",
     "difficulty": 2,
     "check": {
@@ -406,7 +406,7 @@
       "1/6"
     ],
     "answer": "1 2/9",
-    "hint": "Cari KPK penyebut, lalu samakan penyebutnya.",
+    "hint": "Samakan penyebut 5/9 dan 4/6 memakai KPK-nya, lalu jumlahkan pembilangnya.",
     "explanation": "Hasil penjumlahan 5/9 + 4/6 adalah 1 2/9.",
     "difficulty": 2,
     "check": {
@@ -428,7 +428,7 @@
       "2"
     ],
     "answer": "23/24",
-    "hint": "Cari KPK penyebut, lalu samakan penyebutnya.",
+    "hint": "Samakan penyebut 1/3 dan 5/8 memakai KPK-nya, lalu jumlahkan pembilangnya.",
     "explanation": "Hasil penjumlahan 1/3 + 5/8 adalah 23/24.",
     "difficulty": 2,
     "check": {
@@ -450,7 +450,7 @@
       "1 1/3"
     ],
     "answer": "1 1/6",
-    "hint": "Cari KPK penyebut, lalu samakan penyebutnya.",
+    "hint": "Samakan penyebut 2/4 dan 2/3 memakai KPK-nya, lalu jumlahkan pembilangnya.",
     "explanation": "Hasil penjumlahan 2/4 + 2/3 adalah 1 1/6.",
     "difficulty": 2,
     "check": {
@@ -467,7 +467,7 @@
     "audio_text": "Hitunglah: dua per tiga dikurangi satu per dua sama dengan titik-titik",
     "options": [],
     "answer": "1/6",
-    "hint": "Cari KPK penyebut, lalu samakan penyebutnya.",
+    "hint": "Samakan penyebut 2/3 dan 1/2 memakai KPK-nya, lalu kurangi pembilangnya.",
     "explanation": "Setelah penyebut disamakan, hasil pengurangannya adalah 1/6.",
     "difficulty": 2,
     "check": {
@@ -484,7 +484,7 @@
     "audio_text": "Hitunglah: satu per dua dikurangi satu per tiga sama dengan titik-titik",
     "options": [],
     "answer": "1/6",
-    "hint": "Cari KPK penyebut, lalu samakan penyebutnya.",
+    "hint": "Samakan penyebut 1/2 dan 1/3 memakai KPK-nya, lalu kurangi pembilangnya.",
     "explanation": "Setelah penyebut disamakan, hasil pengurangannya adalah 1/6.",
     "difficulty": 2,
     "check": {
@@ -506,7 +506,7 @@
       "1/8"
     ],
     "answer": "1/15",
-    "hint": "Cari KPK penyebut, lalu samakan penyebutnya.",
+    "hint": "Samakan penyebut 2/5 dan 1/3 memakai KPK-nya, lalu kurangi pembilangnya.",
     "explanation": "Setelah penyebut disamakan, hasil pengurangannya adalah 1/15.",
     "difficulty": 2,
     "check": {
@@ -528,7 +528,7 @@
       "1/11"
     ],
     "answer": "1/12",
-    "hint": "Cari KPK penyebut, lalu samakan penyebutnya.",
+    "hint": "Samakan penyebut 1/3 dan 2/8 memakai KPK-nya, lalu kurangi pembilangnya.",
     "explanation": "Setelah penyebut disamakan, hasil pengurangannya adalah 1/12.",
     "difficulty": 2,
     "check": {
@@ -550,7 +550,7 @@
       "1 1/6"
     ],
     "answer": "1 1/6",
-    "hint": "Samakan penyebut, lalu jumlahkan.",
+    "hint": "Samakan penyebut 1/2 dan 2/3 dulu, lalu jumlahkan keduanya.",
     "explanation": "1/2 + 2/3 = 1 1/6 m.",
     "difficulty": 2,
     "check": {
@@ -572,7 +572,7 @@
       "5/6"
     ],
     "answer": "2/3",
-    "hint": "Samakan penyebut, lalu jumlahkan.",
+    "hint": "Samakan penyebut 1/6 dan 4/8 dulu, lalu jumlahkan keduanya.",
     "explanation": "1/6 + 4/8 = 2/3 liter.",
     "difficulty": 2,
     "check": {
@@ -594,7 +594,7 @@
       "1 1/2"
     ],
     "answer": "1 1/3",
-    "hint": "Samakan penyebut, lalu jumlahkan.",
+    "hint": "Samakan penyebut 4/8 dan 5/6 dulu, lalu jumlahkan keduanya.",
     "explanation": "4/8 + 5/6 = 1 1/3 m.",
     "difficulty": 2,
     "check": {
@@ -616,7 +616,7 @@
       "1 1/3"
     ],
     "answer": "1 1/12",
-    "hint": "Samakan penyebut, lalu jumlahkan.",
+    "hint": "Samakan penyebut 3/4 dan 1/3 dulu, lalu jumlahkan keduanya.",
     "explanation": "3/4 + 1/3 = 1 1/12 liter.",
     "difficulty": 2,
     "check": {
@@ -638,7 +638,7 @@
       "1/15"
     ],
     "answer": "1/3",
-    "hint": "Samakan penyebutnya agar mudah dibandingkan.",
+    "hint": "Samakan penyebut 1/5 dan 2/6 dulu, lalu bandingkan pembilangnya.",
     "explanation": "Pecahan yang lebih besar adalah 1/3.",
     "difficulty": 2,
     "check": {
@@ -660,7 +660,7 @@
       "3/5"
     ],
     "answer": "2/3",
-    "hint": "Samakan penyebutnya agar mudah dibandingkan.",
+    "hint": "Samakan penyebut 1/2 dan 2/3 dulu, lalu bandingkan pembilangnya.",
     "explanation": "Pecahan yang lebih besar adalah 2/3.",
     "difficulty": 2,
     "check": {
@@ -682,7 +682,7 @@
       "1/3"
     ],
     "answer": "1/3",
-    "hint": "Samakan penyebutnya agar mudah dibandingkan.",
+    "hint": "Samakan penyebut 1/3 dan 2/7 dulu, lalu bandingkan pembilangnya. Cek pilihan seperti 2/21 dan 3/10.",
     "explanation": "Pecahan yang lebih besar adalah 1/3.",
     "difficulty": 2,
     "check": {
@@ -699,7 +699,7 @@
     "audio_text": "Sebuah pita panjangnya dua meter. Dipakai satu per dua meter untuk hiasan dan tiga per tujuh meter untuk ikatan. Berapa m sisanya?",
     "options": [],
     "answer": "1 1/14",
-    "hint": "Jumlahkan yang dipakai, lalu kurangkan dari panjang awal.",
+    "hint": "Samakan penyebut 1/2 dan 3/7, lalu kurangi yang besar dengan yang kecil.",
     "explanation": "Dipakai 13/14 m. Sisa: 2 − 13/14 = 1 1/14 m.",
     "difficulty": 3,
     "check": {
@@ -721,7 +721,7 @@
       "4 1/12"
     ],
     "answer": "1 11/12",
-    "hint": "Jumlahkan yang dipakai, lalu kurangkan dari panjang awal.",
+    "hint": "Samakan penyebut 1/4 dan 5/6, lalu kurangi yang besar dengan yang kecil.",
     "explanation": "Dipakai 1 1/12 m. Sisa: 3 − 1 1/12 = 1 11/12 m.",
     "difficulty": 3,
     "check": {
@@ -743,7 +743,7 @@
       "1 1/2"
     ],
     "answer": "9/10",
-    "hint": "Jumlahkan yang dipakai, lalu kurangkan dari panjang awal.",
+    "hint": "Samakan penyebut 1/2 dan 3/5, lalu kurangi yang besar dengan yang kecil.",
     "explanation": "Dipakai 1 1/10 m. Sisa: 2 − 1 1/10 = 9/10 m.",
     "difficulty": 3,
     "check": {
@@ -765,7 +765,7 @@
       "11/14"
     ],
     "answer": "3/14",
-    "hint": "Jumlahkan yang dipakai, lalu kurangkan dari panjang awal.",
+    "hint": "Samakan penyebut 1/2 dan 2/7, lalu kurangi yang besar dengan yang kecil.",
     "explanation": "Dipakai 11/14 m. Sisa: 1 − 11/14 = 3/14 m.",
     "difficulty": 3,
     "check": {
@@ -782,7 +782,7 @@
     "audio_text": "Satu per enam ditambah titik-titik sama dengan sebelas per delapan belas. Pecahan yang hilang adalah titik-titik",
     "options": [],
     "answer": "4/9",
-    "hint": "Kurangkan jumlahnya dengan pecahan yang diketahui.",
+    "hint": "Untuk mengisi titik-titik, kurangi 11 dengan 6.",
     "explanation": "11/18 − 1/6 = 4/9.",
     "difficulty": 3,
     "check": {
@@ -799,7 +799,7 @@
     "audio_text": "Tiga per empat ditambah titik-titik sama dengan sembilan belas per dua puluh. Pecahan yang hilang adalah titik-titik",
     "options": [],
     "answer": "1/5",
-    "hint": "Kurangkan jumlahnya dengan pecahan yang diketahui.",
+    "hint": "Untuk mengisi titik-titik, kurangi 19 dengan 4.",
     "explanation": "19/20 − 3/4 = 1/5.",
     "difficulty": 3,
     "check": {
@@ -816,7 +816,7 @@
     "audio_text": "Satu per empat ditambah titik-titik sama dengan sembilan per dua puluh. Pecahan yang hilang adalah titik-titik",
     "options": [],
     "answer": "1/5",
-    "hint": "Kurangkan jumlahnya dengan pecahan yang diketahui.",
+    "hint": "Untuk mengisi titik-titik, kurangi 9 dengan 4.",
     "explanation": "9/20 − 1/4 = 1/5.",
     "difficulty": 3,
     "check": {

@@ -15,7 +15,11 @@
     "answer": "Bertambah tinggi dan berat badan",
     "hint": "Bandingkan tinggi badanmu saat kelas 1 dan sekarang di kelas 2.",
     "explanation": "Pertumbuhan tubuh ditandai dengan bertambahnya tinggi, berat, dan ukuran bagian tubuh.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-A-05-q2",
@@ -141,7 +145,11 @@
     "answer": "Memulihkan tenaga dan membantu pertumbuhan",
     "hint": "Saat kita tidur nyenyak di malam hari, tubuh beristirahat dan bertumbuh.",
     "explanation": "Istirahat cukup di malam hari memulihkan energi tubuh dan mendukung pertumbuhan anak.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "cuaca_siang_malam"
+    }
   },
   {
     "id": "ipas-A-05-q9",
@@ -168,7 +176,12 @@
     "type": "mcq",
     "prompt": "Tinggi badan Dani saat kelas 1 adalah 115 cm. Sekarang di kelas 2 tingginya menjadi 121 cm. Berapa cm pertambahan tinggi badan Dani?",
     "audio_text": "Tinggi badan Dani saat kelas 1 adalah 115 sentimeter. Sekarang di kelas 2 tingginya menjadi 121 sentimeter. Berapa sentimeter pertambahan tinggi badan Dani? Pilih: 6 cm, 5 cm, 7 cm, atau 10 cm.",
-    "options": ["6 cm", "5 cm", "7 cm", "10 cm"],
+    "options": [
+      "6 cm",
+      "5 cm",
+      "7 cm",
+      "10 cm"
+    ],
     "answer": "6 cm",
     "hint": "Hitung selisih antara 121 cm dan 115 cm.",
     "explanation": "Dari 115 cm menjadi 121 cm berarti tinggi badan Dani bertambah 6 cm.",
@@ -251,11 +264,20 @@
     "type": "order",
     "prompt": "Urutkan tahapan pertumbuhan manusia dari paling muda hingga dewasa!",
     "audio_text": "Urutkan tahapan pertumbuhan manusia dari paling muda hingga dewasa: Remaja, Bayi, Dewasa, Anak-anak.",
-    "options": ["Remaja", "Bayi", "Dewasa", "Anak-anak"],
+    "options": [
+      "Remaja",
+      "Bayi",
+      "Dewasa",
+      "Anak-anak"
+    ],
     "answer": "Bayi,Anak-anak,Remaja,Dewasa",
     "hint": "Mulailah dari tahap saat manusia baru lahir.",
     "explanation": "Manusia bertumbuh berurutan dari bayi, anak-anak, remaja, hingga dewasa.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-A-05-q16",
@@ -308,7 +330,11 @@
     "answer": "Mengantuk dan sulit berkonsentrasi",
     "hint": "Kurang tidur membuat otak dan tubuh belum pulih di pagi hari.",
     "explanation": "Kurang tidur menyebabkan tubuh lelah, mudah mengantuk, dan susah fokus belajar di kelas.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "rangkaian_listrik"
+    }
   },
   {
     "id": "ipas-A-05-q19",

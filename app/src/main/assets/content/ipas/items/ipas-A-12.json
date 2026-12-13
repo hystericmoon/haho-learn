@@ -1,0 +1,388 @@
+[
+  {
+    "id": "ipas-A-12-q1",
+    "skill_id": "ipas-A-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Ciri-ciri air bersih yang aman digunakan adalah jernih, tidak berasa, dan ...",
+    "audio_text": "Ciri-ciri air bersih yang aman digunakan adalah jernih, tidak berasa, dan apa? Pilih: Tidak berbau, Berwarna cokelat keruh, Berbusa tebal, atau Banyak lumpur.",
+    "options": [
+      "Tidak berbau",
+      "Berwarna cokelat keruh",
+      "Berbusa tebal",
+      "Banyak lumpur"
+    ],
+    "answer": "Tidak berbau",
+    "hint": "Air bersih terasa segar dan tidak mengeluarkan bau busuk.",
+    "explanation": "Air bersih bersifat jernih (tidak keruh), tidak berbau, dan tidak berasa.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-12-q2",
+    "skill_id": "ipas-A-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Setelah selesai mencuci tangan atau mengisi ember, keran air harus segera ...",
+    "audio_text": "Setelah selesai mencuci tangan atau mengisi ember, keran air harus segera diapakan? Pilih: Ditutup rapat, Dibiarkan menetes, Dibuka lebih lebar, atau Ditinggal pergi.",
+    "options": [
+      "Ditutup rapat",
+      "Dibiarkan menetes",
+      "Dibuka lebih lebar",
+      "Ditinggal pergi"
+    ],
+    "answer": "Ditutup rapat",
+    "hint": "Menutup keran adalah cara mudah menghemat air bersih.",
+    "explanation": "Menutup keran dengan rapat mencegah air bersih terbuang sia-sia.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-12-q3",
+    "skill_id": "ipas-A-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Makhluk hidup membutuhkan udara bersih untuk ...",
+    "audio_text": "Makhluk hidup membutuhkan udara bersih untuk apa? Pilih: Bernapas setiap saat, Membuat batu menjadi keras, Mengeringkan baju di lemari, atau Menghasilkan suara keras.",
+    "options": [
+      "Bernapas setiap saat",
+      "Membuat batu menjadi keras",
+      "Mengeringkan baju di lemari",
+      "Menghasilkan suara keras"
+    ],
+    "answer": "Bernapas setiap saat",
+    "hint": "Kita menghirup udara melalui hidung ke paru-paru.",
+    "explanation": "Manusia dan hewan memerlukan udara bersih yang kaya oksigen untuk bernapas.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-12-q4",
+    "skill_id": "ipas-A-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Tempat yang udaranya terasa paling sejuk dan segar untuk dihirup adalah ...",
+    "audio_text": "Tempat yang udaranya terasa paling sejuk dan segar untuk dihirup adalah di mana? Pilih: Taman yang banyak pohon rindang, Jalan raya penuh asap knalpot, Dekat tempat pembakaran sampah, atau Ruang sempit tanpa jendela.",
+    "options": [
+      "Taman yang banyak pohon rindang",
+      "Jalan raya penuh asap knalpot",
+      "Dekat tempat pembakaran sampah",
+      "Ruang sempit tanpa jendela"
+    ],
+    "answer": "Taman yang banyak pohon rindang",
+    "hint": "Daun hijau pada pohon menghasilkan udara segar pada siang hari.",
+    "explanation": "Tumbuhan hijau menghasilkan oksigen sehingga udara di taman terasa sejuk dan bersih.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-12-q5",
+    "skill_id": "ipas-A-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Agar tanaman hias di pot tumbuh subur dan tidak layu, kita perlu menyiramnya pada ...",
+    "audio_text": "Agar tanaman hias di pot tumbuh subur dan tidak layu, kita perlu menyiramnya pada kapan? Pilih: Pagi atau sore hari, Tengah malam saat gelap, Siang terik setiap lima menit, atau Sebulan sekali saja.",
+    "options": [
+      "Pagi atau sore hari",
+      "Tengah malam saat gelap",
+      "Siang terik setiap lima menit",
+      "Sebulan sekali saja"
+    ],
+    "answer": "Pagi atau sore hari",
+    "hint": "Pada waktu ini matahari tidak terlalu terik sehingga air meresap ke tanah.",
+    "explanation": "Menyiram tanaman pada pagi atau sore hari membuat air mudah diserap akar tanpa cepat menguap.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
+  },
+  {
+    "id": "ipas-A-12-q6",
+    "skill_id": "ipas-A-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Bagian tanaman yang perlu disiram agar air langsung masuk ke akar adalah ...",
+    "audio_text": "Bagian tanaman yang perlu disiram agar air langsung masuk ke akar adalah apa? Pilih: Tanah di sekitar pangkal batang, Ujung daun paling tinggi, Kelopak bunga yang mekar, atau Dinding luar pot plastik.",
+    "options": [
+      "Tanah di sekitar pangkal batang",
+      "Ujung daun paling tinggi",
+      "Kelopak bunga yang mekar",
+      "Dinding luar pot plastik"
+    ],
+    "answer": "Tanah di sekitar pangkal batang",
+    "hint": "Akar tumbuhan berada di dalam tanah.",
+    "explanation": "Air yang disiramkan ke tanah akan diserap oleh akar lalu dialirkan ke seluruh bagian tanaman.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
+  },
+  {
+    "id": "ipas-A-12-q7",
+    "skill_id": "ipas-A-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Perbuatan yang dapat mengotori air sungai dan membahayakan ikan di dalamnya adalah ...",
+    "audio_text": "Perbuatan yang dapat mengotori air sungai dan membahayakan ikan di dalamnya adalah apa? Pilih: Membuang sampah plastik ke sungai, Membersihkan selokan bersama warga, Menanam pohon di tepi sungai, atau Menampung air hujan di ember.",
+    "options": [
+      "Membuang sampah plastik ke sungai",
+      "Membersihkan selokan bersama warga",
+      "Menanam pohon di tepi sungai",
+      "Menampung air hujan di ember"
+    ],
+    "answer": "Membuang sampah plastik ke sungai",
+    "hint": "Sampah membuat air keruh, berbau, dan menyumbat aliran sungai.",
+    "explanation": "Membuang sampah ke sungai mencemari air dan dapat memicu banjir saat hujan lebat.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-12-q8",
+    "skill_id": "ipas-A-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Selain air dan udara, pot tanaman perlu diletakkan di tempat yang cukup terkena ...",
+    "audio_text": "Selain air dan udara, pot tanaman perlu diletakkan di tempat yang cukup terkena apa? Pilih: Sinar matahari, Asap bakaran sampah, Angin badai kencang, atau Air sabun cucian.",
+    "options": [
+      "Sinar matahari",
+      "Asap bakaran sampah",
+      "Angin badai kencang",
+      "Air sabun cucian"
+    ],
+    "answer": "Sinar matahari",
+    "hint": "Tanaman memakai cahaya ini untuk membuat makanannya sendiri.",
+    "explanation": "Tumbuhan hijau memerlukan sinar matahari untuk tumbuh tegak dan berdaun hijau segar.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
+  },
+  {
+    "id": "ipas-A-12-q9",
+    "skill_id": "ipas-A-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Rumput liar yang tumbuh rapat di dalam pot bunga sebaiknya dicabut karena ...",
+    "audio_text": "Rumput liar yang tumbuh rapat di dalam pot bunga sebaiknya dicabut karena apa? Pilih: Ikut merebut air dan makanan tanaman, Membuat warna bunga menjadi biru, Menjaga pot agar tidak pecah, atau Mengundang sinar matahari lebih banyak.",
+    "options": [
+      "Ikut merebut air dan makanan tanaman",
+      "Membuat warna bunga menjadi biru",
+      "Menjaga pot agar tidak pecah",
+      "Mengundang sinar matahari lebih banyak"
+    ],
+    "answer": "Ikut merebut air dan makanan tanaman",
+    "hint": "Tanaman utama bisa kekurangan zat hara jika terlalu banyak rumput liar.",
+    "explanation": "Mencabut rumput liar membantu tanaman hias mendapatkan air dan nutrisi tanah secara cukup.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-12-q10",
+    "skill_id": "ipas-A-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Membakar tumpukan sampah plastik di halaman rumah tidak baik karena menghasilkan ...",
+    "audio_text": "Membakar tumpukan sampah plastik di halaman rumah tidak baik karena menghasilkan apa? Pilih: Asap hitam yang mencemari udara, Air jernih untuk menyiram bunga, Pupuk alami yang sangat wangi, atau Angin sejuk bagi tetangga.",
+    "options": [
+      "Asap hitam yang mencemari udara",
+      "Air jernih untuk menyiram bunga",
+      "Pupuk alami yang sangat wangi",
+      "Angin sejuk bagi tetangga"
+    ],
+    "answer": "Asap hitam yang mencemari udara",
+    "hint": "Asap membuat mata perih dan sesak saat bernapas.",
+    "explanation": "Asap pembakaran plastik mengotori udara dan mengganggu kesehatan pernapasan kita.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
+  },
+  {
+    "id": "ipas-A-12-q11",
+    "skill_id": "ipas-A-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "match",
+    "prompt": "Pasangkan alat berkebun dengan kegunaannya untuk merawat tanaman!",
+    "audio_text": "Pasangkan alat berkebun dengan kegunaannya: Gembor, Sekop kecil, dan Pupuk kompos.",
+    "options": [
+      "Gembor=Menyiram tanaman dengan pancuran lembut",
+      "Sekop kecil=Menggemburkan tanah di dalam pot",
+      "Pupuk kompos=Memberi tambahan nutrisi bagi tanaman"
+    ],
+    "answer": "Gembor=Menyiram tanaman dengan pancuran lembut|Sekop kecil=Menggemburkan tanah di dalam pot|Pupuk kompos=Memberi tambahan nutrisi bagi tanaman",
+    "hint": "Gembor berisi air, sekop untuk tanah, dan kompos memberi makan tanaman.",
+    "explanation": "Setiap alat memiliki tugas khusus agar tanaman di halaman rumah dan sekolah tumbuh subur.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
+  },
+  {
+    "id": "ipas-A-12-q12",
+    "skill_id": "ipas-A-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "match",
+    "prompt": "Pasangkan kegunaan air bersih dengan contoh kegiatannya!",
+    "audio_text": "Pasangkan kegunaan air bersih dengan contoh kegiatannya: Untuk tubuh, Untuk kebersihan rumah, dan Untuk alam sekitar.",
+    "options": [
+      "Untuk tubuh=Minum air matang dan mandi",
+      "Untuk kebersihan rumah=Mencuci piring dan mengepel lantai",
+      "Untuk alam sekitar=Menyiram bunga di taman sekolah"
+    ],
+    "answer": "Untuk tubuh=Minum air matang dan mandi|Untuk kebersihan rumah=Mencuci piring dan mengepel lantai|Untuk alam sekitar=Menyiram bunga di taman sekolah",
+    "hint": "Kelompokkan pemakaian air untuk diri sendiri, rumah, dan tanaman.",
+    "explanation": "Air bersih sangat berharga bagi tubuh manusia, kebersihan tempat tinggal, dan pertumbuhan tanaman.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-12-q13",
+    "skill_id": "ipas-A-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "match",
+    "prompt": "Pasangkan benda atau peristiwa dengan kaitannya pada udara!",
+    "audio_text": "Pasangkan benda atau peristiwa dengan kaitannya pada udara: Balon karet, Kipas angin, dan Daun bergoyang.",
+    "options": [
+      "Balon karet=Mengembang karena terisi udara",
+      "Kipas angin=Menggerakkan udara agar terasa sejuk",
+      "Daun bergoyang=Tanda ada angin atau udara bergerak"
+    ],
+    "answer": "Balon karet=Mengembang karena terisi udara|Kipas angin=Menggerakkan udara agar terasa sejuk|Daun bergoyang=Tanda ada angin atau udara bergerak",
+    "hint": "Udara tidak tampak oleh mata tetapi bisa dirasakan keberadaannya.",
+    "explanation": "Meskipun tidak terlihat, udara mengisi ruang balon dan gerakannya dapat kita rasakan sebagai angin.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-12-q14",
+    "skill_id": "ipas-A-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "order",
+    "prompt": "Urutkan cara menanam biji kacang hijau di pot kecil!",
+    "audio_text": "Urutkan cara menanam biji kacang hijau di pot kecil: Siram tanah secukupnya dengan air bersih, Isi pot dengan tanah yang gembur, Masukkan beberapa biji kacang hijau ke dalam tanah.",
+    "options": [
+      "Siram tanah secukupnya dengan air bersih",
+      "Isi pot dengan tanah yang gembur",
+      "Masukkan beberapa biji kacang hijau ke dalam tanah"
+    ],
+    "answer": "Isi pot dengan tanah yang gembur,Masukkan beberapa biji kacang hijau ke dalam tanah,Siram tanah secukupnya dengan air bersih",
+    "hint": "Siapkan tanah di pot dulu, tanam bijinya, lalu siram air.",
+    "explanation": "Biji memerlukan tanah gembur dan kelembapan air agar bisa berkecambah dan tumbuh.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-12-q15",
+    "skill_id": "ipas-A-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "order",
+    "prompt": "Urutkan cara menghemat air saat mencuci tangan di wastafel!",
+    "audio_text": "Urutkan cara menghemat air saat mencuci tangan: Matikan keran selama menggosok tangan dengan sabun, Basahi tangan sebentar lalu tutup keran, Bilas busa sabun hingga bersih lalu tutup keran rapat.",
+    "options": [
+      "Matikan keran selama menggosok tangan dengan sabun",
+      "Basahi tangan sebentar lalu tutup keran",
+      "Bilas busa sabun hingga bersih lalu tutup keran rapat"
+    ],
+    "answer": "Basahi tangan sebentar lalu tutup keran,Matikan keran selama menggosok tangan dengan sabun,Bilas busa sabun hingga bersih lalu tutup keran rapat",
+    "hint": "Jangan biarkan air mengalir terus saat menggosok sabun.",
+    "explanation": "Mematikan keran saat menyabuni tangan menghemat banyak air bersih setiap hari.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-12-q16",
+    "skill_id": "ipas-A-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Salah satu cara memanfaatkan air bekas mencuci beras di dapur secara bijak adalah untuk ...",
+    "audio_text": "Salah satu cara memanfaatkan air bekas mencuci beras di dapur secara bijak adalah untuk apa? Pilih: Menyiram tanaman di halaman, Minum langsung tanpa dimasak, Mengisi bak mandi bayi, atau Mencuci baju putih sekolah.",
+    "options": [
+      "Menyiram tanaman di halaman",
+      "Minum langsung tanpa dimasak",
+      "Mengisi bak mandi bayi",
+      "Mencuci baju putih sekolah"
+    ],
+    "answer": "Menyiram tanaman di halaman",
+    "hint": "Air cucian beras aman untuk tanah dan menyuburkan tanaman.",
+    "explanation": "Air bekas cucian beras mengandung zat hara yang baik untuk tanaman sekaligus menghemat air keran.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-12-q17",
+    "skill_id": "ipas-A-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Fatimah menyiram tanaman cabainya terlalu banyak setiap jam sampai air menggenang penuh di dalam pot tanpa lubang pembuangan. Apa yang bisa terjadi pada akar tanaman?",
+    "audio_text": "Fatimah menyiram tanaman cabainya terlalu banyak sampai air menggenang di dalam pot tanpa lubang. Apa yang bisa terjadi pada akar tanaman? Pilih: Akar bisa membusuk karena kekurangan udara, Buah cabai langsung tumbuh dalam satu jam, Pot berubah menjadi batu keras, atau Daun tidak membutuhkan cahaya lagi.",
+    "options": [
+      "Akar bisa membusuk karena kekurangan udara",
+      "Buah cabai langsung tumbuh dalam satu jam",
+      "Pot berubah menjadi batu keras",
+      "Daun tidak membutuhkan cahaya lagi"
+    ],
+    "answer": "Akar bisa membusuk karena kekurangan udara",
+    "hint": "Tanaman butuh air secukupnya, bukan tergenang terus-menerus.",
+    "explanation": "Air berlebih yang menggenang di pot tertutup membuat akar sulit mendapat udara dan cepat membusuk.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
+  },
+  {
+    "id": "ipas-A-12-q18",
+    "skill_id": "ipas-A-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "mcq",
+    "prompt": "Dua pot tanaman sama jenis diletakkan di tempat berbeda. Pot pertama di teras yang terang dan disiram rutin, sedangkan pot kedua di dalam lemari gelap tanpa disiram. Setelah seminggu, keadaan pot kedua adalah ...",
+    "audio_text": "Pot pertama diletakkan di teras terang dan disiram rutin, sedangkan pot kedua di dalam lemari gelap tanpa disiram. Setelah seminggu, keadaan pot kedua adalah bagaimana? Pilih: Daunnya pucat layu dan batangnya lemah, Bunganya mekar lebih lebat dari pot pertama, Akarnya tumbuh menjadi sangat kuat, atau Tanahnya berubah menjadi pasir pantai.",
+    "options": [
+      "Daunnya pucat layu dan batangnya lemah",
+      "Bunganya mekar lebih lebat dari pot pertama",
+      "Akarnya tumbuh menjadi sangat kuat",
+      "Tanahnya berubah menjadi pasir pantai"
+    ],
+    "answer": "Daunnya pucat layu dan batangnya lemah",
+    "hint": "Tanaman di lemari gelap tidak mendapat sinar matahari dan air.",
+    "explanation": "Tanpa cahaya matahari dan air, tumbuhan tidak dapat membuat makanan sehingga daunnya pucat dan layu.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
+  },
+  {
+    "id": "ipas-A-12-q19",
+    "skill_id": "ipas-A-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "match",
+    "prompt": "Pasangkan keadaan lingkungan dengan dampaknya bagi makhluk hidup!",
+    "audio_text": "Pasangkan keadaan lingkungan dengan dampaknya: Banyak pohon di sekolah, Selokan tersumbat sampah, dan Banyak asap kendaraan di jalan.",
+    "options": [
+      "Banyak pohon di sekolah=Udara terasa sejuk dan teduh",
+      "Selokan tersumbat sampah=Air hujan meluap menjadi genangan",
+      "Banyak asap kendaraan di jalan=Udara kotor dan mengganggu napas"
+    ],
+    "answer": "Banyak pohon di sekolah=Udara terasa sejuk dan teduh|Selokan tersumbat sampah=Air hujan meluap menjadi genangan|Banyak asap kendaraan di jalan=Udara kotor dan mengganggu napas",
+    "hint": "Pohon menyegarkan udara, sampah menyumbat air, dan asap mengotori udara.",
+    "explanation": "Menjaga kebersihan air, udara, dan merawat tanaman membuat lingkungan sekolah nyaman dan sehat.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-A-12-q20",
+    "skill_id": "ipas-A-12-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-alam",
+    "type": "order",
+    "prompt": "Urutkan langkah merawat tanaman pot yang mulai terlihat agak layu dan penuh rumput liar!",
+    "audio_text": "Urutkan langkah merawat tanaman pot yang agak layu: Cabut rumput liar di sekitar batang, Pindahkan pot ke tempat yang cukup cahaya matahari, Gemburkan tanah lalu siram air secukupnya, Amati daun kembali segar pada hari berikutnya.",
+    "options": [
+      "Cabut rumput liar di sekitar batang",
+      "Pindahkan pot ke tempat yang cukup cahaya matahari",
+      "Gemburkan tanah lalu siram air secukupnya",
+      "Amati daun kembali segar pada hari berikutnya"
+    ],
+    "answer": "Cabut rumput liar di sekitar batang,Gemburkan tanah lalu siram air secukupnya,Pindahkan pot ke tempat yang cukup cahaya matahari,Amati daun kembali segar pada hari berikutnya",
+    "hint": "Bersihkan gulma, siram tanahnya, letakkan di tempat terang, lalu amati hasilnya.",
+    "explanation": "Perawatan yang sabar dan tepat membantu tanaman layu pulih kembali sebagai bentuk syukur menjaga alam.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
+  }
+]

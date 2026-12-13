@@ -15,7 +15,11 @@
     "answer": "Dapat dibiaskan",
     "hint": "Cahaya berbelok saat melewati dua zat berbeda kerapatan, yaitu udara dan air.",
     "explanation": "Pembiasan terjadi ketika cahaya berpindah dari udara ke air sehingga arah rambatnya berbelok dan pensil tampak bengkok.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "sifat_cahaya"
+    }
   },
   {
     "id": "ipas-C-01-q2",
@@ -24,7 +28,12 @@
     "type": "order",
     "prompt": "Urutkan rantai makanan di ekosistem sawah mulai dari produsen hingga konsumen puncak!",
     "audio_text": "Urutkan rantai makanan di ekosistem sawah mulai dari produsen hingga konsumen puncak.",
-    "options": ["Ular", "Padi", "Elang", "Tikus"],
+    "options": [
+      "Ular",
+      "Padi",
+      "Elang",
+      "Tikus"
+    ],
     "answer": "Padi,Tikus,Ular,Elang",
     "hint": "Mulai dari tumbuhan penghasil makanan (padi), lalu hewan pemakannya secara berurutan.",
     "explanation": "Aliran energi di sawah: Padi (produsen) dimakan Tikus (konsumen I), dimakan Ular (konsumen II), lalu dimakan Elang (konsumen puncak).",
@@ -55,10 +64,352 @@
     "type": "mcq",
     "prompt": "Dalam jaring-jaring makanan, jamur dan bakteri tanah berperan sangat penting sebagai ...",
     "audio_text": "Dalam jaring-jaring makanan, jamur dan bakteri tanah berperan sangat penting sebagai apa?",
-    "options": ["Pengurai (dekomposer)", "Produsen utama", "Konsumen puncak", "Herbivora"],
+    "options": [
+      "Pengurai (dekomposer)",
+      "Produsen utama",
+      "Konsumen puncak",
+      "Herbivora"
+    ],
     "answer": "Pengurai (dekomposer)",
     "hint": "Mereka menguraikan sisa makhluk hidup menjadi unsur hara bagi tanah.",
     "explanation": "Jamur dan bakteri menguraikan sisa tumbuhan serta hewan yang mati menjadi nutrisi alami yang menyuburkan tanah.",
     "difficulty": 2
+  },
+  {
+    "id": "ipas-C-01-q5",
+    "skill_id": "ipas-C-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Berkas cahaya senter yang diarahkan di ruangan gelap atau cahaya matahari yang masuk lewat celah jendela tampak lurus. Hal ini membuktikan bahwa cahaya ...",
+    "audio_text": "Berkas cahaya senter yang diarahkan di ruangan gelap tampak lurus. Hal ini membuktikan sifat cahaya apa?",
+    "options": [
+      "Merambat lurus",
+      "Selalu berbelok di udara",
+      "Tidak mampu menembus kaca",
+      "Berhenti saat terkena cermin"
+    ],
+    "answer": "Merambat lurus",
+    "hint": "Sifat ini juga yang menyebabkan terbentuknya bayangan saat cahaya terhalang benda gelap.",
+    "explanation": "Cahaya merambat lurus dalam satu medium seragam seperti udara, terlihat jelas pada sorot lampu senter atau lampu kendaraan.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "tata_surya"
+    }
+  },
+  {
+    "id": "ipas-C-01-q6",
+    "skill_id": "ipas-C-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Cahaya matahari pagi dapat menerangi ruang kelas melalui jendela kaca karena cahaya memiliki sifat ...",
+    "audio_text": "Cahaya matahari pagi dapat menerangi ruang kelas melalui jendela kaca karena sifat cahaya apa?",
+    "options": [
+      "Dapat menembus benda bening",
+      "Hanya memantul pada dinding kayu",
+      "Selalu diserap oleh kaca jendela",
+      "Berubah menjadi gelombang bunyi"
+    ],
+    "answer": "Dapat menembus benda bening",
+    "hint": "Benda bening meneruskan hampir seluruh cahaya yang mengenainya.",
+    "explanation": "Kaca jendela dan air jernih termasuk benda bening yang dapat ditembus oleh cahaya.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "tata_surya"
+    }
+  },
+  {
+    "id": "ipas-C-01-q7",
+    "skill_id": "ipas-C-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Kita dapat melihat bayangan wajah kita dengan jelas di depan cermin karena sifat cahaya yang ...",
+    "audio_text": "Kita dapat melihat bayangan wajah kita di depan cermin karena sifat cahaya apa?",
+    "options": [
+      "Dapat dipantulkan secara teratur",
+      "Dapat diuraikan menjadi pelangi",
+      "Menembus cermin ke belakang dinding",
+      "Berhenti merambat di permukaan datar"
+    ],
+    "answer": "Dapat dipantulkan secara teratur",
+    "hint": "Permukaan cermin yang rata dan halus memantulkan cahaya ke satu arah teratur.",
+    "explanation": "Cermin datar memantulkan berkas cahaya secara teratur ke mata kita sehingga terbentuk bayangan yang jelas.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "sifat_cahaya"
+    }
+  },
+  {
+    "id": "ipas-C-01-q8",
+    "skill_id": "ipas-C-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Pelangi berwarna merah hingga ungu yang muncul setelah hujan membuktikan bahwa cahaya putih matahari dapat ...",
+    "audio_text": "Pelangi yang muncul setelah hujan membuktikan bahwa cahaya putih matahari memiliki sifat apa?",
+    "options": [
+      "Diuraikan menjadi berbagai warna",
+      "Diserap habis oleh titik air hujan",
+      "Berubah menjadi bayangan hitam",
+      "Merambat hanya di bawah tanah"
+    ],
+    "answer": "Diuraikan menjadi berbagai warna",
+    "hint": "Titik-titik air hujan di udara berperan seperti prisma kecil.",
+    "explanation": "Penguraian (dispersi) cahaya memecah cahaya putih matahari menjadi tujuh warna spektrum pelangi.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "siklus_air"
+    }
+  },
+  {
+    "id": "ipas-C-01-q9",
+    "skill_id": "ipas-C-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Semua sumber bunyi seperti pita suara saat kita berbicara atau penggaris yang disentil di tepi meja menghasilkan suara karena benda tersebut ...",
+    "audio_text": "Semua sumber bunyi seperti pita suara atau penggaris yang disentil menghasilkan suara karena benda tersebut melakukan apa?",
+    "options": [
+      "Bergetar",
+      "Membeku",
+      "Meleleh",
+      "Memantulkan cahaya"
+    ],
+    "answer": "Bergetar",
+    "hint": "Sentuhlah tenggorokanmu dengan lembut saat bersuara untuk merasakannya.",
+    "explanation": "Bunyi selalu berasal dari benda yang bergetar sehingga menggetarkan udara di sekitarnya hingga sampai ke telinga.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "sifat_cahaya"
+    }
+  },
+  {
+    "id": "ipas-C-01-q10",
+    "skill_id": "ipas-C-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Dalam suatu rantai makanan, tumbuhan hijau disebut produsen karena mampu ...",
+    "audio_text": "Dalam suatu rantai makanan, mengapa tumbuhan hijau disebut produsen?",
+    "options": [
+      "Membuat makanan sendiri lewat fotosintesis",
+      "Memakan hewan kecil di sekitar tanah",
+      "Menguraikan bangkai hewan di hutan",
+      "Berpindah tempat mencari mangsa"
+    ],
+    "answer": "Membuat makanan sendiri lewat fotosintesis",
+    "hint": "Tumbuhan adalah sumber energi awal bagi hewan pemakan tumbuhan.",
+    "explanation": "Produsen menghasilkan zat makanan sendiri dari air, karbon dioksida, dan cahaya matahari.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
+  },
+  {
+    "id": "ipas-C-01-q11",
+    "skill_id": "ipas-C-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Hewan pemakan tumbuhan secara langsung seperti kambing, kelinci, dan belalang menempati kedudukan sebagai ...",
+    "audio_text": "Hewan pemakan tumbuhan secara langsung seperti kambing, kelinci, dan belalang disebut apa dalam rantai makanan?",
+    "options": [
+      "Konsumen tingkat satu",
+      "Produsen utama",
+      "Pengurai tanah",
+      "Konsumen puncak"
+    ],
+    "answer": "Konsumen tingkat satu",
+    "hint": "Mereka berada tepat satu langkah setelah tumbuhan hijau.",
+    "explanation": "Hewan herbivora yang langsung memakan produsen (tumbuhan) adalah konsumen tingkat satu.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
+  },
+  {
+    "id": "ipas-C-01-q12",
+    "skill_id": "ipas-C-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan sifat cahaya dengan contoh peristiwanya dalam kehidupan sehari-hari!",
+    "audio_text": "Pasangkan sifat cahaya dengan contoh peristiwanya dalam kehidupan sehari-hari.",
+    "options": [
+      "Merambat lurus=Terbentuk bayangan badan saat terkena matahari",
+      "Dipantulkan=Cermin cembung di tikungan jalan raya",
+      "Dibiaskan=Dasar kolam renang tampak lebih dangkal",
+      "Diuraikan=Pelangi terlihat setelah hujan reda"
+    ],
+    "answer": "Merambat lurus=Terbentuk bayangan badan saat terkena matahari|Dipantulkan=Cermin cembung di tikungan jalan raya|Dibiaskan=Dasar kolam renang tampak lebih dangkal|Diuraikan=Pelangi terlihat setelah hujan reda",
+    "hint": "Cocokkan bayangan, cermin tikungan, kolam dangkal, dan pelangi dengan sifat cahayanya.",
+    "explanation": "Setiap peristiwa optik di sekitar kita terjadi karena sifat dasar cahaya yang merambat lurus, memantul, membiaskan arah, atau terurai.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "sifat_cahaya"
+    }
+  },
+  {
+    "id": "ipas-C-01-q13",
+    "skill_id": "ipas-C-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan kelompok benda berdasarkan kemampuannya ditembus cahaya!",
+    "audio_text": "Pasangkan kelompok benda berdasarkan kemampuannya ditembus cahaya.",
+    "options": [
+      "Benda bening=Kaca jendela bersih dan air jernih",
+      "Benda buram=Kertas kalkir dan kaca es kamar mandi",
+      "Benda gelap=Papan kayu tebal dan dinding bata"
+    ],
+    "answer": "Benda bening=Kaca jendela bersih dan air jernih|Benda buram=Kertas kalkir dan kaca es kamar mandi|Benda gelap=Papan kayu tebal dan dinding bata",
+    "hint": "Bedakan yang meneruskan penuh, sebagian, atau menghalangi seluruh cahaya.",
+    "explanation": "Benda bening meneruskan cahaya dengan jelas, benda buram meneruskan sebagian, dan benda gelap membentuk bayangan.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "sifat_cahaya"
+    }
+  },
+  {
+    "id": "ipas-C-01-q14",
+    "skill_id": "ipas-C-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan jenis bunyi pantul atau peredamnya dengan penjelasannya!",
+    "audio_text": "Pasangkan jenis bunyi pantul atau peredamnya dengan penjelasannya.",
+    "options": [
+      "Gema=Bunyi pantul terdengar jelas sesudah bunyi asli di lembah",
+      "Gaung=Bunyi pantul sebagian bersamaan sehingga suara tidak jelas",
+      "Karpet dan busa tebal=Bahan lunak penyerap bunyi untuk mengurangi gaung"
+    ],
+    "answer": "Gema=Bunyi pantul terdengar jelas sesudah bunyi asli di lembah|Gaung=Bunyi pantul sebagian bersamaan sehingga suara tidak jelas|Karpet dan busa tebal=Bahan lunak penyerap bunyi untuk mengurangi gaung",
+    "hint": "Ingat perbedaan suara di tebing luas dibanding di aula berdinding keras.",
+    "explanation": "Gema terjadi bila dinding pantul jauh, sedangkan gaung terjadi di ruang tertutup dan dapat diredam dengan bahan berpori lunak.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "sifat_cahaya"
+    }
+  },
+  {
+    "id": "ipas-C-01-q15",
+    "skill_id": "ipas-C-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan kecepatan perambatan bunyi pada berbagai medium mulai dari yang PALING CEPAT hingga PALING LAMBAT!",
+    "audio_text": "Urutkan kecepatan perambatan bunyi pada berbagai medium dari yang paling cepat hingga paling lambat.",
+    "options": [
+      "Gas (udara terbuka)",
+      "Zat padat (batang besi)",
+      "Zat cair (air kolam)"
+    ],
+    "answer": "Zat padat (batang besi),Zat cair (air kolam),Gas (udara terbuka)",
+    "hint": "Semakin rapat susunan partikel zatnya, semakin cepat gelombang bunyi merambat.",
+    "explanation": "Bunyi merambat paling cepat melalui benda padat karena partikelnya sangat rapat, lalu zat cair, dan paling lambat melalui gas.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "sifat_cahaya"
+    }
+  },
+  {
+    "id": "ipas-C-01-q16",
+    "skill_id": "ipas-C-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan rantai makanan di ekosistem kebun sayur mulai dari produsen hingga konsumen puncak!",
+    "audio_text": "Urutkan rantai makanan di ekosistem kebun sayur mulai dari produsen hingga konsumen puncak.",
+    "options": [
+      "Burung pipit pemakan ulat",
+      "Tanaman sawi hijau",
+      "Kucing kebun",
+      "Ulat daun"
+    ],
+    "answer": "Tanaman sawi hijau,Ulat daun,Burung pipit pemakan ulat,Kucing kebun",
+    "hint": "Mulai dari tanaman sawi, lalu hewan pemakan daun hingga predatornya.",
+    "explanation": "Aliran energi di kebun berpindah dari tanaman sawi ke ulat, lalu burung pipit, dan berakhir di kucing kebun.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-01-q17",
+    "skill_id": "ipas-C-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Pada rantai makanan sawah (Padi - Tikus - Ular - Elang), jika manusia memburu ular sawah secara berlebihan hingga hampir habis, dampak yang paling mungkin terjadi adalah ...",
+    "audio_text": "Pada rantai makanan padi, tikus, ular, dan elang, jika ular diburu hingga hampir habis, dampak apa yang paling mungkin terjadi?",
+    "options": [
+      "Populasi tikus melonjak tajam dan merusak panen padi, sedangkan elang kekurangan mangsa",
+      "Populasi padi langsung meningkat pesat karena tidak dimakan ular",
+      "Elang berubah menjadi pemakan daun padi secara langsung",
+      "Tikus ikut punah karena takut kepada tumbuhan padi"
+    ],
+    "answer": "Populasi tikus melonjak tajam dan merusak panen padi, sedangkan elang kekurangan mangsa",
+    "hint": "Pikirkan hewan apa yang dimakan ular dan hewan apa yang memakan ular.",
+    "explanation": "Berkurangnya pemangsa tikus membuat jumlah tikus meledak sehingga merugikan petani, sementara elang kehilangan sumber makanan.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-C-01-q18",
+    "skill_id": "ipas-C-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Saat kita masuk dari halaman siang yang terik ke dalam ruangan yang redup, bagian hitam di tengah mata (pupil) otomatis membesar. Mengapa mata melakukan penyesuaian ini?",
+    "audio_text": "Mengapa pupil mata otomatis membesar saat kita masuk dari halaman terang ke dalam ruangan yang redup?",
+    "options": [
+      "Untuk menangkap lebih banyak cahaya agar benda di ruangan redup tetap terlihat",
+      "Untuk memantulkan kembali seluruh cahaya keluar dari bola mata",
+      "Agar gelombang bunyi lebih mudah masuk melalui kelopak mata",
+      "Untuk mengubah benda gelap menjadi benda bening"
+    ],
+    "answer": "Untuk menangkap lebih banyak cahaya agar benda di ruangan redup tetap terlihat",
+    "hint": "Pupil bekerja seperti celah jendela pengatur cahaya yang masuk ke retina.",
+    "explanation": "Mata melihat benda karena pantulan cahaya. Di ruang redup, pupil melebar agar cahaya yang masuk cukup untuk membentuk bayangan di retina.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "cuaca_siang_malam"
+    }
+  },
+  {
+    "id": "ipas-C-01-q19",
+    "skill_id": "ipas-C-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan bagian telinga manusia dengan perannya dalam menangkap gelombang bunyi!",
+    "audio_text": "Pasangkan bagian telinga manusia dengan perannya dalam menangkap gelombang bunyi.",
+    "options": [
+      "Daun telinga=Mengumpulkan gelombang bunyi dari udara luar",
+      "Gendang telinga=Bergetar ketika menerima gelombang bunyi",
+      "Tiga tulang pendengaran=Meneruskan getaran ke telinga bagian dalam",
+      "Rumah siput (koklea)=Mengubah getaran menjadi sinyal ke saraf otak"
+    ],
+    "answer": "Daun telinga=Mengumpulkan gelombang bunyi dari udara luar|Gendang telinga=Bergetar ketika menerima gelombang bunyi|Tiga tulang pendengaran=Meneruskan getaran ke telinga bagian dalam|Rumah siput (koklea)=Mengubah getaran menjadi sinyal ke saraf otak",
+    "hint": "Ikuti jalur bunyi dari bagian luar telinga menuju saraf pendengaran.",
+    "explanation": "Gelombang bunyi masuk lewat daun telinga, menggetarkan gendang dan tulang pendengaran, lalu diterjemahkan oleh koklea ke otak.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "sifat_cahaya"
+    }
+  },
+  {
+    "id": "ipas-C-01-q20",
+    "skill_id": "ipas-C-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan aliran energi pada rantai makanan laut mulai dari produsen hingga pengurai!",
+    "audio_text": "Urutkan aliran energi pada rantai makanan laut mulai dari produsen hingga pengurai.",
+    "options": [
+      "Ikan tuna memangsa udang kecil",
+      "Fitoplankton menyerap cahaya matahari membuat makanan",
+      "Bakteri laut menguraikan sisa ikan hiu menjadi nutrisi laut",
+      "Udang kecil memakan fitoplankton"
+    ],
+    "answer": "Fitoplankton menyerap cahaya matahari membuat makanan,Udang kecil memakan fitoplankton,Ikan tuna memangsa udang kecil,Bakteri laut menguraikan sisa ikan hiu menjadi nutrisi laut",
+    "hint": "Mulai dari tumbuhan renik laut (fitoplankton) hingga diuraikan kembali oleh bakteri.",
+    "explanation": "Di laut, fitoplankton bertindak sebagai produsen, dimakan konsumen bertingkat, lalu jasadnya diurai oleh bakteri pengurai.",
+    "difficulty": 3
   }
 ]

@@ -33,7 +33,11 @@
     "answer": "Ikan telur tempe dan tahu",
     "hint": "Lauk-pauk ini kaya akan protein untuk membangun tubuh.",
     "explanation": "Ikan, telur, tempe, dan tahu adalah lauk kaya protein yang mendukung pertumbuhan tubuh.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-A-06-q3",
@@ -299,7 +303,11 @@
     "answer": "Air meluap menggenangi jalan dan menimbulkan bau",
     "hint": "Plastik tidak mudah hancur dan menyumbat aliran air hujan.",
     "explanation": "Sampah plastik yang menyumbat selokan menghambat aliran air dan menyebabkan banjir kecil serta bau tidak sedap.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "siklus_air"
+    }
   },
   {
     "id": "ipas-A-06-q18",
@@ -351,6 +359,10 @@
     "answer": "Kumpulkan daun gugur dari halaman sekolah,Masukkan daun kering ke lubang atau tong kompos,Gunakan kompos matang untuk menyuburkan tanaman sekolah",
     "hint": "Kumpulkan daunnya terlebih dahulu sebelum diolah menjadi pupuk.",
     "explanation": "Daun kering yang dikumpulkan dan diolah di tong kompos menjadi pupuk alami bagi tanaman.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   }
 ]

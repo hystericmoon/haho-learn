@@ -86,7 +86,13 @@
     "answer": "biasanya",
     "hint": "Kebiasaan yang sering dilakukan hampir setiap hari.",
     "explanation": "Usually berarti biasanya.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "sky",
+      "badge_text": "Greetings",
+      "subtitle": "Sapaan Santun"
+    }
   },
   {
     "id": "eng-B-11-q6",
@@ -211,7 +217,13 @@
     "answer": "always",
     "hint": "'Every morning' berarti dilakukan setiap pagi tanpa terlewat.",
     "explanation": "Karena dilakukan setiap pagi ('every morning'), kata yang paling cocok adalah 'always'.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "sky",
+      "badge_text": "Greetings",
+      "subtitle": "Sapaan Santun"
+    }
   },
   {
     "id": "eng-B-11-q13",
@@ -265,7 +277,13 @@
     "answer": "does",
     "hint": "Subjeknya adalah satu orang ('Made'), dan ini kebiasaan sehari-hari.",
     "explanation": "Untuk subjek tunggal ('Made') pada rutinitas sehari-hari, kata kerja 'do' menjadi 'does'.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "sky",
+      "badge_text": "Greetings",
+      "subtitle": "Sapaan Santun"
+    }
   },
   {
     "id": "eng-B-11-q16",
@@ -301,7 +319,12 @@
     "answer": "Pada hari kerja Budi selalu bangun pukul lima",
     "hint": "'On weekdays' artinya pada hari-hari kerja/sekolah (Senin sampai Jumat).",
     "explanation": "Teks menyatakan bahwa pada hari kerja ('on weekdays'), Budi selalu bangun pukul 05.00.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
   },
   {
     "id": "eng-B-11-q18",
@@ -353,6 +376,12 @@
     "answer": "Selalu merapikan tempat tidur dan tidak pernah menonton TV sebelum PR",
     "hint": "Cocokkan label 'always' dan 'never' pada bacaan.",
     "explanation": "Tari 'always' merapikan tempat tidur (make the bed) dan 'never' menonton TV sebelum mengerjakan PR.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "mint",
+      "badge_text": "Classroom",
+      "subtitle": "Benda di Kelas"
+    }
   }
 ]

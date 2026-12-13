@@ -1,0 +1,101 @@
+{
+  "id": "pai-B-adab-01",
+  "cp_ref": "BKPDM 020/2026:pai-B-akidah",
+  "title": "Pilihan Jujur dan Amanah Setiap Hari",
+  "closing_message": "Alhamdulillah! Kejujuran dan amanah meneladani sifat mulia Nabi Muhammad saw. Al-Amin serta menumbuhkan rasa yakin bahwa Allah selalu melihat setiap amal kita.",
+  "steps": [
+    {
+      "id": "pai-B-adab-01-s1",
+      "scene": "market",
+      "characters": ["Salman", "Penjual"],
+      "story": "Ibu meminta Salman membeli seikat bayam dan tahu di pasar dekat rumah. Saat menerima uang kembalian, Salman menghitungnya dengan teliti dan sadar penjual memberi kelebihan lima ribu rupiah karena sedang ramai.",
+      "audio_text": "Salman berbelanja di pasar untuk membantu Ibu. Saat menghitung uang kembalian, ternyata penjual memberi kelebihan lima ribu rupiah karena sedang ramai. Apa yang akan kamu pilih?",
+      "question": "Jika kamu menjadi Salman, sikap apa yang kamu ambil?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Segera mengembalikan kelebihan lima ribu rupiah kepada penjual dengan sopan",
+          "outcome": "Penjual terharu dan mendoakan kebaikan untuk Salman. Hati Salman terasa sangat lapang dan tenang.",
+          "value_note": "Mengembalikan hak orang lain meski tidak ada yang tahu adalah bukti jujur dan yakin bahwa Allah Maha Melihat.",
+          "sila": "Sifat Jujur dan Muraqabah"
+        },
+        {
+          "id": "b",
+          "label": "Mengajak penjual menghitung ulang bersama agar kedua pihak sama-sama yakin jumlahnya pas",
+          "outcome": "Penjual mengucapkan terima kasih karena Salman sudah teliti dan jujur menjaga amanah belanja dari Ibu.",
+          "value_note": "Ketelitian yang disertai kejujuran menghindarkan kerugian bagi penjual maupun pembeli dalam jual beli.",
+          "sila": "Amanah dalam Muamalah"
+        },
+        {
+          "id": "c",
+          "label": "Menyimpan kelebihan uang itu untuk membeli jajan tanpa memberi tahu siapa pun",
+          "outcome": "Meskipun tidak ada orang yang melihat, hati Salman terasa gelisah sepanjang jalan pulang ke rumah.",
+          "value_note": "Allah Al-Khabir selalu mengetahui perbuatan kita. Rezeki yang sedikit tetapi halal jauh lebih menenteramkan hati.",
+          "sila": "Refleksi Kejujuran Hati"
+        }
+      ]
+    },
+    {
+      "id": "pai-B-adab-01-s2",
+      "scene": "library",
+      "characters": ["Maryam", "Hafshah"],
+      "story": "Maryam meminjam buku kisah sahabat Nabi dari perpustakaan sekolah. Ketika membawanya pulang dalam tas bersama botol minum, tutup botol sedikit basah sehingga sudut sampul buku terkena bercak air.",
+      "audio_text": "Maryam meminjam buku dari perpustakaan sekolah. Tanpa sengaja sudut sampul buku terkena tetesan air dari botol minum di tasnya. Bagaimana sikap Maryam yang amanah?",
+      "question": "Apa yang sebaiknya Maryam lakukan saat mengembalikan buku ke perpustakaan?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Mengeringkan buku dengan hati-hati lalu berkata jujur dan meminta maaf kepada petugas perpustakaan",
+          "outcome": "Petugas perpustakaan menghargai kejujuran Maryam dan bersama-sama merapikan sampul pelindung buku itu.",
+          "value_note": "Mengakui kesalahan dengan jujur dan bertanggung jawab menjaga barang pinjaman adalah tanda pribadi amanah.",
+          "sila": "Menjaga Amanah Pinjaman"
+        },
+        {
+          "id": "b",
+          "label": "Menanyakan kepada petugas cara mengganti sampul plastik baru agar buku kembali rapi",
+          "outcome": "Maryam belajar bertanggung jawab penuh, dan Hafshah memuji sikap berani Maryam menanggung akibat perbuatannya.",
+          "value_note": "Orang yang amanah berusaha mengembalikan titipan dalam keadaan sebaik mungkin.",
+          "sila": "Tanggung Jawab dan Jujur"
+        },
+        {
+          "id": "c",
+          "label": "Menyelipkan buku diam-diam di rak paling belakang agar petugas tidak melihat bercak airnya",
+          "outcome": "Petugas akhirnya menemukan buku itu dalam keadaan lembap tanpa tahu penyebabnya, dan Maryam merasa bersalah.",
+          "value_note": "Menyembunyikan kesalahan justru menambah masalah. Kejujuran selalu membawa jalan keluar yang lebih baik.",
+          "sila": "Refleksi Sifat Amanah"
+        }
+      ]
+    },
+    {
+      "id": "pai-B-adab-01-s3",
+      "scene": "classroom",
+      "characters": ["Umar", "Bilal", "Pak Guru"],
+      "story": "Pak Guru menunjuk Umar sebagai ketua piket hari ini dan menitipkan kunci lemari alat tulis kelas. Saat istirahat, seorang teman meminta meminjam spidol warna dari lemari untuk menggambar mainan pribadi.",
+      "audio_text": "Pak Guru menitipkan kunci lemari alat tulis kepada Umar. Saat istirahat, seorang teman meminta meminjam spidol kelas untuk menggambar di luar tugas belajar. Apa pilihanmu?",
+      "question": "Bagaimana cara Umar menjaga amanah yang diberikan Pak Guru?",
+      "choices": [
+        {
+          "id": "a",
+          "label": "Menolak dengan lembut dan menjelaskan bahwa alat tulis kelas hanya dipakai untuk kegiatan belajar bersama",
+          "outcome": "Teman Umar mengerti aturan tersebut dan tidak jadi memakai inventaris kelas tanpa izin guru.",
+          "value_note": "Amanah berarti menjaga titipan sesuai aturan pemiliknya, meski yang meminta adalah teman akrab kita.",
+          "sila": "Teladan Al-Amin dalam Amanah"
+        },
+        {
+          "id": "b",
+          "label": "Mengajak teman bertanya langsung kepada Pak Guru terlebih dahulu apakah boleh meminjamnya",
+          "outcome": "Pak Guru senang karena Umar tidak sembarangan membuka lemari titipan tanpa seizin pemiliknya.",
+          "value_note": "Meminta izin kepada pihak yang berwenang menjaga kepercayaan yang telah diberikan kepada kita.",
+          "sila": "Amanah dan Izin yang Benar"
+        },
+        {
+          "id": "c",
+          "label": "Membukakan lemari diam-diam agar teman senang walaupun tanpa sepengetahuan Pak Guru",
+          "outcome": "Spidol menjadi cepat habis saat jam pelajaran berlangsung dan Umar kesulitan menjelaskannya kepada Pak Guru.",
+          "value_note": "Menyenangkan teman tidak boleh mengorbankan amanah. Kejujuran menjaga kepercayaan dalam jangka panjang.",
+          "sila": "Refleksi Menjaga Kepercayaan"
+        }
+      ]
+    }
+  ]
+}

@@ -74,14 +74,28 @@ fun MathVisualCard(
         contentAlignment = Alignment.Center
     ) {
         when (visual.kind) {
-            "base_ten" -> BaseTenBlocksVisual(value = visual.value ?: 0, revealCounts = revealAnswer, scale = scale)
-            "fraction_bar" -> FractionBarVisual(
-                numerator = visual.numerator ?: 1,
-                denominator = (visual.denominator ?: 2).coerceAtLeast(1),
-                secondNumerator = visual.secondNumerator,
-                secondDenominator = visual.secondDenominator,
-                scale = scale
-            )
+            "base_ten" -> if (visual.interactive) {
+                InteractiveBaseTenVisual(initialValue = visual.value ?: 0, scale = scale)
+            } else {
+                BaseTenBlocksVisual(value = visual.value ?: 0, revealCounts = revealAnswer, scale = scale)
+            }
+            "fraction_bar" -> if (visual.interactive) {
+                InteractiveFractionBarVisual(
+                    initialNumerator = visual.numerator ?: 1,
+                    denominator = (visual.denominator ?: 2).coerceAtLeast(1),
+                    secondNumerator = visual.secondNumerator,
+                    secondDenominator = visual.secondDenominator,
+                    scale = scale
+                )
+            } else {
+                FractionBarVisual(
+                    numerator = visual.numerator ?: 1,
+                    denominator = (visual.denominator ?: 2).coerceAtLeast(1),
+                    secondNumerator = visual.secondNumerator,
+                    secondDenominator = visual.secondDenominator,
+                    scale = scale
+                )
+            }
             "number_line" -> NumberLineVisual(
                 start = visual.start ?: 0,
                 end = visual.end ?: 10,
@@ -90,16 +104,40 @@ fun MathVisualCard(
                 revealJump = revealAnswer,
                 scale = scale
             )
-            "clock" -> AnalogClockVisual(
-                hour = visual.hour ?: 12,
-                minute = visual.minute ?: 0,
-                scale = scale
-            )
+            "clock" -> if (visual.interactive) {
+                InteractiveClockVisual(
+                    initialHour = visual.hour ?: 12,
+                    initialMinute = visual.minute ?: 0,
+                    scale = scale
+                )
+            } else {
+                AnalogClockVisual(
+                    hour = visual.hour ?: 12,
+                    minute = visual.minute ?: 0,
+                    scale = scale
+                )
+            }
             "coins" -> IndonesianCoinsVisual(values = visual.values.orEmpty(), scale = scale)
             "bar_chart" -> SimpleBarChartVisual(
                 labels = visual.labels.orEmpty(),
                 counts = visual.counts.orEmpty(),
                 scale = scale
+            )
+            "geometry_shape" -> GeometryShapeVisual(
+                shape = visual.shape ?: "segitiga",
+                scale = scale
+            )
+            "science_diagram" -> ScienceDiagramVisual(
+                diagram = visual.diagram ?: "bagian_tumbuhan",
+                scale = scale
+            )
+            "vocab_visual" -> VocabVisualCard(
+                swatchColor = visual.swatchColor,
+                badgeText = visual.badgeText,
+                subtitle = visual.subtitle
+            )
+            "step_flow" -> StepFlowVisual(
+                steps = visual.steps.orEmpty()
             )
         }
     }

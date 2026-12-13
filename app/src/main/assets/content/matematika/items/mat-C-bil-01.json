@@ -6,7 +6,12 @@
     "type": "mcq",
     "prompt": "Berapakah KPK (Kelipatan Persekutuan Terkecil) dari 6 dan 8?",
     "audio_text": "Berapakah kelipatan persekutuan terkecil atau KPK dari enam dan delapan?",
-    "options": ["24", "48", "12", "2"],
+    "options": [
+      "24",
+      "48",
+      "12",
+      "2"
+    ],
     "answer": "24",
     "hint": "Tuliskan kelipatan 6 (6, 12, 18, 24) dan kelipatan 8 (8, 16, 24).",
     "explanation": "Kelipatan 6 = 6, 12, 18, 24... Kelipatan 8 = 8, 16, 24... Jadi KPK(6, 8) = 24.",
@@ -32,7 +37,12 @@
     "type": "mcq",
     "prompt": "Hitung operasi campuran: 25 + 12 × 4 = ...",
     "audio_text": "Berapa hasil dari dua puluh lima ditambah dua belas dikali empat?",
-    "options": ["73", "148", "68", "41"],
+    "options": [
+      "73",
+      "148",
+      "68",
+      "41"
+    ],
     "answer": "73",
     "hint": "Kerjakan perkalian terlebih dahulu sebelum penjumlahan!",
     "explanation": "Kerjakan perkalian dulu: 12 × 4 = 48. Lalu 25 + 48 = 73.",
@@ -63,5 +73,318 @@
     "hint": "Kerjakan operasi di dalam tanda kurung terlebih dahulu.",
     "explanation": "120 - 45 = 75, lalu 75 ÷ 5 = 15.",
     "difficulty": 2
+  },
+  {
+    "id": "mat-C-bil-01-q6",
+    "skill_id": "mat-C-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Berapakah KPK (Kelipatan Persekutuan Terkecil) dari 8 dan 12?",
+    "audio_text": "Berapakah kelipatan persekutuan terkecil dari delapan dan dua belas?",
+    "options": [
+      "24",
+      "48",
+      "12",
+      "16"
+    ],
+    "answer": "24",
+    "hint": "Daftar kelipatan 8 (8, 16, 24, ...) dan kelipatan 12 (12, 24, ...), lalu ambil yang sama pertama kali.",
+    "explanation": "Kelipatan persekutuan terkecil dari 8 dan 12 adalah 24.",
+    "difficulty": 1,
+    "check": {
+      "expr": "kpk(8, 12)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-01-q7",
+    "skill_id": "mat-C-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Berapakah FPB (Faktor Persekutuan Terbesar) dari 16 dan 24?",
+    "audio_text": "Berapakah faktor persekutuan terbesar dari enam belas dan dua puluh empat?",
+    "options": [
+      "8",
+      "4",
+      "12",
+      "6"
+    ],
+    "answer": "8",
+    "hint": "Faktor 16 adalah 1, 2, 4, 8, 16; faktor 24 adalah 1, 2, 3, 4, 6, 8, 12, 24. Ambil yang terbesar dan sama.",
+    "explanation": "Faktor persekutuan terbesar dari 16 dan 24 adalah 8.",
+    "difficulty": 1,
+    "check": {
+      "expr": "fpb(16, 24)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-01-q8",
+    "skill_id": "mat-C-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Hitung operasi campuran: 30 + 8 × 5 = ...",
+    "audio_text": "Hitung operasi campuran tiga puluh ditambah delapan kali lima.",
+    "options": [],
+    "answer": "70",
+    "hint": "Kerjakan perkalian 8 × 5 = 40 terlebih dahulu, lalu tambahkan dengan 30.",
+    "explanation": "Hasil 30 + (8 × 5) = 30 + 40 = 70.",
+    "difficulty": 1,
+    "check": {
+      "expr": "30 + 8 * 5",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-01-q9",
+    "skill_id": "mat-C-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitung operasi campuran: 90 - 48 ÷ 6 = ...",
+    "audio_text": "Hitung operasi campuran sembilan puluh dikurangi empat puluh delapan dibagi enam.",
+    "options": [
+      "82",
+      "7",
+      "84",
+      "78"
+    ],
+    "answer": "82",
+    "hint": "Kerjakan pembagian 48 ÷ 6 = 8 dulu, lalu hitung 90 - 8.",
+    "explanation": "Hasil 90 - (48 ÷ 6) = 90 - 8 = 82.",
+    "difficulty": 1,
+    "check": {
+      "expr": "90 - 48 // 6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-01-q10",
+    "skill_id": "mat-C-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Berapakah KPK dari 9 dan 15?",
+    "audio_text": "Berapakah kelipatan persekutuan terkecil dari sembilan dan lima belas?",
+    "options": [
+      "45",
+      "30",
+      "90",
+      "36"
+    ],
+    "answer": "45",
+    "hint": "Daftar kelipatan 15 (15, 30, 45, ...) dan cek mana yang habis dibagi 9.",
+    "explanation": "Kelipatan persekutuan terkecil dari 9 dan 15 adalah 45.",
+    "difficulty": 2,
+    "check": {
+      "expr": "kpk(9, 15)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-01-q11",
+    "skill_id": "mat-C-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Berapakah FPB dari 28 dan 42?",
+    "audio_text": "Berapakah faktor persekutuan terbesar dari dua puluh delapan dan empat puluh dua?",
+    "options": [],
+    "answer": "14",
+    "hint": "Faktor prima 28 = 2² × 7 dan 42 = 2 × 3 × 7. Kalikan faktor prima yang sama: 2 × 7.",
+    "explanation": "FPB dari 28 dan 42 adalah 2 × 7 = 14.",
+    "difficulty": 2,
+    "check": {
+      "expr": "fpb(28, 42)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-01-q12",
+    "skill_id": "mat-C-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Hitung operasi campuran: (84 + 36) ÷ 12 × 5 = ...",
+    "audio_text": "Hitung dalam kurung delapan puluh empat ditambah tiga puluh enam, lalu dibagi dua belas dikali lima.",
+    "options": [
+      "50",
+      "2",
+      "60",
+      "45"
+    ],
+    "answer": "50",
+    "hint": "Hitung di dalam kurung dulu: 84 + 36 = 120, lalu bagi 12 (10), kemudian kali 5.",
+    "explanation": "Hasil (120 ÷ 12) × 5 = 10 × 5 = 50.",
+    "difficulty": 2,
+    "check": {
+      "expr": "(84 + 36) // 12 * 5",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-01-q13",
+    "skill_id": "mat-C-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Lonceng A berbunyi setiap 6 menit dan lonceng B setiap 10 menit. Jika berbunyi bersama pukul 08.00, berapa menit lagi keduanya berbunyi bersama?",
+    "audio_text": "Lonceng A berbunyi tiap enam menit dan lonceng B tiap sepuluh menit. Berapa menit lagi keduanya berbunyi bersama?",
+    "options": [
+      "30 menit",
+      "20 menit",
+      "60 menit",
+      "16 menit"
+    ],
+    "answer": "30 menit",
+    "hint": "Cari KPK dari 6 dan 10: kelipatan 10 yang habis dibagi 6 adalah 30.",
+    "explanation": "KPK dari 6 dan 10 adalah 30, sehingga keduanya berbunyi bersama 30 menit lagi.",
+    "difficulty": 2,
+    "check": {
+      "expr": "kpk(6, 10)",
+      "fmt": "unit:menit"
+    }
+  },
+  {
+    "id": "mat-C-bil-01-q14",
+    "skill_id": "mat-C-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "order",
+    "prompt": "Urutkan hasil operasi campuran berikut dari TERKECIL ke TERBESAR: 5 + 6 × 4, (5 + 6) × 4, 50 - 4 × 7, 36 ÷ 4 + 12!",
+    "audio_text": "Urutkan hasil hitung 29, 44, 22, dan 21 dari terkecil ke terbesar.",
+    "options": [
+      "29",
+      "44",
+      "22",
+      "21"
+    ],
+    "answer": "21,22,29,44",
+    "hint": "Hitung tiap soal: 36 ÷ 4 + 12 = 21, 50 - 28 = 22, 5 + 24 = 29, dan 11 × 4 = 44.",
+    "explanation": "Urutan hasilnya dari terkecil adalah 21, 22, 29, 44.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sorted_asc([5 + 6 * 4, (5 + 6) * 4, 50 - 4 * 7, 36 // 4 + 12])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-C-bil-01-q15",
+    "skill_id": "mat-C-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "match",
+    "prompt": "Pasangkan pasangan bilangan di kiri dengan KPK-nya di kanan!",
+    "audio_text": "Pasangkan pasangan bilangan di kiri dengan kelipatan persekutuan terkecilnya di kanan.",
+    "options": [
+      "KPK dari 4 dan 6=12",
+      "KPK dari 5 dan 8=40",
+      "KPK dari 6 dan 9=18"
+    ],
+    "answer": "KPK dari 4 dan 6=12|KPK dari 5 dan 8=40|KPK dari 6 dan 9=18",
+    "hint": "Cari kelipatan persekutuan terkecil tiap pasang: 4 & 6 adalah 12, 5 & 8 adalah 40, 6 & 9 adalah 18.",
+    "explanation": "Pasangan yang benar: 12, 40, dan 18.",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"KPK dari 4 dan 6=12|KPK dari 5 dan 8=40|KPK dari 6 dan 9=18\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-C-bil-01-q16",
+    "skill_id": "mat-C-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Ibu menyiapkan 36 kue bolu dan 48 kue lapis untuk dibagikan ke dalam kotak dengan isi sama banyak. Berapa paling banyak kotak yang bisa dibuat?",
+    "audio_text": "Ibu punya tiga puluh enam kue bolu dan empat puluh delapan kue lapis untuk dibagi rata ke dalam kotak. Berapa paling banyak kotak yang bisa dibuat?",
+    "options": [
+      "12 kotak",
+      "6 kotak",
+      "18 kotak",
+      "24 kotak"
+    ],
+    "answer": "12 kotak",
+    "hint": "Soal membagi dua jenis benda sama rata mencari FPB dari 36 dan 48.",
+    "explanation": "FPB dari 36 dan 48 adalah 12, jadi paling banyak dapat dibuat 12 kotak.",
+    "difficulty": 3,
+    "check": {
+      "expr": "fpb(36, 48)",
+      "fmt": "unit:kotak"
+    }
+  },
+  {
+    "id": "mat-C-bil-01-q17",
+    "skill_id": "mat-C-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "input",
+    "prompt": "Hitung operasi campuran: 250 - 16 × 9 + 44 = ...",
+    "audio_text": "Hitung dua ratus lima puluh dikurangi enam belas kali sembilan ditambah empat puluh empat.",
+    "options": [],
+    "answer": "150",
+    "hint": "Hitung perkalian dulu: 16 × 9 = 144. Kemudian hitung 250 - 144 = 106, lalu tambah 44.",
+    "explanation": "Hasil 250 - 144 + 44 = 106 + 44 = 150.",
+    "difficulty": 3,
+    "check": {
+      "expr": "250 - 16 * 9 + 44",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-bil-01-q18",
+    "skill_id": "mat-C-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "mcq",
+    "prompt": "Bus A berangkat setiap 12 menit, bus B setiap 15 menit, dan bus C setiap 20 menit. Jika ketiganya berangkat bersama pukul 07.00, pukul berapa ketiganya berangkat bersama lagi?",
+    "audio_text": "Bus A berangkat tiap 12 menit, bus B tiap 15 menit, dan bus C tiap 20 menit. Jika bersama pukul 07.00, pukul berapa berangkat bersama lagi?",
+    "options": [
+      "08.00",
+      "07.30",
+      "08.30",
+      "07.45"
+    ],
+    "answer": "08.00",
+    "hint": "Cari KPK dari 12, 15, dan 20: ketiganya bertemu di kelipatan 60 menit (1 jam), lalu tambah ke 07.00.",
+    "explanation": "KPK dari 12, 15, dan 20 adalah 60 menit (1 jam), sehingga berangkat bersama lagi pukul 08.00.",
+    "difficulty": 3,
+    "check": {
+      "expr": "7*60 + kpk(kpk(12, 15), 20)",
+      "fmt": "time"
+    }
+  },
+  {
+    "id": "mat-C-bil-01-q19",
+    "skill_id": "mat-C-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "order",
+    "prompt": "Urutkan FPB dari pasangan bilangan berikut dari TERBESAR ke TERKECIL: (30, 45), (24, 32), (36, 54), (20, 35)!",
+    "audio_text": "Urutkan FPB 15, 8, 18, dan 5 dari terbesar ke terkecil.",
+    "options": [
+      "15",
+      "8",
+      "18",
+      "5"
+    ],
+    "answer": "18,15,8,5",
+    "hint": "Hitung tiap FPB: FPB(36, 54) = 18, FPB(30, 45) = 15, FPB(24, 32) = 8, FPB(20, 35) = 5.",
+    "explanation": "Urutan FPB dari terbesar ke terkecil adalah 18, 15, 8, 5.",
+    "difficulty": 3,
+    "check": {
+      "expr": "sorted_desc([fpb(30, 45), fpb(24, 32), fpb(36, 54), fpb(20, 35)])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-C-bil-01-q20",
+    "skill_id": "mat-C-bil-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-bilangan",
+    "type": "match",
+    "prompt": "Pasangkan operasi campuran di kiri dengan hasil yang tepat di kanan!",
+    "audio_text": "Pasangkan operasi campuran di kiri dengan hasil yang tepat di kanan.",
+    "options": [
+      "(18 + 12) × 4=120",
+      "100 - 7 × 8=44",
+      "96 ÷ 6 + 24=40"
+    ],
+    "answer": "(18 + 12) × 4=120|100 - 7 × 8=44|96 ÷ 6 + 24=40",
+    "hint": "Kerjakan kurung, kali, dan bagi dulu: 30 × 4 = 120, 100 - 56 = 44, dan 16 + 24 = 40.",
+    "explanation": "Pasangan yang benar: 120, 44, dan 40.",
+    "difficulty": 3,
+    "check": {
+      "expr": "\"(18 + 12) × 4=120|100 - 7 × 8=44|96 ÷ 6 + 24=40\"",
+      "fmt": "text"
+    }
   }
 ]

@@ -40,7 +40,7 @@
     "prompt": "Salma memiliki pita yang dibagi 8 bagian sama besar. Sebanyak 1 bagian sudah dipakai. Pecahan yang masih tersisa adalah ...",
     "audio_text": "Salma memiliki pita yang dibagi delapan bagian sama besar. Sebanyak satu bagian sudah dipakai. Pecahan yang masih tersisa adalah titik-titik",
     "answer": "7/8",
-    "hint": "Satu utuh sama dengan semua bagian. Kurangi bagian yang dipakai.",
+    "hint": "Satu utuh sama dengan 8/8; kurangi 1 bagian yang sudah dipakai.",
     "explanation": "8/8 - 1/8 = 7/8.",
     "difficulty": 2,
     "check": {
@@ -84,7 +84,7 @@
     "prompt": "Lihat dua pita di gambar (3/5 dan 4/5). Pecahan yang lebih besar adalah ...",
     "audio_text": "Lihat dua pita di gambar (tiga per lima dan empat per lima). Pecahan yang lebih besar adalah titik-titik",
     "answer": "4/5",
-    "hint": "Bagian berwarna yang lebih panjang menunjukkan pecahan yang lebih besar.",
+    "hint": "Penyebut 3/5 dan 4/5 sudah sama (5), jadi cukup bandingkan pembilangnya.",
     "explanation": "Pembilang 3 dan 4 dengan penyebut sama. Yang terbesar 4/5.",
     "difficulty": 2,
     "visual": {
@@ -113,7 +113,7 @@
     "prompt": "Manakah pecahan yang lebih kecil: 1/12 atau 10/12?",
     "audio_text": "Manakah pecahan yang lebih kecil: satu per dua belas atau sepuluh per dua belas?",
     "answer": "1/12",
-    "hint": "Jika penyebut sama, bandingkan pembilangnya.",
+    "hint": "Penyebut 1/12 dan 10/12 sudah sama (12), jadi cukup bandingkan pembilangnya.",
     "explanation": "Penyebut sama, jadi pembilang yang menentukan. Bandingkan 1 dan 10: yang lebih kecil adalah 1.",
     "difficulty": 3,
     "check": {
@@ -135,7 +135,7 @@
     "prompt": "Fatma memiliki kue yang dibagi 6 bagian sama besar. Sebanyak 5 bagian sudah dipakai. Pecahan yang masih tersisa adalah ...",
     "audio_text": "Fatma memiliki kue yang dibagi enam bagian sama besar. Sebanyak lima bagian sudah dipakai. Pecahan yang masih tersisa adalah titik-titik",
     "answer": "1/6",
-    "hint": "Satu utuh sama dengan semua bagian. Kurangi bagian yang dipakai.",
+    "hint": "Satu utuh sama dengan 6/6; kurangi 5 bagian yang sudah dipakai.",
     "explanation": "6/6 - 5/6 = 1/6.",
     "difficulty": 2,
     "check": {
@@ -179,7 +179,7 @@
     "prompt": "Lihat dua pita di gambar (2/3 dan 1/3). Pecahan yang lebih besar adalah ...",
     "audio_text": "Lihat dua pita di gambar (dua per tiga dan satu per tiga). Pecahan yang lebih besar adalah titik-titik",
     "answer": "2/3",
-    "hint": "Bagian berwarna yang lebih panjang menunjukkan pecahan yang lebih besar.",
+    "hint": "Penyebut 2/3 dan 1/3 sudah sama (3), jadi cukup bandingkan pembilangnya.",
     "explanation": "Pembilang 2 dan 1 dengan penyebut sama. Yang terbesar 2/3.",
     "difficulty": 2,
     "visual": {
@@ -208,7 +208,7 @@
     "prompt": "Semangka dipotong menjadi 8 bagian sama besar. Salma membawa pulang 3 bagian. Pecahan semangka yang diambil Salma adalah ...",
     "audio_text": "Semangka dipotong menjadi delapan bagian sama besar. Salma membawa pulang tiga bagian. Pecahan semangka yang diambil Salma adalah titik-titik",
     "answer": "3/8",
-    "hint": "Pembilang: bagian yang diambil. Penyebut: semua bagian.",
+    "hint": "Semua potongan ada 8 (penyebut) dan yang diambil ada 3 (pembilang).",
     "explanation": "3 dari 8 bagian ditulis 3/8.",
     "difficulty": 2,
     "check": {
@@ -230,7 +230,7 @@
     "prompt": "Manakah pecahan yang lebih kecil: 3/5 atau 4/5?",
     "audio_text": "Manakah pecahan yang lebih kecil: tiga per lima atau empat per lima?",
     "answer": "3/5",
-    "hint": "Jika penyebut sama, bandingkan pembilangnya.",
+    "hint": "Penyebut 3/5 dan 4/5 sudah sama (5), jadi cukup bandingkan pembilangnya.",
     "explanation": "Penyebut sama, jadi pembilang yang menentukan. Bandingkan 3 dan 4: yang lebih kecil adalah 3.",
     "difficulty": 1,
     "check": {
@@ -252,7 +252,7 @@
     "prompt": "Tika memiliki pita yang dibagi 4 bagian sama besar. Sebanyak 3 bagian sudah dipakai. Pecahan yang masih tersisa adalah ...",
     "audio_text": "Tika memiliki pita yang dibagi empat bagian sama besar. Sebanyak tiga bagian sudah dipakai. Pecahan yang masih tersisa adalah titik-titik",
     "answer": "1/4",
-    "hint": "Satu utuh sama dengan semua bagian. Kurangi bagian yang dipakai.",
+    "hint": "Satu utuh sama dengan 4/4; kurangi 3 bagian yang sudah dipakai.",
     "explanation": "4/4 - 3/4 = 1/4.",
     "difficulty": 1,
     "check": {
@@ -308,7 +308,7 @@
     "prompt": "Lihat dua pita di gambar (2/5 dan 1/5). Pecahan yang lebih kecil adalah ...",
     "audio_text": "Lihat dua pita di gambar (dua per lima dan satu per lima). Pecahan yang lebih kecil adalah titik-titik",
     "answer": "1/5",
-    "hint": "Bagian berwarna yang lebih panjang menunjukkan pecahan yang lebih besar.",
+    "hint": "Penyebut 2/5 dan 1/5 sudah sama (5), jadi cukup bandingkan pembilangnya.",
     "explanation": "Pembilang 2 dan 1 dengan penyebut sama. Yang terkecil 1/5.",
     "difficulty": 2,
     "visual": {
@@ -337,7 +337,7 @@
     "prompt": "Sawah Pak Intan dibagi menjadi 4 petak sama besar. Sebanyak 3 petak ditanami padi. Pecahan petak yang ditanami padi adalah ...",
     "audio_text": "Sawah Pak Intan dibagi menjadi empat petak sama besar. Sebanyak tiga petak ditanami padi. Pecahan petak yang ditanami padi adalah titik-titik",
     "answer": "3/4",
-    "hint": "Pembilang: bagian yang diambil. Penyebut: semua bagian.",
+    "hint": "Perhatikan angka 4 dan 3 pada soal: pembilang, bagian yang diambil. Penyebut, semua bagian.",
     "explanation": "3 dari 4 bagian ditulis 3/4.",
     "difficulty": 3,
     "check": {
@@ -354,7 +354,7 @@
     "prompt": "Manakah pecahan yang lebih besar: 4/5 atau 1/5?",
     "audio_text": "Manakah pecahan yang lebih besar: empat per lima atau satu per lima?",
     "answer": "4/5",
-    "hint": "Jika penyebut sama, bandingkan pembilangnya.",
+    "hint": "Penyebut 4/5 dan 1/5 sudah sama (5), jadi cukup bandingkan pembilangnya.",
     "explanation": "Penyebut sama, jadi pembilang yang menentukan. Bandingkan 4 dan 1: yang lebih besar adalah 4.",
     "difficulty": 2,
     "check": {
@@ -371,7 +371,7 @@
     "prompt": "Rahmat memiliki kue yang dibagi 8 bagian sama besar. Sebanyak 7 bagian sudah dipakai. Pecahan yang masih tersisa adalah ...",
     "audio_text": "Rahmat memiliki kue yang dibagi delapan bagian sama besar. Sebanyak tujuh bagian sudah dipakai. Pecahan yang masih tersisa adalah titik-titik",
     "answer": "1/8",
-    "hint": "Satu utuh sama dengan semua bagian. Kurangi bagian yang dipakai.",
+    "hint": "Satu utuh sama dengan 8/8; kurangi 7 bagian yang sudah dipakai.",
     "explanation": "8/8 - 7/8 = 1/8.",
     "difficulty": 2,
     "check": {
@@ -410,7 +410,7 @@
     "prompt": "Kue lapis dipotong menjadi 5 potong sama besar. Andi memakan 4 potong. Pecahan kue lapis yang diambil Andi adalah ...",
     "audio_text": "Kue lapis dipotong menjadi lima potong sama besar. Andi memakan empat potong. Pecahan kue lapis yang diambil Andi adalah titik-titik",
     "answer": "4/5",
-    "hint": "Pembilang: bagian yang diambil. Penyebut: semua bagian.",
+    "hint": "Semua potongan ada 5 (penyebut) dan yang diambil ada 4 (pembilang).",
     "explanation": "4 dari 5 bagian ditulis 4/5.",
     "difficulty": 1,
     "check": {
@@ -432,7 +432,7 @@
     "prompt": "Manakah pecahan yang lebih kecil: 1/10 atau 2/10?",
     "audio_text": "Manakah pecahan yang lebih kecil: satu per sepuluh atau dua per sepuluh?",
     "answer": "1/10",
-    "hint": "Jika penyebut sama, bandingkan pembilangnya.",
+    "hint": "Penyebut 1/10 dan 2/10 sudah sama (10), jadi cukup bandingkan pembilangnya.",
     "explanation": "Penyebut sama, jadi pembilang yang menentukan. Bandingkan 1 dan 2: yang lebih kecil adalah 1.",
     "difficulty": 1,
     "check": {
@@ -454,7 +454,7 @@
     "prompt": "Ibu membeli 12 butir telur. Sebanyak 1/4 bagian di antaranya diberikan kepada tetangga. Berapa banyak yang diberikan?",
     "audio_text": "Ibu membeli dua belas butir telur. Sebanyak satu per empat bagian di antaranya diberikan kepada tetangga. Berapa banyak yang diberikan?",
     "answer": "3",
-    "hint": "Bagi 12 dengan 4, lalu kalikan dengan 1.",
+    "hint": "Mula-mula ada 12 lalu diberikan 1/4; hitung pengurangan 12 dikurangi 1/4.",
     "explanation": "12 : 4 = 3. 3 x 1 = 3.",
     "difficulty": 3,
     "check": {
@@ -476,7 +476,7 @@
     "prompt": "Lihat dua pita di gambar (4/5 dan 3/5). Pecahan yang lebih besar adalah ...",
     "audio_text": "Lihat dua pita di gambar (empat per lima dan tiga per lima). Pecahan yang lebih besar adalah titik-titik",
     "answer": "4/5",
-    "hint": "Bagian berwarna yang lebih panjang menunjukkan pecahan yang lebih besar.",
+    "hint": "Penyebut 4/5 dan 3/5 sudah sama (5), jadi cukup bandingkan pembilangnya.",
     "explanation": "Pembilang 4 dan 3 dengan penyebut sama. Yang terbesar 4/5.",
     "difficulty": 1,
     "visual": {
@@ -500,7 +500,7 @@
     "prompt": "Semangka dipotong menjadi 6 bagian sama besar. Wayan membawa pulang 5 bagian. Pecahan semangka yang diambil Wayan adalah ...",
     "audio_text": "Semangka dipotong menjadi enam bagian sama besar. Wayan membawa pulang lima bagian. Pecahan semangka yang diambil Wayan adalah titik-titik",
     "answer": "5/6",
-    "hint": "Pembilang: bagian yang diambil. Penyebut: semua bagian.",
+    "hint": "Semua potongan ada 6 (penyebut) dan yang diambil ada 5 (pembilang).",
     "explanation": "5 dari 6 bagian ditulis 5/6.",
     "difficulty": 1,
     "check": {
@@ -517,7 +517,7 @@
     "prompt": "Manakah pecahan yang lebih kecil: 3/6 atau 1/6?",
     "audio_text": "Manakah pecahan yang lebih kecil: tiga per enam atau satu per enam?",
     "answer": "1/6",
-    "hint": "Jika penyebut sama, bandingkan pembilangnya.",
+    "hint": "Penyebut 3/6 dan 1/6 sudah sama (6), jadi cukup bandingkan pembilangnya.",
     "explanation": "Penyebut sama, jadi pembilang yang menentukan. Bandingkan 3 dan 1: yang lebih kecil adalah 1.",
     "difficulty": 3,
     "check": {
@@ -561,7 +561,7 @@
     "prompt": "Lihat dua pita di gambar (3/5 dan 2/5). Pecahan yang lebih besar adalah ...",
     "audio_text": "Lihat dua pita di gambar (tiga per lima dan dua per lima). Pecahan yang lebih besar adalah titik-titik",
     "answer": "3/5",
-    "hint": "Bagian berwarna yang lebih panjang menunjukkan pecahan yang lebih besar.",
+    "hint": "Penyebut 3/5 dan 2/5 sudah sama (5), jadi cukup bandingkan pembilangnya.",
     "explanation": "Pembilang 3 dan 2 dengan penyebut sama. Yang terbesar 3/5.",
     "difficulty": 1,
     "visual": {
@@ -590,7 +590,7 @@
     "prompt": "Sawah Pak Ongen dibagi menjadi 5 petak sama besar. Sebanyak 1 petak ditanami padi. Pecahan petak yang ditanami padi adalah ...",
     "audio_text": "Sawah Pak Ongen dibagi menjadi lima petak sama besar. Sebanyak satu petak ditanami padi. Pecahan petak yang ditanami padi adalah titik-titik",
     "answer": "1/5",
-    "hint": "Pembilang: bagian yang diambil. Penyebut: semua bagian.",
+    "hint": "Perhatikan angka 5 dan 1 pada soal: pembilang, bagian yang diambil. Penyebut, semua bagian.",
     "explanation": "1 dari 5 bagian ditulis 1/5.",
     "difficulty": 1,
     "check": {
@@ -612,7 +612,7 @@
     "prompt": "Putu memiliki tanah kebun yang dibagi 5 bagian sama besar. Sebanyak 3 bagian sudah dipakai. Pecahan yang masih tersisa adalah ...",
     "audio_text": "Putu memiliki tanah kebun yang dibagi lima bagian sama besar. Sebanyak tiga bagian sudah dipakai. Pecahan yang masih tersisa adalah titik-titik",
     "answer": "2/5",
-    "hint": "Satu utuh sama dengan semua bagian. Kurangi bagian yang dipakai.",
+    "hint": "Satu utuh sama dengan 5/5; kurangi 3 bagian yang sudah dipakai.",
     "explanation": "5/5 - 3/5 = 2/5.",
     "difficulty": 2,
     "check": {
@@ -673,7 +673,7 @@
     "prompt": "Lihat dua pita di gambar (2/3 dan 1/3). Pecahan yang lebih kecil adalah ...",
     "audio_text": "Lihat dua pita di gambar (dua per tiga dan satu per tiga). Pecahan yang lebih kecil adalah titik-titik",
     "answer": "1/3",
-    "hint": "Bagian berwarna yang lebih panjang menunjukkan pecahan yang lebih besar.",
+    "hint": "Penyebut 2/3 dan 1/3 sudah sama (3), jadi cukup bandingkan pembilangnya.",
     "explanation": "Pembilang 2 dan 1 dengan penyebut sama. Yang terkecil 1/3.",
     "difficulty": 2,
     "visual": {
@@ -702,7 +702,7 @@
     "prompt": "Sawah Pak Dian dibagi menjadi 4 petak sama besar. Sebanyak 1 petak ditanami padi. Pecahan petak yang ditanami padi adalah ...",
     "audio_text": "Sawah Pak Dian dibagi menjadi empat petak sama besar. Sebanyak satu petak ditanami padi. Pecahan petak yang ditanami padi adalah titik-titik",
     "answer": "1/4",
-    "hint": "Pembilang: bagian yang diambil. Penyebut: semua bagian.",
+    "hint": "Perhatikan angka 4 dan 1 pada soal: pembilang, bagian yang diambil. Penyebut, semua bagian.",
     "explanation": "1 dari 4 bagian ditulis 1/4.",
     "difficulty": 1,
     "check": {
@@ -741,7 +741,7 @@
     "prompt": "Lihat dua pita di gambar (1/3 dan 2/3). Pecahan yang lebih kecil adalah ...",
     "audio_text": "Lihat dua pita di gambar (satu per tiga dan dua per tiga). Pecahan yang lebih kecil adalah titik-titik",
     "answer": "1/3",
-    "hint": "Bagian berwarna yang lebih panjang menunjukkan pecahan yang lebih besar.",
+    "hint": "Penyebut 1/3 dan 2/3 sudah sama (3), jadi cukup bandingkan pembilangnya.",
     "explanation": "Pembilang 1 dan 2 dengan penyebut sama. Yang terkecil 1/3.",
     "difficulty": 3,
     "visual": {
@@ -770,7 +770,7 @@
     "prompt": "Roti dipotong menjadi 10 potong sama besar. Dian memakan 1 potong. Pecahan roti yang diambil Dian adalah ...",
     "audio_text": "Roti dipotong menjadi sepuluh potong sama besar. Dian memakan satu potong. Pecahan roti yang diambil Dian adalah titik-titik",
     "answer": "1/10",
-    "hint": "Pembilang: bagian yang diambil. Penyebut: semua bagian.",
+    "hint": "Semua potongan ada 10 (penyebut) dan yang diambil ada 1 (pembilang).",
     "explanation": "1 dari 10 bagian ditulis 1/10.",
     "difficulty": 1,
     "check": {
@@ -787,7 +787,7 @@
     "prompt": "Manakah pecahan yang lebih kecil: 4/7 atau 2/7?",
     "audio_text": "Manakah pecahan yang lebih kecil: empat per tujuh atau dua per tujuh?",
     "answer": "2/7",
-    "hint": "Jika penyebut sama, bandingkan pembilangnya.",
+    "hint": "Penyebut 4/7 dan 2/7 sudah sama (7), jadi cukup bandingkan pembilangnya.",
     "explanation": "Penyebut sama, jadi pembilang yang menentukan. Bandingkan 4 dan 2: yang lebih kecil adalah 2.",
     "difficulty": 3,
     "check": {
@@ -809,7 +809,7 @@
     "prompt": "Fatma memiliki kue yang dibagi 8 bagian sama besar. Sebanyak 5 bagian sudah dipakai. Pecahan yang masih tersisa adalah ...",
     "audio_text": "Fatma memiliki kue yang dibagi delapan bagian sama besar. Sebanyak lima bagian sudah dipakai. Pecahan yang masih tersisa adalah titik-titik",
     "answer": "3/8",
-    "hint": "Satu utuh sama dengan semua bagian. Kurangi bagian yang dipakai.",
+    "hint": "Satu utuh sama dengan 8/8; kurangi 5 bagian yang sudah dipakai.",
     "explanation": "8/8 - 5/8 = 3/8.",
     "difficulty": 1,
     "check": {
@@ -826,7 +826,7 @@
     "prompt": "Pak Joko memetik 12 buah mangga. Sebanyak 1/4 bagian di antaranya diberikan kepada tetangga. Berapa banyak yang diberikan?",
     "audio_text": "Pak Joko memetik dua belas buah mangga. Sebanyak satu per empat bagian di antaranya diberikan kepada tetangga. Berapa banyak yang diberikan?",
     "answer": "3",
-    "hint": "Bagi 12 dengan 4, lalu kalikan dengan 1.",
+    "hint": "Mula-mula ada 12 lalu diberikan 1/4; hitung pengurangan 12 dikurangi 1/4.",
     "explanation": "12 : 4 = 3. 3 x 1 = 3.",
     "difficulty": 2,
     "check": {
@@ -848,7 +848,7 @@
     "prompt": "Lihat dua pita di gambar (1/5 dan 2/5). Pecahan yang lebih besar adalah ...",
     "audio_text": "Lihat dua pita di gambar (satu per lima dan dua per lima). Pecahan yang lebih besar adalah titik-titik",
     "answer": "2/5",
-    "hint": "Bagian berwarna yang lebih panjang menunjukkan pecahan yang lebih besar.",
+    "hint": "Penyebut 1/5 dan 2/5 sudah sama (5), jadi cukup bandingkan pembilangnya.",
     "explanation": "Pembilang 1 dan 2 dengan penyebut sama. Yang terbesar 2/5.",
     "difficulty": 2,
     "visual": {
@@ -877,7 +877,7 @@
     "prompt": "Manakah pecahan yang lebih besar: 3/7 atau 6/7?",
     "audio_text": "Manakah pecahan yang lebih besar: tiga per tujuh atau enam per tujuh?",
     "answer": "6/7",
-    "hint": "Jika penyebut sama, bandingkan pembilangnya.",
+    "hint": "Penyebut 3/7 dan 6/7 sudah sama (7), jadi cukup bandingkan pembilangnya.",
     "explanation": "Penyebut sama, jadi pembilang yang menentukan. Bandingkan 3 dan 6: yang lebih besar adalah 6.",
     "difficulty": 2,
     "check": {

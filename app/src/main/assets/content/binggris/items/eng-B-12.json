@@ -140,7 +140,12 @@
     "answer": "May I borrow your ruler, please?",
     "hint": "Gunakan ungkapan izin 'May I...' kepada orang yang lebih tua atau guru.",
     "explanation": "'May I borrow your ruler, please?' adalah cara meminta izin yang sopan.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
   },
   {
     "id": "eng-B-12-q9",
@@ -353,6 +358,12 @@
     "answer": "membersihkan papan tulis",
     "hint": "Perhatikan kata 'wipe the whiteboard' yang ditujukan kepada Ayu.",
     "explanation": "Guru meminta Ayu dengan sopan untuk membersihkan papan tulis ('wipe the whiteboard').",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "mint",
+      "badge_text": "Classroom",
+      "subtitle": "Benda di Kelas"
+    }
   }
 ]

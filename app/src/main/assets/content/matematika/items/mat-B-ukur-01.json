@@ -6,7 +6,12 @@
     "type": "mcq",
     "prompt": "Panjang tali pramuka adalah 3 meter 45 cm. Berapa panjangnya dalam satuan sentimeter (cm)?",
     "audio_text": "Panjang tali pramuka adalah tiga meter empat puluh lima sentimeter. Berapa sentimeter seluruhnya?",
-    "options": ["345 cm", "3045 cm", "48 cm", "354 cm"],
+    "options": [
+      "345 cm",
+      "3045 cm",
+      "48 cm",
+      "354 cm"
+    ],
     "answer": "345 cm",
     "hint": "Ingat: 1 meter = 100 cm, jadi 3 meter = 300 cm.",
     "explanation": "3 m = 300 cm, lalu ditambah 45 cm = 345 cm.",
@@ -19,12 +24,21 @@
     "type": "mcq",
     "prompt": "Dimas mulai belajar pukul 08.15 dan selesai pukul 09.45. Berapa lama Dimas belajar?",
     "audio_text": "Dimas mulai belajar pukul delapan lewat lima belas menit dan selesai pukul sembilan lewat empat puluh lima menit. Berapa lama Dimas belajar?",
-    "options": ["1 jam 30 menit", "1 jam 15 menit", "2 jam 30 menit", "45 menit"],
+    "options": [
+      "1 jam 30 menit",
+      "1 jam 15 menit",
+      "2 jam 30 menit",
+      "45 menit"
+    ],
     "answer": "1 jam 30 menit",
     "hint": "Dari 08.15 ke 09.15 adalah 1 jam, lalu dari 09.15 ke 09.45 tambah berapa menit?",
     "explanation": "08.15 ke 09.15 = 1 jam. 09.15 ke 09.45 = 30 menit. Total 1 jam 30 menit.",
     "difficulty": 2,
-    "visual": { "kind": "clock", "hour": 8, "minute": 15 }
+    "visual": {
+      "kind": "clock",
+      "hour": 8,
+      "minute": 15
+    }
   },
   {
     "id": "mat-B-ukur-01-q3",
@@ -38,7 +52,14 @@
     "hint": "Hitung dulu total uang Nabila: 5.000 + 2.000 + 1.000 = 8.000.",
     "explanation": "Total uang = 8.000. Kembalian = 8.000 - 6.500 = 1.500 rupiah.",
     "difficulty": 2,
-    "visual": { "kind": "coins", "values": [5000, 2000, 1000] }
+    "visual": {
+      "kind": "coins",
+      "values": [
+        5000,
+        2000,
+        1000
+      ]
+    }
   },
   {
     "id": "mat-B-ukur-01-q4",
@@ -60,10 +81,362 @@
     "type": "mcq",
     "prompt": "Sebuah ubin persegi panjang terdiri dari 4 baris dan 6 kolom persegi satuan. Berapa luas ubin itu?",
     "audio_text": "Sebuah ubin persegi panjang terdiri dari empat baris dan enam kolom persegi satuan. Berapa luas ubin tersebut?",
-    "options": ["24 persegi satuan", "10 persegi satuan", "20 persegi satuan", "12 persegi satuan"],
+    "options": [
+      "24 persegi satuan",
+      "10 persegi satuan",
+      "20 persegi satuan",
+      "12 persegi satuan"
+    ],
     "answer": "24 persegi satuan",
     "hint": "Kalikan jumlah baris dengan jumlah kolom: 4 × 6.",
     "explanation": "Luas = 4 × 6 = 24 persegi satuan.",
     "difficulty": 2
+  },
+  {
+    "id": "mat-B-ukur-01-q6",
+    "skill_id": "mat-B-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "prompt": "Panjang meja belajar adalah 2 meter 30 cm. Berapa panjangnya dalam satuan sentimeter?",
+    "audio_text": "Panjang meja belajar adalah dua meter tiga puluh sentimeter. Berapa sentimeter panjangnya?",
+    "options": [
+      "230 cm",
+      "203 cm",
+      "23 cm",
+      "320 cm"
+    ],
+    "answer": "230 cm",
+    "hint": "Ingat 1 meter = 100 cm, jadi 2 meter = 200 cm, lalu tambah 30 cm.",
+    "explanation": "Panjang meja adalah 200 cm + 30 cm = 230 cm.",
+    "difficulty": 1,
+    "check": {
+      "expr": "2 * 100 + 30",
+      "fmt": "unit:cm"
+    }
+  },
+  {
+    "id": "mat-B-ukur-01-q7",
+    "skill_id": "mat-B-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "input",
+    "prompt": "Berat sekantong gula adalah 3 kg 200 gram. Berapa beratnya dalam satuan gram (tulis angka saja)?",
+    "audio_text": "Berat sekantong gula adalah tiga kilogram dua ratus gram. Berapa gram beratnya?",
+    "options": [],
+    "answer": "3.200",
+    "hint": "Ingat 1 kg = 1.000 gram, jadi 3 kg = 3.000 gram, lalu tambah 200 gram.",
+    "explanation": "Berat gula adalah 3.000 + 200 = 3.200 gram.",
+    "difficulty": 1,
+    "check": {
+      "expr": "3 * 1000 + 200",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-ukur-01-q8",
+    "skill_id": "mat-B-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "prompt": "Lihat uang pada gambar (Rp2.000, Rp2.000, Rp1.000, Rp500). Berapa jumlah seluruh uang tersebut?",
+    "audio_text": "Hitung jumlah uang dua ribu, dua ribu, seribu, dan lima ratus rupiah.",
+    "options": [
+      "Rp5.500",
+      "Rp4.500",
+      "Rp5.000",
+      "Rp6.500"
+    ],
+    "answer": "Rp5.500",
+    "hint": "Jumlahkan bertahap: 2.000 + 2.000 = 4.000, ditambah 1.000 = 5.000, ditambah 500.",
+    "explanation": "Total uang tersebut adalah Rp5.500.",
+    "difficulty": 1,
+    "check": {
+      "expr": "2000 + 2000 + 1000 + 500",
+      "fmt": "rp"
+    },
+    "visual": {
+      "kind": "coins",
+      "values": [
+        2000,
+        2000,
+        1000,
+        500
+      ]
+    }
+  },
+  {
+    "id": "mat-B-ukur-01-q9",
+    "skill_id": "mat-B-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "prompt": "Lihat jam mulai latihan pukul 09.15 di atas. Jika latihan berlangsung 45 menit, pukul berapa latihan selesai?",
+    "audio_text": "Latihan dimulai pukul sembilan lewat lima belas menit dan berlangsung empat puluh lima menit. Pukul berapa selesai?",
+    "options": [
+      "10.00",
+      "09.50",
+      "10.15",
+      "09.60"
+    ],
+    "answer": "10.00",
+    "hint": "Tambahkan menitnya: 15 menit + 45 menit = 60 menit = 1 jam, sehingga 09.00 naik jadi 10.00.",
+    "explanation": "Latihan selesai pada pukul 10.00.",
+    "difficulty": 1,
+    "check": {
+      "expr": "9*60 + 15 + 45",
+      "fmt": "time"
+    },
+    "visual": {
+      "kind": "clock",
+      "hour": 9,
+      "minute": 15
+    }
+  },
+  {
+    "id": "mat-B-ukur-01-q10",
+    "skill_id": "mat-B-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "input",
+    "prompt": "Panjang pita merah 450 cm. Jika dipotong 1 meter 75 cm, berapa cm sisa pita merah?",
+    "audio_text": "Panjang pita merah empat ratus lima puluh sentimeter, dipotong satu meter tujuh puluh lima sentimeter. Berapa sentimeter sisanya?",
+    "options": [],
+    "answer": "275",
+    "hint": "Ubah 1 m 75 cm menjadi 175 cm dulu, lalu hitung 450 - 175.",
+    "explanation": "Sisa pita adalah 450 - 175 = 275 cm.",
+    "difficulty": 2,
+    "check": {
+      "expr": "450 - (100 + 75)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-ukur-01-q11",
+    "skill_id": "mat-B-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "prompt": "Sebuah lantai ditutup ubin sebanyak 5 baris dan 7 kolom persegi satuan. Berapa luas lantai itu?",
+    "audio_text": "Lantai ditutup ubin lima baris dan tujuh kolom persegi satuan. Berapa luas lantai itu?",
+    "options": [
+      "35 persegi satuan",
+      "24 persegi satuan",
+      "12 persegi satuan",
+      "42 persegi satuan"
+    ],
+    "answer": "35 persegi satuan",
+    "hint": "Kalikan banyak baris (5) dengan banyak kolom (7): 5 × 7.",
+    "explanation": "Luas lantai adalah 5 × 7 = 35 persegi satuan.",
+    "difficulty": 2,
+    "check": {
+      "expr": "5 * 7",
+      "fmt": "unit:persegi satuan"
+    }
+  },
+  {
+    "id": "mat-B-ukur-01-q12",
+    "skill_id": "mat-B-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "prompt": "Tono berangkat sekolah pukul 06.25 dan tiba pukul 07.05. Berapa menit lama perjalanan Tono?",
+    "audio_text": "Tono berangkat pukul enam lewat dua puluh lima dan tiba pukul tujuh lewat lima. Berapa menit perjalanannya?",
+    "options": [
+      "40 menit",
+      "30 menit",
+      "35 menit",
+      "45 menit"
+    ],
+    "answer": "40 menit",
+    "hint": "Dari 06.25 ke 07.00 adalah 35 menit, lalu tambah 5 menit lagi menuju 07.05.",
+    "explanation": "Lama perjalanan Tono adalah 35 + 5 = 40 menit.",
+    "difficulty": 2,
+    "check": {
+      "expr": "(7*60 + 5) - (6*60 + 25)",
+      "fmt": "unit:menit"
+    },
+    "visual": {
+      "kind": "clock",
+      "hour": 6,
+      "minute": 25
+    }
+  },
+  {
+    "id": "mat-B-ukur-01-q13",
+    "skill_id": "mat-B-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "input",
+    "prompt": "Dewi membayar buku Rp7.500 dengan uang seperti pada gambar (Rp5.000, Rp2.000, Rp2.000). Berapa uang kembalian Dewi?",
+    "audio_text": "Dewi membayar buku tujuh ribu lima ratus rupiah dengan uang lima ribu, dua ribu, dan dua ribu. Berapa kembaliannya?",
+    "options": [],
+    "answer": "1.500",
+    "hint": "Hitung total uang Dewi (5.000 + 2.000 + 2.000 = 9.000), lalu kurangi 7.500.",
+    "explanation": "Kembalian Dewi adalah 9.000 - 7.500 = Rp1.500.",
+    "difficulty": 2,
+    "check": {
+      "expr": "(5000 + 2000 + 2000) - 7500",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "coins",
+      "values": [
+        5000,
+        2000,
+        2000
+      ]
+    }
+  },
+  {
+    "id": "mat-B-ukur-01-q14",
+    "skill_id": "mat-B-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "order",
+    "prompt": "Urutkan panjang tali berikut dari yang TERPENDEK ke TERPANJANG (dalam cm): 180 cm, 2 m 15 cm, 1 m 65 cm, 205 cm!",
+    "audio_text": "Urutkan panjang tali dalam sentimeter: 180, 215, 165, dan 205 dari terpendek ke terpanjang.",
+    "options": [
+      "180",
+      "215",
+      "165",
+      "205"
+    ],
+    "answer": "165,180,205,215",
+    "hint": "Ubah semua ke sentimeter: 2 m 15 cm = 215 cm dan 1 m 65 cm = 165 cm, lalu urutkan dari 165.",
+    "explanation": "Urutan panjang dari terpendek adalah 165, 180, 205, 215 cm.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sorted_asc([180, 215, 165, 205])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-B-ukur-01-q15",
+    "skill_id": "mat-B-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "match",
+    "prompt": "Pasangkan ukuran panjang di kiri dengan nilainya dalam cm di kanan!",
+    "audio_text": "Pasangkan ukuran panjang di kiri dengan nilainya dalam sentimeter di kanan.",
+    "options": [
+      "1 m 25 cm=125 cm",
+      "3 m 5 cm=305 cm",
+      "4 m 50 cm=450 cm"
+    ],
+    "answer": "1 m 25 cm=125 cm|3 m 5 cm=305 cm|4 m 50 cm=450 cm",
+    "hint": "Kalikan meter dengan 100 lalu tambah cm-nya: 100 + 25 = 125, 300 + 5 = 305, 400 + 50 = 450.",
+    "explanation": "Pasangan yang benar: 125 cm, 305 cm, dan 450 cm.",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"1 m 25 cm=125 cm|3 m 5 cm=305 cm|4 m 50 cm=450 cm\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-B-ukur-01-q16",
+    "skill_id": "mat-B-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "prompt": "Sebuah film anak dimulai pukul 10.40 dan berlangsung 1 jam 35 menit. Pukul berapa film itu selesai?",
+    "audio_text": "Sebuah film dimulai pukul sepuluh lewat empat puluh dan berlangsung satu jam tiga puluh lima menit. Pukul berapa selesai?",
+    "options": [
+      "12.15",
+      "11.75",
+      "12.05",
+      "11.15"
+    ],
+    "answer": "12.15",
+    "hint": "Tambah 1 jam dulu jadi 11.40, lalu tambah 20 menit jadi 12.00, sisa 15 menit jadi 12.15.",
+    "explanation": "Film tersebut selesai pada pukul 12.15.",
+    "difficulty": 3,
+    "check": {
+      "expr": "10*60 + 40 + 60 + 35",
+      "fmt": "time"
+    },
+    "visual": {
+      "kind": "clock",
+      "hour": 10,
+      "minute": 40
+    }
+  },
+  {
+    "id": "mat-B-ukur-01-q17",
+    "skill_id": "mat-B-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "input",
+    "prompt": "Ibu membeli 2 kg 400 gram apel dan 1 kg 850 gram jeruk. Berapa gram total berat belanjaan Ibu?",
+    "audio_text": "Ibu membeli dua kilogram empat ratus gram apel dan satu kilogram delapan ratus lima puluh gram jeruk. Berapa gram total beratnya?",
+    "options": [],
+    "answer": "4.250",
+    "hint": "Ubah ke gram dulu: 2.400 gram dan 1.850 gram, lalu jumlahkan 2.400 + 1.850.",
+    "explanation": "Total berat belanjaan Ibu adalah 2.400 + 1.850 = 4.250 gram.",
+    "difficulty": 3,
+    "check": {
+      "expr": "(2000 + 400) + (1000 + 850)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-ukur-01-q18",
+    "skill_id": "mat-B-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "mcq",
+    "prompt": "Bima membeli 2 penggaris seharga Rp2.500 tiap buah dan 1 penghapus Rp1.500. Jika ia membayar Rp10.000, berapa kembaliannya?",
+    "audio_text": "Bima membeli dua penggaris seharga dua ribu lima ratus rupiah tiap buah dan satu penghapus seribu lima ratus rupiah. Jika membayar sepuluh ribu, berapa kembaliannya?",
+    "options": [
+      "Rp3.500",
+      "Rp4.500",
+      "Rp3.000",
+      "Rp2.500"
+    ],
+    "answer": "Rp3.500",
+    "hint": "Hitung total belanja dulu: (2 × 2.500) + 1.500 = 6.500, lalu 10.000 - 6.500.",
+    "explanation": "Total belanja Rp6.500, jadi kembaliannya Rp10.000 - Rp6.500 = Rp3.500.",
+    "difficulty": 3,
+    "check": {
+      "expr": "10000 - (2 * 2500 + 1500)",
+      "fmt": "rp"
+    },
+    "visual": {
+      "kind": "coins",
+      "values": [
+        5000,
+        5000
+      ]
+    }
+  },
+  {
+    "id": "mat-B-ukur-01-q19",
+    "skill_id": "mat-B-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "order",
+    "prompt": "Urutkan berat benda berikut dari yang TERBERAT ke TERINGAN (dalam gram): 1 kg 900 g, 2.350 g, 2 kg 50 g, 1.750 g!",
+    "audio_text": "Urutkan berat dalam gram: 1900, 2350, 2050, dan 1750 dari terberat ke teringan.",
+    "options": [
+      "1900",
+      "2350",
+      "2050",
+      "1750"
+    ],
+    "answer": "2350,2050,1900,1750",
+    "hint": "Ubah ke gram semua: 1.900 g, 2.350 g, 2.050 g, dan 1.750 g, lalu urutkan dari 2.350.",
+    "explanation": "Urutan berat dari terberat adalah 2.350, 2.050, 1.900, 1.750 gram.",
+    "difficulty": 3,
+    "check": {
+      "expr": "sorted_desc([1900, 2350, 2050, 1750])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-B-ukur-01-q20",
+    "skill_id": "mat-B-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-pengukuran",
+    "type": "match",
+    "prompt": "Pasangkan lama waktu di kiri dengan konversi menitnya di kanan!",
+    "audio_text": "Pasangkan lama waktu di kiri dengan konversi menitnya di kanan.",
+    "options": [
+      "1 jam 15 menit=75 menit",
+      "1 jam 40 menit=100 menit",
+      "2 jam 10 menit=130 menit"
+    ],
+    "answer": "1 jam 15 menit=75 menit|1 jam 40 menit=100 menit|2 jam 10 menit=130 menit",
+    "hint": "Ingat 1 jam = 60 menit: 60 + 15 = 75, 60 + 40 = 100, dan 120 + 10 = 130 menit.",
+    "explanation": "Pasangan yang benar: 75 menit, 100 menit, dan 130 menit.",
+    "difficulty": 3,
+    "check": {
+      "expr": "\"1 jam 15 menit=75 menit|1 jam 40 menit=100 menit|2 jam 10 menit=130 menit\"",
+      "fmt": "text"
+    }
   }
 ]

@@ -5,8 +5,13 @@
     "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
     "type": "mcq",
     "prompt": "Sebelum memulai belajar atau makan, ucapan baik yang dianjurkan adalah membaca ...",
-    "audio_text": "Sebelum memulai belajar atau makan, ucapan baik yang dianjurkan adalah membaca apa?",
-    "options": ["Basmalah (Bismillahirrahmanirrahim)", "Salam perpisahan", "Teriakan keras", "Diam saja"],
+    "audio_text": "Sebelum memulai belajar atau makan, ucapan baik yang dianjurkan adalah membaca apa? Pilih: Basmalah (Bismillahirrahmanirrahim), Salam perpisahan, Teriakan keras, atau Diam saja.",
+    "options": [
+      "Basmalah (Bismillahirrahmanirrahim)",
+      "Salam perpisahan",
+      "Teriakan keras",
+      "Diam saja"
+    ],
     "answer": "Basmalah (Bismillahirrahmanirrahim)",
     "hint": "Ucapan \"Dengan menyebut nama Allah Yang Maha Pengasih lagi Maha Penyayang\".",
     "explanation": "Membaca Basmalah sebelum memulai kebaikan mengajarkan kita memohon keberkahan kepada Allah.",
@@ -18,8 +23,13 @@
     "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
     "type": "mcq",
     "prompt": "Setelah selesai belajar atau menerima nikmat, kita bersyukur dengan mengucapkan ...",
-    "audio_text": "Setelah selesai belajar atau menerima nikmat, kita bersyukur dengan mengucapkan apa?",
-    "options": ["Alhamdulillah", "Permisi", "Sampai jumpa", "Hore saja"],
+    "audio_text": "Setelah selesai belajar atau menerima nikmat, kita bersyukur dengan mengucapkan apa? Pilih: Alhamdulillah, Permisi, Sampai jumpa, atau Hore saja.",
+    "options": [
+      "Alhamdulillah",
+      "Permisi",
+      "Sampai jumpa",
+      "Hore saja"
+    ],
     "answer": "Alhamdulillah",
     "hint": "Kalimat Hamdalah yang artinya segala puji bagi Allah.",
     "explanation": "Mengucapkan Alhamdulillah (Hamdalah) adalah tanda syukur kita kepada Allah atas segala nikmat.",
@@ -31,7 +41,7 @@
     "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
     "type": "mcq",
     "prompt": "Sikap anak saleh dan salehah saat orang tua sedang berbicara memberi nasihat adalah ...",
-    "audio_text": "Sikap anak yang baik saat orang tua sedang berbicara memberi nasihat adalah?",
+    "audio_text": "Sikap anak yang baik saat orang tua sedang berbicara memberi nasihat adalah apa? Pilih: Mendengarkan dengan sopan dan berbicara lembut, Memotong pembicaraan dengan suara keras, Pergi bermain tanpa pamit, atau Menutup telinga.",
     "options": [
       "Mendengarkan dengan sopan dan berbicara lembut",
       "Memotong pembicaraan dengan suara keras",
@@ -42,5 +52,334 @@
     "hint": "Menghormati orang tua termasuk akhlak mulia yang sangat dicintai Allah.",
     "explanation": "Mendengarkan nasihat orang tua dengan sopan dan tutur kata lembut adalah wujud birrul walidain (berbakti kepada orang tua).",
     "difficulty": 1
+  },
+  {
+    "id": "pai-A-01-q4",
+    "skill_id": "pai-A-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Arti dari kalimat thayyibah Alhamdulillah adalah ...",
+    "audio_text": "Arti dari kalimat thayyibah Alhamdulillah adalah apa? Pilih: Segala puji bagi Allah, Mohon ampun kepada Allah, Dengan izin teman, atau Selamat pagi semua.",
+    "options": [
+      "Segala puji bagi Allah",
+      "Mohon ampun kepada Allah",
+      "Dengan izin teman",
+      "Selamat pagi semua"
+    ],
+    "answer": "Segala puji bagi Allah",
+    "hint": "Kalimat Hamdalah berisi pujian dan rasa syukur kepada Allah.",
+    "explanation": "Alhamdulillah artinya segala puji bagi Allah atas semua nikmat yang telah diberikan kepada kita.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "mint",
+      "badge_text": "Kalimat Thayyibah",
+      "subtitle": "Ucapan baik setiap hari"
+    }
+  },
+  {
+    "id": "pai-A-01-q5",
+    "skill_id": "pai-A-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Saat melihat gunung yang megah dan langit yang indah ciptaan Allah, kita mengucapkan ...",
+    "audio_text": "Saat melihat gunung yang megah dan langit yang indah ciptaan Allah, kita mengucapkan apa? Pilih: Subhanallah, Sampai nanti, Terima kasih banyak, atau Permisi dulu.",
+    "options": [
+      "Subhanallah",
+      "Sampai nanti",
+      "Terima kasih banyak",
+      "Permisi dulu"
+    ],
+    "answer": "Subhanallah",
+    "hint": "Kalimat tasbih yang berarti Mahasuci Allah.",
+    "explanation": "Mengucapkan Subhanallah saat melihat keindahan alam adalah cara kita menyucikan dan mengagungkan Allah Pencipta alam semesta.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-01-q6",
+    "skill_id": "pai-A-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Ketika tidak sengaja berbuat salah, kita memohon ampun kepada Allah dengan mengucapkan ...",
+    "audio_text": "Ketika tidak sengaja berbuat salah, kita memohon ampun kepada Allah dengan mengucapkan apa? Pilih: Astagfirullah, Selamat jalan, Bagus sekali, atau Ayo bermain.",
+    "options": [
+      "Astagfirullah",
+      "Selamat jalan",
+      "Bagus sekali",
+      "Ayo bermain"
+    ],
+    "answer": "Astagfirullah",
+    "hint": "Kalimat istigfar yang artinya aku memohon ampun kepada Allah.",
+    "explanation": "Membaca Astagfirullah melatih kita untuk segera bertaubat dan memohon ampunan kepada Allah saat berbuat keliru.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-01-q7",
+    "skill_id": "pai-A-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Jika ingin bermain ke halaman rumah teman, adab anak kepada orang tua adalah ...",
+    "audio_text": "Jika ingin bermain ke halaman rumah teman, adab anak kepada orang tua adalah apa? Pilih: Meminta izin dan berpamitan dengan sopan, Pergi diam-diam lewat pintu belakang, Berlari keluar tanpa memberi tahu, atau Menutup pintu dengan keras.",
+    "options": [
+      "Meminta izin dan berpamitan dengan sopan",
+      "Pergi diam-diam lewat pintu belakang",
+      "Berlari keluar tanpa memberi tahu",
+      "Menutup pintu dengan keras"
+    ],
+    "answer": "Meminta izin dan berpamitan dengan sopan",
+    "hint": "Orang tua perlu tahu keberadaan kita agar merasa tenang.",
+    "explanation": "Meminta izin dan berpamitan sebelum keluar rumah menunjukkan rasa hormat dan patuh kepada orang tua.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-01-q8",
+    "skill_id": "pai-A-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Saat guru sedang menjelaskan pelajaran di depan kelas, sikap siswa yang santun adalah ...",
+    "audio_text": "Saat guru sedang menjelaskan pelajaran di depan kelas, sikap siswa yang santun adalah apa? Pilih: Duduk rapi dan menyimak dengan saksama, Mengobrol keras bersama teman, Berjalan-jalan di dalam kelas, atau Bermain pensil di meja.",
+    "options": [
+      "Duduk rapi dan menyimak dengan saksama",
+      "Mengobrol keras bersama teman",
+      "Berjalan-jalan di dalam kelas",
+      "Bermain pensil di meja"
+    ],
+    "answer": "Duduk rapi dan menyimak dengan saksama",
+    "hint": "Menghormati guru membuat ilmu yang kita pelajari menjadi berkah.",
+    "explanation": "Menyimak penjelasan guru dengan tenang adalah wujud penghormatan kepada guru yang telah mengajarkan ilmu.",
+    "difficulty": 1
+  },
+  {
+    "id": "pai-A-01-q9",
+    "skill_id": "pai-A-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Ketika ayah atau ibu meminta bantuan merapikan buku di ruang tamu, sikap yang tepat adalah ...",
+    "audio_text": "Ketika ayah atau ibu meminta bantuan merapikan buku di ruang tamu, sikap yang tepat adalah apa? Pilih: Segera membantu dengan hati ikhlas, Mengeluh dan menunda pekerjaan, Pura-pura tidak mendengar, atau Menyuruh orang lain menggantikan.",
+    "options": [
+      "Segera membantu dengan hati ikhlas",
+      "Mengeluh dan menunda pekerjaan",
+      "Pura-pura tidak mendengar",
+      "Menyuruh orang lain menggantikan"
+    ],
+    "answer": "Segera membantu dengan hati ikhlas",
+    "hint": "Membantu orang tua di rumah termasuk amal saleh yang dicintai Allah.",
+    "explanation": "Anak yang berbakti kepada orang tua ringan tangan membantu pekerjaan rumah dengan wajah ramah dan hati ikhlas.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-01-q10",
+    "skill_id": "pai-A-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Dalam Surah Al-Isra ayat 23, Allah melarang seorang anak berkata kasar kepada orang tua, bahkan sekadar mengucapkan ...",
+    "audio_text": "Dalam Surah Al-Isra ayat dua puluh tiga, Allah melarang seorang anak berkata kasar kepada orang tua, bahkan sekadar mengucapkan apa? Pilih: Kata ah atau membentak, Ucapan salam yang ramah, Doa kebaikan untuk keduanya, atau Permohonan izin.",
+    "options": [
+      "Kata ah atau membentak",
+      "Ucapan salam yang ramah",
+      "Doa kebaikan untuk keduanya",
+      "Permohonan izin"
+    ],
+    "answer": "Kata ah atau membentak",
+    "hint": "Allah memerintahkan kita mengucapkan kata-kata yang mulia dan lembut kepada orang tua.",
+    "explanation": "Surah Al-Isra ayat 23 mengajarkan agar kita tidak pernah berkata \"ah\" atau membentak ayah dan ibu, melainkan berbicara dengan perkataan mulia.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-01-q11",
+    "skill_id": "pai-A-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Jika belum memahami pelajaran dan ingin bertanya kepada guru, cara yang sopan adalah ...",
+    "audio_text": "Jika belum memahami pelajaran dan ingin bertanya kepada guru, cara yang sopan adalah bagaimana? Pilih: Mengangkat tangan lalu menunggu dipersilakan, Berteriak dari bangku belakang, Menarik baju guru saat berbicara, atau Memotong penjelasan guru secara tiba-tiba.",
+    "options": [
+      "Mengangkat tangan lalu menunggu dipersilakan",
+      "Berteriak dari bangku belakang",
+      "Menarik baju guru saat berbicara",
+      "Memotong penjelasan guru secara tiba-tiba"
+    ],
+    "answer": "Mengangkat tangan lalu menunggu dipersilakan",
+    "hint": "Adab bertanya dimulai dengan meminta izin secara tertib.",
+    "explanation": "Mengangkat tangan dan menunggu izin dari guru menunjukkan ketertiban serta penghormatan di dalam kelas.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-01-q12",
+    "skill_id": "pai-A-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Saat berjanji akan belajar bersama teman pada hari esok, kalimat baik yang diucapkan adalah ...",
+    "audio_text": "Saat berjanji akan belajar bersama teman pada hari esok, kalimat baik yang diucapkan adalah apa? Pilih: Insyaallah, Sudah pasti seratus persen, Terserah kamu saja, atau Lupakan saja.",
+    "options": [
+      "Insyaallah",
+      "Sudah pasti seratus persen",
+      "Terserah kamu saja",
+      "Lupakan saja"
+    ],
+    "answer": "Insyaallah",
+    "hint": "Kalimat ini berarti jika Allah menghendaki.",
+    "explanation": "Mengucapkan Insyaallah saat merencanakan sesuatu menunjukkan bahwa segala urusan terjadi atas kehendak Allah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-01-q13",
+    "skill_id": "pai-A-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "mcq",
+    "prompt": "Mengapa seorang anak tetap harus berbicara santun kepada ayah dan ibu meskipun sedang lelah?",
+    "audio_text": "Mengapa seorang anak tetap harus berbicara santun kepada ayah dan ibu meskipun sedang lelah? Pilih: Karena rida Allah terletak pada rida orang tua, Karena takut dimarahi tetangga, Karena ingin mendapat hadiah mahal, atau Karena disuruh teman sebangku.",
+    "options": [
+      "Karena rida Allah terletak pada rida orang tua",
+      "Karena takut dimarahi tetangga",
+      "Karena ingin mendapat hadiah mahal",
+      "Karena disuruh teman sebangku"
+    ],
+    "answer": "Karena rida Allah terletak pada rida orang tua",
+    "hint": "Ingat hadis Nabi saw. tentang kedudukan rida orang tua di sisi Allah.",
+    "explanation": "Rasulullah saw. bersabda bahwa rida Allah berada pada rida orang tua, sehingga menjaga tutur kata kepada mereka sangatlah mulia.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-A-01-q14",
+    "skill_id": "pai-A-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "match",
+    "prompt": "Pasangkan kalimat thayyibah berikut dengan artinya!",
+    "audio_text": "Pasangkan kalimat thayyibah Bismillah, Alhamdulillah, dan Allahu Akbar dengan artinya yang tepat.",
+    "options": [
+      "Bismillah=Dengan nama Allah",
+      "Alhamdulillah=Segala puji bagi Allah",
+      "Allahu Akbar=Allah Mahabesar"
+    ],
+    "answer": "Bismillah=Dengan nama Allah|Alhamdulillah=Segala puji bagi Allah|Allahu Akbar=Allah Mahabesar",
+    "hint": "Ingat bacaan saat memulai aktivitas, bersyukur, dan mengagungkan Allah.",
+    "explanation": "Bismillah berarti dengan nama Allah, Alhamdulillah segala puji bagi Allah, dan Allahu Akbar Allah Mahabesar.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "mint",
+      "badge_text": "Kalimat Thayyibah",
+      "subtitle": "Ucapan baik setiap hari"
+    }
+  },
+  {
+    "id": "pai-A-01-q15",
+    "skill_id": "pai-A-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "match",
+    "prompt": "Pasangkan keadaan sehari-hari dengan kalimat thayyibah yang tepat!",
+    "audio_text": "Pasangkan keadaan hendak menulis pelajaran, selesai mengerjakan tugas, dan melakukan kekeliruan dengan kalimat thayyibah yang tepat.",
+    "options": [
+      "Hendak menulis pelajaran=Bismillah",
+      "Selesai mengerjakan tugas=Alhamdulillah",
+      "Melakukan kekeliruan=Astagfirullah"
+    ],
+    "answer": "Hendak menulis pelajaran=Bismillah|Selesai mengerjakan tugas=Alhamdulillah|Melakukan kekeliruan=Astagfirullah",
+    "hint": "Mulai dengan Basmalah, akhiri dengan Hamdalah, dan mohon ampun dengan Istigfar.",
+    "explanation": "Setiap keadaan baik dan kekeliruan memiliki kalimat thayyibah untuk mendekatkan diri kepada Allah.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "mint",
+      "badge_text": "Kalimat Thayyibah",
+      "subtitle": "Ucapan baik setiap hari"
+    }
+  },
+  {
+    "id": "pai-A-01-q16",
+    "skill_id": "pai-A-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "match",
+    "prompt": "Pasangkan perilaku santun dengan adab yang mencerminkannya!",
+    "audio_text": "Pasangkan perilaku mendoakan ayah dan ibu, menyimak pelajaran di kelas, dan berbicara lemah lembut dengan adab yang sesuai.",
+    "options": [
+      "Mendoakan ayah dan ibu=Berbakti kepada orang tua",
+      "Menyimak pelajaran di kelas=Menghormati guru",
+      "Berbicara lemah lembut=Menjaga adab lisan"
+    ],
+    "answer": "Mendoakan ayah dan ibu=Berbakti kepada orang tua|Menyimak pelajaran di kelas=Menghormati guru|Berbicara lemah lembut=Menjaga adab lisan",
+    "hint": "Cocokkan sikap terhadap orang tua, guru, dan ucapan diri sendiri.",
+    "explanation": "Mendoakan orang tua, menyimak guru, dan menjaga lisan adalah akhlak mulia anak muslim.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-01-q17",
+    "skill_id": "pai-A-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "match",
+    "prompt": "Pasangkan kalimat thayyibah dengan waktu tepat mengucapkannya!",
+    "audio_text": "Pasangkan kalimat Subhanallah, Insyaallah, dan Allahu Akbar dengan waktu tepat mengucapkannya.",
+    "options": [
+      "Subhanallah=Melihat keindahan alam",
+      "Insyaallah=Menyanggupi rencana baik",
+      "Allahu Akbar=Mengagungkan kebesaran Allah"
+    ],
+    "answer": "Subhanallah=Melihat keindahan alam|Insyaallah=Menyanggupi rencana baik|Allahu Akbar=Mengagungkan kebesaran Allah",
+    "hint": "Tasbih untuk kekaguman akan ciptaan-Nya, Insyaallah untuk rencana masa depan, dan Takbir untuk kebesaran-Nya.",
+    "explanation": "Membiasakan lisan mengucapkan kalimat thayyibah pada waktunya menjaga hati tetap ingat kepada Allah.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "mint",
+      "badge_text": "Kalimat Thayyibah",
+      "subtitle": "Ucapan baik setiap hari"
+    }
+  },
+  {
+    "id": "pai-A-01-q18",
+    "skill_id": "pai-A-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "order",
+    "prompt": "Urutkan adab anak saleh saat hendak berangkat ke sekolah!",
+    "audio_text": "Urutkan adab anak saleh saat hendak berangkat ke sekolah: Membaca Bismillah saat keluar rumah, Berpamitan dan mendoakan orang tua, Menyapa guru dengan salam saat tiba.",
+    "options": [
+      "Membaca Bismillah saat keluar rumah",
+      "Berpamitan dan mendoakan orang tua",
+      "Menyapa guru dengan salam saat tiba"
+    ],
+    "answer": "Berpamitan dan mendoakan orang tua,Membaca Bismillah saat keluar rumah,Menyapa guru dengan salam saat tiba",
+    "hint": "Mulai dari di rumah bersama orang tua, melangkah keluar rumah, lalu tiba di sekolah.",
+    "explanation": "Kita berpamitan kepada orang tua dahulu, membaca Bismillah saat keluar rumah, lalu menyapa guru dengan salam di sekolah.",
+    "difficulty": 2
+  },
+  {
+    "id": "pai-A-01-q19",
+    "skill_id": "pai-A-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "order",
+    "prompt": "Urutkan langkah sopan saat ingin bertanya kepada guru di dalam kelas!",
+    "audio_text": "Urutkan langkah sopan saat ingin bertanya kepada guru di dalam kelas: Bertanya dengan suara jelas dan sopan, Mengangkat tangan dengan tenang, Mengucapkan terima kasih setelah dijawab.",
+    "options": [
+      "Bertanya dengan suara jelas dan sopan",
+      "Mengangkat tangan dengan tenang",
+      "Mengucapkan terima kasih setelah dijawab"
+    ],
+    "answer": "Mengangkat tangan dengan tenang,Bertanya dengan suara jelas dan sopan,Mengucapkan terima kasih setelah dijawab",
+    "hint": "Tunjukkan isyarat izin terlebih dahulu sebelum berbicara.",
+    "explanation": "Angkat tangan dengan tenang, sampaikan pertanyaan dengan sopan setelah diizinkan, lalu ucapkan terima kasih atau Jazakallahu khairan.",
+    "difficulty": 3
+  },
+  {
+    "id": "pai-A-01-q20",
+    "skill_id": "pai-A-01-s1",
+    "cp_ref": "BKPDM 020/2026:pai-A-akhlak",
+    "type": "order",
+    "prompt": "Urutkan pembiasaan kalimat thayyibah dan bakti kepada orang tua dari pagi hingga selesai belajar!",
+    "audio_text": "Urutkan pembiasaan kalimat thayyibah dan bakti kepada orang tua: Berbicara lembut kepada ayah dan ibu, Memulai setiap kegiatan dengan Basmalah, Mengucap Hamdalah saat kegiatan selesai.",
+    "options": [
+      "Berbicara lembut kepada ayah dan ibu",
+      "Memulai setiap kegiatan dengan Basmalah",
+      "Mengucap Hamdalah saat kegiatan selesai"
+    ],
+    "answer": "Memulai setiap kegiatan dengan Basmalah,Berbicara lembut kepada ayah dan ibu,Mengucap Hamdalah saat kegiatan selesai",
+    "hint": "Awali semua kegiatan dengan menyebut nama Allah dan akhiri dengan pujian kepada-Nya.",
+    "explanation": "Mengawali dengan Basmalah, menjaga tutur kata lembut kepada orang tua, dan menutup dengan Hamdalah adalah kebiasaan anak saleh.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "mint",
+      "badge_text": "Kalimat Thayyibah",
+      "subtitle": "Ucapan baik setiap hari"
+    }
   }
 ]

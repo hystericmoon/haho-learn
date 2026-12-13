@@ -6,11 +6,20 @@
     "type": "mcq",
     "prompt": "Pertukaran gas oksigen (O2) dan karbon dioksida (CO2) di dalam paru-paru manusia berlangsung di bagian gelembung halus bernama ...",
     "audio_text": "Pertukaran gas oksigen dan karbon dioksida di dalam paru-paru manusia berlangsung di bagian bernama apa?",
-    "options": ["Alveolus", "Kerongkongan", "Lambung", "Tulang rusuk"],
+    "options": [
+      "Alveolus",
+      "Kerongkongan",
+      "Lambung",
+      "Tulang rusuk"
+    ],
     "answer": "Alveolus",
     "hint": "Bentuknya seperti gelembung-gelembung kecil di ujung cabang paru-paru.",
     "explanation": "Alveolus berdinding sangat tipis dan dikelilingi pembuluh darah halus tempat pertukaran oksigen dan karbon dioksida.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
   },
   {
     "id": "ipas-C-02-q2",
@@ -27,7 +36,11 @@
     "answer": "Mulut=Mengunyah makanan dengan gigi|Lambung=Mencerna makanan dengan asam lambung|Usus halus=Menyerap sari-sari makanan",
     "hint": "Ikuti perjalanan makanan dari mulut, lambung, hingga usus halus.",
     "explanation": "Pencernaan dimulai di mulut, diolah oleh enzim dan asam di lambung, lalu sari makanannya diserap di usus halus.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
   },
   {
     "id": "ipas-C-02-q3",
@@ -36,7 +49,12 @@
     "type": "mcq",
     "prompt": "Sendi pada siku tangan dan lutut kaki yang hanya dapat digerakkan ke satu arah seperti engsel pintu disebut ...",
     "audio_text": "Sendi pada siku tangan dan lutut kaki yang hanya dapat digerakkan ke satu arah seperti engsel pintu disebut?",
-    "options": ["Sendi engsel", "Sendi peluru", "Sendi putar", "Sendi mati"],
+    "options": [
+      "Sendi engsel",
+      "Sendi peluru",
+      "Sendi putar",
+      "Sendi mati"
+    ],
     "answer": "Sendi engsel",
     "hint": "Namanya sama dengan bagian pintu yang bisa membuka dan menutup satu arah.",
     "explanation": "Sendi engsel memungkinkan gerakan satu arah, misalnya melipat dan meluruskan siku atau lutut.",
@@ -59,5 +77,299 @@
     "hint": "Pilih kebiasaan yang menjaga postur tulang dan kekuatan otot.",
     "explanation": "Postur duduk tegak, asupan kalsium dan vitamin D, serta olahraga teratur menjaga pertumbuhan tulang tetap sehat.",
     "difficulty": 1
+  },
+  {
+    "id": "ipas-C-02-q5",
+    "skill_id": "ipas-C-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Organ berotot di dalam rongga dada yang berfungsi memompa darah ke seluruh tubuh manusia adalah ...",
+    "audio_text": "Organ berotot di dalam rongga dada yang berfungsi memompa darah ke seluruh tubuh manusia adalah apa?",
+    "options": [
+      "Jantung",
+      "Ginjal",
+      "Lambung",
+      "Hati"
+    ],
+    "answer": "Jantung",
+    "hint": "Detaknya dapat dirasakan di dada sebelah kiri atau pergelangan tangan.",
+    "explanation": "Jantung bekerja memompa darah yang membawa oksigen dan sari makanan ke seluruh sel tubuh secara terus-menerus.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-02-q6",
+    "skill_id": "ipas-C-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Bagian rangka tubuh manusia yang tersusun sangat kuat untuk melindungi otak adalah ...",
+    "audio_text": "Bagian rangka tubuh manusia yang tersusun sangat kuat untuk melindungi otak adalah apa?",
+    "options": [
+      "Tulang tengkorak",
+      "Tulang betis",
+      "Tulang selangka",
+      "Tulang jari tangan"
+    ],
+    "answer": "Tulang tengkorak",
+    "hint": "Berada di bagian kepala dan tersusun atas tulang-tulang pipih yang menyatu.",
+    "explanation": "Tulang tengkorak membentuk rongga kepala yang melindungi organ vital seperti otak, mata, dan telinga dalam.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-02-q7",
+    "skill_id": "ipas-C-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Tulang rusuk dan tulang dada membentuk sangkar tulang yang berfungsi melindungi organ ...",
+    "audio_text": "Tulang rusuk dan tulang dada membentuk sangkar tulang yang berfungsi melindungi organ apa?",
+    "options": [
+      "Paru-paru dan jantung",
+      "Lambung dan usus besar",
+      "Ginjal dan kandung kemih",
+      "Otak dan saraf mata"
+    ],
+    "answer": "Paru-paru dan jantung",
+    "hint": "Kedua organ penting ini berada di dalam rongga dada.",
+    "explanation": "Rangka dada melindungi jantung dan paru-paru dari benturan luar sekaligus membantu gerakan mengembang saat bernapas.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-02-q8",
+    "skill_id": "ipas-C-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Rambut halus dan selaput lendir di dalam rongga hidung sangat berguna saat bernapas karena berfungsi ...",
+    "audio_text": "Apa fungsi rambut halus dan selaput lendir di dalam rongga hidung saat kita bernapas?",
+    "options": [
+      "Menyaring debu kotoran serta melembapkan udara yang masuk",
+      "Menukar oksigen langsung ke dalam darah di hidung",
+      "Mengunyah makanan agar mudah ditelan",
+      "Menghasilkan energi gerak untuk tulang kaki"
+    ],
+    "answer": "Menyaring debu kotoran serta melembapkan udara yang masuk",
+    "hint": "Udara luar sering membawa debu dan bersuhu dingin sebelum sampai ke paru-paru.",
+    "explanation": "Bernapas melalui hidung lebih sehat daripada lewat mulut karena udara disaring oleh bulu hidung dan dihangatkan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-02-q9",
+    "skill_id": "ipas-C-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Gerakan meremas-remas dan mendorong makanan oleh dinding otot kerongkongan menuju lambung disebut gerak ...",
+    "audio_text": "Gerakan meremas-remas makanan oleh dinding kerongkongan menuju lambung disebut gerak apa?",
+    "options": [
+      "Peristaltik",
+      "Refleks",
+      "Respirasi",
+      "Transpirasi"
+    ],
+    "answer": "Peristaltik",
+    "hint": "Gerakan otomatis ini tetap bekerja meski seseorang makan sambil duduk atau miring.",
+    "explanation": "Gerak peristaltik pada kerongkongan dan usus mendorong makanan terus maju sepanjang saluran pencernaan.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-02-q10",
+    "skill_id": "ipas-C-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Tugas utama usus besar dalam tahap akhir sistem pencernaan manusia adalah ...",
+    "audio_text": "Apa tugas utama usus besar dalam tahap akhir sistem pencernaan manusia?",
+    "options": [
+      "Menyerap kembali air dan garam mineral dari sisa makanan",
+      "Menghaluskan nasi dengan gigi geraham",
+      "Menyalurkan udara segar menuju bronkus",
+      "Memompa darah bersih ke pembuluh nadi"
+    ],
+    "answer": "Menyerap kembali air dan garam mineral dari sisa makanan",
+    "hint": "Bila proses ini terganggu oleh infeksi kuman, seseorang bisa mengalami diare.",
+    "explanation": "Usus besar menyerap kelebihan air dari ampas makanan sebelum sisa padat dikeluarkan melalui anus.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
+  },
+  {
+    "id": "ipas-C-02-q11",
+    "skill_id": "ipas-C-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Sekat otot lebar yang memisahkan rongga dada dengan rongga perut dan sangat berperan saat pernapasan perut disebut ...",
+    "audio_text": "Sekat otot yang memisahkan rongga dada dan rongga perut serta berperan dalam pernapasan perut disebut apa?",
+    "options": [
+      "Diafragma",
+      "Trakea",
+      "Bronkiolus",
+      "Esosofagus"
+    ],
+    "answer": "Diafragma",
+    "hint": "Saat menarik napas dalam, otot ini berkontraksi dan bergerak mendatar ke bawah.",
+    "explanation": "Ketika diafragma turun, rongga dada membesar sehingga udara dari luar mengalir masuk ke paru-paru.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-02-q12",
+    "skill_id": "ipas-C-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan jenis otot tubuh manusia dengan ciri dan letaknya!",
+    "audio_text": "Pasangkan jenis otot tubuh manusia dengan ciri dan letaknya.",
+    "options": [
+      "Otot lurik=Melekat pada rangka tulang dan digerakkan secara sadar",
+      "Otot polos=Menyusun dinding lambung dan usus secara tak sadar",
+      "Otot jantung=Bekerja terus-menerus memompa darah tanpa lelah"
+    ],
+    "answer": "Otot lurik=Melekat pada rangka tulang dan digerakkan secara sadar|Otot polos=Menyusun dinding lambung dan usus secara tak sadar|Otot jantung=Bekerja terus-menerus memompa darah tanpa lelah",
+    "hint": "Bedakan otot yang kita perintah saat berjalan dengan otot organ dalam.",
+    "explanation": "Tubuh memiliki tiga jenis otot dengan tugas khusus: otot rangka (lurik), otot organ dalam (polos), dan otot jantung.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-02-q13",
+    "skill_id": "ipas-C-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan jenis sendi gerak dengan letak contohnya pada tubuh kita!",
+    "audio_text": "Pasangkan jenis sendi gerak dengan letak contohnya pada tubuh kita.",
+    "options": [
+      "Sendi peluru=Pangkal lengan atas di bahu yang bergerak ke segala arah",
+      "Sendi putar=Pertemuan tulang leher dan tengkorak untuk menoleh",
+      "Sendi geser=Ruas tulang pergelangan tangan dan pergelangan kaki",
+      "Sendi engsel=Lutut kaki dan siku tangan"
+    ],
+    "answer": "Sendi peluru=Pangkal lengan atas di bahu yang bergerak ke segala arah|Sendi putar=Pertemuan tulang leher dan tengkorak untuk menoleh|Sendi geser=Ruas tulang pergelangan tangan dan pergelangan kaki|Sendi engsel=Lutut kaki dan siku tangan",
+    "hint": "Cobalah menggerakkan bahu, leher, pergelangan tangan, dan siku untuk merasakannya.",
+    "explanation": "Setiap bentuk sendi memungkinkan arah gerak yang tepat sesuai fungsi bagian tubuh manusia.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-02-q14",
+    "skill_id": "ipas-C-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan perjalanan udara bersih saat kita menarik napas hingga mencapai tempat pertukaran gas!",
+    "audio_text": "Urutkan perjalanan udara bersih saat kita menarik napas hingga mencapai tempat pertukaran gas.",
+    "options": [
+      "Udara melewati tenggorokan (trakea)",
+      "Udara masuk melalui rongga hidung",
+      "Oksigen masuk ke gelembung alveolus di paru-paru",
+      "Udara menuju cabang bronkus kanan dan kiri"
+    ],
+    "answer": "Udara masuk melalui rongga hidung,Udara melewati tenggorokan (trakea),Udara menuju cabang bronkus kanan dan kiri,Oksigen masuk ke gelembung alveolus di paru-paru",
+    "hint": "Ikuti jalur dari hidung ke tenggorokan lalu masuk ke dalam paru-paru.",
+    "explanation": "Jalur pernapasan berurutan dari hidung, faring-laring, trakea, bronkus, bronkiolus, hingga berakhir di alveolus.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
+  },
+  {
+    "id": "ipas-C-02-q15",
+    "skill_id": "ipas-C-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan perjalanan makanan melalui organ pencernaan manusia!",
+    "audio_text": "Urutkan perjalanan makanan melalui organ pencernaan manusia.",
+    "options": [
+      "Usus halus menyerap sari makanan",
+      "Mulut mengunyah makanan bersama air liur",
+      "Usus besar menyerap air sisa pencernaan",
+      "Kerongkongan mendorong makanan menuju lambung"
+    ],
+    "answer": "Mulut mengunyah makanan bersama air liur,Kerongkongan mendorong makanan menuju lambung,Usus halus menyerap sari makanan,Usus besar menyerap air sisa pencernaan",
+    "hint": "Mulai dari rongga mulut hingga usus bagian akhir.",
+    "explanation": "Makanan dicerna bertahap dari mulut, kerongkongan, lambung, usus halus, lalu ampasnya menuju usus besar.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-02-q16",
+    "skill_id": "ipas-C-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan tahap kerja sama otot dan rangka saat kita mengangkat buku dengan tangan!",
+    "audio_text": "Urutkan tahap kerja sama otot dan rangka saat kita mengangkat buku dengan tangan.",
+    "options": [
+      "Otot lengan berkontraksi dan memendek",
+      "Otak mengirim perintah gerak melalui saraf",
+      "Tulang lengan bawah tertarik naik mengangkat buku"
+    ],
+    "answer": "Otak mengirim perintah gerak melalui saraf,Otot lengan berkontraksi dan memendek,Tulang lengan bawah tertarik naik mengangkat buku",
+    "hint": "Otot disebut alat gerak aktif yang menggerakkan tulang sebagai alat gerak pasif.",
+    "explanation": "Otak memerintahkan otot berkontraksi sehingga otot menarik tulang pada persendian untuk menghasilkan gerakan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-02-q17",
+    "skill_id": "ipas-C-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Mengapa saat berlari kencang mengelilingi lapangan sekolah, napas kita menjadi lebih cepat dan jantung berdetak lebih kencang?",
+    "audio_text": "Mengapa saat berlari kencang, napas kita menjadi lebih cepat dan jantung berdetak lebih kencang?",
+    "options": [
+      "Otot membutuhkan lebih banyak oksigen dan sari makanan untuk menghasilkan energi",
+      "Paru-paru berusaha mengeluarkan tulang rusuk dari dada",
+      "Lambung berhenti mencerna makanan selama seminggu penuh",
+      "Tulang lengan berubah menjadi tulang rawan sementara"
+    ],
+    "answer": "Otot membutuhkan lebih banyak oksigen dan sari makanan untuk menghasilkan energi",
+    "hint": "Pernapasan dan peredaran darah bekerja lebih giat memasok kebutuhan sel otot.",
+    "explanation": "Saat berolahraga berat, paru-paru menghirup oksigen lebih cepat dan jantung memompa darah lebih kencang agar otot mendapat energi.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-C-02-q18",
+    "skill_id": "ipas-C-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "mcq",
+    "prompt": "Paparan asap rokok dan debu polusi yang terus-menerus terhirup sangat berbahaya bagi sistem pernapasan karena dapat ...",
+    "audio_text": "Mengapa paparan asap rokok dan debu polusi yang terhirup sangat berbahaya bagi sistem pernapasan?",
+    "options": [
+      "Mengotori saluran napas dan merusak dinding halus alveolus penyerap oksigen",
+      "Mempercepat pertumbuhan tulang tengkorak secara berlebihan",
+      "Menambah jumlah enzim pencernaan di dalam usus halus",
+      "Mengubah gas karbon dioksida menjadi sari makanan"
+    ],
+    "answer": "Mengotori saluran napas dan merusak dinding halus alveolus penyerap oksigen",
+    "hint": "Zat beracun dalam asap menumpuk di paru-paru dan menghambat pertukaran gas.",
+    "explanation": "Asap beracun melukai jaringan saluran napas serta mengurangi luas permukaan alveolus untuk menyerap oksigen.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-C-02-q19",
+    "skill_id": "ipas-C-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan gangguan kesehatan sistem organ manusia dengan cara pencegahannya yang tepat!",
+    "audio_text": "Pasangkan gangguan kesehatan sistem organ manusia dengan cara pencegahannya yang tepat.",
+    "options": [
+      "Sakit maag (nyeri lambung)=Makan teratur tepat waktu dan tidak menunda makan",
+      "Anemia (kurang sel darah merah)=Mengonsumsi makanan kaya zat besi seperti bayam dan hati",
+      "Skoliosis (tulang belakang bengkok)=Menjaga sikap duduk tegak dan tas seimbang di kedua bahu",
+      "Sembelit (sulit buang air besar)=Rutin makan sayur berserat dan cukup minum air putih"
+    ],
+    "answer": "Sakit maag (nyeri lambung)=Makan teratur tepat waktu dan tidak menunda makan|Anemia (kurang sel darah merah)=Mengonsumsi makanan kaya zat besi seperti bayam dan hati|Skoliosis (tulang belakang bengkok)=Menjaga sikap duduk tegak dan tas seimbang di kedua bahu|Sembelit (sulit buang air besar)=Rutin makan sayur berserat dan cukup minum air putih",
+    "hint": "Hubungkan setiap gangguan pada lambung, darah, tulang, dan usus dengan pola hidup sehat.",
+    "explanation": "Menjaga pola makan bergizi, minum air cukup, dan postur tubuh yang benar merupakan ikhtiar menjaga amanah kesehatan tubuh.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-C-02-q20",
+    "skill_id": "ipas-C-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan perjalanan darah bersih kaya oksigen pada sistem peredaran darah besar!",
+    "audio_text": "Urutkan perjalanan darah bersih kaya oksigen pada sistem peredaran darah besar.",
+    "options": [
+      "Darah kaya oksigen mengalir lewat pembuluh nadi ke seluruh tubuh",
+      "Bilik kiri jantung memompa darah bersih keluar jantung",
+      "Darah miskin oksigen kembali lewat pembuluh balik ke serambi kanan jantung",
+      "Sel-sel tubuh mengambil oksigen dan melepas karbon dioksida"
+    ],
+    "answer": "Bilik kiri jantung memompa darah bersih keluar jantung,Darah kaya oksigen mengalir lewat pembuluh nadi ke seluruh tubuh,Sel-sel tubuh mengambil oksigen dan melepas karbon dioksida,Darah miskin oksigen kembali lewat pembuluh balik ke serambi kanan jantung",
+    "hint": "Dimulai dari bilik kiri jantung, diedarkan ke tubuh, lalu kembali ke serambi kanan.",
+    "explanation": "Peredaran darah besar membawa darah kaya oksigen dari bilik kiri ke seluruh tubuh dan mengembalikannya ke serambi kanan.",
+    "difficulty": 3
   }
 ]

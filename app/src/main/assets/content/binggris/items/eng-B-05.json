@@ -211,7 +211,12 @@
     "answer": "dinner",
     "hint": "Pukul 19.00 adalah malam hari.",
     "explanation": "Makan malam pada malam hari disebut 'dinner'.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
   },
   {
     "id": "eng-B-05-q13",
@@ -265,7 +270,13 @@
     "answer": "drinks",
     "hint": "Jus jeruk diminum, dan subjeknya satu orang ('My mother').",
     "explanation": "Untuk minuman gunakan 'drink', dan karena subjeknya tunggal ('My mother'), tambahkan '-s' menjadi 'drinks'.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "sky",
+      "badge_text": "Greetings",
+      "subtitle": "Sapaan Santun"
+    }
   },
   {
     "id": "eng-B-05-q16",
@@ -301,7 +312,12 @@
     "answer": "lunch",
     "hint": "Pukul 12.00 siang adalah waktu makan siang di kantin sekolah.",
     "explanation": "Pukul 12.00 siang adalah waktunya makan siang atau 'lunch'.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
   },
   {
     "id": "eng-B-05-q18",

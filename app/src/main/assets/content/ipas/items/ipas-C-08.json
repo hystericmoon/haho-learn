@@ -354,6 +354,10 @@
     "answer": "Pukul 11.00 WIT",
     "hint": "Selisih antara WIB dan WITA adalah 1 jam, sedangkan antara WIB dan WIT adalah 2 jam lebih awal.",
     "explanation": "WIT lebih cepat 2 jam daripada WIB, jadi pukul 09.00 WIB sama dengan pukul 10.00 WITA di Makassar dan pukul 11.00 WIT di Jayapura.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   }
 ]

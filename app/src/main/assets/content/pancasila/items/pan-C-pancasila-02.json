@@ -87,7 +87,15 @@
     "answer": "Perisai di dada burung Garuda",
     "hint": "Bagian ini melambangkan pertahanan dan perlindungan bangsa.",
     "explanation": "Kelima simbol sila menyatu di dalam perisai di dada Garuda Pancasila sebagai lambang kesatuan dasar negara.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "1. Bintang • 2. Rantai",
+        "3. Pohon Beringin • 4. Kepala Banteng",
+        "5. Padi dan Kapas"
+      ]
+    }
   },
   {
     "id": "pan-C-pancasila-02-q6",

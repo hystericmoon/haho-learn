@@ -231,7 +231,11 @@
     "answer": "Rempah-rempah seperti cengkih dan pala",
     "hint": "Hasil bumi wangi inilah yang membuat Maluku dijuluki Kepulauan Rempah.",
     "explanation": "Kondisi tanah dan iklim di Maluku mendukung tumbuhnya rempah-rempah bernilai tinggi seperti cengkih dan pala.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "siklus_air"
+    }
   },
   {
     "id": "ipas-B-11-q14",
@@ -249,7 +253,11 @@
     "answer": "Dapat diperbesar serta langsung menunjukkan posisi kita dan kepadatan jalan",
     "hint": "Peta digital dapat digeser, diperbesar, dan diperbarui informasinya secara langsung.",
     "explanation": "Peta digital memudahkan pengguna menemukan letak kabupaten/kota, rute tercepat, dan memperbesar detail jalan.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
   },
   {
     "id": "ipas-B-11-q15",

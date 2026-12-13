@@ -15,7 +15,11 @@
     "answer": "Sumpah Pemuda",
     "hint": "Diperingati setiap tanggal 28 Oktober oleh seluruh pelajar Indonesia.",
     "explanation": "Sumpah Pemuda 28 Oktober 1928 menyatukan semangat pemuda dari berbagai daerah untuk meraih kemerdekaan Indonesia.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
   },
   {
     "id": "ipas-C-04-q2",
@@ -69,5 +73,312 @@
     "hint": "Diperingati setiap tanggal 10 November untuk mengenang jasa para pejuang.",
     "explanation": "Pertempuran Surabaya 10 November 1945 ditetapkan sebagai Hari Pahlawan untuk menghormati keberanian para pejuang bangsa.",
     "difficulty": 2
+  },
+  {
+    "id": "ipas-C-04-q5",
+    "skill_id": "ipas-C-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Proklamasi Kemerdekaan Indonesia dibacakan oleh Ir. Soekarno didampingi Drs. Moh. Hatta di Jalan Pegangsaan Timur nomor 56 Jakarta pada tanggal ...",
+    "audio_text": "Pada tanggal berapa Proklamasi Kemerdekaan Indonesia dibacakan di Jalan Pegangsaan Timur nomor 56 Jakarta?",
+    "options": [
+      "Tanggal 17 Agustus 1945",
+      "Tanggal 20 Mei 1908",
+      "Tanggal 28 Oktober 1928",
+      "Tanggal 10 November 1945"
+    ],
+    "answer": "Tanggal 17 Agustus 1945",
+    "hint": "Hari kemerdekaan yang diperingati seluruh rakyat Indonesia setiap bulan Agustus.",
+    "explanation": "Tanggal 17 Agustus 1945 pukul 10.00 WIB menjadi tonggak lahirnya negara Republik Indonesia yang merdeka dan berdaulat.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
+  },
+  {
+    "id": "ipas-C-04-q6",
+    "skill_id": "ipas-C-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Organisasi pergerakan nasional modern pertama yang berdiri pada tanggal 20 Mei 1908 dan diperingati sebagai Hari Kebangkitan Nasional adalah ...",
+    "audio_text": "Organisasi pergerakan nasional pertama yang berdiri pada 20 Mei 1908 dan diperingati sebagai Hari Kebangkitan Nasional adalah apa?",
+    "options": [
+      "Budi Utomo",
+      "Sarekat Dagang Islam",
+      "Indische Partij",
+      "Taman Siswa"
+    ],
+    "answer": "Budi Utomo",
+    "hint": "Digagas oleh dr. Wahidin Sudirohusodo dan dr. Sutomo bersama para pelajar STOVIA.",
+    "explanation": "Berdirinya Budi Utomo pada tahun 1908 menandai perubahan perjuangan bangsa dari bersifat kedaerahan menjadi pergerakan nasional.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-04-q7",
+    "skill_id": "ipas-C-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Tokoh penggubah lagu kebangsaan Indonesia Raya yang pertama kali diperdengarkan pada Kongres Pemuda II tahun 1928 adalah ...",
+    "audio_text": "Siapakah tokoh penggubah lagu kebangsaan Indonesia Raya pada Kongres Pemuda Kedua tahun 1928?",
+    "options": [
+      "W.R. Supratman",
+      "Ki Hajar Dewantara",
+      "Moh. Yamin",
+      "Ahmad Subardjo"
+    ],
+    "answer": "W.R. Supratman",
+    "hint": "Wage Rudolf Supratman memainkannya pertama kali dengan gesekan biola.",
+    "explanation": "Lagu Indonesia Raya karya W.R. Supratman membakar semangat persatuan para pemuda dari seluruh penjuru Nusantara.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-04-q8",
+    "skill_id": "ipas-C-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Pahlawan nasional dari Sulawesi Selatan yang dijuluki Ayam Jantan dari Timur karena kegigihannya melawan monopoli VOC adalah ...",
+    "audio_text": "Siapakah pahlawan nasional dari Sulawesi Selatan yang dijuluki Ayam Jantan dari Timur?",
+    "options": [
+      "Sultan Hasanuddin",
+      "Pangeran Antasari",
+      "Sultan Ageng Tirtayasa",
+      "Sisingamangaraja XII"
+    ],
+    "answer": "Sultan Hasanuddin",
+    "hint": "Beliau adalah raja Kerajaan Gowa-Tallo di Makassar.",
+    "explanation": "Sultan Hasanuddin dengan gagah berani menolak perjanjian dagang tidak adil yang dipaksakan oleh VOC di Makassar.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "siklus_air"
+    }
+  },
+  {
+    "id": "ipas-C-04-q9",
+    "skill_id": "ipas-C-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Peristiwa Rengasdengklok pada tanggal 16 Agustus 1945 terjadi karena golongan pemuda ingin ...",
+    "audio_text": "Mengapa golongan pemuda membawa Soekarno dan Hatta ke Rengasdengklok pada 16 Agustus 1945?",
+    "options": [
+      "Menjauhkan Soekarno-Hatta dari pengaruh Jepang agar Proklamasi segera dibacakan",
+      "Menyerahkan wilayah Jawa Barat kepada pasukan Sekutu",
+      "Mengadakan upacara bendera bersama tentara Jepang",
+      "Memindahkan ibu kota negara ke Surabaya"
+    ],
+    "answer": "Menjauhkan Soekarno-Hatta dari pengaruh Jepang agar Proklamasi segera dibacakan",
+    "hint": "Setelah Jepang menyerah kepada Sekutu, terjadi kekosongan kekuasaan di Indonesia.",
+    "explanation": "Golongan pemuda mendesak agar kemerdekaan diproklamasikan segera oleh kekuatan bangsa sendiri tanpa menunggu janji Jepang.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
+  },
+  {
+    "id": "ipas-C-04-q10",
+    "skill_id": "ipas-C-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Tokoh Bapak Pendidikan Nasional yang mendirikan Perguruan Taman Siswa serta mencetuskan semboyan Tut Wuri Handayani adalah ...",
+    "audio_text": "Siapakah tokoh Bapak Pendidikan Nasional pendiri Taman Siswa yang mencetuskan semboyan Tut Wuri Handayani?",
+    "options": [
+      "Ki Hajar Dewantara",
+      "Drs. Moh. Hatta",
+      "Jenderal Sudirman",
+      "H. Agus Salim"
+    ],
+    "answer": "Ki Hajar Dewantara",
+    "hint": "Hari kelahirannya pada 2 Mei diperingati sebagai Hari Pendidikan Nasional.",
+    "explanation": "Ki Hajar Dewantara memperjuangkan hak pendidikan bagi seluruh anak bangsa sebagai jalan mencerdaskan rakyat Indonesia.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-C-04-q11",
+    "skill_id": "ipas-C-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Perbedaan utama corak perjuangan rakyat Indonesia sebelum tahun 1908 dibandingkan sesudah tahun 1908 adalah ...",
+    "audio_text": "Apa perbedaan utama perjuangan bangsa Indonesia sebelum tahun 1908 dibandingkan sesudah tahun 1908?",
+    "options": [
+      "Sebelum 1908 bersifat kedaerahan dan terpisah, sedangkan sesudah 1908 bersatu melalui organisasi nasional",
+      "Sebelum 1908 memakai perundingan PBB, sedangkan sesudah 1908 memakai bambu runcing saja",
+      "Sebelum 1908 dipimpin pelajar, sedangkan sesudah 1908 dipimpin pedagang Eropa",
+      "Sebelum 1908 sudah memiliki lagu kebangsaan Indonesia Raya"
+    ],
+    "answer": "Sebelum 1908 bersifat kedaerahan dan terpisah, sedangkan sesudah 1908 bersatu melalui organisasi nasional",
+    "hint": "Perjuangan lokal di masing-masing kerajaan dahulu mudah dipatahkan dengan politik adu domba.",
+    "explanation": "Kesadaran berorganisasi dan bersatu lintas daerah sejak Kebangkitan Nasional 1908 memperkuat perjuangan meraih kemerdekaan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-04-q12",
+    "skill_id": "ipas-C-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "match",
+    "prompt": "Pasangkan pahlawan perjuangan daerah sebelum abad ke-20 dengan wilayah perlawanannya!",
+    "audio_text": "Pasangkan pahlawan perjuangan daerah dengan wilayah perlawanannya.",
+    "options": [
+      "Pangeran Diponegoro=Jawa Tengah dan Yogyakarta",
+      "Tuanku Imam Bonjol=Sumatra Barat",
+      "Cut Nyak Dien=Aceh",
+      "Kapitan Pattimura=Maluku"
+    ],
+    "answer": "Pangeran Diponegoro=Jawa Tengah dan Yogyakarta|Tuanku Imam Bonjol=Sumatra Barat|Cut Nyak Dien=Aceh|Kapitan Pattimura=Maluku",
+    "hint": "Cocokkan Perang Jawa, Perang Padri, Perang Aceh, dan perlawanan di Saparua.",
+    "explanation": "Para pahlawan di berbagai pulau berjuang mempertahankan kehormatan, keyakinan, dan tanah air dari penjajahan.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "siklus_air"
+    }
+  },
+  {
+    "id": "ipas-C-04-q13",
+    "skill_id": "ipas-C-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "match",
+    "prompt": "Pasangkan perjanjian diplomasi masa mempertahankan kemerdekaan dengan isi utamanya!",
+    "audio_text": "Pasangkan perjanjian diplomasi masa mempertahankan kemerdekaan dengan isi utamanya.",
+    "options": [
+      "Perjanjian Linggarjati=Belanda mengakui kekuasaan RI atas Jawa, Sumatra, dan Madura",
+      "Perjanjian Roem-Royen=Penghentian tembak-menembak dan pengembalian pemerintah RI ke Yogyakarta",
+      "Konferensi Meja Bundar=Belanda mengakui kedaulatan Republik Indonesia Serikat pada 1949"
+    ],
+    "answer": "Perjanjian Linggarjati=Belanda mengakui kekuasaan RI atas Jawa, Sumatra, dan Madura|Perjanjian Roem-Royen=Penghentian tembak-menembak dan pengembalian pemerintah RI ke Yogyakarta|Konferensi Meja Bundar=Belanda mengakui kedaulatan Republik Indonesia Serikat pada 1949",
+    "hint": "Ingat urutan perundingan dari Linggarjati (1947), Roem-Royen, hingga KMB (1949).",
+    "explanation": "Selain berjuang di medan pertempuran, para pemimpin bangsa menempuh jalur diplomasi untuk meraih pengakuan kedaulatan.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-04-q14",
+    "skill_id": "ipas-C-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "order",
+    "prompt": "Urutkan peristiwa sejarah pergerakan nasional hingga Proklamasi Kemerdekaan!",
+    "audio_text": "Urutkan peristiwa sejarah pergerakan nasional hingga Proklamasi Kemerdekaan.",
+    "options": [
+      "Ikrar Sumpah Pemuda pada 28 Oktober 1928",
+      "Berdirinya Budi Utomo pada 20 Mei 1908",
+      "Pembacaan Proklamasi pada 17 Agustus 1945",
+      "Peristiwa Rengasdengklok pada 16 Agustus 1945"
+    ],
+    "answer": "Berdirinya Budi Utomo pada 20 Mei 1908,Ikrar Sumpah Pemuda pada 28 Oktober 1928,Peristiwa Rengasdengklok pada 16 Agustus 1945,Pembacaan Proklamasi pada 17 Agustus 1945",
+    "hint": "Ikuti urutan tahun dari 1908, 1928, hingga Agustus 1945.",
+    "explanation": "Kemerdekaan 1945 merupakan buah perjuangan panjang mulai dari Kebangkitan Nasional 1908 dan Sumpah Pemuda 1928.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-04-q15",
+    "skill_id": "ipas-C-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "order",
+    "prompt": "Urutkan detik-detik perumusan hingga pembacaan teks Proklamasi Kemerdekaan RI!",
+    "audio_text": "Urutkan proses perumusan hingga pembacaan teks Proklamasi Kemerdekaan RI.",
+    "options": [
+      "Sayuti Melik mengetik naskah Proklamasi yang disetujui",
+      "Soekarno bersama Hatta dan Ahmad Subardjo merumuskan naskah di rumah Laksamana Maeda",
+      "Bendera Merah Putih dikibarkan oleh Latief Hendraningrat dan Suhud",
+      "Ir. Soekarno membacakan teks Proklamasi di halaman Jalan Pegangsaan Timur 56"
+    ],
+    "answer": "Soekarno bersama Hatta dan Ahmad Subardjo merumuskan naskah di rumah Laksamana Maeda,Sayuti Melik mengetik naskah Proklamasi yang disetujui,Ir. Soekarno membacakan teks Proklamasi di halaman Jalan Pegangsaan Timur 56,Bendera Merah Putih dikibarkan oleh Latief Hendraningrat dan Suhud",
+    "hint": "Naskah ditulis malam hari lalu diketik, dibacakan pagi harinya, dan disusul pengibaran bendera.",
+    "explanation": "Naskah Proklamasi dirumuskan dini hari, diketik oleh Sayuti Melik, dibacakan pukul 10.00 WIB, lalu disusul pengibaran Merah Putih.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-04-q16",
+    "skill_id": "ipas-C-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "order",
+    "prompt": "Urutkan perubahan masa sejarah Indonesia sebelum hingga sesudah merdeka!",
+    "audio_text": "Urutkan perubahan masa sejarah Indonesia sebelum hingga sesudah merdeka.",
+    "options": [
+      "Masa pergerakan nasional lewat organisasi pemuda dan pelajar",
+      "Masa kerajaan Nusantara dan perlawanan kedaerahan",
+      "Masa kemerdekaan serta pembangunan bangsa Indonesia",
+      "Masa pendudukan Jepang dan persiapan kemerdekaan"
+    ],
+    "answer": "Masa kerajaan Nusantara dan perlawanan kedaerahan,Masa pergerakan nasional lewat organisasi pemuda dan pelajar,Masa pendudukan Jepang dan persiapan kemerdekaan,Masa kemerdekaan serta pembangunan bangsa Indonesia",
+    "hint": "Mulai dari zaman kerajaan, lalu organisasi 1908, masa Jepang 1942-1945, hingga merdeka.",
+    "explanation": "Mengenal alur sejarah membantu kita menghargai perjuangan panjang para pendahulu bangsa.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-C-04-q17",
+    "skill_id": "ipas-C-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Mengapa politik adu domba (devide et impera) yang dijalankan penjajah Belanda di masa lalu sering berhasil melemahkan kerajaan-kerajaan di Nusantara?",
+    "audio_text": "Mengapa politik adu domba yang dijalankan penjajah di masa lalu sering berhasil melemahkan kerajaan-kerajaan di Nusantara?",
+    "options": [
+      "Karena kerajaan-kerajaan masih mudah terpecah oleh perselisihan internal dan berjuang sendiri-sendiri tanpa persatuan",
+      "Karena Nusantara tidak memiliki hasil alam maupun rempah-rempah sama sekali",
+      "Karena penduduk Nusantara sudah memiliki teknologi pesawat terbang waktu itu",
+      "Karena setiap kerajaan menolak menggunakan bahasa daerahnya masing-masing"
+    ],
+    "answer": "Karena kerajaan-kerajaan masih mudah terpecah oleh perselisihan internal dan berjuang sendiri-sendiri tanpa persatuan",
+    "hint": "Pelajaran berharga dari sejarah ini adalah pentingnya menjaga ukhuwah dan persatuan.",
+    "explanation": "Perpecahan antarwilayah dimanfaatkan penjajah untuk menguasai satu demi satu kerajaan, sehingga persatuan nasional menjadi kunci kekuatan bangsa.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "rangkaian_listrik"
+    }
+  },
+  {
+    "id": "ipas-C-04-q18",
+    "skill_id": "ipas-C-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "mcq",
+    "prompt": "Dalam mempertahankan kemerdekaan pada tahun 1945 hingga 1949, bangsa Indonesia memadukan perjuangan fisik dan jalur diplomasi. Mengapa kedua cara ini sama pentingnya?",
+    "audio_text": "Mengapa perjuangan fisik dan jalur diplomasi sama-sama penting saat mempertahankan kemerdekaan Indonesia tahun 1945 hingga 1949?",
+    "options": [
+      "Perjuangan fisik menunjukkan kegigihan rakyat mempertahankan tanah air, sedangkan diplomasi meraih pengakuan kedaulatan di mata dunia",
+      "Perjuangan fisik bertujuan mengganti bahasa Indonesia dengan bahasa asing",
+      "Diplomasi dilakukan untuk menyerahkan kembali seluruh wilayah pulau kepada penjajah",
+      "Keduanya dilakukan agar Indonesia tidak perlu membacakan Proklamasi Kemerdekaan"
+    ],
+    "answer": "Perjuangan fisik menunjukkan kegigihan rakyat mempertahankan tanah air, sedangkan diplomasi meraih pengakuan kedaulatan di mata dunia",
+    "hint": "Satu sisi menjaga kedaulatan di dalam negeri, sisi lain meyakinkan negara-negara sahabat.",
+    "explanation": "Tekad rakyat serta tentara di lapangan memperkuat posisi para diplomat Indonesia di forum internasional hingga kedaulatan diakui penuh.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-C-04-q19",
+    "skill_id": "ipas-C-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "match",
+    "prompt": "Pasangkan peristiwa heroik mempertahankan kemerdekaan dengan nilai keteladanannya!",
+    "audio_text": "Pasangkan peristiwa heroik mempertahankan kemerdekaan dengan nilai keteladanannya.",
+    "options": [
+      "Bandung Lautan Api=Kerelaan berkorban harta agar kota tidak dipakai markas penjajah",
+      "Serangan Umum 1 Maret 1949=Membuktikan kepada dunia bahwa TNI dan RI masih kuat berdiri",
+      "Pertempuran Ambarawa=Kebersamaan rakyat dan tentara di bawah pimpinan Jenderal Sudirman",
+      "Perang gerilya Jenderal Sudirman=Keteguhan memimpin meski dalam keadaan sakit demi bangsa"
+    ],
+    "answer": "Bandung Lautan Api=Kerelaan berkorban harta agar kota tidak dipakai markas penjajah|Serangan Umum 1 Maret 1949=Membuktikan kepada dunia bahwa TNI dan RI masih kuat berdiri|Pertempuran Ambarawa=Kebersamaan rakyat dan tentara di bawah pimpinan Jenderal Sudirman|Perang gerilya Jenderal Sudirman=Keteguhan memimpin meski dalam keadaan sakit demi bangsa",
+    "hint": "Cocokkan nilai pengorbanan, pembuktian di Yogyakarta, kebersamaan, dan keteguhan Jenderal Sudirman.",
+    "explanation": "Nilai rela berkorban, persatuan, dan pantang menyerah dari para pahlawan menjadi teladan bagi pelajar masa kini.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-C-04-q20",
+    "skill_id": "ipas-C-04-s1",
+    "cp_ref": "046/H/KR/2025:ipas-C-sosial",
+    "type": "order",
+    "prompt": "Urutkan peristiwa perjuangan mempertahankan kemerdekaan Indonesia dari tahun 1945 hingga 1949!",
+    "audio_text": "Urutkan peristiwa perjuangan mempertahankan kemerdekaan Indonesia dari tahun 1945 hingga 1949.",
+    "options": [
+      "Serangan Umum 1 Maret 1949 di Yogyakarta",
+      "Pertempuran 10 November 1945 di Surabaya",
+      "Pengakuan kedaulatan pada Konferensi Meja Bundar Desember 1949",
+      "Perundingan Linggarjati pada tahun 1947"
+    ],
+    "answer": "Pertempuran 10 November 1945 di Surabaya,Perundingan Linggarjati pada tahun 1947,Serangan Umum 1 Maret 1949 di Yogyakarta,Pengakuan kedaulatan pada Konferensi Meja Bundar Desember 1949",
+    "hint": "Perhatikan urutan tahun pada setiap peristiwa penting tersebut.",
+    "explanation": "Perjuangan selama empat tahun pasca-Proklamasi akhirnya membawa Indonesia meraih pengakuan kedaulatan penuh pada akhir 1949.",
+    "difficulty": 3
   }
 ]

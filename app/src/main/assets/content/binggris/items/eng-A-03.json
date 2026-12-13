@@ -42,7 +42,12 @@
     "type": "mcq",
     "prompt": "Ibu Guru bertanya: \"How are you?\" Jika kabarmu baik, kamu menjawab ...",
     "audio_text": "Ibu Guru bertanya How are you? Jika kabarmu baik, kamu menjawab apa? Pilih: I am fine, I am a pencil, Good evening, atau See you.",
-    "options": ["I am fine", "I am a pencil", "Good evening", "See you"],
+    "options": [
+      "I am fine",
+      "I am a pencil",
+      "Good evening",
+      "See you"
+    ],
     "answer": "I am fine",
     "hint": "Fine artinya baik-baik saja.",
     "explanation": "I am fine artinya Saya baik-baik saja.",
@@ -55,7 +60,12 @@
     "type": "mcq",
     "prompt": "Arti kata Happy dalam bahasa Indonesia adalah ...",
     "audio_text": "Arti kata Happy dalam bahasa Indonesia adalah apa? Pilih: Senang, Sedih, Lapar, atau Mengantuk.",
-    "options": ["Senang", "Sedih", "Lapar", "Mengantuk"],
+    "options": [
+      "Senang",
+      "Sedih",
+      "Lapar",
+      "Mengantuk"
+    ],
     "answer": "Senang",
     "hint": "Perasaan saat bermain dengan teman baik.",
     "explanation": "Happy artinya senang atau gembira.",
@@ -68,7 +78,12 @@
     "type": "mcq",
     "prompt": "Arti kata Sad dalam bahasa Indonesia adalah ...",
     "audio_text": "Arti kata Sad dalam bahasa Indonesia adalah apa? Pilih: Sedih, Senang, Kenyang, atau Haus.",
-    "options": ["Sedih", "Senang", "Kenyang", "Haus"],
+    "options": [
+      "Sedih",
+      "Senang",
+      "Kenyang",
+      "Haus"
+    ],
     "answer": "Sedih",
     "hint": "Lawan kata dari Happy.",
     "explanation": "Sad artinya sedih.",
@@ -81,7 +96,12 @@
     "type": "mcq",
     "prompt": "Jika kamu merasa lapar dan ingin makan, dalam bahasa Inggris kamu berkata ...",
     "audio_text": "Jika kamu merasa lapar, dalam bahasa Inggris kamu berkata apa? Pilih: I am hungry, I am happy, I am sleepy, atau I am seven.",
-    "options": ["I am hungry", "I am happy", "I am sleepy", "I am seven"],
+    "options": [
+      "I am hungry",
+      "I am happy",
+      "I am sleepy",
+      "I am seven"
+    ],
     "answer": "I am hungry",
     "hint": "Hungry berarti lapar.",
     "explanation": "I am hungry artinya Saya lapar.",
@@ -112,7 +132,12 @@
     "type": "mcq",
     "prompt": "Kata bahasa Inggris untuk \"Saya\" adalah ...",
     "audio_text": "Kata bahasa Inggris untuk Saya adalah apa? Pilih: I, You, We, atau Red.",
-    "options": ["I", "You", "We", "Red"],
+    "options": [
+      "I",
+      "You",
+      "We",
+      "Red"
+    ],
     "answer": "I",
     "hint": "Seperti pada kalimat I am happy.",
     "explanation": "Kata I dalam bahasa Inggris berarti saya atau aku.",
@@ -125,7 +150,12 @@
     "type": "mcq",
     "prompt": "Rani sangat haus setelah berlari. Ia ingin minum air dan berkata ...",
     "audio_text": "Rani sangat haus setelah berlari. Dalam bahasa Inggris ia berkata apa? Pilih: I am thirsty, I am hungry, I am sad, atau I am sorry.",
-    "options": ["I am thirsty", "I am hungry", "I am sad", "I am sorry"],
+    "options": [
+      "I am thirsty",
+      "I am hungry",
+      "I am sad",
+      "I am sorry"
+    ],
     "answer": "I am thirsty",
     "hint": "Thirsty berarti haus.",
     "explanation": "I am thirsty artinya Saya haus.",
@@ -138,7 +168,12 @@
     "type": "mcq",
     "prompt": "Malam sudah tiba dan mata mulai berat. Kata bahasa Inggris untuk \"mengantuk\" adalah ...",
     "audio_text": "Kata bahasa Inggris untuk mengantuk adalah apa? Pilih: Sleepy, Happy, Hungry, atau Fine.",
-    "options": ["Sleepy", "Happy", "Hungry", "Fine"],
+    "options": [
+      "Sleepy",
+      "Happy",
+      "Hungry",
+      "Fine"
+    ],
     "answer": "Sleepy",
     "hint": "Berasal dari kata sleep yang artinya tidur.",
     "explanation": "Sleepy artinya mengantuk.",
@@ -151,7 +186,12 @@
     "type": "mcq",
     "prompt": "Ketika kamu tidak sengaja menyenggol buku teman, ucapan maaf dalam bahasa Inggris adalah ...",
     "audio_text": "Ucapan maaf dalam bahasa Inggris adalah apa? Pilih: I am sorry, Good morning, Thank you, atau Hello.",
-    "options": ["I am sorry", "Good morning", "Thank you", "Hello"],
+    "options": [
+      "I am sorry",
+      "Good morning",
+      "Thank you",
+      "Hello"
+    ],
     "answer": "I am sorry",
     "hint": "Sorry artinya maaf.",
     "explanation": "I am sorry artinya Saya minta maaf.",
@@ -164,11 +204,22 @@
     "type": "mcq",
     "prompt": "Sapaan bahasa Inggris pada siang atau sore hari adalah ...",
     "audio_text": "Sapaan bahasa Inggris pada siang atau sore hari adalah apa? Pilih: Good afternoon, Good morning, Good night, atau Goodbye.",
-    "options": ["Good afternoon", "Good morning", "Good night", "Goodbye"],
+    "options": [
+      "Good afternoon",
+      "Good morning",
+      "Good night",
+      "Goodbye"
+    ],
     "answer": "Good afternoon",
     "hint": "Morning untuk pagi, afternoon untuk siang sampai sore.",
     "explanation": "Good afternoon digunakan untuk menyapa pada siang hingga sore hari.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "sky",
+      "badge_text": "Greetings",
+      "subtitle": "Sapaan Santun"
+    }
   },
   {
     "id": "eng-A-03-q13",
@@ -211,7 +262,12 @@
     "type": "order",
     "prompt": "Susun kata berikut menjadi kalimat perkenalan yang benar!",
     "audio_text": "Susun kata berikut menjadi kalimat perkenalan: name, My, Budi, is.",
-    "options": ["name", "My", "Budi", "is"],
+    "options": [
+      "name",
+      "My",
+      "Budi",
+      "is"
+    ],
     "answer": "My,name,is,Budi",
     "hint": "Mulai dengan kata My.",
     "explanation": "Kalimat yang benar adalah My name is Budi.",
@@ -224,7 +280,11 @@
     "type": "order",
     "prompt": "Susun kata berikut menjadi pertanyaan kabar yang benar!",
     "audio_text": "Susun kata berikut menjadi pertanyaan kabar: you?, How, are.",
-    "options": ["you?", "How", "are"],
+    "options": [
+      "you?",
+      "How",
+      "are"
+    ],
     "answer": "How,are,you?",
     "hint": "Mulai dengan kata How.",
     "explanation": "Kalimat yang benar adalah How are you? (Apa kabarmu?).",
@@ -290,7 +350,11 @@
     "type": "order",
     "prompt": "Susun kata berikut menjadi kalimat \"Saya senang\" dalam bahasa Inggris!",
     "audio_text": "Susun kata berikut menjadi kalimat Saya senang: happy, I, am.",
-    "options": ["happy", "I", "am"],
+    "options": [
+      "happy",
+      "I",
+      "am"
+    ],
     "answer": "I,am,happy",
     "hint": "Mulai dari I lalu am lalu happy.",
     "explanation": "I am happy artinya Saya senang.",

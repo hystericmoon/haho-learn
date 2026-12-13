@@ -6,11 +6,20 @@
     "type": "mcq",
     "prompt": "Bagian tumbuhan yang berfungsi menyerap air dan mineral dari dalam tanah serta memperkokoh berdirinya tumbuhan adalah ...",
     "audio_text": "Bagian tumbuhan yang berfungsi menyerap air dan mineral dari dalam tanah serta memperkokoh berdirinya tumbuhan adalah?",
-    "options": ["Akar", "Daun", "Kelopak bunga", "Biji"],
+    "options": [
+      "Akar",
+      "Daun",
+      "Kelopak bunga",
+      "Biji"
+    ],
     "answer": "Akar",
     "hint": "Bagian ini biasanya tumbuh di bawah permukaan tanah.",
     "explanation": "Akar berada di dalam tanah untuk menyerap air dan unsur hara sekaligus menopang tumbuhan agar berdiri kuat.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-B-01-q2",
@@ -19,11 +28,20 @@
     "type": "mcq",
     "prompt": "Pada proses fotosintesis di daun hijau, tumbuhan memerlukan air, karbon dioksida, dan ...",
     "audio_text": "Pada proses fotosintesis di daun hijau, tumbuhan memerlukan air, karbon dioksida, dan apa?",
-    "options": ["Cahaya matahari", "Batu kerikil", "Minyak goreng", "Garam dapur"],
+    "options": [
+      "Cahaya matahari",
+      "Batu kerikil",
+      "Minyak goreng",
+      "Garam dapur"
+    ],
     "answer": "Cahaya matahari",
     "hint": "Sumber energi utama yang bersinar di siang hari.",
     "explanation": "Klorofil pada daun menangkap cahaya matahari untuk mengubah air dan karbon dioksida menjadi makanan dan oksigen.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-B-01-q3",
@@ -40,7 +58,11 @@
     "answer": "Akar=Menyerap air dari tanah|Batang=Menyalurkan air ke daun|Daun=Tempat fotosintesis",
     "hint": "Ingat jalur air: masuk lewat akar, naik lewat batang, lalu diolah di daun.",
     "explanation": "Akar menyerap air, batang menyalurkan air dan zat makanan, sedangkan daun memasak makanan melalui fotosintesis.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-B-01-q4",
@@ -49,10 +71,366 @@
     "type": "mcq",
     "prompt": "Gas yang dihasilkan oleh tumbuhan saat berfotosintesis dan sangat dibutuhkan manusia untuk bernapas adalah ...",
     "audio_text": "Gas yang dihasilkan oleh tumbuhan saat berfotosintesis dan sangat dibutuhkan manusia untuk bernapas adalah?",
-    "options": ["Oksigen", "Asap kendaraan", "Uap bensin", "Debu"],
+    "options": [
+      "Oksigen",
+      "Asap kendaraan",
+      "Uap bensin",
+      "Debu"
+    ],
     "answer": "Oksigen",
     "hint": "Gas segar yang kita hirup setiap saat.",
     "explanation": "Fotosintesis menghasilkan karbohidrat bagi tumbuhan dan melepaskan gas oksigen ke udara.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
+  },
+  {
+    "id": "ipas-B-01-q5",
+    "skill_id": "ipas-B-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Bagian tumbuhan yang menghubungkan akar dengan daun serta berfungsi menopang ranting adalah ...",
+    "audio_text": "Bagian tumbuhan yang menghubungkan akar dengan daun serta berfungsi menopang ranting adalah apa?",
+    "options": [
+      "Batang",
+      "Benang sari",
+      "Putik bunga",
+      "Kulit buah"
+    ],
+    "answer": "Batang",
+    "hint": "Air dari akar melewati bagian ini untuk sampai ke daun.",
+    "explanation": "Batang menyalurkan air dan mineral dari akar ke daun serta mengedarkan hasil fotosintesis ke seluruh tubuh tumbuhan.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
+  },
+  {
+    "id": "ipas-B-01-q6",
+    "skill_id": "ipas-B-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Zat hijau daun yang bertugas menangkap energi cahaya matahari saat fotosintesis disebut ...",
+    "audio_text": "Zat hijau daun yang bertugas menangkap energi cahaya matahari saat fotosintesis disebut apa?",
+    "options": [
+      "Klorofil",
+      "Stomata",
+      "Xilem",
+      "Kambium"
+    ],
+    "answer": "Klorofil",
+    "hint": "Zat ini pula yang memberi warna hijau pada daun.",
+    "explanation": "Klorofil adalah pigmen hijau di daun yang menyerap cahaya matahari untuk mengolah makanan tumbuhan.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
+  },
+  {
+    "id": "ipas-B-01-q7",
+    "skill_id": "ipas-B-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Pada tumbuhan berbiji, bagian yang berfungsi sebagai alat perkembangbiakan utama adalah ...",
+    "audio_text": "Pada tumbuhan berbiji, bagian yang berfungsi sebagai alat perkembangbiakan utama adalah apa?",
+    "options": [
+      "Bunga",
+      "Akar serabut",
+      "Kulit kayu",
+      "Duri batang"
+    ],
+    "answer": "Bunga",
+    "hint": "Di bagian ini terjadi penyerbukan antara benang sari dan putik.",
+    "explanation": "Bunga memiliki benang sari dan putik yang melalui penyerbukan akan menghasilkan buah dan biji baru.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
+  },
+  {
+    "id": "ipas-B-01-q8",
+    "skill_id": "ipas-B-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Pori-pori sangat kecil pada permukaan daun yang menjadi tempat keluar masuknya gas udara disebut ...",
+    "audio_text": "Pori-pori sangat kecil pada permukaan daun yang menjadi tempat keluar masuknya gas udara disebut apa?",
+    "options": [
+      "Stomata",
+      "Klorofil",
+      "Tudung akar",
+      "Kelopak"
+    ],
+    "answer": "Stomata",
+    "hint": "Sering disebut juga sebagai mulut daun.",
+    "explanation": "Stomata membuka untuk menyerap karbon dioksida dan mengeluarkan oksigen serta uap air.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
+  },
+  {
+    "id": "ipas-B-01-q9",
+    "skill_id": "ipas-B-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Kelompok tumbuhan berikut yang memiliki jenis akar tunggang kokoh menghujam ke tanah adalah ...",
+    "audio_text": "Kelompok tumbuhan berikut yang memiliki jenis akar tunggang adalah yang mana?",
+    "options": [
+      "Pohon mangga dan jambu",
+      "Tanaman padi dan jagung",
+      "Rumput teki dan bawang merah",
+      "Pohon kelapa dan pisang"
+    ],
+    "answer": "Pohon mangga dan jambu",
+    "hint": "Biasanya dimiliki tumbuhan berkeping dua (dikotil) yang berbatang kayu besar.",
+    "explanation": "Mangga dan jambu memiliki satu akar utama besar dengan cabang-cabang kecil yang disebut akar tunggang.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
+  },
+  {
+    "id": "ipas-B-01-q10",
+    "skill_id": "ipas-B-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Bagian buah pada tumbuhan seperti mangga dan alpukat berguna untuk melindungi ...",
+    "audio_text": "Bagian buah pada tumbuhan seperti mangga dan alpukat berguna untuk melindungi apa?",
+    "options": [
+      "Biji calon tanaman baru",
+      "Akar di dalam tanah",
+      "Klorofil pada batang",
+      "Stomata di daun tua"
+    ],
+    "answer": "Biji calon tanaman baru",
+    "hint": "Saat kamu membelah buah mangga, ada benda keras di tengahnya.",
+    "explanation": "Daging buah melindungi biji di dalamnya sekaligus menyimpan cadangan makanan.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
+  },
+  {
+    "id": "ipas-B-01-q11",
+    "skill_id": "ipas-B-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Peristiwa jatuhnya serbuk sari ke kepala putik bunga dengan bantuan angin atau serangga disebut ...",
+    "audio_text": "Peristiwa jatuhnya serbuk sari ke kepala putik bunga dengan bantuan angin atau serangga disebut apa?",
+    "options": [
+      "Penyerbukan",
+      "Fotosintesis",
+      "Penguapan",
+      "Pencangkokan"
+    ],
+    "answer": "Penyerbukan",
+    "hint": "Langkah awal terbentuknya buah dan biji pada bunga.",
+    "explanation": "Penyerbukan mempertemukan serbuk sari dan putik sehingga bakal biji tumbuh menjadi biji baru.",
     "difficulty": 2
+  },
+  {
+    "id": "ipas-B-01-q12",
+    "skill_id": "ipas-B-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan tumbuhan dengan tempat menyimpan cadangan makanannya!",
+    "audio_text": "Pasangkan tumbuhan dengan tempat menyimpan cadangan makanannya.",
+    "options": [
+      "Singkong=Umbi akar",
+      "Kentang=Umbi batang",
+      "Tebu=Batang beruas",
+      "Padi=Biji"
+    ],
+    "answer": "Singkong=Umbi akar|Kentang=Umbi batang|Tebu=Batang beruas|Padi=Biji",
+    "hint": "Ingat bagian tumbuhan yang kita panen dan makan dari singkong, kentang, tebu, dan padi.",
+    "explanation": "Tumbuhan menyimpan cadangan makanan hasil fotosintesis pada umbi akar, umbi batang, batang, buah, atau biji.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
+  },
+  {
+    "id": "ipas-B-01-q13",
+    "skill_id": "ipas-B-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan bentuk tulang daun dengan contoh tumbuhannya!",
+    "audio_text": "Pasangkan bentuk tulang daun dengan contoh tumbuhannya.",
+    "options": [
+      "Menyirip=Daun mangga",
+      "Menjari=Daun singkong",
+      "Sejajar=Daun jagung",
+      "Melengkung=Daun sirih"
+    ],
+    "answer": "Menyirip=Daun mangga|Menjari=Daun singkong|Sejajar=Daun jagung|Melengkung=Daun sirih",
+    "hint": "Bayangkan susunan garis tulang pada permukaan tiap daun tersebut.",
+    "explanation": "Tulang daun menyirip mirip sirip ikan, menjari mirip jari tangan, sejajar lurus memanjang, dan melengkung bertemu di ujung.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
+  },
+  {
+    "id": "ipas-B-01-q14",
+    "skill_id": "ipas-B-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan perjalanan air dari tanah hingga keluar lewat daun tumbuhan!",
+    "audio_text": "Urutkan perjalanan air dari tanah hingga keluar lewat daun tumbuhan.",
+    "options": [
+      "Air masuk ke daun untuk fotosintesis",
+      "Akar menyerap air dari dalam tanah",
+      "Uap air berlebih keluar lewat stomata",
+      "Air mengalir naik melalui pembuluh batang"
+    ],
+    "answer": "Akar menyerap air dari dalam tanah,Air mengalir naik melalui pembuluh batang,Air masuk ke daun untuk fotosintesis,Uap air berlebih keluar lewat stomata",
+    "hint": "Mulai dari bagian paling bawah di tanah menuju bagian daun di atas.",
+    "explanation": "Air diserap akar, diangkut pembuluh batang menuju daun, dipakai untuk fotosintesis, lalu sisanya menguap lewat stomata.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
+  },
+  {
+    "id": "ipas-B-01-q15",
+    "skill_id": "ipas-B-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan tahapan pertumbuhan tanaman kacang hijau mulai dari biji!",
+    "audio_text": "Urutkan tahapan pertumbuhan tanaman kacang hijau mulai dari biji.",
+    "options": [
+      "Batang dan daun muda muncul ke permukaan",
+      "Biji menyerap air lalu kulitnya pecah",
+      "Tanaman dewasa menghasilkan bunga dan polong biji",
+      "Akar kecil tumbuh memanjang ke dalam tanah"
+    ],
+    "answer": "Biji menyerap air lalu kulitnya pecah,Akar kecil tumbuh memanjang ke dalam tanah,Batang dan daun muda muncul ke permukaan,Tanaman dewasa menghasilkan bunga dan polong biji",
+    "hint": "Akar tumbuh lebih dahulu mencari air sebelum tunas daun terangkat ke atas.",
+    "explanation": "Perkecambahan diawali penyerapan air, disusul akar, tunas batang serta daun, lalu tanaman dewasa berbunga.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
+  },
+  {
+    "id": "ipas-B-01-q16",
+    "skill_id": "ipas-B-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan tahap terbentuknya buah hingga menjadi tanaman baru pada tumbuhan berbunga!",
+    "audio_text": "Urutkan tahap terbentuknya buah hingga menjadi tanaman baru pada tumbuhan berbunga.",
+    "options": [
+      "Bunga berkembang menjadi buah berisi biji",
+      "Serbuk sari menempel di kepala putik",
+      "Biji jatuh ke tanah yang lembap dan berkecambah"
+    ],
+    "answer": "Serbuk sari menempel di kepala putik,Bunga berkembang menjadi buah berisi biji,Biji jatuh ke tanah yang lembap dan berkecambah",
+    "hint": "Penyerbukan terjadi dahulu sebelum buah dan biji terbentuk.",
+    "explanation": "Setelah penyerbukan berhasil, bunga menghasilkan buah dan biji yang dapat tumbuh menjadi tanaman baru.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
+  },
+  {
+    "id": "ipas-B-01-q17",
+    "skill_id": "ipas-B-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Zaid meletakkan dua tanaman sejenis di tempat berbeda. Tanaman pertama di halaman terang, sedangkan tanaman kedua di dalam lemari gelap selama sepekan meski tetap disiram. Mengapa daun tanaman kedua tampak pucat dan batangnya lemah?",
+    "audio_text": "Mengapa tanaman yang diletakkan di lemari gelap selama sepekan tampak pucat dan batangnya lemah meski tetap disiram?",
+    "options": [
+      "Tidak mendapat cahaya matahari sehingga gagal berfotosintesis",
+      "Kelebihan oksigen dari dalam lemari yang tertutup rapat",
+      "Akarnya tidak mampu menyerap air di tempat gelap",
+      "Batangnya berubah menjadi akar serabut yang tipis"
+    ],
+    "answer": "Tidak mendapat cahaya matahari sehingga gagal berfotosintesis",
+    "hint": "Air saja tidak cukup jika sumber energi matahari tidak ada.",
+    "explanation": "Tanpa cahaya matahari, klorofil tidak dapat mengolah air dan karbon dioksida menjadi energi makanan sehingga daun menguning dan lemah.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
+  },
+  {
+    "id": "ipas-B-01-q18",
+    "skill_id": "ipas-B-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Dalam percobaan memotong tangkai seledri lalu merendamnya di air berwarna merah selama dua jam, bagian dalam batang tampak bergaris merah. Percobaan ini membuktikan bahwa ...",
+    "audio_text": "Dalam percobaan merendam tangkai seledri di air berwarna merah, bagian dalam batang tampak bergaris merah. Hal ini membuktikan apa?",
+    "options": [
+      "Di dalam batang terdapat pembuluh yang menyalurkan air ke atas",
+      "Daun seledri mengubah air merah menjadi zat klorofil",
+      "Akar seledri menghasilkan warna merah alami",
+      "Bunga seledri menyerap warna dari udara sekitar"
+    ],
+    "answer": "Di dalam batang terdapat pembuluh yang menyalurkan air ke atas",
+    "hint": "Air berwarna ikut naik sepanjang saluran halus di dalam batang.",
+    "explanation": "Pembuluh kayu (xilem) di dalam batang bertugas mengangkut air dan mineral terlarut dari bawah menuju daun.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
+  },
+  {
+    "id": "ipas-B-01-q19",
+    "skill_id": "ipas-B-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan ciri khusus bagian tumbuhan berikut dengan tujuan adaptasinya!",
+    "audio_text": "Pasangkan ciri khusus bagian tumbuhan berikut dengan tujuan adaptasinya.",
+    "options": [
+      "Daun kaktus berbentuk duri=Mengurangi penguapan di gurun kering",
+      "Akar gantung pohon beringin=Membantu bernapas dan menopang dahan",
+      "Sulur tanaman mentimun=Memanjat agar daun mendapat sinar matahari",
+      "Daun lebar tanaman teratai=Mempercepat penguapan di perairan"
+    ],
+    "answer": "Daun kaktus berbentuk duri=Mengurangi penguapan di gurun kering|Akar gantung pohon beringin=Membantu bernapas dan menopang dahan|Sulur tanaman mentimun=Memanjat agar daun mendapat sinar matahari|Daun lebar tanaman teratai=Mempercepat penguapan di perairan",
+    "hint": "Sesuaikan bentuk khusus tumbuhan dengan tempat hidupnya di gurun, air, atau semak.",
+    "explanation": "Allah menciptakan bentuk khusus pada tumbuhan agar mampu menyesuaikan diri dan bertahan hidup di lingkungannya.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
+  },
+  {
+    "id": "ipas-B-01-q20",
+    "skill_id": "ipas-B-01-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan proses fotosintesis dari masuknya bahan baku hingga pelepasan hasilnya!",
+    "audio_text": "Urutkan proses fotosintesis dari masuknya bahan baku hingga pelepasan hasilnya.",
+    "options": [
+      "Klorofil daun menyerap energi cahaya matahari",
+      "Akar menyerap air dan stomata mengambil karbon dioksida",
+      "Daun mengedarkan gula makanan ke seluruh tumbuhan",
+      "Gas oksigen dilepaskan ke udara melalui stomata"
+    ],
+    "answer": "Akar menyerap air dan stomata mengambil karbon dioksida,Klorofil daun menyerap energi cahaya matahari,Daun mengedarkan gula makanan ke seluruh tumbuhan,Gas oksigen dilepaskan ke udara melalui stomata",
+    "hint": "Bahan masuk terlebih dahulu, diolah memakai cahaya, lalu makanan diedarkan dan oksigen dilepas.",
+    "explanation": "Air dan karbon dioksida diolah dengan bantuan cahaya matahari di klorofil menjadi gula makanan dan oksigen.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   }
 ]

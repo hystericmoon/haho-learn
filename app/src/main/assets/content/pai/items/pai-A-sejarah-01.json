@@ -6,7 +6,12 @@
     "type": "mcq",
     "prompt": "Siapakah manusia pertama sekaligus nabi pertama yang diciptakan Allah?",
     "audio_text": "Siapakah manusia pertama sekaligus nabi pertama yang diciptakan Allah? Pilih: Nabi Adam, Nabi Nuh, Nabi Ibrahim, atau Nabi Musa.",
-    "options": ["Nabi Adam", "Nabi Nuh", "Nabi Ibrahim", "Nabi Musa"],
+    "options": [
+      "Nabi Adam",
+      "Nabi Nuh",
+      "Nabi Ibrahim",
+      "Nabi Musa"
+    ],
     "answer": "Nabi Adam",
     "hint": "Beliau adalah bapak seluruh umat manusia.",
     "explanation": "Nabi Adam alaihissalam adalah manusia pertama dan nabi pertama yang diciptakan Allah.",
@@ -19,7 +24,12 @@
     "type": "mcq",
     "prompt": "Allah menciptakan Nabi Adam a.s. dari ...",
     "audio_text": "Allah menciptakan Nabi Adam dari apa? Pilih: Tanah, Api, Cahaya, atau Batu bara.",
-    "options": ["Tanah", "Api", "Cahaya", "Batu bara"],
+    "options": [
+      "Tanah",
+      "Api",
+      "Cahaya",
+      "Batu bara"
+    ],
     "answer": "Tanah",
     "hint": "Malaikat dari cahaya, sedangkan Nabi Adam dari tanah.",
     "explanation": "Allah menciptakan Nabi Adam a.s. dari tanah liat dengan kekuasaan-Nya.",
@@ -50,7 +60,12 @@
     "type": "mcq",
     "prompt": "Nabi terakhir yang diutus Allah untuk seluruh umat manusia adalah ...",
     "audio_text": "Nabi terakhir yang diutus Allah untuk seluruh umat manusia adalah siapa? Pilih: Nabi Muhammad, Nabi Isa, Nabi Daud, atau Nabi Yusuf.",
-    "options": ["Nabi Muhammad", "Nabi Isa", "Nabi Daud", "Nabi Yusuf"],
+    "options": [
+      "Nabi Muhammad",
+      "Nabi Isa",
+      "Nabi Daud",
+      "Nabi Yusuf"
+    ],
     "answer": "Nabi Muhammad",
     "hint": "Beliau penerima wahyu Al-Qur'an dan teladan terbaik kita.",
     "explanation": "Nabi Muhammad saw. adalah penutup para nabi dan rasul.",
@@ -63,7 +78,12 @@
     "type": "mcq",
     "prompt": "Di kota manakah Nabi Muhammad saw. dilahirkan?",
     "audio_text": "Di kota manakah Nabi Muhammad dilahirkan? Pilih: Makkah, Jakarta, Mesir, atau Yaman.",
-    "options": ["Makkah", "Jakarta", "Mesir", "Yaman"],
+    "options": [
+      "Makkah",
+      "Jakarta",
+      "Mesir",
+      "Yaman"
+    ],
     "answer": "Makkah",
     "hint": "Kota tempat berdirinya Ka'bah.",
     "explanation": "Nabi Muhammad saw. lahir di kota Makkah.",
@@ -148,7 +168,12 @@
     "type": "mcq",
     "prompt": "Siapakah kakek Nabi Muhammad saw. yang mengasuh beliau dengan penuh kasih sayang setelah ibunya wafat?",
     "audio_text": "Siapakah kakek Nabi Muhammad yang mengasuh beliau setelah ibunya wafat? Pilih: Abdul Muthalib, Abu Lahab, Abu Jahal, atau Firaun.",
-    "options": ["Abdul Muthalib", "Abu Lahab", "Abu Jahal", "Firaun"],
+    "options": [
+      "Abdul Muthalib",
+      "Abu Lahab",
+      "Abu Jahal",
+      "Firaun"
+    ],
     "answer": "Abdul Muthalib",
     "hint": "Setelah kakeknya wafat, beliau diasuh pamannya Abu Thalib.",
     "explanation": "Kakek Nabi Muhammad saw. bernama Abdul Muthalib yang sangat menyayangi cucunya.",
@@ -170,7 +195,13 @@
     "answer": "Berkata apa adanya dan mengembalikan barang temuan",
     "hint": "Orang jujur dipercaya teman dan dicintai Allah.",
     "explanation": "Berkata jujur dan mengembalikan barang milik orang lain adalah cerminan sifat Al-Amin.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-A-sejarah-01-q12",
@@ -292,7 +323,13 @@
     "answer": "Menjaganya baik-baik dan mengembalikannya utuh",
     "hint": "Amanah berarti menjaga kepercayaan orang lain.",
     "explanation": "Menjaga titipan dengan baik dan mengembalikannya utuh meneladani sifat amanah Rasulullah saw.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-A-sejarah-01-q19",

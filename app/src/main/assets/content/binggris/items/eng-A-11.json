@@ -213,7 +213,13 @@
     "answer": "I wear a blue T-shirt",
     "hint": "Wear artinya memakai dan T-shirt artinya kaus.",
     "explanation": "I wear a blue T-shirt artinya Saya memakai kaus biru.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "blue",
+      "badge_text": "Colors",
+      "subtitle": "Warna dalam Bahasa Inggris"
+    }
   },
   {
     "id": "eng-A-11-q13",
@@ -284,7 +290,13 @@
     "answer": "He,wears,a red hat",
     "hint": "Mulai dengan He lalu wears.",
     "explanation": "Kalimat yang benar adalah He wears a red hat.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "red",
+      "badge_text": "Colors",
+      "subtitle": "Warna dalam Bahasa Inggris"
+    }
   },
   {
     "id": "eng-A-11-q17",

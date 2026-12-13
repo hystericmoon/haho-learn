@@ -6,11 +6,22 @@
     "type": "mcq",
     "prompt": "Asmaul Husna \"Al-Malik\" artinya Allah Maha ...",
     "audio_text": "Asmaul Husna Al-Malik artinya Allah Maha apa? Pilih: Merajai, Mengetahui, Mendengar, atau Melihat.",
-    "options": ["Merajai", "Mengetahui", "Mendengar", "Melihat"],
+    "options": [
+      "Merajai",
+      "Mengetahui",
+      "Mendengar",
+      "Melihat"
+    ],
     "answer": "Merajai",
     "hint": "Allah adalah Raja yang menguasai seluruh langit dan bumi.",
     "explanation": "Al-Malik berarti Allah Maha Merajai dan Penguasa mutlak atas seluruh alam semesta.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-B-akidah-03-q2",
@@ -19,11 +30,22 @@
     "type": "mcq",
     "prompt": "Asmaul Husna \"Al-Aziz\" artinya Allah Maha ...",
     "audio_text": "Asmaul Husna Al-Aziz artinya Allah Maha apa? Pilih: Mulia dan Perkasa, Lemah, Mengantuk, atau Terbatas.",
-    "options": ["Mulia dan Perkasa", "Lemah", "Mengantuk", "Terbatas"],
+    "options": [
+      "Mulia dan Perkasa",
+      "Lemah",
+      "Mengantuk",
+      "Terbatas"
+    ],
     "answer": "Mulia dan Perkasa",
     "hint": "Tidak ada satu makhluk pun yang mampu mengalahkan kekuasaan Allah.",
     "explanation": "Al-Aziz berarti Allah Maha Mulia dan Maha Perkasa, pemilik segala kemuliaan.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-B-akidah-03-q3",
@@ -41,7 +63,13 @@
     "answer": "Segala kekurangan dan sifat tercela",
     "hint": "Allah sempurna dan bersih dari segala cacat atau sekutu.",
     "explanation": "Al-Quddus artinya Allah Mahasuci dari segala kekurangan, aib, dan sifat yang tidak layak bagi keagungan-Nya.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-B-akidah-03-q4",
@@ -59,7 +87,13 @@
     "answer": "Pemberi Keselamatan dan Sejahtera",
     "hint": "Ucapan salam sesama muslim berasal dari akar kata yang sama.",
     "explanation": "As-Salam berarti Allah Mahasejahtera dari segala kekurangan serta Maha Pemberi keselamatan bagi hamba-Nya.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-B-akidah-03-q5",
@@ -77,7 +111,13 @@
     "answer": "Pemberi Keamanan",
     "hint": "Dari Allah datang rasa aman dan ketenangan hati.",
     "explanation": "Al-Mu'min berarti Allah Maha Pemberi rasa aman dan memelihara hamba-Nya dari rasa takut.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-B-akidah-03-q6",
@@ -95,7 +135,13 @@
     "answer": "Kebersihan badan, hati, dan tempat salat",
     "hint": "Al-Quddus berkaitan erat dengan kesucian lahir dan batin.",
     "explanation": "Mengimani Al-Quddus mendorong kita membersihkan diri dari hadas, najis, serta menjaga kebersihan hati dari iri dan dengki.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-B-akidah-03-q7",
@@ -113,7 +159,13 @@
     "answer": "Membuat teman merasa aman dan tidak mengganggu mereka",
     "hint": "Seorang mukmin sejati membuat orang lain aman dari gangguan tangan dan lisannya.",
     "explanation": "Menjaga keamanan teman dan tidak melakukan perundungan adalah teladan nyata dari iman kepada Al-Mu'min.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-B-akidah-03-q8",
@@ -122,11 +174,22 @@
     "type": "mcq",
     "prompt": "Menebar ucapan salam dan mendamaikan dua teman yang bertengkar merupakan wujud meneladani Asmaul Husna ...",
     "audio_text": "Menebar ucapan salam dan mendamaikan dua teman yang bertengkar merupakan wujud meneladani Asmaul Husna apa? Pilih: As-Salam, Al-Malik, Al-Khaliq, atau Al-Basir.",
-    "options": ["As-Salam", "Al-Malik", "Al-Khaliq", "Al-Basir"],
+    "options": [
+      "As-Salam",
+      "Al-Malik",
+      "Al-Khaliq",
+      "Al-Basir"
+    ],
     "answer": "As-Salam",
     "hint": "Mengajak kepada kedamaian dan keselamatan.",
     "explanation": "Menjaga kedamaian, mengucapkan salam, dan mendamaikan perselisihan meneladani makna As-Salam.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-B-akidah-03-q9",
@@ -162,7 +225,13 @@
     "answer": "Tegar membela kebenaran dan tidak minder saat beribadah",
     "hint": "Kemuliaan sejati diraih dengan ketaatan kepada Allah, bukan kesombongan.",
     "explanation": "Meneladani Al-Aziz berarti menjaga kehormatan diri, percaya diri dalam kebenaran, dan hanya memohon kemuliaan kepada Allah.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-B-akidah-03-q11",
@@ -198,7 +267,13 @@
     "answer": "Memimpin dengan adil, mengendalikan diri dari amarah, dan bertanggung jawab",
     "hint": "Kendalikan hawa nafsu agar mampu bersikap adil.",
     "explanation": "Meneladani Al-Malik dimulai dari mampu menguasai hawa nafsu sendiri serta bersikap adil ketika diberi amanah.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-B-akidah-03-q13",
@@ -216,7 +291,13 @@
     "answer": "Al-Malik=Maha Merajai|Al-Aziz=Maha Mulia dan Perkasa|Al-Quddus=Mahasuci|As-Salam=Maha Pemberi Keselamatan",
     "hint": "Ingat arti masing-masing nama mulia Allah.",
     "explanation": "Al-Malik Maha Merajai, Al-Aziz Maha Mulia dan Perkasa, Al-Quddus Mahasuci, dan As-Salam Maha Pemberi Keselamatan.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-B-akidah-03-q14",
@@ -233,7 +314,13 @@
     "answer": "Al-Quddus=Menjaga kebersihan pakaian dan kesucian hati|As-Salam=Menebarkan salam dan hidup rukun tanpa bertengkar|Al-Mu'min=Melindungi adik dan tidak melakukan perundungan",
     "hint": "Quddus terkait suci, Salam terkait damai, dan Mu'min terkait rasa aman.",
     "explanation": "Setiap Asmaul Husna membimbing akhlak kita agar suci hati, cinta damai, dan memberi rasa aman.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-B-akidah-03-q15",
@@ -268,7 +355,13 @@
     "answer": "Mengawali dengan memuji Allah melalui Asmaul Husna,Mengucapkan tujuan doa dengan rendah hati,Menutup doa dengan selawat dan hamdalah",
     "hint": "Pujilah Allah terlebih dahulu sebelum memohon hajatmu.",
     "explanation": "Allah memerintahkan kita berdoa dengan menyebut Asmaul Husna, memohon dengan khusyuk, lalu menutup dengan selawat dan hamdalah.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-B-akidah-03-q17",
@@ -286,7 +379,13 @@
     "answer": "Mengimaninya sesuai Al-Qur'an dan Sunnah tanpa menyamakan Allah dengan makhluk",
     "hint": "Tidak ada sesuatu pun yang serupa dengan Allah.",
     "explanation": "Ahlus Sunnah menetapkan nama dan sifat Allah sebagaimana termaktub dalam Al-Qur'an dan Sunnah, sambil menyucikan-Nya dari penyerupaan dengan makhluk.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-B-akidah-03-q18",
@@ -321,7 +420,13 @@
     "answer": "Memohon perlindungan saat takut=Ya Mu'min|Memohon keselamatan dalam perjalanan=Ya Salam|Memohon keteguhan saat menghadapi kesulitan=Ya Aziz",
     "hint": "Sesuaikan isi doa dengan makna Al-Mu'min, As-Salam, dan Al-Aziz.",
     "explanation": "Menyebut Asmaul Husna yang sesuai dengan isi doa adalah adab berdoa yang diajarkan Al-Qur'an.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-B-akidah-03-q20",
@@ -330,10 +435,21 @@
     "type": "order",
     "prompt": "Urutkan empat Asmaul Husna sesuai urutan kemunculannya dalam Surah Al-Hasyr ayat 23!",
     "audio_text": "Urutkan empat Asmaul Husna sesuai urutan kemunculannya dalam Surah Al-Hasyr ayat 23: As-Salam, Al-Malik, Al-Mu'min, Al-Quddus.",
-    "options": ["As-Salam", "Al-Malik", "Al-Mu'min", "Al-Quddus"],
+    "options": [
+      "As-Salam",
+      "Al-Malik",
+      "Al-Mu'min",
+      "Al-Quddus"
+    ],
     "answer": "Al-Malik,Al-Quddus,As-Salam,Al-Mu'min",
     "hint": "Ingat bacaan Al-Malikul Quddusus Salamul Mu'min.",
     "explanation": "Dalam Surah Al-Hasyr ayat 23 urutannya adalah Al-Malik, Al-Quddus, As-Salam, Al-Mu'min (lalu Al-Muhaimin dan Al-Aziz).",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   }
 ]

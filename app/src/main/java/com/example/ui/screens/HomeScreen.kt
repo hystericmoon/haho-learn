@@ -82,6 +82,7 @@ import com.example.data.model.CurriculumElement
 import com.example.data.model.CurriculumTopic
 import com.example.data.update.UpdateCheckResult
 import com.example.ui.HomeUiState
+import com.example.ui.UpcomingTopicItem
 import androidx.compose.material.icons.rounded.Hearing
 import androidx.compose.material.icons.rounded.People
 import androidx.compose.runtime.mutableStateOf
@@ -159,6 +160,14 @@ fun HomeScreen(
     onStartAdventureStop: (AdventureStop) -> Unit,
     onSpeakAdventureStory: (List<String>) -> Unit,
     onStartSpacedReview: () -> Unit,
+    onStartDailyMission: () -> Unit = {},
+    onStartMistakeReview: () -> Unit = {},
+    onOpenFlashcards: () -> Unit = {},
+    onOpenTracing: () -> Unit = {},
+    onOpenSpeaking: () -> Unit = {},
+    onOpenScrapbook: () -> Unit = {},
+    onOpenCoPlay: () -> Unit = {},
+    onLaunchPinnedTopic: (UpcomingTopicItem) -> Unit = {},
     onOpenPhonicsStudio: (PhonicsMode) -> Unit,
     onSwitchChild: (Long) -> Unit,
     onCreateChild: (String, Int, String, String, PaperBuddy) -> Unit,
@@ -432,12 +441,25 @@ fun HomeScreen(
                                 onSpeakStory = onSpeakAdventureStory,
                                 onStartSpacedReview = onStartSpacedReview,
                                 compactHero = shortScreen,
+                                quickActionStrip = {
+                                    DailyStudioQuickStrip(
+                                        dailyMissionDone = state.dailyMissionCompletedToday,
+                                        dailyStreakDays = state.dailyStreakDays,
+                                        mistakeCount = state.mistakeCount,
+                                        pinnedTopics = state.pinnedTopics,
+                                        onStartDailyMission = onStartDailyMission,
+                                        onStartMistakeReview = onStartMistakeReview,
+                                        onOpenFlashcards = onOpenFlashcards,
+                                        onOpenTracing = onOpenTracing,
+                                        onOpenSpeaking = onOpenSpeaking,
+                                        onOpenScrapbook = onOpenScrapbook,
+                                        onOpenCoPlay = onOpenCoPlay,
+                                        onLaunchPinnedTopic = onLaunchPinnedTopic
+                                    )
+                                },
                                 modifier = Modifier.weight(1f)
                             )
                         } else {
-                            val isLanguageSubject = state.activeSubject == SubjectKey.BINDONESIA ||
-                                state.activeSubject == SubjectKey.BINGGRIS
-                            val hasQuickStrip = state.dueReviewSkills.isNotEmpty() || isLanguageSubject
                             SubjectBoard(
                                 state = state,
                                 elements = visibleElements,
@@ -445,20 +467,32 @@ fun HomeScreen(
                                 hasGradeScopeToggle = hasExactGradeTopics && hasOtherGradeInFase,
                                 decodeStrokes = decodeStrokes,
                                 showHeader = true,
-                                quickActionStrip = if (hasQuickStrip) {
-                                    {
-                                        Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                                            UlangPintarBanner(
-                                                dueCount = state.dueReviewSkills.size,
-                                                onStartSpacedReview = onStartSpacedReview
-                                            )
-                                            ContextualPhonicsBanner(
-                                                subject = state.activeSubject,
-                                                onOpenPhonics = onOpenPhonicsStudio
-                                            )
-                                        }
+                                quickActionStrip = {
+                                    Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                                        DailyStudioQuickStrip(
+                                            dailyMissionDone = state.dailyMissionCompletedToday,
+                                            dailyStreakDays = state.dailyStreakDays,
+                                            mistakeCount = state.mistakeCount,
+                                            pinnedTopics = state.pinnedTopics,
+                                            onStartDailyMission = onStartDailyMission,
+                                            onStartMistakeReview = onStartMistakeReview,
+                                            onOpenFlashcards = onOpenFlashcards,
+                                            onOpenTracing = onOpenTracing,
+                                            onOpenSpeaking = onOpenSpeaking,
+                                            onOpenScrapbook = onOpenScrapbook,
+                                            onOpenCoPlay = onOpenCoPlay,
+                                            onLaunchPinnedTopic = onLaunchPinnedTopic
+                                        )
+                                        UlangPintarBanner(
+                                            dueCount = state.dueReviewSkills.size,
+                                            onStartSpacedReview = onStartSpacedReview
+                                        )
+                                        ContextualPhonicsBanner(
+                                            subject = state.activeSubject,
+                                            onOpenPhonics = onOpenPhonicsStudio
+                                        )
                                     }
-                                } else null,
+                                },
                                 onSelectElement = onSelectElement,
                                 onToggleShowAllFase = onToggleShowAllFase,
                                 onStartTopic = onStartTopic,
@@ -513,14 +547,21 @@ fun HomeScreen(
                                         onSpeakStory = onSpeakAdventureStory,
                                         onStartSpacedReview = onStartSpacedReview,
                                         compactHero = shortScreen,
+                                        quickActionStrip = {
+                                            DailyStudioQuickStrip(
+                                                dailyMissionDone = state.dailyMissionCompletedToday,
+                                                dailyStreakDays = state.dailyStreakDays,
+                                                mistakeCount = state.mistakeCount,
+                                                onStartDailyMission = onStartDailyMission,
+                                                onStartMistakeReview = onStartMistakeReview,
+                                                onOpenFlashcards = onOpenFlashcards
+                                            )
+                                        },
                                         modifier = Modifier
                                             .weight(1f)
                                             .padding(horizontal = 14.dp)
                                     )
                                 } else {
-                                    val isLanguageSubject = state.activeSubject == SubjectKey.BINDONESIA ||
-                                        state.activeSubject == SubjectKey.BINGGRIS
-                                    val hasQuickStrip = state.dueReviewSkills.isNotEmpty() || isLanguageSubject
                                     SubjectBoard(
                                         state = state,
                                         elements = visibleElements,
@@ -528,20 +569,32 @@ fun HomeScreen(
                                         hasGradeScopeToggle = hasExactGradeTopics && hasOtherGradeInFase,
                                         decodeStrokes = decodeStrokes,
                                         showHeader = false,
-                                        quickActionStrip = if (hasQuickStrip) {
-                                            {
-                                                Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                                                    UlangPintarBanner(
-                                                        dueCount = state.dueReviewSkills.size,
-                                                        onStartSpacedReview = onStartSpacedReview
-                                                    )
-                                                    ContextualPhonicsBanner(
-                                                        subject = state.activeSubject,
-                                                        onOpenPhonics = onOpenPhonicsStudio
-                                                    )
-                                                }
+                                        quickActionStrip = {
+                                            Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                                                DailyStudioQuickStrip(
+                                                    dailyMissionDone = state.dailyMissionCompletedToday,
+                                                    dailyStreakDays = state.dailyStreakDays,
+                                                    mistakeCount = state.mistakeCount,
+                                                    pinnedTopics = state.pinnedTopics,
+                                                    onStartDailyMission = onStartDailyMission,
+                                                    onStartMistakeReview = onStartMistakeReview,
+                                                    onOpenFlashcards = onOpenFlashcards,
+                                                    onOpenTracing = onOpenTracing,
+                                                    onOpenSpeaking = onOpenSpeaking,
+                                                    onOpenScrapbook = onOpenScrapbook,
+                                                    onOpenCoPlay = onOpenCoPlay,
+                                                    onLaunchPinnedTopic = onLaunchPinnedTopic
+                                                )
+                                                UlangPintarBanner(
+                                                    dueCount = state.dueReviewSkills.size,
+                                                    onStartSpacedReview = onStartSpacedReview
+                                                )
+                                                ContextualPhonicsBanner(
+                                                    subject = state.activeSubject,
+                                                    onOpenPhonics = onOpenPhonicsStudio
+                                                )
                                             }
-                                        } else null,
+                                        },
                                         resumeHero = recommendedResumeEntry?.let { entry ->
                                             {
                                                 ResumeLearningHeroCard(

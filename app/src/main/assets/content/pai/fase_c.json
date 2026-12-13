@@ -181,6 +181,21 @@
             }
           ],
           "items_file": "items/pai-C-akhlak-01.json"
+        },
+        {
+          "id": "pai-C-adab-01",
+          "title": "Menjaga Lisan, Peduli, dan Rendah Hati",
+          "kelas": 6,
+          "order": 13,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-C-adab-01-s1",
+              "desc": "Memilih sikap menjaga lisan dari ghibah dan celaan, peduli sesama, serta rendah hati dalam pergaulan sehari-hari",
+              "activity_type": "scenario"
+            }
+          ],
+          "items_file": "items/pai-C-adab-01.json"
         }
       ]
     },

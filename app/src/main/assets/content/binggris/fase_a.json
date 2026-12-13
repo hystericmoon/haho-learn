@@ -178,6 +178,34 @@
             }
           ],
           "items_file": "items/eng-A-12.json"
+        },
+        {
+          "id": "eng-A-read-01",
+          "title": "Reading: Good Morning, Class!",
+          "kelas": 1,
+          "order": 13,
+          "skills": [
+            {
+              "id": "eng-A-read-01-s1",
+              "desc": "Membaca cerita dan dialog pendek tentang sapaan pagi, warna, angka, dan benda di kelas dalam bahasa Inggris",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/eng-A-read-01.json"
+        },
+        {
+          "id": "eng-A-read-02",
+          "title": "Reading: At the Fruit Stall",
+          "kelas": 2,
+          "order": 14,
+          "skills": [
+            {
+              "id": "eng-A-read-02-s1",
+              "desc": "Membaca cerita dan dialog pendek tentang buah-buahan, keluarga, serta ungkapan suka dalam bahasa Inggris",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/eng-A-read-02.json"
         }
       ]
     }

@@ -1,0 +1,128 @@
+{
+  "id": "eng-A-read-01",
+  "skill_id": "eng-A-read-01-s1",
+  "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+  "title": "Good Morning, Class!",
+  "scene": "classroom",
+  "audio_text": "It is Monday morning. Raka walks into his classroom with a blue bag. \"Good morning, Ibu Nina!\" says Raka. \"Good morning, Raka,\" says his teacher kindly. Raka sits at his desk. He opens his bag and takes out two red pencils and one green book. \"Ready to learn!\" says Raka happily.",
+  "paragraphs": [
+    "It is Monday morning. Raka walks into his classroom with a blue bag.",
+    "\"Good morning, Ibu Nina!\" says Raka. \"Good morning, Raka,\" says his teacher kindly.",
+    "Raka sits at his desk. He opens his bag and takes out two red pencils and one green book.",
+    "\"Ready to learn!\" says Raka happily."
+  ],
+  "vocabulary": [
+    {
+      "word": "morning",
+      "meaning": "pagi hari"
+    },
+    {
+      "word": "classroom",
+      "meaning": "ruang kelas"
+    },
+    {
+      "word": "teacher",
+      "meaning": "guru"
+    },
+    {
+      "word": "desk",
+      "meaning": "meja belajar"
+    },
+    {
+      "word": "pencils",
+      "meaning": "pensil (lebih dari satu)"
+    }
+  ],
+  "questions": [
+    {
+      "id": "eng-A-read-01-q1",
+      "skill_id": "eng-A-read-01-s1",
+      "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+      "type": "mcq",
+      "prompt": "When does Raka walk into his classroom?",
+      "audio_text": "When does Raka walk into his classroom? Choose: Monday morning, Sunday night, Friday afternoon, or Saturday evening.",
+      "options": [
+        "Monday morning",
+        "Sunday night",
+        "Friday afternoon",
+        "Saturday evening"
+      ],
+      "answer": "Monday morning",
+      "hint": "Look at the first sentence of the story.",
+      "explanation": "Kalimat pertama menyebutkan bahwa cerita terjadi pada Senin pagi (Monday morning).",
+      "difficulty": 1
+    },
+    {
+      "id": "eng-A-read-01-q2",
+      "skill_id": "eng-A-read-01-s1",
+      "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+      "type": "mcq",
+      "prompt": "What color is Raka's bag?",
+      "audio_text": "What color is Raka's bag? Choose: Blue, Red, Green, or Yellow.",
+      "options": [
+        "Blue",
+        "Red",
+        "Green",
+        "Yellow"
+      ],
+      "answer": "Blue",
+      "hint": "Check the color of his bag in the first paragraph.",
+      "explanation": "Tas Raka berwarna biru (a blue bag).",
+      "difficulty": 1
+    },
+    {
+      "id": "eng-A-read-01-q3",
+      "skill_id": "eng-A-read-01-s1",
+      "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+      "type": "mcq",
+      "prompt": "What does Raka say to Ibu Nina?",
+      "audio_text": "What does Raka say to Ibu Nina? Choose: Good morning, Ibu Nina!, Good night, Ibu Nina!, Goodbye, Ibu Nina!, or See you later!.",
+      "options": [
+        "Good morning, Ibu Nina!",
+        "Good night, Ibu Nina!",
+        "Goodbye, Ibu Nina!",
+        "See you later!"
+      ],
+      "answer": "Good morning, Ibu Nina!",
+      "hint": "Read the greeting in the second paragraph.",
+      "explanation": "Raka menyapa gurunya dengan santun menggunakan ungkapan \"Good morning, Ibu Nina!\" yang berarti \"Selamat pagi, Ibu Nina!\".",
+      "difficulty": 1
+    },
+    {
+      "id": "eng-A-read-01-q4",
+      "skill_id": "eng-A-read-01-s1",
+      "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+      "type": "mcq",
+      "prompt": "How many red pencils does Raka take out?",
+      "audio_text": "How many red pencils does Raka take out? Choose: Two, One, Four, or Five.",
+      "options": [
+        "Two",
+        "One",
+        "Four",
+        "Five"
+      ],
+      "answer": "Two",
+      "hint": "Count the pencils in the third paragraph.",
+      "explanation": "Raka mengeluarkan dua pensil merah (two red pencils).",
+      "difficulty": 2
+    },
+    {
+      "id": "eng-A-read-01-q5",
+      "skill_id": "eng-A-read-01-s1",
+      "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+      "type": "mcq",
+      "prompt": "What color is Raka's book?",
+      "audio_text": "What color is Raka's book? Choose: Green, Black, White, or Orange.",
+      "options": [
+        "Green",
+        "Black",
+        "White",
+        "Orange"
+      ],
+      "answer": "Green",
+      "hint": "Read the end of the third paragraph.",
+      "explanation": "Buku yang dikeluarkan Raka berwarna hijau (one green book).",
+      "difficulty": 2
+    }
+  ]
+}

@@ -15,7 +15,13 @@
     "answer": "membaca buku komik",
     "hint": "Kata 'reading' berasal dari 'read' yang berarti membaca.",
     "explanation": "'I am reading a comic book' berarti 'Aku sedang membaca buku komik'.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "mint",
+      "badge_text": "Classroom",
+      "subtitle": "Benda di Kelas"
+    }
   },
   {
     "id": "eng-B-07-q2",
@@ -140,7 +146,13 @@
     "answer": "menyapu kelas",
     "hint": "'Sweeping' berarti menyapu dengan sapu.",
     "explanation": "'Sweeping the classroom' berarti sedang menyapu ruang kelas.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "mint",
+      "badge_text": "Classroom",
+      "subtitle": "Benda di Kelas"
+    }
   },
   {
     "id": "eng-B-07-q9",
@@ -353,6 +365,12 @@
     "answer": "Ibu Sari",
     "hint": "Perhatikan kalimat terakhir pada kata 'sitting on a bench and drinking water'.",
     "explanation": "Ibu Sari sedang duduk di bangku ('sitting on a bench') dan minum air ('drinking water').",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "sky",
+      "badge_text": "Greetings",
+      "subtitle": "Sapaan Santun"
+    }
   }
 ]

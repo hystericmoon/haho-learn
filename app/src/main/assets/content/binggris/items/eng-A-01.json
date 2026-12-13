@@ -5,12 +5,23 @@
     "cp_ref": "046/H/KR/2025:eng-A-menyimak",
     "type": "mcq",
     "prompt": "Saat bertemu Ibu Guru pada pagi hari di sekolah, sapaan bahasa Inggris yang tepat adalah ...",
-    "audio_text": "Good morning! How do you greet your teacher in the morning?",
-    "options": ["Good morning!", "Good night!", "Goodbye!", "See you tomorrow!"],
+    "audio_text": "Saat bertemu Ibu Guru pada pagi hari di sekolah, sapaan bahasa Inggris yang tepat adalah apa? Pilih: Good morning!, Good night!, Goodbye!, atau See you tomorrow!.",
+    "options": [
+      "Good morning!",
+      "Good night!",
+      "Goodbye!",
+      "See you tomorrow!"
+    ],
     "answer": "Good morning!",
     "hint": "Morning berarti pagi hari.",
     "explanation": "Good morning artinya Selamat pagi! Digunakan untuk menyapa di pagi hari.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "sky",
+      "badge_text": "Greetings",
+      "subtitle": "Sapaan Santun"
+    }
   },
   {
     "id": "eng-A-01-q2",
@@ -36,7 +47,12 @@
     "type": "order",
     "prompt": "Urutkan angka bahasa Inggris ini dari yang terkecil ke terbesar!",
     "audio_text": "Order the numbers from smallest to largest: Three, One, Four, Two.",
-    "options": ["Three", "One", "Four", "Two"],
+    "options": [
+      "Three",
+      "One",
+      "Four",
+      "Two"
+    ],
     "answer": "One,Two,Three,Four",
     "hint": "Mulai dari satu (One), dua (Two), tiga (Three), empat (Four).",
     "explanation": "Urutannya adalah One (1), Two (2), Three (3), Four (4).",
@@ -48,11 +64,323 @@
     "cp_ref": "046/H/KR/2025:eng-A-menyimak",
     "type": "mcq",
     "prompt": "Temanmu berkata: \"Thank you!\" Jawaban sopan dalam bahasa Inggris yang artinya \"Sama-sama\" adalah ...",
-    "audio_text": "Your friend says Thank you! What is the polite reply?",
-    "options": ["You are welcome", "Good evening", "I am seven", "Open the door"],
+    "audio_text": "Temanmu berkata Thank you! Jawaban sopan dalam bahasa Inggris yang artinya Sama-sama adalah apa? Pilih: You are welcome, Good evening, I am seven, atau Open the door.",
+    "options": [
+      "You are welcome",
+      "Good evening",
+      "I am seven",
+      "Open the door"
+    ],
     "answer": "You are welcome",
     "hint": "Ucapan balasan setelah seseorang berterima kasih.",
     "explanation": "Ketika teman mengucapkan \"Thank you\", kita membalas dengan \"You are welcome\" (Sama-sama).",
     "difficulty": 2
+  },
+  {
+    "id": "eng-A-01-q5",
+    "skill_id": "eng-A-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Sebelum tidur pada malam hari, ucapan bahasa Inggris yang kamu katakan kepada orang tua adalah ...",
+    "audio_text": "Sebelum tidur pada malam hari, ucapan bahasa Inggris yang tepat adalah apa? Pilih: Good night!, Good morning!, Good afternoon!, atau Hello!.",
+    "options": [
+      "Good night!",
+      "Good morning!",
+      "Good afternoon!",
+      "Hello!"
+    ],
+    "answer": "Good night!",
+    "hint": "Night berarti malam hari saat waktu tidur.",
+    "explanation": "Good night artinya Selamat tidur atau Selamat malam saat berpisah untuk tidur.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-01-q6",
+    "skill_id": "eng-A-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Warna daun dan rumput yang segar dalam bahasa Inggris adalah ...",
+    "audio_text": "Warna daun dan rumput yang segar dalam bahasa Inggris adalah apa? Pilih: Green, Red, Blue, atau Black.",
+    "options": [
+      "Green",
+      "Red",
+      "Blue",
+      "Black"
+    ],
+    "answer": "Green",
+    "hint": "Artinya hijau dalam bahasa Indonesia.",
+    "explanation": "Green artinya hijau, Red merah, Blue biru, dan Black hitam.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-01-q7",
+    "skill_id": "eng-A-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Arti kata bilangan \"Five\" dalam bahasa Indonesia adalah ...",
+    "audio_text": "Arti kata bilangan Five dalam bahasa Indonesia adalah apa? Pilih: Lima, Tiga, Tujuh, atau Sembilan.",
+    "options": [
+      "Lima",
+      "Tiga",
+      "Tujuh",
+      "Sembilan"
+    ],
+    "answer": "Lima",
+    "hint": "Hitung: one, two, three, four, five.",
+    "explanation": "Five artinya lima.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-01-q8",
+    "skill_id": "eng-A-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Setelah angka \"Seven\" (7), angka bahasa Inggris berikutnya adalah ...",
+    "audio_text": "Setelah angka Seven, angka bahasa Inggris berikutnya adalah apa? Pilih: Eight, Six, Nine, atau Ten.",
+    "options": [
+      "Eight",
+      "Six",
+      "Nine",
+      "Ten"
+    ],
+    "answer": "Eight",
+    "hint": "Angka delapan dalam bahasa Inggris.",
+    "explanation": "Setelah seven (7) adalah eight (8), lalu nine (9) dan ten (10).",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-01-q9",
+    "skill_id": "eng-A-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Arti kata warna \"White\" dalam bahasa Indonesia adalah ...",
+    "audio_text": "Arti kata warna White dalam bahasa Indonesia adalah apa? Pilih: Putih, Hitam, Hijau, atau Cokelat.",
+    "options": [
+      "Putih",
+      "Hitam",
+      "Hijau",
+      "Cokelat"
+    ],
+    "answer": "Putih",
+    "hint": "Seperti warna kapas atau kertas tulis yang bersih.",
+    "explanation": "White artinya putih, sedangkan Black artinya hitam.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-A-01-q10",
+    "skill_id": "eng-A-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Saat bel pulang berbunyi dan kamu berpamitan dengan teman, kamu berkata ...",
+    "audio_text": "Saat berpamitan pulang dengan teman, dalam bahasa Inggris kamu berkata apa? Pilih: Goodbye!, Good morning!, Thank you!, atau I am fine!.",
+    "options": [
+      "Goodbye!",
+      "Good morning!",
+      "Thank you!",
+      "I am fine!"
+    ],
+    "answer": "Goodbye!",
+    "hint": "Artinya selamat tinggal atau sampai jumpa.",
+    "explanation": "Goodbye artinya selamat tinggal dan dipakai saat berpisah.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-01-q11",
+    "skill_id": "eng-A-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Bilangan \"Ten\" dalam bahasa Indonesia berarti ...",
+    "audio_text": "Bilangan Ten dalam bahasa Indonesia berarti apa? Pilih: Sepuluh, Enam, Delapan, atau Empat.",
+    "options": [
+      "Sepuluh",
+      "Enam",
+      "Delapan",
+      "Empat"
+    ],
+    "answer": "Sepuluh",
+    "hint": "Jumlah seluruh jari di kedua tanganmu.",
+    "explanation": "Ten artinya sepuluh (10).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-01-q12",
+    "skill_id": "eng-A-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Warna buah jeruk dan wortel dalam bahasa Inggris disebut ...",
+    "audio_text": "Warna buah jeruk dan wortel dalam bahasa Inggris disebut apa? Pilih: Orange, Purple, Pink, atau White.",
+    "options": [
+      "Orange",
+      "Purple",
+      "Pink",
+      "White"
+    ],
+    "answer": "Orange",
+    "hint": "Namanya sama dengan nama buah jeruk dalam bahasa Inggris.",
+    "explanation": "Orange artinya jingga atau oranye.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-01-q13",
+    "skill_id": "eng-A-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan bilangan bahasa Inggris ini dengan artinya!",
+    "audio_text": "Pasangkan bilangan bahasa Inggris dengan artinya: Five, Six, dan Seven.",
+    "options": [
+      "Five=Lima",
+      "Six=Enam",
+      "Seven=Tujuh"
+    ],
+    "answer": "Five=Lima|Six=Enam|Seven=Tujuh",
+    "hint": "Urutannya lima, enam, lalu tujuh.",
+    "explanation": "Five = Lima, Six = Enam, dan Seven = Tujuh.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-01-q14",
+    "skill_id": "eng-A-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan nama warna dalam bahasa Inggris dengan artinya!",
+    "audio_text": "Pasangkan nama warna dengan artinya: Green, Black, dan White.",
+    "options": [
+      "Green=Hijau",
+      "Black=Hitam",
+      "White=Putih"
+    ],
+    "answer": "Green=Hijau|Black=Hitam|White=Putih",
+    "hint": "Ingat warna daun, malam gelap, dan awan cerah.",
+    "explanation": "Green = Hijau, Black = Hitam, dan White = Putih.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-01-q15",
+    "skill_id": "eng-A-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "order",
+    "prompt": "Urutkan angka bahasa Inggris ini dari yang terkecil ke terbesar!",
+    "audio_text": "Urutkan angka dari yang terkecil: Eight, Six, Nine, Seven.",
+    "options": [
+      "Eight",
+      "Six",
+      "Nine",
+      "Seven"
+    ],
+    "answer": "Six,Seven,Eight,Nine",
+    "hint": "Mulai dari enam (Six) sampai sembilan (Nine).",
+    "explanation": "Urutan yang benar adalah Six (6), Seven (7), Eight (8), Nine (9).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-A-01-q16",
+    "skill_id": "eng-A-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Arti sapaan \"Good afternoon!\" dalam bahasa Indonesia adalah ...",
+    "audio_text": "Arti sapaan Good afternoon! dalam bahasa Indonesia adalah apa? Pilih: Selamat siang, Selamat pagi, Selamat malam, atau Sampai jumpa.",
+    "options": [
+      "Selamat siang",
+      "Selamat pagi",
+      "Selamat malam",
+      "Sampai jumpa"
+    ],
+    "answer": "Selamat siang",
+    "hint": "Diucapkan setelah tengah hari hingga sore.",
+    "explanation": "Good afternoon artinya Selamat siang atau Selamat sore.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "sky",
+      "badge_text": "Greetings",
+      "subtitle": "Sapaan Santun"
+    }
+  },
+  {
+    "id": "eng-A-01-q17",
+    "skill_id": "eng-A-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Hitung dalam bahasa Inggris: Two plus three equals ...",
+    "audio_text": "Hitung dalam bahasa Inggris: Two plus three equals berapa? Pilih: Five, Four, Six, atau Seven.",
+    "options": [
+      "Five",
+      "Four",
+      "Six",
+      "Seven"
+    ],
+    "answer": "Five",
+    "hint": "Two adalah 2 dan three adalah 3.",
+    "explanation": "Dua ditambah tiga sama dengan lima, dalam bahasa Inggris disebut Five.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-A-01-q18",
+    "skill_id": "eng-A-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "mcq",
+    "prompt": "Siti bertemu temannya pada pukul tujuh malam. Sapaan bahasa Inggris yang paling tepat adalah ...",
+    "audio_text": "Siti bertemu temannya pada pukul tujuh malam. Sapaan yang tepat adalah apa? Pilih: Good evening!, Good morning!, Goodbye!, atau Good afternoon!.",
+    "options": [
+      "Good evening!",
+      "Good morning!",
+      "Goodbye!",
+      "Good afternoon!"
+    ],
+    "answer": "Good evening!",
+    "hint": "Evening digunakan saat menyapa pada sore menjelang malam.",
+    "explanation": "Good evening digunakan untuk menyapa pada petang atau awal malam saat bertemu.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
+  },
+  {
+    "id": "eng-A-01-q19",
+    "skill_id": "eng-A-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "match",
+    "prompt": "Pasangkan ungkapan sapaan bahasa Inggris dengan artinya!",
+    "audio_text": "Pasangkan ungkapan sapaan dengan artinya: Hello, Thank you, dan See you.",
+    "options": [
+      "Hello=Halo",
+      "Thank you=Terima kasih",
+      "See you=Sampai jumpa"
+    ],
+    "answer": "Hello=Halo|Thank you=Terima kasih|See you=Sampai jumpa",
+    "hint": "Cocokkan kata sapaan, terima kasih, dan sampai jumpa.",
+    "explanation": "Hello = Halo, Thank you = Terima kasih, dan See you = Sampai jumpa.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "sky",
+      "badge_text": "Greetings",
+      "subtitle": "Sapaan Santun"
+    }
+  },
+  {
+    "id": "eng-A-01-q20",
+    "skill_id": "eng-A-01-s1",
+    "cp_ref": "046/H/KR/2025:eng-A-menyimak",
+    "type": "order",
+    "prompt": "Susun kata berikut menjadi frasa \"Tiga buku biru\" dalam bahasa Inggris!",
+    "audio_text": "Susun kata berikut menjadi Tiga buku biru: blue, Three, books.",
+    "options": [
+      "blue",
+      "Three",
+      "books"
+    ],
+    "answer": "Three,blue,books",
+    "hint": "Mulai dari angka (Three), lalu warna (blue), lalu benda (books).",
+    "explanation": "Dalam bahasa Inggris, angka dan warna diletakkan sebelum benda: Three blue books.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "blue",
+      "badge_text": "Colors",
+      "subtitle": "Warna dalam Bahasa Inggris"
+    }
   }
 ]

@@ -5,7 +5,7 @@
     "cp_ref": "046/H/KR/2025:mat-A-aljabar",
     "type": "mcq",
     "prompt": "Lanjutkan pola lompat 2: 2, 4, 6, 8, ...",
-    "audio_text": "Lanjutkan pola bilangan berikut: dua, empat, enam, delapan, lalu angka berapa?",
+    "audio_text": "Lanjutkan pola bilangan berikut: dua, empat, enam, delapan, lalu angka berapa? Pilihannya: 10, 9, 11, atau 12.",
     "options": [
       "10",
       "9",
@@ -36,7 +36,7 @@
     "cp_ref": "046/H/KR/2025:mat-A-aljabar",
     "type": "mcq",
     "prompt": "Lengkapi angka di kotak: 6 + [?] = 13",
-    "audio_text": "Enam ditambah berapa supaya hasilnya tiga belas?",
+    "audio_text": "Enam ditambah berapa supaya hasilnya tiga belas? Pilihannya: 7, 6, 8, atau 5.",
     "options": [
       "7",
       "6",
@@ -78,5 +78,334 @@
     "hint": "Setiap langkah berkurang 2.",
     "explanation": "Bilangan 14 dikurangi 2 sama dengan 12.",
     "difficulty": 2
+  },
+  {
+    "id": "mat-A-alj-01-q6",
+    "skill_id": "mat-A-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-aljabar",
+    "type": "mcq",
+    "prompt": "Lanjutkan pola lompat 2 berikut: 12, 14, 16, 18, ...",
+    "audio_text": "Lanjutkan pola lompat dua berikut: dua belas, empat belas, enam belas, delapan belas, lalu berapa? Pilihannya: 20, 19, 21, atau 22.",
+    "options": [
+      "20",
+      "19",
+      "21",
+      "22"
+    ],
+    "answer": "20",
+    "hint": "Setiap langkah bertambah 2, jadi tambahkan 18 + 2.",
+    "explanation": "Karena pola selalu bertambah 2, setelah 18 adalah 18 + 2 = 20.",
+    "difficulty": 1,
+    "check": {
+      "expr": "18 + 2",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "number_line",
+      "start": 10,
+      "end": 22,
+      "mark": 18,
+      "jump": 2
+    }
+  },
+  {
+    "id": "mat-A-alj-01-q7",
+    "skill_id": "mat-A-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-aljabar",
+    "type": "input",
+    "prompt": "Lanjutkan pola lompat 10: 10, 20, 30, ..., 50",
+    "audio_text": "Lanjutkan pola lompat sepuluh: sepuluh, dua puluh, tiga puluh, titik-titik, lima puluh.",
+    "options": [],
+    "answer": "40",
+    "hint": "Setiap bilangan bertambah 10. Tambahkan 10 pada 30.",
+    "explanation": "Setelah 30 pada pola lompat 10 adalah 30 + 10 = 40.",
+    "difficulty": 1,
+    "check": {
+      "expr": "30 + 10",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-alj-01-q8",
+    "skill_id": "mat-A-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-aljabar",
+    "type": "mcq",
+    "prompt": "Lengkapi angka di kotak: 5 + [?] = 12",
+    "audio_text": "Lima ditambah berapa supaya hasilnya dua belas? Pilihannya: 7, 6, 8, atau 5.",
+    "options": [
+      "7",
+      "6",
+      "8",
+      "5"
+    ],
+    "answer": "7",
+    "hint": "Hitung maju dari 5 sampai 12, atau hitung 12 - 5.",
+    "explanation": "Karena 5 + 7 = 12, angka di kotak adalah 7.",
+    "difficulty": 1,
+    "check": {
+      "expr": "12 - 5",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-alj-01-q9",
+    "skill_id": "mat-A-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-aljabar",
+    "type": "mcq",
+    "prompt": "Lanjutkan pola lompat 3: 3, 6, 9, 12, ...",
+    "audio_text": "Lanjutkan pola lompat tiga: tiga, enam, sembilan, dua belas, lalu berapa? Pilihannya: 15, 14, 16, atau 13.",
+    "options": [
+      "15",
+      "14",
+      "16",
+      "13"
+    ],
+    "answer": "15",
+    "hint": "Tambahkan 3 pada bilangan terakhir, yaitu 12 + 3.",
+    "explanation": "Hasil 12 + 3 = 15.",
+    "difficulty": 2,
+    "check": {
+      "expr": "12 + 3",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "number_line",
+      "start": 0,
+      "end": 18,
+      "mark": 12,
+      "jump": 3
+    }
+  },
+  {
+    "id": "mat-A-alj-01-q10",
+    "skill_id": "mat-A-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-aljabar",
+    "type": "input",
+    "prompt": "Lengkapi angka di kotak: [?] + 8 = 17",
+    "audio_text": "Berapa ditambah delapan supaya hasilnya tujuh belas?",
+    "options": [],
+    "answer": "9",
+    "hint": "Kurangi hasil 17 dengan 8: 17 - 8.",
+    "explanation": "Karena 9 + 8 = 17, bilangan yang hilang adalah 9.",
+    "difficulty": 2,
+    "check": {
+      "expr": "17 - 8",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-alj-01-q11",
+    "skill_id": "mat-A-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-aljabar",
+    "type": "mcq",
+    "prompt": "Lanjutkan pola mundur lompat 3: 18, 15, 12, 9, ...",
+    "audio_text": "Lanjutkan pola mundur lompat tiga: delapan belas, lima belas, dua belas, sembilan, lalu berapa? Pilihannya: 6, 5, 7, atau 8.",
+    "options": [
+      "6",
+      "5",
+      "7",
+      "8"
+    ],
+    "answer": "6",
+    "hint": "Pola ini berkurang 3 tiap langkah, jadi hitung 9 - 3.",
+    "explanation": "Hasil 9 - 3 = 6.",
+    "difficulty": 2,
+    "check": {
+      "expr": "9 - 3",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "number_line",
+      "start": 0,
+      "end": 20,
+      "mark": 9,
+      "jump": -3
+    }
+  },
+  {
+    "id": "mat-A-alj-01-q12",
+    "skill_id": "mat-A-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-aljabar",
+    "type": "mcq",
+    "prompt": "Lengkapi angka di kotak: 16 - [?] = 9",
+    "audio_text": "Enam belas dikurangi berapa supaya hasilnya sembilan? Pilihannya: 7, 6, 8, atau 5.",
+    "options": [
+      "7",
+      "6",
+      "8",
+      "5"
+    ],
+    "answer": "7",
+    "hint": "Cari selisih antara 16 dan 9 dengan menghitung 16 - 9.",
+    "explanation": "Karena 16 - 7 = 9, angka di kotak adalah 7.",
+    "difficulty": 2,
+    "check": {
+      "expr": "16 - 9",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-alj-01-q13",
+    "skill_id": "mat-A-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-aljabar",
+    "type": "input",
+    "prompt": "Lanjutkan pola lompat 4: 4, 8, 12, 16, ...",
+    "audio_text": "Lanjutkan pola lompat empat: empat, delapan, dua belas, enam belas, lalu berapa?",
+    "options": [],
+    "answer": "20",
+    "hint": "Setiap langkah bertambah 4, jadi hitung 16 + 4.",
+    "explanation": "Setelah 16 adalah 16 + 4 = 20.",
+    "difficulty": 2,
+    "check": {
+      "expr": "16 + 4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-alj-01-q14",
+    "skill_id": "mat-A-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-aljabar",
+    "type": "order",
+    "prompt": "Susun pola lompat 5 berikut mulai dari yang TERKECIL ke TERBESAR!",
+    "audio_text": "Susun pola lompat lima dari bilangan lima belas, lima, dua puluh, dan sepuluh mulai dari yang terkecil.",
+    "options": [
+      "15",
+      "5",
+      "20",
+      "10"
+    ],
+    "answer": "5,10,15,20",
+    "hint": "Mulai dari 5 lalu tambah 5 tiap langkah: 5, 10, 15, 20.",
+    "explanation": "Urutan pola lompat 5 adalah 5, 10, 15, 20.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sorted_asc([15, 5, 20, 10])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-A-alj-01-q15",
+    "skill_id": "mat-A-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-aljabar",
+    "type": "match",
+    "prompt": "Pasangkan kalimat matematika di kiri dengan bilangan yang mengisi kotak [?]!",
+    "audio_text": "Pasangkan kalimat matematika di kiri dengan bilangan yang mengisi kotak.",
+    "options": [
+      "7 + [?] menjadi 15=8",
+      "9 + [?] menjadi 14=5",
+      "12 - [?] menjadi 6=6"
+    ],
+    "answer": "7 + [?] menjadi 15=8|9 + [?] menjadi 14=5|12 - [?] menjadi 6=6",
+    "hint": "Hitung pengurangannya: 15 - 7 = 8, 14 - 9 = 5, dan 12 - 6 = 6.",
+    "explanation": "Pasangan yang benar: 7 + 8 = 15, 9 + 5 = 14, dan 12 - 6 = 6.",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"7 + [?] menjadi 15=8|9 + [?] menjadi 14=5|12 - [?] menjadi 6=6\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-A-alj-01-q16",
+    "skill_id": "mat-A-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-aljabar",
+    "type": "mcq",
+    "prompt": "Supaya kedua sisi sama besar: 8 + 5 = 10 + [?]. Berapa isi kotak?",
+    "audio_text": "Delapan ditambah lima sama dengan sepuluh ditambah berapa? Pilihannya: 3, 2, 4, atau 5.",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "5"
+    ],
+    "answer": "3",
+    "hint": "Hitung dulu sisi kiri: 8 + 5 = 13. Lalu cari 10 + berapa = 13.",
+    "explanation": "Karena 8 + 5 = 13 dan 10 + 3 = 13, isi kotak adalah 3.",
+    "difficulty": 3,
+    "check": {
+      "expr": "8 + 5 - 10",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-alj-01-q17",
+    "skill_id": "mat-A-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-aljabar",
+    "type": "input",
+    "prompt": "Supaya kedua sisi seimbang: 9 + 6 = 7 + [?]. Tulis bilangan untuk mengisi kotak!",
+    "audio_text": "Sembilan ditambah enam sama dengan tujuh ditambah berapa?",
+    "options": [],
+    "answer": "8",
+    "hint": "Hitung sisi kiri dulu: 9 + 6 = 15. Lalu hitung 15 - 7.",
+    "explanation": "Sisi kiri 9 + 6 = 15, maka 7 + 8 = 15. Isi kotak adalah 8.",
+    "difficulty": 3,
+    "check": {
+      "expr": "9 + 6 - 7",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-alj-01-q18",
+    "skill_id": "mat-A-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-aljabar",
+    "type": "mcq",
+    "prompt": "Perhatikan pola: 2, 5, 8, 11, ..., 17. Bilangan berapa yang hilang?",
+    "audio_text": "Perhatikan pola dua, lima, delapan, sebelas, titik-titik, tujuh belas. Bilangan berapa yang hilang? Pilihannya: 14, 13, 15, atau 12.",
+    "options": [
+      "14",
+      "13",
+      "15",
+      "12"
+    ],
+    "answer": "14",
+    "hint": "Cari selisih antarbilangan: 5 - 2 = 3 dan 8 - 5 = 3. Jadi tambah 11 + 3.",
+    "explanation": "Pola selalu bertambah 3, sehingga bilangan setelah 11 adalah 11 + 3 = 14.",
+    "difficulty": 3,
+    "check": {
+      "expr": "11 + 3",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-alj-01-q19",
+    "skill_id": "mat-A-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-aljabar",
+    "type": "mcq",
+    "prompt": "Lampu hias menyala mengikuti pola nomor: 30, 25, 20, ..., 10. Nomor berapa yang hilang?",
+    "audio_text": "Lampu hias menyala mengikuti pola tiga puluh, dua puluh lima, dua puluh, titik-titik, sepuluh. Nomor berapa yang hilang? Pilihannya: 15, 16, 14, atau 18.",
+    "options": [
+      "15",
+      "16",
+      "14",
+      "18"
+    ],
+    "answer": "15",
+    "hint": "Setiap langkah berkurang 5 (30 - 5 = 25, 25 - 5 = 20), jadi hitung 20 - 5.",
+    "explanation": "Pola mundur 5 menghasilkan 20 - 5 = 15.",
+    "difficulty": 3,
+    "check": {
+      "expr": "20 - 5",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-A-alj-01-q20",
+    "skill_id": "mat-A-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-A-aljabar",
+    "type": "match",
+    "prompt": "Pasangkan pola bilangan di kiri dengan bilangan berikutnya di kanan!",
+    "audio_text": "Pasangkan pola bilangan di kiri dengan bilangan berikutnya di kanan.",
+    "options": [
+      "6, 9, 12, ...=15",
+      "18, 16, 14, ...=12",
+      "5, 10, 15, ...=20"
+    ],
+    "answer": "6, 9, 12, ...=15|18, 16, 14, ...=12|5, 10, 15, ...=20",
+    "hint": "Cek polanya: tambah 3 (12 + 3 = 15), kurang 2 (14 - 2 = 12), dan tambah 5 (15 + 5 = 20).",
+    "explanation": "Bilangan berikutnya: 12 + 3 = 15, 14 - 2 = 12, dan 15 + 5 = 20.",
+    "difficulty": 3,
+    "check": {
+      "expr": "\"6, 9, 12, ...=15|18, 16, 14, ...=12|5, 10, 15, ...=20\"",
+      "fmt": "text"
+    }
   }
 ]

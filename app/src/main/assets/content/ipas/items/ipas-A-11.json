@@ -1,0 +1,364 @@
+[
+  {
+    "id": "ipas-A-11-q1",
+    "skill_id": "ipas-A-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Sebelum makan dan minum, sebaiknya kita duduk dengan tenang dan memakai tangan ...",
+    "audio_text": "Sebelum makan dan minum, sebaiknya kita duduk dengan tenang dan memakai tangan apa? Pilih: Tangan kanan, Tangan kiri, Kaki kanan, atau Siku kiri.",
+    "options": [
+      "Tangan kanan",
+      "Tangan kiri",
+      "Kaki kanan",
+      "Siku kiri"
+    ],
+    "answer": "Tangan kanan",
+    "hint": "Makan sambil duduk dengan tangan kanan adalah adab yang baik dan sehat.",
+    "explanation": "Makan dan minum sambil duduk serta memakai tangan kanan adalah kebiasaan baik yang diajarkan sejak kecil.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-11-q2",
+    "skill_id": "ipas-A-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Sampah bungkus makanan di ruang kelas harus segera dibuang ke ...",
+    "audio_text": "Sampah bungkus makanan di ruang kelas harus segera dibuang ke mana? Pilih: Tempat sampah, Bawah meja, Atas kursi, atau Halaman luar.",
+    "options": [
+      "Tempat sampah",
+      "Bawah meja",
+      "Atas kursi",
+      "Halaman luar"
+    ],
+    "answer": "Tempat sampah",
+    "hint": "Kelas yang bersih membuat kita nyaman saat belajar.",
+    "explanation": "Membuang sampah ke tempat sampah menjaga kelas tetap bersih, rapi, dan bebas lalat.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-11-q3",
+    "skill_id": "ipas-A-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Saat bermain di luar rumah, kita harus memakai sandal atau sepatu agar kaki terlindung dari ...",
+    "audio_text": "Saat bermain di luar rumah, kita harus memakai sandal atau sepatu agar kaki terlindung dari apa? Pilih: Batu tajam dan kuman, Cahaya matahari pagi, Angin sepoi lembut, atau Suara burung.",
+    "options": [
+      "Batu tajam dan kuman",
+      "Cahaya matahari pagi",
+      "Angin sepoi lembut",
+      "Suara burung"
+    ],
+    "answer": "Batu tajam dan kuman",
+    "hint": "Tanah dan jalan bisa menyimpan duri, batu kecil, atau kotoran.",
+    "explanation": "Alas kaki melindungi telapak kaki dari luka akibat benda tajam serta kotoran di tanah.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-11-q4",
+    "skill_id": "ipas-A-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Setelah bangun tidur pada pagi hari, kebiasaan baik untuk merapikan kamar adalah ...",
+    "audio_text": "Setelah bangun tidur pada pagi hari, kebiasaan baik untuk merapikan kamar adalah apa? Pilih: Melipat selimut dan menata bantal, Membuang bantal ke lantai, Menyiram kasur dengan air, atau Membiarkan kamar berantakan.",
+    "options": [
+      "Melipat selimut dan menata bantal",
+      "Membuang bantal ke lantai",
+      "Menyiram kasur dengan air",
+      "Membiarkan kamar berantakan"
+    ],
+    "answer": "Melipat selimut dan menata bantal",
+    "hint": "Tempat tidur yang rapi membuat kamar terlihat nyaman.",
+    "explanation": "Melipat selimut dan menata bantal melatih kemandirian serta menjaga kebersihan kamar.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-11-q5",
+    "skill_id": "ipas-A-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Pakaian yang sudah basah oleh keringat setelah berolahraga sebaiknya segera ...",
+    "audio_text": "Pakaian yang sudah basah oleh keringat setelah berolahraga sebaiknya segera diapakan? Pilih: Diganti dengan baju bersih, Dipakai terus sampai malam, Disimpan dalam tas tertutup, atau Dilipat tanpa dicuci.",
+    "options": [
+      "Diganti dengan baju bersih",
+      "Dipakai terus sampai malam",
+      "Disimpan dalam tas tertutup",
+      "Dilipat tanpa dicuci"
+    ],
+    "answer": "Diganti dengan baju bersih",
+    "hint": "Baju basah keringat bisa menimbulkan gatal dan bau tidak sedap.",
+    "explanation": "Mengganti baju yang berkeringat dengan pakaian bersih menjaga kulit tetap sehat dan segar.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-11-q6",
+    "skill_id": "ipas-A-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Buah apel atau jambu yang baru dibeli dari pasar sebelum dimakan harus ...",
+    "audio_text": "Buah apel atau jambu yang baru dibeli dari pasar sebelum dimakan harus diapakan? Pilih: Dicuci dengan air bersih, Disimpan di tempat berdebu, Dijatuhkan ke tanah dulu, atau Dibiarkan bersama kulit kotor.",
+    "options": [
+      "Dicuci dengan air bersih",
+      "Disimpan di tempat berdebu",
+      "Dijatuhkan ke tanah dulu",
+      "Dibiarkan bersama kulit kotor"
+    ],
+    "answer": "Dicuci dengan air bersih",
+    "hint": "Kulit buah bisa ditempeli debu saat di pasar.",
+    "explanation": "Mencuci buah dengan air mengalir bersih menghilangkan debu dan kotoran agar perut tidak sakit.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-11-q7",
+    "skill_id": "ipas-A-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Saat bersin atau batuk di dekat teman, kita sebaiknya menutup mulut dan hidung memakai ...",
+    "audio_text": "Saat bersin atau batuk di dekat teman, kita sebaiknya menutup mulut dan hidung memakai apa? Pilih: Tisu atau lipatan siku, Tangan untuk bersalaman, Buku tulis teman, atau Topi sekolah.",
+    "options": [
+      "Tisu atau lipatan siku",
+      "Tangan untuk bersalaman",
+      "Buku tulis teman",
+      "Topi sekolah"
+    ],
+    "answer": "Tisu atau lipatan siku",
+    "hint": "Cara ini mencegah percikan batuk menyebar ke udara.",
+    "explanation": "Menutup mulut dengan tisu atau lipatan siku melindungi teman agar tidak tertular kuman.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-A-11-q8",
+    "skill_id": "ipas-A-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Agar tidak mengantuk di kelas saat pagi hari, anak sekolah sebaiknya tidur malam paling lambat pukul ...",
+    "audio_text": "Agar tidak mengantuk di kelas saat pagi hari, anak sekolah sebaiknya tidur malam paling lambat pukul berapa? Pilih: Pukul sembilan malam, Pukul dua belas malam, Pukul dua dini hari, atau Pukul empat subuh.",
+    "options": [
+      "Pukul sembilan malam",
+      "Pukul dua belas malam",
+      "Pukul dua dini hari",
+      "Pukul empat subuh"
+    ],
+    "answer": "Pukul sembilan malam",
+    "hint": "Anak usia sekolah membutuhkan tidur cukup sekitar sembilan sampai sepuluh jam.",
+    "explanation": "Tidur lebih awal membuat tubuh segar saat bangun pagi dan mudah berkonsentrasi di sekolah.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "cuaca_siang_malam"
+    }
+  },
+  {
+    "id": "ipas-A-11-q9",
+    "skill_id": "ipas-A-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Pada pagi hari sebelum pelajaran dimulai, jendela ruang kelas sebaiknya dibuka agar ...",
+    "audio_text": "Pada pagi hari sebelum pelajaran dimulai, jendela ruang kelas sebaiknya dibuka agar bagaimana? Pilih: Udara segar dan cahaya matahari masuk, Nyamuk dari luar berkumpul di papan tulis, Debu jalan masuk ke meja makan, atau Suara bising makin keras.",
+    "options": [
+      "Udara segar dan cahaya matahari masuk",
+      "Nyamuk dari luar berkumpul di papan tulis",
+      "Debu jalan masuk ke meja makan",
+      "Suara bising makin keras"
+    ],
+    "answer": "Udara segar dan cahaya matahari masuk",
+    "hint": "Ruangan yang pengap dan gelap tidak baik untuk pernapasan dan mata.",
+    "explanation": "Jendela yang terbuka membuat udara bertukar menjadi segar dan ruang kelas terang alami.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-11-q10",
+    "skill_id": "ipas-A-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Jajanan di pinggir jalan yang tidak ditutup dan sering dihinggapi lalat sebaiknya dihindari karena ...",
+    "audio_text": "Jajanan yang tidak ditutup dan dihinggapi lalat sebaiknya dihindari karena apa? Pilih: Lalat dapat membawa kuman penyebab sakit perut, Warnanya terlihat terlalu cerah, Harganya sangat murah untuk anak, atau Rasanya selalu terlalu manis.",
+    "options": [
+      "Lalat dapat membawa kuman penyebab sakit perut",
+      "Warnanya terlihat terlalu cerah",
+      "Harganya sangat murah untuk anak",
+      "Rasanya selalu terlalu manis"
+    ],
+    "answer": "Lalat dapat membawa kuman penyebab sakit perut",
+    "hint": "Lalat suka hinggap di tempat kotor sebelum hinggap di makanan.",
+    "explanation": "Makanan terbuka mudah terkena debu dan kuman yang dibawa lalat sehingga bisa menyebabkan diare.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "rangkaian_listrik"
+    }
+  },
+  {
+    "id": "ipas-A-11-q11",
+    "skill_id": "ipas-A-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "match",
+    "prompt": "Pasangkan alat kebersihan kelas dengan kegunaannya!",
+    "audio_text": "Pasangkan alat kebersihan kelas dengan kegunaannya: Sapu ijuk, Kemoceng, dan Kain pel.",
+    "options": [
+      "Sapu ijuk=Membersihkan debu di lantai",
+      "Kemoceng=Membersihkan debu di meja dan jendela",
+      "Kain pel=Mengepel lantai agar kesat dan bersih"
+    ],
+    "answer": "Sapu ijuk=Membersihkan debu di lantai|Kemoceng=Membersihkan debu di meja dan jendela|Kain pel=Mengepel lantai agar kesat dan bersih",
+    "hint": "Cocokkan tiap alat dengan bagian kelas yang dibersihkan.",
+    "explanation": "Sapu membersihkan lantai, kemoceng membersihkan debu di meja, dan kain pel membuat lantai bersih mengilap.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-11-q12",
+    "skill_id": "ipas-A-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "match",
+    "prompt": "Pasangkan kebiasaan sehat dengan waktunya yang tepat!",
+    "audio_text": "Pasangkan kebiasaan sehat dengan waktunya: Mencuci tangan, Berdoa sebelum makan, dan Menyiapkan tas sekolah.",
+    "options": [
+      "Mencuci tangan=Setelah bermain di halaman",
+      "Berdoa sebelum makan=Saat duduk hendak menyantap bekal",
+      "Menyiapkan tas sekolah=Pada malam hari sebelum tidur"
+    ],
+    "answer": "Mencuci tangan=Setelah bermain di halaman|Berdoa sebelum makan=Saat duduk hendak menyantap bekal|Menyiapkan tas sekolah=Pada malam hari sebelum tidur",
+    "hint": "Pikirkan kapan setiap kebiasaan baik itu dilakukan.",
+    "explanation": "Kebiasaan teratur membuat kita tetap bersih, tertib, dan tidak terburu-buru pada pagi hari.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-11-q13",
+    "skill_id": "ipas-A-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "match",
+    "prompt": "Pasangkan barang pribadi dengan cara merawatnya di rumah!",
+    "audio_text": "Pasangkan barang pribadi dengan cara merawatnya: Handuk mandi, Sepatu sekolah, dan Botol minum.",
+    "options": [
+      "Handuk mandi=Dijemur di tempat terang agar kering",
+      "Sepatu sekolah=Disimpan rapi di rak setelah dipakai",
+      "Botol minum=Dicuci bersih setiap pulang sekolah"
+    ],
+    "answer": "Handuk mandi=Dijemur di tempat terang agar kering|Sepatu sekolah=Disimpan rapi di rak setelah dipakai|Botol minum=Dicuci bersih setiap pulang sekolah",
+    "hint": "Barang lembap dijemur dan wadah minum dicuci bersih.",
+    "explanation": "Merawat barang pribadi mencegah bau apek, jamur, dan kuman berkembang di rumah.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-11-q14",
+    "skill_id": "ipas-A-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "order",
+    "prompt": "Urutkan kegiatan pagi yang sehat sebelum berangkat ke sekolah!",
+    "audio_text": "Urutkan kegiatan pagi yang sehat: Sarapan bergizi bersama keluarga, Mandi pagi memakai sabun, Bangun pagi dan merapikan tempat tidur.",
+    "options": [
+      "Sarapan bergizi bersama keluarga",
+      "Mandi pagi memakai sabun",
+      "Bangun pagi dan merapikan tempat tidur"
+    ],
+    "answer": "Bangun pagi dan merapikan tempat tidur,Mandi pagi memakai sabun,Sarapan bergizi bersama keluarga",
+    "hint": "Mulai dari saat bangun tidur, lalu mandi, kemudian makan pagi.",
+    "explanation": "Urutan pagi yang rapi membuat badan bersih, bertenaga, dan siap belajar di sekolah.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-11-q15",
+    "skill_id": "ipas-A-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "order",
+    "prompt": "Urutkan adab makan bekal sehat saat jam istirahat di sekolah!",
+    "audio_text": "Urutkan adab makan bekal sehat: Duduk tenang dan berdoa sebelum makan, Mencuci tangan dengan sabun dan air mengalir, Merapikan kotak bekal setelah selesai.",
+    "options": [
+      "Duduk tenang dan berdoa sebelum makan",
+      "Mencuci tangan dengan sabun dan air mengalir",
+      "Merapikan kotak bekal setelah selesai"
+    ],
+    "answer": "Mencuci tangan dengan sabun dan air mengalir,Duduk tenang dan berdoa sebelum makan,Merapikan kotak bekal setelah selesai",
+    "hint": "Bersihkan tangan dahulu, lalu duduk berdoa, dan bereskan kotak makan setelahnya.",
+    "explanation": "Mencuci tangan, berdoa sambil duduk, dan merapikan alat makan menjaga kebersihan diri dan kelas.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-11-q16",
+    "skill_id": "ipas-A-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Setelah menggunakan toilet di sekolah, kebiasaan sehat yang wajib dilakukan adalah ...",
+    "audio_text": "Setelah menggunakan toilet di sekolah, kebiasaan sehat yang wajib dilakukan adalah apa? Pilih: Menyiram hingga bersih lalu mencuci tangan dengan sabun, Langsung berlari masuk ke kelas, Membiarkan keran air tetap menyala, atau Menginjak lantai kelas dengan kaki basah.",
+    "options": [
+      "Menyiram hingga bersih lalu mencuci tangan dengan sabun",
+      "Langsung berlari masuk ke kelas",
+      "Membiarkan keran air tetap menyala",
+      "Menginjak lantai kelas dengan kaki basah"
+    ],
+    "answer": "Menyiram hingga bersih lalu mencuci tangan dengan sabun",
+    "hint": "Menjaga toilet tetap bersih berarti menjaga kesehatan semua siswa.",
+    "explanation": "Menyiram toilet sampai bersih dan mencuci tangan dengan sabun mencegah penyebaran kuman.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-A-11-q17",
+    "skill_id": "ipas-A-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Salman melihat kulit pisang terjatuh di lorong kelas yang ramai dilalui teman-teman. Sikap paling tepat dan aman adalah ...",
+    "audio_text": "Salman melihat kulit pisang terjatuh di lorong kelas yang ramai. Sikap paling tepat dan aman adalah apa? Pilih: Memungutnya dan membuang ke tempat sampah lalu mencuci tangan, Melangkahinya saja tanpa peduli, Menendangnya ke depan pintu kelas sebelah, atau Menertawakan teman yang hampir terpeleset.",
+    "options": [
+      "Memungutnya dan membuang ke tempat sampah lalu mencuci tangan",
+      "Melangkahinya saja tanpa peduli",
+      "Menendangnya ke depan pintu kelas sebelah",
+      "Menertawakan teman yang hampir terpeleset"
+    ],
+    "answer": "Memungutnya dan membuang ke tempat sampah lalu mencuci tangan",
+    "hint": "Menyingkirkan benda licin di jalan melindungi keselamatan teman.",
+    "explanation": "Membuang kulit pisang ke tempat sampah mencegah orang lain terpeleset, lalu mencuci tangan menjaga kebersihan.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-A-11-q18",
+    "skill_id": "ipas-A-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "mcq",
+    "prompt": "Mengapa kamar tidur yang dipenuhi tumpukan kertas bekas dan baju kotor di sudut ruangan kurang baik bagi kesehatan?",
+    "audio_text": "Mengapa kamar tidur dengan tumpukan kertas bekas dan baju kotor kurang baik bagi kesehatan? Pilih: Menjadi sarang debu serta nyamuk yang bisa membuat sakit, Membuat warna dinding kamar berubah cepat, Menjadikan bantal terasa lebih empuk, atau Menghabiskan cahaya lampu kamar.",
+    "options": [
+      "Menjadi sarang debu serta nyamuk yang bisa membuat sakit",
+      "Membuat warna dinding kamar berubah cepat",
+      "Menjadikan bantal terasa lebih empuk",
+      "Menghabiskan cahaya lampu kamar"
+    ],
+    "answer": "Menjadi sarang debu serta nyamuk yang bisa membuat sakit",
+    "hint": "Tempat lembap dan berantakan disukai serangga dan menyimpan debu.",
+    "explanation": "Barang kotor yang menumpuk menyimpan debu dan menjadi tempat persembunyian nyamuk.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-A-11-q19",
+    "skill_id": "ipas-A-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "match",
+    "prompt": "Pasangkan masalah di sekolah dengan tindakan sehat yang paling tepat!",
+    "audio_text": "Pasangkan masalah di sekolah dengan tindakan sehatnya: Lantai kelas berdebu, Ruang kelas terasa pengap, dan Tangan kotor setelah piket.",
+    "options": [
+      "Lantai kelas berdebu=Menyapu dengan tenang agar debu tidak beterbangan",
+      "Ruang kelas terasa pengap=Membuka jendela agar udara segar masuk",
+      "Tangan kotor setelah piket=Mencuci tangan memakai sabun hingga bersih"
+    ],
+    "answer": "Lantai kelas berdebu=Menyapu dengan tenang agar debu tidak beterbangan|Ruang kelas terasa pengap=Membuka jendela agar udara segar masuk|Tangan kotor setelah piket=Mencuci tangan memakai sabun hingga bersih",
+    "hint": "Hubungkan setiap masalah dengan solusi kebersihan yang benar.",
+    "explanation": "Menyapu pelan, membuka jendela, dan mencuci tangan setelah piket menjaga seluruh kelas tetap sehat.",
+    "difficulty": 3
+  },
+  {
+    "id": "ipas-A-11-q20",
+    "skill_id": "ipas-A-11-s1",
+    "cp_ref": "046/H/KR/2025:ipas-A-tubuh",
+    "type": "order",
+    "prompt": "Urutkan langkah piket membersihkan kelas bersama kelompok agar cepat rapi!",
+    "audio_text": "Urutkan langkah piket membersihkan kelas: Menyapu lantai ke arah pengki, Menata kursi dan meja agar lurus, Merapikan buku serta menghapus papan tulis, Membuang sampah dari pengki ke tempat sampah.",
+    "options": [
+      "Menyapu lantai ke arah pengki",
+      "Menata kursi dan meja agar lurus",
+      "Merapikan buku serta menghapus papan tulis",
+      "Membuang sampah dari pengki ke tempat sampah"
+    ],
+    "answer": "Merapikan buku serta menghapus papan tulis,Menata kursi dan meja agar lurus,Menyapu lantai ke arah pengki,Membuang sampah dari pengki ke tempat sampah",
+    "hint": "Bersihkan bagian atas dulu baru sapu lantai dan buang sampahnya.",
+    "explanation": "Membersihkan dari atas (papan tulis dan meja) ke bawah (lantai) membuat debu tidak mengotori bagian yang sudah disapu.",
+    "difficulty": 3
+  }
+]

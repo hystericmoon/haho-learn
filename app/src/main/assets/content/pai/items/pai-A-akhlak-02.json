@@ -24,7 +24,12 @@
     "type": "mcq",
     "prompt": "Sebelum mulai makan, ucapan pendek yang diajarkan Nabi Muhammad saw. adalah ...",
     "audio_text": "Sebelum mulai makan, ucapan pendek yang diajarkan Nabi Muhammad adalah apa? Pilih: Bismillah, Selamat tidur, Sampai jumpa, atau Hore.",
-    "options": ["Bismillah", "Selamat tidur", "Sampai jumpa", "Hore"],
+    "options": [
+      "Bismillah",
+      "Selamat tidur",
+      "Sampai jumpa",
+      "Hore"
+    ],
     "answer": "Bismillah",
     "hint": "Menyebut nama Allah agar makanan menjadi berkah.",
     "explanation": "Nabi saw. bersabda: Sebutlah nama Allah (Bismillah), makanlah dengan tangan kananmu, dan ambillah yang terdekat.",
@@ -55,7 +60,12 @@
     "type": "mcq",
     "prompt": "Setelah selesai makan dan minum, kita memuji Allah dengan mengucapkan ...",
     "audio_text": "Setelah selesai makan dan minum, kita memuji Allah dengan mengucapkan apa? Pilih: Alhamdulillah, Permisi, Maaf, atau Halo.",
-    "options": ["Alhamdulillah", "Permisi", "Maaf", "Halo"],
+    "options": [
+      "Alhamdulillah",
+      "Permisi",
+      "Maaf",
+      "Halo"
+    ],
     "answer": "Alhamdulillah",
     "hint": "Artinya segala puji bagi Allah yang telah memberi kita makanan.",
     "explanation": "Mengucapkan Alhamdulillah setelah makan adalah tanda syukur yang dicintai Allah.",
@@ -68,7 +78,12 @@
     "type": "mcq",
     "prompt": "Saat bertemu saudara muslim atau masuk ke rumah, salam yang baik adalah ...",
     "audio_text": "Saat bertemu saudara muslim atau masuk ke rumah, salam yang baik adalah apa? Pilih: Assalamu'alaikum, Hai sana, Cepat buka, atau Diam saja.",
-    "options": ["Assalamu'alaikum", "Hai sana", "Cepat buka", "Diam saja"],
+    "options": [
+      "Assalamu'alaikum",
+      "Hai sana",
+      "Cepat buka",
+      "Diam saja"
+    ],
     "answer": "Assalamu'alaikum",
     "hint": "Salam ini berisi doa keselamatan untuk orang yang kita sapa.",
     "explanation": "Assalamu'alaikum artinya semoga keselamatan tercurah atas kalian.",
@@ -81,7 +96,12 @@
     "type": "mcq",
     "prompt": "Jika seseorang mengucapkan Assalamu'alaikum kepada kita, jawabannya adalah ...",
     "audio_text": "Jika seseorang mengucapkan Assalamu'alaikum kepada kita, jawabannya adalah apa? Pilih: Wa'alaikumussalam, Sama-sama, Baiklah, atau Tidak apa-apa.",
-    "options": ["Wa'alaikumussalam", "Sama-sama", "Baiklah", "Tidak apa-apa"],
+    "options": [
+      "Wa'alaikumussalam",
+      "Sama-sama",
+      "Baiklah",
+      "Tidak apa-apa"
+    ],
     "answer": "Wa'alaikumussalam",
     "hint": "Kita membalas doa keselamatan dengan doa keselamatan pula.",
     "explanation": "Menjawab salam dengan Wa'alaikumussalam warahmatullah adalah kewajiban sesama muslim.",
@@ -157,7 +177,13 @@
     "answer": "Bismillahi awwalahu wa akhirahu",
     "hint": "Artinya dengan menyebut nama Allah pada awal dan akhirnya.",
     "explanation": "Rasulullah saw. mengajarkan membaca Bismillahi awwalahu wa akhirahu saat lupa membaca Basmalah di awal makan.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "mint",
+      "badge_text": "Kalimat Thayyibah",
+      "subtitle": "Ucapan baik setiap hari"
+    }
   },
   {
     "id": "pai-A-akhlak-02-q11",
@@ -288,7 +314,12 @@
     "type": "mcq",
     "prompt": "Ketika bersin, adab seorang muslim adalah menutup mulut lalu mengucapkan ...",
     "audio_text": "Ketika bersin, adab seorang muslim adalah menutup mulut lalu mengucapkan apa? Pilih: Alhamdulillah, Astagfirullah, Subhanallah, atau Permisi saja.",
-    "options": ["Alhamdulillah", "Astagfirullah", "Subhanallah", "Permisi saja"],
+    "options": [
+      "Alhamdulillah",
+      "Astagfirullah",
+      "Subhanallah",
+      "Permisi saja"
+    ],
     "answer": "Alhamdulillah",
     "hint": "Lalu orang yang mendengarnya mendoakan Yarhamukallah.",
     "explanation": "Orang yang bersin mengucapkan Alhamdulillah, dan yang mendengar membalas Yarhamukallah.",
@@ -318,7 +349,11 @@
     "type": "order",
     "prompt": "Urutkan percakapan sunah saat temanmu bersin!",
     "audio_text": "Urutkan percakapan sunah saat teman bersin: Yarhamukallah, Yahdikumullah, Alhamdulillah.",
-    "options": ["Yarhamukallah", "Yahdikumullah", "Alhamdulillah"],
+    "options": [
+      "Yarhamukallah",
+      "Yahdikumullah",
+      "Alhamdulillah"
+    ],
     "answer": "Alhamdulillah,Yarhamukallah,Yahdikumullah",
     "hint": "Mulai dari ucapan orang yang bersin.",
     "explanation": "Urutannya adalah Alhamdulillah, dijawab Yarhamukallah, lalu dibalas Yahdikumullah.",

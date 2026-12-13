@@ -19,7 +19,12 @@
     "type": "mcq",
     "prompt": "Temukan bilangan di kotak: [?] - 38 = 54",
     "audio_text": "Bilangan berapa yang jika dikurangi tiga puluh delapan hasilnya lima puluh empat?",
-    "options": ["92", "16", "82", "94"],
+    "options": [
+      "92",
+      "16",
+      "82",
+      "94"
+    ],
     "answer": "92",
     "hint": "Lawan pengurangan adalah penjumlahan: tambahkan 54 + 38.",
     "explanation": "54 + 38 = 92. Cek: 92 - 38 = 54.",
@@ -45,7 +50,12 @@
     "type": "mcq",
     "prompt": "Lanjutkan pola mengecil: 95, 86, 77, 68, ...",
     "audio_text": "Lanjutkan pola mengecil sembilan puluh lima, delapan puluh enam, tujuh puluh tujuh, enam puluh delapan. Bilangan berikutnya adalah?",
-    "options": ["59", "60", "58", "61"],
+    "options": [
+      "59",
+      "60",
+      "58",
+      "61"
+    ],
     "answer": "59",
     "hint": "Setiap langkah berkurang 9 (95 - 86 = 9).",
     "explanation": "68 - 9 = 59.",
@@ -63,5 +73,318 @@
     "hint": "Minggu ke-4 adalah 30.000, tambahkan 5.000 lagi untuk minggu ke-5.",
     "explanation": "Pola +5.000: 15.000, 20.000, 25.000, 30.000, 35.000.",
     "difficulty": 3
+  },
+  {
+    "id": "mat-B-alj-01-q6",
+    "skill_id": "mat-B-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "mcq",
+    "prompt": "Temukan bilangan di kotak: 28 + [?] = 75",
+    "audio_text": "Dua puluh delapan ditambah berapa sama dengan tujuh puluh lima?",
+    "options": [
+      "47",
+      "43",
+      "57",
+      "37"
+    ],
+    "answer": "47",
+    "hint": "Kurangi 75 dengan 28 untuk menemukan bilangan yang hilang: 75 - 28.",
+    "explanation": "Karena 75 - 28 = 47, maka 28 + 47 = 75.",
+    "difficulty": 1,
+    "check": {
+      "expr": "75 - 28",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-01-q7",
+    "skill_id": "mat-B-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "mcq",
+    "prompt": "Lanjutkan pola membesar berikut: 15, 21, 27, 33, ...",
+    "audio_text": "Lanjutkan pola lima belas, dua puluh satu, dua puluh tujuh, tiga puluh tiga, lalu berapa?",
+    "options": [
+      "39",
+      "38",
+      "40",
+      "41"
+    ],
+    "answer": "39",
+    "hint": "Cari selisih antarbilangan: 21 - 15 = 6. Tambahkan 6 pada 33.",
+    "explanation": "Pola selalu bertambah 6, sehingga setelah 33 adalah 33 + 6 = 39.",
+    "difficulty": 1,
+    "check": {
+      "expr": "33 + 6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-01-q8",
+    "skill_id": "mat-B-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "input",
+    "prompt": "Temukan bilangan di kotak: [?] + 36 = 90",
+    "audio_text": "Berapa ditambah tiga puluh enam sama dengan sembilan puluh?",
+    "options": [],
+    "answer": "54",
+    "hint": "Hitung kebalikannya: kurangi 90 dengan 36.",
+    "explanation": "Hasil 90 - 36 = 54, jadi 54 + 36 = 90.",
+    "difficulty": 1,
+    "check": {
+      "expr": "90 - 36",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-01-q9",
+    "skill_id": "mat-B-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "mcq",
+    "prompt": "Lanjutkan pola mengecil berikut: 84, 76, 68, 60, ...",
+    "audio_text": "Lanjutkan pola mengecil delapan puluh empat, tujuh puluh enam, enam puluh delapan, enam puluh, lalu berapa?",
+    "options": [
+      "52",
+      "54",
+      "50",
+      "56"
+    ],
+    "answer": "52",
+    "hint": "Setiap bilangan berkurang 8 (84 - 8 = 76). Hitung 60 - 8.",
+    "explanation": "Pola berkurang 8 tiap langkah, jadi setelah 60 adalah 60 - 8 = 52.",
+    "difficulty": 1,
+    "check": {
+      "expr": "60 - 8",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-01-q10",
+    "skill_id": "mat-B-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "mcq",
+    "prompt": "Temukan bilangan di kotak: 94 - [?] = 37",
+    "audio_text": "Sembilan puluh empat dikurangi berapa hasilnya tiga puluh tujuh?",
+    "options": [
+      "57",
+      "67",
+      "53",
+      "47"
+    ],
+    "answer": "57",
+    "hint": "Kurangi 94 dengan 37 untuk mencari bilangan pengurangnya: 94 - 37.",
+    "explanation": "Karena 94 - 37 = 57, maka 94 - 57 = 37.",
+    "difficulty": 2,
+    "check": {
+      "expr": "94 - 37",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-01-q11",
+    "skill_id": "mat-B-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "input",
+    "prompt": "Temukan bilangan di kotak: [?] - 49 = 35",
+    "audio_text": "Berapa dikurangi empat puluh sembilan hasilnya tiga puluh lima?",
+    "options": [],
+    "answer": "84",
+    "hint": "Untuk mencari bilangan awal sebelum dikurangi 49, jumlahkan 35 + 49.",
+    "explanation": "Hasil 35 + 49 = 84, sehingga 84 - 49 = 35.",
+    "difficulty": 2,
+    "check": {
+      "expr": "35 + 49",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-01-q12",
+    "skill_id": "mat-B-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "mcq",
+    "prompt": "Perhatikan pola: 11, 22, 33, ..., 55, 66. Bilangan berapa yang hilang?",
+    "audio_text": "Perhatikan pola sebelas, dua puluh dua, tiga puluh tiga, titik-titik, lima puluh lima, enam puluh enam. Bilangan berapa yang hilang?",
+    "options": [
+      "44",
+      "43",
+      "45",
+      "40"
+    ],
+    "answer": "44",
+    "hint": "Pola bertambah 11 setiap langkah, jadi hitung 33 + 11.",
+    "explanation": "Bilangan yang hilang adalah 33 + 11 = 44.",
+    "difficulty": 2,
+    "check": {
+      "expr": "33 + 11",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-01-q13",
+    "skill_id": "mat-B-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "order",
+    "prompt": "Susun pola bilangan bertambah 12 berikut mulai dari yang TERKECIL ke TERBESAR!",
+    "audio_text": "Susun pola bilangan 38, 14, 50, dan 26 mulai dari yang terkecil ke terbesar.",
+    "options": [
+      "38",
+      "14",
+      "50",
+      "26"
+    ],
+    "answer": "14,26,38,50",
+    "hint": "Mulai dari 14 lalu tambah 12 terus: 14, 26, 38, 50.",
+    "explanation": "Urutan pola dari terkecil adalah 14, 26, 38, 50.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sorted_asc([38, 14, 50, 26])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-B-alj-01-q14",
+    "skill_id": "mat-B-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "mcq",
+    "prompt": "Sebuah gedung punya 8 kursi di baris pertama, 12 kursi di baris kedua, dan 16 kursi di baris ketiga. Berapa kursi di baris kelima?",
+    "audio_text": "Baris pertama ada delapan kursi, baris kedua dua belas, baris ketiga enam belas. Berapa kursi di baris kelima?",
+    "options": [
+      "24",
+      "20",
+      "28",
+      "22"
+    ],
+    "answer": "24",
+    "hint": "Setiap baris bertambah 4 kursi: baris ke-4 ada 16 + 4 = 20, lalu baris ke-5 ada 20 + 4.",
+    "explanation": "Baris keempat 20 kursi dan baris kelima 20 + 4 = 24 kursi.",
+    "difficulty": 2,
+    "check": {
+      "expr": "8 + 4 * 4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-01-q15",
+    "skill_id": "mat-B-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "match",
+    "prompt": "Pasangkan kalimat matematika di kiri dengan nilai kotak [?] di kanan!",
+    "audio_text": "Pasangkan kalimat matematika di kiri dengan nilai kotak di kanan.",
+    "options": [
+      "34 + [?] menjadi 80=46",
+      "[?] - 25 menjadi 48=73",
+      "92 - [?] menjadi 55=37"
+    ],
+    "answer": "34 + [?] menjadi 80=46|[?] - 25 menjadi 48=73|92 - [?] menjadi 55=37",
+    "hint": "Hitung satu per satu: 80 - 34 = 46, 48 + 25 = 73, dan 92 - 55 = 37.",
+    "explanation": "Pasangan yang benar: 46, 73, dan 37.",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"34 + [?] menjadi 80=46|[?] - 25 menjadi 48=73|92 - [?] menjadi 55=37\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-B-alj-01-q16",
+    "skill_id": "mat-B-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "mcq",
+    "prompt": "Supaya kedua sisi sama besar: 46 + 29 = 50 + [?]. Berapa nilai kotak?",
+    "audio_text": "Empat puluh enam ditambah dua puluh sembilan sama dengan lima puluh ditambah berapa?",
+    "options": [
+      "25",
+      "24",
+      "26",
+      "35"
+    ],
+    "answer": "25",
+    "hint": "Hitung sisi kiri 46 + 29 = 75, lalu kurangi dengan 50.",
+    "explanation": "Karena 46 + 29 = 75, maka 75 - 50 = 25.",
+    "difficulty": 2,
+    "check": {
+      "expr": "46 + 29 - 50",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-01-q17",
+    "skill_id": "mat-B-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "input",
+    "prompt": "Setiap hari Fajar membaca buku dengan pola halaman: hari ke-1 sebanyak 9 halaman, hari ke-2 sebanyak 14 halaman, hari ke-3 sebanyak 19 halaman. Berapa halaman yang dibaca Fajar pada hari ke-6?",
+    "audio_text": "Fajar membaca sembilan halaman di hari pertama, empat belas di hari kedua, sembilan belas di hari ketiga. Berapa halaman pada hari keenam?",
+    "options": [],
+    "answer": "34",
+    "hint": "Pola bertambah 5 halaman tiap hari: hari ke-4 = 24, hari ke-5 = 29, hari ke-6 = 29 + 5.",
+    "explanation": "Pada hari ke-6 Fajar membaca 9 + (5 × 5) = 34 halaman.",
+    "difficulty": 3,
+    "check": {
+      "expr": "9 + 5 * 5",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-01-q18",
+    "skill_id": "mat-B-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "mcq",
+    "prompt": "Perhatikan pola mengecil: 100, 87, 74, 61, ..., 35. Bilangan berapa yang hilang?",
+    "audio_text": "Perhatikan pola seratus, delapan puluh tujuh, tujuh puluh empat, enam puluh satu, titik-titik, tiga puluh lima. Bilangan berapa yang hilang?",
+    "options": [
+      "48",
+      "49",
+      "47",
+      "51"
+    ],
+    "answer": "48",
+    "hint": "Cari selisih tetapnya: 100 - 87 = 13. Kurangi 61 dengan 13.",
+    "explanation": "Setiap langkah berkurang 13, jadi 61 - 13 = 48.",
+    "difficulty": 3,
+    "check": {
+      "expr": "61 - 13",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-alj-01-q19",
+    "skill_id": "mat-B-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "order",
+    "prompt": "Susun pola bilangan berkurang 15 berikut dari yang TERBESAR ke TERKECIL!",
+    "audio_text": "Susun bilangan 65, 95, 50, dan 80 dari yang terbesar ke terkecil.",
+    "options": [
+      "65",
+      "95",
+      "50",
+      "80"
+    ],
+    "answer": "95,80,65,50",
+    "hint": "Mulai dari 95 lalu kurangi 15 terus: 95, 80, 65, 50.",
+    "explanation": "Urutan pola mengecil dari terbesar adalah 95, 80, 65, 50.",
+    "difficulty": 3,
+    "check": {
+      "expr": "sorted_desc([65, 95, 50, 80])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-B-alj-01-q20",
+    "skill_id": "mat-B-alj-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-aljabar",
+    "type": "match",
+    "prompt": "Pasangkan pola bilangan di kiri dengan bilangan berikutnya di kanan!",
+    "audio_text": "Pasangkan pola bilangan di kiri dengan bilangan berikutnya di kanan.",
+    "options": [
+      "14, 23, 32, 41, ...=50",
+      "88, 79, 70, 61, ...=52",
+      "18, 30, 42, 54, ...=66"
+    ],
+    "answer": "14, 23, 32, 41, ...=50|88, 79, 70, 61, ...=52|18, 30, 42, 54, ...=66",
+    "hint": "Cek polanya: tambah 9 (41 + 9 = 50), kurang 9 (61 - 9 = 52), dan tambah 12 (54 + 12 = 66).",
+    "explanation": "Pasangan yang benar: 50, 52, dan 66.",
+    "difficulty": 3,
+    "check": {
+      "expr": "\"14, 23, 32, 41, ...=50|88, 79, 70, 61, ...=52|18, 30, 42, 54, ...=66\"",
+      "fmt": "text"
+    }
   }
 ]

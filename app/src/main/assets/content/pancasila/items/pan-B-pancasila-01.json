@@ -6,7 +6,12 @@
     "type": "mcq",
     "prompt": "Berdoa sebelum belajar di kelas bersama teman-teman sesuai ajaran agama masing-masing merupakan penerapan sila ke-...",
     "audio_text": "Berdoa sebelum belajar di kelas sesuai ajaran agama masing-masing merupakan penerapan sila ke berapa?",
-    "options": ["Sila ke-1", "Sila ke-2", "Sila ke-3", "Sila ke-4"],
+    "options": [
+      "Sila ke-1",
+      "Sila ke-2",
+      "Sila ke-3",
+      "Sila ke-4"
+    ],
     "answer": "Sila ke-1",
     "hint": "Ingat bunyi sila pertama tentang Ketuhanan Yang Maha Esa.",
     "explanation": "Berdoa dan menjalankan ibadah sesuai keyakinan merupakan wujud ketakwaan yang sesuai dengan sila pertama Pancasila.",
@@ -28,7 +33,15 @@
     "answer": "Cahaya kerohanian dari Tuhan Yang Maha Esa",
     "hint": "Bintang yang bersinar melambangkan petunjuk dan cahaya dari Tuhan.",
     "explanation": "Bintang emas melambangkan cahaya kerohanian dari Tuhan Yang Maha Esa bagi seluruh rakyat Indonesia.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "1. Bintang • 2. Rantai",
+        "3. Pohon Beringin • 4. Kepala Banteng",
+        "5. Padi dan Kapas"
+      ]
+    }
   },
   {
     "id": "pan-B-pancasila-01-q3",
@@ -46,7 +59,15 @@
     "answer": "Perempuan dan laki-laki saling membutuhkan dan menolong",
     "hint": "Mata rantai persegi melambangkan laki-laki dan mata rantai lingkaran melambangkan perempuan.",
     "explanation": "Mata rantai persegi dan lingkaran yang menyatu melambangkan laki-laki dan perempuan yang saling membutuhkan serta menolong.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "1. Bintang • 2. Rantai",
+        "3. Pohon Beringin • 4. Kepala Banteng",
+        "5. Padi dan Kapas"
+      ]
+    }
   },
   {
     "id": "pan-B-pancasila-01-q4",
@@ -82,7 +103,15 @@
     "answer": "Beragam suku bangsa bersatu di bawah naungan Indonesia",
     "hint": "Akar sulur yang banyak melambangkan keberagaman budaya dan suku di Indonesia.",
     "explanation": "Akar tunjang yang kokoh dan sulur yang beragam melambangkan bangsa Indonesia yang bersatu di tengah keberagaman suku dan budaya.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "1. Bintang • 2. Rantai",
+        "3. Pohon Beringin • 4. Kepala Banteng",
+        "5. Padi dan Kapas"
+      ]
+    }
   },
   {
     "id": "pan-B-pancasila-01-q6",
@@ -136,7 +165,15 @@
     "answer": "Berkumpul dan bergerak bersama saat mengambil keputusan",
     "hint": "Hubungkan kebiasaan banteng dengan cara warga bermusyawarah.",
     "explanation": "Banteng dikenal suka berkumpul, menggambarkan masyarakat yang berdiskusi bersama untuk mencapai mufakat.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "1. Bintang • 2. Rantai",
+        "3. Pohon Beringin • 4. Kepala Banteng",
+        "5. Padi dan Kapas"
+      ]
+    }
   },
   {
     "id": "pan-B-pancasila-01-q9",
@@ -154,7 +191,15 @@
     "answer": "Pangan dan sandang",
     "hint": "Padi menghasilkan makanan pokok, sedangkan kapas menjadi bahan pembuat kain.",
     "explanation": "Padi melambangkan pangan (makanan) dan kapas melambangkan sandang (pakaian) sebagai wujud keadilan sosial bagi seluruh rakyat.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "1. Bintang • 2. Rantai",
+        "3. Pohon Beringin • 4. Kepala Banteng",
+        "5. Padi dan Kapas"
+      ]
+    }
   },
   {
     "id": "pan-B-pancasila-01-q10",
@@ -181,7 +226,12 @@
     "type": "mcq",
     "prompt": "Saat kelas mengumpulkan bantuan untuk korban banjir, Raka menyisihkan sebagian uang jajannya tanpa memamerkannya. Tindakan Raka sesuai sila ...",
     "audio_text": "Raka menyisihkan sebagian uang jajannya untuk korban banjir tanpa memamerkannya. Tindakan Raka sesuai sila ke berapa?",
-    "options": ["Sila ke-2", "Sila ke-1", "Sila ke-3", "Sila ke-4"],
+    "options": [
+      "Sila ke-2",
+      "Sila ke-1",
+      "Sila ke-3",
+      "Sila ke-4"
+    ],
     "answer": "Sila ke-2",
     "hint": "Berempati dan peduli terhadap penderitaan sesama manusia merupakan inti kemanusiaan.",
     "explanation": "Membantu korban bencana dengan tulus menunjukkan rasa kemanusiaan yang adil dan beradab sesuai sila ke-2.",
@@ -230,7 +280,12 @@
     "type": "mcq",
     "prompt": "Nadia menghargai lukisan buatan temannya yang belum sempurna, sementara Bagas mematikan keran air sekolah setelah mencuci tangan. Keduanya telah menerapkan nilai sila ke-...",
     "audio_text": "Nadia menghargai karya temannya, dan Bagas menghemat air di sekolah. Keduanya menerapkan nilai sila ke berapa?",
-    "options": ["Sila ke-5", "Sila ke-1", "Sila ke-3", "Sila ke-4"],
+    "options": [
+      "Sila ke-5",
+      "Sila ke-1",
+      "Sila ke-3",
+      "Sila ke-4"
+    ],
     "answer": "Sila ke-5",
     "hint": "Menghargai hasil karya orang lain dan menjaga fasilitas serta tidak boros termasuk butir sila terakhir.",
     "explanation": "Menghargai hasil karya orang lain dan bersikap hemat tanpa merusak kepentingan umum merupakan penerapan sila ke-5 Pancasila.",
@@ -294,11 +349,24 @@
     "type": "order",
     "prompt": "Urutkan lambang sila Pancasila berikut dari sila ke-1 sampai sila ke-4!",
     "audio_text": "Urutkan lambang sila Pancasila berikut dari sila pertama sampai sila keempat.",
-    "options": ["Pohon beringin", "Kepala banteng", "Bintang emas", "Rantai emas"],
+    "options": [
+      "Pohon beringin",
+      "Kepala banteng",
+      "Bintang emas",
+      "Rantai emas"
+    ],
     "answer": "Bintang emas,Rantai emas,Pohon beringin,Kepala banteng",
     "hint": "Mulai dari simbol ketuhanan, lalu kemanusiaan, persatuan, dan musyawarah.",
     "explanation": "Urutan lambang sila 1 sampai 4 adalah bintang emas, rantai emas, pohon beringin, dan kepala banteng.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "1. Bintang • 2. Rantai",
+        "3. Pohon Beringin • 4. Kepala Banteng",
+        "5. Padi dan Kapas"
+      ]
+    }
   },
   {
     "id": "pan-B-pancasila-01-q19",

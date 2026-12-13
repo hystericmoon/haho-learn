@@ -6,7 +6,12 @@
     "type": "mcq",
     "prompt": "Berkata dan berbuat sesuai dengan kenyataan yang sebenarnya disebut sikap ...",
     "audio_text": "Berkata dan berbuat sesuai dengan kenyataan yang sebenarnya disebut sikap apa? Pilih: Jujur, Sombong, Malas, atau Iri hati.",
-    "options": ["Jujur", "Sombong", "Malas", "Iri hati"],
+    "options": [
+      "Jujur",
+      "Sombong",
+      "Malas",
+      "Iri hati"
+    ],
     "answer": "Jujur",
     "hint": "Lawan kata dari jujur adalah dusta atau bohong.",
     "explanation": "Jujur berarti berkata benar sesuai kenyataan dan tidak menipu orang lain.",
@@ -46,7 +51,13 @@
     "answer": "Dipercaya orang lain dan hati tenang",
     "hint": "Orang jujur disukai Allah dan dipercaya oleh keluarga serta teman.",
     "explanation": "Kejujuran membawa ketenangan hati, kepercayaan orang lain, dan rida Allah.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-A-akhlak-03-q4",
@@ -91,7 +102,12 @@
     "type": "mcq",
     "prompt": "Saat tiba di depan pintu rumah orang lain untuk bertamu, hal pertama yang kita lakukan adalah mengetuk pintu dengan sopan dan mengucap ...",
     "audio_text": "Saat tiba di depan pintu rumah orang lain untuk bertamu, hal pertama yang kita lakukan adalah mengetuk pintu dengan sopan dan mengucap apa? Pilih: Salam, Teriakan keras, Keluhan, atau Candaan.",
-    "options": ["Salam", "Teriakan keras", "Keluhan", "Candaan"],
+    "options": [
+      "Salam",
+      "Teriakan keras",
+      "Keluhan",
+      "Candaan"
+    ],
     "answer": "Salam",
     "hint": "Ucapkan Assalamu'alaikum warahmatullahi wabarakatuh.",
     "explanation": "Sunah Nabi saw. ketika bertamu adalah mengucapkan salam dan meminta izin sebelum masuk.",
@@ -149,7 +165,13 @@
     "answer": "Mengerjakan sendiri tanpa mencontek",
     "hint": "Mencontek termasuk perbuatan tidak jujur.",
     "explanation": "Anak yang jujur mengerjakan ujian sesuai kemampuannya sendiri dan tidak mencontek.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-A-akhlak-03-q10",
@@ -271,7 +293,13 @@
     "answer": "Mengakui kesalahan dengan jujur,Meminta maaf kepada orang tua,Membantu membersihkan pecahan kaca",
     "hint": "Mulai dari berkata jujur, meminta maaf, lalu bertanggung jawab.",
     "explanation": "Anak yang jujur berani mengakui kesalahan, meminta maaf, dan ikut bertanggung jawab.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-A-akhlak-03-q17",
@@ -289,7 +317,13 @@
     "answer": "Menyerahkan ke guru atau menanyakan pemiliknya",
     "hint": "Barang yang bukan milik kita tidak boleh diambil.",
     "explanation": "Mengembalikan barang temuan kepada pemilik atau guru merupakan bukti kejujuran dan amanah.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-A-akhlak-03-q18",

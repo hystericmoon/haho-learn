@@ -21,12 +21,15 @@ import androidx.compose.material.icons.automirrored.rounded.MenuBook
 import androidx.compose.material.icons.automirrored.rounded.TrendingUp
 import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material.icons.rounded.AutoStories
+import androidx.compose.material.icons.rounded.Bookmark
+import androidx.compose.material.icons.rounded.BookmarkBorder
 import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.ChevronRight
 import androidx.compose.material.icons.rounded.CloudDone
 import androidx.compose.material.icons.rounded.CloudOff
 import androidx.compose.material.icons.rounded.CloudSync
 import androidx.compose.material.icons.rounded.Description
+import androidx.compose.material.icons.rounded.EmojiEvents
 import androidx.compose.material.icons.rounded.ExpandLess
 import androidx.compose.material.icons.rounded.ExpandMore
 import androidx.compose.material.icons.rounded.Key
@@ -660,9 +663,78 @@ internal fun ExtraSubjectsSpotlightCard(
 }
 
 @Composable
+internal fun FamilyPrintAndCoPlayCard(
+    childName: String,
+    onPrintWorksheet: () -> Unit,
+    onPrintCertificate: () -> Unit,
+    onOpenCoPlay: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    HahoTile(
+        fillColor = SurfaceWhite,
+        borderColor = BorderCool,
+        cornerRadius = HahoTokens.RadiusLarge,
+        shadowSize = 1.dp,
+        contentPadding = PaddingValues(16.dp),
+        modifier = modifier
+            .fillMaxWidth()
+            .testTag("parent_print_coplay_card")
+    ) {
+        Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            ParentSectionLabel(
+                title = "Paket Cetak & Belajar Bareng",
+                subtitle = "Lembar latihan khusus $childName, sertifikat penghargaan, dan kartu obrolan keluarga"
+            )
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
+                HahoButton(
+                    text = "Lembar Latihan",
+                    onClick = onPrintWorksheet,
+                    fillColor = PastelSky,
+                    textColor = InkNavy,
+                    leadingIcon = Icons.Rounded.Print,
+                    shadowSize = HahoTokens.ShadowSmall,
+                    contentPadding = PaddingValues(horizontal = 10.dp, vertical = 10.dp),
+                    modifier = Modifier
+                        .weight(1f)
+                        .testTag("parent_print_worksheet_btn")
+                )
+                HahoButton(
+                    text = "Sertifikat Anak",
+                    onClick = onPrintCertificate,
+                    fillColor = PastelButter,
+                    textColor = InkNavy,
+                    leadingIcon = Icons.Rounded.EmojiEvents,
+                    shadowSize = HahoTokens.ShadowSmall,
+                    contentPadding = PaddingValues(horizontal = 10.dp, vertical = 10.dp),
+                    modifier = Modifier
+                        .weight(1f)
+                        .testTag("parent_print_certificate_btn")
+                )
+            }
+            HahoButton(
+                text = "Buka Kartu Obrolan Belajar Bareng",
+                onClick = onOpenCoPlay,
+                fillColor = PastelMint,
+                textColor = InkNavy,
+                leadingIcon = Icons.Rounded.People,
+                shadowSize = HahoTokens.ShadowSmall,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .testTag("parent_open_coplay_btn")
+            )
+        }
+    }
+}
+
+@Composable
 internal fun UpcomingTopicsCard(
     upcoming: List<UpcomingTopicItem>,
     onLaunchTopic: (SubjectKey, CurriculumTopic, String, String) -> Unit,
+    pinnedTopicIds: Set<String> = emptySet(),
+    onTogglePin: (String) -> Unit = {},
     modifier: Modifier = Modifier
 ) {
     Column(
@@ -734,6 +806,24 @@ internal fun UpcomingTopicsCard(
                                     color = InkNavy,
                                     maxLines = 1,
                                     overflow = TextOverflow.Ellipsis
+                                )
+                            }
+                            val isPinned = item.topic.id in pinnedTopicIds
+                            Box(
+                                modifier = Modifier
+                                    .size(HahoTokens.TouchTargetMin)
+                                    .clip(CircleShape)
+                                    .background(if (isPinned) PastelSky else SurfaceMuted, CircleShape)
+                                    .border(1.5.dp, if (isPinned) InkNavy else BorderCool, CircleShape)
+                                    .clickable { onTogglePin(item.topic.id) }
+                                    .testTag("pin_topic_${item.topic.id}"),
+                                contentAlignment = Alignment.Center
+                            ) {
+                                Icon(
+                                    imageVector = if (isPinned) Icons.Rounded.Bookmark else Icons.Rounded.BookmarkBorder,
+                                    contentDescription = if (isPinned) "Lepas tanda persiapan ulangan" else "Tandai untuk persiapan ulangan",
+                                    tint = InkNavy,
+                                    modifier = Modifier.size(18.dp)
                                 )
                             }
                             Box(

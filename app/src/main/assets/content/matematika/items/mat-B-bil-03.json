@@ -6,7 +6,12 @@
     "type": "mcq",
     "prompt": "Ibu membuat 6 piring sate. Setiap piring berisi 8 tusuk sate. Berapa jumlah semua tusuk sate?",
     "audio_text": "Ibu membuat enam piring sate. Setiap piring berisi delapan tusuk sate. Berapa jumlah semua tusuk sate?",
-    "options": ["48", "42", "54", "14"],
+    "options": [
+      "48",
+      "42",
+      "54",
+      "14"
+    ],
     "answer": "48",
     "hint": "Kalikan banyak piring dengan isi setiap piring: 6 × 8.",
     "explanation": "6 × 8 = 48 tusuk sate.",
@@ -32,7 +37,12 @@
     "type": "mcq",
     "prompt": "Bu Guru Sari membagikan 56 pensil sama banyak kepada 8 kelompok. Berapa pensil tiap kelompok?",
     "audio_text": "Bu Guru Sari membagikan lima puluh enam pensil sama banyak kepada delapan kelompok. Berapa pensil yang diterima tiap kelompok?",
-    "options": ["7", "6", "8", "9"],
+    "options": [
+      "7",
+      "6",
+      "8",
+      "9"
+    ],
     "answer": "7",
     "hint": "Cari bilangan yang jika dikali 8 hasilnya 56.",
     "explanation": "56 ÷ 8 = 7 karena 7 × 8 = 56.",
@@ -58,10 +68,323 @@
     "type": "match",
     "prompt": "Pasangkan perkalian/pembagian di kiri dengan hasilnya di kanan!",
     "audio_text": "Pasangkan operasi perkalian dan pembagian di kiri dengan hasil yang benar di kanan.",
-    "options": ["12 × 4=48", "72 ÷ 9=8", "15 × 6=90"],
+    "options": [
+      "12 × 4=48",
+      "72 ÷ 9=8",
+      "15 × 6=90"
+    ],
     "answer": "12 × 4=48|72 ÷ 9=8|15 × 6=90",
     "hint": "Untuk 15 × 6, hitung (10 × 6) + (5 × 6).",
     "explanation": "12 × 4 = 48, 72 ÷ 9 = 8, dan 15 × 6 = 90.",
     "difficulty": 3
+  },
+  {
+    "id": "mat-B-bil-03-q6",
+    "skill_id": "mat-B-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Hitung perkalian: 7 × 8 = ...",
+    "audio_text": "Berapakah hasil tujuh dikali delapan?",
+    "options": [
+      "56",
+      "54",
+      "48",
+      "64"
+    ],
+    "answer": "56",
+    "hint": "Ingat 7 × 8 sama dengan (7 × 4) × 2 = 28 + 28.",
+    "explanation": "Hasil 7 × 8 = 56.",
+    "difficulty": 1,
+    "check": {
+      "expr": "7 * 8",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-03-q7",
+    "skill_id": "mat-B-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "prompt": "Di kelas ada 5 meja. Di setiap meja duduk 6 siswa. Berapa jumlah semua siswa?",
+    "audio_text": "Di kelas ada lima meja dan setiap meja diduduki enam siswa. Berapa jumlah semua siswa?",
+    "options": [],
+    "answer": "30",
+    "hint": "Kalikan banyak meja dengan banyak siswa tiap meja: 5 × 6.",
+    "explanation": "Jumlah seluruh siswa adalah 5 × 6 = 30 siswa.",
+    "difficulty": 1,
+    "check": {
+      "expr": "5 * 6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-03-q8",
+    "skill_id": "mat-B-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Hitung pembagian: 42 ÷ 6 = ...",
+    "audio_text": "Berapakah hasil empat puluh dua dibagi enam?",
+    "options": [
+      "7",
+      "6",
+      "8",
+      "9"
+    ],
+    "answer": "7",
+    "hint": "Cari bilangan yang jika dikali 6 hasilnya 42: 6 × 7 = 42.",
+    "explanation": "Karena 6 × 7 = 42, maka 42 ÷ 6 = 7.",
+    "difficulty": 1,
+    "check": {
+      "expr": "42 // 6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-03-q9",
+    "skill_id": "mat-B-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Raka menanam 8 baris cabai. Tiap baris berisi 9 bibit. Berapa seluruh bibit cabai yang ditanam?",
+    "audio_text": "Raka menanam delapan baris cabai dan tiap baris berisi sembilan bibit. Berapa seluruh bibit cabai?",
+    "options": [
+      "72",
+      "63",
+      "81",
+      "64"
+    ],
+    "answer": "72",
+    "hint": "Hitung 8 × 10 = 80, lalu kurangi 8 sekali.",
+    "explanation": "Total bibit cabai adalah 8 × 9 = 72 bibit.",
+    "difficulty": 2,
+    "check": {
+      "expr": "8 * 9",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-03-q10",
+    "skill_id": "mat-B-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "prompt": "Ibu punya 63 kue lemper dan membaginya sama rata ke dalam 9 kotak. Berapa kue lemper di setiap kotak?",
+    "audio_text": "Ibu punya enam puluh tiga kue lemper dibagi sama rata ke sembilan kotak. Berapa kue di setiap kotak?",
+    "options": [],
+    "answer": "7",
+    "hint": "Cari bilangan pengali 9 yang hasilnya 63: 9 × 7 = 63.",
+    "explanation": "Setiap kotak berisi 63 ÷ 9 = 7 kue lemper.",
+    "difficulty": 2,
+    "check": {
+      "expr": "63 // 9",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-03-q11",
+    "skill_id": "mat-B-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Hitung perkalian: 14 × 6 = ...",
+    "audio_text": "Berapakah hasil empat belas dikali enam?",
+    "options": [
+      "84",
+      "74",
+      "86",
+      "78"
+    ],
+    "answer": "84",
+    "hint": "Uraikan 14 menjadi 10 + 4: hitung (10 × 6) + (4 × 6) = 60 + 24.",
+    "explanation": "Hasil 14 × 6 = 60 + 24 = 84.",
+    "difficulty": 2,
+    "check": {
+      "expr": "14 * 6",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-03-q12",
+    "skill_id": "mat-B-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "prompt": "Hitung pembagian: 96 ÷ 4 = ...",
+    "audio_text": "Berapakah hasil sembilan puluh enam dibagi empat?",
+    "options": [],
+    "answer": "24",
+    "hint": "Bagi 80 ÷ 4 = 20, lalu sisanya 16 ÷ 4 = 4, kemudian jumlahkan 20 + 4.",
+    "explanation": "Hasil 96 ÷ 4 = 24.",
+    "difficulty": 2,
+    "check": {
+      "expr": "96 // 4",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-03-q13",
+    "skill_id": "mat-B-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Ada 75 butir telur yang dikemas dalam wadah isi 5 butir. Berapa wadah yang dibutuhkan?",
+    "audio_text": "Ada tujuh puluh lima telur dikemas dalam wadah isi lima butir. Berapa wadah yang dibutuhkan?",
+    "options": [
+      "15",
+      "14",
+      "16",
+      "12"
+    ],
+    "answer": "15",
+    "hint": "Pecah 75 menjadi 50 + 25: 50 ÷ 5 = 10 dan 25 ÷ 5 = 5, lalu 10 + 5.",
+    "explanation": "Banyak wadah yang dibutuhkan adalah 75 ÷ 5 = 15 wadah.",
+    "difficulty": 2,
+    "check": {
+      "expr": "75 // 5",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-03-q14",
+    "skill_id": "mat-B-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "order",
+    "prompt": "Urutkan hasil hitung berikut dari TERKECIL ke TERBESAR: 7 × 6, 9 × 4, 8 × 7, 12 × 4!",
+    "audio_text": "Urutkan hasil perkalian 42, 36, 56, dan 48 dari terkecil ke terbesar.",
+    "options": [
+      "42",
+      "36",
+      "56",
+      "48"
+    ],
+    "answer": "36,42,48,56",
+    "hint": "Hitung dulu hasilnya: 9 × 4 = 36, 7 × 6 = 42, 12 × 4 = 48, 8 × 7 = 56.",
+    "explanation": "Urutan dari terkecil ke terbesar adalah 36, 42, 48, 56.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sorted_asc([7 * 6, 9 * 4, 8 * 7, 12 * 4])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-B-bil-03-q15",
+    "skill_id": "mat-B-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Hitung perkalian: 16 × 5 = ...",
+    "audio_text": "Berapakah hasil enam belas dikali lima?",
+    "options": [
+      "80",
+      "75",
+      "85",
+      "70"
+    ],
+    "answer": "80",
+    "hint": "Uraikan 16 menjadi 10 + 6: hitung (10 × 5) + (6 × 5) = 50 + 30.",
+    "explanation": "Hasil 16 × 5 = 80.",
+    "difficulty": 2,
+    "check": {
+      "expr": "16 * 5",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-03-q16",
+    "skill_id": "mat-B-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Hitung pembagian: 91 ÷ 7 = ...",
+    "audio_text": "Berapakah hasil sembilan puluh satu dibagi tujuh?",
+    "options": [
+      "13",
+      "12",
+      "14",
+      "11"
+    ],
+    "answer": "13",
+    "hint": "Pecah 91 menjadi 70 + 21: 70 ÷ 7 = 10 dan 21 ÷ 7 = 3, lalu jumlahkan.",
+    "explanation": "Hasil 91 ÷ 7 = 10 + 3 = 13.",
+    "difficulty": 2,
+    "check": {
+      "expr": "91 // 7",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-03-q17",
+    "skill_id": "mat-B-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "prompt": "Sari membeli 6 pak pensil berisi 12 batang per pak. Semua pensil itu dibagikan rata kepada 8 temannya. Berapa pensil yang diterima tiap teman?",
+    "audio_text": "Sari membeli enam pak pensil berisi dua belas batang, lalu membaginya rata kepada delapan teman. Berapa pensil tiap teman?",
+    "options": [],
+    "answer": "9",
+    "hint": "Cari jumlah semua pensil dulu (6 × 12 = 72), lalu bagi dengan 8.",
+    "explanation": "Total pensil 6 × 12 = 72, dibagi 8 teman menjadi 72 ÷ 8 = 9 pensil.",
+    "difficulty": 3,
+    "check": {
+      "expr": "(6 * 12) // 8",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-03-q18",
+    "skill_id": "mat-B-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Dalam satu rak ada 4 tingkat, tiap tingkat berisi 18 buku. Jika 15 buku dipinjam, berapa buku yang masih ada di rak?",
+    "audio_text": "Satu rak punya empat tingkat berisi delapan belas buku tiap tingkat. Jika lima belas buku dipinjam, berapa buku yang masih ada?",
+    "options": [
+      "57",
+      "72",
+      "67",
+      "53"
+    ],
+    "answer": "57",
+    "hint": "Hitung dulu total buku: 4 × 18 = 72, lalu kurangi 15 buku yang dipinjam.",
+    "explanation": "Total buku 72, dikurangi 15 menjadi 72 - 15 = 57 buku.",
+    "difficulty": 3,
+    "check": {
+      "expr": "4 * 18 - 15",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-03-q19",
+    "skill_id": "mat-B-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "order",
+    "prompt": "Urutkan hasil pembagian berikut dari TERBESAR ke TERKECIL: 96 ÷ 6, 84 ÷ 3, 95 ÷ 5, 72 ÷ 4!",
+    "audio_text": "Urutkan hasil pembagian 16, 28, 19, dan 18 dari terbesar ke terkecil.",
+    "options": [
+      "16",
+      "28",
+      "19",
+      "18"
+    ],
+    "answer": "28,19,18,16",
+    "hint": "Hitung tiap hasil: 84 ÷ 3 = 28, 95 ÷ 5 = 19, 72 ÷ 4 = 18, 96 ÷ 6 = 16.",
+    "explanation": "Urutan dari terbesar ke terkecil adalah 28, 19, 18, 16.",
+    "difficulty": 3,
+    "check": {
+      "expr": "sorted_desc([96 // 6, 84 // 3, 95 // 5, 72 // 4])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-B-bil-03-q20",
+    "skill_id": "mat-B-bil-03-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "match",
+    "prompt": "Pasangkan operasi hitung di kiri dengan hasilnya yang tepat di kanan!",
+    "audio_text": "Pasangkan operasi hitung di kiri dengan hasilnya yang tepat di kanan.",
+    "options": [
+      "13 × 7=91",
+      "85 ÷ 5=17",
+      "16 × 6=96"
+    ],
+    "answer": "13 × 7=91|85 ÷ 5=17|16 × 6=96",
+    "hint": "Hitung masing-masing: 13 × 7 = 91, 85 ÷ 5 = 17, dan 16 × 6 = 96.",
+    "explanation": "Pasangan yang benar: 13 × 7 = 91, 85 ÷ 5 = 17, dan 16 × 6 = 96.",
+    "difficulty": 3,
+    "check": {
+      "expr": "\"13 × 7=91|85 ÷ 5=17|16 × 6=96\"",
+      "fmt": "text"
+    }
   }
 ]

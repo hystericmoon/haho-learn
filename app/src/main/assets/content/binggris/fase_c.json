@@ -94,6 +94,20 @@
             }
           ],
           "items_file": "items/eng-C-09.json"
+        },
+        {
+          "id": "eng-C-read-02",
+          "title": "Reading: A Clean-Up Day at the Beach",
+          "kelas": 6,
+          "order": 13,
+          "skills": [
+            {
+              "id": "eng-C-read-02-s1",
+              "desc": "Membaca cerita dan dialog bahasa Inggris tentang pengalaman masa lalu, petunjuk arah, dan rencana masa depan",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/eng-C-read-02.json"
         }
       ]
     },

@@ -38,9 +38,11 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.material.icons.automirrored.rounded.Backspace
+import androidx.compose.material.icons.automirrored.rounded.MenuBook
 import androidx.compose.material.icons.automirrored.rounded.VolumeUp
 import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material.icons.rounded.Check
+import androidx.compose.material.icons.rounded.Edit
 import androidx.compose.material.icons.rounded.Home
 import androidx.compose.material.icons.rounded.Lightbulb
 import androidx.compose.material.icons.rounded.Refresh
@@ -79,6 +81,8 @@ import com.example.ui.components.PaperBuddy
 import com.example.ui.components.PaperCraftBuddy
 import com.example.ui.components.HahoAnswerOption
 import com.example.ui.components.HahoLayout
+import com.example.ui.components.LearnFirstIntroView
+import com.example.ui.components.MathScratchpadOverlay
 import com.example.ui.components.hahoLayout
 import com.example.ui.components.hahoUseSplit
 import com.example.ui.components.SPLIT_MIN_WIDTH
@@ -127,15 +131,33 @@ fun PracticeScreen(
     onReplay: () -> Unit,
     modifier: Modifier = Modifier,
     /** Fase A: speaks the text of a tapped answer option. */
-    onSpeakText: (String) -> Unit = {}
+    onSpeakText: (String) -> Unit = {},
+    onDismissLearnFirst: () -> Unit = {},
+    onOpenLearnFirst: () -> Unit = {},
+    onToggleScratchpad: () -> Unit = {},
+    onSpeakStudyCard: (String) -> Unit = {}
 ) {
-    BackHandler(onBack = onExit)
+    BackHandler(onBack = {
+        if (state.showScratchpad) onToggleScratchpad() else onExit()
+    })
 
     if (state.isSessionComplete) {
         SessionCompleteView(
             state = state,
             onBackHome = onExit,
             onReplay = onReplay,
+            modifier = modifier
+        )
+        return
+    }
+
+    if (state.showLearnFirst && state.studyCards.isNotEmpty()) {
+        LearnFirstIntroView(
+            topicTitle = state.topic?.title.orEmpty(),
+            cards = state.studyCards,
+            onSpeakCard = onSpeakStudyCard,
+            onStartPractice = onDismissLearnFirst,
+            onExit = onExit,
             modifier = modifier
         )
         return
@@ -229,6 +251,26 @@ fun PracticeScreen(
                         modifier = Modifier.testTag("practice_audio_button")
                     )
                 }
+
+                if (state.studyCards.isNotEmpty()) {
+                    HahoIconButton(
+                        icon = Icons.AutoMirrored.Rounded.MenuBook,
+                        contentDescription = "Buka kartu belajar dulu",
+                        onClick = onOpenLearnFirst,
+                        fillColor = PastelSky,
+                        iconTint = InkNavy,
+                        modifier = Modifier.testTag("practice_learn_first_button")
+                    )
+                }
+
+                HahoIconButton(
+                    icon = Icons.Rounded.Edit,
+                    contentDescription = "Buka kertas coret-coret",
+                    onClick = onToggleScratchpad,
+                    fillColor = if (state.showScratchpad) PastelMint else PaperWarm,
+                    iconTint = InkNavy,
+                    modifier = Modifier.testTag("practice_scratchpad_button")
+                )
 
                 HahoIconButton(
                     icon = Icons.Rounded.Lightbulb,
@@ -429,6 +471,13 @@ fun PracticeScreen(
                     }
                 }
             }
+        }
+
+        if (state.showScratchpad) {
+            MathScratchpadOverlay(
+                questionPreview = item.prompt,
+                onClose = onToggleScratchpad
+            )
         }
     }
 }

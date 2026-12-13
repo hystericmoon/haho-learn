@@ -15,7 +15,13 @@
     "answer": "Tertib, aman, dan nyaman bagi semua",
     "hint": "Bayangkan apa yang terjadi jika semua warga mengikuti kesepakatan bersama.",
     "explanation": "Aturan dibuat untuk menciptakan ketertiban, keamanan, keadilan, dan kenyamanan bersama.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-B-uud-02-q2",
@@ -33,7 +39,13 @@
     "answer": "Tata tertib siswa datang paling lambat pukul 07.00",
     "hint": "Aturan tertulis dicetak atau dicatat secara resmi agar diketahui semua warga sekolah.",
     "explanation": "Tata tertib sekolah merupakan aturan tertulis, sedangkan tersenyum dan mengetuk pintu adalah aturan tidak tertulis (norma kesopanan).",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-B-uud-02-q3",
@@ -51,7 +63,13 @@
     "answer": "Mencatat peminjaman dan mengembalikan buku tepat waktu",
     "hint": "Aturan perpustakaan menjaga agar semua siswa bisa membaca buku dengan rapi dan adil.",
     "explanation": "Mencatat peminjaman dan mengembalikan buku tepat waktu menjaga agar buku tetap terawat dan dapat dipinjam teman lain.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-B-uud-02-q4",
@@ -69,7 +87,13 @@
     "answer": "Menjaga keamanan dan ketertiban warga sekitar",
     "hint": "Ketua RT perlu mengenal siapa saja yang menginap di lingkungannya.",
     "explanation": "Aturan tamu wajib lapor membantu Ketua RT dan warga menjaga keamanan lingkungan tempat tinggal.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-B-uud-02-q5",
@@ -87,7 +111,13 @@
     "answer": "Mengucap salam atau menyapa dengan sopan saat berpapasan dengan tetangga",
     "hint": "Aturan tidak tertulis tumbuh dari kebiasaan baik dan sopan santun masyarakat.",
     "explanation": "Menyapa tetangga saat berpapasan adalah norma kesopanan yang tidak ditulis di papan, tetapi dijaga bersama.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-B-uud-02-q6",
@@ -105,7 +135,13 @@
     "answer": "Mengangkat tangan dan menunggu dipersilakan berbicara",
     "hint": "Ingat tata cara berbicara yang tertib di dalam kelas.",
     "explanation": "Mengangkat tangan dan menunggu izin guru menjaga ketertiban kelas dan menghormati orang yang sedang berbicara.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-B-uud-02-q7",
@@ -123,7 +159,13 @@
     "answer": "Mengecilkan suara televisi dan tidak berteriak di luar rumah",
     "hint": "Menjaga ketenangan pada malam hari menghormati hak tetangga untuk beristirahat.",
     "explanation": "Tidak membuat kegaduhan pada jam istirahat warga menunjukkan kepedulian dan kepatuhan pada aturan lingkungan.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-B-uud-02-q8",
@@ -177,7 +219,13 @@
     "answer": "Segera menutup keran air dan melapor kepada petugas sekolah atau guru",
     "hint": "Fasilitas sekolah adalah milik bersama yang harus kita jaga bersama pula.",
     "explanation": "Menutup keran menghemat air dan mencegah teman lain terpeleset. Melapor membantu lantai segera dibersihkan.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-B-uud-02-q11",
@@ -195,7 +243,13 @@
     "answer": "Agar sesuai dengan kebutuhan dan kondisi terbaru semua warga",
     "hint": "Kesepakatan kelas dapat ditinjau ulang bila situasi berubah.",
     "explanation": "Aturan dibuat untuk kebaikan bersama sehingga dapat disesuaikan lewat musyawarah jika ada kebutuhan baru.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-B-uud-02-q12",
@@ -213,7 +267,13 @@
     "answer": "Bersepeda di sisi kiri jalan dengan kecepatan wajar dan tidak berjajar memenuhi jalan",
     "hint": "Jalan perumahan dipakai bersama oleh pejalan kaki dan pengendara lain.",
     "explanation": "Bersepeda di sisi kiri dengan tertib melindungi keselamatan diri sendiri dan pengguna jalan lainnya.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-B-uud-02-q13",
@@ -249,7 +309,13 @@
     "answer": "Menyampaikan usulan dengan sopan melalui Ketua RT atau musyawarah warga",
     "hint": "Menegur atau mengingatkan pelanggaran aturan harus dilakukan dengan cara beradab.",
     "explanation": "Menyampaikan masukan dengan sopan atau melalui pengurus RT menjaga kerukunan sekaligus menegakkan aturan bersama.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-B-uud-02-q15",
@@ -266,7 +332,13 @@
     "answer": "Memakai seragam rapi dan mengikuti upacara=Sekolah|Tamu menginap wajib melapor kepada Ketua RT=Lingkungan tempat tinggal|Merapikan tempat tidur setelah bangun pagi=Rumah",
     "hint": "Perhatikan kata kunci seragam, Ketua RT, dan tempat tidur.",
     "explanation": "Setiap lingkungan—rumah, sekolah, dan masyarakat—memiliki aturan yang sesuai dengan kegiatannya.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-B-uud-02-q16",
@@ -283,7 +355,13 @@
     "answer": "Aturan tertulis di sekolah=Jadwal piket dan tata tertib kelas|Aturan tidak tertulis di masyarakat=Menyapa tetangga yang lebih tua dengan ramah|Aturan tertulis di lingkungan=Papan larangan membuang sampah di sungai",
     "hint": "Aturan tertulis berbentuk tata tertib atau papan pengumuman, sedangkan tidak tertulis berupa kebiasaan sopan.",
     "explanation": "Baik aturan tertulis maupun tidak tertulis sama-sama penting dipatuhi demi ketertiban.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-B-uud-02-q17",
@@ -336,7 +414,13 @@
     "answer": "Mengumpulkan usulan aturan dari seluruh siswa,Menyepakati aturan yang adil melalui musyawarah,Menempelkan kesepakatan kelas di dinding agar diingat bersama,Menjalankan aturan kelas setiap hari dengan penuh tanggung jawab",
     "hint": "Mulai dari menampung usulan, menyepakati, memajang, lalu melaksanakannya.",
     "explanation": "Kesepakatan kelas dibuat bersama lewat usulan dan musyawarah, lalu dipajang dan dijalankan bersama.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-B-uud-02-q20",
@@ -354,6 +438,12 @@
     "answer": "Mengetuk pintu dan mengucap salam dengan ramah,Duduk setelah dipersilakan oleh tuan rumah,Berbicara seperlunya dan tidak gaduh,Berpamitan dengan sopan sebelum meninggalkan rumah",
     "hint": "Ingat adab bertamu mulai dari mengetuk pintu sampai pamit pulang.",
     "explanation": "Bertamu yang santun dimulai dengan mengetuk pintu dan salam, duduk setelah dipersilakan, menjaga sikap, dan berpamitan.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   }
 ]

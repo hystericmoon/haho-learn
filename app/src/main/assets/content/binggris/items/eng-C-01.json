@@ -4,11 +4,13 @@
   "cp_ref": "046/H/KR/2025:eng-C-membaca",
   "title": "A Trip to Yogyakarta",
   "scene": "market",
-  "audio_text": "Last Sunday, Sari and her family went to Yogyakarta by train. The journey was comfortable and fun. In the morning, they visited a traditional batik museum and saw colorful patterns on cloth. At noon, they ate warm gudeg together. Before going home, Sari bought a small souvenir for her best friend.",
+  "audio_text": "Last Sunday, Sari and her family went to Yogyakarta by train. They left early in the morning while the air was still cool and fresh. Through the train window, Sari saw green rice fields, tall coconut trees, and small villages passing by. The journey was comfortable and fun, and everyone felt excited to explore the city together. When they arrived in Yogyakarta, they first visited a traditional batik museum near the city center. Inside the quiet hall, Sari saw colorful patterns on cloth hanging neatly on the walls. A friendly guide showed them how local artists draw careful lines with warm wax using a small copper tool called a canting. At noon, the family walked to a cozy wooden restaurant because they were getting hungry. They ate warm gudeg with sweet jackfruit, steamed rice, and crispy crackers. Sari also drank a glass of fresh iced tea. Everything tasted delicious, and her father thanked the kind waiter before they continued their walk. In the afternoon, they strolled along a lively market street filled with bright craft stalls. People were chatting politely and choosing neat bags, fans, and hats. Before going home, Sari bought a small souvenir for her best friend: a painted wooden keychain shaped like a traditional horse cart. Later in the evening, they boarded the return train with happy smiles. Sari wrote a short note in her travel notebook so she would always remember the wonderful day.",
   "paragraphs": [
-    "Last Sunday, Sari and her family went to Yogyakarta by train. The journey was comfortable and fun.",
-    "In the morning, they visited a traditional batik museum and saw colorful patterns on cloth.",
-    "At noon, they ate warm gudeg together. Before going home, Sari bought a small souvenir for her best friend."
+    "Last Sunday, Sari and her family went to Yogyakarta by train. They left early in the morning while the air was still cool and fresh. Through the train window, Sari saw green rice fields, tall coconut trees, and small villages passing by. The journey was comfortable and fun, and everyone felt excited to explore the city together.",
+    "When they arrived in Yogyakarta, they first visited a traditional batik museum near the city center. Inside the quiet hall, Sari saw colorful patterns on cloth hanging neatly on the walls. A friendly guide showed them how local artists draw careful lines with warm wax using a small copper tool called a canting.",
+    "At noon, the family walked to a cozy wooden restaurant because they were getting hungry. They ate warm gudeg with sweet jackfruit, steamed rice, and crispy crackers. Sari also drank a glass of fresh iced tea. Everything tasted delicious, and her father thanked the kind waiter before they continued their walk.",
+    "In the afternoon, they strolled along a lively market street filled with bright craft stalls. People were chatting politely and choosing neat bags, fans, and hats. Before going home, Sari bought a small souvenir for her best friend: a painted wooden keychain shaped like a traditional horse cart.",
+    "Later in the evening, they boarded the return train with happy smiles. Sari wrote a short note in her travel notebook so she would always remember the wonderful day."
   ],
   "vocabulary": [
     {
@@ -22,6 +24,18 @@
     {
       "word": "patterns",
       "meaning": "pola atau motif gambar (seperti motif batik)"
+    },
+    {
+      "word": "guide",
+      "meaning": "pemandu (orang yang menjelaskan isi museum atau tempat wisata)"
+    },
+    {
+      "word": "delicious",
+      "meaning": "lezat atau sangat enak"
+    },
+    {
+      "word": "lively",
+      "meaning": "ramai dan penuh semangat"
     },
     {
       "word": "souvenir",
@@ -56,7 +70,7 @@
         "Space rockets"
       ],
       "answer": "Colorful patterns on cloth",
-      "hint": "Check the second paragraph about the morning visit.",
+      "hint": "Check the second paragraph about the museum visit.",
       "explanation": "Di museum batik, Sari melihat motif kain berwarna-warni (\"colorful patterns on cloth\").",
       "difficulty": 1
     },
@@ -69,9 +83,53 @@
       "audio_text": "Who did Sari buy the souvenir for?",
       "options": ["Her best friend", "The train driver", "A museum guard", "Her neighbor's cat"],
       "answer": "Her best friend",
-      "hint": "Read the last sentence carefully.",
+      "hint": "Read the fourth paragraph about the market street.",
       "explanation": "Sari membeli oleh-oleh kecil untuk sahabatnya (\"for her best friend\").",
       "difficulty": 2
+    },
+    {
+      "id": "eng-C-01-q4",
+      "skill_id": "eng-C-01-s1",
+      "cp_ref": "046/H/KR/2025:eng-C-membaca",
+      "type": "mcq",
+      "prompt": "What tool did the local artists use to draw lines with warm wax?",
+      "audio_text": "What tool did the local artists use to draw lines with warm wax?",
+      "options": ["A canting", "A paintbrush", "A pencil", "A spoon"],
+      "answer": "A canting",
+      "hint": "Look at the end of the second paragraph.",
+      "explanation": "Pemandu menjelaskan bahwa perajin menggambar pola dengan lilin hangat memakai alat tembaga kecil bernama canting.",
+      "difficulty": 2
+    },
+    {
+      "id": "eng-C-01-q5",
+      "skill_id": "eng-C-01-s1",
+      "cp_ref": "046/H/KR/2025:eng-C-membaca",
+      "type": "mcq",
+      "prompt": "In paragraph 3, the word \"delicious\" means the food tasted ...",
+      "audio_text": "In paragraph 3, what does the word delicious mean?",
+      "options": ["Very good", "Too salty", "Very bitter", "Cold and dry"],
+      "answer": "Very good",
+      "hint": "Think about how warm gudeg and iced tea made the family feel.",
+      "explanation": "Kata \"delicious\" berarti lezat atau sangat enak (\"very good\").",
+      "difficulty": 2
+    },
+    {
+      "id": "eng-C-01-q6",
+      "skill_id": "eng-C-01-s1",
+      "cp_ref": "046/H/KR/2025:eng-C-membaca",
+      "type": "mcq",
+      "prompt": "Why did Sari write a short note in her travel notebook at the end of the trip?",
+      "audio_text": "Why did Sari write a short note in her travel notebook at the end of the trip?",
+      "options": [
+        "To remember the wonderful day",
+        "To buy another train ticket",
+        "To ask for more gudeg",
+        "To find the city center"
+      ],
+      "answer": "To remember the wonderful day",
+      "hint": "Read the very last sentence of the story.",
+      "explanation": "Sari menulis catatan singkat di buku catatannya agar selalu mengingat hari yang menyenangkan itu (\"so she would always remember the wonderful day\").",
+      "difficulty": 3
     }
   ]
 }

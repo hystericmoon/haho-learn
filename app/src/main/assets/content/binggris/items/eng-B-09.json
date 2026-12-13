@@ -301,7 +301,13 @@
     "answer": "on foot",
     "hint": "Rumah Tari dekat dan ia 'walks there' (berjalan kaki ke sana).",
     "explanation": "Berjalan kaki ('walks') sama artinya dengan 'on foot'.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "sky",
+      "badge_text": "Greetings",
+      "subtitle": "Sapaan Santun"
+    }
   },
   {
     "id": "eng-B-09-q18",

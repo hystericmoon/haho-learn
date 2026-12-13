@@ -13,7 +13,7 @@
       "10"
     ],
     "answer": "10",
-    "hint": "Gunakan operasi kebalikannya: perkalian dan pembagian saling berkebalikan.",
+    "hint": "Bagi hasil perkalian 90 dengan 9.",
     "explanation": "Bilangan yang hilang adalah 10. (90 ÷ 9 = 10)",
     "difficulty": 1,
     "check": {
@@ -35,7 +35,7 @@
       "5"
     ],
     "answer": "5",
-    "hint": "Gunakan operasi kebalikannya: perkalian dan pembagian saling berkebalikan.",
+    "hint": "Cari pembaginya dengan membagi 15 oleh 3.",
     "explanation": "Bilangan yang hilang adalah 5. (15 ÷ 3 = 5)",
     "difficulty": 1,
     "check": {
@@ -52,7 +52,7 @@
     "audio_text": "Isilah titik-titik: titik-titik dikali sembilan sama dengan enam puluh tiga",
     "options": [],
     "answer": "7",
-    "hint": "Gunakan operasi kebalikannya: perkalian dan pembagian saling berkebalikan.",
+    "hint": "Bagi hasil perkalian 63 dengan 9.",
     "explanation": "Bilangan yang hilang adalah 7. (63 ÷ 9 = 7)",
     "difficulty": 1,
     "check": {
@@ -74,7 +74,7 @@
       "12"
     ],
     "answer": "4",
-    "hint": "Gunakan operasi kebalikannya: perkalian dan pembagian saling berkebalikan.",
+    "hint": "Cari pembaginya dengan membagi 16 oleh 4.",
     "explanation": "Bilangan yang hilang adalah 4. (16 ÷ 4 = 4)",
     "difficulty": 1,
     "check": {
@@ -96,7 +96,7 @@
       "9"
     ],
     "answer": "9",
-    "hint": "Gunakan operasi kebalikannya: perkalian dan pembagian saling berkebalikan.",
+    "hint": "Bagi hasil perkalian 90 dengan 10.",
     "explanation": "Bilangan yang hilang adalah 9. (90 ÷ 10 = 9)",
     "difficulty": 1,
     "check": {
@@ -118,7 +118,7 @@
       "13"
     ],
     "answer": "8",
-    "hint": "Gunakan operasi kebalikannya: perkalian dan pembagian saling berkebalikan.",
+    "hint": "Bagi hasil perkalian 40 dengan 5.",
     "explanation": "Bilangan yang hilang adalah 8. (40 ÷ 5 = 8)",
     "difficulty": 1,
     "check": {
@@ -135,7 +135,7 @@
     "audio_text": "Isilah titik-titik: titik-titik dibagi lima sama dengan empat belas",
     "options": [],
     "answer": "70",
-    "hint": "Bilangan yang dibagi diperoleh dengan mengalikan hasil bagi dan pembagi.",
+    "hint": "Gunakan kebalikan pembagian: kalikan hasil bagi 14 dengan pembagi 5.",
     "explanation": "14 × 5 = 70.",
     "difficulty": 1,
     "check": {
@@ -152,7 +152,7 @@
     "audio_text": "Isilah titik-titik: titik-titik dibagi empat sama dengan dua belas",
     "options": [],
     "answer": "48",
-    "hint": "Bilangan yang dibagi diperoleh dengan mengalikan hasil bagi dan pembagi.",
+    "hint": "Gunakan kebalikan pembagian: kalikan hasil bagi 12 dengan pembagi 4.",
     "explanation": "12 × 4 = 48.",
     "difficulty": 1,
     "check": {
@@ -174,7 +174,7 @@
       "18"
     ],
     "answer": "80",
-    "hint": "Bilangan yang dibagi diperoleh dengan mengalikan hasil bagi dan pembagi.",
+    "hint": "Gunakan kebalikan pembagian: kalikan hasil bagi 10 dengan pembagi 8.",
     "explanation": "10 × 8 = 80.",
     "difficulty": 1,
     "check": {
@@ -191,7 +191,7 @@
     "audio_text": "Isilah titik-titik: titik-titik dibagi enam sama dengan lima",
     "options": [],
     "answer": "30",
-    "hint": "Bilangan yang dibagi diperoleh dengan mengalikan hasil bagi dan pembagi.",
+    "hint": "Gunakan kebalikan pembagian: kalikan hasil bagi 5 dengan pembagi 6.",
     "explanation": "5 × 6 = 30.",
     "difficulty": 1,
     "check": {
@@ -213,7 +213,7 @@
       "117"
     ],
     "answer": "117",
-    "hint": "Bilangan yang dibagi diperoleh dengan mengalikan hasil bagi dan pembagi.",
+    "hint": "Gunakan kebalikan pembagian: kalikan hasil bagi 13 dengan pembagi 9.",
     "explanation": "13 × 9 = 117.",
     "difficulty": 1,
     "check": {
@@ -230,7 +230,7 @@
     "audio_text": "Isilah titik-titik: lima dikali titik-titik ditambah tiga sama dengan enam puluh tiga",
     "options": [],
     "answer": "12",
-    "hint": "Kurangi dulu dengan bilangan yang ditambahkan, lalu bagi.",
+    "hint": "Untuk mencari bilangan awal, kurangi 63 dengan 3.",
     "explanation": "63 − 3 = 60. 60 ÷ 5 = 12.",
     "difficulty": 2,
     "check": {
@@ -252,7 +252,7 @@
       "12"
     ],
     "answer": "7",
-    "hint": "Kurangi dulu dengan bilangan yang ditambahkan, lalu bagi.",
+    "hint": "Untuk mencari bilangan awal, kurangi 38 dengan 10.",
     "explanation": "38 − 10 = 28. 28 ÷ 4 = 7.",
     "difficulty": 2,
     "check": {
@@ -274,7 +274,7 @@
       "12"
     ],
     "answer": "10",
-    "hint": "Kurangi dulu dengan bilangan yang ditambahkan, lalu bagi.",
+    "hint": "Untuk mencari bilangan awal, kurangi 55 dengan 5.",
     "explanation": "55 − 5 = 50. 50 ÷ 5 = 10.",
     "difficulty": 2,
     "check": {
@@ -291,7 +291,7 @@
     "audio_text": "Isilah titik-titik: tiga dikali titik-titik ditambah dua puluh sama dengan lima puluh",
     "options": [],
     "answer": "10",
-    "hint": "Kurangi dulu dengan bilangan yang ditambahkan, lalu bagi.",
+    "hint": "Untuk mencari bilangan awal, kurangi 50 dengan 20.",
     "explanation": "50 − 20 = 30. 30 ÷ 3 = 10.",
     "difficulty": 2,
     "check": {
@@ -313,7 +313,7 @@
       "6"
     ],
     "answer": "4",
-    "hint": "Kurangi dulu dengan bilangan yang ditambahkan, lalu bagi.",
+    "hint": "Untuk mencari bilangan awal, kurangi 17 dengan 5.",
     "explanation": "17 − 5 = 12. 12 ÷ 3 = 4.",
     "difficulty": 2,
     "check": {
@@ -335,7 +335,7 @@
       "6"
     ],
     "answer": "4",
-    "hint": "Bagi hasil dengan pengali dulu, lalu kurangi bilangan yang ditambahkan.",
+    "hint": "Bagi 48 dengan 8 dulu, lalu kurangi hasilnya dengan 2.",
     "explanation": "48 ÷ 8 = 6. 6 − 2 = 4.",
     "difficulty": 2,
     "check": {
@@ -352,7 +352,7 @@
     "audio_text": "Isilah titik-titik: (titik-titik ditambah lima) dikali lima sama dengan tujuh puluh lima",
     "options": [],
     "answer": "10",
-    "hint": "Bagi hasil dengan pengali dulu, lalu kurangi bilangan yang ditambahkan.",
+    "hint": "Bagi 75 dengan 5 dulu, lalu kurangi hasilnya dengan 5.",
     "explanation": "75 ÷ 5 = 15. 15 − 5 = 10.",
     "difficulty": 2,
     "check": {
@@ -374,7 +374,7 @@
       "18"
     ],
     "answer": "14",
-    "hint": "Bagi hasil dengan pengali dulu, lalu kurangi bilangan yang ditambahkan.",
+    "hint": "Bagi 126 dengan 7 dulu, lalu kurangi hasilnya dengan 4.",
     "explanation": "126 ÷ 7 = 18. 18 − 4 = 14.",
     "difficulty": 2,
     "check": {
@@ -396,7 +396,7 @@
       "8"
     ],
     "answer": "3",
-    "hint": "Bagi hasil dengan pengali dulu, lalu kurangi bilangan yang ditambahkan.",
+    "hint": "Bagi 32 dengan 4 dulu, lalu kurangi hasilnya dengan 5.",
     "explanation": "32 ÷ 4 = 8. 8 − 5 = 3.",
     "difficulty": 2,
     "check": {
@@ -413,7 +413,7 @@
     "audio_text": "Isilah titik-titik: (titik-titik ditambah sembilan) dikali tujuh sama dengan seratus lima",
     "options": [],
     "answer": "6",
-    "hint": "Bagi hasil dengan pengali dulu, lalu kurangi bilangan yang ditambahkan.",
+    "hint": "Bagi 105 dengan 7 dulu, lalu kurangi hasilnya dengan 9.",
     "explanation": "105 ÷ 7 = 15. 15 − 9 = 6.",
     "difficulty": 2,
     "check": {
@@ -430,7 +430,7 @@
     "audio_text": "Pak Tani menanam padi dalam titik-titik baris. Setiap baris ada sepuluh rumpun. Seluruhnya seratus sepuluh rumpun. Banyak baris adalah titik-titik",
     "options": [],
     "answer": "11",
-    "hint": "Bagi jumlah seluruhnya dengan isi tiap kelompok.",
+    "hint": "Bagi jumlah seluruhnya (110) dengan isi tiap kelompok (10).",
     "explanation": "110 ÷ 10 = 11.",
     "difficulty": 2,
     "check": {
@@ -447,7 +447,7 @@
     "audio_text": "Sebuah gedung memiliki titik-titik lantai. Tiap lantai punya sepuluh ruangan. Seluruhnya ada tujuh puluh ruangan. Banyak lantai adalah titik-titik",
     "options": [],
     "answer": "7",
-    "hint": "Bagi jumlah seluruhnya dengan isi tiap kelompok.",
+    "hint": "Perhatikan angka 10 dan 70 pada soal: bagi jumlah seluruhnya dengan isi tiap kelompok.",
     "explanation": "70 ÷ 10 = 7.",
     "difficulty": 2,
     "check": {
@@ -469,7 +469,7 @@
       "60"
     ],
     "answer": "12",
-    "hint": "Bagi jumlah seluruhnya dengan isi tiap kelompok.",
+    "hint": "Bagi jumlah seluruhnya (120) dengan isi tiap kelompok (10).",
     "explanation": "120 ÷ 10 = 12.",
     "difficulty": 2,
     "check": {
@@ -491,7 +491,7 @@
       "9"
     ],
     "answer": "9",
-    "hint": "Bagi jumlah seluruhnya dengan isi tiap kelompok.",
+    "hint": "Perhatikan angka 6 dan 54 pada soal: bagi jumlah seluruhnya dengan isi tiap kelompok.",
     "explanation": "54 ÷ 6 = 9.",
     "difficulty": 2,
     "check": {
@@ -513,7 +513,7 @@
       "9"
     ],
     "answer": "9",
-    "hint": "Bagi jumlah seluruhnya dengan isi tiap kelompok.",
+    "hint": "Bagi jumlah seluruhnya (108) dengan isi tiap kelompok (12).",
     "explanation": "108 ÷ 12 = 9.",
     "difficulty": 2,
     "check": {
@@ -535,7 +535,7 @@
       "Rp49.990"
     ],
     "answer": "Rp5.000",
-    "hint": "Bagi harga seluruhnya dengan banyak barang.",
+    "hint": "Perhatikan angka 10 dan Rp50.000 pada soal: bagi harga seluruhnya dengan banyak barang.",
     "explanation": "Rp50.000 ÷ 10 = Rp5.000.",
     "difficulty": 2,
     "check": {
@@ -557,7 +557,7 @@
       "Rp405.000"
     ],
     "answer": "Rp5.000",
-    "hint": "Bagi harga seluruhnya dengan banyak barang.",
+    "hint": "Perhatikan angka 9 dan Rp45.000 pada soal: bagi harga seluruhnya dengan banyak barang.",
     "explanation": "Rp45.000 ÷ 9 = Rp5.000.",
     "difficulty": 2,
     "check": {
@@ -579,7 +579,7 @@
       "Rp38.489"
     ],
     "answer": "Rp3.500",
-    "hint": "Bagi harga seluruhnya dengan banyak barang.",
+    "hint": "Perhatikan angka 11 dan Rp38.500 pada soal: bagi harga seluruhnya dengan banyak barang.",
     "explanation": "Rp38.500 ÷ 11 = Rp3.500.",
     "difficulty": 2,
     "check": {
@@ -601,7 +601,7 @@
       "Rp1.250"
     ],
     "answer": "Rp12.500",
-    "hint": "Bagi harga seluruhnya dengan banyak barang.",
+    "hint": "Perhatikan angka 9 dan Rp112.500 pada soal: bagi harga seluruhnya dengan banyak barang.",
     "explanation": "Rp112.500 ÷ 9 = Rp12.500.",
     "difficulty": 2,
     "check": {
@@ -623,7 +623,7 @@
       "36"
     ],
     "answer": "36",
-    "hint": "Bagi hasil perkalian dengan bilangan yang diketahui.",
+    "hint": "Bagi hasil perkalian 432 dengan 12.",
     "explanation": "432 ÷ 12 = 36.",
     "difficulty": 3,
     "check": {
@@ -645,7 +645,7 @@
       "49"
     ],
     "answer": "49",
-    "hint": "Bagi hasil perkalian dengan bilangan yang diketahui.",
+    "hint": "Bagi hasil perkalian 1.176 dengan 24.",
     "explanation": "1.176 ÷ 24 = 49.",
     "difficulty": 3,
     "check": {
@@ -667,7 +667,7 @@
       "650"
     ],
     "answer": "65",
-    "hint": "Bagi hasil perkalian dengan bilangan yang diketahui.",
+    "hint": "Bagi hasil perkalian 2.340 dengan 36.",
     "explanation": "2.340 ÷ 36 = 65.",
     "difficulty": 3,
     "check": {
@@ -689,7 +689,7 @@
       "69"
     ],
     "answer": "69",
-    "hint": "Bagi hasil perkalian dengan bilangan yang diketahui.",
+    "hint": "Bagi hasil perkalian 3.105 dengan 45.",
     "explanation": "3.105 ÷ 45 = 69.",
     "difficulty": 3,
     "check": {
@@ -711,7 +711,7 @@
       "396"
     ],
     "answer": "34",
-    "hint": "Bagi hasil perkalian dengan bilangan yang diketahui.",
+    "hint": "Bagi hasil perkalian 408 dengan 12.",
     "explanation": "408 ÷ 12 = 34.",
     "difficulty": 3,
     "check": {
@@ -733,7 +733,7 @@
       "175"
     ],
     "answer": "179",
-    "hint": "Beras yang dibagi = banyak keluarga × bagian tiap keluarga, lalu tambah sisanya.",
+    "hint": "Kalikan 7 keluarga dengan 25 kg tiap keluarga, lalu tambahkan sisa 4 kg.",
     "explanation": "7 × 25 = 175. 175 + 4 = 179.",
     "difficulty": 3,
     "check": {
@@ -755,7 +755,7 @@
       "90"
     ],
     "answer": "204",
-    "hint": "Beras yang dibagi = banyak keluarga × bagian tiap keluarga, lalu tambah sisanya.",
+    "hint": "Kalikan 10 keluarga dengan 20 kg tiap keluarga, lalu tambahkan sisa 4 kg.",
     "explanation": "10 × 20 = 200. 200 + 4 = 204.",
     "difficulty": 3,
     "check": {
@@ -772,7 +772,7 @@
     "audio_text": "Pak Ucok membagikan beras kepada sepuluh keluarga. Tiap keluarga mendapat tujuh kilogram dan tersisa dua kilogram. Berapa kg beras yang dibagikan semula?",
     "options": [],
     "answer": "72",
-    "hint": "Beras yang dibagi = banyak keluarga × bagian tiap keluarga, lalu tambah sisanya.",
+    "hint": "Kalikan 10 keluarga dengan 7 kg tiap keluarga, lalu tambahkan sisa 2 kg.",
     "explanation": "10 × 7 = 70. 70 + 2 = 72.",
     "difficulty": 3,
     "check": {
@@ -794,7 +794,7 @@
       "168"
     ],
     "answer": "170",
-    "hint": "Beras yang dibagi = banyak keluarga × bagian tiap keluarga, lalu tambah sisanya.",
+    "hint": "Kalikan 7 keluarga dengan 24 kg tiap keluarga, lalu tambahkan sisa 2 kg.",
     "explanation": "7 × 24 = 168. 168 + 2 = 170.",
     "difficulty": 3,
     "check": {
@@ -816,7 +816,7 @@
       "240"
     ],
     "answer": "241",
-    "hint": "Beras yang dibagi = banyak keluarga × bagian tiap keluarga, lalu tambah sisanya.",
+    "hint": "Kalikan 10 keluarga dengan 24 kg tiap keluarga, lalu tambahkan sisa 1 kg.",
     "explanation": "10 × 24 = 240. 240 + 1 = 241.",
     "difficulty": 3,
     "check": {

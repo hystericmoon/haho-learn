@@ -15,6 +15,7 @@ import com.example.ui.theme.PeriwinkleBlue
 import com.example.ui.theme.SunnyYellow
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -38,16 +39,24 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.AutoAwesome
+import androidx.compose.material.icons.rounded.Bolt
+import androidx.compose.material.icons.rounded.Bookmark
 import androidx.compose.material.icons.rounded.CheckCircle
+import androidx.compose.material.icons.rounded.Edit
 import androidx.compose.material.icons.rounded.GridView
 import androidx.compose.material.icons.rounded.Hearing
 import androidx.compose.material.icons.rounded.HistoryEdu
 import androidx.compose.material.icons.automirrored.rounded.MenuBook
 import androidx.compose.material.icons.rounded.Lock
+import androidx.compose.material.icons.rounded.Mic
 import androidx.compose.material.icons.rounded.Palette
+import androidx.compose.material.icons.rounded.People
 import androidx.compose.material.icons.rounded.PlayArrow
+import androidx.compose.material.icons.rounded.Refresh
 import androidx.compose.material.icons.rounded.Star
+import androidx.compose.material.icons.rounded.Style
 import androidx.compose.material.icons.rounded.SwapHoriz
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -71,6 +80,7 @@ import com.example.data.SubjectKey
 import com.example.data.model.CanvasStroke
 import com.example.data.model.CurriculumTopic
 import com.example.ui.HomeUiState
+import com.example.ui.UpcomingTopicItem
 import com.example.ui.components.HahoButton
 import com.example.ui.components.HahoProgressBar
 import com.example.ui.components.HahoStickerBadge
@@ -226,6 +236,295 @@ internal fun MobileStudyHeader(
             }
         }
         FiveColorStripe()
+    }
+}
+
+@Composable
+internal fun DailyStudioQuickStrip(
+    dailyMissionDone: Boolean,
+    dailyStreakDays: Int,
+    mistakeCount: Int,
+    pinnedTopics: List<UpcomingTopicItem> = emptyList(),
+    onStartDailyMission: () -> Unit,
+    onStartMistakeReview: () -> Unit,
+    onOpenFlashcards: () -> Unit,
+    onOpenTracing: () -> Unit = {},
+    onOpenSpeaking: () -> Unit = {},
+    onOpenScrapbook: () -> Unit = {},
+    onOpenCoPlay: () -> Unit = {},
+    onLaunchPinnedTopic: (UpcomingTopicItem) -> Unit = {},
+    modifier: Modifier = Modifier
+) {
+    Column(
+        modifier = modifier.fillMaxWidth(),
+        verticalArrangement = Arrangement.spacedBy(8.dp)
+    ) {
+        // Parent-Pinned Exam Prep ("Persiapan Ulangan Minggu Ini")
+        if (pinnedTopics.isNotEmpty()) {
+            HahoTile(
+                fillColor = PastelSky,
+                borderColor = InkNavy,
+                cornerRadius = HahoTokens.RadiusMedium,
+                shadowSize = HahoTokens.ShadowSmall,
+                contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .testTag("pinned_exam_card")
+            ) {
+                Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(6.dp)
+                    ) {
+                        Icon(Icons.Rounded.Bookmark, contentDescription = null, tint = InkNavy, modifier = Modifier.size(18.dp))
+                        Text(
+                            text = "Persiapan Ulangan Minggu Ini",
+                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
+                            color = InkNavy
+                        )
+                    }
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .horizontalScroll(rememberScrollState()),
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        pinnedTopics.forEach { item ->
+                            HahoButton(
+                                text = item.topic.title,
+                                onClick = { onLaunchPinnedTopic(item) },
+                                fillColor = SurfaceWhite,
+                                textColor = InkNavy,
+                                leadingIcon = Icons.Rounded.PlayArrow,
+                                shadowSize = HahoTokens.ShadowSmall,
+                                contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp)
+                            )
+                        }
+                    }
+                }
+            }
+        }
+
+        // 1-Tap 5-Minute Daily Mission ("Misi Harian")
+        HahoTile(
+            fillColor = if (dailyMissionDone) PastelMint else SunnyYellow,
+            borderColor = InkNavy,
+            cornerRadius = HahoTokens.RadiusMedium,
+            shadowSize = HahoTokens.ShadowSmall,
+            contentPadding = PaddingValues(horizontal = 14.dp, vertical = 12.dp),
+            onClick = onStartDailyMission,
+            modifier = Modifier
+                .fillMaxWidth()
+                .heightIn(min = 60.dp)
+                .testTag("daily_mission_cta")
+        ) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(10.dp)
+            ) {
+                Box(
+                    modifier = Modifier
+                        .size(38.dp)
+                        .background(SurfaceWhite, CircleShape)
+                        .border(2.dp, InkNavy, CircleShape),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Icon(
+                        imageVector = if (dailyMissionDone) Icons.Rounded.CheckCircle else Icons.Rounded.Bolt,
+                        contentDescription = "Misi Harian",
+                        tint = if (dailyMissionDone) KomoGreen else InkNavy,
+                        modifier = Modifier.size(20.dp)
+                    )
+                }
+                Column(modifier = Modifier.weight(1f)) {
+                    val streakSuffix = if (dailyStreakDays > 0) " · $dailyStreakDays hari berturut" else ""
+                    Text(
+                        text = if (dailyMissionDone) "Misi Harian Selesai$streakSuffix" else "Misi Harian (5 Menit)$streakSuffix",
+                        style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
+                        color = InkNavy,
+                        maxLines = 2,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                    Text(
+                        text = if (dailyMissionDone) {
+                            "Masyaallah! Ketuk jika ingin latihan campuran lagi."
+                        } else {
+                            "6 soal pilihan pintar dari materi baru & ulangan."
+                        },
+                        style = MaterialTheme.typography.labelSmall,
+                        color = InkPurpleMuted,
+                        maxLines = 2,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                }
+                HahoStickerBadge(
+                    text = if (dailyMissionDone) "Lagi" else "Mulai",
+                    fillColor = SurfaceWhite
+                )
+            }
+        }
+
+        // Secondary row: Mistake Pocket ("Yuk Coba Lagi") + Flip Flashcards ("Kartu Hafalan")
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            if (mistakeCount > 0) {
+                HahoTile(
+                    fillColor = PastelPeach,
+                    borderColor = InkNavy,
+                    cornerRadius = HahoTokens.RadiusMedium,
+                    shadowSize = HahoTokens.ShadowSmall,
+                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+                    onClick = onStartMistakeReview,
+                    modifier = Modifier
+                        .weight(1f)
+                        .heightIn(min = 56.dp)
+                        .testTag("mistake_pocket_cta")
+                ) {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        Icon(
+                            imageVector = Icons.Rounded.Refresh,
+                            contentDescription = "Yuk Coba Lagi",
+                            tint = InkNavy,
+                            modifier = Modifier.size(20.dp)
+                        )
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(
+                                text = "Yuk Coba Lagi",
+                                style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
+                                color = InkNavy,
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis
+                            )
+                            Text(
+                                text = "$mistakeCount soal siap ditaklukkan",
+                                style = MaterialTheme.typography.labelSmall,
+                                color = InkPurpleMuted,
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis
+                            )
+                        }
+                    }
+                }
+            }
+
+            HahoTile(
+                fillColor = PastelLilac,
+                borderColor = InkNavy,
+                cornerRadius = HahoTokens.RadiusMedium,
+                shadowSize = HahoTokens.ShadowSmall,
+                contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+                onClick = onOpenFlashcards,
+                modifier = Modifier
+                    .weight(1f)
+                    .heightIn(min = 56.dp)
+                    .testTag("open_flashcards_cta")
+            ) {
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    Icon(
+                        imageVector = Icons.Rounded.Style,
+                        contentDescription = "Kartu Hafalan",
+                        tint = InkNavy,
+                        modifier = Modifier.size(20.dp)
+                    )
+                    Column(modifier = Modifier.weight(1f)) {
+                        Text(
+                            text = "Kartu Hafalan",
+                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
+                            color = InkNavy,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis
+                        )
+                        Text(
+                            text = "Balik kartu perkalian & kosakata",
+                            style = MaterialTheme.typography.labelSmall,
+                            color = InkPurpleMuted,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis
+                        )
+                    }
+                }
+            }
+        }
+
+        // Compact horizontal Studio Belajar strip (Tracing, Speaking, Scrapbook, Co-Play)
+        Row(
+            modifier = Modifier
+                .fillMaxWidth()
+                .horizontalScroll(rememberScrollState()),
+            horizontalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            StudioQuickPill(
+                label = "Menulis & Hijaiyah",
+                icon = Icons.Rounded.Edit,
+                fillColor = PastelSky,
+                tag = "open_tracing_cta",
+                onClick = onOpenTracing
+            )
+            StudioQuickPill(
+                label = "Ucap & Rekam",
+                icon = Icons.Rounded.Mic,
+                fillColor = PastelMint,
+                tag = "open_speaking_cta",
+                onClick = onOpenSpeaking
+            )
+            StudioQuickPill(
+                label = "Buku Stempel",
+                icon = Icons.Rounded.AutoAwesome,
+                fillColor = PastelButter,
+                tag = "open_scrapbook_cta",
+                onClick = onOpenScrapbook
+            )
+            StudioQuickPill(
+                label = "Belajar Bareng",
+                icon = Icons.Rounded.People,
+                fillColor = PastelPeach,
+                tag = "open_coplay_cta",
+                onClick = onOpenCoPlay
+            )
+        }
+    }
+}
+
+@Composable
+private fun StudioQuickPill(
+    label: String,
+    icon: ImageVector,
+    fillColor: Color,
+    tag: String,
+    onClick: () -> Unit
+) {
+    HahoTile(
+        fillColor = fillColor,
+        borderColor = InkNavy,
+        cornerRadius = HahoTokens.RadiusPill,
+        shadowSize = HahoTokens.ShadowSmall,
+        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+        onClick = onClick,
+        modifier = Modifier
+            .heightIn(min = HahoTokens.TouchTargetMin)
+            .testTag(tag)
+    ) {
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(6.dp)
+        ) {
+            Icon(imageVector = icon, contentDescription = null, tint = InkNavy, modifier = Modifier.size(18.dp))
+            Text(
+                text = label,
+                style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold),
+                color = InkNavy,
+                maxLines = 1
+            )
+        }
     }
 }
 

@@ -303,7 +303,11 @@
     "answer": "Membawa bekal dari rumah dan menyisihkan Rp5.000 per hari ke celengan",
     "hint": "Jika menyisihkan Rp5.000 sehari, dalam 18 hari sekolah Bima sudah mengumpulkan Rp90.000.",
     "explanation": "Membawa bekal sehat dari rumah menghemat pengeluaran jajan sehingga Bima bisa menabung secara teratur dan tetap sehat.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "cuaca_siang_malam"
+    }
   },
   {
     "id": "ipas-B-12-q18",
@@ -321,7 +325,11 @@
     "answer": "Karena uang harus tahan lama, mudah dibawa, nilainya stabil, dan tidak cepat rusak",
     "hint": "Pikirkan syarat benda yang dipakai bertransaksi setiap hari oleh jutaan orang.",
     "explanation": "Syarat utama uang adalah diterima umum, tahan lama, mudah dibawa, mudah dibagi menjadi pecahan kecil, dan nilainya terjaga.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-B-12-q19",

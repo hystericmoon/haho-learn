@@ -24,7 +24,12 @@
     "type": "mcq",
     "prompt": "Kepala daerah yang memimpin pemerintahan di tingkat provinsi disebut ...",
     "audio_text": "Siapa nama jabatan kepala daerah yang memimpin pemerintahan di tingkat provinsi?",
-    "options": ["Gubernur", "Bupati", "Wali kota", "Camat"],
+    "options": [
+      "Gubernur",
+      "Bupati",
+      "Wali kota",
+      "Camat"
+    ],
     "answer": "Gubernur",
     "hint": "Di bawahnya ada bupati untuk kabupaten dan wali kota untuk kota.",
     "explanation": "Pemerintahan daerah provinsi dipimpin oleh seorang gubernur yang dibantu wakil gubernur.",
@@ -37,7 +42,12 @@
     "type": "mcq",
     "prompt": "Pemimpin pemerintahan daerah di tingkat kabupaten adalah ...",
     "audio_text": "Siapakah pemimpin pemerintahan daerah di tingkat kabupaten?",
-    "options": ["Bupati", "Gubernur", "Lurah", "Wali kota"],
+    "options": [
+      "Bupati",
+      "Gubernur",
+      "Lurah",
+      "Wali kota"
+    ],
     "answer": "Bupati",
     "hint": "Jabatan ini memimpin wilayah kabupaten, sedangkan kota dipimpin wali kota.",
     "explanation": "Kepala daerah kabupaten disebut bupati, yang bertugas membangun dan melayani masyarakat di kabupatennya.",
@@ -50,7 +60,12 @@
     "type": "mcq",
     "prompt": "Kepala daerah yang memimpin pemerintahan wilayah kota disebut ...",
     "audio_text": "Disebut apakah kepala daerah yang memimpin pemerintahan wilayah kota?",
-    "options": ["Wali kota", "Bupati", "Kepala desa", "Gubernur"],
+    "options": [
+      "Wali kota",
+      "Bupati",
+      "Kepala desa",
+      "Gubernur"
+    ],
     "answer": "Wali kota",
     "hint": "Namanya mengandung kata kota.",
     "explanation": "Pemerintahan daerah kota dipimpin oleh seorang wali kota.",
@@ -63,7 +78,12 @@
     "type": "mcq",
     "prompt": "Gabungan dari beberapa kecamatan yang memiliki pemerintahan daerah sendiri disebut ...",
     "audio_text": "Gabungan dari beberapa kecamatan yang memiliki pemerintahan daerah sendiri disebut apa?",
-    "options": ["Kabupaten atau kota", "Desa atau kelurahan", "Rukun warga", "Dusun"],
+    "options": [
+      "Kabupaten atau kota",
+      "Desa atau kelurahan",
+      "Rukun warga",
+      "Dusun"
+    ],
     "answer": "Kabupaten atau kota",
     "hint": "Tingkatannya berada satu tingkat di atas kecamatan dan di bawah provinsi.",
     "explanation": "Wilayah kabupaten atau kota terdiri atas beberapa kecamatan.",
@@ -112,7 +132,12 @@
     "type": "order",
     "prompt": "Urutkan susunan wilayah pemerintahan Indonesia dari yang paling kecil hingga paling besar!",
     "audio_text": "Urutkan susunan wilayah pemerintahan Indonesia dari yang paling kecil hingga paling besar.",
-    "options": ["Provinsi", "Desa atau kelurahan", "Kabupaten atau kota", "Kecamatan"],
+    "options": [
+      "Provinsi",
+      "Desa atau kelurahan",
+      "Kabupaten atau kota",
+      "Kecamatan"
+    ],
     "answer": "Desa atau kelurahan,Kecamatan,Kabupaten atau kota,Provinsi",
     "hint": "Mulai dari lingkungan desa atau kelurahan tempat tinggal kita.",
     "explanation": "Urutan dari lingkup terkecil hingga besar adalah desa atau kelurahan, kecamatan, kabupaten atau kota, lalu provinsi.",
@@ -161,7 +186,12 @@
     "type": "mcq",
     "prompt": "Saat ini, wilayah Negara Kesatuan Republik Indonesia terdiri atas ... provinsi.",
     "audio_text": "Saat ini, wilayah Negara Kesatuan Republik Indonesia terdiri atas berapa provinsi?",
-    "options": ["38 provinsi", "27 provinsi", "15 provinsi", "50 provinsi"],
+    "options": [
+      "38 provinsi",
+      "27 provinsi",
+      "15 provinsi",
+      "50 provinsi"
+    ],
     "answer": "38 provinsi",
     "hint": "Jumlahnya bertambah setelah pemekaran empat provinsi baru di Tanah Papua.",
     "explanation": "Sejak tahun 2022, Indonesia memiliki 38 provinsi dari Sabang sampai Merauke.",
@@ -192,11 +222,22 @@
     "type": "mcq",
     "prompt": "Lembaga perwakilan rakyat di tingkat provinsi dan kabupaten atau kota yang bekerja sama dengan kepala daerah membuat peraturan daerah adalah ...",
     "audio_text": "Apa nama lembaga perwakilan rakyat di tingkat provinsi dan kabupaten atau kota?",
-    "options": ["DPRD", "MA", "KPK", "BPK"],
+    "options": [
+      "DPRD",
+      "MA",
+      "KPK",
+      "BPK"
+    ],
     "answer": "DPRD",
     "hint": "Singkatan dari Dewan Perwakilan Rakyat Daerah.",
     "explanation": "DPRD bersama kepala daerah menyusun peraturan daerah dan mengawasi jalannya pembangunan di daerah.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-C-nkri-02-q14",
@@ -268,7 +309,13 @@
     "answer": "Pancasila, UUD 1945, dan aturan pemerintah pusat dalam NKRI",
     "hint": "Indonesia adalah negara kesatuan yang utuh, bukan kumpulan negara terpisah.",
     "explanation": "Dalam negara kesatuan, pemerintahan daerah tetap berada dalam satu sistem hukum nasional berdasarkan Pancasila dan UUD 1945.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-C-nkri-02-q18",

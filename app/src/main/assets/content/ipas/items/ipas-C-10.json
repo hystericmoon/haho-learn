@@ -33,7 +33,11 @@
     "answer": "Energi listrik",
     "hint": "Energi ini kemudian dapat menyalakan lampu dan peralatan elektronik.",
     "explanation": "Sel fotovoltaik pada panel surya mengubah energi cahaya matahari menjadi energi listrik bersih tanpa menimbulkan asap pembakaran.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "tata_surya"
+    }
   },
   {
     "id": "ipas-C-10-q3",
@@ -50,7 +54,11 @@
     "answer": "PLTA=Aliran air sungai atau bendungan|PLTB=Tiupan angin yang memutar baling-baling|PLTS=Cahaya matahari yang mengenai panel surya",
     "hint": "Perhatikan huruf terakhir pada singkatan PLTA, PLTB, dan PLTS.",
     "explanation": "PLTA memanfaatkan tenaga air, PLTB memanfaatkan bayu (angin), dan PLTS memanfaatkan sinar surya.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "rangkaian_listrik"
+    }
   },
   {
     "id": "ipas-C-10-q4",
@@ -104,7 +112,11 @@
     "answer": "Air dari bendungan mengalir deras melewati terowongan pipa,Aliran air mendorong sudu-sudu turbin hingga berputar cepat,Turbin yang berputar menggerakkan poros generator,Generator menghasilkan listrik untuk dialirkan ke rumah warga",
     "hint": "Mulai dari air mengalir, memutar turbin, menggerakkan generator, lalu menjadi listrik.",
     "explanation": "Energi potensial air di waduk berubah menjadi energi gerak pada turbin, lalu diubah menjadi energi listrik oleh generator.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "rangkaian_listrik"
+    }
   },
   {
     "id": "ipas-C-10-q7",
@@ -122,7 +134,11 @@
     "answer": "Biogas",
     "hint": "Gas ini dapat dimanfaatkan warga desa untuk memasak di dapur.",
     "explanation": "Biogas dihasilkan oleh bakteri pengurai dari limbah kotoran ternak maupun sampah organik sehingga membantu mengurangi limbah sekaligus menghemat gas elpiji.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-C-10-q8",
@@ -158,7 +174,11 @@
     "answer": "Pemanasan global dan perubahan iklim",
     "hint": "Gas rumah kaca memerangkap panas matahari agar tidak lepas ke luar angkasa.",
     "explanation": "Kelebihan gas rumah kaca seperti karbon dioksida membuat suhu rata-rata bumi naik (pemanasan global) dan mengganggu pola cuaca.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-C-10-q10",
@@ -193,7 +213,11 @@
     "answer": "Biodiesel",
     "hint": "Kata bio menunjukkan bahan bakunya berasal dari tumbuhan.",
     "explanation": "Biodiesel diolah dari minyak tumbuhan seperti kelapa sawit sehingga bersifat terbarukan dan lebih ramah lingkungan daripada solar murni.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-C-10-q12",
@@ -211,7 +235,11 @@
     "answer": "Pasokan listrik menurun saat cuaca mendung dan berhenti pada malam hari",
     "hint": "PLTS sangat bergantung pada intensitas cahaya matahari yang datang.",
     "explanation": "Karena sinar matahari tidak tersedia di malam hari dan berkurang saat mendung, sistem PLTS biasanya dipadukan dengan baterai penyimpan energi.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "rangkaian_listrik"
+    }
   },
   {
     "id": "ipas-C-10-q13",
@@ -229,7 +257,11 @@
     "answer": "Pilah sampah daun dan sisa sayur agar terpisah dari plastik,Cacah bahan organik lalu masukkan ke wadah pengomposan,Tutup wadah dan biarkan mikroorganisme menguraikan bahan selama beberapa pekan,Pupuk kompos yang matang dan tidak berbau ditaburkan ke tanaman",
     "hint": "Dimulai dari pemilahan, pencacahan, proses pembusukan terkendali, hingga siap dipakai.",
     "explanation": "Pemilahan memastikan tidak ada plastik tercampur sebelum sampah organik dicacah dan diuraikan menjadi kompos penyubur tanah.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-C-10-q14",
@@ -265,7 +297,11 @@
     "answer": "Memiliki hembusan angin kencang dan stabil seperti perbukitan terbuka atau pesisir",
     "hint": "Turbin angin memerlukan aliran udara yang lancar tanpa banyak penghalang.",
     "explanation": "Kecepatan dan kestabilan angin di area terbuka atau perbukitan pesisir memastikan baling-baling turbin PLTB berputar optimal.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "rangkaian_listrik"
+    }
   },
   {
     "id": "ipas-C-10-q16",
@@ -283,7 +319,11 @@
     "answer": "Memasang jendela kaca lebar untuk cahaya alami dan ventilasi silang agar udara sejuk",
     "hint": "Manfaatkan cahaya matahari dan aliran udara alami dari luar.",
     "explanation": "Pencahayaan alami dan sirkulasi udara silang mengurangi ketergantungan pada lampu serta pendingin ruangan di siang hari.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "rangkaian_listrik"
+    }
   },
   {
     "id": "ipas-C-10-q17",
@@ -319,7 +359,11 @@
     "answer": "Membangun pembangkit mikrohidro yang dipadukan dengan panel surya dan baterai",
     "hint": "Gabungkan dua potensi energi bersih yang tersedia langsung di desa.",
     "explanation": "Kombinasi mikrohidro dan panel surya menghasilkan listrik bersih secara mandiri dengan biaya operasional jauh lebih rendah.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-C-10-q19",
@@ -337,7 +381,11 @@
     "answer": "Cahaya matahari masuk memanaskan permukaan bumi,Sebagian panas dipantulkan kembali dari permukaan bumi ke atmosfer,Gas rumah kaca berlebih menahan sebagian besar panas agar tidak keluar ke angkasa,Suhu rata-rata bumi meningkat dan memicu cuaca ekstrem",
     "hint": "Mulai dari masuknya sinar matahari hingga terperangkapnya panas di atmosfer.",
     "explanation": "Efek rumah kaca berlebih membuat pantulan energi panas terperangkap di atmosfer sehingga suhu bumi menghangat dan iklim berubah.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
   },
   {
     "id": "ipas-C-10-q20",
@@ -355,6 +403,10 @@
     "answer": "Pohon menyerap karbon dioksida dari udara untuk fotosintesis dan menyimpannya sebagai biomassa",
     "hint": "Ingat gas apa yang dihirup daun saat berfotosintesis di siang hari.",
     "explanation": "Tumbuhan berfungsi sebagai penyerap karbon alami yang mengurangi kadar gas rumah kaca karbon dioksida sekaligus menyejukkan lingkungan.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
   }
 ]

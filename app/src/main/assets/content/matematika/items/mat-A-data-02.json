@@ -8,7 +8,7 @@
     "audio_text": "Lihat turus. Ada satu kelompok lima garis dan tiga garis. Berapa jumlahnya?",
     "options": [],
     "answer": "8",
-    "hint": "Empat garis dan satu coretan berarti lima.",
+    "hint": "Pada turus data ini, ada 1 kelompok lima garis lalu tambah 3 garis sisanya.",
     "explanation": "||||/ ||| berarti 8.",
     "difficulty": 1,
     "check": {
@@ -30,7 +30,7 @@
       "12"
     ],
     "answer": "12",
-    "hint": "Satu kelompok lima garis berarti 5. Tambahkan garis sisanya.",
+    "hint": "Pada turus buah rambutan, ada 2 kelompok lima garis lalu tambah 2 garis sisanya.",
     "explanation": "||||/ ||||/ || berarti 12.",
     "difficulty": 1,
     "check": {
@@ -47,7 +47,7 @@
     "audio_text": "Lihat diagram. Kue tiga, roti enam, es tujuh, bakso empat. Berapa jumlah kue?",
     "options": [],
     "answer": "3",
-    "hint": "Lihat tinggi batang yang diberi nama itu.",
+    "hint": "Lihat bagian kue pada tampilan data, lalu baca nilainya dengan teliti.",
     "explanation": "Kue berjumlah 3.",
     "difficulty": 1,
     "check": {
@@ -84,7 +84,7 @@
       "Bola"
     ],
     "answer": "Kelereng",
-    "hint": "Cari batang yang paling tinggi.",
+    "hint": "Bandingkan batang Kelereng, Layang-layang, Bola, Boneka pada diagram, lalu cari batang yang paling tinggi.",
     "explanation": "Kelereng berjumlah 8, yaitu yang paling banyak.",
     "difficulty": 1,
     "check": {
@@ -121,7 +121,7 @@
       "Bola"
     ],
     "answer": "Layang-layang",
-    "hint": "Cari batang yang paling pendek.",
+    "hint": "Bandingkan batang Kelereng, Layang-layang, Bola, Boneka pada diagram, lalu cari batang yang paling pendek.",
     "explanation": "Layang-layang berjumlah 3, yaitu yang paling sedikit.",
     "difficulty": 1,
     "check": {
@@ -153,7 +153,7 @@
     "audio_text": "Lihat diagram. Kue lima, roti delapan, es empat, bakso dua. Berapa jumlah es?",
     "options": [],
     "answer": "4",
-    "hint": "Lihat tinggi batang yang diberi nama itu.",
+    "hint": "Lihat bagian es pada tampilan data, lalu baca nilainya dengan teliti.",
     "explanation": "Es berjumlah 4.",
     "difficulty": 1,
     "check": {
@@ -185,7 +185,7 @@
     "audio_text": "Lihat turus. Ada satu kelompok lima garis. Berapa jumlahnya?",
     "options": [],
     "answer": "5",
-    "hint": "Empat garis dan satu coretan berarti lima.",
+    "hint": "Pada turus data ini, hitung 1 kelompok lima garis tanpa sisa.",
     "explanation": "||||/ berarti 5.",
     "difficulty": 1,
     "check": {
@@ -207,7 +207,7 @@
       "6"
     ],
     "answer": "6",
-    "hint": "Satu kelompok lima garis berarti 5. Tambahkan garis sisanya.",
+    "hint": "Pada turus layang-layang, ada 1 kelompok lima garis lalu tambah 1 garis sisanya.",
     "explanation": "||||/ | berarti 6.",
     "difficulty": 1,
     "check": {
@@ -224,7 +224,7 @@
     "audio_text": "Lihat diagram. Kelereng empat, layang-layang dua, bola lima, boneka delapan. Berapa jumlah bola?",
     "options": [],
     "answer": "5",
-    "hint": "Lihat tinggi batang yang diberi nama itu.",
+    "hint": "Lihat bagian bola pada tampilan data, lalu baca nilainya dengan teliti.",
     "explanation": "Bola berjumlah 5.",
     "difficulty": 1,
     "check": {
@@ -256,7 +256,7 @@
     "audio_text": "Lihat turus. Ada satu kelompok lima garis dan satu garis. Berapa jumlahnya?",
     "options": [],
     "answer": "6",
-    "hint": "Empat garis dan satu coretan berarti lima.",
+    "hint": "Pada turus data ini, ada 1 kelompok lima garis lalu tambah 1 garis sisanya.",
     "explanation": "||||/ | berarti 6.",
     "difficulty": 1,
     "check": {
@@ -278,7 +278,7 @@
       "11"
     ],
     "answer": "10",
-    "hint": "Satu kelompok lima garis berarti 5. Tambahkan garis sisanya.",
+    "hint": "Pada turus kelereng merah, ada 2 kelompok lima garis lalu tambah 4 garis sisanya.",
     "explanation": "||||/ ||||/ berarti 10.",
     "difficulty": 1,
     "check": {
@@ -295,7 +295,7 @@
     "audio_text": "Lihat diagram. Angkot empat, sepeda sembilan, becak dua, bus delapan. Berapa jumlah angkot?",
     "options": [],
     "answer": "4",
-    "hint": "Lihat tinggi batang yang diberi nama itu.",
+    "hint": "Lihat bagian angkot pada tampilan data, lalu baca nilainya dengan teliti.",
     "explanation": "Angkot berjumlah 4.",
     "difficulty": 1,
     "check": {
@@ -327,7 +327,7 @@
     "audio_text": "Lihat diagram. Mangga enam, jeruk tujuh, pisang empat, apel dua. Berapa jumlah jeruk?",
     "options": [],
     "answer": "7",
-    "hint": "Lihat tinggi batang yang diberi nama itu.",
+    "hint": "Lihat bagian jeruk pada tampilan data, lalu baca nilainya dengan teliti.",
     "explanation": "Jeruk berjumlah 7.",
     "difficulty": 1,
     "check": {
@@ -359,7 +359,7 @@
     "audio_text": "Lihat turus. Ada satu kelompok lima garis dan dua garis. Berapa jumlahnya?",
     "options": [],
     "answer": "7",
-    "hint": "Empat garis dan satu coretan berarti lima.",
+    "hint": "Pada turus data ini, ada 1 kelompok lima garis lalu tambah 2 garis sisanya.",
     "explanation": "||||/ || berarti 7.",
     "difficulty": 1,
     "check": {
@@ -381,7 +381,7 @@
       "14"
     ],
     "answer": "13",
-    "hint": "Satu kelompok lima garis berarti 5. Tambahkan garis sisanya.",
+    "hint": "Pada turus layang-layang, ada 2 kelompok lima garis lalu tambah 3 garis sisanya.",
     "explanation": "||||/ ||||/ ||| berarti 13.",
     "difficulty": 1,
     "check": {
@@ -398,7 +398,7 @@
     "audio_text": "Lihat diagram. Mangga sembilan, jeruk tujuh, pisang delapan, apel dua. Berapa jumlah mangga?",
     "options": [],
     "answer": "9",
-    "hint": "Lihat tinggi batang yang diberi nama itu.",
+    "hint": "Lihat bagian mangga pada tampilan data, lalu baca nilainya dengan teliti.",
     "explanation": "Mangga berjumlah 9.",
     "difficulty": 1,
     "check": {
@@ -435,7 +435,7 @@
       "6"
     ],
     "answer": "3",
-    "hint": "Cari selisih: kurangkan.",
+    "hint": "Baca angka Layang-layang dan Kelereng pada diagram, lalu kurangi yang besar dengan yang kecil.",
     "explanation": "9 - 6 = 3.",
     "difficulty": 2,
     "check": {
@@ -472,7 +472,7 @@
       "3"
     ],
     "answer": "11",
-    "hint": "Gabungkan dengan penjumlahan.",
+    "hint": "Baca angka pisang dan mangga pada diagram, lalu jumlahkan keduanya.",
     "explanation": "7 + 4 = 11.",
     "difficulty": 2,
     "check": {
@@ -509,7 +509,7 @@
       "8"
     ],
     "answer": "6",
-    "hint": "Satu kelompok lima garis berarti 5. Tambahkan garis sisanya.",
+    "hint": "Pada turus buah rambutan, ada 1 kelompok lima garis lalu tambah 1 garis sisanya.",
     "explanation": "||||/ | berarti 6.",
     "difficulty": 2,
     "check": {
@@ -600,7 +600,7 @@
       "5"
     ],
     "answer": "11",
-    "hint": "Baca tiap turus, lalu jumlahkan.",
+    "hint": "Pada turus kelereng merah, ada 2 kelompok lima garis lalu tambah 1 garis sisanya.",
     "explanation": "5 + 6 = 11.",
     "difficulty": 2,
     "check": {
@@ -622,7 +622,7 @@
       "4"
     ],
     "answer": "4",
-    "hint": "Cari selisih: kurangkan.",
+    "hint": "Baca angka Boneka dan Kelereng pada diagram, lalu kurangi yang besar dengan yang kecil.",
     "explanation": "9 - 5 = 4.",
     "difficulty": 2,
     "check": {
@@ -659,7 +659,7 @@
       "6"
     ],
     "answer": "10",
-    "hint": "Gabungkan dengan penjumlahan.",
+    "hint": "Baca angka apel dan pisang pada diagram, lalu jumlahkan keduanya.",
     "explanation": "8 + 2 = 10.",
     "difficulty": 2,
     "check": {
@@ -691,7 +691,7 @@
     "audio_text": "Lihat turus. Ada tiga kelompok lima garis dan dua garis. Berapa jumlahnya?",
     "options": [],
     "answer": "17",
-    "hint": "Empat garis dan satu coretan berarti lima.",
+    "hint": "Pada turus data ini, ada 3 kelompok lima garis lalu tambah 2 garis sisanya.",
     "explanation": "||||/ ||||/ ||||/ || berarti 17.",
     "difficulty": 2,
     "check": {
@@ -713,7 +713,7 @@
       "11"
     ],
     "answer": "13",
-    "hint": "Satu kelompok lima garis berarti 5. Tambahkan garis sisanya.",
+    "hint": "Pada turus buah rambutan, ada 2 kelompok lima garis lalu tambah 3 garis sisanya.",
     "explanation": "||||/ ||||/ ||| berarti 13.",
     "difficulty": 2,
     "check": {
@@ -735,7 +735,7 @@
       "7"
     ],
     "answer": "13",
-    "hint": "Baca tiap turus, lalu jumlahkan.",
+    "hint": "Pada turus kelereng merah, ada 2 kelompok lima garis lalu tambah 1 garis sisanya.",
     "explanation": "6 + 7 = 13.",
     "difficulty": 2,
     "check": {
@@ -757,7 +757,7 @@
       "7"
     ],
     "answer": "3",
-    "hint": "Cari selisih: kurangkan.",
+    "hint": "Baca angka Roti dan Bakso pada diagram, lalu kurangi yang besar dengan yang kecil.",
     "explanation": "7 - 4 = 3.",
     "difficulty": 2,
     "check": {
@@ -794,7 +794,7 @@
       "12"
     ],
     "answer": "12",
-    "hint": "Gabungkan dengan penjumlahan.",
+    "hint": "Baca angka roti dan bakso pada diagram, lalu jumlahkan keduanya.",
     "explanation": "9 + 3 = 12.",
     "difficulty": 2,
     "check": {
@@ -826,7 +826,7 @@
     "audio_text": "Lihat turus. Ada dua kelompok lima garis. Berapa jumlahnya?",
     "options": [],
     "answer": "10",
-    "hint": "Empat garis dan satu coretan berarti lima.",
+    "hint": "Pada turus data ini, ada 2 kelompok lima garis lalu tambah 4 garis sisanya.",
     "explanation": "||||/ ||||/ berarti 10.",
     "difficulty": 2,
     "check": {
@@ -848,7 +848,7 @@
       "9"
     ],
     "answer": "11",
-    "hint": "Baca tiap turus, lalu jumlahkan.",
+    "hint": "Pada turus kelereng merah, ada 1 kelompok lima garis lalu tambah 4 garis sisanya.",
     "explanation": "2 + 9 = 11.",
     "difficulty": 2,
     "check": {
@@ -870,7 +870,7 @@
       "1"
     ],
     "answer": "1",
-    "hint": "Cari selisih: kurangkan.",
+    "hint": "Baca angka Kue dan Es pada diagram, lalu kurangi yang besar dengan yang kecil.",
     "explanation": "5 - 4 = 1.",
     "difficulty": 2,
     "check": {
@@ -907,7 +907,7 @@
       "21"
     ],
     "answer": "21",
-    "hint": "Jumlahkan semua batang.",
+    "hint": "Lihat bagian semua benda pada tampilan data, lalu baca nilainya dengan teliti.",
     "explanation": "3 + 4 + 8 + 6 = 21.",
     "difficulty": 3,
     "check": {
@@ -944,7 +944,7 @@
       "15"
     ],
     "answer": "15",
-    "hint": "Baca tiap turus, lalu jumlahkan.",
+    "hint": "Pada turus kelereng merah, ada 2 kelompok lima garis lalu tambah 3 garis sisanya.",
     "explanation": "8 + 7 = 15.",
     "difficulty": 3,
     "check": {
@@ -961,7 +961,7 @@
     "audio_text": "Turus layang-layang merah: dua kelompok lima garis dan satu garis. Turus layang-layang biru: empat garis. Berapa selisihnya?",
     "options": [],
     "answer": "7",
-    "hint": "Baca tiap turus, lalu kurangkan.",
+    "hint": "Pada turus layang-layang merah, ada 2 kelompok lima garis lalu tambah 1 garis sisanya.",
     "explanation": "11 - 4 = 7.",
     "difficulty": 3,
     "check": {
@@ -983,7 +983,7 @@
       "14"
     ],
     "answer": "2",
-    "hint": "Cari selisih: kurangkan.",
+    "hint": "Baca angka Mangga dan Jeruk pada diagram, lalu kurangi yang besar dengan yang kecil.",
     "explanation": "8 - 6 = 2.",
     "difficulty": 3,
     "check": {
@@ -1020,7 +1020,7 @@
       "5"
     ],
     "answer": "8",
-    "hint": "Gabungkan dengan penjumlahan.",
+    "hint": "Baca angka bakso dan kue pada diagram, lalu jumlahkan keduanya.",
     "explanation": "3 + 5 = 8.",
     "difficulty": 3,
     "check": {
@@ -1057,7 +1057,7 @@
       "10"
     ],
     "answer": "10",
-    "hint": "Baca tiap turus, lalu jumlahkan.",
+    "hint": "Pada turus kelereng merah, ada 1 kelompok lima garis lalu tambah 1 garis sisanya.",
     "explanation": "6 + 4 = 10.",
     "difficulty": 3,
     "check": {
@@ -1074,7 +1074,7 @@
     "audio_text": "Turus layang-layang merah: satu kelompok lima garis dan empat garis. Turus layang-layang biru: dua garis. Berapa selisihnya?",
     "options": [],
     "answer": "7",
-    "hint": "Baca tiap turus, lalu kurangkan.",
+    "hint": "Pada turus layang-layang merah, ada 1 kelompok lima garis lalu tambah 4 garis sisanya.",
     "explanation": "9 - 2 = 7.",
     "difficulty": 3,
     "check": {
@@ -1096,7 +1096,7 @@
       "4"
     ],
     "answer": "5",
-    "hint": "Cari selisih: kurangkan.",
+    "hint": "Baca angka Roti dan Es pada diagram, lalu kurangi yang besar dengan yang kecil.",
     "explanation": "9 - 4 = 5.",
     "difficulty": 3,
     "check": {

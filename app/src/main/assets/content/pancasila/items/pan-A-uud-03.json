@@ -15,7 +15,13 @@
     "answer": "Seluruh anggota keluarga",
     "hint": "Ayah, ibu, kakak, dan adik sama-sama tinggal di rumah.",
     "explanation": "Setiap anggota keluarga wajib mematuhi aturan agar kehidupan di rumah berjalan tertib dan rukun.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-A-uud-03-q2",
@@ -87,7 +93,13 @@
     "answer": "Tidak bermain dekat kompor yang menyala",
     "hint": "Kompor yang menyala sangat panas dan berbahaya jika didekati sambil bermain.",
     "explanation": "Menjauhi kompor yang menyala dan benda tajam menjaga keselamatan anak di rumah.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-A-uud-03-q6",
@@ -141,7 +153,13 @@
     "answer": "Pelajaran lebih mudah dipahami saat di kelas",
     "hint": "Mengulang pelajaran setiap sore membuat kita makin siap belajar.",
     "explanation": "Mematuhi jadwal belajar di rumah membantu kita memahami materi pelajaran dengan baik.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-A-uud-03-q9",
@@ -195,7 +213,13 @@
     "answer": "Menjaga kesehatan mata dan waktu belajar anak",
     "hint": "Menatap layar terlalu lama membuat mata lelah dan waktu belajar berkurang.",
     "explanation": "Aturan pembatasan layar dibuat demi kesehatan mata, waktu istirahat, dan kedisiplinan belajar.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-A-uud-03-q12",
@@ -213,7 +237,13 @@
     "answer": "Rumah berantakan dan barang sulit ditemukan",
     "hint": "Bayangkan jika sepatu, tas, dan buku ditaruh sembarangan setiap hari.",
     "explanation": "Melanggar aturan kerapian membuat rumah berantakan, tidak nyaman, dan barang mudah hilang.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-A-uud-03-q13",
@@ -230,7 +260,13 @@
     "answer": "Pagi hari=Merapikan tempat tidur|Pulang sekolah=Menaruh sepatu di rak|Malam hari=Menyiapkan buku untuk besok",
     "hint": "Ingat urutan kegiatan anak sekolah dari bangun pagi hingga menjelang tidur.",
     "explanation": "Merapikan kasur dilakukan pagi hari, menaruh sepatu saat pulang sekolah, dan menyiapkan tas pada malam hari.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-A-uud-03-q14",
@@ -248,7 +284,13 @@
     "answer": "Mematikan keran setelah dipakai=Menghemat air bersih|Mencuci tangan sebelum makan=Menjaga tubuh tetap sehat|Meminta izin sebelum keluar rumah=Orang tua merasa tenang|Mengucapkan terima kasih saat dibantu=Suasana rumah makin hangat",
     "hint": "Pikirkan kebaikan yang muncul saat aturan tersebut dijalankan.",
     "explanation": "Setiap aturan di rumah membawa manfaat bagi kesehatan, keamanan, penghematan, dan kerukunan.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-A-uud-03-q15",
@@ -282,7 +324,13 @@
     "answer": "Mengakui kesalahan tanpa menyalahkan orang lain,Meminta maaf dengan tulus kepada orang tua,Segera mengerjakan tugas yang tertinggal",
     "hint": "Akui dahulu dengan jujur, minta maaf, lalu perbaiki dengan tindakan.",
     "explanation": "Saat melanggar aturan, anak bertanggung jawab mengakui kesalahannya, meminta maaf, dan segera memperbaikinya.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-A-uud-03-q17",
@@ -318,7 +366,13 @@
     "answer": "Karena disesuaikan dengan kebutuhan dan kebiasaan keluarga masing-masing",
     "hint": "Setiap keluarga memiliki jadwal kerja, jumlah anggota, dan kesepakatan yang berbeda.",
     "explanation": "Aturan keluarga disusun bersama sesuai kebutuhan tiap rumah, tetapi tujuannya sama: hidup tertib dan nyaman.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-A-uud-03-q19",
@@ -335,7 +389,13 @@
     "answer": "Lupa mematikan keran=Segera menutup keran agar air tidak terbuang|Berbicara terlalu keras saat malam=Mengecilkan suara agar keluarga bisa istirahat|Meninggalkan mainan di tangga=Memasukkan mainan ke keranjang supaya aman",
     "hint": "Setiap kesalahan dapat langsung diperbaiki dengan tindakan nyata.",
     "explanation": "Mengetahui cara memperbaiki kesalahan membantu kita menjadi anak yang makin tertib dan peduli.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-A-uud-03-q20",
@@ -353,6 +413,12 @@
     "answer": "Mencari alasan mengapa aturan itu diperlukan,Berdiskusi bersama ayah ibu dan saudara,Menuliskan atau mengingat aturan yang disepakati,Menjalankan aturan baru bersama dengan konsisten",
     "hint": "Pahami dulu tujuannya, diskusikan bersama, tetapkan aturannya, lalu jalankan.",
     "explanation": "Aturan keluarga yang disepakati bersama dipahami manfaatnya, dicatat atau diingat, lalu dijalankan bersama.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   }
 ]

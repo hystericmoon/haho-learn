@@ -7,8 +7,10 @@ import com.example.data.cloud.CloudKeys
 import com.example.data.cloud.CloudSkillMasteryDoc
 import com.example.data.cloud.CloudTopicProgressDoc
 import com.example.data.local.ChildProfileEntity
+import com.example.data.local.DailyMissionLogEntity
 import com.example.data.local.HahoDao
 import com.example.data.local.LearnerProfileEntity
+import com.example.data.local.MistakeItemEntity
 import com.example.data.local.PortfolioEntryEntity
 import com.example.data.local.SkillMasteryEntity
 import com.example.data.local.TopicProgressEntity
@@ -130,6 +132,56 @@ class CurriculumRepository(
 
     fun observePortfolioForChild(childId: Long): Flow<List<PortfolioEntryEntity>> =
         dao.observePortfolioForChild(childId)
+
+    fun observeMistakesForChild(childId: Long): Flow<List<MistakeItemEntity>> =
+        dao.observeMistakesForChild(childId)
+
+    fun observeDailyMissionsForChild(childId: Long): Flow<List<DailyMissionLogEntity>> =
+        dao.observeDailyMissionsForChild(childId)
+
+    suspend fun getMistakesForChildOnce(childId: Long): List<MistakeItemEntity> =
+        dao.getMistakesForChildOnce(childId)
+
+    suspend fun recordMistake(
+        childId: Long,
+        itemId: String,
+        topicId: String,
+        subject: String,
+        fase: String
+    ) {
+        val existing = dao.getMistakeOnce(childId, itemId)
+        dao.upsertMistake(
+            MistakeItemEntity(
+                childId = childId,
+                itemId = itemId,
+                topicId = topicId,
+                subject = subject,
+                fase = fase,
+                missCount = (existing?.missCount ?: 0) + 1,
+                lastMissedAt = System.currentTimeMillis()
+            )
+        )
+    }
+
+    suspend fun clearMistake(childId: Long, itemId: String) {
+        dao.deleteMistake(childId, itemId)
+    }
+
+    suspend fun recordDailyMissionCompleted(
+        childId: Long,
+        starsEarned: Int,
+        nowMillis: Long = System.currentTimeMillis()
+    ) {
+        val dateKey = DailyMissionEngine.todayDateKey(nowMillis)
+        dao.upsertDailyMission(
+            DailyMissionLogEntity(
+                childId = childId,
+                dateKey = dateKey,
+                completedAt = nowMillis,
+                starsEarned = starsEarned.coerceAtLeast(1)
+            )
+        )
+    }
 
     companion object {
         const val OVERLAY_PREFS = "haho_content_overlay"
@@ -460,6 +512,8 @@ class CurriculumRepository(
         dao.deleteChildProgress(childId)
         dao.deleteChildMastery(childId)
         dao.deleteChildPortfolio(childId)
+        dao.deleteChildMistakes(childId)
+        dao.deleteChildDailyMissions(childId)
         dao.deleteChildProfile(childId)
         val remaining = dao.getChildProfilesOnce()
         val next = remaining.firstOrNull() ?: return true
@@ -518,6 +572,8 @@ class CurriculumRepository(
         dao.deleteChildProgress(childId)
         dao.deleteChildMastery(childId)
         dao.deleteChildPortfolio(childId)
+        dao.deleteChildMistakes(childId)
+        dao.deleteChildDailyMissions(childId)
         val reset = current.copy(
             selectedKelas = 0,
             totalStars = 0,

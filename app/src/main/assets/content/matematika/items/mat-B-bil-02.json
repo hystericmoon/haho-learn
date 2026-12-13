@@ -6,7 +6,12 @@
     "type": "mcq",
     "prompt": "Hitung pengurangan bersusun: 524 - 168 = ...",
     "audio_text": "Berapa hasil pengurangan lima ratus dua puluh empat dikurangi seratus enam puluh delapan?",
-    "options": ["356", "444", "366", "456"],
+    "options": [
+      "356",
+      "444",
+      "366",
+      "456"
+    ],
     "answer": "356",
     "hint": "4 tidak cukup dikurangi 8, pinjam 1 puluhan dari 2 puluhan (jadi 14 - 8).",
     "explanation": "Satuan: 14-8=6. Puluhan: sisa 1, pinjam 1 ratusan -> 11-6=5. Ratusan: 4-1=3. Hasilnya 356.",
@@ -32,7 +37,12 @@
     "type": "mcq",
     "prompt": "Hitung pengurangan bersusun: 731 - 284 = ...",
     "audio_text": "Berapa hasil tujuh ratus tiga puluh satu dikurangi dua ratus delapan puluh empat?",
-    "options": ["447", "553", "457", "547"],
+    "options": [
+      "447",
+      "553",
+      "457",
+      "547"
+    ],
     "answer": "447",
     "hint": "Hati-hati! Setelah dipinjam, angka puluhan 3 berkurang 1 menjadi 2.",
     "explanation": "Satuan: 11-4=7. Puluhan: 12-8=4. Ratusan: 6-2=4. Hasilnya 447.",
@@ -58,10 +68,323 @@
     "type": "match",
     "prompt": "Pasangkan setiap pengurangan dengan hasil yang tepat!",
     "audio_text": "Pasangkan setiap soal pengurangan di kiri dengan jawaban yang benar di kanan.",
-    "options": ["300 - 125=175", "450 - 180=270", "510 - 245=265"],
+    "options": [
+      "300 - 125=175",
+      "450 - 180=270",
+      "510 - 245=265"
+    ],
     "answer": "300 - 125=175|450 - 180=270|510 - 245=265",
     "hint": "Cek angka satuannya dulu: 0-5 berakhir 5, 0-0 berakhir 0.",
     "explanation": "300 - 125 = 175, 450 - 180 = 270, dan 510 - 245 = 265.",
     "difficulty": 3
+  },
+  {
+    "id": "mat-B-bil-02-q6",
+    "skill_id": "mat-B-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Hitung pengurangan bersusun: 345 - 128 = ...",
+    "audio_text": "Hitung pengurangan tiga ratus empat puluh lima dikurangi seratus dua puluh delapan.",
+    "options": [
+      "217",
+      "227",
+      "213",
+      "223"
+    ],
+    "answer": "217",
+    "hint": "Satuan 5 tidak cukup dikurangi 8, pinjam 1 puluhan dari 4 (sisa 3): 15 - 8 = 7, lalu 3 - 2 = 1, dan 3 - 1 = 2.",
+    "explanation": "Hasil 345 - 128 = 217.",
+    "difficulty": 1,
+    "check": {
+      "expr": "345 - 128",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-02-q7",
+    "skill_id": "mat-B-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "prompt": "Hitung pengurangan bersusun: 462 - 237 = ...",
+    "audio_text": "Berapakah hasil empat ratus enam puluh dua dikurangi dua ratus tiga puluh tujuh?",
+    "options": [],
+    "answer": "225",
+    "hint": "Pinjam 1 puluhan dari 6 (sisa 5) agar 12 - 7 = 5, lalu puluhan 5 - 3 = 2, dan ratusan 4 - 2 = 2.",
+    "explanation": "Hasil 462 - 237 = 225.",
+    "difficulty": 1,
+    "check": {
+      "expr": "462 - 237",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-02-q8",
+    "skill_id": "mat-B-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Di kebun ada 284 pohon mangga. Sebanyak 139 pohon sudah berbuah. Berapa pohon yang belum berbuah?",
+    "audio_text": "Di kebun ada dua ratus delapan puluh empat pohon mangga dan seratus tiga puluh sembilan sudah berbuah. Berapa yang belum berbuah?",
+    "options": [
+      "145",
+      "155",
+      "147",
+      "135"
+    ],
+    "answer": "145",
+    "hint": "Pinjam 1 puluhan dari 8 (sisa 7): 14 - 9 = 5, puluhan 7 - 3 = 4, ratusan 2 - 1 = 1.",
+    "explanation": "Pohon yang belum berbuah adalah 284 - 139 = 145 pohon.",
+    "difficulty": 1,
+    "check": {
+      "expr": "284 - 139",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-02-q9",
+    "skill_id": "mat-B-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Hitung pengurangan: 530 - 216 = ...",
+    "audio_text": "Hitung pengurangan lima ratus tiga puluh dikurangi dua ratus enam belas.",
+    "options": [
+      "314",
+      "324",
+      "316",
+      "304"
+    ],
+    "answer": "314",
+    "hint": "Satuan 0 meminjam 1 puluhan dari 3 (sisa 2): 10 - 6 = 4, puluhan 2 - 1 = 1, ratusan 5 - 2 = 3.",
+    "explanation": "Hasil 530 - 216 = 314.",
+    "difficulty": 1,
+    "check": {
+      "expr": "530 - 216",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-02-q10",
+    "skill_id": "mat-B-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "prompt": "Perpustakaan punya 643 buku. Sebanyak 278 buku sedang dipinjam. Berapa buku yang masih di rak?",
+    "audio_text": "Perpustakaan punya enam ratus empat puluh tiga buku dan dua ratus tujuh puluh delapan dipinjam. Berapa buku yang masih di rak?",
+    "options": [],
+    "answer": "365",
+    "hint": "Pinjam dua kali: 13 - 8 = 5, lalu 13 - 7 = 6 (puluhan meminjam dari 6 ratusan), dan 5 - 2 = 3.",
+    "explanation": "Buku yang tersisa di rak adalah 643 - 278 = 365 buku.",
+    "difficulty": 2,
+    "check": {
+      "expr": "643 - 278",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-02-q11",
+    "skill_id": "mat-B-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Hitung pengurangan bersusun: 815 - 369 = ...",
+    "audio_text": "Berapakah hasil delapan ratus lima belas dikurangi tiga ratus enam puluh sembilan?",
+    "options": [
+      "446",
+      "456",
+      "436",
+      "546"
+    ],
+    "answer": "446",
+    "hint": "Satuan 15 - 9 = 6, puluhan 0 meminjam dari 8 menjadi 10 - 6 = 4, ratusan 7 - 3 = 4.",
+    "explanation": "Hasil 815 - 369 = 446.",
+    "difficulty": 2,
+    "check": {
+      "expr": "815 - 369",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-02-q12",
+    "skill_id": "mat-B-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Pak Budi memanen 500 buah semangka. Sebanyak 234 buah dikirim ke pasar. Berapa sisa semangka Pak Budi?",
+    "audio_text": "Pak Budi memanen lima ratus semangka dan mengirim dua ratus tiga puluh empat ke pasar. Berapa sisa semangka Pak Budi?",
+    "options": [
+      "266",
+      "276",
+      "366",
+      "256"
+    ],
+    "answer": "266",
+    "hint": "Ubah 500 menjadi 499 + 1: hitung 499 - 234 = 265, lalu tambah 1.",
+    "explanation": "Sisa semangka Pak Budi adalah 500 - 234 = 266 buah.",
+    "difficulty": 2,
+    "check": {
+      "expr": "500 - 234",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-02-q13",
+    "skill_id": "mat-B-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "prompt": "Hitunglah: 704 - 358 = ...",
+    "audio_text": "Berapakah hasil tujuh ratus empat dikurangi tiga ratus lima puluh delapan?",
+    "options": [],
+    "answer": "346",
+    "hint": "Satuan 4 meminjam dari 70 puluhan (jadi 69 puluhan dan 14 satuan): 14 - 8 = 6, lalu 69 - 35 = 34.",
+    "explanation": "Hasil 704 - 358 = 346.",
+    "difficulty": 2,
+    "check": {
+      "expr": "704 - 358",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-02-q14",
+    "skill_id": "mat-B-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "order",
+    "prompt": "Urutkan hasil pengurangan berikut dari TERKECIL ke TERBESAR: 500 - 190, 420 - 155, 610 - 285, 380 - 140!",
+    "audio_text": "Urutkan hasil pengurangan 310, 265, 325, dan 240 dari terkecil ke terbesar.",
+    "options": [
+      "310",
+      "265",
+      "325",
+      "240"
+    ],
+    "answer": "240,265,310,325",
+    "hint": "Hitung dulu tiap pengurangan: 380 - 140 = 240, 420 - 155 = 265, 500 - 190 = 310, 610 - 285 = 325.",
+    "explanation": "Urutan hasilnya dari terkecil adalah 240, 265, 310, 325.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sorted_asc([500 - 190, 420 - 155, 610 - 285, 380 - 140])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-B-bil-02-q15",
+    "skill_id": "mat-B-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Selisih antara 923 dan 457 adalah ...",
+    "audio_text": "Berapa selisih antara sembilan ratus dua puluh tiga dan empat ratus lima puluh tujuh?",
+    "options": [
+      "466",
+      "476",
+      "456",
+      "566"
+    ],
+    "answer": "466",
+    "hint": "Kurangi 923 - 457: satuan 13 - 7 = 6, puluhan 11 - 5 = 6, ratusan 8 - 4 = 4.",
+    "explanation": "Selisih 923 dan 457 adalah 466.",
+    "difficulty": 2,
+    "check": {
+      "expr": "923 - 457",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-02-q16",
+    "skill_id": "mat-B-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Hitung pengurangan meminjam dari nol: 800 - 467 = ...",
+    "audio_text": "Berapakah hasil delapan ratus dikurangi empat ratus enam puluh tujuh?",
+    "options": [
+      "333",
+      "343",
+      "433",
+      "323"
+    ],
+    "answer": "333",
+    "hint": "Ubah 800 menjadi 799 + 1: hitung 799 - 467 = 332, lalu tambah 1 menjadi 333.",
+    "explanation": "Hasil 800 - 467 = 333.",
+    "difficulty": 2,
+    "check": {
+      "expr": "800 - 467",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-02-q17",
+    "skill_id": "mat-B-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "input",
+    "prompt": "Panitia menyiapkan 900 botol air minum. Pagi hari habis 345 botol dan siang habis 278 botol. Berapa botol yang tersisa?",
+    "audio_text": "Panitia menyiapkan sembilan ratus botol air. Pagi habis tiga ratus empat puluh lima dan siang habis dua ratus tujuh puluh delapan. Berapa sisanya?",
+    "options": [],
+    "answer": "277",
+    "hint": "Jumlahkan dulu yang habis (345 + 278 = 623), lalu kurangi dari 900: 900 - 623.",
+    "explanation": "Total habis 623 botol, sehingga tersisa 900 - 623 = 277 botol.",
+    "difficulty": 3,
+    "check": {
+      "expr": "900 - 345 - 278",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-02-q18",
+    "skill_id": "mat-B-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "mcq",
+    "prompt": "Toko alat tulis punya 625 buku tulis. Setelah terjual beberapa buku, sisanya 248 buku. Berapa buku yang terjual?",
+    "audio_text": "Toko punya enam ratus dua puluh lima buku tulis dan tersisa dua ratus empat puluh delapan buku. Berapa buku yang terjual?",
+    "options": [
+      "377",
+      "387",
+      "367",
+      "477"
+    ],
+    "answer": "377",
+    "hint": "Banyak buku terjual = stok awal dikurangi sisa: hitung 625 - 248.",
+    "explanation": "Buku yang terjual adalah 625 - 248 = 377 buku.",
+    "difficulty": 3,
+    "check": {
+      "expr": "625 - 248",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-bil-02-q19",
+    "skill_id": "mat-B-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "order",
+    "prompt": "Urutkan hasil pengurangan berikut dari TERBESAR ke TERKECIL: 900 - 375, 705 - 248, 820 - 345, 600 - 185!",
+    "audio_text": "Urutkan hasil pengurangan 525, 457, 475, dan 415 dari terbesar ke terkecil.",
+    "options": [
+      "457",
+      "525",
+      "415",
+      "475"
+    ],
+    "answer": "525,475,457,415",
+    "hint": "Hitung dulu hasilnya: 525, 475, 457, dan 415, lalu urutkan mulai dari 525.",
+    "explanation": "Urutan dari terbesar ke terkecil adalah 525, 475, 457, 415.",
+    "difficulty": 3,
+    "check": {
+      "expr": "sorted_desc([900 - 375, 705 - 248, 820 - 345, 600 - 185])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-B-bil-02-q20",
+    "skill_id": "mat-B-bil-02-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-bilangan",
+    "type": "match",
+    "prompt": "Pasangkan setiap pengurangan meminjam di kiri dengan hasilnya di kanan!",
+    "audio_text": "Pasangkan setiap pengurangan meminjam di kiri dengan hasilnya di kanan.",
+    "options": [
+      "602 - 247=355",
+      "700 - 318=382",
+      "910 - 465=445"
+    ],
+    "answer": "602 - 247=355|700 - 318=382|910 - 465=445",
+    "hint": "Periksa angka satuannya: 12 - 7 = 5 (355), 10 - 8 = 2 (382), dan 10 - 5 = 5 (445).",
+    "explanation": "Pasangan yang benar: 602 - 247 = 355, 700 - 318 = 382, dan 910 - 465 = 445.",
+    "difficulty": 3,
+    "check": {
+      "expr": "\"602 - 247=355|700 - 318=382|910 - 465=445\"",
+      "fmt": "text"
+    }
   }
 ]

@@ -121,7 +121,8 @@ fun AdventureMapView(
     onStartSpacedReview: () -> Unit,
     modifier: Modifier = Modifier,
     compactHero: Boolean = false,
-    activeBuddy: PaperBuddy = PaperBuddy.ORIGAMI_BOAT
+    activeBuddy: PaperBuddy = PaperBuddy.ORIGAMI_BOAT,
+    quickActionStrip: (@Composable () -> Unit)? = null
 ) {
     val allStops = remember(chapters) { chapters.flatMap { it.stops } }
     val activeStop = remember(allStops) {
@@ -169,7 +170,14 @@ fun AdventureMapView(
             }
         }
 
-        // 2. Spaced Repetition Review banner (only shown when due skills exist)
+        // 2. Daily Mission, Mistake Pocket & Flashcards strip
+        if (quickActionStrip != null) {
+            item(key = "adventure_daily_studio") {
+                quickActionStrip()
+            }
+        }
+
+        // 3. Spaced Repetition Review banner (only shown when due skills exist)
         if (dueReviewCount > 0) {
             item(key = "adventure_spaced_review") {
                 UlangPintarBanner(

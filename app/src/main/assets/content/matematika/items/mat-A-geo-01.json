@@ -5,7 +5,7 @@
     "cp_ref": "046/H/KR/2025:mat-A-geometri",
     "type": "mcq",
     "prompt": "Bangun datar segitiga memiliki berapa sisi?",
-    "audio_text": "Bangun datar segitiga memiliki berapa sisi?",
+    "audio_text": "Bangun datar segitiga memiliki berapa sisi? Pilihannya: 3, 4, 2, atau 5.",
     "options": [
       "3",
       "4",
@@ -15,7 +15,11 @@
     "answer": "3",
     "hint": "Ingat namanya: segi-TIGA!",
     "explanation": "Segitiga mempunyai 3 sisi lurus dan 3 titik sudut.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "segitiga"
+    }
   },
   {
     "id": "mat-A-geo-01-q2",
@@ -23,7 +27,7 @@
     "cp_ref": "046/H/KR/2025:mat-A-geometri",
     "type": "mcq",
     "prompt": "Benda mana di rumah yang berbentuk lingkaran?",
-    "audio_text": "Benda mana di rumah yang permukaannya berbentuk lingkaran?",
+    "audio_text": "Benda mana di rumah yang permukaannya berbentuk lingkaran? Pilihannya: Koin uang logam, Buku tulis, Penggaris segitiga, atau Pintu kamar.",
     "options": [
       "Koin uang logam",
       "Buku tulis",
@@ -33,7 +37,11 @@
     "answer": "Koin uang logam",
     "hint": "Lingkaran bentuknya bundar tanpa sudut.",
     "explanation": "Koin uang logam berbentuk bundar seperti lingkaran, tidak memiliki sudut.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "lingkaran"
+    }
   },
   {
     "id": "mat-A-geo-01-q3",
@@ -41,7 +49,7 @@
     "cp_ref": "046/H/KR/2025:mat-A-geometri",
     "type": "mcq",
     "prompt": "Dadu permainan ular tangga berbentuk bangun ruang apa?",
-    "audio_text": "Dadu permainan ular tangga berbentuk bangun ruang apa?",
+    "audio_text": "Dadu permainan ular tangga berbentuk bangun ruang apa? Pilihannya: Kubus, Bola, Kerucut, atau Tabung.",
     "options": [
       "Kubus",
       "Bola",
@@ -81,7 +89,11 @@
     "answer": "8",
     "hint": "Tambahkan 4 sisi persegi pertama dan 4 sisi persegi kedua.",
     "explanation": "4 + 4 = 8 sisi.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "persegi"
+    }
   },
   {
     "id": "mat-A-geo-01-q6",
@@ -97,12 +109,16 @@
       "1"
     ],
     "answer": "4",
-    "hint": "Hitung sisi atau sudut pada gambar bangunnya satu per satu.",
+    "hint": "Untuk bangun datar persegi, hitung sisi atau sudut pada gambar bangunnya satu per satu. Cek pilihan seperti 6 dan 4.",
     "explanation": "Persegi memiliki 4 sisi.",
     "difficulty": 1,
     "check": {
       "expr": "4",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "persegi"
     }
   },
   {
@@ -119,12 +135,16 @@
       "3"
     ],
     "answer": "4",
-    "hint": "Hitung sisi atau sudut pada gambar bangunnya satu per satu.",
+    "hint": "Untuk bangun datar persegi panjang, hitung sisi atau sudut pada gambar bangunnya satu per satu. Cek pilihan seperti 0 dan 5.",
     "explanation": "Persegi panjang memiliki 4 sisi.",
     "difficulty": 1,
     "check": {
       "expr": "4",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "persegi_panjang"
     }
   },
   {
@@ -136,12 +156,16 @@
     "audio_text": "Bangun datar persegi mempunyai titik-titik titik sudut.",
     "options": [],
     "answer": "4",
-    "hint": "Hitung sisi atau sudut pada gambar bangunnya satu per satu.",
+    "hint": "Untuk bangun datar persegi, hitung sisi atau sudut pada gambar bangunnya satu per satu.",
     "explanation": "Persegi memiliki 4 titik sudut.",
     "difficulty": 1,
     "check": {
       "expr": "4",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "persegi"
     }
   },
   {
@@ -158,12 +182,16 @@
       "1"
     ],
     "answer": "4",
-    "hint": "Hitung sisi atau sudut pada gambar bangunnya satu per satu.",
+    "hint": "Untuk bangun datar persegi panjang, hitung sisi atau sudut pada gambar bangunnya satu per satu. Cek pilihan seperti 4 dan 6.",
     "explanation": "Persegi panjang memiliki 4 titik sudut.",
     "difficulty": 1,
     "check": {
       "expr": "4",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "persegi_panjang"
     }
   },
   {
@@ -181,6 +209,10 @@
     "check": {
       "expr": "0",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "lingkaran"
     }
   },
   {
@@ -192,12 +224,16 @@
     "audio_text": "Bangun datar segitiga mempunyai titik-titik sisi.",
     "options": [],
     "answer": "3",
-    "hint": "Hitung sisi atau sudut pada gambar bangunnya satu per satu.",
+    "hint": "Untuk bangun datar segitiga, hitung sisi atau sudut pada gambar bangunnya satu per satu.",
     "explanation": "Segitiga memiliki 3 sisi.",
     "difficulty": 1,
     "check": {
       "expr": "3",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "segitiga"
     }
   },
   {
@@ -214,7 +250,7 @@
       "Segitiga"
     ],
     "answer": "Persegi panjang",
-    "hint": "Bayangkan bentuk benda itu, lalu hitung sisi dan sudutnya.",
+    "hint": "Untuk pintu kelas, bayangkan bentuk benda itu, lalu hitung sisi dan sudutnya.",
     "explanation": "Pintu kelas berbentuk persegi panjang.",
     "difficulty": 1,
     "check": {
@@ -236,7 +272,7 @@
       "Lingkaran"
     ],
     "answer": "Lingkaran",
-    "hint": "Bayangkan bentuk benda itu, lalu hitung sisi dan sudutnya.",
+    "hint": "Untuk roda sepeda, bayangkan bentuk benda itu, lalu hitung sisi dan sudutnya.",
     "explanation": "Roda sepeda berbentuk lingkaran.",
     "difficulty": 1,
     "check": {
@@ -258,7 +294,7 @@
       "Lingkaran"
     ],
     "answer": "Persegi",
-    "hint": "Bayangkan bentuk benda itu, lalu hitung sisi dan sudutnya.",
+    "hint": "Untuk sapu tangan, bayangkan bentuk benda itu, lalu hitung sisi dan sudutnya.",
     "explanation": "Sapu tangan berbentuk persegi.",
     "difficulty": 1,
     "check": {
@@ -280,7 +316,7 @@
       "Persegi panjang"
     ],
     "answer": "Persegi",
-    "hint": "Bayangkan bentuk benda itu, lalu hitung sisi dan sudutnya.",
+    "hint": "Untuk papan catur, bayangkan bentuk benda itu, lalu hitung sisi dan sudutnya.",
     "explanation": "Papan catur berbentuk persegi.",
     "difficulty": 1,
     "check": {
@@ -302,12 +338,16 @@
       "8"
     ],
     "answer": "8",
-    "hint": "Tambahkan banyak bangun pertama dan kedua.",
+    "hint": "Perhatikan angka 3 dan 5 pada soal: tambahkan banyak bangun pertama dan kedua. Cek pilihan seperti 7 dan 9.",
     "explanation": "3 + 5 = 8 bangun.",
     "difficulty": 1,
     "check": {
       "expr": "3+5",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "segitiga"
     }
   },
   {
@@ -324,12 +364,16 @@
       "11"
     ],
     "answer": "11",
-    "hint": "Tambahkan banyak bangun pertama dan kedua.",
+    "hint": "Perhatikan angka 6 dan 5 pada soal: tambahkan banyak bangun pertama dan kedua.",
     "explanation": "6 + 5 = 11 bangun.",
     "difficulty": 1,
     "check": {
       "expr": "6+5",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "persegi"
     }
   },
   {
@@ -341,12 +385,16 @@
     "audio_text": "Ada dua segitiga dan tiga persegi panjang. Berapa banyak bangun semuanya?",
     "options": [],
     "answer": "5",
-    "hint": "Tambahkan banyak bangun pertama dan kedua.",
+    "hint": "Perhatikan angka 2 dan 3 pada soal: tambahkan banyak bangun pertama dan kedua.",
     "explanation": "2 + 3 = 5 bangun.",
     "difficulty": 1,
     "check": {
       "expr": "2+3",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "persegi_panjang"
     }
   },
   {
@@ -363,12 +411,16 @@
       "15"
     ],
     "answer": "8",
-    "hint": "Tambahkan banyak bangun pertama dan kedua.",
+    "hint": "Perhatikan angka 3 dan 5 pada soal: tambahkan banyak bangun pertama dan kedua. Cek pilihan seperti 9 dan 7.",
     "explanation": "3 + 5 = 8 bangun.",
     "difficulty": 1,
     "check": {
       "expr": "3+5",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "persegi"
     }
   },
   {
@@ -385,7 +437,7 @@
       "3"
     ],
     "answer": "9",
-    "hint": "Jumlahkan benda di atas dan di bawah.",
+    "hint": "Perhatikan angka 6 dan 3 pada soal: jumlahkan benda di atas dan di bawah.",
     "explanation": "6 + 3 = 9.",
     "difficulty": 1,
     "check": {
@@ -407,7 +459,7 @@
       "12"
     ],
     "answer": "12",
-    "hint": "Jumlahkan benda di atas dan di bawah.",
+    "hint": "Perhatikan angka 6 dan 6 pada soal: jumlahkan benda di atas dan di bawah.",
     "explanation": "6 + 6 = 12.",
     "difficulty": 1,
     "check": {
@@ -429,7 +481,7 @@
       "8"
     ],
     "answer": "9",
-    "hint": "Jumlahkan benda di atas dan di bawah.",
+    "hint": "Perhatikan angka 3 dan 6 pada soal: jumlahkan benda di atas dan di bawah.",
     "explanation": "3 + 6 = 9.",
     "difficulty": 1,
     "check": {
@@ -451,12 +503,16 @@
       "16"
     ],
     "answer": "16",
-    "hint": "Setiap persegi panjang punya 4 sisi. Jumlahkan sisi tiap bangun.",
+    "hint": "Perhatikan angka 4 pada soal: setiap persegi panjang punya 4 sisi. Jumlahkan sisi tiap bangun.",
     "explanation": "4 × 4 = 16 sisi.",
     "difficulty": 2,
     "check": {
       "expr": "4*4",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "persegi_panjang"
     }
   },
   {
@@ -479,6 +535,10 @@
     "check": {
       "expr": "3*4",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "persegi"
     }
   },
   {
@@ -501,6 +561,10 @@
     "check": {
       "expr": "3*3",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "segitiga"
     }
   },
   {
@@ -517,12 +581,16 @@
       "11"
     ],
     "answer": "12",
-    "hint": "Setiap persegi panjang punya 4 sisi. Jumlahkan sisi tiap bangun.",
+    "hint": "Perhatikan angka 3 pada soal: setiap persegi panjang punya 4 sisi. Jumlahkan sisi tiap bangun.",
     "explanation": "4 × 3 = 12 sisi.",
     "difficulty": 2,
     "check": {
       "expr": "3*4",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "persegi_panjang"
     }
   },
   {
@@ -539,12 +607,16 @@
       "12"
     ],
     "answer": "24",
-    "hint": "Hitung titik sudut tiap jenis bangun, lalu jumlahkan.",
+    "hint": "Perhatikan angka 3 dan 3 pada soal: hitung titik sudut tiap jenis bangun, lalu jumlahkan.",
     "explanation": "3×4 + 3×4 = 24.",
     "difficulty": 2,
     "check": {
       "expr": "3*4+3*4",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "persegi_panjang"
     }
   },
   {
@@ -561,12 +633,16 @@
       "15"
     ],
     "answer": "15",
-    "hint": "Hitung titik sudut tiap jenis bangun, lalu jumlahkan.",
+    "hint": "Jumlah ketiga sudut segitiga adalah 180°; jumlahkan 1° + 3° dulu, lalu kurangi dari 180°.",
     "explanation": "1×3 + 3×4 = 15.",
     "difficulty": 2,
     "check": {
       "expr": "1*3+3*4",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "segitiga"
     }
   },
   {
@@ -578,12 +654,16 @@
     "audio_text": "Ada satu segitiga dan dua persegi. Berapa jumlah seluruh titik sudutnya?",
     "options": [],
     "answer": "11",
-    "hint": "Hitung titik sudut tiap jenis bangun, lalu jumlahkan.",
+    "hint": "Jumlah ketiga sudut segitiga adalah 180°; jumlahkan 1° + 2° dulu, lalu kurangi dari 180°.",
     "explanation": "1×3 + 2×4 = 11.",
     "difficulty": 2,
     "check": {
       "expr": "1*3+2*4",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "segitiga"
     }
   },
   {
@@ -600,7 +680,7 @@
       "Kubus"
     ],
     "answer": "Balok",
-    "hint": "Ingat bentuk benda itu: bundar, runcing, atau bersudut.",
+    "hint": "Untuk kardus mi instan, ingat bentuk benda itu, bundar, runcing, atau bersudut.",
     "explanation": "Kardus mi instan berbentuk balok.",
     "difficulty": 2,
     "check": {
@@ -622,7 +702,7 @@
       "Balok"
     ],
     "answer": "Kubus",
-    "hint": "Ingat bentuk benda itu: bundar, runcing, atau bersudut.",
+    "hint": "Bandingkan pilihan Kubus, Bola, Kerucut, Balok: ingat bentuk benda itu, bundar, runcing, atau bersudut.",
     "explanation": "Kotak dadu mainan ular tangga bergambar mata dadu berbentuk kubus.",
     "difficulty": 2,
     "check": {
@@ -644,7 +724,7 @@
       "Kubus"
     ],
     "answer": "Kubus",
-    "hint": "Ingat bentuk benda itu: bundar, runcing, atau bersudut.",
+    "hint": "Untuk dadu, ingat bentuk benda itu, bundar, runcing, atau bersudut.",
     "explanation": "Dadu berbentuk kubus.",
     "difficulty": 2,
     "check": {
@@ -661,12 +741,16 @@
     "audio_text": "Ada tiga balok. Berapa jumlah seluruh sisinya?",
     "options": [],
     "answer": "18",
-    "hint": "Bayangkan kotak atau dadu, lalu hitung satu per satu.",
+    "hint": "Satu balok punya 6 sisi; untuk 3 balok, jumlahkan 6 sebanyak 3 kali.",
     "explanation": "Jawabannya 18.",
     "difficulty": 3,
     "check": {
       "expr": "3*6",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -683,12 +767,16 @@
       "13"
     ],
     "answer": "12",
-    "hint": "Bayangkan kotak atau dadu, lalu hitung satu per satu.",
+    "hint": "Satu balok punya 6 sisi; untuk 2 balok, jumlahkan 6 sebanyak 2 kali.",
     "explanation": "Jawabannya 12.",
     "difficulty": 3,
     "check": {
       "expr": "2*6",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -705,12 +793,16 @@
       "5"
     ],
     "answer": "6",
-    "hint": "Bayangkan kotak atau dadu, lalu hitung satu per satu.",
+    "hint": "Untuk sebuah kubus, bayangkan kotak atau dadu, lalu hitung satu per satu. Cek pilihan seperti 4 dan 6.",
     "explanation": "Jawabannya 6.",
     "difficulty": 3,
     "check": {
       "expr": "6",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -722,12 +814,16 @@
     "audio_text": "Ada empat kotak berbentuk balok. Berapa jumlah seluruh rusuknya?",
     "options": [],
     "answer": "48",
-    "hint": "Bayangkan kotak atau dadu, lalu hitung satu per satu.",
+    "hint": "Ingat jumlah rusuk atau sifat bangun pada soal (Ada 4 kotak berbentuk balok. Berapa jumlah se...), lalu hitung dengan teliti.",
     "explanation": "Jawabannya 48.",
     "difficulty": 3,
     "check": {
       "expr": "4*12",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -744,12 +840,16 @@
       "6"
     ],
     "answer": "8",
-    "hint": "Bayangkan kotak atau dadu, lalu hitung satu per satu.",
+    "hint": "Untuk sebuah kubus, bayangkan kotak atau dadu, lalu hitung satu per satu. Cek pilihan seperti 7 dan 10.",
     "explanation": "Jawabannya 8.",
     "difficulty": 3,
     "check": {
       "expr": "8",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -766,12 +866,16 @@
       "12"
     ],
     "answer": "12",
-    "hint": "Bayangkan kotak atau dadu, lalu hitung satu per satu.",
+    "hint": "Untuk sebuah balok, bayangkan kotak atau dadu, lalu hitung satu per satu. Cek pilihan seperti 13 dan 11.",
     "explanation": "Jawabannya 12.",
     "difficulty": 3,
     "check": {
       "expr": "12",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -783,12 +887,16 @@
     "audio_text": "Sebuah balok memiliki titik-titik sisi.",
     "options": [],
     "answer": "6",
-    "hint": "Bayangkan kotak atau dadu, lalu hitung satu per satu.",
+    "hint": "Untuk sebuah balok, bayangkan kotak atau dadu, lalu hitung satu per satu.",
     "explanation": "Jawabannya 6.",
     "difficulty": 3,
     "check": {
       "expr": "6",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -805,12 +913,16 @@
       "24"
     ],
     "answer": "24",
-    "hint": "Bayangkan kotak atau dadu, lalu hitung satu per satu.",
+    "hint": "Satu balok punya 6 sisi; untuk 4 balok, jumlahkan 6 sebanyak 4 kali.",
     "explanation": "Jawabannya 24.",
     "difficulty": 3,
     "check": {
       "expr": "4*6",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   }
 ]

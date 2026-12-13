@@ -8,12 +8,16 @@
     "audio_text": "Volume kubus dengan rusuk sebelas sentimeter adalah titik-titik sentimeter kubik.",
     "options": [],
     "answer": "1.331",
-    "hint": "Volume kubus = rusuk × rusuk × rusuk.",
+    "hint": "Perhatikan angka 11 pada soal: volume kubus = rusuk × rusuk × rusuk.",
     "explanation": "11 × 11 × 11 = 1.331 cm³.",
     "difficulty": 1,
     "check": {
       "expr": "11*11*11",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -25,12 +29,16 @@
     "audio_text": "Volume kubus dengan rusuk sepuluh sentimeter adalah titik-titik sentimeter kubik.",
     "options": [],
     "answer": "1.000",
-    "hint": "Volume kubus = rusuk × rusuk × rusuk.",
+    "hint": "Perhatikan angka 10 pada soal: volume kubus = rusuk × rusuk × rusuk.",
     "explanation": "10 × 10 × 10 = 1.000 cm³.",
     "difficulty": 1,
     "check": {
       "expr": "10*10*10",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -47,12 +55,16 @@
       "780 cm³"
     ],
     "answer": "780 cm³",
-    "hint": "Volume balok = panjang × lebar × tinggi.",
+    "hint": "Perhatikan angka 13 dan 6 pada soal: volume balok = panjang × lebar × tinggi.",
     "explanation": "13 × 6 × 10 = 780 cm³.",
     "difficulty": 1,
     "check": {
       "expr": "13*6*10",
       "fmt": "unit:cm³"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -69,12 +81,16 @@
       "180 cm³"
     ],
     "answer": "180 cm³",
-    "hint": "Volume balok = panjang × lebar × tinggi.",
+    "hint": "Perhatikan angka 6 dan 5 pada soal: volume balok = panjang × lebar × tinggi.",
     "explanation": "6 × 5 × 6 = 180 cm³.",
     "difficulty": 1,
     "check": {
       "expr": "6*5*6",
       "fmt": "unit:cm³"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -91,12 +107,16 @@
       "25 cm³"
     ],
     "answer": "260 cm³",
-    "hint": "Volume balok = panjang × lebar × tinggi.",
+    "hint": "Perhatikan angka 13 dan 10 pada soal: volume balok = panjang × lebar × tinggi.",
     "explanation": "13 × 10 × 2 = 260 cm³.",
     "difficulty": 1,
     "check": {
       "expr": "13*10*2",
       "fmt": "unit:cm³"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -108,12 +128,16 @@
     "audio_text": "Sebuah balok disusun dari kubus satuan: enam kubus ke arah panjang, tiga kubus ke arah lebar, dan empat lapis ke atas. Banyak kubus satuan seluruhnya titik-titik",
     "options": [],
     "answer": "72",
-    "hint": "Banyak kubus satuan sama dengan volumenya.",
+    "hint": "Perhatikan angka 6 dan 3 pada soal: banyak kubus satuan sama dengan volumenya.",
     "explanation": "6 × 3 × 4 = 72 kubus.",
     "difficulty": 1,
     "check": {
       "expr": "6*3*4",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -125,12 +149,16 @@
     "audio_text": "Sebuah balok disusun dari kubus satuan: empat kubus ke arah panjang, dua kubus ke arah lebar, dan empat lapis ke atas. Banyak kubus satuan seluruhnya titik-titik",
     "options": [],
     "answer": "32",
-    "hint": "Banyak kubus satuan sama dengan volumenya.",
+    "hint": "Perhatikan angka 4 dan 2 pada soal: banyak kubus satuan sama dengan volumenya.",
     "explanation": "4 × 2 × 4 = 32 kubus.",
     "difficulty": 1,
     "check": {
       "expr": "4*2*4",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -147,12 +175,16 @@
       "50"
     ],
     "answer": "50",
-    "hint": "Banyak kubus satuan sama dengan volumenya.",
+    "hint": "Perhatikan angka 5 dan 2 pada soal: banyak kubus satuan sama dengan volumenya.",
     "explanation": "5 × 2 × 5 = 50 kubus.",
     "difficulty": 1,
     "check": {
       "expr": "5*2*5",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -169,12 +201,16 @@
       "25"
     ],
     "answer": "84",
-    "hint": "Banyak kubus satuan sama dengan volumenya.",
+    "hint": "Perhatikan angka 7 dan 3 pada soal: banyak kubus satuan sama dengan volumenya.",
     "explanation": "7 × 3 × 4 = 84 kubus.",
     "difficulty": 1,
     "check": {
       "expr": "7*3*4",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -191,7 +227,7 @@
       "2 petak"
     ],
     "answer": "3 petak",
-    "hint": "Hitung selisih angka yang berbeda.",
+    "hint": "Perhatikan angka 3 dan 8 pada soal: hitung selisih angka yang berbeda.",
     "explanation": "Selisihnya 6 − 3 = 3 petak.",
     "difficulty": 1,
     "check": {
@@ -213,7 +249,7 @@
       "4 petak"
     ],
     "answer": "4 petak",
-    "hint": "Hitung selisih angka yang berbeda.",
+    "hint": "Perhatikan angka 2 dan 4 pada soal: hitung selisih angka yang berbeda.",
     "explanation": "Selisihnya 6 − 2 = 4 petak.",
     "difficulty": 1,
     "check": {
@@ -235,7 +271,7 @@
       "3 petak"
     ],
     "answer": "3 petak",
-    "hint": "Hitung selisih angka yang berbeda.",
+    "hint": "Perhatikan angka 3 dan 1 pada soal: hitung selisih angka yang berbeda.",
     "explanation": "Selisihnya 4 − 1 = 3 petak.",
     "difficulty": 1,
     "check": {
@@ -257,12 +293,16 @@
       "165 cm³"
     ],
     "answer": "616 cm³",
-    "hint": "Hitung volume tiap balok, lalu jumlahkan.",
+    "hint": "Perhatikan angka 8 dan 8 pada soal: hitung volume tiap balok, lalu jumlahkan.",
     "explanation": "448 + 168 = 616 cm³.",
     "difficulty": 2,
     "check": {
       "expr": "8*8*7+3*8*7",
       "fmt": "unit:cm³"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -274,12 +314,16 @@
     "audio_text": "Sebuah bangun ruang tersusun dari dua balok. Balok pertama dua belas sentimeter dikali enam sentimeter dikali tujuh sentimeter. Balok kedua empat sentimeter dikali enam sentimeter dikali tujuh sentimeter. Volume gabungannya titik-titik sentimeter kubik.",
     "options": [],
     "answer": "672",
-    "hint": "Hitung volume tiap balok, lalu jumlahkan.",
+    "hint": "Perhatikan angka 12 dan 6 pada soal: hitung volume tiap balok, lalu jumlahkan.",
     "explanation": "504 + 168 = 672 cm³.",
     "difficulty": 2,
     "check": {
       "expr": "12*6*7+4*6*7",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -291,12 +335,16 @@
     "audio_text": "Sebuah bangun ruang tersusun dari dua balok. Balok pertama dua belas sentimeter dikali lima sentimeter dikali empat sentimeter. Balok kedua empat sentimeter dikali lima sentimeter dikali empat sentimeter. Volume gabungannya titik-titik sentimeter kubik.",
     "options": [],
     "answer": "320",
-    "hint": "Hitung volume tiap balok, lalu jumlahkan.",
+    "hint": "Perhatikan angka 12 dan 5 pada soal: hitung volume tiap balok, lalu jumlahkan.",
     "explanation": "240 + 80 = 320 cm³.",
     "difficulty": 2,
     "check": {
       "expr": "12*5*4+4*5*4",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -308,12 +356,16 @@
     "audio_text": "Sebuah bangun ruang tersusun dari dua balok. Balok pertama tujuh sentimeter dikali tujuh sentimeter dikali lima sentimeter. Balok kedua enam sentimeter dikali tujuh sentimeter dikali lima sentimeter. Volume gabungannya titik-titik sentimeter kubik.",
     "options": [],
     "answer": "455",
-    "hint": "Hitung volume tiap balok, lalu jumlahkan.",
+    "hint": "Perhatikan angka 7 dan 7 pada soal: hitung volume tiap balok, lalu jumlahkan.",
     "explanation": "245 + 210 = 455 cm³.",
     "difficulty": 2,
     "check": {
       "expr": "7*7*5+6*7*5",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -330,12 +382,16 @@
       "832 cm³"
     ],
     "answer": "824 cm³",
-    "hint": "Volume besar dikurangi volume bagian yang dipotong.",
+    "hint": "Hitung volume balok besar (14 × 6 × 10) lalu kurangi volume potongan (2 × 2 × 4).",
     "explanation": "840 − 16 = 824 cm³.",
     "difficulty": 3,
     "check": {
       "expr": "14*6*10-2*2*4",
       "fmt": "unit:cm³"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -352,12 +408,16 @@
       "1.071 cm³"
     ],
     "answer": "1.056 cm³",
-    "hint": "Volume besar dikurangi volume bagian yang dipotong.",
+    "hint": "Hitung volume balok besar (15 × 8 × 9) lalu kurangi volume potongan (4 × 2 × 3).",
     "explanation": "1080 − 24 = 1.056 cm³.",
     "difficulty": 3,
     "check": {
       "expr": "15*8*9-4*2*3",
       "fmt": "unit:cm³"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -369,12 +429,16 @@
     "audio_text": "Dari balok kayu dua belas sentimeter dikali sebelas sentimeter dikali lima sentimeter, sudutnya dipotong balok kecil empat sentimeter dikali tiga sentimeter dikali dua sentimeter. Volume kayu yang tersisa titik-titik sentimeter kubik.",
     "options": [],
     "answer": "636",
-    "hint": "Volume besar dikurangi volume bagian yang dipotong.",
+    "hint": "Hitung volume balok besar (12 × 11 × 5) lalu kurangi volume potongan (4 × 3 × 2).",
     "explanation": "660 − 24 = 636 cm³.",
     "difficulty": 3,
     "check": {
       "expr": "12*11*5-4*3*2",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -391,12 +455,16 @@
       "840 cm³"
     ],
     "answer": "804 cm³",
-    "hint": "Volume besar dikurangi volume bagian yang dipotong.",
+    "hint": "Hitung volume balok besar (12 × 7 × 10) lalu kurangi volume potongan (6 × 2 × 3).",
     "explanation": "840 − 36 = 804 cm³.",
     "difficulty": 3,
     "check": {
       "expr": "12*7*10-6*2*3",
       "fmt": "unit:cm³"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -413,12 +481,16 @@
       "1.160 cm³"
     ],
     "answer": "1.160 cm³",
-    "hint": "Volume besar dikurangi volume bagian yang dipotong.",
+    "hint": "Hitung volume balok besar (20 × 8 × 8) lalu kurangi volume potongan (10 × 4 × 3).",
     "explanation": "1280 − 120 = 1.160 cm³.",
     "difficulty": 3,
     "check": {
       "expr": "20*8*8-10*4*3",
       "fmt": "unit:cm³"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -435,12 +507,16 @@
       "125.000 liter"
     ],
     "answer": "125 liter",
-    "hint": "Hitung volume dalam cm³, lalu bagi 1.000.",
+    "hint": "Kalikan 50 × 50 × 50 untuk volume dalam cm³, lalu bagi 1.000 agar menjadi liter.",
     "explanation": "125.000 cm³ ÷ 1.000 = 125 liter.",
     "difficulty": 2,
     "check": {
       "expr": "50*50*50//1000",
       "fmt": "unit:liter"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -457,12 +533,16 @@
       "600 liter"
     ],
     "answer": "60 liter",
-    "hint": "Hitung volume dalam cm³, lalu bagi 1.000.",
+    "hint": "Kalikan 40 × 50 × 30 untuk volume dalam cm³, lalu bagi 1.000 agar menjadi liter.",
     "explanation": "60.000 cm³ ÷ 1.000 = 60 liter.",
     "difficulty": 2,
     "check": {
       "expr": "40*50*30//1000",
       "fmt": "unit:liter"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -479,12 +559,16 @@
       "80.000 liter"
     ],
     "answer": "80 liter",
-    "hint": "Hitung volume dalam cm³, lalu bagi 1.000.",
+    "hint": "Kalikan 50 × 40 × 40 untuk volume dalam cm³, lalu bagi 1.000 agar menjadi liter.",
     "explanation": "80.000 cm³ ÷ 1.000 = 80 liter.",
     "difficulty": 2,
     "check": {
       "expr": "50*40*40//1000",
       "fmt": "unit:liter"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -496,12 +580,16 @@
     "audio_text": "Bak air berbentuk balok berukuran delapan puluh sentimeter dikali tiga puluh sentimeter dikali dua puluh lima sentimeter. Jika penuh, bak itu memuat titik-titik liter. (satu liter sama dengan seribu sentimeter kubik)",
     "options": [],
     "answer": "60",
-    "hint": "Hitung volume dalam cm³, lalu bagi 1.000.",
+    "hint": "Kalikan 80 × 30 × 25 untuk volume dalam cm³, lalu bagi 1.000 agar menjadi liter.",
     "explanation": "60.000 cm³ ÷ 1.000 = 60 liter.",
     "difficulty": 2,
     "check": {
       "expr": "80*30*25//1000",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -518,12 +606,16 @@
       "50.000 liter"
     ],
     "answer": "50 liter",
-    "hint": "Hitung volume dalam cm³, lalu bagi 1.000.",
+    "hint": "Kalikan 50 × 40 × 25 untuk volume dalam cm³, lalu bagi 1.000 agar menjadi liter.",
     "explanation": "50.000 cm³ ÷ 1.000 = 50 liter.",
     "difficulty": 2,
     "check": {
       "expr": "50*40*25//1000",
       "fmt": "unit:liter"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -540,7 +632,7 @@
       "6 petak"
     ],
     "answer": "5 petak",
-    "hint": "Jumlahkan langkah ke kanan dan langkah ke atas.",
+    "hint": "Perhatikan angka 3 dan 4 pada soal: jumlahkan langkah ke kanan dan langkah ke atas.",
     "explanation": "(6 − 3) + (6 − 4) = 5 petak.",
     "difficulty": 2,
     "check": {
@@ -562,7 +654,7 @@
       "10 petak"
     ],
     "answer": "8 petak",
-    "hint": "Jumlahkan langkah ke kanan dan langkah ke atas.",
+    "hint": "Perhatikan angka 1 dan 3 pada soal: jumlahkan langkah ke kanan dan langkah ke atas.",
     "explanation": "(7 − 1) + (5 − 3) = 8 petak.",
     "difficulty": 2,
     "check": {
@@ -584,7 +676,7 @@
       "20 petak"
     ],
     "answer": "9 petak",
-    "hint": "Jumlahkan langkah ke kanan dan langkah ke atas.",
+    "hint": "Perhatikan angka 3 dan 3 pada soal: jumlahkan langkah ke kanan dan langkah ke atas.",
     "explanation": "(8 − 3) + (7 − 3) = 9 petak.",
     "difficulty": 2,
     "check": {
@@ -606,7 +698,7 @@
       "(5, 5)"
     ],
     "answer": "(4, 6)",
-    "hint": "Ke kanan menambah angka pertama. Ke atas menambah angka kedua.",
+    "hint": "Perhatikan angka 2 dan 3 pada soal: ke kanan menambah angka pertama. Ke atas menambah angka kedua.",
     "explanation": "Angka pertama 2 + 2 = 4. Angka kedua 3 + 3 = 6.",
     "difficulty": 2,
     "check": {
@@ -628,7 +720,7 @@
       "(3, 5)"
     ],
     "answer": "(3, 5)",
-    "hint": "Ke kanan menambah angka pertama. Ke atas menambah angka kedua.",
+    "hint": "Perhatikan angka 1 dan 2 pada soal: ke kanan menambah angka pertama. Ke atas menambah angka kedua. Cek pilihan seperti (5, 5) dan (3, 6).",
     "explanation": "Angka pertama 1 + 2 = 3. Angka kedua 2 + 3 = 5.",
     "difficulty": 2,
     "check": {
@@ -650,7 +742,7 @@
       "(6, 5)"
     ],
     "answer": "(4, 5)",
-    "hint": "Ke kanan menambah angka pertama. Ke atas menambah angka kedua.",
+    "hint": "Perhatikan angka 1 dan 2 pada soal: ke kanan menambah angka pertama. Ke atas menambah angka kedua (lihat juga angka 3).",
     "explanation": "Angka pertama 1 + 3 = 4. Angka kedua 2 + 3 = 5.",
     "difficulty": 2,
     "check": {
@@ -672,12 +764,16 @@
       "8 liter"
     ],
     "answer": "4 liter",
-    "hint": "Hitung dulu volume bak, lalu ambil bagian yang terisi.",
+    "hint": "Hitung dulu volume penuh bak (rusuk/ukuran 20 cm) dalam liter (dibagi 1.000), lalu kalikan dengan 1/2.",
     "explanation": "Volume bak 8.000 cm³ = 8 liter. 1/2 × 8 = 4 liter.",
     "difficulty": 3,
     "check": {
       "expr": "F(20*20*20*1,2000)",
       "fmt": "unit:liter"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -694,12 +790,16 @@
       "108.000 liter"
     ],
     "answer": "108 liter",
-    "hint": "Hitung dulu volume bak, lalu ambil bagian yang terisi.",
+    "hint": "Hitung dulu volume penuh bak (rusuk/ukuran 60 cm) dalam liter (dibagi 1.000), lalu kalikan dengan 1/2.",
     "explanation": "Volume bak 216.000 cm³ = 216 liter. 1/2 × 216 = 108 liter.",
     "difficulty": 3,
     "check": {
       "expr": "F(60*60*60*1,2000)",
       "fmt": "unit:liter"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -716,12 +816,16 @@
       "48 liter"
     ],
     "answer": "16 liter",
-    "hint": "Hitung dulu volume bak, lalu ambil bagian yang terisi.",
+    "hint": "Hitung dulu volume penuh bak (rusuk/ukuran 40 cm) dalam liter (dibagi 1.000), lalu kalikan dengan 1/4.",
     "explanation": "Volume bak 64.000 cm³ = 64 liter. 1/4 × 64 = 16 liter.",
     "difficulty": 3,
     "check": {
       "expr": "F(40*40*40*1,4000)",
       "fmt": "unit:liter"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -738,12 +842,16 @@
       "54 liter"
     ],
     "answer": "54 liter",
-    "hint": "Hitung dulu volume bak, lalu ambil bagian yang terisi.",
+    "hint": "Hitung dulu volume penuh bak (rusuk/ukuran 60 cm) dalam liter (dibagi 1.000), lalu kalikan dengan 1/4.",
     "explanation": "Volume bak 216.000 cm³ = 216 liter. 1/4 × 216 = 54 liter.",
     "difficulty": 3,
     "check": {
       "expr": "F(60*60*60*1,4000)",
       "fmt": "unit:liter"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -755,12 +863,16 @@
     "audio_text": "Bak air berbentuk kubus dengan rusuk dua puluh sentimeter. Bak diisi air sampai satu per empat bagian tingginya. Banyak air dalam bak titik-titik liter. (satu liter sama dengan seribu sentimeter kubik)",
     "options": [],
     "answer": "2",
-    "hint": "Hitung dulu volume bak, lalu ambil bagian yang terisi.",
+    "hint": "Hitung dulu volume penuh bak (rusuk/ukuran 20 cm) dalam liter (dibagi 1.000), lalu kalikan dengan 1/4.",
     "explanation": "Volume bak 8.000 cm³ = 8 liter. 1/4 × 8 = 2 liter.",
     "difficulty": 3,
     "check": {
       "expr": "F(20*20*20*1,4000)",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "kubus"
     }
   },
   {
@@ -772,12 +884,16 @@
     "audio_text": "Volume sebuah balok lima ratus tiga puluh sembilan sentimeter kubik. Panjang alasnya tujuh sentimeter dan lebar alasnya tujuh sentimeter. Tinggi balok itu titik-titik sentimeter.",
     "options": [],
     "answer": "11",
-    "hint": "Tinggi = volume ÷ (panjang × lebar).",
+    "hint": "Perhatikan angka 539 dan 7 pada soal: tinggi = volume ÷ (panjang × lebar).",
     "explanation": "539 ÷ (7 × 7) = 11 cm.",
     "difficulty": 3,
     "check": {
       "expr": "539//(7*7)",
       "fmt": "int"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -794,12 +910,16 @@
       "48 cm"
     ],
     "answer": "10 cm",
-    "hint": "Tinggi = volume ÷ (panjang × lebar).",
+    "hint": "Perhatikan angka 480 dan 12 pada soal: tinggi = volume ÷ (panjang × lebar).",
     "explanation": "480 ÷ (12 × 4) = 10 cm.",
     "difficulty": 3,
     "check": {
       "expr": "480//(12*4)",
       "fmt": "unit:cm"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   },
   {
@@ -816,12 +936,16 @@
       "20 cm"
     ],
     "answer": "12 cm",
-    "hint": "Tinggi = volume ÷ (panjang × lebar).",
+    "hint": "Perhatikan angka 480 dan 8 pada soal: tinggi = volume ÷ (panjang × lebar).",
     "explanation": "480 ÷ (8 × 5) = 12 cm.",
     "difficulty": 3,
     "check": {
       "expr": "480//(8*5)",
       "fmt": "unit:cm"
+    },
+    "visual": {
+      "kind": "geometry_shape",
+      "shape": "balok"
     }
   }
 ]

@@ -6,11 +6,22 @@
     "type": "mcq",
     "prompt": "Asmaul Husna Al-Ghaffar berarti Allah Yang Maha ...",
     "audio_text": "Asmaul Husna Al-Ghaffar berarti Allah Yang Maha apa?",
-    "options": ["Pengampun", "Penghukum", "Pemaksa", "Pencari"],
+    "options": [
+      "Pengampun",
+      "Penghukum",
+      "Pemaksa",
+      "Pencari"
+    ],
     "answer": "Pengampun",
     "hint": "Allah mengampuni dan menutupi dosa hamba-Nya yang bertobat.",
     "explanation": "Al-Ghaffar berarti Allah Maha Pengampun yang berulang kali mengampuni dosa hamba yang sungguh-sungguh bertobat.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-C-akidah-03-q2",
@@ -28,7 +39,13 @@
     "answer": "Pemaaf dan penghapus kesalahan",
     "hint": "Kata afuw dekat maknanya dengan memaafkan dan menghapus dosa hingga bersih.",
     "explanation": "Al-Afuw berarti Allah Maha Pemaaf yang menghapuskan kesalahan hamba-Nya sehingga tidak meninggalkan bekas dosa.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-C-akidah-03-q3",
@@ -37,11 +54,22 @@
     "type": "mcq",
     "prompt": "Asmaul Husna Al-Wahid berarti Allah Yang Maha ...",
     "audio_text": "Asmaul Husna Al-Wahid berarti Allah Yang Maha apa?",
-    "options": ["Esa atau Tunggal", "Kuat", "Melihat", "Mendengar"],
+    "options": [
+      "Esa atau Tunggal",
+      "Kuat",
+      "Melihat",
+      "Mendengar"
+    ],
     "answer": "Esa atau Tunggal",
     "hint": "Tidak ada sekutu bagi Allah dalam menciptakan maupun disembah.",
     "explanation": "Al-Wahid artinya Allah Maha Esa dalam zat, sifat, perbuatan, dan hak untuk disembah.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-C-akidah-03-q4",
@@ -59,7 +87,13 @@
     "answer": "Dibutuhkan dan menjadi tempat bergantung seluruh makhluk",
     "hint": "Allahu-s-Samad berarti segala sesuatu bergantung kepada-Nya.",
     "explanation": "As-Samad berarti Allah tempat bergantung dan memohon seluruh makhluk, sedangkan Allah tidak membutuhkan siapa pun.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-C-akidah-03-q5",
@@ -140,11 +174,22 @@
     "type": "mcq",
     "prompt": "Rasulullah saw. mengajarkan doa pada sepuluh malam terakhir Ramadan: 'Allahumma innaka 'afuwwun tuhibbul 'afwa fa'fu 'anni'. Doa ini menyebut Asmaul Husna ...",
     "audio_text": "Rasulullah saw. mengajarkan doa pada malam Lailatulqadar yang berbunyi Allahumma innaka afuwwun tuhibbul afwa fa'fu anni. Doa ini menyebut Asmaul Husna apa?",
-    "options": ["Al-Afuw", "Al-Wahid", "Al-Mumit", "Al-Qawiyyu"],
+    "options": [
+      "Al-Afuw",
+      "Al-Wahid",
+      "Al-Mumit",
+      "Al-Qawiyyu"
+    ],
     "answer": "Al-Afuw",
     "hint": "Artinya: Ya Allah, Engkau Maha Pemaaf dan mencintai maaf, maka maafkanlah aku.",
     "explanation": "Doa mulia yang diajarkan kepada Aisyah r.a. ini memohon ampunan dengan bertawasul melalui nama Allah Al-Afuw.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-C-akidah-03-q10",
@@ -180,7 +225,13 @@
     "answer": "Berdoa memohon pertolongan kepada Allah terlebih dahulu baru berusaha sungguh-sungguh",
     "hint": "Hanya Allah tempat bergantung dan memohon pertolongan yang hakiki.",
     "explanation": "Meyakini As-Samad berarti menyandarkan seluruh harapan kepada Allah disertai usaha yang halal.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-C-akidah-03-q12",
@@ -216,7 +267,13 @@
     "answer": "Al-Ghaffar=Maha Pengampun|Al-Afuw=Maha Pemaaf|Al-Wahid=Maha Esa|As-Samad=Maha Dibutuhkan",
     "hint": "Cocokkan nama Allah dengan maknanya.",
     "explanation": "Al-Ghaffar Maha Pengampun, Al-Afuw Maha Pemaaf, Al-Wahid Maha Esa, dan As-Samad Maha Dibutuhkan.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-C-akidah-03-q14",
@@ -234,7 +291,13 @@
     "answer": "Al-Ghaffar=Menutupi aib teman dan tidak menyebarkan kesalahannya|Al-Afuw=Berlapang dada memaafkan teman yang menyakiti|Al-Wahid=Menjaga tauhid dan bersatu dalam kebaikan|As-Samad=Berdoa kepada Allah dan gemar menolong sesama",
     "hint": "Hubungkan setiap sifat Allah dengan akhlak mulia yang sesuai.",
     "explanation": "Meneladani keempat Asmaul Husna melahirkan pribadi yang menjaga aib sesama, pemaaf, bertauhid lurus, dan bermanfaat.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-C-akidah-03-q15",
@@ -323,7 +386,13 @@
     "answer": "La ilaha illallah wahdahu la syarika lah=Al-Wahid|Allahu-s-Samad=As-Samad|Astaghfirullahal azim wa atubu ilaih=Al-Ghaffar|Allahumma innaka 'afuwwun tuhibbul 'afwa=Al-Afuw",
     "hint": "Perhatikan akar kata Arab di setiap bacaan.",
     "explanation": "Setiap bacaan zikir dan ayat tersebut mengajarkan kita mengenal sifat Al-Wahid, As-Samad, Al-Ghaffar, dan Al-Afuw.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "lilac",
+      "badge_text": "Asmaul Husna",
+      "subtitle": "Nama-nama Allah yang Indah"
+    }
   },
   {
     "id": "pai-C-akidah-03-q20",

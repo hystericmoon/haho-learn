@@ -11,7 +11,21 @@
     "hint": "Jumlahkan 12 + 9 + 15 + 10 secara bertahap.",
     "explanation": "12 + 9 = 21, 21 + 15 = 36, 36 + 10 = 46 buku.",
     "difficulty": 2,
-    "visual": { "kind": "bar_chart", "labels": ["Sen", "Sel", "Rab", "Kam"], "counts": [12, 9, 15, 10] }
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam"
+      ],
+      "counts": [
+        12,
+        9,
+        15,
+        10
+      ]
+    }
   },
   {
     "id": "mat-B-data-01-q2",
@@ -20,12 +34,31 @@
     "type": "mcq",
     "prompt": "Dari diagram di atas, berapa selisih peminjaman hari paling ramai (Rabu) dan paling sepi (Selasa)?",
     "audio_text": "Berapa selisih buku dipinjam pada hari Rabu lima belas buku dan hari Selasa sembilan buku?",
-    "options": ["6 buku", "5 buku", "7 buku", "24 buku"],
+    "options": [
+      "6 buku",
+      "5 buku",
+      "7 buku",
+      "24 buku"
+    ],
     "answer": "6 buku",
     "hint": "Kurangkan angka tertinggi (15) dengan angka terendah (9).",
     "explanation": "15 - 9 = 6 buku.",
     "difficulty": 1,
-    "visual": { "kind": "bar_chart", "labels": ["Sen", "Sel", "Rab", "Kam"], "counts": [12, 9, 15, 10] }
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Sen",
+        "Sel",
+        "Rab",
+        "Kam"
+      ],
+      "counts": [
+        12,
+        9,
+        15,
+        10
+      ]
+    }
   },
   {
     "id": "mat-B-data-01-q3",
@@ -47,7 +80,12 @@
     "type": "order",
     "prompt": "Urutkan jumlah buku pada diagram dari hari yang PALING SEDIKIT ke PALING BANYAK!",
     "audio_text": "Urutkan bilangan dua belas, sembilan, lima belas, dan sepuluh dari yang paling sedikit ke paling banyak.",
-    "options": ["12", "9", "15", "10"],
+    "options": [
+      "12",
+      "9",
+      "15",
+      "10"
+    ],
     "answer": "9,10,12,15",
     "hint": "Mulai dari hari Selasa (9).",
     "explanation": "Urutan dari paling sedikit adalah 9, 10, 12, 15.",
@@ -60,10 +98,518 @@
     "type": "mcq",
     "prompt": "Jika hari Jumat dipinjam 14 buku, hari apa saja yang peminjamannya LEBIH DARI 11 buku?",
     "audio_text": "Senin dua belas, Selasa sembilan, Rabu lima belas, Kamis sepuluh, Jumat empat belas. Hari apa saja yang lebih dari sebelas buku?",
-    "options": ["Senin, Rabu, Jumat", "Senin, Selasa, Rabu", "Rabu, Kamis, Jumat", "Senin, Rabu, Kamis"],
+    "options": [
+      "Senin, Rabu, Jumat",
+      "Senin, Selasa, Rabu",
+      "Rabu, Kamis, Jumat",
+      "Senin, Rabu, Kamis"
+    ],
     "answer": "Senin, Rabu, Jumat",
     "hint": "Cek satu per satu hari yang angkanya > 11.",
     "explanation": "Yang lebih dari 11 adalah Senin (12), Rabu (15), dan Jumat (14).",
     "difficulty": 2
+  },
+  {
+    "id": "mat-B-data-01-q6",
+    "skill_id": "mat-B-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-data",
+    "type": "mcq",
+    "prompt": "Lihat diagram kegiatan ekstrakurikuler kelas 4 (Pramuka 18, Tari 12, Futsal 22, Lukis 14). Kegiatan apa yang paling banyak diikuti?",
+    "audio_text": "Lihat diagram ekstrakurikuler: Pramuka 18, Tari 12, Futsal 22, Lukis 14. Kegiatan apa yang paling banyak diikuti?",
+    "options": [
+      "Futsal",
+      "Pramuka",
+      "Lukis",
+      "Tari"
+    ],
+    "answer": "Futsal",
+    "hint": "Cari batang tertinggi pada diagram: Futsal memiliki 22 siswa.",
+    "explanation": "Kegiatan yang paling banyak diikuti adalah Futsal dengan 22 siswa.",
+    "difficulty": 1,
+    "check": {
+      "expr": "\"Futsal\"",
+      "fmt": "text"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Pramuka",
+        "Tari",
+        "Futsal",
+        "Lukis"
+      ],
+      "counts": [
+        18,
+        12,
+        22,
+        14
+      ]
+    }
+  },
+  {
+    "id": "mat-B-data-01-q7",
+    "skill_id": "mat-B-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-data",
+    "type": "input",
+    "prompt": "Dari diagram ekstrakurikuler di atas (Pramuka 18, Tari 12, Futsal 22, Lukis 14), berapa selisih peserta Futsal dan Tari?",
+    "audio_text": "Berapa selisih peserta Futsal dua puluh dua siswa dan Tari dua belas siswa?",
+    "options": [],
+    "answer": "10",
+    "hint": "Kurangi banyak peserta Futsal (22) dengan peserta Tari (12): 22 - 12.",
+    "explanation": "Selisih peserta Futsal dan Tari adalah 22 - 12 = 10 siswa.",
+    "difficulty": 1,
+    "check": {
+      "expr": "22 - 12",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Pramuka",
+        "Tari",
+        "Futsal",
+        "Lukis"
+      ],
+      "counts": [
+        18,
+        12,
+        22,
+        14
+      ]
+    }
+  },
+  {
+    "id": "mat-B-data-01-q8",
+    "skill_id": "mat-B-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-data",
+    "type": "mcq",
+    "prompt": "Lihat diagram panen jeruk (Jan 25 kg, Feb 30 kg, Mar 20 kg, Apr 35 kg). Berapa kg panen jeruk pada bulan April?",
+    "audio_text": "Lihat diagram panen jeruk: Januari 25, Februari 30, Maret 20, April 35 kilogram. Berapa panen bulan April?",
+    "options": [
+      "35 kg",
+      "30 kg",
+      "25 kg",
+      "20 kg"
+    ],
+    "answer": "35 kg",
+    "hint": "Baca tinggi batang berlabel Apr pada diagram panen jeruk.",
+    "explanation": "Panen jeruk bulan April adalah 35 kg.",
+    "difficulty": 1,
+    "check": {
+      "expr": "35",
+      "fmt": "unit:kg"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr"
+      ],
+      "counts": [
+        25,
+        30,
+        20,
+        35
+      ]
+    }
+  },
+  {
+    "id": "mat-B-data-01-q9",
+    "skill_id": "mat-B-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-data",
+    "type": "input",
+    "prompt": "Dari diagram panen jeruk di atas (Jan 25, Feb 30, Mar 20, Apr 35 kg), berapa kg jumlah seluruh panen selama 4 bulan?",
+    "audio_text": "Berapa kilogram jumlah seluruh panen selama empat bulan: 25 ditambah 30 ditambah 20 ditambah 35?",
+    "options": [],
+    "answer": "110",
+    "hint": "Pasangkan angka bulat dulu: 25 + 35 = 60, lalu 30 + 20 = 50, kemudian 60 + 50.",
+    "explanation": "Total panen selama 4 bulan adalah 25 + 30 + 20 + 35 = 110 kg.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sum([25, 30, 20, 35])",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr"
+      ],
+      "counts": [
+        25,
+        30,
+        20,
+        35
+      ]
+    }
+  },
+  {
+    "id": "mat-B-data-01-q10",
+    "skill_id": "mat-B-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-data",
+    "type": "mcq",
+    "prompt": "Dari diagram ekstrakurikuler di atas (Pramuka 18, Tari 12, Futsal 22, Lukis 14), berapa total seluruh siswa kelas 4?",
+    "audio_text": "Berapa total seluruh siswa pada diagram ekstrakurikuler: 18 ditambah 12 ditambah 22 ditambah 14?",
+    "options": [
+      "66 siswa",
+      "64 siswa",
+      "68 siswa",
+      "62 siswa"
+    ],
+    "answer": "66 siswa",
+    "hint": "Kelompokkan yang mudah: 18 + 12 = 30 dan 22 + 14 = 36, lalu 30 + 36.",
+    "explanation": "Total seluruh siswa adalah 18 + 12 + 22 + 14 = 66 siswa.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sum([18, 12, 22, 14])",
+      "fmt": "unit:siswa"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Pramuka",
+        "Tari",
+        "Futsal",
+        "Lukis"
+      ],
+      "counts": [
+        18,
+        12,
+        22,
+        14
+      ]
+    }
+  },
+  {
+    "id": "mat-B-data-01-q11",
+    "skill_id": "mat-B-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-data",
+    "type": "mcq",
+    "prompt": "Pada piktogram penjualan buku, 1 gambar buku mewakili 5 buku. Jika hari Selasa ada 9 gambar buku, berapa buku yang terjual?",
+    "audio_text": "Satu gambar buku mewakili lima buku. Jika ada sembilan gambar buku, berapa buku yang terjual?",
+    "options": [
+      "45 buku",
+      "40 buku",
+      "50 buku",
+      "35 buku"
+    ],
+    "answer": "45 buku",
+    "hint": "Kalikan banyak gambar buku (9) dengan nilai tiap gambar (5): 9 × 5.",
+    "explanation": "Banyak buku yang terjual adalah 9 × 5 = 45 buku.",
+    "difficulty": 2,
+    "check": {
+      "expr": "9 * 5",
+      "fmt": "unit:buku"
+    }
+  },
+  {
+    "id": "mat-B-data-01-q12",
+    "skill_id": "mat-B-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-data",
+    "type": "input",
+    "prompt": "Lihat diagram nilai ulangan di atas (nilai 70 ada 5 siswa, 80 ada 11 siswa, 90 ada 9 siswa, 100 ada 7 siswa). Berapa banyak siswa yang mendapat nilai 90 atau 100?",
+    "audio_text": "Dari diagram nilai ulangan, nilai 90 ada sembilan siswa dan nilai 100 ada tujuh siswa. Berapa jumlah siswa keduanya?",
+    "options": [],
+    "answer": "16",
+    "hint": "Jumlahkan batang nilai 90 (9 siswa) dan batang nilai 100 (7 siswa): 9 + 7.",
+    "explanation": "Siswa yang mendapat nilai 90 atau 100 adalah 9 + 7 = 16 siswa.",
+    "difficulty": 2,
+    "check": {
+      "expr": "9 + 7",
+      "fmt": "int"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "70",
+        "80",
+        "90",
+        "100"
+      ],
+      "counts": [
+        5,
+        11,
+        9,
+        7
+      ]
+    }
+  },
+  {
+    "id": "mat-B-data-01-q13",
+    "skill_id": "mat-B-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-data",
+    "type": "mcq",
+    "prompt": "Dari diagram panen jeruk di atas (Jan 25, Feb 30, Mar 20, Apr 35 kg), berapa selisih panen terbanyak dan tersedikit?",
+    "audio_text": "Dari diagram panen jeruk, berapa selisih panen terbanyak 35 kg dan tersedikit 20 kg?",
+    "options": [
+      "15 kg",
+      "10 kg",
+      "20 kg",
+      "5 kg"
+    ],
+    "answer": "15 kg",
+    "hint": "Panen terbanyak bulan April (35 kg) dan tersedikit Maret (20 kg). Hitung 35 - 20.",
+    "explanation": "Selisih panen terbanyak dan tersedikit adalah 35 - 20 = 15 kg.",
+    "difficulty": 2,
+    "check": {
+      "expr": "max([25, 30, 20, 35]) - min([25, 30, 20, 35])",
+      "fmt": "unit:kg"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr"
+      ],
+      "counts": [
+        25,
+        30,
+        20,
+        35
+      ]
+    }
+  },
+  {
+    "id": "mat-B-data-01-q14",
+    "skill_id": "mat-B-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-data",
+    "type": "order",
+    "prompt": "Urutkan hasil panen jeruk (Jan 25, Feb 30, Mar 20, Apr 35) dari yang TERBESAR ke TERKECIL!",
+    "audio_text": "Urutkan hasil panen 25, 30, 20, dan 35 dari terbesar ke terkecil.",
+    "options": [
+      "25",
+      "30",
+      "20",
+      "35"
+    ],
+    "answer": "35,30,25,20",
+    "hint": "Mulai dari batang tertinggi 35, diikuti 30, lalu 25, dan terendah 20.",
+    "explanation": "Urutan panen dari terbesar ke terkecil adalah 35, 30, 25, 20.",
+    "difficulty": 2,
+    "check": {
+      "expr": "sorted_desc([25, 30, 20, 35])",
+      "fmt": "list"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr"
+      ],
+      "counts": [
+        25,
+        30,
+        20,
+        35
+      ]
+    }
+  },
+  {
+    "id": "mat-B-data-01-q15",
+    "skill_id": "mat-B-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-data",
+    "type": "match",
+    "prompt": "Pasangkan kategori pada diagram ekstrakurikuler (Pramuka 18, Tari 12, Futsal 22, Lukis 14) dengan banyak pesertanya!",
+    "audio_text": "Pasangkan kegiatan ekstrakurikuler dengan banyak pesertanya.",
+    "options": [
+      "Pramuka=18 siswa",
+      "Futsal=22 siswa",
+      "Lukis=14 siswa"
+    ],
+    "answer": "Pramuka=18 siswa|Futsal=22 siswa|Lukis=14 siswa",
+    "hint": "Baca tinggi tiap batang di diagram: Pramuka 18, Futsal 22, dan Lukis 14.",
+    "explanation": "Pasangan yang benar: Pramuka 18 siswa, Futsal 22 siswa, dan Lukis 14 siswa.",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"Pramuka=18 siswa|Futsal=22 siswa|Lukis=14 siswa\"",
+      "fmt": "text"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Pramuka",
+        "Tari",
+        "Futsal",
+        "Lukis"
+      ],
+      "counts": [
+        18,
+        12,
+        22,
+        14
+      ]
+    }
+  },
+  {
+    "id": "mat-B-data-01-q16",
+    "skill_id": "mat-B-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-data",
+    "type": "mcq",
+    "prompt": "Pada diagram nilai ulangan (70: 5 siswa, 80: 11 siswa, 90: 9 siswa, 100: 7 siswa), jika syarat tuntas adalah nilai minimal 80, berapa siswa yang tuntas?",
+    "audio_text": "Pada diagram nilai ulangan, nilai 80 ada 11 siswa, 90 ada 9 siswa, dan 100 ada 7 siswa. Berapa siswa yang nilainya minimal 80?",
+    "options": [
+      "27 siswa",
+      "20 siswa",
+      "32 siswa",
+      "25 siswa"
+    ],
+    "answer": "27 siswa",
+    "hint": "Jumlahkan siswa yang mendapat nilai 80, 90, dan 100: 11 + 9 + 7.",
+    "explanation": "Siswa yang tuntas adalah 11 + 9 + 7 = 27 siswa.",
+    "difficulty": 3,
+    "check": {
+      "expr": "11 + 9 + 7",
+      "fmt": "unit:siswa"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "70",
+        "80",
+        "90",
+        "100"
+      ],
+      "counts": [
+        5,
+        11,
+        9,
+        7
+      ]
+    }
+  },
+  {
+    "id": "mat-B-data-01-q17",
+    "skill_id": "mat-B-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-data",
+    "type": "input",
+    "prompt": "Pada piktogram tabungan kelas, 1 gambar koin mewakili Rp5.000. Jika terkumpul 7 gambar koin di hari Senin dan 5 gambar koin di hari Selasa, berapa rupiah selisih keduanya?",
+    "audio_text": "Satu gambar koin mewakili lima ribu rupiah. Senin ada tujuh koin dan Selasa ada lima koin. Berapa rupiah selisih keduanya?",
+    "options": [],
+    "answer": "10.000",
+    "hint": "Cari selisih gambar koin dulu (7 - 5 = 2 koin), lalu kalikan dengan 5.000.",
+    "explanation": "Selisihnya 2 koin × Rp5.000 = Rp10.000.",
+    "difficulty": 3,
+    "check": {
+      "expr": "(7 - 5) * 5000",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-B-data-01-q18",
+    "skill_id": "mat-B-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-data",
+    "type": "mcq",
+    "prompt": "Lihat diagram panen jeruk (Jan 25, Feb 30, Mar 20, Apr 35 kg). Berapa kenaikan panen dari bulan Maret ke bulan April?",
+    "audio_text": "Dari diagram panen jeruk, bulan Maret 20 kg dan bulan April 35 kg. Berapa kilogram kenaikannya?",
+    "options": [
+      "15 kg",
+      "10 kg",
+      "5 kg",
+      "25 kg"
+    ],
+    "answer": "15 kg",
+    "hint": "Kurangi panen bulan April (35 kg) dengan panen bulan Maret (20 kg): 35 - 20.",
+    "explanation": "Kenaikan panen dari Maret ke April adalah 35 - 20 = 15 kg.",
+    "difficulty": 3,
+    "check": {
+      "expr": "35 - 20",
+      "fmt": "unit:kg"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr"
+      ],
+      "counts": [
+        25,
+        30,
+        20,
+        35
+      ]
+    }
+  },
+  {
+    "id": "mat-B-data-01-q19",
+    "skill_id": "mat-B-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-data",
+    "type": "mcq",
+    "prompt": "Dari diagram nilai ulangan (70: 5, 80: 11, 90: 9, 100: 7), berapa jumlah seluruh siswa yang mengikuti ulangan?",
+    "audio_text": "Dari diagram nilai ulangan, jumlahkan semua siswa: 5 ditambah 11 ditambah 9 ditambah 7.",
+    "options": [
+      "32 siswa",
+      "30 siswa",
+      "34 siswa",
+      "27 siswa"
+    ],
+    "answer": "32 siswa",
+    "hint": "Jumlahkan 11 + 9 = 20 dulu, lalu 5 + 7 = 12, kemudian 20 + 12.",
+    "explanation": "Total peserta ulangan adalah 5 + 11 + 9 + 7 = 32 siswa.",
+    "difficulty": 3,
+    "check": {
+      "expr": "sum([5, 11, 9, 7])",
+      "fmt": "unit:siswa"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "70",
+        "80",
+        "90",
+        "100"
+      ],
+      "counts": [
+        5,
+        11,
+        9,
+        7
+      ]
+    }
+  },
+  {
+    "id": "mat-B-data-01-q20",
+    "skill_id": "mat-B-data-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-B-data",
+    "type": "match",
+    "prompt": "Pasangkan pertanyaan tentang diagram nilai (70: 5, 80: 11, 90: 9, 100: 7) dengan jawabannya!",
+    "audio_text": "Pasangkan pertanyaan tentang diagram nilai ulangan dengan jawabannya.",
+    "options": [
+      "Siswa nilai 80=11 siswa",
+      "Selisih terbanyak dan tersedikit=6 siswa",
+      "Nilai 70 + nilai 100=12 siswa"
+    ],
+    "answer": "Siswa nilai 80=11 siswa|Selisih terbanyak dan tersedikit=6 siswa|Nilai 70 + nilai 100=12 siswa",
+    "hint": "Cek tiap soal: nilai 80 ada 11 siswa, selisih 11 - 5 = 6 siswa, dan 5 + 7 = 12 siswa.",
+    "explanation": "Pasangan yang benar: 11 siswa, 6 siswa, dan 12 siswa.",
+    "difficulty": 3,
+    "check": {
+      "expr": "\"Siswa nilai 80=11 siswa|Selisih terbanyak dan tersedikit=6 siswa|Nilai 70 + nilai 100=12 siswa\"",
+      "fmt": "text"
+    },
+    "visual": {
+      "kind": "bar_chart",
+      "labels": [
+        "70",
+        "80",
+        "90",
+        "100"
+      ],
+      "counts": [
+        5,
+        11,
+        9,
+        7
+      ]
+    }
   }
 ]

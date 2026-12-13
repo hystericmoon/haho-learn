@@ -6,7 +6,12 @@
     "type": "mcq",
     "prompt": "Warna bagian atas bendera negara Indonesia adalah ...",
     "audio_text": "Warna bagian atas bendera negara Indonesia adalah apa? Pilih: Merah, Putih, Biru, atau Kuning.",
-    "options": ["Merah", "Putih", "Biru", "Kuning"],
+    "options": [
+      "Merah",
+      "Putih",
+      "Biru",
+      "Kuning"
+    ],
     "answer": "Merah",
     "hint": "Ingat nama bendera kita: Merah Putih.",
     "explanation": "Bendera Indonesia berwarna merah di bagian atas dan putih di bagian bawah.",
@@ -19,7 +24,12 @@
     "type": "mcq",
     "prompt": "Judul lagu kebangsaan negara Indonesia adalah ...",
     "audio_text": "Judul lagu kebangsaan negara Indonesia adalah apa? Pilih: Indonesia Raya, Balonku, Pelangi, atau Bintang Kecil.",
-    "options": ["Indonesia Raya", "Balonku", "Pelangi", "Bintang Kecil"],
+    "options": [
+      "Indonesia Raya",
+      "Balonku",
+      "Pelangi",
+      "Bintang Kecil"
+    ],
     "answer": "Indonesia Raya",
     "hint": "Lagu ini kita nyanyikan saat upacara bendera.",
     "explanation": "Indonesia Raya adalah lagu kebangsaan negara Indonesia.",
@@ -32,11 +42,24 @@
     "type": "mcq",
     "prompt": "Lambang negara Indonesia adalah ...",
     "audio_text": "Lambang negara Indonesia adalah apa? Pilih: Garuda Pancasila, Tugu Monas, Candi Borobudur, atau Pohon Kelapa.",
-    "options": ["Garuda Pancasila", "Tugu Monas", "Candi Borobudur", "Pohon Kelapa"],
+    "options": [
+      "Garuda Pancasila",
+      "Tugu Monas",
+      "Candi Borobudur",
+      "Pohon Kelapa"
+    ],
     "answer": "Garuda Pancasila",
     "hint": "Pada dadanya terdapat perisai berisi lima simbol sila.",
     "explanation": "Lambang negara kita adalah Garuda Pancasila.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "1. Bintang • 2. Rantai",
+        "3. Pohon Beringin • 4. Kepala Banteng",
+        "5. Padi dan Kapas"
+      ]
+    }
   },
   {
     "id": "pan-A-pancasila-02-q4",
@@ -45,7 +68,12 @@
     "type": "mcq",
     "prompt": "Jumlah sila dalam Pancasila ada ...",
     "audio_text": "Jumlah sila dalam Pancasila ada berapa? Pilih: Lima, Empat, Tiga, atau Enam.",
-    "options": ["Lima", "Empat", "Tiga", "Enam"],
+    "options": [
+      "Lima",
+      "Empat",
+      "Tiga",
+      "Enam"
+    ],
     "answer": "Lima",
     "hint": "Kata Panca berarti lima.",
     "explanation": "Pancasila memiliki lima sila dasar negara.",
@@ -76,7 +104,12 @@
     "type": "mcq",
     "prompt": "Berdoa sebelum makan bersama keluarga sesuai dengan sila ke-...",
     "audio_text": "Berdoa sebelum makan bersama keluarga sesuai dengan sila ke berapa? Pilih: Sila kesatu, Sila kedua, Sila ketiga, atau Sila kelima.",
-    "options": ["Sila kesatu", "Sila kedua", "Sila ketiga", "Sila kelima"],
+    "options": [
+      "Sila kesatu",
+      "Sila kedua",
+      "Sila ketiga",
+      "Sila kelima"
+    ],
     "answer": "Sila kesatu",
     "hint": "Sila ini tentang Ketuhanan Yang Maha Esa.",
     "explanation": "Berdoa dan bersyukur kepada Tuhan adalah pengamalan sila kesatu.",
@@ -107,7 +140,12 @@
     "type": "mcq",
     "prompt": "Arti warna merah pada bendera Indonesia adalah ...",
     "audio_text": "Arti warna merah pada bendera Indonesia adalah apa? Pilih: Berani, Suci, Sedih, atau Takut.",
-    "options": ["Berani", "Suci", "Sedih", "Takut"],
+    "options": [
+      "Berani",
+      "Suci",
+      "Sedih",
+      "Takut"
+    ],
     "answer": "Berani",
     "hint": "Putih artinya suci, sedangkan merah artinya berani.",
     "explanation": "Warna merah melambangkan keberanian dan putih melambangkan kesucian.",
@@ -120,7 +158,12 @@
     "type": "mcq",
     "prompt": "Membantu adik yang terjatuh di halaman rumah mencerminkan sila ke-...",
     "audio_text": "Membantu adik yang terjatuh di halaman rumah mencerminkan sila ke berapa? Pilih: Sila kedua, Sila keempat, Sila kesatu, atau Sila kelima.",
-    "options": ["Sila kedua", "Sila keempat", "Sila kesatu", "Sila kelima"],
+    "options": [
+      "Sila kedua",
+      "Sila keempat",
+      "Sila kesatu",
+      "Sila kelima"
+    ],
     "answer": "Sila kedua",
     "hint": "Sila kedua mengajarkan kasih sayang dan saling menolong.",
     "explanation": "Menolong adik dengan tulus sesuai dengan sila kedua Pancasila.",
@@ -133,7 +176,12 @@
     "type": "mcq",
     "prompt": "Keluarga Raka berdiskusi memilih tempat rekreasi bersama. Sikap ini sesuai sila ke-...",
     "audio_text": "Keluarga Raka berdiskusi memilih tempat rekreasi bersama. Sikap ini sesuai sila ke berapa? Pilih: Sila keempat, Sila kesatu, Sila kedua, atau Sila ketiga.",
-    "options": ["Sila keempat", "Sila kesatu", "Sila kedua", "Sila ketiga"],
+    "options": [
+      "Sila keempat",
+      "Sila kesatu",
+      "Sila kedua",
+      "Sila ketiga"
+    ],
     "answer": "Sila keempat",
     "hint": "Lambang sila ini kepala banteng yang berarti musyawarah.",
     "explanation": "Bermusyawarah untuk mengambil keputusan bersama adalah nilai sila keempat.",
@@ -146,7 +194,12 @@
     "type": "mcq",
     "prompt": "Membagi kue sama rata untuk kakak dan adik di rumah sesuai dengan sila ke-...",
     "audio_text": "Membagi kue sama rata untuk kakak dan adik di rumah sesuai dengan sila ke berapa? Pilih: Sila kelima, Sila kesatu, Sila ketiga, atau Sila keempat.",
-    "options": ["Sila kelima", "Sila kesatu", "Sila ketiga", "Sila keempat"],
+    "options": [
+      "Sila kelima",
+      "Sila kesatu",
+      "Sila ketiga",
+      "Sila keempat"
+    ],
     "answer": "Sila kelima",
     "hint": "Sila kelima mengajarkan sikap adil kepada semua orang.",
     "explanation": "Berbagi secara adil mencerminkan sila kelima, Keadilan Sosial.",
@@ -159,7 +212,12 @@
     "type": "mcq",
     "prompt": "Pencipta lagu kebangsaan Indonesia Raya adalah ...",
     "audio_text": "Pencipta lagu kebangsaan Indonesia Raya adalah siapa? Pilih: W. R. Supratman, Ibu Sud, Pak Kasur, atau A. T. Mahmud.",
-    "options": ["W. R. Supratman", "Ibu Sud", "Pak Kasur", "A. T. Mahmud"],
+    "options": [
+      "W. R. Supratman",
+      "Ibu Sud",
+      "Pak Kasur",
+      "A. T. Mahmud"
+    ],
     "answer": "W. R. Supratman",
     "hint": "Nama lengkapnya Wage Rudolf Supratman.",
     "explanation": "Lagu Indonesia Raya diciptakan oleh W. R. Supratman.",
@@ -206,11 +264,24 @@
     "type": "order",
     "prompt": "Urutkan lambang sila kesatu sampai keempat Pancasila!",
     "audio_text": "Urutkan lambang sila kesatu sampai keempat Pancasila: Pohon beringin, Bintang emas, Kepala banteng, Rantai emas.",
-    "options": ["Pohon beringin", "Bintang emas", "Kepala banteng", "Rantai emas"],
+    "options": [
+      "Pohon beringin",
+      "Bintang emas",
+      "Kepala banteng",
+      "Rantai emas"
+    ],
     "answer": "Bintang emas,Rantai emas,Pohon beringin,Kepala banteng",
     "hint": "Mulai dari bintang untuk sila kesatu, lalu rantai, pohon beringin, dan kepala banteng.",
     "explanation": "Urutan lambang sila kesatu hingga keempat adalah bintang, rantai, pohon beringin, dan kepala banteng.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "1. Bintang • 2. Rantai",
+        "3. Pohon Beringin • 4. Kepala Banteng",
+        "5. Padi dan Kapas"
+      ]
+    }
   },
   {
     "id": "pan-A-pancasila-02-q16",
@@ -219,11 +290,24 @@
     "type": "order",
     "prompt": "Urutkan lambang sila kedua sampai kelima Pancasila!",
     "audio_text": "Urutkan lambang sila kedua sampai kelima Pancasila: Padi dan kapas, Rantai emas, Kepala banteng, Pohon beringin.",
-    "options": ["Padi dan kapas", "Rantai emas", "Kepala banteng", "Pohon beringin"],
+    "options": [
+      "Padi dan kapas",
+      "Rantai emas",
+      "Kepala banteng",
+      "Pohon beringin"
+    ],
     "answer": "Rantai emas,Pohon beringin,Kepala banteng,Padi dan kapas",
     "hint": "Sila kedua rantai, lalu beringin, banteng, dan terakhir padi dan kapas.",
     "explanation": "Urutan sila kedua hingga kelima adalah rantai, pohon beringin, kepala banteng, dan padi kapas.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "step_flow",
+      "steps": [
+        "1. Bintang • 2. Rantai",
+        "3. Pohon Beringin • 4. Kepala Banteng",
+        "5. Padi dan Kapas"
+      ]
+    }
   },
   {
     "id": "pan-A-pancasila-02-q17",
@@ -232,7 +316,12 @@
     "type": "mcq",
     "prompt": "Saat keluarga membersihkan rumah bersama tanpa bertengkar, mereka menerapkan sila ke-...",
     "audio_text": "Saat keluarga membersihkan rumah bersama tanpa bertengkar, mereka menerapkan sila ke berapa? Pilih: Sila ketiga, Sila kesatu, Sila keempat, atau Sila kedua.",
-    "options": ["Sila ketiga", "Sila kesatu", "Sila keempat", "Sila kedua"],
+    "options": [
+      "Sila ketiga",
+      "Sila kesatu",
+      "Sila keempat",
+      "Sila kedua"
+    ],
     "answer": "Sila ketiga",
     "hint": "Sila ini tentang hidup rukun dan bersatu.",
     "explanation": "Hidup rukun dan kompak di rumah merupakan penerapan sila ketiga Pancasila.",

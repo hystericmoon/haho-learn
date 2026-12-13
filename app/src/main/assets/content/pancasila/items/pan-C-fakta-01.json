@@ -6,7 +6,12 @@
     "type": "mcq",
     "prompt": "Tanggal berapakah yang diperingati bangsa Indonesia sebagai Hari Lahir Pancasila?",
     "audio_text": "Tanggal berapakah yang diperingati sebagai Hari Lahir Pancasila?",
-    "options": ["1 Juni", "17 Agustus", "28 Oktober", "10 November"],
+    "options": [
+      "1 Juni",
+      "17 Agustus",
+      "28 Oktober",
+      "10 November"
+    ],
     "answer": "1 Juni",
     "hint": "Pada 1 Juni 1945, Ir. Soekarno menyampaikan pidato tentang dasar negara Pancasila di sidang BPUPKI.",
     "explanation": "Hari Lahir Pancasila diperingati setiap 1 Juni berdasarkan pidato Bung Karno tanggal 1 Juni 1945.",
@@ -19,11 +24,21 @@
     "type": "match",
     "prompt": "Pasangkan contoh perilaku dengan jenis normanya di masyarakat!",
     "audio_text": "Pasangkan setiap contoh perilaku dengan norma kesopanan, norma hukum, dan norma kesusilaan.",
-    "options": ["Mengucapkan salam pada orang tua=Norma kesopanan", "Memakai helm saat naik motor=Norma hukum", "Berkata jujur dari hati nurani=Norma kesusilaan"],
+    "options": [
+      "Mengucapkan salam pada orang tua=Norma kesopanan",
+      "Memakai helm saat naik motor=Norma hukum",
+      "Berkata jujur dari hati nurani=Norma kesusilaan"
+    ],
     "answer": "Mengucapkan salam pada orang tua=Norma kesopanan|Memakai helm saat naik motor=Norma hukum|Berkata jujur dari hati nurani=Norma kesusilaan",
     "hint": "Norma hukum dibuat oleh negara dan bersifat tegas (seperti aturan lalu lintas).",
     "explanation": "Salam = kesopanan, memakai helm = hukum, dan kejujuran dari hati nurani = kesusilaan.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   },
   {
     "id": "pan-C-fakta-01-q3",
@@ -32,7 +47,12 @@
     "type": "mcq",
     "prompt": "Lembaga yang dibentuk pada tahun 1945 untuk merumuskan dasar negara Indonesia adalah ...",
     "audio_text": "Apa nama badan yang merumuskan dasar negara Indonesia pada tahun seribu sembilan ratus empat puluh lima?",
-    "options": ["BPUPKI", "PBB", "ASEAN", "KPK"],
+    "options": [
+      "BPUPKI",
+      "PBB",
+      "ASEAN",
+      "KPK"
+    ],
     "answer": "BPUPKI",
     "hint": "Singkatan dari Badan Penyelidik Usaha-Usaha Persiapan Kemerdekaan Indonesia.",
     "explanation": "BPUPKI menyelenggarakan sidang perumusan dasar negara Pancasila pada Mei–Juni 1945.",
@@ -45,10 +65,334 @@
     "type": "mcq",
     "prompt": "Rumah adat \"Rumah Gadang\" berasal dari provinsi ...",
     "audio_text": "Rumah adat Rumah Gadang berasal dari provinsi mana?",
-    "options": ["Sumatera Barat", "Jawa Tengah", "Bali", "Papua"],
+    "options": [
+      "Sumatera Barat",
+      "Jawa Tengah",
+      "Bali",
+      "Papua"
+    ],
     "answer": "Sumatera Barat",
     "hint": "Atapnya melengkung runcing khas masyarakat Minangkabau.",
     "explanation": "Rumah Gadang adalah rumah adat masyarakat Minangkabau dari Provinsi Sumatera Barat.",
     "difficulty": 1
+  },
+  {
+    "id": "pan-C-fakta-01-q5",
+    "skill_id": "pan-C-fakta-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Norma yang bersumber dari wahyu Tuhan Yang Maha Esa dan menjadi pedoman ibadah serta akhlak disebut ...",
+    "audio_text": "Norma yang bersumber dari wahyu Tuhan Yang Maha Esa disebut norma apa?",
+    "options": [
+      "Norma agama",
+      "Norma hukum",
+      "Norma kesopanan",
+      "Norma lalu lintas"
+    ],
+    "answer": "Norma agama",
+    "hint": "Sanksinya berasal dari Tuhan berupa dosa atau pahala.",
+    "explanation": "Norma agama adalah aturan hidup yang bersumber dari ajaran Tuhan Yang Maha Esa dalam kitab suci.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
+  },
+  {
+    "id": "pan-C-fakta-01-q6",
+    "skill_id": "pan-C-fakta-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Jenis norma yang dibuat oleh lembaga negara dan memiliki sanksi tegas serta memaksa berupa denda atau hukuman adalah ...",
+    "audio_text": "Jenis norma yang memiliki sanksi tegas dari negara berupa denda atau hukuman adalah?",
+    "options": [
+      "Norma hukum",
+      "Norma kesopanan",
+      "Norma kesusilaan",
+      "Norma kebiasaan"
+    ],
+    "answer": "Norma hukum",
+    "hint": "Berlaku untuk seluruh warga negara tanpa terkecuali, misalnya peraturan lalu lintas.",
+    "explanation": "Norma hukum bersifat mengikat dan memaksa serta ditegakkan oleh aparat negara seperti polisi dan pengadilan.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
+  },
+  {
+    "id": "pan-C-fakta-01-q7",
+    "skill_id": "pan-C-fakta-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Tiga tokoh yang menyampaikan gagasan dasar negara pada sidang pertama BPUPKI adalah Mr. Mohammad Yamin, Prof. Dr. Soepomo, dan ...",
+    "audio_text": "Siapa tokoh ketiga yang menyampaikan gagasan dasar negara bersama Mohammad Yamin dan Soepomo di sidang pertama BPUPKI?",
+    "options": [
+      "Ir. Soekarno",
+      "Ki Hajar Dewantara",
+      "Jenderal Soedirman",
+      "Bung Tomo"
+    ],
+    "answer": "Ir. Soekarno",
+    "hint": "Beliau berpidato pada tanggal 1 Juni 1945 dan memperkenalkan nama Pancasila.",
+    "explanation": "Ketiga tokoh pengusul rumusan dasar negara di sidang pertama BPUPKI adalah Mohammad Yamin, Soepomo, dan Ir. Soekarno.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-fakta-01-q8",
+    "skill_id": "pan-C-fakta-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Tradisi bekerja bersama secara sukarela demi kepentingan umum tanpa mengharap imbalan disebut ...",
+    "audio_text": "Tradisi bekerja bersama secara sukarela demi kepentingan umum disebut apa?",
+    "options": [
+      "Gotong royong",
+      "Persaingan bebas",
+      "Kerja lembur",
+      "Pungutan wajib"
+    ],
+    "answer": "Gotong royong",
+    "hint": "Nilai luhur bangsa Indonesia yang membuat pekerjaan berat terasa lebih ringan.",
+    "explanation": "Gotong royong merupakan ciri khas budaya Indonesia yang memperkuat persatuan dan kepedulian sosial.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-fakta-01-q9",
+    "skill_id": "pan-C-fakta-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Naskah rancangan dasar negara yang disepakati oleh Panitia Sembilan pada tanggal 22 Juni 1945 dikenal dengan nama ...",
+    "audio_text": "Apa nama naskah rancangan dasar negara hasil kesepakatan Panitia Sembilan pada dua puluh dua Juni seribu sembilan ratus empat puluh lima?",
+    "options": [
+      "Piagam Jakarta",
+      "Sumpah Pemuda",
+      "Teks Proklamasi",
+      "Dekrit Presiden"
+    ],
+    "answer": "Piagam Jakarta",
+    "hint": "Nama lainnya adalah Jakarta Charter.",
+    "explanation": "Panitia Sembilan merumuskan rancangan pembukaan hukum dasar yang dinamai Piagam Jakarta pada 22 Juni 1945.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-fakta-01-q10",
+    "skill_id": "pan-C-fakta-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Contoh semangat gotong royong di lingkungan sekolah adalah ...",
+    "audio_text": "Manakah contoh semangat gotong royong di lingkungan sekolah?",
+    "options": [
+      "Membersihkan ruang kelas dan menata taman sekolah bersama-sama",
+      "Menyembunyikan sapu agar tidak ikut kerja bakti",
+      "Menyerahkan semua tugas kelompok kepada satu anak saja",
+      "Membiarkan selokan halaman sekolah tersumbat sampah"
+    ],
+    "answer": "Membersihkan ruang kelas dan menata taman sekolah bersama-sama",
+    "hint": "Semua siswa ikut turun tangan membantu sesuai kemampuan.",
+    "explanation": "Bekerja bersama membersihkan kelas dan taman adalah wujud gotong royong yang mempererat kebersamaan siswa.",
+    "difficulty": 1
+  },
+  {
+    "id": "pan-C-fakta-01-q11",
+    "skill_id": "pan-C-fakta-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Sebelum disahkan PPKI pada 18 Agustus 1945, rumusan sila pertama dalam Piagam Jakarta diubah demi menjaga persatuan bangsa menjadi ...",
+    "audio_text": "Rumusan sila pertama dalam Piagam Jakarta diubah oleh PPKI demi persatuan bangsa menjadi kalimat apa?",
+    "options": [
+      "Ketuhanan Yang Maha Esa",
+      "Persatuan Indonesia Raya",
+      "Kemanusiaan Seluruh Dunia",
+      "Kerakyatan yang Berdaulat"
+    ],
+    "answer": "Ketuhanan Yang Maha Esa",
+    "hint": "Bunyi ini sama persis dengan Sila Pertama Pancasila yang kita hafalkan sekarang.",
+    "explanation": "Para tokoh bangsa bermusyawarah dengan lapang dada dan menyepakati kalimat \"Ketuhanan Yang Maha Esa\" demi persatuan seluruh rakyat Indonesia.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-fakta-01-q12",
+    "skill_id": "pan-C-fakta-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Ketika seseorang berbicara menyela orang tua di kampung lalu mendapat teguran dari warga sekitar, norma yang sedang berlaku adalah ...",
+    "audio_text": "Ketika seseorang berbicara menyela orang tua lalu mendapat teguran warga, norma apa yang berlaku?",
+    "options": [
+      "Norma kesopanan",
+      "Norma hukum",
+      "Norma ekonomi",
+      "Norma lalu lintas"
+    ],
+    "answer": "Norma kesopanan",
+    "hint": "Norma ini lahir dari tata krama pergaulan masyarakat dengan sanksi berupa teguran atau rasa malu.",
+    "explanation": "Norma kesopanan mengatur tata krama bertutur kata dan berperilaku dalam pergaulan masyarakat sehari-hari.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
+  },
+  {
+    "id": "pan-C-fakta-01-q13",
+    "skill_id": "pan-C-fakta-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Berbeda dengan sanksi norma hukum yang berupa denda atau penjara, sanksi utama bagi pelanggar norma kesusilaan adalah ...",
+    "audio_text": "Apa sanksi utama bagi pelanggar norma kesusilaan?",
+    "options": [
+      "Rasa bersalah, gelisah, dan penyesalan dalam hati nurani",
+      "Denda uang yang disetor ke kantor pengadilan",
+      "Pencabutan surat izin mengemudi oleh petugas",
+      "Kerja bakti membersihkan jalan raya sebulan penuh"
+    ],
+    "answer": "Rasa bersalah, gelisah, dan penyesalan dalam hati nurani",
+    "hint": "Norma kesusilaan bersumber langsung dari suara hati nurani manusia.",
+    "explanation": "Pelanggaran terhadap norma kesusilaan menimbulkan rasa bersalah dan penyesalan di dalam hati nurani pelakunya.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
+  },
+  {
+    "id": "pan-C-fakta-01-q14",
+    "skill_id": "pan-C-fakta-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "mcq",
+    "prompt": "Mengapa semangat gotong royong tetap penting dijaga di tengah masyarakat Indonesia yang beragam suku dan budaya?",
+    "audio_text": "Mengapa semangat gotong royong tetap penting dijaga di tengah masyarakat Indonesia yang beragam?",
+    "options": [
+      "Karena memperkuat persaudaraan sosial dan mempercepat penyelesaian masalah bersama dalam NKRI",
+      "Karena menghilangkan kebutuhan akan peraturan resmi dari pemerintah daerah",
+      "Karena membuat setiap warga hanya bergaul dengan tetangga sesuku saja",
+      "Karena menggantikan seluruh tugas lembaga negara di tingkat pusat"
+    ],
+    "answer": "Karena memperkuat persaudaraan sosial dan mempercepat penyelesaian masalah bersama dalam NKRI",
+    "hint": "Ingat semboyan berat sama dipikul, ringan sama dijinjing.",
+    "explanation": "Gotong royong merangkul seluruh warga tanpa memandang latar belakang sehingga persatuan dan ketahanan masyarakat tetap kokoh.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-C-fakta-01-q15",
+    "skill_id": "pan-C-fakta-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "match",
+    "prompt": "Pasangkan empat jenis norma masyarakat dengan sumber aturannya!",
+    "audio_text": "Pasangkan norma agama, kesusilaan, kesopanan, dan hukum dengan sumber aturannya.",
+    "options": [
+      "Norma agama=Wahyu Tuhan Yang Maha Esa",
+      "Norma kesusilaan=Suara hati nurani manusia",
+      "Norma kesopanan=Kebiasaan pergaulan masyarakat",
+      "Norma hukum=Peraturan resmi lembaga negara"
+    ],
+    "answer": "Norma agama=Wahyu Tuhan Yang Maha Esa|Norma kesusilaan=Suara hati nurani manusia|Norma kesopanan=Kebiasaan pergaulan masyarakat|Norma hukum=Peraturan resmi lembaga negara",
+    "hint": "Perhatikan asal aturan: Tuhan, hati nurani, masyarakat, dan negara.",
+    "explanation": "Keempat norma memiliki sumber masing-masing namun saling melengkapi untuk menjaga ketertiban hidup bersama.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
+  },
+  {
+    "id": "pan-C-fakta-01-q16",
+    "skill_id": "pan-C-fakta-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "match",
+    "prompt": "Pasangkan istilah gotong royong tradisional di Indonesia dengan daerah asalnya!",
+    "audio_text": "Pasangkan istilah gotong royong Subak, Mapalus, dan Gugur gunung dengan daerah asalnya.",
+    "options": [
+      "Subak=Bali",
+      "Mapalus=Sulawesi Utara",
+      "Gugur gunung=Jawa"
+    ],
+    "answer": "Subak=Bali|Mapalus=Sulawesi Utara|Gugur gunung=Jawa",
+    "hint": "Subak terkenal sebagai sistem pengairan sawah di Pulau Dewata.",
+    "explanation": "Gotong royong hidup di berbagai daerah Indonesia dengan sebutan beragam seperti Subak, Mapalus, dan Gugur gunung.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-fakta-01-q17",
+    "skill_id": "pan-C-fakta-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "match",
+    "prompt": "Pasangkan tokoh perumus Pancasila dengan perannya dalam sejarah kemerdekaan!",
+    "audio_text": "Pasangkan Ir. Soekarno, Drs. Mohammad Hatta, dan Dr. Radjiman Wedyodiningrat dengan perannya.",
+    "options": [
+      "Ir. Soekarno=Menyampaikan istilah Pancasila pada 1 Juni 1945",
+      "Drs. Mohammad Hatta=Mengusulkan penyesuaian sila pertama demi persatuan",
+      "Dr. K.R.T. Radjiman Wedyodiningrat=Memimpin sidang pertama BPUPKI"
+    ],
+    "answer": "Ir. Soekarno=Menyampaikan istilah Pancasila pada 1 Juni 1945|Drs. Mohammad Hatta=Mengusulkan penyesuaian sila pertama demi persatuan|Dr. K.R.T. Radjiman Wedyodiningrat=Memimpin sidang pertama BPUPKI",
+    "hint": "Ingat peran ketua sidang, penyampai pidato 1 Juni, dan tokoh musyawarah 18 Agustus.",
+    "explanation": "Para pendiri bangsa menunjukkan semangat persatuan dan musyawarah saat merumuskan dasar negara.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-C-fakta-01-q18",
+    "skill_id": "pan-C-fakta-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "order",
+    "prompt": "Urutkan tahapan sejarah perumusan hingga pengesahan Pancasila pada tahun 1945!",
+    "audio_text": "Urutkan tahapan sejarah perumusan hingga pengesahan Pancasila pada tahun seribu sembilan ratus empat puluh lima.",
+    "options": [
+      "Penyusunan Piagam Jakarta oleh Panitia Sembilan",
+      "Pengesahan UUD 1945 oleh PPKI pada 18 Agustus 1945",
+      "Pidato usulan dasar negara dalam sidang pertama BPUPKI"
+    ],
+    "answer": "Pidato usulan dasar negara dalam sidang pertama BPUPKI,Penyusunan Piagam Jakarta oleh Panitia Sembilan,Pengesahan UUD 1945 oleh PPKI pada 18 Agustus 1945",
+    "hint": "Mulai dari sidang Mei-Juni, lalu 22 Juni, dan terakhir 18 Agustus.",
+    "explanation": "Pancasila dirumuskan bertahap melalui sidang BPUPKI, Piagam Jakarta, hingga disahkan oleh PPKI.",
+    "difficulty": 2
+  },
+  {
+    "id": "pan-C-fakta-01-q19",
+    "skill_id": "pan-C-fakta-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "order",
+    "prompt": "Urutkan langkah bermusyawarah dan bergotong royong merencanakan kerja bakti kampung!",
+    "audio_text": "Urutkan langkah bermusyawarah dan bergotong royong merencanakan kerja bakti kampung.",
+    "options": [
+      "Membagi tugas dan peralatan kerja bakti secara adil",
+      "Bekerja sama membersihkan lingkungan dengan rukun",
+      "Mengadakan musyawarah warga menentukan jadwal kerja bakti"
+    ],
+    "answer": "Mengadakan musyawarah warga menentukan jadwal kerja bakti,Membagi tugas dan peralatan kerja bakti secara adil,Bekerja sama membersihkan lingkungan dengan rukun",
+    "hint": "Rencanakan bersama lewat musyawarah dahulu sebelum membagi tugas dan bekerja bakti.",
+    "explanation": "Musyawarah dan pembagian tugas yang adil membuat kegiatan gotong royong berlangsung lancar dan rukun.",
+    "difficulty": 3
+  },
+  {
+    "id": "pan-C-fakta-01-q20",
+    "skill_id": "pan-C-fakta-01-s1",
+    "cp_ref": "046/H/KR/2025:pan-C-nkri",
+    "type": "order",
+    "prompt": "Urutkan manfaat penerapan norma dari kesadaran pribadi hingga ketertiban negara!",
+    "audio_text": "Urutkan manfaat penerapan norma dari kesadaran pribadi hingga ketertiban negara.",
+    "options": [
+      "Menciptakan pergaulan yang santun antartetangga",
+      "Mewujudkan ketertiban hukum di seluruh wilayah negara",
+      "Menumbuhkan kejujuran dari suara hati nurani"
+    ],
+    "answer": "Menumbuhkan kejujuran dari suara hati nurani,Menciptakan pergaulan yang santun antartetangga,Mewujudkan ketertiban hukum di seluruh wilayah negara",
+    "hint": "Mulai dari diri sendiri (hati nurani), lingkungan tetangga (kesopanan), lalu lingkup negara (hukum).",
+    "explanation": "Ketaatan terhadap norma dimulai dari kesadaran pribadi, berlanjut ke pergaulan masyarakat, hingga ketertiban bernegara.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "peach",
+      "badge_text": "Hak & Kewajiban",
+      "subtitle": "Tertib di rumah, sekolah & masyarakat"
+    }
   }
 ]

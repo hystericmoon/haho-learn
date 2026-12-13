@@ -70,6 +70,21 @@
             }
           ],
           "items_file": "items/pai-B-akidah-04.json"
+        },
+        {
+          "id": "pai-B-adab-01",
+          "title": "Pilihan Jujur dan Amanah Setiap Hari",
+          "kelas": 4,
+          "order": 13,
+          "needs_parent_review": true,
+          "skills": [
+            {
+              "id": "pai-B-adab-01-s1",
+              "desc": "Memilih sikap jujur, menjaga amanah, dan bertanggung jawab dalam tugas sehari-hari di rumah dan sekolah",
+              "activity_type": "scenario"
+            }
+          ],
+          "items_file": "items/pai-B-adab-01.json"
         }
       ]
     },

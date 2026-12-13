@@ -6,7 +6,12 @@
     "type": "mcq",
     "prompt": "\"Yesterday, Edo ... football with his friends at the field.\" Pilih bentuk kata kerja lampau (past tense) yang tepat!",
     "audio_text": "Yesterday, Edo played football with his friends. Choose the correct past tense verb.",
-    "options": ["played", "play", "playing", "will play"],
+    "options": [
+      "played",
+      "play",
+      "playing",
+      "will play"
+    ],
     "answer": "played",
     "hint": "Kata \"Yesterday\" (kemarin) menunjukkan kejadian sudah berlalu, tambahkan akhiran -ed.",
     "explanation": "Karena terjadi kemarin (yesterday), kata kerja beraturan \"play\" berubah menjadi \"played\".",
@@ -36,7 +41,13 @@
     "type": "order",
     "prompt": "Susun kata-kata ini menjadi kalimat rencana masa depan (future plan) yang benar!",
     "audio_text": "Arrange the words into a future plan sentence: We will visit Bali next holiday.",
-    "options": ["visit", "We", "next holiday", "will", "Bali"],
+    "options": [
+      "visit",
+      "We",
+      "next holiday",
+      "will",
+      "Bali"
+    ],
     "answer": "We,will,visit,Bali,next holiday",
     "hint": "Subjek (We) + will + kata kerja dasar (visit) + tempat + waktu.",
     "explanation": "Kalimat yang benar adalah: \"We will visit Bali next holiday\" (Kami akan mengunjungi Bali liburan depan).",
@@ -49,10 +60,320 @@
     "type": "mcq",
     "prompt": "\"Mount Bromo is very tall and the sunrise looks ...\" Kata sifat yang paling tepat untuk melengkapi deskripsi tersebut adalah ...",
     "audio_text": "Mount Bromo is very tall and the sunrise looks beautiful.",
-    "options": ["beautiful", "hungry", "sleepy", "broken"],
+    "options": [
+      "beautiful",
+      "hungry",
+      "sleepy",
+      "broken"
+    ],
     "answer": "beautiful",
     "hint": "Kata sifat yang menggambarkan pemandangan matahari terbit yang indah.",
     "explanation": "\"Beautiful\" berarti indah, sangat tepat untuk mendeskripsikan pemandangan matahari terbit di Gunung Bromo.",
     "difficulty": 1
+  },
+  {
+    "id": "eng-C-02-q5",
+    "skill_id": "eng-C-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"Last week, Nina ... her grandmother in Bandung.\" Bentuk kata kerja lampau dari \"visit\" adalah ...",
+    "audio_text": "Last week, Nina visited her grandmother in Bandung.",
+    "options": [
+      "visited",
+      "visit",
+      "visits",
+      "visiting"
+    ],
+    "answer": "visited",
+    "hint": "Visit adalah kata kerja beraturan yang ditambah akhiran -ed.",
+    "explanation": "Last week menandakan waktu lampau, sehingga visit berubah menjadi visited.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-02-q6",
+    "skill_id": "eng-C-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"Tomorrow, I ... study English with my group.\" Kata bantu untuk menyatakan rencana masa depan adalah ...",
+    "audio_text": "Tomorrow, I will study English with my group.",
+    "options": [
+      "will",
+      "did",
+      "was",
+      "were"
+    ],
+    "answer": "will",
+    "hint": "Tomorrow berarti besok (belum terjadi).",
+    "explanation": "Kata bantu 'will' berarti 'akan' dan digunakan untuk menyatakan rencana pada masa depan.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-02-q7",
+    "skill_id": "eng-C-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "A quiet place where students can read and borrow many books is a ...",
+    "audio_text": "A quiet place where students can read and borrow many books is a library.",
+    "options": [
+      "library",
+      "market",
+      "harbor",
+      "kitchen"
+    ],
+    "answer": "library",
+    "hint": "Tempat menyimpan banyak koleksi buku di sekolah atau kota.",
+    "explanation": "Library berarti perpustakaan.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "mint",
+      "badge_text": "Classroom",
+      "subtitle": "Benda di Kelas"
+    }
+  },
+  {
+    "id": "eng-C-02-q8",
+    "skill_id": "eng-C-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"The history museum is very clean and ...\" Kata sifat yang tepat untuk memuji tempat wisata yang menarik adalah ...",
+    "audio_text": "The history museum is very clean and interesting.",
+    "options": [
+      "interesting",
+      "thirsty",
+      "narrow",
+      "noisy"
+    ],
+    "answer": "interesting",
+    "hint": "Artinya menarik untuk dikunjungi.",
+    "explanation": "Interesting berarti menarik, cocok untuk menggambarkan museum yang bersih dan menyenangkan.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-02-q9",
+    "skill_id": "eng-C-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "Kata keterangan waktu yang menunjukkan masa lampau (past tense) adalah ...",
+    "audio_text": "Which time expression shows the past tense?",
+    "options": [
+      "yesterday",
+      "tomorrow",
+      "next week",
+      "next year"
+    ],
+    "answer": "yesterday",
+    "hint": "Artinya kemarin.",
+    "explanation": "Yesterday (kemarin) menunjukkan kejadian yang sudah lewat, sedangkan tomorrow dan next week untuk masa depan.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-02-q10",
+    "skill_id": "eng-C-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "Kata keterangan waktu yang tepat untuk kalimat rencana masa depan dengan \"will\" adalah ...",
+    "audio_text": "Which time expression is used with will for future plans?",
+    "options": [
+      "tomorrow",
+      "yesterday",
+      "last night",
+      "two days ago"
+    ],
+    "answer": "tomorrow",
+    "hint": "Artinya besok.",
+    "explanation": "Tomorrow (besok) dipakai untuk rencana masa depan bersama kata 'will'.",
+    "difficulty": 1
+  },
+  {
+    "id": "eng-C-02-q11",
+    "skill_id": "eng-C-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"Two days ago, Budi ... a new storybook at the bookstore.\" Bentuk V2 dari kata kerja \"buy\" adalah ...",
+    "audio_text": "Two days ago, Budi bought a new storybook at the bookstore.",
+    "options": [
+      "bought",
+      "buyed",
+      "buys",
+      "buying"
+    ],
+    "answer": "bought",
+    "hint": "Buy adalah irregular verb (kata kerja tak beraturan).",
+    "explanation": "Bentuk lampau dari 'buy' (membeli) adalah 'bought'.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "mint",
+      "badge_text": "Classroom",
+      "subtitle": "Benda di Kelas"
+    }
+  },
+  {
+    "id": "eng-C-02-q12",
+    "skill_id": "eng-C-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"The beach has soft white sand and clear blue ...\" Kata benda yang tepat untuk melengkapi deskripsi pantai tersebut adalah ...",
+    "audio_text": "The beach has soft white sand and clear blue water.",
+    "options": [
+      "water",
+      "snow",
+      "grass",
+      "bricks"
+    ],
+    "answer": "water",
+    "hint": "Pantai selalu memiliki pasir dan air laut yang jernih.",
+    "explanation": "Clear blue water berarti air laut berwarna biru jernih.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "vocab_visual",
+      "swatch_color": "blue",
+      "badge_text": "Colors",
+      "subtitle": "Warna dalam Bahasa Inggris"
+    }
+  },
+  {
+    "id": "eng-C-02-q13",
+    "skill_id": "eng-C-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan kata kerja dasar (V1) dengan bentuk lampaunya (V2)!",
+    "audio_text": "Match the verbs with their past forms: Buy, Make, Take, Give.",
+    "options": [
+      "Buy=Bought",
+      "Make=Made",
+      "Take=Took",
+      "Give=Gave"
+    ],
+    "answer": "Buy=Bought|Make=Made|Take=Took|Give=Gave",
+    "hint": "Keempatnya adalah kata kerja tak beraturan (irregular verbs).",
+    "explanation": "Buy → bought, Make → made, Take → took, dan Give → gave.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-02-q14",
+    "skill_id": "eng-C-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan nama tempat umum dalam bahasa Inggris dengan artinya!",
+    "audio_text": "Match the public places: Hospital, Post office, Train station.",
+    "options": [
+      "Hospital=Rumah sakit",
+      "Post office=Kantor pos",
+      "Train station=Stasiun kereta"
+    ],
+    "answer": "Hospital=Rumah sakit|Post office=Kantor pos|Train station=Stasiun kereta",
+    "hint": "Train artinya kereta, sedangkan hospital tempat merawat orang sakit.",
+    "explanation": "Hospital = Rumah sakit, Post office = Kantor pos, dan Train station = Stasiun kereta.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-02-q15",
+    "skill_id": "eng-C-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "order",
+    "prompt": "Susun kata-kata ini menjadi kalimat lampau (past tense) yang benar!",
+    "audio_text": "Arrange the words: She cooked fried rice yesterday.",
+    "options": [
+      "fried rice",
+      "She",
+      "yesterday",
+      "cooked"
+    ],
+    "answer": "She,cooked,fried rice,yesterday",
+    "hint": "Subjek (She) + kata kerja lampau (cooked) + objek + waktu.",
+    "explanation": "Kalimat yang benar adalah: \"She cooked fried rice yesterday\" (Dia memasak nasi goreng kemarin).",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-02-q16",
+    "skill_id": "eng-C-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"Riko did not ... to school yesterday because he had a fever.\" Kata kerja yang tepat setelah \"did not\" adalah ...",
+    "audio_text": "Riko did not go to school yesterday because he had a fever.",
+    "options": [
+      "go",
+      "went",
+      "going",
+      "goes"
+    ],
+    "answer": "go",
+    "hint": "Setelah 'did not', kata kerja kembali ke bentuk dasar (V1).",
+    "explanation": "Dalam kalimat negatif past tense (did not + V1), kata kerja tetap berbentuk dasar yaitu 'go'.",
+    "difficulty": 2
+  },
+  {
+    "id": "eng-C-02-q17",
+    "skill_id": "eng-C-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"Where ... your family spend the holiday last month?\" Kata tanya bantu yang tepat untuk kalimat lampau ini adalah ...",
+    "audio_text": "Where did your family spend the holiday last month?",
+    "options": [
+      "did",
+      "will",
+      "do",
+      "does"
+    ],
+    "answer": "did",
+    "hint": "Last month menunjukkan waktu lampau.",
+    "explanation": "Untuk membuat kalimat tanya past tense dengan kata kerja (spend), gunakan kata bantu 'did'.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-C-02-q18",
+    "skill_id": "eng-C-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "mcq",
+    "prompt": "\"Next Sunday, we will not ... at home because we plan to visit the zoo.\" Kata kerja yang tepat setelah \"will not\" adalah ...",
+    "audio_text": "Next Sunday, we will not stay at home because we plan to visit the zoo.",
+    "options": [
+      "stay",
+      "stayed",
+      "staying",
+      "stays"
+    ],
+    "answer": "stay",
+    "hint": "Setelah 'will' atau 'will not', selalu gunakan kata kerja dasar (V1).",
+    "explanation": "Setelah 'will not', kita memakai kata kerja bentuk dasar tanpa akhiran, yaitu 'stay'.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-C-02-q19",
+    "skill_id": "eng-C-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "match",
+    "prompt": "Pasangkan penanda waktu lampau dan masa depan berikut dengan artinya!",
+    "audio_text": "Match the time expressions: Last night, Two days ago, Next week.",
+    "options": [
+      "Last night=Tadi malam",
+      "Two days ago=Dua hari yang lalu",
+      "Next week=Minggu depan"
+    ],
+    "answer": "Last night=Tadi malam|Two days ago=Dua hari yang lalu|Next week=Minggu depan",
+    "hint": "Ago berarti yang lalu, sedangkan next berarti yang akan datang.",
+    "explanation": "Last night = Tadi malam, Two days ago = Dua hari yang lalu, dan Next week = Minggu depan.",
+    "difficulty": 3
+  },
+  {
+    "id": "eng-C-02-q20",
+    "skill_id": "eng-C-02-s1",
+    "cp_ref": "046/H/KR/2025:eng-C-menulis",
+    "type": "order",
+    "prompt": "Susun kata-kata berikut menjadi kalimat rencana masa depan yang lengkap!",
+    "audio_text": "Arrange the words: We will go to the museum tomorrow.",
+    "options": [
+      "will",
+      "to the museum",
+      "We",
+      "go",
+      "tomorrow"
+    ],
+    "answer": "We,will,go,to the museum,tomorrow",
+    "hint": "Subjek (We) + will + kata kerja (go) + tempat + waktu (tomorrow).",
+    "explanation": "Kalimat yang benar adalah: We will go to the museum tomorrow.",
+    "difficulty": 3
   }
 ]

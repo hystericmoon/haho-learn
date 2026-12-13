@@ -6,11 +6,20 @@
     "type": "mcq",
     "prompt": "Benda yang bentuk dan volumenya tetap meskipun dipindahkan ke wadah lain termasuk wujud zat ...",
     "audio_text": "Benda yang bentuk dan volumenya tetap meskipun dipindahkan ke wadah lain termasuk wujud zat apa?",
-    "options": ["Padat", "Cair", "Gas", "Uap"],
+    "options": [
+      "Padat",
+      "Cair",
+      "Gas",
+      "Uap"
+    ],
     "answer": "Padat",
     "hint": "Contohnya pensil, buku, dan meja kayu.",
     "explanation": "Zat padat seperti pensil atau batu mempertahankan bentuk dan volumenya saat dipindahkan ke wadah lain.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
   },
   {
     "id": "ipas-B-02-q2",
@@ -19,11 +28,20 @@
     "type": "mcq",
     "prompt": "Es batu yang dibiarkan di dalam gelas di bawah terik matahari lama-kelamaan berubah menjadi air. Peristiwa ini disebut ...",
     "audio_text": "Es batu yang dibiarkan di dalam gelas di bawah terik matahari berubah menjadi air. Peristiwa ini disebut apa?",
-    "options": ["Mencair", "Membeku", "Mengembun", "Menyublim"],
+    "options": [
+      "Mencair",
+      "Membeku",
+      "Mengembun",
+      "Menyublim"
+    ],
     "answer": "Mencair",
     "hint": "Perubahan dari padat menjadi cair karena menerima panas.",
     "explanation": "Mencair adalah perubahan wujud benda dari padat menjadi cair ketika menerima energi panas.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "tata_surya"
+    }
   },
   {
     "id": "ipas-B-02-q3",
@@ -40,7 +58,11 @@
     "answer": "Air di freezer jadi es=Membeku|Baju basah dijemur jadi kering=Menguap|Titik air di luar gelas es=Mengembun",
     "hint": "Cair ke padat = membeku; cair ke gas = menguap; gas ke cair = mengembun.",
     "explanation": "Membeku mengubah cair menjadi padat, menguap mengubah cair menjadi gas, dan mengembun mengubah gas menjadi titik-titik cair.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
   },
   {
     "id": "ipas-B-02-q4",
@@ -49,10 +71,350 @@
     "type": "mcq",
     "prompt": "Kapur barus yang diletakkan di lemari pakaian lama-kelamaan mengecil dan habis karena berubah dari padat langsung menjadi gas. Proses ini disebut ...",
     "audio_text": "Kapur barus di lemari pakaian berubah dari padat langsung menjadi gas. Proses ini disebut apa?",
-    "options": ["Menyublim", "Mencair", "Membeku", "Memuai"],
+    "options": [
+      "Menyublim",
+      "Mencair",
+      "Membeku",
+      "Memuai"
+    ],
     "answer": "Menyublim",
     "hint": "Padat langsung menjadi gas tanpa menjadi cair dulu.",
     "explanation": "Menyublim adalah perubahan wujud zat padat langsung menjadi gas, seperti pada kapur barus.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
+  },
+  {
+    "id": "ipas-B-02-q5",
+    "skill_id": "ipas-B-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Sifat utama zat cair ketika dituangkan dari botol ke dalam mangkuk adalah ...",
+    "audio_text": "Sifat utama zat cair ketika dituangkan dari botol ke dalam mangkuk adalah apa?",
+    "options": [
+      "Bentuknya mengikuti wadah tetapi volumenya tetap",
+      "Bentuk dan volumenya selalu berubah membesar",
+      "Bentuknya kaku seperti balok kayu",
+      "Tidak dapat mengalir ke tempat rendah"
+    ],
+    "answer": "Bentuknya mengikuti wadah tetapi volumenya tetap",
+    "hint": "Air di gelas berbentuk gelas, sedangkan di mangkuk berbentuk mangkuk dengan jumlah air sama.",
+    "explanation": "Zat cair mengalir dari tempat tinggi ke rendah dan menyesuaikan bentuk wadahnya, sementara volumenya tetap.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
+  },
+  {
+    "id": "ipas-B-02-q6",
+    "skill_id": "ipas-B-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Balon karet yang ditiup terus mengembang ke segala arah karena udara di dalamnya berwujud ...",
+    "audio_text": "Balon karet yang ditiup terus mengembang ke segala arah karena udara di dalamnya berwujud apa?",
+    "options": [
+      "Gas",
+      "Padat",
+      "Cair",
+      "Kristal"
+    ],
+    "answer": "Gas",
+    "hint": "Zat ini selalu memenuhi seluruh ruang wadah yang ditempatinya.",
+    "explanation": "Zat gas memiliki partikel yang bergerak bebas sehingga mengisi ruang dan menekan ke segala arah.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
+  },
+  {
+    "id": "ipas-B-02-q7",
+    "skill_id": "ipas-B-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Tetesan air bening yang menempel di daun rumput pada pagi hari yang sejuk merupakan contoh peristiwa ...",
+    "audio_text": "Tetesan air bening yang menempel di daun rumput pada pagi hari merupakan contoh peristiwa apa?",
+    "options": [
+      "Mengembun",
+      "Menyublim",
+      "Mencair",
+      "Membeku"
+    ],
+    "answer": "Mengembun",
+    "hint": "Uap air di udara malam berubah menjadi titik-titik air karena suhu dingin.",
+    "explanation": "Mengembun terjadi saat uap air (gas) melepaskan panas di udara dingin lalu berubah menjadi cair.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
+  },
+  {
+    "id": "ipas-B-02-q8",
+    "skill_id": "ipas-B-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Ketika air di dalam panci dipanaskan di atas kompor hingga mendidih, terlihat kepulan uap air naik ke udara. Peristiwa ini dinamakan ...",
+    "audio_text": "Ketika air di panci dipanaskan hingga mendidih dan keluar uap air, peristiwa ini dinamakan apa?",
+    "options": [
+      "Menguap",
+      "Membeku",
+      "Mencair",
+      "Mengkristal"
+    ],
+    "answer": "Menguap",
+    "hint": "Perubahan dari wujud cair menjadi gas karena menerima panas.",
+    "explanation": "Pemanasan memberi energi pada partikel air sehingga berubah menjadi uap air (gas).",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-02-q9",
+    "skill_id": "ipas-B-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Lilin yang meleleh ketika dinyalakan lalu kembali mengeras saat sumbunya dimatikan dan mendingin mengalami perubahan wujud ...",
+    "audio_text": "Lilin cair yang kembali mengeras saat suhunya mendingin mengalami perubahan wujud apa?",
+    "options": [
+      "Membeku",
+      "Menguap",
+      "Menyublim",
+      "Mengembun"
+    ],
+    "answer": "Membeku",
+    "hint": "Dari cairan lilin menjadi padat kembali setelah melepas panas.",
+    "explanation": "Membeku tidak hanya terjadi pada air menjadi es, tetapi juga pada cairan lilin atau cokelat cair saat didinginkan.",
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
+  },
+  {
+    "id": "ipas-B-02-q10",
+    "skill_id": "ipas-B-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Alat yang digunakan untuk mengukur derajat panas atau dinginnya suatu benda dengan tepat disebut ...",
+    "audio_text": "Alat yang digunakan untuk mengukur suhu panas atau dinginnya suatu benda dengan tepat disebut apa?",
+    "options": [
+      "Termometer",
+      "Barometer",
+      "Dinamometer",
+      "Spidometer"
+    ],
+    "answer": "Termometer",
+    "hint": "Biasanya dipakai juga saat mengukur demam di rumah atau klinik.",
+    "explanation": "Termometer adalah alat ukur suhu zat, baik zat padat, cair, maupun gas.",
+    "difficulty": 1
+  },
+  {
+    "id": "ipas-B-02-q11",
+    "skill_id": "ipas-B-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Terbentuknya butiran salju di awan sangat dingin dari uap air tanpa melewati wujud cair disebut peristiwa ...",
+    "audio_text": "Terbentuknya butiran salju di awan sangat dingin dari uap air tanpa melewati wujud cair disebut peristiwa apa?",
+    "options": [
+      "Mengkristal",
+      "Mencair",
+      "Menguap",
+      "Memuai"
+    ],
+    "answer": "Mengkristal",
+    "hint": "Kebalikan dari menyublim, yaitu dari gas langsung menjadi padat.",
+    "explanation": "Mengkristal (deposisi) terjadi ketika gas melepaskan panas secara cepat sehingga langsung menjadi kristal padat.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "siklus_air"
+    }
+  },
+  {
+    "id": "ipas-B-02-q12",
+    "skill_id": "ipas-B-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Mengapa jemuran pakaian basah lebih cepat kering pada siang hari yang cerah dan berangin daripada malam hari yang lembap?",
+    "audio_text": "Mengapa jemuran pakaian basah lebih cepat kering pada siang hari yang cerah dan berangin daripada malam hari?",
+    "options": [
+      "Panas matahari dan tiupan angin mempercepat penguapan air",
+      "Kain menyerap lebih banyak embun pada siang hari",
+      "Angin mengubah air di baju menjadi es batu",
+      "Cahaya matahari membuat air membeku di serat kain"
+    ],
+    "answer": "Panas matahari dan tiupan angin mempercepat penguapan air",
+    "hint": "Penguapan dipengaruhi suhu panas dan pergerakan udara.",
+    "explanation": "Suhu hangat dari matahari memberi energi penguapan, sedangkan angin membawa uap air menjauh dari pakaian.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "cuaca_siang_malam"
+    }
+  },
+  {
+    "id": "ipas-B-02-q13",
+    "skill_id": "ipas-B-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Banyaknya materi atau bahan penyusun yang terkandung di dalam suatu benda disebut ...",
+    "audio_text": "Banyaknya materi atau bahan penyusun yang terkandung di dalam suatu benda disebut apa?",
+    "options": [
+      "Massa",
+      "Luas",
+      "Suhu",
+      "Cahaya"
+    ],
+    "answer": "Massa",
+    "hint": "Dapat diukur menggunakan timbangan atau neraca dalam satuan gram dan kilogram.",
+    "explanation": "Setiap benda berwujud padat, cair, maupun gas memiliki massa dan menempati ruang (memiliki volume).",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-02-q14",
+    "skill_id": "ipas-B-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan contoh benda di sekitar kita dengan wujud zatnya!",
+    "audio_text": "Pasangkan contoh benda di sekitar kita dengan wujud zatnya.",
+    "options": [
+      "Minyak goreng=Zat cair",
+      "Udara dalam ban sepeda=Zat gas",
+      "Batu bata=Zat padat",
+      "Kecap manis=Zat cair"
+    ],
+    "answer": "Minyak goreng=Zat cair|Udara dalam ban sepeda=Zat gas|Batu bata=Zat padat|Kecap manis=Zat cair",
+    "hint": "Bedakan benda yang bentuknya tetap, mengalir mengikuti wadah, atau mengisi ruang.",
+    "explanation": "Batu bata berwujud padat, minyak goreng dan kecap berwujud cair, sedangkan udara di ban berwujud gas.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
+  },
+  {
+    "id": "ipas-B-02-q15",
+    "skill_id": "ipas-B-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan peristiwa perubahan wujud dengan keterlibatan panas (kalor)!",
+    "audio_text": "Pasangkan peristiwa perubahan wujud dengan keterlibatan panas atau kalor.",
+    "options": [
+      "Mentega meleleh di wajan=Menerima kalor",
+      "Air di cetakan es menjadi keras=Melepas kalor",
+      "Uap air menjadi embun pagi=Melepas kalor"
+    ],
+    "answer": "Mentega meleleh di wajan=Menerima kalor|Air di cetakan es menjadi keras=Melepas kalor|Uap air menjadi embun pagi=Melepas kalor",
+    "hint": "Mencair butuh panas, sedangkan membeku dan mengembun terjadi saat zat mendingin.",
+    "explanation": "Perubahan wujud menuju wujud yang lebih renggang menerima kalor, sedangkan menuju wujud lebih rapat melepas kalor.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
+  },
+  {
+    "id": "ipas-B-02-q16",
+    "skill_id": "ipas-B-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan proses perubahan wujud saat kita membuat es lilin dari jus buah!",
+    "audio_text": "Urutkan proses perubahan wujud saat kita membuat es lilin dari jus buah.",
+    "options": [
+      "Masukkan kantong jus ke ruang pembeku kulkas",
+      "Tuangkan jus buah cair ke kantong plastik dan ikat rapat",
+      "Jus buah menjadi es lilin yang padat dan beku",
+      "Jus melepaskan panas hingga suhunya turun di bawah nol"
+    ],
+    "answer": "Tuangkan jus buah cair ke kantong plastik dan ikat rapat,Masukkan kantong jus ke ruang pembeku kulkas,Jus melepaskan panas hingga suhunya turun di bawah nol,Jus buah menjadi es lilin yang padat dan beku",
+    "hint": "Isi plastik lebih dahulu, dinginkan di kulkas, baru membeku.",
+    "explanation": "Zat cair membeku setelah dimasukkan ke ruang pembeku dan melepaskan energi panasnya.",
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
+  },
+  {
+    "id": "ipas-B-02-q17",
+    "skill_id": "ipas-B-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan terbentuknya titik-titik embun di dinding luar gelas berisi air es!",
+    "audio_text": "Urutkan terbentuknya titik-titik embun di dinding luar gelas berisi air es.",
+    "options": [
+      "Uap air di udara menyentuh permukaan gelas yang dingin",
+      "Es batu mendinginkan dinding kaca gelas",
+      "Terlihat butiran air menempel di luar gelas",
+      "Uap air melepaskan panas dan berubah menjadi cair"
+    ],
+    "answer": "Es batu mendinginkan dinding kaca gelas,Uap air di udara menyentuh permukaan gelas yang dingin,Uap air melepaskan panas dan berubah menjadi cair,Terlihat butiran air menempel di luar gelas",
+    "hint": "Dinding gelas dingin dahulu, barulah uap air dari udara luar menempel dan mengembun.",
+    "explanation": "Air di luar gelas bukan rembesan dari dalam, melainkan hasil pengembunan uap air di udara sekitar.",
+    "difficulty": 2
+  },
+  {
+    "id": "ipas-B-02-q18",
+    "skill_id": "ipas-B-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "mcq",
+    "prompt": "Ibu menuangkan 100 ml air ke dalam piring lebar dan 100 ml air lagi ke dalam botol bermulut sempit, lalu meletakkan keduanya di bawah terik matahari. Mengapa air di piring habis lebih cepat?",
+    "audio_text": "Air berjumlah sama diletakkan di piring lebar dan botol bermulut sempit di bawah matahari. Mengapa air di piring habis lebih cepat?",
+    "options": [
+      "Permukaan air di piring lebih luas sehingga penguapan berlangsung lebih cepat",
+      "Botol bermulut sempit mengubah air menjadi zat padat terlebih dahulu",
+      "Air di piring langsung menyublim tanpa menyerap cahaya matahari",
+      "Massa air di piring lebih ringan daripada massa air di botol"
+    ],
+    "answer": "Permukaan air di piring lebih luas sehingga penguapan berlangsung lebih cepat",
+    "hint": "Pikirkan seberapa luas permukaan air yang bersentuhan dengan udara dan sinar matahari.",
+    "explanation": "Semakin luas permukaan zat cair yang terbuka ke udara, semakin banyak molekul air yang menguap bersamaan.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "tata_surya"
+    }
+  },
+  {
+    "id": "ipas-B-02-q19",
+    "skill_id": "ipas-B-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "match",
+    "prompt": "Pasangkan nama perubahan wujud dengan arah perubahan wujudnya yang tepat!",
+    "audio_text": "Pasangkan nama perubahan wujud dengan arah perubahan wujudnya yang tepat.",
+    "options": [
+      "Mencair=Padat menjadi cair",
+      "Menyublim=Padat langsung menjadi gas",
+      "Mengkristal=Gas langsung menjadi padat",
+      "Menguap=Cair menjadi gas"
+    ],
+    "answer": "Mencair=Padat menjadi cair|Menyublim=Padat langsung menjadi gas|Mengkristal=Gas langsung menjadi padat|Menguap=Cair menjadi gas",
+    "hint": "Perhatikan wujud awal dan wujud akhir pada tiap perubahan.",
+    "explanation": "Memahami arah perubahan wujud membantu kita menjelaskan berbagai peristiwa di dapur dan di alam.",
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
+  },
+  {
+    "id": "ipas-B-02-q20",
+    "skill_id": "ipas-B-02-s1",
+    "cp_ref": "046/H/KR/2025:ipas-B-pemahaman",
+    "type": "order",
+    "prompt": "Urutkan tahapan pembuatan garam dapur oleh petani garam di pesisir pantai!",
+    "audio_text": "Urutkan tahapan pembuatan garam dapur oleh petani garam di pesisir pantai.",
+    "options": [
+      "Air laut di petak tambak menyerap panas matahari dan menguap",
+      "Petani mengalirkan air laut ke petak tambak yang dangkal dan luas",
+      "Petani memanen butiran kristal garam yang tersisa di dasar petak",
+      "Larutan makin pekat lalu terbentuk kristal garam padat"
+    ],
+    "answer": "Petani mengalirkan air laut ke petak tambak yang dangkal dan luas,Air laut di petak tambak menyerap panas matahari dan menguap,Larutan makin pekat lalu terbentuk kristal garam padat,Petani memanen butiran kristal garam yang tersisa di dasar petak",
+    "hint": "Tambak diisi air laut dulu, lalu diuapkan matahari hingga tertinggal kristal garam.",
+    "explanation": "Petani garam memanfaatkan penguapan air laut oleh panas matahari dan luas permukaan tambak untuk memanen garam.",
     "difficulty": 3
   }
 ]

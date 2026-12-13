@@ -15,7 +15,12 @@
     "answer": "07.30",
     "hint": "'Half past' berarti lewat 30 menit (setengah jam).",
     "explanation": "'Half past seven' berarti pukul 07.30 (tujuh lewat tiga puluh menit).",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
   },
   {
     "id": "eng-B-10-q2",
@@ -33,7 +38,12 @@
     "answer": "09.15",
     "hint": "'A quarter' berarti seperempat jam (15 menit), dan 'past' berarti lewat.",
     "explanation": "'A quarter past nine' berarti pukul 09.15 (sembilan lewat lima belas menit).",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
   },
   {
     "id": "eng-B-10-q3",
@@ -50,7 +60,12 @@
     "answer": "Half past six=06.30|A quarter past eight=08.15|Ten o'clock=10.00",
     "hint": "Half past = lewat 30 menit, quarter past = lewat 15 menit, o'clock = tepat.",
     "explanation": "Half past six = 06.30, a quarter past eight = 08.15, dan ten o'clock = 10.00.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
   },
   {
     "id": "eng-B-10-q4",
@@ -68,7 +83,12 @@
     "answer": "It is a quarter past six",
     "hint": "Lewat 15 menit dari pukul enam memakai kata 'past'.",
     "explanation": "Pukul 06.15 berarti lewat 15 menit dari jam 6, jadi disebut 'It is a quarter past six'.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
   },
   {
     "id": "eng-B-10-q5",
@@ -122,7 +142,12 @@
     "answer": "What time is it?",
     "hint": "'Time' berarti waktu atau jam.",
     "explanation": "'What time is it?' adalah pertanyaan standar untuk menanyakan pukul berapa sekarang.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
   },
   {
     "id": "eng-B-10-q8",
@@ -140,7 +165,12 @@
     "answer": "a quarter past seven",
     "hint": "Pukul 07.15 adalah jam 7 lewat seperempat (15 menit).",
     "explanation": "Pukul 07.15 disebut 'a quarter past seven'.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
   },
   {
     "id": "eng-B-10-q9",
@@ -158,7 +188,12 @@
     "answer": "06.45",
     "hint": "Lima belas menit sebelum pukul 07.00 adalah pukul 06.45.",
     "explanation": "'A quarter to seven' berarti pukul 7 kurang 15 menit, yaitu pukul 06.45 malam.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
   },
   {
     "id": "eng-B-10-q10",
@@ -175,7 +210,12 @@
     "answer": "03.45=A quarter to four|11.30=Half past eleven|05.15=A quarter past five",
     "hint": "Pukul 03.45 berarti 15 menit menuju jam 4 ('to four').",
     "explanation": "03.45 = a quarter to four, 11.30 = half past eleven, dan 05.15 = a quarter past five.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
   },
   {
     "id": "eng-B-10-q11",
@@ -193,7 +233,12 @@
     "answer": "at",
     "hint": "Untuk menunjukkan jam tertentu, selalu gunakan preposisi pendek dua huruf.",
     "explanation": "Sebelum penyebutan jam (pukul), bahasa Inggris menggunakan kata depan 'at'.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
   },
   {
     "id": "eng-B-10-q12",
@@ -211,7 +256,12 @@
     "answer": "a quarter to seven",
     "hint": "Raka berangkat pukul 06.45, yaitu 15 menit sebelum jam 7.",
     "explanation": "Pukul 06.45 dalam bahasa Inggris adalah 'a quarter to seven'.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
   },
   {
     "id": "eng-B-10-q13",
@@ -247,7 +297,12 @@
     "answer": "15 menit",
     "hint": "Hitung selisih antara pukul 09.15 dan pukul 09.30.",
     "explanation": "Dari pukul 09.15 (a quarter past nine) ke pukul 09.30 (half past nine) lamanya adalah 15 menit.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
   },
   {
     "id": "eng-B-10-q15",
@@ -265,7 +320,12 @@
     "answer": "a quarter to twelve",
     "hint": "Lima belas menit sebelum pukul 12.00 berarti pukul 11.45.",
     "explanation": "Lima belas menit sebelum jam 12 sama dengan 'a quarter to twelve' (pukul 11.45).",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
   },
   {
     "id": "eng-B-10-q16",
@@ -283,7 +343,12 @@
     "answer": "05.30",
     "hint": "Perhatikan waktu setelah kata 'to': 'half past five'.",
     "explanation": "'Half past five' berarti pukul 05.30.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
   },
   {
     "id": "eng-B-10-q17",
@@ -301,7 +366,12 @@
     "answer": "Break (Istirahat)",
     "hint": "Pukul 09.00 berada di antara 08.45 dan 09.15.",
     "explanation": "Pada pukul 09.00 (nine o'clock), jadwal menunjukkan waktu istirahat (08.45 - 09.15).",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
   },
   {
     "id": "eng-B-10-q18",
@@ -318,7 +388,12 @@
     "answer": "Thirty minutes after one=Half past one|Fifteen minutes before eight=A quarter to eight|Fifteen minutes after ten=A quarter past ten",
     "hint": "'After' berarti lewat (past), sedangkan 'before' berarti kurang menuju (to).",
     "explanation": "30 menit setelah jam 1 = half past one; 15 menit sebelum jam 8 = a quarter to eight; 15 menit setelah jam 10 = a quarter past ten.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
   },
   {
     "id": "eng-B-10-q19",
@@ -353,6 +428,11 @@
     "answer": "a quarter past seven",
     "hint": "Bima berangkat pukul 06.45 dan menempuh perjalanan 30 menit.",
     "explanation": "Pukul 06.45 ditambah 30 menit menjadi pukul 07.15, yaitu 'a quarter past seven'.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "clock",
+      "hour": 7,
+      "minute": 0
+    }
   }
 ]

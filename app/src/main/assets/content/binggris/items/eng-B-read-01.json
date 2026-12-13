@@ -1,0 +1,151 @@
+{
+  "id": "eng-B-read-01",
+  "skill_id": "eng-B-read-01-s1",
+  "cp_ref": "046/H/KR/2025:eng-B-membaca",
+  "title": "Afternoon in the School Yard",
+  "scene": "yard",
+  "audio_text": "It is half past three on Wednesday afternoon. After school finishes, Tari and her friends stay in the shady school yard. Today is their favorite day because they had Science class in the morning. Tari is sitting on a wooden bench near a tall mango tree. She is reading a colorful book about garden plants. Her friend, Lani, walks over with a bottle of water. \"What are you doing, Tari?\" asks Lani. \"I am reading about flowers. My hobby is gardening,\" replies Tari. \"What is your hobby?\" \"I like drawing trees and birds! Look, my sketchbook is in my backpack under the bench,\" says Lani. Soon, Tari's father arrives at four o'clock. Tari puts her book in her bag and says goodbye to Lani. Both girls are glad to share their hobbies.",
+  "paragraphs": [
+    "It is half past three on Wednesday afternoon. After school finishes, Tari and her friends stay in the shady school yard. Today is their favorite day because they had Science class in the morning.",
+    "Tari is sitting on a wooden bench near a tall mango tree. She is reading a colorful book about garden plants. Her friend, Lani, walks over with a bottle of water.",
+    "\"What are you doing, Tari?\" asks Lani. \"I am reading about flowers. My hobby is gardening,\" replies Tari. \"What is your hobby?\"",
+    "\"I like drawing trees and birds! Look, my sketchbook is in my backpack under the bench,\" says Lani.",
+    "Soon, Tari's father arrives at four o'clock. Tari puts her book in her bag and says goodbye to Lani. Both girls are glad to share their hobbies."
+  ],
+  "vocabulary": [
+    {
+      "word": "shady",
+      "meaning": "rindang atau teduh"
+    },
+    {
+      "word": "bench",
+      "meaning": "bangku panjang"
+    },
+    {
+      "word": "gardening",
+      "meaning": "berkebun atau merawat tanaman"
+    },
+    {
+      "word": "sketchbook",
+      "meaning": "buku gambar"
+    },
+    {
+      "word": "backpack",
+      "meaning": "tas ransel"
+    },
+    {
+      "word": "share",
+      "meaning": "berbagi atau menceritakan bersama"
+    }
+  ],
+  "questions": [
+    {
+      "id": "eng-B-read-01-q1",
+      "skill_id": "eng-B-read-01-s1",
+      "cp_ref": "046/H/KR/2025:eng-B-membaca",
+      "type": "mcq",
+      "prompt": "What time is it at the beginning of the story?",
+      "audio_text": "What time is it at the beginning of the story?",
+      "options": [
+        "Half past three",
+        "Four o'clock",
+        "Seven o'clock",
+        "Half past twelve"
+      ],
+      "answer": "Half past three",
+      "hint": "Read the very first sentence.",
+      "explanation": "Cerita dimulai pada pukul setengah empat sore (half past three).",
+      "difficulty": 1
+    },
+    {
+      "id": "eng-B-read-01-q2",
+      "skill_id": "eng-B-read-01-s1",
+      "cp_ref": "046/H/KR/2025:eng-B-membaca",
+      "type": "mcq",
+      "prompt": "Why is Wednesday Tari's favorite day?",
+      "audio_text": "Why is Wednesday Tari's favorite day?",
+      "options": [
+        "Because they had Science class",
+        "Because there is no school",
+        "Because they went to the market",
+        "Because it rained all morning"
+      ],
+      "answer": "Because they had Science class",
+      "hint": "Check the last sentence of the first paragraph.",
+      "explanation": "Hari Rabu menjadi hari kesukaan mereka karena ada pelajaran IPA (Science class) pada pagi hari.",
+      "difficulty": 1
+    },
+    {
+      "id": "eng-B-read-01-q3",
+      "skill_id": "eng-B-read-01-s1",
+      "cp_ref": "046/H/KR/2025:eng-B-membaca",
+      "type": "mcq",
+      "prompt": "What is Tari doing on the wooden bench?",
+      "audio_text": "What is Tari doing on the wooden bench?",
+      "options": [
+        "She is reading a book about plants",
+        "She is watering the mango tree",
+        "She is drawing a tall house",
+        "She is eating lunch with Lani"
+      ],
+      "answer": "She is reading a book about plants",
+      "hint": "Look at the second paragraph.",
+      "explanation": "Tari sedang membaca buku berwarna tentang tanaman kebun (reading a colorful book about garden plants).",
+      "difficulty": 2
+    },
+    {
+      "id": "eng-B-read-01-q4",
+      "skill_id": "eng-B-read-01-s1",
+      "cp_ref": "046/H/KR/2025:eng-B-membaca",
+      "type": "mcq",
+      "prompt": "Where is Lani's sketchbook?",
+      "audio_text": "Where is Lani's sketchbook?",
+      "options": [
+        "In her backpack under the bench",
+        "On the table in the classroom",
+        "Under the tall mango tree",
+        "Inside Tari's blue bag"
+      ],
+      "answer": "In her backpack under the bench",
+      "hint": "Read what Lani says in the fourth paragraph.",
+      "explanation": "Lani berkata buku gambarnya ada di dalam tas ransel di bawah bangku (in my backpack under the bench).",
+      "difficulty": 2
+    },
+    {
+      "id": "eng-B-read-01-q5",
+      "skill_id": "eng-B-read-01-s1",
+      "cp_ref": "046/H/KR/2025:eng-B-membaca",
+      "type": "mcq",
+      "prompt": "What is Lani's hobby?",
+      "audio_text": "What is Lani's hobby?",
+      "options": [
+        "Drawing trees and birds",
+        "Reading Science books",
+        "Gardening in the yard",
+        "Cooking dinner at home"
+      ],
+      "answer": "Drawing trees and birds",
+      "hint": "Check paragraph 4 when Lani talks about what she likes.",
+      "explanation": "Lani menyukai kegiatan menggambar pohon dan burung (drawing trees and birds).",
+      "difficulty": 2
+    },
+    {
+      "id": "eng-B-read-01-q6",
+      "skill_id": "eng-B-read-01-s1",
+      "cp_ref": "046/H/KR/2025:eng-B-membaca",
+      "type": "mcq",
+      "prompt": "When does Tari's father arrive to pick her up?",
+      "audio_text": "When does Tari's father arrive to pick her up?",
+      "options": [
+        "At four o'clock",
+        "At half past three",
+        "At five o'clock",
+        "At twelve o'clock"
+      ],
+      "answer": "At four o'clock",
+      "hint": "Look at the first sentence of the last paragraph.",
+      "explanation": "Ayah Tari tiba pukul empat sore (at four o'clock).",
+      "difficulty": 3
+    }
+  ]
+}

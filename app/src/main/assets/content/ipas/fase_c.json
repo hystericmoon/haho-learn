@@ -122,6 +122,20 @@
             }
           ],
           "items_file": "items/ipas-C-10.json"
+        },
+        {
+          "id": "ipas-C-exp-01",
+          "title": "Percobaan Mini: Pembiasan dan Pemantulan Cahaya",
+          "kelas": 6,
+          "order": 13,
+          "skills": [
+            {
+              "id": "ipas-C-exp-01-s1",
+              "desc": "Memprediksi, mengamati, dan menyimpulkan sifat pembiasan dan pemantulan cahaya melalui percobaan sederhana dengan air dan cermin",
+              "activity_type": "scenario"
+            }
+          ],
+          "items_file": "items/ipas-C-exp-01.json"
         }
       ]
     },

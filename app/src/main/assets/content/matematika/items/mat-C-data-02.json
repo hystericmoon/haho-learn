@@ -13,7 +13,7 @@
       "11"
     ],
     "answer": "5",
-    "hint": "Lihat tinggi batang untuk pilihan itu.",
+    "hint": "Lihat batang menggambar pada diagram, lalu baca banyak muridnya dengan teliti.",
     "explanation": "Batang Menggambar menunjukkan 5 murid.",
     "difficulty": 1,
     "check": {
@@ -45,7 +45,7 @@
     "audio_text": "Diagram batang menunjukkan kegiatan kesukaan murid kelas enam. Berapa murid yang memilih menari?",
     "options": [],
     "answer": "5",
-    "hint": "Lihat tinggi batang untuk pilihan itu.",
+    "hint": "Lihat batang menari pada diagram, lalu baca banyak muridnya dengan teliti.",
     "explanation": "Batang Menari menunjukkan 5 murid.",
     "difficulty": 1,
     "check": {
@@ -77,7 +77,7 @@
     "audio_text": "Diagram batang menunjukkan hewan peliharaan murid kelas enam. Berapa murid yang memilih kambing?",
     "options": [],
     "answer": "20",
-    "hint": "Lihat tinggi batang untuk pilihan itu.",
+    "hint": "Lihat batang kambing pada diagram, lalu baca banyak muridnya dengan teliti.",
     "explanation": "Batang Kambing menunjukkan 20 murid.",
     "difficulty": 1,
     "check": {
@@ -109,7 +109,7 @@
     "audio_text": "Diagram batang menunjukkan kegiatan kesukaan murid kelas enam. Banyak murid pada pilihan tersedikit adalah titik-titik",
     "options": [],
     "answer": "5",
-    "hint": "Cari batang yang paling pendek.",
+    "hint": "Bandingkan batang Berkebun, Membaca, Menggambar, Menari pada diagram, lalu cari batang yang paling pendek.",
     "explanation": "Nilai terkecil adalah 5.",
     "difficulty": 1,
     "check": {
@@ -146,7 +146,7 @@
       "20"
     ],
     "answer": "5",
-    "hint": "Cari batang yang paling pendek.",
+    "hint": "Bandingkan batang Gorengan, Pempek, Es buah, Siomay pada diagram, lalu cari batang yang paling pendek.",
     "explanation": "Nilai terkecil adalah 5.",
     "difficulty": 1,
     "check": {
@@ -183,7 +183,7 @@
       "43"
     ],
     "answer": "7",
-    "hint": "Cari batang yang paling pendek.",
+    "hint": "Bandingkan batang Burung, Kucing, Kambing, Kelinci pada diagram, lalu cari batang yang paling pendek.",
     "explanation": "Nilai terkecil adalah 7.",
     "difficulty": 1,
     "check": {
@@ -220,7 +220,7 @@
       "40"
     ],
     "answer": "40",
-    "hint": "Jumlahkan semua batang.",
+    "hint": "Lihat bagian seluruh murid yang disurvei pada tampilan data, lalu baca nilainya dengan teliti. Cek pilihan seperti 35 dan 50.",
     "explanation": "6 + 17 + 5 + 12 = 40.",
     "difficulty": 1,
     "check": {
@@ -257,7 +257,7 @@
       "56"
     ],
     "answer": "32",
-    "hint": "Jumlahkan semua batang.",
+    "hint": "Lihat bagian seluruh murid yang disurvei pada tampilan data, lalu baca nilainya dengan teliti. Cek pilihan seperti 42 dan 32.",
     "explanation": "7 + 6 + 5 + 14 = 32.",
     "difficulty": 1,
     "check": {
@@ -294,7 +294,7 @@
       "77"
     ],
     "answer": "67",
-    "hint": "Jumlahkan semua angka di tabel.",
+    "hint": "Lihat bagian murid yang disurvei pada tampilan data, lalu baca nilainya dengan teliti (lihat juga angka 24).",
     "explanation": "35 + 8 + 24 = 67.",
     "difficulty": 1,
     "check": {
@@ -316,7 +316,7 @@
       "72"
     ],
     "answer": "71",
-    "hint": "Jumlahkan semua angka di tabel.",
+    "hint": "Lihat bagian murid yang disurvei pada tampilan data, lalu baca nilainya dengan teliti (lihat juga angka 27).",
     "explanation": "37 + 7 + 27 = 71.",
     "difficulty": 1,
     "check": {
@@ -338,7 +338,7 @@
       "80"
     ],
     "answer": "79",
-    "hint": "Jumlahkan semua angka di tabel.",
+    "hint": "Lihat bagian murid yang disurvei pada tampilan data, lalu baca nilainya dengan teliti (lihat juga angka 35).",
     "explanation": "21 + 23 + 35 = 79.",
     "difficulty": 1,
     "check": {
@@ -360,7 +360,7 @@
       "13"
     ],
     "answer": "3",
-    "hint": "Kurangi yang besar dengan yang kecil.",
+    "hint": "Cari angka untuk peminat bermain musik dan berkebun, lalu kurangi nilai yang lebih besar dengan yang lebih kecil.",
     "explanation": "Selisihnya 3.",
     "difficulty": 1,
     "check": {
@@ -382,7 +382,7 @@
       "21"
     ],
     "answer": "11",
-    "hint": "Kurangi yang besar dengan yang kecil.",
+    "hint": "Cari angka untuk peminat membaca dan menggambar, lalu kurangi nilai yang lebih besar dengan yang lebih kecil.",
     "explanation": "Selisihnya 11.",
     "difficulty": 1,
     "check": {
@@ -404,7 +404,7 @@
       "16"
     ],
     "answer": "16",
-    "hint": "Kurangi yang besar dengan yang kecil.",
+    "hint": "Cari angka untuk peminat berkebun dan membaca, lalu kurangi nilai yang lebih besar dengan yang lebih kecil.",
     "explanation": "Selisihnya 16.",
     "difficulty": 1,
     "check": {
@@ -426,7 +426,7 @@
       "27"
     ],
     "answer": "17",
-    "hint": "Kurangi yang besar dengan yang kecil.",
+    "hint": "Cari angka untuk peminat bulu tangkis dan voli, lalu kurangi nilai yang lebih besar dengan yang lebih kecil.",
     "explanation": "Selisihnya 17.",
     "difficulty": 1,
     "check": {
@@ -448,7 +448,7 @@
       "7"
     ],
     "answer": "7",
-    "hint": "Kurangkan batang tertinggi dengan batang terpendek.",
+    "hint": "Bandingkan batang Gorengan, Siomay, Bakso, Pempek pada diagram, lalu cari batang yang paling tinggi.",
     "explanation": "10 − 3 = 7.",
     "difficulty": 2,
     "check": {
@@ -480,7 +480,7 @@
     "audio_text": "Diagram batang menunjukkan kegiatan kesukaan murid kelas enam. Selisih antara pilihan terbanyak dan tersedikit adalah titik-titik",
     "options": [],
     "answer": "5",
-    "hint": "Kurangkan batang tertinggi dengan batang terpendek.",
+    "hint": "Bandingkan batang Menari, Berkebun, Membaca, Bermain musik pada diagram, lalu cari batang yang paling tinggi.",
     "explanation": "17 − 12 = 5.",
     "difficulty": 2,
     "check": {
@@ -512,7 +512,7 @@
     "audio_text": "Diagram batang menunjukkan buah kesukaan murid kelas enam. Selisih antara pilihan terbanyak dan tersedikit adalah titik-titik",
     "options": [],
     "answer": "11",
-    "hint": "Kurangkan batang tertinggi dengan batang terpendek.",
+    "hint": "Bandingkan batang Salak, Jeruk, Mangga, Pisang pada diagram, lalu cari batang yang paling tinggi.",
     "explanation": "15 − 4 = 11.",
     "difficulty": 2,
     "check": {
@@ -549,7 +549,7 @@
       "44"
     ],
     "answer": "11",
-    "hint": "Rata-rata = jumlah semua nilai dibagi banyak pilihan.",
+    "hint": "Bandingkan pilihan 17, 11, 8, 44: rata-rata = jumlah semua nilai dibagi banyak pilihan.",
     "explanation": "5 + 13 + 9 + 17 = 44. 44 : 4 = 11.",
     "difficulty": 2,
     "check": {
@@ -586,7 +586,7 @@
       "12"
     ],
     "answer": "15",
-    "hint": "Rata-rata = jumlah semua nilai dibagi banyak pilihan.",
+    "hint": "Bandingkan pilihan 6, 15, 60, 12: rata-rata = jumlah semua nilai dibagi banyak pilihan.",
     "explanation": "6 + 13 + 20 + 21 = 60. 60 : 4 = 15.",
     "difficulty": 2,
     "check": {
@@ -655,7 +655,7 @@
       "220"
     ],
     "answer": "230",
-    "hint": "Jumlahkan kelima nilai.",
+    "hint": "Lihat bagian seluruh nilai dalam diagram pada tampilan data, lalu baca nilainya dengan teliti (lihat juga angka 36).",
     "explanation": "39 + 41 + 36 + 65 + 49 = 230.",
     "difficulty": 2,
     "check": {
@@ -699,7 +699,7 @@
       "36"
     ],
     "answer": "41",
-    "hint": "Cari titik tertinggi dan titik terendah.",
+    "hint": "Cari angka untuk nilai tertinggi dan terendah, lalu kurangi nilai yang lebih besar dengan yang lebih kecil (lihat juga angka 36).",
     "explanation": "77 − 36 = 41.",
     "difficulty": 2,
     "check": {
@@ -716,7 +716,7 @@
     "audio_text": "Diagram garis menunjukkan harga cabai per kg (ribu rupiah): Senin sama dengan dua puluh sembilan, Selasa sama dengan tiga puluh tiga, Rabu sama dengan enam puluh tiga, Kamis sama dengan lima puluh tujuh, Jumat sama dengan lima puluh tiga. Berapa jumlah seluruh nilai dalam diagram?",
     "options": [],
     "answer": "235",
-    "hint": "Jumlahkan kelima nilai.",
+    "hint": "Lihat bagian seluruh nilai dalam diagram pada tampilan data, lalu baca nilainya dengan teliti (lihat juga angka 63).",
     "explanation": "29 + 33 + 63 + 57 + 53 = 235.",
     "difficulty": 2,
     "check": {
@@ -738,7 +738,7 @@
       "98"
     ],
     "answer": "98",
-    "hint": "Cari titik tertinggi dan titik terendah.",
+    "hint": "Cari angka untuk nilai tertinggi dan terendah, lalu kurangi nilai yang lebih besar dengan yang lebih kecil (lihat juga angka 281).",
     "explanation": "281 − 183 = 98.",
     "difficulty": 2,
     "check": {
@@ -761,7 +761,7 @@
       "431"
     ],
     "answer": "96,205,423,430,431",
-    "hint": "Bandingkan semua angka, lalu susun berurutan.",
+    "hint": "Bandingkan bilangan 430, 96, 423, 205, lalu susun berurutan dari terkecil ke terbesar.",
     "explanation": "Urutan yang benar: 96, 205, 423, 430, 431.",
     "difficulty": 2,
     "check": {
@@ -783,7 +783,7 @@
       "152"
     ],
     "answer": "404,221,152,13",
-    "hint": "Bandingkan semua angka, lalu susun berurutan.",
+    "hint": "Bandingkan bilangan 404, 13, 221, 152, lalu susun berurutan dari terbesar ke terkecil.",
     "explanation": "Urutan yang benar: 404, 221, 152, 13.",
     "difficulty": 2,
     "check": {
@@ -805,7 +805,7 @@
       "417"
     ],
     "answer": "272,417,418,422",
-    "hint": "Bandingkan semua angka, lalu susun berurutan.",
+    "hint": "Bandingkan bilangan 422, 418, 272, 417, lalu susun berurutan dari terkecil ke terbesar.",
     "explanation": "Urutan yang benar: 272, 417, 418, 422.",
     "difficulty": 2,
     "check": {
@@ -828,7 +828,7 @@
       "216"
     ],
     "answer": "87,178,216,229,473",
-    "hint": "Bandingkan semua angka, lalu susun berurutan.",
+    "hint": "Bandingkan bilangan 229, 87, 178, 473, lalu susun berurutan dari terkecil ke terbesar.",
     "explanation": "Urutan yang benar: 87, 178, 216, 229, 473.",
     "difficulty": 2,
     "check": {
@@ -850,7 +850,7 @@
       "Rp740.000"
     ],
     "answer": "Rp740.000",
-    "hint": "Jumlahkan banyak barang terjual, lalu kalikan dengan harga.",
+    "hint": "Jumlahkan seluruh banyak barang terjual di tabel, lalu kalikan dengan harga Rp4.000 (lihat juga angka 45).",
     "explanation": "Terjual 185 buah. 185 × Rp4.000 = Rp740.000.",
     "difficulty": 3,
     "check": {
@@ -872,7 +872,7 @@
       "Rp810.000"
     ],
     "answer": "Rp810.000",
-    "hint": "Jumlahkan banyak barang terjual, lalu kalikan dengan harga.",
+    "hint": "Jumlahkan seluruh banyak barang terjual di tabel, lalu kalikan dengan harga Rp5.000.",
     "explanation": "Terjual 162 buah. 162 × Rp5.000 = Rp810.000.",
     "difficulty": 3,
     "check": {
@@ -894,7 +894,7 @@
       "Rp36.300"
     ],
     "answer": "Rp363.000",
-    "hint": "Jumlahkan banyak barang terjual, lalu kalikan dengan harga.",
+    "hint": "Jumlahkan seluruh banyak barang terjual di tabel, lalu kalikan dengan harga Rp3.000 (lihat juga angka 17).",
     "explanation": "Terjual 121 buah. 121 × Rp3.000 = Rp363.000.",
     "difficulty": 3,
     "check": {
@@ -916,7 +916,7 @@
       "Rp531.000"
     ],
     "answer": "Rp588.000",
-    "hint": "Jumlahkan banyak barang terjual, lalu kalikan dengan harga.",
+    "hint": "Jumlahkan seluruh banyak barang terjual di tabel, lalu kalikan dengan harga Rp3.000 (lihat juga angka 33).",
     "explanation": "Terjual 196 buah. 196 × Rp3.000 = Rp588.000.",
     "difficulty": 3,
     "check": {
@@ -938,7 +938,7 @@
       "Rp686.000"
     ],
     "answer": "Rp539.000",
-    "hint": "Jumlahkan banyak barang terjual, lalu kalikan dengan harga.",
+    "hint": "Jumlahkan seluruh banyak barang terjual di tabel, lalu kalikan dengan harga Rp3.500.",
     "explanation": "Terjual 154 buah. 154 × Rp3.500 = Rp539.000.",
     "difficulty": 3,
     "check": {
@@ -960,7 +960,7 @@
       "Rp720.000"
     ],
     "answer": "Rp716.000",
-    "hint": "Jumlahkan banyak barang terjual, lalu kalikan dengan harga.",
+    "hint": "Jumlahkan seluruh banyak barang terjual di tabel, lalu kalikan dengan harga Rp4.000.",
     "explanation": "Terjual 179 buah. 179 × Rp4.000 = Rp716.000.",
     "difficulty": 3,
     "check": {
@@ -982,7 +982,7 @@
       "2%"
     ],
     "answer": "10%",
-    "hint": "Banyak pemilih dibagi seluruh murid, lalu kalikan 100.",
+    "hint": "Lihat batang jeruk pada diagram, lalu baca banyak muridnya dengan teliti.",
     "explanation": "2/20 × 100 = 10%.",
     "difficulty": 3,
     "check": {
@@ -1019,7 +1019,7 @@
       "44%"
     ],
     "answer": "44%",
-    "hint": "Banyak pemilih dibagi seluruh murid, lalu kalikan 100.",
+    "hint": "Lihat batang sepak bola pada diagram, lalu baca banyak muridnya dengan teliti.",
     "explanation": "22/50 × 100 = 44%.",
     "difficulty": 3,
     "check": {
@@ -1056,7 +1056,7 @@
       "20%"
     ],
     "answer": "20%",
-    "hint": "Banyak pemilih dibagi seluruh murid, lalu kalikan 100.",
+    "hint": "Lihat batang renang pada diagram, lalu baca banyak muridnya dengan teliti.",
     "explanation": "4/20 × 100 = 20%.",
     "difficulty": 3,
     "check": {
@@ -1093,7 +1093,7 @@
       "36%"
     ],
     "answer": "36%",
-    "hint": "Banyak pemilih dibagi seluruh murid, lalu kalikan 100.",
+    "hint": "Lihat batang pempek pada diagram, lalu baca banyak muridnya dengan teliti.",
     "explanation": "18/50 × 100 = 36%.",
     "difficulty": 3,
     "check": {

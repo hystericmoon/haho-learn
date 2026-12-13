@@ -19,7 +19,12 @@
     "type": "mcq",
     "prompt": "Sebuah segitiga memiliki alas 10 cm dan tinggi 6 cm. Berapakah luas segitiga tersebut?",
     "audio_text": "Sebuah segitiga memiliki alas sepuluh sentimeter dan tinggi enam sentimeter. Berapa luas segitiga itu?",
-    "options": ["30 cm²", "60 cm²", "16 cm²", "32 cm²"],
+    "options": [
+      "30 cm²",
+      "60 cm²",
+      "16 cm²",
+      "32 cm²"
+    ],
     "answer": "30 cm²",
     "hint": "Jangan lupa dibagi 2! Luas segitiga = 1/2 × alas × tinggi.",
     "explanation": "Luas segitiga = 1/2 × 10 × 6 = 30 cm².",
@@ -45,7 +50,12 @@
     "type": "mcq",
     "prompt": "Sebuah kebun persegi memiliki keliling 36 m. Berapa luas kebun tersebut?",
     "audio_text": "Sebuah kebun berbentuk persegi memiliki keliling tiga puluh enam meter. Berapa meter persegi luasnya?",
-    "options": ["81 m²", "36 m²", "144 m²", "72 m²"],
+    "options": [
+      "81 m²",
+      "36 m²",
+      "144 m²",
+      "72 m²"
+    ],
     "answer": "81 m²",
     "hint": "Cari panjang sisi dulu: keliling dibagi 4 (36 ÷ 4 = 9 m), lalu kalikan sisi × sisi.",
     "explanation": "Sisi = 36 ÷ 4 = 9 m. Luas = 9 × 9 = 81 m².",
@@ -63,5 +73,318 @@
     "hint": "Luas jajar genjang = alas × tinggi.",
     "explanation": "Luas = 14 × 5 = 70 cm².",
     "difficulty": 2
+  },
+  {
+    "id": "mat-C-ukur-01-q6",
+    "skill_id": "mat-C-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Sebuah lapangan berbentuk persegi panjang berukuran panjang 15 m dan lebar 9 m. Berapa luas lapangan itu?",
+    "audio_text": "Lapangan persegi panjang panjangnya lima belas meter dan lebar sembilan meter. Berapa luasnya?",
+    "options": [
+      "135 m²",
+      "48 m²",
+      "125 m²",
+      "145 m²"
+    ],
+    "answer": "135 m²",
+    "hint": "Luas persegi panjang = panjang × lebar, jadi hitung 15 × 9.",
+    "explanation": "Luas lapangan adalah 15 × 9 = 135 m².",
+    "difficulty": 1,
+    "check": {
+      "expr": "15 * 9",
+      "fmt": "unit:m²"
+    }
+  },
+  {
+    "id": "mat-C-ukur-01-q7",
+    "skill_id": "mat-C-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Sebuah taman berbentuk persegi panjang sisinya 14 m. Berapa keliling taman itu?",
+    "audio_text": "Taman berbentuk persegi panjang sisinya empat belas meter. Berapa kelilingnya?",
+    "options": [
+      "56 m",
+      "196 m",
+      "28 m",
+      "42 m"
+    ],
+    "answer": "56 m",
+    "hint": "Keliling persegi = 4 × sisi, jadi hitung 4 × 14.",
+    "explanation": "Keliling taman adalah 4 × 14 = 56 m.",
+    "difficulty": 1,
+    "check": {
+      "expr": "4 * 14",
+      "fmt": "unit:m"
+    }
+  },
+  {
+    "id": "mat-C-ukur-01-q8",
+    "skill_id": "mat-C-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "input",
+    "prompt": "Sebuah segitiga memiliki alas 12 cm dan tinggi 7 cm. Berapa cm² luas segitiga itu (tulis angka saja)?",
+    "audio_text": "Segitiga punya alas dua belas sentimeter dan tinggi tujuh sentimeter. Berapa luasnya?",
+    "options": [],
+    "answer": "42",
+    "hint": "Gunakan rumus luas segitiga: (alas × tinggi) ÷ 2 = (12 × 7) ÷ 2.",
+    "explanation": "Luas segitiga adalah (12 × 7) ÷ 2 = 84 ÷ 2 = 42 cm².",
+    "difficulty": 1,
+    "check": {
+      "expr": "(12 * 7) // 2",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-ukur-01-q9",
+    "skill_id": "mat-C-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Dua sudut pada sebuah segitiga adalah 45° dan 65°. Berapa besar sudut ketiganya?",
+    "audio_text": "Dua sudut pada segitiga adalah empat puluh lima derajat dan enam puluh lima derajat. Berapa sudut ketiganya?",
+    "options": [
+      "70 derajat",
+      "80 derajat",
+      "60 derajat",
+      "75 derajat"
+    ],
+    "answer": "70 derajat",
+    "hint": "Jumlah ketiga sudut segitiga selalu 180°. Jumlahkan 45 + 65 = 110, lalu 180 - 110.",
+    "explanation": "Sudut ketiganya adalah 180 - 110 = 70 derajat.",
+    "difficulty": 1,
+    "check": {
+      "expr": "180 - 45 - 65",
+      "fmt": "unit:derajat"
+    }
+  },
+  {
+    "id": "mat-C-ukur-01-q10",
+    "skill_id": "mat-C-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Dua sudut saling berpelurus membentuk garis lurus (180°). Jika satu sudutnya 125°, berapa besar sudut pelurusnya?",
+    "audio_text": "Dua sudut berpelurus berjumlah seratus delapan puluh derajat. Jika satu sudut seratus dua puluh lima derajat, berapa sudut lainnya?",
+    "options": [
+      "55 derajat",
+      "65 derajat",
+      "45 derajat",
+      "75 derajat"
+    ],
+    "answer": "55 derajat",
+    "hint": "Sudut lurus besarnya 180°, jadi kurangi 180 - 125.",
+    "explanation": "Besar sudut pelurusnya adalah 180 - 125 = 55 derajat.",
+    "difficulty": 2,
+    "check": {
+      "expr": "180 - 125",
+      "fmt": "unit:derajat"
+    }
+  },
+  {
+    "id": "mat-C-ukur-01-q11",
+    "skill_id": "mat-C-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "input",
+    "prompt": "Dua sudut saling berpenyiku membentuk sudut siku-siku (90°). Jika satu sudutnya 38°, berapa derajat sudut penyikunya (tulis angka saja)?",
+    "audio_text": "Dua sudut berpenyiku berjumlah sembilan puluh derajat. Jika satu sudut tiga puluh delapan derajat, berapa sudut lainnya?",
+    "options": [],
+    "answer": "52",
+    "hint": "Sudut siku-siku besarnya 90°, jadi hitung 90 - 38.",
+    "explanation": "Besar sudut penyikunya adalah 90 - 38 = 52 derajat.",
+    "difficulty": 2,
+    "check": {
+      "expr": "90 - 38",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-ukur-01-q12",
+    "skill_id": "mat-C-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Sebuah layang-layang memiliki panjang diagonal 12 cm dan 16 cm. Berapa luas layang-layang itu?",
+    "audio_text": "Layang-layang memiliki diagonal dua belas sentimeter dan enam belas sentimeter. Berapa luasnya?",
+    "options": [
+      "96 cm²",
+      "192 cm²",
+      "56 cm²",
+      "84 cm²"
+    ],
+    "answer": "96 cm²",
+    "hint": "Luas layang-layang = (diagonal 1 × diagonal 2) ÷ 2 = (12 × 16) ÷ 2.",
+    "explanation": "Luas layang-layang adalah (12 × 16) ÷ 2 = 96 cm².",
+    "difficulty": 2,
+    "check": {
+      "expr": "(12 * 16) // 2",
+      "fmt": "unit:cm²"
+    }
+  },
+  {
+    "id": "mat-C-ukur-01-q13",
+    "skill_id": "mat-C-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Sebuah trapesium mempunyai sisi sejajar 10 cm dan 14 cm, serta tinggi 6 cm. Berapa luas trapesium itu?",
+    "audio_text": "Trapesium punya sisi sejajar sepuluh dan empat belas sentimeter dengan tinggi enam sentimeter. Berapa luasnya?",
+    "options": [
+      "72 cm²",
+      "144 cm²",
+      "60 cm²",
+      "84 cm²"
+    ],
+    "answer": "72 cm²",
+    "hint": "Jumlahkan kedua sisi sejajar dulu (10 + 14 = 24), kali tinggi 6 (144), lalu bagi 2.",
+    "explanation": "Luas trapesium adalah (24 × 6) ÷ 2 = 72 cm².",
+    "difficulty": 2,
+    "check": {
+      "expr": "((10 + 14) * 6) // 2",
+      "fmt": "unit:cm²"
+    }
+  },
+  {
+    "id": "mat-C-ukur-01-q14",
+    "skill_id": "mat-C-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "order",
+    "prompt": "Urutkan luas bangun berikut dari TERKECIL ke TERBESAR (dalam cm²): persegi sisi 7 cm, segitiga alas 12 cm tinggi 6 cm, persegi panjang 9 cm × 6 cm, jajar genjang alas 10 cm tinggi 4 cm!",
+    "audio_text": "Urutkan luas 49, 36, 54, dan 40 dari terkecil ke terbesar.",
+    "options": [
+      "49",
+      "36",
+      "54",
+      "40"
+    ],
+    "answer": "36,40,49,54",
+    "hint": "Hitung tiap luas: segitiga 36, jajar genjang 40, persegi 49, dan persegi panjang 54.",
+    "explanation": "Urutan luas dari terkecil adalah 36, 40, 49, 54 cm².",
+    "difficulty": 2,
+    "check": {
+      "expr": "sorted_asc([7 * 7, (12 * 6) // 2, 9 * 6, 10 * 4])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-C-ukur-01-q15",
+    "skill_id": "mat-C-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "match",
+    "prompt": "Pasangkan bangun datar di kiri dengan luasnya di kanan!",
+    "audio_text": "Pasangkan bangun datar di kiri dengan luasnya di kanan.",
+    "options": [
+      "Persegi sisi 8 cm=64 cm²",
+      "Segitiga alas 14 cm, tinggi 6 cm=42 cm²",
+      "Persegi panjang 12 cm × 5 cm=60 cm²"
+    ],
+    "answer": "Persegi sisi 8 cm=64 cm²|Segitiga alas 14 cm, tinggi 6 cm=42 cm²|Persegi panjang 12 cm × 5 cm=60 cm²",
+    "hint": "Hitung masing-masing: 8 × 8 = 64, (14 × 6) ÷ 2 = 42, dan 12 × 5 = 60.",
+    "explanation": "Pasangan yang benar: 64 cm², 42 cm², dan 60 cm².",
+    "difficulty": 2,
+    "check": {
+      "expr": "\"Persegi sisi 8 cm=64 cm²|Segitiga alas 14 cm, tinggi 6 cm=42 cm²|Persegi panjang 12 cm × 5 cm=60 cm²\"",
+      "fmt": "text"
+    }
+  },
+  {
+    "id": "mat-C-ukur-01-q16",
+    "skill_id": "mat-C-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Luas sebuah segitiga adalah 54 cm² dan panjang alasnya 12 cm. Berapa tinggi segitiga tersebut?",
+    "audio_text": "Luas segitiga lima puluh empat sentimeter persegi dan alasnya dua belas sentimeter. Berapa tingginya?",
+    "options": [
+      "9 cm",
+      "4,5 cm",
+      "8 cm",
+      "12 cm"
+    ],
+    "answer": "9 cm",
+    "hint": "Karena Luas = (alas × tinggi) ÷ 2, maka tinggi = (2 × 54) ÷ 12 = 108 ÷ 12.",
+    "explanation": "Tinggi segitiga adalah (2 × 54) ÷ 12 = 9 cm.",
+    "difficulty": 2,
+    "check": {
+      "expr": "(54 * 2) // 12",
+      "fmt": "unit:cm"
+    }
+  },
+  {
+    "id": "mat-C-ukur-01-q17",
+    "skill_id": "mat-C-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "input",
+    "prompt": "Keliling sebuah persegi panjang adalah 50 cm dan panjangnya 16 cm. Berapa cm² luas persegi panjang itu (tulis angka saja)?",
+    "audio_text": "Keliling persegi panjang lima puluh sentimeter dan panjangnya enam belas sentimeter. Berapa sentimeter persegi luasnya?",
+    "options": [],
+    "answer": "144",
+    "hint": "Cari lebar dulu: setengah keliling 50 ÷ 2 = 25, maka lebar = 25 - 16 = 9 cm. Lalu hitung 16 × 9.",
+    "explanation": "Lebar = 9 cm, sehingga luasnya 16 × 9 = 144 cm².",
+    "difficulty": 3,
+    "check": {
+      "expr": "16 * (50 // 2 - 16)",
+      "fmt": "int"
+    }
+  },
+  {
+    "id": "mat-C-ukur-01-q18",
+    "skill_id": "mat-C-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "mcq",
+    "prompt": "Pada segitiga sama kaki, sudut puncaknya 40°. Berapa besar masing-masing sudut alasnya?",
+    "audio_text": "Segitiga sama kaki punya sudut puncak empat puluh derajat. Berapa besar masing-masing sudut alasnya?",
+    "options": [
+      "70 derajat",
+      "140 derajat",
+      "65 derajat",
+      "80 derajat"
+    ],
+    "answer": "70 derajat",
+    "hint": "Sisa sudut untuk kedua alas adalah 180 - 40 = 140°. Karena sama besar, bagi 140 dengan 2.",
+    "explanation": "Masing-masing sudut alas besarnya (180 - 40) ÷ 2 = 70 derajat.",
+    "difficulty": 3,
+    "check": {
+      "expr": "(180 - 40) // 2",
+      "fmt": "unit:derajat"
+    }
+  },
+  {
+    "id": "mat-C-ukur-01-q19",
+    "skill_id": "mat-C-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "order",
+    "prompt": "Urutkan keliling bangun berikut dari TERBESAR ke TERKECIL (dalam cm): persegi sisi 13 cm, persegi panjang 18 cm × 10 cm, segitiga sama sisi 15 cm, persegi panjang 14 cm × 11 cm!",
+    "audio_text": "Urutkan keliling 52, 56, 45, dan 50 dari terbesar ke terkecil.",
+    "options": [
+      "52",
+      "56",
+      "45",
+      "50"
+    ],
+    "answer": "56,52,50,45",
+    "hint": "Hitung kelilingnya: 2 × (18 + 10) = 56, 4 × 13 = 52, 2 × (14 + 11) = 50, dan 3 × 15 = 45.",
+    "explanation": "Urutan keliling dari terbesar adalah 56, 52, 50, 45 cm.",
+    "difficulty": 3,
+    "check": {
+      "expr": "sorted_desc([4 * 13, 2 * (18 + 10), 3 * 15, 2 * (14 + 11)])",
+      "fmt": "list"
+    }
+  },
+  {
+    "id": "mat-C-ukur-01-q20",
+    "skill_id": "mat-C-ukur-01-s1",
+    "cp_ref": "046/H/KR/2025:mat-C-pengukuran",
+    "type": "match",
+    "prompt": "Pasangkan bangun datar di kiri dengan kelilingnya di kanan!",
+    "audio_text": "Pasangkan bangun datar di kiri dengan kelilingnya di kanan.",
+    "options": [
+      "Persegi luas 49 cm²=28 cm",
+      "Persegi panjang 15 cm × 7 cm=44 cm",
+      "Segitiga sisi 9, 12, 15 cm=36 cm"
+    ],
+    "answer": "Persegi luas 49 cm²=28 cm|Persegi panjang 15 cm × 7 cm=44 cm|Segitiga sisi 9, 12, 15 cm=36 cm",
+    "hint": "Persegi luas 49 punya sisi 7 (keliling 4 × 7 = 28), 2 × (15 + 7) = 44, dan 9 + 12 + 15 = 36.",
+    "explanation": "Pasangan yang benar: 28 cm, 44 cm, dan 36 cm.",
+    "difficulty": 3,
+    "check": {
+      "expr": "\"Persegi luas 49 cm²=28 cm|Persegi panjang 15 cm × 7 cm=44 cm|Segitiga sisi 9, 12, 15 cm=36 cm\"",
+      "fmt": "text"
+    }
   }
 ]

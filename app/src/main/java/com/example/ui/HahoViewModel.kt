@@ -12,22 +12,33 @@ import com.example.data.AdventureEngine
 import com.example.data.AdventureStop
 import com.example.data.AnswerNormalizer
 import com.example.data.CurriculumRepository
+import com.example.data.DailyMissionEngine
 import com.example.data.DynamicQuestionEngine
+import com.example.data.FlashcardDeck
+import com.example.data.FlashcardDeckCatalog
+import com.example.data.FlashcardItem
 import com.example.data.NusantaraSticker
 import com.example.data.PhonicsCard
 import com.example.data.PhonicsEngine
 import com.example.data.PhonicsMode
 import com.example.data.SchoolType
+import com.example.data.ScrapbookCatalog
+import com.example.data.ScrapbookPlacement
 import com.example.data.SpacedRepetitionScheduler
+import com.example.data.SpeakingPhrase
+import com.example.data.StudyCardCatalog
 import com.example.data.SubjectKey
+import com.example.data.TracingCharacter
 import com.example.data.cloud.CloudChildProfileDoc
 import com.example.data.cloud.CloudSkillMasteryDoc
 import com.example.data.cloud.CloudSyncRepository
 import com.example.data.cloud.CloudTopicProgressDoc
 import com.example.data.cloud.CloudSyncStatus
 import com.example.data.local.ChildProfileEntity
+import com.example.data.local.DailyMissionLogEntity
 import com.example.data.local.PinSecurity
 import com.example.data.local.LearnerProfileEntity
+import com.example.data.local.MistakeItemEntity
 import com.example.data.local.PortfolioEntryEntity
 import com.example.data.local.SkillMasteryEntity
 import com.example.data.local.TopicProgressEntity
@@ -40,6 +51,7 @@ import com.example.data.model.ReadingLesson
 import com.example.data.model.ScenarioChoice
 import com.example.data.model.ScenarioLesson
 import com.example.data.model.ScenarioStep
+import com.example.data.model.StudyCard
 import com.example.data.update.ApkDownloadState
 import com.example.data.update.AppUpdateManager
 import com.example.data.update.UpdateCheckResult
@@ -71,6 +83,11 @@ enum class AppScreen {
     SCENARIO,
     CREATE_REFLECT,
     PHONICS,
+    FLASHCARDS,
+    TRACING,
+    SPEAKING,
+    SCRAPBOOK,
+    COPLAY,
     PARENT_PIN_GATE,
     PARENT_DASHBOARD
 }
@@ -131,6 +148,14 @@ data class HomeUiState(
     val progressByTopic: Map<String, TopicProgressEntity> = emptyMap(),
     val masteryBySkill: Map<String, SkillMasteryEntity> = emptyMap(),
     val dueReviewSkills: List<SkillMasteryEntity> = emptyList(),
+    val mistakeCount: Int = 0,
+    val dailyMissionCompletedToday: Boolean = false,
+    val dailyStreakDays: Int = 0,
+    val flashcardDecks: List<FlashcardDeck> = emptyList(),
+    val scrapbookSceneId: String = "kebun",
+    val scrapbookPlacements: List<ScrapbookPlacement> = emptyList(),
+    val pinnedTopicIds: Set<String> = emptySet(),
+    val pinnedTopics: List<UpcomingTopicItem> = emptyList(),
     val portfolioEntries: List<PortfolioEntryEntity> = emptyList(),
     val subjectProgressMap: Map<SubjectKey, Pair<Int, Int>> = emptyMap(),
     val adventureChapters: List<AdventureChapter> = emptyList(),
@@ -188,8 +213,13 @@ data class PracticeUiState(
     val elementName: String = "",
     val fase: String = "A",
     val isSpacedReview: Boolean = false,
-    /** Spaced review mixes subjects: item id to its own subject (voice language). */
+    val isDailyMission: Boolean = false,
+    val isMistakeReview: Boolean = false,
+    /** Spaced review / daily mission mixes subjects: item id to its own subject (voice language). */
     val itemSubjects: Map<String, SubjectKey> = emptyMap(),
+    val studyCards: List<StudyCard> = emptyList(),
+    val showLearnFirst: Boolean = false,
+    val showScratchpad: Boolean = false,
     val items: List<PracticeItem> = emptyList(),
     val originalItemCount: Int = 0,
     val currentIndex: Int = 0,
@@ -251,6 +281,7 @@ data class ReadingUiState(
 }
 
 data class ScenarioUiState(
+    val subject: SubjectKey = SubjectKey.PANCASILA,
     val topic: CurriculumTopic? = null,
     val elementId: String = "",
     val fase: String = "A",
@@ -365,15 +396,19 @@ class HahoViewModel(
                 combine(
                     repository.observeProgressForChild(childId),
                     repository.observeSkillMasteryForChild(childId),
-                    repository.observePortfolioForChild(childId)
-                ) { progressList, masteryList, portfolio ->
+                    repository.observePortfolioForChild(childId),
+                    repository.observeMistakesForChild(childId),
+                    repository.observeDailyMissionsForChild(childId)
+                ) { progressList, masteryList, portfolio, mistakes, dailyLogs ->
                     HouseholdSnapshot(
                         profile = profile,
                         children = children,
                         activeChild = activeChild,
                         progressList = progressList,
                         masteryList = masteryList,
-                        portfolio = portfolio
+                        portfolio = portfolio,
+                        mistakes = mistakes,
+                        dailyLogs = dailyLogs
                     )
                 }
             }.collect { snap ->
@@ -384,6 +419,9 @@ class HahoViewModel(
                 val progressMap = snap.progressList.associateBy { it.topicId }
                 val masteryMap = snap.masteryList.associateBy { it.skillId }
                 val dueSkills = SpacedRepetitionScheduler.getDueSkills(snap.masteryList, fase = fase)
+                val faseMistakes = DailyMissionEngine.prioritizeMistakes(snap.mistakes, fase, limit = 50)
+                val missionDoneToday = DailyMissionEngine.isCompletedToday(snap.dailyLogs)
+                val streakDays = DailyMissionEngine.computeStreakDays(snap.dailyLogs)
 
                 val currentScreen = _homeState.value.screen
                 val inActivity = currentScreen == AppScreen.PRACTICE ||
@@ -391,6 +429,11 @@ class HahoViewModel(
                     currentScreen == AppScreen.SCENARIO ||
                     currentScreen == AppScreen.CREATE_REFLECT ||
                     currentScreen == AppScreen.PHONICS ||
+                    currentScreen == AppScreen.FLASHCARDS ||
+                    currentScreen == AppScreen.TRACING ||
+                    currentScreen == AppScreen.SPEAKING ||
+                    currentScreen == AppScreen.SCRAPBOOK ||
+                    currentScreen == AppScreen.COPLAY ||
                     currentScreen == AppScreen.PARENT_PIN_GATE ||
                     currentScreen == AppScreen.PARENT_DASHBOARD
 
@@ -411,6 +454,9 @@ class HahoViewModel(
                 val arabicOn = activeChild?.arabicEnabled ?: false
                 val bainaYadaikOn = activeChild?.let { isBainaYadaikEnabledFor(it.cloudKey) } ?: false
                 val activeBuddy = activeChild?.let { paperBuddyFor(it.cloudKey) } ?: PaperBuddy.ORIGAMI_BOAT
+                val scrapbookScene = activeChild?.let { scrapbookSceneFor(it.cloudKey) } ?: "kebun"
+                val scrapbookItems = activeChild?.let { scrapbookPlacementsFor(it.cloudKey) } ?: emptyList()
+                val pinnedIds = activeChild?.let { pinnedTopicIdsFor(it.cloudKey) } ?: emptySet()
                 val schoolType = SchoolType.fromId(activeChild?.schoolType).id
                 val effectiveSubject = if (_homeState.value.activeSubject.isAvailableIn(
                         fase, paiApproved, arabicOn, schoolType, bainaYadaikOn
@@ -437,6 +483,17 @@ class HahoViewModel(
                         progressByTopic = progressMap,
                         masteryBySkill = masteryMap,
                         dueReviewSkills = dueSkills,
+                        mistakeCount = faseMistakes.size,
+                        dailyMissionCompletedToday = missionDoneToday,
+                        dailyStreakDays = streakDays,
+                        flashcardDecks = FlashcardDeckCatalog.decksFor(
+                            kelas = kelas.coerceIn(1, 6),
+                            arabicEnabled = arabicOn,
+                            bainaYadaikEnabled = bainaYadaikOn
+                        ),
+                        scrapbookSceneId = scrapbookScene,
+                        scrapbookPlacements = scrapbookItems,
+                        pinnedTopicIds = pinnedIds,
                         portfolioEntries = snap.portfolio,
                         parentPinHash = profile?.parentPinHash,
                         paiParentApproved = paiApproved,
@@ -461,6 +518,7 @@ class HahoViewModel(
                         schoolType = schoolType,
                         progressMap = progressMap
                     )
+                    refreshPinnedTopics(fase, paiApproved, arabicOn, schoolType, bainaYadaikOn, pinnedIds)
                 }
 
                 if (currentScreen == AppScreen.PARENT_DASHBOARD && kelas in 1..6) {
@@ -1358,6 +1416,8 @@ class HahoViewModel(
             val firstItem = items.first()
             val skillId = topic.skills.firstOrNull()?.id.orEmpty()
             val currentMastery = _homeState.value.masteryBySkill[skillId]?.masteryPercent ?: 0
+            val studyCards = StudyCardCatalog.cardsForTopic(subject, topic, elementName)
+            val isFirstTime = (_homeState.value.progressByTopic[topic.id]?.completedCount ?: 0) == 0
 
             _practiceState.value = PracticeUiState(
                 subject = subject,
@@ -1366,6 +1426,11 @@ class HahoViewModel(
                 elementName = elementName,
                 fase = fase,
                 isSpacedReview = false,
+                isDailyMission = false,
+                isMistakeReview = false,
+                studyCards = studyCards,
+                showLearnFirst = studyCards.isNotEmpty() && isFirstTime,
+                showScratchpad = false,
                 items = items,
                 originalItemCount = items.size,
                 currentIndex = 0,
@@ -1374,9 +1439,471 @@ class HahoViewModel(
             )
             _homeState.update { it.copy(screen = AppScreen.PRACTICE) }
             val isEnglish = subject == SubjectKey.BINGGRIS
-            if (_homeState.value.autoReadEnabled) {
+            if (_homeState.value.autoReadEnabled && !_practiceState.value.showLearnFirst) {
                 speakItem(firstItem, isEnglish)
             }
+        }
+    }
+
+    /**
+     * Launches the 1-tap 5-minute Daily Mission ("Misi Harian"):
+     * blends up to 2 mistake items, up to 2 spaced-repetition reviews, and fresh grade-level questions.
+     */
+    fun startDailyMission() {
+        val state = _homeState.value
+        viewModelScope.launch {
+            try {
+                val allCurricula = repository.loadAllCurriculaForFase(
+                    fase = state.activeFase,
+                    includePai = state.paiParentApproved,
+                    includeArabic = state.arabicEnabled,
+                    schoolType = state.schoolType,
+                    includeBainaYadaik = state.bainaYadaikEnabled
+                )
+                val collected = mutableListOf<PracticeItem>()
+                val usedIds = mutableSetOf<String>()
+                val itemSubjects = mutableMapOf<String, SubjectKey>()
+                val targetKelas = state.selectedKelas.coerceIn(1, 6)
+
+                // 1. Pull up to 2 items from the Mistake Pocket
+                val mistakes = DailyMissionEngine.prioritizeMistakes(
+                    repository.getMistakesForChildOnce(state.activeChildId),
+                    state.activeFase,
+                    limit = DailyMissionEngine.MAX_MISTAKE_SLOTS
+                )
+                for (m in mistakes) {
+                    val subj = SubjectKey.entries.firstOrNull { it.id == m.subject } ?: continue
+                    val cur = allCurricula[subj] ?: continue
+                    val topic = cur.elements.flatMap { it.topics }.firstOrNull { it.id == m.topicId }
+                        ?: cur.elements.flatMap { it.topics }.firstOrNull { it.primaryActivityType == "drill" }
+                        ?: continue
+                    if (topic.primaryActivityType != "drill") continue
+                    val bundled = runCatching { repository.loadTopicItems(subj.id, topic.itemsFile) }.getOrDefault(emptyList())
+                    val match = bundled.firstOrNull { it.id == m.itemId } ?: bundled.firstOrNull()
+                    if (match != null && usedIds.add(match.id)) {
+                        collected += match
+                        itemSubjects[match.id] = subj
+                    }
+                }
+
+                // 2. Pull up to 2 items from due Spaced-Repetition skills
+                val dueSkillIds = state.dueReviewSkills.take(4).map { it.skillId }.toSet()
+                var addedReviews = 0
+                for ((subj, cur) in allCurricula) {
+                    if (addedReviews >= DailyMissionEngine.MAX_REVIEW_SLOTS) break
+                    for (topic in cur.elements.flatMap { it.topics }) {
+                        if (topic.primaryActivityType != "drill") continue
+                        if (topic.skills.none { it.id in dueSkillIds }) continue
+                        val bundled = runCatching { repository.loadTopicItems(subj.id, topic.itemsFile) }.getOrDefault(emptyList())
+                        val picked = DynamicQuestionEngine.prepareSessionItems(subj, topic, bundled)
+                            .firstOrNull { it.id !in usedIds }
+                        if (picked != null && usedIds.add(picked.id)) {
+                            collected += picked
+                            itemSubjects[picked.id] = subj
+                            addedReviews++
+                            if (addedReviews >= DailyMissionEngine.MAX_REVIEW_SLOTS) break
+                        }
+                    }
+                }
+
+                // 3. Fill remaining slots up to 6 from fresh current-grade drill topics across subjects
+                val candidateTopics = allCurricula.entries.flatMap { (subj, cur) ->
+                    cur.elements.flatMap { el -> el.topics.map { subj to it } }
+                }.filter { (_, t) -> t.primaryActivityType == "drill" }
+                    .sortedWith(
+                        compareByDescending<Pair<SubjectKey, CurriculumTopic>> { it.second.kelas == targetKelas }
+                            .thenBy { state.progressByTopic[it.second.id]?.completedCount ?: 0 }
+                    )
+
+                for ((subj, topic) in candidateTopics) {
+                    if (collected.size >= DailyMissionEngine.TARGET_SESSION_SIZE) break
+                    val bundled = runCatching { repository.loadTopicItems(subj.id, topic.itemsFile) }.getOrDefault(emptyList())
+                    val fresh = DynamicQuestionEngine.prepareSessionItems(subj, topic, bundled)
+                    for (it in fresh) {
+                        if (usedIds.add(it.id)) {
+                            collected += it
+                            itemSubjects[it.id] = subj
+                            break
+                        }
+                    }
+                }
+
+                val missionItems = collected.take(DailyMissionEngine.TARGET_SESSION_SIZE)
+                if (missionItems.isEmpty()) {
+                    showHomeNotice(TOPIC_UNAVAILABLE_NOTICE)
+                    return@launch
+                }
+                val firstItem = missionItems.first()
+                val primarySubject = itemSubjects[firstItem.id] ?: state.activeSubject
+                val syntheticTopic = CurriculumTopic(
+                    id = "daily-mission-${state.activeFase}",
+                    title = "Misi Harian (5 Menit)",
+                    kelas = targetKelas,
+                    order = 0,
+                    skills = listOf(
+                        com.example.data.model.CurriculumSkill(
+                            id = "daily-mission-skill",
+                            desc = "Campuran singkat soal ulangan dan materi baru setiap hari",
+                            activityType = "drill"
+                        )
+                    ),
+                    itemsFile = ""
+                )
+                _practiceState.value = PracticeUiState(
+                    subject = primarySubject,
+                    topic = syntheticTopic,
+                    elementId = "daily_mission",
+                    elementName = "Misi Harian",
+                    fase = state.activeFase,
+                    isSpacedReview = true,
+                    isDailyMission = true,
+                    isMistakeReview = false,
+                    itemSubjects = itemSubjects,
+                    items = missionItems,
+                    originalItemCount = missionItems.size,
+                    currentIndex = 0,
+                    latestMasteryPercent = 0,
+                    shuffledRightOptions = extractShuffledRightOptions(firstItem)
+                )
+                _homeState.update { it.copy(screen = AppScreen.PRACTICE) }
+                if (_homeState.value.autoReadEnabled) {
+                    speakItem(firstItem, itemSubjects[firstItem.id] == SubjectKey.BINGGRIS)
+                }
+            } catch (e: CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                Log.w("HahoTopic", "Gagal membuka Misi Harian", e)
+                showHomeNotice(TOPIC_UNAVAILABLE_NOTICE)
+            }
+        }
+    }
+
+    /**
+     * Launches the gentle Mistake Pocket review ("Yuk Coba Lagi") for items the child previously missed.
+     */
+    fun startMistakePocketReview() {
+        val state = _homeState.value
+        viewModelScope.launch {
+            try {
+                val mistakes = DailyMissionEngine.prioritizeMistakes(
+                    repository.getMistakesForChildOnce(state.activeChildId),
+                    state.activeFase,
+                    limit = DailyMissionEngine.TARGET_SESSION_SIZE
+                )
+                if (mistakes.isEmpty()) return@launch
+
+                val allCurricula = repository.loadAllCurriculaForFase(
+                    fase = state.activeFase,
+                    includePai = state.paiParentApproved,
+                    includeArabic = state.arabicEnabled,
+                    schoolType = state.schoolType,
+                    includeBainaYadaik = state.bainaYadaikEnabled
+                )
+                val collected = mutableListOf<PracticeItem>()
+                val usedIds = mutableSetOf<String>()
+                val itemSubjects = mutableMapOf<String, SubjectKey>()
+
+                for (m in mistakes) {
+                    val subj = SubjectKey.entries.firstOrNull { it.id == m.subject } ?: continue
+                    val cur = allCurricula[subj] ?: continue
+                    val topic = cur.elements.flatMap { it.topics }.firstOrNull { it.id == m.topicId }
+                        ?: cur.elements.flatMap { it.topics }.firstOrNull { it.primaryActivityType == "drill" }
+                        ?: continue
+                    if (topic.primaryActivityType != "drill") continue
+                    val bundled = runCatching { repository.loadTopicItems(subj.id, topic.itemsFile) }.getOrDefault(emptyList())
+                    val match = bundled.firstOrNull { it.id == m.itemId } ?: bundled.firstOrNull()
+                    if (match != null && usedIds.add(match.id)) {
+                        collected += match
+                        itemSubjects[match.id] = subj
+                    }
+                }
+                if (collected.isEmpty()) {
+                    showHomeNotice("Semua catatan latihanmu sudah beres! Masyaallah!")
+                    return@launch
+                }
+                val firstItem = collected.first()
+                val primarySubject = itemSubjects[firstItem.id] ?: state.activeSubject
+                val syntheticTopic = CurriculumTopic(
+                    id = "mistake-pocket-${state.activeFase}",
+                    title = "Yuk Coba Lagi (${collected.size} Soal)",
+                    kelas = state.selectedKelas.coerceIn(1, 6),
+                    order = 0,
+                    skills = listOf(
+                        com.example.data.model.CurriculumSkill(
+                            id = "mistake-pocket-skill",
+                            desc = "Menaklukkan kembali soal yang kemarin sempat keliru",
+                            activityType = "drill"
+                        )
+                    ),
+                    itemsFile = ""
+                )
+                _practiceState.value = PracticeUiState(
+                    subject = primarySubject,
+                    topic = syntheticTopic,
+                    elementId = "mistake_pocket",
+                    elementName = "Yuk Coba Lagi",
+                    fase = state.activeFase,
+                    isSpacedReview = true,
+                    isDailyMission = false,
+                    isMistakeReview = true,
+                    itemSubjects = itemSubjects,
+                    items = collected,
+                    originalItemCount = collected.size,
+                    currentIndex = 0,
+                    latestMasteryPercent = 0,
+                    shuffledRightOptions = extractShuffledRightOptions(firstItem)
+                )
+                _homeState.update { it.copy(screen = AppScreen.PRACTICE) }
+                if (_homeState.value.autoReadEnabled) {
+                    speakItem(firstItem, itemSubjects[firstItem.id] == SubjectKey.BINGGRIS)
+                }
+            } catch (e: CancellationException) {
+                throw e
+            } catch (e: Exception) {
+                Log.w("HahoTopic", "Gagal membuka Yuk Coba Lagi", e)
+                showHomeNotice(TOPIC_UNAVAILABLE_NOTICE)
+            }
+        }
+    }
+
+    fun dismissLearnFirst() {
+        speaker.stop()
+        _practiceState.update { it.copy(showLearnFirst = false) }
+        val st = _practiceState.value
+        val item = st.currentItem ?: return
+        if (_homeState.value.autoReadEnabled) {
+            speakItem(item, isEnglishItem(st, item))
+        }
+    }
+
+    fun openLearnFirst() {
+        speaker.stop()
+        if (_practiceState.value.studyCards.isNotEmpty()) {
+            _practiceState.update { it.copy(showLearnFirst = true) }
+        }
+    }
+
+    fun toggleScratchpad() {
+        _practiceState.update { it.copy(showScratchpad = !it.showScratchpad) }
+    }
+
+    fun speakStudyCard(text: String) {
+        speaker.speak(SpeechUnits.option(text, SpeechUnits.ID))
+    }
+
+    // --- Flip Flashcard Studio ("Kartu Hafalan") ---
+
+    fun openFlashcards() {
+        speaker.stop()
+        _homeState.update { it.copy(screen = AppScreen.FLASHCARDS) }
+    }
+
+    fun speakFlashcard(card: FlashcardItem) {
+        val lang = when (card.audioLang) {
+            "en" -> SpeechUnits.EN
+            "ar" -> SpeechUnits.AR
+            else -> SpeechUnits.ID
+        }
+        speaker.speak(SpeechUnits.option(card.audioText, lang))
+    }
+
+    fun onFlashcardDeckMastered(@Suppress("UNUSED_PARAMETER") deck: FlashcardDeck) {
+        viewModelScope.launch {
+            val childId = _homeState.value.activeChildId
+            repository.awardBonusStars(childId, 1)
+            pushChildAndHouseholdInBackground(childId)
+        }
+    }
+
+    // --- Wave 2 Studios: Tracing, Speaking, Scrapbook, Co-Play, Exam Pinning & Weekly Worksheet ---
+
+    private fun scrapbookSceneFor(cloudKey: Long): String =
+        audioPrefs.getString("scrapbook_scene_$cloudKey", "kebun").orEmpty().ifBlank { "kebun" }
+
+    private fun scrapbookPlacementsFor(cloudKey: Long): List<ScrapbookPlacement> =
+        ScrapbookCatalog.decodePlacements(audioPrefs.getString("scrapbook_items_$cloudKey", null))
+
+    private fun pinnedTopicIdsFor(cloudKey: Long): Set<String> =
+        audioPrefs.getStringSet("pinned_topics_$cloudKey", emptySet()).orEmpty().toSet()
+
+    private fun refreshPinnedTopics(
+        fase: String,
+        paiApproved: Boolean,
+        arabicEnabled: Boolean,
+        schoolType: String,
+        bainaYadaikEnabled: Boolean,
+        pinnedIds: Set<String>
+    ) {
+        if (pinnedIds.isEmpty()) {
+            _homeState.update { it.copy(pinnedTopics = emptyList()) }
+            return
+        }
+        viewModelScope.launch {
+            try {
+                val allCurricula = repository.loadAllCurriculaForFase(
+                    fase = fase,
+                    includePai = paiApproved,
+                    includeArabic = arabicEnabled,
+                    schoolType = schoolType,
+                    includeBainaYadaik = bainaYadaikEnabled
+                )
+                val resolved = mutableListOf<UpcomingTopicItem>()
+                for ((subj, cur) in allCurricula) {
+                    for (el in cur.elements) {
+                        for (t in el.topics) {
+                            if (t.id in pinnedIds) {
+                                resolved += UpcomingTopicItem(subj, el.id, el.name, t)
+                            }
+                        }
+                    }
+                }
+                _homeState.update { it.copy(pinnedTopics = resolved) }
+            } catch (_: Exception) {
+            }
+        }
+    }
+
+    fun togglePinnedTopic(topicId: String) {
+        val st = _homeState.value
+        val activeChild = st.childProfiles.firstOrNull { it.id == st.activeChildId } ?: return
+        val current = pinnedTopicIdsFor(activeChild.cloudKey).toMutableSet()
+        if (topicId in current) {
+            current.remove(topicId)
+        } else {
+            if (current.size >= 3) {
+                current.remove(current.first())
+            }
+            current.add(topicId)
+        }
+        audioPrefs.edit().putStringSet("pinned_topics_${activeChild.cloudKey}", current).apply()
+        _homeState.update { it.copy(pinnedTopicIds = current) }
+        refreshPinnedTopics(
+            fase = st.activeFase,
+            paiApproved = st.paiParentApproved,
+            arabicEnabled = st.arabicEnabled,
+            schoolType = st.schoolType,
+            bainaYadaikEnabled = st.bainaYadaikEnabled,
+            pinnedIds = current
+        )
+    }
+
+    fun openTracing() {
+        speaker.stop()
+        _homeState.update { it.copy(screen = AppScreen.TRACING) }
+    }
+
+    fun speakTracingCharacter(ch: TracingCharacter) {
+        val lang = if (ch.audioLang == "ar") SpeechUnits.AR else SpeechUnits.ID
+        speaker.speak(SpeechUnits.option(ch.audioText, lang))
+    }
+
+    fun openSpeaking() {
+        speaker.stop()
+        _homeState.update { it.copy(screen = AppScreen.SPEAKING) }
+    }
+
+    fun speakSpeakingPhrase(phrase: SpeakingPhrase) {
+        val lang = when (phrase.audioLang) {
+            "en" -> SpeechUnits.EN
+            "ar" -> SpeechUnits.AR
+            else -> SpeechUnits.ID
+        }
+        speaker.speak(SpeechUnits.option(phrase.text, lang))
+    }
+
+    fun awardStudioStar() {
+        viewModelScope.launch {
+            val childId = _homeState.value.activeChildId
+            repository.awardBonusStars(childId, 1)
+            pushChildAndHouseholdInBackground(childId)
+        }
+    }
+
+    fun openScrapbook() {
+        speaker.stop()
+        _homeState.update { it.copy(screen = AppScreen.SCRAPBOOK) }
+    }
+
+    fun selectScrapbookScene(sceneId: String) {
+        val st = _homeState.value
+        val activeChild = st.childProfiles.firstOrNull { it.id == st.activeChildId } ?: return
+        audioPrefs.edit().putString("scrapbook_scene_${activeChild.cloudKey}", sceneId).apply()
+        _homeState.update { it.copy(scrapbookSceneId = sceneId) }
+    }
+
+    fun updateScrapbookPlacements(placements: List<ScrapbookPlacement>) {
+        val st = _homeState.value
+        val activeChild = st.childProfiles.firstOrNull { it.id == st.activeChildId } ?: return
+        audioPrefs.edit().putString("scrapbook_items_${activeChild.cloudKey}", ScrapbookCatalog.encodePlacements(placements)).apply()
+        _homeState.update { it.copy(scrapbookPlacements = placements) }
+    }
+
+    fun openCoPlay() {
+        speaker.stop()
+        returnToParentAfterActivity = _homeState.value.screen == AppScreen.PARENT_DASHBOARD
+        _homeState.update { it.copy(screen = AppScreen.COPLAY) }
+    }
+
+    fun speakCoPlayText(text: String) {
+        speaker.speak(SpeechUnits.option(text, SpeechUnits.ID))
+    }
+
+    fun launchPinnedTopic(item: UpcomingTopicItem) {
+        val fase = _homeState.value.activeFase
+        _homeState.update { it.copy(activeSubject = item.subject) }
+        if (loadedKey != "${item.subject.id}_$fase") {
+            loadCurriculum(item.subject, fase)
+        }
+        when (item.topic.primaryActivityType) {
+            "read" -> startReadingLesson(item.subject, item.topic, item.elementId, fase)
+            "scenario" -> startScenarioLesson(item.subject, item.topic, item.elementId, fase)
+            "create", "reflect" -> startCreateLesson(item.subject, item.topic, item.elementId, fase)
+            else -> startDrillPractice(item.subject, item.topic, item.elementId, item.elementName, fase)
+        }
+    }
+
+    fun printCustomWeeklyWorksheet(onReady: (List<Pair<String, String>>) -> Unit) {
+        val st = _homeState.value
+        viewModelScope.launch {
+            val out = mutableListOf<Pair<String, String>>()
+            try {
+                val allCurricula = repository.loadAllCurriculaForFase(
+                    fase = st.activeFase,
+                    includePai = st.paiParentApproved,
+                    includeArabic = st.arabicEnabled,
+                    schoolType = st.schoolType,
+                    includeBainaYadaik = st.bainaYadaikEnabled
+                )
+                val mistakes = DailyMissionEngine.prioritizeMistakes(
+                    repository.getMistakesForChildOnce(st.activeChildId),
+                    st.activeFase,
+                    limit = 4
+                )
+                for (m in mistakes) {
+                    val subj = SubjectKey.entries.firstOrNull { it.id == m.subject } ?: continue
+                    val topic = allCurricula[subj]?.elements?.flatMap { it.topics }
+                        ?.firstOrNull { it.id == m.topicId && it.primaryActivityType == "drill" } ?: continue
+                    val items = runCatching { repository.loadTopicItems(subj.id, topic.itemsFile) }.getOrDefault(emptyList())
+                    val found = items.firstOrNull { it.id == m.itemId } ?: items.firstOrNull()
+                    if (found != null) out += (found.prompt to found.answer)
+                }
+                val prioritizedTopics = st.pinnedTopics.map { it.subject to it.topic } +
+                    allCurricula.entries.flatMap { (s, c) -> c.elements.flatMap { e -> e.topics.map { s to it } } }
+                        .filter { (_, t) -> t.primaryActivityType == "drill" && t.kelas == st.selectedKelas.coerceIn(1, 6) }
+                for ((subj, topic) in prioritizedTopics) {
+                    if (out.size >= 8) break
+                    val items = runCatching { repository.loadTopicItems(subj.id, topic.itemsFile) }.getOrDefault(emptyList())
+                    items.firstOrNull { p -> out.none { it.first == p.prompt } }?.let {
+                        out += (it.prompt to it.answer)
+                    }
+                }
+            } catch (_: Exception) {
+            }
+            if (out.isEmpty()) {
+                out += ("12 + 8 = ..." to "20")
+                out += ("Sebutkan 3 contoh sikap jujur di sekolah!" to "Mengembalikan barang temuan, berkata benar, tidak menyontek")
+            }
+            onReady(out.take(8))
         }
     }
 
@@ -1478,7 +2005,12 @@ class HahoViewModel(
             screen == AppScreen.READING ||
             screen == AppScreen.SCENARIO ||
             screen == AppScreen.CREATE_REFLECT ||
-            screen == AppScreen.PHONICS
+            screen == AppScreen.PHONICS ||
+            screen == AppScreen.FLASHCARDS ||
+            screen == AppScreen.TRACING ||
+            screen == AppScreen.SPEAKING ||
+            screen == AppScreen.SCRAPBOOK ||
+            screen == AppScreen.COPLAY
         if (isActivity && returnToParentAfterActivity) {
             returnToParentAfterActivity = false
             openParentDashboardUnlocked()
@@ -1600,13 +2132,28 @@ class HahoViewModel(
 
         viewModelScope.launch {
             val childId = _homeState.value.activeChildId
+            val itemSubject = state.itemSubjects[item.id] ?: state.subject
             val newMastery = repository.recordSkillAttempt(
                 childId = childId,
                 skillId = item.skillId,
-                subject = state.subject.id,
+                subject = itemSubject.id,
                 fase = state.fase,
                 isCorrect = isCorrect
             )
+            if (isCorrect) {
+                repository.clearMistake(childId, item.id)
+            } else {
+                val topicIdForMistake = state.topic?.id.orEmpty().takeIf {
+                    !it.startsWith("daily-mission") && !it.startsWith("mistake-pocket") && !it.startsWith("spaced-review")
+                } ?: item.id.substringBeforeLast("-q")
+                repository.recordMistake(
+                    childId = childId,
+                    itemId = item.id,
+                    topicId = topicIdForMistake,
+                    subject = itemSubject.id,
+                    fase = state.fase
+                )
+            }
             pushSkillMasteryInBackground(childId, item.skillId)
             _practiceState.update { it.copy(latestMasteryPercent = newMastery) }
         }
@@ -1660,7 +2207,13 @@ class HahoViewModel(
 
         viewModelScope.launch {
             val childId = _homeState.value.activeChildId
-            val newSticker = if (state.isSpacedReview) {
+            val newSticker = if (state.isDailyMission) {
+                val awardedStars = stars.coerceAtLeast(1)
+                repository.recordDailyMissionCompleted(childId, awardedStars)
+                repository.awardBonusStars(childId, awardedStars)
+                pushChildAndHouseholdInBackground(childId)
+                null
+            } else if (state.isSpacedReview || state.isMistakeReview) {
                 repository.awardBonusStars(childId, stars.coerceAtLeast(1))
                 pushChildAndHouseholdInBackground(childId)
                 null
@@ -1689,6 +2242,14 @@ class HahoViewModel(
 
     fun replayCurrentTopic() {
         val state = _practiceState.value
+        if (state.isDailyMission) {
+            startDailyMission()
+            return
+        }
+        if (state.isMistakeReview) {
+            startMistakePocketReview()
+            return
+        }
         if (state.isSpacedReview) {
             startSpacedRepetitionReview()
             return
@@ -1859,6 +2420,7 @@ class HahoViewModel(
                 return@launch
             }
             _scenarioState.value = ScenarioUiState(
+                subject = subject,
                 topic = topic,
                 elementId = elementId,
                 fase = fase,
@@ -1909,7 +2471,7 @@ class HahoViewModel(
                 val childId = _homeState.value.activeChildId
                 val sticker = repository.recordTopicCompletion(
                     childId = childId,
-                    subject = SubjectKey.PANCASILA.id,
+                    subject = state.subject.id,
                     topicId = topic.id,
                     fase = state.fase,
                     elementId = state.elementId,
@@ -1928,7 +2490,7 @@ class HahoViewModel(
     fun replayScenario() {
         val state = _scenarioState.value
         val topic = state.topic ?: return
-        startScenarioLesson(SubjectKey.PANCASILA, topic, state.elementId, state.fase)
+        startScenarioLesson(state.subject, topic, state.elementId, state.fase)
     }
 
     // --- Engine 4: Seni Rupa Create + Reflect Engine ---
@@ -2564,5 +3126,7 @@ private data class HouseholdSnapshot(
     val activeChild: ChildProfileEntity?,
     val progressList: List<TopicProgressEntity>,
     val masteryList: List<SkillMasteryEntity>,
-    val portfolio: List<PortfolioEntryEntity>
+    val portfolio: List<PortfolioEntryEntity>,
+    val mistakes: List<MistakeItemEntity> = emptyList(),
+    val dailyLogs: List<DailyMissionLogEntity> = emptyList()
 )

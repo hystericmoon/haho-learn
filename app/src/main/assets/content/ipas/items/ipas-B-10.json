@@ -51,7 +51,11 @@
     "answer": "Pupuk kompos untuk menyuburkan tanaman",
     "hint": "Sisa tumbuhan mudah terurai oleh mikroorganisme tanah.",
     "explanation": "Sampah organik dapat diuraikan menjadi kompos yang menyuburkan tanah sekaligus mengurangi timbunan sampah.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-B-10-q4",
@@ -69,7 +73,11 @@
     "answer": "Oksigen",
     "hint": "Gas ini sangat dibutuhkan manusia dan hewan untuk bernapas.",
     "explanation": "Pohon-pohon di hutan berfotosintesis menyerap karbon dioksida dan melepaskan oksigen yang menyegarkan udara.",
-    "difficulty": 1
+    "difficulty": 1,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
   },
   {
     "id": "ipas-B-10-q5",
@@ -159,7 +167,11 @@
     "answer": "Pemanasan global",
     "hint": "Kenaikan suhu ini memicu perubahan iklim di seluruh dunia.",
     "explanation": "Pemanasan global terjadi karena gas rumah kaca memerangkap panas matahari di atmosfer sehingga Bumi makin panas.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-B-10-q10",
@@ -249,7 +261,11 @@
     "answer": "Menghasilkan asap beracun dan gas karbon yang mencemari udara",
     "hint": "Asap pembakaran plastik berbahaya bagi paru-paru dan memperparah pemanasan global.",
     "explanation": "Membakar sampah melepaskan asap beracun dan gas rumah kaca; daun sebaiknya dijadikan kompos dan plastik didaur ulang.",
-    "difficulty": 2
+    "difficulty": 2,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "bagian_tumbuhan"
+    }
   },
   {
     "id": "ipas-B-10-q15",
@@ -303,7 +319,11 @@
     "answer": "Membersihkan selokan secara rutin, membuat lubang biopori, dan menambah area taman resapan",
     "hint": "Air hujan butuh saluran lancar dan tanah terbuka agar dapat meresap.",
     "explanation": "Kombinasi saluran air bersih, lubang biopori, dan ruang hijau resapan mengurangi genangan banjir saat hujan ekstrem.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "siklus_air"
+    }
   },
   {
     "id": "ipas-B-10-q18",
@@ -321,7 +341,11 @@
     "answer": "Karena memproduksi hingga mengangkut makanan memakai banyak air dan energi serta sisa makanan membusuk menghasilkan gas metana",
     "hint": "Ingat proses panjang menanam, memasak, mengirim makanan, dan dampak timbunan sampah makanan.",
     "explanation": "Mengambil makanan secukupnya menghemat air, lahan, serta energi distribusi dan mencegah sampah makanan menghasilkan gas rumah kaca metana.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
   },
   {
     "id": "ipas-B-10-q19",
@@ -339,7 +363,11 @@
     "answer": "Menanam pohon di halaman sekolah=Menyerap karbon dioksida dan menyejukkan udara|Mematikan listrik kelas saat istirahat=Mengurangi pembakaran batu bara pembangkit listrik|Memilah sampah organik dan plastik=Mencegah gas metana dan memudahkan daur ulang|Berjalan kaki untuk jarak dekat=Mengurangi emisi asap bahan bakar minyak",
     "hint": "Hubungkan kebiasaan harian di sekolah dengan dampaknya terhadap gas rumah kaca.",
     "explanation": "Kebiasaan kecil siswa seperti menanam pohon, hemat listrik, memilah sampah, dan berjalan kaki nyata membantu mitigasi iklim.",
-    "difficulty": 3
+    "difficulty": 3,
+    "visual": {
+      "kind": "science_diagram",
+      "diagram": "wujud_zat"
+    }
   },
   {
     "id": "ipas-B-10-q20",

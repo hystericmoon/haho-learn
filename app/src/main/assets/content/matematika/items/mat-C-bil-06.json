@@ -8,7 +8,7 @@
     "audio_text": "Enam puluh persen jika ditulis sebagai pecahan paling sederhana adalah titik-titik",
     "options": [],
     "answer": "3/5",
-    "hint": "Persen berarti per seratus. Sederhanakan pecahannya.",
+    "hint": "Tulis 60% sebagai pecahan per seratus, lalu bagi pembilang dan penyebut dengan FPB-nya.",
     "explanation": "60% = 60/100 = 3/5.",
     "difficulty": 1,
     "check": {
@@ -25,7 +25,7 @@
     "audio_text": "Tiga puluh persen jika ditulis sebagai pecahan paling sederhana adalah titik-titik",
     "options": [],
     "answer": "3/10",
-    "hint": "Persen berarti per seratus. Sederhanakan pecahannya.",
+    "hint": "Tulis 30% sebagai pecahan per seratus, lalu bagi pembilang dan penyebut dengan FPB-nya.",
     "explanation": "30% = 30/100 = 3/10.",
     "difficulty": 1,
     "check": {
@@ -42,7 +42,7 @@
     "audio_text": "Tujuh puluh lima persen jika ditulis sebagai pecahan paling sederhana adalah titik-titik",
     "options": [],
     "answer": "3/4",
-    "hint": "Persen berarti per seratus. Sederhanakan pecahannya.",
+    "hint": "Tulis 75% sebagai pecahan per seratus, lalu bagi pembilang dan penyebut dengan FPB-nya.",
     "explanation": "75% = 75/100 = 3/4.",
     "difficulty": 1,
     "check": {
@@ -59,7 +59,7 @@
     "audio_text": "Lima puluh persen jika ditulis sebagai pecahan paling sederhana adalah titik-titik",
     "options": [],
     "answer": "1/2",
-    "hint": "Persen berarti per seratus. Sederhanakan pecahannya.",
+    "hint": "Tulis 50% sebagai pecahan per seratus, lalu bagi pembilang dan penyebut dengan FPB-nya.",
     "explanation": "50% = 50/100 = 1/2.",
     "difficulty": 1,
     "check": {
@@ -76,7 +76,7 @@
     "audio_text": "Tiga puluh persen dari seratus dua puluh adalah titik-titik",
     "options": [],
     "answer": "36",
-    "hint": "Ubah persen menjadi pecahan, lalu kalikan.",
+    "hint": "Perhatikan angka 30% dan 120 pada soal: ubah persen menjadi pecahan, lalu kalikan.",
     "explanation": "30/100 × 120 = 36.",
     "difficulty": 1,
     "check": {
@@ -93,7 +93,7 @@
     "audio_text": "Dua puluh persen dari dua ratus empat puluh adalah titik-titik",
     "options": [],
     "answer": "48",
-    "hint": "Ubah persen menjadi pecahan, lalu kalikan.",
+    "hint": "Perhatikan angka 20% dan 240 pada soal: ubah persen menjadi pecahan, lalu kalikan.",
     "explanation": "20/100 × 240 = 48.",
     "difficulty": 1,
     "check": {
@@ -110,7 +110,7 @@
     "audio_text": "Lima persen dari delapan ratus adalah titik-titik",
     "options": [],
     "answer": "40",
-    "hint": "Ubah persen menjadi pecahan, lalu kalikan.",
+    "hint": "Perhatikan angka 5% dan 800 pada soal: ubah persen menjadi pecahan, lalu kalikan.",
     "explanation": "5/100 × 800 = 40.",
     "difficulty": 1,
     "check": {
@@ -127,7 +127,7 @@
     "audio_text": "Tujuh puluh lima persen dari dua ratus empat puluh adalah titik-titik",
     "options": [],
     "answer": "180",
-    "hint": "Ubah persen menjadi pecahan, lalu kalikan.",
+    "hint": "Perhatikan angka 75% dan 240 pada soal: ubah persen menjadi pecahan, lalu kalikan.",
     "explanation": "75/100 × 240 = 180.",
     "difficulty": 1,
     "check": {
@@ -149,7 +149,7 @@
       "0,6%"
     ],
     "answer": "60%",
-    "hint": "Ubah penyebut menjadi 100, atau kalikan dengan 100.",
+    "hint": "Perhatikan angka 3/5 pada soal: ubah penyebut menjadi 100, atau kalikan dengan 100.",
     "explanation": "3/5 × 100 = 60%.",
     "difficulty": 1,
     "check": {
@@ -171,7 +171,7 @@
       "40%"
     ],
     "answer": "40%",
-    "hint": "Ubah penyebut menjadi 100, atau kalikan dengan 100.",
+    "hint": "Perhatikan angka 2/5 pada soal: ubah penyebut menjadi 100, atau kalikan dengan 100.",
     "explanation": "2/5 × 100 = 40%.",
     "difficulty": 1,
     "check": {
@@ -193,7 +193,7 @@
       "40%=2/5"
     ],
     "answer": "20%=1/5|35%=7/20|5%=1/20|40%=2/5",
-    "hint": "Persen berarti per seratus. Sederhanakan pecahan per seratus itu.",
+    "hint": "Tulis 20% sebagai pecahan per seratus, lalu bagi pembilang dan penyebut dengan FPB-nya.",
     "explanation": "20% = 20/100 = 1/5; 35% = 35/100 = 7/20; 5% = 5/100 = 1/20; 40% = 40/100 = 2/5",
     "difficulty": 2,
     "check": {
@@ -215,7 +215,7 @@
       "12%=3/25"
     ],
     "answer": "35%=7/20|30%=3/10|20%=1/5|12%=3/25",
-    "hint": "Persen berarti per seratus. Sederhanakan pecahan per seratus itu.",
+    "hint": "Tulis 35% sebagai pecahan per seratus, lalu bagi pembilang dan penyebut dengan FPB-nya.",
     "explanation": "35% = 35/100 = 7/20; 30% = 30/100 = 3/10; 20% = 20/100 = 1/5; 12% = 12/100 = 3/25",
     "difficulty": 2,
     "check": {
@@ -237,7 +237,7 @@
       "50%=1/2"
     ],
     "answer": "30%=3/10|60%=3/5|25%=1/4|50%=1/2",
-    "hint": "Persen berarti per seratus. Sederhanakan pecahan per seratus itu.",
+    "hint": "Tulis 30% sebagai pecahan per seratus, lalu bagi pembilang dan penyebut dengan FPB-nya (lihat juga angka 25%).",
     "explanation": "30% = 30/100 = 3/10; 60% = 60/100 = 3/5; 25% = 25/100 = 1/4; 50% = 50/100 = 1/2",
     "difficulty": 2,
     "check": {
@@ -259,7 +259,7 @@
       "Rp187.500"
     ],
     "answer": "Rp187.500",
-    "hint": "Hitung dulu besar diskonnya, lalu kurangi dari harga awal.",
+    "hint": "Hitung dulu besar diskon 25% dari Rp250.000, lalu kurangi dari Rp250.000.",
     "explanation": "Diskon = 25% × Rp250.000 = Rp62.500. Harga akhir = Rp250.000 − Rp62.500 = Rp187.500.",
     "difficulty": 2,
     "check": {
@@ -281,7 +281,7 @@
       "Rp20.000"
     ],
     "answer": "Rp36.000",
-    "hint": "Hitung dulu besar diskonnya, lalu kurangi dari harga awal.",
+    "hint": "Hitung dulu besar diskon 40% dari Rp60.000, lalu kurangi dari Rp60.000. Cek pilihan seperti Rp59.960 dan Rp36.000.",
     "explanation": "Diskon = 40% × Rp60.000 = Rp24.000. Harga akhir = Rp60.000 − Rp24.000 = Rp36.000.",
     "difficulty": 2,
     "check": {
@@ -303,7 +303,7 @@
       "Rp36.000"
     ],
     "answer": "Rp36.000",
-    "hint": "Hitung dulu besar diskonnya, lalu kurangi dari harga awal.",
+    "hint": "Hitung dulu besar diskon 40% dari Rp60.000, lalu kurangi dari Rp60.000. Cek pilihan seperti Rp84.000 dan Rp20.000.",
     "explanation": "Diskon = 40% × Rp60.000 = Rp24.000. Harga akhir = Rp60.000 − Rp24.000 = Rp36.000.",
     "difficulty": 2,
     "check": {
@@ -325,7 +325,7 @@
       "Rp95.000"
     ],
     "answer": "Rp90.000",
-    "hint": "Hitung dulu besar diskonnya, lalu kurangi dari harga awal.",
+    "hint": "Hitung dulu besar diskon 25% dari Rp120.000, lalu kurangi dari Rp120.000.",
     "explanation": "Diskon = 25% × Rp120.000 = Rp30.000. Harga akhir = Rp120.000 − Rp30.000 = Rp90.000.",
     "difficulty": 2,
     "check": {
@@ -347,7 +347,7 @@
       "Rp180.000"
     ],
     "answer": "Rp160.000",
-    "hint": "Hitung dulu besar diskonnya, lalu kurangi dari harga awal.",
+    "hint": "Hitung dulu besar diskon 20% dari Rp200.000, lalu kurangi dari Rp200.000.",
     "explanation": "Diskon = 20% × Rp200.000 = Rp40.000. Harga akhir = Rp200.000 − Rp40.000 = Rp160.000.",
     "difficulty": 2,
     "check": {
@@ -369,7 +369,7 @@
       "Rp190.000"
     ],
     "answer": "Rp180.000",
-    "hint": "Hitung dulu besar diskonnya, lalu kurangi dari harga awal.",
+    "hint": "Hitung dulu besar diskon 10% dari Rp200.000, lalu kurangi dari Rp200.000.",
     "explanation": "Diskon = 10% × Rp200.000 = Rp20.000. Harga akhir = Rp200.000 − Rp20.000 = Rp180.000.",
     "difficulty": 2,
     "check": {
@@ -391,7 +391,7 @@
       "Rp30.000"
     ],
     "answer": "Rp22.500",
-    "hint": "Potongan harga = persen diskon × harga awal.",
+    "hint": "Hitung potongan harga dengan mengalikan 30% dengan harga awal Rp75.000.",
     "explanation": "30% × Rp75.000 = Rp22.500.",
     "difficulty": 2,
     "check": {
@@ -413,7 +413,7 @@
       "Rp345.000"
     ],
     "answer": "Rp45.000",
-    "hint": "Potongan harga = persen diskon × harga awal.",
+    "hint": "Hitung potongan harga dengan mengalikan 15% dengan harga awal Rp300.000.",
     "explanation": "15% × Rp300.000 = Rp45.000.",
     "difficulty": 2,
     "check": {
@@ -435,7 +435,7 @@
       "Rp300.000"
     ],
     "answer": "Rp30.000",
-    "hint": "Potongan harga = persen diskon × harga awal.",
+    "hint": "Hitung potongan harga dengan mengalikan 10% dengan harga awal Rp300.000.",
     "explanation": "10% × Rp300.000 = Rp30.000.",
     "difficulty": 2,
     "check": {
@@ -457,7 +457,7 @@
       "Rp72.000"
     ],
     "answer": "Rp48.000",
-    "hint": "Potongan harga = persen diskon × harga awal.",
+    "hint": "Hitung potongan harga dengan mengalikan 40% dengan harga awal Rp120.000.",
     "explanation": "40% × Rp120.000 = Rp48.000.",
     "difficulty": 2,
     "check": {
@@ -479,7 +479,7 @@
       "Rp64.000"
     ],
     "answer": "Rp64.000",
-    "hint": "Potongan harga = persen diskon × harga awal.",
+    "hint": "Hitung potongan harga dengan mengalikan 40% dengan harga awal Rp160.000.",
     "explanation": "40% × Rp160.000 = Rp64.000.",
     "difficulty": 2,
     "check": {
@@ -501,7 +501,7 @@
       "1,5%"
     ],
     "answer": "60%",
-    "hint": "Bagian dibagi jumlah seluruhnya, lalu kali 100.",
+    "hint": "Perhatikan angka 25 dan 15 pada soal: bagian dibagi jumlah seluruhnya, lalu kali 100.",
     "explanation": "15/25 × 100 = 60%.",
     "difficulty": 2,
     "check": {
@@ -523,7 +523,7 @@
       "37%"
     ],
     "answer": "74%",
-    "hint": "Bagian dibagi jumlah seluruhnya, lalu kali 100.",
+    "hint": "Perhatikan angka 50 dan 37 pada soal: bagian dibagi jumlah seluruhnya, lalu kali 100.",
     "explanation": "37/50 × 100 = 74%.",
     "difficulty": 2,
     "check": {
@@ -545,7 +545,7 @@
       "5%"
     ],
     "answer": "25%",
-    "hint": "Bagian dibagi jumlah seluruhnya, lalu kali 100.",
+    "hint": "Perhatikan angka 20 dan 5 pada soal: bagian dibagi jumlah seluruhnya, lalu kali 100.",
     "explanation": "5/20 × 100 = 25%.",
     "difficulty": 2,
     "check": {
@@ -567,7 +567,7 @@
       "8%"
     ],
     "answer": "8%",
-    "hint": "Bagian dibagi jumlah seluruhnya, lalu kali 100.",
+    "hint": "Perhatikan angka 25 dan 2 pada soal: bagian dibagi jumlah seluruhnya, lalu kali 100.",
     "explanation": "2/25 × 100 = 8%.",
     "difficulty": 2,
     "check": {
@@ -589,7 +589,7 @@
       "8%"
     ],
     "answer": "8%",
-    "hint": "Kalikan dengan 100.",
+    "hint": "Perhatikan angka 0,08 pada soal: kalikan dengan 100.",
     "explanation": "0,08 × 100 = 8%.",
     "difficulty": 2,
     "check": {
@@ -611,7 +611,7 @@
       "0,35%"
     ],
     "answer": "35%",
-    "hint": "Kalikan dengan 100.",
+    "hint": "Perhatikan angka 0,35 pada soal: kalikan dengan 100.",
     "explanation": "0,35 × 100 = 35%.",
     "difficulty": 2,
     "check": {
@@ -633,7 +633,7 @@
       "12%"
     ],
     "answer": "12%",
-    "hint": "Kalikan dengan 100.",
+    "hint": "Perhatikan angka 0,12 pada soal: kalikan dengan 100.",
     "explanation": "0,12 × 100 = 12%.",
     "difficulty": 2,
     "check": {
@@ -655,7 +655,7 @@
       "Rp840.000"
     ],
     "answer": "Rp840.000",
-    "hint": "Bunga = persen × tabungan. Jumlah tabungan = tabungan awal + bunga.",
+    "hint": "Perhatikan angka Rp800.000 dan 5% pada soal: bunga = persen × tabungan. Jumlah tabungan = tabungan awal + bunga.",
     "explanation": "Bunga = Rp40.000. Jumlah = Rp800.000 + Rp40.000 = Rp840.000.",
     "difficulty": 3,
     "check": {
@@ -677,7 +677,7 @@
       "Rp30.000"
     ],
     "answer": "Rp37.500",
-    "hint": "Hitung kenaikan harga, lalu tambahkan ke harga lama.",
+    "hint": "Perhatikan angka 1 dan Rp25.000 pada soal: hitung kenaikan harga, lalu tambahkan ke harga lama.",
     "explanation": "Kenaikan = Rp12.500. Harga baru = Rp25.000 + Rp12.500 = Rp37.500.",
     "difficulty": 3,
     "check": {
@@ -699,7 +699,7 @@
       "Rp2.005.000"
     ],
     "answer": "Rp2.100.000",
-    "hint": "Bunga = persen × tabungan. Jumlah tabungan = tabungan awal + bunga.",
+    "hint": "Perhatikan angka Rp2.000.000 dan 5% pada soal: bunga = persen × tabungan. Jumlah tabungan = tabungan awal + bunga.",
     "explanation": "Bunga = Rp100.000. Jumlah = Rp2.000.000 + Rp100.000 = Rp2.100.000.",
     "difficulty": 3,
     "check": {
@@ -721,7 +721,7 @@
       "Rp1.940.000"
     ],
     "answer": "Rp2.060.000",
-    "hint": "Bunga = persen × tabungan. Jumlah tabungan = tabungan awal + bunga.",
+    "hint": "Perhatikan angka Rp2.000.000 dan 3% pada soal: bunga = persen × tabungan. Jumlah tabungan = tabungan awal + bunga.",
     "explanation": "Bunga = Rp60.000. Jumlah = Rp2.000.000 + Rp60.000 = Rp2.060.000.",
     "difficulty": 3,
     "check": {
@@ -743,7 +743,7 @@
       "Rp13.000"
     ],
     "answer": "Rp13.000",
-    "hint": "Hitung kenaikan harga, lalu tambahkan ke harga lama.",
+    "hint": "Perhatikan angka 1 dan Rp10.000 pada soal: hitung kenaikan harga, lalu tambahkan ke harga lama.",
     "explanation": "Kenaikan = Rp3.000. Harga baru = Rp10.000 + Rp3.000 = Rp13.000.",
     "difficulty": 3,
     "check": {
@@ -765,7 +765,7 @@
       "Rp5.000"
     ],
     "answer": "Rp15.000",
-    "hint": "Hitung diskon pertama, lalu diskon kedua dari harga yang baru, bukan dari harga awal.",
+    "hint": "Hitung dulu harga setelah diskon pertama 40% dari Rp50.000, lalu potong lagi 50% dari harga sisa itu.",
     "explanation": "Setelah diskon 40%: Rp30.000. Setelah diskon 50%: Rp15.000.",
     "difficulty": 3,
     "check": {
@@ -787,7 +787,7 @@
       "Rp50.000"
     ],
     "answer": "Rp40.000",
-    "hint": "Hitung diskon pertama, lalu diskon kedua dari harga yang baru, bukan dari harga awal.",
+    "hint": "Hitung dulu harga setelah diskon pertama 50% dari Rp100.000, lalu potong lagi 20% dari harga sisa itu.",
     "explanation": "Setelah diskon 50%: Rp50.000. Setelah diskon 20%: Rp40.000.",
     "difficulty": 3,
     "check": {
@@ -809,7 +809,7 @@
       "Rp120.000"
     ],
     "answer": "Rp121.500",
-    "hint": "Hitung diskon pertama, lalu diskon kedua dari harga yang baru, bukan dari harga awal.",
+    "hint": "Hitung dulu harga setelah diskon pertama 10% dari Rp150.000, lalu potong lagi 10% dari harga sisa itu.",
     "explanation": "Setelah diskon 10%: Rp135.000. Setelah diskon 10%: Rp121.500.",
     "difficulty": 3,
     "check": {
@@ -831,7 +831,7 @@
       "Rp72.000"
     ],
     "answer": "Rp72.000",
-    "hint": "Hitung diskon pertama, lalu diskon kedua dari harga yang baru, bukan dari harga awal.",
+    "hint": "Hitung dulu harga setelah diskon pertama 20% dari Rp100.000, lalu potong lagi 10% dari harga sisa itu.",
     "explanation": "Setelah diskon 20%: Rp80.000. Setelah diskon 10%: Rp72.000.",
     "difficulty": 3,
     "check": {
