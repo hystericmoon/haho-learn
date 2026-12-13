@@ -19,15 +19,22 @@ data class TtsVoiceOption(
 )
 
 /**
- * Speaks lists of [VoiceUnit]s from the bundled clips (assets/voice, voice "Kore").
- * A new call stops the earlier speech. A missing clip is skipped (logged in debug builds).
- * There is no device voice. Live Gemini is only a last try for a missing clip, and only
- * when [GEMINI_LAST_TRY] is switched on (off by default).
+ * Speaks lists of [VoiceUnit]s from downloaded/bundled Komo clips (voice "Kore").
+ * When a clip is not ready yet, falls back to the tablet's built-in voice (grouping
+ * adjacent missing units of the same language/speed so sentences read smoothly).
  */
-class IndonesianTtsSpeaker(context: Context) {
-    private val appContext = context.applicationContext
-    private val clips = BundledClipPlayer(appContext)
-    private val geminiEngine: GeminiTtsEngine by lazy { GeminiTtsEngine(appContext) }
+class IndonesianTtsSpeaker internal constructor(
+    private val clips: ClipSink,
+    private val deviceFallback: FallbackSink,
+    private val geminiEngineProvider: () -> GeminiTtsEngine? = { null }
+) {
+    constructor(context: Context) : this(
+        clips = BundledClipPlayer(context.applicationContext),
+        deviceFallback = DeviceTtsFallback(context.applicationContext),
+        geminiEngineProvider = { GeminiTtsEngine(context.applicationContext) }
+    )
+
+    private val geminiEngine: GeminiTtsEngine? by lazy { geminiEngineProvider() }
     private val speakerScope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
 
     @Volatile
@@ -39,51 +46,72 @@ class IndonesianTtsSpeaker(context: Context) {
         statusListener = listener
     }
 
-    fun getActiveVoiceLabel(): String = "Suara Komo (bawaan aplikasi)"
+    fun getActiveVoiceLabel(): String = "Suara Komo (cadangan suara tablet)"
 
     fun speak(parts: List<VoiceUnit>) {
         stop()
         if (parts.isEmpty()) return
         speakJob = speakerScope.launch {
-            try {
-                var run = ArrayList<String>()
-                for (unit in parts) {
-                    val key = unit.key
-                    if (clips.hasClip(key)) {
-                        run.add(key)
-                        continue
-                    }
-                    clips.logMissing(unit)
-                    if (GEMINI_LAST_TRY && !AppCheckStatus.isGeminiBlocked()) {
-                        if (run.isNotEmpty()) {
-                            clips.play(run)
-                            run = ArrayList()
-                        }
-                        speakLive(unit)
-                    }
-                }
-                if (run.isNotEmpty()) clips.play(run)
-            } catch (e: CancellationException) {
-                throw e
-            } catch (e: Exception) {
-                Log.w(TAG, "Speech failed", e)
-            }
+            speakUnits(parts)
         }
     }
 
-    private suspend fun speakLive(unit: VoiceUnit) {
-        val result = geminiEngine.synthesizeAndPlay(
-            text = unit.text,
-            voiceName = GeminiTtsEngine.DEFAULT_VOICE,
-            useEnglish = unit.lang == SpeechUnits.EN,
-            slowMode = unit.slow,
-            speechRate = 1f,
-            useArabic = unit.lang == SpeechUnits.AR
-        )
-        if (result.isFailure) {
-            Log.w(TAG, "Gemini last try failed", result.exceptionOrNull())
-            AppCheckStatus.reportError(result.exceptionOrNull())
+    internal suspend fun speakUnits(parts: List<VoiceUnit>) {
+        try {
+            var run = ArrayList<String>()
+            var idx = 0
+            while (idx < parts.size) {
+                val unit = parts[idx]
+                if (clips.hasClip(unit.key)) {
+                    run.add(unit.key)
+                    idx++
+                    continue
+                }
+                if (run.isNotEmpty()) {
+                    clips.play(run)
+                    run = ArrayList()
+                }
+                // Group adjacent missing units with the same language & speed into one smooth utterance.
+                val missingGroup = ArrayList<VoiceUnit>()
+                while (idx < parts.size &&
+                    !clips.hasClip(parts[idx].key) &&
+                    parts[idx].lang == unit.lang &&
+                    parts[idx].slow == unit.slow
+                ) {
+                    clips.logMissing(parts[idx])
+                    missingGroup.add(parts[idx])
+                    idx++
+                }
+                speakMissingGroup(missingGroup, unit.lang, unit.slow)
+            }
+            if (run.isNotEmpty()) clips.play(run)
+        } catch (e: CancellationException) {
+            throw e
+        } catch (e: Exception) {
+            Log.w(TAG, "Speech failed", e)
         }
+    }
+
+    private suspend fun speakMissingGroup(group: List<VoiceUnit>, lang: String, slow: Boolean) {
+        val combinedText = group.joinToString(" ") { it.text }.trim()
+        if (combinedText.isEmpty()) return
+        if (GEMINI_LAST_TRY && !AppCheckStatus.isGeminiBlocked()) {
+            val engine = geminiEngine
+            if (engine != null) {
+                val result = engine.synthesizeAndPlay(
+                    text = combinedText,
+                    voiceName = GeminiTtsEngine.DEFAULT_VOICE,
+                    useEnglish = lang == SpeechUnits.EN,
+                    slowMode = slow,
+                    speechRate = 1f,
+                    useArabic = lang == SpeechUnits.AR
+                )
+                if (result.isSuccess) return
+                Log.w(TAG, "Gemini last try failed", result.exceptionOrNull())
+                AppCheckStatus.reportError(result.exceptionOrNull())
+            }
+        }
+        deviceFallback.speak(combinedText, lang, slow)
     }
 
     fun previewVoice() {
@@ -94,12 +122,14 @@ class IndonesianTtsSpeaker(context: Context) {
         speakJob?.cancel()
         speakJob = null
         clips.stop()
-        if (GEMINI_LAST_TRY) geminiEngine.stopPlayback()
+        deviceFallback.stop()
+        if (GEMINI_LAST_TRY) geminiEngine?.stopPlayback()
         statusListener?.invoke(false, null)
     }
 
     fun shutdown() {
         stop()
+        deviceFallback.shutdown()
         speakerScope.cancel()
     }
 

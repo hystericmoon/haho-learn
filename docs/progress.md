@@ -1,16 +1,19 @@
 # Progress
 
-Last updated: 2026-12-12
+Last updated: 2026-12-13
 
 ## Next up
-Merged and published **v1.8 (build 10)** on `main` (full Kelas 2–6 expansion across Bahasa Inggris, IPAS/Sains Dini, PAI, Pancasila, and Seni Rupa: **+125 topics**, **+1,920 drill items**, **+4 scenarios**, **+25 inanimate Seni Rupa projects**; total **274 topics, 4,476 items**).
-1. Let **Daily Haho Voice Batches** finish **P0 Kelas 1 + Core** (**63 batches left** = ~3–4 days on free tier; `2,013 / 22,859` done, `331` open batches, `0` stuck, `25.26 MB`), then pack & upload the initial **Kelas 1 voice pack** (`python3 scripts/voice/make_pack.py --clips build/voice/gemini/clips`, GitHub release tagged `voice-pack` with `--latest=false`, ask user first).
+Merged and published **v1.9 (build 11)** on `main` (built-in tablet voice fallback via `DeviceTtsFallback` for missing clips; `voice-pack` index v1 with **3,683 clips / 45.5 MB** live on GitHub).
+1. Let **Daily Haho Voice Batches** finish **P0 Kelas 1 + Core** (**42 batches left** = ~2 days on free tier; `3,612 / 22,859` done, `310` open batches total, `0` stuck, `44.27 MB`), and refresh `voice-pack` incrementally (`make_pack.py --clips build/voice/gemini/clips`, then upload new zip + `voice-index.json` with `--clobber`).
 2. Continue daily batches for **Kelas 2 → 6** (`268` remaining batches after Kelas 1) and update `voice-pack` incrementally as each grade finishes.
 
 First prompt to type:
-> Read docs/progress.md. Check Kelas 1 offline voice batch progress (and pack/upload the Kelas 1 voice pack once P0 hits 0 batches).
+> Read docs/progress.md. Check Kelas 1 offline voice batch progress and update `voice-pack` if new batches finished.
 
 ## History
+- 2026-12-13: Released **v1.9 (build 11)** to `main`: added built-in tablet voice fallback (`DeviceTtsFallback` + `IndonesianTtsSpeaker` missing-clip grouping) so Komo clips play whenever ready and missing Indonesian/English clips fall back to offline Android `TextToSpeech` (skipping Arabic if unavailable on device). Verified with `periksa_bahasa.py`, `:app:testDebugUnitTest` (incl. 3 `IndonesianTtsSpeakerTest` cases), and `:app:assembleDebug`.
+- 2026-12-13: Packed and published initial **`voice-pack`** GitHub Release (`--latest=false`, so `v1.8` stays `Latest`): `voice-001.zip`..`voice-003.zip` + `voice-index.json` (**3,683 clips, 45.5 MB**, index v1; `19,176` clips still pending). Voice download is now live on v1.8 tablets.
+- 2026-12-13: Ran daily Gemini TTS voice batches (+1,599 clips across 22 batches: 12 Flash + 10 Flash-Lite; 7 retry items re-batched into 1 new batch). Total: **3,612 / 22,859 clips done** (`310` open batches left — `42` P0 Kelas 1 + Core, `268` Kelas 2–6 — `0` stuck, `44.27 MB`).
 - 2026-12-12: Released **v1.8 (build 10)** to `main`: expanded ALL Kelas 2–6 thin subjects (**+125 topics**, **+1,920 drill items**, **+4 Pancasila scenarios**, **+25 inanimate Seni Rupa projects**; total app curriculum now **274 topics, 4,476 items**):
   - **Bahasa Inggris**: Kelas 2–6 each `1 -> 6` topics (+25 drill topics, +500 items).
   - **IPAS** (incl. Sains Dini K2): K2 `0 -> 6`, K3 `1 -> 6`, K4 `3 -> 6`, K5 `2 -> 6`, K6 `2 -> 6` (+22 drill topics, +440 items).

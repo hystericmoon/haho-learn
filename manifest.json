@@ -1,9 +1,9 @@
 {
-  "latest_version_code": 10,
-  "latest_version_name": "1.8",
-  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.8/haho-learn-v1.8.apk",
+  "latest_version_code": 11,
+  "latest_version_name": "1.9",
+  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.9/haho-learn-v1.9.apk",
   "store_url": "https://github.com/hystericmoon/haho-learn/releases/latest",
-  "release_notes": "Pembaruan v1.8: materi lengkap untuk Kelas 2 hingga Kelas 6 di semua mata pelajaran (Bahasa Inggris, IPAS, PAI, Pendidikan Pancasila, dan Seni Rupa) dengan 125 topik baru serta ribuan soal latihan dan proyek berkarya.",
+  "release_notes": "Pembaruan v1.9: suara pelajaran kini otomatis memakai suara bawaan tablet jika ada klip suara yang belum selesai diunduh atau masih dibuat.",
   "content_version": 1,
   "content_files": []
 }
