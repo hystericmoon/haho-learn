@@ -1,0 +1,313 @@
+[
+  {
+    "id": "aby-u05-q1",
+    "skill_id": "aby-u05-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata فَطُوْرٌ?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "فَطُوْرٌ",
+    "latin": "fathuurun",
+    "options": [
+      "Sarapan pagi",
+      "Makan siang",
+      "Makan malam",
+      "Camilan"
+    ],
+    "answer": "Sarapan pagi",
+    "hint": "Makan di waktu pagi sebelum belajar.",
+    "explanation": "فَطُوْرٌ artinya sarapan pagi.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u05-q2",
+    "skill_id": "aby-u05-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata عَشَاءٌ?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "عَشَاءٌ",
+    "latin": "'asyaa-un",
+    "options": [
+      "Makan malam",
+      "Sarapan",
+      "Makan siang",
+      "Air minum"
+    ],
+    "answer": "Makan malam",
+    "hint": "Waktu makan setelah Isya atau malam hari.",
+    "explanation": "عَشَاءٌ artinya makan malam.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u05-q3",
+    "skill_id": "aby-u05-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Kata tanya untuk \"Apa yang kamu makan?\" adalah ...",
+    "audio_text": "Kata tanya untuk \"Apa yang kamu makan?\" adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "مَاذَا تَأْكُلُ",
+    "latin": "maadzaa ta'kulu?",
+    "options": [
+      "مَاذَا تَأْكُلُ؟",
+      "مَتَى تَأْكُلُ؟",
+      "أَيْنَ تَأْكُلُ؟",
+      "مَنْ يَأْكُلُ؟"
+    ],
+    "answer": "مَاذَا تَأْكُلُ؟",
+    "hint": "Gunakan مَاذَا untuk menanyakan benda yang dimakan.",
+    "explanation": "مَاذَا تَأْكُلُ؟ artinya Apa yang kamu makan?.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u05-q4",
+    "skill_id": "aby-u05-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Jawaban yang tepat untuk \"مَاذَا تَشْرَبُ؟\" adalah ...",
+    "audio_text": "Jawaban yang tepat untuk \"\" adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "مَاذَا تَشْرَبُ",
+    "latin": "asyrabusy syaaya",
+    "options": [
+      "أَشْرَبُ الشَّايَ",
+      "آكُلُ الْخُبْزَ",
+      "أَنَامُ مُبَكِّرًا",
+      "أَسْكُنُ فِيْ بَيْتٍ"
+    ],
+    "answer": "أَشْرَبُ الشَّايَ",
+    "hint": "Pertanyaan tentang minum dijawab dengan أَشْرَبُ.",
+    "explanation": "أَشْرَبُ الشَّايَ artinya Saya minum teh.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u05-q5",
+    "skill_id": "aby-u05-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Bahasa Arab untuk \"nasi\" dan \"ikan\" adalah ...",
+    "audio_text": "Bahasa Arab untuk \"nasi\" dan \"ikan\" adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "أَرُزٌّ وَسَمَكٌ",
+    "latin": "aruzzun wa samakun",
+    "options": [
+      "أَرُزٌّ وَسَمَكٌ",
+      "خُبْزٌ وَلَحْمٌ",
+      "مَاءٌ وَشَايٌ",
+      "تَمْرٌ وَعِنَبٌ"
+    ],
+    "answer": "أَرُزٌّ وَسَمَكٌ",
+    "hint": "Menu makan siang populer di Indonesia.",
+    "explanation": "أَرُزٌّ = nasi, سَمَكٌ = ikan.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u05-q6",
+    "skill_id": "aby-u05-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Kata أُحِبُّ الْفَاكِهَةَ berarti ...",
+    "audio_text": "Kata berarti ...",
+    "audio_lang": "ar",
+    "audio_ar": "أُحِبُّ الْفَاكِهَةَ",
+    "latin": "uhibbul faakihah",
+    "options": [
+      "Saya suka buah-buahan",
+      "Saya minum air",
+      "Saya tidak lapar",
+      "Saya membeli roti"
+    ],
+    "answer": "Saya suka buah-buahan",
+    "hint": "أُحِبُّ berarti saya suka/mencintai.",
+    "explanation": "أُحِبُّ الْفَاكِهَةَ berarti Saya suka buah-buahan.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u05-q7",
+    "skill_id": "aby-u05-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Manakah minuman dalam daftar berikut?",
+    "audio_text": "Manakah minuman dalam daftar berikut?",
+    "audio_lang": "ar",
+    "audio_ar": "عَصِيْرٌ",
+    "latin": "'ashiirun",
+    "options": [
+      "عَصِيْرٌ",
+      "خُبْزٌ",
+      "دَجَاجٌ",
+      "تُفَّاحٌ"
+    ],
+    "answer": "عَصِيْرٌ",
+    "hint": "Dibuat dari buah yang diperas, seperti jus jeruk.",
+    "explanation": "عَصِيْرٌ artinya jus (minuman).",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u05-q8",
+    "skill_id": "aby-u05-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata جَائِعٌ / جَائِعَةٌ?",
+    "audio_text": "Apa arti kata / ?",
+    "audio_lang": "ar",
+    "audio_ar": "جَائِعٌ ، جَائِعَةٌ",
+    "latin": "jaa-i'un / jaa-i'atun",
+    "options": [
+      "Lapar",
+      "Haus",
+      "Kenyang",
+      "Enak"
+    ],
+    "answer": "Lapar",
+    "hint": "Perasaan saat belum makan.",
+    "explanation": "جَائِعٌ berarti lapar, sedangkan عَطْشَانُ berarti haus.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u05-q9",
+    "skill_id": "aby-u05-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Bentuk kata kerja untuk \"dia (perempuan) makan\" adalah ...",
+    "audio_text": "Bentuk kata kerja untuk \"dia (perempuan) makan\" adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "تَأْكُلُ",
+    "latin": "ta'kulu",
+    "options": [
+      "تَأْكُلُ",
+      "يَأْكُلُ",
+      "آكُلُ",
+      "نَأْكُلُ"
+    ],
+    "answer": "تَأْكُلُ",
+    "hint": "Dia perempuan memakai awalan تَـ (sama dengan kamu laki-laki).",
+    "explanation": "هِيَ تَأْكُلُ berarti dia (perempuan) makan.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u05-q10",
+    "skill_id": "aby-u05-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata بِالْهَنَاءِ وَالشِّفَاءِ saat menyantap hidangan?",
+    "audio_text": "Apa arti kata saat menyantap hidangan?",
+    "audio_lang": "ar",
+    "audio_ar": "بِالْهَنَاءِ وَالشِّفَاءِ",
+    "latin": "bil-hanaa-i wasy-syifaa'",
+    "options": [
+      "Selamat menikmati / semoga sehat",
+      "Saya sudah kenyang",
+      "Berapa harganya?",
+      "Minta air lagi"
+    ],
+    "answer": "Selamat menikmati / semoga sehat",
+    "hint": "Ucapan santun untuk orang yang makan.",
+    "explanation": "بِالْهَنَاءِ وَالشِّفَاءِ adalah doa/ucapan selamat menikmati hidangan.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u05-q11",
+    "skill_id": "aby-u05-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "order",
+    "prompt": "Susun kata menjadi pertanyaan \"Apa yang kamu minum?\":",
+    "audio_text": "Susun kata menjadi pertanyaan \"Apa yang kamu minum?\":",
+    "audio_lang": "ar",
+    "audio_ar": "مَاذَا ، تَشْرَبُ",
+    "latin": "maadzaa tasyrabu?",
+    "options": [
+      "تَشْرَبُ؟",
+      "مَاذَا"
+    ],
+    "answer": "مَاذَا,تَشْرَبُ؟",
+    "hint": "Kata tanya مَاذَا di awal kalimat.",
+    "explanation": "Susunan yang benar: مَاذَا تَشْرَبُ؟",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u05-q12",
+    "skill_id": "aby-u05-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat \"Saya makan roti dan daging\":",
+    "audio_text": "Susun kata menjadi kalimat \"Saya makan roti dan daging\":",
+    "audio_lang": "ar",
+    "audio_ar": "آكُلُ ، الْخُبْزَ ، وَاللَّحْمَ",
+    "latin": "aakulul khubza wal lahma",
+    "options": [
+      "الْخُبْزَ",
+      "وَاللَّحْمَ",
+      "آكُلُ"
+    ],
+    "answer": "آكُلُ,الْخُبْزَ,وَاللَّحْمَ",
+    "hint": "Mulai dengan kata kerja آكُلُ.",
+    "explanation": "Susunan yang benar: آكُلُ الْخُبْزَ وَاللَّحْمَ.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u05-q13",
+    "skill_id": "aby-u05-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "order",
+    "prompt": "Susun kalimat \"Saya minum air dingin\":",
+    "audio_text": "Susun kalimat \"Saya minum air dingin\":",
+    "audio_lang": "ar",
+    "audio_ar": "أَشْرَبُ ، الْمَاءَ ، الْبَارِدَ",
+    "latin": "asyrabul maa-al baarid",
+    "options": [
+      "الْبَارِدَ",
+      "أَشْرَبُ",
+      "الْمَاءَ"
+    ],
+    "answer": "أَشْرَبُ,الْمَاءَ,الْبَارِدَ",
+    "hint": "Kata sifat الْبَارِدَ (dingin) diletakkan setelah الْمَاءَ.",
+    "explanation": "Susunan yang benar: أَشْرَبُ الْمَاءَ الْبَارِدَ.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u05-q14",
+    "skill_id": "aby-u05-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "match",
+    "prompt": "Pasangkan nama makanan dan minuman berikut!",
+    "audio_text": "Pasangkan nama makanan dan minuman berikut!",
+    "audio_lang": "ar",
+    "audio_ar": "خُبْزٌ ، أَرُزٌّ ، لَحْمٌ ، مَاءٌ",
+    "latin": "khubzun, aruzzun, lahmun, maa-un",
+    "options": [
+      "خُبْزٌ=Roti",
+      "أَرُزٌّ=Nasi",
+      "لَحْمٌ=Daging",
+      "مَاءٌ=Air"
+    ],
+    "answer": "خُبْزٌ=Roti|أَرُزٌّ=Nasi|لَحْمٌ=Daging|مَاءٌ=Air",
+    "hint": "Kosakata inti Unit 5.",
+    "explanation": "Semua makanan dan minuman cocok.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u05-q15",
+    "skill_id": "aby-u05-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "match",
+    "prompt": "Pasangkan waktu makan dan kata kerja berikut!",
+    "audio_text": "Pasangkan waktu makan dan kata kerja berikut!",
+    "audio_lang": "ar",
+    "audio_ar": "فَطُوْرٌ ، غَدَاءٌ ، عَشَاءٌ ، تَمْرٌ",
+    "latin": "fathuur, ghadaa', 'asyaa', tamr",
+    "options": [
+      "فَطُوْرٌ=Sarapan",
+      "غَدَاءٌ=Makan siang",
+      "عَشَاءٌ=Makan malam",
+      "تَمْرٌ=Kurma"
+    ],
+    "answer": "فَطُوْرٌ=Sarapan|غَدَاءٌ=Makan siang|عَشَاءٌ=Makan malam|تَمْرٌ=Kurma",
+    "hint": "Urutan waktu makan pagi, siang, malam.",
+    "explanation": "Semua pasangan waktu makan tepat.",
+    "difficulty": 2
+  }
+]

@@ -43,6 +43,7 @@ import com.example.data.model.ScenarioStep
 import com.example.data.update.ApkDownloadState
 import com.example.data.update.AppUpdateManager
 import com.example.data.update.UpdateCheckResult
+import com.example.ui.components.PaperBuddy
 import com.google.firebase.firestore.FirebaseFirestoreException
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.ExperimentalCoroutinesApi
@@ -107,6 +108,7 @@ data class ParentUiState(
     val pinLockRemainingSeconds: Int = 0,
     val recoveryPrompt: String = "17 × 6 = ?",
     val recoveryExpected: String = "102",
+    val selectedTab: Int = 0,
     val cpElementSummaries: List<CpElementSummary> = emptyList(),
     val upcomingTopics: List<UpcomingTopicItem> = emptyList(),
     val paiReviewTopics: List<UpcomingTopicItem> = emptyList()
@@ -117,6 +119,7 @@ data class HomeUiState(
     val activeChildId: Long = 1L,
     val activeChildName: String = "Anak 1",
     val activeChildAvatarColor: String = "mint",
+    val activePaperBuddy: PaperBuddy = PaperBuddy.ORIGAMI_BOAT,
     val childProfiles: List<ChildProfileEntity> = emptyList(),
     val selectedKelas: Int = 0,
     val activeFase: String = "A",
@@ -134,6 +137,7 @@ data class HomeUiState(
     val parentPinHash: String? = null,
     val paiParentApproved: Boolean = false,
     val arabicEnabled: Boolean = false,
+    val bainaYadaikEnabled: Boolean = false,
     val schoolType: String = SchoolType.UMUM.id,
     /** Null = not tried yet; true = no Arabic voice worked; false = Arabic was spoken. */
     val arabicVoiceMissing: Boolean = false,
@@ -326,6 +330,8 @@ class HahoViewModel(
 
     private var loadedKey: String? = null
     private var hasRunStartupUpdateCheck = false
+    private var returnToParentAfterActivity = false
+    private var returnToParentAfterGradePicker = false
     private val cloudSyncJobs = mutableListOf<Job>()
 
     init {
@@ -403,8 +409,13 @@ class HahoViewModel(
                 val lastCheck = profile?.lastUpdateCheckAt ?: 0L
 
                 val arabicOn = activeChild?.arabicEnabled ?: false
+                val bainaYadaikOn = activeChild?.let { isBainaYadaikEnabledFor(it.cloudKey) } ?: false
+                val activeBuddy = activeChild?.let { paperBuddyFor(it.cloudKey) } ?: PaperBuddy.ORIGAMI_BOAT
                 val schoolType = SchoolType.fromId(activeChild?.schoolType).id
-                val effectiveSubject = if (_homeState.value.activeSubject.isAvailableIn(fase, paiApproved, arabicOn, schoolType)) {
+                val effectiveSubject = if (_homeState.value.activeSubject.isAvailableIn(
+                        fase, paiApproved, arabicOn, schoolType, bainaYadaikOn
+                    )
+                ) {
                     _homeState.value.activeSubject
                 } else {
                     SubjectKey.MATEMATIKA
@@ -416,6 +427,7 @@ class HahoViewModel(
                         activeChildId = activeChild?.id ?: 1L,
                         activeChildName = activeChild?.name ?: "Anak 1",
                         activeChildAvatarColor = activeChild?.avatarColor ?: "mint",
+                        activePaperBuddy = activeBuddy,
                         childProfiles = snap.children,
                         selectedKelas = kelas,
                         activeFase = fase,
@@ -429,6 +441,7 @@ class HahoViewModel(
                         parentPinHash = profile?.parentPinHash,
                         paiParentApproved = paiApproved,
                         arabicEnabled = arabicOn,
+                        bainaYadaikEnabled = bainaYadaikOn,
                         schoolType = schoolType,
                         autoUpdateEnabled = autoUpdate,
                         updateManifestUrl = manifestUrl,
@@ -444,13 +457,14 @@ class HahoViewModel(
                         showAllFase = _homeState.value.showAllFaseTopics,
                         paiApproved = paiApproved,
                         arabicEnabled = arabicOn,
+                        bainaYadaikEnabled = bainaYadaikOn,
                         schoolType = schoolType,
                         progressMap = progressMap
                     )
                 }
 
                 if (currentScreen == AppScreen.PARENT_DASHBOARD && kelas in 1..6) {
-                    refreshParentDashboardData(fase, kelas, paiApproved, progressMap, masteryMap, arabicOn, schoolType)
+                    refreshParentDashboardData(fase, kelas, paiApproved, progressMap, masteryMap, arabicOn, schoolType, bainaYadaikOn)
                 }
 
                 val desiredKey = "${effectiveSubject.id}_$fase"
@@ -472,6 +486,7 @@ class HahoViewModel(
         showAllFase: Boolean,
         paiApproved: Boolean,
         arabicEnabled: Boolean,
+        bainaYadaikEnabled: Boolean = false,
         schoolType: String = SchoolType.UMUM.id,
         progressMap: Map<String, TopicProgressEntity>
     ) {
@@ -481,12 +496,13 @@ class HahoViewModel(
                     fase = fase,
                     includePai = paiApproved,
                     includeArabic = arabicEnabled,
-                    schoolType = schoolType
+                    schoolType = schoolType,
+                    includeBainaYadaik = bainaYadaikEnabled
                 )
                 val counts = linkedMapOf<SubjectKey, Pair<Int, Int>>()
                 for ((subj, cur) in all) {
                     val allTopics = cur.elements.flatMap { it.topics }
-                    val gradeTopics = if (showAllFase) {
+                    val gradeTopics = if (showAllFase || subj == SubjectKey.BAINA_YADAIK) {
                         allTopics
                     } else {
                         allTopics.filter { it.kelas == selectedKelas }.ifEmpty { allTopics }
@@ -521,6 +537,7 @@ class HahoViewModel(
                 showAllFase = showAll,
                 paiApproved = state.paiParentApproved,
                 arabicEnabled = state.arabicEnabled,
+                bainaYadaikEnabled = state.bainaYadaikEnabled,
                 schoolType = state.schoolType,
                 progressMap = state.progressByTopic
             )
@@ -805,7 +822,8 @@ class HahoViewModel(
         name: String,
         kelas: Int,
         avatarColor: String,
-        schoolType: String = SchoolType.UMUM.id
+        schoolType: String = SchoolType.UMUM.id,
+        paperBuddy: PaperBuddy = PaperBuddy.ORIGAMI_BOAT
     ) {
         speaker.stop()
         loadedKey = null
@@ -816,6 +834,9 @@ class HahoViewModel(
                 avatarColor = avatarColor,
                 schoolType = schoolType
             )
+            repository.getChildProfileOnce(newId)?.let { created ->
+                audioPrefs.edit().putString("paper_buddy_${created.cloudKey}", paperBuddy.id).apply()
+            }
             pushChildAndHouseholdInBackground(newId)
         }
     }
@@ -832,6 +853,56 @@ class HahoViewModel(
         viewModelScope.launch {
             repository.setArabicEnabled(childId, enabled)
             pushChildAndHouseholdInBackground(childId)
+        }
+    }
+
+    private fun paperBuddyFor(cloudKey: Long): PaperBuddy =
+        PaperBuddy.fromId(audioPrefs.getString("paper_buddy_$cloudKey", PaperBuddy.ORIGAMI_BOAT.id))
+
+    fun setActivePaperBuddy(buddy: PaperBuddy) {
+        val state = _homeState.value
+        val activeChild = state.childProfiles.firstOrNull { it.id == state.activeChildId } ?: return
+        audioPrefs.edit().putString("paper_buddy_${activeChild.cloudKey}", buddy.id).apply()
+        _homeState.update { it.copy(activePaperBuddy = buddy) }
+    }
+
+    private fun isBainaYadaikEnabledFor(cloudKey: Long): Boolean =
+        audioPrefs.getBoolean("baina_yadaik_$cloudKey", false)
+
+    fun setBainaYadaikEnabled(enabled: Boolean) {
+        val state = _homeState.value
+        val activeChild = state.childProfiles.firstOrNull { it.id == state.activeChildId } ?: return
+        audioPrefs.edit().putBoolean("baina_yadaik_${activeChild.cloudKey}", enabled).apply()
+        val nextSubject = if (!enabled && state.activeSubject == SubjectKey.BAINA_YADAIK) {
+            SubjectKey.MATEMATIKA
+        } else {
+            state.activeSubject
+        }
+        _homeState.update { it.copy(bainaYadaikEnabled = enabled, activeSubject = nextSubject) }
+        if (nextSubject != state.activeSubject) {
+            loadCurriculum(nextSubject, state.activeFase)
+        }
+        if (state.selectedKelas in 1..6) {
+            refreshSubjectProgressCounts(
+                fase = state.activeFase,
+                selectedKelas = state.selectedKelas,
+                showAllFase = state.showAllFaseTopics,
+                paiApproved = state.paiParentApproved,
+                arabicEnabled = state.arabicEnabled,
+                bainaYadaikEnabled = enabled,
+                schoolType = state.schoolType,
+                progressMap = state.progressByTopic
+            )
+            refreshParentDashboardData(
+                fase = state.activeFase,
+                selectedKelas = state.selectedKelas,
+                paiApproved = state.paiParentApproved,
+                progressMap = state.progressByTopic,
+                masteryMap = state.masteryBySkill,
+                arabicEnabled = state.arabicEnabled,
+                schoolType = state.schoolType,
+                bainaYadaikEnabled = enabled
+            )
         }
     }
 
@@ -868,6 +939,8 @@ class HahoViewModel(
     fun resetActiveChildProfile() {
         speaker.stop()
         loadedKey = null
+        returnToParentAfterActivity = false
+        returnToParentAfterGradePicker = false
         val targetChildId = _homeState.value.activeChildId
         viewModelScope.launch {
             // Order matters: block remote observers, delete in the cloud first, then wipe locally.
@@ -1133,21 +1206,50 @@ class HahoViewModel(
             val fase = CurriculumRepository.kelasToFase(kelas)
             val paiApproved = _homeState.value.paiParentApproved
             val currentSubj = _homeState.value.activeSubject
-            val subject = if (currentSubj.isAvailableIn(fase, paiApproved, _homeState.value.arabicEnabled, _homeState.value.schoolType)) {
+            val subject = if (currentSubj.isAvailableIn(
+                    fase, paiApproved, _homeState.value.arabicEnabled, _homeState.value.schoolType, _homeState.value.bainaYadaikEnabled
+                )
+            ) {
                 currentSubj
             } else {
                 SubjectKey.MATEMATIKA
             }
             loadCurriculum(subject, fase)
-            _homeState.update {
-                it.copy(
-                    screen = AppScreen.HOME,
+            val returnToParent = returnToParentAfterGradePicker
+            returnToParentAfterGradePicker = false
+            if (returnToParent) {
+                val snap = _homeState.value
+                _homeState.update {
+                    it.copy(
+                        selectedKelas = kelas,
+                        activeFase = fase,
+                        activeSubject = subject,
+                        showAllFaseTopics = false,
+                        selectedElementId = null
+                    )
+                }
+                refreshParentDashboardData(
+                    fase = fase,
                     selectedKelas = kelas,
-                    activeFase = fase,
-                    activeSubject = subject,
-                    showAllFaseTopics = false,
-                    selectedElementId = null
+                    paiApproved = paiApproved,
+                    progressMap = snap.progressByTopic,
+                    masteryMap = snap.masteryBySkill,
+                    arabicEnabled = snap.arabicEnabled,
+                    schoolType = snap.schoolType,
+                    bainaYadaikEnabled = snap.bainaYadaikEnabled
                 )
+                _homeState.update { it.copy(screen = AppScreen.PARENT_DASHBOARD) }
+            } else {
+                _homeState.update {
+                    it.copy(
+                        screen = AppScreen.HOME,
+                        selectedKelas = kelas,
+                        activeFase = fase,
+                        activeSubject = subject,
+                        showAllFaseTopics = false,
+                        selectedElementId = null
+                    )
+                }
             }
         }
     }
@@ -1163,12 +1265,15 @@ class HahoViewModel(
 
     fun openGradePicker() {
         speaker.stop()
+        returnToParentAfterGradePicker = _homeState.value.screen == AppScreen.PARENT_DASHBOARD
         _homeState.update { it.copy(screen = AppScreen.GRADE_PICKER) }
     }
 
     fun cancelGradePickerIfReady() {
         if (_homeState.value.selectedKelas in 1..6) {
-            _homeState.update { it.copy(screen = AppScreen.HOME) }
+            val target = if (returnToParentAfterGradePicker) AppScreen.PARENT_DASHBOARD else AppScreen.HOME
+            returnToParentAfterGradePicker = false
+            _homeState.update { it.copy(screen = target) }
         }
     }
 
@@ -1213,6 +1318,7 @@ class HahoViewModel(
 
     /** Shows a short child-friendly notice on the home screen (auto-dismissed). */
     private fun showHomeNotice(message: String) {
+        returnToParentAfterActivity = false
         _homeState.update { it.copy(screen = AppScreen.HOME, errorMessage = message) }
         noticeJob?.cancel()
         noticeJob = viewModelScope.launch {
@@ -1289,7 +1395,8 @@ class HahoViewModel(
                     fase = state.activeFase,
                     includePai = state.paiParentApproved,
                     includeArabic = state.arabicEnabled,
-                    schoolType = state.schoolType
+                    schoolType = state.schoolType,
+                    includeBainaYadaik = state.bainaYadaikEnabled
                 )
                 val collected = mutableListOf<PracticeItem>()
                 val usedSubjects = mutableListOf<SubjectKey>()
@@ -1366,7 +1473,20 @@ class HahoViewModel(
 
     fun exitActivity() {
         speaker.stop()
-        _homeState.update { it.copy(screen = AppScreen.HOME) }
+        val screen = _homeState.value.screen
+        val isActivity = screen == AppScreen.PRACTICE ||
+            screen == AppScreen.READING ||
+            screen == AppScreen.SCENARIO ||
+            screen == AppScreen.CREATE_REFLECT ||
+            screen == AppScreen.PHONICS
+        if (isActivity && returnToParentAfterActivity) {
+            returnToParentAfterActivity = false
+            openParentDashboardUnlocked()
+        } else {
+            returnToParentAfterActivity = false
+            returnToParentAfterGradePicker = false
+            _homeState.update { it.copy(screen = AppScreen.HOME) }
+        }
     }
 
     /** Speaks an item; an Arabic-only line (audioAr) gets an Arabic voice after the Indonesian text. */
@@ -2026,17 +2146,24 @@ class HahoViewModel(
 
     fun openParentArea() {
         speaker.stop()
+        returnToParentAfterActivity = false
+        returnToParentAfterGradePicker = false
         val hasPin = !_homeState.value.parentPinHash.isNullOrBlank()
         _parentState.update {
             it.copy(
                 pinMode = if (hasPin) ParentPinMode.UNLOCK else ParentPinMode.CREATE_FIRST,
                 pinInput = "",
                 pendingNewPin = "",
-                pinError = null
+                pinError = null,
+                selectedTab = 0
             )
         }
         if (hasPin) refreshPinLockState()
         _homeState.update { it.copy(screen = AppScreen.PARENT_PIN_GATE) }
+    }
+
+    fun selectParentTab(tab: Int) {
+        _parentState.update { it.copy(selectedTab = tab.coerceIn(0, 3)) }
     }
 
     fun startChangeParentPin() {
@@ -2266,7 +2393,8 @@ class HahoViewModel(
             progressMap = home.progressByTopic,
             masteryMap = home.masteryBySkill,
             arabicEnabled = home.arabicEnabled,
-            schoolType = home.schoolType
+            schoolType = home.schoolType,
+            bainaYadaikEnabled = home.bainaYadaikEnabled
         )
     }
 
@@ -2277,7 +2405,8 @@ class HahoViewModel(
         progressMap: Map<String, TopicProgressEntity>,
         masteryMap: Map<String, SkillMasteryEntity>,
         arabicEnabled: Boolean = false,
-        schoolType: String = SchoolType.UMUM.id
+        schoolType: String = SchoolType.UMUM.id,
+        bainaYadaikEnabled: Boolean = false
     ) {
         viewModelScope.launch {
             try {
@@ -2285,7 +2414,8 @@ class HahoViewModel(
                     fase = fase,
                     includePai = true,
                     includeArabic = arabicEnabled,
-                    schoolType = schoolType
+                    schoolType = schoolType,
+                    includeBainaYadaik = bainaYadaikEnabled
                 )
                 val summaries = mutableListOf<CpElementSummary>()
                 val upcoming = mutableListOf<UpcomingTopicItem>()
@@ -2376,8 +2506,16 @@ class HahoViewModel(
         elementId: String,
         elementName: String
     ) {
+        returnToParentAfterActivity = true
         val fase = _homeState.value.activeFase
-        if (subject.isAvailableIn(fase, _homeState.value.paiParentApproved, _homeState.value.arabicEnabled, _homeState.value.schoolType)) {
+        if (subject.isAvailableIn(
+                fase,
+                _homeState.value.paiParentApproved,
+                _homeState.value.arabicEnabled,
+                _homeState.value.schoolType,
+                _homeState.value.bainaYadaikEnabled
+            )
+        ) {
             _homeState.update { it.copy(activeSubject = subject) }
             loadCurriculum(subject, fase)
         }

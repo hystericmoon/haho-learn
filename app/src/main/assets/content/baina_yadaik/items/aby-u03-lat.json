@@ -1,0 +1,315 @@
+[
+  {
+    "id": "aby-u03-q1",
+    "skill_id": "aby-u03-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata بَيْتٌ?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "بَيْتٌ",
+    "latin": "baitun",
+    "options": [
+      "Rumah",
+      "Apartemen",
+      "Kamar",
+      "Sekolah"
+    ],
+    "answer": "Rumah",
+    "hint": "Kata yang sangat umum untuk tempat tinggal.",
+    "explanation": "بَيْتٌ artinya rumah.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u03-q2",
+    "skill_id": "aby-u03-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Ruangan tempat kita tidur disebut ...",
+    "audio_text": "Ruangan tempat kita tidur disebut ...",
+    "audio_lang": "ar",
+    "audio_ar": "غُرْفَةُ النَّوْمِ",
+    "latin": "ghurfatun naum",
+    "options": [
+      "غُرْفَةُ النَّوْمِ",
+      "غُرْفَةُ الْجُلُوْسِ",
+      "الْمَطْبَخُ",
+      "الْحَمَّامُ"
+    ],
+    "answer": "غُرْفَةُ النَّوْمِ",
+    "hint": "النَّوْمُ artinya tidur.",
+    "explanation": "غُرْفَةُ النَّوْمِ berarti kamar tidur.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u03-q3",
+    "skill_id": "aby-u03-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Ruangan tempat menerima tamu atau duduk bersama keluarga disebut ...",
+    "audio_text": "Ruangan tempat menerima tamu atau duduk bersama keluarga disebut ...",
+    "audio_lang": "ar",
+    "audio_ar": "غُرْفَةُ الْجُلُوْسِ",
+    "latin": "ghurfatul juluus",
+    "options": [
+      "غُرْفَةُ الْجُلُوْسِ",
+      "غُرْفَةُ النَّوْمِ",
+      "الْمَطْبَخُ",
+      "الْحَمَّامُ"
+    ],
+    "answer": "غُرْفَةُ الْجُلُوْسِ",
+    "hint": "الْجُلُوْسُ berarti duduk.",
+    "explanation": "غُرْفَةُ الْجُلُوْسِ berarti ruang duduk / ruang tamu.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u03-q4",
+    "skill_id": "aby-u03-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata سَرِيْرٌ?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "سَرِيْرٌ",
+    "latin": "sariirun",
+    "options": [
+      "Tempat tidur / ranjang",
+      "Meja",
+      "Lemari",
+      "Karpet"
+    ],
+    "answer": "Tempat tidur / ranjang",
+    "hint": "Perabot utama di dalam kamar tidur.",
+    "explanation": "سَرِيْرٌ artinya tempat tidur atau ranjang.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u03-q5",
+    "skill_id": "aby-u03-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Kata tanya untuk menanyakan jumlah (\"berapa\") adalah ...",
+    "audio_text": "Kata tanya untuk menanyakan jumlah (\"berapa\") adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "كَمْ",
+    "latin": "kam",
+    "options": [
+      "كَمْ",
+      "مَنْ",
+      "أَيْنَ",
+      "هَلْ"
+    ],
+    "answer": "كَمْ",
+    "hint": "Contoh: كَمْ غُرْفَةً فِي الْبَيْتِ؟",
+    "explanation": "كَمْ artinya berapa.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u03-q6",
+    "skill_id": "aby-u03-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Lengkapi jawaban: \"أَيْنَ تَسْكُنُ؟\" -> \"... فِيْ بَيْتٍ جَمِيْلٍ\"",
+    "audio_text": "Lengkapi jawaban: \"\" -> \"... \"",
+    "audio_lang": "ar",
+    "audio_ar": "أَيْنَ تَسْكُنُ ، فِيْ بَيْتٍ جَمِيْلٍ",
+    "latin": "askunu",
+    "options": [
+      "أَسْكُنُ",
+      "تَسْكُنُ",
+      "يَسْكُنُ",
+      "نَسْكُنُ"
+    ],
+    "answer": "أَسْكُنُ",
+    "hint": "Untuk jawaban \"saya tinggal\", kata kerja diawali hamzah أَ-.",
+    "explanation": "أَسْكُنُ berarti saya tinggal.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u03-q7",
+    "skill_id": "aby-u03-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata خَلْفَ dalam kalimat \"الْحَدِيْقَةُ خَلْفَ الْبَيْتِ\"?",
+    "audio_text": "Apa arti kata dalam kalimat \"\"?",
+    "audio_lang": "ar",
+    "audio_ar": "خَلْفَ ، الْحَدِيْقَةُ خَلْفَ الْبَيْتِ",
+    "latin": "khalfa",
+    "options": [
+      "Di belakang",
+      "Di depan",
+      "Di dalam",
+      "Di atas"
+    ],
+    "answer": "Di belakang",
+    "hint": "Lawan kata dari أَمَامَ (di depan).",
+    "explanation": "خَلْفَ artinya di belakang.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u03-q8",
+    "skill_id": "aby-u03-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Kata hubung \"atau\" dalam pertanyaan pilihan \"فِيْ بَيْتٍ ... فِيْ شَقَّةٍ؟\" adalah ...",
+    "audio_text": "Kata hubung \"atau\" dalam pertanyaan pilihan \"\" adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "فِيْ بَيْتٍ ... فِيْ شَقَّةٍ",
+    "latin": "am",
+    "options": [
+      "أَمْ",
+      "وَمَا",
+      "فِيْ",
+      "نَعَمْ"
+    ],
+    "answer": "أَمْ",
+    "hint": "Dipakai bersama هَلْ untuk memilih satu dari dua hal.",
+    "explanation": "أَمْ artinya atau (dalam kalimat tanya).",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u03-q9",
+    "skill_id": "aby-u03-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Di ruangan mana kita biasa meletakkan kompor (فُرْنٌ) dan kulkas (ثَلَّاجَةٌ)?",
+    "audio_text": "Di ruangan mana kita biasa meletakkan kompor () dan kulkas ()?",
+    "audio_lang": "ar",
+    "audio_ar": "فُرْنٌ ، ثَلَّاجَةٌ",
+    "latin": "al-mathbakhu",
+    "options": [
+      "الْمَطْبَخُ",
+      "غُرْفَةُ النَّوْمِ",
+      "الْحَمَّامُ",
+      "غُرْفَةُ الْجُلُوْسِ"
+    ],
+    "answer": "الْمَطْبَخُ",
+    "hint": "Ruangan tempat memasak dan menyimpan makanan.",
+    "explanation": "الْمَطْبَخُ (dapur) adalah tempat kompor dan kulkas.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u03-q10",
+    "skill_id": "aby-u03-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata شَقَّةٌ?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "شَقَّةٌ",
+    "latin": "syaqqatun",
+    "options": [
+      "Apartemen",
+      "Masjid",
+      "Kantor",
+      "Taman"
+    ],
+    "answer": "Apartemen",
+    "hint": "Hunian bertingkat yang berada di lantai tertentu.",
+    "explanation": "شَقَّةٌ artinya apartemen.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u03-q11",
+    "skill_id": "aby-u03-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat \"Saya tinggal di rumah\":",
+    "audio_text": "Susun kata menjadi kalimat \"Saya tinggal di rumah\":",
+    "audio_lang": "ar",
+    "audio_ar": "أَسْكُنُ ، فِيْ ، بَيْتٍ",
+    "latin": "askunu fii baitin",
+    "options": [
+      "فِيْ",
+      "بَيْتٍ",
+      "أَسْكُنُ"
+    ],
+    "answer": "أَسْكُنُ,فِيْ,بَيْتٍ",
+    "hint": "Mulai dengan kata kerja أَسْكُنُ.",
+    "explanation": "Susunan yang benar: أَسْكُنُ فِيْ بَيْتٍ.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u03-q12",
+    "skill_id": "aby-u03-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "order",
+    "prompt": "Susun pertanyaan \"Apakah kamu tinggal di apartemen?\":",
+    "audio_text": "Susun pertanyaan \"Apakah kamu tinggal di apartemen?\":",
+    "audio_lang": "ar",
+    "audio_ar": "هَلْ ، تَسْكُنُ ، فِيْ ، شَقَّةٍ",
+    "latin": "hal taskunu fii syaqqatin?",
+    "options": [
+      "تَسْكُنُ",
+      "شَقَّةٍ؟",
+      "هَلْ",
+      "فِيْ"
+    ],
+    "answer": "هَلْ,تَسْكُنُ,فِيْ,شَقَّةٍ؟",
+    "hint": "Kata tanya هَلْ selalu di depan.",
+    "explanation": "Susunan yang benar: هَلْ تَسْكُنُ فِيْ شَقَّةٍ؟",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u03-q13",
+    "skill_id": "aby-u03-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "order",
+    "prompt": "Susun kalimat \"Masjid itu di depan rumah\":",
+    "audio_text": "Susun kalimat \"Masjid itu di depan rumah\":",
+    "audio_lang": "ar",
+    "audio_ar": "اَلْمَسْجِدُ ، أَمَامَ ، الْبَيْتِ",
+    "latin": "al-masjidu amaamal baiti",
+    "options": [
+      "أَمَامَ",
+      "الْبَيْتِ",
+      "اَلْمَسْجِدُ"
+    ],
+    "answer": "اَلْمَسْجِدُ,أَمَامَ,الْبَيْتِ",
+    "hint": "Subjek masjid, lalu kata tempat أَمَامَ.",
+    "explanation": "Susunan yang benar: اَلْمَسْجِدُ أَمَامَ الْبَيْتِ.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u03-q14",
+    "skill_id": "aby-u03-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "match",
+    "prompt": "Pasangkan nama ruangan dengan artinya!",
+    "audio_text": "Pasangkan nama ruangan dengan artinya!",
+    "audio_lang": "ar",
+    "audio_ar": "مَطْبَخٌ ، حَمَّامٌ ، غُرْفَةُ النَّوْمِ ، بَيْتٌ",
+    "latin": "mathbakhun, hammaamun, ghurfatun naum, baitun",
+    "options": [
+      "مَطْبَخٌ=Dapur",
+      "حَمَّامٌ=Kamar mandi",
+      "غُرْفَةُ النَّوْمِ=Kamar tidur",
+      "بَيْتٌ=Rumah"
+    ],
+    "answer": "مَطْبَخٌ=Dapur|حَمَّامٌ=Kamar mandi|غُرْفَةُ النَّوْمِ=Kamar tidur|بَيْتٌ=Rumah",
+    "hint": "Cocokkan kata benda ruangan di Unit 3.",
+    "explanation": "Semua kosakata ruangan telah dipasangkan.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u03-q15",
+    "skill_id": "aby-u03-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "match",
+    "prompt": "Pasangkan kata keterangan tempat dengan artinya!",
+    "audio_text": "Pasangkan kata keterangan tempat dengan artinya!",
+    "audio_lang": "ar",
+    "audio_ar": "فِيْ ، عَلَى ، أَمَامَ ، خَلْفَ",
+    "latin": "fii, 'alaa, amaama, khalfa",
+    "options": [
+      "فِيْ=Di dalam",
+      "عَلَى=Di atas",
+      "أَمَامَ=Di depan",
+      "خَلْفَ=Di belakang"
+    ],
+    "answer": "فِيْ=Di dalam|عَلَى=Di atas|أَمَامَ=Di depan|خَلْفَ=Di belakang",
+    "hint": "Keempat kata ini sering muncul di latihan Unit 3.",
+    "explanation": "Semua kata keterangan tempat cocok.",
+    "difficulty": 2
+  }
+]

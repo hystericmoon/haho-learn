@@ -1,0 +1,313 @@
+[
+  {
+    "id": "aby-u07-q1",
+    "skill_id": "aby-u07-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata الدِّرَاسَةُ?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "الدِّرَاسَةُ",
+    "latin": "ad-diraasatu",
+    "options": [
+      "Belajar / studi",
+      "Bekerja",
+      "Berbelanja",
+      "Bepergian"
+    ],
+    "answer": "Belajar / studi",
+    "hint": "Judul Unit 7.",
+    "explanation": "الدِّرَاسَةُ berarti belajar atau studi.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u07-q2",
+    "skill_id": "aby-u07-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Bahasa Arab untuk mata pelajaran \"Matematika\" adalah ...",
+    "audio_text": "Bahasa Arab untuk mata pelajaran \"Matematika\" adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "الرِّيَاضِيَّاتُ",
+    "latin": "ar-riyaadhiyyaatu",
+    "options": [
+      "الرِّيَاضِيَّاتُ",
+      "الْعُلُوْمُ",
+      "اللُّغَةُ الْعَرَبِيَّةُ",
+      "التَّارِيْخُ"
+    ],
+    "answer": "الرِّيَاضِيَّاتُ",
+    "hint": "Ilmu hitung dan angka.",
+    "explanation": "الرِّيَاضِيَّاتُ artinya matematika.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u07-q3",
+    "skill_id": "aby-u07-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Ruangan tempat meminjam dan membaca banyak buku adalah ...",
+    "audio_text": "Ruangan tempat meminjam dan membaca banyak buku adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "الْمَكْتَبَةُ",
+    "latin": "al-maktabatu",
+    "options": [
+      "الْمَكْتَبَةُ",
+      "الْمَطْبَخُ",
+      "الْمَسْجِدُ",
+      "الْمَلْعَبُ"
+    ],
+    "answer": "الْمَكْتَبَةُ",
+    "hint": "Berasal dari kata كِتَابٌ (buku).",
+    "explanation": "الْمَكْتَبَةُ berarti perpustakaan.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u07-q4",
+    "skill_id": "aby-u07-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata الْحِصَّةُ الْأُوْلَى?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "الْحِصَّةُ الْأُوْلَى",
+    "latin": "al-hishshatul uulaa",
+    "options": [
+      "Jam pelajaran pertama",
+      "Hari pertama",
+      "Kelas terakhir",
+      "Ujian akhir"
+    ],
+    "answer": "Jam pelajaran pertama",
+    "hint": "حِصَّةٌ = jam pelajaran/sesi, أُوْلَى = pertama.",
+    "explanation": "الْحِصَّةُ الْأُوْلَى artinya jam pelajaran pertama.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u07-q5",
+    "skill_id": "aby-u07-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Kata kerja yang artinya \"dimulai\" untuk kata kerja pelajaran adalah ...",
+    "audio_text": "Kata kerja yang artinya \"dimulai\" untuk kata kerja pelajaran adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "تَبْدَأُ",
+    "latin": "tabda-u",
+    "options": [
+      "تَبْدَأُ",
+      "تَنْتَهِي",
+      "تَقْرَأُ",
+      "تَكْتُبُ"
+    ],
+    "answer": "تَبْدَأُ",
+    "hint": "Lawan katanya adalah تَنْتَهِي (berakhir).",
+    "explanation": "تَبْدَأُ berarti dimulai.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u07-q6",
+    "skill_id": "aby-u07-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Kata kerja yang artinya \"berakhir / selesai\" adalah ...",
+    "audio_text": "Kata kerja yang artinya \"berakhir / selesai\" adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "تَنْتَهِي",
+    "latin": "tantahii",
+    "options": [
+      "تَنْتَهِي",
+      "تَبْدَأُ",
+      "تَدْرُسُ",
+      "تَنْظُرُ"
+    ],
+    "answer": "تَنْتَهِي",
+    "hint": "Lawan kata dari تَبْدَأُ.",
+    "explanation": "تَنْتَهِي berarti berakhir.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u07-q7",
+    "skill_id": "aby-u07-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Bahasa Arab untuk \"buku tulis\" dan \"pena\" adalah ...",
+    "audio_text": "Bahasa Arab untuk \"buku tulis\" dan \"pena\" adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "دَفْتَرٌ وَقَلَمٌ",
+    "latin": "daftarun wa qalamun",
+    "options": [
+      "دَفْتَرٌ وَقَلَمٌ",
+      "كِتَابٌ وَسَرِيْرٌ",
+      "مَكْتَبٌ وَطَعَامٌ",
+      "فَصْلٌ وَشَقَّةٌ"
+    ],
+    "answer": "دَفْتَرٌ وَقَلَمٌ",
+    "hint": "Dua benda yang selalu dipakai mencatat di kelas.",
+    "explanation": "دَفْتَرٌ = buku tulis, قَلَمٌ = pena.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u07-q8",
+    "skill_id": "aby-u07-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Bagaimana kalimat \"Saya belajar di pesantren\" yang benar?",
+    "audio_text": "Bagaimana kalimat \"Saya belajar di pesantren\" yang benar?",
+    "audio_lang": "ar",
+    "audio_ar": "أَدْرُسُ فِي الْمَعْهَدِ",
+    "latin": "adrusu fil ma'had",
+    "options": [
+      "أَدْرُسُ فِي الْمَعْهَدِ",
+      "أَعْمَلُ فِي الْمَطْبَخِ",
+      "أَنَامُ فِي الْفَصْلِ",
+      "أَسْكُنُ فِي الْحَمَّامِ"
+    ],
+    "answer": "أَدْرُسُ فِي الْمَعْهَدِ",
+    "hint": "اَلْمَعْهَدُ berarti pondok pesantren atau lembaga pendidikan.",
+    "explanation": "أَدْرُسُ فِي الْمَعْهَدِ berarti saya belajar di pesantren.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u07-q9",
+    "skill_id": "aby-u07-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kalimat \"اُنْظُرْ إِلَى السَّبُّوْرَةِ\"?",
+    "audio_text": "Apa arti kalimat \"\"?",
+    "audio_lang": "ar",
+    "audio_ar": "اُنْظُرْ إِلَى السَّبُّوْرَةِ",
+    "latin": "undhur ilas sabbuurah",
+    "options": [
+      "Lihatlah ke papan tulis",
+      "Tulislah di buku",
+      "Bukalah pintu kelas",
+      "Duduklah di kursi"
+    ],
+    "answer": "Lihatlah ke papan tulis",
+    "hint": "سَبُّوْرَةٌ = papan tulis, اُنْظُرْ = lihatlah.",
+    "explanation": "اُنْظُرْ إِلَى السَّبُّوْرَةِ artinya lihatlah ke papan tulis.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u07-q10",
+    "skill_id": "aby-u07-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Kata ganti untuk \"kami belajar\" adalah ...",
+    "audio_text": "Kata ganti untuk \"kami belajar\" adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "نَدْرُسُ",
+    "latin": "nadrusu",
+    "options": [
+      "نَدْرُسُ",
+      "أَدْرُسُ",
+      "تَدْرُسُ",
+      "يَدْرُسُ"
+    ],
+    "answer": "نَدْرُسُ",
+    "hint": "Pelaku 'kami' memakai awalan نَـ.",
+    "explanation": "نَدْرُسُ berarti kami belajar.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u07-q11",
+    "skill_id": "aby-u07-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat \"Saya belajar bahasa Arab\":",
+    "audio_text": "Susun kata menjadi kalimat \"Saya belajar bahasa Arab\":",
+    "audio_lang": "ar",
+    "audio_ar": "أَدْرُسُ ، اللُّغَةَ ، الْعَرَبِيَّةَ",
+    "latin": "adrusul lughatal 'arabiyyah",
+    "options": [
+      "اللُّغَةَ",
+      "أَدْرُسُ",
+      "الْعَرَبِيَّةَ"
+    ],
+    "answer": "أَدْرُسُ,اللُّغَةَ,الْعَرَبِيَّةَ",
+    "hint": "Mulai dengan kata kerja أَدْرُسُ.",
+    "explanation": "Susunan yang benar: أَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u07-q12",
+    "skill_id": "aby-u07-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat \"Guru masuk ke kelas\":",
+    "audio_text": "Susun kata menjadi kalimat \"Guru masuk ke kelas\":",
+    "audio_lang": "ar",
+    "audio_ar": "يَدْخُلُ ، الْمُدَرِّسُ ، الْفَصْلَ",
+    "latin": "yadkhulul mudarrisul fashla",
+    "options": [
+      "الْفَصْلَ",
+      "يَدْخُلُ",
+      "الْمُدَرِّسُ"
+    ],
+    "answer": "يَدْخُلُ,الْمُدَرِّسُ,الْفَصْلَ",
+    "hint": "Kata kerja يَدْخُلُ lalu pelaku الْمُدَرِّسُ.",
+    "explanation": "Susunan yang benar: يَدْخُلُ الْمُدَرِّسُ الْفَصْلَ.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u07-q13",
+    "skill_id": "aby-u07-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "order",
+    "prompt": "Susun kata menjadi pertanyaan \"Apa yang kamu pelajari?\":",
+    "audio_text": "Susun kata menjadi pertanyaan \"Apa yang kamu pelajari?\":",
+    "audio_lang": "ar",
+    "audio_ar": "مَاذَا ، تَدْرُسُ",
+    "latin": "maadzaa tadrusu?",
+    "options": [
+      "تَدْرُسُ؟",
+      "مَاذَا"
+    ],
+    "answer": "مَاذَا,تَدْرُسُ؟",
+    "hint": "Kata tanya مَاذَا di awal.",
+    "explanation": "Susunan yang benar: مَاذَا تَدْرُسُ؟",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u07-q14",
+    "skill_id": "aby-u07-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "match",
+    "prompt": "Pasangkan perlengkapan sekolah dengan artinya!",
+    "audio_text": "Pasangkan perlengkapan sekolah dengan artinya!",
+    "audio_lang": "ar",
+    "audio_ar": "كِتَابٌ ، دَفْتَرٌ ، قَلَمٌ ، حَقِيْبَةٌ",
+    "latin": "kitaabun, daftarun, qalamun, haqiibatun",
+    "options": [
+      "كِتَابٌ=Buku cetak",
+      "دَفْتَرٌ=Buku tulis",
+      "قَلَمٌ=Pena",
+      "حَقِيْبَةٌ=Tas"
+    ],
+    "answer": "كِتَابٌ=Buku cetak|دَفْتَرٌ=Buku tulis|قَلَمٌ=Pena|حَقِيْبَةٌ=Tas",
+    "hint": "Barang yang dibawa di tas sekolah.",
+    "explanation": "Keempat benda sekolah sudah cocok.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u07-q15",
+    "skill_id": "aby-u07-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "match",
+    "prompt": "Pasangkan kata kerja kelas berikut dengan artinya!",
+    "audio_text": "Pasangkan kata kerja kelas berikut dengan artinya!",
+    "audio_lang": "ar",
+    "audio_ar": "أَدْرُسُ ، أَكْتُبُ ، أَسْأَلُ ، أَفْهَمُ",
+    "latin": "adrusu, aktubu, as-alu, afhamu",
+    "options": [
+      "أَدْرُسُ=Saya belajar",
+      "أَكْتُبُ=Saya menulis",
+      "أَسْأَلُ=Saya bertanya",
+      "أَفْهَمُ=Saya paham"
+    ],
+    "answer": "أَدْرُسُ=Saya belajar|أَكْتُبُ=Saya menulis|أَسْأَلُ=Saya bertanya|أَفْهَمُ=Saya paham",
+    "hint": "Kata kerja penting saat belajar di kelas.",
+    "explanation": "Keempat kata kerja belajar cocok.",
+    "difficulty": 2
+  }
+]

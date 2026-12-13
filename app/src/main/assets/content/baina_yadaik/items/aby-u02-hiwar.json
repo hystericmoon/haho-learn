@@ -1,0 +1,179 @@
+{
+  "id": "aby-u02-hiwar",
+  "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+  "title": "Wahdah 2: Hiwar — Keluarga",
+  "scene": "yard",
+  "paragraphs": [
+    "عَلِيٌّ: السَّلَامُ عَلَيْكُمْ يَا عَمَّارُ.",
+    "عَمَّارٌ: وَعَلَيْكُمُ السَّلَامُ يَا عَلِيُّ.",
+    "عَلِيٌّ: هٰذِهِ صُوْرَةُ أُسْرَتِيْ.",
+    "عَمَّارٌ: مَا شَاءَ اللّٰهُ! مَنْ هٰذَا؟",
+    "عَلِيٌّ: هٰذَا وَالِدِيْ عَدْنَانُ، هُوَ مُهَنْدِسٌ.",
+    "عَمَّارٌ: وَمَنْ هٰذِهِ؟",
+    "عَلِيٌّ: هٰذِهِ وَالِدَتِيْ سَعِيْدَةُ، هِيَ طَبِيْبَةٌ. وَهٰذَا جَدِّيْ وَهٰذِهِ جَدَّتِيْ.",
+    "عَمَّارٌ: بَارَكَ اللّٰهُ فِيْ أُسْرَتِكَ يَا عَلِيُّ!"
+  ],
+  "paragraphs_latin": [
+    "'Aliyyun: As-salaamu 'alaikum yaa 'Ammaaru.",
+    "'Ammaarun: Wa 'alaikumus-salaam yaa 'Aliyyu.",
+    "'Aliyyun: Haadzihi shuuratu usratii.",
+    "'Ammaarun: Maasyaa-Allaah! Man haadzaa?",
+    "'Aliyyun: Haadzaa waalidii 'Adnaanu, huwa muhandisun.",
+    "'Ammaarun: Wa man haadzihi?",
+    "'Aliyyun: Haadzihi waalidatii Sa'iidatu, hiya thabiibatun. Wa haadzaa jaddii wa haadzihi jaddatii.",
+    "'Ammaarun: Baarakallaahu fii usratika yaa 'Aliyyu!"
+  ],
+  "paragraphs_id": [
+    "Ali: Semoga keselamatan tercurah atasmu, wahai Ammar.",
+    "Ammar: Dan atasmu keselamatan, wahai Ali.",
+    "Ali: Ini foto keluargaku.",
+    "Ammar: Masyaallah! Siapa ini?",
+    "Ali: Ini ayahku Adnan, beliau seorang insinyur.",
+    "Ammar: Dan siapa ini?",
+    "Ali: Ini ibuku Saidah, beliau seorang dokter. Dan ini kakekku serta ini nenekku.",
+    "Ammar: Semoga Allah memberkahi keluargamu, wahai Ali!"
+  ],
+  "vocabulary": [
+    {
+      "word": "أُسْرَةٌ",
+      "meaning": "Keluarga (usratun)"
+    },
+    {
+      "word": "أَبٌ / وَالِدٌ",
+      "meaning": "Ayah (abun / waalidun)"
+    },
+    {
+      "word": "أُمٌّ / وَالِدَةٌ",
+      "meaning": "Ibu (ummun / waalidatun)"
+    },
+    {
+      "word": "أَخٌ / أُخْتٌ",
+      "meaning": "Saudara laki-laki / Saudari perempuan (akhun / ukhtun)"
+    },
+    {
+      "word": "جَدٌّ / جَدَّةٌ",
+      "meaning": "Kakek / Nenek (jaddun / jaddatun)"
+    },
+    {
+      "word": "عَمٌّ / عَمَّةٌ",
+      "meaning": "Paman / Bibi (dari pihak ayah) ('ammun / 'ammatun)"
+    },
+    {
+      "word": "اِبْنٌ / بِنْتٌ",
+      "meaning": "Anak laki-laki / Anak perempuan (ibnun / bintun)"
+    },
+    {
+      "word": "شَجَرَةُ الْأُسْرَةِ",
+      "meaning": "Pohon keluarga (syajaratul usrah)"
+    }
+  ],
+  "audio_text": "Simak dan bacalah percakapan Wahdah 2 tentang Keluarga.",
+  "audio_ar": "السَّلَامُ عَلَيْكُمْ يَا عَمَّارُ. وَعَلَيْكُمُ السَّلَامُ يَا عَلِيُّ. هٰذِهِ صُوْرَةُ أُسْرَتِيْ. مَا شَاءَ اللّٰهُ! مَنْ هٰذَا؟ هٰذَا وَالِدِيْ عَدْنَانُ، هُوَ مُهَنْدِسٌ. وَمَنْ هٰذِهِ؟ هٰذِهِ وَالِدَتِيْ سَعِيْدَةُ، هِيَ طَبِيْبَةٌ. وَهٰذَا جَدِّيْ وَهٰذِهِ جَدَّتِيْ. بَارَكَ اللّٰهُ فِيْ أُسْرَتِكَ يَا عَلِيُّ!",
+  "questions": [
+    {
+      "id": "aby-u02-h-q1",
+      "skill_id": "aby-u02-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Apa yang ditunjukkan Ali kepada Ammar?",
+      "audio_text": "Apa yang ditunjukkan Ali kepada Ammar?",
+      "audio_lang": "ar",
+      "audio_ar": "",
+      "latin": "",
+      "options": [
+        "Foto keluarganya",
+        "Buku sekolahnya",
+        "Rumah barunya",
+        "Kamar tidurnya"
+      ],
+      "answer": "Foto keluarganya",
+      "hint": "Lihat kata صُوْرَةُ أُسْرَتِيْ.",
+      "explanation": "صُوْرَةُ أُسْرَتِيْ berarti foto keluargaku.",
+      "difficulty": 1
+    },
+    {
+      "id": "aby-u02-h-q2",
+      "skill_id": "aby-u02-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Siapakah nama ayah Ali?",
+      "audio_text": "Siapakah nama ayah Ali?",
+      "audio_lang": "ar",
+      "audio_ar": "عَدْنَانُ",
+      "latin": "",
+      "options": [
+        "عَدْنَانُ",
+        "عَمَّارُ",
+        "سَعِيْدُ",
+        "خَالِدُ"
+      ],
+      "answer": "عَدْنَانُ",
+      "hint": "Cari kalimat هٰذَا وَالِدِيْ ...",
+      "explanation": "Ali berkata هٰذَا وَالِدِيْ عَدْنَانُ (Ini ayahku Adnan).",
+      "difficulty": 1
+    },
+    {
+      "id": "aby-u02-h-q3",
+      "skill_id": "aby-u02-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Apa profesi ibu Ali (سَعِيْدَةُ)?",
+      "audio_text": "Apa profesi ibu Ali (سَعِيْدَةُ)?",
+      "audio_lang": "ar",
+      "audio_ar": "سَعِيْدَةُ",
+      "latin": "",
+      "options": [
+        "طَبِيْبَةٌ (dokter)",
+        "مُهَنْدِسٌ (insinyur)",
+        "مُدَرِّسَةٌ (guru)",
+        "طَالِبَةٌ (siswi)"
+      ],
+      "answer": "طَبِيْبَةٌ (dokter)",
+      "hint": "Cari kalimat هِيَ ... setelah nama Sa'idah.",
+      "explanation": "Ibu Ali adalah طَبِيْبَةٌ (dokter perempuan).",
+      "difficulty": 2
+    },
+    {
+      "id": "aby-u02-h-q4",
+      "skill_id": "aby-u02-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Apa arti kata جَدَّتِيْ?",
+      "audio_text": "Apa arti kata جَدَّتِيْ?",
+      "audio_lang": "ar",
+      "audio_ar": "جَدَّتِيْ",
+      "latin": "",
+      "options": [
+        "Nenekku",
+        "Kakekku",
+        "Bibiku",
+        "Saudariku"
+      ],
+      "answer": "Nenekku",
+      "hint": "جَدٌّ artinya kakek, tambah ة menjadi perempuan.",
+      "explanation": "جَدَّتِيْ artinya nenekku.",
+      "difficulty": 2
+    },
+    {
+      "id": "aby-u02-h-q5",
+      "skill_id": "aby-u02-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Kalimat doa apa yang diucapkan Ammar untuk keluarga Ali?",
+      "audio_text": "Kalimat doa apa yang diucapkan Ammar untuk keluarga Ali?",
+      "audio_lang": "ar",
+      "audio_ar": "بَارَكَ اللّٰهُ فِيْ أُسْرَتِكَ",
+      "latin": "",
+      "options": [
+        "بَارَكَ اللّٰهُ فِيْ أُسْرَتِكَ",
+        "السَّلَامُ عَلَيْكُمْ",
+        "مَعَ السَّلَامَةِ",
+        "أَهْلًا وَسَهْلًا"
+      ],
+      "answer": "بَارَكَ اللّٰهُ فِيْ أُسْرَتِكَ",
+      "hint": "Lihat kalimat terakhir percakapan.",
+      "explanation": "Ammar mendoakan keberkahan dengan بَارَكَ اللّٰهُ فِيْ أُسْرَتِكَ.",
+      "difficulty": 3
+    }
+  ]
+}

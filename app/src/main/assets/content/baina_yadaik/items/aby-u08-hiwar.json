@@ -1,0 +1,173 @@
+{
+  "id": "aby-u08-hiwar",
+  "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+  "title": "Wahdah 8: Hiwar — Pekerjaan dan Profesi",
+  "scene": "classroom",
+  "paragraphs": [
+    "عُثْمَانُ: أَنَا طَبِيْبٌ، أَعْمَلُ فِي الْمُسْتَشْفَى. مَا عَمَلُكَ يَا عَلِيُّ؟",
+    "عَلِيٌّ: أَنَا مُهَنْدِسٌ، أَعْمَلُ فِي شَرِكَةِ الْبِنَاءِ.",
+    "عُثْمَانُ: كَمْ سَاعَةً تَعْمَلُ فِي الْيَوْمِ؟",
+    "عَلِيٌّ: أَعْمَلُ ثَمَانِيَ سَاعَاتٍ فِي الْيَوْمِ.",
+    "عُثْمَانُ: وَهَلْ تُحِبُّ عَمَلَكَ؟",
+    "عَلِيٌّ: نَعَمْ، أُحِبُّ عَمَلِيْ كَثِيْرًا، وَأَخْلِصُ فِيْهِ."
+  ],
+  "paragraphs_latin": [
+    "'Utsmaanu: Anaa thabiibun, a'malu fil mustasyfaa. Maa 'amaluka yaa 'Aliyyu?",
+    "'Aliyyun: Anaa muhandisun, a'malu fii syarikatil binaa'.",
+    "'Utsmaanu: Kam saa'atan ta'malu fil yaumi?",
+    "'Aliyyun: A'malu tsamaaniya saa'aatin fil yaumi.",
+    "'Utsmaanu: Wa hal tuhibbu 'amalaka?",
+    "'Aliyyun: Na'am, uhibbu 'amalii katsiiran, wa akhlishu fiih."
+  ],
+  "paragraphs_id": [
+    "Utsman: Saya seorang dokter, bekerja di rumah sakit. Apa pekerjaanmu, wahai Ali?",
+    "Ali: Saya seorang insinyur, bekerja di perusahaan bangunan.",
+    "Utsman: Berapa jam kamu bekerja dalam sehari?",
+    "Ali: Saya bekerja delapan jam sehari.",
+    "Utsman: Dan apakah kamu menyukai pekerjaanmu?",
+    "Ali: Ya, saya sangat menyukai pekerjaanku, dan saya tulus di dalamnya."
+  ],
+  "vocabulary": [
+    {
+      "word": "عَمَلٌ / مِهْنَةٌ",
+      "meaning": "Pekerjaan / Profesi ('amalun / mihnatun)"
+    },
+    {
+      "word": "طَبِيْبٌ / طَبِيْبَةٌ",
+      "meaning": "Dokter (lk / pr) (thabiibun / thabiibatun)"
+    },
+    {
+      "word": "مُدَرِّسٌ / مُدَرِّسَةٌ",
+      "meaning": "Guru (lk / pr) (mudarrisun / mudarrisatun)"
+    },
+    {
+      "word": "مُهَنْدِسٌ / مُهَنْدِسَةٌ",
+      "meaning": "Insinyur (lk / pr) (muhandisun / muhandisatun)"
+    },
+    {
+      "word": "طَيَّارٌ",
+      "meaning": "Pilot (thayyaarun)"
+    },
+    {
+      "word": "صَيْدَلِيٌّ",
+      "meaning": "Apoteker (shaidaliyyun)"
+    },
+    {
+      "word": "مُسْتَشْفَى",
+      "meaning": "Rumah sakit (mustasyfaa)"
+    },
+    {
+      "word": "شَرِكَةٌ",
+      "meaning": "Perusahaan (syarikatun)"
+    }
+  ],
+  "audio_text": "Simak dan bacalah percakapan Wahdah 8 tentang Pekerjaan dan Profesi.",
+  "audio_ar": "أَنَا طَبِيْبٌ، أَعْمَلُ فِي الْمُسْتَشْفَى. مَا عَمَلُكَ يَا عَلِيُّ؟ أَنَا مُهَنْدِسٌ، أَعْمَلُ فِي شَرِكَةِ الْبِنَاءِ. كَمْ سَاعَةً تَعْمَلُ فِي الْيَوْمِ؟ أَعْمَلُ ثَمَانِيَ سَاعَاتٍ فِي الْيَوْمِ. وَهَلْ تُحِبُّ عَمَلَكَ؟ نَعَمْ، أُحِبُّ عَمَلِيْ كَثِيْرًا، وَأَخْلِصُ فِيْهِ.",
+  "questions": [
+    {
+      "id": "aby-u08-h-q1",
+      "skill_id": "aby-u08-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Apa pekerjaan Utsman?",
+      "audio_text": "Apa pekerjaan Utsman?",
+      "audio_lang": "ar",
+      "audio_ar": "طَبِيْبٌ",
+      "latin": "",
+      "options": [
+        "Dokter (طَبِيْبٌ)",
+        "Insinyur",
+        "Guru",
+        "Pilot"
+      ],
+      "answer": "Dokter (طَبِيْبٌ)",
+      "hint": "Lihat kalimat pertama Utsman.",
+      "explanation": "Utsman berkata أَنَا طَبِيْبٌ (Saya dokter).",
+      "difficulty": 1
+    },
+    {
+      "id": "aby-u08-h-q2",
+      "skill_id": "aby-u08-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Di mana Ali bekerja?",
+      "audio_text": "Di mana Ali bekerja?",
+      "audio_lang": "ar",
+      "audio_ar": "",
+      "latin": "",
+      "options": [
+        "Di perusahaan bangunan",
+        "Di rumah sakit",
+        "Di sekolah",
+        "Di apotek"
+      ],
+      "answer": "Di perusahaan bangunan",
+      "hint": "Cari kata شَرِكَةٌ.",
+      "explanation": "Ali bekerja di شَرِكَةِ الْبِنَاءِ (perusahaan bangunan).",
+      "difficulty": 1
+    },
+    {
+      "id": "aby-u08-h-q3",
+      "skill_id": "aby-u08-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Berapa jam Ali bekerja dalam sehari?",
+      "audio_text": "Berapa jam Ali bekerja dalam sehari?",
+      "audio_lang": "ar",
+      "audio_ar": "",
+      "latin": "",
+      "options": [
+        "Delapan jam",
+        "Lima jam",
+        "Enam jam",
+        "Sepuluh jam"
+      ],
+      "answer": "Delapan jam",
+      "hint": "Cari kata bilangan ثَمَانِيَ.",
+      "explanation": "ثَمَانِيَ سَاعَاتٍ berarti delapan jam.",
+      "difficulty": 2
+    },
+    {
+      "id": "aby-u08-h-q4",
+      "skill_id": "aby-u08-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Apa arti kata مَا عَمَلُكَ؟",
+      "audio_text": "Apa arti kata مَا عَمَلُكَ؟",
+      "audio_lang": "ar",
+      "audio_ar": "مَا عَمَلُكَ",
+      "latin": "",
+      "options": [
+        "Apa pekerjaanmu?",
+        "Di mana rumahmu?",
+        "Siapa namamu?",
+        "Berapa umurmu?"
+      ],
+      "answer": "Apa pekerjaanmu?",
+      "hint": "عَمَلٌ berarti pekerjaan.",
+      "explanation": "مَا عَمَلُكَ berarti Apa pekerjaanmu?.",
+      "difficulty": 2
+    },
+    {
+      "id": "aby-u08-h-q5",
+      "skill_id": "aby-u08-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Apa arti kata الْمُسْتَشْفَى?",
+      "audio_text": "Apa arti kata الْمُسْتَشْفَى?",
+      "audio_lang": "ar",
+      "audio_ar": "الْمُسْتَشْفَى",
+      "latin": "",
+      "options": [
+        "Rumah sakit",
+        "Perusahaan",
+        "Sekolah",
+        "Bandara"
+      ],
+      "answer": "Rumah sakit",
+      "hint": "Tempat kerja seorang dokter.",
+      "explanation": "الْمُسْتَشْفَى artinya rumah sakit.",
+      "difficulty": 3
+    }
+  ]
+}

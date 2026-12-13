@@ -1,0 +1,179 @@
+{
+  "id": "aby-u09-hiwar",
+  "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+  "title": "Wahdah 9: Hiwar — Belanja dan Pasar",
+  "scene": "yard",
+  "paragraphs": [
+    "الْبَائِعُ: أَهْلًا وَسَهْلًا، مَاذَا تُرِيْدُ؟",
+    "الْمُشْتَرِي: أُرِيْدُ قَمِيْصًا، مِنْ فَضْلِكَ.",
+    "الْبَائِعُ: تَفَضَّلْ هُنَا، هٰذَا قِسْمُ الْقُمْصَانِ. أَيَّ لَوْنٍ تُرِيْدُ؟",
+    "الْمُشْتَرِي: أُرِيْدُ قَمِيْصًا أَبْيَضَ وَثَوْبًا أَزْرَقَ.",
+    "الْبَائِعُ: تَفَضَّلْ، هٰذَا الْقَمِيْصُ جَمِيْلٌ جِدًّا.",
+    "الْمُشْتَرِي: بِكَمِ الْقَمِيْصُ؟",
+    "الْبَائِعُ: الْقَمِيْصُ بِثَلَاثِيْنَ رِيَالًا.",
+    "الْمُشْتَرِي: تَفَضَّلْ هٰذِهِ ثَلَاثُوْنَ رِيَالًا. شُكْرًا."
+  ],
+  "paragraphs_latin": [
+    "Al-Baa-i': Ahlan wa sahlan, maadzaa turiidu?",
+    "Al-Musytarii: Uriidu qamiishan, min fadhlika.",
+    "Al-Baa-i': Tafadhdhal hunaa, haadzaa qismul qumshaan. Ayya launin turiidu?",
+    "Al-Musytarii: Uriidu qamiishan abyadha wa tsauban azraqa.",
+    "Al-Baa-i': Tafadhdhal, haadzal qamiishu jamiilun jiddan.",
+    "Al-Musytarii: Bikamil qamiishu?",
+    "Al-Baa-i': Al-qamiishu bitsalaatsiina riyaalan.",
+    "Al-Musytarii: Tafadhdhal haadzihi tsalaatsuuna riyaalan. Syukran."
+  ],
+  "paragraphs_id": [
+    "Penjual: Selamat datang, apa yang kamu inginkan?",
+    "Pembeli: Saya mau sebuah kemeja, permisi/tolong.",
+    "Penjual: Silakan di sini, ini bagian kemeja. Warna apa yang kamu mau?",
+    "Pembeli: Saya mau kemeja putih dan baju biru.",
+    "Penjual: Silakan, kemeja ini sangat bagus.",
+    "Pembeli: Berapa harga kemeja ini?",
+    "Penjual: Kemeja ini harganya tiga puluh riyal.",
+    "Pembeli: Ini tiga puluh riyal. Terima kasih."
+  ],
+  "vocabulary": [
+    {
+      "word": "اَلسُّوْقُ",
+      "meaning": "Pasar (as-suuqu)"
+    },
+    {
+      "word": "بَائِعٌ / مُشْتَرٍ",
+      "meaning": "Penjual / Pembeli (baa-i'un / musytarin)"
+    },
+    {
+      "word": "قَمِيْصٌ / ثَوْبٌ",
+      "meaning": "Kemeja / Gamis-baju (qamiishun / tsaubun)"
+    },
+    {
+      "word": "حِذَاءٌ",
+      "meaning": "Sepatu (hidzaa-un)"
+    },
+    {
+      "word": "رِيَالٌ",
+      "meaning": "Riyal (satuan mata uang) (riyaalun)"
+    },
+    {
+      "word": "بِكَمْ هٰذَا؟",
+      "meaning": "Berapa harga ini? (bikam haadzaa?)"
+    },
+    {
+      "word": "أَبْيَضُ / أَسْوَدُ",
+      "meaning": "Putih / Hitam (abyadhu / aswadu)"
+    },
+    {
+      "word": "مَطْلُوْبٌ / رَخِيْصٌ / غَالٍ",
+      "meaning": "Diminta / Murah / Mahal (mathluubun / rakhiishun / ghaalin)"
+    }
+  ],
+  "audio_text": "Simak dan bacalah percakapan Wahdah 9 tentang Belanja dan Pasar.",
+  "audio_ar": "أَهْلًا وَسَهْلًا، مَاذَا تُرِيْدُ؟ أُرِيْدُ قَمِيْصًا، مِنْ فَضْلِكَ. تَفَضَّلْ هُنَا، هٰذَا قِسْمُ الْقُمْصَانِ. أَيَّ لَوْنٍ تُرِيْدُ؟ أُرِيْدُ قَمِيْصًا أَبْيَضَ وَثَوْبًا أَزْرَقَ. تَفَضَّلْ، هٰذَا الْقَمِيْصُ جَمِيْلٌ جِدًّا. بِكَمِ الْقَمِيْصُ؟ الْقَمِيْصُ بِثَلَاثِيْنَ رِيَالًا. تَفَضَّلْ هٰذِهِ ثَلَاثُوْنَ رِيَالًا. شُكْرًا.",
+  "questions": [
+    {
+      "id": "aby-u09-h-q1",
+      "skill_id": "aby-u09-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Siapa yang bertanya \"مَاذَا تُرِيْدُ؟\"?",
+      "audio_text": "Siapa yang bertanya \"مَاذَا تُرِيْدُ؟\"?",
+      "audio_lang": "ar",
+      "audio_ar": "مَاذَا تُرِيْدُ",
+      "latin": "",
+      "options": [
+        "الْبَائِعُ (penjual)",
+        "الْمُشْتَرِي (pembeli)",
+        "الْمُدَرِّسُ (guru)",
+        "الطَّبِيْبُ (dokter)"
+      ],
+      "answer": "الْبَائِعُ (penjual)",
+      "hint": "Lihat baris pertama percakapan.",
+      "explanation": "الْبَائِعُ (penjual) menyambut pembeli dengan مَاذَا تُرِيْدُ؟.",
+      "difficulty": 1
+    },
+    {
+      "id": "aby-u09-h-q2",
+      "skill_id": "aby-u09-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Warna kemeja apa yang dipilih pembeli?",
+      "audio_text": "Warna kemeja apa yang dipilih pembeli?",
+      "audio_lang": "ar",
+      "audio_ar": "أَبْيَضَ",
+      "latin": "",
+      "options": [
+        "Putih (أَبْيَضَ)",
+        "Merah",
+        "Hitam",
+        "Hijau"
+      ],
+      "answer": "Putih (أَبْيَضَ)",
+      "hint": "Cari kata setelah قَمِيْصًا.",
+      "explanation": "Pembeli memilih قَمِيْصًا أَبْيَضَ (kemeja putih).",
+      "difficulty": 1
+    },
+    {
+      "id": "aby-u09-h-q3",
+      "skill_id": "aby-u09-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Berapa harga kemeja itu?",
+      "audio_text": "Berapa harga kemeja itu?",
+      "audio_lang": "ar",
+      "audio_ar": "ثَلَاثِيْنَ رِيَالًا",
+      "latin": "",
+      "options": [
+        "30 riyal (ثَلَاثِيْنَ رِيَالًا)",
+        "20 riyal",
+        "10 riyal",
+        "50 riyal"
+      ],
+      "answer": "30 riyal (ثَلَاثِيْنَ رِيَالًا)",
+      "hint": "Lihat jawaban penjual atas بِكَمِ الْقَمِيْصُ؟.",
+      "explanation": "ثَلَاثِيْنَ berarti tiga puluh.",
+      "difficulty": 2
+    },
+    {
+      "id": "aby-u09-h-q4",
+      "skill_id": "aby-u09-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Apa arti ungkapan مِنْ فَضْلِكَ?",
+      "audio_text": "Apa arti ungkapan مِنْ فَضْلِكَ?",
+      "audio_lang": "ar",
+      "audio_ar": "مِنْ فَضْلِكَ",
+      "latin": "",
+      "options": [
+        "Tolong / permisi dengan sopan",
+        "Berapa harganya",
+        "Sampai jumpa",
+        "Saya mau makan"
+      ],
+      "answer": "Tolong / permisi dengan sopan",
+      "hint": "Ungkapan sopan saat meminta sesuatu.",
+      "explanation": "مِنْ فَضْلِكَ dipakai agar permintaan terdengar sopan.",
+      "difficulty": 2
+    },
+    {
+      "id": "aby-u09-h-q5",
+      "skill_id": "aby-u09-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Apa arti kata بِكَمْ?",
+      "audio_text": "Apa arti kata بِكَمْ?",
+      "audio_lang": "ar",
+      "audio_ar": "بِكَمْ",
+      "latin": "",
+      "options": [
+        "Berapa harganya?",
+        "Di mana pasarnya?",
+        "Warna apa ini?",
+        "Siapa penjualnya?"
+      ],
+      "answer": "Berapa harganya?",
+      "hint": "Dipakai saat menanyakan harga barang.",
+      "explanation": "بِكَمْ artinya berapa harganya.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -1,0 +1,315 @@
+[
+  {
+    "id": "aby-u04-q1",
+    "skill_id": "aby-u04-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Kata tanya untuk menanyakan waktu (\"Kapan?\") adalah ...",
+    "audio_text": "Kata tanya untuk menanyakan waktu (\"Kapan?\") adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "مَتَى",
+    "latin": "mataa",
+    "options": [
+      "مَتَى",
+      "أَيْنَ",
+      "مَنْ",
+      "كَمْ"
+    ],
+    "answer": "مَتَى",
+    "hint": "Contoh: ... تَسْتَيْقِظُ؟",
+    "explanation": "مَتَى artinya kapan.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u04-q2",
+    "skill_id": "aby-u04-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata أَسْتَيْقِظُ?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "أَسْتَيْقِظُ",
+    "latin": "astaiqidzu",
+    "options": [
+      "Saya bangun tidur",
+      "Saya tidur",
+      "Saya makan",
+      "Saya shalat"
+    ],
+    "answer": "Saya bangun tidur",
+    "hint": "Kegiatan pertama saat bangun di waktu fajar.",
+    "explanation": "أَسْتَيْقِظُ artinya saya bangun tidur.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u04-q3",
+    "skill_id": "aby-u04-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Lengkapi dialog: \"مَتَى تَذْهَبُ إِلَى الْمَدْرَسَةِ؟\" -> \"... فِي السَّاعَةِ السَّابِعَةِ\"",
+    "audio_text": "Lengkapi dialog: \"\" -> \"... \"",
+    "audio_lang": "ar",
+    "audio_ar": "مَتَى تَذْهَبُ إِلَى الْمَدْرَسَةِ ، فِي السَّاعَةِ السَّابِعَةِ",
+    "latin": "adzhabu",
+    "options": [
+      "أَذْهَبُ",
+      "تَذْهَبُ",
+      "يَذْهَبُ",
+      "نَذْهَبُ"
+    ],
+    "answer": "أَذْهَبُ",
+    "hint": "Jawaban memakai subjek \"saya\" (diawali أَ).",
+    "explanation": "أَذْهَبُ berarti saya pergi.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u04-q4",
+    "skill_id": "aby-u04-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata أَقْرَأُ الْقُرْآنَ?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "أَقْرَأُ الْقُرْآنَ",
+    "latin": "aqra-ul Qur-aan",
+    "options": [
+      "Saya membaca Al-Qur'an",
+      "Saya menulis pelajaran",
+      "Saya mendengar azan",
+      "Saya menghafal hadis"
+    ],
+    "answer": "Saya membaca Al-Qur'an",
+    "hint": "قَرَأَ - يَقْرَأُ berarti membaca.",
+    "explanation": "أَقْرَأُ الْقُرْآنَ berarti saya membaca Al-Qur'an.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u04-q5",
+    "skill_id": "aby-u04-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Kalimat negatif untuk \"Saya tidak menonton televisi\" adalah ...",
+    "audio_text": "Kalimat negatif untuk \"Saya tidak menonton televisi\" adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "لَا أُشَاهِدُ التِّلْفَازَ",
+    "latin": "laa usyaahidut tilfaaz",
+    "options": [
+      "لَا أُشَاهِدُ التِّلْفَازَ",
+      "نَعَمْ أُشَاهِدُ التِّلْفَازَ",
+      "هَلْ أُشَاهِدُ التِّلْفَازَ",
+      "مَتَى أُشَاهِدُ التِّلْفَازَ"
+    ],
+    "answer": "لَا أُشَاهِدُ التِّلْفَازَ",
+    "hint": "Tambahkan لَا sebelum fi'il mudhari'.",
+    "explanation": "لَا أُشَاهِدُ berarti saya tidak menonton.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u04-q6",
+    "skill_id": "aby-u04-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata صَبَاحًا?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "صَبَاحًا",
+    "latin": "shabaahan",
+    "options": [
+      "Di pagi hari",
+      "Di malam hari",
+      "Di siang hari",
+      "Di sore hari"
+    ],
+    "answer": "Di pagi hari",
+    "hint": "Lawan kata dari مَسَاءً / لَيْلًا.",
+    "explanation": "صَبَاحًا berarti pada waktu pagi.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u04-q7",
+    "skill_id": "aby-u04-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Jika ingin berkata \"Dia (laki-laki) bangun tidur\", bentuk kata kerjanya adalah ...",
+    "audio_text": "Jika ingin berkata \"Dia (laki-laki) bangun tidur\", bentuk kata kerjanya adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "يَسْتَيْقِظُ",
+    "latin": "yastaiqidzu",
+    "options": [
+      "يَسْتَيْقِظُ",
+      "أَسْتَيْقِظُ",
+      "تَسْتَيْقِظُ",
+      "نَسْتَيْقِظُ"
+    ],
+    "answer": "يَسْتَيْقِظُ",
+    "hint": "Pelaku 'dia laki-laki' memakai awalan يَـ.",
+    "explanation": "يَسْتَيْقِظُ artinya dia (lk) bangun tidur.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u04-q8",
+    "skill_id": "aby-u04-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Hari apakah setelah hari Jumat dalam bahasa Arab?",
+    "audio_text": "Hari apakah setelah hari Jumat dalam bahasa Arab?",
+    "audio_lang": "ar",
+    "audio_ar": "السَّبْتُ",
+    "latin": "as-sabtu",
+    "options": [
+      "السَّبْتُ",
+      "الْخَمِيْسُ",
+      "الْأَحَدُ",
+      "الْإِثْنَيْنِ"
+    ],
+    "answer": "السَّبْتُ",
+    "hint": "Jumat lalu Sabtu.",
+    "explanation": "السَّبْتُ adalah hari Sabtu.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u04-q9",
+    "skill_id": "aby-u04-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata مُبَكِّرًا?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "مُبَكِّرًا",
+    "latin": "mubakkiran",
+    "options": [
+      "Lebih awal / pagi-pagi",
+      "Terlambat",
+      "Sebentar",
+      "Selamanya"
+    ],
+    "answer": "Lebih awal / pagi-pagi",
+    "hint": "Sifat baik saat bangun atau tidur malam.",
+    "explanation": "مُبَكِّرًا berarti lebih awal / pagi-pagi.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u04-q10",
+    "skill_id": "aby-u04-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kalimat \"أَتَوَضَّأُ قَبْلَ الصَّلَاةِ\"?",
+    "audio_text": "Apa arti kalimat \"\"?",
+    "audio_lang": "ar",
+    "audio_ar": "أَتَوَضَّأُ قَبْلَ الصَّلَاةِ",
+    "latin": "atawadhdha-u qablash-shalaah",
+    "options": [
+      "Saya berwudu sebelum shalat",
+      "Saya tidur sebelum shalat",
+      "Saya makan sesudah shalat",
+      "Saya pulang dari masjid"
+    ],
+    "answer": "Saya berwudu sebelum shalat",
+    "hint": "قَبْلَ = sebelum, أَتَوَضَّأُ = berwudu.",
+    "explanation": "أَتَوَضَّأُ قَبْلَ الصَّلَاةِ artinya saya berwudu sebelum shalat.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u04-q11",
+    "skill_id": "aby-u04-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "order",
+    "prompt": "Susun kata menjadi pertanyaan \"Kapan kamu pergi ke sekolah?\":",
+    "audio_text": "Susun kata menjadi pertanyaan \"Kapan kamu pergi ke sekolah?\":",
+    "audio_lang": "ar",
+    "audio_ar": "مَتَى ، تَذْهَبُ ، إِلَى ، الْمَدْرَسَةِ",
+    "latin": "mataa tadzhabu ilal madrasah?",
+    "options": [
+      "تَذْهَبُ",
+      "الْمَدْرَسَةِ؟",
+      "مَتَى",
+      "إِلَى"
+    ],
+    "answer": "مَتَى,تَذْهَبُ,إِلَى,الْمَدْرَسَةِ؟",
+    "hint": "Mulai dengan kata tanya مَتَى.",
+    "explanation": "Susunan yang benar: مَتَى تَذْهَبُ إِلَى الْمَدْرَسَةِ؟",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u04-q12",
+    "skill_id": "aby-u04-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat \"Saya membaca buku pada pagi hari\":",
+    "audio_text": "Susun kata menjadi kalimat \"Saya membaca buku pada pagi hari\":",
+    "audio_lang": "ar",
+    "audio_ar": "أَقْرَأُ ، الْكِتَابَ ، صَبَاحًا",
+    "latin": "aqra-ul kitaaba shabaahan",
+    "options": [
+      "الْكِتَابَ",
+      "أَقْرَأُ",
+      "صَبَاحًا"
+    ],
+    "answer": "أَقْرَأُ,الْكِتَابَ,صَبَاحًا",
+    "hint": "Kata kerja أَقْرَأُ di awal kalimat.",
+    "explanation": "Susunan yang benar: أَقْرَأُ الْكِتَابَ صَبَاحًا.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u04-q13",
+    "skill_id": "aby-u04-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat \"Saya bangun saat fajar\":",
+    "audio_text": "Susun kata menjadi kalimat \"Saya bangun saat fajar\":",
+    "audio_lang": "ar",
+    "audio_ar": "أَسْتَيْقِظُ ، عِنْدَ ، الْفَجْرِ",
+    "latin": "astaiqidzu 'indal fajri",
+    "options": [
+      "عِنْدَ",
+      "الْفَجْرِ",
+      "أَسْتَيْقِظُ"
+    ],
+    "answer": "أَسْتَيْقِظُ,عِنْدَ,الْفَجْرِ",
+    "hint": "Mulai dengan kata kerja أَسْتَيْقِظُ.",
+    "explanation": "Susunan yang benar: أَسْتَيْقِظُ عِنْدَ الْفَجْرِ.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u04-q14",
+    "skill_id": "aby-u04-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "match",
+    "prompt": "Pasangkan kata kerja aktivitas harian dengan artinya!",
+    "audio_text": "Pasangkan kata kerja aktivitas harian dengan artinya!",
+    "audio_lang": "ar",
+    "audio_ar": "أَسْتَيْقِظُ ، أُصَلِّي ، أَقْرَأُ ، أَنَامُ",
+    "latin": "astaiqidzu, ushallii, aqra-u, anaamu",
+    "options": [
+      "أَسْتَيْقِظُ=Saya bangun",
+      "أُصَلِّي=Saya shalat",
+      "أَقْرَأُ=Saya membaca",
+      "أَنَامُ=Saya tidur"
+    ],
+    "answer": "أَسْتَيْقِظُ=Saya bangun|أُصَلِّي=Saya shalat|أَقْرَأُ=Saya membaca|أَنَامُ=Saya tidur",
+    "hint": "Keempat kata kerja diawali أَ (saya).",
+    "explanation": "Semua kata kerja aktivitas harian tepat.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u04-q15",
+    "skill_id": "aby-u04-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "match",
+    "prompt": "Pasangkan keterangan waktu dengan artinya!",
+    "audio_text": "Pasangkan keterangan waktu dengan artinya!",
+    "audio_lang": "ar",
+    "audio_ar": "صَبَاحًا ، لَيْلًا ، قَبْلَ ، بَعْدَ",
+    "latin": "shabaahan, lailan, qabla, ba'da",
+    "options": [
+      "صَبَاحًا=Pagi hari",
+      "لَيْلًا=Malam hari",
+      "قَبْلَ=Sebelum",
+      "بَعْدَ=Sesudah"
+    ],
+    "answer": "صَبَاحًا=Pagi hari|لَيْلًا=Malam hari|قَبْلَ=Sebelum|بَعْدَ=Sesudah",
+    "hint": "Ingat: qabla = sebelum, ba'da = sesudah.",
+    "explanation": "Keempat keterangan waktu sudah cocok.",
+    "difficulty": 2
+  }
+]

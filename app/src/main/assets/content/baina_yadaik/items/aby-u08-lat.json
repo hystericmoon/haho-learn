@@ -1,0 +1,312 @@
+[
+  {
+    "id": "aby-u08-q1",
+    "skill_id": "aby-u08-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Profesi untuk perempuan dari kata مُدَرِّسٌ (guru) adalah ...",
+    "audio_text": "Profesi untuk perempuan dari kata (guru) adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "مُدَرِّسٌ",
+    "latin": "mudarrisatun",
+    "options": [
+      "مُدَرِّسَةٌ",
+      "مُدَرِّسٌ",
+      "طَبِيْبٌ",
+      "طَالِبٌ"
+    ],
+    "answer": "مُدَرِّسَةٌ",
+    "hint": "Tambahkan huruf ة di akhir kata.",
+    "explanation": "مُدَرِّسَةٌ artinya guru perempuan.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u08-q2",
+    "skill_id": "aby-u08-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Di mana biasanya seorang مُدَرِّسٌ (guru) bekerja?",
+    "audio_text": "Di mana biasanya seorang (guru) bekerja?",
+    "audio_lang": "ar",
+    "audio_ar": "مُدَرِّسٌ",
+    "latin": "fil madrasah",
+    "options": [
+      "فِي الْمَدْرَسَةِ",
+      "فِي الْمُسْتَشْفَى",
+      "فِي الْمَطَارِ",
+      "فِي الصَّيْدَلِيَّةِ"
+    ],
+    "answer": "فِي الْمَدْرَسَةِ",
+    "hint": "Tempat siswa belajar.",
+    "explanation": "Guru bekerja di الْمَدْرَسَةِ (sekolah).",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u08-q3",
+    "skill_id": "aby-u08-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata طَيَّارٌ?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "طَيَّارٌ",
+    "latin": "thayyaarun",
+    "options": [
+      "Pilot",
+      "Dokter",
+      "Apoteker",
+      "Insinyur"
+    ],
+    "answer": "Pilot",
+    "hint": "Profesi yang menerbangkan pesawat (طَائِرَةٌ).",
+    "explanation": "طَيَّارٌ artinya pilot.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u08-q4",
+    "skill_id": "aby-u08-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Di mana seorang صَيْدَلِيٌّ (apoteker) bekerja?",
+    "audio_text": "Di mana seorang (apoteker) bekerja?",
+    "audio_lang": "ar",
+    "audio_ar": "صَيْدَلِيٌّ",
+    "latin": "fish-shaidaliyyah",
+    "options": [
+      "فِي الصَّيْدَلِيَّةِ",
+      "فِي الْمَدْرَسَةِ",
+      "فِي الْمَزْرَعَةِ",
+      "فِي السُّوْقِ"
+    ],
+    "answer": "فِي الصَّيْدَلِيَّةِ",
+    "hint": "Kata tempatnya mirip dengan nama profesinya.",
+    "explanation": "Apoteker bekerja di الصَّيْدَلِيَّةِ (apotek).",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u08-q5",
+    "skill_id": "aby-u08-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kalimat \"أَعْمَلُ فِي الْمُسْتَشْفَى\"?",
+    "audio_text": "Apa arti kalimat \"\"?",
+    "audio_lang": "ar",
+    "audio_ar": "أَعْمَلُ فِي الْمُسْتَشْفَى",
+    "latin": "a'malu fil mustasyfaa",
+    "options": [
+      "Saya bekerja di rumah sakit",
+      "Saya belajar di rumah sakit",
+      "Saya tinggal di perusahaan",
+      "Saya suka pekerjaan saya"
+    ],
+    "answer": "Saya bekerja di rumah sakit",
+    "hint": "أَعْمَلُ = saya bekerja.",
+    "explanation": "أَعْمَلُ فِي الْمُسْتَشْفَى artinya saya bekerja di rumah sakit.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u08-q6",
+    "skill_id": "aby-u08-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Lengkapi dialog: \"أَيْنَ تَعْمَلُ؟\" -> \"... فِي الشَّرِكَةِ\"",
+    "audio_text": "Lengkapi dialog: \"\" -> \"... \"",
+    "audio_lang": "ar",
+    "audio_ar": "أَيْنَ تَعْمَلُ ، فِي الشَّرِكَةِ",
+    "latin": "a'malu",
+    "options": [
+      "أَعْمَلُ",
+      "تَعْمَلُ",
+      "يَعْمَلُ",
+      "نَعْمَلُ"
+    ],
+    "answer": "أَعْمَلُ",
+    "hint": "Subjek \"saya\" dimulai dengan أَ-.",
+    "explanation": "أَعْمَلُ berarti saya bekerja.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u08-q7",
+    "skill_id": "aby-u08-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Seorang فَلَّاحٌ (petani) bekerja di ...",
+    "audio_text": "Seorang (petani) bekerja di ...",
+    "audio_lang": "ar",
+    "audio_ar": "فَلَّاحٌ",
+    "latin": "al-mazra'ah",
+    "options": [
+      "الْمَزْرَعَةِ (sawah/ladang)",
+      "الْمُسْتَشْفَى (rumah sakit)",
+      "الْمَطَارِ (bandara)",
+      "الْمَكْتَبَةِ (perpustakaan)"
+    ],
+    "answer": "الْمَزْرَعَةِ (sawah/ladang)",
+    "hint": "Tempat menanam padi dan sayuran.",
+    "explanation": "فَلَّاحٌ bekerja di الْمَزْرَعَةِ (ladang/sawah).",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u08-q8",
+    "skill_id": "aby-u08-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Bagaimana kalimat \"Ibu adalah seorang dokter\" dalam bahasa Arab?",
+    "audio_text": "Bagaimana kalimat \"Ibu adalah seorang dokter\" dalam bahasa Arab?",
+    "audio_lang": "ar",
+    "audio_ar": "أُمِّيْ طَبِيْبَةٌ",
+    "latin": "ummii thabiibatun",
+    "options": [
+      "أُمِّيْ طَبِيْبَةٌ",
+      "أُمِّيْ طَبِيْبٌ",
+      "أَبِيْ طَبِيْبَةٌ",
+      "أُمِّيْ مُهَنْدِسٌ"
+    ],
+    "answer": "أُمِّيْ طَبِيْبَةٌ",
+    "hint": "Untuk ibu (perempuan), gunakan طَبِيْبَةٌ.",
+    "explanation": "أُمِّيْ طَبِيْبَةٌ sesuai kaidah muannats.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u08-q9",
+    "skill_id": "aby-u08-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata مُمَرِّضَةٌ?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "مُمَرِّضَةٌ",
+    "latin": "mumarridhatun",
+    "options": [
+      "Perawat perempuan",
+      "Guru perempuan",
+      "Siswi",
+      "Insinyur"
+    ],
+    "answer": "Perawat perempuan",
+    "hint": "Bekerja di rumah sakit membantu dokter merawat pasien.",
+    "explanation": "مُمَرِّضَةٌ berarti perawat perempuan.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u08-q10",
+    "skill_id": "aby-u08-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti pertanyaan \"مَاذَا تَعْمَلُ بَعْدَ التَّخَرُّجِ؟\"?",
+    "audio_text": "Apa arti pertanyaan \"\"?",
+    "audio_lang": "ar",
+    "audio_ar": "مَاذَا تَعْمَلُ بَعْدَ التَّخَرُّجِ",
+    "latin": "maadzaa ta'malu ba'dat takharruj?",
+    "options": [
+      "Apa yang akan kamu kerjakan setelah lulus?",
+      "Kapan kamu pulang sekolah?",
+      "Di mana kamu makan siang?",
+      "Berapa jam kamu tidur?"
+    ],
+    "answer": "Apa yang akan kamu kerjakan setelah lulus?",
+    "hint": "تَعْمَلُ = bekerja, بَعْدَ = sesudah.",
+    "explanation": "Pertanyaan ini menanyakan rencana pekerjaan setelah lulus.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u08-q11",
+    "skill_id": "aby-u08-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "order",
+    "prompt": "Susun kata menjadi pertanyaan \"Apa pekerjaanmu (laki-laki)?\":",
+    "audio_text": "Susun kata menjadi pertanyaan \"Apa pekerjaanmu (laki-laki)?\":",
+    "audio_lang": "ar",
+    "audio_ar": "مَا ، عَمَلُكَ",
+    "latin": "maa 'amaluka?",
+    "options": [
+      "عَمَلُكَ؟",
+      "مَا"
+    ],
+    "answer": "مَا,عَمَلُكَ؟",
+    "hint": "Kata tanya مَا di depan.",
+    "explanation": "Susunan yang benar: مَا عَمَلُكَ؟",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u08-q12",
+    "skill_id": "aby-u08-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat \"Saya bekerja di sekolah\":",
+    "audio_text": "Susun kata menjadi kalimat \"Saya bekerja di sekolah\":",
+    "audio_lang": "ar",
+    "audio_ar": "أَعْمَلُ ، فِيْ ، الْمَدْرَسَةِ",
+    "latin": "a'malu fil madrasati",
+    "options": [
+      "فِيْ",
+      "الْمَدْرَسَةِ",
+      "أَعْمَلُ"
+    ],
+    "answer": "أَعْمَلُ,فِيْ,الْمَدْرَسَةِ",
+    "hint": "Mulai dengan kata kerja أَعْمَلُ.",
+    "explanation": "Susunan yang benar: أَعْمَلُ فِيْ الْمَدْرَسَةِ.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u08-q13",
+    "skill_id": "aby-u08-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "order",
+    "prompt": "Susun kalimat \"Ayahku seorang insinyur\":",
+    "audio_text": "Susun kalimat \"Ayahku seorang insinyur\":",
+    "audio_lang": "ar",
+    "audio_ar": "وَالِدِيْ ، مُهَنْدِسٌ",
+    "latin": "waalidii muhandisun",
+    "options": [
+      "مُهَنْدِسٌ",
+      "وَالِدِيْ"
+    ],
+    "answer": "وَالِدِيْ,مُهَنْدِسٌ",
+    "hint": "Subjek وَالِدِيْ terlebih dahulu.",
+    "explanation": "Susunan yang benar: وَالِدِيْ مُهَنْدِسٌ.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u08-q14",
+    "skill_id": "aby-u08-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "match",
+    "prompt": "Pasangkan profesi dengan tempat kerjanya!",
+    "audio_text": "Pasangkan profesi dengan tempat kerjanya!",
+    "audio_lang": "ar",
+    "audio_ar": "طَبِيْبٌ ، مُدَرِّسٌ ، طَيَّارٌ ، صَيْدَلِيٌّ",
+    "latin": "thabiib, mudarris, thayyaar, shaidaliy",
+    "options": [
+      "طَبِيْبٌ=Rumah sakit",
+      "مُدَرِّسٌ=Sekolah",
+      "طَيَّارٌ=Pesawat",
+      "صَيْدَلِيٌّ=Apotek"
+    ],
+    "answer": "طَبِيْبٌ=Rumah sakit|مُدَرِّسٌ=Sekolah|طَيَّارٌ=Pesawat|صَيْدَلِيٌّ=Apotek",
+    "hint": "Cocokkan pekerjaan dan tempat kerjanya.",
+    "explanation": "Semua profesi dan tempat kerja cocok.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u08-q15",
+    "skill_id": "aby-u08-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "match",
+    "prompt": "Pasangkan kata profesi laki-laki dan perempuan!",
+    "audio_text": "Pasangkan kata profesi laki-laki dan perempuan!",
+    "audio_lang": "ar",
+    "audio_ar": "طَبِيْبٌ ، طَبِيْبَةٌ ، مُدَرِّسٌ ، مُدَرِّسَةٌ ، مُهَنْدِسٌ ، مُهَنْدِسَةٌ ، طَالِبٌ ، طَالِبَةٌ",
+    "latin": "thabiib, mudarris, muhandis, thaalib",
+    "options": [
+      "طَبِيْبٌ=طَبِيْبَةٌ",
+      "مُدَرِّسٌ=مُدَرِّسَةٌ",
+      "مُهَنْدِسٌ=مُهَنْدِسَةٌ",
+      "طَالِبٌ=طَالِبَةٌ"
+    ],
+    "answer": "طَبِيْبٌ=طَبِيْبَةٌ|مُدَرِّسٌ=مُدَرِّسَةٌ|مُهَنْدِسٌ=مُهَنْدِسَةٌ|طَالِبٌ=طَالِبَةٌ",
+    "hint": "Profesi perempuan ditambah akhiran ة.",
+    "explanation": "Semua pasangan mudzakkar-muannats tepat.",
+    "difficulty": 2
+  }
+]

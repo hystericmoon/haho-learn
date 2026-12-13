@@ -33,6 +33,7 @@ import androidx.compose.ui.window.Dialog
 import com.example.data.voice.VoicePackManager
 import com.example.data.voice.VoicePackPlanner
 import com.example.data.voice.VoicePackState
+import com.example.ui.theme.BorderCool
 import com.example.ui.theme.HahoTokens
 import com.example.ui.theme.InkPurple
 import com.example.ui.theme.InkPurpleMuted
@@ -90,8 +91,9 @@ fun VoicePackCardContent(
 ) {
     HahoTile(
         fillColor = SurfaceWhite,
+        borderColor = BorderCool,
         cornerRadius = HahoTokens.RadiusLarge,
-        shadowSize = HahoTokens.ShadowMedium,
+        shadowSize = 1.dp,
         contentPadding = PaddingValues(16.dp),
         modifier = modifier
             .fillMaxWidth()

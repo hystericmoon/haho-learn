@@ -57,6 +57,7 @@ import com.example.ui.auth.signOutGoogleAccount
 import com.example.ui.components.HahoButton
 import com.example.ui.components.KomoMascot
 import com.example.ui.components.KomoPose
+import com.example.ui.components.PopUpBookOpeningOverlay
 import com.example.ui.components.notebookDotBackground
 import com.example.ui.screens.CreateReflectScreen
 import com.example.ui.screens.GradePickerScreen
@@ -241,7 +242,8 @@ fun HahoLearnApp(
         viewModel = viewModel,
         onRequestGoogleSignIn = onRequestGoogleSignIn,
         onDidSignOut = onDidSignOut,
-        startInAppApkUpdate = startInAppApkUpdate
+        startInAppApkUpdate = startInAppApkUpdate,
+        showOpeningIntro = true
     )
 }
 
@@ -251,7 +253,8 @@ internal fun HahoAppContent(
     viewModel: HahoViewModel,
     onRequestGoogleSignIn: () -> Unit,
     onDidSignOut: () -> Unit,
-    startInAppApkUpdate: () -> Unit
+    startInAppApkUpdate: () -> Unit,
+    showOpeningIntro: Boolean = false
 ) {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
@@ -264,6 +267,7 @@ internal fun HahoAppContent(
     val createState by viewModel.createState.collectAsStateWithLifecycle()
     val phonicsState by viewModel.phonicsState.collectAsStateWithLifecycle()
     val parentState by viewModel.parentState.collectAsStateWithLifecycle()
+    var showBookOpening by remember { mutableStateOf(showOpeningIntro) }
 
     androidx.compose.runtime.CompositionLocalProvider(
         com.example.ui.components.LocalArabicVoiceMissing provides homeState.arabicVoiceMissing
@@ -277,7 +281,12 @@ internal fun HahoAppContent(
                         .notebookDotBackground(),
                     contentAlignment = Alignment.Center
                 ) {
-                    KomoMascot(pose = KomoPose.IDLE, size = 120.dp, animate = true)
+                    KomoMascot(
+                        pose = KomoPose.IDLE,
+                        buddy = homeState.activePaperBuddy,
+                        size = 120.dp,
+                        animate = true
+                    )
                 }
             }
 
@@ -307,7 +316,8 @@ internal fun HahoAppContent(
                     onOpenPhonicsStudio = viewModel::openPhonicsStudio,
                     onSwitchChild = viewModel::switchChildProfile,
                     onCreateChild = viewModel::createChildProfile,
-                    onDeleteChild = viewModel::deleteChildProfile
+                    onDeleteChild = viewModel::deleteChildProfile,
+                    onSelectPaperBuddy = viewModel::setActivePaperBuddy
                 )
             }
 
@@ -414,8 +424,10 @@ internal fun HahoAppContent(
                     onSwitchChild = viewModel::switchChildProfile,
                     onCreateChild = viewModel::createChildProfile,
                     onDeleteChild = viewModel::deleteChildProfile,
+                    onSelectPaperBuddy = viewModel::setActivePaperBuddy,
                     onTogglePaiApproved = viewModel::togglePaiParentApproved,
                     onToggleArabic = viewModel::setArabicEnabled,
+                    onToggleBainaYadaik = viewModel::setBainaYadaikEnabled,
                     onSelectSchoolType = viewModel::setSchoolType,
                     onToggleAutoUpdate = viewModel::toggleAutoUpdate,
                     onSaveUpdateManifestUrl = viewModel::saveUpdateManifestUrl,
@@ -439,6 +451,7 @@ internal fun HahoAppContent(
                         )
                     },
                     onLaunchUpcomingTopic = viewModel::launchTopicFromParent,
+                    onSelectTab = viewModel::selectParentTab,
                     onDownloadAndInstallUpdate = startInAppApkUpdate
                 )
             }
@@ -479,6 +492,12 @@ internal fun HahoAppContent(
                 )
             }
         }
+
+        PopUpBookOpeningOverlay(
+            visible = showBookOpening && homeState.screen != AppScreen.LOADING,
+            activeBuddy = homeState.activePaperBuddy,
+            onFinished = { showBookOpening = false }
+        )
     }
     }
 }

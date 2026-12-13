@@ -1,0 +1,176 @@
+{
+  "id": "aby-u14-hiwar",
+  "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+  "title": "Wahdah 14: Hiwar — Haji dan Umrah",
+  "scene": "yard",
+  "paragraphs": [
+    "سَمِيْرٌ: مَتَى تَذْهَبُ إِلَى مَكَّةَ يَا عَادِلُ؟",
+    "عَادِلٌ: أَذْهَبُ فِيْ شَهْرِ رَمَضَانَ لِأَدَاءِ الْعُمْرَةِ إِنْ شَاءَ اللّٰهُ.",
+    "سَمِيْرٌ: أَيْنَ تَلْبَسُ ثَوْبَ الْإِحْرَامِ؟",
+    "عَادِلٌ: أَلْبَسُهُ فِي الْمِيْقَاتِ قَبْلَ دُخُوْلِ مَكَّةَ.",
+    "سَمِيْرٌ: مَاذَا تَفْعَلُ فِي الْمَسْجِدِ الْحَرَامِ؟",
+    "عَادِلٌ: أَطُوْفُ حَوْلَ الْكَعْبَةِ سَبْعَةَ أَشْوَاطٍ، ثُمَّ أَسْعَى بَيْنَ الصَّفَا وَالْمَرْوَةِ.",
+    "سَمِيْرٌ: تَقَبَّلَ اللّٰهُ عُمْرَتَكَ يَا عَادِلُ!"
+  ],
+  "paragraphs_latin": [
+    "Samiirun: Mataa tadzhabu ilaa Makkata yaa 'Aadilu?",
+    "'Aadilun: Adzhabu fii syahri Ramadhaana li-adaa-il 'umrati in syaa-Allaah.",
+    "Samiirun: Aina talbasu tsaubal ihraam?",
+    "'Aadilun: Albasuhu fil miiqaati qabla dukhuuli Makkah.",
+    "Samiirun: Maadzaa taf'alu fil masjidil haraam?",
+    "'Aadilun: Athuufu haulal ka'bati sab'ata asywaathin, tsumma as'aa bainash shafaa wal marwah.",
+    "Samiirun: Taqabbalallaahu 'umrataka yaa 'Aadilu!"
+  ],
+  "paragraphs_id": [
+    "Samir: Kapan kamu pergi ke Makkah, wahai Adil?",
+    "Adil: Saya pergi pada bulan Ramadan untuk menunaikan umrah, insyaallah.",
+    "Samir: Di mana kamu memakai kain ihram?",
+    "Adil: Saya memakainya di miqat sebelum masuk Makkah.",
+    "Samir: Apa yang kamu kerjakan di Masjidil Haram?",
+    "Adil: Saya bertawaf mengelilingi Ka'bah tujuh putaran, lalu bersa'i antara Shafa dan Marwah.",
+    "Samir: Semoga Allah menerima umrahmu, wahai Adil!"
+  ],
+  "vocabulary": [
+    {
+      "word": "اَلْحَجُّ / اَلْعُمْرَةُ",
+      "meaning": "Haji / Umrah (al-hajju / al-'umratu)"
+    },
+    {
+      "word": "مَكَّةُ / الْمَدِيْنَةُ",
+      "meaning": "Makkah / Madinah (Makkatu / al-Madiinatu)"
+    },
+    {
+      "word": "اَلْكَعْبَةُ",
+      "meaning": "Ka'bah (al-ka'batu)"
+    },
+    {
+      "word": "اَلْمَسْجِدُ الْحَرَامُ",
+      "meaning": "Masjidil Haram (al-masjidul haraam)"
+    },
+    {
+      "word": "اَلْإِحْرَامُ / الْمِيْقَاتُ",
+      "meaning": "Ihram / Miqat (batas mulai ihram) (al-ihraamu / al-miiqaaat)"
+    },
+    {
+      "word": "اَلطَّوَافُ",
+      "meaning": "Tawaf (mengelilingi Ka'bah 7 kali) (ath-thawaafu)"
+    },
+    {
+      "word": "اَلسَّعْيُ",
+      "meaning": "Sa'i (berjalan antara Shafa dan Marwah) (as-sa'yu)"
+    },
+    {
+      "word": "وَقَفَ بِعَرَفَةَ",
+      "meaning": "Wukuf di Padang Arafah (waqafa bi'Arafah)"
+    }
+  ],
+  "audio_text": "Simak dan bacalah percakapan Wahdah 14 tentang Haji dan Umrah.",
+  "audio_ar": "مَتَى تَذْهَبُ إِلَى مَكَّةَ يَا عَادِلُ؟ أَذْهَبُ فِيْ شَهْرِ رَمَضَانَ لِأَدَاءِ الْعُمْرَةِ إِنْ شَاءَ اللّٰهُ. أَيْنَ تَلْبَسُ ثَوْبَ الْإِحْرَامِ؟ أَلْبَسُهُ فِي الْمِيْقَاتِ قَبْلَ دُخُوْلِ مَكَّةَ. مَاذَا تَفْعَلُ فِي الْمَسْجِدِ الْحَرَامِ؟ أَطُوْفُ حَوْلَ الْكَعْبَةِ سَبْعَةَ أَشْوَاطٍ، ثُمَّ أَسْعَى بَيْنَ الصَّفَا وَالْمَرْوَةِ. تَقَبَّلَ اللّٰهُ عُمْرَتَكَ يَا عَادِلُ!",
+  "questions": [
+    {
+      "id": "aby-u14-h-q1",
+      "skill_id": "aby-u14-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Kapan Adil berencana menunaikan umrah?",
+      "audio_text": "Kapan Adil berencana menunaikan umrah?",
+      "audio_lang": "ar",
+      "audio_ar": "",
+      "latin": "",
+      "options": [
+        "Pada bulan Ramadan",
+        "Pada bulan Syawal",
+        "Pada bulan Muharram",
+        "Pada bulan Rajab"
+      ],
+      "answer": "Pada bulan Ramadan",
+      "hint": "Lihat kalimat فِـيْ شَهْرِ رَمَضَانَ.",
+      "explanation": "Adil berkata أَذْهَبُ فِيْ شَهْرِ رَمَضَانَ.",
+      "difficulty": 1
+    },
+    {
+      "id": "aby-u14-h-q2",
+      "skill_id": "aby-u14-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Di mana Adil memakai kain ihram?",
+      "audio_text": "Di mana Adil memakai kain ihram?",
+      "audio_lang": "ar",
+      "audio_ar": "الْمِيْقَاتِ",
+      "latin": "",
+      "options": [
+        "Di miqat (الْمِيْقَاتِ)",
+        "Di Masjidil Haram",
+        "Di Padang Arafah",
+        "Di Madinah"
+      ],
+      "answer": "Di miqat (الْمِيْقَاتِ)",
+      "hint": "Cari jawaban atas أَيْنَ تَلْبَسُ ثَوْبَ الْإِحْرَامِ؟.",
+      "explanation": "Adil memakai ihram di الْمِيْقَاتِ (miqat).",
+      "difficulty": 1
+    },
+    {
+      "id": "aby-u14-h-q3",
+      "skill_id": "aby-u14-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Berapa putaran Adil bertawaf mengelilingi Ka'bah?",
+      "audio_text": "Berapa putaran Adil bertawaf mengelilingi Ka'bah?",
+      "audio_lang": "ar",
+      "audio_ar": "سَبْعَةَ أَشْوَاطٍ",
+      "latin": "",
+      "options": [
+        "Tujuh putaran (سَبْعَةَ أَشْوَاطٍ)",
+        "Lima putaran",
+        "Tiga putaran",
+        "Sepuluh putaran"
+      ],
+      "answer": "Tujuh putaran (سَبْعَةَ أَشْوَاطٍ)",
+      "hint": "سَبْعَةٌ artinya tujuh.",
+      "explanation": "أَطُوْفُ حَوْلَ الْكَعْبَةِ سَبْعَةَ أَشْوَاطٍ = tawaf 7 putaran.",
+      "difficulty": 2
+    },
+    {
+      "id": "aby-u14-h-q4",
+      "skill_id": "aby-u14-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Di antara dua bukit mana ibadah sa'i dilakukan?",
+      "audio_text": "Di antara dua bukit mana ibadah sa'i dilakukan?",
+      "audio_lang": "ar",
+      "audio_ar": "الصَّفَا وَالْمَرْوَةِ",
+      "latin": "",
+      "options": [
+        "Shafa dan Marwah (الصَّفَا وَالْمَرْوَةِ)",
+        "Arafah dan Mina",
+        "Makkah dan Thaif",
+        "Quba dan Uhud"
+      ],
+      "answer": "Shafa dan Marwah (الصَّفَا وَالْمَرْوَةِ)",
+      "hint": "Lihat kata setelah بَيْنَ.",
+      "explanation": "Sa'i dilakukan antara الصَّفَا وَالْمَرْوَةِ.",
+      "difficulty": 2
+    },
+    {
+      "id": "aby-u14-h-q5",
+      "skill_id": "aby-u14-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Apa arti doa تَقَبَّلَ اللّٰهُ عُمْرَتَكَ?",
+      "audio_text": "Apa arti doa تَقَبَّلَ اللّٰهُ عُمْرَتَكَ?",
+      "audio_lang": "ar",
+      "audio_ar": "تَقَبَّلَ اللّٰهُ عُمْرَتَكَ",
+      "latin": "",
+      "options": [
+        "Semoga Allah menerima umrahmu",
+        "Selamat datang di Makkah",
+        "Apa kabarmu",
+        "Kapan kamu pulang"
+      ],
+      "answer": "Semoga Allah menerima umrahmu",
+      "hint": "Ucapan doa di baris terakhir.",
+      "explanation": "تَقَبَّلَ اللّٰهُ berarti Semoga Allah menerima.",
+      "difficulty": 3
+    }
+  ]
+}

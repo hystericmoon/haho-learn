@@ -1,0 +1,421 @@
+[
+  {
+    "id": "aby-ujian-2-q1",
+    "skill_id": "aby-ujian-2-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Unit 9: Pertanyaan untuk menanyakan harga barang adalah ...",
+    "audio_text": "Unit 9: Pertanyaan untuk menanyakan harga barang adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "بِكَمْ هٰذَا",
+    "latin": "bikam haadzaa?",
+    "options": [
+      "بِكَمْ هٰذَا؟",
+      "مَنْ هٰذَا؟",
+      "مَتَى هٰذَا؟",
+      "كَيْفَ هٰذَا؟"
+    ],
+    "answer": "بِكَمْ هٰذَا؟",
+    "hint": "بِكَمْ dipakai di pasar dan toko.",
+    "explanation": "بِكَمْ هٰذَا؟ berarti berapa harga ini?.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-ujian-2-q2",
+    "skill_id": "aby-ujian-2-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Unit 9: Warna \"biru\" dan \"putih\" secara berurutan adalah ...",
+    "audio_text": "Unit 9: Warna \"biru\" dan \"putih\" secara berurutan adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "أَزْرَقُ وَأَبْيَضُ",
+    "latin": "azraq wa abyadh",
+    "options": [
+      "أَزْرَقُ وَأَبْيَضُ",
+      "أَحْمَرُ وَأَسْوَدُ",
+      "أَخْضَرُ وَأَصْفَرُ",
+      "أَبْيَضُ وَأَحْمَرُ"
+    ],
+    "answer": "أَزْرَقُ وَأَبْيَضُ",
+    "hint": "أَزْرَقُ = biru, أَبْيَضُ = putih.",
+    "explanation": "Pasangan yang tepat adalah أَزْرَقُ وَأَبْيَضُ.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-ujian-2-q3",
+    "skill_id": "aby-ujian-2-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Unit 10: Arti kalimat \"الْجَوُّ مُعْتَدِلٌ الْيَوْمَ\" adalah ...",
+    "audio_text": "Unit 10: Arti kalimat \"\" adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "الْجَوُّ مُعْتَدِلٌ الْيَوْمَ",
+    "latin": "al-jawwu mu'tadilul yauma",
+    "options": [
+      "Cuaca sejuk hari ini",
+      "Cuaca sangat panas hari ini",
+      "Hujan turun deras",
+      "Musim dingin tiba"
+    ],
+    "answer": "Cuaca sejuk hari ini",
+    "hint": "مُعْتَدِلٌ artinya sejuk/sedang.",
+    "explanation": "الْجَوُّ مُعْتَدِلٌ berarti cuaca sejuk.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-ujian-2-q4",
+    "skill_id": "aby-ujian-2-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Unit 10: Musim panas disebut ...",
+    "audio_text": "Unit 10: Musim panas disebut ...",
+    "audio_lang": "ar",
+    "audio_ar": "فَصْلُ الصَّيْفِ",
+    "latin": "fashlush shaifi",
+    "options": [
+      "فَصْلُ الصَّيْفِ",
+      "فَصْلُ الشِّتَاءِ",
+      "فَصْلُ الرَّبِيْعِ",
+      "فَصْلُ الْخَرِيْفِ"
+    ],
+    "answer": "فَصْلُ الصَّيْفِ",
+    "hint": "Lawan dari musim dingin (الشِّتَاءِ).",
+    "explanation": "فَصْلُ الصَّيْفِ adalah musim panas.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-ujian-2-q5",
+    "skill_id": "aby-ujian-2-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Unit 11: Arti kata \"عَاصِمَةُ الْبَلَدِ\" adalah ...",
+    "audio_text": "Unit 11: Arti kata \"\" adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "عَاصِمَةُ الْبَلَدِ",
+    "latin": "'aashimatul baladi",
+    "options": [
+      "Ibu kota negara",
+      "Desa yang tenang",
+      "Pasar yang ramai",
+      "Sekolah tinggi"
+    ],
+    "answer": "Ibu kota negara",
+    "hint": "عَاصِمَةٌ = ibu kota.",
+    "explanation": "عَاصِمَةُ الْبَلَدِ artinya ibu kota negara.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-ujian-2-q6",
+    "skill_id": "aby-ujian-2-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Unit 11: Lawan kata dari هَادِئَةٌ (tenang) untuk menggambarkan kota adalah ...",
+    "audio_text": "Unit 11: Lawan kata dari (tenang) untuk menggambarkan kota adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "هَادِئَةٌ",
+    "latin": "muzdahimatun",
+    "options": [
+      "مُزْدَحِمَةٌ",
+      "نَقِيَّةٌ",
+      "جَمِيْلَةٌ",
+      "سَعِيْدَةٌ"
+    ],
+    "answer": "مُزْدَحِمَةٌ",
+    "hint": "Kota besar penuh orang dan kendaraan.",
+    "explanation": "مُزْدَحِمَةٌ artinya ramai / padat.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-ujian-2-q7",
+    "skill_id": "aby-ujian-2-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Unit 12: Seni menulis indah huruf Arab disebut ...",
+    "audio_text": "Unit 12: Seni menulis indah huruf Arab disebut ...",
+    "audio_lang": "ar",
+    "audio_ar": "الْخَطُّ الْعَرَبِيُّ",
+    "latin": "al-khaththul 'arabiyyu",
+    "options": [
+      "الْخَطُّ الْعَرَبِيُّ",
+      "جَمْعُ الطَّوَابِعِ",
+      "اَلرِّيَاضَةُ",
+      "اَلرِّحْلَاتُ"
+    ],
+    "answer": "الْخَطُّ الْعَرَبِيُّ",
+    "hint": "Salah satu hobi populer di pesantren.",
+    "explanation": "الْخَطُّ الْعَرَبِيُّ adalah kaligrafi Arab.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-ujian-2-q8",
+    "skill_id": "aby-ujian-2-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Unit 12: Arti ungkapan \"فِيْ وَقْتِ الْفَرَاغِ\" adalah ...",
+    "audio_text": "Unit 12: Arti ungkapan \"\" adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "فِيْ وَقْتِ الْفَرَاغِ",
+    "latin": "fii waqtil faraaghi",
+    "options": [
+      "Pada waktu luang",
+      "Pada waktu pagi",
+      "Di dalam kelas",
+      "Setiap tahun"
+    ],
+    "answer": "Pada waktu luang",
+    "hint": "وَقْتُ الْفَرَاغِ = waktu senggang.",
+    "explanation": "Artinya pada waktu luang.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-ujian-2-q9",
+    "skill_id": "aby-ujian-2-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Unit 13: Dokumen \"جَوَازُ السَّفَرِ\" berarti ...",
+    "audio_text": "Unit 13: Dokumen \"\" berarti ...",
+    "audio_lang": "ar",
+    "audio_ar": "جَوَازُ السَّفَرِ",
+    "latin": "jawaazus safar",
+    "options": [
+      "Paspor",
+      "Tiket",
+      "Koper",
+      "Kartu pelajar"
+    ],
+    "answer": "Paspor",
+    "hint": "Wajib dibawa saat perjalanan internasional.",
+    "explanation": "جَوَازُ السَّفَرِ adalah paspor.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-ujian-2-q10",
+    "skill_id": "aby-ujian-2-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Unit 13: Transportasi darat \"حَافِلَةٌ\" berarti ...",
+    "audio_text": "Unit 13: Transportasi darat \"\" berarti ...",
+    "audio_lang": "ar",
+    "audio_ar": "حَافِلَةٌ",
+    "latin": "haafilatun",
+    "options": [
+      "Bus",
+      "Pesawat",
+      "Kereta",
+      "Kapal"
+    ],
+    "answer": "Bus",
+    "hint": "Kendaraan besar di jalan raya.",
+    "explanation": "حَافِلَةٌ artinya bus.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-ujian-2-q11",
+    "skill_id": "aby-ujian-2-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Unit 14: Ibadah berjalan antara bukit Shafa dan Marwah disebut ...",
+    "audio_text": "Unit 14: Ibadah berjalan antara bukit Shafa dan Marwah disebut ...",
+    "audio_lang": "ar",
+    "audio_ar": "اَلسَّعْيُ",
+    "latin": "as-sa'yu",
+    "options": [
+      "اَلسَّعْيُ",
+      "اَلطَّوَافُ",
+      "اَلْإِحْرَامُ",
+      "اَلْوُقُوْفُ"
+    ],
+    "answer": "اَلسَّعْيُ",
+    "hint": "Dilakukan tujuh kali antara dua bukit di Masjidil Haram.",
+    "explanation": "اَلسَّعْيُ adalah ibadah sa'i.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-ujian-2-q12",
+    "skill_id": "aby-ujian-2-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Unit 14: Tempat mulai niat dan memakai pakaian ihram adalah ...",
+    "audio_text": "Unit 14: Tempat mulai niat dan memakai pakaian ihram adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "اَلْمِيْقَاتُ",
+    "latin": "al-miiqaatu",
+    "options": [
+      "اَلْمِيْقَاتُ",
+      "اَلْمَطَارُ",
+      "اَلْمَكْتَبَةُ",
+      "اَلْعِيَادَةُ"
+    ],
+    "answer": "اَلْمِيْقَاتُ",
+    "hint": "Batas wilayah ihram.",
+    "explanation": "اَلْمِيْقَاتُ artinya miqat.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-ujian-2-q13",
+    "skill_id": "aby-ujian-2-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Unit 15: Jika sakit kepala, kata bahasa Arabnya adalah ...",
+    "audio_text": "Unit 15: Jika sakit kepala, kata bahasa Arabnya adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "صُدَاعٌ",
+    "latin": "shudaa'un",
+    "options": [
+      "صُدَاعٌ",
+      "زُكَامٌ",
+      "حُمَّى",
+      "دَوَاءٌ"
+    ],
+    "answer": "صُدَاعٌ",
+    "hint": "Rasa nyeri di kepala.",
+    "explanation": "صُدَاعٌ berarti pusing / sakit kepala.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-ujian-2-q14",
+    "skill_id": "aby-ujian-2-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Unit 15: Doa saat menjenguk orang sakit adalah ...",
+    "audio_text": "Unit 15: Doa saat menjenguk orang sakit adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "شَفَاكَ اللّٰهُ",
+    "latin": "syafaakallaahu",
+    "options": [
+      "شَفَاكَ اللّٰهُ",
+      "تَقَبَّلَ اللّٰهُ",
+      "رِحْلَةً سَعِيْدَةً",
+      "أَهْلًا بِكَ"
+    ],
+    "answer": "شَفَاكَ اللّٰهُ",
+    "hint": "Artinya Semoga Allah menyembuhkanmu.",
+    "explanation": "شَفَاكَ اللّٰهُ adalah doa kesembuhan.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-ujian-2-q15",
+    "skill_id": "aby-ujian-2-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Unit 16: Kalimat \"سَأُسَافِرُ فِي الْعُطْلَةِ\" berarti ...",
+    "audio_text": "Unit 16: Kalimat \"\" berarti ...",
+    "audio_lang": "ar",
+    "audio_ar": "سَأُسَافِرُ فِي الْعُطْلَةِ",
+    "latin": "sa-usaafiru fil 'uthlati",
+    "options": [
+      "Saya akan bepergian pada waktu liburan",
+      "Saya sudah pulang kemarin",
+      "Saya sedang sakit di rumah",
+      "Saya belajar di kelas"
+    ],
+    "answer": "Saya akan bepergian pada waktu liburan",
+    "hint": "سَـ menunjukkan rencana (akan).",
+    "explanation": "سَأُسَافِرُ artinya saya akan bepergian.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-ujian-2-q16",
+    "skill_id": "aby-ujian-2-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Unit 16: Arti kata \"شَاطِئُ الْبَحْرِ\" adalah ...",
+    "audio_text": "Unit 16: Arti kata \"\" adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "شَاطِئُ الْبَحْرِ",
+    "latin": "syaathi-ul bahri",
+    "options": [
+      "Pantai",
+      "Gunung",
+      "Sungai",
+      "Desa"
+    ],
+    "answer": "Pantai",
+    "hint": "Tempat wisata tepi laut.",
+    "explanation": "شَاطِئُ الْبَحْرِ berarti pantai.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-ujian-2-q17",
+    "skill_id": "aby-ujian-2-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "order",
+    "prompt": "Susun kalimat \"Saya akan mengunjungi Madinah dan Makkah\":",
+    "audio_text": "Susun kalimat \"Saya akan mengunjungi Madinah dan Makkah\":",
+    "audio_lang": "ar",
+    "audio_ar": "سَأَزُوْرُ ، الْمَدِيْنَةَ ، وَمَكَّةَ",
+    "latin": "sa-azuurul madiinata wa Makkah",
+    "options": [
+      "الْمَدِيْنَةَ",
+      "سَأَزُوْرُ",
+      "وَمَكَّةَ"
+    ],
+    "answer": "سَأَزُوْرُ,الْمَدِيْنَةَ,وَمَكَّةَ",
+    "hint": "Mulai dengan سَأَزُوْرُ.",
+    "explanation": "Susunan yang benar: سَأَزُوْرُ الْمَدِيْنَةَ وَمَكَّةَ.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-ujian-2-q18",
+    "skill_id": "aby-ujian-2-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "order",
+    "prompt": "Susun kalimat \"Saya merasa sehat, segala puji bagi Allah\":",
+    "audio_text": "Susun kalimat \"Saya merasa sehat, segala puji bagi Allah\":",
+    "audio_lang": "ar",
+    "audio_ar": "أَنَا ، بِصِحَّةٍ ، جَيِّدَةٍ ، وَالْحَمْدُ لِلّٰهِ",
+    "latin": "anaa bishihhatin jayyidatin, walhamdulillaah",
+    "options": [
+      "بِصِحَّةٍ",
+      "أَنَا",
+      "وَالْحَمْدُ لِلّٰهِ",
+      "جَيِّدَةٍ،"
+    ],
+    "answer": "أَنَا,بِصِحَّةٍ,جَيِّدَةٍ،,وَالْحَمْدُ لِلّٰهِ",
+    "hint": "Mulai dengan أَنَا بِصِحَّةٍ جَيِّدَةٍ.",
+    "explanation": "Susunan yang benar: أَنَا بِصِحَّةٍ جَيِّدَةٍ، وَالْحَمْدُ لِلّٰهِ.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-ujian-2-q19",
+    "skill_id": "aby-ujian-2-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "match",
+    "prompt": "Pasangkan tema dari Wahdah 9–16 dengan artinya!",
+    "audio_text": "Pasangkan tema dari Wahdah 9–16 dengan artinya!",
+    "audio_lang": "ar",
+    "audio_ar": "اَلتَّسَوُّقُ ، اَلْجَوُّ ، اَلْهِوَايَاتُ ، اَلصِّحَّةُ",
+    "latin": "at-tasawwuq, al-jawwu, al-hiwaayaat, ash-shihhah",
+    "options": [
+      "اَلتَّسَوُّقُ=Belanja",
+      "اَلْجَوُّ=Cuaca",
+      "اَلْهِوَايَاتُ=Hobi",
+      "اَلصِّحَّةُ=Kesehatan"
+    ],
+    "answer": "اَلتَّسَوُّقُ=Belanja|اَلْجَوُّ=Cuaca|اَلْهِوَايَاتُ=Hobi|اَلصِّحَّةُ=Kesehatan",
+    "hint": "Empat judul wahdah di Bagian 2.",
+    "explanation": "Keempat tema Wahdah 9–16 cocok.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-ujian-2-q20",
+    "skill_id": "aby-ujian-2-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "match",
+    "prompt": "Pasangkan kata penting Bagian 2 dengan artinya!",
+    "audio_text": "Pasangkan kata penting Bagian 2 dengan artinya!",
+    "audio_lang": "ar",
+    "audio_ar": "مَطَارٌ ، طَوَافٌ ، دَوَاءٌ ، عُطْلَةٌ",
+    "latin": "mathaar, thawaaf, dawaa', 'uthlah",
+    "options": [
+      "مَطَارٌ=Bandara",
+      "طَوَافٌ=Mengelilingi Ka'bah",
+      "دَوَاءٌ=Obat",
+      "عُطْلَةٌ=Liburan"
+    ],
+    "answer": "مَطَارٌ=Bandara|طَوَافٌ=Mengelilingi Ka'bah|دَوَاءٌ=Obat|عُطْلَةٌ=Liburan",
+    "hint": "Kosakata inti dari Wahdah 13–16.",
+    "explanation": "Keempat kosakata Bagian 2 tepat.",
+    "difficulty": 2
+  }
+]

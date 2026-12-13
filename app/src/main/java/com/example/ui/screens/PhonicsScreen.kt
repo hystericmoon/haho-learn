@@ -74,6 +74,8 @@ import com.example.ui.components.HahoStickerBadge
 import com.example.ui.components.HahoTile
 import com.example.ui.components.KomoMascot
 import com.example.ui.components.KomoPose
+import com.example.ui.components.PaperBuddy
+import com.example.ui.components.PaperCraftBuddy
 import com.example.ui.components.notebookDotBackground
 import com.example.ui.theme.FeedbackCorrectBg
 import com.example.ui.theme.HahoTokens
@@ -249,7 +251,12 @@ fun PhonicsScreen(
                         horizontalAlignment = Alignment.CenterHorizontally,
                         verticalArrangement = Arrangement.spacedBy(12.dp)
                     ) {
-                        KomoMascot(pose = KomoPose.CHEERING, size = 104.dp, animate = true)
+                        PaperCraftBuddy(
+                            buddy = PaperBuddy.PAPER_AIRPLANE,
+                            pose = KomoPose.CHEERING,
+                            size = 104.dp,
+                            animate = true
+                        )
                         Text(
                             text = "Masyaallah, Lafalmu Makin Jelas!",
                             style = MaterialTheme.typography.headlineMedium,

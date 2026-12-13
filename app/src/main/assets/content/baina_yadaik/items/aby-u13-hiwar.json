@@ -1,0 +1,176 @@
+{
+  "id": "aby-u13-hiwar",
+  "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+  "title": "Wahdah 13: Hiwar — Perjalanan",
+  "scene": "beach",
+  "paragraphs": [
+    "الْمُوَظَّفُ: أَهْلًا وَسَهْلًا. أَيْنَ جَوَازُ السَّفَرِ؟",
+    "الْمُسَافِرُ: تَفَضَّلْ، هٰذَا هُوَ جَوَازُ السَّفَرِ، وَهٰذِهِ التَّذْكِرَةُ.",
+    "الْمُوَظَّفُ: إِلَى أَيْنَ تُسَافِرُ؟",
+    "الْمُسَافِرُ: أُسَافِرُ إِلَى جَاكَرْتَا عَلَى الطَّائِرَةِ.",
+    "الْمُوَظَّفُ: كَمْ حَقِيْبَةً مَعَكَ؟",
+    "الْمُسَافِرُ: مَعِيْ حَقِيْبَتَانِ كَبِيْرَتَانِ.",
+    "الْمُوَظَّفُ: تَفَضَّلْ بِطَاقَةَ الصُّعُوْدِ. رِحْلَةً سَعِيْدَةً!"
+  ],
+  "paragraphs_latin": [
+    "Al-Muwadhdhaf: Ahlan wa sahlan. Aina jawaazus safar?",
+    "Al-Musaafir: Tafadhdhal, haadzaa huwa jawaazus safar, wa haadzihit tadzkirah.",
+    "Al-Muwadhdhaf: Ilaa aina tusaafiru?",
+    "Al-Musaafir: Usaafiru ilaa Jaakartaa 'alath thaa-irah.",
+    "Al-Muwadhdhaf: Kam haqiibatan ma'aka?",
+    "Al-Musaafir: Ma'ii haqiibataani kabiirataan.",
+    "Al-Muwadhdhaf: Tafadhdhal bithaaqatash shu'uudi. Rihlatan sa'iidatan!"
+  ],
+  "paragraphs_id": [
+    "Petugas: Selamat datang. Di mana paspormu?",
+    "Musafir: Silakan, ini paspornya, dan ini tiketnya.",
+    "Petugas: Ke mana kamu bepergian?",
+    "Musafir: Saya pergi ke Jakarta naik pesawat.",
+    "Petugas: Berapa tas/koper yang kamu bawa?",
+    "Musafir: Saya membawa dua koper besar.",
+    "Petugas: Silakan kartu naik pesawatnya (boarding pass). Semoga perjalanannya menyenangkan!"
+  ],
+  "vocabulary": [
+    {
+      "word": "اَلسَّفَرُ",
+      "meaning": "Perjalanan / bepergian (as-safaru)"
+    },
+    {
+      "word": "مَطَارٌ",
+      "meaning": "Bandara (mathaarun)"
+    },
+    {
+      "word": "طَائِرَةٌ",
+      "meaning": "Pesawat terbang (thaa-iratun)"
+    },
+    {
+      "word": "تَذْكِرَةٌ",
+      "meaning": "Tiket (tadzkiratun)"
+    },
+    {
+      "word": "جَوَازُ السَّفَرِ",
+      "meaning": "Paspor (jawaazus safar)"
+    },
+    {
+      "word": "حَقِيْبَةُ السَّفَرِ",
+      "meaning": "Koper / tas perjalanan (haqiibatus safar)"
+    },
+    {
+      "word": "حَافِلَةٌ / قِطَارٌ",
+      "meaning": "Bus / Kereta api (haafilatun / qithaarun)"
+    },
+    {
+      "word": "رِحْلَةٌ سَعِيْدَةٌ",
+      "meaning": "Selamat jalan / perjalanan yang menyenangkan (rihlatun sa'iidatun)"
+    }
+  ],
+  "audio_text": "Simak dan bacalah percakapan Wahdah 13 tentang Perjalanan.",
+  "audio_ar": "أَهْلًا وَسَهْلًا. أَيْنَ جَوَازُ السَّفَرِ؟ تَفَضَّلْ، هٰذَا هُوَ جَوَازُ السَّفَرِ، وَهٰذِهِ التَّذْكِرَةُ. إِلَى أَيْنَ تُسَافِرُ؟ أُسَافِرُ إِلَى جَاكَرْتَا عَلَى الطَّائِرَةِ. كَمْ حَقِيْبَةً مَعَكَ؟ مَعِيْ حَقِيْبَتَانِ كَبِيْرَتَانِ. تَفَضَّلْ بِطَاقَةَ الصُّعُوْدِ. رِحْلَةً سَعِيْدَةً!",
+  "questions": [
+    {
+      "id": "aby-u13-h-q1",
+      "skill_id": "aby-u13-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Di mana percakapan ini berlangsung?",
+      "audio_text": "Di mana percakapan ini berlangsung?",
+      "audio_lang": "ar",
+      "audio_ar": "مَطَارٌ",
+      "latin": "",
+      "options": [
+        "Di bandara (مَطَارٌ)",
+        "Di pasar",
+        "Di rumah sakit",
+        "Di perpustakaan"
+      ],
+      "answer": "Di bandara (مَطَارٌ)",
+      "hint": "Mereka membicarakan paspor, tiket pesawat, dan boarding pass.",
+      "explanation": "Situasi percakapan ini terjadi di bandara.",
+      "difficulty": 1
+    },
+    {
+      "id": "aby-u13-h-q2",
+      "skill_id": "aby-u13-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Ke kota mana musafir itu bepergian?",
+      "audio_text": "Ke kota mana musafir itu bepergian?",
+      "audio_lang": "ar",
+      "audio_ar": "",
+      "latin": "",
+      "options": [
+        "Jakarta",
+        "Makkah",
+        "Madinah",
+        "Kairo"
+      ],
+      "answer": "Jakarta",
+      "hint": "Lihat kalimat أُسَافِرُ إِلَى ...",
+      "explanation": "Ia berkata أُسَافِرُ إِلَى جَاكَرْتَا.",
+      "difficulty": 1
+    },
+    {
+      "id": "aby-u13-h-q3",
+      "skill_id": "aby-u13-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Berapa koper yang dibawa oleh musafir?",
+      "audio_text": "Berapa koper yang dibawa oleh musafir?",
+      "audio_lang": "ar",
+      "audio_ar": "حَقِيْبَتَانِ",
+      "latin": "",
+      "options": [
+        "Dua koper (حَقِيْبَتَانِ)",
+        "Satu koper",
+        "Tiga koper",
+        "Empat koper"
+      ],
+      "answer": "Dua koper (حَقِيْبَتَانِ)",
+      "hint": "Akhiran -تَانِ berarti dua.",
+      "explanation": "حَقِيْبَتَانِ كَبِيْرَتَانِ berarti dua koper besar.",
+      "difficulty": 2
+    },
+    {
+      "id": "aby-u13-h-q4",
+      "skill_id": "aby-u13-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Apa arti kata جَوَازُ السَّفَرِ?",
+      "audio_text": "Apa arti kata جَوَازُ السَّفَرِ?",
+      "audio_lang": "ar",
+      "audio_ar": "جَوَازُ السَّفَرِ",
+      "latin": "",
+      "options": [
+        "Paspor",
+        "Tiket",
+        "Koper",
+        "Pesawat"
+      ],
+      "answer": "Paspor",
+      "hint": "Dokumen resmi saat bepergian ke luar negeri.",
+      "explanation": "جَوَازُ السَّفَرِ artinya paspor.",
+      "difficulty": 2
+    },
+    {
+      "id": "aby-u13-h-q5",
+      "skill_id": "aby-u13-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Apa arti doa رِحْلَةً سَعِيْدَةً?",
+      "audio_text": "Apa arti doa رِحْلَةً سَعِيْدَةً?",
+      "audio_lang": "ar",
+      "audio_ar": "رِحْلَةً سَعِيْدَةً",
+      "latin": "",
+      "options": [
+        "Semoga perjalananmu menyenangkan",
+        "Kapan kamu berangkat",
+        "Di mana paspormu",
+        "Berapa harga tiketnya"
+      ],
+      "answer": "Semoga perjalananmu menyenangkan",
+      "hint": "Ucapan perpisahan bagi orang yang hendak bepergian.",
+      "explanation": "رِحْلَةً سَعِيْدَةً artinya semoga perjalanan menyenangkan.",
+      "difficulty": 3
+    }
+  ]
+}

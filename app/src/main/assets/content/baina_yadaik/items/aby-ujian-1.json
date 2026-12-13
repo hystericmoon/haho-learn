@@ -1,0 +1,422 @@
+[
+  {
+    "id": "aby-ujian-1-q1",
+    "skill_id": "aby-ujian-1-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Unit 1: Bagaimana cara menanyakan kabar kepada teman perempuan?",
+    "audio_text": "Unit 1: Bagaimana cara menanyakan kabar kepada teman perempuan?",
+    "audio_lang": "ar",
+    "audio_ar": "كَيْفَ حَالُكِ",
+    "latin": "kaifa haaluki?",
+    "options": [
+      "كَيْفَ حَالُكِ؟",
+      "كَيْفَ حَالُكَ؟",
+      "مَا اسْمُكَ؟",
+      "مِنْ أَيْنَ هُوَ؟"
+    ],
+    "answer": "كَيْفَ حَالُكِ؟",
+    "hint": "Akhiran -كِ untuk perempuan.",
+    "explanation": "كَيْفَ حَالُكِ؟ artinya bagaimana kabarmu (pr)?",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-ujian-1-q2",
+    "skill_id": "aby-ujian-1-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Unit 1: Arti ungkapan \"مَعَ السَّلَامَةِ\" adalah ...",
+    "audio_text": "Unit 1: Arti ungkapan \"\" adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "مَعَ السَّلَامَةِ",
+    "latin": "ma'as-salaamah",
+    "options": [
+      "Sampai jumpa / semoga selamat",
+      "Selamat datang",
+      "Apa kabarmu",
+      "Siapa namamu"
+    ],
+    "answer": "Sampai jumpa / semoga selamat",
+    "hint": "Diucapkan saat berpisah.",
+    "explanation": "مَعَ السَّلَامَةِ diucapkan saat berpisah.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-ujian-1-q3",
+    "skill_id": "aby-ujian-1-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Unit 2: Kata tunjuk yang tepat untuk kata جَدَّتِيْ (nenekku) adalah ...",
+    "audio_text": "Unit 2: Kata tunjuk yang tepat untuk kata (nenekku) adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "جَدَّتِيْ",
+    "latin": "haadzihi",
+    "options": [
+      "هٰذِهِ",
+      "هٰذَا",
+      "هُوَ",
+      "أَنْتَ"
+    ],
+    "answer": "هٰذِهِ",
+    "hint": "Nenek adalah perempuan.",
+    "explanation": "هٰذِهِ جَدَّتِيْ artinya ini nenekku.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-ujian-1-q4",
+    "skill_id": "aby-ujian-1-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Unit 2: Arti dari \"عَمِّيْ\" adalah ...",
+    "audio_text": "Unit 2: Arti dari \"\" adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "عَمِّيْ",
+    "latin": "'ammii",
+    "options": [
+      "Pamanku",
+      "Kakekku",
+      "Ayahku",
+      "Anakku"
+    ],
+    "answer": "Pamanku",
+    "hint": "عَمٌّ = paman, akhiran -يْ = milikku.",
+    "explanation": "عَمِّيْ berarti pamanku.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-ujian-1-q5",
+    "skill_id": "aby-ujian-1-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Unit 3: Tempat memasak makanan di dalam rumah adalah ...",
+    "audio_text": "Unit 3: Tempat memasak makanan di dalam rumah adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "الْمَطْبَخُ",
+    "latin": "al-mathbakhu",
+    "options": [
+      "الْمَطْبَخُ",
+      "الْحَمَّامُ",
+      "غُرْفَةُ النَّوْمِ",
+      "غُرْفَةُ الْجُلُوْسِ"
+    ],
+    "answer": "الْمَطْبَخُ",
+    "hint": "Ruangan tempat kompor.",
+    "explanation": "الْمَطْبَخُ adalah dapur.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-ujian-1-q6",
+    "skill_id": "aby-ujian-1-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Unit 3: Arti kata \"أَمَامَ الْبَيْتِ\" adalah ...",
+    "audio_text": "Unit 3: Arti kata \"\" adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "أَمَامَ الْبَيْتِ",
+    "latin": "amaamal baiti",
+    "options": [
+      "Di depan rumah",
+      "Di belakang rumah",
+      "Di dalam rumah",
+      "Di atas rumah"
+    ],
+    "answer": "Di depan rumah",
+    "hint": "أَمَامَ lawan kata dari خَلْفَ.",
+    "explanation": "أَمَامَ berarti di depan.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-ujian-1-q7",
+    "skill_id": "aby-ujian-1-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Unit 4: Kalimat yang berarti \"Saya bangun saat fajar\" adalah ...",
+    "audio_text": "Unit 4: Kalimat yang berarti \"Saya bangun saat fajar\" adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "أَسْتَيْقِظُ عِنْدَ الْفَجْرِ",
+    "latin": "astaiqidzu 'indal fajri",
+    "options": [
+      "أَسْتَيْقِظُ عِنْدَ الْفَجْرِ",
+      "أَنَامُ فِي اللَّيْلِ",
+      "أَذْهَبُ إِلَى السُّوْقِ",
+      "أُصَلِّي الظُّهْرَ"
+    ],
+    "answer": "أَسْتَيْقِظُ عِنْدَ الْفَجْرِ",
+    "hint": "Bangun tidur = أَسْتَيْقِظُ.",
+    "explanation": "أَسْتَيْقِظُ عِنْدَ الْفَجْرِ berarti saya bangun saat fajar.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-ujian-1-q8",
+    "skill_id": "aby-ujian-1-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Unit 4: Kata tanya untuk menanyakan waktu adalah ...",
+    "audio_text": "Unit 4: Kata tanya untuk menanyakan waktu adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "مَتَى",
+    "latin": "mataa",
+    "options": [
+      "مَتَى",
+      "مَنْ",
+      "أَيْنَ",
+      "كَمْ"
+    ],
+    "answer": "مَتَى",
+    "hint": "Contoh: ... تَذْهَبُ إِلَى الْمَدْرَسَةِ؟",
+    "explanation": "مَتَى artinya kapan.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-ujian-1-q9",
+    "skill_id": "aby-ujian-1-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Unit 5: Sarapan pagi dalam bahasa Arab adalah ...",
+    "audio_text": "Unit 5: Sarapan pagi dalam bahasa Arab adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "فَطُوْرٌ",
+    "latin": "fathuurun",
+    "options": [
+      "فَطُوْرٌ",
+      "غَدَاءٌ",
+      "عَشَاءٌ",
+      "عَصِيْرٌ"
+    ],
+    "answer": "فَطُوْرٌ",
+    "hint": "Makan pertama di pagi hari.",
+    "explanation": "فَطُوْرٌ adalah sarapan pagi.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-ujian-1-q10",
+    "skill_id": "aby-ujian-1-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Unit 5: Arti kalimat \"أَشْرَبُ عَصِيْرَ الْبُرْتُقَالِ\" adalah ...",
+    "audio_text": "Unit 5: Arti kalimat \"\" adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "أَشْرَبُ عَصِيْرَ الْبُرْتُقَالِ",
+    "latin": "asyrabu 'ashiiral burtuqaal",
+    "options": [
+      "Saya minum jus jeruk",
+      "Saya makan buah kurma",
+      "Saya minum air dingin",
+      "Saya makan nasi dan ayam"
+    ],
+    "answer": "Saya minum jus jeruk",
+    "hint": "عَصِيْرٌ = jus, بُرْتُقَالٌ = jeruk.",
+    "explanation": "Kalimat ini berarti Saya minum jus jeruk.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-ujian-1-q11",
+    "skill_id": "aby-ujian-1-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Unit 6: Shalat yang dilakukan ketika matahari terbenam disebut ...",
+    "audio_text": "Unit 6: Shalat yang dilakukan ketika matahari terbenam disebut ...",
+    "audio_lang": "ar",
+    "audio_ar": "صَلَاةُ الْمَغْرِبِ",
+    "latin": "shalaatul maghribi",
+    "options": [
+      "صَلَاةُ الْمَغْرِبِ",
+      "صَلَاةُ الظُّهْرِ",
+      "صَلَاةُ الْفَجْرِ",
+      "صَلَاةُ الْعَصْرِ"
+    ],
+    "answer": "صَلَاةُ الْمَغْرِبِ",
+    "hint": "Waktu senja saat matahari terbenam.",
+    "explanation": "صَلَاةُ الْمَغْرِبِ dilakukan saat matahari terbenam.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-ujian-1-q12",
+    "skill_id": "aby-ujian-1-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Unit 6: Arti kalimat \"أَتَوَضَّأُ ثُمَّ أُصَلِّي\" adalah ...",
+    "audio_text": "Unit 6: Arti kalimat \"\" adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "أَتَوَضَّأُ ثُمَّ أُصَلِّي",
+    "latin": "atawadhdha-u tsumma ushallii",
+    "options": [
+      "Saya berwudu lalu saya shalat",
+      "Saya bangun lalu saya makan",
+      "Saya pergi lalu saya tidur",
+      "Saya membaca lalu saya menulis"
+    ],
+    "answer": "Saya berwudu lalu saya shalat",
+    "hint": "ثُمَّ artinya kemudian/lalu.",
+    "explanation": "Berwudu terlebih dahulu kemudian shalat.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-ujian-1-q13",
+    "skill_id": "aby-ujian-1-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Unit 7: Arti kata \"مَكْتَبَةٌ\" adalah ...",
+    "audio_text": "Unit 7: Arti kata \"\" adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "مَكْتَبَةٌ",
+    "latin": "maktabatun",
+    "options": [
+      "Perpustakaan",
+      "Kelas",
+      "Sekolah",
+      "Papan tulis"
+    ],
+    "answer": "Perpustakaan",
+    "hint": "Tempat menyimpan dan membaca buku.",
+    "explanation": "مَكْتَبَةٌ berarti perpustakaan.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-ujian-1-q14",
+    "skill_id": "aby-ujian-1-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Unit 7: Pelajaran \"اللُّغَةُ الْعَرَبِيَّةُ\" berarti ...",
+    "audio_text": "Unit 7: Pelajaran \"\" berarti ...",
+    "audio_lang": "ar",
+    "audio_ar": "اللُّغَةُ الْعَرَبِيَّةُ",
+    "latin": "al-lughatul 'arabiyyah",
+    "options": [
+      "Bahasa Arab",
+      "Matematika",
+      "Sains",
+      "Sejarah"
+    ],
+    "answer": "Bahasa Arab",
+    "hint": "لُغَةٌ artinya bahasa.",
+    "explanation": "اللُّغَةُ الْعَرَبِيَّةُ berarti bahasa Arab.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-ujian-1-q15",
+    "skill_id": "aby-ujian-1-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Unit 8: Profesi \"مُهَنْدِسٌ\" berarti ...",
+    "audio_text": "Unit 8: Profesi \"\" berarti ...",
+    "audio_lang": "ar",
+    "audio_ar": "مُهَنْدِسٌ",
+    "latin": "muhandisun",
+    "options": [
+      "Insinyur",
+      "Dokter",
+      "Guru",
+      "Apoteker"
+    ],
+    "answer": "Insinyur",
+    "hint": "Bekerja di perusahaan teknik atau bangunan.",
+    "explanation": "مُهَنْدِسٌ artinya insinyur.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-ujian-1-q16",
+    "skill_id": "aby-ujian-1-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Unit 8: Di mana seorang dokter perempuan (طَبِيْبَةٌ) bekerja?",
+    "audio_text": "Unit 8: Di mana seorang dokter perempuan () bekerja?",
+    "audio_lang": "ar",
+    "audio_ar": "طَبِيْبَةٌ",
+    "latin": "fil mustasyfaa",
+    "options": [
+      "فِي الْمُسْتَشْفَى",
+      "فِي الْمَطْبَخِ",
+      "فِي الصَّفِّ",
+      "فِي الْمَسْجِدِ"
+    ],
+    "answer": "فِي الْمُسْتَشْفَى",
+    "hint": "Tempat merawat orang sakit.",
+    "explanation": "الْمُسْتَشْفَى artinya rumah sakit.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-ujian-1-q17",
+    "skill_id": "aby-ujian-1-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "order",
+    "prompt": "Susun kalimat \"Saya tinggal di rumah yang bagus\":",
+    "audio_text": "Susun kalimat \"Saya tinggal di rumah yang bagus\":",
+    "audio_lang": "ar",
+    "audio_ar": "أَسْكُنُ ، فِيْ ، بَيْتٍ ، جَمِيْلٍ",
+    "latin": "askunu fii baitin jamiilin",
+    "options": [
+      "بَيْتٍ",
+      "أَسْكُنُ",
+      "جَمِيْلٍ",
+      "فِيْ"
+    ],
+    "answer": "أَسْكُنُ,فِيْ,بَيْتٍ,جَمِيْلٍ",
+    "hint": "Urutan: أَسْكُنُ + فِيْ + kata benda + kata sifat.",
+    "explanation": "Susunan yang benar: أَسْكُنُ فِيْ بَيْتٍ جَمِيْلٍ.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-ujian-1-q18",
+    "skill_id": "aby-ujian-1-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "order",
+    "prompt": "Susun pertanyaan \"Apakah kamu suka pelajaran bahasa Arab?\":",
+    "audio_text": "Susun pertanyaan \"Apakah kamu suka pelajaran bahasa Arab?\":",
+    "audio_lang": "ar",
+    "audio_ar": "هَلْ ، تُحِبُّ ، اللُّغَةَ ، الْعَرَبِيَّةَ",
+    "latin": "hal tuhibbul lughatal 'arabiyyah?",
+    "options": [
+      "تُحِبُّ",
+      "الْعَرَبِيَّةَ؟",
+      "هَلْ",
+      "اللُّغَةَ"
+    ],
+    "answer": "هَلْ,تُحِبُّ,اللُّغَةَ,الْعَرَبِيَّةَ؟",
+    "hint": "Mulai dengan هَلْ.",
+    "explanation": "Susunan yang benar: هَلْ تُحِبُّ اللُّغَةَ الْعَرَبِيَّةَ؟",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-ujian-1-q19",
+    "skill_id": "aby-ujian-1-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "match",
+    "prompt": "Pasangkan kata tanya dari Wahdah 1–8 dengan fungsinya!",
+    "audio_text": "Pasangkan kata tanya dari Wahdah 1–8 dengan fungsinya!",
+    "audio_lang": "ar",
+    "audio_ar": "مَنْ ، أَيْنَ ، مَتَى ، مَاذَا",
+    "latin": "man, aina, mataa, maadzaa",
+    "options": [
+      "مَنْ=Siapa",
+      "أَيْنَ=Di mana",
+      "مَتَى=Kapan",
+      "مَاذَا=Apa yang"
+    ],
+    "answer": "مَنْ=Siapa|أَيْنَ=Di mana|مَتَى=Kapan|مَاذَا=Apa yang",
+    "hint": "Empat kata tanya paling penting di Bagian 1.",
+    "explanation": "Keempat kata tanya sudah cocok.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-ujian-1-q20",
+    "skill_id": "aby-ujian-1-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "match",
+    "prompt": "Pasangkan kata kerja dari Wahdah 1–8 dengan artinya!",
+    "audio_text": "Pasangkan kata kerja dari Wahdah 1–8 dengan artinya!",
+    "audio_lang": "ar",
+    "audio_ar": "أَسْكُنُ ، أُصَلِّي ، أَدْرُسُ ، أَعْمَلُ",
+    "latin": "askunu, ushallii, adrusu, a'malu",
+    "options": [
+      "أَسْكُنُ=Saya tinggal",
+      "أُصَلِّي=Saya shalat",
+      "أَدْرُسُ=Saya belajar",
+      "أَعْمَلُ=Saya bekerja"
+    ],
+    "answer": "أَسْكُنُ=Saya tinggal|أُصَلِّي=Saya shalat|أَدْرُسُ=Saya belajar|أَعْمَلُ=Saya bekerja",
+    "hint": "Cocokkan empat kata kerja inti Bagian 1.",
+    "explanation": "Semua kata kerja Bagian 1 telah dipasangkan.",
+    "difficulty": 3
+  }
+]

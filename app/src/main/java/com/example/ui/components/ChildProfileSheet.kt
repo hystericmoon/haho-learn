@@ -44,6 +44,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
 import com.example.data.SchoolType
 import com.example.data.local.ChildProfileEntity
+import com.example.ui.components.PaperBuddy
+import com.example.ui.components.PaperCraftBuddy
 import com.example.ui.theme.HahoTokens
 import com.example.ui.theme.InkPurple
 import com.example.ui.theme.InkPurpleMuted
@@ -72,16 +74,19 @@ fun avatarPastelColor(key: String): Color = when (key) {
 fun ChildProfileDialog(
     profiles: List<ChildProfileEntity>,
     activeChildId: Long,
+    activePaperBuddy: PaperBuddy = PaperBuddy.ORIGAMI_BOAT,
     onDismiss: () -> Unit,
     onSwitchChild: (Long) -> Unit,
-    onCreateChild: (name: String, kelas: Int, avatarColor: String, schoolType: String) -> Unit,
-    onDeleteChild: (Long) -> Unit
+    onCreateChild: (name: String, kelas: Int, avatarColor: String, schoolType: String, paperBuddy: PaperBuddy) -> Unit,
+    onDeleteChild: (Long) -> Unit,
+    onSelectPaperBuddy: (PaperBuddy) -> Unit = {}
 ) {
     var showAddForm by remember { mutableStateOf(false) }
     var newName by remember { mutableStateOf("") }
     var newKelas by remember { mutableIntStateOf(1) }
     var newColor by remember { mutableStateOf("sky") }
     var newSchoolType by remember { mutableStateOf(SchoolType.UMUM) }
+    var newPaperBuddy by remember { mutableStateOf(PaperBuddy.ORIGAMI_BOAT) }
 
     val colorKeys = listOf("mint", "sky", "peach", "pink", "lilac", "butter")
 
@@ -199,6 +204,47 @@ fun ChildProfileDialog(
                 }
 
                 if (!showAddForm) {
+                    Text(
+                        text = "Teman Kertas Anak Aktif",
+                        style = MaterialTheme.typography.labelLarge,
+                        color = InkPurple
+                    )
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        PaperBuddy.entries.forEach { buddy ->
+                            val picked = activePaperBuddy == buddy
+                            HahoTile(
+                                fillColor = if (picked) SunYellow else PaperWarm,
+                                borderColor = if (picked) InkPurple else InkPurple.copy(alpha = 0.25f),
+                                cornerRadius = HahoTokens.RadiusMedium,
+                                shadowSize = if (picked) HahoTokens.ShadowSmall else 1.dp,
+                                contentPadding = PaddingValues(horizontal = 8.dp, vertical = 8.dp),
+                                onClick = { onSelectPaperBuddy(buddy) },
+                                modifier = Modifier
+                                    .weight(1f)
+                                    .testTag("pick_active_buddy_${buddy.id}")
+                            ) {
+                                Column(
+                                    modifier = Modifier.fillMaxWidth(),
+                                    horizontalAlignment = Alignment.CenterHorizontally,
+                                    verticalArrangement = Arrangement.spacedBy(4.dp)
+                                ) {
+                                    PaperCraftBuddy(buddy = buddy, size = 44.dp, animate = false)
+                                    Text(
+                                        text = buddy.label,
+                                        style = MaterialTheme.typography.labelSmall.copy(
+                                            fontWeight = if (picked) FontWeight.ExtraBold else FontWeight.SemiBold
+                                        ),
+                                        color = InkPurple,
+                                        maxLines = 1
+                                    )
+                                }
+                            }
+                        }
+                    }
+
                     HahoButton(
                         text = "Tambah Profil Anak",
                         onClick = { showAddForm = true },
@@ -339,6 +385,44 @@ fun ChildProfileDialog(
                             }
                         }
 
+                        Text(
+                            text = "Pilih Teman Kertas",
+                            style = MaterialTheme.typography.labelLarge,
+                            color = InkPurple
+                        )
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            PaperBuddy.entries.forEach { buddy ->
+                                val picked = newPaperBuddy == buddy
+                                HahoTile(
+                                    fillColor = if (picked) SunYellow else SurfaceWhite,
+                                    cornerRadius = HahoTokens.RadiusMedium,
+                                    shadowSize = if (picked) HahoTokens.ShadowSmall else 1.dp,
+                                    contentPadding = PaddingValues(horizontal = 6.dp, vertical = 6.dp),
+                                    onClick = { newPaperBuddy = buddy },
+                                    modifier = Modifier
+                                        .weight(1f)
+                                        .testTag("new_child_buddy_${buddy.id}")
+                                ) {
+                                    Column(
+                                        modifier = Modifier.fillMaxWidth(),
+                                        horizontalAlignment = Alignment.CenterHorizontally,
+                                        verticalArrangement = Arrangement.spacedBy(2.dp)
+                                    ) {
+                                        PaperCraftBuddy(buddy = buddy, size = 38.dp, animate = false)
+                                        Text(
+                                            text = buddy.label,
+                                            style = MaterialTheme.typography.labelSmall,
+                                            color = InkPurple,
+                                            maxLines = 1
+                                        )
+                                    }
+                                }
+                            }
+                        }
+
                         Row(
                             modifier = Modifier.fillMaxWidth(),
                             horizontalArrangement = Arrangement.spacedBy(8.dp)
@@ -354,10 +438,11 @@ fun ChildProfileDialog(
                                 text = "Simpan",
                                 onClick = {
                                     val clean = newName.trim().ifBlank { "Anak ${profiles.size + 1}" }
-                                    onCreateChild(clean, newKelas, newColor, newSchoolType.id)
+                                    onCreateChild(clean, newKelas, newColor, newSchoolType.id, newPaperBuddy)
                                     showAddForm = false
                                     newName = ""
                                     newSchoolType = SchoolType.UMUM
+                                    newPaperBuddy = PaperBuddy.ORIGAMI_BOAT
                                     onDismiss()
                                 },
                                 fillColor = KomoGreen,

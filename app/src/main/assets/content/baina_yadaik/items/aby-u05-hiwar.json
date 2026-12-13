@@ -1,0 +1,179 @@
+{
+  "id": "aby-u05-hiwar",
+  "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+  "title": "Wahdah 5: Hiwar — Makanan dan Minuman",
+  "scene": "yard",
+  "paragraphs": [
+    "سَالِمٌ: كَمْ وَجْبَةً تَأْكُلُ فِي الْيَوْمِ يَا قَاسِمُ؟",
+    "قَاسِمٌ: آكُلُ ثَلَاثَ وَجَبَاتٍ: اَلْفَطُوْرَ، وَالْغَدَاءَ، وَالْعَشَاءَ.",
+    "سَالِمٌ: مَاذَا تَأْكُلُ فِي الْغَدَاءِ؟",
+    "قَاسِمٌ: آكُلُ الْأَرُزَّ وَالدَّجَاجَ وَالسَّلَطَةَ.",
+    "سَالِمٌ: وَمَاذَا تَشْرَبُ؟",
+    "قَاسِمٌ: أَشْرَبُ الْمَاءَ أَوْ عَصِيْرَ الْبُرْتُقَالِ.",
+    "سَالِمٌ: هَلْ تُحِبُّ التَّمْرَ؟",
+    "قَاسِمٌ: نَعَمْ، أُحِبُّ التَّمْرَ وَالْعِنَبَ كَثِيْرًا."
+  ],
+  "paragraphs_latin": [
+    "Saalimun: Kam wajbatan ta'kulu fil yaumi yaa Qaasimu?",
+    "Qaasimun: Aakulu tsalaatsa wajabaatin: al-fathuura, wal ghadaa-a, wal 'asyaa-a.",
+    "Saalimun: Maadzaa ta'kulu fil ghadaa'?",
+    "Qaasimun: Aakulul aruzza wad-dajaaja was-salathah.",
+    "Saalimun: Wa maadzaa tasyrabu?",
+    "Qaasimun: Asyrabul maa-a au 'ashiiral burtuqaal.",
+    "Saalimun: Hal tuhibbut tamra?",
+    "Qaasimun: Na'am, uhibbut tamra wal 'inaba katsiiran."
+  ],
+  "paragraphs_id": [
+    "Salim: Berapa kali kamu makan dalam sehari, wahai Qasim?",
+    "Qasim: Saya makan tiga kali: sarapan, makan siang, dan makan malam.",
+    "Salim: Apa yang kamu makan saat makan siang?",
+    "Qasim: Saya makan nasi, ayam, dan salad.",
+    "Salim: Dan apa yang kamu minum?",
+    "Qasim: Saya minum air atau jus jeruk.",
+    "Salim: Apakah kamu suka kurma?",
+    "Qasim: Ya, saya sangat suka kurma dan anggur."
+  ],
+  "vocabulary": [
+    {
+      "word": "طَعَامٌ / شَرَابٌ",
+      "meaning": "Makanan / Minuman (tha'aamun / syaraabun)"
+    },
+    {
+      "word": "فَطُوْرٌ",
+      "meaning": "Sarapan pagi (fathuurun)"
+    },
+    {
+      "word": "غَدَاءٌ",
+      "meaning": "Makan siang (ghadaa-un)"
+    },
+    {
+      "word": "عَشَاءٌ",
+      "meaning": "Makan malam ('asyaa-un)"
+    },
+    {
+      "word": "خُبْزٌ / أَرُزٌّ",
+      "meaning": "Roti / Nasi (khubzun / aruzzun)"
+    },
+    {
+      "word": "لَحْمٌ / سَمَكٌ / دَجَاجٌ",
+      "meaning": "Daging / Ikan / Ayam (lahmun / samakun / dajaajun)"
+    },
+    {
+      "word": "مَاءٌ / شَايٌ / قَهْوَةٌ",
+      "meaning": "Air / Teh / Kopi (maa-un / syaayun / qahwatun)"
+    },
+    {
+      "word": "فَاكِهَةٌ / تَمْرٌ",
+      "meaning": "Buah / Kurma (faakihatun / tamrun)"
+    }
+  ],
+  "audio_text": "Simak dan bacalah percakapan Wahdah 5 tentang Makanan dan Minuman.",
+  "audio_ar": "كَمْ وَجْبَةً تَأْكُلُ فِي الْيَوْمِ يَا قَاسِمُ؟ آكُلُ ثَلَاثَ وَجَبَاتٍ: اَلْفَطُوْرَ، وَالْغَدَاءَ، وَالْعَشَاءَ. مَاذَا تَأْكُلُ فِي الْغَدَاءِ؟ آكُلُ الْأَرُزَّ وَالدَّجَاجَ وَالسَّلَطَةَ. وَمَاذَا تَشْرَبُ؟ أَشْرَبُ الْمَاءَ أَوْ عَصِيْرَ الْبُرْتُقَالِ. هَلْ تُحِبُّ التَّمْرَ؟ نَعَمْ، أُحِبُّ التَّمْرَ وَالْعِنَبَ كَثِيْرًا.",
+  "questions": [
+    {
+      "id": "aby-u05-h-q1",
+      "skill_id": "aby-u05-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Berapa kali Qasim makan dalam sehari?",
+      "audio_text": "Berapa kali Qasim makan dalam sehari?",
+      "audio_lang": "ar",
+      "audio_ar": "ثَلَاثَ وَجَبَاتٍ",
+      "latin": "",
+      "options": [
+        "Tiga kali (ثَلَاثَ وَجَبَاتٍ)",
+        "Dua kali",
+        "Empat kali",
+        "Satu kali"
+      ],
+      "answer": "Tiga kali (ثَلَاثَ وَجَبَاتٍ)",
+      "hint": "Lihat jawaban pertama Qasim.",
+      "explanation": "Qasim berkata آكُلُ ثَلَاثَ وَجَبَاتٍ (tiga waktu makan).",
+      "difficulty": 1
+    },
+    {
+      "id": "aby-u05-h-q2",
+      "skill_id": "aby-u05-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Apa yang dimakan Qasim saat makan siang?",
+      "audio_text": "Apa yang dimakan Qasim saat makan siang?",
+      "audio_lang": "ar",
+      "audio_ar": "",
+      "latin": "",
+      "options": [
+        "Nasi, ayam, dan salad",
+        "Roti dan keju",
+        "Ikan dan kentang",
+        "Kurma saja"
+      ],
+      "answer": "Nasi, ayam, dan salad",
+      "hint": "Cari kalimat yang dimulai dengan آكُلُ الْأَرُزَّ...",
+      "explanation": "Qasim makan nasi (الْأَرُزَّ), ayam (الدَّجَاجَ), dan salad (السَّلَطَةَ).",
+      "difficulty": 1
+    },
+    {
+      "id": "aby-u05-h-q3",
+      "skill_id": "aby-u05-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Apa arti kata الْغَدَاءُ?",
+      "audio_text": "Apa arti kata الْغَدَاءُ?",
+      "audio_lang": "ar",
+      "audio_ar": "الْغَدَاءُ",
+      "latin": "",
+      "options": [
+        "Makan siang",
+        "Sarapan",
+        "Makan malam",
+        "Minuman"
+      ],
+      "answer": "Makan siang",
+      "hint": "Waktu makan di tengah hari.",
+      "explanation": "الْغَدَاءُ artinya makan siang.",
+      "difficulty": 2
+    },
+    {
+      "id": "aby-u05-h-q4",
+      "skill_id": "aby-u05-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Buah apa yang disebutkan Qasim sangat ia sukai?",
+      "audio_text": "Buah apa yang disebutkan Qasim sangat ia sukai?",
+      "audio_lang": "ar",
+      "audio_ar": "",
+      "latin": "",
+      "options": [
+        "Kurma dan anggur",
+        "Apel dan pisang",
+        "Mangga dan semangka",
+        "Jeruk saja"
+      ],
+      "answer": "Kurma dan anggur",
+      "hint": "Lihat baris terakhir percakapan.",
+      "explanation": "Qasim menyukai التَّمْرَ (kurma) dan الْعِنَبَ (anggur).",
+      "difficulty": 2
+    },
+    {
+      "id": "aby-u05-h-q5",
+      "skill_id": "aby-u05-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Apa arti kata أَشْرَبُ?",
+      "audio_text": "Apa arti kata أَشْرَبُ?",
+      "audio_lang": "ar",
+      "audio_ar": "أَشْرَبُ",
+      "latin": "",
+      "options": [
+        "Saya minum",
+        "Saya makan",
+        "Saya memasak",
+        "Saya membeli"
+      ],
+      "answer": "Saya minum",
+      "hint": "Digunakan untuk air dan jus.",
+      "explanation": "أَشْرَبُ artinya saya minum.",
+      "difficulty": 3
+    }
+  ]
+}

@@ -39,6 +39,7 @@ import com.example.ui.components.HahoTile
 import com.example.ui.components.KomoMascot
 import com.example.ui.components.HahoLayout
 import com.example.ui.components.KomoPose
+import com.example.ui.components.crayonTextureOverlay
 import com.example.ui.components.hahoLayout
 import com.example.ui.components.hahoUseSplit
 import com.example.ui.components.notebookDotBackground
@@ -90,7 +91,7 @@ fun GradePickerScreen(
     BoxWithConstraints(
         modifier = modifier
             .fillMaxSize()
-            .notebookDotBackground()
+            .notebookDotBackground(ruledLines = true, showMarginRule = true)
             .windowInsetsPadding(WindowInsets.safeDrawing)
             .padding(20.dp)
     ) {
@@ -254,14 +255,15 @@ private fun GradeGrid(
                     val isSelected = currentKelas == option.kelas
                     HahoTile(
                         fillColor = option.color,
-                        borderColor = if (isSelected) InkBlack else Color.Transparent,
+                        borderColor = if (isSelected) InkBlack else InkNavy.copy(alpha = 0.28f),
                         cornerRadius = HahoTokens.RadiusLarge,
-                        shadowSize = if (isSelected) HahoTokens.ShadowMedium else 0.dp,
+                        shadowSize = if (isSelected) HahoTokens.ShadowMedium else HahoTokens.ShadowSmall,
                         contentPadding = PaddingValues(16.dp),
                         onClick = { onSelectKelas(option.kelas) },
                         modifier = Modifier
                             .weight(1f)
                             .then(if (large) Modifier.fillMaxHeight() else Modifier)
+                            .crayonTextureOverlay(alpha = 0.16f)
                             .testTag("grade_tile_${option.kelas}")
                     ) {
                         Column(

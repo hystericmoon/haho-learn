@@ -18,6 +18,7 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.only
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
@@ -94,6 +95,9 @@ import com.example.ui.components.HahoButton
 import com.example.ui.components.HahoProgressBar
 import com.example.ui.components.HahoTabletTypography
 import com.example.ui.components.HahoLayout
+import com.example.ui.components.PaperBuddy
+import com.example.ui.components.PaperCraftBuddy
+import com.example.ui.components.crayonTextureOverlay
 import com.example.ui.components.hahoLayout
 import com.example.ui.components.HahoStickerBadge
 import com.example.ui.components.HahoTile
@@ -157,8 +161,9 @@ fun HomeScreen(
     onStartSpacedReview: () -> Unit,
     onOpenPhonicsStudio: (PhonicsMode) -> Unit,
     onSwitchChild: (Long) -> Unit,
-    onCreateChild: (String, Int, String, String) -> Unit,
+    onCreateChild: (String, Int, String, String, PaperBuddy) -> Unit,
     onDeleteChild: (Long) -> Unit,
+    onSelectPaperBuddy: (PaperBuddy) -> Unit = {},
     modifier: Modifier = Modifier
 ) {
     val curriculum = state.curriculum
@@ -176,10 +181,11 @@ fun HomeScreen(
         }
     }
 
+    val isAllAgesSubject = state.activeSubject == SubjectKey.BAINA_YADAIK
     val hasExactGradeTopics = faseTopicEntries.any { it.topic.kelas == state.selectedKelas }
-    val hasOtherGradeInFase = faseTopicEntries.any { it.topic.kelas != state.selectedKelas }
+    val hasOtherGradeInFase = !isAllAgesSubject && faseTopicEntries.any { it.topic.kelas != state.selectedKelas }
 
-    val allTopicEntries = if (state.showAllFaseTopics || !hasExactGradeTopics) {
+    val allTopicEntries = if (isAllAgesSubject || state.showAllFaseTopics || !hasExactGradeTopics) {
         faseTopicEntries
     } else {
         faseTopicEntries.filter { it.topic.kelas == state.selectedKelas }
@@ -216,8 +222,12 @@ fun HomeScreen(
         .mapNotNull { it.stickerTitle }
         .distinct()
 
-    val availableSubjects = remember(state.activeFase, state.paiParentApproved, state.arabicEnabled, state.schoolType) {
-        SubjectKey.availableFor(state.activeFase, state.paiParentApproved, state.arabicEnabled, state.schoolType)
+    val availableSubjects = remember(
+        state.activeFase, state.paiParentApproved, state.arabicEnabled, state.schoolType, state.bainaYadaikEnabled
+    ) {
+        SubjectKey.availableFor(
+            state.activeFase, state.paiParentApproved, state.arabicEnabled, state.schoolType, state.bainaYadaikEnabled
+        )
     }
 
     val hasAppUpdate = state.updateStatus is UpdateCheckResult.AppUpdateAvailable
@@ -229,10 +239,12 @@ fun HomeScreen(
         ChildProfileDialog(
             profiles = state.childProfiles,
             activeChildId = state.activeChildId,
+            activePaperBuddy = state.activePaperBuddy,
             onDismiss = { showProfileDialog = false },
             onSwitchChild = onSwitchChild,
             onCreateChild = onCreateChild,
-            onDeleteChild = onDeleteChild
+            onDeleteChild = onDeleteChild,
+            onSelectPaperBuddy = onSelectPaperBuddy
         )
     }
 
@@ -253,7 +265,7 @@ fun HomeScreen(
             Column(
                 modifier = Modifier
                     .fillMaxSize()
-                    .background(CanvasCream)
+                    .notebookDotBackground(ruledLines = false)
             ) {
                 // Crisp MY STELLA / Chicago Montessori white top navbar + 5-color stripe
                 Column(
@@ -413,6 +425,7 @@ fun HomeScreen(
                                 childName = state.activeChildName,
                                 selectedKelas = state.selectedKelas,
                                 activeFase = state.activeFase,
+                                activeBuddy = state.activePaperBuddy,
                                 chapters = state.adventureChapters,
                                 dueReviewCount = state.dueReviewSkills.size,
                                 onStartStop = onStartAdventureStop,
@@ -493,6 +506,7 @@ fun HomeScreen(
                                         childName = state.activeChildName,
                                         selectedKelas = state.selectedKelas,
                                         activeFase = state.activeFase,
+                                        activeBuddy = state.activePaperBuddy,
                                         chapters = state.adventureChapters,
                                         dueReviewCount = state.dueReviewSkills.size,
                                         onStartStop = onStartAdventureStop,
@@ -810,10 +824,10 @@ private fun SubjectBoard(
         if (showHeader) {
             Column {
                 Text(
-                    text = if (state.showAllFaseTopics) {
-                        "${state.activeSubject.displayLabelFor(state.activeFase)} — Semua Fase ${state.activeFase}"
-                    } else {
-                        "${state.activeSubject.displayLabelFor(state.activeFase)} — Kelas ${state.selectedKelas}"
+                    text = when {
+                        state.activeSubject == SubjectKey.BAINA_YADAIK -> "Al-Arabiyyah Baina Yadaik — Jilid 1 (Semua Usia)"
+                        state.showAllFaseTopics -> "${state.activeSubject.displayLabelFor(state.activeFase)} — Semua Fase ${state.activeFase}"
+                        else -> "${state.activeSubject.displayLabelFor(state.activeFase)} — Kelas ${state.selectedKelas}"
                     },
                     style = MaterialTheme.typography.headlineMedium,
                     color = InkPurple
@@ -1137,6 +1151,7 @@ internal fun subjectAccentColor(subject: SubjectKey): Color = when (subject) {
     SubjectKey.MATEMATIKA -> AquaPrimary
     SubjectKey.BINDONESIA -> TerracottaCoral
     SubjectKey.BARAB -> PeriwinkleBlue
+    SubjectKey.BAINA_YADAIK -> ForestTeal
     SubjectKey.IPAS -> MarigoldAmber
     SubjectKey.PANCASILA -> BunkyTangerine
     SubjectKey.BINGGRIS -> DeepBerry
@@ -1146,7 +1161,7 @@ internal fun subjectAccentColor(subject: SubjectKey): Color = when (subject) {
 
 internal fun subjectOnAccentColor(subject: SubjectKey): Color = when (subject) {
     SubjectKey.MATEMATIKA, SubjectKey.IPAS, SubjectKey.SENI -> InkNavy
-    SubjectKey.BINDONESIA, SubjectKey.BARAB, SubjectKey.PANCASILA, SubjectKey.BINGGRIS, SubjectKey.PAI -> SurfaceWhite
+    SubjectKey.BINDONESIA, SubjectKey.BARAB, SubjectKey.BAINA_YADAIK, SubjectKey.PANCASILA, SubjectKey.BINGGRIS, SubjectKey.PAI -> SurfaceWhite
 }
 
 /** Same shape as res/drawable/ic_subject_arabic.xml, as an ImageVector for the subject tiles. */
@@ -1172,7 +1187,7 @@ internal fun subjectIcon(subject: SubjectKey): ImageVector = when (subject) {
     SubjectKey.SENI -> Icons.Rounded.Palette
     SubjectKey.BINGGRIS -> Icons.Rounded.Translate
     SubjectKey.PAI -> Icons.Rounded.AutoStories
-    SubjectKey.BARAB -> arabicSubjectIcon
+    SubjectKey.BARAB, SubjectKey.BAINA_YADAIK -> arabicSubjectIcon
 }
 
 internal fun subjectSubtitle(subject: SubjectKey, fase: String = "B"): String = when (subject) {
@@ -1184,6 +1199,7 @@ internal fun subjectSubtitle(subject: SubjectKey, fase: String = "B"): String = 
     SubjectKey.BINGGRIS -> "Kosakata & cara baca"
     SubjectKey.PAI -> "Adab, akhlak & ibadah"
     SubjectKey.BARAB -> "Huruf, kata & percakapan"
+    SubjectKey.BAINA_YADAIK -> "Kitab Jilid 1 • Semua usia"
 }
 
 @Composable
@@ -1203,6 +1219,7 @@ private fun StudyModeToggleRow(
         Row(
             modifier = Modifier
                 .weight(1f)
+                .heightIn(min = HahoTokens.TouchTargetMin)
                 .clip(CircleShape)
                 .background(if (useAdventureMode) InkBlack else Color.Transparent, CircleShape)
                 .clickable { onSelectAdventure(true) }
@@ -1228,6 +1245,7 @@ private fun StudyModeToggleRow(
         Row(
             modifier = Modifier
                 .weight(1f)
+                .heightIn(min = HahoTokens.TouchTargetMin)
                 .clip(CircleShape)
                 .background(if (!useAdventureMode) InkBlack else Color.Transparent, CircleShape)
                 .clickable { onSelectAdventure(false) }

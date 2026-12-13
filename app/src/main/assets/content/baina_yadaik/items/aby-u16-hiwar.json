@@ -1,0 +1,173 @@
+{
+  "id": "aby-u16-hiwar",
+  "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+  "title": "Wahdah 16: Hiwar — Liburan",
+  "scene": "beach",
+  "paragraphs": [
+    "مُحَمَّدٌ: أَقْبَلَتِ الْعُطْلَةُ يَا حَامِدُ! أَيْنَ تَقْضِي الْعُطْلَةَ؟",
+    "حَامِدٌ: سَأَقْضِي الْعُطْلَةَ فِي الْقَرْيَةِ عِنْدَ جَدِّيْ.",
+    "مُحَمَّدٌ: وَمَاذَا سَتَفْعَلُ هُنَاكَ؟",
+    "حَامِدٌ: سَأُسَاعِدُ جَدِّيْ فِي الْمَزْرَعَةِ وَأَسْبَحُ فِي النَّهْرِ. وَأَنْتَ؟",
+    "مُحَمَّدٌ: أَنَا سَأَذْهَبُ مَعَ أُسْرَتِيْ إِلَى شَاطِئِ الْبَحْرِ وَالْجَبَلِ.",
+    "حَامِدٌ: مَا أَجْمَلَ الْعُطْلَةَ! عُطْلَةً سَعِيْدَةً يَا مُحَمَّدُ."
+  ],
+  "paragraphs_latin": [
+    "Muhammadun: Aqbalatil 'uthlatu yaa Haamidu! Aina taqdhil 'uthlah?",
+    "Haamidun: Sa-aqdhil 'uthlata fil qaryati 'inda jaddii.",
+    "Muhammadun: Wa maadzaa sataf'alu hunaaka?",
+    "Haamidun: Sa-usaa'idu jaddii fil mazra'ati wa asbahu fin nahri. Wa anta?",
+    "Muhammadun: Anaa sa-adzhabu ma'a usratii ilaa syaathi-il bahri wal jabali.",
+    "Haamidun: Maa ajmalal 'uthlah! 'Uthlatan sa'iidatan yaa Muhammadu."
+  ],
+  "paragraphs_id": [
+    "Muhammad: Liburan sudah tiba, wahai Hamid! Di mana kamu menghabiskan liburan?",
+    "Hamid: Saya akan berlibur di desa di rumah kakekku.",
+    "Muhammad: Dan apa yang akan kamu lakukan di sana?",
+    "Hamid: Saya akan membantu kakek di kebun/ladang dan berenang di sungai. Dan kamu?",
+    "Muhammad: Saya akan pergi bersama keluargaku ke pantai dan gunung.",
+    "Hamid: Alangkah indahnya liburan! Selamat berlibur, wahai Muhammad."
+  ],
+  "vocabulary": [
+    {
+      "word": "اَلْعُطْلَةُ",
+      "meaning": "Liburan / hari libur (al-'uthlatu)"
+    },
+    {
+      "word": "أَقْضِي",
+      "meaning": "Saya menghabiskan (waktu) (aqdhii)"
+    },
+    {
+      "word": "شَاطِئُ الْبَحْرِ",
+      "meaning": "Pantai / tepi laut (syaathi-ul bahri)"
+    },
+    {
+      "word": "جَبَلٌ",
+      "meaning": "Gunung (jabalun)"
+    },
+    {
+      "word": "حَدِيْقَةٌ",
+      "meaning": "Taman / kebun (hadiiqatun)"
+    },
+    {
+      "word": "اَلْمُخَيَّمُ",
+      "meaning": "Perkemahan (al-mukhayyamu)"
+    },
+    {
+      "word": "سَأَزُوْرُ",
+      "meaning": "Saya akan mengunjungi (sa-azuuru)"
+    },
+    {
+      "word": "قَرِيْبًا / فِي الشَّهْرِ الْقَادِمِ",
+      "meaning": "Sebentar lagi / bulan depan (qariiban / fisy syahril qaadim)"
+    }
+  ],
+  "audio_text": "Simak dan bacalah percakapan Wahdah 16 tentang Liburan.",
+  "audio_ar": "أَقْبَلَتِ الْعُطْلَةُ يَا حَامِدُ! أَيْنَ تَقْضِي الْعُطْلَةَ؟ سَأَقْضِي الْعُطْلَةَ فِي الْقَرْيَةِ عِنْدَ جَدِّيْ. وَمَاذَا سَتَفْعَلُ هُنَاكَ؟ سَأُسَاعِدُ جَدِّيْ فِي الْمَزْرَعَةِ وَأَسْبَحُ فِي النَّهْرِ. وَأَنْتَ؟ أَنَا سَأَذْهَبُ مَعَ أُسْرَتِيْ إِلَى شَاطِئِ الْبَحْرِ وَالْجَبَلِ. مَا أَجْمَلَ الْعُطْلَةَ! عُطْلَةً سَعِيْدَةً يَا مُحَمَّدُ.",
+  "questions": [
+    {
+      "id": "aby-u16-h-q1",
+      "skill_id": "aby-u16-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Di mana Hamid akan menghabiskan liburannya?",
+      "audio_text": "Di mana Hamid akan menghabiskan liburannya?",
+      "audio_lang": "ar",
+      "audio_ar": "",
+      "latin": "",
+      "options": [
+        "Di desa di rumah kakeknya",
+        "Di kota besar",
+        "Di pantai",
+        "Di sekolah"
+      ],
+      "answer": "Di desa di rumah kakeknya",
+      "hint": "Cari kalimat سَأَقْضِي الْعُطْلَةَ فِي ...",
+      "explanation": "Hamid akan berlibur di الْقَرْيَةِ عِنْدَ جَدِّيْ.",
+      "difficulty": 1
+    },
+    {
+      "id": "aby-u16-h-q2",
+      "skill_id": "aby-u16-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Apa yang akan Hamid lakukan di desa?",
+      "audio_text": "Apa yang akan Hamid lakukan di desa?",
+      "audio_lang": "ar",
+      "audio_ar": "",
+      "latin": "",
+      "options": [
+        "Membantu kakek di ladang dan berenang di sungai",
+        "Bermain di mal",
+        "Membeli buku",
+        "Tidur sepanjang hari"
+      ],
+      "answer": "Membantu kakek di ladang dan berenang di sungai",
+      "hint": "Lihat kalimat سَأُسَاعِدُ جَدِّيْ...",
+      "explanation": "Hamid membantu di الْمَزْرَعَةِ (ladang) dan berenang di النَّهْرِ (sungai).",
+      "difficulty": 1
+    },
+    {
+      "id": "aby-u16-h-q3",
+      "skill_id": "aby-u16-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Ke mana Muhammad pergi bersama keluarganya?",
+      "audio_text": "Ke mana Muhammad pergi bersama keluarganya?",
+      "audio_lang": "ar",
+      "audio_ar": "",
+      "latin": "",
+      "options": [
+        "Ke pantai dan gunung",
+        "Ke rumah sakit",
+        "Ke kantor",
+        "Ke bandara"
+      ],
+      "answer": "Ke pantai dan gunung",
+      "hint": "Lihat kata شَاطِئِ الْبَحْرِ وَالْجَبَلِ.",
+      "explanation": "شَاطِئُ الْبَحْرِ = pantai, اَلْجَبَلُ = gunung.",
+      "difficulty": 2
+    },
+    {
+      "id": "aby-u16-h-q4",
+      "skill_id": "aby-u16-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Apa fungsi awalan سَـ dalam kata سَأَذْهَبُ?",
+      "audio_text": "Apa fungsi awalan سَـ dalam kata سَأَذْهَبُ?",
+      "audio_lang": "ar",
+      "audio_ar": "سَـ ، سَأَذْهَبُ",
+      "latin": "",
+      "options": [
+        "Menunjukkan arti \"akan\"",
+        "Menunjukkan masa lalu",
+        "Menunjukkan larangan",
+        "Menunjukkan pertanyaan"
+      ],
+      "answer": "Menunjukkan arti \"akan\"",
+      "hint": "سَـ + fi'il mudhari' dipakai untuk rencana yang akan datang.",
+      "explanation": "سَأَذْهَبُ berarti Saya akan pergi.",
+      "difficulty": 2
+    },
+    {
+      "id": "aby-u16-h-q5",
+      "skill_id": "aby-u16-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Apa arti ucapan عُطْلَةً سَعِيْدَةً?",
+      "audio_text": "Apa arti ucapan عُطْلَةً سَعِيْدَةً?",
+      "audio_lang": "ar",
+      "audio_ar": "عُطْلَةً سَعِيْدَةً",
+      "latin": "",
+      "options": [
+        "Selamat berlibur / liburan yang menyenangkan",
+        "Selamat bekerja",
+        "Selamat makan",
+        "Semoga cepat sembuh"
+      ],
+      "answer": "Selamat berlibur / liburan yang menyenangkan",
+      "hint": "Diucapkan saat menjelang hari libur.",
+      "explanation": "عُطْلَةً سَعِيْدَةً berarti selamat berlibur.",
+      "difficulty": 3
+    }
+  ]
+}

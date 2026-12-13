@@ -32,7 +32,7 @@ object DynamicQuestionEngine {
             ?: "${topic.id}-s1"
         val cpRef = bundledItems.firstOrNull()?.cpRef ?: "046/H/KR/2025:${topic.id}"
 
-        val dynamicItems = if (subject == SubjectKey.BARAB) {
+        val dynamicItems = if (subject == SubjectKey.BARAB || subject == SubjectKey.BAINA_YADAIK) {
             null // hand-authored Arabic items only; never regenerated
         } else if (subject == SubjectKey.MATEMATIKA) {
             generateMathSession(topic.id, primarySkillId, cpRef, bundledItems, random)
@@ -95,7 +95,7 @@ object DynamicQuestionEngine {
         forceProcedural: Boolean = false,
         random: Random = Random.Default
     ): com.example.data.model.ReadingLesson {
-        val lesson = if (forceProcedural && !baseLesson.listenOnly && subject != SubjectKey.BARAB) {
+        val lesson = if (forceProcedural && !baseLesson.listenOnly && subject != SubjectKey.BARAB && subject != SubjectKey.BAINA_YADAIK) {
             NonMathQuestionGenerator.generateProceduralReadingLesson(subject, baseLesson, random)
         } else {
             baseLesson

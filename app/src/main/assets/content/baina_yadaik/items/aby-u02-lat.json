@@ -1,0 +1,315 @@
+[
+  {
+    "id": "aby-u02-q1",
+    "skill_id": "aby-u02-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata أُسْرَةٌ?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "أُسْرَةٌ",
+    "latin": "usratun",
+    "options": [
+      "Keluarga",
+      "Rumah",
+      "Sekolah",
+      "Masjid"
+    ],
+    "answer": "Keluarga",
+    "hint": "Judul Unit 2 adalah الْأُسْرَةُ.",
+    "explanation": "أُسْرَةٌ artinya keluarga.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u02-q2",
+    "skill_id": "aby-u02-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Kata tanya yang tepat untuk menanyakan orang (\"Siapa ini?\") adalah ...",
+    "audio_text": "Kata tanya yang tepat untuk menanyakan orang (\"Siapa ini?\") adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "مَنْ هٰذَا",
+    "latin": "man haadzaa?",
+    "options": [
+      "مَنْ هٰذَا؟",
+      "مَا هٰذَا؟",
+      "أَيْنَ هٰذَا؟",
+      "كَمْ هٰذَا؟"
+    ],
+    "answer": "مَنْ هٰذَا؟",
+    "hint": "مَنْ untuk manusia/orang, مَا untuk benda.",
+    "explanation": "مَنْ berarti siapa, jadi مَنْ هٰذَا؟ artinya Siapa ini?.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u02-q3",
+    "skill_id": "aby-u02-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Arti dari \"هٰذَا جَدِّيْ\" adalah ...",
+    "audio_text": "Arti dari \"\" adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "هٰذَا جَدِّيْ",
+    "latin": "haadzaa jaddii",
+    "options": [
+      "Ini kakekku",
+      "Ini nenekku",
+      "Ini pamanku",
+      "Ini ayahku"
+    ],
+    "answer": "Ini kakekku",
+    "hint": "جَدٌّ = kakek, akhiran -يْ = milikku.",
+    "explanation": "جَدِّيْ berarti kakekku.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u02-q4",
+    "skill_id": "aby-u02-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Untuk menyebut \"saudari perempuanku\", kata yang benar adalah ...",
+    "audio_text": "Untuk menyebut \"saudari perempuanku\", kata yang benar adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "أُخْتِيْ",
+    "latin": "ukhtii",
+    "options": [
+      "أُخْتِيْ",
+      "أَخِيْ",
+      "ابْنِيْ",
+      "عَمِّيْ"
+    ],
+    "answer": "أُخْتِيْ",
+    "hint": "أَخٌ untuk laki-laki, أُخْتٌ untuk perempuan.",
+    "explanation": "أُخْتِيْ artinya saudari perempuanku.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u02-q5",
+    "skill_id": "aby-u02-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Kata ganti sambung yang tepat untuk \"ibumu (laki-laki)\" adalah ...",
+    "audio_text": "Kata ganti sambung yang tepat untuk \"ibumu (laki-laki)\" adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "أُمُّكَ",
+    "latin": "ummuka",
+    "options": [
+      "أُمُّكَ",
+      "أُمُّكِ",
+      "أُمِّيْ",
+      "أُمُّهُ"
+    ],
+    "answer": "أُمُّكَ",
+    "hint": "Akhiran -كَ untuk kamu laki-laki.",
+    "explanation": "أُمُّكَ berarti ibumu (ditujukan kepada laki-laki).",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u02-q6",
+    "skill_id": "aby-u02-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Manakah pasangan ayah dan ibu dalam bahasa Arab?",
+    "audio_text": "Manakah pasangan ayah dan ibu dalam bahasa Arab?",
+    "audio_lang": "ar",
+    "audio_ar": "أَبٌ وَأُمٌّ",
+    "latin": "abun wa ummun",
+    "options": [
+      "أَبٌ وَأُمٌّ",
+      "جَدٌّ وَعَمٌّ",
+      "أَخٌ وَابْنٌ",
+      "صَدِيْقٌ وَطَالِبٌ"
+    ],
+    "answer": "أَبٌ وَأُمٌّ",
+    "hint": "Kata dasar untuk ayah dan ibu.",
+    "explanation": "أَبٌ (ayah) dan أُمٌّ (ibu).",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u02-q7",
+    "skill_id": "aby-u02-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Angka Arab untuk bilangan 7 adalah ...",
+    "audio_text": "Angka Arab untuk bilangan 7 adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "سَبْعَةٌ",
+    "latin": "sab'atun",
+    "options": [
+      "سَبْعَةٌ",
+      "سِتَّةٌ",
+      "ثَمَانِيَةٌ",
+      "عَشَرَةٌ"
+    ],
+    "answer": "سَبْعَةٌ",
+    "hint": "Urutan: sittah (6), sab'ah (7), tsamaaniyah (8).",
+    "explanation": "سَبْعَةٌ adalah angka 7.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u02-q8",
+    "skill_id": "aby-u02-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Angka Arab untuk bilangan 10 adalah ...",
+    "audio_text": "Angka Arab untuk bilangan 10 adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "عَشَرَةٌ",
+    "latin": "'asyaratun",
+    "options": [
+      "عَشَرَةٌ",
+      "تِسْعَةٌ",
+      "ثَمَانِيَةٌ",
+      "خَمْسَةٌ"
+    ],
+    "answer": "عَشَرَةٌ",
+    "hint": "Angka terakhir dari hitungan 1–10.",
+    "explanation": "عَشَرَةٌ berarti sepuluh (10).",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u02-q9",
+    "skill_id": "aby-u02-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Kalimat yang benar untuk menyatakan \"Ini bibiku Fatimah\" adalah ...",
+    "audio_text": "Kalimat yang benar untuk menyatakan \"Ini bibiku Fatimah\" adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "هٰذِهِ عَمَّتِيْ فَاطِمَةُ",
+    "latin": "haadzihi 'ammatii Faathimatu",
+    "options": [
+      "هٰذِهِ عَمَّتِيْ فَاطِمَةُ",
+      "هٰذَا عَمِّيْ فَاطِمَةُ",
+      "هٰذَا عَمَّتِيْ فَاطِمَةُ",
+      "هٰذِهِ عَمِّيْ فَاطِمَةُ"
+    ],
+    "answer": "هٰذِهِ عَمَّتِيْ فَاطِمَةُ",
+    "hint": "Bibi adalah perempuan, jadi pakai هٰذِهِ dan عَمَّتِيْ.",
+    "explanation": "هٰذِهِ عَمَّتِيْ فَاطِمَةُ sesuai kaidah muannats.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u02-q10",
+    "skill_id": "aby-u02-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata اِبْنِيْ?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "اِبْنِيْ",
+    "latin": "ibnii",
+    "options": [
+      "Anak laki-lakiku",
+      "Anak perempuanku",
+      "Kakekku",
+      "Pamanku"
+    ],
+    "answer": "Anak laki-lakiku",
+    "hint": "اِبْنٌ = anak laki-laki.",
+    "explanation": "اِبْنِيْ artinya anak laki-lakiku.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u02-q11",
+    "skill_id": "aby-u02-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "order",
+    "prompt": "Susun kata menjadi pertanyaan \"Siapakah ini (untuk perempuan)?\":",
+    "audio_text": "Susun kata menjadi pertanyaan \"Siapakah ini (untuk perempuan)?\":",
+    "audio_lang": "ar",
+    "audio_ar": "مَنْ ، هٰذِهِ",
+    "latin": "man haadzihi?",
+    "options": [
+      "هٰذِهِ؟",
+      "مَنْ"
+    ],
+    "answer": "مَنْ,هٰذِهِ؟",
+    "hint": "Kata tanya مَنْ selalu di awal.",
+    "explanation": "Susunan yang benar: مَنْ هٰذِهِ؟",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u02-q12",
+    "skill_id": "aby-u02-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat \"Ini ayahku dan ini ibuku\":",
+    "audio_text": "Susun kata menjadi kalimat \"Ini ayahku dan ini ibuku\":",
+    "audio_lang": "ar",
+    "audio_ar": "هٰذَا ، أَبِيْ ، وَهٰذِهِ ، أُمِّيْ",
+    "latin": "haadzaa abii wa haadzihi ummii",
+    "options": [
+      "أَبِيْ",
+      "أُمِّيْ",
+      "هٰذَا",
+      "وَهٰذِهِ"
+    ],
+    "answer": "هٰذَا,أَبِيْ,وَهٰذِهِ,أُمِّيْ",
+    "hint": "Sebutkan ayah lebih dulu, lalu وَهٰذِهِ.",
+    "explanation": "Susunan yang benar: هٰذَا أَبِيْ وَهٰذِهِ أُمِّيْ.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u02-q13",
+    "skill_id": "aby-u02-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "order",
+    "prompt": "Urutkan angka Arab dari 6 sampai 9:",
+    "audio_text": "Urutkan angka Arab dari 6 sampai 9:",
+    "audio_lang": "ar",
+    "audio_ar": "سِتَّةٌ ، سَبْعَةٌ ، ثَمَانِيَةٌ ، تِسْعَةٌ",
+    "latin": "sittah, sab'ah, tsamaaniyah, tis'ah",
+    "options": [
+      "ثَمَانِيَةٌ",
+      "سِتَّةٌ",
+      "تِسْعَةٌ",
+      "سَبْعَةٌ"
+    ],
+    "answer": "سِتَّةٌ,سَبْعَةٌ,ثَمَانِيَةٌ,تِسْعَةٌ",
+    "hint": "Mulai dari sittah (6).",
+    "explanation": "Urutan 6–9: سِتَّةٌ، سَبْعَةٌ، ثَمَانِيَةٌ، تِسْعَةٌ.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u02-q14",
+    "skill_id": "aby-u02-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "match",
+    "prompt": "Pasangkan anggota keluarga berikut dengan artinya!",
+    "audio_text": "Pasangkan anggota keluarga berikut dengan artinya!",
+    "audio_lang": "ar",
+    "audio_ar": "وَالِدٌ ، وَالِدَةٌ ، جَدٌّ ، بِنْتٌ",
+    "latin": "waalidun, waalidatun, jaddun, bintun",
+    "options": [
+      "وَالِدٌ=Ayah",
+      "وَالِدَةٌ=Ibu",
+      "جَدٌّ=Kakek",
+      "بِنْتٌ=Anak perempuan"
+    ],
+    "answer": "وَالِدٌ=Ayah|وَالِدَةٌ=Ibu|جَدٌّ=Kakek|بِنْتٌ=Anak perempuan",
+    "hint": "Ingat: waalid = ayah, bint = anak perempuan.",
+    "explanation": "Keempat kosakata keluarga cocok.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u02-q15",
+    "skill_id": "aby-u02-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "match",
+    "prompt": "Pasangkan angka Arab berikut dengan bilangannya!",
+    "audio_text": "Pasangkan angka Arab berikut dengan bilangannya!",
+    "audio_lang": "ar",
+    "audio_ar": "سِتَّةٌ ، سَبْعَةٌ ، تِسْعَةٌ ، عَشَرَةٌ",
+    "latin": "sittah, sab'ah, tis'ah, 'asyarah",
+    "options": [
+      "سِتَّةٌ=6",
+      "سَبْعَةٌ=7",
+      "تِسْعَةٌ=9",
+      "عَشَرَةٌ=10"
+    ],
+    "answer": "سِتَّةٌ=6|سَبْعَةٌ=7|تِسْعَةٌ=9|عَشَرَةٌ=10",
+    "hint": "Cocokkan bunyi dengan angka Indonesianya.",
+    "explanation": "Semua pasangan angka 6, 7, 9, 10 tepat.",
+    "difficulty": 2
+  }
+]

@@ -1,0 +1,176 @@
+{
+  "id": "aby-u12-hiwar",
+  "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+  "title": "Wahdah 12: Hiwar — Hobi dan Waktu Luang",
+  "scene": "library",
+  "paragraphs": [
+    "شَرِيْفٌ: مَا هِوَايَتُكَ يَا شَاكِرُ؟",
+    "شَاكِرٌ: هِوَايَاتِيْ كَثِيْرَةٌ: اَلْقِرَاءَةُ، وَالسَّفَرُ، وَالرِّيَاضَةُ. وَمَا هِوَايَاتُكَ أَنْتَ؟",
+    "شَرِيْفٌ: هِوَايَاتِي الرِّيَاضَةُ وَالرِّحْلَاتُ وَالْخَطُّ الْعَرَبِيُّ.",
+    "شَاكِرٌ: مَاذَا تَقْرَأُ يَا شَرِيْفُ؟",
+    "شَرِيْفٌ: أَقْرَأُ الْكُتُبَ وَالْمَجَلَّاتِ الْإِسْلَامِيَّةَ.",
+    "شَاكِرٌ: هَلْ تَزُوْرُ مَعْرِضَ الْكِتَابِ؟",
+    "شَرِيْفٌ: نَعَمْ، أَزُوْرُهُ كُلَّ عَامٍ، وَأَشْتَرِيْ كُتُبًا مُفِيْدَةً."
+  ],
+  "paragraphs_latin": [
+    "Syariifun: Maa hiwaayatuka yaa Syaakiru?",
+    "Syaakirun: Hiwaayaatii katsiiratun: al-qiraa-atu, was-safaru, war-riyaadhatu. Wa maa hiwaayaatuka anta?",
+    "Syariifun: Hiwaayaatir riyaadhatu war-rihlaatu wal khaththul 'arabiyyu.",
+    "Syaakirun: Maadzaa taqra-u yaa Syariifu?",
+    "Syariifun: Aqra-ul kutuba wal majallaatil islaamiyyah.",
+    "Syaakirun: Hal tazuuru ma'ridhal kitaab?",
+    "Syariifun: Na'am, azuuruhu kulla 'aamin, wa asytarii kutuban mufiidah."
+  ],
+  "paragraphs_id": [
+    "Syarif: Apa hobimu, wahai Syakir?",
+    "Syakir: Hobiku banyak: membaca, bepergian, dan olahraga. Dan apa hobimu?",
+    "Syarif: Hobiku olahraga, jalan-jalan/wisata, dan kaligrafi Arab.",
+    "Syakir: Apa yang kamu baca, wahai Syarif?",
+    "Syarif: Saya membaca buku-buku dan majalah Islami.",
+    "Syakir: Apakah kamu mengunjungi pameran buku?",
+    "Syarif: Ya, saya mengunjunginya setiap tahun dan membeli buku-buku yang bermanfaat."
+  ],
+  "vocabulary": [
+    {
+      "word": "هِوَايَةٌ / هِوَايَاتٌ",
+      "meaning": "Hobi / Hobi-hobi (hiwaayatun / hiwaayaatun)"
+    },
+    {
+      "word": "اَلْقِرَاءَةُ",
+      "meaning": "Membaca (al-qiraa-atu)"
+    },
+    {
+      "word": "اَلْخَطُّ الْعَرَبِيُّ",
+      "meaning": "Kaligrafi Arab (al-khaththul 'arabiyyu)"
+    },
+    {
+      "word": "اَلرِّيَاضَةُ",
+      "meaning": "Olahraga (ar-riyaadhatu)"
+    },
+    {
+      "word": "اَلرَّسْمُ",
+      "meaning": "Menggambar / melukis (ar-rasmu)"
+    },
+    {
+      "word": "اَلرِّحْلَاتُ",
+      "meaning": "Wisata / perjalanan alam (ar-rihlaatu)"
+    },
+    {
+      "word": "جَمْعُ الطَّوَابِعِ",
+      "meaning": "Mengoleksi prangko (jam'uth thawaabi')"
+    },
+    {
+      "word": "جَمْعِيَّةٌ",
+      "meaning": "Klub / perkumpulan kegiatan (jam'iyyatun)"
+    }
+  ],
+  "audio_text": "Simak dan bacalah percakapan Wahdah 12 tentang Hobi dan Waktu Luang.",
+  "audio_ar": "مَا هِوَايَتُكَ يَا شَاكِرُ؟ هِوَايَاتِيْ كَثِيْرَةٌ: اَلْقِرَاءَةُ، وَالسَّفَرُ، وَالرِّيَاضَةُ. وَمَا هِوَايَاتُكَ أَنْتَ؟ هِوَايَاتِي الرِّيَاضَةُ وَالرِّحْلَاتُ وَالْخَطُّ الْعَرَبِيُّ. مَاذَا تَقْرَأُ يَا شَرِيْفُ؟ أَقْرَأُ الْكُتُبَ وَالْمَجَلَّاتِ الْإِسْلَامِيَّةَ. هَلْ تَزُوْرُ مَعْرِضَ الْكِتَابِ؟ نَعَمْ، أَزُوْرُهُ كُلَّ عَامٍ، وَأَشْتَرِيْ كُتُبًا مُفِيْدَةً.",
+  "questions": [
+    {
+      "id": "aby-u12-h-q1",
+      "skill_id": "aby-u12-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Apa saja hobi Syakir?",
+      "audio_text": "Apa saja hobi Syakir?",
+      "audio_lang": "ar",
+      "audio_ar": "",
+      "latin": "",
+      "options": [
+        "Membaca, bepergian, dan olahraga",
+        "Kaligrafi saja",
+        "Memasak dan menjahit",
+        "Memancing"
+      ],
+      "answer": "Membaca, bepergian, dan olahraga",
+      "hint": "Lihat jawaban pertama Syakir.",
+      "explanation": "Syakir menyebut الْقِرَاءَةُ، وَالسَّفَرُ، وَالرِّيَاضَةُ.",
+      "difficulty": 1
+    },
+    {
+      "id": "aby-u12-h-q2",
+      "skill_id": "aby-u12-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Hobi apa yang dimiliki Syarif tetapi tidak disebut Syakir?",
+      "audio_text": "Hobi apa yang dimiliki Syarif tetapi tidak disebut Syakir?",
+      "audio_lang": "ar",
+      "audio_ar": "الْخَطُّ الْعَرَبِيُّ",
+      "latin": "",
+      "options": [
+        "Kaligrafi Arab (الْخَطُّ الْعَرَبِيُّ)",
+        "Membaca",
+        "Olahraga",
+        "Bepergian"
+      ],
+      "answer": "Kaligrafi Arab (الْخَطُّ الْعَرَبِيُّ)",
+      "hint": "Bandingkan daftar hobi Syarif dan Syakir.",
+      "explanation": "Syarif menambahkan الْخَطُّ الْعَرَبِيُّ (kaligrafi Arab).",
+      "difficulty": 1
+    },
+    {
+      "id": "aby-u12-h-q3",
+      "skill_id": "aby-u12-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Apa yang dibaca oleh Syarif?",
+      "audio_text": "Apa yang dibaca oleh Syarif?",
+      "audio_lang": "ar",
+      "audio_ar": "",
+      "latin": "",
+      "options": [
+        "Buku dan majalah Islami",
+        "Koran olahraga",
+        "Komik saja",
+        "Surat kabar harian"
+      ],
+      "answer": "Buku dan majalah Islami",
+      "hint": "Cari kalimat أَقْرَأُ...",
+      "explanation": "Syarif membaca الْكُتُبَ وَالْمَجَلَّاتِ الْإِسْلَامِيَّةَ.",
+      "difficulty": 2
+    },
+    {
+      "id": "aby-u12-h-q4",
+      "skill_id": "aby-u12-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Apa arti kata مَعْرِضُ الْكِتَابِ?",
+      "audio_text": "Apa arti kata مَعْرِضُ الْكِتَابِ?",
+      "audio_lang": "ar",
+      "audio_ar": "مَعْرِضُ الْكِتَابِ",
+      "latin": "",
+      "options": [
+        "Pameran buku",
+        "Toko makanan",
+        "Rumah sakit",
+        "Lapangan bola"
+      ],
+      "answer": "Pameran buku",
+      "hint": "Acara tahunan tempat membeli banyak buku.",
+      "explanation": "مَعْرِضُ الْكِتَابِ berarti pameran buku.",
+      "difficulty": 2
+    },
+    {
+      "id": "aby-u12-h-q5",
+      "skill_id": "aby-u12-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Apa arti kata كُتُبٌ مُفِيْدَةٌ?",
+      "audio_text": "Apa arti kata كُتُبٌ مُفِيْدَةٌ?",
+      "audio_lang": "ar",
+      "audio_ar": "كُتُبٌ مُفِيْدَةٌ",
+      "latin": "",
+      "options": [
+        "Buku-buku yang bermanfaat",
+        "Buku yang mahal",
+        "Buku yang rusak",
+        "Buku kecil"
+      ],
+      "answer": "Buku-buku yang bermanfaat",
+      "hint": "مُفِيْدَةٌ berarti bermanfaat/berguna.",
+      "explanation": "كُتُبٌ مُفِيْدَةٌ artinya buku-buku yang bermanfaat.",
+      "difficulty": 3
+    }
+  ]
+}

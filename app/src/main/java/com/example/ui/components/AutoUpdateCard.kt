@@ -53,6 +53,7 @@ import androidx.compose.ui.unit.dp
 import com.example.BuildConfig
 import com.example.data.update.ApkDownloadState
 import com.example.data.update.UpdateCheckResult
+import com.example.ui.theme.BorderCool
 import com.example.ui.theme.HahoTokens
 import com.example.ui.theme.InkPurple
 import com.example.ui.theme.InkPurpleMuted
@@ -99,8 +100,9 @@ fun AutoUpdateCard(
 
     HahoTile(
         fillColor = SurfaceWhite,
+        borderColor = BorderCool,
         cornerRadius = HahoTokens.RadiusLarge,
-        shadowSize = HahoTokens.ShadowMedium,
+        shadowSize = 1.dp,
         contentPadding = PaddingValues(16.dp),
         modifier = modifier
             .fillMaxWidth()

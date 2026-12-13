@@ -61,7 +61,8 @@ enum class SubjectKey(
     SENI("seni", "Seni Rupa"),
     BINGGRIS("binggris", "B. Inggris"),
     PAI("pai", "PAI", requiresParentApproval = true),
-    BARAB("barab", "Bahasa Arab", requiresChildOptIn = true);
+    BARAB("barab", "Bahasa Arab", requiresChildOptIn = true),
+    BAINA_YADAIK("baina_yadaik", "Baina Yadaik", requiresChildOptIn = true);
 
     fun displayLabelFor(fase: String): String =
         if (this == IPAS && fase.equals("A", ignoreCase = true)) "Sains Dini" else label
@@ -70,9 +71,11 @@ enum class SubjectKey(
         fase: String,
         paiApproved: Boolean,
         arabicEnabled: Boolean = false,
-        schoolType: String = SchoolType.UMUM.id
+        schoolType: String = SchoolType.UMUM.id,
+        bainaYadaikEnabled: Boolean = false
     ): Boolean {
         val normFase = fase.uppercase()
+        if (this == BAINA_YADAIK) return bainaYadaikEnabled
         if (this == IPAS && normFase == "A") {
             return SchoolType.fromId(schoolType) == SchoolType.SWASTA_ISLAM
         }
@@ -87,9 +90,10 @@ enum class SubjectKey(
             fase: String,
             paiApproved: Boolean,
             arabicEnabled: Boolean = false,
-            schoolType: String = SchoolType.UMUM.id
+            schoolType: String = SchoolType.UMUM.id,
+            bainaYadaikEnabled: Boolean = false
         ): List<SubjectKey> =
-            entries.filter { it.isAvailableIn(fase, paiApproved, arabicEnabled, schoolType) }
+            entries.filter { it.isAvailableIn(fase, paiApproved, arabicEnabled, schoolType, bainaYadaikEnabled) }
     }
 }
 
@@ -221,10 +225,15 @@ class CurriculumRepository(
     }
 
     suspend fun loadCurriculum(subject: String, fase: String): FaseCurriculum {
-        val cacheKey = "${subject.lowercase()}_${fase.uppercase()}"
+        val isAllAgesBainaYadaik = subject.equals(SubjectKey.BAINA_YADAIK.id, ignoreCase = true)
+        val cacheKey = if (isAllAgesBainaYadaik) "${SubjectKey.BAINA_YADAIK.id}_ALL" else "${subject.lowercase()}_${fase.uppercase()}"
         faseCache[cacheKey]?.let { return it }
         return withContext(Dispatchers.IO) {
-            val relative = "${subject.lowercase()}/fase_${fase.lowercase()}.json"
+            val relative = if (isAllAgesBainaYadaik) {
+                "baina_yadaik/fase_a.json"
+            } else {
+                "${subject.lowercase()}/fase_${fase.lowercase()}.json"
+            }
             val parsed = loadParsed(relative) { faseAdapter.fromJson(it) }
             faseCache[cacheKey] = parsed
             parsed
@@ -238,11 +247,12 @@ class CurriculumRepository(
         fase: String,
         includePai: Boolean = false,
         includeArabic: Boolean = false,
-        schoolType: String = SchoolType.UMUM.id
+        schoolType: String = SchoolType.UMUM.id,
+        includeBainaYadaik: Boolean = false
     ): Map<SubjectKey, FaseCurriculum> {
         val result = linkedMapOf<SubjectKey, FaseCurriculum>()
         for (subject in SubjectKey.entries) {
-            if (!subject.isAvailableIn(fase, includePai, includeArabic, schoolType)) continue
+            if (!subject.isAvailableIn(fase, includePai, includeArabic, schoolType, includeBainaYadaik)) continue
             val isOptional = subject.requiresChildOptIn || (subject == SubjectKey.IPAS && fase.equals("A", ignoreCase = true))
             // Optional subjects: a missing or broken content folder must not break the others.
             if (isOptional) {

@@ -47,6 +47,7 @@ import com.example.ui.components.HahoStickerBadge
 import com.example.ui.components.HahoTile
 import com.example.ui.components.PadlockKeyIllustration
 import com.example.ui.components.notebookDotBackground
+import com.example.ui.theme.BorderCool
 import com.example.ui.theme.FeedbackRetryBg
 import com.example.ui.theme.CanvasParent
 import com.example.ui.theme.InkBlack
@@ -111,8 +112,9 @@ fun ParentPinGateScreen(
 
         HahoTile(
             fillColor = SurfaceWhite,
+            borderColor = BorderCool,
             cornerRadius = HahoTokens.RadiusLarge,
-            shadowSize = HahoTokens.ShadowLarge,
+            shadowSize = HahoTokens.ShadowSmall,
             contentPadding = PaddingValues(24.dp),
             modifier = Modifier
                 .widthIn(max = 760.dp)

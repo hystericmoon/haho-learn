@@ -1,0 +1,173 @@
+{
+  "id": "aby-u10-hiwar",
+  "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+  "title": "Wahdah 10: Hiwar — Cuaca dan Musim",
+  "scene": "beach",
+  "paragraphs": [
+    "حَسَنٌ: كَيْفَ الْجَوُّ فِي الْخَارِجِ يَا بَدْرُ؟",
+    "بَدْرٌ: السَّمَاءُ تُمْطِرُ الْآنَ! هٰذَا فَصْلُ الشِّتَاءِ.",
+    "حَسَنٌ: كَيْفَ دَرَجَةُ الْحَرَارَةِ الْيَوْمَ؟",
+    "بَدْرٌ: الْجَوُّ بَارِدٌ جِدًّا. اِلْبَسْ مِعْطَفًا دَافِئًا.",
+    "حَسَنٌ: وَفِيْ بَلَدِيْ إِنْدُوْنِيْسِيَا، الْجَوُّ دَافِئٌ وَمُعْتَدِلٌ.",
+    "بَدْرٌ: مَا أَجْمَلَ الْجَوَّ الْمُعْتَدِلَ!"
+  ],
+  "paragraphs_latin": [
+    "Hasanu: Kaifal jawwu fil khaariji yaa Badru?",
+    "Badrun: As-samaa-u tumthirul aan! Haadzaa fashlusy syitaa-i.",
+    "Hasanu: Kaifa darajatul haraaratil yaum?",
+    "Badrun: Al-jawwu baaridun jiddan. Ilbas mi'thafan daafi-an.",
+    "Hasanu: Wa fii baladii Induunisiya, al-jawwu daafi-un wa mu'tadilun.",
+    "Badrun: Maa ajmalal jawwal mu'tadil!"
+  ],
+  "paragraphs_id": [
+    "Hasan: Bagaimana cuaca di luar, wahai Badr?",
+    "Badr: Langit sedang turun hujan sekarang! Ini musim dingin.",
+    "Hasan: Bagaimana suhu udara hari ini?",
+    "Badr: Cuacanya sangat dingin. Pakailah jaket yang hangat.",
+    "Hasan: Dan di negaraku Indonesia, cuacanya hangat dan sejuk.",
+    "Badr: Alangkah indahnya cuaca yang sejuk!"
+  ],
+  "vocabulary": [
+    {
+      "word": "اَلْجَوُّ",
+      "meaning": "Cuaca / udara (al-jawwu)"
+    },
+    {
+      "word": "حَارٌّ / بَارِدٌ",
+      "meaning": "Panas / Dingin (haarrun / baaridun)"
+    },
+    {
+      "word": "مُعْتَدِلٌ",
+      "meaning": "Sejuk / sedang (mu'tadilun)"
+    },
+    {
+      "word": "مَطَرٌ",
+      "meaning": "Hujan (matharun)"
+    },
+    {
+      "word": "شَمْسٌ / سَمَاءٌ",
+      "meaning": "Matahari / Langit (syamsun / samaa-un)"
+    },
+    {
+      "word": "فَصْلُ الصَّيْفِ",
+      "meaning": "Musim panas / kemarau (fashlush shaifi)"
+    },
+    {
+      "word": "فَصْلُ الشِّتَاءِ",
+      "meaning": "Musim dingin (fashlusy syitaa-i)"
+    },
+    {
+      "word": "دَرَجَةُ الْحَرَارَةِ",
+      "meaning": "Suhu udara (darajatul haraarah)"
+    }
+  ],
+  "audio_text": "Simak dan bacalah percakapan Wahdah 10 tentang Cuaca dan Musim.",
+  "audio_ar": "كَيْفَ الْجَوُّ فِي الْخَارِجِ يَا بَدْرُ؟ السَّمَاءُ تُمْطِرُ الْآنَ! هٰذَا فَصْلُ الشِّتَاءِ. كَيْفَ دَرَجَةُ الْحَرَارَةِ الْيَوْمَ؟ الْجَوُّ بَارِدٌ جِدًّا. اِلْبَسْ مِعْطَفًا دَافِئًا. وَفِيْ بَلَدِيْ إِنْدُوْنِيْسِيَا، الْجَوُّ دَافِئٌ وَمُعْتَدِلٌ. مَا أَجْمَلَ الْجَوَّ الْمُعْتَدِلَ!",
+  "questions": [
+    {
+      "id": "aby-u10-h-q1",
+      "skill_id": "aby-u10-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Bagaimana cuaca di luar menurut Badr?",
+      "audio_text": "Bagaimana cuaca di luar menurut Badr?",
+      "audio_lang": "ar",
+      "audio_ar": "",
+      "latin": "",
+      "options": [
+        "Hujan dan sangat dingin",
+        "Panas terik",
+        "Cerah dan panas",
+        "Kering"
+      ],
+      "answer": "Hujan dan sangat dingin",
+      "hint": "Cari kata تُمْطِرُ dan بَارِدٌ.",
+      "explanation": "Badr berkata السَّمَاءُ تُمْطِرُ (turun hujan) dan الْجَوُّ بَارِدٌ جِدًّا (sangat dingin).",
+      "difficulty": 1
+    },
+    {
+      "id": "aby-u10-h-q2",
+      "skill_id": "aby-u10-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Apa yang disarankan Badr untuk dipakai Hasan?",
+      "audio_text": "Apa yang disarankan Badr untuk dipakai Hasan?",
+      "audio_lang": "ar",
+      "audio_ar": "مِعْطَفًا",
+      "latin": "",
+      "options": [
+        "Jaket yang hangat (مِعْطَفًا)",
+        "Kemeja tipis",
+        "Sepatu olahraga",
+        "Topi pantai"
+      ],
+      "answer": "Jaket yang hangat (مِعْطَفًا)",
+      "hint": "Lihat kata setelah اِلْبَسْ (pakailah).",
+      "explanation": "مِعْطَفًا دَافِئًا artinya jaket/mantel yang hangat.",
+      "difficulty": 1
+    },
+    {
+      "id": "aby-u10-h-q3",
+      "skill_id": "aby-u10-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Bagaimana cuaca di Indonesia menurut Hasan?",
+      "audio_text": "Bagaimana cuaca di Indonesia menurut Hasan?",
+      "audio_lang": "ar",
+      "audio_ar": "دَافِئٌ وَمُعْتَدِلٌ",
+      "latin": "",
+      "options": [
+        "Hangat dan sejuk (دَافِئٌ وَمُعْتَدِلٌ)",
+        "Salju dan dingin",
+        "Sangat dingin",
+        "Badai"
+      ],
+      "answer": "Hangat dan sejuk (دَافِئٌ وَمُعْتَدِلٌ)",
+      "hint": "Lihat kalimat Hasan tentang negaranya.",
+      "explanation": "Hasan menyebut دَافِئٌ وَمُعْتَدِلٌ.",
+      "difficulty": 2
+    },
+    {
+      "id": "aby-u10-h-q4",
+      "skill_id": "aby-u10-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Apa arti kata السَّمَاءُ تُمْطِرُ?",
+      "audio_text": "Apa arti kata السَّمَاءُ تُمْطِرُ?",
+      "audio_lang": "ar",
+      "audio_ar": "السَّمَاءُ تُمْطِرُ",
+      "latin": "",
+      "options": [
+        "Langit turun hujan",
+        "Matahari bersinar",
+        "Langit cerah",
+        "Angin berhenti"
+      ],
+      "answer": "Langit turun hujan",
+      "hint": "مَطَرٌ berarti hujan.",
+      "explanation": "تُمْطِرُ berarti menurunkan hujan.",
+      "difficulty": 2
+    },
+    {
+      "id": "aby-u10-h-q5",
+      "skill_id": "aby-u10-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Apa arti kata دَرَجَةُ الْحَرَارَةِ?",
+      "audio_text": "Apa arti kata دَرَجَةُ الْحَرَارَةِ?",
+      "audio_lang": "ar",
+      "audio_ar": "دَرَجَةُ الْحَرَارَةِ",
+      "latin": "",
+      "options": [
+        "Suhu / temperatur",
+        "Kecepatan angin",
+        "Nama musim",
+        "Jam dinding"
+      ],
+      "answer": "Suhu / temperatur",
+      "hint": "Menunjukkan panas atau dinginnya udara.",
+      "explanation": "دَرَجَةُ الْحَرَارَةِ berarti suhu udara.",
+      "difficulty": 3
+    }
+  ]
+}

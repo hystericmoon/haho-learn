@@ -1,0 +1,179 @@
+{
+  "id": "aby-u01-hiwar",
+  "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+  "title": "Wahdah 1: Hiwar — Salam dan Perkenalan",
+  "scene": "classroom",
+  "paragraphs": [
+    "خَالِدٌ: السَّلَامُ عَلَيْكُمْ.",
+    "خَلِيْلٌ: وَعَلَيْكُمُ السَّلَامُ.",
+    "خَالِدٌ: اِسْمِيْ خَالِدٌ، مَا اسْمُكَ؟",
+    "خَلِيْلٌ: اِسْمِيْ خَلِيْلٌ. كَيْفَ حَالُكَ؟",
+    "خَالِدٌ: بِخَيْرٍ، وَالْحَمْدُ لِلّٰهِ. مِنْ أَيْنَ أَنْتَ؟",
+    "خَلِيْلٌ: أَنَا مِنْ إِنْدُوْنِيْسِيَا. أَنَا إِنْدُوْنِيْسِيٌّ. وَأَنْتَ؟",
+    "خَالِدٌ: أَنَا مِنْ مَالِيْزِيَا. أَهْلًا وَسَهْلًا يَا خَلِيْلُ!",
+    "خَلِيْلٌ: أَهْلًا بِكَ يَا أَخِيْ!"
+  ],
+  "paragraphs_latin": [
+    "Khaalid: As-salaamu 'alaikum.",
+    "Khaliil: Wa 'alaikumus-salaam.",
+    "Khaalid: Ismii Khaalid, masmuka?",
+    "Khaliil: Ismii Khaliil. Kaifa haaluka?",
+    "Khaalid: Bikhairin, walhamdulillaah. Min aina anta?",
+    "Khaliil: Anaa min Induunisiya. Anaa Induuniisiyyun. Wa anta?",
+    "Khaalid: Anaa min Maaliiziyaa. Ahlan wa sahlan yaa Khaliil!",
+    "Khaliil: Ahlan bika yaa akhii!"
+  ],
+  "paragraphs_id": [
+    "Khalid: Semoga keselamatan tercurah atasmu.",
+    "Khalil: Dan atasmu keselamatan.",
+    "Khalid: Namaku Khalid, siapa namamu?",
+    "Khalil: Namaku Khalil. Bagaimana kabarmu?",
+    "Khalid: Baik, segala puji bagi Allah. Dari mana asalmu?",
+    "Khalil: Saya dari Indonesia. Saya orang Indonesia. Dan kamu?",
+    "Khalid: Saya dari Malaysia. Selamat datang, wahai Khalil!",
+    "Khalil: Senang bertemu denganmu, wahai saudaraku!"
+  ],
+  "vocabulary": [
+    {
+      "word": "السَّلَامُ عَلَيْكُمْ",
+      "meaning": "Semoga keselamatan tercurah atasmu (as-salaamu 'alaikum)"
+    },
+    {
+      "word": "اِسْمِيْ",
+      "meaning": "Namaku (ismii)"
+    },
+    {
+      "word": "أَهْلًا وَسَهْلًا",
+      "meaning": "Selamat datang (ahlan wa sahlan)"
+    },
+    {
+      "word": "مِنْ أَيْنَ",
+      "meaning": "Dari mana (min aina)"
+    },
+    {
+      "word": "جِنْسِيَّةٌ",
+      "meaning": "Kebangsaan / kewarganegaraan (jinsiyyatun)"
+    },
+    {
+      "word": "بِخَيْرٍ وَالْحَمْدُ لِلّٰهِ",
+      "meaning": "Baik, segala puji bagi Allah (bikhairin walhamdulillaah)"
+    },
+    {
+      "word": "صَدِيْقٌ / صَدِيْقَةٌ",
+      "meaning": "Teman (lk / pr) (shadiiqun / shadiiqatun)"
+    },
+    {
+      "word": "مَعَ السَّلَامَةِ",
+      "meaning": "Semoga selamat / sampai jumpa (ma'as-salaamah)"
+    }
+  ],
+  "audio_text": "Simak dan bacalah percakapan Wahdah 1 tentang Salam dan Perkenalan.",
+  "audio_ar": "السَّلَامُ عَلَيْكُمْ. وَعَلَيْكُمُ السَّلَامُ. اِسْمِيْ خَالِدٌ، مَا اسْمُكَ؟ اِسْمِيْ خَلِيْلٌ. كَيْفَ حَالُكَ؟ بِخَيْرٍ، وَالْحَمْدُ لِلّٰهِ. مِنْ أَيْنَ أَنْتَ؟ أَنَا مِنْ إِنْدُوْنِيْسِيَا. أَنَا إِنْدُوْنِيْسِيٌّ. وَأَنْتَ؟ أَنَا مِنْ مَالِيْزِيَا. أَهْلًا وَسَهْلًا يَا خَلِيْلُ! أَهْلًا بِكَ يَا أَخِيْ!",
+  "questions": [
+    {
+      "id": "aby-u01-h-q1",
+      "skill_id": "aby-u01-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Siapakah yang memulai salam lebih dulu dalam percakapan?",
+      "audio_text": "Siapakah yang memulai salam lebih dulu dalam percakapan?",
+      "audio_lang": "ar",
+      "audio_ar": "خَالِدٌ",
+      "latin": "",
+      "options": [
+        "خَالِدٌ",
+        "خَلِيْلٌ",
+        "أَحْمَدُ",
+        "عُمَرُ"
+      ],
+      "answer": "خَالِدٌ",
+      "hint": "Lihat baris pertama percakapan.",
+      "explanation": "Baris pertama diucapkan oleh خَالِدٌ (Khalid).",
+      "difficulty": 1
+    },
+    {
+      "id": "aby-u01-h-q2",
+      "skill_id": "aby-u01-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Dari negara manakah Khalil berasal?",
+      "audio_text": "Dari negara manakah Khalil berasal?",
+      "audio_lang": "ar",
+      "audio_ar": "إِنْدُوْنِيْسِيَا",
+      "latin": "",
+      "options": [
+        "إِنْدُوْنِيْسِيَا",
+        "مَالِيْزِيَا",
+        "مِصْرُ",
+        "تُرْكِيَا"
+      ],
+      "answer": "إِنْدُوْنِيْسِيَا",
+      "hint": "Cari kalimat أَنَا مِنْ ... yang diucapkan Khalil.",
+      "explanation": "Khalil berkata أَنَا مِنْ إِنْدُوْنِيْسِيَا (Saya dari Indonesia).",
+      "difficulty": 1
+    },
+    {
+      "id": "aby-u01-h-q3",
+      "skill_id": "aby-u01-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Dari mana Khalid berasal?",
+      "audio_text": "Dari mana Khalid berasal?",
+      "audio_lang": "ar",
+      "audio_ar": "مَالِيْزِيَا",
+      "latin": "",
+      "options": [
+        "مَالِيْزِيَا",
+        "إِنْدُوْنِيْسِيَا",
+        "سُوْرِيَا",
+        "الْمَدِيْنَةُ"
+      ],
+      "answer": "مَالِيْزِيَا",
+      "hint": "Perhatikan jawaban Khalid di akhir percakapan.",
+      "explanation": "Khalid berkata أَنَا مِنْ مَالِيْزِيَا (Saya dari Malaysia).",
+      "difficulty": 2
+    },
+    {
+      "id": "aby-u01-h-q4",
+      "skill_id": "aby-u01-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Apa jawaban Khalil saat ditanya كَيْفَ حَالُكَ؟",
+      "audio_text": "Apa jawaban Khalil saat ditanya كَيْفَ حَالُكَ؟",
+      "audio_lang": "ar",
+      "audio_ar": "كَيْفَ حَالُكَ",
+      "latin": "",
+      "options": [
+        "بِخَيْرٍ، وَالْحَمْدُ لِلّٰهِ",
+        "مَعَ السَّلَامَةِ",
+        "اِسْمِيْ خَلِيْلٌ",
+        "مِنْ أَيْنَ أَنْتَ"
+      ],
+      "answer": "بِخَيْرٍ، وَالْحَمْدُ لِلّٰهِ",
+      "hint": "Ungkapan untuk menjawab kabar baik.",
+      "explanation": "كَيْفَ حَالُكَ dijawab dengan بِخَيْرٍ، وَالْحَمْدُ لِلّٰهِ.",
+      "difficulty": 2
+    },
+    {
+      "id": "aby-u01-h-q5",
+      "skill_id": "aby-u01-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Apa arti ungkapan أَهْلًا وَسَهْلًا?",
+      "audio_text": "Apa arti ungkapan أَهْلًا وَسَهْلًا?",
+      "audio_lang": "ar",
+      "audio_ar": "أَهْلًا وَسَهْلًا",
+      "latin": "",
+      "options": [
+        "Selamat datang",
+        "Sampai jumpa",
+        "Terima kasih",
+        "Apa kabar"
+      ],
+      "answer": "Selamat datang",
+      "hint": "Ungkapan ini dipakai saat menyambut tamu atau teman.",
+      "explanation": "أَهْلًا وَسَهْلًا berarti Selamat datang.",
+      "difficulty": 3
+    }
+  ]
+}

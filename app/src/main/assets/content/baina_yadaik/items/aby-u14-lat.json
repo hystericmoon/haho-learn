@@ -1,0 +1,315 @@
+[
+  {
+    "id": "aby-u14-q1",
+    "skill_id": "aby-u14-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Ibadah mengelilingi Ka'bah sebanyak tujuh putaran disebut ...",
+    "audio_text": "Ibadah mengelilingi Ka'bah sebanyak tujuh putaran disebut ...",
+    "audio_lang": "ar",
+    "audio_ar": "اَلطَّوَافُ",
+    "latin": "ath-thawaafu",
+    "options": [
+      "اَلطَّوَافُ",
+      "اَلسَّعْيُ",
+      "اَلْوُقُوْفُ",
+      "اَلْإِحْرَامُ"
+    ],
+    "answer": "اَلطَّوَافُ",
+    "hint": "Dilakukan di sekitar Ka'bah.",
+    "explanation": "اَلطَّوَافُ adalah mengelilingi Ka'bah 7 kali.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u14-q2",
+    "skill_id": "aby-u14-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Berjalan bolak-balik antara bukit Shafa dan Marwah disebut ...",
+    "audio_text": "Berjalan bolak-balik antara bukit Shafa dan Marwah disebut ...",
+    "audio_lang": "ar",
+    "audio_ar": "اَلسَّعْيُ",
+    "latin": "as-sa'yu",
+    "options": [
+      "اَلسَّعْيُ",
+      "اَلطَّوَافُ",
+      "اَلْإِحْرَامُ",
+      "اَلْأَذَانُ"
+    ],
+    "answer": "اَلسَّعْيُ",
+    "hint": "Dilakukan setelah tawaf.",
+    "explanation": "اَلسَّعْيُ adalah berjalan antara Shafa dan Marwah.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u14-q3",
+    "skill_id": "aby-u14-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Kota tempat berdirinya Masjidil Haram dan Ka'bah adalah ...",
+    "audio_text": "Kota tempat berdirinya Masjidil Haram dan Ka'bah adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "مَكَّةُ الْمُكَرَّمَةُ",
+    "latin": "Makkatul Mukarramah",
+    "options": [
+      "مَكَّةُ الْمُكَرَّمَةُ",
+      "الْمَدِيْنَةُ الْمُنَوَّرَةُ",
+      "الْقَاهِرَةُ",
+      "دِمَشْقُ"
+    ],
+    "answer": "مَكَّةُ الْمُكَرَّمَةُ",
+    "hint": "Kiblat umat Islam.",
+    "explanation": "Ka'bah berada di Masjidil Haram di مَكَّةُ.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u14-q4",
+    "skill_id": "aby-u14-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Batas tempat dimulainya niat dan berpakaian ihram disebut ...",
+    "audio_text": "Batas tempat dimulainya niat dan berpakaian ihram disebut ...",
+    "audio_lang": "ar",
+    "audio_ar": "اَلْمِيْقَاتُ",
+    "latin": "al-miiqaatu",
+    "options": [
+      "اَلْمِيْقَاتُ",
+      "عَرَفَةُ",
+      "مِنى",
+      "اَلْمُزْدَلِفَةُ"
+    ],
+    "answer": "اَلْمِيْقَاتُ",
+    "hint": "Jemaah haji/umrah berihram di tempat ini.",
+    "explanation": "اَلْمِيْقَاتُ adalah tempat memulai ihram.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u14-q5",
+    "skill_id": "aby-u14-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Pada tanggal 9 Zulhijah, jemaah haji berkumpul (wukuf) di ...",
+    "audio_text": "Pada tanggal 9 Zulhijah, jemaah haji berkumpul (wukuf) di ...",
+    "audio_lang": "ar",
+    "audio_ar": "عَرَفَةَ",
+    "latin": "'Arafah",
+    "options": [
+      "عَرَفَةَ",
+      "الصَّفَا",
+      "الْمَرْوَةِ",
+      "الْمِيْقَاتِ"
+    ],
+    "answer": "عَرَفَةَ",
+    "hint": "Rukun utama ibadah haji.",
+    "explanation": "Wukuf dilaksanakan di Padang عَرَفَةَ.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u14-q6",
+    "skill_id": "aby-u14-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kalimat \"أَطُوْفُ حَوْلَ الْكَعْبَةِ\"?",
+    "audio_text": "Apa arti kalimat \"\"?",
+    "audio_lang": "ar",
+    "audio_ar": "أَطُوْفُ حَوْلَ الْكَعْبَةِ",
+    "latin": "athuufu haulal ka'bah",
+    "options": [
+      "Saya bertawaf di sekeliling Ka'bah",
+      "Saya duduk di depan masjid",
+      "Saya pergi ke bandara",
+      "Saya shalat di Madinah"
+    ],
+    "answer": "Saya bertawaf di sekeliling Ka'bah",
+    "hint": "حَوْلَ artinya di sekeliling.",
+    "explanation": "أَطُوْفُ حَوْلَ الْكَعْبَةِ artinya saya bertawaf mengelilingi Ka'bah.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u14-q7",
+    "skill_id": "aby-u14-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Bulan ke-12 hijriah saat ibadah haji dilaksanakan adalah ...",
+    "audio_text": "Bulan ke-12 hijriah saat ibadah haji dilaksanakan adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "ذُو الْحِجَّةِ",
+    "latin": "Dzul Hijjah",
+    "options": [
+      "ذُو الْحِجَّةِ",
+      "رَمَضَانُ",
+      "شَوَّالُ",
+      "مُحَرَّمُ"
+    ],
+    "answer": "ذُو الْحِجَّةِ",
+    "hint": "Namanya berkaitan dengan ibadah haji.",
+    "explanation": "Ibadah haji dilaksanakan pada bulan ذُو الْحِجَّةِ.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u14-q8",
+    "skill_id": "aby-u14-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"حَجَرٌ\" dalam \"الْحَجَرُ الْأَسْوَدُ\"?",
+    "audio_text": "Apa arti kata \"\" dalam \"\"?",
+    "audio_lang": "ar",
+    "audio_ar": "حَجَرٌ ، الْحَجَرُ الْأَسْوَدُ",
+    "latin": "al-hajarul aswad",
+    "options": [
+      "Hajar Aswad (batu hitam di sudut Ka'bah)",
+      "Bukit Shafa",
+      "Pintu masjid",
+      "Air zamzam"
+    ],
+    "answer": "Hajar Aswad (batu hitam di sudut Ka'bah)",
+    "hint": "أَسْوَدُ artinya hitam.",
+    "explanation": "الْحَجَرُ الْأَسْوَدُ adalah batu hitam di sudut Ka'bah tempat mulai tawaf.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u14-q9",
+    "skill_id": "aby-u14-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Air berkah yang diminum di Masjidil Haram disebut ...",
+    "audio_text": "Air berkah yang diminum di Masjidil Haram disebut ...",
+    "audio_lang": "ar",
+    "audio_ar": "مَاءُ زَمْزَمَ",
+    "latin": "maa-u zamzam",
+    "options": [
+      "مَاءُ زَمْزَمَ",
+      "عَصِيْرٌ",
+      "قَهْوَةٌ",
+      "مَطَرٌ"
+    ],
+    "answer": "مَاءُ زَمْزَمَ",
+    "hint": "Sumur bersejarah di dekat Ka'bah.",
+    "explanation": "مَاءُ زَمْزَمَ adalah air zamzam.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u14-q10",
+    "skill_id": "aby-u14-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"زِيَارَةُ الْمَسْجِدِ النَّبَوِيِّ\"?",
+    "audio_text": "Apa arti kata \"\"?",
+    "audio_lang": "ar",
+    "audio_ar": "زِيَارَةُ الْمَسْجِدِ النَّبَوِيِّ",
+    "latin": "ziyaaratul masjidid nabawiy",
+    "options": [
+      "Mengunjungi Masjid Nabawi (di Madinah)",
+      "Tawaf di Makkah",
+      "Wukuf di Arafah",
+      "Berihram di miqat"
+    ],
+    "answer": "Mengunjungi Masjid Nabawi (di Madinah)",
+    "hint": "Masjid yang dibangun Nabi Muhammad di Madinah.",
+    "explanation": "Artinya mengunjungi Masjid Nabawi.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u14-q11",
+    "skill_id": "aby-u14-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "order",
+    "prompt": "Susun kalimat \"Saya bertawaf di sekeliling Ka'bah\":",
+    "audio_text": "Susun kalimat \"Saya bertawaf di sekeliling Ka'bah\":",
+    "audio_lang": "ar",
+    "audio_ar": "أَطُوْفُ ، حَوْلَ ، الْكَعْبَةِ",
+    "latin": "athuufu haulal ka'bati",
+    "options": [
+      "حَوْلَ",
+      "الْكَعْبَةِ",
+      "أَطُوْفُ"
+    ],
+    "answer": "أَطُوْفُ,حَوْلَ,الْكَعْبَةِ",
+    "hint": "Mulai dengan أَطُوْفُ.",
+    "explanation": "Susunan yang benar: أَطُوْفُ حَوْلَ الْكَعْبَةِ.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u14-q12",
+    "skill_id": "aby-u14-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "order",
+    "prompt": "Susun kalimat \"Saya memakai pakaian ihram di miqat\":",
+    "audio_text": "Susun kalimat \"Saya memakai pakaian ihram di miqat\":",
+    "audio_lang": "ar",
+    "audio_ar": "أَلْبَسُ ، الْإِحْرَامَ ، فِيْ ، الْمِيْقَاتِ",
+    "latin": "albasul ihraama fil miiqaati",
+    "options": [
+      "الْإِحْرَامَ",
+      "أَلْبَسُ",
+      "الْمِيْقَاتِ",
+      "فِيْ"
+    ],
+    "answer": "أَلْبَسُ,الْإِحْرَامَ,فِيْ,الْمِيْقَاتِ",
+    "hint": "Kata kerja أَلْبَسُ di depan.",
+    "explanation": "Susunan yang benar: أَلْبَسُ الْإِحْرَامَ فِيْ الْمِيْقَاتِ.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u14-q13",
+    "skill_id": "aby-u14-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "order",
+    "prompt": "Susun doa \"Semoga Allah menerima hajimu\":",
+    "audio_text": "Susun doa \"Semoga Allah menerima hajimu\":",
+    "audio_lang": "ar",
+    "audio_ar": "تَقَبَّلَ ، اللّٰهُ ، حَجَّكَ",
+    "latin": "taqabbalallaahu hajjaka",
+    "options": [
+      "اللّٰهُ",
+      "تَقَبَّلَ",
+      "حَجَّكَ"
+    ],
+    "answer": "تَقَبَّلَ,اللّٰهُ,حَجَّكَ",
+    "hint": "Mulai dengan تَقَبَّلَ اللّٰهُ.",
+    "explanation": "Susunan yang benar: تَقَبَّلَ اللّٰهُ حَجَّكَ.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u14-q14",
+    "skill_id": "aby-u14-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "match",
+    "prompt": "Pasangkan istilah haji/umrah dengan artinya!",
+    "audio_text": "Pasangkan istilah haji/umrah dengan artinya!",
+    "audio_lang": "ar",
+    "audio_ar": "اَلطَّوَافُ ، اَلسَّعْيُ ، اَلْمِيْقَاتُ ، عَرَفَةُ",
+    "latin": "ath-thawaaf, as-sa'yu, al-miiqaat, 'Arafah",
+    "options": [
+      "اَلطَّوَافُ=Mengelilingi Ka'bah",
+      "اَلسَّعْيُ=Berjalan Shafa–Marwah",
+      "اَلْمِيْقَاتُ=Tempat mulai ihram",
+      "عَرَفَةُ=Tempat wukuf"
+    ],
+    "answer": "اَلطَّوَافُ=Mengelilingi Ka'bah|اَلسَّعْيُ=Berjalan Shafa–Marwah|اَلْمِيْقَاتُ=Tempat mulai ihram|عَرَفَةُ=Tempat wukuf",
+    "hint": "Istilah utama Unit 14.",
+    "explanation": "Semua istilah haji dan umrah cocok.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u14-q15",
+    "skill_id": "aby-u14-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "match",
+    "prompt": "Pasangkan tempat suci berikut dengan keterangannya!",
+    "audio_text": "Pasangkan tempat suci berikut dengan keterangannya!",
+    "audio_lang": "ar",
+    "audio_ar": "مَكَّةُ ، الْمَدِيْنَةُ ، اَلْكَعْبَةُ ، زَمْزَمُ",
+    "latin": "Makkah, al-Madiinah, al-ka'bah, zamzam",
+    "options": [
+      "مَكَّةُ=Kota Masjidil Haram",
+      "الْمَدِيْنَةُ=Kota Masjid Nabawi",
+      "اَلْكَعْبَةُ=Kiblat shalat",
+      "زَمْزَمُ=Air sumur suci"
+    ],
+    "answer": "مَكَّةُ=Kota Masjidil Haram|الْمَدِيْنَةُ=Kota Masjid Nabawi|اَلْكَعْبَةُ=Kiblat shalat|زَمْزَمُ=Air sumur suci",
+    "hint": "Kosakata tempat mulia di Unit 14.",
+    "explanation": "Semua pasangan tempat suci tepat.",
+    "difficulty": 1
+  }
+]

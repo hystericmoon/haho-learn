@@ -73,7 +73,7 @@ class VoiceTextDumpTest {
                     val lesson = repo.loadReadingLesson(subject.id, topic.itemsFile)
                     add(SpeechUnits.lessonPassage(lesson, lang), "$src:passage")
                     lesson.questions.forEach { addItem(it, subject, "$src:${it.id}") }
-                    if (!lesson.listenOnly && subject != SubjectKey.BARAB) {
+                    if (!lesson.listenOnly && subject != SubjectKey.BARAB && subject != SubjectKey.BAINA_YADAIK) {
                         // Replays can make a fresh procedural story: collect all of them.
                         repeat(seeds) { seed ->
                             val l = DynamicQuestionEngine.prepareReadingLesson(

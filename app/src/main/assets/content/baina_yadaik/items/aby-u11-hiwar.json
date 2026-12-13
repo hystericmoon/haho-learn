@@ -1,0 +1,173 @@
+{
+  "id": "aby-u11-hiwar",
+  "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+  "title": "Wahdah 11: Hiwar — Orang dan Tempat",
+  "scene": "park",
+  "paragraphs": [
+    "ثَابِتٌ: لِمَاذَا جِئْتَ إِلَى هٰذِهِ الْمَدِيْنَةِ يَا مَالِكُ؟",
+    "مَالِكٌ: جِئْتُ لِلدِّرَاسَةِ فِي الْمَعْهَدِ.",
+    "ثَابِتٌ: هَلِ الْمَدِيْنَةُ كَبِيْرَةٌ وَمُزْدَحِمَةٌ؟",
+    "مَالِكٌ: نَعَمْ، هِيَ كَبِيْرَةٌ، وَلٰكِنَّهَا جَمِيْلَةٌ.",
+    "ثَابِتٌ: أَيُّهُمَا أَفْضَلُ عِنْدَكَ: اَلْقَرْيَةُ أَمِ الْمَدِيْنَةُ؟",
+    "مَالِكٌ: اَلْقَرْيَةُ هَادِئَةٌ وَنَقِيَّةٌ، وَالْمَدِيْنَةُ فِيْهَا مَدَارِسُ وَمَكْتَبَاتٌ كَثِيْرَةٌ."
+  ],
+  "paragraphs_latin": [
+    "Tsaabitun: Limaadzaa ji'ta ilaa haadzihil madiinati yaa Maaliku?",
+    "Maalikun: Ji'tu lid-diraasati fil ma'hadi.",
+    "Tsaabitun: Halil madiinatu kabiiratun wa muzdahimatun?",
+    "Maalikun: Na'am, hiya kabiiratun, wa laakinnahaa jamiilatun.",
+    "Tsaabitun: Ayyuhumaa afdhalu 'indaka: al-qaryatu amil madiinatu?",
+    "Maalikun: Al-qaryatu haadi-atun wa naqiyyatun, wal madiinatu fiihaa madaarisu wa maktabaatun katsiiratun."
+  ],
+  "paragraphs_id": [
+    "Tsabit: Mengapa kamu datang ke kota ini, wahai Malik?",
+    "Malik: Saya datang untuk belajar di pesantren.",
+    "Tsabit: Apakah kota ini besar dan ramai?",
+    "Malik: Ya, kota ini besar, tetapi indah.",
+    "Tsabit: Mana yang lebih baik menurutmu: desa atau kota?",
+    "Malik: Desa itu tenang dan bersih, sedangkan kota memiliki banyak sekolah dan perpustakaan."
+  ],
+  "vocabulary": [
+    {
+      "word": "مَدِيْنَةٌ",
+      "meaning": "Kota (madiinatun)"
+    },
+    {
+      "word": "قَرْيَةٌ",
+      "meaning": "Desa / kampung (qaryatun)"
+    },
+    {
+      "word": "بَلَدٌ / وَطَنٌ",
+      "meaning": "Negara / tanah air (baladun / wathanun)"
+    },
+    {
+      "word": "عَاصِمَةٌ",
+      "meaning": "Ibu kota ('aashimatun)"
+    },
+    {
+      "word": "مُزْدَحِمَةٌ",
+      "meaning": "Ramai / padat (muzdahimatun)"
+    },
+    {
+      "word": "هَادِئَةٌ",
+      "meaning": "Tenang / damai (haadi-atun)"
+    },
+    {
+      "word": "نَاسٌ / سُكَّانٌ",
+      "meaning": "Orang-orang / penduduk (naasun / sukkaanun)"
+    },
+    {
+      "word": "جَامِعَةٌ / مَعْهَدٌ",
+      "meaning": "Universitas / Pesantren (jaami'atun / ma'hadun)"
+    }
+  ],
+  "audio_text": "Simak dan bacalah percakapan Wahdah 11 tentang Orang dan Tempat.",
+  "audio_ar": "لِمَاذَا جِئْتَ إِلَى هٰذِهِ الْمَدِيْنَةِ يَا مَالِكُ؟ جِئْتُ لِلدِّرَاسَةِ فِي الْمَعْهَدِ. هَلِ الْمَدِيْنَةُ كَبِيْرَةٌ وَمُزْدَحِمَةٌ؟ نَعَمْ، هِيَ كَبِيْرَةٌ، وَلٰكِنَّهَا جَمِيْلَةٌ. أَيُّهُمَا أَفْضَلُ عِنْدَكَ: اَلْقَرْيَةُ أَمِ الْمَدِيْنَةُ؟ اَلْقَرْيَةُ هَادِئَةٌ وَنَقِيَّةٌ، وَالْمَدِيْنَةُ فِيْهَا مَدَارِسُ وَمَكْتَبَاتٌ كَثِيْرَةٌ.",
+  "questions": [
+    {
+      "id": "aby-u11-h-q1",
+      "skill_id": "aby-u11-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Untuk apa Malik datang ke kota itu?",
+      "audio_text": "Untuk apa Malik datang ke kota itu?",
+      "audio_lang": "ar",
+      "audio_ar": "لِلدِّرَاسَةِ فِي الْمَعْهَدِ",
+      "latin": "",
+      "options": [
+        "Untuk belajar di pesantren (لِلدِّرَاسَةِ فِي الْمَعْهَدِ)",
+        "Untuk bekerja di toko",
+        "Untuk berlibur",
+        "Untuk mengunjungi dokter"
+      ],
+      "answer": "Untuk belajar di pesantren (لِلدِّرَاسَةِ فِي الْمَعْهَدِ)",
+      "hint": "Lihat kalimat pertama yang dijawab Malik.",
+      "explanation": "Malik berkata جِئْتُ لِلدِّرَاسَةِ فِي الْمَعْهَدِ.",
+      "difficulty": 1
+    },
+    {
+      "id": "aby-u11-h-q2",
+      "skill_id": "aby-u11-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Apa sifat kota dalam percakapan di atas?",
+      "audio_text": "Apa sifat kota dalam percakapan di atas?",
+      "audio_lang": "ar",
+      "audio_ar": "",
+      "latin": "",
+      "options": [
+        "Besar, ramai, tetapi indah",
+        "Kecil dan sepi",
+        "Panas dan sepi",
+        "Dingin dan kecil"
+      ],
+      "answer": "Besar, ramai, tetapi indah",
+      "hint": "Lihat kata كَبِيْرَةٌ، مُزْدَحِمَةٌ، جَمِيْلَةٌ.",
+      "explanation": "Kota itu digambarkan besar dan ramai, namun indah.",
+      "difficulty": 1
+    },
+    {
+      "id": "aby-u11-h-q3",
+      "skill_id": "aby-u11-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Apa kelebihan desa (الْقَرْيَةُ) menurut Malik?",
+      "audio_text": "Apa kelebihan desa (الْقَرْيَةُ) menurut Malik?",
+      "audio_lang": "ar",
+      "audio_ar": "الْقَرْيَةُ",
+      "latin": "",
+      "options": [
+        "Tenang dan bersih (هَادِئَةٌ وَنَقِيَّةٌ)",
+        "Ramai sekali",
+        "Banyak gedung tinggi",
+        "Banyak pasar"
+      ],
+      "answer": "Tenang dan bersih (هَادِئَةٌ وَنَقِيَّةٌ)",
+      "hint": "Lihat baris terakhir.",
+      "explanation": "الْقَرْيَةُ هَادِئَةٌ وَنَقِيَّةٌ berarti desa itu tenang dan bersih.",
+      "difficulty": 2
+    },
+    {
+      "id": "aby-u11-h-q4",
+      "skill_id": "aby-u11-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Apa arti kata مُزْدَحِمَةٌ?",
+      "audio_text": "Apa arti kata مُزْدَحِمَةٌ?",
+      "audio_lang": "ar",
+      "audio_ar": "مُزْدَحِمَةٌ",
+      "latin": "",
+      "options": [
+        "Ramai / padat",
+        "Sepi",
+        "Bersih",
+        "Jauh"
+      ],
+      "answer": "Ramai / padat",
+      "hint": "Sifat jalanan atau kota besar yang penuh orang.",
+      "explanation": "مُزْدَحِمَةٌ berarti ramai atau padat.",
+      "difficulty": 2
+    },
+    {
+      "id": "aby-u11-h-q5",
+      "skill_id": "aby-u11-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Apa arti kata عَاصِمَةٌ?",
+      "audio_text": "Apa arti kata عَاصِمَةٌ?",
+      "audio_lang": "ar",
+      "audio_ar": "عَاصِمَةٌ",
+      "latin": "",
+      "options": [
+        "Ibu kota",
+        "Desa",
+        "Pasar",
+        "Pulau"
+      ],
+      "answer": "Ibu kota",
+      "hint": "Kota pusat pemerintahan sebuah negara.",
+      "explanation": "عَاصِمَةٌ artinya ibu kota.",
+      "difficulty": 3
+    }
+  ]
+}

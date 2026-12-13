@@ -1,0 +1,500 @@
+{
+  "subject": "baina_yadaik",
+  "fase": "A",
+  "source": {
+    "cp": "ABY-Jilid-1",
+    "book": "Al-Arabiyyah Baina Yadaik Jilid 1 (Wahdah 1–16) — materi terstruktur untuk semua usia"
+  },
+  "elements": [
+    {
+      "id": "aby-bagian-1",
+      "name": "Bagian 1: Wahdah 1–8",
+      "cp_text": "Al-Arabiyyah Baina Yadaik Jilid 1 Bagian Pertama: Salam, Keluarga, Tempat Tinggal, Kehidupan Sehari-hari, Makanan, Shalat, Belajar, dan Pekerjaan.",
+      "topics": [
+        {
+          "id": "aby-u01-hiwar",
+          "title": "Wahdah 1: Hiwar — Salam dan Perkenalan",
+          "kelas": 1,
+          "order": 1,
+          "skills": [
+            {
+              "id": "aby-u01-hiwar-s1",
+              "desc": "Membaca dan memahami percakapan Salam dan Perkenalan (التَّحِيَّةُ وَالتَّعَارُفُ)",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/aby-u01-hiwar.json"
+        },
+        {
+          "id": "aby-u01-lat",
+          "title": "Wahdah 1: Latihan — Salam dan Perkenalan",
+          "kelas": 1,
+          "order": 2,
+          "skills": [
+            {
+              "id": "aby-u01-lat-s1",
+              "desc": "Berlatih kosakata dan pola kalimat Salam dan Perkenalan",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/aby-u01-lat.json"
+        },
+        {
+          "id": "aby-u02-hiwar",
+          "title": "Wahdah 2: Hiwar — Keluarga",
+          "kelas": 1,
+          "order": 3,
+          "skills": [
+            {
+              "id": "aby-u02-hiwar-s1",
+              "desc": "Membaca dan memahami percakapan Keluarga (الْأُسْرَةُ)",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/aby-u02-hiwar.json"
+        },
+        {
+          "id": "aby-u02-lat",
+          "title": "Wahdah 2: Latihan — Keluarga",
+          "kelas": 1,
+          "order": 4,
+          "skills": [
+            {
+              "id": "aby-u02-lat-s1",
+              "desc": "Berlatih kosakata dan pola kalimat Keluarga",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/aby-u02-lat.json"
+        },
+        {
+          "id": "aby-u03-hiwar",
+          "title": "Wahdah 3: Hiwar — Tempat Tinggal",
+          "kelas": 1,
+          "order": 5,
+          "skills": [
+            {
+              "id": "aby-u03-hiwar-s1",
+              "desc": "Membaca dan memahami percakapan Tempat Tinggal (السَّكَنُ)",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/aby-u03-hiwar.json"
+        },
+        {
+          "id": "aby-u03-lat",
+          "title": "Wahdah 3: Latihan — Tempat Tinggal",
+          "kelas": 1,
+          "order": 6,
+          "skills": [
+            {
+              "id": "aby-u03-lat-s1",
+              "desc": "Berlatih kosakata dan pola kalimat Tempat Tinggal",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/aby-u03-lat.json"
+        },
+        {
+          "id": "aby-u04-hiwar",
+          "title": "Wahdah 4: Hiwar — Kehidupan Sehari-hari",
+          "kelas": 1,
+          "order": 7,
+          "skills": [
+            {
+              "id": "aby-u04-hiwar-s1",
+              "desc": "Membaca dan memahami percakapan Kehidupan Sehari-hari (الْحَيَاةُ الْيَوْمِيَّةُ)",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/aby-u04-hiwar.json"
+        },
+        {
+          "id": "aby-u04-lat",
+          "title": "Wahdah 4: Latihan — Kehidupan Sehari-hari",
+          "kelas": 1,
+          "order": 8,
+          "skills": [
+            {
+              "id": "aby-u04-lat-s1",
+              "desc": "Berlatih kosakata dan pola kalimat Kehidupan Sehari-hari",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/aby-u04-lat.json"
+        },
+        {
+          "id": "aby-u05-hiwar",
+          "title": "Wahdah 5: Hiwar — Makanan dan Minuman",
+          "kelas": 1,
+          "order": 9,
+          "skills": [
+            {
+              "id": "aby-u05-hiwar-s1",
+              "desc": "Membaca dan memahami percakapan Makanan dan Minuman (الطَّعَامُ وَالشَّرَابُ)",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/aby-u05-hiwar.json"
+        },
+        {
+          "id": "aby-u05-lat",
+          "title": "Wahdah 5: Latihan — Makanan dan Minuman",
+          "kelas": 1,
+          "order": 10,
+          "skills": [
+            {
+              "id": "aby-u05-lat-s1",
+              "desc": "Berlatih kosakata dan pola kalimat Makanan dan Minuman",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/aby-u05-lat.json"
+        },
+        {
+          "id": "aby-u06-hiwar",
+          "title": "Wahdah 6: Hiwar — Shalat",
+          "kelas": 1,
+          "order": 11,
+          "skills": [
+            {
+              "id": "aby-u06-hiwar-s1",
+              "desc": "Membaca dan memahami percakapan Shalat (الصَّلَاةُ)",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/aby-u06-hiwar.json"
+        },
+        {
+          "id": "aby-u06-lat",
+          "title": "Wahdah 6: Latihan — Shalat",
+          "kelas": 1,
+          "order": 12,
+          "skills": [
+            {
+              "id": "aby-u06-lat-s1",
+              "desc": "Berlatih kosakata dan pola kalimat Shalat",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/aby-u06-lat.json"
+        },
+        {
+          "id": "aby-u07-hiwar",
+          "title": "Wahdah 7: Hiwar — Belajar dan Sekolah",
+          "kelas": 1,
+          "order": 13,
+          "skills": [
+            {
+              "id": "aby-u07-hiwar-s1",
+              "desc": "Membaca dan memahami percakapan Belajar dan Sekolah (الدِّرَاسَةُ)",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/aby-u07-hiwar.json"
+        },
+        {
+          "id": "aby-u07-lat",
+          "title": "Wahdah 7: Latihan — Belajar dan Sekolah",
+          "kelas": 1,
+          "order": 14,
+          "skills": [
+            {
+              "id": "aby-u07-lat-s1",
+              "desc": "Berlatih kosakata dan pola kalimat Belajar dan Sekolah",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/aby-u07-lat.json"
+        },
+        {
+          "id": "aby-u08-hiwar",
+          "title": "Wahdah 8: Hiwar — Pekerjaan dan Profesi",
+          "kelas": 1,
+          "order": 15,
+          "skills": [
+            {
+              "id": "aby-u08-hiwar-s1",
+              "desc": "Membaca dan memahami percakapan Pekerjaan dan Profesi (الْعَمَلُ)",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/aby-u08-hiwar.json"
+        },
+        {
+          "id": "aby-u08-lat",
+          "title": "Wahdah 8: Latihan — Pekerjaan dan Profesi",
+          "kelas": 1,
+          "order": 16,
+          "skills": [
+            {
+              "id": "aby-u08-lat-s1",
+              "desc": "Berlatih kosakata dan pola kalimat Pekerjaan dan Profesi",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/aby-u08-lat.json"
+        },
+        {
+          "id": "aby-ujian-1",
+          "title": "Ikhtibar Bagian 1: Ujian Wahdah 1–8",
+          "kelas": 1,
+          "order": 17,
+          "skills": [
+            {
+              "id": "aby-ujian-1-s1",
+              "desc": "Ujian tengah kitab mencakup salam, keluarga, rumah, aktivitas harian, makanan, shalat, sekolah, dan profesi",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/aby-ujian-1.json"
+        }
+      ]
+    },
+    {
+      "id": "aby-bagian-2",
+      "name": "Bagian 2: Wahdah 9–16",
+      "cp_text": "Al-Arabiyyah Baina Yadaik Jilid 1 Bagian Kedua: Belanja, Cuaca, Orang & Tempat, Hobi, Perjalanan, Haji & Umrah, Kesehatan, dan Liburan.",
+      "topics": [
+        {
+          "id": "aby-u09-hiwar",
+          "title": "Wahdah 9: Hiwar — Belanja dan Pasar",
+          "kelas": 1,
+          "order": 18,
+          "skills": [
+            {
+              "id": "aby-u09-hiwar-s1",
+              "desc": "Membaca dan memahami percakapan Belanja dan Pasar (التَّسَوُّقُ)",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/aby-u09-hiwar.json"
+        },
+        {
+          "id": "aby-u09-lat",
+          "title": "Wahdah 9: Latihan — Belanja dan Pasar",
+          "kelas": 1,
+          "order": 19,
+          "skills": [
+            {
+              "id": "aby-u09-lat-s1",
+              "desc": "Berlatih kosakata dan pola kalimat Belanja dan Pasar",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/aby-u09-lat.json"
+        },
+        {
+          "id": "aby-u10-hiwar",
+          "title": "Wahdah 10: Hiwar — Cuaca dan Musim",
+          "kelas": 1,
+          "order": 20,
+          "skills": [
+            {
+              "id": "aby-u10-hiwar-s1",
+              "desc": "Membaca dan memahami percakapan Cuaca dan Musim (الْجَوُّ)",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/aby-u10-hiwar.json"
+        },
+        {
+          "id": "aby-u10-lat",
+          "title": "Wahdah 10: Latihan — Cuaca dan Musim",
+          "kelas": 1,
+          "order": 21,
+          "skills": [
+            {
+              "id": "aby-u10-lat-s1",
+              "desc": "Berlatih kosakata dan pola kalimat Cuaca dan Musim",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/aby-u10-lat.json"
+        },
+        {
+          "id": "aby-u11-hiwar",
+          "title": "Wahdah 11: Hiwar — Orang dan Tempat",
+          "kelas": 1,
+          "order": 22,
+          "skills": [
+            {
+              "id": "aby-u11-hiwar-s1",
+              "desc": "Membaca dan memahami percakapan Orang dan Tempat (النَّاسُ وَالْأَمَاكِنُ)",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/aby-u11-hiwar.json"
+        },
+        {
+          "id": "aby-u11-lat",
+          "title": "Wahdah 11: Latihan — Orang dan Tempat",
+          "kelas": 1,
+          "order": 23,
+          "skills": [
+            {
+              "id": "aby-u11-lat-s1",
+              "desc": "Berlatih kosakata dan pola kalimat Orang dan Tempat",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/aby-u11-lat.json"
+        },
+        {
+          "id": "aby-u12-hiwar",
+          "title": "Wahdah 12: Hiwar — Hobi dan Waktu Luang",
+          "kelas": 1,
+          "order": 24,
+          "skills": [
+            {
+              "id": "aby-u12-hiwar-s1",
+              "desc": "Membaca dan memahami percakapan Hobi dan Waktu Luang (الْهِوَايَاتُ)",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/aby-u12-hiwar.json"
+        },
+        {
+          "id": "aby-u12-lat",
+          "title": "Wahdah 12: Latihan — Hobi dan Waktu Luang",
+          "kelas": 1,
+          "order": 25,
+          "skills": [
+            {
+              "id": "aby-u12-lat-s1",
+              "desc": "Berlatih kosakata dan pola kalimat Hobi dan Waktu Luang",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/aby-u12-lat.json"
+        },
+        {
+          "id": "aby-u13-hiwar",
+          "title": "Wahdah 13: Hiwar — Perjalanan",
+          "kelas": 1,
+          "order": 26,
+          "skills": [
+            {
+              "id": "aby-u13-hiwar-s1",
+              "desc": "Membaca dan memahami percakapan Perjalanan (السَّفَرُ)",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/aby-u13-hiwar.json"
+        },
+        {
+          "id": "aby-u13-lat",
+          "title": "Wahdah 13: Latihan — Perjalanan",
+          "kelas": 1,
+          "order": 27,
+          "skills": [
+            {
+              "id": "aby-u13-lat-s1",
+              "desc": "Berlatih kosakata dan pola kalimat Perjalanan",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/aby-u13-lat.json"
+        },
+        {
+          "id": "aby-u14-hiwar",
+          "title": "Wahdah 14: Hiwar — Haji dan Umrah",
+          "kelas": 1,
+          "order": 28,
+          "skills": [
+            {
+              "id": "aby-u14-hiwar-s1",
+              "desc": "Membaca dan memahami percakapan Haji dan Umrah (الْحَجُّ وَالْعُمْرَةُ)",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/aby-u14-hiwar.json"
+        },
+        {
+          "id": "aby-u14-lat",
+          "title": "Wahdah 14: Latihan — Haji dan Umrah",
+          "kelas": 1,
+          "order": 29,
+          "skills": [
+            {
+              "id": "aby-u14-lat-s1",
+              "desc": "Berlatih kosakata dan pola kalimat Haji dan Umrah",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/aby-u14-lat.json"
+        },
+        {
+          "id": "aby-u15-hiwar",
+          "title": "Wahdah 15: Hiwar — Kesehatan",
+          "kelas": 1,
+          "order": 30,
+          "skills": [
+            {
+              "id": "aby-u15-hiwar-s1",
+              "desc": "Membaca dan memahami percakapan Kesehatan (الصِّحَّةُ)",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/aby-u15-hiwar.json"
+        },
+        {
+          "id": "aby-u15-lat",
+          "title": "Wahdah 15: Latihan — Kesehatan",
+          "kelas": 1,
+          "order": 31,
+          "skills": [
+            {
+              "id": "aby-u15-lat-s1",
+              "desc": "Berlatih kosakata dan pola kalimat Kesehatan",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/aby-u15-lat.json"
+        },
+        {
+          "id": "aby-u16-hiwar",
+          "title": "Wahdah 16: Hiwar — Liburan",
+          "kelas": 1,
+          "order": 32,
+          "skills": [
+            {
+              "id": "aby-u16-hiwar-s1",
+              "desc": "Membaca dan memahami percakapan Liburan (الْعُطْلَةُ)",
+              "activity_type": "read"
+            }
+          ],
+          "items_file": "items/aby-u16-hiwar.json"
+        },
+        {
+          "id": "aby-u16-lat",
+          "title": "Wahdah 16: Latihan — Liburan",
+          "kelas": 1,
+          "order": 33,
+          "skills": [
+            {
+              "id": "aby-u16-lat-s1",
+              "desc": "Berlatih kosakata dan pola kalimat Liburan",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/aby-u16-lat.json"
+        },
+        {
+          "id": "aby-ujian-2",
+          "title": "Ikhtibar Akhir Jilid 1: Ujian Wahdah 9–16",
+          "kelas": 1,
+          "order": 34,
+          "skills": [
+            {
+              "id": "aby-ujian-2-s1",
+              "desc": "Ujian akhir Jilid 1 mencakup belanja, cuaca, tempat, hobi, safar, haji/umrah, kesehatan, dan liburan",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/aby-ujian-2.json"
+        }
+      ]
+    }
+  ]
+}

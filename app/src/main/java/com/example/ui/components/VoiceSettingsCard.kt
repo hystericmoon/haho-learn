@@ -39,6 +39,7 @@ import com.example.audio.AppCheckStatus
 import com.example.audio.GeminiTtsEngine
 import com.example.audio.IndonesianTtsSpeaker
 import com.example.audio.TtsVoiceOption
+import com.example.ui.theme.BorderCool
 import com.example.ui.theme.HahoTokens
 import com.example.ui.theme.InkPurple
 import com.example.ui.theme.InkPurpleMuted
@@ -78,8 +79,9 @@ fun VoiceSettingsCard(
 
     HahoTile(
         fillColor = SurfaceWhite,
+        borderColor = BorderCool,
         cornerRadius = HahoTokens.RadiusLarge,
-        shadowSize = HahoTokens.ShadowMedium,
+        shadowSize = 1.dp,
         contentPadding = PaddingValues(16.dp),
         modifier = modifier
             .fillMaxWidth()

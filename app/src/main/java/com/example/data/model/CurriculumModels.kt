@@ -108,6 +108,8 @@ data class ReadingLesson(
     val title: String,
     val scene: String, // "classroom" | "yard" | "market" | "library" | "ricefield" | "beach"
     val paragraphs: List<String>,
+    @Json(name = "paragraphs_latin") val paragraphsLatin: List<String> = emptyList(),
+    @Json(name = "paragraphs_id") val paragraphsId: List<String> = emptyList(),
     @Json(name = "audio_text") val audioText: String,
     val vocabulary: List<VocabItem> = emptyList(),
     val questions: List<PracticeItem>,

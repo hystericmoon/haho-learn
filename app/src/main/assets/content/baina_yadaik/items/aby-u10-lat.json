@@ -1,0 +1,314 @@
+[
+  {
+    "id": "aby-u10-q1",
+    "skill_id": "aby-u10-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata الْجَوُّ?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "الْجَوُّ",
+    "latin": "al-jawwu",
+    "options": [
+      "Cuaca",
+      "Pasar",
+      "Pekerjaan",
+      "Sekolah"
+    ],
+    "answer": "Cuaca",
+    "hint": "Judul Unit 10.",
+    "explanation": "الْجَوُّ artinya cuaca atau keadaan udara.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u10-q2",
+    "skill_id": "aby-u10-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Lawan kata dari حَارٌّ (panas) adalah ...",
+    "audio_text": "Lawan kata dari (panas) adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "حَارٌّ",
+    "latin": "baaridun",
+    "options": [
+      "بَارِدٌ",
+      "طَوِيْلٌ",
+      "قَرِيْبٌ",
+      "سَعِيْدٌ"
+    ],
+    "answer": "بَارِدٌ",
+    "hint": "Contohnya air es atau musim dingin.",
+    "explanation": "بَارِدٌ artinya dingin.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u10-q3",
+    "skill_id": "aby-u10-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata مُعْتَدِلٌ?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "مُعْتَدِلٌ",
+    "latin": "mu'tadilun",
+    "options": [
+      "Sejuk / sedang (tidak terlalu panas atau dingin)",
+      "Sangat panas",
+      "Membeku",
+      "Gelap"
+    ],
+    "answer": "Sejuk / sedang (tidak terlalu panas atau dingin)",
+    "hint": "Cuaca yang nyaman di musim semi atau pegunungan.",
+    "explanation": "مُعْتَدِلٌ artinya sejuk / sedang.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u10-q4",
+    "skill_id": "aby-u10-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Musim dingin disebut ...",
+    "audio_text": "Musim dingin disebut ...",
+    "audio_lang": "ar",
+    "audio_ar": "فَصْلُ الشِّتَاءِ",
+    "latin": "fashlusy syitaa-i",
+    "options": [
+      "فَصْلُ الشِّتَاءِ",
+      "فَصْلُ الصَّيْفِ",
+      "فَصْلُ الرَّبِيْعِ",
+      "فَصْلُ الْخَرِيْفِ"
+    ],
+    "answer": "فَصْلُ الشِّتَاءِ",
+    "hint": "Musim saat hujan dan cuaca dingin.",
+    "explanation": "فَصْلُ الشِّتَاءِ adalah musim dingin.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u10-q5",
+    "skill_id": "aby-u10-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Musim panas disebut ...",
+    "audio_text": "Musim panas disebut ...",
+    "audio_lang": "ar",
+    "audio_ar": "فَصْلُ الصَّيْفِ",
+    "latin": "fashlush shaifi",
+    "options": [
+      "فَصْلُ الصَّيْفِ",
+      "فَصْلُ الشِّتَاءِ",
+      "فَصْلُ الرَّبِيْعِ",
+      "فَصْلُ الْخَرِيْفِ"
+    ],
+    "answer": "فَصْلُ الصَّيْفِ",
+    "hint": "Saat matahari bersinar terik.",
+    "explanation": "فَصْلُ الصَّيْفِ adalah musim panas.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u10-q6",
+    "skill_id": "aby-u10-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kalimat \"تُمْطِرُ السَّمَاءُ\"?",
+    "audio_text": "Apa arti kalimat \"\"?",
+    "audio_lang": "ar",
+    "audio_ar": "تُمْطِرُ السَّمَاءُ",
+    "latin": "tumthirus samaa-u",
+    "options": [
+      "Hujan turun dari langit",
+      "Matahari terbit",
+      "Langit berwarna biru",
+      "Saya pergi berenang"
+    ],
+    "answer": "Hujan turun dari langit",
+    "hint": "Berasal dari kata مَطَرٌ (hujan).",
+    "explanation": "تُمْطِرُ السَّمَاءُ berarti langit menurunkan hujan.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u10-q7",
+    "skill_id": "aby-u10-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Jika cuaca sangat dingin, pakaian yang kita kenakan adalah ...",
+    "audio_text": "Jika cuaca sangat dingin, pakaian yang kita kenakan adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "مِعْطَفٌ",
+    "latin": "mi'thafun",
+    "options": [
+      "مِعْطَفٌ (jaket)",
+      "نَظَّارَةُ شَمْسٍ (kacamata hitam)",
+      "حِذَاءُ بَحْرٍ (sandal pantai)",
+      "مِرْوَحَةٌ (kipas)"
+    ],
+    "answer": "مِعْطَفٌ (jaket)",
+    "hint": "Menjaga tubuh tetap hangat.",
+    "explanation": "مِعْطَفٌ artinya jaket / mantel hangat.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u10-q8",
+    "skill_id": "aby-u10-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata الرَّبِيْعُ?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "الرَّبِيْعُ",
+    "latin": "ar-rabii'u",
+    "options": [
+      "Musim semi",
+      "Musim gugur",
+      "Musim dingin",
+      "Musim panas"
+    ],
+    "answer": "Musim semi",
+    "hint": "Musim saat bunga-bunga bermekaran.",
+    "explanation": "فَصْلُ الرَّبِيْعِ adalah musim semi.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u10-q9",
+    "skill_id": "aby-u10-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Kata yang berarti \"matahari\" adalah ...",
+    "audio_text": "Kata yang berarti \"matahari\" adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "اَلشَّمْسُ",
+    "latin": "asy-syamsu",
+    "options": [
+      "اَلشَّمْسُ",
+      "اَلْقَمَرُ",
+      "اَلْمَطَرُ",
+      "اَلْهَوَاءُ"
+    ],
+    "answer": "اَلشَّمْسُ",
+    "hint": "Bersinar pada siang hari.",
+    "explanation": "اَلشَّمْسُ berarti matahari.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u10-q10",
+    "skill_id": "aby-u10-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kalimat \"الْجَوُّ فِي الرِّيْـفِ نَقِيٌّ\"?",
+    "audio_text": "Apa arti kalimat \"\"?",
+    "audio_lang": "ar",
+    "audio_ar": "الْجَوُّ فِي الرِّيْـفِ نَقِيٌّ",
+    "latin": "al-jawwu fir riifi naqiyyun",
+    "options": [
+      "Udara di desa bersih dan segar",
+      "Cuaca di kota sangat macet",
+      "Langit malam berawan",
+      "Saya lupa membawa payung"
+    ],
+    "answer": "Udara di desa bersih dan segar",
+    "hint": "نَقِيٌّ = bersih/murni, رِيْفٌ = desa.",
+    "explanation": "Udara di pedesaan bersih dan segar.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u10-q11",
+    "skill_id": "aby-u10-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "order",
+    "prompt": "Susun pertanyaan \"Bagaimana cuaca hari ini?\":",
+    "audio_text": "Susun pertanyaan \"Bagaimana cuaca hari ini?\":",
+    "audio_lang": "ar",
+    "audio_ar": "كَيْفَ ، الْجَوُّ ، الْيَوْمَ",
+    "latin": "kaifal jawwul yauma?",
+    "options": [
+      "الْيَوْمَ؟",
+      "كَيْفَ",
+      "الْجَوُّ"
+    ],
+    "answer": "كَيْفَ,الْجَوُّ,الْيَوْمَ؟",
+    "hint": "Mulai dengan kata tanya كَيْفَ.",
+    "explanation": "Susunan yang benar: كَيْفَ الْجَوُّ الْيَوْمَ؟",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u10-q12",
+    "skill_id": "aby-u10-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "order",
+    "prompt": "Susun kalimat \"Cuaca sangat dingin\":",
+    "audio_text": "Susun kalimat \"Cuaca sangat dingin\":",
+    "audio_lang": "ar",
+    "audio_ar": "اَلْجَوُّ ، بَارِدٌ ، جِدًّا",
+    "latin": "al-jawwu baaridun jiddan",
+    "options": [
+      "بَارِدٌ",
+      "اَلْجَوُّ",
+      "جِدًّا"
+    ],
+    "answer": "اَلْجَوُّ,بَارِدٌ,جِدًّا",
+    "hint": "Subjek الْجَوُّ di depan, kata جِدًّا (sangat) di belakang.",
+    "explanation": "Susunan yang benar: اَلْجَوُّ بَارِدٌ جِدًّا.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u10-q13",
+    "skill_id": "aby-u10-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "order",
+    "prompt": "Susun kalimat \"Saya suka musim semi\":",
+    "audio_text": "Susun kalimat \"Saya suka musim semi\":",
+    "audio_lang": "ar",
+    "audio_ar": "أُحِبُّ ، فَصْلَ ، الرَّبِيْعِ",
+    "latin": "uhibbu fashlar rabii'",
+    "options": [
+      "فَصْلَ",
+      "الرَّبِيْعِ",
+      "أُحِبُّ"
+    ],
+    "answer": "أُحِبُّ,فَصْلَ,الرَّبِيْعِ",
+    "hint": "Mulai dengan kata kerja أُحِبُّ.",
+    "explanation": "Susunan yang benar: أُحِبُّ فَصْلَ الرَّبِيْعِ.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u10-q14",
+    "skill_id": "aby-u10-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "match",
+    "prompt": "Pasangkan empat musim dengan artinya!",
+    "audio_text": "Pasangkan empat musim dengan artinya!",
+    "audio_lang": "ar",
+    "audio_ar": "الصَّيْفُ ، الشِّتَاءُ ، الرَّبِيْعُ ، الْخَرِيْفُ",
+    "latin": "ash-shaif, asy-syitaa', ar-rabii', al-khariif",
+    "options": [
+      "الصَّيْفُ=Musim panas",
+      "الشِّتَاءُ=Musim dingin",
+      "الرَّبِيْعُ=Musim semi",
+      "الْخَرِيْفُ=Musim gugur"
+    ],
+    "answer": "الصَّيْفُ=Musim panas|الشِّتَاءُ=Musim dingin|الرَّبِيْعُ=Musim semi|الْخَرِيْفُ=Musim gugur",
+    "hint": "Empat nama musim di Unit 10.",
+    "explanation": "Semua nama musim cocok.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u10-q15",
+    "skill_id": "aby-u10-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "match",
+    "prompt": "Pasangkan kata cuaca berikut dengan artinya!",
+    "audio_text": "Pasangkan kata cuaca berikut dengan artinya!",
+    "audio_lang": "ar",
+    "audio_ar": "حَارٌّ ، بَارِدٌ ، مَطَرٌ ، شَمْسٌ",
+    "latin": "haarrun, baaridun, matharun, syamsun",
+    "options": [
+      "حَارٌّ=Panas",
+      "بَارِدٌ=Dingin",
+      "مَطَرٌ=Hujan",
+      "شَمْسٌ=Matahari"
+    ],
+    "answer": "حَارٌّ=Panas|بَارِدٌ=Dingin|مَطَرٌ=Hujan|شَمْسٌ=Matahari",
+    "hint": "Kosakata inti Unit 10.",
+    "explanation": "Keempat kata cuaca sudah cocok.",
+    "difficulty": 1
+  }
+]

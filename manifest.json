@@ -1,9 +1,9 @@
 {
-  "latest_version_code": 12,
-  "latest_version_name": "1.10",
-  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.10/haho-learn-v1.10.apk",
+  "latest_version_code": 13,
+  "latest_version_name": "1.11",
+  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.11/haho-learn-v1.11.apk",
   "store_url": "https://github.com/hystericmoon/haho-learn/releases/latest",
-  "release_notes": "Pembaruan v1.10: suara pelajaran kembali memakai suara Komo yang lembut saja, dan soal hanya dibacakan jika seluruh bagian kalimatnya sudah siap.",
+  "release_notes": "Pembaruan v1.11: tampilan baru Buku Kertas, Tinta & Krayon dengan teman kertas baru, Area Orang Tua yang jauh lebih rapi, serta pelajaran baru Al-Arabiyyah Baina Yadaik Jilid 1 untuk semua usia.",
   "content_version": 1,
   "content_files": []
 }

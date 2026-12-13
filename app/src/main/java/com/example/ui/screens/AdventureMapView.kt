@@ -87,7 +87,10 @@ import com.example.ui.components.HahoStickerBadge
 import com.example.ui.components.HahoTile
 import com.example.ui.components.KomoMascot
 import com.example.ui.components.KomoPose
+import com.example.ui.components.PaperBuddy
+import com.example.ui.components.PaperCraftBuddy
 import com.example.ui.components.avatarPastelColor
+import com.example.ui.components.crayonTextureOverlay
 import com.example.ui.theme.DisabledFill
 import com.example.ui.theme.DisabledInk
 import com.example.ui.theme.HahoTokens
@@ -117,7 +120,8 @@ fun AdventureMapView(
     onSpeakStory: (List<String>) -> Unit,
     onStartSpacedReview: () -> Unit,
     modifier: Modifier = Modifier,
-    compactHero: Boolean = false
+    compactHero: Boolean = false,
+    activeBuddy: PaperBuddy = PaperBuddy.ORIGAMI_BOAT
 ) {
     val allStops = remember(chapters) { chapters.flatMap { it.stops } }
     val activeStop = remember(allStops) {
@@ -155,6 +159,7 @@ fun AdventureMapView(
                     completedTotal = completedTotal,
                     totalStops = allStops.size,
                     overallProgress = overallProgress,
+                    activeBuddy = activeBuddy,
                     onPlayActive = {
                         lockedToast = null
                         onStartStop(activeStop)
@@ -295,6 +300,7 @@ private fun ActiveQuestStoryCard(
     completedTotal: Int,
     totalStops: Int,
     overallProgress: Float,
+    activeBuddy: PaperBuddy,
     onPlayActive: () -> Unit,
     onSpeakStory: () -> Unit
 ) {
@@ -310,6 +316,7 @@ private fun ActiveQuestStoryCard(
             .fillMaxWidth()
             .clip(RoundedCornerShape(HahoTokens.RadiusLarge))
             .background(SunnyYellow)
+            .crayonTextureOverlay(alpha = 0.22f)
             .border(HahoTokens.OutlineStandard, InkNavy, RoundedCornerShape(HahoTokens.RadiusLarge))
             .testTag("adventure_active_quest_card")
     ) {
@@ -375,14 +382,32 @@ private fun ActiveQuestStoryCard(
                     )
                 }
 
-                Image(
-                    painter = painterResource(id = R.drawable.ill_home_hero),
-                    contentDescription = null,
-                    contentScale = ContentScale.Crop,
-                    modifier = Modifier
-                        .size(width = 160.dp, height = 128.dp)
-                        .clip(RoundedCornerShape(HahoTokens.RadiusMedium))
-                )
+                if (activeBuddy == PaperBuddy.ORIGAMI_BOAT) {
+                    Image(
+                        painter = painterResource(id = R.drawable.ill_home_hero),
+                        contentDescription = null,
+                        contentScale = ContentScale.Crop,
+                        modifier = Modifier
+                            .size(width = 160.dp, height = 128.dp)
+                            .clip(RoundedCornerShape(HahoTokens.RadiusMedium))
+                    )
+                } else {
+                    Box(
+                        modifier = Modifier
+                            .size(width = 160.dp, height = 128.dp)
+                            .clip(RoundedCornerShape(HahoTokens.RadiusMedium))
+                            .background(SurfaceWhite.copy(alpha = 0.55f))
+                            .border(HahoTokens.OutlineThin, InkNavy, RoundedCornerShape(HahoTokens.RadiusMedium)),
+                        contentAlignment = Alignment.Center
+                    ) {
+                        PaperCraftBuddy(
+                            buddy = activeBuddy,
+                            pose = KomoPose.WAVING,
+                            size = 104.dp,
+                            animate = true
+                        )
+                    }
+                }
             }
         } else {
             // Compact phone layout: full-width title + tidy side-by-side story & thumbnail + full-width button

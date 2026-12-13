@@ -1,0 +1,314 @@
+[
+  {
+    "id": "aby-u09-q1",
+    "skill_id": "aby-u09-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata التَّسَوُّقُ?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "التَّسَوُّقُ",
+    "latin": "at-tasawwuqu",
+    "options": [
+      "Berbelanja",
+      "Bekerja",
+      "Berpergian",
+      "Berobat"
+    ],
+    "answer": "Berbelanja",
+    "hint": "Judul Unit 9.",
+    "explanation": "التَّسَوُّقُ berarti berbelanja.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u09-q2",
+    "skill_id": "aby-u09-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Orang yang menjual barang di pasar disebut ...",
+    "audio_text": "Orang yang menjual barang di pasar disebut ...",
+    "audio_lang": "ar",
+    "audio_ar": "بَائِعٌ",
+    "latin": "baa-i'un",
+    "options": [
+      "بَائِعٌ",
+      "مُشْتَرٍ",
+      "مُدَرِّسٌ",
+      "طَالِبٌ"
+    ],
+    "answer": "بَائِعٌ",
+    "hint": "Berasal dari kata بَاعَ (menjual).",
+    "explanation": "بَائِعٌ artinya penjual.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u09-q3",
+    "skill_id": "aby-u09-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Kalimat untuk menanyakan harga baju adalah ...",
+    "audio_text": "Kalimat untuk menanyakan harga baju adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "بِكَمِ الثَّوْبُ",
+    "latin": "bikamits tsaubu?",
+    "options": [
+      "بِكَمِ الثَّوْبُ؟",
+      "أَيْنَ الثَّوْبُ؟",
+      "مَنْ هٰذَا؟",
+      "مَتَى التَّسَوُّقُ؟"
+    ],
+    "answer": "بِكَمِ الثَّوْبُ؟",
+    "hint": "Tambahkan huruf بِـ di depan كَمْ.",
+    "explanation": "بِكَمِ الثَّوْبُ؟ berarti Berapa harga baju itu?.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u09-q4",
+    "skill_id": "aby-u09-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata أُرِيْدُ?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "أُرِيْدُ",
+    "latin": "uriidu",
+    "options": [
+      "Saya ingin / mau",
+      "Saya tinggal",
+      "Saya makan",
+      "Saya tidur"
+    ],
+    "answer": "Saya ingin / mau",
+    "hint": "Digunakan saat memesan atau membeli barang.",
+    "explanation": "أُرِيْدُ artinya saya ingin / mau.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u09-q5",
+    "skill_id": "aby-u09-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Bahasa Arab untuk warna \"hijau\" adalah ...",
+    "audio_text": "Bahasa Arab untuk warna \"hijau\" adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "أَخْضَرُ",
+    "latin": "akhdharu",
+    "options": [
+      "أَخْضَرُ",
+      "أَحْمَرُ",
+      "أَزْرَقُ",
+      "أَسْوَدُ"
+    ],
+    "answer": "أَخْضَرُ",
+    "hint": "Warna daun dan rumput.",
+    "explanation": "أَخْضَرُ berarti hijau.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u09-q6",
+    "skill_id": "aby-u09-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Lawan kata dari غَالٍ (mahal) adalah ...",
+    "audio_text": "Lawan kata dari (mahal) adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "غَالٍ",
+    "latin": "rakhiishun",
+    "options": [
+      "رَخِيْصٌ",
+      "كَبِيْرٌ",
+      "طَوِيْلٌ",
+      "جَمِيْلٌ"
+    ],
+    "answer": "رَخِيْصٌ",
+    "hint": "Harga yang terjangkau.",
+    "explanation": "رَخِيْصٌ artinya murah.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u09-q7",
+    "skill_id": "aby-u09-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata حِذَاءٌ?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "حِذَاءٌ",
+    "latin": "hidzaa-un",
+    "options": [
+      "Sepatu",
+      "Kemeja",
+      "Topi",
+      "Buku"
+    ],
+    "answer": "Sepatu",
+    "hint": "Dipakai di kaki saat keluar rumah atau ke sekolah.",
+    "explanation": "حِذَاءٌ artinya sepatu.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u09-q8",
+    "skill_id": "aby-u09-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Bagaimana kalimat \"Saya mau kamus, tolong\"?",
+    "audio_text": "Bagaimana kalimat \"Saya mau kamus, tolong\"?",
+    "audio_lang": "ar",
+    "audio_ar": "أُرِيْدُ مُعْجَمًا مِنْ فَضْلِكَ",
+    "latin": "uriidu mu'jaman min fadhlika",
+    "options": [
+      "أُرِيْدُ مُعْجَمًا مِنْ فَضْلِكَ",
+      "بِكَمْ هٰذَا الْبَيْتُ",
+      "أَذْهَبُ إِلَى الْمَسْجِدِ",
+      "هٰذَا قَلَمٌ أَحْمَرُ"
+    ],
+    "answer": "أُرِيْدُ مُعْجَمًا مِنْ فَضْلِكَ",
+    "hint": "مُعْجَمٌ = kamus, مِنْ فَضْلِكَ = tolong.",
+    "explanation": "Kalimat sopan untuk meminta kamus di toko buku.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u09-q9",
+    "skill_id": "aby-u09-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Warna \"merah\" dalam bahasa Arab adalah ...",
+    "audio_text": "Warna \"merah\" dalam bahasa Arab adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "أَحْمَرُ",
+    "latin": "ahmaru",
+    "options": [
+      "أَحْمَرُ",
+      "أَبْيَضُ",
+      "أَصْفَرُ",
+      "أَزْرَقُ"
+    ],
+    "answer": "أَحْمَرُ",
+    "hint": "Dimulai huruf ha' (ح).",
+    "explanation": "أَحْمَرُ berarti merah.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u09-q10",
+    "skill_id": "aby-u09-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Berapa bilangan \"خَمْسُوْنَ\"?",
+    "audio_text": "Berapa bilangan \"\"?",
+    "audio_lang": "ar",
+    "audio_ar": "خَمْسُوْنَ",
+    "latin": "khamsuuna",
+    "options": [
+      "50",
+      "15",
+      "20",
+      "40"
+    ],
+    "answer": "50",
+    "hint": "خَمْسَةٌ = 5, akhiran -وْنَ menandakan puluhan.",
+    "explanation": "خَمْسُوْنَ berarti lima puluh (50).",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u09-q11",
+    "skill_id": "aby-u09-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "order",
+    "prompt": "Susun pertanyaan \"Berapa harga buku ini?\":",
+    "audio_text": "Susun pertanyaan \"Berapa harga buku ini?\":",
+    "audio_lang": "ar",
+    "audio_ar": "بِكَمْ ، هٰذَا ، الْكِتَابُ",
+    "latin": "bikam haadzal kitaabu?",
+    "options": [
+      "هٰذَا",
+      "الْكِتَابُ؟",
+      "بِكَمْ"
+    ],
+    "answer": "بِكَمْ,هٰذَا,الْكِتَابُ؟",
+    "hint": "Mulai dengan بِكَمْ.",
+    "explanation": "Susunan yang benar: بِكَمْ هٰذَا الْكِتَابُ؟",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u09-q12",
+    "skill_id": "aby-u09-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "order",
+    "prompt": "Susun kalimat \"Saya mau baju berwarna putih\":",
+    "audio_text": "Susun kalimat \"Saya mau baju berwarna putih\":",
+    "audio_lang": "ar",
+    "audio_ar": "أُرِيْدُ ، ثَوْبًا ، أَبْيَضَ",
+    "latin": "uriidu tsauban abyadha",
+    "options": [
+      "ثَوْبًا",
+      "أَبْيَضَ",
+      "أُرِيْدُ"
+    ],
+    "answer": "أُرِيْدُ,ثَوْبًا,أَبْيَضَ",
+    "hint": "Kata kerja أُرِيْدُ -> benda -> warna.",
+    "explanation": "Susunan yang benar: أُرِيْدُ ثَوْبًا أَبْيَضَ.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u09-q13",
+    "skill_id": "aby-u09-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "order",
+    "prompt": "Susun kalimat \"Saya pergi ke pasar\":",
+    "audio_text": "Susun kalimat \"Saya pergi ke pasar\":",
+    "audio_lang": "ar",
+    "audio_ar": "أَذْهَبُ ، إِلَى ، السُّوْقِ",
+    "latin": "adzhabu ilas suuqi",
+    "options": [
+      "إِلَى",
+      "السُّوْقِ",
+      "أَذْهَبُ"
+    ],
+    "answer": "أَذْهَبُ,إِلَى,السُّوْقِ",
+    "hint": "Mulai dengan أَذْهَبُ.",
+    "explanation": "Susunan yang benar: أَذْهَبُ إِلَى السُّوْقِ.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u09-q14",
+    "skill_id": "aby-u09-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "match",
+    "prompt": "Pasangkan warna berikut dengan artinya!",
+    "audio_text": "Pasangkan warna berikut dengan artinya!",
+    "audio_lang": "ar",
+    "audio_ar": "أَبْيَضُ ، أَسْوَدُ ، أَحْمَرُ ، أَزْرَقُ",
+    "latin": "abyadh, aswad, ahmar, azraq",
+    "options": [
+      "أَبْيَضُ=Putih",
+      "أَسْوَدُ=Hitam",
+      "أَحْمَرُ=Merah",
+      "أَزْرَقُ=Biru"
+    ],
+    "answer": "أَبْيَضُ=Putih|أَسْوَدُ=Hitam|أَحْمَرُ=Merah|أَزْرَقُ=Biru",
+    "hint": "Empat warna dasar Unit 9.",
+    "explanation": "Semua warna sudah cocok.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u09-q15",
+    "skill_id": "aby-u09-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "match",
+    "prompt": "Pasangkan kata belanja berikut dengan artinya!",
+    "audio_text": "Pasangkan kata belanja berikut dengan artinya!",
+    "audio_lang": "ar",
+    "audio_ar": "سُوْقٌ ، قَمِيْصٌ ، رَخِيْصٌ ، غَالٍ",
+    "latin": "suuq, qamiish, rakhiish, ghaalin",
+    "options": [
+      "سُوْقٌ=Pasar",
+      "قَمِيْصٌ=Kemeja",
+      "رَخِيْصٌ=Murah",
+      "غَالٍ=Mahal"
+    ],
+    "answer": "سُوْقٌ=Pasar|قَمِيْصٌ=Kemeja|رَخِيْصٌ=Murah|غَالٍ=Mahal",
+    "hint": "Kosakata pasar Unit 9.",
+    "explanation": "Semua pasangan kata belanja tepat.",
+    "difficulty": 2
+  }
+]

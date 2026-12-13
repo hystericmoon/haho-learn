@@ -56,6 +56,8 @@ import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.hapticfeedback.HapticFeedbackType
+import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
@@ -93,14 +95,19 @@ import com.example.ui.theme.TerracottaCoral
 val StudioEaseOut = CubicBezierEasing(0.23f, 1f, 0.32f, 1f)
 
 /**
- * Signature MY STELLA 5-color segmented divider stripe placed cleanly beneath crisp white headers.
+ * Signature 5-color crayon & paper divider stripe placed beneath crisp white headers.
  */
 @Composable
 fun FiveColorStripe(
     modifier: Modifier = Modifier,
     height: Dp = HahoTokens.StripeHeight
 ) {
-    Row(modifier = modifier.fillMaxWidth().height(height)) {
+    Row(
+        modifier = modifier
+            .fillMaxWidth()
+            .height(height)
+            .crayonTextureOverlay(alpha = 0.25f)
+    ) {
         FiveStripeColors.forEach { color ->
             Box(
                 modifier = Modifier
@@ -186,14 +193,15 @@ fun HahoTile(
 ) {
     val interactionSource = remember { MutableInteractionSource() }
     val isPressed by interactionSource.collectIsPressedAsState()
+    val reducedMotion = isReducedMotionEnabled()
     val scale by animateFloatAsState(
-        targetValue = if (isPressed && onClick != null && enabled) 0.98f else 1f,
-        animationSpec = tween(durationMillis = 110, easing = StudioEaseOut),
+        targetValue = if (isPressed && onClick != null && enabled && !reducedMotion) 0.978f else 1f,
+        animationSpec = tween(durationMillis = if (reducedMotion) 0 else 110, easing = StudioEaseOut),
         label = "tile_scale"
     )
     val pressOffset by animateDpAsState(
-        targetValue = if (isPressed && onClick != null && enabled) shadowSize.coerceAtMost(2.dp) else 0.dp,
-        animationSpec = tween(durationMillis = 100, easing = StudioEaseOut),
+        targetValue = if (isPressed && onClick != null && enabled && !reducedMotion) shadowSize.coerceAtMost(2.dp) else 0.dp,
+        animationSpec = tween(durationMillis = if (reducedMotion) 0 else 100, easing = StudioEaseOut),
         label = "tile_press"
     )
 
@@ -266,9 +274,11 @@ fun HahoButton(
 ) {
     val interactionSource = remember { MutableInteractionSource() }
     val isPressed by interactionSource.collectIsPressedAsState()
+    val reducedMotion = isReducedMotionEnabled()
+    val haptic = LocalHapticFeedback.current
     val scale by animateFloatAsState(
-        targetValue = if (isPressed && enabled) 0.97f else 1f,
-        animationSpec = tween(durationMillis = 120, easing = StudioEaseOut),
+        targetValue = if (isPressed && enabled && !reducedMotion) 0.968f else 1f,
+        animationSpec = tween(durationMillis = if (reducedMotion) 0 else 115, easing = StudioEaseOut),
         label = "btn_scale"
     )
     val bgColor = if (enabled) fillColor else DisabledFill
@@ -283,8 +293,8 @@ fun HahoButton(
     val effectiveBorderWidth = if (effectiveBorder == Color.Transparent) 0.dp else HahoTokens.OutlineStandard
     val effectiveLip = if (isDarkSolid || !enabled) 0.dp else shadowSize.coerceAtMost(3.dp)
     val pressOffset by animateDpAsState(
-        targetValue = if (isPressed && enabled && effectiveLip > 0.dp) effectiveLip - 1.dp else 0.dp,
-        animationSpec = tween(durationMillis = 100, easing = StudioEaseOut),
+        targetValue = if (isPressed && enabled && effectiveLip > 0.dp && !reducedMotion) effectiveLip - 1.dp else 0.dp,
+        animationSpec = tween(durationMillis = if (reducedMotion) 0 else 95, easing = StudioEaseOut),
         label = "btn_lip"
     )
 
@@ -312,7 +322,10 @@ fun HahoButton(
                 indication = null,
                 enabled = enabled,
                 role = Role.Button,
-                onClick = onClick
+                onClick = {
+                    haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                    onClick()
+                }
             )
             .padding(contentPadding),
         contentAlignment = Alignment.Center
@@ -367,9 +380,11 @@ fun HahoIconButton(
 ) {
     val interactionSource = remember { MutableInteractionSource() }
     val isPressed by interactionSource.collectIsPressedAsState()
+    val reducedMotion = isReducedMotionEnabled()
+    val haptic = LocalHapticFeedback.current
     val scale by animateFloatAsState(
-        targetValue = if (isPressed && enabled) 0.94f else 1f,
-        animationSpec = tween(durationMillis = 110, easing = StudioEaseOut),
+        targetValue = if (isPressed && enabled && !reducedMotion) 0.94f else 1f,
+        animationSpec = tween(durationMillis = if (reducedMotion) 0 else 110, easing = StudioEaseOut),
         label = "icon_scale"
     )
     val bgColor = if (enabled) fillColor else DisabledFill
@@ -393,7 +408,10 @@ fun HahoIconButton(
                 indication = null,
                 enabled = enabled,
                 role = Role.Button,
-                onClick = onClick
+                onClick = {
+                    haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                    onClick()
+                }
             ),
         contentAlignment = Alignment.Center
     ) {
@@ -419,9 +437,10 @@ fun HahoProgressBar(
     label: String? = null
 ) {
     val clamped = progress.coerceIn(0f, 1f)
+    val reducedMotion = isReducedMotionEnabled()
     val animatedProgress by animateFloatAsState(
         targetValue = clamped,
-        animationSpec = tween(durationMillis = 240, easing = StudioEaseOut),
+        animationSpec = tween(durationMillis = if (reducedMotion) 0 else 240, easing = StudioEaseOut),
         label = "progress_fill"
     )
 
@@ -434,6 +453,7 @@ fun HahoProgressBar(
             modifier = Modifier
                 .weight(1f)
                 .height(height)
+                .crayonTextureOverlay(alpha = 0.22f)
                 .semantics { contentDescription = "Capaian ${(clamped * 100).toInt()} persen" }
         ) {
             val radius = CornerRadius(size.height / 2f, size.height / 2f)

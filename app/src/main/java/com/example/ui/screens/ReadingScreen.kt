@@ -84,6 +84,8 @@ import com.example.ui.components.HahoStickerBadge
 import com.example.ui.components.HahoTile
 import com.example.ui.components.KomoMascot
 import com.example.ui.components.KomoPose
+import com.example.ui.components.PaperBuddy
+import com.example.ui.components.PaperCraftBuddy
 import com.example.ui.components.StorySceneBanner
 import com.example.ui.components.notebookDotBackground
 import com.example.ui.theme.FeedbackCorrectBg
@@ -182,6 +184,7 @@ fun ReadingScreen(
                             lesson.listenOnly -> "Menyimak"
                             state.subject == SubjectKey.BINGGRIS -> "Bahasa Inggris"
                             state.subject == SubjectKey.BARAB -> "Bahasa Arab"
+                            state.subject == SubjectKey.BAINA_YADAIK -> "Baina Yadaik"
                             else -> "Membaca"
                         },
                         fillColor = PastelSky,
@@ -313,8 +316,10 @@ private fun ReadingPassagePane(
 ) {
     var selectedVocab by remember(lesson.id) { mutableStateOf<VocabItem?>(lesson.vocabulary.firstOrNull()) }
     var revealed by remember(lesson.id) { mutableStateOf(false) }
+    var showTranslation by remember(lesson.id) { mutableStateOf(false) }
     var played by remember(lesson.id) { mutableStateOf(false) }
     val showText = !lesson.listenOnly || revealed
+    val hasTranslation = lesson.paragraphsId.isNotEmpty() || lesson.paragraphsLatin.isNotEmpty()
 
     HahoTile(
         fillColor = SurfaceWhite,
@@ -381,13 +386,43 @@ private fun ReadingPassagePane(
                 }
             }
 
-            if (showText) lesson.paragraphs.forEach { para ->
-                ScriptText(
-                    text = para,
-                    style = if (largeText) MaterialTheme.typography.bodyLarge.copy(fontSize = 18.sp, lineHeight = 29.sp)
-                    else MaterialTheme.typography.bodyLarge,
-                    color = InkPurple
-                )
+            if (showText) {
+                if (hasTranslation) {
+                    HahoButton(
+                        text = if (showTranslation) "Sembunyikan Arti" else "Lihat Arti & Cara Baca",
+                        onClick = { showTranslation = !showTranslation },
+                        fillColor = if (showTranslation) PastelButter else PastelSky,
+                        shadowSize = 2.dp,
+                        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 6.dp),
+                        modifier = Modifier.testTag("reading_toggle_translation")
+                    )
+                }
+                lesson.paragraphs.forEachIndexed { idx, para ->
+                    Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                        ScriptText(
+                            text = para,
+                            style = if (largeText) MaterialTheme.typography.bodyLarge.copy(fontSize = 18.sp, lineHeight = 29.sp)
+                            else MaterialTheme.typography.bodyLarge,
+                            color = InkPurple
+                        )
+                        if (showTranslation) {
+                            lesson.paragraphsLatin.getOrNull(idx)?.takeIf { it.isNotBlank() }?.let { latinLine ->
+                                Text(
+                                    text = latinLine,
+                                    style = MaterialTheme.typography.bodySmall.copy(fontStyle = androidx.compose.ui.text.font.FontStyle.Italic),
+                                    color = InkPurpleMuted
+                                )
+                            }
+                            lesson.paragraphsId.getOrNull(idx)?.takeIf { it.isNotBlank() }?.let { idLine ->
+                                Text(
+                                    text = idLine,
+                                    style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.Medium),
+                                    color = InkPurple
+                                )
+                            }
+                        }
+                    }
+                }
             }
 
             if (showText && lesson.vocabulary.isNotEmpty()) {
@@ -546,7 +581,7 @@ private fun ReadingCompleteView(
     Box(
         modifier = modifier
             .fillMaxSize()
-            .notebookDotBackground()
+            .notebookDotBackground(ruledLines = true, showMarginRule = true)
             .windowInsetsPadding(WindowInsets.safeDrawing)
             .verticalScroll(rememberScrollState())
             .padding(20.dp),
@@ -565,7 +600,12 @@ private fun ReadingCompleteView(
                 horizontalAlignment = Alignment.CenterHorizontally,
                 verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {
-                KomoMascot(pose = KomoPose.CHEERING, size = 120.dp, animate = true)
+                PaperCraftBuddy(
+                    buddy = PaperBuddy.PAPER_AIRPLANE,
+                    pose = KomoPose.CHEERING,
+                    size = 120.dp,
+                    animate = true
+                )
                 Text(
                     text = "Masyaallah, Pintar Membaca!",
                     style = MaterialTheme.typography.displayMedium,

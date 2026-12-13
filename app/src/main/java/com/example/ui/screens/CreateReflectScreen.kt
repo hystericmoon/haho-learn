@@ -85,6 +85,8 @@ import com.example.ui.components.HahoStickerBadge
 import com.example.ui.components.HahoTile
 import com.example.ui.components.KomoMascot
 import com.example.ui.components.KomoPose
+import com.example.ui.components.PaperBuddy
+import com.example.ui.components.PaperCraftBuddy
 import com.example.ui.components.notebookDotBackground
 import com.example.ui.theme.HahoTokens
 import com.example.ui.theme.InkPurple
@@ -1063,7 +1065,7 @@ private fun CreateSavedView(
     Box(
         modifier = modifier
             .fillMaxSize()
-            .notebookDotBackground()
+            .notebookDotBackground(ruledLines = true, showMarginRule = true)
             .windowInsetsPadding(WindowInsets.safeDrawing)
             .verticalScroll(rememberScrollState())
             .padding(20.dp),
@@ -1082,7 +1084,12 @@ private fun CreateSavedView(
                 horizontalAlignment = Alignment.CenterHorizontally,
                 verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {
-                KomoMascot(pose = KomoPose.CHEERING, size = 114.dp, animate = true)
+                PaperCraftBuddy(
+                    buddy = PaperBuddy.CRAYON_ROCKET,
+                    pose = KomoPose.CHEERING,
+                    size = 114.dp,
+                    animate = true
+                )
                 Text(
                     text = "Karyamu Sudah Tersimpan!",
                     style = MaterialTheme.typography.headlineLarge,

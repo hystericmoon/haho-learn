@@ -1,0 +1,1697 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Panduan Belajar Pesantren — Al-Arabiyyah Baina Yadaik Jilid 1</title>
+<style>
+  @page { size: A4; margin: 12mm; }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    color: #1d2236;
+    margin: 0;
+    padding: 16px;
+    background: #f5f6fa;
+    line-height: 1.45;
+  }
+  .toolbar {
+    max-width: 900px;
+    margin: 0 auto 14px;
+    padding: 12px 16px;
+    background: #17213a;
+    color: #fff;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+  .toolbar button {
+    background: #ffcb3c;
+    color: #17213a;
+    border: none;
+    border-radius: 999px;
+    padding: 9px 18px;
+    font-weight: 800;
+    cursor: pointer;
+    font-size: 14px;
+  }
+  .cover, .unit-page {
+    max-width: 900px;
+    margin: 0 auto 20px;
+    background: #fff;
+    border: 2px solid #2b2250;
+    border-radius: 16px;
+    padding: 20px 22px;
+  }
+  .unit-page { page-break-before: always; break-before: page; }
+  .cover h1 { margin: 0 0 6px; font-size: 24px; color: #17213a; }
+  .subtitle { color: #4b5070; margin: 0 0 14px; font-size: 14px; }
+  .routine-box {
+    background: #f8f5ec;
+    border: 2px solid #2b2250;
+    border-radius: 12px;
+    padding: 12px 14px;
+    margin-bottom: 14px;
+    font-size: 13px;
+  }
+  .routine-box h3 { margin: 0 0 6px; font-size: 15px; }
+  .routine-box ol { margin: 4px 0 0 18px; padding: 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 12px; }
+  th, td { border: 1px solid #d5d7e5; padding: 5px 8px; text-align: left; vertical-align: top; }
+  th { background: #edf0f9; font-weight: 700; }
+  .chk { text-align: center; width: 58px; font-weight: 700; }
+  .ar, .ar-title, .hiwar-ar, .tarkib-ar, .ar-inline {
+    font-family: "Geeza Pro", "Noto Naskh Arabic", "Amiri", "Traditional Arabic", serif;
+    direction: rtl;
+    unicode-bidi: isolate;
+  }
+  .ar { font-size: 17px; text-align: right; }
+  .ar-inline { font-size: 16px; display: inline-block; }
+  .unit-head {
+    border-bottom: 2px solid #2b2250;
+    padding-bottom: 8px;
+    margin-bottom: 12px;
+  }
+  .badge {
+    display: inline-block;
+    background: #e1f5eb;
+    color: #14533c;
+    border: 1px solid #14533c;
+    border-radius: 999px;
+    padding: 2px 10px;
+    font-size: 11px;
+    font-weight: 700;
+  }
+  .unit-titles {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    margin: 6px 0;
+  }
+  .unit-titles h3 { margin: 0; font-size: 18px; color: #17213a; }
+  .ar-title { margin: 0; font-size: 23px; color: #1f6f5b; }
+  .check-pills { display: flex; gap: 12px; font-size: 11px; color: #4b5070; flex-wrap: wrap; }
+  .two-col { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 12px; margin-bottom: 10px; }
+  .card {
+    border: 1.5px solid #cfd3e4;
+    border-radius: 10px;
+    padding: 10px 12px;
+    margin-bottom: 10px;
+    background: #fcfcfe;
+  }
+  .card h4 { margin: 0 0 8px; font-size: 13px; color: #2b2250; text-transform: uppercase; letter-spacing: 0.3px; }
+  .lat { font-style: italic; color: #525775; }
+  .tarkib-item { border-bottom: 1px dashed #dcdfec; padding: 5px 0; }
+  .tarkib-item:last-child { border-bottom: none; }
+  .tarkib-ar { font-size: 18px; color: #17213a; text-align: right; }
+  .tarkib-lat { font-size: 12px; margin-top: 2px; }
+  .tarkib-note { font-size: 11px; color: #525775; }
+  .hiwar-row { border-bottom: 1px solid #eceef6; padding: 4px 0; }
+  .hiwar-row:last-child { border-bottom: none; }
+  .hiwar-ar { font-size: 18px; text-align: right; color: #17213a; }
+  .spk { font-weight: 700; color: #1f6f5b; }
+  .hiwar-lat { font-size: 11px; font-style: italic; color: #5a6080; }
+  .hiwar-id { font-size: 12px; color: #1d2236; }
+  .quiz-list { margin: 0; padding-left: 18px; font-size: 12px; }
+  .quiz-list li { margin-bottom: 6px; }
+  .q-opts { margin-top: 2px; }
+  .opt { margin-right: 10px; display: inline-block; }
+  .write-line { margin-top: 4px; color: #5a6080; font-size: 11px; }
+  .answer-strip {
+    margin-top: 8px;
+    padding-top: 6px;
+    border-top: 1px dashed #b9bfd8;
+    font-size: 11px;
+    color: #3f4463;
+  }
+  @media print {
+    body { background: #fff; padding: 0; }
+    .toolbar { display: none; }
+    .cover, .unit-page { border: none; border-radius: 0; padding: 0; margin: 0; max-width: none; }
+  }
+</style>
+</head>
+<body>
+<div class="toolbar">
+  <div><b>Buku Pendamping Pesantren — Al-Arabiyyah Baina Yadaik Jilid 1 (Unit 1–16)</b><br><small>Pasangan resmi materi tablet di Haho Learn. Siap cetak A4!</small></div>
+  <button onclick="window.print()">Cetak / Simpan PDF</button>
+</div>
+
+<section class="cover">
+  <h1>Panduan Belajar Pesantren: Al-Arabiyyah Baina Yadaik (Jilid 1)</h1>
+  <p class="subtitle">Untuk semua usia — pasangan belajar di Tablet Haho Learn (saat liburan) &amp; catatan ringkas di asrama pesantren.</p>
+
+  <div class="routine-box">
+    <h3>Pola Belajar Harian 25 Menit (Liburan 2 Pekan = Kuasai Wahdah 1–8)</h3>
+    <ol>
+      <li><b>10 menit di Tablet (Haho Learn → Baina Yadaik):</b> Latihan kosakata &amp; pola kalimat hingga lulus 3 bintang.</li>
+      <li><b>10 menit Baca Hiwar:</b> Baca percakapan dengan harakat, gunakan tombol <i>Lihat Arti &amp; Cara Baca</i> bila perlu, lalu baca keras.</li>
+      <li><b>5 menit di Kertas ini:</b> Kerjakan latihan mandiri di bawah halaman unit, lalu bawa bundel kertas ini kembali ke pesantren untuk <i>muthala'ah</i> malam!</li>
+    </ol>
+  </div>
+
+  <table>
+    <thead>
+      <tr><th>Unit</th><th>Judul Arab</th><th>Topik</th><th>Target</th><th>Tablet</th><th>Hiwar</th><th>Kertas</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Wahdah 1</td><td class='ar'>التَّحِيَّةُ وَالتَّعَارُفُ</td><td>Salam dan Perkenalan</td><td>Liburan (2 Pekan)</td><td class='chk'>[ ]</td><td class='chk'>[ ]</td><td class='chk'>[ ]</td></tr>
+<tr><td>Wahdah 2</td><td class='ar'>الْأُسْرَةُ</td><td>Keluarga</td><td>Liburan (2 Pekan)</td><td class='chk'>[ ]</td><td class='chk'>[ ]</td><td class='chk'>[ ]</td></tr>
+<tr><td>Wahdah 3</td><td class='ar'>السَّكَنُ</td><td>Tempat Tinggal</td><td>Liburan (2 Pekan)</td><td class='chk'>[ ]</td><td class='chk'>[ ]</td><td class='chk'>[ ]</td></tr>
+<tr><td>Wahdah 4</td><td class='ar'>الْحَيَاةُ الْيَوْمِيَّةُ</td><td>Kehidupan Sehari-hari</td><td>Liburan (2 Pekan)</td><td class='chk'>[ ]</td><td class='chk'>[ ]</td><td class='chk'>[ ]</td></tr>
+<tr><td>Wahdah 5</td><td class='ar'>الطَّعَامُ وَالشَّرَابُ</td><td>Makanan dan Minuman</td><td>Liburan (2 Pekan)</td><td class='chk'>[ ]</td><td class='chk'>[ ]</td><td class='chk'>[ ]</td></tr>
+<tr><td>Wahdah 6</td><td class='ar'>الصَّلَاةُ</td><td>Shalat</td><td>Liburan (2 Pekan)</td><td class='chk'>[ ]</td><td class='chk'>[ ]</td><td class='chk'>[ ]</td></tr>
+<tr><td>Wahdah 7</td><td class='ar'>الدِّرَاسَةُ</td><td>Belajar dan Sekolah</td><td>Liburan (2 Pekan)</td><td class='chk'>[ ]</td><td class='chk'>[ ]</td><td class='chk'>[ ]</td></tr>
+<tr><td>Wahdah 8</td><td class='ar'>الْعَمَلُ</td><td>Pekerjaan dan Profesi</td><td>Liburan (2 Pekan)</td><td class='chk'>[ ]</td><td class='chk'>[ ]</td><td class='chk'>[ ]</td></tr>
+<tr><td>Wahdah 9</td><td class='ar'>التَّسَوُّقُ</td><td>Belanja dan Pasar</td><td>Semester 2</td><td class='chk'>[ ]</td><td class='chk'>[ ]</td><td class='chk'>[ ]</td></tr>
+<tr><td>Wahdah 10</td><td class='ar'>الْجَوُّ</td><td>Cuaca dan Musim</td><td>Semester 2</td><td class='chk'>[ ]</td><td class='chk'>[ ]</td><td class='chk'>[ ]</td></tr>
+<tr><td>Wahdah 11</td><td class='ar'>النَّاسُ وَالْأَمَاكِنُ</td><td>Orang dan Tempat</td><td>Semester 2</td><td class='chk'>[ ]</td><td class='chk'>[ ]</td><td class='chk'>[ ]</td></tr>
+<tr><td>Wahdah 12</td><td class='ar'>الْهِوَايَاتُ</td><td>Hobi dan Waktu Luang</td><td>Semester 2</td><td class='chk'>[ ]</td><td class='chk'>[ ]</td><td class='chk'>[ ]</td></tr>
+<tr><td>Wahdah 13</td><td class='ar'>السَّفَرُ</td><td>Perjalanan</td><td>Semester 2</td><td class='chk'>[ ]</td><td class='chk'>[ ]</td><td class='chk'>[ ]</td></tr>
+<tr><td>Wahdah 14</td><td class='ar'>الْحَجُّ وَالْعُمْرَةُ</td><td>Haji dan Umrah</td><td>Semester 2</td><td class='chk'>[ ]</td><td class='chk'>[ ]</td><td class='chk'>[ ]</td></tr>
+<tr><td>Wahdah 15</td><td class='ar'>الصِّحَّةُ</td><td>Kesehatan</td><td>Semester 2</td><td class='chk'>[ ]</td><td class='chk'>[ ]</td><td class='chk'>[ ]</td></tr>
+<tr><td>Wahdah 16</td><td class='ar'>الْعُطْلَةُ</td><td>Liburan</td><td>Semester 2</td><td class='chk'>[ ]</td><td class='chk'>[ ]</td><td class='chk'>[ ]</td></tr>
+    </tbody>
+  </table>
+</section>
+
+
+<section class='unit-page'>
+  <header class='unit-head'>
+    <span class='badge'>Bagian 1 (Liburan 2 Pekan) • Wahdah 1</span>
+    <div class='unit-titles'>
+      <h2 class='ar-title'>التَّحِيَّةُ وَالتَّعَارُفُ</h2>
+      <h3>Unit 1: Salam dan Perkenalan</h3>
+    </div>
+    <div class='check-pills'>
+      <span>[ ] Belajar di Tablet</span>
+      <span>[ ] Hafal Kosakata</span>
+      <span>[ ] Lulus Kuis Kertas</span>
+    </div>
+  </header>
+
+  <div class='two-col'>
+    <div class='card'>
+      <h4>1. Kosakata Inti (Mufradat)</h4>
+      <table class='vocab-table'>
+        <thead><tr><th>Arab</th><th>Cara Baca</th><th>Arti Indonesia</th></tr></thead>
+        <tbody><tr><td class='ar'>السَّلَامُ عَلَيْكُمْ</td><td class='lat'>as-salaamu &#x27;alaikum</td><td>Semoga keselamatan tercurah atasmu</td></tr>
+<tr><td class='ar'>اِسْمِيْ</td><td class='lat'>ismii</td><td>Namaku</td></tr>
+<tr><td class='ar'>أَهْلًا وَسَهْلًا</td><td class='lat'>ahlan wa sahlan</td><td>Selamat datang</td></tr>
+<tr><td class='ar'>مِنْ أَيْنَ</td><td class='lat'>min aina</td><td>Dari mana</td></tr>
+<tr><td class='ar'>جِنْسِيَّةٌ</td><td class='lat'>jinsiyyatun</td><td>Kebangsaan / kewarganegaraan</td></tr>
+<tr><td class='ar'>بِخَيْرٍ وَالْحَمْدُ لِلّٰهِ</td><td class='lat'>bikhairin walhamdulillaah</td><td>Baik, segala puji bagi Allah</td></tr>
+<tr><td class='ar'>صَدِيْقٌ / صَدِيْقَةٌ</td><td class='lat'>shadiiqun / shadiiqatun</td><td>Teman (lk / pr)</td></tr>
+<tr><td class='ar'>مَعَ السَّلَامَةِ</td><td class='lat'>ma&#x27;as-salaamah</td><td>Semoga selamat / sampai jumpa</td></tr></tbody>
+      </table>
+    </div>
+    <div class='card'>
+      <h4>2. Pola Kalimat (Tarkib)</h4>
+      <div class='tarkib-item'>
+          <div class='tarkib-ar'>أَنَا / أَنْتَ / أَنْتِ / هُوَ / هِيَ</div>
+          <div class='tarkib-lat'>anaa / anta / anti / huwa / hiya — <strong>Saya / kamu (lk) / kamu (pr) / dia (lk) / dia (pr)</strong></div>
+          <div class='tarkib-note'>Tip: Gunakan أَنْتَ untuk laki-laki dan أَنْتِ untuk perempuan.</div>
+        </div>
+<div class='tarkib-item'>
+          <div class='tarkib-ar'>هٰذَا أَخِي / هٰذِهِ أُخْتِي</div>
+          <div class='tarkib-lat'>haadzaa akhii / haadzihi ukhtii — <strong>Ini saudaraku (lk) / Ini saudariku (pr)</strong></div>
+          <div class='tarkib-note'>Tip: هٰذَا untuk kata laki-laki (tanpa ة), هٰذِهِ untuk perempuan.</div>
+        </div>
+<div class='tarkib-item'>
+          <div class='tarkib-ar'>مَا اسْمُكَ؟ / مَا اسْمُكِ؟</div>
+          <div class='tarkib-lat'>masmuka? / masmuki? — <strong>Siapa namamu? (lk / pr)</strong></div>
+          <div class='tarkib-note'>Tip: Akhiran -كَ untuk laki-laki, akhiran -كِ untuk perempuan.</div>
+        </div>
+<div class='tarkib-item'>
+          <div class='tarkib-ar'>مِنْ أَيْنَ أَنْتَ؟ أَنَا مِنْ إِنْدُوْنِيْسِيَا</div>
+          <div class='tarkib-lat'>min aina anta? anaa min Induunisiya — <strong>Dari mana asalmu? Saya dari Indonesia</strong></div>
+          <div class='tarkib-note'>Tip: Kata tanya مِنْ أَيْنَ menanyakan asal negara atau kota.</div>
+        </div>
+    </div>
+  </div>
+
+  <div class='card hiwar-card'>
+    <h4>3. Percakapan (Hiwar) — Baca Keras & Pahami Artinya</h4>
+    <div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>خَالِدٌ:</span> السَّلَامُ عَلَيْكُمْ.</div>
+          <div class='hiwar-lat'>Khaalid: As-salaamu &#x27;alaikum.</div>
+          <div class='hiwar-id'>Khalid: Semoga keselamatan tercurah atasmu.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>خَلِيْلٌ:</span> وَعَلَيْكُمُ السَّلَامُ.</div>
+          <div class='hiwar-lat'>Khaliil: Wa &#x27;alaikumus-salaam.</div>
+          <div class='hiwar-id'>Khalil: Dan atasmu keselamatan.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>خَالِدٌ:</span> اِسْمِيْ خَالِدٌ، مَا اسْمُكَ؟</div>
+          <div class='hiwar-lat'>Khaalid: Ismii Khaalid, masmuka?</div>
+          <div class='hiwar-id'>Khalid: Namaku Khalid, siapa namamu?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>خَلِيْلٌ:</span> اِسْمِيْ خَلِيْلٌ. كَيْفَ حَالُكَ؟</div>
+          <div class='hiwar-lat'>Khaliil: Ismii Khaliil. Kaifa haaluka?</div>
+          <div class='hiwar-id'>Khalil: Namaku Khalil. Bagaimana kabarmu?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>خَالِدٌ:</span> بِخَيْرٍ، وَالْحَمْدُ لِلّٰهِ. مِنْ أَيْنَ أَنْتَ؟</div>
+          <div class='hiwar-lat'>Khaalid: Bikhairin, walhamdulillaah. Min aina anta?</div>
+          <div class='hiwar-id'>Khalid: Baik, segala puji bagi Allah. Dari mana asalmu?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>خَلِيْلٌ:</span> أَنَا مِنْ إِنْدُوْنِيْسِيَا. أَنَا إِنْدُوْنِيْسِيٌّ. وَأَنْتَ؟</div>
+          <div class='hiwar-lat'>Khaliil: Anaa min Induunisiya. Anaa Induuniisiyyun. Wa anta?</div>
+          <div class='hiwar-id'>Khalil: Saya dari Indonesia. Saya orang Indonesia. Dan kamu?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>خَالِدٌ:</span> أَنَا مِنْ مَالِيْزِيَا. أَهْلًا وَسَهْلًا يَا خَلِيْلُ!</div>
+          <div class='hiwar-lat'>Khaalid: Anaa min Maaliiziyaa. Ahlan wa sahlan yaa Khaliil!</div>
+          <div class='hiwar-id'>Khalid: Saya dari Malaysia. Selamat datang, wahai Khalil!</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>خَلِيْلٌ:</span> أَهْلًا بِكَ يَا أَخِيْ!</div>
+          <div class='hiwar-lat'>Khaliil: Ahlan bika yaa akhii!</div>
+          <div class='hiwar-id'>Khalil: Senang bertemu denganmu, wahai saudaraku!</div>
+        </div>
+  </div>
+
+  <div class='card quiz-card'>
+    <h4>4. Latihan Mandiri Asrama (Tutup Bagian Atas Dulu!)</h4>
+    <ol class='quiz-list'><li><div class='q-prompt'>Kamu ingin bertanya &quot;Siapa namamu?&quot; kepada teman laki-laki. Pilih kalimat yang tepat!</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>مَا اسْمُكَ؟</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>مَا اسْمُكِ؟</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>مِنْ أَيْنَ أَنْتَ؟</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>كَيْفَ حَالُكِ؟</span></span></div></li><li><div class='q-prompt'>Kamu bertanya kepada teman perempuan, &quot;Siapa namamu?&quot;. Mana kalimat yang benar?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>مَا اسْمُكِ؟</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>مَا اسْمُكَ؟</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>مَنْ هُوَ؟</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>هٰذَا أَخِيْ</span></span></div></li><li><div class='q-prompt'>Kata tunjuk yang tepat untuk menunjuk teman laki-laki (هٰذَا atau هٰذِهِ) dalam kalimat &quot;... صَدِيْقِيْ زَيْدٌ&quot; adalah ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>هٰذَا</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>هٰذِهِ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>هِيَ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>أَنْتِ</span></span></div></li><li><div class='q-prompt'>Lengkapi kalimat perkenalan: &quot;... صَدِيْقَتِيْ مَرْيَمُ&quot;</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>هٰذِهِ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>هٰذَا</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>هُوَ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>أَنْتَ</span></span></div></li><li><div class='q-prompt'>Apa arti kalimat &quot;مِنْ أَيْنَ أَنْتَ؟&quot;</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Dari mana asalmu?</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Siapa namamu?</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Bagaimana kabarmu?</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Siapa dia?</span></span></div></li><li><div class='q-prompt'>Jika teman berkata &quot;أَهْلًا وَسَهْلًا&quot;, jawaban yang paling tepat adalah ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>أَهْلًا بِكَ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>مَعَ السَّلَامَةِ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>مِنْ أَيْنَ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>لَا شُكْرَ</span></span></div></li></ol>
+    <div class='answer-strip'><b>Kunci Jawaban Unit 1:</b> <b>1.</b> A (<span class='ar-inline'>مَا اسْمُكَ؟</span>) &nbsp;|&nbsp; <b>2.</b> A (<span class='ar-inline'>مَا اسْمُكِ؟</span>) &nbsp;|&nbsp; <b>3.</b> A (<span class='ar-inline'>هٰذَا</span>) &nbsp;|&nbsp; <b>4.</b> A (<span class='ar-inline'>هٰذِهِ</span>) &nbsp;|&nbsp; <b>5.</b> A (<span class='ar-inline'>Dari mana asalmu?</span>) &nbsp;|&nbsp; <b>6.</b> A (<span class='ar-inline'>أَهْلًا بِكَ</span>)</div>
+  </div>
+</section>
+
+
+<section class='unit-page'>
+  <header class='unit-head'>
+    <span class='badge'>Bagian 1 (Liburan 2 Pekan) • Wahdah 2</span>
+    <div class='unit-titles'>
+      <h2 class='ar-title'>الْأُسْرَةُ</h2>
+      <h3>Unit 2: Keluarga</h3>
+    </div>
+    <div class='check-pills'>
+      <span>[ ] Belajar di Tablet</span>
+      <span>[ ] Hafal Kosakata</span>
+      <span>[ ] Lulus Kuis Kertas</span>
+    </div>
+  </header>
+
+  <div class='two-col'>
+    <div class='card'>
+      <h4>1. Kosakata Inti (Mufradat)</h4>
+      <table class='vocab-table'>
+        <thead><tr><th>Arab</th><th>Cara Baca</th><th>Arti Indonesia</th></tr></thead>
+        <tbody><tr><td class='ar'>أُسْرَةٌ</td><td class='lat'>usratun</td><td>Keluarga</td></tr>
+<tr><td class='ar'>أَبٌ / وَالِدٌ</td><td class='lat'>abun / waalidun</td><td>Ayah</td></tr>
+<tr><td class='ar'>أُمٌّ / وَالِدَةٌ</td><td class='lat'>ummun / waalidatun</td><td>Ibu</td></tr>
+<tr><td class='ar'>أَخٌ / أُخْتٌ</td><td class='lat'>akhun / ukhtun</td><td>Saudara laki-laki / Saudari perempuan</td></tr>
+<tr><td class='ar'>جَدٌّ / جَدَّةٌ</td><td class='lat'>jaddun / jaddatun</td><td>Kakek / Nenek</td></tr>
+<tr><td class='ar'>عَمٌّ / عَمَّةٌ</td><td class='lat'>&#x27;ammun / &#x27;ammatun</td><td>Paman / Bibi (dari pihak ayah)</td></tr>
+<tr><td class='ar'>اِبْنٌ / بِنْتٌ</td><td class='lat'>ibnun / bintun</td><td>Anak laki-laki / Anak perempuan</td></tr>
+<tr><td class='ar'>شَجَرَةُ الْأُسْرَةِ</td><td class='lat'>syajaratul usrah</td><td>Pohon keluarga</td></tr></tbody>
+      </table>
+    </div>
+    <div class='card'>
+      <h4>2. Pola Kalimat (Tarkib)</h4>
+      <div class='tarkib-item'>
+          <div class='tarkib-ar'>مَنْ هٰذَا؟ هٰذَا وَالِدِيْ / أَبِيْ</div>
+          <div class='tarkib-lat'>man haadzaa? haadzaa waalidii / abii — <strong>Siapa ini? Ini ayahku</strong></div>
+          <div class='tarkib-note'>Tip: Kata tanya مَنْ digunakan khusus untuk menanyakan orang.</div>
+        </div>
+<div class='tarkib-item'>
+          <div class='tarkib-ar'>مَنْ هٰذِهِ؟ هٰذِهِ وَالِدَتِيْ / أُمِّيْ</div>
+          <div class='tarkib-lat'>man haadzihi? haadzihi waalidatii / ummii — <strong>Siapa ini? Ini ibuku</strong></div>
+          <div class='tarkib-note'>Tip: Akhiran -يْ (ya sukun) menyatakan milikku (ayahku, ibuku).</div>
+        </div>
+<div class='tarkib-item'>
+          <div class='tarkib-ar'>اَلْأَبُ، اَلْأُمُّ، اَلْجَدُّ، اَلْجَدَّةُ</div>
+          <div class='tarkib-lat'>al-ab, al-umm, al-jadd, al-jaddah — <strong>Ayah, ibu, kakek, nenek</strong></div>
+          <div class='tarkib-note'>Tip: Perhatikan huruf ة (ta marbuthah) untuk anggota keluarga perempuan.</div>
+        </div>
+<div class='tarkib-item'>
+          <div class='tarkib-ar'>سِتَّةٌ - سَبْعَةٌ - ثَمَانِيَةٌ - تِسْعَةٌ - عَشَرَةٌ</div>
+          <div class='tarkib-lat'>sittah - sab&#x27;ah - tsamaaniyah - tis&#x27;ah - &#x27;asyarah — <strong>Enam - tujuh - delapan - sembilan - sepuluh</strong></div>
+          <div class='tarkib-note'>Tip: Lanjutan hitungan angka 6 sampai 10 dari Unit 2.</div>
+        </div>
+    </div>
+  </div>
+
+  <div class='card hiwar-card'>
+    <h4>3. Percakapan (Hiwar) — Baca Keras & Pahami Artinya</h4>
+    <div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>عَلِيٌّ:</span> السَّلَامُ عَلَيْكُمْ يَا عَمَّارُ.</div>
+          <div class='hiwar-lat'>&#x27;Aliyyun: As-salaamu &#x27;alaikum yaa &#x27;Ammaaru.</div>
+          <div class='hiwar-id'>Ali: Semoga keselamatan tercurah atasmu, wahai Ammar.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>عَمَّارٌ:</span> وَعَلَيْكُمُ السَّلَامُ يَا عَلِيُّ.</div>
+          <div class='hiwar-lat'>&#x27;Ammaarun: Wa &#x27;alaikumus-salaam yaa &#x27;Aliyyu.</div>
+          <div class='hiwar-id'>Ammar: Dan atasmu keselamatan, wahai Ali.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>عَلِيٌّ:</span> هٰذِهِ صُوْرَةُ أُسْرَتِيْ.</div>
+          <div class='hiwar-lat'>&#x27;Aliyyun: Haadzihi shuuratu usratii.</div>
+          <div class='hiwar-id'>Ali: Ini foto keluargaku.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>عَمَّارٌ:</span> مَا شَاءَ اللّٰهُ! مَنْ هٰذَا؟</div>
+          <div class='hiwar-lat'>&#x27;Ammaarun: Maasyaa-Allaah! Man haadzaa?</div>
+          <div class='hiwar-id'>Ammar: Masyaallah! Siapa ini?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>عَلِيٌّ:</span> هٰذَا وَالِدِيْ عَدْنَانُ، هُوَ مُهَنْدِسٌ.</div>
+          <div class='hiwar-lat'>&#x27;Aliyyun: Haadzaa waalidii &#x27;Adnaanu, huwa muhandisun.</div>
+          <div class='hiwar-id'>Ali: Ini ayahku Adnan, beliau seorang insinyur.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>عَمَّارٌ:</span> وَمَنْ هٰذِهِ؟</div>
+          <div class='hiwar-lat'>&#x27;Ammaarun: Wa man haadzihi?</div>
+          <div class='hiwar-id'>Ammar: Dan siapa ini?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>عَلِيٌّ:</span> هٰذِهِ وَالِدَتِيْ سَعِيْدَةُ، هِيَ طَبِيْبَةٌ. وَهٰذَا جَدِّيْ وَهٰذِهِ جَدَّتِيْ.</div>
+          <div class='hiwar-lat'>&#x27;Aliyyun: Haadzihi waalidatii Sa&#x27;iidatu, hiya thabiibatun. Wa haadzaa jaddii wa haadzihi jaddatii.</div>
+          <div class='hiwar-id'>Ali: Ini ibuku Saidah, beliau seorang dokter. Dan ini kakekku serta ini nenekku.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>عَمَّارٌ:</span> بَارَكَ اللّٰهُ فِيْ أُسْرَتِكَ يَا عَلِيُّ!</div>
+          <div class='hiwar-lat'>&#x27;Ammaarun: Baarakallaahu fii usratika yaa &#x27;Aliyyu!</div>
+          <div class='hiwar-id'>Ammar: Semoga Allah memberkahi keluargamu, wahai Ali!</div>
+        </div>
+  </div>
+
+  <div class='card quiz-card'>
+    <h4>4. Latihan Mandiri Asrama (Tutup Bagian Atas Dulu!)</h4>
+    <ol class='quiz-list'><li><div class='q-prompt'>Apa arti kata أُسْرَةٌ?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Keluarga</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Rumah</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Sekolah</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Masjid</span></span></div></li><li><div class='q-prompt'>Kata tanya yang tepat untuk menanyakan orang (&quot;Siapa ini?&quot;) adalah ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>مَنْ هٰذَا؟</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>مَا هٰذَا؟</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>أَيْنَ هٰذَا؟</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>كَمْ هٰذَا؟</span></span></div></li><li><div class='q-prompt'>Arti dari &quot;هٰذَا جَدِّيْ&quot; adalah ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Ini kakekku</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Ini nenekku</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Ini pamanku</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Ini ayahku</span></span></div></li><li><div class='q-prompt'>Untuk menyebut &quot;saudari perempuanku&quot;, kata yang benar adalah ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>أُخْتِيْ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>أَخِيْ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>ابْنِيْ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>عَمِّيْ</span></span></div></li><li><div class='q-prompt'>Kata ganti sambung yang tepat untuk &quot;ibumu (laki-laki)&quot; adalah ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>أُمُّكَ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>أُمُّكِ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>أُمِّيْ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>أُمُّهُ</span></span></div></li><li><div class='q-prompt'>Manakah pasangan ayah dan ibu dalam bahasa Arab?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>أَبٌ وَأُمٌّ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>جَدٌّ وَعَمٌّ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>أَخٌ وَابْنٌ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>صَدِيْقٌ وَطَالِبٌ</span></span></div></li></ol>
+    <div class='answer-strip'><b>Kunci Jawaban Unit 2:</b> <b>1.</b> A (<span class='ar-inline'>Keluarga</span>) &nbsp;|&nbsp; <b>2.</b> A (<span class='ar-inline'>مَنْ هٰذَا؟</span>) &nbsp;|&nbsp; <b>3.</b> A (<span class='ar-inline'>Ini kakekku</span>) &nbsp;|&nbsp; <b>4.</b> A (<span class='ar-inline'>أُخْتِيْ</span>) &nbsp;|&nbsp; <b>5.</b> A (<span class='ar-inline'>أُمُّكَ</span>) &nbsp;|&nbsp; <b>6.</b> A (<span class='ar-inline'>أَبٌ وَأُمٌّ</span>)</div>
+  </div>
+</section>
+
+
+<section class='unit-page'>
+  <header class='unit-head'>
+    <span class='badge'>Bagian 1 (Liburan 2 Pekan) • Wahdah 3</span>
+    <div class='unit-titles'>
+      <h2 class='ar-title'>السَّكَنُ</h2>
+      <h3>Unit 3: Tempat Tinggal</h3>
+    </div>
+    <div class='check-pills'>
+      <span>[ ] Belajar di Tablet</span>
+      <span>[ ] Hafal Kosakata</span>
+      <span>[ ] Lulus Kuis Kertas</span>
+    </div>
+  </header>
+
+  <div class='two-col'>
+    <div class='card'>
+      <h4>1. Kosakata Inti (Mufradat)</h4>
+      <table class='vocab-table'>
+        <thead><tr><th>Arab</th><th>Cara Baca</th><th>Arti Indonesia</th></tr></thead>
+        <tbody><tr><td class='ar'>بَيْتٌ</td><td class='lat'>baitun</td><td>Rumah</td></tr>
+<tr><td class='ar'>شَقَّةٌ</td><td class='lat'>syaqqatun</td><td>Apartemen / rumah susun</td></tr>
+<tr><td class='ar'>غُرْفَةُ النَّوْمِ</td><td class='lat'>ghurfatun naum</td><td>Kamar tidur</td></tr>
+<tr><td class='ar'>غُرْفَةُ الْجُلُوْسِ</td><td class='lat'>ghurfatul juluus</td><td>Ruang tamu / ruang keluarga</td></tr>
+<tr><td class='ar'>مَطْبَخٌ</td><td class='lat'>mathbakhun</td><td>Dapur</td></tr>
+<tr><td class='ar'>حَمَّامٌ</td><td class='lat'>hammaamun</td><td>Kamar mandi</td></tr>
+<tr><td class='ar'>سَرِيْرٌ</td><td class='lat'>sariirun</td><td>Tempat tidur / ranjang</td></tr>
+<tr><td class='ar'>حَيٌّ</td><td class='lat'>hayyun</td><td>Kawasan / lingkungan tempat tinggal</td></tr></tbody>
+      </table>
+    </div>
+    <div class='card'>
+      <h4>2. Pola Kalimat (Tarkib)</h4>
+      <div class='tarkib-item'>
+          <div class='tarkib-ar'>أَيْنَ تَسْكُنُ؟ أَسْكُنُ فِيْ حَيِّ الْمَطَارِ</div>
+          <div class='tarkib-lat'>aina taskunu? askunu fii hayyil mathaar — <strong>Di mana kamu tinggal? Saya tinggal di kawasan bandara</strong></div>
+          <div class='tarkib-note'>Tip: Fi&#x27;il mudhari&#x27;: تَسْكُنُ (kamu tinggal), أَسْكُنُ (saya tinggal).</div>
+        </div>
+<div class='tarkib-item'>
+          <div class='tarkib-ar'>هَلْ تَسْكُنُ فِيْ بَيْتٍ أَمْ فِيْ شَقَّةٍ؟</div>
+          <div class='tarkib-lat'>hal taskunu fii baitin am fii syaqqatin? — <strong>Apakah kamu tinggal di rumah atau di apartemen?</strong></div>
+          <div class='tarkib-note'>Tip: Kata أَمْ dipakai dalam kalimat tanya هَلْ untuk pilihan &quot;atau&quot;.</div>
+        </div>
+<div class='tarkib-item'>
+          <div class='tarkib-ar'>فِي / عَلَى / أَمَامَ / خَلْفَ</div>
+          <div class='tarkib-lat'>fii / &#x27;alaa / amaama / khalfa — <strong>Di dalam / di atas / di depan / di belakang</strong></div>
+          <div class='tarkib-note'>Tip: Setelah kata depan فِيْ atau عَلَى, akhiran kata benda berharakat kasrah.</div>
+        </div>
+    </div>
+  </div>
+
+  <div class='card hiwar-card'>
+    <h4>3. Percakapan (Hiwar) — Baca Keras & Pahami Artinya</h4>
+    <div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>أَحْمَدُ:</span> السَّلَامُ عَلَيْكُمْ يَا حَسَنُ. أَيْنَ تَسْكُنُ؟</div>
+          <div class='hiwar-lat'>Ahmadu: As-salaamu &#x27;alaikum yaa Hasanu. Aina taskunu?</div>
+          <div class='hiwar-id'>Ahmad: Assalamu&#x27;alaikum, wahai Hasan. Di mana kamu tinggal?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>حَسَنٌ:</span> وَعَلَيْكُمُ السَّلَامُ. أَسْكُنُ فِيْ حَيِّ الْجَامِعَةِ.</div>
+          <div class='hiwar-lat'>Hasanu: Wa &#x27;alaikumus-salaam. Askunu fii hayyil jaami&#x27;ah.</div>
+          <div class='hiwar-id'>Hasan: Wa&#x27;alaikumussalam. Saya tinggal di kawasan universitas.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>أَحْمَدُ:</span> هَلْ تَسْكُنُ فِيْ بَيْتٍ؟</div>
+          <div class='hiwar-lat'>Ahmadu: Hal taskunu fii baitin?</div>
+          <div class='hiwar-id'>Ahmad: Apakah kamu tinggal di sebuah rumah?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>حَسَنٌ:</span> نَعَمْ، أَسْكُنُ فِيْ بَيْتٍ جَمِيْلٍ. وَأَيْنَ تَسْكُنُ أَنْتَ؟</div>
+          <div class='hiwar-lat'>Hasanu: Na&#x27;am, askunu fii baitin jamiilin. Wa aina taskunu anta?</div>
+          <div class='hiwar-id'>Hasan: Ya, saya tinggal di rumah yang bagus. Dan di mana kamu tinggal?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>أَحْمَدُ:</span> أَسْكُنُ فِيْ شَقَّةٍ فِي الدَّوْرِ الثَّالِثِ.</div>
+          <div class='hiwar-lat'>Ahmadu: Askunu fii syaqqatin fid-daurits-tsaalits.</div>
+          <div class='hiwar-id'>Ahmad: Saya tinggal di apartemen di lantai tiga.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>حَسَنٌ:</span> كَمْ غُرْفَةً فِي الشَّقَّةِ؟</div>
+          <div class='hiwar-lat'>Hasanu: Kam ghurfatan fisy-syaqqah?</div>
+          <div class='hiwar-id'>Hasan: Ada berapa kamar di apartemen itu?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>أَحْمَدُ:</span> فِي الشَّقَّةِ ثَلَاثُ غُرَفٍ، وَمَطْبَخٌ، وَحَمَّامٌ.</div>
+          <div class='hiwar-lat'>Ahmadu: Fisy-syaqqati tsalaatsu ghurafin, wa mathbakhun, wa hammaamun.</div>
+          <div class='hiwar-id'>Ahmad: Di apartemen ada tiga kamar, sebuah dapur, dan kamar mandi.</div>
+        </div>
+  </div>
+
+  <div class='card quiz-card'>
+    <h4>4. Latihan Mandiri Asrama (Tutup Bagian Atas Dulu!)</h4>
+    <ol class='quiz-list'><li><div class='q-prompt'>Apa arti kata بَيْتٌ?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Rumah</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Apartemen</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Kamar</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Sekolah</span></span></div></li><li><div class='q-prompt'>Ruangan tempat kita tidur disebut ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>غُرْفَةُ النَّوْمِ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>غُرْفَةُ الْجُلُوْسِ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>الْمَطْبَخُ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>الْحَمَّامُ</span></span></div></li><li><div class='q-prompt'>Ruangan tempat menerima tamu atau duduk bersama keluarga disebut ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>غُرْفَةُ الْجُلُوْسِ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>غُرْفَةُ النَّوْمِ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>الْمَطْبَخُ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>الْحَمَّامُ</span></span></div></li><li><div class='q-prompt'>Apa arti kata سَرِيْرٌ?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Tempat tidur / ranjang</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Meja</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Lemari</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Karpet</span></span></div></li><li><div class='q-prompt'>Kata tanya untuk menanyakan jumlah (&quot;berapa&quot;) adalah ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>كَمْ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>مَنْ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>أَيْنَ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>هَلْ</span></span></div></li><li><div class='q-prompt'>Lengkapi jawaban: &quot;أَيْنَ تَسْكُنُ؟&quot; -&gt; &quot;... فِيْ بَيْتٍ جَمِيْلٍ&quot;</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>أَسْكُنُ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>تَسْكُنُ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>يَسْكُنُ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>نَسْكُنُ</span></span></div></li></ol>
+    <div class='answer-strip'><b>Kunci Jawaban Unit 3:</b> <b>1.</b> A (<span class='ar-inline'>Rumah</span>) &nbsp;|&nbsp; <b>2.</b> A (<span class='ar-inline'>غُرْفَةُ النَّوْمِ</span>) &nbsp;|&nbsp; <b>3.</b> A (<span class='ar-inline'>غُرْفَةُ الْجُلُوْسِ</span>) &nbsp;|&nbsp; <b>4.</b> A (<span class='ar-inline'>Tempat tidur / ranjang</span>) &nbsp;|&nbsp; <b>5.</b> A (<span class='ar-inline'>كَمْ</span>) &nbsp;|&nbsp; <b>6.</b> A (<span class='ar-inline'>أَسْكُنُ</span>)</div>
+  </div>
+</section>
+
+
+<section class='unit-page'>
+  <header class='unit-head'>
+    <span class='badge'>Bagian 1 (Liburan 2 Pekan) • Wahdah 4</span>
+    <div class='unit-titles'>
+      <h2 class='ar-title'>الْحَيَاةُ الْيَوْمِيَّةُ</h2>
+      <h3>Unit 4: Kehidupan Sehari-hari</h3>
+    </div>
+    <div class='check-pills'>
+      <span>[ ] Belajar di Tablet</span>
+      <span>[ ] Hafal Kosakata</span>
+      <span>[ ] Lulus Kuis Kertas</span>
+    </div>
+  </header>
+
+  <div class='two-col'>
+    <div class='card'>
+      <h4>1. Kosakata Inti (Mufradat)</h4>
+      <table class='vocab-table'>
+        <thead><tr><th>Arab</th><th>Cara Baca</th><th>Arti Indonesia</th></tr></thead>
+        <tbody><tr><td class='ar'>أَسْتَيْقِظُ</td><td class='lat'>astaiqidzu</td><td>Saya bangun tidur</td></tr>
+<tr><td class='ar'>أَتَوَضَّأُ</td><td class='lat'>atawadhdha-u</td><td>Saya berwudu</td></tr>
+<tr><td class='ar'>أُصَلِّي</td><td class='lat'>ushallii</td><td>Saya shalat</td></tr>
+<tr><td class='ar'>أَذْهَبُ</td><td class='lat'>adzhabu</td><td>Saya pergi</td></tr>
+<tr><td class='ar'>أَقْرَأُ</td><td class='lat'>aqra-u</td><td>Saya membaca</td></tr>
+<tr><td class='ar'>أَنَامُ</td><td class='lat'>anaamu</td><td>Saya tidur</td></tr>
+<tr><td class='ar'>اَلصَّبَاحُ / اَلْمَسَاءُ</td><td class='lat'>ash-shabaah / al-masaa&#x27;</td><td>Pagi / Sore-malam</td></tr>
+<tr><td class='ar'>مُبَكِّرًا</td><td class='lat'>mubakkiran</td><td>Pagi-pagi sekali / lebih awal</td></tr></tbody>
+      </table>
+    </div>
+    <div class='card'>
+      <h4>2. Pola Kalimat (Tarkib)</h4>
+      <div class='tarkib-item'>
+          <div class='tarkib-ar'>مَتَى تَسْتَيْقِظُ؟ أَسْتَيْقِظُ عِنْدَ الْفَجْرِ</div>
+          <div class='tarkib-lat'>mataa tastaiqidzu? astaiqidzu &#x27;indal fajri — <strong>Kapan kamu bangun? Saya bangun saat fajar</strong></div>
+          <div class='tarkib-note'>Tip: مَتَى menanyakan waktu. Akhiran kata kerja untuk &#x27;kamu&#x27; mulai تَـ, untuk &#x27;saya&#x27; mulai أَـ.</div>
+        </div>
+<div class='tarkib-item'>
+          <div class='tarkib-ar'>أَذْهَبُ / تَذْهَبُ / يَذْهَبُ</div>
+          <div class='tarkib-lat'>adzhabu / tadzhabu / yadzhabu — <strong>Saya pergi / kamu pergi / dia pergi</strong></div>
+          <div class='tarkib-note'>Tip: Huruf awal kata kerja (أَ / تَ / يَ) menunjukkan siapa pelakunya.</div>
+        </div>
+<div class='tarkib-item'>
+          <div class='tarkib-ar'>أَيَّامُ الْأُسْبُوْعِ: اَلسَّبْتُ، اَلْأَحَدُ...</div>
+          <div class='tarkib-lat'>ayyaamul usbuu&#x27;: as-sabtu, al-ahadu... — <strong>Hari-hari dalam seminggu</strong></div>
+          <div class='tarkib-note'>Tip: Biasakan menyebut hari libur (اَلْعُطْلَةُ) dan hari belajar.</div>
+        </div>
+    </div>
+  </div>
+
+  <div class='card hiwar-card'>
+    <h4>3. Percakapan (Hiwar) — Baca Keras & Pahami Artinya</h4>
+    <div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>طَارِقٌ:</span> مَتَى تَسْتَيْقِظُ يَا طَاهِرُ؟</div>
+          <div class='hiwar-lat'>Thaariqun: Mataa tastaiqidzu yaa Thaahiru?</div>
+          <div class='hiwar-id'>Thariq: Kapan kamu bangun tidur, wahai Thahir?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>طَاهِرٌ:</span> أَسْتَيْقِظُ عِنْدَ الْفَجْرِ، وَأَتَوَضَّأُ وَأُصَلِّي فِي الْمَسْجِدِ.</div>
+          <div class='hiwar-lat'>Thaahirun: Astaiqidzu &#x27;indal fajri, wa atawadhdha-u wa ushallii fil masjidi.</div>
+          <div class='hiwar-id'>Thahir: Saya bangun saat fajar, lalu berwudu dan shalat di masjid.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>طَارِقٌ:</span> هَلْ تَنَامُ بَعْدَ الصَّلَاةِ؟</div>
+          <div class='hiwar-lat'>Thaariqun: Hal tanaamu ba&#x27;dash-shalaah?</div>
+          <div class='hiwar-id'>Thariq: Apakah kamu tidur setelah shalat?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>طَاهِرٌ:</span> لَا، لَا أَنَامُ بَعْدَ الصَّلَاةِ. أَقْرَأُ الْقُرْآنَ.</div>
+          <div class='hiwar-lat'>Thaahirun: Laa, laa anaamu ba&#x27;dash-shalaah. Aqra-ul Qur-aan.</div>
+          <div class='hiwar-id'>Thahir: Tidak, saya tidak tidur setelah shalat. Saya membaca Al-Qur&#x27;an.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>طَارِقٌ:</span> مَتَى تَذْهَبُ إِلَى الْمَدْرَسَةِ؟</div>
+          <div class='hiwar-lat'>Thaariqun: Mataa tadzhabu ilal madrasah?</div>
+          <div class='hiwar-id'>Thariq: Kapan kamu pergi ke sekolah?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>طَاهِرٌ:</span> أَذْهَبُ إِلَى الْمَدْرَسَةِ فِي السَّاعَةِ السَّابِعَةِ صَبَاحًا.</div>
+          <div class='hiwar-lat'>Thaahirun: Adzhabu ilal madrasati fis-saa&#x27;atis saabi&#x27;ati shabaahan.</div>
+          <div class='hiwar-id'>Thahir: Saya pergi ke sekolah pada pukul tujuh pagi.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>طَارِقٌ:</span> وَمَتَى تَنَامُ فِي اللَّيْلِ؟</div>
+          <div class='hiwar-lat'>Thaariqun: Wa mataa tanaamu fil laili?</div>
+          <div class='hiwar-id'>Thariq: Dan kapan kamu tidur pada malam hari?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>طَاهِرٌ:</span> أَنَامُ فِي السَّاعَةِ التَّاسِعَةِ مُبَكِّرًا.</div>
+          <div class='hiwar-lat'>Thaahirun: Anaamu fis-saa&#x27;atit taasi&#x27;ati mubakkiran.</div>
+          <div class='hiwar-id'>Thahir: Saya tidur pada pukul sembilan lebih awal.</div>
+        </div>
+  </div>
+
+  <div class='card quiz-card'>
+    <h4>4. Latihan Mandiri Asrama (Tutup Bagian Atas Dulu!)</h4>
+    <ol class='quiz-list'><li><div class='q-prompt'>Kata tanya untuk menanyakan waktu (&quot;Kapan?&quot;) adalah ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>مَتَى</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>أَيْنَ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>مَنْ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>كَمْ</span></span></div></li><li><div class='q-prompt'>Apa arti kata أَسْتَيْقِظُ?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Saya bangun tidur</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Saya tidur</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Saya makan</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Saya shalat</span></span></div></li><li><div class='q-prompt'>Lengkapi dialog: &quot;مَتَى تَذْهَبُ إِلَى الْمَدْرَسَةِ؟&quot; -&gt; &quot;... فِي السَّاعَةِ السَّابِعَةِ&quot;</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>أَذْهَبُ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>تَذْهَبُ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>يَذْهَبُ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>نَذْهَبُ</span></span></div></li><li><div class='q-prompt'>Apa arti kata أَقْرَأُ الْقُرْآنَ?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Saya membaca Al-Qur&#x27;an</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Saya menulis pelajaran</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Saya mendengar azan</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Saya menghafal hadis</span></span></div></li><li><div class='q-prompt'>Kalimat negatif untuk &quot;Saya tidak menonton televisi&quot; adalah ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>لَا أُشَاهِدُ التِّلْفَازَ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>نَعَمْ أُشَاهِدُ التِّلْفَازَ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>هَلْ أُشَاهِدُ التِّلْفَازَ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>مَتَى أُشَاهِدُ التِّلْفَازَ</span></span></div></li><li><div class='q-prompt'>Apa arti kata صَبَاحًا?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Di pagi hari</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Di malam hari</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Di siang hari</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Di sore hari</span></span></div></li></ol>
+    <div class='answer-strip'><b>Kunci Jawaban Unit 4:</b> <b>1.</b> A (<span class='ar-inline'>مَتَى</span>) &nbsp;|&nbsp; <b>2.</b> A (<span class='ar-inline'>Saya bangun tidur</span>) &nbsp;|&nbsp; <b>3.</b> A (<span class='ar-inline'>أَذْهَبُ</span>) &nbsp;|&nbsp; <b>4.</b> A (<span class='ar-inline'>Saya membaca Al-Qur&#x27;an</span>) &nbsp;|&nbsp; <b>5.</b> A (<span class='ar-inline'>لَا أُشَاهِدُ التِّلْفَازَ</span>) &nbsp;|&nbsp; <b>6.</b> A (<span class='ar-inline'>Di pagi hari</span>)</div>
+  </div>
+</section>
+
+
+<section class='unit-page'>
+  <header class='unit-head'>
+    <span class='badge'>Bagian 1 (Liburan 2 Pekan) • Wahdah 5</span>
+    <div class='unit-titles'>
+      <h2 class='ar-title'>الطَّعَامُ وَالشَّرَابُ</h2>
+      <h3>Unit 5: Makanan dan Minuman</h3>
+    </div>
+    <div class='check-pills'>
+      <span>[ ] Belajar di Tablet</span>
+      <span>[ ] Hafal Kosakata</span>
+      <span>[ ] Lulus Kuis Kertas</span>
+    </div>
+  </header>
+
+  <div class='two-col'>
+    <div class='card'>
+      <h4>1. Kosakata Inti (Mufradat)</h4>
+      <table class='vocab-table'>
+        <thead><tr><th>Arab</th><th>Cara Baca</th><th>Arti Indonesia</th></tr></thead>
+        <tbody><tr><td class='ar'>طَعَامٌ / شَرَابٌ</td><td class='lat'>tha&#x27;aamun / syaraabun</td><td>Makanan / Minuman</td></tr>
+<tr><td class='ar'>فَطُوْرٌ</td><td class='lat'>fathuurun</td><td>Sarapan pagi</td></tr>
+<tr><td class='ar'>غَدَاءٌ</td><td class='lat'>ghadaa-un</td><td>Makan siang</td></tr>
+<tr><td class='ar'>عَشَاءٌ</td><td class='lat'>&#x27;asyaa-un</td><td>Makan malam</td></tr>
+<tr><td class='ar'>خُبْزٌ / أَرُزٌّ</td><td class='lat'>khubzun / aruzzun</td><td>Roti / Nasi</td></tr>
+<tr><td class='ar'>لَحْمٌ / سَمَكٌ / دَجَاجٌ</td><td class='lat'>lahmun / samakun / dajaajun</td><td>Daging / Ikan / Ayam</td></tr>
+<tr><td class='ar'>مَاءٌ / شَايٌ / قَهْوَةٌ</td><td class='lat'>maa-un / syaayun / qahwatun</td><td>Air / Teh / Kopi</td></tr>
+<tr><td class='ar'>فَاكِهَةٌ / تَمْرٌ</td><td class='lat'>faakihatun / tamrun</td><td>Buah / Kurma</td></tr></tbody>
+      </table>
+    </div>
+    <div class='card'>
+      <h4>2. Pola Kalimat (Tarkib)</h4>
+      <div class='tarkib-item'>
+          <div class='tarkib-ar'>مَاذَا تَأْكُلُ؟ آكُلُ الْخُبْزَ وَالْفَاكِهَةَ</div>
+          <div class='tarkib-lat'>maadzaa ta&#x27;kulu? aakulul khubza wal faakihah — <strong>Apa yang kamu makan? Saya makan roti dan buah</strong></div>
+          <div class='tarkib-note'>Tip: مَاذَا digunakan sebelum kata kerja untuk menanyakan objek (&quot;apa yang...&quot;).</div>
+        </div>
+<div class='tarkib-item'>
+          <div class='tarkib-ar'>مَاذَا تَشْرَبُ؟ أَشْرَبُ الْمَاءَ / الْعَصِيْرَ</div>
+          <div class='tarkib-lat'>maadzaa tasyrabu? asyrabul maa&#x27;a / al-&#x27;ashiira — <strong>Apa yang kamu minum? Saya minum air / jus</strong></div>
+          <div class='tarkib-note'>Tip: Objek yang dimakan atau diminum berharakat fathah di akhir.</div>
+        </div>
+<div class='tarkib-item'>
+          <div class='tarkib-ar'>ثَلَاثُ وَجَبَاتٍ: اَلْفَطُوْرُ، اَلْغَدَاءُ، اَلْعَشَاءُ</div>
+          <div class='tarkib-lat'>tsalaatsu wajabaat: al-fathuur, al-ghadaa&#x27;, al-&#x27;asyaa&#x27; — <strong>Tiga waktu makan: sarapan, makan siang, makan malam</strong></div>
+          <div class='tarkib-note'>Tip: Wajib diingat untuk soal bacaan sehari-hari!</div>
+        </div>
+    </div>
+  </div>
+
+  <div class='card hiwar-card'>
+    <h4>3. Percakapan (Hiwar) — Baca Keras & Pahami Artinya</h4>
+    <div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>سَالِمٌ:</span> كَمْ وَجْبَةً تَأْكُلُ فِي الْيَوْمِ يَا قَاسِمُ؟</div>
+          <div class='hiwar-lat'>Saalimun: Kam wajbatan ta&#x27;kulu fil yaumi yaa Qaasimu?</div>
+          <div class='hiwar-id'>Salim: Berapa kali kamu makan dalam sehari, wahai Qasim?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>قَاسِمٌ:</span> آكُلُ ثَلَاثَ وَجَبَاتٍ: اَلْفَطُوْرَ، وَالْغَدَاءَ، وَالْعَشَاءَ.</div>
+          <div class='hiwar-lat'>Qaasimun: Aakulu tsalaatsa wajabaatin: al-fathuura, wal ghadaa-a, wal &#x27;asyaa-a.</div>
+          <div class='hiwar-id'>Qasim: Saya makan tiga kali: sarapan, makan siang, dan makan malam.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>سَالِمٌ:</span> مَاذَا تَأْكُلُ فِي الْغَدَاءِ؟</div>
+          <div class='hiwar-lat'>Saalimun: Maadzaa ta&#x27;kulu fil ghadaa&#x27;?</div>
+          <div class='hiwar-id'>Salim: Apa yang kamu makan saat makan siang?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>قَاسِمٌ:</span> آكُلُ الْأَرُزَّ وَالدَّجَاجَ وَالسَّلَطَةَ.</div>
+          <div class='hiwar-lat'>Qaasimun: Aakulul aruzza wad-dajaaja was-salathah.</div>
+          <div class='hiwar-id'>Qasim: Saya makan nasi, ayam, dan salad.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>سَالِمٌ:</span> وَمَاذَا تَشْرَبُ؟</div>
+          <div class='hiwar-lat'>Saalimun: Wa maadzaa tasyrabu?</div>
+          <div class='hiwar-id'>Salim: Dan apa yang kamu minum?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>قَاسِمٌ:</span> أَشْرَبُ الْمَاءَ أَوْ عَصِيْرَ الْبُرْتُقَالِ.</div>
+          <div class='hiwar-lat'>Qaasimun: Asyrabul maa-a au &#x27;ashiiral burtuqaal.</div>
+          <div class='hiwar-id'>Qasim: Saya minum air atau jus jeruk.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>سَالِمٌ:</span> هَلْ تُحِبُّ التَّمْرَ؟</div>
+          <div class='hiwar-lat'>Saalimun: Hal tuhibbut tamra?</div>
+          <div class='hiwar-id'>Salim: Apakah kamu suka kurma?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>قَاسِمٌ:</span> نَعَمْ، أُحِبُّ التَّمْرَ وَالْعِنَبَ كَثِيْرًا.</div>
+          <div class='hiwar-lat'>Qaasimun: Na&#x27;am, uhibbut tamra wal &#x27;inaba katsiiran.</div>
+          <div class='hiwar-id'>Qasim: Ya, saya sangat suka kurma dan anggur.</div>
+        </div>
+  </div>
+
+  <div class='card quiz-card'>
+    <h4>4. Latihan Mandiri Asrama (Tutup Bagian Atas Dulu!)</h4>
+    <ol class='quiz-list'><li><div class='q-prompt'>Apa arti kata فَطُوْرٌ?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Sarapan pagi</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Makan siang</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Makan malam</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Camilan</span></span></div></li><li><div class='q-prompt'>Apa arti kata عَشَاءٌ?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Makan malam</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Sarapan</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Makan siang</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Air minum</span></span></div></li><li><div class='q-prompt'>Kata tanya untuk &quot;Apa yang kamu makan?&quot; adalah ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>مَاذَا تَأْكُلُ؟</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>مَتَى تَأْكُلُ؟</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>أَيْنَ تَأْكُلُ؟</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>مَنْ يَأْكُلُ؟</span></span></div></li><li><div class='q-prompt'>Jawaban yang tepat untuk &quot;مَاذَا تَشْرَبُ؟&quot; adalah ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>أَشْرَبُ الشَّايَ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>آكُلُ الْخُبْزَ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>أَنَامُ مُبَكِّرًا</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>أَسْكُنُ فِيْ بَيْتٍ</span></span></div></li><li><div class='q-prompt'>Bahasa Arab untuk &quot;nasi&quot; dan &quot;ikan&quot; adalah ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>أَرُزٌّ وَسَمَكٌ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>خُبْزٌ وَلَحْمٌ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>مَاءٌ وَشَايٌ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>تَمْرٌ وَعِنَبٌ</span></span></div></li><li><div class='q-prompt'>Kata أُحِبُّ الْفَاكِهَةَ berarti ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Saya suka buah-buahan</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Saya minum air</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Saya tidak lapar</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Saya membeli roti</span></span></div></li></ol>
+    <div class='answer-strip'><b>Kunci Jawaban Unit 5:</b> <b>1.</b> A (<span class='ar-inline'>Sarapan pagi</span>) &nbsp;|&nbsp; <b>2.</b> A (<span class='ar-inline'>Makan malam</span>) &nbsp;|&nbsp; <b>3.</b> A (<span class='ar-inline'>مَاذَا تَأْكُلُ؟</span>) &nbsp;|&nbsp; <b>4.</b> A (<span class='ar-inline'>أَشْرَبُ الشَّايَ</span>) &nbsp;|&nbsp; <b>5.</b> A (<span class='ar-inline'>أَرُزٌّ وَسَمَكٌ</span>) &nbsp;|&nbsp; <b>6.</b> A (<span class='ar-inline'>Saya suka buah-buahan</span>)</div>
+  </div>
+</section>
+
+
+<section class='unit-page'>
+  <header class='unit-head'>
+    <span class='badge'>Bagian 1 (Liburan 2 Pekan) • Wahdah 6</span>
+    <div class='unit-titles'>
+      <h2 class='ar-title'>الصَّلَاةُ</h2>
+      <h3>Unit 6: Shalat</h3>
+    </div>
+    <div class='check-pills'>
+      <span>[ ] Belajar di Tablet</span>
+      <span>[ ] Hafal Kosakata</span>
+      <span>[ ] Lulus Kuis Kertas</span>
+    </div>
+  </header>
+
+  <div class='two-col'>
+    <div class='card'>
+      <h4>1. Kosakata Inti (Mufradat)</h4>
+      <table class='vocab-table'>
+        <thead><tr><th>Arab</th><th>Cara Baca</th><th>Arti Indonesia</th></tr></thead>
+        <tbody><tr><td class='ar'>اَلْمَسْجِدُ</td><td class='lat'>al-masjidu</td><td>Masjid</td></tr>
+<tr><td class='ar'>اَلْوُضُوْءُ</td><td class='lat'>al-wudhuu-u</td><td>Wudu</td></tr>
+<tr><td class='ar'>اَلْأَذَانُ</td><td class='lat'>al-adzaanu</td><td>Azan</td></tr>
+<tr><td class='ar'>صَلَاةُ الْفَجْرِ</td><td class='lat'>shalaatul fajri</td><td>Shalat Subuh / Fajar</td></tr>
+<tr><td class='ar'>صَلَاةُ الظُّهْرِ</td><td class='lat'>shalaatudh dhuhri</td><td>Shalat Zuhur</td></tr>
+<tr><td class='ar'>صَلَاةُ الْعَصْرِ</td><td class='lat'>shalaatul &#x27;ashri</td><td>Shalat Asar</td></tr>
+<tr><td class='ar'>صَلَاةُ الْمَغْرِبِ</td><td class='lat'>shalaatul maghribi</td><td>Shalat Magrib</td></tr>
+<tr><td class='ar'>صَلَاةُ الْعِشَاءِ</td><td class='lat'>shalaatul &#x27;isyaa-i</td><td>Shalat Isya</td></tr></tbody>
+      </table>
+    </div>
+    <div class='card'>
+      <h4>2. Pola Kalimat (Tarkib)</h4>
+      <div class='tarkib-item'>
+          <div class='tarkib-ar'>أَيْنَ تُصَلِّي الْفَجْرَ؟ أُصَلِّي الْفَجْرَ فِي الْمَسْجِدِ</div>
+          <div class='tarkib-lat'>aina tushallil fajra? ushallil fajra fil masjidi — <strong>Di mana kamu shalat Subuh? Saya shalat Subuh di masjid</strong></div>
+          <div class='tarkib-note'>Tip: Perhatikan huruf تَـ/تُـ untuk kamu dan أَـ/أُـ untuk saya.</div>
+        </div>
+<div class='tarkib-item'>
+          <div class='tarkib-ar'>اَلصَّلَوَاتُ الْخَمْسُ</div>
+          <div class='tarkib-lat'>ash-shalawaatul khamsu — <strong>Shalat lima waktu: Fajr, Dhuhr, &#x27;Ashr, Maghrib, &#x27;Isya&#x27;</strong></div>
+          <div class='tarkib-note'>Tip: Hafalkan kelima nama waktu shalat ini dengan harakatnya.</div>
+        </div>
+<div class='tarkib-item'>
+          <div class='tarkib-ar'>لِمَاذَا؟ لِأَنَّ...</div>
+          <div class='tarkib-lat'>limaadzaa? li-anna... — <strong>Mengapa? Karena...</strong></div>
+          <div class='tarkib-note'>Tip: Kata tanya لِمَاذَا dipakai untuk menanyakan sebab atau alasan.</div>
+        </div>
+    </div>
+  </div>
+
+  <div class='card hiwar-card'>
+    <h4>3. Percakapan (Hiwar) — Baca Keras & Pahami Artinya</h4>
+    <div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>مُصْطَفَى:</span> أَيْنَ تُصَلِّي الصَّلَوَاتِ الْخَمْسَ يَا قُصَيُّ؟</div>
+          <div class='hiwar-lat'>Musthafaa: Aina tushallish shalawaatil khamsa yaa Qushayyu?</div>
+          <div class='hiwar-id'>Mustafa: Di mana kamu melaksanakan shalat lima waktu, wahai Qushay?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>قُصَيٌّ:</span> أُصَلِّي الظُّهْرَ وَالْعَصْرَ وَالْمَغْرِبَ وَالْعِشَاءَ فِي مَسْجِدِ بِلَالٍ.</div>
+          <div class='hiwar-lat'>Qushayyun: Ushallidh dhuhra wal &#x27;ashra wal maghriba wal &#x27;isyaa-a fii masjidi Bilaal.</div>
+          <div class='hiwar-id'>Qushay: Saya shalat Zuhur, Asar, Magrib, dan Isya di Masjid Bilal.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>مُصْطَفَى:</span> وَأَيْنَ تُصَلِّي الْفَجْرَ؟</div>
+          <div class='hiwar-lat'>Musthafaa: Wa aina tushallil fajra?</div>
+          <div class='hiwar-id'>Mustafa: Dan di mana kamu shalat Subuh?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>قُصَيٌّ:</span> أُصَلِّي الْفَجْرَ فِي الْبَيْتِ أَحْيَانًا، وَفِي الْمَسْجِدِ دَائِمًا.</div>
+          <div class='hiwar-lat'>Qushayyun: Ushallil fajra fil baiti ahyaanan, wa fil masjidi daa-iman.</div>
+          <div class='hiwar-id'>Qushay: Kadang saya shalat Subuh di rumah, dan lebih sering di masjid.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>مُصْطَفَى:</span> مَاذَا تَفْعَلُ إِذَا سَمِعْتَ الْأَذَانَ؟</div>
+          <div class='hiwar-lat'>Musthafaa: Maadzaa taf&#x27;alu idzaa sami&#x27;tal adzaan?</div>
+          <div class='hiwar-id'>Mustafa: Apa yang kamu lakukan ketika mendengar azan?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>قُصَيٌّ:</span> أَتَوَضَّأُ فِي الْبَيْتِ، ثُمَّ أَذْهَبُ إِلَى الْمَسْجِدِ مَشْيًا.</div>
+          <div class='hiwar-lat'>Qushayyun: Atawadhdha-u fil baiti, tsumma adzhabu ilal masjidi masyyyan.</div>
+          <div class='hiwar-id'>Qushay: Saya berwudu di rumah, lalu berjalan kaki ke masjid.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>مُصْطَفَى:</span> هٰذَا عَمَلٌ صَالِحٌ! هَيَّا بِنَا إِلَى الْمَسْجِدِ.</div>
+          <div class='hiwar-lat'>Musthafaa: Haadzaa &#x27;amalun shaalihun! Hayyaa binaa ilal masjidi.</div>
+          <div class='hiwar-id'>Mustafa: Ini amalan saleh! Ayo kita ke masjid.</div>
+        </div>
+  </div>
+
+  <div class='card quiz-card'>
+    <h4>4. Latihan Mandiri Asrama (Tutup Bagian Atas Dulu!)</h4>
+    <ol class='quiz-list'><li><div class='q-prompt'>Shalat yang dilakukan saat fajar sebelum matahari terbit disebut ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>اَلْفَجْرُ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>اَلظُّهْرُ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>اَلْمَغْرِبُ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>اَلْعِشَاءُ</span></span></div></li><li><div class='q-prompt'>Shalat yang waktunya tepat setelah matahari tergelincir di siang hari adalah ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>اَلظُّهْرُ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>اَلْفَجْرُ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>اَلْعَصْرُ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>اَلْعِشَاءُ</span></span></div></li><li><div class='q-prompt'>Apa arti kata أَتَوَضَّأُ?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Saya berwudu</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Saya shalat</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Saya mengumandangkan azan</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Saya membaca doa</span></span></div></li><li><div class='q-prompt'>Kata yang berarti &quot;Saya mendengar azan&quot; adalah ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>أَسْمَعُ الْأَذَانَ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>أَقْرَأُ الْقُرْآنَ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>أَذْهَبُ إِلَى الْمَسْجِدِ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>أُصَلِّي الْعَصْرَ</span></span></div></li><li><div class='q-prompt'>Kata tanya untuk menanyakan alasan (&quot;Mengapa?&quot;) adalah ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>لِمَاذَا</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>مَاذَا</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>مَتَى</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>أَيْنَ</span></span></div></li><li><div class='q-prompt'>Apa arti ungkapan هَيَّا بِنَا?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Ayo kita (lakukan bersama)!</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Tunggu sebentar!</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Jangan pergi!</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Di mana kamu?</span></span></div></li></ol>
+    <div class='answer-strip'><b>Kunci Jawaban Unit 6:</b> <b>1.</b> A (<span class='ar-inline'>اَلْفَجْرُ</span>) &nbsp;|&nbsp; <b>2.</b> A (<span class='ar-inline'>اَلظُّهْرُ</span>) &nbsp;|&nbsp; <b>3.</b> A (<span class='ar-inline'>Saya berwudu</span>) &nbsp;|&nbsp; <b>4.</b> A (<span class='ar-inline'>أَسْمَعُ الْأَذَانَ</span>) &nbsp;|&nbsp; <b>5.</b> A (<span class='ar-inline'>لِمَاذَا</span>) &nbsp;|&nbsp; <b>6.</b> A (<span class='ar-inline'>Ayo kita (lakukan bersama)!</span>)</div>
+  </div>
+</section>
+
+
+<section class='unit-page'>
+  <header class='unit-head'>
+    <span class='badge'>Bagian 1 (Liburan 2 Pekan) • Wahdah 7</span>
+    <div class='unit-titles'>
+      <h2 class='ar-title'>الدِّرَاسَةُ</h2>
+      <h3>Unit 7: Belajar dan Sekolah</h3>
+    </div>
+    <div class='check-pills'>
+      <span>[ ] Belajar di Tablet</span>
+      <span>[ ] Hafal Kosakata</span>
+      <span>[ ] Lulus Kuis Kertas</span>
+    </div>
+  </header>
+
+  <div class='two-col'>
+    <div class='card'>
+      <h4>1. Kosakata Inti (Mufradat)</h4>
+      <table class='vocab-table'>
+        <thead><tr><th>Arab</th><th>Cara Baca</th><th>Arti Indonesia</th></tr></thead>
+        <tbody><tr><td class='ar'>اَلْمَدْرَسَةُ / اَلْمَعْهَدُ</td><td class='lat'>al-madrasatu / al-ma&#x27;hadu</td><td>Sekolah / Pesantren</td></tr>
+<tr><td class='ar'>اَلْفَصْلُ</td><td class='lat'>al-fashlu</td><td>Kelas / ruang kelas</td></tr>
+<tr><td class='ar'>اَللُّغَةُ الْعَرَبِيَّةُ</td><td class='lat'>al-lughatul &#x27;arabiyyatu</td><td>Bahasa Arab</td></tr>
+<tr><td class='ar'>اَلثَّقَافَةُ الْإِسْلَامِيَّةُ</td><td class='lat'>ats-tsaqaafatul islaamiyyatu</td><td>Pengetahuan Islam</td></tr>
+<tr><td class='ar'>اَلرِّيَاضِيَّاتُ / اَلْعُلُوْمُ</td><td class='lat'>ar-riyaadhiyyaatu / al-&#x27;uluumu</td><td>Matematika / Ilmu Sains</td></tr>
+<tr><td class='ar'>جَدْوَلُ الدُّرُوْسِ</td><td class='lat'>jadwalud duruusi</td><td>Jadwal pelajaran</td></tr>
+<tr><td class='ar'>كِتَابٌ / دَفْتَرٌ</td><td class='lat'>kitaabun / daftarun</td><td>Buku pelajaran / Buku tulis</td></tr>
+<tr><td class='ar'>مُخْتَبَرٌ / مَكْتَبَةٌ</td><td class='lat'>mukhtabarun / maktabatun</td><td>Laboratorium / Perpustakaan</td></tr></tbody>
+      </table>
+    </div>
+    <div class='card'>
+      <h4>2. Pola Kalimat (Tarkib)</h4>
+      <div class='tarkib-item'>
+          <div class='tarkib-ar'>مَاذَا تَدْرُسُ؟ أَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ</div>
+          <div class='tarkib-lat'>maadzaa tadrusu? adrusul lughatal &#x27;arabiyyah — <strong>Apa yang kamu pelajari? Saya belajar bahasa Arab</strong></div>
+          <div class='tarkib-note'>Tip: تَدْرُسُ (kamu belajar) dijawab dengan أَدْرُسُ (saya belajar).</div>
+        </div>
+<div class='tarkib-item'>
+          <div class='tarkib-ar'>مَتَى يَبْدَأُ الْعَامُ الدِّرَاسِيُّ؟ / مَتَى تَبْدَأُ الْحِصَّةُ؟</div>
+          <div class='tarkib-lat'>mataa yabda-ul &#x27;aamud diraasiyyu? / tabda-ul hishshah? — <strong>Kapan tahun ajaran / jam pelajaran dimulai?</strong></div>
+          <div class='tarkib-note'>Tip: يَبْدَأُ untuk mudzakkar (الْعَامُ), تَبْدَأُ untuk muannats (الْحِصَّةُ).</div>
+        </div>
+<div class='tarkib-item'>
+          <div class='tarkib-ar'>أَدَوَاتُ الْمَدْرَسَةِ: كِتَابٌ، دَفْتَرٌ، قَلَمٌ، حَقِيْبَةٌ</div>
+          <div class='tarkib-lat'>adawaatul madrasah: kitaab, daftar, qalam, haqiibah — <strong>Perlengkapan sekolah: buku, buku tulis, pena, tas</strong></div>
+          <div class='tarkib-note'>Tip: Nama-nama benda kelas yang wajib dikuasai di kelas 7.</div>
+        </div>
+    </div>
+  </div>
+
+  <div class='card hiwar-card'>
+    <h4>3. Percakapan (Hiwar) — Baca Keras & Pahami Artinya</h4>
+    <div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>غَانِمٌ:</span> اُنْظُرْ إِلَى اللَّوْحَةِ، اِقْرَأِ الْجَدْوَلَ الدِّرَاسِيَّ يَا غَالِبُ.</div>
+          <div class='hiwar-lat'>Ghaanimun: Undhur ilal lauhah, iqra-il jadwalad diraasiyya yaa Ghaalibu.</div>
+          <div class='hiwar-id'>Ghanim: Lihatlah ke papan pengumuman, bacalah jadwal pelajaran itu, wahai Ghalib.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>غَالِبٌ:</span> اَلدِّرَاسَةُ خَمْسَةُ أَيَّامٍ فِي الْأُسْبُوْعِ.</div>
+          <div class='hiwar-lat'>Ghaalibun: Ad-diraasatu khamsatu ayyaamin fil usbuu&#x27;.</div>
+          <div class='hiwar-id'>Ghalib: Kegiatan belajar berlangsung lima hari dalam seminggu.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>غَانِمٌ:</span> مَا الْمَوَادُّ الدِّرَاسِيَّةُ الْيَوْمَ؟</div>
+          <div class='hiwar-lat'>Ghaanimun: Mal mawaaddud diraasiyyatul yaum?</div>
+          <div class='hiwar-id'>Ghanim: Apa saja mata pelajaran hari ini?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>غَالِبٌ:</span> اَلثَّقَافَةُ الْإِسْلَامِيَّةُ، وَاللُّغَةُ الْعَرَبِيَّةُ، وَالرِّيَاضِيَّاتُ، وَالْعُلُوْمُ.</div>
+          <div class='hiwar-lat'>Ghaalibun: Ats-tsaqaafatul islaamiyyatu, wal lughatul &#x27;arabiyyatu, war-riyaadhiyyaatu, wal &#x27;uluumu.</div>
+          <div class='hiwar-id'>Ghalib: Pengetahuan Islam, Bahasa Arab, Matematika, dan Sains.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>غَانِمٌ:</span> مَتَى تَبْدَأُ الْحِصَّةُ الْأُوْلَى؟</div>
+          <div class='hiwar-lat'>Ghaanimun: Mataa tabda-ul hishshatul uulaa?</div>
+          <div class='hiwar-id'>Ghanim: Kapan jam pelajaran pertama dimulai?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>غَالِبٌ:</span> تَبْدَأُ فِي السَّاعَةِ السَّابِعَةِ، وَتَنْتَهِي فِي الثَّانِيَةِ عَشْرَةَ.</div>
+          <div class='hiwar-lat'>Ghaalibun: Tabda-u fis-saa&#x27;atis saabi&#x27;ati, wa tantahii fits-tsaaniyata &#x27;asyrata.</div>
+          <div class='hiwar-id'>Ghalib: Dimulai pukul tujuh, dan berakhir pukul dua belas.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>غَانِمٌ:</span> هَيَّا بِنَا إِلَى الصَّفِّ قَبْلَ الْمُعَلِّمِ!</div>
+          <div class='hiwar-lat'>Ghaanimun: Hayyaa binaa ilash-shaffi qablal mu&#x27;allimi!</div>
+          <div class='hiwar-id'>Ghanim: Ayo kita masuk ke kelas sebelum guru datang!</div>
+        </div>
+  </div>
+
+  <div class='card quiz-card'>
+    <h4>4. Latihan Mandiri Asrama (Tutup Bagian Atas Dulu!)</h4>
+    <ol class='quiz-list'><li><div class='q-prompt'>Apa arti kata الدِّرَاسَةُ?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Belajar / studi</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Bekerja</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Berbelanja</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Bepergian</span></span></div></li><li><div class='q-prompt'>Bahasa Arab untuk mata pelajaran &quot;Matematika&quot; adalah ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>الرِّيَاضِيَّاتُ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>الْعُلُوْمُ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>اللُّغَةُ الْعَرَبِيَّةُ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>التَّارِيْخُ</span></span></div></li><li><div class='q-prompt'>Ruangan tempat meminjam dan membaca banyak buku adalah ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>الْمَكْتَبَةُ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>الْمَطْبَخُ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>الْمَسْجِدُ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>الْمَلْعَبُ</span></span></div></li><li><div class='q-prompt'>Apa arti kata الْحِصَّةُ الْأُوْلَى?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Jam pelajaran pertama</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Hari pertama</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Kelas terakhir</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Ujian akhir</span></span></div></li><li><div class='q-prompt'>Kata kerja yang artinya &quot;dimulai&quot; untuk kata kerja pelajaran adalah ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>تَبْدَأُ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>تَنْتَهِي</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>تَقْرَأُ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>تَكْتُبُ</span></span></div></li><li><div class='q-prompt'>Kata kerja yang artinya &quot;berakhir / selesai&quot; adalah ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>تَنْتَهِي</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>تَبْدَأُ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>تَدْرُسُ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>تَنْظُرُ</span></span></div></li></ol>
+    <div class='answer-strip'><b>Kunci Jawaban Unit 7:</b> <b>1.</b> A (<span class='ar-inline'>Belajar / studi</span>) &nbsp;|&nbsp; <b>2.</b> A (<span class='ar-inline'>الرِّيَاضِيَّاتُ</span>) &nbsp;|&nbsp; <b>3.</b> A (<span class='ar-inline'>الْمَكْتَبَةُ</span>) &nbsp;|&nbsp; <b>4.</b> A (<span class='ar-inline'>Jam pelajaran pertama</span>) &nbsp;|&nbsp; <b>5.</b> A (<span class='ar-inline'>تَبْدَأُ</span>) &nbsp;|&nbsp; <b>6.</b> A (<span class='ar-inline'>تَنْتَهِي</span>)</div>
+  </div>
+</section>
+
+
+<section class='unit-page'>
+  <header class='unit-head'>
+    <span class='badge'>Bagian 1 (Liburan 2 Pekan) • Wahdah 8</span>
+    <div class='unit-titles'>
+      <h2 class='ar-title'>الْعَمَلُ</h2>
+      <h3>Unit 8: Pekerjaan dan Profesi</h3>
+    </div>
+    <div class='check-pills'>
+      <span>[ ] Belajar di Tablet</span>
+      <span>[ ] Hafal Kosakata</span>
+      <span>[ ] Lulus Kuis Kertas</span>
+    </div>
+  </header>
+
+  <div class='two-col'>
+    <div class='card'>
+      <h4>1. Kosakata Inti (Mufradat)</h4>
+      <table class='vocab-table'>
+        <thead><tr><th>Arab</th><th>Cara Baca</th><th>Arti Indonesia</th></tr></thead>
+        <tbody><tr><td class='ar'>عَمَلٌ / مِهْنَةٌ</td><td class='lat'>&#x27;amalun / mihnatun</td><td>Pekerjaan / Profesi</td></tr>
+<tr><td class='ar'>طَبِيْبٌ / طَبِيْبَةٌ</td><td class='lat'>thabiibun / thabiibatun</td><td>Dokter (lk / pr)</td></tr>
+<tr><td class='ar'>مُدَرِّسٌ / مُدَرِّسَةٌ</td><td class='lat'>mudarrisun / mudarrisatun</td><td>Guru (lk / pr)</td></tr>
+<tr><td class='ar'>مُهَنْدِسٌ / مُهَنْدِسَةٌ</td><td class='lat'>muhandisun / muhandisatun</td><td>Insinyur (lk / pr)</td></tr>
+<tr><td class='ar'>طَيَّارٌ</td><td class='lat'>thayyaarun</td><td>Pilot</td></tr>
+<tr><td class='ar'>صَيْدَلِيٌّ</td><td class='lat'>shaidaliyyun</td><td>Apoteker</td></tr>
+<tr><td class='ar'>مُسْتَشْفَى</td><td class='lat'>mustasyfaa</td><td>Rumah sakit</td></tr>
+<tr><td class='ar'>شَرِكَةٌ</td><td class='lat'>syarikatun</td><td>Perusahaan</td></tr></tbody>
+      </table>
+    </div>
+    <div class='card'>
+      <h4>2. Pola Kalimat (Tarkib)</h4>
+      <div class='tarkib-item'>
+          <div class='tarkib-ar'>مَا عَمَلُكَ؟ أَنَا طَبِيْبٌ / أَنَا مُدَرِّسَةٌ</div>
+          <div class='tarkib-lat'>maa &#x27;amaluka? anaa thabiibun / anaa mudarrisatun — <strong>Apa pekerjaanmu? Saya dokter / Saya guru (pr)</strong></div>
+          <div class='tarkib-note'>Tip: Tambahkan ة (ta marbuthah) untuk profesi perempuan: طَبِيْبٌ → طَبِيْبَةٌ.</div>
+        </div>
+<div class='tarkib-item'>
+          <div class='tarkib-ar'>أَيْنَ تَعْمَلُ؟ أَعْمَلُ فِي الْمُسْتَشْفَى / فِي الشَّرِكَةِ</div>
+          <div class='tarkib-lat'>aina ta&#x27;malu? a&#x27;malu fil mustasyfaa / fisy-syarikah — <strong>Di mana kamu bekerja? Saya bekerja di rumah sakit / di perusahaan</strong></div>
+          <div class='tarkib-note'>Tip: Pasangkan setiap profesi dengan tempat kerjanya.</div>
+        </div>
+<div class='tarkib-item'>
+          <div class='tarkib-ar'>أُحِبُّ عَمَلِيْ</div>
+          <div class='tarkib-lat'>uhibbu &#x27;amalii — <strong>Saya menyukai pekerjaan saya</strong></div>
+          <div class='tarkib-note'>Tip: Akhiran -يْ berarti milikku.</div>
+        </div>
+    </div>
+  </div>
+
+  <div class='card hiwar-card'>
+    <h4>3. Percakapan (Hiwar) — Baca Keras & Pahami Artinya</h4>
+    <div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>عُثْمَانُ:</span> أَنَا طَبِيْبٌ، أَعْمَلُ فِي الْمُسْتَشْفَى. مَا عَمَلُكَ يَا عَلِيُّ؟</div>
+          <div class='hiwar-lat'>&#x27;Utsmaanu: Anaa thabiibun, a&#x27;malu fil mustasyfaa. Maa &#x27;amaluka yaa &#x27;Aliyyu?</div>
+          <div class='hiwar-id'>Utsman: Saya seorang dokter, bekerja di rumah sakit. Apa pekerjaanmu, wahai Ali?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>عَلِيٌّ:</span> أَنَا مُهَنْدِسٌ، أَعْمَلُ فِي شَرِكَةِ الْبِنَاءِ.</div>
+          <div class='hiwar-lat'>&#x27;Aliyyun: Anaa muhandisun, a&#x27;malu fii syarikatil binaa&#x27;.</div>
+          <div class='hiwar-id'>Ali: Saya seorang insinyur, bekerja di perusahaan bangunan.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>عُثْمَانُ:</span> كَمْ سَاعَةً تَعْمَلُ فِي الْيَوْمِ؟</div>
+          <div class='hiwar-lat'>&#x27;Utsmaanu: Kam saa&#x27;atan ta&#x27;malu fil yaumi?</div>
+          <div class='hiwar-id'>Utsman: Berapa jam kamu bekerja dalam sehari?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>عَلِيٌّ:</span> أَعْمَلُ ثَمَانِيَ سَاعَاتٍ فِي الْيَوْمِ.</div>
+          <div class='hiwar-lat'>&#x27;Aliyyun: A&#x27;malu tsamaaniya saa&#x27;aatin fil yaumi.</div>
+          <div class='hiwar-id'>Ali: Saya bekerja delapan jam sehari.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>عُثْمَانُ:</span> وَهَلْ تُحِبُّ عَمَلَكَ؟</div>
+          <div class='hiwar-lat'>&#x27;Utsmaanu: Wa hal tuhibbu &#x27;amalaka?</div>
+          <div class='hiwar-id'>Utsman: Dan apakah kamu menyukai pekerjaanmu?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>عَلِيٌّ:</span> نَعَمْ، أُحِبُّ عَمَلِيْ كَثِيْرًا، وَأَخْلِصُ فِيْهِ.</div>
+          <div class='hiwar-lat'>&#x27;Aliyyun: Na&#x27;am, uhibbu &#x27;amalii katsiiran, wa akhlishu fiih.</div>
+          <div class='hiwar-id'>Ali: Ya, saya sangat menyukai pekerjaanku, dan saya tulus di dalamnya.</div>
+        </div>
+  </div>
+
+  <div class='card quiz-card'>
+    <h4>4. Latihan Mandiri Asrama (Tutup Bagian Atas Dulu!)</h4>
+    <ol class='quiz-list'><li><div class='q-prompt'>Profesi untuk perempuan dari kata مُدَرِّسٌ (guru) adalah ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>مُدَرِّسَةٌ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>مُدَرِّسٌ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>طَبِيْبٌ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>طَالِبٌ</span></span></div></li><li><div class='q-prompt'>Di mana biasanya seorang مُدَرِّسٌ (guru) bekerja?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>فِي الْمَدْرَسَةِ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>فِي الْمُسْتَشْفَى</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>فِي الْمَطَارِ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>فِي الصَّيْدَلِيَّةِ</span></span></div></li><li><div class='q-prompt'>Apa arti kata طَيَّارٌ?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Pilot</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Dokter</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Apoteker</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Insinyur</span></span></div></li><li><div class='q-prompt'>Di mana seorang صَيْدَلِيٌّ (apoteker) bekerja?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>فِي الصَّيْدَلِيَّةِ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>فِي الْمَدْرَسَةِ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>فِي الْمَزْرَعَةِ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>فِي السُّوْقِ</span></span></div></li><li><div class='q-prompt'>Apa arti kalimat &quot;أَعْمَلُ فِي الْمُسْتَشْفَى&quot;?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Saya bekerja di rumah sakit</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Saya belajar di rumah sakit</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Saya tinggal di perusahaan</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Saya suka pekerjaan saya</span></span></div></li><li><div class='q-prompt'>Lengkapi dialog: &quot;أَيْنَ تَعْمَلُ؟&quot; -&gt; &quot;... فِي الشَّرِكَةِ&quot;</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>أَعْمَلُ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>تَعْمَلُ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>يَعْمَلُ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>نَعْمَلُ</span></span></div></li></ol>
+    <div class='answer-strip'><b>Kunci Jawaban Unit 8:</b> <b>1.</b> A (<span class='ar-inline'>مُدَرِّسَةٌ</span>) &nbsp;|&nbsp; <b>2.</b> A (<span class='ar-inline'>فِي الْمَدْرَسَةِ</span>) &nbsp;|&nbsp; <b>3.</b> A (<span class='ar-inline'>Pilot</span>) &nbsp;|&nbsp; <b>4.</b> A (<span class='ar-inline'>فِي الصَّيْدَلِيَّةِ</span>) &nbsp;|&nbsp; <b>5.</b> A (<span class='ar-inline'>Saya bekerja di rumah sakit</span>) &nbsp;|&nbsp; <b>6.</b> A (<span class='ar-inline'>أَعْمَلُ</span>)</div>
+  </div>
+</section>
+
+
+<section class='unit-page'>
+  <header class='unit-head'>
+    <span class='badge'>Bagian 2 (Lanjutan) • Wahdah 9</span>
+    <div class='unit-titles'>
+      <h2 class='ar-title'>التَّسَوُّقُ</h2>
+      <h3>Unit 9: Belanja dan Pasar</h3>
+    </div>
+    <div class='check-pills'>
+      <span>[ ] Belajar di Tablet</span>
+      <span>[ ] Hafal Kosakata</span>
+      <span>[ ] Lulus Kuis Kertas</span>
+    </div>
+  </header>
+
+  <div class='two-col'>
+    <div class='card'>
+      <h4>1. Kosakata Inti (Mufradat)</h4>
+      <table class='vocab-table'>
+        <thead><tr><th>Arab</th><th>Cara Baca</th><th>Arti Indonesia</th></tr></thead>
+        <tbody><tr><td class='ar'>اَلسُّوْقُ</td><td class='lat'>as-suuqu</td><td>Pasar</td></tr>
+<tr><td class='ar'>بَائِعٌ / مُشْتَرٍ</td><td class='lat'>baa-i&#x27;un / musytarin</td><td>Penjual / Pembeli</td></tr>
+<tr><td class='ar'>قَمِيْصٌ / ثَوْبٌ</td><td class='lat'>qamiishun / tsaubun</td><td>Kemeja / Gamis-baju</td></tr>
+<tr><td class='ar'>حِذَاءٌ</td><td class='lat'>hidzaa-un</td><td>Sepatu</td></tr>
+<tr><td class='ar'>رِيَالٌ</td><td class='lat'>riyaalun</td><td>Riyal (satuan mata uang)</td></tr>
+<tr><td class='ar'>بِكَمْ هٰذَا؟</td><td class='lat'>bikam haadzaa?</td><td>Berapa harga ini?</td></tr>
+<tr><td class='ar'>أَبْيَضُ / أَسْوَدُ</td><td class='lat'>abyadhu / aswadu</td><td>Putih / Hitam</td></tr>
+<tr><td class='ar'>مَطْلُوْبٌ / رَخِيْصٌ / غَالٍ</td><td class='lat'>mathluubun / rakhiishun / ghaalin</td><td>Diminta / Murah / Mahal</td></tr></tbody>
+      </table>
+    </div>
+    <div class='card'>
+      <h4>2. Pola Kalimat (Tarkib)</h4>
+      <div class='tarkib-item'>
+          <div class='tarkib-ar'>بِكَمْ هٰذَا الْقَمِيْصُ؟ بِعِشْرِيْنَ رِيَالًا</div>
+          <div class='tarkib-lat'>bikam haadzal qamiish? bi&#x27;isyriina riyaalan — <strong>Berapa harga kemeja ini? Dua puluh riyal</strong></div>
+          <div class='tarkib-note'>Tip: بِكَمْ dipakai untuk menanyakan harga, jawab dengan بِـ + nominal.</div>
+        </div>
+<div class='tarkib-item'>
+          <div class='tarkib-ar'>مَاذَا تُرِيْدُ؟ أُرِيْدُ قَمِيْصًا أَبْيَضَ</div>
+          <div class='tarkib-lat'>maadzaa turiidu? uriidu qamiishan abyadha — <strong>Apa yang kamu inginkan? Saya mau kemeja putih</strong></div>
+          <div class='tarkib-note'>Tip: تُرِيْدُ (kamu mau) → أُرِيْدُ (saya mau).</div>
+        </div>
+<div class='tarkib-item'>
+          <div class='tarkib-ar'>اَلْأَلْوَانُ: أَبْيَضُ، أَسْوَدُ، أَحْمَرُ، أَزْرَقُ، أَخْضَرُ</div>
+          <div class='tarkib-lat'>al-alwaan: abyadh, aswad, ahmar, azraq, akhdhar — <strong>Warna-warna: putih, hitam, merah, biru, hijau</strong></div>
+          <div class='tarkib-note'>Tip: Kata sifat warna berada di belakang kata benda.</div>
+        </div>
+    </div>
+  </div>
+
+  <div class='card hiwar-card'>
+    <h4>3. Percakapan (Hiwar) — Baca Keras & Pahami Artinya</h4>
+    <div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>الْبَائِعُ:</span> أَهْلًا وَسَهْلًا، مَاذَا تُرِيْدُ؟</div>
+          <div class='hiwar-lat'>Al-Baa-i&#x27;: Ahlan wa sahlan, maadzaa turiidu?</div>
+          <div class='hiwar-id'>Penjual: Selamat datang, apa yang kamu inginkan?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>الْمُشْتَرِي:</span> أُرِيْدُ قَمِيْصًا، مِنْ فَضْلِكَ.</div>
+          <div class='hiwar-lat'>Al-Musytarii: Uriidu qamiishan, min fadhlika.</div>
+          <div class='hiwar-id'>Pembeli: Saya mau sebuah kemeja, permisi/tolong.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>الْبَائِعُ:</span> تَفَضَّلْ هُنَا، هٰذَا قِسْمُ الْقُمْصَانِ. أَيَّ لَوْنٍ تُرِيْدُ؟</div>
+          <div class='hiwar-lat'>Al-Baa-i&#x27;: Tafadhdhal hunaa, haadzaa qismul qumshaan. Ayya launin turiidu?</div>
+          <div class='hiwar-id'>Penjual: Silakan di sini, ini bagian kemeja. Warna apa yang kamu mau?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>الْمُشْتَرِي:</span> أُرِيْدُ قَمِيْصًا أَبْيَضَ وَثَوْبًا أَزْرَقَ.</div>
+          <div class='hiwar-lat'>Al-Musytarii: Uriidu qamiishan abyadha wa tsauban azraqa.</div>
+          <div class='hiwar-id'>Pembeli: Saya mau kemeja putih dan baju biru.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>الْبَائِعُ:</span> تَفَضَّلْ، هٰذَا الْقَمِيْصُ جَمِيْلٌ جِدًّا.</div>
+          <div class='hiwar-lat'>Al-Baa-i&#x27;: Tafadhdhal, haadzal qamiishu jamiilun jiddan.</div>
+          <div class='hiwar-id'>Penjual: Silakan, kemeja ini sangat bagus.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>الْمُشْتَرِي:</span> بِكَمِ الْقَمِيْصُ؟</div>
+          <div class='hiwar-lat'>Al-Musytarii: Bikamil qamiishu?</div>
+          <div class='hiwar-id'>Pembeli: Berapa harga kemeja ini?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>الْبَائِعُ:</span> الْقَمِيْصُ بِثَلَاثِيْنَ رِيَالًا.</div>
+          <div class='hiwar-lat'>Al-Baa-i&#x27;: Al-qamiishu bitsalaatsiina riyaalan.</div>
+          <div class='hiwar-id'>Penjual: Kemeja ini harganya tiga puluh riyal.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>الْمُشْتَرِي:</span> تَفَضَّلْ هٰذِهِ ثَلَاثُوْنَ رِيَالًا. شُكْرًا.</div>
+          <div class='hiwar-lat'>Al-Musytarii: Tafadhdhal haadzihi tsalaatsuuna riyaalan. Syukran.</div>
+          <div class='hiwar-id'>Pembeli: Ini tiga puluh riyal. Terima kasih.</div>
+        </div>
+  </div>
+
+  <div class='card quiz-card'>
+    <h4>4. Latihan Mandiri Asrama (Tutup Bagian Atas Dulu!)</h4>
+    <ol class='quiz-list'><li><div class='q-prompt'>Apa arti kata التَّسَوُّقُ?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Berbelanja</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Bekerja</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Berpergian</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Berobat</span></span></div></li><li><div class='q-prompt'>Orang yang menjual barang di pasar disebut ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>بَائِعٌ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>مُشْتَرٍ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>مُدَرِّسٌ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>طَالِبٌ</span></span></div></li><li><div class='q-prompt'>Kalimat untuk menanyakan harga baju adalah ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>بِكَمِ الثَّوْبُ؟</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>أَيْنَ الثَّوْبُ؟</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>مَنْ هٰذَا؟</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>مَتَى التَّسَوُّقُ؟</span></span></div></li><li><div class='q-prompt'>Apa arti kata أُرِيْدُ?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Saya ingin / mau</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Saya tinggal</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Saya makan</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Saya tidur</span></span></div></li><li><div class='q-prompt'>Bahasa Arab untuk warna &quot;hijau&quot; adalah ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>أَخْضَرُ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>أَحْمَرُ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>أَزْرَقُ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>أَسْوَدُ</span></span></div></li><li><div class='q-prompt'>Lawan kata dari غَالٍ (mahal) adalah ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>رَخِيْصٌ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>كَبِيْرٌ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>طَوِيْلٌ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>جَمِيْلٌ</span></span></div></li></ol>
+    <div class='answer-strip'><b>Kunci Jawaban Unit 9:</b> <b>1.</b> A (<span class='ar-inline'>Berbelanja</span>) &nbsp;|&nbsp; <b>2.</b> A (<span class='ar-inline'>بَائِعٌ</span>) &nbsp;|&nbsp; <b>3.</b> A (<span class='ar-inline'>بِكَمِ الثَّوْبُ؟</span>) &nbsp;|&nbsp; <b>4.</b> A (<span class='ar-inline'>Saya ingin / mau</span>) &nbsp;|&nbsp; <b>5.</b> A (<span class='ar-inline'>أَخْضَرُ</span>) &nbsp;|&nbsp; <b>6.</b> A (<span class='ar-inline'>رَخِيْصٌ</span>)</div>
+  </div>
+</section>
+
+
+<section class='unit-page'>
+  <header class='unit-head'>
+    <span class='badge'>Bagian 2 (Lanjutan) • Wahdah 10</span>
+    <div class='unit-titles'>
+      <h2 class='ar-title'>الْجَوُّ</h2>
+      <h3>Unit 10: Cuaca dan Musim</h3>
+    </div>
+    <div class='check-pills'>
+      <span>[ ] Belajar di Tablet</span>
+      <span>[ ] Hafal Kosakata</span>
+      <span>[ ] Lulus Kuis Kertas</span>
+    </div>
+  </header>
+
+  <div class='two-col'>
+    <div class='card'>
+      <h4>1. Kosakata Inti (Mufradat)</h4>
+      <table class='vocab-table'>
+        <thead><tr><th>Arab</th><th>Cara Baca</th><th>Arti Indonesia</th></tr></thead>
+        <tbody><tr><td class='ar'>اَلْجَوُّ</td><td class='lat'>al-jawwu</td><td>Cuaca / udara</td></tr>
+<tr><td class='ar'>حَارٌّ / بَارِدٌ</td><td class='lat'>haarrun / baaridun</td><td>Panas / Dingin</td></tr>
+<tr><td class='ar'>مُعْتَدِلٌ</td><td class='lat'>mu&#x27;tadilun</td><td>Sejuk / sedang</td></tr>
+<tr><td class='ar'>مَطَرٌ</td><td class='lat'>matharun</td><td>Hujan</td></tr>
+<tr><td class='ar'>شَمْسٌ / سَمَاءٌ</td><td class='lat'>syamsun / samaa-un</td><td>Matahari / Langit</td></tr>
+<tr><td class='ar'>فَصْلُ الصَّيْفِ</td><td class='lat'>fashlush shaifi</td><td>Musim panas / kemarau</td></tr>
+<tr><td class='ar'>فَصْلُ الشِّتَاءِ</td><td class='lat'>fashlusy syitaa-i</td><td>Musim dingin</td></tr>
+<tr><td class='ar'>دَرَجَةُ الْحَرَارَةِ</td><td class='lat'>darajatul haraarah</td><td>Suhu udara</td></tr></tbody>
+      </table>
+    </div>
+    <div class='card'>
+      <h4>2. Pola Kalimat (Tarkib)</h4>
+      <div class='tarkib-item'>
+          <div class='tarkib-ar'>كَيْفَ الْجَوُّ الْيَوْمَ؟ الْجَوُّ حَارٌّ / بَارِدٌ / مُعْتَدِلٌ</div>
+          <div class='tarkib-lat'>kaifal jawwul yaum? al-jawwu haarrun / baaridun / mu&#x27;tadilun — <strong>Bagaimana cuaca hari ini? Cuacanya panas / dingin / sejuk</strong></div>
+          <div class='tarkib-note'>Tip: Pertanyaan tentang cuaca menggunakan كَيْفَ الْجَوُّ.</div>
+        </div>
+<div class='tarkib-item'>
+          <div class='tarkib-ar'>أَرْبَعَةُ فُصُوْلٍ: الصَّيْفُ، الشِّتَاءُ، الرَّبِيْعُ، الْخَرِيْفُ</div>
+          <div class='tarkib-lat'>arba&#x27;atu fushuul: ash-shaif, asy-syitaa&#x27;, ar-rabii&#x27;, al-khariif — <strong>Empat musim: panas, dingin, semi, gugur</strong></div>
+          <div class='tarkib-note'>Tip: Musim hujan di daerah tropis sering disebut فَصْلُ الْمَطَرِ.</div>
+        </div>
+    </div>
+  </div>
+
+  <div class='card hiwar-card'>
+    <h4>3. Percakapan (Hiwar) — Baca Keras & Pahami Artinya</h4>
+    <div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>حَسَنٌ:</span> كَيْفَ الْجَوُّ فِي الْخَارِجِ يَا بَدْرُ؟</div>
+          <div class='hiwar-lat'>Hasanu: Kaifal jawwu fil khaariji yaa Badru?</div>
+          <div class='hiwar-id'>Hasan: Bagaimana cuaca di luar, wahai Badr?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>بَدْرٌ:</span> السَّمَاءُ تُمْطِرُ الْآنَ! هٰذَا فَصْلُ الشِّتَاءِ.</div>
+          <div class='hiwar-lat'>Badrun: As-samaa-u tumthirul aan! Haadzaa fashlusy syitaa-i.</div>
+          <div class='hiwar-id'>Badr: Langit sedang turun hujan sekarang! Ini musim dingin.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>حَسَنٌ:</span> كَيْفَ دَرَجَةُ الْحَرَارَةِ الْيَوْمَ؟</div>
+          <div class='hiwar-lat'>Hasanu: Kaifa darajatul haraaratil yaum?</div>
+          <div class='hiwar-id'>Hasan: Bagaimana suhu udara hari ini?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>بَدْرٌ:</span> الْجَوُّ بَارِدٌ جِدًّا. اِلْبَسْ مِعْطَفًا دَافِئًا.</div>
+          <div class='hiwar-lat'>Badrun: Al-jawwu baaridun jiddan. Ilbas mi&#x27;thafan daafi-an.</div>
+          <div class='hiwar-id'>Badr: Cuacanya sangat dingin. Pakailah jaket yang hangat.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>حَسَنٌ:</span> وَفِيْ بَلَدِيْ إِنْدُوْنِيْسِيَا، الْجَوُّ دَافِئٌ وَمُعْتَدِلٌ.</div>
+          <div class='hiwar-lat'>Hasanu: Wa fii baladii Induunisiya, al-jawwu daafi-un wa mu&#x27;tadilun.</div>
+          <div class='hiwar-id'>Hasan: Dan di negaraku Indonesia, cuacanya hangat dan sejuk.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>بَدْرٌ:</span> مَا أَجْمَلَ الْجَوَّ الْمُعْتَدِلَ!</div>
+          <div class='hiwar-lat'>Badrun: Maa ajmalal jawwal mu&#x27;tadil!</div>
+          <div class='hiwar-id'>Badr: Alangkah indahnya cuaca yang sejuk!</div>
+        </div>
+  </div>
+
+  <div class='card quiz-card'>
+    <h4>4. Latihan Mandiri Asrama (Tutup Bagian Atas Dulu!)</h4>
+    <ol class='quiz-list'><li><div class='q-prompt'>Apa arti kata الْجَوُّ?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Cuaca</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Pasar</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Pekerjaan</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Sekolah</span></span></div></li><li><div class='q-prompt'>Lawan kata dari حَارٌّ (panas) adalah ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>بَارِدٌ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>طَوِيْلٌ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>قَرِيْبٌ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>سَعِيْدٌ</span></span></div></li><li><div class='q-prompt'>Apa arti kata مُعْتَدِلٌ?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Sejuk / sedang (tidak terlalu panas atau dingin)</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Sangat panas</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Membeku</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Gelap</span></span></div></li><li><div class='q-prompt'>Musim dingin disebut ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>فَصْلُ الشِّتَاءِ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>فَصْلُ الصَّيْفِ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>فَصْلُ الرَّبِيْعِ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>فَصْلُ الْخَرِيْفِ</span></span></div></li><li><div class='q-prompt'>Musim panas disebut ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>فَصْلُ الصَّيْفِ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>فَصْلُ الشِّتَاءِ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>فَصْلُ الرَّبِيْعِ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>فَصْلُ الْخَرِيْفِ</span></span></div></li><li><div class='q-prompt'>Apa arti kalimat &quot;تُمْطِرُ السَّمَاءُ&quot;?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Hujan turun dari langit</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Matahari terbit</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Langit berwarna biru</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Saya pergi berenang</span></span></div></li></ol>
+    <div class='answer-strip'><b>Kunci Jawaban Unit 10:</b> <b>1.</b> A (<span class='ar-inline'>Cuaca</span>) &nbsp;|&nbsp; <b>2.</b> A (<span class='ar-inline'>بَارِدٌ</span>) &nbsp;|&nbsp; <b>3.</b> A (<span class='ar-inline'>Sejuk / sedang (tidak terlalu panas atau dingin)</span>) &nbsp;|&nbsp; <b>4.</b> A (<span class='ar-inline'>فَصْلُ الشِّتَاءِ</span>) &nbsp;|&nbsp; <b>5.</b> A (<span class='ar-inline'>فَصْلُ الصَّيْفِ</span>) &nbsp;|&nbsp; <b>6.</b> A (<span class='ar-inline'>Hujan turun dari langit</span>)</div>
+  </div>
+</section>
+
+
+<section class='unit-page'>
+  <header class='unit-head'>
+    <span class='badge'>Bagian 2 (Lanjutan) • Wahdah 11</span>
+    <div class='unit-titles'>
+      <h2 class='ar-title'>النَّاسُ وَالْأَمَاكِنُ</h2>
+      <h3>Unit 11: Orang dan Tempat</h3>
+    </div>
+    <div class='check-pills'>
+      <span>[ ] Belajar di Tablet</span>
+      <span>[ ] Hafal Kosakata</span>
+      <span>[ ] Lulus Kuis Kertas</span>
+    </div>
+  </header>
+
+  <div class='two-col'>
+    <div class='card'>
+      <h4>1. Kosakata Inti (Mufradat)</h4>
+      <table class='vocab-table'>
+        <thead><tr><th>Arab</th><th>Cara Baca</th><th>Arti Indonesia</th></tr></thead>
+        <tbody><tr><td class='ar'>مَدِيْنَةٌ</td><td class='lat'>madiinatun</td><td>Kota</td></tr>
+<tr><td class='ar'>قَرْيَةٌ</td><td class='lat'>qaryatun</td><td>Desa / kampung</td></tr>
+<tr><td class='ar'>بَلَدٌ / وَطَنٌ</td><td class='lat'>baladun / wathanun</td><td>Negara / tanah air</td></tr>
+<tr><td class='ar'>عَاصِمَةٌ</td><td class='lat'>&#x27;aashimatun</td><td>Ibu kota</td></tr>
+<tr><td class='ar'>مُزْدَحِمَةٌ</td><td class='lat'>muzdahimatun</td><td>Ramai / padat</td></tr>
+<tr><td class='ar'>هَادِئَةٌ</td><td class='lat'>haadi-atun</td><td>Tenang / damai</td></tr>
+<tr><td class='ar'>نَاسٌ / سُكَّانٌ</td><td class='lat'>naasun / sukkaanun</td><td>Orang-orang / penduduk</td></tr>
+<tr><td class='ar'>جَامِعَةٌ / مَعْهَدٌ</td><td class='lat'>jaami&#x27;atun / ma&#x27;hadun</td><td>Universitas / Pesantren</td></tr></tbody>
+      </table>
+    </div>
+    <div class='card'>
+      <h4>2. Pola Kalimat (Tarkib)</h4>
+      <div class='tarkib-item'>
+          <div class='tarkib-ar'>لِمَاذَا تَرَكْتَ الْقَرْيَةَ؟ / سَكَنْتُ فِي الْمَدِيْنَةِ</div>
+          <div class='tarkib-lat'>limaadzaa taraktal qaryah? / sakantu fil madiinah — <strong>Mengapa kamu meninggalkan desa? / Saya tinggal di kota</strong></div>
+          <div class='tarkib-note'>Tip: Kata kerja lampau (fi&#x27;il madhi): تَرَكْتَ (kamu telah meninggalkan), سَكَنْتُ (saya telah tinggal).</div>
+        </div>
+<div class='tarkib-item'>
+          <div class='tarkib-ar'>الْمَدِيْنَةُ كَبِيْرَةٌ وَالْقَرْيَةُ هَادِئَةٌ</div>
+          <div class='tarkib-lat'>al-madiinatu kabiiratun wal qaryatu haadi-atun — <strong>Kota itu besar dan desa itu tenang</strong></div>
+          <div class='tarkib-note'>Tip: Perhatikan huruf ة pada kata sifat untuk mengikuti kata benda perempuan (مَدِيْنَةٌ / قَرْيَةٌ).</div>
+        </div>
+    </div>
+  </div>
+
+  <div class='card hiwar-card'>
+    <h4>3. Percakapan (Hiwar) — Baca Keras & Pahami Artinya</h4>
+    <div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>ثَابِتٌ:</span> لِمَاذَا جِئْتَ إِلَى هٰذِهِ الْمَدِيْنَةِ يَا مَالِكُ؟</div>
+          <div class='hiwar-lat'>Tsaabitun: Limaadzaa ji&#x27;ta ilaa haadzihil madiinati yaa Maaliku?</div>
+          <div class='hiwar-id'>Tsabit: Mengapa kamu datang ke kota ini, wahai Malik?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>مَالِكٌ:</span> جِئْتُ لِلدِّرَاسَةِ فِي الْمَعْهَدِ.</div>
+          <div class='hiwar-lat'>Maalikun: Ji&#x27;tu lid-diraasati fil ma&#x27;hadi.</div>
+          <div class='hiwar-id'>Malik: Saya datang untuk belajar di pesantren.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>ثَابِتٌ:</span> هَلِ الْمَدِيْنَةُ كَبِيْرَةٌ وَمُزْدَحِمَةٌ؟</div>
+          <div class='hiwar-lat'>Tsaabitun: Halil madiinatu kabiiratun wa muzdahimatun?</div>
+          <div class='hiwar-id'>Tsabit: Apakah kota ini besar dan ramai?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>مَالِكٌ:</span> نَعَمْ، هِيَ كَبِيْرَةٌ، وَلٰكِنَّهَا جَمِيْلَةٌ.</div>
+          <div class='hiwar-lat'>Maalikun: Na&#x27;am, hiya kabiiratun, wa laakinnahaa jamiilatun.</div>
+          <div class='hiwar-id'>Malik: Ya, kota ini besar, tetapi indah.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>ثَابِتٌ:</span> أَيُّهُمَا أَفْضَلُ عِنْدَكَ: اَلْقَرْيَةُ أَمِ الْمَدِيْنَةُ؟</div>
+          <div class='hiwar-lat'>Tsaabitun: Ayyuhumaa afdhalu &#x27;indaka: al-qaryatu amil madiinatu?</div>
+          <div class='hiwar-id'>Tsabit: Mana yang lebih baik menurutmu: desa atau kota?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>مَالِكٌ:</span> اَلْقَرْيَةُ هَادِئَةٌ وَنَقِيَّةٌ، وَالْمَدِيْنَةُ فِيْهَا مَدَارِسُ وَمَكْتَبَاتٌ كَثِيْرَةٌ.</div>
+          <div class='hiwar-lat'>Maalikun: Al-qaryatu haadi-atun wa naqiyyatun, wal madiinatu fiihaa madaarisu wa maktabaatun katsiiratun.</div>
+          <div class='hiwar-id'>Malik: Desa itu tenang dan bersih, sedangkan kota memiliki banyak sekolah dan perpustakaan.</div>
+        </div>
+  </div>
+
+  <div class='card quiz-card'>
+    <h4>4. Latihan Mandiri Asrama (Tutup Bagian Atas Dulu!)</h4>
+    <ol class='quiz-list'><li><div class='q-prompt'>Lawan kata dari مَدِيْنَةٌ (kota) adalah ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>قَرْيَةٌ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>عَاصِمَةٌ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>جَامِعَةٌ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>شَقَّةٌ</span></span></div></li><li><div class='q-prompt'>Apa arti kata هَادِئَةٌ?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Tenang / tidak bising</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Ramai / padat</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Mahal</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Panas</span></span></div></li><li><div class='q-prompt'>Jakarta adalah ... negara Indonesia.</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>عَاصِمَةُ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>قَرْيَةُ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>حَدِيْقَةُ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>صُوْرَةُ</span></span></div></li><li><div class='q-prompt'>Apa arti kata &quot;سُكَّانٌ&quot;?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Penduduk / warga</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Makanan</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Musim</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Rumah sakit</span></span></div></li><li><div class='q-prompt'>Kalimat &quot;Saya datang untuk belajar&quot; dalam bahasa Arab adalah ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>جِئْتُ لِلدِّرَاسَةِ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>تَرَكْتُ الْكِتَابَ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>نِمْتُ فِي الْبَيْتِ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>ذَهَبْتُ إِلَى السُّوْقِ</span></span></div></li><li><div class='q-prompt'>Kata tunjuk yang benar untuk kata قَرْيَةٌ adalah ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>هٰذِهِ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>هٰذَا</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>هُوَ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>أَنْتَ</span></span></div></li></ol>
+    <div class='answer-strip'><b>Kunci Jawaban Unit 11:</b> <b>1.</b> A (<span class='ar-inline'>قَرْيَةٌ</span>) &nbsp;|&nbsp; <b>2.</b> A (<span class='ar-inline'>Tenang / tidak bising</span>) &nbsp;|&nbsp; <b>3.</b> A (<span class='ar-inline'>عَاصِمَةُ</span>) &nbsp;|&nbsp; <b>4.</b> A (<span class='ar-inline'>Penduduk / warga</span>) &nbsp;|&nbsp; <b>5.</b> A (<span class='ar-inline'>جِئْتُ لِلدِّرَاسَةِ</span>) &nbsp;|&nbsp; <b>6.</b> A (<span class='ar-inline'>هٰذِهِ</span>)</div>
+  </div>
+</section>
+
+
+<section class='unit-page'>
+  <header class='unit-head'>
+    <span class='badge'>Bagian 2 (Lanjutan) • Wahdah 12</span>
+    <div class='unit-titles'>
+      <h2 class='ar-title'>الْهِوَايَاتُ</h2>
+      <h3>Unit 12: Hobi dan Waktu Luang</h3>
+    </div>
+    <div class='check-pills'>
+      <span>[ ] Belajar di Tablet</span>
+      <span>[ ] Hafal Kosakata</span>
+      <span>[ ] Lulus Kuis Kertas</span>
+    </div>
+  </header>
+
+  <div class='two-col'>
+    <div class='card'>
+      <h4>1. Kosakata Inti (Mufradat)</h4>
+      <table class='vocab-table'>
+        <thead><tr><th>Arab</th><th>Cara Baca</th><th>Arti Indonesia</th></tr></thead>
+        <tbody><tr><td class='ar'>هِوَايَةٌ / هِوَايَاتٌ</td><td class='lat'>hiwaayatun / hiwaayaatun</td><td>Hobi / Hobi-hobi</td></tr>
+<tr><td class='ar'>اَلْقِرَاءَةُ</td><td class='lat'>al-qiraa-atu</td><td>Membaca</td></tr>
+<tr><td class='ar'>اَلْخَطُّ الْعَرَبِيُّ</td><td class='lat'>al-khaththul &#x27;arabiyyu</td><td>Kaligrafi Arab</td></tr>
+<tr><td class='ar'>اَلرِّيَاضَةُ</td><td class='lat'>ar-riyaadhatu</td><td>Olahraga</td></tr>
+<tr><td class='ar'>اَلرَّسْمُ</td><td class='lat'>ar-rasmu</td><td>Menggambar / melukis</td></tr>
+<tr><td class='ar'>اَلرِّحْلَاتُ</td><td class='lat'>ar-rihlaatu</td><td>Wisata / perjalanan alam</td></tr>
+<tr><td class='ar'>جَمْعُ الطَّوَابِعِ</td><td class='lat'>jam&#x27;uth thawaabi&#x27;</td><td>Mengoleksi prangko</td></tr>
+<tr><td class='ar'>جَمْعِيَّةٌ</td><td class='lat'>jam&#x27;iyyatun</td><td>Klub / perkumpulan kegiatan</td></tr></tbody>
+      </table>
+    </div>
+    <div class='card'>
+      <h4>2. Pola Kalimat (Tarkib)</h4>
+      <div class='tarkib-item'>
+          <div class='tarkib-ar'>مَا هِوَايَتُكَ؟ هِوَايَتِي الْقِرَاءَةُ / الرِّيَاضَةُ</div>
+          <div class='tarkib-lat'>maa hiwaayatuka? hiwaayatil qiraa-atu / ar-riyaadhatu — <strong>Apa hobimu? Hobiku membaca / olahraga</strong></div>
+          <div class='tarkib-note'>Tip: هِوَايَةٌ berbentuk muannats, jadi akhiran kepemilikan tetap هِوَايَتِيْ (hobiku).</div>
+        </div>
+<div class='tarkib-item'>
+          <div class='tarkib-ar'>هَلْ زُرْتَ مَعْرِضَ الْهِوَايَاتِ؟</div>
+          <div class='tarkib-lat'>hal zurta ma&#x27;ridhal hiwaayaat? — <strong>Apakah kamu sudah mengunjungi pameran hobi?</strong></div>
+          <div class='tarkib-note'>Tip: Kata kerja untuk kegiatan hobi: اَلْقِرَاءَةُ، اَلْكِتَابَةُ، اَلْخَطُّ، اَلرِّحْلَاتُ.</div>
+        </div>
+    </div>
+  </div>
+
+  <div class='card hiwar-card'>
+    <h4>3. Percakapan (Hiwar) — Baca Keras & Pahami Artinya</h4>
+    <div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>شَرِيْفٌ:</span> مَا هِوَايَتُكَ يَا شَاكِرُ؟</div>
+          <div class='hiwar-lat'>Syariifun: Maa hiwaayatuka yaa Syaakiru?</div>
+          <div class='hiwar-id'>Syarif: Apa hobimu, wahai Syakir?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>شَاكِرٌ:</span> هِوَايَاتِيْ كَثِيْرَةٌ: اَلْقِرَاءَةُ، وَالسَّفَرُ، وَالرِّيَاضَةُ. وَمَا هِوَايَاتُكَ أَنْتَ؟</div>
+          <div class='hiwar-lat'>Syaakirun: Hiwaayaatii katsiiratun: al-qiraa-atu, was-safaru, war-riyaadhatu. Wa maa hiwaayaatuka anta?</div>
+          <div class='hiwar-id'>Syakir: Hobiku banyak: membaca, bepergian, dan olahraga. Dan apa hobimu?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>شَرِيْفٌ:</span> هِوَايَاتِي الرِّيَاضَةُ وَالرِّحْلَاتُ وَالْخَطُّ الْعَرَبِيُّ.</div>
+          <div class='hiwar-lat'>Syariifun: Hiwaayaatir riyaadhatu war-rihlaatu wal khaththul &#x27;arabiyyu.</div>
+          <div class='hiwar-id'>Syarif: Hobiku olahraga, jalan-jalan/wisata, dan kaligrafi Arab.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>شَاكِرٌ:</span> مَاذَا تَقْرَأُ يَا شَرِيْفُ؟</div>
+          <div class='hiwar-lat'>Syaakirun: Maadzaa taqra-u yaa Syariifu?</div>
+          <div class='hiwar-id'>Syakir: Apa yang kamu baca, wahai Syarif?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>شَرِيْفٌ:</span> أَقْرَأُ الْكُتُبَ وَالْمَجَلَّاتِ الْإِسْلَامِيَّةَ.</div>
+          <div class='hiwar-lat'>Syariifun: Aqra-ul kutuba wal majallaatil islaamiyyah.</div>
+          <div class='hiwar-id'>Syarif: Saya membaca buku-buku dan majalah Islami.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>شَاكِرٌ:</span> هَلْ تَزُوْرُ مَعْرِضَ الْكِتَابِ؟</div>
+          <div class='hiwar-lat'>Syaakirun: Hal tazuuru ma&#x27;ridhal kitaab?</div>
+          <div class='hiwar-id'>Syakir: Apakah kamu mengunjungi pameran buku?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>شَرِيْفٌ:</span> نَعَمْ، أَزُوْرُهُ كُلَّ عَامٍ، وَأَشْتَرِيْ كُتُبًا مُفِيْدَةً.</div>
+          <div class='hiwar-lat'>Syariifun: Na&#x27;am, azuuruhu kulla &#x27;aamin, wa asytarii kutuban mufiidah.</div>
+          <div class='hiwar-id'>Syarif: Ya, saya mengunjunginya setiap tahun dan membeli buku-buku yang bermanfaat.</div>
+        </div>
+  </div>
+
+  <div class='card quiz-card'>
+    <h4>4. Latihan Mandiri Asrama (Tutup Bagian Atas Dulu!)</h4>
+    <ol class='quiz-list'><li><div class='q-prompt'>Apa arti kata هِوَايَةٌ?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Hobi / kegemaran</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Pekerjaan</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Sekolah</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Perjalanan</span></span></div></li><li><div class='q-prompt'>Bagaimana cara bertanya &quot;Apa hobimu?&quot; kepada teman laki-laki?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>مَا هِوَايَتُكَ؟</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>أَيْنَ هِوَايَتُكَ؟</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>مَتَى هِوَايَتُكَ؟</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>بِكَمْ هِوَايَتُكَ؟</span></span></div></li><li><div class='q-prompt'>Apa arti kata اَلْخَطُّ الْعَرَبِيُّ?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Kaligrafi Arab</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Olahraga lari</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Membaca majalah</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Menggambar bunga</span></span></div></li><li><div class='q-prompt'>Kata اَلرِّيَاضَةُ berarti ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Olahraga</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Membaca</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Menulis</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Wisata</span></span></div></li><li><div class='q-prompt'>Apa arti kata &quot;اَلسِّبَاحَةُ&quot; sebagai salah satu hobi olahraga?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Berenang</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Sepak bola</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Membaca</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Melukis</span></span></div></li><li><div class='q-prompt'>Apa arti ungkapan &quot;وَقْتُ الْفَرَاغِ&quot;?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Waktu luang / waktu senggang</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Waktu shalat</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Jam belajar</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Hari ujian</span></span></div></li></ol>
+    <div class='answer-strip'><b>Kunci Jawaban Unit 12:</b> <b>1.</b> A (<span class='ar-inline'>Hobi / kegemaran</span>) &nbsp;|&nbsp; <b>2.</b> A (<span class='ar-inline'>مَا هِوَايَتُكَ؟</span>) &nbsp;|&nbsp; <b>3.</b> A (<span class='ar-inline'>Kaligrafi Arab</span>) &nbsp;|&nbsp; <b>4.</b> A (<span class='ar-inline'>Olahraga</span>) &nbsp;|&nbsp; <b>5.</b> A (<span class='ar-inline'>Berenang</span>) &nbsp;|&nbsp; <b>6.</b> A (<span class='ar-inline'>Waktu luang / waktu senggang</span>)</div>
+  </div>
+</section>
+
+
+<section class='unit-page'>
+  <header class='unit-head'>
+    <span class='badge'>Bagian 2 (Lanjutan) • Wahdah 13</span>
+    <div class='unit-titles'>
+      <h2 class='ar-title'>السَّفَرُ</h2>
+      <h3>Unit 13: Perjalanan</h3>
+    </div>
+    <div class='check-pills'>
+      <span>[ ] Belajar di Tablet</span>
+      <span>[ ] Hafal Kosakata</span>
+      <span>[ ] Lulus Kuis Kertas</span>
+    </div>
+  </header>
+
+  <div class='two-col'>
+    <div class='card'>
+      <h4>1. Kosakata Inti (Mufradat)</h4>
+      <table class='vocab-table'>
+        <thead><tr><th>Arab</th><th>Cara Baca</th><th>Arti Indonesia</th></tr></thead>
+        <tbody><tr><td class='ar'>اَلسَّفَرُ</td><td class='lat'>as-safaru</td><td>Perjalanan / bepergian</td></tr>
+<tr><td class='ar'>مَطَارٌ</td><td class='lat'>mathaarun</td><td>Bandara</td></tr>
+<tr><td class='ar'>طَائِرَةٌ</td><td class='lat'>thaa-iratun</td><td>Pesawat terbang</td></tr>
+<tr><td class='ar'>تَذْكِرَةٌ</td><td class='lat'>tadzkiratun</td><td>Tiket</td></tr>
+<tr><td class='ar'>جَوَازُ السَّفَرِ</td><td class='lat'>jawaazus safar</td><td>Paspor</td></tr>
+<tr><td class='ar'>حَقِيْبَةُ السَّفَرِ</td><td class='lat'>haqiibatus safar</td><td>Koper / tas perjalanan</td></tr>
+<tr><td class='ar'>حَافِلَةٌ / قِطَارٌ</td><td class='lat'>haafilatun / qithaarun</td><td>Bus / Kereta api</td></tr>
+<tr><td class='ar'>رِحْلَةٌ سَعِيْدَةٌ</td><td class='lat'>rihlatun sa&#x27;iidatun</td><td>Selamat jalan / perjalanan yang menyenangkan</td></tr></tbody>
+      </table>
+    </div>
+    <div class='card'>
+      <h4>2. Pola Kalimat (Tarkib)</h4>
+      <div class='tarkib-item'>
+          <div class='tarkib-ar'>إِلَى أَيْنَ تُسَافِرُ؟ أُسَافِرُ إِلَى مَكَّةَ</div>
+          <div class='tarkib-lat'>ilaa aina tusaafiru? usaafiru ilaa Makkah — <strong>Ke mana kamu bepergian? Saya bepergian ke Makkah</strong></div>
+          <div class='tarkib-note'>Tip: إِلَى أَيْنَ menanyakan tujuan perjalanan.</div>
+        </div>
+<div class='tarkib-item'>
+          <div class='tarkib-ar'>هَلْ حَجَزْتَ التَّذْكِرَةَ؟ نَعَمْ، حَجَزْتُهَا</div>
+          <div class='tarkib-lat'>hal hajaztat tadzkirah? na&#x27;am, hajaztuhaa — <strong>Apakah kamu sudah memesan tiket? Ya, sudah saya pesan</strong></div>
+          <div class='tarkib-note'>Tip: Kata -هَا kembali ke التَّذْكِرَةُ (perempuan).</div>
+        </div>
+    </div>
+  </div>
+
+  <div class='card hiwar-card'>
+    <h4>3. Percakapan (Hiwar) — Baca Keras & Pahami Artinya</h4>
+    <div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>الْمُوَظَّفُ:</span> أَهْلًا وَسَهْلًا. أَيْنَ جَوَازُ السَّفَرِ؟</div>
+          <div class='hiwar-lat'>Al-Muwadhdhaf: Ahlan wa sahlan. Aina jawaazus safar?</div>
+          <div class='hiwar-id'>Petugas: Selamat datang. Di mana paspormu?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>الْمُسَافِرُ:</span> تَفَضَّلْ، هٰذَا هُوَ جَوَازُ السَّفَرِ، وَهٰذِهِ التَّذْكِرَةُ.</div>
+          <div class='hiwar-lat'>Al-Musaafir: Tafadhdhal, haadzaa huwa jawaazus safar, wa haadzihit tadzkirah.</div>
+          <div class='hiwar-id'>Musafir: Silakan, ini paspornya, dan ini tiketnya.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>الْمُوَظَّفُ:</span> إِلَى أَيْنَ تُسَافِرُ؟</div>
+          <div class='hiwar-lat'>Al-Muwadhdhaf: Ilaa aina tusaafiru?</div>
+          <div class='hiwar-id'>Petugas: Ke mana kamu bepergian?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>الْمُسَافِرُ:</span> أُسَافِرُ إِلَى جَاكَرْتَا عَلَى الطَّائِرَةِ.</div>
+          <div class='hiwar-lat'>Al-Musaafir: Usaafiru ilaa Jaakartaa &#x27;alath thaa-irah.</div>
+          <div class='hiwar-id'>Musafir: Saya pergi ke Jakarta naik pesawat.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>الْمُوَظَّفُ:</span> كَمْ حَقِيْبَةً مَعَكَ؟</div>
+          <div class='hiwar-lat'>Al-Muwadhdhaf: Kam haqiibatan ma&#x27;aka?</div>
+          <div class='hiwar-id'>Petugas: Berapa tas/koper yang kamu bawa?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>الْمُسَافِرُ:</span> مَعِيْ حَقِيْبَتَانِ كَبِيْرَتَانِ.</div>
+          <div class='hiwar-lat'>Al-Musaafir: Ma&#x27;ii haqiibataani kabiirataan.</div>
+          <div class='hiwar-id'>Musafir: Saya membawa dua koper besar.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>الْمُوَظَّفُ:</span> تَفَضَّلْ بِطَاقَةَ الصُّعُوْدِ. رِحْلَةً سَعِيْدَةً!</div>
+          <div class='hiwar-lat'>Al-Muwadhdhaf: Tafadhdhal bithaaqatash shu&#x27;uudi. Rihlatan sa&#x27;iidatan!</div>
+          <div class='hiwar-id'>Petugas: Silakan kartu naik pesawatnya (boarding pass). Semoga perjalanannya menyenangkan!</div>
+        </div>
+  </div>
+
+  <div class='card quiz-card'>
+    <h4>4. Latihan Mandiri Asrama (Tutup Bagian Atas Dulu!)</h4>
+    <ol class='quiz-list'><li><div class='q-prompt'>Apa arti kata مَطَارٌ?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Bandara</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Stasiun</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Pelabuhan</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Terminal bus</span></span></div></li><li><div class='q-prompt'>Alat transportasi udara yang disebut طَائِرَةٌ adalah ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Pesawat terbang</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Kereta api</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Bus</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Kapal laut</span></span></div></li><li><div class='q-prompt'>Dokumen yang artinya &quot;tiket&quot; adalah ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>تَذْكِرَةٌ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>حَقِيْبَةٌ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>رِحْلَةٌ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>بِطَاقَةٌ</span></span></div></li><li><div class='q-prompt'>Apa arti kata قِطَارٌ?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Kereta api</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Mobil</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Bus</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Sepeda</span></span></div></li><li><div class='q-prompt'>Apa arti kata حَافِلَةٌ?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Bus</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Pesawat</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Kapal</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Taksi</span></span></div></li><li><div class='q-prompt'>Pertanyaan untuk &quot;Ke mana kamu bepergian?&quot; adalah ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>إِلَى أَيْنَ تُسَافِرُ؟</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>مِنْ أَيْنَ أَنْتَ؟</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>مَتَى تَنَامُ؟</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>بِكَمْ التَّذْكِرَةُ؟</span></span></div></li></ol>
+    <div class='answer-strip'><b>Kunci Jawaban Unit 13:</b> <b>1.</b> A (<span class='ar-inline'>Bandara</span>) &nbsp;|&nbsp; <b>2.</b> A (<span class='ar-inline'>Pesawat terbang</span>) &nbsp;|&nbsp; <b>3.</b> A (<span class='ar-inline'>تَذْكِرَةٌ</span>) &nbsp;|&nbsp; <b>4.</b> A (<span class='ar-inline'>Kereta api</span>) &nbsp;|&nbsp; <b>5.</b> A (<span class='ar-inline'>Bus</span>) &nbsp;|&nbsp; <b>6.</b> A (<span class='ar-inline'>إِلَى أَيْنَ تُسَافِرُ؟</span>)</div>
+  </div>
+</section>
+
+
+<section class='unit-page'>
+  <header class='unit-head'>
+    <span class='badge'>Bagian 2 (Lanjutan) • Wahdah 14</span>
+    <div class='unit-titles'>
+      <h2 class='ar-title'>الْحَجُّ وَالْعُمْرَةُ</h2>
+      <h3>Unit 14: Haji dan Umrah</h3>
+    </div>
+    <div class='check-pills'>
+      <span>[ ] Belajar di Tablet</span>
+      <span>[ ] Hafal Kosakata</span>
+      <span>[ ] Lulus Kuis Kertas</span>
+    </div>
+  </header>
+
+  <div class='two-col'>
+    <div class='card'>
+      <h4>1. Kosakata Inti (Mufradat)</h4>
+      <table class='vocab-table'>
+        <thead><tr><th>Arab</th><th>Cara Baca</th><th>Arti Indonesia</th></tr></thead>
+        <tbody><tr><td class='ar'>اَلْحَجُّ / اَلْعُمْرَةُ</td><td class='lat'>al-hajju / al-&#x27;umratu</td><td>Haji / Umrah</td></tr>
+<tr><td class='ar'>مَكَّةُ / الْمَدِيْنَةُ</td><td class='lat'>Makkatu / al-Madiinatu</td><td>Makkah / Madinah</td></tr>
+<tr><td class='ar'>اَلْكَعْبَةُ</td><td class='lat'>al-ka&#x27;batu</td><td>Ka&#x27;bah</td></tr>
+<tr><td class='ar'>اَلْمَسْجِدُ الْحَرَامُ</td><td class='lat'>al-masjidul haraam</td><td>Masjidil Haram</td></tr>
+<tr><td class='ar'>اَلْإِحْرَامُ / الْمِيْقَاتُ</td><td class='lat'>al-ihraamu / al-miiqaaat</td><td>Ihram / Miqat (batas mulai ihram)</td></tr>
+<tr><td class='ar'>اَلطَّوَافُ</td><td class='lat'>ath-thawaafu</td><td>Tawaf (mengelilingi Ka&#x27;bah 7 kali)</td></tr>
+<tr><td class='ar'>اَلسَّعْيُ</td><td class='lat'>as-sa&#x27;yu</td><td>Sa&#x27;i (berjalan antara Shafa dan Marwah)</td></tr>
+<tr><td class='ar'>وَقَفَ بِعَرَفَةَ</td><td class='lat'>waqafa bi&#x27;Arafah</td><td>Wukuf di Padang Arafah</td></tr></tbody>
+      </table>
+    </div>
+    <div class='card'>
+      <h4>2. Pola Kalimat (Tarkib)</h4>
+      <div class='tarkib-item'>
+          <div class='tarkib-ar'>مَتَى تَذْهَبُ إِلَى مَكَّةَ؟ / لِمَاذَا؟ لِأَدَاءِ الْعُمْرَةِ</div>
+          <div class='tarkib-lat'>mataa tadzhabu ilaa Makkah? / li-adaa-il &#x27;umrah — <strong>Kapan kamu pergi ke Makkah? / Untuk menunaikan umrah</strong></div>
+          <div class='tarkib-note'>Tip: لِأَدَاءِ berarti untuk menunaikan ibadah.</div>
+        </div>
+<div class='tarkib-item'>
+          <div class='tarkib-ar'>يَطُوْفُ حَوْلَ الْكَعْبَةِ وَيَسْعَى بَيْنَ الصَّفَا وَالْمَرْوَةِ</div>
+          <div class='tarkib-lat'>yathuufu haulal ka&#x27;bah wa yas&#x27;aa bainash shafaa wal marwah — <strong>Bertawaf mengelilingi Ka&#x27;bah dan bersa&#x27;i antara Shafa dan Marwah</strong></div>
+          <div class='tarkib-note'>Tip: Kata tempat ibadah penting: حَوْلَ (sekeliling), بَيْنَ (antara).</div>
+        </div>
+    </div>
+  </div>
+
+  <div class='card hiwar-card'>
+    <h4>3. Percakapan (Hiwar) — Baca Keras & Pahami Artinya</h4>
+    <div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>سَمِيْرٌ:</span> مَتَى تَذْهَبُ إِلَى مَكَّةَ يَا عَادِلُ؟</div>
+          <div class='hiwar-lat'>Samiirun: Mataa tadzhabu ilaa Makkata yaa &#x27;Aadilu?</div>
+          <div class='hiwar-id'>Samir: Kapan kamu pergi ke Makkah, wahai Adil?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>عَادِلٌ:</span> أَذْهَبُ فِيْ شَهْرِ رَمَضَانَ لِأَدَاءِ الْعُمْرَةِ إِنْ شَاءَ اللّٰهُ.</div>
+          <div class='hiwar-lat'>&#x27;Aadilun: Adzhabu fii syahri Ramadhaana li-adaa-il &#x27;umrati in syaa-Allaah.</div>
+          <div class='hiwar-id'>Adil: Saya pergi pada bulan Ramadan untuk menunaikan umrah, insyaallah.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>سَمِيْرٌ:</span> أَيْنَ تَلْبَسُ ثَوْبَ الْإِحْرَامِ؟</div>
+          <div class='hiwar-lat'>Samiirun: Aina talbasu tsaubal ihraam?</div>
+          <div class='hiwar-id'>Samir: Di mana kamu memakai kain ihram?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>عَادِلٌ:</span> أَلْبَسُهُ فِي الْمِيْقَاتِ قَبْلَ دُخُوْلِ مَكَّةَ.</div>
+          <div class='hiwar-lat'>&#x27;Aadilun: Albasuhu fil miiqaati qabla dukhuuli Makkah.</div>
+          <div class='hiwar-id'>Adil: Saya memakainya di miqat sebelum masuk Makkah.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>سَمِيْرٌ:</span> مَاذَا تَفْعَلُ فِي الْمَسْجِدِ الْحَرَامِ؟</div>
+          <div class='hiwar-lat'>Samiirun: Maadzaa taf&#x27;alu fil masjidil haraam?</div>
+          <div class='hiwar-id'>Samir: Apa yang kamu kerjakan di Masjidil Haram?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>عَادِلٌ:</span> أَطُوْفُ حَوْلَ الْكَعْبَةِ سَبْعَةَ أَشْوَاطٍ، ثُمَّ أَسْعَى بَيْنَ الصَّفَا وَالْمَرْوَةِ.</div>
+          <div class='hiwar-lat'>&#x27;Aadilun: Athuufu haulal ka&#x27;bati sab&#x27;ata asywaathin, tsumma as&#x27;aa bainash shafaa wal marwah.</div>
+          <div class='hiwar-id'>Adil: Saya bertawaf mengelilingi Ka&#x27;bah tujuh putaran, lalu bersa&#x27;i antara Shafa dan Marwah.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>سَمِيْرٌ:</span> تَقَبَّلَ اللّٰهُ عُمْرَتَكَ يَا عَادِلُ!</div>
+          <div class='hiwar-lat'>Samiirun: Taqabbalallaahu &#x27;umrataka yaa &#x27;Aadilu!</div>
+          <div class='hiwar-id'>Samir: Semoga Allah menerima umrahmu, wahai Adil!</div>
+        </div>
+  </div>
+
+  <div class='card quiz-card'>
+    <h4>4. Latihan Mandiri Asrama (Tutup Bagian Atas Dulu!)</h4>
+    <ol class='quiz-list'><li><div class='q-prompt'>Ibadah mengelilingi Ka&#x27;bah sebanyak tujuh putaran disebut ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>اَلطَّوَافُ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>اَلسَّعْيُ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>اَلْوُقُوْفُ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>اَلْإِحْرَامُ</span></span></div></li><li><div class='q-prompt'>Berjalan bolak-balik antara bukit Shafa dan Marwah disebut ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>اَلسَّعْيُ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>اَلطَّوَافُ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>اَلْإِحْرَامُ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>اَلْأَذَانُ</span></span></div></li><li><div class='q-prompt'>Kota tempat berdirinya Masjidil Haram dan Ka&#x27;bah adalah ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>مَكَّةُ الْمُكَرَّمَةُ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>الْمَدِيْنَةُ الْمُنَوَّرَةُ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>الْقَاهِرَةُ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>دِمَشْقُ</span></span></div></li><li><div class='q-prompt'>Batas tempat dimulainya niat dan berpakaian ihram disebut ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>اَلْمِيْقَاتُ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>عَرَفَةُ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>مِنى</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>اَلْمُزْدَلِفَةُ</span></span></div></li><li><div class='q-prompt'>Pada tanggal 9 Zulhijah, jemaah haji berkumpul (wukuf) di ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>عَرَفَةَ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>الصَّفَا</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>الْمَرْوَةِ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>الْمِيْقَاتِ</span></span></div></li><li><div class='q-prompt'>Apa arti kalimat &quot;أَطُوْفُ حَوْلَ الْكَعْبَةِ&quot;?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Saya bertawaf di sekeliling Ka&#x27;bah</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Saya duduk di depan masjid</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Saya pergi ke bandara</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Saya shalat di Madinah</span></span></div></li></ol>
+    <div class='answer-strip'><b>Kunci Jawaban Unit 14:</b> <b>1.</b> A (<span class='ar-inline'>اَلطَّوَافُ</span>) &nbsp;|&nbsp; <b>2.</b> A (<span class='ar-inline'>اَلسَّعْيُ</span>) &nbsp;|&nbsp; <b>3.</b> A (<span class='ar-inline'>مَكَّةُ الْمُكَرَّمَةُ</span>) &nbsp;|&nbsp; <b>4.</b> A (<span class='ar-inline'>اَلْمِيْقَاتُ</span>) &nbsp;|&nbsp; <b>5.</b> A (<span class='ar-inline'>عَرَفَةَ</span>) &nbsp;|&nbsp; <b>6.</b> A (<span class='ar-inline'>Saya bertawaf di sekeliling Ka&#x27;bah</span>)</div>
+  </div>
+</section>
+
+
+<section class='unit-page'>
+  <header class='unit-head'>
+    <span class='badge'>Bagian 2 (Lanjutan) • Wahdah 15</span>
+    <div class='unit-titles'>
+      <h2 class='ar-title'>الصِّحَّةُ</h2>
+      <h3>Unit 15: Kesehatan</h3>
+    </div>
+    <div class='check-pills'>
+      <span>[ ] Belajar di Tablet</span>
+      <span>[ ] Hafal Kosakata</span>
+      <span>[ ] Lulus Kuis Kertas</span>
+    </div>
+  </header>
+
+  <div class='two-col'>
+    <div class='card'>
+      <h4>1. Kosakata Inti (Mufradat)</h4>
+      <table class='vocab-table'>
+        <thead><tr><th>Arab</th><th>Cara Baca</th><th>Arti Indonesia</th></tr></thead>
+        <tbody><tr><td class='ar'>اَلصِّحَّةُ</td><td class='lat'>ash-shihhatu</td><td>Kesehatan</td></tr>
+<tr><td class='ar'>مَرِيْضٌ / سَلِيْمٌ</td><td class='lat'>mariidhun / saliimun</td><td>Sakit / Sehat</td></tr>
+<tr><td class='ar'>أَلَمٌ / صُدَاعٌ</td><td class='lat'>alamun / shudaa&#x27;un</td><td>Rasa sakit / Sakit kepala (pusing)</td></tr>
+<tr><td class='ar'>دَوَاءٌ</td><td class='lat'>dawaa-un</td><td>Obat</td></tr>
+<tr><td class='ar'>حُمَّى</td><td class='lat'>hummaa</td><td>Demam</td></tr>
+<tr><td class='ar'>رَأْسٌ / بَطْنٌ / أَسْنَانٌ</td><td class='lat'>ra&#x27;sun / bathnun / asnaanun</td><td>Kepala / Perut / Gigi</td></tr>
+<tr><td class='ar'>إِسْعَافٌ / عِيَادَةٌ</td><td class='lat'>is&#x27;aafun / &#x27;iyaadatun</td><td>Ambulans / Klinik</td></tr>
+<tr><td class='ar'>شَفَاكَ اللّٰهُ</td><td class='lat'>syafaakallaahu</td><td>Semoga Allah menyembuhkanmu</td></tr></tbody>
+      </table>
+    </div>
+    <div class='card'>
+      <h4>2. Pola Kalimat (Tarkib)</h4>
+      <div class='tarkib-item'>
+          <div class='tarkib-ar'>بِمَ تَشْعُرُ؟ أَشْعُرُ بِأَلَمٍ فِي الرَّأْسِ / فِي الْأَسْنَانِ</div>
+          <div class='tarkib-lat'>bima tasy&#x27;uru? asy&#x27;uru bi-alamin fir ra&#x27;si / fil asnaan — <strong>Apa yang kamu rasakan? Saya merasa sakit di kepala / gigi</strong></div>
+          <div class='tarkib-note'>Tip: بِمَ (singkatan بِمَا) = dengan apa / apa yang kamu rasakan.</div>
+        </div>
+<div class='tarkib-item'>
+          <div class='tarkib-ar'>شَفَاكَ اللّٰهُ وَعَافَاكَ</div>
+          <div class='tarkib-lat'>syafaakallaahu wa &#x27;aafaaka — <strong>Semoga Allah menyembuhkan dan menyehatkanmu</strong></div>
+          <div class='tarkib-note'>Tip: Doa saat menjenguk orang sakit.</div>
+        </div>
+    </div>
+  </div>
+
+  <div class='card hiwar-card'>
+    <h4>3. Percakapan (Hiwar) — Baca Keras & Pahami Artinya</h4>
+    <div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>الطَّبِيْبُ:</span> السَّلَامُ عَلَيْكُمْ. بِمَ تَشْعُرُ يَا رَاشِدُ؟</div>
+          <div class='hiwar-lat'>Ath-Thabiib: As-salaamu &#x27;alaikum. Bima tasy&#x27;uru yaa Raasyidu?</div>
+          <div class='hiwar-id'>Dokter: Assalamu&#x27;alaikum. Apa yang kamu rasakan, wahai Rasyid?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>رَاشِدٌ:</span> وَعَلَيْكُمُ السَّلَامُ. أَشْعُرُ بِأَلَمٍ شَدِيْدٍ فِي الرَّأْسِ وَالْحَلْقِ.</div>
+          <div class='hiwar-lat'>Raasyidun: Wa &#x27;alaikumus-salaam. Asy&#x27;uru bi-alamin syadiidin fir ra&#x27;si wal halqi.</div>
+          <div class='hiwar-id'>Rasyid: Wa&#x27;alaikumussalam. Saya merasa sakit hebat di kepala dan tenggorokan.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>الطَّبِيْبُ:</span> هَلْ عِنْدَكَ حُمَّى؟</div>
+          <div class='hiwar-lat'>Ath-Thabiib: Hal &#x27;indaka hummaa?</div>
+          <div class='hiwar-id'>Dokter: Apakah kamu mengalami demam?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>رَاشِدٌ:</span> نَعَمْ، دَرَجَةُ حَرَارَتِيْ مُرْتَفِعَةٌ مُنْذُ أَمْسِ.</div>
+          <div class='hiwar-lat'>Raasyidun: Na&#x27;am, darajatu haraaratii murtafi&#x27;atun mundzu amsi.</div>
+          <div class='hiwar-id'>Rasyid: Ya, suhu tubuh saya tinggi sejak kemarin.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>الطَّبِيْبُ:</span> اِفْتَحْ فَمَكَ، أَنْتَ مُصَابٌ بِالزُّكَامِ. تَنَاوَلْ هٰذَا الدَّوَاءَ وَاسْتَرِحْ فِي الْبَيْتِ.</div>
+          <div class='hiwar-lat'>Ath-Thabiib: Iftah famaka, anta mushaabun biz-zukaam. Tanaawal haadzad dawaa-a wastarih fil baiti.</div>
+          <div class='hiwar-id'>Dokter: Bukalah mulutmu, kamu terkena flu. Minumlah obat ini dan beristirahatlah di rumah.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>رَاشِدٌ:</span> شُكْرًا يَا دُكْتُوْرُ.</div>
+          <div class='hiwar-lat'>Raasyidun: Syukran yaa duktuuru.</div>
+          <div class='hiwar-id'>Rasyid: Terima kasih, Dokter.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>الطَّبِيْبُ:</span> شَفَاكَ اللّٰهُ وَعَافَاكَ!</div>
+          <div class='hiwar-lat'>Ath-Thabiib: Syafaakallaahu wa &#x27;aafaaka!</div>
+          <div class='hiwar-id'>Dokter: Semoga Allah menyembuhkan dan menyehatkanmu!</div>
+        </div>
+  </div>
+
+  <div class='card quiz-card'>
+    <h4>4. Latihan Mandiri Asrama (Tutup Bagian Atas Dulu!)</h4>
+    <ol class='quiz-list'><li><div class='q-prompt'>Apa arti pertanyaan &quot;بِمَ تَشْعُرُ؟&quot;?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Apa yang kamu rasakan (sakitnya)?</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Siapa doktermu?</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Berapa harga obat ini?</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Di mana rumah sakit?</span></span></div></li><li><div class='q-prompt'>Apa arti kata صُدَاعٌ?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Sakit kepala / pusing</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Sakit perut</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Batuk</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Sehat</span></span></div></li><li><div class='q-prompt'>Kata yang berarti &quot;obat&quot; adalah ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>دَوَاءٌ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>طَعَامٌ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>عَصِيْرٌ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>مَطَرٌ</span></span></div></li><li><div class='q-prompt'>Bagaimana kalimat &quot;Saya merasa sakit di perut&quot;?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>أَشْعُرُ بِأَلَمٍ فِي الْبَطْنِ</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>أَشْعُرُ بِأَلَمٍ فِي الرَّأْسِ</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>أَسْكُنُ فِي الْمُسْتَشْفَى</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>أُحِبُّ الرِّيَاضَةَ</span></span></div></li><li><div class='q-prompt'>Apa arti kata زُكَامٌ?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Flu / pilek</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Sakit gigi</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Patah tulang</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Lapar</span></span></div></li><li><div class='q-prompt'>Kata أَسْنَانٌ berarti ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Gigi</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Telinga</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Mata</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Tangan</span></span></div></li></ol>
+    <div class='answer-strip'><b>Kunci Jawaban Unit 15:</b> <b>1.</b> A (<span class='ar-inline'>Apa yang kamu rasakan (sakitnya)?</span>) &nbsp;|&nbsp; <b>2.</b> A (<span class='ar-inline'>Sakit kepala / pusing</span>) &nbsp;|&nbsp; <b>3.</b> A (<span class='ar-inline'>دَوَاءٌ</span>) &nbsp;|&nbsp; <b>4.</b> A (<span class='ar-inline'>أَشْعُرُ بِأَلَمٍ فِي الْبَطْنِ</span>) &nbsp;|&nbsp; <b>5.</b> A (<span class='ar-inline'>Flu / pilek</span>) &nbsp;|&nbsp; <b>6.</b> A (<span class='ar-inline'>Gigi</span>)</div>
+  </div>
+</section>
+
+
+<section class='unit-page'>
+  <header class='unit-head'>
+    <span class='badge'>Bagian 2 (Lanjutan) • Wahdah 16</span>
+    <div class='unit-titles'>
+      <h2 class='ar-title'>الْعُطْلَةُ</h2>
+      <h3>Unit 16: Liburan</h3>
+    </div>
+    <div class='check-pills'>
+      <span>[ ] Belajar di Tablet</span>
+      <span>[ ] Hafal Kosakata</span>
+      <span>[ ] Lulus Kuis Kertas</span>
+    </div>
+  </header>
+
+  <div class='two-col'>
+    <div class='card'>
+      <h4>1. Kosakata Inti (Mufradat)</h4>
+      <table class='vocab-table'>
+        <thead><tr><th>Arab</th><th>Cara Baca</th><th>Arti Indonesia</th></tr></thead>
+        <tbody><tr><td class='ar'>اَلْعُطْلَةُ</td><td class='lat'>al-&#x27;uthlatu</td><td>Liburan / hari libur</td></tr>
+<tr><td class='ar'>أَقْضِي</td><td class='lat'>aqdhii</td><td>Saya menghabiskan (waktu)</td></tr>
+<tr><td class='ar'>شَاطِئُ الْبَحْرِ</td><td class='lat'>syaathi-ul bahri</td><td>Pantai / tepi laut</td></tr>
+<tr><td class='ar'>جَبَلٌ</td><td class='lat'>jabalun</td><td>Gunung</td></tr>
+<tr><td class='ar'>حَدِيْقَةٌ</td><td class='lat'>hadiiqatun</td><td>Taman / kebun</td></tr>
+<tr><td class='ar'>اَلْمُخَيَّمُ</td><td class='lat'>al-mukhayyamu</td><td>Perkemahan</td></tr>
+<tr><td class='ar'>سَأَزُوْرُ</td><td class='lat'>sa-azuuru</td><td>Saya akan mengunjungi</td></tr>
+<tr><td class='ar'>قَرِيْبًا / فِي الشَّهْرِ الْقَادِمِ</td><td class='lat'>qariiban / fisy syahril qaadim</td><td>Sebentar lagi / bulan depan</td></tr></tbody>
+      </table>
+    </div>
+    <div class='card'>
+      <h4>2. Pola Kalimat (Tarkib)</h4>
+      <div class='tarkib-item'>
+          <div class='tarkib-ar'>أَيْنَ تَقْضِي الْعُطْلَةَ؟ أَقْضِي الْعُطْلَةَ فِي الْقَرْيَةِ</div>
+          <div class='tarkib-lat'>aina taqdhil &#x27;uthlah? aqdhil &#x27;uthlata fil qaryah — <strong>Di mana kamu menghabiskan liburan? Saya berlibur di desa</strong></div>
+          <div class='tarkib-note'>Tip: قَضَى - يَقْضِي berarti menghabiskan waktu.</div>
+        </div>
+<div class='tarkib-item'>
+          <div class='tarkib-ar'>سَأُسَافِرُ / سَأَزُوْرُ أُسْرَتِيْ</div>
+          <div class='tarkib-lat'>sa-usaafiru / sa-azuuru usratii — <strong>Saya akan bepergian / Saya akan mengunjungi keluargaku</strong></div>
+          <div class='tarkib-note'>Tip: Huruf سَـ di depan fi&#x27;il mudhari&#x27; berarti &quot;akan&quot; (rencana).</div>
+        </div>
+    </div>
+  </div>
+
+  <div class='card hiwar-card'>
+    <h4>3. Percakapan (Hiwar) — Baca Keras & Pahami Artinya</h4>
+    <div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>مُحَمَّدٌ:</span> أَقْبَلَتِ الْعُطْلَةُ يَا حَامِدُ! أَيْنَ تَقْضِي الْعُطْلَةَ؟</div>
+          <div class='hiwar-lat'>Muhammadun: Aqbalatil &#x27;uthlatu yaa Haamidu! Aina taqdhil &#x27;uthlah?</div>
+          <div class='hiwar-id'>Muhammad: Liburan sudah tiba, wahai Hamid! Di mana kamu menghabiskan liburan?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>حَامِدٌ:</span> سَأَقْضِي الْعُطْلَةَ فِي الْقَرْيَةِ عِنْدَ جَدِّيْ.</div>
+          <div class='hiwar-lat'>Haamidun: Sa-aqdhil &#x27;uthlata fil qaryati &#x27;inda jaddii.</div>
+          <div class='hiwar-id'>Hamid: Saya akan berlibur di desa di rumah kakekku.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>مُحَمَّدٌ:</span> وَمَاذَا سَتَفْعَلُ هُنَاكَ؟</div>
+          <div class='hiwar-lat'>Muhammadun: Wa maadzaa sataf&#x27;alu hunaaka?</div>
+          <div class='hiwar-id'>Muhammad: Dan apa yang akan kamu lakukan di sana?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>حَامِدٌ:</span> سَأُسَاعِدُ جَدِّيْ فِي الْمَزْرَعَةِ وَأَسْبَحُ فِي النَّهْرِ. وَأَنْتَ؟</div>
+          <div class='hiwar-lat'>Haamidun: Sa-usaa&#x27;idu jaddii fil mazra&#x27;ati wa asbahu fin nahri. Wa anta?</div>
+          <div class='hiwar-id'>Hamid: Saya akan membantu kakek di kebun/ladang dan berenang di sungai. Dan kamu?</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>مُحَمَّدٌ:</span> أَنَا سَأَذْهَبُ مَعَ أُسْرَتِيْ إِلَى شَاطِئِ الْبَحْرِ وَالْجَبَلِ.</div>
+          <div class='hiwar-lat'>Muhammadun: Anaa sa-adzhabu ma&#x27;a usratii ilaa syaathi-il bahri wal jabali.</div>
+          <div class='hiwar-id'>Muhammad: Saya akan pergi bersama keluargaku ke pantai dan gunung.</div>
+        </div>
+<div class='hiwar-row'>
+          <div class='hiwar-ar'><span class='spk'>حَامِدٌ:</span> مَا أَجْمَلَ الْعُطْلَةَ! عُطْلَةً سَعِيْدَةً يَا مُحَمَّدُ.</div>
+          <div class='hiwar-lat'>Haamidun: Maa ajmalal &#x27;uthlah! &#x27;Uthlatan sa&#x27;iidatan yaa Muhammadu.</div>
+          <div class='hiwar-id'>Hamid: Alangkah indahnya liburan! Selamat berlibur, wahai Muhammad.</div>
+        </div>
+  </div>
+
+  <div class='card quiz-card'>
+    <h4>4. Latihan Mandiri Asrama (Tutup Bagian Atas Dulu!)</h4>
+    <ol class='quiz-list'><li><div class='q-prompt'>Apa arti kata اَلْعُطْلَةُ?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Liburan / hari libur</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Ujian</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Pelajaran</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Pekerjaan</span></span></div></li><li><div class='q-prompt'>Apa arti kata شَاطِئُ الْبَحْرِ?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Pantai / tepi laut</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Puncak gunung</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Tengah kota</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Perpustakaan</span></span></div></li><li><div class='q-prompt'>Apa arti kata جَبَلٌ?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Gunung</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Sungai</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Laut</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Taman</span></span></div></li><li><div class='q-prompt'>Awalan huruf yang ditambahkan di depan fi&#x27;il mudhari&#x27; untuk arti &quot;akan&quot; adalah ...</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>سَـ (contoh: سَأَذْهَبُ)</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>لَا (contoh: لَا أَذْهَبُ)</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>فِيْ</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>مِنْ</span></span></div></li><li><div class='q-prompt'>Apa arti kalimat &quot;سَأُسَاعِدُ وَالِدِيْ&quot;?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Saya akan membantu ayahku</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Saya akan tidur di rumah</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Saya akan membeli tas</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Saya akan belajar di masjid</span></span></div></li><li><div class='q-prompt'>Apa arti kata اَلْمُخَيَّمُ?</div><div class='q-opts'><span class='opt'><b>A.</b> <span class='ar-inline'>Perkemahan / berkemah</span></span> &nbsp; <span class='opt'><b>B.</b> <span class='ar-inline'>Perpustakaan</span></span> &nbsp; <span class='opt'><b>C.</b> <span class='ar-inline'>Bandara</span></span> &nbsp; <span class='opt'><b>D.</b> <span class='ar-inline'>Kantin</span></span></div></li></ol>
+    <div class='answer-strip'><b>Kunci Jawaban Unit 16:</b> <b>1.</b> A (<span class='ar-inline'>Liburan / hari libur</span>) &nbsp;|&nbsp; <b>2.</b> A (<span class='ar-inline'>Pantai / tepi laut</span>) &nbsp;|&nbsp; <b>3.</b> A (<span class='ar-inline'>Gunung</span>) &nbsp;|&nbsp; <b>4.</b> A (<span class='ar-inline'>سَـ (contoh: سَأَذْهَبُ)</span>) &nbsp;|&nbsp; <b>5.</b> A (<span class='ar-inline'>Saya akan membantu ayahku</span>) &nbsp;|&nbsp; <b>6.</b> A (<span class='ar-inline'>Perkemahan / berkemah</span>)</div>
+  </div>
+</section>
+
+</body>
+</html>

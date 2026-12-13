@@ -1,0 +1,312 @@
+[
+  {
+    "id": "aby-u13-q1",
+    "skill_id": "aby-u13-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata مَطَارٌ?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "مَطَارٌ",
+    "latin": "mathaarun",
+    "options": [
+      "Bandara",
+      "Stasiun",
+      "Pelabuhan",
+      "Terminal bus"
+    ],
+    "answer": "Bandara",
+    "hint": "Tempat pesawat lepas landas dan mendarat.",
+    "explanation": "مَطَارٌ artinya bandara.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u13-q2",
+    "skill_id": "aby-u13-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Alat transportasi udara yang disebut طَائِرَةٌ adalah ...",
+    "audio_text": "Alat transportasi udara yang disebut adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "طَائِرَةٌ",
+    "latin": "thaa-iratun",
+    "options": [
+      "Pesawat terbang",
+      "Kereta api",
+      "Bus",
+      "Kapal laut"
+    ],
+    "answer": "Pesawat terbang",
+    "hint": "Terbang di angkasa.",
+    "explanation": "طَائِرَةٌ artinya pesawat terbang.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u13-q3",
+    "skill_id": "aby-u13-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Dokumen yang artinya \"tiket\" adalah ...",
+    "audio_text": "Dokumen yang artinya \"tiket\" adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "تَذْكِرَةٌ",
+    "latin": "tadzkiratun",
+    "options": [
+      "تَذْكِرَةٌ",
+      "حَقِيْبَةٌ",
+      "رِحْلَةٌ",
+      "بِطَاقَةٌ"
+    ],
+    "answer": "تَذْكِرَةٌ",
+    "hint": "Dibutuhkan untuk naik pesawat, kereta, atau bus.",
+    "explanation": "تَذْكِرَةٌ berarti tiket.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u13-q4",
+    "skill_id": "aby-u13-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata قِطَارٌ?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "قِطَارٌ",
+    "latin": "qithaarun",
+    "options": [
+      "Kereta api",
+      "Mobil",
+      "Bus",
+      "Sepeda"
+    ],
+    "answer": "Kereta api",
+    "hint": "Berjalan di atas rel.",
+    "explanation": "قِطَارٌ artinya kereta api.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u13-q5",
+    "skill_id": "aby-u13-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata حَافِلَةٌ?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "حَافِلَةٌ",
+    "latin": "haafilatun",
+    "options": [
+      "Bus",
+      "Pesawat",
+      "Kapal",
+      "Taksi"
+    ],
+    "answer": "Bus",
+    "hint": "Kendaraan besar penumpang di jalan raya.",
+    "explanation": "حَافِلَةٌ artinya bus.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u13-q6",
+    "skill_id": "aby-u13-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Pertanyaan untuk \"Ke mana kamu bepergian?\" adalah ...",
+    "audio_text": "Pertanyaan untuk \"Ke mana kamu bepergian?\" adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "إِلَى أَيْنَ تُسَافِرُ",
+    "latin": "ilaa aina tusaafiru?",
+    "options": [
+      "إِلَى أَيْنَ تُسَافِرُ؟",
+      "مِنْ أَيْنَ أَنْتَ؟",
+      "مَتَى تَنَامُ؟",
+      "بِكَمْ التَّذْكِرَةُ؟"
+    ],
+    "answer": "إِلَى أَيْنَ تُسَافِرُ؟",
+    "hint": "إِلَى berarti ke.",
+    "explanation": "إِلَى أَيْنَ تُسَافِرُ؟ artinya Ke mana kamu bepergian?.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u13-q7",
+    "skill_id": "aby-u13-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"حَقِيْبَتَانِ\"?",
+    "audio_text": "Apa arti kata \"\"?",
+    "audio_lang": "ar",
+    "audio_ar": "حَقِيْبَتَانِ",
+    "latin": "haqiibataani",
+    "options": [
+      "Dua tas / dua koper",
+      "Satu tas",
+      "Banyak tas",
+      "Tas kecil"
+    ],
+    "answer": "Dua tas / dua koper",
+    "hint": "Akhiran -تَانِ / -َانِ menunjukkan jumlah dua (mutsanna).",
+    "explanation": "حَقِيْبَتَانِ berarti dua koper/tas.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u13-q8",
+    "skill_id": "aby-u13-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kalimat \"أَحْجِزُ تَذْكِرَةً لِلسَّفَرِ\"?",
+    "audio_text": "Apa arti kalimat \"\"?",
+    "audio_lang": "ar",
+    "audio_ar": "أَحْجِزُ تَذْكِرَةً لِلسَّفَرِ",
+    "latin": "ahjizu tadzkiratan lis-safar",
+    "options": [
+      "Saya memesan tiket untuk perjalanan",
+      "Saya kehilangan paspor",
+      "Saya tiba di bandara",
+      "Saya pulang dari sekolah"
+    ],
+    "answer": "Saya memesan tiket untuk perjalanan",
+    "hint": "حَجَزَ - يَحْجِزُ berarti memesan/booking.",
+    "explanation": "أَحْجِزُ تَذْكِرَةً berarti saya memesan tiket.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u13-q9",
+    "skill_id": "aby-u13-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Kapan kita mengucapkan \"تُوْصَلُ بِالسَّلَامَةِ\" / \"رِحْلَةً سَعِيْدَةً\"?",
+    "audio_text": "Kapan kita mengucapkan \"\" / \"\"?",
+    "audio_lang": "ar",
+    "audio_ar": "تُوْصَلُ بِالسَّلَامَةِ ، رِحْلَةً سَعِيْدَةً",
+    "latin": "tuushalu bis-salaamah",
+    "options": [
+      "Saat melepas orang yang hendak bepergian",
+      "Saat mulai makan",
+      "Saat bangun tidur",
+      "Saat ujian"
+    ],
+    "answer": "Saat melepas orang yang hendak bepergian",
+    "hint": "Doa keselamatan di jalan.",
+    "explanation": "Ucapan selamat jalan untuk musafir.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u13-q10",
+    "skill_id": "aby-u13-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"مُقِيْمٌ\" dibanding \"مُسَافِرٌ\"?",
+    "audio_text": "Apa arti kata \"\" dibanding \"\"?",
+    "audio_lang": "ar",
+    "audio_ar": "مُقِيْمٌ ، مُسَافِرٌ",
+    "latin": "muqiimun",
+    "options": [
+      "Penduduk tetap (bukan musafir)",
+      "Pelancong",
+      "Pilot",
+      "Supir"
+    ],
+    "answer": "Penduduk tetap (bukan musafir)",
+    "hint": "Lawan kata dari مُسَافِرٌ (orang yang bepergian).",
+    "explanation": "مُقِيْمٌ artinya penduduk/mukim.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u13-q11",
+    "skill_id": "aby-u13-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "order",
+    "prompt": "Susun kalimat \"Saya bepergian naik pesawat\":",
+    "audio_text": "Susun kalimat \"Saya bepergian naik pesawat\":",
+    "audio_lang": "ar",
+    "audio_ar": "أُسَافِرُ ، بِالطَّائِرَةِ",
+    "latin": "usaafiru bith-thaa-irah",
+    "options": [
+      "بِالطَّائِرَةِ",
+      "أُسَافِرُ"
+    ],
+    "answer": "أُسَافِرُ,بِالطَّائِرَةِ",
+    "hint": "Mulai dengan أُسَافِرُ.",
+    "explanation": "Susunan yang benar: أُسَافِرُ بِالطَّائِرَةِ.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u13-q12",
+    "skill_id": "aby-u13-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "order",
+    "prompt": "Susun pertanyaan \"Di mana paspormu?\":",
+    "audio_text": "Susun pertanyaan \"Di mana paspormu?\":",
+    "audio_lang": "ar",
+    "audio_ar": "أَيْنَ ، جَوَازُ ، السَّفَرِ",
+    "latin": "aina jawaazus safar?",
+    "options": [
+      "جَوَازُ",
+      "السَّفَرِ؟",
+      "أَيْنَ"
+    ],
+    "answer": "أَيْنَ,جَوَازُ,السَّفَرِ؟",
+    "hint": "Mulai dengan kata tanya أَيْنَ.",
+    "explanation": "Susunan yang benar: أَيْنَ جَوَازُ السَّفَرِ؟",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u13-q13",
+    "skill_id": "aby-u13-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "order",
+    "prompt": "Susun kalimat \"Saya membawa dua koper\":",
+    "audio_text": "Susun kalimat \"Saya membawa dua koper\":",
+    "audio_lang": "ar",
+    "audio_ar": "مَعِيْ ، حَقِيْبَتَانِ",
+    "latin": "ma'ii haqiibataani",
+    "options": [
+      "حَقِيْبَتَانِ",
+      "مَعِيْ"
+    ],
+    "answer": "مَعِيْ,حَقِيْبَتَانِ",
+    "hint": "مَعِيْ artinya bersamaku / saya membawa.",
+    "explanation": "Susunan yang benar: مَعِيْ حَقِيْبَتَانِ.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u13-q14",
+    "skill_id": "aby-u13-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "match",
+    "prompt": "Pasangkan alat transportasi dengan artinya!",
+    "audio_text": "Pasangkan alat transportasi dengan artinya!",
+    "audio_lang": "ar",
+    "audio_ar": "طَائِرَةٌ ، قِطَارٌ ، حَافِلَةٌ ، سَيَّارَةٌ",
+    "latin": "thaa-irah, qithaar, haafilah, sayyaarah",
+    "options": [
+      "طَائِرَةٌ=Pesawat",
+      "قِطَارٌ=Kereta api",
+      "حَافِلَةٌ=Bus",
+      "سَيَّارَةٌ=Mobil"
+    ],
+    "answer": "طَائِرَةٌ=Pesawat|قِطَارٌ=Kereta api|حَافِلَةٌ=Bus|سَيَّارَةٌ=Mobil",
+    "hint": "Empat kendaraan penting Unit 13.",
+    "explanation": "Semua alat transportasi cocok.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u13-q15",
+    "skill_id": "aby-u13-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "match",
+    "prompt": "Pasangkan perlengkapan safar berikut dengan artinya!",
+    "audio_text": "Pasangkan perlengkapan safar berikut dengan artinya!",
+    "audio_lang": "ar",
+    "audio_ar": "مَطَارٌ ، تَذْكِرَةٌ ، جَوَازُ السَّفَرِ ، حَقِيْبَةٌ",
+    "latin": "mathaar, tadzkirah, jawaaz, haqiibah",
+    "options": [
+      "مَطَارٌ=Bandara",
+      "تَذْكِرَةٌ=Tiket",
+      "جَوَازُ السَّفَرِ=Paspor",
+      "حَقِيْبَةٌ=Koper"
+    ],
+    "answer": "مَطَارٌ=Bandara|تَذْكِرَةٌ=Tiket|جَوَازُ السَّفَرِ=Paspor|حَقِيْبَةٌ=Koper",
+    "hint": "Kosakata inti Unit 13.",
+    "explanation": "Keempat kosakata perjalanan sudah tepat.",
+    "difficulty": 2
+  }
+]

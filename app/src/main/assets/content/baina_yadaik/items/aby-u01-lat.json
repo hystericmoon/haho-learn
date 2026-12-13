@@ -1,0 +1,313 @@
+[
+  {
+    "id": "aby-u01-q1",
+    "skill_id": "aby-u01-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Kamu ingin bertanya \"Siapa namamu?\" kepada teman laki-laki. Pilih kalimat yang tepat!",
+    "audio_text": "Kamu ingin bertanya \"Siapa namamu?\" kepada teman laki-laki. Pilih kalimat yang tepat!",
+    "audio_lang": "ar",
+    "audio_ar": "مَا اسْمُكَ",
+    "latin": "masmuka?",
+    "options": [
+      "مَا اسْمُكَ؟",
+      "مَا اسْمُكِ؟",
+      "مِنْ أَيْنَ أَنْتَ؟",
+      "كَيْفَ حَالُكِ؟"
+    ],
+    "answer": "مَا اسْمُكَ؟",
+    "hint": "Akhiran -كَ untuk laki-laki.",
+    "explanation": "Untuk teman laki-laki gunakan مَا اسْمُكَ؟ (akhiran -ka).",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u01-q2",
+    "skill_id": "aby-u01-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Kamu bertanya kepada teman perempuan, \"Siapa namamu?\". Mana kalimat yang benar?",
+    "audio_text": "Kamu bertanya kepada teman perempuan, \"Siapa namamu?\". Mana kalimat yang benar?",
+    "audio_lang": "ar",
+    "audio_ar": "مَا اسْمُكِ",
+    "latin": "masmuki?",
+    "options": [
+      "مَا اسْمُكِ؟",
+      "مَا اسْمُكَ؟",
+      "مَنْ هُوَ؟",
+      "هٰذَا أَخِيْ"
+    ],
+    "answer": "مَا اسْمُكِ؟",
+    "hint": "Akhiran -كِ dipakai untuk perempuan.",
+    "explanation": "Untuk perempuan gunakan مَا اسْمُكِ؟ (akhiran -ki).",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u01-q3",
+    "skill_id": "aby-u01-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Kata tunjuk yang tepat untuk menunjuk teman laki-laki (هٰذَا atau هٰذِهِ) dalam kalimat \"... صَدِيْقِيْ زَيْدٌ\" adalah ...",
+    "audio_text": "Kata tunjuk yang tepat untuk menunjuk teman laki-laki ( atau ) dalam kalimat \"... \" adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "هٰذَا ، هٰذِهِ ، صَدِيْقِيْ زَيْدٌ",
+    "latin": "haadzaa",
+    "options": [
+      "هٰذَا",
+      "هٰذِهِ",
+      "هِيَ",
+      "أَنْتِ"
+    ],
+    "answer": "هٰذَا",
+    "hint": "Zaid adalah laki-laki.",
+    "explanation": "هٰذَا dipakai untuk kata benda atau orang laki-laki.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u01-q4",
+    "skill_id": "aby-u01-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Lengkapi kalimat perkenalan: \"... صَدِيْقَتِيْ مَرْيَمُ\"",
+    "audio_text": "Lengkapi kalimat perkenalan: \"... \"",
+    "audio_lang": "ar",
+    "audio_ar": "صَدِيْقَتِيْ مَرْيَمُ",
+    "latin": "haadzihi",
+    "options": [
+      "هٰذِهِ",
+      "هٰذَا",
+      "هُوَ",
+      "أَنْتَ"
+    ],
+    "answer": "هٰذِهِ",
+    "hint": "Maryam adalah perempuan dan ada huruf ة pada صَدِيْقَتِيْ.",
+    "explanation": "هٰذِهِ dipakai untuk menunjuk perempuan.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u01-q5",
+    "skill_id": "aby-u01-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kalimat \"مِنْ أَيْنَ أَنْتَ؟\"",
+    "audio_text": "Apa arti kalimat \"\"",
+    "audio_lang": "ar",
+    "audio_ar": "مِنْ أَيْنَ أَنْتَ",
+    "latin": "min aina anta?",
+    "options": [
+      "Dari mana asalmu?",
+      "Siapa namamu?",
+      "Bagaimana kabarmu?",
+      "Siapa dia?"
+    ],
+    "answer": "Dari mana asalmu?",
+    "hint": "أَيْنَ berarti di mana, مِنْ berarti dari.",
+    "explanation": "مِنْ أَيْنَ أَنْتَ artinya Dari mana asalmu? (untuk laki-laki).",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u01-q6",
+    "skill_id": "aby-u01-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Jika teman berkata \"أَهْلًا وَسَهْلًا\", jawaban yang paling tepat adalah ...",
+    "audio_text": "Jika teman berkata \"\", jawaban yang paling tepat adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "أَهْلًا وَسَهْلًا",
+    "latin": "ahlan bika",
+    "options": [
+      "أَهْلًا بِكَ",
+      "مَعَ السَّلَامَةِ",
+      "مِنْ أَيْنَ",
+      "لَا شُكْرَ"
+    ],
+    "answer": "أَهْلًا بِكَ",
+    "hint": "Balasan salam penyambutan memakai kata أَهْلًا juga.",
+    "explanation": "أَهْلًا وَسَهْلًا dibalas dengan أَهْلًا بِكَ (senang bertemu denganmu).",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u01-q7",
+    "skill_id": "aby-u01-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Kata ganti yang berarti \"dia (perempuan)\" adalah ...",
+    "audio_text": "Kata ganti yang berarti \"dia (perempuan)\" adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "هِيَ",
+    "latin": "hiya",
+    "options": [
+      "هِيَ",
+      "هُوَ",
+      "أَنَا",
+      "أَنْتَ"
+    ],
+    "answer": "هِيَ",
+    "hint": "Pasangan هُوَ untuk perempuan.",
+    "explanation": "هِيَ berarti dia (perempuan), sedangkan هُوَ berarti dia (laki-laki).",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u01-q8",
+    "skill_id": "aby-u01-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Mana pasangan angka Arab 1 sampai 3 yang berurutan dengan benar?",
+    "audio_text": "Mana pasangan angka Arab 1 sampai 3 yang berurutan dengan benar?",
+    "audio_lang": "ar",
+    "audio_ar": "وَاحِدٌ - اِثْنَانِ - ثَلَاثَةٌ",
+    "latin": "waahid - itsnaan - tsalaatsah",
+    "options": [
+      "وَاحِدٌ - اِثْنَانِ - ثَلَاثَةٌ",
+      "وَاحِدٌ - ثَلَاثَةٌ - اِثْنَانِ",
+      "أَرْبَعَةٌ - خَمْسَةٌ - وَاحِدٌ",
+      "اِثْنَانِ - وَاحِدٌ - أَرْبَعَةٌ"
+    ],
+    "answer": "وَاحِدٌ - اِثْنَانِ - ثَلَاثَةٌ",
+    "hint": "Ingat: wahid, itsnan, tsalatsah.",
+    "explanation": "Urutan 1-2-3 adalah وَاحِدٌ، اِثْنَانِ، ثَلَاثَةٌ.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u01-q9",
+    "skill_id": "aby-u01-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Jika seseorang berasal dari مِصْرُ (Mesir), sebutan kebangsaannya untuk laki-laki adalah ...",
+    "audio_text": "Jika seseorang berasal dari (Mesir), sebutan kebangsaannya untuk laki-laki adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "مِصْرُ",
+    "latin": "mishriyyun",
+    "options": [
+      "مِصْرِيٌّ",
+      "تُرْكِيٌّ",
+      "بَاكِسْتَانِيٌّ",
+      "سُوْرِيٌّ"
+    ],
+    "answer": "مِصْرِيٌّ",
+    "hint": "Tambahkan ya' tasydid (-iyyun) di akhir nama negara.",
+    "explanation": "مِصْرُ menjadi مِصْرِيٌّ (orang Mesir laki-laki).",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u01-q10",
+    "skill_id": "aby-u01-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Pilih jawaban yang benar untuk pertanyaan \"مَنْ هٰذَا؟\"",
+    "audio_text": "Pilih jawaban yang benar untuk pertanyaan \"\"",
+    "audio_lang": "ar",
+    "audio_ar": "مَنْ هٰذَا",
+    "latin": "haadzaa akhii 'Umaru",
+    "options": [
+      "هٰذَا أَخِيْ عُمَرُ",
+      "هٰذِهِ أُخْتِيْ عَائِشَةُ",
+      "اِسْمِيْ فَاطِمَةُ",
+      "أَنَا بِخَيْرٍ"
+    ],
+    "answer": "هٰذَا أَخِيْ عُمَرُ",
+    "hint": "Pertanyaan memakai هٰذَا (laki-laki).",
+    "explanation": "مَنْ هٰذَا dijawab dengan هٰذَا + nama laki-laki: هٰذَا أَخِيْ عُمَرُ.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u01-q11",
+    "skill_id": "aby-u01-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "order",
+    "prompt": "Susun kata berikut menjadi kalimat \"Saya berasal dari Indonesia\":",
+    "audio_text": "Susun kata berikut menjadi kalimat \"Saya berasal dari Indonesia\":",
+    "audio_lang": "ar",
+    "audio_ar": "أَنَا ، مِنْ ، إِنْدُوْنِيْسِيَا",
+    "latin": "anaa min Induunisiya",
+    "options": [
+      "مِنْ",
+      "إِنْدُوْنِيْسِيَا",
+      "أَنَا"
+    ],
+    "answer": "أَنَا,مِنْ,إِنْدُوْنِيْسِيَا",
+    "hint": "Mulai dengan kata ganti أَنَا (saya).",
+    "explanation": "Susunan yang benar: أَنَا مِنْ إِنْدُوْنِيْسِيَا.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u01-q12",
+    "skill_id": "aby-u01-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "order",
+    "prompt": "Susun kata menjadi pertanyaan \"Bagaimana kabarmu (laki-laki)?\":",
+    "audio_text": "Susun kata menjadi pertanyaan \"Bagaimana kabarmu (laki-laki)?\":",
+    "audio_lang": "ar",
+    "audio_ar": "كَيْفَ ، حَالُكَ",
+    "latin": "kaifa haaluka?",
+    "options": [
+      "حَالُكَ؟",
+      "كَيْفَ"
+    ],
+    "answer": "كَيْفَ,حَالُكَ؟",
+    "hint": "Kata tanya berada di depan.",
+    "explanation": "Susunan yang benar: كَيْفَ حَالُكَ؟",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u01-q13",
+    "skill_id": "aby-u01-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "order",
+    "prompt": "Susun kalimat perkenalan \"Ini temanku (perempuan), Zainab\":",
+    "audio_text": "Susun kalimat perkenalan \"Ini temanku (perempuan), Zainab\":",
+    "audio_lang": "ar",
+    "audio_ar": "هٰذِهِ ، صَدِيْقَتِيْ ، زَيْنَبُ",
+    "latin": "haadzihi shadiiqatii Zainab",
+    "options": [
+      "صَدِيْقَتِيْ",
+      "زَيْنَبُ",
+      "هٰذِهِ"
+    ],
+    "answer": "هٰذِهِ,صَدِيْقَتِيْ,زَيْنَبُ",
+    "hint": "Mulai dengan kata tunjuk هٰذِهِ.",
+    "explanation": "Susunan yang benar: هٰذِهِ صَدِيْقَتِيْ زَيْنَبُ.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u01-q14",
+    "skill_id": "aby-u01-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "match",
+    "prompt": "Pasangkan ungkapan salam berikut dengan artinya!",
+    "audio_text": "Pasangkan ungkapan salam berikut dengan artinya!",
+    "audio_lang": "ar",
+    "audio_ar": "السَّلَامُ عَلَيْكُمْ ، بِخَيْرٍ ، مَعَ السَّلَامَةِ ، اِسْمِيْ",
+    "latin": "as-salaamu 'alaikum, bikhairin, ma'as-salaamah, ismii",
+    "options": [
+      "السَّلَامُ عَلَيْكُمْ=Semoga keselamatan atasmu",
+      "بِخَيْرٍ=Dalam keadaan baik",
+      "مَعَ السَّلَامَةِ=Sampai jumpa",
+      "اِسْمِيْ=Namaku"
+    ],
+    "answer": "السَّلَامُ عَلَيْكُمْ=Semoga keselamatan atasmu|بِخَيْرٍ=Dalam keadaan baik|مَعَ السَّلَامَةِ=Sampai jumpa|اِسْمِيْ=Namaku",
+    "hint": "Perhatikan kata kunci: salam, khair (baik), ism (nama).",
+    "explanation": "Pasangan arti ungkapan Unit 1 sudah tepat.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u01-q15",
+    "skill_id": "aby-u01-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "match",
+    "prompt": "Pasangkan kata ganti Arab berikut dengan artinya!",
+    "audio_text": "Pasangkan kata ganti Arab berikut dengan artinya!",
+    "audio_lang": "ar",
+    "audio_ar": "أَنَا ، أَنْتَ ، أَنْتِ ، هُوَ",
+    "latin": "anaa, anta, anti, huwa",
+    "options": [
+      "أَنَا=Saya",
+      "أَنْتَ=Kamu (lk)",
+      "أَنْتِ=Kamu (pr)",
+      "هُوَ=Dia (lk)"
+    ],
+    "answer": "أَنَا=Saya|أَنْتَ=Kamu (lk)|أَنْتِ=Kamu (pr)|هُوَ=Dia (lk)",
+    "hint": "Fathah di akhir أَنْتَ untuk laki-laki, kasrah di أَنْتِ untuk perempuan.",
+    "explanation": "Keempat kata ganti dasar Unit 1 telah cocok.",
+    "difficulty": 3
+  }
+]

@@ -1,0 +1,176 @@
+{
+  "id": "aby-u06-hiwar",
+  "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+  "title": "Wahdah 6: Hiwar — Shalat",
+  "scene": "yard",
+  "paragraphs": [
+    "مُصْطَفَى: أَيْنَ تُصَلِّي الصَّلَوَاتِ الْخَمْسَ يَا قُصَيُّ؟",
+    "قُصَيٌّ: أُصَلِّي الظُّهْرَ وَالْعَصْرَ وَالْمَغْرِبَ وَالْعِشَاءَ فِي مَسْجِدِ بِلَالٍ.",
+    "مُصْطَفَى: وَأَيْنَ تُصَلِّي الْفَجْرَ؟",
+    "قُصَيٌّ: أُصَلِّي الْفَجْرَ فِي الْبَيْتِ أَحْيَانًا، وَفِي الْمَسْجِدِ دَائِمًا.",
+    "مُصْطَفَى: مَاذَا تَفْعَلُ إِذَا سَمِعْتَ الْأَذَانَ؟",
+    "قُصَيٌّ: أَتَوَضَّأُ فِي الْبَيْتِ، ثُمَّ أَذْهَبُ إِلَى الْمَسْجِدِ مَشْيًا.",
+    "مُصْطَفَى: هٰذَا عَمَلٌ صَالِحٌ! هَيَّا بِنَا إِلَى الْمَسْجِدِ."
+  ],
+  "paragraphs_latin": [
+    "Musthafaa: Aina tushallish shalawaatil khamsa yaa Qushayyu?",
+    "Qushayyun: Ushallidh dhuhra wal 'ashra wal maghriba wal 'isyaa-a fii masjidi Bilaal.",
+    "Musthafaa: Wa aina tushallil fajra?",
+    "Qushayyun: Ushallil fajra fil baiti ahyaanan, wa fil masjidi daa-iman.",
+    "Musthafaa: Maadzaa taf'alu idzaa sami'tal adzaan?",
+    "Qushayyun: Atawadhdha-u fil baiti, tsumma adzhabu ilal masjidi masyyyan.",
+    "Musthafaa: Haadzaa 'amalun shaalihun! Hayyaa binaa ilal masjidi."
+  ],
+  "paragraphs_id": [
+    "Mustafa: Di mana kamu melaksanakan shalat lima waktu, wahai Qushay?",
+    "Qushay: Saya shalat Zuhur, Asar, Magrib, dan Isya di Masjid Bilal.",
+    "Mustafa: Dan di mana kamu shalat Subuh?",
+    "Qushay: Kadang saya shalat Subuh di rumah, dan lebih sering di masjid.",
+    "Mustafa: Apa yang kamu lakukan ketika mendengar azan?",
+    "Qushay: Saya berwudu di rumah, lalu berjalan kaki ke masjid.",
+    "Mustafa: Ini amalan saleh! Ayo kita ke masjid."
+  ],
+  "vocabulary": [
+    {
+      "word": "اَلْمَسْجِدُ",
+      "meaning": "Masjid (al-masjidu)"
+    },
+    {
+      "word": "اَلْوُضُوْءُ",
+      "meaning": "Wudu (al-wudhuu-u)"
+    },
+    {
+      "word": "اَلْأَذَانُ",
+      "meaning": "Azan (al-adzaanu)"
+    },
+    {
+      "word": "صَلَاةُ الْفَجْرِ",
+      "meaning": "Shalat Subuh / Fajar (shalaatul fajri)"
+    },
+    {
+      "word": "صَلَاةُ الظُّهْرِ",
+      "meaning": "Shalat Zuhur (shalaatudh dhuhri)"
+    },
+    {
+      "word": "صَلَاةُ الْعَصْرِ",
+      "meaning": "Shalat Asar (shalaatul 'ashri)"
+    },
+    {
+      "word": "صَلَاةُ الْمَغْرِبِ",
+      "meaning": "Shalat Magrib (shalaatul maghribi)"
+    },
+    {
+      "word": "صَلَاةُ الْعِشَاءِ",
+      "meaning": "Shalat Isya (shalaatul 'isyaa-i)"
+    }
+  ],
+  "audio_text": "Simak dan bacalah percakapan Wahdah 6 tentang Shalat.",
+  "audio_ar": "أَيْنَ تُصَلِّي الصَّلَوَاتِ الْخَمْسَ يَا قُصَيُّ؟ أُصَلِّي الظُّهْرَ وَالْعَصْرَ وَالْمَغْرِبَ وَالْعِشَاءَ فِي مَسْجِدِ بِلَالٍ. وَأَيْنَ تُصَلِّي الْفَجْرَ؟ أُصَلِّي الْفَجْرَ فِي الْبَيْتِ أَحْيَانًا، وَفِي الْمَسْجِدِ دَائِمًا. مَاذَا تَفْعَلُ إِذَا سَمِعْتَ الْأَذَانَ؟ أَتَوَضَّأُ فِي الْبَيْتِ، ثُمَّ أَذْهَبُ إِلَى الْمَسْجِدِ مَشْيًا. هٰذَا عَمَلٌ صَالِحٌ! هَيَّا بِنَا إِلَى الْمَسْجِدِ.",
+  "questions": [
+    {
+      "id": "aby-u06-h-q1",
+      "skill_id": "aby-u06-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Di masjid mana Qushay biasa shalat?",
+      "audio_text": "Di masjid mana Qushay biasa shalat?",
+      "audio_lang": "ar",
+      "audio_ar": "",
+      "latin": "",
+      "options": [
+        "Masjid Bilal",
+        "Masjidil Haram",
+        "Masjid Quba",
+        "Mushalla sekolah"
+      ],
+      "answer": "Masjid Bilal",
+      "hint": "Cari nama masjid setelah huruf فِي.",
+      "explanation": "Qushay menyebut مَسْجِدِ بِلَالٍ (Masjid Bilal).",
+      "difficulty": 1
+    },
+    {
+      "id": "aby-u06-h-q2",
+      "skill_id": "aby-u06-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Apa yang dilakukan Qushay setelah mendengar azan?",
+      "audio_text": "Apa yang dilakukan Qushay setelah mendengar azan?",
+      "audio_lang": "ar",
+      "audio_ar": "",
+      "latin": "",
+      "options": [
+        "Berwudu di rumah lalu berjalan ke masjid",
+        "Tidur lagi",
+        "Sarapan dulu",
+        "Menunggu teman"
+      ],
+      "answer": "Berwudu di rumah lalu berjalan ke masjid",
+      "hint": "Lihat jawaban atas pertanyaan مَاذَا تَفْعَلُ إِذَا سَمِعْتَ الْأَذَانَ.",
+      "explanation": "Qushay berwudu (أَتَوَضَّأُ) lalu pergi ke masjid dengan berjalan kaki (مَشْيًا).",
+      "difficulty": 1
+    },
+    {
+      "id": "aby-u06-h-q3",
+      "skill_id": "aby-u06-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Apa arti kata مَشْيًا?",
+      "audio_text": "Apa arti kata مَشْيًا?",
+      "audio_lang": "ar",
+      "audio_ar": "مَشْيًا",
+      "latin": "",
+      "options": [
+        "Berjalan kaki",
+        "Naik mobil",
+        "Berlari cepat",
+        "Naik sepeda"
+      ],
+      "answer": "Berjalan kaki",
+      "hint": "Cara pergi ke masjid yang dekat rumah.",
+      "explanation": "مَشْيًا artinya dengan berjalan kaki.",
+      "difficulty": 2
+    },
+    {
+      "id": "aby-u06-h-q4",
+      "skill_id": "aby-u06-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Apa arti kata الصَّلَوَاتُ الْخَمْسُ?",
+      "audio_text": "Apa arti kata الصَّلَوَاتُ الْخَمْسُ?",
+      "audio_lang": "ar",
+      "audio_ar": "الصَّلَوَاتُ الْخَمْسُ",
+      "latin": "",
+      "options": [
+        "Shalat lima waktu",
+        "Lima masjid",
+        "Wudu yang benar",
+        "Azan Subuh"
+      ],
+      "answer": "Shalat lima waktu",
+      "hint": "اَلْخَمْسُ berarti lima.",
+      "explanation": "الصَّلَوَاتُ الْخَمْسُ artinya shalat lima waktu.",
+      "difficulty": 2
+    },
+    {
+      "id": "aby-u06-h-q5",
+      "skill_id": "aby-u06-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Apa ajakan Mustafa di akhir percakapan?",
+      "audio_text": "Apa ajakan Mustafa di akhir percakapan?",
+      "audio_lang": "ar",
+      "audio_ar": "هَيَّا بِنَا إِلَى الْمَسْجِدِ",
+      "latin": "",
+      "options": [
+        "هَيَّا بِنَا إِلَى الْمَسْجِدِ (Ayo ke masjid)",
+        "مَعَ السَّلَامَةِ",
+        "أَيْنَ تَسْكُنُ",
+        "مَا اسْمُكَ"
+      ],
+      "answer": "هَيَّا بِنَا إِلَى الْمَسْجِدِ (Ayo ke masjid)",
+      "hint": "Kalimat ajakan dimulai dengan هَيَّا بِنَا.",
+      "explanation": "هَيَّا بِنَا إِلَى الْمَسْجِدِ artinya Ayo kita pergi ke masjid.",
+      "difficulty": 3
+    }
+  ]
+}

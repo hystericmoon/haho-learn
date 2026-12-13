@@ -432,7 +432,7 @@ private fun ScenarioCompleteView(
     Box(
         modifier = modifier
             .fillMaxSize()
-            .notebookDotBackground()
+            .notebookDotBackground(ruledLines = true, showMarginRule = true)
             .windowInsetsPadding(WindowInsets.safeDrawing)
             .verticalScroll(rememberScrollState())
             .padding(20.dp),

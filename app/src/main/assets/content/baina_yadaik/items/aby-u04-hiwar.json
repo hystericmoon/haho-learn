@@ -1,0 +1,179 @@
+{
+  "id": "aby-u04-hiwar",
+  "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+  "title": "Wahdah 4: Hiwar — Kehidupan Sehari-hari",
+  "scene": "yard",
+  "paragraphs": [
+    "طَارِقٌ: مَتَى تَسْتَيْقِظُ يَا طَاهِرُ؟",
+    "طَاهِرٌ: أَسْتَيْقِظُ عِنْدَ الْفَجْرِ، وَأَتَوَضَّأُ وَأُصَلِّي فِي الْمَسْجِدِ.",
+    "طَارِقٌ: هَلْ تَنَامُ بَعْدَ الصَّلَاةِ؟",
+    "طَاهِرٌ: لَا، لَا أَنَامُ بَعْدَ الصَّلَاةِ. أَقْرَأُ الْقُرْآنَ.",
+    "طَارِقٌ: مَتَى تَذْهَبُ إِلَى الْمَدْرَسَةِ؟",
+    "طَاهِرٌ: أَذْهَبُ إِلَى الْمَدْرَسَةِ فِي السَّاعَةِ السَّابِعَةِ صَبَاحًا.",
+    "طَارِقٌ: وَمَتَى تَنَامُ فِي اللَّيْلِ؟",
+    "طَاهِرٌ: أَنَامُ فِي السَّاعَةِ التَّاسِعَةِ مُبَكِّرًا."
+  ],
+  "paragraphs_latin": [
+    "Thaariqun: Mataa tastaiqidzu yaa Thaahiru?",
+    "Thaahirun: Astaiqidzu 'indal fajri, wa atawadhdha-u wa ushallii fil masjidi.",
+    "Thaariqun: Hal tanaamu ba'dash-shalaah?",
+    "Thaahirun: Laa, laa anaamu ba'dash-shalaah. Aqra-ul Qur-aan.",
+    "Thaariqun: Mataa tadzhabu ilal madrasah?",
+    "Thaahirun: Adzhabu ilal madrasati fis-saa'atis saabi'ati shabaahan.",
+    "Thaariqun: Wa mataa tanaamu fil laili?",
+    "Thaahirun: Anaamu fis-saa'atit taasi'ati mubakkiran."
+  ],
+  "paragraphs_id": [
+    "Thariq: Kapan kamu bangun tidur, wahai Thahir?",
+    "Thahir: Saya bangun saat fajar, lalu berwudu dan shalat di masjid.",
+    "Thariq: Apakah kamu tidur setelah shalat?",
+    "Thahir: Tidak, saya tidak tidur setelah shalat. Saya membaca Al-Qur'an.",
+    "Thariq: Kapan kamu pergi ke sekolah?",
+    "Thahir: Saya pergi ke sekolah pada pukul tujuh pagi.",
+    "Thariq: Dan kapan kamu tidur pada malam hari?",
+    "Thahir: Saya tidur pada pukul sembilan lebih awal."
+  ],
+  "vocabulary": [
+    {
+      "word": "أَسْتَيْقِظُ",
+      "meaning": "Saya bangun tidur (astaiqidzu)"
+    },
+    {
+      "word": "أَتَوَضَّأُ",
+      "meaning": "Saya berwudu (atawadhdha-u)"
+    },
+    {
+      "word": "أُصَلِّي",
+      "meaning": "Saya shalat (ushallii)"
+    },
+    {
+      "word": "أَذْهَبُ",
+      "meaning": "Saya pergi (adzhabu)"
+    },
+    {
+      "word": "أَقْرَأُ",
+      "meaning": "Saya membaca (aqra-u)"
+    },
+    {
+      "word": "أَنَامُ",
+      "meaning": "Saya tidur (anaamu)"
+    },
+    {
+      "word": "اَلصَّبَاحُ / اَلْمَسَاءُ",
+      "meaning": "Pagi / Sore-malam (ash-shabaah / al-masaa')"
+    },
+    {
+      "word": "مُبَكِّرًا",
+      "meaning": "Pagi-pagi sekali / lebih awal (mubakkiran)"
+    }
+  ],
+  "audio_text": "Simak dan bacalah percakapan Wahdah 4 tentang Kehidupan Sehari-hari.",
+  "audio_ar": "مَتَى تَسْتَيْقِظُ يَا طَاهِرُ؟ أَسْتَيْقِظُ عِنْدَ الْفَجْرِ، وَأَتَوَضَّأُ وَأُصَلِّي فِي الْمَسْجِدِ. هَلْ تَنَامُ بَعْدَ الصَّلَاةِ؟ لَا، لَا أَنَامُ بَعْدَ الصَّلَاةِ. أَقْرَأُ الْقُرْآنَ. مَتَى تَذْهَبُ إِلَى الْمَدْرَسَةِ؟ أَذْهَبُ إِلَى الْمَدْرَسَةِ فِي السَّاعَةِ السَّابِعَةِ صَبَاحًا. وَمَتَى تَنَامُ فِي اللَّيْلِ؟ أَنَامُ فِي السَّاعَةِ التَّاسِعَةِ مُبَكِّرًا.",
+  "questions": [
+    {
+      "id": "aby-u04-h-q1",
+      "skill_id": "aby-u04-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Kapan Thahir bangun tidur?",
+      "audio_text": "Kapan Thahir bangun tidur?",
+      "audio_lang": "ar",
+      "audio_ar": "عِنْدَ الْفَجْرِ",
+      "latin": "",
+      "options": [
+        "Saat fajar (عِنْدَ الْفَجْرِ)",
+        "Pukul tujuh pagi",
+        "Siang hari",
+        "Pukul sembilan malam"
+      ],
+      "answer": "Saat fajar (عِنْدَ الْفَجْرِ)",
+      "hint": "Lihat jawaban pertama Thahir.",
+      "explanation": "Thahir berkata أَسْتَيْقِظُ عِنْدَ الْفَجْرِ.",
+      "difficulty": 1
+    },
+    {
+      "id": "aby-u04-h-q2",
+      "skill_id": "aby-u04-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Apa yang dilakukan Thahir setelah shalat Subuh?",
+      "audio_text": "Apa yang dilakukan Thahir setelah shalat Subuh?",
+      "audio_lang": "ar",
+      "audio_ar": "",
+      "latin": "",
+      "options": [
+        "Membaca Al-Qur'an",
+        "Tidur lagi",
+        "Bermain bola",
+        "Pergi ke pasar"
+      ],
+      "answer": "Membaca Al-Qur'an",
+      "hint": "Cari kalimat sesudah لَا أَنَامُ بَعْدَ الصَّلَاةِ.",
+      "explanation": "Thahir membaca Al-Qur'an (أَقْرَأُ الْقُرْآنَ).",
+      "difficulty": 1
+    },
+    {
+      "id": "aby-u04-h-q3",
+      "skill_id": "aby-u04-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Pukul berapa Thahir berangkat ke sekolah?",
+      "audio_text": "Pukul berapa Thahir berangkat ke sekolah?",
+      "audio_lang": "ar",
+      "audio_ar": "",
+      "latin": "",
+      "options": [
+        "Pukul 07.00 pagi",
+        "Pukul 05.00 pagi",
+        "Pukul 09.00 pagi",
+        "Pukul 12.00 siang"
+      ],
+      "answer": "Pukul 07.00 pagi",
+      "hint": "السَّابِعَةُ berarti tujuh.",
+      "explanation": "فِي السَّاعَةِ السَّابِعَةِ صَبَاحًا artinya pukul tujuh pagi.",
+      "difficulty": 2
+    },
+    {
+      "id": "aby-u04-h-q4",
+      "skill_id": "aby-u04-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Apa arti kata لَا أَنَامُ?",
+      "audio_text": "Apa arti kata لَا أَنَامُ?",
+      "audio_lang": "ar",
+      "audio_ar": "لَا أَنَامُ",
+      "latin": "",
+      "options": [
+        "Saya tidak tidur",
+        "Saya bangun pagi",
+        "Saya pergi ke sekolah",
+        "Saya membaca buku"
+      ],
+      "answer": "Saya tidak tidur",
+      "hint": "لَا di depan fi'il mudhari' artinya tidak.",
+      "explanation": "لَا أَنَامُ berarti saya tidak tidur.",
+      "difficulty": 2
+    },
+    {
+      "id": "aby-u04-h-q5",
+      "skill_id": "aby-u04-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Mengapa Thahir tidur pukul sembilan malam?",
+      "audio_text": "Mengapa Thahir tidur pukul sembilan malam?",
+      "audio_lang": "ar",
+      "audio_ar": "مُبَكِّرًا",
+      "latin": "",
+      "options": [
+        "Agar tidur lebih awal (مُبَكِّرًا)",
+        "Karena sakit",
+        "Karena hari libur",
+        "Karena hujan"
+      ],
+      "answer": "Agar tidur lebih awal (مُبَكِّرًا)",
+      "hint": "Lihat kata terakhir di baris penutup.",
+      "explanation": "مُبَكِّرًا berarti lebih awal / pagi-pagi.",
+      "difficulty": 3
+    }
+  ]
+}

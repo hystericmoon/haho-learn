@@ -77,7 +77,9 @@ import com.example.ui.components.HahoStickerBadge
 import com.example.ui.components.HahoTile
 import com.example.ui.components.KomoMascot
 import com.example.ui.components.KomoPose
+import com.example.ui.components.PaperCraftBuddy
 import com.example.ui.components.avatarPastelColor
+import com.example.ui.components.crayonTextureOverlay
 import com.example.ui.theme.HahoTokens
 import com.example.ui.theme.InkPurple
 import com.example.ui.theme.InkPurpleMuted
@@ -371,6 +373,7 @@ internal fun ResumeLearningHeroCard(
             .fillMaxWidth()
             .clip(RoundedCornerShape(HahoTokens.RadiusLarge))
             .background(SunnyYellow)
+            .crayonTextureOverlay(alpha = 0.22f)
             .border(HahoTokens.OutlineStandard, InkNavy, RoundedCornerShape(HahoTokens.RadiusLarge))
             .clickable(onClick = onResumeClick)
             .padding(16.dp)
@@ -523,6 +526,7 @@ internal fun MobileSubjectGridHub(
                     onClick = { onSelectSubjectAndOpen(subject) },
                     modifier = Modifier
                         .fillMaxWidth()
+                        .crayonTextureOverlay(alpha = 0.14f)
                         .testTag("subject_tab_${subject.id}")
                 ) {
                     Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -684,7 +688,12 @@ internal fun MobileStickerAndPortfolioHub(
                         verticalAlignment = Alignment.CenterVertically,
                         horizontalArrangement = Arrangement.spacedBy(12.dp)
                     ) {
-                        KomoMascot(pose = KomoPose.CHEERING, size = 64.dp, animate = true)
+                        PaperCraftBuddy(
+                            buddy = state.activePaperBuddy,
+                            pose = KomoPose.CHEERING,
+                            size = 64.dp,
+                            animate = true
+                        )
                         Column(
                             modifier = Modifier.weight(1f),
                             verticalArrangement = Arrangement.spacedBy(6.dp)

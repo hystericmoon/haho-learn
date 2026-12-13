@@ -1,0 +1,176 @@
+{
+  "id": "aby-u15-hiwar",
+  "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+  "title": "Wahdah 15: Hiwar — Kesehatan",
+  "scene": "classroom",
+  "paragraphs": [
+    "الطَّبِيْبُ: السَّلَامُ عَلَيْكُمْ. بِمَ تَشْعُرُ يَا رَاشِدُ؟",
+    "رَاشِدٌ: وَعَلَيْكُمُ السَّلَامُ. أَشْعُرُ بِأَلَمٍ شَدِيْدٍ فِي الرَّأْسِ وَالْحَلْقِ.",
+    "الطَّبِيْبُ: هَلْ عِنْدَكَ حُمَّى؟",
+    "رَاشِدٌ: نَعَمْ، دَرَجَةُ حَرَارَتِيْ مُرْتَفِعَةٌ مُنْذُ أَمْسِ.",
+    "الطَّبِيْبُ: اِفْتَحْ فَمَكَ، أَنْتَ مُصَابٌ بِالزُّكَامِ. تَنَاوَلْ هٰذَا الدَّوَاءَ وَاسْتَرِحْ فِي الْبَيْتِ.",
+    "رَاشِدٌ: شُكْرًا يَا دُكْتُوْرُ.",
+    "الطَّبِيْبُ: شَفَاكَ اللّٰهُ وَعَافَاكَ!"
+  ],
+  "paragraphs_latin": [
+    "Ath-Thabiib: As-salaamu 'alaikum. Bima tasy'uru yaa Raasyidu?",
+    "Raasyidun: Wa 'alaikumus-salaam. Asy'uru bi-alamin syadiidin fir ra'si wal halqi.",
+    "Ath-Thabiib: Hal 'indaka hummaa?",
+    "Raasyidun: Na'am, darajatu haraaratii murtafi'atun mundzu amsi.",
+    "Ath-Thabiib: Iftah famaka, anta mushaabun biz-zukaam. Tanaawal haadzad dawaa-a wastarih fil baiti.",
+    "Raasyidun: Syukran yaa duktuuru.",
+    "Ath-Thabiib: Syafaakallaahu wa 'aafaaka!"
+  ],
+  "paragraphs_id": [
+    "Dokter: Assalamu'alaikum. Apa yang kamu rasakan, wahai Rasyid?",
+    "Rasyid: Wa'alaikumussalam. Saya merasa sakit hebat di kepala dan tenggorokan.",
+    "Dokter: Apakah kamu mengalami demam?",
+    "Rasyid: Ya, suhu tubuh saya tinggi sejak kemarin.",
+    "Dokter: Bukalah mulutmu, kamu terkena flu. Minumlah obat ini dan beristirahatlah di rumah.",
+    "Rasyid: Terima kasih, Dokter.",
+    "Dokter: Semoga Allah menyembuhkan dan menyehatkanmu!"
+  ],
+  "vocabulary": [
+    {
+      "word": "اَلصِّحَّةُ",
+      "meaning": "Kesehatan (ash-shihhatu)"
+    },
+    {
+      "word": "مَرِيْضٌ / سَلِيْمٌ",
+      "meaning": "Sakit / Sehat (mariidhun / saliimun)"
+    },
+    {
+      "word": "أَلَمٌ / صُدَاعٌ",
+      "meaning": "Rasa sakit / Sakit kepala (pusing) (alamun / shudaa'un)"
+    },
+    {
+      "word": "دَوَاءٌ",
+      "meaning": "Obat (dawaa-un)"
+    },
+    {
+      "word": "حُمَّى",
+      "meaning": "Demam (hummaa)"
+    },
+    {
+      "word": "رَأْسٌ / بَطْنٌ / أَسْنَانٌ",
+      "meaning": "Kepala / Perut / Gigi (ra'sun / bathnun / asnaanun)"
+    },
+    {
+      "word": "إِسْعَافٌ / عِيَادَةٌ",
+      "meaning": "Ambulans / Klinik (is'aafun / 'iyaadatun)"
+    },
+    {
+      "word": "شَفَاكَ اللّٰهُ",
+      "meaning": "Semoga Allah menyembuhkanmu (syafaakallaahu)"
+    }
+  ],
+  "audio_text": "Simak dan bacalah percakapan Wahdah 15 tentang Kesehatan.",
+  "audio_ar": "السَّلَامُ عَلَيْكُمْ. بِمَ تَشْعُرُ يَا رَاشِدُ؟ وَعَلَيْكُمُ السَّلَامُ. أَشْعُرُ بِأَلَمٍ شَدِيْدٍ فِي الرَّأْسِ وَالْحَلْقِ. هَلْ عِنْدَكَ حُمَّى؟ نَعَمْ، دَرَجَةُ حَرَارَتِيْ مُرْتَفِعَةٌ مُنْذُ أَمْسِ. اِفْتَحْ فَمَكَ، أَنْتَ مُصَابٌ بِالزُّكَامِ. تَنَاوَلْ هٰذَا الدَّوَاءَ وَاسْتَرِحْ فِي الْبَيْتِ. شُكْرًا يَا دُكْتُوْرُ. شَفَاكَ اللّٰهُ وَعَافَاكَ!",
+  "questions": [
+    {
+      "id": "aby-u15-h-q1",
+      "skill_id": "aby-u15-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Di bagian mana Rasyid merasakan sakit?",
+      "audio_text": "Di bagian mana Rasyid merasakan sakit?",
+      "audio_lang": "ar",
+      "audio_ar": "",
+      "latin": "",
+      "options": [
+        "Di kepala dan tenggorokan",
+        "Di kaki dan tangan",
+        "Di gigi saja",
+        "Di mata"
+      ],
+      "answer": "Di kepala dan tenggorokan",
+      "hint": "Cari kalimat أَشْعُرُ بِأَلَمٍ فِي ...",
+      "explanation": "Rasyid sakit di الرَّأْسِ (kepala) dan الْحَلْقِ (tenggorokan).",
+      "difficulty": 1
+    },
+    {
+      "id": "aby-u15-h-q2",
+      "skill_id": "aby-u15-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Apa arti kata حُمَّى?",
+      "audio_text": "Apa arti kata حُمَّى?",
+      "audio_lang": "ar",
+      "audio_ar": "حُمَّى",
+      "latin": "",
+      "options": [
+        "Demam",
+        "Batuk",
+        "Sakit perut",
+        "Obat"
+      ],
+      "answer": "Demam",
+      "hint": "Ditandai suhu tubuh tinggi (دَرَجَةُ حَرَارَتِيْ مُرْتَفِعَةٌ).",
+      "explanation": "حُمَّى artinya demam.",
+      "difficulty": 1
+    },
+    {
+      "id": "aby-u15-h-q3",
+      "skill_id": "aby-u15-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Apa nasihat dokter kepada Rasyid?",
+      "audio_text": "Apa nasihat dokter kepada Rasyid?",
+      "audio_lang": "ar",
+      "audio_ar": "",
+      "latin": "",
+      "options": [
+        "Minum obat dan beristirahat di rumah",
+        "Berlari di lapangan",
+        "Minum air es",
+        "Pergi ke pasar"
+      ],
+      "answer": "Minum obat dan beristirahat di rumah",
+      "hint": "Lihat kata تَنَاوَلْ هٰذَا الدَّوَاءَ وَاسْتَرِحْ.",
+      "explanation": "Dokter menyuruh minum obat (الدَّوَاءَ) dan beristirahat (اِسْتَرِحْ).",
+      "difficulty": 2
+    },
+    {
+      "id": "aby-u15-h-q4",
+      "skill_id": "aby-u15-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Apa arti kata اِفْتَحْ فَمَكَ?",
+      "audio_text": "Apa arti kata اِفْتَحْ فَمَكَ?",
+      "audio_lang": "ar",
+      "audio_ar": "اِفْتَحْ فَمَكَ",
+      "latin": "",
+      "options": [
+        "Bukalah mulutmu",
+        "Pejamkan matamu",
+        "Angkat tanganmu",
+        "Duduklah di sini"
+      ],
+      "answer": "Bukalah mulutmu",
+      "hint": "فَمٌ = mulut, اِفْتَحْ = bukalah.",
+      "explanation": "اِفْتَحْ فَمَكَ berarti bukalah mulutmu.",
+      "difficulty": 2
+    },
+    {
+      "id": "aby-u15-h-q5",
+      "skill_id": "aby-u15-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+      "type": "mcq",
+      "prompt": "Apa doa yang diucapkan dokter di akhir pemeriksaan?",
+      "audio_text": "Apa doa yang diucapkan dokter di akhir pemeriksaan?",
+      "audio_lang": "ar",
+      "audio_ar": "شَفَاكَ اللّٰهُ وَعَافَاكَ",
+      "latin": "",
+      "options": [
+        "شَفَاكَ اللّٰهُ وَعَافَاكَ",
+        "رِحْلَةً سَعِيْدَةً",
+        "تَقَبَّلَ اللّٰهُ",
+        "مَعَ السَّلَامَةِ"
+      ],
+      "answer": "شَفَاكَ اللّٰهُ وَعَافَاكَ",
+      "hint": "Doa untuk orang sakit.",
+      "explanation": "شَفَاكَ اللّٰهُ وَعَافَاكَ berarti Semoga Allah menyembuhkan dan menyehatkanmu.",
+      "difficulty": 3
+    }
+  ]
+}

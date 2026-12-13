@@ -1,0 +1,315 @@
+[
+  {
+    "id": "aby-u12-q1",
+    "skill_id": "aby-u12-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata هِوَايَةٌ?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "هِوَايَةٌ",
+    "latin": "hiwaayatun",
+    "options": [
+      "Hobi / kegemaran",
+      "Pekerjaan",
+      "Sekolah",
+      "Perjalanan"
+    ],
+    "answer": "Hobi / kegemaran",
+    "hint": "Judul Unit 12.",
+    "explanation": "هِوَايَةٌ artinya hobi.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u12-q2",
+    "skill_id": "aby-u12-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Bagaimana cara bertanya \"Apa hobimu?\" kepada teman laki-laki?",
+    "audio_text": "Bagaimana cara bertanya \"Apa hobimu?\" kepada teman laki-laki?",
+    "audio_lang": "ar",
+    "audio_ar": "مَا هِوَايَتُكَ",
+    "latin": "maa hiwaayatuka?",
+    "options": [
+      "مَا هِوَايَتُكَ؟",
+      "أَيْنَ هِوَايَتُكَ؟",
+      "مَتَى هِوَايَتُكَ؟",
+      "بِكَمْ هِوَايَتُكَ؟"
+    ],
+    "answer": "مَا هِوَايَتُكَ؟",
+    "hint": "Menanyakan benda/nama hobi memakai مَا.",
+    "explanation": "مَا هِوَايَتُكَ؟ artinya Apa hobimu?.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u12-q3",
+    "skill_id": "aby-u12-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata اَلْخَطُّ الْعَرَبِيُّ?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "اَلْخَطُّ الْعَرَبِيُّ",
+    "latin": "al-khaththul 'arabiyyu",
+    "options": [
+      "Kaligrafi Arab",
+      "Olahraga lari",
+      "Membaca majalah",
+      "Menggambar bunga"
+    ],
+    "answer": "Kaligrafi Arab",
+    "hint": "Seni menulis indah huruf Arab.",
+    "explanation": "الْخَطُّ الْعَرَبِيُّ berarti kaligrafi Arab.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u12-q4",
+    "skill_id": "aby-u12-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Kata اَلرِّيَاضَةُ berarti ...",
+    "audio_text": "Kata berarti ...",
+    "audio_lang": "ar",
+    "audio_ar": "اَلرِّيَاضَةُ",
+    "latin": "ar-riyaadhatu",
+    "options": [
+      "Olahraga",
+      "Membaca",
+      "Menulis",
+      "Wisata"
+    ],
+    "answer": "Olahraga",
+    "hint": "Contohnya sepak bola, berenang, dan lari.",
+    "explanation": "اَلرِّيَاضَةُ artinya olahraga.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u12-q5",
+    "skill_id": "aby-u12-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"اَلسِّبَاحَةُ\" sebagai salah satu hobi olahraga?",
+    "audio_text": "Apa arti kata \"\" sebagai salah satu hobi olahraga?",
+    "audio_lang": "ar",
+    "audio_ar": "اَلسِّبَاحَةُ",
+    "latin": "as-sibaahatu",
+    "options": [
+      "Berenang",
+      "Sepak bola",
+      "Membaca",
+      "Melukis"
+    ],
+    "answer": "Berenang",
+    "hint": "Olahraga di dalam air.",
+    "explanation": "اَلسِّبَاحَةُ artinya berenang.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u12-q6",
+    "skill_id": "aby-u12-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti ungkapan \"وَقْتُ الْفَرَاغِ\"?",
+    "audio_text": "Apa arti ungkapan \"\"?",
+    "audio_lang": "ar",
+    "audio_ar": "وَقْتُ الْفَرَاغِ",
+    "latin": "waqtul faraagh",
+    "options": [
+      "Waktu luang / waktu senggang",
+      "Waktu shalat",
+      "Jam belajar",
+      "Hari ujian"
+    ],
+    "answer": "Waktu luang / waktu senggang",
+    "hint": "Waktu di luar jam belajar dan bekerja.",
+    "explanation": "وَقْتُ الْفَرَاغِ berarti waktu luang.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u12-q7",
+    "skill_id": "aby-u12-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Bagaimana kalimat \"Hobiku membaca\" dalam bahasa Arab?",
+    "audio_text": "Bagaimana kalimat \"Hobiku membaca\" dalam bahasa Arab?",
+    "audio_lang": "ar",
+    "audio_ar": "هِوَايَتِي الْقِرَاءَةُ",
+    "latin": "hiwaayatil qiraa-atu",
+    "options": [
+      "هِوَايَتِي الْقِرَاءَةُ",
+      "هِوَايَتُكَ الرَّسْمُ",
+      "أَسْكُنُ فِي الْمَدِيْنَةِ",
+      "أُصَلِّي فِي الْمَسْجِدِ"
+    ],
+    "answer": "هِوَايَتِي الْقِرَاءَةُ",
+    "hint": "Tambahkan -يْ pada هِوَايَةٌ menjadi هِوَايَتِيْ.",
+    "explanation": "هِوَايَتِي الْقِرَاءَةُ artinya hobiku membaca.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u12-q8",
+    "skill_id": "aby-u12-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"كُرَةُ الْقَدَمِ\"?",
+    "audio_text": "Apa arti kata \"\"?",
+    "audio_lang": "ar",
+    "audio_ar": "كُرَةُ الْقَدَمِ",
+    "latin": "kuratul qadam",
+    "options": [
+      "Sepak bola",
+      "Bola basket",
+      "Berenang",
+      "Tenis meja"
+    ],
+    "answer": "Sepak bola",
+    "hint": "كُرَةٌ = bola, قَدَمٌ = kaki.",
+    "explanation": "كُرَةُ الْقَدَمِ berarti sepak bola.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u12-q9",
+    "skill_id": "aby-u12-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"أَزُوْرُ\" dalam kalimat \"أَزُوْرُ الْمَكْتَبَةَ\"?",
+    "audio_text": "Apa arti kata \"\" dalam kalimat \"\"?",
+    "audio_lang": "ar",
+    "audio_ar": "أَزُوْرُ ، أَزُوْرُ الْمَكْتَبَةَ",
+    "latin": "azuuru",
+    "options": [
+      "Saya mengunjungi",
+      "Saya meninggalkan",
+      "Saya menjual",
+      "Saya memasak"
+    ],
+    "answer": "Saya mengunjungi",
+    "hint": "Berasal dari kata زَارَ - يَزُوْرُ.",
+    "explanation": "أَزُوْرُ artinya saya mengunjungi.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u12-q10",
+    "skill_id": "aby-u12-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Jika hobi perempuan ditanyakan dengan sopan, kalimatnya adalah ...",
+    "audio_text": "Jika hobi perempuan ditanyakan dengan sopan, kalimatnya adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "مَا هِوَايَتُكِ",
+    "latin": "maa hiwaayatuki?",
+    "options": [
+      "مَا هِوَايَتُكِ؟",
+      "مَا هِوَايَتُكَ؟",
+      "مَا هِوَايَتُهُ؟",
+      "مَا هِوَايَتِيْ؟"
+    ],
+    "answer": "مَا هِوَايَتُكِ؟",
+    "hint": "Akhiran -كِ untuk perempuan.",
+    "explanation": "مَا هِوَايَتُكِ؟ dipakai untuk bertanya ke perempuan.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u12-q11",
+    "skill_id": "aby-u12-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "order",
+    "prompt": "Susun kalimat \"Hobiku membaca dan kaligrafi\":",
+    "audio_text": "Susun kalimat \"Hobiku membaca dan kaligrafi\":",
+    "audio_lang": "ar",
+    "audio_ar": "هِوَايَتِيْ ، الْقِرَاءَةُ ، وَالْخَطُّ",
+    "latin": "hiwaayatil qiraa-atu wal khaththu",
+    "options": [
+      "الْقِرَاءَةُ",
+      "وَالْخَطُّ",
+      "هِوَايَتِيْ"
+    ],
+    "answer": "هِوَايَتِيْ,الْقِرَاءَةُ,وَالْخَطُّ",
+    "hint": "Mulai dengan هِوَايَتِيْ.",
+    "explanation": "Susunan yang benar: هِوَايَتِيْ الْقِرَاءَةُ وَالْخَطُّ.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u12-q12",
+    "skill_id": "aby-u12-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "order",
+    "prompt": "Susun kalimat \"Saya suka membaca buku-buku bermanfaat\":",
+    "audio_text": "Susun kalimat \"Saya suka membaca buku-buku bermanfaat\":",
+    "audio_lang": "ar",
+    "audio_ar": "أُحِبُّ ، قِرَاءَةَ ، الْكُتُبِ ، الْمُفِيْدَةِ",
+    "latin": "uhibbu qiraa-atal kutubil mufiidah",
+    "options": [
+      "قِرَاءَةَ",
+      "أُحِبُّ",
+      "الْمُفِيْدَةِ",
+      "الْكُتُبِ"
+    ],
+    "answer": "أُحِبُّ,قِرَاءَةَ,الْكُتُبِ,الْمُفِيْدَةِ",
+    "hint": "Mulai dengan أُحِبُّ قِرَاءَةَ.",
+    "explanation": "Susunan yang benar: أُحِبُّ قِرَاءَةَ الْكُتُبِ الْمُفِيْدَةِ.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u12-q13",
+    "skill_id": "aby-u12-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "order",
+    "prompt": "Susun pertanyaan \"Apakah kamu suka olahraga?\":",
+    "audio_text": "Susun pertanyaan \"Apakah kamu suka olahraga?\":",
+    "audio_lang": "ar",
+    "audio_ar": "هَلْ ، تُحِبُّ ، الرِّيَاضَةَ",
+    "latin": "hal tuhibbur riyaadhah?",
+    "options": [
+      "تُحِبُّ",
+      "الرِّيَاضَةَ؟",
+      "هَلْ"
+    ],
+    "answer": "هَلْ,تُحِبُّ,الرِّيَاضَةَ؟",
+    "hint": "Mulai dengan هَلْ.",
+    "explanation": "Susunan yang benar: هَلْ تُحِبُّ الرِّيَاضَةَ؟",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u12-q14",
+    "skill_id": "aby-u12-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "match",
+    "prompt": "Pasangkan jenis hobi dengan artinya!",
+    "audio_text": "Pasangkan jenis hobi dengan artinya!",
+    "audio_lang": "ar",
+    "audio_ar": "اَلْقِرَاءَةُ ، اَلرِّيَاضَةُ ، اَلرَّسْمُ ، اَلْخَطُّ",
+    "latin": "al-qiraa-ah, ar-riyaadhah, ar-rasm, al-khathth",
+    "options": [
+      "اَلْقِرَاءَةُ=Membaca",
+      "اَلرِّيَاضَةُ=Olahraga",
+      "اَلرَّسْمُ=Menggambar",
+      "اَلْخَطُّ=Kaligrafi"
+    ],
+    "answer": "اَلْقِرَاءَةُ=Membaca|اَلرِّيَاضَةُ=Olahraga|اَلرَّسْمُ=Menggambar|اَلْخَطُّ=Kaligrafi",
+    "hint": "Kosakata hobi Unit 12.",
+    "explanation": "Keempat hobi cocok.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u12-q15",
+    "skill_id": "aby-u12-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "match",
+    "prompt": "Pasangkan kosakata Unit 12 berikut dengan artinya!",
+    "audio_text": "Pasangkan kosakata Unit 12 berikut dengan artinya!",
+    "audio_lang": "ar",
+    "audio_ar": "مَجَلَّةٌ ، مُفِيْدَةٌ ، مَعْرِضٌ ، سِبَاحَةٌ",
+    "latin": "majallah, mufiidah, ma'ridh, sibaahah",
+    "options": [
+      "مَجَلَّةٌ=Majalah",
+      "مُفِيْدَةٌ=Bermanfaat",
+      "مَعْرِضٌ=Pameran",
+      "سِبَاحَةٌ=Berenang"
+    ],
+    "answer": "مَجَلَّةٌ=Majalah|مُفِيْدَةٌ=Bermanfaat|مَعْرِضٌ=Pameran|سِبَاحَةٌ=Berenang",
+    "hint": "Kosakata pendukung Unit 12.",
+    "explanation": "Semua pasangan kata tepat.",
+    "difficulty": 2
+  }
+]

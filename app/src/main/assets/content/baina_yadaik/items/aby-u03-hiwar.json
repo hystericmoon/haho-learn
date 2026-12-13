@@ -1,0 +1,176 @@
+{
+  "id": "aby-u03-hiwar",
+  "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+  "title": "Wahdah 3: Hiwar — Tempat Tinggal",
+  "scene": "yard",
+  "paragraphs": [
+    "أَحْمَدُ: السَّلَامُ عَلَيْكُمْ يَا حَسَنُ. أَيْنَ تَسْكُنُ؟",
+    "حَسَنٌ: وَعَلَيْكُمُ السَّلَامُ. أَسْكُنُ فِيْ حَيِّ الْجَامِعَةِ.",
+    "أَحْمَدُ: هَلْ تَسْكُنُ فِيْ بَيْتٍ؟",
+    "حَسَنٌ: نَعَمْ، أَسْكُنُ فِيْ بَيْتٍ جَمِيْلٍ. وَأَيْنَ تَسْكُنُ أَنْتَ؟",
+    "أَحْمَدُ: أَسْكُنُ فِيْ شَقَّةٍ فِي الدَّوْرِ الثَّالِثِ.",
+    "حَسَنٌ: كَمْ غُرْفَةً فِي الشَّقَّةِ؟",
+    "أَحْمَدُ: فِي الشَّقَّةِ ثَلَاثُ غُرَفٍ، وَمَطْبَخٌ، وَحَمَّامٌ."
+  ],
+  "paragraphs_latin": [
+    "Ahmadu: As-salaamu 'alaikum yaa Hasanu. Aina taskunu?",
+    "Hasanu: Wa 'alaikumus-salaam. Askunu fii hayyil jaami'ah.",
+    "Ahmadu: Hal taskunu fii baitin?",
+    "Hasanu: Na'am, askunu fii baitin jamiilin. Wa aina taskunu anta?",
+    "Ahmadu: Askunu fii syaqqatin fid-daurits-tsaalits.",
+    "Hasanu: Kam ghurfatan fisy-syaqqah?",
+    "Ahmadu: Fisy-syaqqati tsalaatsu ghurafin, wa mathbakhun, wa hammaamun."
+  ],
+  "paragraphs_id": [
+    "Ahmad: Assalamu'alaikum, wahai Hasan. Di mana kamu tinggal?",
+    "Hasan: Wa'alaikumussalam. Saya tinggal di kawasan universitas.",
+    "Ahmad: Apakah kamu tinggal di sebuah rumah?",
+    "Hasan: Ya, saya tinggal di rumah yang bagus. Dan di mana kamu tinggal?",
+    "Ahmad: Saya tinggal di apartemen di lantai tiga.",
+    "Hasan: Ada berapa kamar di apartemen itu?",
+    "Ahmad: Di apartemen ada tiga kamar, sebuah dapur, dan kamar mandi."
+  ],
+  "vocabulary": [
+    {
+      "word": "بَيْتٌ",
+      "meaning": "Rumah (baitun)"
+    },
+    {
+      "word": "شَقَّةٌ",
+      "meaning": "Apartemen / rumah susun (syaqqatun)"
+    },
+    {
+      "word": "غُرْفَةُ النَّوْمِ",
+      "meaning": "Kamar tidur (ghurfatun naum)"
+    },
+    {
+      "word": "غُرْفَةُ الْجُلُوْسِ",
+      "meaning": "Ruang tamu / ruang keluarga (ghurfatul juluus)"
+    },
+    {
+      "word": "مَطْبَخٌ",
+      "meaning": "Dapur (mathbakhun)"
+    },
+    {
+      "word": "حَمَّامٌ",
+      "meaning": "Kamar mandi (hammaamun)"
+    },
+    {
+      "word": "سَرِيْرٌ",
+      "meaning": "Tempat tidur / ranjang (sariirun)"
+    },
+    {
+      "word": "حَيٌّ",
+      "meaning": "Kawasan / lingkungan tempat tinggal (hayyun)"
+    }
+  ],
+  "audio_text": "Simak dan bacalah percakapan Wahdah 3 tentang Tempat Tinggal.",
+  "audio_ar": "السَّلَامُ عَلَيْكُمْ يَا حَسَنُ. أَيْنَ تَسْكُنُ؟ وَعَلَيْكُمُ السَّلَامُ. أَسْكُنُ فِيْ حَيِّ الْجَامِعَةِ. هَلْ تَسْكُنُ فِيْ بَيْتٍ؟ نَعَمْ، أَسْكُنُ فِيْ بَيْتٍ جَمِيْلٍ. وَأَيْنَ تَسْكُنُ أَنْتَ؟ أَسْكُنُ فِيْ شَقَّةٍ فِي الدَّوْرِ الثَّالِثِ. كَمْ غُرْفَةً فِي الشَّقَّةِ؟ فِي الشَّقَّةِ ثَلَاثُ غُرَفٍ، وَمَطْبَخٌ، وَحَمَّامٌ.",
+  "questions": [
+    {
+      "id": "aby-u03-h-q1",
+      "skill_id": "aby-u03-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Di mana Hasan tinggal?",
+      "audio_text": "Di mana Hasan tinggal?",
+      "audio_lang": "ar",
+      "audio_ar": "حَيِّ الْجَامِعَةِ",
+      "latin": "",
+      "options": [
+        "Di kawasan universitas (حَيِّ الْجَامِعَةِ)",
+        "Di kawasan bandara",
+        "Di apartemen lantai 3",
+        "Di desa"
+      ],
+      "answer": "Di kawasan universitas (حَيِّ الْجَامِعَةِ)",
+      "hint": "Cari kalimat أَسْكُنُ فِيْ ... yang diucapkan Hasan.",
+      "explanation": "Hasan berkata أَسْكُنُ فِيْ حَيِّ الْجَامِعَةِ.",
+      "difficulty": 1
+    },
+    {
+      "id": "aby-u03-h-q2",
+      "skill_id": "aby-u03-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Di mana Ahmad tinggal?",
+      "audio_text": "Di mana Ahmad tinggal?",
+      "audio_lang": "ar",
+      "audio_ar": "",
+      "latin": "",
+      "options": [
+        "Di apartemen lantai tiga",
+        "Di rumah besar",
+        "Di asrama",
+        "Di dekat pasar"
+      ],
+      "answer": "Di apartemen lantai tiga",
+      "hint": "Lihat kata شَقَّةٍ فِي الدَّوْرِ الثَّالِثِ.",
+      "explanation": "Ahmad tinggal di شَقَّةٍ فِي الدَّوْرِ الثَّالِثِ (apartemen lantai tiga).",
+      "difficulty": 1
+    },
+    {
+      "id": "aby-u03-h-q3",
+      "skill_id": "aby-u03-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Ada berapa kamar di apartemen Ahmad?",
+      "audio_text": "Ada berapa kamar di apartemen Ahmad?",
+      "audio_lang": "ar",
+      "audio_ar": "",
+      "latin": "",
+      "options": [
+        "Tiga kamar",
+        "Dua kamar",
+        "Empat kamar",
+        "Lima kamar"
+      ],
+      "answer": "Tiga kamar",
+      "hint": "Cari kata bilangan sebelum غُرَفٍ.",
+      "explanation": "Ahmad menyebutkan ثَلَاثُ غُرَفٍ (tiga kamar).",
+      "difficulty": 2
+    },
+    {
+      "id": "aby-u03-h-q4",
+      "skill_id": "aby-u03-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Apa arti kata مَطْبَخٌ?",
+      "audio_text": "Apa arti kata مَطْبَخٌ?",
+      "audio_lang": "ar",
+      "audio_ar": "مَطْبَخٌ",
+      "latin": "",
+      "options": [
+        "Dapur",
+        "Kamar mandi",
+        "Kamar tidur",
+        "Ruang tamu"
+      ],
+      "answer": "Dapur",
+      "hint": "Tempat memasak di dalam rumah.",
+      "explanation": "مَطْبَخٌ berarti dapur.",
+      "difficulty": 2
+    },
+    {
+      "id": "aby-u03-h-q5",
+      "skill_id": "aby-u03-hiwar-s1",
+      "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+      "type": "mcq",
+      "prompt": "Apa arti kata تَسْكُنُ?",
+      "audio_text": "Apa arti kata تَسْكُنُ?",
+      "audio_lang": "ar",
+      "audio_ar": "تَسْكُنُ",
+      "latin": "",
+      "options": [
+        "Kamu tinggal",
+        "Kamu belajar",
+        "Kamu bekerja",
+        "Kamu makan"
+      ],
+      "answer": "Kamu tinggal",
+      "hint": "Kata kerja yang ditanyakan setelah أَيْنَ.",
+      "explanation": "أَيْنَ تَسْكُنُ berarti Di mana kamu tinggal?.",
+      "difficulty": 3
+    }
+  ]
+}

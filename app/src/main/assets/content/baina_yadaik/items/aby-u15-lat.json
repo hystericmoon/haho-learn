@@ -1,0 +1,315 @@
+[
+  {
+    "id": "aby-u15-q1",
+    "skill_id": "aby-u15-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti pertanyaan \"بِمَ تَشْعُرُ؟\"?",
+    "audio_text": "Apa arti pertanyaan \"\"?",
+    "audio_lang": "ar",
+    "audio_ar": "بِمَ تَشْعُرُ",
+    "latin": "bima tasy'uru?",
+    "options": [
+      "Apa yang kamu rasakan (sakitnya)?",
+      "Siapa doktermu?",
+      "Berapa harga obat ini?",
+      "Di mana rumah sakit?"
+    ],
+    "answer": "Apa yang kamu rasakan (sakitnya)?",
+    "hint": "Sering ditanyakan dokter kepada pasien.",
+    "explanation": "بِمَ تَشْعُرُ؟ berarti Apa yang kamu rasakan?.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u15-q2",
+    "skill_id": "aby-u15-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata صُدَاعٌ?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "صُدَاعٌ",
+    "latin": "shudaa'un",
+    "options": [
+      "Sakit kepala / pusing",
+      "Sakit perut",
+      "Batuk",
+      "Sehat"
+    ],
+    "answer": "Sakit kepala / pusing",
+    "hint": "Rasa nyeri di bagian kepala.",
+    "explanation": "صُدَاعٌ artinya pusing / sakit kepala.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u15-q3",
+    "skill_id": "aby-u15-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Kata yang berarti \"obat\" adalah ...",
+    "audio_text": "Kata yang berarti \"obat\" adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "دَوَاءٌ",
+    "latin": "dawaa-un",
+    "options": [
+      "دَوَاءٌ",
+      "طَعَامٌ",
+      "عَصِيْرٌ",
+      "مَطَرٌ"
+    ],
+    "answer": "دَوَاءٌ",
+    "hint": "Diminum agar lekas sembuh.",
+    "explanation": "دَوَاءٌ berarti obat.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u15-q4",
+    "skill_id": "aby-u15-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Bagaimana kalimat \"Saya merasa sakit di perut\"?",
+    "audio_text": "Bagaimana kalimat \"Saya merasa sakit di perut\"?",
+    "audio_lang": "ar",
+    "audio_ar": "أَشْعُرُ بِأَلَمٍ فِي الْبَطْنِ",
+    "latin": "asy'uru bi-alamin fil bathni",
+    "options": [
+      "أَشْعُرُ بِأَلَمٍ فِي الْبَطْنِ",
+      "أَشْعُرُ بِأَلَمٍ فِي الرَّأْسِ",
+      "أَسْكُنُ فِي الْمُسْتَشْفَى",
+      "أُحِبُّ الرِّيَاضَةَ"
+    ],
+    "answer": "أَشْعُرُ بِأَلَمٍ فِي الْبَطْنِ",
+    "hint": "اَلْبَطْنُ berarti perut.",
+    "explanation": "بِأَلَمٍ فِي الْبَطْنِ berarti sakit di perut.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u15-q5",
+    "skill_id": "aby-u15-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata زُكَامٌ?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "زُكَامٌ",
+    "latin": "zukaamun",
+    "options": [
+      "Flu / pilek",
+      "Sakit gigi",
+      "Patah tulang",
+      "Lapar"
+    ],
+    "answer": "Flu / pilek",
+    "hint": "Penyakit yang sering datang saat cuaca dingin.",
+    "explanation": "زُكَامٌ artinya flu / pilek.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u15-q6",
+    "skill_id": "aby-u15-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Kata أَسْنَانٌ berarti ...",
+    "audio_text": "Kata berarti ...",
+    "audio_lang": "ar",
+    "audio_ar": "أَسْنَانٌ",
+    "latin": "asnaanun",
+    "options": [
+      "Gigi",
+      "Telinga",
+      "Mata",
+      "Tangan"
+    ],
+    "answer": "Gigi",
+    "hint": "Contoh: أَلَمٌ فِي الْأَسْنَانِ = sakit gigi.",
+    "explanation": "أَسْنَانٌ artinya gigi.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u15-q7",
+    "skill_id": "aby-u15-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Doa untuk mendoakan teman laki-laki yang sedang sakit adalah ...",
+    "audio_text": "Doa untuk mendoakan teman laki-laki yang sedang sakit adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "شَفَاكَ اللّٰهُ",
+    "latin": "syafaakallaahu",
+    "options": [
+      "شَفَاكَ اللّٰهُ",
+      "شَفَاكِ اللّٰهُ",
+      "جَزَاكَ اللّٰهُ",
+      "رِحْلَةً سَعِيْدَةً"
+    ],
+    "answer": "شَفَاكَ اللّٰهُ",
+    "hint": "Untuk perempuan memakai شَفَاكِ اللّٰهُ.",
+    "explanation": "شَفَاكَ اللّٰهُ artinya Semoga Allah menyembuhkanmu (lk).",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u15-q8",
+    "skill_id": "aby-u15-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"اِسْتَرِحْ فِي الْبَيْتِ\"?",
+    "audio_text": "Apa arti kata \"\"?",
+    "audio_lang": "ar",
+    "audio_ar": "اِسْتَرِحْ فِي الْبَيْتِ",
+    "latin": "istarih fil baiti",
+    "options": [
+      "Beristirahatlah di rumah",
+      "Bekerjalah di kantor",
+      "Berlarilah di taman",
+      "Belajarlah di kelas"
+    ],
+    "answer": "Beristirahatlah di rumah",
+    "hint": "اِسْتَرِحْ = beristirahatlah.",
+    "explanation": "Saran dokter untuk beristirahat di rumah.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u15-q9",
+    "skill_id": "aby-u15-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Lawan kata dari مَرِيْضٌ (sakit) adalah ...",
+    "audio_text": "Lawan kata dari (sakit) adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "مَرِيْضٌ",
+    "latin": "saliimun / shahiihun",
+    "options": [
+      "سَلِيْمٌ / صَحِيْحٌ",
+      "بَارِدٌ",
+      "مُزْدَحِمٌ",
+      "غَالٍ"
+    ],
+    "answer": "سَلِيْمٌ / صَحِيْحٌ",
+    "hint": "Kondisi tubuh yang bugar dan bebas penyakit.",
+    "explanation": "سَلِيْمٌ atau صَحِيْحٌ berarti sehat.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u15-q10",
+    "skill_id": "aby-u15-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kalimat \"تَنَاوَلِ الدَّوَاءَ بَعْدَ الْغَدَاءِ\"?",
+    "audio_text": "Apa arti kalimat \"\"?",
+    "audio_lang": "ar",
+    "audio_ar": "تَنَاوَلِ الدَّوَاءَ بَعْدَ الْغَدَاءِ",
+    "latin": "tanaawalid dawaa-a ba'dal ghadaa'",
+    "options": [
+      "Minumlah obat sesudah makan siang",
+      "Minumlah jus sebelum tidur",
+      "Pergilah ke klinik besok",
+      "Jangan makan makanan pedas"
+    ],
+    "answer": "Minumlah obat sesudah makan siang",
+    "hint": "تَنَاوَلْ = konsumsilah/minumlah (obat), بَعْدَ = sesudah.",
+    "explanation": "Artinya minum obat sesudah makan siang.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u15-q11",
+    "skill_id": "aby-u15-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "order",
+    "prompt": "Susun kalimat \"Saya sakit di bagian kepala\":",
+    "audio_text": "Susun kalimat \"Saya sakit di bagian kepala\":",
+    "audio_lang": "ar",
+    "audio_ar": "أَشْعُرُ ، بِأَلَمٍ ، فِيْ ، الرَّأْسِ",
+    "latin": "asy'uru bi-alamin fir ra'si",
+    "options": [
+      "بِأَلَمٍ",
+      "الرَّأْسِ",
+      "أَشْعُرُ",
+      "فِيْ"
+    ],
+    "answer": "أَشْعُرُ,بِأَلَمٍ,فِيْ,الرَّأْسِ",
+    "hint": "Mulai dengan أَشْعُرُ.",
+    "explanation": "Susunan yang benar: أَشْعُرُ بِأَلَمٍ فِيْ الرَّأْسِ.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u15-q12",
+    "skill_id": "aby-u15-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "order",
+    "prompt": "Susun doa \"Semoga Allah menyembuhkanmu (laki-laki)\":",
+    "audio_text": "Susun doa \"Semoga Allah menyembuhkanmu (laki-laki)\":",
+    "audio_lang": "ar",
+    "audio_ar": "شَفَاكَ ، اللّٰهُ ، وَعَافَاكَ",
+    "latin": "syafaakallaahu wa 'aafaaka",
+    "options": [
+      "اللّٰهُ",
+      "وَعَافَاكَ",
+      "شَفَاكَ"
+    ],
+    "answer": "شَفَاكَ,اللّٰهُ,وَعَافَاكَ",
+    "hint": "Mulai dengan شَفَاكَ اللّٰهُ.",
+    "explanation": "Susunan yang benar: شَفَاكَ اللّٰهُ وَعَافَاكَ.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u15-q13",
+    "skill_id": "aby-u15-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "order",
+    "prompt": "Susun pertanyaan \"Apakah kamu mengalami demam?\":",
+    "audio_text": "Susun pertanyaan \"Apakah kamu mengalami demam?\":",
+    "audio_lang": "ar",
+    "audio_ar": "هَلْ ، عِنْدَكَ ، حُمَّى",
+    "latin": "hal 'indaka hummaa?",
+    "options": [
+      "عِنْدَكَ",
+      "هَلْ",
+      "حُمَّى؟"
+    ],
+    "answer": "هَلْ,عِنْدَكَ,حُمَّى؟",
+    "hint": "Mulai dengan هَلْ.",
+    "explanation": "Susunan yang benar: هَلْ عِنْدَكَ حُمَّى؟",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u15-q14",
+    "skill_id": "aby-u15-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "match",
+    "prompt": "Pasangkan bagian tubuh dan keluhan dengan artinya!",
+    "audio_text": "Pasangkan bagian tubuh dan keluhan dengan artinya!",
+    "audio_lang": "ar",
+    "audio_ar": "رَأْسٌ ، بَطْنٌ ، أَسْنَانٌ ، حُمَّى",
+    "latin": "ra'sun, bathnun, asnaanun, hummaa",
+    "options": [
+      "رَأْسٌ=Kepala",
+      "بَطْنٌ=Perut",
+      "أَسْنَانٌ=Gigi",
+      "حُمَّى=Demam"
+    ],
+    "answer": "رَأْسٌ=Kepala|بَطْنٌ=Perut|أَسْنَانٌ=Gigi|حُمَّى=Demam",
+    "hint": "Kosakata kesehatan Unit 15.",
+    "explanation": "Semua bagian tubuh dan keluhan cocok.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u15-q15",
+    "skill_id": "aby-u15-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "match",
+    "prompt": "Pasangkan kata kesehatan berikut dengan artinya!",
+    "audio_text": "Pasangkan kata kesehatan berikut dengan artinya!",
+    "audio_lang": "ar",
+    "audio_ar": "مَرِيْضٌ ، دَوَاءٌ ، صُدَاعٌ ، عِيَادَةٌ",
+    "latin": "mariidh, dawaa', shudaa', 'iyaadah",
+    "options": [
+      "مَرِيْضٌ=Sakit",
+      "دَوَاءٌ=Obat",
+      "صُدَاعٌ=Pusing",
+      "عِيَادَةٌ=Klinik"
+    ],
+    "answer": "مَرِيْضٌ=Sakit|دَوَاءٌ=Obat|صُدَاعٌ=Pusing|عِيَادَةٌ=Klinik",
+    "hint": "Kosakata penting saat ke dokter.",
+    "explanation": "Keempat kata kesehatan tepat.",
+    "difficulty": 2
+  }
+]

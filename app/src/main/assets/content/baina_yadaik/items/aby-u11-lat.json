@@ -1,0 +1,315 @@
+[
+  {
+    "id": "aby-u11-q1",
+    "skill_id": "aby-u11-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Lawan kata dari مَدِيْنَةٌ (kota) adalah ...",
+    "audio_text": "Lawan kata dari (kota) adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "مَدِيْنَةٌ",
+    "latin": "qaryatun",
+    "options": [
+      "قَرْيَةٌ",
+      "عَاصِمَةٌ",
+      "جَامِعَةٌ",
+      "شَقَّةٌ"
+    ],
+    "answer": "قَرْيَةٌ",
+    "hint": "Tempat tinggal yang lebih tenang dan penuh pepohonan.",
+    "explanation": "قَرْيَةٌ artinya desa.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u11-q2",
+    "skill_id": "aby-u11-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata هَادِئَةٌ?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "هَادِئَةٌ",
+    "latin": "haadi-atun",
+    "options": [
+      "Tenang / tidak bising",
+      "Ramai / padat",
+      "Mahal",
+      "Panas"
+    ],
+    "answer": "Tenang / tidak bising",
+    "hint": "Lawan kata dari مُزْدَحِمَةٌ.",
+    "explanation": "هَادِئَةٌ artinya tenang.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u11-q3",
+    "skill_id": "aby-u11-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Jakarta adalah ... negara Indonesia.",
+    "audio_text": "Jakarta adalah ... negara Indonesia.",
+    "audio_lang": "ar",
+    "audio_ar": "عَاصِمَةُ",
+    "latin": "'aashimatu",
+    "options": [
+      "عَاصِمَةُ",
+      "قَرْيَةُ",
+      "حَدِيْقَةُ",
+      "صُوْرَةُ"
+    ],
+    "answer": "عَاصِمَةُ",
+    "hint": "Kota utama pusat pemerintahan.",
+    "explanation": "عَاصِمَةٌ berarti ibu kota.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u11-q4",
+    "skill_id": "aby-u11-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"سُكَّانٌ\"?",
+    "audio_text": "Apa arti kata \"\"?",
+    "audio_lang": "ar",
+    "audio_ar": "سُكَّانٌ",
+    "latin": "sukkaanun",
+    "options": [
+      "Penduduk / warga",
+      "Makanan",
+      "Musim",
+      "Rumah sakit"
+    ],
+    "answer": "Penduduk / warga",
+    "hint": "Berasal dari kata سَكَنَ (tinggal).",
+    "explanation": "سُكَّانٌ berarti penduduk.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u11-q5",
+    "skill_id": "aby-u11-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Kalimat \"Saya datang untuk belajar\" dalam bahasa Arab adalah ...",
+    "audio_text": "Kalimat \"Saya datang untuk belajar\" dalam bahasa Arab adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "جِئْتُ لِلدِّرَاسَةِ",
+    "latin": "ji'tu lid-diraasati",
+    "options": [
+      "جِئْتُ لِلدِّرَاسَةِ",
+      "تَرَكْتُ الْكِتَابَ",
+      "نِمْتُ فِي الْبَيْتِ",
+      "ذَهَبْتُ إِلَى السُّوْقِ"
+    ],
+    "answer": "جِئْتُ لِلدِّرَاسَةِ",
+    "hint": "لِـ berarti untuk.",
+    "explanation": "جِئْتُ لِلدِّرَاسَةِ artinya saya datang untuk belajar.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u11-q6",
+    "skill_id": "aby-u11-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Kata tunjuk yang benar untuk kata قَرْيَةٌ adalah ...",
+    "audio_text": "Kata tunjuk yang benar untuk kata adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "قَرْيَةٌ",
+    "latin": "haadzihi",
+    "options": [
+      "هٰذِهِ",
+      "هٰذَا",
+      "هُوَ",
+      "أَنْتَ"
+    ],
+    "answer": "هٰذِهِ",
+    "hint": "قَرْيَةٌ diakhiri ta marbuthah (ة).",
+    "explanation": "قَرْيَةٌ berbentuk muannats sehingga memakai هٰذِهِ.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u11-q7",
+    "skill_id": "aby-u11-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"وَلٰكِنَّ\"?",
+    "audio_text": "Apa arti kata \"\"?",
+    "audio_lang": "ar",
+    "audio_ar": "وَلٰكِنَّ",
+    "latin": "wa laakinna",
+    "options": [
+      "Tetapi / akan tetapi",
+      "Karena",
+      "Kemudian",
+      "Sebelum"
+    ],
+    "answer": "Tetapi / akan tetapi",
+    "hint": "Dipakai untuk membandingkan dua hal.",
+    "explanation": "وَلٰكِنَّ artinya tetapi.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u11-q8",
+    "skill_id": "aby-u11-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"بَلَدٌ جَمِيْلٌ\"?",
+    "audio_text": "Apa arti kata \"\"?",
+    "audio_lang": "ar",
+    "audio_ar": "بَلَدٌ جَمِيْلٌ",
+    "latin": "baladun jamiilun",
+    "options": [
+      "Negara / daerah yang indah",
+      "Kota yang padat",
+      "Rumah yang kecil",
+      "Jalan yang panjang"
+    ],
+    "answer": "Negara / daerah yang indah",
+    "hint": "بَلَدٌ = negeri/negara, جَمِيْلٌ = indah.",
+    "explanation": "بَلَدٌ جَمِيْلٌ berarti negara/negeri yang indah.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u11-q9",
+    "skill_id": "aby-u11-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Mana bentuk jamak dari مَدْرَسَةٌ (sekolah)?",
+    "audio_text": "Mana bentuk jamak dari (sekolah)?",
+    "audio_lang": "ar",
+    "audio_ar": "مَدْرَسَةٌ",
+    "latin": "madaarisu",
+    "options": [
+      "مَدَارِسُ",
+      "مَكْتَبَاتٌ",
+      "شَرِكَاتٌ",
+      "مَسَاجِدُ"
+    ],
+    "answer": "مَدَارِسُ",
+    "hint": "Banyak sekolah.",
+    "explanation": "Jamak dari مَدْرَسَةٌ adalah مَدَارِسُ.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u11-q10",
+    "skill_id": "aby-u11-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Mana bentuk jamak dari مَسْجِدٌ (masjid)?",
+    "audio_text": "Mana bentuk jamak dari (masjid)?",
+    "audio_lang": "ar",
+    "audio_ar": "مَسْجِدٌ",
+    "latin": "masaajidu",
+    "options": [
+      "مَسَاجِدُ",
+      "مَدَارِسُ",
+      "بُيُوْتٌ",
+      "غُرَفٌ"
+    ],
+    "answer": "مَسَاجِدُ",
+    "hint": "Banyak masjid.",
+    "explanation": "Jamak dari مَسْجِدٌ adalah مَسَاجِدُ.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u11-q11",
+    "skill_id": "aby-u11-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "order",
+    "prompt": "Susun kalimat \"Desa ini tenang\":",
+    "audio_text": "Susun kalimat \"Desa ini tenang\":",
+    "audio_lang": "ar",
+    "audio_ar": "هٰذِهِ ، الْقَرْيَةُ ، هَادِئَةٌ",
+    "latin": "haadzihil qaryatu haadi-atun",
+    "options": [
+      "الْقَرْيَةُ",
+      "هَادِئَةٌ",
+      "هٰذِهِ"
+    ],
+    "answer": "هٰذِهِ,الْقَرْيَةُ,هَادِئَةٌ",
+    "hint": "Mulai dengan kata tunjuk هٰذِهِ.",
+    "explanation": "Susunan yang benar: هٰذِهِ الْقَرْيَةُ هَادِئَةٌ.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u11-q12",
+    "skill_id": "aby-u11-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "order",
+    "prompt": "Susun kalimat \"Saya mencintai tanah airku\":",
+    "audio_text": "Susun kalimat \"Saya mencintai tanah airku\":",
+    "audio_lang": "ar",
+    "audio_ar": "أُحِبُّ ، وَطَنِيْ ، كَثِيْرًا",
+    "latin": "uhibbu wathanii katsiiran",
+    "options": [
+      "وَطَنِيْ",
+      "أُحِبُّ",
+      "كَثِيْرًا"
+    ],
+    "answer": "أُحِبُّ,وَطَنِيْ,كَثِيْرًا",
+    "hint": "Mulai dengan أُحِبُّ.",
+    "explanation": "Susunan yang benar: أُحِبُّ وَطَنِيْ كَثِيْرًا.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u11-q13",
+    "skill_id": "aby-u11-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "order",
+    "prompt": "Susun pertanyaan \"Mana yang lebih baik: kota atau desa?\":",
+    "audio_text": "Susun pertanyaan \"Mana yang lebih baik: kota atau desa?\":",
+    "audio_lang": "ar",
+    "audio_ar": "أَيُّهُمَا ، أَفْضَلُ ، الْمَدِيْنَةُ ، أَمِ الْقَرْيَةُ",
+    "latin": "ayyuhumaa afdhalu: al-madiinatu amil qaryatu?",
+    "options": [
+      "أَفْضَلُ:",
+      "أَيُّهُمَا",
+      "أَمِ الْقَرْيَةُ؟",
+      "الْمَدِيْنَةُ"
+    ],
+    "answer": "أَيُّهُمَا,أَفْضَلُ:,الْمَدِيْنَةُ,أَمِ الْقَرْيَةُ؟",
+    "hint": "Mulai dengan أَيُّهُمَا أَفْضَلُ.",
+    "explanation": "Susunan yang benar: أَيُّهُمَا أَفْضَلُ: الْمَدِيْنَةُ أَمِ الْقَرْيَةُ؟",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u11-q14",
+    "skill_id": "aby-u11-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "match",
+    "prompt": "Pasangkan kata tempat dengan artinya!",
+    "audio_text": "Pasangkan kata tempat dengan artinya!",
+    "audio_lang": "ar",
+    "audio_ar": "مَدِيْنَةٌ ، قَرْيَةٌ ، عَاصِمَةٌ ، وَطَنٌ",
+    "latin": "madiinah, qaryah, 'aashimah, wathan",
+    "options": [
+      "مَدِيْنَةٌ=Kota",
+      "قَرْيَةٌ=Desa",
+      "عَاصِمَةٌ=Ibu kota",
+      "وَطَنٌ=Tanah air"
+    ],
+    "answer": "مَدِيْنَةٌ=Kota|قَرْيَةٌ=Desa|عَاصِمَةٌ=Ibu kota|وَطَنٌ=Tanah air",
+    "hint": "Kosakata inti Unit 11.",
+    "explanation": "Semua kata tempat cocok.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u11-q15",
+    "skill_id": "aby-u11-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "match",
+    "prompt": "Pasangkan kata sifat tempat dengan artinya!",
+    "audio_text": "Pasangkan kata sifat tempat dengan artinya!",
+    "audio_lang": "ar",
+    "audio_ar": "مُزْدَحِمَةٌ ، هَادِئَةٌ ، نَقِيَّةٌ ، جَمِيْلَةٌ",
+    "latin": "muzdahimah, haadi-ah, naqiyyah, jamiilah",
+    "options": [
+      "مُزْدَحِمَةٌ=Ramai/padat",
+      "هَادِئَةٌ=Tenang",
+      "نَقِيَّةٌ=Bersih",
+      "جَمِيْلَةٌ=Indah"
+    ],
+    "answer": "مُزْدَحِمَةٌ=Ramai/padat|هَادِئَةٌ=Tenang|نَقِيَّةٌ=Bersih|جَمِيْلَةٌ=Indah",
+    "hint": "Sifat yang menggambarkan kota dan desa.",
+    "explanation": "Keempat kata sifat tempat tepat.",
+    "difficulty": 2
+  }
+]

@@ -133,6 +133,7 @@ object AdventureEngine {
         )
 
         for (subj in orderedSubjects) {
+            if (subj == SubjectKey.BAINA_YADAIK) continue
             val cur = allCurricula[subj] ?: continue
             val allInSubj = cur.elements.flatMap { el ->
                 el.topics.map { t -> RawQuest(subj, t, el.id, el.name) }
@@ -247,6 +248,9 @@ object AdventureEngine {
             SubjectKey.BARAB -> listOf(
                 "Di $landmark,", "$friend belajar huruf dan kata bahasa Arab.", "Ayo mulai misi", title
             )
+            SubjectKey.BAINA_YADAIK -> listOf(
+                "Di $landmark,", "$friend berlatih percakapan bahasa Arab.", "Ayo mulai misi", title
+            )
         }
 
     private fun buildStoryPrompt(
@@ -271,5 +275,7 @@ object AdventureEngine {
             "Alhamdulillah! Di $landmark, mari kita perkuat iman, adab, dan ibadah lewat misi \"${topic.title}\"."
         SubjectKey.BARAB ->
             "Di $landmark, $friend belajar huruf dan kata bahasa Arab. Ayo mulai misi \"${topic.title}\"!"
+        SubjectKey.BAINA_YADAIK ->
+            "Di $landmark, $friend berlatih percakapan bahasa Arab. Ayo mulai misi \"${topic.title}\"!"
     }
 }

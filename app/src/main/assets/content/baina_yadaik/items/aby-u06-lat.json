@@ -1,0 +1,316 @@
+[
+  {
+    "id": "aby-u06-q1",
+    "skill_id": "aby-u06-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Shalat yang dilakukan saat fajar sebelum matahari terbit disebut ...",
+    "audio_text": "Shalat yang dilakukan saat fajar sebelum matahari terbit disebut ...",
+    "audio_lang": "ar",
+    "audio_ar": "اَلْفَجْرُ",
+    "latin": "al-fajru",
+    "options": [
+      "اَلْفَجْرُ",
+      "اَلظُّهْرُ",
+      "اَلْمَغْرِبُ",
+      "اَلْعِشَاءُ"
+    ],
+    "answer": "اَلْفَجْرُ",
+    "hint": "Waktu Subuh dalam bahasa Arab.",
+    "explanation": "اَلْفَجْرُ adalah shalat Fajar/Subuh.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u06-q2",
+    "skill_id": "aby-u06-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Shalat yang waktunya tepat setelah matahari tergelincir di siang hari adalah ...",
+    "audio_text": "Shalat yang waktunya tepat setelah matahari tergelincir di siang hari adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "اَلظُّهْرُ",
+    "latin": "adh-dhuhru",
+    "options": [
+      "اَلظُّهْرُ",
+      "اَلْفَجْرُ",
+      "اَلْعَصْرُ",
+      "اَلْعِشَاءُ"
+    ],
+    "answer": "اَلظُّهْرُ",
+    "hint": "Shalat di tengah hari.",
+    "explanation": "اَلظُّهْرُ adalah shalat Zuhur.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u06-q3",
+    "skill_id": "aby-u06-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata أَتَوَضَّأُ?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "أَتَوَضَّأُ",
+    "latin": "atawadhdha-u",
+    "options": [
+      "Saya berwudu",
+      "Saya shalat",
+      "Saya mengumandangkan azan",
+      "Saya membaca doa"
+    ],
+    "answer": "Saya berwudu",
+    "hint": "Bersuci sebelum shalat.",
+    "explanation": "أَتَوَضَّأُ artinya saya berwudu.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u06-q4",
+    "skill_id": "aby-u06-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Kata yang berarti \"Saya mendengar azan\" adalah ...",
+    "audio_text": "Kata yang berarti \"Saya mendengar azan\" adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "أَسْمَعُ الْأَذَانَ",
+    "latin": "asma'ul adzaan",
+    "options": [
+      "أَسْمَعُ الْأَذَانَ",
+      "أَقْرَأُ الْقُرْآنَ",
+      "أَذْهَبُ إِلَى الْمَسْجِدِ",
+      "أُصَلِّي الْعَصْرَ"
+    ],
+    "answer": "أَسْمَعُ الْأَذَانَ",
+    "hint": "سَمِعَ - يَسْمَعُ artinya mendengar.",
+    "explanation": "أَسْمَعُ الْأَذَانَ artinya saya mendengar azan.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u06-q5",
+    "skill_id": "aby-u06-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Kata tanya untuk menanyakan alasan (\"Mengapa?\") adalah ...",
+    "audio_text": "Kata tanya untuk menanyakan alasan (\"Mengapa?\") adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "لِمَاذَا",
+    "latin": "limaadzaa",
+    "options": [
+      "لِمَاذَا",
+      "مَاذَا",
+      "مَتَى",
+      "أَيْنَ"
+    ],
+    "answer": "لِمَاذَا",
+    "hint": "Biasanya dijawab dengan لِأَنَّ... (karena).",
+    "explanation": "لِمَاذَا artinya mengapa.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u06-q6",
+    "skill_id": "aby-u06-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti ungkapan هَيَّا بِنَا?",
+    "audio_text": "Apa arti ungkapan ?",
+    "audio_lang": "ar",
+    "audio_ar": "هَيَّا بِنَا",
+    "latin": "hayyaa binaa",
+    "options": [
+      "Ayo kita (lakukan bersama)!",
+      "Tunggu sebentar!",
+      "Jangan pergi!",
+      "Di mana kamu?"
+    ],
+    "answer": "Ayo kita (lakukan bersama)!",
+    "hint": "Seruan ajakan yang sopan dan bersemangat.",
+    "explanation": "هَيَّا بِنَا berarti Ayo kita...!",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u06-q7",
+    "skill_id": "aby-u06-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Lengkapi dialog: \"أَيْنَ تُصَلِّي الْمَغْرِبَ؟\" -> \"... الْمَغْرِبَ فِي الْمَسْجِدِ\"",
+    "audio_text": "Lengkapi dialog: \"\" -> \"... \"",
+    "audio_lang": "ar",
+    "audio_ar": "أَيْنَ تُصَلِّي الْمَغْرِبَ ، الْمَغْرِبَ فِي الْمَسْجِدِ",
+    "latin": "ushallii",
+    "options": [
+      "أُصَلِّي",
+      "تُصَلِّي",
+      "يُصَلِّي",
+      "نُصَلِّي"
+    ],
+    "answer": "أُصَلِّي",
+    "hint": "Subjek \"saya\" memakai awalan أُ-.",
+    "explanation": "أُصَلِّي artinya saya shalat.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u06-q8",
+    "skill_id": "aby-u06-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata مُصَلَّى / جَمَاعَةٌ (صَلَاةُ الْجَمَاعَةِ)?",
+    "audio_text": "Apa arti kata / ()?",
+    "audio_lang": "ar",
+    "audio_ar": "مُصَلَّى ، جَمَاعَةٌ ، صَلَاةُ الْجَمَاعَةِ",
+    "latin": "shalaatul jamaa'ah",
+    "options": [
+      "Shalat berjemaah",
+      "Shalat sendiri",
+      "Belajar wudu",
+      "Tidur di masjid"
+    ],
+    "answer": "Shalat berjemaah",
+    "hint": "Shalat bersama-sama dipimpin imam.",
+    "explanation": "صَلَاةُ الْجَمَاعَةِ berarti shalat berjemaah.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u06-q9",
+    "skill_id": "aby-u06-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Kata دَائِمًا berarti \"selalu\", sedangkan lawan katanya (\"kadang-kadang\") adalah ...",
+    "audio_text": "Kata berarti \"selalu\", sedangkan lawan katanya (\"kadang-kadang\") adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "دَائِمًا",
+    "latin": "ahyaanan",
+    "options": [
+      "أَحْيَانًا",
+      "مُبَكِّرًا",
+      "كَثِيْرًا",
+      "مَشْيًا"
+    ],
+    "answer": "أَحْيَانًا",
+    "hint": "Kata ini muncul di percakapan Qushay.",
+    "explanation": "أَحْيَانًا artinya kadang-kadang.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u06-q10",
+    "skill_id": "aby-u06-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kalimat \"اَلْمَسْجِدُ بَعِيْدٌ عَنِ الْبَيْتِ\"?",
+    "audio_text": "Apa arti kalimat \"\"?",
+    "audio_lang": "ar",
+    "audio_ar": "اَلْمَسْجِدُ بَعِيْدٌ عَنِ الْبَيْتِ",
+    "latin": "al-masjidu ba'iidun 'anil baiti",
+    "options": [
+      "Masjid itu jauh dari rumah",
+      "Masjid itu dekat dengan rumah",
+      "Masjid itu besar sekali",
+      "Saya shalat di rumah"
+    ],
+    "answer": "Masjid itu jauh dari rumah",
+    "hint": "بَعِيْدٌ artinya jauh (lawan dari قَرِيْبٌ = dekat).",
+    "explanation": "بَعِيْدٌ عَنْ artinya jauh dari.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u06-q11",
+    "skill_id": "aby-u06-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "order",
+    "prompt": "Susun kata menjadi pertanyaan \"Di mana kamu shalat Subuh?\":",
+    "audio_text": "Susun kata menjadi pertanyaan \"Di mana kamu shalat Subuh?\":",
+    "audio_lang": "ar",
+    "audio_ar": "أَيْنَ ، تُصَلِّي ، الْفَجْرَ",
+    "latin": "aina tushallil fajra?",
+    "options": [
+      "تُصَلِّي",
+      "أَيْنَ",
+      "الْفَجْرَ؟"
+    ],
+    "answer": "أَيْنَ,تُصَلِّي,الْفَجْرَ؟",
+    "hint": "Mulai dengan kata tanya أَيْنَ.",
+    "explanation": "Susunan yang benar: أَيْنَ تُصَلِّي الْفَجْرَ؟",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u06-q12",
+    "skill_id": "aby-u06-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "order",
+    "prompt": "Susun kalimat \"Saya shalat Zuhur di masjid\":",
+    "audio_text": "Susun kalimat \"Saya shalat Zuhur di masjid\":",
+    "audio_lang": "ar",
+    "audio_ar": "أُصَلِّي ، الظُّهْرَ ، فِيْ ، الْمَسْجِدِ",
+    "latin": "ushallidh dhuhra fil masjidi",
+    "options": [
+      "الْمَسْجِدِ",
+      "أُصَلِّي",
+      "فِيْ",
+      "الظُّهْرَ"
+    ],
+    "answer": "أُصَلِّي,الظُّهْرَ,فِيْ,الْمَسْجِدِ",
+    "hint": "Urutan: kata kerja -> nama shalat -> فِيْ -> الْمَسْجِدِ.",
+    "explanation": "Susunan yang benar: أُصَلِّي الظُّهْرَ فِيْ الْمَسْجِدِ.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u06-q13",
+    "skill_id": "aby-u06-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "order",
+    "prompt": "Susun kata menjadi kalimat \"Ayo kita pergi ke masjid\":",
+    "audio_text": "Susun kata menjadi kalimat \"Ayo kita pergi ke masjid\":",
+    "audio_lang": "ar",
+    "audio_ar": "هَيَّا ، بِنَا ، إِلَى ، الْمَسْجِدِ",
+    "latin": "hayyaa binaa ilal masjidi",
+    "options": [
+      "إِلَى",
+      "هَيَّا",
+      "الْمَسْجِدِ",
+      "بِنَا"
+    ],
+    "answer": "هَيَّا,بِنَا,إِلَى,الْمَسْجِدِ",
+    "hint": "Ajakan dimulai dengan هَيَّا بِنَا.",
+    "explanation": "Susunan yang benar: هَيَّا بِنَا إِلَى الْمَسْجِدِ.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u06-q14",
+    "skill_id": "aby-u06-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "match",
+    "prompt": "Pasangkan lima waktu shalat dengan urutannya!",
+    "audio_text": "Pasangkan lima waktu shalat dengan urutannya!",
+    "audio_lang": "ar",
+    "audio_ar": "اَلْفَجْرُ ، اَلظُّهْرُ ، اَلْعَصْرُ ، اَلْمَغْرِبُ",
+    "latin": "al-fajru, adh-dhuhru, al-'ashru, al-maghribu",
+    "options": [
+      "اَلْفَجْرُ=Subuh",
+      "اَلظُّهْرُ=Zuhur",
+      "اَلْعَصْرُ=Asar",
+      "اَلْمَغْرِبُ=Magrib"
+    ],
+    "answer": "اَلْفَجْرُ=Subuh|اَلظُّهْرُ=Zuhur|اَلْعَصْرُ=Asar|اَلْمَغْرِبُ=Magrib",
+    "hint": "Cocokkan nama waktu shalat dalam bahasa Arab.",
+    "explanation": "Keempat nama waktu shalat cocok.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u06-q15",
+    "skill_id": "aby-u06-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "match",
+    "prompt": "Pasangkan kosakata ibadah berikut dengan artinya!",
+    "audio_text": "Pasangkan kosakata ibadah berikut dengan artinya!",
+    "audio_lang": "ar",
+    "audio_ar": "اَلْوُضُوْءُ ، اَلْأَذَانُ ، مَشْيًا ، قَرِيْبٌ",
+    "latin": "al-wudhuu', al-adzaan, masyyan, qariib",
+    "options": [
+      "اَلْوُضُوْءُ=Wudu",
+      "اَلْأَذَانُ=Azan",
+      "مَشْيًا=Berjalan kaki",
+      "قَرِيْبٌ=Dekat"
+    ],
+    "answer": "اَلْوُضُوْءُ=Wudu|اَلْأَذَانُ=Azan|مَشْيًا=Berjalan kaki|قَرِيْبٌ=Dekat",
+    "hint": "Kosakata inti Unit 6.",
+    "explanation": "Keempat kosakata Unit 6 telah dipasangkan.",
+    "difficulty": 2
+  }
+]

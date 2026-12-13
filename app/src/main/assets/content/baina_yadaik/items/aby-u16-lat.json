@@ -1,0 +1,315 @@
+[
+  {
+    "id": "aby-u16-q1",
+    "skill_id": "aby-u16-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata اَلْعُطْلَةُ?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "اَلْعُطْلَةُ",
+    "latin": "al-'uthlatu",
+    "options": [
+      "Liburan / hari libur",
+      "Ujian",
+      "Pelajaran",
+      "Pekerjaan"
+    ],
+    "answer": "Liburan / hari libur",
+    "hint": "Judul Unit 16.",
+    "explanation": "اَلْعُطْلَةُ artinya liburan.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u16-q2",
+    "skill_id": "aby-u16-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata شَاطِئُ الْبَحْرِ?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "شَاطِئُ الْبَحْرِ",
+    "latin": "syaathi-ul bahri",
+    "options": [
+      "Pantai / tepi laut",
+      "Puncak gunung",
+      "Tengah kota",
+      "Perpustakaan"
+    ],
+    "answer": "Pantai / tepi laut",
+    "hint": "اَلْبَحْرُ = laut, شَاطِئٌ = tepi/pantai.",
+    "explanation": "شَاطِئُ الْبَحْرِ berarti pantai.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u16-q3",
+    "skill_id": "aby-u16-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata جَبَلٌ?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "جَبَلٌ",
+    "latin": "jabalun",
+    "options": [
+      "Gunung",
+      "Sungai",
+      "Laut",
+      "Taman"
+    ],
+    "answer": "Gunung",
+    "hint": "Tempat yang tinggi dan sejuk.",
+    "explanation": "جَبَلٌ artinya gunung.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u16-q4",
+    "skill_id": "aby-u16-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Awalan huruf yang ditambahkan di depan fi'il mudhari' untuk arti \"akan\" adalah ...",
+    "audio_text": "Awalan huruf yang ditambahkan di depan fi'il mudhari' untuk arti \"akan\" adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "سَـ ، سَأَذْهَبُ",
+    "latin": "sa-",
+    "options": [
+      "سَـ (contoh: سَأَذْهَبُ)",
+      "لَا (contoh: لَا أَذْهَبُ)",
+      "فِيْ",
+      "مِنْ"
+    ],
+    "answer": "سَـ (contoh: سَأَذْهَبُ)",
+    "hint": "Contoh: سَأَزُوْرُ = saya akan mengunjungi.",
+    "explanation": "Huruf سَـ menunjukkan rencana masa depan (\"akan\").",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u16-q5",
+    "skill_id": "aby-u16-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kalimat \"سَأُسَاعِدُ وَالِدِيْ\"?",
+    "audio_text": "Apa arti kalimat \"\"?",
+    "audio_lang": "ar",
+    "audio_ar": "سَأُسَاعِدُ وَالِدِيْ",
+    "latin": "sa-usaa'idu waalidii",
+    "options": [
+      "Saya akan membantu ayahku",
+      "Saya akan tidur di rumah",
+      "Saya akan membeli tas",
+      "Saya akan belajar di masjid"
+    ],
+    "answer": "Saya akan membantu ayahku",
+    "hint": "سَاعَدَ - يُسَاعِدُ artinya membantu.",
+    "explanation": "سَأُسَاعِدُ وَالِدِيْ berarti saya akan membantu ayahku.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u16-q6",
+    "skill_id": "aby-u16-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata اَلْمُخَيَّمُ?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "اَلْمُخَيَّمُ",
+    "latin": "al-mukhayyamu",
+    "options": [
+      "Perkemahan / berkemah",
+      "Perpustakaan",
+      "Bandara",
+      "Kantin"
+    ],
+    "answer": "Perkemahan / berkemah",
+    "hint": "Tinggal di tenda (خَيْمَةٌ) saat liburan.",
+    "explanation": "اَلْمُخَيَّمُ berarti perkemahan.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u16-q7",
+    "skill_id": "aby-u16-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Pertanyaan yang tepat untuk \"Di mana kamu menghabiskan liburan?\" adalah ...",
+    "audio_text": "Pertanyaan yang tepat untuk \"Di mana kamu menghabiskan liburan?\" adalah ...",
+    "audio_lang": "ar",
+    "audio_ar": "أَيْنَ تَقْضِي الْعُطْلَةَ",
+    "latin": "aina taqdhil 'uthlah?",
+    "options": [
+      "أَيْنَ تَقْضِي الْعُطْلَةَ؟",
+      "مَتَى تَسْتَيْقِظُ؟",
+      "بِكَمِ التَّذْكِرَةُ؟",
+      "مَنْ هٰذَا؟"
+    ],
+    "answer": "أَيْنَ تَقْضِي الْعُطْلَةَ؟",
+    "hint": "تَقْضِي berarti kamu menghabiskan (waktu).",
+    "explanation": "أَيْنَ تَقْضِي الْعُطْلَةَ؟ artinya Di mana kamu menghabiskan liburan?.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u16-q8",
+    "skill_id": "aby-u16-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata نَهْرٌ?",
+    "audio_text": "Apa arti kata ?",
+    "audio_lang": "ar",
+    "audio_ar": "نَهْرٌ",
+    "latin": "nahrun",
+    "options": [
+      "Sungai",
+      "Laut",
+      "Danau",
+      "Hujan"
+    ],
+    "answer": "Sungai",
+    "hint": "Air tawar yang mengalir di desa.",
+    "explanation": "نَهْرٌ artinya sungai.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u16-q9",
+    "skill_id": "aby-u16-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kalimat \"زُرْتُ بَيْتَ جَدِّيْ فِي الْقَرْيَةِ\"?",
+    "audio_text": "Apa arti kalimat \"\"?",
+    "audio_lang": "ar",
+    "audio_ar": "زُرْتُ بَيْتَ جَدِّيْ فِي الْقَرْيَةِ",
+    "latin": "zurtu baita jaddii fil qaryah",
+    "options": [
+      "Saya telah mengunjungi rumah kakekku di desa",
+      "Saya akan pergi ke kota",
+      "Rumah kakekku di dekat bandara",
+      "Saya tinggal di apartemen"
+    ],
+    "answer": "Saya telah mengunjungi rumah kakekku di desa",
+    "hint": "زُرْتُ artinya saya sudah mengunjungi.",
+    "explanation": "Kalimat bentuk lampau tentang kunjungan ke rumah kakek.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u16-q10",
+    "skill_id": "aby-u16-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Ungkapan kekaguman \"مَا أَجْمَلَ الْجَبَلَ!\" berarti ...",
+    "audio_text": "Ungkapan kekaguman \"!\" berarti ...",
+    "audio_lang": "ar",
+    "audio_ar": "مَا أَجْمَلَ الْجَبَلَ",
+    "latin": "maa ajmalal jabala!",
+    "options": [
+      "Alangkah indahnya gunung itu!",
+      "Di mana gunung itu?",
+      "Apakah gunung itu jauh?",
+      "Saya tidak pergi ke gunung."
+    ],
+    "answer": "Alangkah indahnya gunung itu!",
+    "hint": "Pola مَا أَفْعَلَ... berarti alangkah ...!",
+    "explanation": "مَا أَجْمَلَ الْجَبَلَ artinya Alangkah indahnya gunung itu!.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u16-q11",
+    "skill_id": "aby-u16-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "order",
+    "prompt": "Susun kalimat \"Saya akan mengunjungi keluargaku\":",
+    "audio_text": "Susun kalimat \"Saya akan mengunjungi keluargaku\":",
+    "audio_lang": "ar",
+    "audio_ar": "سَأَزُوْرُ ، أُسْرَتِيْ",
+    "latin": "sa-azuuru usratii",
+    "options": [
+      "أُسْرَتِيْ",
+      "سَأَزُوْرُ"
+    ],
+    "answer": "سَأَزُوْرُ,أُسْرَتِيْ",
+    "hint": "Mulai dengan kata kerja masa depan سَأَزُوْرُ.",
+    "explanation": "Susunan yang benar: سَأَزُوْرُ أُسْرَتِيْ.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u16-q12",
+    "skill_id": "aby-u16-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "order",
+    "prompt": "Susun kalimat \"Saya menghabiskan liburan di pantai\":",
+    "audio_text": "Susun kalimat \"Saya menghabiskan liburan di pantai\":",
+    "audio_lang": "ar",
+    "audio_ar": "أَقْضِي ، الْعُطْلَةَ ، فِيْ ، شَاطِئِ الْبَحْرِ",
+    "latin": "aqdhil 'uthlata fii syaathi-il bahri",
+    "options": [
+      "الْعُطْلَةَ",
+      "شَاطِئِ الْبَحْرِ",
+      "أَقْضِي",
+      "فِيْ"
+    ],
+    "answer": "أَقْضِي,الْعُطْلَةَ,فِيْ,شَاطِئِ الْبَحْرِ",
+    "hint": "Mulai dengan أَقْضِي الْعُطْلَةَ.",
+    "explanation": "Susunan yang benar: أَقْضِي الْعُطْلَةَ فِيْ شَاطِئِ الْبَحْرِ.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u16-q13",
+    "skill_id": "aby-u16-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "order",
+    "prompt": "Susun kalimat \"Saya akan belajar bahasa Arab di liburan ini\":",
+    "audio_text": "Susun kalimat \"Saya akan belajar bahasa Arab di liburan ini\":",
+    "audio_lang": "ar",
+    "audio_ar": "سَأَدْرُسُ ، اللُّغَةَ ، الْعَرَبِيَّةَ ، فِي الْعُطْلَةِ",
+    "latin": "sa-adrusul lughatal 'arabiyyata fil 'uthlah",
+    "options": [
+      "اللُّغَةَ",
+      "سَأَدْرُسُ",
+      "فِي الْعُطْلَةِ",
+      "الْعَرَبِيَّةَ"
+    ],
+    "answer": "سَأَدْرُسُ,اللُّغَةَ,الْعَرَبِيَّةَ,فِي الْعُطْلَةِ",
+    "hint": "Mulai dengan سَأَدْرُسُ.",
+    "explanation": "Susunan yang benar: سَأَدْرُسُ اللُّغَةَ الْعَرَبِيَّةَ فِي الْعُطْلَةِ.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u16-q14",
+    "skill_id": "aby-u16-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "match",
+    "prompt": "Pasangkan tempat liburan berikut dengan artinya!",
+    "audio_text": "Pasangkan tempat liburan berikut dengan artinya!",
+    "audio_lang": "ar",
+    "audio_ar": "شَاطِئُ الْبَحْرِ ، جَبَلٌ ، حَدِيْقَةٌ ، نَهْرٌ",
+    "latin": "syaathi-ul bahr, jabal, hadiiqah, nahr",
+    "options": [
+      "شَاطِئُ الْبَحْرِ=Pantai",
+      "جَبَلٌ=Gunung",
+      "حَدِيْقَةٌ=Taman",
+      "نَهْرٌ=Sungai"
+    ],
+    "answer": "شَاطِئُ الْبَحْرِ=Pantai|جَبَلٌ=Gunung|حَدِيْقَةٌ=Taman|نَهْرٌ=Sungai",
+    "hint": "Tempat alam di Unit 16.",
+    "explanation": "Keempat tempat liburan cocok.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u16-q15",
+    "skill_id": "aby-u16-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "match",
+    "prompt": "Pasangkan kata kerja rencana berikut dengan artinya!",
+    "audio_text": "Pasangkan kata kerja rencana berikut dengan artinya!",
+    "audio_lang": "ar",
+    "audio_ar": "سَأَذْهَبُ ، سَأَزُوْرُ ، سَأُسَاعِدُ ، سَأَسْبَحُ",
+    "latin": "sa-adzhabu, sa-azuuru, sa-usaa'idu, sa-asbahu",
+    "options": [
+      "سَأَذْهَبُ=Saya akan pergi",
+      "سَأَزُوْرُ=Saya akan mengunjungi",
+      "سَأُسَاعِدُ=Saya akan membantu",
+      "سَأَسْبَحُ=Saya akan berenang"
+    ],
+    "answer": "سَأَذْهَبُ=Saya akan pergi|سَأَزُوْرُ=Saya akan mengunjungi|سَأُسَاعِدُ=Saya akan membantu|سَأَسْبَحُ=Saya akan berenang",
+    "hint": "Semua diawali سَـ (akan).",
+    "explanation": "Keempat kata kerja rencana tepat.",
+    "difficulty": 2
+  }
+]

@@ -4,11 +4,11 @@ import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.WindowInsetsSides
@@ -20,6 +20,7 @@ import androidx.compose.foundation.layout.only
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
@@ -33,10 +34,8 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
-import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -56,25 +55,23 @@ import com.example.report.WeeklyReportGenerator
 import com.example.ui.HomeUiState
 import com.example.ui.ParentUiState
 import com.example.ui.components.AutoUpdateCard
-import com.example.ui.components.VoicePackCard
 import com.example.ui.components.ChildProfileDialog
 import com.example.ui.components.FiveColorStripe
 import com.example.ui.components.HahoIconButton
-import com.example.ui.theme.CanvasParent
-import com.example.ui.theme.InkBlack
-import com.example.ui.theme.InkNavy
-import com.example.ui.theme.PeriwinkleBlue
-import com.example.ui.components.VoiceSettingsCard
-import com.example.ui.components.avatarPastelColor
 import com.example.ui.components.HahoLayout
+import com.example.ui.components.PaperBuddy
+import com.example.ui.components.VoicePackCard
+import com.example.ui.components.VoiceSettingsCard
 import com.example.ui.components.hahoLayout
-import com.example.ui.components.notebookDotBackground
+import com.example.ui.theme.BorderCool
+import com.example.ui.theme.BunkyTangerine
+import com.example.ui.theme.CanvasParent
 import com.example.ui.theme.HahoTokens
-import com.example.ui.theme.InkPurple
-import com.example.ui.theme.InkPurpleMuted
-import com.example.ui.theme.KomoOrange
-import com.example.ui.theme.PaperWarm
-import com.example.ui.theme.SunYellow
+import com.example.ui.theme.InkBlack
+import com.example.ui.theme.InkMuted
+import com.example.ui.theme.InkNavy
+import com.example.ui.theme.MarigoldAmber
+import com.example.ui.theme.PeriwinkleBlue
 import com.example.ui.theme.SurfaceWhite
 
 @Composable
@@ -86,10 +83,12 @@ fun ParentDashboardScreen(
     onChangePin: () -> Unit,
     onChangeGrade: () -> Unit,
     onSwitchChild: (Long) -> Unit,
-    onCreateChild: (String, Int, String, String) -> Unit,
+    onCreateChild: (String, Int, String, String, PaperBuddy) -> Unit,
     onDeleteChild: (Long) -> Unit,
+    onSelectPaperBuddy: (PaperBuddy) -> Unit = {},
     onTogglePaiApproved: (Boolean) -> Unit,
     onToggleArabic: (Boolean) -> Unit = {},
+    onToggleBainaYadaik: (Boolean) -> Unit = {},
     onSelectSchoolType: (SchoolType) -> Unit = {},
     onToggleAutoUpdate: (Boolean) -> Unit,
     onSaveUpdateManifestUrl: (String) -> Unit,
@@ -106,19 +105,20 @@ fun ParentDashboardScreen(
     onSignInGoogle: () -> Unit,
     onSignOutGoogle: () -> Unit,
     onLaunchUpcomingTopic: (SubjectKey, CurriculumTopic, String, String) -> Unit,
+    onSelectTab: (Int) -> Unit = {},
     onDownloadAndInstallUpdate: () -> Unit = {},
     modifier: Modifier = Modifier
 ) {
     BackHandler(onBack = onExitToChild)
 
     val context = LocalContext.current
-    var subjectFilter by remember { mutableStateOf<SubjectKey?>(null) }
-    var mobileTab by rememberSaveable { mutableIntStateOf(0) }
     var showProfileDialog by remember { mutableStateOf(false) }
     var showResetProfileDialog by remember { mutableStateOf(false) }
 
+    val activeTab = parentState.selectedTab.coerceIn(0, 3)
     val hasAppUpdate = homeState.updateStatus is UpdateCheckResult.AppUpdateAvailable
     val hasSyncWarning = homeState.isSignedIn && homeState.cloudSyncStatus is CloudSyncStatus.Error
+    val needsPaiReview = !homeState.paiParentApproved && parentState.paiReviewTopics.isNotEmpty()
 
     val weeklyReport = remember(
         homeState.activeChildName,
@@ -148,10 +148,12 @@ fun ParentDashboardScreen(
         ChildProfileDialog(
             profiles = homeState.childProfiles,
             activeChildId = homeState.activeChildId,
+            activePaperBuddy = homeState.activePaperBuddy,
             onDismiss = { showProfileDialog = false },
             onSwitchChild = onSwitchChild,
             onCreateChild = onCreateChild,
-            onDeleteChild = onDeleteChild
+            onDeleteChild = onDeleteChild,
+            onSelectPaperBuddy = onSelectPaperBuddy
         )
     }
 
@@ -166,12 +168,6 @@ fun ParentDashboardScreen(
         )
     }
 
-    val visibleElements = if (subjectFilter == null) {
-        parentState.cpElementSummaries
-    } else {
-        parentState.cpElementSummaries.filter { it.subject == subjectFilter }
-    }
-
     val totalTopicsInFase = parentState.cpElementSummaries.sumOf { it.totalTopics }
     val completedTopicsInFase = parentState.cpElementSummaries.sumOf { it.completedTopics }
     val practicedSkills = homeState.masteryBySkill.values.filter { it.fase == homeState.activeFase }
@@ -179,8 +175,20 @@ fun ParentDashboardScreen(
         practicedSkills.map { it.masteryPercent }.average().toInt()
     } else 0
 
-    val availableSubjects = remember(homeState.activeFase, homeState.paiParentApproved, homeState.arabicEnabled, homeState.schoolType) {
-        SubjectKey.availableFor(homeState.activeFase, homeState.paiParentApproved, homeState.arabicEnabled, homeState.schoolType)
+    val availableSubjects = remember(
+        homeState.activeFase,
+        homeState.paiParentApproved,
+        homeState.arabicEnabled,
+        homeState.schoolType,
+        homeState.bainaYadaikEnabled
+    ) {
+        SubjectKey.availableFor(
+            homeState.activeFase,
+            homeState.paiParentApproved,
+            homeState.arabicEnabled,
+            homeState.schoolType,
+            homeState.bainaYadaikEnabled
+        )
     }
 
     BoxWithConstraints(
@@ -192,7 +200,7 @@ fun ParentDashboardScreen(
         val padH = if (isWide) 24.dp else 16.dp
 
         Column(modifier = Modifier.fillMaxSize()) {
-            // Calm adult white top header + signature 5-color stripe
+            // Calm adult white top header + signature 5-color stripe + unified 4-tab bar
             Column(
                 modifier = Modifier
                     .fillMaxWidth()
@@ -226,7 +234,7 @@ fun ParentDashboardScreen(
                         Text(
                             text = "Kelas ${homeState.selectedKelas} SD · Fase ${homeState.activeFase}",
                             style = MaterialTheme.typography.labelMedium,
-                            color = InkPurpleMuted,
+                            color = InkMuted,
                             maxLines = 1,
                             overflow = TextOverflow.Ellipsis
                         )
@@ -270,9 +278,25 @@ fun ParentDashboardScreen(
                         )
                     }
                 }
+
+                // Clean 4-tab bar across both tablet & phone so nothing is buried in giant scrolls
+                ParentSegmentedTabBar(
+                    selectedTab = activeTab,
+                    showPaiBadge = needsPaiReview,
+                    showSettingsBadge = hasAppUpdate || hasSyncWarning,
+                    isWide = isWide,
+                    onSelectTab = onSelectTab,
+                    modifier = Modifier.padding(
+                        start = padH,
+                        end = padH,
+                        bottom = 10.dp
+                    )
+                )
+
                 FiveColorStripe()
             }
 
+            // Tab body content
             Column(
                 modifier = Modifier
                     .weight(1f)
@@ -281,259 +305,469 @@ fun ParentDashboardScreen(
                     .padding(horizontal = padH, vertical = 14.dp),
                 verticalArrangement = Arrangement.spacedBy(14.dp)
             ) {
-            // 2. Responsive Body: Spacious 2-column split on tablets, clean 3-tab segmented layout on phones
-            if (isWide) {
-                Row(
-                    modifier = Modifier
-                        .weight(1f)
-                        .fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(20.dp)
-                ) {
-                    // Left column: Summary, Weekly Report & CP Progress
-                    Column(
-                        modifier = Modifier
-                            .weight(0.52f)
-                            .fillMaxHeight()
-                            .verticalScroll(rememberScrollState()),
-                        verticalArrangement = Arrangement.spacedBy(16.dp)
-                    ) {
-                        ParentSummaryMetricsCard(
-                            completedTopics = completedTopicsInFase,
-                            totalTopics = totalTopicsInFase,
-                            avgMastery = avgMastery,
-                            totalStars = homeState.totalStars,
-                            totalStickers = homeState.totalStickers,
-                            portfolioCount = homeState.portfolioEntries.size
-                        )
-                        WeeklyReportSummaryCard(
-                            childName = weeklyReport.childName,
-                            topicsPlayedLast7Days = weeklyReport.topicsPlayedLast7Days,
-                            dueReviewCount = weeklyReport.dueReviewCount,
-                            recommendationText = weeklyReport.recommendationText,
-                            onShareText = { WeeklyReportGenerator.shareTextReport(context, weeklyReport) },
-                            onPrintPdf = { WeeklyReportGenerator.printOrSavePdfReport(context, weeklyReport) }
-                        )
-                        CpProgressSection(
-                            availableSubjects = availableSubjects,
-                            subjectFilter = subjectFilter,
-                            elements = visibleElements,
-                            onSelectSubjectFilter = { subjectFilter = it }
-                        )
-                    }
+                when (activeTab) {
+                    0 -> SummaryTabBody(
+                        isWide = isWide,
+                        homeState = homeState,
+                        completedTopicsInFase = completedTopicsInFase,
+                        totalTopicsInFase = totalTopicsInFase,
+                        avgMastery = avgMastery,
+                        weeklyReport = weeklyReport,
+                        decodeStrokes = decodeStrokes,
+                        onShareText = { WeeklyReportGenerator.shareTextReport(context, weeklyReport) },
+                        onPrintPdf = { WeeklyReportGenerator.printOrSavePdfReport(context, weeklyReport) },
+                        onGoToKurikulum = { onSelectTab(1) },
+                        onGoToPai = { onSelectTab(2) },
+                        onSyncNow = onSyncCloudNow,
+                        onSignInGoogle = onSignInGoogle,
+                        onSignOutGoogle = onSignOutGoogle,
+                        modifier = Modifier.weight(1f)
+                    )
 
-                    // Right column: Account & Cloud Sync, Quick Settings, Topics/PAI, Voice, Updates
-                    Column(
-                        modifier = Modifier
-                            .weight(0.48f)
-                            .fillMaxHeight()
-                            .verticalScroll(rememberScrollState()),
-                        verticalArrangement = Arrangement.spacedBy(16.dp)
-                    ) {
-                        CloudSyncAccountCard(
-                            isSignedIn = homeState.isSignedIn,
-                            displayName = homeState.signedInDisplayName,
-                            email = homeState.signedInEmail,
-                            syncStatus = homeState.cloudSyncStatus,
-                            compact = false,
-                            onSyncNow = onSyncCloudNow,
-                            onSignInGoogle = onSignInGoogle,
-                            onSignOut = onSignOutGoogle
-                        )
-                        ParentQuickSettingsCard(
-                            childCount = homeState.childProfiles.size,
-                            activeChildName = homeState.activeChildName,
-                            selectedKelas = homeState.selectedKelas,
-                            activeFase = homeState.activeFase,
-                            onOpenChildProfiles = { showProfileDialog = true },
-                            onChangeGrade = onChangeGrade,
-                            onChangePin = onChangePin,
-                            onResetProfile = { showResetProfileDialog = true }
-                        )
-                        UpcomingAndPaiSection(
-                            upcoming = parentState.upcomingTopics,
-                            paiReviewTopics = parentState.paiReviewTopics,
-                            paiParentApproved = homeState.paiParentApproved,
-                            portfolio = homeState.portfolioEntries,
-                            decodeStrokes = decodeStrokes,
-                            onTogglePaiApproved = onTogglePaiApproved,
-                            onLaunchTopic = onLaunchUpcomingTopic,
-                            arabicEnabled = homeState.arabicEnabled,
-                            schoolType = homeState.schoolType,
-                            childName = homeState.activeChildName,
-                            onToggleArabic = onToggleArabic,
-                            onSelectSchoolType = onSelectSchoolType
-                        )
-                        VoiceSettingsCard(
-                            useGeminiTts = homeState.useGeminiTts,
-                            geminiVoiceName = homeState.geminiVoiceName,
-                            isGeminiTtsLoading = homeState.isGeminiTtsLoading,
-                            voiceStatusMessage = homeState.voiceStatusMessage,
-                            arabicVoiceStatus = homeState.arabicVoiceStatus,
-                            autoReadEnabled = homeState.autoReadEnabled,
-                            speechRate = homeState.speechRate,
-                            activeVoiceLabel = homeState.activeVoiceLabel,
-                            availableVoices = homeState.availableVoices,
-                            selectedVoiceId = homeState.selectedVoiceId,
-                            onToggleGeminiTts = onToggleGeminiTts,
-                            onSelectGeminiVoice = onSelectGeminiVoice,
-                            onToggleAutoRead = onToggleAutoRead,
-                            onSelectSpeechRate = onSelectSpeechRate,
-                            onSelectVoice = onSelectVoice,
-                            onPreviewVoice = onPreviewVoice
-                        )
-                        VoicePackCard()
-                        AutoUpdateCard(
-                            autoUpdateEnabled = homeState.autoUpdateEnabled,
-                            manifestUrl = homeState.updateManifestUrl,
-                            contentVersion = homeState.contentVersion,
-                            lastUpdateCheckAt = homeState.lastUpdateCheckAt,
-                            updateStatus = homeState.updateStatus,
-                            apkDownloadState = homeState.apkDownloadState,
-                            onToggleAutoUpdate = onToggleAutoUpdate,
-                            onSaveManifestUrl = onSaveUpdateManifestUrl,
-                            onCheckUpdatesNow = onCheckUpdatesNow,
-                            onDownloadAndInstallUpdate = onDownloadAndInstallUpdate,
-                            onResetContentOverlays = onResetContentOverlays
-                        )
-                    }
+                    1 -> CurriculumTabBody(
+                        isWide = isWide,
+                        homeState = homeState,
+                        parentState = parentState,
+                        availableSubjects = availableSubjects,
+                        onSelectSchoolType = onSelectSchoolType,
+                        onToggleArabic = onToggleArabic,
+                        onToggleBainaYadaik = onToggleBainaYadaik,
+                        onLaunchTopic = onLaunchUpcomingTopic,
+                        modifier = Modifier.weight(1f)
+                    )
+
+                    2 -> PaiTabBody(
+                        isWide = isWide,
+                        homeState = homeState,
+                        parentState = parentState,
+                        onTogglePaiApproved = onTogglePaiApproved,
+                        onLaunchTopic = onLaunchUpcomingTopic,
+                        modifier = Modifier.weight(1f)
+                    )
+
+                    else -> SettingsTabBody(
+                        isWide = isWide,
+                        homeState = homeState,
+                        onOpenChildProfiles = { showProfileDialog = true },
+                        onChangeGrade = onChangeGrade,
+                        onChangePin = onChangePin,
+                        onResetProfile = { showResetProfileDialog = true },
+                        onSyncCloudNow = onSyncCloudNow,
+                        onSignInGoogle = onSignInGoogle,
+                        onSignOutGoogle = onSignOutGoogle,
+                        onToggleAutoRead = onToggleAutoRead,
+                        onToggleGeminiTts = onToggleGeminiTts,
+                        onSelectGeminiVoice = onSelectGeminiVoice,
+                        onSelectSpeechRate = onSelectSpeechRate,
+                        onSelectVoice = onSelectVoice,
+                        onPreviewVoice = onPreviewVoice,
+                        onToggleAutoUpdate = onToggleAutoUpdate,
+                        onSaveUpdateManifestUrl = onSaveUpdateManifestUrl,
+                        onCheckUpdatesNow = onCheckUpdatesNow,
+                        onDownloadAndInstallUpdate = onDownloadAndInstallUpdate,
+                        onResetContentOverlays = onResetContentOverlays,
+                        modifier = Modifier.weight(1f)
+                    )
                 }
-            } else {
-                // Clean unified segmented tab control
-                ParentSegmentedTabBar(
-                    selectedTab = mobileTab,
-                    showSettingsBadge = hasAppUpdate || hasSyncWarning,
-                    onSelectTab = { mobileTab = it }
+            }
+        }
+    }
+}
+
+@Composable
+private fun SummaryTabBody(
+    isWide: Boolean,
+    homeState: HomeUiState,
+    completedTopicsInFase: Int,
+    totalTopicsInFase: Int,
+    avgMastery: Int,
+    weeklyReport: com.example.report.WeeklyReportData,
+    decodeStrokes: (String) -> List<CanvasStroke>,
+    onShareText: () -> Unit,
+    onPrintPdf: () -> Unit,
+    onGoToKurikulum: () -> Unit,
+    onGoToPai: () -> Unit,
+    onSyncNow: () -> Unit,
+    onSignInGoogle: () -> Unit,
+    onSignOutGoogle: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    if (isWide) {
+        Row(
+            modifier = modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(20.dp)
+        ) {
+            Column(
+                modifier = Modifier
+                    .weight(0.5f)
+                    .fillMaxHeight()
+                    .verticalScroll(rememberScrollState()),
+                verticalArrangement = Arrangement.spacedBy(16.dp)
+            ) {
+                ParentSummaryMetricsCard(
+                    completedTopics = completedTopicsInFase,
+                    totalTopics = totalTopicsInFase,
+                    avgMastery = avgMastery,
+                    totalStars = homeState.totalStars,
+                    totalStickers = homeState.totalStickers,
+                    portfolioCount = homeState.portfolioEntries.size
                 )
-
-                Column(
-                    modifier = Modifier
-                        .weight(1f)
-                        .fillMaxWidth()
-                        .verticalScroll(rememberScrollState()),
-                    verticalArrangement = Arrangement.spacedBy(16.dp)
-                ) {
-                    when (mobileTab) {
-                        0 -> {
-                            ParentSummaryMetricsCard(
-                                completedTopics = completedTopicsInFase,
-                                totalTopics = totalTopicsInFase,
-                                avgMastery = avgMastery,
-                                totalStars = homeState.totalStars,
-                                totalStickers = homeState.totalStickers,
-                                portfolioCount = homeState.portfolioEntries.size
-                            )
-                            WeeklyReportSummaryCard(
-                                childName = weeklyReport.childName,
-                                topicsPlayedLast7Days = weeklyReport.topicsPlayedLast7Days,
-                                dueReviewCount = weeklyReport.dueReviewCount,
-                                recommendationText = weeklyReport.recommendationText,
-                                onShareText = { WeeklyReportGenerator.shareTextReport(context, weeklyReport) },
-                                onPrintPdf = { WeeklyReportGenerator.printOrSavePdfReport(context, weeklyReport) }
-                            )
-                            CloudSyncAccountCard(
-                                isSignedIn = homeState.isSignedIn,
-                                displayName = homeState.signedInDisplayName,
-                                email = homeState.signedInEmail,
-                                syncStatus = homeState.cloudSyncStatus,
-                                compact = true,
-                                onSyncNow = onSyncCloudNow,
-                                onSignInGoogle = onSignInGoogle,
-                                onSignOut = onSignOutGoogle
-                            )
-                        }
-
-                        1 -> {
-                            CpProgressSection(
-                                availableSubjects = availableSubjects,
-                                subjectFilter = subjectFilter,
-                                elements = visibleElements,
-                                onSelectSubjectFilter = { subjectFilter = it }
-                            )
-                            UpcomingAndPaiSection(
-                                upcoming = parentState.upcomingTopics,
-                                paiReviewTopics = parentState.paiReviewTopics,
-                                paiParentApproved = homeState.paiParentApproved,
-                                portfolio = homeState.portfolioEntries,
-                                decodeStrokes = decodeStrokes,
-                                onTogglePaiApproved = onTogglePaiApproved,
-                                onLaunchTopic = onLaunchUpcomingTopic,
-                                arabicEnabled = homeState.arabicEnabled,
-                                schoolType = homeState.schoolType,
-                                childName = homeState.activeChildName,
-                                onToggleArabic = onToggleArabic,
-                                onSelectSchoolType = onSelectSchoolType
-                            )
-                        }
-
-                        else -> {
-                            ParentSectionLabel(
-                                title = "Akun Google & Sinkronisasi",
-                                subtitle = "Catatan belajar anak tetap sama di semua perangkat"
-                            )
-                            CloudSyncAccountCard(
-                                isSignedIn = homeState.isSignedIn,
-                                displayName = homeState.signedInDisplayName,
-                                email = homeState.signedInEmail,
-                                syncStatus = homeState.cloudSyncStatus,
-                                compact = false,
-                                onSyncNow = onSyncCloudNow,
-                                onSignInGoogle = onSignInGoogle,
-                                onSignOut = onSignOutGoogle
-                            )
-
-                            ParentSectionLabel(
-                                title = "Profil Anak & Keamanan",
-                                subtitle = "Kelola kelas, profil kakak-adik, dan PIN"
-                            )
-                            ParentQuickSettingsCard(
-                                childCount = homeState.childProfiles.size,
-                                activeChildName = homeState.activeChildName,
-                                selectedKelas = homeState.selectedKelas,
-                                activeFase = homeState.activeFase,
-                                onOpenChildProfiles = { showProfileDialog = true },
-                                onChangeGrade = onChangeGrade,
-                                onChangePin = onChangePin,
-                                onResetProfile = { showResetProfileDialog = true }
-                            )
-
-                            VoiceSettingsCard(
-                                useGeminiTts = homeState.useGeminiTts,
-                                geminiVoiceName = homeState.geminiVoiceName,
-                                isGeminiTtsLoading = homeState.isGeminiTtsLoading,
-                                voiceStatusMessage = homeState.voiceStatusMessage,
-                            arabicVoiceStatus = homeState.arabicVoiceStatus,
-                                autoReadEnabled = homeState.autoReadEnabled,
-                                speechRate = homeState.speechRate,
-                                activeVoiceLabel = homeState.activeVoiceLabel,
-                                availableVoices = homeState.availableVoices,
-                                selectedVoiceId = homeState.selectedVoiceId,
-                                onToggleGeminiTts = onToggleGeminiTts,
-                                onSelectGeminiVoice = onSelectGeminiVoice,
-                                onToggleAutoRead = onToggleAutoRead,
-                                onSelectSpeechRate = onSelectSpeechRate,
-                                onSelectVoice = onSelectVoice,
-                                onPreviewVoice = onPreviewVoice
-                            )
-
-                            VoicePackCard()
-                            AutoUpdateCard(
-                                autoUpdateEnabled = homeState.autoUpdateEnabled,
-                                manifestUrl = homeState.updateManifestUrl,
-                                contentVersion = homeState.contentVersion,
-                                lastUpdateCheckAt = homeState.lastUpdateCheckAt,
-                                updateStatus = homeState.updateStatus,
-                                apkDownloadState = homeState.apkDownloadState,
-                                onToggleAutoUpdate = onToggleAutoUpdate,
-                                onSaveManifestUrl = onSaveUpdateManifestUrl,
-                                onCheckUpdatesNow = onCheckUpdatesNow,
-                                onDownloadAndInstallUpdate = onDownloadAndInstallUpdate,
-                                onResetContentOverlays = onResetContentOverlays
-                            )
-                        }
-                    }
-                }
+                ActiveTrackOverviewStrip(
+                    schoolType = homeState.schoolType,
+                    bainaYadaikEnabled = homeState.bainaYadaikEnabled,
+                    paiParentApproved = homeState.paiParentApproved,
+                    onGoToKurikulum = onGoToKurikulum,
+                    onGoToPai = onGoToPai
+                )
             }
+            Column(
+                modifier = Modifier
+                    .weight(0.5f)
+                    .fillMaxHeight()
+                    .verticalScroll(rememberScrollState()),
+                verticalArrangement = Arrangement.spacedBy(16.dp)
+            ) {
+                WeeklyReportSummaryCard(
+                    childName = weeklyReport.childName,
+                    topicsPlayedLast7Days = weeklyReport.topicsPlayedLast7Days,
+                    dueReviewCount = weeklyReport.dueReviewCount,
+                    recommendationText = weeklyReport.recommendationText,
+                    onShareText = onShareText,
+                    onPrintPdf = onPrintPdf
+                )
+                ParentPortfolioPreviewSection(
+                    portfolio = homeState.portfolioEntries,
+                    decodeStrokes = decodeStrokes
+                )
             }
+        }
+    } else {
+        Column(
+            modifier = modifier
+                .fillMaxWidth()
+                .verticalScroll(rememberScrollState()),
+            verticalArrangement = Arrangement.spacedBy(16.dp)
+        ) {
+            ParentSummaryMetricsCard(
+                completedTopics = completedTopicsInFase,
+                totalTopics = totalTopicsInFase,
+                avgMastery = avgMastery,
+                totalStars = homeState.totalStars,
+                totalStickers = homeState.totalStickers,
+                portfolioCount = homeState.portfolioEntries.size
+            )
+            ActiveTrackOverviewStrip(
+                schoolType = homeState.schoolType,
+                bainaYadaikEnabled = homeState.bainaYadaikEnabled,
+                paiParentApproved = homeState.paiParentApproved,
+                onGoToKurikulum = onGoToKurikulum,
+                onGoToPai = onGoToPai
+            )
+            WeeklyReportSummaryCard(
+                childName = weeklyReport.childName,
+                topicsPlayedLast7Days = weeklyReport.topicsPlayedLast7Days,
+                dueReviewCount = weeklyReport.dueReviewCount,
+                recommendationText = weeklyReport.recommendationText,
+                onShareText = onShareText,
+                onPrintPdf = onPrintPdf
+            )
+            CloudSyncAccountCard(
+                isSignedIn = homeState.isSignedIn,
+                displayName = homeState.signedInDisplayName,
+                email = homeState.signedInEmail,
+                syncStatus = homeState.cloudSyncStatus,
+                compact = true,
+                onSyncNow = onSyncNow,
+                onSignInGoogle = onSignInGoogle,
+                onSignOut = onSignOutGoogle
+            )
+            ParentPortfolioPreviewSection(
+                portfolio = homeState.portfolioEntries,
+                decodeStrokes = decodeStrokes
+            )
+        }
+    }
+}
+
+@Composable
+private fun CurriculumTabBody(
+    isWide: Boolean,
+    homeState: HomeUiState,
+    parentState: ParentUiState,
+    availableSubjects: List<SubjectKey>,
+    onSelectSchoolType: (SchoolType) -> Unit,
+    onToggleArabic: (Boolean) -> Unit,
+    onToggleBainaYadaik: (Boolean) -> Unit,
+    onLaunchTopic: (SubjectKey, CurriculumTopic, String, String) -> Unit,
+    modifier: Modifier = Modifier
+) {
+    Column(
+        modifier = modifier
+            .fillMaxWidth()
+            .verticalScroll(rememberScrollState()),
+        verticalArrangement = Arrangement.spacedBy(18.dp)
+    ) {
+        // Spotlight row: Jenis Sekolah + Pelajaran Tambahan & Baina Yadaik right at the top
+        if (isWide) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(20.dp),
+                verticalAlignment = Alignment.Top
+            ) {
+                SchoolTypeSpotlightCard(
+                    schoolType = homeState.schoolType,
+                    childName = homeState.activeChildName,
+                    onSelectSchoolType = onSelectSchoolType,
+                    modifier = Modifier.weight(1f)
+                )
+                ExtraSubjectsSpotlightCard(
+                    childName = homeState.activeChildName,
+                    arabicEnabled = homeState.arabicEnabled,
+                    bainaYadaikEnabled = homeState.bainaYadaikEnabled,
+                    onToggleArabic = onToggleArabic,
+                    onToggleBainaYadaik = onToggleBainaYadaik,
+                    modifier = Modifier.weight(1f)
+                )
+            }
+
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(20.dp),
+                verticalAlignment = Alignment.Top
+            ) {
+                UpcomingTopicsCard(
+                    upcoming = parentState.upcomingTopics,
+                    onLaunchTopic = onLaunchTopic,
+                    modifier = Modifier.weight(1f)
+                )
+                CpProgressAccordionSection(
+                    availableSubjects = availableSubjects,
+                    activeFase = homeState.activeFase,
+                    elements = parentState.cpElementSummaries,
+                    modifier = Modifier.weight(1f)
+                )
+            }
+        } else {
+            SchoolTypeSpotlightCard(
+                schoolType = homeState.schoolType,
+                childName = homeState.activeChildName,
+                onSelectSchoolType = onSelectSchoolType
+            )
+            ExtraSubjectsSpotlightCard(
+                childName = homeState.activeChildName,
+                arabicEnabled = homeState.arabicEnabled,
+                bainaYadaikEnabled = homeState.bainaYadaikEnabled,
+                onToggleArabic = onToggleArabic,
+                onToggleBainaYadaik = onToggleBainaYadaik
+            )
+            UpcomingTopicsCard(
+                upcoming = parentState.upcomingTopics,
+                onLaunchTopic = onLaunchTopic
+            )
+            CpProgressAccordionSection(
+                availableSubjects = availableSubjects,
+                activeFase = homeState.activeFase,
+                elements = parentState.cpElementSummaries
+            )
+        }
+    }
+}
+
+@Composable
+private fun PaiTabBody(
+    isWide: Boolean,
+    homeState: HomeUiState,
+    parentState: ParentUiState,
+    onTogglePaiApproved: (Boolean) -> Unit,
+    onLaunchTopic: (SubjectKey, CurriculumTopic, String, String) -> Unit,
+    modifier: Modifier = Modifier
+) {
+    Box(
+        modifier = modifier
+            .fillMaxWidth()
+            .verticalScroll(rememberScrollState()),
+        contentAlignment = Alignment.TopCenter
+    ) {
+        PaiReviewTabSection(
+            paiReviewTopics = parentState.paiReviewTopics,
+            paiParentApproved = homeState.paiParentApproved,
+            selectedKelas = homeState.selectedKelas,
+            onTogglePaiApproved = onTogglePaiApproved,
+            onLaunchTopic = onLaunchTopic,
+            modifier = Modifier
+                .widthIn(max = if (isWide) 820.dp else 640.dp)
+                .fillMaxWidth()
+        )
+    }
+}
+
+@Composable
+private fun SettingsTabBody(
+    isWide: Boolean,
+    homeState: HomeUiState,
+    onOpenChildProfiles: () -> Unit,
+    onChangeGrade: () -> Unit,
+    onChangePin: () -> Unit,
+    onResetProfile: () -> Unit,
+    onSyncCloudNow: () -> Unit,
+    onSignInGoogle: () -> Unit,
+    onSignOutGoogle: () -> Unit,
+    onToggleAutoRead: (Boolean) -> Unit,
+    onToggleGeminiTts: (Boolean) -> Unit,
+    onSelectGeminiVoice: (String) -> Unit,
+    onSelectSpeechRate: (Float) -> Unit,
+    onSelectVoice: (String) -> Unit,
+    onPreviewVoice: () -> Unit,
+    onToggleAutoUpdate: (Boolean) -> Unit,
+    onSaveUpdateManifestUrl: (String) -> Unit,
+    onCheckUpdatesNow: () -> Unit,
+    onDownloadAndInstallUpdate: () -> Unit,
+    onResetContentOverlays: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    if (isWide) {
+        Row(
+            modifier = modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(20.dp)
+        ) {
+            Column(
+                modifier = Modifier
+                    .weight(0.48f)
+                    .fillMaxHeight()
+                    .verticalScroll(rememberScrollState()),
+                verticalArrangement = Arrangement.spacedBy(16.dp)
+            ) {
+                CloudSyncAccountCard(
+                    isSignedIn = homeState.isSignedIn,
+                    displayName = homeState.signedInDisplayName,
+                    email = homeState.signedInEmail,
+                    syncStatus = homeState.cloudSyncStatus,
+                    compact = false,
+                    onSyncNow = onSyncCloudNow,
+                    onSignInGoogle = onSignInGoogle,
+                    onSignOut = onSignOutGoogle
+                )
+                ParentQuickSettingsCard(
+                    childCount = homeState.childProfiles.size,
+                    activeChildName = homeState.activeChildName,
+                    selectedKelas = homeState.selectedKelas,
+                    activeFase = homeState.activeFase,
+                    onOpenChildProfiles = onOpenChildProfiles,
+                    onChangeGrade = onChangeGrade,
+                    onChangePin = onChangePin,
+                    onResetProfile = onResetProfile
+                )
+            }
+            Column(
+                modifier = Modifier
+                    .weight(0.52f)
+                    .fillMaxHeight()
+                    .verticalScroll(rememberScrollState()),
+                verticalArrangement = Arrangement.spacedBy(16.dp)
+            ) {
+                VoicePackCard()
+                VoiceSettingsCard(
+                    useGeminiTts = homeState.useGeminiTts,
+                    geminiVoiceName = homeState.geminiVoiceName,
+                    isGeminiTtsLoading = homeState.isGeminiTtsLoading,
+                    voiceStatusMessage = homeState.voiceStatusMessage,
+                    arabicVoiceStatus = homeState.arabicVoiceStatus,
+                    autoReadEnabled = homeState.autoReadEnabled,
+                    speechRate = homeState.speechRate,
+                    activeVoiceLabel = homeState.activeVoiceLabel,
+                    availableVoices = homeState.availableVoices,
+                    selectedVoiceId = homeState.selectedVoiceId,
+                    onToggleGeminiTts = onToggleGeminiTts,
+                    onSelectGeminiVoice = onSelectGeminiVoice,
+                    onToggleAutoRead = onToggleAutoRead,
+                    onSelectSpeechRate = onSelectSpeechRate,
+                    onSelectVoice = onSelectVoice,
+                    onPreviewVoice = onPreviewVoice
+                )
+                AutoUpdateCard(
+                    autoUpdateEnabled = homeState.autoUpdateEnabled,
+                    manifestUrl = homeState.updateManifestUrl,
+                    contentVersion = homeState.contentVersion,
+                    lastUpdateCheckAt = homeState.lastUpdateCheckAt,
+                    updateStatus = homeState.updateStatus,
+                    apkDownloadState = homeState.apkDownloadState,
+                    onToggleAutoUpdate = onToggleAutoUpdate,
+                    onSaveManifestUrl = onSaveUpdateManifestUrl,
+                    onCheckUpdatesNow = onCheckUpdatesNow,
+                    onDownloadAndInstallUpdate = onDownloadAndInstallUpdate,
+                    onResetContentOverlays = onResetContentOverlays
+                )
+            }
+        }
+    } else {
+        Column(
+            modifier = modifier
+                .fillMaxWidth()
+                .verticalScroll(rememberScrollState()),
+            verticalArrangement = Arrangement.spacedBy(16.dp)
+        ) {
+            ParentSectionLabel(
+                title = "Akun Google & Sinkronisasi",
+                subtitle = "Catatan belajar anak tetap sama di semua perangkat"
+            )
+            CloudSyncAccountCard(
+                isSignedIn = homeState.isSignedIn,
+                displayName = homeState.signedInDisplayName,
+                email = homeState.signedInEmail,
+                syncStatus = homeState.cloudSyncStatus,
+                compact = false,
+                onSyncNow = onSyncCloudNow,
+                onSignInGoogle = onSignInGoogle,
+                onSignOut = onSignOutGoogle
+            )
+
+            ParentSectionLabel(
+                title = "Profil Anak & Keamanan",
+                subtitle = "Kelola kelas, profil kakak-adik, dan PIN"
+            )
+            ParentQuickSettingsCard(
+                childCount = homeState.childProfiles.size,
+                activeChildName = homeState.activeChildName,
+                selectedKelas = homeState.selectedKelas,
+                activeFase = homeState.activeFase,
+                onOpenChildProfiles = onOpenChildProfiles,
+                onChangeGrade = onChangeGrade,
+                onChangePin = onChangePin,
+                onResetProfile = onResetProfile
+            )
+
+            VoicePackCard()
+            VoiceSettingsCard(
+                useGeminiTts = homeState.useGeminiTts,
+                geminiVoiceName = homeState.geminiVoiceName,
+                isGeminiTtsLoading = homeState.isGeminiTtsLoading,
+                voiceStatusMessage = homeState.voiceStatusMessage,
+                arabicVoiceStatus = homeState.arabicVoiceStatus,
+                autoReadEnabled = homeState.autoReadEnabled,
+                speechRate = homeState.speechRate,
+                activeVoiceLabel = homeState.activeVoiceLabel,
+                availableVoices = homeState.availableVoices,
+                selectedVoiceId = homeState.selectedVoiceId,
+                onToggleGeminiTts = onToggleGeminiTts,
+                onSelectGeminiVoice = onSelectGeminiVoice,
+                onToggleAutoRead = onToggleAutoRead,
+                onSelectSpeechRate = onSelectSpeechRate,
+                onSelectVoice = onSelectVoice,
+                onPreviewVoice = onPreviewVoice
+            )
+            AutoUpdateCard(
+                autoUpdateEnabled = homeState.autoUpdateEnabled,
+                manifestUrl = homeState.updateManifestUrl,
+                contentVersion = homeState.contentVersion,
+                lastUpdateCheckAt = homeState.lastUpdateCheckAt,
+                updateStatus = homeState.updateStatus,
+                apkDownloadState = homeState.apkDownloadState,
+                onToggleAutoUpdate = onToggleAutoUpdate,
+                onSaveManifestUrl = onSaveUpdateManifestUrl,
+                onCheckUpdatesNow = onCheckUpdatesNow,
+                onDownloadAndInstallUpdate = onDownloadAndInstallUpdate,
+                onResetContentOverlays = onResetContentOverlays
+            )
         }
     }
 }
@@ -541,14 +775,17 @@ fun ParentDashboardScreen(
 @Composable
 private fun ParentSegmentedTabBar(
     selectedTab: Int,
+    showPaiBadge: Boolean,
     showSettingsBadge: Boolean,
-    onSelectTab: (Int) -> Unit
+    isWide: Boolean,
+    onSelectTab: (Int) -> Unit,
+    modifier: Modifier = Modifier
 ) {
     Row(
-        modifier = Modifier
+        modifier = modifier
             .fillMaxWidth()
-            .background(SurfaceWhite, RoundedCornerShape(HahoTokens.RadiusPill))
-            .border(HahoTokens.OutlineThin, InkNavy.copy(alpha = 0.2f), RoundedCornerShape(HahoTokens.RadiusPill))
+            .background(CanvasParent, RoundedCornerShape(HahoTokens.RadiusPill))
+            .border(HahoTokens.OutlineHairline, BorderCool, RoundedCornerShape(HahoTokens.RadiusPill))
             .padding(4.dp),
         horizontalArrangement = Arrangement.spacedBy(4.dp)
     ) {
@@ -556,6 +793,8 @@ private fun ParentSegmentedTabBar(
             label = "Ringkasan",
             selected = selectedTab == 0,
             showDot = false,
+            dotColor = BunkyTangerine,
+            compact = !isWide,
             onClick = { onSelectTab(0) },
             modifier = Modifier
                 .weight(1f)
@@ -565,16 +804,31 @@ private fun ParentSegmentedTabBar(
             label = "Kurikulum",
             selected = selectedTab == 1,
             showDot = false,
+            dotColor = BunkyTangerine,
+            compact = !isWide,
             onClick = { onSelectTab(1) },
             modifier = Modifier
                 .weight(1f)
                 .testTag("parent_tab_topics")
         )
         SegmentedTabItem(
-            label = "Pengaturan",
+            label = if (isWide) "Tinjauan PAI" else "PAI",
             selected = selectedTab == 2,
-            showDot = showSettingsBadge,
+            showDot = showPaiBadge,
+            dotColor = MarigoldAmber,
+            compact = !isWide,
             onClick = { onSelectTab(2) },
+            modifier = Modifier
+                .weight(if (isWide) 1f else 0.72f)
+                .testTag("parent_tab_pai")
+        )
+        SegmentedTabItem(
+            label = "Pengaturan",
+            selected = selectedTab == 3,
+            showDot = showSettingsBadge,
+            dotColor = BunkyTangerine,
+            compact = !isWide,
+            onClick = { onSelectTab(3) },
             modifier = Modifier
                 .weight(1f)
                 .testTag("parent_tab_updates")
@@ -587,6 +841,8 @@ private fun SegmentedTabItem(
     label: String,
     selected: Boolean,
     showDot: Boolean,
+    dotColor: androidx.compose.ui.graphics.Color,
+    compact: Boolean,
     onClick: () -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -594,27 +850,28 @@ private fun SegmentedTabItem(
         modifier = modifier
             .heightIn(min = HahoTokens.TouchTargetMin)
             .clip(RoundedCornerShape(HahoTokens.RadiusPill))
-            .background(if (selected) InkBlack else PaperWarm.copy(alpha = 0f))
+            .background(if (selected) InkBlack else SurfaceWhite.copy(alpha = 0f))
             .clickable(onClick = onClick)
-            .padding(horizontal = 4.dp, vertical = 8.dp),
+            .padding(horizontal = if (compact) 4.dp else 14.dp, vertical = 8.dp),
         horizontalArrangement = Arrangement.Center,
         verticalAlignment = Alignment.CenterVertically
     ) {
         Text(
             text = label,
-            style = MaterialTheme.typography.labelLarge.copy(
+            style = (if (compact) MaterialTheme.typography.labelMedium else MaterialTheme.typography.labelLarge).copy(
                 fontWeight = if (selected) FontWeight.Bold else FontWeight.SemiBold
             ),
-            color = if (selected) SurfaceWhite else InkPurpleMuted,
-            maxLines = 2
+            color = if (selected) SurfaceWhite else InkMuted,
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis
         )
         if (showDot) {
             Box(
                 modifier = Modifier
-                    .padding(start = 5.dp)
-                    .size(8.dp)
-                    .background(KomoOrange, CircleShape)
-                    .border(1.dp, InkPurple, CircleShape)
+                    .padding(start = if (compact) 3.dp else 6.dp)
+                    .size(if (compact) 7.dp else 8.dp)
+                    .background(dotColor, CircleShape)
+                    .border(1.dp, InkNavy, CircleShape)
             )
         }
     }

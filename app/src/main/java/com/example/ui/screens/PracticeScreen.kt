@@ -75,6 +75,8 @@ import com.example.ui.components.HahoStickerBadge
 import com.example.ui.components.HahoTile
 import com.example.ui.components.KomoMascot
 import com.example.ui.components.KomoPose
+import com.example.ui.components.PaperBuddy
+import com.example.ui.components.PaperCraftBuddy
 import com.example.ui.components.HahoAnswerOption
 import com.example.ui.components.HahoLayout
 import com.example.ui.components.hahoLayout
@@ -1164,7 +1166,7 @@ private fun SessionCompleteView(
     Box(
         modifier = modifier
             .fillMaxSize()
-            .notebookDotBackground()
+            .notebookDotBackground(ruledLines = true)
             .windowInsetsPadding(WindowInsets.safeDrawing)
             .verticalScroll(rememberScrollState())
             .padding(20.dp),
@@ -1185,7 +1187,8 @@ private fun SessionCompleteView(
                 horizontalAlignment = Alignment.CenterHorizontally,
                 verticalArrangement = Arrangement.spacedBy(14.dp)
             ) {
-                KomoMascot(
+                PaperCraftBuddy(
+                    buddy = PaperBuddy.CRAYON_ROCKET,
                     pose = if (state.earnedStars >= 1) KomoPose.CHEERING else KomoPose.WAVING,
                     size = 128.dp,
                     animate = true
