@@ -8,75 +8,58 @@ import org.junit.Test
 class IndonesianTtsSpeakerTest {
 
     private class FakeClips(private val available: Set<String>) : ClipSink {
-        val events = mutableListOf<String>()
+        val played = mutableListOf<List<String>>()
 
         override fun hasClip(key: String): Boolean = key in available
         override suspend fun play(keys: List<String>) {
-            events.add("clips:${keys.joinToString(",")}")
+            played.add(keys)
         }
-        override fun stop() {
-            events.add("clips:stop")
-        }
+        override fun stop() = Unit
         override fun logMissing(unit: VoiceUnit) = Unit
     }
 
-    private class FakeFallback : FallbackSink {
-        val events = mutableListOf<String>()
+    @Test
+    fun `plays all clips when every part of the sentence is ready`() = runBlocking {
+        val u1 = VoiceUnit("id", false, "Berapa")
+        val u2 = VoiceUnit("id", false, "tiga")
+        val u3 = VoiceUnit("id", false, "ditambah dua?")
+        val clips = FakeClips(setOf(u1.key, u2.key, u3.key))
+        val speaker = IndonesianTtsSpeaker(clips)
 
-        override suspend fun speak(text: String, lang: String, slow: Boolean) {
-            events.add("fb:$lang:${if (slow) "s" else "n"}:$text")
-        }
-        override fun stop() {
-            events.add("fb:stop")
-        }
-        override fun shutdown() {
-            events.add("fb:shutdown")
-        }
+        speaker.speakUnits(listOf(u1, u2, u3))
+
+        assertEquals(listOf(listOf(u1.key, u2.key, u3.key)), clips.played)
     }
 
     @Test
-    fun `plays clips only and never invokes fallback when all clips exist`() = runBlocking {
-        val u1 = VoiceUnit("id", false, "Hebat sekali!")
-        val u2 = VoiceUnit("id", false, "Dua ditambah tiga.")
-        val clips = FakeClips(setOf(u1.key, u2.key))
-        val fb = FakeFallback()
-        val speaker = IndonesianTtsSpeaker(clips, fb)
+    fun `skips whole sentence when any middle word clip is missing`() = runBlocking {
+        val u1 = VoiceUnit("id", false, "Berapa")
+        val u2 = VoiceUnit("id", false, "tiga")
+        val u3 = VoiceUnit("id", false, "ditambah dua?")
+        val clips = FakeClips(setOf(u1.key, u3.key))
+        val speaker = IndonesianTtsSpeaker(clips)
 
-        speaker.speakUnits(listOf(u1, u2))
+        speaker.speakUnits(listOf(u1, u2, u3))
 
-        assertEquals(listOf("clips:${u1.key},${u2.key}"), clips.events)
-        assertTrue(fb.events.isEmpty())
+        assertTrue(clips.played.isEmpty())
     }
 
     @Test
-    fun `groups consecutive missing units with same language and speed into one fallback utterance`() = runBlocking {
-        val praise = VoiceUnit("id", false, "Hebat sekali!")
-        val part1 = VoiceUnit("id", false, "Dua puluh")
-        val part2 = VoiceUnit("id", false, "ditambah lima.")
-        val clips = FakeClips(setOf(praise.key))
-        val fb = FakeFallback()
-        val speaker = IndonesianTtsSpeaker(clips, fb)
+    fun `keeps praise or main prompt when only explanation or arabic clip is missing`() = runBlocking {
+        val praise = VoiceUnit("id", false, SpeechUnits.PRAISE)
+        val expl1 = VoiceUnit("id", false, "Karena dua ditambah dua")
+        val expl2 = VoiceUnit("id", false, "sama dengan empat.")
+        val clips = FakeClips(setOf(praise.key, expl1.key))
+        val speaker = IndonesianTtsSpeaker(clips)
 
-        speaker.speakUnits(listOf(praise, part1, part2))
+        speaker.speakUnits(listOf(praise, expl1, expl2))
 
-        assertEquals(listOf("clips:${praise.key}"), clips.events)
-        assertEquals(listOf("fb:id:n:Dua puluh ditambah lima."), fb.events)
-    }
+        assertEquals(listOf(listOf(praise.key)), clips.played)
 
-    @Test
-    fun `splits missing fallback calls when language or speed changes`() = runBlocking {
-        val idPart = VoiceUnit("id", false, "Bacalah kata berikut.")
-        val arPart = VoiceUnit("ar", true, "بِسْمِ اللَّهِ")
-        val clips = FakeClips(emptySet())
-        val fb = FakeFallback()
-        val speaker = IndonesianTtsSpeaker(clips, fb)
-
-        speaker.speakUnits(listOf(idPart, arPart))
-
-        assertTrue(clips.events.isEmpty())
-        assertEquals(
-            listOf("fb:id:n:Bacalah kata berikut.", "fb:ar:s:بِسْمِ اللَّهِ"),
-            fb.events
-        )
+        val clips2 = FakeClips(setOf(expl1.key))
+        val ar = VoiceUnit("ar", true, "بِسْمِ اللَّهِ")
+        val speaker2 = IndonesianTtsSpeaker(clips2)
+        speaker2.speakUnits(listOf(expl1, ar))
+        assertEquals(listOf(listOf(expl1.key)), clips2.played)
     }
 }

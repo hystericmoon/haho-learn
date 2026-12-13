@@ -3,14 +3,19 @@
 Last updated: 2026-12-13
 
 ## Next up
-Merged and published **v1.9 (build 11)** on `main` (built-in tablet voice fallback via `DeviceTtsFallback` for missing clips; `voice-pack` index v1 with **3,683 clips / 45.5 MB** live on GitHub).
-1. Let **Daily Haho Voice Batches** finish **P0 Kelas 1 + Core** (**42 batches left** = ~2 days on free tier; `3,612 / 22,859` done, `310` open batches total, `0` stuck, `44.27 MB`), and refresh `voice-pack` incrementally (`make_pack.py --clips build/voice/gemini/clips`, then upload new zip + `voice-index.json` with `--clobber`).
-2. Continue daily batches for **Kelas 2 → 6** (`268` remaining batches after Kelas 1) and update `voice-pack` incrementally as each grade finishes.
+Merged and published **v1.10 (build 12)** on `main` (removed robotic tablet TTS fallback; Komo clips play only when every clip in a spoken segment is ready; `voice-pack` index v1 with **3,683 clips / 45.5 MB** live on GitHub).
+1. **Restructure & redesign Area Orang Tua** (user feedback 2026-12-13):
+   - Kurikulum tab is messy: long *Capaian per Elemen CP* list takes over, *Jenis Sekolah* is buried at the bottom, *Pelajaran Tambahan* and *Rekomendasi Topik Berikutnya* are crammed together.
+   - Move *Pelajaran Agama Islam (PAI)* review/approval out of the main Kurikulum view into its own dedicated place.
+   - Fix back navigation when launching a topic from *Rekomendasi Topik Berikutnya* so pressing Back returns to **Area Orang Tua → Kurikulum** instead of the child homepage.
+2. Let **Daily Haho Voice Batches** finish **P0 Kelas 1 + Core** (**42 batches left** = ~2 days on free tier; `3,612 / 22,859` done, `310` open batches total, `0` stuck, `44.27 MB`), and refresh `voice-pack` incrementally (`make_pack.py --clips build/voice/gemini/clips`, then upload new zip + `voice-index.json` with `--clobber`).
+3. Continue daily batches for **Kelas 2 → 6** (`268` remaining batches after Kelas 1) and update `voice-pack` incrementally as each grade finishes.
 
 First prompt to type:
-> Read docs/progress.md. Check Kelas 1 offline voice batch progress and update `voice-pack` if new batches finished.
+> Read docs/progress.md. Design and restructure Area Orang Tua (item 1) cleanly, or check Kelas 1 voice batch progress.
 
 ## History
+- 2026-12-13: Released **v1.10 (build 12)** to `main`: removed `DeviceTtsFallback` (too robotic on Android 7.0 Galaxy Tab S2) and added `splitSegments` complete-sentence guard in `IndonesianTtsSpeaker` so incomplete sentences never drop middle words. Logged Area Orang Tua UX redesign backlog in Next up. Verified with `periksa_bahasa.py`, `:app:testDebugUnitTest`, and `:app:assembleDebug`.
 - 2026-12-13: Released **v1.9 (build 11)** to `main`: added built-in tablet voice fallback (`DeviceTtsFallback` + `IndonesianTtsSpeaker` missing-clip grouping) so Komo clips play whenever ready and missing Indonesian/English clips fall back to offline Android `TextToSpeech` (skipping Arabic if unavailable on device). Verified with `periksa_bahasa.py`, `:app:testDebugUnitTest` (incl. 3 `IndonesianTtsSpeakerTest` cases), and `:app:assembleDebug`.
 - 2026-12-13: Packed and published initial **`voice-pack`** GitHub Release (`--latest=false`, so `v1.8` stays `Latest`): `voice-001.zip`..`voice-003.zip` + `voice-index.json` (**3,683 clips, 45.5 MB**, index v1; `19,176` clips still pending). Voice download is now live on v1.8 tablets.
 - 2026-12-13: Ran daily Gemini TTS voice batches (+1,599 clips across 22 batches: 12 Flash + 10 Flash-Lite; 7 retry items re-batched into 1 new batch). Total: **3,612 / 22,859 clips done** (`310` open batches left — `42` P0 Kelas 1 + Core, `268` Kelas 2–6 — `0` stuck, `44.27 MB`).

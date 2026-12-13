@@ -20,17 +20,15 @@ data class TtsVoiceOption(
 
 /**
  * Speaks lists of [VoiceUnit]s from downloaded/bundled Komo clips (voice "Kore").
- * When a clip is not ready yet, falls back to the tablet's built-in voice (grouping
- * adjacent missing units of the same language/speed so sentences read smoothly).
+ * Plays a spoken segment only when every clip in that segment is available so sentences
+ * never drop words in the middle or mix voices.
  */
 class IndonesianTtsSpeaker internal constructor(
     private val clips: ClipSink,
-    private val deviceFallback: FallbackSink,
     private val geminiEngineProvider: () -> GeminiTtsEngine? = { null }
 ) {
     constructor(context: Context) : this(
         clips = BundledClipPlayer(context.applicationContext),
-        deviceFallback = DeviceTtsFallback(context.applicationContext),
         geminiEngineProvider = { GeminiTtsEngine(context.applicationContext) }
     )
 
@@ -46,7 +44,7 @@ class IndonesianTtsSpeaker internal constructor(
         statusListener = listener
     }
 
-    fun getActiveVoiceLabel(): String = "Suara Komo (cadangan suara tablet)"
+    fun getActiveVoiceLabel(): String = "Suara Komo (bawaan aplikasi)"
 
     fun speak(parts: List<VoiceUnit>) {
         stop()
@@ -58,33 +56,23 @@ class IndonesianTtsSpeaker internal constructor(
 
     internal suspend fun speakUnits(parts: List<VoiceUnit>) {
         try {
-            var run = ArrayList<String>()
-            var idx = 0
-            while (idx < parts.size) {
-                val unit = parts[idx]
-                if (clips.hasClip(unit.key)) {
-                    run.add(unit.key)
-                    idx++
+            val readyKeys = ArrayList<String>(parts.size)
+            for (segment in splitSegments(parts)) {
+                val missing = segment.filterNot { clips.hasClip(it.key) }
+                if (missing.isEmpty()) {
+                    segment.mapTo(readyKeys) { it.key }
                     continue
                 }
-                if (run.isNotEmpty()) {
-                    clips.play(run)
-                    run = ArrayList()
+                missing.forEach(clips::logMissing)
+                if (GEMINI_LAST_TRY && !AppCheckStatus.isGeminiBlocked()) {
+                    if (readyKeys.isNotEmpty()) {
+                        clips.play(readyKeys)
+                        readyKeys.clear()
+                    }
+                    speakLive(segment)
                 }
-                // Group adjacent missing units with the same language & speed into one smooth utterance.
-                val missingGroup = ArrayList<VoiceUnit>()
-                while (idx < parts.size &&
-                    !clips.hasClip(parts[idx].key) &&
-                    parts[idx].lang == unit.lang &&
-                    parts[idx].slow == unit.slow
-                ) {
-                    clips.logMissing(parts[idx])
-                    missingGroup.add(parts[idx])
-                    idx++
-                }
-                speakMissingGroup(missingGroup, unit.lang, unit.slow)
             }
-            if (run.isNotEmpty()) clips.play(run)
+            if (readyKeys.isNotEmpty()) clips.play(readyKeys)
         } catch (e: CancellationException) {
             throw e
         } catch (e: Exception) {
@@ -92,26 +80,53 @@ class IndonesianTtsSpeaker internal constructor(
         }
     }
 
-    private suspend fun speakMissingGroup(group: List<VoiceUnit>, lang: String, slow: Boolean) {
-        val combinedText = group.joinToString(" ") { it.text }.trim()
-        if (combinedText.isEmpty()) return
-        if (GEMINI_LAST_TRY && !AppCheckStatus.isGeminiBlocked()) {
-            val engine = geminiEngine
-            if (engine != null) {
-                val result = engine.synthesizeAndPlay(
-                    text = combinedText,
-                    voiceName = GeminiTtsEngine.DEFAULT_VOICE,
-                    useEnglish = lang == SpeechUnits.EN,
-                    slowMode = slow,
-                    speechRate = 1f,
-                    useArabic = lang == SpeechUnits.AR
-                )
-                if (result.isSuccess) return
-                Log.w(TAG, "Gemini last try failed", result.exceptionOrNull())
-                AppCheckStatus.reportError(result.exceptionOrNull())
-            }
+    /**
+     * Splits [parts] into independent spoken segments (separating leading praise and language
+     * changes such as Indonesian + Arabic) so an incomplete segment is skipped as a whole.
+     */
+    private fun splitSegments(parts: List<VoiceUnit>): List<List<VoiceUnit>> {
+        if (parts.isEmpty()) return emptyList()
+        val segments = ArrayList<List<VoiceUnit>>()
+        var start = 0
+        if (parts.size > 1 &&
+            parts[0].lang == SpeechUnits.ID &&
+            !parts[0].slow &&
+            parts[0].text == SpeechUnits.PRAISE
+        ) {
+            segments.add(listOf(parts[0]))
+            start = 1
         }
-        deviceFallback.speak(combinedText, lang, slow)
+        var current = ArrayList<VoiceUnit>()
+        for (i in start until parts.size) {
+            val unit = parts[i]
+            if (current.isNotEmpty() && current.last().lang != unit.lang) {
+                segments.add(current)
+                current = ArrayList()
+            }
+            current.add(unit)
+        }
+        if (current.isNotEmpty()) segments.add(current)
+        return segments
+    }
+
+    private suspend fun speakLive(segment: List<VoiceUnit>) {
+        val engine = geminiEngine ?: return
+        val lang = segment.first().lang
+        val slow = segment.any { it.slow }
+        val text = segment.joinToString(" ") { it.text }.trim()
+        if (text.isEmpty()) return
+        val result = engine.synthesizeAndPlay(
+            text = text,
+            voiceName = GeminiTtsEngine.DEFAULT_VOICE,
+            useEnglish = lang == SpeechUnits.EN,
+            slowMode = slow,
+            speechRate = 1f,
+            useArabic = lang == SpeechUnits.AR
+        )
+        if (result.isFailure) {
+            Log.w(TAG, "Gemini last try failed", result.exceptionOrNull())
+            AppCheckStatus.reportError(result.exceptionOrNull())
+        }
     }
 
     fun previewVoice() {
@@ -122,21 +137,19 @@ class IndonesianTtsSpeaker internal constructor(
         speakJob?.cancel()
         speakJob = null
         clips.stop()
-        deviceFallback.stop()
         if (GEMINI_LAST_TRY) geminiEngine?.stopPlayback()
         statusListener?.invoke(false, null)
     }
 
     fun shutdown() {
         stop()
-        deviceFallback.shutdown()
         speakerScope.cancel()
     }
 
     companion object {
         private const val TAG = "IndonesianTts"
 
-        /** Last try with live Gemini for a clip that is missing. Off by default. */
+        /** Last try with live Gemini for a missing segment. Off by default. */
         const val GEMINI_LAST_TRY = false
 
         fun formatNaturalSpeech(raw: String, useEnglish: Boolean): String =

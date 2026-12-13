@@ -17,6 +17,13 @@ import kotlin.coroutines.resume
  * the next clip is prepared while the current one plays and chained with setNextMediaPlayer.
  * All player work runs on the main thread. A missing clip is skipped (logged in debug builds).
  */
+internal interface ClipSink {
+    fun hasClip(key: String): Boolean
+    suspend fun play(keys: List<String>)
+    fun stop()
+    fun logMissing(unit: VoiceUnit)
+}
+
 internal class BundledClipPlayer(context: Context) : ClipSink {
     private val appContext = context.applicationContext
     private val main = Handler(Looper.getMainLooper())

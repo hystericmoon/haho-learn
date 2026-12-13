@@ -1,9 +1,9 @@
 {
-  "latest_version_code": 11,
-  "latest_version_name": "1.9",
-  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.9/haho-learn-v1.9.apk",
+  "latest_version_code": 12,
+  "latest_version_name": "1.10",
+  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.10/haho-learn-v1.10.apk",
   "store_url": "https://github.com/hystericmoon/haho-learn/releases/latest",
-  "release_notes": "Pembaruan v1.9: suara pelajaran kini otomatis memakai suara bawaan tablet jika ada klip suara yang belum selesai diunduh atau masih dibuat.",
+  "release_notes": "Pembaruan v1.10: suara pelajaran kembali memakai suara Komo yang lembut saja, dan soal hanya dibacakan jika seluruh bagian kalimatnya sudah siap.",
   "content_version": 1,
   "content_files": []
 }
