@@ -91,6 +91,7 @@ fun SpeakingPracticeScreen(
     onExit: () -> Unit,
     onSpeakModel: (SpeakingPhrase) -> Unit,
     onCompletedTrack: () -> Unit,
+    onSwitchToPhonics: (() -> Unit)? = null,
     modifier: Modifier = Modifier
 ) {
     BackHandler(onBack = onExit)
@@ -194,7 +195,7 @@ fun SpeakingPracticeScreen(
                 )
                 Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                     Text(
-                        text = "Latihan Ucap & Rekam",
+                        text = "Eja & Rekam",
                         style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.Bold),
                         color = InkNavy
                     )
@@ -203,6 +204,37 @@ fun SpeakingPracticeScreen(
                         fillColor = KomoGreen,
                         height = 10.dp,
                         label = "Kalimat ${currentIdx + 1}/${phrases.size}"
+                    )
+                }
+            }
+
+            if (onSwitchToPhonics != null) {
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    HahoButton(
+                        text = "Ucap & Rekam",
+                        onClick = {},
+                        fillColor = InkBlack,
+                        textColor = SurfaceWhite,
+                        shadowSize = HahoTokens.ShadowSmall,
+                        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+                        modifier = Modifier.weight(1f)
+                    )
+                    HahoButton(
+                        text = "Eja Suku Kata",
+                        onClick = {
+                            recorder.clearRecording()
+                            onSwitchToPhonics()
+                        },
+                        fillColor = PaperWarm,
+                        textColor = InkNavy,
+                        shadowSize = HahoTokens.ShadowSmall,
+                        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+                        modifier = Modifier
+                            .weight(1f)
+                            .testTag("switch_to_phonics_tab")
                     )
                 }
             }

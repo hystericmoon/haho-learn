@@ -24,6 +24,7 @@ import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.DeleteOutline
 import androidx.compose.material.icons.rounded.Person
 import androidx.compose.material.icons.rounded.Star
+import androidx.compose.material.icons.rounded.SwapHoriz
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
@@ -79,7 +80,8 @@ fun ChildProfileDialog(
     onSwitchChild: (Long) -> Unit,
     onCreateChild: (name: String, kelas: Int, avatarColor: String, schoolType: String, paperBuddy: PaperBuddy) -> Unit,
     onDeleteChild: (Long) -> Unit,
-    onSelectPaperBuddy: (PaperBuddy) -> Unit = {}
+    onSelectPaperBuddy: (PaperBuddy) -> Unit = {},
+    onChangeGrade: (() -> Unit)? = null
 ) {
     var showAddForm by remember { mutableStateOf(false) }
     var newName by remember { mutableStateOf("") }
@@ -243,6 +245,22 @@ fun ChildProfileDialog(
                                 }
                             }
                         }
+                    }
+
+                    if (onChangeGrade != null) {
+                        HahoButton(
+                            text = "Ganti Kelas",
+                            onClick = {
+                                onDismiss()
+                                onChangeGrade()
+                            },
+                            fillColor = PastelSky,
+                            leadingIcon = Icons.Rounded.SwapHoriz,
+                            shadowSize = HahoTokens.ShadowSmall,
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .testTag("change_grade_button")
+                        )
                     }
 
                     HahoButton(

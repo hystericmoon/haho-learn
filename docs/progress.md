@@ -4,12 +4,19 @@ Last updated: 2026-12-13
 
 ## Next up
 1. Let **Daily Haho Voice Batches** (automated daily at 15:15 WIB) finish **P0 Kelas 1 + Core** and refresh `voice-pack` incrementally (`3,605 / 26,695` done, `385` open batches, `0` stuck, `44.16 MB`).
-2. Test **v1.12 (build 14)** in-app update on Samsung Galaxy Tab S2 & Galaxy A55 (Misi Harian, Kertas Coret-Coret, Belajar Dulu, Touch Visuals, Kartu Hafalan, Menulis & Hijaiyah, Ucap & Rekam, Buku Stempel, Belajar Bareng, Persiapan Ulangan, Lembar Latihan & Sertifikat PDF).
+2. Test **v1.13 (build 15)** in-app update on phone & Galaxy Tab S2 (new 4-Room Schoolbag layout: `Hari Ini`, `Pelajaran`, `Studio`, `Karyaku`, unified `Eja & Rekam` tabs).
 
 First prompt to type:
 > Read docs/progress.md. Check daily voice batch progress and pack/upload newly finished Kelas 1 clips to the voice-pack release.
 
 ## History
+- 2026-12-13: Released **v1.13 (build 15)** to `main` — complete **4-Room "Schoolbag" UX Reconstruction** ("Scan, Don't Read") across Tablet & Phone (`SchoolbagHome.kt`, `HomeScreen.kt`, `ChildProfileSheet.kt`, `SpeakingPracticeScreen.kt`, `PhonicsScreen.kt`):
+  - **Unified 4-room navigation** (Left Icon Rail on Tablet Landscape, Bottom 4-Icon Bar on Phone/Portrait) + slim 2-zone Top Bar (`Child Pill` + `★ Stars` + `Orang Tua` lock; `Ganti Kelas` moved inside Child Profile dialog).
+  - **Hari Ini** drops from 11+ stacked widgets to **2 calm focal cards** (`Misi Harian` absorbing *Ulang Salah* & *Ulang Pintar* + `Lanjut Belajar` spotlighting *Persiapan Ulangan* or next stop) + quiet bottom shortcuts (`Stiker`, `Peta Misi`).
+  - **Pelajaran** shows a clean icon-first Subject Grid (bold color + icon + high-contrast progress bar, zero subtitle walls) → clean dedicated Topic Page.
+  - **Studio** shows a calm 2×2 tile grid (`Kartu Hafalan`, `Menulis & Hijaiyah`, unified `Eja & Rekam` with 2-tab switcher between *Ucap & Rekam* and *Eja Suku Kata*, `Belajar Bareng`).
+  - **Karyaku** unifies `Buku Stempel` (Diorama) and `Stiker & Karya` into one 2-tab room.
+  - Verified: visually inspected Tablet & Phone screenshots via `SchoolbagHomeUiTest` (caught & fixed phone top-bar truncation, `Ulang Salah` pill label, and dark-tile progress contrast), `periksa_bahasa.py` (0 findings across 55 Kotlin/XML files + `manifest.json` + 346 content files), `:app:testDebugUnitTest` (92 passed, 0 failed, 16 env-gated skipped), `:app:assembleDebug` PASS.
 - 2026-12-13: Released **v1.12 (build 14)** to `main` (shipping **all 4 roadmap milestones — Wave 1 + Wave 2**):
   - **Wave 2 (Milestones 3 + 4):** Added **5 new Bahasa Inggris stories** (`eng-A-read-01`, `eng-A-read-02`, `eng-B-read-01`, `eng-B-read-02`, `eng-C-read-02`), **3 PAI *adab* scenarios** (`pai-A-adab-01`, `pai-B-adab-01`, `pai-C-adab-01`, all `needs_parent_review: true`), **3 IPAS mini home-experiment scenarios** (`ipas-A-exp-01`, `ipas-B-exp-01`, `ipas-C-exp-01`), **Menulis & Hijaiyah** Finger Tracing Pad, **Ucap & Rekam** offline speaking studio, **Buku Stempel & Diorama** 100%-inanimate scrapbook, **Belajar Bareng Orang Tua** co-play cards, **Persiapan Ulangan** exam-topic pinning, and **1-tap Weekly Worksheet + Achievement Certificate PDF**. Queued `+12` voice batches (`26,695` units total, `3,605` done, `385` open batches, `0` stuck).
   - **Wave 1 (Milestones 1 + 2):** Expanded all **39 thin topics** (3–5 → 20 items), added 2 IPAS Kelas 1 topics, enriched `eng-C-01`, fixed 23 Fase A read-aloud warnings, upgraded Math hint uniqueness (34.5% → 99.1%), expanded face-free visuals (104 → 964 items), and built **Misi Harian**, **Yuk Coba Lagi**, **Kertas Coret-Coret**, **Belajar Dulu**, touch-and-explore visuals + 4 diagram types, and **Kartu Hafalan** (Room DB v10 `MIGRATION_9_10`).

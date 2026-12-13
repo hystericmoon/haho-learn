@@ -240,9 +240,18 @@ fun HomeScreen(
     }
 
     val hasAppUpdate = state.updateStatus is UpdateCheckResult.AppUpdateAvailable
-    var mobileTab by rememberSaveable { mutableIntStateOf(0) }
-    var useAdventureMode by rememberSaveable { mutableStateOf(true) }
+    var activeRoom by rememberSaveable { mutableStateOf(SchoolbagRoom.TODAY) }
+    var viewingSubjectDetail by rememberSaveable { mutableStateOf(false) }
+    var viewingAdventureMap by rememberSaveable { mutableStateOf(false) }
     var showProfileDialog by remember { mutableStateOf(false) }
+
+    BackHandler(enabled = viewingSubjectDetail || viewingAdventureMap || activeRoom != SchoolbagRoom.TODAY) {
+        when {
+            viewingSubjectDetail -> viewingSubjectDetail = false
+            viewingAdventureMap -> viewingAdventureMap = false
+            else -> activeRoom = SchoolbagRoom.TODAY
+        }
+    }
 
     if (showProfileDialog) {
         ChildProfileDialog(
@@ -253,412 +262,177 @@ fun HomeScreen(
             onSwitchChild = onSwitchChild,
             onCreateChild = onCreateChild,
             onDeleteChild = onDeleteChild,
-            onSelectPaperBuddy = onSelectPaperBuddy
+            onSelectPaperBuddy = onSelectPaperBuddy,
+            onChangeGrade = onChangeGrade
         )
     }
 
     BoxWithConstraints(
         modifier = modifier
             .fillMaxSize()
-            .notebookDotBackground()
+            .notebookDotBackground(ruledLines = false)
     ) {
         val windowLayout = hahoLayout(maxWidth, maxHeight)
-        // Sidebar only on wide windows that are not portrait tablets: portrait tablets get the
-        // same bottom-nav hub as phones and 7" tablets, so the mission column uses the full width.
         val isTabletLandscape = maxWidth >= 720.dp && windowLayout != HahoLayout.TABLET_PORTRAIT
-        // Short screens (phone landscape): the mission hero collapses into one "Lanjut misi" bar.
+        val compactTopBar = maxWidth < 460.dp
         val shortScreen = maxHeight < 480.dp
 
         HahoTabletTypography(windowLayout) {
-        if (isTabletLandscape) {
-            Column(
-                modifier = Modifier
-                    .fillMaxSize()
-                    .notebookDotBackground(ruledLines = false)
-            ) {
-                // Crisp MY STELLA / Chicago Montessori white top navbar + 5-color stripe
-                Column(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .background(SurfaceWhite)
-                        .windowInsetsPadding(WindowInsets.statusBars)
-                        .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal))
-                ) {
-                    Row(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .padding(horizontal = 24.dp, vertical = 12.dp),
-                        verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.SpaceBetween
-                    ) {
-                        HahoBrandMark(
-                            iconSize = 28.dp,
-                            titleStyle = MaterialTheme.typography.headlineSmall
-                        )
-
-                        Row(
-                            verticalAlignment = Alignment.CenterVertically,
-                            horizontalArrangement = Arrangement.spacedBy(10.dp)
-                        ) {
-                            // Periwinkle active child switcher pill
-                            Row(
-                                modifier = Modifier
-                                    .clip(CircleShape)
-                                    .background(PeriwinkleBlue, CircleShape)
-                                    .clickable { showProfileDialog = true }
-                                    .padding(horizontal = 16.dp, vertical = 10.dp)
-                                    .testTag("tablet_profile_switcher"),
-                                verticalAlignment = Alignment.CenterVertically,
-                                horizontalArrangement = Arrangement.spacedBy(6.dp)
-                            ) {
-                                Icon(
-                                    imageVector = Icons.Rounded.People,
-                                    contentDescription = null,
-                                    tint = SurfaceWhite,
-                                    modifier = Modifier.size(18.dp)
-                                )
-                                Text(
-                                    text = "${state.activeChildName} · Kelas ${state.selectedKelas}",
-                                    style = MaterialTheme.typography.labelLarge,
-                                    color = SurfaceWhite,
-                                    maxLines = 1,
-                                    overflow = TextOverflow.Ellipsis
-                                )
-                            }
-
-                            // Marigold stars badge
-                            HahoStickerBadge(
-                                text = "${state.totalStars} Bintang",
-                                fillColor = MarigoldAmber,
-                                icon = Icons.Rounded.Star,
-                                iconTint = InkNavy,
-                                textColor = InkNavy
-                            )
-
-                            // Tappable grade switcher pill
-                            Row(
-                                modifier = Modifier
-                                    .clip(CircleShape)
-                                    .background(CanvasCream, CircleShape)
-                                    .border(HahoTokens.OutlineThin, BorderWarm, CircleShape)
-                                    .clickable(onClick = onChangeGrade)
-                                    .padding(horizontal = 14.dp, vertical = 10.dp)
-                                    .testTag("change_grade_button"),
-                                verticalAlignment = Alignment.CenterVertically,
-                                horizontalArrangement = Arrangement.spacedBy(5.dp)
-                            ) {
-                                Icon(
-                                    imageVector = Icons.Rounded.SwapHoriz,
-                                    contentDescription = stringResource(R.string.home_change_grade),
-                                    tint = InkNavy,
-                                    modifier = Modifier.size(16.dp)
-                                )
-                                Text(
-                                    text = "Kelas",
-                                    style = MaterialTheme.typography.labelMedium,
-                                    color = InkNavy
-                                )
-                            }
-                        }
-
-                        // Sharp solid Jet Black Parent Area pill (Chicago Montessori / Limbus style)
-                        Row(
-                            modifier = Modifier
-                                .clip(CircleShape)
-                                .background(InkBlack, CircleShape)
-                                .clickable(onClick = onOpenParentArea)
-                                .padding(horizontal = 16.dp, vertical = 10.dp)
-                                .testTag("open_parent_area_button"),
-                            verticalAlignment = Alignment.CenterVertically,
-                            horizontalArrangement = Arrangement.spacedBy(6.dp)
-                        ) {
-                            Text(
-                                text = if (hasAppUpdate) "Area Orang Tua · Baru" else "Area Orang Tua",
-                                style = MaterialTheme.typography.labelLarge,
-                                color = SurfaceWhite,
-                                maxLines = 1
-                            )
-                            Icon(
-                                imageVector = Icons.Rounded.Lock,
-                                contentDescription = null,
-                                tint = if (hasAppUpdate) SunnyYellow else SurfaceWhite,
-                                modifier = Modifier.size(16.dp)
-                            )
-                        }
-                    }
-                    FiveColorStripe()
-                }
-
-                Row(
-                    modifier = Modifier
-                        .weight(1f)
-                        .fillMaxWidth()
-                        .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal + WindowInsetsSides.Bottom))
-                        .padding(horizontal = 24.dp, vertical = 16.dp),
-                    horizontalArrangement = Arrangement.spacedBy(20.dp)
-                ) {
-                    RanselSidebar(
-                        state = state,
-                        availableSubjects = availableSubjects,
-                        subjectProgress = subjectProgress,
-                        completedCount = completedInSubject,
-                        totalTopics = allTopicEntries.size,
-                        unlockedStickers = unlockedStickers,
-                        hasAppUpdate = hasAppUpdate,
-                        onOpenProfileSwitcher = { showProfileDialog = true },
-                        onChangeGrade = onChangeGrade,
-                        onOpenParentArea = onOpenParentArea,
-                        onOpenPhonicsStudio = onOpenPhonicsStudio,
-                        onSelectSubject = { subj ->
-                            onSelectSubject(subj)
-                            useAdventureMode = false
-                        },
-                        modifier = Modifier
-                            .width(268.dp)
-                            .fillMaxHeight()
-                            .verticalScroll(rememberScrollState())
-                    )
-
-                    Column(
-                        modifier = Modifier
-                            .weight(1f)
-                            .fillMaxHeight(),
-                        verticalArrangement = Arrangement.spacedBy(12.dp)
-                    ) {
-                        StudyModeToggleRow(
-                            useAdventureMode = useAdventureMode,
-                            onSelectAdventure = { useAdventureMode = it }
-                        )
-                        if (useAdventureMode && state.adventureChapters.isNotEmpty()) {
-                            AdventureMapView(
-                                childName = state.activeChildName,
-                                selectedKelas = state.selectedKelas,
-                                activeFase = state.activeFase,
-                                activeBuddy = state.activePaperBuddy,
-                                chapters = state.adventureChapters,
-                                dueReviewCount = state.dueReviewSkills.size,
-                                onStartStop = onStartAdventureStop,
-                                onSpeakStory = onSpeakAdventureStory,
-                                onStartSpacedReview = onStartSpacedReview,
-                                compactHero = shortScreen,
-                                quickActionStrip = {
-                                    DailyStudioQuickStrip(
-                                        dailyMissionDone = state.dailyMissionCompletedToday,
-                                        dailyStreakDays = state.dailyStreakDays,
-                                        mistakeCount = state.mistakeCount,
-                                        pinnedTopics = state.pinnedTopics,
-                                        onStartDailyMission = onStartDailyMission,
-                                        onStartMistakeReview = onStartMistakeReview,
-                                        onOpenFlashcards = onOpenFlashcards,
-                                        onOpenTracing = onOpenTracing,
-                                        onOpenSpeaking = onOpenSpeaking,
-                                        onOpenScrapbook = onOpenScrapbook,
-                                        onOpenCoPlay = onOpenCoPlay,
-                                        onLaunchPinnedTopic = onLaunchPinnedTopic
-                                    )
-                                },
-                                modifier = Modifier.weight(1f)
-                            )
-                        } else {
-                            SubjectBoard(
-                                state = state,
-                                elements = visibleElements,
-                                visibleEntries = visibleEntries,
-                                hasGradeScopeToggle = hasExactGradeTopics && hasOtherGradeInFase,
-                                decodeStrokes = decodeStrokes,
-                                showHeader = true,
-                                quickActionStrip = {
-                                    Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                                        DailyStudioQuickStrip(
-                                            dailyMissionDone = state.dailyMissionCompletedToday,
-                                            dailyStreakDays = state.dailyStreakDays,
-                                            mistakeCount = state.mistakeCount,
-                                            pinnedTopics = state.pinnedTopics,
-                                            onStartDailyMission = onStartDailyMission,
-                                            onStartMistakeReview = onStartMistakeReview,
-                                            onOpenFlashcards = onOpenFlashcards,
-                                            onOpenTracing = onOpenTracing,
-                                            onOpenSpeaking = onOpenSpeaking,
-                                            onOpenScrapbook = onOpenScrapbook,
-                                            onOpenCoPlay = onOpenCoPlay,
-                                            onLaunchPinnedTopic = onLaunchPinnedTopic
-                                        )
-                                        UlangPintarBanner(
-                                            dueCount = state.dueReviewSkills.size,
-                                            onStartSpacedReview = onStartSpacedReview
-                                        )
-                                        ContextualPhonicsBanner(
-                                            subject = state.activeSubject,
-                                            onOpenPhonics = onOpenPhonicsStudio
-                                        )
-                                    }
-                                },
-                                onSelectElement = onSelectElement,
-                                onToggleShowAllFase = onToggleShowAllFase,
-                                onStartTopic = onStartTopic,
-                                modifier = Modifier.weight(1f)
-                            )
-                        }
-                    }
-                }
-            }
-        } else {
-            // Return smoothly to Belajar tab on Android Back when viewing Mapel or Stiker
-            BackHandler(enabled = mobileTab != 0) {
-                mobileTab = 0
-            }
-
             Column(modifier = Modifier.fillMaxSize()) {
-                Box(
-                    modifier = Modifier
-                        .weight(1f)
-                        .fillMaxWidth()
-                        .windowInsetsPadding(WindowInsets.statusBars)
-                        .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal))
-                ) {
-                    when (mobileTab) {
-                        0 -> {
-                            Column(
-                                modifier = Modifier.fillMaxSize(),
-                                verticalArrangement = Arrangement.spacedBy(8.dp)
-                            ) {
-                                MobileStudyHeader(
-                                    state = state,
-                                    onOpenProfileSwitcher = { showProfileDialog = true },
-                                    onChangeGrade = onChangeGrade,
-                                    onOpenSubjectsTab = { mobileTab = 1 }
-                                )
-
-                                StudyModeToggleRow(
-                                    useAdventureMode = useAdventureMode,
-                                    onSelectAdventure = { useAdventureMode = it },
-                                    modifier = Modifier.padding(horizontal = 14.dp)
-                                )
-
-                                if (useAdventureMode && state.adventureChapters.isNotEmpty()) {
-                                    AdventureMapView(
-                                        childName = state.activeChildName,
-                                        selectedKelas = state.selectedKelas,
-                                        activeFase = state.activeFase,
-                                        activeBuddy = state.activePaperBuddy,
-                                        chapters = state.adventureChapters,
-                                        dueReviewCount = state.dueReviewSkills.size,
-                                        onStartStop = onStartAdventureStop,
-                                        onSpeakStory = onSpeakAdventureStory,
-                                        onStartSpacedReview = onStartSpacedReview,
-                                        compactHero = shortScreen,
-                                        quickActionStrip = {
-                                            DailyStudioQuickStrip(
-                                                dailyMissionDone = state.dailyMissionCompletedToday,
-                                                dailyStreakDays = state.dailyStreakDays,
-                                                mistakeCount = state.mistakeCount,
-                                                onStartDailyMission = onStartDailyMission,
-                                                onStartMistakeReview = onStartMistakeReview,
-                                                onOpenFlashcards = onOpenFlashcards
-                                            )
-                                        },
-                                        modifier = Modifier
-                                            .weight(1f)
-                                            .padding(horizontal = 14.dp)
-                                    )
-                                } else {
-                                    SubjectBoard(
-                                        state = state,
-                                        elements = visibleElements,
-                                        visibleEntries = visibleEntries,
-                                        hasGradeScopeToggle = hasExactGradeTopics && hasOtherGradeInFase,
-                                        decodeStrokes = decodeStrokes,
-                                        showHeader = false,
-                                        quickActionStrip = {
-                                            Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                                                DailyStudioQuickStrip(
-                                                    dailyMissionDone = state.dailyMissionCompletedToday,
-                                                    dailyStreakDays = state.dailyStreakDays,
-                                                    mistakeCount = state.mistakeCount,
-                                                    pinnedTopics = state.pinnedTopics,
-                                                    onStartDailyMission = onStartDailyMission,
-                                                    onStartMistakeReview = onStartMistakeReview,
-                                                    onOpenFlashcards = onOpenFlashcards,
-                                                    onOpenTracing = onOpenTracing,
-                                                    onOpenSpeaking = onOpenSpeaking,
-                                                    onOpenScrapbook = onOpenScrapbook,
-                                                    onOpenCoPlay = onOpenCoPlay,
-                                                    onLaunchPinnedTopic = onLaunchPinnedTopic
-                                                )
-                                                UlangPintarBanner(
-                                                    dueCount = state.dueReviewSkills.size,
-                                                    onStartSpacedReview = onStartSpacedReview
-                                                )
-                                                ContextualPhonicsBanner(
-                                                    subject = state.activeSubject,
-                                                    onOpenPhonics = onOpenPhonicsStudio
-                                                )
-                                            }
-                                        },
-                                        resumeHero = recommendedResumeEntry?.let { entry ->
-                                            {
-                                                ResumeLearningHeroCard(
-                                                    subject = state.activeSubject,
-                                                    topic = entry.topic,
-                                                    elementName = entry.elementName,
-                                                    isCompleted = (state.progressByTopic[entry.topic.id]?.starsEarned ?: 0) > 0,
-                                                    subjectProgress = subjectProgress,
-                                                    completedCount = completedInSubject,
-                                                    totalTopics = allTopicEntries.size,
-                                                    onResumeClick = {
-                                                        onStartTopic(entry.topic, entry.elementId, entry.elementName)
-                                                    }
-                                                )
-                                            }
-                                        },
-                                        onSelectElement = onSelectElement,
-                                        onToggleShowAllFase = onToggleShowAllFase,
-                                        onStartTopic = onStartTopic,
-                                        modifier = Modifier
-                                            .weight(1f)
-                                            .padding(horizontal = 14.dp)
-                                    )
-                                }
-                            }
-                        }
-
-                        1 -> {
-                            MobileSubjectGridHub(
-                                state = state,
-                                availableSubjects = availableSubjects,
-                                onSelectSubjectAndOpen = { subject ->
-                                    onSelectSubject(subject)
-                                    useAdventureMode = false
-                                    mobileTab = 0
-                                },
-                                onOpenPhonicsStudio = onOpenPhonicsStudio,
-                                onChangeGrade = onChangeGrade
-                            )
-                        }
-
-                        else -> {
-                            MobileStickerAndPortfolioHub(
-                                state = state,
-                                unlockedStickerTitles = unlockedStickers.toSet(),
-                                decodeStrokes = decodeStrokes,
-                                onGoToSeniRupa = {
-                                    onSelectSubject(SubjectKey.SENI)
-                                    useAdventureMode = false
-                                    mobileTab = 0
-                                }
-                            )
-                        }
-                    }
-                }
-
-                MobileBottomNavBar(
-                    selectedTab = mobileTab,
-                    hasUpdateBadge = hasAppUpdate,
-                    onSelectTab = { mobileTab = it },
+                // Slim, calm 2-zone Top Bar (identical on Tablet & Phone)
+                SchoolbagTopBar(
+                    state = state,
+                    hasAppUpdate = hasAppUpdate,
+                    compactWidth = compactTopBar,
+                    onOpenProfileSwitcher = { showProfileDialog = true },
                     onOpenParentArea = onOpenParentArea
                 )
+
+                val roomContent: @Composable (Modifier) -> Unit = { contentMod ->
+                    Box(modifier = contentMod) {
+                        when (activeRoom) {
+                            SchoolbagRoom.TODAY -> {
+                                if (viewingAdventureMap && state.adventureChapters.isNotEmpty()) {
+                                    Column(modifier = Modifier.fillMaxSize()) {
+                                        SubjectTopicDetailHeader(
+                                            subjectTitle = "Peta Misi Nusantara",
+                                            accentColor = PastelMint,
+                                            onAccentColor = InkNavy,
+                                            onBackToSubjects = { viewingAdventureMap = false }
+                                        )
+                                        AdventureMapView(
+                                            childName = state.activeChildName,
+                                            selectedKelas = state.selectedKelas,
+                                            activeFase = state.activeFase,
+                                            activeBuddy = state.activePaperBuddy,
+                                            chapters = state.adventureChapters,
+                                            dueReviewCount = 0,
+                                            onStartStop = onStartAdventureStop,
+                                            onSpeakStory = onSpeakAdventureStory,
+                                            onStartSpacedReview = onStartSpacedReview,
+                                            compactHero = shortScreen,
+                                            modifier = Modifier
+                                                .weight(1f)
+                                                .padding(horizontal = 16.dp)
+                                        )
+                                    }
+                                } else {
+                                    TodayRoom(
+                                        state = state,
+                                        isWide = isTabletLandscape,
+                                        unlockedStickerCount = unlockedStickers.size,
+                                        onStartDailyMission = onStartDailyMission,
+                                        onStartMistakeReview = onStartMistakeReview,
+                                        onStartSpacedReview = onStartSpacedReview,
+                                        onLaunchPinnedTopic = onLaunchPinnedTopic,
+                                        onStartAdventureStop = onStartAdventureStop,
+                                        onOpenAdventureMap = { viewingAdventureMap = true },
+                                        onGoToMyStuff = { activeRoom = SchoolbagRoom.MY_STUFF }
+                                    )
+                                }
+                            }
+
+                            SchoolbagRoom.SUBJECTS -> {
+                                if (!viewingSubjectDetail) {
+                                    SubjectsGridRoom(
+                                        state = state,
+                                        availableSubjects = availableSubjects,
+                                        isWide = isTabletLandscape,
+                                        onOpenSubject = { subj ->
+                                            onSelectSubject(subj)
+                                            viewingSubjectDetail = true
+                                        }
+                                    )
+                                } else {
+                                    Column(modifier = Modifier.fillMaxSize()) {
+                                        SubjectTopicDetailHeader(
+                                            subjectTitle = state.activeSubject.displayLabelFor(state.activeFase),
+                                            accentColor = subjectAccentColor(state.activeSubject),
+                                            onAccentColor = subjectOnAccentColor(state.activeSubject),
+                                            onBackToSubjects = { viewingSubjectDetail = false }
+                                        )
+                                        SubjectBoard(
+                                            state = state,
+                                            elements = visibleElements,
+                                            visibleEntries = visibleEntries,
+                                            hasGradeScopeToggle = hasExactGradeTopics && hasOtherGradeInFase,
+                                            decodeStrokes = decodeStrokes,
+                                            showHeader = false,
+                                            quickActionStrip = null,
+                                            resumeHero = null,
+                                            onSelectElement = onSelectElement,
+                                            onToggleShowAllFase = onToggleShowAllFase,
+                                            onStartTopic = onStartTopic,
+                                            modifier = Modifier
+                                                .weight(1f)
+                                                .padding(horizontal = if (isTabletLandscape) 20.dp else 14.dp)
+                                        )
+                                    }
+                                }
+                            }
+
+                            SchoolbagRoom.STUDIO -> {
+                                StudioRoom(
+                                    isWide = isTabletLandscape,
+                                    onOpenFlashcards = onOpenFlashcards,
+                                    onOpenTracing = onOpenTracing,
+                                    onOpenVoiceStudio = onOpenSpeaking,
+                                    onOpenCoPlay = onOpenCoPlay
+                                )
+                            }
+
+                            SchoolbagRoom.MY_STUFF -> {
+                                MyStuffRoom(
+                                    state = state,
+                                    unlockedStickers = unlockedStickers.toSet(),
+                                    decodeStrokes = decodeStrokes,
+                                    isWide = isTabletLandscape,
+                                    onOpenScrapbook = onOpenScrapbook,
+                                    onGoToSeniRupa = {
+                                        onSelectSubject(SubjectKey.SENI)
+                                        activeRoom = SchoolbagRoom.SUBJECTS
+                                        viewingSubjectDetail = true
+                                    }
+                                )
+                            }
+                        }
+                    }
+                }
+
+                if (isTabletLandscape) {
+                    Row(
+                        modifier = Modifier
+                            .weight(1f)
+                            .fillMaxWidth()
+                            .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal + WindowInsetsSides.Bottom))
+                    ) {
+                        SchoolbagSideRail(
+                            activeRoom = activeRoom,
+                            onSelectRoom = { room ->
+                                activeRoom = room
+                                viewingSubjectDetail = false
+                                viewingAdventureMap = false
+                            }
+                        )
+                        roomContent(Modifier.weight(1f).fillMaxHeight())
+                    }
+                } else {
+                    roomContent(
+                        Modifier
+                            .weight(1f)
+                            .fillMaxWidth()
+                            .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal))
+                    )
+                    SchoolbagBottomBar(
+                        activeRoom = activeRoom,
+                        onSelectRoom = { room ->
+                            activeRoom = room
+                            viewingSubjectDetail = false
+                            viewingAdventureMap = false
+                        }
+                    )
+                }
             }
-        }
         }
 
         if (!state.errorMessage.isNullOrBlank()) {

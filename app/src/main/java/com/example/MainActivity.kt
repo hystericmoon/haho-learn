@@ -413,7 +413,8 @@ internal fun HahoAppContent(
                     onSpeechResult = viewModel::onPhonicsSpeechResult,
                     onMarkSelfPracticed = viewModel::markPhonicsSelfPracticed,
                     onNextCard = viewModel::nextPhonicsCard,
-                    onReplay = viewModel::replayPhonics
+                    onReplay = viewModel::replayPhonics,
+                    onSwitchToSpeaking = viewModel::openSpeaking
                 )
             }
 
@@ -441,7 +442,10 @@ internal fun HahoAppContent(
                     bainaYadaikEnabled = homeState.bainaYadaikEnabled,
                     onExit = viewModel::exitActivity,
                     onSpeakModel = viewModel::speakSpeakingPhrase,
-                    onCompletedTrack = viewModel::awardStudioStar
+                    onCompletedTrack = viewModel::awardStudioStar,
+                    onSwitchToPhonics = {
+                        viewModel.openPhonicsStudio(com.example.data.PhonicsMode.INDONESIAN_SYLLABLES)
+                    }
                 )
             }
 

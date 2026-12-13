@@ -1,9 +1,9 @@
 {
-  "latest_version_code": 14,
-  "latest_version_name": "1.12",
-  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.12/haho-learn-v1.12.apk",
+  "latest_version_code": 15,
+  "latest_version_name": "1.13",
+  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.13/haho-learn-v1.13.apk",
   "store_url": "https://github.com/hystericmoon/haho-learn/releases/latest",
-  "release_notes": "Pembaruan v1.12: semua 39 topik tipis kini lengkap 20 soal dengan ratusan gambar tanpa wajah, cerita Bahasa Inggris Kelas 1–6, kisah adab PAI, percobaan mini IPAS, Misi Harian 5 Menit, Kertas Coret-Coret, Belajar Dulu, Kartu Hafalan, Latihan Menulis & Hijaiyah, Ucap & Rekam, Buku Stempel, Kartu Belajar Bareng, serta cetak Lembar Latihan dan Sertifikat Anak.",
+  "release_notes": "Pembaruan v1.13: tampilan baru Ransel 4 Ruang (Hari Ini, Pelajaran, Studio, Karyaku) yang jauh lebih tenang, rapi, dan mudah dipindai anak di tablet maupun ponsel, dengan studio Eja & Rekam yang terpadu.",
   "content_version": 1,
   "content_files": []
 }

@@ -107,6 +107,7 @@ fun PhonicsScreen(
     onMarkSelfPracticed: () -> Unit,
     onNextCard: () -> Unit,
     onReplay: () -> Unit,
+    onSwitchToSpeaking: (() -> Unit)? = null,
     modifier: Modifier = Modifier
 ) {
     BackHandler(onBack = onExit)
@@ -339,6 +340,34 @@ fun PhonicsScreen(
                             fillColor = KomoGreen,
                             height = 12.dp,
                             label = "${state.currentIndex + 1}/${state.cards.size}"
+                        )
+                    }
+                }
+
+                if (onSwitchToSpeaking != null) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        HahoButton(
+                            text = "Ucap & Rekam",
+                            onClick = onSwitchToSpeaking,
+                            fillColor = PaperWarm,
+                            textColor = InkPurple,
+                            shadowSize = HahoTokens.ShadowSmall,
+                            contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+                            modifier = Modifier
+                                .weight(1f)
+                                .testTag("switch_to_speaking_tab")
+                        )
+                        HahoButton(
+                            text = "Eja Suku Kata",
+                            onClick = {},
+                            fillColor = InkPurple,
+                            textColor = SurfaceWhite,
+                            shadowSize = HahoTokens.ShadowSmall,
+                            contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+                            modifier = Modifier.weight(1f)
                         )
                     }
                 }
