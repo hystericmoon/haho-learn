@@ -6,6 +6,8 @@ import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -21,6 +23,7 @@ import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
@@ -41,8 +44,11 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -59,22 +65,21 @@ import com.example.ui.components.HahoTile
 import com.example.ui.components.KomoMascot
 import com.example.ui.components.KomoPose
 import com.example.ui.components.ScriptText
+import com.example.ui.theme.AquaPrimary
+import com.example.ui.theme.BorderWarm
 import com.example.ui.theme.CanvasCream
 import com.example.ui.theme.HahoTokens
 import com.example.ui.theme.InkBlack
+import com.example.ui.theme.InkMuted
 import com.example.ui.theme.InkNavy
 import com.example.ui.theme.InkPurple
 import com.example.ui.theme.InkPurpleMuted
 import com.example.ui.theme.KomoGreen
-import com.example.ui.theme.KomoOrange
 import com.example.ui.theme.MarigoldAmber
 import com.example.ui.theme.PaperWarm
-import com.example.ui.theme.PastelButter
-import com.example.ui.theme.PastelLilac
 import com.example.ui.theme.PastelMint
 import com.example.ui.theme.PastelPeach
-import com.example.ui.theme.PastelSky
-import com.example.ui.theme.PeriwinkleBlue
+import com.example.ui.theme.SunnyYellow
 import com.example.ui.theme.SurfaceWhite
 import com.example.ui.theme.TerracottaCoral
 
@@ -164,7 +169,7 @@ fun SpeakingPracticeScreen(
     Box(
         modifier = modifier
             .fillMaxSize()
-            .background(SurfaceWhite)
+            .background(CanvasCream)
             .windowInsetsPadding(WindowInsets.safeDrawing)
             .testTag("speaking_practice_screen"),
         contentAlignment = Alignment.TopCenter
@@ -173,7 +178,7 @@ fun SpeakingPracticeScreen(
             modifier = Modifier
                 .widthIn(max = 840.dp)
                 .fillMaxSize()
-                .padding(horizontal = 18.dp, vertical = 14.dp),
+                .padding(horizontal = 16.dp, vertical = 12.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp)
         ) {
             // Top bar
@@ -184,7 +189,7 @@ fun SpeakingPracticeScreen(
             ) {
                 HahoIconButton(
                     icon = Icons.AutoMirrored.Rounded.ArrowBack,
-                    contentDescription = "Kembali ke Beranda",
+                    contentDescription = "Kembali ke Studio",
                     onClick = {
                         recorder.clearRecording()
                         onExit()
@@ -196,50 +201,70 @@ fun SpeakingPracticeScreen(
                 Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                     Text(
                         text = "Eja & Rekam",
-                        style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.Bold),
+                        style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
                         color = InkNavy
                     )
                     HahoProgressBar(
                         progress = (currentIdx + 1).toFloat() / phrases.size.coerceAtLeast(1),
-                        fillColor = KomoGreen,
+                        fillColor = AquaPrimary,
+                        trackColor = SurfaceWhite,
                         height = 10.dp,
                         label = "Kalimat ${currentIdx + 1}/${phrases.size}"
                     )
                 }
             }
 
+            // Sleek unified 2-tab capsule switcher (matching Karyaku!)
             if (onSwitchToPhonics != null) {
                 Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .background(SurfaceWhite, CircleShape)
+                        .border(HahoTokens.OutlineThin, BorderWarm, CircleShape)
+                        .padding(4.dp),
+                    horizontalArrangement = Arrangement.spacedBy(6.dp)
                 ) {
-                    HahoButton(
-                        text = "Ucap & Rekam",
-                        onClick = {},
-                        fillColor = InkBlack,
-                        textColor = SurfaceWhite,
-                        shadowSize = HahoTokens.ShadowSmall,
-                        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
-                        modifier = Modifier.weight(1f)
-                    )
-                    HahoButton(
-                        text = "Eja Suku Kata",
-                        onClick = {
-                            recorder.clearRecording()
-                            onSwitchToPhonics()
-                        },
-                        fillColor = PaperWarm,
-                        textColor = InkNavy,
-                        shadowSize = HahoTokens.ShadowSmall,
-                        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+                    Box(
                         modifier = Modifier
                             .weight(1f)
-                            .testTag("switch_to_phonics_tab")
-                    )
+                            .heightIn(min = HahoTokens.TouchTargetMin)
+                            .clip(CircleShape)
+                            .background(InkBlack, CircleShape)
+                            .padding(vertical = 10.dp),
+                        contentAlignment = Alignment.Center
+                    ) {
+                        Text(
+                            text = "Ucap & Rekam",
+                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
+                            color = SurfaceWhite,
+                            maxLines = 1
+                        )
+                    }
+                    Box(
+                        modifier = Modifier
+                            .weight(1f)
+                            .heightIn(min = HahoTokens.TouchTargetMin)
+                            .clip(CircleShape)
+                            .background(Color.Transparent, CircleShape)
+                            .clickable(role = Role.Tab) {
+                                recorder.clearRecording()
+                                onSwitchToPhonics()
+                            }
+                            .padding(vertical = 10.dp)
+                            .testTag("switch_to_phonics_tab"),
+                        contentAlignment = Alignment.Center
+                    ) {
+                        Text(
+                            text = "Eja Suku Kata",
+                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
+                            color = InkNavy,
+                            maxLines = 1
+                        )
+                    }
                 }
             }
 
-            // Track selector
+            // Harmonized language track pills
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
@@ -248,11 +273,6 @@ fun SpeakingPracticeScreen(
             ) {
                 tracks.forEach { track ->
                     val active = track == selectedTrack
-                    val fill = when (track) {
-                        SpeakingTrack.ARABIC -> PastelLilac
-                        SpeakingTrack.ENGLISH -> PastelSky
-                        SpeakingTrack.INDONESIAN -> PastelMint
-                    }
                     HahoButton(
                         text = track.label,
                         onClick = {
@@ -261,10 +281,10 @@ fun SpeakingPracticeScreen(
                             isPlayingMine = false
                             selectedTrack = track
                         },
-                        fillColor = if (active) PeriwinkleBlue else fill,
+                        fillColor = if (active) InkNavy else SurfaceWhite,
                         textColor = if (active) SurfaceWhite else InkNavy,
-                        shadowSize = HahoTokens.ShadowSmall,
-                        contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp)
+                        shadowSize = if (active) 0.dp else HahoTokens.ShadowSmall,
+                        contentPadding = PaddingValues(horizontal = 16.dp, vertical = 10.dp)
                     )
                 }
             }
@@ -278,7 +298,7 @@ fun SpeakingPracticeScreen(
                 verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {
                 HahoTile(
-                    fillColor = CanvasCream,
+                    fillColor = SurfaceWhite,
                     borderColor = InkNavy,
                     cornerRadius = HahoTokens.RadiusLarge,
                     shadowSize = HahoTokens.ShadowMedium,
@@ -290,7 +310,7 @@ fun SpeakingPracticeScreen(
                         horizontalAlignment = Alignment.CenterHorizontally,
                         verticalArrangement = Arrangement.spacedBy(10.dp)
                     ) {
-                        HahoStickerBadge(text = selectedTrack.label, fillColor = PastelButter)
+                        HahoStickerBadge(text = selectedTrack.label, fillColor = SunnyYellow, textColor = InkNavy)
 
                         ScriptText(
                             text = phrase.text,
@@ -301,8 +321,8 @@ fun SpeakingPracticeScreen(
                         if (phrase.transliteration.isNotBlank()) {
                             Text(
                                 text = phrase.transliteration,
-                                style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.SemiBold),
-                                color = PeriwinkleBlue,
+                                style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
+                                color = InkMuted,
                                 textAlign = TextAlign.Center
                             )
                         }
@@ -316,9 +336,9 @@ fun SpeakingPracticeScreen(
 
                         HahoTile(
                             fillColor = PaperWarm,
-                            borderColor = InkPurple,
+                            borderColor = BorderWarm,
                             cornerRadius = HahoTokens.RadiusMedium,
-                            shadowSize = HahoTokens.ShadowSmall,
+                            shadowSize = 0.dp,
                             contentPadding = PaddingValues(12.dp),
                             modifier = Modifier.fillMaxWidth()
                         ) {
@@ -326,7 +346,7 @@ fun SpeakingPracticeScreen(
                                 verticalAlignment = Alignment.CenterVertically,
                                 horizontalArrangement = Arrangement.spacedBy(10.dp)
                             ) {
-                                KomoMascot(pose = KomoPose.WAVING, size = 40.dp, animate = false)
+                                KomoMascot(pose = KomoPose.WAVING, size = 38.dp, animate = false)
                                 Text(
                                     text = phrase.tip,
                                     style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.SemiBold),
@@ -338,7 +358,7 @@ fun SpeakingPracticeScreen(
                     }
                 }
 
-                // 3 clear speaking actions
+                // 2 crisp primary practice actions (harmonized Sunny Yellow + Soft Peach/Coral)
                 Row(
                     modifier = Modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.spacedBy(10.dp)
@@ -346,12 +366,12 @@ fun SpeakingPracticeScreen(
                     HahoButton(
                         text = "Dengar Contoh",
                         onClick = { onSpeakModel(phrase) },
-                        fillColor = MarigoldAmber,
+                        fillColor = SunnyYellow,
                         textColor = InkNavy,
                         leadingIcon = Icons.AutoMirrored.Rounded.VolumeUp,
                         modifier = Modifier
                             .weight(1f)
-                            .heightIn(min = 60.dp)
+                            .heightIn(min = 58.dp)
                             .testTag("speaking_listen_btn")
                     )
                     HahoButton(
@@ -362,7 +382,7 @@ fun SpeakingPracticeScreen(
                         leadingIcon = if (isRecording) Icons.Rounded.Stop else Icons.Rounded.Mic,
                         modifier = Modifier
                             .weight(1f)
-                            .heightIn(min = 60.dp)
+                            .heightIn(min = 58.dp)
                             .testTag("speaking_record_btn")
                     )
                 }
@@ -410,12 +430,12 @@ fun SpeakingPracticeScreen(
                         currentIdx++
                     }
                 },
-                fillColor = KomoGreen,
+                fillColor = if (hasRecording) KomoGreen else InkBlack,
                 textColor = SurfaceWhite,
                 leadingIcon = if (currentIdx == phrases.lastIndex) Icons.Rounded.Check else Icons.AutoMirrored.Rounded.ArrowForward,
                 modifier = Modifier
                     .fillMaxWidth()
-                    .heightIn(min = 60.dp)
+                    .heightIn(min = 58.dp)
                     .testTag("speaking_next_btn")
             )
         }

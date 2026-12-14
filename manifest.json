@@ -1,9 +1,9 @@
 {
-  "latest_version_code": 15,
-  "latest_version_name": "1.13",
-  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.13/haho-learn-v1.13.apk",
+  "latest_version_code": 16,
+  "latest_version_name": "1.14",
+  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.14/haho-learn-v1.14.apk",
   "store_url": "https://github.com/hystericmoon/haho-learn/releases/latest",
-  "release_notes": "Pembaruan v1.13: tampilan baru Ransel 4 Ruang (Hari Ini, Pelajaran, Studio, Karyaku) yang jauh lebih tenang, rapi, dan mudah dipindai anak di tablet maupun ponsel, dengan studio Eja & Rekam yang terpadu.",
+  "release_notes": "Pembaruan v1.14: 24 stiker ilustrasi Nusantara baru, Papan Stiker dengan pilihan latar pemandangan, Peta Misi yang lebih rapi, serta penyempurnaan Studio Menulis, Belajar Bareng, Kartu Hafalan, dan Eja & Rekam.",
   "content_version": 1,
   "content_files": []
 }

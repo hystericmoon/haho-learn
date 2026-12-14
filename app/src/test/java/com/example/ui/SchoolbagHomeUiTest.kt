@@ -8,15 +8,27 @@ import androidx.activity.compose.setContent
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.createEmptyComposeRule
 import androidx.compose.ui.test.onNodeWithTag
+import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.test.core.app.ActivityScenario
 import com.example.data.AdventureChapter
 import com.example.data.AdventureStop
 import com.example.data.AdventureStopStatus
+import com.example.data.FlashcardDeckCatalog
+import com.example.data.PhonicsMode
+import com.example.data.ScrapbookPlacement
 import com.example.data.SubjectKey
+import com.example.data.TracingCategory
+import com.example.data.local.TopicProgressEntity
 import com.example.data.model.CurriculumSkill
 import com.example.data.model.CurriculumTopic
+import com.example.ui.screens.CoPlayScreen
+import com.example.ui.screens.FlashcardScreen
 import com.example.ui.screens.HomeScreen
+import com.example.ui.screens.PhonicsScreen
+import com.example.ui.screens.ScrapbookScreen
+import com.example.ui.screens.SpeakingPracticeScreen
+import com.example.ui.screens.TracingScreen
 import com.example.ui.theme.HahoLearnTheme
 import org.junit.Rule
 import org.junit.Test
@@ -50,7 +62,7 @@ class SchoolbagHomeUiTest {
             skills = listOf(CurriculumSkill("s1", "Membilang", "drill")),
             itemsFile = "items/mat-A-bil-01.json"
         )
-        val stop = AdventureStop(
+        val stopDone = AdventureStop(
             stepNumber = 1,
             chapterIndex = 0,
             landmarkName = "Beranda Rumah",
@@ -61,25 +73,58 @@ class SchoolbagHomeUiTest {
             topic = sampleTopic,
             elementId = "mat-A-bilangan",
             elementName = "Bilangan",
+            status = AdventureStopStatus.COMPLETED,
+            starsEarned = 2
+        )
+        val stop2 = AdventureStop(
+            stepNumber = 2,
+            chapterIndex = 0,
+            landmarkName = "Kebun Mangga",
+            storyPrompt = "Di Kebun Mangga, Aisyah membuka buku catatan ilmu. Ayo baca dan pahami misi ini!",
+            storyParts = listOf("Ayo baca dan pahami misi ini"),
+            rewardHint = "1 Bintang",
+            subject = SubjectKey.BINDONESIA,
+            topic = sampleTopic.copy(id = "bin-A-01", title = "Huruf Vokal, Konsonan & Suku Kata"),
+            elementId = "bin-A-membaca",
+            elementName = "Membaca",
             status = AdventureStopStatus.CURRENT,
+            starsEarned = 0
+        )
+        val stop3 = AdventureStop(
+            stepNumber = 3,
+            chapterIndex = 0,
+            landmarkName = "Taman Baca",
+            storyPrompt = "Lanjut belajar berikutnya.",
+            storyParts = listOf("Lanjut belajar berikutnya"),
+            rewardHint = "1 Bintang",
+            subject = SubjectKey.PANCASILA,
+            topic = sampleTopic.copy(id = "pan-A-01", title = "Aturan di Rumah"),
+            elementId = "pan-A-uud",
+            elementName = "UUD",
+            status = AdventureStopStatus.LOCKED,
             starsEarned = 0
         )
         val chapter = AdventureChapter(
             index = 0,
-            title = "Bab 1 • Serambi Ilmu",
-            subtitle = "Mulai menuntut ilmu",
+            title = "Bab 1 • Serambi Ilmu & Kebun Mangga",
+            subtitle = "Ucapkan Bismillah! Mulai perjalanan belajarmu.",
             colorKey = "mint",
             treasureName = "Lencana Pencari Ilmu",
-            stops = listOf(stop)
+            stops = listOf(stopDone, stop2, stop3)
         )
         return HomeUiState(
             screen = AppScreen.HOME,
-            activeChildName = "Zaid",
+            activeChildName = "Hamid",
             selectedKelas = 1,
             activeFase = "A",
-            totalStars = 14,
-            dailyStreakDays = 3,
-            mistakeCount = 2,
+            totalStars = 5,
+            dailyStreakDays = 0,
+            mistakeCount = 0,
+            progressByTopic = mapOf(
+                "t1" to TopicProgressEntity(1, "t1", "matematika", "A", "e1", 10, 10, 3, 1, "Rendang", 1L),
+                "t2" to TopicProgressEntity(1, "t2", "bindonesia", "A", "e2", 10, 10, 2, 1, "Danau Toba", 1L),
+                "t3" to TopicProgressEntity(1, "t3", "pancasila", "A", "e3", 10, 10, 3, 1, "Komodo", 1L)
+            ),
             subjectProgressMap = mapOf(
                 SubjectKey.MATEMATIKA to (3 to 7),
                 SubjectKey.BINDONESIA to (2 to 6),
@@ -179,5 +224,152 @@ class SchoolbagHomeUiTest {
     @Test
     fun schoolbagFourRoomsWorkOnPhone() {
         verifyAllFourRooms("+w390dp-h844dp-port-xhdpi", "phone")
+    }
+
+    @Test
+    fun fixedScreensShowLabelsStickersAndCleanMapOnPhone() {
+        RuntimeEnvironment.setQualifiers("+w390dp-h844dp-port-xhdpi")
+        val state = sampleHomeState()
+        val scenario = ActivityScenario.launch(ComponentActivity::class.java)
+        try {
+            // 1. Peta Misi + Stiker & Karya inside HomeScreen
+            scenario.onActivity { act ->
+                act.setContent {
+                    HahoLearnTheme {
+                        HomeScreen(
+                            state = state,
+                            decodeStrokes = { emptyList() },
+                            onChangeGrade = {},
+                            onOpenParentArea = {},
+                            onSelectSubject = {},
+                            onSelectElement = {},
+                            onToggleShowAllFase = {},
+                            onStartTopic = { _, _, _ -> },
+                            onStartAdventureStop = {},
+                            onSpeakAdventureStory = {},
+                            onStartSpacedReview = {},
+                            onOpenPhonicsStudio = {},
+                            onSwitchChild = {},
+                            onCreateChild = { _, _, _, _, _ -> },
+                            onDeleteChild = {}
+                        )
+                    }
+                }
+            }
+            idle()
+            composeRule.onNodeWithTag("open_adventure_map_pill").performClick()
+            idle()
+            composeRule.onNodeWithTag("adventure_play_active_button").assertIsDisplayed()
+            dumpPngIfRequested(scenario, "phone-5-petamisi")
+
+            composeRule.onNodeWithTag("schoolbag_nav_mystuff").performClick()
+            idle()
+            composeRule.onNodeWithText("Stiker & Karya").performClick()
+            idle()
+            composeRule.onNodeWithTag("sticker_card_st_pinisi").assertIsDisplayed()
+            composeRule.onNodeWithText("Perahu Pinisi").assertIsDisplayed()
+            dumpPngIfRequested(scenario, "phone-6-stickers")
+
+            // 2. Papan Stiker (ScrapbookScreen) — verify scene pill labels are visible
+            scenario.onActivity { act ->
+                act.setContent {
+                    HahoLearnTheme {
+                        ScrapbookScreen(
+                            totalStars = 5,
+                            selectedSceneId = "kebun",
+                            placements = listOf(
+                                ScrapbookPlacement("perahu_origami", 0.30f, 0.62f),
+                                ScrapbookPlacement("bintang_geometri", 0.72f, 0.34f)
+                            ),
+                            onSelectScene = {},
+                            onUpdatePlacements = {},
+                            onExit = {}
+                        )
+                    }
+                }
+            }
+            idle()
+            composeRule.onNodeWithText("Sawah").assertIsDisplayed()
+            composeRule.onNodeWithText("Pantai").assertIsDisplayed()
+            composeRule.onNodeWithText("Kelas").assertIsDisplayed()
+            composeRule.onNodeWithText("Pulau").assertIsDisplayed()
+            dumpPngIfRequested(scenario, "phone-7-scrapbook")
+
+            // 3. Kartu Hafalan (FlashcardScreen) — verify deck pill labels are visible
+            val decks = FlashcardDeckCatalog.decksFor(kelas = 1, arabicEnabled = true, bainaYadaikEnabled = false)
+            scenario.onActivity { act ->
+                act.setContent {
+                    HahoLearnTheme {
+                        FlashcardScreen(
+                            decks = decks,
+                            onExit = {},
+                            onSpeakCard = {},
+                            onDeckMastered = {}
+                        )
+                    }
+                }
+            }
+            idle()
+            composeRule.onNodeWithText(decks.first().title).assertIsDisplayed()
+            if (decks.size > 1) {
+                composeRule.onNodeWithText(decks[1].title).assertIsDisplayed()
+            }
+            dumpPngIfRequested(scenario, "phone-8-flashcards")
+
+            // 4. Studio: TracingScreen
+            scenario.onActivity { act ->
+                act.setContent {
+                    HahoLearnTheme {
+                        TracingScreen(
+                            initialCategory = TracingCategory.LETTERS,
+                            onExit = {},
+                            onSpeakCharacter = {},
+                            onTraceCompleted = {}
+                        )
+                    }
+                }
+            }
+            idle()
+            composeRule.onNodeWithTag("tracing_screen").assertIsDisplayed()
+            dumpPngIfRequested(scenario, "phone-9-tracing")
+
+            // 5. Studio: SpeakingPracticeScreen
+            scenario.onActivity { act ->
+                act.setContent {
+                    HahoLearnTheme {
+                        SpeakingPracticeScreen(
+                            kelas = 1,
+                            arabicEnabled = true,
+                            bainaYadaikEnabled = false,
+                            onExit = {},
+                            onSpeakModel = {},
+                            onCompletedTrack = {},
+                            onSwitchToPhonics = {}
+                        )
+                    }
+                }
+            }
+            idle()
+            composeRule.onNodeWithTag("speaking_practice_screen").assertIsDisplayed()
+            dumpPngIfRequested(scenario, "phone-10-speaking")
+
+            // 6. Studio: CoPlayScreen
+            scenario.onActivity { act ->
+                act.setContent {
+                    HahoLearnTheme {
+                        CoPlayScreen(
+                            childName = "Hamid",
+                            onSpeakText = {},
+                            onExit = {}
+                        )
+                    }
+                }
+            }
+            idle()
+            composeRule.onNodeWithTag("coplay_screen").assertIsDisplayed()
+            dumpPngIfRequested(scenario, "phone-11-coplay")
+        } finally {
+            scenario.close()
+        }
     }
 }

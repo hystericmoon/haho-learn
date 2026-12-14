@@ -12,6 +12,7 @@ import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -59,8 +60,11 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -77,8 +81,11 @@ import com.example.ui.components.KomoPose
 import com.example.ui.components.PaperBuddy
 import com.example.ui.components.PaperCraftBuddy
 import com.example.ui.components.notebookDotBackground
+import com.example.ui.theme.BorderWarm
 import com.example.ui.theme.FeedbackCorrectBg
 import com.example.ui.theme.HahoTokens
+import com.example.ui.theme.InkBlack
+import com.example.ui.theme.InkNavy
 import com.example.ui.theme.InkPurple
 import com.example.ui.theme.InkPurpleMuted
 import com.example.ui.theme.KomoGreen
@@ -346,29 +353,47 @@ fun PhonicsScreen(
 
                 if (onSwitchToSpeaking != null) {
                     Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .background(SurfaceWhite, CircleShape)
+                            .border(HahoTokens.OutlineThin, BorderWarm, CircleShape)
+                            .padding(4.dp),
+                        horizontalArrangement = Arrangement.spacedBy(6.dp)
                     ) {
-                        HahoButton(
-                            text = "Ucap & Rekam",
-                            onClick = onSwitchToSpeaking,
-                            fillColor = PaperWarm,
-                            textColor = InkPurple,
-                            shadowSize = HahoTokens.ShadowSmall,
-                            contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+                        Box(
                             modifier = Modifier
                                 .weight(1f)
-                                .testTag("switch_to_speaking_tab")
-                        )
-                        HahoButton(
-                            text = "Eja Suku Kata",
-                            onClick = {},
-                            fillColor = InkPurple,
-                            textColor = SurfaceWhite,
-                            shadowSize = HahoTokens.ShadowSmall,
-                            contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
-                            modifier = Modifier.weight(1f)
-                        )
+                                .heightIn(min = HahoTokens.TouchTargetMin)
+                                .clip(CircleShape)
+                                .background(Color.Transparent, CircleShape)
+                                .clickable(role = Role.Tab, onClick = onSwitchToSpeaking)
+                                .padding(vertical = 10.dp)
+                                .testTag("switch_to_speaking_tab"),
+                            contentAlignment = Alignment.Center
+                        ) {
+                            Text(
+                                text = "Ucap & Rekam",
+                                style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
+                                color = InkNavy,
+                                maxLines = 1
+                            )
+                        }
+                        Box(
+                            modifier = Modifier
+                                .weight(1f)
+                                .heightIn(min = HahoTokens.TouchTargetMin)
+                                .clip(CircleShape)
+                                .background(InkBlack, CircleShape)
+                                .padding(vertical = 10.dp),
+                            contentAlignment = Alignment.Center
+                        ) {
+                            Text(
+                                text = "Eja Suku Kata",
+                                style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
+                                color = SurfaceWhite,
+                                maxLines = 1
+                            )
+                        }
                     }
                 }
 

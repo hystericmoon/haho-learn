@@ -349,7 +349,7 @@ fun HahoButton(
                 color = fgColor,
                 maxLines = 2,
                 overflow = TextOverflow.Ellipsis,
-                modifier = Modifier.weight(1f, fill = false)
+                modifier = if (trailingIcon != null) Modifier.weight(1f, fill = false) else Modifier
             )
             if (trailingIcon != null) {
                 Spacer(Modifier.width(8.dp))

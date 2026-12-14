@@ -62,6 +62,10 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -71,10 +75,13 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.window.Dialog
 import com.example.R
 import com.example.data.CurriculumRepository
+import com.example.data.NusantaraSticker
 import com.example.data.PhonicsMode
 import com.example.data.SubjectKey
 import com.example.data.model.CanvasStroke
@@ -87,6 +94,7 @@ import com.example.ui.components.HahoStickerBadge
 import com.example.ui.components.HahoTile
 import com.example.ui.components.KomoMascot
 import com.example.ui.components.KomoPose
+import com.example.ui.components.NusantaraStickerArtwork
 import com.example.ui.components.PaperCraftBuddy
 import com.example.ui.components.avatarPastelColor
 import com.example.ui.components.crayonTextureOverlay
@@ -102,6 +110,10 @@ import com.example.ui.theme.PastelMint
 import com.example.ui.theme.PastelPeach
 import com.example.ui.theme.PastelPink
 import com.example.ui.theme.PastelSky
+import com.example.ui.theme.StickerTintButter
+import com.example.ui.theme.StickerTintMint
+import com.example.ui.theme.StickerTintPeach
+import com.example.ui.theme.StickerTintSky
 import com.example.ui.theme.SunYellow
 import com.example.ui.theme.SurfaceWhite
 
@@ -962,9 +974,57 @@ internal fun MobileStickerAndPortfolioHub(
     onGoToSeniRupa: () -> Unit,
     modifier: Modifier = Modifier
 ) {
+    val normalizedUnlocked = remember(unlockedStickerTitles) {
+        unlockedStickerTitles.map { CurriculumRepository.normalizeStickerTitle(it) }.toSet()
+    }
     val catalog = CurriculumRepository.STICKER_CATALOG
-    val unlockedCount = catalog.count { it.title in unlockedStickerTitles }
+    val unlockedCount = catalog.count { it.title in normalizedUnlocked }
     val albumProgress = if (catalog.isNotEmpty()) unlockedCount.toFloat() / catalog.size else 0f
+    var inspectedSticker by remember { mutableStateOf<NusantaraSticker?>(null) }
+
+    inspectedSticker?.let { sticker ->
+        Dialog(onDismissRequest = { inspectedSticker = null }) {
+            HahoTile(
+                fillColor = CanvasCream,
+                borderColor = InkNavy,
+                cornerRadius = HahoTokens.RadiusLarge,
+                shadowSize = HahoTokens.ShadowMedium,
+                contentPadding = PaddingValues(22.dp),
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Column(
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.spacedBy(12.dp),
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    NusantaraStickerArtwork(
+                        stickerId = sticker.id,
+                        unlocked = true,
+                        contentDescription = sticker.title,
+                        size = 168.dp
+                    )
+                    Text(
+                        text = sticker.title,
+                        style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
+                        color = InkNavy,
+                        textAlign = TextAlign.Center
+                    )
+                    HahoStickerBadge(
+                        text = sticker.album,
+                        fillColor = SunnyYellow,
+                        textColor = InkNavy
+                    )
+                    HahoButton(
+                        text = "Tutup",
+                        onClick = { inspectedSticker = null },
+                        fillColor = InkBlack,
+                        textColor = SurfaceWhite,
+                        modifier = Modifier.fillMaxWidth()
+                    )
+                }
+            }
+        }
+    }
 
     LazyVerticalGrid(
         columns = GridCells.Fixed(2),
@@ -976,7 +1036,8 @@ internal fun MobileStickerAndPortfolioHub(
         // Summary Hero Banner
         item(span = { GridItemSpan(2) }) {
             HahoTile(
-                fillColor = PastelButter,
+                fillColor = SunnyYellow,
+                borderColor = InkNavy,
                 cornerRadius = HahoTokens.RadiusLarge,
                 shadowSize = HahoTokens.ShadowMedium,
                 contentPadding = PaddingValues(16.dp),
@@ -990,8 +1051,8 @@ internal fun MobileStickerAndPortfolioHub(
                         PaperCraftBuddy(
                             buddy = state.activePaperBuddy,
                             pose = KomoPose.CHEERING,
-                            size = 64.dp,
-                            animate = true
+                            size = 56.dp,
+                            animate = false
                         )
                         Column(
                             modifier = Modifier.weight(1f),
@@ -999,27 +1060,30 @@ internal fun MobileStickerAndPortfolioHub(
                         ) {
                             Text(
                                 text = "Koleksi Stikerku",
-                                style = MaterialTheme.typography.headlineSmall,
-                                color = InkPurple
+                                style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
+                                color = InkNavy
                             )
                             Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                                 HahoStickerBadge(
-                                    text = "${state.totalStars} Bintang",
-                                    fillColor = SunYellow,
-                                    icon = Icons.Rounded.Star
+                                    text = "${state.totalStars}",
+                                    fillColor = SurfaceWhite,
+                                    icon = Icons.Rounded.Star,
+                                    iconTint = MarigoldAmber
                                 )
                                 HahoStickerBadge(
                                     text = "$unlockedCount/${catalog.size} Stiker",
-                                    fillColor = PastelPink,
-                                    icon = Icons.Rounded.AutoAwesome
+                                    fillColor = SurfaceWhite,
+                                    icon = Icons.Rounded.AutoAwesome,
+                                    iconTint = InkNavy
                                 )
                             }
                         }
                     }
                     HahoProgressBar(
                         progress = albumProgress,
-                        fillColor = KomoGreen,
-                        height = 14.dp
+                        fillColor = InkNavy,
+                        trackColor = SurfaceWhite,
+                        height = 12.dp
                     )
                 }
             }
@@ -1029,69 +1093,59 @@ internal fun MobileStickerAndPortfolioHub(
         item(span = { GridItemSpan(2) }) {
             Text(
                 text = "Stiker Nusantara",
-                style = MaterialTheme.typography.titleLarge,
-                color = InkPurple,
+                style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
+                color = InkNavy,
                 modifier = Modifier.padding(top = 4.dp)
             )
         }
 
-        // All 24 stickers (unlocked pastel vs locked muted)
+        // All 24 real die-cut illustrated stickers (unlocked crisp pastel vs locked mystery silhouette)
         itemsIndexed(catalog, key = { _, s -> s.id }) { idx, sticker ->
-            val unlocked = sticker.title in unlockedStickerTitles
-            val pastel = when (idx % 5) {
-                0 -> PastelSky
-                1 -> PastelMint
-                2 -> PastelPeach
-                3 -> PastelLilac
-                else -> PastelPink
+            val unlocked = sticker.title in normalizedUnlocked
+            val unlockedFill = when (idx % 4) {
+                0 -> StickerTintSky
+                1 -> StickerTintMint
+                2 -> StickerTintPeach
+                else -> StickerTintButter
             }
 
             HahoTile(
-                fillColor = if (unlocked) pastel else PaperWarm,
-                cornerRadius = HahoTokens.RadiusMedium,
-                shadowSize = if (unlocked) HahoTokens.ShadowSmall else 2.dp,
+                fillColor = if (unlocked) unlockedFill else PaperWarm,
+                borderColor = if (unlocked) InkNavy else BorderWarm,
+                cornerRadius = HahoTokens.RadiusLarge,
+                shadowSize = if (unlocked) HahoTokens.ShadowSmall else 1.dp,
                 contentPadding = PaddingValues(12.dp),
-                modifier = Modifier.fillMaxWidth()
+                onClick = if (unlocked) {
+                    { inspectedSticker = sticker }
+                } else null,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .testTag("sticker_card_${sticker.id}")
             ) {
-                Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.SpaceBetween,
-                        verticalAlignment = Alignment.CenterVertically
-                    ) {
-                        Box(
-                            modifier = Modifier
-                                .size(34.dp)
-                                .background(
-                                    if (unlocked) SunYellow else SurfaceWhite,
-                                    CircleShape
-                                )
-                                .border(2.dp, InkPurple, CircleShape),
-                            contentAlignment = Alignment.Center
-                        ) {
-                            Icon(
-                                imageVector = if (unlocked) Icons.Rounded.AutoAwesome else Icons.Rounded.Lock,
-                                contentDescription = if (unlocked) "Terbuka" else "Terkunci",
-                                tint = if (unlocked) InkPurple else InkPurpleMuted,
-                                modifier = Modifier.size(18.dp)
-                            )
-                        }
-                        if (unlocked) {
-                            HahoStickerBadge(text = "Terbuka", fillColor = SurfaceWhite)
-                        }
-                    }
-
+                Column(
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.spacedBy(6.dp),
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    NusantaraStickerArtwork(
+                        stickerId = sticker.id,
+                        unlocked = unlocked,
+                        contentDescription = if (unlocked) "Stiker ${sticker.title}" else "Stiker ${sticker.title} terkunci",
+                        size = 92.dp
+                    )
                     Text(
                         text = sticker.title,
-                        style = MaterialTheme.typography.titleSmall,
-                        color = if (unlocked) InkPurple else InkPurpleMuted,
+                        style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
+                        color = if (unlocked) InkNavy else InkPurpleMuted,
+                        textAlign = TextAlign.Center,
                         maxLines = 2,
                         overflow = TextOverflow.Ellipsis
                     )
                     Text(
-                        text = if (unlocked) sticker.album else "Tuntaskan topik untuk membuka",
+                        text = if (unlocked) sticker.album else "Tuntaskan 1 topik",
                         style = MaterialTheme.typography.labelSmall,
-                        color = InkPurpleMuted,
+                        color = if (unlocked) InkNavy.copy(alpha = 0.72f) else InkPurpleMuted,
+                        textAlign = TextAlign.Center,
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis
                     )

@@ -197,15 +197,15 @@ class CurriculumRepository(
         }
 
         val STICKER_CATALOG = listOf(
-            NusantaraSticker("st_komodo", "Komodo", "Alam Nusantara"),
+            NusantaraSticker("st_pinisi", "Perahu Pinisi", "Alam Nusantara"),
             NusantaraSticker("st_istiqlal", "Masjid Istiqlal", "Masjid Nusantara"),
             NusantaraSticker("st_baiturrahman", "Masjid Baiturrahman", "Masjid Nusantara"),
             NusantaraSticker("st_klepon", "Klepon", "Makanan Halal"),
-            NusantaraSticker("st_cendrawasih", "Cendrawasih", "Alam Nusantara"),
+            NusantaraSticker("st_kelapa", "Pohon Kelapa", "Alam Nusantara"),
             NusantaraSticker("st_pena", "Pena Ilmu", "Penuntut Ilmu"),
             NusantaraSticker("st_monas", "Taman Kota", "Tempat"),
             NusantaraSticker("st_rendang", "Rendang", "Makanan Halal"),
-            NusantaraSticker("st_penyu", "Penyu Laut", "Alam Nusantara"),
+            NusantaraSticker("st_terumbu", "Terumbu Karang", "Alam Nusantara"),
             NusantaraSticker("st_kurma", "Buah Kurma", "Makanan Sunnah"),
             NusantaraSticker("st_toba", "Danau Toba", "Alam Nusantara"),
             NusantaraSticker("st_sate", "Sate Ayam", "Makanan Halal"),
@@ -213,15 +213,26 @@ class CurriculumRepository(
             NusantaraSticker("st_madu", "Madu Hutan", "Makanan Sunnah"),
             NusantaraSticker("st_martabak", "Martabak", "Makanan Halal"),
             NusantaraSticker("st_bromo", "Gunung Bromo", "Alam Nusantara"),
-            NusantaraSticker("st_jalak", "Jalak Bali", "Alam Nusantara"),
+            NusantaraSticker("st_batik", "Kain Batik", "Budaya Nusantara"),
             NusantaraSticker("st_kitab", "Buku Catatan", "Penuntut Ilmu"),
             NusantaraSticker("st_soto", "Soto Ayam", "Makanan Halal"),
             NusantaraSticker("st_gadang", "Rumah Gadang", "Tempat"),
-            NusantaraSticker("st_gajah", "Gajah Sumatra", "Alam Nusantara"),
+            NusantaraSticker("st_anggrek", "Anggrek Bulan", "Alam Nusantara"),
             NusantaraSticker("st_zaitun", "Pohon Zaitun", "Alam Berkah"),
             NusantaraSticker("st_lentera", "Lentera Ilmu", "Penuntut Ilmu"),
             NusantaraSticker("st_kebunteh", "Kebun Teh", "Alam Nusantara")
         )
+
+        private val LEGACY_STICKER_TITLES = mapOf(
+            "Komodo" to "Perahu Pinisi",
+            "Cendrawasih" to "Pohon Kelapa",
+            "Penyu Laut" to "Terumbu Karang",
+            "Jalak Bali" to "Kain Batik",
+            "Gajah Sumatra" to "Anggrek Bulan"
+        )
+
+        fun normalizeStickerTitle(title: String): String =
+            LEGACY_STICKER_TITLES[title] ?: title
     }
 
     private val overlayRoot: File

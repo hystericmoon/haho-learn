@@ -228,7 +228,7 @@ fun HomeScreen(
     }
 
     val unlockedStickers = state.progressByTopic.values
-        .mapNotNull { it.stickerTitle }
+        .mapNotNull { it.stickerTitle?.let { t -> com.example.data.CurriculumRepository.normalizeStickerTitle(t) } }
         .distinct()
 
     val availableSubjects = remember(

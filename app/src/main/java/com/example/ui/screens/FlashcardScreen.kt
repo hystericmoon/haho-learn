@@ -108,7 +108,7 @@ fun FlashcardScreen(
     Box(
         modifier = modifier
             .fillMaxSize()
-            .background(SurfaceWhite)
+            .background(CanvasCream)
             .windowInsetsPadding(WindowInsets.safeDrawing)
             .testTag("flashcard_screen"),
         contentAlignment = Alignment.TopCenter
@@ -159,30 +159,31 @@ fun FlashcardScreen(
                 }
             }
 
-            // Deck selector pills
-            Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .horizontalScroll(rememberScrollState()),
-                horizontalArrangement = Arrangement.spacedBy(8.dp)
-            ) {
-                decks.forEachIndexed { idx, d ->
-                    val selected = idx == selectedDeckIdx
-                    val fill = when (d.accentKey) {
-                        "mint" -> PastelMint
-                        "sky" -> PastelSky
-                        "peach" -> PastelPeach
-                        "lilac" -> PastelLilac
-                        else -> PastelButter
+            // Deck selector pills (clearly labeled category switcher)
+            Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                Text(
+                    text = "Pilih Paket Kartu",
+                    style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold),
+                    color = InkPurpleMuted
+                )
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .horizontalScroll(rememberScrollState()),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    decks.forEachIndexed { idx, d ->
+                        val selected = idx == selectedDeckIdx
+                        HahoButton(
+                            text = d.title,
+                            onClick = { selectedDeckIdx = idx },
+                            fillColor = if (selected) InkNavy else SurfaceWhite,
+                            textColor = if (selected) SurfaceWhite else InkNavy,
+                            shadowSize = if (selected) 0.dp else HahoTokens.ShadowSmall,
+                            contentPadding = PaddingValues(horizontal = 16.dp, vertical = 10.dp),
+                            modifier = Modifier.testTag("flashcard_deck_${d.id}")
+                        )
                     }
-                    HahoButton(
-                        text = d.title,
-                        onClick = { selectedDeckIdx = idx },
-                        fillColor = if (selected) PeriwinkleBlue else fill,
-                        textColor = if (selected) SurfaceWhite else InkNavy,
-                        shadowSize = HahoTokens.ShadowSmall,
-                        contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp)
-                    )
                 }
             }
 
@@ -252,29 +253,31 @@ fun FlashcardScreen(
                     }
                 }
             } else {
-                // Main tactile flip card
+                // Main tactile flip card (generous centered canvas, no awkward empty void)
                 Box(
                     modifier = Modifier
                         .weight(1f)
-                        .fillMaxWidth(),
+                        .fillMaxWidth()
+                        .padding(vertical = 8.dp),
                     contentAlignment = Alignment.Center
                 ) {
                     HahoTile(
-                        fillColor = if (isFlipped) PastelMint else CanvasCream,
+                        fillColor = if (isFlipped) PastelMint else SurfaceWhite,
                         borderColor = InkNavy,
                         cornerRadius = HahoTokens.RadiusLarge,
                         shadowSize = HahoTokens.ShadowMedium,
-                        contentPadding = PaddingValues(24.dp),
+                        contentPadding = PaddingValues(horizontal = 24.dp, vertical = 32.dp),
                         modifier = Modifier
                             .fillMaxWidth()
-                            .heightIn(min = 240.dp)
                             .clickable(role = Role.Button) { isFlipped = !isFlipped }
                             .testTag("flashcard_card")
                     ) {
                         Column(
-                            modifier = Modifier.fillMaxWidth(),
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .heightIn(min = 240.dp),
                             horizontalAlignment = Alignment.CenterHorizontally,
-                            verticalArrangement = Arrangement.spacedBy(14.dp)
+                            verticalArrangement = Arrangement.spacedBy(16.dp, Alignment.CenterVertically)
                         ) {
                             HahoStickerBadge(
                                 text = if (isFlipped) "Jawaban & Arti" else deck.subtitle,
@@ -346,7 +349,7 @@ fun FlashcardScreen(
                     HahoButton(
                         text = "Balik Kartu",
                         onClick = { isFlipped = true },
-                        fillColor = PeriwinkleBlue,
+                        fillColor = InkNavy,
                         textColor = SurfaceWhite,
                         leadingIcon = Icons.Rounded.TouchApp,
                         modifier = Modifier

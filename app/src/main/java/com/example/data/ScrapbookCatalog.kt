@@ -31,25 +31,25 @@ data class ScrapbookPlacement(
 object ScrapbookCatalog {
 
     val scenes = listOf(
-        ScrapbookScene("kebun", "Kebun Nusantara", "Bukit hijau & langit cerah"),
-        ScrapbookScene("masjid", "Serambi Masjid", "Kubah tenang & halaman bersih"),
-        ScrapbookScene("pantai", "Pantai Teduh", "Ombak kertas & pasir hangat"),
-        ScrapbookScene("perpus", "Sudut Pustaka", "Rak buku & meja belajar")
+        ScrapbookScene("kebun", "Sawah", "Terasering sawah dan pegunungan"),
+        ScrapbookScene("pantai", "Pantai", "Pantai Nusantara dan perahu cadik"),
+        ScrapbookScene("perpus", "Kelas", "Ruang kelas hangat dan papan tulis"),
+        ScrapbookScene("masjid", "Pulau", "Gugusan pulau dan perahu kertas")
     )
 
     val stamps = listOf(
-        PaperStamp("perahu_origami", "Perahu Origami", 0, "sky"),
-        PaperStamp("pesawat_kertas", "Pesawat Kertas", 0, "mint"),
+        PaperStamp("perahu_origami", "Perahu Pinisi", 0, "sky"),
+        PaperStamp("pesawat_kertas", "Pohon Kelapa", 0, "mint"),
         PaperStamp("pena_ilmu", "Pena Ilmu", 0, "peach"),
-        PaperStamp("bintang_geometri", "Bintang Kertas", 0, "butter"),
-        PaperStamp("kitab_terbuka", "Kitab Terbuka", 3, "lilac"),
+        PaperStamp("bintang_geometri", "Lentera Ilmu", 0, "butter"),
+        PaperStamp("kitab_terbuka", "Buku Catatan", 3, "lilac"),
         PaperStamp("pohon_zaitun", "Pohon Zaitun", 6, "mint"),
-        PaperStamp("lentera_ilmu", "Lentera Ilmu", 10, "butter"),
-        PaperStamp("roket_krayon", "Roket Krayon", 15, "peach"),
-        PaperStamp("masjid_kertas", "Masjid Kertas", 20, "sky"),
-        PaperStamp("gunung_biru", "Gunung Nusantara", 25, "lilac"),
-        PaperStamp("buah_kurma", "Keranjang Kurma", 30, "peach"),
-        PaperStamp("awan_kertas", "Awan Kertas", 35, "sky")
+        PaperStamp("lentera_ilmu", "Rumah Gadang", 10, "butter"),
+        PaperStamp("roket_krayon", "Anggrek Bulan", 15, "peach"),
+        PaperStamp("masjid_kertas", "Masjid Istiqlal", 20, "sky"),
+        PaperStamp("gunung_biru", "Gunung Bromo", 25, "lilac"),
+        PaperStamp("buah_kurma", "Buah Kurma", 30, "peach"),
+        PaperStamp("awan_kertas", "Rendang", 35, "sky")
     )
 
     private val moshi = Moshi.Builder().build()

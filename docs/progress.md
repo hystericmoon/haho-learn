@@ -1,15 +1,28 @@
 # Progress
 
-Last updated: 2026-12-13
+Last updated: 2026-12-14
 
 ## Next up
-1. Let **Daily Haho Voice Batches** (automated daily at 15:15 WIB) finish **P0 Kelas 1 + Core** and refresh `voice-pack` incrementally (`3,605 / 26,695` done, `385` open batches, `0` stuck, `44.16 MB`).
-2. Test **v1.13 (build 15)** in-app update on phone & Galaxy Tab S2 (new 4-Room Schoolbag layout: `Hari Ini`, `Pelajaran`, `Studio`, `Karyaku`, unified `Eja & Rekam` tabs).
+1. Test **v1.14 (build 16)** on phone and Galaxy Tab S2 once the update finishes building.
+2. Let **Daily Haho Voice Batches** (automated daily at 15:15 WIB) finish **P0 Kelas 1 + Core** and refresh `voice-pack` incrementally (`3,605 / 26,695` done, `385` open batches, `0` stuck, `44.16 MB`).
 
 First prompt to type:
-> Read docs/progress.md. Check daily voice batch progress and pack/upload newly finished Kelas 1 clips to the voice-pack release.
+> Read docs/progress.md. Review any feedback from v1.14 testing or check daily voice batches.
 
 ## History
+- 2026-12-14: Released **v1.14 (build 16)** to `main` — fixed all 5 phone/tablet UX issues reported on v1.13 + full Studio Belajar overhaul:
+  - **Root-cause blank pill bug fixed (`HahoComponents.kt`):** Removed `Modifier.weight(1f, fill = false)` when `trailingIcon == null` in `HahoButton` so horizontally scrolled pills in **Kartu Hafalan**, **Papan Stiker**, **Tracing**, **Speaking**, and **Co-Play** render their full labels instead of blank ovals.
+  - **Hari Ini & Nav Harmony (`SchoolbagHome.kt`):** Replaced clashing teal+periwinkle active nav with cohesive `SunnyYellow` + `InkNavy` across Bottom Bar & Tablet Side Rail; upgraded **Misi Harian** with animated Montessori `ill_home_hero` art + clear 2-line description; harmonized `Lanjut Belajar` CTA to `InkNavy`; replaced tiny bottom pills with cohesive **Peta Misi** & **Stikerku** progress cards.
+  - **Peta Misi Nusantara (`AdventureMapView.kt`):** Removed redundant yellow hero card (replaced by slim progress strip), highlighted the active step directly in place with `SunnyYellow`, audio button & `Mulai Belajar` CTA, replaced the detached floating squiggle with a crisp connected vertical trail rail, and fixed truncated chapter/subject labels.
+  - **Real Illustrated Stickers (`StickerArtwork.kt`, `HomeMobileHubs.kt`, `CurriculumRepository.kt`):** Generated & sliced **24 custom 100%-inanimate, Salaf-aligned die-cut paper-craft WebP stickers** (~409 KB total, zero eyes/faces/animals/instruments, with legacy title normalization) + mystery locked silhouettes + tap-to-inspect dialog.
+  - **Papan Stiker overhaul (`ScrapbookScreen.kt`, `ScrapbookCatalog.kt`, `SchoolbagHome.kt`):** Replaced confusing "Buku Stempel & Diorama" flat circles & crushed header with clean 1-row header, clearly labeled scene tabs (`Sawah`, `Pantai`, `Kelas`, `Pulau`), bundled paper-craft scene illustrations, and real die-cut stickers to decorate scenes + illustrated preview card in `Karyaku`.
+  - **Kartu Hafalan (`FlashcardScreen.kt`):** Warm `CanvasCream` surface, clearly labeled `"Pilih Paket Kartu"` pills, and balanced vertically centered flashcard.
+  - **Full Studio Audit & Overhaul (`TracingScreen.kt`, `CoPlayScreen.kt`, `SpeakingPracticeScreen.kt`, `PhonicsScreen.kt`, `SchoolbagHome.kt`):**
+    - Fixed catastrophic phone layout bug in **Menulis & Hijaiyah** where 5 tool buttons squeezed hint text to 1-char columns and pushed the writing canvas off-screen; separated hint bar + 4-crayon toolbar + `0/3 huruf -> +1 ★` star goal chip + clean circular Back button.
+    - Rebuilt **Belajar Bareng** from a dry nested-text worksheet (with mangled `"Seb / el..."` button) into a Sunny Yellow illustrated question spotlight + interactive checkable *Misi Kecil Bersama* + collapsible *Panduan Orang Tua*.
+    - Harmonized **Eja & Rekam** (`SpeakingPracticeScreen` + `PhonicsScreen`) onto warm `CanvasCream` with matching capsule tab switchers and cohesive Navy/Yellow/Black palette; upgraded **Studio Belajar** room cards with real die-cut sticker art and clear kid-friendly descriptions.
+    - Saved permanent **"Product Craft & Kid Engagement"** hard rule into `.claude/rules/ui.md`.
+  - Verified: visually inspected rendered phone & tablet screenshots (`SchoolbagHomeUiTest`), `periksa_bahasa.py` (0 findings across 56 Kotlin/XML files + 346 content files), `:app:testDebugUnitTest` (100% PASS), `:app:assembleDebug` PASS.
 - 2026-12-13: Released **v1.13 (build 15)** to `main` — complete **4-Room "Schoolbag" UX Reconstruction** ("Scan, Don't Read") across Tablet & Phone (`SchoolbagHome.kt`, `HomeScreen.kt`, `ChildProfileSheet.kt`, `SpeakingPracticeScreen.kt`, `PhonicsScreen.kt`):
   - **Unified 4-room navigation** (Left Icon Rail on Tablet Landscape, Bottom 4-Icon Bar on Phone/Portrait) + slim 2-zone Top Bar (`Child Pill` + `★ Stars` + `Orang Tua` lock; `Ganti Kelas` moved inside Child Profile dialog).
   - **Hari Ini** drops from 11+ stacked widgets to **2 calm focal cards** (`Misi Harian` absorbing *Ulang Salah* & *Ulang Pintar* + `Lanjut Belajar` spotlighting *Persiapan Ulangan* or next stop) + quiet bottom shortcuts (`Stiker`, `Peta Misi`).

@@ -45,6 +45,12 @@ val LavenderMist = Color(0xFFE2E4EF)    // Soft Periwinkle tint
 val ForestTeal = Color(0xFF2B6F67)      // Deep botanical teal (PAI / Baina Yadaik)
 val DeepBerry = Color(0xFF7B354B)       // Rich berry (Bahasa Inggris)
 
+// Light opaque sticker-card tints (never semi-transparent over cardstock shadow)
+val StickerTintSky = Color(0xFFE6F4F3)
+val StickerTintMint = Color(0xFFEDF6E9)
+val StickerTintPeach = Color(0xFFFDF0E6)
+val StickerTintButter = Color(0xFFFFF8DF)
+
 // Signature 5-color MY STELLA header divider stripe
 val FiveStripeColors = listOf(
     AquaPrimary,

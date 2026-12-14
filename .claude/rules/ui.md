@@ -19,6 +19,12 @@ paths:
 - Never rely on colour alone for correct/wrong: pair it with an icon, text or sound.
 - Fase A screens must work by audio alone (no reading required).
 
+## Product Craft & Kid Engagement (Hard Rule)
+- **No afterthought features:** Every screen, card, and button must have an obvious purpose that a 6–12 year old immediately understands and wants to tap. Never ship placeholder shapes, generic icon-only "stickers", unlabeled buttons, or dry parent-worksheet text walls in kid-facing rooms.
+- **Visual-first delight:** Use real bundled paper-craft illustrations/stickers (100% inanimate, zero eyes/faces, Salaf-aligned) and clear interactive feedback (goals, checkable missions, tactile rewards) rather than programmer-art circles or bare text boxes.
+- **Harmonious palette:** Anchor screens on `CanvasCream` + `SurfaceWhite` + `InkNavy`/`InkBlack` + `SunnyYellow`, keeping competing accent colors calm and cohesive. Avoid clashing active tab colors or `weight(1f, fill = false)` inside `horizontalScroll`.
+- **Always visually verify on phone + tablet:** Render and inspect actual Robolectric PNG screenshots (especially narrow 390dp phone layouts) after UI changes to catch crushed headers, off-screen canvases, clipped buttons, or awkward spacing before finishing.
+
 ## Done check
-- Compare against the design artifact (CLAUDE.md → Design) and `refs/` on a landscape tablet size before calling UI done.
+- Compare against the design artifact (CLAUDE.md → Design) and `refs/` on both phone and landscape tablet sizes before calling UI done.
 - Run `python3 scripts/periksa_bahasa.py` after changing copy.
