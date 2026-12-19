@@ -88,7 +88,7 @@ import java.io.File
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        configureAppCheck(this)
+        configureAppCheck(this, intent)
         enableEdgeToEdge()
         setContent {
             HahoLearnTheme {

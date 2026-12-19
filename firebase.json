@@ -1,7 +1,7 @@
 {
   "firestore": [
     {
-      "database": "ai-studio-android-haholear-cd0a383a-eac8-4fc2-810f-36de39a3a011",
+      "database": "ai-studio-android-haholear-8fa05cf4-ac89-43c3-a765-7b02f07698fb",
       "rules": "firestore.rules"
     }
   ],
