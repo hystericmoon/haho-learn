@@ -74,6 +74,7 @@ import com.google.android.libraries.identity.googleid.GetSignInWithGoogleOption
 import com.google.android.libraries.identity.googleid.GoogleIdTokenCredential
 import com.google.android.libraries.identity.googleid.GoogleIdTokenCredential.Companion.TYPE_GOOGLE_ID_TOKEN_CREDENTIAL
 import com.google.firebase.Firebase
+import com.google.firebase.FirebaseApp
 import com.google.firebase.auth.FirebaseAuth
 import com.google.firebase.auth.FirebaseUser
 import com.google.firebase.auth.GoogleAuthProvider
@@ -88,6 +89,25 @@ import kotlinx.coroutines.tasks.await
 import kotlinx.coroutines.withContext
 
 private const val AUTH_TAG = "Auth"
+
+/**
+ * Returns the default [FirebaseAuth] instance if Firebase is configured on this build, or null
+ * when running offline/without google-services.json so the app can still open cleanly.
+ */
+internal fun safeFirebaseAuthOrNull(context: Context): FirebaseAuth? = try {
+    val appContext = context.applicationContext
+    if (FirebaseApp.getApps(appContext).isEmpty()) {
+        FirebaseApp.initializeApp(appContext)
+    }
+    if (FirebaseApp.getApps(appContext).isNotEmpty()) {
+        Firebase.auth
+    } else {
+        null
+    }
+} catch (e: Exception) {
+    Log.w(AUTH_TAG, "FirebaseAuth unavailable: ${e.message}")
+    null
+}
 
 /**
  * Reactive Kotlin Flow bridging FirebaseAuth.AuthStateListener.
@@ -130,7 +150,12 @@ fun attemptAutoSignIn(
     onUnauthenticated: () -> Unit,
     scope: CoroutineScope
 ) {
-    if (Firebase.auth.currentUser != null) {
+    val firebaseAuth = safeFirebaseAuthOrNull(context)
+    if (firebaseAuth == null) {
+        onUnauthenticated()
+        return
+    }
+    if (firebaseAuth.currentUser != null) {
         onAuthSuccess()
         return
     }
@@ -153,7 +178,7 @@ fun attemptAutoSignIn(
             val cred = credentialManager.getCredential(activityContext, request).credential
             if (cred is CustomCredential && cred.type == TYPE_GOOGLE_ID_TOKEN_CREDENTIAL) {
                 val token = GoogleIdTokenCredential.createFrom(cred.data).idToken
-                Firebase.auth.signInWithCredential(GoogleAuthProvider.getCredential(token, null)).await()
+                firebaseAuth.signInWithCredential(GoogleAuthProvider.getCredential(token, null)).await()
                 onAuthSuccess()
             } else {
                 onUnauthenticated()
@@ -175,8 +200,9 @@ fun onGoogleSignInClicked(
     scope: CoroutineScope,
     onAuthCancelled: () -> Unit = {}
 ) {
+    val firebaseAuth = safeFirebaseAuthOrNull(context)
     val clientId = resolveDefaultWebClientId(context)
-    if (clientId == null) {
+    if (firebaseAuth == null || clientId == null) {
         onAuthError("Layanan masuk Google belum siap di perangkat ini. Silakan coba beberapa saat lagi.")
         return
     }
@@ -194,7 +220,7 @@ fun onGoogleSignInClicked(
             val cred = credentialManager.getCredential(activity, request).credential
             if (cred is CustomCredential && cred.type == TYPE_GOOGLE_ID_TOKEN_CREDENTIAL) {
                 val token = GoogleIdTokenCredential.createFrom(cred.data).idToken
-                Firebase.auth.signInWithCredential(GoogleAuthProvider.getCredential(token, null)).await()
+                firebaseAuth.signInWithCredential(GoogleAuthProvider.getCredential(token, null)).await()
                 onAuthSuccess()
             } else {
                 onAuthError("Akun Google tidak dapat dikenali. Silakan coba masuk kembali.")
@@ -226,7 +252,11 @@ fun signOutGoogleAccount(
             } catch (e: Exception) {
                 Log.w(AUTH_TAG, "Failed to clear credential state: ${e.message}")
             } finally {
-                Firebase.auth.signOut()
+                try {
+                    Firebase.auth.signOut()
+                } catch (e: Exception) {
+                    Log.w(AUTH_TAG, "Firebase signOut skipped: ${e.message}")
+                }
                 onSignOutComplete()
             }
         }
