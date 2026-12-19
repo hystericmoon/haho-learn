@@ -1,15 +1,28 @@
 # Progress
 
-Last updated: 2026-12-14
+Last updated: 2026-12-19
 
 ## Next up
-1. Test **v1.14 (build 16)** on phone and Galaxy Tab S2 once the update finishes building.
-2. Let **Daily Haho Voice Batches** (automated daily at 15:15 WIB) finish **P0 Kelas 1 + Core** and refresh `voice-pack` incrementally (`3,605 / 26,695` done, `385` open batches, `0` stuck, `44.16 MB`).
+1. After image-gen quota resets (~4.5h), generate the last 3 **3D Clay + Glass** tablet concepts (**Pelajaran**, **Studio Belajar**, **Peta Misi Nusantara**) to finish the whole-app approval gallery (already done: **Hari Ini** tablet+phone built on `content-growth`, **Pilih Teman Belajar** with all 3 selectable buddies — `Kapal Komo`, `Bola Kaca`, `Sedotan Ceria` — plus **Layar Latihan** & **Karyaku**). Build remaining screens only after user approves the full set.
+2. Test **v1.14 (build 16)** and tap **Perbarui suara** / **Unduh suara** in **Area Orang Tua → Suara pelajaran** on phone and Galaxy Tab S2 to pull **voice-pack v4** (`10,647` clips total, `133.8 MB`; `+2,172` new clips / `39.7 MB` new download — P0 Kelas 1 + Core + Baina Yadaik **99.4%**, Kelas 2 **70.0%**).
+3. Let **Daily Haho Voice Batches** (automated daily at 15:15 WIB, fresh session per run) finish the last **39 P0 Kelas 1 / Baina Yadaik clips** (queued at positions `1`–`3` — batches `1913`–`1915`), then Kelas 2–6 and refresh `voice-pack` incrementally (`10,596 / 26,695` done, `269` open batches, `0` stuck, `131.85 MB`).
 
 First prompt to type:
-> Read docs/progress.md. Review any feedback from v1.14 testing or check daily voice batches.
+> Read docs/progress.md. Continue the Clay + Glass + 3D clay revamp across Pelajaran, Studio, and Karyaku (or install a debug APK to feel the Home page animations live).
 
 ## History
+- 2026-12-19: Rebuilt **animated 3D Clay + Glass Home page (`Hari Ini`)** on `content-growth` (uncommitted) matching the approved tablet & phone concepts: generated **11 faceless 3D clay WebP assets (144 KB total)** (`clay_hero_boat`, `clay_books_abacus`, `clay_peta_misi`, `clay_stikerku`, 4 nav icons, 3 top-bar mini icons), updated `SchoolbagHome.kt`, `ClayGlassMotion.kt`, `Color.kt`, and `HomeScreen.kt` (spring squash/bounce, tap-to-hop boat diorama, star pill pop, glossy progress bars, `AnimatedContent` room transitions, all 4 cards visible on phone without scrolling, equal-height tablet hero cards). Verified: `periksa_bahasa.py` (0 findings / 57 files), `:app:testDebugUnitTest` PASS, rendered tablet & phone PNGs visually inspected.
+- 2026-12-19: Packed and uploaded **`voice-pack` index v4** (`voice-008.zip`–`voice-010.zip`, **+2,172 new clips**, `39.7 MB`; total live: **10,647 clips / 133.8 MB** across 10 packs; P0 Kelas 1 + Core + Baina Yadaik **7,029 / 7,068**, 99.4%; Kelas 2 **2,308 / 3,296**, 70.0%; `v1.14` stays `Latest`, no app version bump needed).
+- 2026-12-19: Rebuilt open Gemini voice queue (`make_batches.py --rebuild`) so the last **39 P0 clips** (7 Kelas 1 SD + 32 Baina Yadaik) sit at positions `1`–`3` (`1913`–`1915`, `269` open batches total, `10,596 / 26,695` done, `0` stuck, `131.85 MB`).
+- 2026-12-19: Ran daily Gemini TTS voice batches (+1,236 clips; 7 new retry batches created; hit temporary HTTP 503 on batch 1621 then resumed and finished full Flash + Flash-Lite daily quotas). Total: **10,596 / 26,695 clips done** (`271` open batches left, `0` stuck, `131.85 MB`). Updated **Daily Haho Voice Batches** automation to start a fresh empty session every run.
+- 2026-12-18: Ran daily Gemini TTS voice batches (+936 clips across 21 successful batches; 2 failed Flash-Lite splits + 8 retry items re-batched into 6 smaller batches). Total: **9,360 / 26,695 clips done** (`287` open batches left, `0` stuck, `108.48 MB`).
+- 2026-12-17: Packed and uploaded **`voice-pack` index v3** (`voice-005.zip`–`voice-007.zip`, **+3,692 new Kelas 1 + Core clips**, `37.5 MB`; total live: **8,475 clips / 94.0 MB** across 7 packs; **6,899 / 7,068** Kelas 1 + Core clips live; `v1.14` stays `Latest`, no app version bump needed).
+- 2026-12-17: Ran daily Gemini TTS voice batches (+783 clips across 19 successful batches; 1 failed Flash-Lite split + 1 retry item re-batched into 3 smaller batches). Total: **8,424 / 26,695 clips done** (`304` open batches left, `0` stuck, `92.33 MB`).
+- 2026-12-17: Rebuilt open Gemini voice queue (`make_batches.py --rebuild`) so all **27** remaining **P0 Kelas 1 + Core** batches (`1576`–`1602`, `952` clips) sit at positions `1`–`27` at the front instead of behind Kelas 2–6 (`321` open batches total, `7,641 / 26,695` done, `0` stuck, `84.26 MB`).
+- 2026-12-16: Ran daily Gemini TTS voice batches (+1,441 clips across 23 successful batches; 1 failed Flash-Lite split + 11 retry items re-batched into 6 smaller batches). Total: **7,641 / 26,695 clips done** (`323` open batches left, `0` stuck, `84.26 MB`).
+- 2026-12-15: Ran daily Gemini TTS voice batches (+1,488 clips across 20 successful batches; 2 failed Flash-Lite splits + 8 retry items re-batched into 5 smaller batches). Total: **6,200 / 26,695 clips done** (`341` open batches left, `0` stuck, `71.20 MB`).
+- 2026-12-14: Packed and uploaded **`voice-pack` index v2** (`voice-004.zip`, **+1,107 new clips**, `11.0 MB`; total live: **4,783 clips / 56.5 MB** across 4 packs; `v1.14` stays `Latest`, no app version bump needed).
+- 2026-12-14: Ran daily Gemini TTS voice batches (+1,107 clips across 15 successful batches; 5 failed Flash-Lite splits re-batched into 11 smaller batches; fixed a stale-key `KeyError` in `scripts/voice/split_batch.py` and rebuilt stale open batches). Total: **4,712 / 26,695 clips done** (`358` open batches left, `0` stuck, `55.04 MB`).
 - 2026-12-14: Released **v1.14 (build 16)** to `main` — fixed all 5 phone/tablet UX issues reported on v1.13 + full Studio Belajar overhaul:
   - **Root-cause blank pill bug fixed (`HahoComponents.kt`):** Removed `Modifier.weight(1f, fill = false)` when `trailingIcon == null` in `HahoButton` so horizontally scrolled pills in **Kartu Hafalan**, **Papan Stiker**, **Tracing**, **Speaking**, and **Co-Play** render their full labels instead of blank ovals.
   - **Hari Ini & Nav Harmony (`SchoolbagHome.kt`):** Replaced clashing teal+periwinkle active nav with cohesive `SunnyYellow` + `InkNavy` across Bottom Bar & Tablet Side Rail; upgraded **Misi Harian** with animated Montessori `ill_home_hero` art + clear 2-line description; harmonized `Lanjut Belajar` CTA to `InkNavy`; replaced tiny bottom pills with cohesive **Peta Misi** & **Stikerku** progress cards.

@@ -81,3 +81,30 @@ val PastelButter = SunnyYellow
 val SunYellow = MarigoldAmber
 val KomoGreen = AquaPrimary
 val KomoOrange = BunkyTangerine
+
+// ============================================================================
+// Clay + Glass (Sago Mini–inspired) tokens — Tab S2–safe (zero GPU blur)
+// Used first on the Home page ("Hari Ini") & navigation chrome.
+// ============================================================================
+val ClayCreamCanvas = Color(0xFFFFF8F0)
+val ClayGlassWhite = Color(0xEBFDFBF7)      // Frosted translucent cream-white
+val ClayGlassBar = Color(0xE6FFFBF5)        // Slightly tinted glass rail/bar
+val ClaySunnyYellow = Color(0xFFFFD54F)
+val ClaySunnyLip = Color(0xFFE0AD24)
+val ClayCoralPink = Color(0xFFFF8A80)
+val ClayCoralLip = Color(0xFFE0655B)
+val ClayCoralTint = Color(0xFFFFECEA)
+val ClayCoralTintLip = Color(0xFFF0C9C5)
+val ClaySkyBlue = Color(0xFF64B5F6)
+val ClaySkyLip = Color(0xFF3E90D6)
+val ClaySkyTint = Color(0xFFE6F3FE)
+val ClaySkyTintLip = Color(0xFFC2DCF5)
+val ClayMintGreen = Color(0xFF69E0AE)
+val ClayMintLip = Color(0xFF3FBD88)
+val ClayMintTint = Color(0xFFE5FAF0)
+val ClayMintTintLip = Color(0xFFBAE8D3)
+val ClayCocoa = Color(0xFF2D2A4A)           // Deep warm cocoa-navy (~13:1 on cream)
+val ClayCocoaLip = Color(0xFF1A1730)
+val ClayCardLip = Color(0xFFE8DDD0)
+val ClayGlassRim = Color(0xB8FFFFFF)        // Crisp specular top glass highlight
+val ClayGlassRimSoft = Color(0x66FFFFFF)

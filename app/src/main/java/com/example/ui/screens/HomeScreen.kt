@@ -1,6 +1,13 @@
 package com.example.ui.screens
 
 import androidx.activity.compose.BackHandler
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.core.tween
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.slideInVertically
+import androidx.compose.animation.slideOutVertically
+import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.horizontalScroll
@@ -290,8 +297,16 @@ fun HomeScreen(
 
                 val roomContent: @Composable (Modifier) -> Unit = { contentMod ->
                     Box(modifier = contentMod) {
-                        when (activeRoom) {
-                            SchoolbagRoom.TODAY -> {
+                        AnimatedContent(
+                            targetState = activeRoom,
+                            transitionSpec = {
+                                (fadeIn(tween(180)) + slideInVertically(tween(220)) { it / 28 }) togetherWith
+                                    (fadeOut(tween(120)) + slideOutVertically(tween(120)) { -it / 40 })
+                            },
+                            label = "schoolbag_room_transition"
+                        ) { room ->
+                            when (room) {
+                                SchoolbagRoom.TODAY -> {
                                 if (viewingAdventureMap && state.adventureChapters.isNotEmpty()) {
                                     Column(modifier = Modifier.fillMaxSize()) {
                                         SubjectTopicDetailHeader(
@@ -381,19 +396,20 @@ fun HomeScreen(
                                 )
                             }
 
-                            SchoolbagRoom.MY_STUFF -> {
-                                MyStuffRoom(
-                                    state = state,
-                                    unlockedStickers = unlockedStickers.toSet(),
-                                    decodeStrokes = decodeStrokes,
-                                    isWide = isTabletLandscape,
-                                    onOpenScrapbook = onOpenScrapbook,
-                                    onGoToSeniRupa = {
-                                        onSelectSubject(SubjectKey.SENI)
-                                        activeRoom = SchoolbagRoom.SUBJECTS
-                                        viewingSubjectDetail = true
-                                    }
-                                )
+                                SchoolbagRoom.MY_STUFF -> {
+                                    MyStuffRoom(
+                                        state = state,
+                                        unlockedStickers = unlockedStickers.toSet(),
+                                        decodeStrokes = decodeStrokes,
+                                        isWide = isTabletLandscape,
+                                        onOpenScrapbook = onOpenScrapbook,
+                                        onGoToSeniRupa = {
+                                            onSelectSubject(SubjectKey.SENI)
+                                            activeRoom = SchoolbagRoom.SUBJECTS
+                                            viewingSubjectDetail = true
+                                        }
+                                    )
+                                }
                             }
                         }
                     }

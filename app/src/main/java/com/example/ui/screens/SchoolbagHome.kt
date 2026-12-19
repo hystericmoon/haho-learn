@@ -1,16 +1,23 @@
 package com.example.ui.screens
 
+import androidx.compose.animation.animateColorAsState
 import androidx.compose.animation.core.FastOutSlowInEasing
 import androidx.compose.animation.core.RepeatMode
+import androidx.compose.animation.core.Spring
+import androidx.compose.animation.core.animateDpAsState
 import androidx.compose.animation.core.animateFloat
+import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.infiniteRepeatable
 import androidx.compose.animation.core.rememberInfiniteTransition
+import androidx.compose.animation.core.spring
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
+import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -64,16 +71,22 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.Role
@@ -94,6 +107,11 @@ import com.example.data.model.CanvasStroke
 import com.example.data.model.CurriculumTopic
 import com.example.ui.HomeUiState
 import com.example.ui.UpcomingTopicItem
+import com.example.ui.components.ClayGlassButton
+import com.example.ui.components.ClayGlassCard
+import com.example.ui.components.ClayGlassEntrance
+import com.example.ui.components.ClayGlassPill
+import com.example.ui.components.ClayGlassProgressBar
 import com.example.ui.components.FiveColorStripe
 import com.example.ui.components.HahoButton
 import com.example.ui.components.HahoIconButton
@@ -103,12 +121,35 @@ import com.example.ui.components.HahoTile
 import com.example.ui.components.KomoPose
 import com.example.ui.components.PaperBuddy
 import com.example.ui.components.PaperCraftBuddy
+import com.example.ui.components.clayGlassSurface
 import com.example.ui.components.crayonTextureOverlay
 import com.example.ui.components.isReducedMotionEnabled
 import com.example.ui.theme.AquaDeep
 import com.example.ui.theme.BorderWarm
 import com.example.ui.theme.CanvasCream
+import com.example.ui.theme.ClayCardLip
+import com.example.ui.theme.ClayCocoa
+import com.example.ui.theme.ClayCocoaLip
+import com.example.ui.theme.ClayCoralLip
+import com.example.ui.theme.ClayCoralPink
+import com.example.ui.theme.ClayCoralTint
+import com.example.ui.theme.ClayCoralTintLip
+import com.example.ui.theme.ClayCreamCanvas
+import com.example.ui.theme.ClayGlassBar
+import com.example.ui.theme.ClayGlassRim
+import com.example.ui.theme.ClayGlassWhite
+import com.example.ui.theme.ClayMintGreen
+import com.example.ui.theme.ClayMintLip
+import com.example.ui.theme.ClayMintTint
+import com.example.ui.theme.ClayMintTintLip
+import com.example.ui.theme.ClaySkyBlue
+import com.example.ui.theme.ClaySkyLip
+import com.example.ui.theme.ClaySkyTint
+import com.example.ui.theme.ClaySkyTintLip
+import com.example.ui.theme.ClaySunnyLip
+import com.example.ui.theme.ClaySunnyYellow
 import com.example.ui.theme.HahoTokens
+import kotlinx.coroutines.delay
 import com.example.ui.theme.InkBlack
 import com.example.ui.theme.InkMuted
 import com.example.ui.theme.InkNavy
@@ -140,12 +181,13 @@ import com.example.ui.theme.SurfaceWhite
 internal enum class SchoolbagRoom(
     val id: String,
     val label: String,
-    val icon: ImageVector
+    val icon: ImageVector,
+    val clayIconRes: Int
 ) {
-    TODAY("today", "Hari Ini", Icons.Rounded.WbSunny),
-    SUBJECTS("subjects", "Pelajaran", Icons.Rounded.GridView),
-    STUDIO("studio", "Studio", Icons.Rounded.AutoAwesome),
-    MY_STUFF("mystuff", "Karyaku", Icons.Rounded.Palette)
+    TODAY("today", "Hari Ini", Icons.Rounded.WbSunny, R.drawable.clay_nav_today),
+    SUBJECTS("subjects", "Pelajaran", Icons.Rounded.GridView, R.drawable.clay_nav_subjects),
+    STUDIO("studio", "Studio", Icons.Rounded.AutoAwesome, R.drawable.clay_nav_studio),
+    MY_STUFF("mystuff", "Karyaku", Icons.Rounded.Palette, R.drawable.clay_nav_mystuff)
 }
 
 @Composable
@@ -157,10 +199,71 @@ internal fun SchoolbagTopBar(
     onOpenParentArea: () -> Unit,
     modifier: Modifier = Modifier
 ) {
+    val reducedMotion = isReducedMotionEnabled()
+    val haptic = LocalHapticFeedback.current
+
+    val profileInteraction = remember { MutableInteractionSource() }
+    val profilePressed by profileInteraction.collectIsPressedAsState()
+    val profileScale by animateFloatAsState(
+        targetValue = if (profilePressed && !reducedMotion) 0.94f else 1f,
+        animationSpec = if (reducedMotion) tween(0) else spring(
+            dampingRatio = Spring.DampingRatioMediumBouncy,
+            stiffness = Spring.StiffnessMedium
+        ),
+        label = "top_profile_scale"
+    )
+    val profileLipOffset by animateDpAsState(
+        targetValue = if (profilePressed) 2.dp else 0.dp,
+        animationSpec = tween(durationMillis = if (reducedMotion) 0 else 70),
+        label = "top_profile_press"
+    )
+
+    var starBounceTick by remember { mutableIntStateOf(0) }
+    var starBouncing by remember { mutableStateOf(false) }
+    LaunchedEffect(starBounceTick, state.totalStars) {
+        if (!reducedMotion && (starBounceTick > 0 || state.totalStars > 0)) {
+            starBouncing = true
+            delay(180)
+            starBouncing = false
+        }
+    }
+    val starScale by animateFloatAsState(
+        targetValue = if (starBouncing && !reducedMotion) 1.14f else 1f,
+        animationSpec = if (reducedMotion) tween(0) else spring(
+            dampingRatio = Spring.DampingRatioMediumBouncy,
+            stiffness = Spring.StiffnessMedium
+        ),
+        label = "top_star_scale"
+    )
+    val starRotation by animateFloatAsState(
+        targetValue = if (starBouncing && !reducedMotion) -8f else 0f,
+        animationSpec = if (reducedMotion) tween(0) else spring(
+            dampingRatio = Spring.DampingRatioMediumBouncy,
+            stiffness = Spring.StiffnessMedium
+        ),
+        label = "top_star_rot"
+    )
+
+    val parentInteraction = remember { MutableInteractionSource() }
+    val parentPressed by parentInteraction.collectIsPressedAsState()
+    val parentScale by animateFloatAsState(
+        targetValue = if (parentPressed && !reducedMotion) 0.93f else 1f,
+        animationSpec = if (reducedMotion) tween(0) else spring(
+            dampingRatio = Spring.DampingRatioMediumBouncy,
+            stiffness = Spring.StiffnessMedium
+        ),
+        label = "top_parent_scale"
+    )
+    val parentLipOffset by animateDpAsState(
+        targetValue = if (parentPressed) 2.dp else 0.dp,
+        animationSpec = tween(durationMillis = if (reducedMotion) 0 else 70),
+        label = "top_parent_press"
+    )
+
     Column(
         modifier = modifier
             .fillMaxWidth()
-            .background(SurfaceWhite)
+            .background(ClayGlassBar)
             .windowInsetsPadding(WindowInsets.statusBars)
             .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal))
     ) {
@@ -171,92 +274,169 @@ internal fun SchoolbagTopBar(
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(10.dp)
         ) {
-            // Left: Active Child Pill (gets all available space before right pills)
+            // Left: Frosted Glass Cream Child Pill with real 3D clay origami boat
             Box(modifier = Modifier.weight(1f), contentAlignment = Alignment.CenterStart) {
                 Row(
                     modifier = Modifier
                         .heightIn(min = HahoTokens.TouchTargetMin)
-                        .clip(CircleShape)
-                        .background(PeriwinkleBlue, CircleShape)
-                        .clickable(role = Role.Button, onClick = onOpenProfileSwitcher)
-                        .padding(start = 8.dp, end = 14.dp, top = 6.dp, bottom = 6.dp)
+                        .graphicsLayer {
+                            scaleX = profileScale
+                            scaleY = profileScale
+                        }
+                        .clayGlassSurface(
+                            fillColor = ClayGlassWhite,
+                            lipColor = ClayCardLip,
+                            cornerRadius = 999.dp,
+                            lipHeight = 3.dp,
+                            pressedOffset = profileLipOffset,
+                            showGlossStripe = true,
+                            rimColor = ClayGlassRim
+                        )
+                        .clickable(
+                            interactionSource = profileInteraction,
+                            indication = null,
+                            role = Role.Button,
+                            onClick = {
+                                haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                                onOpenProfileSwitcher()
+                            }
+                        )
+                        .padding(
+                            start = 12.dp,
+                            end = 18.dp,
+                            top = 7.dp + profileLipOffset,
+                            bottom = 7.dp + (3.dp - profileLipOffset).coerceAtLeast(0.dp)
+                        )
                         .testTag("profile_switcher_pill"),
                     verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
-                    Box(
-                        modifier = Modifier
-                            .size(30.dp)
-                            .background(SurfaceWhite, CircleShape),
-                        contentAlignment = Alignment.Center
-                    ) {
-                        Text(
-                            text = state.activeChildName.take(1).uppercase(),
-                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                            color = InkNavy
-                        )
-                    }
+                    Image(
+                        painter = painterResource(id = R.drawable.clay_ic_boat),
+                        contentDescription = null,
+                        contentScale = ContentScale.Fit,
+                        modifier = Modifier.size(30.dp)
+                    )
                     Text(
-                        text = "${state.activeChildName} · Kelas ${state.selectedKelas}",
-                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
-                        color = SurfaceWhite,
+                        text = if (compactWidth) {
+                            "${state.activeChildName} · K${state.selectedKelas}"
+                        } else {
+                            "${state.activeChildName} · Kelas ${state.selectedKelas}"
+                        },
+                        style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
+                        color = ClayCocoa,
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis
                     )
                 }
             }
 
-            // Right: Compact Stars Pill
+            // Right: Soft Glowing Clay Star Pill (tap to bounce!)
             Row(
                 modifier = Modifier
                     .heightIn(min = HahoTokens.TouchTargetMin)
-                    .background(MarigoldAmber, CircleShape)
-                    .padding(horizontal = 12.dp, vertical = 8.dp),
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(4.dp)
-            ) {
-                Icon(
-                    imageVector = Icons.Rounded.Star,
-                    contentDescription = "Total bintang",
-                    tint = InkNavy,
-                    modifier = Modifier.size(18.dp)
-                )
-                Text(
-                    text = "${state.totalStars}",
-                    style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                    color = InkNavy
-                )
-            }
-
-            // Right: Calm Jet Black Parent Area Pill
-            Row(
-                modifier = Modifier
-                    .heightIn(min = HahoTokens.TouchTargetMin)
-                    .clip(CircleShape)
-                    .background(InkBlack, CircleShape)
-                    .clickable(role = Role.Button, onClick = onOpenParentArea)
-                    .padding(horizontal = if (compactWidth) 12.dp else 16.dp, vertical = 10.dp)
-                    .testTag("open_parent_area_button"),
+                    .graphicsLayer {
+                        scaleX = starScale
+                        scaleY = starScale
+                        rotationZ = starRotation
+                    }
+                    .clayGlassSurface(
+                        fillColor = Color(0xFFFFF4CC),
+                        lipColor = Color(0xFFEAD99A),
+                        cornerRadius = 999.dp,
+                        lipHeight = 3.dp,
+                        showGlossStripe = true,
+                        rimColor = ClayGlassRim
+                    )
+                    .clickable(
+                        interactionSource = remember { MutableInteractionSource() },
+                        indication = null
+                    ) {
+                        haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                        starBounceTick++
+                    }
+                    .padding(horizontal = 14.dp, vertical = 8.dp)
+                    .padding(bottom = 2.dp),
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(6.dp)
             ) {
-                Icon(
-                    imageVector = Icons.Rounded.Lock,
-                    contentDescription = "Area Orang Tua",
-                    tint = if (hasAppUpdate) SunnyYellow else SurfaceWhite,
-                    modifier = Modifier.size(18.dp)
+                Image(
+                    painter = painterResource(id = R.drawable.clay_ic_star),
+                    contentDescription = "Total bintang",
+                    contentScale = ContentScale.Fit,
+                    modifier = Modifier.size(24.dp)
                 )
-                if (!compactWidth) {
-                    Text(
-                        text = if (hasAppUpdate) "Orang Tua · Baru" else "Orang Tua",
-                        style = MaterialTheme.typography.labelLarge,
-                        color = SurfaceWhite,
-                        maxLines = 1
+                Text(
+                    text = "${state.totalStars}",
+                    style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
+                    color = ClayCocoa
+                )
+            }
+
+            // Right: Soft Cream Glass Parent Area Pill with real 3D clay padlock
+            Box(
+                modifier = Modifier
+                    .then(
+                        if (compactWidth) Modifier.size(HahoTokens.TouchTargetMin)
+                        else Modifier.heightIn(min = HahoTokens.TouchTargetMin)
                     )
+                    .graphicsLayer {
+                        scaleX = parentScale
+                        scaleY = parentScale
+                    }
+                    .clayGlassSurface(
+                        fillColor = if (hasAppUpdate) Color(0xFFFFF2C2) else ClayGlassWhite,
+                        lipColor = if (hasAppUpdate) ClaySunnyLip.copy(alpha = 0.7f) else ClayCardLip,
+                        cornerRadius = 999.dp,
+                        lipHeight = 3.dp,
+                        pressedOffset = parentLipOffset,
+                        showGlossStripe = true,
+                        rimColor = ClayGlassRim
+                    )
+                    .clickable(
+                        interactionSource = parentInteraction,
+                        indication = null,
+                        role = Role.Button,
+                        onClick = {
+                            haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                            onOpenParentArea()
+                        }
+                    )
+                    .padding(
+                        horizontal = if (compactWidth) 0.dp else 16.dp,
+                        vertical = if (compactWidth) 0.dp else 8.dp
+                    )
+                    .padding(top = parentLipOffset, bottom = (3.dp - parentLipOffset).coerceAtLeast(0.dp))
+                    .testTag("open_parent_area_button"),
+                contentAlignment = Alignment.Center
+            ) {
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(7.dp)
+                ) {
+                    Image(
+                        painter = painterResource(id = R.drawable.clay_ic_lock),
+                        contentDescription = "Area Orang Tua",
+                        contentScale = ContentScale.Fit,
+                        modifier = Modifier.size(22.dp)
+                    )
+                    if (!compactWidth) {
+                        Text(
+                            text = if (hasAppUpdate) "Orang Tua · Baru" else "Orang Tua",
+                            style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
+                            color = ClayCocoa,
+                            maxLines = 1
+                        )
+                    }
                 }
             }
         }
-        FiveColorStripe()
+        Box(
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(2.dp)
+                .background(ClayCardLip.copy(alpha = 0.55f))
+        )
     }
 }
 
@@ -266,52 +446,49 @@ internal fun SchoolbagSideRail(
     onSelectRoom: (SchoolbagRoom) -> Unit,
     modifier: Modifier = Modifier
 ) {
-    Column(
-        modifier = modifier
-            .width(104.dp)
-            .fillMaxHeight()
-            .background(SurfaceWhite)
-            .border(HahoTokens.OutlineThin, BorderWarm)
-            .padding(horizontal = 8.dp, vertical = 14.dp),
-        verticalArrangement = Arrangement.spacedBy(10.dp),
-        horizontalAlignment = Alignment.CenterHorizontally
-    ) {
-        SchoolbagRoom.entries.forEach { room ->
-            val isActive = room == activeRoom
+    Row(modifier = modifier.fillMaxHeight()) {
+        Column(
+            modifier = Modifier
+                .width(114.dp)
+                .fillMaxHeight()
+                .background(ClayGlassBar)
+                .padding(horizontal = 10.dp, vertical = 14.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp),
+            horizontalAlignment = Alignment.CenterHorizontally
+        ) {
+            // Compact stacked brand mark matching the approved tablet concept
             Column(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .heightIn(min = 68.dp)
-                    .clip(RoundedCornerShape(HahoTokens.RadiusMedium))
-                    .background(if (isActive) SunnyYellow else Color.Transparent)
-                    .then(
-                        if (isActive) Modifier.border(1.5.dp, InkNavy, RoundedCornerShape(HahoTokens.RadiusMedium))
-                        else Modifier
-                    )
-                    .clickable(role = Role.Tab) { onSelectRoom(room) }
-                    .padding(vertical = 10.dp, horizontal = 4.dp)
-                    .semantics { selected = isActive; role = Role.Tab }
-                    .testTag("schoolbag_nav_${room.id}"),
                 horizontalAlignment = Alignment.CenterHorizontally,
-                verticalArrangement = Arrangement.spacedBy(4.dp)
+                modifier = Modifier.padding(top = 2.dp, bottom = 6.dp)
             ) {
-                Icon(
-                    imageVector = room.icon,
-                    contentDescription = room.label,
-                    tint = if (isActive) InkNavy else InkMuted,
-                    modifier = Modifier.size(26.dp)
+                Text(
+                    text = "Haho",
+                    style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
+                    color = ClayCocoa,
+                    lineHeight = MaterialTheme.typography.titleLarge.lineHeight
                 )
                 Text(
-                    text = room.label,
-                    style = MaterialTheme.typography.labelSmall.copy(
-                        fontWeight = if (isActive) FontWeight.ExtraBold else FontWeight.SemiBold
-                    ),
-                    color = if (isActive) InkNavy else InkMuted,
-                    maxLines = 1,
-                    overflow = TextOverflow.Ellipsis
+                    text = "Learn",
+                    style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                    color = ClayCocoa
+                )
+            }
+            SchoolbagRoom.entries.forEach { room ->
+                ClayNavTab(
+                    room = room,
+                    isActive = room == activeRoom,
+                    compact = false,
+                    onClick = { onSelectRoom(room) },
+                    modifier = Modifier.fillMaxWidth()
                 )
             }
         }
+        Box(
+            modifier = Modifier
+                .width(2.dp)
+                .fillMaxHeight()
+                .background(ClayCardLip.copy(alpha = 0.55f))
+        )
     }
 }
 
@@ -324,59 +501,137 @@ internal fun SchoolbagBottomBar(
     Column(
         modifier = modifier
             .fillMaxWidth()
-            .background(SurfaceWhite)
+            .background(ClayGlassBar)
             .windowInsetsPadding(WindowInsets.navigationBars)
     ) {
-        HorizontalDivider(thickness = 1.dp, color = BorderWarm)
+        Box(
+            modifier = Modifier
+                .fillMaxWidth()
+                .height(1.5.dp)
+                .background(ClayCardLip.copy(alpha = 0.55f))
+        )
         Row(
             modifier = Modifier
                 .fillMaxWidth()
-                .padding(horizontal = 8.dp, vertical = 6.dp),
-            horizontalArrangement = Arrangement.SpaceEvenly,
+                .padding(horizontal = 10.dp, vertical = 8.dp),
+            horizontalArrangement = Arrangement.spacedBy(6.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
             SchoolbagRoom.entries.forEach { room ->
-                val isActive = room == activeRoom
-                Column(
-                    modifier = Modifier
-                        .weight(1f)
-                        .heightIn(min = 56.dp)
-                        .clip(RoundedCornerShape(HahoTokens.RadiusMedium))
-                        .background(if (isActive) SunnyYellow else Color.Transparent)
-                        .then(
-                            if (isActive) Modifier.border(1.5.dp, InkNavy, RoundedCornerShape(HahoTokens.RadiusMedium))
-                            else Modifier
-                        )
-                        .clickable(role = Role.Tab) { onSelectRoom(room) }
-                        .padding(vertical = 6.dp, horizontal = 4.dp)
-                        .semantics { selected = isActive; role = Role.Tab }
-                        .testTag("schoolbag_nav_${room.id}"),
-                    horizontalAlignment = Alignment.CenterHorizontally,
-                    verticalArrangement = Arrangement.spacedBy(2.dp)
-                ) {
-                    Icon(
-                        imageVector = room.icon,
-                        contentDescription = room.label,
-                        tint = if (isActive) InkNavy else InkMuted,
-                        modifier = Modifier.size(24.dp)
-                    )
-                    Text(
-                        text = room.label,
-                        style = MaterialTheme.typography.labelSmall.copy(
-                            fontWeight = if (isActive) FontWeight.ExtraBold else FontWeight.SemiBold
-                        ),
-                        color = if (isActive) InkNavy else InkMuted,
-                        maxLines = 1,
-                        overflow = TextOverflow.Ellipsis
-                    )
-                }
+                ClayNavTab(
+                    room = room,
+                    isActive = room == activeRoom,
+                    compact = true,
+                    onClick = { onSelectRoom(room) },
+                    modifier = Modifier.weight(1f)
+                )
             }
         }
     }
 }
 
+@Composable
+private fun ClayNavTab(
+    room: SchoolbagRoom,
+    isActive: Boolean,
+    compact: Boolean,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    val reducedMotion = isReducedMotionEnabled()
+    val haptic = LocalHapticFeedback.current
+    val interaction = remember { MutableInteractionSource() }
+    val pressed by interaction.collectIsPressedAsState()
+
+    val iconAccent = when (room) {
+        SchoolbagRoom.TODAY -> ClaySunnyLip
+        SchoolbagRoom.SUBJECTS -> ClaySkyBlue
+        SchoolbagRoom.STUDIO -> ClayCoralPink
+        SchoolbagRoom.MY_STUFF -> ClayMintGreen
+    }
+    val fillColor by animateColorAsState(
+        targetValue = if (isActive) ClaySunnyYellow else Color.Transparent,
+        animationSpec = tween(durationMillis = if (reducedMotion) 0 else 200),
+        label = "nav_fill_${room.id}"
+    )
+    val scale by animateFloatAsState(
+        targetValue = when {
+            pressed && !reducedMotion -> 0.90f
+            isActive && !reducedMotion -> 1.03f
+            else -> 1f
+        },
+        animationSpec = if (reducedMotion) tween(0) else spring(
+            dampingRatio = Spring.DampingRatioMediumBouncy,
+            stiffness = Spring.StiffnessMedium
+        ),
+        label = "nav_scale_${room.id}"
+    )
+    val lipOffset by animateDpAsState(
+        targetValue = if (pressed && isActive) 2.dp else 0.dp,
+        animationSpec = tween(durationMillis = if (reducedMotion) 0 else 70),
+        label = "nav_press_${room.id}"
+    )
+
+    Column(
+        modifier = modifier
+            .heightIn(min = if (compact) 58.dp else 70.dp)
+            .graphicsLayer {
+                scaleX = scale
+                scaleY = scale
+            }
+            .then(
+                if (isActive) {
+                    Modifier.clayGlassSurface(
+                        fillColor = fillColor,
+                        lipColor = ClaySunnyLip,
+                        cornerRadius = 20.dp,
+                        lipHeight = 3.dp,
+                        pressedOffset = lipOffset,
+                        showGlossStripe = true,
+                        rimColor = ClayGlassRim
+                    )
+                } else {
+                    Modifier.clip(RoundedCornerShape(20.dp))
+                }
+            )
+            .clickable(
+                interactionSource = interaction,
+                indication = null,
+                role = Role.Tab,
+                onClick = {
+                    haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                    onClick()
+                }
+            )
+            .padding(
+                vertical = if (compact) 7.dp else 10.dp,
+                horizontal = 4.dp
+            )
+            .semantics { selected = isActive; role = Role.Tab }
+            .testTag("schoolbag_nav_${room.id}"),
+        horizontalAlignment = Alignment.CenterHorizontally,
+        verticalArrangement = Arrangement.spacedBy(if (compact) 3.dp else 4.dp)
+    ) {
+        Image(
+            painter = painterResource(id = room.clayIconRes),
+            contentDescription = room.label,
+            contentScale = ContentScale.Fit,
+            modifier = Modifier.size(if (compact) 34.dp else 44.dp)
+        )
+        Text(
+            text = room.label,
+            style = MaterialTheme.typography.labelSmall.copy(
+                fontWeight = if (isActive) FontWeight.ExtraBold else FontWeight.Bold
+            ),
+            color = if (isActive) ClayCocoa else InkMuted,
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis
+        )
+    }
+}
+
 /**
- * ROOM 1: "Hari Ini" — Calm, scannable start screen with ONLY 2 focal cards + 1 quiet bottom bar.
+ * ROOM 1: "Hari Ini" — Animated clay + frosted-glass start screen (Tab S2–safe, zero blur).
  */
 @Composable
 internal fun TodayRoom(
@@ -402,8 +657,9 @@ internal fun TodayRoom(
     Box(
         modifier = modifier
             .fillMaxSize()
+            .background(ClayCreamCanvas)
             .verticalScroll(rememberScrollState())
-            .padding(horizontal = if (isWide) 28.dp else 16.dp, vertical = 18.dp)
+            .padding(horizontal = if (isWide) 28.dp else 14.dp, vertical = if (isWide) 18.dp else 10.dp)
             .testTag("room_today"),
         contentAlignment = Alignment.TopCenter
     ) {
@@ -411,7 +667,7 @@ internal fun TodayRoom(
             modifier = Modifier
                 .widthIn(max = 880.dp)
                 .fillMaxWidth(),
-            verticalArrangement = Arrangement.spacedBy(16.dp)
+            verticalArrangement = Arrangement.spacedBy(if (isWide) 16.dp else 11.dp)
         ) {
             if (isWide) {
                 Row(
@@ -419,39 +675,55 @@ internal fun TodayRoom(
                     horizontalArrangement = Arrangement.spacedBy(18.dp),
                     verticalAlignment = Alignment.Top
                 ) {
+                    ClayGlassEntrance(delayMillis = 0, modifier = Modifier.weight(1.06f)) {
+                        DailyMissionHeroTile(
+                            state = state,
+                            isWide = true,
+                            onStartDailyMission = onStartDailyMission,
+                            onStartMistakeReview = onStartMistakeReview,
+                            onStartSpacedReview = onStartSpacedReview,
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .heightIn(min = 398.dp)
+                        )
+                    }
+                    ClayGlassEntrance(delayMillis = 70, modifier = Modifier.weight(0.94f)) {
+                        ContinueLearningTile(
+                            state = state,
+                            isWide = true,
+                            activeStop = activeStop,
+                            onLaunchPinnedTopic = onLaunchPinnedTopic,
+                            onStartAdventureStop = onStartAdventureStop,
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .heightIn(min = 398.dp)
+                        )
+                    }
+                }
+            } else {
+                ClayGlassEntrance(delayMillis = 0) {
                     DailyMissionHeroTile(
                         state = state,
+                        isWide = false,
                         onStartDailyMission = onStartDailyMission,
                         onStartMistakeReview = onStartMistakeReview,
                         onStartSpacedReview = onStartSpacedReview,
-                        modifier = Modifier.weight(1.1f)
+                        modifier = Modifier.fillMaxWidth()
                     )
+                }
+                ClayGlassEntrance(delayMillis = 70) {
                     ContinueLearningTile(
                         state = state,
+                        isWide = false,
                         activeStop = activeStop,
                         onLaunchPinnedTopic = onLaunchPinnedTopic,
                         onStartAdventureStop = onStartAdventureStop,
-                        modifier = Modifier.weight(0.9f)
+                        modifier = Modifier.fillMaxWidth()
                     )
                 }
-            } else {
-                DailyMissionHeroTile(
-                    state = state,
-                    onStartDailyMission = onStartDailyMission,
-                    onStartMistakeReview = onStartMistakeReview,
-                    onStartSpacedReview = onStartSpacedReview,
-                    modifier = Modifier.fillMaxWidth()
-                )
-                ContinueLearningTile(
-                    state = state,
-                    activeStop = activeStop,
-                    onLaunchPinnedTopic = onLaunchPinnedTopic,
-                    onStartAdventureStop = onStartAdventureStop,
-                    modifier = Modifier.fillMaxWidth()
-                )
             }
 
-            // Cohesive bottom progress cards (Peta Misi + Koleksi Stiker)
+            // Cohesive 3D clay bottom progress cards (Peta Misi + Stikerku)
             val allStops = state.adventureChapters.flatMap { it.stops }
             val completedStops = allStops.count { it.status == AdventureStopStatus.COMPLETED }
             val mapProgress = if (allStops.isNotEmpty()) completedStops.toFloat() / allStops.size else 0f
@@ -459,118 +731,178 @@ internal fun TodayRoom(
 
             Row(
                 modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(12.dp),
+                horizontalArrangement = Arrangement.spacedBy(14.dp),
                 verticalAlignment = Alignment.Top
             ) {
                 if (state.adventureChapters.isNotEmpty()) {
-                    HahoTile(
-                        fillColor = SurfaceWhite,
-                        borderColor = InkNavy,
-                        cornerRadius = HahoTokens.RadiusLarge,
-                        shadowSize = HahoTokens.ShadowSmall,
-                        contentPadding = PaddingValues(14.dp),
-                        onClick = onOpenAdventureMap,
-                        modifier = Modifier
-                            .weight(1f)
-                            .testTag("open_adventure_map_pill")
-                    ) {
-                        Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                            Row(
-                                verticalAlignment = Alignment.CenterVertically,
-                                horizontalArrangement = Arrangement.spacedBy(10.dp)
-                            ) {
-                                Box(
-                                    modifier = Modifier
-                                        .size(40.dp)
-                                        .background(PastelMint, RoundedCornerShape(12.dp))
-                                        .border(1.5.dp, InkNavy, RoundedCornerShape(12.dp)),
-                                    contentAlignment = Alignment.Center
+                    ClayGlassEntrance(delayMillis = 130, modifier = Modifier.weight(1f)) {
+                        ClayGlassCard(
+                            fillColor = ClaySkyTint,
+                            lipColor = ClaySkyTintLip,
+                            cornerRadius = 26.dp,
+                            lipHeight = 5.dp,
+                            contentPadding = PaddingValues(horizontal = 16.dp, vertical = 14.dp),
+                            onClick = onOpenAdventureMap,
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .testTag("open_adventure_map_pill")
+                        ) {
+                            if (isWide) {
+                                Row(
+                                    modifier = Modifier.fillMaxWidth(),
+                                    verticalAlignment = Alignment.CenterVertically,
+                                    horizontalArrangement = Arrangement.spacedBy(14.dp)
                                 ) {
-                                    Icon(
-                                        imageVector = Icons.Rounded.Map,
+                                    Image(
+                                        painter = painterResource(id = R.drawable.clay_peta_misi),
                                         contentDescription = null,
-                                        tint = InkNavy,
-                                        modifier = Modifier.size(22.dp)
+                                        contentScale = ContentScale.Fit,
+                                        modifier = Modifier.size(width = 88.dp, height = 74.dp)
                                     )
+                                    Column(
+                                        modifier = Modifier.weight(1f),
+                                        verticalArrangement = Arrangement.spacedBy(7.dp)
+                                    ) {
+                                        Text(
+                                            text = "Peta Misi",
+                                            style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                                            color = ClayCocoa,
+                                            maxLines = 1,
+                                            overflow = TextOverflow.Ellipsis
+                                        )
+                                        ClayGlassProgressBar(
+                                            progress = mapProgress,
+                                            fillColor = ClayMintGreen,
+                                            trackColor = SurfaceWhite.copy(alpha = 0.72f),
+                                            height = 11.dp,
+                                            modifier = Modifier.fillMaxWidth()
+                                        )
+                                        Text(
+                                            text = "$completedStops / ${allStops.size} Pos",
+                                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.SemiBold),
+                                            color = ClayCocoa.copy(alpha = 0.80f),
+                                            maxLines = 1
+                                        )
+                                    }
                                 }
-                                Column(modifier = Modifier.weight(1f)) {
+                            } else {
+                                Column(
+                                    modifier = Modifier.fillMaxWidth(),
+                                    horizontalAlignment = Alignment.CenterHorizontally,
+                                    verticalArrangement = Arrangement.spacedBy(4.dp)
+                                ) {
+                                    Image(
+                                        painter = painterResource(id = R.drawable.clay_peta_misi),
+                                        contentDescription = null,
+                                        contentScale = ContentScale.Fit,
+                                        modifier = Modifier.size(width = 72.dp, height = 56.dp)
+                                    )
                                     Text(
                                         text = "Peta Misi",
                                         style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
-                                        color = InkNavy,
-                                        maxLines = 1,
-                                        overflow = TextOverflow.Ellipsis
+                                        color = ClayCocoa,
+                                        maxLines = 1
+                                    )
+                                    ClayGlassProgressBar(
+                                        progress = mapProgress,
+                                        fillColor = ClayMintGreen,
+                                        trackColor = SurfaceWhite.copy(alpha = 0.72f),
+                                        height = 8.dp,
+                                        modifier = Modifier.fillMaxWidth()
                                     )
                                     Text(
-                                        text = "$completedStops/${allStops.size} misi tuntas",
-                                        style = MaterialTheme.typography.labelSmall,
-                                        color = InkMuted,
-                                        maxLines = 1,
-                                        overflow = TextOverflow.Ellipsis
+                                        text = "$completedStops / ${allStops.size}",
+                                        style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold),
+                                        color = ClayCocoa.copy(alpha = 0.80f),
+                                        maxLines = 1
                                     )
                                 }
                             }
-                            HahoProgressBar(
-                                progress = mapProgress,
-                                fillColor = AquaDeep,
-                                trackColor = PaperWarm,
-                                height = 8.dp
-                            )
                         }
                     }
                 }
 
-                HahoTile(
-                    fillColor = SurfaceWhite,
-                    borderColor = InkNavy,
-                    cornerRadius = HahoTokens.RadiusLarge,
-                    shadowSize = HahoTokens.ShadowSmall,
-                    contentPadding = PaddingValues(14.dp),
-                    onClick = onGoToMyStuff,
-                    modifier = Modifier.weight(1f)
-                ) {
-                    Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                        Row(
-                            verticalAlignment = Alignment.CenterVertically,
-                            horizontalArrangement = Arrangement.spacedBy(10.dp)
-                        ) {
-                            Box(
-                                modifier = Modifier
-                                    .size(40.dp)
-                                    .background(PastelPeach, RoundedCornerShape(12.dp))
-                                    .border(1.5.dp, InkNavy, RoundedCornerShape(12.dp)),
-                                contentAlignment = Alignment.Center
+                ClayGlassEntrance(delayMillis = 180, modifier = Modifier.weight(1f)) {
+                    ClayGlassCard(
+                        fillColor = ClayCoralTint,
+                        lipColor = ClayCoralTintLip,
+                        cornerRadius = 26.dp,
+                        lipHeight = 5.dp,
+                        contentPadding = PaddingValues(horizontal = 16.dp, vertical = 14.dp),
+                        onClick = onGoToMyStuff,
+                        modifier = Modifier.fillMaxWidth()
+                    ) {
+                        if (isWide) {
+                            Row(
+                                modifier = Modifier.fillMaxWidth(),
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.spacedBy(14.dp)
                             ) {
-                                Icon(
-                                    imageVector = Icons.Rounded.Star,
+                                Image(
+                                    painter = painterResource(id = R.drawable.clay_stikerku),
                                     contentDescription = null,
-                                    tint = InkNavy,
-                                    modifier = Modifier.size(22.dp)
+                                    contentScale = ContentScale.Fit,
+                                    modifier = Modifier.size(width = 96.dp, height = 74.dp)
                                 )
+                                Column(
+                                    modifier = Modifier.weight(1f),
+                                    verticalArrangement = Arrangement.spacedBy(7.dp)
+                                ) {
+                                    Text(
+                                        text = "Stikerku",
+                                        style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                                        color = ClayCocoa,
+                                        maxLines = 1,
+                                        overflow = TextOverflow.Ellipsis
+                                    )
+                                    ClayGlassProgressBar(
+                                        progress = stickerProgress,
+                                        fillColor = ClaySkyBlue,
+                                        trackColor = SurfaceWhite.copy(alpha = 0.72f),
+                                        height = 11.dp,
+                                        modifier = Modifier.fillMaxWidth()
+                                    )
+                                    Text(
+                                        text = "$unlockedStickerCount / $totalStickers Stiker",
+                                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.SemiBold),
+                                        color = ClayCocoa.copy(alpha = 0.80f),
+                                        maxLines = 1
+                                    )
+                                }
                             }
-                            Column(modifier = Modifier.weight(1f)) {
+                        } else {
+                            Column(
+                                modifier = Modifier.fillMaxWidth(),
+                                horizontalAlignment = Alignment.CenterHorizontally,
+                                verticalArrangement = Arrangement.spacedBy(4.dp)
+                            ) {
+                                Image(
+                                    painter = painterResource(id = R.drawable.clay_stikerku),
+                                    contentDescription = null,
+                                    contentScale = ContentScale.Fit,
+                                    modifier = Modifier.size(width = 78.dp, height = 56.dp)
+                                )
                                 Text(
                                     text = "Stikerku",
                                     style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
-                                    color = InkNavy,
-                                    maxLines = 1,
-                                    overflow = TextOverflow.Ellipsis
+                                    color = ClayCocoa,
+                                    maxLines = 1
+                                )
+                                ClayGlassProgressBar(
+                                    progress = stickerProgress,
+                                    fillColor = ClaySkyBlue,
+                                    trackColor = SurfaceWhite.copy(alpha = 0.72f),
+                                    height = 8.dp,
+                                    modifier = Modifier.fillMaxWidth()
                                 )
                                 Text(
-                                    text = "$unlockedStickerCount/$totalStickers stiker",
-                                    style = MaterialTheme.typography.labelSmall,
-                                    color = InkMuted,
-                                    maxLines = 1,
-                                    overflow = TextOverflow.Ellipsis
+                                    text = "$unlockedStickerCount / $totalStickers",
+                                    style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold),
+                                    color = ClayCocoa.copy(alpha = 0.80f),
+                                    maxLines = 1
                                 )
                             }
                         }
-                        HahoProgressBar(
-                            progress = stickerProgress,
-                            fillColor = MarigoldAmber,
-                            trackColor = PaperWarm,
-                            height = 8.dp
-                        )
                     }
                 }
             }
@@ -581,6 +913,7 @@ internal fun TodayRoom(
 @Composable
 private fun DailyMissionHeroTile(
     state: HomeUiState,
+    isWide: Boolean,
     onStartDailyMission: () -> Unit,
     onStartMistakeReview: () -> Unit,
     onStartSpacedReview: () -> Unit,
@@ -588,13 +921,16 @@ private fun DailyMissionHeroTile(
 ) {
     val done = state.dailyMissionCompletedToday
     val reducedMotion = isReducedMotionEnabled()
+    val haptic = LocalHapticFeedback.current
+
+    // Single looping ambient animation on Home: gentle boat bob inside the diorama window
     val floatOffsetDp = if (!reducedMotion) {
         val infinite = rememberInfiniteTransition(label = "daily_mission_float")
         val offset by infinite.animateFloat(
-            initialValue = -3f,
-            targetValue = 3f,
+            initialValue = -2.5f,
+            targetValue = 2.5f,
             animationSpec = infiniteRepeatable(
-                animation = tween(durationMillis = 2200, easing = FastOutSlowInEasing),
+                animation = tween(durationMillis = 2400, easing = FastOutSlowInEasing),
                 repeatMode = RepeatMode.Reverse
             ),
             label = "hero_art_bob"
@@ -602,118 +938,166 @@ private fun DailyMissionHeroTile(
         offset
     } else 0f
 
-    HahoTile(
-        fillColor = if (done) PastelMint else SunnyYellow,
-        borderColor = InkNavy,
-        cornerRadius = HahoTokens.RadiusLarge,
-        shadowSize = HahoTokens.ShadowMedium,
-        contentPadding = PaddingValues(20.dp),
-        modifier = modifier
-            .crayonTextureOverlay(alpha = 0.10f)
-            .testTag("today_daily_mission_card")
+    // Interactive tap-to-hop joy on the hero diorama!
+    var hopTick by remember { mutableIntStateOf(0) }
+    var hopping by remember { mutableStateOf(false) }
+    LaunchedEffect(hopTick) {
+        if (hopTick > 0 && !reducedMotion) {
+            hopping = true
+            delay(200)
+            hopping = false
+        }
+    }
+    val hopY by animateFloatAsState(
+        targetValue = if (hopping && !reducedMotion) -14f else 0f,
+        animationSpec = if (reducedMotion) tween(0) else spring(
+            dampingRatio = Spring.DampingRatioMediumBouncy,
+            stiffness = Spring.StiffnessMedium
+        ),
+        label = "hero_hop_y"
+    )
+    val hopTilt by animateFloatAsState(
+        targetValue = if (hopping && !reducedMotion) (if (hopTick % 2 == 0) 2.2f else -2.2f) else 0f,
+        animationSpec = if (reducedMotion) tween(0) else spring(
+            dampingRatio = Spring.DampingRatioMediumBouncy,
+            stiffness = Spring.StiffnessMedium
+        ),
+        label = "hero_hop_tilt"
+    )
+    val hopScale by animateFloatAsState(
+        targetValue = if (hopping && !reducedMotion) 1.04f else 1f,
+        animationSpec = if (reducedMotion) tween(0) else spring(
+            dampingRatio = Spring.DampingRatioMediumBouncy,
+            stiffness = Spring.StiffnessMedium
+        ),
+        label = "hero_hop_scale"
+    )
+
+    ClayGlassCard(
+        fillColor = if (done) ClayMintTint else ClaySunnyYellow,
+        lipColor = if (done) ClayMintTintLip else ClaySunnyLip,
+        cornerRadius = 28.dp,
+        lipHeight = 7.dp,
+        contentPadding = PaddingValues(if (isWide) 18.dp else 14.dp),
+        modifier = modifier.testTag("today_daily_mission_card")
     ) {
-        Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(12.dp)
+        Column(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalAlignment = Alignment.CenterHorizontally,
+            verticalArrangement = Arrangement.spacedBy(if (isWide) 12.dp else 8.dp)
+        ) {
+            // Full-width inset 3D clay ocean sailboat diorama window (matches approved concept!)
+            Box(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(if (isWide) 188.dp else 132.dp)
+                    .graphicsLayer {
+                        translationY = hopY
+                        rotationZ = hopTilt
+                        scaleX = hopScale
+                        scaleY = hopScale
+                    }
+                    .clip(RoundedCornerShape(20.dp))
+                    .background(Color(0xFFCBE7FA))
+                    .border(2.dp, ClayGlassRim, RoundedCornerShape(20.dp))
+                    .clickable(
+                        interactionSource = remember { MutableInteractionSource() },
+                        indication = null
+                    ) {
+                        haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                        hopTick++
+                    },
+                contentAlignment = Alignment.Center
             ) {
-                Column(
-                    modifier = Modifier.weight(1f),
-                    verticalArrangement = Arrangement.spacedBy(8.dp)
-                ) {
-                    Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                        HahoStickerBadge(
-                            text = if (done) "Selesai" else "5 Menit",
-                            fillColor = SurfaceWhite,
-                            icon = if (done) Icons.Rounded.CheckCircle else Icons.Rounded.Bolt,
-                            iconTint = if (done) KomoGreen else InkNavy
-                        )
-                        if (state.dailyStreakDays > 0) {
-                            HahoStickerBadge(
-                                text = "${state.dailyStreakDays} Hari",
-                                fillColor = SurfaceWhite
+                Image(
+                    painter = painterResource(id = R.drawable.clay_hero_boat),
+                    contentDescription = null,
+                    contentScale = ContentScale.Crop,
+                    modifier = Modifier
+                        .fillMaxSize()
+                        .graphicsLayer {
+                            translationY = floatOffsetDp * density
+                            scaleX = 1.05f
+                            scaleY = 1.05f
+                        }
+                )
+                // Optional tiny glossy badge on corner when completed or on streak
+                if (done || state.dailyStreakDays > 0) {
+                    Row(
+                        modifier = Modifier
+                            .align(Alignment.TopStart)
+                            .padding(10.dp),
+                        horizontalArrangement = Arrangement.spacedBy(6.dp)
+                    ) {
+                        if (done) {
+                            ClayGlassPill(
+                                text = "Selesai",
+                                fillColor = ClayGlassWhite,
+                                lipColor = ClayMintTintLip,
+                                textColor = ClayCocoa,
+                                icon = Icons.Rounded.CheckCircle,
+                                iconTint = ClayMintLip
                             )
                         }
-                    }
-
-                    Text(
-                        text = "Misi Harian",
-                        style = MaterialTheme.typography.headlineMedium.copy(fontWeight = FontWeight.ExtraBold),
-                        color = InkNavy
-                    )
-
-                    Text(
-                        text = if (done) {
-                            "Hebat! Misi hari ini tuntas. Kamu bisa berlatih lagi kapan saja."
-                        } else {
-                            "6 soal singkat campuran dari materi baru dan ulangan hari ini."
-                        },
-                        style = MaterialTheme.typography.bodyMedium,
-                        color = InkNavy.copy(alpha = 0.85f),
-                        maxLines = 3,
-                        overflow = TextOverflow.Ellipsis
-                    )
-                }
-
-                // Montessori hero artwork with gentle floating motion (max 1 looping animation on screen)
-                if (!done && state.activePaperBuddy == PaperBuddy.ORIGAMI_BOAT) {
-                    Image(
-                        painter = painterResource(id = R.drawable.ill_home_hero),
-                        contentDescription = null,
-                        contentScale = ContentScale.Crop,
-                        modifier = Modifier
-                            .size(width = 118.dp, height = 104.dp)
-                            .offset(y = floatOffsetDp.dp)
-                            .clip(RoundedCornerShape(HahoTokens.RadiusMedium))
-                    )
-                } else {
-                    Box(
-                        modifier = Modifier
-                            .size(width = 100.dp, height = 96.dp)
-                            .offset(y = floatOffsetDp.dp)
-                            .clip(RoundedCornerShape(HahoTokens.RadiusMedium))
-                            .background(SurfaceWhite.copy(alpha = 0.55f))
-                            .border(1.5.dp, InkNavy.copy(alpha = 0.25f), RoundedCornerShape(HahoTokens.RadiusMedium)),
-                        contentAlignment = Alignment.Center
-                    ) {
-                        PaperCraftBuddy(
-                            buddy = state.activePaperBuddy,
-                            pose = if (done) KomoPose.CHEERING else KomoPose.WAVING,
-                            size = 76.dp,
-                            animate = false
-                        )
+                        if (state.dailyStreakDays > 0) {
+                            ClayGlassPill(
+                                text = "${state.dailyStreakDays} Hari",
+                                fillColor = ClayGlassWhite,
+                                lipColor = ClaySunnyLip.copy(alpha = 0.55f),
+                                textColor = ClayCocoa
+                            )
+                        }
                     }
                 }
             }
 
-            HahoButton(
+            Text(
+                text = "Misi Harian",
+                style = MaterialTheme.typography.headlineMedium.copy(fontWeight = FontWeight.ExtraBold),
+                color = ClayCocoa,
+                textAlign = TextAlign.Center
+            )
+
+            Text(
+                text = if (done) {
+                    "Hebat! Misi hari ini tuntas."
+                } else {
+                    "6 soal seru siap dimainkan!"
+                },
+                style = MaterialTheme.typography.bodyLarge.copy(fontWeight = FontWeight.SemiBold),
+                color = ClayCocoa.copy(alpha = 0.85f),
+                textAlign = TextAlign.Center,
+                maxLines = 2,
+                overflow = TextOverflow.Ellipsis
+            )
+
+            ClayGlassButton(
                 text = if (done) "Main Lagi" else "Mulai Misi",
                 onClick = onStartDailyMission,
-                fillColor = InkBlack,
+                fillColor = ClayCocoa,
+                lipColor = ClayCocoaLip,
                 textColor = SurfaceWhite,
-                leadingIcon = Icons.Rounded.PlayArrow,
+                height = if (isWide) 56.dp else 50.dp,
                 modifier = Modifier
                     .fillMaxWidth()
-                    .heightIn(min = 58.dp)
                     .testTag("daily_mission_cta")
             )
 
-            // Quiet inline chip ONLY when mistakes or spaced reviews need extra focus
+            // Frosted glass inline chips ONLY when mistakes or spaced reviews need extra focus
             if (state.mistakeCount > 0 || state.dueReviewSkills.isNotEmpty()) {
                 Row(
                     modifier = Modifier
                         .fillMaxWidth()
                         .horizontalScroll(rememberScrollState()),
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally)
                 ) {
                     if (state.mistakeCount > 0) {
-                        HahoTile(
-                            fillColor = SurfaceWhite,
-                            borderColor = InkNavy,
-                            cornerRadius = HahoTokens.RadiusPill,
-                            shadowSize = 1.dp,
-                            contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
+                        ClayGlassCard(
+                            fillColor = ClayGlassWhite,
+                            lipColor = if (done) ClayMintTintLip else ClaySunnyLip.copy(alpha = 0.65f),
+                            cornerRadius = 999.dp,
+                            lipHeight = 3.dp,
+                            contentPadding = PaddingValues(horizontal = 14.dp, vertical = 9.dp),
                             onClick = onStartMistakeReview,
                             modifier = Modifier
                                 .heightIn(min = HahoTokens.TouchTargetMin)
@@ -723,23 +1107,23 @@ private fun DailyMissionHeroTile(
                                 verticalAlignment = Alignment.CenterVertically,
                                 horizontalArrangement = Arrangement.spacedBy(6.dp)
                             ) {
-                                Icon(Icons.Rounded.Refresh, contentDescription = null, tint = InkNavy, modifier = Modifier.size(18.dp))
+                                Icon(Icons.Rounded.Refresh, contentDescription = null, tint = ClayCocoa, modifier = Modifier.size(18.dp))
                                 Text(
                                     text = "Ulang Salah (${state.mistakeCount})",
                                     style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
-                                    color = InkNavy,
+                                    color = ClayCocoa,
                                     maxLines = 1
                                 )
                             }
                         }
                     }
                     if (state.dueReviewSkills.isNotEmpty()) {
-                        HahoTile(
-                            fillColor = SurfaceWhite,
-                            borderColor = InkNavy,
-                            cornerRadius = HahoTokens.RadiusPill,
-                            shadowSize = 1.dp,
-                            contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
+                        ClayGlassCard(
+                            fillColor = ClayGlassWhite,
+                            lipColor = if (done) ClayMintTintLip else ClaySunnyLip.copy(alpha = 0.65f),
+                            cornerRadius = 999.dp,
+                            lipHeight = 3.dp,
+                            contentPadding = PaddingValues(horizontal = 14.dp, vertical = 9.dp),
                             onClick = onStartSpacedReview,
                             modifier = Modifier
                                 .heightIn(min = HahoTokens.TouchTargetMin)
@@ -748,7 +1132,7 @@ private fun DailyMissionHeroTile(
                             Text(
                                 text = "Ulang Pintar (${state.dueReviewSkills.size})",
                                 style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
-                                color = InkNavy,
+                                color = ClayCocoa,
                                 maxLines = 1
                             )
                         }
@@ -762,99 +1146,151 @@ private fun DailyMissionHeroTile(
 @Composable
 private fun ContinueLearningTile(
     state: HomeUiState,
+    isWide: Boolean,
     activeStop: AdventureStop?,
     onLaunchPinnedTopic: (UpcomingTopicItem) -> Unit,
     onStartAdventureStop: (AdventureStop) -> Unit,
     modifier: Modifier = Modifier
 ) {
     val firstPinned = state.pinnedTopics.firstOrNull()
-    HahoTile(
-        fillColor = CanvasCream,
-        borderColor = InkNavy,
-        cornerRadius = HahoTokens.RadiusLarge,
-        shadowSize = HahoTokens.ShadowMedium,
-        contentPadding = PaddingValues(20.dp),
-        modifier = modifier.testTag("today_continue_card")
-    ) {
-        Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
-            if (firstPinned != null) {
-                HahoStickerBadge(
-                    text = "Persiapan Ulangan",
-                    fillColor = PastelSky,
-                    icon = Icons.Rounded.Bookmark,
-                    iconTint = InkNavy
-                )
-                Text(
-                    text = firstPinned.topic.title,
-                    style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
-                    color = InkNavy,
-                    maxLines = 2,
-                    overflow = TextOverflow.Ellipsis
-                )
-                HahoButton(
-                    text = "Latihan Sekarang",
-                    onClick = { onLaunchPinnedTopic(firstPinned) },
-                    fillColor = InkNavy,
-                    textColor = SurfaceWhite,
-                    leadingIcon = Icons.Rounded.PlayArrow,
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .heightIn(min = 58.dp)
-                )
-                if (state.pinnedTopics.size > 1) {
-                    Row(
+    val stopProgress = remember(activeStop, state.progressByTopic) {
+        val topicId = activeStop?.topic?.id
+        val mastery = if (topicId != null) state.progressByTopic[topicId]?.starsEarned ?: 0 else 0
+        when {
+            activeStop?.status == AdventureStopStatus.COMPLETED -> 1f
+            mastery > 0 -> (mastery / 3f).coerceIn(0.25f, 0.9f)
+            activeStop != null -> 0.55f
+            else -> 0f
+        }
+    }
+
+    Box(modifier = modifier.testTag("today_continue_card")) {
+        ClayGlassCard(
+            fillColor = ClayGlassWhite,
+            lipColor = ClayCardLip,
+            cornerRadius = 28.dp,
+            lipHeight = 7.dp,
+            topBandColor = ClaySkyBlue,
+            topBandHeight = if (isWide) 28.dp else 20.dp,
+            contentPadding = PaddingValues(
+                start = if (isWide) 22.dp else 16.dp,
+                end = if (isWide) 22.dp else 16.dp,
+                top = if (isWide) 42.dp else 30.dp,
+                bottom = if (isWide) 20.dp else 14.dp
+            ),
+            modifier = Modifier
+                .fillMaxWidth()
+                .heightIn(min = if (isWide) 398.dp else 0.dp)
+        ) {
+            Column(
+                modifier = Modifier.fillMaxWidth(),
+                verticalArrangement = Arrangement.spacedBy(if (isWide) 14.dp else 9.dp)
+            ) {
+                // Header row inside card matching approved concept
+                Box(modifier = Modifier.fillMaxWidth()) {
+                    Text(
+                        text = "Lanjut Belajar",
+                        style = (if (isWide) MaterialTheme.typography.headlineSmall else MaterialTheme.typography.titleLarge).copy(fontWeight = FontWeight.ExtraBold),
+                        color = ClayCocoa,
+                        modifier = Modifier
+                            .align(Alignment.CenterStart)
+                            .padding(end = 92.dp)
+                    )
+                }
+
+                HorizontalDivider(thickness = 1.dp, color = ClayCardLip.copy(alpha = 0.65f))
+
+                if (firstPinned != null) {
+                    ClayGlassPill(
+                        text = "Persiapan Ulangan",
+                        fillColor = ClaySkyBlue,
+                        lipColor = ClaySkyLip,
+                        textColor = SurfaceWhite,
+                        icon = Icons.Rounded.Bookmark,
+                        iconTint = SurfaceWhite
+                    )
+                    Text(
+                        text = firstPinned.topic.title,
+                        style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
+                        color = ClayCocoa,
+                        maxLines = 2,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                    ClayGlassProgressBar(
+                        progress = 0.45f,
+                        fillColor = ClayMintGreen,
+                        height = if (isWide) 14.dp else 11.dp,
+                        modifier = Modifier.fillMaxWidth()
+                    )
+                    if (isWide) Spacer(Modifier.height(14.dp))
+                    ClayGlassButton(
+                        text = "Latihan Sekarang",
+                        onClick = { onLaunchPinnedTopic(firstPinned) },
+                        fillColor = ClayCoralPink,
+                        lipColor = ClayCoralLip,
+                        textColor = SurfaceWhite,
+                        height = if (isWide) 56.dp else 48.dp,
+                        modifier = Modifier.fillMaxWidth()
+                    )
+                } else if (activeStop != null) {
+                    ClayGlassPill(
+                        text = activeStop.subject.displayLabelFor(state.activeFase),
+                        fillColor = ClaySkyBlue,
+                        lipColor = ClaySkyLip,
+                        textColor = SurfaceWhite
+                    )
+                    Text(
+                        text = activeStop.topic.title,
+                        style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
+                        color = ClayCocoa,
+                        maxLines = 2,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                    ClayGlassProgressBar(
+                        progress = stopProgress,
+                        fillColor = ClayMintGreen,
+                        height = if (isWide) 14.dp else 11.dp,
+                        modifier = Modifier.fillMaxWidth()
+                    )
+                    if (isWide) Spacer(Modifier.height(28.dp))
+                    ClayGlassButton(
+                        text = "Lanjut",
+                        onClick = { onStartAdventureStop(activeStop) },
+                        fillColor = ClayCoralPink,
+                        lipColor = ClayCoralLip,
+                        textColor = SurfaceWhite,
+                        height = if (isWide) 56.dp else 48.dp,
                         modifier = Modifier
                             .fillMaxWidth()
-                            .horizontalScroll(rememberScrollState()),
-                        horizontalArrangement = Arrangement.spacedBy(8.dp)
-                    ) {
-                        state.pinnedTopics.drop(1).forEach { item ->
-                            HahoButton(
-                                text = item.topic.title,
-                                onClick = { onLaunchPinnedTopic(item) },
-                                fillColor = SurfaceWhite,
-                                textColor = InkNavy,
-                                shadowSize = HahoTokens.ShadowSmall,
-                                contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp)
-                            )
-                        }
-                    }
+                            .testTag("today_continue_btn")
+                    )
+                } else {
+                    ClayGlassPill(
+                        text = "Kelas ${state.selectedKelas}",
+                        fillColor = ClayMintTint,
+                        lipColor = ClayMintTintLip,
+                        textColor = ClayCocoa
+                    )
+                    Text(
+                        text = "Pilih pelajaranmu di tab Pelajaran!",
+                        style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
+                        color = ClayCocoa
+                    )
                 }
-            } else if (activeStop != null) {
-                val subjColor = subjectAccentColor(activeStop.subject)
-                val onSubj = subjectOnAccentColor(activeStop.subject)
-                HahoStickerBadge(
-                    text = activeStop.subject.displayLabelFor(state.activeFase),
-                    fillColor = subjColor,
-                    textColor = onSubj
-                )
-                Text(
-                    text = activeStop.topic.title,
-                    style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
-                    color = InkNavy,
-                    maxLines = 2,
-                    overflow = TextOverflow.Ellipsis
-                )
-                HahoButton(
-                    text = "Lanjut Belajar",
-                    onClick = { onStartAdventureStop(activeStop) },
-                    fillColor = InkNavy,
-                    textColor = SurfaceWhite,
-                    leadingIcon = Icons.Rounded.PlayArrow,
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .heightIn(min = 58.dp)
-                        .testTag("today_continue_btn")
-                )
-            } else {
-                HahoStickerBadge(text = "Kelas ${state.selectedKelas}", fillColor = PastelMint)
-                Text(
-                    text = "Pilih pelajaranmu di tab Pelajaran!",
-                    style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
-                    color = InkNavy
-                )
             }
         }
+
+        // Real 3D clay study trio perched on top-right corner (overlapping sky band just like concept!)
+        Image(
+            painter = painterResource(id = R.drawable.clay_books_abacus),
+            contentDescription = null,
+            contentScale = ContentScale.Fit,
+            modifier = Modifier
+                .align(Alignment.TopEnd)
+                .padding(end = 10.dp)
+                .offset(y = (-6).dp)
+                .size(width = if (isWide) 114.dp else 90.dp, height = if (isWide) 96.dp else 76.dp)
+        )
     }
 }
 

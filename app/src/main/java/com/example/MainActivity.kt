@@ -80,9 +80,11 @@ import com.example.ui.theme.KomoGreen
 import com.example.ui.theme.PastelMint
 import com.example.ui.theme.SurfaceWhite
 import com.google.firebase.Firebase
+import com.google.firebase.FirebaseApp
 import com.google.firebase.auth.FirebaseAuth
 import com.google.firebase.auth.auth
 import com.google.firebase.firestore.FirebaseFirestore
+import kotlinx.coroutines.flow.flowOf
 import java.io.File
 
 class MainActivity : ComponentActivity() {
@@ -99,14 +101,19 @@ class MainActivity : ComponentActivity() {
 }
 
 @Composable
-fun AppNavigation(auth: FirebaseAuth = Firebase.auth) {
+fun AppNavigation(auth: FirebaseAuth? = null) {
     val context = LocalContext.current
+    val resolvedAuth = remember(auth, context) {
+        auth ?: if (FirebaseApp.getApps(context).isNotEmpty()) Firebase.auth else null
+    }
     val authPrefs = remember(context) {
         context.applicationContext.getSharedPreferences("haho_auth_prefs", Context.MODE_PRIVATE)
     }
-    val currentUser by auth.authStateFlow().collectAsStateWithLifecycle(initialValue = auth.currentUser)
-    var guestModeEnabled by remember {
-        mutableStateOf(authPrefs.getBoolean("guest_mode_enabled", false))
+    val currentUser by remember(resolvedAuth) {
+        resolvedAuth?.authStateFlow() ?: flowOf(null)
+    }.collectAsStateWithLifecycle(initialValue = resolvedAuth?.currentUser)
+    var guestModeEnabled by remember(resolvedAuth) {
+        mutableStateOf(resolvedAuth == null || authPrefs.getBoolean("guest_mode_enabled", false))
     }
     var showAuthFromGuest by remember { mutableStateOf(false) }
 
@@ -160,7 +167,9 @@ fun AppNavigation(auth: FirebaseAuth = Firebase.auth) {
                     currentUserId = "",
                     userEmail = null,
                     userDisplayName = null,
-                    onRequestGoogleSignIn = { showAuthFromGuest = true },
+                    onRequestGoogleSignIn = {
+                        if (resolvedAuth != null) showAuthFromGuest = true
+                    },
                     onDidSignOut = {}
                 )
             }
