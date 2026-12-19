@@ -2,10 +2,23 @@ package com.example.report
 
 import android.content.Context
 import android.content.Intent
+import android.graphics.Canvas
+import android.graphics.Color
+import android.graphics.Paint
+import android.graphics.RectF
+import android.graphics.Typeface
+import android.graphics.pdf.PdfDocument
+import android.os.Bundle
+import android.os.CancellationSignal
+import android.os.ParcelFileDescriptor
+import android.print.PageRange
 import android.print.PrintAttributes
+import android.print.PrintDocumentAdapter
+import android.print.PrintDocumentInfo
 import android.print.PrintManager
-import android.webkit.WebView
-import android.webkit.WebViewClient
+import android.text.Layout
+import android.text.StaticLayout
+import android.text.TextPaint
 import com.example.data.SpacedRepetitionScheduler
 import com.example.data.local.PortfolioEntryEntity
 import com.example.data.local.SkillMasteryEntity
@@ -34,7 +47,7 @@ data class WeeklyReportData(
 /**
  * 100% Free, Offline Printable & Shareable Weekly Parent Report Generator.
  * - Shareable text report via Android Share Sheet (WhatsApp, Email, Telegram, Notes).
- * - Printable / Save-as-PDF report via native Android PrintManager + WebView HTML.
+ * - Printable / Save-as-PDF report via native Android PrintManager + PdfDocument (no WebView/Chromium).
  */
 object WeeklyReportGenerator {
     private const val SEVEN_DAYS_MS = 7L * 24L * 60L * 60L * 1000L
@@ -60,7 +73,7 @@ object WeeklyReportGenerator {
         } else 0
         val dueSkills = SpacedRepetitionScheduler.getDueSkills(masteryList, fase = fase, nowMillis = nowMillis)
 
-        val dateFormat = SimpleDateFormat("dd MMM yyyy", Locale("id", "ID"))
+        val dateFormat = SimpleDateFormat("dd MMM yyyy", Locale.forLanguageTag("id-ID"))
         val dateLabel = dateFormat.format(Date(nowMillis))
 
         val recommendation = when {
@@ -219,24 +232,10 @@ object WeeklyReportGenerator {
     }
 
     fun printOrSavePdfReport(context: Context, report: WeeklyReportData) {
-        try {
-            val webView = WebView(context)
-            webView.webViewClient = object : WebViewClient() {
-                override fun onPageFinished(view: WebView, url: String?) {
-                    try {
-                        val printManager = context.getSystemService(Context.PRINT_SERVICE) as? PrintManager
-                            ?: return
-                        val safeName = report.childName.replace(Regex("[^A-Za-z0-9]"), "_")
-                        val jobName = "Laporan_HahoLearn_${safeName}_Kelas${report.kelas}"
-                        val adapter = view.createPrintDocumentAdapter(jobName)
-                        printManager.print(jobName, adapter, PrintAttributes.Builder().build())
-                    } catch (_: Exception) {
-                    }
-                }
-            }
-            val html = buildPrintableHtml(report)
-            webView.loadDataWithBaseURL(null, html, "text/HTML", "UTF-8", null)
-        } catch (_: Exception) {
+        val safeName = report.childName.replace(Regex("[^A-Za-z0-9]"), "_")
+        val jobName = "Laporan_HahoLearn_${safeName}_Kelas${report.kelas}"
+        printNativePdf(context, jobName) {
+            renderWeeklyReportPdf(report)
         }
     }
 
@@ -349,33 +348,479 @@ object WeeklyReportGenerator {
         kelas: Int,
         questions: List<Pair<String, String>>
     ) {
-        val dateLabel = SimpleDateFormat("dd MMM yyyy", Locale("id", "ID")).format(Date())
-        val html = buildWorksheetHtml(childName, kelas, dateLabel, questions)
-        printHtmlDocument(context, html, "Lembar_Latihan_${childName.replace(Regex("[^A-Za-z0-9]"), "_")}")
+        val dateLabel = SimpleDateFormat("dd MMM yyyy", Locale.forLanguageTag("id-ID")).format(Date())
+        val safeName = childName.replace(Regex("[^A-Za-z0-9]"), "_")
+        printNativePdf(context, "Lembar_Latihan_$safeName") {
+            renderWorksheetPdf(childName, kelas, dateLabel, questions)
+        }
     }
 
     fun printAchievementCertificate(context: Context, report: WeeklyReportData) {
-        val html = buildCertificateHtml(report)
-        printHtmlDocument(context, html, "Sertifikat_${report.childName.replace(Regex("[^A-Za-z0-9]"), "_")}")
+        val safeName = report.childName.replace(Regex("[^A-Za-z0-9]"), "_")
+        printNativePdf(context, "Sertifikat_$safeName") {
+            renderCertificatePdf(report)
+        }
     }
 
-    private fun printHtmlDocument(context: Context, html: String, jobName: String) {
+    private const val A4_WIDTH_PT = 595
+    private const val A4_HEIGHT_PT = 842
+    private const val MARGIN_PT = 36f
+
+    private fun printNativePdf(
+        context: Context,
+        jobName: String,
+        buildDocument: () -> PdfDocument
+    ) {
         try {
-            val webView = WebView(context)
-            webView.webViewClient = object : WebViewClient() {
-                override fun onPageFinished(view: WebView, url: String?) {
+            val printManager = context.getSystemService(Context.PRINT_SERVICE) as? PrintManager ?: return
+            val adapter = object : PrintDocumentAdapter() {
+                override fun onLayout(
+                    oldAttributes: PrintAttributes?,
+                    newAttributes: PrintAttributes,
+                    cancellationSignal: CancellationSignal?,
+                    callback: LayoutResultCallback,
+                    extras: Bundle?
+                ) {
+                    if (cancellationSignal?.isCanceled == true) {
+                        callback.onLayoutCancelled()
+                        return
+                    }
+                    val info = PrintDocumentInfo.Builder("$jobName.pdf")
+                        .setContentType(PrintDocumentInfo.CONTENT_TYPE_DOCUMENT)
+                        .setPageCount(PrintDocumentInfo.PAGE_COUNT_UNKNOWN)
+                        .build()
+                    callback.onLayoutFinished(info, true)
+                }
+
+                override fun onWrite(
+                    pages: Array<out PageRange>,
+                    destination: ParcelFileDescriptor,
+                    cancellationSignal: CancellationSignal?,
+                    callback: WriteResultCallback
+                ) {
+                    if (cancellationSignal?.isCanceled == true) {
+                        callback.onWriteCancelled()
+                        return
+                    }
+                    val document = buildDocument()
                     try {
-                        val printManager = context.getSystemService(Context.PRINT_SERVICE) as? PrintManager
-                            ?: return
-                        val adapter = view.createPrintDocumentAdapter(jobName)
-                        printManager.print(jobName, adapter, PrintAttributes.Builder().build())
-                    } catch (_: Exception) {
+                        java.io.FileOutputStream(destination.fileDescriptor).use { out ->
+                            document.writeTo(out)
+                        }
+                        callback.onWriteFinished(arrayOf(PageRange.ALL_PAGES))
+                    } catch (e: Exception) {
+                        callback.onWriteFailed(e.message)
+                    } finally {
+                        document.close()
                     }
                 }
             }
-            webView.loadDataWithBaseURL(null, html, "text/HTML", "UTF-8", null)
+            val attrs = PrintAttributes.Builder()
+                .setMediaSize(PrintAttributes.MediaSize.ISO_A4)
+                .setMinMargins(PrintAttributes.Margins.NO_MARGINS)
+                .build()
+            printManager.print(jobName, adapter, attrs)
         } catch (_: Exception) {
         }
+    }
+
+    private fun renderWeeklyReportPdf(report: WeeklyReportData): PdfDocument {
+        val doc = PdfDocument()
+        val contentWidth = A4_WIDTH_PT - MARGIN_PT * 2
+        val inkColor = Color.parseColor("#2A1B4A")
+        val mutedColor = Color.parseColor("#5D4C7E")
+
+        val fillPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.FILL }
+        val strokePaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+            style = Paint.Style.STROKE
+            color = inkColor
+            strokeWidth = 1.5f
+        }
+        val titlePaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
+            color = inkColor
+            textSize = 18f
+            typeface = Typeface.create(Typeface.SANS_SERIF, Typeface.BOLD)
+        }
+        val bodyBoldPaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
+            color = inkColor
+            textSize = 11f
+            typeface = Typeface.create(Typeface.SANS_SERIF, Typeface.BOLD)
+        }
+        val bodyPaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
+            color = inkColor
+            textSize = 11f
+            typeface = Typeface.SANS_SERIF
+        }
+        val mutedPaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
+            color = mutedColor
+            textSize = 10f
+            typeface = Typeface.SANS_SERIF
+        }
+
+        var pageNumber = 1
+        var page = doc.startPage(PdfDocument.PageInfo.Builder(A4_WIDTH_PT, A4_HEIGHT_PT, pageNumber).create())
+        var canvas = page.canvas
+        var y = MARGIN_PT
+
+        fun ensureSpace(neededHeight: Float) {
+            if (y + neededHeight > A4_HEIGHT_PT - MARGIN_PT) {
+                doc.finishPage(page)
+                pageNumber += 1
+                page = doc.startPage(PdfDocument.PageInfo.Builder(A4_WIDTH_PT, A4_HEIGHT_PT, pageNumber).create())
+                canvas = page.canvas
+                y = MARGIN_PT
+            }
+        }
+
+        // Header banner
+        val headerRect = RectF(MARGIN_PT, y, A4_WIDTH_PT - MARGIN_PT, y + 66f)
+        fillPaint.color = Color.parseColor("#FFE08A")
+        canvas.drawRoundRect(headerRect, 12f, 12f, fillPaint)
+        canvas.drawRoundRect(headerRect, 12f, 12f, strokePaint)
+        canvas.drawText("Laporan Belajar Mingguan — Haho Learn", MARGIN_PT + 16f, y + 28f, titlePaint)
+        canvas.drawText(
+            "${report.childName} • Kelas ${report.kelas} SD (Fase ${report.fase}) • Dicetak ${report.generatedDateLabel}",
+            MARGIN_PT + 16f,
+            y + 49f,
+            mutedPaint
+        )
+        y += 80f
+
+        // 5 stat tiles
+        val stats = listOf(
+            report.totalStars.toString() to "Total Bintang",
+            report.topicsCompletedTotal.toString() to "Topik Tuntas",
+            report.topicsPlayedLast7Days.toString() to "Aktif 7 Hari",
+            "${report.averageMasteryPercent}%" to "Penguasaan",
+            report.dueReviewCount.toString() to "Ulang Pintar"
+        )
+        val gap = 8f
+        val tileW = (contentWidth - gap * (stats.size - 1)) / stats.size
+        val statValPaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
+            color = inkColor
+            textSize = 16f
+            typeface = Typeface.create(Typeface.SANS_SERIF, Typeface.BOLD)
+        }
+        stats.forEachIndexed { index, (value, label) ->
+            val left = MARGIN_PT + index * (tileW + gap)
+            val rect = RectF(left, y, left + tileW, y + 50f)
+            fillPaint.color = Color.WHITE
+            canvas.drawRoundRect(rect, 8f, 8f, fillPaint)
+            canvas.drawRoundRect(rect, 8f, 8f, strokePaint)
+            canvas.drawText(value, left + 10f, y + 24f, statValPaint)
+            canvas.drawText(label, left + 10f, y + 40f, mutedPaint)
+        }
+        y += 66f
+
+        // Table header
+        val col1 = contentWidth * 0.25f
+        val col2 = contentWidth * 0.43f
+        val col3 = contentWidth * 0.18f
+        val col4 = contentWidth * 0.14f
+
+        fun drawTableHeader() {
+            val rowH = 26f
+            ensureSpace(rowH)
+            val rect = RectF(MARGIN_PT, y, MARGIN_PT + contentWidth, y + rowH)
+            fillPaint.color = Color.parseColor("#8FD3FF")
+            canvas.drawRect(rect, fillPaint)
+            canvas.drawRect(rect, strokePaint)
+            canvas.drawText("Mata Pelajaran", MARGIN_PT + 8f, y + 17f, bodyBoldPaint)
+            canvas.drawText("Elemen Capaian", MARGIN_PT + col1 + 8f, y + 17f, bodyBoldPaint)
+            canvas.drawText("Selesai", MARGIN_PT + col1 + col2 + 8f, y + 17f, bodyBoldPaint)
+            canvas.drawText("Nilai", MARGIN_PT + col1 + col2 + col3 + 8f, y + 17f, bodyBoldPaint)
+            y += rowH
+        }
+
+        drawTableHeader()
+        if (report.elementSummaries.isEmpty()) {
+            val rowRect = RectF(MARGIN_PT, y, MARGIN_PT + contentWidth, y + 28f)
+            fillPaint.color = Color.WHITE
+            canvas.drawRect(rowRect, fillPaint)
+            canvas.drawRect(rowRect, strokePaint)
+            canvas.drawText(
+                "Belum ada data elemen CP untuk Fase ${report.fase}.",
+                MARGIN_PT + 8f,
+                y + 18f,
+                bodyPaint
+            )
+            y += 28f
+        } else {
+            report.elementSummaries.forEach { el ->
+                val pct = if (el.totalTopics > 0) (el.completedTopics * 100) / el.totalTopics else 0
+                val masteryStr = el.averageMasteryPercent?.let { "$it%" } ?: "-"
+                val subjLayout = buildStaticLayout(el.subject.label, bodyBoldPaint, (col1 - 14f).toInt())
+                val elemLayout = buildStaticLayout("${el.elementName}\nCP ${el.cpSource}", bodyPaint, (col2 - 14f).toInt())
+                val rowH = maxOf(subjLayout.height, elemLayout.height) + 14f
+                ensureSpace(rowH)
+                val rowRect = RectF(MARGIN_PT, y, MARGIN_PT + contentWidth, y + rowH)
+                fillPaint.color = Color.WHITE
+                canvas.drawRect(rowRect, fillPaint)
+                canvas.drawRect(rowRect, strokePaint)
+                drawLayoutAt(canvas, subjLayout, MARGIN_PT + 7f, y + 7f)
+                drawLayoutAt(canvas, elemLayout, MARGIN_PT + col1 + 7f, y + 7f)
+                canvas.drawText("${el.completedTopics}/${el.totalTopics} ($pct%)", MARGIN_PT + col1 + col2 + 7f, y + 18f, bodyPaint)
+                canvas.drawText(masteryStr, MARGIN_PT + col1 + col2 + col3 + 7f, y + 18f, bodyPaint)
+                y += rowH
+            }
+        }
+        y += 16f
+
+        // Recommendation box
+        val recLayout = buildStaticLayout(report.recommendationText, bodyPaint, (contentWidth - 24f).toInt())
+        val recH = recLayout.height + 36f
+        ensureSpace(recH + 28f)
+        val recRect = RectF(MARGIN_PT, y, MARGIN_PT + contentWidth, y + recH)
+        fillPaint.color = Color.parseColor("#D8F7E1")
+        canvas.drawRoundRect(recRect, 10f, 10f, fillPaint)
+        canvas.drawRoundRect(recRect, 10f, 10f, strokePaint)
+        canvas.drawText("Saran Pendampingan Orang Tua:", MARGIN_PT + 12f, y + 18f, bodyBoldPaint)
+        drawLayoutAt(canvas, recLayout, MARGIN_PT + 12f, y + 26f)
+        y += recH + 18f
+
+        // Footer
+        val footerPaint = TextPaint(mutedPaint).apply { textAlign = Paint.Align.CENTER }
+        canvas.drawText(
+            "Haho Learn — Kurikulum Merdeka SD (CP 046/H/KR/2025) • Gratis & Tanpa Internet",
+            A4_WIDTH_PT / 2f,
+            y,
+            footerPaint
+        )
+
+        doc.finishPage(page)
+        return doc
+    }
+
+    private fun renderWorksheetPdf(
+        childName: String,
+        kelas: Int,
+        dateLabel: String,
+        questions: List<Pair<String, String>>
+    ): PdfDocument {
+        val doc = PdfDocument()
+        val contentWidth = A4_WIDTH_PT - MARGIN_PT * 2
+        val inkColor = Color.parseColor("#1B2436")
+        val mutedColor = Color.parseColor("#525B76")
+
+        val fillPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.FILL }
+        val borderPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+            style = Paint.Style.STROKE
+            color = inkColor
+            strokeWidth = 2f
+        }
+        val boxStrokePaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+            style = Paint.Style.STROKE
+            color = Color.parseColor("#D5DCE8")
+            strokeWidth = 1.2f
+        }
+        val titlePaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
+            color = inkColor
+            textSize = 18f
+            typeface = Typeface.create(Typeface.SANS_SERIF, Typeface.BOLD)
+        }
+        val questionPaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
+            color = inkColor
+            textSize = 12f
+            typeface = Typeface.create(Typeface.SANS_SERIF, Typeface.BOLD)
+        }
+        val mutedPaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
+            color = mutedColor
+            textSize = 11f
+            typeface = Typeface.SANS_SERIF
+        }
+        val keyPaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
+            color = Color.parseColor("#4B5563")
+            textSize = 10f
+            typeface = Typeface.SANS_SERIF
+        }
+
+        var pageNumber = 1
+        var page = doc.startPage(PdfDocument.PageInfo.Builder(A4_WIDTH_PT, A4_HEIGHT_PT, pageNumber).create())
+        var canvas = page.canvas
+        var y = MARGIN_PT
+
+        fun ensureSpace(neededHeight: Float) {
+            if (y + neededHeight > A4_HEIGHT_PT - MARGIN_PT) {
+                doc.finishPage(page)
+                pageNumber += 1
+                page = doc.startPage(PdfDocument.PageInfo.Builder(A4_WIDTH_PT, A4_HEIGHT_PT, pageNumber).create())
+                canvas = page.canvas
+                y = MARGIN_PT
+            }
+        }
+
+        // Header
+        val headerRect = RectF(MARGIN_PT, y, A4_WIDTH_PT - MARGIN_PT, y + 60f)
+        fillPaint.color = Color.parseColor("#FFFDF7")
+        canvas.drawRoundRect(headerRect, 10f, 10f, fillPaint)
+        canvas.drawRoundRect(headerRect, 10f, 10f, borderPaint)
+        canvas.drawText("Lembar Latihan Mingguan — Haho Learn", MARGIN_PT + 14f, y + 26f, titlePaint)
+        canvas.drawText("Nama: $childName • Kelas $kelas SD • Tanggal: $dateLabel", MARGIN_PT + 14f, y + 46f, mutedPaint)
+        y += 74f
+
+        questions.forEachIndexed { idx, (prompt, _) ->
+            val qLayout = buildStaticLayout("${idx + 1}. $prompt", questionPaint, (contentWidth - 24f).toInt())
+            val boxH = qLayout.height + 34f
+            ensureSpace(boxH + 10f)
+            val rect = RectF(MARGIN_PT, y, A4_WIDTH_PT - MARGIN_PT, y + boxH)
+            fillPaint.color = Color.WHITE
+            canvas.drawRoundRect(rect, 8f, 8f, fillPaint)
+            canvas.drawRoundRect(rect, 8f, 8f, boxStrokePaint)
+            drawLayoutAt(canvas, qLayout, MARGIN_PT + 12f, y + 10f)
+            canvas.drawText(
+                "Jawaban: ____________________________________________",
+                MARGIN_PT + 12f,
+                y + qLayout.height + 24f,
+                mutedPaint
+            )
+            y += boxH + 10f
+        }
+
+        if (questions.isNotEmpty()) {
+            val keyText = "Kunci Jawaban Orang Tua: " + questions.mapIndexed { idx, (_, ans) ->
+                "${idx + 1}. $ans"
+            }.joinToString("  •  ")
+            val keyLayout = buildStaticLayout(keyText, keyPaint, contentWidth.toInt())
+            ensureSpace(keyLayout.height + 20f)
+            canvas.drawLine(MARGIN_PT, y + 6f, A4_WIDTH_PT - MARGIN_PT, y + 6f, boxStrokePaint)
+            drawLayoutAt(canvas, keyLayout, MARGIN_PT, y + 14f)
+        }
+
+        doc.finishPage(page)
+        return doc
+    }
+
+    private fun renderCertificatePdf(report: WeeklyReportData): PdfDocument {
+        val doc = PdfDocument()
+        val page = doc.startPage(PdfDocument.PageInfo.Builder(A4_WIDTH_PT, A4_HEIGHT_PT, 1).create())
+        val canvas = page.canvas
+        val inkColor = Color.parseColor("#1B2436")
+        val centerX = A4_WIDTH_PT / 2f
+
+        val bgPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+            style = Paint.Style.FILL
+            color = Color.parseColor("#FFFDF7")
+        }
+        canvas.drawRect(0f, 0f, A4_WIDTH_PT.toFloat(), A4_HEIGHT_PT.toFloat(), bgPaint)
+
+        // Double frame
+        val frameOuter = RectF(36f, 70f, A4_WIDTH_PT - 36f, A4_HEIGHT_PT - 70f)
+        val frameInner = RectF(44f, 78f, A4_WIDTH_PT - 44f, A4_HEIGHT_PT - 78f)
+        bgPaint.color = Color.WHITE
+        canvas.drawRoundRect(frameOuter, 16f, 16f, bgPaint)
+        val frameStroke = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+            style = Paint.Style.STROKE
+            color = inkColor
+            strokeWidth = 3f
+        }
+        canvas.drawRoundRect(frameOuter, 16f, 16f, frameStroke)
+        frameStroke.strokeWidth = 1.5f
+        canvas.drawRoundRect(frameInner, 12f, 12f, frameStroke)
+
+        // Top badge
+        val tagRect = RectF(centerX - 135f, 118f, centerX + 135f, 146f)
+        bgPaint.color = Color.parseColor("#FFE082")
+        canvas.drawRoundRect(tagRect, 14f, 14f, bgPaint)
+        canvas.drawRoundRect(tagRect, 14f, 14f, frameStroke)
+        val tagPaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
+            color = inkColor
+            textSize = 11f
+            typeface = Typeface.create(Typeface.SANS_SERIF, Typeface.BOLD)
+            textAlign = Paint.Align.CENTER
+        }
+        canvas.drawText("HAHO LEARN • SERTIFIKAT APRESIASI", centerX, 136f, tagPaint)
+
+        // Title & subtitle
+        val serifTitle = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
+            color = inkColor
+            textSize = 28f
+            typeface = Typeface.create(Typeface.SERIF, Typeface.BOLD)
+            textAlign = Paint.Align.CENTER
+        }
+        canvas.drawText("Sertifikat Pencari Ilmu", centerX, 198f, serifTitle)
+
+        val subPaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
+            color = Color.parseColor("#525B76")
+            textSize = 13f
+            typeface = Typeface.SANS_SERIF
+            textAlign = Paint.Align.CENTER
+        }
+        canvas.drawText("Diberikan dengan bangga atas semangat belajar dan ketekunan kepada:", centerX, 232f, subPaint)
+
+        // Child Name
+        val namePaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
+            color = Color.parseColor("#3D5AFE")
+            textSize = 32f
+            typeface = Typeface.create(Typeface.SERIF, Typeface.BOLD)
+            textAlign = Paint.Align.CENTER
+        }
+        canvas.drawText(report.childName, centerX, 296f, namePaint)
+        canvas.drawLine(centerX - 140f, 308f, centerX + 140f, 308f, frameStroke)
+
+        // Description
+        val descPaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
+            color = inkColor
+            textSize = 14f
+            typeface = Typeface.SANS_SERIF
+        }
+        val descLayout = buildStaticLayout(
+            "Siswa Kelas ${report.kelas} SD (Fase ${report.fase}) yang telah berlatih dengan tekun, jujur, dan penuh semangat menuntut ilmu yang bermanfaat.",
+            descPaint,
+            420,
+            Layout.Alignment.ALIGN_CENTER
+        )
+        drawLayoutAt(canvas, descLayout, centerX - 210f, 336f)
+
+        // Stats pill
+        val statsRect = RectF(centerX - 200f, 418f, centerX + 200f, 456f)
+        bgPaint.color = Color.parseColor("#E8F5E9")
+        canvas.drawRoundRect(statsRect, 10f, 10f, bgPaint)
+        canvas.drawRoundRect(statsRect, 10f, 10f, frameStroke)
+        val statsPaint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {
+            color = inkColor
+            textSize = 13f
+            typeface = Typeface.create(Typeface.SANS_SERIF, Typeface.BOLD)
+            textAlign = Paint.Align.CENTER
+        }
+        canvas.drawText(
+            "★ ${report.totalStars} Bintang  •  ${report.topicsCompletedTotal} Topik Tuntas  •  Penguasaan ${report.averageMasteryPercent}%",
+            centerX,
+            442f,
+            statsPaint
+        )
+
+        // Signature lines
+        val sigY = 590f
+        canvas.drawText("Tanggal: ${report.generatedDateLabel}", 165f, sigY - 50f, subPaint)
+        canvas.drawLine(90f, sigY, 240f, sigY, frameStroke)
+        canvas.drawText("Orang Tua / Pendamping", 165f, sigY + 18f, subPaint)
+
+        canvas.drawText("Semoga ilmunya berkah!", A4_WIDTH_PT - 165f, sigY - 50f, subPaint)
+        canvas.drawLine(A4_WIDTH_PT - 240f, sigY, A4_WIDTH_PT - 90f, sigY, frameStroke)
+        canvas.drawText("Haho Learn Nusantara", A4_WIDTH_PT - 165f, sigY + 18f, subPaint)
+
+        doc.finishPage(page)
+        return doc
+    }
+
+    private fun buildStaticLayout(
+        text: String,
+        paint: TextPaint,
+        widthPx: Int,
+        alignment: Layout.Alignment = Layout.Alignment.ALIGN_NORMAL
+    ): StaticLayout {
+        val safeWidth = widthPx.coerceAtLeast(1)
+        return StaticLayout.Builder.obtain(text, 0, text.length, paint, safeWidth)
+            .setAlignment(alignment)
+            .setIncludePad(false)
+            .build()
+    }
+
+    private fun drawLayoutAt(canvas: Canvas, layout: StaticLayout, x: Float, y: Float) {
+        canvas.save()
+        canvas.translate(x, y)
+        layout.draw(canvas)
+        canvas.restore()
     }
 
     private fun escapeHtml(raw: String): String =
