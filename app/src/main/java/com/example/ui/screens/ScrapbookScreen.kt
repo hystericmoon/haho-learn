@@ -69,9 +69,11 @@ import com.example.ui.theme.BorderWarm
 import com.example.ui.theme.ClayCardLip
 import com.example.ui.theme.ClayCocoa
 import com.example.ui.theme.ClayCocoaLip
+import com.example.ui.theme.ClayCoralTint
 import com.example.ui.theme.ClayCreamCanvas
 import com.example.ui.theme.ClayGlassRim
 import com.example.ui.theme.ClayGlassWhite
+import com.example.ui.theme.ClayMintTint
 import com.example.ui.theme.ClaySunnyLip
 import com.example.ui.theme.ClaySunnyTint
 import com.example.ui.theme.ClaySunnyTintLip
@@ -162,7 +164,7 @@ fun ScrapbookScreen(
                     onClick = {
                         if (placements.isNotEmpty()) onUpdatePlacements(placements.dropLast(1))
                     },
-                    fillColor = PastelMint,
+                    fillColor = ClayMintTint,
                     iconTint = ClayCocoa,
                     enabled = placements.isNotEmpty()
                 )
@@ -170,7 +172,7 @@ fun ScrapbookScreen(
                     icon = Icons.Rounded.DeleteOutline,
                     contentDescription = "Bersihkan semua stiker",
                     onClick = { onUpdatePlacements(emptyList()) },
-                    fillColor = PastelPeach,
+                    fillColor = ClayCoralTint,
                     iconTint = ClayCocoa,
                     enabled = placements.isNotEmpty()
                 )
@@ -188,7 +190,8 @@ fun ScrapbookScreen(
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .horizontalScroll(rememberScrollState()),
+                    .horizontalScroll(rememberScrollState())
+                    .padding(horizontal = 2.dp, vertical = 4.dp),
                 horizontalArrangement = Arrangement.spacedBy(8.dp)
             ) {
                 ScrapbookCatalog.scenes.forEach { scene ->
@@ -199,7 +202,7 @@ fun ScrapbookScreen(
                         fillColor = if (active) ClayCocoa else ClayGlassWhite,
                         lipColor = if (active) ClayCocoaLip else ClayCardLip,
                         textColor = if (active) SurfaceWhite else ClayCocoa,
-                        height = 46.dp,
+                        height = 48.dp,
                         modifier = Modifier.testTag("scrapbook_scene_${scene.id}")
                     )
                 }

@@ -1,7 +1,5 @@
 package com.example.ui.components
 
-import androidx.compose.foundation.background
-import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -9,7 +7,6 @@ import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Download
 import androidx.compose.material.icons.rounded.RecordVoiceOver
@@ -33,17 +30,23 @@ import androidx.compose.ui.window.Dialog
 import com.example.data.voice.VoicePackManager
 import com.example.data.voice.VoicePackPlanner
 import com.example.data.voice.VoicePackState
-import com.example.ui.theme.BorderCool
-import com.example.ui.theme.HahoTokens
-import com.example.ui.theme.InkPurple
-import com.example.ui.theme.InkPurpleMuted
-import com.example.ui.theme.KomoGreen
-import com.example.ui.theme.PaperWarm
-import com.example.ui.theme.PastelButter
-import com.example.ui.theme.PastelMint
-import com.example.ui.theme.PastelPeach
-import com.example.ui.theme.PastelSky
-import com.example.ui.theme.SurfaceWhite
+import com.example.ui.theme.ClayCardLip
+import com.example.ui.theme.ClayCocoa
+import com.example.ui.theme.ClayCoralTint
+import com.example.ui.theme.ClayCoralTintLip
+import com.example.ui.theme.ClayCreamCanvas
+import com.example.ui.theme.ClayGlassWhite
+import com.example.ui.theme.ClayMintGreen
+import com.example.ui.theme.ClayMintLip
+import com.example.ui.theme.ClayMintTint
+import com.example.ui.theme.ClayMintTintLip
+import com.example.ui.theme.ClaySkyTint
+import com.example.ui.theme.ClaySkyTintLip
+import com.example.ui.theme.ClaySunnyLip
+import com.example.ui.theme.ClaySunnyTint
+import com.example.ui.theme.ClaySunnyTintLip
+import com.example.ui.theme.ClaySunnyYellow
+import com.example.ui.theme.InkMuted
 
 private fun mbText(bytes: Long?): String =
     if (bytes == null || bytes <= 0L) "" else "${VoicePackPlanner.megabytes(bytes)} MB"
@@ -89,11 +92,11 @@ fun VoicePackCardContent(
     onStop: () -> Unit,
     modifier: Modifier = Modifier
 ) {
-    HahoTile(
-        fillColor = SurfaceWhite,
-        borderColor = BorderCool,
-        cornerRadius = HahoTokens.RadiusLarge,
-        shadowSize = 1.dp,
+    ClayGlassCard(
+        fillColor = ClayGlassWhite,
+        lipColor = ClayCardLip,
+        cornerRadius = 24.dp,
+        lipHeight = 4.dp,
         contentPadding = PaddingValues(16.dp),
         modifier = modifier
             .fillMaxWidth()
@@ -108,75 +111,90 @@ fun VoicePackCardContent(
                 Box(
                     modifier = Modifier
                         .size(40.dp)
-                        .background(PastelButter, RoundedCornerShape(12.dp))
-                        .border(2.dp, InkPurple, RoundedCornerShape(12.dp)),
+                        .clayGlassSurface(
+                            fillColor = ClaySunnyTint,
+                            lipColor = ClaySunnyTintLip,
+                            cornerRadius = 14.dp,
+                            lipHeight = 3.dp
+                        ),
                     contentAlignment = Alignment.Center
                 ) {
                     Icon(
                         imageVector = Icons.Rounded.RecordVoiceOver,
                         contentDescription = null,
-                        tint = InkPurple,
+                        tint = ClayCocoa,
                         modifier = Modifier.size(22.dp)
                     )
                 }
                 Column(modifier = Modifier.weight(1f)) {
                     Text(
                         text = "Suara pelajaran",
-                        style = MaterialTheme.typography.titleMedium,
-                        color = InkPurple
+                        style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                        color = ClayCocoa
                     )
                     Text(
                         text = voiceStatusText(state),
                         style = MaterialTheme.typography.labelMedium,
-                        color = InkPurpleMuted,
+                        color = InkMuted,
                         modifier = Modifier.testTag("voice_pack_status")
                     )
                 }
-                HahoStickerBadge(
+                val (pillBg, pillLip) = when (state) {
+                    is VoicePackState.Ready -> ClayMintTint to ClayMintTintLip
+                    is VoicePackState.Downloading -> ClaySkyTint to ClaySkyTintLip
+                    else -> ClayCoralTint to ClayCoralTintLip
+                }
+                ClayGlassPill(
                     text = when (state) {
                         is VoicePackState.Ready -> "Siap"
                         is VoicePackState.Downloading -> "${state.percent}%"
                         is VoicePackState.UpdateAvailable -> "Baru"
                         else -> "Belum ada"
                     },
-                    fillColor = when (state) {
-                        is VoicePackState.Ready -> PastelMint
-                        is VoicePackState.Downloading -> PastelSky
-                        else -> PastelPeach
-                    }
+                    fillColor = pillBg,
+                    lipColor = pillLip,
+                    textColor = ClayCocoa
                 )
             }
 
             if (state is VoicePackState.Downloading) {
-                HahoProgressBar(progress = state.percent / 100f, fillColor = KomoGreen)
+                ClayGlassProgressBar(progress = state.percent / 100f, fillColor = ClayMintGreen, height = 10.dp)
             }
 
             when (state) {
                 is VoicePackState.Ready -> Unit
-                is VoicePackState.Downloading -> HahoButton(
+                is VoicePackState.Downloading -> ClayGlassButton(
                     text = "Berhenti dulu",
                     onClick = onStop,
-                    fillColor = PaperWarm,
-                    shadowSize = HahoTokens.ShadowSmall,
-                    modifier = Modifier.testTag("voice_pack_stop")
+                    fillColor = ClayCreamCanvas,
+                    lipColor = ClayCardLip,
+                    textColor = ClayCocoa,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .testTag("voice_pack_stop")
                 )
                 else -> {
                     if (state is VoicePackState.Missing) {
                         Text(
                             text = "Tanpa suara, pelajaran tetap bisa dipakai. Suara dibaca pelan-pelan setelah diunduh.",
                             style = MaterialTheme.typography.labelSmall,
-                            color = InkPurpleMuted
+                            color = InkMuted
                         )
                     }
-                    HahoButton(
+                    ClayGlassButton(
                         text = when (state) {
                             is VoicePackState.Error -> "Coba lagi"
                             is VoicePackState.UpdateAvailable -> "Perbarui suara"
                             else -> "Unduh suara"
                         },
                         onClick = onDownload,
+                        fillColor = ClaySunnyYellow,
+                        lipColor = ClaySunnyLip,
+                        textColor = ClayCocoa,
                         leadingIcon = Icons.Rounded.Download,
-                        modifier = Modifier.testTag("voice_pack_download")
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .testTag("voice_pack_download")
                     )
                 }
             }
@@ -207,10 +225,11 @@ private fun BigChoiceDialog(
     onNo: () -> Unit
 ) {
     Dialog(onDismissRequest = onNo) {
-        HahoTile(
-            fillColor = SurfaceWhite,
-            cornerRadius = HahoTokens.RadiusLarge,
-            shadowSize = HahoTokens.ShadowLarge,
+        ClayGlassCard(
+            fillColor = ClayGlassWhite,
+            lipColor = ClayCardLip,
+            cornerRadius = 26.dp,
+            lipHeight = 5.dp,
             contentPadding = PaddingValues(20.dp),
             modifier = Modifier.fillMaxWidth()
         ) {
@@ -218,24 +237,25 @@ private fun BigChoiceDialog(
                 Text(
                     text = title,
                     style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
-                    color = InkPurple
+                    color = ClayCocoa
                 )
-                Text(text = message, style = MaterialTheme.typography.bodySmall, color = InkPurpleMuted)
+                Text(text = message, style = MaterialTheme.typography.bodySmall, color = InkMuted)
                 Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
-                    HahoButton(
+                    ClayGlassButton(
                         text = noText,
                         onClick = onNo,
-                        fillColor = PaperWarm,
-                        shadowSize = 2.dp,
+                        fillColor = ClayCreamCanvas,
+                        lipColor = ClayCardLip,
+                        textColor = ClayCocoa,
                         contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
                         modifier = Modifier.weight(1f).testTag("voice_dialog_no")
                     )
-                    HahoButton(
+                    ClayGlassButton(
                         text = yesText,
                         onClick = onYes,
-                        fillColor = KomoGreen,
-                        textColor = SurfaceWhite,
-                        shadowSize = 2.dp,
+                        fillColor = ClayMintGreen,
+                        lipColor = ClayMintLip,
+                        textColor = ClayCocoa,
                         contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
                         modifier = Modifier.weight(1f).testTag("voice_dialog_yes")
                     )

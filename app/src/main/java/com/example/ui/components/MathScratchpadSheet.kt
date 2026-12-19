@@ -10,10 +10,8 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
-import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.shape.CircleShape
@@ -47,19 +45,22 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.example.ui.theme.BorderWarm
-import com.example.ui.theme.CanvasCream
+import com.example.ui.theme.ClayCardLip
+import com.example.ui.theme.ClayCocoa
+import com.example.ui.theme.ClayCoralTint
+import com.example.ui.theme.ClayCreamCanvas
+import com.example.ui.theme.ClayGlassWhite
+import com.example.ui.theme.ClayMintTint
+import com.example.ui.theme.ClaySunnyLip
+import com.example.ui.theme.ClaySunnyYellow
 import com.example.ui.theme.ForestTeal
 import com.example.ui.theme.HahoTokens
+import com.example.ui.theme.InkMuted
 import com.example.ui.theme.InkNavy
-import com.example.ui.theme.InkPurple
-import com.example.ui.theme.InkPurpleMuted
 import com.example.ui.theme.KomoOrange
-import com.example.ui.theme.PaperWarm
-import com.example.ui.theme.PastelButter
-import com.example.ui.theme.PastelMint
-import com.example.ui.theme.PastelPeach
 import com.example.ui.theme.SurfaceWhite
 
 data class ScratchStroke(
@@ -68,8 +69,7 @@ data class ScratchStroke(
 )
 
 /**
- * Lightweight, Android 7-safe finger scratchpad ("Kertas Coret-Coret") overlay
- * so kids can work out long addition, subtraction, or multiplication right on screen.
+ * Lightweight, Android 7-safe finger scratchpad ("Kertas Coret-Coret") overlay.
  */
 @Composable
 fun MathScratchpadOverlay(
@@ -92,16 +92,16 @@ fun MathScratchpadOverlay(
     Box(
         modifier = modifier
             .fillMaxSize()
-            .background(InkNavy.copy(alpha = 0.45f))
+            .background(ClayCocoa.copy(alpha = 0.45f))
             .padding(16.dp)
             .testTag("math_scratchpad_overlay"),
         contentAlignment = Alignment.Center
     ) {
-        HahoTile(
-            fillColor = CanvasCream,
-            borderColor = InkNavy,
-            cornerRadius = HahoTokens.RadiusLarge,
-            shadowSize = HahoTokens.ShadowMedium,
+        ClayGlassCard(
+            fillColor = ClayCreamCanvas,
+            lipColor = ClayCardLip,
+            cornerRadius = 28.dp,
+            lipHeight = 6.dp,
             contentPadding = PaddingValues(16.dp),
             modifier = Modifier.fillMaxSize()
         ) {
@@ -109,7 +109,6 @@ fun MathScratchpadOverlay(
                 modifier = Modifier.fillMaxSize(),
                 verticalArrangement = Arrangement.spacedBy(10.dp)
             ) {
-                // Header toolbar
                 Row(
                     modifier = Modifier.fillMaxWidth(),
                     verticalAlignment = Alignment.CenterVertically,
@@ -118,40 +117,41 @@ fun MathScratchpadOverlay(
                     Icon(
                         imageVector = Icons.Rounded.Edit,
                         contentDescription = null,
-                        tint = InkNavy,
+                        tint = ClayCocoa,
                         modifier = Modifier.size(24.dp)
                     )
                     Column(modifier = Modifier.weight(1f)) {
                         Text(
                             text = "Kertas Coret-Coret",
-                            style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
-                            color = InkNavy
+                            style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                            color = ClayCocoa
                         )
                         if (questionPreview.isNotBlank()) {
                             Text(
                                 text = questionPreview,
                                 style = MaterialTheme.typography.bodySmall,
-                                color = InkPurpleMuted,
-                                maxLines = 1
+                                color = InkMuted,
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis
                             )
                         }
                     }
 
-                    // Pen color swatches (48dp touch targets)
                     Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                         penChoices.forEach { (label, color) ->
                             val isSelected = selectedColor == color
                             Box(
                                 modifier = Modifier
                                     .size(HahoTokens.TouchTargetMin)
-                                    .clip(CircleShape)
-                                    .background(if (isSelected) PastelButter else PaperWarm)
-                                    .border(
-                                        width = if (isSelected) 3.dp else 1.5.dp,
-                                        color = if (isSelected) InkNavy else BorderWarm,
-                                        shape = CircleShape
+                                    .clayGlassSurface(
+                                        fillColor = if (isSelected) ClaySunnyYellow else ClayGlassWhite,
+                                        lipColor = if (isSelected) ClaySunnyLip else ClayCardLip,
+                                        cornerRadius = 999.dp,
+                                        lipHeight = 3.dp
                                     )
+                                    .clip(CircleShape)
                                     .clickable(role = Role.Button) { selectedColor = color }
+                                    .padding(bottom = 3.dp)
                                     .semantics { contentDescription = "Warna pena $label" },
                                 contentAlignment = Alignment.Center
                             ) {
@@ -168,8 +168,8 @@ fun MathScratchpadOverlay(
                         icon = Icons.AutoMirrored.Rounded.Undo,
                         contentDescription = "Batalkan goresan terakhir",
                         onClick = { if (strokes.isNotEmpty()) strokes.removeAt(strokes.lastIndex) },
-                        fillColor = PastelMint,
-                        iconTint = InkNavy,
+                        fillColor = ClayMintTint,
+                        iconTint = ClayCocoa,
                         modifier = Modifier.testTag("scratchpad_undo")
                     )
 
@@ -180,8 +180,8 @@ fun MathScratchpadOverlay(
                             strokes.clear()
                             activePoints = emptyList()
                         },
-                        fillColor = PastelPeach,
-                        iconTint = InkNavy,
+                        fillColor = ClayCoralTint,
+                        iconTint = ClayCocoa,
                         modifier = Modifier.testTag("scratchpad_clear")
                     )
 
@@ -189,20 +189,19 @@ fun MathScratchpadOverlay(
                         icon = Icons.Rounded.Close,
                         contentDescription = "Tutup kertas coret-coret",
                         onClick = onClose,
-                        fillColor = InkNavy,
+                        fillColor = ClayCocoa,
                         iconTint = SurfaceWhite,
                         modifier = Modifier.testTag("scratchpad_close")
                     )
                 }
 
-                // Warm grid notebook canvas
                 Box(
                     modifier = Modifier
                         .weight(1f)
                         .fillMaxWidth()
-                        .clip(RoundedCornerShape(HahoTokens.RadiusMedium))
+                        .clip(RoundedCornerShape(20.dp))
                         .background(SurfaceWhite)
-                        .border(2.dp, InkPurple, RoundedCornerShape(HahoTokens.RadiusMedium))
+                        .border(2.dp, ClayCardLip, RoundedCornerShape(20.dp))
                 ) {
                     Canvas(
                         modifier = Modifier
@@ -229,7 +228,6 @@ fun MathScratchpadOverlay(
                             }
                             .semantics { contentDescription = "Bidang gambar kertas coret-coret" }
                     ) {
-                        // Soft lined notebook grid for aligned vertical math (bersusun)
                         val gridStep = 36.dp.toPx()
                         val lineColor = BorderWarm.copy(alpha = 0.55f)
                         var x = gridStep
@@ -276,7 +274,7 @@ fun MathScratchpadOverlay(
                         Text(
                             text = "Tulis hitungan bersusun atau catatanmu di sini dengan jari",
                             style = MaterialTheme.typography.bodyMedium,
-                            color = InkPurpleMuted,
+                            color = InkMuted,
                             modifier = Modifier
                                 .align(Alignment.BottomCenter)
                                 .padding(12.dp)

@@ -176,7 +176,12 @@ class PopUpAndParentRedesignTest {
                     vm.parentState.value.upcomingTopics.isNotEmpty()
             })
 
-            // Switch to Kurikulum tab: spotlights are surfaced, CP starts collapsed, PAI not here
+            // Switch to Kurikulum tab: spotlights are surfaced, PAI is ON by default & lives here (3 calm tabs total)
+            assertEquals(
+                0,
+                composeRule.onAllNodesWithTag("parent_tab_pai").fetchSemanticsNodes().size
+            )
+            assertTrue("Expected PAI approved by default", vm.homeState.value.paiParentApproved)
             composeRule.onNodeWithTag("parent_tab_topics").performClick()
             idle()
             assertEquals(1, vm.parentState.value.selectedTab)
@@ -195,11 +200,8 @@ class PopUpAndParentRedesignTest {
             }
             composeRule.onNodeWithTag("school_type_umum").assertIsDisplayed()
             composeRule.onNodeWithTag("toggle_baina_yadaik_switch").assertIsDisplayed()
-            composeRule.onNodeWithTag("cp_subject_row_matematika").assertIsDisplayed()
-            assertEquals(
-                0,
-                composeRule.onAllNodesWithTag("toggle_pai_approval_button").fetchSemanticsNodes().size
-            )
+            composeRule.onNodeWithTag("toggle_pai_approval_button").performScrollTo().assertIsDisplayed()
+            composeRule.onNodeWithTag("cp_subject_row_matematika").performScrollTo().assertIsDisplayed()
 
             // Expand Matematika CP accordion on tap
             composeRule.onNodeWithTag("cp_subject_row_matematika").performScrollTo().performClick()
@@ -221,24 +223,7 @@ class PopUpAndParentRedesignTest {
             assertTrue(waitFor { vm.homeState.value.screen == AppScreen.PARENT_DASHBOARD })
             assertEquals(1, vm.parentState.value.selectedTab)
 
-            // Switch to dedicated Tinjauan PAI tab, preview a PAI topic, and verify Back returns to PAI tab
-            composeRule.onNodeWithTag("parent_tab_pai").performClick()
-            idle()
-            assertEquals(2, vm.parentState.value.selectedTab)
-            if (System.getenv("HAHO_UI_AUDIT") == "1") {
-                val outDir = File(System.getenv("HAHO_UI_AUDIT_OUT") ?: "/tmp/ui-audit", "custom").apply { mkdirs() }
-                var bmp: android.graphics.Bitmap? = null
-                scenario.onActivity { act ->
-                    val v = act.window.decorView
-                    val b = android.graphics.Bitmap.createBitmap(v.width, v.height, android.graphics.Bitmap.Config.ARGB_8888)
-                    v.draw(android.graphics.Canvas(b))
-                    bmp = b
-                }
-                File(outDir, "parent-pai-tabs2-land.png").outputStream().use {
-                    bmp!!.compress(android.graphics.Bitmap.CompressFormat.PNG, 100, it)
-                }
-            }
-            composeRule.onNodeWithTag("toggle_pai_approval_button").assertIsDisplayed()
+            // Preview a PAI topic from Kurikulum and verify Back returns to Kurikulum (tab 1)
             val paiTopic = vm.parentState.value.paiReviewTopics.first()
             vm.launchTopicFromParent(paiTopic.subject, paiTopic.topic, paiTopic.elementId, paiTopic.elementName)
             assertTrue(waitFor {
@@ -247,7 +232,7 @@ class PopUpAndParentRedesignTest {
             })
             vm.exitActivity()
             assertTrue(waitFor { vm.homeState.value.screen == AppScreen.PARENT_DASHBOARD })
-            assertEquals(2, vm.parentState.value.selectedTab)
+            assertEquals(1, vm.parentState.value.selectedTab)
 
             // Exiting from Parent Dashboard returns to child Home
             vm.exitActivity()

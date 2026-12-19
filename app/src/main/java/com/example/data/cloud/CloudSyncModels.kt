@@ -12,7 +12,7 @@ data class CloudHouseholdDoc(
     @DocumentId val id: String = "",
     val userId: String = "",
     val displayName: String? = null,
-    val paiParentApproved: Boolean = false,
+    val paiParentApproved: Boolean = true,
     val activeChildId: Long = 1L,
     @ServerTimestamp val createdAt: Timestamp? = null,
     @ServerTimestamp val updatedAt: Timestamp? = null

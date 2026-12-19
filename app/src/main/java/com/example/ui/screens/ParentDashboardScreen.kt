@@ -2,9 +2,7 @@ package com.example.ui.screens
 
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
-import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
-import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -20,7 +18,6 @@ import androidx.compose.foundation.layout.only
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
@@ -29,6 +26,7 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.material.icons.rounded.ExpandMore
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -40,6 +38,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
@@ -56,22 +55,23 @@ import com.example.ui.HomeUiState
 import com.example.ui.ParentUiState
 import com.example.ui.components.AutoUpdateCard
 import com.example.ui.components.ChildProfileDialog
-import com.example.ui.components.FiveColorStripe
 import com.example.ui.components.HahoIconButton
 import com.example.ui.components.HahoLayout
 import com.example.ui.components.PaperBuddy
 import com.example.ui.components.VoicePackCard
 import com.example.ui.components.VoiceSettingsCard
+import com.example.ui.components.clayGlassSurface
 import com.example.ui.components.hahoLayout
-import com.example.ui.theme.BorderCool
-import com.example.ui.theme.BunkyTangerine
-import com.example.ui.theme.CanvasParent
+import com.example.ui.theme.ClayCardLip
+import com.example.ui.theme.ClayCocoa
+import com.example.ui.theme.ClayCocoaLip
+import com.example.ui.theme.ClayCoralPink
+import com.example.ui.theme.ClayCreamCanvas
+import com.example.ui.theme.ClayGlassWhite
+import com.example.ui.theme.ClaySkyTint
+import com.example.ui.theme.ClaySkyTintLip
 import com.example.ui.theme.HahoTokens
-import com.example.ui.theme.InkBlack
 import com.example.ui.theme.InkMuted
-import com.example.ui.theme.InkNavy
-import com.example.ui.theme.MarigoldAmber
-import com.example.ui.theme.PeriwinkleBlue
 import com.example.ui.theme.SurfaceWhite
 
 @Composable
@@ -118,10 +118,9 @@ fun ParentDashboardScreen(
     var showProfileDialog by remember { mutableStateOf(false) }
     var showResetProfileDialog by remember { mutableStateOf(false) }
 
-    val activeTab = parentState.selectedTab.coerceIn(0, 3)
+    val activeTab = parentState.selectedTab.coerceIn(0, 2)
     val hasAppUpdate = homeState.updateStatus is UpdateCheckResult.AppUpdateAvailable
     val hasSyncWarning = homeState.isSignedIn && homeState.cloudSyncStatus is CloudSyncStatus.Error
-    val needsPaiReview = !homeState.paiParentApproved && parentState.paiReviewTopics.isNotEmpty()
 
     val weeklyReport = remember(
         homeState.activeChildName,
@@ -197,17 +196,17 @@ fun ParentDashboardScreen(
     BoxWithConstraints(
         modifier = modifier
             .fillMaxSize()
-            .background(CanvasParent)
+            .background(ClayCreamCanvas)
     ) {
         val isWide = hahoLayout(maxWidth, maxHeight) == HahoLayout.TABLET_LANDSCAPE
         val padH = if (isWide) 24.dp else 16.dp
 
         Column(modifier = Modifier.fillMaxSize()) {
-            // Calm adult white top header + signature 5-color stripe + unified 4-tab bar
+            // Calm Clay + Glass top header with unified 3-tab bar
             Column(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .background(SurfaceWhite)
+                    .background(ClayGlassWhite)
                     .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Top + WindowInsetsSides.Horizontal))
             ) {
                 Row(
@@ -221,7 +220,7 @@ fun ParentDashboardScreen(
                         icon = Icons.AutoMirrored.Rounded.ArrowBack,
                         contentDescription = "Kembali ke layar anak",
                         onClick = onExitToChild,
-                        fillColor = InkBlack,
+                        fillColor = ClayCocoa,
                         iconTint = SurfaceWhite,
                         modifier = Modifier.testTag("parent_dashboard_back")
                     )
@@ -230,7 +229,7 @@ fun ParentDashboardScreen(
                         Text(
                             text = "Area Orang Tua",
                             style = if (isWide) MaterialTheme.typography.headlineSmall else MaterialTheme.typography.titleLarge,
-                            color = InkNavy,
+                            color = ClayCocoa,
                             maxLines = 2,
                             overflow = TextOverflow.Ellipsis
                         )
@@ -246,8 +245,13 @@ fun ParentDashboardScreen(
                     Row(
                         modifier = Modifier
                             .heightIn(min = HahoTokens.TouchTargetMin)
+                            .clayGlassSurface(
+                                fillColor = ClaySkyTint,
+                                lipColor = ClaySkyTintLip,
+                                cornerRadius = HahoTokens.RadiusPill,
+                                lipHeight = 3.dp
+                            )
                             .clip(RoundedCornerShape(HahoTokens.RadiusPill))
-                            .background(PeriwinkleBlue)
                             .clickable { showProfileDialog = true }
                             .padding(start = 6.dp, end = 12.dp, top = 6.dp, bottom = 6.dp)
                             .testTag("parent_header_child_pill"),
@@ -257,46 +261,45 @@ fun ParentDashboardScreen(
                         Box(
                             modifier = Modifier
                                 .size(28.dp)
-                                .background(SurfaceWhite, CircleShape),
+                                .background(ClayGlassWhite, CircleShape),
                             contentAlignment = Alignment.Center
                         ) {
                             Text(
                                 text = homeState.activeChildName.take(1).uppercase(),
                                 style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
-                                color = InkNavy
+                                color = ClayCocoa
                             )
                         }
                         Text(
                             text = homeState.activeChildName,
                             style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
-                            color = SurfaceWhite,
+                            color = ClayCocoa,
                             maxLines = 1,
                             overflow = TextOverflow.Ellipsis
                         )
                         Icon(
                             imageVector = Icons.Rounded.ExpandMore,
                             contentDescription = "Ganti profil anak",
-                            tint = SurfaceWhite,
+                            tint = ClayCocoa,
                             modifier = Modifier.size(18.dp)
                         )
                     }
                 }
 
-                // Clean 4-tab bar across both tablet & phone so nothing is buried in giant scrolls
+                // 3 calm Clay + Glass tabs: Ringkasan, Kurikulum, Pengaturan
                 ParentSegmentedTabBar(
                     selectedTab = activeTab,
-                    showPaiBadge = needsPaiReview,
                     showSettingsBadge = hasAppUpdate || hasSyncWarning,
                     isWide = isWide,
                     onSelectTab = onSelectTab,
                     modifier = Modifier.padding(
                         start = padH,
                         end = padH,
-                        bottom = 10.dp
+                        bottom = 12.dp
                     )
                 )
 
-                FiveColorStripe()
+                HorizontalDivider(thickness = 1.dp, color = ClayCardLip.copy(alpha = 0.7f))
             }
 
             // Tab body content
@@ -323,7 +326,6 @@ fun ParentDashboardScreen(
                         onPrintCertificate = { WeeklyReportGenerator.printAchievementCertificate(context, weeklyReport) },
                         onOpenCoPlay = onOpenCoPlay,
                         onGoToKurikulum = { onSelectTab(1) },
-                        onGoToPai = { onSelectTab(2) },
                         onSyncNow = onSyncCloudNow,
                         onSignInGoogle = onSignInGoogle,
                         onSignOutGoogle = onSignOutGoogle,
@@ -336,19 +338,11 @@ fun ParentDashboardScreen(
                         parentState = parentState,
                         availableSubjects = availableSubjects,
                         onSelectSchoolType = onSelectSchoolType,
+                        onTogglePaiApproved = onTogglePaiApproved,
                         onToggleArabic = onToggleArabic,
                         onToggleBainaYadaik = onToggleBainaYadaik,
                         onLaunchTopic = onLaunchUpcomingTopic,
                         onTogglePinnedTopic = onTogglePinnedTopic,
-                        modifier = Modifier.weight(1f)
-                    )
-
-                    2 -> PaiTabBody(
-                        isWide = isWide,
-                        homeState = homeState,
-                        parentState = parentState,
-                        onTogglePaiApproved = onTogglePaiApproved,
-                        onLaunchTopic = onLaunchUpcomingTopic,
                         modifier = Modifier.weight(1f)
                     )
 
@@ -396,7 +390,6 @@ private fun SummaryTabBody(
     onPrintCertificate: () -> Unit,
     onOpenCoPlay: () -> Unit,
     onGoToKurikulum: () -> Unit,
-    onGoToPai: () -> Unit,
     onSyncNow: () -> Unit,
     onSignInGoogle: () -> Unit,
     onSignOutGoogle: () -> Unit,
@@ -426,8 +419,7 @@ private fun SummaryTabBody(
                     schoolType = homeState.schoolType,
                     bainaYadaikEnabled = homeState.bainaYadaikEnabled,
                     paiParentApproved = homeState.paiParentApproved,
-                    onGoToKurikulum = onGoToKurikulum,
-                    onGoToPai = onGoToPai
+                    onGoToKurikulum = onGoToKurikulum
                 )
             }
             Column(
@@ -476,8 +468,7 @@ private fun SummaryTabBody(
                 schoolType = homeState.schoolType,
                 bainaYadaikEnabled = homeState.bainaYadaikEnabled,
                 paiParentApproved = homeState.paiParentApproved,
-                onGoToKurikulum = onGoToKurikulum,
-                onGoToPai = onGoToPai
+                onGoToKurikulum = onGoToKurikulum
             )
             WeeklyReportSummaryCard(
                 childName = weeklyReport.childName,
@@ -518,6 +509,7 @@ private fun CurriculumTabBody(
     parentState: ParentUiState,
     availableSubjects: List<SubjectKey>,
     onSelectSchoolType: (SchoolType) -> Unit,
+    onTogglePaiApproved: (Boolean) -> Unit,
     onToggleArabic: (Boolean) -> Unit,
     onToggleBainaYadaik: (Boolean) -> Unit,
     onLaunchTopic: (SubjectKey, CurriculumTopic, String, String) -> Unit,
@@ -530,7 +522,6 @@ private fun CurriculumTabBody(
             .verticalScroll(rememberScrollState()),
         verticalArrangement = Arrangement.spacedBy(18.dp)
     ) {
-        // Spotlight row: Jenis Sekolah + Pelajaran Tambahan & Baina Yadaik right at the top
         if (isWide) {
             Row(
                 modifier = Modifier.fillMaxWidth(),
@@ -545,10 +536,15 @@ private fun CurriculumTabBody(
                 )
                 ExtraSubjectsSpotlightCard(
                     childName = homeState.activeChildName,
+                    selectedKelas = homeState.selectedKelas,
+                    paiParentApproved = homeState.paiParentApproved,
+                    paiReviewTopics = parentState.paiReviewTopics,
                     arabicEnabled = homeState.arabicEnabled,
                     bainaYadaikEnabled = homeState.bainaYadaikEnabled,
+                    onTogglePaiApproved = onTogglePaiApproved,
                     onToggleArabic = onToggleArabic,
                     onToggleBainaYadaik = onToggleBainaYadaik,
+                    onLaunchTopic = onLaunchTopic,
                     modifier = Modifier.weight(1f)
                 )
             }
@@ -580,10 +576,15 @@ private fun CurriculumTabBody(
             )
             ExtraSubjectsSpotlightCard(
                 childName = homeState.activeChildName,
+                selectedKelas = homeState.selectedKelas,
+                paiParentApproved = homeState.paiParentApproved,
+                paiReviewTopics = parentState.paiReviewTopics,
                 arabicEnabled = homeState.arabicEnabled,
                 bainaYadaikEnabled = homeState.bainaYadaikEnabled,
+                onTogglePaiApproved = onTogglePaiApproved,
                 onToggleArabic = onToggleArabic,
-                onToggleBainaYadaik = onToggleBainaYadaik
+                onToggleBainaYadaik = onToggleBainaYadaik,
+                onLaunchTopic = onLaunchTopic
             )
             UpcomingTopicsCard(
                 upcoming = parentState.upcomingTopics,
@@ -597,34 +598,6 @@ private fun CurriculumTabBody(
                 elements = parentState.cpElementSummaries
             )
         }
-    }
-}
-
-@Composable
-private fun PaiTabBody(
-    isWide: Boolean,
-    homeState: HomeUiState,
-    parentState: ParentUiState,
-    onTogglePaiApproved: (Boolean) -> Unit,
-    onLaunchTopic: (SubjectKey, CurriculumTopic, String, String) -> Unit,
-    modifier: Modifier = Modifier
-) {
-    Box(
-        modifier = modifier
-            .fillMaxWidth()
-            .verticalScroll(rememberScrollState()),
-        contentAlignment = Alignment.TopCenter
-    ) {
-        PaiReviewTabSection(
-            paiReviewTopics = parentState.paiReviewTopics,
-            paiParentApproved = homeState.paiParentApproved,
-            selectedKelas = homeState.selectedKelas,
-            onTogglePaiApproved = onTogglePaiApproved,
-            onLaunchTopic = onLaunchTopic,
-            modifier = Modifier
-                .widthIn(max = if (isWide) 820.dp else 640.dp)
-                .fillMaxWidth()
-        )
     }
 }
 
@@ -802,7 +775,6 @@ private fun SettingsTabBody(
 @Composable
 private fun ParentSegmentedTabBar(
     selectedTab: Int,
-    showPaiBadge: Boolean,
     showSettingsBadge: Boolean,
     isWide: Boolean,
     onSelectTab: (Int) -> Unit,
@@ -811,8 +783,12 @@ private fun ParentSegmentedTabBar(
     Row(
         modifier = modifier
             .fillMaxWidth()
-            .background(CanvasParent, RoundedCornerShape(HahoTokens.RadiusPill))
-            .border(HahoTokens.OutlineHairline, BorderCool, RoundedCornerShape(HahoTokens.RadiusPill))
+            .clayGlassSurface(
+                fillColor = ClayCreamCanvas,
+                lipColor = ClayCardLip,
+                cornerRadius = HahoTokens.RadiusPill,
+                lipHeight = 3.dp
+            )
             .padding(4.dp),
         horizontalArrangement = Arrangement.spacedBy(4.dp)
     ) {
@@ -820,7 +796,7 @@ private fun ParentSegmentedTabBar(
             label = "Ringkasan",
             selected = selectedTab == 0,
             showDot = false,
-            dotColor = BunkyTangerine,
+            dotColor = ClayCoralPink,
             compact = !isWide,
             onClick = { onSelectTab(0) },
             modifier = Modifier
@@ -831,7 +807,7 @@ private fun ParentSegmentedTabBar(
             label = "Kurikulum",
             selected = selectedTab == 1,
             showDot = false,
-            dotColor = BunkyTangerine,
+            dotColor = ClayCoralPink,
             compact = !isWide,
             onClick = { onSelectTab(1) },
             modifier = Modifier
@@ -839,23 +815,12 @@ private fun ParentSegmentedTabBar(
                 .testTag("parent_tab_topics")
         )
         SegmentedTabItem(
-            label = if (isWide) "Tinjauan PAI" else "PAI",
+            label = "Pengaturan",
             selected = selectedTab == 2,
-            showDot = showPaiBadge,
-            dotColor = MarigoldAmber,
+            showDot = showSettingsBadge,
+            dotColor = ClayCoralPink,
             compact = !isWide,
             onClick = { onSelectTab(2) },
-            modifier = Modifier
-                .weight(if (isWide) 1f else 0.72f)
-                .testTag("parent_tab_pai")
-        )
-        SegmentedTabItem(
-            label = "Pengaturan",
-            selected = selectedTab == 3,
-            showDot = showSettingsBadge,
-            dotColor = BunkyTangerine,
-            compact = !isWide,
-            onClick = { onSelectTab(3) },
             modifier = Modifier
                 .weight(1f)
                 .testTag("parent_tab_updates")
@@ -868,7 +833,7 @@ private fun SegmentedTabItem(
     label: String,
     selected: Boolean,
     showDot: Boolean,
-    dotColor: androidx.compose.ui.graphics.Color,
+    dotColor: Color,
     compact: Boolean,
     onClick: () -> Unit,
     modifier: Modifier = Modifier
@@ -876,17 +841,28 @@ private fun SegmentedTabItem(
     Row(
         modifier = modifier
             .heightIn(min = HahoTokens.TouchTargetMin)
+            .then(
+                if (selected) {
+                    Modifier.clayGlassSurface(
+                        fillColor = ClayCocoa,
+                        lipColor = ClayCocoaLip,
+                        cornerRadius = HahoTokens.RadiusPill,
+                        lipHeight = 3.dp
+                    )
+                } else {
+                    Modifier.clip(RoundedCornerShape(HahoTokens.RadiusPill))
+                }
+            )
             .clip(RoundedCornerShape(HahoTokens.RadiusPill))
-            .background(if (selected) InkBlack else SurfaceWhite.copy(alpha = 0f))
             .clickable(onClick = onClick)
-            .padding(horizontal = if (compact) 4.dp else 14.dp, vertical = 8.dp),
+            .padding(horizontal = if (compact) 8.dp else 16.dp, vertical = 8.dp),
         horizontalArrangement = Arrangement.Center,
         verticalAlignment = Alignment.CenterVertically
     ) {
         Text(
             text = label,
-            style = (if (compact) MaterialTheme.typography.labelMedium else MaterialTheme.typography.labelLarge).copy(
-                fontWeight = if (selected) FontWeight.Bold else FontWeight.SemiBold
+            style = (if (compact) MaterialTheme.typography.labelLarge else MaterialTheme.typography.titleSmall).copy(
+                fontWeight = if (selected) FontWeight.ExtraBold else FontWeight.SemiBold
             ),
             color = if (selected) SurfaceWhite else InkMuted,
             maxLines = 1,
@@ -895,10 +871,9 @@ private fun SegmentedTabItem(
         if (showDot) {
             Box(
                 modifier = Modifier
-                    .padding(start = if (compact) 3.dp else 6.dp)
-                    .size(if (compact) 7.dp else 8.dp)
+                    .padding(start = 6.dp)
+                    .size(8.dp)
                     .background(dotColor, CircleShape)
-                    .border(1.dp, InkNavy, CircleShape)
             )
         }
     }

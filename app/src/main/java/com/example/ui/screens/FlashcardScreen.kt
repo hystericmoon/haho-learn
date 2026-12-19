@@ -1,8 +1,8 @@
 package com.example.ui.screens
 
 import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
-import androidx.compose.foundation.clickable
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -17,6 +17,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.rememberScrollState
@@ -41,43 +42,45 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import com.example.R
 import com.example.data.FlashcardDeck
 import com.example.data.FlashcardItem
-import com.example.ui.components.HahoButton
+import com.example.ui.components.ClayGlassButton
+import com.example.ui.components.ClayGlassCard
+import com.example.ui.components.ClayGlassPill
+import com.example.ui.components.ClayGlassProgressBar
 import com.example.ui.components.HahoIconButton
-import com.example.ui.components.HahoProgressBar
-import com.example.ui.components.HahoStickerBadge
-import com.example.ui.components.HahoTile
-import com.example.ui.components.KomoMascot
-import com.example.ui.components.KomoPose
 import com.example.ui.components.ScriptText
-import com.example.ui.theme.CanvasCream
+import com.example.ui.theme.ClayCardLip
+import com.example.ui.theme.ClayCocoa
+import com.example.ui.theme.ClayCocoaLip
+import com.example.ui.theme.ClayCoralTint
+import com.example.ui.theme.ClayCoralTintLip
+import com.example.ui.theme.ClayCreamCanvas
+import com.example.ui.theme.ClayGlassWhite
+import com.example.ui.theme.ClayMintGreen
+import com.example.ui.theme.ClayMintLip
+import com.example.ui.theme.ClayMintTint
+import com.example.ui.theme.ClayMintTintLip
+import com.example.ui.theme.ClaySkyBlue
+import com.example.ui.theme.ClaySkyTint
+import com.example.ui.theme.ClaySkyTintLip
+import com.example.ui.theme.ClaySunnyTint
+import com.example.ui.theme.ClaySunnyTintLip
+import com.example.ui.theme.ClaySunnyYellow
 import com.example.ui.theme.HahoTokens
-import com.example.ui.theme.InkBlack
-import com.example.ui.theme.InkNavy
-import com.example.ui.theme.InkPurple
-import com.example.ui.theme.InkPurpleMuted
-import com.example.ui.theme.KomoGreen
-import com.example.ui.theme.KomoOrange
-import com.example.ui.theme.MarigoldAmber
-import com.example.ui.theme.PaperWarm
-import com.example.ui.theme.PastelButter
-import com.example.ui.theme.PastelLilac
-import com.example.ui.theme.PastelMint
-import com.example.ui.theme.PastelPeach
-import com.example.ui.theme.PastelSky
-import com.example.ui.theme.PeriwinkleBlue
+import com.example.ui.theme.InkMuted
 import com.example.ui.theme.SurfaceWhite
 
 /**
- * Tactile Paper-Craft Flip Flashcard Studio ("Kartu Hafalan").
- * Tap the card to flip between question & answer, hear native voice, and sort into
- * "Sudah Hafal" vs "Ulangi Lagi" until every card in the deck is mastered.
+ * Tactile 3D Clay + Glass Flip Flashcard Studio ("Kartu Hafalan").
  */
 @Composable
 fun FlashcardScreen(
@@ -108,7 +111,7 @@ fun FlashcardScreen(
     Box(
         modifier = modifier
             .fillMaxSize()
-            .background(CanvasCream)
+            .background(ClayCreamCanvas)
             .windowInsetsPadding(WindowInsets.safeDrawing)
             .testTag("flashcard_screen"),
         contentAlignment = Alignment.TopCenter
@@ -117,7 +120,7 @@ fun FlashcardScreen(
             modifier = Modifier
                 .widthIn(max = 820.dp)
                 .fillMaxSize()
-                .padding(horizontal = 18.dp, vertical = 14.dp),
+                .padding(horizontal = 16.dp, vertical = 14.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp)
         ) {
             // Top bar
@@ -130,21 +133,34 @@ fun FlashcardScreen(
                     icon = Icons.AutoMirrored.Rounded.ArrowBack,
                     contentDescription = "Kembali ke Beranda",
                     onClick = onExit,
-                    fillColor = InkBlack,
-                    iconTint = SurfaceWhite,
+                    fillColor = ClayGlassWhite,
+                    iconTint = ClayCocoa,
                     modifier = Modifier.testTag("flashcard_back")
                 )
-                Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                    Text(
-                        text = "Kartu Hafalan",
-                        style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.Bold),
-                        color = InkNavy
-                    )
-                    HahoProgressBar(
+                Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(5.dp)) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Text(
+                            text = "Kartu Hafalan",
+                            style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
+                            color = ClayCocoa,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis
+                        )
+                        Text(
+                            text = "$masteredCount/$totalCards hafal",
+                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                            color = InkMuted
+                        )
+                    }
+                    ClayGlassProgressBar(
                         progress = masteredCount.toFloat() / totalCards,
-                        fillColor = KomoGreen,
+                        fillColor = ClayMintGreen,
                         height = 12.dp,
-                        label = "$masteredCount/$totalCards hafal"
+                        modifier = Modifier.fillMaxWidth()
                     )
                 }
                 if (currentCard != null) {
@@ -152,37 +168,47 @@ fun FlashcardScreen(
                         icon = Icons.AutoMirrored.Rounded.VolumeUp,
                         contentDescription = "Dengarkan isi kartu",
                         onClick = { onSpeakCard(currentCard) },
-                        fillColor = MarigoldAmber,
-                        iconTint = InkNavy,
+                        fillColor = ClaySunnyYellow,
+                        iconTint = ClayCocoa,
                         modifier = Modifier.testTag("flashcard_speak")
                     )
                 }
             }
 
-            // Deck selector pills (clearly labeled category switcher)
-            Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            // Deck selector pills (padded inside scroll container so bottom clay lips never clip!)
+            Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
                 Text(
                     text = "Pilih Paket Kartu",
-                    style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold),
-                    color = InkPurpleMuted
+                    style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
+                    color = InkMuted
                 )
                 Row(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .horizontalScroll(rememberScrollState()),
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        .horizontalScroll(rememberScrollState())
+                        .padding(horizontal = 2.dp, vertical = 4.dp),
+                    horizontalArrangement = Arrangement.spacedBy(10.dp)
                 ) {
                     decks.forEachIndexed { idx, d ->
                         val selected = idx == selectedDeckIdx
-                        HahoButton(
-                            text = d.title,
-                            onClick = { selectedDeckIdx = idx },
-                            fillColor = if (selected) InkNavy else SurfaceWhite,
-                            textColor = if (selected) SurfaceWhite else InkNavy,
-                            shadowSize = if (selected) 0.dp else HahoTokens.ShadowSmall,
+                        ClayGlassCard(
+                            fillColor = if (selected) ClayCocoa else ClayGlassWhite,
+                            lipColor = if (selected) ClayCocoaLip else ClayCardLip,
+                            cornerRadius = 999.dp,
+                            lipHeight = 4.dp,
                             contentPadding = PaddingValues(horizontal = 16.dp, vertical = 10.dp),
-                            modifier = Modifier.testTag("flashcard_deck_${d.id}")
-                        )
+                            onClick = { selectedDeckIdx = idx },
+                            modifier = Modifier
+                                .heightIn(min = HahoTokens.TouchTargetMin)
+                                .testTag("flashcard_deck_${d.id}")
+                        ) {
+                            Text(
+                                text = d.title,
+                                style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                                color = if (selected) SurfaceWhite else ClayCocoa,
+                                maxLines = 1
+                            )
+                        }
                     }
                 }
             }
@@ -196,11 +222,11 @@ fun FlashcardScreen(
                     horizontalAlignment = Alignment.CenterHorizontally,
                     verticalArrangement = Arrangement.Center
                 ) {
-                    HahoTile(
-                        fillColor = PastelMint,
-                        borderColor = InkNavy,
-                        cornerRadius = HahoTokens.RadiusLarge,
-                        shadowSize = HahoTokens.ShadowMedium,
+                    ClayGlassCard(
+                        fillColor = ClayMintTint,
+                        lipColor = ClayMintTintLip,
+                        cornerRadius = 30.dp,
+                        lipHeight = 7.dp,
                         contentPadding = PaddingValues(24.dp),
                         modifier = Modifier.fillMaxWidth()
                     ) {
@@ -209,24 +235,29 @@ fun FlashcardScreen(
                             verticalArrangement = Arrangement.spacedBy(12.dp),
                             modifier = Modifier.fillMaxWidth()
                         ) {
-                            KomoMascot(pose = KomoPose.CHEERING, size = 84.dp, animate = false)
+                            Image(
+                                painter = painterResource(id = R.drawable.clay_buddy_sedotan),
+                                contentDescription = null,
+                                contentScale = ContentScale.Fit,
+                                modifier = Modifier.size(92.dp)
+                            )
                             Text(
                                 text = "Masyaallah, Semua Kartu Hafal!",
-                                style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.Bold),
-                                color = InkNavy,
+                                style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
+                                color = ClayCocoa,
                                 textAlign = TextAlign.Center
                             )
                             Text(
                                 text = "Kamu baru saja menuntaskan $totalCards kartu pada paket ${deck.title}.",
                                 style = MaterialTheme.typography.bodyLarge,
-                                color = InkPurple,
+                                color = ClayCocoa.copy(alpha = 0.82f),
                                 textAlign = TextAlign.Center
                             )
                             Row(
                                 modifier = Modifier.fillMaxWidth(),
                                 horizontalArrangement = Arrangement.spacedBy(12.dp)
                             ) {
-                                HahoButton(
+                                ClayGlassButton(
                                     text = "Ulangi Paket",
                                     onClick = {
                                         queue.clear()
@@ -235,15 +266,17 @@ fun FlashcardScreen(
                                         isFlipped = false
                                         notifiedMastered = false
                                     },
-                                    fillColor = PastelButter,
-                                    textColor = InkNavy,
+                                    fillColor = ClaySunnyTint,
+                                    lipColor = ClaySunnyTintLip,
+                                    textColor = ClayCocoa,
                                     leadingIcon = Icons.Rounded.Refresh,
                                     modifier = Modifier.weight(1f)
                                 )
-                                HahoButton(
+                                ClayGlassButton(
                                     text = "Kembali ke Beranda",
                                     onClick = onExit,
-                                    fillColor = PeriwinkleBlue,
+                                    fillColor = ClayCocoa,
+                                    lipColor = ClayCocoaLip,
                                     textColor = SurfaceWhite,
                                     leadingIcon = Icons.Rounded.Home,
                                     modifier = Modifier.weight(1f)
@@ -253,23 +286,24 @@ fun FlashcardScreen(
                     }
                 }
             } else {
-                // Main tactile flip card (generous centered canvas, no awkward empty void)
                 Box(
                     modifier = Modifier
                         .weight(1f)
                         .fillMaxWidth()
-                        .padding(vertical = 8.dp),
+                        .padding(vertical = 6.dp),
                     contentAlignment = Alignment.Center
                 ) {
-                    HahoTile(
-                        fillColor = if (isFlipped) PastelMint else SurfaceWhite,
-                        borderColor = InkNavy,
-                        cornerRadius = HahoTokens.RadiusLarge,
-                        shadowSize = HahoTokens.ShadowMedium,
-                        contentPadding = PaddingValues(horizontal = 24.dp, vertical = 32.dp),
+                    ClayGlassCard(
+                        fillColor = if (isFlipped) ClayMintTint else ClayGlassWhite,
+                        lipColor = if (isFlipped) ClayMintTintLip else ClayCardLip,
+                        cornerRadius = 30.dp,
+                        lipHeight = 7.dp,
+                        topBandColor = if (isFlipped) ClayMintGreen else ClaySkyBlue,
+                        topBandHeight = 16.dp,
+                        contentPadding = PaddingValues(start = 24.dp, end = 24.dp, top = 34.dp, bottom = 28.dp),
+                        onClick = { isFlipped = !isFlipped },
                         modifier = Modifier
                             .fillMaxWidth()
-                            .clickable(role = Role.Button) { isFlipped = !isFlipped }
                             .testTag("flashcard_card")
                     ) {
                         Column(
@@ -279,22 +313,24 @@ fun FlashcardScreen(
                             horizontalAlignment = Alignment.CenterHorizontally,
                             verticalArrangement = Arrangement.spacedBy(16.dp, Alignment.CenterVertically)
                         ) {
-                            HahoStickerBadge(
+                            ClayGlassPill(
                                 text = if (isFlipped) "Jawaban & Arti" else deck.subtitle,
-                                fillColor = if (isFlipped) PastelButter else PastelSky
+                                fillColor = if (isFlipped) ClaySunnyTint else ClaySkyTint,
+                                lipColor = if (isFlipped) ClaySunnyTintLip else ClaySkyTintLip,
+                                textColor = ClayCocoa
                             )
 
                             if (!isFlipped) {
                                 ScriptText(
                                     text = currentCard.front,
                                     style = MaterialTheme.typography.headlineLarge.copy(fontWeight = FontWeight.ExtraBold),
-                                    color = InkNavy
+                                    color = ClayCocoa
                                 )
                                 if (currentCard.frontSub.isNotBlank()) {
                                     Text(
                                         text = currentCard.frontSub,
                                         style = MaterialTheme.typography.titleMedium,
-                                        color = InkPurpleMuted,
+                                        color = InkMuted,
                                         textAlign = TextAlign.Center
                                     )
                                 }
@@ -306,34 +342,34 @@ fun FlashcardScreen(
                                     Icon(
                                         imageVector = Icons.Rounded.TouchApp,
                                         contentDescription = null,
-                                        tint = InkPurpleMuted
+                                        tint = InkMuted
                                     )
                                     Text(
-                                        text = "Ketuk kartu untuk membalik dan melihat jawaban",
-                                        style = MaterialTheme.typography.bodyMedium,
-                                        color = InkPurpleMuted
+                                        text = "Ketuk kartu untuk melihat jawaban",
+                                        style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold),
+                                        color = InkMuted
                                     )
                                 }
                             } else {
                                 Text(
                                     text = currentCard.back,
                                     style = MaterialTheme.typography.headlineMedium.copy(fontWeight = FontWeight.ExtraBold),
-                                    color = InkNavy,
+                                    color = ClayCocoa,
                                     textAlign = TextAlign.Center
                                 )
                                 if (currentCard.backNote.isNotBlank()) {
-                                    HahoTile(
-                                        fillColor = PaperWarm,
-                                        borderColor = InkPurple,
-                                        cornerRadius = HahoTokens.RadiusMedium,
-                                        shadowSize = HahoTokens.ShadowSmall,
-                                        contentPadding = PaddingValues(12.dp),
+                                    ClayGlassCard(
+                                        fillColor = ClayGlassWhite,
+                                        lipColor = ClayMintTintLip,
+                                        cornerRadius = 18.dp,
+                                        lipHeight = 3.dp,
+                                        contentPadding = PaddingValues(14.dp),
                                         modifier = Modifier.fillMaxWidth()
                                     ) {
                                         Text(
                                             text = currentCard.backNote,
                                             style = MaterialTheme.typography.bodyMedium,
-                                            color = InkPurple,
+                                            color = ClayCocoa,
                                             textAlign = TextAlign.Center,
                                             modifier = Modifier.fillMaxWidth()
                                         )
@@ -344,17 +380,17 @@ fun FlashcardScreen(
                     }
                 }
 
-                // Bottom action buttons (large 64dp kid-friendly targets)
                 if (!isFlipped) {
-                    HahoButton(
+                    ClayGlassButton(
                         text = "Balik Kartu",
                         onClick = { isFlipped = true },
-                        fillColor = InkNavy,
+                        fillColor = ClayCocoa,
+                        lipColor = ClayCocoaLip,
                         textColor = SurfaceWhite,
                         leadingIcon = Icons.Rounded.TouchApp,
+                        height = 58.dp,
                         modifier = Modifier
                             .fillMaxWidth()
-                            .heightIn(min = 60.dp)
                             .testTag("flashcard_flip_btn")
                     )
                 } else {
@@ -362,22 +398,23 @@ fun FlashcardScreen(
                         modifier = Modifier.fillMaxWidth(),
                         horizontalArrangement = Arrangement.spacedBy(12.dp)
                     ) {
-                        HahoButton(
+                        ClayGlassButton(
                             text = "Ulangi Lagi",
                             onClick = {
                                 val card = queue.removeAt(0)
                                 queue.add(card)
                                 isFlipped = false
                             },
-                            fillColor = PastelPeach,
-                            textColor = InkNavy,
+                            fillColor = ClayCoralTint,
+                            lipColor = ClayCoralTintLip,
+                            textColor = ClayCocoa,
                             leadingIcon = Icons.Rounded.Replay,
+                            height = 58.dp,
                             modifier = Modifier
                                 .weight(1f)
-                                .heightIn(min = 60.dp)
                                 .testTag("flashcard_retry_btn")
                         )
-                        HahoButton(
+                        ClayGlassButton(
                             text = "Sudah Hafal!",
                             onClick = {
                                 queue.removeAt(0)
@@ -388,12 +425,13 @@ fun FlashcardScreen(
                                     onDeckMastered(deck)
                                 }
                             },
-                            fillColor = KomoGreen,
-                            textColor = SurfaceWhite,
+                            fillColor = ClayMintGreen,
+                            lipColor = ClayMintLip,
+                            textColor = ClayCocoa,
                             leadingIcon = Icons.Rounded.Check,
+                            height = 58.dp,
                             modifier = Modifier
                                 .weight(1f)
-                                .heightIn(min = 60.dp)
                                 .testTag("flashcard_mastered_btn")
                         )
                     }

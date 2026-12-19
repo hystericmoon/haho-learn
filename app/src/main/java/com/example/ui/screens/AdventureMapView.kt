@@ -33,6 +33,8 @@ import com.example.ui.theme.ClayMintLip
 import com.example.ui.theme.ClayMintTint
 import com.example.ui.theme.ClayMintTintLip
 import com.example.ui.theme.ClaySkyBlue
+import com.example.ui.theme.ClaySkyTint
+import com.example.ui.theme.ClaySkyTintLip
 import com.example.ui.theme.ClaySunnyLip
 import com.example.ui.theme.ClaySunnyTint
 import com.example.ui.theme.ClaySunnyTintLip
@@ -200,10 +202,11 @@ fun AdventureMapView(
         // Friendly guidance toast when kid taps a locked future node
         if (lockedToast != null) {
             item(key = "locked_notice") {
-                HahoTile(
-                    fillColor = PastelButter,
-                    cornerRadius = HahoTokens.RadiusMedium,
-                    shadowSize = 2.dp,
+                ClayGlassCard(
+                    fillColor = ClaySunnyTint,
+                    lipColor = ClaySunnyTintLip,
+                    cornerRadius = 18.dp,
+                    lipHeight = 3.dp,
                     contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
                     modifier = Modifier
                         .fillMaxWidth()
@@ -212,7 +215,7 @@ fun AdventureMapView(
                     Text(
                         text = lockedToast.orEmpty(),
                         style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.Bold),
-                        color = InkPurple
+                        color = ClayCocoa
                     )
                 }
             }
@@ -563,9 +566,9 @@ private fun AdventurePathNodeRow(
                         ) {
                             ClayGlassPill(
                                 text = stop.subject.label,
-                                fillColor = if (isLocked) DisabledFill else ClaySkyBlue,
-                                lipColor = if (isLocked) ClayCardLip else ClaySkyBlue.copy(alpha = 0.7f),
-                                textColor = if (isLocked) DisabledInk else SurfaceWhite
+                                fillColor = if (isLocked) DisabledFill else ClaySkyTint,
+                                lipColor = if (isLocked) ClayCardLip else ClaySkyTintLip,
+                                textColor = if (isLocked) DisabledInk else ClayCocoa
                             )
                             if (isCurrent) {
                                 ClayGlassPill(
@@ -579,14 +582,26 @@ private fun AdventurePathNodeRow(
                             }
                         }
                         if (isCompleted) {
-                            Row(horizontalArrangement = Arrangement.spacedBy(1.dp)) {
+                            Row(
+                                horizontalArrangement = Arrangement.spacedBy(2.dp),
+                                verticalAlignment = Alignment.CenterVertically
+                            ) {
                                 for (s in 1..3) {
-                                    Icon(
-                                        imageVector = if (s <= stop.starsEarned) Icons.Rounded.Star else Icons.Rounded.StarOutline,
-                                        contentDescription = null,
-                                        tint = if (s <= stop.starsEarned) MarigoldAmber else ClayCardLip,
-                                        modifier = Modifier.size(18.dp)
-                                    )
+                                    if (s <= stop.starsEarned) {
+                                        Image(
+                                            painter = painterResource(id = R.drawable.clay_ic_star),
+                                            contentDescription = null,
+                                            contentScale = ContentScale.Fit,
+                                            modifier = Modifier.size(19.dp)
+                                        )
+                                    } else {
+                                        Icon(
+                                            imageVector = Icons.Rounded.StarOutline,
+                                            contentDescription = null,
+                                            tint = ClayCardLip,
+                                            modifier = Modifier.size(18.dp)
+                                        )
+                                    }
                                 }
                             }
                         } else if (isCurrent) {
@@ -596,7 +611,7 @@ private fun AdventurePathNodeRow(
                                 onClick = onSpeakStory,
                                 fillColor = ClayGlassWhite,
                                 iconTint = ClayCocoa,
-                                size = 44.dp,
+                                size = 48.dp,
                                 modifier = Modifier.testTag("adventure_speak_story_button")
                             )
                         }

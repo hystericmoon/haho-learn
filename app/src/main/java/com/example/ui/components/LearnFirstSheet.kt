@@ -1,5 +1,6 @@
 package com.example.ui.components
 
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -13,6 +14,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.rememberScrollState
@@ -20,7 +22,6 @@ import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.material.icons.automirrored.rounded.ArrowForward
-import androidx.compose.material.icons.automirrored.rounded.MenuBook
 import androidx.compose.material.icons.automirrored.rounded.VolumeUp
 import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material3.MaterialTheme
@@ -32,29 +33,32 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import com.example.R
 import com.example.data.model.StudyCard
-import com.example.ui.theme.CanvasCream
-import com.example.ui.theme.HahoTokens
-import com.example.ui.theme.InkBlack
-import com.example.ui.theme.InkNavy
-import com.example.ui.theme.InkPurple
-import com.example.ui.theme.InkPurpleMuted
-import com.example.ui.theme.KomoGreen
-import com.example.ui.theme.MarigoldAmber
-import com.example.ui.theme.PaperWarm
-import com.example.ui.theme.PastelButter
-import com.example.ui.theme.PastelMint
-import com.example.ui.theme.PastelSky
-import com.example.ui.theme.PeriwinkleBlue
+import com.example.ui.theme.ClayCardLip
+import com.example.ui.theme.ClayCocoa
+import com.example.ui.theme.ClayCocoaLip
+import com.example.ui.theme.ClayCreamCanvas
+import com.example.ui.theme.ClayGlassWhite
+import com.example.ui.theme.ClayMintGreen
+import com.example.ui.theme.ClayMintLip
+import com.example.ui.theme.ClayMintTint
+import com.example.ui.theme.ClayMintTintLip
+import com.example.ui.theme.ClaySkyTint
+import com.example.ui.theme.ClaySkyTintLip
+import com.example.ui.theme.ClaySunnyTint
+import com.example.ui.theme.ClaySunnyTintLip
+import com.example.ui.theme.ClaySunnyYellow
 import com.example.ui.theme.SurfaceWhite
 
 /**
  * Tactile "Belajar Dulu" mini-lesson intro shown before a drill session (or reopened anytime).
- * Lets kids understand the idea with a crisp diagram and voice before jumping into questions,
- * with a clear skip/start button so fast learners are never slowed down.
  */
 @Composable
 fun LearnFirstIntroView(
@@ -76,7 +80,7 @@ fun LearnFirstIntroView(
     Box(
         modifier = modifier
             .fillMaxSize()
-            .background(SurfaceWhite)
+            .background(ClayCreamCanvas)
             .windowInsetsPadding(WindowInsets.safeDrawing)
             .testTag("learn_first_view"),
         contentAlignment = Alignment.TopCenter
@@ -85,10 +89,9 @@ fun LearnFirstIntroView(
             modifier = Modifier
                 .widthIn(max = 820.dp)
                 .fillMaxSize()
-                .padding(horizontal = 18.dp, vertical = 14.dp),
+                .padding(horizontal = 16.dp, vertical = 14.dp),
             verticalArrangement = Arrangement.spacedBy(14.dp)
         ) {
-            // Top bar
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 verticalAlignment = Alignment.CenterVertically,
@@ -98,34 +101,37 @@ fun LearnFirstIntroView(
                     icon = Icons.AutoMirrored.Rounded.ArrowBack,
                     contentDescription = "Kembali",
                     onClick = onExit,
-                    fillColor = InkBlack,
-                    iconTint = SurfaceWhite
+                    fillColor = ClayGlassWhite,
+                    iconTint = ClayCocoa
                 )
                 Column(modifier = Modifier.weight(1f)) {
-                    HahoStickerBadge(
-                        text = "Belajar Dulu • Kartu ${cardIndex + 1}/${cards.size}",
-                        fillColor = PastelSky
+                    ClayGlassPill(
+                        text = "Belajar ${cardIndex + 1}/${cards.size}",
+                        fillColor = ClaySkyTint,
+                        lipColor = ClaySkyTintLip,
+                        textColor = ClayCocoa
                     )
-                    Spacer(Modifier.height(2.dp))
+                    Spacer(Modifier.height(3.dp))
                     Text(
                         text = topicTitle,
-                        style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
-                        color = InkNavy,
-                        maxLines = 1
+                        style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                        color = ClayCocoa,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
                     )
                 }
-                HahoButton(
-                    text = "Langsung Latihan",
+                ClayGlassButton(
+                    text = "Lewati",
                     onClick = onStartPractice,
-                    fillColor = PaperWarm,
-                    textColor = InkNavy,
-                    shadowSize = HahoTokens.ShadowSmall,
+                    fillColor = ClaySunnyTint,
+                    lipColor = ClaySunnyTintLip,
+                    textColor = ClayCocoa,
+                    height = 48.dp,
                     contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
                     modifier = Modifier.testTag("learn_first_skip")
                 )
             }
 
-            // Concept card body
             Column(
                 modifier = Modifier
                     .weight(1f)
@@ -133,11 +139,11 @@ fun LearnFirstIntroView(
                     .verticalScroll(rememberScrollState()),
                 verticalArrangement = Arrangement.spacedBy(14.dp)
             ) {
-                HahoTile(
-                    fillColor = CanvasCream,
-                    borderColor = InkNavy,
-                    cornerRadius = HahoTokens.RadiusLarge,
-                    shadowSize = HahoTokens.ShadowMedium,
+                ClayGlassCard(
+                    fillColor = ClayGlassWhite,
+                    lipColor = ClayCardLip,
+                    cornerRadius = 26.dp,
+                    lipHeight = 6.dp,
                     contentPadding = PaddingValues(20.dp),
                     modifier = Modifier.fillMaxWidth()
                 ) {
@@ -149,16 +155,16 @@ fun LearnFirstIntroView(
                         ) {
                             Text(
                                 text = card.title,
-                                style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.Bold),
-                                color = InkNavy,
+                                style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
+                                color = ClayCocoa,
                                 modifier = Modifier.weight(1f)
                             )
                             HahoIconButton(
                                 icon = Icons.AutoMirrored.Rounded.VolumeUp,
                                 contentDescription = "Dengarkan penjelasan kartu belajar",
                                 onClick = { onSpeakCard(card.audioText) },
-                                fillColor = MarigoldAmber,
-                                iconTint = InkNavy
+                                fillColor = ClaySunnyYellow,
+                                iconTint = ClayCocoa
                             )
                         }
 
@@ -173,14 +179,14 @@ fun LearnFirstIntroView(
                         Text(
                             text = card.body,
                             style = MaterialTheme.typography.bodyLarge,
-                            color = InkPurple
+                            color = ClayCocoa
                         )
 
-                        HahoTile(
-                            fillColor = PastelButter,
-                            borderColor = InkPurple,
-                            cornerRadius = HahoTokens.RadiusMedium,
-                            shadowSize = HahoTokens.ShadowSmall,
+                        ClayGlassCard(
+                            fillColor = ClaySunnyTint,
+                            lipColor = ClaySunnyTintLip,
+                            cornerRadius = 20.dp,
+                            lipHeight = 4.dp,
                             contentPadding = PaddingValues(14.dp),
                             modifier = Modifier.fillMaxWidth()
                         ) {
@@ -188,11 +194,16 @@ fun LearnFirstIntroView(
                                 verticalAlignment = Alignment.CenterVertically,
                                 horizontalArrangement = Arrangement.spacedBy(10.dp)
                             ) {
-                                KomoMascot(pose = KomoPose.WAVING, size = 44.dp, animate = false)
+                                Image(
+                                    painter = painterResource(id = R.drawable.clay_buddy_komo),
+                                    contentDescription = null,
+                                    contentScale = ContentScale.Fit,
+                                    modifier = Modifier.size(48.dp)
+                                )
                                 Text(
                                     text = card.example,
                                     style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold),
-                                    color = InkNavy,
+                                    color = ClayCocoa,
                                     modifier = Modifier.weight(1f)
                                 )
                             }
@@ -201,27 +212,28 @@ fun LearnFirstIntroView(
                 }
             }
 
-            // Bottom action bar
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.spacedBy(12.dp),
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 if (cardIndex > 0) {
-                    HahoButton(
+                    ClayGlassButton(
                         text = "Sebelumnya",
                         onClick = { cardIndex-- },
-                        fillColor = PastelMint,
-                        textColor = InkNavy,
+                        fillColor = ClayMintTint,
+                        lipColor = ClayMintTintLip,
+                        textColor = ClayCocoa,
                         leadingIcon = Icons.AutoMirrored.Rounded.ArrowBack,
-                        modifier = Modifier.weight(0.42f)
+                        modifier = Modifier.weight(0.45f)
                     )
                 }
                 if (!isLast) {
-                    HahoButton(
+                    ClayGlassButton(
                         text = "Kartu Berikutnya",
                         onClick = { cardIndex++ },
-                        fillColor = PeriwinkleBlue,
+                        fillColor = ClayCocoa,
+                        lipColor = ClayCocoaLip,
                         textColor = SurfaceWhite,
                         leadingIcon = Icons.AutoMirrored.Rounded.ArrowForward,
                         modifier = Modifier
@@ -229,11 +241,12 @@ fun LearnFirstIntroView(
                             .testTag("learn_first_next")
                     )
                 } else {
-                    HahoButton(
+                    ClayGlassButton(
                         text = "Mulai Latihan Sekarang",
                         onClick = onStartPractice,
-                        fillColor = KomoGreen,
-                        textColor = SurfaceWhite,
+                        fillColor = ClayMintGreen,
+                        lipColor = ClayMintLip,
+                        textColor = ClayCocoa,
                         leadingIcon = Icons.Rounded.PlayArrow,
                         modifier = Modifier
                             .weight(1f)

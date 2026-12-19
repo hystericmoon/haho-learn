@@ -88,6 +88,10 @@ import com.example.data.model.CanvasStroke
 import com.example.data.model.CurriculumTopic
 import com.example.ui.HomeUiState
 import com.example.ui.UpcomingTopicItem
+import com.example.ui.components.ClayGlassButton
+import com.example.ui.components.ClayGlassCard
+import com.example.ui.components.ClayGlassPill
+import com.example.ui.components.ClayGlassProgressBar
 import com.example.ui.components.HahoButton
 import com.example.ui.components.HahoProgressBar
 import com.example.ui.components.HahoStickerBadge
@@ -98,6 +102,24 @@ import com.example.ui.components.NusantaraStickerArtwork
 import com.example.ui.components.PaperCraftBuddy
 import com.example.ui.components.avatarPastelColor
 import com.example.ui.components.crayonTextureOverlay
+import com.example.ui.theme.ClayCardLip
+import com.example.ui.theme.ClayCocoa
+import com.example.ui.theme.ClayCocoaLip
+import com.example.ui.theme.ClayCoralTint
+import com.example.ui.theme.ClayCoralTintLip
+import com.example.ui.theme.ClayCreamCanvas
+import com.example.ui.theme.ClayGlassWhite
+import com.example.ui.theme.ClayLavenderTint
+import com.example.ui.theme.ClayLavenderTintLip
+import com.example.ui.theme.ClayMintGreen
+import com.example.ui.theme.ClayMintTint
+import com.example.ui.theme.ClayMintTintLip
+import com.example.ui.theme.ClaySkyTint
+import com.example.ui.theme.ClaySkyTintLip
+import com.example.ui.theme.ClaySunnyLip
+import com.example.ui.theme.ClaySunnyTint
+import com.example.ui.theme.ClaySunnyTintLip
+import com.example.ui.theme.ClaySunnyYellow
 import com.example.ui.theme.HahoTokens
 import com.example.ui.theme.InkPurple
 import com.example.ui.theme.InkPurpleMuted
@@ -547,15 +569,16 @@ internal fun UlangPintarBanner(
     modifier: Modifier = Modifier
 ) {
     if (dueCount <= 0) return
-    HahoTile(
-        fillColor = PastelPeach,
-        cornerRadius = HahoTokens.RadiusMedium,
-        shadowSize = HahoTokens.ShadowSmall,
+    ClayGlassCard(
+        fillColor = ClayCoralTint,
+        lipColor = ClayCoralTintLip,
+        cornerRadius = 22.dp,
+        lipHeight = 4.dp,
         contentPadding = PaddingValues(horizontal = 14.dp, vertical = 12.dp),
         onClick = onStartSpacedReview,
         modifier = modifier
             .fillMaxWidth()
-            .heightIn(min = 60.dp)
+            .heightIn(min = 64.dp)
             .testTag("spaced_review_cta")
     ) {
         Row(
@@ -565,35 +588,40 @@ internal fun UlangPintarBanner(
         ) {
             Box(
                 modifier = Modifier
-                    .size(38.dp)
+                    .size(40.dp)
                     .background(SurfaceWhite, CircleShape)
-                    .border(2.dp, InkPurple, CircleShape),
+                    .border(2.dp, ClayCoralTintLip, CircleShape),
                 contentAlignment = Alignment.Center
             ) {
                 Icon(
                     imageVector = Icons.Rounded.HistoryEdu,
                     contentDescription = "Ulang Pintar",
-                    tint = InkPurple,
+                    tint = ClayCocoa,
                     modifier = Modifier.size(20.dp)
                 )
             }
             Column(modifier = Modifier.weight(1f)) {
                 Text(
                     text = "Ulang Pintar • $dueCount Materi Siap Diulang",
-                    style = MaterialTheme.typography.titleSmall,
-                    color = InkPurple,
+                    style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
+                    color = ClayCocoa,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis
                 )
                 Text(
                     text = "Latihan singkat agar materi sebelumnya makin kuat diingat.",
                     style = MaterialTheme.typography.labelSmall,
-                    color = InkPurpleMuted,
+                    color = ClayCocoa.copy(alpha = 0.78f),
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis
                 )
             }
-            HahoStickerBadge(text = "Mulai", fillColor = SunYellow)
+            ClayGlassPill(
+                text = "Mulai",
+                fillColor = ClaySunnyYellow,
+                lipColor = ClaySunnyLip,
+                textColor = ClayCocoa
+            )
         }
     }
 }
@@ -984,11 +1012,11 @@ internal fun MobileStickerAndPortfolioHub(
 
     inspectedSticker?.let { sticker ->
         Dialog(onDismissRequest = { inspectedSticker = null }) {
-            HahoTile(
-                fillColor = CanvasCream,
-                borderColor = InkNavy,
-                cornerRadius = HahoTokens.RadiusLarge,
-                shadowSize = HahoTokens.ShadowMedium,
+            ClayGlassCard(
+                fillColor = ClayCreamCanvas,
+                lipColor = ClayCardLip,
+                cornerRadius = 28.dp,
+                lipHeight = 6.dp,
                 contentPadding = PaddingValues(22.dp),
                 modifier = Modifier.fillMaxWidth()
             ) {
@@ -1006,19 +1034,22 @@ internal fun MobileStickerAndPortfolioHub(
                     Text(
                         text = sticker.title,
                         style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
-                        color = InkNavy,
+                        color = ClayCocoa,
                         textAlign = TextAlign.Center
                     )
-                    HahoStickerBadge(
+                    ClayGlassPill(
                         text = sticker.album,
-                        fillColor = SunnyYellow,
-                        textColor = InkNavy
+                        fillColor = ClaySunnyYellow,
+                        lipColor = ClaySunnyLip,
+                        textColor = ClayCocoa
                     )
-                    HahoButton(
+                    ClayGlassButton(
                         text = "Tutup",
                         onClick = { inspectedSticker = null },
-                        fillColor = InkBlack,
+                        fillColor = ClayCocoa,
+                        lipColor = ClayCocoaLip,
                         textColor = SurfaceWhite,
+                        height = 50.dp,
                         modifier = Modifier.fillMaxWidth()
                     )
                 }
@@ -1030,16 +1061,16 @@ internal fun MobileStickerAndPortfolioHub(
         columns = GridCells.Fixed(2),
         verticalArrangement = Arrangement.spacedBy(12.dp),
         horizontalArrangement = Arrangement.spacedBy(12.dp),
-        contentPadding = PaddingValues(start = 14.dp, end = 14.dp, top = 8.dp, bottom = 18.dp),
+        contentPadding = PaddingValues(start = 14.dp, end = 14.dp, top = 8.dp, bottom = 22.dp),
         modifier = modifier.fillMaxSize()
     ) {
         // Summary Hero Banner
         item(span = { GridItemSpan(2) }) {
-            HahoTile(
-                fillColor = SunnyYellow,
-                borderColor = InkNavy,
-                cornerRadius = HahoTokens.RadiusLarge,
-                shadowSize = HahoTokens.ShadowMedium,
+            ClayGlassCard(
+                fillColor = ClaySunnyTint,
+                lipColor = ClaySunnyTintLip,
+                cornerRadius = 26.dp,
+                lipHeight = 5.dp,
                 contentPadding = PaddingValues(16.dp),
                 modifier = Modifier.fillMaxWidth()
             ) {
@@ -1048,11 +1079,11 @@ internal fun MobileStickerAndPortfolioHub(
                         verticalAlignment = Alignment.CenterVertically,
                         horizontalArrangement = Arrangement.spacedBy(12.dp)
                     ) {
-                        PaperCraftBuddy(
-                            buddy = state.activePaperBuddy,
-                            pose = KomoPose.CHEERING,
-                            size = 56.dp,
-                            animate = false
+                        Image(
+                            painter = painterResource(id = R.drawable.clay_stikerku),
+                            contentDescription = "Album stiker Nusantara",
+                            contentScale = ContentScale.Fit,
+                            modifier = Modifier.size(62.dp)
                         )
                         Column(
                             modifier = Modifier.weight(1f),
@@ -1061,29 +1092,33 @@ internal fun MobileStickerAndPortfolioHub(
                             Text(
                                 text = "Koleksi Stikerku",
                                 style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
-                                color = InkNavy
+                                color = ClayCocoa
                             )
                             Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                                HahoStickerBadge(
+                                ClayGlassPill(
                                     text = "${state.totalStars}",
-                                    fillColor = SurfaceWhite,
+                                    fillColor = ClayGlassWhite,
+                                    lipColor = ClaySunnyTintLip,
+                                    textColor = ClayCocoa,
                                     icon = Icons.Rounded.Star,
                                     iconTint = MarigoldAmber
                                 )
-                                HahoStickerBadge(
+                                ClayGlassPill(
                                     text = "$unlockedCount/${catalog.size} Stiker",
-                                    fillColor = SurfaceWhite,
+                                    fillColor = ClayGlassWhite,
+                                    lipColor = ClaySunnyTintLip,
+                                    textColor = ClayCocoa,
                                     icon = Icons.Rounded.AutoAwesome,
-                                    iconTint = InkNavy
+                                    iconTint = ClayCocoa
                                 )
                             }
                         }
                     }
-                    HahoProgressBar(
+                    ClayGlassProgressBar(
                         progress = albumProgress,
-                        fillColor = InkNavy,
-                        trackColor = SurfaceWhite,
-                        height = 12.dp
+                        fillColor = ClayMintGreen,
+                        height = 12.dp,
+                        modifier = Modifier.fillMaxWidth()
                     )
                 }
             }
@@ -1094,26 +1129,26 @@ internal fun MobileStickerAndPortfolioHub(
             Text(
                 text = "Stiker Nusantara",
                 style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
-                color = InkNavy,
+                color = ClayCocoa,
                 modifier = Modifier.padding(top = 4.dp)
             )
         }
 
-        // All 24 real die-cut illustrated stickers (unlocked crisp pastel vs locked mystery silhouette)
+        // All 24 real die-cut illustrated stickers (unlocked crisp clay pastel vs locked mystery silhouette)
         itemsIndexed(catalog, key = { _, s -> s.id }) { idx, sticker ->
             val unlocked = sticker.title in normalizedUnlocked
-            val unlockedFill = when (idx % 4) {
-                0 -> StickerTintSky
-                1 -> StickerTintMint
-                2 -> StickerTintPeach
-                else -> StickerTintButter
+            val (unlockedFill, unlockedLip) = when (idx % 4) {
+                0 -> ClaySkyTint to ClaySkyTintLip
+                1 -> ClayMintTint to ClayMintTintLip
+                2 -> ClayCoralTint to ClayCoralTintLip
+                else -> ClaySunnyTint to ClaySunnyTintLip
             }
 
-            HahoTile(
-                fillColor = if (unlocked) unlockedFill else PaperWarm,
-                borderColor = if (unlocked) InkNavy else BorderWarm,
-                cornerRadius = HahoTokens.RadiusLarge,
-                shadowSize = if (unlocked) HahoTokens.ShadowSmall else 1.dp,
+            ClayGlassCard(
+                fillColor = if (unlocked) unlockedFill else ClayGlassWhite.copy(alpha = 0.85f),
+                lipColor = if (unlocked) unlockedLip else ClayCardLip,
+                cornerRadius = 24.dp,
+                lipHeight = if (unlocked) 4.dp else 2.dp,
                 contentPadding = PaddingValues(12.dp),
                 onClick = if (unlocked) {
                     { inspectedSticker = sticker }
@@ -1136,7 +1171,7 @@ internal fun MobileStickerAndPortfolioHub(
                     Text(
                         text = sticker.title,
                         style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
-                        color = if (unlocked) InkNavy else InkPurpleMuted,
+                        color = if (unlocked) ClayCocoa else InkPurpleMuted,
                         textAlign = TextAlign.Center,
                         maxLines = 2,
                         overflow = TextOverflow.Ellipsis
@@ -1144,7 +1179,7 @@ internal fun MobileStickerAndPortfolioHub(
                     Text(
                         text = if (unlocked) sticker.album else "Tuntaskan 1 topik",
                         style = MaterialTheme.typography.labelSmall,
-                        color = if (unlocked) InkNavy.copy(alpha = 0.72f) else InkPurpleMuted,
+                        color = if (unlocked) ClayCocoa.copy(alpha = 0.72f) else InkPurpleMuted,
                         textAlign = TextAlign.Center,
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis
@@ -1157,33 +1192,36 @@ internal fun MobileStickerAndPortfolioHub(
         item(span = { GridItemSpan(2) }) {
             Text(
                 text = "Galeri Karya Seni (${state.portfolioEntries.size})",
-                style = MaterialTheme.typography.titleLarge,
-                color = InkPurple,
+                style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
+                color = ClayCocoa,
                 modifier = Modifier.padding(top = 8.dp)
             )
         }
 
         if (state.portfolioEntries.isEmpty()) {
             item(span = { GridItemSpan(2) }) {
-                HahoTile(
-                    fillColor = SurfaceWhite,
-                    cornerRadius = HahoTokens.RadiusLarge,
-                    shadowSize = HahoTokens.ShadowSmall,
+                ClayGlassCard(
+                    fillColor = ClayGlassWhite,
+                    lipColor = ClayCardLip,
+                    cornerRadius = 24.dp,
+                    lipHeight = 4.dp,
                     contentPadding = PaddingValues(16.dp),
                     modifier = Modifier.fillMaxWidth()
                 ) {
-                    Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                    Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
                         Text(
                             text = "Belum ada gambar di galeri karyamu. Yuk, menggambar di pelajaran Seni Rupa!",
                             style = MaterialTheme.typography.bodyMedium,
                             color = InkPurpleMuted
                         )
-                        HahoButton(
+                        ClayGlassButton(
                             text = "Buka Seni Rupa",
                             onClick = onGoToSeniRupa,
-                            fillColor = PastelLilac,
+                            fillColor = ClayLavenderTint,
+                            lipColor = ClayLavenderTintLip,
+                            textColor = ClayCocoa,
                             leadingIcon = Icons.Rounded.Palette,
-                            shadowSize = HahoTokens.ShadowSmall,
+                            height = 50.dp,
                             modifier = Modifier.fillMaxWidth()
                         )
                     }

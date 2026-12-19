@@ -78,6 +78,7 @@ import com.example.ui.theme.DisabledFill
 import com.example.ui.theme.DisabledInk
 import com.example.ui.theme.ClayCardLip
 import com.example.ui.theme.ClayCocoa
+import com.example.ui.theme.ClayCocoaLip
 import com.example.ui.theme.ClayCoralLip
 import com.example.ui.theme.ClayCoralPink
 import com.example.ui.theme.ClayCoralTint
@@ -403,7 +404,17 @@ fun HahoIconButton(
         label = "icon_scale"
     )
     val bgColor = if (enabled) fillColor else DisabledFill
-    val showBorder = bgColor == SurfaceWhite || bgColor == Color(0xFFFEF9EB)
+    val resolvedLip = when {
+        !enabled -> ClayCardLip.copy(alpha = 0.45f)
+        bgColor == ClayCocoa || bgColor == InkBlack || bgColor == InkNavy -> ClayCocoaLip
+        bgColor == SurfaceWhite || bgColor == ClayGlassWhite || bgColor == Color(0xFFFEF9EB) -> ClayCardLip
+        else -> bgColor.copy(
+            red = (bgColor.red * 0.78f).coerceIn(0f, 1f),
+            green = (bgColor.green * 0.78f).coerceIn(0f, 1f),
+            blue = (bgColor.blue * 0.78f).coerceIn(0f, 1f),
+            alpha = 1f
+        )
+    }
 
     Box(
         modifier = modifier
@@ -412,12 +423,13 @@ fun HahoIconButton(
                 scaleY = scale
             }
             .size(size)
-            .clip(CircleShape)
-            .background(bgColor, CircleShape)
-            .then(
-                if (showBorder) Modifier.border(HahoTokens.OutlineStandard, InkNavy, CircleShape)
-                else Modifier
+            .clayGlassSurface(
+                fillColor = bgColor,
+                lipColor = resolvedLip,
+                cornerRadius = 999.dp,
+                lipHeight = 3.dp
             )
+            .clip(CircleShape)
             .clickable(
                 interactionSource = interactionSource,
                 indication = null,
@@ -614,28 +626,29 @@ fun HahoFeedbackSheet(
                                 Icon(
                                     imageVector = if (isCorrect) Icons.Rounded.CheckCircle else Icons.Rounded.Lightbulb,
                                     contentDescription = null,
-                                    tint = if (isCorrect) InkBlack else FeedbackRetryAccent,
+                                    tint = if (isCorrect) ClayCocoa else FeedbackRetryAccent,
                                     modifier = Modifier.size(22.dp)
                                 )
                                 Text(
                                     text = title,
                                     style = if (large) MaterialTheme.typography.headlineSmall.copy(fontSize = 24.sp, lineHeight = 29.sp)
                                     else MaterialTheme.typography.headlineSmall,
-                                    color = InkBlack
+                                    color = ClayCocoa
                                 )
                             }
                             Text(
                                 text = explanation,
                                 style = (if (large) MaterialTheme.typography.bodyLarge.copy(fontSize = 18.sp, lineHeight = 26.sp)
                                 else MaterialTheme.typography.bodyMedium).copy(fontWeight = FontWeight.SemiBold),
-                                color = InkNavy
+                                color = ClayCocoa
                             )
                         }
 
-                        HahoButton(
+                        ClayGlassButton(
                             text = buttonLabel,
                             onClick = onContinue,
-                            fillColor = InkBlack,
+                            fillColor = ClayCocoa,
+                            lipColor = ClayCocoaLip,
                             textColor = SurfaceWhite,
                             modifier = buttonSize
                                 .then(if (large) Modifier.widthIn(min = 180.dp) else Modifier)
@@ -669,28 +682,29 @@ fun HahoFeedbackSheet(
                                     Icon(
                                         imageVector = if (isCorrect) Icons.Rounded.CheckCircle else Icons.Rounded.Lightbulb,
                                         contentDescription = null,
-                                        tint = if (isCorrect) InkBlack else FeedbackRetryAccent,
+                                        tint = if (isCorrect) ClayCocoa else FeedbackRetryAccent,
                                         modifier = Modifier.size(if (large) 24.dp else 20.dp)
                                     )
                                     Text(
                                         text = title,
                                         style = if (large) MaterialTheme.typography.titleLarge.copy(fontSize = 22.sp, lineHeight = 27.sp)
                                         else MaterialTheme.typography.titleMedium,
-                                        color = InkBlack
+                                        color = ClayCocoa
                                     )
                                 }
                                 Text(
                                     text = explanation,
                                     style = (if (large) MaterialTheme.typography.bodyLarge.copy(fontSize = 18.sp, lineHeight = 26.sp)
                                     else MaterialTheme.typography.bodySmall).copy(fontWeight = FontWeight.SemiBold),
-                                    color = InkNavy
+                                    color = ClayCocoa
                                 )
                             }
                         }
-                        HahoButton(
+                        ClayGlassButton(
                             text = buttonLabel,
                             onClick = onContinue,
-                            fillColor = InkBlack,
+                            fillColor = ClayCocoa,
+                            lipColor = ClayCocoaLip,
                             textColor = SurfaceWhite,
                             modifier = buttonSize
                                 .fillMaxWidth()
@@ -738,7 +752,6 @@ fun HahoAnswerOption(
         AnswerOptionState.IDLE -> ClayCardLip
     }
     val inkColor = when (optionState) {
-        AnswerOptionState.CORRECT, AnswerOptionState.SELECTED -> SurfaceWhite
         AnswerOptionState.DIMMED -> InkMuted
         else -> ClayCocoa
     }
@@ -800,7 +813,7 @@ fun HahoAnswerOption(
                 AnswerOptionState.CORRECT -> Icon(
                     imageVector = Icons.Rounded.CheckCircle,
                     contentDescription = null,
-                    tint = SurfaceWhite,
+                    tint = ClayCocoa,
                     modifier = Modifier.size(28.dp)
                 )
                 AnswerOptionState.WRONG -> Icon(

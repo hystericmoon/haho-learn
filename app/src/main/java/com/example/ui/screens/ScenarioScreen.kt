@@ -1,6 +1,8 @@
 package com.example.ui.screens
 
 import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -16,6 +18,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.rememberScrollState
@@ -34,7 +37,9 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -44,27 +49,31 @@ import com.example.R
 import com.example.data.model.ScenarioChoice
 import com.example.data.model.ScenarioStep
 import com.example.ui.ScenarioUiState
-import com.example.ui.components.HahoButton
+import com.example.ui.components.ClayGlassButton
+import com.example.ui.components.ClayGlassCard
+import com.example.ui.components.ClayGlassPill
+import com.example.ui.components.ClayGlassProgressBar
 import com.example.ui.components.HahoIconButton
-import com.example.ui.components.HahoProgressBar
-import com.example.ui.components.HahoStickerBadge
-import com.example.ui.components.HahoTile
-import com.example.ui.components.KomoMascot
-import com.example.ui.components.KomoPose
 import com.example.ui.components.StorySceneBanner
-import com.example.ui.components.notebookDotBackground
-import com.example.ui.theme.HahoTokens
-import com.example.ui.theme.InkPurple
+import com.example.ui.theme.ClayCardLip
+import com.example.ui.theme.ClayCocoa
+import com.example.ui.theme.ClayCoralTint
+import com.example.ui.theme.ClayCoralTintLip
+import com.example.ui.theme.ClayCreamCanvas
+import com.example.ui.theme.ClayGlassWhite
+import com.example.ui.theme.ClayLavenderTint
+import com.example.ui.theme.ClayLavenderTintLip
+import com.example.ui.theme.ClayMintGreen
+import com.example.ui.theme.ClayMintLip
+import com.example.ui.theme.ClayMintTint
+import com.example.ui.theme.ClayMintTintLip
+import com.example.ui.theme.ClaySkyTint
+import com.example.ui.theme.ClaySkyTintLip
+import com.example.ui.theme.ClaySunnyLip
+import com.example.ui.theme.ClaySunnyTint
+import com.example.ui.theme.ClaySunnyTintLip
+import com.example.ui.theme.ClaySunnyYellow
 import com.example.ui.theme.InkPurpleMuted
-import com.example.ui.theme.KomoGreen
-import com.example.ui.theme.PastelButter
-import com.example.ui.theme.PastelLilac
-import com.example.ui.theme.PastelMint
-import com.example.ui.theme.PastelPeach
-import com.example.ui.theme.PastelPink
-import com.example.ui.theme.PastelSky
-import com.example.ui.theme.SunYellow
-import com.example.ui.theme.SurfaceWhite
 
 /**
  * Pancasila Values Scenario Engine (unscored by design per curriculum-spec.md).
@@ -104,54 +113,71 @@ fun ScenarioScreen(
     Column(
         modifier = modifier
             .fillMaxSize()
-            .notebookDotBackground()
+            .background(ClayCreamCanvas)
             .windowInsetsPadding(WindowInsets.safeDrawing)
-            .padding(horizontal = 20.dp, vertical = 14.dp),
+            .padding(horizontal = 18.dp, vertical = 14.dp),
         verticalArrangement = Arrangement.spacedBy(14.dp)
     ) {
         // Header
         Row(
             modifier = Modifier.fillMaxWidth(),
             verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(12.dp)
+            horizontalArrangement = Arrangement.spacedBy(10.dp)
         ) {
             HahoIconButton(
                 icon = Icons.AutoMirrored.Rounded.ArrowBack,
                 contentDescription = stringResource(R.string.cd_back),
                 onClick = onExit,
+                fillColor = ClayGlassWhite,
+                iconTint = ClayCocoa,
                 modifier = Modifier.testTag("scenario_back_button")
             )
-            Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+            Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                 Row(
                     verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
                     Text(
                         text = lesson.title,
-                        style = MaterialTheme.typography.titleMedium,
-                        color = InkPurple,
+                        style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                        color = ClayCocoa,
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis,
                         modifier = Modifier.weight(1f, fill = false)
                     )
-                    HahoStickerBadge(
+                    ClayGlassPill(
                         text = "Tanpa Skor",
-                        fillColor = PastelPeach,
-                        icon = Icons.Rounded.Favorite
+                        fillColor = ClayCoralTint,
+                        lipColor = ClayCoralTintLip,
+                        textColor = ClayCocoa,
+                        icon = Icons.Rounded.Favorite,
+                        iconTint = ClayCocoa
                     )
                 }
-                HahoProgressBar(
-                    progress = progress,
-                    fillColor = KomoGreen,
-                    height = 16.dp,
-                    label = "Adegan ${state.currentStepIndex + 1}/${lesson.steps.size}"
-                )
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    ClayGlassProgressBar(
+                        progress = progress,
+                        fillColor = ClayMintGreen,
+                        height = 12.dp,
+                        modifier = Modifier.weight(1f)
+                    )
+                    Text(
+                        text = "Adegan ${state.currentStepIndex + 1}/${lesson.steps.size}",
+                        style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.ExtraBold),
+                        color = ClayCocoa.copy(alpha = 0.78f)
+                    )
+                }
             }
             HahoIconButton(
                 icon = Icons.AutoMirrored.Rounded.VolumeUp,
                 contentDescription = "Dengarkan cerita",
                 onClick = onSpeakStory,
-                fillColor = SunYellow,
+                fillColor = ClaySunnyYellow,
+                iconTint = ClayCocoa,
                 modifier = Modifier.testTag("scenario_audio_button")
             )
         }
@@ -217,10 +243,11 @@ private fun ScenarioStoryPane(
     @Suppress("UNUSED_PARAMETER") cpRef: String,
     modifier: Modifier = Modifier
 ) {
-    HahoTile(
-        fillColor = SurfaceWhite,
-        cornerRadius = HahoTokens.RadiusLarge,
-        shadowSize = HahoTokens.ShadowMedium,
+    ClayGlassCard(
+        fillColor = ClayGlassWhite,
+        lipColor = ClayCardLip,
+        cornerRadius = 26.dp,
+        lipHeight = 5.dp,
         contentPadding = PaddingValues(18.dp),
         modifier = modifier
     ) {
@@ -236,14 +263,19 @@ private fun ScenarioStoryPane(
                 verticalArrangement = Arrangement.spacedBy(6.dp)
             ) {
                 step.characters.forEach { name ->
-                    HahoStickerBadge(text = name, fillColor = PastelSky)
+                    ClayGlassPill(
+                        text = name,
+                        fillColor = ClaySkyTint,
+                        lipColor = ClaySkyTintLip,
+                        textColor = ClayCocoa
+                    )
                 }
             }
 
             Text(
                 text = step.story,
                 style = MaterialTheme.typography.bodyLarge,
-                color = InkPurple
+                color = ClayCocoa
             )
         }
     }
@@ -263,27 +295,34 @@ private fun ScenarioInteractionPane(
         modifier = modifier,
         verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
-        HahoTile(
-            fillColor = PastelButter,
-            cornerRadius = HahoTokens.RadiusMedium,
-            shadowSize = HahoTokens.ShadowSmall,
+        ClayGlassCard(
+            fillColor = ClaySunnyTint,
+            lipColor = ClaySunnyTintLip,
+            cornerRadius = 22.dp,
+            lipHeight = 4.dp,
             contentPadding = PaddingValues(16.dp),
             modifier = Modifier.fillMaxWidth()
         ) {
             Text(
                 text = step.question,
-                style = MaterialTheme.typography.titleLarge,
-                color = InkPurple
+                style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
+                color = ClayCocoa
             )
         }
 
         if (selectedChoice == null) {
-            val colors = listOf(PastelMint, PastelSky, PastelLilac)
+            val pillPalettes = listOf(
+                ClayMintTint to ClayMintTintLip,
+                ClaySkyTint to ClaySkyTintLip,
+                ClayLavenderTint to ClayLavenderTintLip
+            )
             step.choices.forEachIndexed { idx, choice ->
-                HahoTile(
-                    fillColor = SurfaceWhite,
-                    cornerRadius = HahoTokens.RadiusMedium,
-                    shadowSize = HahoTokens.ShadowSmall,
+                val (pillFill, pillLip) = pillPalettes[idx % pillPalettes.size]
+                ClayGlassCard(
+                    fillColor = ClayGlassWhite,
+                    lipColor = ClayCardLip,
+                    cornerRadius = 22.dp,
+                    lipHeight = 4.dp,
                     contentPadding = PaddingValues(16.dp),
                     onClick = { onSelectChoice(choice) },
                     modifier = Modifier
@@ -294,14 +333,16 @@ private fun ScenarioInteractionPane(
                         verticalAlignment = Alignment.CenterVertically,
                         horizontalArrangement = Arrangement.spacedBy(12.dp)
                     ) {
-                        HahoStickerBadge(
+                        ClayGlassPill(
                             text = "Pilihan ${idx + 1}",
-                            fillColor = colors[idx % colors.size]
+                            fillColor = pillFill,
+                            lipColor = pillLip,
+                            textColor = ClayCocoa
                         )
                         Text(
                             text = choice.label,
                             style = MaterialTheme.typography.bodyLarge,
-                            color = InkPurple,
+                            color = ClayCocoa,
                             modifier = Modifier.weight(1f)
                         )
                     }
@@ -309,10 +350,11 @@ private fun ScenarioInteractionPane(
             }
         } else {
             // Unscored empathetic reflection & outcome card
-            HahoTile(
-                fillColor = PastelMint.copy(alpha = 0.5f),
-                cornerRadius = HahoTokens.RadiusLarge,
-                shadowSize = HahoTokens.ShadowMedium,
+            ClayGlassCard(
+                fillColor = ClayMintTint,
+                lipColor = ClayMintTintLip,
+                cornerRadius = 26.dp,
+                lipHeight = 5.dp,
                 contentPadding = PaddingValues(18.dp),
                 modifier = Modifier
                     .fillMaxWidth()
@@ -323,17 +365,25 @@ private fun ScenarioInteractionPane(
                         verticalAlignment = Alignment.CenterVertically,
                         horizontalArrangement = Arrangement.spacedBy(12.dp)
                     ) {
-                        KomoMascot(pose = KomoPose.THINKING, size = 68.dp, animate = false)
+                        Image(
+                            painter = painterResource(id = R.drawable.clay_buddy_komo),
+                            contentDescription = "Sahabat Komo menemani renungan",
+                            contentScale = ContentScale.Fit,
+                            modifier = Modifier.size(64.dp)
+                        )
                         Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                            HahoStickerBadge(
+                            ClayGlassPill(
                                 text = selectedChoice.sila,
-                                fillColor = SunYellow,
-                                icon = Icons.Rounded.AutoAwesome
+                                fillColor = ClaySunnyYellow,
+                                lipColor = ClaySunnyLip,
+                                textColor = ClayCocoa,
+                                icon = Icons.Rounded.AutoAwesome,
+                                iconTint = ClayCocoa
                             )
                             Text(
                                 text = "Apa yang terjadi?",
-                                style = MaterialTheme.typography.titleMedium,
-                                color = InkPurple
+                                style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                                color = ClayCocoa
                             )
                         }
                     }
@@ -341,20 +391,21 @@ private fun ScenarioInteractionPane(
                     Text(
                         text = selectedChoice.outcome,
                         style = MaterialTheme.typography.bodyLarge,
-                        color = InkPurple
+                        color = ClayCocoa
                     )
 
-                    HahoTile(
-                        fillColor = SurfaceWhite,
-                        cornerRadius = HahoTokens.RadiusMedium,
-                        shadowSize = 2.dp,
+                    ClayGlassCard(
+                        fillColor = ClayGlassWhite,
+                        lipColor = ClayCardLip,
+                        cornerRadius = 18.dp,
+                        lipHeight = 3.dp,
                         contentPadding = PaddingValues(14.dp),
                         modifier = Modifier.fillMaxWidth()
                     ) {
                         Text(
                             text = "Renungan Komo: ${selectedChoice.valueNote}",
                             style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold),
-                            color = InkPurple
+                            color = ClayCocoa
                         )
                     }
 
@@ -365,23 +416,26 @@ private fun ScenarioInteractionPane(
                                 modifier = Modifier.fillMaxWidth(),
                                 verticalArrangement = Arrangement.spacedBy(10.dp)
                             ) {
-                                HahoButton(
+                                ClayGlassButton(
                                     text = if (isLast) "Selesai" else "Lanjut Cerita",
                                     onClick = onNextStep,
-                                    fillColor = KomoGreen,
-                                    textColor = InkPurple,
+                                    fillColor = ClayMintGreen,
+                                    lipColor = ClayMintLip,
+                                    textColor = ClayCocoa,
                                     trailingIcon = Icons.AutoMirrored.Rounded.ArrowForward,
-                                    shadowSize = HahoTokens.ShadowSmall,
+                                    height = 52.dp,
                                     modifier = Modifier
                                         .fillMaxWidth()
                                         .testTag("scenario_next_button")
                                 )
-                                HahoButton(
+                                ClayGlassButton(
                                     text = "Lihat Pilihan Lain",
                                     onClick = onTryAnotherChoice,
-                                    fillColor = PastelButter,
+                                    fillColor = ClaySunnyTint,
+                                    lipColor = ClaySunnyTintLip,
+                                    textColor = ClayCocoa,
                                     leadingIcon = Icons.Rounded.Explore,
-                                    shadowSize = HahoTokens.ShadowSmall,
+                                    height = 52.dp,
                                     modifier = Modifier
                                         .fillMaxWidth()
                                         .testTag("scenario_try_other")
@@ -392,23 +446,26 @@ private fun ScenarioInteractionPane(
                                 modifier = Modifier.fillMaxWidth(),
                                 horizontalArrangement = Arrangement.spacedBy(10.dp)
                             ) {
-                                HahoButton(
+                                ClayGlassButton(
                                     text = "Lihat Pilihan Lain",
                                     onClick = onTryAnotherChoice,
-                                    fillColor = PastelButter,
+                                    fillColor = ClaySunnyTint,
+                                    lipColor = ClaySunnyTintLip,
+                                    textColor = ClayCocoa,
                                     leadingIcon = Icons.Rounded.Explore,
-                                    shadowSize = HahoTokens.ShadowSmall,
+                                    height = 52.dp,
                                     modifier = Modifier
                                         .weight(1f)
                                         .testTag("scenario_try_other")
                                 )
-                                HahoButton(
+                                ClayGlassButton(
                                     text = if (isLast) "Selesai" else "Lanjut Cerita",
                                     onClick = onNextStep,
-                                    fillColor = KomoGreen,
-                                    textColor = InkPurple,
+                                    fillColor = ClayMintGreen,
+                                    lipColor = ClayMintLip,
+                                    textColor = ClayCocoa,
                                     trailingIcon = Icons.AutoMirrored.Rounded.ArrowForward,
-                                    shadowSize = HahoTokens.ShadowSmall,
+                                    height = 52.dp,
                                     modifier = Modifier
                                         .weight(1f)
                                         .testTag("scenario_next_button")
@@ -432,16 +489,17 @@ private fun ScenarioCompleteView(
     Box(
         modifier = modifier
             .fillMaxSize()
-            .notebookDotBackground(ruledLines = true, showMarginRule = true)
+            .background(ClayCreamCanvas)
             .windowInsetsPadding(WindowInsets.safeDrawing)
             .verticalScroll(rememberScrollState())
             .padding(20.dp),
         contentAlignment = Alignment.Center
     ) {
-        HahoTile(
-            fillColor = SurfaceWhite,
-            cornerRadius = HahoTokens.RadiusLarge,
-            shadowSize = HahoTokens.ShadowLarge,
+        ClayGlassCard(
+            fillColor = ClayGlassWhite,
+            lipColor = ClayCardLip,
+            cornerRadius = 28.dp,
+            lipHeight = 6.dp,
             contentPadding = PaddingValues(24.dp),
             modifier = Modifier
                 .widthIn(max = 560.dp)
@@ -451,16 +509,24 @@ private fun ScenarioCompleteView(
                 horizontalAlignment = Alignment.CenterHorizontally,
                 verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {
-                KomoMascot(pose = KomoPose.CHEERING, size = 122.dp, animate = true)
-                HahoStickerBadge(
+                Image(
+                    painter = painterResource(id = R.drawable.clay_buddy_sedotan),
+                    contentDescription = "Sahabat Sedotan merayakan refleksi Pancasila",
+                    contentScale = ContentScale.Fit,
+                    modifier = Modifier.size(116.dp)
+                )
+                ClayGlassPill(
                     text = "Refleksi Nilai Pancasila",
-                    fillColor = PastelPink,
-                    icon = Icons.Rounded.Favorite
+                    fillColor = ClayCoralTint,
+                    lipColor = ClayCoralTintLip,
+                    textColor = ClayCocoa,
+                    icon = Icons.Rounded.Favorite,
+                    iconTint = ClayCocoa
                 )
                 Text(
                     text = "Masyaallah, Pilihan yang Bijak!",
-                    style = MaterialTheme.typography.displayMedium,
-                    color = InkPurple,
+                    style = MaterialTheme.typography.displayMedium.copy(fontWeight = FontWeight.ExtraBold),
+                    color = ClayCocoa,
                     textAlign = TextAlign.Center
                 )
                 Text(
@@ -470,10 +536,13 @@ private fun ScenarioCompleteView(
                     textAlign = TextAlign.Center
                 )
                 state.earnedSticker?.let { sticker ->
-                    HahoStickerBadge(
+                    ClayGlassPill(
                         text = "Stiker Baru: ${sticker.title} (${sticker.album})",
-                        fillColor = PastelButter,
-                        icon = Icons.Rounded.AutoAwesome
+                        fillColor = ClaySunnyTint,
+                        lipColor = ClaySunnyTintLip,
+                        textColor = ClayCocoa,
+                        icon = Icons.Rounded.AutoAwesome,
+                        iconTint = ClayCocoa
                     )
                 }
                 Spacer(Modifier.height(4.dp))
@@ -481,19 +550,24 @@ private fun ScenarioCompleteView(
                     modifier = Modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.spacedBy(12.dp)
                 ) {
-                    HahoButton(
+                    ClayGlassButton(
                         text = "Ulangi Cerita",
                         onClick = onReplay,
-                        fillColor = PastelSky,
+                        fillColor = ClaySkyTint,
+                        lipColor = ClaySkyTintLip,
+                        textColor = ClayCocoa,
                         leadingIcon = Icons.Rounded.Refresh,
+                        height = 54.dp,
                         modifier = Modifier.weight(1f)
                     )
-                    HahoButton(
+                    ClayGlassButton(
                         text = "Kembali ke Beranda",
                         onClick = onBackHome,
-                        fillColor = KomoGreen,
-                        textColor = InkPurple,
+                        fillColor = ClayMintGreen,
+                        lipColor = ClayMintLip,
+                        textColor = ClayCocoa,
                         leadingIcon = Icons.Rounded.Home,
+                        height = 54.dp,
                         modifier = Modifier.weight(1.3f)
                     )
                 }

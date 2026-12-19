@@ -1,8 +1,8 @@
 package com.example.ui.screens
 
 import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
-import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -16,95 +16,91 @@ import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
+import androidx.compose.material.icons.automirrored.rounded.MenuBook
 import androidx.compose.material.icons.automirrored.rounded.VolumeUp
 import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.Home
-import androidx.compose.material.icons.automirrored.rounded.MenuBook
+import androidx.compose.material.icons.rounded.KeyboardArrowDown
 import androidx.compose.material.icons.rounded.Lightbulb
 import androidx.compose.material.icons.rounded.Refresh
-import androidx.compose.material.icons.rounded.Star
 import androidx.compose.material.icons.rounded.StarOutline
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.stringResource
-import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.text.style.TextOverflow
-import androidx.compose.ui.unit.dp
-import androidx.compose.foundation.layout.heightIn
-import androidx.compose.material.icons.rounded.KeyboardArrowDown
-import androidx.compose.runtime.mutableIntStateOf
-import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.ui.layout.positionInParent
 import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontStyle
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.example.ui.components.HahoLayout
-import com.example.ui.components.hahoLayout
-import com.example.ui.components.hahoUseSplit
-import kotlinx.coroutines.launch
-import kotlin.math.roundToInt
 import com.example.R
 import com.example.data.SubjectKey
 import com.example.data.model.PracticeItem
 import com.example.data.model.ReadingLesson
 import com.example.data.model.VocabItem
 import com.example.ui.ReadingUiState
+import com.example.ui.components.ClayGlassButton
+import com.example.ui.components.ClayGlassCard
+import com.example.ui.components.ClayGlassPill
+import com.example.ui.components.ClayGlassProgressBar
 import com.example.ui.components.HahoAnswerOption
-import com.example.ui.components.HahoButton
-import com.example.ui.components.LatinFallbackLine
-import com.example.ui.components.ScriptText
-import com.example.ui.components.answerOptionState
 import com.example.ui.components.HahoFeedbackSheet
 import com.example.ui.components.HahoIconButton
-import com.example.ui.components.HahoProgressBar
-import com.example.ui.components.HahoStickerBadge
-import com.example.ui.components.HahoTile
-import com.example.ui.components.KomoMascot
-import com.example.ui.components.KomoPose
-import com.example.ui.components.PaperBuddy
-import com.example.ui.components.PaperCraftBuddy
+import com.example.ui.components.HahoLayout
+import com.example.ui.components.ScriptText
 import com.example.ui.components.StorySceneBanner
-import com.example.ui.components.notebookDotBackground
-import com.example.ui.theme.FeedbackCorrectBg
-import com.example.ui.theme.FeedbackRetryBg
+import com.example.ui.components.answerOptionState
+import com.example.ui.components.hahoLayout
+import com.example.ui.components.hahoUseSplit
+import com.example.ui.theme.ClayCardLip
+import com.example.ui.theme.ClayCocoa
+import com.example.ui.theme.ClayCoralTint
+import com.example.ui.theme.ClayCreamCanvas
+import com.example.ui.theme.ClayGlassWhite
+import com.example.ui.theme.ClayMintGreen
+import com.example.ui.theme.ClayMintLip
+import com.example.ui.theme.ClayMintTint
+import com.example.ui.theme.ClayMintTintLip
+import com.example.ui.theme.ClaySkyBlue
+import com.example.ui.theme.ClaySkyTint
+import com.example.ui.theme.ClaySkyTintLip
+import com.example.ui.theme.ClaySunnyLip
+import com.example.ui.theme.ClaySunnyTint
+import com.example.ui.theme.ClaySunnyTintLip
+import com.example.ui.theme.ClaySunnyYellow
 import com.example.ui.theme.HahoTokens
-import com.example.ui.theme.InkBlack
-import com.example.ui.theme.InkNavy
-import com.example.ui.theme.InkPurple
 import com.example.ui.theme.InkPurpleMuted
-import com.example.ui.theme.KomoGreen
-import com.example.ui.theme.KomoOrange
-import com.example.ui.theme.PaperWarm
-import com.example.ui.theme.PastelButter
-import com.example.ui.theme.PastelMint
-import com.example.ui.theme.PastelPeach
-import com.example.ui.theme.PastelSky
-import com.example.ui.theme.PeriwinkleBlue
-import com.example.ui.theme.SunYellow
 import com.example.ui.theme.SurfaceWhite
+import kotlinx.coroutines.launch
+import kotlin.math.roundToInt
 
 @Composable
 fun ReadingScreen(
@@ -141,123 +137,104 @@ fun ReadingScreen(
     BoxWithConstraints(
         modifier = modifier
             .fillMaxSize()
-            .background(SurfaceWhite)
+            .background(ClayCreamCanvas)
             .windowInsetsPadding(WindowInsets.safeDrawing)
     ) {
-    val layout = hahoLayout(maxWidth, maxHeight)
-    val tablet = layout != HahoLayout.COMPACT
-    Column(
-        modifier = Modifier
-            .fillMaxSize()
-            .padding(horizontal = 20.dp, vertical = 14.dp),
-        verticalArrangement = Arrangement.spacedBy(12.dp)
-    ) {
-        // Top Header Bar
-        Row(
-            modifier = Modifier.fillMaxWidth(),
-            verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(12.dp)
+        val layout = hahoLayout(maxWidth, maxHeight)
+        val tablet = layout != HahoLayout.COMPACT
+        Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(horizontal = 18.dp, vertical = 14.dp),
+            verticalArrangement = Arrangement.spacedBy(12.dp)
         ) {
-            HahoIconButton(
-                icon = Icons.AutoMirrored.Rounded.ArrowBack,
-                contentDescription = stringResource(R.string.cd_back),
-                onClick = onExit,
-                fillColor = InkBlack,
-                iconTint = SurfaceWhite,
-                modifier = Modifier.testTag("reading_back_button")
-            )
-            Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                Row(
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
-                ) {
-                    Text(
-                        text = lesson.title,
-                        style = MaterialTheme.typography.titleMedium,
-                        color = InkPurple,
-                        maxLines = 1,
-                        overflow = TextOverflow.Ellipsis,
-                        modifier = Modifier.weight(1f, fill = false)
-                    )
-                    HahoStickerBadge(
-                        text = when {
-                            lesson.listenOnly -> "Menyimak"
-                            state.subject == SubjectKey.BINGGRIS -> "Bahasa Inggris"
-                            state.subject == SubjectKey.BARAB -> "Bahasa Arab"
-                            state.subject == SubjectKey.BAINA_YADAIK -> "Baina Yadaik"
-                            else -> "Membaca"
-                        },
-                        fillColor = PastelSky,
-                        icon = Icons.AutoMirrored.Rounded.MenuBook
-                    )
+            // Top Header Bar
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(10.dp)
+            ) {
+                HahoIconButton(
+                    icon = Icons.AutoMirrored.Rounded.ArrowBack,
+                    contentDescription = stringResource(R.string.cd_back),
+                    onClick = onExit,
+                    fillColor = ClayGlassWhite,
+                    iconTint = ClayCocoa,
+                    modifier = Modifier.testTag("reading_back_button")
+                )
+                Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        Text(
+                            text = lesson.title,
+                            style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                            color = ClayCocoa,
+                            maxLines = 1,
+                            overflow = TextOverflow.Ellipsis,
+                            modifier = Modifier.weight(1f, fill = false)
+                        )
+                        ClayGlassPill(
+                            text = when {
+                                lesson.listenOnly -> "Menyimak"
+                                state.subject == SubjectKey.BINGGRIS -> "Bahasa Inggris"
+                                state.subject == SubjectKey.BARAB -> "Bahasa Arab"
+                                state.subject == SubjectKey.BAINA_YADAIK -> "Baina Yadaik"
+                                else -> "Membaca"
+                            },
+                            fillColor = ClaySkyTint,
+                            lipColor = ClaySkyTintLip,
+                            textColor = ClayCocoa,
+                            icon = Icons.AutoMirrored.Rounded.MenuBook,
+                            iconTint = ClayCocoa
+                        )
+                    }
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        ClayGlassProgressBar(
+                            progress = progress,
+                            fillColor = ClaySkyBlue,
+                            height = 12.dp,
+                            modifier = Modifier.weight(1f)
+                        )
+                        Text(
+                            text = "${state.currentIndex + 1}/${lesson.questions.size}",
+                            style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.ExtraBold),
+                            color = ClayCocoa.copy(alpha = 0.78f)
+                        )
+                    }
                 }
-                HahoProgressBar(
-                    progress = progress,
-                    fillColor = PeriwinkleBlue,
-                    height = 14.dp,
-                    label = "${state.currentIndex + 1}/${lesson.questions.size}"
+                HahoIconButton(
+                    icon = Icons.Rounded.Lightbulb,
+                    contentDescription = stringResource(R.string.cd_hint),
+                    onClick = onToggleHint,
+                    fillColor = if (state.showHint) ClayCoralTint else ClaySunnyTint,
+                    iconTint = ClayCocoa,
+                    modifier = Modifier.testTag("reading_hint_button")
                 )
             }
-            HahoIconButton(
-                icon = Icons.Rounded.Lightbulb,
-                contentDescription = stringResource(R.string.cd_hint),
-                onClick = onToggleHint,
-                fillColor = if (state.showHint) PastelPeach else PastelButter,
-                modifier = Modifier.testTag("reading_hint_button")
-            )
-        }
 
-        // Landscape (tablet or wide phone): story | questions split. Tablet portrait: one centred
-        // column. Phones: one column plus a "Ke pertanyaan" chip.
-        BoxWithConstraints(modifier = Modifier.weight(1f)) {
-            val useSplit = hahoUseSplit(layout, maxWidth)
-            if (useSplit) {
-                Row(
-                    modifier = Modifier.fillMaxSize(),
-                    horizontalArrangement = Arrangement.spacedBy(18.dp)
-                ) {
-                    ReadingPassagePane(
-                        lesson = lesson,
-                        onSpeakPassage = onSpeakPassage,
-                        canReveal = isLast && state.isSubmitted,
-                        largeText = tablet,
-                        modifier = Modifier
-                            .weight(0.54f)
-                            .verticalScroll(rememberScrollState())
-                    )
-                    ReadingQuestionPane(
-                        question = question,
-                        state = state,
-                        onSpeakQuestion = onSpeakQuestion,
-                        onSelectOption = onSelectOption,
-                        onSubmit = onSubmit,
-                        largeText = tablet,
-                        modifier = Modifier
-                            .weight(0.46f)
-                            .verticalScroll(rememberScrollState())
-                    )
-                }
-            } else {
-                val scrollState = rememberScrollState()
-                val scope = rememberCoroutineScope()
-                var questionTop by remember { mutableIntStateOf(0) }
-                val viewportPx = with(LocalDensity.current) { maxHeight.roundToPx() }
-                // Phones only: the chip shows until the first question is mostly on screen.
-                val showJumpChip = !tablet && scrollState.value + viewportPx * 0.75f < questionTop
-                Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.TopCenter) {
-                    Column(
-                        modifier = Modifier
-                            .widthIn(max = 720.dp)
-                            .fillMaxSize()
-                            .verticalScroll(scrollState),
-                        verticalArrangement = Arrangement.spacedBy(if (tablet) 20.dp else 14.dp)
+            // Landscape (tablet or wide phone): story | questions split. Tablet portrait: one centred
+            // column. Phones: one column plus a "Ke pertanyaan" chip.
+            BoxWithConstraints(modifier = Modifier.weight(1f)) {
+                val useSplit = hahoUseSplit(layout, maxWidth)
+                if (useSplit) {
+                    Row(
+                        modifier = Modifier.fillMaxSize(),
+                        horizontalArrangement = Arrangement.spacedBy(18.dp)
                     ) {
                         ReadingPassagePane(
                             lesson = lesson,
                             onSpeakPassage = onSpeakPassage,
                             canReveal = isLast && state.isSubmitted,
                             largeText = tablet,
-                            modifier = Modifier.fillMaxWidth()
+                            modifier = Modifier
+                                .weight(0.54f)
+                                .verticalScroll(rememberScrollState())
                         )
                         ReadingQuestionPane(
                             question = question,
@@ -267,39 +244,73 @@ fun ReadingScreen(
                             onSubmit = onSubmit,
                             largeText = tablet,
                             modifier = Modifier
-                                .fillMaxWidth()
-                                .onGloballyPositioned { questionTop = it.positionInParent().y.roundToInt() }
+                                .weight(0.46f)
+                                .verticalScroll(rememberScrollState())
                         )
                     }
-                    if (showJumpChip) {
-                        HahoButton(
-                            text = "Ke pertanyaan",
-                            onClick = { scope.launch { scrollState.animateScrollTo(questionTop) } },
-                            fillColor = SunYellow,
-                            leadingIcon = Icons.Rounded.KeyboardArrowDown,
-                            shadowSize = HahoTokens.ShadowSmall,
-                            contentPadding = PaddingValues(horizontal = 16.dp, vertical = 10.dp),
+                } else {
+                    val scrollState = rememberScrollState()
+                    val scope = rememberCoroutineScope()
+                    var questionTop by remember { mutableIntStateOf(0) }
+                    val viewportPx = with(LocalDensity.current) { maxHeight.roundToPx() }
+                    val showJumpChip = !tablet && scrollState.value + viewportPx * 0.75f < questionTop
+                    Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.TopCenter) {
+                        Column(
                             modifier = Modifier
-                                .align(Alignment.BottomEnd)
-                                .padding(16.dp)
-                                .testTag("reading_jump_to_questions")
-                        )
+                                .widthIn(max = 720.dp)
+                                .fillMaxSize()
+                                .verticalScroll(scrollState),
+                            verticalArrangement = Arrangement.spacedBy(if (tablet) 18.dp else 14.dp)
+                        ) {
+                            ReadingPassagePane(
+                                lesson = lesson,
+                                onSpeakPassage = onSpeakPassage,
+                                canReveal = isLast && state.isSubmitted,
+                                largeText = tablet,
+                                modifier = Modifier.fillMaxWidth()
+                            )
+                            ReadingQuestionPane(
+                                question = question,
+                                state = state,
+                                onSpeakQuestion = onSpeakQuestion,
+                                onSelectOption = onSelectOption,
+                                onSubmit = onSubmit,
+                                largeText = tablet,
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .onGloballyPositioned { questionTop = it.positionInParent().y.roundToInt() }
+                            )
+                        }
+                        if (showJumpChip) {
+                            ClayGlassButton(
+                                text = "Ke pertanyaan",
+                                onClick = { scope.launch { scrollState.animateScrollTo(questionTop) } },
+                                fillColor = ClaySunnyYellow,
+                                lipColor = ClaySunnyLip,
+                                textColor = ClayCocoa,
+                                leadingIcon = Icons.Rounded.KeyboardArrowDown,
+                                height = 48.dp,
+                                modifier = Modifier
+                                    .align(Alignment.BottomEnd)
+                                    .padding(14.dp)
+                                    .testTag("reading_jump_to_questions")
+                            )
+                        }
                     }
                 }
             }
-        }
 
-        HahoFeedbackSheet(
-            visible = state.isSubmitted,
-            isCorrect = state.isCurrentCorrect,
-            explanation = question.explanation,
-            cpRef = question.cpRef,
-            buttonLabel = if (isLast) "Selesai & Ambil Stiker" else "Lanjut",
-            onContinue = onContinue,
-            buttonMinHeight = if (tablet) 72.dp else Dp.Unspecified,
-            large = tablet
-        )
-    }
+            HahoFeedbackSheet(
+                visible = state.isSubmitted,
+                isCorrect = state.isCurrentCorrect,
+                explanation = question.explanation,
+                cpRef = question.cpRef,
+                buttonLabel = if (isLast) "Selesai & Ambil Stiker" else "Lanjut",
+                onContinue = onContinue,
+                buttonMinHeight = if (tablet) 64.dp else Dp.Unspecified,
+                large = tablet
+            )
+        }
     }
 }
 
@@ -321,10 +332,11 @@ private fun ReadingPassagePane(
     val showText = !lesson.listenOnly || revealed
     val hasTranslation = lesson.paragraphsId.isNotEmpty() || lesson.paragraphsLatin.isNotEmpty()
 
-    HahoTile(
-        fillColor = SurfaceWhite,
-        cornerRadius = HahoTokens.RadiusLarge,
-        shadowSize = HahoTokens.ShadowMedium,
+    ClayGlassCard(
+        fillColor = ClayGlassWhite,
+        lipColor = ClayCardLip,
+        cornerRadius = 26.dp,
+        lipHeight = 5.dp,
         contentPadding = PaddingValues(18.dp),
         modifier = modifier
     ) {
@@ -338,18 +350,19 @@ private fun ReadingPassagePane(
             ) {
                 Text(
                     text = lesson.title,
-                    style = MaterialTheme.typography.headlineSmall,
-                    color = InkPurple,
+                    style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
+                    color = ClayCocoa,
                     modifier = Modifier.weight(1f)
                 )
                 if (!lesson.listenOnly) {
-                    HahoButton(
+                    ClayGlassButton(
                         text = "Bacakan",
                         onClick = onSpeakPassage,
-                        fillColor = SunYellow,
+                        fillColor = ClaySunnyYellow,
+                        lipColor = ClaySunnyLip,
+                        textColor = ClayCocoa,
                         leadingIcon = Icons.AutoMirrored.Rounded.VolumeUp,
-                        shadowSize = HahoTokens.ShadowSmall,
-                        contentPadding = PaddingValues(horizontal = 14.dp, vertical = 8.dp),
+                        height = 48.dp,
                         modifier = Modifier.testTag("reading_audio_button")
                     )
                 }
@@ -361,26 +374,29 @@ private fun ReadingPassagePane(
                     style = MaterialTheme.typography.bodyLarge,
                     color = InkPurpleMuted
                 )
-                HahoButton(
+                ClayGlassButton(
                     text = if (played) "Putar lagi" else "Dengarkan",
                     onClick = { played = true; onSpeakPassage() },
-                    fillColor = SunYellow,
+                    fillColor = ClaySunnyYellow,
+                    lipColor = ClaySunnyLip,
+                    textColor = ClayCocoa,
                     leadingIcon = if (played) Icons.Rounded.Refresh else Icons.AutoMirrored.Rounded.VolumeUp,
-                    contentPadding = PaddingValues(horizontal = 24.dp, vertical = 20.dp),
+                    height = if (played) 54.dp else 64.dp,
                     modifier = Modifier
                         .fillMaxWidth()
-                        .heightIn(min = if (played) HahoTokens.TouchTargetMin else 72.dp)
                         .testTag("listen_play_button")
                 )
                 if (canReveal && !revealed) {
-                    HahoButton(
+                    ClayGlassButton(
                         text = "Lihat teks cerita",
                         onClick = { revealed = true },
-                        fillColor = PastelSky,
+                        fillColor = ClaySkyTint,
+                        lipColor = ClaySkyTintLip,
+                        textColor = ClayCocoa,
                         leadingIcon = Icons.AutoMirrored.Rounded.MenuBook,
+                        height = 50.dp,
                         modifier = Modifier
                             .fillMaxWidth()
-                            .heightIn(min = HahoTokens.TouchTargetMin)
                             .testTag("listen_reveal_button")
                     )
                 }
@@ -388,12 +404,13 @@ private fun ReadingPassagePane(
 
             if (showText) {
                 if (hasTranslation) {
-                    HahoButton(
+                    ClayGlassButton(
                         text = if (showTranslation) "Sembunyikan Arti" else "Lihat Arti & Cara Baca",
                         onClick = { showTranslation = !showTranslation },
-                        fillColor = if (showTranslation) PastelButter else PastelSky,
-                        shadowSize = 2.dp,
-                        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 6.dp),
+                        fillColor = if (showTranslation) ClaySunnyTint else ClaySkyTint,
+                        lipColor = if (showTranslation) ClaySunnyTintLip else ClaySkyTintLip,
+                        textColor = ClayCocoa,
+                        height = 48.dp,
                         modifier = Modifier.testTag("reading_toggle_translation")
                     )
                 }
@@ -403,13 +420,13 @@ private fun ReadingPassagePane(
                             text = para,
                             style = if (largeText) MaterialTheme.typography.bodyLarge.copy(fontSize = 18.sp, lineHeight = 29.sp)
                             else MaterialTheme.typography.bodyLarge,
-                            color = InkPurple
+                            color = ClayCocoa
                         )
                         if (showTranslation) {
                             lesson.paragraphsLatin.getOrNull(idx)?.takeIf { it.isNotBlank() }?.let { latinLine ->
                                 Text(
                                     text = latinLine,
-                                    style = MaterialTheme.typography.bodySmall.copy(fontStyle = androidx.compose.ui.text.font.FontStyle.Italic),
+                                    style = MaterialTheme.typography.bodySmall.copy(fontStyle = FontStyle.Italic),
                                     color = InkPurpleMuted
                                 )
                             }
@@ -417,7 +434,7 @@ private fun ReadingPassagePane(
                                 Text(
                                     text = idLine,
                                     style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.Medium),
-                                    color = InkPurple
+                                    color = ClayCocoa
                                 )
                             }
                         }
@@ -426,52 +443,55 @@ private fun ReadingPassagePane(
             }
 
             if (showText && lesson.vocabulary.isNotEmpty()) {
-                Column(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .background(PaperWarm, RoundedCornerShape(HahoTokens.RadiusMedium))
-                        .border(2.dp, InkPurple, RoundedCornerShape(HahoTokens.RadiusMedium))
-                        .padding(12.dp),
-                    verticalArrangement = Arrangement.spacedBy(8.dp)
+                ClayGlassCard(
+                    fillColor = ClaySunnyTint,
+                    lipColor = ClaySunnyTintLip,
+                    cornerRadius = 20.dp,
+                    lipHeight = 3.dp,
+                    contentPadding = PaddingValues(14.dp),
+                    modifier = Modifier.fillMaxWidth()
                 ) {
-                    Text(
-                        text = "Kamus Kecil (ketuk kata):",
-                        style = MaterialTheme.typography.labelLarge,
-                        color = InkPurple
-                    )
-                    FlowRow(
-                        horizontalArrangement = Arrangement.spacedBy(8.dp),
-                        verticalArrangement = Arrangement.spacedBy(8.dp)
-                    ) {
-                        lesson.vocabulary.forEach { vocab ->
-                            val active = selectedVocab?.word == vocab.word
-                            HahoTile(
-                                fillColor = if (active) SunYellow else SurfaceWhite,
-                                cornerRadius = HahoTokens.RadiusPill,
-                                shadowSize = 2.dp,
-                                contentPadding = PaddingValues(horizontal = 14.dp, vertical = 8.dp),
-                                modifier = Modifier.heightIn(min = HahoTokens.TouchTargetMin),
-                                onClick = { selectedVocab = vocab }
-                            ) {
-                                Box(
-                                    modifier = Modifier.heightIn(min = HahoTokens.TouchTargetMin - 16.dp),
-                                    contentAlignment = Alignment.Center
+                    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                        Text(
+                            text = "Kamus Kecil (ketuk kata):",
+                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                            color = ClayCocoa
+                        )
+                        FlowRow(
+                            horizontalArrangement = Arrangement.spacedBy(8.dp),
+                            verticalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            lesson.vocabulary.forEach { vocab ->
+                                val active = selectedVocab?.word == vocab.word
+                                ClayGlassCard(
+                                    fillColor = if (active) ClaySunnyYellow else SurfaceWhite,
+                                    lipColor = if (active) ClaySunnyLip else ClayCardLip,
+                                    cornerRadius = 999.dp,
+                                    lipHeight = 3.dp,
+                                    contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
+                                    onClick = { selectedVocab = vocab },
+                                    modifier = Modifier.heightIn(min = HahoTokens.TouchTargetMin)
                                 ) {
-                                    ScriptText(
-                                        text = vocab.word,
-                                        style = MaterialTheme.typography.labelLarge,
-                                        color = InkPurple
-                                    )
+                                    Box(
+                                        modifier = Modifier.heightIn(min = 24.dp),
+                                        contentAlignment = Alignment.Center
+                                    ) {
+                                        ScriptText(
+                                            text = vocab.word,
+                                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
+                                            color = ClayCocoa
+                                        )
+                                    }
                                 }
                             }
                         }
-                    }
-                    selectedVocab?.let { v ->
-                        ScriptText(
-                            text = "${v.word}: ${v.meaning}",
-                            style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold),
-                            color = InkPurple
-                        )
+                        selectedVocab?.let { v ->
+                            ScriptText(
+                                text = "${v.word}: ${v.meaning}",
+                                style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold),
+                                color = ClayCocoa
+                            )
+                        }
                     }
                 }
             }
@@ -495,10 +515,11 @@ private fun ReadingQuestionPane(
         modifier = modifier,
         verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
-        HahoTile(
-            fillColor = PastelSky,
-            cornerRadius = HahoTokens.RadiusLarge,
-            shadowSize = HahoTokens.ShadowSmall,
+        ClayGlassCard(
+            fillColor = ClaySkyTint,
+            lipColor = ClaySkyTintLip,
+            cornerRadius = 24.dp,
+            lipHeight = 4.dp,
             contentPadding = PaddingValues(16.dp),
             modifier = Modifier.fillMaxWidth()
         ) {
@@ -510,31 +531,33 @@ private fun ReadingQuestionPane(
                     text = question.prompt,
                     style = if (largeText) MaterialTheme.typography.titleLarge.copy(fontSize = 22.sp, lineHeight = 30.sp)
                     else MaterialTheme.typography.titleLarge,
-                    color = InkPurple,
+                    color = ClayCocoa,
                     modifier = Modifier.weight(1f)
                 )
                 HahoIconButton(
                     icon = Icons.AutoMirrored.Rounded.VolumeUp,
                     contentDescription = "Bacakan pertanyaan",
                     onClick = onSpeakQuestion,
-                    fillColor = SunYellow,
+                    fillColor = ClaySunnyYellow,
+                    iconTint = ClayCocoa,
                     size = 48.dp
                 )
             }
         }
 
         if (state.showHint) {
-            HahoTile(
-                fillColor = PastelButter,
-                cornerRadius = HahoTokens.RadiusMedium,
-                shadowSize = 2.dp,
-                contentPadding = PaddingValues(12.dp),
+            ClayGlassCard(
+                fillColor = ClaySunnyTint,
+                lipColor = ClaySunnyTintLip,
+                cornerRadius = 18.dp,
+                lipHeight = 3.dp,
+                contentPadding = PaddingValues(14.dp),
                 modifier = Modifier.fillMaxWidth()
             ) {
                 ScriptText(
                     text = "Petunjuk Komo: ${question.hint}",
                     style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold),
-                    color = InkPurple
+                    color = ClayCocoa
                 )
             }
         }
@@ -555,13 +578,15 @@ private fun ReadingQuestionPane(
         }
 
         if (!state.isSubmitted) {
-            HahoButton(
+            ClayGlassButton(
                 text = "Periksa Jawaban",
                 onClick = onSubmit,
                 enabled = state.selectedOption != null,
-                fillColor = KomoGreen,
-                textColor = InkPurple,
+                fillColor = ClayMintGreen,
+                lipColor = ClayMintLip,
+                textColor = ClayCocoa,
                 leadingIcon = Icons.Rounded.Check,
+                height = 56.dp,
                 modifier = Modifier
                     .fillMaxWidth()
                     .testTag("reading_check_button")
@@ -581,16 +606,17 @@ private fun ReadingCompleteView(
     Box(
         modifier = modifier
             .fillMaxSize()
-            .notebookDotBackground(ruledLines = true, showMarginRule = true)
+            .background(ClayCreamCanvas)
             .windowInsetsPadding(WindowInsets.safeDrawing)
             .verticalScroll(rememberScrollState())
             .padding(20.dp),
         contentAlignment = Alignment.Center
     ) {
-        HahoTile(
-            fillColor = SurfaceWhite,
-            cornerRadius = HahoTokens.RadiusLarge,
-            shadowSize = HahoTokens.ShadowLarge,
+        ClayGlassCard(
+            fillColor = ClayGlassWhite,
+            lipColor = ClayCardLip,
+            cornerRadius = 28.dp,
+            lipHeight = 6.dp,
             contentPadding = PaddingValues(24.dp),
             modifier = Modifier
                 .widthIn(max = 560.dp)
@@ -600,16 +626,16 @@ private fun ReadingCompleteView(
                 horizontalAlignment = Alignment.CenterHorizontally,
                 verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {
-                PaperCraftBuddy(
-                    buddy = PaperBuddy.PAPER_AIRPLANE,
-                    pose = KomoPose.CHEERING,
-                    size = 120.dp,
-                    animate = true
+                Image(
+                    painter = painterResource(id = R.drawable.clay_buddy_bola),
+                    contentDescription = "Sahabat Bola merayakan keberhasilan membaca",
+                    contentScale = ContentScale.Fit,
+                    modifier = Modifier.size(116.dp)
                 )
                 Text(
                     text = "Masyaallah, Pintar Membaca!",
-                    style = MaterialTheme.typography.displayMedium,
-                    color = InkPurple,
+                    style = MaterialTheme.typography.displayMedium.copy(fontWeight = FontWeight.ExtraBold),
+                    color = ClayCocoa,
                     textAlign = TextAlign.Center
                 )
                 Text(
@@ -618,21 +644,36 @@ private fun ReadingCompleteView(
                     color = InkPurpleMuted,
                     textAlign = TextAlign.Center
                 )
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                Row(
+                    horizontalArrangement = Arrangement.spacedBy(10.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
                     for (i in 1..3) {
-                        Icon(
-                            imageVector = if (i <= state.earnedStars) Icons.Rounded.Star else Icons.Rounded.StarOutline,
-                            contentDescription = null,
-                            tint = if (i <= state.earnedStars) KomoOrange else InkPurpleMuted,
-                            modifier = Modifier.size(40.dp)
-                        )
+                        if (i <= state.earnedStars) {
+                            Image(
+                                painter = painterResource(id = R.drawable.clay_ic_star),
+                                contentDescription = null,
+                                contentScale = ContentScale.Fit,
+                                modifier = Modifier.size(42.dp)
+                            )
+                        } else {
+                            Icon(
+                                imageVector = Icons.Rounded.StarOutline,
+                                contentDescription = null,
+                                tint = ClayCardLip,
+                                modifier = Modifier.size(40.dp)
+                            )
+                        }
                     }
                 }
                 state.earnedSticker?.let { sticker ->
-                    HahoStickerBadge(
+                    ClayGlassPill(
                         text = "Stiker Baru: ${sticker.title} (${sticker.album})",
-                        fillColor = PastelMint,
-                        icon = Icons.Rounded.AutoAwesome
+                        fillColor = ClayMintTint,
+                        lipColor = ClayMintTintLip,
+                        textColor = ClayCocoa,
+                        icon = Icons.Rounded.AutoAwesome,
+                        iconTint = ClayCocoa
                     )
                 }
                 Spacer(Modifier.height(4.dp))
@@ -640,19 +681,24 @@ private fun ReadingCompleteView(
                     modifier = Modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.spacedBy(12.dp)
                 ) {
-                    HahoButton(
+                    ClayGlassButton(
                         text = "Baca Lagi",
                         onClick = onReplay,
-                        fillColor = PastelSky,
+                        fillColor = ClaySkyTint,
+                        lipColor = ClaySkyTintLip,
+                        textColor = ClayCocoa,
                         leadingIcon = Icons.Rounded.Refresh,
+                        height = 54.dp,
                         modifier = Modifier.weight(1f)
                     )
-                    HahoButton(
+                    ClayGlassButton(
                         text = "Kembali ke Beranda",
                         onClick = onBackHome,
-                        fillColor = KomoGreen,
-                        textColor = InkPurple,
+                        fillColor = ClayMintGreen,
+                        lipColor = ClayMintLip,
+                        textColor = ClayCocoa,
                         leadingIcon = Icons.Rounded.Home,
+                        height = 54.dp,
                         modifier = Modifier.weight(1.3f)
                     )
                 }

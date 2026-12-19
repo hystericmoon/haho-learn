@@ -1,39 +1,33 @@
 package com.example.ui.screens
 
 import androidx.activity.compose.BackHandler
-import androidx.compose.foundation.background
-import androidx.compose.foundation.border
-import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.ExperimentalFoundationApi
-import kotlinx.coroutines.delay
-import androidx.compose.runtime.remember
-import androidx.compose.runtime.LaunchedEffect
-import androidx.compose.foundation.relocation.bringIntoViewRequester
-import androidx.compose.foundation.relocation.BringIntoViewRequester
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.heightIn
-import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.windowInsetsPadding
+import androidx.compose.foundation.relocation.BringIntoViewRequester
+import androidx.compose.foundation.relocation.bringIntoViewRequester
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.shape.CircleShape
-import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
@@ -46,16 +40,18 @@ import androidx.compose.material.icons.rounded.Edit
 import androidx.compose.material.icons.rounded.Home
 import androidx.compose.material.icons.rounded.Lightbulb
 import androidx.compose.material.icons.rounded.Refresh
-import androidx.compose.material.icons.rounded.Star
 import androidx.compose.material.icons.rounded.StarOutline
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.remember
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -63,67 +59,56 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import androidx.compose.ui.text.TextStyle
 import com.example.R
 import com.example.data.model.PracticeItem
 import com.example.ui.PracticeUiState
+import com.example.ui.components.ClayGlassButton
 import com.example.ui.components.ClayGlassCard
 import com.example.ui.components.ClayGlassPill
 import com.example.ui.components.ClayGlassProgressBar
-import com.example.ui.components.HahoButton
-import com.example.ui.theme.ClayCardLip
-import com.example.ui.theme.ClayCocoa
-import com.example.ui.theme.ClayCreamCanvas
-import com.example.ui.theme.ClayGlassWhite
-import com.example.ui.theme.ClayMintGreen
-import com.example.ui.theme.ClaySkyBlue
-import com.example.ui.theme.ClaySkyTint
-import com.example.ui.theme.ClaySkyTintLip
-import com.example.ui.theme.ClaySunnyYellow
-import com.example.ui.components.LatinFallbackLine
-import com.example.ui.components.ScriptText
+import com.example.ui.components.HahoAnswerOption
 import com.example.ui.components.HahoFeedbackSheet
 import com.example.ui.components.HahoIconButton
-import com.example.ui.components.HahoProgressBar
-import com.example.ui.components.HahoStickerBadge
-import com.example.ui.components.HahoTile
-import com.example.ui.components.KomoMascot
-import com.example.ui.components.KomoPose
-import com.example.ui.components.PaperBuddy
-import com.example.ui.components.PaperCraftBuddy
-import com.example.ui.components.HahoAnswerOption
 import com.example.ui.components.HahoLayout
+import com.example.ui.components.LatinFallbackLine
 import com.example.ui.components.LearnFirstIntroView
 import com.example.ui.components.MathScratchpadOverlay
+import com.example.ui.components.MathVisualCard
+import com.example.ui.components.SPLIT_MIN_WIDTH
+import com.example.ui.components.ScriptText
+import com.example.ui.components.answerOptionState
+import com.example.ui.components.clayGlassSurface
 import com.example.ui.components.hahoLayout
 import com.example.ui.components.hahoUseSplit
-import com.example.ui.components.SPLIT_MIN_WIDTH
-import com.example.ui.components.MathVisualCard
-import com.example.ui.components.answerOptionState
-import com.example.ui.components.notebookDotBackground
-import com.example.ui.theme.CanvasCream
-import com.example.ui.theme.FeedbackCorrectBg
-import com.example.ui.theme.FeedbackRetryBg
+import com.example.ui.theme.ClayCardLip
+import com.example.ui.theme.ClayCocoa
+import com.example.ui.theme.ClayCocoaLip
+import com.example.ui.theme.ClayCoralTint
+import com.example.ui.theme.ClayCoralTintLip
+import com.example.ui.theme.ClayCreamCanvas
+import com.example.ui.theme.ClayGlassWhite
+import com.example.ui.theme.ClayLavenderTint
+import com.example.ui.theme.ClayLavenderTintLip
+import com.example.ui.theme.ClayMintGreen
+import com.example.ui.theme.ClayMintLip
+import com.example.ui.theme.ClayMintTint
+import com.example.ui.theme.ClayMintTintLip
+import com.example.ui.theme.ClayPeachTint
+import com.example.ui.theme.ClayPeachTintLip
+import com.example.ui.theme.ClaySkyTint
+import com.example.ui.theme.ClaySkyTintLip
+import com.example.ui.theme.ClaySunnyLip
+import com.example.ui.theme.ClaySunnyTint
+import com.example.ui.theme.ClaySunnyTintLip
+import com.example.ui.theme.ClaySunnyYellow
+import com.example.ui.theme.DisabledFill
+import com.example.ui.theme.DisabledInk
 import com.example.ui.theme.HahoTokens
-import com.example.ui.theme.InkBlack
-import com.example.ui.theme.InkNavy
-import com.example.ui.theme.InkPurple
-import com.example.ui.theme.InkPurpleMuted
-import com.example.ui.theme.KomoGreen
-import com.example.ui.theme.KomoOrange
-import com.example.ui.theme.MarigoldAmber
-import com.example.ui.theme.PaperWarm
-import com.example.ui.theme.PastelButter
-import com.example.ui.theme.PastelLilac
-import com.example.ui.theme.PastelMint
-import com.example.ui.theme.PastelPeach
-import com.example.ui.theme.PastelPink
-import com.example.ui.theme.PastelSky
-import com.example.ui.theme.PeriwinkleBlue
-import com.example.ui.theme.SunYellow
+import com.example.ui.theme.InkMuted
 import com.example.ui.theme.SurfaceWhite
+import kotlinx.coroutines.delay
 
-@OptIn(androidx.compose.foundation.ExperimentalFoundationApi::class)
+@OptIn(ExperimentalFoundationApi::class)
 @Composable
 fun PracticeScreen(
     state: PracticeUiState,
@@ -230,8 +215,8 @@ fun PracticeScreen(
                         if (isWide || state.isRetryItem) {
                             ClayGlassPill(
                                 text = if (state.isRetryItem) "Ulangi" else state.elementName,
-                                fillColor = if (state.isRetryItem) PastelPeach else ClaySkyTint,
-                                lipColor = if (state.isRetryItem) PastelPeach else ClaySkyTintLip,
+                                fillColor = if (state.isRetryItem) ClayCoralTint else ClaySkyTint,
+                                lipColor = if (state.isRetryItem) ClayCoralTintLip else ClaySkyTintLip,
                                 textColor = ClayCocoa
                             )
                         }
@@ -255,14 +240,14 @@ fun PracticeScreen(
                 }
 
                 if (state.fase == "A" && isWide) {
-                    HahoButton(
+                    ClayGlassButton(
                         text = stringResource(R.string.practice_listen),
                         onClick = onSpeakPrompt,
-                        fillColor = ClaySkyBlue,
-                        textColor = SurfaceWhite,
+                        fillColor = ClaySkyTint,
+                        lipColor = ClaySkyTintLip,
+                        textColor = ClayCocoa,
                         leadingIcon = Icons.AutoMirrored.Rounded.VolumeUp,
-                        shadowSize = HahoTokens.ShadowSmall,
-                        contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
+                        height = 48.dp,
                         modifier = Modifier.testTag("practice_audio_button")
                     )
                 } else {
@@ -270,8 +255,8 @@ fun PracticeScreen(
                         icon = Icons.AutoMirrored.Rounded.VolumeUp,
                         contentDescription = stringResource(R.string.cd_listen_audio),
                         onClick = onSpeakPrompt,
-                        fillColor = ClaySkyBlue,
-                        iconTint = SurfaceWhite,
+                        fillColor = ClaySkyTint,
+                        iconTint = ClayCocoa,
                         modifier = Modifier.testTag("practice_audio_button")
                     )
                 }
@@ -281,7 +266,7 @@ fun PracticeScreen(
                         icon = Icons.AutoMirrored.Rounded.MenuBook,
                         contentDescription = "Buka kartu belajar dulu",
                         onClick = onOpenLearnFirst,
-                        fillColor = ClaySkyTint,
+                        fillColor = ClayLavenderTint,
                         iconTint = ClayCocoa,
                         modifier = Modifier.testTag("practice_learn_first_button")
                     )
@@ -300,14 +285,13 @@ fun PracticeScreen(
                     icon = Icons.Rounded.Lightbulb,
                     contentDescription = stringResource(R.string.cd_hint),
                     onClick = onToggleHint,
-                    fillColor = if (state.showHint) PastelPeach else ClaySunnyYellow,
+                    fillColor = if (state.showHint) ClayPeachTint else ClaySunnyYellow,
                     iconTint = ClayCocoa,
                     modifier = Modifier.testTag("practice_hint_button")
                 )
             }
 
-            // Main Content Area: tablet landscape 2 panes, tablet portrait centred column,
-            // compact = wide split or single scroll (phones).
+            // Main Content Area
             Box(modifier = Modifier.weight(1f)) {
                 val feedbackRequester = remember { BringIntoViewRequester() }
                 LaunchedEffect(state.isSubmitted) {
@@ -378,8 +362,6 @@ fun PracticeScreen(
                         modifier = Modifier.fillMaxSize(),
                         contentAlignment = Alignment.TopCenter
                     ) {
-                        // The column is at least as tall as the screen; the visual takes the
-                        // spare height so the page reads as one composition.
                         Column(
                             modifier = Modifier
                                 .widthIn(max = 720.dp)
@@ -446,7 +428,6 @@ fun PracticeScreen(
                                     .verticalScroll(rememberScrollState())
                             )
                         }
-                        // Wide compact windows: feedback overlays the content area.
                         HahoFeedbackSheet(
                             visible = state.isSubmitted,
                             isCorrect = state.isCurrentCorrect,
@@ -521,129 +502,133 @@ private fun QuestionStagePane(
     revealAnswer: Boolean,
     modifier: Modifier = Modifier,
     layout: HahoLayout = HahoLayout.COMPACT,
-    /** Portrait tablets: the visual card is at least this tall so the page fills the screen. */
     visualMinHeight: Dp = 0.dp
 ) {
     val tablet = layout != HahoLayout.COMPACT
     val landscape = layout == HahoLayout.TABLET_LANDSCAPE
     BoxWithConstraints(modifier = modifier) {
-    // Landscape: the pane scrolls when its content is taller than the screen; the card is at
-    // least as tall as the pane so the visual can use the free space.
-    val paneHeight = maxHeight
-    val hintReserve = if (showHint) 128.dp else 0.dp
-    Column(
-        modifier = when (layout) {
-            HahoLayout.TABLET_LANDSCAPE -> Modifier.fillMaxSize().verticalScroll(rememberScrollState())
-            else -> Modifier
-        },
-        verticalArrangement = Arrangement.spacedBy(12.dp)
-    ) {
-        ClayGlassCard(
-            fillColor = ClayGlassWhite,
-            lipColor = ClayCardLip,
-            cornerRadius = 26.dp,
-            lipHeight = 6.dp,
-            contentPadding = PaddingValues(20.dp),
-            modifier = Modifier.fillMaxWidth()
+        val paneHeight = maxHeight
+        val hintReserve = if (showHint) 128.dp else 0.dp
+        Column(
+            modifier = when (layout) {
+                HahoLayout.TABLET_LANDSCAPE -> Modifier
+                    .fillMaxSize()
+                    .verticalScroll(rememberScrollState())
+                else -> Modifier
+            },
+            verticalArrangement = Arrangement.spacedBy(12.dp)
         ) {
-            Column(
-                modifier = if (landscape) {
-                    Modifier
-                        .fillMaxWidth()
-                        .heightIn(min = (paneHeight - hintReserve - 40.dp - HahoTokens.ShadowMedium).coerceAtLeast(0.dp))
-                } else Modifier,
-                verticalArrangement = Arrangement.spacedBy(14.dp)
+            ClayGlassCard(
+                fillColor = ClayGlassWhite,
+                lipColor = ClayCardLip,
+                cornerRadius = 26.dp,
+                lipHeight = 6.dp,
+                contentPadding = PaddingValues(20.dp),
+                modifier = Modifier.fillMaxWidth()
             ) {
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.SpaceBetween,
-                    verticalAlignment = Alignment.CenterVertically
-                ) {
-                    HahoStickerBadge(
-                        text = when (item.type) {
-                            "mcq" -> "Pilih Jawaban"
-                            "input" -> "Tulis Angka"
-                            "order" -> "Urutkan"
-                            "match" -> "Pasangkan"
-                            else -> "Latihan"
-                        },
-                        fillColor = PastelLilac
-                    )
-                    Text(
-                        text = "Tingkat ${item.difficulty}",
-                        style = MaterialTheme.typography.labelMedium,
-                        color = InkPurpleMuted
-                    )
-                }
-
-                if (!tablet && item.visual != null) {
-                    MathVisualCard(visual = item.visual, revealAnswer = revealAnswer)
-                }
-
-                ScriptText(
-                    text = item.prompt,
-                    // Tablets: 28sp question (headlineLarge); phones keep headlineSmall.
-                    style = if (tablet) MaterialTheme.typography.headlineLarge
-                    else MaterialTheme.typography.headlineSmall,
-                    color = InkPurple
-                )
-                LatinFallbackLine(item.latin, color = InkPurple)
-
-                if (landscape && item.visual != null) {
-                    // The visual card fills the card's remaining height (content centred inside),
-                    // so no empty band floats above and below it.
-                    MathVisualCard(
-                        visual = item.visual,
-                        revealAnswer = revealAnswer,
-                        scale = TabletVisualScaleLandscape,
-                        modifier = Modifier
-                            .weight(1f)
+                Column(
+                    modifier = if (landscape) {
+                        Modifier
                             .fillMaxWidth()
-                    )
-                }
-            }
-        }
-
-        if (layout == HahoLayout.TABLET_PORTRAIT && item.visual != null) {
-            MathVisualCard(
-                visual = item.visual,
-                revealAnswer = revealAnswer,
-                scale = TabletVisualScalePortrait,
-                modifier = Modifier.heightIn(min = visualMinHeight)
-            )
-        }
-
-        if (showHint) {
-            HahoTile(
-                fillColor = PastelButter,
-                cornerRadius = HahoTokens.RadiusMedium,
-                shadowSize = HahoTokens.ShadowSmall,
-                contentPadding = PaddingValues(14.dp),
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .testTag("hint_card")
-            ) {
-                Row(
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(12.dp)
+                            .heightIn(min = (paneHeight - hintReserve - 40.dp - HahoTokens.ShadowMedium).coerceAtLeast(0.dp))
+                    } else Modifier,
+                    verticalArrangement = Arrangement.spacedBy(14.dp)
                 ) {
-                    KomoMascot(pose = KomoPose.THINKING, size = 56.dp, animate = false)
-                    Column(modifier = Modifier.weight(1f)) {
-                        Text(
-                            text = stringResource(R.string.practice_hint),
-                            style = MaterialTheme.typography.labelLarge,
-                            color = InkPurple
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        ClayGlassPill(
+                            text = when (item.type) {
+                                "mcq" -> "Pilih Jawaban"
+                                "input" -> "Tulis Angka"
+                                "order" -> "Urutkan"
+                                "match" -> "Pasangkan"
+                                else -> "Latihan"
+                            },
+                            fillColor = ClayLavenderTint,
+                            lipColor = ClayLavenderTintLip,
+                            textColor = ClayCocoa
                         )
-                        ScriptText(
-                            text = item.hint,
-                            style = MaterialTheme.typography.bodyMedium,
-                            color = InkPurple
+                        Text(
+                            text = "Tingkat ${item.difficulty}",
+                            style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold),
+                            color = InkMuted
+                        )
+                    }
+
+                    if (!tablet && item.visual != null) {
+                        MathVisualCard(visual = item.visual, revealAnswer = revealAnswer)
+                    }
+
+                    ScriptText(
+                        text = item.prompt,
+                        style = if (tablet) MaterialTheme.typography.headlineLarge
+                        else MaterialTheme.typography.headlineSmall,
+                        color = ClayCocoa
+                    )
+                    LatinFallbackLine(item.latin, color = ClayCocoa)
+
+                    if (landscape && item.visual != null) {
+                        MathVisualCard(
+                            visual = item.visual,
+                            revealAnswer = revealAnswer,
+                            scale = TabletVisualScaleLandscape,
+                            modifier = Modifier
+                                .weight(1f)
+                                .fillMaxWidth()
                         )
                     }
                 }
             }
+
+            if (layout == HahoLayout.TABLET_PORTRAIT && item.visual != null) {
+                MathVisualCard(
+                    visual = item.visual,
+                    revealAnswer = revealAnswer,
+                    scale = TabletVisualScalePortrait,
+                    modifier = Modifier.heightIn(min = visualMinHeight)
+                )
+            }
+
+            if (showHint) {
+                ClayGlassCard(
+                    fillColor = ClaySunnyTint,
+                    lipColor = ClaySunnyTintLip,
+                    cornerRadius = 22.dp,
+                    lipHeight = 4.dp,
+                    contentPadding = PaddingValues(14.dp),
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .testTag("hint_card")
+                ) {
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(12.dp)
+                    ) {
+                        Image(
+                            painter = painterResource(id = R.drawable.clay_buddy_komo),
+                            contentDescription = null,
+                            contentScale = ContentScale.Fit,
+                            modifier = Modifier.size(52.dp)
+                        )
+                        Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                            Text(
+                                text = stringResource(R.string.practice_hint),
+                                style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                                color = ClayCocoa
+                            )
+                            ScriptText(
+                                text = item.hint,
+                                style = MaterialTheme.typography.bodyMedium,
+                                color = ClayCocoa
+                            )
+                        }
+                    }
+                }
+            }
         }
-    }
     }
 }
 
@@ -663,7 +648,6 @@ private fun AnswerInteractionPane(
     modifier: Modifier = Modifier,
     layout: HahoLayout = HahoLayout.COMPACT,
     onSpeakText: (String) -> Unit = {},
-    /** Tablet layouts: in-flow feedback shown in place of the check button once submitted. */
     feedback: (@Composable () -> Unit)? = null
 ) {
     val tablet = layout != HahoLayout.COMPACT
@@ -719,19 +703,17 @@ private fun AnswerInteractionPane(
         }
 
         if (!state.isSubmitted) {
-            HahoButton(
+            ClayGlassButton(
                 text = stringResource(R.string.practice_check),
                 onClick = onSubmit,
                 enabled = state.canSubmit,
-                fillColor = KomoGreen,
-                textColor = InkPurple,
+                fillColor = if (state.canSubmit) ClayMintGreen else DisabledFill,
+                lipColor = if (state.canSubmit) ClayMintLip else ClayCardLip,
+                textColor = if (state.canSubmit) ClayCocoa else DisabledInk,
                 leadingIcon = Icons.Rounded.Check,
+                height = if (tablet) TabletActionHeight else 56.dp,
                 modifier = Modifier
                     .fillMaxWidth()
-                    .then(
-                        if (tablet) Modifier.heightIn(min = TabletActionHeight + HahoTokens.ShadowMedium)
-                        else Modifier
-                    )
                     .testTag("check_answer_button")
             )
         } else if (tablet && feedback != null) {
@@ -767,7 +749,6 @@ private fun McqOptionsGrid(
         return
     }
 
-    // Tablet: 2x2 tiles when there are exactly 4 short options, otherwise one column.
     val landscape = layout == HahoLayout.TABLET_LANDSCAPE
     val grid = options.size == 4 && options.all { it.length <= 24 }
     val gap = 12.dp
@@ -841,17 +822,22 @@ private fun NumberPadAnswerArea(
     big: Boolean = false
 ) {
     val displayBg = when {
-        isSubmitted && isCorrect -> FeedbackCorrectBg
-        isSubmitted && !isCorrect -> FeedbackRetryBg
-        else -> SurfaceWhite
+        isSubmitted && isCorrect -> ClayMintTint
+        isSubmitted && !isCorrect -> ClayCoralTint
+        else -> ClayGlassWhite
+    }
+    val displayLip = when {
+        isSubmitted && isCorrect -> ClayMintTintLip
+        isSubmitted && !isCorrect -> ClayCoralTintLip
+        else -> ClayCardLip
     }
 
     Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-        // Answer display box
-        HahoTile(
+        ClayGlassCard(
             fillColor = displayBg,
-            cornerRadius = HahoTokens.RadiusMedium,
-            shadowSize = HahoTokens.ShadowSmall,
+            lipColor = displayLip,
+            cornerRadius = 22.dp,
+            lipHeight = 4.dp,
             contentPadding = PaddingValues(horizontal = 20.dp, vertical = 16.dp),
             modifier = Modifier
                 .fillMaxWidth()
@@ -864,19 +850,20 @@ private fun NumberPadAnswerArea(
             ) {
                 Text(
                     text = if (value.isEmpty()) stringResource(R.string.practice_input_placeholder) else value,
-                    style = MaterialTheme.typography.displayMedium,
-                    color = if (value.isEmpty()) InkPurpleMuted else InkPurple
+                    style = MaterialTheme.typography.displayMedium.copy(fontWeight = FontWeight.ExtraBold),
+                    color = if (value.isEmpty()) InkMuted else ClayCocoa
                 )
                 if (isSubmitted && !isCorrect) {
-                    HahoStickerBadge(
+                    ClayGlassPill(
                         text = "Benar: $correctAnswer",
-                        fillColor = PastelMint
+                        fillColor = ClayMintTint,
+                        lipColor = ClayMintTintLip,
+                        textColor = ClayCocoa
                     )
                 }
             }
         }
 
-        // Kid-friendly big tablet keypad (3 rows + bottom row)
         val rows = listOf(
             listOf("1", "2", "3", "4", "5"),
             listOf("6", "7", "8", "9", "0")
@@ -887,27 +874,27 @@ private fun NumberPadAnswerArea(
                 horizontalArrangement = Arrangement.spacedBy(8.dp)
             ) {
                 rowKeys.forEach { digit ->
-                    HahoTile(
+                    ClayGlassCard(
                         fillColor = SurfaceWhite,
-                        cornerRadius = HahoTokens.RadiusMedium,
-                        shadowSize = HahoTokens.ShadowSmall,
+                        lipColor = ClayCardLip,
+                        cornerRadius = 18.dp,
+                        lipHeight = 4.dp,
                         contentPadding = PaddingValues(vertical = 12.dp),
-                        enabled = !isSubmitted,
-                        onClick = { onAppend(digit) },
+                        onClick = if (isSubmitted) null else { { onAppend(digit) } },
                         modifier = Modifier
                             .weight(1f)
-                            .then(if (big) Modifier.heightIn(min = TabletActionHeight + HahoTokens.ShadowSmall) else Modifier)
+                            .then(if (big) Modifier.heightIn(min = TabletActionHeight) else Modifier.heightIn(min = 52.dp))
                             .testTag("keypad_$digit")
                     ) {
                         Text(
                             text = digit,
-                            style = if (big) MaterialTheme.typography.headlineLarge
-                            else MaterialTheme.typography.headlineSmall,
-                            color = InkPurple,
+                            style = (if (big) MaterialTheme.typography.headlineLarge
+                            else MaterialTheme.typography.headlineSmall).copy(fontWeight = FontWeight.ExtraBold),
+                            color = ClayCocoa,
                             textAlign = TextAlign.Center,
                             modifier = Modifier
                                 .fillMaxWidth()
-                                .then(if (big) Modifier.padding(vertical = 10.dp) else Modifier)
+                                .then(if (big) Modifier.padding(vertical = 8.dp) else Modifier)
                         )
                     }
                 }
@@ -927,30 +914,28 @@ private fun NumberPadAnswerArea(
                         "," -> "keypad_comma"
                         else -> "keypad_minus"
                     }
-                    HahoTile(
-                        fillColor = PastelButter,
-                        cornerRadius = HahoTokens.RadiusMedium,
-                        shadowSize = HahoTokens.ShadowSmall,
+                    ClayGlassCard(
+                        fillColor = ClaySunnyTint,
+                        lipColor = ClaySunnyTintLip,
+                        cornerRadius = 18.dp,
+                        lipHeight = 4.dp,
                         contentPadding = PaddingValues(vertical = 12.dp),
-                        enabled = !isSubmitted,
-                        onClick = { onAppend(key) },
+                        onClick = if (isSubmitted) null else { { onAppend(key) } },
                         modifier = Modifier
                             .weight(1.5f)
-                            .heightIn(min = HahoTokens.TouchTargetMin)
-                            .then(if (big) Modifier.heightIn(min = TabletActionHeight + HahoTokens.ShadowSmall) else Modifier)
+                            .heightIn(min = if (big) TabletActionHeight else HahoTokens.TouchTargetMin)
                             .testTag(tag)
                     ) {
                         Text(
                             text = label,
-                            style = if (big) MaterialTheme.typography.headlineLarge
-                            else MaterialTheme.typography.headlineSmall,
-                            color = InkPurple,
+                            style = (if (big) MaterialTheme.typography.headlineLarge
+                            else MaterialTheme.typography.headlineSmall).copy(fontWeight = FontWeight.ExtraBold),
+                            color = ClayCocoa,
                             textAlign = TextAlign.Center,
                             modifier = Modifier.fillMaxWidth()
                         )
                     }
                 }
-                // Keep extra keys close to digit-key size instead of stretching across the pad.
                 val filler = 5f - 1.5f * extraKeys.size
                 if (filler > 0f) Spacer(Modifier.weight(filler))
             }
@@ -960,29 +945,29 @@ private fun NumberPadAnswerArea(
             modifier = Modifier.fillMaxWidth(),
             horizontalArrangement = Arrangement.spacedBy(10.dp)
         ) {
-            HahoButton(
+            ClayGlassButton(
                 text = "Hapus Semua",
                 onClick = onClear,
                 enabled = !isSubmitted && value.isNotEmpty(),
-                fillColor = PastelPeach,
-                shadowSize = HahoTokens.ShadowSmall,
-                contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
+                fillColor = if (!isSubmitted && value.isNotEmpty()) ClayCoralTint else DisabledFill,
+                lipColor = if (!isSubmitted && value.isNotEmpty()) ClayCoralTintLip else ClayCardLip,
+                textColor = if (!isSubmitted && value.isNotEmpty()) ClayCocoa else DisabledInk,
+                height = if (big) TabletActionHeight else 50.dp,
                 modifier = Modifier
                     .weight(1f)
-                    .then(if (big) Modifier.heightIn(min = TabletActionHeight + HahoTokens.ShadowSmall) else Modifier)
                     .testTag("keypad_clear")
             )
-            HahoButton(
+            ClayGlassButton(
                 text = "Hapus 1",
                 onClick = onBackspace,
                 enabled = !isSubmitted && value.isNotEmpty(),
-                fillColor = PastelButter,
+                fillColor = if (!isSubmitted && value.isNotEmpty()) ClaySunnyTint else DisabledFill,
+                lipColor = if (!isSubmitted && value.isNotEmpty()) ClaySunnyTintLip else ClayCardLip,
+                textColor = if (!isSubmitted && value.isNotEmpty()) ClayCocoa else DisabledInk,
                 leadingIcon = Icons.AutoMirrored.Rounded.Backspace,
-                shadowSize = HahoTokens.ShadowSmall,
-                contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
+                height = if (big) TabletActionHeight else 50.dp,
                 modifier = Modifier
                     .weight(1f)
-                    .then(if (big) Modifier.heightIn(min = TabletActionHeight + HahoTokens.ShadowSmall) else Modifier)
                     .testTag("keypad_backspace")
             )
         }
@@ -1006,44 +991,49 @@ private fun OrderAnswerArea(
         Text(
             text = stringResource(R.string.practice_order_instruction),
             style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.Bold),
-            color = InkPurple
+            color = ClayCocoa
         )
 
-        // Selected sequence slots (wraps gracefully for longer words/phrases on phones)
-        FlowRow(
-            modifier = Modifier
-                .fillMaxWidth()
-                .background(PaperWarm, RoundedCornerShape(HahoTokens.RadiusMedium))
-                .border(2.5.dp, InkPurple, RoundedCornerShape(HahoTokens.RadiusMedium))
-                .padding(12.dp),
-            horizontalArrangement = Arrangement.spacedBy(8.dp),
-            verticalArrangement = Arrangement.spacedBy(8.dp)
+        ClayGlassCard(
+            fillColor = ClayGlassWhite,
+            lipColor = ClayCardLip,
+            cornerRadius = 22.dp,
+            lipHeight = 4.dp,
+            contentPadding = PaddingValues(12.dp),
+            modifier = Modifier.fillMaxWidth()
         ) {
-            for (i in options.indices) {
-                val chosen = orderedSelection.getOrNull(i)
-                Box(
-                    modifier = Modifier
-                        .widthIn(min = 56.dp)
-                        .height(itemMin)
-                        .background(
-                            if (chosen != null) PastelMint else SurfaceWhite,
-                            RoundedCornerShape(12.dp)
+            FlowRow(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                verticalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
+                for (i in options.indices) {
+                    val chosen = orderedSelection.getOrNull(i)
+                    Box(
+                        modifier = Modifier
+                            .widthIn(min = 56.dp)
+                            .height(itemMin)
+                            .clayGlassSurface(
+                                fillColor = if (chosen != null) ClayMintTint else ClayCreamCanvas,
+                                lipColor = if (chosen != null) ClayMintTintLip else ClayCardLip,
+                                cornerRadius = 14.dp,
+                                lipHeight = 3.dp
+                            )
+                            .padding(bottom = 3.dp)
+                            .padding(horizontal = 12.dp),
+                        contentAlignment = Alignment.Center
+                    ) {
+                        ScriptText(
+                            text = chosen ?: "${i + 1}",
+                            style = itemStyle,
+                            color = if (chosen != null) ClayCocoa else InkMuted,
+                            maxLines = 1
                         )
-                        .border(2.dp, InkPurple, RoundedCornerShape(12.dp))
-                        .padding(horizontal = 12.dp),
-                    contentAlignment = Alignment.Center
-                ) {
-                    ScriptText(
-                        text = chosen ?: "${i + 1}",
-                        style = itemStyle,
-                        color = if (chosen != null) InkPurple else InkPurpleMuted,
-                        maxLines = 1
-                    )
+                    }
                 }
             }
         }
 
-        // Source tiles (FlowRow avoids text squishing on narrow phones)
         FlowRow(
             modifier = Modifier.fillMaxWidth(),
             horizontalArrangement = Arrangement.spacedBy(10.dp),
@@ -1051,22 +1041,22 @@ private fun OrderAnswerArea(
         ) {
             options.forEachIndexed { idx, opt ->
                 val isUsed = opt in orderedSelection
-                HahoTile(
-                    fillColor = if (isUsed) PastelSky else SurfaceWhite,
-                    cornerRadius = HahoTokens.RadiusMedium,
-                    shadowSize = HahoTokens.ShadowSmall,
+                ClayGlassCard(
+                    fillColor = if (isUsed) ClaySkyTint else SurfaceWhite,
+                    lipColor = if (isUsed) ClaySkyTintLip else ClayCardLip,
+                    cornerRadius = 18.dp,
+                    lipHeight = 4.dp,
                     contentPadding = PaddingValues(horizontal = 16.dp, vertical = 12.dp),
-                    enabled = !isSubmitted,
-                    onClick = { onToggle(opt) },
+                    onClick = if (isSubmitted) null else { { onToggle(opt) } },
                     modifier = Modifier
                         .widthIn(min = 72.dp)
-                        .then(if (big) Modifier.heightIn(min = itemMin + HahoTokens.ShadowSmall) else Modifier)
+                        .heightIn(min = itemMin)
                         .testTag("order_opt_$idx")
                 ) {
                     ScriptText(
                         text = opt,
                         style = itemStyle,
-                        color = InkPurple,
+                        color = ClayCocoa,
                         textAlign = TextAlign.Center
                     )
                 }
@@ -1074,16 +1064,15 @@ private fun OrderAnswerArea(
         }
 
         if (!isSubmitted && orderedSelection.isNotEmpty()) {
-            HahoButton(
+            ClayGlassButton(
                 text = stringResource(R.string.practice_order_reset),
                 onClick = onReset,
-                fillColor = PastelButter,
+                fillColor = ClaySunnyTint,
+                lipColor = ClaySunnyTintLip,
+                textColor = ClayCocoa,
                 leadingIcon = Icons.Rounded.Refresh,
-                shadowSize = HahoTokens.ShadowSmall,
-                contentPadding = PaddingValues(horizontal = 16.dp, vertical = 10.dp),
-                modifier = Modifier
-                    .then(if (big) Modifier.heightIn(min = itemMin + HahoTokens.ShadowSmall) else Modifier)
-                    .testTag("order_reset_button")
+                height = if (big) itemMin else 48.dp,
+                modifier = Modifier.testTag("order_reset_button")
             )
         }
     }
@@ -1102,15 +1091,20 @@ private fun MatchAnswerArea(
 ) {
     val itemStyle = if (big) MaterialTheme.typography.titleLarge.copy(fontSize = 22.sp, lineHeight = 28.sp)
     else MaterialTheme.typography.titleMedium
-    val itemMin = if (big) 72.dp else 48.dp
+    val itemMin = if (big) 72.dp else 52.dp
     val leftItems = rawPairs.map { it.substringBefore("=").trim() }
-    val pairColors = listOf(PastelSky, PastelMint, PastelPeach, PastelPink)
+    val pairPalettes = listOf(
+        ClaySkyTint to ClaySkyTintLip,
+        ClayMintTint to ClayMintTintLip,
+        ClayPeachTint to ClayPeachTintLip,
+        ClayLavenderTint to ClayLavenderTintLip
+    )
 
     Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
         Text(
             text = stringResource(R.string.practice_match_instruction),
             style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.Bold),
-            color = InkPurple
+            color = ClayCocoa
         )
 
         Row(
@@ -1124,21 +1118,21 @@ private fun MatchAnswerArea(
                 leftItems.forEachIndexed { idx, left ->
                     val isPaired = currentPairs.containsKey(left)
                     val isActive = activeLeft == left
-                    val color = when {
-                        isActive -> SunYellow
-                        isPaired -> pairColors[idx % pairColors.size]
-                        else -> SurfaceWhite
+                    val (fill, lip) = when {
+                        isActive -> ClaySunnyYellow to ClaySunnyLip
+                        isPaired -> pairPalettes[idx % pairPalettes.size]
+                        else -> SurfaceWhite to ClayCardLip
                     }
-                    HahoTile(
-                        fillColor = color,
-                        cornerRadius = HahoTokens.RadiusMedium,
-                        shadowSize = HahoTokens.ShadowSmall,
-                        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 14.dp),
-                        enabled = !isSubmitted,
-                        onClick = { onSelectLeft(left) },
+                    ClayGlassCard(
+                        fillColor = fill,
+                        lipColor = lip,
+                        cornerRadius = 18.dp,
+                        lipHeight = 4.dp,
+                        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 12.dp),
+                        onClick = if (isSubmitted) null else { { onSelectLeft(left) } },
                         modifier = Modifier
                             .fillMaxWidth()
-                            .then(if (big) Modifier.heightIn(min = itemMin + HahoTokens.ShadowSmall) else Modifier)
+                            .heightIn(min = itemMin)
                             .testTag("match_left_$idx")
                     ) {
                         Row(
@@ -1148,24 +1142,26 @@ private fun MatchAnswerArea(
                         ) {
                             Box(
                                 modifier = Modifier
-                                    .size(26.dp)
-                                    .background(
-                                        if (isPaired || isActive) SurfaceWhite else PaperWarm,
-                                        CircleShape
+                                    .size(28.dp)
+                                    .clayGlassSurface(
+                                        fillColor = if (isPaired || isActive) SurfaceWhite else ClayCreamCanvas,
+                                        lipColor = ClayCardLip,
+                                        cornerRadius = 999.dp,
+                                        lipHeight = 2.dp
                                     )
-                                    .border(2.dp, InkPurple, CircleShape),
+                                    .padding(bottom = 2.dp),
                                 contentAlignment = Alignment.Center
                             ) {
                                 Text(
                                     text = "${idx + 1}",
-                                    style = MaterialTheme.typography.labelMedium,
-                                    color = InkPurple
+                                    style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
+                                    color = ClayCocoa
                                 )
                             }
                             ScriptText(
                                 text = left,
                                 style = itemStyle,
-                                color = InkPurple,
+                                color = ClayCocoa,
                                 textAlign = TextAlign.Center,
                                 modifier = Modifier.weight(1f)
                             )
@@ -1181,18 +1177,22 @@ private fun MatchAnswerArea(
                 shuffledRights.forEachIndexed { idx, right ->
                     val pairedLeft = currentPairs.entries.firstOrNull { it.value == right }?.key
                     val leftIdx = if (pairedLeft != null) leftItems.indexOf(pairedLeft) else -1
-                    val color = if (leftIdx >= 0) pairColors[leftIdx % pairColors.size] else SurfaceWhite
+                    val (fill, lip) = if (leftIdx >= 0) {
+                        pairPalettes[leftIdx % pairPalettes.size]
+                    } else {
+                        SurfaceWhite to ClayCardLip
+                    }
 
-                    HahoTile(
-                        fillColor = color,
-                        cornerRadius = HahoTokens.RadiusMedium,
-                        shadowSize = HahoTokens.ShadowSmall,
-                        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 14.dp),
-                        enabled = !isSubmitted && activeLeft != null,
-                        onClick = { onSelectRight(right) },
+                    ClayGlassCard(
+                        fillColor = fill,
+                        lipColor = lip,
+                        cornerRadius = 18.dp,
+                        lipHeight = 4.dp,
+                        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 12.dp),
+                        onClick = if (!isSubmitted && activeLeft != null) { { onSelectRight(right) } } else null,
                         modifier = Modifier
                             .fillMaxWidth()
-                            .then(if (big) Modifier.heightIn(min = itemMin + HahoTokens.ShadowSmall) else Modifier)
+                            .heightIn(min = itemMin)
                             .testTag("match_right_$idx")
                     ) {
                         Row(
@@ -1203,22 +1203,27 @@ private fun MatchAnswerArea(
                             ScriptText(
                                 text = right,
                                 style = itemStyle,
-                                color = InkPurple,
+                                color = ClayCocoa,
                                 textAlign = TextAlign.Center,
                                 modifier = Modifier.weight(1f)
                             )
                             if (leftIdx >= 0) {
                                 Box(
                                     modifier = Modifier
-                                        .size(26.dp)
-                                        .background(SurfaceWhite, CircleShape)
-                                        .border(2.dp, InkPurple, CircleShape),
+                                        .size(28.dp)
+                                        .clayGlassSurface(
+                                            fillColor = SurfaceWhite,
+                                            lipColor = ClayCardLip,
+                                            cornerRadius = 999.dp,
+                                            lipHeight = 2.dp
+                                        )
+                                        .padding(bottom = 2.dp),
                                     contentAlignment = Alignment.Center
                                 ) {
                                     Text(
                                         text = "${leftIdx + 1}",
-                                        style = MaterialTheme.typography.labelMedium,
-                                        color = InkPurple
+                                        style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
+                                        color = ClayCocoa
                                     )
                                 }
                             }
@@ -1240,16 +1245,17 @@ private fun SessionCompleteView(
     Box(
         modifier = modifier
             .fillMaxSize()
-            .notebookDotBackground(ruledLines = true)
+            .background(ClayCreamCanvas)
             .windowInsetsPadding(WindowInsets.safeDrawing)
             .verticalScroll(rememberScrollState())
             .padding(20.dp),
         contentAlignment = Alignment.Center
     ) {
-        HahoTile(
-            fillColor = SurfaceWhite,
-            cornerRadius = HahoTokens.RadiusLarge,
-            shadowSize = HahoTokens.ShadowLarge,
+        ClayGlassCard(
+            fillColor = ClayGlassWhite,
+            lipColor = ClayCardLip,
+            cornerRadius = 30.dp,
+            lipHeight = 7.dp,
             contentPadding = PaddingValues(24.dp),
             modifier = Modifier
                 .widthIn(max = 580.dp)
@@ -1261,52 +1267,71 @@ private fun SessionCompleteView(
                 horizontalAlignment = Alignment.CenterHorizontally,
                 verticalArrangement = Arrangement.spacedBy(14.dp)
             ) {
-                PaperCraftBuddy(
-                    buddy = PaperBuddy.CRAYON_ROCKET,
-                    pose = if (state.earnedStars >= 1) KomoPose.CHEERING else KomoPose.WAVING,
-                    size = 128.dp,
-                    animate = true
+                Image(
+                    painter = painterResource(
+                        id = if (state.earnedStars >= 1) R.drawable.clay_buddy_sedotan else R.drawable.clay_buddy_komo
+                    ),
+                    contentDescription = null,
+                    contentScale = ContentScale.Fit,
+                    modifier = Modifier.size(116.dp)
                 )
 
                 Text(
                     text = if (state.earnedStars >= 2) "Masyaallah, Hebat!" else "Latihan Selesai!",
-                    style = MaterialTheme.typography.displayMedium,
-                    color = InkPurple
+                    style = MaterialTheme.typography.headlineLarge.copy(fontWeight = FontWeight.ExtraBold),
+                    color = ClayCocoa,
+                    textAlign = TextAlign.Center
                 )
 
                 Text(
                     text = "${state.topic?.title.orEmpty()} • Benar ${state.correctCount} dari ${state.originalItemCount.coerceAtLeast(1)}",
                     style = MaterialTheme.typography.titleMedium,
-                    color = InkPurpleMuted,
+                    color = InkMuted,
                     textAlign = TextAlign.Center
                 )
 
                 if (state.latestMasteryPercent > 0) {
-                    HahoStickerBadge(
+                    ClayGlassPill(
                         text = "Penguasaan Materi: ${state.latestMasteryPercent}%",
-                        fillColor = PastelMint
+                        fillColor = ClayMintTint,
+                        lipColor = ClayMintTintLip,
+                        textColor = ClayCocoa
                     )
                 }
 
-                // Earned Stars Row
-                Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                // Earned 3D clay stars row
+                Row(
+                    horizontalArrangement = Arrangement.spacedBy(10.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
                     for (i in 1..3) {
-                        Icon(
-                            imageVector = if (i <= state.earnedStars) Icons.Rounded.Star else Icons.Rounded.StarOutline,
-                            contentDescription = null,
-                            tint = if (i <= state.earnedStars) KomoOrange else InkPurpleMuted,
-                            modifier = Modifier.size(44.dp)
-                        )
+                        if (i <= state.earnedStars) {
+                            Image(
+                                painter = painterResource(id = R.drawable.clay_ic_star),
+                                contentDescription = null,
+                                contentScale = ContentScale.Fit,
+                                modifier = Modifier.size(46.dp)
+                            )
+                        } else {
+                            Icon(
+                                imageVector = Icons.Rounded.StarOutline,
+                                contentDescription = null,
+                                tint = ClayCardLip,
+                                modifier = Modifier.size(42.dp)
+                            )
+                        }
                     }
                 }
 
                 // Sticker Unlock Callout
                 state.earnedSticker?.let { sticker ->
-                    HahoTile(
-                        fillColor = PastelButter,
-                        cornerRadius = HahoTokens.RadiusMedium,
-                        shadowSize = HahoTokens.ShadowSmall,
-                        contentPadding = PaddingValues(horizontal = 20.dp, vertical = 12.dp)
+                    ClayGlassCard(
+                        fillColor = ClaySunnyTint,
+                        lipColor = ClaySunnyTintLip,
+                        cornerRadius = 22.dp,
+                        lipHeight = 4.dp,
+                        contentPadding = PaddingValues(horizontal = 18.dp, vertical = 12.dp),
+                        modifier = Modifier.fillMaxWidth()
                     ) {
                         Row(
                             verticalAlignment = Alignment.CenterVertically,
@@ -1315,19 +1340,19 @@ private fun SessionCompleteView(
                             Icon(
                                 imageVector = Icons.Rounded.AutoAwesome,
                                 contentDescription = null,
-                                tint = KomoOrange,
+                                tint = ClayCocoa,
                                 modifier = Modifier.size(28.dp)
                             )
                             Column {
                                 Text(
                                     text = "Stiker Baru Berhasil Diraih!",
-                                    style = MaterialTheme.typography.labelMedium,
-                                    color = InkPurple
+                                    style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold),
+                                    color = ClayCocoa
                                 )
                                 Text(
                                     text = "${sticker.title} (${sticker.album})",
-                                    style = MaterialTheme.typography.titleLarge,
-                                    color = InkPurple
+                                    style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                                    color = ClayCocoa
                                 )
                             }
                         }
@@ -1340,20 +1365,23 @@ private fun SessionCompleteView(
                     modifier = Modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.spacedBy(12.dp)
                 ) {
-                    HahoButton(
+                    ClayGlassButton(
                         text = "Ulangi",
                         onClick = onReplay,
-                        fillColor = PastelSky,
+                        fillColor = ClaySkyTint,
+                        lipColor = ClaySkyTintLip,
+                        textColor = ClayCocoa,
                         leadingIcon = Icons.Rounded.Refresh,
                         modifier = Modifier
                             .weight(1f)
                             .testTag("replay_topic_button")
                     )
-                    HahoButton(
+                    ClayGlassButton(
                         text = "Kembali ke Beranda",
                         onClick = onBackHome,
-                        fillColor = KomoGreen,
-                        textColor = InkPurple,
+                        fillColor = ClayCocoa,
+                        lipColor = ClayCocoaLip,
+                        textColor = SurfaceWhite,
                         leadingIcon = Icons.Rounded.Home,
                         modifier = Modifier
                             .weight(1.3f)

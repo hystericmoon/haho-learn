@@ -1,7 +1,5 @@
 package com.example.ui.components
 
-import androidx.compose.foundation.background
-import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -53,18 +51,27 @@ import androidx.compose.ui.unit.dp
 import com.example.BuildConfig
 import com.example.data.update.ApkDownloadState
 import com.example.data.update.UpdateCheckResult
-import com.example.ui.theme.BorderCool
-import com.example.ui.theme.HahoTokens
-import com.example.ui.theme.InkPurple
-import com.example.ui.theme.InkPurpleMuted
-import com.example.ui.theme.KomoGreen
+import com.example.ui.theme.ClayCardLip
+import com.example.ui.theme.ClayCocoa
+import com.example.ui.theme.ClayCoralTint
+import com.example.ui.theme.ClayCoralTintLip
+import com.example.ui.theme.ClayCreamCanvas
+import com.example.ui.theme.ClayGlassWhite
+import com.example.ui.theme.ClayMintGreen
+import com.example.ui.theme.ClayMintLip
+import com.example.ui.theme.ClayMintTint
+import com.example.ui.theme.ClayMintTintLip
+import com.example.ui.theme.ClayPeachTint
+import com.example.ui.theme.ClayPeachTintLip
+import com.example.ui.theme.ClaySkyTint
+import com.example.ui.theme.ClaySkyTintLip
+import com.example.ui.theme.ClaySunnyLip
+import com.example.ui.theme.ClaySunnyTint
+import com.example.ui.theme.ClaySunnyTintLip
+import com.example.ui.theme.ClaySunnyYellow
+import com.example.ui.theme.ForestTeal
+import com.example.ui.theme.InkMuted
 import com.example.ui.theme.KomoOrange
-import com.example.ui.theme.PaperWarm
-import com.example.ui.theme.PastelButter
-import com.example.ui.theme.PastelMint
-import com.example.ui.theme.PastelPeach
-import com.example.ui.theme.PastelSky
-import com.example.ui.theme.SunYellow
 import com.example.ui.theme.SurfaceWhite
 import java.text.SimpleDateFormat
 import java.util.Date
@@ -98,18 +105,17 @@ fun AutoUpdateCard(
         }
     }
 
-    HahoTile(
-        fillColor = SurfaceWhite,
-        borderColor = BorderCool,
-        cornerRadius = HahoTokens.RadiusLarge,
-        shadowSize = 1.dp,
+    ClayGlassCard(
+        fillColor = ClayGlassWhite,
+        lipColor = ClayCardLip,
+        cornerRadius = 24.dp,
+        lipHeight = 4.dp,
         contentPadding = PaddingValues(16.dp),
         modifier = modifier
             .fillMaxWidth()
             .testTag("auto_update_card")
     ) {
         Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-            // Header row
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 verticalAlignment = Alignment.CenterVertically,
@@ -123,37 +129,42 @@ fun AutoUpdateCard(
                     Box(
                         modifier = Modifier
                             .size(40.dp)
-                            .background(PastelSky, RoundedCornerShape(12.dp))
-                            .border(2.dp, InkPurple, RoundedCornerShape(12.dp)),
+                            .clayGlassSurface(
+                                fillColor = ClaySkyTint,
+                                lipColor = ClaySkyTintLip,
+                                cornerRadius = 14.dp,
+                                lipHeight = 3.dp
+                            ),
                         contentAlignment = Alignment.Center
                     ) {
                         Icon(
                             imageVector = Icons.Rounded.CloudSync,
                             contentDescription = null,
-                            tint = InkPurple,
+                            tint = ClayCocoa,
                             modifier = Modifier.size(22.dp)
                         )
                     }
                     Column {
                         Text(
                             text = "Pembaruan Langsung",
-                            style = MaterialTheme.typography.titleMedium,
-                            color = InkPurple
+                            style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                            color = ClayCocoa
                         )
                         Text(
                             text = "Aplikasi v${BuildConfig.VERSION_NAME} • Materi v$contentVersion",
                             style = MaterialTheme.typography.labelSmall,
-                            color = InkPurpleMuted
+                            color = InkMuted
                         )
                     }
                 }
-                HahoStickerBadge(
+                ClayGlassPill(
                     text = if (autoUpdateEnabled) "Otomatis" else "Manual",
-                    fillColor = if (autoUpdateEnabled) PastelMint else PaperWarm
+                    fillColor = if (autoUpdateEnabled) ClayMintTint else ClayCreamCanvas,
+                    lipColor = if (autoUpdateEnabled) ClayMintTintLip else ClayCardLip,
+                    textColor = ClayCocoa
                 )
             }
 
-            // Live status & direct in-app APK installer banner
             UpdateStatusBanner(
                 status = updateStatus,
                 apkDownloadState = apkDownloadState,
@@ -161,12 +172,15 @@ fun AutoUpdateCard(
                 onDownloadAndInstallUpdate = onDownloadAndInstallUpdate
             )
 
-            // Auto-update toggle row
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .background(PaperWarm, RoundedCornerShape(HahoTokens.RadiusMedium))
-                    .border(2.dp, InkPurple, RoundedCornerShape(HahoTokens.RadiusMedium))
+                    .clayGlassSurface(
+                        fillColor = ClayCreamCanvas,
+                        lipColor = ClayCardLip,
+                        cornerRadius = 16.dp,
+                        lipHeight = 2.dp
+                    )
                     .padding(horizontal = 14.dp, vertical = 10.dp),
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(10.dp)
@@ -174,13 +188,13 @@ fun AutoUpdateCard(
                 Column(modifier = Modifier.weight(1f)) {
                     Text(
                         text = "Periksa otomatis saat tersambung internet",
-                        style = MaterialTheme.typography.titleSmall,
-                        color = InkPurple
+                        style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
+                        color = ClayCocoa
                     )
                     Text(
                         text = "Memeriksa versi aplikasi dan materi baru langsung di dalam aplikasi tanpa membuka peramban.",
                         style = MaterialTheme.typography.labelSmall,
-                        color = InkPurpleMuted
+                        color = InkMuted
                     )
                 }
                 Switch(
@@ -188,19 +202,18 @@ fun AutoUpdateCard(
                     onCheckedChange = onToggleAutoUpdate,
                     colors = SwitchDefaults.colors(
                         checkedThumbColor = SurfaceWhite,
-                        checkedTrackColor = KomoGreen,
-                        uncheckedThumbColor = InkPurple,
-                        uncheckedTrackColor = SurfaceWhite,
-                        uncheckedBorderColor = InkPurple
+                        checkedTrackColor = ForestTeal,
+                        uncheckedThumbColor = ClayCocoa,
+                        uncheckedTrackColor = ClayGlassWhite,
+                        uncheckedBorderColor = ClayCardLip
                     ),
                     modifier = Modifier.testTag("auto_update_switch")
                 )
             }
 
-            // Primary check now action
             val isBusy = updateStatus is UpdateCheckResult.Checking ||
                 apkDownloadState is ApkDownloadState.Downloading
-            HahoButton(
+            ClayGlassButton(
                 text = if (updateStatus is UpdateCheckResult.Checking) {
                     "Memeriksa Pembaruan..."
                 } else {
@@ -208,35 +221,40 @@ fun AutoUpdateCard(
                 },
                 onClick = onCheckUpdatesNow,
                 enabled = !isBusy,
-                fillColor = SunYellow,
+                fillColor = ClaySunnyYellow,
+                lipColor = ClaySunnyLip,
+                textColor = ClayCocoa,
                 leadingIcon = Icons.Rounded.Refresh,
-                shadowSize = HahoTokens.ShadowSmall,
                 modifier = Modifier
                     .fillMaxWidth()
                     .testTag("check_updates_button")
             )
 
-            // Optional rollback button if curriculum JSON overlays have been applied
             if (contentVersion > 1) {
-                HahoButton(
+                ClayGlassButton(
                     text = "Kembalikan Materi Bawaan (v1)",
                     onClick = onResetContentOverlays,
-                    fillColor = PastelPeach,
+                    fillColor = ClayPeachTint,
+                    lipColor = ClayPeachTintLip,
+                    textColor = ClayCocoa,
                     leadingIcon = Icons.Rounded.Restore,
-                    shadowSize = HahoTokens.ShadowSmall,
                     modifier = Modifier
                         .fillMaxWidth()
                         .testTag("reset_content_overlay_button")
                 )
             }
 
-            // Collapsible HTTPS manifest server config
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
                     .heightIn(min = 48.dp)
-                    .background(PaperWarm, RoundedCornerShape(HahoTokens.RadiusMedium))
-                    .border(2.dp, InkPurple, RoundedCornerShape(HahoTokens.RadiusMedium))
+                    .clayGlassSurface(
+                        fillColor = ClayCreamCanvas,
+                        lipColor = ClayCardLip,
+                        cornerRadius = 16.dp,
+                        lipHeight = 2.dp
+                    )
+                    .clip(RoundedCornerShape(16.dp))
                     .clickable { showServerConfig = !showServerConfig }
                     .padding(horizontal = 14.dp, vertical = 10.dp)
                     .testTag("toggle_update_server_config"),
@@ -245,13 +263,13 @@ fun AutoUpdateCard(
             ) {
                 Text(
                     text = "Sumber Pembaruan (Opsional)",
-                    style = MaterialTheme.typography.labelLarge,
-                    color = InkPurple
+                    style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
+                    color = ClayCocoa
                 )
                 Icon(
                     imageVector = if (showServerConfig) Icons.Rounded.ExpandLess else Icons.Rounded.ExpandMore,
                     contentDescription = if (showServerConfig) "Tutup pengaturan sumber pembaruan" else "Buka pengaturan sumber pembaruan",
-                    tint = InkPurple
+                    tint = ClayCocoa
                 )
             }
 
@@ -259,15 +277,19 @@ fun AutoUpdateCard(
                 Column(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .background(PaperWarm, RoundedCornerShape(HahoTokens.RadiusMedium))
-                        .border(2.dp, InkPurple, RoundedCornerShape(HahoTokens.RadiusMedium))
+                        .clayGlassSurface(
+                            fillColor = ClayCreamCanvas,
+                            lipColor = ClayCardLip,
+                            cornerRadius = 16.dp,
+                            lipHeight = 2.dp
+                        )
                         .padding(12.dp),
                     verticalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
                     Text(
                         text = "Masukkan tautan HTTPS daftar pembaruan untuk mengunduh versi baru dan materi tambahan secara langsung.",
                         style = MaterialTheme.typography.bodySmall,
-                        color = InkPurpleMuted
+                        color = InkMuted
                     )
                     OutlinedTextField(
                         value = urlDraft,
@@ -276,45 +298,40 @@ fun AutoUpdateCard(
                             urlSavedHint = false
                         },
                         singleLine = true,
+                        shape = RoundedCornerShape(14.dp),
                         placeholder = { Text(com.example.data.update.AppUpdateManager.DEFAULT_MANIFEST_URL) },
                         colors = OutlinedTextFieldDefaults.colors(
-                            focusedBorderColor = InkPurple,
-                            unfocusedBorderColor = InkPurpleMuted,
-                            focusedContainerColor = SurfaceWhite,
-                            unfocusedContainerColor = SurfaceWhite,
-                            focusedTextColor = InkPurple,
-                            unfocusedTextColor = InkPurple
+                            focusedBorderColor = ClayCocoa,
+                            unfocusedBorderColor = ClayCardLip,
+                            focusedContainerColor = ClayGlassWhite,
+                            unfocusedContainerColor = ClayGlassWhite,
+                            focusedTextColor = ClayCocoa,
+                            unfocusedTextColor = ClayCocoa
                         ),
                         modifier = Modifier
                             .fillMaxWidth()
                             .testTag("update_manifest_url_input")
                     )
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.spacedBy(8.dp)
-                    ) {
-                        HahoButton(
-                            text = "Simpan Tautan",
-                            onClick = {
-                                onSaveManifestUrl(urlDraft)
-                                urlSavedHint = true
-                            },
-                            fillColor = KomoGreen,
-                            textColor = InkPurple,
-                            leadingIcon = Icons.Rounded.Save,
-                            shadowSize = HahoTokens.ShadowSmall,
-                            contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
-                            modifier = Modifier
-                                .weight(1f)
-                                .testTag("save_update_url_button")
-                        )
-                    }
+                    ClayGlassButton(
+                        text = "Simpan Tautan",
+                        onClick = {
+                            onSaveManifestUrl(urlDraft)
+                            urlSavedHint = true
+                        },
+                        fillColor = ClayMintGreen,
+                        lipColor = ClayMintLip,
+                        textColor = ClayCocoa,
+                        leadingIcon = Icons.Rounded.Save,
+                        contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .testTag("save_update_url_button")
+                    )
                     if (urlSavedHint) {
                         Text(
                             text = "Tautan sumber pembaruan disimpan.",
                             style = MaterialTheme.typography.labelMedium,
-                            color = InkPurple
+                            color = ClayCocoa
                         )
                     }
                 }
@@ -330,23 +347,27 @@ private fun UpdateStatusBanner(
     lastCheckedText: String,
     onDownloadAndInstallUpdate: () -> Unit
 ) {
-    val bgColor = when {
-        apkDownloadState is ApkDownloadState.Error -> PastelPeach
-        apkDownloadState is ApkDownloadState.Downloading -> PastelSky
-        apkDownloadState is ApkDownloadState.ReadyToInstall -> PastelMint
-        status is UpdateCheckResult.AppUpdateAvailable -> PastelButter
-        status is UpdateCheckResult.ContentUpdated -> PastelMint
-        status is UpdateCheckResult.UpToDate -> PastelMint
-        status is UpdateCheckResult.Error -> PastelPeach
-        status is UpdateCheckResult.OfflineMode -> PaperWarm
-        else -> PastelSky.copy(alpha = 0.45f)
+    val (bgColor, lipColor) = when {
+        apkDownloadState is ApkDownloadState.Error -> ClayCoralTint to ClayCoralTintLip
+        apkDownloadState is ApkDownloadState.Downloading -> ClaySkyTint to ClaySkyTintLip
+        apkDownloadState is ApkDownloadState.ReadyToInstall -> ClayMintTint to ClayMintTintLip
+        status is UpdateCheckResult.AppUpdateAvailable -> ClaySunnyTint to ClaySunnyTintLip
+        status is UpdateCheckResult.ContentUpdated -> ClayMintTint to ClayMintTintLip
+        status is UpdateCheckResult.UpToDate -> ClayMintTint to ClayMintTintLip
+        status is UpdateCheckResult.Error -> ClayCoralTint to ClayCoralTintLip
+        status is UpdateCheckResult.OfflineMode -> ClayCreamCanvas to ClayCardLip
+        else -> ClaySkyTint to ClaySkyTintLip
     }
 
     Column(
         modifier = Modifier
             .fillMaxWidth()
-            .background(bgColor, RoundedCornerShape(HahoTokens.RadiusMedium))
-            .border(2.dp, InkPurple, RoundedCornerShape(HahoTokens.RadiusMedium))
+            .clayGlassSurface(
+                fillColor = bgColor,
+                lipColor = lipColor,
+                cornerRadius = 18.dp,
+                lipHeight = 3.dp
+            )
             .padding(12.dp),
         verticalArrangement = Arrangement.spacedBy(8.dp)
     ) {
@@ -357,74 +378,34 @@ private fun UpdateStatusBanner(
             when {
                 status is UpdateCheckResult.Checking -> {
                     CircularProgressIndicator(
-                        color = InkPurple,
+                        color = ClayCocoa,
                         strokeWidth = 2.5.dp,
                         modifier = Modifier.size(22.dp)
                     )
                 }
                 apkDownloadState is ApkDownloadState.Downloading -> {
-                    Icon(
-                        imageVector = Icons.Rounded.Download,
-                        contentDescription = null,
-                        tint = InkPurple,
-                        modifier = Modifier.size(24.dp)
-                    )
+                    Icon(Icons.Rounded.Download, contentDescription = null, tint = ClayCocoa, modifier = Modifier.size(24.dp))
                 }
                 apkDownloadState is ApkDownloadState.ReadyToInstall -> {
-                    Icon(
-                        imageVector = Icons.Rounded.InstallMobile,
-                        contentDescription = null,
-                        tint = KomoGreen,
-                        modifier = Modifier.size(24.dp)
-                    )
+                    Icon(Icons.Rounded.InstallMobile, contentDescription = null, tint = ForestTeal, modifier = Modifier.size(24.dp))
                 }
                 apkDownloadState is ApkDownloadState.NeedsInstallPermission -> {
-                    Icon(
-                        imageVector = Icons.Rounded.Security,
-                        contentDescription = null,
-                        tint = KomoOrange,
-                        modifier = Modifier.size(24.dp)
-                    )
+                    Icon(Icons.Rounded.Security, contentDescription = null, tint = KomoOrange, modifier = Modifier.size(24.dp))
                 }
                 apkDownloadState is ApkDownloadState.Error || status is UpdateCheckResult.Error -> {
-                    Icon(
-                        imageVector = Icons.Rounded.Warning,
-                        contentDescription = null,
-                        tint = KomoOrange,
-                        modifier = Modifier.size(24.dp)
-                    )
+                    Icon(Icons.Rounded.Warning, contentDescription = null, tint = KomoOrange, modifier = Modifier.size(24.dp))
                 }
                 status is UpdateCheckResult.AppUpdateAvailable -> {
-                    Icon(
-                        imageVector = Icons.Rounded.SystemUpdateAlt,
-                        contentDescription = null,
-                        tint = KomoOrange,
-                        modifier = Modifier.size(24.dp)
-                    )
+                    Icon(Icons.Rounded.SystemUpdateAlt, contentDescription = null, tint = KomoOrange, modifier = Modifier.size(24.dp))
                 }
                 status is UpdateCheckResult.ContentUpdated || status is UpdateCheckResult.UpToDate -> {
-                    Icon(
-                        imageVector = Icons.Rounded.CheckCircle,
-                        contentDescription = null,
-                        tint = KomoGreen,
-                        modifier = Modifier.size(24.dp)
-                    )
+                    Icon(Icons.Rounded.CheckCircle, contentDescription = null, tint = ForestTeal, modifier = Modifier.size(24.dp))
                 }
                 status is UpdateCheckResult.OfflineMode -> {
-                    Icon(
-                        imageVector = Icons.Rounded.CloudOff,
-                        contentDescription = null,
-                        tint = InkPurpleMuted,
-                        modifier = Modifier.size(24.dp)
-                    )
+                    Icon(Icons.Rounded.CloudOff, contentDescription = null, tint = InkMuted, modifier = Modifier.size(24.dp))
                 }
                 else -> {
-                    Icon(
-                        imageVector = Icons.Rounded.CloudDone,
-                        contentDescription = null,
-                        tint = InkPurple,
-                        modifier = Modifier.size(24.dp)
-                    )
+                    Icon(Icons.Rounded.CloudDone, contentDescription = null, tint = ClayCocoa, modifier = Modifier.size(24.dp))
                 }
             }
 
@@ -483,38 +464,32 @@ private fun UpdateStatusBanner(
                 Text(
                     text = title,
                     style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
-                    color = InkPurple
+                    color = ClayCocoa
                 )
                 Text(
                     text = detail,
                     style = MaterialTheme.typography.bodySmall,
-                    color = InkPurple
+                    color = ClayCocoa.copy(alpha = 0.85f)
                 )
             }
         }
 
         if (apkDownloadState is ApkDownloadState.Downloading) {
             if (apkDownloadState.totalBytes > 0L) {
-                LinearProgressIndicator(
-                    progress = { apkDownloadState.progressFraction },
-                    color = KomoGreen,
-                    trackColor = SurfaceWhite,
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .height(10.dp)
-                        .clip(RoundedCornerShape(999.dp))
-                        .border(1.5.dp, InkPurple, RoundedCornerShape(999.dp))
-                        .testTag("apk_download_progress")
+                ClayGlassProgressBar(
+                    progress = apkDownloadState.progressFraction,
+                    fillColor = ClayMintGreen,
+                    height = 10.dp,
+                    modifier = Modifier.testTag("apk_download_progress")
                 )
             } else {
                 LinearProgressIndicator(
-                    color = KomoGreen,
-                    trackColor = SurfaceWhite,
+                    color = ForestTeal,
+                    trackColor = ClayGlassWhite,
                     modifier = Modifier
                         .fillMaxWidth()
                         .height(10.dp)
                         .clip(RoundedCornerShape(999.dp))
-                        .border(1.5.dp, InkPurple, RoundedCornerShape(999.dp))
                         .testTag("apk_download_progress")
                 )
             }
@@ -533,13 +508,13 @@ private fun UpdateStatusBanner(
                 else ->
                     "Unduh & Pasang v${status.latestVersionName}" to Icons.Rounded.Download
             }
-            HahoButton(
+            ClayGlassButton(
                 text = buttonText,
                 onClick = onDownloadAndInstallUpdate,
-                fillColor = KomoGreen,
-                textColor = InkPurple,
+                fillColor = ClayMintGreen,
+                lipColor = ClayMintLip,
+                textColor = ClayCocoa,
                 leadingIcon = buttonIcon,
-                shadowSize = HahoTokens.ShadowSmall,
                 modifier = Modifier
                     .fillMaxWidth()
                     .testTag("install_in_app_update_button")

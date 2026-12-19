@@ -1,8 +1,8 @@
 package com.example.ui.screens
 
 import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
-import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -20,19 +20,21 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.rememberScrollState
-import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.material.icons.automirrored.rounded.Backspace
 import androidx.compose.material.icons.rounded.LockReset
+import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
-import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -41,26 +43,26 @@ import androidx.compose.ui.unit.dp
 import com.example.R
 import com.example.ui.ParentPinMode
 import com.example.ui.ParentUiState
-import com.example.ui.components.HahoButton
+import com.example.ui.components.ClayGlassButton
+import com.example.ui.components.ClayGlassCard
+import com.example.ui.components.ClayGlassPill
 import com.example.ui.components.HahoIconButton
-import com.example.ui.components.HahoStickerBadge
-import com.example.ui.components.HahoTile
-import com.example.ui.components.PadlockKeyIllustration
-import com.example.ui.components.notebookDotBackground
-import com.example.ui.theme.BorderCool
-import com.example.ui.theme.FeedbackRetryBg
-import com.example.ui.theme.CanvasParent
-import com.example.ui.theme.InkBlack
-import com.example.ui.theme.HahoTokens
-import com.example.ui.theme.InkPurple
-import com.example.ui.theme.InkPurpleMuted
-import com.example.ui.theme.KomoGreen
-import com.example.ui.theme.KomoOrange
-import com.example.ui.theme.PastelButter
-import com.example.ui.theme.PastelMint
-import com.example.ui.theme.PastelPeach
-import com.example.ui.theme.PastelSky
-import com.example.ui.theme.SunYellow
+import com.example.ui.components.clayGlassSurface
+import com.example.ui.theme.ClayCardLip
+import com.example.ui.theme.ClayCocoa
+import com.example.ui.theme.ClayCoralTint
+import com.example.ui.theme.ClayCoralTintLip
+import com.example.ui.theme.ClayCreamCanvas
+import com.example.ui.theme.ClayGlassWhite
+import com.example.ui.theme.ClayMintGreen
+import com.example.ui.theme.ClayMintLip
+import com.example.ui.theme.ClaySkyTint
+import com.example.ui.theme.ClaySkyTintLip
+import com.example.ui.theme.ClaySunnyLip
+import com.example.ui.theme.ClaySunnyTint
+import com.example.ui.theme.ClaySunnyTintLip
+import com.example.ui.theme.ClaySunnyYellow
+import com.example.ui.theme.InkMuted
 import com.example.ui.theme.SurfaceWhite
 
 @Composable
@@ -101,21 +103,21 @@ fun ParentPinGateScreen(
     BoxWithConstraints(
         modifier = modifier
             .fillMaxSize()
-            .background(CanvasParent)
+            .background(ClayCreamCanvas)
             .windowInsetsPadding(WindowInsets.safeDrawing)
-            .padding(20.dp),
+            .padding(horizontal = 16.dp, vertical = 14.dp),
         contentAlignment = Alignment.Center
     ) {
         val isWide = maxWidth >= 680.dp
-        // Short phones (360x640): smaller padlock and keys so all four keypad rows fit without scrolling.
+        // Short phones (360x640): compact lock halo and keys so all four keypad rows fit without scrolling.
         val shortScreen = maxHeight < 680.dp
 
-        HahoTile(
-            fillColor = SurfaceWhite,
-            borderColor = BorderCool,
-            cornerRadius = HahoTokens.RadiusLarge,
-            shadowSize = HahoTokens.ShadowSmall,
-            contentPadding = PaddingValues(24.dp),
+        ClayGlassCard(
+            fillColor = ClayGlassWhite,
+            lipColor = ClayCardLip,
+            cornerRadius = 28.dp,
+            lipHeight = 6.dp,
+            contentPadding = PaddingValues(if (shortScreen) 16.dp else 22.dp),
             modifier = Modifier
                 .widthIn(max = 760.dp)
                 .fillMaxWidth()
@@ -143,7 +145,9 @@ fun ParentPinGateScreen(
                         onBackspace = { if (!pinLocked) onBackspace() },
                         onClear = { if (!pinLocked) onClear() },
                         onSubmitRecoveryAnswer = onSubmitRecoveryAnswer,
-                        modifier = Modifier.weight(0.52f).alpha(if (pinLocked) 0.4f else 1f)
+                        modifier = Modifier
+                            .weight(0.52f)
+                            .alpha(if (pinLocked) 0.4f else 1f)
                     )
                 }
             } else {
@@ -151,7 +155,7 @@ fun ParentPinGateScreen(
                     modifier = Modifier
                         .fillMaxWidth()
                         .verticalScroll(rememberScrollState()),
-                    verticalArrangement = Arrangement.spacedBy(if (shortScreen) 10.dp else 18.dp),
+                    verticalArrangement = Arrangement.spacedBy(if (shortScreen) 8.dp else 16.dp),
                     horizontalAlignment = Alignment.CenterHorizontally
                 ) {
                     PinGateInfoPane(
@@ -163,7 +167,8 @@ fun ParentPinGateScreen(
                             else onExit()
                         },
                         onOpenForgotChallenge = onOpenForgotChallenge,
-                        illustrationSize = if (shortScreen) 48.dp else 92.dp,
+                        illustrationSize = if (shortScreen) 48.dp else 76.dp,
+                        compact = shortScreen,
                         modifier = Modifier.fillMaxWidth()
                     )
                     PinNumericPadPane(
@@ -173,7 +178,10 @@ fun ParentPinGateScreen(
                         onClear = { if (!pinLocked) onClear() },
                         onSubmitRecoveryAnswer = onSubmitRecoveryAnswer,
                         keyVerticalPadding = if (shortScreen) 8.dp else 14.dp,
-                        modifier = Modifier.fillMaxWidth().alpha(if (pinLocked) 0.4f else 1f)
+                        rowSpacing = if (shortScreen) 8.dp else 10.dp,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .alpha(if (pinLocked) 0.4f else 1f)
                     )
                 }
             }
@@ -189,12 +197,13 @@ private fun PinGateInfoPane(
     onBack: () -> Unit,
     onOpenForgotChallenge: () -> Unit,
     modifier: Modifier = Modifier,
-    illustrationSize: Dp = 92.dp
+    illustrationSize: Dp = 76.dp,
+    compact: Boolean = false
 ) {
     Column(
         modifier = modifier,
         horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.spacedBy(12.dp)
+        verticalArrangement = Arrangement.spacedBy(if (compact) 8.dp else 12.dp)
     ) {
         Row(
             modifier = Modifier.fillMaxWidth(),
@@ -205,49 +214,76 @@ private fun PinGateInfoPane(
                 icon = Icons.AutoMirrored.Rounded.ArrowBack,
                 contentDescription = stringResource(R.string.cd_back),
                 onClick = onBack,
-                fillColor = PastelButter,
+                fillColor = ClaySunnyTint,
+                iconTint = ClayCocoa,
                 modifier = Modifier.testTag("parent_pin_back")
             )
-            HahoStickerBadge(text = "Area Orang Tua", fillColor = PastelSky)
+            ClayGlassPill(
+                text = "Area Orang Tua",
+                fillColor = ClaySkyTint,
+                lipColor = ClaySkyTintLip,
+                textColor = ClayCocoa
+            )
         }
 
-        PadlockKeyIllustration(size = illustrationSize)
+        // Soft circular clay halo with 3D clay padlock
+        Box(
+            modifier = Modifier
+                .size(illustrationSize + 14.dp)
+                .clayGlassSurface(
+                    fillColor = ClaySunnyTint,
+                    lipColor = ClaySunnyTintLip,
+                    cornerRadius = 999.dp,
+                    lipHeight = 4.dp
+                )
+                .padding(bottom = 4.dp),
+            contentAlignment = Alignment.Center
+        ) {
+            Image(
+                painter = painterResource(id = R.drawable.clay_ic_lock),
+                contentDescription = null,
+                contentScale = ContentScale.Fit,
+                modifier = Modifier.size(illustrationSize * 0.72f)
+            )
+        }
 
         Text(
             text = titleText,
-            style = MaterialTheme.typography.headlineMedium,
-            color = InkPurple,
+            style = (if (compact) MaterialTheme.typography.titleLarge else MaterialTheme.typography.headlineSmall)
+                .copy(fontWeight = FontWeight.ExtraBold),
+            color = ClayCocoa,
             textAlign = TextAlign.Center
         )
 
         Text(
             text = subtitleText,
-            style = MaterialTheme.typography.bodyMedium,
-            color = InkPurpleMuted,
+            style = MaterialTheme.typography.bodySmall,
+            color = InkMuted,
             textAlign = TextAlign.Center
         )
 
         if (state.pinMode == ParentPinMode.FORGOT_CHALLENGE) {
-            HahoTile(
-                fillColor = PastelButter,
-                cornerRadius = HahoTokens.RadiusMedium,
-                shadowSize = HahoTokens.ShadowSmall,
-                contentPadding = PaddingValues(horizontal = 24.dp, vertical = 12.dp),
+            ClayGlassCard(
+                fillColor = ClaySunnyTint,
+                lipColor = ClaySunnyTintLip,
+                cornerRadius = 20.dp,
+                lipHeight = 4.dp,
+                contentPadding = PaddingValues(horizontal = 24.dp, vertical = 10.dp),
                 modifier = Modifier.testTag("recovery_answer_box")
             ) {
                 Text(
                     text = state.pinInput.ifEmpty { "?" },
-                    style = MaterialTheme.typography.displayMedium,
-                    color = InkPurple
+                    style = MaterialTheme.typography.displaySmall.copy(fontWeight = FontWeight.ExtraBold),
+                    color = ClayCocoa
                 )
             }
         } else {
-            // 4-dot PIN indicator
+            // Soft clay 4-dot PIN indicator
             Row(
                 horizontalArrangement = Arrangement.spacedBy(14.dp),
                 verticalAlignment = Alignment.CenterVertically,
                 modifier = Modifier
-                    .padding(vertical = 4.dp)
+                    .padding(vertical = 2.dp)
                     .testTag("pin_dots_row")
             ) {
                 for (i in 0 until 4) {
@@ -255,25 +291,30 @@ private fun PinGateInfoPane(
                     Box(
                         modifier = Modifier
                             .size(26.dp)
-                            .background(if (filled) SunYellow else SurfaceWhite, CircleShape)
-                            .border(3.dp, InkPurple, CircleShape)
+                            .clayGlassSurface(
+                                fillColor = if (filled) ClaySunnyYellow else ClayCreamCanvas,
+                                lipColor = if (filled) ClaySunnyLip else ClayCardLip,
+                                cornerRadius = 999.dp,
+                                lipHeight = 3.dp
+                            )
                     )
                 }
             }
         }
 
         if (state.pinError != null) {
-            Box(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .background(FeedbackRetryBg, androidx.compose.foundation.shape.RoundedCornerShape(HahoTokens.RadiusSmall))
-                    .border(2.dp, KomoOrange, androidx.compose.foundation.shape.RoundedCornerShape(HahoTokens.RadiusSmall))
-                    .padding(horizontal = 12.dp, vertical = 8.dp)
+            ClayGlassCard(
+                fillColor = ClayCoralTint,
+                lipColor = ClayCoralTintLip,
+                cornerRadius = 16.dp,
+                lipHeight = 3.dp,
+                contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
+                modifier = Modifier.fillMaxWidth()
             ) {
                 Text(
                     text = state.pinError,
                     style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.Bold),
-                    color = InkPurple,
+                    color = ClayCocoa,
                     textAlign = TextAlign.Center,
                     modifier = Modifier.fillMaxWidth()
                 )
@@ -281,13 +322,14 @@ private fun PinGateInfoPane(
         }
 
         if (state.pinMode == ParentPinMode.UNLOCK) {
-            HahoButton(
+            ClayGlassButton(
                 text = "Lupa PIN?",
                 onClick = onOpenForgotChallenge,
-                fillColor = PastelPeach,
+                fillColor = ClayCoralTint,
+                lipColor = ClayCoralTintLip,
+                textColor = ClayCocoa,
                 leadingIcon = Icons.Rounded.LockReset,
-                shadowSize = 2.dp,
-                contentPadding = PaddingValues(horizontal = 16.dp, vertical = 8.dp),
+                height = 48.dp,
                 modifier = Modifier.testTag("parent_forgot_pin_button")
             )
         }
@@ -302,7 +344,8 @@ private fun PinNumericPadPane(
     onClear: () -> Unit,
     onSubmitRecoveryAnswer: () -> Unit,
     modifier: Modifier = Modifier,
-    keyVerticalPadding: Dp = 14.dp
+    keyVerticalPadding: Dp = 14.dp,
+    rowSpacing: Dp = 10.dp
 ) {
     val rows = listOf(
         listOf("1", "2", "3"),
@@ -312,7 +355,7 @@ private fun PinNumericPadPane(
 
     Column(
         modifier = modifier,
-        verticalArrangement = Arrangement.spacedBy(10.dp)
+        verticalArrangement = Arrangement.spacedBy(rowSpacing)
     ) {
         rows.forEach { row ->
             Row(
@@ -320,10 +363,11 @@ private fun PinNumericPadPane(
                 horizontalArrangement = Arrangement.spacedBy(10.dp)
             ) {
                 row.forEach { digit ->
-                    HahoTile(
+                    ClayGlassCard(
                         fillColor = SurfaceWhite,
-                        cornerRadius = HahoTokens.RadiusMedium,
-                        shadowSize = HahoTokens.ShadowSmall,
+                        lipColor = ClayCardLip,
+                        cornerRadius = 18.dp,
+                        lipHeight = 4.dp,
                         contentPadding = PaddingValues(vertical = keyVerticalPadding),
                         onClick = { onAppendDigit(digit) },
                         modifier = Modifier
@@ -332,8 +376,8 @@ private fun PinNumericPadPane(
                     ) {
                         Text(
                             text = digit,
-                            style = MaterialTheme.typography.headlineSmall,
-                            color = InkPurple,
+                            style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
+                            color = ClayCocoa,
                             textAlign = TextAlign.Center,
                             modifier = Modifier.fillMaxWidth()
                         )
@@ -346,10 +390,11 @@ private fun PinNumericPadPane(
             modifier = Modifier.fillMaxWidth(),
             horizontalArrangement = Arrangement.spacedBy(10.dp)
         ) {
-            HahoTile(
-                fillColor = PastelPeach,
-                cornerRadius = HahoTokens.RadiusMedium,
-                shadowSize = HahoTokens.ShadowSmall,
+            ClayGlassCard(
+                fillColor = ClayCoralTint,
+                lipColor = ClayCoralTintLip,
+                cornerRadius = 18.dp,
+                lipHeight = 4.dp,
                 contentPadding = PaddingValues(vertical = keyVerticalPadding),
                 onClick = onClear,
                 modifier = Modifier
@@ -358,16 +403,17 @@ private fun PinNumericPadPane(
             ) {
                 Text(
                     text = "Ulang",
-                    style = MaterialTheme.typography.titleMedium,
-                    color = InkPurple,
+                    style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                    color = ClayCocoa,
                     textAlign = TextAlign.Center,
                     modifier = Modifier.fillMaxWidth()
                 )
             }
-            HahoTile(
+            ClayGlassCard(
                 fillColor = SurfaceWhite,
-                cornerRadius = HahoTokens.RadiusMedium,
-                shadowSize = HahoTokens.ShadowSmall,
+                lipColor = ClayCardLip,
+                cornerRadius = 18.dp,
+                lipHeight = 4.dp,
                 contentPadding = PaddingValues(vertical = keyVerticalPadding),
                 onClick = { onAppendDigit("0") },
                 modifier = Modifier
@@ -376,16 +422,17 @@ private fun PinNumericPadPane(
             ) {
                 Text(
                     text = "0",
-                    style = MaterialTheme.typography.headlineSmall,
-                    color = InkPurple,
+                    style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
+                    color = ClayCocoa,
                     textAlign = TextAlign.Center,
                     modifier = Modifier.fillMaxWidth()
                 )
             }
-            HahoTile(
-                fillColor = PastelButter,
-                cornerRadius = HahoTokens.RadiusMedium,
-                shadowSize = HahoTokens.ShadowSmall,
+            ClayGlassCard(
+                fillColor = ClaySunnyTint,
+                lipColor = ClaySunnyTintLip,
+                cornerRadius = 18.dp,
+                lipHeight = 4.dp,
                 contentPadding = PaddingValues(vertical = keyVerticalPadding),
                 onClick = onBackspace,
                 modifier = Modifier
@@ -393,10 +440,10 @@ private fun PinNumericPadPane(
                     .testTag("pin_key_backspace")
             ) {
                 Box(modifier = Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
-                    androidx.compose.material3.Icon(
+                    Icon(
                         imageVector = Icons.AutoMirrored.Rounded.Backspace,
                         contentDescription = stringResource(R.string.cd_backspace),
-                        tint = InkPurple
+                        tint = ClayCocoa
                     )
                 }
             }
@@ -404,12 +451,13 @@ private fun PinNumericPadPane(
 
         if (state.pinMode == ParentPinMode.FORGOT_CHALLENGE) {
             Spacer(Modifier.height(2.dp))
-            HahoButton(
+            ClayGlassButton(
                 text = "Atur Ulang PIN",
                 onClick = onSubmitRecoveryAnswer,
                 enabled = state.pinInput.isNotEmpty(),
-                fillColor = KomoGreen,
-                textColor = InkPurple,
+                fillColor = ClayMintGreen,
+                lipColor = ClayMintLip,
+                textColor = ClayCocoa,
                 modifier = Modifier
                     .fillMaxWidth()
                     .testTag("recovery_submit_button")

@@ -301,8 +301,10 @@ fun ClayGlassButton(
     textColor: Color = SurfaceWhite,
     modifier: Modifier = Modifier,
     leadingIcon: ImageVector? = null,
+    trailingIcon: ImageVector? = null,
     height: Dp = 56.dp,
-    enabled: Boolean = true
+    enabled: Boolean = true,
+    contentPadding: PaddingValues = PaddingValues(horizontal = 20.dp, vertical = 12.dp)
 ) {
     val interactionSource = remember { MutableInteractionSource() }
     val isPressed by interactionSource.collectIsPressedAsState()
@@ -332,6 +334,10 @@ fun ClayGlassButton(
         label = "clay_btn_press"
     )
 
+    val effectiveFill = if (enabled) fillColor else fillColor.copy(alpha = 0.48f)
+    val effectiveLip = if (enabled) lipColor else lipColor.copy(alpha = 0.45f)
+    val effectiveText = if (enabled) textColor else textColor.copy(alpha = 0.55f)
+
     Box(
         modifier = modifier
             .heightIn(min = height)
@@ -340,8 +346,8 @@ fun ClayGlassButton(
                 this.scaleY = scaleY
             }
             .clayGlassSurface(
-                fillColor = fillColor,
-                lipColor = lipColor,
+                fillColor = effectiveFill,
+                lipColor = effectiveLip,
                 cornerRadius = 999.dp,
                 lipHeight = lipHeight,
                 pressedOffset = pressedOffset,
@@ -359,7 +365,7 @@ fun ClayGlassButton(
                 }
             )
             .padding(top = pressedOffset, bottom = (lipHeight - pressedOffset).coerceAtLeast(0.dp))
-            .padding(horizontal = 20.dp, vertical = 12.dp),
+            .padding(contentPadding),
         contentAlignment = Alignment.Center
     ) {
         Row(
@@ -370,7 +376,7 @@ fun ClayGlassButton(
                 Icon(
                     imageVector = leadingIcon,
                     contentDescription = null,
-                    tint = textColor,
+                    tint = effectiveText,
                     modifier = Modifier.size(22.dp)
                 )
                 Spacer(Modifier.width(8.dp))
@@ -378,10 +384,19 @@ fun ClayGlassButton(
             Text(
                 text = text,
                 style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
-                color = textColor,
+                color = effectiveText,
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis
             )
+            if (trailingIcon != null) {
+                Spacer(Modifier.width(8.dp))
+                Icon(
+                    imageVector = trailingIcon,
+                    contentDescription = null,
+                    tint = effectiveText,
+                    modifier = Modifier.size(22.dp)
+                )
+            }
         }
     }
 }

@@ -160,7 +160,7 @@ data class HomeUiState(
     val subjectProgressMap: Map<SubjectKey, Pair<Int, Int>> = emptyMap(),
     val adventureChapters: List<AdventureChapter> = emptyList(),
     val parentPinHash: String? = null,
-    val paiParentApproved: Boolean = false,
+    val paiParentApproved: Boolean = true,
     val arabicEnabled: Boolean = false,
     val bainaYadaikEnabled: Boolean = false,
     val schoolType: String = SchoolType.UMUM.id,
@@ -444,7 +444,7 @@ class HahoViewModel(
                     else -> AppScreen.HOME
                 }
 
-                val paiApproved = profile?.paiParentApproved ?: false
+                val paiApproved = profile?.paiParentApproved ?: true
                 val autoUpdate = profile?.autoUpdateEnabled ?: true
                 val manifestUrl = profile?.updateManifestUrl.orEmpty()
                     .ifBlank { AppUpdateManager.DEFAULT_MANIFEST_URL }
@@ -833,7 +833,7 @@ class HahoViewModel(
             syncRepo.pushHousehold(
                 userId = currentUserId,
                 displayName = currentUserDisplayName,
-                paiParentApproved = household?.paiParentApproved ?: false,
+                paiParentApproved = household?.paiParentApproved ?: true,
                 activeChildKey = activeChild.cloudKey
             ).onSuccess {
                 _homeState.update { it.copy(cloudSyncStatus = CloudSyncStatus.Synced(System.currentTimeMillis())) }
@@ -2725,7 +2725,7 @@ class HahoViewModel(
     }
 
     fun selectParentTab(tab: Int) {
-        _parentState.update { it.copy(selectedTab = tab.coerceIn(0, 3)) }
+        _parentState.update { it.copy(selectedTab = tab.coerceIn(0, 2)) }
     }
 
     fun startChangeParentPin() {

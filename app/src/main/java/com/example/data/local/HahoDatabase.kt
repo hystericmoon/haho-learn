@@ -25,7 +25,7 @@ data class LearnerProfileEntity(
     val totalStars: Int = 0,
     val totalStickers: Int = 0,
     val parentPinHash: String? = null,
-    val paiParentApproved: Boolean = false,
+    val paiParentApproved: Boolean = true,
     val autoUpdateEnabled: Boolean = true,
     val updateManifestUrl: String = "",
     val contentVersion: Int = 1,

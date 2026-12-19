@@ -186,6 +186,8 @@ class SchoolbagHomeUiTest {
             composeRule.onNodeWithTag("room_today").assertIsDisplayed()
             composeRule.onNodeWithTag("daily_mission_cta").assertIsDisplayed()
             composeRule.onNodeWithTag("today_continue_card").assertIsDisplayed()
+            composeRule.onNodeWithTag("open_adventure_map_pill").assertIsDisplayed()
+            composeRule.onNodeWithTag("open_stickers_pill").assertIsDisplayed()
             dumpPngIfRequested(scenario, "${prefix}-1-today")
 
             // Room 2: Pelajaran
@@ -193,6 +195,7 @@ class SchoolbagHomeUiTest {
             idle()
             composeRule.onNodeWithTag("room_subjects").assertIsDisplayed()
             composeRule.onNodeWithTag("subject_tab_matematika").assertIsDisplayed()
+            composeRule.onNodeWithTag("subject_tab_pai").assertIsDisplayed()
             dumpPngIfRequested(scenario, "${prefix}-2-subjects")
 
             // Room 3: Studio
@@ -224,6 +227,11 @@ class SchoolbagHomeUiTest {
     @Test
     fun schoolbagFourRoomsWorkOnPhone() {
         verifyAllFourRooms("+w390dp-h844dp-port-xhdpi", "phone")
+    }
+
+    @Test
+    fun schoolbagFourRoomsWorkOnTallPhone1080x2340() {
+        verifyAllFourRooms("+w360dp-h780dp-port-xxhdpi", "tallphone")
     }
 
     @Test

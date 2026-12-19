@@ -189,6 +189,7 @@ class CurriculumRepository(
         private const val SYNC_PREFS = "haho_sync_state"
         private const val PENDING_RESET_KEY = "pending_cloud_reset_child_ids"
         private const val PENDING_DELETE_KEY = "pending_cloud_delete_keys"
+        private const val PAI_DEFAULT_ON_MIGRATED_KEY = "pai_default_on_v1"
 
         fun kelasToFase(kelas: Int): String = when (kelas) {
             1, 2 -> "A"
@@ -308,7 +309,7 @@ class CurriculumRepository(
 
     suspend fun loadAllCurriculaForFase(
         fase: String,
-        includePai: Boolean = false,
+        includePai: Boolean = true,
         includeArabic: Boolean = false,
         schoolType: String = SchoolType.UMUM.id,
         includeBainaYadaik: Boolean = false
@@ -337,6 +338,21 @@ class CurriculumRepository(
     suspend fun setPaiParentApproved(approved: Boolean) {
         val current = dao.getProfileOnce() ?: LearnerProfileEntity()
         dao.upsertProfile(current.copy(paiParentApproved = approved))
+        markPaiDefaultMigrationDone()
+    }
+
+    private fun isPaiDefaultMigrationDone(): Boolean = runCatching {
+        context.getSharedPreferences(SYNC_PREFS, Context.MODE_PRIVATE)
+            .getBoolean(PAI_DEFAULT_ON_MIGRATED_KEY, false)
+    }.getOrDefault(false)
+
+    private fun markPaiDefaultMigrationDone() {
+        runCatching {
+            context.getSharedPreferences(SYNC_PREFS, Context.MODE_PRIVATE)
+                .edit()
+                .putBoolean(PAI_DEFAULT_ON_MIGRATED_KEY, true)
+                .apply()
+        }
     }
 
     suspend fun setAutoUpdateEnabled(enabled: Boolean) {
@@ -421,7 +437,14 @@ class CurriculumRepository(
 
     suspend fun ensureDefaultChildProfile(): ChildProfileEntity {
         val existingChildren = dao.getChildProfilesOnce()
-        val household = dao.getProfileOnce() ?: LearnerProfileEntity()
+        var household = dao.getProfileOnce() ?: LearnerProfileEntity()
+        if (!isPaiDefaultMigrationDone()) {
+            if (!household.paiParentApproved) {
+                household = household.copy(paiParentApproved = true)
+                dao.upsertProfile(household)
+            }
+            markPaiDefaultMigrationDone()
+        }
         if (existingChildren.isEmpty()) {
             val seed = ChildProfileEntity(
                 id = 1L,

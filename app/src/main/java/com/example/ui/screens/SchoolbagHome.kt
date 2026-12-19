@@ -664,7 +664,12 @@ internal fun TodayRoom(
             .fillMaxSize()
             .background(ClayCreamCanvas)
             .verticalScroll(rememberScrollState())
-            .padding(horizontal = if (isWide) 28.dp else 14.dp, vertical = if (isWide) 18.dp else 10.dp)
+            .padding(
+                start = if (isWide) 28.dp else 14.dp,
+                end = if (isWide) 28.dp else 14.dp,
+                top = if (isWide) 18.dp else 8.dp,
+                bottom = if (isWide) 18.dp else 12.dp
+            )
             .testTag("room_today"),
         contentAlignment = Alignment.TopCenter
     ) {
@@ -672,7 +677,7 @@ internal fun TodayRoom(
             modifier = Modifier
                 .widthIn(max = 880.dp)
                 .fillMaxWidth(),
-            verticalArrangement = Arrangement.spacedBy(if (isWide) 16.dp else 11.dp)
+            verticalArrangement = Arrangement.spacedBy(if (isWide) 16.dp else 9.dp)
         ) {
             if (isWide) {
                 Row(
@@ -736,7 +741,7 @@ internal fun TodayRoom(
 
             Row(
                 modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(14.dp),
+                horizontalArrangement = Arrangement.spacedBy(if (isWide) 14.dp else 10.dp),
                 verticalAlignment = Alignment.Top
             ) {
                 if (state.adventureChapters.isNotEmpty()) {
@@ -744,9 +749,12 @@ internal fun TodayRoom(
                         ClayGlassCard(
                             fillColor = ClaySkyTint,
                             lipColor = ClaySkyTintLip,
-                            cornerRadius = 26.dp,
-                            lipHeight = 5.dp,
-                            contentPadding = PaddingValues(horizontal = 16.dp, vertical = 14.dp),
+                            cornerRadius = if (isWide) 26.dp else 22.dp,
+                            lipHeight = if (isWide) 5.dp else 4.dp,
+                            contentPadding = PaddingValues(
+                                horizontal = if (isWide) 16.dp else 12.dp,
+                                vertical = if (isWide) 14.dp else 9.dp
+                            ),
                             onClick = onOpenAdventureMap,
                             modifier = Modifier
                                 .fillMaxWidth()
@@ -791,36 +799,42 @@ internal fun TodayRoom(
                                     }
                                 }
                             } else {
-                                Column(
+                                Row(
                                     modifier = Modifier.fillMaxWidth(),
-                                    horizontalAlignment = Alignment.CenterHorizontally,
-                                    verticalArrangement = Arrangement.spacedBy(4.dp)
+                                    verticalAlignment = Alignment.CenterVertically,
+                                    horizontalArrangement = Arrangement.spacedBy(8.dp)
                                 ) {
                                     Image(
                                         painter = painterResource(id = R.drawable.clay_peta_misi),
                                         contentDescription = null,
                                         contentScale = ContentScale.Fit,
-                                        modifier = Modifier.size(width = 72.dp, height = 56.dp)
+                                        modifier = Modifier.size(width = 48.dp, height = 42.dp)
                                     )
-                                    Text(
-                                        text = "Peta Misi",
-                                        style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
-                                        color = ClayCocoa,
-                                        maxLines = 1
-                                    )
-                                    ClayGlassProgressBar(
-                                        progress = mapProgress,
-                                        fillColor = ClayMintGreen,
-                                        trackColor = SurfaceWhite.copy(alpha = 0.72f),
-                                        height = 8.dp,
-                                        modifier = Modifier.fillMaxWidth()
-                                    )
-                                    Text(
-                                        text = "$completedStops / ${allStops.size}",
-                                        style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold),
-                                        color = ClayCocoa.copy(alpha = 0.80f),
-                                        maxLines = 1
-                                    )
+                                    Column(
+                                        modifier = Modifier.weight(1f),
+                                        verticalArrangement = Arrangement.spacedBy(4.dp)
+                                    ) {
+                                        Text(
+                                            text = "Peta Misi",
+                                            style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
+                                            color = ClayCocoa,
+                                            maxLines = 1,
+                                            overflow = TextOverflow.Ellipsis
+                                        )
+                                        ClayGlassProgressBar(
+                                            progress = mapProgress,
+                                            fillColor = ClayMintGreen,
+                                            trackColor = SurfaceWhite.copy(alpha = 0.72f),
+                                            height = 7.dp,
+                                            modifier = Modifier.fillMaxWidth()
+                                        )
+                                        Text(
+                                            text = "$completedStops / ${allStops.size} Pos",
+                                            style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
+                                            color = ClayCocoa.copy(alpha = 0.80f),
+                                            maxLines = 1
+                                        )
+                                    }
                                 }
                             }
                         }
@@ -831,11 +845,16 @@ internal fun TodayRoom(
                     ClayGlassCard(
                         fillColor = ClayCoralTint,
                         lipColor = ClayCoralTintLip,
-                        cornerRadius = 26.dp,
-                        lipHeight = 5.dp,
-                        contentPadding = PaddingValues(horizontal = 16.dp, vertical = 14.dp),
+                        cornerRadius = if (isWide) 26.dp else 22.dp,
+                        lipHeight = if (isWide) 5.dp else 4.dp,
+                        contentPadding = PaddingValues(
+                            horizontal = if (isWide) 16.dp else 12.dp,
+                            vertical = if (isWide) 14.dp else 9.dp
+                        ),
                         onClick = onGoToMyStuff,
-                        modifier = Modifier.fillMaxWidth()
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .testTag("open_stickers_pill")
                     ) {
                         if (isWide) {
                             Row(
@@ -876,36 +895,42 @@ internal fun TodayRoom(
                                 }
                             }
                         } else {
-                            Column(
+                            Row(
                                 modifier = Modifier.fillMaxWidth(),
-                                horizontalAlignment = Alignment.CenterHorizontally,
-                                verticalArrangement = Arrangement.spacedBy(4.dp)
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.spacedBy(8.dp)
                             ) {
                                 Image(
                                     painter = painterResource(id = R.drawable.clay_stikerku),
                                     contentDescription = null,
                                     contentScale = ContentScale.Fit,
-                                    modifier = Modifier.size(width = 78.dp, height = 56.dp)
+                                    modifier = Modifier.size(width = 50.dp, height = 42.dp)
                                 )
-                                Text(
-                                    text = "Stikerku",
-                                    style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
-                                    color = ClayCocoa,
-                                    maxLines = 1
-                                )
-                                ClayGlassProgressBar(
-                                    progress = stickerProgress,
-                                    fillColor = ClaySkyBlue,
-                                    trackColor = SurfaceWhite.copy(alpha = 0.72f),
-                                    height = 8.dp,
-                                    modifier = Modifier.fillMaxWidth()
-                                )
-                                Text(
-                                    text = "$unlockedStickerCount / $totalStickers",
-                                    style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold),
-                                    color = ClayCocoa.copy(alpha = 0.80f),
-                                    maxLines = 1
-                                )
+                                Column(
+                                    modifier = Modifier.weight(1f),
+                                    verticalArrangement = Arrangement.spacedBy(4.dp)
+                                ) {
+                                    Text(
+                                        text = "Stikerku",
+                                        style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
+                                        color = ClayCocoa,
+                                        maxLines = 1,
+                                        overflow = TextOverflow.Ellipsis
+                                    )
+                                    ClayGlassProgressBar(
+                                        progress = stickerProgress,
+                                        fillColor = ClaySkyBlue,
+                                        trackColor = SurfaceWhite.copy(alpha = 0.72f),
+                                        height = 7.dp,
+                                        modifier = Modifier.fillMaxWidth()
+                                    )
+                                    Text(
+                                        text = "$unlockedStickerCount / $totalStickers",
+                                        style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
+                                        color = ClayCocoa.copy(alpha = 0.80f),
+                                        maxLines = 1
+                                    )
+                                }
                             }
                         }
                     }
@@ -981,30 +1006,33 @@ private fun DailyMissionHeroTile(
     ClayGlassCard(
         fillColor = if (done) ClayMintTint else ClaySunnyYellow,
         lipColor = if (done) ClayMintTintLip else ClaySunnyLip,
-        cornerRadius = 28.dp,
-        lipHeight = 7.dp,
-        contentPadding = PaddingValues(if (isWide) 18.dp else 14.dp),
+        cornerRadius = if (isWide) 28.dp else 24.dp,
+        lipHeight = if (isWide) 7.dp else 5.dp,
+        contentPadding = PaddingValues(
+            horizontal = if (isWide) 18.dp else 14.dp,
+            vertical = if (isWide) 18.dp else 11.dp
+        ),
         modifier = modifier.testTag("today_daily_mission_card")
     ) {
         Column(
             modifier = Modifier.fillMaxWidth(),
             horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.spacedBy(if (isWide) 12.dp else 8.dp)
+            verticalArrangement = Arrangement.spacedBy(if (isWide) 12.dp else 6.dp)
         ) {
             // Full-width inset 3D clay ocean sailboat diorama window (matches approved concept!)
             Box(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .height(if (isWide) 188.dp else 132.dp)
+                    .height(if (isWide) 188.dp else 104.dp)
                     .graphicsLayer {
                         translationY = hopY
                         rotationZ = hopTilt
                         scaleX = hopScale
                         scaleY = hopScale
                     }
-                    .clip(RoundedCornerShape(20.dp))
+                    .clip(RoundedCornerShape(18.dp))
                     .background(Color(0xFFCBE7FA))
-                    .border(2.dp, ClayGlassRim, RoundedCornerShape(20.dp))
+                    .border(2.dp, ClayGlassRim, RoundedCornerShape(18.dp))
                     .clickable(
                         interactionSource = remember { MutableInteractionSource() },
                         indication = null
@@ -1031,7 +1059,7 @@ private fun DailyMissionHeroTile(
                     Row(
                         modifier = Modifier
                             .align(Alignment.TopStart)
-                            .padding(10.dp),
+                            .padding(8.dp),
                         horizontalArrangement = Arrangement.spacedBy(6.dp)
                     ) {
                         if (done) {
@@ -1058,7 +1086,7 @@ private fun DailyMissionHeroTile(
 
             Text(
                 text = "Misi Harian",
-                style = MaterialTheme.typography.headlineMedium.copy(fontWeight = FontWeight.ExtraBold),
+                style = (if (isWide) MaterialTheme.typography.headlineMedium else MaterialTheme.typography.titleLarge).copy(fontWeight = FontWeight.ExtraBold),
                 color = ClayCocoa,
                 textAlign = TextAlign.Center
             )
@@ -1069,10 +1097,10 @@ private fun DailyMissionHeroTile(
                 } else {
                     "6 soal seru siap dimainkan!"
                 },
-                style = MaterialTheme.typography.bodyLarge.copy(fontWeight = FontWeight.SemiBold),
+                style = (if (isWide) MaterialTheme.typography.bodyLarge else MaterialTheme.typography.bodyMedium).copy(fontWeight = FontWeight.SemiBold),
                 color = ClayCocoa.copy(alpha = 0.85f),
                 textAlign = TextAlign.Center,
-                maxLines = 2,
+                maxLines = 1,
                 overflow = TextOverflow.Ellipsis
             )
 
@@ -1082,7 +1110,7 @@ private fun DailyMissionHeroTile(
                 fillColor = ClayCocoa,
                 lipColor = ClayCocoaLip,
                 textColor = SurfaceWhite,
-                height = if (isWide) 56.dp else 50.dp,
+                height = if (isWide) 56.dp else 48.dp,
                 modifier = Modifier
                     .fillMaxWidth()
                     .testTag("daily_mission_cta")
@@ -1173,15 +1201,15 @@ private fun ContinueLearningTile(
         ClayGlassCard(
             fillColor = ClayGlassWhite,
             lipColor = ClayCardLip,
-            cornerRadius = 28.dp,
-            lipHeight = 7.dp,
+            cornerRadius = if (isWide) 28.dp else 24.dp,
+            lipHeight = if (isWide) 7.dp else 5.dp,
             topBandColor = ClaySkyBlue,
-            topBandHeight = if (isWide) 28.dp else 20.dp,
+            topBandHeight = if (isWide) 28.dp else 14.dp,
             contentPadding = PaddingValues(
-                start = if (isWide) 22.dp else 16.dp,
-                end = if (isWide) 22.dp else 16.dp,
-                top = if (isWide) 42.dp else 30.dp,
-                bottom = if (isWide) 20.dp else 14.dp
+                start = if (isWide) 22.dp else 14.dp,
+                end = if (isWide) 22.dp else 14.dp,
+                top = if (isWide) 42.dp else 22.dp,
+                bottom = if (isWide) 20.dp else 11.dp
             ),
             modifier = Modifier
                 .fillMaxWidth()
@@ -1189,17 +1217,17 @@ private fun ContinueLearningTile(
         ) {
             Column(
                 modifier = Modifier.fillMaxWidth(),
-                verticalArrangement = Arrangement.spacedBy(if (isWide) 14.dp else 9.dp)
+                verticalArrangement = Arrangement.spacedBy(if (isWide) 14.dp else 6.dp)
             ) {
                 // Header row inside card matching approved concept
                 Box(modifier = Modifier.fillMaxWidth()) {
                     Text(
                         text = "Lanjut Belajar",
-                        style = (if (isWide) MaterialTheme.typography.headlineSmall else MaterialTheme.typography.titleLarge).copy(fontWeight = FontWeight.ExtraBold),
+                        style = (if (isWide) MaterialTheme.typography.headlineSmall else MaterialTheme.typography.titleMedium).copy(fontWeight = FontWeight.ExtraBold),
                         color = ClayCocoa,
                         modifier = Modifier
                             .align(Alignment.CenterStart)
-                            .padding(end = 92.dp)
+                            .padding(end = if (isWide) 92.dp else 74.dp)
                     )
                 }
 
@@ -1208,23 +1236,23 @@ private fun ContinueLearningTile(
                 if (firstPinned != null) {
                     ClayGlassPill(
                         text = "Persiapan Ulangan",
-                        fillColor = ClaySkyBlue,
-                        lipColor = ClaySkyLip,
-                        textColor = SurfaceWhite,
+                        fillColor = ClaySkyTint,
+                        lipColor = ClaySkyTintLip,
+                        textColor = ClayCocoa,
                         icon = Icons.Rounded.Bookmark,
-                        iconTint = SurfaceWhite
+                        iconTint = ClayCocoa
                     )
                     Text(
                         text = firstPinned.topic.title,
-                        style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
+                        style = (if (isWide) MaterialTheme.typography.titleLarge else MaterialTheme.typography.titleMedium).copy(fontWeight = FontWeight.ExtraBold),
                         color = ClayCocoa,
-                        maxLines = 2,
+                        maxLines = if (isWide) 2 else 1,
                         overflow = TextOverflow.Ellipsis
                     )
                     ClayGlassProgressBar(
                         progress = 0.45f,
                         fillColor = ClayMintGreen,
-                        height = if (isWide) 14.dp else 11.dp,
+                        height = if (isWide) 14.dp else 9.dp,
                         modifier = Modifier.fillMaxWidth()
                     )
                     if (isWide) Spacer(Modifier.height(14.dp))
@@ -1233,28 +1261,28 @@ private fun ContinueLearningTile(
                         onClick = { onLaunchPinnedTopic(firstPinned) },
                         fillColor = ClayCoralPink,
                         lipColor = ClayCoralLip,
-                        textColor = SurfaceWhite,
+                        textColor = ClayCocoa,
                         height = if (isWide) 56.dp else 48.dp,
                         modifier = Modifier.fillMaxWidth()
                     )
                 } else if (activeStop != null) {
                     ClayGlassPill(
                         text = activeStop.subject.displayLabelFor(state.activeFase),
-                        fillColor = ClaySkyBlue,
-                        lipColor = ClaySkyLip,
-                        textColor = SurfaceWhite
+                        fillColor = ClaySkyTint,
+                        lipColor = ClaySkyTintLip,
+                        textColor = ClayCocoa
                     )
                     Text(
                         text = activeStop.topic.title,
-                        style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
+                        style = (if (isWide) MaterialTheme.typography.titleLarge else MaterialTheme.typography.titleMedium).copy(fontWeight = FontWeight.ExtraBold),
                         color = ClayCocoa,
-                        maxLines = 2,
+                        maxLines = if (isWide) 2 else 1,
                         overflow = TextOverflow.Ellipsis
                     )
                     ClayGlassProgressBar(
                         progress = stopProgress,
                         fillColor = ClayMintGreen,
-                        height = if (isWide) 14.dp else 11.dp,
+                        height = if (isWide) 14.dp else 9.dp,
                         modifier = Modifier.fillMaxWidth()
                     )
                     if (isWide) Spacer(Modifier.height(28.dp))
@@ -1263,7 +1291,7 @@ private fun ContinueLearningTile(
                         onClick = { onStartAdventureStop(activeStop) },
                         fillColor = ClayCoralPink,
                         lipColor = ClayCoralLip,
-                        textColor = SurfaceWhite,
+                        textColor = ClayCocoa,
                         height = if (isWide) 56.dp else 48.dp,
                         modifier = Modifier
                             .fillMaxWidth()
@@ -1294,7 +1322,7 @@ private fun ContinueLearningTile(
                 .align(Alignment.TopEnd)
                 .padding(end = 10.dp)
                 .offset(y = (-6).dp)
-                .size(width = if (isWide) 114.dp else 90.dp, height = if (isWide) 96.dp else 76.dp)
+                .size(width = if (isWide) 114.dp else 76.dp, height = if (isWide) 96.dp else 62.dp)
         )
     }
 }
@@ -1424,13 +1452,13 @@ internal fun SubjectsGridRoom(
     }
 }
 
-private data class SubjectClayPalette(
+internal data class SubjectClayPalette(
     val fill: Color,
     val lip: Color,
     val bar: Color
 )
 
-private fun subjectClayPalette(subject: SubjectKey): SubjectClayPalette = when (subject) {
+internal fun subjectClayPalette(subject: SubjectKey): SubjectClayPalette = when (subject) {
     SubjectKey.MATEMATIKA -> SubjectClayPalette(ClaySkyTint, ClaySkyTintLip, ClaySkyBlue)
     SubjectKey.BINDONESIA -> SubjectClayPalette(ClayCoralTint, ClayCoralTintLip, ClayCoralPink)
     SubjectKey.IPAS -> SubjectClayPalette(ClayMintTint, ClayMintTintLip, ClayMintGreen)
@@ -1443,7 +1471,7 @@ private fun subjectClayPalette(subject: SubjectKey): SubjectClayPalette = when (
 }
 
 @androidx.annotation.DrawableRes
-private fun subjectClayIconRes(subject: SubjectKey): Int = when (subject) {
+internal fun subjectClayIconRes(subject: SubjectKey): Int = when (subject) {
     SubjectKey.MATEMATIKA -> R.drawable.clay_subj_math
     SubjectKey.BINDONESIA -> R.drawable.clay_subj_bindo
     SubjectKey.IPAS -> R.drawable.clay_subj_ipas
@@ -1796,6 +1824,8 @@ internal fun SubjectTopicDetailHeader(
     accentColor: Color,
     onAccentColor: Color,
     onBackToSubjects: () -> Unit,
+    @androidx.annotation.DrawableRes clayIconRes: Int? = null,
+    lipColor: Color = ClayCardLip,
     modifier: Modifier = Modifier
 ) {
     Row(
@@ -1809,14 +1839,37 @@ internal fun SubjectTopicDetailHeader(
             icon = Icons.AutoMirrored.Rounded.ArrowBack,
             contentDescription = "Kembali ke daftar pelajaran",
             onClick = onBackToSubjects,
-            fillColor = InkBlack,
+            fillColor = ClayCocoa,
             iconTint = SurfaceWhite,
             modifier = Modifier.testTag("subject_detail_back")
         )
-        HahoStickerBadge(
-            text = subjectTitle,
-            fillColor = accentColor,
-            textColor = onAccentColor
-        )
+        Row(
+            modifier = Modifier
+                .clayGlassSurface(
+                    fillColor = accentColor,
+                    lipColor = lipColor,
+                    cornerRadius = 999.dp,
+                    lipHeight = 3.dp
+                )
+                .padding(horizontal = 14.dp, vertical = 8.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(8.dp)
+        ) {
+            if (clayIconRes != null) {
+                Image(
+                    painter = painterResource(id = clayIconRes),
+                    contentDescription = null,
+                    contentScale = ContentScale.Fit,
+                    modifier = Modifier.size(26.dp)
+                )
+            }
+            Text(
+                text = subjectTitle,
+                style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                color = onAccentColor,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis
+            )
+        }
     }
 }

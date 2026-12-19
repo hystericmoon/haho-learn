@@ -502,7 +502,7 @@ class CloudSyncRepository(
         val householdResult = pushHousehold(
             userId = userId,
             displayName = displayName,
-            paiParentApproved = household?.paiParentApproved ?: false,
+            paiParentApproved = household?.paiParentApproved ?: true,
             activeChildKey = children.firstOrNull { it.id == household?.activeChildId }?.cloudKey
                 ?: children.firstOrNull()?.cloudKey
                 ?: return Result.success(Unit)
