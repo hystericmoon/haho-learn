@@ -1,26 +1,49 @@
 package com.example
 
 import android.content.Context
+import android.os.Looper
+import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.junit4.createEmptyComposeRule
+import androidx.compose.ui.test.onNodeWithTag
+import androidx.compose.ui.test.performClick
+import androidx.test.core.app.ActivityScenario
 import androidx.test.core.app.ApplicationProvider
 import com.example.data.CurriculumRepository
 import com.example.data.local.HahoDatabase
 import kotlinx.coroutines.test.runTest
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
+import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
 
 @RunWith(RobolectricTestRunner::class)
 @Config(sdk = [36])
 class ExampleRobolectricTest {
 
+    @get:Rule
+    val composeRule = createEmptyComposeRule()
+
     @Test
     fun `app name is Haho Learn`() {
         val context = ApplicationProvider.getApplicationContext<Context>()
         val appName = context.getString(R.string.app_name)
         assertEquals("Haho Learn", appName)
+    }
+
+    @Test
+    fun `MainActivity opens cleanly without google-services json`() {
+        ActivityScenario.launch(MainActivity::class.java).use {
+            shadowOf(Looper.getMainLooper()).idle()
+            composeRule.waitForIdle()
+            composeRule.onNodeWithTag("continue_without_login_button").assertIsDisplayed()
+            composeRule.onNodeWithTag("continue_without_login_button").performClick()
+            shadowOf(Looper.getMainLooper()).idle()
+            composeRule.waitForIdle()
+        }
     }
 
     @Test

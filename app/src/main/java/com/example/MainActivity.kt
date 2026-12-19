@@ -53,6 +53,7 @@ import com.example.ui.AppScreen
 import com.example.ui.HahoViewModel
 import com.example.ui.auth.AuthScreen
 import com.example.ui.auth.authStateFlow
+import com.example.ui.auth.safeFirebaseAuthOrNull
 import com.example.ui.auth.signOutGoogleAccount
 import com.example.ui.components.HahoButton
 import com.example.ui.components.KomoMascot
@@ -79,10 +80,7 @@ import com.example.ui.theme.InkPurple
 import com.example.ui.theme.KomoGreen
 import com.example.ui.theme.PastelMint
 import com.example.ui.theme.SurfaceWhite
-import com.google.firebase.Firebase
-import com.google.firebase.FirebaseApp
 import com.google.firebase.auth.FirebaseAuth
-import com.google.firebase.auth.auth
 import com.google.firebase.firestore.FirebaseFirestore
 import kotlinx.coroutines.flow.flowOf
 import java.io.File
@@ -90,7 +88,7 @@ import java.io.File
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        configureAppCheck(this)
+        configureAppCheck(this, intent)
         enableEdgeToEdge()
         setContent {
             HahoLearnTheme {
@@ -103,8 +101,8 @@ class MainActivity : ComponentActivity() {
 @Composable
 fun AppNavigation(auth: FirebaseAuth? = null) {
     val context = LocalContext.current
-    val resolvedAuth = remember(auth, context) {
-        auth ?: if (FirebaseApp.getApps(context).isNotEmpty()) Firebase.auth else null
+    val resolvedAuth = remember(context, auth) {
+        auth ?: safeFirebaseAuthOrNull(context)
     }
     val authPrefs = remember(context) {
         context.applicationContext.getSharedPreferences("haho_auth_prefs", Context.MODE_PRIVATE)
@@ -112,8 +110,8 @@ fun AppNavigation(auth: FirebaseAuth? = null) {
     val currentUser by remember(resolvedAuth) {
         resolvedAuth?.authStateFlow() ?: flowOf(null)
     }.collectAsStateWithLifecycle(initialValue = resolvedAuth?.currentUser)
-    var guestModeEnabled by remember(resolvedAuth) {
-        mutableStateOf(resolvedAuth == null || authPrefs.getBoolean("guest_mode_enabled", false))
+    var guestModeEnabled by remember {
+        mutableStateOf(authPrefs.getBoolean("guest_mode_enabled", false))
     }
     var showAuthFromGuest by remember { mutableStateOf(false) }
 
@@ -199,8 +197,12 @@ fun HahoLearnApp(
                 val roomDb = HahoDatabase.getInstance(app)
                 val curriculumRepo = CurriculumRepository(app, roomDb.hahoDao())
                 val cloudSyncRepo = if (currentUserId.isNotBlank()) {
-                    val databaseId = app.getString(R.string.firestore_database_id)
-                    CloudSyncRepository(FirebaseFirestore.getInstance(databaseId))
+                    try {
+                        val databaseId = app.getString(R.string.firestore_database_id)
+                        CloudSyncRepository(FirebaseFirestore.getInstance(databaseId))
+                    } catch (_: Exception) {
+                        null
+                    }
                 } else {
                     null
                 }
