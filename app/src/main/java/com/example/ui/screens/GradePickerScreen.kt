@@ -1,6 +1,8 @@
 package com.example.ui.screens
 
 import androidx.activity.compose.BackHandler
+import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
@@ -13,8 +15,11 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
@@ -28,52 +33,57 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.example.R
+import com.example.ui.components.ClayGlassCard
+import com.example.ui.components.ClayGlassPill
 import com.example.ui.components.HahoIconButton
-import com.example.ui.components.HahoStickerBadge
-import com.example.ui.components.HahoTile
-import com.example.ui.components.KomoMascot
 import com.example.ui.components.HahoLayout
-import com.example.ui.components.KomoPose
-import com.example.ui.components.crayonTextureOverlay
 import com.example.ui.components.hahoLayout
 import com.example.ui.components.hahoUseSplit
-import com.example.ui.components.notebookDotBackground
-import com.example.ui.theme.AquaPrimary
-import com.example.ui.theme.ChartreuseLime
-import com.example.ui.theme.HahoTokens
-import com.example.ui.theme.InkBlack
-import com.example.ui.theme.InkNavy
-import com.example.ui.theme.InkPurple
-import com.example.ui.theme.InkPurpleMuted
-import com.example.ui.theme.MarigoldAmber
-import com.example.ui.theme.PastelButter
-import com.example.ui.theme.PastelMint
-import com.example.ui.theme.PeriwinkleBlue
-import com.example.ui.theme.SunYellow
-import com.example.ui.theme.SunnyYellow
+import com.example.ui.theme.ClayAmberTint
+import com.example.ui.theme.ClayAmberTintLip
+import com.example.ui.theme.ClayCardLip
+import com.example.ui.theme.ClayCocoa
+import com.example.ui.theme.ClayCocoaLip
+import com.example.ui.theme.ClayCoralTint
+import com.example.ui.theme.ClayCoralTintLip
+import com.example.ui.theme.ClayCreamCanvas
+import com.example.ui.theme.ClayGlassWhite
+import com.example.ui.theme.ClayLavenderTint
+import com.example.ui.theme.ClayLavenderTintLip
+import com.example.ui.theme.ClayMintGreen
+import com.example.ui.theme.ClayMintTint
+import com.example.ui.theme.ClayMintTintLip
+import com.example.ui.theme.ClaySkyTint
+import com.example.ui.theme.ClaySkyTintLip
+import com.example.ui.theme.ClaySunnyLip
+import com.example.ui.theme.ClaySunnyTint
+import com.example.ui.theme.ClaySunnyTintLip
+import com.example.ui.theme.ClaySunnyYellow
 import com.example.ui.theme.SurfaceWhite
-import com.example.ui.theme.TerracottaCoral
 
 private data class GradeOption(
     val kelas: Int,
     val fase: String,
     val subtitle: String,
-    val color: Color,
-    val onColor: Color
+    val fill: Color,
+    val lip: Color
 )
 
 private val GRADE_OPTIONS = listOf(
-    GradeOption(1, "Fase A", "Berhitung & penjumlahan sampai 20", AquaPrimary, InkNavy),
-    GradeOption(2, "Fase A", "Pecahan sederhana, jam & uang", SunnyYellow, InkNavy),
-    GradeOption(3, "Fase B", "Hitung bersusun & perkalian", PeriwinkleBlue, SurfaceWhite),
-    GradeOption(4, "Fase B", "Pecahan, sudut & membaca data", TerracottaCoral, SurfaceWhite),
-    GradeOption(5, "Fase C", "KPK, FPB & luas bangun datar", ChartreuseLime, InkNavy),
-    GradeOption(6, "Fase C", "Rasio, volume & peluang", MarigoldAmber, InkNavy)
+    GradeOption(1, "Fase A", "Berhitung & penjumlahan sampai 20", ClaySkyTint, ClaySkyTintLip),
+    GradeOption(2, "Fase A", "Pecahan sederhana, jam & uang", ClaySunnyTint, ClaySunnyTintLip),
+    GradeOption(3, "Fase B", "Hitung bersusun & perkalian", ClayLavenderTint, ClayLavenderTintLip),
+    GradeOption(4, "Fase B", "Pecahan, sudut & membaca data", ClayCoralTint, ClayCoralTintLip),
+    GradeOption(5, "Fase C", "KPK, FPB & luas bangun datar", ClayMintTint, ClayMintTintLip),
+    GradeOption(6, "Fase C", "Rasio, volume & peluang", ClayAmberTint, ClayAmberTintLip)
 )
 
 @Composable
@@ -91,7 +101,7 @@ fun GradePickerScreen(
     BoxWithConstraints(
         modifier = modifier
             .fillMaxSize()
-            .notebookDotBackground(ruledLines = true, showMarginRule = true)
+            .background(ClayCreamCanvas)
             .windowInsetsPadding(WindowInsets.safeDrawing)
             .padding(20.dp)
     ) {
@@ -171,11 +181,12 @@ private fun WelcomeHeroCard(
     onCancel: () -> Unit,
     modifier: Modifier = Modifier
 ) {
-    HahoTile(
-        fillColor = SurfaceWhite,
-        cornerRadius = HahoTokens.RadiusLarge,
-        shadowSize = HahoTokens.ShadowLarge,
-        contentPadding = PaddingValues(if (compact) 16.dp else 24.dp),
+    ClayGlassCard(
+        fillColor = ClayGlassWhite,
+        lipColor = ClayCardLip,
+        cornerRadius = 30.dp,
+        lipHeight = 7.dp,
+        contentPadding = PaddingValues(if (compact) 18.dp else 26.dp),
         modifier = modifier
     ) {
         Column(
@@ -193,38 +204,53 @@ private fun WelcomeHeroCard(
                         icon = Icons.AutoMirrored.Rounded.ArrowBack,
                         contentDescription = stringResource(R.string.cd_back),
                         onClick = onCancel,
-                        fillColor = InkBlack,
+                        fillColor = ClayCocoa,
                         iconTint = SurfaceWhite,
                         modifier = Modifier.testTag("grade_picker_back")
                     )
                 } else {
                     Spacer(Modifier.height(1.dp))
                 }
-                HahoStickerBadge(
+                ClayGlassPill(
                     text = "Kurikulum Merdeka · Tanpa Internet",
-                    fillColor = ChartreuseLime,
-                    icon = Icons.Rounded.AutoAwesome
+                    fillColor = ClayMintTint,
+                    lipColor = ClayMintTintLip,
+                    textColor = ClayCocoa,
+                    icon = Icons.Rounded.AutoAwesome,
+                    iconTint = ClayMintGreen
                 )
             }
 
-            KomoMascot(
-                pose = KomoPose.WAVING,
-                size = if (compact) 92.dp else 132.dp,
-                animate = true,
-                contentDesc = stringResource(R.string.cd_komo_mascot)
+            Image(
+                painter = painterResource(id = R.drawable.clay_haho_logo),
+                contentDescription = "Haho Learn",
+                contentScale = ContentScale.Fit,
+                modifier = Modifier
+                    .widthIn(max = if (compact) 168.dp else 210.dp)
+                    .fillMaxWidth()
+                    .heightIn(max = if (compact) 90.dp else 112.dp)
+            )
+
+            Image(
+                painter = painterResource(id = R.drawable.clay_buddy_komo),
+                contentDescription = stringResource(R.string.cd_komo_mascot),
+                contentScale = ContentScale.Fit,
+                modifier = Modifier.size(if (compact) 74.dp else 104.dp)
             )
 
             Text(
                 text = stringResource(R.string.welcome_title),
-                style = if (compact) MaterialTheme.typography.titleLarge else MaterialTheme.typography.headlineMedium,
-                color = InkPurple,
+                style = (if (compact) MaterialTheme.typography.titleLarge else MaterialTheme.typography.headlineMedium).copy(
+                    fontWeight = FontWeight.ExtraBold
+                ),
+                color = ClayCocoa,
                 textAlign = TextAlign.Center
             )
 
             Text(
                 text = stringResource(R.string.welcome_subtitle),
                 style = MaterialTheme.typography.bodyMedium,
-                color = InkPurpleMuted,
+                color = ClayCocoa.copy(alpha = 0.75f),
                 textAlign = TextAlign.Center
             )
         }
@@ -253,17 +279,16 @@ private fun GradeGrid(
             ) {
                 rowItems.forEach { option ->
                     val isSelected = currentKelas == option.kelas
-                    HahoTile(
-                        fillColor = option.color,
-                        borderColor = if (isSelected) InkBlack else InkNavy.copy(alpha = 0.28f),
-                        cornerRadius = HahoTokens.RadiusLarge,
-                        shadowSize = if (isSelected) HahoTokens.ShadowMedium else HahoTokens.ShadowSmall,
+                    ClayGlassCard(
+                        fillColor = option.fill,
+                        lipColor = if (isSelected) ClaySunnyLip else option.lip,
+                        cornerRadius = 26.dp,
+                        lipHeight = if (isSelected) 7.dp else 5.dp,
                         contentPadding = PaddingValues(16.dp),
                         onClick = { onSelectKelas(option.kelas) },
                         modifier = Modifier
                             .weight(1f)
                             .then(if (large) Modifier.fillMaxHeight() else Modifier)
-                            .crayonTextureOverlay(alpha = 0.16f)
                             .testTag("grade_tile_${option.kelas}")
                     ) {
                         Column(
@@ -271,22 +296,25 @@ private fun GradeGrid(
                             horizontalAlignment = Alignment.CenterHorizontally,
                             verticalArrangement = if (large) Arrangement.spacedBy(8.dp, Alignment.CenterVertically) else Arrangement.spacedBy(6.dp)
                         ) {
-                            HahoStickerBadge(
+                            ClayGlassPill(
                                 text = option.fase,
-                                fillColor = if (isSelected) InkBlack else SurfaceWhite,
+                                fillColor = if (isSelected) ClayCocoa else ClayGlassWhite,
+                                lipColor = if (isSelected) ClayCocoaLip else ClayCardLip,
+                                textColor = if (isSelected) SurfaceWhite else ClayCocoa,
                                 icon = Icons.Rounded.School,
-                                iconTint = if (isSelected) SurfaceWhite else InkNavy,
-                                textColor = if (isSelected) SurfaceWhite else InkNavy
+                                iconTint = if (isSelected) ClaySunnyYellow else ClayCocoa
                             )
                             Text(
                                 text = "Kelas ${option.kelas}",
-                                style = if (large) MaterialTheme.typography.headlineLarge else MaterialTheme.typography.headlineMedium,
-                                color = option.onColor
+                                style = (if (large) MaterialTheme.typography.headlineLarge else MaterialTheme.typography.headlineMedium).copy(
+                                    fontWeight = FontWeight.ExtraBold
+                                ),
+                                color = ClayCocoa
                             )
                             Text(
                                 text = option.subtitle,
                                 style = if (large) MaterialTheme.typography.bodyLarge else MaterialTheme.typography.bodyMedium,
-                                color = option.onColor.copy(alpha = 0.92f),
+                                color = ClayCocoa.copy(alpha = 0.80f),
                                 textAlign = TextAlign.Center,
                                 maxLines = if (large) 3 else 2
                             )

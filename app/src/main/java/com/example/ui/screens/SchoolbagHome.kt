@@ -127,6 +127,8 @@ import com.example.ui.components.isReducedMotionEnabled
 import com.example.ui.theme.AquaDeep
 import com.example.ui.theme.BorderWarm
 import com.example.ui.theme.CanvasCream
+import com.example.ui.theme.ClayAmberTint
+import com.example.ui.theme.ClayAmberTintLip
 import com.example.ui.theme.ClayCardLip
 import com.example.ui.theme.ClayCocoa
 import com.example.ui.theme.ClayCocoaLip
@@ -137,17 +139,27 @@ import com.example.ui.theme.ClayCoralTintLip
 import com.example.ui.theme.ClayCreamCanvas
 import com.example.ui.theme.ClayGlassBar
 import com.example.ui.theme.ClayGlassRim
+import com.example.ui.theme.ClayGlassRimSoft
 import com.example.ui.theme.ClayGlassWhite
+import com.example.ui.theme.ClayLavenderTint
+import com.example.ui.theme.ClayLavenderTintLip
 import com.example.ui.theme.ClayMintGreen
 import com.example.ui.theme.ClayMintLip
 import com.example.ui.theme.ClayMintTint
 import com.example.ui.theme.ClayMintTintLip
+import com.example.ui.theme.ClayPeachTint
+import com.example.ui.theme.ClayPeachTintLip
 import com.example.ui.theme.ClaySkyBlue
 import com.example.ui.theme.ClaySkyLip
 import com.example.ui.theme.ClaySkyTint
 import com.example.ui.theme.ClaySkyTintLip
 import com.example.ui.theme.ClaySunnyLip
+import com.example.ui.theme.ClaySunnyTint
+import com.example.ui.theme.ClaySunnyTintLip
 import com.example.ui.theme.ClaySunnyYellow
+import com.example.ui.theme.ClayTealTint
+import com.example.ui.theme.ClayTealTintLip
+import com.example.ui.theme.ForestTeal
 import com.example.ui.theme.HahoTokens
 import kotlinx.coroutines.delay
 import com.example.ui.theme.InkBlack
@@ -456,23 +468,16 @@ internal fun SchoolbagSideRail(
             verticalArrangement = Arrangement.spacedBy(12.dp),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
-            // Compact stacked brand mark matching the approved tablet concept
-            Column(
-                horizontalAlignment = Alignment.CenterHorizontally,
-                modifier = Modifier.padding(top = 2.dp, bottom = 6.dp)
-            ) {
-                Text(
-                    text = "Haho",
-                    style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
-                    color = ClayCocoa,
-                    lineHeight = MaterialTheme.typography.titleLarge.lineHeight
-                )
-                Text(
-                    text = "Learn",
-                    style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
-                    color = ClayCocoa
-                )
-            }
+            // Official 3D Clay Haho Learn logo matching Login, Splash & Grade Picker
+            Image(
+                painter = painterResource(id = R.drawable.clay_haho_logo),
+                contentDescription = "Haho Learn",
+                contentScale = ContentScale.Fit,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .padding(horizontal = 4.dp, vertical = 2.dp)
+                    .height(48.dp)
+            )
             SchoolbagRoom.entries.forEach { room ->
                 ClayNavTab(
                     room = room,
@@ -1295,7 +1300,7 @@ private fun ContinueLearningTile(
 }
 
 /**
- * ROOM 2: "Pelajaran" — Icon-first Visual Subject Grid (zero 2-line subtitles!).
+ * ROOM 2: "Pelajaran" — Puffy 3D Clay + Glass Subject Grid matching approved tablet concept.
  */
 @Composable
 internal fun SubjectsGridRoom(
@@ -1308,7 +1313,7 @@ internal fun SubjectsGridRoom(
     Column(
         modifier = modifier
             .fillMaxSize()
-            .padding(horizontal = if (isWide) 24.dp else 14.dp, vertical = 14.dp)
+            .padding(horizontal = if (isWide) 28.dp else 14.dp, vertical = 14.dp)
             .testTag("room_subjects"),
         verticalArrangement = Arrangement.spacedBy(14.dp)
     ) {
@@ -1317,22 +1322,37 @@ internal fun SubjectsGridRoom(
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.SpaceBetween
         ) {
-            Text(
-                text = "Pelajaran",
-                style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
-                color = InkNavy
-            )
-            HahoStickerBadge(
+            Column(
+                modifier = Modifier.weight(1f),
+                verticalArrangement = Arrangement.spacedBy(2.dp)
+            ) {
+                Text(
+                    text = "Pelajaran",
+                    style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
+                    color = ClayCocoa
+                )
+                Text(
+                    text = if (isWide) "Pilih pelajaran yang mau dipelajari" else "Pilih pelajaranmu",
+                    style = MaterialTheme.typography.bodySmall,
+                    color = ClayCocoa.copy(alpha = 0.72f),
+                    maxLines = 2,
+                    overflow = TextOverflow.Ellipsis
+                )
+            }
+            Spacer(Modifier.width(8.dp))
+            ClayGlassPill(
                 text = "Kelas ${state.selectedKelas} · ${availableSubjects.size} Pelajaran",
-                fillColor = PastelButter
+                fillColor = ClaySunnyTint,
+                lipColor = ClaySunnyTintLip,
+                textColor = ClayCocoa
             )
         }
 
         LazyVerticalGrid(
-            columns = GridCells.Fixed(if (isWide) 3 else 2),
-            verticalArrangement = Arrangement.spacedBy(12.dp),
-            horizontalArrangement = Arrangement.spacedBy(12.dp),
-            contentPadding = PaddingValues(bottom = 18.dp),
+            columns = GridCells.Fixed(if (isWide) 4 else 2),
+            verticalArrangement = Arrangement.spacedBy(if (isWide) 16.dp else 12.dp),
+            horizontalArrangement = Arrangement.spacedBy(if (isWide) 16.dp else 12.dp),
+            contentPadding = PaddingValues(bottom = 20.dp),
             modifier = Modifier.weight(1f)
         ) {
             items(availableSubjects, key = { it.id }) { subject ->
@@ -1340,64 +1360,61 @@ internal fun SubjectsGridRoom(
                 val done = counts?.first ?: 0
                 val total = counts?.second ?: 0
                 val progress = if (total > 0) done.toFloat() / total else 0f
-                val accent = subjectAccentColor(subject)
-                val onAccent = subjectOnAccentColor(subject)
+                val palette = subjectClayPalette(subject)
 
-                HahoTile(
-                    fillColor = accent,
-                    borderColor = InkNavy,
-                    cornerRadius = HahoTokens.RadiusLarge,
-                    shadowSize = HahoTokens.ShadowSmall,
-                    contentPadding = PaddingValues(16.dp),
-                    onClick = { onOpenSubject(subject) },
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .crayonTextureOverlay(alpha = 0.12f)
-                        .testTag("subject_tab_${subject.id}")
-                ) {
-                    Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
-                        Box(
-                            modifier = Modifier
-                                .size(48.dp)
-                                .background(SurfaceWhite.copy(alpha = 0.28f), RoundedCornerShape(14.dp)),
-                            contentAlignment = Alignment.Center
-                        ) {
-                            Icon(
-                                imageVector = subjectIcon(subject),
-                                contentDescription = null,
-                                tint = onAccent,
-                                modifier = Modifier.size(28.dp)
-                            )
-                        }
-
-                        Text(
-                            text = subject.displayLabelFor(state.activeFase),
-                            style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
-                            color = onAccent,
-                            maxLines = 1,
-                            overflow = TextOverflow.Ellipsis
-                        )
-
-                        // High-contrast scan-first progress row (zero long subtitle!)
-                        Row(
+                ClayGlassEntrance(delayMillis = (availableSubjects.indexOf(subject) * 35).coerceAtMost(240)) {
+                    ClayGlassCard(
+                        fillColor = palette.fill,
+                        lipColor = palette.lip,
+                        cornerRadius = 26.dp,
+                        lipHeight = 6.dp,
+                        contentPadding = PaddingValues(horizontal = 14.dp, vertical = 14.dp),
+                        onClick = { onOpenSubject(subject) },
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .testTag("subject_tab_${subject.id}")
+                    ) {
+                        Column(
                             modifier = Modifier.fillMaxWidth(),
-                            verticalAlignment = Alignment.CenterVertically,
-                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                            horizontalAlignment = Alignment.CenterHorizontally,
+                            verticalArrangement = Arrangement.spacedBy(8.dp)
                         ) {
-                            HahoProgressBar(
-                                progress = progress,
-                                fillColor = if (onAccent == SurfaceWhite) SunnyYellow else InkNavy,
-                                height = 10.dp,
-                                label = "",
-                                modifier = Modifier.weight(1f)
+                            Image(
+                                painter = painterResource(id = subjectClayIconRes(subject)),
+                                contentDescription = null,
+                                contentScale = ContentScale.Fit,
+                                modifier = Modifier.size(if (isWide) 84.dp else 74.dp)
                             )
-                            if (total > 0) {
-                                Text(
-                                    text = "$done/$total",
-                                    style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
-                                    color = onAccent,
-                                    maxLines = 1
+
+                            Text(
+                                text = subject.displayLabelFor(state.activeFase),
+                                style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                                color = ClayCocoa,
+                                textAlign = TextAlign.Center,
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis
+                            )
+
+                            Row(
+                                modifier = Modifier.fillMaxWidth(),
+                                verticalAlignment = Alignment.CenterVertically,
+                                horizontalArrangement = Arrangement.spacedBy(6.dp)
+                            ) {
+                                ClayGlassProgressBar(
+                                    progress = progress,
+                                    fillColor = palette.bar,
+                                    trackColor = SurfaceWhite.copy(alpha = 0.65f),
+                                    height = 10.dp,
+                                    modifier = Modifier.weight(1f)
                                 )
+                                if (total > 0) {
+                                    Text(
+                                        text = "$done/$total",
+                                        style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.ExtraBold),
+                                        color = ClayCocoa.copy(alpha = 0.8f),
+                                        maxLines = 1
+                                    )
+                                }
                             }
                         }
                     }
@@ -1407,8 +1424,39 @@ internal fun SubjectsGridRoom(
     }
 }
 
+private data class SubjectClayPalette(
+    val fill: Color,
+    val lip: Color,
+    val bar: Color
+)
+
+private fun subjectClayPalette(subject: SubjectKey): SubjectClayPalette = when (subject) {
+    SubjectKey.MATEMATIKA -> SubjectClayPalette(ClaySkyTint, ClaySkyTintLip, ClaySkyBlue)
+    SubjectKey.BINDONESIA -> SubjectClayPalette(ClayCoralTint, ClayCoralTintLip, ClayCoralPink)
+    SubjectKey.IPAS -> SubjectClayPalette(ClayMintTint, ClayMintTintLip, ClayMintGreen)
+    SubjectKey.PANCASILA -> SubjectClayPalette(ClaySunnyTint, ClaySunnyTintLip, ClaySunnyYellow)
+    SubjectKey.BINGGRIS -> SubjectClayPalette(ClayLavenderTint, ClayLavenderTintLip, Color(0xFF9C7CE3))
+    SubjectKey.SENI -> SubjectClayPalette(ClayPeachTint, ClayPeachTintLip, Color(0xFFF39C6B))
+    SubjectKey.PAI -> SubjectClayPalette(ClayTealTint, ClayTealTintLip, Color(0xFF4FB0A6))
+    SubjectKey.BARAB -> SubjectClayPalette(ClayAmberTint, ClayAmberTintLip, MarigoldAmber)
+    SubjectKey.BAINA_YADAIK -> SubjectClayPalette(ClayMintTint, ClayMintTintLip, ForestTeal)
+}
+
+@androidx.annotation.DrawableRes
+private fun subjectClayIconRes(subject: SubjectKey): Int = when (subject) {
+    SubjectKey.MATEMATIKA -> R.drawable.clay_subj_math
+    SubjectKey.BINDONESIA -> R.drawable.clay_subj_bindo
+    SubjectKey.IPAS -> R.drawable.clay_subj_ipas
+    SubjectKey.PANCASILA -> R.drawable.clay_subj_pancasila
+    SubjectKey.BINGGRIS -> R.drawable.clay_subj_eng
+    SubjectKey.SENI -> R.drawable.clay_subj_seni
+    SubjectKey.PAI -> R.drawable.clay_subj_pai
+    SubjectKey.BARAB -> R.drawable.clay_subj_arab
+    SubjectKey.BAINA_YADAIK -> R.drawable.clay_subj_baina
+}
+
 /**
- * ROOM 3: "Studio" — Clean 2x2 Big Visual Tile Grid for Hands-On Practice.
+ * ROOM 3: "Studio Belajar" — Clean 2x2 Puffy 3D Clay + Glass Tile Grid.
  */
 @Composable
 internal fun StudioRoom(
@@ -1423,75 +1471,91 @@ internal fun StudioRoom(
         modifier = modifier
             .fillMaxSize()
             .verticalScroll(rememberScrollState())
-            .padding(horizontal = if (isWide) 28.dp else 16.dp, vertical = 16.dp)
+            .padding(horizontal = if (isWide) 28.dp else 14.dp, vertical = 14.dp)
             .testTag("room_studio"),
         contentAlignment = Alignment.TopCenter
     ) {
         Column(
             modifier = Modifier
-                .widthIn(max = 820.dp)
+                .widthIn(max = 880.dp)
                 .fillMaxWidth(),
-            verticalArrangement = Arrangement.spacedBy(14.dp)
+            verticalArrangement = Arrangement.spacedBy(if (isWide) 16.dp else 12.dp)
         ) {
             Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
                 Text(
                     text = "Studio Belajar",
                     style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
-                    color = InkNavy
+                    color = ClayCocoa
                 )
                 Text(
-                    text = "Latihan seru sambil bermain untuk mengasah hafalan, tulisan, dan suara.",
+                    text = "Pilih kegiatan bermain dan belajar",
                     style = MaterialTheme.typography.bodySmall,
-                    color = InkMuted
+                    color = ClayCocoa.copy(alpha = 0.72f)
                 )
             }
 
             Row(
                 modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(12.dp)
+                horizontalArrangement = Arrangement.spacedBy(if (isWide) 16.dp else 12.dp)
             ) {
-                StudioBigTile(
-                    title = "Kartu Hafalan",
-                    description = "Balik kartu untuk hafal hitung cepat dan kosakata.",
-                    artworkRes = R.drawable.st_kitab,
-                    fillColor = StickerTintButter,
-                    tag = "open_flashcards_cta",
-                    onClick = onOpenFlashcards,
-                    modifier = Modifier.weight(1f)
-                )
-                StudioBigTile(
-                    title = "Menulis & Hijaiyah",
-                    description = "Tebalkan huruf A–Z, angka, dan Hijaiyah dengan krayon.",
-                    artworkRes = R.drawable.st_pena,
-                    fillColor = StickerTintSky,
-                    tag = "open_tracing_cta",
-                    onClick = onOpenTracing,
-                    modifier = Modifier.weight(1f)
-                )
+                ClayGlassEntrance(delayMillis = 0, modifier = Modifier.weight(1f)) {
+                    StudioBigTile(
+                        title = "Kartu Hafalan",
+                        description = "Balik kartu dan hafal cepat",
+                        artworkRes = R.drawable.clay_studio_flashcards,
+                        fillColor = ClaySkyTint,
+                        lipColor = ClaySkyTintLip,
+                        isWide = isWide,
+                        tag = "open_flashcards_cta",
+                        onClick = onOpenFlashcards,
+                        modifier = Modifier.fillMaxWidth()
+                    )
+                }
+                ClayGlassEntrance(delayMillis = 60, modifier = Modifier.weight(1f)) {
+                    StudioBigTile(
+                        title = "Menulis & Hijaiyah",
+                        description = "Tulis huruf dengan jari",
+                        artworkRes = R.drawable.clay_studio_tracing,
+                        fillColor = ClaySunnyTint,
+                        lipColor = ClaySunnyTintLip,
+                        isWide = isWide,
+                        tag = "open_tracing_cta",
+                        onClick = onOpenTracing,
+                        modifier = Modifier.fillMaxWidth()
+                    )
+                }
             }
 
             Row(
                 modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(12.dp)
+                horizontalArrangement = Arrangement.spacedBy(if (isWide) 16.dp else 12.dp)
             ) {
-                StudioBigTile(
-                    title = "Eja & Rekam",
-                    description = "Dengar contoh, eja suku kata, lalu rekam suaramu.",
-                    artworkRes = R.drawable.st_lentera,
-                    fillColor = StickerTintMint,
-                    tag = "open_speaking_cta",
-                    onClick = onOpenVoiceStudio,
-                    modifier = Modifier.weight(1f)
-                )
-                StudioBigTile(
-                    title = "Belajar Bareng",
-                    description = "Kartu obrolan seru dan misi kecil bersama orang tua.",
-                    artworkRes = R.drawable.st_gadang,
-                    fillColor = StickerTintPeach,
-                    tag = "open_coplay_cta",
-                    onClick = onOpenCoPlay,
-                    modifier = Modifier.weight(1f)
-                )
+                ClayGlassEntrance(delayMillis = 120, modifier = Modifier.weight(1f)) {
+                    StudioBigTile(
+                        title = "Eja & Rekam",
+                        description = "Ucapkan kata dan dengar suaramu",
+                        artworkRes = R.drawable.clay_studio_speaking,
+                        fillColor = ClayMintTint,
+                        lipColor = ClayMintTintLip,
+                        isWide = isWide,
+                        tag = "open_speaking_cta",
+                        onClick = onOpenVoiceStudio,
+                        modifier = Modifier.fillMaxWidth()
+                    )
+                }
+                ClayGlassEntrance(delayMillis = 180, modifier = Modifier.weight(1f)) {
+                    StudioBigTile(
+                        title = "Belajar Bareng",
+                        description = "Main seru bersama Ayah Bunda",
+                        artworkRes = R.drawable.clay_studio_coplay,
+                        fillColor = ClayCoralTint,
+                        lipColor = ClayCoralTintLip,
+                        isWide = isWide,
+                        tag = "open_coplay_cta",
+                        onClick = onOpenCoPlay,
+                        modifier = Modifier.fillMaxWidth()
+                    )
+                }
             }
         }
     }
@@ -1503,43 +1567,50 @@ private fun StudioBigTile(
     description: String,
     @androidx.annotation.DrawableRes artworkRes: Int,
     fillColor: Color,
+    lipColor: Color,
+    isWide: Boolean,
     tag: String,
     onClick: () -> Unit,
     modifier: Modifier = Modifier
 ) {
-    HahoTile(
+    ClayGlassCard(
         fillColor = fillColor,
-        borderColor = InkNavy,
-        cornerRadius = HahoTokens.RadiusLarge,
-        shadowSize = HahoTokens.ShadowMedium,
-        contentPadding = PaddingValues(16.dp),
+        lipColor = lipColor,
+        cornerRadius = 28.dp,
+        lipHeight = 7.dp,
+        contentPadding = PaddingValues(horizontal = 16.dp, vertical = if (isWide) 24.dp else 18.dp),
         onClick = onClick,
         modifier = modifier
-            .heightIn(min = 196.dp)
+            .heightIn(min = if (isWide) 224.dp else 186.dp)
             .testTag(tag)
     ) {
         Column(
             modifier = Modifier.fillMaxWidth(),
+            horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.spacedBy(10.dp)
         ) {
             Image(
                 painter = painterResource(id = artworkRes),
                 contentDescription = null,
                 contentScale = ContentScale.Fit,
-                modifier = Modifier.size(64.dp)
+                modifier = Modifier.size(if (isWide) 108.dp else 84.dp)
             )
             Text(
                 text = title,
-                style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
-                color = InkNavy,
+                style = (if (isWide) MaterialTheme.typography.titleLarge else MaterialTheme.typography.titleMedium).copy(
+                    fontWeight = FontWeight.ExtraBold
+                ),
+                color = ClayCocoa,
+                textAlign = TextAlign.Center,
                 maxLines = 2,
                 overflow = TextOverflow.Ellipsis
             )
             Text(
                 text = description,
                 style = MaterialTheme.typography.bodySmall,
-                color = InkNavy.copy(alpha = 0.78f),
-                maxLines = 3,
+                color = ClayCocoa.copy(alpha = 0.78f),
+                textAlign = TextAlign.Center,
+                maxLines = 2,
                 overflow = TextOverflow.Ellipsis
             )
         }
@@ -1547,7 +1618,7 @@ private fun StudioBigTile(
 }
 
 /**
- * ROOM 4: "Karyaku" — Unified 2-tab shelf: Buku Stempel (Diorama) + Stiker & Galeri Seni.
+ * ROOM 4: "Karyaku" — Clay + Glass 2-tab shelf: Papan Stiker + Stiker & Karya.
  */
 @Composable
 internal fun MyStuffRoom(
@@ -1566,17 +1637,22 @@ internal fun MyStuffRoom(
     Column(
         modifier = modifier
             .fillMaxSize()
-            .padding(horizontal = if (isWide) 24.dp else 14.dp, vertical = 14.dp)
+            .padding(horizontal = if (isWide) 28.dp else 14.dp, vertical = 14.dp)
             .testTag("room_mystuff"),
-        verticalArrangement = Arrangement.spacedBy(12.dp)
+        verticalArrangement = Arrangement.spacedBy(14.dp)
     ) {
-        // Crisp 2-tab switcher
+        // Frosted clay-glass 2-tab switcher
         Row(
             modifier = Modifier
                 .fillMaxWidth()
-                .background(SurfaceWhite, CircleShape)
-                .border(HahoTokens.OutlineThin, BorderWarm, CircleShape)
-                .padding(4.dp),
+                .clayGlassSurface(
+                    fillColor = ClayGlassWhite,
+                    lipColor = ClayCardLip,
+                    cornerRadius = 999.dp,
+                    lipHeight = 3.dp,
+                    showGlossStripe = true
+                )
+                .padding(start = 5.dp, end = 5.dp, top = 5.dp, bottom = 8.dp),
             horizontalArrangement = Arrangement.spacedBy(6.dp)
         ) {
             listOf("Papan Stiker", "Stiker & Karya").forEachIndexed { idx, label ->
@@ -1585,16 +1661,27 @@ internal fun MyStuffRoom(
                     modifier = Modifier
                         .weight(1f)
                         .heightIn(min = HahoTokens.TouchTargetMin)
+                        .then(
+                            if (active) {
+                                Modifier.clayGlassSurface(
+                                    fillColor = ClayCocoa,
+                                    lipColor = ClayCocoaLip,
+                                    cornerRadius = 999.dp,
+                                    lipHeight = 3.dp,
+                                    showGlossStripe = true,
+                                    rimColor = ClayGlassRimSoft
+                                )
+                            } else Modifier
+                        )
                         .clip(CircleShape)
-                        .background(if (active) InkBlack else Color.Transparent, CircleShape)
                         .clickable(role = Role.Tab) { tab = idx }
                         .padding(vertical = 10.dp),
                     contentAlignment = Alignment.Center
                 ) {
                     Text(
                         text = label,
-                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
-                        color = if (active) SurfaceWhite else InkNavy,
+                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                        color = if (active) SurfaceWhite else ClayCocoa,
                         maxLines = 1
                     )
                 }
@@ -1609,14 +1696,14 @@ internal fun MyStuffRoom(
                     .verticalScroll(rememberScrollState()),
                 contentAlignment = Alignment.TopCenter
             ) {
-                HahoTile(
-                    fillColor = SurfaceWhite,
-                    borderColor = InkNavy,
-                    cornerRadius = HahoTokens.RadiusLarge,
-                    shadowSize = HahoTokens.ShadowMedium,
+                ClayGlassCard(
+                    fillColor = ClayGlassWhite,
+                    lipColor = ClayCardLip,
+                    cornerRadius = 28.dp,
+                    lipHeight = 7.dp,
                     contentPadding = PaddingValues(18.dp),
                     modifier = Modifier
-                        .widthIn(max = 640.dp)
+                        .widthIn(max = 680.dp)
                         .fillMaxWidth()
                 ) {
                     Column(
@@ -1624,13 +1711,13 @@ internal fun MyStuffRoom(
                         verticalArrangement = Arrangement.spacedBy(14.dp),
                         modifier = Modifier.fillMaxWidth()
                     ) {
-                        // Illustrated scene preview with sample die-cut stickers
+                        // Illustrated scene preview with die-cut stickers
                         Box(
                             modifier = Modifier
                                 .fillMaxWidth()
-                                .height(168.dp)
-                                .clip(RoundedCornerShape(HahoTokens.RadiusMedium))
-                                .border(2.dp, InkNavy, RoundedCornerShape(HahoTokens.RadiusMedium))
+                                .height(if (isWide) 196.dp else 164.dp)
+                                .clip(RoundedCornerShape(22.dp))
+                                .border(2.dp, ClayGlassRim, RoundedCornerShape(22.dp))
                         ) {
                             Image(
                                 painter = painterResource(id = R.drawable.ill_scene_sawah),
@@ -1645,7 +1732,7 @@ internal fun MyStuffRoom(
                                 modifier = Modifier
                                     .align(Alignment.BottomStart)
                                     .padding(12.dp)
-                                    .size(64.dp)
+                                    .size(66.dp)
                             )
                             Image(
                                 painter = painterResource(id = R.drawable.st_lentera),
@@ -1654,36 +1741,38 @@ internal fun MyStuffRoom(
                                 modifier = Modifier
                                     .align(Alignment.TopEnd)
                                     .padding(12.dp)
-                                    .size(56.dp)
+                                    .size(58.dp)
                             )
                         }
 
                         Text(
                             text = "Papan Stiker Nusantara",
                             style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
-                            color = InkNavy,
+                            color = ClayCocoa,
                             textAlign = TextAlign.Center
                         )
                         Text(
                             text = "Hias pemandangan sawah, pantai, dan kelas dengan stiker Nusantara yang kamu kumpulkan!",
                             style = MaterialTheme.typography.bodyMedium,
-                            color = InkMuted,
+                            color = ClayCocoa.copy(alpha = 0.78f),
                             textAlign = TextAlign.Center
                         )
-                        HahoStickerBadge(
+                        ClayGlassPill(
                             text = "$unlockedStamps/$totalStamps Stiker Papan Terbuka",
-                            fillColor = SunnyYellow,
-                            textColor = InkNavy
+                            fillColor = ClaySunnyTint,
+                            lipColor = ClaySunnyTintLip,
+                            textColor = ClayCocoa
                         )
-                        HahoButton(
+                        ClayGlassButton(
                             text = "Buka Papan Stiker",
                             onClick = onOpenScrapbook,
-                            fillColor = InkBlack,
+                            fillColor = ClayCocoa,
+                            lipColor = ClayCocoaLip,
                             textColor = SurfaceWhite,
                             leadingIcon = Icons.Rounded.AutoAwesome,
+                            height = 58.dp,
                             modifier = Modifier
                                 .fillMaxWidth()
-                                .heightIn(min = 58.dp)
                                 .testTag("open_scrapbook_cta")
                         )
                     }

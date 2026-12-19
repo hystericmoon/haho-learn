@@ -13,12 +13,30 @@ import androidx.compose.foundation.clickable
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
 import com.example.R
+import com.example.ui.components.ClayGlassButton
+import com.example.ui.components.ClayGlassCard
+import com.example.ui.components.ClayGlassPill
+import com.example.ui.components.ClayGlassProgressBar
 import com.example.ui.components.FiveColorStripe
 import com.example.ui.theme.AquaPrimary
 import com.example.ui.theme.BorderWarm
 import com.example.ui.theme.BunkyTangerine
 import com.example.ui.theme.CanvasCream
 import com.example.ui.theme.ChartreuseLime
+import com.example.ui.theme.ClayCardLip
+import com.example.ui.theme.ClayCocoa
+import com.example.ui.theme.ClayCocoaLip
+import com.example.ui.theme.ClayGlassRim
+import com.example.ui.theme.ClayGlassWhite
+import com.example.ui.theme.ClayMintGreen
+import com.example.ui.theme.ClayMintLip
+import com.example.ui.theme.ClayMintTint
+import com.example.ui.theme.ClayMintTintLip
+import com.example.ui.theme.ClaySkyBlue
+import com.example.ui.theme.ClaySunnyLip
+import com.example.ui.theme.ClaySunnyTint
+import com.example.ui.theme.ClaySunnyTintLip
+import com.example.ui.theme.ClaySunnyYellow
 import com.example.ui.theme.InkBlack
 import com.example.ui.theme.InkNavy
 import com.example.ui.theme.MarigoldAmber
@@ -256,17 +274,17 @@ private fun JourneyProgressStrip(
     allDone: Boolean,
     modifier: Modifier = Modifier
 ) {
-    HahoTile(
-        fillColor = SurfaceWhite,
-        borderColor = InkNavy,
-        cornerRadius = HahoTokens.RadiusLarge,
-        shadowSize = HahoTokens.ShadowSmall,
+    ClayGlassCard(
+        fillColor = ClayGlassWhite,
+        lipColor = ClayCardLip,
+        cornerRadius = 26.dp,
+        lipHeight = 5.dp,
         contentPadding = PaddingValues(horizontal = 16.dp, vertical = 14.dp),
         modifier = modifier
             .fillMaxWidth()
             .testTag("adventure_active_quest_card")
     ) {
-        Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+        Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 verticalAlignment = Alignment.CenterVertically,
@@ -276,25 +294,27 @@ private fun JourneyProgressStrip(
                     text = if (allDone) {
                         "Semua misi Kelas $selectedKelas tuntas, $childName!"
                     } else {
-                        "Jalur Belajar Kelas $selectedKelas"
+                        "Peta Misi Kelas $selectedKelas"
                     },
                     style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
-                    color = InkNavy,
+                    color = ClayCocoa,
                     maxLines = 2,
                     overflow = TextOverflow.Ellipsis,
                     modifier = Modifier.weight(1f)
                 )
-                HahoStickerBadge(
-                    text = "$completedTotal/$totalStops Misi",
-                    fillColor = SunnyYellow,
-                    textColor = InkNavy
+                Spacer(Modifier.width(8.dp))
+                ClayGlassPill(
+                    text = "$completedTotal/$totalStops Selesai",
+                    fillColor = ClaySunnyTint,
+                    lipColor = ClaySunnyTintLip,
+                    textColor = ClayCocoa
                 )
             }
-            HahoProgressBar(
+            ClayGlassProgressBar(
                 progress = overallProgress,
-                fillColor = AquaPrimary,
-                trackColor = PaperWarm,
-                height = 10.dp
+                fillColor = ClayMintGreen,
+                height = 12.dp,
+                modifier = Modifier.fillMaxWidth()
             )
         }
     }
@@ -309,8 +329,8 @@ private fun ChapterBannerCard(
         modifier = modifier
             .fillMaxWidth()
             .height(IntrinsicSize.Min)
-            .clip(RoundedCornerShape(HahoTokens.RadiusLarge))
-            .border(HahoTokens.OutlineThin, BorderWarm, RoundedCornerShape(HahoTokens.RadiusLarge))
+            .clip(RoundedCornerShape(24.dp))
+            .border(1.5.dp, ClayGlassRim, RoundedCornerShape(24.dp))
             .testTag("adventure_chapter_${chapter.index}")
     ) {
         // Sunlit archipelago vista banner behind the chapter card
@@ -320,47 +340,42 @@ private fun ChapterBannerCard(
             contentScale = ContentScale.Crop,
             modifier = Modifier.matchParentSize()
         )
-        Column(
+        Row(
             modifier = Modifier
                 .fillMaxWidth()
                 .padding(horizontal = 12.dp, vertical = 10.dp)
-                .clip(RoundedCornerShape(HahoTokens.RadiusMedium))
-                .background(SurfaceWhite.copy(alpha = 0.95f))
-                .border(HahoTokens.OutlineThin, InkNavy, RoundedCornerShape(HahoTokens.RadiusMedium))
+                .clip(RoundedCornerShape(18.dp))
+                .background(ClayGlassWhite)
+                .border(1.dp, ClayGlassRim, RoundedCornerShape(18.dp))
+                .padding(horizontal = 14.dp, vertical = 10.dp),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(10.dp)
         ) {
-            FiveColorStripe(height = 3.dp)
-            Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(horizontal = 14.dp, vertical = 10.dp),
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(10.dp)
+            Column(
+                modifier = Modifier.weight(1f),
+                verticalArrangement = Arrangement.spacedBy(2.dp)
             ) {
-                Column(
-                    modifier = Modifier.weight(1f),
-                    verticalArrangement = Arrangement.spacedBy(2.dp)
-                ) {
-                    Text(
-                        text = chapter.title,
-                        style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
-                        color = InkNavy,
-                        maxLines = 2,
-                        overflow = TextOverflow.Ellipsis
-                    )
-                    Text(
-                        text = chapter.subtitle,
-                        style = MaterialTheme.typography.labelSmall,
-                        color = InkNavy.copy(alpha = 0.78f),
-                        maxLines = 2,
-                        overflow = TextOverflow.Ellipsis
-                    )
-                }
-                HahoStickerBadge(
-                    text = "${chapter.completedCount}/${chapter.stops.size}",
-                    fillColor = if (chapter.isChapterComplete) ChartreuseLime else SunnyYellow,
-                    textColor = InkNavy
+                Text(
+                    text = chapter.title,
+                    style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                    color = ClayCocoa,
+                    maxLines = 2,
+                    overflow = TextOverflow.Ellipsis
+                )
+                Text(
+                    text = chapter.subtitle,
+                    style = MaterialTheme.typography.labelSmall,
+                    color = ClayCocoa.copy(alpha = 0.78f),
+                    maxLines = 2,
+                    overflow = TextOverflow.Ellipsis
                 )
             }
+            ClayGlassPill(
+                text = "${chapter.completedCount}/${chapter.stops.size}",
+                fillColor = if (chapter.isChapterComplete) ClayMintGreen else ClaySunnyYellow,
+                lipColor = if (chapter.isChapterComplete) ClayMintLip else ClaySunnyLip,
+                textColor = ClayCocoa
+            )
         }
     }
 }
@@ -394,15 +409,27 @@ private fun AdventurePathNodeRow(
     } else 1f
 
     val nodeFill = when (stop.status) {
-        AdventureStopStatus.COMPLETED -> MarigoldAmber
-        AdventureStopStatus.CURRENT -> InkNavy
-        AdventureStopStatus.LOCKED -> SurfaceWhite
+        AdventureStopStatus.COMPLETED -> ClayMintGreen
+        AdventureStopStatus.CURRENT -> ClaySunnyYellow
+        AdventureStopStatus.LOCKED -> ClayGlassWhite
+    }
+
+    val nodeBorder = when (stop.status) {
+        AdventureStopStatus.COMPLETED -> ClayMintLip
+        AdventureStopStatus.CURRENT -> ClaySunnyLip
+        AdventureStopStatus.LOCKED -> ClayCardLip
     }
 
     val cardFill = when (stop.status) {
-        AdventureStopStatus.COMPLETED -> SurfaceWhite
-        AdventureStopStatus.CURRENT -> SunnyYellow
-        AdventureStopStatus.LOCKED -> SurfaceWhite.copy(alpha = 0.85f)
+        AdventureStopStatus.COMPLETED -> ClayGlassWhite
+        AdventureStopStatus.CURRENT -> ClaySunnyTint
+        AdventureStopStatus.LOCKED -> ClayGlassWhite.copy(alpha = 0.85f)
+    }
+
+    val cardLip = when (stop.status) {
+        AdventureStopStatus.COMPLETED -> ClayCardLip
+        AdventureStopStatus.CURRENT -> ClaySunnyLip
+        AdventureStopStatus.LOCKED -> ClayCardLip.copy(alpha = 0.75f)
     }
 
     val lineDash = PathEffect.dashPathEffect(floatArrayOf(10f, 8f))
@@ -431,25 +458,25 @@ private fun AdventurePathNodeRow(
                 if (showConnectorAbove) {
                     val cx = size.width / 2f
                     drawLine(
-                        color = if (prevCompleted) KomoGreen else InkPurpleMuted.copy(alpha = 0.45f),
+                        color = if (prevCompleted) ClayMintLip else ClayCardLip,
                         start = Offset(cx, 0f),
                         end = Offset(cx, size.height),
-                        strokeWidth = 3.5.dp.toPx(),
+                        strokeWidth = 4.dp.toPx(),
                         cap = StrokeCap.Round,
                         pathEffect = if (prevCompleted) null else lineDash
                     )
                 }
             }
 
-            // Step Medallion
+            // Glossy clay step medallion
             Box(
                 modifier = Modifier
                     .size(if (isCurrent) 58.dp else 50.dp)
                     .scale(if (isCurrent) pulseScale else 1f)
                     .background(nodeFill, CircleShape)
                     .border(
-                        width = if (isCurrent) 3.dp else 2.dp,
-                        color = if (isLocked) BorderWarm else InkNavy,
+                        width = if (isCurrent) 3.dp else 2.5.dp,
+                        color = nodeBorder,
                         shape = CircleShape
                     )
                     .clickable(onClick = onClick),
@@ -460,22 +487,23 @@ private fun AdventurePathNodeRow(
                         Icon(
                             imageVector = Icons.Rounded.Check,
                             contentDescription = "Selesai",
-                            tint = InkNavy,
-                            modifier = Modifier.size(26.dp)
+                            tint = SurfaceWhite,
+                            modifier = Modifier.size(28.dp)
                         )
                     }
                     AdventureStopStatus.CURRENT -> {
-                        Text(
-                            text = "${stop.stepNumber}",
-                            style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
-                            color = SunnyYellow
+                        Image(
+                            painter = painterResource(id = R.drawable.clay_ic_boat),
+                            contentDescription = "Misi aktif ${stop.stepNumber}",
+                            contentScale = ContentScale.Fit,
+                            modifier = Modifier.size(34.dp)
                         )
                     }
                     AdventureStopStatus.LOCKED -> {
                         Icon(
                             imageVector = Icons.Rounded.Lock,
                             contentDescription = "Terkunci",
-                            tint = InkPurpleMuted,
+                            tint = MarigoldAmber,
                             modifier = Modifier.size(20.dp)
                         )
                     }
@@ -492,10 +520,10 @@ private fun AdventurePathNodeRow(
                 if (showConnectorBelow) {
                     val cx = size.width / 2f
                     drawLine(
-                        color = if (isCompleted) KomoGreen else InkPurpleMuted.copy(alpha = 0.45f),
+                        color = if (isCompleted) ClayMintLip else ClayCardLip,
                         start = Offset(cx, 0f),
                         end = Offset(cx, size.height),
-                        strokeWidth = 3.5.dp.toPx(),
+                        strokeWidth = 4.dp.toPx(),
                         cap = StrokeCap.Round,
                         pathEffect = if (isCompleted) null else lineDash
                     )
@@ -503,22 +531,21 @@ private fun AdventurePathNodeRow(
             }
         }
 
-        // Right Quest Detail Card (active step gets full yellow spotlight + Play CTA!)
+        // Right Quest Detail Card (Clay + Glass with active spotlight & CTA!)
         Box(
             modifier = Modifier
                 .weight(1f)
                 .padding(top = 4.dp, bottom = 12.dp)
         ) {
-            HahoTile(
+            ClayGlassCard(
                 fillColor = cardFill,
-                borderColor = if (isCurrent) InkNavy else if (isLocked) BorderWarm else InkNavy.copy(alpha = 0.35f),
-                cornerRadius = HahoTokens.RadiusLarge,
-                shadowSize = if (isCurrent) HahoTokens.ShadowMedium else 1.dp,
+                lipColor = cardLip,
+                cornerRadius = 24.dp,
+                lipHeight = if (isCurrent) 6.dp else 4.dp,
                 contentPadding = PaddingValues(horizontal = 16.dp, vertical = 14.dp),
                 onClick = if (isCurrent) null else onClick,
                 modifier = Modifier
                     .fillMaxWidth()
-                    .then(if (isCurrent) Modifier.crayonTextureOverlay(alpha = 0.12f) else Modifier)
                     .then(
                         if (isLocked) Modifier.semantics { stateDescription = "Terkunci" } else Modifier
                     )
@@ -534,18 +561,20 @@ private fun AdventurePathNodeRow(
                             horizontalArrangement = Arrangement.spacedBy(6.dp),
                             verticalAlignment = Alignment.CenterVertically
                         ) {
-                            HahoStickerBadge(
+                            ClayGlassPill(
                                 text = stop.subject.label,
-                                fillColor = if (isLocked) DisabledFill else subjectAccentColor(stop.subject),
-                                textColor = if (isLocked) DisabledInk else subjectOnAccentColor(stop.subject)
+                                fillColor = if (isLocked) DisabledFill else ClaySkyBlue,
+                                lipColor = if (isLocked) ClayCardLip else ClaySkyBlue.copy(alpha = 0.7f),
+                                textColor = if (isLocked) DisabledInk else SurfaceWhite
                             )
                             if (isCurrent) {
-                                HahoStickerBadge(
+                                ClayGlassPill(
                                     text = "AKTIF",
-                                    fillColor = SurfaceWhite,
-                                    textColor = InkNavy,
+                                    fillColor = ClayGlassWhite,
+                                    lipColor = ClaySunnyTintLip,
+                                    textColor = ClayCocoa,
                                     icon = Icons.Rounded.AutoAwesome,
-                                    iconTint = InkNavy
+                                    iconTint = MarigoldAmber
                                 )
                             }
                         }
@@ -555,8 +584,8 @@ private fun AdventurePathNodeRow(
                                     Icon(
                                         imageVector = if (s <= stop.starsEarned) Icons.Rounded.Star else Icons.Rounded.StarOutline,
                                         contentDescription = null,
-                                        tint = if (s <= stop.starsEarned) KomoOrange else InkPurpleMuted,
-                                        modifier = Modifier.size(16.dp)
+                                        tint = if (s <= stop.starsEarned) MarigoldAmber else ClayCardLip,
+                                        modifier = Modifier.size(18.dp)
                                     )
                                 }
                             }
@@ -565,8 +594,8 @@ private fun AdventurePathNodeRow(
                                 icon = Icons.AutoMirrored.Rounded.VolumeUp,
                                 contentDescription = "Dengarkan cerita misi",
                                 onClick = onSpeakStory,
-                                fillColor = SurfaceWhite,
-                                iconTint = InkNavy,
+                                fillColor = ClayGlassWhite,
+                                iconTint = ClayCocoa,
                                 size = 44.dp,
                                 modifier = Modifier.testTag("adventure_speak_story_button")
                             )
@@ -576,7 +605,7 @@ private fun AdventurePathNodeRow(
                     Text(
                         text = stop.landmarkName,
                         style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
-                        color = if (isCurrent) InkNavy.copy(alpha = 0.75f) else InkPurpleMuted,
+                        color = if (isCurrent) ClayCocoa.copy(alpha = 0.75f) else InkPurpleMuted,
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis
                     )
@@ -588,7 +617,7 @@ private fun AdventurePathNodeRow(
                         } else {
                             MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold)
                         },
-                        color = if (isLocked) InkPurpleMuted else InkNavy,
+                        color = if (isLocked) InkPurpleMuted else ClayCocoa,
                         maxLines = 2,
                         overflow = TextOverflow.Ellipsis
                     )
@@ -597,19 +626,20 @@ private fun AdventurePathNodeRow(
                         Text(
                             text = stop.storyPrompt,
                             style = MaterialTheme.typography.bodySmall,
-                            color = InkNavy.copy(alpha = 0.85f),
+                            color = ClayCocoa.copy(alpha = 0.85f),
                             maxLines = 3,
                             overflow = TextOverflow.Ellipsis
                         )
-                        HahoButton(
+                        ClayGlassButton(
                             text = "Mulai Belajar",
                             onClick = onClick,
-                            fillColor = InkBlack,
+                            fillColor = ClayCocoa,
+                            lipColor = ClayCocoaLip,
                             textColor = SurfaceWhite,
                             leadingIcon = Icons.Rounded.PlayArrow,
+                            height = 54.dp,
                             modifier = Modifier
                                 .fillMaxWidth()
-                                .heightIn(min = 52.dp)
                                 .testTag("adventure_play_active_button")
                         )
                     } else if (isCompleted) {
@@ -637,11 +667,12 @@ private fun ChapterTreasureCheckpoint(
     modifier: Modifier = Modifier
 ) {
     val unlocked = chapter.isChapterComplete
-    HahoTile(
-        fillColor = if (unlocked) SunYellow else PaperWarm,
-        cornerRadius = HahoTokens.RadiusMedium,
-        shadowSize = if (unlocked) HahoTokens.ShadowSmall else 1.dp,
-        contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
+    ClayGlassCard(
+        fillColor = if (unlocked) ClaySunnyTint else ClayGlassWhite,
+        lipColor = if (unlocked) ClaySunnyTintLip else ClayCardLip,
+        cornerRadius = 22.dp,
+        lipHeight = 4.dp,
+        contentPadding = PaddingValues(horizontal = 14.dp, vertical = 12.dp),
         modifier = modifier
             .fillMaxWidth()
             .testTag("adventure_treasure_${chapter.index}")
@@ -652,23 +683,23 @@ private fun ChapterTreasureCheckpoint(
         ) {
             Box(
                 modifier = Modifier
-                    .size(36.dp)
-                    .background(if (unlocked) SurfaceWhite else DisabledFill, CircleShape)
-                    .border(2.dp, if (unlocked) InkPurple else DisabledInk, CircleShape),
+                    .size(40.dp)
+                    .background(if (unlocked) ClaySunnyYellow else DisabledFill, CircleShape)
+                    .border(2.dp, if (unlocked) ClaySunnyLip else ClayCardLip, CircleShape),
                 contentAlignment = Alignment.Center
             ) {
                 Icon(
                     imageVector = Icons.Rounded.EmojiEvents,
                     contentDescription = null,
-                    tint = if (unlocked) KomoOrange else DisabledInk,
-                    modifier = Modifier.size(20.dp)
+                    tint = if (unlocked) ClayCocoa else DisabledInk,
+                    modifier = Modifier.size(22.dp)
                 )
             }
             Column(modifier = Modifier.weight(1f)) {
                 Text(
                     text = if (unlocked) "Alhamdulillah! ${chapter.treasureName} berhasil diraih!" else "Lencana Bab ${chapter.index + 1}: ${chapter.treasureName}",
-                    style = MaterialTheme.typography.labelLarge,
-                    color = if (unlocked) InkPurple else InkPurpleMuted
+                    style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                    color = if (unlocked) ClayCocoa else InkPurpleMuted
                 )
                 Text(
                     text = if (unlocked) "Masyaallah, semua misi di bab ini sudah kamu tuntaskan!" else "Tuntaskan ${chapter.stops.size - chapter.completedCount} misi lagi untuk meraih lencana ini.",

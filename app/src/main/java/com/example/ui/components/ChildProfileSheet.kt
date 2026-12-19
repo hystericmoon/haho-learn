@@ -1,7 +1,29 @@
 package com.example.ui.components
 
+import androidx.compose.animation.core.Spring
+import androidx.compose.animation.core.animateFloatAsState
+import androidx.compose.animation.core.spring
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.res.painterResource
+import com.example.R
+import com.example.ui.theme.ClayCardLip
+import com.example.ui.theme.ClayCocoa
+import com.example.ui.theme.ClayCocoaLip
+import com.example.ui.theme.ClayCoralLip
+import com.example.ui.theme.ClayCoralPink
+import com.example.ui.theme.ClayGlassRim
+import com.example.ui.theme.ClayGlassWhite
+import com.example.ui.theme.ClayMintGreen
+import com.example.ui.theme.ClayMintLip
+import com.example.ui.theme.ClaySkyBlue
+import com.example.ui.theme.ClaySkyLip
+import com.example.ui.theme.ClaySunnyLip
+import com.example.ui.theme.ClaySunnyYellow
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -93,11 +115,12 @@ fun ChildProfileDialog(
     val colorKeys = listOf("mint", "sky", "peach", "pink", "lilac", "butter")
 
     Dialog(onDismissRequest = onDismiss) {
-        HahoTile(
-            fillColor = SurfaceWhite,
-            cornerRadius = HahoTokens.RadiusLarge,
-            shadowSize = HahoTokens.ShadowLarge,
-            contentPadding = PaddingValues(18.dp),
+        ClayGlassCard(
+            fillColor = ClayGlassWhite,
+            lipColor = ClayCardLip,
+            cornerRadius = 30.dp,
+            lipHeight = 7.dp,
+            contentPadding = PaddingValues(20.dp),
             modifier = Modifier
                 .fillMaxWidth()
                 .testTag("child_profile_dialog")
@@ -115,12 +138,12 @@ fun ChildProfileDialog(
                 ) {
                     Column(modifier = Modifier.weight(1f)) {
                         Text(
-                            text = "Profil Anak",
-                            style = MaterialTheme.typography.headlineSmall,
-                            color = InkPurple
+                            text = "Pilih Teman Belajar",
+                            style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
+                            color = ClayCocoa
                         )
                         Text(
-                            text = "Tiap anak punya catatan belajar, bintang, dan stiker masing-masing.",
+                            text = "Tiap anak punya catatan, bintang, dan teman belajarnya sendiri.",
                             style = MaterialTheme.typography.labelSmall,
                             color = InkPurpleMuted
                         )
@@ -129,7 +152,8 @@ fun ChildProfileDialog(
                         icon = Icons.Rounded.Close,
                         contentDescription = "Tutup",
                         onClick = onDismiss,
-                        fillColor = PaperWarm,
+                        fillColor = SurfaceWhite,
+                        iconTint = ClayCocoa,
                         size = 44.dp
                     )
                 }
@@ -137,10 +161,11 @@ fun ChildProfileDialog(
                 // Existing sibling profiles
                 profiles.forEach { child ->
                     val isActive = child.id == activeChildId
-                    HahoTile(
-                        fillColor = if (isActive) avatarPastelColor(child.avatarColor) else PaperWarm,
-                        cornerRadius = HahoTokens.RadiusMedium,
-                        shadowSize = if (isActive) HahoTokens.ShadowSmall else 2.dp,
+                    ClayGlassCard(
+                        fillColor = if (isActive) ClaySkyBlue else SurfaceWhite,
+                        lipColor = if (isActive) ClaySkyLip else ClayCardLip,
+                        cornerRadius = 20.dp,
+                        lipHeight = if (isActive) 4.dp else 3.dp,
                         contentPadding = PaddingValues(12.dp),
                         onClick = {
                             onSwitchChild(child.id)
@@ -155,24 +180,21 @@ fun ChildProfileDialog(
                             verticalAlignment = Alignment.CenterVertically,
                             horizontalArrangement = Arrangement.spacedBy(10.dp)
                         ) {
-                            Box(
+                            Image(
+                                painter = painterResource(id = (if (isActive) activePaperBuddy else PaperBuddy.ORIGAMI_BOAT).clayRes),
+                                contentDescription = null,
+                                contentScale = ContentScale.Crop,
                                 modifier = Modifier
                                     .size(42.dp)
-                                    .background(avatarPastelColor(child.avatarColor), CircleShape)
-                                    .border(2.dp, InkPurple, CircleShape),
-                                contentAlignment = Alignment.Center
-                            ) {
-                                Text(
-                                    text = child.name.take(1).uppercase(),
-                                    style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
-                                    color = InkPurple
-                                )
-                            }
+                                    .clip(RoundedCornerShape(14.dp))
+                                    .background(SurfaceWhite)
+                                    .border(1.5.dp, ClayGlassRim, RoundedCornerShape(14.dp))
+                            )
                             Column(modifier = Modifier.weight(1f)) {
                                 Text(
                                     text = child.name,
-                                    style = MaterialTheme.typography.titleMedium,
-                                    color = InkPurple
+                                    style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                                    color = if (isActive) SurfaceWhite else ClayCocoa
                                 )
                                 val schoolTag = if (SchoolType.fromId(child.schoolType) == SchoolType.SWASTA_ISLAM) {
                                     " • SD Swasta/Islam"
@@ -182,14 +204,14 @@ fun ChildProfileDialog(
                                 Text(
                                     text = "Kelas ${child.selectedKelas.coerceIn(1, 6)}$schoolTag • ${child.totalStars} ★ • ${child.totalStickers} Stiker",
                                     style = MaterialTheme.typography.labelSmall,
-                                    color = InkPurpleMuted
+                                    color = if (isActive) SurfaceWhite.copy(alpha = 0.90f) else InkPurpleMuted
                                 )
                             }
                             if (isActive) {
                                 Icon(
                                     imageVector = Icons.Rounded.CheckCircle,
                                     contentDescription = "Profil aktif",
-                                    tint = KomoGreen,
+                                    tint = SurfaceWhite,
                                     modifier = Modifier.size(24.dp)
                                 )
                             } else if (profiles.size > 1) {
@@ -197,7 +219,7 @@ fun ChildProfileDialog(
                                     icon = Icons.Rounded.DeleteOutline,
                                     contentDescription = "Hapus profil ${child.name}",
                                     onClick = { onDeleteChild(child.id) },
-                                    fillColor = SurfaceWhite,
+                                    fillColor = PaperWarm,
                                     size = 40.dp
                                 )
                             }
@@ -207,71 +229,124 @@ fun ChildProfileDialog(
 
                 if (!showAddForm) {
                     Text(
-                        text = "Teman Kertas Anak Aktif",
-                        style = MaterialTheme.typography.labelLarge,
-                        color = InkPurple
+                        text = "Teman Belajar Anak Aktif",
+                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                        color = ClayCocoa
                     )
                     Row(
                         modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        horizontalArrangement = Arrangement.spacedBy(10.dp)
                     ) {
                         PaperBuddy.entries.forEach { buddy ->
                             val picked = activePaperBuddy == buddy
-                            HahoTile(
-                                fillColor = if (picked) SunYellow else PaperWarm,
-                                borderColor = if (picked) InkPurple else InkPurple.copy(alpha = 0.25f),
-                                cornerRadius = HahoTokens.RadiusMedium,
-                                shadowSize = if (picked) HahoTokens.ShadowSmall else 1.dp,
-                                contentPadding = PaddingValues(horizontal = 8.dp, vertical = 8.dp),
-                                onClick = { onSelectPaperBuddy(buddy) },
+                            val cardScale by animateFloatAsState(
+                                targetValue = if (picked) 1.04f else 1f,
+                                animationSpec = spring(
+                                    dampingRatio = Spring.DampingRatioMediumBouncy,
+                                    stiffness = Spring.StiffnessMedium
+                                ),
+                                label = "buddy_pick_${buddy.id}"
+                            )
+                            Box(
                                 modifier = Modifier
                                     .weight(1f)
-                                    .testTag("pick_active_buddy_${buddy.id}")
+                                    .graphicsLayer {
+                                        scaleX = cardScale
+                                        scaleY = cardScale
+                                    }
                             ) {
-                                Column(
-                                    modifier = Modifier.fillMaxWidth(),
-                                    horizontalAlignment = Alignment.CenterHorizontally,
-                                    verticalArrangement = Arrangement.spacedBy(4.dp)
+                                ClayGlassCard(
+                                    fillColor = if (picked) ClaySunnyYellow else SurfaceWhite,
+                                    lipColor = if (picked) ClaySunnyLip else ClayCardLip,
+                                    cornerRadius = 22.dp,
+                                    lipHeight = if (picked) 5.dp else 3.dp,
+                                    contentPadding = PaddingValues(horizontal = 6.dp, vertical = 10.dp),
+                                    onClick = { onSelectPaperBuddy(buddy) },
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .testTag("pick_active_buddy_${buddy.id}")
                                 ) {
-                                    PaperCraftBuddy(buddy = buddy, size = 44.dp, animate = false)
-                                    Text(
-                                        text = buddy.label,
-                                        style = MaterialTheme.typography.labelSmall.copy(
-                                            fontWeight = if (picked) FontWeight.ExtraBold else FontWeight.SemiBold
-                                        ),
-                                        color = InkPurple,
-                                        maxLines = 1
+                                    Column(
+                                        modifier = Modifier.fillMaxWidth(),
+                                        horizontalAlignment = Alignment.CenterHorizontally,
+                                        verticalArrangement = Arrangement.spacedBy(6.dp)
+                                    ) {
+                                        Image(
+                                            painter = painterResource(id = buddy.clayRes),
+                                            contentDescription = buddy.label,
+                                            contentScale = ContentScale.Crop,
+                                            modifier = Modifier
+                                                .size(64.dp)
+                                                .clip(RoundedCornerShape(16.dp))
+                                                .background(Color(0xFFFAF8F4))
+                                        )
+                                        Text(
+                                            text = buddy.label,
+                                            style = MaterialTheme.typography.labelSmall.copy(
+                                                fontWeight = FontWeight.ExtraBold
+                                            ),
+                                            color = ClayCocoa,
+                                            maxLines = 1
+                                        )
+                                    }
+                                }
+                                if (picked) {
+                                    Icon(
+                                        imageVector = Icons.Rounded.CheckCircle,
+                                        contentDescription = "Terpilih",
+                                        tint = ClayMintLip,
+                                        modifier = Modifier
+                                            .align(Alignment.TopEnd)
+                                            .size(22.dp)
+                                            .background(SurfaceWhite, CircleShape)
                                     )
                                 }
                             }
                         }
                     }
 
-                    if (onChangeGrade != null) {
-                        HahoButton(
-                            text = "Ganti Kelas",
-                            onClick = {
-                                onDismiss()
-                                onChangeGrade()
-                            },
-                            fillColor = PastelSky,
-                            leadingIcon = Icons.Rounded.SwapHoriz,
-                            shadowSize = HahoTokens.ShadowSmall,
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(10.dp)
+                    ) {
+                        if (onChangeGrade != null) {
+                            ClayGlassButton(
+                                text = "Ganti Kelas",
+                                onClick = {
+                                    onDismiss()
+                                    onChangeGrade()
+                                },
+                                fillColor = ClaySkyBlue,
+                                lipColor = ClaySkyLip,
+                                textColor = SurfaceWhite,
+                                height = 48.dp,
+                                modifier = Modifier
+                                    .weight(1f)
+                                    .testTag("change_grade_button")
+                            )
+                        }
+                        ClayGlassButton(
+                            text = "Tambah",
+                            onClick = { showAddForm = true },
+                            fillColor = ClayCoralPink,
+                            lipColor = ClayCoralLip,
+                            textColor = SurfaceWhite,
+                            leadingIcon = Icons.Rounded.Add,
+                            height = 48.dp,
                             modifier = Modifier
-                                .fillMaxWidth()
-                                .testTag("change_grade_button")
+                                .weight(1f)
+                                .testTag("open_add_child_form")
                         )
                     }
 
-                    HahoButton(
-                        text = "Tambah Profil Anak",
-                        onClick = { showAddForm = true },
-                        fillColor = SunYellow,
-                        leadingIcon = Icons.Rounded.Add,
-                        shadowSize = HahoTokens.ShadowSmall,
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .testTag("open_add_child_form")
+                    ClayGlassButton(
+                        text = "Simpan",
+                        onClick = onDismiss,
+                        fillColor = ClayCocoa,
+                        lipColor = ClayCocoaLip,
+                        textColor = SurfaceWhite,
+                        height = 52.dp,
+                        modifier = Modifier.fillMaxWidth()
                     )
                 } else {
                     Column(

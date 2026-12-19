@@ -30,6 +30,8 @@ import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import androidx.annotation.DrawableRes
+import com.example.R
 import com.example.ui.theme.AquaPrimary
 import com.example.ui.theme.AquaSeafoam
 import com.example.ui.theme.BlushPeach
@@ -43,13 +45,14 @@ import com.example.ui.theme.SurfaceWhite
 import com.example.ui.theme.TerracottaCoral
 
 /**
- * 100%-inanimate folded paper & crayon craft buddies for Pop-Up Notebook Studio.
+ * 100%-inanimate folded paper & 3D clay toy buddies for Haho Learn.
  * Hard rule: ZERO eyes, mouths, noses, or facial features anywhere.
+ * IDs ("boat", "plane", "rocket") stay unchanged so saved child profiles keep working seamlessly.
  */
-enum class PaperBuddy(val id: String, val label: String) {
-    ORIGAMI_BOAT("boat", "Perahu Komo"),
-    PAPER_AIRPLANE("plane", "Pesawat Kertas"),
-    CRAYON_ROCKET("rocket", "Roket Krayon");
+enum class PaperBuddy(val id: String, val label: String, @DrawableRes val clayRes: Int) {
+    ORIGAMI_BOAT("boat", "Kapal Komo", R.drawable.clay_buddy_komo),
+    PAPER_AIRPLANE("plane", "Bola Kaca", R.drawable.clay_buddy_bola),
+    CRAYON_ROCKET("rocket", "Sedotan Ceria", R.drawable.clay_buddy_sedotan);
 
     companion object {
         fun fromId(id: String?): PaperBuddy = entries.firstOrNull { it.id == id } ?: ORIGAMI_BOAT

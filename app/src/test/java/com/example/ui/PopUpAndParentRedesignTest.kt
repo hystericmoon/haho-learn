@@ -7,6 +7,7 @@ import androidx.activity.compose.setContent
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.createEmptyComposeRule
 import androidx.compose.ui.test.onAllNodesWithTag
+import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
@@ -96,8 +97,8 @@ class PopUpAndParentRedesignTest {
                 }
             }
             idle()
-            composeRule.onNodeWithText("Haho Learn").assertIsDisplayed()
-            composeRule.onNodeWithText("Buku Kertas, Tinta & Krayon").assertIsDisplayed()
+            composeRule.onNodeWithContentDescription("Haho Learn").assertIsDisplayed()
+            composeRule.onNodeWithText("Belajar seru setiap hari").assertIsDisplayed()
             if (System.getenv("HAHO_UI_AUDIT") == "1") {
                 val outDir = File(System.getenv("HAHO_UI_AUDIT_OUT") ?: "/tmp/ui-audit", "custom").apply { mkdirs() }
                 var bmp: android.graphics.Bitmap? = null

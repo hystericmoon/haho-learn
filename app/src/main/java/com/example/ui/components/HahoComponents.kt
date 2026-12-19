@@ -76,6 +76,21 @@ import com.example.ui.theme.BorderWarm
 import com.example.ui.theme.ChartreuseLime
 import com.example.ui.theme.DisabledFill
 import com.example.ui.theme.DisabledInk
+import com.example.ui.theme.ClayCardLip
+import com.example.ui.theme.ClayCocoa
+import com.example.ui.theme.ClayCoralLip
+import com.example.ui.theme.ClayCoralPink
+import com.example.ui.theme.ClayCoralTint
+import com.example.ui.theme.ClayCoralTintLip
+import com.example.ui.theme.ClayGlassWhite
+import com.example.ui.theme.ClayMintGreen
+import com.example.ui.theme.ClayMintLip
+import com.example.ui.theme.ClayMintTint
+import com.example.ui.theme.ClayMintTintLip
+import com.example.ui.theme.ClaySkyBlue
+import com.example.ui.theme.ClaySkyLip
+import com.example.ui.theme.ClaySkyTint
+import com.example.ui.theme.ClaySkyTintLip
 import com.example.ui.theme.FeedbackCorrectBg
 import com.example.ui.theme.FeedbackRetryAccent
 import com.example.ui.theme.FeedbackRetryBg
@@ -559,16 +574,18 @@ fun HahoFeedbackSheet(
         ) + fadeOut(tween(140)),
         modifier = modifier
     ) {
-        val sheetBg = if (isCorrect) FeedbackCorrectBg else FeedbackRetryBg
+        val sheetBg = if (isCorrect) ClayMintTint else ClayCoralTint
+        val sheetLip = if (isCorrect) ClayMintLip.copy(alpha = 0.45f) else ClayCoralLip.copy(alpha = 0.45f)
         val title = if (isCorrect) "Hebat sekali!" else "Hampir tepat! Yuk, lihat caranya."
 
-        Box(
+        ClayGlassCard(
+            fillColor = sheetBg,
+            lipColor = sheetLip,
+            cornerRadius = 24.dp,
+            lipHeight = 5.dp,
+            contentPadding = PaddingValues(horizontal = 20.dp, vertical = 16.dp),
             modifier = Modifier
                 .fillMaxWidth()
-                .clip(RoundedCornerShape(HahoTokens.RadiusLarge))
-                .background(sheetBg)
-                .border(HahoTokens.OutlineStandard, InkNavy, RoundedCornerShape(HahoTokens.RadiusLarge))
-                .padding(horizontal = 20.dp, vertical = 16.dp)
                 .testTag("feedback_sheet")
         ) {
             BoxWithConstraints(modifier = Modifier.fillMaxWidth()) {
@@ -707,35 +724,41 @@ fun HahoAnswerOption(
     minHeight: Dp = Dp.Unspecified
 ) {
     val fill = when (optionState) {
-        AnswerOptionState.CORRECT -> AquaPrimary
-        AnswerOptionState.WRONG -> BlushPeach
-        AnswerOptionState.SELECTED -> AquaPrimary
+        AnswerOptionState.CORRECT -> ClayMintGreen
+        AnswerOptionState.WRONG -> ClayCoralTint
+        AnswerOptionState.SELECTED -> ClaySkyBlue
         AnswerOptionState.DIMMED -> SurfaceMuted
-        AnswerOptionState.IDLE -> SurfaceWhite
+        AnswerOptionState.IDLE -> ClayGlassWhite
     }
-    val borderColor = when (optionState) {
-        AnswerOptionState.DIMMED -> BorderWarm
-        AnswerOptionState.WRONG -> TerracottaCoral
-        else -> InkNavy
+    val lip = when (optionState) {
+        AnswerOptionState.CORRECT -> ClayMintLip
+        AnswerOptionState.WRONG -> ClayCoralLip
+        AnswerOptionState.SELECTED -> ClaySkyLip
+        AnswerOptionState.DIMMED -> ClayCardLip.copy(alpha = 0.4f)
+        AnswerOptionState.IDLE -> ClayCardLip
     }
-    val inkColor = if (optionState == AnswerOptionState.DIMMED) InkMuted else InkNavy
+    val inkColor = when (optionState) {
+        AnswerOptionState.CORRECT, AnswerOptionState.SELECTED -> SurfaceWhite
+        AnswerOptionState.DIMMED -> InkMuted
+        else -> ClayCocoa
+    }
     val stateText = when (optionState) {
         AnswerOptionState.CORRECT -> "Jawaban benar"
         AnswerOptionState.WRONG -> "Jawabanmu, belum tepat"
         else -> null
     }
 
-    HahoTile(
+    ClayGlassCard(
         fillColor = fill,
-        borderColor = borderColor,
-        cornerRadius = HahoTokens.RadiusMedium,
-        shadowSize = if (optionState == AnswerOptionState.DIMMED) 0.dp else HahoTokens.ShadowSmall,
+        lipColor = lip,
+        cornerRadius = 22.dp,
+        lipHeight = if (optionState == AnswerOptionState.DIMMED) 1.dp else 5.dp,
         contentPadding = contentPadding,
         onClick = if (locked) null else onClick,
         modifier = modifier
             .fillMaxWidth()
             .then(
-                if (minHeight != Dp.Unspecified) Modifier.heightIn(min = minHeight + HahoTokens.ShadowSmall)
+                if (minHeight != Dp.Unspecified) Modifier.heightIn(min = minHeight + 5.dp)
                 else Modifier
             )
             .semantics(mergeDescendants = true) {
@@ -755,14 +778,17 @@ fun HahoAnswerOption(
                         when (optionState) {
                             AnswerOptionState.SELECTED, AnswerOptionState.CORRECT -> SurfaceWhite
                             AnswerOptionState.WRONG -> SurfaceWhite
-                            else -> Color(0xFFFEF9EB)
+                            else -> Color(0xFFFFF8F0)
                         },
                         CircleShape
-                    )
-                    .border(HahoTokens.OutlineThin, InkNavy, CircleShape),
+                    ),
                 contentAlignment = Alignment.Center
             ) {
-                Text(text = letter, style = MaterialTheme.typography.titleMedium, color = InkNavy)
+                Text(
+                    text = letter,
+                    style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                    color = ClayCocoa
+                )
             }
             ScriptText(
                 text = text,
@@ -774,13 +800,13 @@ fun HahoAnswerOption(
                 AnswerOptionState.CORRECT -> Icon(
                     imageVector = Icons.Rounded.CheckCircle,
                     contentDescription = null,
-                    tint = InkNavy,
+                    tint = SurfaceWhite,
                     modifier = Modifier.size(28.dp)
                 )
                 AnswerOptionState.WRONG -> Icon(
                     imageVector = Icons.Rounded.Close,
                     contentDescription = null,
-                    tint = TerracottaCoral,
+                    tint = ClayCoralLip,
                     modifier = Modifier.size(28.dp)
                 )
                 else -> Unit

@@ -67,7 +67,19 @@ import androidx.compose.ui.text.TextStyle
 import com.example.R
 import com.example.data.model.PracticeItem
 import com.example.ui.PracticeUiState
+import com.example.ui.components.ClayGlassCard
+import com.example.ui.components.ClayGlassPill
+import com.example.ui.components.ClayGlassProgressBar
 import com.example.ui.components.HahoButton
+import com.example.ui.theme.ClayCardLip
+import com.example.ui.theme.ClayCocoa
+import com.example.ui.theme.ClayCreamCanvas
+import com.example.ui.theme.ClayGlassWhite
+import com.example.ui.theme.ClayMintGreen
+import com.example.ui.theme.ClaySkyBlue
+import com.example.ui.theme.ClaySkyTint
+import com.example.ui.theme.ClaySkyTintLip
+import com.example.ui.theme.ClaySunnyYellow
 import com.example.ui.components.LatinFallbackLine
 import com.example.ui.components.ScriptText
 import com.example.ui.components.HahoFeedbackSheet
@@ -172,7 +184,7 @@ fun PracticeScreen(
     BoxWithConstraints(
         modifier = modifier
             .fillMaxSize()
-            .background(SurfaceWhite)
+            .background(ClayCreamCanvas)
             .windowInsetsPadding(WindowInsets.safeDrawing)
     ) {
         val layout = hahoLayout(maxWidth, maxHeight)
@@ -187,7 +199,7 @@ fun PracticeScreen(
                 .padding(horizontal = padH, vertical = 12.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp)
         ) {
-            // Top Navigation & Progress Bar
+            // Top Navigation & Glossy Progress Bar (Clay + Glass)
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 verticalAlignment = Alignment.CenterVertically,
@@ -197,45 +209,57 @@ fun PracticeScreen(
                     icon = Icons.AutoMirrored.Rounded.ArrowBack,
                     contentDescription = stringResource(R.string.cd_back),
                     onClick = onExit,
-                    fillColor = InkBlack,
-                    iconTint = SurfaceWhite,
+                    fillColor = ClayGlassWhite,
+                    iconTint = ClayCocoa,
                     modifier = Modifier.testTag("practice_back_button")
                 )
 
-                Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(5.dp)) {
                     Row(
                         verticalAlignment = Alignment.CenterVertically,
                         horizontalArrangement = Arrangement.spacedBy(8.dp)
                     ) {
                         Text(
                             text = state.topic?.title.orEmpty(),
-                            style = MaterialTheme.typography.titleMedium,
-                            color = InkNavy,
+                            style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                            color = ClayCocoa,
                             maxLines = 2,
                             overflow = TextOverflow.Ellipsis,
                             modifier = Modifier.weight(1f, fill = false)
                         )
                         if (isWide || state.isRetryItem) {
-                            HahoStickerBadge(
+                            ClayGlassPill(
                                 text = if (state.isRetryItem) "Ulangi" else state.elementName,
-                                fillColor = if (state.isRetryItem) PastelPeach else PastelSky
+                                fillColor = if (state.isRetryItem) PastelPeach else ClaySkyTint,
+                                lipColor = if (state.isRetryItem) PastelPeach else ClaySkyTintLip,
+                                textColor = ClayCocoa
                             )
                         }
                     }
-                    HahoProgressBar(
-                        progress = progressRatio,
-                        fillColor = PeriwinkleBlue,
-                        height = 14.dp,
-                        label = "${state.currentIndex + 1}/${state.items.size}"
-                    )
+                    Row(
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        ClayGlassProgressBar(
+                            progress = progressRatio,
+                            fillColor = ClayMintGreen,
+                            height = 14.dp,
+                            modifier = Modifier.weight(1f)
+                        )
+                        Text(
+                            text = "${state.currentIndex + 1} / ${state.items.size}",
+                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                            color = ClayCocoa
+                        )
+                    }
                 }
 
                 if (state.fase == "A" && isWide) {
                     HahoButton(
                         text = stringResource(R.string.practice_listen),
                         onClick = onSpeakPrompt,
-                        fillColor = MarigoldAmber,
-                        textColor = InkNavy,
+                        fillColor = ClaySkyBlue,
+                        textColor = SurfaceWhite,
                         leadingIcon = Icons.AutoMirrored.Rounded.VolumeUp,
                         shadowSize = HahoTokens.ShadowSmall,
                         contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
@@ -246,8 +270,8 @@ fun PracticeScreen(
                         icon = Icons.AutoMirrored.Rounded.VolumeUp,
                         contentDescription = stringResource(R.string.cd_listen_audio),
                         onClick = onSpeakPrompt,
-                        fillColor = MarigoldAmber,
-                        iconTint = InkNavy,
+                        fillColor = ClaySkyBlue,
+                        iconTint = SurfaceWhite,
                         modifier = Modifier.testTag("practice_audio_button")
                     )
                 }
@@ -257,8 +281,8 @@ fun PracticeScreen(
                         icon = Icons.AutoMirrored.Rounded.MenuBook,
                         contentDescription = "Buka kartu belajar dulu",
                         onClick = onOpenLearnFirst,
-                        fillColor = PastelSky,
-                        iconTint = InkNavy,
+                        fillColor = ClaySkyTint,
+                        iconTint = ClayCocoa,
                         modifier = Modifier.testTag("practice_learn_first_button")
                     )
                 }
@@ -267,8 +291,8 @@ fun PracticeScreen(
                     icon = Icons.Rounded.Edit,
                     contentDescription = "Buka kertas coret-coret",
                     onClick = onToggleScratchpad,
-                    fillColor = if (state.showScratchpad) PastelMint else PaperWarm,
-                    iconTint = InkNavy,
+                    fillColor = if (state.showScratchpad) ClayMintGreen else ClayGlassWhite,
+                    iconTint = ClayCocoa,
                     modifier = Modifier.testTag("practice_scratchpad_button")
                 )
 
@@ -276,7 +300,8 @@ fun PracticeScreen(
                     icon = Icons.Rounded.Lightbulb,
                     contentDescription = stringResource(R.string.cd_hint),
                     onClick = onToggleHint,
-                    fillColor = if (state.showHint) PastelPeach else PastelButter,
+                    fillColor = if (state.showHint) PastelPeach else ClaySunnyYellow,
+                    iconTint = ClayCocoa,
                     modifier = Modifier.testTag("practice_hint_button")
                 )
             }
@@ -513,11 +538,11 @@ private fun QuestionStagePane(
         },
         verticalArrangement = Arrangement.spacedBy(12.dp)
     ) {
-        HahoTile(
-            fillColor = CanvasCream,
-            borderColor = InkNavy,
-            cornerRadius = HahoTokens.RadiusLarge,
-            shadowSize = HahoTokens.ShadowSmall,
+        ClayGlassCard(
+            fillColor = ClayGlassWhite,
+            lipColor = ClayCardLip,
+            cornerRadius = 26.dp,
+            lipHeight = 6.dp,
             contentPadding = PaddingValues(20.dp),
             modifier = Modifier.fillMaxWidth()
         ) {

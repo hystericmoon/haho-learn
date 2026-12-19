@@ -3,6 +3,7 @@ package com.example.ui.components
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.tween
 import androidx.compose.foundation.Canvas
+import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
@@ -11,6 +12,7 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
@@ -18,10 +20,12 @@ import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
@@ -40,7 +44,9 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
@@ -48,19 +54,20 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.example.ui.theme.AquaPrimary
+import com.example.R
 import com.example.ui.theme.AquaSeafoam
-import com.example.ui.theme.BlushPeach
-import com.example.ui.theme.CanvasCream
-import com.example.ui.theme.ChartreuseLime
-import com.example.ui.theme.HahoTokens
-import com.example.ui.theme.InkNavy
-import com.example.ui.theme.MarigoldAmber
-import com.example.ui.theme.PaperWarm
-import com.example.ui.theme.PeriwinkleBlue
-import com.example.ui.theme.SunnyYellow
+import com.example.ui.theme.ClayCardLip
+import com.example.ui.theme.ClayCocoa
+import com.example.ui.theme.ClayCreamCanvas
+import com.example.ui.theme.ClayGlassRim
+import com.example.ui.theme.ClayGlassWhite
+import com.example.ui.theme.ClayMintTint
+import com.example.ui.theme.ClaySkyBlue
+import com.example.ui.theme.ClaySunnyLip
+import com.example.ui.theme.ClaySunnyTint
+import com.example.ui.theme.ClaySunnyTintLip
+import com.example.ui.theme.ClaySunnyYellow
 import com.example.ui.theme.SurfaceWhite
-import com.example.ui.theme.TerracottaCoral
 import kotlinx.coroutines.delay
 
 /**
@@ -107,11 +114,7 @@ fun PopUpBookOpeningOverlay(
         modifier = modifier
             .fillMaxSize()
             .graphicsLayer { alpha = overlayAlpha }
-            .notebookDotBackground(
-                backgroundColor = CanvasCream,
-                ruledLines = true,
-                showMarginRule = true
-            )
+            .background(ClayCreamCanvas)
             .clickable(
                 interactionSource = remember { MutableInteractionSource() },
                 indication = null,
@@ -127,49 +130,40 @@ fun PopUpBookOpeningOverlay(
             .testTag("popup_opening_overlay")
     ) {
         val isWide = maxWidth >= 600.dp
-        val popScale = (0.72f + 0.28f * p).coerceIn(0.72f, 1f)
-        val popRisePx = (1f - p) * 44f
+        val popScale = (0.76f + 0.24f * p).coerceIn(0.76f, 1f)
+        val popRisePx = (1f - p) * 38f
         val wingSlideFraction = p
 
-        // Stepped cut-paper landscape backdrop at bottom
+        // Soft sculpted pastel clay waves at bottom (zero harsh outlines)
         Canvas(
             modifier = Modifier
                 .fillMaxSize()
-                .semantics { contentDescription = "Pembuka buku tempel Haho Learn" }
+                .semantics { contentDescription = "Pembuka Haho Learn" }
         ) {
             val w = size.width
             val h = size.height
-            // Center book spine crease
-            drawLine(
-                color = InkNavy.copy(alpha = 0.14f),
-                start = Offset(w / 2f, 0f),
-                end = Offset(w / 2f, h),
-                strokeWidth = 2.dp.toPx()
-            )
-            // Back chartreuse hill
             val hill = Path().apply {
                 moveTo(0f, h)
                 lineTo(0f, h * 0.78f)
-                quadraticTo(w * 0.28f, h * 0.66f, w * 0.56f, h * 0.78f)
-                quadraticTo(w * 0.80f, h * 0.88f, w, h * 0.74f)
+                quadraticTo(w * 0.28f, h * 0.67f, w * 0.56f, h * 0.79f)
+                quadraticTo(w * 0.80f, h * 0.88f, w, h * 0.75f)
                 lineTo(w, h)
                 close()
             }
-            drawPath(hill, color = ChartreuseLime.copy(alpha = 0.72f))
+            drawPath(hill, color = ClayMintTint)
 
-            // Sunlit aqua wave fold
             val wave = Path().apply {
                 moveTo(0f, h)
-                lineTo(0f, h * 0.84f)
-                quadraticTo(w * 0.35f, h * 0.78f, w * 0.68f, h * 0.85f)
-                quadraticTo(w * 0.86f, h * 0.89f, w, h * 0.82f)
+                lineTo(0f, h * 0.85f)
+                quadraticTo(w * 0.35f, h * 0.79f, w * 0.68f, h * 0.86f)
+                quadraticTo(w * 0.86f, h * 0.90f, w, h * 0.83f)
                 lineTo(w, h)
                 close()
             }
-            drawPath(wave, color = AquaSeafoam)
+            drawPath(wave, color = AquaSeafoam.copy(alpha = 0.75f))
         }
 
-        // Center Pop-Up Stage
+        // Center Clay + Glass Pop-Up Stage with the exact Haho Learn logo + all 3 real 3D clay buddies
         Column(
             modifier = Modifier
                 .fillMaxSize()
@@ -178,91 +172,86 @@ fun PopUpBookOpeningOverlay(
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.Center
         ) {
-            Box(
+            ClayGlassCard(
+                fillColor = ClayGlassWhite,
+                lipColor = ClayCardLip,
+                cornerRadius = 34.dp,
+                lipHeight = 8.dp,
+                rimColor = ClayGlassRim,
+                contentPadding = PaddingValues(horizontal = if (isWide) 40.dp else 24.dp, vertical = if (isWide) 32.dp else 24.dp),
                 modifier = Modifier
+                    .widthIn(max = 520.dp)
+                    .fillMaxWidth()
                     .graphicsLayer {
                         scaleX = popScale
                         scaleY = popScale
                         translationY = popRisePx
                         alpha = (p * 1.35f).coerceIn(0f, 1f)
                     }
-                    .clip(RoundedCornerShape(HahoTokens.RadiusSheet))
-                    .background(SurfaceWhite)
-                    .border(HahoTokens.OutlineThick, InkNavy, RoundedCornerShape(HahoTokens.RadiusSheet))
-                    .padding(horizontal = if (isWide) 36.dp else 22.dp, vertical = if (isWide) 28.dp else 20.dp)
             ) {
                 Column(
+                    modifier = Modifier.fillMaxWidth(),
                     horizontalAlignment = Alignment.CenterHorizontally,
-                    verticalArrangement = Arrangement.spacedBy(12.dp)
+                    verticalArrangement = Arrangement.spacedBy(14.dp)
                 ) {
-                    FiveColorStripe(
-                        height = 5.dp,
+                    Image(
+                        painter = painterResource(id = R.drawable.clay_haho_logo),
+                        contentDescription = "Haho Learn",
+                        contentScale = ContentScale.Fit,
                         modifier = Modifier
-                            .width(if (isWide) 220.dp else 160.dp)
-                            .clip(CircleShape)
+                            .widthIn(max = if (isWide) 270.dp else 210.dp)
+                            .fillMaxWidth()
+                            .heightIn(max = if (isWide) 146.dp else 112.dp)
                     )
 
-                    // All 3 100%-inanimate paper-craft buddies popping up cleanly
+                    Text(
+                        text = "Belajar seru setiap hari",
+                        style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold),
+                        color = ClayCocoa.copy(alpha = 0.78f),
+                        textAlign = TextAlign.Center
+                    )
+
+                    // All 3 real 3D clay + glass buddies from the approved Karakter Mainan sheet
                     Row(
-                        horizontalArrangement = Arrangement.spacedBy(if (isWide) 20.dp else 10.dp),
+                        horizontalArrangement = Arrangement.spacedBy(if (isWide) 22.dp else 12.dp),
                         verticalAlignment = Alignment.Bottom
                     ) {
-                        val sideSize = if (isWide) 82.dp else 64.dp
-                        val mainSize = if (isWide) 108.dp else 84.dp
+                        val sideSize = if (isWide) 84.dp else 64.dp
+                        val mainSize = if (isWide) 108.dp else 82.dp
 
-                        PaperCraftBuddy(
-                            buddy = PaperBuddy.PAPER_AIRPLANE,
-                            pose = KomoPose.WAVING,
-                            size = sideSize,
-                            animate = false
+                        Image(
+                            painter = painterResource(id = R.drawable.clay_buddy_bola),
+                            contentDescription = null,
+                            contentScale = ContentScale.Fit,
+                            modifier = Modifier.size(sideSize)
                         )
-                        PaperCraftBuddy(
-                            buddy = activeBuddy,
-                            pose = KomoPose.CHEERING,
-                            size = mainSize,
-                            animate = false
+                        Image(
+                            painter = painterResource(id = R.drawable.clay_buddy_komo),
+                            contentDescription = null,
+                            contentScale = ContentScale.Fit,
+                            modifier = Modifier.size(mainSize)
                         )
-                        PaperCraftBuddy(
-                            buddy = if (activeBuddy == PaperBuddy.CRAYON_ROCKET) {
-                                PaperBuddy.ORIGAMI_BOAT
-                            } else {
-                                PaperBuddy.CRAYON_ROCKET
-                            },
-                            pose = KomoPose.WAVING,
-                            size = sideSize,
-                            animate = false
+                        Image(
+                            painter = painterResource(id = R.drawable.clay_buddy_sedotan),
+                            contentDescription = null,
+                            contentScale = ContentScale.Fit,
+                            modifier = Modifier.size(sideSize)
                         )
                     }
 
-                    Text(
-                        text = "Haho Learn",
-                        style = MaterialTheme.typography.displayLarge.copy(
-                            fontSize = if (isWide) 46.sp else 36.sp,
-                            lineHeight = if (isWide) 50.sp else 40.sp
-                        ),
-                        color = InkNavy,
-                        textAlign = TextAlign.Center
-                    )
-
-                    Text(
-                        text = "Buku Kertas, Tinta & Krayon",
-                        style = MaterialTheme.typography.titleMedium,
-                        color = PeriwinkleBlue,
-                        textAlign = TextAlign.Center
-                    )
-
                     Spacer(Modifier.height(2.dp))
 
-                    HahoStickerBadge(
+                    ClayGlassPill(
                         text = "Ketuk untuk langsung mulai",
-                        fillColor = SunnyYellow,
-                        textColor = InkNavy
+                        fillColor = ClaySunnyTint,
+                        lipColor = ClaySunnyTintLip,
+                        textColor = ClayCocoa
                     )
                 }
             }
         }
 
-        // Tactile left & right cardstock cover flaps sliding open from center
+        // Soft pastel clay doors sliding open from center
         if (!reducedMotion && wingSlideFraction < 0.99f) {
             Row(modifier = Modifier.fillMaxSize()) {
                 Box(
@@ -272,9 +261,7 @@ fun PopUpBookOpeningOverlay(
                         .graphicsLayer {
                             translationX = -size.width * wingSlideFraction
                         }
-                        .background(AquaPrimary)
-                        .crayonTextureOverlay(alpha = 0.25f)
-                        .border(2.dp, InkNavy)
+                        .background(ClaySkyBlue)
                 )
                 Box(
                     modifier = Modifier
@@ -283,9 +270,7 @@ fun PopUpBookOpeningOverlay(
                         .graphicsLayer {
                             translationX = size.width * wingSlideFraction
                         }
-                        .background(MarigoldAmber)
-                        .crayonTextureOverlay(alpha = 0.25f)
-                        .border(2.dp, InkNavy)
+                        .background(ClaySunnyYellow)
                 )
             }
         }

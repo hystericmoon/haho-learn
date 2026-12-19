@@ -59,15 +59,23 @@ import androidx.credentials.CustomCredential
 import androidx.credentials.GetCredentialRequest
 import androidx.credentials.exceptions.GetCredentialCancellationException
 import com.example.R
-import com.example.ui.components.HahoButton
-import com.example.ui.components.HahoStickerBadge
+import com.example.ui.components.ClayGlassButton
+import com.example.ui.components.ClayGlassCard
+import com.example.ui.components.ClayGlassPill
 import com.example.ui.theme.AquaSeafoam
 import com.example.ui.theme.BlushPeach
-import com.example.ui.theme.BunkyTangerine
-import com.example.ui.theme.ChartreuseLime
+import com.example.ui.theme.ClayCardLip
+import com.example.ui.theme.ClayCocoa
+import com.example.ui.theme.ClayCoralLip
+import com.example.ui.theme.ClayCoralPink
+import com.example.ui.theme.ClayGlassRim
+import com.example.ui.theme.ClayGlassWhite
+import com.example.ui.theme.ClayMintGreen
+import com.example.ui.theme.ClayMintLip
+import com.example.ui.theme.ClaySunnyLip
+import com.example.ui.theme.ClaySunnyYellow
 import com.example.ui.theme.HahoTokens
 import com.example.ui.theme.InkNavy
-import com.example.ui.theme.MarigoldAmber
 import com.example.ui.theme.SurfaceWhite
 import com.google.android.libraries.identity.googleid.GetGoogleIdOption
 import com.google.android.libraries.identity.googleid.GetSignInWithGoogleOption
@@ -293,162 +301,178 @@ fun AuthScreen(
                 .padding(horizontal = if (isWide) 28.dp else 18.dp, vertical = 14.dp),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
-            // Top corner floating pills (Prespa + Bunky style)
+            // Top corner floating clay-glass pills
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.SpaceBetween,
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    HahoStickerBadge(
+                    ClayGlassPill(
                         text = "Tanpa Internet",
-                        fillColor = ChartreuseLime,
-                        textColor = InkNavy
+                        fillColor = ClayMintGreen,
+                        lipColor = ClayMintLip,
+                        textColor = ClayCocoa
                     )
                     if (isWide) {
-                        HahoStickerBadge(
+                        ClayGlassPill(
                             text = "8 Pelajaran",
-                            fillColor = MarigoldAmber,
-                            textColor = InkNavy
+                            fillColor = ClaySunnyYellow,
+                            lipColor = ClaySunnyLip,
+                            textColor = ClayCocoa
                         )
                     }
                 }
-                HahoStickerBadge(
+                ClayGlassPill(
                     text = "Aman untuk Anak",
-                    fillColor = SurfaceWhite,
-                    textColor = InkNavy
+                    fillColor = ClayGlassWhite,
+                    lipColor = ClayCardLip,
+                    textColor = ClayCocoa
                 )
             }
 
-            // Centered open-sky hero (Sour Gummy plain solid navy + Quicksand + Bunky pills)
+            // Centered open-sky hero with the exact 3D Clay Haho Learn logo + bouncy buttons
             Column(
                 modifier = Modifier
                     .weight(1f)
-                    .widthIn(max = 380.dp)
+                    .widthIn(max = 396.dp)
                     .fillMaxWidth()
                     .verticalScroll(rememberScrollState()),
                 horizontalAlignment = Alignment.CenterHorizontally,
                 verticalArrangement = Arrangement.Center
             ) {
-                Text(
-                    text = "Haho Learn",
-                    style = MaterialTheme.typography.displayLarge.copy(
-                        fontSize = if (isWide) 52.sp else 42.sp,
-                        lineHeight = if (isWide) 56.sp else 46.sp
-                    ),
-                    color = InkNavy,
-                    textAlign = TextAlign.Center
-                )
-
-                Spacer(modifier = Modifier.height(6.dp))
-
-                Text(
-                    text = "Belajar seru setiap hari",
-                    style = MaterialTheme.typography.bodyLarge.copy(
-                        fontSize = if (isWide) 19.sp else 17.sp,
-                        fontWeight = FontWeight.SemiBold
-                    ),
-                    color = InkNavy,
-                    textAlign = TextAlign.Center
-                )
-
-                if (!errorMessage.isNullOrBlank()) {
-                    Spacer(modifier = Modifier.height(14.dp))
-                    Box(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .background(BlushPeach, RoundedCornerShape(HahoTokens.RadiusMedium))
-                            .border(HahoTokens.OutlineStandard, InkNavy, RoundedCornerShape(HahoTokens.RadiusMedium))
-                            .padding(horizontal = 14.dp, vertical = 10.dp)
+                ClayGlassCard(
+                    fillColor = ClayGlassWhite.copy(alpha = 0.88f),
+                    lipColor = ClayCardLip.copy(alpha = 0.85f),
+                    cornerRadius = 32.dp,
+                    lipHeight = 7.dp,
+                    rimColor = ClayGlassRim,
+                    contentPadding = PaddingValues(horizontal = if (isWide) 28.dp else 22.dp, vertical = if (isWide) 28.dp else 22.dp),
+                    modifier = Modifier.fillMaxWidth()
+                ) {
+                    Column(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalAlignment = Alignment.CenterHorizontally
                     ) {
-                        Text(
-                            text = errorMessage.orEmpty(),
-                            style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.Bold),
-                            color = InkNavy,
-                            textAlign = TextAlign.Center,
-                            modifier = Modifier.fillMaxWidth()
+                        Image(
+                            painter = painterResource(id = R.drawable.clay_haho_logo),
+                            contentDescription = "Haho Learn",
+                            contentScale = ContentScale.Fit,
+                            modifier = Modifier
+                                .widthIn(max = if (isWide) 256.dp else 212.dp)
+                                .fillMaxWidth()
+                                .heightIn(max = if (isWide) 138.dp else 114.dp)
                         )
-                    }
-                }
 
-                Spacer(modifier = Modifier.height(if (isWide) 28.dp else 22.dp))
+                        Spacer(modifier = Modifier.height(4.dp))
 
-                if (isSigningIn || isCheckingSilent) {
-                    Row(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .heightIn(min = 56.dp)
-                            .background(BunkyTangerine, CircleShape)
-                            .border(HahoTokens.OutlineStandard, InkNavy, CircleShape)
-                            .padding(horizontal = 20.dp, vertical = 14.dp)
-                            .testTag("google_sign_in_button"),
-                        horizontalArrangement = Arrangement.Center,
-                        verticalAlignment = Alignment.CenterVertically
-                    ) {
-                        CircularProgressIndicator(
-                            modifier = Modifier.size(20.dp),
-                            color = SurfaceWhite,
-                            strokeWidth = 2.5.dp
-                        )
                         Text(
-                            text = if (isCheckingSilent) "  Memeriksa akun..." else "  Menghubungkan...",
-                            style = MaterialTheme.typography.labelLarge,
-                            color = SurfaceWhite
+                            text = "Belajar seru setiap hari",
+                            style = MaterialTheme.typography.titleMedium.copy(
+                                fontSize = if (isWide) 18.sp else 16.sp,
+                                fontWeight = FontWeight.Bold
+                            ),
+                            color = ClayCocoa.copy(alpha = 0.82f),
+                            textAlign = TextAlign.Center
                         )
-                    }
-                } else {
-                    HahoButton(
-                        text = "Masuk dengan Google",
-                        onClick = {
-                            errorMessage = null
-                            isSigningIn = true
-                            onGoogleSignInClicked(
-                                context = context,
-                                credentialManager = credentialManager,
-                                onAuthSuccess = {
-                                    isSigningIn = false
-                                    onAuthSuccess()
+
+                        if (!errorMessage.isNullOrBlank()) {
+                            Spacer(modifier = Modifier.height(14.dp))
+                            Box(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .background(BlushPeach, RoundedCornerShape(16.dp))
+                                    .border(1.5.dp, ClayCoralLip, RoundedCornerShape(16.dp))
+                                    .padding(horizontal = 14.dp, vertical = 10.dp)
+                            ) {
+                                Text(
+                                    text = errorMessage.orEmpty(),
+                                    style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.Bold),
+                                    color = ClayCocoa,
+                                    textAlign = TextAlign.Center,
+                                    modifier = Modifier.fillMaxWidth()
+                                )
+                            }
+                        }
+
+                        Spacer(modifier = Modifier.height(if (isWide) 22.dp else 18.dp))
+
+                        if (isSigningIn || isCheckingSilent) {
+                            Row(
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .heightIn(min = 56.dp)
+                                    .background(ClayCoralPink, CircleShape)
+                                    .border(2.dp, ClayCoralLip, CircleShape)
+                                    .padding(horizontal = 20.dp, vertical = 14.dp)
+                                    .testTag("google_sign_in_button"),
+                                horizontalArrangement = Arrangement.Center,
+                                verticalAlignment = Alignment.CenterVertically
+                            ) {
+                                CircularProgressIndicator(
+                                    modifier = Modifier.size(20.dp),
+                                    color = SurfaceWhite,
+                                    strokeWidth = 2.5.dp
+                                )
+                                Text(
+                                    text = if (isCheckingSilent) "  Memeriksa akun..." else "  Menghubungkan...",
+                                    style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                                    color = SurfaceWhite
+                                )
+                            }
+                        } else {
+                            ClayGlassButton(
+                                text = "Masuk dengan Google",
+                                onClick = {
+                                    errorMessage = null
+                                    isSigningIn = true
+                                    onGoogleSignInClicked(
+                                        context = context,
+                                        credentialManager = credentialManager,
+                                        onAuthSuccess = {
+                                            isSigningIn = false
+                                            onAuthSuccess()
+                                        },
+                                        onAuthError = { msg ->
+                                            isSigningIn = false
+                                            errorMessage = msg
+                                        },
+                                        scope = scope,
+                                        onAuthCancelled = {
+                                            isSigningIn = false
+                                        }
+                                    )
                                 },
-                                onAuthError = { msg ->
-                                    isSigningIn = false
-                                    errorMessage = msg
-                                },
-                                scope = scope,
-                                onAuthCancelled = {
-                                    isSigningIn = false
-                                }
+                                fillColor = ClayCoralPink,
+                                lipColor = ClayCoralLip,
+                                textColor = SurfaceWhite,
+                                leadingIcon = Icons.Rounded.CloudDone,
+                                height = 56.dp,
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .testTag("google_sign_in_button")
                             )
-                        },
-                        fillColor = BunkyTangerine,
-                        textColor = SurfaceWhite,
-                        borderColor = InkNavy,
-                        leadingIcon = Icons.Rounded.CloudDone,
-                        shadowSize = HahoTokens.ShadowMedium,
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .heightIn(min = 56.dp)
-                            .testTag("google_sign_in_button")
-                    )
+                        }
+
+                        Spacer(modifier = Modifier.height(12.dp))
+
+                        ClayGlassButton(
+                            text = if (showBackToLocal) "Kembali ke Mode Tanpa Akun" else "Lanjut tanpa masuk",
+                            onClick = onContinueWithoutLogin,
+                            enabled = !isSigningIn,
+                            fillColor = SurfaceWhite,
+                            lipColor = ClayCardLip,
+                            textColor = ClayCocoa,
+                            height = 54.dp,
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .testTag("continue_without_login_button")
+                        )
+                    }
                 }
-
-                Spacer(modifier = Modifier.height(12.dp))
-
-                HahoButton(
-                    text = if (showBackToLocal) "Kembali ke Mode Tanpa Akun" else "Lanjut tanpa masuk",
-                    onClick = onContinueWithoutLogin,
-                    enabled = !isSigningIn,
-                    fillColor = SurfaceWhite,
-                    textColor = InkNavy,
-                    borderColor = InkNavy,
-                    shadowSize = HahoTokens.ShadowMedium,
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .heightIn(min = 54.dp)
-                        .testTag("continue_without_login_button")
-                )
 
                 // Keep generous bottom clear space so shoreline toys & boat shine cleanly
-                Spacer(modifier = Modifier.height(if (isWide) 64.dp else 44.dp))
+                Spacer(modifier = Modifier.height(if (isWide) 60.dp else 40.dp))
             }
         }
     }

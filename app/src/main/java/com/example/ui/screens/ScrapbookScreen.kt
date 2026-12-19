@@ -57,13 +57,25 @@ import androidx.compose.ui.unit.dp
 import com.example.data.PaperStamp
 import com.example.data.ScrapbookCatalog
 import com.example.data.ScrapbookPlacement
-import com.example.ui.components.HahoButton
+import com.example.ui.components.ClayGlassButton
+import com.example.ui.components.ClayGlassCard
+import com.example.ui.components.ClayGlassPill
+import com.example.ui.components.clayGlassSurface
 import com.example.ui.components.HahoIconButton
-import com.example.ui.components.HahoStickerBadge
 import com.example.ui.components.NusantaraStickerArtwork
 import com.example.ui.components.scrapbookSceneDrawableRes
 import com.example.ui.components.stickerDrawableRes
 import com.example.ui.theme.BorderWarm
+import com.example.ui.theme.ClayCardLip
+import com.example.ui.theme.ClayCocoa
+import com.example.ui.theme.ClayCocoaLip
+import com.example.ui.theme.ClayCreamCanvas
+import com.example.ui.theme.ClayGlassRim
+import com.example.ui.theme.ClayGlassWhite
+import com.example.ui.theme.ClaySunnyLip
+import com.example.ui.theme.ClaySunnyTint
+import com.example.ui.theme.ClaySunnyTintLip
+import com.example.ui.theme.ClaySunnyYellow
 import com.example.ui.theme.CanvasCream
 import com.example.ui.theme.HahoTokens
 import com.example.ui.theme.InkBlack
@@ -102,19 +114,19 @@ fun ScrapbookScreen(
     Box(
         modifier = modifier
             .fillMaxSize()
-            .background(CanvasCream)
+            .background(ClayCreamCanvas)
             .windowInsetsPadding(WindowInsets.safeDrawing)
             .testTag("scrapbook_screen"),
         contentAlignment = Alignment.TopCenter
     ) {
         Column(
             modifier = Modifier
-                .widthIn(max = 920.dp)
+                .widthIn(max = 940.dp)
                 .fillMaxSize()
                 .padding(horizontal = 16.dp, vertical = 12.dp),
             verticalArrangement = Arrangement.spacedBy(10.dp)
         ) {
-            // Crisp single-row Top Bar (title never gets crushed!)
+            // Crisp single-row Clay + Glass Top Bar
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 verticalAlignment = Alignment.CenterVertically,
@@ -124,24 +136,25 @@ fun ScrapbookScreen(
                     icon = Icons.AutoMirrored.Rounded.ArrowBack,
                     contentDescription = "Kembali ke Karyaku",
                     onClick = onExit,
-                    fillColor = InkBlack,
+                    fillColor = ClayCocoa,
                     iconTint = SurfaceWhite,
                     modifier = Modifier.testTag("scrapbook_back")
                 )
                 Text(
                     text = "Papan Stiker",
                     style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
-                    color = InkNavy,
+                    color = ClayCocoa,
                     maxLines = 1,
                     overflow = TextOverflow.Ellipsis,
                     modifier = Modifier.weight(1f)
                 )
-                HahoStickerBadge(
+                ClayGlassPill(
                     text = "$totalStars",
-                    fillColor = MarigoldAmber,
+                    fillColor = ClaySunnyYellow,
+                    lipColor = ClaySunnyLip,
+                    textColor = ClayCocoa,
                     icon = Icons.Rounded.Star,
-                    iconTint = InkNavy,
-                    textColor = InkNavy
+                    iconTint = ClayCocoa
                 )
                 HahoIconButton(
                     icon = Icons.AutoMirrored.Rounded.Undo,
@@ -150,7 +163,7 @@ fun ScrapbookScreen(
                         if (placements.isNotEmpty()) onUpdatePlacements(placements.dropLast(1))
                     },
                     fillColor = PastelMint,
-                    iconTint = InkNavy,
+                    iconTint = ClayCocoa,
                     enabled = placements.isNotEmpty()
                 )
                 HahoIconButton(
@@ -158,7 +171,7 @@ fun ScrapbookScreen(
                     contentDescription = "Bersihkan semua stiker",
                     onClick = { onUpdatePlacements(emptyList()) },
                     fillColor = PastelPeach,
-                    iconTint = InkNavy,
+                    iconTint = ClayCocoa,
                     enabled = placements.isNotEmpty()
                 )
             }
@@ -167,11 +180,11 @@ fun ScrapbookScreen(
             Text(
                 text = "${unlocked.size}/${ScrapbookCatalog.stamps.size} stiker terbuka · Pilih latar & stiker, lalu ketuk gambar!",
                 style = MaterialTheme.typography.labelMedium,
-                color = InkMuted,
+                color = ClayCocoa.copy(alpha = 0.72f),
                 maxLines = 2
             )
 
-            // Scene backdrop switcher pills (clearly labeled!)
+            // Scene backdrop switcher pills (bouncy clay-glass capsules!)
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
@@ -180,25 +193,25 @@ fun ScrapbookScreen(
             ) {
                 ScrapbookCatalog.scenes.forEach { scene ->
                     val active = scene.id == selectedSceneId
-                    HahoButton(
+                    ClayGlassButton(
                         text = scene.title,
                         onClick = { onSelectScene(scene.id) },
-                        fillColor = if (active) InkNavy else SurfaceWhite,
-                        textColor = if (active) SurfaceWhite else InkNavy,
-                        shadowSize = if (active) 0.dp else HahoTokens.ShadowSmall,
-                        contentPadding = PaddingValues(horizontal = 16.dp, vertical = 10.dp),
+                        fillColor = if (active) ClayCocoa else ClayGlassWhite,
+                        lipColor = if (active) ClayCocoaLip else ClayCardLip,
+                        textColor = if (active) SurfaceWhite else ClayCocoa,
+                        height = 46.dp,
                         modifier = Modifier.testTag("scrapbook_scene_${scene.id}")
                     )
                 }
             }
 
-            // Illustrated Interactive Nusantara Scene Canvas
+            // Illustrated Interactive Nusantara Scene Canvas framed in soft frosted glass
             BoxWithConstraints(
                 modifier = Modifier
                     .weight(1f)
                     .fillMaxWidth()
-                    .clip(RoundedCornerShape(HahoTokens.RadiusLarge))
-                    .border(2.5.dp, InkNavy, RoundedCornerShape(HahoTokens.RadiusLarge))
+                    .clip(RoundedCornerShape(26.dp))
+                    .border(2.5.dp, ClayGlassRim, RoundedCornerShape(26.dp))
                     .pointerInput(selectedStampId, placements) {
                         detectTapGestures { tap ->
                             val fx = (tap.x / size.width.coerceAtLeast(1)).coerceIn(0.10f, 0.90f)
@@ -244,32 +257,43 @@ fun ScrapbookScreen(
                         modifier = Modifier
                             .align(Alignment.BottomCenter)
                             .padding(14.dp)
-                            .background(SurfaceWhite.copy(alpha = 0.94f), CircleShape)
-                            .border(1.5.dp, InkNavy, CircleShape)
-                            .padding(horizontal = 14.dp, vertical = 8.dp),
+                            .clayGlassSurface(
+                                fillColor = ClayGlassWhite,
+                                lipColor = ClayCardLip,
+                                cornerRadius = 999.dp,
+                                lipHeight = 2.dp
+                            )
+                            .padding(horizontal = 14.dp, vertical = 9.dp),
                         verticalAlignment = Alignment.CenterVertically,
                         horizontalArrangement = Arrangement.spacedBy(6.dp)
                     ) {
                         Icon(
                             imageVector = Icons.Rounded.TouchApp,
                             contentDescription = null,
-                            tint = InkNavy,
+                            tint = ClayCocoa,
                             modifier = Modifier.size(18.dp)
                         )
                         Text(
                             text = "Ketuk gambar untuk menempel stiker!",
-                            style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold),
-                            color = InkNavy
+                            style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
+                            color = ClayCocoa
                         )
                     }
                 }
             }
 
-            // Die-cut illustrated sticker tray
+            // Frosted-glass die-cut illustrated sticker tray
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .horizontalScroll(rememberScrollState()),
+                    .clayGlassSurface(
+                        fillColor = ClayGlassWhite,
+                        lipColor = ClayCardLip,
+                        cornerRadius = 24.dp,
+                        lipHeight = 4.dp
+                    )
+                    .horizontalScroll(rememberScrollState())
+                    .padding(horizontal = 10.dp, vertical = 10.dp),
                 horizontalArrangement = Arrangement.spacedBy(8.dp)
             ) {
                 ScrapbookCatalog.stamps.forEach { stamp ->
@@ -296,38 +320,43 @@ private fun StampTrayItem(
 ) {
     val bg = when {
         !unlocked -> PaperWarm
-        selected -> SunnyYellow
+        selected -> ClaySunnyTint
         else -> SurfaceWhite
     }
-    Column(
+    val lip = when {
+        !unlocked -> ClayCardLip.copy(alpha = 0.7f)
+        selected -> ClaySunnyLip
+        else -> ClayCardLip
+    }
+    ClayGlassCard(
+        fillColor = bg,
+        lipColor = lip,
+        cornerRadius = 18.dp,
+        lipHeight = if (selected) 4.dp else 2.dp,
+        contentPadding = PaddingValues(horizontal = 10.dp, vertical = 8.dp),
+        onClick = if (unlocked) onClick else null,
         modifier = Modifier
             .widthIn(min = 84.dp)
             .heightIn(min = 84.dp)
-            .clip(RoundedCornerShape(HahoTokens.RadiusMedium))
-            .background(bg)
-            .border(
-                width = if (selected) 2.5.dp else 1.5.dp,
-                color = if (selected) InkNavy else BorderWarm,
-                shape = RoundedCornerShape(HahoTokens.RadiusMedium)
-            )
-            .clickable(enabled = unlocked, role = Role.Button, onClick = onClick)
-            .padding(horizontal = 10.dp, vertical = 8.dp)
-            .testTag("stamp_${stamp.id}"),
-        horizontalAlignment = Alignment.CenterHorizontally,
-        verticalArrangement = Arrangement.spacedBy(4.dp)
+            .testTag("stamp_${stamp.id}")
     ) {
-        NusantaraStickerArtwork(
-            stickerId = stamp.id,
-            unlocked = unlocked,
-            contentDescription = if (unlocked) stamp.label else "Terkunci, butuh ${stamp.requiredStars} bintang",
-            size = 46.dp
-        )
-        Text(
-            text = if (unlocked) stamp.label else "${stamp.requiredStars} ★",
-            style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
-            color = if (unlocked) InkNavy else InkPurpleMuted,
-            maxLines = 1,
-            overflow = TextOverflow.Ellipsis
-        )
+        Column(
+            horizontalAlignment = Alignment.CenterHorizontally,
+            verticalArrangement = Arrangement.spacedBy(4.dp)
+        ) {
+            NusantaraStickerArtwork(
+                stickerId = stamp.id,
+                unlocked = unlocked,
+                contentDescription = if (unlocked) stamp.label else "Terkunci, butuh ${stamp.requiredStars} bintang",
+                size = 46.dp
+            )
+            Text(
+                text = if (unlocked) stamp.label else "${stamp.requiredStars} ★",
+                style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
+                color = if (unlocked) ClayCocoa else InkPurpleMuted,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis
+            )
+        }
     }
 }
