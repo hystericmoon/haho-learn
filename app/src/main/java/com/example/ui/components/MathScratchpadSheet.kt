@@ -7,9 +7,11 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.gestures.detectDragGestures
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
@@ -105,95 +107,192 @@ fun MathScratchpadOverlay(
             contentPadding = PaddingValues(16.dp),
             modifier = Modifier.fillMaxSize()
         ) {
-            Column(
-                modifier = Modifier.fillMaxSize(),
-                verticalArrangement = Arrangement.spacedBy(10.dp)
-            ) {
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+            BoxWithConstraints(modifier = Modifier.fillMaxSize()) {
+                val isCompact = maxWidth < 600.dp
+                Column(
+                    modifier = Modifier.fillMaxSize(),
+                    verticalArrangement = Arrangement.spacedBy(10.dp)
                 ) {
-                    Icon(
-                        imageVector = Icons.Rounded.Edit,
-                        contentDescription = null,
-                        tint = ClayCocoa,
-                        modifier = Modifier.size(24.dp)
-                    )
-                    Column(modifier = Modifier.weight(1f)) {
-                        Text(
-                            text = "Kertas Coret-Coret",
-                            style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
-                            color = ClayCocoa
-                        )
-                        if (questionPreview.isNotBlank()) {
-                            Text(
-                                text = questionPreview,
-                                style = MaterialTheme.typography.bodySmall,
-                                color = InkMuted,
-                                maxLines = 1,
-                                overflow = TextOverflow.Ellipsis
+                    if (isCompact) {
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            Icon(
+                                imageVector = Icons.Rounded.Edit,
+                                contentDescription = null,
+                                tint = ClayCocoa,
+                                modifier = Modifier.size(24.dp)
+                            )
+                            Column(modifier = Modifier.weight(1f)) {
+                                Text(
+                                    text = "Kertas Coret-Coret",
+                                    style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                                    color = ClayCocoa,
+                                    maxLines = 1,
+                                    overflow = TextOverflow.Ellipsis
+                                )
+                                if (questionPreview.isNotBlank()) {
+                                    Text(
+                                        text = questionPreview,
+                                        style = MaterialTheme.typography.bodySmall,
+                                        color = InkMuted,
+                                        maxLines = 1,
+                                        overflow = TextOverflow.Ellipsis
+                                    )
+                                }
+                            }
+                            HahoIconButton(
+                                icon = Icons.Rounded.Close,
+                                contentDescription = "Tutup kertas coret-coret",
+                                onClick = onClose,
+                                fillColor = ClayCocoa,
+                                iconTint = SurfaceWhite,
+                                modifier = Modifier.testTag("scratchpad_close")
+                            )
+                        }
+
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(6.dp)
+                        ) {
+                            penChoices.forEach { (label, color) ->
+                                val isSelected = selectedColor == color
+                                Box(
+                                    modifier = Modifier
+                                        .size(HahoTokens.TouchTargetMin)
+                                        .clayGlassSurface(
+                                            fillColor = if (isSelected) ClaySunnyYellow else ClayGlassWhite,
+                                            lipColor = if (isSelected) ClaySunnyLip else ClayCardLip,
+                                            cornerRadius = 999.dp,
+                                            lipHeight = 3.dp
+                                        )
+                                        .clip(CircleShape)
+                                        .clickable(role = Role.Button) { selectedColor = color }
+                                        .padding(bottom = 3.dp)
+                                        .semantics { contentDescription = "Warna pena $label" },
+                                    contentAlignment = Alignment.Center
+                                ) {
+                                    Box(
+                                        modifier = Modifier
+                                            .size(22.dp)
+                                            .background(color, CircleShape)
+                                    )
+                                }
+                            }
+
+                            Spacer(modifier = Modifier.weight(1f))
+
+                            HahoIconButton(
+                                icon = Icons.AutoMirrored.Rounded.Undo,
+                                contentDescription = "Batalkan goresan terakhir",
+                                onClick = { if (strokes.isNotEmpty()) strokes.removeAt(strokes.lastIndex) },
+                                fillColor = ClayMintTint,
+                                iconTint = ClayCocoa,
+                                modifier = Modifier.testTag("scratchpad_undo")
+                            )
+
+                            HahoIconButton(
+                                icon = Icons.Rounded.DeleteOutline,
+                                contentDescription = "Bersihkan semua coretan",
+                                onClick = {
+                                    strokes.clear()
+                                    activePoints = emptyList()
+                                },
+                                fillColor = ClayCoralTint,
+                                iconTint = ClayCocoa,
+                                modifier = Modifier.testTag("scratchpad_clear")
+                            )
+                        }
+                    } else {
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            Icon(
+                                imageVector = Icons.Rounded.Edit,
+                                contentDescription = null,
+                                tint = ClayCocoa,
+                                modifier = Modifier.size(24.dp)
+                            )
+                            Column(modifier = Modifier.weight(1f)) {
+                                Text(
+                                    text = "Kertas Coret-Coret",
+                                    style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                                    color = ClayCocoa
+                                )
+                                if (questionPreview.isNotBlank()) {
+                                    Text(
+                                        text = questionPreview,
+                                        style = MaterialTheme.typography.bodySmall,
+                                        color = InkMuted,
+                                        maxLines = 1,
+                                        overflow = TextOverflow.Ellipsis
+                                    )
+                                }
+                            }
+
+                            Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
+                                penChoices.forEach { (label, color) ->
+                                    val isSelected = selectedColor == color
+                                    Box(
+                                        modifier = Modifier
+                                            .size(HahoTokens.TouchTargetMin)
+                                            .clayGlassSurface(
+                                                fillColor = if (isSelected) ClaySunnyYellow else ClayGlassWhite,
+                                                lipColor = if (isSelected) ClaySunnyLip else ClayCardLip,
+                                                cornerRadius = 999.dp,
+                                                lipHeight = 3.dp
+                                            )
+                                            .clip(CircleShape)
+                                            .clickable(role = Role.Button) { selectedColor = color }
+                                            .padding(bottom = 3.dp)
+                                            .semantics { contentDescription = "Warna pena $label" },
+                                        contentAlignment = Alignment.Center
+                                    ) {
+                                        Box(
+                                            modifier = Modifier
+                                                .size(22.dp)
+                                                .background(color, CircleShape)
+                                        )
+                                    }
+                                }
+                            }
+
+                            HahoIconButton(
+                                icon = Icons.AutoMirrored.Rounded.Undo,
+                                contentDescription = "Batalkan goresan terakhir",
+                                onClick = { if (strokes.isNotEmpty()) strokes.removeAt(strokes.lastIndex) },
+                                fillColor = ClayMintTint,
+                                iconTint = ClayCocoa,
+                                modifier = Modifier.testTag("scratchpad_undo")
+                            )
+
+                            HahoIconButton(
+                                icon = Icons.Rounded.DeleteOutline,
+                                contentDescription = "Bersihkan semua coretan",
+                                onClick = {
+                                    strokes.clear()
+                                    activePoints = emptyList()
+                                },
+                                fillColor = ClayCoralTint,
+                                iconTint = ClayCocoa,
+                                modifier = Modifier.testTag("scratchpad_clear")
+                            )
+
+                            HahoIconButton(
+                                icon = Icons.Rounded.Close,
+                                contentDescription = "Tutup kertas coret-coret",
+                                onClick = onClose,
+                                fillColor = ClayCocoa,
+                                iconTint = SurfaceWhite,
+                                modifier = Modifier.testTag("scratchpad_close")
                             )
                         }
                     }
-
-                    Row(horizontalArrangement = Arrangement.spacedBy(6.dp)) {
-                        penChoices.forEach { (label, color) ->
-                            val isSelected = selectedColor == color
-                            Box(
-                                modifier = Modifier
-                                    .size(HahoTokens.TouchTargetMin)
-                                    .clayGlassSurface(
-                                        fillColor = if (isSelected) ClaySunnyYellow else ClayGlassWhite,
-                                        lipColor = if (isSelected) ClaySunnyLip else ClayCardLip,
-                                        cornerRadius = 999.dp,
-                                        lipHeight = 3.dp
-                                    )
-                                    .clip(CircleShape)
-                                    .clickable(role = Role.Button) { selectedColor = color }
-                                    .padding(bottom = 3.dp)
-                                    .semantics { contentDescription = "Warna pena $label" },
-                                contentAlignment = Alignment.Center
-                            ) {
-                                Box(
-                                    modifier = Modifier
-                                        .size(22.dp)
-                                        .background(color, CircleShape)
-                                )
-                            }
-                        }
-                    }
-
-                    HahoIconButton(
-                        icon = Icons.AutoMirrored.Rounded.Undo,
-                        contentDescription = "Batalkan goresan terakhir",
-                        onClick = { if (strokes.isNotEmpty()) strokes.removeAt(strokes.lastIndex) },
-                        fillColor = ClayMintTint,
-                        iconTint = ClayCocoa,
-                        modifier = Modifier.testTag("scratchpad_undo")
-                    )
-
-                    HahoIconButton(
-                        icon = Icons.Rounded.DeleteOutline,
-                        contentDescription = "Bersihkan semua coretan",
-                        onClick = {
-                            strokes.clear()
-                            activePoints = emptyList()
-                        },
-                        fillColor = ClayCoralTint,
-                        iconTint = ClayCocoa,
-                        modifier = Modifier.testTag("scratchpad_clear")
-                    )
-
-                    HahoIconButton(
-                        icon = Icons.Rounded.Close,
-                        contentDescription = "Tutup kertas coret-coret",
-                        onClick = onClose,
-                        fillColor = ClayCocoa,
-                        iconTint = SurfaceWhite,
-                        modifier = Modifier.testTag("scratchpad_close")
-                    )
-                }
 
                 Box(
                     modifier = Modifier
@@ -281,6 +380,7 @@ fun MathScratchpadOverlay(
                         )
                     }
                 }
+            }
             }
         }
     }

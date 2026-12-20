@@ -1,9 +1,9 @@
 {
-  "latest_version_code": 17,
-  "latest_version_name": "1.15",
-  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.15/haho-learn-v1.15.apk",
+  "latest_version_code": 18,
+  "latest_version_name": "1.16",
+  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.16/haho-learn-v1.16.apk",
   "store_url": "https://github.com/hystericmoon/haho-learn/releases/latest",
-  "release_notes": "Pembaruan v1.15: tampilan baru Clay dan Glass dengan layar Hari Ini yang hidup, 4 latar diorama serta 24 stiker clay baru, pengaturan jumlah soal per sesi (10/15/20), pelajaran pilihan Bahasa Jepang Dasar SD, dan tampilan layar latihan yang lebih rapi di ponsel.",
+  "release_notes": "Pembaruan v1.16: fitur Mengaji Iqra dan Ummi tanpa internet, ikon teman belajar yang jauh lebih tajam tanpa bayangan, ikon Bahasa Jepang yang lebih rapi, papan kertas coret-coret yang nyaman di ponsel, serta perbaikan pemutaran suara pelajaran.",
   "content_version": 1,
   "content_files": []
 }

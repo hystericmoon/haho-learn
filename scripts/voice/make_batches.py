@@ -9,7 +9,10 @@ times is left alone (stuck) and shown by status.py.
 """
 import argparse
 import json
+import re
 from common import *
+
+ARABIC_RE = re.compile(r"[\u0600-\u06FF]")
 
 MAX_FAILS = 4
 LANG_ORDER = {"id": 0, "en": 1, "ar": 2}
@@ -77,11 +80,12 @@ def main():
         if fails >= MAX_FAILS:
             continue
         prio = unit_priority(u, topic_kelas)
-        groups.setdefault((prio, u["lang"], bool(u["slow"]), fails), []).append(u)
+        has_ar = bool(ARABIC_RE.search(u["text"]))
+        groups.setdefault((prio, u["lang"], has_ar, bool(u["slow"]), fails), []).append(u)
 
     made = 0
-    order = lambda item: (item[0][0], item[0][3], LANG_ORDER.get(item[0][1], 9), item[0][2])
-    for (prio, lang, slow, fails), units in sorted(groups.items(), key=order):
+    order = lambda item: (item[0][0], item[0][4], LANG_ORDER.get(item[0][1], 9), item[0][2], item[0][3])
+    for (prio, lang, has_ar, slow, fails), units in sorted(groups.items(), key=order):
         char_cap = max(1, MAX_CHARS >> fails)
         line_cap = max(1, MAX_LINES >> fails)
         sec_cap = max(20, MAX_EST_SECS >> fails)

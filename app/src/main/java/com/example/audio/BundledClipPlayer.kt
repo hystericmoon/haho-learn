@@ -69,14 +69,20 @@ internal class BundledClipPlayer(context: Context) : ClipSink {
     override suspend fun play(keys: List<String>) {
         if (keys.isEmpty()) return
         suspendCancellableCoroutine { cont ->
+            var myGen = -1
             main.post {
                 stopOnMain()
                 val gen = generation
+                myGen = gen
                 queue = ArrayDeque(keys)
                 onFinished = { if (cont.isActive) cont.resume(Unit) }
                 startFirst(gen)
             }
-            cont.invokeOnCancellation { main.post { stopOnMain() } }
+            cont.invokeOnCancellation {
+                main.post {
+                    if (myGen != -1 && generation == myGen) stopOnMain()
+                }
+            }
         }
     }
 

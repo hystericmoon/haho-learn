@@ -8,6 +8,8 @@ failure count so make_batches.py re-batches them in smaller groups.
 """
 import array
 import json
+import math
+import statistics
 import subprocess
 import sys
 import wave
@@ -178,7 +180,26 @@ def encode(pcm, out, slow=False):
 
 
 def plausible(dur, chars):
-    return max(0.15, 0.08 + 0.025 * chars) <= dur <= 2.5 + 0.50 * chars
+    return max(0.15, 0.08 + 0.025 * chars) <= dur <= 1.8 + 0.22 * chars
+
+
+def pearson_corr(xs, ys):
+    n = len(xs)
+    if n < 3:
+        return 1.0
+    mx, my = sum(xs) / n, sum(ys) / n
+    vx = sum((x - mx) ** 2 for x in xs)
+    vy = sum((y - my) ** 2 for y in ys)
+    if vx < 1e-9 or vy < 1e-9:
+        return 1.0
+    return sum((x - mx) * (y - my) for x, y in zip(xs, ys)) / math.sqrt(vx * vy)
+
+
+def relative_outlier(dur, chars, rate):
+    if chars < 10:
+        return False
+    exp_dur = rate * chars + 0.25
+    return dur > max(exp_dur * 1.65, exp_dur + 0.85) or dur < min(exp_dur * 0.55, exp_dur - 0.75)
 
 
 def _batch_texts(nnn, keys, texts_by_key):
@@ -210,19 +231,31 @@ def process(nnn, st, texts_by_key):
         return False, err
     n = int(SAMPLE_RATE * FRAME)
     pad = int(PAD / FRAME)
+    durs = [(e - s) * FRAME for (s, e) in segs]
+    rates = [d / max(c, 1) for d, c in zip(durs, expected_chars) if c >= 6 and d > 0]
+    med_rate = statistics.median(rates) if rates else 0.085
+    rate = max(0.06, min(0.14, med_rate))
+
+    if len(keys) >= 8:
+        r = pearson_corr(expected_chars, durs)
+        if r < 0.88:
+            return False, f"low duration-length correlation r={r:.3f}"
+
     good, bad = [], []
-    for key, text, (s, e) in zip(keys, batch_texts, segs):
-        dur = (e - s) * FRAME
+    for key, text, (s, e), dur in zip(keys, batch_texts, segs, durs):
         chars = len(text)
         if not plausible(dur, chars):
             bad.append((key, f"length {dur:.2f}s for {chars} chars"))
+            continue
+        if relative_outlier(dur, chars, rate):
+            bad.append((key, f"ratio {dur:.2f}s for {chars} chars (rate {rate:.3f})"))
             continue
         if key not in texts_by_key:
             continue
         s2, e2 = max(0, s - pad), min(len(rms), e + pad)
         good.append((key, a[s2 * n:e2 * n]))
-    # If more than 3 clips fail in one batch, reject the whole batch (likely misaligned/truncated).
-    if len(bad) > 3 or (len(keys) <= 5 and bad):
+    # If more than 2 clips (or >10%) fail in one batch, reject the whole batch (likely misaligned/truncated).
+    if len(bad) > 2 or (len(keys) > 0 and len(bad) / len(keys) > 0.10):
         k, reason = bad[0]
         return False, f"{len(bad)} bad clips (first: {k} {reason})"
     for key, pcm in good:

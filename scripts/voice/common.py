@@ -17,9 +17,9 @@ CLIPS = GEMINI / "clips"
 
 FFMPEG = os.environ.get("FFMPEG", "/opt/homebrew/bin/ffmpeg")
 SAMPLE_RATE = 24000
-MAX_CHARS = 4800
-MAX_LINES = 75
-MAX_EST_SECS = 480
+MAX_CHARS = 1800
+MAX_LINES = 25
+MAX_EST_SECS = 160
 
 PROMPTS = {
     "id": "Bacakan setiap baris di bawah ini dengan hangat dan jelas, untuk anak SD. "
