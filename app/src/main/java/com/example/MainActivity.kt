@@ -62,6 +62,7 @@ import com.example.ui.screens.CreateReflectScreen
 import com.example.ui.screens.FlashcardScreen
 import com.example.ui.screens.GradePickerScreen
 import com.example.ui.screens.HomeScreen
+import com.example.ui.screens.MengajiScreen
 import com.example.ui.screens.ParentDashboardScreen
 import com.example.ui.screens.ParentPinGateScreen
 import com.example.ui.screens.PhonicsScreen
@@ -330,6 +331,7 @@ internal fun HahoAppContent(
                     onOpenSpeaking = viewModel::openSpeaking,
                     onOpenScrapbook = viewModel::openScrapbook,
                     onOpenCoPlay = viewModel::openCoPlay,
+                    onOpenMengaji = viewModel::openMengaji,
                     onLaunchPinnedTopic = viewModel::launchPinnedTopic,
                     onOpenPhonicsStudio = viewModel::openPhonicsStudio,
                     onSwitchChild = viewModel::switchChildProfile,
@@ -474,6 +476,16 @@ internal fun HahoAppContent(
                 )
             }
 
+            AppScreen.MENGAJI -> {
+                MengajiScreen(
+                    passedPageIds = homeState.mengajiPassedPageIds,
+                    onExit = viewModel::exitActivity,
+                    onSpeakText = viewModel::speakMengajiText,
+                    onStopSpeech = viewModel::stopMengajiSpeech,
+                    onMarkPagePassed = viewModel::markMengajiPagePassed
+                )
+            }
+
             AppScreen.PARENT_PIN_GATE -> {
                 ParentPinGateScreen(
                     state = parentState,
@@ -503,6 +515,7 @@ internal fun HahoAppContent(
                     onToggleArabic = viewModel::setArabicEnabled,
                     onToggleBainaYadaik = viewModel::setBainaYadaikEnabled,
                     onToggleJapanese = viewModel::setJapaneseEnabled,
+                    onToggleMengaji = viewModel::setMengajiEnabled,
                     onSelectSessionSize = viewModel::setSessionSize,
                     onSelectSchoolType = viewModel::setSchoolType,
                     onToggleAutoUpdate = viewModel::toggleAutoUpdate,

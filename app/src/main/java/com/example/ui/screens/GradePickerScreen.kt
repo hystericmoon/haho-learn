@@ -120,7 +120,8 @@ fun GradePickerScreen(
         paiApproved: Boolean,
         arabicEnabled: Boolean,
         bainaYadaikEnabled: Boolean,
-        japaneseEnabled: Boolean
+        japaneseEnabled: Boolean,
+        mengajiEnabled: Boolean
     ) -> Unit)? = null
 ) {
     if (canCancel) {
@@ -377,7 +378,8 @@ private fun ParentOnboardingWizard(
         paiApproved: Boolean,
         arabicEnabled: Boolean,
         bainaYadaikEnabled: Boolean,
-        japaneseEnabled: Boolean
+        japaneseEnabled: Boolean,
+        mengajiEnabled: Boolean
     ) -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -389,6 +391,7 @@ private fun ParentOnboardingWizard(
     var arabicEnabled by rememberSaveable { mutableStateOf(false) }
     var bainaYadaikEnabled by rememberSaveable { mutableStateOf(false) }
     var japaneseEnabled by rememberSaveable { mutableStateOf(false) }
+    var mengajiEnabled by rememberSaveable { mutableStateOf(false) }
 
     BoxWithConstraints(
         modifier = modifier
@@ -525,7 +528,7 @@ private fun ParentOnboardingWizard(
                         Triple(
                             SchoolType.SWASTA_ISLAM.id,
                             "SD Swasta / Islam",
-                            "Menambah Sains Dini (Kelas 1–2) dan menyalakan Bahasa Arab secara bawaan."
+                            "Menambah Sains Dini (Kelas 1–2) serta menyarankan Bahasa Arab dan Belajar Mengaji."
                         )
                     )
                     Column(
@@ -544,6 +547,7 @@ private fun ParentOnboardingWizard(
                                 onClick = {
                                     selectedSchoolType = id
                                     arabicEnabled = isIslam
+                                    mengajiEnabled = isIslam
                                 },
                                 modifier = Modifier
                                     .fillMaxWidth()
@@ -650,6 +654,15 @@ private fun ParentOnboardingWizard(
                             onCheckedChange = { japaneseEnabled = it },
                             modifier = Modifier.testTag("onboarding_toggle_japanese")
                         )
+                        OnboardingSubjectToggleRow(
+                            title = "Belajar Mengaji (Iqra & Ummi)",
+                            subtitle = "Latihan membaca huruf hijaiyah bertahap Jilid 1–6 tanpa internet.",
+                            checked = mengajiEnabled,
+                            fill = if (mengajiEnabled) ClayMintTint else ClayGlassWhite,
+                            lip = if (mengajiEnabled) ClaySunnyLip else ClayCardLip,
+                            onCheckedChange = { mengajiEnabled = it },
+                            modifier = Modifier.testTag("onboarding_toggle_mengaji")
+                        )
                     }
 
                     Row(
@@ -675,7 +688,8 @@ private fun ParentOnboardingWizard(
                                     paiApproved,
                                     arabicEnabled,
                                     bainaYadaikEnabled,
-                                    japaneseEnabled
+                                    japaneseEnabled,
+                                    mengajiEnabled
                                 )
                             },
                             fillColor = ClayMintGreen,

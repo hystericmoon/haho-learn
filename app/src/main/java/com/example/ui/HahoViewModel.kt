@@ -88,6 +88,7 @@ enum class AppScreen {
     SPEAKING,
     SCRAPBOOK,
     COPLAY,
+    MENGAJI,
     PARENT_PIN_GATE,
     PARENT_DASHBOARD
 }
@@ -176,6 +177,8 @@ data class HomeUiState(
     val arabicEnabled: Boolean = false,
     val bainaYadaikEnabled: Boolean = false,
     val japaneseEnabled: Boolean = false,
+    val mengajiEnabled: Boolean = false,
+    val mengajiPassedPageIds: Set<String> = emptySet(),
     val schoolType: String = SchoolType.UMUM.id,
     val sessionSize: Int = DynamicQuestionEngine.DEFAULT_SESSION_SIZE,
     /** Null = not tried yet; true = no Arabic voice worked; false = Arabic was spoken. */
@@ -455,6 +458,7 @@ class HahoViewModel(
                     currentScreen == AppScreen.SPEAKING ||
                     currentScreen == AppScreen.SCRAPBOOK ||
                     currentScreen == AppScreen.COPLAY ||
+                    currentScreen == AppScreen.MENGAJI ||
                     currentScreen == AppScreen.PARENT_PIN_GATE ||
                     currentScreen == AppScreen.PARENT_DASHBOARD
 
@@ -475,6 +479,8 @@ class HahoViewModel(
                 val arabicOn = activeChild?.arabicEnabled ?: false
                 val bainaYadaikOn = activeChild?.let { isBainaYadaikEnabledFor(it.cloudKey) } ?: false
                 val japaneseOn = activeChild?.japaneseEnabled ?: false
+                val mengajiOn = activeChild?.let { isMengajiEnabledFor(it.cloudKey) } ?: false
+                val mengajiPassed = activeChild?.let { mengajiPassedPagesFor(it.cloudKey) } ?: emptySet()
                 val activeBuddy = activeChild?.let { paperBuddyFor(it.cloudKey) } ?: PaperBuddy.ORIGAMI_BOAT
                 val scrapbookScene = activeChild?.let { scrapbookSceneFor(it.cloudKey) } ?: "kebun"
                 val scrapbookItems = activeChild?.let { scrapbookPlacementsFor(it.cloudKey) } ?: emptyList()
@@ -522,6 +528,8 @@ class HahoViewModel(
                         arabicEnabled = arabicOn,
                         bainaYadaikEnabled = bainaYadaikOn,
                         japaneseEnabled = japaneseOn,
+                        mengajiEnabled = mengajiOn,
+                        mengajiPassedPageIds = mengajiPassed,
                         schoolType = schoolType,
                         autoUpdateEnabled = autoUpdate,
                         updateManifestUrl = manifestUrl,
@@ -1021,6 +1029,19 @@ class HahoViewModel(
         }
     }
 
+    private fun isMengajiEnabledFor(cloudKey: Long): Boolean =
+        audioPrefs.getBoolean("mengaji_$cloudKey", false)
+
+    private fun mengajiPassedPagesFor(cloudKey: Long): Set<String> =
+        audioPrefs.getStringSet("mengaji_passed_$cloudKey", emptySet()).orEmpty().toSet()
+
+    fun setMengajiEnabled(enabled: Boolean) {
+        val state = _homeState.value
+        val activeChild = state.childProfiles.firstOrNull { it.id == state.activeChildId } ?: return
+        audioPrefs.edit().putBoolean("mengaji_${activeChild.cloudKey}", enabled).apply()
+        _homeState.update { it.copy(mengajiEnabled = enabled) }
+    }
+
     fun setSchoolType(schoolType: SchoolType) {
         val childId = _homeState.value.activeChildId
         viewModelScope.launch {
@@ -1320,7 +1341,8 @@ class HahoViewModel(
         paiApproved: Boolean,
         arabicEnabled: Boolean,
         bainaYadaikEnabled: Boolean,
-        japaneseEnabled: Boolean
+        japaneseEnabled: Boolean,
+        mengajiEnabled: Boolean = false
     ) {
         viewModelScope.launch {
             val state = _homeState.value
@@ -1340,7 +1362,10 @@ class HahoViewModel(
             repository.setPaiParentApproved(paiApproved)
             val activeChild = repository.getChildProfileOnce(childId)
             if (activeChild != null) {
-                audioPrefs.edit().putBoolean("baina_yadaik_${activeChild.cloudKey}", bainaYadaikEnabled).apply()
+                audioPrefs.edit()
+                    .putBoolean("baina_yadaik_${activeChild.cloudKey}", bainaYadaikEnabled)
+                    .putBoolean("mengaji_${activeChild.cloudKey}", mengajiEnabled)
+                    .apply()
             }
             pushChildAndHouseholdInBackground(childId)
 
@@ -1359,6 +1384,7 @@ class HahoViewModel(
                     arabicEnabled = arabicEnabled,
                     bainaYadaikEnabled = bainaYadaikEnabled,
                     japaneseEnabled = japaneseEnabled,
+                    mengajiEnabled = mengajiEnabled,
                     showAllFaseTopics = false,
                     selectedElementId = null
                 )
@@ -2122,6 +2148,40 @@ class HahoViewModel(
         speaker.speak(SpeechUnits.option(text, SpeechUnits.ID))
     }
 
+    fun openMengaji() {
+        speaker.stop()
+        _homeState.update { it.copy(screen = AppScreen.MENGAJI) }
+    }
+
+    fun speakMengajiText(audioText: String) {
+        if (audioText.isBlank()) return
+        speaker.speak(SpeechUnits.option(audioText, SpeechUnits.AR))
+    }
+
+    fun stopMengajiSpeech() {
+        speaker.stop()
+    }
+
+    fun markMengajiPagePassed(pageId: String): Boolean {
+        val st = _homeState.value
+        val activeChild = st.childProfiles.firstOrNull { it.id == st.activeChildId }
+        val alreadyPassed = pageId in st.mengajiPassedPageIds
+        val updated = HashSet(st.mengajiPassedPageIds).apply { add(pageId) }
+        if (activeChild != null) {
+            audioPrefs.edit().putStringSet("mengaji_passed_${activeChild.cloudKey}", updated).apply()
+        }
+        _homeState.update { it.copy(mengajiPassedPageIds = updated.toSet()) }
+        if (!alreadyPassed) {
+            viewModelScope.launch {
+                val childId = st.activeChildId
+                repository.awardBonusStars(childId, 1)
+                pushChildAndHouseholdInBackground(childId)
+            }
+            return true
+        }
+        return false
+    }
+
     fun launchPinnedTopic(item: UpcomingTopicItem) {
         val fase = _homeState.value.activeFase
         _homeState.update { it.copy(activeSubject = item.subject) }
@@ -2301,7 +2361,8 @@ class HahoViewModel(
             screen == AppScreen.TRACING ||
             screen == AppScreen.SPEAKING ||
             screen == AppScreen.SCRAPBOOK ||
-            screen == AppScreen.COPLAY
+            screen == AppScreen.COPLAY ||
+            screen == AppScreen.MENGAJI
         if (isActivity && returnToParentAfterActivity) {
             returnToParentAfterActivity = false
             openParentDashboardUnlocked()

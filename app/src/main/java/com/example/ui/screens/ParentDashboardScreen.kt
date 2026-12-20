@@ -90,6 +90,7 @@ fun ParentDashboardScreen(
     onToggleArabic: (Boolean) -> Unit = {},
     onToggleBainaYadaik: (Boolean) -> Unit = {},
     onToggleJapanese: (Boolean) -> Unit = {},
+    onToggleMengaji: (Boolean) -> Unit = {},
     onSelectSessionSize: (Int) -> Unit = {},
     onSelectSchoolType: (SchoolType) -> Unit = {},
     onToggleAutoUpdate: (Boolean) -> Unit,
@@ -346,6 +347,7 @@ fun ParentDashboardScreen(
                         onToggleArabic = onToggleArabic,
                         onToggleBainaYadaik = onToggleBainaYadaik,
                         onToggleJapanese = onToggleJapanese,
+                        onToggleMengaji = onToggleMengaji,
                         onLaunchTopic = onLaunchUpcomingTopic,
                         onTogglePinnedTopic = onTogglePinnedTopic,
                         modifier = Modifier.weight(1f)
@@ -425,6 +427,7 @@ private fun SummaryTabBody(
                     schoolType = homeState.schoolType,
                     bainaYadaikEnabled = homeState.bainaYadaikEnabled,
                     paiParentApproved = homeState.paiParentApproved,
+                    mengajiEnabled = homeState.mengajiEnabled,
                     onGoToKurikulum = onGoToKurikulum
                 )
             }
@@ -474,6 +477,7 @@ private fun SummaryTabBody(
                 schoolType = homeState.schoolType,
                 bainaYadaikEnabled = homeState.bainaYadaikEnabled,
                 paiParentApproved = homeState.paiParentApproved,
+                mengajiEnabled = homeState.mengajiEnabled,
                 onGoToKurikulum = onGoToKurikulum
             )
             WeeklyReportSummaryCard(
@@ -519,6 +523,7 @@ private fun CurriculumTabBody(
     onToggleArabic: (Boolean) -> Unit,
     onToggleBainaYadaik: (Boolean) -> Unit,
     onToggleJapanese: (Boolean) -> Unit,
+    onToggleMengaji: (Boolean) -> Unit = {},
     onLaunchTopic: (SubjectKey, CurriculumTopic, String, String) -> Unit,
     onTogglePinnedTopic: (String) -> Unit = {},
     modifier: Modifier = Modifier
@@ -549,10 +554,12 @@ private fun CurriculumTabBody(
                     arabicEnabled = homeState.arabicEnabled,
                     bainaYadaikEnabled = homeState.bainaYadaikEnabled,
                     japaneseEnabled = homeState.japaneseEnabled,
+                    mengajiEnabled = homeState.mengajiEnabled,
                     onTogglePaiApproved = onTogglePaiApproved,
                     onToggleArabic = onToggleArabic,
                     onToggleBainaYadaik = onToggleBainaYadaik,
                     onToggleJapanese = onToggleJapanese,
+                    onToggleMengaji = onToggleMengaji,
                     onLaunchTopic = onLaunchTopic,
                     modifier = Modifier.weight(1f)
                 )
@@ -591,10 +598,12 @@ private fun CurriculumTabBody(
                 arabicEnabled = homeState.arabicEnabled,
                 bainaYadaikEnabled = homeState.bainaYadaikEnabled,
                 japaneseEnabled = homeState.japaneseEnabled,
+                mengajiEnabled = homeState.mengajiEnabled,
                 onTogglePaiApproved = onTogglePaiApproved,
                 onToggleArabic = onToggleArabic,
                 onToggleBainaYadaik = onToggleBainaYadaik,
                 onToggleJapanese = onToggleJapanese,
+                onToggleMengaji = onToggleMengaji,
                 onLaunchTopic = onLaunchTopic
             )
             UpcomingTopicsCard(

@@ -2044,6 +2044,7 @@ internal fun SubjectsGridRoom(
     availableSubjects: List<SubjectKey>,
     isWide: Boolean,
     onOpenSubject: (SubjectKey) -> Unit,
+    onOpenMengaji: () -> Unit = {},
     modifier: Modifier = Modifier
 ) {
     Column(
@@ -2076,8 +2077,9 @@ internal fun SubjectsGridRoom(
                 )
             }
             Spacer(Modifier.width(8.dp))
+            val subjectTileCount = availableSubjects.size + if (state.mengajiEnabled) 1 else 0
             ClayGlassPill(
-                text = "Kelas ${state.selectedKelas} · ${availableSubjects.size} Pelajaran",
+                text = "Kelas ${state.selectedKelas} · $subjectTileCount Pelajaran",
                 fillColor = ClaySunnyTint,
                 lipColor = ClaySunnyTintLip,
                 textColor = ClayCocoa
@@ -2146,6 +2148,69 @@ internal fun SubjectsGridRoom(
                                 if (total > 0) {
                                     Text(
                                         text = "$done/$total",
+                                        style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.ExtraBold),
+                                        color = ClayCocoa.copy(alpha = 0.8f),
+                                        maxLines = 1
+                                    )
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            if (state.mengajiEnabled) {
+                item(key = "belajar_mengaji") {
+                    val totalMengajiPages = 60
+                    val donePages = state.mengajiPassedPageIds.size.coerceAtMost(totalMengajiPages)
+                    val progress = donePages.toFloat() / totalMengajiPages
+                    ClayGlassEntrance(delayMillis = (availableSubjects.size * 35).coerceAtMost(240)) {
+                        ClayGlassCard(
+                            fillColor = ClayMintTint,
+                            lipColor = ClaySunnyLip,
+                            cornerRadius = 26.dp,
+                            lipHeight = 6.dp,
+                            contentPadding = PaddingValues(horizontal = 14.dp, vertical = 14.dp),
+                            onClick = onOpenMengaji,
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .testTag("subject_tab_mengaji")
+                        ) {
+                            Column(
+                                modifier = Modifier.fillMaxWidth(),
+                                horizontalAlignment = Alignment.CenterHorizontally,
+                                verticalArrangement = Arrangement.spacedBy(8.dp)
+                            ) {
+                                Image(
+                                    painter = painterResource(id = R.drawable.clay_subj_mengaji),
+                                    contentDescription = null,
+                                    contentScale = ContentScale.Fit,
+                                    modifier = Modifier.size(if (isWide) 84.dp else 74.dp)
+                                )
+
+                                Text(
+                                    text = "Belajar Mengaji",
+                                    style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                                    color = ClayCocoa,
+                                    textAlign = TextAlign.Center,
+                                    maxLines = 1,
+                                    overflow = TextOverflow.Ellipsis
+                                )
+
+                                Row(
+                                    modifier = Modifier.fillMaxWidth(),
+                                    verticalAlignment = Alignment.CenterVertically,
+                                    horizontalArrangement = Arrangement.spacedBy(6.dp)
+                                ) {
+                                    ClayGlassProgressBar(
+                                        progress = progress,
+                                        fillColor = ForestTeal,
+                                        trackColor = SurfaceWhite.copy(alpha = 0.65f),
+                                        height = 10.dp,
+                                        modifier = Modifier.weight(1f)
+                                    )
+                                    Text(
+                                        text = "$donePages/$totalMengajiPages",
                                         style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.ExtraBold),
                                         color = ClayCocoa.copy(alpha = 0.8f),
                                         maxLines = 1

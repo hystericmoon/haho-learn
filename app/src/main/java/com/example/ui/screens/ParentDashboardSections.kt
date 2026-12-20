@@ -266,6 +266,7 @@ internal fun ActiveTrackOverviewStrip(
     schoolType: String,
     bainaYadaikEnabled: Boolean,
     paiParentApproved: Boolean,
+    mengajiEnabled: Boolean = false,
     onGoToKurikulum: () -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -305,6 +306,14 @@ internal fun ActiveTrackOverviewStrip(
                 value = if (bainaYadaikEnabled) "Aktif" else "Belum Aktif",
                 badgeBg = if (bainaYadaikEnabled) ClaySkyTint else ClayCreamCanvas,
                 badgeLip = if (bainaYadaikEnabled) ClaySkyTintLip else ClayCardLip,
+                onClick = onGoToKurikulum
+            )
+            HorizontalDivider(thickness = 1.dp, color = ClayCardLip.copy(alpha = 0.55f))
+            QuickStatusRow(
+                label = "Belajar Mengaji (Iqra & Ummi)",
+                value = if (mengajiEnabled) "Aktif" else "Belum Aktif",
+                badgeBg = if (mengajiEnabled) ClayMintTint else ClayCreamCanvas,
+                badgeLip = if (mengajiEnabled) ClayMintTintLip else ClayCardLip,
                 onClick = onGoToKurikulum
             )
         }
@@ -579,10 +588,12 @@ internal fun ExtraSubjectsSpotlightCard(
     arabicEnabled: Boolean,
     bainaYadaikEnabled: Boolean,
     japaneseEnabled: Boolean = false,
+    mengajiEnabled: Boolean = false,
     onTogglePaiApproved: (Boolean) -> Unit,
     onToggleArabic: (Boolean) -> Unit,
     onToggleBainaYadaik: (Boolean) -> Unit,
     onToggleJapanese: (Boolean) -> Unit = {},
+    onToggleMengaji: (Boolean) -> Unit = {},
     onLaunchTopic: (SubjectKey, CurriculumTopic, String, String) -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -911,6 +922,56 @@ internal fun ExtraSubjectsSpotlightCard(
                         uncheckedBorderColor = ClayCardLip
                     ),
                     modifier = Modifier.testTag("toggle_japanese_switch")
+                )
+            }
+
+            // 5. Belajar Mengaji (Iqra & Ummi)
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clayGlassSurface(
+                        fillColor = if (mengajiEnabled) ClayMintTint else ClayCreamCanvas,
+                        lipColor = if (mengajiEnabled) ClaySunnyLip else ClayCardLip,
+                        cornerRadius = 18.dp,
+                        lipHeight = 3.dp
+                    )
+                    .padding(horizontal = 12.dp, vertical = 10.dp),
+                horizontalArrangement = Arrangement.spacedBy(10.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Image(
+                    painter = painterResource(id = R.drawable.clay_subj_mengaji),
+                    contentDescription = null,
+                    contentScale = ContentScale.Fit,
+                    modifier = Modifier.size(38.dp)
+                )
+                Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                    Text(
+                        text = "Belajar Mengaji (Iqra & Ummi)",
+                        style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
+                        color = ClayCocoa
+                    )
+                    Text(
+                        text = if (mengajiEnabled) {
+                            "Aktif · Latihan membaca Iqra 1–6 & Ummi 1–6 tanpa internet"
+                        } else {
+                            "Latihan membaca huruf hijaiyah bertahap Jilid 1–6 tanpa internet"
+                        },
+                        style = MaterialTheme.typography.bodySmall,
+                        color = InkMuted
+                    )
+                }
+                Switch(
+                    checked = mengajiEnabled,
+                    onCheckedChange = onToggleMengaji,
+                    colors = SwitchDefaults.colors(
+                        checkedThumbColor = SurfaceWhite,
+                        checkedTrackColor = ForestTeal,
+                        uncheckedThumbColor = ClayCocoa,
+                        uncheckedTrackColor = ClayGlassWhite,
+                        uncheckedBorderColor = ClayCardLip
+                    ),
+                    modifier = Modifier.testTag("toggle_mengaji_switch")
                 )
             }
         }

@@ -140,6 +140,7 @@ fun HomeScreen(
     onOpenSpeaking: () -> Unit = {},
     onOpenScrapbook: () -> Unit = {},
     onOpenCoPlay: () -> Unit = {},
+    onOpenMengaji: () -> Unit = {},
     onLaunchPinnedTopic: (UpcomingTopicItem) -> Unit = {},
     onOpenPhonicsStudio: (PhonicsMode) -> Unit,
     onSwitchChild: (Long) -> Unit,
@@ -320,7 +321,8 @@ fun HomeScreen(
                                         onOpenSubject = { subj ->
                                             onSelectSubject(subj)
                                             updateHomeNav(SchoolbagRoom.SUBJECTS, true, false)
-                                        }
+                                        },
+                                        onOpenMengaji = onOpenMengaji
                                     )
                                 } else {
                                     val palette = subjectClayPalette(state.activeSubject)

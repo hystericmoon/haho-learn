@@ -1,0 +1,726 @@
+[
+  {
+    "id": "ummi-1-01",
+    "method": "ummi",
+    "jilid": 1,
+    "pageNumber": 1,
+    "title": "Huruf Murni dan Fathah Awal",
+    "pokokBahasan": "Talaqqi perlahan: dengarkan contoh lalu tirukan bunyi huruf tunggal berharakat fathah dengan pendek.",
+    "rows": [
+      [
+        { "arabic": "أَ", "latin": "a", "audioText": "أَ" },
+        { "arabic": "بَ", "latin": "ba", "audioText": "بَ" },
+        { "arabic": "تَ", "latin": "ta", "audioText": "تَ" }
+      ],
+      [
+        { "arabic": "ثَ", "latin": "tsa", "audioText": "ثَ" },
+        { "arabic": "جَ", "latin": "ja", "audioText": "جَ" },
+        { "arabic": "حَ", "latin": "ha", "audioText": "حَ" }
+      ],
+      [
+        { "arabic": "أَ بَ تَ", "latin": "a ba ta", "audioText": "أَ بَ تَ" },
+        { "arabic": "ثَ جَ حَ", "latin": "tsa ja ha", "audioText": "ثَ جَ حَ" },
+        { "arabic": "بَ جَ أَ", "latin": "ba ja a", "audioText": "بَ جَ أَ" }
+      ]
+    ]
+  },
+  {
+    "id": "ummi-1-02",
+    "method": "ummi",
+    "jilid": 1,
+    "pageNumber": 2,
+    "title": "Huruf Kho sampai Syin",
+    "pokokBahasan": "Jaga ketepatan keluarnya huruf dan baca setiap bunyi dengan nada datar satu ketukan.",
+    "rows": [
+      [
+        { "arabic": "خَ", "latin": "kho", "audioText": "خَ" },
+        { "arabic": "دَ", "latin": "da", "audioText": "دَ" },
+        { "arabic": "ذَ", "latin": "dza", "audioText": "ذَ" }
+      ],
+      [
+        { "arabic": "رَ", "latin": "ro", "audioText": "رَ" },
+        { "arabic": "زَ", "latin": "za", "audioText": "زَ" },
+        { "arabic": "سَ", "latin": "sa", "audioText": "سَ" }
+      ],
+      [
+        { "arabic": "شَ", "latin": "sya", "audioText": "شَ" },
+        { "arabic": "خَ دَ رَ", "latin": "kho da ro", "audioText": "خَ دَ رَ" },
+        { "arabic": "زَ سَ شَ", "latin": "za sa sya", "audioText": "زَ سَ شَ" }
+      ]
+    ]
+  },
+  {
+    "id": "ummi-1-03",
+    "method": "ummi",
+    "jilid": 1,
+    "pageNumber": 3,
+    "title": "Huruf Shad sampai Fa",
+    "pokokBahasan": "Latih huruf tebal Shad, Dhad, Tha, Zha dengan lembut tanpa terburu-buru.",
+    "rows": [
+      [
+        { "arabic": "صَ", "latin": "sho", "audioText": "صَ" },
+        { "arabic": "ضَ", "latin": "dho", "audioText": "ضَ" },
+        { "arabic": "طَ", "latin": "tho", "audioText": "طَ" }
+      ],
+      [
+        { "arabic": "ظَ", "latin": "zho", "audioText": "ظَ" },
+        { "arabic": "عَ", "latin": "'a", "audioText": "عَ" },
+        { "arabic": "غَ", "latin": "gho", "audioText": "غَ" }
+      ],
+      [
+        { "arabic": "فَ", "latin": "fa", "audioText": "فَ" },
+        { "arabic": "صَ طَ عَ", "latin": "sho tho 'a", "audioText": "صَ طَ عَ" },
+        { "arabic": "غَ فَ رَ", "latin": "gho fa ro", "audioText": "غَ فَ رَ" }
+      ]
+    ]
+  },
+  {
+    "id": "ummi-1-04",
+    "method": "ummi",
+    "jilid": 1,
+    "pageNumber": 4,
+    "title": "Huruf Qaf sampai Ya",
+    "pokokBahasan": "Bedakan Qaf yang mantap di pangkal lidah dengan Kaf yang lebih ringan.",
+    "rows": [
+      [
+        { "arabic": "قَ", "latin": "qo", "audioText": "قَ" },
+        { "arabic": "كَ", "latin": "ka", "audioText": "كَ" },
+        { "arabic": "لَ", "latin": "la", "audioText": "لَ" }
+      ],
+      [
+        { "arabic": "مَ", "latin": "ma", "audioText": "مَ" },
+        { "arabic": "نَ", "latin": "na", "audioText": "نَ" },
+        { "arabic": "وَ", "latin": "wa", "audioText": "وَ" }
+      ],
+      [
+        { "arabic": "هَ", "latin": "ha", "audioText": "هَ" },
+        { "arabic": "يَ", "latin": "ya", "audioText": "يَ" },
+        { "arabic": "قَ مَ رَ", "latin": "qo ma ro", "audioText": "قَ مَ رَ" }
+      ]
+    ]
+  },
+  {
+    "id": "ummi-1-05",
+    "method": "ummi",
+    "jilid": 1,
+    "pageNumber": 5,
+    "title": "Latihan Rangkaian Tiga Huruf Fathah",
+    "pokokBahasan": "Baca tiga huruf berurutan dengan tempo teratur, pendek, dan tidak diputus-putus.",
+    "rows": [
+      [
+        { "arabic": "أَ مَ رَ", "latin": "a ma ro", "audioText": "أَ مَ رَ" },
+        { "arabic": "بَ دَ أَ", "latin": "ba da a", "audioText": "بَ دَ أَ" },
+        { "arabic": "نَ صَ رَ", "latin": "na sho ro", "audioText": "نَ صَ رَ" }
+      ],
+      [
+        { "arabic": "حَ سَ نَ", "latin": "ha sa na", "audioText": "حَ سَ نَ" },
+        { "arabic": "ذَ كَ رَ", "latin": "dza ka ro", "audioText": "ذَ كَ رَ" },
+        { "arabic": "سَ أَ لَ", "latin": "sa a la", "audioText": "سَ أَ لَ" }
+      ],
+      [
+        { "arabic": "وَلَدَ", "latin": "wa la da", "audioText": "وَلَدَ" },
+        { "arabic": "كَسَبَ", "latin": "ka sa ba", "audioText": "كَسَبَ" },
+        { "arabic": "عَبَدَ", "latin": "'a ba da", "audioText": "عَبَدَ" }
+      ]
+    ]
+  },
+  {
+    "id": "ummi-2-01",
+    "method": "ummi",
+    "jilid": 2,
+    "pageNumber": 1,
+    "title": "Harakat Kasrah Dasar",
+    "pokokBahasan": "Fathah berbunyi a, kasrah berbunyi i. Ucapkan dengan jelas dan tetap pendek.",
+    "rows": [
+      [
+        { "arabic": "أَ إِ", "latin": "a i", "audioText": "أَ إِ" },
+        { "arabic": "بَ بِ", "latin": "ba bi", "audioText": "بَ بِ" },
+        { "arabic": "تَ تِ", "latin": "ta ti", "audioText": "تَ تِ" }
+      ],
+      [
+        { "arabic": "شَرِبَ", "latin": "syariba", "audioText": "شَرِبَ" },
+        { "arabic": "رَكِبَ", "latin": "rokiba", "audioText": "رَكِبَ" },
+        { "arabic": "عَمِلَ", "latin": "'amila", "audioText": "عَمِلَ" }
+      ],
+      [
+        { "arabic": "لَبِسَ", "latin": "labisa", "audioText": "لَبِسَ" },
+        { "arabic": "شَهِدَ", "latin": "syahida", "audioText": "شَهِدَ" },
+        { "arabic": "حَفِظَ", "latin": "hafizho", "audioText": "حَفِظَ" }
+      ]
+    ]
+  },
+  {
+    "id": "ummi-2-02",
+    "method": "ummi",
+    "jilid": 2,
+    "pageNumber": 2,
+    "title": "Harakat Dhammah Dasar",
+    "pokokBahasan": "Bulatkan bibir pada bunyi u agar harakat dhammah terdengar jernih.",
+    "rows": [
+      [
+        { "arabic": "أُ إِ أَ", "latin": "u i a", "audioText": "أُ إِ أَ" },
+        { "arabic": "بُ بِ بَ", "latin": "bu bi ba", "audioText": "بُ بِ بَ" },
+        { "arabic": "نُ نِ نَ", "latin": "nu ni na", "audioText": "نُ نِ نَ" }
+      ],
+      [
+        { "arabic": "حَسُنَ", "latin": "hasuna", "audioText": "حَسُنَ" },
+        { "arabic": "كَرُمَ", "latin": "karuma", "audioText": "كَرُمَ" },
+        { "arabic": "قَرُبَ", "latin": "qoruba", "audioText": "قَرُبَ" }
+      ],
+      [
+        { "arabic": "ذُكِرَ", "latin": "dzukiro", "audioText": "ذُكِرَ" },
+        { "arabic": "نُصِرَ", "latin": "nushiro", "audioText": "نُصِرَ" },
+        { "arabic": "جُمِعَ", "latin": "jumi'a", "audioText": "جُمِعَ" }
+      ]
+    ]
+  },
+  {
+    "id": "ummi-2-03",
+    "method": "ummi",
+    "jilid": 2,
+    "pageNumber": 3,
+    "title": "Huruf Sambung Dua dan Tiga Huruf",
+    "pokokBahasan": "Kenali bentuk huruf di awal, tengah, dan akhir kata sambil menjaga harakat a, i, u.",
+    "rows": [
+      [
+        { "arabic": "مَلِكِ", "latin": "maliki", "audioText": "مَلِكِ" },
+        { "arabic": "قَلَمُ", "latin": "qolamu", "audioText": "قَلَمُ" },
+        { "arabic": "وَرَقُ", "latin": "waroqu", "audioText": "وَرَقُ" }
+      ],
+      [
+        { "arabic": "بَلَدُ", "latin": "baladu", "audioText": "بَلَدُ" },
+        { "arabic": "جَبَلُ", "latin": "jabalu", "audioText": "جَبَلُ" },
+        { "arabic": "شَجَرُ", "latin": "syajaru", "audioText": "شَجَرُ" }
+      ],
+      [
+        { "arabic": "عَسَلُ", "latin": "'asalu", "audioText": "عَسَلُ" },
+        { "arabic": "ثَمَرُ", "latin": "tsamaru", "audioText": "ثَمَرُ" },
+        { "arabic": "لَبَنُ", "latin": "labanu", "audioText": "لَبَنُ" }
+      ]
+    ]
+  },
+  {
+    "id": "ummi-2-04",
+    "method": "ummi",
+    "jilid": 2,
+    "pageNumber": 4,
+    "title": "Huruf Sambung Ha, Mim, Ain, dan Ghain",
+    "pokokBahasan": "Perhatikan bentuk huruf Ha, Ain, dan Mim di tengah kata agar tidak tertukar.",
+    "rows": [
+      [
+        { "arabic": "فَهِمَ", "latin": "fahima", "audioText": "فَهِمَ" },
+        { "arabic": "جَعَلَ", "latin": "ja'ala", "audioText": "جَعَلَ" },
+        { "arabic": "بَلَغَ", "latin": "balagho", "audioText": "بَلَغَ" }
+      ],
+      [
+        { "arabic": "مَعَهُ", "latin": "ma'ahu", "audioText": "مَعَهُ" },
+        { "arabic": "لَهُ", "latin": "lahu", "audioText": "لَهُ" },
+        { "arabic": "بِهِ", "latin": "bihi", "audioText": "بِهِ" }
+      ],
+      [
+        { "arabic": "أَهْلُ", "latin": "ahlu", "audioText": "أَهْلُ" },
+        { "arabic": "عَمَلُ", "latin": "'amalu", "audioText": "عَمَلُ" },
+        { "arabic": "نِعَمُ", "latin": "ni'amu", "audioText": "نِعَمُ" }
+      ]
+    ]
+  },
+  {
+    "id": "ummi-2-05",
+    "method": "ummi",
+    "jilid": 2,
+    "pageNumber": 5,
+    "title": "Pemantapan Kata Pendek Bersambung",
+    "pokokBahasan": "Baca lancar satu tarikan ketukan yang rata tanpa memanjangkan huruf akhir.",
+    "rows": [
+      [
+        { "arabic": "أَحَدُ", "latin": "ahadu", "audioText": "أَحَدُ" },
+        { "arabic": "صَمَدُ", "latin": "shomadu", "audioText": "صَمَدُ" },
+        { "arabic": "حَسَدَ", "latin": "hasada", "audioText": "حَسَدَ" }
+      ],
+      [
+        { "arabic": "خَلَقَ", "latin": "kholaqo", "audioText": "خَلَقَ" },
+        { "arabic": "فَلَقِ", "latin": "falaqi", "audioText": "فَلَقِ" },
+        { "arabic": "وَقَبَ", "latin": "waqoba", "audioText": "وَقَبَ" }
+      ],
+      [
+        { "arabic": "صُحُفِ", "latin": "shuhufi", "audioText": "صُحُفِ" },
+        { "arabic": "سُئِلَ", "latin": "su-ila", "audioText": "سُئِلَ" },
+        { "arabic": "قُرِئَ", "latin": "quri-a", "audioText": "قُرِئَ" }
+      ]
+    ]
+  },
+  {
+    "id": "ummi-3-01",
+    "method": "ummi",
+    "jilid": 3,
+    "pageNumber": 1,
+    "title": "Mad Thabi'i Alif (Panjang Dua Ketukan)",
+    "pokokBahasan": "Setiap fathah diikuti Alif diayun lembut selama dua ketukan.",
+    "rows": [
+      [
+        { "arabic": "مَا", "latin": "maa", "audioText": "مَا" },
+        { "arabic": "لَا", "latin": "laa", "audioText": "لَا" },
+        { "arabic": "نَا", "latin": "naa", "audioText": "نَا" }
+      ],
+      [
+        { "arabic": "دَارُ", "latin": "daaru", "audioText": "دَارُ" },
+        { "arabic": "بَابُ", "latin": "baabu", "audioText": "بَابُ" },
+        { "arabic": "كِتَابُ", "latin": "kitaabu", "audioText": "كِتَابُ" }
+      ],
+      [
+        { "arabic": "سَلَامُ", "latin": "salaamu", "audioText": "سَلَامُ" },
+        { "arabic": "طَعَامُ", "latin": "tho'aamu", "audioText": "طَعَامُ" },
+        { "arabic": "لِبَاسُ", "latin": "libaasu", "audioText": "لِبَاسُ" }
+      ]
+    ]
+  },
+  {
+    "id": "ummi-3-02",
+    "method": "ummi",
+    "jilid": 3,
+    "pageNumber": 2,
+    "title": "Mad Thabi'i Ya Sukun",
+    "pokokBahasan": "Kasrah diikuti Ya sukun dibaca panjang dua ketukan dengan bunyi ii.",
+    "rows": [
+      [
+        { "arabic": "دِيْنُ", "latin": "diinu", "audioText": "دِيْنُ" },
+        { "arabic": "تِيْنُ", "latin": "tiinu", "audioText": "تِيْنُ" },
+        { "arabic": "فِيْلُ", "latin": "fiilu", "audioText": "فِيْلُ" }
+      ],
+      [
+        { "arabic": "قَرِيْبُ", "latin": "qoriibu", "audioText": "قَرِيْبُ" },
+        { "arabic": "حَكِيْمُ", "latin": "hakiimu", "audioText": "حَكِيْمُ" },
+        { "arabic": "لَطِيْفُ", "latin": "lathiifu", "audioText": "لَطِيْفُ" }
+      ],
+      [
+        { "arabic": "مَجِيْدُ", "latin": "majiidu", "audioText": "مَجِيْدُ" },
+        { "arabic": "حَمِيْدُ", "latin": "hamiidu", "audioText": "حَمِيْدُ" },
+        { "arabic": "شَهِيدُ", "latin": "syahiidu", "audioText": "شَهِيدُ" }
+      ]
+    ]
+  },
+  {
+    "id": "ummi-3-03",
+    "method": "ummi",
+    "jilid": 3,
+    "pageNumber": 3,
+    "title": "Mad Thabi'i Wawu Sukun",
+    "pokokBahasan": "Dhammah diikuti Wawu sukun dibaca panjang dua ketukan dengan bibir membulat.",
+    "rows": [
+      [
+        { "arabic": "سُوْرَةُ", "latin": "suurotu", "audioText": "سُوْرَةُ" },
+        { "arabic": "نُوْحُ", "latin": "nuuhu", "audioText": "نُوْحُ" },
+        { "arabic": "هُوْدُ", "latin": "huudu", "audioText": "هُوْدُ" }
+      ],
+      [
+        { "arabic": "وَدُوْدُ", "latin": "waduudu", "audioText": "وَدُوْدُ" },
+        { "arabic": "صَبُوْرُ", "latin": "shobuuru", "audioText": "صَبُوْرُ" },
+        { "arabic": "رَؤُوْفُ", "latin": "ro-uufu", "audioText": "رَؤُوْفُ" }
+      ],
+      [
+        { "arabic": "يَتُوْبُ", "latin": "yatuubu", "audioText": "يَتُوْبُ" },
+        { "arabic": "يَعُوْدُ", "latin": "ya'uudu", "audioText": "يَعُوْدُ" },
+        { "arabic": "قُعُوْدُ", "latin": "qu'uudu", "audioText": "قُعُوْدُ" }
+      ]
+    ]
+  },
+  {
+    "id": "ummi-3-04",
+    "method": "ummi",
+    "jilid": 3,
+    "pageNumber": 4,
+    "title": "Fathah Tegak, Kasrah Tegak, Dhammah Terbalik",
+    "pokokBahasan": "Tanda panjang kecil di atas atau bawah huruf dibaca dua ketukan seperti mad thabi'i.",
+    "rows": [
+      [
+        { "arabic": "هٰذَا", "latin": "haadzaa", "audioText": "هٰذَا" },
+        { "arabic": "ذٰلِكَ", "latin": "dzaalika", "audioText": "ذٰلِكَ" },
+        { "arabic": "إِلٰهُ", "latin": "ilaahu", "audioText": "إِلٰهُ" }
+      ],
+      [
+        { "arabic": "بِهٖ", "latin": "bihii", "audioText": "بِهٖ" },
+        { "arabic": "فِيْهِ", "latin": "fiihi", "audioText": "فِيْهِ" },
+        { "arabic": "لَهٗ", "latin": "lahuu", "audioText": "لَهٗ" }
+      ],
+      [
+        { "arabic": "مَالَهٗ", "latin": "maalahuu", "audioText": "مَالَهٗ" },
+        { "arabic": "كِتَابَهٗ", "latin": "kitaabahuu", "audioText": "كِتَابَهٗ" },
+        { "arabic": "عِبَادِهٖ", "latin": "'ibaadihii", "audioText": "عِبَادِهٖ" }
+      ]
+    ]
+  },
+  {
+    "id": "ummi-3-05",
+    "method": "ummi",
+    "jilid": 3,
+    "pageNumber": 5,
+    "title": "Latihan Mad Panjang (Empat Ketukan)",
+    "pokokBahasan": "Tanda alis gelombang di atas huruf mad dibaca lebih panjang sekitar empat ketukan.",
+    "rows": [
+      [
+        { "arabic": "جَآءَ", "latin": "jaaaa-a", "audioText": "جَآءَ" },
+        { "arabic": "شَآءَ", "latin": "syaaaa-a", "audioText": "شَآءَ" },
+        { "arabic": "سَمَآءُ", "latin": "samaaaa-u", "audioText": "سَمَآءُ" }
+      ],
+      [
+        { "arabic": "مَآءُ", "latin": "maaaa-u", "audioText": "مَآءُ" },
+        { "arabic": "دُعَآءُ", "latin": "du'aaaa-u", "audioText": "دُعَآءُ" },
+        { "arabic": "بِنَآءُ", "latin": "binaaaa-u", "audioText": "بِنَآءُ" }
+      ],
+      [
+        { "arabic": "فِيْٓ أَنْفُسِهِمْ", "latin": "fiiii angfusihim", "audioText": "فِيْٓ أَنْفُسِهِمْ" },
+        { "arabic": "قَالُوْٓا آمَنَّا", "latin": "qooluuuu aamannaa", "audioText": "قَالُوْٓا آمَنَّا" }
+      ]
+    ]
+  },
+  {
+    "id": "ummi-4-01",
+    "method": "ummi",
+    "jilid": 4,
+    "pageNumber": 1,
+    "title": "Huruf Bersukun Lam, Mim, Nun, Ra",
+    "pokokBahasan": "Bunyi huruf bersukun ditahan dengan rapi tanpa memantul.",
+    "rows": [
+      [
+        { "arabic": "قُلْ", "latin": "qul", "audioText": "قُلْ" },
+        { "arabic": "لَمْ", "latin": "lam", "audioText": "لَمْ" },
+        { "arabic": "مَنْ", "latin": "man", "audioText": "مَنْ" }
+      ],
+      [
+        { "arabic": "أَرْسَلَ", "latin": "arsala", "audioText": "أَرْسَلَ" },
+        { "arabic": "أَنْزَلَ", "latin": "anzala", "audioText": "أَنْزَلَ" },
+        { "arabic": "حَمْدُ", "latin": "hamdu", "audioText": "حَمْدُ" }
+      ],
+      [
+        { "arabic": "قَلْبُ", "latin": "qolbu", "audioText": "قَلْبُ" },
+        { "arabic": "عِلْمُ", "latin": "'ilmu", "audioText": "عِلْمُ" },
+        { "arabic": "شَمْسُ", "latin": "syamsu", "audioText": "شَمْسُ" }
+      ]
+    ]
+  },
+  {
+    "id": "ummi-4-02",
+    "method": "ummi",
+    "jilid": 4,
+    "pageNumber": 2,
+    "title": "Huruf Bersukun Sin, Syin, Fa, Kaf, Ain",
+    "pokokBahasan": "Alirkan suara huruf bersukun dengan lembut tanpa memantulkan bunyi tambahan.",
+    "rows": [
+      [
+        { "arabic": "إِسْلَامُ", "latin": "islaamu", "audioText": "إِسْلَامُ" },
+        { "arabic": "مُشْرِقُ", "latin": "musyriqu", "audioText": "مُشْرِقُ" },
+        { "arabic": "مِفْتَاحُ", "latin": "miftaahu", "audioText": "مِفْتَاحُ" }
+      ],
+      [
+        { "arabic": "أَكْرَمَ", "latin": "akroma", "audioText": "أَكْرَمَ" },
+        { "arabic": "نِعْمَةُ", "latin": "ni'matu", "audioText": "نِعْمَةُ" },
+        { "arabic": "مَغْرِبُ", "latin": "maghribu", "audioText": "مَغْرِبُ" }
+      ],
+      [
+        { "arabic": "يَسْجُدُ", "latin": "yasjudu", "audioText": "يَسْجُدُ" },
+        { "arabic": "يَشْكُرُ", "latin": "yasykuru", "audioText": "يَشْكُرُ" },
+        { "arabic": "يَفْتَحُ", "latin": "yaftahu", "audioText": "يَفْتَحُ" }
+      ]
+    ]
+  },
+  {
+    "id": "ummi-4-03",
+    "method": "ummi",
+    "jilid": 4,
+    "pageNumber": 3,
+    "title": "Tanwin Lengkap (an, in, un)",
+    "pokokBahasan": "Latih tiga bunyi tanwin: fathatain (an), kasratain (in), dan dhammatain (un).",
+    "rows": [
+      [
+        { "arabic": "نُوْرًا", "latin": "nuuron", "audioText": "نُوْرًا" },
+        { "arabic": "نُوْرٍ", "latin": "nuurin", "audioText": "نُوْرٍ" },
+        { "arabic": "نُوْرٌ", "latin": "nuurun", "audioText": "نُوْرٌ" }
+      ],
+      [
+        { "arabic": "خَيْرًا", "latin": "khoiron", "audioText": "خَيْرًا" },
+        { "arabic": "خَيْرٍ", "latin": "khoirin", "audioText": "خَيْرٍ" },
+        { "arabic": "خَيْرٌ", "latin": "khoirun", "audioText": "خَيْرٌ" }
+      ],
+      [
+        { "arabic": "بَرَكَةً", "latin": "barokatan", "audioText": "بَرَكَةً" },
+        { "arabic": "رَحْمَةٍ", "latin": "rohmatin", "audioText": "رَحْمَةٍ" },
+        { "arabic": "نِعْمَةٌ", "latin": "ni'matun", "audioText": "نِعْمَةٌ" }
+      ]
+    ]
+  },
+  {
+    "id": "ummi-4-04",
+    "method": "ummi",
+    "jilid": 4,
+    "pageNumber": 4,
+    "title": "Qalqalah (Pantulan Ringan)",
+    "pokokBahasan": "Huruf Qaf, Tha, Ba, Jim, Dal saat sukun memantul ringan dan jernih.",
+    "rows": [
+      [
+        { "arabic": "تَقْدِيْرٌ", "latin": "taqdiirun", "audioText": "تَقْدِيْرٌ" },
+        { "arabic": "أَطْعَمَ", "latin": "ath'ama", "audioText": "أَطْعَمَ" },
+        { "arabic": "أَبْوَابٌ", "latin": "abwaabun", "audioText": "أَبْوَابٌ" }
+      ],
+      [
+        { "arabic": "مَجْدٌ", "latin": "majdun", "audioText": "مَجْدٌ" },
+        { "arabic": "عَدْلٌ", "latin": "'adlun", "audioText": "عَدْلٌ" },
+        { "arabic": "يُبْدِئُ", "latin": "yubdi-u", "audioText": "يُبْدِئُ" }
+      ],
+      [
+        { "arabic": "مُقْبِلٌ", "latin": "muqbilun", "audioText": "مُقْبِلٌ" },
+        { "arabic": "يَدْعُوْ", "latin": "yad'uu", "audioText": "يَدْعُوْ" },
+        { "arabic": "فَطْرَةٌ", "latin": "fathrotun", "audioText": "فَطْرَةٌ" }
+      ]
+    ]
+  },
+  {
+    "id": "ummi-4-05",
+    "method": "ummi",
+    "jilid": 4,
+    "pageNumber": 5,
+    "title": "Pengenalan Huruf Layyin (ai dan au)",
+    "pokokBahasan": "Fathah diikuti Ya sukun atau Wawu sukun dibaca lembut seperti ai dan au.",
+    "rows": [
+      [
+        { "arabic": "لَيْلٌ", "latin": "lailun", "audioText": "لَيْلٌ" },
+        { "arabic": "بَيْتٌ", "latin": "baitun", "audioText": "بَيْتٌ" },
+        { "arabic": "عَيْنٌ", "latin": "'ainun", "audioText": "عَيْنٌ" }
+      ],
+      [
+        { "arabic": "يَوْمٌ", "latin": "yaumun", "audioText": "يَوْمٌ" },
+        { "arabic": "خَوْفٌ", "latin": "khoufun", "audioText": "خَوْفٌ" },
+        { "arabic": "قَوْمٌ", "latin": "qoumun", "audioText": "قَوْمٌ" }
+      ],
+      [
+        { "arabic": "قُرَيْشٍ", "latin": "quroisyin", "audioText": "قُرَيْشٍ" },
+        { "arabic": "صَيْفِ", "latin": "shoifi", "audioText": "صَيْفِ" },
+        { "arabic": "حَوْلَ", "latin": "haula", "audioText": "حَوْلَ" }
+      ]
+    ]
+  },
+  {
+    "id": "ummi-5-01",
+    "method": "ummi",
+    "jilid": 5,
+    "pageNumber": 1,
+    "title": "Tasydid dan Ghunnah (Dengung)",
+    "pokokBahasan": "Nun dan Mim bertasydid ditahan berdengung dua ketukan di pangkal hidung.",
+    "rows": [
+      [
+        { "arabic": "إِنَّا", "latin": "innaa", "audioText": "إِنَّا" },
+        { "arabic": "عَمَّ", "latin": "'amma", "audioText": "عَمَّ" },
+        { "arabic": "ثُمَّ", "latin": "tsumma", "audioText": "ثُمَّ" }
+      ],
+      [
+        { "arabic": "مِنَ الْجِنَّةِ", "latin": "minal-jinnati", "audioText": "مِنَ الْجِنَّةِ" },
+        { "arabic": "فَأُمُّهُ", "latin": "fa-ummuhu", "audioText": "فَأُمُّهُ" },
+        { "arabic": "لَمَّا", "latin": "lammaa", "audioText": "لَمَّا" }
+      ],
+      [
+        { "arabic": "سَبِّحِ", "latin": "sabbihi", "audioText": "سَبِّحِ" },
+        { "arabic": "قَدَّمَتْ", "latin": "qoddamat", "audioText": "قَدَّمَتْ" },
+        { "arabic": "مُطَهَّرَةٌ", "latin": "muthohharotun", "audioText": "مُطَهَّرَةٌ" }
+      ]
+    ]
+  },
+  {
+    "id": "ummi-5-02",
+    "method": "ummi",
+    "jilid": 5,
+    "pageNumber": 2,
+    "title": "Alif Lam Qamariyah dan Syamsiyah",
+    "pokokBahasan": "Latih membedakan Alif Lam yang dibaca jelas dengan Alif Lam yang melebur bertasydid.",
+    "rows": [
+      [
+        { "arabic": "الْقَمَرِ", "latin": "alqomari", "audioText": "الْقَمَرِ" },
+        { "arabic": "وَالشَّمْسِ", "latin": "wasy-syamsi", "audioText": "وَالشَّمْسِ" },
+        { "arabic": "وَاللَّيْلِ", "latin": "wal-laili", "audioText": "وَاللَّيْلِ" }
+      ],
+      [
+        { "arabic": "وَالنَّهَارِ", "latin": "wan-nahaari", "audioText": "وَالنَّهَارِ" },
+        { "arabic": "الْحَقُّ", "latin": "alhaqqu", "audioText": "الْحَقُّ" },
+        { "arabic": "الصَّبْرِ", "latin": "ash-shobri", "audioText": "الصَّبْرِ" }
+      ],
+      [
+        { "arabic": "الْمُؤْمِنُوْنَ", "latin": "almu'minuuna", "audioText": "الْمُؤْمِنُوْنَ" },
+        { "arabic": "الْمُتَّقِيْنَ", "latin": "almuttaqiina", "audioText": "الْمُتَّقِيْنَ" }
+      ]
+    ]
+  },
+  {
+    "id": "ummi-5-03",
+    "method": "ummi",
+    "jilid": 5,
+    "pageNumber": 3,
+    "title": "Dengung Ikhfa (Samar Lembut)",
+    "pokokBahasan": "Nun sukun atau tanwin yang bertemu huruf ikhfa dibaca samar disertai dengung dua ketukan.",
+    "rows": [
+      [
+        { "arabic": "إِنْسَانٌ", "latin": "ing-saanun", "audioText": "إِنْسَانٌ" },
+        { "arabic": "مِنْ دُوْنِ", "latin": "ming-duuni", "audioText": "مِنْ دُوْنِ" }
+      ],
+      [
+        { "arabic": "عِنْدَ رَبِّهِمْ", "latin": "'ing-da robbihim", "audioText": "عِنْدَ رَبِّهِمْ" },
+        { "arabic": "أَنْفُسَهُمْ", "latin": "ang-fusahum", "audioText": "أَنْفُسَهُمْ" }
+      ],
+      [
+        { "arabic": "جَنَّاتٍ تَجْرِيْ", "latin": "jannaating-tajrii", "audioText": "جَنَّاتٍ تَجْرِيْ" },
+        { "arabic": "قَوْلًا سَدِيْدًا", "latin": "qoulang-sadiidaa", "audioText": "قَوْلًا سَدِيْدًا" }
+      ]
+    ]
+  },
+  {
+    "id": "ummi-5-04",
+    "method": "ummi",
+    "jilid": 5,
+    "pageNumber": 4,
+    "title": "Mim Sukun (Ikhfa Syafawi dan Idgham Mimi)",
+    "pokokBahasan": "Mim sukun bertemu Ba atau Mim dibaca berdengung lembut dengan bibir tertutup rapat.",
+    "rows": [
+      [
+        { "arabic": "تَرْمِيْهِمْ بِحِجَارَةٍ", "latin": "tarmiihim-bihijaaroh", "audioText": "تَرْمِيْهِمْ بِحِجَارَةٍ" },
+        { "arabic": "رَبَّهُمْ بِهِمْ", "latin": "robbahum-bihim", "audioText": "رَبَّهُمْ بِهِمْ" }
+      ],
+      [
+        { "arabic": "لَهُمْ مَغْفِرَةٌ", "latin": "lahum-maghfiroh", "audioText": "لَهُمْ مَغْفِرَةٌ" },
+        { "arabic": "أَطْعَمَهُمْ مِنْ جُوْعٍ", "latin": "ath'amahum-ming-juu'", "audioText": "أَطْعَمَهُمْ مِنْ جُوْعٍ" }
+      ],
+      [
+        { "arabic": "عَلَيْهِمْ وَلَا", "latin": "'alaihim walaa", "audioText": "عَلَيْهِمْ وَلَا" },
+        { "arabic": "أَنْتُمْ عَابِدُوْنَ", "latin": "ang-tum 'aabiduun", "audioText": "أَنْتُمْ عَابِدُوْنَ" }
+      ]
+    ]
+  },
+  {
+    "id": "ummi-5-05",
+    "method": "ummi",
+    "jilid": 5,
+    "pageNumber": 5,
+    "title": "Izhar (Bacaan Jelas Tanpa Dengung)",
+    "pokokBahasan": "Nun sukun atau tanwin bertemu huruf tenggorokan (Alif, Ha, Kha, Ain, Ghain, Ha besar) dibaca jelas.",
+    "rows": [
+      [
+        { "arabic": "مِنْ خَوْفٍ", "latin": "min khoufin", "audioText": "مِنْ خَوْفٍ" },
+        { "arabic": "مِنْ عِنْدِ اللّٰهِ", "latin": "min 'ingdillaahi", "audioText": "مِنْ عِنْدِ اللّٰهِ" }
+      ],
+      [
+        { "arabic": "أَنْعَمْتَ عَلَيْهِمْ", "latin": "an'amta 'alaihim", "audioText": "أَنْعَمْتَ عَلَيْهِمْ" },
+        { "arabic": "عَلِيْمٌ حَكِيْمٌ", "latin": "'aliimun hakiim", "audioText": "عَلِيْمٌ حَكِيْمٌ" }
+      ],
+      [
+        { "arabic": "كُفُوًا أَحَدٌ", "latin": "kufuwan ahad", "audioText": "كُفُوًا أَحَدٌ" },
+        { "arabic": "سَلَامٌ هِيَ", "latin": "salaamun hiya", "audioText": "سَلَامٌ هِيَ" }
+      ]
+    ]
+  },
+  {
+    "id": "ummi-6-01",
+    "method": "ummi",
+    "jilid": 6,
+    "pageNumber": 1,
+    "title": "Idgham Bighunnah dan Bilaghunnah",
+    "pokokBahasan": "Bedakan yang masuk berdengung (Ya, Nun, Mim, Wawu) dan yang masuk tanpa dengung (Lam, Ra).",
+    "rows": [
+      [
+        { "arabic": "مِنْ وَالٍ", "latin": "miw-waalin", "audioText": "مِنْ وَالٍ" },
+        { "arabic": "مَنْ يَقُوْلُ", "latin": "may-yaquulu", "audioText": "مَنْ يَقُوْلُ" }
+      ],
+      [
+        { "arabic": "مِنْ مَسَدٍ", "latin": "mim-masad", "audioText": "مِنْ مَسَدٍ" },
+        { "arabic": "مِنْ رَبِّكَ", "latin": "mir-robbika", "audioText": "مِنْ رَبِّكَ" }
+      ],
+      [
+        { "arabic": "خَيْرٌ لَكَ", "latin": "khoirul-laka", "audioText": "خَيْرٌ لَكَ" },
+        { "arabic": "مَالًا لُبَدًا", "latin": "maalal-lubadaa", "audioText": "مَالًا لُبَدًا" }
+      ]
+    ]
+  },
+  {
+    "id": "ummi-6-02",
+    "method": "ummi",
+    "jilid": 6,
+    "pageNumber": 2,
+    "title": "Iqlab (Membalik Bunyi ke Mim)",
+    "pokokBahasan": "Jika Nun sukun atau tanwin bertemu Ba, ubah bunyinya menjadi Mim dengan dengung tenang.",
+    "rows": [
+      [
+        { "arabic": "مِنْ بَعْدِ مَا", "latin": "mim-ba'di maa", "audioText": "مِنْ بَعْدِ مَا" },
+        { "arabic": "أَنْبَتْنَا", "latin": "ambatnaa", "audioText": "أَنْبَتْنَا" }
+      ],
+      [
+        { "arabic": "خَبِيْرٌ بِمَا", "latin": "khobiirum-bimaa", "audioText": "خَبِيْرٌ بِمَا" },
+        { "arabic": "بَصِيْرٌ بِالْعِبَادِ", "latin": "bashiirum-bil'ibaad", "audioText": "بَصِيْرٌ بِالْعِبَادِ" }
+      ],
+      [
+        { "arabic": "زَوْجٍ بَهِيْجٍ", "latin": "zaujim-bahiij", "audioText": "زَوْجٍ بَهِيْجٍ" },
+        { "arabic": "لَيُنْبَذَنَّ", "latin": "layumbadzanna", "audioText": "لَيُنْبَذَنَّ" }
+      ]
+    ]
+  },
+  {
+    "id": "ummi-6-03",
+    "method": "ummi",
+    "jilid": 6,
+    "pageNumber": 3,
+    "title": "Waqaf di Akhir Ayat",
+    "pokokBahasan": "Berhenti dengan tenang di akhir bacaan: huruf akhir disukunkan, mad sebelum waqaf dipanjangkan.",
+    "rows": [
+      [
+        { "arabic": "رَبِّ الْعَالَمِيْنَ", "latin": "robbil-'aalamiin", "audioText": "رَبِّ الْعَالَمِيْنَ" },
+        { "arabic": "مٰلِكِ يَوْمِ الدِّيْنِ", "latin": "maaliki yaumid-diin", "audioText": "مٰلِكِ يَوْمِ الدِّيْنِ" }
+      ],
+      [
+        { "arabic": "الصِّرَاطَ الْمُسْتَقِيْمَ", "latin": "ash-shiroothol-mustaqiim", "audioText": "الصِّرَاطَ الْمُسْتَقِيْمَ" },
+        { "arabic": "فِيْ عِيْشَةٍ رَاضِيَةٍ", "latin": "fii 'iisyatir-roodhiyah", "audioText": "فِيْ عِيْشَةٍ رَاضِيَةٍ" }
+      ],
+      [
+        { "arabic": "كَانَ تَوَّابًا", "latin": "kaana tawwaabaa", "audioText": "كَانَ تَوَّابًا" },
+        { "arabic": "أَجْرًا عَظِيْمًا", "latin": "ajron 'azhiimaa", "audioText": "أَجْرًا عَظِيْمًا" }
+      ]
+    ]
+  },
+  {
+    "id": "ummi-6-04",
+    "method": "ummi",
+    "jilid": 6,
+    "pageNumber": 4,
+    "title": "Fawatihus Suwar Sederhana",
+    "pokokBahasan": "Huruf pembuka surah dibaca sesuai nama hurufnya. Huruf bertanda alis dibaca panjang enam ketukan.",
+    "rows": [
+      [
+        { "arabic": "الۤمۤ", "latin": "alif laaam-miiiim", "audioText": "الۤمۤ" },
+        { "arabic": "يٰسۤ", "latin": "yaa siiiin", "audioText": "يٰسۤ" }
+      ],
+      [
+        { "arabic": "طٰهٰ", "latin": "thoo haa", "audioText": "طٰهٰ" },
+        { "arabic": "حٰمۤ", "latin": "haa miiiim", "audioText": "حٰمۤ" }
+      ],
+      [
+        { "arabic": "قۤ", "latin": "qoooof", "audioText": "قۤ" },
+        { "arabic": "نۤ", "latin": "nuuuun", "audioText": "نۤ" }
+      ]
+    ]
+  },
+  {
+    "id": "ummi-6-05",
+    "method": "ummi",
+    "jilid": 6,
+    "pageNumber": 5,
+    "title": "Latihan Tartil Ayat Pendek",
+    "pokokBahasan": "Baca dengan irama tartil yang tenang, jaga makhraj, dengung, dan berhenti di akhir ayat.",
+    "rows": [
+      [
+        { "arabic": "وَالْعَصْرِ", "latin": "wal-'ashr", "audioText": "وَالْعَصْرِ" },
+        { "arabic": "إِنَّ الْإِنْسَانَ لَفِيْ خُسْرٍ", "latin": "innal-ingsaana lafii khusr", "audioText": "إِنَّ الْإِنْسَانَ لَفِيْ خُسْرٍ" }
+      ],
+      [
+        { "arabic": "إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ", "latin": "innaa a'thoinaakal-kautsar", "audioText": "إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ" },
+        { "arabic": "فَصَلِّ لِرَبِّكَ وَانْحَرْ", "latin": "fasholli lirobbika wanhar", "audioText": "فَصَلِّ لِرَبِّكَ وَانْحَرْ" }
+      ],
+      [
+        { "arabic": "وَقُلْ رَبِّ زِدْنِيْ عِلْمًا", "latin": "wa qur-robbi zidnii 'ilmaa", "audioText": "وَقُلْ رَبِّ زِدْنِيْ عِلْمًا" },
+        { "arabic": "الْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمِيْنَ", "latin": "alhamdu lillaahi robbil-'aalamiin", "audioText": "الْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمِيْنَ" }
+      ]
+    ]
+  }
+]
