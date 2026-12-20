@@ -142,13 +142,15 @@ fun CoPlayScreen(
                         overflow = TextOverflow.Ellipsis
                     )
                 }
-                HahoIconButton(
-                    icon = Icons.AutoMirrored.Rounded.VolumeUp,
-                    contentDescription = "Bacakan pertanyaan diskusi",
-                    onClick = { onSpeakText("${card.title}. ${card.questionForChild}") },
-                    fillColor = ClaySunnyYellow,
-                    iconTint = ClayCocoa
-                )
+                if (com.example.audio.IndonesianTtsSpeaker.VOICE_ENABLED) {
+                    HahoIconButton(
+                        icon = Icons.AutoMirrored.Rounded.VolumeUp,
+                        contentDescription = "Bacakan pertanyaan diskusi",
+                        onClick = { onSpeakText("${card.title}. ${card.questionForChild}") },
+                        fillColor = ClaySunnyYellow,
+                        iconTint = ClayCocoa
+                    )
+                }
             }
 
             // Theme filter pills

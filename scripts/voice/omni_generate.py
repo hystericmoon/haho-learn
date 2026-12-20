@@ -6,7 +6,8 @@ Run with the OmniVoice venv python:
 Reads build/voice/texts.json; skips keys in build/voice/done.json or already in build/voice/clips.
 Writes build/voice/clips/<key>.ogg; failures go to build/voice/failed.json.
 """
-import argparse, json, random, subprocess, sys, time
+import argparse, json, os, random, re, subprocess, sys, time
+os.environ.setdefault("USE_HUB_KERNELS", "0")  # avoid Linux-only triton/liger-kernels on Windows
 from pathlib import Path
 import numpy as np
 
@@ -14,7 +15,19 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import VOICE, FFMPEG, SAMPLE_RATE, load_texts, load_state, save_state
 
 REF = Path(__file__).resolve().parent / "ref"
-LANG = {"id": "id", "ar": "arb", "en": "en"}
+LANG = {"id": "id", "ar": "arb", "en": "en", "ja": "ja"}
+_JP_WITH_ROMAJI_RE = re.compile(r"^([\u3040-\u30ff\u4e00-\u9faf\sー・。、！？]+?)\s*\([^()]+\)$")
+
+
+def prepare_for_tts(u):
+    """Return (text_to_speak, omni_lang) without altering the unit's SHA-1 key."""
+    text = u["text"]
+    lang = LANG[u["lang"]]
+    if u["lang"] == "id":
+        m = _JP_WITH_ROMAJI_RE.match(text.strip())
+        if m:
+            return m.group(1).strip(), "ja"
+    return text, lang
 SLOW_SPEED = 0.8
 CLIPS = VOICE / "clips"
 FAILED = VOICE / "failed.json"
@@ -52,10 +65,10 @@ def trim(x, sr):
     return x[max(0, idx[0] - pad): idx[-1] + pad + 1]
 
 
-def check(x, sr, u):
+def check(x, sr, u, speak_text=None):
     """Return error string or None. x is the processed float clip."""
     dur = len(x) / sr
-    n = len(u["text"])
+    n = len(speak_text if speak_text is not None else u["text"])
     if dur < 0.15:
         return "too short"
     rms = float(np.sqrt(np.mean(x ** 2)))
@@ -100,6 +113,7 @@ def main():
     ap.add_argument("--pilot", type=int, default=0, help="mixed sample of N units")
     ap.add_argument("--batch", type=int, default=8)
     ap.add_argument("--steps", type=int, default=32)
+    ap.add_argument("--device", default="auto", choices=["auto", "cuda", "mps", "cpu"])
     ap.add_argument("--retry-failed", action="store_true", help="include units listed in failed.json")
     a = ap.parse_args()
 
@@ -107,7 +121,7 @@ def main():
     from omnivoice import OmniVoice
 
     st = load_state()
-    failed = json.loads(FAILED.read_text()) if FAILED.exists() else {}
+    failed = json.loads(FAILED.read_text(encoding="utf-8")) if FAILED.exists() else {}
     units = load_texts()
     if a.pilot:
         units = pick_pilot(units, a.pilot)   # fixed sample (seeded), so a resume keeps the same 200
@@ -119,31 +133,40 @@ def main():
     print(f"pending {len(units)}", flush=True)
     if not units:
         return
-    units.sort(key=estimate)   # similar lengths per batch, cheap ones first
+    # Run highest-priority grade first (if texts.json carries "priority"), then similar lengths per batch.
+    units.sort(key=lambda u: (u.get("priority", 9), estimate(u)))
+
+    if a.device == "auto":
+        device = "cuda" if torch.cuda.is_available() else ("mps" if torch.backends.mps.is_available() else "cpu")
+    else:
+        device = a.device
+    dtype = torch.float16 if device in ("cuda", "mps") else torch.float32
+    print(f"device={device} dtype={dtype} batch={a.batch} steps={a.steps}", flush=True)
 
     t0 = time.time()
-    m = OmniVoice.from_pretrained("k2-fsa/OmniVoice", device_map="mps", dtype=torch.float16)
-    ref_text = (REF / "voice_a.txt").read_text().strip()
+    m = OmniVoice.from_pretrained("k2-fsa/OmniVoice", device_map=device, dtype=dtype)
+    ref_text = (REF / "voice_a.txt").read_text(encoding="utf-8").strip()
     prompt = m.create_voice_clone_prompt(ref_audio=str(REF / "voice_a.wav"), ref_text=ref_text)
     print(f"load {time.time()-t0:.1f}s", flush=True)
 
-    def run(batch):
+    def run(batch, pairs=None):
+        pairs = pairs or [prepare_for_tts(u) for u in batch]
         durs = []
-        for u in batch:
-            n = len(u["text"])
+        for u, (txt, _) in zip(batch, pairs):
+            n = len(txt)
             durs.append((1.0 if u["slow"] else 0.7) if n <= 3 else None)   # minimum duration for syllables
-        kw = dict(text=[u["text"] for u in batch], language=[LANG[u["lang"]] for u in batch],
+        kw = dict(text=[t for t, _ in pairs], language=[lg for _, lg in pairs],
                   voice_clone_prompt=prompt, num_step=a.steps,
                   speed=[SLOW_SPEED if u["slow"] else 1.0 for u in batch])   # None crashes OmniVoice 0.2.1
         if any(d is not None for d in durs):
             kw["duration"] = durs
         return m.generate(**kw)
 
-    def finish(u, x):
+    def finish(u, x, speak_text=None):
         if x.size < 100:
             return "empty audio"
         y = process(x, SAMPLE_RATE)
-        err = check(y, SAMPLE_RATE, u)
+        err = check(y, SAMPLE_RATE, u, speak_text)
         if err:
             return err
         size = encode(y, CLIPS / f"{u['key']}.ogg")
@@ -153,17 +176,18 @@ def main():
     def attempt(batch):
         """Return list of (unit, error) for units that failed."""
         bad = []
+        pairs = [prepare_for_tts(u) for u in batch]
         try:
-            outs = run(batch)
+            outs = run(batch, pairs)
         except Exception as e:
             if len(batch) == 1:
                 return [(batch[0], f"exception {repr(e)[:120]}")]
             for u in batch:        # fall back to one by one
                 bad += attempt([u])
             return bad
-        for u, x in zip(batch, outs):
+        for u, (speak_text, _), x in zip(batch, pairs, outs):
             x = x.detach().float().cpu().numpy() if hasattr(x, "detach") else x
-            err = finish(u, np.asarray(x).squeeze())
+            err = finish(u, np.asarray(x).squeeze(), speak_text)
             if err:
                 bad.append((u, err))
         return bad
@@ -189,7 +213,7 @@ def main():
     for k in list(failed):
         if k in st["done"]:
             del failed[k]
-    FAILED.write_text(json.dumps(failed, ensure_ascii=False, indent=1))
+    FAILED.write_text(json.dumps(failed, ensure_ascii=False, indent=1), encoding="utf-8")
     el = time.time() - t1
     mb = sum(v["bytes"] for v in st["done"].values()) / 1e6
     print(f"finished {len(units)} units in {el/60:.1f} min ({el/len(units):.2f}s/unit), failed {len(still)}, "

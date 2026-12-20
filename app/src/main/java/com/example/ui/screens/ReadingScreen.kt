@@ -62,6 +62,7 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.R
+import com.example.audio.IndonesianTtsSpeaker
 import com.example.data.SubjectKey
 import com.example.data.model.PracticeItem
 import com.example.data.model.ReadingLesson
@@ -319,7 +320,6 @@ fun ReadingScreen(
                             state = state,
                             onSpeakQuestion = onSpeakQuestion,
                             onSelectOption = onSelectOption,
-                            onSubmit = onSubmit,
                             largeText = tablet,
                             modifier = Modifier
                                 .weight(0.46f)
@@ -352,7 +352,6 @@ fun ReadingScreen(
                                 state = state,
                                 onSpeakQuestion = onSpeakQuestion,
                                 onSelectOption = onSelectOption,
-                                onSubmit = onSubmit,
                                 largeText = tablet,
                                 modifier = Modifier
                                     .fillMaxWidth()
@@ -375,6 +374,31 @@ fun ReadingScreen(
                             )
                         }
                     }
+                }
+            }
+
+            if (!state.isSubmitted) {
+                Box(
+                    modifier = Modifier.fillMaxWidth(),
+                    contentAlignment = Alignment.Center
+                ) {
+                    ClayGlassButton(
+                        text = "Periksa Jawaban",
+                        onClick = onSubmit,
+                        enabled = state.selectedOption != null,
+                        fillColor = ClayMintGreen,
+                        lipColor = ClayMintLip,
+                        textColor = ClayCocoa,
+                        leadingIcon = Icons.Rounded.Check,
+                        height = if (tablet) 64.dp else 56.dp,
+                        modifier = Modifier
+                            .then(
+                                if (layout == HahoLayout.TABLET_PORTRAIT) Modifier.widthIn(max = 720.dp)
+                                else Modifier
+                            )
+                            .fillMaxWidth()
+                            .testTag("reading_check_button")
+                    )
                 }
             }
 
@@ -407,7 +431,7 @@ private fun ReadingPassagePane(
     var revealed by remember(lesson.id) { mutableStateOf(false) }
     var showTranslation by remember(lesson.id) { mutableStateOf(false) }
     var played by remember(lesson.id) { mutableStateOf(false) }
-    val showText = !lesson.listenOnly || revealed
+    val showText = !lesson.listenOnly || revealed || !IndonesianTtsSpeaker.VOICE_ENABLED
     val hasTranslation = lesson.paragraphsId.isNotEmpty() || lesson.paragraphsLatin.isNotEmpty()
 
     ClayGlassCard(
@@ -432,7 +456,7 @@ private fun ReadingPassagePane(
                     color = ClayCocoa,
                     modifier = Modifier.weight(1f)
                 )
-                if (!lesson.listenOnly) {
+                if (!lesson.listenOnly && IndonesianTtsSpeaker.VOICE_ENABLED) {
                     ClayGlassButton(
                         text = "Bacakan",
                         onClick = onSpeakPassage,
@@ -446,7 +470,7 @@ private fun ReadingPassagePane(
                 }
             }
 
-            if (lesson.listenOnly) {
+            if (lesson.listenOnly && IndonesianTtsSpeaker.VOICE_ENABLED) {
                 Text(
                     text = "Dengarkan ceritanya baik-baik, lalu jawab pertanyaannya.",
                     style = MaterialTheme.typography.bodyLarge,
@@ -583,7 +607,6 @@ private fun ReadingQuestionPane(
     state: ReadingUiState,
     onSpeakQuestion: () -> Unit,
     onSelectOption: (String) -> Unit,
-    onSubmit: () -> Unit,
     modifier: Modifier = Modifier,
     /** Tablet: question and options at 20sp. */
     largeText: Boolean = false
@@ -612,14 +635,16 @@ private fun ReadingQuestionPane(
                     color = ClayCocoa,
                     modifier = Modifier.weight(1f)
                 )
-                HahoIconButton(
-                    icon = Icons.AutoMirrored.Rounded.VolumeUp,
-                    contentDescription = "Bacakan pertanyaan",
-                    onClick = onSpeakQuestion,
-                    fillColor = ClaySunnyYellow,
-                    iconTint = ClayCocoa,
-                    size = 48.dp
-                )
+                if (IndonesianTtsSpeaker.VOICE_ENABLED) {
+                    HahoIconButton(
+                        icon = Icons.AutoMirrored.Rounded.VolumeUp,
+                        contentDescription = "Bacakan pertanyaan",
+                        onClick = onSpeakQuestion,
+                        fillColor = ClaySunnyYellow,
+                        iconTint = ClayCocoa,
+                        size = 48.dp
+                    )
+                }
             }
         }
 
@@ -652,22 +677,6 @@ private fun ReadingQuestionPane(
                 badgeSize = if (largeText) 36.dp else 30.dp,
                 contentPadding = PaddingValues(horizontal = 14.dp, vertical = 12.dp),
                 modifier = Modifier.testTag("reading_option_$idx")
-            )
-        }
-
-        if (!state.isSubmitted) {
-            ClayGlassButton(
-                text = "Periksa Jawaban",
-                onClick = onSubmit,
-                enabled = state.selectedOption != null,
-                fillColor = ClayMintGreen,
-                lipColor = ClayMintLip,
-                textColor = ClayCocoa,
-                leadingIcon = Icons.Rounded.Check,
-                height = 56.dp,
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .testTag("reading_check_button")
             )
         }
     }

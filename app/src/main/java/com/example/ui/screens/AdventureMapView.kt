@@ -604,7 +604,7 @@ private fun AdventurePathNodeRow(
                                     }
                                 }
                             }
-                        } else if (isCurrent) {
+                        } else if (isCurrent && com.example.audio.IndonesianTtsSpeaker.VOICE_ENABLED) {
                             HahoIconButton(
                                 icon = Icons.AutoMirrored.Rounded.VolumeUp,
                                 contentDescription = "Dengarkan cerita misi",

@@ -173,9 +173,11 @@ class MengajiScreenUiTest {
             composeRule.onNodeWithTag("mengaji_tools_tray").assertIsDisplayed()
             composeRule.onNodeWithTag("mengaji_tools_record_btn").assertIsDisplayed()
             composeRule.onNodeWithTag("mengaji_playback_btn").assertIsDisplayed()
-            composeRule.onNodeWithTag("mengaji_teacher_btn").assertIsDisplayed()
-            composeRule.onNodeWithTag("mengaji_play_row_btn").assertIsDisplayed()
-            composeRule.onNodeWithTag("mengaji_play_sequence_btn").assertIsDisplayed()
+            if (com.example.audio.IndonesianTtsSpeaker.VOICE_ENABLED) {
+                composeRule.onNodeWithTag("mengaji_teacher_btn").assertIsDisplayed()
+                composeRule.onNodeWithTag("mengaji_play_row_btn").assertIsDisplayed()
+                composeRule.onNodeWithTag("mengaji_play_sequence_btn").assertIsDisplayed()
+            }
             composeRule.onNodeWithTag("mengaji_repeat_btn").assertIsDisplayed()
             maybeSaveScreenshot(scenario, "mengaji_phone_360dp_tools.png")
         } finally {

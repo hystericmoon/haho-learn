@@ -49,6 +49,7 @@ import com.example.R
 import com.example.data.model.ScenarioChoice
 import com.example.data.model.ScenarioStep
 import com.example.ui.ScenarioUiState
+import com.example.audio.IndonesianTtsSpeaker
 import com.example.ui.components.ClayGlassButton
 import com.example.ui.components.ClayGlassCard
 import com.example.ui.components.ClayGlassPill
@@ -153,14 +154,16 @@ fun ScenarioScreen(
                             icon = Icons.Rounded.Favorite,
                             iconTint = ClayCocoa
                         )
-                        HahoIconButton(
-                            icon = Icons.AutoMirrored.Rounded.VolumeUp,
-                            contentDescription = "Dengarkan cerita",
-                            onClick = onSpeakStory,
-                            fillColor = ClaySunnyYellow,
-                            iconTint = ClayCocoa,
-                            modifier = Modifier.testTag("scenario_audio_button")
-                        )
+                        if (IndonesianTtsSpeaker.VOICE_ENABLED) {
+                            HahoIconButton(
+                                icon = Icons.AutoMirrored.Rounded.VolumeUp,
+                                contentDescription = "Dengarkan cerita",
+                                onClick = onSpeakStory,
+                                fillColor = ClaySunnyYellow,
+                                iconTint = ClayCocoa,
+                                modifier = Modifier.testTag("scenario_audio_button")
+                            )
+                        }
                     }
                     Column(
                         modifier = Modifier.fillMaxWidth(),
@@ -253,14 +256,16 @@ fun ScenarioScreen(
                             )
                         }
                     }
-                    HahoIconButton(
-                        icon = Icons.AutoMirrored.Rounded.VolumeUp,
-                        contentDescription = "Dengarkan cerita",
-                        onClick = onSpeakStory,
-                        fillColor = ClaySunnyYellow,
-                        iconTint = ClayCocoa,
-                        modifier = Modifier.testTag("scenario_audio_button")
-                    )
+                    if (IndonesianTtsSpeaker.VOICE_ENABLED) {
+                        HahoIconButton(
+                            icon = Icons.AutoMirrored.Rounded.VolumeUp,
+                            contentDescription = "Dengarkan cerita",
+                            onClick = onSpeakStory,
+                            fillColor = ClaySunnyYellow,
+                            iconTint = ClayCocoa,
+                            modifier = Modifier.testTag("scenario_audio_button")
+                        )
+                    }
                 }
             }
 
@@ -281,10 +286,7 @@ fun ScenarioScreen(
                         ScenarioInteractionPane(
                             step = step,
                             selectedChoice = state.selectedChoice,
-                            isLast = isLast,
                             onSelectChoice = onSelectChoice,
-                            onTryAnotherChoice = onTryAnotherChoice,
-                            onNextStep = onNextStep,
                             modifier = Modifier
                                 .weight(0.50f)
                                 .verticalScroll(rememberScrollState())
@@ -305,12 +307,76 @@ fun ScenarioScreen(
                         ScenarioInteractionPane(
                             step = step,
                             selectedChoice = state.selectedChoice,
-                            isLast = isLast,
                             onSelectChoice = onSelectChoice,
-                            onTryAnotherChoice = onTryAnotherChoice,
-                            onNextStep = onNextStep,
                             modifier = Modifier.fillMaxWidth()
                         )
+                    }
+                }
+            }
+
+            if (state.selectedChoice != null) {
+                BoxWithConstraints(modifier = Modifier.fillMaxWidth()) {
+                    val stackButtons = maxWidth < 380.dp
+                    if (stackButtons) {
+                        Column(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalArrangement = Arrangement.spacedBy(10.dp)
+                        ) {
+                            ClayGlassButton(
+                                text = if (isLast) "Selesai" else "Lanjut Cerita",
+                                onClick = onNextStep,
+                                fillColor = ClayMintGreen,
+                                lipColor = ClayMintLip,
+                                textColor = ClayCocoa,
+                                trailingIcon = Icons.AutoMirrored.Rounded.ArrowForward,
+                                height = 52.dp,
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .testTag("scenario_next_button")
+                            )
+                            ClayGlassButton(
+                                text = "Lihat Pilihan Lain",
+                                onClick = onTryAnotherChoice,
+                                fillColor = ClaySunnyTint,
+                                lipColor = ClaySunnyTintLip,
+                                textColor = ClayCocoa,
+                                leadingIcon = Icons.Rounded.Explore,
+                                height = 52.dp,
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .testTag("scenario_try_other")
+                            )
+                        }
+                    } else {
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.spacedBy(10.dp)
+                        ) {
+                            ClayGlassButton(
+                                text = "Lihat Pilihan Lain",
+                                onClick = onTryAnotherChoice,
+                                fillColor = ClaySunnyTint,
+                                lipColor = ClaySunnyTintLip,
+                                textColor = ClayCocoa,
+                                leadingIcon = Icons.Rounded.Explore,
+                                height = 52.dp,
+                                modifier = Modifier
+                                    .weight(1f)
+                                    .testTag("scenario_try_other")
+                            )
+                            ClayGlassButton(
+                                text = if (isLast) "Selesai" else "Lanjut Cerita",
+                                onClick = onNextStep,
+                                fillColor = ClayMintGreen,
+                                lipColor = ClayMintLip,
+                                textColor = ClayCocoa,
+                                trailingIcon = Icons.AutoMirrored.Rounded.ArrowForward,
+                                height = 52.dp,
+                                modifier = Modifier
+                                    .weight(1f)
+                                    .testTag("scenario_next_button")
+                            )
+                        }
                     }
                 }
             }
@@ -367,10 +433,7 @@ private fun ScenarioStoryPane(
 private fun ScenarioInteractionPane(
     step: ScenarioStep,
     selectedChoice: ScenarioChoice?,
-    isLast: Boolean,
     onSelectChoice: (ScenarioChoice) -> Unit,
-    onTryAnotherChoice: () -> Unit,
-    onNextStep: () -> Unit,
     modifier: Modifier = Modifier
 ) {
     Column(
@@ -489,71 +552,6 @@ private fun ScenarioInteractionPane(
                             style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold),
                             color = ClayCocoa
                         )
-                    }
-
-                    BoxWithConstraints(modifier = Modifier.fillMaxWidth()) {
-                        val stackButtons = maxWidth < 380.dp
-                        if (stackButtons) {
-                            Column(
-                                modifier = Modifier.fillMaxWidth(),
-                                verticalArrangement = Arrangement.spacedBy(10.dp)
-                            ) {
-                                ClayGlassButton(
-                                    text = if (isLast) "Selesai" else "Lanjut Cerita",
-                                    onClick = onNextStep,
-                                    fillColor = ClayMintGreen,
-                                    lipColor = ClayMintLip,
-                                    textColor = ClayCocoa,
-                                    trailingIcon = Icons.AutoMirrored.Rounded.ArrowForward,
-                                    height = 52.dp,
-                                    modifier = Modifier
-                                        .fillMaxWidth()
-                                        .testTag("scenario_next_button")
-                                )
-                                ClayGlassButton(
-                                    text = "Lihat Pilihan Lain",
-                                    onClick = onTryAnotherChoice,
-                                    fillColor = ClaySunnyTint,
-                                    lipColor = ClaySunnyTintLip,
-                                    textColor = ClayCocoa,
-                                    leadingIcon = Icons.Rounded.Explore,
-                                    height = 52.dp,
-                                    modifier = Modifier
-                                        .fillMaxWidth()
-                                        .testTag("scenario_try_other")
-                                )
-                            }
-                        } else {
-                            Row(
-                                modifier = Modifier.fillMaxWidth(),
-                                horizontalArrangement = Arrangement.spacedBy(10.dp)
-                            ) {
-                                ClayGlassButton(
-                                    text = "Lihat Pilihan Lain",
-                                    onClick = onTryAnotherChoice,
-                                    fillColor = ClaySunnyTint,
-                                    lipColor = ClaySunnyTintLip,
-                                    textColor = ClayCocoa,
-                                    leadingIcon = Icons.Rounded.Explore,
-                                    height = 52.dp,
-                                    modifier = Modifier
-                                        .weight(1f)
-                                        .testTag("scenario_try_other")
-                                )
-                                ClayGlassButton(
-                                    text = if (isLast) "Selesai" else "Lanjut Cerita",
-                                    onClick = onNextStep,
-                                    fillColor = ClayMintGreen,
-                                    lipColor = ClayMintLip,
-                                    textColor = ClayCocoa,
-                                    trailingIcon = Icons.AutoMirrored.Rounded.ArrowForward,
-                                    height = 52.dp,
-                                    modifier = Modifier
-                                        .weight(1f)
-                                        .testTag("scenario_next_button")
-                                )
-                            }
-                        }
                     }
                 }
             }

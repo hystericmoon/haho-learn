@@ -60,6 +60,7 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.R
+import com.example.audio.IndonesianTtsSpeaker
 import com.example.data.model.PracticeItem
 import com.example.ui.PracticeUiState
 import com.example.ui.components.ClayGlassButton
@@ -198,14 +199,16 @@ fun PracticeScreen(
                             verticalAlignment = Alignment.CenterVertically,
                             horizontalArrangement = Arrangement.spacedBy(8.dp)
                         ) {
-                            HahoIconButton(
-                                icon = Icons.AutoMirrored.Rounded.VolumeUp,
-                                contentDescription = stringResource(R.string.cd_listen_audio),
-                                onClick = onSpeakPrompt,
-                                fillColor = ClaySkyTint,
-                                iconTint = ClayCocoa,
-                                modifier = Modifier.testTag("practice_audio_button")
-                            )
+                            if (IndonesianTtsSpeaker.VOICE_ENABLED) {
+                                HahoIconButton(
+                                    icon = Icons.AutoMirrored.Rounded.VolumeUp,
+                                    contentDescription = stringResource(R.string.cd_listen_audio),
+                                    onClick = onSpeakPrompt,
+                                    fillColor = ClaySkyTint,
+                                    iconTint = ClayCocoa,
+                                    modifier = Modifier.testTag("practice_audio_button")
+                                )
+                            }
 
                             if (state.studyCards.isNotEmpty()) {
                                 HahoIconButton(
@@ -348,26 +351,28 @@ fun PracticeScreen(
                         }
                     }
 
-                    if (state.fase == "A" && isWide) {
-                        ClayGlassButton(
-                            text = stringResource(R.string.practice_listen),
-                            onClick = onSpeakPrompt,
-                            fillColor = ClaySkyTint,
-                            lipColor = ClaySkyTintLip,
-                            textColor = ClayCocoa,
-                            leadingIcon = Icons.AutoMirrored.Rounded.VolumeUp,
-                            height = 48.dp,
-                            modifier = Modifier.testTag("practice_audio_button")
-                        )
-                    } else {
-                        HahoIconButton(
-                            icon = Icons.AutoMirrored.Rounded.VolumeUp,
-                            contentDescription = stringResource(R.string.cd_listen_audio),
-                            onClick = onSpeakPrompt,
-                            fillColor = ClaySkyTint,
-                            iconTint = ClayCocoa,
-                            modifier = Modifier.testTag("practice_audio_button")
-                        )
+                    if (IndonesianTtsSpeaker.VOICE_ENABLED) {
+                        if (state.fase == "A" && isWide) {
+                            ClayGlassButton(
+                                text = stringResource(R.string.practice_listen),
+                                onClick = onSpeakPrompt,
+                                fillColor = ClaySkyTint,
+                                lipColor = ClaySkyTintLip,
+                                textColor = ClayCocoa,
+                                leadingIcon = Icons.AutoMirrored.Rounded.VolumeUp,
+                                height = 48.dp,
+                                modifier = Modifier.testTag("practice_audio_button")
+                            )
+                        } else {
+                            HahoIconButton(
+                                icon = Icons.AutoMirrored.Rounded.VolumeUp,
+                                contentDescription = stringResource(R.string.cd_listen_audio),
+                                onClick = onSpeakPrompt,
+                                fillColor = ClaySkyTint,
+                                iconTint = ClayCocoa,
+                                modifier = Modifier.testTag("practice_audio_button")
+                            )
+                        }
                     }
 
                     if (state.studyCards.isNotEmpty()) {
@@ -415,6 +420,22 @@ fun PracticeScreen(
                 } else {
                     stringResource(R.string.practice_next)
                 }
+                val isTablet = layout != HahoLayout.COMPACT
+                val stickyCheckButton: @Composable () -> Unit = {
+                    ClayGlassButton(
+                        text = stringResource(R.string.practice_check),
+                        onClick = onSubmit,
+                        enabled = state.canSubmit,
+                        fillColor = if (state.canSubmit) ClayMintGreen else DisabledFill,
+                        lipColor = if (state.canSubmit) ClayMintLip else ClayCardLip,
+                        textColor = if (state.canSubmit) ClayCocoa else DisabledInk,
+                        leadingIcon = Icons.Rounded.Check,
+                        height = if (isTablet) TabletActionHeight else 56.dp,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .testTag("check_answer_button")
+                    )
+                }
                 val tabletFeedback: @Composable () -> Unit = {
                     HahoFeedbackSheet(
                         visible = state.isSubmitted,
@@ -443,39 +464,51 @@ fun PracticeScreen(
                                 .weight(0.48f)
                                 .fillMaxHeight()
                         )
-                        AnswerInteractionPane(
-                            state = state,
-                            item = item,
-                            onSelectMcq = onSelectMcq,
-                            onAppendInput = onAppendInput,
-                            onBackspaceInput = onBackspaceInput,
-                            onClearInput = onClearInput,
-                            onToggleOrder = onToggleOrder,
-                            onResetOrder = onResetOrder,
-                            onSelectMatchLeft = onSelectMatchLeft,
-                            onSelectMatchRight = onSelectMatchRight,
-                            onSubmit = onSubmit,
-                            onSpeakText = onSpeakText,
-                            layout = layout,
-                            feedback = tabletFeedback,
+                        Column(
                             modifier = Modifier
                                 .weight(0.52f)
-                                .fillMaxHeight()
-                                .then(
-                                    if (item.type == "mcq") Modifier
-                                    else Modifier.verticalScroll(rememberScrollState())
-                                )
-                        )
+                                .fillMaxHeight(),
+                            verticalArrangement = Arrangement.spacedBy(12.dp)
+                        ) {
+                            AnswerInteractionPane(
+                                state = state,
+                                item = item,
+                                onSelectMcq = onSelectMcq,
+                                onAppendInput = onAppendInput,
+                                onBackspaceInput = onBackspaceInput,
+                                onClearInput = onClearInput,
+                                onToggleOrder = onToggleOrder,
+                                onResetOrder = onResetOrder,
+                                onSelectMatchLeft = onSelectMatchLeft,
+                                onSelectMatchRight = onSelectMatchRight,
+                                onSpeakText = onSpeakText,
+                                layout = layout,
+                                modifier = Modifier
+                                    .weight(1f)
+                                    .fillMaxWidth()
+                                    .then(
+                                        if (item.type == "mcq") Modifier
+                                        else Modifier.verticalScroll(rememberScrollState())
+                                    )
+                            )
+                            if (!state.isSubmitted) {
+                                stickyCheckButton()
+                            } else {
+                                tabletFeedback()
+                            }
+                        }
                     }
 
-                    HahoLayout.TABLET_PORTRAIT -> Box(
+                    HahoLayout.TABLET_PORTRAIT -> Column(
                         modifier = Modifier.fillMaxSize(),
-                        contentAlignment = Alignment.TopCenter
+                        horizontalAlignment = Alignment.CenterHorizontally,
+                        verticalArrangement = Arrangement.spacedBy(12.dp)
                     ) {
                         Column(
                             modifier = Modifier
                                 .widthIn(max = 720.dp)
                                 .fillMaxWidth()
+                                .weight(1f)
                                 .verticalScroll(rememberScrollState()),
                             verticalArrangement = Arrangement.spacedBy(16.dp)
                         ) {
@@ -498,91 +531,119 @@ fun PracticeScreen(
                                 onResetOrder = onResetOrder,
                                 onSelectMatchLeft = onSelectMatchLeft,
                                 onSelectMatchRight = onSelectMatchRight,
-                                onSubmit = onSubmit,
                                 onSpeakText = onSpeakText,
                                 layout = layout,
-                                feedback = tabletFeedback,
                                 modifier = Modifier.fillMaxWidth()
                             )
+                        }
+                        Box(
+                            modifier = Modifier
+                                .widthIn(max = 720.dp)
+                                .fillMaxWidth()
+                        ) {
+                            if (!state.isSubmitted) {
+                                stickyCheckButton()
+                            } else {
+                                tabletFeedback()
+                            }
                         }
                     }
 
                     HahoLayout.COMPACT -> if (useSplit) {
-                        Row(
+                        Column(
                             modifier = Modifier.fillMaxSize(),
-                            horizontalArrangement = Arrangement.spacedBy(20.dp)
+                            verticalArrangement = Arrangement.spacedBy(10.dp)
                         ) {
-                            QuestionStagePane(
-                                item = item,
-                                showHint = state.showHint,
-                                revealAnswer = state.isSubmitted || state.showHint,
+                            Row(
                                 modifier = Modifier
-                                    .weight(0.50f)
-                                    .verticalScroll(rememberScrollState())
-                            )
-                            AnswerInteractionPane(
-                                state = state,
-                                item = item,
-                                onSelectMcq = onSelectMcq,
-                                onAppendInput = onAppendInput,
-                                onBackspaceInput = onBackspaceInput,
-                                onClearInput = onClearInput,
-                                onToggleOrder = onToggleOrder,
-                                onResetOrder = onResetOrder,
-                                onSelectMatchLeft = onSelectMatchLeft,
-                                onSelectMatchRight = onSelectMatchRight,
-                                onSubmit = onSubmit,
-                                onSpeakText = onSpeakText,
-                                modifier = Modifier
-                                    .weight(0.50f)
-                                    .verticalScroll(rememberScrollState())
-                            )
+                                    .weight(1f)
+                                    .fillMaxWidth(),
+                                horizontalArrangement = Arrangement.spacedBy(20.dp)
+                            ) {
+                                QuestionStagePane(
+                                    item = item,
+                                    showHint = state.showHint,
+                                    revealAnswer = state.isSubmitted || state.showHint,
+                                    modifier = Modifier
+                                        .weight(0.50f)
+                                        .verticalScroll(rememberScrollState())
+                                )
+                                AnswerInteractionPane(
+                                    state = state,
+                                    item = item,
+                                    onSelectMcq = onSelectMcq,
+                                    onAppendInput = onAppendInput,
+                                    onBackspaceInput = onBackspaceInput,
+                                    onClearInput = onClearInput,
+                                    onToggleOrder = onToggleOrder,
+                                    onResetOrder = onResetOrder,
+                                    onSelectMatchLeft = onSelectMatchLeft,
+                                    onSelectMatchRight = onSelectMatchRight,
+                                    onSpeakText = onSpeakText,
+                                    modifier = Modifier
+                                        .weight(0.50f)
+                                        .verticalScroll(rememberScrollState())
+                                )
+                            }
+                            if (!state.isSubmitted) {
+                                stickyCheckButton()
+                            } else {
+                                HahoFeedbackSheet(
+                                    visible = state.isSubmitted,
+                                    isCorrect = state.isCurrentCorrect,
+                                    explanation = item.explanation,
+                                    cpRef = item.cpRef,
+                                    buttonLabel = finishLabel,
+                                    onContinue = onContinue
+                                )
+                            }
                         }
-                        HahoFeedbackSheet(
-                            visible = state.isSubmitted,
-                            isCorrect = state.isCurrentCorrect,
-                            explanation = item.explanation,
-                            cpRef = item.cpRef,
-                            buttonLabel = finishLabel,
-                            onContinue = onContinue
-                        )
                     } else {
                         Column(
-                            modifier = Modifier
-                                .fillMaxSize()
-                                .verticalScroll(rememberScrollState()),
-                            verticalArrangement = Arrangement.spacedBy(16.dp)
+                            modifier = Modifier.fillMaxSize(),
+                            verticalArrangement = Arrangement.spacedBy(10.dp)
                         ) {
-                            QuestionStagePane(
-                                item = item,
-                                showHint = state.showHint,
-                                revealAnswer = state.isSubmitted || state.showHint,
-                                modifier = Modifier.fillMaxWidth()
-                            )
-                            AnswerInteractionPane(
-                                state = state,
-                                item = item,
-                                onSelectMcq = onSelectMcq,
-                                onAppendInput = onAppendInput,
-                                onBackspaceInput = onBackspaceInput,
-                                onClearInput = onClearInput,
-                                onToggleOrder = onToggleOrder,
-                                onResetOrder = onResetOrder,
-                                onSelectMatchLeft = onSelectMatchLeft,
-                                onSelectMatchRight = onSelectMatchRight,
-                                onSubmit = onSubmit,
-                                onSpeakText = onSpeakText,
-                                modifier = Modifier.fillMaxWidth()
-                            )
-                            HahoFeedbackSheet(
-                                visible = state.isSubmitted,
-                                isCorrect = state.isCurrentCorrect,
-                                explanation = item.explanation,
-                                cpRef = item.cpRef,
-                                buttonLabel = finishLabel,
-                                onContinue = onContinue,
-                                modifier = Modifier.bringIntoViewRequester(feedbackRequester)
-                            )
+                            Column(
+                                modifier = Modifier
+                                    .weight(1f)
+                                    .fillMaxWidth()
+                                    .verticalScroll(rememberScrollState()),
+                                verticalArrangement = Arrangement.spacedBy(16.dp)
+                            ) {
+                                QuestionStagePane(
+                                    item = item,
+                                    showHint = state.showHint,
+                                    revealAnswer = state.isSubmitted || state.showHint,
+                                    modifier = Modifier.fillMaxWidth()
+                                )
+                                AnswerInteractionPane(
+                                    state = state,
+                                    item = item,
+                                    onSelectMcq = onSelectMcq,
+                                    onAppendInput = onAppendInput,
+                                    onBackspaceInput = onBackspaceInput,
+                                    onClearInput = onClearInput,
+                                    onToggleOrder = onToggleOrder,
+                                    onResetOrder = onResetOrder,
+                                    onSelectMatchLeft = onSelectMatchLeft,
+                                    onSelectMatchRight = onSelectMatchRight,
+                                    onSpeakText = onSpeakText,
+                                    modifier = Modifier.fillMaxWidth()
+                                )
+                            }
+                            if (!state.isSubmitted) {
+                                stickyCheckButton()
+                            } else {
+                                HahoFeedbackSheet(
+                                    visible = state.isSubmitted,
+                                    isCorrect = state.isCurrentCorrect,
+                                    explanation = item.explanation,
+                                    cpRef = item.cpRef,
+                                    buttonLabel = finishLabel,
+                                    onContinue = onContinue,
+                                    modifier = Modifier.bringIntoViewRequester(feedbackRequester)
+                                )
+                            }
                         }
                     }
                 }
@@ -763,11 +824,9 @@ private fun AnswerInteractionPane(
     onResetOrder: () -> Unit,
     onSelectMatchLeft: (String) -> Unit,
     onSelectMatchRight: (String) -> Unit,
-    onSubmit: () -> Unit,
     modifier: Modifier = Modifier,
     layout: HahoLayout = HahoLayout.COMPACT,
-    onSpeakText: (String) -> Unit = {},
-    feedback: (@Composable () -> Unit)? = null
+    onSpeakText: (String) -> Unit = {}
 ) {
     val tablet = layout != HahoLayout.COMPACT
     Column(
@@ -819,24 +878,6 @@ private fun AnswerInteractionPane(
                 onSelectRight = onSelectMatchRight,
                 big = tablet
             )
-        }
-
-        if (!state.isSubmitted) {
-            ClayGlassButton(
-                text = stringResource(R.string.practice_check),
-                onClick = onSubmit,
-                enabled = state.canSubmit,
-                fillColor = if (state.canSubmit) ClayMintGreen else DisabledFill,
-                lipColor = if (state.canSubmit) ClayMintLip else ClayCardLip,
-                textColor = if (state.canSubmit) ClayCocoa else DisabledInk,
-                leadingIcon = Icons.Rounded.Check,
-                height = if (tablet) TabletActionHeight else 56.dp,
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .testTag("check_answer_button")
-            )
-        } else if (tablet && feedback != null) {
-            feedback()
         }
     }
 }

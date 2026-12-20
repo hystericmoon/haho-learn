@@ -27,6 +27,7 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
+import com.example.audio.IndonesianTtsSpeaker
 import com.example.data.voice.VoicePackManager
 import com.example.data.voice.VoicePackPlanner
 import com.example.data.voice.VoicePackState
@@ -271,6 +272,7 @@ private fun BigChoiceDialog(
  */
 @Composable
 fun VoicePackFirstPrompt() {
+    if (!IndonesianTtsSpeaker.VOICE_ENABLED) return
     val context = LocalContext.current
     val manager = remember(context) { VoicePackManager.get(context) }
     val state by manager.state.collectAsState()

@@ -188,13 +188,15 @@ fun TracingScreen(
                         modifier = Modifier.fillMaxWidth()
                     )
                 }
-                HahoIconButton(
-                    icon = Icons.AutoMirrored.Rounded.VolumeUp,
-                    contentDescription = "Dengarkan bunyi huruf",
-                    onClick = { onSpeakCharacter(currentChar) },
-                    fillColor = ClaySunnyYellow,
-                    iconTint = ClayCocoa
-                )
+                if (com.example.audio.IndonesianTtsSpeaker.VOICE_ENABLED) {
+                    HahoIconButton(
+                        icon = Icons.AutoMirrored.Rounded.VolumeUp,
+                        contentDescription = "Dengarkan bunyi huruf",
+                        onClick = { onSpeakCharacter(currentChar) },
+                        fillColor = ClaySunnyYellow,
+                        iconTint = ClayCocoa
+                    )
+                }
             }
 
             // Category selector pills (padded inside scroll container so bottom clay lips never clip)

@@ -207,14 +207,16 @@ private fun LearnFirstCompactCard(
                     color = ClayCocoa,
                     modifier = Modifier.weight(1f)
                 )
-                HahoIconButton(
-                    icon = Icons.AutoMirrored.Rounded.VolumeUp,
-                    contentDescription = "Dengarkan penjelasan kartu belajar",
-                    onClick = onSpeakCard,
-                    fillColor = ClaySunnyYellow,
-                    iconTint = ClayCocoa,
-                    modifier = Modifier.size(HahoTokens.TouchTargetMin)
-                )
+                if (com.example.audio.IndonesianTtsSpeaker.VOICE_ENABLED) {
+                    HahoIconButton(
+                        icon = Icons.AutoMirrored.Rounded.VolumeUp,
+                        contentDescription = "Dengarkan penjelasan kartu belajar",
+                        onClick = onSpeakCard,
+                        fillColor = ClaySunnyYellow,
+                        iconTint = ClayCocoa,
+                        modifier = Modifier.size(HahoTokens.TouchTargetMin)
+                    )
+                }
             }
 
             if (card.visual != null) {

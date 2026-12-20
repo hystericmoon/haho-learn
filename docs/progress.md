@@ -3,13 +3,18 @@
 Last updated: 2026-12-20
 
 ## Next up
-1. Update phone & Galaxy Tab S2 to **v1.17 (build 19)** inside the app (once GitHub Release CI finishes) and verify math resume, honest progress bars, single *Belajar Dulu* dialog, and Mengaji Madaniyyah/Nooraniyyah.
-2. Continue **Daily Haho Voice Batches** (15:15 WIB daily — clean 25-line batches with Arabic separated).
+1. Update phone & Galaxy Tab S2 to **v1.18 (build 20)** inside the app (once GitHub Release CI finishes) and verify sticky bottom buttons, numeric number-line ticks, removed phase bar, and hidden voice controls.
+2. Generate clean fresh **Young Male Teacher** voice pack offline on the Windows ROG (`build/voice/haho-rog-voice.zip`, **28,090 units** incl. **953 Japanese `bjepang` lines** & **70 new Arabic lines**), QA the first 5–10 clips, then flip `IndonesianTtsSpeaker.VOICE_ENABLED = true` once done.
 
 First prompt to type:
-> Read docs/progress.md. Check the v1.17 build & test results or check the next Daily Haho Voice Batches run.
+> Read docs/progress.md. Check the v1.18 build status or review the first voice clips generated on the ROG.
 
 ## History
+- 2026-12-20: Released **v1.18 (build 20)** to `main` & `content-growth`:
+  - **UI fixes:** removed `7 Materi Siap Dimainkan` + `⇄ Kelas 1` phase toggle bar (`HomeScreen.kt`); made bottom action buttons sticky across `PracticeScreen`, `ReadingScreen`, `ScenarioScreen`, and `PhonicsScreen`; added numeric tick labels and minor ticks to `NumberLineVisual` (`MathManipulatives.kt`).
+  - **Temporary global voice pause:** added 1-line switch `IndonesianTtsSpeaker.VOICE_ENABLED = false` silencing playback/auto-play, stopping `VoicePackManager` refresh/download, forcing `listenOnly` story text visible, hiding `VoicePackCard` / `VoiceSettingsCard` / `VoicePackFirstPrompt`, and hiding all TTS speaker/listen buttons across screens (offline kid mic recorder in Mengaji stays active). Tests guarded by `if (IndonesianTtsSpeaker.VOICE_ENABLED)`.
+  - **Fresh Windows ROG OmniVoice prep:** switched `scripts/voice/ref/voice_a.wav` to **Young Male Teacher (Option 1, native Indonesian base)**; updated `scripts/voice/common.py` (cross-platform `ffmpeg` + UTF-8) and `scripts/voice/omni_generate.py` (`--device auto|cuda|mps|cpu`, `USE_HUB_KERNELS=0` to skip Linux-only `triton`/`liger-kernels` on Windows, `ja` language support stripping romaji from 187 pure Japanese+romaji options). Re-dumped `build/voice/texts.json` (**28,090 units**, incl. **953 Japanese `bjepang` lines** + **70 new Arabic lines**) and packed clean `build/voice/haho-rog-voice.zip` (**1.65 MB**, 0 old clips, Kelas 1 + Core first, `torch==2.6.0 cu124`).
+  - Verified: `periksa_bahasa.py` (0 findings / 59 Kotlin/XML + 365 content files), `:app:testDebugUnitTest` PASS (35s).
 - 2026-12-20: Released **v1.17 (build 19)** to `main` & `content-growth`:
   - **Mid-session drill resume + honest progress bars:** added `SavedPracticeSession.kt` (`SharedPreferences` + Moshi, zero Room migration, preserves live `audioParts`/`explanationParts`, isolated per child/topic, R8 keep rules in `proguard-rules.pro`). `HahoViewModel.kt` auto-saves after grading each question (resumes on next question), clears on completion/replay/reset/delete, and finishes cleanly if exiting on the final feedback card. Replaced fake `0.2f`/`0.25f`/`0.45f`/`0.55f` and unfinished-topic `masteryPercent` bars in `HomeScreen.kt` & `SchoolbagHome.kt` with honest saved-session/star progress (`Lanjut X/Y`, `Lanjut soal X dari Y`).
   - **Single *Belajar Dulu* dialog:** converted the 2-step full-screen `LearnFirstIntroView` into one scrollable Clay + Glass `LearnFirstIntroDialog` overlaid on `PracticeScreen.kt` (`showLearnFirst = false` when resuming; `maxLines = 2` topic title verified on 360dp phone + 1024×768dp tablet renders).

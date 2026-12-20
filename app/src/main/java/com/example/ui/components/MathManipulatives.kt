@@ -31,7 +31,9 @@ import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.drawText
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.data.model.MathVisual
@@ -326,6 +328,12 @@ fun NumberLineVisual(
     val totalSteps = (safeEnd - start).coerceAtLeast(1)
     val labelStyle = if (scale > 1f) MaterialTheme.typography.labelLarge.copy(fontSize = 16.sp, lineHeight = 22.sp)
     else MaterialTheme.typography.labelMedium
+    val tickLabelStyle = labelStyle.copy(
+        fontSize = if (scale > 1f) 13.sp else 11.sp,
+        fontWeight = FontWeight.Bold,
+        color = InkPurpleMuted
+    )
+    val textMeasurer = rememberTextMeasurer()
 
     Column(
         modifier = modifier
@@ -336,11 +344,11 @@ fun NumberLineVisual(
         Canvas(
             modifier = Modifier
                 .fillMaxWidth()
-                .height((64 * scale).dp)
+                .height((76 * scale).dp)
                 .padding(horizontal = 12.dp)
         ) {
-            val yLine = size.height * 0.68f
-            val padX = 18f
+            val yLine = size.height * 0.56f
+            val padX = 20f
             val usableW = (size.width - padX * 2f).coerceAtLeast(1f)
             val stepPx = usableW / totalSteps
 
@@ -353,17 +361,36 @@ fun NumberLineVisual(
                 cap = StrokeCap.Round
             )
 
-            // Ticks
+            // Ticks + clear numeric labels under major ticks
             val tickStep = if (totalSteps > 12) 2 else 1
-            for (i in 0..totalSteps step tickStep) {
+            for (i in 0..totalSteps) {
                 val x = padX + i * stepPx
+                val isMajor = i % tickStep == 0 || i == totalSteps
+                val halfTick = if (isMajor) 8f else 4.5f
                 drawLine(
-                    color = InkPurple,
-                    start = Offset(x, yLine - 7f),
-                    end = Offset(x, yLine + 7f),
-                    strokeWidth = 3f,
+                    color = if (isMajor) InkPurple else InkPurpleMuted,
+                    start = Offset(x, yLine - halfTick),
+                    end = Offset(x, yLine + halfTick),
+                    strokeWidth = if (isMajor) 3f else 2f,
                     cap = StrokeCap.Round
                 )
+                if (isMajor) {
+                    val value = start + i
+                    val measured = textMeasurer.measure(
+                        text = "$value",
+                        style = if (value == mark) {
+                            tickLabelStyle.copy(color = InkPurple, fontWeight = FontWeight.ExtraBold)
+                        } else {
+                            tickLabelStyle
+                        }
+                    )
+                    val labelX = (x - measured.size.width / 2f)
+                        .coerceIn(0f, (size.width - measured.size.width).coerceAtLeast(0f))
+                    drawText(
+                        textLayoutResult = measured,
+                        topLeft = Offset(labelX, yLine + 12f)
+                    )
+                }
             }
 
             // Starting marker

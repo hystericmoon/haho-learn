@@ -4,6 +4,7 @@ import android.content.Context
 import android.net.ConnectivityManager
 import android.net.NetworkCapabilities
 import android.util.Log
+import com.example.audio.IndonesianTtsSpeaker
 import com.squareup.moshi.Moshi
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
@@ -117,7 +118,7 @@ class VoicePackManager private constructor(context: Context) {
 
     /** Fetches the list (small file). Never throws. Safe to call often. */
     suspend fun refresh() = withContext(Dispatchers.IO) {
-        if (busy() || !isOnline()) return@withContext
+        if (!IndonesianTtsSpeaker.VOICE_ENABLED || busy() || !isOnline()) return@withContext
         try {
             val index = fetchIndex()
             lastIndex = index
@@ -134,7 +135,7 @@ class VoicePackManager private constructor(context: Context) {
 
     /** Starts (or resumes) the download in the background. The caller asks about mobile data first. */
     fun download() {
-        if (busy()) return
+        if (!IndonesianTtsSpeaker.VOICE_ENABLED || busy()) return
         job = scope.launch {
             try {
                 runDownload()

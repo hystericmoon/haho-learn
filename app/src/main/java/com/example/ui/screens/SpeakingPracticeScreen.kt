@@ -405,19 +405,21 @@ fun SpeakingPracticeScreen(
                     modifier = Modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.spacedBy(10.dp)
                 ) {
-                    ClayGlassButton(
-                        text = "Dengar",
-                        onClick = { onSpeakModel(phrase) },
-                        fillColor = ClaySunnyYellow,
-                        lipColor = ClaySunnyLip,
-                        textColor = ClayCocoa,
-                        leadingIcon = Icons.AutoMirrored.Rounded.VolumeUp,
-                        height = 56.dp,
-                        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
-                        modifier = Modifier
-                            .weight(1f)
-                            .testTag("speaking_listen_btn")
-                    )
+                    if (com.example.audio.IndonesianTtsSpeaker.VOICE_ENABLED) {
+                        ClayGlassButton(
+                            text = "Dengar",
+                            onClick = { onSpeakModel(phrase) },
+                            fillColor = ClaySunnyYellow,
+                            lipColor = ClaySunnyLip,
+                            textColor = ClayCocoa,
+                            leadingIcon = Icons.AutoMirrored.Rounded.VolumeUp,
+                            height = 56.dp,
+                            contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+                            modifier = Modifier
+                                .weight(1f)
+                                .testTag("speaking_listen_btn")
+                        )
+                    }
                     ClayGlassButton(
                         text = if (isRecording) "Berhenti" else "Rekam",
                         onClick = { toggleRecord() },

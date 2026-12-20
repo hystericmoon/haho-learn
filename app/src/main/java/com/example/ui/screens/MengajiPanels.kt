@@ -632,18 +632,20 @@ internal fun MengajiToolsTrayOverlay(
                             .fillMaxHeight()
                             .testTag("mengaji_playback_btn")
                     )
-                    MengajiActionButton(
-                        text = "Dengar Contoh Guru",
-                        onClick = onPlayTeacher,
-                        fillColor = ClayMintTint,
-                        lipColor = ClayMintTintLip,
-                        textColor = ClayCocoa,
-                        leadingIcon = Icons.AutoMirrored.Rounded.VolumeUp,
-                        modifier = Modifier
-                            .weight(1.1f)
-                            .fillMaxHeight()
-                            .testTag("mengaji_teacher_btn")
-                    )
+                    if (com.example.audio.IndonesianTtsSpeaker.VOICE_ENABLED) {
+                        MengajiActionButton(
+                            text = "Dengar Contoh Guru",
+                            onClick = onPlayTeacher,
+                            fillColor = ClayMintTint,
+                            lipColor = ClayMintTintLip,
+                            textColor = ClayCocoa,
+                            leadingIcon = Icons.AutoMirrored.Rounded.VolumeUp,
+                            modifier = Modifier
+                                .weight(1.1f)
+                                .fillMaxHeight()
+                                .testTag("mengaji_teacher_btn")
+                        )
+                    }
                 }
 
                 Text(
@@ -661,30 +663,32 @@ internal fun MengajiToolsTrayOverlay(
                         .height(IntrinsicSize.Min),
                     horizontalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
-                    MengajiActionButton(
-                        text = if (isPlayingRow) "Berhenti" else "Putar Baris",
-                        onClick = onTogglePlayRow,
-                        fillColor = if (isPlayingRow) TerracottaCoral else ClayMintTint,
-                        lipColor = if (isPlayingRow) ClayCoralLip else ClayMintTintLip,
-                        textColor = if (isPlayingRow) SurfaceWhite else ClayCocoa,
-                        leadingIcon = if (isPlayingRow) Icons.Rounded.Stop else Icons.AutoMirrored.Rounded.VolumeUp,
-                        modifier = Modifier
-                            .weight(1f)
-                            .fillMaxHeight()
-                            .testTag("mengaji_play_row_btn")
-                    )
-                    MengajiActionButton(
-                        text = if (isPlayingAll) "Berhenti" else "Baca Berurutan",
-                        onClick = onTogglePlayAll,
-                        fillColor = if (isPlayingAll) TerracottaCoral else ClaySunnyYellow,
-                        lipColor = if (isPlayingAll) ClayCoralLip else ClaySunnyLip,
-                        textColor = if (isPlayingAll) SurfaceWhite else ClayCocoa,
-                        leadingIcon = if (isPlayingAll) Icons.Rounded.Stop else Icons.Rounded.PlayArrow,
-                        modifier = Modifier
-                            .weight(1.1f)
-                            .fillMaxHeight()
-                            .testTag("mengaji_play_sequence_btn")
-                    )
+                    if (com.example.audio.IndonesianTtsSpeaker.VOICE_ENABLED) {
+                        MengajiActionButton(
+                            text = if (isPlayingRow) "Berhenti" else "Putar Baris",
+                            onClick = onTogglePlayRow,
+                            fillColor = if (isPlayingRow) TerracottaCoral else ClayMintTint,
+                            lipColor = if (isPlayingRow) ClayCoralLip else ClayMintTintLip,
+                            textColor = if (isPlayingRow) SurfaceWhite else ClayCocoa,
+                            leadingIcon = if (isPlayingRow) Icons.Rounded.Stop else Icons.AutoMirrored.Rounded.VolumeUp,
+                            modifier = Modifier
+                                .weight(1f)
+                                .fillMaxHeight()
+                                .testTag("mengaji_play_row_btn")
+                        )
+                        MengajiActionButton(
+                            text = if (isPlayingAll) "Berhenti" else "Baca Berurutan",
+                            onClick = onTogglePlayAll,
+                            fillColor = if (isPlayingAll) TerracottaCoral else ClaySunnyYellow,
+                            lipColor = if (isPlayingAll) ClayCoralLip else ClaySunnyLip,
+                            textColor = if (isPlayingAll) SurfaceWhite else ClayCocoa,
+                            leadingIcon = if (isPlayingAll) Icons.Rounded.Stop else Icons.Rounded.PlayArrow,
+                            modifier = Modifier
+                                .weight(1.1f)
+                                .fillMaxHeight()
+                                .testTag("mengaji_play_sequence_btn")
+                        )
+                    }
                     MengajiActionButton(
                         text = "Ulangi Lagi",
                         onClick = onRepeat,

@@ -502,14 +502,16 @@ fun PhonicsScreen(
                                         color = InkMuted,
                                         modifier = Modifier.weight(1f)
                                     )
-                                    HahoIconButton(
-                                        icon = Icons.AutoMirrored.Rounded.VolumeUp,
-                                        contentDescription = "Dengar contoh kalimat",
-                                        onClick = onSpeakSentence,
-                                        fillColor = ClayGlassWhite,
-                                        iconTint = ClayCocoa,
-                                        size = HahoTokens.TouchTargetMin
-                                    )
+                                    if (com.example.audio.IndonesianTtsSpeaker.VOICE_ENABLED) {
+                                        HahoIconButton(
+                                            icon = Icons.AutoMirrored.Rounded.VolumeUp,
+                                            contentDescription = "Dengar contoh kalimat",
+                                            onClick = onSpeakSentence,
+                                            fillColor = ClayGlassWhite,
+                                            iconTint = ClayCocoa,
+                                            size = HahoTokens.TouchTargetMin
+                                        )
+                                    }
                                 }
                             }
                         }
@@ -626,11 +628,13 @@ fun PhonicsScreen(
                                     horizontalAlignment = Alignment.CenterHorizontally,
                                     verticalArrangement = Arrangement.spacedBy(6.dp)
                                 ) {
-                                    Text(
-                                        text = "Ketuk setiap suku kata untuk mendengar:",
-                                        style = MaterialTheme.typography.labelMedium,
-                                        color = InkMuted
-                                    )
+                                    if (com.example.audio.IndonesianTtsSpeaker.VOICE_ENABLED) {
+                                        Text(
+                                            text = "Ketuk setiap suku kata untuk mendengar:",
+                                            style = MaterialTheme.typography.labelMedium,
+                                            color = InkMuted
+                                        )
+                                    }
                                     FlowRow(
                                         horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally),
                                         verticalArrangement = Arrangement.spacedBy(8.dp),
@@ -670,36 +674,38 @@ fun PhonicsScreen(
                                     }
                                 }
 
-                                Row(
-                                    modifier = Modifier.fillMaxWidth(),
-                                    horizontalArrangement = Arrangement.spacedBy(10.dp)
-                                ) {
-                                    ClayGlassButton(
-                                        text = "Biasa",
-                                        onClick = { onSpeakWord(false) },
-                                        fillColor = ClaySunnyYellow,
-                                        lipColor = ClaySunnyLip,
-                                        textColor = ClayCocoa,
-                                        leadingIcon = Icons.AutoMirrored.Rounded.VolumeUp,
-                                        height = if (tablet) 58.dp else 50.dp,
-                                        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
-                                        modifier = Modifier
-                                            .weight(1f)
-                                            .testTag("phonics_listen_normal")
-                                    )
-                                    ClayGlassButton(
-                                        text = "Pelan",
-                                        onClick = { onSpeakWord(true) },
-                                        fillColor = ClaySunnyTint,
-                                        lipColor = ClaySunnyTintLip,
-                                        textColor = ClayCocoa,
-                                        leadingIcon = Icons.Rounded.SlowMotionVideo,
-                                        height = if (tablet) 58.dp else 50.dp,
-                                        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
-                                        modifier = Modifier
-                                            .weight(1f)
-                                            .testTag("phonics_listen_slow")
-                                    )
+                                if (com.example.audio.IndonesianTtsSpeaker.VOICE_ENABLED) {
+                                    Row(
+                                        modifier = Modifier.fillMaxWidth(),
+                                        horizontalArrangement = Arrangement.spacedBy(10.dp)
+                                    ) {
+                                        ClayGlassButton(
+                                            text = "Biasa",
+                                            onClick = { onSpeakWord(false) },
+                                            fillColor = ClaySunnyYellow,
+                                            lipColor = ClaySunnyLip,
+                                            textColor = ClayCocoa,
+                                            leadingIcon = Icons.AutoMirrored.Rounded.VolumeUp,
+                                            height = if (tablet) 58.dp else 50.dp,
+                                            contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+                                            modifier = Modifier
+                                                .weight(1f)
+                                                .testTag("phonics_listen_normal")
+                                        )
+                                        ClayGlassButton(
+                                            text = "Pelan",
+                                            onClick = { onSpeakWord(true) },
+                                            fillColor = ClaySunnyTint,
+                                            lipColor = ClaySunnyTintLip,
+                                            textColor = ClayCocoa,
+                                            leadingIcon = Icons.Rounded.SlowMotionVideo,
+                                            height = if (tablet) 58.dp else 50.dp,
+                                            contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+                                            modifier = Modifier
+                                                .weight(1f)
+                                                .testTag("phonics_listen_slow")
+                                        )
+                                    }
                                 }
 
                                 if (withMeaning) meaningBox()
@@ -724,12 +730,18 @@ fun PhonicsScreen(
                             Column(
                                 modifier = Modifier
                                     .weight(1f)
-                                    .fillMaxHeight()
-                                    .verticalScroll(rememberScrollState()),
+                                    .fillMaxHeight(),
                                 verticalArrangement = Arrangement.spacedBy(12.dp)
                             ) {
-                                meaningBox()
-                                practiceTile()
+                                Column(
+                                    modifier = Modifier
+                                        .weight(1f)
+                                        .verticalScroll(rememberScrollState()),
+                                    verticalArrangement = Arrangement.spacedBy(12.dp)
+                                ) {
+                                    meaningBox()
+                                    practiceTile()
+                                }
                                 nextButton()
                             }
                         }
@@ -743,9 +755,8 @@ fun PhonicsScreen(
                             if (nextInline) modeSwitcher()
                             wordTile(true)
                             practiceTile()
-                            if (nextInline) nextButton()
                         }
-                        if (!nextInline) nextButton()
+                        nextButton()
                     }
                 }
             }

@@ -1,6 +1,7 @@
 """Shared paths and state for the voice clip pipeline."""
 import json
 import os
+import shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -15,7 +16,18 @@ BATCHES = GEMINI / "batches"
 INCOMING = GEMINI / "incoming"
 CLIPS = GEMINI / "clips"
 
-FFMPEG = os.environ.get("FFMPEG", "/opt/homebrew/bin/ffmpeg")
+def _find_ffmpeg():
+    env = os.environ.get("FFMPEG")
+    if env:
+        return env
+    found = shutil.which("ffmpeg")
+    if found:
+        return found
+    mac_default = "/opt/homebrew/bin/ffmpeg"
+    return mac_default if Path(mac_default).exists() else "ffmpeg"
+
+
+FFMPEG = _find_ffmpeg()
 SAMPLE_RATE = 24000
 MAX_CHARS = 1800
 MAX_LINES = 25
@@ -42,7 +54,7 @@ def prompt(lang, slow):
 
 def _load_state_file(path):
     if path.exists():
-        s = json.loads(path.read_text())
+        s = json.loads(path.read_text(encoding="utf-8"))
     else:
         s = {}
     s.setdefault("done", {})      # key -> {"batch", "bytes"}
@@ -54,7 +66,7 @@ def _load_state_file(path):
 
 def _save_state_file(path, s):
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(s, ensure_ascii=False, indent=1, sort_keys=True))
+    path.write_text(json.dumps(s, ensure_ascii=False, indent=1, sort_keys=True), encoding="utf-8")
 
 
 def load_state():
@@ -96,4 +108,4 @@ def load_api_key():
 
 
 def load_texts():
-    return json.loads(TEXTS.read_text())
+    return json.loads(TEXTS.read_text(encoding="utf-8"))

@@ -221,13 +221,15 @@ fun CreateReflectScreen(
                             overflow = TextOverflow.Ellipsis
                         )
                     }
-                    HahoIconButton(
-                        icon = Icons.AutoMirrored.Rounded.VolumeUp,
-                        contentDescription = "Dengarkan tantangan karya",
-                        onClick = onSpeakPrompt,
-                        fillColor = ClaySunnyYellow,
-                        iconTint = ClayCocoa
-                    )
+                    if (com.example.audio.IndonesianTtsSpeaker.VOICE_ENABLED) {
+                        HahoIconButton(
+                            icon = Icons.AutoMirrored.Rounded.VolumeUp,
+                            contentDescription = "Dengarkan tantangan karya",
+                            onClick = onSpeakPrompt,
+                            fillColor = ClaySunnyYellow,
+                            iconTint = ClayCocoa
+                        )
+                    }
                     ClayGlassButton(
                         text = if (isCompactBar) "Refleksi" else "Lanjut Refleksi",
                         onClick = onGoToReflect,

@@ -44,6 +44,7 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import com.example.audio.IndonesianTtsSpeaker
 import com.example.data.SchoolType
 import com.example.data.SubjectKey
 import com.example.data.cloud.CloudSyncStatus
@@ -690,25 +691,27 @@ private fun SettingsTabBody(
                     .verticalScroll(rememberScrollState()),
                 verticalArrangement = Arrangement.spacedBy(16.dp)
             ) {
-                VoicePackCard()
-                VoiceSettingsCard(
-                    useGeminiTts = homeState.useGeminiTts,
-                    geminiVoiceName = homeState.geminiVoiceName,
-                    isGeminiTtsLoading = homeState.isGeminiTtsLoading,
-                    voiceStatusMessage = homeState.voiceStatusMessage,
-                    arabicVoiceStatus = homeState.arabicVoiceStatus,
-                    autoReadEnabled = homeState.autoReadEnabled,
-                    speechRate = homeState.speechRate,
-                    activeVoiceLabel = homeState.activeVoiceLabel,
-                    availableVoices = homeState.availableVoices,
-                    selectedVoiceId = homeState.selectedVoiceId,
-                    onToggleGeminiTts = onToggleGeminiTts,
-                    onSelectGeminiVoice = onSelectGeminiVoice,
-                    onToggleAutoRead = onToggleAutoRead,
-                    onSelectSpeechRate = onSelectSpeechRate,
-                    onSelectVoice = onSelectVoice,
-                    onPreviewVoice = onPreviewVoice
-                )
+                if (IndonesianTtsSpeaker.VOICE_ENABLED) {
+                    VoicePackCard()
+                    VoiceSettingsCard(
+                        useGeminiTts = homeState.useGeminiTts,
+                        geminiVoiceName = homeState.geminiVoiceName,
+                        isGeminiTtsLoading = homeState.isGeminiTtsLoading,
+                        voiceStatusMessage = homeState.voiceStatusMessage,
+                        arabicVoiceStatus = homeState.arabicVoiceStatus,
+                        autoReadEnabled = homeState.autoReadEnabled,
+                        speechRate = homeState.speechRate,
+                        activeVoiceLabel = homeState.activeVoiceLabel,
+                        availableVoices = homeState.availableVoices,
+                        selectedVoiceId = homeState.selectedVoiceId,
+                        onToggleGeminiTts = onToggleGeminiTts,
+                        onSelectGeminiVoice = onSelectGeminiVoice,
+                        onToggleAutoRead = onToggleAutoRead,
+                        onSelectSpeechRate = onSelectSpeechRate,
+                        onSelectVoice = onSelectVoice,
+                        onPreviewVoice = onPreviewVoice
+                    )
+                }
                 AutoUpdateCard(
                     autoUpdateEnabled = homeState.autoUpdateEnabled,
                     manifestUrl = homeState.updateManifestUrl,
@@ -770,25 +773,27 @@ private fun SettingsTabBody(
                 onResetProfile = onResetProfile
             )
 
-            VoicePackCard()
-            VoiceSettingsCard(
-                useGeminiTts = homeState.useGeminiTts,
-                geminiVoiceName = homeState.geminiVoiceName,
-                isGeminiTtsLoading = homeState.isGeminiTtsLoading,
-                voiceStatusMessage = homeState.voiceStatusMessage,
-                arabicVoiceStatus = homeState.arabicVoiceStatus,
-                autoReadEnabled = homeState.autoReadEnabled,
-                speechRate = homeState.speechRate,
-                activeVoiceLabel = homeState.activeVoiceLabel,
-                availableVoices = homeState.availableVoices,
-                selectedVoiceId = homeState.selectedVoiceId,
-                onToggleGeminiTts = onToggleGeminiTts,
-                onSelectGeminiVoice = onSelectGeminiVoice,
-                onToggleAutoRead = onToggleAutoRead,
-                onSelectSpeechRate = onSelectSpeechRate,
-                onSelectVoice = onSelectVoice,
-                onPreviewVoice = onPreviewVoice
-            )
+            if (IndonesianTtsSpeaker.VOICE_ENABLED) {
+                VoicePackCard()
+                VoiceSettingsCard(
+                    useGeminiTts = homeState.useGeminiTts,
+                    geminiVoiceName = homeState.geminiVoiceName,
+                    isGeminiTtsLoading = homeState.isGeminiTtsLoading,
+                    voiceStatusMessage = homeState.voiceStatusMessage,
+                    arabicVoiceStatus = homeState.arabicVoiceStatus,
+                    autoReadEnabled = homeState.autoReadEnabled,
+                    speechRate = homeState.speechRate,
+                    activeVoiceLabel = homeState.activeVoiceLabel,
+                    availableVoices = homeState.availableVoices,
+                    selectedVoiceId = homeState.selectedVoiceId,
+                    onToggleGeminiTts = onToggleGeminiTts,
+                    onSelectGeminiVoice = onSelectGeminiVoice,
+                    onToggleAutoRead = onToggleAutoRead,
+                    onSelectSpeechRate = onSelectSpeechRate,
+                    onSelectVoice = onSelectVoice,
+                    onPreviewVoice = onPreviewVoice
+                )
+            }
             AutoUpdateCard(
                 autoUpdateEnabled = homeState.autoUpdateEnabled,
                 manifestUrl = homeState.updateManifestUrl,

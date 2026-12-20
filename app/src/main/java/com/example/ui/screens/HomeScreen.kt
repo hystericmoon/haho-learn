@@ -43,7 +43,6 @@ import androidx.compose.material.icons.rounded.Palette
 import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.Science
 import androidx.compose.material.icons.rounded.StarOutline
-import androidx.compose.material.icons.rounded.SwapHoriz
 import androidx.compose.material.icons.rounded.Translate
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -172,9 +171,8 @@ fun HomeScreen(
 
     val isAllAgesSubject = state.activeSubject == SubjectKey.BAINA_YADAIK
     val hasExactGradeTopics = faseTopicEntries.any { it.topic.kelas == state.selectedKelas }
-    val hasOtherGradeInFase = !isAllAgesSubject && faseTopicEntries.any { it.topic.kelas != state.selectedKelas }
 
-    val allTopicEntries = if (isAllAgesSubject || state.showAllFaseTopics || !hasExactGradeTopics) {
+    val allTopicEntries = if (isAllAgesSubject || !hasExactGradeTopics) {
         faseTopicEntries
     } else {
         faseTopicEntries.filter { it.topic.kelas == state.selectedKelas }
@@ -341,9 +339,7 @@ fun HomeScreen(
                                             state = state,
                                             visibleEntries = allTopicEntries,
                                             palette = palette,
-                                            hasGradeScopeToggle = hasExactGradeTopics && hasOtherGradeInFase,
                                             decodeStrokes = decodeStrokes,
-                                            onToggleShowAllFase = onToggleShowAllFase,
                                             onStartTopic = onStartTopic,
                                             modifier = Modifier
                                                 .weight(1f)
@@ -499,9 +495,7 @@ private fun SubjectBoard(
     state: HomeUiState,
     visibleEntries: List<TopicCardEntry>,
     palette: SubjectClayPalette,
-    hasGradeScopeToggle: Boolean,
     decodeStrokes: (String) -> List<CanvasStroke>,
-    onToggleShowAllFase: (Boolean) -> Unit,
     onStartTopic: (CurriculumTopic, String, String) -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -511,54 +505,6 @@ private fun SubjectBoard(
         modifier = modifier,
         verticalArrangement = Arrangement.spacedBy(10.dp)
     ) {
-        // Optional clean single strip to toggle Kelas vs Semua Fase
-        if (hasGradeScopeToggle) {
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.SpaceBetween,
-                verticalAlignment = Alignment.CenterVertically
-            ) {
-                Text(
-                    text = "${visibleEntries.size} Materi Siap Dimainkan",
-                    style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
-                    color = InkMuted
-                )
-                ClayGlassCard(
-                    fillColor = if (state.showAllFaseTopics) ClayLavenderTint else ClayGlassWhite,
-                    lipColor = if (state.showAllFaseTopics) ClayLavenderTintLip else ClayCardLip,
-                    cornerRadius = 999.dp,
-                    lipHeight = 3.dp,
-                    contentPadding = PaddingValues(horizontal = 14.dp, vertical = 8.dp),
-                    onClick = { onToggleShowAllFase(!state.showAllFaseTopics) },
-                    modifier = Modifier
-                        .heightIn(min = HahoTokens.TouchTargetMin)
-                        .testTag("grade_scope_toggle")
-                ) {
-                    Row(
-                        verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.spacedBy(6.dp)
-                    ) {
-                        Icon(
-                            imageVector = Icons.Rounded.SwapHoriz,
-                            contentDescription = null,
-                            tint = ClayCocoa,
-                            modifier = Modifier.size(18.dp)
-                        )
-                        Text(
-                            text = if (state.showAllFaseTopics) {
-                                "Semua Fase ${state.activeFase}"
-                            } else {
-                                "Kelas ${state.selectedKelas}"
-                            },
-                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                            color = ClayCocoa,
-                            maxLines = 1
-                        )
-                    }
-                }
-            }
-        }
-
         LazyVerticalGrid(
             columns = GridCells.Adaptive(minSize = 320.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),

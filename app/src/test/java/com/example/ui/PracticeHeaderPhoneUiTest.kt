@@ -120,7 +120,9 @@ class PracticeHeaderPhoneUiTest {
             idle()
 
             composeRule.onNodeWithTag("practice_back_button").assertIsDisplayed()
-            composeRule.onNodeWithTag("practice_audio_button").assertIsDisplayed()
+            if (com.example.audio.IndonesianTtsSpeaker.VOICE_ENABLED) {
+                composeRule.onNodeWithTag("practice_audio_button").assertIsDisplayed()
+            }
             composeRule.onNodeWithTag("practice_learn_first_button").assertIsDisplayed()
             composeRule.onNodeWithTag("practice_scratchpad_button").assertIsDisplayed()
             composeRule.onNodeWithTag("practice_hint_button").assertIsDisplayed()

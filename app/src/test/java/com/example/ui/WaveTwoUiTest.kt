@@ -89,7 +89,9 @@ class WaveTwoUiTest {
             }
             idle()
             composeRule.onNodeWithTag("speaking_practice_screen").assertIsDisplayed()
-            composeRule.onNodeWithTag("speaking_listen_btn").assertIsDisplayed()
+            if (com.example.audio.IndonesianTtsSpeaker.VOICE_ENABLED) {
+                composeRule.onNodeWithTag("speaking_listen_btn").assertIsDisplayed()
+            }
             composeRule.onNodeWithTag("speaking_record_btn").assertIsDisplayed()
             composeRule.onNodeWithTag("speaking_next_btn").performClick()
             idle()

@@ -163,7 +163,7 @@ fun FlashcardScreen(
                         modifier = Modifier.fillMaxWidth()
                     )
                 }
-                if (currentCard != null) {
+                if (currentCard != null && com.example.audio.IndonesianTtsSpeaker.VOICE_ENABLED) {
                     HahoIconButton(
                         icon = Icons.AutoMirrored.Rounded.VolumeUp,
                         contentDescription = "Dengarkan isi kartu",

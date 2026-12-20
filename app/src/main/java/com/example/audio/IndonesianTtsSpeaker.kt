@@ -48,7 +48,7 @@ class IndonesianTtsSpeaker internal constructor(
 
     fun speak(parts: List<VoiceUnit>) {
         stop()
-        if (parts.isEmpty()) return
+        if (!VOICE_ENABLED || parts.isEmpty()) return
         speakJob = speakerScope.launch {
             speakUnits(parts)
         }
@@ -148,6 +148,9 @@ class IndonesianTtsSpeaker internal constructor(
 
     companion object {
         private const val TAG = "IndonesianTts"
+
+        /** Global master switch for lesson voice playback and voice-pack downloads. */
+        const val VOICE_ENABLED = false
 
         /** Last try with live Gemini for a missing segment. Off by default. */
         const val GEMINI_LAST_TRY = false

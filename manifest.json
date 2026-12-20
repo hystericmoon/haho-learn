@@ -1,9 +1,9 @@
 {
-  "latest_version_code": 19,
-  "latest_version_name": "1.17",
-  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.17/haho-learn-v1.17.apk",
+  "latest_version_code": 20,
+  "latest_version_name": "1.18",
+  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.18/haho-learn-v1.18.apk",
   "store_url": "https://github.com/hystericmoon/haho-learn/releases/latest",
-  "release_notes": "Pembaruan v1.17: latihan matematika dan pelajaran lain kini tersimpan otomatis agar bisa dilanjutkan tepat dari soal terakhir, perkembangan belajar tidak lagi melompat setengah jalan sebelum selesai, dua halaman Belajar Dulu digabung jadi satu dialog ringkas, serta tambahan metode Mengaji Qaidah Madaniyyah dan Nooraniyyah.",
+  "release_notes": "Pembaruan v1.18: tombol aksi di bawah layar sekarang selalu menempel agar mudah ditekan, garis bilangan menampilkan angka yang jelas, tampilan beranda lebih rapi tanpa baris pindah fase, dan fitur suara dinonaktifkan sementara sambil kami menyiapkan rekaman suara baru yang lebih jernih.",
   "content_version": 1,
   "content_files": []
 }
