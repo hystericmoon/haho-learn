@@ -300,7 +300,9 @@ internal fun HahoAppContent(
                 GradePickerScreen(
                     currentKelas = homeState.selectedKelas,
                     canCancel = homeState.selectedKelas in 1..6,
+                    initialChildName = homeState.activeChildName,
                     onSelectKelas = viewModel::selectKelas,
+                    onCompleteOnboarding = viewModel::completeInitialOnboarding,
                     onCancel = viewModel::cancelGradePickerIfReady
                 )
             }
@@ -317,6 +319,8 @@ internal fun HahoAppContent(
                     onToggleShowAllFase = viewModel::toggleShowAllFaseTopics,
                     onStartTopic = viewModel::startTopic,
                     onStartAdventureStop = viewModel::startAdventureStop,
+                    onResumeLastTopic = viewModel::resumeLastLearnedTopic,
+                    onDownloadAndInstallUpdate = startInAppApkUpdate,
                     onSpeakAdventureStory = viewModel::speakAdventureStory,
                     onStartSpacedReview = viewModel::startSpacedRepetitionReview,
                     onStartDailyMission = viewModel::startDailyMission,

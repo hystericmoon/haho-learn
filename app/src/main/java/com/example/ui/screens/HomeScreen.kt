@@ -77,6 +77,7 @@ import com.example.data.model.CanvasStroke
 import com.example.data.model.CurriculumTopic
 import com.example.data.update.UpdateCheckResult
 import com.example.ui.HomeUiState
+import com.example.ui.LastLearnedTopic
 import com.example.ui.UpcomingTopicItem
 import com.example.ui.components.ChildProfileDialog
 import com.example.ui.components.ClayGlassCard
@@ -128,6 +129,8 @@ fun HomeScreen(
     onToggleShowAllFase: (Boolean) -> Unit,
     onStartTopic: (CurriculumTopic, String, String) -> Unit,
     onStartAdventureStop: (AdventureStop) -> Unit,
+    onResumeLastTopic: (LastLearnedTopic) -> Unit = {},
+    onDownloadAndInstallUpdate: () -> Unit = {},
     onSpeakAdventureStory: (List<String>) -> Unit,
     onStartSpacedReview: () -> Unit,
     onStartDailyMission: () -> Unit = {},
@@ -300,6 +303,8 @@ fun HomeScreen(
                                         onStartSpacedReview = onStartSpacedReview,
                                         onLaunchPinnedTopic = onLaunchPinnedTopic,
                                         onStartAdventureStop = onStartAdventureStop,
+                                        onResumeLastTopic = onResumeLastTopic,
+                                        onDownloadAndInstallUpdate = onDownloadAndInstallUpdate,
                                         onOpenAdventureMap = { updateHomeNav(SchoolbagRoom.TODAY, false, true) },
                                         onGoToMyStuff = { updateHomeNav(SchoolbagRoom.MY_STUFF, false, false) }
                                     )

@@ -69,6 +69,7 @@ import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.Refresh
 import androidx.compose.material.icons.rounded.Star
 import androidx.compose.material.icons.rounded.Style
+import androidx.compose.material.icons.rounded.SystemUpdateAlt
 import androidx.compose.material.icons.rounded.WbSunny
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
@@ -112,7 +113,10 @@ import com.example.data.ScrapbookCatalog
 import com.example.data.SubjectKey
 import com.example.data.model.CanvasStroke
 import com.example.data.model.CurriculumTopic
+import com.example.data.update.ApkDownloadState
+import com.example.data.update.UpdateCheckResult
 import com.example.ui.HomeUiState
+import com.example.ui.LastLearnedTopic
 import com.example.ui.UpcomingTopicItem
 import com.example.ui.components.ClayGlassButton
 import com.example.ui.components.ClayGlassCard
@@ -702,6 +706,8 @@ internal fun TodayRoom(
     onStartSpacedReview: () -> Unit,
     onLaunchPinnedTopic: (UpcomingTopicItem) -> Unit,
     onStartAdventureStop: (AdventureStop) -> Unit,
+    onResumeLastTopic: (LastLearnedTopic) -> Unit = {},
+    onDownloadAndInstallUpdate: () -> Unit = {},
     onOpenAdventureMap: () -> Unit,
     onGoToMyStuff: () -> Unit,
     modifier: Modifier = Modifier
@@ -1015,6 +1021,7 @@ internal fun TodayRoom(
                     topClearance = topBarClearance,
                     bottomClearance = bottomDockClearance,
                     onLaunchPinnedTopic = onLaunchPinnedTopic,
+                    onResumeLastTopic = onResumeLastTopic,
                     onStartAdventureStop = onStartAdventureStop
                 )
             }
@@ -1093,6 +1100,17 @@ internal fun TodayRoom(
                     modifier = Modifier.testTag("today_world_tab_continue")
                 )
             }
+
+            // Visible app update banner right on Hari Ini so parents don't miss new updates
+            val appUpdate = state.updateStatus as? UpdateCheckResult.AppUpdateAvailable
+            if (appUpdate != null) {
+                HomeUpdateBanner(
+                    latestVersionName = appUpdate.latestVersionName,
+                    downloadState = state.apkDownloadState,
+                    onClickUpdate = onDownloadAndInstallUpdate,
+                    modifier = Modifier.widthIn(max = 420.dp)
+                )
+            }
         }
 
         // Pagination dots cleanly above bottom dock
@@ -1121,6 +1139,81 @@ internal fun TodayRoom(
                                 )
                             }
                         }
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun HomeUpdateBanner(
+    latestVersionName: String,
+    downloadState: ApkDownloadState,
+    onClickUpdate: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    val (label, actionLabel, clickable) = when (downloadState) {
+        is ApkDownloadState.Downloading -> {
+            val pct = if (downloadState.totalBytes > 0L) {
+                ((downloadState.bytesDownloaded * 100L) / downloadState.totalBytes).toInt().coerceIn(0, 100)
+            } else -1
+            val msg = if (pct >= 0) "Mengunduh v$latestVersionName ($pct%)..." else "Mengunduh v$latestVersionName..."
+            Triple(msg, null, false)
+        }
+        is ApkDownloadState.ReadyToInstall -> Triple("v$latestVersionName siap dipasang", "Pasang", true)
+        is ApkDownloadState.Error -> Triple("Gagal mengunduh pembaruan", "Coba Lagi", true)
+        else -> Triple("Versi baru v$latestVersionName tersedia", "Perbarui", true)
+    }
+
+    Row(
+        modifier = modifier
+            .fillMaxWidth()
+            .clayGlassSurface(
+                fillColor = ClaySunnyTint.copy(alpha = 0.94f),
+                lipColor = ClaySunnyTintLip,
+                cornerRadius = 18.dp,
+                lipHeight = 3.dp,
+                showGlossStripe = true,
+                rimColor = ClayGlassRim
+            )
+            .padding(horizontal = 12.dp, vertical = 7.dp)
+            .testTag("home_update_banner"),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(8.dp)
+    ) {
+        Icon(
+            imageVector = Icons.Rounded.SystemUpdateAlt,
+            contentDescription = null,
+            tint = ClayCocoa,
+            modifier = Modifier.size(18.dp)
+        )
+        Text(
+            text = label,
+            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+            color = ClayCocoa,
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis,
+            modifier = Modifier.weight(1f)
+        )
+        if (clickable && actionLabel != null) {
+            Box(
+                modifier = Modifier
+                    .clayGlassSurface(
+                        fillColor = ClayCocoa,
+                        lipColor = ClayCocoaLip,
+                        cornerRadius = 999.dp,
+                        lipHeight = 2.dp,
+                        showGlossStripe = false
+                    )
+                    .clickable(role = Role.Button, onClick = onClickUpdate)
+                    .padding(horizontal = 12.dp, vertical = 5.dp)
+                    .testTag("home_update_button"),
+                contentAlignment = Alignment.Center
+            ) {
+                Text(
+                    text = actionLabel,
+                    style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
+                    color = SurfaceWhite
                 )
             }
         }
@@ -1377,9 +1470,11 @@ private fun StudyContinueWorldPage(
     topClearance: androidx.compose.ui.unit.Dp,
     bottomClearance: androidx.compose.ui.unit.Dp,
     onLaunchPinnedTopic: (UpcomingTopicItem) -> Unit,
+    onResumeLastTopic: (LastLearnedTopic) -> Unit,
     onStartAdventureStop: (AdventureStop) -> Unit
 ) {
     val firstPinned = state.pinnedTopics.firstOrNull()
+    val lastLearned = state.lastLearnedTopic
     val stopProgress = remember(activeStop, state.progressByTopic) {
         val topicId = activeStop?.topic?.id
         val mastery = if (topicId != null) state.progressByTopic[topicId]?.starsEarned ?: 0 else 0
@@ -1473,6 +1568,7 @@ private fun StudyContinueWorldPage(
                 )
                 val badgeText = when {
                     firstPinned != null -> "Persiapan Ulangan"
+                    lastLearned != null -> lastLearned.subject.displayLabelFor(state.activeFase)
                     activeStop != null -> activeStop.subject.displayLabelFor(state.activeFase)
                     else -> "Kelas ${state.selectedKelas}"
                 }
@@ -1485,6 +1581,7 @@ private fun StudyContinueWorldPage(
                 Text(
                     text = when {
                         firstPinned != null -> firstPinned.topic.title
+                        lastLearned != null -> lastLearned.topic.title
                         activeStop != null -> activeStop.topic.title
                         else -> "Pilih pelajaranmu di tab Pelajaran!"
                     },
@@ -1495,7 +1592,11 @@ private fun StudyContinueWorldPage(
                     overflow = TextOverflow.Ellipsis
                 )
                 ClayGlassProgressBar(
-                    progress = if (firstPinned != null) 0.45f else stopProgress,
+                    progress = when {
+                        firstPinned != null -> 0.45f
+                        lastLearned != null -> lastLearned.progressFraction
+                        else -> stopProgress
+                    },
                     fillColor = ClayMintGreen,
                     trackColor = SurfaceWhite.copy(alpha = 0.78f),
                     height = 10.dp,
@@ -1516,6 +1617,18 @@ private fun StudyContinueWorldPage(
                         textColor = ClayCocoa,
                         height = if (isWide) 60.dp else 56.dp,
                         modifier = Modifier.fillMaxWidth()
+                    )
+                } else if (lastLearned != null) {
+                    ClayGlassButton(
+                        text = "Lanjut",
+                        onClick = { onResumeLastTopic(lastLearned) },
+                        fillColor = ClayCoralPink,
+                        lipColor = ClayCoralLip,
+                        textColor = ClayCocoa,
+                        height = if (isWide) 60.dp else 56.dp,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .testTag("today_continue_btn")
                     )
                 } else if (activeStop != null) {
                     ClayGlassButton(

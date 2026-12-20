@@ -117,6 +117,14 @@ data class UpcomingTopicItem(
     val topic: CurriculumTopic
 )
 
+data class LastLearnedTopic(
+    val subject: SubjectKey,
+    val topic: CurriculumTopic,
+    val elementId: String,
+    val elementName: String,
+    val progressFraction: Float
+)
+
 data class ParentUiState(
     val pinMode: ParentPinMode = ParentPinMode.CREATE_FIRST,
     val pinInput: String = "",
@@ -159,6 +167,7 @@ data class HomeUiState(
     val scrapbookPlacements: List<ScrapbookPlacement> = emptyList(),
     val pinnedTopicIds: Set<String> = emptySet(),
     val pinnedTopics: List<UpcomingTopicItem> = emptyList(),
+    val lastLearnedTopic: LastLearnedTopic? = null,
     val portfolioEntries: List<PortfolioEntryEntity> = emptyList(),
     val subjectProgressMap: Map<SubjectKey, Pair<Int, Int>> = emptyMap(),
     val adventureChapters: List<AdventureChapter> = emptyList(),
@@ -534,6 +543,16 @@ class HahoViewModel(
                         progressMap = progressMap
                     )
                     refreshPinnedTopics(fase, paiApproved, arabicOn, schoolType, bainaYadaikOn, japaneseOn, pinnedIds)
+                    refreshLastLearnedTopic(
+                        childId = activeChild?.id ?: 1L,
+                        fase = fase,
+                        progressMap = progressMap,
+                        paiApproved = paiApproved,
+                        arabicEnabled = arabicOn,
+                        schoolType = schoolType,
+                        bainaYadaikEnabled = bainaYadaikOn,
+                        japaneseEnabled = japaneseOn
+                    )
                 }
 
                 if (currentScreen == AppScreen.PARENT_DASHBOARD && kelas in 1..6) {
@@ -1294,6 +1313,70 @@ class HahoViewModel(
         }
     }
 
+    fun completeInitialOnboarding(
+        childName: String,
+        kelas: Int,
+        schoolType: String,
+        paiApproved: Boolean,
+        arabicEnabled: Boolean,
+        bainaYadaikEnabled: Boolean,
+        japaneseEnabled: Boolean
+    ) {
+        viewModelScope.launch {
+            val state = _homeState.value
+            val childId = state.activeChildId
+            val cleanKelas = kelas.coerceIn(1, 6)
+            val resolvedSchool = SchoolType.fromId(schoolType)
+            val cleanName = childName.trim().ifBlank { state.activeChildName }
+            repository.updateChildProfile(
+                childId = childId,
+                name = cleanName,
+                kelas = cleanKelas,
+                avatarColor = state.activeChildAvatarColor
+            )
+            repository.setSchoolType(childId, resolvedSchool)
+            repository.setArabicEnabled(childId, arabicEnabled)
+            repository.setJapaneseEnabled(childId, japaneseEnabled)
+            repository.setPaiParentApproved(paiApproved)
+            val activeChild = repository.getChildProfileOnce(childId)
+            if (activeChild != null) {
+                audioPrefs.edit().putBoolean("baina_yadaik_${activeChild.cloudKey}", bainaYadaikEnabled).apply()
+            }
+            pushChildAndHouseholdInBackground(childId)
+
+            val fase = CurriculumRepository.kelasToFase(cleanKelas)
+            val nextSubject = SubjectKey.MATEMATIKA
+            loadCurriculum(nextSubject, fase)
+            _homeState.update {
+                it.copy(
+                    screen = AppScreen.HOME,
+                    activeChildName = cleanName,
+                    selectedKelas = cleanKelas,
+                    activeFase = fase,
+                    activeSubject = nextSubject,
+                    schoolType = resolvedSchool.id,
+                    paiParentApproved = paiApproved,
+                    arabicEnabled = arabicEnabled,
+                    bainaYadaikEnabled = bainaYadaikEnabled,
+                    japaneseEnabled = japaneseEnabled,
+                    showAllFaseTopics = false,
+                    selectedElementId = null
+                )
+            }
+            refreshSubjectProgressCounts(
+                fase = fase,
+                selectedKelas = cleanKelas,
+                showAllFase = false,
+                paiApproved = paiApproved,
+                arabicEnabled = arabicEnabled,
+                bainaYadaikEnabled = bainaYadaikEnabled,
+                japaneseEnabled = japaneseEnabled,
+                schoolType = resolvedSchool.id,
+                progressMap = _homeState.value.progressByTopic
+            )
+        }
+    }
+
     fun selectKelas(kelas: Int) {
         viewModelScope.launch {
             val childId = _homeState.value.activeChildId
@@ -1390,6 +1473,7 @@ class HahoViewModel(
     fun startTopic(topic: CurriculumTopic, elementId: String, elementName: String) {
         val subject = _homeState.value.activeSubject
         val fase = _homeState.value.activeFase
+        recordLastLearnedTopic(subject, topic, elementId, elementName)
         when (topic.primaryActivityType) {
             "read" -> startReadingLesson(subject, topic, elementId, fase)
             "scenario" -> startScenarioLesson(subject, topic, elementId, fase)
@@ -1404,11 +1488,147 @@ class HahoViewModel(
         if (loadedKey != "${stop.subject.id}_$fase") {
             loadCurriculum(stop.subject, fase)
         }
+        recordLastLearnedTopic(stop.subject, stop.topic, stop.elementId, stop.elementName)
         when (stop.topic.primaryActivityType) {
             "read" -> startReadingLesson(stop.subject, stop.topic, stop.elementId, fase)
             "scenario" -> startScenarioLesson(stop.subject, stop.topic, stop.elementId, fase)
             "create", "reflect" -> startCreateLesson(stop.subject, stop.topic, stop.elementId, fase)
             else -> startDrillPractice(stop.subject, stop.topic, stop.elementId, stop.elementName, fase)
+        }
+    }
+
+    fun resumeLastLearnedTopic(item: LastLearnedTopic) {
+        val fase = _homeState.value.activeFase
+        val elementId = item.elementId.ifBlank { item.subject.id }
+        val elementName = item.elementName.ifBlank { item.subject.displayLabelFor(fase) }
+        _homeState.update { it.copy(activeSubject = item.subject) }
+        if (loadedKey != "${item.subject.id}_$fase") {
+            loadCurriculum(item.subject, fase)
+        }
+        recordLastLearnedTopic(item.subject, item.topic, elementId, elementName)
+        when (item.topic.primaryActivityType) {
+            "read" -> startReadingLesson(item.subject, item.topic, elementId, fase)
+            "scenario" -> startScenarioLesson(item.subject, item.topic, elementId, fase)
+            "create", "reflect" -> startCreateLesson(item.subject, item.topic, elementId, fase)
+            else -> startDrillPractice(item.subject, item.topic, elementId, elementName, fase)
+        }
+    }
+
+    private fun recordLastLearnedTopic(
+        subject: SubjectKey,
+        topic: CurriculumTopic,
+        elementId: String,
+        elementName: String
+    ) {
+        val state = _homeState.value
+        val childId = state.activeChildId
+        audioPrefs.edit()
+            .putString("last_learned_topic_child_$childId", "${subject.id}|${topic.id}")
+            .apply()
+        val progress = state.progressByTopic[topic.id]
+        val fraction = when {
+            progress == null -> 0.2f
+            progress.starsEarned > 0 -> (progress.starsEarned / 3f).coerceIn(0.25f, 1f)
+            else -> 0.25f
+        }
+        _homeState.update {
+            it.copy(
+                lastLearnedTopic = LastLearnedTopic(
+                    subject = subject,
+                    topic = topic,
+                    elementId = elementId,
+                    elementName = elementName,
+                    progressFraction = fraction
+                )
+            )
+        }
+    }
+
+    private fun refreshLastLearnedTopic(
+        childId: Long,
+        fase: String,
+        progressMap: Map<String, TopicProgressEntity>,
+        paiApproved: Boolean,
+        arabicEnabled: Boolean,
+        schoolType: String,
+        bainaYadaikEnabled: Boolean,
+        japaneseEnabled: Boolean
+    ) {
+        viewModelScope.launch {
+            try {
+                val allCurricula = repository.loadAllCurriculaForFase(
+                    fase = fase,
+                    includePai = paiApproved,
+                    includeArabic = arabicEnabled,
+                    schoolType = schoolType,
+                    includeBainaYadaik = bainaYadaikEnabled,
+                    includeJapanese = japaneseEnabled
+                )
+                val savedRaw = audioPrefs.getString("last_learned_topic_child_$childId", null)
+                val savedParts = savedRaw?.split("|", limit = 2)
+                var resolved: LastLearnedTopic? = null
+
+                if (savedParts != null && savedParts.size == 2) {
+                    val savedSubjectId = savedParts[0]
+                    val savedTopicId = savedParts[1]
+                    val matchEntry = allCurricula.entries.firstOrNull { (subj, _) -> subj.id == savedSubjectId }
+                    if (matchEntry != null) {
+                        for (element in matchEntry.value.elements) {
+                            val topic = element.topics.firstOrNull { it.id == savedTopicId }
+                            if (topic != null) {
+                                val progress = progressMap[topic.id]
+                                val fraction = when {
+                                    progress == null -> 0.2f
+                                    progress.starsEarned > 0 -> (progress.starsEarned / 3f).coerceIn(0.25f, 1f)
+                                    else -> 0.25f
+                                }
+                                resolved = LastLearnedTopic(
+                                    subject = matchEntry.key,
+                                    topic = topic,
+                                    elementId = element.id,
+                                    elementName = element.name,
+                                    progressFraction = fraction
+                                )
+                                break
+                            }
+                        }
+                    }
+                }
+
+                if (resolved == null && progressMap.isNotEmpty()) {
+                    val mostRecent = progressMap.values
+                        .sortedByDescending { it.lastPlayedAt }
+                        .firstNotNullOfOrNull { progress ->
+                            val matchEntry = allCurricula.entries.firstOrNull { (subj, _) -> subj.id == progress.subject }
+                                ?: return@firstNotNullOfOrNull null
+                            var found: LastLearnedTopic? = null
+                            for (element in matchEntry.value.elements) {
+                                val topic = element.topics.firstOrNull { it.id == progress.topicId }
+                                if (topic != null) {
+                                    val fraction = if (progress.starsEarned > 0) {
+                                        (progress.starsEarned / 3f).coerceIn(0.25f, 1f)
+                                    } else {
+                                        0.25f
+                                    }
+                                    found = LastLearnedTopic(
+                                        subject = matchEntry.key,
+                                        topic = topic,
+                                        elementId = element.id,
+                                        elementName = element.name,
+                                        progressFraction = fraction
+                                    )
+                                    break
+                                }
+                            }
+                            found
+                        }
+                    resolved = mostRecent
+                }
+
+                _homeState.update { it.copy(lastLearnedTopic = resolved) }
+            } catch (_: Exception) {
+                // Keep previous lastLearnedTopic if asset lookup fails momentarily.
+            }
         }
     }
 
@@ -1908,6 +2128,7 @@ class HahoViewModel(
         if (loadedKey != "${item.subject.id}_$fase") {
             loadCurriculum(item.subject, fase)
         }
+        recordLastLearnedTopic(item.subject, item.topic, item.elementId, item.elementName)
         when (item.topic.primaryActivityType) {
             "read" -> startReadingLesson(item.subject, item.topic, item.elementId, fase)
             "scenario" -> startScenarioLesson(item.subject, item.topic, item.elementId, fase)
