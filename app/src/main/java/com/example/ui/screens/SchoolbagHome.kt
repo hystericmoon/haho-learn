@@ -94,6 +94,7 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
@@ -109,6 +110,7 @@ import com.example.R
 import com.example.data.AdventureStop
 import com.example.data.AdventureStopStatus
 import com.example.data.CurriculumRepository
+import com.example.data.MengajiCatalog
 import com.example.data.ScrapbookCatalog
 import com.example.data.SubjectKey
 import com.example.data.model.CanvasStroke
@@ -2161,8 +2163,12 @@ internal fun SubjectsGridRoom(
 
             if (state.mengajiEnabled) {
                 item(key = "belajar_mengaji") {
-                    val totalMengajiPages = 60
-                    val donePages = state.mengajiPassedPageIds.size.coerceAtMost(totalMengajiPages)
+                    val context = LocalContext.current
+                    val mengajiPageIds = remember(context) {
+                        MengajiCatalog.loadAllPages(context).map { it.id }.toSet()
+                    }
+                    val totalMengajiPages = mengajiPageIds.size.coerceAtLeast(1)
+                    val donePages = state.mengajiPassedPageIds.count { it in mengajiPageIds }.coerceAtMost(totalMengajiPages)
                     val progress = donePages.toFloat() / totalMengajiPages
                     ClayGlassEntrance(delayMillis = (availableSubjects.size * 35).coerceAtMost(240)) {
                         ClayGlassCard(

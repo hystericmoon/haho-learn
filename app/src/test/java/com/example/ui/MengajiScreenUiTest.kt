@@ -65,10 +65,10 @@ class MengajiScreenUiTest {
     }
 
     @Test
-    fun narrowPhoneRendersTwoRowHeaderAndRtlReadingTiles() {
+    fun narrowPhoneRendersFullScreenBookPageAndSwitchesMethodInsideParamsPanel() {
         RuntimeEnvironment.setQualifiers("+w360dp-h780dp-port-xxhdpi")
         val spoken = mutableListOf<String>()
-        var passed by mutableStateOf(setOf("iqra-1-01"))
+        var passed by mutableStateOf(setOf("madaniyyah-01-01"))
         val scenario = ActivityScenario.launch(ComponentActivity::class.java)
         try {
             scenario.onActivity { act ->
@@ -90,19 +90,32 @@ class MengajiScreenUiTest {
             }
             idle()
 
-            composeRule.onNodeWithTag("mengaji_header_compact").assertIsDisplayed()
-            composeRule.onNodeWithTag("mengaji_method_iqra").assertIsDisplayed()
-            composeRule.onNodeWithTag("mengaji_method_ummi").assertIsDisplayed()
+            composeRule.onNodeWithTag("mengaji_top_bar").assertIsDisplayed()
+            composeRule.onNodeWithTag("mengaji_reading_card").assertIsDisplayed()
+            composeRule.onNodeWithTag("mengaji_bottom_bar").assertIsDisplayed()
 
-            // Verify 2-row header on 360dp phone: method pill sits cleanly below back button.
-            val backBounds = composeRule.onNodeWithTag("mengaji_back").getUnclippedBoundsInRoot()
-            val methodBounds = composeRule.onNodeWithTag("mengaji_method_iqra").getUnclippedBoundsInRoot()
+            // Default track is Qaidah Madaniyyah with slim single-row top bar (method switcher stays hidden when collapsed).
+            composeRule.onNodeWithText("Madaniyyah · Bag 1 · Hal 1/2").assertIsDisplayed()
+            composeRule.onNodeWithTag("mengaji_method_switcher").assertDoesNotExist()
+
+            // Verify reading card fills ~80% of the screen height on narrow phone.
+            val screenBounds = composeRule.onNodeWithTag("mengaji_screen").getUnclippedBoundsInRoot()
+            val cardBounds = composeRule.onNodeWithTag("mengaji_reading_card").getUnclippedBoundsInRoot()
+            val screenHeight = (screenBounds.bottom - screenBounds.top).value
+            val cardHeight = (cardBounds.bottom - cardBounds.top).value
+            val heightRatio = cardHeight / screenHeight
             assertTrue(
-                "Expected compact phone method pill (${methodBounds.top}) below back button (${backBounds.bottom})",
-                methodBounds.top >= backBounds.bottom
+                "Expected full-screen reading card >= 72% of phone height, got ${(heightRatio * 100).toInt()}%",
+                heightRatio >= 0.72f
             )
 
-            // Verify RTL row layout: first tile (index 0) sits to the RIGHT of second tile (index 1).
+            // Verify 48dp minimum touch targets on key controls.
+            val backBounds = composeRule.onNodeWithTag("mengaji_back").getUnclippedBoundsInRoot()
+            val pickerBounds = composeRule.onNodeWithTag("mengaji_lesson_picker_pill").getUnclippedBoundsInRoot()
+            assertTrue("Back button >= 48dp", (backBounds.bottom - backBounds.top) >= 48.dp)
+            assertTrue("Picker pill >= 48dp", (pickerBounds.bottom - pickerBounds.top) >= 48.dp)
+
+            // Verify RTL row layout: tile 0 sits to the RIGHT of tile 1.
             val tile0 = composeRule.onNodeWithTag("mengaji_tile_0_0").getUnclippedBoundsInRoot()
             val tile1 = composeRule.onNodeWithTag("mengaji_tile_0_1").getUnclippedBoundsInRoot()
             assertTrue(
@@ -111,25 +124,67 @@ class MengajiScreenUiTest {
             )
             assertTrue("Expected tile touch height >= 48dp", (tile0.bottom - tile0.top) >= 48.dp)
 
-            // Tap a tile and verify teacher audio callback fires.
+            // Bagian 1 defaults Latin ON -> Latin transliteration is visible.
+            composeRule.onNodeWithText("tsaa").assertIsDisplayed()
+
+            // Tap tile 0_0 and verify teacher audio callback fires.
             composeRule.onNodeWithTag("mengaji_tile_0_0").performClick()
             idle()
             assertTrue("Tapping tile should trigger teacher audio", spoken.isNotEmpty())
 
             maybeSaveScreenshot(scenario, "mengaji_phone_360dp.png")
 
-            // Scroll down to verify Record & Compare + Stamp Footer controls render cleanly.
-            composeRule.onNodeWithTag("mengaji_record_btn").performScrollTo().assertIsDisplayed()
-            composeRule.onNodeWithTag("mengaji_pass_btn").performScrollTo().assertIsDisplayed()
+            // Open Expandable Parameters Panel from top Lesson/Page pill.
+            composeRule.onNodeWithTag("mengaji_lesson_picker_pill").performClick()
             idle()
-            maybeSaveScreenshot(scenario, "mengaji_phone_360dp_bottom.png")
+            composeRule.onNodeWithTag("mengaji_params_panel").assertIsDisplayed()
+            composeRule.onNodeWithText("Mengaji · Qaidah Madaniyyah").assertIsDisplayed()
+            composeRule.onNodeWithTag("mengaji_method_madaniyyah").assertIsDisplayed()
+            composeRule.onNodeWithTag("mengaji_method_nooraniyyah").assertIsDisplayed()
+            composeRule.onNodeWithTag("mengaji_pokok_bahasan_card").assertIsDisplayed()
+            composeRule.onNodeWithTag("mengaji_params_latin_switch").assertIsDisplayed()
+            maybeSaveScreenshot(scenario, "mengaji_phone_360dp_params.png")
+
+            // Select Bagian 6 in Madaniyyah (Latin defaults OFF for 6+), then pick page 1.
+            composeRule.onNodeWithTag("mengaji_lesson_6").performScrollTo().performClick()
+            idle()
+            composeRule.onNodeWithTag("mengaji_page_madaniyyah-06-01").performScrollTo().performClick()
+            idle()
+            composeRule.onNodeWithTag("mengaji_params_panel").assertDoesNotExist()
+            composeRule.onNodeWithText("Madaniyyah · Bag 6 · Hal 1/3").assertIsDisplayed()
+            composeRule.onNodeWithText("ban").assertDoesNotExist()
+
+            // Re-open Parameters Panel and switch to Qaidah Nooraniyyah.
+            composeRule.onNodeWithTag("mengaji_lesson_picker_pill").performClick()
+            idle()
+            composeRule.onNodeWithTag("mengaji_method_nooraniyyah").performClick()
+            idle()
+            composeRule.onNodeWithText("Mengaji · Qaidah Nooraniyyah").assertIsDisplayed()
+            composeRule.onNodeWithTag("mengaji_lesson_17").performScrollTo().assertIsDisplayed()
+            composeRule.onNodeWithTag("mengaji_params_close_btn").performClick()
+            idle()
+            composeRule.onNodeWithText("Nooraniyyah · Pel 1 · Hal 1/2").assertIsDisplayed()
+            composeRule.onNodeWithText("tsaa").assertIsDisplayed()
+            maybeSaveScreenshot(scenario, "mengaji_phone_360dp_noor.png")
+
+            // Open Expandable Tools Tray from bottom Alat button.
+            composeRule.onNodeWithTag("mengaji_tools_toggle_btn").performClick()
+            idle()
+            composeRule.onNodeWithTag("mengaji_tools_tray").assertIsDisplayed()
+            composeRule.onNodeWithTag("mengaji_tools_record_btn").assertIsDisplayed()
+            composeRule.onNodeWithTag("mengaji_playback_btn").assertIsDisplayed()
+            composeRule.onNodeWithTag("mengaji_teacher_btn").assertIsDisplayed()
+            composeRule.onNodeWithTag("mengaji_play_row_btn").assertIsDisplayed()
+            composeRule.onNodeWithTag("mengaji_play_sequence_btn").assertIsDisplayed()
+            composeRule.onNodeWithTag("mengaji_repeat_btn").assertIsDisplayed()
+            maybeSaveScreenshot(scenario, "mengaji_phone_360dp_tools.png")
         } finally {
             scenario.close()
         }
     }
 
     @Test
-    fun tabletLandscapeRendersSingleRowHeaderAndSplitStudio() {
+    fun tabletLandscapeRendersFullWidthReadingPageAndSwitchesTracksInsideParamsPanel() {
         RuntimeEnvironment.setQualifiers("+w1024dp-h768dp-land-xhdpi")
         var passed by mutableStateOf(emptySet<String>())
         val scenario = ActivityScenario.launch(ComponentActivity::class.java)
@@ -153,47 +208,73 @@ class MengajiScreenUiTest {
             }
             idle()
 
-            composeRule.onNodeWithTag("mengaji_header_wide").assertIsDisplayed()
+            composeRule.onNodeWithTag("mengaji_top_bar").assertIsDisplayed()
+            composeRule.onNodeWithText("Mengaji · Qaidah Madaniyyah").assertIsDisplayed()
+            composeRule.onNodeWithText("Madaniyyah · Bag 1 · Hal 1/2").assertIsDisplayed()
             composeRule.onNodeWithTag("mengaji_reading_card").assertIsDisplayed()
-            composeRule.onNodeWithTag("mengaji_record_bar").assertIsDisplayed()
-            composeRule.onNodeWithTag("mengaji_stamp_footer").assertIsDisplayed()
+            composeRule.onNodeWithTag("mengaji_bottom_bar").assertIsDisplayed()
 
-            // Verify 1-row header on 1024dp tablet: method pill sits beside back button on same row.
-            val backBounds = composeRule.onNodeWithTag("mengaji_back").getUnclippedBoundsInRoot()
-            val methodBounds = composeRule.onNodeWithTag("mengaji_method_iqra").getUnclippedBoundsInRoot()
+            // Verify reading card fills full width and ~80% height on 1024x768 tablet landscape.
+            val screenBounds = composeRule.onNodeWithTag("mengaji_screen").getUnclippedBoundsInRoot()
+            val cardBounds = composeRule.onNodeWithTag("mengaji_reading_card").getUnclippedBoundsInRoot()
+            val screenWidth = (screenBounds.right - screenBounds.left).value
+            val screenHeight = (screenBounds.bottom - screenBounds.top).value
+            val cardWidth = (cardBounds.right - cardBounds.left).value
+            val cardHeight = (cardBounds.bottom - cardBounds.top).value
             assertTrue(
-                "Expected tablet method pill on same row as back button",
-                methodBounds.top < backBounds.bottom && methodBounds.left > backBounds.right
+                "Expected full-width reading card >= 88% of tablet width, got ${(cardWidth / screenWidth * 100).toInt()}%",
+                cardWidth / screenWidth >= 0.88f
+            )
+            assertTrue(
+                "Expected full-screen reading card >= 72% of tablet height, got ${(cardHeight / screenHeight * 100).toInt()}%",
+                cardHeight / screenHeight >= 0.72f
             )
 
-            // Verify split layout: record card sits to the right of reading card.
-            val readingBounds = composeRule.onNodeWithTag("mengaji_reading_card").getUnclippedBoundsInRoot()
-            val recordBounds = composeRule.onNodeWithTag("mengaji_record_bar").getUnclippedBoundsInRoot()
-            assertTrue(
-                "Expected tablet split layout with record bar (${recordBounds.left}) right of reading card (${readingBounds.right})",
-                recordBounds.left >= readingBounds.right
-            )
+            // Verify Parameters panel and Tools tray are collapsed by default.
+            composeRule.onNodeWithTag("mengaji_tools_tray").assertDoesNotExist()
+            composeRule.onNodeWithTag("mengaji_params_panel").assertDoesNotExist()
+            composeRule.onNodeWithTag("mengaji_method_switcher").assertDoesNotExist()
 
             // Verify RTL tile order on tablet.
             val tile0 = composeRule.onNodeWithTag("mengaji_tile_0_0").getUnclippedBoundsInRoot()
             val tile1 = composeRule.onNodeWithTag("mengaji_tile_0_1").getUnclippedBoundsInRoot()
             assertTrue("Expected RTL order on tablet", tile0.left > tile1.left)
 
-            // Tap tile 0_0 and mark page passed.
-            composeRule.onNodeWithTag("mengaji_tile_0_0").performClick()
+            // Mark page passed from docked bottom bar.
             composeRule.onNodeWithTag("mengaji_pass_btn").performClick()
             idle()
             composeRule.onNodeWithTag("mengaji_passed_banner").assertIsDisplayed()
-            assertTrue("iqra-1-01" in passed)
+            assertTrue("madaniyyah-01-01" in passed)
 
             maybeSaveScreenshot(scenario, "mengaji_tablet_1024x768.png")
 
-            // Switch to Ummi 1-6 and Jilid 3 (Latin defaults OFF for Jilid 3-6).
-            composeRule.onNodeWithTag("mengaji_method_ummi").performClick()
+            // Navigate to next page via bottom bar [Hal ›].
+            composeRule.onNodeWithTag("mengaji_next_page_btn").performClick()
             idle()
-            composeRule.onNodeWithTag("mengaji_jilid_3").performClick()
+            composeRule.onNodeWithText("Madaniyyah · Bag 1 · Hal 2/2").assertIsDisplayed()
+
+            // Open Parameters Panel, verify Bagian 13 exists, then switch to Qaidah Nooraniyyah.
+            composeRule.onNodeWithTag("mengaji_lesson_picker_pill").performClick()
             idle()
-            composeRule.onNodeWithText("Tampilkan Latin").assertIsDisplayed()
+            composeRule.onNodeWithTag("mengaji_params_panel").assertIsDisplayed()
+            composeRule.onNodeWithTag("mengaji_method_madaniyyah").assertIsDisplayed()
+            composeRule.onNodeWithTag("mengaji_method_nooraniyyah").assertIsDisplayed()
+            composeRule.onNodeWithTag("mengaji_lesson_13").performScrollTo().assertIsDisplayed()
+            maybeSaveScreenshot(scenario, "mengaji_tablet_1024x768_params.png")
+
+            composeRule.onNodeWithTag("mengaji_method_nooraniyyah").performClick()
+            idle()
+            composeRule.onNodeWithTag("mengaji_lesson_17").performScrollTo().assertIsDisplayed()
+            composeRule.onNodeWithTag("mengaji_params_close_btn").performClick()
+            idle()
+            composeRule.onNodeWithText("Mengaji · Qaidah Nooraniyyah").assertIsDisplayed()
+            composeRule.onNodeWithText("Nooraniyyah · Pel 1 · Hal 1/2").assertIsDisplayed()
+
+            // Open Tools tray.
+            composeRule.onNodeWithTag("mengaji_tools_toggle_btn").performClick()
+            idle()
+            composeRule.onNodeWithTag("mengaji_tools_tray").assertIsDisplayed()
+            maybeSaveScreenshot(scenario, "mengaji_tablet_1024x768_tools.png")
         } finally {
             scenario.close()
         }

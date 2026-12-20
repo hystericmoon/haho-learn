@@ -1,0 +1,1092 @@
+[
+  {
+    "id": "madaniyyah-01-01",
+    "lesson": 1,
+    "pageNumber": 1,
+    "title": "Huruf Hijaiyah Tunggal (Alif sampai Shad)",
+    "pokokBahasan": "Kenali bentuk dan nama setiap huruf tunggal sesuai Mushaf Madinah dari kanan ke kiri.",
+    "rows": [
+      [
+        { "arabic": "ا", "latin": "alif", "audioText": "أَلِفْ" },
+        { "arabic": "ب", "latin": "baa", "audioText": "بَاءْ" },
+        { "arabic": "ت", "latin": "taa", "audioText": "تَاءْ" }
+      ],
+      [
+        { "arabic": "ث", "latin": "tsaa", "audioText": "ثَاءْ" },
+        { "arabic": "ج", "latin": "jiim", "audioText": "جِيْمْ" },
+        { "arabic": "ح", "latin": "haa", "audioText": "حَاءْ" }
+      ],
+      [
+        { "arabic": "خ", "latin": "khaa", "audioText": "خَاءْ" },
+        { "arabic": "د", "latin": "daal", "audioText": "دَالْ" },
+        { "arabic": "ذ", "latin": "dzaal", "audioText": "ذَالْ" }
+      ],
+      [
+        { "arabic": "ر", "latin": "raa", "audioText": "رَاءْ" },
+        { "arabic": "ز", "latin": "zaa", "audioText": "زَايْ" },
+        { "arabic": "س", "latin": "siin", "audioText": "سِيْنْ" }
+      ],
+      [
+        { "arabic": "ش", "latin": "syiin", "audioText": "شِيْنْ" },
+        { "arabic": "ص", "latin": "shaad", "audioText": "صَادْ" },
+        { "arabic": "ب", "latin": "baa", "audioText": "بَاءْ" }
+      ],
+      [
+        { "arabic": "ت", "latin": "taa", "audioText": "تَاءْ" },
+        { "arabic": "ح", "latin": "haa", "audioText": "حَاءْ" },
+        { "arabic": "س", "latin": "siin", "audioText": "سِيْنْ" }
+      ]
+    ]
+  },
+  {
+    "id": "madaniyyah-01-02",
+    "lesson": 1,
+    "pageNumber": 2,
+    "title": "Huruf Hijaiyah Tunggal (Dhad sampai Ya)",
+    "pokokBahasan": "Lanjutkan mengenal huruf tunggal dari Dhad sampai Ya serta Hamzah dengan makhraj yang jelas.",
+    "rows": [
+      [
+        { "arabic": "ض", "latin": "dhaad", "audioText": "ضَادْ" },
+        { "arabic": "ط", "latin": "thaa", "audioText": "طَاءْ" },
+        { "arabic": "ظ", "latin": "zhaa", "audioText": "ظَاءْ" }
+      ],
+      [
+        { "arabic": "ع", "latin": "'ain", "audioText": "عَيْنْ" },
+        { "arabic": "غ", "latin": "ghain", "audioText": "غَيْنْ" },
+        { "arabic": "ف", "latin": "faa", "audioText": "فَاءْ" }
+      ],
+      [
+        { "arabic": "ق", "latin": "qaaf", "audioText": "قَافْ" },
+        { "arabic": "ك", "latin": "kaaf", "audioText": "كَافْ" },
+        { "arabic": "ل", "latin": "laam", "audioText": "لَامْ" }
+      ],
+      [
+        { "arabic": "م", "latin": "miim", "audioText": "مِيْمْ" },
+        { "arabic": "ن", "latin": "nuun", "audioText": "نُوْنْ" },
+        { "arabic": "و", "latin": "waaw", "audioText": "وَاوْ" }
+      ],
+      [
+        { "arabic": "ه", "latin": "haa", "audioText": "هَاءْ" },
+        { "arabic": "ء", "latin": "hamzah", "audioText": "هَمْزَةْ" },
+        { "arabic": "ي", "latin": "yaa", "audioText": "يَاءْ" }
+      ],
+      [
+        { "arabic": "ع", "latin": "'ain", "audioText": "عَيْنْ" },
+        { "arabic": "ق", "latin": "qaaf", "audioText": "قَافْ" },
+        { "arabic": "ل", "latin": "laam", "audioText": "لَامْ" }
+      ]
+    ]
+  },
+  {
+    "id": "madaniyyah-02-01",
+    "lesson": 2,
+    "pageNumber": 1,
+    "title": "Huruf Bersambung (Dua Huruf)",
+    "pokokBahasan": "Amati perubahan bentuk huruf saat berada di awal dan akhir sambungan. Sebut nama setiap hurufnya dari kanan ke kiri.",
+    "rows": [
+      [
+        { "arabic": "با", "latin": "baa · alif", "audioText": "بَاءْ، أَلِفْ" },
+        { "arabic": "بت", "latin": "baa · taa", "audioText": "بَاءْ، تَاءْ" },
+        { "arabic": "بج", "latin": "baa · jiim", "audioText": "بَاءْ، جِيْمْ" }
+      ],
+      [
+        { "arabic": "تح", "latin": "taa · haa", "audioText": "تَاءْ، حَاءْ" },
+        { "arabic": "ثخ", "latin": "tsaa · khaa", "audioText": "ثَاءْ، خَاءْ" },
+        { "arabic": "سب", "latin": "siin · baa", "audioText": "سِيْنْ، بَاءْ" }
+      ],
+      [
+        { "arabic": "شج", "latin": "syiin · jiim", "audioText": "شِيْنْ، جِيْمْ" },
+        { "arabic": "صط", "latin": "shaad · thaa", "audioText": "صَادْ، طَاءْ" },
+        { "arabic": "ضع", "latin": "dhaad · 'ain", "audioText": "ضَادْ، عَيْنْ" }
+      ],
+      [
+        { "arabic": "كف", "latin": "kaaf · faa", "audioText": "كَافْ، فَاءْ" },
+        { "arabic": "قن", "latin": "qaaf · nuun", "audioText": "قَافْ، نُوْنْ" },
+        { "arabic": "لم", "latin": "laam · miim", "audioText": "لَامْ، مِيْمْ" }
+      ],
+      [
+        { "arabic": "من", "latin": "miim · nuun", "audioText": "مِيْمْ، نُوْنْ" },
+        { "arabic": "نه", "latin": "nuun · haa", "audioText": "نُوْنْ، هَاءْ" },
+        { "arabic": "هي", "latin": "haa · yaa", "audioText": "هَاءْ، يَاءْ" }
+      ],
+      [
+        { "arabic": "بي", "latin": "baa · yaa", "audioText": "بَاءْ، يَاءْ" },
+        { "arabic": "في", "latin": "faa · yaa", "audioText": "فَاءْ، يَاءْ" },
+        { "arabic": "لا", "latin": "laam · alif", "audioText": "لَامْ، أَلِفْ" }
+      ]
+    ]
+  },
+  {
+    "id": "madaniyyah-02-02",
+    "lesson": 2,
+    "pageNumber": 2,
+    "title": "Huruf Bersambung (Awal, Tengah, Akhir)",
+    "pokokBahasan": "Latih mengenali huruf di posisi awal, tengah, dan akhir dalam rangkaian tiga huruf bersambung.",
+    "rows": [
+      [
+        { "arabic": "كتب", "latin": "kaaf · taa · baa", "audioText": "كَافْ، تَاءْ، بَاءْ" },
+        { "arabic": "نصر", "latin": "nuun · shaad · raa", "audioText": "نُوْنْ، صَادْ، رَاءْ" },
+        { "arabic": "سمع", "latin": "siin · miim · 'ain", "audioText": "سِيْنْ، مِيْمْ، عَيْنْ" }
+      ],
+      [
+        { "arabic": "علم", "latin": "'ain · laam · miim", "audioText": "عَيْنْ، لَامْ، مِيْمْ" },
+        { "arabic": "حمد", "latin": "haa · miim · daal", "audioText": "حَاءْ، مِيْمْ، دَالْ" },
+        { "arabic": "شكر", "latin": "syiin · kaaf · raa", "audioText": "شِيْنْ، كَافْ، رَاءْ" }
+      ],
+      [
+        { "arabic": "فتح", "latin": "faa · taa · haa", "audioText": "فَاءْ، تَاءْ، حَاءْ" },
+        { "arabic": "خلق", "latin": "khaa · laam · qaaf", "audioText": "خَاءْ، لَامْ، قَافْ" },
+        { "arabic": "رزق", "latin": "raa · zaa · qaaf", "audioText": "رَاءْ، زَايْ، قَافْ" }
+      ],
+      [
+        { "arabic": "صدق", "latin": "shaad · daal · qaaf", "audioText": "صَادْ، دَالْ، قَافْ" },
+        { "arabic": "طلب", "latin": "thaa · laam · baa", "audioText": "طَاءْ، لَامْ، بَاءْ" },
+        { "arabic": "قلم", "latin": "qaaf · laam · miim", "audioText": "قَافْ، لَامْ، مِيْمْ" }
+      ],
+      [
+        { "arabic": "جعل", "latin": "jiim · 'ain · laam", "audioText": "جِيْمْ، عَيْنْ، لَامْ" },
+        { "arabic": "دخل", "latin": "daal · khaa · laam", "audioText": "دَالْ، خَاءْ، لَامْ" },
+        { "arabic": "ذكر", "latin": "dzaal · kaaf · raa", "audioText": "ذَالْ، كَافْ، رَاءْ" }
+      ],
+      [
+        { "arabic": "ثبت", "latin": "tsaa · baa · taa", "audioText": "ثَاءْ، بَاءْ، تَاءْ" },
+        { "arabic": "بلم", "latin": "baa · laam · miim", "audioText": "بَاءْ، لَامْ، مِيْمْ" },
+        { "arabic": "سجد", "latin": "siin · jiim · daal", "audioText": "سِيْنْ، جِيْمْ، دَالْ" }
+      ]
+    ]
+  },
+  {
+    "id": "madaniyyah-03-01",
+    "lesson": 3,
+    "pageNumber": 1,
+    "title": "Harakat Fathah pada Huruf Hijaiyah",
+    "pokokBahasan": "Fathah adalah garis miring di atas huruf berbunyi 'a'. Baca pendek satu ketukan dengan mulut terbuka wajar.",
+    "rows": [
+      [
+        { "arabic": "أَ", "latin": "a", "audioText": "أَ" },
+        { "arabic": "بَ", "latin": "ba", "audioText": "بَ" },
+        { "arabic": "تَ", "latin": "ta", "audioText": "تَ" },
+        { "arabic": "ثَ", "latin": "tsa", "audioText": "ثَ" },
+        { "arabic": "جَ", "latin": "ja", "audioText": "جَ" }
+      ],
+      [
+        { "arabic": "حَ", "latin": "ha", "audioText": "حَ" },
+        { "arabic": "خَ", "latin": "kha", "audioText": "خَ" },
+        { "arabic": "دَ", "latin": "da", "audioText": "دَ" },
+        { "arabic": "ذَ", "latin": "dza", "audioText": "ذَ" },
+        { "arabic": "رَ", "latin": "ra", "audioText": "رَ" }
+      ],
+      [
+        { "arabic": "زَ", "latin": "za", "audioText": "زَ" },
+        { "arabic": "سَ", "latin": "sa", "audioText": "سَ" },
+        { "arabic": "شَ", "latin": "sya", "audioText": "شَ" },
+        { "arabic": "صَ", "latin": "sha", "audioText": "صَ" },
+        { "arabic": "ضَ", "latin": "dha", "audioText": "ضَ" }
+      ],
+      [
+        { "arabic": "طَ", "latin": "tha", "audioText": "طَ" },
+        { "arabic": "ظَ", "latin": "zha", "audioText": "ظَ" },
+        { "arabic": "عَ", "latin": "'a", "audioText": "عَ" },
+        { "arabic": "غَ", "latin": "gha", "audioText": "غَ" },
+        { "arabic": "فَ", "latin": "fa", "audioText": "فَ" }
+      ],
+      [
+        { "arabic": "قَ", "latin": "qa", "audioText": "قَ" },
+        { "arabic": "كَ", "latin": "ka", "audioText": "كَ" },
+        { "arabic": "لَ", "latin": "la", "audioText": "لَ" },
+        { "arabic": "مَ", "latin": "ma", "audioText": "مَ" },
+        { "arabic": "نَ", "latin": "na", "audioText": "نَ" }
+      ],
+      [
+        { "arabic": "وَ", "latin": "wa", "audioText": "وَ" },
+        { "arabic": "هَ", "latin": "ha", "audioText": "هَ" },
+        { "arabic": "يَ", "latin": "ya", "audioText": "يَ" }
+      ]
+    ]
+  },
+  {
+    "id": "madaniyyah-03-02",
+    "lesson": 3,
+    "pageNumber": 2,
+    "title": "Latihan Kata Al-Qur'an Berharakat Fathah",
+    "pokokBahasan": "Sambungkan tiga huruf berharakat fathah menjadi kata Al-Qur'an dengan tempo pendek dan rata.",
+    "rows": [
+      [
+        { "arabic": "أَخَذَ", "latin": "akhadza", "audioText": "أَخَذَ" },
+        { "arabic": "أَمَرَ", "latin": "amara", "audioText": "أَمَرَ" },
+        { "arabic": "بَرَزَ", "latin": "baraza", "audioText": "بَرَزَ" }
+      ],
+      [
+        { "arabic": "تَرَكَ", "latin": "taraka", "audioText": "تَرَكَ" },
+        { "arabic": "جَعَلَ", "latin": "ja'ala", "audioText": "جَعَلَ" },
+        { "arabic": "جَمَعَ", "latin": "jama'a", "audioText": "جَمَعَ" }
+      ],
+      [
+        { "arabic": "حَسَدَ", "latin": "hasada", "audioText": "حَسَدَ" },
+        { "arabic": "حَشَرَ", "latin": "hasyara", "audioText": "حَشَرَ" },
+        { "arabic": "خَلَقَ", "latin": "khalaqa", "audioText": "خَلَقَ" }
+      ],
+      [
+        { "arabic": "ذَكَرَ", "latin": "dzakara", "audioText": "ذَكَرَ" },
+        { "arabic": "رَفَعَ", "latin": "rafa'a", "audioText": "رَفَعَ" },
+        { "arabic": "سَأَلَ", "latin": "sa-ala", "audioText": "سَأَلَ" }
+      ],
+      [
+        { "arabic": "شَرَحَ", "latin": "syaraha", "audioText": "شَرَحَ" },
+        { "arabic": "صَدَقَ", "latin": "shadaqa", "audioText": "صَدَقَ" },
+        { "arabic": "ضَرَبَ", "latin": "dharaba", "audioText": "ضَرَبَ" }
+      ],
+      [
+        { "arabic": "عَبَدَ", "latin": "'abada", "audioText": "عَبَدَ" },
+        { "arabic": "فَتَحَ", "latin": "fataha", "audioText": "فَتَحَ" },
+        { "arabic": "كَتَبَ", "latin": "kataba", "audioText": "كَتَبَ" }
+      ]
+    ]
+  },
+  {
+    "id": "madaniyyah-04-01",
+    "lesson": 4,
+    "pageNumber": 1,
+    "title": "Harakat Kasrah pada Huruf Hijaiyah",
+    "pokokBahasan": "Kasrah adalah garis miring di bawah huruf berbunyi 'i'. Turunkan rahang bawah sedikit agar bunyi 'i' bersih.",
+    "rows": [
+      [
+        { "arabic": "إِ", "latin": "i", "audioText": "إِ" },
+        { "arabic": "بِ", "latin": "bi", "audioText": "بِ" },
+        { "arabic": "تِ", "latin": "ti", "audioText": "تِ" },
+        { "arabic": "ثِ", "latin": "tsi", "audioText": "ثِ" },
+        { "arabic": "جِ", "latin": "ji", "audioText": "جِ" }
+      ],
+      [
+        { "arabic": "حِ", "latin": "hi", "audioText": "حِ" },
+        { "arabic": "خِ", "latin": "khi", "audioText": "خِ" },
+        { "arabic": "دِ", "latin": "di", "audioText": "دِ" },
+        { "arabic": "ذِ", "latin": "dzi", "audioText": "ذِ" },
+        { "arabic": "رِ", "latin": "ri", "audioText": "رِ" }
+      ],
+      [
+        { "arabic": "زِ", "latin": "zi", "audioText": "زِ" },
+        { "arabic": "سِ", "latin": "si", "audioText": "سِ" },
+        { "arabic": "شِ", "latin": "syi", "audioText": "شِ" },
+        { "arabic": "صِ", "latin": "shi", "audioText": "صِ" },
+        { "arabic": "ضِ", "latin": "dhi", "audioText": "ضِ" }
+      ],
+      [
+        { "arabic": "طِ", "latin": "thi", "audioText": "طِ" },
+        { "arabic": "ظِ", "latin": "zhi", "audioText": "ظِ" },
+        { "arabic": "عِ", "latin": "'i", "audioText": "عِ" },
+        { "arabic": "غِ", "latin": "ghi", "audioText": "غِ" },
+        { "arabic": "فِ", "latin": "fi", "audioText": "فِ" }
+      ],
+      [
+        { "arabic": "قِ", "latin": "qi", "audioText": "قِ" },
+        { "arabic": "كِ", "latin": "ki", "audioText": "كِ" },
+        { "arabic": "لِ", "latin": "li", "audioText": "لِ" },
+        { "arabic": "مِ", "latin": "mi", "audioText": "مِ" },
+        { "arabic": "نِ", "latin": "ni", "audioText": "نِ" }
+      ],
+      [
+        { "arabic": "وِ", "latin": "wi", "audioText": "وِ" },
+        { "arabic": "هِ", "latin": "hi", "audioText": "هِ" },
+        { "arabic": "يِ", "latin": "yi", "audioText": "يِ" }
+      ]
+    ]
+  },
+  {
+    "id": "madaniyyah-04-02",
+    "lesson": 4,
+    "pageNumber": 2,
+    "title": "Latihan Kata Al-Qur'an Fathah & Kasrah",
+    "pokokBahasan": "Latih perpindahan cepat antara harakat fathah dan kasrah dalam kata-kata Al-Qur'an tanpa dipanjangkan.",
+    "rows": [
+      [
+        { "arabic": "أَذِنَ", "latin": "adzina", "audioText": "أَذِنَ" },
+        { "arabic": "أَمِنَ", "latin": "amina", "audioText": "أَمِنَ" },
+        { "arabic": "بَخِلَ", "latin": "bakhila", "audioText": "بَخِلَ" }
+      ],
+      [
+        { "arabic": "حَفِظَ", "latin": "hafizha", "audioText": "حَفِظَ" },
+        { "arabic": "حَمِدَ", "latin": "hamida", "audioText": "حَمِدَ" },
+        { "arabic": "خَشِيَ", "latin": "khasyiya", "audioText": "خَشِيَ" }
+      ],
+      [
+        { "arabic": "رَحِمَ", "latin": "rahima", "audioText": "رَحِمَ" },
+        { "arabic": "رَضِيَ", "latin": "radhiya", "audioText": "رَضِيَ" },
+        { "arabic": "سَمِعَ", "latin": "sami'a", "audioText": "سَمِعَ" }
+      ],
+      [
+        { "arabic": "شَهِدَ", "latin": "syahida", "audioText": "شَهِدَ" },
+        { "arabic": "عَلِمَ", "latin": "'alima", "audioText": "عَلِمَ" },
+        { "arabic": "عَمِلَ", "latin": "'amila", "audioText": "عَمِلَ" }
+      ],
+      [
+        { "arabic": "غَضِبَ", "latin": "ghadhiba", "audioText": "غَضِبَ" },
+        { "arabic": "فَرِحَ", "latin": "fariha", "audioText": "فَرِحَ" },
+        { "arabic": "لَعِبَ", "latin": "la'iba", "audioText": "لَعِبَ" }
+      ],
+      [
+        { "arabic": "مَرِضَ", "latin": "maridha", "audioText": "مَرِضَ" },
+        { "arabic": "نَسِيَ", "latin": "nasiya", "audioText": "نَسِيَ" },
+        { "arabic": "إِبِلِ", "latin": "ibili", "audioText": "إِبِلِ" }
+      ]
+    ]
+  },
+  {
+    "id": "madaniyyah-05-01",
+    "lesson": 5,
+    "pageNumber": 1,
+    "title": "Harakat Dhammah pada Huruf Hijaiyah",
+    "pokokBahasan": "Dhammah berada di atas huruf berbunyi 'u'. Bulatkan kedua bibir dengan mantap dan baca pendek.",
+    "rows": [
+      [
+        { "arabic": "أُ", "latin": "u", "audioText": "أُ" },
+        { "arabic": "بُ", "latin": "bu", "audioText": "بُ" },
+        { "arabic": "تُ", "latin": "tu", "audioText": "تُ" },
+        { "arabic": "ثُ", "latin": "tsu", "audioText": "ثُ" },
+        { "arabic": "جُ", "latin": "ju", "audioText": "جُ" }
+      ],
+      [
+        { "arabic": "حُ", "latin": "hu", "audioText": "حُ" },
+        { "arabic": "خُ", "latin": "khu", "audioText": "خُ" },
+        { "arabic": "دُ", "latin": "du", "audioText": "دُ" },
+        { "arabic": "ذُ", "latin": "dzu", "audioText": "ذُ" },
+        { "arabic": "رُ", "latin": "ru", "audioText": "رُ" }
+      ],
+      [
+        { "arabic": "زُ", "latin": "zu", "audioText": "زُ" },
+        { "arabic": "سُ", "latin": "su", "audioText": "سُ" },
+        { "arabic": "شُ", "latin": "syu", "audioText": "شُ" },
+        { "arabic": "صُ", "latin": "shu", "audioText": "صُ" },
+        { "arabic": "ضُ", "latin": "dhu", "audioText": "ضُ" }
+      ],
+      [
+        { "arabic": "طُ", "latin": "thu", "audioText": "طُ" },
+        { "arabic": "ظُ", "latin": "zhu", "audioText": "ظُ" },
+        { "arabic": "عُ", "latin": "'u", "audioText": "عُ" },
+        { "arabic": "غُ", "latin": "ghu", "audioText": "غُ" },
+        { "arabic": "فُ", "latin": "fu", "audioText": "فُ" }
+      ],
+      [
+        { "arabic": "قُ", "latin": "qu", "audioText": "قُ" },
+        { "arabic": "كُ", "latin": "ku", "audioText": "كُ" },
+        { "arabic": "لُ", "latin": "lu", "audioText": "لُ" },
+        { "arabic": "مُ", "latin": "mu", "audioText": "مُ" },
+        { "arabic": "نُ", "latin": "nu", "audioText": "نُ" }
+      ],
+      [
+        { "arabic": "وُ", "latin": "wu", "audioText": "وُ" },
+        { "arabic": "هُ", "latin": "hu", "audioText": "هُ" },
+        { "arabic": "يُ", "latin": "yu", "audioText": "يُ" }
+      ]
+    ]
+  },
+  {
+    "id": "madaniyyah-05-02",
+    "lesson": 5,
+    "pageNumber": 2,
+    "title": "Latihan Kata Al-Qur'an Tiga Harakat",
+    "pokokBahasan": "Gabungkan harakat fathah, kasrah, dan dhammah dalam kata-kata Al-Qur'an secara lancar dan jelas.",
+    "rows": [
+      [
+        { "arabic": "أُذِنَ", "latin": "udzina", "audioText": "أُذِنَ" },
+        { "arabic": "خُلِقَ", "latin": "khuliqa", "audioText": "خُلِقَ" },
+        { "arabic": "ذُكِرَ", "latin": "dzukira", "audioText": "ذُكِرَ" }
+      ],
+      [
+        { "arabic": "رُزِقَ", "latin": "ruziqa", "audioText": "رُزِقَ" },
+        { "arabic": "سُئِلَ", "latin": "su-ila", "audioText": "سُئِلَ" },
+        { "arabic": "ضُرِبَ", "latin": "dhuriba", "audioText": "ضُرِبَ" }
+      ],
+      [
+        { "arabic": "عُلِمَ", "latin": "'ulima", "audioText": "عُلِمَ" },
+        { "arabic": "قُتِلَ", "latin": "qutila", "audioText": "قُتِلَ" },
+        { "arabic": "قُرِئَ", "latin": "quri-a", "audioText": "قُرِئَ" }
+      ],
+      [
+        { "arabic": "كُتِبَ", "latin": "kutiba", "audioText": "كُتِبَ" },
+        { "arabic": "نُصِرَ", "latin": "nushira", "audioText": "نُصِرَ" },
+        { "arabic": "وُجِدَ", "latin": "wujida", "audioText": "وُجِدَ" }
+      ],
+      [
+        { "arabic": "وُلِدَ", "latin": "wulida", "audioText": "وُلِدَ" },
+        { "arabic": "رُسُلُ", "latin": "rusulu", "audioText": "رُسُلُ" },
+        { "arabic": "كُتُبُ", "latin": "kutubu", "audioText": "كُتُبُ" }
+      ],
+      [
+        { "arabic": "صُحُفُ", "latin": "shuhufu", "audioText": "صُحُفُ" },
+        { "arabic": "سُبُلُ", "latin": "subulu", "audioText": "سُبُلُ" },
+        { "arabic": "عُنُقُ", "latin": "'unuqu", "audioText": "عُنُقُ" }
+      ]
+    ]
+  },
+  {
+    "id": "madaniyyah-06-01",
+    "lesson": 6,
+    "pageNumber": 1,
+    "title": "Tanwin Fathatain (Bunyi An)",
+    "pokokBahasan": "Fathatain di akhir kata berbunyi 'an'. Baca jelas bunyi 'n' pada akhir kata saat dibaca sambung.",
+    "rows": [
+      [
+        { "arabic": "بًا", "latin": "ban", "audioText": "بًا" },
+        { "arabic": "تًا", "latin": "tan", "audioText": "تًا" },
+        { "arabic": "مًا", "latin": "man", "audioText": "مًا" }
+      ],
+      [
+        { "arabic": "أَبَدًا", "latin": "abadan", "audioText": "أَبَدًا" },
+        { "arabic": "أَحَدًا", "latin": "ahadan", "audioText": "أَحَدًا" },
+        { "arabic": "حَسَنًا", "latin": "hasanan", "audioText": "حَسَنًا" }
+      ],
+      [
+        { "arabic": "رَغَدًا", "latin": "raghadan", "audioText": "رَغَدًا" },
+        { "arabic": "سَلَفًا", "latin": "salafan", "audioText": "سَلَفًا" },
+        { "arabic": "صُحُفًا", "latin": "shuhufan", "audioText": "صُحُفًا" }
+      ],
+      [
+        { "arabic": "طَبَقًا", "latin": "thabaqan", "audioText": "طَبَقًا" },
+        { "arabic": "عِنَبًا", "latin": "'inaban", "audioText": "عِنَبًا" },
+        { "arabic": "قَسَمًا", "latin": "qasaman", "audioText": "قَسَمًا" }
+      ],
+      [
+        { "arabic": "كُفُوًا", "latin": "kufuwan", "audioText": "كُفُوًا" },
+        { "arabic": "لُبَدًا", "latin": "lubadan", "audioText": "لُبَدًا" },
+        { "arabic": "مَثَلًا", "latin": "matsalan", "audioText": "مَثَلًا" }
+      ],
+      [
+        { "arabic": "نَظَرًا", "latin": "nazharan", "audioText": "نَظَرًا" },
+        { "arabic": "وَسَطًا", "latin": "wasathan", "audioText": "وَسَطًا" },
+        { "arabic": "وَلَدًا", "latin": "waladan", "audioText": "وَلَدًا" }
+      ]
+    ]
+  },
+  {
+    "id": "madaniyyah-06-02",
+    "lesson": 6,
+    "pageNumber": 2,
+    "title": "Tanwin Kasratain (Bunyi In)",
+    "pokokBahasan": "Kasratain adalah dua baris di bawah huruf terakhir kata, berbunyi 'in' dengan tegas.",
+    "rows": [
+      [
+        { "arabic": "بٍ", "latin": "bin", "audioText": "بٍ" },
+        { "arabic": "تٍ", "latin": "tin", "audioText": "تٍ" },
+        { "arabic": "مٍ", "latin": "min", "audioText": "مٍ" }
+      ],
+      [
+        { "arabic": "أَحَدٍ", "latin": "ahadin", "audioText": "أَحَدٍ" },
+        { "arabic": "بَرَرَةٍ", "latin": "bararatin", "audioText": "بَرَرَةٍ" },
+        { "arabic": "رَقَبَةٍ", "latin": "raqabatin", "audioText": "رَقَبَةٍ" }
+      ],
+      [
+        { "arabic": "سُرُرٍ", "latin": "sururin", "audioText": "سُرُرٍ" },
+        { "arabic": "سَفَرَةٍ", "latin": "safaratin", "audioText": "سَفَرَةٍ" },
+        { "arabic": "طَبَقٍ", "latin": "thabaqin", "audioText": "طَبَقٍ" }
+      ],
+      [
+        { "arabic": "عَلَقٍ", "latin": "'alaqin", "audioText": "عَلَقٍ" },
+        { "arabic": "عَمَدٍ", "latin": "'amadin", "audioText": "عَمَدٍ" },
+        { "arabic": "كَبَدٍ", "latin": "kabadin", "audioText": "كَبَدٍ" }
+      ],
+      [
+        { "arabic": "لُمَزَةٍ", "latin": "lumazatin", "audioText": "لُمَزَةٍ" },
+        { "arabic": "لَهَبٍ", "latin": "lahabin", "audioText": "لَهَبٍ" },
+        { "arabic": "مَسَدٍ", "latin": "masadin", "audioText": "مَسَدٍ" }
+      ],
+      [
+        { "arabic": "مَلِكٍ", "latin": "malikin", "audioText": "مَلِكٍ" },
+        { "arabic": "هُمَزَةٍ", "latin": "humazatin", "audioText": "هُمَزَةٍ" },
+        { "arabic": "قَدَرٍ", "latin": "qadarin", "audioText": "قَدَرٍ" }
+      ]
+    ]
+  },
+  {
+    "id": "madaniyyah-06-03",
+    "lesson": 6,
+    "pageNumber": 3,
+    "title": "Tanwin Dhammatain (Bunyi Un)",
+    "pokokBahasan": "Dhammatain adalah dua dhammah di akhir kata, berbunyi 'un'. Bulatkan bibir lalu akhiri dengan 'n'.",
+    "rows": [
+      [
+        { "arabic": "بٌ", "latin": "bun", "audioText": "بٌ" },
+        { "arabic": "تٌ", "latin": "tun", "audioText": "تٌ" },
+        { "arabic": "مٌ", "latin": "mun", "audioText": "مٌ" }
+      ],
+      [
+        { "arabic": "أَحَدٌ", "latin": "ahadun", "audioText": "أَحَدٌ" },
+        { "arabic": "أَجَلٌ", "latin": "ajalun", "audioText": "أَجَلٌ" },
+        { "arabic": "بَلَدٌ", "latin": "baladun", "audioText": "بَلَدٌ" }
+      ],
+      [
+        { "arabic": "حَرَجٌ", "latin": "harajun", "audioText": "حَرَجٌ" },
+        { "arabic": "حَسَنٌ", "latin": "hasanun", "audioText": "حَسَنٌ" },
+        { "arabic": "صَمَدٌ", "latin": "shamadun", "audioText": "صَمَدٌ" }
+      ],
+      [
+        { "arabic": "غَبَرَةٌ", "latin": "ghabaratun", "audioText": "غَبَرَةٌ" },
+        { "arabic": "قَتَرَةٌ", "latin": "qataratun", "audioText": "قَتَرَةٌ" },
+        { "arabic": "قَسَمٌ", "latin": "qasamun", "audioText": "قَسَمٌ" }
+      ],
+      [
+        { "arabic": "كُتُبٌ", "latin": "kutubun", "audioText": "كُتُبٌ" },
+        { "arabic": "مَرَضٌ", "latin": "maradhun", "audioText": "مَرَضٌ" },
+        { "arabic": "مَلِكٌ", "latin": "malikun", "audioText": "مَلِكٌ" }
+      ],
+      [
+        { "arabic": "نُزُلٌ", "latin": "nuzulun", "audioText": "نُزُلٌ" },
+        { "arabic": "وَلَدٌ", "latin": "waladun", "audioText": "وَلَدٌ" },
+        { "arabic": "قَلَمٌ", "latin": "qalamun", "audioText": "قَلَمٌ" }
+      ]
+    ]
+  },
+  {
+    "id": "madaniyyah-07-01",
+    "lesson": 7,
+    "pageNumber": 1,
+    "title": "Mad Alif & Alif Kecil (Panjang A)",
+    "pokokBahasan": "Alif sesudah fathah dan alif kecil (ٰ) dibaca panjang 2 harakat (satu ayunan suara yang tenang).",
+    "rows": [
+      [
+        { "arabic": "بَا", "latin": "baa", "audioText": "بَا" },
+        { "arabic": "تَا", "latin": "taa", "audioText": "تَا" },
+        { "arabic": "قَالَ", "latin": "qaala", "audioText": "قَالَ" }
+      ],
+      [
+        { "arabic": "كَانَ", "latin": "kaana", "audioText": "كَانَ" },
+        { "arabic": "نَارٌ", "latin": "naarun", "audioText": "نَارٌ" },
+        { "arabic": "بَابٌ", "latin": "baabun", "audioText": "بَابٌ" }
+      ],
+      [
+        { "arabic": "سَلَامٌ", "latin": "salaamun", "audioText": "سَلَامٌ" },
+        { "arabic": "تُرَابًا", "latin": "turaaban", "audioText": "تُرَابًا" },
+        { "arabic": "حِسَابًا", "latin": "hisaaban", "audioText": "حِسَابًا" }
+      ],
+      [
+        { "arabic": "مٰلِكِ", "latin": "maaliki", "audioText": "مَالِكِ" },
+        { "arabic": "كِتٰبٌ", "latin": "kitaabun", "audioText": "كِتَابٌ" },
+        { "arabic": "هٰذَا", "latin": "haadzaa", "audioText": "هَاذَا" }
+      ],
+      [
+        { "arabic": "ذٰلِكَ", "latin": "dzaalika", "audioText": "ذَالِكَ" },
+        { "arabic": "إِلٰهٌ", "latin": "ilaahun", "audioText": "إِلَاهٌ" },
+        { "arabic": "رَحْمٰنِ", "latin": "rahmaani", "audioText": "رَحْمَانِ" }
+      ],
+      [
+        { "arabic": "سَمٰوٰتٍ", "latin": "samaawaatin", "audioText": "سَمَاوَاتٍ" },
+        { "arabic": "صَلٰوةٌ", "latin": "shalaatun", "audioText": "صَلَاةٌ" },
+        { "arabic": "زَكٰوةٌ", "latin": "zakaatun", "audioText": "زَكَاةٌ" }
+      ]
+    ]
+  },
+  {
+    "id": "madaniyyah-07-02",
+    "lesson": 7,
+    "pageNumber": 2,
+    "title": "Mad Ya & Ya Kecil (Panjang I)",
+    "pokokBahasan": "Ya sukun sesudah kasrah dan ya kecil (ۦ) dibaca panjang 'ii' selama 2 harakat.",
+    "rows": [
+      [
+        { "arabic": "بِيْ", "latin": "bii", "audioText": "بِيْ" },
+        { "arabic": "فِيْ", "latin": "fii", "audioText": "فِيْ" },
+        { "arabic": "دِيْنِ", "latin": "diini", "audioText": "دِيْنِ" }
+      ],
+      [
+        { "arabic": "سَبِيْلٍ", "latin": "sabiilin", "audioText": "سَبِيْلٍ" },
+        { "arabic": "عَلِيْمٌ", "latin": "'aliimun", "audioText": "عَلِيْمٌ" },
+        { "arabic": "كَرِيْمٌ", "latin": "kariimun", "audioText": "كَرِيْمٌ" }
+      ],
+      [
+        { "arabic": "رَحِيْمٌ", "latin": "rahiimun", "audioText": "رَحِيْمٌ" },
+        { "arabic": "حَكِيْمٌ", "latin": "hakiimun", "audioText": "حَكِيْمٌ" },
+        { "arabic": "سَمِيْعٌ", "latin": "samii'un", "audioText": "سَمِيْعٌ" }
+      ],
+      [
+        { "arabic": "بَصِيْرٌ", "latin": "bashiirun", "audioText": "بَصِيْرٌ" },
+        { "arabic": "قَدِيْرٌ", "latin": "qadiirun", "audioText": "قَدِيْرٌ" },
+        { "arabic": "عَظِيْمٌ", "latin": "'azhiimun", "audioText": "عَظِيْمٌ" }
+      ],
+      [
+        { "arabic": "بِهِۦ", "latin": "bihii", "audioText": "بِهِيْ" },
+        { "arabic": "فِيْهِۦ", "latin": "fiihii", "audioText": "فِيْهِيْ" },
+        { "arabic": "رَبِّهِۦ", "latin": "rabbihii", "audioText": "رَبِّهِيْ" }
+      ],
+      [
+        { "arabic": "كِتٰبِهِۦ", "latin": "kitaabihii", "audioText": "كِتَابِهِيْ" },
+        { "arabic": "رَسُوْلِهِۦ", "latin": "rasuulihii", "audioText": "رَسُوْلِهِيْ" },
+        { "arabic": "إِيْلٰفِهِمْ", "latin": "iilaafihim", "audioText": "إِيْلَافِهِمْ" }
+      ]
+    ]
+  },
+  {
+    "id": "madaniyyah-07-03",
+    "lesson": 7,
+    "pageNumber": 3,
+    "title": "Mad Wawu & Wawu Kecil (Panjang U)",
+    "pokokBahasan": "Wawu sukun sesudah dhammah dan wawu kecil (ۥ) dibaca panjang 'uu' selama 2 harakat.",
+    "rows": [
+      [
+        { "arabic": "بُوْ", "latin": "buu", "audioText": "بُوْ" },
+        { "arabic": "نُوْ", "latin": "nuu", "audioText": "نُوْ" },
+        { "arabic": "نُوْرٌ", "latin": "nuurun", "audioText": "نُوْرٌ" }
+      ],
+      [
+        { "arabic": "سُوْرَةٌ", "latin": "suuratun", "audioText": "سُوْرَةٌ" },
+        { "arabic": "رَسُوْلٌ", "latin": "rasuulun", "audioText": "رَسُوْلٌ" },
+        { "arabic": "غَفُوْرٌ", "latin": "ghafuurun", "audioText": "غَفُوْرٌ" }
+      ],
+      [
+        { "arabic": "شَكُوْرٌ", "latin": "syakuurun", "audioText": "شَكُوْرٌ" },
+        { "arabic": "يَقُوْلُ", "latin": "yaquulu", "audioText": "يَقُوْلُ" },
+        { "arabic": "قُلُوْبٌ", "latin": "quluubun", "audioText": "قُلُوْبٌ" }
+      ],
+      [
+        { "arabic": "صُدُوْرِ", "latin": "shuduuri", "audioText": "صُدُوْرِ" },
+        { "arabic": "وُجُوْهٌ", "latin": "wujuuhun", "audioText": "وُجُوْهٌ" },
+        { "arabic": "خُلُوْدٌ", "latin": "khuluudun", "audioText": "خُلُوْدٌ" }
+      ],
+      [
+        { "arabic": "لَهُۥ", "latin": "lahuu", "audioText": "لَهُوْ" },
+        { "arabic": "رَبُّهُۥ", "latin": "rabbuhuu", "audioText": "رَبُّهُوْ" },
+        { "arabic": "مَالُهُۥ", "latin": "maaluhuu", "audioText": "مَالُهُوْ" }
+      ],
+      [
+        { "arabic": "كِتٰبُهُۥ", "latin": "kitaabuhuu", "audioText": "كِتَابُهُوْ" },
+        { "arabic": "دِيْنُهُۥ", "latin": "diinuhuu", "audioText": "دِيْنُهُوْ" },
+        { "arabic": "وَلَدُهُۥ", "latin": "waladuhuu", "audioText": "وَلَدُهُوْ" }
+      ]
+    ]
+  },
+  {
+    "id": "madaniyyah-08-01",
+    "lesson": 8,
+    "pageNumber": 1,
+    "title": "Sukun dalam Kata Al-Qur'an",
+    "pokokBahasan": "Huruf bertanda sukun dibaca mati bersambung dengan huruf sebelumnya. Pantulkan ringan hanya pada huruf qalqalah (ب ج د ط ق).",
+    "rows": [
+      [
+        { "arabic": "أَبْ", "latin": "ab", "audioText": "أَبْ" },
+        { "arabic": "أَجْ", "latin": "aj", "audioText": "أَجْ" },
+        { "arabic": "أَدْ", "latin": "ad", "audioText": "أَدْ" }
+      ],
+      [
+        { "arabic": "أَطْ", "latin": "ath", "audioText": "أَطْ" },
+        { "arabic": "أَقْ", "latin": "aq", "audioText": "أَقْ" },
+        { "arabic": "مِنْ", "latin": "min", "audioText": "مِنْ" }
+      ],
+      [
+        { "arabic": "عَنْ", "latin": "'an", "audioText": "عَنْ" },
+        { "arabic": "لَمْ", "latin": "lam", "audioText": "لَمْ" },
+        { "arabic": "قَدْ", "latin": "qad", "audioText": "قَدْ" }
+      ],
+      [
+        { "arabic": "بَلْ", "latin": "bal", "audioText": "بَلْ" },
+        { "arabic": "هَلْ", "latin": "hal", "audioText": "هَلْ" },
+        { "arabic": "أَرْسَلَ", "latin": "arsala", "audioText": "أَرْسَلَ" }
+      ],
+      [
+        { "arabic": "أَنْزَلَ", "latin": "anzala", "audioText": "أَنْزَلَ" },
+        { "arabic": "أَفْلَحَ", "latin": "aflaha", "audioText": "أَفْلَحَ" },
+        { "arabic": "أَنْعَمْتَ", "latin": "an'amta", "audioText": "أَنْعَمْتَ" }
+      ],
+      [
+        { "arabic": "يَعْلَمُوْنَ", "latin": "ya'lamuuna", "audioText": "يَعْلَمُوْنَ" },
+        { "arabic": "مُسْلِمُوْنَ", "latin": "muslimuuna", "audioText": "مُسْلِمُوْنَ" },
+        { "arabic": "مُؤْمِنُوْنَ", "latin": "mu'minuuna", "audioText": "مُؤْمِنُوْنَ" }
+      ]
+    ]
+  },
+  {
+    "id": "madaniyyah-08-02",
+    "lesson": 8,
+    "pageNumber": 2,
+    "title": "Huruf Lin (Wawu & Ya Sukun setelah Fathah)",
+    "pokokBahasan": "Huruf lin dibaca lembut mengalir: fathah bertemu wawu sukun berbunyi 'au', fathah bertemu ya sukun berbunyi 'ai'.",
+    "rows": [
+      [
+        { "arabic": "أَوْ", "latin": "au", "audioText": "أَوْ" },
+        { "arabic": "بَوْ", "latin": "bau", "audioText": "بَوْ" },
+        { "arabic": "قَوْ", "latin": "qau", "audioText": "قَوْ" }
+      ],
+      [
+        { "arabic": "أَيْ", "latin": "ai", "audioText": "أَيْ" },
+        { "arabic": "بَيْ", "latin": "bai", "audioText": "بَيْ" },
+        { "arabic": "عَيْ", "latin": "'ai", "audioText": "عَيْ" }
+      ],
+      [
+        { "arabic": "خَوْفٍ", "latin": "khaufin", "audioText": "خَوْفٍ" },
+        { "arabic": "قَوْمٌ", "latin": "qaumun", "audioText": "قَوْمٌ" },
+        { "arabic": "يَوْمِ", "latin": "yaumi", "audioText": "يَوْمِ" }
+      ],
+      [
+        { "arabic": "بَيْتٍ", "latin": "baitin", "audioText": "بَيْتٍ" },
+        { "arabic": "خَيْرٌ", "latin": "khairun", "audioText": "خَيْرٌ" },
+        { "arabic": "لَيْلٍ", "latin": "lailin", "audioText": "لَيْلٍ" }
+      ],
+      [
+        { "arabic": "قُرَيْشٍ", "latin": "quraisyin", "audioText": "قُرَيْشٍ" },
+        { "arabic": "صَيْفٍ", "latin": "shaifin", "audioText": "صَيْفٍ" },
+        { "arabic": "غَيْرِ", "latin": "ghairi", "audioText": "غَيْرِ" }
+      ],
+      [
+        { "arabic": "كَيْدًا", "latin": "kaidan", "audioText": "كَيْدًا" },
+        { "arabic": "شَيْئًا", "latin": "syai-an", "audioText": "شَيْئًا" },
+        { "arabic": "زَوْجَيْنِ", "latin": "zaujaini", "audioText": "زَوْجَيْنِ" }
+      ]
+    ]
+  },
+  {
+    "id": "madaniyyah-09-01",
+    "lesson": 9,
+    "pageNumber": 1,
+    "title": "Alif Lam Qamariyah (Lam Dibaca Jelas)",
+    "pokokBahasan": "Pada Alif Lam Qamariyah, huruf Lam bertanda sukun dan dibaca jelas 'al-' tanpa memantul.",
+    "rows": [
+      [
+        { "arabic": "الْأَرْضِ", "latin": "al-ardhi", "audioText": "الْأَرْضِ" },
+        { "arabic": "الْبَيْتِ", "latin": "al-baiti", "audioText": "الْبَيْتِ" },
+        { "arabic": "الْجَنَّةِ", "latin": "al-jannati", "audioText": "الْجَنَّةِ" }
+      ],
+      [
+        { "arabic": "الْحَمْدُ", "latin": "al-hamdu", "audioText": "الْحَمْدُ" },
+        { "arabic": "الْخَيْرِ", "latin": "al-khairi", "audioText": "الْخَيْرِ" },
+        { "arabic": "الْعَالَمِيْنَ", "latin": "al-'aalamiina", "audioText": "الْعَالَمِيْنَ" }
+      ],
+      [
+        { "arabic": "الْغَفُوْرُ", "latin": "al-ghafuuru", "audioText": "الْغَفُوْرُ" },
+        { "arabic": "الْفَلَقِ", "latin": "al-falaqi", "audioText": "الْفَلَقِ" },
+        { "arabic": "الْقَمَرُ", "latin": "al-qamaru", "audioText": "الْقَمَرُ" }
+      ],
+      [
+        { "arabic": "الْكَوْثَرَ", "latin": "al-kautsara", "audioText": "الْكَوْثَرَ" },
+        { "arabic": "الْمَلِكُ", "latin": "al-maliku", "audioText": "الْمَلِكُ" },
+        { "arabic": "الْوَتْرِ", "latin": "al-watri", "audioText": "الْوَتْرِ" }
+      ],
+      [
+        { "arabic": "الْهُدٰى", "latin": "al-hudaa", "audioText": "الْهُدَى" },
+        { "arabic": "الْيَوْمِ", "latin": "al-yaumi", "audioText": "الْيَوْمِ" },
+        { "arabic": "الْكِتَابُ", "latin": "al-kitaabu", "audioText": "الْكِتَابُ" }
+      ],
+      [
+        { "arabic": "الْعَصْرِ", "latin": "al-'ashri", "audioText": "الْعَصْرِ" },
+        { "arabic": "الْفَجْرِ", "latin": "al-fajri", "audioText": "الْفَجْرِ" },
+        { "arabic": "الْمُسْتَقِيْمَ", "latin": "al-mustaqiima", "audioText": "الْمُسْتَقِيْمَ" }
+      ]
+    ]
+  },
+  {
+    "id": "madaniyyah-09-02",
+    "lesson": 9,
+    "pageNumber": 2,
+    "title": "Alif Lam Syamsiyah (Lam Dilebur)",
+    "pokokBahasan": "Pada Alif Lam Syamsiyah, huruf Lam tidak berharakat dan langsung masuk ke huruf bertasydid sesudahnya.",
+    "rows": [
+      [
+        { "arabic": "التِّيْنِ", "latin": "at-tiini", "audioText": "التِّيْنِ" },
+        { "arabic": "الثَّاقِبُ", "latin": "ats-tsaaqibu", "audioText": "الثَّاقِبُ" },
+        { "arabic": "الدِّيْنِ", "latin": "ad-diini", "audioText": "الدِّيْنِ" }
+      ],
+      [
+        { "arabic": "الذِّكْرِ", "latin": "adz-dzikri", "audioText": "الذِّكْرِ" },
+        { "arabic": "الرَّحْمٰنِ", "latin": "ar-rahmaani", "audioText": "الرَّحْمَانِ" },
+        { "arabic": "الرَّحِيْمِ", "latin": "ar-rahiimi", "audioText": "الرَّحِيْمِ" }
+      ],
+      [
+        { "arabic": "الزَّيْتُوْنِ", "latin": "az-zaituuni", "audioText": "الزَّيْتُوْنِ" },
+        { "arabic": "السَّمَاءِ", "latin": "as-samaa-i", "audioText": "السَّمَاءِ" },
+        { "arabic": "الشَّمْسِ", "latin": "asy-syamsi", "audioText": "الشَّمْسِ" }
+      ],
+      [
+        { "arabic": "الصِّرَاطَ", "latin": "ash-shiraatha", "audioText": "الصِّرَاطَ" },
+        { "arabic": "الضُّحٰى", "latin": "adh-dhuhaa", "audioText": "الضُّحَى" },
+        { "arabic": "الطَّارِقُ", "latin": "ath-thaariqu", "audioText": "الطَّارِقُ" }
+      ],
+      [
+        { "arabic": "الظَّالِمِيْنَ", "latin": "azh-zhaalimiina", "audioText": "الظَّالِمِيْنَ" },
+        { "arabic": "اللَّيْلِ", "latin": "al-laili", "audioText": "اللَّيْلِ" },
+        { "arabic": "النَّاسِ", "latin": "an-naasi", "audioText": "النَّاسِ" }
+      ],
+      [
+        { "arabic": "النَّهَارِ", "latin": "an-nahaari", "audioText": "النَّهَارِ" },
+        { "arabic": "الصَّمَدُ", "latin": "ash-shamadu", "audioText": "الصَّمَدُ" },
+        { "arabic": "النَّعِيْمِ", "latin": "an-na'iimi", "audioText": "النَّعِيْمِ" }
+      ]
+    ]
+  },
+  {
+    "id": "madaniyyah-10-01",
+    "lesson": 10,
+    "pageNumber": 1,
+    "title": "Tasydid Dasar (Huruf Ganda)",
+    "pokokBahasan": "Huruf bertasydid terdiri dari dua huruf sama: pertama sukun lalu langsung berharakat. Tekan dengan mantap.",
+    "rows": [
+      [
+        { "arabic": "أَبَّ", "latin": "abba", "audioText": "أَبَّ" },
+        { "arabic": "أَبِّ", "latin": "abbi", "audioText": "أَبِّ" },
+        { "arabic": "أَبُّ", "latin": "abbu", "audioText": "أَبُّ" }
+      ],
+      [
+        { "arabic": "تَبَّ", "latin": "tabba", "audioText": "تَبَّ" },
+        { "arabic": "حَقَّ", "latin": "haqqa", "audioText": "حَقَّ" },
+        { "arabic": "رَبِّ", "latin": "rabbi", "audioText": "رَبِّ" }
+      ],
+      [
+        { "arabic": "شَرِّ", "latin": "syarri", "audioText": "شَرِّ" },
+        { "arabic": "كُلُّ", "latin": "kullu", "audioText": "كُلُّ" },
+        { "arabic": "عَلَّمَ", "latin": "'allama", "audioText": "عَلَّمَ" }
+      ],
+      [
+        { "arabic": "قَدَّمَ", "latin": "qaddama", "audioText": "قَدَّمَ" },
+        { "arabic": "نَزَّلَ", "latin": "nazzala", "audioText": "نَزَّلَ" },
+        { "arabic": "سَبِّحْ", "latin": "sabbih", "audioText": "سَبِّحْ" }
+      ],
+      [
+        { "arabic": "فَصَلِّ", "latin": "fashalli", "audioText": "فَصَلِّ" },
+        { "arabic": "إِيَّاكَ", "latin": "iyyaaka", "audioText": "إِيَّاكَ" },
+        { "arabic": "قُوَّةٍ", "latin": "quwwatin", "audioText": "قُوَّةٍ" }
+      ],
+      [
+        { "arabic": "ذَرَّةٍ", "latin": "dzarratin", "audioText": "ذَرَّةٍ" },
+        { "arabic": "عَدُوٌّ", "latin": "'aduwwun", "audioText": "عَدُوٌّ" },
+        { "arabic": "نَبِيٌّ", "latin": "nabiyyun", "audioText": "نَبِيٌّ" }
+      ]
+    ]
+  },
+  {
+    "id": "madaniyyah-10-02",
+    "lesson": 10,
+    "pageNumber": 2,
+    "title": "Tasydid dengan Sukun & Mad Lazim",
+    "pokokBahasan": "Latih tasydid bertemu sukun, dua tasydid berurutan, dan mad 6 harakat sebelum tasydid.",
+    "rows": [
+      [
+        { "arabic": "أُحِلَّتْ", "latin": "uhillat", "audioText": "أُحِلَّتْ" },
+        { "arabic": "تَبَّتْ", "latin": "tabbat", "audioText": "تَبَّتْ" },
+        { "arabic": "خَفَّتْ", "latin": "khaffat", "audioText": "خَفَّتْ" }
+      ],
+      [
+        { "arabic": "دُكَّتْ", "latin": "dukkat", "audioText": "دُكَّتْ" },
+        { "arabic": "سُجِّرَتْ", "latin": "sujjirat", "audioText": "سُجِّرَتْ" },
+        { "arabic": "كُوِّرَتْ", "latin": "kuwwirat", "audioText": "كُوِّرَتْ" }
+      ],
+      [
+        { "arabic": "مُطَهَّرَةٍ", "latin": "muthahharatin", "audioText": "مُطَهَّرَةٍ" },
+        { "arabic": "مُكَرَّمَةٍ", "latin": "mukarramatin", "audioText": "مُكَرَّمَةٍ" },
+        { "arabic": "الْمُتَّقِيْنَ", "latin": "al-muttaqiina", "audioText": "الْمُتَّقِيْنَ" }
+      ],
+      [
+        { "arabic": "عِلِّيِّيْنَ", "latin": "'illiyyiina", "audioText": "عِلِّيِّيْنَ" },
+        { "arabic": "الْمُزَّمِّلُ", "latin": "al-muzzammilu", "audioText": "الْمُزَّمِّلُ" },
+        { "arabic": "الْمُدَّثِّرُ", "latin": "al-muddatstsiru", "audioText": "الْمُدَّثِّرُ" }
+      ],
+      [
+        { "arabic": "الضَّالِّيْنَ", "latin": "adh-dhaaaalliina", "audioText": "الضَّالِّيْنَ" },
+        { "arabic": "الْحَاقَّةُ", "latin": "al-haaaqqatu", "audioText": "الْحَاقَّةُ" },
+        { "arabic": "الطَّامَّةُ", "latin": "ath-thaaammatu", "audioText": "الطَّامَّةُ" }
+      ],
+      [
+        { "arabic": "الصَّاخَّةُ", "latin": "ash-shaaakhkhatu", "audioText": "الصَّاخَّةُ" },
+        { "arabic": "دَابَّةٍ", "latin": "daaaabbatin", "audioText": "دَابَّةٍ" },
+        { "arabic": "كَافَّةً", "latin": "kaaaaffatan", "audioText": "كَافَّةً" }
+      ]
+    ]
+  },
+  {
+    "id": "madaniyyah-11-01",
+    "lesson": 11,
+    "pageNumber": 1,
+    "title": "Dasar Tajwid: Ghunnah, Izhar & Iqlab",
+    "pokokBahasan": "Tahan dengung 2 harakat pada نّ dan مّ (Ghunnah), baca jelas pada Izhar Halqi, dan ubah ke bunyi Mim dengung pada Iqlab (bertemu ب).",
+    "rows": [
+      [
+        { "arabic": "إِنَّ", "latin": "inna", "audioText": "إِنَّ" },
+        { "arabic": "ثُمَّ", "latin": "tsumma", "audioText": "ثُمَّ" },
+        { "arabic": "عَمَّ", "latin": "'amma", "audioText": "عَمَّ" }
+      ],
+      [
+        { "arabic": "إِنَّا", "latin": "innaa", "audioText": "إِنَّا" },
+        { "arabic": "لَمَّا", "latin": "lammaa", "audioText": "لَمَّا" },
+        { "arabic": "مِمَّا", "latin": "mimmaa", "audioText": "مِمَّا" }
+      ],
+      [
+        { "arabic": "مِنْ خَوْفٍ", "latin": "min khaufin", "audioText": "مِنْ خَوْفٍ" },
+        { "arabic": "مِنْ عِلْمٍ", "latin": "min 'ilmin", "audioText": "مِنْ عِلْمٍ" },
+        { "arabic": "مِنْ غَيْرِ", "latin": "min ghairi", "audioText": "مِنْ غَيْرِ" }
+      ],
+      [
+        { "arabic": "مِنْ حَكِيْمٍ", "latin": "min hakiimin", "audioText": "مِنْ حَكِيْمٍ" },
+        { "arabic": "عَلِيْمٌ حَكِيْمٌ", "latin": "'aliimun hakiimun", "audioText": "عَلِيْمٌ حَكِيْمٌ" },
+        { "arabic": "سَمِيْعٌ عَلِيْمٌ", "latin": "samii'un 'aliimun", "audioText": "سَمِيْعٌ عَلِيْمٌ" }
+      ],
+      [
+        { "arabic": "مِنْ بَعْدِ", "latin": "mim ba'di", "audioText": "مِنْ بَعْدِ" },
+        { "arabic": "أَنْبِئْهُمْ", "latin": "ambi'hum", "audioText": "أَنْبِئْهُمْ" },
+        { "arabic": "سَمِيْعٌ بَصِيْرٌ", "latin": "samii'um bashiirun", "audioText": "سَمِيْعٌ بَصِيْرٌ" }
+      ],
+      [
+        { "arabic": "كِرَامٍ بَرَرَةٍ", "latin": "kiraamim bararatin", "audioText": "كِرَامٍ بَرَرَةٍ" },
+        { "arabic": "مِنْ بَيْنِ", "latin": "mim baini", "audioText": "مِنْ بَيْنِ" },
+        { "arabic": "عَلِيْمٌ بِذَاتِ", "latin": "'aliimum bidzaati", "audioText": "عَلِيْمٌ بِذَاتِ" }
+      ]
+    ]
+  },
+  {
+    "id": "madaniyyah-11-02",
+    "lesson": 11,
+    "pageNumber": 2,
+    "title": "Dasar Tajwid: Idgham & Ikhfa",
+    "pokokBahasan": "Masukkan bunyi nun mati/tanwin pada Idgham (dengan dengung pada ي ن م و, tanpa dengung pada ل ر), dan samarkan dengan dengung pada Ikhfa.",
+    "rows": [
+      [
+        { "arabic": "مَنْ يَعْمَلْ", "latin": "may-ya'mal", "audioText": "مَنْ يَعْمَلْ" },
+        { "arabic": "مِنْ وَاقٍ", "latin": "miw-waaqin", "audioText": "مِنْ وَاقٍ" },
+        { "arabic": "مِنْ نِعْمَةٍ", "latin": "min-ni'matin", "audioText": "مِنْ نِعْمَةٍ" }
+      ],
+      [
+        { "arabic": "مِنْ مَاءٍ", "latin": "mim-maa-in", "audioText": "مِنْ مَاءٍ" },
+        { "arabic": "مِنْ رَبِّهِمْ", "latin": "mir-rabbihim", "audioText": "مِنْ رَبِّهِمْ" },
+        { "arabic": "مِنْ لَدُنْهُ", "latin": "mil-ladunhu", "audioText": "مِنْ لَدُنْهُ" }
+      ],
+      [
+        { "arabic": "غَفُوْرٌ رَحِيْمٌ", "latin": "ghafuurur-rahiimun", "audioText": "غَفُوْرٌ رَحِيْمٌ" },
+        { "arabic": "هُدًى لِلْمُتَّقِيْنَ", "latin": "hudal-lil-muttaqiina", "audioText": "هُدًى لِلْمُتَّقِيْنَ" }
+      ],
+      [
+        { "arabic": "مِنْ شَرِّ", "latin": "ming syarri", "audioText": "مِنْ شَرِّ" },
+        { "arabic": "مِنْ قَبْلِ", "latin": "ming qabli", "audioText": "مِنْ قَبْلِ" },
+        { "arabic": "مِنْ تَحْتِهَا", "latin": "ming tahtihaa", "audioText": "مِنْ تَحْتِهَا" }
+      ],
+      [
+        { "arabic": "مِنْ دُوْنِ", "latin": "ming duuni", "audioText": "مِنْ دُوْنِ" },
+        { "arabic": "إِنْسَانٍ", "latin": "ingsaanin", "audioText": "إِنْسَانٍ" },
+        { "arabic": "أَنْزَلْنَاهُ", "latin": "angzalnaahu", "audioText": "أَنْزَلْنَاهُ" }
+      ],
+      [
+        { "arabic": "عِنْدَ رَبِّهِمْ", "latin": "'ingda rabbihim", "audioText": "عِنْدَ رَبِّهِمْ" },
+        { "arabic": "كُنْتُمْ", "latin": "kungtum", "audioText": "كُنْتُمْ" },
+        { "arabic": "فَانْصَبْ", "latin": "fangshab", "audioText": "فَانْصَبْ" }
+      ]
+    ]
+  },
+  {
+    "id": "madaniyyah-12-01",
+    "lesson": 12,
+    "pageNumber": 1,
+    "title": "Cara Berhenti (Waqaf)",
+    "pokokBahasan": "Saat berhenti di akhir kata: harakat akhir disukunkan, ta marbuthah (ة) berubah menjadi bunyi 'h', dan fathatain (ـًا) dibaca panjang 'aa' (2 harakat).",
+    "rows": [
+      [
+        { "arabic": "أَحَدٌ", "latin": "ahad", "audioText": "أَحَدْ" },
+        { "arabic": "الْفَلَقِ", "latin": "al-falaq", "audioText": "الْفَلَقْ" },
+        { "arabic": "الصَّمَدُ", "latin": "ash-shamad", "audioText": "الصَّمَدْ" }
+      ],
+      [
+        { "arabic": "الْعَالَمِيْنَ", "latin": "al-'aalamiin", "audioText": "الْعَالَمِيْنْ" },
+        { "arabic": "الرَّحِيْمِ", "latin": "ar-rahiim", "audioText": "الرَّحِيْمْ" },
+        { "arabic": "الْمُسْتَقِيْمَ", "latin": "al-mustaqiim", "audioText": "الْمُسْتَقِيْمْ" }
+      ],
+      [
+        { "arabic": "الْقَارِعَةُ", "latin": "al-qaari'ah", "audioText": "الْقَارِعَهْ" },
+        { "arabic": "رَاضِيَةٍ", "latin": "raadhiyah", "audioText": "رَاضِيَهْ" },
+        { "arabic": "حَامِيَةٌ", "latin": "haamiyah", "audioText": "حَامِيَهْ" }
+      ],
+      [
+        { "arabic": "الْحُطَمَةِ", "latin": "al-huthamah", "audioText": "الْحُطَمَهْ" },
+        { "arabic": "أَفْوَاجًا", "latin": "afwaajaa", "audioText": "أَفْوَاجَا" },
+        { "arabic": "تَوَّابًا", "latin": "tawwaabaa", "audioText": "تَوَّابَا" }
+      ],
+      [
+        { "arabic": "عَلِيْمًا", "latin": "'aliimaa", "audioText": "عَلِيْمَا" },
+        { "arabic": "حَكِيْمًا", "latin": "hakiimaa", "audioText": "حَكِيْمَا" },
+        { "arabic": "كَرِيْمًا", "latin": "kariimaa", "audioText": "كَرِيْمَا" }
+      ]
+    ]
+  },
+  {
+    "id": "madaniyyah-12-02",
+    "lesson": 12,
+    "pageNumber": 2,
+    "title": "Hamzah Washal (Awal Kata & Sambung)",
+    "pokokBahasan": "Hamzah washal dibaca saat memulai kata, dan gugur (tidak dibaca) ketika disambung dengan huruf sebelumnya.",
+    "rows": [
+      [
+        { "arabic": "اِغْفِرْ", "latin": "ighfir", "audioText": "اِغْفِرْ" },
+        { "arabic": "اِهْدِنَا", "latin": "ihdinaa", "audioText": "اِهْدِنَا" },
+        { "arabic": "اُدْعُ", "latin": "ud'u", "audioText": "اُدْعُ" }
+      ],
+      [
+        { "arabic": "اُنْظُرْ", "latin": "unzhur", "audioText": "اُنْظُرْ" },
+        { "arabic": "اِسْتَغْفِرْ", "latin": "istaghfir", "audioText": "اِسْتَغْفِرْ" },
+        { "arabic": "اِتَّقُوْا", "latin": "ittaquu", "audioText": "اِتَّقُوْا" }
+      ],
+      [
+        { "arabic": "بِسْمِ اللهِ", "latin": "bismillaahi", "audioText": "بِسْمِ اللهِ" },
+        { "arabic": "وَاذْكُرْ", "latin": "wadzkur", "audioText": "وَاذْكُرْ" },
+        { "arabic": "وَاصْبِرْ", "latin": "washbir", "audioText": "وَاصْبِرْ" }
+      ],
+      [
+        { "arabic": "وَاشْكُرْ", "latin": "wasykur", "audioText": "وَاشْكُرْ" },
+        { "arabic": "فَاسْتَقِمْ", "latin": "fastaqim", "audioText": "فَاسْتَقِمْ" },
+        { "arabic": "فَادْخُلِيْ", "latin": "fadkhulii", "audioText": "فَادْخُلِيْ" }
+      ],
+      [
+        { "arabic": "وَانْحَرْ", "latin": "wanhar", "audioText": "وَانْحَرْ" },
+        { "arabic": "وَالْعَصْرِ", "latin": "wal-'ashri", "audioText": "وَالْعَصْرِ" },
+        { "arabic": "وَالْفَجْرِ", "latin": "wal-fajri", "audioText": "وَالْفَجْرِ" }
+      ]
+    ]
+  },
+  {
+    "id": "madaniyyah-13-01",
+    "lesson": 13,
+    "pageNumber": 1,
+    "title": "Latihan Surah Pendek: Al-Fatihah",
+    "pokokBahasan": "Terapkan seluruh kaidah Qaidah Madaniyyah pada Surah Al-Fatihah dengan tartil, tenang, dan tepat waqafnya.",
+    "rows": [
+      [
+        { "arabic": "بِسْمِ اللهِ الرَّحْمٰنِ الرَّحِيْمِ", "latin": "bismillaahir-rahmaanir-rahiim", "audioText": "بِسْمِ اللهِ الرَّحْمَانِ الرَّحِيْمِ" }
+      ],
+      [
+        { "arabic": "اَلْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمِيْنَ", "latin": "al-hamdu lillaahi rabbil-'aalamiin", "audioText": "الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِيْنَ" }
+      ],
+      [
+        { "arabic": "الرَّحْمٰنِ الرَّحِيْمِ", "latin": "ar-rahmaanir-rahiim", "audioText": "الرَّحْمَانِ الرَّحِيْمِ" },
+        { "arabic": "مٰلِكِ يَوْمِ الدِّيْنِ", "latin": "maaliki yaumid-diin", "audioText": "مَالِكِ يَوْمِ الدِّيْنِ" }
+      ],
+      [
+        { "arabic": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِيْنُ", "latin": "iyyaaka na'budu wa iyyaaka nasta'iin", "audioText": "إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِيْنُ" }
+      ],
+      [
+        { "arabic": "اِهْدِنَا الصِّرَاطَ الْمُسْتَقِيْمَ", "latin": "ihdinash-shiraathal-mustaqiim", "audioText": "اهْدِنَا الصِّرَاطَ الْمُسْتَقِيْمَ" }
+      ],
+      [
+        { "arabic": "صِرَاطَ الَّذِيْنَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوْبِ عَلَيْهِمْ وَلَا الضَّالِّيْنَ", "latin": "shiraathal-ladziina an'amta 'alaihim ghairil-maghdhuubi 'alaihim wa ladh-dhaalliin", "audioText": "صِرَاطَ الَّذِيْنَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوْبِ عَلَيْهِمْ وَلَا الضَّالِّيْنَ" }
+      ]
+    ]
+  },
+  {
+    "id": "madaniyyah-13-02",
+    "lesson": 13,
+    "pageNumber": 2,
+    "title": "Latihan Surah Pendek: Al-Ashr & Al-Ikhlas",
+    "pokokBahasan": "Latih kelancaran membaca Surah Al-Ashr dan Surah Al-Ikhlas dengan menjaga tajwid, ghunnah, dan qalqalah.",
+    "rows": [
+      [
+        { "arabic": "وَالْعَصْرِ", "latin": "wal-'ashr", "audioText": "وَالْعَصْرِ" },
+        { "arabic": "إِنَّ الْإِنْسَانَ لَفِيْ خُسْرٍ", "latin": "innal-insaana lafii khusr", "audioText": "إِنَّ الْإِنْسَانَ لَفِيْ خُسْرٍ" }
+      ],
+      [
+        { "arabic": "إِلَّا الَّذِيْنَ ءَامَنُوْا وَعَمِلُوا الصَّالِحَاتِ", "latin": "illal-ladziina aamanuu wa 'amilush-shaalihaat", "audioText": "إِلَّا الَّذِيْنَ آمَنُوْا وَعَمِلُوا الصَّالِحَاتِ" }
+      ],
+      [
+        { "arabic": "وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ", "latin": "wa tawaashau bil-haqqi wa tawaashau bish-shabr", "audioText": "وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ" }
+      ],
+      [
+        { "arabic": "قُلْ هُوَ اللهُ أَحَدٌ", "latin": "qul huwallaahu ahad", "audioText": "قُلْ هُوَ اللهُ أَحَدٌ" },
+        { "arabic": "اَللهُ الصَّمَدُ", "latin": "allaahush-shamad", "audioText": "اللهُ الصَّمَدُ" }
+      ],
+      [
+        { "arabic": "لَمْ يَلِدْ وَلَمْ يُوْلَدْ", "latin": "lam yalid wa lam yuulad", "audioText": "لَمْ يَلِدْ وَلَمْ يُوْلَدْ" }
+      ],
+      [
+        { "arabic": "وَلَمْ يَكُنْ لَّهُۥ كُفُوًا أَحَدٌ", "latin": "wa lam yakul lahuu kufuwan ahad", "audioText": "وَلَمْ يَكُنْ لَهُ كُفُوًا أَحَدٌ" }
+      ]
+    ]
+  }
+]

@@ -23,36 +23,54 @@ class MengajiCatalogTest {
     }
 
     @Test
-    fun `both iqra and ummi catalogs load cleanly with jilid 1 to 6 and valid tiles`() {
+    fun `madaniyyah and nooraniyyah catalogs load cleanly with sequential pages valid tiles and unique ids`() {
         val context = ApplicationProvider.getApplicationContext<Context>()
+        assertEquals(MengajiMethod.MADANIYYAH, MengajiMethod.DEFAULT)
+
         val seenIds = mutableSetOf<String>()
 
         for (method in MengajiMethod.entries) {
             val pages = MengajiCatalog.loadPages(context, method)
-            assertTrue("${method.id} should contain drill pages", pages.isNotEmpty())
-            assertEquals((1..6).toList(), MengajiCatalog.jilidsIn(pages))
+            assertTrue("${method.label} catalog should not be empty", pages.isNotEmpty())
+            assertEquals(
+                "${method.label} should have sequential sections 1..${method.sectionCount}",
+                (1..method.sectionCount).toList(),
+                MengajiCatalog.lessonsIn(pages)
+            )
 
-            for (jilid in 1..6) {
-                val jilidPages = MengajiCatalog.pagesForJilid(pages, jilid)
+            for (section in 1..method.sectionCount) {
                 assertTrue(
-                    "${method.id} jilid $jilid should have 4 to 6 pages, found ${jilidPages.size}",
-                    jilidPages.size in 4..6
+                    "${method.label} section $section title must be non-blank",
+                    MengajiCatalog.sectionTitle(method, section).isNotBlank()
                 )
-                val pageNumbers = jilidPages.map { it.pageNumber }
+                val sectionPages = MengajiCatalog.pagesForLesson(pages, section)
+                assertTrue(
+                    "${method.label} section $section should have 1 to 3 pages, found ${sectionPages.size}",
+                    sectionPages.size in 1..3
+                )
+                val pageNumbers = sectionPages.map { it.pageNumber }
                 assertEquals(
-                    "${method.id} jilid $jilid page numbers should be sequential 1..N",
-                    (1..jilidPages.size).toList(),
+                    "${method.label} section $section page numbers should be sequential 1..N",
+                    (1..sectionPages.size).toList(),
                     pageNumbers
                 )
             }
 
             for (page in pages) {
                 assertTrue("Page id must be non-blank", page.id.isNotBlank())
-                assertTrue("Duplicate page id found: ${page.id}", seenIds.add(page.id))
-                assertEquals("Page ${page.id} method mismatch", method.id, page.method)
+                assertTrue("Duplicate page id across catalogs: ${page.id}", seenIds.add(page.id))
+                assertEquals("Page ${page.id} method should match ${method.id}", method.id, page.method)
+                assertTrue(
+                    "Page ${page.id} lesson must be in 1..${method.sectionCount}",
+                    page.lesson in 1..method.sectionCount
+                )
+                assertEquals("jilid alias should match lesson", page.lesson, page.jilid)
                 assertTrue("Page ${page.id} title must be non-blank", page.title.isNotBlank())
                 assertTrue("Page ${page.id} pokokBahasan must be non-blank", page.pokokBahasan.isNotBlank())
-                assertTrue("Page ${page.id} must have at least one reading row", page.rows.isNotEmpty())
+                assertTrue(
+                    "Page ${page.id} should have 5 to 7 reading rows, found ${page.rows.size}",
+                    page.rows.size in 5..7
+                )
 
                 for ((rowIdx, row) in page.rows.withIndex()) {
                     assertTrue("Page ${page.id} row $rowIdx must not be empty", row.isNotEmpty())
@@ -72,8 +90,13 @@ class MengajiCatalogTest {
                     }
                 }
             }
+
+            assertEquals(pages.size, MengajiCatalog.totalPages(context, method))
         }
 
+        assertEquals(13, MengajiMethod.MADANIYYAH.sectionCount)
+        assertEquals(17, MengajiMethod.NOORANIYYAH.sectionCount)
         assertEquals(seenIds.size, MengajiCatalog.totalPages(context))
+        assertEquals(seenIds.size, MengajiCatalog.loadAllPages(context).size)
     }
 }

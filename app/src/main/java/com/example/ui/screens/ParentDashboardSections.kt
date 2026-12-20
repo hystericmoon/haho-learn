@@ -310,7 +310,7 @@ internal fun ActiveTrackOverviewStrip(
             )
             HorizontalDivider(thickness = 1.dp, color = ClayCardLip.copy(alpha = 0.55f))
             QuickStatusRow(
-                label = "Belajar Mengaji (Iqra & Ummi)",
+                label = "Mengaji · Qaidah Madaniyyah & Nooraniyyah",
                 value = if (mengajiEnabled) "Aktif" else "Belum Aktif",
                 badgeBg = if (mengajiEnabled) ClayMintTint else ClayCreamCanvas,
                 badgeLip = if (mengajiEnabled) ClayMintTintLip else ClayCardLip,
@@ -925,7 +925,7 @@ internal fun ExtraSubjectsSpotlightCard(
                 )
             }
 
-            // 5. Belajar Mengaji (Iqra & Ummi)
+            // 5. Mengaji · Qaidah Madaniyyah & Nooraniyyah
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
@@ -947,15 +947,15 @@ internal fun ExtraSubjectsSpotlightCard(
                 )
                 Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
                     Text(
-                        text = "Belajar Mengaji (Iqra & Ummi)",
+                        text = "Mengaji · Qaidah Madaniyyah & Nooraniyyah",
                         style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
                         color = ClayCocoa
                     )
                     Text(
                         text = if (mengajiEnabled) {
-                            "Aktif · Latihan membaca Iqra 1–6 & Ummi 1–6 tanpa internet"
+                            "Aktif · Latihan membaca Qaidah Madaniyyah & Nooraniyyah tanpa internet"
                         } else {
-                            "Latihan membaca huruf hijaiyah bertahap Jilid 1–6 tanpa internet"
+                            "Latihan membaca Qaidah Madaniyyah & Nooraniyyah tanpa internet"
                         },
                         style = MaterialTheme.typography.bodySmall,
                         color = InkMuted

@@ -655,8 +655,8 @@ private fun ParentOnboardingWizard(
                             modifier = Modifier.testTag("onboarding_toggle_japanese")
                         )
                         OnboardingSubjectToggleRow(
-                            title = "Belajar Mengaji (Iqra & Ummi)",
-                            subtitle = "Latihan membaca huruf hijaiyah bertahap Jilid 1–6 tanpa internet.",
+                            title = "Mengaji · Qaidah Madaniyyah & Nooraniyyah",
+                            subtitle = "Latihan membaca Qaidah Madaniyyah & Nooraniyyah tanpa internet.",
                             checked = mengajiEnabled,
                             fill = if (mengajiEnabled) ClayMintTint else ClayGlassWhite,
                             lip = if (mengajiEnabled) ClaySunnyLip else ClayCardLip,

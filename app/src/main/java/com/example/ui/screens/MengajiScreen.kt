@@ -5,17 +5,19 @@ import android.content.pm.PackageManager
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.slideInVertically
+import androidx.compose.animation.slideOutVertically
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
-import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
-import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
-import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
@@ -31,13 +33,16 @@ import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
-import androidx.compose.material.icons.automirrored.rounded.ArrowForward
-import androidx.compose.material.icons.automirrored.rounded.VolumeUp
 import androidx.compose.material.icons.rounded.CheckCircle
+import androidx.compose.material.icons.rounded.ChevronLeft
+import androidx.compose.material.icons.rounded.ChevronRight
+import androidx.compose.material.icons.rounded.ExpandLess
+import androidx.compose.material.icons.rounded.ExpandMore
 import androidx.compose.material.icons.rounded.Info
+import androidx.compose.material.icons.rounded.KeyboardArrowDown
+import androidx.compose.material.icons.rounded.KeyboardArrowUp
 import androidx.compose.material.icons.rounded.Mic
 import androidx.compose.material.icons.rounded.PlayArrow
-import androidx.compose.material.icons.rounded.Refresh
 import androidx.compose.material.icons.rounded.Star
 import androidx.compose.material.icons.rounded.Stop
 import androidx.compose.material.icons.rounded.Visibility
@@ -57,13 +62,13 @@ import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.graphics.Color
-import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextDirection
@@ -77,9 +82,7 @@ import com.example.audio.OfflineAudioRecorder
 import com.example.data.MengajiCatalog
 import com.example.data.MengajiMethod
 import com.example.data.MengajiPage
-import com.example.ui.components.ClayGlassButton
 import com.example.ui.components.ClayGlassCard
-import com.example.ui.components.ClayGlassPill
 import com.example.ui.components.HahoIconButton
 import com.example.ui.components.LocalArabicVoiceMissing
 import com.example.ui.theme.ClayAmberTint
@@ -88,12 +91,8 @@ import com.example.ui.theme.ClayCardLip
 import com.example.ui.theme.ClayCocoa
 import com.example.ui.theme.ClayCocoaLip
 import com.example.ui.theme.ClayCoralLip
-import com.example.ui.theme.ClayCoralTint
-import com.example.ui.theme.ClayCoralTintLip
 import com.example.ui.theme.ClayCreamCanvas
 import com.example.ui.theme.ClayGlassWhite
-import com.example.ui.theme.ClayMintGreen
-import com.example.ui.theme.ClayMintLip
 import com.example.ui.theme.ClayMintTint
 import com.example.ui.theme.ClayMintTintLip
 import com.example.ui.theme.ClaySunnyLip
@@ -107,16 +106,11 @@ import com.example.ui.theme.SurfaceWhite
 import com.example.ui.theme.TerracottaCoral
 import kotlinx.coroutines.delay
 
-private enum class SequencePlaybackMode {
-    NONE,
-    ROW,
-    ALL
-}
-
 /**
- * Interactive 100% offline guided Iqra & Ummi reading studio ("Belajar Mengaji").
- * Designed for warm Clay + Glass clarity on both tablet landscape (1024x768dp)
- * and narrow phones (360-390dp).
+ * Full-screen offline Mengaji reading page supporting both Qaidah Madaniyyah (default)
+ * and Qaidah Nooraniyyah. The RTL Arabic book card occupies ~80% of the screen on both
+ * narrow phones (360dp) and tablet landscape (1024x768dp), with expandable Parameters
+ * (including the 2-pill method switcher) and Tools overlays.
  */
 @Composable
 fun MengajiScreen(
@@ -137,33 +131,34 @@ fun MengajiScreen(
         }
     }
 
-    var selectedMethodId by rememberSaveable { mutableStateOf(MengajiMethod.IQRA.id) }
-    val selectedMethod = remember(selectedMethodId) {
-        MengajiMethod.entries.firstOrNull { it.id == selectedMethodId } ?: MengajiMethod.IQRA
-    }
-    val allMethodPages = remember(context, selectedMethod) {
+    var selectedMethodId by rememberSaveable { mutableStateOf(MengajiMethod.DEFAULT.id) }
+    val selectedMethod = remember(selectedMethodId) { MengajiMethod.fromId(selectedMethodId) }
+    val allPages = remember(context, selectedMethod) {
         MengajiCatalog.loadPages(context, selectedMethod)
     }
-    val jilids = remember(allMethodPages) {
-        MengajiCatalog.jilidsIn(allMethodPages).ifEmpty { (1..6).toList() }
+    val lessons = remember(allPages, selectedMethod) {
+        MengajiCatalog.lessonsIn(allPages).ifEmpty { (1..selectedMethod.sectionCount).toList() }
     }
-    var selectedJilid by rememberSaveable(selectedMethodId) { mutableIntStateOf(1) }
-    val jilidPages = remember(allMethodPages, selectedJilid) {
-        MengajiCatalog.pagesForJilid(allMethodPages, selectedJilid)
+    var selectedLesson by rememberSaveable(selectedMethodId) { mutableIntStateOf(1) }
+    val lessonPages = remember(allPages, selectedLesson) {
+        MengajiCatalog.pagesForLesson(allPages, selectedLesson)
     }
-    var selectedPageNumber by rememberSaveable(selectedMethodId, selectedJilid) { mutableIntStateOf(1) }
-    val currentPage = remember(jilidPages, selectedPageNumber) {
-        jilidPages.firstOrNull { it.pageNumber == selectedPageNumber } ?: jilidPages.firstOrNull()
+    var selectedPageNumber by rememberSaveable(selectedMethodId, selectedLesson) { mutableIntStateOf(1) }
+    val currentPage = remember(lessonPages, selectedPageNumber) {
+        lessonPages.firstOrNull { it.pageNumber == selectedPageNumber } ?: lessonPages.firstOrNull()
     }
 
-    // Default Latin helper: ON for Jilid 1-2, OFF for Jilid 3-6.
-    var showLatin by remember(selectedMethodId, selectedJilid) {
-        mutableStateOf(selectedJilid <= 2)
+    // Default Latin helper: ON for Bagian/Pelajaran 1-5, OFF for 6+.
+    var showLatin by remember(selectedMethodId, selectedLesson) {
+        mutableStateOf(selectedLesson <= 5)
     }
+
+    var showParamsPanel by remember { mutableStateOf(false) }
+    var showToolsTray by remember { mutableStateOf(false) }
 
     var activeRowIndex by remember(currentPage?.id) { mutableIntStateOf(-1) }
     var activeColIndex by remember(currentPage?.id) { mutableIntStateOf(-1) }
-    var playbackMode by remember(currentPage?.id) { mutableStateOf(SequencePlaybackMode.NONE) }
+    var playbackMode by remember(currentPage?.id) { mutableStateOf(MengajiPlaybackMode.NONE) }
     var playbackRunId by remember(currentPage?.id) { mutableIntStateOf(0) }
 
     var isRecording by remember { mutableStateOf(false) }
@@ -183,19 +178,25 @@ fun MengajiScreen(
     }
 
     val exitCleanly: () -> Unit = {
-        playbackMode = SequencePlaybackMode.NONE
+        playbackMode = MengajiPlaybackMode.NONE
         onStopSpeech()
         recorder.clearRecording()
         onExit()
     }
 
-    BackHandler(onBack = exitCleanly)
+    BackHandler {
+        when {
+            showParamsPanel -> showParamsPanel = false
+            showToolsTray -> showToolsTray = false
+            else -> exitCleanly()
+        }
+    }
 
     // Teacher pointer playback: steps right-to-left (index 0 -> last) through one row or all rows.
     LaunchedEffect(currentPage?.id, playbackMode, playbackRunId) {
         val page = currentPage ?: return@LaunchedEffect
-        if (playbackMode == SequencePlaybackMode.NONE) return@LaunchedEffect
-        val targetRows = if (playbackMode == SequencePlaybackMode.ROW) {
+        if (playbackMode == MengajiPlaybackMode.NONE) return@LaunchedEffect
+        val targetRows = if (playbackMode == MengajiPlaybackMode.ROW) {
             val rowIdx = if (activeRowIndex in page.rows.indices) activeRowIndex else 0
             listOf(rowIdx)
         } else {
@@ -207,11 +208,15 @@ fun MengajiScreen(
                 activeRowIndex = r
                 activeColIndex = c
                 onSpeakText(row[c].audioText)
-                val waitMs = if (row[c].arabic.length > 10) 1900L else 1250L
+                val waitMs = when {
+                    row[c].arabic.length > 24 -> 2600L
+                    row[c].arabic.length > 10 -> 1900L
+                    else -> 1250L
+                }
                 delay(waitMs)
             }
         }
-        playbackMode = SequencePlaybackMode.NONE
+        playbackMode = MengajiPlaybackMode.NONE
     }
 
     val permissionLauncher = rememberLauncherForActivityResult(
@@ -222,6 +227,8 @@ fun MengajiScreen(
                 isRecording = true
                 isPlayingMine = false
                 hasRecording = false
+                showParamsPanel = false
+                showToolsTray = true
                 recorderStatus = "Sedang merekam... Baca dengan jelas, lalu ketuk Berhenti."
             } else {
                 recorderStatus = "Mikrofon sedang tidak tersedia. Tetap berlatih dengan suara lantang!"
@@ -232,7 +239,7 @@ fun MengajiScreen(
     }
 
     fun toggleRecord() {
-        playbackMode = SequencePlaybackMode.NONE
+        playbackMode = MengajiPlaybackMode.NONE
         onStopSpeech()
         if (isRecording) {
             hasRecording = recorder.stopRecording()
@@ -252,11 +259,17 @@ fun MengajiScreen(
                     isRecording = true
                     isPlayingMine = false
                     hasRecording = false
+                    showParamsPanel = false
+                    showToolsTray = true
                     recorderStatus = "Sedang merekam... Baca dengan jelas, lalu ketuk Berhenti."
                 } else {
+                    showParamsPanel = false
+                    showToolsTray = true
                     recorderStatus = "Mikrofon tidak dapat dibuka. Tetap berlatih dengan suara lantang!"
                 }
             } else {
+                showParamsPanel = false
+                showToolsTray = true
                 permissionLauncher.launch(Manifest.permission.RECORD_AUDIO)
             }
         }
@@ -264,7 +277,7 @@ fun MengajiScreen(
 
     fun playTeacherExample() {
         val page = currentPage ?: return
-        playbackMode = SequencePlaybackMode.NONE
+        playbackMode = MengajiPlaybackMode.NONE
         if (isPlayingMine) {
             recorder.stopPlayback()
             isPlayingMine = false
@@ -280,7 +293,7 @@ fun MengajiScreen(
 
     fun togglePlayOwnVoice() {
         if (isRecording || !hasRecording) return
-        playbackMode = SequencePlaybackMode.NONE
+        playbackMode = MengajiPlaybackMode.NONE
         onStopSpeech()
         if (isPlayingMine) {
             recorder.stopPlayback()
@@ -296,7 +309,7 @@ fun MengajiScreen(
     }
 
     fun repeatPage() {
-        playbackMode = SequencePlaybackMode.NONE
+        playbackMode = MengajiPlaybackMode.NONE
         onStopSpeech()
         recorder.clearRecording()
         isRecording = false
@@ -308,23 +321,35 @@ fun MengajiScreen(
         recorderStatus = "Siap diulang! Ketuk huruf untuk mendengar contoh, lalu rekam suaramu."
     }
 
-    val nextTarget: Pair<Int, Int>? = remember(allMethodPages, currentPage) {
-        val page = currentPage ?: return@remember null
-        val sameJilidNext = allMethodPages
-            .filter { it.jilid == page.jilid && it.pageNumber > page.pageNumber }
-            .minByOrNull { it.pageNumber }
-        if (sameJilidNext != null) {
-            sameJilidNext.jilid to sameJilidNext.pageNumber
+    fun navigateToTarget(target: Pair<Int, Int>?) {
+        val dest = target ?: return
+        playbackMode = MengajiPlaybackMode.NONE
+        onStopSpeech()
+        selectedLesson = dest.first
+        selectedPageNumber = dest.second
+    }
+
+    val currentIndexInAll = remember(allPages, currentPage) {
+        val id = currentPage?.id ?: return@remember -1
+        allPages.indexOfFirst { it.id == id }
+    }
+    val prevTarget: Pair<Int, Int>? = remember(allPages, currentIndexInAll) {
+        if (currentIndexInAll > 0) {
+            allPages[currentIndexInAll - 1].let { it.lesson to it.pageNumber }
         } else {
-            val nextJilidFirst = allMethodPages
-                .filter { it.jilid > page.jilid }
-                .minWithOrNull(compareBy<MengajiPage> { it.jilid }.thenBy { it.pageNumber })
-            nextJilidFirst?.let { it.jilid to it.pageNumber }
+            null
+        }
+    }
+    val nextTarget: Pair<Int, Int>? = remember(allPages, currentIndexInAll) {
+        if (currentIndexInAll in 0 until (allPages.size - 1)) {
+            allPages[currentIndexInAll + 1].let { it.lesson to it.pageNumber }
+        } else {
+            null
         }
     }
 
-    val passedCountInMethod = remember(allMethodPages, passedPageIds) {
-        allMethodPages.count { it.id in passedPageIds }
+    val passedCount = remember(allPages, passedPageIds) {
+        allPages.count { it.id in passedPageIds }
     }
     val arabicVoiceMissing = LocalArabicVoiceMissing.current
 
@@ -335,63 +360,58 @@ fun MengajiScreen(
             .windowInsetsPadding(WindowInsets.safeDrawing)
             .testTag("mengaji_screen")
     ) {
-        val compactHeader = maxWidth < 600.dp
-        val isTabletLandscape = maxWidth >= 820.dp && maxHeight >= 500.dp
-        val padH = if (isTabletLandscape) 24.dp else 14.dp
+        val isWide = maxWidth >= 600.dp
+        val showNavLabels = maxWidth >= 430.dp
+        val padH = if (isWide) 20.dp else 8.dp
+        val maxPanelHeight = (maxHeight * 0.86f).coerceAtLeast(320.dp)
 
         Column(
             modifier = Modifier
                 .fillMaxSize()
-                .widthIn(max = 1120.dp)
+                .widthIn(max = 1080.dp)
                 .align(Alignment.TopCenter)
-                .padding(horizontal = padH, vertical = if (compactHeader) 10.dp else 10.dp),
-            verticalArrangement = Arrangement.spacedBy(if (compactHeader) 10.dp else 10.dp)
+                .padding(horizontal = padH, vertical = 8.dp),
+            verticalArrangement = Arrangement.spacedBy(8.dp)
         ) {
-            MengajiHeader(
-                compactHeader = compactHeader,
+            // 1. Slim Top Bar
+            MengajiTopBar(
+                isWide = isWide,
                 selectedMethod = selectedMethod,
-                passedCount = passedCountInMethod,
-                totalCount = allMethodPages.size,
-                onSelectMethod = { method ->
-                    if (selectedMethod != method) {
-                        playbackMode = SequencePlaybackMode.NONE
+                selectedLesson = selectedLesson,
+                pageNumber = currentPage?.pageNumber ?: 1,
+                lessonPageCount = lessonPages.size.coerceAtLeast(1),
+                showLatin = showLatin,
+                isPlayingAll = playbackMode == MengajiPlaybackMode.ALL,
+                isParamsOpen = showParamsPanel,
+                onBack = exitCleanly,
+                onToggleParams = {
+                    showToolsTray = false
+                    showParamsPanel = !showParamsPanel
+                },
+                onToggleLatin = { showLatin = !showLatin },
+                onTogglePlayAll = {
+                    if (playbackMode == MengajiPlaybackMode.ALL) {
+                        playbackMode = MengajiPlaybackMode.NONE
                         onStopSpeech()
-                        selectedMethodId = method.id
-                        selectedJilid = 1
-                        selectedPageNumber = 1
+                    } else {
+                        playbackRunId += 1
+                        playbackMode = MengajiPlaybackMode.ALL
                     }
-                },
-                onBack = exitCleanly
-            )
-
-            MengajiJilidAndPageBar(
-                jilids = jilids,
-                selectedJilid = selectedJilid,
-                allMethodPages = allMethodPages,
-                jilidPages = jilidPages,
-                selectedPageNumber = currentPage?.pageNumber ?: 1,
-                passedPageIds = passedPageIds,
-                onSelectJilid = { jilid ->
-                    playbackMode = SequencePlaybackMode.NONE
-                    onStopSpeech()
-                    selectedJilid = jilid
-                    selectedPageNumber = 1
-                },
-                onSelectPage = { pageNum ->
-                    playbackMode = SequencePlaybackMode.NONE
-                    onStopSpeech()
-                    selectedPageNumber = pageNum
                 }
             )
 
+            // 2. Full-Screen RTL Arabic Reading Card (~80% of screen height)
             if (currentPage == null) {
                 ClayGlassCard(
                     fillColor = ClayGlassWhite,
                     lipColor = ClayCardLip,
-                    cornerRadius = 24.dp,
-                    lipHeight = 4.dp,
+                    cornerRadius = 26.dp,
+                    lipHeight = 6.dp,
                     contentPadding = PaddingValues(20.dp),
-                    modifier = Modifier.fillMaxWidth()
+                    modifier = Modifier
+                        .weight(1f)
+                        .fillMaxWidth()
+                        .testTag("mengaji_reading_card")
                 ) {
                     Text(
                         text = "Halaman bacaan belum tersedia.",
@@ -399,451 +419,307 @@ fun MengajiScreen(
                         color = ClayCocoa
                     )
                 }
-            } else if (isTabletLandscape) {
-                Row(
-                    modifier = Modifier
-                        .weight(1f)
-                        .fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(16.dp),
-                    verticalAlignment = Alignment.Top
-                ) {
-                    Column(
-                        modifier = Modifier
-                            .weight(1.42f)
-                            .fillMaxHeight()
-                            .verticalScroll(rememberScrollState()),
-                        verticalArrangement = Arrangement.spacedBy(12.dp)
-                    ) {
-                        MengajiReadingCard(
-                            page = currentPage,
-                            showLatin = showLatin,
-                            arabicVoiceMissing = arabicVoiceMissing,
-                            activeRowIndex = activeRowIndex,
-                            activeColIndex = activeColIndex,
-                            playbackMode = playbackMode,
-                            compact = false,
-                            onToggleLatin = { showLatin = !showLatin },
-                            onTapTile = { r, c, audioText ->
-                                playbackMode = SequencePlaybackMode.NONE
-                                activeRowIndex = r
-                                activeColIndex = c
-                                onSpeakText(audioText)
-                            },
-                            onTogglePlayRow = {
-                                if (playbackMode == SequencePlaybackMode.ROW) {
-                                    playbackMode = SequencePlaybackMode.NONE
-                                    onStopSpeech()
-                                } else {
-                                    playbackRunId += 1
-                                    playbackMode = SequencePlaybackMode.ROW
-                                }
-                            },
-                            onTogglePlayAll = {
-                                if (playbackMode == SequencePlaybackMode.ALL) {
-                                    playbackMode = SequencePlaybackMode.NONE
-                                    onStopSpeech()
-                                } else {
-                                    playbackRunId += 1
-                                    playbackMode = SequencePlaybackMode.ALL
-                                }
-                            }
-                        )
-                    }
-
-                    Column(
-                        modifier = Modifier
-                            .weight(0.95f)
-                            .fillMaxHeight()
-                            .verticalScroll(rememberScrollState()),
-                        verticalArrangement = Arrangement.spacedBy(12.dp)
-                    ) {
-                        MengajiRecordCompareCard(
-                            isRecording = isRecording,
-                            hasRecording = hasRecording,
-                            isPlayingMine = isPlayingMine,
-                            statusText = recorderStatus,
-                            compact = false,
-                            onToggleRecord = ::toggleRecord,
-                            onTogglePlayMine = ::togglePlayOwnVoice,
-                            onPlayTeacher = ::playTeacherExample
-                        )
-
-                        MengajiStampFooterCard(
-                            isPassed = currentPage.id in passedPageIds,
-                            justPassedNotice = justPassedNotice,
-                            hasNextPage = nextTarget != null,
-                            onRepeat = ::repeatPage,
-                            onMarkPassed = {
-                                playbackMode = SequencePlaybackMode.NONE
-                                onStopSpeech()
-                                val awardedStar = onMarkPagePassed(currentPage.id)
-                                justPassedNotice = if (awardedStar) {
-                                    "+1 ★ Masyaallah! Halaman ini lulus."
-                                } else {
-                                    "Halaman ini sudah ditandai lulus ★."
-                                }
-                            },
-                            onGoNextPage = {
-                                val next = nextTarget ?: return@MengajiStampFooterCard
-                                playbackMode = SequencePlaybackMode.NONE
-                                onStopSpeech()
-                                selectedJilid = next.first
-                                selectedPageNumber = next.second
-                            }
-                        )
-                    }
-                }
             } else {
-                Column(
+                MengajiFullScreenReadingCard(
+                    page = currentPage,
+                    isPassed = currentPage.id in passedPageIds,
+                    justPassedNotice = justPassedNotice,
+                    showLatin = showLatin,
+                    arabicVoiceMissing = arabicVoiceMissing,
+                    activeRowIndex = activeRowIndex,
+                    activeColIndex = activeColIndex,
+                    isWide = isWide,
+                    onTapTile = { r, c, audioText ->
+                        playbackMode = MengajiPlaybackMode.NONE
+                        activeRowIndex = r
+                        activeColIndex = c
+                        onSpeakText(audioText)
+                    },
                     modifier = Modifier
                         .weight(1f)
                         .fillMaxWidth()
-                        .verticalScroll(rememberScrollState()),
-                    verticalArrangement = Arrangement.spacedBy(12.dp)
-                ) {
-                    MengajiReadingCard(
-                        page = currentPage,
-                        showLatin = showLatin,
-                        arabicVoiceMissing = arabicVoiceMissing,
-                        activeRowIndex = activeRowIndex,
-                        activeColIndex = activeColIndex,
-                        playbackMode = playbackMode,
-                        compact = compactHeader,
-                        onToggleLatin = { showLatin = !showLatin },
-                        onTapTile = { r, c, audioText ->
-                            playbackMode = SequencePlaybackMode.NONE
-                            activeRowIndex = r
-                            activeColIndex = c
-                            onSpeakText(audioText)
-                        },
-                        onTogglePlayRow = {
-                            if (playbackMode == SequencePlaybackMode.ROW) {
-                                playbackMode = SequencePlaybackMode.NONE
-                                onStopSpeech()
-                            } else {
-                                playbackRunId += 1
-                                playbackMode = SequencePlaybackMode.ROW
-                            }
-                        },
-                        onTogglePlayAll = {
-                            if (playbackMode == SequencePlaybackMode.ALL) {
-                                playbackMode = SequencePlaybackMode.NONE
-                                onStopSpeech()
-                            } else {
-                                playbackRunId += 1
-                                playbackMode = SequencePlaybackMode.ALL
-                            }
-                        }
-                    )
-
-                    MengajiRecordCompareCard(
-                        isRecording = isRecording,
-                        hasRecording = hasRecording,
-                        isPlayingMine = isPlayingMine,
-                        statusText = recorderStatus,
-                        compact = compactHeader,
-                        onToggleRecord = ::toggleRecord,
-                        onTogglePlayMine = ::togglePlayOwnVoice,
-                        onPlayTeacher = ::playTeacherExample
-                    )
-
-                    MengajiStampFooterCard(
-                        isPassed = currentPage.id in passedPageIds,
-                        justPassedNotice = justPassedNotice,
-                        hasNextPage = nextTarget != null,
-                        onRepeat = ::repeatPage,
-                        onMarkPassed = {
-                            playbackMode = SequencePlaybackMode.NONE
-                            onStopSpeech()
-                            val awardedStar = onMarkPagePassed(currentPage.id)
-                            justPassedNotice = if (awardedStar) {
-                                "+1 ★ Masyaallah! Halaman ini lulus."
-                            } else {
-                                "Halaman ini sudah ditandai lulus ★."
-                            }
-                        },
-                        onGoNextPage = {
-                            val next = nextTarget ?: return@MengajiStampFooterCard
-                            playbackMode = SequencePlaybackMode.NONE
-                            onStopSpeech()
-                            selectedJilid = next.first
-                            selectedPageNumber = next.second
-                        }
-                    )
-
-                    Spacer(Modifier.height(8.dp))
-                }
+                )
             }
+
+            // 3. Slim Docked Bottom Bar
+            MengajiBottomBar(
+                showNavLabels = showNavLabels,
+                hasPrev = prevTarget != null,
+                hasNext = nextTarget != null,
+                isRecording = isRecording,
+                isPassed = currentPage?.id in passedPageIds,
+                isToolsOpen = showToolsTray,
+                onPrev = { navigateToTarget(prevTarget) },
+                onToggleRecord = ::toggleRecord,
+                onMarkPassed = {
+                    val page = currentPage ?: return@MengajiBottomBar
+                    playbackMode = MengajiPlaybackMode.NONE
+                    onStopSpeech()
+                    val awardedStar = onMarkPagePassed(page.id)
+                    justPassedNotice = if (awardedStar) {
+                        "+1 ★ Masyaallah! Halaman ini lulus."
+                    } else {
+                        "Halaman ini sudah ditandai lulus ★."
+                    }
+                },
+                onToggleTools = {
+                    showParamsPanel = false
+                    showToolsTray = !showToolsTray
+                },
+                onNext = { navigateToTarget(nextTarget) }
+            )
+        }
+
+        // Expandable Parameters Panel Overlay
+        AnimatedVisibility(
+            visible = showParamsPanel,
+            enter = fadeIn() + slideInVertically { -it / 6 },
+            exit = fadeOut() + slideOutVertically { -it / 6 },
+            modifier = Modifier.fillMaxSize()
+        ) {
+            MengajiParametersOverlay(
+                selectedMethod = selectedMethod,
+                allPages = allPages,
+                lessons = lessons,
+                selectedLesson = selectedLesson,
+                lessonPages = lessonPages,
+                currentPage = currentPage,
+                passedPageIds = passedPageIds,
+                passedCount = passedCount,
+                showLatin = showLatin,
+                isWide = isWide,
+                maxPanelHeight = maxPanelHeight,
+                onSelectMethod = { method ->
+                    if (method != selectedMethod) {
+                        playbackMode = MengajiPlaybackMode.NONE
+                        onStopSpeech()
+                        selectedMethodId = method.id
+                    }
+                },
+                onSelectLesson = { lesson ->
+                    playbackMode = MengajiPlaybackMode.NONE
+                    onStopSpeech()
+                    selectedLesson = lesson
+                    selectedPageNumber = 1
+                },
+                onSelectPage = { pageNum ->
+                    playbackMode = MengajiPlaybackMode.NONE
+                    onStopSpeech()
+                    selectedPageNumber = pageNum
+                    showParamsPanel = false
+                },
+                onToggleLatin = { showLatin = it },
+                onDismiss = { showParamsPanel = false }
+            )
+        }
+
+        // Expandable Tools Tray Overlay (above bottom bar)
+        AnimatedVisibility(
+            visible = showToolsTray,
+            enter = fadeIn() + slideInVertically { it / 3 },
+            exit = fadeOut() + slideOutVertically { it / 3 },
+            modifier = Modifier.fillMaxSize()
+        ) {
+            MengajiToolsTrayOverlay(
+                isRecording = isRecording,
+                hasRecording = hasRecording,
+                isPlayingMine = isPlayingMine,
+                recorderStatus = recorderStatus,
+                playbackMode = playbackMode,
+                isWide = isWide,
+                bottomBarClearance = 68.dp,
+                onToggleRecord = ::toggleRecord,
+                onTogglePlayMine = ::togglePlayOwnVoice,
+                onPlayTeacher = ::playTeacherExample,
+                onTogglePlayRow = {
+                    if (playbackMode == MengajiPlaybackMode.ROW) {
+                        playbackMode = MengajiPlaybackMode.NONE
+                        onStopSpeech()
+                    } else {
+                        playbackRunId += 1
+                        playbackMode = MengajiPlaybackMode.ROW
+                    }
+                },
+                onTogglePlayAll = {
+                    if (playbackMode == MengajiPlaybackMode.ALL) {
+                        playbackMode = MengajiPlaybackMode.NONE
+                        onStopSpeech()
+                    } else {
+                        playbackRunId += 1
+                        playbackMode = MengajiPlaybackMode.ALL
+                    }
+                },
+                onRepeat = ::repeatPage,
+                onDismiss = { showToolsTray = false }
+            )
         }
     }
 }
 
 @Composable
-private fun MengajiHeader(
-    compactHeader: Boolean,
+private fun MengajiTopBar(
+    isWide: Boolean,
     selectedMethod: MengajiMethod,
-    passedCount: Int,
-    totalCount: Int,
-    onSelectMethod: (MengajiMethod) -> Unit,
-    onBack: () -> Unit
+    selectedLesson: Int,
+    pageNumber: Int,
+    lessonPageCount: Int,
+    showLatin: Boolean,
+    isPlayingAll: Boolean,
+    isParamsOpen: Boolean,
+    onBack: () -> Unit,
+    onToggleParams: () -> Unit,
+    onToggleLatin: () -> Unit,
+    onTogglePlayAll: () -> Unit
 ) {
-    if (compactHeader) {
-        Column(
-            modifier = Modifier
-                .fillMaxWidth()
-                .testTag("mengaji_header_compact"),
-            verticalArrangement = Arrangement.spacedBy(8.dp)
-        ) {
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(10.dp)
-            ) {
-                HahoIconButton(
-                    icon = Icons.AutoMirrored.Rounded.ArrowBack,
-                    contentDescription = "Kembali ke Pelajaran",
-                    onClick = onBack,
-                    fillColor = ClayGlassWhite,
-                    iconTint = ClayCocoa,
-                    modifier = Modifier.testTag("mengaji_back")
-                )
-                Image(
-                    painter = painterResource(id = R.drawable.clay_subj_mengaji),
-                    contentDescription = null,
-                    contentScale = ContentScale.Fit,
-                    modifier = Modifier.size(34.dp)
-                )
-                Text(
-                    text = "Belajar Mengaji",
-                    style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
-                    color = ClayCocoa,
-                    maxLines = 1,
-                    overflow = TextOverflow.Ellipsis,
-                    modifier = Modifier.weight(1f)
-                )
-                ClayGlassPill(
-                    text = "$passedCount/$totalCount",
-                    fillColor = ClaySunnyTint,
-                    lipColor = ClaySunnyTintLip,
-                    textColor = ClayCocoa,
-                    icon = Icons.Rounded.Star,
-                    iconTint = ClaySunnyLip
-                )
-            }
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(10.dp)
-            ) {
-                MengajiMethod.entries.forEach { method ->
-                    val selected = method == selectedMethod
-                    ClayGlassCard(
-                        fillColor = if (selected) ClayCocoa else ClayGlassWhite,
-                        lipColor = if (selected) ClayCocoaLip else ClayCardLip,
-                        cornerRadius = 999.dp,
-                        lipHeight = if (selected) 4.dp else 3.dp,
-                        contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
-                        onClick = { onSelectMethod(method) },
-                        modifier = Modifier
-                            .weight(1f)
-                            .heightIn(min = HahoTokens.TouchTargetMin)
-                            .testTag("mengaji_method_${method.id}")
-                    ) {
-                        Box(
-                            modifier = Modifier.fillMaxWidth(),
-                            contentAlignment = Alignment.Center
-                        ) {
-                            Text(
-                                text = method.label,
-                                style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
-                                color = if (selected) SurfaceWhite else ClayCocoa,
-                                maxLines = 1
-                            )
-                        }
-                    }
-                }
-            }
-        }
-    } else {
-        Row(
-            modifier = Modifier
-                .fillMaxWidth()
-                .testTag("mengaji_header_wide"),
-            verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(12.dp)
-        ) {
-            HahoIconButton(
-                icon = Icons.AutoMirrored.Rounded.ArrowBack,
-                contentDescription = "Kembali ke Pelajaran",
-                onClick = onBack,
-                fillColor = ClayGlassWhite,
-                iconTint = ClayCocoa,
-                modifier = Modifier.testTag("mengaji_back")
-            )
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .testTag("mengaji_top_bar"),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(if (isWide) 10.dp else 4.dp)
+    ) {
+        HahoIconButton(
+            icon = Icons.AutoMirrored.Rounded.ArrowBack,
+            contentDescription = "Kembali",
+            onClick = onBack,
+            fillColor = ClayGlassWhite,
+            iconTint = ClayCocoa,
+            modifier = Modifier.testTag("mengaji_back")
+        )
+
+        if (isWide) {
             Image(
                 painter = painterResource(id = R.drawable.clay_subj_mengaji),
                 contentDescription = null,
                 contentScale = ContentScale.Fit,
-                modifier = Modifier.size(40.dp)
+                modifier = Modifier.size(32.dp)
             )
             Text(
-                text = "Belajar Mengaji",
-                style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
+                text = "Mengaji · ${selectedMethod.label}",
+                style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
                 color = ClayCocoa,
                 maxLines = 1,
-                overflow = TextOverflow.Ellipsis,
-                modifier = Modifier.weight(1f)
-            )
-            Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                MengajiMethod.entries.forEach { method ->
-                    val selected = method == selectedMethod
-                    ClayGlassCard(
-                        fillColor = if (selected) ClayCocoa else ClayGlassWhite,
-                        lipColor = if (selected) ClayCocoaLip else ClayCardLip,
-                        cornerRadius = 999.dp,
-                        lipHeight = if (selected) 4.dp else 3.dp,
-                        contentPadding = PaddingValues(horizontal = 18.dp, vertical = 10.dp),
-                        onClick = { onSelectMethod(method) },
-                        modifier = Modifier
-                            .heightIn(min = HahoTokens.TouchTargetMin)
-                            .testTag("mengaji_method_${method.id}")
-                    ) {
-                        Text(
-                            text = method.label,
-                            style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
-                            color = if (selected) SurfaceWhite else ClayCocoa,
-                            maxLines = 1
-                        )
-                    }
-                }
-            }
-            ClayGlassPill(
-                text = "$passedCount/$totalCount Lulus",
-                fillColor = ClaySunnyTint,
-                lipColor = ClaySunnyTintLip,
-                textColor = ClayCocoa,
-                icon = Icons.Rounded.Star,
-                iconTint = ClaySunnyLip
+                overflow = TextOverflow.Ellipsis
             )
         }
-    }
-}
 
-@Composable
-private fun MengajiJilidAndPageBar(
-    jilids: List<Int>,
-    selectedJilid: Int,
-    allMethodPages: List<MengajiPage>,
-    jilidPages: List<MengajiPage>,
-    selectedPageNumber: Int,
-    passedPageIds: Set<String>,
-    onSelectJilid: (Int) -> Unit,
-    onSelectPage: (Int) -> Unit
-) {
-    Column(
-        modifier = Modifier.fillMaxWidth(),
-        verticalArrangement = Arrangement.spacedBy(8.dp)
-    ) {
-        Row(
+        // Tappable Lesson/Page pill opening the Expandable Parameters Panel
+        ClayGlassCard(
+            fillColor = if (isParamsOpen) ClaySunnyTint else ClayGlassWhite,
+            lipColor = if (isParamsOpen) ClaySunnyLip else ClayCardLip,
+            cornerRadius = 999.dp,
+            lipHeight = 3.dp,
+            contentPadding = PaddingValues(horizontal = if (isWide) 14.dp else 6.dp, vertical = 10.dp),
+            onClick = onToggleParams,
             modifier = Modifier
-                .fillMaxWidth()
-                .horizontalScroll(rememberScrollState()),
-            horizontalArrangement = Arrangement.spacedBy(8.dp),
-            verticalAlignment = Alignment.CenterVertically
+                .weight(1f)
+                .heightIn(min = HahoTokens.TouchTargetMin)
+                .testTag("mengaji_lesson_picker_pill")
         ) {
-            jilids.forEach { jilid ->
-                val selected = jilid == selectedJilid
-                val pagesInJilid = allMethodPages.filter { it.jilid == jilid }
-                val allPassed = pagesInJilid.isNotEmpty() && pagesInJilid.all { it.id in passedPageIds }
-                ClayGlassCard(
-                    fillColor = when {
-                        selected -> ClayMintTint
-                        allPassed -> ClaySunnyTint
-                        else -> ClayGlassWhite
-                    },
-                    lipColor = when {
-                        selected -> ClaySunnyLip
-                        allPassed -> ClaySunnyTintLip
-                        else -> ClayCardLip
-                    },
-                    cornerRadius = 18.dp,
-                    lipHeight = if (selected) 5.dp else 3.dp,
-                    contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
-                    onClick = { onSelectJilid(jilid) },
-                    modifier = Modifier
-                        .heightIn(min = HahoTokens.TouchTargetMin)
-                        .testTag("mengaji_jilid_$jilid")
-                ) {
-                    Row(
-                        verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.spacedBy(6.dp)
-                    ) {
-                        Text(
-                            text = "Jilid $jilid",
-                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                            color = ClayCocoa,
-                            maxLines = 1
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(2.dp, Alignment.CenterHorizontally)
+            ) {
+                Text(
+                    text = "${selectedMethod.shortLabel} · ${selectedMethod.unitShortLabel} $selectedLesson · Hal $pageNumber/$lessonPageCount",
+                    style = if (isWide) {
+                        MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold)
+                    } else {
+                        MaterialTheme.typography.labelMedium.copy(
+                            fontSize = 11.sp,
+                            letterSpacing = (-0.2).sp,
+                            fontWeight = FontWeight.ExtraBold
                         )
-                        if (allPassed) {
-                            Icon(
-                                imageVector = Icons.Rounded.CheckCircle,
-                                contentDescription = "Jilid $jilid selesai",
-                                tint = ForestTeal,
-                                modifier = Modifier.size(16.dp)
-                            )
-                        }
-                    }
+                    },
+                    color = ClayCocoa,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier.weight(1f, fill = false)
+                )
+                Icon(
+                    imageVector = if (isParamsOpen) {
+                        Icons.Rounded.KeyboardArrowUp
+                    } else {
+                        Icons.Rounded.KeyboardArrowDown
+                    },
+                    contentDescription = null,
+                    tint = ClayCocoa,
+                    modifier = Modifier.size(if (isWide) 18.dp else 16.dp)
+                )
+            }
+        }
+
+        // Quick Latin eye toggle
+        val latinDescription = if (showLatin) "Sembunyikan tulisan Latin" else "Tampilkan tulisan Latin"
+        ClayGlassCard(
+            fillColor = if (showLatin) ClayMintTint else ClayGlassWhite,
+            lipColor = if (showLatin) ClayMintTintLip else ClayCardLip,
+            cornerRadius = 999.dp,
+            lipHeight = 3.dp,
+            contentPadding = PaddingValues(horizontal = if (isWide) 14.dp else 0.dp, vertical = 10.dp),
+            onClick = onToggleLatin,
+            modifier = Modifier
+                .widthIn(min = HahoTokens.TouchTargetMin)
+                .heightIn(min = HahoTokens.TouchTargetMin)
+                .semantics { contentDescription = latinDescription }
+                .testTag("mengaji_toggle_latin")
+        ) {
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterHorizontally),
+                modifier = Modifier.align(Alignment.Center)
+            ) {
+                Icon(
+                    imageVector = if (showLatin) Icons.Rounded.Visibility else Icons.Rounded.VisibilityOff,
+                    contentDescription = null,
+                    tint = ClayCocoa,
+                    modifier = Modifier.size(20.dp)
+                )
+                if (isWide) {
+                    Text(
+                        text = if (showLatin) "Latin: Aktif" else "Latin",
+                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                        color = ClayCocoa,
+                        maxLines = 1
+                    )
                 }
             }
         }
 
-        Row(
+        // Quick Baca play/stop button
+        val playDescription = if (isPlayingAll) "Berhenti membaca" else "Baca halaman berurutan"
+        ClayGlassCard(
+            fillColor = if (isPlayingAll) TerracottaCoral else ClaySunnyYellow,
+            lipColor = if (isPlayingAll) ClayCoralLip else ClaySunnyLip,
+            cornerRadius = 999.dp,
+            lipHeight = 3.dp,
+            contentPadding = PaddingValues(horizontal = if (isWide) 14.dp else 0.dp, vertical = 10.dp),
+            onClick = onTogglePlayAll,
             modifier = Modifier
-                .fillMaxWidth()
-                .horizontalScroll(rememberScrollState()),
-            horizontalArrangement = Arrangement.spacedBy(8.dp),
-            verticalAlignment = Alignment.CenterVertically
+                .widthIn(min = HahoTokens.TouchTargetMin)
+                .heightIn(min = HahoTokens.TouchTargetMin)
+                .semantics { contentDescription = playDescription }
+                .testTag("mengaji_quick_play_btn")
         ) {
-            jilidPages.forEach { page ->
-                val selected = page.pageNumber == selectedPageNumber
-                val passed = page.id in passedPageIds
-                ClayGlassCard(
-                    fillColor = when {
-                        selected -> ClayCocoa
-                        passed -> ClayMintTint
-                        else -> ClayGlassWhite
-                    },
-                    lipColor = when {
-                        selected -> ClayCocoaLip
-                        passed -> ClayMintTintLip
-                        else -> ClayCardLip
-                    },
-                    cornerRadius = 16.dp,
-                    lipHeight = if (selected) 4.dp else 3.dp,
-                    contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
-                    onClick = { onSelectPage(page.pageNumber) },
-                    modifier = Modifier
-                        .heightIn(min = HahoTokens.TouchTargetMin)
-                        .testTag("mengaji_page_${page.id}")
-                ) {
-                    Row(
-                        verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.spacedBy(6.dp)
-                    ) {
-                        Text(
-                            text = "Hal ${page.pageNumber}",
-                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
-                            color = if (selected) SurfaceWhite else ClayCocoa,
-                            maxLines = 1
-                        )
-                        if (passed) {
-                            Icon(
-                                imageVector = Icons.Rounded.CheckCircle,
-                                contentDescription = "Halaman ${page.pageNumber} lulus",
-                                tint = if (selected) ClaySunnyYellow else ForestTeal,
-                                modifier = Modifier.size(16.dp)
-                            )
-                        }
-                    }
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterHorizontally),
+                modifier = Modifier.align(Alignment.Center)
+            ) {
+                Icon(
+                    imageVector = if (isPlayingAll) Icons.Rounded.Stop else Icons.Rounded.PlayArrow,
+                    contentDescription = null,
+                    tint = if (isPlayingAll) SurfaceWhite else ClayCocoa,
+                    modifier = Modifier.size(22.dp)
+                )
+                if (isWide) {
+                    Text(
+                        text = if (isPlayingAll) "Berhenti" else "Baca",
+                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                        color = if (isPlayingAll) SurfaceWhite else ClayCocoa,
+                        maxLines = 1
+                    )
                 }
             }
         }
@@ -851,108 +727,63 @@ private fun MengajiJilidAndPageBar(
 }
 
 @Composable
-private fun MengajiReadingCard(
+private fun MengajiFullScreenReadingCard(
     page: MengajiPage,
+    isPassed: Boolean,
+    justPassedNotice: String?,
     showLatin: Boolean,
     arabicVoiceMissing: Boolean,
     activeRowIndex: Int,
     activeColIndex: Int,
-    playbackMode: SequencePlaybackMode,
-    compact: Boolean,
-    onToggleLatin: () -> Unit,
+    isWide: Boolean,
     onTapTile: (Int, Int, String) -> Unit,
-    onTogglePlayRow: () -> Unit,
-    onTogglePlayAll: () -> Unit
+    modifier: Modifier = Modifier
 ) {
     ClayGlassCard(
         fillColor = ClayGlassWhite,
         lipColor = ClayCardLip,
-        cornerRadius = 28.dp,
+        cornerRadius = 26.dp,
         lipHeight = 6.dp,
-        contentPadding = PaddingValues(if (compact) 14.dp else 18.dp),
-        modifier = Modifier
-            .fillMaxWidth()
-            .testTag("mengaji_reading_card")
+        contentPadding = PaddingValues(horizontal = if (isWide) 18.dp else 10.dp, vertical = if (isWide) 14.dp else 10.dp),
+        modifier = modifier.testTag("mengaji_reading_card")
     ) {
         Column(
-            modifier = Modifier.fillMaxWidth(),
-            verticalArrangement = Arrangement.spacedBy(12.dp)
+            modifier = Modifier.fillMaxSize(),
+            verticalArrangement = Arrangement.spacedBy(8.dp)
         ) {
-            // Title + Tampilkan Latin toggle
+            // Subtle single-line book page heading
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(10.dp)
+                horizontalArrangement = Arrangement.spacedBy(8.dp)
             ) {
-                Column(
-                    modifier = Modifier.weight(1f),
-                    verticalArrangement = Arrangement.spacedBy(2.dp)
-                ) {
-                    Text(
-                        text = "Jilid ${page.jilid} · Halaman ${page.pageNumber}",
-                        style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.Bold),
-                        color = ForestTeal
-                    )
-                    Text(
-                        text = page.title,
-                        style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
-                        color = ClayCocoa,
-                        maxLines = 2,
-                        overflow = TextOverflow.Ellipsis
-                    )
-                }
-
-                ClayGlassCard(
-                    fillColor = if (showLatin) ClayMintTint else ClayCreamCanvas,
-                    lipColor = if (showLatin) ClayMintTintLip else ClayCardLip,
-                    cornerRadius = 999.dp,
-                    lipHeight = 3.dp,
-                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
-                    onClick = onToggleLatin,
-                    modifier = Modifier
-                        .heightIn(min = HahoTokens.TouchTargetMin)
-                        .testTag("mengaji_toggle_latin")
-                ) {
+                Text(
+                    text = page.title,
+                    style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
+                    color = ForestTeal,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                    modifier = Modifier.weight(1f)
+                )
+                if (isPassed) {
                     Row(
                         verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.spacedBy(6.dp)
+                        horizontalArrangement = Arrangement.spacedBy(4.dp),
+                        modifier = Modifier.testTag("mengaji_page_passed_chip")
                     ) {
                         Icon(
-                            imageVector = if (showLatin) Icons.Rounded.Visibility else Icons.Rounded.VisibilityOff,
-                            contentDescription = null,
-                            tint = ClayCocoa,
-                            modifier = Modifier.size(18.dp)
+                            imageVector = Icons.Rounded.CheckCircle,
+                            contentDescription = "Halaman sudah lulus",
+                            tint = ForestTeal,
+                            modifier = Modifier.size(16.dp)
                         )
                         Text(
-                            text = if (showLatin) "Latin: Aktif" else "Tampilkan Latin",
+                            text = "Lulus ★",
                             style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
-                            color = ClayCocoa,
+                            color = ForestTeal,
                             maxLines = 1
                         )
                     }
-                }
-            }
-
-            // Pokok bahasan banner
-            ClayGlassCard(
-                fillColor = ClaySunnyTint,
-                lipColor = ClaySunnyTintLip,
-                cornerRadius = 18.dp,
-                lipHeight = 3.dp,
-                contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
-                modifier = Modifier.fillMaxWidth()
-            ) {
-                Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                    Text(
-                        text = "Pokok Bahasan",
-                        style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.ExtraBold),
-                        color = ClayCocoa.copy(alpha = 0.72f)
-                    )
-                    Text(
-                        text = page.pokokBahasan,
-                        style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold),
-                        color = ClayCocoa
-                    )
                 }
             }
 
@@ -960,83 +791,80 @@ private fun MengajiReadingCard(
                 ClayGlassCard(
                     fillColor = ClayAmberTint,
                     lipColor = ClayAmberTintLip,
-                    cornerRadius = 16.dp,
+                    cornerRadius = 14.dp,
                     lipHeight = 2.dp,
-                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
+                    contentPadding = PaddingValues(horizontal = 10.dp, vertical = 6.dp),
                     modifier = Modifier
                         .fillMaxWidth()
                         .testTag("mengaji_arabic_voice_notice")
                 ) {
                     Row(
                         verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        horizontalArrangement = Arrangement.spacedBy(6.dp)
                     ) {
                         Icon(
                             imageVector = Icons.Rounded.Info,
                             contentDescription = null,
                             tint = ClayCocoa,
-                            modifier = Modifier.size(18.dp)
+                            modifier = Modifier.size(16.dp)
                         )
                         Text(
-                            text = "Suara contoh Arab belum tersedia di perangkat ini. Gunakan bacaan Latin atau dampingan guru/orang tua.",
-                            style = MaterialTheme.typography.bodySmall,
-                            color = ClayCocoa
+                            text = "Suara contoh Arab belum tersedia. Gunakan bantuan Latin atau dampingan guru.",
+                            style = MaterialTheme.typography.labelSmall,
+                            color = ClayCocoa,
+                            maxLines = 2,
+                            overflow = TextOverflow.Ellipsis
                         )
                     }
                 }
             }
 
-            // Teacher pointer controls: Putar Baris & Baca Berurutan
-            Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .height(IntrinsicSize.Min),
-                horizontalArrangement = Arrangement.spacedBy(10.dp)
-            ) {
-                val isPlayingRow = playbackMode == SequencePlaybackMode.ROW
-                val isPlayingAll = playbackMode == SequencePlaybackMode.ALL
-                MengajiActionButton(
-                    text = if (isPlayingRow) "Berhenti" else "Putar Baris",
-                    onClick = onTogglePlayRow,
-                    fillColor = if (isPlayingRow) TerracottaCoral else ClayMintTint,
-                    lipColor = if (isPlayingRow) ClayCoralLip else ClayMintTintLip,
-                    textColor = if (isPlayingRow) SurfaceWhite else ClayCocoa,
-                    leadingIcon = if (isPlayingRow) Icons.Rounded.Stop else Icons.AutoMirrored.Rounded.VolumeUp,
+            if (justPassedNotice != null) {
+                ClayGlassCard(
+                    fillColor = ClayMintTint,
+                    lipColor = ClayMintTintLip,
+                    cornerRadius = 14.dp,
+                    lipHeight = 2.dp,
+                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
                     modifier = Modifier
-                        .weight(1f)
-                        .fillMaxHeight()
-                        .testTag("mengaji_play_row_btn")
-                )
-                MengajiActionButton(
-                    text = if (isPlayingAll) "Berhenti" else "Baca Berurutan",
-                    onClick = onTogglePlayAll,
-                    fillColor = if (isPlayingAll) TerracottaCoral else ClaySunnyYellow,
-                    lipColor = if (isPlayingAll) ClayCoralLip else ClaySunnyLip,
-                    textColor = if (isPlayingAll) SurfaceWhite else ClayCocoa,
-                    leadingIcon = if (isPlayingAll) Icons.Rounded.Stop else Icons.Rounded.PlayArrow,
-                    modifier = Modifier
-                        .weight(1.15f)
-                        .fillMaxHeight()
-                        .testTag("mengaji_play_sequence_btn")
-                )
+                        .fillMaxWidth()
+                        .testTag("mengaji_passed_banner")
+                ) {
+                    Text(
+                        text = justPassedNotice,
+                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                        color = ClayCocoa,
+                        textAlign = TextAlign.Center,
+                        modifier = Modifier.fillMaxWidth()
+                    )
+                }
             }
 
-            // RTL Arabic Reading Rows
+            // Full-screen scrollable RTL Arabic book rows
             Column(
                 modifier = Modifier
+                    .weight(1f)
                     .fillMaxWidth()
+                    .verticalScroll(rememberScrollState())
                     .testTag("mengaji_rtl_board"),
-                verticalArrangement = Arrangement.spacedBy(10.dp)
+                verticalArrangement = Arrangement.spacedBy(if (isWide) 8.dp else 8.dp)
             ) {
                 page.rows.forEachIndexed { rowIdx, row ->
                     val maxArabicLen = row.maxOfOrNull { it.arabic.length } ?: 2
                     val arabicFontSize = when {
-                        maxArabicLen > 14 -> if (compact) 19.sp else 23.sp
-                        maxArabicLen >= 10 || row.size >= 4 -> if (compact) 21.sp else 26.sp
-                        maxArabicLen >= 6 -> if (compact) 23.sp else 30.sp
-                        else -> if (compact) 28.sp else 34.sp
+                        maxArabicLen > 28 -> if (isWide) 22.sp else 19.sp
+                        maxArabicLen > 16 -> if (isWide) 25.sp else 21.sp
+                        maxArabicLen >= 10 || row.size >= 5 -> if (isWide) 27.sp else 23.sp
+                        maxArabicLen >= 6 || row.size >= 4 -> if (isWide) 30.sp else 26.sp
+                        else -> if (isWide) 34.sp else 32.sp
                     }
-                    val arabicLineHeight = (arabicFontSize.value * 1.6f).sp
+                    val arabicLineHeight = (arabicFontSize.value * 1.55f).sp
+                    val tileMinHeight = when {
+                        showLatin && isWide -> 74.dp
+                        showLatin -> 76.dp
+                        isWide -> 68.dp
+                        else -> 66.dp
+                    }
 
                     CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Rtl) {
                         Row(
@@ -1044,24 +872,24 @@ private fun MengajiReadingCard(
                                 .fillMaxWidth()
                                 .height(IntrinsicSize.Min)
                                 .testTag("mengaji_row_$rowIdx"),
-                            horizontalArrangement = Arrangement.spacedBy(if (compact) 8.dp else 10.dp)
+                            horizontalArrangement = Arrangement.spacedBy(if (isWide) 10.dp else 6.dp)
                         ) {
                             row.forEachIndexed { colIdx, tile ->
                                 val isHighlighted = rowIdx == activeRowIndex && colIdx == activeColIndex
                                 ClayGlassCard(
                                     fillColor = if (isHighlighted) ClaySunnyTint else ClayCreamCanvas,
                                     lipColor = if (isHighlighted) ClaySunnyLip else ClayCardLip,
-                                    cornerRadius = 20.dp,
-                                    lipHeight = if (isHighlighted) 6.dp else 4.dp,
+                                    cornerRadius = 18.dp,
+                                    lipHeight = if (isHighlighted) 5.dp else 3.dp,
                                     contentPadding = PaddingValues(
-                                        horizontal = if (compact) 6.dp else 10.dp,
-                                        vertical = if (compact) 10.dp else 10.dp
+                                        horizontal = if (isWide) 10.dp else 4.dp,
+                                        vertical = if (isWide) 6.dp else 8.dp
                                     ),
                                     onClick = { onTapTile(rowIdx, colIdx, tile.audioText) },
                                     modifier = Modifier
                                         .weight(1f)
                                         .fillMaxHeight()
-                                        .heightIn(min = if (showLatin) 78.dp else 64.dp)
+                                        .heightIn(min = tileMinHeight)
                                         .testTag("mengaji_tile_${rowIdx}_${colIdx}")
                                 ) {
                                     Column(
@@ -1105,238 +933,203 @@ private fun MengajiReadingCard(
 }
 
 @Composable
-private fun MengajiRecordCompareCard(
+private fun MengajiBottomBar(
+    showNavLabels: Boolean,
+    hasPrev: Boolean,
+    hasNext: Boolean,
     isRecording: Boolean,
-    hasRecording: Boolean,
-    isPlayingMine: Boolean,
-    statusText: String,
-    compact: Boolean,
-    onToggleRecord: () -> Unit,
-    onTogglePlayMine: () -> Unit,
-    onPlayTeacher: () -> Unit
-) {
-    ClayGlassCard(
-        fillColor = ClayGlassWhite,
-        lipColor = ClayCardLip,
-        cornerRadius = 26.dp,
-        lipHeight = 5.dp,
-        contentPadding = PaddingValues(if (compact) 14.dp else 16.dp),
-        modifier = Modifier
-            .fillMaxWidth()
-            .testTag("mengaji_record_bar")
-    ) {
-        Column(
-            modifier = Modifier.fillMaxWidth(),
-            verticalArrangement = Arrangement.spacedBy(10.dp)
-        ) {
-            Text(
-                text = "Rekam & Bandingkan Suara",
-                style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
-                color = ClayCocoa
-            )
-
-            ClayGlassButton(
-                text = if (isRecording) "Berhenti Merekam" else "Rekam Suara",
-                onClick = onToggleRecord,
-                fillColor = if (isRecording) TerracottaCoral else ClayMintGreen,
-                lipColor = if (isRecording) ClayCoralLip else ClayMintLip,
-                textColor = if (isRecording) SurfaceWhite else ClayCocoa,
-                leadingIcon = if (isRecording) Icons.Rounded.Stop else Icons.Rounded.Mic,
-                height = 54.dp,
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .testTag("mengaji_record_btn")
-            )
-
-            Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .height(IntrinsicSize.Min),
-                horizontalArrangement = Arrangement.spacedBy(10.dp)
-            ) {
-                MengajiActionButton(
-                    text = if (isPlayingMine) "Berhenti" else "Dengar Suaraku",
-                    onClick = onTogglePlayMine,
-                    enabled = hasRecording && !isRecording,
-                    fillColor = if (hasRecording && !isRecording) ClaySunnyTint else ClayCreamCanvas,
-                    lipColor = if (hasRecording && !isRecording) ClaySunnyTintLip else ClayCardLip,
-                    textColor = ClayCocoa,
-                    leadingIcon = if (isPlayingMine) Icons.Rounded.Stop else Icons.Rounded.PlayArrow,
-                    modifier = Modifier
-                        .weight(1f)
-                        .fillMaxHeight()
-                        .testTag("mengaji_playback_btn")
-                )
-                MengajiActionButton(
-                    text = "Dengar Contoh Guru",
-                    onClick = onPlayTeacher,
-                    fillColor = ClayMintTint,
-                    lipColor = ClayMintTintLip,
-                    textColor = ClayCocoa,
-                    leadingIcon = Icons.AutoMirrored.Rounded.VolumeUp,
-                    modifier = Modifier
-                        .weight(1.1f)
-                        .fillMaxHeight()
-                        .testTag("mengaji_teacher_btn")
-                )
-            }
-
-            Text(
-                text = statusText,
-                style = MaterialTheme.typography.bodySmall,
-                color = InkMuted
-            )
-        }
-    }
-}
-
-@Composable
-private fun MengajiStampFooterCard(
     isPassed: Boolean,
-    justPassedNotice: String?,
-    hasNextPage: Boolean,
-    onRepeat: () -> Unit,
+    isToolsOpen: Boolean,
+    onPrev: () -> Unit,
+    onToggleRecord: () -> Unit,
     onMarkPassed: () -> Unit,
-    onGoNextPage: () -> Unit
+    onToggleTools: () -> Unit,
+    onNext: () -> Unit
 ) {
-    ClayGlassCard(
-        fillColor = ClayGlassWhite,
-        lipColor = ClayCardLip,
-        cornerRadius = 26.dp,
-        lipHeight = 5.dp,
-        contentPadding = PaddingValues(16.dp),
+    val pillLabelStyle = if (showNavLabels) {
+        MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold)
+    } else {
+        MaterialTheme.typography.labelMedium.copy(fontSize = 12.sp, fontWeight = FontWeight.ExtraBold)
+    }
+    val pillIconSize = if (showNavLabels) 18.dp else 16.dp
+    val pillPadH = if (showNavLabels) 10.dp else 4.dp
+
+    Row(
         modifier = Modifier
             .fillMaxWidth()
-            .testTag("mengaji_stamp_footer")
+            .testTag("mengaji_bottom_bar"),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(if (showNavLabels) 10.dp else 4.dp)
     ) {
-        Column(
-            modifier = Modifier.fillMaxWidth(),
-            verticalArrangement = Arrangement.spacedBy(10.dp)
+        // [‹ Hal] previous page
+        ClayGlassCard(
+            fillColor = if (hasPrev) ClayGlassWhite else ClayCreamCanvas.copy(alpha = 0.65f),
+            lipColor = if (hasPrev) ClayCardLip else ClayCardLip.copy(alpha = 0.45f),
+            cornerRadius = 999.dp,
+            lipHeight = 3.dp,
+            contentPadding = PaddingValues(horizontal = if (showNavLabels) 12.dp else 0.dp, vertical = 10.dp),
+            onClick = if (hasPrev) onPrev else null,
+            modifier = Modifier
+                .widthIn(min = HahoTokens.TouchTargetMin)
+                .heightIn(min = HahoTokens.TouchTargetMin)
+                .semantics { contentDescription = "Halaman sebelumnya" }
+                .testTag("mengaji_prev_page_btn")
         ) {
-            Text(
-                text = "Cap Lulus Orang Tua / Guru",
-                style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
-                color = ClayCocoa
-            )
-
             Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .height(IntrinsicSize.Min),
-                horizontalArrangement = Arrangement.spacedBy(10.dp)
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(2.dp, Alignment.CenterHorizontally),
+                modifier = Modifier.align(Alignment.Center)
             ) {
-                MengajiActionButton(
-                    text = "Ulangi Lagi",
-                    onClick = onRepeat,
-                    fillColor = ClayCoralTint,
-                    lipColor = ClayCoralTintLip,
-                    textColor = ClayCocoa,
-                    leadingIcon = Icons.Rounded.Refresh,
-                    modifier = Modifier
-                        .weight(0.9f)
-                        .fillMaxHeight()
-                        .testTag("mengaji_repeat_btn")
+                Icon(
+                    imageVector = Icons.Rounded.ChevronLeft,
+                    contentDescription = null,
+                    tint = if (hasPrev) ClayCocoa else InkMuted.copy(alpha = 0.5f),
+                    modifier = Modifier.size(22.dp)
                 )
-                MengajiActionButton(
-                    text = if (isPassed) "Sudah Lulus ★" else "Lulus Halaman Ini ★",
-                    onClick = onMarkPassed,
-                    fillColor = if (isPassed) ClayMintTint else ClaySunnyYellow,
-                    lipColor = if (isPassed) ClayMintTintLip else ClaySunnyLip,
-                    textColor = ClayCocoa,
-                    leadingIcon = Icons.Rounded.CheckCircle,
-                    modifier = Modifier
-                        .weight(1.35f)
-                        .fillMaxHeight()
-                        .testTag("mengaji_pass_btn")
-                )
-            }
-
-            if (justPassedNotice != null) {
-                ClayGlassCard(
-                    fillColor = ClayMintTint,
-                    lipColor = ClayMintTintLip,
-                    cornerRadius = 18.dp,
-                    lipHeight = 3.dp,
-                    contentPadding = PaddingValues(12.dp),
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .testTag("mengaji_passed_banner")
-                ) {
-                    Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
-                        Text(
-                            text = justPassedNotice,
-                            style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
-                            color = ClayCocoa
-                        )
-                        if (hasNextPage) {
-                            ClayGlassButton(
-                                text = "Halaman Berikutnya",
-                                onClick = onGoNextPage,
-                                fillColor = ClayCocoa,
-                                lipColor = ClayCocoaLip,
-                                textColor = SurfaceWhite,
-                                leadingIcon = Icons.AutoMirrored.Rounded.ArrowForward,
-                                height = 48.dp,
-                                modifier = Modifier
-                                    .fillMaxWidth()
-                                    .testTag("mengaji_next_page_btn")
-                            )
-                        }
-                    }
+                if (showNavLabels) {
+                    Text(
+                        text = "Hal",
+                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                        color = if (hasPrev) ClayCocoa else InkMuted.copy(alpha = 0.5f),
+                        maxLines = 1
+                    )
                 }
             }
-
-            Text(
-                text = "Untuk ketepatan makhraj dan tajwid, dampingi anak atau periksa bersama ustadz/ustadzah.",
-                style = MaterialTheme.typography.bodySmall,
-                color = InkMuted
-            )
         }
-    }
-}
 
-@Composable
-private fun MengajiActionButton(
-    text: String,
-    onClick: () -> Unit,
-    fillColor: Color,
-    lipColor: Color,
-    textColor: Color,
-    leadingIcon: ImageVector,
-    modifier: Modifier = Modifier,
-    enabled: Boolean = true
-) {
-    val effectiveFill = if (enabled) fillColor else fillColor.copy(alpha = 0.52f)
-    val effectiveLip = if (enabled) lipColor else lipColor.copy(alpha = 0.48f)
-    val effectiveText = if (enabled) textColor else textColor.copy(alpha = 0.55f)
-    ClayGlassCard(
-        fillColor = effectiveFill,
-        lipColor = effectiveLip,
-        cornerRadius = 999.dp,
-        lipHeight = 4.dp,
-        contentPadding = PaddingValues(horizontal = 10.dp, vertical = 10.dp),
-        onClick = if (enabled) onClick else null,
-        modifier = modifier.heightIn(min = HahoTokens.TouchTargetMin)
-    ) {
-        Row(
-            modifier = Modifier.fillMaxSize(),
-            horizontalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterHorizontally),
-            verticalAlignment = Alignment.CenterVertically
+        // [Rekam] compact mic pill
+        ClayGlassCard(
+            fillColor = if (isRecording) TerracottaCoral else ClayMintTint,
+            lipColor = if (isRecording) ClayCoralLip else ClayMintTintLip,
+            cornerRadius = 999.dp,
+            lipHeight = 4.dp,
+            contentPadding = PaddingValues(horizontal = pillPadH, vertical = 10.dp),
+            onClick = onToggleRecord,
+            modifier = Modifier
+                .weight(1.05f)
+                .heightIn(min = HahoTokens.TouchTargetMin)
+                .testTag("mengaji_record_btn")
         ) {
-            Icon(
-                imageVector = leadingIcon,
-                contentDescription = null,
-                tint = effectiveText,
-                modifier = Modifier.size(18.dp)
-            )
-            Text(
-                text = text,
-                style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                color = effectiveText,
-                textAlign = TextAlign.Center,
-                maxLines = 2,
-                overflow = TextOverflow.Ellipsis
-            )
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(3.dp, Alignment.CenterHorizontally)
+            ) {
+                Icon(
+                    imageVector = if (isRecording) Icons.Rounded.Stop else Icons.Rounded.Mic,
+                    contentDescription = null,
+                    tint = if (isRecording) SurfaceWhite else ClayCocoa,
+                    modifier = Modifier.size(pillIconSize)
+                )
+                Text(
+                    text = if (isRecording) "Henti" else "Rekam",
+                    style = pillLabelStyle,
+                    color = if (isRecording) SurfaceWhite else ClayCocoa,
+                    maxLines = 1
+                )
+            }
+        }
+
+        // [Lulus ★] stamp pill
+        ClayGlassCard(
+            fillColor = if (isPassed) ClayMintTint else ClaySunnyYellow,
+            lipColor = if (isPassed) ClayMintTintLip else ClaySunnyLip,
+            cornerRadius = 999.dp,
+            lipHeight = 4.dp,
+            contentPadding = PaddingValues(horizontal = pillPadH, vertical = 10.dp),
+            onClick = onMarkPassed,
+            modifier = Modifier
+                .weight(1.05f)
+                .heightIn(min = HahoTokens.TouchTargetMin)
+                .testTag("mengaji_pass_btn")
+        ) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(3.dp, Alignment.CenterHorizontally)
+            ) {
+                Icon(
+                    imageVector = if (isPassed) Icons.Rounded.CheckCircle else Icons.Rounded.Star,
+                    contentDescription = null,
+                    tint = if (isPassed) ForestTeal else ClayCocoa,
+                    modifier = Modifier.size(pillIconSize)
+                )
+                Text(
+                    text = if (showNavLabels && isPassed) "Lulus ★" else "Lulus",
+                    style = pillLabelStyle,
+                    color = ClayCocoa,
+                    maxLines = 1
+                )
+            }
+        }
+
+        // [▴ Alat] expand tools button
+        ClayGlassCard(
+            fillColor = if (isToolsOpen) ClayCocoa else ClayGlassWhite,
+            lipColor = if (isToolsOpen) ClayCocoaLip else ClayCardLip,
+            cornerRadius = 999.dp,
+            lipHeight = 4.dp,
+            contentPadding = PaddingValues(horizontal = pillPadH, vertical = 10.dp),
+            onClick = onToggleTools,
+            modifier = Modifier
+                .weight(0.90f)
+                .heightIn(min = HahoTokens.TouchTargetMin)
+                .testTag("mengaji_tools_toggle_btn")
+        ) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(2.dp, Alignment.CenterHorizontally)
+            ) {
+                Icon(
+                    imageVector = if (isToolsOpen) Icons.Rounded.ExpandMore else Icons.Rounded.ExpandLess,
+                    contentDescription = null,
+                    tint = if (isToolsOpen) SurfaceWhite else ClayCocoa,
+                    modifier = Modifier.size(pillIconSize)
+                )
+                Text(
+                    text = "Alat",
+                    style = pillLabelStyle,
+                    color = if (isToolsOpen) SurfaceWhite else ClayCocoa,
+                    maxLines = 1
+                )
+            }
+        }
+
+        // [Hal ›] next page
+        ClayGlassCard(
+            fillColor = if (hasNext) ClayGlassWhite else ClayCreamCanvas.copy(alpha = 0.65f),
+            lipColor = if (hasNext) ClayCardLip else ClayCardLip.copy(alpha = 0.45f),
+            cornerRadius = 999.dp,
+            lipHeight = 3.dp,
+            contentPadding = PaddingValues(horizontal = if (showNavLabels) 12.dp else 0.dp, vertical = 10.dp),
+            onClick = if (hasNext) onNext else null,
+            modifier = Modifier
+                .widthIn(min = HahoTokens.TouchTargetMin)
+                .heightIn(min = HahoTokens.TouchTargetMin)
+                .semantics { contentDescription = "Halaman berikutnya" }
+                .testTag("mengaji_next_page_btn")
+        ) {
+            Row(
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(2.dp, Alignment.CenterHorizontally),
+                modifier = Modifier.align(Alignment.Center)
+            ) {
+                if (showNavLabels) {
+                    Text(
+                        text = "Hal",
+                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                        color = if (hasNext) ClayCocoa else InkMuted.copy(alpha = 0.5f),
+                        maxLines = 1
+                    )
+                }
+                Icon(
+                    imageVector = Icons.Rounded.ChevronRight,
+                    contentDescription = null,
+                    tint = if (hasNext) ClayCocoa else InkMuted.copy(alpha = 0.5f),
+                    modifier = Modifier.size(22.dp)
+                )
+            }
         }
     }
 }
