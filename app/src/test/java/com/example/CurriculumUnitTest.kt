@@ -190,11 +190,23 @@ class CurriculumUnitTest {
     }
 
     @Test
-    fun `Play-safe auto-update validator blocks unsafe URLs, path traversal, and non-JSON files`() {
+    fun `Play-safe auto-update validator blocks unsafe URLs, private hosts, path traversal, and non-JSON files`() {
         assertTrue(com.example.data.update.UpdateValidator.isSafeHttpsUrl("https://sekolah.id/haho/manifest.json"))
+        assertTrue(com.example.data.update.UpdateValidator.isSafeHttpsUrl("https://raw.githubusercontent.com/hystericmoon/haho-learn/main/manifest.json"))
         assertFalse(com.example.data.update.UpdateValidator.isSafeHttpsUrl("http://insecure.example/manifest.json"))
         assertFalse(com.example.data.update.UpdateValidator.isSafeHttpsUrl("https://bad url.id/m.json"))
         assertFalse(com.example.data.update.UpdateValidator.isSafeHttpsUrl(""))
+        // SSRF / local network / embedded credential protections
+        assertFalse(com.example.data.update.UpdateValidator.isSafeHttpsUrl("https://localhost/manifest.json"))
+        assertFalse(com.example.data.update.UpdateValidator.isSafeHttpsUrl("https://printer.local/manifest.json"))
+        assertFalse(com.example.data.update.UpdateValidator.isSafeHttpsUrl("https://127.0.0.1/manifest.json"))
+        assertFalse(com.example.data.update.UpdateValidator.isSafeHttpsUrl("https://10.0.0.5/manifest.json"))
+        assertFalse(com.example.data.update.UpdateValidator.isSafeHttpsUrl("https://172.16.0.1/manifest.json"))
+        assertFalse(com.example.data.update.UpdateValidator.isSafeHttpsUrl("https://192.168.1.10/manifest.json"))
+        assertFalse(com.example.data.update.UpdateValidator.isSafeHttpsUrl("https://169.254.169.254/latest/meta-data/"))
+        assertFalse(com.example.data.update.UpdateValidator.isSafeHttpsUrl("https://[::1]/manifest.json"))
+        assertFalse(com.example.data.update.UpdateValidator.isSafeHttpsUrl("https://user:pass@sekolah.id/manifest.json"))
+        assertFalse(com.example.data.update.UpdateValidator.isSafeHttpsUrl("https://sekolah.id/manifest.json\r\nX-Injected: 1"))
 
         assertTrue(com.example.data.update.UpdateValidator.isSafeRelativeContentPath("matematika/fase_a.json"))
         assertFalse(com.example.data.update.UpdateValidator.isSafeRelativeContentPath("../evil.json"))
@@ -227,6 +239,31 @@ class CurriculumUnitTest {
         assertFalse(com.example.data.update.UpdateValidator.isAppUpdateNeeded(2, parsed))
         assertTrue(com.example.data.update.UpdateValidator.isContentUpdateNeeded(1, parsed))
         assertFalse(com.example.data.update.UpdateValidator.isContentUpdateNeeded(3, parsed))
+    }
+
+    @Test
+    fun `WeeklyReportGenerator escapes HTML injection vectors in certificate and report templates`() {
+        val report = com.example.report.WeeklyReportData(
+            childName = "<script>alert('xss')</script>",
+            kelas = 3,
+            fase = "B\"><img src=x>",
+            generatedDateLabel = "20 Des '26",
+            totalStars = 12,
+            totalStickers = 3,
+            topicsCompletedTotal = 5,
+            topicsPlayedLast7Days = 3,
+            averageMasteryPercent = 84,
+            dueReviewCount = 1,
+            portfolioCount = 2,
+            elementSummaries = emptyList(),
+            recommendationText = "Tetap semangat & belajar!"
+        )
+        val certHtml = com.example.report.WeeklyReportGenerator.buildCertificateHtml(report)
+        assertFalse("Certificate HTML must not contain raw <script>", certHtml.contains("<script>"))
+        assertFalse("Certificate HTML must not contain raw <img", certHtml.contains("<img"))
+        assertTrue(certHtml.contains("&lt;script&gt;alert(&#39;xss&#39;)&lt;/script&gt;"))
+        assertTrue(certHtml.contains("B&quot;&gt;&lt;img src=x&gt;"))
+        assertTrue(certHtml.contains("20 Des &#39;26"))
     }
 
     @Test

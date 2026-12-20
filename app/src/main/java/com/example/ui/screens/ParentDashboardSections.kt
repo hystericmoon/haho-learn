@@ -1075,7 +1075,7 @@ internal fun FamilyPrintAndCoPlayCard(
                 )
             }
             ClayGlassButton(
-                text = "Buka Kartu Obrolan Belajar Bareng",
+                text = "Kartu Obrolan Keluarga",
                 onClick = onOpenCoPlay,
                 fillColor = ClayMintTint,
                 lipColor = ClayMintTintLip,

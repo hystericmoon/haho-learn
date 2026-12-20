@@ -161,7 +161,23 @@ class VoicePackManager private constructor(context: Context) {
             .build()
         val body = http.newCall(req).execute().use { r ->
             if (!r.isSuccessful) throw IOException("HTTP ${r.code}")
-            r.body?.string().orEmpty()
+            val respBody = r.body ?: throw IOException("Daftar suara kosong")
+            if (respBody.contentLength() > MAX_INDEX_BYTES) {
+                throw IOException("Daftar suara terlalu besar")
+            }
+            val out = java.io.ByteArrayOutputStream()
+            respBody.byteStream().use { input ->
+                val buf = ByteArray(16 * 1024)
+                var total = 0L
+                while (true) {
+                    val n = input.read(buf)
+                    if (n < 0) break
+                    total += n
+                    if (total > MAX_INDEX_BYTES) throw IOException("Daftar suara terlalu besar")
+                    out.write(buf, 0, n)
+                }
+            }
+            out.toString(Charsets.UTF_8.name())
         }
         return indexAdapter.fromJson(body) ?: throw IOException("Daftar suara tidak terbaca")
     }
@@ -234,8 +250,12 @@ class VoicePackManager private constructor(context: Context) {
                         coroutineContext.ensureActive()
                         val n = input.read(buf)
                         if (n < 0) break
-                        out.write(buf, 0, n)
                         got += n
+                        if (got > pack.bytes) {
+                            dest.delete()
+                            throw IOException("Ukuran berkas suara melebihi perkiraan")
+                        }
+                        out.write(buf, 0, n)
                         if (got - lastReport >= 256 * 1024) {
                             lastReport = got
                             onBytes(got)
@@ -261,6 +281,7 @@ class VoicePackManager private constructor(context: Context) {
     }
 
     private suspend fun unpack(zip: File, wanted: Set<String>) {
+        val voiceCanonical = voiceDir.canonicalPath
         ZipInputStream(zip.inputStream().buffered()).use { zin ->
             val buf = ByteArray(64 * 1024)
             while (true) {
@@ -269,14 +290,25 @@ class VoicePackManager private constructor(context: Context) {
                 val key = if (entry.isDirectory) null else VoicePackPlanner.keyOfEntry(entry.name)
                 if (key == null || key !in wanted) continue
                 val tmp = File(voiceDir, "$key.ogg.tmp")
+                val target = File(voiceDir, "$key.ogg")
+                if (!tmp.canonicalPath.startsWith(voiceCanonical + File.separator) ||
+                    !target.canonicalPath.startsWith(voiceCanonical + File.separator)
+                ) {
+                    throw IOException("Lokasi berkas suara tidak valid")
+                }
+                var written = 0L
                 FileOutputStream(tmp).use { out ->
                     while (true) {
                         val n = zin.read(buf)
                         if (n < 0) break
+                        written += n
+                        if (written > MAX_CLIP_BYTES) {
+                            tmp.delete()
+                            throw IOException("Ukuran klip suara melebihi batas aman")
+                        }
                         out.write(buf, 0, n)
                     }
                 }
-                val target = File(voiceDir, "$key.ogg")
                 if (!tmp.renameTo(target)) {
                     target.delete()
                     if (!tmp.renameTo(target)) throw IOException("Tidak bisa menyimpan $key")
@@ -301,6 +333,9 @@ class VoicePackManager private constructor(context: Context) {
         private const val MIN_FREE = 50L * 1024 * 1024
         const val INDEX_NAME = "voice-index.json"
         const val BASE_URL = "https://github.com/hystericmoon/haho-learn/releases/download/voice-pack/"
+
+        private const val MAX_INDEX_BYTES = 10L * 1024L * 1024L
+        private const val MAX_CLIP_BYTES = 2L * 1024L * 1024L
 
         @Volatile private var instance: VoicePackManager? = null
 

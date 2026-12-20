@@ -320,7 +320,7 @@ object WeeklyReportGenerator {
                 <div class="sub">Diberikan dengan bangga atas semangat belajar dan ketekunan kepada:</div>
                 <div class="name">${escapeHtml(report.childName)}</div>
                 <div class="desc">
-                  Siswa Kelas ${report.kelas} SD (Fase ${report.fase}) yang telah berlatih dengan tekun,
+                  Siswa Kelas ${report.kelas} SD (Fase ${escapeHtml(report.fase)}) yang telah berlatih dengan tekun,
                   jujur, dan penuh semangat menuntut ilmu yang bermanfaat.
                 </div>
                 <div class="stats">
@@ -828,4 +828,5 @@ object WeeklyReportGenerator {
             .replace("<", "&lt;")
             .replace(">", "&gt;")
             .replace("\"", "&quot;")
+            .replace("'", "&#39;")
 }

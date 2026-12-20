@@ -1,19 +1,24 @@
-<?xml version="1.0" encoding="utf-8"?><!--
-   Sample data extraction rules file; uncomment and customize as necessary.
-   See https://developer.android.com/about/versions/12/backup-restore#xml-changes
-   for details.
--->
+<?xml version="1.0" encoding="utf-8"?>
 <data-extraction-rules>
     <cloud-backup>
-        <!-- TODO: Use <include> and <exclude> to control what is backed up.
-        <include .../>
-        <exclude .../>
-        -->
+        <!-- Exclude large downloaded voice packs, update overlays, and device-local security/auth prefs -->
+        <exclude domain="file" path="voice" />
+        <exclude domain="file" path="voice_dl" />
+        <exclude domain="file" path="content_updates" />
+        <exclude domain="sharedpref" path="haho_auth_prefs.xml" />
+        <exclude domain="sharedpref" path="haho_voice_pack.xml" />
+        <exclude domain="sharedpref" path="haho_content_overlay.xml" />
+        <exclude domain="sharedpref" path="haho_audio_prefs.xml" />
+        <exclude domain="sharedpref" path="haho_appcheck_harness_prefs.xml" />
     </cloud-backup>
-    <!--
     <device-transfer>
-        <include .../>
-        <exclude .../>
+        <exclude domain="file" path="voice" />
+        <exclude domain="file" path="voice_dl" />
+        <exclude domain="file" path="content_updates" />
+        <exclude domain="sharedpref" path="haho_auth_prefs.xml" />
+        <exclude domain="sharedpref" path="haho_voice_pack.xml" />
+        <exclude domain="sharedpref" path="haho_content_overlay.xml" />
+        <exclude domain="sharedpref" path="haho_audio_prefs.xml" />
+        <exclude domain="sharedpref" path="haho_appcheck_harness_prefs.xml" />
     </device-transfer>
-    -->
 </data-extraction-rules>

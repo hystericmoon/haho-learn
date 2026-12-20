@@ -210,7 +210,7 @@ fun CreateReflectScreen(
                             style = (if (isCompactBar) MaterialTheme.typography.titleMedium else MaterialTheme.typography.titleLarge)
                                 .copy(fontWeight = FontWeight.ExtraBold),
                             color = ClayCocoa,
-                            maxLines = 1,
+                            maxLines = 2,
                             overflow = TextOverflow.Ellipsis
                         )
                         Text(

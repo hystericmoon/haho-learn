@@ -23,12 +23,19 @@ import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ensureActive
 import kotlinx.coroutines.withContext
+import android.content.pm.PackageManager
+import android.content.pm.Signature
 import okhttp3.CacheControl
+import okhttp3.HttpUrl.Companion.toHttpUrlOrNull
 import okhttp3.OkHttpClient
 import okhttp3.Request
+import okhttp3.ResponseBody
+import java.io.ByteArrayOutputStream
 import java.io.File
 import java.io.IOException
 import java.io.FileOutputStream
+import java.net.InetAddress
+import java.security.MessageDigest
 import java.util.concurrent.TimeUnit
 import kotlin.coroutines.coroutineContext
 
@@ -118,7 +125,45 @@ sealed interface ApkDownloadState {
 object UpdateValidator {
     fun isSafeHttpsUrl(url: String): Boolean {
         val trimmed = url.trim()
-        return trimmed.startsWith("https://") && trimmed.length > 10 && !trimmed.contains(" ")
+        if (trimmed.isEmpty() || trimmed.any { it.isWhitespace() || it.isISOControl() }) return false
+        val parsed = trimmed.toHttpUrlOrNull() ?: return false
+        if (!parsed.isHttps) return false
+        if (parsed.username.isNotEmpty() || parsed.password.isNotEmpty()) return false
+        return isSafePublicHost(parsed.host)
+    }
+
+    internal fun isSafePublicHost(rawHost: String): Boolean {
+        val host = rawHost.trim().lowercase().removePrefix("[").removeSuffix("]")
+        if (host.isEmpty()) return false
+        if (host == "localhost" || host.endsWith(".localhost") || host.endsWith(".local")) return false
+        // Reject raw IPv4 / IPv6 literals pointing to loopback, private, link-local, or unspecified ranges.
+        val isIpv4Literal = host.all { it.isDigit() || it == '.' } && host.count { it == '.' } == 3
+        val isIpv6Literal = host.contains(':')
+        if (isIpv4Literal || isIpv6Literal) {
+            val addr = runCatching { InetAddress.getByName(host) }.getOrNull() ?: return false
+            if (addr.isAnyLocalAddress || addr.isLoopbackAddress || addr.isLinkLocalAddress ||
+                addr.isSiteLocalAddress || addr.isMulticastAddress
+            ) {
+                return false
+            }
+            val bytes = addr.address
+            if (bytes.size == 4) {
+                val b0 = bytes[0].toInt() and 0xFF
+                val b1 = bytes[1].toInt() and 0xFF
+                // Block 0.0.0.0/8, 100.64.0.0/10 (CGNAT), 169.254.0.0/16, 127.0.0.0/8, 10/8, 172.16/12, 192.168/16
+                if (b0 == 0 || b0 == 10 || b0 == 127) return false
+                if (b0 == 100 && b1 in 64..127) return false
+                if (b0 == 169 && b1 == 254) return false
+                if (b0 == 172 && b1 in 16..31) return false
+                if (b0 == 192 && b1 == 168) return false
+            } else if (bytes.size == 16) {
+                val b0 = bytes[0].toInt() and 0xFF
+                // Block IPv6 unique local fc00::/7 and link-local fe80::/10
+                if ((b0 and 0xFE) == 0xFC) return false
+                if (b0 == 0xFE && ((bytes[1].toInt() and 0xC0) == 0x80)) return false
+            }
+        }
+        return true
     }
 
     fun isSafeRelativeContentPath(path: String): Boolean {
@@ -146,14 +191,42 @@ class AppUpdateManager(
         const val DEFAULT_LATEST_APK_URL =
             "https://github.com/hystericmoon/haho-learn/releases/latest/download/haho-learn-latest.apk"
 
-        /** Rejects any hop (including redirects) that is not https. */
+        private const val MAX_MANIFEST_BYTES = 512L * 1024L
+        private const val MAX_OVERLAY_JSON_BYTES = 4L * 1024L * 1024L
+        private const val MAX_APK_BYTES = 150L * 1024L * 1024L
+
+        /** Rejects any hop (including redirects) that is not HTTPS or targets a private/loopback host. */
         private object HttpsOnlyInterceptor : okhttp3.Interceptor {
             override fun intercept(chain: okhttp3.Interceptor.Chain): okhttp3.Response {
-                if (!chain.request().url.isHttps) {
+                val url = chain.request().url
+                if (!url.isHttps || !UpdateValidator.isSafePublicHost(url.host)) {
                     throw IOException("Sambungan tidak aman ditolak.")
                 }
                 return chain.proceed(chain.request())
             }
+        }
+
+        private fun readBoundedUtf8(body: ResponseBody?, maxBytes: Long): String {
+            if (body == null) return ""
+            val declared = body.contentLength()
+            if (declared > maxBytes) {
+                throw IOException("Ukuran data pembaruan terlalu besar.")
+            }
+            val out = ByteArrayOutputStream()
+            body.byteStream().use { input ->
+                val buf = ByteArray(16 * 1024)
+                var total = 0L
+                while (true) {
+                    val read = input.read(buf)
+                    if (read == -1) break
+                    total += read
+                    if (total > maxBytes) {
+                        throw IOException("Ukuran data pembaruan terlalu besar.")
+                    }
+                    out.write(buf, 0, read)
+                }
+            }
+            return out.toString(Charsets.UTF_8.name())
         }
 
         fun versionedReleaseApkUrl(versionName: String): String {
@@ -253,7 +326,7 @@ class AppUpdateManager(
                     }
                     return@withContext UpdateCheckResult.Error(hint)
                 }
-                response.body?.string().orEmpty()
+                readBoundedUtf8(response.body, MAX_MANIFEST_BYTES)
             }
 
             val manifest = manifestAdapter.fromJson(bodyJson)
@@ -390,6 +463,10 @@ class AppUpdateManager(
                     val body = response.body
                         ?: throw IllegalStateException("Respons unduhan kosong.")
                     val totalBytes = body.contentLength()
+                    if (totalBytes > MAX_APK_BYTES) {
+                        lastError = IllegalStateException("Ukuran berkas pembaruan melebihi batas aman.")
+                        return@use
+                    }
                     onProgress(0L, totalBytes)
 
                     body.byteStream().use { input ->
@@ -401,8 +478,11 @@ class AppUpdateManager(
                                 coroutineContext.ensureActive()
                                 val read = input.read(buffer)
                                 if (read == -1) break
-                                output.write(buffer, 0, read)
                                 downloaded += read
+                                if (downloaded > MAX_APK_BYTES) {
+                                    throw IOException("Ukuran berkas pembaruan melebihi batas aman.")
+                                }
+                                output.write(buffer, 0, read)
                                 val now = System.currentTimeMillis()
                                 if (now - lastReportAt >= 120L) {
                                     lastReportAt = now
@@ -452,11 +532,45 @@ class AppUpdateManager(
     @Suppress("DEPRECATION")
     private fun isExpectedPackage(file: File, expectedVersionCode: Int): Boolean {
         if (expectedVersionCode <= 0) return false
-        val info = context.packageManager.getPackageArchiveInfo(file.absolutePath, 0)
+        val pm = context.packageManager
+        val sigFlags = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
+            PackageManager.GET_SIGNING_CERTIFICATES
+        } else {
+            PackageManager.GET_SIGNATURES
+        }
+        val info = pm.getPackageArchiveInfo(file.absolutePath, sigFlags)
+            ?: pm.getPackageArchiveInfo(file.absolutePath, 0)
             ?: return false
         if (info.packageName != context.packageName) return false
-        return androidx.core.content.pm.PackageInfoCompat.getLongVersionCode(info) ==
+        if (androidx.core.content.pm.PackageInfoCompat.getLongVersionCode(info) !=
             expectedVersionCode.toLong()
+        ) {
+            return false
+        }
+        // Verify signing certificate matches installed APK whenever both expose signing info.
+        val installedInfo = runCatching { pm.getPackageInfo(context.packageName, sigFlags) }.getOrNull()
+        val installedDigests = extractCertDigests(installedInfo)
+        val archiveDigests = extractCertDigests(info)
+        if (installedDigests.isNotEmpty() && archiveDigests.isNotEmpty() && installedDigests != archiveDigests) {
+            return false
+        }
+        return true
+    }
+
+    @Suppress("DEPRECATION")
+    private fun extractCertDigests(info: android.content.pm.PackageInfo?): Set<String> {
+        if (info == null) return emptySet()
+        val sigs: Array<Signature> = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
+            info.signingInfo?.apkContentsSigners ?: emptyArray()
+        } else {
+            info.signatures ?: emptyArray()
+        }
+        if (sigs.isEmpty()) return emptySet()
+        val md = MessageDigest.getInstance("SHA-256")
+        return sigs.mapTo(HashSet()) { sig ->
+            md.reset()
+            md.digest(sig.toByteArray()).joinToString("") { "%02x".format(it) }
+        }
     }
 
     private fun isValidApkZipFile(file: File): Boolean {
@@ -533,7 +647,7 @@ class AppUpdateManager(
                 val req = Request.Builder().url(entry.url.trim()).build()
                 val text = httpClient.newCall(req).execute().use { resp ->
                     if (!resp.isSuccessful || !resp.request.url.isHttps) return@use null
-                    resp.body?.string()
+                    readBoundedUtf8(resp.body, MAX_OVERLAY_JSON_BYTES)
                 } ?: return null
 
                 if (!isValidOverlayContent(entry.relativePath, text)) return null

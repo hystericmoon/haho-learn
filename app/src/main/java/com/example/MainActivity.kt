@@ -205,13 +205,12 @@ fun HahoLearnApp(
                 } else {
                     null
                 }
-                val updateManager = AppUpdateManager(app)
                 val speaker = IndonesianTtsSpeaker(app)
                 val audioPrefs = app.getSharedPreferences("haho_audio_prefs", Context.MODE_PRIVATE)
                 HahoViewModel(
                     repository = curriculumRepo,
                     cloudSyncRepository = cloudSyncRepo,
-                    updateManager = updateManager,
+                    updateManager = appUpdateManager,
                     speaker = speaker,
                     audioPrefs = audioPrefs,
                     currentUserId = currentUserId,
@@ -226,7 +225,13 @@ fun HahoLearnApp(
         { apkFile ->
             try {
                 context.startActivity(appUpdateManager.createInstallApkIntent(apkFile))
-            } catch (_: Exception) {
+            } catch (e: Exception) {
+                android.util.Log.w("HahoUpdate", "Cannot open APK installer", e)
+                android.widget.Toast.makeText(
+                    context,
+                    "Pemasang aplikasi belum bisa dibuka di perangkat ini.",
+                    android.widget.Toast.LENGTH_LONG
+                ).show()
             }
         }
     }
@@ -237,7 +242,7 @@ fun HahoLearnApp(
         viewModel.onInstallPermissionReturned(onLaunchInstaller = launchSystemApkInstaller)
     }
 
-    val startInAppApkUpdate: () -> Unit = remember(viewModel, appUpdateManager, unknownSourcesLauncher) {
+    val startInAppApkUpdate: () -> Unit = remember(viewModel, appUpdateManager, unknownSourcesLauncher, context) {
         {
             viewModel.downloadAndInstallAppUpdate(
                 onLaunchInstaller = launchSystemApkInstaller,
@@ -246,7 +251,13 @@ fun HahoLearnApp(
                         unknownSourcesLauncher.launch(
                             appUpdateManager.createUnknownSourcesSettingsIntent()
                         )
-                    } catch (_: Exception) {
+                    } catch (e: Exception) {
+                        android.util.Log.w("HahoUpdate", "Cannot open unknown sources settings", e)
+                        android.widget.Toast.makeText(
+                            context,
+                            "Pengaturan izin pemasangan belum bisa dibuka otomatis.",
+                            android.widget.Toast.LENGTH_LONG
+                        ).show()
                     }
                 }
             )

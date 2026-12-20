@@ -889,13 +889,13 @@ private fun SegmentedTabItem(
             )
             .clip(RoundedCornerShape(HahoTokens.RadiusPill))
             .clickable(onClick = onClick)
-            .padding(horizontal = if (compact) 8.dp else 16.dp, vertical = 8.dp),
+            .padding(horizontal = if (compact) 4.dp else 16.dp, vertical = 8.dp),
         horizontalArrangement = Arrangement.Center,
         verticalAlignment = Alignment.CenterVertically
     ) {
         Text(
             text = label,
-            style = (if (compact) MaterialTheme.typography.labelLarge else MaterialTheme.typography.titleSmall).copy(
+            style = (if (compact) MaterialTheme.typography.labelMedium else MaterialTheme.typography.titleSmall).copy(
                 fontWeight = if (selected) FontWeight.ExtraBold else FontWeight.SemiBold
             ),
             color = if (selected) SurfaceWhite else InkMuted,
@@ -905,8 +905,8 @@ private fun SegmentedTabItem(
         if (showDot) {
             Box(
                 modifier = Modifier
-                    .padding(start = 6.dp)
-                    .size(8.dp)
+                    .padding(start = 4.dp)
+                    .size(7.dp)
                     .background(dotColor, CircleShape)
             )
         }

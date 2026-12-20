@@ -753,4 +753,4 @@ fun PhonicsScreen(
     }
 }
 
-private val PHONICS_BUTTONS_STACK_BELOW = 400.dp
+private val PHONICS_BUTTONS_STACK_BELOW = 460.dp

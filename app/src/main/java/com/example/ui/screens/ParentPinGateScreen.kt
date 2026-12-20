@@ -14,6 +14,7 @@ import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.safeDrawing
 import androidx.compose.foundation.layout.size
@@ -62,6 +63,7 @@ import com.example.ui.theme.ClaySunnyLip
 import com.example.ui.theme.ClaySunnyTint
 import com.example.ui.theme.ClaySunnyTintLip
 import com.example.ui.theme.ClaySunnyYellow
+import com.example.ui.theme.HahoTokens
 import com.example.ui.theme.InkMuted
 import com.example.ui.theme.SurfaceWhite
 
@@ -372,15 +374,22 @@ private fun PinNumericPadPane(
                         onClick = { onAppendDigit(digit) },
                         modifier = Modifier
                             .weight(1f)
+                            .heightIn(min = HahoTokens.TouchTargetMin)
                             .testTag("pin_key_$digit")
                     ) {
-                        Text(
-                            text = digit,
-                            style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
-                            color = ClayCocoa,
-                            textAlign = TextAlign.Center,
-                            modifier = Modifier.fillMaxWidth()
-                        )
+                        Box(
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .heightIn(min = 24.dp),
+                            contentAlignment = Alignment.Center
+                        ) {
+                            Text(
+                                text = digit,
+                                style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
+                                color = ClayCocoa,
+                                textAlign = TextAlign.Center
+                            )
+                        }
                     }
                 }
             }
@@ -399,15 +408,22 @@ private fun PinNumericPadPane(
                 onClick = onClear,
                 modifier = Modifier
                     .weight(1f)
+                    .heightIn(min = HahoTokens.TouchTargetMin)
                     .testTag("pin_key_clear")
             ) {
-                Text(
-                    text = "Ulang",
-                    style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
-                    color = ClayCocoa,
-                    textAlign = TextAlign.Center,
-                    modifier = Modifier.fillMaxWidth()
-                )
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .heightIn(min = 24.dp),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Text(
+                        text = "Ulang",
+                        style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                        color = ClayCocoa,
+                        textAlign = TextAlign.Center
+                    )
+                }
             }
             ClayGlassCard(
                 fillColor = SurfaceWhite,
@@ -418,15 +434,22 @@ private fun PinNumericPadPane(
                 onClick = { onAppendDigit("0") },
                 modifier = Modifier
                     .weight(1f)
+                    .heightIn(min = HahoTokens.TouchTargetMin)
                     .testTag("pin_key_0")
             ) {
-                Text(
-                    text = "0",
-                    style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
-                    color = ClayCocoa,
-                    textAlign = TextAlign.Center,
-                    modifier = Modifier.fillMaxWidth()
-                )
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .heightIn(min = 24.dp),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Text(
+                        text = "0",
+                        style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
+                        color = ClayCocoa,
+                        textAlign = TextAlign.Center
+                    )
+                }
             }
             ClayGlassCard(
                 fillColor = ClaySunnyTint,
@@ -437,9 +460,15 @@ private fun PinNumericPadPane(
                 onClick = onBackspace,
                 modifier = Modifier
                     .weight(1f)
+                    .heightIn(min = HahoTokens.TouchTargetMin)
                     .testTag("pin_key_backspace")
             ) {
-                Box(modifier = Modifier.fillMaxWidth(), contentAlignment = Alignment.Center) {
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .heightIn(min = 24.dp),
+                    contentAlignment = Alignment.Center
+                ) {
                     Icon(
                         imageVector = Icons.AutoMirrored.Rounded.Backspace,
                         contentDescription = stringResource(R.string.cd_backspace),

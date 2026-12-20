@@ -1,8 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
-<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
-    <item
-        android:width="66dp"
-        android:height="66dp"
-        android:drawable="@drawable/haho_launcher_icon_1796801065897"
-        android:gravity="center" />
-</layer-list>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Clean monochrome adaptive icon silhouette (open book + sparkle) for Android 13+ themed icons -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="0.62"
+        android:scaleY="0.62">
+        <!-- Left page -->
+        <path
+            android:fillColor="#FF000000"
+            android:pathData="M24,38 C24,34 27,31 31,31 L50,31 C52.2,31 53.5,32.4 53.5,34.5 L53.5,73 C53.5,74.8 52,76 50.2,75.5 C44,73.5 34,73.5 27.5,75.2 C25.5,75.7 24,74.3 24,72.2 Z" />
+        <!-- Right page -->
+        <path
+            android:fillColor="#FF000000"
+            android:pathData="M84,38 C84,34 81,31 77,31 L58,31 C55.8,31 54.5,32.4 54.5,34.5 L54.5,73 C54.5,74.8 56,76 57.8,75.5 C64,73.5 74,73.5 80.5,75.2 C82.5,75.7 84,74.3 84,72.2 Z" />
+        <!-- Top 4-point learning sparkle -->
+        <path
+            android:fillColor="#FF000000"
+            android:pathData="M54,14 L56.8,21.2 L64,24 L56.8,26.8 L54,34 L51.2,26.8 L44,24 L51.2,21.2 Z" />
+    </group>
+</vector>

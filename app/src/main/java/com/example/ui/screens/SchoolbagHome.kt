@@ -99,6 +99,7 @@ import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.role
 import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
@@ -478,42 +479,49 @@ internal fun SchoolbagSideRail(
     onSelectRoom: (SchoolbagRoom) -> Unit,
     modifier: Modifier = Modifier
 ) {
-    Row(modifier = modifier.fillMaxHeight()) {
-        Column(
-            modifier = Modifier
-                .width(114.dp)
-                .fillMaxHeight()
-                .background(ClayGlassBar)
-                .padding(horizontal = 10.dp, vertical = 14.dp),
-            verticalArrangement = Arrangement.spacedBy(12.dp),
-            horizontalAlignment = Alignment.CenterHorizontally
-        ) {
-            // Official 3D Clay Haho Learn logo matching Login, Splash & Grade Picker
-            Image(
-                painter = painterResource(id = R.drawable.clay_haho_logo),
-                contentDescription = "Haho Learn",
-                contentScale = ContentScale.Fit,
+    BoxWithConstraints(modifier = modifier.fillMaxHeight()) {
+        val compactRail = maxHeight < 460.dp
+        Row(modifier = Modifier.fillMaxHeight()) {
+            Column(
                 modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(horizontal = 4.dp, vertical = 2.dp)
-                    .height(48.dp)
-            )
-            SchoolbagRoom.entries.forEach { room ->
-                ClayNavTab(
-                    room = room,
-                    isActive = room == activeRoom,
-                    compact = false,
-                    onClick = { onSelectRoom(room) },
-                    modifier = Modifier.fillMaxWidth()
+                    .width(if (compactRail) 108.dp else 122.dp)
+                    .fillMaxHeight()
+                    .background(ClayGlassBar)
+                    .verticalScroll(rememberScrollState())
+                    .padding(
+                        horizontal = if (compactRail) 6.dp else 8.dp,
+                        vertical = if (compactRail) 8.dp else 14.dp
+                    ),
+                verticalArrangement = Arrangement.spacedBy(if (compactRail) 6.dp else 12.dp),
+                horizontalAlignment = Alignment.CenterHorizontally
+            ) {
+                // Official 3D Clay Haho Learn logo matching Login, Splash & Grade Picker
+                Image(
+                    painter = painterResource(id = R.drawable.clay_haho_logo),
+                    contentDescription = "Haho Learn",
+                    contentScale = ContentScale.Fit,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .padding(horizontal = 4.dp, vertical = 2.dp)
+                        .height(if (compactRail) 36.dp else 48.dp)
                 )
+                SchoolbagRoom.entries.forEach { room ->
+                    ClayNavTab(
+                        room = room,
+                        isActive = room == activeRoom,
+                        compact = compactRail,
+                        onClick = { onSelectRoom(room) },
+                        modifier = Modifier.fillMaxWidth()
+                    )
+                }
             }
+            Box(
+                modifier = Modifier
+                    .width(2.dp)
+                    .fillMaxHeight()
+                    .background(ClayCardLip.copy(alpha = 0.55f))
+            )
         }
-        Box(
-            modifier = Modifier
-                .width(2.dp)
-                .fillMaxHeight()
-                .background(ClayCardLip.copy(alpha = 0.55f))
-        )
     }
 }
 
@@ -1115,12 +1123,15 @@ internal fun TodayRoom(
             }
         }
 
-        // Pagination dots cleanly above bottom dock
+        // Decorative pagination indicator above bottom dock (page switching via top pills or swipe)
         Row(
             modifier = Modifier
                 .align(Alignment.BottomCenter)
                 .windowInsetsPadding(WindowInsets.navigationBars)
-                .padding(bottom = bottomDockClearance + 2.dp),
+                .padding(bottom = bottomDockClearance + 2.dp)
+                .semantics(mergeDescendants = true) {
+                    contentDescription = "Halaman ${pagerState.currentPage + 1} dari 2"
+                },
             horizontalArrangement = Arrangement.spacedBy(8.dp),
             verticalAlignment = Alignment.CenterVertically
         ) {
@@ -1133,14 +1144,6 @@ internal fun TodayRoom(
                         .background(
                             if (isCurrent) ClayCocoa else ClayCocoa.copy(alpha = 0.28f)
                         )
-                        .clickable {
-                            scope.launch {
-                                pagerState.animateScrollToPage(
-                                    page = index,
-                                    animationSpec = tween(durationMillis = 520, easing = FastOutSlowInEasing)
-                                )
-                            }
-                        }
                 )
             }
         }
@@ -1231,7 +1234,7 @@ private fun FloatingStatPill(
 ) {
     Row(
         modifier = modifier
-            .heightIn(min = 38.dp)
+            .heightIn(min = HahoTokens.TouchTargetMin)
             .clayGlassSurface(
                 fillColor = ClayGlassWhite.copy(alpha = 0.84f),
                 lipColor = ClayCardLip.copy(alpha = 0.70f),
@@ -1241,7 +1244,7 @@ private fun FloatingStatPill(
                 rimColor = ClayGlassRim
             )
             .clickable(role = Role.Button, onClick = onClick)
-            .padding(horizontal = 12.dp, vertical = 6.dp),
+            .padding(horizontal = 14.dp, vertical = 10.dp),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(6.dp)
     ) {
@@ -1274,10 +1277,11 @@ private fun WorldSwitchChip(
     )
     Box(
         modifier = modifier
+            .heightIn(min = HahoTokens.TouchTargetMin)
             .clip(RoundedCornerShape(999.dp))
             .background(bg)
             .clickable(role = Role.Tab, onClick = onClick)
-            .padding(horizontal = 14.dp, vertical = 6.dp),
+            .padding(horizontal = 16.dp, vertical = 10.dp),
         contentAlignment = Alignment.Center
     ) {
         Text(
