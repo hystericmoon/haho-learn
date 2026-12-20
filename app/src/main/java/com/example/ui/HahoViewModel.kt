@@ -141,6 +141,9 @@ data class HomeUiState(
     val selectedKelas: Int = 0,
     val activeFase: String = "A",
     val activeSubject: SubjectKey = SubjectKey.MATEMATIKA,
+    val activeHomeRoomId: String = "today",
+    val viewingSubjectDetail: Boolean = false,
+    val viewingAdventureMap: Boolean = false,
     val totalStars: Int = 0,
     val totalStickers: Int = 0,
     val curriculum: FaseCurriculum? = null,
@@ -1995,6 +1998,20 @@ class HahoViewModel(
                 Log.w("HahoTopic", "Gagal membuka ulangan pintar", e)
                 showHomeNotice(TOPIC_UNAVAILABLE_NOTICE)
             }
+        }
+    }
+
+    fun selectHomeRoom(
+        roomId: String,
+        viewingSubject: Boolean = false,
+        viewingMap: Boolean = false
+    ) {
+        _homeState.update {
+            it.copy(
+                activeHomeRoomId = roomId,
+                viewingSubjectDetail = viewingSubject,
+                viewingAdventureMap = viewingMap
+            )
         }
     }
 

@@ -181,9 +181,25 @@ def plausible(dur, chars):
     return max(0.15, 0.08 + 0.025 * chars) <= dur <= 2.5 + 0.50 * chars
 
 
+def _batch_texts(nnn, keys, texts_by_key):
+    """Return expected text for each key, falling back to NNN.txt if a key left texts.json."""
+    fallback = None
+    out = []
+    for i, k in enumerate(keys):
+        if k in texts_by_key:
+            out.append(texts_by_key[k]["text"])
+            continue
+        if fallback is None:
+            raw = (BATCHES / f"{nnn}.txt").read_text(encoding="utf-8").strip()
+            fallback = raw.split("\n\n<long pause> <long pause> <long pause>\n\n")
+        out.append(fallback[i] if i < len(fallback) else "")
+    return out
+
+
 def process(nnn, st, texts_by_key):
     keys = json.loads((BATCHES / f"{nnn}.json").read_text())
-    expected_chars = [len(texts_by_key[k]["text"]) for k in keys]
+    batch_texts = _batch_texts(nnn, keys, texts_by_key)
+    expected_chars = [len(t) for t in batch_texts]
     try:
         a = read_pcm(INCOMING / f"{nnn}.wav")
         rms = frame_rms(a)
@@ -195,11 +211,13 @@ def process(nnn, st, texts_by_key):
     n = int(SAMPLE_RATE * FRAME)
     pad = int(PAD / FRAME)
     good, bad = [], []
-    for key, (s, e) in zip(keys, segs):
+    for key, text, (s, e) in zip(keys, batch_texts, segs):
         dur = (e - s) * FRAME
-        chars = len(texts_by_key[key]["text"])
+        chars = len(text)
         if not plausible(dur, chars):
             bad.append((key, f"length {dur:.2f}s for {chars} chars"))
+            continue
+        if key not in texts_by_key:
             continue
         s2, e2 = max(0, s - pad), min(len(rms), e + pad)
         good.append((key, a[s2 * n:e2 * n]))
@@ -215,7 +233,7 @@ def process(nnn, st, texts_by_key):
         st["done"][key] = {"batch": nnn, "bytes": out.stat().st_size, "dur": round(dur, 2), "maker": "gemini"}
         st["failed"].pop(key, None)
     for key, _ in bad:
-        if key not in st["done"]:
+        if key in texts_by_key and key not in st["done"]:
             st["failed"][key] = st["failed"].get(key, 0) + 1
     if bad:
         return True, f"{len(good)} clips OK, {len(bad)} queued for retry"

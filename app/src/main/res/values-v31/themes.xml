@@ -1,0 +1,8 @@
+<resources>
+
+    <style name="Theme.MyApplication" parent="android:Theme.DeviceDefault.Light.NoActionBar">
+        <item name="android:windowBackground">#FFF8F0</item>
+        <item name="android:windowSplashScreenBackground">#FFF8F0</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@android:color/transparent</item>
+    </style>
+</resources>

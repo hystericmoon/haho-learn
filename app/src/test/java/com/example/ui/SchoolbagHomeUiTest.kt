@@ -182,13 +182,19 @@ class SchoolbagHomeUiTest {
                 }
             }
             idle()
-            // Room 1: Hari Ini
+            // Room 1: Hari Ini — Page 0 (Misi Harian Ocean World)
             composeRule.onNodeWithTag("room_today").assertIsDisplayed()
             composeRule.onNodeWithTag("daily_mission_cta").assertIsDisplayed()
-            composeRule.onNodeWithTag("today_continue_card").assertIsDisplayed()
             composeRule.onNodeWithTag("open_adventure_map_pill").assertIsDisplayed()
             composeRule.onNodeWithTag("open_stickers_pill").assertIsDisplayed()
+            composeRule.onNodeWithTag("today_world_tab_continue").assertIsDisplayed()
             dumpPngIfRequested(scenario, "${prefix}-1-today")
+
+            // Room 1: Hari Ini — Page 1 (Lanjut Belajar Study World)
+            composeRule.onNodeWithTag("today_world_tab_continue").performClick()
+            idle()
+            composeRule.onNodeWithTag("today_continue_card").assertIsDisplayed()
+            dumpPngIfRequested(scenario, "${prefix}-1b-continue")
 
             // Room 2: Pelajaran
             composeRule.onNodeWithTag("schoolbag_nav_subjects").performClick()

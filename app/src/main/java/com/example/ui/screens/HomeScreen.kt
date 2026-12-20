@@ -143,6 +143,7 @@ fun HomeScreen(
     onCreateChild: (String, Int, String, String, PaperBuddy) -> Unit,
     onDeleteChild: (Long) -> Unit,
     onSelectPaperBuddy: (PaperBuddy) -> Unit = {},
+    onSelectHomeRoom: ((String, Boolean, Boolean) -> Unit)? = null,
     modifier: Modifier = Modifier
 ) {
     @Suppress("UNUSED_VARIABLE")
@@ -186,16 +187,32 @@ fun HomeScreen(
     }
 
     val hasAppUpdate = state.updateStatus is UpdateCheckResult.AppUpdateAvailable
-    var activeRoom by rememberSaveable { mutableStateOf(SchoolbagRoom.TODAY) }
-    var viewingSubjectDetail by rememberSaveable { mutableStateOf(false) }
-    var viewingAdventureMap by rememberSaveable { mutableStateOf(false) }
+    var localActiveRoom by rememberSaveable { mutableStateOf(SchoolbagRoom.TODAY) }
+    var localViewingSubjectDetail by rememberSaveable { mutableStateOf(false) }
+    var localViewingAdventureMap by rememberSaveable { mutableStateOf(false) }
+    val activeRoom = if (onSelectHomeRoom != null) {
+        SchoolbagRoom.entries.firstOrNull { it.id == state.activeHomeRoomId } ?: SchoolbagRoom.TODAY
+    } else {
+        localActiveRoom
+    }
+    val viewingSubjectDetail = if (onSelectHomeRoom != null) state.viewingSubjectDetail else localViewingSubjectDetail
+    val viewingAdventureMap = if (onSelectHomeRoom != null) state.viewingAdventureMap else localViewingAdventureMap
+    val updateHomeNav: (SchoolbagRoom, Boolean, Boolean) -> Unit = { room, subjectDetail, mapView ->
+        if (onSelectHomeRoom != null) {
+            onSelectHomeRoom(room.id, subjectDetail, mapView)
+        } else {
+            localActiveRoom = room
+            localViewingSubjectDetail = subjectDetail
+            localViewingAdventureMap = mapView
+        }
+    }
     var showProfileDialog by remember { mutableStateOf(false) }
 
     BackHandler(enabled = viewingSubjectDetail || viewingAdventureMap || activeRoom != SchoolbagRoom.TODAY) {
         when {
-            viewingSubjectDetail -> viewingSubjectDetail = false
-            viewingAdventureMap -> viewingAdventureMap = false
-            else -> activeRoom = SchoolbagRoom.TODAY
+            viewingSubjectDetail -> updateHomeNav(activeRoom, false, false)
+            viewingAdventureMap -> updateHomeNav(activeRoom, false, false)
+            else -> updateHomeNav(SchoolbagRoom.TODAY, false, false)
         }
     }
 
@@ -224,168 +241,213 @@ fun HomeScreen(
         val shortScreen = maxHeight < 480.dp
 
         HahoTabletTypography(windowLayout) {
-            Column(modifier = Modifier.fillMaxSize()) {
-                SchoolbagTopBar(
-                    state = state,
-                    hasAppUpdate = hasAppUpdate,
-                    compactWidth = compactTopBar,
-                    onOpenProfileSwitcher = { showProfileDialog = true },
-                    onOpenParentArea = onOpenParentArea
-                )
-
-                val roomContent: @Composable (Modifier) -> Unit = { contentMod ->
-                    Box(modifier = contentMod) {
-                        AnimatedContent(
-                            targetState = activeRoom,
-                            transitionSpec = {
-                                (fadeIn(tween(180)) + slideInVertically(tween(220)) { it / 28 }) togetherWith
-                                    (fadeOut(tween(120)) + slideOutVertically(tween(120)) { -it / 40 })
-                            },
-                            label = "schoolbag_room_transition"
-                        ) { room ->
-                            when (room) {
-                                SchoolbagRoom.TODAY -> {
-                                    if (viewingAdventureMap && state.adventureChapters.isNotEmpty()) {
-                                        Column(modifier = Modifier.fillMaxSize()) {
-                                            SubjectTopicDetailHeader(
-                                                subjectTitle = "Peta Misi Nusantara",
-                                                accentColor = ClayMintTint,
-                                                onAccentColor = ClayCocoa,
-                                                clayIconRes = R.drawable.clay_peta_misi,
-                                                lipColor = ClayMintTintLip,
-                                                onBackToSubjects = { viewingAdventureMap = false }
-                                            )
-                                            AdventureMapView(
-                                                childName = state.activeChildName,
-                                                selectedKelas = state.selectedKelas,
-                                                activeFase = state.activeFase,
-                                                activeBuddy = state.activePaperBuddy,
-                                                chapters = state.adventureChapters,
-                                                dueReviewCount = 0,
-                                                onStartStop = onStartAdventureStop,
-                                                onSpeakStory = onSpeakAdventureStory,
-                                                onStartSpacedReview = onStartSpacedReview,
-                                                compactHero = shortScreen,
-                                                modifier = Modifier
-                                                    .weight(1f)
-                                                    .padding(horizontal = 16.dp)
-                                            )
-                                        }
-                                    } else {
-                                        TodayRoom(
-                                            state = state,
-                                            isWide = isTabletLandscape,
-                                            unlockedStickerCount = unlockedStickers.size,
-                                            onStartDailyMission = onStartDailyMission,
-                                            onStartMistakeReview = onStartMistakeReview,
+            val isImmersiveToday = activeRoom == SchoolbagRoom.TODAY && !viewingAdventureMap
+            val roomContent: @Composable (Modifier) -> Unit = { contentMod ->
+                Box(modifier = contentMod) {
+                    AnimatedContent(
+                        targetState = activeRoom,
+                        transitionSpec = {
+                            (fadeIn(tween(180)) + slideInVertically(tween(220)) { it / 28 }) togetherWith
+                                (fadeOut(tween(120)) + slideOutVertically(tween(120)) { -it / 40 })
+                        },
+                        label = "schoolbag_room_transition"
+                    ) { room ->
+                        when (room) {
+                            SchoolbagRoom.TODAY -> {
+                                if (viewingAdventureMap && state.adventureChapters.isNotEmpty()) {
+                                    Column(modifier = Modifier.fillMaxSize()) {
+                                        SubjectTopicDetailHeader(
+                                            subjectTitle = "Peta Misi Nusantara",
+                                            accentColor = ClayMintTint,
+                                            onAccentColor = ClayCocoa,
+                                            clayIconRes = R.drawable.clay_peta_misi,
+                                            lipColor = ClayMintTintLip,
+                                            onBackToSubjects = { updateHomeNav(SchoolbagRoom.TODAY, false, false) }
+                                        )
+                                        AdventureMapView(
+                                            childName = state.activeChildName,
+                                            selectedKelas = state.selectedKelas,
+                                            activeFase = state.activeFase,
+                                            activeBuddy = state.activePaperBuddy,
+                                            chapters = state.adventureChapters,
+                                            dueReviewCount = 0,
+                                            onStartStop = onStartAdventureStop,
+                                            onSpeakStory = onSpeakAdventureStory,
                                             onStartSpacedReview = onStartSpacedReview,
-                                            onLaunchPinnedTopic = onLaunchPinnedTopic,
-                                            onStartAdventureStop = onStartAdventureStop,
-                                            onOpenAdventureMap = { viewingAdventureMap = true },
-                                            onGoToMyStuff = { activeRoom = SchoolbagRoom.MY_STUFF }
+                                            compactHero = shortScreen,
+                                            modifier = Modifier
+                                                .weight(1f)
+                                                .padding(horizontal = 16.dp)
                                         )
                                     }
-                                }
-
-                                SchoolbagRoom.SUBJECTS -> {
-                                    if (!viewingSubjectDetail) {
-                                        SubjectsGridRoom(
-                                            state = state,
-                                            availableSubjects = availableSubjects,
-                                            isWide = isTabletLandscape,
-                                            onOpenSubject = { subj ->
-                                                onSelectSubject(subj)
-                                                viewingSubjectDetail = true
-                                            }
-                                        )
-                                    } else {
-                                        val palette = subjectClayPalette(state.activeSubject)
-                                        Column(modifier = Modifier.fillMaxSize()) {
-                                            SubjectTopicDetailHeader(
-                                                subjectTitle = state.activeSubject.displayLabelFor(state.activeFase),
-                                                accentColor = palette.fill,
-                                                onAccentColor = ClayCocoa,
-                                                clayIconRes = subjectClayIconRes(state.activeSubject),
-                                                lipColor = palette.lip,
-                                                onBackToSubjects = { viewingSubjectDetail = false }
-                                            )
-                                            SubjectBoard(
-                                                state = state,
-                                                visibleEntries = allTopicEntries,
-                                                palette = palette,
-                                                hasGradeScopeToggle = hasExactGradeTopics && hasOtherGradeInFase,
-                                                decodeStrokes = decodeStrokes,
-                                                onToggleShowAllFase = onToggleShowAllFase,
-                                                onStartTopic = onStartTopic,
-                                                modifier = Modifier
-                                                    .weight(1f)
-                                                    .padding(horizontal = if (isTabletLandscape) 24.dp else 14.dp)
-                                            )
-                                        }
-                                    }
-                                }
-
-                                SchoolbagRoom.STUDIO -> {
-                                    StudioRoom(
-                                        isWide = isTabletLandscape,
-                                        onOpenFlashcards = onOpenFlashcards,
-                                        onOpenTracing = onOpenTracing,
-                                        onOpenVoiceStudio = onOpenSpeaking,
-                                        onOpenCoPlay = onOpenCoPlay
-                                    )
-                                }
-
-                                SchoolbagRoom.MY_STUFF -> {
-                                    MyStuffRoom(
+                                } else {
+                                    TodayRoom(
                                         state = state,
-                                        unlockedStickers = unlockedStickers.toSet(),
-                                        decodeStrokes = decodeStrokes,
                                         isWide = isTabletLandscape,
-                                        onOpenScrapbook = onOpenScrapbook,
-                                        onGoToSeniRupa = {
-                                            onSelectSubject(SubjectKey.SENI)
-                                            activeRoom = SchoolbagRoom.SUBJECTS
-                                            viewingSubjectDetail = true
-                                        }
+                                        unlockedStickerCount = unlockedStickers.size,
+                                        onStartDailyMission = onStartDailyMission,
+                                        onStartMistakeReview = onStartMistakeReview,
+                                        onStartSpacedReview = onStartSpacedReview,
+                                        onLaunchPinnedTopic = onLaunchPinnedTopic,
+                                        onStartAdventureStop = onStartAdventureStop,
+                                        onOpenAdventureMap = { updateHomeNav(SchoolbagRoom.TODAY, false, true) },
+                                        onGoToMyStuff = { updateHomeNav(SchoolbagRoom.MY_STUFF, false, false) }
                                     )
                                 }
+                            }
+
+                            SchoolbagRoom.SUBJECTS -> {
+                                if (!viewingSubjectDetail) {
+                                    SubjectsGridRoom(
+                                        state = state,
+                                        availableSubjects = availableSubjects,
+                                        isWide = isTabletLandscape,
+                                        onOpenSubject = { subj ->
+                                            onSelectSubject(subj)
+                                            updateHomeNav(SchoolbagRoom.SUBJECTS, true, false)
+                                        }
+                                    )
+                                } else {
+                                    val palette = subjectClayPalette(state.activeSubject)
+                                    Column(modifier = Modifier.fillMaxSize()) {
+                                        SubjectTopicDetailHeader(
+                                            subjectTitle = state.activeSubject.displayLabelFor(state.activeFase),
+                                            accentColor = palette.fill,
+                                            onAccentColor = ClayCocoa,
+                                            clayIconRes = subjectClayIconRes(state.activeSubject),
+                                            lipColor = palette.lip,
+                                            onBackToSubjects = { updateHomeNav(SchoolbagRoom.SUBJECTS, false, false) }
+                                        )
+                                        SubjectBoard(
+                                            state = state,
+                                            visibleEntries = allTopicEntries,
+                                            palette = palette,
+                                            hasGradeScopeToggle = hasExactGradeTopics && hasOtherGradeInFase,
+                                            decodeStrokes = decodeStrokes,
+                                            onToggleShowAllFase = onToggleShowAllFase,
+                                            onStartTopic = onStartTopic,
+                                            modifier = Modifier
+                                                .weight(1f)
+                                                .padding(horizontal = if (isTabletLandscape) 24.dp else 14.dp)
+                                        )
+                                    }
+                                }
+                            }
+
+                            SchoolbagRoom.STUDIO -> {
+                                StudioRoom(
+                                    isWide = isTabletLandscape,
+                                    onOpenFlashcards = onOpenFlashcards,
+                                    onOpenTracing = onOpenTracing,
+                                    onOpenVoiceStudio = onOpenSpeaking,
+                                    onOpenCoPlay = onOpenCoPlay
+                                )
+                            }
+
+                            SchoolbagRoom.MY_STUFF -> {
+                                MyStuffRoom(
+                                    state = state,
+                                    unlockedStickers = unlockedStickers.toSet(),
+                                    decodeStrokes = decodeStrokes,
+                                    isWide = isTabletLandscape,
+                                    onOpenScrapbook = onOpenScrapbook,
+                                    onGoToSeniRupa = {
+                                        onSelectSubject(SubjectKey.SENI)
+                                        updateHomeNav(SchoolbagRoom.SUBJECTS, true, false)
+                                    }
+                                )
                             }
                         }
                     }
                 }
+            }
 
-                if (isTabletLandscape) {
-                    Row(
-                        modifier = Modifier
-                            .weight(1f)
-                            .fillMaxWidth()
-                            .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal + WindowInsetsSides.Bottom))
-                    ) {
-                        SchoolbagSideRail(
-                            activeRoom = activeRoom,
-                            onSelectRoom = { room ->
-                                activeRoom = room
-                                viewingSubjectDetail = false
-                                viewingAdventureMap = false
-                            }
-                        )
-                        roomContent(Modifier.weight(1f).fillMaxHeight())
-                    }
-                } else {
-                    roomContent(
-                        Modifier
-                            .weight(1f)
-                            .fillMaxWidth()
-                            .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal))
+            if (isImmersiveToday && !isTabletLandscape) {
+                // Option 3: Edge-to-edge full-screen clay world with floating glass top bar & dock
+                Box(modifier = Modifier.fillMaxSize()) {
+                    roomContent(Modifier.fillMaxSize())
+                    SchoolbagTopBar(
+                        state = state,
+                        hasAppUpdate = hasAppUpdate,
+                        compactWidth = compactTopBar,
+                        floatingTransparent = true,
+                        onOpenProfileSwitcher = { showProfileDialog = true },
+                        onOpenParentArea = onOpenParentArea,
+                        modifier = Modifier.align(Alignment.TopCenter)
                     )
                     SchoolbagBottomBar(
                         activeRoom = activeRoom,
+                        floatingDock = true,
                         onSelectRoom = { room ->
-                            activeRoom = room
-                            viewingSubjectDetail = false
-                            viewingAdventureMap = false
-                        }
+                            updateHomeNav(room, false, false)
+                        },
+                        modifier = Modifier.align(Alignment.BottomCenter)
                     )
+                }
+            } else if (isImmersiveToday && isTabletLandscape) {
+                // Landscape tablet: keep clean Clay Left Rail + full-bleed clay world with floating top bar
+                Row(modifier = Modifier.fillMaxSize()) {
+                    SchoolbagSideRail(
+                        activeRoom = activeRoom,
+                        onSelectRoom = { room ->
+                            updateHomeNav(room, false, false)
+                        },
+                        modifier = Modifier.windowInsetsPadding(
+                            WindowInsets.safeDrawing.only(WindowInsetsSides.Start + WindowInsetsSides.Vertical)
+                        )
+                    )
+                    Box(modifier = Modifier.weight(1f).fillMaxHeight()) {
+                        roomContent(Modifier.fillMaxSize())
+                        SchoolbagTopBar(
+                            state = state,
+                            hasAppUpdate = hasAppUpdate,
+                            compactWidth = compactTopBar,
+                            floatingTransparent = true,
+                            onOpenProfileSwitcher = { showProfileDialog = true },
+                            onOpenParentArea = onOpenParentArea,
+                            modifier = Modifier.align(Alignment.TopCenter)
+                        )
+                    }
+                }
+            } else {
+                Column(modifier = Modifier.fillMaxSize()) {
+                    SchoolbagTopBar(
+                        state = state,
+                        hasAppUpdate = hasAppUpdate,
+                        compactWidth = compactTopBar,
+                        onOpenProfileSwitcher = { showProfileDialog = true },
+                        onOpenParentArea = onOpenParentArea
+                    )
+
+                    if (isTabletLandscape) {
+                        Row(
+                            modifier = Modifier
+                                .weight(1f)
+                                .fillMaxWidth()
+                                .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal + WindowInsetsSides.Bottom))
+                        ) {
+                            SchoolbagSideRail(
+                                activeRoom = activeRoom,
+                                onSelectRoom = { room ->
+                                    updateHomeNav(room, false, false)
+                                }
+                            )
+                            roomContent(Modifier.weight(1f).fillMaxHeight())
+                        }
+                    } else {
+                        roomContent(
+                            Modifier
+                                .weight(1f)
+                                .fillMaxWidth()
+                                .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal))
+                        )
+                        SchoolbagBottomBar(
+                            activeRoom = activeRoom,
+                            onSelectRoom = { room ->
+                                updateHomeNav(room, false, false)
+                            }
+                        )
+                    }
                 }
             }
         }

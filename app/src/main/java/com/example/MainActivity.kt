@@ -56,10 +56,7 @@ import com.example.ui.auth.authStateFlow
 import com.example.ui.auth.safeFirebaseAuthOrNull
 import com.example.ui.auth.signOutGoogleAccount
 import com.example.ui.components.HahoButton
-import com.example.ui.components.KomoMascot
-import com.example.ui.components.KomoPose
 import com.example.ui.components.PopUpBookOpeningOverlay
-import com.example.ui.components.notebookDotBackground
 import com.example.ui.screens.CoPlayScreen
 import com.example.ui.screens.CreateReflectScreen
 import com.example.ui.screens.FlashcardScreen
@@ -74,6 +71,7 @@ import com.example.ui.screens.ScenarioScreen
 import com.example.ui.screens.ScrapbookScreen
 import com.example.ui.screens.SpeakingPracticeScreen
 import com.example.ui.screens.TracingScreen
+import com.example.ui.theme.ClayCreamCanvas
 import com.example.ui.theme.HahoLearnTheme
 import com.example.ui.theme.HahoTokens
 import com.example.ui.theme.InkPurple
@@ -294,16 +292,8 @@ internal fun HahoAppContent(
                 Box(
                     modifier = Modifier
                         .fillMaxSize()
-                        .notebookDotBackground(),
-                    contentAlignment = Alignment.Center
-                ) {
-                    KomoMascot(
-                        pose = KomoPose.IDLE,
-                        buddy = homeState.activePaperBuddy,
-                        size = 120.dp,
-                        animate = true
-                    )
-                }
+                        .background(ClayCreamCanvas)
+                )
             }
 
             AppScreen.GRADE_PICKER -> {
@@ -341,7 +331,8 @@ internal fun HahoAppContent(
                     onSwitchChild = viewModel::switchChildProfile,
                     onCreateChild = viewModel::createChildProfile,
                     onDeleteChild = viewModel::deleteChildProfile,
-                    onSelectPaperBuddy = viewModel::setActivePaperBuddy
+                    onSelectPaperBuddy = viewModel::setActivePaperBuddy,
+                    onSelectHomeRoom = viewModel::selectHomeRoom
                 )
             }
 
@@ -585,7 +576,7 @@ internal fun HahoAppContent(
         }
 
         PopUpBookOpeningOverlay(
-            visible = showBookOpening && homeState.screen != AppScreen.LOADING,
+            visible = showBookOpening,
             activeBuddy = homeState.activePaperBuddy,
             onFinished = { showBookOpening = false }
         )
