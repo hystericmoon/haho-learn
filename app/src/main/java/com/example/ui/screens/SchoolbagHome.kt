@@ -1481,15 +1481,35 @@ private fun StudyContinueWorldPage(
 ) {
     val firstPinned = state.pinnedTopics.firstOrNull()
     val lastLearned = state.lastLearnedTopic
-    val stopProgress = remember(activeStop, state.progressByTopic) {
-        val topicId = activeStop?.topic?.id
-        val mastery = if (topicId != null) state.progressByTopic[topicId]?.starsEarned ?: 0 else 0
+    val pinnedSession = firstPinned?.let { state.savedSessionsByTopic[it.topic.id]?.takeIf { s -> s.isValidForResume } }
+    val pinnedProgress = remember(firstPinned, state.progressByTopic, pinnedSession) {
+        val topicId = firstPinned?.topic?.id
+        val stars = if (topicId != null) state.progressByTopic[topicId]?.starsEarned ?: 0 else 0
         when {
-            activeStop?.status == AdventureStopStatus.COMPLETED -> 1f
-            mastery > 0 -> (mastery / 3f).coerceIn(0.25f, 0.9f)
-            activeStop != null -> 0.55f
+            pinnedSession != null -> pinnedSession.progressFraction
+            stars > 0 -> (stars / 3f).coerceIn(0f, 1f)
             else -> 0f
         }
+    }
+    val stopSession = activeStop?.let { state.savedSessionsByTopic[it.topic.id]?.takeIf { s -> s.isValidForResume } }
+    val stopProgress = remember(activeStop, state.progressByTopic, stopSession) {
+        val topicId = activeStop?.topic?.id
+        val stars = if (topicId != null) state.progressByTopic[topicId]?.starsEarned ?: 0 else 0
+        when {
+            stopSession != null -> stopSession.progressFraction
+            activeStop?.status == AdventureStopStatus.COMPLETED -> 1f
+            stars > 0 -> (stars / 3f).coerceIn(0f, 1f)
+            else -> 0f
+        }
+    }
+    val activeResumeCaption = when {
+        firstPinned != null && pinnedSession != null ->
+            "Lanjut soal ${pinnedSession.currentIndex + 1} dari ${pinnedSession.items.size}"
+        firstPinned == null && lastLearned?.resumeQuestionNumber != null && lastLearned.resumeTotalQuestions != null ->
+            "Lanjut soal ${lastLearned.resumeQuestionNumber} dari ${lastLearned.resumeTotalQuestions}"
+        firstPinned == null && lastLearned == null && stopSession != null ->
+            "Lanjut soal ${stopSession.currentIndex + 1} dari ${stopSession.items.size}"
+        else -> null
     }
     val reducedMotion = isReducedMotionEnabled()
     val haptic = LocalHapticFeedback.current
@@ -1599,7 +1619,7 @@ private fun StudyContinueWorldPage(
                 )
                 ClayGlassProgressBar(
                     progress = when {
-                        firstPinned != null -> 0.45f
+                        firstPinned != null -> pinnedProgress
                         lastLearned != null -> lastLearned.progressFraction
                         else -> stopProgress
                     },
@@ -1608,6 +1628,15 @@ private fun StudyContinueWorldPage(
                     height = 10.dp,
                     modifier = Modifier.widthIn(max = 260.dp).fillMaxWidth()
                 )
+                if (activeResumeCaption != null) {
+                    Text(
+                        text = activeResumeCaption,
+                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                        color = ClayCocoa.copy(alpha = 0.85f),
+                        textAlign = TextAlign.Center,
+                        modifier = Modifier.testTag("today_continue_resume_caption")
+                    )
+                }
             }
 
             Box(

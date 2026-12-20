@@ -1,23 +1,35 @@
 package com.example.ui
 
+import android.graphics.Bitmap
+import android.graphics.Canvas
 import android.os.Looper
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
+import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.padding
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.createEmptyComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
+import androidx.compose.ui.unit.dp
 import androidx.test.core.app.ActivityScenario
 import com.example.data.FlashcardDeckCatalog
 import com.example.data.StudyCardCatalog
 import com.example.data.SubjectKey
 import com.example.data.model.CurriculumSkill
 import com.example.data.model.CurriculumTopic
-import com.example.ui.components.LearnFirstIntroView
+import com.example.ui.components.LearnFirstDialogCard
+import com.example.ui.components.LearnFirstIntroDialog
 import com.example.ui.components.MathScratchpadOverlay
 import com.example.ui.screens.FlashcardScreen
 import com.example.ui.theme.HahoLearnTheme
+import java.io.File
 import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
@@ -41,6 +53,76 @@ class WaveOneUiTest {
         composeRule.waitForIdle()
     }
 
+    private fun maybeSavePreview(scenario: ActivityScenario<ComponentActivity>, filename: String) {
+        val outDirPath = System.getenv("LEARN_FIRST_PREVIEW_DIR") ?: return
+        val dir = File(outDirPath).apply { mkdirs() }
+        var bmp: Bitmap? = null
+        scenario.onActivity { act ->
+            val v = act.window.decorView
+            if (v.width > 0 && v.height > 0) {
+                val b = Bitmap.createBitmap(v.width, v.height, Bitmap.Config.ARGB_8888)
+                v.draw(Canvas(b))
+                bmp = b
+            }
+        }
+        bmp?.let { b ->
+            File(dir, filename).outputStream().use { out ->
+                b.compress(Bitmap.CompressFormat.PNG, 100, out)
+            }
+        }
+    }
+
+    @Test
+    fun learnFirstDialogRendersCleanlyOnPhoneAndTablet() {
+        val topic = CurriculumTopic(
+            id = "mat-A-bil-03",
+            title = "Mengenal Setengah & Seperempat",
+            kelas = 2,
+            order = 1,
+            skills = listOf(CurriculumSkill("s1", "Pecahan", "drill")),
+            itemsFile = "items/mat-A-bil-03.json"
+        )
+        val cards = StudyCardCatalog.cardsForTopic(SubjectKey.MATEMATIKA, topic, "Bilangan")
+
+        listOf(
+            Triple("+w360dp-h780dp-port-xxhdpi", 686.dp to false, "phone-learn-first-dialog.png"),
+            Triple("+w1024dp-h696dp-land-xhdpi", 612.dp to true, "tablet-learn-first-dialog.png")
+        ).forEach { (qualifiers, sizeInfo, filename) ->
+            RuntimeEnvironment.setQualifiers(qualifiers)
+            val scenario = ActivityScenario.launch(ComponentActivity::class.java)
+            try {
+                scenario.onActivity { act ->
+                    act.setContent {
+                        HahoLearnTheme {
+                            Box(
+                                modifier = Modifier
+                                    .fillMaxSize()
+                                    .background(Color.Black.copy(alpha = 0.38f))
+                                    .padding(horizontal = 16.dp, vertical = 20.dp),
+                                contentAlignment = Alignment.Center
+                            ) {
+                                LearnFirstDialogCard(
+                                    topicTitle = topic.title,
+                                    cards = cards,
+                                    onSpeakCard = {},
+                                    onStartPractice = {},
+                                    maxDialogHeight = sizeInfo.first,
+                                    isWide = sizeInfo.second
+                                )
+                            }
+                        }
+                    }
+                }
+                idle()
+                composeRule.onNodeWithTag("learn_first_view").assertIsDisplayed()
+                composeRule.onNodeWithTag("learn_first_start").assertIsDisplayed()
+                maybeSavePreview(scenario, filename)
+            } finally {
+                scenario.close()
+            }
+        }
+    }
+
     @Test
     fun learnFirstIntroDisplaysVisualAndStartsPractice() {
         RuntimeEnvironment.setQualifiers("+w1024dp-h696dp-land-xhdpi")
@@ -60,20 +142,22 @@ class WaveOneUiTest {
             scenario.onActivity { act ->
                 act.setContent {
                     HahoLearnTheme {
-                        LearnFirstIntroView(
+                        LearnFirstIntroDialog(
                             topicTitle = topic.title,
                             cards = cards,
                             onSpeakCard = {},
-                            onStartPractice = { started = true },
-                            onExit = {}
+                            onStartPractice = { started = true }
                         )
                     }
                 }
             }
             idle()
             composeRule.onNodeWithTag("learn_first_view").assertIsDisplayed()
-            composeRule.onNodeWithTag("learn_first_next").performClick()
-            idle()
+            // All concept cards live in one single dialog (no two-screen Next step).
+            composeRule.onNodeWithText(cards.first().title).assertExists()
+            if (cards.size > 1) {
+                composeRule.onNodeWithText(cards.last().title).assertExists()
+            }
             composeRule.onNodeWithTag("learn_first_start").performClick()
             idle()
             assertTrue("Expected Learn First start button to enter practice", started)

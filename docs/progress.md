@@ -3,13 +3,18 @@
 Last updated: 2026-12-20
 
 ## Next up
-1. Test **v1.16 (build 18)** and download clean **`voice-pack` v6** (**Area Orang Tua → Suara pelajaran**) on phone & Galaxy Tab S2.
-2. Pull the refreshed 3D clay assets commit into Google AI Studio when ready, and continue **Daily Haho Voice Batches** (15:15 WIB daily — now using clean 25-line batches with Arabic separated).
+1. Update phone & Galaxy Tab S2 to **v1.17 (build 19)** inside the app (once GitHub Release CI finishes) and verify math resume, honest progress bars, single *Belajar Dulu* dialog, and Mengaji Madaniyyah/Nooraniyyah.
+2. Continue **Daily Haho Voice Batches** (15:15 WIB daily — clean 25-line batches with Arabic separated).
 
 First prompt to type:
-> Read docs/progress.md. Check the next Daily Haho Voice Batches run (25-line batches) or start the next feature/polish pass.
+> Read docs/progress.md. Check the v1.17 build & test results or check the next Daily Haho Voice Batches run.
 
 ## History
+- 2026-12-20: Released **v1.17 (build 19)** to `main` & `content-growth`:
+  - **Mid-session drill resume + honest progress bars:** added `SavedPracticeSession.kt` (`SharedPreferences` + Moshi, zero Room migration, preserves live `audioParts`/`explanationParts`, isolated per child/topic, R8 keep rules in `proguard-rules.pro`). `HahoViewModel.kt` auto-saves after grading each question (resumes on next question), clears on completion/replay/reset/delete, and finishes cleanly if exiting on the final feedback card. Replaced fake `0.2f`/`0.25f`/`0.45f`/`0.55f` and unfinished-topic `masteryPercent` bars in `HomeScreen.kt` & `SchoolbagHome.kt` with honest saved-session/star progress (`Lanjut X/Y`, `Lanjut soal X dari Y`).
+  - **Single *Belajar Dulu* dialog:** converted the 2-step full-screen `LearnFirstIntroView` into one scrollable Clay + Glass `LearnFirstIntroDialog` overlaid on `PracticeScreen.kt` (`showLearnFirst = false` when resuming; `maxLines = 2` topic title verified on 360dp phone + 1024×768dp tablet renders).
+  - **Included pulled `origin/main` commits (`b69c479` & `3224307`):** Qaidah Madaniyyah & Nooraniyyah Mengaji reading studio + security/privacy/UI/R8 audit.
+  - Verified: `periksa_bahasa.py` (0 findings / 59 Kotlin/XML + 365 content files), `:app:testDebugUnitTest` PASS (incl. `SavedPracticeSessionTest` & updated `WaveOneUiTest`), `:app:assembleDebug` PASS.
 - 2026-12-20: Completed end-to-end **production release audit** (security, privacy, multi-device UI/UX, workflows, and app compaction):
   - **Security & Privacy:** Hardened `AppUpdateManager.kt` (`UpdateValidator.isSafeHttpsUrl` via `HttpUrl`, blocking private/loopback/link-local hosts, userinfo, and CRLF across all hops in `HttpsOnlyInterceptor`; bounded reads for manifest/overlays/APK; SHA-256 APK signing certificate verification in `isExpectedPackage`), hardened `VoicePackManager.kt` (`10 MB` index cap, `pack.bytes` stream cap, canonical path confinement + `2 MB` per-clip cap in `unpack`), configured `backup_rules.xml` & `data_extraction_rules.xml` to exclude sensitive prefs & downloaded voice/overlay dirs, redacted user email PII from release Firestore error logs (`FirestoreErrorHandler.kt`), escaped `fase` & `'` in `WeeklyReportGenerator.kt`, and rethrew `CancellationException` in `AuthScreen.kt`.
   - **UI/UX & Workflow Fixes:** Fixed `MainActivity.kt` duplicate `AppUpdateManager` allocation and silent APK installer error swallowing; audited 240 renders across 12 device profiles (`UiAuditTest`) and fixed `48dp` touch targets on `TodayRoom` pills/chips + `ParentPinGateScreen` keypad, replaced unlabeled clickable pager dots with accessible indicators, made `SchoolbagSideRail` scrollable & compact-aware for `phone-land` and `130%` font scale, fixed clipped `Pengaturan` tab on `ParentDashboardScreen`, shortened `Kartu Obrolan Keluarga`, enabled 2-line titles in `CreateReflectScreen`, and tuned `PhonicsScreen` button stacking (`460dp`).

@@ -26,6 +26,8 @@
 -keep class com.example.data.voice.VoiceIndex { *; }
 -keep class com.example.data.voice.VoicePackFile { *; }
 -keep class com.example.data.ScrapbookPlacement { *; }
+-keep class com.example.data.SavedPracticeItem { *; }
+-keep class com.example.data.SavedPracticeSession { *; }
 
 # Keep Room database & generated implementation
 -keep class * extends androidx.room.RoomDatabase

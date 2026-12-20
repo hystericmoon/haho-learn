@@ -21,6 +21,9 @@ import com.example.data.NusantaraSticker
 import com.example.data.PhonicsCard
 import com.example.data.PhonicsEngine
 import com.example.data.PhonicsMode
+import com.example.data.SavedPracticeItem
+import com.example.data.SavedPracticeSession
+import com.example.data.SavedPracticeSessionStore
 import com.example.data.SchoolType
 import com.example.data.ScrapbookCatalog
 import com.example.data.ScrapbookPlacement
@@ -123,7 +126,9 @@ data class LastLearnedTopic(
     val topic: CurriculumTopic,
     val elementId: String,
     val elementName: String,
-    val progressFraction: Float
+    val progressFraction: Float,
+    val resumeQuestionNumber: Int? = null,
+    val resumeTotalQuestions: Int? = null
 )
 
 data class ParentUiState(
@@ -168,6 +173,7 @@ data class HomeUiState(
     val scrapbookPlacements: List<ScrapbookPlacement> = emptyList(),
     val pinnedTopicIds: Set<String> = emptySet(),
     val pinnedTopics: List<UpcomingTopicItem> = emptyList(),
+    val savedSessionsByTopic: Map<String, SavedPracticeSession> = emptyMap(),
     val lastLearnedTopic: LastLearnedTopic? = null,
     val portfolioEntries: List<PortfolioEntryEntity> = emptyList(),
     val subjectProgressMap: Map<SubjectKey, Pair<Int, Int>> = emptyMap(),
@@ -384,6 +390,7 @@ class HahoViewModel(
     val parentState: StateFlow<ParentUiState> = _parentState.asStateFlow()
 
     private var loadedKey: String? = null
+    private var loadedSessionsChildId: Long? = null
     private var hasRunStartupUpdateCheck = false
     private var returnToParentAfterActivity = false
     private var returnToParentAfterGradePicker = false
@@ -495,10 +502,18 @@ class HahoViewModel(
                     SubjectKey.MATEMATIKA
                 }
 
+                val activeChildId = activeChild?.id ?: 1L
+                val savedSessions = if (loadedSessionsChildId == activeChildId) {
+                    _homeState.value.savedSessionsByTopic
+                } else {
+                    loadedSessionsChildId = activeChildId
+                    SavedPracticeSessionStore.loadAllForChild(audioPrefs, activeChildId)
+                }
+
                 _homeState.update { state ->
                     state.copy(
                         screen = nextScreen,
-                        activeChildId = activeChild?.id ?: 1L,
+                        activeChildId = activeChildId,
                         activeChildName = activeChild?.name ?: "Anak 1",
                         activeChildAvatarColor = activeChild?.avatarColor ?: "mint",
                         activePaperBuddy = activeBuddy,
@@ -522,6 +537,7 @@ class HahoViewModel(
                         scrapbookSceneId = scrapbookScene,
                         scrapbookPlacements = scrapbookItems,
                         pinnedTopicIds = pinnedIds,
+                        savedSessionsByTopic = savedSessions,
                         portfolioEntries = snap.portfolio,
                         parentPinHash = profile?.parentPinHash,
                         paiParentApproved = paiApproved,
@@ -552,9 +568,10 @@ class HahoViewModel(
                     )
                     refreshPinnedTopics(fase, paiApproved, arabicOn, schoolType, bainaYadaikOn, japaneseOn, pinnedIds)
                     refreshLastLearnedTopic(
-                        childId = activeChild?.id ?: 1L,
+                        childId = activeChildId,
                         fase = fase,
                         progressMap = progressMap,
+                        savedSessions = savedSessions,
                         paiApproved = paiApproved,
                         arabicEnabled = arabicOn,
                         schoolType = schoolType,
@@ -1057,6 +1074,9 @@ class HahoViewModel(
             if (cloudKey != null) repository.setCloudDeletePending(cloudKey, true)
             val deleted = repository.deleteChildProfile(childId)
             if (!deleted && cloudKey != null) repository.setCloudDeletePending(cloudKey, false)
+            if (deleted) {
+                clearAllSavedPracticeSessions(childId)
+            }
             if (deleted && cloudKey != null) {
                 val syncRepo = cloudSyncRepository
                 if (syncRepo != null && currentUserId.isNotBlank()) {
@@ -1091,6 +1111,8 @@ class HahoViewModel(
                 // Offline/failed: still reset locally, but remember to finish the cloud delete later.
                 if (!cloudOk) repository.setCloudResetPending(targetChildId, true)
                 repository.resetChildProfile(targetChildId)
+                clearAllSavedPracticeSessions(targetChildId)
+                audioPrefs.edit().remove("last_learned_topic_child_$targetChildId").apply()
             } finally {
                 repository.endRemoteReset(targetChildId)
             }
@@ -1540,6 +1562,99 @@ class HahoViewModel(
         }
     }
 
+    private fun buildLastLearnedTopic(
+        subject: SubjectKey,
+        topic: CurriculumTopic,
+        elementId: String,
+        elementName: String,
+        progress: TopicProgressEntity?,
+        savedSession: SavedPracticeSession?
+    ): LastLearnedTopic {
+        val validSession = savedSession?.takeIf { it.isValidForResume }
+        val fraction = when {
+            validSession != null -> validSession.progressFraction
+            progress != null && progress.starsEarned > 0 -> (progress.starsEarned / 3f).coerceIn(0f, 1f)
+            else -> 0f
+        }
+        return LastLearnedTopic(
+            subject = subject,
+            topic = topic,
+            elementId = elementId,
+            elementName = elementName,
+            progressFraction = fraction,
+            resumeQuestionNumber = validSession?.let { it.currentIndex + 1 },
+            resumeTotalQuestions = validSession?.items?.size
+        )
+    }
+
+    private fun savePracticeSessionSnapshot(
+        childId: Long,
+        session: SavedPracticeSession
+    ) {
+        if (!session.isValidForResume) return
+        SavedPracticeSessionStore.save(audioPrefs, childId, session)
+        _homeState.update { state ->
+            val updatedSessions = state.savedSessionsByTopic + (session.topicId to session)
+            val updatedLast = state.lastLearnedTopic?.let { last ->
+                if (last.topic.id == session.topicId) {
+                    buildLastLearnedTopic(
+                        subject = last.subject,
+                        topic = last.topic,
+                        elementId = last.elementId,
+                        elementName = last.elementName,
+                        progress = state.progressByTopic[session.topicId],
+                        savedSession = session
+                    )
+                } else last
+            }
+            state.copy(
+                savedSessionsByTopic = updatedSessions,
+                lastLearnedTopic = updatedLast
+            )
+        }
+    }
+
+    private fun clearSavedPracticeSession(childId: Long, topicId: String) {
+        SavedPracticeSessionStore.clear(audioPrefs, childId, topicId)
+        _homeState.update { state ->
+            val updatedSessions = state.savedSessionsByTopic - topicId
+            val updatedLast = state.lastLearnedTopic?.let { last ->
+                if (last.topic.id == topicId) {
+                    buildLastLearnedTopic(
+                        subject = last.subject,
+                        topic = last.topic,
+                        elementId = last.elementId,
+                        elementName = last.elementName,
+                        progress = state.progressByTopic[topicId],
+                        savedSession = null
+                    )
+                } else last
+            }
+            state.copy(
+                savedSessionsByTopic = updatedSessions,
+                lastLearnedTopic = updatedLast
+            )
+        }
+    }
+
+    private fun clearAllSavedPracticeSessions(childId: Long) {
+        SavedPracticeSessionStore.clearAllForChild(audioPrefs, childId)
+        if (loadedSessionsChildId == childId) {
+            _homeState.update { state ->
+                state.copy(
+                    savedSessionsByTopic = emptyMap(),
+                    lastLearnedTopic = state.lastLearnedTopic?.copy(
+                        progressFraction = state.progressByTopic[state.lastLearnedTopic.topic.id]
+                            ?.takeIf { it.starsEarned > 0 }
+                            ?.let { (it.starsEarned / 3f).coerceIn(0f, 1f) } ?: 0f,
+                        resumeQuestionNumber = null,
+                        resumeTotalQuestions = null
+                    )
+                )
+            }
+        }
+    }
+
     private fun recordLastLearnedTopic(
         subject: SubjectKey,
         topic: CurriculumTopic,
@@ -1551,29 +1666,22 @@ class HahoViewModel(
         audioPrefs.edit()
             .putString("last_learned_topic_child_$childId", "${subject.id}|${topic.id}")
             .apply()
-        val progress = state.progressByTopic[topic.id]
-        val fraction = when {
-            progress == null -> 0.2f
-            progress.starsEarned > 0 -> (progress.starsEarned / 3f).coerceIn(0.25f, 1f)
-            else -> 0.25f
-        }
-        _homeState.update {
-            it.copy(
-                lastLearnedTopic = LastLearnedTopic(
-                    subject = subject,
-                    topic = topic,
-                    elementId = elementId,
-                    elementName = elementName,
-                    progressFraction = fraction
-                )
-            )
-        }
+        val last = buildLastLearnedTopic(
+            subject = subject,
+            topic = topic,
+            elementId = elementId,
+            elementName = elementName,
+            progress = state.progressByTopic[topic.id],
+            savedSession = state.savedSessionsByTopic[topic.id]
+        )
+        _homeState.update { it.copy(lastLearnedTopic = last) }
     }
 
     private fun refreshLastLearnedTopic(
         childId: Long,
         fase: String,
         progressMap: Map<String, TopicProgressEntity>,
+        savedSessions: Map<String, SavedPracticeSession>,
         paiApproved: Boolean,
         arabicEnabled: Boolean,
         schoolType: String,
@@ -1602,23 +1710,45 @@ class HahoViewModel(
                         for (element in matchEntry.value.elements) {
                             val topic = element.topics.firstOrNull { it.id == savedTopicId }
                             if (topic != null) {
-                                val progress = progressMap[topic.id]
-                                val fraction = when {
-                                    progress == null -> 0.2f
-                                    progress.starsEarned > 0 -> (progress.starsEarned / 3f).coerceIn(0.25f, 1f)
-                                    else -> 0.25f
-                                }
-                                resolved = LastLearnedTopic(
+                                resolved = buildLastLearnedTopic(
                                     subject = matchEntry.key,
                                     topic = topic,
                                     elementId = element.id,
                                     elementName = element.name,
-                                    progressFraction = fraction
+                                    progress = progressMap[topic.id],
+                                    savedSession = savedSessions[topic.id]
                                 )
                                 break
                             }
                         }
                     }
+                }
+
+                if (resolved == null && savedSessions.isNotEmpty()) {
+                    val mostRecentSession = savedSessions.values
+                        .filter { it.isValidForResume }
+                        .sortedByDescending { it.savedAt }
+                        .firstNotNullOfOrNull { session ->
+                            val matchEntry = allCurricula.entries.firstOrNull { (subj, _) -> subj.id == session.subjectId }
+                                ?: return@firstNotNullOfOrNull null
+                            var found: LastLearnedTopic? = null
+                            for (element in matchEntry.value.elements) {
+                                val topic = element.topics.firstOrNull { it.id == session.topicId }
+                                if (topic != null) {
+                                    found = buildLastLearnedTopic(
+                                        subject = matchEntry.key,
+                                        topic = topic,
+                                        elementId = element.id,
+                                        elementName = element.name,
+                                        progress = progressMap[topic.id],
+                                        savedSession = session
+                                    )
+                                    break
+                                }
+                            }
+                            found
+                        }
+                    resolved = mostRecentSession
                 }
 
                 if (resolved == null && progressMap.isNotEmpty()) {
@@ -1631,17 +1761,13 @@ class HahoViewModel(
                             for (element in matchEntry.value.elements) {
                                 val topic = element.topics.firstOrNull { it.id == progress.topicId }
                                 if (topic != null) {
-                                    val fraction = if (progress.starsEarned > 0) {
-                                        (progress.starsEarned / 3f).coerceIn(0.25f, 1f)
-                                    } else {
-                                        0.25f
-                                    }
-                                    found = LastLearnedTopic(
+                                    found = buildLastLearnedTopic(
                                         subject = matchEntry.key,
                                         topic = topic,
                                         elementId = element.id,
                                         elementName = element.name,
-                                        progressFraction = fraction
+                                        progress = progress,
+                                        savedSession = savedSessions[topic.id]
                                     )
                                     break
                                 }
@@ -1687,9 +1813,56 @@ class HahoViewModel(
         topic: CurriculumTopic,
         elementId: String,
         elementName: String,
-        fase: String
+        fase: String,
+        forceRestart: Boolean = false
     ) {
         viewModelScope.launch {
+            val childId = _homeState.value.activeChildId
+            if (forceRestart) {
+                clearSavedPracticeSession(childId, topic.id)
+            }
+            val savedSession = if (!forceRestart) {
+                _homeState.value.savedSessionsByTopic[topic.id]?.takeIf { it.isValidForResume }
+                    ?: SavedPracticeSessionStore.load(audioPrefs, childId, topic.id)
+            } else null
+
+            val skillId = topic.skills.firstOrNull()?.id.orEmpty()
+            val currentMastery = _homeState.value.masteryBySkill[skillId]?.masteryPercent ?: 0
+            val studyCards = StudyCardCatalog.cardsForTopic(subject, topic, elementName)
+
+            if (savedSession != null) {
+                val restoredItems = savedSession.items.map { it.toPracticeItem() }
+                val resumeIndex = savedSession.currentIndex.coerceIn(0, restoredItems.lastIndex)
+                val resumeItem = restoredItems[resumeIndex]
+                _practiceState.value = PracticeUiState(
+                    subject = subject,
+                    topic = topic,
+                    elementId = elementId,
+                    elementName = elementName,
+                    fase = fase,
+                    isSpacedReview = false,
+                    isDailyMission = false,
+                    isMistakeReview = false,
+                    studyCards = studyCards,
+                    showLearnFirst = false,
+                    showScratchpad = false,
+                    items = restoredItems,
+                    originalItemCount = savedSession.originalItemCount.coerceIn(1, restoredItems.size),
+                    currentIndex = resumeIndex,
+                    retryQueuedIds = savedSession.retryQueuedIds.toSet(),
+                    isRetryItem = resumeIndex >= savedSession.originalItemCount,
+                    firstPassCorrectCount = savedSession.firstPassCorrectCount,
+                    latestMasteryPercent = currentMastery,
+                    shuffledRightOptions = extractShuffledRightOptions(resumeItem)
+                )
+                _homeState.update { it.copy(screen = AppScreen.PRACTICE) }
+                val isEnglish = subject == SubjectKey.BINGGRIS
+                if (_homeState.value.autoReadEnabled) {
+                    speakItem(resumeItem, isEnglish)
+                }
+                return@launch
+            }
+
             val items = try {
                 val bundledItems = repository.loadTopicItems(subject.id, topic.itemsFile)
                 DynamicQuestionEngine.prepareSessionItems(
@@ -1709,9 +1882,6 @@ class HahoViewModel(
                 return@launch
             }
             val firstItem = items.first()
-            val skillId = topic.skills.firstOrNull()?.id.orEmpty()
-            val currentMastery = _homeState.value.masteryBySkill[skillId]?.masteryPercent ?: 0
-            val studyCards = StudyCardCatalog.cardsForTopic(subject, topic, elementName)
             val isFirstTime = (_homeState.value.progressByTopic[topic.id]?.completedCount ?: 0) == 0
 
             _practiceState.value = PracticeUiState(
@@ -2352,6 +2522,12 @@ class HahoViewModel(
     fun exitActivity() {
         speaker.stop()
         val screen = _homeState.value.screen
+        if (screen == AppScreen.PRACTICE) {
+            val p = _practiceState.value
+            if (!p.isSessionComplete && p.isSubmitted && p.items.isNotEmpty() && p.currentIndex + 1 >= p.items.size) {
+                finishDrillSession(showCompleteView = false)
+            }
+        }
         val isActivity = screen == AppScreen.PRACTICE ||
             screen == AppScreen.READING ||
             screen == AppScreen.SCENARIO ||
@@ -2472,14 +2648,36 @@ class HahoViewModel(
         val updatedItems = if (shouldQueueRetry) state.items + item else state.items
         val updatedRetryIds = if (shouldQueueRetry) state.retryQueuedIds + item.id else state.retryQueuedIds
 
+        val updatedFirstPassCorrect = state.firstPassCorrectCount + if (isCorrect && isFirstPass) 1 else 0
         _practiceState.update {
             it.copy(
                 items = updatedItems,
                 retryQueuedIds = updatedRetryIds,
                 isSubmitted = true,
                 isCurrentCorrect = isCorrect,
-                firstPassCorrectCount = it.firstPassCorrectCount + if (isCorrect && isFirstPass) 1 else 0
+                firstPassCorrectCount = updatedFirstPassCorrect
             )
+        }
+
+        // Save progress immediately after grading so leaving mid-session resumes on the next question.
+        val isStandardDrill = !state.isDailyMission && !state.isSpacedReview && !state.isMistakeReview
+        val topic = state.topic
+        val nextResumeIndex = state.currentIndex + 1
+        if (isStandardDrill && topic != null && nextResumeIndex < updatedItems.size) {
+            val snapshot = SavedPracticeSession(
+                topicId = topic.id,
+                subjectId = state.subject.id,
+                elementId = state.elementId,
+                elementName = state.elementName,
+                fase = state.fase,
+                items = updatedItems.map(SavedPracticeItem::fromPracticeItem),
+                originalItemCount = state.originalItemCount,
+                currentIndex = nextResumeIndex,
+                retryQueuedIds = updatedRetryIds.toList(),
+                firstPassCorrectCount = updatedFirstPassCorrect,
+                savedAt = System.currentTimeMillis()
+            )
+            savePracticeSessionSnapshot(_homeState.value.activeChildId, snapshot)
         }
 
         viewModelScope.launch {
@@ -2545,7 +2743,7 @@ class HahoViewModel(
         }
     }
 
-    private fun finishDrillSession() {
+    private fun finishDrillSession(showCompleteView: Boolean = true) {
         val state = _practiceState.value
         val topic = state.topic ?: return
         val total = state.originalItemCount.coerceAtLeast(1)
@@ -2570,6 +2768,7 @@ class HahoViewModel(
                 pushChildAndHouseholdInBackground(childId)
                 null
             } else {
+                clearSavedPracticeSession(childId, topic.id)
                 val awarded = repository.recordTopicCompletion(
                     childId = childId,
                     subject = state.subject.id,
@@ -2582,12 +2781,14 @@ class HahoViewModel(
                 pushTopicProgressInBackground(childId, topic.id)
                 awarded
             }
-            _practiceState.update {
-                it.copy(
-                    isSessionComplete = true,
-                    earnedSticker = newSticker,
-                    earnedStars = stars
-                )
+            if (showCompleteView) {
+                _practiceState.update {
+                    it.copy(
+                        isSessionComplete = true,
+                        earnedSticker = newSticker,
+                        earnedStars = stars
+                    )
+                }
             }
         }
     }
@@ -2607,7 +2808,14 @@ class HahoViewModel(
             return
         }
         val topic = state.topic ?: return
-        startDrillPractice(state.subject, topic, state.elementId, state.elementName, state.fase)
+        startDrillPractice(
+            subject = state.subject,
+            topic = topic,
+            elementId = state.elementId,
+            elementName = state.elementName,
+            fase = state.fase,
+            forceRestart = true
+        )
     }
 
     // --- Engine 2: Reading Engine (Bahasa Indonesia & Bahasa Inggris) ---

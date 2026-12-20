@@ -40,6 +40,7 @@ import androidx.compose.material.icons.rounded.Calculate
 import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.Favorite
 import androidx.compose.material.icons.rounded.Palette
+import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.Science
 import androidx.compose.material.icons.rounded.StarOutline
 import androidx.compose.material.icons.rounded.SwapHoriz
@@ -69,6 +70,7 @@ import androidx.compose.ui.unit.dp
 import com.example.R
 import com.example.data.AdventureStop
 import com.example.data.PhonicsMode
+import com.example.data.SavedPracticeSession
 import com.example.data.SubjectKey
 import com.example.data.local.PortfolioEntryEntity
 import com.example.data.local.SkillMasteryEntity
@@ -572,6 +574,7 @@ private fun SubjectBoard(
                     palette = palette,
                     progress = state.progressByTopic[entry.topic.id],
                     mastery = state.masteryBySkill[primarySkillId],
+                    savedSession = state.savedSessionsByTopic[entry.topic.id],
                     sessionSize = state.sessionSize,
                     onClick = { onStartTopic(entry.topic, entry.elementId, entry.elementName) }
                 )
@@ -621,21 +624,33 @@ private fun TopicClayRowCard(
     palette: SubjectClayPalette,
     progress: TopicProgressEntity?,
     mastery: SkillMasteryEntity?,
+    savedSession: SavedPracticeSession?,
     sessionSize: Int,
     onClick: () -> Unit
 ) {
     val stars = (progress?.starsEarned ?: 0).coerceIn(0, 3)
     val isDone = stars > 0
+    val activeSession = savedSession?.takeIf { it.isValidForResume }
+    val hasPausedSession = activeSession != null
     val activityType = entry.topic.primaryActivityType
     val progressFraction = when {
-        mastery != null && mastery.masteryPercent > 0 -> (mastery.masteryPercent / 100f).coerceIn(0f, 1f)
-        stars > 0 -> stars / 3f
+        hasPausedSession -> activeSession.progressFraction
+        isDone && mastery != null && mastery.masteryPercent > 0 -> (mastery.masteryPercent / 100f).coerceIn(0f, 1f)
+        isDone -> stars / 3f
         else -> 0f
     }
 
     ClayGlassCard(
-        fillColor = if (isDone) ClayMintTint.copy(alpha = 0.75f) else ClayGlassWhite,
-        lipColor = if (isDone) ClayMintTintLip else ClayCardLip,
+        fillColor = when {
+            hasPausedSession -> ClaySunnyTint.copy(alpha = 0.70f)
+            isDone -> ClayMintTint.copy(alpha = 0.75f)
+            else -> ClayGlassWhite
+        },
+        lipColor = when {
+            hasPausedSession -> ClaySunnyTintLip
+            isDone -> ClayMintTintLip
+            else -> ClayCardLip
+        },
         cornerRadius = 24.dp,
         lipHeight = 5.dp,
         contentPadding = PaddingValues(horizontal = 14.dp, vertical = 14.dp),
@@ -655,15 +670,30 @@ private fun TopicClayRowCard(
                 modifier = Modifier
                     .size(50.dp)
                     .clayGlassSurface(
-                        fillColor = if (isDone) ClayMintGreen else palette.fill,
-                        lipColor = if (isDone) ClayMintTintLip else palette.lip,
+                        fillColor = when {
+                            hasPausedSession -> ClaySunnyTint
+                            isDone -> ClayMintGreen
+                            else -> palette.fill
+                        },
+                        lipColor = when {
+                            hasPausedSession -> ClaySunnyTintLip
+                            isDone -> ClayMintTintLip
+                            else -> palette.lip
+                        },
                         cornerRadius = 16.dp,
                         lipHeight = 3.dp
                     )
                     .padding(bottom = 3.dp),
                 contentAlignment = Alignment.Center
             ) {
-                if (isDone) {
+                if (hasPausedSession) {
+                    Icon(
+                        imageVector = Icons.Rounded.PlayArrow,
+                        contentDescription = "Lanjutkan latihan",
+                        tint = ClayCocoa,
+                        modifier = Modifier.size(28.dp)
+                    )
+                } else if (isDone) {
                     Icon(
                         imageVector = Icons.Rounded.Check,
                         contentDescription = "Sudah selesai",
@@ -697,14 +727,18 @@ private fun TopicClayRowCard(
                 ) {
                     ClayGlassProgressBar(
                         progress = progressFraction,
-                        fillColor = if (isDone) ClayMintGreen else palette.bar,
+                        fillColor = if (isDone && !hasPausedSession) ClayMintGreen else palette.bar,
                         height = 9.dp,
                         modifier = Modifier.weight(1f)
                     )
                     Text(
-                        text = if (activityType == "drill") "$sessionSize soal" else activityLabel(activityType),
+                        text = when {
+                            hasPausedSession -> "Lanjut ${activeSession.currentIndex}/${activeSession.items.size}"
+                            activityType == "drill" -> "$sessionSize soal"
+                            else -> activityLabel(activityType)
+                        },
                         style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
-                        color = InkMuted,
+                        color = if (hasPausedSession) ClayCocoa else InkMuted,
                         maxLines = 1
                     )
                 }

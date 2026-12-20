@@ -71,7 +71,7 @@ import com.example.ui.components.HahoFeedbackSheet
 import com.example.ui.components.HahoIconButton
 import com.example.ui.components.HahoLayout
 import com.example.ui.components.LatinFallbackLine
-import com.example.ui.components.LearnFirstIntroView
+import com.example.ui.components.LearnFirstIntroDialog
 import com.example.ui.components.MathScratchpadOverlay
 import com.example.ui.components.MathVisualCard
 import com.example.ui.components.SPLIT_MIN_WIDTH
@@ -143,18 +143,6 @@ fun PracticeScreen(
             state = state,
             onBackHome = onExit,
             onReplay = onReplay,
-            modifier = modifier
-        )
-        return
-    }
-
-    if (state.showLearnFirst && state.studyCards.isNotEmpty()) {
-        LearnFirstIntroView(
-            topicTitle = state.topic?.title.orEmpty(),
-            cards = state.studyCards,
-            onSpeakCard = onSpeakStudyCard,
-            onStartPractice = onDismissLearnFirst,
-            onExit = onExit,
             modifier = modifier
         )
         return
@@ -605,6 +593,15 @@ fun PracticeScreen(
             MathScratchpadOverlay(
                 questionPreview = item.prompt,
                 onClose = onToggleScratchpad
+            )
+        }
+
+        if (state.showLearnFirst && state.studyCards.isNotEmpty()) {
+            LearnFirstIntroDialog(
+                topicTitle = state.topic?.title.orEmpty(),
+                cards = state.studyCards,
+                onSpeakCard = onSpeakStudyCard,
+                onStartPractice = onDismissLearnFirst
             )
         }
     }
