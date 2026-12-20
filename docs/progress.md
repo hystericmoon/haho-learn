@@ -4,13 +4,13 @@ Last updated: 2026-12-20
 
 ## Next up
 1. Test **v1.16 (build 18)** and download clean **`voice-pack` v6** (**Area Orang Tua → Suara pelajaran**) on phone & Galaxy Tab S2.
-2. Deploy updated `firestore.rules` (adds optional `japaneseEnabled` boolean for cloud sync) once approved.
-3. Optional polish: refresh the 3 remaining older assets (app launcher icon, `ill_login_world.webp`, legacy `ill_home_hero.webp`) and continue **Daily Haho Voice Batches** (15:15 WIB daily — now using clean 25-line batches with Arabic separated).
+2. Pull the refreshed 3D clay assets commit into Google AI Studio when ready, and continue **Daily Haho Voice Batches** (15:15 WIB daily — now using clean 25-line batches with Arabic separated).
 
 First prompt to type:
-> Read docs/progress.md. Check the next Daily Haho Voice Batches run (25-line batches) or deploy updated firestore.rules once approved.
+> Read docs/progress.md. Check the next Daily Haho Voice Batches run (25-line batches) or start the next feature/polish pass.
 
 ## History
+- 2026-12-20: Deployed updated `firestore.rules` (added optional `japaneseEnabled` bool to `isValidChildProfile` in `gen-lang-client-0101842830`) and refreshed the last 3 older assets to 100%-inanimate 3D Clay + Glass: `ill_login_world.webp` (`1152×864`, `34.4 KB`), `ill_home_hero.webp` (`1152×864`, `39.7 KB`), and the app launcher icon (`ic_launcher_clay_fg.webp` `432×432` `10.0 KB` + warm cream `#FFF6E8` background + all 5 mipmap square/round PNGs). Verified: `periksa_bahasa.py` (0 findings), `:app:testDebugUnitTest` PASS.
 - 2026-12-20: Released **v1.16 (build 18)** to `main` & `content-growth`:
   - Included **Belajar Mengaji (Iqra & Ummi)** (`12ada09` from Google AI Studio).
   - Fixed **4 clay icons**: removed white background on `clay_subj_jepang.webp` (`224×224`, `6.0 KB`) and regenerated `clay_buddy_komo.webp` (`53.3 KB`), `clay_buddy_bola.webp` (`38.1 KB`), and `clay_buddy_sedotan.webp` (`29.9 KB`) at crisp `768×768` shadow-free, 100% inanimate (QA'd on light blue & dark navy).
