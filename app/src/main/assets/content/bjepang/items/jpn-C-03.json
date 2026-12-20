@@ -1,0 +1,360 @@
+[
+  {
+    "id": "jpn-C-03-q01",
+    "skill_id": "jpn-C-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "mcq",
+    "prompt": "Apa arti kata kerja よみます (yomimasu)?",
+    "audio_text": "Apa arti kata kerja yomimasu?",
+    "options": [
+      "Membaca",
+      "Menulis",
+      "Mendengarkan",
+      "Pergi"
+    ],
+    "answer": "Membaca",
+    "hint": "Aktivitas yang dilakukan terhadap ほん (buku).",
+    "explanation": "よみます (yomimasu) artinya membaca.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-C-03-q02",
+    "skill_id": "jpn-C-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "mcq",
+    "prompt": "Apa arti kata kerja かきます (kakimasu)?",
+    "audio_text": "Apa arti kata kerja kakimasu?",
+    "options": [
+      "Menulis",
+      "Membaca",
+      "Makan",
+      "Minum"
+    ],
+    "answer": "Menulis",
+    "hint": "Aktivitas memakai えんぴつ (pensil) di buku catatan.",
+    "explanation": "かきます (kakimasu) artinya menulis.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-C-03-q03",
+    "skill_id": "jpn-C-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "mcq",
+    "prompt": "Apa arti kata kerja ききます (kikimasu)?",
+    "audio_text": "Apa arti kata kerja kikimasu?",
+    "options": [
+      "Mendengarkan",
+      "Melihat",
+      "Berbicara",
+      "Pulang"
+    ],
+    "answer": "Mendengarkan",
+    "hint": "Dilakukan saat guru sedang menjelaskan di depan kelas.",
+    "explanation": "ききます (kikimasu) artinya mendengarkan.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-C-03-q04",
+    "skill_id": "jpn-C-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "mcq",
+    "prompt": "Bahasa Jepang sopan untuk \"belajar\" adalah ...",
+    "audio_text": "Bahasa Jepang sopan untuk belajar adalah",
+    "options": [
+      "べんきょう します (benkyou shimasu)",
+      "たべます (tabemasu)",
+      "のみます (nomimasu)",
+      "かえります (kaerimasu)"
+    ],
+    "answer": "べんきょう します (benkyou shimasu)",
+    "hint": "Kata benkyou artinya belajar.",
+    "explanation": "べんきょう します (benkyou shimasu) artinya belajar.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-C-03-q05",
+    "skill_id": "jpn-C-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "mcq",
+    "prompt": "Apa arti kata kerja いきます (ikimasu)?",
+    "audio_text": "Apa arti kata kerja ikimasu?",
+    "options": [
+      "Pergi",
+      "Datang",
+      "Pulang",
+      "Duduk"
+    ],
+    "answer": "Pergi",
+    "hint": "Contoh: がっこう へ いきます (pergi ke sekolah).",
+    "explanation": "いきます (ikimasu) artinya pergi.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-C-03-q06",
+    "skill_id": "jpn-C-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "mcq",
+    "prompt": "Apa arti kata kerja たべます (tabemasu)?",
+    "audio_text": "Apa arti kata kerja tabemasu?",
+    "options": [
+      "Makan",
+      "Minum",
+      "Membaca",
+      "Menulis"
+    ],
+    "answer": "Makan",
+    "hint": "Dilakukan terhadap ごはん (nasi) dan パン (roti).",
+    "explanation": "たべます (tabemasu) artinya makan.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-C-03-q07",
+    "skill_id": "jpn-C-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "mcq",
+    "prompt": "Apa arti kata kerja のみます (nomimasu)?",
+    "audio_text": "Apa arti kata kerja nomimasu?",
+    "options": [
+      "Minum",
+      "Makan",
+      "Melihat",
+      "Berjalan"
+    ],
+    "answer": "Minum",
+    "hint": "Dilakukan terhadap みず (air) dan おちゃ (teh).",
+    "explanation": "のみます (nomimasu) artinya minum.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-C-03-q08",
+    "skill_id": "jpn-C-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "mcq",
+    "prompt": "Apa arti kata がっこう (gakkou)?",
+    "audio_text": "Apa arti kata gakkou?",
+    "options": [
+      "Sekolah",
+      "Perpustakaan",
+      "Rumah",
+      "Taman"
+    ],
+    "answer": "Sekolah",
+    "hint": "Tempat siswa belajar setiap hari Senin sampai Jumat.",
+    "explanation": "がっこう (gakkou) artinya sekolah.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-C-03-q09",
+    "skill_id": "jpn-C-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "mcq",
+    "prompt": "Apa arti kata kerja はなします (hanashimasu)?",
+    "audio_text": "Apa arti kata kerja hanashimasu?",
+    "options": [
+      "Berbicara",
+      "Mendengarkan",
+      "Pulang",
+      "Bermain"
+    ],
+    "answer": "Berbicara",
+    "hint": "Dilakukan saat berdiskusi dengan teman atau guru.",
+    "explanation": "はなします (hanashimasu) artinya berbicara.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-C-03-q10",
+    "skill_id": "jpn-C-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "mcq",
+    "prompt": "Apa arti kata kerja みます (mimasu)?",
+    "audio_text": "Apa arti kata kerja mimasu?",
+    "options": [
+      "Melihat",
+      "Mendengar",
+      "Menulis",
+      "Berdiri"
+    ],
+    "answer": "Melihat",
+    "hint": "Contohnya melihat papan tulis (こくばん を みます).",
+    "explanation": "みます (mimasu) artinya melihat.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-C-03-q11",
+    "skill_id": "jpn-C-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "mcq",
+    "prompt": "Apa arti kata kerja かえります (kaerimasu)?",
+    "audio_text": "Apa arti kata kerja kaerimasu?",
+    "options": [
+      "Pulang ke rumah",
+      "Pergi ke sekolah",
+      "Belajar di kelas",
+      "Makan siang"
+    ],
+    "answer": "Pulang ke rumah",
+    "hint": "Dilakukan setelah jam pelajaran selesai.",
+    "explanation": "かえります (kaerimasu) artinya pulang.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-C-03-q12",
+    "skill_id": "jpn-C-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "mcq",
+    "prompt": "Apa arti kata としょかん (toshokan) di lingkungan sekolah?",
+    "audio_text": "Apa arti kata toshokan di lingkungan sekolah?",
+    "options": [
+      "Perpustakaan",
+      "Ruang guru",
+      "Kantin",
+      "Lapangan olahraga"
+    ],
+    "answer": "Perpustakaan",
+    "hint": "Tempat meminjam dan membaca banyak ほん (buku).",
+    "explanation": "としょかん (toshokan) artinya perpustakaan.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-C-03-q13",
+    "skill_id": "jpn-C-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "mcq",
+    "prompt": "Partikel objek yang diletakkan di antara ほん (buku) dan よみます (membaca) adalah ...",
+    "audio_text": "Partikel objek yang diletakkan di antara hon dan yomimasu adalah",
+    "options": [
+      "を (o)",
+      "は (wa)",
+      "の (no)",
+      "か (ka)"
+    ],
+    "answer": "を (o)",
+    "hint": "Kalimatnya menjadi ほん を よみます (hon o yomimasu).",
+    "explanation": "Partikel を (dibaca o) menandai objek dari kata kerja.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-C-03-q14",
+    "skill_id": "jpn-C-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "mcq",
+    "prompt": "Apa arti kalimat にほんご を べんきょう します (nihongo o benkyou shimasu)?",
+    "audio_text": "Apa arti kalimat nihongo o benkyou shimasu?",
+    "options": [
+      "Belajar bahasa Jepang",
+      "Membaca koran",
+      "Pergi ke perpustakaan",
+      "Minum teh hangat"
+    ],
+    "answer": "Belajar bahasa Jepang",
+    "hint": "にほんご (nihongo) berarti bahasa Jepang.",
+    "explanation": "にほんご を べんきょう します artinya Belajar bahasa Jepang.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-C-03-q15",
+    "skill_id": "jpn-C-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "mcq",
+    "prompt": "Apa arti kata kerja あそびます (asobimasu) saat jam istirahat?",
+    "audio_text": "Apa arti kata kerja asobimasu saat jam istirahat?",
+    "options": [
+      "Bermain",
+      "Tidur",
+      "Mencuci",
+      "Berbelanja"
+    ],
+    "answer": "Bermain",
+    "hint": "Dilakukan bersama teman di halaman sekolah saat istirahat.",
+    "explanation": "あそびます (asobimasu) artinya bermain.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-C-03-q16",
+    "skill_id": "jpn-C-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "mcq",
+    "prompt": "Bentuk negatif sopan dari たべます (makan) untuk arti \"tidak makan\" adalah ...",
+    "audio_text": "Bentuk negatif sopan dari tabemasu untuk arti tidak makan adalah",
+    "options": [
+      "たべません (tabemasen)",
+      "たべました (tabemashita)",
+      "たべて (tabete)",
+      "たべましょう (tabemashou)"
+    ],
+    "answer": "たべません (tabemasen)",
+    "hint": "Ubah akhiran -ます (-masu) menjadi -ません (-masen).",
+    "explanation": "Akhiran -ません (-masen) menyatakan bentuk negatif sopan (tidak).",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-C-03-q17",
+    "skill_id": "jpn-C-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "order",
+    "prompt": "Susun kalimat \"Membaca buku\" dalam bahasa Jepang:",
+    "audio_text": "Susun kalimat Membaca buku dalam bahasa Jepang",
+    "options": [
+      "を (o)",
+      "よみます (yomimasu)",
+      "ほん (hon)"
+    ],
+    "answer": "ほん (hon),を (o),よみます (yomimasu)",
+    "hint": "Dalam bahasa Jepang, objek diletakkan sebelum kata kerja.",
+    "explanation": "Susunan yang benar: ほん を よみます (hon o yomimasu).",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-C-03-q18",
+    "skill_id": "jpn-C-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "order",
+    "prompt": "Susun kalimat \"Pergi ke sekolah\" dalam bahasa Jepang:",
+    "audio_text": "Susun kalimat Pergi ke sekolah dalam bahasa Jepang",
+    "options": [
+      "へ (e)",
+      "いきます (ikimasu)",
+      "がっこう (gakkou)"
+    ],
+    "answer": "がっこう (gakkou),へ (e),いきます (ikimasu)",
+    "hint": "Partikel へ (dibaca e) berarti menuju/ke, diikuti kata kerja di akhir.",
+    "explanation": "Susunan yang benar: がっこう へ いきます (gakkou e ikimasu).",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-C-03-q19",
+    "skill_id": "jpn-C-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "match",
+    "prompt": "Pasangkan kata kerja belajar berikut dengan artinya!",
+    "audio_text": "Pasangkan kata kerja belajar berikut dengan artinya!",
+    "options": [
+      "よみます (yomimasu)=Membaca",
+      "かきます (kakimasu)=Menulis",
+      "ききます (kikimasu)=Mendengarkan",
+      "はなします (hanashimasu)=Berbicara"
+    ],
+    "answer": "よみます (yomimasu)=Membaca|かきます (kakimasu)=Menulis|ききます (kikimasu)=Mendengarkan|はなします (hanashimasu)=Berbicara",
+    "hint": "Empat kegiatan utama belajar bahasa di kelas.",
+    "explanation": "Keempat kata kerja belajar sudah cocok.",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-C-03-q20",
+    "skill_id": "jpn-C-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "match",
+    "prompt": "Pasangkan aktivitas harian berikut dengan artinya!",
+    "audio_text": "Pasangkan aktivitas harian berikut dengan artinya!",
+    "options": [
+      "いきます (ikimasu)=Pergi",
+      "かえります (kaerimasu)=Pulang",
+      "たべます (tabemasu)=Makan",
+      "のみます (nomimasu)=Minum"
+    ],
+    "answer": "いきます (ikimasu)=Pergi|かえります (kaerimasu)=Pulang|たべます (tabemasu)=Makan|のみます (nomimasu)=Minum",
+    "hint": "Ikimasu pergi, kaerimasu pulang, tabemasu makan, nomimasu minum.",
+    "explanation": "Semua pasangan aktivitas harian sudah tepat.",
+    "difficulty": 3
+  }
+]

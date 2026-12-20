@@ -1,0 +1,362 @@
+[
+  {
+    "id": "jpn-A-02-q01",
+    "skill_id": "jpn-A-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Bahasa Jepang untuk angka 1 adalah ...",
+    "audio_text": "Bahasa Jepang untuk angka satu adalah",
+    "options": [
+      "いち (ichi)",
+      "に (ni)",
+      "さん (san)",
+      "ご (go)"
+    ],
+    "answer": "いち (ichi)",
+    "hint": "Urutan hitung dimulai dari ichi, ni, san.",
+    "explanation": "いち (ichi) artinya angka 1.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-02-q02",
+    "skill_id": "jpn-A-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti kata に (ni) dalam berhitung?",
+    "audio_text": "Apa arti kata ni dalam berhitung?",
+    "options": [
+      "Angka 2",
+      "Angka 3",
+      "Angka 4",
+      "Angka 5"
+    ],
+    "answer": "Angka 2",
+    "hint": "Letaknya tepat sesudah いち (ichi).",
+    "explanation": "に (ni) adalah bilangan 2 dalam bahasa Jepang.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-02-q03",
+    "skill_id": "jpn-A-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Bahasa Jepang untuk angka 3 adalah ...",
+    "audio_text": "Bahasa Jepang untuk angka tiga adalah",
+    "options": [
+      "さん (san)",
+      "に (ni)",
+      "よん (yon)",
+      "ろく (roku)"
+    ],
+    "answer": "さん (san)",
+    "hint": "Urutannya: ichi, ni, san.",
+    "explanation": "さん (san) artinya angka 3.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-02-q04",
+    "skill_id": "jpn-A-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Bahasa Jepang untuk angka 4 adalah ...",
+    "audio_text": "Bahasa Jepang untuk angka empat adalah",
+    "options": [
+      "よん (yon)",
+      "ご (go)",
+      "なな (nana)",
+      "はち (hachi)"
+    ],
+    "answer": "よん (yon)",
+    "hint": "Bisa disebut yon atau shi.",
+    "explanation": "よん (yon) artinya angka 4.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-02-q05",
+    "skill_id": "jpn-A-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti bilangan ご (go)?",
+    "audio_text": "Apa arti bilangan go?",
+    "options": [
+      "Angka 5",
+      "Angka 6",
+      "Angka 8",
+      "Angka 9"
+    ],
+    "answer": "Angka 5",
+    "hint": "Jumlah jari pada satu tangan.",
+    "explanation": "ご (go) artinya angka 5.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-02-q06",
+    "skill_id": "jpn-A-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Bahasa Jepang untuk angka 6 adalah ...",
+    "audio_text": "Bahasa Jepang untuk angka enam adalah",
+    "options": [
+      "ろく (roku)",
+      "ご (go)",
+      "なな (nana)",
+      "きゅう (kyuu)"
+    ],
+    "answer": "ろく (roku)",
+    "hint": "Muncul tepat setelah ご (go).",
+    "explanation": "ろく (roku) artinya angka 6.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-02-q07",
+    "skill_id": "jpn-A-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Bahasa Jepang untuk angka 7 yang paling sering dipakai adalah ...",
+    "audio_text": "Bahasa Jepang untuk angka tujuh yang paling sering dipakai adalah",
+    "options": [
+      "なな (nana)",
+      "はち (hachi)",
+      "じゅう (juu)",
+      "よん (yon)"
+    ],
+    "answer": "なな (nana)",
+    "hint": "Bisa juga disebut shichi, namun nana sangat mudah diingat.",
+    "explanation": "なな (nana) artinya angka 7.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-02-q08",
+    "skill_id": "jpn-A-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti bilangan はち (hachi)?",
+    "audio_text": "Apa arti bilangan hachi?",
+    "options": [
+      "Angka 8",
+      "Angka 7",
+      "Angka 9",
+      "Angka 10"
+    ],
+    "answer": "Angka 8",
+    "hint": "Letaknya di antara なな (7) dan きゅう (9).",
+    "explanation": "はち (hachi) artinya angka 8.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-02-q09",
+    "skill_id": "jpn-A-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Bahasa Jepang untuk angka 9 adalah ...",
+    "audio_text": "Bahasa Jepang untuk angka sembilan adalah",
+    "options": [
+      "きゅう (kyuu)",
+      "じゅう (juu)",
+      "はち (hachi)",
+      "ろく (roku)"
+    ],
+    "answer": "きゅう (kyuu)",
+    "hint": "Satu angka sebelum sepuluh.",
+    "explanation": "きゅう (kyuu) artinya angka 9.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-02-q10",
+    "skill_id": "jpn-A-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Bahasa Jepang untuk angka 10 adalah ...",
+    "audio_text": "Bahasa Jepang untuk angka sepuluh adalah",
+    "options": [
+      "じゅう (juu)",
+      "きゅう (kyuu)",
+      "いち (ichi)",
+      "ぜろ (zero)"
+    ],
+    "answer": "じゅう (juu)",
+    "hint": "Jumlah seluruh jari di kedua tangan.",
+    "explanation": "じゅう (juu) artinya angka 10.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-02-q11",
+    "skill_id": "jpn-A-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa bahasa Jepang untuk angka 0?",
+    "audio_text": "Apa bahasa Jepang untuk angka nol?",
+    "options": [
+      "ぜろ / れい (zero / rei)",
+      "いち (ichi)",
+      "じゅう (juu)",
+      "ご (go)"
+    ],
+    "answer": "ぜろ / れい (zero / rei)",
+    "hint": "Sering disebut zero atau rei.",
+    "explanation": "ぜろ (zero) atau れい (rei) artinya angka 0.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-02-q12",
+    "skill_id": "jpn-A-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Hasil dari に (ni) + さん (san) dalam bahasa Jepang adalah ...",
+    "audio_text": "Hasil dari ni ditambah san dalam bahasa Jepang adalah",
+    "options": [
+      "ご (go)",
+      "よん (yon)",
+      "ろく (roku)",
+      "なな (nana)"
+    ],
+    "answer": "ご (go)",
+    "hint": "Angka 2 ditambah 3 sama dengan 5.",
+    "explanation": "に (2) + さん (3) = ご (5).",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-02-q13",
+    "skill_id": "jpn-A-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Hasil dari よん (yon) + よん (yon) dalam bahasa Jepang adalah ...",
+    "audio_text": "Hasil dari yon ditambah yon dalam bahasa Jepang adalah",
+    "options": [
+      "はち (hachi)",
+      "ろく (roku)",
+      "なな (nana)",
+      "きゅう (kyuu)"
+    ],
+    "answer": "はち (hachi)",
+    "hint": "Angka 4 ditambah 4 sama dengan 8.",
+    "explanation": "よん (4) + よん (4) = はち (8).",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-02-q14",
+    "skill_id": "jpn-A-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Hasil dari じゅう (juu) - さん (san) dalam bahasa Jepang adalah ...",
+    "audio_text": "Hasil dari juu dikurangi san dalam bahasa Jepang adalah",
+    "options": [
+      "なな (nana)",
+      "ろく (roku)",
+      "はち (hachi)",
+      "ご (go)"
+    ],
+    "answer": "なな (nana)",
+    "hint": "Angka 10 dikurangi 3 sama dengan 7.",
+    "explanation": "じゅう (10) - さん (3) = なな (7).",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-02-q15",
+    "skill_id": "jpn-A-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Angka berapakah yang berada tepat di antara ろく (roku) dan はち (hachi)?",
+    "audio_text": "Angka berapakah yang berada tepat di antara roku dan hachi?",
+    "options": [
+      "なな (nana)",
+      "ご (go)",
+      "きゅう (kyuu)",
+      "よん (yon)"
+    ],
+    "answer": "なな (nana)",
+    "hint": "Antara 6 dan 8 adalah 7.",
+    "explanation": "Di antara ろく (6) dan はち (8) adalah なな (7).",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-02-q16",
+    "skill_id": "jpn-A-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Hasil dari ろく (roku) + さん (san) dalam bahasa Jepang adalah ...",
+    "audio_text": "Hasil dari roku ditambah san dalam bahasa Jepang adalah",
+    "options": [
+      "きゅう (kyuu)",
+      "はち (hachi)",
+      "じゅう (juu)",
+      "なな (nana)"
+    ],
+    "answer": "きゅう (kyuu)",
+    "hint": "Angka 6 ditambah 3 sama dengan 9.",
+    "explanation": "ろく (6) + さん (3) = きゅう (9).",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-02-q17",
+    "skill_id": "jpn-A-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "order",
+    "prompt": "Urutkan angka Jepang dari 1 sampai 4:",
+    "audio_text": "Urutkan angka Jepang dari satu sampai empat",
+    "options": [
+      "に (ni)",
+      "さん (san)",
+      "よん (yon)",
+      "いち (ichi)"
+    ],
+    "answer": "いち (ichi),に (ni),さん (san),よん (yon)",
+    "hint": "Mulai dari いち (1) lalu に (2).",
+    "explanation": "Urutan 1 sampai 4 adalah いち, に, さん, よん.",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-A-02-q18",
+    "skill_id": "jpn-A-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "order",
+    "prompt": "Urutkan angka Jepang dari 7 sampai 10:",
+    "audio_text": "Urutkan angka Jepang dari tujuh sampai sepuluh",
+    "options": [
+      "はち (hachi)",
+      "きゅう (kyuu)",
+      "じゅう (juu)",
+      "なな (nana)"
+    ],
+    "answer": "なな (nana),はち (hachi),きゅう (kyuu),じゅう (juu)",
+    "hint": "Mulai dari なな (7) sampai じゅう (10).",
+    "explanation": "Urutan 7 sampai 10 adalah なな, はち, きゅう, じゅう.",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-A-02-q19",
+    "skill_id": "jpn-A-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "match",
+    "prompt": "Pasangkan angka Jepang 1 sampai 5 berikut dengan bilangannya!",
+    "audio_text": "Pasangkan angka Jepang satu sampai lima berikut dengan bilangannya!",
+    "options": [
+      "いち (ichi)=1",
+      "に (ni)=2",
+      "さん (san)=3",
+      "ご (go)=5"
+    ],
+    "answer": "いち (ichi)=1|に (ni)=2|さん (san)=3|ご (go)=5",
+    "hint": "Ingat: ichi 1, ni 2, san 3, go 5.",
+    "explanation": "Semua pasangan angka 1 sampai 5 sudah benar.",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-A-02-q20",
+    "skill_id": "jpn-A-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "match",
+    "prompt": "Pasangkan angka Jepang 6 sampai 10 berikut dengan bilangannya!",
+    "audio_text": "Pasangkan angka Jepang enam sampai sepuluh berikut dengan bilangannya!",
+    "options": [
+      "ろく (roku)=6",
+      "なな (nana)=7",
+      "はち (hachi)=8",
+      "じゅう (juu)=10"
+    ],
+    "answer": "ろく (roku)=6|なな (nana)=7|はち (hachi)=8|じゅう (juu)=10",
+    "hint": "Perhatikan urutan roku, nana, hachi, juu.",
+    "explanation": "Pasangan angka 6 sampai 10 sudah tepat.",
+    "difficulty": 3
+  }
+]

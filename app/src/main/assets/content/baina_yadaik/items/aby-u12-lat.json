@@ -311,5 +311,109 @@
     "hint": "Kosakata pendukung Unit 12.",
     "explanation": "Semua pasangan kata tepat.",
     "difficulty": 2
+  },
+  {
+    "id": "aby-u12-q16",
+    "skill_id": "aby-u12-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"اَلصِّحَافَةُ\" dalam kelompok kegiatan hobi sekolah?",
+    "audio_text": "Apa arti kata ash-shihaafatu dalam kelompok kegiatan hobi sekolah?",
+    "audio_lang": "ar",
+    "audio_ar": "اَلصِّحَافَةُ",
+    "latin": "ash-shihaafatu",
+    "options": [
+      "Jurnalistik atau majalah dinding",
+      "Memasak di dapur",
+      "Menanam bunga",
+      "Memancing ikan"
+    ],
+    "answer": "Jurnalistik atau majalah dinding",
+    "hint": "Berkaitan dengan menulis berita dan majalah sekolah.",
+    "explanation": "اَلصِّحَافَةُ artinya jurnalistik atau kegiatan kepenulisan berita.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u12-q17",
+    "skill_id": "aby-u12-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"جَمْعِيَّةُ الْخَطِّ الْعَرَبِيِّ\"?",
+    "audio_text": "Apa arti kata jam'iyyatul khaththil 'arabiyyi?",
+    "audio_lang": "ar",
+    "audio_ar": "جَمْعِيَّةُ الْخَطِّ الْعَرَبِيِّ",
+    "latin": "jam'iyyatul khaththil 'arabiyyi",
+    "options": [
+      "Klub kaligrafi Arab",
+      "Tim sepak bola",
+      "Kelompok berkebun",
+      "Ruang baca buku"
+    ],
+    "answer": "Klub kaligrafi Arab",
+    "hint": "جَمْعِيَّةٌ berarti perkumpulan atau klub kegiatan.",
+    "explanation": "جَمْعِيَّةُ الْخَطِّ الْعَرَبِيِّ artinya perkumpulan atau klub kaligrafi Arab.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u12-q18",
+    "skill_id": "aby-u12-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"اَلتَّدْبِيْرُ الْمَنْزِلِيُّ\" dalam Unit 12?",
+    "audio_text": "Apa arti kata at-tadbiirul manziliyyu dalam Unit dua belas?",
+    "audio_lang": "ar",
+    "audio_ar": "اَلتَّدْبِيْرُ الْمَنْزِلِيُّ",
+    "latin": "at-tadbiirul manziliyyu",
+    "options": [
+      "Keterampilan tata boga dan rumah tangga",
+      "Lomba lari cepat",
+      "Pelajaran berhitung",
+      "Wisata pegunungan"
+    ],
+    "answer": "Keterampilan tata boga dan rumah tangga",
+    "hint": "مَنْزِلٌ berarti rumah.",
+    "explanation": "اَلتَّدْبِيْرُ الْمَنْزِلِيُّ artinya keterampilan rumah tangga dan tata boga.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u12-q19",
+    "skill_id": "aby-u12-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"جَرِيْدَةٌ\" yang dibaca di ruang baca?",
+    "audio_text": "Apa arti kata jariidatun yang dibaca di ruang baca?",
+    "audio_lang": "ar",
+    "audio_ar": "جَرِيْدَةٌ",
+    "latin": "jariidatun",
+    "options": [
+      "Koran atau surat kabar",
+      "Buku kamus",
+      "Pensil warna",
+      "Kertas lipat"
+    ],
+    "answer": "Koran atau surat kabar",
+    "hint": "Terbit setiap hari berisi berita terkini.",
+    "explanation": "جَرِيْدَةٌ artinya koran atau surat kabar.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u12-q20",
+    "skill_id": "aby-u12-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "order",
+    "prompt": "Susun kalimat \"Saya mengunjungi pameran hobi\":",
+    "audio_text": "Susun kalimat Saya mengunjungi pameran hobi",
+    "audio_lang": "ar",
+    "audio_ar": "أَزُوْرُ ، مَعْرِضَ ، الْهِوَايَاتِ",
+    "latin": "azuuru ma'ridhal hiwaayaati",
+    "options": [
+      "مَعْرِضَ",
+      "الْهِوَايَاتِ",
+      "أَزُوْرُ"
+    ],
+    "answer": "أَزُوْرُ,مَعْرِضَ,الْهِوَايَاتِ",
+    "hint": "Awali dengan kata kerja أَزُوْرُ (saya mengunjungi).",
+    "explanation": "Susunan yang benar: أَزُوْرُ مَعْرِضَ الْهِوَايَاتِ.",
+    "difficulty": 2
   }
 ]

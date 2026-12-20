@@ -1,0 +1,358 @@
+[
+  {
+    "id": "jpn-A-01-q01",
+    "skill_id": "jpn-A-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti sapaan おはよう (ohayou)?",
+    "audio_text": "Apa arti sapaan ohayou?",
+    "options": [
+      "Selamat pagi",
+      "Selamat malam",
+      "Terima kasih",
+      "Sampai jumpa"
+    ],
+    "answer": "Selamat pagi",
+    "hint": "Sapaan ini diucapkan saat matahari baru terbit di pagi hari.",
+    "explanation": "おはよう (ohayou) berarti selamat pagi untuk teman atau keluarga.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-01-q02",
+    "skill_id": "jpn-A-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Sapaan untuk \"Selamat siang\" dalam bahasa Jepang adalah ...",
+    "audio_text": "Sapaan untuk selamat siang dalam bahasa Jepang adalah",
+    "options": [
+      "こんにちは (konnichiwa)",
+      "おはよう (ohayou)",
+      "さようなら (sayounara)",
+      "ありがとう (arigatou)"
+    ],
+    "answer": "こんにちは (konnichiwa)",
+    "hint": "Dimulai dengan bunyi kon- dan dipakai saat hari sudah siang.",
+    "explanation": "こんにちは (konnichiwa) digunakan untuk menyapa pada siang hari.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-01-q03",
+    "skill_id": "jpn-A-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti ungkapan ありがとう (arigatou)?",
+    "audio_text": "Apa arti ungkapan arigatou?",
+    "options": [
+      "Terima kasih",
+      "Permisi",
+      "Selamat tidur",
+      "Selamat pagi"
+    ],
+    "answer": "Terima kasih",
+    "hint": "Diucapkan ketika seseorang membantumu atau memberimu sesuatu.",
+    "explanation": "ありがとう (arigatou) artinya terima kasih.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-01-q04",
+    "skill_id": "jpn-A-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Saat berpisah pulang sekolah, kita bisa mengucapkan ...",
+    "audio_text": "Saat berpisah pulang sekolah, kita bisa mengucapkan",
+    "options": [
+      "さようなら (sayounara)",
+      "おはよう (ohayou)",
+      "いただきます (itadakimasu)",
+      "こんばんは (konbanwa)"
+    ],
+    "answer": "さようなら (sayounara)",
+    "hint": "Ungkapan perpisahan yang artinya sampai jumpa.",
+    "explanation": "さようなら (sayounara) artinya sampai jumpa atau selamat tinggal.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-01-q05",
+    "skill_id": "jpn-A-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti kata すみません (sumimasen)?",
+    "audio_text": "Apa arti kata sumimasen?",
+    "options": [
+      "Permisi atau maaf",
+      "Selamat siang",
+      "Sama-sama",
+      "Selamat makan"
+    ],
+    "answer": "Permisi atau maaf",
+    "hint": "Dipakai saat ingin bertanya dengan sopan atau meminta maaf.",
+    "explanation": "すみません (sumimasen) berarti permisi atau maaf.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-01-q06",
+    "skill_id": "jpn-A-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Sapaan untuk \"Selamat malam\" saat bertemu di malam hari adalah ...",
+    "audio_text": "Sapaan untuk selamat malam saat bertemu di malam hari adalah",
+    "options": [
+      "こんばんは (konbanwa)",
+      "こんにちは (konnichiwa)",
+      "おはよう (ohayou)",
+      "さようなら (sayounara)"
+    ],
+    "answer": "こんばんは (konbanwa)",
+    "hint": "Kata ban berarti malam, sehingga sapaannya adalah konbanwa.",
+    "explanation": "こんばんは (konbanwa) diucapkan ketika bertemu pada malam hari.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-01-q07",
+    "skill_id": "jpn-A-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Jika menyapa guru pada pagi hari dengan lebih sopan, ucapkan ...",
+    "audio_text": "Jika menyapa guru pada pagi hari dengan lebih sopan, ucapkan",
+    "options": [
+      "おはようございます (ohayou gozaimasu)",
+      "おやすみ (oyasumi)",
+      "またね (mata ne)",
+      "じゃね (ja ne)"
+    ],
+    "answer": "おはようございます (ohayou gozaimasu)",
+    "hint": "Tambahkan gozaimasu di belakang ohayou agar lebih sopan.",
+    "explanation": "おはようございます (ohayou gozaimasu) adalah ucapan selamat pagi yang sopan kepada guru dan orang tua.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-01-q08",
+    "skill_id": "jpn-A-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Ungkapan terima kasih yang lebih sopan kepada guru adalah ...",
+    "audio_text": "Ungkapan terima kasih yang lebih sopan kepada guru adalah",
+    "options": [
+      "ありがとうございます (arigatou gozaimasu)",
+      "すみません (sumimasen)",
+      "こんにちは (konnichiwa)",
+      "おやすみなさい (oyasuminasai)"
+    ],
+    "answer": "ありがとうございます (arigatou gozaimasu)",
+    "hint": "Sama seperti ohayou, tambahkan gozaimasu di akhir kata arigatou.",
+    "explanation": "ありがとうございます (arigatou gozaimasu) berarti terima kasih banyak dengan penuh hormat.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-01-q09",
+    "skill_id": "jpn-A-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti ucapan おやすみなさい (oyasuminasai)?",
+    "audio_text": "Apa arti ucapan oyasuminasai?",
+    "options": [
+      "Selamat tidur",
+      "Selamat datang",
+      "Selamat siang",
+      "Terima kasih"
+    ],
+    "answer": "Selamat tidur",
+    "hint": "Diucapkan sebelum beristirahat malam.",
+    "explanation": "おやすみなさい (oyasuminasai) diucapkan saat hendak tidur malam.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-01-q10",
+    "skill_id": "jpn-A-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Sebelum mulai menyantap makanan, orang Jepang mengucapkan ...",
+    "audio_text": "Sebelum mulai menyantap makanan, orang Jepang mengucapkan",
+    "options": [
+      "いただきます (itadakimasu)",
+      "さようなら (sayounara)",
+      "おはようございます (ohayou gozaimasu)",
+      "すみません (sumimasen)"
+    ],
+    "answer": "いただきます (itadakimasu)",
+    "hint": "Ungkapan syukur sebelum makan.",
+    "explanation": "いただきます (itadakimasu) diucapkan sebelum makan sebagai tanda terima kasih atas hidangan.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-01-q11",
+    "skill_id": "jpn-A-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Sesudah selesai makan, ungkapan terima kasih atas hidangan adalah ...",
+    "audio_text": "Sesudah selesai makan, ungkapan terima kasih atas hidangan adalah",
+    "options": [
+      "ごちそうさま (gochisousama)",
+      "おはよう (ohayou)",
+      "こんにちは (konnichiwa)",
+      "おやすみ (oyasumi)"
+    ],
+    "answer": "ごちそうさま (gochisousama)",
+    "hint": "Diucapkan setelah menghabiskan makanan.",
+    "explanation": "ごちそうさま (gochisousama) berarti terima kasih atas hidangan yang lezat.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-01-q12",
+    "skill_id": "jpn-A-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Jika teman berkata ありがとう (arigatou), jawaban \"Sama-sama\" adalah ...",
+    "audio_text": "Jika teman berkata arigatou, jawaban sama-sama adalah",
+    "options": [
+      "どういたしまして (douitashimashite)",
+      "さようなら (sayounara)",
+      "こんばんは (konbanwa)",
+      "いただきます (itadakimasu)"
+    ],
+    "answer": "どういたしまして (douitashimashite)",
+    "hint": "Jawaban sopan ketika seseorang mengucapkan terima kasih.",
+    "explanation": "どういたしまして (douitashimashite) artinya sama-sama atau terima kasih kembali.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-01-q13",
+    "skill_id": "jpn-A-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Saat berangkat dari rumah menuju sekolah, anak mengucapkan ...",
+    "audio_text": "Saat berangkat dari rumah menuju sekolah, anak mengucapkan",
+    "options": [
+      "いってきます (ittekimasu)",
+      "ただいま (tadaima)",
+      "おかえり (okaeri)",
+      "おやすみ (oyasumi)"
+    ],
+    "answer": "いってきます (ittekimasu)",
+    "hint": "Artinya saya berangkat dulu ya.",
+    "explanation": "いってきます (ittekimasu) diucapkan saat keluar rumah untuk berangkat.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-01-q14",
+    "skill_id": "jpn-A-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Saat baru pulang dan masuk ke rumah, kita mengucapkan ...",
+    "audio_text": "Saat baru pulang dan masuk ke rumah, kita mengucapkan",
+    "options": [
+      "ただいま (tadaima)",
+      "いってきます (ittekimasu)",
+      "おはよう (ohayou)",
+      "さようなら (sayounara)"
+    ],
+    "answer": "ただいま (tadaima)",
+    "hint": "Artinya saya sudah pulang.",
+    "explanation": "ただいま (tadaima) diucapkan ketika tiba kembali di rumah.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-01-q15",
+    "skill_id": "jpn-A-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Balasan keluarga di rumah saat mendengar ただいま (tadaima) adalah ...",
+    "audio_text": "Balasan keluarga di rumah saat mendengar tadaima adalah",
+    "options": [
+      "おかえりなさい (okaerinasai)",
+      "いってきます (ittekimasu)",
+      "いただきます (itadakimasu)",
+      "すみません (sumimasen)"
+    ],
+    "answer": "おかえりなさい (okaerinasai)",
+    "hint": "Artinya selamat datang kembali di rumah.",
+    "explanation": "おかえりなさい (okaerinasai) adalah sapaan hangat menyambut anggota keluarga yang pulang.",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-A-01-q16",
+    "skill_id": "jpn-A-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Ungkapan singkat \"Sampai jumpa besok\" kepada teman kelas adalah ...",
+    "audio_text": "Ungkapan singkat sampai jumpa besok kepada teman kelas adalah",
+    "options": [
+      "またあした (mata ashita)",
+      "ありがとう (arigatou)",
+      "こんにちは (konnichiwa)",
+      "ただいま (tadaima)"
+    ],
+    "answer": "またあした (mata ashita)",
+    "hint": "Kata また (mata) berarti lagi, あした (ashita) berarti besok.",
+    "explanation": "またあした (mata ashita) artinya sampai bertemu besok.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-01-q17",
+    "skill_id": "jpn-A-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "order",
+    "prompt": "Susun ucapan sopan \"Selamat pagi\" kepada guru:",
+    "audio_text": "Susun ucapan sopan selamat pagi kepada guru",
+    "options": [
+      "ございます (gozaimasu)",
+      "おはよう (ohayou)"
+    ],
+    "answer": "おはよう (ohayou),ございます (gozaimasu)",
+    "hint": "Letakkan おはよう (ohayou) di bagian depan.",
+    "explanation": "Susunan yang tepat: おはようございます (ohayou gozaimasu).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-01-q18",
+    "skill_id": "jpn-A-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "order",
+    "prompt": "Susun ucapan sopan \"Terima kasih banyak\":",
+    "audio_text": "Susun ucapan sopan terima kasih banyak",
+    "options": [
+      "ございます (gozaimasu)",
+      "ありがとう (arigatou)"
+    ],
+    "answer": "ありがとう (arigatou),ございます (gozaimasu)",
+    "hint": "Awali dengan ありがとう (arigatou).",
+    "explanation": "Susunan yang tepat: ありがとうございます (arigatou gozaimasu).",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-A-01-q19",
+    "skill_id": "jpn-A-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "match",
+    "prompt": "Pasangkan sapaan bahasa Jepang berikut dengan artinya!",
+    "audio_text": "Pasangkan sapaan bahasa Jepang berikut dengan artinya!",
+    "options": [
+      "おはよう (ohayou)=Selamat pagi",
+      "こんにちは (konnichiwa)=Selamat siang",
+      "こんばんは (konbanwa)=Selamat malam",
+      "さようなら (sayounara)=Sampai jumpa"
+    ],
+    "answer": "おはよう (ohayou)=Selamat pagi|こんにちは (konnichiwa)=Selamat siang|こんばんは (konbanwa)=Selamat malam|さようなら (sayounara)=Sampai jumpa",
+    "hint": "Ingat urutan waktu: ohayou pagi, konnichiwa siang, konbanwa malam.",
+    "explanation": "Keempat sapaan dasar harian sudah berpasangan tepat.",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-A-01-q20",
+    "skill_id": "jpn-A-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "match",
+    "prompt": "Pasangkan ungkapan sopan berikut dengan artinya!",
+    "audio_text": "Pasangkan ungkapan sopan berikut dengan artinya!",
+    "options": [
+      "ありがとう (arigatou)=Terima kasih",
+      "すみません (sumimasen)=Permisi / maaf",
+      "ただいま (tadaima)=Saya pulang",
+      "おやすみ (oyasumi)=Selamat tidur"
+    ],
+    "answer": "ありがとう (arigatou)=Terima kasih|すみません (sumimasen)=Permisi / maaf|ただいま (tadaima)=Saya pulang|おやすみ (oyasumi)=Selamat tidur",
+    "hint": "Perhatikan arti arigatou dan sumimasen yang paling sering dipakai.",
+    "explanation": "Semua ungkapan sopan di rumah dan sekolah sudah cocok.",
+    "difficulty": 3
+  }
+]

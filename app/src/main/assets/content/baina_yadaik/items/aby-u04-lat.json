@@ -311,5 +311,109 @@
     "hint": "Ingat: qabla = sebelum, ba'da = sesudah.",
     "explanation": "Keempat keterangan waktu sudah cocok.",
     "difficulty": 2
+  },
+  {
+    "id": "aby-u04-q16",
+    "skill_id": "aby-u04-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"مَسَاءً\" dalam jadwal harian?",
+    "audio_text": "Apa arti kata masaa-an dalam jadwal harian?",
+    "audio_lang": "ar",
+    "audio_ar": "مَسَاءً",
+    "latin": "masaa-an",
+    "options": [
+      "Pada sore hari",
+      "Pada pagi hari",
+      "Pada siang hari",
+      "Pada subuh hari"
+    ],
+    "answer": "Pada sore hari",
+    "hint": "Lawan waktu dari صَبَاحًا (pagi hari).",
+    "explanation": "مَسَاءً berarti pada sore hari.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u04-q17",
+    "skill_id": "aby-u04-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kalimat \"أَكْنُسُ الْغُرْفَةَ\"?",
+    "audio_text": "Apa arti kalimat aknusul ghurfata?",
+    "audio_lang": "ar",
+    "audio_ar": "أَكْنُسُ الْغُرْفَةَ",
+    "latin": "aknusul ghurfata",
+    "options": [
+      "Saya menyapu kamar",
+      "Saya memasak nasi",
+      "Saya mencuci piring",
+      "Saya menutup jendela"
+    ],
+    "answer": "Saya menyapu kamar",
+    "hint": "Kata kerjanya berhubungan dengan مِكْنَسَةٌ (sapu).",
+    "explanation": "أَكْنُسُ الْغُرْفَةَ artinya Saya menyapu kamar.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u04-q18",
+    "skill_id": "aby-u04-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"أَغْسِلُ الْمَلَابِسَ\"?",
+    "audio_text": "Apa arti kata aghsilul malaabisa?",
+    "audio_lang": "ar",
+    "audio_ar": "أَغْسِلُ الْمَلَابِسَ",
+    "latin": "aghsilul malaabisa",
+    "options": [
+      "Saya mencuci pakaian",
+      "Saya melipat sajadah",
+      "Saya membeli sepatu",
+      "Saya menyetrika baju"
+    ],
+    "answer": "Saya mencuci pakaian",
+    "hint": "أَغْسِلُ berarti saya mencuci, الْمَلَابِسَ berarti pakaian.",
+    "explanation": "أَغْسِلُ الْمَلَابِسَ artinya Saya mencuci pakaian.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u04-q19",
+    "skill_id": "aby-u04-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "order",
+    "prompt": "Susun kalimat \"Saya tidur pukul sepuluh\":",
+    "audio_text": "Susun kalimat Saya tidur pukul sepuluh",
+    "audio_lang": "ar",
+    "audio_ar": "أَنَامُ ، السَّاعَةَ ، الْعَاشِرَةَ",
+    "latin": "anaamus-saa'atal 'aasyirata",
+    "options": [
+      "السَّاعَةَ",
+      "الْعَاشِرَةَ",
+      "أَنَامُ"
+    ],
+    "answer": "أَنَامُ,السَّاعَةَ,الْعَاشِرَةَ",
+    "hint": "Awali dengan kata kerja أَنَامُ (saya tidur).",
+    "explanation": "Susunan yang benar: أَنَامُ السَّاعَةَ الْعَاشِرَةَ.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u04-q20",
+    "skill_id": "aby-u04-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Hari \"الْخَمِيْسُ\" dalam bahasa Indonesia adalah hari ...",
+    "audio_text": "Hari al-khamiisu dalam bahasa Indonesia adalah hari",
+    "audio_lang": "ar",
+    "audio_ar": "يَوْمُ الْخَمِيْسِ",
+    "latin": "yaumul khamiisi",
+    "options": [
+      "Kamis",
+      "Rabu",
+      "Selasa",
+      "Jumat"
+    ],
+    "answer": "Kamis",
+    "hint": "Berasal dari akar angka lima (خَمْسَةٌ), hari kelima mulai dari Ahad.",
+    "explanation": "الْخَمِيْسُ artinya hari Kamis.",
+    "difficulty": 1
   }
 ]

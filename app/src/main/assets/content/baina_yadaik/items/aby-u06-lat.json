@@ -312,5 +312,109 @@
     "hint": "Kosakata inti Unit 6.",
     "explanation": "Keempat kosakata Unit 6 telah dipasangkan.",
     "difficulty": 2
+  },
+  {
+    "id": "aby-u06-q16",
+    "skill_id": "aby-u06-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Shalat yang dikerjakan pada sore hari sebelum matahari terbenam adalah ...",
+    "audio_text": "Shalat yang dikerjakan pada sore hari sebelum matahari terbenam adalah",
+    "audio_lang": "ar",
+    "audio_ar": "اَلْعَصْرُ",
+    "latin": "al-'ashru",
+    "options": [
+      "اَلْعَصْرُ",
+      "اَلْمَغْرِبُ",
+      "اَلْعِشَاءُ",
+      "اَلْفَجْرُ"
+    ],
+    "answer": "اَلْعَصْرُ",
+    "hint": "Dikerjakan setelah Zuhur dan sebelum Magrib.",
+    "explanation": "اَلْعَصْرُ adalah shalat Asar pada waktu sore.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u06-q17",
+    "skill_id": "aby-u06-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Shalat malam yang dikerjakan setelah hilangnya cahaya senja disebut ...",
+    "audio_text": "Shalat malam yang dikerjakan setelah hilangnya cahaya senja disebut",
+    "audio_lang": "ar",
+    "audio_ar": "اَلْعِشَاءُ",
+    "latin": "al-'isyaa-u",
+    "options": [
+      "اَلْعِشَاءُ",
+      "اَلظُّهْرُ",
+      "اَلْفَجْرُ",
+      "اَلْعَصْرُ"
+    ],
+    "answer": "اَلْعِشَاءُ",
+    "hint": "Shalat wajib terakhir dalam sehari.",
+    "explanation": "اَلْعِشَاءُ adalah shalat Isya pada malam hari.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u06-q18",
+    "skill_id": "aby-u06-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"قَرِيْبٌ\" dalam kalimat \"اَلْمَسْجِدُ قَرِيْبٌ مِنَ الْبَيْتِ\"?",
+    "audio_text": "Apa arti kata qariibun dalam kalimat al-masjidu qariibun minal baiti?",
+    "audio_lang": "ar",
+    "audio_ar": "قَرِيْبٌ",
+    "latin": "qariibun",
+    "options": [
+      "Dekat",
+      "Jauh",
+      "Besar",
+      "Kecil"
+    ],
+    "answer": "Dekat",
+    "hint": "Lawan kata dari بَعِيْدٌ (jauh).",
+    "explanation": "قَرِيْبٌ artinya dekat. Masjid itu dekat dari rumah.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u06-q19",
+    "skill_id": "aby-u06-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"مُنَبِّهٌ\" yang membantu kita bangun untuk shalat Subuh?",
+    "audio_text": "Apa arti kata munabbihun yang membantu kita bangun untuk shalat Subuh?",
+    "audio_lang": "ar",
+    "audio_ar": "مُنَبِّهٌ",
+    "latin": "munabbihun",
+    "options": [
+      "Jam weker pengingat",
+      "Sajadah panjang",
+      "Tempat wudu",
+      "Lampu kamar"
+    ],
+    "answer": "Jam weker pengingat",
+    "hint": "Berbunyi pada waktu yang kita atur di pagi hari.",
+    "explanation": "مُنَبِّهٌ artinya jam weker atau pengingat bangun tidur.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u06-q20",
+    "skill_id": "aby-u06-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "order",
+    "prompt": "Susun kalimat \"Masjid itu dekat dari rumah\":",
+    "audio_text": "Susun kalimat Masjid itu dekat dari rumah",
+    "audio_lang": "ar",
+    "audio_ar": "اَلْمَسْجِدُ ، قَرِيْبٌ ، مِنَ الْبَيْتِ",
+    "latin": "al-masjidu qariibun minal baiti",
+    "options": [
+      "قَرِيْبٌ",
+      "مِنَ الْبَيْتِ",
+      "اَلْمَسْجِدُ"
+    ],
+    "answer": "اَلْمَسْجِدُ,قَرِيْبٌ,مِنَ الْبَيْتِ",
+    "hint": "Awali dengan subjek اَلْمَسْجِدُ (masjid itu).",
+    "explanation": "Susunan yang benar: اَلْمَسْجِدُ قَرِيْبٌ مِنَ الْبَيْتِ.",
+    "difficulty": 3
   }
 ]

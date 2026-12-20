@@ -249,6 +249,7 @@ class CloudSyncRepository(
                         "totalStickers" to safeStickers,
                         "arabicEnabled" to child.arabicEnabled,
                         "schoolType" to safeSchoolType,
+                        "japaneseEnabled" to child.japaneseEnabled,
                         "updatedAt" to FieldValue.serverTimestamp()
                     )
                 ).await()
@@ -264,6 +265,7 @@ class CloudSyncRepository(
                         "totalStickers" to safeStickers,
                         "arabicEnabled" to child.arabicEnabled,
                         "schoolType" to safeSchoolType,
+                        "japaneseEnabled" to child.japaneseEnabled,
                         "createdAt" to FieldValue.serverTimestamp(),
                         "updatedAt" to FieldValue.serverTimestamp()
                     )

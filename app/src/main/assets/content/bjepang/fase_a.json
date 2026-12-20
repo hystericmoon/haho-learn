@@ -1,0 +1,94 @@
+{
+  "subject": "bjepang",
+  "fase": "A",
+  "source": {
+    "cp": "Haho-Kurikulum-Jepang-SD",
+    "book": "Bahasa Jepang Dasar SD Fase A (Kelas 1 dan 2)"
+  },
+  "elements": [
+    {
+      "id": "jpn-A-kosakata",
+      "name": "Salam, Angka & Warna Dasar",
+      "cp_text": "Mengenal salam sopan sehari-hari, angka 1 sampai 10, dan warna dasar dalam bahasa Jepang beserta tulisan hiragana dan romaji.",
+      "topics": [
+        {
+          "id": "jpn-A-01",
+          "title": "Salam & Sapaan (Aisatsu)",
+          "kelas": 1,
+          "order": 1,
+          "skills": [
+            {
+              "id": "jpn-A-01-s1",
+              "desc": "Mengenal dan memilih sapaan sopan bahasa Jepang",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/jpn-A-01.json"
+        },
+        {
+          "id": "jpn-A-02",
+          "title": "Angka 1–10 (Suuji)",
+          "kelas": 1,
+          "order": 2,
+          "skills": [
+            {
+              "id": "jpn-A-02-s1",
+              "desc": "Membilang angka 1 sampai 10 dalam bahasa Jepang",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/jpn-A-02.json"
+        },
+        {
+          "id": "jpn-A-03",
+          "title": "Warna Dasar (Iro)",
+          "kelas": 1,
+          "order": 3,
+          "skills": [
+            {
+              "id": "jpn-A-03-s1",
+              "desc": "Mengenal kosakata warna dasar dalam bahasa Jepang",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/jpn-A-03.json"
+        }
+      ]
+    },
+    {
+      "id": "jpn-A-sekitar",
+      "name": "Lingkungan Kelas & Keluarga",
+      "cp_text": "Mengenal nama benda di ruang kelas dan panggilan sopan anggota keluarga dalam bahasa Jepang.",
+      "topics": [
+        {
+          "id": "jpn-A-04",
+          "title": "Benda di Kelas (Kyoushitsu)",
+          "kelas": 2,
+          "order": 4,
+          "skills": [
+            {
+              "id": "jpn-A-04-s1",
+              "desc": "Mengenal nama benda di kelas dalam bahasa Jepang",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/jpn-A-04.json"
+        },
+        {
+          "id": "jpn-A-05",
+          "title": "Anggota Keluarga (Kazoku)",
+          "kelas": 2,
+          "order": 5,
+          "skills": [
+            {
+              "id": "jpn-A-05-s1",
+              "desc": "Mengenal sebutan anggota keluarga dalam bahasa Jepang",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/jpn-A-05.json"
+        }
+      ]
+    }
+  ]
+}

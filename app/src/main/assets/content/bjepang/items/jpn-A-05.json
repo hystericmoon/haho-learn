@@ -1,0 +1,360 @@
+[
+  {
+    "id": "jpn-A-05-q01",
+    "skill_id": "jpn-A-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "mcq",
+    "prompt": "Apa arti kata おかあさん (okaasan)?",
+    "audio_text": "Apa arti kata okaasan?",
+    "options": [
+      "Ibu",
+      "Ayah",
+      "Kakak laki-laki",
+      "Nenek"
+    ],
+    "answer": "Ibu",
+    "hint": "Panggilan penuh hormat untuk ibu.",
+    "explanation": "おかあさん (okaasan) artinya ibu.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-05-q02",
+    "skill_id": "jpn-A-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "mcq",
+    "prompt": "Bahasa Jepang untuk memanggil \"Ayah\" dengan sopan adalah ...",
+    "audio_text": "Bahasa Jepang untuk memanggil ayah dengan sopan adalah",
+    "options": [
+      "おとうさん (otousan)",
+      "おかあさん (okaasan)",
+      "おじいさん (ojiisan)",
+      "おにいさん (oniisan)"
+    ],
+    "answer": "おとうさん (otousan)",
+    "hint": "Berbeda satu suku kata dari okaasan: otou-san.",
+    "explanation": "おとうさん (otousan) artinya ayah.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-05-q03",
+    "skill_id": "jpn-A-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "mcq",
+    "prompt": "Apa arti panggilan おにいさん (oniisan)?",
+    "audio_text": "Apa arti panggilan oniisan?",
+    "options": [
+      "Kakak laki-laki",
+      "Kakak perempuan",
+      "Adik laki-laki",
+      "Kakek"
+    ],
+    "answer": "Kakak laki-laki",
+    "hint": "Saudara laki-laki yang usianya lebih tua.",
+    "explanation": "おにいさん (oniisan) artinya kakak laki-laki.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-05-q04",
+    "skill_id": "jpn-A-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "mcq",
+    "prompt": "Apa arti panggilan おねえさん (oneesan)?",
+    "audio_text": "Apa arti panggilan oneesan?",
+    "options": [
+      "Kakak perempuan",
+      "Kakak laki-laki",
+      "Adik perempuan",
+      "Ibu"
+    ],
+    "answer": "Kakak perempuan",
+    "hint": "Saudara perempuan yang usianya lebih tua.",
+    "explanation": "おねえさん (oneesan) artinya kakak perempuan.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-05-q05",
+    "skill_id": "jpn-A-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "mcq",
+    "prompt": "Bahasa Jepang untuk \"keluarga\" adalah ...",
+    "audio_text": "Bahasa Jepang untuk keluarga adalah",
+    "options": [
+      "かぞく (kazoku)",
+      "きょうしつ (kyoushitsu)",
+      "がっこう (gakkou)",
+      "ともだち (tomodachi)"
+    ],
+    "answer": "かぞく (kazoku)",
+    "hint": "Judul topik kita hari ini: Kazoku.",
+    "explanation": "かぞく (kazoku) artinya keluarga.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-05-q06",
+    "skill_id": "jpn-A-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "mcq",
+    "prompt": "Apa arti kata おじいさん (ojiisan)?",
+    "audio_text": "Apa arti kata ojiisan?",
+    "options": [
+      "Kakek",
+      "Nenek",
+      "Ayah",
+      "Adik laki-laki"
+    ],
+    "answer": "Kakek",
+    "hint": "Orang tua laki-laki dari ayah atau ibu.",
+    "explanation": "おじいさん (ojiisan) artinya kakek.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-05-q07",
+    "skill_id": "jpn-A-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "mcq",
+    "prompt": "Apa arti kata おばあさん (obaasan)?",
+    "audio_text": "Apa arti kata obaasan?",
+    "options": [
+      "Nenek",
+      "Kakek",
+      "Ibu",
+      "Kakak perempuan"
+    ],
+    "answer": "Nenek",
+    "hint": "Pasangan dari おじいさん (kakek).",
+    "explanation": "おばあさん (obaasan) artinya nenek.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-05-q08",
+    "skill_id": "jpn-A-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "mcq",
+    "prompt": "Apa arti kata おとうと (otouto)?",
+    "audio_text": "Apa arti kata otouto?",
+    "options": [
+      "Adik laki-laki",
+      "Adik perempuan",
+      "Kakak laki-laki",
+      "Ayah"
+    ],
+    "answer": "Adik laki-laki",
+    "hint": "Saudara laki-laki yang lebih muda.",
+    "explanation": "おとうと (otouto) artinya adik laki-laki.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-05-q09",
+    "skill_id": "jpn-A-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "mcq",
+    "prompt": "Bahasa Jepang untuk \"adik perempuan\" adalah ...",
+    "audio_text": "Bahasa Jepang untuk adik perempuan adalah",
+    "options": [
+      "いもうと (imouto)",
+      "おとうと (otouto)",
+      "おねえさん (oneesan)",
+      "おかあさん (okaasan)"
+    ],
+    "answer": "いもうと (imouto)",
+    "hint": "Berakhiran -to sama seperti otouto, dimulai dengan i-.",
+    "explanation": "いもうと (imouto) artinya adik perempuan.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-05-q10",
+    "skill_id": "jpn-A-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "mcq",
+    "prompt": "Saat memperkenalkan ayah sendiri kepada orang lain secara sopan, kita bisa menyebut ...",
+    "audio_text": "Saat memperkenalkan ayah sendiri kepada orang lain secara sopan, kita bisa menyebut",
+    "options": [
+      "ちち (chichi)",
+      "はは (haha)",
+      "あに (ani)",
+      "あね (ane)"
+    ],
+    "answer": "ちち (chichi)",
+    "hint": "Kata pendek dua suku kata sama untuk ayah sendiri.",
+    "explanation": "ちち (chichi) digunakan saat menyebut ayah sendiri kepada orang luar.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-05-q11",
+    "skill_id": "jpn-A-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "mcq",
+    "prompt": "Saat menyebut ibu sendiri kepada orang lain, kata yang dipakai adalah ...",
+    "audio_text": "Saat menyebut ibu sendiri kepada orang lain, kata yang dipakai adalah",
+    "options": [
+      "はは (haha)",
+      "ちち (chichi)",
+      "いもうと (imouto)",
+      "おとうと (otouto)"
+    ],
+    "answer": "はは (haha)",
+    "hint": "Kata pendek dua suku kata sama untuk ibu sendiri.",
+    "explanation": "はは (haha) artinya ibu sendiri saat berbicara kepada orang lain.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-05-q12",
+    "skill_id": "jpn-A-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "mcq",
+    "prompt": "Apa arti kata ともだち (tomodachi)?",
+    "audio_text": "Apa arti kata tomodachi?",
+    "options": [
+      "Teman",
+      "Guru",
+      "Keluarga",
+      "Tetangga"
+    ],
+    "answer": "Teman",
+    "hint": "Sahabat belajar dan bermain di sekolah.",
+    "explanation": "ともだち (tomodachi) artinya teman.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-05-q13",
+    "skill_id": "jpn-A-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "mcq",
+    "prompt": "Apa arti kata せんせい (sensei)?",
+    "audio_text": "Apa arti kata sensei?",
+    "options": [
+      "Guru",
+      "Adik",
+      "Kakek",
+      "Teman"
+    ],
+    "answer": "Guru",
+    "hint": "Orang yang mengajar kita di sekolah.",
+    "explanation": "せんせい (sensei) artinya guru.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-05-q14",
+    "skill_id": "jpn-A-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "mcq",
+    "prompt": "Apa arti kata こども (kodomo)?",
+    "audio_text": "Apa arti kata kodomo?",
+    "options": [
+      "Anak-anak",
+      "Orang tua",
+      "Kakak",
+      "Guru"
+    ],
+    "answer": "Anak-anak",
+    "hint": "Sebutan untuk anak kecil atau siswa usia SD.",
+    "explanation": "こども (kodomo) artinya anak-anak.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-05-q15",
+    "skill_id": "jpn-A-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "mcq",
+    "prompt": "Pasangan kakak dan adik laki-laki dalam bahasa Jepang adalah ...",
+    "audio_text": "Pasangan kakak dan adik laki-laki dalam bahasa Jepang adalah",
+    "options": [
+      "おにいさん と おとうと (oniisan to otouto)",
+      "おねえさん と いもうと (oneesan to imouto)",
+      "おとうさん と おかあさん (otousan to okaasan)",
+      "おじいさん と おばあさん (ojiisan to obaasan)"
+    ],
+    "answer": "おにいさん と おとうと (oniisan to otouto)",
+    "hint": "Oniisan adalah kakak laki-laki, otouto adalah adik laki-laki.",
+    "explanation": "おにいさん (kakak laki-laki) dan おとうと (adik laki-laki).",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-05-q16",
+    "skill_id": "jpn-A-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "mcq",
+    "prompt": "Apa arti ungkapan わたし の かぞく (watashi no kazoku)?",
+    "audio_text": "Apa arti ungkapan watashi no kazoku?",
+    "options": [
+      "Keluargaku",
+      "Kelasku",
+      "Bukuku",
+      "Temanku"
+    ],
+    "answer": "Keluargaku",
+    "hint": "わたし (watashi) berarti saya, の (no) menyatakan kepunyaan.",
+    "explanation": "わたし の かぞく (watashi no kazoku) artinya keluargaku.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-05-q17",
+    "skill_id": "jpn-A-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "order",
+    "prompt": "Susun frasa \"ayah dan ibu\" dalam bahasa Jepang:",
+    "audio_text": "Susun frasa ayah dan ibu dalam bahasa Jepang",
+    "options": [
+      "と (to)",
+      "おかあさん (okaasan)",
+      "おとうさん (otousan)"
+    ],
+    "answer": "おとうさん (otousan),と (to),おかあさん (okaasan)",
+    "hint": "Letakkan おとうさん (ayah) dulu, lalu と (dan), lalu おかあさん (ibu).",
+    "explanation": "Susunan yang benar: おとうさん と おかあさん.",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-A-05-q18",
+    "skill_id": "jpn-A-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "order",
+    "prompt": "Susun frasa \"keluargaku\" dalam bahasa Jepang:",
+    "audio_text": "Susun frasa keluargaku dalam bahasa Jepang",
+    "options": [
+      "の (no)",
+      "かぞく (kazoku)",
+      "わたし (watashi)"
+    ],
+    "answer": "わたし (watashi),の (no),かぞく (kazoku)",
+    "hint": "Gunakan partikel の (no) di tengah.",
+    "explanation": "Susunan yang benar: わたし の かぞく (watashi no kazoku).",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-A-05-q19",
+    "skill_id": "jpn-A-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "match",
+    "prompt": "Pasangkan panggilan keluarga berikut dengan artinya!",
+    "audio_text": "Pasangkan panggilan keluarga berikut dengan artinya!",
+    "options": [
+      "おとうさん (otousan)=Ayah",
+      "おかあさん (okaasan)=Ibu",
+      "おにいさん (oniisan)=Kakak laki-laki",
+      "おねえさん (oneesan)=Kakak perempuan"
+    ],
+    "answer": "おとうさん (otousan)=Ayah|おかあさん (okaasan)=Ibu|おにいさん (oniisan)=Kakak laki-laki|おねえさん (oneesan)=Kakak perempuan",
+    "hint": "Perhatikan perbedaan bunyi tou (ayah), kaa (ibu), nii (kakak lk), nee (kakak pr).",
+    "explanation": "Keempat panggilan keluarga inti sudah cocok.",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-A-05-q20",
+    "skill_id": "jpn-A-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "match",
+    "prompt": "Pasangkan anggota keluarga berikut dengan artinya!",
+    "audio_text": "Pasangkan anggota keluarga berikut dengan artinya!",
+    "options": [
+      "おじいさん (ojiisan)=Kakek",
+      "おばあさん (obaasan)=Nenek",
+      "おとうと (otouto)=Adik laki-laki",
+      "いもうと (imouto)=Adik perempuan"
+    ],
+    "answer": "おじいさん (ojiisan)=Kakek|おばあさん (obaasan)=Nenek|おとうと (otouto)=Adik laki-laki|いもうと (imouto)=Adik perempuan",
+    "hint": "Ojiisan kakek, obaasan nenek, otouto adik lk, imouto adik pr.",
+    "explanation": "Semua panggilan keluarga besar sudah tepat.",
+    "difficulty": 3
+  }
+]

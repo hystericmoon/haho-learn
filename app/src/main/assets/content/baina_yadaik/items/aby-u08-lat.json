@@ -308,5 +308,109 @@
     "hint": "Profesi perempuan ditambah akhiran ة.",
     "explanation": "Semua pasangan mudzakkar-muannats tepat.",
     "difficulty": 2
+  },
+  {
+    "id": "aby-u08-q16",
+    "skill_id": "aby-u08-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"طَيَّارٌ\" dalam daftar profesi?",
+    "audio_text": "Apa arti kata thayyaarun dalam daftar profesi?",
+    "audio_lang": "ar",
+    "audio_ar": "طَيَّارٌ",
+    "latin": "thayyaarun",
+    "options": [
+      "Pilot pesawat",
+      "Dokter gigi",
+      "Pedagang pasar",
+      "Penjahit baju"
+    ],
+    "answer": "Pilot pesawat",
+    "hint": "Satu akar kata dengan طَائِرَةٌ (pesawat terbang).",
+    "explanation": "طَيَّارٌ artinya pilot yang menerbangkan pesawat.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u08-q17",
+    "skill_id": "aby-u08-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"صَيْدَلِيٌّ\" dalam bidang kesehatan?",
+    "audio_text": "Apa arti kata shaidaliyyun dalam bidang kesehatan?",
+    "audio_lang": "ar",
+    "audio_ar": "صَيْدَلِيٌّ",
+    "latin": "shaidaliyyun",
+    "options": [
+      "Apoteker",
+      "Arsitek",
+      "Nelayan",
+      "Sopir bus"
+    ],
+    "answer": "Apoteker",
+    "hint": "Bekerja menyiapkan obat di apotek (صَيْدَلِيَّةٌ).",
+    "explanation": "صَيْدَلِيٌّ artinya apoteker.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u08-q18",
+    "skill_id": "aby-u08-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"كُلِّيَّةُ الطِّبِّ\"?",
+    "audio_text": "Apa arti kata kulliyyatuth-thibbi?",
+    "audio_lang": "ar",
+    "audio_ar": "كُلِّيَّةُ الطِّبِّ",
+    "latin": "kulliyyatuth-thibbi",
+    "options": [
+      "Fakultas kedokteran",
+      "Fakultas teknik",
+      "Sekolah dasar",
+      "Ruang kelas"
+    ],
+    "answer": "Fakultas kedokteran",
+    "hint": "الطِّبِّ berhubungan dengan kata طَبِيْبٌ (dokter).",
+    "explanation": "كُلِّيَّةُ الطِّبِّ artinya fakultas kedokteran.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u08-q19",
+    "skill_id": "aby-u08-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"أُحِبُّ عَمَلِيْ\"?",
+    "audio_text": "Apa arti kata uhibbu 'amalii?",
+    "audio_lang": "ar",
+    "audio_ar": "أُحِبُّ عَمَلِيْ",
+    "latin": "uhibbu 'amalii",
+    "options": [
+      "Saya menyukai pekerjaanku",
+      "Saya mencari pekerjaanku",
+      "Saya meninggalkan pekerjaanku",
+      "Saya menunda pekerjaanku"
+    ],
+    "answer": "Saya menyukai pekerjaanku",
+    "hint": "أُحِبُّ berarti saya suka, عَمَلِيْ berarti pekerjaanku.",
+    "explanation": "أُحِبُّ عَمَلِيْ artinya Saya menyukai pekerjaanku.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u08-q20",
+    "skill_id": "aby-u08-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "order",
+    "prompt": "Susun kalimat \"Saya bekerja delapan jam sehari\":",
+    "audio_text": "Susun kalimat Saya bekerja delapan jam sehari",
+    "audio_lang": "ar",
+    "audio_ar": "أَعْمَلُ ، ثَمَانِيَ ، سَاعَاتٍ",
+    "latin": "a'malu tsamaaniya saa'aatin",
+    "options": [
+      "ثَمَانِيَ",
+      "سَاعَاتٍ",
+      "أَعْمَلُ"
+    ],
+    "answer": "أَعْمَلُ,ثَمَانِيَ,سَاعَاتٍ",
+    "hint": "Awali dengan kata kerja أَعْمَلُ (saya bekerja).",
+    "explanation": "Susunan yang benar: أَعْمَلُ ثَمَانِيَ سَاعَاتٍ.",
+    "difficulty": 3
   }
 ]

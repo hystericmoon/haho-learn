@@ -1,0 +1,360 @@
+[
+  {
+    "id": "jpn-B-03-q01",
+    "skill_id": "jpn-B-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Angka 11 dalam bahasa Jepang adalah 10 + 1, yaitu ...",
+    "audio_text": "Angka sebelas dalam bahasa Jepang adalah sepuluh tambah satu, yaitu",
+    "options": [
+      "じゅういち (juu-ichi)",
+      "にじゅう (ni-juu)",
+      "いちじゅう (ichi-juu)",
+      "じゅうに (juu-ni)"
+    ],
+    "answer": "じゅういち (juu-ichi)",
+    "hint": "Sepuluh (juu) diikuti satu (ichi).",
+    "explanation": "じゅういち (juu-ichi) artinya angka 11.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-03-q02",
+    "skill_id": "jpn-B-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Berapa bilangan じゅうご (juu-go)?",
+    "audio_text": "Berapa bilangan juu-go?",
+    "options": [
+      "15",
+      "50",
+      "14",
+      "16"
+    ],
+    "answer": "15",
+    "hint": "じゅう (10) + ご (5).",
+    "explanation": "じゅうご (juu-go) berarti 15.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-03-q03",
+    "skill_id": "jpn-B-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Angka 20 dalam bahasa Jepang adalah 2 × 10, yaitu ...",
+    "audio_text": "Angka dua puluh dalam bahasa Jepang adalah dua kali sepuluh, yaitu",
+    "options": [
+      "にじゅう (ni-juu)",
+      "じゅうに (juu-ni)",
+      "さんじゅう (san-juu)",
+      "ひゃく (hyaku)"
+    ],
+    "answer": "にじゅう (ni-juu)",
+    "hint": "Letakkan に (2) di depan じゅう (10).",
+    "explanation": "にじゅう (ni-juu) artinya 20.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-03-q04",
+    "skill_id": "jpn-B-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Berapa bilangan さんじゅう (san-juu)?",
+    "audio_text": "Berapa bilangan san-juu?",
+    "options": [
+      "30",
+      "13",
+      "33",
+      "23"
+    ],
+    "answer": "30",
+    "hint": "さん (3) × じゅう (10).",
+    "explanation": "さんじゅう (san-juu) berarti 30.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-03-q05",
+    "skill_id": "jpn-B-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Bahasa Jepang untuk bilangan 100 adalah ...",
+    "audio_text": "Bahasa Jepang untuk bilangan seratus adalah",
+    "options": [
+      "ひゃく (hyaku)",
+      "じゅう (juu)",
+      "ごじゅう (go-juu)",
+      "きゅうじゅう (kyuu-juu)"
+    ],
+    "answer": "ひゃく (hyaku)",
+    "hint": "Kata khusus satu suku kata panjang untuk seratus.",
+    "explanation": "ひゃく (hyaku) artinya 100.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-03-q06",
+    "skill_id": "jpn-B-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Akhiran untuk menyebutkan pukul atau jam dalam bahasa Jepang adalah ...",
+    "audio_text": "Akhiran untuk menyebutkan pukul atau jam dalam bahasa Jepang adalah",
+    "options": [
+      "じ (ji)",
+      "ふん (fun)",
+      "えん (en)",
+      "さい (sai)"
+    ],
+    "answer": "じ (ji)",
+    "hint": "Contohnya pukul satu disebut いちじ (ichi-ji).",
+    "explanation": "じ (ji) ditambahkan setelah angka untuk menyatakan pukul.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-03-q07",
+    "skill_id": "jpn-B-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Pukul 07.00 dalam bahasa Jepang adalah ...",
+    "audio_text": "Pukul tujuh tepat dalam bahasa Jepang adalah",
+    "options": [
+      "しちじ (shichi-ji)",
+      "はちじ (hachi-ji)",
+      "ろくじ (roku-ji)",
+      "ごじ (go-ji)"
+    ],
+    "answer": "しちじ (shichi-ji)",
+    "hint": "Untuk pukul 7, angka 7 dibaca shichi.",
+    "explanation": "しちじ (shichi-ji) artinya pukul 07.00.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-03-q08",
+    "skill_id": "jpn-B-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Apa arti kata はん (han) pada waktu しちじはん (shichi-ji han)?",
+    "audio_text": "Apa arti kata han pada waktu shichi-ji han?",
+    "options": [
+      "Lewat 30 menit (setengah)",
+      "Lewat 10 menit",
+      "Kurang 15 menit",
+      "Tepat pukul penuh"
+    ],
+    "answer": "Lewat 30 menit (setengah)",
+    "hint": "はん (han) berarti setengah jam.",
+    "explanation": "しちじはん (shichi-ji han) artinya pukul 07.30.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-03-q09",
+    "skill_id": "jpn-B-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Berapa bilangan よんじゅうご (yon-juu-go)?",
+    "audio_text": "Berapa bilangan yon-juu-go?",
+    "options": [
+      "45",
+      "54",
+      "40",
+      "15"
+    ],
+    "answer": "45",
+    "hint": "よんじゅう (40) + ご (5).",
+    "explanation": "よんじゅうご (yon-juu-go) berarti 45.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-03-q10",
+    "skill_id": "jpn-B-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Bagaimana cara menyebut bilangan 68 dalam bahasa Jepang?",
+    "audio_text": "Bagaimana cara menyebut bilangan enam puluh delapan dalam bahasa Jepang?",
+    "options": [
+      "ろくじゅうはち (roku-juu-hachi)",
+      "はちじゅうろく (hachi-juu-roku)",
+      "ろくじゅうなな (roku-juu-nana)",
+      "ななじゅうはち (nana-juu-hachi)"
+    ],
+    "answer": "ろくじゅうはち (roku-juu-hachi)",
+    "hint": "Bilangan 60 adalah roku-juu, lalu tambahkan 8 (hachi).",
+    "explanation": "ろくじゅうはち (roku-juu-hachi) artinya 68.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-03-q11",
+    "skill_id": "jpn-B-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Pukul 04.00 dalam bahasa Jepang dibaca secara khusus, yaitu ...",
+    "audio_text": "Pukul empat tepat dalam bahasa Jepang dibaca secara khusus, yaitu",
+    "options": [
+      "よじ (yo-ji)",
+      "よんじ (yon-ji)",
+      "しじ (shi-ji)",
+      "ごじ (go-ji)"
+    ],
+    "answer": "よじ (yo-ji)",
+    "hint": "Huruf n pada yon dihilangkan saat bertemu ji.",
+    "explanation": "Pukul 04.00 dibaca よじ (yo-ji).",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-03-q12",
+    "skill_id": "jpn-B-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Pukul 09.00 dalam bahasa Jepang dibaca ...",
+    "audio_text": "Pukul sembilan tepat dalam bahasa Jepang dibaca",
+    "options": [
+      "くじ (ku-ji)",
+      "きゅうじ (kyuu-ji)",
+      "じゅうじ (juu-ji)",
+      "はちじ (hachi-ji)"
+    ],
+    "answer": "くじ (ku-ji)",
+    "hint": "Angka 9 untuk jam memakai bacaan singkat ku.",
+    "explanation": "Pukul 09.00 dibaca くじ (ku-ji).",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-03-q13",
+    "skill_id": "jpn-B-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Apa arti pertanyaan いま なんじ です か (ima nan-ji desu ka)?",
+    "audio_text": "Apa arti pertanyaan ima nan-ji desu ka?",
+    "options": [
+      "Sekarang pukul berapa?",
+      "Berapa usiamu?",
+      "Hari ini hari apa?",
+      "Berapa harganya?"
+    ],
+    "answer": "Sekarang pukul berapa?",
+    "hint": "いま (ima) berarti sekarang, なんじ (nan-ji) berarti pukul berapa.",
+    "explanation": "いま なんじ です か artinya Sekarang pukul berapa?",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-03-q14",
+    "skill_id": "jpn-B-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Apa arti kata ひる (hiru) dalam pembagian waktu sehari?",
+    "audio_text": "Apa arti kata hiru dalam pembagian waktu sehari?",
+    "options": [
+      "Siang hari",
+      "Pagi hari",
+      "Malam hari",
+      "Subuh"
+    ],
+    "answer": "Siang hari",
+    "hint": "Berada di antara あさ (pagi) dan よる (malam).",
+    "explanation": "ひる (hiru) artinya siang hari.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-03-q15",
+    "skill_id": "jpn-B-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Apa arti kata よる (yoru)?",
+    "audio_text": "Apa arti kata yoru?",
+    "options": [
+      "Malam hari",
+      "Pagi hari",
+      "Siang hari",
+      "Besok"
+    ],
+    "answer": "Malam hari",
+    "hint": "Waktu saat langit gelap dan bulan terlihat.",
+    "explanation": "よる (yoru) artinya malam hari.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-03-q16",
+    "skill_id": "jpn-B-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Jika jam dinding menunjukkan pukul 08.30, bahasa Jepangnya adalah ...",
+    "audio_text": "Jika jam dinding menunjukkan pukul delapan lewat tiga puluh menit, bahasa Jepangnya adalah",
+    "options": [
+      "はちじはん (hachi-ji han)",
+      "はちじ (hachi-ji)",
+      "くじはん (ku-ji han)",
+      "しちじはん (shichi-ji han)"
+    ],
+    "answer": "はちじはん (hachi-ji han)",
+    "hint": "はちじ (08.00) ditambah はん (30 menit).",
+    "explanation": "はちじはん (hachi-ji han) artinya pukul 08.30.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-03-q17",
+    "skill_id": "jpn-B-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "order",
+    "prompt": "Susun bilangan 25 dalam bahasa Jepang:",
+    "audio_text": "Susun bilangan dua puluh lima dalam bahasa Jepang",
+    "options": [
+      "じゅう (juu)",
+      "ご (go)",
+      "に (ni)"
+    ],
+    "answer": "に (ni),じゅう (juu),ご (go)",
+    "hint": "Susun: 2, 10, lalu 5.",
+    "explanation": "にじゅうご (ni-juu-go) artinya 25.",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-B-03-q18",
+    "skill_id": "jpn-B-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "order",
+    "prompt": "Susun pertanyaan \"Sekarang pukul berapa?\":",
+    "audio_text": "Susun pertanyaan Sekarang pukul berapa?",
+    "options": [
+      "なんじ (nan-ji)",
+      "ですか (desu ka)",
+      "いま (ima)"
+    ],
+    "answer": "いま (ima),なんじ (nan-ji),ですか (desu ka)",
+    "hint": "Awali dengan いま (sekarang), lalu なんじ (pukul berapa).",
+    "explanation": "Susunan yang benar: いま なんじ ですか (ima nan-ji desu ka).",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-B-03-q19",
+    "skill_id": "jpn-B-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "match",
+    "prompt": "Pasangkan bilangan puluhan Jepang berikut dengan angkanya!",
+    "audio_text": "Pasangkan bilangan puluhan Jepang berikut dengan angkanya!",
+    "options": [
+      "じゅうに (juu-ni)=12",
+      "にじゅう (ni-juu)=20",
+      "ごじゅう (go-juu)=50",
+      "ひゃく (hyaku)=100"
+    ],
+    "answer": "じゅうに (juu-ni)=12|にじゅう (ni-juu)=20|ごじゅう (go-juu)=50|ひゃく (hyaku)=100",
+    "hint": "Bandingkan posisi angka sebelum dan sesudah juu.",
+    "explanation": "Semua pasangan bilangan puluhan sudah benar.",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-B-03-q20",
+    "skill_id": "jpn-B-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "match",
+    "prompt": "Pasangkan waktu bahasa Jepang berikut dengan artinya!",
+    "audio_text": "Pasangkan waktu bahasa Jepang berikut dengan artinya!",
+    "options": [
+      "あさ (asa)=Pagi hari",
+      "ひる (hiru)=Siang hari",
+      "よる (yoru)=Malam hari",
+      "はん (han)=Setengah jam"
+    ],
+    "answer": "あさ (asa)=Pagi hari|ひる (hiru)=Siang hari|よる (yoru)=Malam hari|はん (han)=Setengah jam",
+    "hint": "Asa pagi, hiru siang, yoru malam, han setengah.",
+    "explanation": "Keempat istilah waktu dasar sudah cocok.",
+    "difficulty": 3
+  }
+]

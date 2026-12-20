@@ -89,6 +89,8 @@ fun ParentDashboardScreen(
     onTogglePaiApproved: (Boolean) -> Unit,
     onToggleArabic: (Boolean) -> Unit = {},
     onToggleBainaYadaik: (Boolean) -> Unit = {},
+    onToggleJapanese: (Boolean) -> Unit = {},
+    onSelectSessionSize: (Int) -> Unit = {},
     onSelectSchoolType: (SchoolType) -> Unit = {},
     onToggleAutoUpdate: (Boolean) -> Unit,
     onSaveUpdateManifestUrl: (String) -> Unit,
@@ -182,14 +184,16 @@ fun ParentDashboardScreen(
         homeState.paiParentApproved,
         homeState.arabicEnabled,
         homeState.schoolType,
-        homeState.bainaYadaikEnabled
+        homeState.bainaYadaikEnabled,
+        homeState.japaneseEnabled
     ) {
         SubjectKey.availableFor(
-            homeState.activeFase,
-            homeState.paiParentApproved,
-            homeState.arabicEnabled,
-            homeState.schoolType,
-            homeState.bainaYadaikEnabled
+            fase = homeState.activeFase,
+            paiApproved = homeState.paiParentApproved,
+            arabicEnabled = homeState.arabicEnabled,
+            schoolType = homeState.schoolType,
+            bainaYadaikEnabled = homeState.bainaYadaikEnabled,
+            japaneseEnabled = homeState.japaneseEnabled
         )
     }
 
@@ -341,6 +345,7 @@ fun ParentDashboardScreen(
                         onTogglePaiApproved = onTogglePaiApproved,
                         onToggleArabic = onToggleArabic,
                         onToggleBainaYadaik = onToggleBainaYadaik,
+                        onToggleJapanese = onToggleJapanese,
                         onLaunchTopic = onLaunchUpcomingTopic,
                         onTogglePinnedTopic = onTogglePinnedTopic,
                         modifier = Modifier.weight(1f)
@@ -353,6 +358,7 @@ fun ParentDashboardScreen(
                         onChangeGrade = onChangeGrade,
                         onChangePin = onChangePin,
                         onResetProfile = { showResetProfileDialog = true },
+                        onSelectSessionSize = onSelectSessionSize,
                         onSyncCloudNow = onSyncCloudNow,
                         onSignInGoogle = onSignInGoogle,
                         onSignOutGoogle = onSignOutGoogle,
@@ -512,6 +518,7 @@ private fun CurriculumTabBody(
     onTogglePaiApproved: (Boolean) -> Unit,
     onToggleArabic: (Boolean) -> Unit,
     onToggleBainaYadaik: (Boolean) -> Unit,
+    onToggleJapanese: (Boolean) -> Unit,
     onLaunchTopic: (SubjectKey, CurriculumTopic, String, String) -> Unit,
     onTogglePinnedTopic: (String) -> Unit = {},
     modifier: Modifier = Modifier
@@ -541,9 +548,11 @@ private fun CurriculumTabBody(
                     paiReviewTopics = parentState.paiReviewTopics,
                     arabicEnabled = homeState.arabicEnabled,
                     bainaYadaikEnabled = homeState.bainaYadaikEnabled,
+                    japaneseEnabled = homeState.japaneseEnabled,
                     onTogglePaiApproved = onTogglePaiApproved,
                     onToggleArabic = onToggleArabic,
                     onToggleBainaYadaik = onToggleBainaYadaik,
+                    onToggleJapanese = onToggleJapanese,
                     onLaunchTopic = onLaunchTopic,
                     modifier = Modifier.weight(1f)
                 )
@@ -581,9 +590,11 @@ private fun CurriculumTabBody(
                 paiReviewTopics = parentState.paiReviewTopics,
                 arabicEnabled = homeState.arabicEnabled,
                 bainaYadaikEnabled = homeState.bainaYadaikEnabled,
+                japaneseEnabled = homeState.japaneseEnabled,
                 onTogglePaiApproved = onTogglePaiApproved,
                 onToggleArabic = onToggleArabic,
                 onToggleBainaYadaik = onToggleBainaYadaik,
+                onToggleJapanese = onToggleJapanese,
                 onLaunchTopic = onLaunchTopic
             )
             UpcomingTopicsCard(
@@ -609,6 +620,7 @@ private fun SettingsTabBody(
     onChangeGrade: () -> Unit,
     onChangePin: () -> Unit,
     onResetProfile: () -> Unit,
+    onSelectSessionSize: (Int) -> Unit,
     onSyncCloudNow: () -> Unit,
     onSignInGoogle: () -> Unit,
     onSignOutGoogle: () -> Unit,
@@ -646,6 +658,10 @@ private fun SettingsTabBody(
                     onSyncNow = onSyncCloudNow,
                     onSignInGoogle = onSignInGoogle,
                     onSignOut = onSignOutGoogle
+                )
+                PracticeSessionSizeCard(
+                    sessionSize = homeState.sessionSize,
+                    onSelectSessionSize = onSelectSessionSize
                 )
                 ParentQuickSettingsCard(
                     childCount = homeState.childProfiles.size,
@@ -719,6 +735,15 @@ private fun SettingsTabBody(
                 onSyncNow = onSyncCloudNow,
                 onSignInGoogle = onSignInGoogle,
                 onSignOut = onSignOutGoogle
+            )
+
+            ParentSectionLabel(
+                title = "Pengaturan Latihan",
+                subtitle = "Tentukan banyak soal pada setiap sesi pelajaran"
+            )
+            PracticeSessionSizeCard(
+                sessionSize = homeState.sessionSize,
+                onSelectSessionSize = onSelectSessionSize
             )
 
             ParentSectionLabel(

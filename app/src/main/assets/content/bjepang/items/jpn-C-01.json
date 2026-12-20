@@ -1,0 +1,361 @@
+[
+  {
+    "id": "jpn-C-01-q01",
+    "skill_id": "jpn-C-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "mcq",
+    "prompt": "Ungkapan pembuka perkenalan \"Senang pertama kali bertemu\" adalah ...",
+    "audio_text": "Ungkapan pembuka perkenalan senang pertama kali bertemu adalah",
+    "options": [
+      "はじめまして (hajimemashite)",
+      "さようなら (sayounara)",
+      "おやすみなさい (oyasuminasai)",
+      "ごちそうさま (gochisousama)"
+    ],
+    "answer": "はじめまして (hajimemashite)",
+    "hint": "Diucapkan paling awal sebelum menyebutkan nama.",
+    "explanation": "はじめまして (hajimemashite) adalah salam pembuka saat pertama kali berkenalan.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-C-01-q02",
+    "skill_id": "jpn-C-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "mcq",
+    "prompt": "Kata ganti yang berarti \"saya\" dengan sopan adalah ...",
+    "audio_text": "Kata ganti yang berarti saya dengan sopan adalah",
+    "options": [
+      "わたし (watashi)",
+      "あなた (anata)",
+      "これ (kore)",
+      "どこ (doko)"
+    ],
+    "answer": "わたし (watashi)",
+    "hint": "Dipakai oleh laki-laki maupun perempuan dalam kalimat sopan.",
+    "explanation": "わたし (watashi) artinya saya.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-C-01-q03",
+    "skill_id": "jpn-C-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "mcq",
+    "prompt": "Kalimat yang tepat untuk \"Saya adalah Umar\" adalah ...",
+    "audio_text": "Kalimat yang tepat untuk Saya adalah Umar adalah",
+    "options": [
+      "わたし は ウマル です (watashi wa Umaru desu)",
+      "わたし の ウマル です (watashi no Umaru desu)",
+      "ウマル は わたし か (Umaru wa watashi ka)",
+      "はじめまして ウマル か (hajimemashite Umaru ka)"
+    ],
+    "answer": "わたし は ウマル です (watashi wa Umaru desu)",
+    "hint": "Gunakan pola: わたし は [nama] です.",
+    "explanation": "Pola perkenalan nama yang benar: わたし は [nama] です.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-C-01-q04",
+    "skill_id": "jpn-C-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "mcq",
+    "prompt": "Ucapan penutup sopan di akhir perkenalan diri adalah ...",
+    "audio_text": "Ucapan penutup sopan di akhir perkenalan diri adalah",
+    "options": [
+      "よろしく おねがいします (yoroshiku onegaishimasu)",
+      "いただきます (itadakimasu)",
+      "ただいま (tadaima)",
+      "すみません (sumimasen)"
+    ],
+    "answer": "よろしく おねがいします (yoroshiku onegaishimasu)",
+    "hint": "Artinya mohon kerja sama dan bimbingannya.",
+    "explanation": "よろしく おねがいします (yoroshiku onegaishimasu) menutup perkenalan dengan santun.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-C-01-q05",
+    "skill_id": "jpn-C-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "mcq",
+    "prompt": "Apa arti kata なまえ (namae)?",
+    "audio_text": "Apa arti kata namae?",
+    "options": [
+      "Nama",
+      "Sekolah",
+      "Rumah",
+      "Umur"
+    ],
+    "answer": "Nama",
+    "hint": "Bunyinya mirip dengan kata nama dalam bahasa Indonesia.",
+    "explanation": "なまえ (namae) artinya nama.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-C-01-q06",
+    "skill_id": "jpn-C-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "mcq",
+    "prompt": "Apa arti kalimat インドネシア から きました (Indoneshia kara kimashita)?",
+    "audio_text": "Apa arti kalimat Indoneshia kara kimashita?",
+    "options": [
+      "Saya berasal dari Indonesia",
+      "Saya pergi ke Indonesia",
+      "Saya tinggal di Jepang",
+      "Saya suka bahasa Indonesia"
+    ],
+    "answer": "Saya berasal dari Indonesia",
+    "hint": "から (kara) berarti dari, きました (kimashita) berarti datang.",
+    "explanation": "インドネシア から きました artinya Saya datang/berasal dari Indonesia.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-C-01-q07",
+    "skill_id": "jpn-C-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "mcq",
+    "prompt": "Apa arti kata がくせい (gakusei) atau しょうがくせい (shougakusei)?",
+    "audio_text": "Apa arti kata gakusei atau shougakusei?",
+    "options": [
+      "Pelajar / siswa SD",
+      "Kepala sekolah",
+      "Orang tua",
+      "Penjaga perpustakaan"
+    ],
+    "answer": "Pelajar / siswa SD",
+    "hint": "しょうがくせい (shougakusei) berarti siswa sekolah dasar.",
+    "explanation": "しょうがくせい (shougakusei) artinya siswa SD.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-C-01-q08",
+    "skill_id": "jpn-C-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "mcq",
+    "prompt": "Partikel topik dalam kalimat わたし ... アリ です yang dibaca \"wa\" ditulis dengan huruf ...",
+    "audio_text": "Partikel topik dalam kalimat watashi titik-titik Ari desu yang dibaca wa ditulis dengan huruf",
+    "options": [
+      "は (wa)",
+      "わ (wa)",
+      "の (no)",
+      "か (ka)"
+    ],
+    "answer": "は (wa)",
+    "hint": "Sebagai partikel topik, huruf は dibaca wa.",
+    "explanation": "Partikel topik selalu ditulis dengan hiragana は dan dibaca wa.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-C-01-q09",
+    "skill_id": "jpn-C-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "mcq",
+    "prompt": "Apa arti kalimat ごねんせい です (go-nensei desu)?",
+    "audio_text": "Apa arti kalimat go-nensei desu?",
+    "options": [
+      "Saya siswa kelas 5",
+      "Saya berusia 5 tahun",
+      "Saya punya 5 buku",
+      "Sekarang pukul 05.00"
+    ],
+    "answer": "Saya siswa kelas 5",
+    "hint": "ご (5) + ねんせい (tingkat kelas).",
+    "explanation": "ごねんせい です artinya Saya duduk di kelas 5.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-C-01-q10",
+    "skill_id": "jpn-C-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "mcq",
+    "prompt": "Untuk menyebutkan usia 10 tahun, akhiran umur yang dipakai adalah ...",
+    "audio_text": "Untuk menyebutkan usia sepuluh tahun, akhiran umur yang dipakai adalah",
+    "options": [
+      "じゅっさい (jussai)",
+      "じゅうじ (juu-ji)",
+      "じゅうねんせい (juu-nensei)",
+      "じゅうばん (juu-ban)"
+    ],
+    "answer": "じゅっさい (jussai)",
+    "hint": "Akhiran -さい (-sai) menyatakan umur.",
+    "explanation": "じゅっさい (jussai) artinya berumur 10 tahun.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-C-01-q11",
+    "skill_id": "jpn-C-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "mcq",
+    "prompt": "Apa arti kalimat じゅういっさい です (juu-issai desu)?",
+    "audio_text": "Apa arti kalimat juu-issai desu?",
+    "options": [
+      "Umur saya 11 tahun",
+      "Saya kelas 1",
+      "Pukul 11.00",
+      "Harga 11 yen"
+    ],
+    "answer": "Umur saya 11 tahun",
+    "hint": "じゅういち (11) + さい (tahun usia).",
+    "explanation": "じゅういっさい です artinya Umur saya 11 tahun.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-C-01-q12",
+    "skill_id": "jpn-C-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "mcq",
+    "prompt": "Bagaimana cara bertanya \"Siapa namamu?\" secara sopan?",
+    "audio_text": "Bagaimana cara bertanya Siapa namamu secara sopan?",
+    "options": [
+      "おなまえ は なん ですか (onamae wa nan desu ka)",
+      "いま なんじ ですか (ima nan-ji desu ka)",
+      "これ は なん ですか (kore wa nan desu ka)",
+      "どこ から きました か (doko kara kimashita ka)"
+    ],
+    "answer": "おなまえ は なん ですか (onamae wa nan desu ka)",
+    "hint": "Gunakan おなまえ (onamae = nama yang terhormat).",
+    "explanation": "おなまえ は なん ですか artinya Siapakah nama kamu?",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-C-01-q13",
+    "skill_id": "jpn-C-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "mcq",
+    "prompt": "Apa arti kata しゅみ (shumi) dalam perkenalan diri?",
+    "audio_text": "Apa arti kata shumi dalam perkenalan diri?",
+    "options": [
+      "Hobi atau kegemaran",
+      "Alamat rumah",
+      "Nama sekolah",
+      "Warna kesukaan"
+    ],
+    "answer": "Hobi atau kegemaran",
+    "hint": "Contohnya membaca buku atau berolahraga.",
+    "explanation": "しゅみ (shumi) artinya hobi atau kegemaran.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-C-01-q14",
+    "skill_id": "jpn-C-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "mcq",
+    "prompt": "Kata penutup kalimat sopan untuk kalimat benda seperti わたし は アイシャ ... adalah ...",
+    "audio_text": "Kata penutup kalimat sopan untuk kalimat benda adalah",
+    "options": [
+      "です (desu)",
+      "ます (masu)",
+      "から (kara)",
+      "と (to)"
+    ],
+    "answer": "です (desu)",
+    "hint": "Selalu diletakkan di paling akhir kalimat perkenalan.",
+    "explanation": "です (desu) membuat kalimat pernyataan menjadi sopan.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-C-01-q15",
+    "skill_id": "jpn-C-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "mcq",
+    "prompt": "Kalimat untuk menyatakan \"Saya kelas 6\" adalah ...",
+    "audio_text": "Kalimat untuk menyatakan Saya kelas enam adalah",
+    "options": [
+      "ろくねんせい です (roku-nensei desu)",
+      "ごねんせい です (go-nensei desu)",
+      "ろくじ です (roku-ji desu)",
+      "ろくさい です (roku-sai desu)"
+    ],
+    "answer": "ろくねんせい です (roku-nensei desu)",
+    "hint": "ろく (6) + ねんせい (siswa kelas).",
+    "explanation": "ろくねんせい です artinya Saya siswa kelas 6.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-C-01-q16",
+    "skill_id": "jpn-C-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "mcq",
+    "prompt": "Apa arti ungkapan じこしょうかい (jikoshoukai)?",
+    "audio_text": "Apa arti ungkapan jikoshoukai?",
+    "options": [
+      "Perkenalan diri",
+      "Membaca buku",
+      "Belajar kelompok",
+      "Berpamitan pulang"
+    ],
+    "answer": "Perkenalan diri",
+    "hint": "Jiko berarti diri sendiri, shoukai berarti memperkenalkan.",
+    "explanation": "じこしょうかい (jikoshoukai) artinya perkenalan diri.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-C-01-q17",
+    "skill_id": "jpn-C-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "order",
+    "prompt": "Susun kalimat perkenalan \"Saya adalah Zaid\":",
+    "audio_text": "Susun kalimat perkenalan Saya adalah Zaid",
+    "options": [
+      "は (wa)",
+      "ザイド (Zaido)",
+      "です (desu)",
+      "わたし (watashi)"
+    ],
+    "answer": "わたし (watashi),は (wa),ザイド (Zaido),です (desu)",
+    "hint": "Pola: わたし + は + nama + です.",
+    "explanation": "Susunan yang benar: わたし は ザイド です.",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-C-01-q18",
+    "skill_id": "jpn-C-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "order",
+    "prompt": "Susun urutan langkah perkenalan diri yang santun:",
+    "audio_text": "Susun urutan langkah perkenalan diri yang santun",
+    "options": [
+      "わたし は アリ です (watashi wa Ari desu)",
+      "よろしく おねがいします (yoroshiku onegaishimasu)",
+      "はじめまして (hajimemashite)"
+    ],
+    "answer": "はじめまして (hajimemashite),わたし は アリ です (watashi wa Ari desu),よろしく おねがいします (yoroshiku onegaishimasu)",
+    "hint": "Mulai dengan hajimemashite, sebut nama, lalu tutup dengan yoroshiku.",
+    "explanation": "Urutan perkenalan Jepang: salam pembuka, nama, lalu salam penutup.",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-C-01-q19",
+    "skill_id": "jpn-C-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "match",
+    "prompt": "Pasangkan ungkapan perkenalan berikut dengan artinya!",
+    "audio_text": "Pasangkan ungkapan perkenalan berikut dengan artinya!",
+    "options": [
+      "はじめまして (hajimemashite)=Senang berkenalan",
+      "わたし (watashi)=Saya",
+      "なまえ (namae)=Nama",
+      "しゅみ (shumi)=Hobi"
+    ],
+    "answer": "はじめまして (hajimemashite)=Senang berkenalan|わたし (watashi)=Saya|なまえ (namae)=Nama|しゅみ (shumi)=Hobi",
+    "hint": "Cocokkan empat kata kunci utama jikoshoukai.",
+    "explanation": "Keempat ungkapan perkenalan diri sudah cocok.",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-C-01-q20",
+    "skill_id": "jpn-C-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "match",
+    "prompt": "Pasangkan frasa perkenalan berikut dengan artinya!",
+    "audio_text": "Pasangkan frasa perkenalan berikut dengan artinya!",
+    "options": [
+      "ごねんせい (go-nensei)=Kelas 5",
+      "ろくねんせい (roku-nensei)=Kelas 6",
+      "から きました (kara kimashita)=Berasal dari",
+      "しょうがくせい (shougakusei)=Siswa SD"
+    ],
+    "answer": "ごねんせい (go-nensei)=Kelas 5|ろくねんせい (roku-nensei)=Kelas 6|から きました (kara kimashita)=Berasal dari|しょうがくせい (shougakusei)=Siswa SD",
+    "hint": "Perhatikan go (5), roku (6), dan shougakusei (siswa SD).",
+    "explanation": "Semua frasa perkenalan sudah tepat.",
+    "difficulty": 3
+  }
+]

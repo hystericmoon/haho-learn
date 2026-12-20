@@ -25,15 +25,21 @@ object DynamicQuestionEngine {
         subject: SubjectKey,
         topic: CurriculumTopic,
         bundledItems: List<PracticeItem>,
-        random: Random = Random.Default
+        random: Random = Random.Default,
+        sessionSize: Int = DEFAULT_SESSION_SIZE
     ): List<PracticeItem> {
+        val targetSize = sessionSize.coerceAtLeast(1)
         val primarySkillId = topic.skills.firstOrNull()?.id
             ?: bundledItems.firstOrNull()?.skillId
             ?: "${topic.id}-s1"
         val cpRef = bundledItems.firstOrNull()?.cpRef ?: "046/H/KR/2025:${topic.id}"
 
-        val dynamicItems = if (subject == SubjectKey.BARAB || subject == SubjectKey.BAINA_YADAIK) {
-            null // hand-authored Arabic items only; never regenerated
+        val dynamicItems = if (
+            subject == SubjectKey.BARAB ||
+            subject == SubjectKey.BAINA_YADAIK ||
+            subject == SubjectKey.BJEPANG
+        ) {
+            null // hand-authored Arabic/Japanese items only; never regenerated
         } else if (subject == SubjectKey.MATEMATIKA) {
             generateMathSession(topic.id, primarySkillId, cpRef, bundledItems, random)
         } else {
@@ -47,22 +53,44 @@ object DynamicQuestionEngine {
             )
         }
 
-        val source = if (!dynamicItems.isNullOrEmpty()) dynamicItems else bundledItems
-        return shuffleSessionSafely(capSessionSize(source, random), random)
+        val selected = if (!dynamicItems.isNullOrEmpty()) {
+            if (dynamicItems.size >= targetSize || bundledItems.isEmpty()) {
+                capSessionSize(dynamicItems, random, targetSize)
+            } else {
+                val dynPrompts = dynamicItems.map { it.prompt.trim().lowercase() }.toSet()
+                val remainingBundled = bundledItems.filter { it.prompt.trim().lowercase() !in dynPrompts }
+                val needed = (targetSize - dynamicItems.size).coerceAtLeast(0)
+                dynamicItems + capSessionSize(remainingBundled, random, needed)
+            }
+        } else {
+            capSessionSize(bundledItems, random, targetSize)
+        }
+        return shuffleSessionSafely(selected, random)
     }
 
-    const val SESSION_SIZE = 10
+    const val DEFAULT_SESSION_SIZE = 15
+    const val SESSION_SIZE = DEFAULT_SESSION_SIZE
+    val ALLOWED_SESSION_SIZES = listOf(10, 15, 20)
 
     /**
-     * Big item banks: pick [SESSION_SIZE] items, about 4 easy / 4 medium / 2 hard,
-     * filling from neighbouring tiers when a tier is short.
+     * Big item banks: pick [sessionSize] items with ~40% easy / ~40% medium / ~20% hard,
+     * filling from neighbouring tiers when a tier is short. Returns all items if bank <= [sessionSize].
      */
-    fun capSessionSize(items: List<PracticeItem>, random: Random): List<PracticeItem> {
-        if (items.size <= SESSION_SIZE) return items
+    fun capSessionSize(
+        items: List<PracticeItem>,
+        random: Random,
+        sessionSize: Int = DEFAULT_SESSION_SIZE
+    ): List<PracticeItem> {
+        val target = sessionSize.coerceAtLeast(1)
+        if (items.size <= target) return items
         val tiers = listOf(1, 2, 3).associateWith { d ->
             items.filter { (it.difficulty.coerceIn(1, 3)) == d }.shuffled(random).toMutableList()
         }
-        val want = mutableMapOf(1 to 4, 2 to 4, 3 to 2)
+        val hardWant = ((target * 2) + 5) / 10 // ~20% (10->2, 15->3, 20->4)
+        val rem = (target - hardWant).coerceAtLeast(0)
+        val easyWant = (rem + 1) / 2           // ~40% (10->4, 15->6, 20->8)
+        val medWant = rem - easyWant           // ~40% (10->4, 15->6, 20->8)
+        val want = mutableMapOf(1 to easyWant, 2 to medWant, 3 to hardWant)
         val picked = mutableListOf<PracticeItem>()
         var missing = 0
         // Neighbour order for filling a short tier.
@@ -95,7 +123,13 @@ object DynamicQuestionEngine {
         forceProcedural: Boolean = false,
         random: Random = Random.Default
     ): com.example.data.model.ReadingLesson {
-        val lesson = if (forceProcedural && !baseLesson.listenOnly && subject != SubjectKey.BARAB && subject != SubjectKey.BAINA_YADAIK) {
+        val lesson = if (
+            forceProcedural &&
+            !baseLesson.listenOnly &&
+            subject != SubjectKey.BARAB &&
+            subject != SubjectKey.BAINA_YADAIK &&
+            subject != SubjectKey.BJEPANG
+        ) {
             NonMathQuestionGenerator.generateProceduralReadingLesson(subject, baseLesson, random)
         } else {
             baseLesson

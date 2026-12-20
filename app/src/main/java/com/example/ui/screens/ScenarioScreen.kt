@@ -110,126 +110,208 @@ fun ScenarioScreen(
         (state.currentStepIndex + if (state.selectedChoice != null) 1 else 0).toFloat() / lesson.steps.size
     } else 0f
 
-    Column(
+    BoxWithConstraints(
         modifier = modifier
             .fillMaxSize()
             .background(ClayCreamCanvas)
             .windowInsetsPadding(WindowInsets.safeDrawing)
-            .padding(horizontal = 18.dp, vertical = 14.dp),
-        verticalArrangement = Arrangement.spacedBy(14.dp)
     ) {
-        // Header
-        Row(
-            modifier = Modifier.fillMaxWidth(),
-            verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(10.dp)
+        val isCompactHeader = maxWidth < 600.dp
+        val isWide = maxWidth >= 680.dp
+
+        Column(
+            modifier = Modifier
+                .fillMaxSize()
+                .padding(horizontal = if (isCompactHeader) 14.dp else 18.dp, vertical = 14.dp),
+            verticalArrangement = Arrangement.spacedBy(14.dp)
         ) {
-            HahoIconButton(
-                icon = Icons.AutoMirrored.Rounded.ArrowBack,
-                contentDescription = stringResource(R.string.cd_back),
-                onClick = onExit,
-                fillColor = ClayGlassWhite,
-                iconTint = ClayCocoa,
-                modifier = Modifier.testTag("scenario_back_button")
-            )
-            Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(6.dp)) {
-                Row(
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+            // Header
+            if (isCompactHeader) {
+                Column(
+                    modifier = Modifier.fillMaxWidth(),
+                    verticalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
-                    Text(
-                        text = lesson.title,
-                        style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
-                        color = ClayCocoa,
-                        maxLines = 1,
-                        overflow = TextOverflow.Ellipsis,
-                        modifier = Modifier.weight(1f, fill = false)
-                    )
-                    ClayGlassPill(
-                        text = "Tanpa Skor",
-                        fillColor = ClayCoralTint,
-                        lipColor = ClayCoralTintLip,
-                        textColor = ClayCocoa,
-                        icon = Icons.Rounded.Favorite,
-                        iconTint = ClayCocoa
-                    )
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        HahoIconButton(
+                            icon = Icons.AutoMirrored.Rounded.ArrowBack,
+                            contentDescription = stringResource(R.string.cd_back),
+                            onClick = onExit,
+                            fillColor = ClayGlassWhite,
+                            iconTint = ClayCocoa,
+                            modifier = Modifier.testTag("scenario_back_button")
+                        )
+                        Spacer(modifier = Modifier.weight(1f))
+                        ClayGlassPill(
+                            text = "Tanpa Skor",
+                            fillColor = ClayCoralTint,
+                            lipColor = ClayCoralTintLip,
+                            textColor = ClayCocoa,
+                            icon = Icons.Rounded.Favorite,
+                            iconTint = ClayCocoa
+                        )
+                        HahoIconButton(
+                            icon = Icons.AutoMirrored.Rounded.VolumeUp,
+                            contentDescription = "Dengarkan cerita",
+                            onClick = onSpeakStory,
+                            fillColor = ClaySunnyYellow,
+                            iconTint = ClayCocoa,
+                            modifier = Modifier.testTag("scenario_audio_button")
+                        )
+                    }
+                    Column(
+                        modifier = Modifier.fillMaxWidth(),
+                        verticalArrangement = Arrangement.spacedBy(6.dp)
+                    ) {
+                        Text(
+                            text = lesson.title,
+                            style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                            color = ClayCocoa,
+                            maxLines = 2,
+                            overflow = TextOverflow.Ellipsis,
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .testTag("scenario_header_title")
+                        )
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            ClayGlassProgressBar(
+                                progress = progress,
+                                fillColor = ClayMintGreen,
+                                height = 12.dp,
+                                modifier = Modifier.weight(1f)
+                            )
+                            Text(
+                                text = "Adegan ${state.currentStepIndex + 1}/${lesson.steps.size}",
+                                style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.ExtraBold),
+                                color = ClayCocoa.copy(alpha = 0.78f),
+                                modifier = Modifier.testTag("scenario_progress_counter")
+                            )
+                        }
+                    }
                 }
+            } else {
                 Row(
                     modifier = Modifier.fillMaxWidth(),
                     verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    horizontalArrangement = Arrangement.spacedBy(10.dp)
                 ) {
-                    ClayGlassProgressBar(
-                        progress = progress,
-                        fillColor = ClayMintGreen,
-                        height = 12.dp,
-                        modifier = Modifier.weight(1f)
+                    HahoIconButton(
+                        icon = Icons.AutoMirrored.Rounded.ArrowBack,
+                        contentDescription = stringResource(R.string.cd_back),
+                        onClick = onExit,
+                        fillColor = ClayGlassWhite,
+                        iconTint = ClayCocoa,
+                        modifier = Modifier.testTag("scenario_back_button")
                     )
-                    Text(
-                        text = "Adegan ${state.currentStepIndex + 1}/${lesson.steps.size}",
-                        style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.ExtraBold),
-                        color = ClayCocoa.copy(alpha = 0.78f)
+                    Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            Text(
+                                text = lesson.title,
+                                style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                                color = ClayCocoa,
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis,
+                                modifier = Modifier
+                                    .weight(1f, fill = false)
+                                    .testTag("scenario_header_title")
+                            )
+                            ClayGlassPill(
+                                text = "Tanpa Skor",
+                                fillColor = ClayCoralTint,
+                                lipColor = ClayCoralTintLip,
+                                textColor = ClayCocoa,
+                                icon = Icons.Rounded.Favorite,
+                                iconTint = ClayCocoa
+                            )
+                        }
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            ClayGlassProgressBar(
+                                progress = progress,
+                                fillColor = ClayMintGreen,
+                                height = 12.dp,
+                                modifier = Modifier.weight(1f)
+                            )
+                            Text(
+                                text = "Adegan ${state.currentStepIndex + 1}/${lesson.steps.size}",
+                                style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.ExtraBold),
+                                color = ClayCocoa.copy(alpha = 0.78f),
+                                modifier = Modifier.testTag("scenario_progress_counter")
+                            )
+                        }
+                    }
+                    HahoIconButton(
+                        icon = Icons.AutoMirrored.Rounded.VolumeUp,
+                        contentDescription = "Dengarkan cerita",
+                        onClick = onSpeakStory,
+                        fillColor = ClaySunnyYellow,
+                        iconTint = ClayCocoa,
+                        modifier = Modifier.testTag("scenario_audio_button")
                     )
                 }
             }
-            HahoIconButton(
-                icon = Icons.AutoMirrored.Rounded.VolumeUp,
-                contentDescription = "Dengarkan cerita",
-                onClick = onSpeakStory,
-                fillColor = ClaySunnyYellow,
-                iconTint = ClayCocoa,
-                modifier = Modifier.testTag("scenario_audio_button")
-            )
-        }
 
-        // Tablet split-pane
-        BoxWithConstraints(modifier = Modifier.weight(1f)) {
-            val isWide = maxWidth >= 680.dp
-            if (isWide) {
-                Row(
-                    modifier = Modifier.fillMaxSize(),
-                    horizontalArrangement = Arrangement.spacedBy(18.dp)
-                ) {
-                    ScenarioStoryPane(
-                        step = step,
-                        cpRef = lesson.cpRef,
+            // Tablet split-pane
+            Box(modifier = Modifier.weight(1f)) {
+                if (isWide) {
+                    Row(
+                        modifier = Modifier.fillMaxSize(),
+                        horizontalArrangement = Arrangement.spacedBy(18.dp)
+                    ) {
+                        ScenarioStoryPane(
+                            step = step,
+                            cpRef = lesson.cpRef,
+                            modifier = Modifier
+                                .weight(0.50f)
+                                .verticalScroll(rememberScrollState())
+                        )
+                        ScenarioInteractionPane(
+                            step = step,
+                            selectedChoice = state.selectedChoice,
+                            isLast = isLast,
+                            onSelectChoice = onSelectChoice,
+                            onTryAnotherChoice = onTryAnotherChoice,
+                            onNextStep = onNextStep,
+                            modifier = Modifier
+                                .weight(0.50f)
+                                .verticalScroll(rememberScrollState())
+                        )
+                    }
+                } else {
+                    Column(
                         modifier = Modifier
-                            .weight(0.50f)
-                            .verticalScroll(rememberScrollState())
-                    )
-                    ScenarioInteractionPane(
-                        step = step,
-                        selectedChoice = state.selectedChoice,
-                        isLast = isLast,
-                        onSelectChoice = onSelectChoice,
-                        onTryAnotherChoice = onTryAnotherChoice,
-                        onNextStep = onNextStep,
-                        modifier = Modifier
-                            .weight(0.50f)
-                            .verticalScroll(rememberScrollState())
-                    )
-                }
-            } else {
-                Column(
-                    modifier = Modifier
-                        .fillMaxSize()
-                        .verticalScroll(rememberScrollState()),
-                    verticalArrangement = Arrangement.spacedBy(14.dp)
-                ) {
-                    ScenarioStoryPane(
-                        step = step,
-                        cpRef = lesson.cpRef,
-                        modifier = Modifier.fillMaxWidth()
-                    )
-                    ScenarioInteractionPane(
-                        step = step,
-                        selectedChoice = state.selectedChoice,
-                        isLast = isLast,
-                        onSelectChoice = onSelectChoice,
-                        onTryAnotherChoice = onTryAnotherChoice,
-                        onNextStep = onNextStep,
-                        modifier = Modifier.fillMaxWidth()
-                    )
+                            .fillMaxSize()
+                            .verticalScroll(rememberScrollState()),
+                        verticalArrangement = Arrangement.spacedBy(14.dp)
+                    ) {
+                        ScenarioStoryPane(
+                            step = step,
+                            cpRef = lesson.cpRef,
+                            modifier = Modifier.fillMaxWidth()
+                        )
+                        ScenarioInteractionPane(
+                            step = step,
+                            selectedChoice = state.selectedChoice,
+                            isLast = isLast,
+                            onSelectChoice = onSelectChoice,
+                            onTryAnotherChoice = onTryAnotherChoice,
+                            onNextStep = onNextStep,
+                            modifier = Modifier.fillMaxWidth()
+                        )
+                    }
                 }
             }
         }

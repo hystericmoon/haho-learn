@@ -309,5 +309,109 @@
     "hint": "Urutan waktu makan pagi, siang, malam.",
     "explanation": "Semua pasangan waktu makan tepat.",
     "difficulty": 2
+  },
+  {
+    "id": "aby-u05-q16",
+    "skill_id": "aby-u05-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"قَهْوَةٌ\" dalam percakapan minuman?",
+    "audio_text": "Apa arti kata qahwatun dalam percakapan minuman?",
+    "audio_lang": "ar",
+    "audio_ar": "قَهْوَةٌ",
+    "latin": "qahwatun",
+    "options": [
+      "Kopi",
+      "Teh",
+      "Susu",
+      "Jus"
+    ],
+    "answer": "Kopi",
+    "hint": "Minuman hangat berwarna cokelat tua.",
+    "explanation": "قَهْوَةٌ artinya kopi, sedangkan شَايٌ berarti teh.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u05-q17",
+    "skill_id": "aby-u05-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"سَلَطَةٌ\" di meja makan?",
+    "audio_text": "Apa arti kata salathatun di meja makan?",
+    "audio_lang": "ar",
+    "audio_ar": "سَلَطَةٌ",
+    "latin": "salathatun",
+    "options": [
+      "Salad sayur segar",
+      "Roti bakar",
+      "Daging panggang",
+      "Sup ayam"
+    ],
+    "answer": "Salad sayur segar",
+    "hint": "Bunyi katanya mirip dengan bahasa Indonesia.",
+    "explanation": "سَلَطَةٌ artinya salad sayur atau lalapan segar.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u05-q18",
+    "skill_id": "aby-u05-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Berapa kali makan utama sehari dalam kalimat \"أَتَنَاوَلُ ثَلَاثَ وَجَبَاتٍ\"?",
+    "audio_text": "Berapa kali makan utama sehari dalam kalimat atanaawalu tsalaatsa wajabaatin?",
+    "audio_lang": "ar",
+    "audio_ar": "ثَلَاثَ وَجَبَاتٍ",
+    "latin": "tsalaatsa wajabaatin",
+    "options": [
+      "Tiga kali makan",
+      "Dua kali makan",
+      "Empat kali makan",
+      "Satu kali makan"
+    ],
+    "answer": "Tiga kali makan",
+    "hint": "ثَلَاثَ berarti tiga, وَجَبَاتٍ berarti hidangan makan.",
+    "explanation": "ثَلَاثَ وَجَبَاتٍ artinya tiga kali makan (sarapan, makan siang, makan malam).",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u05-q19",
+    "skill_id": "aby-u05-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"سَمِيْنٌ\" dibanding \"نَحِيْفٌ\" dalam Unit 5?",
+    "audio_text": "Apa arti kata samiinun dibanding nahiifun dalam Unit lima?",
+    "audio_lang": "ar",
+    "audio_ar": "سَمِيْنٌ وَنَحِيْفٌ",
+    "latin": "samiinun wa nahiifun",
+    "options": [
+      "Gemuk dibanding kurus",
+      "Tinggi dibanding pendek",
+      "Panas dibanding dingin",
+      "Manis dibanding asam"
+    ],
+    "answer": "Gemuk dibanding kurus",
+    "hint": "Berkaitan dengan berat badan setelah pola makan.",
+    "explanation": "سَمِيْنٌ berarti gemuk dan نَحِيْفٌ berarti kurus.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u05-q20",
+    "skill_id": "aby-u05-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "order",
+    "prompt": "Susun kalimat \"Saya makan ikan dan nasi\":",
+    "audio_text": "Susun kalimat Saya makan ikan dan nasi",
+    "audio_lang": "ar",
+    "audio_ar": "آكُلُ ، السَّمَكَ ، وَالْأَرُزَّ",
+    "latin": "aakulus-samaka wal-aruzza",
+    "options": [
+      "السَّمَكَ",
+      "وَالْأَرُزَّ",
+      "آكُلُ"
+    ],
+    "answer": "آكُلُ,السَّمَكَ,وَالْأَرُزَّ",
+    "hint": "Mulai dengan kata kerja آكُلُ (saya makan).",
+    "explanation": "Susunan yang benar: آكُلُ السَّمَكَ وَالْأَرُزَّ.",
+    "difficulty": 2
   }
 ]

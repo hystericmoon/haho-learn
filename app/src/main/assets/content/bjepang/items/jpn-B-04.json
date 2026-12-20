@@ -1,0 +1,360 @@
+[
+  {
+    "id": "jpn-B-04-q01",
+    "skill_id": "jpn-B-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Apa arti kata りんご (ringo)?",
+    "audio_text": "Apa arti kata ringo?",
+    "options": [
+      "Apel",
+      "Jeruk",
+      "Pisang",
+      "Anggur"
+    ],
+    "answer": "Apel",
+    "hint": "Buah bulat berwarna merah atau hijau yang renyah.",
+    "explanation": "りんご (ringo) artinya buah apel.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-04-q02",
+    "skill_id": "jpn-B-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Apa arti kata みかん (mikan)?",
+    "audio_text": "Apa arti kata mikan?",
+    "options": [
+      "Jeruk",
+      "Semangka",
+      "Stroberi",
+      "Apel"
+    ],
+    "answer": "Jeruk",
+    "hint": "Buah berwarna jingga yang mudah dikupas.",
+    "explanation": "みかん (mikan) artinya buah jeruk mandarin.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-04-q03",
+    "skill_id": "jpn-B-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Bahasa Jepang untuk buah \"pisang\" adalah ...",
+    "audio_text": "Bahasa Jepang untuk buah pisang adalah",
+    "options": [
+      "バナナ (banana)",
+      "りんご (ringo)",
+      "すいか (suika)",
+      "いちご (ichigo)"
+    ],
+    "answer": "バナナ (banana)",
+    "hint": "Ditulis dengan katakana mirip bahasa Inggris.",
+    "explanation": "バナナ (banana) artinya pisang.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-04-q04",
+    "skill_id": "jpn-B-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Apa arti kata ごはん (gohan)?",
+    "audio_text": "Apa arti kata gohan?",
+    "options": [
+      "Nasi atau makanan",
+      "Air putih",
+      "Roti tawar",
+      "Teh hijau"
+    ],
+    "answer": "Nasi atau makanan",
+    "hint": "Makanan pokok sehari-hari di Indonesia dan Jepang.",
+    "explanation": "ごはん (gohan) artinya nasi atau hidangan makan.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-04-q05",
+    "skill_id": "jpn-B-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Bahasa Jepang untuk \"air putih\" adalah ...",
+    "audio_text": "Bahasa Jepang untuk air putih adalah",
+    "options": [
+      "みず (mizu)",
+      "おちゃ (ocha)",
+      "ぎゅうにゅう (gyuunyuu)",
+      "パン (pan)"
+    ],
+    "answer": "みず (mizu)",
+    "hint": "Minuman bening paling sehat untuk tubuh.",
+    "explanation": "みず (mizu) artinya air.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-04-q06",
+    "skill_id": "jpn-B-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Apa arti kata パン (pan)?",
+    "audio_text": "Apa arti kata pan?",
+    "options": [
+      "Roti",
+      "Nasi",
+      "Telur",
+      "Sayur"
+    ],
+    "answer": "Roti",
+    "hint": "Sering dimakan saat sarapan bersama selai buah.",
+    "explanation": "パン (pan) artinya roti.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-04-q07",
+    "skill_id": "jpn-B-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Apa arti kata おちゃ (ocha)?",
+    "audio_text": "Apa arti kata ocha?",
+    "options": [
+      "Teh",
+      "Air putih",
+      "Susu",
+      "Jus"
+    ],
+    "answer": "Teh",
+    "hint": "Minuman hangat seduhan daun teh.",
+    "explanation": "おちゃ (ocha) artinya teh.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-04-q08",
+    "skill_id": "jpn-B-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Bahasa Jepang untuk \"buah semangka\" adalah ...",
+    "audio_text": "Bahasa Jepang untuk buah semangka adalah",
+    "options": [
+      "すいか (suika)",
+      "ぶどう (budou)",
+      "いちご (ichigo)",
+      "みかん (mikan)"
+    ],
+    "answer": "すいか (suika)",
+    "hint": "Buah besar berkulit hijau yang segar dimakan saat panas.",
+    "explanation": "すいか (suika) artinya semangka.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-04-q09",
+    "skill_id": "jpn-B-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Apa arti kata いちご (ichigo)?",
+    "audio_text": "Apa arti kata ichigo?",
+    "options": [
+      "Stroberi",
+      "Anggur",
+      "Apel",
+      "Jeruk"
+    ],
+    "answer": "Stroberi",
+    "hint": "Buah kecil berwarna merah berbintik halus.",
+    "explanation": "いちご (ichigo) artinya stroberi.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-04-q10",
+    "skill_id": "jpn-B-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Apa arti kata ぶどう (budou)?",
+    "audio_text": "Apa arti kata budou?",
+    "options": [
+      "Anggur",
+      "Pisang",
+      "Semangka",
+      "Mangga"
+    ],
+    "answer": "Anggur",
+    "hint": "Buah bulat kecil bergerombol berwarna ungu atau hijau.",
+    "explanation": "ぶどう (budou) artinya buah anggur.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-04-q11",
+    "skill_id": "jpn-B-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Apa arti kata たまご (tamago)?",
+    "audio_text": "Apa arti kata tamago?",
+    "options": [
+      "Telur",
+      "Sayur",
+      "Roti",
+      "Nasi"
+    ],
+    "answer": "Telur",
+    "hint": "Bahan lauk sehat yang sering dibuat dadar atau rebus.",
+    "explanation": "たまご (tamago) artinya telur.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-04-q12",
+    "skill_id": "jpn-B-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Bahasa Jepang untuk \"sayur-sayuran\" adalah ...",
+    "audio_text": "Bahasa Jepang untuk sayur-sayuran adalah",
+    "options": [
+      "やさい (yasai)",
+      "くだもの (kudamono)",
+      "ごはん (gohan)",
+      "たまご (tamago)"
+    ],
+    "answer": "やさい (yasai)",
+    "hint": "Makanan bergizi hijau seperti bayam, wortel, dan brokoli.",
+    "explanation": "やさい (yasai) artinya sayur-sayuran.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-04-q13",
+    "skill_id": "jpn-B-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Apa arti kata くだもの (kudamono)?",
+    "audio_text": "Apa arti kata kudamono?",
+    "options": [
+      "Buah-buahan",
+      "Sayur-sayuran",
+      "Minuman",
+      "Peralatan makan"
+    ],
+    "answer": "Buah-buahan",
+    "hint": "Kelompok makanan yang mencakup りんご, みかん, dan バナナ.",
+    "explanation": "くだもの (kudamono) artinya buah-buahan.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-04-q14",
+    "skill_id": "jpn-B-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Kata sifat yang berarti \"lezat atau enak\" adalah ...",
+    "audio_text": "Kata sifat yang berarti lezat atau enak adalah",
+    "options": [
+      "おいしい (oishii)",
+      "あまい (amai)",
+      "つめたい (tsumetai)",
+      "あつい (atsui)"
+    ],
+    "answer": "おいしい (oishii)",
+    "hint": "Sering diucapkan saat mencicipi masakan ibu yang enak.",
+    "explanation": "おいしい (oishii) artinya enak atau lezat.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-04-q15",
+    "skill_id": "jpn-B-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Apa arti kata あまい (amai) untuk rasa buah matang?",
+    "audio_text": "Apa arti kata amai untuk rasa buah matang?",
+    "options": [
+      "Manis",
+      "Asam",
+      "Asin",
+      "Pedas"
+    ],
+    "answer": "Manis",
+    "hint": "Rasa buah pisang dan madu.",
+    "explanation": "あまい (amai) artinya manis.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-04-q16",
+    "skill_id": "jpn-B-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Apa arti kata ぎゅうにゅう (gyuunyuu) yang baik diminum setiap pagi?",
+    "audio_text": "Apa arti kata gyuunyuu yang baik diminum setiap pagi?",
+    "options": [
+      "Susu",
+      "Teh",
+      "Air putih",
+      "Jus jeruk"
+    ],
+    "answer": "Susu",
+    "hint": "Minuman putih berkalsium tinggi untuk pertumbuhan tulang.",
+    "explanation": "ぎゅうにゅう (gyuunyuu) artinya susu.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-04-q17",
+    "skill_id": "jpn-B-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "order",
+    "prompt": "Susun kalimat \"Apel ini enak\" dalam bahasa Jepang:",
+    "audio_text": "Susun kalimat Apel ini enak dalam bahasa Jepang",
+    "options": [
+      "は (wa)",
+      "おいしい です (oishii desu)",
+      "りんご (ringo)"
+    ],
+    "answer": "りんご (ringo),は (wa),おいしい です (oishii desu)",
+    "hint": "Letakkan りんご (apel) diikuti partikel は (wa), lalu おいしい です.",
+    "explanation": "Susunan yang benar: りんご は おいしい です.",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-B-04-q18",
+    "skill_id": "jpn-B-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "order",
+    "prompt": "Susun kalimat \"Saya suka buah jeruk\":",
+    "audio_text": "Susun kalimat Saya suka buah jeruk",
+    "options": [
+      "が (ga)",
+      "すき です (suki desu)",
+      "みかん (mikan)"
+    ],
+    "answer": "みかん (mikan),が (ga),すき です (suki desu)",
+    "hint": "Pola menyatakan suka: benda + が (ga) + すき です (suki desu).",
+    "explanation": "Susunan yang benar: みかん が すき です.",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-B-04-q19",
+    "skill_id": "jpn-B-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "match",
+    "prompt": "Pasangkan nama buah halal berikut dengan artinya!",
+    "audio_text": "Pasangkan nama buah halal berikut dengan artinya!",
+    "options": [
+      "りんご (ringo)=Apel",
+      "みかん (mikan)=Jeruk",
+      "すいか (suika)=Semangka",
+      "ぶどう (budou)=Anggur"
+    ],
+    "answer": "りんご (ringo)=Apel|みかん (mikan)=Jeruk|すいか (suika)=Semangka|ぶどう (budou)=Anggur",
+    "hint": "Ringo apel, mikan jeruk, suika semangka, budou anggur.",
+    "explanation": "Semua nama buah sudah berpasangan tepat.",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-B-04-q20",
+    "skill_id": "jpn-B-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "match",
+    "prompt": "Pasangkan makanan dan minuman halal berikut dengan artinya!",
+    "audio_text": "Pasangkan makanan dan minuman halal berikut dengan artinya!",
+    "options": [
+      "ごはん (gohan)=Nasi",
+      "みず (mizu)=Air putih",
+      "パン (pan)=Roti",
+      "おちゃ (ocha)=Teh"
+    ],
+    "answer": "ごはん (gohan)=Nasi|みず (mizu)=Air putih|パン (pan)=Roti|おちゃ (ocha)=Teh",
+    "hint": "Gohan nasi, mizu air, pan roti, ocha teh.",
+    "explanation": "Keempat makanan dan minuman halal sudah cocok.",
+    "difficulty": 3
+  }
+]

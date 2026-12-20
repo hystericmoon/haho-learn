@@ -311,5 +311,109 @@
     "hint": "Keempat kata ini sering muncul di latihan Unit 3.",
     "explanation": "Semua kata keterangan tempat cocok.",
     "difficulty": 2
+  },
+  {
+    "id": "aby-u03-q16",
+    "skill_id": "aby-u03-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"حَيٌّ\" dalam kalimat \"أَسْكُنُ فِي حَيِّ الْمَطَارِ\"?",
+    "audio_text": "Apa arti kata hayyun dalam kalimat askunu fii hayyil mathaari?",
+    "audio_lang": "ar",
+    "audio_ar": "حَيٌّ",
+    "latin": "hayyun",
+    "options": [
+      "Kawasan atau distrik",
+      "Kamar tidur",
+      "Jendela besar",
+      "Tangga rumah"
+    ],
+    "answer": "Kawasan atau distrik",
+    "hint": "Menunjukkan wilayah tempat tinggal di dalam kota.",
+    "explanation": "حَيٌّ berarti kawasan, lingkungan, atau distrik tempat tinggal.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u03-q17",
+    "skill_id": "aby-u03-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Perabot yang disebut \"سَجَّادَةٌ\" biasanya diletakkan di lantai. Apa artinya?",
+    "audio_text": "Perabot yang disebut sajjaadatun biasanya diletakkan di lantai. Apa artinya?",
+    "audio_lang": "ar",
+    "audio_ar": "سَجَّادَةٌ",
+    "latin": "sajjaadatun",
+    "options": [
+      "Karpet atau sajadah",
+      "Lemari baju",
+      "Meja makan",
+      "Pintu kayu"
+    ],
+    "answer": "Karpet atau sajadah",
+    "hint": "Dipakai juga sebagai alas saat shalat.",
+    "explanation": "سَجَّادَةٌ berarti karpet atau sajadah.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u03-q18",
+    "skill_id": "aby-u03-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"دَوْرٌ\" dalam kalimat \"اَلشَّقَّةُ فِي الدَّوْرِ الثَّالِثِ\"?",
+    "audio_text": "Apa arti kata daurun dalam kalimat asy-syaqqatu fid-daurits-tsaalitsi?",
+    "audio_lang": "ar",
+    "audio_ar": "اَلدَّوْرُ الثَّالِثُ",
+    "latin": "ad-dauruts-tsaalitsu",
+    "options": [
+      "Lantai atau tingkat gedung",
+      "Halaman belakang",
+      "Pintu masuk utama",
+      "Atap rumah"
+    ],
+    "answer": "Lantai atau tingkat gedung",
+    "hint": "Gedung apartemen memiliki beberapa tingkat.",
+    "explanation": "اَلدَّوْرُ الثَّالِثُ artinya lantai ketiga.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u03-q19",
+    "skill_id": "aby-u03-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "order",
+    "prompt": "Susun pertanyaan \"Berapa kamar di dalam apartemen?\":",
+    "audio_text": "Susun pertanyaan Berapa kamar di dalam apartemen?",
+    "audio_lang": "ar",
+    "audio_ar": "كَمْ ، غُرْفَةً ، فِي الشَّقَّةِ",
+    "latin": "kam ghurfatan fisy-syaqqati?",
+    "options": [
+      "غُرْفَةً",
+      "فِي الشَّقَّةِ؟",
+      "كَمْ"
+    ],
+    "answer": "كَمْ,غُرْفَةً,فِي الشَّقَّةِ؟",
+    "hint": "Mulai dengan kata tanya كَمْ (berapa).",
+    "explanation": "Susunan yang benar: كَمْ غُرْفَةً فِي الشَّقَّةِ؟",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u03-q20",
+    "skill_id": "aby-u03-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"سِتَارَةٌ\" yang sering dipasang di jendela rumah?",
+    "audio_text": "Apa arti kata sitaaratun yang sering dipasang di jendela rumah?",
+    "audio_lang": "ar",
+    "audio_ar": "سِتَارَةٌ",
+    "latin": "sitaaratun",
+    "options": [
+      "Tirai atau gorden",
+      "Bantal tidur",
+      "Kompor gas",
+      "Cermin dinding"
+    ],
+    "answer": "Tirai atau gorden",
+    "hint": "Digunakan untuk menutup cahaya matahari di jendela.",
+    "explanation": "سِتَارَةٌ berarti tirai atau gorden jendela.",
+    "difficulty": 1
   }
 ]

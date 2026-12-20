@@ -51,7 +51,9 @@ data class ChildProfileEntity(
     /** Parent switch "Pelajaran tambahan: Bahasa Arab". Default off. */
     val arabicEnabled: Boolean = false,
     /** Per-child school track: "umum" (SD Umum) or "swasta_islam" (SD Swasta / Islam). */
-    val schoolType: String = "umum"
+    val schoolType: String = "umum",
+    /** Parent switch "Pelajaran tambahan: Bahasa Jepang Dasar SD". Default off. */
+    val japaneseEnabled: Boolean = false
 )
 
 @Entity(
@@ -253,7 +255,7 @@ interface HahoDao {
         MistakeItemEntity::class,
         DailyMissionLogEntity::class
     ],
-    version = 10,
+    version = 11,
     exportSchema = false
 )
 abstract class HahoDatabase : RoomDatabase() {
@@ -448,6 +450,13 @@ abstract class HahoDatabase : RoomDatabase() {
             }
         }
 
+        /** Adds child_profiles.japaneseEnabled (default off) for the optional Bahasa Jepang Dasar SD subject. */
+        internal val MIGRATION_10_11 = object : Migration(10, 11) {
+            override fun migrate(db: SupportSQLiteDatabase) {
+                db.execSQL("ALTER TABLE child_profiles ADD COLUMN japaneseEnabled INTEGER NOT NULL DEFAULT 0")
+            }
+        }
+
         fun getInstance(context: Context): HahoDatabase {
             return INSTANCE ?: synchronized(this) {
                 INSTANCE ?: Room.databaseBuilder(
@@ -463,7 +472,8 @@ abstract class HahoDatabase : RoomDatabase() {
                         MIGRATION_6_7,
                         MIGRATION_7_8,
                         MIGRATION_8_9,
-                        MIGRATION_9_10
+                        MIGRATION_9_10,
+                        MIGRATION_10_11
                     )
                     .fallbackToDestructiveMigration(dropAllTables = true)
                     .build()

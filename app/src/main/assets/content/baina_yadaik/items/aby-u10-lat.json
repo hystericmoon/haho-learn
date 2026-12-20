@@ -310,5 +310,109 @@
     "hint": "Kosakata inti Unit 10.",
     "explanation": "Keempat kata cuaca sudah cocok.",
     "difficulty": 1
+  },
+  {
+    "id": "aby-u10-q16",
+    "skill_id": "aby-u10-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"اَلْخَرِيْفُ\" di antara empat musim?",
+    "audio_text": "Apa arti kata al-khariifu di antara empat musim?",
+    "audio_lang": "ar",
+    "audio_ar": "اَلْخَرِيْفُ",
+    "latin": "al-khariifu",
+    "options": [
+      "Musim gugur",
+      "Musim semi",
+      "Musim panas",
+      "Musim dingin"
+    ],
+    "answer": "Musim gugur",
+    "hint": "Musim saat daun-daun berubah kecokelatan lalu berguguran.",
+    "explanation": "اَلْخَرِيْفُ artinya musim gugur.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u10-q17",
+    "skill_id": "aby-u10-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"دَرَجَةُ الْحَرَارَةِ\" pada prakiraan cuaca?",
+    "audio_text": "Apa arti kata darajatul haraarati pada prakiraan cuaca?",
+    "audio_lang": "ar",
+    "audio_ar": "دَرَجَةُ الْحَرَارَةِ",
+    "latin": "darajatul haraarati",
+    "options": [
+      "Suhu udara",
+      "Arah angin",
+      "Tinggi awan",
+      "Curah hujan"
+    ],
+    "answer": "Suhu udara",
+    "hint": "Diukur dalam satuan derajat Celsius.",
+    "explanation": "دَرَجَةُ الْحَرَارَةِ artinya suhu atau derajat temperatur udara.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u10-q18",
+    "skill_id": "aby-u10-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Benda yang disebut \"مِظَلَّةٌ\" sangat berguna saat hujan turun. Apa artinya?",
+    "audio_text": "Benda yang disebut mizhallatun sangat berguna saat hujan turun. Apa artinya?",
+    "audio_lang": "ar",
+    "audio_ar": "مِظَلَّةٌ",
+    "latin": "mizhallatun",
+    "options": [
+      "Payung",
+      "Topi wol",
+      "Sarung tangan",
+      "Selimut tebal"
+    ],
+    "answer": "Payung",
+    "hint": "Berasal dari kata ظِلٌّ yang berarti teduh atau naungan.",
+    "explanation": "مِظَلَّةٌ berarti payung untuk berlindung dari hujan atau terik.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u10-q19",
+    "skill_id": "aby-u10-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"دَافِئٌ\" untuk menggambarkan cuaca?",
+    "audio_text": "Apa arti kata daafi-un untuk menggambarkan cuaca?",
+    "audio_lang": "ar",
+    "audio_ar": "دَافِئٌ",
+    "latin": "daafi-un",
+    "options": [
+      "Hangat",
+      "Beku",
+      "Berdebu",
+      "Berkabut"
+    ],
+    "answer": "Hangat",
+    "hint": "Nyaman, tidak sedingin es dan tidak terlalu terik.",
+    "explanation": "دَافِئٌ artinya hangat.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u10-q20",
+    "skill_id": "aby-u10-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "order",
+    "prompt": "Susun kalimat \"Langit menurunkan hujan hari ini\":",
+    "audio_text": "Susun kalimat Langit menurunkan hujan hari ini",
+    "audio_lang": "ar",
+    "audio_ar": "تُمْطِرُ ، السَّمَاءُ ، الْيَوْمَ",
+    "latin": "tumthirus-samaa-ul yauma",
+    "options": [
+      "السَّمَاءُ",
+      "الْيَوْمَ",
+      "تُمْطِرُ"
+    ],
+    "answer": "تُمْطِرُ,السَّمَاءُ,الْيَوْمَ",
+    "hint": "Awali dengan kata kerja تُمْطِرُ (turun hujan).",
+    "explanation": "Susunan yang benar: تُمْطِرُ السَّمَاءُ الْيَوْمَ.",
+    "difficulty": 3
   }
 ]

@@ -129,7 +129,8 @@ object AdventureEngine {
             SubjectKey.BINGGRIS,
             SubjectKey.SENI,
             SubjectKey.PAI,
-            SubjectKey.BARAB
+            SubjectKey.BARAB,
+            SubjectKey.BJEPANG
         )
 
         for (subj in orderedSubjects) {
@@ -251,6 +252,9 @@ object AdventureEngine {
             SubjectKey.BAINA_YADAIK -> listOf(
                 "Di $landmark,", "$friend berlatih percakapan bahasa Arab.", "Ayo mulai misi", title
             )
+            SubjectKey.BJEPANG -> listOf(
+                "Di $landmark,", "$friend belajar sapaan dan kosakata bahasa Jepang dasar.", "Ayo mulai misi", title
+            )
         }
 
     private fun buildStoryPrompt(
@@ -277,5 +281,7 @@ object AdventureEngine {
             "Di $landmark, $friend belajar huruf dan kata bahasa Arab. Ayo mulai misi \"${topic.title}\"!"
         SubjectKey.BAINA_YADAIK ->
             "Di $landmark, $friend berlatih percakapan bahasa Arab. Ayo mulai misi \"${topic.title}\"!"
+        SubjectKey.BJEPANG ->
+            "Di $landmark, $friend belajar sapaan dan kosakata bahasa Jepang dasar. Ayo mulai misi \"${topic.title}\"!"
     }
 }

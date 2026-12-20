@@ -1,0 +1,364 @@
+[
+  {
+    "id": "jpn-B-01-q01",
+    "skill_id": "jpn-B-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "mcq",
+    "prompt": "Huruf hiragana あ dibaca ...",
+    "audio_text": "Huruf hiragana pertama pada deret vokal dibaca",
+    "options": [
+      "a",
+      "i",
+      "u",
+      "o"
+    ],
+    "answer": "a",
+    "hint": "Huruf pertama dalam urutan vokal Jepang: a, i, u, e, o.",
+    "explanation": "あ dibaca a, contohnya pada kata あか (aka = merah).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-01-q02",
+    "skill_id": "jpn-B-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "mcq",
+    "prompt": "Huruf hiragana い dibaca ...",
+    "audio_text": "Huruf hiragana kedua pada deret vokal dibaca",
+    "options": [
+      "i",
+      "u",
+      "e",
+      "a"
+    ],
+    "answer": "i",
+    "hint": "Bentuknya seperti dua garis melengkung berhadapan.",
+    "explanation": "い dibaca i, contohnya pada kata いす (isu = kursi).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-01-q03",
+    "skill_id": "jpn-B-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "mcq",
+    "prompt": "Huruf hiragana う dibaca ...",
+    "audio_text": "Huruf hiragana ketiga pada deret vokal dibaca",
+    "options": [
+      "u",
+      "a",
+      "o",
+      "e"
+    ],
+    "answer": "u",
+    "hint": "Urutan vokal ketiga sesudah a dan i.",
+    "explanation": "う dibaca u, contohnya pada kata うえ (ue = atas).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-01-q04",
+    "skill_id": "jpn-B-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "mcq",
+    "prompt": "Huruf hiragana え dibaca ...",
+    "audio_text": "Huruf hiragana keempat pada deret vokal dibaca",
+    "options": [
+      "e",
+      "i",
+      "u",
+      "o"
+    ],
+    "answer": "e",
+    "hint": "Urutan keempat dalam deret a, i, u, e, o.",
+    "explanation": "え dibaca e, contohnya pada kata えんぴつ (enpitsu = pensil).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-01-q05",
+    "skill_id": "jpn-B-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "mcq",
+    "prompt": "Huruf hiragana お dibaca ...",
+    "audio_text": "Huruf hiragana kelima pada deret vokal dibaca",
+    "options": [
+      "o",
+      "a",
+      "e",
+      "u"
+    ],
+    "answer": "o",
+    "hint": "Memiliki satu titik kecil di sebelah kanan atas.",
+    "explanation": "お dibaca o, contohnya pada kata おはよう (ohayou = selamat pagi).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-01-q06",
+    "skill_id": "jpn-B-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "mcq",
+    "prompt": "Huruf hiragana か dibaca ...",
+    "audio_text": "Huruf hiragana pertama deret ka dibaca",
+    "options": [
+      "ka",
+      "ki",
+      "ku",
+      "ko"
+    ],
+    "answer": "ka",
+    "hint": "Huruf pertama pada deret ka, ki, ku, ke, ko.",
+    "explanation": "か dibaca ka, contohnya pada kata かばん (kaban = tas).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-01-q07",
+    "skill_id": "jpn-B-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "mcq",
+    "prompt": "Huruf hiragana き dibaca ...",
+    "audio_text": "Huruf hiragana kedua deret ka dibaca",
+    "options": [
+      "ki",
+      "ka",
+      "ke",
+      "ko"
+    ],
+    "answer": "ki",
+    "hint": "Bentuknya seperti dua palang melintang dan lengkungan di bawah.",
+    "explanation": "き dibaca ki, contohnya pada kata きいろ (kiiro = kuning).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-01-q08",
+    "skill_id": "jpn-B-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "mcq",
+    "prompt": "Huruf hiragana く dibaca ...",
+    "audio_text": "Huruf hiragana ketiga deret ka dibaca",
+    "options": [
+      "ku",
+      "ki",
+      "ka",
+      "ko"
+    ],
+    "answer": "ku",
+    "hint": "Bentuknya sederhana seperti tanda lebih kecil (<).",
+    "explanation": "く dibaca ku, contohnya pada kata くろ (kuro = hitam).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-01-q09",
+    "skill_id": "jpn-B-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "mcq",
+    "prompt": "Huruf hiragana け dibaca ...",
+    "audio_text": "Huruf hiragana keempat deret ka dibaca",
+    "options": [
+      "ke",
+      "ku",
+      "ki",
+      "ko"
+    ],
+    "answer": "ke",
+    "hint": "Urutan keempat dalam deret ka, ki, ku, ke, ko.",
+    "explanation": "け dibaca ke, contohnya pada kata けしごむ (keshigomu = penghapus).",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-01-q10",
+    "skill_id": "jpn-B-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "mcq",
+    "prompt": "Huruf hiragana こ dibaca ...",
+    "audio_text": "Huruf hiragana kelima deret ka dibaca",
+    "options": [
+      "ko",
+      "ka",
+      "ku",
+      "ke"
+    ],
+    "answer": "ko",
+    "hint": "Bentuknya dua garis lengkung atas dan bawah.",
+    "explanation": "こ dibaca ko, contohnya pada kata こんにちは (konnichiwa).",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-01-q11",
+    "skill_id": "jpn-B-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "mcq",
+    "prompt": "Kata hiragana あお dibaca dan berarti ...",
+    "audio_text": "Kata hiragana a diikuti o dibaca dan berarti",
+    "options": [
+      "ao (biru)",
+      "aka (merah)",
+      "ie (rumah)",
+      "ue (atas)"
+    ],
+    "answer": "ao (biru)",
+    "hint": "Gabungkan bunyi あ (a) + お (o).",
+    "explanation": "あお dibaca ao yang artinya warna biru.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-01-q12",
+    "skill_id": "jpn-B-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "mcq",
+    "prompt": "Kata hiragana いえ dibaca dan berarti ...",
+    "audio_text": "Kata hiragana i diikuti e dibaca dan berarti",
+    "options": [
+      "ie (rumah)",
+      "ike (kolam)",
+      "aki (musim gugur)",
+      "eki (stasiun)"
+    ],
+    "answer": "ie (rumah)",
+    "hint": "Gabungkan bunyi い (i) + え (e).",
+    "explanation": "いえ dibaca ie yang artinya rumah.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-01-q13",
+    "skill_id": "jpn-B-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "mcq",
+    "prompt": "Kata hiragana うえ dibaca dan berarti ...",
+    "audio_text": "Kata hiragana u diikuti e dibaca dan berarti",
+    "options": [
+      "ue (atas)",
+      "ao (biru)",
+      "ai (kasih sayang)",
+      "oka (bukit)"
+    ],
+    "answer": "ue (atas)",
+    "hint": "Gabungkan bunyi う (u) + え (e).",
+    "explanation": "うえ dibaca ue yang artinya bagian atas.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-01-q14",
+    "skill_id": "jpn-B-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "mcq",
+    "prompt": "Kata hiragana あか dibaca dan berarti ...",
+    "audio_text": "Kata hiragana a diikuti ka dibaca dan berarti",
+    "options": [
+      "aka (merah)",
+      "aki (musim gugur)",
+      "ao (biru)",
+      "ike (kolam)"
+    ],
+    "answer": "aka (merah)",
+    "hint": "Gabungkan bunyi あ (a) + か (ka).",
+    "explanation": "あか dibaca aka yang artinya warna merah.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-01-q15",
+    "skill_id": "jpn-B-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "mcq",
+    "prompt": "Kata hiragana えき dibaca dan berarti ...",
+    "audio_text": "Kata hiragana e diikuti ki dibaca dan berarti",
+    "options": [
+      "eki (stasiun)",
+      "ike (kolam)",
+      "koe (suara)",
+      "oka (bukit)"
+    ],
+    "answer": "eki (stasiun)",
+    "hint": "Gabungkan bunyi え (e) + き (ki).",
+    "explanation": "えき dibaca eki yang artinya stasiun kereta.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-01-q16",
+    "skill_id": "jpn-B-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "mcq",
+    "prompt": "Bagaimana cara menulis kata \"aki\" (musim gugur) dengan hiragana?",
+    "audio_text": "Bagaimana cara menulis kata aki yang artinya musim gugur dengan hiragana?",
+    "options": [
+      "あき",
+      "あか",
+      "いけ",
+      "えき"
+    ],
+    "answer": "あき",
+    "hint": "Pilih huruf あ (a) lalu き (ki).",
+    "explanation": "あき dibaca aki yang berarti musim gugur.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-01-q17",
+    "skill_id": "jpn-B-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "order",
+    "prompt": "Urutkan lima huruf vokal hiragana (a, i, u, e, o):",
+    "audio_text": "Urutkan lima huruf vokal hiragana dari a sampai o",
+    "options": [
+      "い (i)",
+      "う (u)",
+      "え (e)",
+      "お (o)",
+      "あ (a)"
+    ],
+    "answer": "あ (a),い (i),う (u),え (e),お (o)",
+    "hint": "Ikuti urutan vokal Jepang: a, i, u, e, o.",
+    "explanation": "Urutan deret vokal hiragana: あ, い, う, え, お.",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-B-01-q18",
+    "skill_id": "jpn-B-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "order",
+    "prompt": "Urutkan lima huruf hiragana deret ka (ka, ki, ku, ke, ko):",
+    "audio_text": "Urutkan lima huruf hiragana deret ka sampai ko",
+    "options": [
+      "き (ki)",
+      "く (ku)",
+      "け (ke)",
+      "こ (ko)",
+      "か (ka)"
+    ],
+    "answer": "か (ka),き (ki),く (ku),け (ke),こ (ko)",
+    "hint": "Sama seperti deret vokal: ka, ki, ku, ke, ko.",
+    "explanation": "Urutan deret ka: か, き, く, け, こ.",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-B-01-q19",
+    "skill_id": "jpn-B-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "match",
+    "prompt": "Pasangkan huruf hiragana berikut dengan cara bacanya!",
+    "audio_text": "Pasangkan huruf hiragana berikut dengan cara bacanya!",
+    "options": [
+      "あ=a",
+      "い=i",
+      "う=u",
+      "お=o"
+    ],
+    "answer": "あ=a|い=i|う=u|お=o",
+    "hint": "Ingat bentuk khas masing-masing vokal.",
+    "explanation": "Semua huruf vokal hiragana sudah cocok.",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-B-01-q20",
+    "skill_id": "jpn-B-01-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "match",
+    "prompt": "Pasangkan kata hiragana sederhana berikut dengan artinya!",
+    "audio_text": "Pasangkan kata hiragana sederhana berikut dengan artinya!",
+    "options": [
+      "あお (ao)=Biru",
+      "いえ (ie)=Rumah",
+      "うえ (ue)=Atas",
+      "えき (eki)=Stasiun"
+    ],
+    "answer": "あお (ao)=Biru|いえ (ie)=Rumah|うえ (ue)=Atas|えき (eki)=Stasiun",
+    "hint": "Baca setiap huruf satu per satu dari kiri ke kanan.",
+    "explanation": "Keempat kata hiragana dasar sudah berpasangan tepat.",
+    "difficulty": 3
+  }
+]

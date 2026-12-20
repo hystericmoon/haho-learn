@@ -311,5 +311,109 @@
     "hint": "Cocokkan bunyi dengan angka Indonesianya.",
     "explanation": "Semua pasangan angka 6, 7, 9, 10 tepat.",
     "difficulty": 2
+  },
+  {
+    "id": "aby-u02-q16",
+    "skill_id": "aby-u02-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"جَدَّةٌ\" dalam silsilah keluarga?",
+    "audio_text": "Apa arti kata jaddatun dalam silsilah keluarga?",
+    "audio_lang": "ar",
+    "audio_ar": "جَدَّةٌ",
+    "latin": "jaddatun",
+    "options": [
+      "Nenek",
+      "Kakek",
+      "Bibi",
+      "Paman"
+    ],
+    "answer": "Nenek",
+    "hint": "Pasangan perempuan dari kata جَدٌّ (kakek).",
+    "explanation": "جَدَّةٌ berarti nenek, sedangkan جَدٌّ berarti kakek.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u02-q17",
+    "skill_id": "aby-u02-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Bahasa Arab untuk \"paman (saudara laki-laki ayah)\" adalah ...",
+    "audio_text": "Bahasa Arab untuk paman saudara laki-laki ayah adalah",
+    "audio_lang": "ar",
+    "audio_ar": "عَمٌّ",
+    "latin": "'ammun",
+    "options": [
+      "عَمٌّ",
+      "عَمَّةٌ",
+      "أَخٌ",
+      "اِبْنٌ"
+    ],
+    "answer": "عَمٌّ",
+    "hint": "Bentuk laki-laki dari kata عَمَّةٌ (bibi).",
+    "explanation": "عَمٌّ berarti paman dari pihak ayah.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u02-q18",
+    "skill_id": "aby-u02-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Angka Arab untuk bilangan 8 adalah ...",
+    "audio_text": "Angka Arab untuk bilangan delapan adalah",
+    "audio_lang": "ar",
+    "audio_ar": "ثَمَانِيَةٌ",
+    "latin": "tsamaaniyatun",
+    "options": [
+      "ثَمَانِيَةٌ",
+      "سَبْعَةٌ",
+      "تِسْعَةٌ",
+      "سِتَّةٌ"
+    ],
+    "answer": "ثَمَانِيَةٌ",
+    "hint": "Letaknya tepat sesudah سَبْعَةٌ (tujuh).",
+    "explanation": "ثَمَانِيَةٌ artinya delapan.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u02-q19",
+    "skill_id": "aby-u02-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "order",
+    "prompt": "Susun kalimat \"Ini saudaraku laki-laki, Bilal\":",
+    "audio_text": "Susun kalimat Ini saudaraku laki-laki, Bilal",
+    "audio_lang": "ar",
+    "audio_ar": "هٰذَا ، أَخِيْ ، بِلَالٌ",
+    "latin": "haadzaa akhii Bilaalun",
+    "options": [
+      "أَخِيْ",
+      "بِلَالٌ",
+      "هٰذَا"
+    ],
+    "answer": "هٰذَا,أَخِيْ,بِلَالٌ",
+    "hint": "Awali dengan kata tunjuk هٰذَا.",
+    "explanation": "Susunan yang benar: هٰذَا أَخِيْ بِلَالٌ.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u02-q20",
+    "skill_id": "aby-u02-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kalimat \"هٰذِهِ صُوْرَةُ أُسْرَتِيْ\"?",
+    "audio_text": "Apa arti kalimat haadzihi shuuratu usratii?",
+    "audio_lang": "ar",
+    "audio_ar": "هٰذِهِ صُوْرَةُ أُسْرَتِيْ",
+    "latin": "haadzihi shuuratu usratii",
+    "options": [
+      "Ini foto keluargaku",
+      "Ini rumah keluargaku",
+      "Ini nama keluargaku",
+      "Ini teman keluargaku"
+    ],
+    "answer": "Ini foto keluargaku",
+    "hint": "صُوْرَةٌ berarti gambar atau foto, أُسْرَتِيْ berarti keluargaku.",
+    "explanation": "هٰذِهِ صُوْرَةُ أُسْرَتِيْ artinya Ini foto keluargaku.",
+    "difficulty": 3
   }
 ]

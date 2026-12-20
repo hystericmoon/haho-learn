@@ -311,5 +311,109 @@
     "hint": "Semua diawali سَـ (akan).",
     "explanation": "Keempat kata kerja rencana tepat.",
     "difficulty": 2
+  },
+  {
+    "id": "aby-u16-q16",
+    "skill_id": "aby-u16-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"اَلرِّحْلَةُ\" saat merencanakan hari libur?",
+    "audio_text": "Apa arti kata ar-rihlatu saat merencanakan hari libur?",
+    "audio_lang": "ar",
+    "audio_ar": "اَلرِّحْلَةُ",
+    "latin": "ar-rihlatu",
+    "options": [
+      "Wisata atau perjalanan rekreasi",
+      "Ujian sekolah",
+      "Tugas rumah",
+      "Rapat kelas"
+    ],
+    "answer": "Wisata atau perjalanan rekreasi",
+    "hint": "Sering dilakukan bersama keluarga atau teman sekolah saat liburan.",
+    "explanation": "اَلرِّحْلَةُ artinya perjalanan wisata atau tamasya.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u16-q17",
+    "skill_id": "aby-u16-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"سَأَشْتَرِي\" dalam rencana liburan?",
+    "audio_text": "Apa arti kata sa-asytarii dalam rencana liburan?",
+    "audio_lang": "ar",
+    "audio_ar": "سَأَشْتَرِي",
+    "latin": "sa-asytarii",
+    "options": [
+      "Saya akan membeli",
+      "Saya akan menjual",
+      "Saya akan tidur",
+      "Saya akan berlari"
+    ],
+    "answer": "Saya akan membeli",
+    "hint": "Awalan سَـ berarti akan, أَشْتَرِي berarti saya membeli.",
+    "explanation": "سَأَشْتَرِي artinya Saya akan membeli.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u16-q18",
+    "skill_id": "aby-u16-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"خَيْمَةٌ\" saat berkemah di alam terbuka?",
+    "audio_text": "Apa arti kata khaimatun saat berkemah di alam terbuka?",
+    "audio_lang": "ar",
+    "audio_ar": "خَيْمَةٌ",
+    "latin": "khaimatun",
+    "options": [
+      "Tenda",
+      "Perahu",
+      "Sepeda",
+      "Ransel"
+    ],
+    "answer": "Tenda",
+    "hint": "Satu akar kata dengan اَلْمُخَيَّمُ (perkemahan).",
+    "explanation": "خَيْمَةٌ artinya tenda untuk berkemah.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u16-q19",
+    "skill_id": "aby-u16-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kalimat \"سَنَسْتَمْتِعُ بِالْعُطْلَةِ\"?",
+    "audio_text": "Apa arti kalimat sanastamti'u bil 'uthlati?",
+    "audio_lang": "ar",
+    "audio_ar": "سَنَسْتَمْتِعُ بِالْعُطْلَةِ",
+    "latin": "sanastamti'u bil 'uthlati",
+    "options": [
+      "Kami akan menikmati liburan",
+      "Kami akan membatalkan liburan",
+      "Kami lupa hari liburan",
+      "Kami sedang bekerja keras"
+    ],
+    "answer": "Kami akan menikmati liburan",
+    "hint": "سَنَـ berarti kami akan, بِالْعُطْلَةِ berarti liburan.",
+    "explanation": "سَنَسْتَمْتِعُ بِالْعُطْلَةِ artinya Kami akan menikmati liburan.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u16-q20",
+    "skill_id": "aby-u16-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "order",
+    "prompt": "Susun kalimat \"Kami akan pergi ke gunung\":",
+    "audio_text": "Susun kalimat Kami akan pergi ke gunung",
+    "audio_lang": "ar",
+    "audio_ar": "سَنَذْهَبُ ، إِلَى ، الْجَبَلِ",
+    "latin": "sanadzhabu ilal jabali",
+    "options": [
+      "إِلَى",
+      "الْجَبَلِ",
+      "سَنَذْهَبُ"
+    ],
+    "answer": "سَنَذْهَبُ,إِلَى,الْجَبَلِ",
+    "hint": "Awali dengan kata kerja سَنَذْهَبُ (kami akan pergi).",
+    "explanation": "Susunan yang benar: سَنَذْهَبُ إِلَى الْجَبَلِ.",
+    "difficulty": 2
   }
 ]

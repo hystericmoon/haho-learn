@@ -1,0 +1,80 @@
+{
+  "subject": "bjepang",
+  "fase": "C",
+  "source": {
+    "cp": "Haho-Kurikulum-Jepang-SD",
+    "book": "Bahasa Jepang Dasar SD Fase C (Kelas 5 dan 6)"
+  },
+  "elements": [
+    {
+      "id": "jpn-C-perkenalan",
+      "name": "Perkenalan & Katakana Dasar",
+      "cp_text": "Menyusun kalimat perkenalan diri sederhana dan membaca kata serapan mudah dalam huruf katakana.",
+      "topics": [
+        {
+          "id": "jpn-C-01",
+          "title": "Perkenalan Diri (Jikoshoukai)",
+          "kelas": 5,
+          "order": 1,
+          "skills": [
+            {
+              "id": "jpn-C-01-s1",
+              "desc": "Memperkenalkan diri dengan kalimat sopan bahasa Jepang",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/jpn-C-01.json"
+        },
+        {
+          "id": "jpn-C-02",
+          "title": "Katakana Dasar (Kata Serapan)",
+          "kelas": 5,
+          "order": 2,
+          "skills": [
+            {
+              "id": "jpn-C-02-s1",
+              "desc": "Membaca kata serapan sehari-hari dalam huruf katakana",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/jpn-C-02.json"
+        }
+      ]
+    },
+    {
+      "id": "jpn-C-komunikasi",
+      "name": "Aktivitas Sekolah & Kalimat Tanya",
+      "cp_text": "Menggunakan kata kerja sopan aktivitas sekolah dan kalimat tanya sederhana dalam percakapan sehari-hari.",
+      "topics": [
+        {
+          "id": "jpn-C-03",
+          "title": "Kata Kerja & Aktivitas Sekolah",
+          "kelas": 6,
+          "order": 3,
+          "skills": [
+            {
+              "id": "jpn-C-03-s1",
+              "desc": "Mengenal kata kerja bentuk sopan untuk kegiatan belajar",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/jpn-C-03.json"
+        },
+        {
+          "id": "jpn-C-04",
+          "title": "Ungkapan Sopan & Kalimat Tanya",
+          "kelas": 6,
+          "order": 4,
+          "skills": [
+            {
+              "id": "jpn-C-04-s1",
+              "desc": "Menggunakan kalimat tanya sederhana dan respons sopan",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/jpn-C-04.json"
+        }
+      ]
+    }
+  ]
+}

@@ -498,6 +498,8 @@ internal fun HahoAppContent(
                     onTogglePaiApproved = viewModel::togglePaiParentApproved,
                     onToggleArabic = viewModel::setArabicEnabled,
                     onToggleBainaYadaik = viewModel::setBainaYadaikEnabled,
+                    onToggleJapanese = viewModel::setJapaneseEnabled,
+                    onSelectSessionSize = viewModel::setSessionSize,
                     onSelectSchoolType = viewModel::setSchoolType,
                     onToggleAutoUpdate = viewModel::toggleAutoUpdate,
                     onSaveUpdateManifestUrl = viewModel::saveUpdateManifestUrl,

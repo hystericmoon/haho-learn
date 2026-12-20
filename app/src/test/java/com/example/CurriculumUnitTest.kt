@@ -290,10 +290,18 @@ class CurriculumUnitTest {
                         )
                         proceduralTopicsVerified++
                     } else if (topic.id != "mat-A-geo-01") {
-                        // Bundled-only topic: big bank, 10 per session, no repeated prompts.
+                        // Bundled-only topic: big bank, default session size, no repeated prompts.
                         assertTrue("Bundled-only ${topic.id} needs >= 30 items, has ${bundled.size}", bundled.size >= 30)
-                        assertEquals("Session size for ${topic.id}", 10, run1.size)
-                        assertEquals("Session size for ${topic.id}", 10, run2.size)
+                        assertEquals(
+                            "Session size for ${topic.id}",
+                            com.example.data.DynamicQuestionEngine.DEFAULT_SESSION_SIZE,
+                            run1.size
+                        )
+                        assertEquals(
+                            "Session size for ${topic.id}",
+                            com.example.data.DynamicQuestionEngine.DEFAULT_SESSION_SIZE,
+                            run2.size
+                        )
                         assertEquals("Duplicate prompts in ${topic.id}", bundled.size, bundled.map { it.prompt }.distinct().size)
                     }
                 }
@@ -355,8 +363,9 @@ class CurriculumUnitTest {
                                         assertEquals(item.options.toSet(), item.answer.split("|").map { it.trim() }.toSet())
                                     }
                                 }
-                                if (bundled.size > 10 && r1.all { !it.id.startsWith("dyn-") }) {
-                                    assertEquals("Session size for ${topic.id}", 10, r1.size)
+                                val defaultSize = com.example.data.DynamicQuestionEngine.DEFAULT_SESSION_SIZE
+                                if (bundled.size > defaultSize && r1.all { !it.id.startsWith("dyn-") }) {
+                                    assertEquals("Session size for ${topic.id}", defaultSize, r1.size)
                                 }
                                 verifiedDrillTopics++
                             }
@@ -413,18 +422,31 @@ class CurriculumUnitTest {
     }
 
     @Test
-    fun `capSessionSize picks 10 spread across difficulty tiers`() {
+    fun `capSessionSize picks configurable count spread across difficulty tiers`() {
         fun mk(i: Int, d: Int) = PracticeItem("i$i", "s", "c", "input", "p$i", "a", emptyList(), "1", "h", "e", d)
         val bank = (1..16).map { mk(it, 1) } + (17..32).map { mk(it, 2) } + (33..40).map { mk(it, 3) }
-        val picked = com.example.data.DynamicQuestionEngine.capSessionSize(bank, kotlin.random.Random(5))
-        assertEquals(10, picked.size)
-        assertEquals(4, picked.count { it.difficulty == 1 })
-        assertEquals(4, picked.count { it.difficulty == 2 })
-        assertEquals(2, picked.count { it.difficulty == 3 })
+        val pickedDefault = com.example.data.DynamicQuestionEngine.capSessionSize(bank, kotlin.random.Random(5))
+        assertEquals(15, pickedDefault.size)
+        assertEquals(6, pickedDefault.count { it.difficulty == 1 })
+        assertEquals(6, pickedDefault.count { it.difficulty == 2 })
+        assertEquals(3, pickedDefault.count { it.difficulty == 3 })
+
+        val picked10 = com.example.data.DynamicQuestionEngine.capSessionSize(bank, kotlin.random.Random(5), sessionSize = 10)
+        assertEquals(10, picked10.size)
+        assertEquals(4, picked10.count { it.difficulty == 1 })
+        assertEquals(4, picked10.count { it.difficulty == 2 })
+        assertEquals(2, picked10.count { it.difficulty == 3 })
+
+        val picked20 = com.example.data.DynamicQuestionEngine.capSessionSize(bank, kotlin.random.Random(5), sessionSize = 20)
+        assertEquals(20, picked20.size)
+        assertEquals(8, picked20.count { it.difficulty == 1 })
+        assertEquals(8, picked20.count { it.difficulty == 2 })
+        assertEquals(4, picked20.count { it.difficulty == 3 })
+
         val skewed = (1..30).map { mk(it, 1) } + (31..32).map { mk(it, 3) }
         val p2 = com.example.data.DynamicQuestionEngine.capSessionSize(skewed, kotlin.random.Random(5))
-        assertEquals(10, p2.size)
-        assertEquals(10, p2.map { it.id }.distinct().size)
+        assertEquals(15, p2.size)
+        assertEquals(15, p2.map { it.id }.distinct().size)
         assertEquals(5, com.example.data.DynamicQuestionEngine.capSessionSize(bank.take(5), kotlin.random.Random(1)).size)
     }
 

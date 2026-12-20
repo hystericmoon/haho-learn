@@ -1,0 +1,364 @@
+[
+  {
+    "id": "jpn-B-02-q01",
+    "skill_id": "jpn-B-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "mcq",
+    "prompt": "Huruf hiragana さ dibaca ...",
+    "audio_text": "Huruf hiragana pertama deret sa dibaca",
+    "options": [
+      "sa",
+      "shi",
+      "su",
+      "so"
+    ],
+    "answer": "sa",
+    "hint": "Mirip huruf き (ki), tetapi hanya memiliki satu garis melintang.",
+    "explanation": "さ dibaca sa, contohnya pada kata さようなら (sayounara).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-02-q02",
+    "skill_id": "jpn-B-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "mcq",
+    "prompt": "Huruf hiragana し dibaca ...",
+    "audio_text": "Huruf hiragana kedua deret sa dibaca",
+    "options": [
+      "shi",
+      "sa",
+      "su",
+      "se"
+    ],
+    "answer": "shi",
+    "hint": "Bentuknya melengkung panjang seperti pegangan payung terbalik.",
+    "explanation": "し dibaca shi (bukan si), contohnya しろ (shiro = putih).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-02-q03",
+    "skill_id": "jpn-B-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "mcq",
+    "prompt": "Huruf hiragana す dibaca ...",
+    "audio_text": "Huruf hiragana ketiga deret sa dibaca",
+    "options": [
+      "su",
+      "se",
+      "so",
+      "sa"
+    ],
+    "answer": "su",
+    "hint": "Memiliki lingkaran kecil di tengah lalu turun ke bawah.",
+    "explanation": "す dibaca su, contohnya すみません (sumimasen).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-02-q04",
+    "skill_id": "jpn-B-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "mcq",
+    "prompt": "Huruf hiragana せ dibaca ...",
+    "audio_text": "Huruf hiragana keempat deret sa dibaca",
+    "options": [
+      "se",
+      "su",
+      "so",
+      "shi"
+    ],
+    "answer": "se",
+    "hint": "Huruf awal pada kata せんせい (sensei = guru).",
+    "explanation": "せ dibaca se, contohnya せんせい (sensei = guru).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-02-q05",
+    "skill_id": "jpn-B-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "mcq",
+    "prompt": "Huruf hiragana そ dibaca ...",
+    "audio_text": "Huruf hiragana kelima deret sa dibaca",
+    "options": [
+      "so",
+      "sa",
+      "se",
+      "su"
+    ],
+    "answer": "so",
+    "hint": "Urutan terakhir pada deret sa, shi, su, se, so.",
+    "explanation": "そ dibaca so, contohnya そと (soto = luar).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-02-q06",
+    "skill_id": "jpn-B-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "mcq",
+    "prompt": "Huruf hiragana た dibaca ...",
+    "audio_text": "Huruf hiragana pertama deret ta dibaca",
+    "options": [
+      "ta",
+      "chi",
+      "tsu",
+      "to"
+    ],
+    "answer": "ta",
+    "hint": "Sisi kirinya seperti tanda tambah (+), sisi kanannya seperti こ.",
+    "explanation": "た dibaca ta, contohnya ただいま (tadaima).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-02-q07",
+    "skill_id": "jpn-B-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "mcq",
+    "prompt": "Huruf hiragana ち dibaca ...",
+    "audio_text": "Huruf hiragana kedua deret ta dibaca",
+    "options": [
+      "chi",
+      "ta",
+      "tsu",
+      "te"
+    ],
+    "answer": "chi",
+    "hint": "Bentuknya mirip angka 5, dibaca chi.",
+    "explanation": "ち dibaca chi, contohnya いち (ichi = satu).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-02-q08",
+    "skill_id": "jpn-B-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "mcq",
+    "prompt": "Huruf hiragana つ dibaca ...",
+    "audio_text": "Huruf hiragana ketiga deret ta dibaca",
+    "options": [
+      "tsu",
+      "te",
+      "to",
+      "chi"
+    ],
+    "answer": "tsu",
+    "hint": "Bentuknya satu lengkungan lebar ke kanan lalu ke kiri.",
+    "explanation": "つ dibaca tsu, contohnya つくえ (tsukue = meja).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-02-q09",
+    "skill_id": "jpn-B-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "mcq",
+    "prompt": "Huruf hiragana て dibaca ...",
+    "audio_text": "Huruf hiragana keempat deret ta dibaca",
+    "options": [
+      "te",
+      "to",
+      "ta",
+      "tsu"
+    ],
+    "answer": "te",
+    "hint": "Juga berarti tangan dalam bahasa Jepang.",
+    "explanation": "て dibaca te, artinya tangan.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-02-q10",
+    "skill_id": "jpn-B-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "mcq",
+    "prompt": "Huruf hiragana と dibaca ...",
+    "audio_text": "Huruf hiragana kelima deret ta dibaca",
+    "options": [
+      "to",
+      "te",
+      "ta",
+      "chi"
+    ],
+    "answer": "to",
+    "hint": "Dipakai sebagai kata hubung yang berarti dan.",
+    "explanation": "と dibaca to, contohnya とけい (tokei = jam).",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-02-q11",
+    "skill_id": "jpn-B-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "mcq",
+    "prompt": "Kata hiragana かさ dibaca dan berarti ...",
+    "audio_text": "Kata hiragana ka diikuti sa dibaca dan berarti",
+    "options": [
+      "kasa (payung)",
+      "asa (pagi)",
+      "soto (luar)",
+      "kutsu (sepatu)"
+    ],
+    "answer": "kasa (payung)",
+    "hint": "Gabungkan bunyi か (ka) + さ (sa).",
+    "explanation": "かさ dibaca kasa yang artinya payung.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-02-q12",
+    "skill_id": "jpn-B-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "mcq",
+    "prompt": "Kata hiragana あさ dibaca dan berarti ...",
+    "audio_text": "Kata hiragana a diikuti sa dibaca dan berarti",
+    "options": [
+      "asa (pagi)",
+      "aka (merah)",
+      "shio (garam)",
+      "soto (luar)"
+    ],
+    "answer": "asa (pagi)",
+    "hint": "Gabungkan bunyi あ (a) + さ (sa).",
+    "explanation": "あさ dibaca asa yang artinya pagi hari.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-02-q13",
+    "skill_id": "jpn-B-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "mcq",
+    "prompt": "Kata hiragana そと dibaca dan berarti ...",
+    "audio_text": "Kata hiragana so diikuti to dibaca dan berarti",
+    "options": [
+      "soto (bagian luar)",
+      "kasa (payung)",
+      "tsuki (bulan)",
+      "shio (garam)"
+    ],
+    "answer": "soto (bagian luar)",
+    "hint": "Gabungkan bunyi そ (so) + と (to).",
+    "explanation": "そと dibaca soto yang artinya bagian luar.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-02-q14",
+    "skill_id": "jpn-B-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "mcq",
+    "prompt": "Kata hiragana つき dibaca dan berarti ...",
+    "audio_text": "Kata hiragana tsu diikuti ki dibaca dan berarti",
+    "options": [
+      "tsuki (bulan)",
+      "kutsu (sepatu)",
+      "tokei (jam)",
+      "kasa (payung)"
+    ],
+    "answer": "tsuki (bulan)",
+    "hint": "Gabungkan bunyi つ (tsu) + き (ki).",
+    "explanation": "つき dibaca tsuki yang artinya bulan di langit malam.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-02-q15",
+    "skill_id": "jpn-B-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "mcq",
+    "prompt": "Kata hiragana くつ dibaca dan berarti ...",
+    "audio_text": "Kata hiragana ku diikuti tsu dibaca dan berarti",
+    "options": [
+      "kutsu (sepatu)",
+      "kasa (payung)",
+      "tsuki (bulan)",
+      "asa (pagi)"
+    ],
+    "answer": "kutsu (sepatu)",
+    "hint": "Gabungkan bunyi く (ku) + つ (tsu).",
+    "explanation": "くつ dibaca kutsu yang artinya sepatu.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-02-q16",
+    "skill_id": "jpn-B-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "mcq",
+    "prompt": "Kata hiragana しお dibaca dan berarti ...",
+    "audio_text": "Kata hiragana shi diikuti o dibaca dan berarti",
+    "options": [
+      "shio (garam)",
+      "soto (luar)",
+      "kasa (payung)",
+      "tokei (jam)"
+    ],
+    "answer": "shio (garam)",
+    "hint": "Gabungkan bunyi し (shi) + お (o).",
+    "explanation": "しお dibaca shio yang artinya garam dapur.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-02-q17",
+    "skill_id": "jpn-B-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "order",
+    "prompt": "Urutkan lima huruf hiragana deret sa (sa, shi, su, se, so):",
+    "audio_text": "Urutkan lima huruf hiragana deret sa sampai so",
+    "options": [
+      "し (shi)",
+      "す (su)",
+      "せ (se)",
+      "そ (so)",
+      "さ (sa)"
+    ],
+    "answer": "さ (sa),し (shi),す (su),せ (se),そ (so)",
+    "hint": "Ingat urutan vokal a, i, u, e, o pada deret sa.",
+    "explanation": "Urutan deret sa: さ, し, す, せ, そ.",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-B-02-q18",
+    "skill_id": "jpn-B-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "order",
+    "prompt": "Urutkan lima huruf hiragana deret ta (ta, chi, tsu, te, to):",
+    "audio_text": "Urutkan lima huruf hiragana deret ta sampai to",
+    "options": [
+      "ち (chi)",
+      "つ (tsu)",
+      "て (te)",
+      "と (to)",
+      "た (ta)"
+    ],
+    "answer": "た (ta),ち (chi),つ (tsu),て (te),と (to)",
+    "hint": "Perhatikan bunyi spesial chi dan tsu di tengah.",
+    "explanation": "Urutan deret ta: た, ち, つ, て, と.",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-B-02-q19",
+    "skill_id": "jpn-B-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "match",
+    "prompt": "Pasangkan huruf hiragana berikut dengan cara bacanya!",
+    "audio_text": "Pasangkan huruf hiragana berikut dengan cara bacanya!",
+    "options": [
+      "し=shi",
+      "す=su",
+      "ち=chi",
+      "つ=tsu"
+    ],
+    "answer": "し=shi|す=su|ち=chi|つ=tsu",
+    "hint": "Keempat huruf ini punya bunyi unik dalam bahasa Jepang.",
+    "explanation": "Pasangan bacaan shi, su, chi, tsu sudah benar.",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-B-02-q20",
+    "skill_id": "jpn-B-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-hiragana",
+    "type": "match",
+    "prompt": "Pasangkan kata hiragana berikut dengan artinya!",
+    "audio_text": "Pasangkan kata hiragana berikut dengan artinya!",
+    "options": [
+      "かさ (kasa)=Payung",
+      "くつ (kutsu)=Sepatu",
+      "つき (tsuki)=Bulan",
+      "あさ (asa)=Pagi"
+    ],
+    "answer": "かさ (kasa)=Payung|くつ (kutsu)=Sepatu|つき (tsuki)=Bulan|あさ (asa)=Pagi",
+    "hint": "Eja dua huruf hiragana lalu cocokan maknanya.",
+    "explanation": "Keempat kosakata hiragana sudah tepat.",
+    "difficulty": 3
+  }
+]

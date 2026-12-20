@@ -1,0 +1,362 @@
+[
+  {
+    "id": "jpn-C-04-q01",
+    "skill_id": "jpn-C-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "mcq",
+    "prompt": "Partikel di akhir kalimat bahasa Jepang yang mengubah pernyataan menjadi pertanyaan adalah ...",
+    "audio_text": "Partikel di akhir kalimat bahasa Jepang yang mengubah pernyataan menjadi pertanyaan adalah",
+    "options": [
+      "か (ka)",
+      "は (wa)",
+      "の (no)",
+      "と (to)"
+    ],
+    "answer": "か (ka)",
+    "hint": "Contohnya: なん です か (nan desu ka = apa ini?).",
+    "explanation": "Partikel か (ka) di akhir kalimat berfungsi seperti tanda tanya.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-C-04-q02",
+    "skill_id": "jpn-C-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "mcq",
+    "prompt": "Apa arti pertanyaan これ は なん ですか (kore wa nan desu ka)?",
+    "audio_text": "Apa arti pertanyaan kore wa nan desu ka?",
+    "options": [
+      "Apakah ini?",
+      "Di manakah ini?",
+      "Siapakah ini?",
+      "Berapakah harganya?"
+    ],
+    "answer": "Apakah ini?",
+    "hint": "これ (kore) berarti ini, なん (nan) berarti apa.",
+    "explanation": "これ は なん ですか artinya Apakah benda ini?",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-C-04-q03",
+    "skill_id": "jpn-C-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "mcq",
+    "prompt": "Kata tanya yang berarti \"di mana\" dalam bahasa Jepang adalah ...",
+    "audio_text": "Kata tanya untuk menanyakan tempat dalam bahasa Jepang adalah",
+    "options": [
+      "どこ (doko)",
+      "なん (nan)",
+      "だれ (dare)",
+      "いつ (itsu)"
+    ],
+    "answer": "どこ (doko)",
+    "hint": "Contohnya: トイレ は どこ ですか (di mana toilet?).",
+    "explanation": "どこ (doko) adalah kata tanya untuk menanyakan tempat atau lokasi.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-C-04-q04",
+    "skill_id": "jpn-C-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "mcq",
+    "prompt": "Apa arti pertanyaan としょかん は どこ ですか (toshokan wa doko desu ka)?",
+    "audio_text": "Apa arti pertanyaan toshokan wa doko desu ka?",
+    "options": [
+      "Di mana perpustakaan?",
+      "Kapan perpustakaan buka?",
+      "Apakah itu perpustakaan?",
+      "Siapa di perpustakaan?"
+    ],
+    "answer": "Di mana perpustakaan?",
+    "hint": "としょかん berarti perpustakaan, どこ dipakai untuk menanyakan lokasi.",
+    "explanation": "としょかん は どこ ですか artinya Di manakah perpustakaan?",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-C-04-q05",
+    "skill_id": "jpn-C-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "mcq",
+    "prompt": "Apa arti kata tunjuk これ (kore)?",
+    "audio_text": "Apa arti kata tunjuk kore?",
+    "options": [
+      "Ini (dekat pembicara)",
+      "Itu (dekat lawan bicara)",
+      "Itu (jauh dari keduanya)",
+      "Di sini"
+    ],
+    "answer": "Ini (dekat pembicara)",
+    "hint": "Pasangan kata tunjuk benda: kore, sore, are.",
+    "explanation": "これ (kore) artinya ini untuk benda yang dekat dengan kita.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-C-04-q06",
+    "skill_id": "jpn-C-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "mcq",
+    "prompt": "Apa arti kata tunjuk それ (sore)?",
+    "audio_text": "Apa arti kata tunjuk sore?",
+    "options": [
+      "Itu (dekat lawan bicara)",
+      "Ini (dekat pembicara)",
+      "Di mana",
+      "Berapa"
+    ],
+    "answer": "Itu (dekat lawan bicara)",
+    "hint": "Digunakan untuk menunjuk benda di dekat teman bicara.",
+    "explanation": "それ (sore) artinya itu (dekat dengan lawan bicara).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-C-04-q07",
+    "skill_id": "jpn-C-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "mcq",
+    "prompt": "Apa arti jawaban はい、そう です (hai, sou desu)?",
+    "audio_text": "Apa arti jawaban hai, sou desu?",
+    "options": [
+      "Ya, benar begitu",
+      "Tidak, bukan begitu",
+      "Tunggu sebentar",
+      "Terima kasih"
+    ],
+    "answer": "Ya, benar begitu",
+    "hint": "はい (hai) artinya ya.",
+    "explanation": "はい、そう です artinya Ya, benar.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-C-04-q08",
+    "skill_id": "jpn-C-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "mcq",
+    "prompt": "Apa arti ungkapan おねがいします (onegaishimasu) saat meminta bantuan?",
+    "audio_text": "Apa arti ungkapan onegaishimasu saat meminta bantuan?",
+    "options": [
+      "Tolong / mohon bantuannya",
+      "Maaf saya terlambat",
+      "Sampai jumpa lagi",
+      "Saya sudah mengerti"
+    ],
+    "answer": "Tolong / mohon bantuannya",
+    "hint": "Ungkapan permintaan yang sangat santun dalam bahasa Jepang.",
+    "explanation": "おねがいします (onegaishimasu) artinya tolong atau mohon dengan hormat.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-C-04-q09",
+    "skill_id": "jpn-C-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "mcq",
+    "prompt": "Kata tanya untuk menanyakan \"Siapa?\" adalah ...",
+    "audio_text": "Kata tanya untuk menanyakan Siapa adalah",
+    "options": [
+      "だれ (dare)",
+      "どこ (doko)",
+      "いつ (itsu)",
+      "いくら (ikura)"
+    ],
+    "answer": "だれ (dare)",
+    "hint": "Bentuk yang lebih sopan adalah どなた (donata).",
+    "explanation": "だれ (dare) artinya siapa.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-C-04-q10",
+    "skill_id": "jpn-C-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "mcq",
+    "prompt": "Kata tanya untuk menanyakan harga (\"Berapa harganya?\") adalah ...",
+    "audio_text": "Kata tanya untuk menanyakan harga adalah",
+    "options": [
+      "いくら ですか (ikura desu ka)",
+      "どこ ですか (doko desu ka)",
+      "いつ ですか (itsu desu ka)",
+      "だれ ですか (dare desu ka)"
+    ],
+    "answer": "いくら ですか (ikura desu ka)",
+    "hint": "Dipakai saat membeli alat tulis atau makanan di toko.",
+    "explanation": "いくら ですか (ikura desu ka) artinya Berapa harganya?",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-C-04-q11",
+    "skill_id": "jpn-C-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "mcq",
+    "prompt": "Apa arti kata tunjuk あれ (are)?",
+    "audio_text": "Apa arti kata tunjuk are?",
+    "options": [
+      "Itu (jauh dari keduanya)",
+      "Ini (dekat saya)",
+      "Itu (dekat kamu)",
+      "Di sini"
+    ],
+    "answer": "Itu (jauh dari keduanya)",
+    "hint": "Digunakan untuk menunjuk benda yang letaknya jauh.",
+    "explanation": "あれ (are) artinya itu untuk benda yang jauh dari pembicara dan lawan bicara.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-C-04-q12",
+    "skill_id": "jpn-C-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "mcq",
+    "prompt": "Jika guru menjelaskan lalu kamu sudah paham, ucapkan ...",
+    "audio_text": "Jika guru menjelaskan lalu kamu sudah paham, ucapkan",
+    "options": [
+      "わかりました (wakarimashita)",
+      "ちがいます (chigaimasu)",
+      "すみません (sumimasen)",
+      "おやすみ (oyasumi)"
+    ],
+    "answer": "わかりました (wakarimashita)",
+    "hint": "Berasal dari kata kerja wakaru (mengerti).",
+    "explanation": "わかりました (wakarimashita) artinya Saya sudah mengerti.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-C-04-q13",
+    "skill_id": "jpn-C-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "mcq",
+    "prompt": "Apa arti ungkapan sopan ちょっと まって ください (chotto matte kudasai)?",
+    "audio_text": "Apa arti ungkapan sopan chotto matte kudasai?",
+    "options": [
+      "Tolong tunggu sebentar",
+      "Tolong ulangi sekali lagi",
+      "Silakan duduk dulu",
+      "Terima kasih banyak"
+    ],
+    "answer": "Tolong tunggu sebentar",
+    "hint": "ちょっと (chotto) berarti sebentar, まって (matte) berarti tunggu.",
+    "explanation": "ちょっと まって ください artinya Tolong tunggu sebentar.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-C-04-q14",
+    "skill_id": "jpn-C-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "mcq",
+    "prompt": "Jika kamu belum mendengar jelas dan ingin meminta guru mengulang, ucapkan ...",
+    "audio_text": "Jika kamu belum mendengar jelas dan ingin meminta guru mengulang, ucapkan",
+    "options": [
+      "もう いちど おねがいします (mou ichido onegaishimasu)",
+      "はい、そう です (hai, sou desu)",
+      "いってきます (ittekimasu)",
+      "ごちそうさま (gochisousama)"
+    ],
+    "answer": "もう いちど おねがいします (mou ichido onegaishimasu)",
+    "hint": "もう いちど (mou ichido) berarti sekali lagi.",
+    "explanation": "もう いちど おねがいします artinya Mohon ulangi sekali lagi.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-C-04-q15",
+    "skill_id": "jpn-C-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "mcq",
+    "prompt": "Apa arti jawaban いいえ、ちがいます (iie, chigaimasu)?",
+    "audio_text": "Apa arti jawaban iie, chigaimasu?",
+    "options": [
+      "Tidak, bukan begitu",
+      "Ya, betul sekali",
+      "Silakan masuk",
+      "Sama-sama"
+    ],
+    "answer": "Tidak, bukan begitu",
+    "hint": "いいえ (iie) artinya tidak.",
+    "explanation": "いいえ、ちがいます artinya Tidak, bukan itu / keliru.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-C-04-q16",
+    "skill_id": "jpn-C-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "mcq",
+    "prompt": "Kata tanya いつ (itsu) digunakan untuk menanyakan ...",
+    "audio_text": "Kata tanya itsu digunakan untuk menanyakan",
+    "options": [
+      "Waktu (Kapan)",
+      "Tempat (Di mana)",
+      "Orang (Siapa)",
+      "Harga (Berapa)"
+    ],
+    "answer": "Waktu (Kapan)",
+    "hint": "Contohnya: テスト は いつ ですか (Kapan ujian?).",
+    "explanation": "いつ (itsu) artinya kapan.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-C-04-q17",
+    "skill_id": "jpn-C-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "order",
+    "prompt": "Susun kalimat tanya \"Apakah ini?\" dalam bahasa Jepang:",
+    "audio_text": "Susun kalimat tanya Apakah ini dalam bahasa Jepang",
+    "options": [
+      "は (wa)",
+      "なん (nan)",
+      "ですか (desu ka)",
+      "これ (kore)"
+    ],
+    "answer": "これ (kore),は (wa),なん (nan),ですか (desu ka)",
+    "hint": "Awali dengan これ (ini) + は (wa), lalu なん ですか.",
+    "explanation": "Susunan yang benar: これ は なん ですか (kore wa nan desu ka).",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-C-04-q18",
+    "skill_id": "jpn-C-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "order",
+    "prompt": "Susun kalimat tanya \"Di manakah kelas?\":",
+    "audio_text": "Susun kalimat tanya Di manakah kelas?",
+    "options": [
+      "は (wa)",
+      "どこ (doko)",
+      "ですか (desu ka)",
+      "きょうしつ (kyoushitsu)"
+    ],
+    "answer": "きょうしつ (kyoushitsu),は (wa),どこ (doko),ですか (desu ka)",
+    "hint": "Subjek tempat dulu (きょうしつ), lalu は, lalu どこ ですか.",
+    "explanation": "Susunan yang benar: きょうしつ は どこ ですか.",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-C-04-q19",
+    "skill_id": "jpn-C-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "match",
+    "prompt": "Pasangkan kata tanya bahasa Jepang berikut dengan artinya!",
+    "audio_text": "Pasangkan kata tanya bahasa Jepang berikut dengan artinya!",
+    "options": [
+      "なん (nan)=Apa",
+      "どこ (doko)=Di mana",
+      "だれ (dare)=Siapa",
+      "いつ (itsu)=Kapan"
+    ],
+    "answer": "なん (nan)=Apa|どこ (doko)=Di mana|だれ (dare)=Siapa|いつ (itsu)=Kapan",
+    "hint": "Nan (apa), doko (lokasi), dare (siapa), itsu (kapan).",
+    "explanation": "Keempat kata tanya dasar sudah cocok.",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-C-04-q20",
+    "skill_id": "jpn-C-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-komunikasi",
+    "type": "match",
+    "prompt": "Pasangkan ungkapan sopan kelas berikut dengan artinya!",
+    "audio_text": "Pasangkan ungkapan sopan kelas berikut dengan artinya!",
+    "options": [
+      "おねがいします (onegaishimasu)=Tolong",
+      "わかりました (wakarimashita)=Saya mengerti",
+      "はい、そうです (hai, sou desu)=Ya, benar",
+      "いいえ、ちがいます (iie, chigaimasu)=Tidak, bukan"
+    ],
+    "answer": "おねがいします (onegaishimasu)=Tolong|わかりました (wakarimashita)=Saya mengerti|はい、そうです (hai, sou desu)=Ya, benar|いいえ、ちがいます (iie, chigaimasu)=Tidak, bukan",
+    "hint": "Ungkapan sopan ini sangat berguna saat belajar bersama guru.",
+    "explanation": "Semua pasangan ungkapan sopan sudah tepat.",
+    "difficulty": 3
+  }
+]

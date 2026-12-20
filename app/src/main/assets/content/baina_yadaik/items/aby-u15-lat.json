@@ -311,5 +311,109 @@
     "hint": "Kosakata penting saat ke dokter.",
     "explanation": "Keempat kata kesehatan tepat.",
     "difficulty": 2
+  },
+  {
+    "id": "aby-u15-q16",
+    "skill_id": "aby-u15-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"حَلْقٌ\" dalam kalimat \"أَشْعُرُ بِأَلَمٍ فِي الْحَلْقِ\"?",
+    "audio_text": "Apa arti kata halqun dalam kalimat asy'uru bi-alamin fil halqi?",
+    "audio_lang": "ar",
+    "audio_ar": "اَلْحَلْقُ",
+    "latin": "al-halqu",
+    "options": [
+      "Tenggorokan",
+      "Telapak tangan",
+      "Lutut kaki",
+      "Punggung"
+    ],
+    "answer": "Tenggorokan",
+    "hint": "Bagian dalam leher yang terasa perih saat radang.",
+    "explanation": "اَلْحَلْقُ artinya tenggorokan.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u15-q17",
+    "skill_id": "aby-u15-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"أُذُنٌ\" pada anggota tubuh manusia?",
+    "audio_text": "Apa arti kata udzunun pada anggota tubuh manusia?",
+    "audio_lang": "ar",
+    "audio_ar": "أُذُنٌ",
+    "latin": "udzunun",
+    "options": [
+      "Telinga",
+      "Hidung",
+      "Bahu",
+      "Jari"
+    ],
+    "answer": "Telinga",
+    "hint": "Indra yang digunakan untuk mendengar.",
+    "explanation": "أُذُنٌ artinya telinga.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u15-q18",
+    "skill_id": "aby-u15-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"سُعَالٌ\" sebagai gejala sakit?",
+    "audio_text": "Apa arti kata su'aalun sebagai gejala sakit?",
+    "audio_lang": "ar",
+    "audio_ar": "سُعَالٌ",
+    "latin": "su'aalun",
+    "options": [
+      "Batuk",
+      "Pingsan",
+      "Luka kecil",
+      "Mual"
+    ],
+    "answer": "Batuk",
+    "hint": "Sering menyertai pilek dan sakit tenggorokan.",
+    "explanation": "سُعَالٌ artinya batuk.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u15-q19",
+    "skill_id": "aby-u15-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"وَقْتُ الْمَوْعِدِ\" saat berkunjung ke dokter?",
+    "audio_text": "Apa arti kata waqtul mau'idi saat berkunjung ke dokter?",
+    "audio_lang": "ar",
+    "audio_ar": "مَوْعِدٌ",
+    "latin": "mau'idun",
+    "options": [
+      "Jadwal janji periksa",
+      "Resep obat",
+      "Kamar inap",
+      "Mobil ambulans"
+    ],
+    "answer": "Jadwal janji periksa",
+    "hint": "مَوْعِدٌ berarti janji temu pada waktu tertentu.",
+    "explanation": "مَوْعِدٌ artinya janji temu atau jadwal periksa dokter.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u15-q20",
+    "skill_id": "aby-u15-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "order",
+    "prompt": "Susun kalimat \"Saya pergi ke dokter\":",
+    "audio_text": "Susun kalimat Saya pergi ke dokter",
+    "audio_lang": "ar",
+    "audio_ar": "أَذْهَبُ ، إِلَى ، الطَّبِيْبِ",
+    "latin": "adzhabu ilath-thabiibi",
+    "options": [
+      "إِلَى",
+      "الطَّبِيْبِ",
+      "أَذْهَبُ"
+    ],
+    "answer": "أَذْهَبُ,إِلَى,الطَّبِيْبِ",
+    "hint": "Awali dengan kata kerja أَذْهَبُ (saya pergi).",
+    "explanation": "Susunan yang benar: أَذْهَبُ إِلَى الطَّبِيْبِ.",
+    "difficulty": 1
   }
 ]

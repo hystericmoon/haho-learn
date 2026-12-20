@@ -142,80 +142,158 @@ fun ReadingScreen(
     ) {
         val layout = hahoLayout(maxWidth, maxHeight)
         val tablet = layout != HahoLayout.COMPACT
+        val isCompactHeader = maxWidth < 600.dp
+        val modeBadgeLabel = when {
+            lesson.listenOnly -> "Menyimak"
+            state.subject == SubjectKey.BINGGRIS -> "Bahasa Inggris"
+            state.subject == SubjectKey.BARAB -> "Bahasa Arab"
+            state.subject == SubjectKey.BAINA_YADAIK -> "Baina Yadaik"
+            state.subject == SubjectKey.BJEPANG -> "Bahasa Jepang"
+            else -> "Membaca"
+        }
         Column(
             modifier = Modifier
                 .fillMaxSize()
-                .padding(horizontal = 18.dp, vertical = 14.dp),
+                .padding(horizontal = if (isCompactHeader) 14.dp else 18.dp, vertical = 14.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp)
         ) {
             // Top Header Bar
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(10.dp)
-            ) {
-                HahoIconButton(
-                    icon = Icons.AutoMirrored.Rounded.ArrowBack,
-                    contentDescription = stringResource(R.string.cd_back),
-                    onClick = onExit,
-                    fillColor = ClayGlassWhite,
-                    iconTint = ClayCocoa,
-                    modifier = Modifier.testTag("reading_back_button")
-                )
-                Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            if (isCompactHeader) {
+                Column(
+                    modifier = Modifier.fillMaxWidth(),
+                    verticalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
                     Row(
+                        modifier = Modifier.fillMaxWidth(),
                         verticalAlignment = Alignment.CenterVertically,
                         horizontalArrangement = Arrangement.spacedBy(8.dp)
                     ) {
-                        Text(
-                            text = lesson.title,
-                            style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
-                            color = ClayCocoa,
-                            maxLines = 1,
-                            overflow = TextOverflow.Ellipsis,
-                            modifier = Modifier.weight(1f, fill = false)
+                        HahoIconButton(
+                            icon = Icons.AutoMirrored.Rounded.ArrowBack,
+                            contentDescription = stringResource(R.string.cd_back),
+                            onClick = onExit,
+                            fillColor = ClayGlassWhite,
+                            iconTint = ClayCocoa,
+                            modifier = Modifier.testTag("reading_back_button")
                         )
+                        Spacer(modifier = Modifier.weight(1f))
                         ClayGlassPill(
-                            text = when {
-                                lesson.listenOnly -> "Menyimak"
-                                state.subject == SubjectKey.BINGGRIS -> "Bahasa Inggris"
-                                state.subject == SubjectKey.BARAB -> "Bahasa Arab"
-                                state.subject == SubjectKey.BAINA_YADAIK -> "Baina Yadaik"
-                                else -> "Membaca"
-                            },
+                            text = modeBadgeLabel,
                             fillColor = ClaySkyTint,
                             lipColor = ClaySkyTintLip,
                             textColor = ClayCocoa,
                             icon = Icons.AutoMirrored.Rounded.MenuBook,
                             iconTint = ClayCocoa
                         )
+                        HahoIconButton(
+                            icon = Icons.Rounded.Lightbulb,
+                            contentDescription = stringResource(R.string.cd_hint),
+                            onClick = onToggleHint,
+                            fillColor = if (state.showHint) ClayCoralTint else ClaySunnyTint,
+                            iconTint = ClayCocoa,
+                            modifier = Modifier.testTag("reading_hint_button")
+                        )
                     }
-                    Row(
+                    Column(
                         modifier = Modifier.fillMaxWidth(),
-                        verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        verticalArrangement = Arrangement.spacedBy(6.dp)
                     ) {
-                        ClayGlassProgressBar(
-                            progress = progress,
-                            fillColor = ClaySkyBlue,
-                            height = 12.dp,
-                            modifier = Modifier.weight(1f)
-                        )
                         Text(
-                            text = "${state.currentIndex + 1}/${lesson.questions.size}",
-                            style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.ExtraBold),
-                            color = ClayCocoa.copy(alpha = 0.78f)
+                            text = lesson.title,
+                            style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                            color = ClayCocoa,
+                            maxLines = 2,
+                            overflow = TextOverflow.Ellipsis,
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .testTag("reading_header_title")
                         )
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            ClayGlassProgressBar(
+                                progress = progress,
+                                fillColor = ClaySkyBlue,
+                                height = 12.dp,
+                                modifier = Modifier.weight(1f)
+                            )
+                            Text(
+                                text = "${state.currentIndex + 1}/${lesson.questions.size}",
+                                style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.ExtraBold),
+                                color = ClayCocoa.copy(alpha = 0.78f),
+                                modifier = Modifier.testTag("reading_progress_counter")
+                            )
+                        }
                     }
                 }
-                HahoIconButton(
-                    icon = Icons.Rounded.Lightbulb,
-                    contentDescription = stringResource(R.string.cd_hint),
-                    onClick = onToggleHint,
-                    fillColor = if (state.showHint) ClayCoralTint else ClaySunnyTint,
-                    iconTint = ClayCocoa,
-                    modifier = Modifier.testTag("reading_hint_button")
-                )
+            } else {
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    HahoIconButton(
+                        icon = Icons.AutoMirrored.Rounded.ArrowBack,
+                        contentDescription = stringResource(R.string.cd_back),
+                        onClick = onExit,
+                        fillColor = ClayGlassWhite,
+                        iconTint = ClayCocoa,
+                        modifier = Modifier.testTag("reading_back_button")
+                    )
+                    Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            Text(
+                                text = lesson.title,
+                                style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                                color = ClayCocoa,
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis,
+                                modifier = Modifier
+                                    .weight(1f, fill = false)
+                                    .testTag("reading_header_title")
+                            )
+                            ClayGlassPill(
+                                text = modeBadgeLabel,
+                                fillColor = ClaySkyTint,
+                                lipColor = ClaySkyTintLip,
+                                textColor = ClayCocoa,
+                                icon = Icons.AutoMirrored.Rounded.MenuBook,
+                                iconTint = ClayCocoa
+                            )
+                        }
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            ClayGlassProgressBar(
+                                progress = progress,
+                                fillColor = ClaySkyBlue,
+                                height = 12.dp,
+                                modifier = Modifier.weight(1f)
+                            )
+                            Text(
+                                text = "${state.currentIndex + 1}/${lesson.questions.size}",
+                                style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.ExtraBold),
+                                color = ClayCocoa.copy(alpha = 0.78f),
+                                modifier = Modifier.testTag("reading_progress_counter")
+                            )
+                        }
+                    }
+                    HahoIconButton(
+                        icon = Icons.Rounded.Lightbulb,
+                        contentDescription = stringResource(R.string.cd_hint),
+                        onClick = onToggleHint,
+                        fillColor = if (state.showHint) ClayCoralTint else ClaySunnyTint,
+                        iconTint = ClayCocoa,
+                        modifier = Modifier.testTag("reading_hint_button")
+                    )
+                }
             }
 
             // Landscape (tablet or wide phone): story | questions split. Tablet portrait: one centred

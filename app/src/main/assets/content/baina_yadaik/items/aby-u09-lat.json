@@ -310,5 +310,109 @@
     "hint": "Kosakata pasar Unit 9.",
     "explanation": "Semua pasangan kata belanja tepat.",
     "difficulty": 2
+  },
+  {
+    "id": "aby-u09-q16",
+    "skill_id": "aby-u09-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"أَزْرَقُ\" dalam daftar warna?",
+    "audio_text": "Apa arti kata azraqu dalam daftar warna?",
+    "audio_lang": "ar",
+    "audio_ar": "أَزْرَقُ",
+    "latin": "azraqu",
+    "options": [
+      "Biru",
+      "Kuning",
+      "Hitam",
+      "Putih"
+    ],
+    "answer": "Biru",
+    "hint": "Warna langit cerah dan air laut.",
+    "explanation": "أَزْرَقُ artinya warna biru.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u09-q17",
+    "skill_id": "aby-u09-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"أَصْفَرُ\" dalam bahasa Indonesia?",
+    "audio_text": "Apa arti kata ashfaru dalam bahasa Indonesia?",
+    "audio_lang": "ar",
+    "audio_ar": "أَصْفَرُ",
+    "latin": "ashfaru",
+    "options": [
+      "Kuning",
+      "Hijau",
+      "Merah",
+      "Ungu"
+    ],
+    "answer": "Kuning",
+    "hint": "Warna buah pisang matang dan sinar matahari.",
+    "explanation": "أَصْفَرُ artinya warna kuning.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u09-q18",
+    "skill_id": "aby-u09-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Berapa bilangan \"مِائَةٌ\" saat membayar di pasar?",
+    "audio_text": "Berapa bilangan mi-atun saat membayar di pasar?",
+    "audio_lang": "ar",
+    "audio_ar": "مِائَةٌ",
+    "latin": "mi-atun",
+    "options": [
+      "100",
+      "20",
+      "40",
+      "80"
+    ],
+    "answer": "100",
+    "hint": "Sepuluh kali sepuluh.",
+    "explanation": "مِائَةٌ berarti seratus (100).",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u09-q19",
+    "skill_id": "aby-u09-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti ungkapan sopan penjual \"تَفَضَّلْ\" saat menyerahkan barang?",
+    "audio_text": "Apa arti ungkapan sopan penjual tafadhdhal saat menyerahkan barang?",
+    "audio_lang": "ar",
+    "audio_ar": "تَفَضَّلْ",
+    "latin": "tafadhdhal",
+    "options": [
+      "Silakan (ini barangnya)",
+      "Tunggu sebentar",
+      "Toko sudah tutup",
+      "Kembalilah besok"
+    ],
+    "answer": "Silakan (ini barangnya)",
+    "hint": "Ungkapan sopan saat mempersilakan atau memberi sesuatu.",
+    "explanation": "تَفَضَّلْ artinya silakan.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u09-q20",
+    "skill_id": "aby-u09-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "order",
+    "prompt": "Susun kalimat \"Harganya tiga puluh riyal\":",
+    "audio_text": "Susun kalimat Harganya tiga puluh riyal",
+    "audio_lang": "ar",
+    "audio_ar": "اَلْمَطْلُوْبُ ، ثَلَاثُوْنَ ، رِيَالًا",
+    "latin": "al-mathluubu tsalaatsuuna riyaalan",
+    "options": [
+      "ثَلَاثُوْنَ",
+      "رِيَالًا",
+      "اَلْمَطْلُوْبُ"
+    ],
+    "answer": "اَلْمَطْلُوْبُ,ثَلَاثُوْنَ,رِيَالًا",
+    "hint": "Mulai dengan اَلْمَطْلُوْبُ (jumlah yang harus dibayar).",
+    "explanation": "Susunan yang benar: اَلْمَطْلُوْبُ ثَلَاثُوْنَ رِيَالًا.",
+    "difficulty": 3
   }
 ]

@@ -308,5 +308,109 @@
     "hint": "Kosakata inti Unit 13.",
     "explanation": "Keempat kosakata perjalanan sudah tepat.",
     "difficulty": 2
+  },
+  {
+    "id": "aby-u13-q16",
+    "skill_id": "aby-u13-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"تَأْشِيْرَةٌ\" yang ditempel di paspor sebelum ke luar negeri?",
+    "audio_text": "Apa arti kata ta-syiiratun yang ditempel di paspor sebelum ke luar negeri?",
+    "audio_lang": "ar",
+    "audio_ar": "تَأْشِيْرَةٌ",
+    "latin": "ta-syiiratun",
+    "options": [
+      "Visa perjalanan",
+      "Kursi pesawat",
+      "Kunci kamar",
+      "Peta jalan"
+    ],
+    "answer": "Visa perjalanan",
+    "hint": "Izin masuk ke negara tujuan yang tertera di paspor.",
+    "explanation": "تَأْشِيْرَةٌ artinya visa perjalanan.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u13-q17",
+    "skill_id": "aby-u13-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"فُنْدُقٌ\" sebagai tempat menginap saat safar?",
+    "audio_text": "Apa arti kata funduqun sebagai tempat menginap saat safar?",
+    "audio_lang": "ar",
+    "audio_ar": "فُنْدُقٌ",
+    "latin": "funduqun",
+    "options": [
+      "Hotel atau penginapan",
+      "Stasiun kereta",
+      "Loket tiket",
+      "Pelabuhan kapal"
+    ],
+    "answer": "Hotel atau penginapan",
+    "hint": "Tempat musafir menyewa kamar untuk beristirahat.",
+    "explanation": "فُنْدُقٌ artinya hotel atau penginapan.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u13-q18",
+    "skill_id": "aby-u13-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"مُغَادَرَةٌ\" di papan jadwal bandara?",
+    "audio_text": "Apa arti kata mughaadaratun di papan jadwal bandara?",
+    "audio_lang": "ar",
+    "audio_ar": "مُغَادَرَةٌ",
+    "latin": "mughaadaratun",
+    "options": [
+      "Keberangkatan",
+      "Kedatangan",
+      "Pengambilan tas",
+      "Ruang tunggu"
+    ],
+    "answer": "Keberangkatan",
+    "hint": "Lawan kata dari وُصُوْلٌ (kedatangan).",
+    "explanation": "مُغَادَرَةٌ artinya keberangkatan pesawat atau perjalanan.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u13-q19",
+    "skill_id": "aby-u13-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"بِطَاقَةُ الصُّعُوْدِ\" sebelum naik ke pesawat?",
+    "audio_text": "Apa arti kata bithaaqatush-shu'uudi sebelum naik ke pesawat?",
+    "audio_lang": "ar",
+    "audio_ar": "بِطَاقَةُ الصُّعُوْدِ",
+    "latin": "bithaaqatush-shu'uudi",
+    "options": [
+      "Kartu naik pesawat",
+      "Kartu perpustakaan",
+      "Kartu pelajar",
+      "Kartu nama"
+    ],
+    "answer": "Kartu naik pesawat",
+    "hint": "بِطَاقَةٌ berarti kartu, الصُّعُوْدِ berarti naik.",
+    "explanation": "بِطَاقَةُ الصُّعُوْدِ artinya kartu izin naik pesawat.",
+    "difficulty": 3
+  },
+  {
+    "id": "aby-u13-q20",
+    "skill_id": "aby-u13-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "order",
+    "prompt": "Susun kalimat \"Saya tinggal di hotel dekat bandara\":",
+    "audio_text": "Susun kalimat Saya tinggal di hotel dekat bandara",
+    "audio_lang": "ar",
+    "audio_ar": "أَسْكُنُ ، فِي الْفُنْدُقِ ، قَرِيْبًا",
+    "latin": "askunu fil funduqi qariiban",
+    "options": [
+      "فِي الْفُنْدُقِ",
+      "قَرِيْبًا",
+      "أَسْكُنُ"
+    ],
+    "answer": "أَسْكُنُ,فِي الْفُنْدُقِ,قَرِيْبًا",
+    "hint": "Awali dengan kata kerja أَسْكُنُ (saya tinggal).",
+    "explanation": "Susunan yang benar: أَسْكُنُ فِي الْفُنْدُقِ قَرِيْبًا.",
+    "difficulty": 3
   }
 ]

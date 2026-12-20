@@ -1,0 +1,360 @@
+[
+  {
+    "id": "jpn-C-02-q01",
+    "skill_id": "jpn-C-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "mcq",
+    "prompt": "Huruf katakana biasanya digunakan di Jepang untuk menulis ...",
+    "audio_text": "Huruf katakana biasanya digunakan di Jepang untuk menulis",
+    "options": [
+      "Kata serapan dari bahasa asing",
+      "Angka hitungan 1 sampai 10",
+      "Partikel kalimat saja",
+      "Kata kerja asli Jepang saja"
+    ],
+    "answer": "Kata serapan dari bahasa asing",
+    "hint": "Contohnya kata pen, bus, kamera, dan nama orang Indonesia.",
+    "explanation": "Katakana dipakai untuk menuliskan kata serapan asing dan nama luar Jepang.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-C-02-q02",
+    "skill_id": "jpn-C-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "mcq",
+    "prompt": "Kata katakana ペン dibaca dan berarti ...",
+    "audio_text": "Kata katakana pen dibaca dan berarti",
+    "options": [
+      "pen (pena / pulpen)",
+      "pan (roti)",
+      "basu (bus)",
+      "memo (catatan)"
+    ],
+    "answer": "pen (pena / pulpen)",
+    "hint": "ペ dibaca pe, ン dibaca n.",
+    "explanation": "ペン dibaca pen yang artinya pena atau pulpen.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-C-02-q03",
+    "skill_id": "jpn-C-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "mcq",
+    "prompt": "Kata katakana ノート dibaca dan berarti ...",
+    "audio_text": "Kata katakana nooto dibaca dan berarti",
+    "options": [
+      "nooto (buku tulis)",
+      "doa (pintu)",
+      "tesuto (ujian)",
+      "kamera (kamera)"
+    ],
+    "answer": "nooto (buku tulis)",
+    "hint": "Tanda garis ー memanjangkan bunyi vokal sebelumnya (noo-to).",
+    "explanation": "ノート dibaca nooto yang artinya buku tulis.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-C-02-q04",
+    "skill_id": "jpn-C-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "mcq",
+    "prompt": "Kata katakana バス dibaca dan berarti ...",
+    "audio_text": "Kata katakana basu dibaca dan berarti",
+    "options": [
+      "basu (bus)",
+      "baggu (tas)",
+      "banana (pisang)",
+      "pen (pena)"
+    ],
+    "answer": "basu (bus)",
+    "hint": "バ dibaca ba, ス dibaca su.",
+    "explanation": "バス dibaca basu yang artinya kendaraan bus.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-C-02-q05",
+    "skill_id": "jpn-C-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "mcq",
+    "prompt": "Kata katakana カメラ dibaca dan berarti ...",
+    "audio_text": "Kata katakana kamera dibaca dan berarti",
+    "options": [
+      "kamera (kamera)",
+      "kurasu (kelas)",
+      "keeki (kue)",
+      "tomato (tomat)"
+    ],
+    "answer": "kamera (kamera)",
+    "hint": "カ (ka) + メ (me) + ラ (ra).",
+    "explanation": "カメラ dibaca kamera yang artinya alat pemotret.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-C-02-q06",
+    "skill_id": "jpn-C-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "mcq",
+    "prompt": "Kata katakana ドア dibaca dan berarti ...",
+    "audio_text": "Kata katakana doa dibaca dan berarti",
+    "options": [
+      "doa (pintu)",
+      "nooto (buku tulis)",
+      "basu (bus)",
+      "pan (roti)"
+    ],
+    "answer": "doa (pintu)",
+    "hint": "ド (do) + ア (a), berasal dari kata door.",
+    "explanation": "ドア dibaca doa yang artinya pintu.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-C-02-q07",
+    "skill_id": "jpn-C-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "mcq",
+    "prompt": "Kata katakana ジュース dibaca dan berarti ...",
+    "audio_text": "Kata katakana juusu dibaca dan berarti",
+    "options": [
+      "juusu (jus buah)",
+      "keeki (kue)",
+      "sakkaa (sepak bola)",
+      "rajio (radio)"
+    ],
+    "answer": "juusu (jus buah)",
+    "hint": "Minuman segar dari perasan buah.",
+    "explanation": "ジュース dibaca juusu yang artinya jus buah.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-C-02-q08",
+    "skill_id": "jpn-C-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "mcq",
+    "prompt": "Fungsi tanda garis panjang ー pada kata katakana seperti ノート dan ケーキ adalah ...",
+    "audio_text": "Fungsi tanda garis panjang pada kata katakana seperti nooto dan keeki adalah",
+    "options": [
+      "Memanjangkan bunyi vokal sebelumnya",
+      "Menghentikan kalimat",
+      "Menandakan pertanyaan",
+      "Memisahkan dua kata"
+    ],
+    "answer": "Memanjangkan bunyi vokal sebelumnya",
+    "hint": "No + ー dibaca noo, ke + ー dibaca kee.",
+    "explanation": "Tanda ー (chouonpu) memanjangkan vokal pada tulisan katakana.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-C-02-q09",
+    "skill_id": "jpn-C-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "mcq",
+    "prompt": "Kata katakana クラス dibaca dan berarti ...",
+    "audio_text": "Kata katakana kurasu dibaca dan berarti",
+    "options": [
+      "kurasu (kelas)",
+      "kamera (kamera)",
+      "tesuto (ujian)",
+      "teeburu (meja)"
+    ],
+    "answer": "kurasu (kelas)",
+    "hint": "ク (ku) + ラ (ra) + ス (su).",
+    "explanation": "クラス dibaca kurasu yang artinya kelas di sekolah.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-C-02-q10",
+    "skill_id": "jpn-C-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "mcq",
+    "prompt": "Kata katakana テスト dibaca dan berarti ...",
+    "audio_text": "Kata katakana tesuto dibaca dan berarti",
+    "options": [
+      "tesuto (ujian / tes)",
+      "teeburu (meja)",
+      "takushii (taksi)",
+      "tomato (tomat)"
+    ],
+    "answer": "tesuto (ujian / tes)",
+    "hint": "テ (te) + ス (su) + ト (to).",
+    "explanation": "テスト dibaca tesuto yang artinya tes atau ulangan.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-C-02-q11",
+    "skill_id": "jpn-C-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "mcq",
+    "prompt": "Kata katakana テーブル dibaca dan berarti ...",
+    "audio_text": "Kata katakana teeburu dibaca dan berarti",
+    "options": [
+      "teeburu (meja)",
+      "tesuto (ujian)",
+      "doa (pintu)",
+      "kurasu (kelas)"
+    ],
+    "answer": "teeburu (meja)",
+    "hint": "Berasal dari kata table.",
+    "explanation": "テーブル dibaca teeburu yang artinya meja.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-C-02-q12",
+    "skill_id": "jpn-C-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "mcq",
+    "prompt": "Kata katakana サッカー dibaca dan berarti ...",
+    "audio_text": "Kata katakana sakkaa dibaca dan berarti",
+    "options": [
+      "sakkaa (sepak bola)",
+      "kamera (kamera)",
+      "takushii (taksi)",
+      "pasokon (komputer)"
+    ],
+    "answer": "sakkaa (sepak bola)",
+    "hint": "Olahraga bola yang sangat digemari siswa SD.",
+    "explanation": "サッカー dibaca sakkaa yang artinya sepak bola.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-C-02-q13",
+    "skill_id": "jpn-C-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "mcq",
+    "prompt": "Kata katakana パソコン dibaca dan berarti ...",
+    "audio_text": "Kata katakana pasokon dibaca dan berarti",
+    "options": [
+      "pasokon (komputer pribadi)",
+      "kamera (kamera)",
+      "rajio (radio)",
+      "memo (catatan)"
+    ],
+    "answer": "pasokon (komputer pribadi)",
+    "hint": "Singkatan Jepang dari personal computer.",
+    "explanation": "パソコン dibaca pasokon yang artinya komputer atau laptop.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-C-02-q14",
+    "skill_id": "jpn-C-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "mcq",
+    "prompt": "Kata katakana トマト dibaca dan berarti ...",
+    "audio_text": "Kata katakana tomato dibaca dan berarti",
+    "options": [
+      "tomato (tomat)",
+      "banana (pisang)",
+      "keeki (kue)",
+      "pan (roti)"
+    ],
+    "answer": "tomato (tomat)",
+    "hint": "ト (to) + マ (ma) + ト (to).",
+    "explanation": "トマト dibaca tomato yang artinya buah tomat.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-C-02-q15",
+    "skill_id": "jpn-C-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "mcq",
+    "prompt": "Kata katakana ケーキ dibaca dan berarti ...",
+    "audio_text": "Kata katakana keeki dibaca dan berarti",
+    "options": [
+      "keeki (kue)",
+      "juusu (jus)",
+      "pan (roti)",
+      "memo (catatan)"
+    ],
+    "answer": "keeki (kue)",
+    "hint": "ケ (ke) + ー + キ (ki), berasal dari kata cake.",
+    "explanation": "ケーキ dibaca keeki yang artinya kue.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-C-02-q16",
+    "skill_id": "jpn-C-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "mcq",
+    "prompt": "Kata katakana タクシー dibaca dan berarti ...",
+    "audio_text": "Kata katakana takushii dibaca dan berarti",
+    "options": [
+      "takushii (taksi)",
+      "basu (bus)",
+      "sakkaa (sepak bola)",
+      "kurasu (kelas)"
+    ],
+    "answer": "takushii (taksi)",
+    "hint": "タ (ta) + ク (ku) + シ (shi) + ー.",
+    "explanation": "タクシー dibaca takushii yang artinya mobil taksi.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-C-02-q17",
+    "skill_id": "jpn-C-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "order",
+    "prompt": "Susun huruf katakana untuk kata \"kamera\" (kamera):",
+    "audio_text": "Susun huruf katakana untuk kata kamera",
+    "options": [
+      "メ (me)",
+      "ラ (ra)",
+      "カ (ka)"
+    ],
+    "answer": "カ (ka),メ (me),ラ (ra)",
+    "hint": "Eja suku katanya: ka - me - ra.",
+    "explanation": "Susunan yang benar: カメラ (kamera).",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-C-02-q18",
+    "skill_id": "jpn-C-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "order",
+    "prompt": "Susun huruf katakana untuk kata \"tesuto\" (ujian):",
+    "audio_text": "Susun huruf katakana untuk kata tesuto yang artinya ujian",
+    "options": [
+      "ス (su)",
+      "ト (to)",
+      "テ (te)"
+    ],
+    "answer": "テ (te),ス (su),ト (to)",
+    "hint": "Eja suku katanya: te - su - to.",
+    "explanation": "Susunan yang benar: テスト (tesuto).",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-C-02-q19",
+    "skill_id": "jpn-C-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "match",
+    "prompt": "Pasangkan kata katakana berikut dengan artinya!",
+    "audio_text": "Pasangkan kata katakana berikut dengan artinya!",
+    "options": [
+      "ペン (pen)=Pena",
+      "ノート (nooto)=Buku tulis",
+      "バス (basu)=Bus",
+      "カメラ (kamera)=Kamera"
+    ],
+    "answer": "ペン (pen)=Pena|ノート (nooto)=Buku tulis|バス (basu)=Bus|カメラ (kamera)=Kamera",
+    "hint": "Baca bunyi serapan asingnya dengan nyaring.",
+    "explanation": "Keempat kata serapan katakana sudah cocok.",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-C-02-q20",
+    "skill_id": "jpn-C-02-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-C-perkenalan",
+    "type": "match",
+    "prompt": "Pasangkan kata katakana sekolah berikut dengan artinya!",
+    "audio_text": "Pasangkan kata katakana sekolah berikut dengan artinya!",
+    "options": [
+      "クラス (kurasu)=Kelas",
+      "テスト (tesuto)=Ujian",
+      "ドア (doa)=Pintu",
+      "パソコン (pasokon)=Komputer"
+    ],
+    "answer": "クラス (kurasu)=Kelas|テスト (tesuto)=Ujian|ドア (doa)=Pintu|パソコン (pasokon)=Komputer",
+    "hint": "Kurasu kelas, tesuto ujian, doa pintu, pasokon komputer.",
+    "explanation": "Semua kata katakana sudah berpasangan tepat.",
+    "difficulty": 3
+  }
+]

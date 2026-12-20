@@ -311,5 +311,109 @@
     "hint": "Kosakata tempat mulia di Unit 14.",
     "explanation": "Semua pasangan tempat suci tepat.",
     "difficulty": 1
+  },
+  {
+    "id": "aby-u14-q16",
+    "skill_id": "aby-u14-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"اَلْإِحْرَامُ\" saat memulai ibadah haji atau umrah?",
+    "audio_text": "Apa arti kata al-ihraamu saat memulai ibadah haji atau umrah?",
+    "audio_lang": "ar",
+    "audio_ar": "اَلْإِحْرَامُ",
+    "latin": "al-ihraamu",
+    "options": [
+      "Niat dan pakaian ihram",
+      "Berjalan pulang",
+      "Makan bersama",
+      "Membeli kurma"
+    ],
+    "answer": "Niat dan pakaian ihram",
+    "hint": "Dimulai sejak melewati batas miqat.",
+    "explanation": "اَلْإِحْرَامُ artinya niat masuk ibadah haji atau umrah dengan pakaian ihram.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u14-q17",
+    "skill_id": "aby-u14-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"سَبْعَةَ أَشْوَاطٍ\" dalam ibadah tawaf?",
+    "audio_text": "Apa arti kata sab'ata asywaathin dalam ibadah tawaf?",
+    "audio_lang": "ar",
+    "audio_ar": "سَبْعَةَ أَشْوَاطٍ",
+    "latin": "sab'ata asywaathin",
+    "options": [
+      "Tujuh putaran",
+      "Lima putaran",
+      "Tiga putaran",
+      "Sepuluh putaran"
+    ],
+    "answer": "Tujuh putaran",
+    "hint": "سَبْعَةَ berarti tujuh.",
+    "explanation": "سَبْعَةَ أَشْوَاطٍ artinya tujuh putaran mengelilingi Ka'bah.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u14-q18",
+    "skill_id": "aby-u14-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Setelah wukuf di Arafah, jemaah haji bermalam di ...",
+    "audio_text": "Setelah wukuf di Arafah, jemaah haji bermalam di",
+    "audio_lang": "ar",
+    "audio_ar": "مُزْدَلِفَةَ",
+    "latin": "Muzdalifah",
+    "options": [
+      "مُزْدَلِفَةَ",
+      "الْمَدِيْنَةِ",
+      "جُدَّةَ",
+      "الطَّائِفِ"
+    ],
+    "answer": "مُزْدَلِفَةَ",
+    "hint": "Terletak antara Arafah dan Mina.",
+    "explanation": "Jemaah haji menuju مُزْدَلِفَةَ setelah matahari terbenam dari Arafah.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u14-q19",
+    "skill_id": "aby-u14-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Tempat melempar jumrah pada hari-hari tasyrik adalah ...",
+    "audio_text": "Tempat melempar jumrah pada hari-hari tasyrik adalah",
+    "audio_lang": "ar",
+    "audio_ar": "مِنًى",
+    "latin": "Minaa",
+    "options": [
+      "مِنًى",
+      "مِيْقَاتٌ",
+      "بَحْرٌ",
+      "مَطَارٌ"
+    ],
+    "answer": "مِنًى",
+    "hint": "Lembah tenda putih dekat Makkah.",
+    "explanation": "مِنًى adalah tempat mabit dan melempar jumrah.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u14-q20",
+    "skill_id": "aby-u14-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "order",
+    "prompt": "Susun kalimat \"Saya minum air zamzam\":",
+    "audio_text": "Susun kalimat Saya minum air zamzam",
+    "audio_lang": "ar",
+    "audio_ar": "أَشْرَبُ ، مَاءَ ، زَمْزَمَ",
+    "latin": "asyrabu maa-a zamzama",
+    "options": [
+      "مَاءَ",
+      "زَمْزَمَ",
+      "أَشْرَبُ"
+    ],
+    "answer": "أَشْرَبُ,مَاءَ,زَمْزَمَ",
+    "hint": "Awali dengan kata kerja أَشْرَبُ (saya minum).",
+    "explanation": "Susunan yang benar: أَشْرَبُ مَاءَ زَمْزَمَ.",
+    "difficulty": 1
   }
 ]

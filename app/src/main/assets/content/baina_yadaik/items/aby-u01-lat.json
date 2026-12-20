@@ -309,5 +309,108 @@
     "hint": "Fathah di akhir أَنْتَ untuk laki-laki, kasrah di أَنْتِ untuk perempuan.",
     "explanation": "Keempat kata ganti dasar Unit 1 telah cocok.",
     "difficulty": 3
+  },
+  {
+    "id": "aby-u01-q16",
+    "skill_id": "aby-u01-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"صَدِيْقٌ\" dalam percakapan perkenalan?",
+    "audio_text": "Apa arti kata shadiiqun dalam percakapan perkenalan?",
+    "audio_lang": "ar",
+    "audio_ar": "صَدِيْقٌ",
+    "latin": "shadiiqun",
+    "options": [
+      "Teman laki-laki",
+      "Teman perempuan",
+      "Guru laki-laki",
+      "Saudara kandung"
+    ],
+    "answer": "Teman laki-laki",
+    "hint": "Kata ini tidak memakai ta marbuthah di belakangnya.",
+    "explanation": "صَدِيْقٌ artinya teman laki-laki, sedangkan teman perempuan adalah صَدِيْقَةٌ.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u01-q17",
+    "skill_id": "aby-u01-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Jika seseorang bertanya \"هَلْ أَنْتَ تُرْكِيٌّ؟\" dan kamu bukan dari Turki, jawaban yang tepat adalah ...",
+    "audio_text": "Jika seseorang bertanya hal anta turkiyyun dan kamu bukan dari Turki, jawaban yang tepat adalah",
+    "audio_lang": "ar",
+    "audio_ar": "لَا، أَنَا إِنْدُوْنِيْسِيٌّ",
+    "latin": "laa, anaa Induunisiyyun",
+    "options": [
+      "لَا، أَنَا إِنْدُوْنِيْسِيٌّ",
+      "نَعَمْ، أَنَا تُرْكِيٌّ",
+      "اِسْمِيْ خَالِدٌ",
+      "مَعَ السَّلَامَةِ"
+    ],
+    "answer": "لَا، أَنَا إِنْدُوْنِيْسِيٌّ",
+    "hint": "Gunakan kata لَا (tidak) lalu sebutkan asal yang benar.",
+    "explanation": "لَا، أَنَا إِنْدُوْنِيْسِيٌّ artinya Tidak, saya orang Indonesia.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u01-q18",
+    "skill_id": "aby-u01-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Angka Arab untuk bilangan 4 dan 5 secara berurutan adalah ...",
+    "audio_text": "Angka Arab untuk bilangan empat dan lima secara berurutan adalah",
+    "audio_lang": "ar",
+    "audio_ar": "أَرْبَعَةٌ - خَمْسَةٌ",
+    "latin": "arba'atun - khamsatun",
+    "options": [
+      "أَرْبَعَةٌ - خَمْسَةٌ",
+      "ثَلَاثَةٌ - أَرْبَعَةٌ",
+      "خَمْسَةٌ - سِتَّةٌ",
+      "اِثْنَانِ - خَمْسَةٌ"
+    ],
+    "answer": "أَرْبَعَةٌ - خَمْسَةٌ",
+    "hint": "Urutannya: wahid, itsnan, tsalatsah, arba'ah, khamsah.",
+    "explanation": "أَرْبَعَةٌ berarti empat dan خَمْسَةٌ berarti lima.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u01-q19",
+    "skill_id": "aby-u01-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "order",
+    "prompt": "Susun kalimat perkenalan \"Namaku Ahmad\":",
+    "audio_text": "Susun kalimat perkenalan Namaku Ahmad",
+    "audio_lang": "ar",
+    "audio_ar": "اِسْمِيْ ، أَحْمَدُ",
+    "latin": "ismii Ahmadu",
+    "options": [
+      "أَحْمَدُ",
+      "اِسْمِيْ"
+    ],
+    "answer": "اِسْمِيْ,أَحْمَدُ",
+    "hint": "Letakkan kata اِسْمِيْ (namaku) di awal kalimat.",
+    "explanation": "Susunan yang benar: اِسْمِيْ أَحْمَدُ (Namaku Ahmad).",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u01-q20",
+    "skill_id": "aby-u01-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Bentuk kebangsaan perempuan untuk seseorang yang berasal dari سُوْرِيَا (Suriah) adalah ...",
+    "audio_text": "Bentuk kebangsaan perempuan untuk seseorang yang berasal dari Suriah adalah",
+    "audio_lang": "ar",
+    "audio_ar": "سُوْرِيَّةٌ",
+    "latin": "suuriyyatun",
+    "options": [
+      "سُوْرِيَّةٌ",
+      "سُوْرِيٌّ",
+      "مِصْرِيَّةٌ",
+      "تُرْكِيٌّ"
+    ],
+    "answer": "سُوْرِيَّةٌ",
+    "hint": "Untuk perempuan, tambahkan ta marbuthah di akhir kata kebangsaan.",
+    "explanation": "سُوْرِيَّةٌ berarti perempuan berkebangsaan Suriah.",
+    "difficulty": 3
   }
 ]

@@ -578,9 +578,11 @@ internal fun ExtraSubjectsSpotlightCard(
     paiReviewTopics: List<UpcomingTopicItem>,
     arabicEnabled: Boolean,
     bainaYadaikEnabled: Boolean,
+    japaneseEnabled: Boolean = false,
     onTogglePaiApproved: (Boolean) -> Unit,
     onToggleArabic: (Boolean) -> Unit,
     onToggleBainaYadaik: (Boolean) -> Unit,
+    onToggleJapanese: (Boolean) -> Unit = {},
     onLaunchTopic: (SubjectKey, CurriculumTopic, String, String) -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -860,6 +862,100 @@ internal fun ExtraSubjectsSpotlightCard(
                     ),
                     modifier = Modifier.testTag("toggle_arabic_switch")
                 )
+            }
+
+            // 4. Bahasa Jepang Dasar SD
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clayGlassSurface(
+                        fillColor = if (japaneseEnabled) com.example.ui.theme.ClaySakuraTint else ClayCreamCanvas,
+                        lipColor = if (japaneseEnabled) com.example.ui.theme.ClaySakuraTintLip else ClayCardLip,
+                        cornerRadius = 18.dp,
+                        lipHeight = 3.dp
+                    )
+                    .padding(horizontal = 12.dp, vertical = 10.dp),
+                horizontalArrangement = Arrangement.spacedBy(10.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Image(
+                    painter = painterResource(id = R.drawable.clay_subj_jepang),
+                    contentDescription = null,
+                    contentScale = ContentScale.Fit,
+                    modifier = Modifier.size(38.dp)
+                )
+                Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                    Text(
+                        text = "Bahasa Jepang Dasar SD",
+                        style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
+                        color = ClayCocoa
+                    )
+                    Text(
+                        text = if (japaneseEnabled) {
+                            "Aktif · Sapaan, angka, hiragana & katakana"
+                        } else {
+                            "Pelajaran pilihan: kosakata sopan, hiragana & katakana dasar"
+                        },
+                        style = MaterialTheme.typography.bodySmall,
+                        color = InkMuted
+                    )
+                }
+                Switch(
+                    checked = japaneseEnabled,
+                    onCheckedChange = onToggleJapanese,
+                    colors = SwitchDefaults.colors(
+                        checkedThumbColor = SurfaceWhite,
+                        checkedTrackColor = com.example.ui.theme.ClaySakuraAccent,
+                        uncheckedThumbColor = ClayCocoa,
+                        uncheckedTrackColor = ClayGlassWhite,
+                        uncheckedBorderColor = ClayCardLip
+                    ),
+                    modifier = Modifier.testTag("toggle_japanese_switch")
+                )
+            }
+        }
+    }
+}
+
+@Composable
+internal fun PracticeSessionSizeCard(
+    sessionSize: Int,
+    onSelectSessionSize: (Int) -> Unit,
+    modifier: Modifier = Modifier
+) {
+    ClayGlassCard(
+        fillColor = ClayGlassWhite,
+        lipColor = ClayCardLip,
+        cornerRadius = 24.dp,
+        lipHeight = 4.dp,
+        contentPadding = PaddingValues(16.dp),
+        modifier = modifier
+            .fillMaxWidth()
+            .testTag("parent_session_size_card")
+    ) {
+        Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            ParentSectionLabel(
+                title = "Jumlah Soal per Sesi",
+                subtitle = "Atur banyak soal saat anak membuka satu topik latihan (bawaan: 15 soal)"
+            )
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(10.dp)
+            ) {
+                com.example.data.DynamicQuestionEngine.ALLOWED_SESSION_SIZES.forEach { count ->
+                    val selected = sessionSize == count
+                    ClayGlassButton(
+                        text = "$count soal",
+                        onClick = { onSelectSessionSize(count) },
+                        fillColor = if (selected) ClayMintGreen else ClayCreamCanvas,
+                        lipColor = if (selected) ClayMintLip else ClayCardLip,
+                        textColor = ClayCocoa,
+                        height = 48.dp,
+                        modifier = Modifier
+                            .weight(1f)
+                            .testTag("session_size_$count")
+                    )
+                }
             }
         }
     }
@@ -1722,4 +1818,5 @@ internal fun parentSubjectChipColor(subject: SubjectKey): Color = when (subject)
     SubjectKey.PAI -> ClayTealTint
     SubjectKey.BARAB -> ClayAmberTint
     SubjectKey.BAINA_YADAIK -> ClayMintTint
+    SubjectKey.BJEPANG -> com.example.ui.theme.ClaySakuraTint
 }

@@ -1,0 +1,361 @@
+[
+  {
+    "id": "jpn-B-05-q01",
+    "skill_id": "jpn-B-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Apa arti kata はる (haru) di antara empat musim di Jepang?",
+    "audio_text": "Apa arti kata haru di antara empat musim di Jepang?",
+    "options": [
+      "Musim semi",
+      "Musim panas",
+      "Musim gugur",
+      "Musim dingin"
+    ],
+    "answer": "Musim semi",
+    "hint": "Musim saat bunga sakura mulai mekar dengan indah.",
+    "explanation": "はる (haru) artinya musim semi.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-05-q02",
+    "skill_id": "jpn-B-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Apa arti kata なつ (natsu)?",
+    "audio_text": "Apa arti kata natsu?",
+    "options": [
+      "Musim panas",
+      "Musim semi",
+      "Musim gugur",
+      "Musim dingin"
+    ],
+    "answer": "Musim panas",
+    "hint": "Musim saat matahari bersinar terik dan buah semangka segar.",
+    "explanation": "なつ (natsu) artinya musim panas.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-05-q03",
+    "skill_id": "jpn-B-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Apa arti kata あき (aki)?",
+    "audio_text": "Apa arti kata aki?",
+    "options": [
+      "Musim gugur",
+      "Musim dingin",
+      "Musim semi",
+      "Musim panas"
+    ],
+    "answer": "Musim gugur",
+    "hint": "Musim saat daun-daun berubah jingga dan berguguran.",
+    "explanation": "あき (aki) artinya musim gugur.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-05-q04",
+    "skill_id": "jpn-B-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Bahasa Jepang untuk \"musim dingin\" adalah ...",
+    "audio_text": "Bahasa Jepang untuk musim dingin adalah",
+    "options": [
+      "ふゆ (fuyu)",
+      "はる (haru)",
+      "なつ (natsu)",
+      "あき (aki)"
+    ],
+    "answer": "ふゆ (fuyu)",
+    "hint": "Musim saat salju putih turun di beberapa daerah Jepang.",
+    "explanation": "ふゆ (fuyu) artinya musim dingin.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-05-q05",
+    "skill_id": "jpn-B-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Apa arti kata きょう (kyou)?",
+    "audio_text": "Apa arti kata kyou?",
+    "options": [
+      "Hari ini",
+      "Besok",
+      "Kemarin",
+      "Minggu depan"
+    ],
+    "answer": "Hari ini",
+    "hint": "Hari yang sedang kita jalani sekarang.",
+    "explanation": "きょう (kyou) artinya hari ini.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-05-q06",
+    "skill_id": "jpn-B-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Apa arti kata あした (ashita)?",
+    "audio_text": "Apa arti kata ashita?",
+    "options": [
+      "Besok",
+      "Kemarin",
+      "Hari ini",
+      "Tadi malam"
+    ],
+    "answer": "Besok",
+    "hint": "Muncul pada sapaan またあした (sampai jumpa besok).",
+    "explanation": "あした (ashita) artinya besok.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-05-q07",
+    "skill_id": "jpn-B-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Apa arti kata きのう (kinou)?",
+    "audio_text": "Apa arti kata kinou?",
+    "options": [
+      "Kemarin",
+      "Besok",
+      "Hari ini",
+      "Bulan depan"
+    ],
+    "answer": "Kemarin",
+    "hint": "Hari yang sudah berlalu satu hari sebelum hari ini.",
+    "explanation": "きのう (kinou) artinya kemarin.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-05-q08",
+    "skill_id": "jpn-B-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Hari Senin dalam bahasa Jepang adalah ...",
+    "audio_text": "Hari Senin dalam bahasa Jepang adalah",
+    "options": [
+      "げつようび (getsuyoubi)",
+      "かようび (kayoubi)",
+      "すいようび (suiyoubi)",
+      "にちようび (nichiyoubi)"
+    ],
+    "answer": "げつようび (getsuyoubi)",
+    "hint": "Berasal dari kata getsu (bulan), hari awal pekan sekolah.",
+    "explanation": "げつようび (getsuyoubi) artinya hari Senin.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-B-05-q09",
+    "skill_id": "jpn-B-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Hari Minggu (hari libur akhir pekan) dalam bahasa Jepang adalah ...",
+    "audio_text": "Hari Minggu atau hari libur akhir pekan dalam bahasa Jepang adalah",
+    "options": [
+      "にちようび (nichiyoubi)",
+      "どようび (doyoubi)",
+      "きんようび (kinyoubi)",
+      "もくようび (mokuyoubi)"
+    ],
+    "answer": "にちようび (nichiyoubi)",
+    "hint": "Berasal dari kata nichi (matahari).",
+    "explanation": "にちようび (nichiyoubi) artinya hari Minggu.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-05-q10",
+    "skill_id": "jpn-B-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Apa arti kata きんようび (kinyoubi)?",
+    "audio_text": "Apa arti kata kinyoubi?",
+    "options": [
+      "Hari Jumat",
+      "Hari Kamis",
+      "Hari Rabu",
+      "Hari Selasa"
+    ],
+    "answer": "Hari Jumat",
+    "hint": "Hari setelah Kamis (mokuyoubi) dan sebelum Sabtu (doyoubi).",
+    "explanation": "きんようび (kinyoubi) artinya hari Jumat.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-05-q11",
+    "skill_id": "jpn-B-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Apa arti kata すいようび (suiyoubi)?",
+    "audio_text": "Apa arti kata suiyoubi?",
+    "options": [
+      "Hari Rabu",
+      "Hari Senin",
+      "Hari Sabtu",
+      "Hari Minggu"
+    ],
+    "answer": "Hari Rabu",
+    "hint": "Berada di tengah pekan sekolah, setelah Selasa.",
+    "explanation": "すいようび (suiyoubi) artinya hari Rabu.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-05-q12",
+    "skill_id": "jpn-B-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Hari setelah Jumat (きんようび) adalah ...",
+    "audio_text": "Hari setelah Jumat atau kinyoubi adalah",
+    "options": [
+      "どようび (doyoubi)",
+      "もくようび (mokuyoubi)",
+      "かようび (kayoubi)",
+      "げつようび (getsuyoubi)"
+    ],
+    "answer": "どようび (doyoubi)",
+    "hint": "Hari Sabtu dalam bahasa Jepang.",
+    "explanation": "どようび (doyoubi) artinya hari Sabtu.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-05-q13",
+    "skill_id": "jpn-B-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Apa arti cuaca あめ (ame)?",
+    "audio_text": "Apa arti cuaca ame?",
+    "options": [
+      "Hujan",
+      "Cerah",
+      "Salju",
+      "Berangin"
+    ],
+    "answer": "Hujan",
+    "hint": "Saat cuaca ini turun, kita memakai かさ (payung).",
+    "explanation": "あめ (ame) artinya hujan.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-05-q14",
+    "skill_id": "jpn-B-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Apa arti cuaca ゆき (yuki) yang turun saat musim dingin?",
+    "audio_text": "Apa arti cuaca yuki yang turun saat musim dingin?",
+    "options": [
+      "Salju",
+      "Hujan",
+      "Cerah",
+      "Mendung"
+    ],
+    "answer": "Salju",
+    "hint": "Butiran es lembut berwarna putih.",
+    "explanation": "ゆき (yuki) artinya salju.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-05-q15",
+    "skill_id": "jpn-B-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Cuaca langit terang dan cerah disebut ...",
+    "audio_text": "Cuaca langit terang dan cerah disebut",
+    "options": [
+      "はれ (hare)",
+      "あめ (ame)",
+      "くもり (kumori)",
+      "ゆき (yuki)"
+    ],
+    "answer": "はれ (hare)",
+    "hint": "Lawan dari mendung dan hujan.",
+    "explanation": "はれ (hare) artinya cuaca cerah.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-05-q16",
+    "skill_id": "jpn-B-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "mcq",
+    "prompt": "Apa arti kata てんき (tenki)?",
+    "audio_text": "Apa arti kata tenki?",
+    "options": [
+      "Cuaca",
+      "Musim",
+      "Hari",
+      "Bulan"
+    ],
+    "answer": "Cuaca",
+    "hint": "Mencakup cerah, mendung, hujan, dan salju.",
+    "explanation": "てんき (tenki) artinya cuaca.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-B-05-q17",
+    "skill_id": "jpn-B-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "order",
+    "prompt": "Urutkan empat musim di Jepang mulai dari musim semi:",
+    "audio_text": "Urutkan empat musim di Jepang mulai dari musim semi",
+    "options": [
+      "なつ (natsu)",
+      "あき (aki)",
+      "ふゆ (fuyu)",
+      "はる (haru)"
+    ],
+    "answer": "はる (haru),なつ (natsu),あき (aki),ふゆ (fuyu)",
+    "hint": "Urutannya: semi, panas, gugur, dingin.",
+    "explanation": "Empat musim di Jepang berurutan: はる, なつ, あき, ふゆ.",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-B-05-q18",
+    "skill_id": "jpn-B-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "order",
+    "prompt": "Susun kalimat \"Hari ini cuaca cerah\":",
+    "audio_text": "Susun kalimat Hari ini cuaca cerah",
+    "options": [
+      "は (wa)",
+      "はれ です (hare desu)",
+      "きょう (kyou)"
+    ],
+    "answer": "きょう (kyou),は (wa),はれ です (hare desu)",
+    "hint": "Awali dengan きょう (hari ini) + は (wa).",
+    "explanation": "Susunan yang benar: きょう は はれ です.",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-B-05-q19",
+    "skill_id": "jpn-B-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "match",
+    "prompt": "Pasangkan empat musim di Jepang dengan artinya!",
+    "audio_text": "Pasangkan empat musim di Jepang dengan artinya!",
+    "options": [
+      "はる (haru)=Musim semi",
+      "なつ (natsu)=Musim panas",
+      "あき (aki)=Musim gugur",
+      "ふゆ (fuyu)=Musim dingin"
+    ],
+    "answer": "はる (haru)=Musim semi|なつ (natsu)=Musim panas|あき (aki)=Musim gugur|ふゆ (fuyu)=Musim dingin",
+    "hint": "Haru semi, natsu panas, aki gugur, fuyu dingin.",
+    "explanation": "Keempat musim sudah berpasangan tepat.",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-B-05-q20",
+    "skill_id": "jpn-B-05-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-B-harian",
+    "type": "match",
+    "prompt": "Pasangkan nama hari Jepang berikut dengan artinya!",
+    "audio_text": "Pasangkan nama hari Jepang berikut dengan artinya!",
+    "options": [
+      "げつようび (getsuyoubi)=Senin",
+      "すいようび (suiyoubi)=Rabu",
+      "きんようび (kinyoubi)=Jumat",
+      "にちようび (nichiyoubi)=Minggu"
+    ],
+    "answer": "げつようび (getsuyoubi)=Senin|すいようび (suiyoubi)=Rabu|きんようび (kinyoubi)=Jumat|にちようび (nichiyoubi)=Minggu",
+    "hint": "Getsu Senin, sui Rabu, kin Jumat, nichi Minggu.",
+    "explanation": "Semua pasangan nama hari sudah tepat.",
+    "difficulty": 3
+  }
+]

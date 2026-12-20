@@ -179,10 +179,20 @@ fun HomeScreen(
         .distinct()
 
     val availableSubjects = remember(
-        state.activeFase, state.paiParentApproved, state.arabicEnabled, state.schoolType, state.bainaYadaikEnabled
+        state.activeFase,
+        state.paiParentApproved,
+        state.arabicEnabled,
+        state.schoolType,
+        state.bainaYadaikEnabled,
+        state.japaneseEnabled
     ) {
         SubjectKey.availableFor(
-            state.activeFase, state.paiParentApproved, state.arabicEnabled, state.schoolType, state.bainaYadaikEnabled
+            fase = state.activeFase,
+            paiApproved = state.paiParentApproved,
+            arabicEnabled = state.arabicEnabled,
+            schoolType = state.schoolType,
+            bainaYadaikEnabled = state.bainaYadaikEnabled,
+            japaneseEnabled = state.japaneseEnabled
         )
     }
 
@@ -555,6 +565,7 @@ private fun SubjectBoard(
                     palette = palette,
                     progress = state.progressByTopic[entry.topic.id],
                     mastery = state.masteryBySkill[primarySkillId],
+                    sessionSize = state.sessionSize,
                     onClick = { onStartTopic(entry.topic, entry.elementId, entry.elementName) }
                 )
             }
@@ -603,6 +614,7 @@ private fun TopicClayRowCard(
     palette: SubjectClayPalette,
     progress: TopicProgressEntity?,
     mastery: SkillMasteryEntity?,
+    sessionSize: Int,
     onClick: () -> Unit
 ) {
     val stars = (progress?.starsEarned ?: 0).coerceIn(0, 3)
@@ -683,7 +695,7 @@ private fun TopicClayRowCard(
                         modifier = Modifier.weight(1f)
                     )
                     Text(
-                        text = activityLabel(activityType),
+                        text = if (activityType == "drill") "$sessionSize soal" else activityLabel(activityType),
                         style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
                         color = InkMuted,
                         maxLines = 1
@@ -783,11 +795,12 @@ internal fun subjectAccentColor(subject: SubjectKey): Color = when (subject) {
     SubjectKey.BINGGRIS -> DeepBerry
     SubjectKey.PAI -> ForestTeal
     SubjectKey.SENI -> ChartreuseLime
+    SubjectKey.BJEPANG -> com.example.ui.theme.ClaySakuraAccent
 }
 
 internal fun subjectOnAccentColor(subject: SubjectKey): Color = when (subject) {
     SubjectKey.MATEMATIKA, SubjectKey.IPAS, SubjectKey.SENI -> InkNavy
-    SubjectKey.BINDONESIA, SubjectKey.BARAB, SubjectKey.BAINA_YADAIK, SubjectKey.PANCASILA, SubjectKey.BINGGRIS, SubjectKey.PAI -> SurfaceWhite
+    SubjectKey.BINDONESIA, SubjectKey.BARAB, SubjectKey.BAINA_YADAIK, SubjectKey.BJEPANG, SubjectKey.PANCASILA, SubjectKey.BINGGRIS, SubjectKey.PAI -> SurfaceWhite
 }
 
 /** Same shape as res/drawable/ic_subject_arabic.xml, as an ImageVector for the subject tiles. */
@@ -814,6 +827,7 @@ internal fun subjectIcon(subject: SubjectKey): ImageVector = when (subject) {
     SubjectKey.BINGGRIS -> Icons.Rounded.Translate
     SubjectKey.PAI -> Icons.Rounded.AutoStories
     SubjectKey.BARAB, SubjectKey.BAINA_YADAIK -> arabicSubjectIcon
+    SubjectKey.BJEPANG -> Icons.Rounded.Translate
 }
 
 internal fun subjectSubtitle(subject: SubjectKey, fase: String = "B"): String = when (subject) {
@@ -826,4 +840,5 @@ internal fun subjectSubtitle(subject: SubjectKey, fase: String = "B"): String = 
     SubjectKey.PAI -> "Adab, akhlak & ibadah"
     SubjectKey.BARAB -> "Huruf, kata & percakapan"
     SubjectKey.BAINA_YADAIK -> "Kitab Jilid 1 • Semua usia"
+    SubjectKey.BJEPANG -> "Sapaan, angka & huruf Jepang"
 }

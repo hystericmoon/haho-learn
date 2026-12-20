@@ -1,0 +1,360 @@
+[
+  {
+    "id": "jpn-A-03-q01",
+    "skill_id": "jpn-A-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti warna あか (aka)?",
+    "audio_text": "Apa arti warna aka?",
+    "options": [
+      "Merah",
+      "Biru",
+      "Kuning",
+      "Hijau"
+    ],
+    "answer": "Merah",
+    "hint": "Warna buah apel matang dan bendera bagian atas Indonesia.",
+    "explanation": "あか (aka) artinya warna merah.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-03-q02",
+    "skill_id": "jpn-A-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Bahasa Jepang untuk warna \"biru\" adalah ...",
+    "audio_text": "Bahasa Jepang untuk warna biru adalah",
+    "options": [
+      "あお (ao)",
+      "あか (aka)",
+      "しろ (shiro)",
+      "くろ (kuro)"
+    ],
+    "answer": "あお (ao)",
+    "hint": "Kata pendek dua huruf vokal: a-o.",
+    "explanation": "あお (ao) artinya warna biru.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-03-q03",
+    "skill_id": "jpn-A-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti warna きいろ (kiiro)?",
+    "audio_text": "Apa arti warna kiiro?",
+    "options": [
+      "Kuning",
+      "Hijau",
+      "Putih",
+      "Hitam"
+    ],
+    "answer": "Kuning",
+    "hint": "Warna pisang matang dan bunga matahari.",
+    "explanation": "きいろ (kiiro) artinya warna kuning.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-03-q04",
+    "skill_id": "jpn-A-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Bahasa Jepang untuk warna \"hijau\" adalah ...",
+    "audio_text": "Bahasa Jepang untuk warna hijau adalah",
+    "options": [
+      "みどり (midori)",
+      "きいろ (kiiro)",
+      "あお (ao)",
+      "ちゃいろ (chairo)"
+    ],
+    "answer": "みどり (midori)",
+    "hint": "Warna daun segar dan rumput di taman.",
+    "explanation": "みどり (midori) artinya warna hijau.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-03-q05",
+    "skill_id": "jpn-A-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti warna しろ (shiro)?",
+    "audio_text": "Apa arti warna shiro?",
+    "options": [
+      "Putih",
+      "Hitam",
+      "Merah muda",
+      "Ungu"
+    ],
+    "answer": "Putih",
+    "hint": "Warna awan cerah dan kertas gambar bersih.",
+    "explanation": "しろ (shiro) artinya warna putih.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-03-q06",
+    "skill_id": "jpn-A-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Bahasa Jepang untuk warna \"hitam\" adalah ...",
+    "audio_text": "Bahasa Jepang untuk warna hitam adalah",
+    "options": [
+      "くろ (kuro)",
+      "しろ (shiro)",
+      "あか (aka)",
+      "あお (ao)"
+    ],
+    "answer": "くろ (kuro)",
+    "hint": "Lawan warna dari しろ (shiro).",
+    "explanation": "くろ (kuro) artinya warna hitam.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-03-q07",
+    "skill_id": "jpn-A-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Warna daun pohon yang segar di taman disebut ...",
+    "audio_text": "Warna daun pohon yang segar di taman disebut",
+    "options": [
+      "みどり (midori)",
+      "あか (aka)",
+      "くろ (kuro)",
+      "ピンク (pinku)"
+    ],
+    "answer": "みどり (midori)",
+    "hint": "Daun segar berwarna hijau.",
+    "explanation": "Daun berwarna hijau, dalam bahasa Jepang disebut みどり (midori).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-03-q08",
+    "skill_id": "jpn-A-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Warna langit cerah di siang hari disebut ...",
+    "audio_text": "Warna langit cerah di siang hari disebut",
+    "options": [
+      "あお (ao)",
+      "きいろ (kiiro)",
+      "ちゃいろ (chairo)",
+      "くろ (kuro)"
+    ],
+    "answer": "あお (ao)",
+    "hint": "Langit cerah berwarna biru.",
+    "explanation": "Langit cerah berwarna biru, yaitu あお (ao).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-03-q09",
+    "skill_id": "jpn-A-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti warna ちゃいろ (chairo)?",
+    "audio_text": "Apa arti warna chairo?",
+    "options": [
+      "Cokelat",
+      "Ungu",
+      "Jingga",
+      "Abu-abu"
+    ],
+    "answer": "Cokelat",
+    "hint": "Berasal dari kata cha (teh) dan iro (warna).",
+    "explanation": "ちゃいろ (chairo) artinya warna cokelat seperti warna teh.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-03-q10",
+    "skill_id": "jpn-A-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti warna むらさき (murasaki)?",
+    "audio_text": "Apa arti warna murasaki?",
+    "options": [
+      "Ungu",
+      "Kuning",
+      "Putih",
+      "Merah"
+    ],
+    "answer": "Ungu",
+    "hint": "Warna buah anggur matang dan terong.",
+    "explanation": "むらさき (murasaki) artinya warna ungu.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-03-q11",
+    "skill_id": "jpn-A-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Bahasa Jepang untuk warna \"merah muda\" adalah ...",
+    "audio_text": "Bahasa Jepang untuk warna merah muda adalah",
+    "options": [
+      "ピンク (pinku)",
+      "オレンジ (orenji)",
+      "くろ (kuro)",
+      "みどり (midori)"
+    ],
+    "answer": "ピンク (pinku)",
+    "hint": "Sering ditulis dengan katakana mirip bahasa Inggris pink.",
+    "explanation": "ピンク (pinku) artinya warna merah muda seperti kelopak sakura.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-03-q12",
+    "skill_id": "jpn-A-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Bahasa Jepang untuk warna \"jingga\" adalah ...",
+    "audio_text": "Bahasa Jepang untuk warna jingga adalah",
+    "options": [
+      "オレンジ (orenji)",
+      "ピンク (pinku)",
+      "しろ (shiro)",
+      "むらさき (murasaki)"
+    ],
+    "answer": "オレンジ (orenji)",
+    "hint": "Warna buah jeruk matang.",
+    "explanation": "オレンジ (orenji) artinya warna jingga.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-03-q13",
+    "skill_id": "jpn-A-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Warna bendera Indonesia adalah merah dan putih. Dalam bahasa Jepang disebut ...",
+    "audio_text": "Warna bendera Indonesia adalah merah dan putih. Dalam bahasa Jepang disebut",
+    "options": [
+      "あか と しろ (aka to shiro)",
+      "あお と くろ (ao to kuro)",
+      "みどり と きいろ (midori to kiiro)",
+      "ちゃいろ と むらさき (chairo to murasaki)"
+    ],
+    "answer": "あか と しろ (aka to shiro)",
+    "hint": "Merah adalah aka, putih adalah shiro.",
+    "explanation": "Merah putih dalam bahasa Jepang adalah あか と しろ (aka to shiro).",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-03-q14",
+    "skill_id": "jpn-A-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Jika cat あか (aka) dicampur きいろ (kiiro), warna baru yang muncul adalah ...",
+    "audio_text": "Jika cat aka dicampur kiiro, warna baru yang muncul adalah",
+    "options": [
+      "オレンジ (orenji)",
+      "みどり (midori)",
+      "くろ (kuro)",
+      "しろ (shiro)"
+    ],
+    "answer": "オレンジ (orenji)",
+    "hint": "Merah dicampur kuning menghasilkan jingga.",
+    "explanation": "あか (merah) + きいろ (kuning) menghasilkan オレンジ (jingga).",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-03-q15",
+    "skill_id": "jpn-A-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Jika cat あお (ao) dicampur きいろ (kiiro), warna yang terbentuk adalah ...",
+    "audio_text": "Jika cat ao dicampur kiiro, warna yang terbentuk adalah",
+    "options": [
+      "みどり (midori)",
+      "あか (aka)",
+      "ピンク (pinku)",
+      "ちゃいろ (chairo)"
+    ],
+    "answer": "みどり (midori)",
+    "hint": "Biru dicampur kuning menghasilkan hijau.",
+    "explanation": "あお (biru) + きいろ (kuning) menghasilkan みどり (hijau).",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-03-q16",
+    "skill_id": "jpn-A-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti kata いろ (iro)?",
+    "audio_text": "Apa arti kata iro?",
+    "options": [
+      "Warna",
+      "Angka",
+      "Benda",
+      "Sapaan"
+    ],
+    "answer": "Warna",
+    "hint": "Muncul pada kata kiiro dan chairo.",
+    "explanation": "いろ (iro) artinya warna.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-03-q17",
+    "skill_id": "jpn-A-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "order",
+    "prompt": "Susun frasa \"merah dan putih\" dalam bahasa Jepang:",
+    "audio_text": "Susun frasa merah dan putih dalam bahasa Jepang",
+    "options": [
+      "と (to)",
+      "しろ (shiro)",
+      "あか (aka)"
+    ],
+    "answer": "あか (aka),と (to),しろ (shiro)",
+    "hint": "Kata penghubung と (to = dan) berada di tengah.",
+    "explanation": "Susunan yang tepat: あか と しろ (aka to shiro).",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-A-03-q18",
+    "skill_id": "jpn-A-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "order",
+    "prompt": "Susun frasa \"biru dan hijau\" dalam bahasa Jepang:",
+    "audio_text": "Susun frasa biru dan hijau dalam bahasa Jepang",
+    "options": [
+      "と (to)",
+      "みどり (midori)",
+      "あお (ao)"
+    ],
+    "answer": "あお (ao),と (to),みどり (midori)",
+    "hint": "Letakkan あお (biru) di awal, lalu と (dan), lalu みどり (hijau).",
+    "explanation": "Susunan yang tepat: あお と みどり (ao to midori).",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-A-03-q19",
+    "skill_id": "jpn-A-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "match",
+    "prompt": "Pasangkan warna bahasa Jepang berikut dengan artinya!",
+    "audio_text": "Pasangkan warna bahasa Jepang berikut dengan artinya!",
+    "options": [
+      "あか (aka)=Merah",
+      "あお (ao)=Biru",
+      "きいろ (kiiro)=Kuning",
+      "みどり (midori)=Hijau"
+    ],
+    "answer": "あか (aka)=Merah|あお (ao)=Biru|きいろ (kiiro)=Kuning|みどり (midori)=Hijau",
+    "hint": "Aka merah, ao biru, kiiro kuning, midori hijau.",
+    "explanation": "Keempat warna dasar sudah cocok.",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-A-03-q20",
+    "skill_id": "jpn-A-03-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "match",
+    "prompt": "Pasangkan warna berikut dengan artinya dalam bahasa Indonesia!",
+    "audio_text": "Pasangkan warna berikut dengan artinya dalam bahasa Indonesia!",
+    "options": [
+      "しろ (shiro)=Putih",
+      "くろ (kuro)=Hitam",
+      "ちゃいろ (chairo)=Cokelat",
+      "むらさき (murasaki)=Ungu"
+    ],
+    "answer": "しろ (shiro)=Putih|くろ (kuro)=Hitam|ちゃいろ (chairo)=Cokelat|むらさき (murasaki)=Ungu",
+    "hint": "Ingat pasangan lawan shiro (putih) dan kuro (hitam).",
+    "explanation": "Semua pasangan warna sudah benar.",
+    "difficulty": 3
+  }
+]

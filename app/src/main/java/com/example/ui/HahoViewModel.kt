@@ -166,7 +166,9 @@ data class HomeUiState(
     val paiParentApproved: Boolean = true,
     val arabicEnabled: Boolean = false,
     val bainaYadaikEnabled: Boolean = false,
+    val japaneseEnabled: Boolean = false,
     val schoolType: String = SchoolType.UMUM.id,
+    val sessionSize: Int = DynamicQuestionEngine.DEFAULT_SESSION_SIZE,
     /** Null = not tried yet; true = no Arabic voice worked; false = Arabic was spoken. */
     val arabicVoiceMissing: Boolean = false,
     val arabicVoiceStatus: String = "",
@@ -337,6 +339,13 @@ class HahoViewModel(
             ).orEmpty().ifBlank { com.example.audio.GeminiTtsEngine.DEFAULT_VOICE },
             speechRate = audioPrefs.getFloat("speech_rate", 0.96f),
             selectedVoiceId = audioPrefs.getString("selected_voice_id", "").orEmpty(),
+            sessionSize = audioPrefs.getInt(
+                "practice_session_size",
+                DynamicQuestionEngine.DEFAULT_SESSION_SIZE
+            ).let { saved ->
+                if (saved in DynamicQuestionEngine.ALLOWED_SESSION_SIZES) saved
+                else DynamicQuestionEngine.DEFAULT_SESSION_SIZE
+            },
             isSignedIn = currentUserId.isNotBlank(),
             signedInEmail = currentUserEmail.orEmpty(),
             signedInDisplayName = currentUserDisplayName.orEmpty()
@@ -456,13 +465,14 @@ class HahoViewModel(
 
                 val arabicOn = activeChild?.arabicEnabled ?: false
                 val bainaYadaikOn = activeChild?.let { isBainaYadaikEnabledFor(it.cloudKey) } ?: false
+                val japaneseOn = activeChild?.japaneseEnabled ?: false
                 val activeBuddy = activeChild?.let { paperBuddyFor(it.cloudKey) } ?: PaperBuddy.ORIGAMI_BOAT
                 val scrapbookScene = activeChild?.let { scrapbookSceneFor(it.cloudKey) } ?: "kebun"
                 val scrapbookItems = activeChild?.let { scrapbookPlacementsFor(it.cloudKey) } ?: emptyList()
                 val pinnedIds = activeChild?.let { pinnedTopicIdsFor(it.cloudKey) } ?: emptySet()
                 val schoolType = SchoolType.fromId(activeChild?.schoolType).id
                 val effectiveSubject = if (_homeState.value.activeSubject.isAvailableIn(
-                        fase, paiApproved, arabicOn, schoolType, bainaYadaikOn
+                        fase, paiApproved, arabicOn, schoolType, bainaYadaikOn, japaneseOn
                     )
                 ) {
                     _homeState.value.activeSubject
@@ -502,6 +512,7 @@ class HahoViewModel(
                         paiParentApproved = paiApproved,
                         arabicEnabled = arabicOn,
                         bainaYadaikEnabled = bainaYadaikOn,
+                        japaneseEnabled = japaneseOn,
                         schoolType = schoolType,
                         autoUpdateEnabled = autoUpdate,
                         updateManifestUrl = manifestUrl,
@@ -518,14 +529,15 @@ class HahoViewModel(
                         paiApproved = paiApproved,
                         arabicEnabled = arabicOn,
                         bainaYadaikEnabled = bainaYadaikOn,
+                        japaneseEnabled = japaneseOn,
                         schoolType = schoolType,
                         progressMap = progressMap
                     )
-                    refreshPinnedTopics(fase, paiApproved, arabicOn, schoolType, bainaYadaikOn, pinnedIds)
+                    refreshPinnedTopics(fase, paiApproved, arabicOn, schoolType, bainaYadaikOn, japaneseOn, pinnedIds)
                 }
 
                 if (currentScreen == AppScreen.PARENT_DASHBOARD && kelas in 1..6) {
-                    refreshParentDashboardData(fase, kelas, paiApproved, progressMap, masteryMap, arabicOn, schoolType, bainaYadaikOn)
+                    refreshParentDashboardData(fase, kelas, paiApproved, progressMap, masteryMap, arabicOn, schoolType, bainaYadaikOn, japaneseOn)
                 }
 
                 val desiredKey = "${effectiveSubject.id}_$fase"
@@ -548,6 +560,7 @@ class HahoViewModel(
         paiApproved: Boolean,
         arabicEnabled: Boolean,
         bainaYadaikEnabled: Boolean = false,
+        japaneseEnabled: Boolean = false,
         schoolType: String = SchoolType.UMUM.id,
         progressMap: Map<String, TopicProgressEntity>
     ) {
@@ -558,7 +571,8 @@ class HahoViewModel(
                     includePai = paiApproved,
                     includeArabic = arabicEnabled,
                     schoolType = schoolType,
-                    includeBainaYadaik = bainaYadaikEnabled
+                    includeBainaYadaik = bainaYadaikEnabled,
+                    includeJapanese = japaneseEnabled
                 )
                 val counts = linkedMapOf<SubjectKey, Pair<Int, Int>>()
                 for ((subj, cur) in all) {
@@ -599,10 +613,21 @@ class HahoViewModel(
                 paiApproved = state.paiParentApproved,
                 arabicEnabled = state.arabicEnabled,
                 bainaYadaikEnabled = state.bainaYadaikEnabled,
+                japaneseEnabled = state.japaneseEnabled,
                 schoolType = state.schoolType,
                 progressMap = state.progressByTopic
             )
         }
+    }
+
+    fun setSessionSize(size: Int) {
+        val safe = if (size in DynamicQuestionEngine.ALLOWED_SESSION_SIZES) {
+            size
+        } else {
+            DynamicQuestionEngine.DEFAULT_SESSION_SIZE
+        }
+        audioPrefs.edit().putInt("practice_session_size", safe).apply()
+        _homeState.update { it.copy(sessionSize = safe) }
     }
 
     fun toggleGeminiTts(enabled: Boolean) {
@@ -917,6 +942,14 @@ class HahoViewModel(
         }
     }
 
+    fun setJapaneseEnabled(enabled: Boolean) {
+        val childId = _homeState.value.activeChildId
+        viewModelScope.launch {
+            repository.setJapaneseEnabled(childId, enabled)
+            pushChildAndHouseholdInBackground(childId)
+        }
+    }
+
     private fun paperBuddyFor(cloudKey: Long): PaperBuddy =
         PaperBuddy.fromId(audioPrefs.getString("paper_buddy_$cloudKey", PaperBuddy.ORIGAMI_BOAT.id))
 
@@ -951,6 +984,7 @@ class HahoViewModel(
                 paiApproved = state.paiParentApproved,
                 arabicEnabled = state.arabicEnabled,
                 bainaYadaikEnabled = enabled,
+                japaneseEnabled = state.japaneseEnabled,
                 schoolType = state.schoolType,
                 progressMap = state.progressByTopic
             )
@@ -962,7 +996,8 @@ class HahoViewModel(
                 masteryMap = state.masteryBySkill,
                 arabicEnabled = state.arabicEnabled,
                 schoolType = state.schoolType,
-                bainaYadaikEnabled = enabled
+                bainaYadaikEnabled = enabled,
+                japaneseEnabled = state.japaneseEnabled
             )
         }
     }
@@ -1268,7 +1303,12 @@ class HahoViewModel(
             val paiApproved = _homeState.value.paiParentApproved
             val currentSubj = _homeState.value.activeSubject
             val subject = if (currentSubj.isAvailableIn(
-                    fase, paiApproved, _homeState.value.arabicEnabled, _homeState.value.schoolType, _homeState.value.bainaYadaikEnabled
+                    fase,
+                    paiApproved,
+                    _homeState.value.arabicEnabled,
+                    _homeState.value.schoolType,
+                    _homeState.value.bainaYadaikEnabled,
+                    _homeState.value.japaneseEnabled
                 )
             ) {
                 currentSubj
@@ -1297,7 +1337,8 @@ class HahoViewModel(
                     masteryMap = snap.masteryBySkill,
                     arabicEnabled = snap.arabicEnabled,
                     schoolType = snap.schoolType,
-                    bainaYadaikEnabled = snap.bainaYadaikEnabled
+                    bainaYadaikEnabled = snap.bainaYadaikEnabled,
+                    japaneseEnabled = snap.japaneseEnabled
                 )
                 _homeState.update { it.copy(screen = AppScreen.PARENT_DASHBOARD) }
             } else {
@@ -1405,7 +1446,12 @@ class HahoViewModel(
         viewModelScope.launch {
             val items = try {
                 val bundledItems = repository.loadTopicItems(subject.id, topic.itemsFile)
-                DynamicQuestionEngine.prepareSessionItems(subject, topic, bundledItems)
+                DynamicQuestionEngine.prepareSessionItems(
+                    subject = subject,
+                    topic = topic,
+                    bundledItems = bundledItems,
+                    sessionSize = _homeState.value.sessionSize
+                )
             } catch (e: CancellationException) {
                 throw e
             } catch (e: Exception) {
@@ -1461,7 +1507,8 @@ class HahoViewModel(
                     includePai = state.paiParentApproved,
                     includeArabic = state.arabicEnabled,
                     schoolType = state.schoolType,
-                    includeBainaYadaik = state.bainaYadaikEnabled
+                    includeBainaYadaik = state.bainaYadaikEnabled,
+                    includeJapanese = state.japaneseEnabled
                 )
                 val collected = mutableListOf<PracticeItem>()
                 val usedIds = mutableSetOf<String>()
@@ -1600,7 +1647,8 @@ class HahoViewModel(
                     includePai = state.paiParentApproved,
                     includeArabic = state.arabicEnabled,
                     schoolType = state.schoolType,
-                    includeBainaYadaik = state.bainaYadaikEnabled
+                    includeBainaYadaik = state.bainaYadaikEnabled,
+                    includeJapanese = state.japaneseEnabled
                 )
                 val collected = mutableListOf<PracticeItem>()
                 val usedIds = mutableSetOf<String>()
@@ -1735,6 +1783,7 @@ class HahoViewModel(
         arabicEnabled: Boolean,
         schoolType: String,
         bainaYadaikEnabled: Boolean,
+        japaneseEnabled: Boolean,
         pinnedIds: Set<String>
     ) {
         if (pinnedIds.isEmpty()) {
@@ -1748,7 +1797,8 @@ class HahoViewModel(
                     includePai = paiApproved,
                     includeArabic = arabicEnabled,
                     schoolType = schoolType,
-                    includeBainaYadaik = bainaYadaikEnabled
+                    includeBainaYadaik = bainaYadaikEnabled,
+                    includeJapanese = japaneseEnabled
                 )
                 val resolved = mutableListOf<UpcomingTopicItem>()
                 for ((subj, cur) in allCurricula) {
@@ -1786,6 +1836,7 @@ class HahoViewModel(
             arabicEnabled = st.arabicEnabled,
             schoolType = st.schoolType,
             bainaYadaikEnabled = st.bainaYadaikEnabled,
+            japaneseEnabled = st.japaneseEnabled,
             pinnedIds = current
         )
     }
@@ -1875,7 +1926,8 @@ class HahoViewModel(
                     includePai = st.paiParentApproved,
                     includeArabic = st.arabicEnabled,
                     schoolType = st.schoolType,
-                    includeBainaYadaik = st.bainaYadaikEnabled
+                    includeBainaYadaik = st.bainaYadaikEnabled,
+                    includeJapanese = st.japaneseEnabled
                 )
                 val mistakes = DailyMissionEngine.prioritizeMistakes(
                     repository.getMistakesForChildOnce(st.activeChildId),
@@ -1926,7 +1978,8 @@ class HahoViewModel(
                     includePai = state.paiParentApproved,
                     includeArabic = state.arabicEnabled,
                     schoolType = state.schoolType,
-                    includeBainaYadaik = state.bainaYadaikEnabled
+                    includeBainaYadaik = state.bainaYadaikEnabled,
+                    includeJapanese = state.japaneseEnabled
                 )
                 val collected = mutableListOf<PracticeItem>()
                 val usedSubjects = mutableListOf<SubjectKey>()
@@ -2973,7 +3026,8 @@ class HahoViewModel(
             masteryMap = home.masteryBySkill,
             arabicEnabled = home.arabicEnabled,
             schoolType = home.schoolType,
-            bainaYadaikEnabled = home.bainaYadaikEnabled
+            bainaYadaikEnabled = home.bainaYadaikEnabled,
+            japaneseEnabled = home.japaneseEnabled
         )
     }
 
@@ -2985,7 +3039,8 @@ class HahoViewModel(
         masteryMap: Map<String, SkillMasteryEntity>,
         arabicEnabled: Boolean = false,
         schoolType: String = SchoolType.UMUM.id,
-        bainaYadaikEnabled: Boolean = false
+        bainaYadaikEnabled: Boolean = false,
+        japaneseEnabled: Boolean = false
     ) {
         viewModelScope.launch {
             try {
@@ -2994,7 +3049,8 @@ class HahoViewModel(
                     includePai = true,
                     includeArabic = arabicEnabled,
                     schoolType = schoolType,
-                    includeBainaYadaik = bainaYadaikEnabled
+                    includeBainaYadaik = bainaYadaikEnabled,
+                    includeJapanese = japaneseEnabled
                 )
                 val summaries = mutableListOf<CpElementSummary>()
                 val upcoming = mutableListOf<UpcomingTopicItem>()
@@ -3092,7 +3148,8 @@ class HahoViewModel(
                 _homeState.value.paiParentApproved,
                 _homeState.value.arabicEnabled,
                 _homeState.value.schoolType,
-                _homeState.value.bainaYadaikEnabled
+                _homeState.value.bainaYadaikEnabled,
+                _homeState.value.japaneseEnabled
             )
         ) {
             _homeState.update { it.copy(activeSubject = subject) }

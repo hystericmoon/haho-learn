@@ -11,8 +11,8 @@ import java.util.Locale
  */
 object DailyMissionEngine {
 
-    const val TARGET_SESSION_SIZE = 6
-    const val MAX_MISTAKE_SLOTS = 2
+    const val TARGET_SESSION_SIZE = 8
+    const val MAX_MISTAKE_SLOTS = 3
     const val MAX_REVIEW_SLOTS = 2
 
     fun todayDateKey(nowMillis: Long = System.currentTimeMillis()): String {

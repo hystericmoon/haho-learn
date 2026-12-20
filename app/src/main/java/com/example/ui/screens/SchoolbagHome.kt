@@ -21,6 +21,7 @@ import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -75,6 +76,7 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.derivedStateOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
@@ -85,6 +87,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.clipToBounds
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
@@ -714,39 +717,277 @@ internal fun TodayRoom(
     val reducedMotion = isReducedMotionEnabled()
     val pagerState = rememberPagerState(initialPage = 0, pageCount = { 2 })
     val scope = rememberCoroutineScope()
+    val pageProgress by remember {
+        derivedStateOf {
+            (pagerState.currentPage + pagerState.currentPageOffsetFraction).coerceIn(0f, 1f)
+        }
+    }
 
-    // Single shared lightweight ambient animation clock for sea, clouds, and ship/buddy
-    val ambientClock = if (!reducedMotion) {
+    // Shared ambient animation clocks: calm ocean bob, very slow right-to-left clouds, gentle paper planes
+    val wavePhase: Float
+    val cloudSlowA: Float
+    val cloudSlowB: Float
+    val planeL2R: Float
+    val planeR2L: Float
+    val planeDistantL2R: Float
+    if (!reducedMotion) {
         val infinite = rememberInfiniteTransition(label = "clay_world_clock")
-        val value by infinite.animateFloat(
+        wavePhase = infinite.animateFloat(
             initialValue = 0f,
             targetValue = 1f,
             animationSpec = infiniteRepeatable(
-                animation = tween(durationMillis = 4600, easing = LinearEasing),
+                animation = tween(durationMillis = 5400, easing = LinearEasing),
                 repeatMode = RepeatMode.Restart
             ),
-            label = "world_phase"
-        )
-        value
-    } else 0f
+            label = "world_wave_phase"
+        ).value
+        cloudSlowA = infinite.animateFloat(
+            initialValue = 0f,
+            targetValue = 1f,
+            animationSpec = infiniteRepeatable(
+                animation = tween(durationMillis = 44_000, easing = LinearEasing),
+                repeatMode = RepeatMode.Restart
+            ),
+            label = "world_cloud_slow_a"
+        ).value
+        cloudSlowB = infinite.animateFloat(
+            initialValue = 0f,
+            targetValue = 1f,
+            animationSpec = infiniteRepeatable(
+                animation = tween(durationMillis = 62_000, easing = LinearEasing),
+                repeatMode = RepeatMode.Restart
+            ),
+            label = "world_cloud_slow_b"
+        ).value
+        planeL2R = infinite.animateFloat(
+            initialValue = 0f,
+            targetValue = 1f,
+            animationSpec = infiniteRepeatable(
+                animation = tween(durationMillis = 19_000, easing = LinearEasing),
+                repeatMode = RepeatMode.Restart
+            ),
+            label = "world_plane_l2r"
+        ).value
+        planeR2L = infinite.animateFloat(
+            initialValue = 0f,
+            targetValue = 1f,
+            animationSpec = infiniteRepeatable(
+                animation = tween(durationMillis = 24_000, easing = LinearEasing),
+                repeatMode = RepeatMode.Restart
+            ),
+            label = "world_plane_r2l"
+        ).value
+        planeDistantL2R = infinite.animateFloat(
+            initialValue = 0f,
+            targetValue = 1f,
+            animationSpec = infiniteRepeatable(
+                animation = tween(durationMillis = 29_000, easing = LinearEasing),
+                repeatMode = RepeatMode.Restart
+            ),
+            label = "world_plane_distant_l2r"
+        ).value
+    } else {
+        wavePhase = 0f
+        cloudSlowA = 0.28f
+        cloudSlowB = 0.72f
+        planeL2R = 0.26f
+        planeR2L = 0.68f
+        planeDistantL2R = 0.56f
+    }
 
-    val angle = (ambientClock * 2.0 * PI)
-    val waveSwayPx = (sin(angle) * 6.0).toFloat()
-    val cloudDriftPx = (sin(angle) * 16.0).toFloat()
-    val boatBobPx = (sin(angle) * 7.5).toFloat()
-    val boatTiltDeg = (cos(angle) * 2.1).toFloat()
+    val waveAngle = wavePhase * 2.0 * PI
+    val waveSwayPx = (sin(waveAngle) * 4.5).toFloat()
+    val boatBobPx = (sin(waveAngle) * 7.5).toFloat()
+    val boatTiltDeg = (cos(waveAngle) * 2.1).toFloat()
 
     // Top clearance for floating translucent SchoolbagTopBar
     val topBarClearance = if (isWide) 74.dp else 72.dp
     // Bottom clearance for floating frosted-glass dock on phone/portrait
     val bottomDockClearance = if (isWide) 20.dp else 94.dp
 
-    Box(
+    BoxWithConstraints(
         modifier = modifier
             .fillMaxSize()
+            .clipToBounds()
             .background(Color(0xFFCDE9F8))
             .testTag("room_today")
     ) {
+        val stageWidthDp = maxWidth
+
+        // Shared seamless world backdrop: continuous sky + smooth parallax crossfade (ocean <-> study desk)
+        Image(
+            painter = painterResource(id = R.drawable.clay_world_ocean_bg),
+            contentDescription = null,
+            contentScale = ContentScale.Crop,
+            modifier = Modifier
+                .fillMaxSize()
+                .graphicsLayer {
+                    val oceanAlpha = (1f - pageProgress).coerceIn(0f, 1f)
+                    alpha = oceanAlpha
+                    scaleX = 1.06f + pageProgress * 0.03f
+                    scaleY = 1.06f + pageProgress * 0.03f
+                    translationX = (waveSwayPx - pageProgress * 34f) * density
+                }
+        )
+        Image(
+            painter = painterResource(id = R.drawable.clay_world_study_bg),
+            contentDescription = null,
+            contentScale = ContentScale.Crop,
+            modifier = Modifier
+                .fillMaxSize()
+                .graphicsLayer {
+                    val studyAlpha = pageProgress.coerceIn(0f, 1f)
+                    alpha = studyAlpha
+                    scaleX = 1.04f + (1f - studyAlpha) * 0.03f
+                    scaleY = 1.04f + (1f - studyAlpha) * 0.03f
+                    translationX = ((1f - studyAlpha) * 34f - waveSwayPx * 0.30f) * density
+                    translationY = (1f - studyAlpha) * 14f * density
+                }
+        )
+
+        // Shared sky atmosphere: 2 calm static edge clouds + 2 very slow R->L drifting clouds + tiny origami planes
+        val skyAtmosphereAlpha = (1f - pageProgress).coerceIn(0f, 1f)
+        if (skyAtmosphereAlpha > 0.01f) {
+            Box(
+                modifier = Modifier
+                    .fillMaxSize()
+                    .windowInsetsPadding(WindowInsets.statusBars)
+                    .graphicsLayer { alpha = skyAtmosphereAlpha }
+            ) {
+                val skyBaseTop = topBarClearance + if (isWide) 136.dp else 164.dp
+                val staticLeftW = if (isWide) 168.dp else 128.dp
+                val staticRightW = if (isWide) 182.dp else 138.dp
+                val driftCloud1W = if (isWide) 184.dp else 142.dp
+                val driftCloud2W = if (isWide) 132.dp else 104.dp
+
+                // Static anchor cloud hanging peacefully on the left
+                Image(
+                    painter = painterResource(id = R.drawable.clay_cloud_a),
+                    contentDescription = null,
+                    contentScale = ContentScale.Fit,
+                    modifier = Modifier
+                        .align(Alignment.TopStart)
+                        .offset(
+                            x = if (isWide) (-22).dp else (-36).dp,
+                            y = skyBaseTop + 6.dp
+                        )
+                        .width(staticLeftW)
+                        .graphicsLayer { alpha = 0.86f }
+                )
+
+                // Static anchor cloud hanging peacefully on the right
+                Image(
+                    painter = painterResource(id = R.drawable.clay_cloud_b),
+                    contentDescription = null,
+                    contentScale = ContentScale.Fit,
+                    modifier = Modifier
+                        .align(Alignment.TopStart)
+                        .offset(
+                            x = stageWidthDp - staticRightW + if (isWide) 28.dp else 36.dp,
+                            y = skyBaseTop + 26.dp
+                        )
+                        .width(staticRightW)
+                        .graphicsLayer { alpha = 0.84f }
+                )
+
+                // Slow drifting cloud 1 (right -> left across the open sky)
+                val cloud1Start = stageWidthDp + 36.dp
+                val cloud1End = -driftCloud1W - 36.dp
+                val cloud1X = cloud1Start + (cloud1End - cloud1Start) * cloudSlowA
+                Image(
+                    painter = painterResource(id = R.drawable.clay_cloud_b),
+                    contentDescription = null,
+                    contentScale = ContentScale.Fit,
+                    modifier = Modifier
+                        .align(Alignment.TopStart)
+                        .offset(x = cloud1X, y = skyBaseTop + 2.dp)
+                        .width(driftCloud1W)
+                        .graphicsLayer { alpha = 0.90f }
+                )
+
+                // Slow drifting cloud 2 (even slower right -> left, phase-offset so they stay naturally spaced)
+                val cloud2Progress = (cloudSlowB + 0.52f) % 1f
+                val cloud2Start = stageWidthDp + 48.dp
+                val cloud2End = -driftCloud2W - 48.dp
+                val cloud2X = cloud2Start + (cloud2End - cloud2Start) * cloud2Progress
+                Image(
+                    painter = painterResource(id = R.drawable.clay_cloud_a),
+                    contentDescription = null,
+                    contentScale = ContentScale.Fit,
+                    modifier = Modifier
+                        .align(Alignment.TopStart)
+                        .offset(x = cloud2X, y = skyBaseTop + if (isWide) 54.dp else 64.dp)
+                        .width(driftCloud2W)
+                        .graphicsLayer { alpha = 0.72f }
+                )
+
+                // Tiny 100%-inanimate origami paper plane 1: gliding left -> right (flipped nose-right)
+                val plane1W = if (isWide) 46.dp else 38.dp
+                val plane1Start = -plane1W - 24.dp
+                val plane1End = stageWidthDp + 24.dp
+                val plane1X = plane1Start + (plane1End - plane1Start) * planeL2R
+                val plane1WaveY = (sin(planeL2R * 4.0 * PI) * 7.0).toFloat()
+                val plane1Pitch = (cos(planeL2R * 4.0 * PI) * 4.0).toFloat()
+                Image(
+                    painter = painterResource(id = R.drawable.clay_sky_plane),
+                    contentDescription = null,
+                    contentScale = ContentScale.Fit,
+                    modifier = Modifier
+                        .align(Alignment.TopStart)
+                        .offset(x = plane1X, y = skyBaseTop + 14.dp + plane1WaveY.dp)
+                        .width(plane1W)
+                        .graphicsLayer {
+                            scaleX = -1f
+                            rotationZ = -plane1Pitch
+                            alpha = 0.92f
+                        }
+                )
+
+                // Tiny 100%-inanimate origami paper plane 2: gliding right -> left (nose-left)
+                val plane2W = if (isWide) 40.dp else 33.dp
+                val plane2Progress = (planeR2L + 0.45f) % 1f
+                val plane2Start = stageWidthDp + 24.dp
+                val plane2End = -plane2W - 24.dp
+                val plane2X = plane2Start + (plane2End - plane2Start) * plane2Progress
+                val plane2WaveY = (sin(plane2Progress * 4.0 * PI) * 5.5).toFloat()
+                val plane2Pitch = (cos(plane2Progress * 4.0 * PI) * 3.5).toFloat()
+                Image(
+                    painter = painterResource(id = R.drawable.clay_sky_plane),
+                    contentDescription = null,
+                    contentScale = ContentScale.Fit,
+                    modifier = Modifier
+                        .align(Alignment.TopStart)
+                        .offset(x = plane2X, y = skyBaseTop + if (isWide) 52.dp else 62.dp + plane2WaveY.dp)
+                        .width(plane2W)
+                        .graphicsLayer {
+                            rotationZ = plane2Pitch
+                            alpha = 0.86f
+                        }
+                )
+
+                // Distant tiny origami paper plane 3: gliding left -> right higher & smaller for depth
+                val plane3W = if (isWide) 30.dp else 24.dp
+                val plane3Progress = (planeDistantL2R + 0.72f) % 1f
+                val plane3Start = -plane3W - 20.dp
+                val plane3End = stageWidthDp + 20.dp
+                val plane3X = plane3Start + (plane3End - plane3Start) * plane3Progress
+                val plane3WaveY = (sin(plane3Progress * 4.0 * PI) * 4.0).toFloat()
+                Image(
+                    painter = painterResource(id = R.drawable.clay_sky_plane),
+                    contentDescription = null,
+                    contentScale = ContentScale.Fit,
+                    modifier = Modifier
+                        .align(Alignment.TopStart)
+                        .offset(x = plane3X, y = skyBaseTop + if (isWide) 78.dp else 94.dp + plane3WaveY.dp)
+                        .width(plane3W)
+                        .graphicsLayer {
+                            scaleX = -1f
+                            alpha = 0.74f
+                        }
+                )
+            }
+        }
+
         HorizontalPager(
             state = pagerState,
             modifier = Modifier.fillMaxSize()
@@ -755,8 +996,7 @@ internal fun TodayRoom(
                 0 -> OceanMissionWorldPage(
                     state = state,
                     isWide = isWide,
-                    waveSwayPx = waveSwayPx,
-                    cloudDriftPx = cloudDriftPx,
+                    pageProgress = pageProgress,
                     boatBobPx = boatBobPx,
                     boatTiltDeg = boatTiltDeg,
                     topClearance = topBarClearance,
@@ -770,7 +1010,7 @@ internal fun TodayRoom(
                     state = state,
                     isWide = isWide,
                     activeStop = activeStop,
-                    waveSwayPx = waveSwayPx,
+                    pageProgress = pageProgress,
                     boatBobPx = boatBobPx,
                     topClearance = topBarClearance,
                     bottomClearance = bottomDockClearance,
@@ -829,13 +1069,27 @@ internal fun TodayRoom(
                 WorldSwitchChip(
                     label = "Misi Harian",
                     selected = pagerState.currentPage == 0,
-                    onClick = { scope.launch { pagerState.animateScrollToPage(0) } },
+                    onClick = {
+                        scope.launch {
+                            pagerState.animateScrollToPage(
+                                page = 0,
+                                animationSpec = tween(durationMillis = 520, easing = FastOutSlowInEasing)
+                            )
+                        }
+                    },
                     modifier = Modifier.testTag("today_world_tab_mission")
                 )
                 WorldSwitchChip(
                     label = "Lanjut Belajar",
                     selected = pagerState.currentPage == 1,
-                    onClick = { scope.launch { pagerState.animateScrollToPage(1) } },
+                    onClick = {
+                        scope.launch {
+                            pagerState.animateScrollToPage(
+                                page = 1,
+                                animationSpec = tween(durationMillis = 520, easing = FastOutSlowInEasing)
+                            )
+                        }
+                    },
                     modifier = Modifier.testTag("today_world_tab_continue")
                 )
             }
@@ -859,7 +1113,14 @@ internal fun TodayRoom(
                         .background(
                             if (isCurrent) ClayCocoa else ClayCocoa.copy(alpha = 0.28f)
                         )
-                        .clickable { scope.launch { pagerState.animateScrollToPage(index) } }
+                        .clickable {
+                            scope.launch {
+                                pagerState.animateScrollToPage(
+                                    page = index,
+                                    animationSpec = tween(durationMillis = 520, easing = FastOutSlowInEasing)
+                                )
+                            }
+                        }
                 )
             }
         }
@@ -939,8 +1200,7 @@ private fun WorldSwitchChip(
 private fun OceanMissionWorldPage(
     state: HomeUiState,
     isWide: Boolean,
-    waveSwayPx: Float,
-    cloudDriftPx: Float,
+    pageProgress: Float,
     boatBobPx: Float,
     boatTiltDeg: Float,
     topClearance: androidx.compose.ui.unit.Dp,
@@ -979,40 +1239,12 @@ private fun OceanMissionWorldPage(
         label = "ocean_buddy_hop_scale"
     )
 
+    val pageVisibility = (1f - pageProgress * 0.72f).coerceIn(0f, 1f)
+
     Box(modifier = Modifier.fillMaxSize()) {
-        // Layer 1: Full-bleed animated clay ocean backdrop (gentle sway)
-        Image(
-            painter = painterResource(id = R.drawable.clay_world_ocean_bg),
-            contentDescription = null,
-            contentScale = ContentScale.Crop,
-            modifier = Modifier
-                .fillMaxSize()
-                .graphicsLayer {
-                    scaleX = 1.06f
-                    scaleY = 1.06f
-                    translationX = waveSwayPx * density
-                }
-        )
-
-        // Layer 2: Drifting puffy 3D clay clouds framing the open sky BELOW the title text
-        Image(
-            painter = painterResource(id = R.drawable.clay_world_clouds),
-            contentDescription = null,
-            contentScale = ContentScale.Fit,
-            modifier = Modifier
-                .align(Alignment.TopCenter)
-                .fillMaxWidth(if (isWide) 0.72f else 0.94f)
-                .windowInsetsPadding(WindowInsets.statusBars)
-                .padding(top = topClearance + if (isWide) 168.dp else 206.dp)
-                .graphicsLayer {
-                    translationX = cloudDriftPx * density
-                    alpha = 0.88f
-                }
-        )
-
-        // Layer 3: Clean wave-free 3D clay boat bobbing naturally on the animated ocean
+        // Hero 3D sculptural clay ship (larger & high-res) bobbing naturally on the shared animated ocean
         val boatRes = if (state.activePaperBuddy == PaperBuddy.ORIGAMI_BOAT) {
-            R.drawable.clay_ic_boat
+            R.drawable.clay_hero_ship
         } else {
             state.activePaperBuddy.clayRes
         }
@@ -1022,13 +1254,16 @@ private fun OceanMissionWorldPage(
             contentScale = ContentScale.Fit,
             modifier = Modifier
                 .align(Alignment.Center)
-                .padding(top = if (isWide) 118.dp else 156.dp)
-                .size(if (isWide) 196.dp else 178.dp)
+                .padding(top = if (isWide) 82.dp else 104.dp)
+                .size(if (isWide) 268.dp else 242.dp)
                 .graphicsLayer {
-                    translationY = (boatBobPx + hopY) * density
-                    rotationZ = boatTiltDeg
-                    scaleX = hopScale
-                    scaleY = hopScale
+                    val parallaxScale = hopScale * (1f - pageProgress * 0.08f)
+                    alpha = pageVisibility
+                    translationX = -pageProgress * 28f * density
+                    translationY = (boatBobPx + hopY + pageProgress * 12f) * density
+                    rotationZ = boatTiltDeg - pageProgress * 4f
+                    scaleX = parallaxScale
+                    scaleY = parallaxScale
                 }
                 .clickable(
                     interactionSource = remember { MutableInteractionSource() },
@@ -1067,7 +1302,11 @@ private fun OceanMissionWorldPage(
                     textAlign = TextAlign.Center
                 )
                 Text(
-                    text = if (done) "Hebat! Misi hari ini tuntas." else "6 soal seru siap dimainkan!",
+                    text = if (done) {
+                        "Hebat! Misi hari ini tuntas."
+                    } else {
+                        "${com.example.data.DailyMissionEngine.TARGET_SESSION_SIZE} soal seru siap dimainkan!"
+                    },
                     style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
                     color = ClayCocoa.copy(alpha = 0.80f),
                     textAlign = TextAlign.Center,
@@ -1133,7 +1372,7 @@ private fun StudyContinueWorldPage(
     state: HomeUiState,
     isWide: Boolean,
     activeStop: AdventureStop?,
-    waveSwayPx: Float,
+    pageProgress: Float,
     boatBobPx: Float,
     topClearance: androidx.compose.ui.unit.Dp,
     bottomClearance: androidx.compose.ui.unit.Dp,
@@ -1171,26 +1410,14 @@ private fun StudyContinueWorldPage(
         label = "study_hop_y"
     )
 
+    val studyArrival = pageProgress.coerceIn(0f, 1f)
+
     Box(
         modifier = Modifier
             .fillMaxSize()
             .testTag("today_continue_card")
     ) {
-        // Layer 1: Full-bleed cozy sunlit clay study desk backdrop
-        Image(
-            painter = painterResource(id = R.drawable.clay_world_study_bg),
-            contentDescription = null,
-            contentScale = ContentScale.Crop,
-            modifier = Modifier
-                .fillMaxSize()
-                .graphicsLayer {
-                    scaleX = 1.04f
-                    scaleY = 1.04f
-                    translationX = -waveSwayPx * 0.45f * density
-                }
-        )
-
-        // Layer 2: Clean shadowless clay books & abacus resting right on the wooden clay desk
+        // Clean shadowless clay books & abacus gliding smoothly onto the shared sunlit wooden desk
         Image(
             painter = painterResource(id = R.drawable.clay_books_abacus),
             contentDescription = null,
@@ -1200,7 +1427,12 @@ private fun StudyContinueWorldPage(
                 .padding(top = if (isWide) 150.dp else 210.dp)
                 .size(if (isWide) 202.dp else 178.dp)
                 .graphicsLayer {
-                    translationY = (boatBobPx * 0.30f + hopY) * density
+                    val arriveScale = 0.92f + studyArrival * 0.08f
+                    alpha = (0.25f + studyArrival * 0.75f).coerceIn(0f, 1f)
+                    translationX = (1f - studyArrival) * 28f * density
+                    translationY = (boatBobPx * 0.30f + hopY + (1f - studyArrival) * 18f) * density
+                    scaleX = arriveScale
+                    scaleY = arriveScale
                 }
                 .clickable(
                     interactionSource = remember { MutableInteractionSource() },
@@ -1458,7 +1690,7 @@ private fun DailyMissionHeroTile(
                 text = if (done) {
                     "Hebat! Misi hari ini tuntas."
                 } else {
-                    "6 soal seru siap dimainkan!"
+                    "${com.example.data.DailyMissionEngine.TARGET_SESSION_SIZE} soal seru siap dimainkan!"
                 },
                 style = (if (isWide) MaterialTheme.typography.bodyLarge else MaterialTheme.typography.bodyMedium).copy(fontWeight = FontWeight.SemiBold),
                 color = ClayCocoa.copy(alpha = 0.85f),
@@ -1831,6 +2063,11 @@ internal fun subjectClayPalette(subject: SubjectKey): SubjectClayPalette = when 
     SubjectKey.PAI -> SubjectClayPalette(ClayTealTint, ClayTealTintLip, Color(0xFF4FB0A6))
     SubjectKey.BARAB -> SubjectClayPalette(ClayAmberTint, ClayAmberTintLip, MarigoldAmber)
     SubjectKey.BAINA_YADAIK -> SubjectClayPalette(ClayMintTint, ClayMintTintLip, ForestTeal)
+    SubjectKey.BJEPANG -> SubjectClayPalette(
+        com.example.ui.theme.ClaySakuraTint,
+        com.example.ui.theme.ClaySakuraTintLip,
+        com.example.ui.theme.ClaySakuraAccent
+    )
 }
 
 @androidx.annotation.DrawableRes
@@ -1844,6 +2081,7 @@ internal fun subjectClayIconRes(subject: SubjectKey): Int = when (subject) {
     SubjectKey.PAI -> R.drawable.clay_subj_pai
     SubjectKey.BARAB -> R.drawable.clay_subj_arab
     SubjectKey.BAINA_YADAIK -> R.drawable.clay_subj_baina
+    SubjectKey.BJEPANG -> R.drawable.clay_subj_jepang
 }
 
 /**

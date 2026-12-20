@@ -64,7 +64,8 @@ enum class SubjectKey(
     BINGGRIS("binggris", "B. Inggris"),
     PAI("pai", "PAI", requiresParentApproval = true),
     BARAB("barab", "Bahasa Arab", requiresChildOptIn = true),
-    BAINA_YADAIK("baina_yadaik", "Baina Yadaik", requiresChildOptIn = true);
+    BAINA_YADAIK("baina_yadaik", "Baina Yadaik", requiresChildOptIn = true),
+    BJEPANG("bjepang", "B. Jepang", requiresChildOptIn = true);
 
     fun displayLabelFor(fase: String): String =
         if (this == IPAS && fase.equals("A", ignoreCase = true)) "Sains Dini" else label
@@ -74,10 +75,12 @@ enum class SubjectKey(
         paiApproved: Boolean,
         arabicEnabled: Boolean = false,
         schoolType: String = SchoolType.UMUM.id,
-        bainaYadaikEnabled: Boolean = false
+        bainaYadaikEnabled: Boolean = false,
+        japaneseEnabled: Boolean = false
     ): Boolean {
         val normFase = fase.uppercase()
         if (this == BAINA_YADAIK) return bainaYadaikEnabled
+        if (this == BJEPANG) return japaneseEnabled
         if (this == IPAS && normFase == "A") {
             return SchoolType.fromId(schoolType) == SchoolType.SWASTA_ISLAM
         }
@@ -93,9 +96,19 @@ enum class SubjectKey(
             paiApproved: Boolean,
             arabicEnabled: Boolean = false,
             schoolType: String = SchoolType.UMUM.id,
-            bainaYadaikEnabled: Boolean = false
+            bainaYadaikEnabled: Boolean = false,
+            japaneseEnabled: Boolean = false
         ): List<SubjectKey> =
-            entries.filter { it.isAvailableIn(fase, paiApproved, arabicEnabled, schoolType, bainaYadaikEnabled) }
+            entries.filter {
+                it.isAvailableIn(
+                    fase = fase,
+                    paiApproved = paiApproved,
+                    arabicEnabled = arabicEnabled,
+                    schoolType = schoolType,
+                    bainaYadaikEnabled = bainaYadaikEnabled,
+                    japaneseEnabled = japaneseEnabled
+                )
+            }
     }
 }
 
@@ -312,11 +325,12 @@ class CurriculumRepository(
         includePai: Boolean = true,
         includeArabic: Boolean = false,
         schoolType: String = SchoolType.UMUM.id,
-        includeBainaYadaik: Boolean = false
+        includeBainaYadaik: Boolean = false,
+        includeJapanese: Boolean = false
     ): Map<SubjectKey, FaseCurriculum> {
         val result = linkedMapOf<SubjectKey, FaseCurriculum>()
         for (subject in SubjectKey.entries) {
-            if (!subject.isAvailableIn(fase, includePai, includeArabic, schoolType, includeBainaYadaik)) continue
+            if (!subject.isAvailableIn(fase, includePai, includeArabic, schoolType, includeBainaYadaik, includeJapanese)) continue
             val isOptional = subject.requiresChildOptIn || (subject == SubjectKey.IPAS && fase.equals("A", ignoreCase = true))
             // Optional subjects: a missing or broken content folder must not break the others.
             if (isOptional) {
@@ -506,6 +520,11 @@ class CurriculumRepository(
     suspend fun setArabicEnabled(childId: Long, enabled: Boolean) {
         val existing = dao.getChildProfileOnce(childId) ?: return
         if (existing.arabicEnabled != enabled) dao.upsertChildProfile(existing.copy(arabicEnabled = enabled))
+    }
+
+    suspend fun setJapaneseEnabled(childId: Long, enabled: Boolean) {
+        val existing = dao.getChildProfileOnce(childId) ?: return
+        if (existing.japaneseEnabled != enabled) dao.upsertChildProfile(existing.copy(japaneseEnabled = enabled))
     }
 
     suspend fun setSchoolType(childId: Long, schoolType: SchoolType) {
@@ -977,7 +996,8 @@ class CurriculumRepository(
                     totalStars = maxOf(updatedWinner.totalStars, loserEntity.totalStars),
                     totalStickers = maxOf(updatedWinner.totalStickers, loserEntity.totalStickers),
                     arabicEnabled = updatedWinner.arabicEnabled || loserEntity.arabicEnabled,
-                    schoolType = mergedSchoolType
+                    schoolType = mergedSchoolType,
+                    japaneseEnabled = updatedWinner.japaneseEnabled || loserEntity.japaneseEnabled
                 )
 
                 // 5. Mark losing cloudKey pending delete BEFORE deleting local row
@@ -1030,7 +1050,8 @@ class CurriculumRepository(
                     totalStars = remoteStars,
                     totalStickers = remoteStickers,
                     arabicEnabled = remote.arabicEnabled,
-                    schoolType = remoteSchoolType
+                    schoolType = remoteSchoolType,
+                    japaneseEnabled = remote.japaneseEnabled
                 )
             } else {
                 existing.copy(
@@ -1040,7 +1061,8 @@ class CurriculumRepository(
                     totalStars = maxOf(existing.totalStars, remoteStars),
                     totalStickers = maxOf(existing.totalStickers, remoteStickers),
                     arabicEnabled = remote.arabicEnabled,
-                    schoolType = remoteSchoolType
+                    schoolType = remoteSchoolType,
+                    japaneseEnabled = remote.japaneseEnabled
                 )
             }
             if (merged != existing) {

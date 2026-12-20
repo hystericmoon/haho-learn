@@ -311,5 +311,109 @@
     "hint": "Sifat yang menggambarkan kota dan desa.",
     "explanation": "Keempat kata sifat tempat tepat.",
     "difficulty": 2
+  },
+  {
+    "id": "aby-u11-q16",
+    "skill_id": "aby-u11-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"تَلَوُّثٌ\" yang sering dibahas tentang kota besar?",
+    "audio_text": "Apa arti kata talawwutsun yang sering dibahas tentang kota besar?",
+    "audio_lang": "ar",
+    "audio_ar": "تَلَوُّثٌ",
+    "latin": "talawwutsun",
+    "options": [
+      "Polusi atau pencemaran",
+      "Taman bunga",
+      "Jalan beraspal",
+      "Jembatan kayu"
+    ],
+    "answer": "Polusi atau pencemaran",
+    "hint": "Masalah asap kendaraan dan udara kotor di kota padat.",
+    "explanation": "تَلَوُّثٌ artinya polusi atau pencemaran lingkungan.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u11-q17",
+    "skill_id": "aby-u11-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"ضَوْضَاءُ\" yang menjadi lawan dari ketenangan desa?",
+    "audio_text": "Apa arti kata dhaudhaa-u yang menjadi lawan dari ketenangan desa?",
+    "audio_lang": "ar",
+    "audio_ar": "ضَوْضَاءُ",
+    "latin": "dhaudhaa-u",
+    "options": [
+      "Kebisingan atau keributan",
+      "Kesejukan pagi",
+      "Keindahan alam",
+      "Keramahan warga"
+    ],
+    "answer": "Kebisingan atau keributan",
+    "hint": "Suara klakson dan mesin yang ramai di jalan raya.",
+    "explanation": "ضَوْضَاءُ artinya kebisingan atau suara gaduh.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u11-q18",
+    "skill_id": "aby-u11-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"جَامِعَةٌ\" yang banyak terdapat di kota besar?",
+    "audio_text": "Apa arti kata jaami'atun yang banyak terdapat di kota besar?",
+    "audio_lang": "ar",
+    "audio_ar": "جَامِعَةٌ",
+    "latin": "jaami'atun",
+    "options": [
+      "Universitas",
+      "Bandara",
+      "Pelabuhan",
+      "Pasar tradisional"
+    ],
+    "answer": "Universitas",
+    "hint": "Tempat belajar mahasiswa setelah lulus sekolah menengah.",
+    "explanation": "جَامِعَةٌ artinya universitas atau perguruan tinggi.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u11-q19",
+    "skill_id": "aby-u11-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"شَرِكَةٌ\" dalam kalimat \"فِي الْمَدِيْنَةِ شَرِكَاتٌ كَثِيْرَةٌ\"?",
+    "audio_text": "Apa arti kata syarikatun dalam kalimat fil madiinati syarikaatun katsiiratun?",
+    "audio_lang": "ar",
+    "audio_ar": "شَرِكَةٌ",
+    "latin": "syarikatun",
+    "options": [
+      "Perusahaan",
+      "Perpustakaan",
+      "Sawah hijau",
+      "Kebun buah"
+    ],
+    "answer": "Perusahaan",
+    "hint": "Tempat banyak karyawan bekerja di perkotaan.",
+    "explanation": "شَرِكَةٌ artinya perusahaan, bentuk jamaknya شَرِكَاتٌ.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u11-q20",
+    "skill_id": "aby-u11-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-2",
+    "type": "order",
+    "prompt": "Susun kalimat \"Di kota ada banyak rumah sakit\":",
+    "audio_text": "Susun kalimat Di kota ada banyak rumah sakit",
+    "audio_lang": "ar",
+    "audio_ar": "فِي الْمَدِيْنَةِ ، مُسْتَشْفَيَاتٌ ، كَثِيْرَةٌ",
+    "latin": "fil madiinati mustasyfayaatun katsiiratun",
+    "options": [
+      "مُسْتَشْفَيَاتٌ",
+      "كَثِيْرَةٌ",
+      "فِي الْمَدِيْنَةِ"
+    ],
+    "answer": "فِي الْمَدِيْنَةِ,مُسْتَشْفَيَاتٌ,كَثِيْرَةٌ",
+    "hint": "Awali dengan keterangan tempat فِي الْمَدِيْنَةِ.",
+    "explanation": "Susunan yang benar: فِي الْمَدِيْنَةِ مُسْتَشْفَيَاتٌ كَثِيْرَةٌ.",
+    "difficulty": 3
   }
 ]

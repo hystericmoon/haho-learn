@@ -174,6 +174,7 @@ fun PracticeScreen(
     ) {
         val layout = hahoLayout(maxWidth, maxHeight)
         val screenHeight = maxHeight
+        val isCompactHeader = maxWidth < 600.dp
         val isWide = maxWidth >= SPLIT_MIN_WIDTH
         val useSplit = hahoUseSplit(layout, maxWidth)
         val padH = if (isWide) 20.dp else 14.dp
@@ -185,110 +186,231 @@ fun PracticeScreen(
             verticalArrangement = Arrangement.spacedBy(12.dp)
         ) {
             // Top Navigation & Glossy Progress Bar (Clay + Glass)
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(10.dp)
-            ) {
-                HahoIconButton(
-                    icon = Icons.AutoMirrored.Rounded.ArrowBack,
-                    contentDescription = stringResource(R.string.cd_back),
-                    onClick = onExit,
-                    fillColor = ClayGlassWhite,
-                    iconTint = ClayCocoa,
-                    modifier = Modifier.testTag("practice_back_button")
-                )
-
-                Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(5.dp)) {
+            if (isCompactHeader) {
+                Column(
+                    modifier = Modifier.fillMaxWidth(),
+                    verticalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
                     Row(
-                        verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        modifier = Modifier.fillMaxWidth(),
+                        verticalAlignment = Alignment.CenterVertically
                     ) {
-                        Text(
-                            text = state.topic?.title.orEmpty(),
-                            style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
-                            color = ClayCocoa,
-                            maxLines = 2,
-                            overflow = TextOverflow.Ellipsis,
-                            modifier = Modifier.weight(1f, fill = false)
+                        HahoIconButton(
+                            icon = Icons.AutoMirrored.Rounded.ArrowBack,
+                            contentDescription = stringResource(R.string.cd_back),
+                            onClick = onExit,
+                            fillColor = ClayGlassWhite,
+                            iconTint = ClayCocoa,
+                            modifier = Modifier.testTag("practice_back_button")
                         )
-                        if (isWide || state.isRetryItem) {
-                            ClayGlassPill(
-                                text = if (state.isRetryItem) "Ulangi" else state.elementName,
-                                fillColor = if (state.isRetryItem) ClayCoralTint else ClaySkyTint,
-                                lipColor = if (state.isRetryItem) ClayCoralTintLip else ClaySkyTintLip,
-                                textColor = ClayCocoa
+
+                        Spacer(modifier = Modifier.weight(1f))
+
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            HahoIconButton(
+                                icon = Icons.AutoMirrored.Rounded.VolumeUp,
+                                contentDescription = stringResource(R.string.cd_listen_audio),
+                                onClick = onSpeakPrompt,
+                                fillColor = ClaySkyTint,
+                                iconTint = ClayCocoa,
+                                modifier = Modifier.testTag("practice_audio_button")
+                            )
+
+                            if (state.studyCards.isNotEmpty()) {
+                                HahoIconButton(
+                                    icon = Icons.AutoMirrored.Rounded.MenuBook,
+                                    contentDescription = "Buka kartu belajar dulu",
+                                    onClick = onOpenLearnFirst,
+                                    fillColor = ClayLavenderTint,
+                                    iconTint = ClayCocoa,
+                                    modifier = Modifier.testTag("practice_learn_first_button")
+                                )
+                            }
+
+                            HahoIconButton(
+                                icon = Icons.Rounded.Edit,
+                                contentDescription = "Buka kertas coret-coret",
+                                onClick = onToggleScratchpad,
+                                fillColor = if (state.showScratchpad) ClayMintGreen else ClayGlassWhite,
+                                iconTint = ClayCocoa,
+                                modifier = Modifier.testTag("practice_scratchpad_button")
+                            )
+
+                            HahoIconButton(
+                                icon = Icons.Rounded.Lightbulb,
+                                contentDescription = stringResource(R.string.cd_hint),
+                                onClick = onToggleHint,
+                                fillColor = if (state.showHint) ClayPeachTint else ClaySunnyYellow,
+                                iconTint = ClayCocoa,
+                                modifier = Modifier.testTag("practice_hint_button")
                             )
                         }
                     }
-                    Row(
-                        verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+
+                    Column(
+                        modifier = Modifier.fillMaxWidth(),
+                        verticalArrangement = Arrangement.spacedBy(6.dp)
                     ) {
-                        ClayGlassProgressBar(
-                            progress = progressRatio,
-                            fillColor = ClayMintGreen,
-                            height = 14.dp,
-                            modifier = Modifier.weight(1f)
-                        )
-                        Text(
-                            text = "${state.currentIndex + 1} / ${state.items.size}",
-                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                            color = ClayCocoa
-                        )
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            Text(
+                                text = state.topic?.title.orEmpty(),
+                                style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                                color = ClayCocoa,
+                                maxLines = 2,
+                                overflow = TextOverflow.Ellipsis,
+                                modifier = Modifier
+                                    .weight(1f)
+                                    .testTag("practice_header_title")
+                            )
+                            if (state.isRetryItem) {
+                                ClayGlassPill(
+                                    text = "Ulangi",
+                                    fillColor = ClayCoralTint,
+                                    lipColor = ClayCoralTintLip,
+                                    textColor = ClayCocoa
+                                )
+                            }
+                        }
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            ClayGlassProgressBar(
+                                progress = progressRatio,
+                                fillColor = ClayMintGreen,
+                                height = 14.dp,
+                                modifier = Modifier
+                                    .weight(1f)
+                                    .testTag("practice_progress_bar")
+                            )
+                            Text(
+                                text = "${state.currentIndex + 1} / ${state.items.size}",
+                                style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                                color = ClayCocoa,
+                                modifier = Modifier.testTag("practice_progress_counter")
+                            )
+                        }
                     }
                 }
-
-                if (state.fase == "A" && isWide) {
-                    ClayGlassButton(
-                        text = stringResource(R.string.practice_listen),
-                        onClick = onSpeakPrompt,
-                        fillColor = ClaySkyTint,
-                        lipColor = ClaySkyTintLip,
-                        textColor = ClayCocoa,
-                        leadingIcon = Icons.AutoMirrored.Rounded.VolumeUp,
-                        height = 48.dp,
-                        modifier = Modifier.testTag("practice_audio_button")
-                    )
-                } else {
+            } else {
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
                     HahoIconButton(
-                        icon = Icons.AutoMirrored.Rounded.VolumeUp,
-                        contentDescription = stringResource(R.string.cd_listen_audio),
-                        onClick = onSpeakPrompt,
-                        fillColor = ClaySkyTint,
+                        icon = Icons.AutoMirrored.Rounded.ArrowBack,
+                        contentDescription = stringResource(R.string.cd_back),
+                        onClick = onExit,
+                        fillColor = ClayGlassWhite,
                         iconTint = ClayCocoa,
-                        modifier = Modifier.testTag("practice_audio_button")
+                        modifier = Modifier.testTag("practice_back_button")
+                    )
+
+                    Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(5.dp)) {
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            Text(
+                                text = state.topic?.title.orEmpty(),
+                                style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                                color = ClayCocoa,
+                                maxLines = 2,
+                                overflow = TextOverflow.Ellipsis,
+                                modifier = Modifier
+                                    .weight(1f, fill = false)
+                                    .testTag("practice_header_title")
+                            )
+                            if (isWide || state.isRetryItem) {
+                                ClayGlassPill(
+                                    text = if (state.isRetryItem) "Ulangi" else state.elementName,
+                                    fillColor = if (state.isRetryItem) ClayCoralTint else ClaySkyTint,
+                                    lipColor = if (state.isRetryItem) ClayCoralTintLip else ClaySkyTintLip,
+                                    textColor = ClayCocoa
+                                )
+                            }
+                        }
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            ClayGlassProgressBar(
+                                progress = progressRatio,
+                                fillColor = ClayMintGreen,
+                                height = 14.dp,
+                                modifier = Modifier
+                                    .weight(1f)
+                                    .testTag("practice_progress_bar")
+                            )
+                            Text(
+                                text = "${state.currentIndex + 1} / ${state.items.size}",
+                                style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                                color = ClayCocoa,
+                                modifier = Modifier.testTag("practice_progress_counter")
+                            )
+                        }
+                    }
+
+                    if (state.fase == "A" && isWide) {
+                        ClayGlassButton(
+                            text = stringResource(R.string.practice_listen),
+                            onClick = onSpeakPrompt,
+                            fillColor = ClaySkyTint,
+                            lipColor = ClaySkyTintLip,
+                            textColor = ClayCocoa,
+                            leadingIcon = Icons.AutoMirrored.Rounded.VolumeUp,
+                            height = 48.dp,
+                            modifier = Modifier.testTag("practice_audio_button")
+                        )
+                    } else {
+                        HahoIconButton(
+                            icon = Icons.AutoMirrored.Rounded.VolumeUp,
+                            contentDescription = stringResource(R.string.cd_listen_audio),
+                            onClick = onSpeakPrompt,
+                            fillColor = ClaySkyTint,
+                            iconTint = ClayCocoa,
+                            modifier = Modifier.testTag("practice_audio_button")
+                        )
+                    }
+
+                    if (state.studyCards.isNotEmpty()) {
+                        HahoIconButton(
+                            icon = Icons.AutoMirrored.Rounded.MenuBook,
+                            contentDescription = "Buka kartu belajar dulu",
+                            onClick = onOpenLearnFirst,
+                            fillColor = ClayLavenderTint,
+                            iconTint = ClayCocoa,
+                            modifier = Modifier.testTag("practice_learn_first_button")
+                        )
+                    }
+
+                    HahoIconButton(
+                        icon = Icons.Rounded.Edit,
+                        contentDescription = "Buka kertas coret-coret",
+                        onClick = onToggleScratchpad,
+                        fillColor = if (state.showScratchpad) ClayMintGreen else ClayGlassWhite,
+                        iconTint = ClayCocoa,
+                        modifier = Modifier.testTag("practice_scratchpad_button")
+                    )
+
+                    HahoIconButton(
+                        icon = Icons.Rounded.Lightbulb,
+                        contentDescription = stringResource(R.string.cd_hint),
+                        onClick = onToggleHint,
+                        fillColor = if (state.showHint) ClayPeachTint else ClaySunnyYellow,
+                        iconTint = ClayCocoa,
+                        modifier = Modifier.testTag("practice_hint_button")
                     )
                 }
-
-                if (state.studyCards.isNotEmpty()) {
-                    HahoIconButton(
-                        icon = Icons.AutoMirrored.Rounded.MenuBook,
-                        contentDescription = "Buka kartu belajar dulu",
-                        onClick = onOpenLearnFirst,
-                        fillColor = ClayLavenderTint,
-                        iconTint = ClayCocoa,
-                        modifier = Modifier.testTag("practice_learn_first_button")
-                    )
-                }
-
-                HahoIconButton(
-                    icon = Icons.Rounded.Edit,
-                    contentDescription = "Buka kertas coret-coret",
-                    onClick = onToggleScratchpad,
-                    fillColor = if (state.showScratchpad) ClayMintGreen else ClayGlassWhite,
-                    iconTint = ClayCocoa,
-                    modifier = Modifier.testTag("practice_scratchpad_button")
-                )
-
-                HahoIconButton(
-                    icon = Icons.Rounded.Lightbulb,
-                    contentDescription = stringResource(R.string.cd_hint),
-                    onClick = onToggleHint,
-                    fillColor = if (state.showHint) ClayPeachTint else ClaySunnyYellow,
-                    iconTint = ClayCocoa,
-                    modifier = Modifier.testTag("practice_hint_button")
-                )
             }
 
             // Main Content Area

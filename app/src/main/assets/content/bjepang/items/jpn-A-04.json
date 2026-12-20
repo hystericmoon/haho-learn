@@ -1,0 +1,359 @@
+[
+  {
+    "id": "jpn-A-04-q01",
+    "skill_id": "jpn-A-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "mcq",
+    "prompt": "Apa arti kata ほん (hon)?",
+    "audio_text": "Apa arti kata hon?",
+    "options": [
+      "Buku",
+      "Pensil",
+      "Meja",
+      "Kursi"
+    ],
+    "answer": "Buku",
+    "hint": "Benda yang kita baca saat belajar.",
+    "explanation": "ほん (hon) artinya buku.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-04-q02",
+    "skill_id": "jpn-A-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "mcq",
+    "prompt": "Bahasa Jepang untuk \"pensil\" adalah ...",
+    "audio_text": "Bahasa Jepang untuk pensil adalah",
+    "options": [
+      "えんぴつ (enpitsu)",
+      "ほん (hon)",
+      "かばん (kaban)",
+      "いす (isu)"
+    ],
+    "answer": "えんぴつ (enpitsu)",
+    "hint": "Alat tulis kayu yang bisa dihapus.",
+    "explanation": "えんぴつ (enpitsu) artinya pensil.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-04-q03",
+    "skill_id": "jpn-A-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "mcq",
+    "prompt": "Apa arti kata かばん (kaban)?",
+    "audio_text": "Apa arti kata kaban?",
+    "options": [
+      "Tas",
+      "Papan tulis",
+      "Penggaris",
+      "Penghapus"
+    ],
+    "answer": "Tas",
+    "hint": "Dipakai membawa buku ke sekolah.",
+    "explanation": "かばん (kaban) artinya tas.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-04-q04",
+    "skill_id": "jpn-A-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "mcq",
+    "prompt": "Bahasa Jepang untuk \"meja belajar\" adalah ...",
+    "audio_text": "Bahasa Jepang untuk meja belajar adalah",
+    "options": [
+      "つくえ (tsukue)",
+      "いす (isu)",
+      "ほん (hon)",
+      "ノート (nooto)"
+    ],
+    "answer": "つくえ (tsukue)",
+    "hint": "Tempat kita meletakkan buku saat menulis di kelas.",
+    "explanation": "つくえ (tsukue) artinya meja tulis atau meja belajar.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-04-q05",
+    "skill_id": "jpn-A-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "mcq",
+    "prompt": "Apa arti kata いす (isu)?",
+    "audio_text": "Apa arti kata isu?",
+    "options": [
+      "Kursi",
+      "Meja",
+      "Pintu",
+      "Jendela"
+    ],
+    "answer": "Kursi",
+    "hint": "Tempat kita duduk di dekat つくえ (meja).",
+    "explanation": "いす (isu) artinya kursi.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-04-q06",
+    "skill_id": "jpn-A-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "mcq",
+    "prompt": "Alat untuk menghapus tulisan pensil dalam bahasa Jepang adalah ...",
+    "audio_text": "Alat untuk menghapus tulisan pensil dalam bahasa Jepang adalah",
+    "options": [
+      "けしごむ (keshigomu)",
+      "えんぴつ (enpitsu)",
+      "じょうぎ (jougi)",
+      "かばん (kaban)"
+    ],
+    "answer": "けしごむ (keshigomu)",
+    "hint": "Berasal dari kata keshi (menghapus) dan gomu (karet).",
+    "explanation": "けしごむ (keshigomu) artinya penghapus karet.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-04-q07",
+    "skill_id": "jpn-A-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "mcq",
+    "prompt": "Apa arti kata ノート (nooto)?",
+    "audio_text": "Apa arti kata nooto?",
+    "options": [
+      "Buku tulis",
+      "Kotak pensil",
+      "Papan tulis",
+      "Tas sekolah"
+    ],
+    "answer": "Buku tulis",
+    "hint": "Bunyinya mirip kata note untuk mencatat.",
+    "explanation": "ノート (nooto) artinya buku catatan atau buku tulis.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-04-q08",
+    "skill_id": "jpn-A-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "mcq",
+    "prompt": "Apa arti kata きょうしつ (kyoushitsu)?",
+    "audio_text": "Apa arti kata kyoushitsu?",
+    "options": [
+      "Ruang kelas",
+      "Perpustakaan",
+      "Kantin",
+      "Lapangan"
+    ],
+    "answer": "Ruang kelas",
+    "hint": "Ruangan tempat siswa dan guru belajar bersama.",
+    "explanation": "きょうしつ (kyoushitsu) artinya ruang kelas.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-04-q09",
+    "skill_id": "jpn-A-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "mcq",
+    "prompt": "Bahasa Jepang untuk \"papan tulis\" di depan kelas adalah ...",
+    "audio_text": "Bahasa Jepang untuk papan tulis di depan kelas adalah",
+    "options": [
+      "こくばん (kokuban)",
+      "つくえ (tsukue)",
+      "ふでばこ (fudebako)",
+      "けしごむ (keshigomu)"
+    ],
+    "answer": "こくばん (kokuban)",
+    "hint": "Tempat guru menuliskan materi pelajaran.",
+    "explanation": "こくばん (kokuban) artinya papan tulis.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-04-q10",
+    "skill_id": "jpn-A-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "mcq",
+    "prompt": "Apa arti kata ふでばこ (fudebako)?",
+    "audio_text": "Apa arti kata fudebako?",
+    "options": [
+      "Kotak pensil",
+      "Tas punggung",
+      "Rak buku",
+      "Meja guru"
+    ],
+    "answer": "Kotak pensil",
+    "hint": "Wadah untuk menyimpan えんぴつ (pensil) dan けしごむ (penghapus).",
+    "explanation": "ふでばこ (fudebako) artinya tempat atau kotak pensil.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-04-q11",
+    "skill_id": "jpn-A-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "mcq",
+    "prompt": "Alat untuk membuat garis lurus disebut じょうぎ (jougi). Apa artinya?",
+    "audio_text": "Alat untuk membuat garis lurus disebut jougi. Apa artinya?",
+    "options": [
+      "Penggaris",
+      "Gunting",
+      "Penghapus",
+      "Kertas"
+    ],
+    "answer": "Penggaris",
+    "hint": "Dipakai mengukur panjang dalam sentimeter.",
+    "explanation": "じょうぎ (jougi) artinya penggaris.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-04-q12",
+    "skill_id": "jpn-A-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "mcq",
+    "prompt": "Apa arti kata かみ (kami) di kelas seni?",
+    "audio_text": "Apa arti kata kami di kelas seni?",
+    "options": [
+      "Kertas",
+      "Kapur",
+      "Pena",
+      "Lem"
+    ],
+    "answer": "Kertas",
+    "hint": "Digunakan untuk menulis atau melipat origami.",
+    "explanation": "かみ (kami) artinya kertas.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-04-q13",
+    "skill_id": "jpn-A-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "mcq",
+    "prompt": "Apa arti kata まど (mado) pada dinding ruang kelas?",
+    "audio_text": "Apa arti kata mado pada dinding ruang kelas?",
+    "options": [
+      "Jendela",
+      "Pintu",
+      "Lampu",
+      "Jam dinding"
+    ],
+    "answer": "Jendela",
+    "hint": "Dibuka agar udara segar dan cahaya masuk ke kelas.",
+    "explanation": "まど (mado) artinya jendela.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-04-q14",
+    "skill_id": "jpn-A-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "mcq",
+    "prompt": "Apa arti kata とけい (tokei) yang terpasang di dinding kelas?",
+    "audio_text": "Apa arti kata tokei yang terpasang di dinding kelas?",
+    "options": [
+      "Jam",
+      "Peta",
+      "Kalender",
+      "Papan tulis"
+    ],
+    "answer": "Jam",
+    "hint": "Menunjukkan waktu belajar dan jam istirahat.",
+    "explanation": "とけい (tokei) artinya jam.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-04-q15",
+    "skill_id": "jpn-A-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "mcq",
+    "prompt": "Jika kita ingin menyimpan pensil dan penghapus dengan rapi, kita memasukkannya ke dalam ...",
+    "audio_text": "Jika kita ingin menyimpan pensil dan penghapus dengan rapi, kita memasukkannya ke dalam",
+    "options": [
+      "ふでばこ (fudebako)",
+      "こくばん (kokuban)",
+      "まど (mado)",
+      "いす (isu)"
+    ],
+    "answer": "ふでばこ (fudebako)",
+    "hint": "Pilih benda yang artinya kotak pensil.",
+    "explanation": "ふでばこ (fudebako) adalah kotak pensil tempat alat tulis.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-04-q16",
+    "skill_id": "jpn-A-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "mcq",
+    "prompt": "Apa arti kalimat ほん です (hon desu)?",
+    "audio_text": "Apa arti kalimat hon desu?",
+    "options": [
+      "Ini adalah buku",
+      "Ini adalah tas",
+      "Ini adalah kursi",
+      "Ini adalah jam"
+    ],
+    "answer": "Ini adalah buku",
+    "hint": "ほん (hon) berarti buku, です (desu) penutup kalimat sopan.",
+    "explanation": "ほん です (hon desu) berarti (ini) adalah buku.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-04-q17",
+    "skill_id": "jpn-A-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "order",
+    "prompt": "Susun frasa \"buku dan pensil\" dalam bahasa Jepang:",
+    "audio_text": "Susun frasa buku dan pensil dalam bahasa Jepang",
+    "options": [
+      "と (to)",
+      "えんぴつ (enpitsu)",
+      "ほん (hon)"
+    ],
+    "answer": "ほん (hon),と (to),えんぴつ (enpitsu)",
+    "hint": "Gunakan と (to = dan) di antara dua benda.",
+    "explanation": "Susunan yang benar: ほん と えんぴつ (hon to enpitsu).",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-A-04-q18",
+    "skill_id": "jpn-A-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "order",
+    "prompt": "Susun kalimat sopan \"(Ini) adalah meja belajar\":",
+    "audio_text": "Susun kalimat sopan ini adalah meja belajar",
+    "options": [
+      "です (desu)",
+      "つくえ (tsukue)"
+    ],
+    "answer": "つくえ (tsukue),です (desu)",
+    "hint": "Letakkan nama benda dulu baru akhiran です (desu).",
+    "explanation": "Susunan yang benar: つくえ です (tsukue desu).",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-A-04-q19",
+    "skill_id": "jpn-A-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "match",
+    "prompt": "Pasangkan benda kelas berikut dengan artinya!",
+    "audio_text": "Pasangkan benda kelas berikut dengan artinya!",
+    "options": [
+      "ほん (hon)=Buku",
+      "えんぴつ (enpitsu)=Pensil",
+      "かばん (kaban)=Tas",
+      "けしごむ (keshigomu)=Penghapus"
+    ],
+    "answer": "ほん (hon)=Buku|えんぴつ (enpitsu)=Pensil|かばん (kaban)=Tas|けしごむ (keshigomu)=Penghapus",
+    "hint": "Hon buku, enpitsu pensil, kaban tas, keshigomu penghapus.",
+    "explanation": "Keempat benda alat tulis sudah cocok.",
+    "difficulty": 3
+  },
+  {
+    "id": "jpn-A-04-q20",
+    "skill_id": "jpn-A-04-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-sekitar",
+    "type": "match",
+    "prompt": "Pasangkan perabot kelas berikut dengan artinya!",
+    "audio_text": "Pasangkan perabot kelas berikut dengan artinya!",
+    "options": [
+      "つくえ (tsukue)=Meja",
+      "いす (isu)=Kursi",
+      "こくばん (kokuban)=Papan tulis",
+      "とけい (tokei)=Jam"
+    ],
+    "answer": "つくえ (tsukue)=Meja|いす (isu)=Kursi|こくばん (kokuban)=Papan tulis|とけい (tokei)=Jam",
+    "hint": "Tsukue meja, isu kursi, kokuban papan tulis, tokei jam.",
+    "explanation": "Semua perabot ruang kelas sudah berpasangan tepat.",
+    "difficulty": 3
+  }
+]

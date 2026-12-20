@@ -309,5 +309,109 @@
     "hint": "Kata kerja penting saat belajar di kelas.",
     "explanation": "Keempat kata kerja belajar cocok.",
     "difficulty": 2
+  },
+  {
+    "id": "aby-u07-q16",
+    "skill_id": "aby-u07-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"اَلْاِخْتِبَارُ\" di akhir semester sekolah?",
+    "audio_text": "Apa arti kata al-ikhtibaaru di akhir semester sekolah?",
+    "audio_lang": "ar",
+    "audio_ar": "اَلْاِخْتِبَارُ",
+    "latin": "al-ikhtibaaru",
+    "options": [
+      "Ujian atau tes",
+      "Jam istirahat",
+      "Jadwal piket",
+      "Lapangan upacara"
+    ],
+    "answer": "Ujian atau tes",
+    "hint": "Dikerjakan siswa untuk mengukur hasil belajar.",
+    "explanation": "اَلْاِخْتِبَارُ berarti ujian atau evaluasi belajar.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u07-q17",
+    "skill_id": "aby-u07-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"اَلْجَدْوَلُ الدِّرَاسِيُّ\"?",
+    "audio_text": "Apa arti kata al-jadwalud-diraasiyyu?",
+    "audio_lang": "ar",
+    "audio_ar": "اَلْجَدْوَلُ الدِّرَاسِيُّ",
+    "latin": "al-jadwalud-diraasiyyu",
+    "options": [
+      "Jadwal pelajaran",
+      "Ruang perpustakaan",
+      "Seragam sekolah",
+      "Papan pengumuman"
+    ],
+    "answer": "Jadwal pelajaran",
+    "hint": "جَدْوَلٌ mirip dengan kata jadwal dalam bahasa Indonesia.",
+    "explanation": "اَلْجَدْوَلُ الدِّرَاسِيُّ artinya jadwal pelajaran sekolah.",
+    "difficulty": 1
+  },
+  {
+    "id": "aby-u07-q18",
+    "skill_id": "aby-u07-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"اَلْعُلُوْمُ\" sebagai mata pelajaran di sekolah?",
+    "audio_text": "Apa arti kata al-'uluumu sebagai mata pelajaran di sekolah?",
+    "audio_lang": "ar",
+    "audio_ar": "اَلْعُلُوْمُ",
+    "latin": "al-'uluumu",
+    "options": [
+      "Ilmu pengetahuan alam",
+      "Seni menggambar",
+      "Olahraga lari",
+      "Sejarah daerah"
+    ],
+    "answer": "Ilmu pengetahuan alam",
+    "hint": "Bentuk jamak dari kata عِلْمٌ (ilmu).",
+    "explanation": "اَلْعُلُوْمُ dalam jadwal pelajaran berarti sains atau ilmu pengetahuan.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u07-q19",
+    "skill_id": "aby-u07-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "mcq",
+    "prompt": "Apa arti kata \"مُخْتَبَرٌ\" di sekolah?",
+    "audio_text": "Apa arti kata mukhtabarun di sekolah?",
+    "audio_lang": "ar",
+    "audio_ar": "مُخْتَبَرٌ",
+    "latin": "mukhtabarun",
+    "options": [
+      "Laboratorium",
+      "Kantin sekolah",
+      "Kantor kepala sekolah",
+      "Halaman parkir"
+    ],
+    "answer": "Laboratorium",
+    "hint": "Ruangan tempat siswa melakukan percobaan sains atau bahasa.",
+    "explanation": "مُخْتَبَرٌ artinya laboratorium.",
+    "difficulty": 2
+  },
+  {
+    "id": "aby-u07-q20",
+    "skill_id": "aby-u07-lat-s1",
+    "cp_ref": "ABY-Jilid-1:aby-bagian-1",
+    "type": "order",
+    "prompt": "Susun kalimat \"Pelajaran dimulai pukul tujuh\":",
+    "audio_text": "Susun kalimat Pelajaran dimulai pukul tujuh",
+    "audio_lang": "ar",
+    "audio_ar": "تَبْدَأُ ، الدِّرَاسَةُ ، السَّاعَةَ السَّابِعَةَ",
+    "latin": "tabda-ud-diraasatus-saa'atas-saabi'ata",
+    "options": [
+      "الدِّرَاسَةُ",
+      "السَّاعَةَ السَّابِعَةَ",
+      "تَبْدَأُ"
+    ],
+    "answer": "تَبْدَأُ,الدِّرَاسَةُ,السَّاعَةَ السَّابِعَةَ",
+    "hint": "Awali dengan kata kerja تَبْدَأُ (dimulai).",
+    "explanation": "Susunan yang benar: تَبْدَأُ الدِّرَاسَةُ السَّاعَةَ السَّابِعَةَ.",
+    "difficulty": 3
   }
 ]

@@ -26,6 +26,7 @@ object StudyCardCatalog {
             SubjectKey.PANCASILA -> pancasilaCards(tid, titleLower, topic.title)
             SubjectKey.BINDONESIA -> indoCards(topic.title, elementName)
             SubjectKey.BARAB, SubjectKey.BAINA_YADAIK -> arabicCards(topic.title, subject == SubjectKey.BAINA_YADAIK)
+            SubjectKey.BJEPANG -> japaneseCards(topic.title)
             SubjectKey.SENI -> emptyList()
         }
     }
@@ -247,6 +248,16 @@ object StudyCardCatalog {
             example = "Tips: Ulangi ucapan kata Arab sebanyak 3 kali supaya langsung melekat di ingatan!",
             audioText = "Mari berlatih $rawTitle. Dengarkan suara pelafalan dan ulangi pelan-pelan agar cepat hafal.",
             visual = MathVisual(kind = "vocab_visual", swatchColor = "lilac", badgeText = "بِسْمِ اللَّهِ", subtitle = rawTitle)
+        )
+    )
+
+    private fun japaneseCards(rawTitle: String): List<StudyCard> = listOf(
+        StudyCard(
+            title = "Tips Latihan Bahasa Jepang",
+            body = "Setiap soal dilengkapi huruf Jepang (hiragana atau katakana), cara baca romaji, dan arti bahasa Indonesia agar mudah dipelajari bersama orang tua.",
+            example = "Tips: Ucapkan romaji dengan lantang dan pelan, misalnya ohayou (selamat pagi) dan arigatou (terima kasih).",
+            audioText = "Mari belajar bahasa Jepang dasar tentang $rawTitle. Perhatikan cara baca romaji dan artinya pelan-pelan.",
+            visual = MathVisual(kind = "vocab_visual", swatchColor = "pink", badgeText = "こんにちは", subtitle = rawTitle)
         )
     )
 }
