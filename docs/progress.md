@@ -1,15 +1,17 @@
 # Progress
 
-Last updated: 2026-12-20
+Last updated: 2026-12-21
 
 ## Next up
-1. Update phone & Galaxy Tab S2 to **v1.18 (build 20)** inside the app (once GitHub Release CI finishes) and verify sticky bottom buttons, numeric number-line ticks, removed phase bar, and hidden voice controls.
-2. Generate clean fresh **Young Male Teacher** voice pack offline on the Windows ROG (`build/voice/haho-rog-voice.zip`, **28,090 units** incl. **953 Japanese `bjepang` lines** & **70 new Arabic lines**), QA the first 5–10 clips, then flip `IndonesianTtsSpeaker.VOICE_ENABLED = true` once done.
+1. Update phone & Galaxy Tab S2 to **v1.19 (build 21)**, download **`voice-pack` v7 (`64.3 MB`)** inside *Area Orang Tua → Suara pelajaran*, and test the **VoxCPM2 Male Teacher** voice on **Kelas 1** (ID/EN/AR/JA).
+2. Create a **native Indonesian Female** reference clip (VoxCPM2 Voice Design drifted Malaysian — clone from a real Indonesian female base WAV instead), test ID/EN/AR/JA on Colab L4, then generate Female clips + remaining `20,714` Male clips (using batched `nano-vllm-voxcpm` if available).
 
 First prompt to type:
-> Read docs/progress.md. Check the v1.18 build status or review the first voice clips generated on the ROG.
+> Read PROGRESS.md and docs/progress.md. Make a native Indonesian Female reference clip (no Malaysian accent) and test cloning it with VoxCPM2 on Colab L4.
 
 ## History
+- 2026-12-21: Released **v1.19 (build 21)** + **`voice-pack` v7** (`7,376` **VoxCPM2 Male Teacher Kelas 1 + Core** clips, `64.3 MB`, `5` zips, `0` failed; `id: 6,230`, `en: 680`, `ar: 391`, `ja: 75`, `353.9 min` audio): generated overnight on Colab L4 (`6h58m`, **`18.59` compute units** → `334.19` left, `0` active sessions), replaced stale `v6` zips (`voice-006/007.zip` removed), flipped `IndonesianTtsSpeaker.VOICE_ENABLED = true`, bumped version to **1.19 (build 21)**, and pushed to `content-growth` & `main`.
+- 2026-12-21: Installed & signed into **`google-colab-cli 0.8.1`** (`uv 0.14.0`, Python 3.13). Added resumable `scripts/voice/voxcpm_colab.py`, `run_male_p0_colab.py`, `voxcpm_make_female_refs.py`, and `make_female_listen.py`. Ran a cheap L4 test (`0.09` units) generating 4 Female Voice Design candidates + ID/EN/AR/JA tests in `build/voice/female_refs/listen.html` — user noted they sounded **Malaysian, not Indonesian**, so we will clone from a real native Indonesian female base clip instead.
 - 2026-12-20: Released **v1.18 (build 20)** to `main` & `content-growth`:
   - **UI fixes:** removed `7 Materi Siap Dimainkan` + `⇄ Kelas 1` phase toggle bar (`HomeScreen.kt`); made bottom action buttons sticky across `PracticeScreen`, `ReadingScreen`, `ScenarioScreen`, and `PhonicsScreen`; added numeric tick labels and minor ticks to `NumberLineVisual` (`MathManipulatives.kt`).
   - **Temporary global voice pause:** added 1-line switch `IndonesianTtsSpeaker.VOICE_ENABLED = false` silencing playback/auto-play, stopping `VoicePackManager` refresh/download, forcing `listenOnly` story text visible, hiding `VoicePackCard` / `VoiceSettingsCard` / `VoicePackFirstPrompt`, and hiding all TTS speaker/listen buttons across screens (offline kid mic recorder in Mengaji stays active). Tests guarded by `if (IndonesianTtsSpeaker.VOICE_ENABLED)`.

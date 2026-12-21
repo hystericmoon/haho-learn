@@ -150,7 +150,7 @@ class IndonesianTtsSpeaker internal constructor(
         private const val TAG = "IndonesianTts"
 
         /** Global master switch for lesson voice playback and voice-pack downloads. */
-        const val VOICE_ENABLED = false
+        const val VOICE_ENABLED = true
 
         /** Last try with live Gemini for a missing segment. Off by default. */
         const val GEMINI_LAST_TRY = false
