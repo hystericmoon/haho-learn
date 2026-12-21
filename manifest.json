@@ -1,9 +1,9 @@
 {
-  "latest_version_code": 20,
-  "latest_version_name": "1.18",
-  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.18/haho-learn-v1.18.apk",
+  "latest_version_code": 21,
+  "latest_version_name": "1.19",
+  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.19/haho-learn-v1.19.apk",
   "store_url": "https://github.com/hystericmoon/haho-learn/releases/latest",
-  "release_notes": "Pembaruan v1.18: tombol aksi di bawah layar sekarang selalu menempel agar mudah ditekan, garis bilangan menampilkan angka yang jelas, tampilan beranda lebih rapi tanpa baris pindah fase, dan fitur suara dinonaktifkan sementara sambil kami menyiapkan rekaman suara baru yang lebih jernih.",
+  "release_notes": "Pembaruan v1.19: suara guru pria baru (7.376 rekaman Kelas 1 dan materi inti dalam Bahasa Indonesia, Inggris, Arab, dan Jepang) sudah aktif kembali! Unduh paket suara (64 MB) di Area Orang Tua → Suara pelajaran.",
   "content_version": 1,
   "content_files": []
 }
