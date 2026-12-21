@@ -69,8 +69,33 @@ class VoicePackManager private constructor(context: Context) {
     @Volatile private var lastIndex: VoiceIndex? = null
     @Volatile private var job: Job? = null
 
+    init {
+        enforceMinVersion()
+    }
+
     private val _state = MutableStateFlow<VoicePackState>(initialState())
     val state: StateFlow<VoicePackState> = _state.asStateFlow()
+
+    /** Wipes outdated voice packs (< MIN_COMPATIBLE_VOICE_VERSION) so stale clips never play. */
+    private fun enforceMinVersion() {
+        val installedVer = prefs.getInt(KEY_VERSION, 0)
+        val inProgressVer = prefs.getInt(KEY_IN_PROGRESS_VERSION, 0)
+        if (VoicePackPlanner.isVersionCompatible(installedVer, MIN_COMPATIBLE_VOICE_VERSION)) return
+        if (VoicePackPlanner.isVersionCompatible(inProgressVer, MIN_COMPATIBLE_VOICE_VERSION)) return
+        val hasOldPacks = installedIds().isNotEmpty()
+        val oldFiles = voiceDir.listFiles()?.filter { it.name.endsWith(".ogg") || it.name.endsWith(".tmp") }.orEmpty()
+        if (installedVer > 0 || hasOldPacks || oldFiles.isNotEmpty()) {
+            Log.i(TAG, "Clearing incompatible voice pack (v$installedVer < v$MIN_COMPATIBLE_VOICE_VERSION)")
+            oldFiles.forEach { it.delete() }
+            partDir.listFiles()?.forEach { it.delete() }
+            prefs.edit()
+                .remove(KEY_PACKS)
+                .putInt(KEY_VERSION, 0)
+                .putInt(KEY_IN_PROGRESS_VERSION, 0)
+                .putBoolean(KEY_PROMPT, false)
+                .apply()
+        }
+    }
 
     private fun installedIds(): Set<String> = prefs.getStringSet(KEY_PACKS, emptySet()).orEmpty().toSet()
 
@@ -185,6 +210,14 @@ class VoicePackManager private constructor(context: Context) {
 
     private suspend fun runDownload() {
         val index = lastIndex ?: withContext(Dispatchers.IO) { fetchIndex() }.also { lastIndex = it }
+        if (!VoicePackPlanner.isVersionCompatible(index.version, MIN_COMPATIBLE_VOICE_VERSION)) {
+            Log.w(TAG, "Ignoring outdated remote voice index v${index.version} (< v$MIN_COMPATIBLE_VOICE_VERSION)")
+            _state.value = VoicePackState.Missing(null)
+            return
+        }
+        if (prefs.getInt(KEY_IN_PROGRESS_VERSION, 0) != index.version) {
+            prefs.edit().putInt(KEY_IN_PROGRESS_VERSION, index.version).apply()
+        }
         val needed = VoicePackPlanner.packsNeeded(index, installedIds())
         val total = needed.sumOf { it.bytes }
         if (needed.isNotEmpty()) {
@@ -216,6 +249,7 @@ class VoicePackManager private constructor(context: Context) {
         prefs.edit()
             .putStringSet(KEY_PACKS, installedIds().filterTo(HashSet()) { it in current })
             .putInt(KEY_VERSION, index.version)
+            .putInt(KEY_IN_PROGRESS_VERSION, 0)
             .apply()
         cleanup(index)
         _state.value = stateFor(index)
@@ -330,13 +364,23 @@ class VoicePackManager private constructor(context: Context) {
         private const val PREFS = "haho_voice_pack"
         private const val KEY_PACKS = "installed_packs"
         private const val KEY_VERSION = "installed_version"
+        private const val KEY_IN_PROGRESS_VERSION = "in_progress_version"
         private const val KEY_PROMPT = "prompt_shown"
+        const val MIN_COMPATIBLE_VOICE_VERSION = 8
         private const val MIN_FREE = 50L * 1024 * 1024
         const val INDEX_NAME = "voice-index.json"
         const val BASE_URL = "https://github.com/hystericmoon/haho-learn/releases/download/voice-pack/"
 
         private const val MAX_INDEX_BYTES = 10L * 1024L * 1024L
         private const val MAX_CLIP_BYTES = 2L * 1024L * 1024L
+
+        fun isCompatibleInstalled(context: Context): Boolean {
+            val prefs = context.applicationContext.getSharedPreferences(PREFS, Context.MODE_PRIVATE)
+            return VoicePackPlanner.isVersionCompatible(
+                prefs.getInt(KEY_VERSION, 0),
+                MIN_COMPATIBLE_VOICE_VERSION
+            )
+        }
 
         @Volatile private var instance: VoicePackManager? = null
 

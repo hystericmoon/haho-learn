@@ -2,6 +2,7 @@ package com.example.data.voice
 
 import com.squareup.moshi.Moshi
 import org.junit.Assert.assertEquals
+import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue
 import org.junit.Test
@@ -85,6 +86,15 @@ class VoicePackPlannerTest {
         assertEquals(VoicePackPlanner.Status.READY, VoicePackPlanner.status(null, partly, false))
         val all = partly + "voice-002.zip:$shaB"
         assertEquals(VoicePackPlanner.Status.READY, VoicePackPlanner.status(index(), all, false))
+    }
+
+    @Test
+    fun `version compatibility blocks older packs`() {
+        assertFalse(VoicePackPlanner.isVersionCompatible(0, 8))
+        assertFalse(VoicePackPlanner.isVersionCompatible(6, 8))
+        assertFalse(VoicePackPlanner.isVersionCompatible(7, 8))
+        assertTrue(VoicePackPlanner.isVersionCompatible(8, 8))
+        assertTrue(VoicePackPlanner.isVersionCompatible(9, 8))
     }
 
     @Test

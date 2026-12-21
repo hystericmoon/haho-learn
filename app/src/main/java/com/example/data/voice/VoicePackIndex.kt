@@ -74,6 +74,9 @@ object VoicePackPlanner {
         }
     }
 
+    fun isVersionCompatible(installedVersion: Int, minVersion: Int): Boolean =
+        installedVersion >= minVersion
+
     /** Size for the screen, in whole MB, at least 1. */
     fun megabytes(bytes: Long): Int = maxOf(1L, (bytes + 500_000L) / 1_000_000L).toInt()
 }

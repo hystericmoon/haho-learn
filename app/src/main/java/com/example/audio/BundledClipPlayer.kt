@@ -7,6 +7,7 @@ import android.media.MediaPlayer
 import android.os.Handler
 import android.os.Looper
 import android.util.Log
+import com.example.data.voice.VoicePackManager
 import kotlinx.coroutines.suspendCancellableCoroutine
 import java.io.File
 import java.io.FileInputStream
@@ -32,8 +33,10 @@ internal class BundledClipPlayer(context: Context) : ClipSink {
     /** Downloaded voice: filesDir/voice/<key>.ogg (see VoicePackManager). */
     private val voiceDir = File(appContext.filesDir, DIR)
 
-    private fun downloaded(key: String): File? =
-        File(voiceDir, "$key$EXT").takeIf { it.isFile && it.length() > 0 }
+    private fun downloaded(key: String): File? {
+        if (!VoicePackManager.isCompatibleInstalled(appContext)) return null
+        return File(voiceDir, "$key$EXT").takeIf { it.isFile && it.length() > 0 }
+    }
 
     /** Old fallback: clips inside the app (assets/voice), if any. */
     private val available: Set<String> by lazy {

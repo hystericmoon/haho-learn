@@ -3,13 +3,14 @@
 Last updated: 2026-12-21
 
 ## Next up
-1. Update phone & Galaxy Tab S2 to **v1.19 (build 21)**, download **`voice-pack` v7 (`64.3 MB`)** inside *Area Orang Tua → Suara pelajaran*, and test the **VoxCPM2 Male Teacher** voice on **Kelas 1** (ID/EN/AR/JA).
-2. Create a **native Indonesian Female** reference clip (VoxCPM2 Voice Design drifted Malaysian — clone from a real Indonesian female base WAV instead), test ID/EN/AR/JA on Colab L4, then generate Female clips + remaining `20,714` Male clips (using batched `nano-vllm-voxcpm` if available).
+1. Update phone & Galaxy Tab S2 to **v1.20 (build 22)** — old `v6`/`v7` voice packs are wiped automatically — then download **`voice-pack` v8 (`117.0 MB`)** inside *Area Orang Tua → Suara pelajaran* and test the **all-male Higgs Audio v3** voice on **Kelas 1 + Kelas 2** (ID/EN/AR/JA).
+2. Run the remaining **`P2–P5` (`16,975` clips)** on Colab L4 using the exact same 4 saved Male anchors (`scripts/voice/ref/voice_a.wav`, `en_story.wav`, `ar_bismillah.wav`, `ja_male_ref.wav`) to reach **100% of Kelas 1–6** (`voice-pack` v9, ~2 hrs, ~6 credits).
 
 First prompt to type:
-> Read PROGRESS.md and docs/progress.md. Make a native Indonesian Female reference clip (no Malaysian accent) and test cloning it with VoxCPM2 on Colab L4.
+> Read PROGRESS.md and docs/progress.md. Generate the remaining P2–P5 voice clips (16,975 clips) with all-male Higgs Audio v3 on Colab L4 using our 4 saved Male anchors and publish voice-pack v9.
 
 ## History
+- 2026-12-21: Released **v1.20 (build 22)** + **`voice-pack` v8** (`11,115` **all-male Higgs Audio v3 Kelas 1 + Kelas 2 + Core** clips, `117.0 MB`, `8` zips, `0` failed; **4 pitch-matched native Male anchors**: `id`, `en`, `ar`, `ja`, plus JP+romaji duplicate strip & mis-tagged pure-EN `binggris` routing): generated on Colab L4 (`1h34m`, **`4.09` compute units** → `329.60` left, `0` active sessions, `7.6×` faster than VoxCPM2). Added **`MIN_COMPATIBLE_VOICE_VERSION = 8`** auto-block & cleanup guard (`VoicePackIndex.kt`, `VoicePackManager.kt`, `BundledClipPlayer.kt`) so outdated `v6`/`v7` packs can never play again. Updated `app/build.gradle.kts` (`22 / "1.20"`) and `manifest.json`.
 - 2026-12-21: Released **v1.19 (build 21)** + **`voice-pack` v7** (`7,376` **VoxCPM2 Male Teacher Kelas 1 + Core** clips, `64.3 MB`, `5` zips, `0` failed; `id: 6,230`, `en: 680`, `ar: 391`, `ja: 75`, `353.9 min` audio): generated overnight on Colab L4 (`6h58m`, **`18.59` compute units** → `334.19` left, `0` active sessions), replaced stale `v6` zips (`voice-006/007.zip` removed), flipped `IndonesianTtsSpeaker.VOICE_ENABLED = true`, bumped version to **1.19 (build 21)**, and pushed to `content-growth` & `main`.
 - 2026-12-21: Installed & signed into **`google-colab-cli 0.8.1`** (`uv 0.14.0`, Python 3.13). Added resumable `scripts/voice/voxcpm_colab.py`, `run_male_p0_colab.py`, `voxcpm_make_female_refs.py`, and `make_female_listen.py`. Ran a cheap L4 test (`0.09` units) generating 4 Female Voice Design candidates + ID/EN/AR/JA tests in `build/voice/female_refs/listen.html` — user noted they sounded **Malaysian, not Indonesian**, so we will clone from a real native Indonesian female base clip instead.
 - 2026-12-20: Released **v1.18 (build 20)** to `main` & `content-growth`:
