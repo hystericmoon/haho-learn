@@ -279,6 +279,7 @@ fun ClayGlassCard(
                         role = Role.Button,
                         onClick = {
                             haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                            com.example.audio.ClaySoundEffects.tap()
                             onClick()
                         }
                     )
@@ -363,6 +364,7 @@ fun ClayGlassButton(
                 role = Role.Button,
                 onClick = {
                     haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                    com.example.audio.ClaySoundEffects.tap()
                     onClick()
                 }
             )

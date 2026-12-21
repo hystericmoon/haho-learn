@@ -979,6 +979,50 @@ internal fun ExtraSubjectsSpotlightCard(
 }
 
 @Composable
+internal fun SoundEffectsToggleCard(
+    sfxEnabled: Boolean,
+    onToggleSfx: (Boolean) -> Unit,
+    modifier: Modifier = Modifier
+) {
+    ClayGlassCard(
+        fillColor = ClayGlassWhite,
+        lipColor = ClayCardLip,
+        cornerRadius = 24.dp,
+        lipHeight = 4.dp,
+        contentPadding = PaddingValues(16.dp),
+        modifier = modifier
+            .fillMaxWidth()
+            .testTag("parent_sfx_toggle_card")
+    ) {
+        Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            ParentSectionLabel(
+                title = "Efek Suara Tombol",
+                subtitle = "Suara empuk saat mengetuk tombol, kartu, dan stiker (otomatis pelan saat suara guru berbicara)"
+            )
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(10.dp)
+            ) {
+                listOf(true to "Nyala", false to "Mati").forEach { (value, label) ->
+                    val selected = sfxEnabled == value
+                    ClayGlassButton(
+                        text = label,
+                        onClick = { onToggleSfx(value) },
+                        fillColor = if (selected) ClayMintGreen else ClayCreamCanvas,
+                        lipColor = if (selected) ClayMintLip else ClayCardLip,
+                        textColor = ClayCocoa,
+                        height = 48.dp,
+                        modifier = Modifier
+                            .weight(1f)
+                            .testTag(if (value) "sfx_toggle_on" else "sfx_toggle_off")
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
 internal fun PracticeSessionSizeCard(
     sessionSize: Int,
     onSelectSessionSize: (Int) -> Unit,

@@ -187,6 +187,7 @@ data class HomeUiState(
     val mengajiPassedPageIds: Set<String> = emptySet(),
     val schoolType: String = SchoolType.UMUM.id,
     val sessionSize: Int = DynamicQuestionEngine.DEFAULT_SESSION_SIZE,
+    val sfxEnabled: Boolean = true,
     /** Null = not tried yet; true = no Arabic voice worked; false = Arabic was spoken. */
     val arabicVoiceMissing: Boolean = false,
     val arabicVoiceStatus: String = "",
@@ -385,6 +386,9 @@ class HahoViewModel(
             ).let { saved ->
                 if (saved in DynamicQuestionEngine.ALLOWED_SESSION_SIZES) saved
                 else DynamicQuestionEngine.DEFAULT_SESSION_SIZE
+            },
+            sfxEnabled = audioPrefs.getBoolean("sfx_enabled", true).also {
+                com.example.audio.ClaySoundEffects.setEnabled(it)
             },
             isSignedIn = currentUserId.isNotBlank(),
             signedInEmail = currentUserEmail.orEmpty(),
@@ -694,6 +698,13 @@ class HahoViewModel(
         }
         audioPrefs.edit().putInt("practice_session_size", safe).apply()
         _homeState.update { it.copy(sessionSize = safe) }
+    }
+
+    fun setSfxEnabled(enabled: Boolean) {
+        audioPrefs.edit().putBoolean("sfx_enabled", enabled).apply()
+        com.example.audio.ClaySoundEffects.setEnabled(enabled)
+        _homeState.update { it.copy(sfxEnabled = enabled) }
+        if (enabled) com.example.audio.ClaySoundEffects.tab()
     }
 
     fun toggleGeminiTts(enabled: Boolean) {
@@ -2326,6 +2337,9 @@ class HahoViewModel(
     fun updateScrapbookPlacements(placements: List<ScrapbookPlacement>) {
         val st = _homeState.value
         val activeChild = st.childProfiles.firstOrNull { it.id == st.activeChildId } ?: return
+        if (placements.size > st.scrapbookPlacements.size) {
+            com.example.audio.ClaySoundEffects.sticker()
+        }
         audioPrefs.edit().putString("scrapbook_items_${activeChild.cloudKey}", ScrapbookCatalog.encodePlacements(placements)).apply()
         _homeState.update { it.copy(scrapbookPlacements = placements) }
     }
@@ -2532,6 +2546,9 @@ class HahoViewModel(
         viewingSubject: Boolean = false,
         viewingMap: Boolean = false
     ) {
+        if (_homeState.value.activeHomeRoomId != roomId) {
+            com.example.audio.ClaySoundEffects.tab()
+        }
         _homeState.update {
             it.copy(
                 activeHomeRoomId = roomId,
@@ -2740,6 +2757,9 @@ class HahoViewModel(
             _practiceState.update { it.copy(latestMasteryPercent = newMastery) }
         }
 
+        if (isCorrect) com.example.audio.ClaySoundEffects.correct()
+        else com.example.audio.ClaySoundEffects.retry()
+
         if (_homeState.value.autoReadEnabled) {
             speaker.speak(SpeechUnits.itemFeedback(item, isCorrect))
         }
@@ -2884,6 +2904,7 @@ class HahoViewModel(
                 awarded
             }
             if (showCompleteView) {
+                com.example.audio.ClaySoundEffects.star()
                 _practiceState.update {
                     it.copy(
                         isSessionComplete = true,
@@ -2984,6 +3005,9 @@ class HahoViewModel(
         val question = state.currentQuestion ?: return
         if (state.isSubmitted) return
         val isCorrect = state.selectedOption?.trim() == question.answer.trim()
+
+        if (isCorrect) com.example.audio.ClaySoundEffects.correct()
+        else com.example.audio.ClaySoundEffects.retry()
 
         _readingState.update {
             it.copy(

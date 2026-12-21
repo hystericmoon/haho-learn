@@ -93,6 +93,7 @@ fun ParentDashboardScreen(
     onToggleJapanese: (Boolean) -> Unit = {},
     onToggleMengaji: (Boolean) -> Unit = {},
     onSelectSessionSize: (Int) -> Unit = {},
+    onToggleSfx: (Boolean) -> Unit = {},
     onSelectSchoolType: (SchoolType) -> Unit = {},
     onToggleAutoUpdate: (Boolean) -> Unit,
     onSaveUpdateManifestUrl: (String) -> Unit,
@@ -362,6 +363,7 @@ fun ParentDashboardScreen(
                         onChangePin = onChangePin,
                         onResetProfile = { showResetProfileDialog = true },
                         onSelectSessionSize = onSelectSessionSize,
+                        onToggleSfx = onToggleSfx,
                         onSyncCloudNow = onSyncCloudNow,
                         onSignInGoogle = onSignInGoogle,
                         onSignOutGoogle = onSignOutGoogle,
@@ -631,6 +633,7 @@ private fun SettingsTabBody(
     onChangePin: () -> Unit,
     onResetProfile: () -> Unit,
     onSelectSessionSize: (Int) -> Unit,
+    onToggleSfx: (Boolean) -> Unit,
     onSyncCloudNow: () -> Unit,
     onSignInGoogle: () -> Unit,
     onSignOutGoogle: () -> Unit,
@@ -672,6 +675,10 @@ private fun SettingsTabBody(
                 PracticeSessionSizeCard(
                     sessionSize = homeState.sessionSize,
                     onSelectSessionSize = onSelectSessionSize
+                )
+                SoundEffectsToggleCard(
+                    sfxEnabled = homeState.sfxEnabled,
+                    onToggleSfx = onToggleSfx
                 )
                 ParentQuickSettingsCard(
                     childCount = homeState.childProfiles.size,
@@ -756,6 +763,10 @@ private fun SettingsTabBody(
             PracticeSessionSizeCard(
                 sessionSize = homeState.sessionSize,
                 onSelectSessionSize = onSelectSessionSize
+            )
+            SoundEffectsToggleCard(
+                sfxEnabled = homeState.sfxEnabled,
+                onToggleSfx = onToggleSfx
             )
 
             ParentSectionLabel(

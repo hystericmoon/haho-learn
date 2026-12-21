@@ -206,6 +206,7 @@ fun HahoLearnApp(
                     null
                 }
                 val speaker = IndonesianTtsSpeaker(app)
+                com.example.audio.ClaySoundEffects.init(app)
                 val audioPrefs = app.getSharedPreferences("haho_audio_prefs", Context.MODE_PRIVATE)
                 HahoViewModel(
                     repository = curriculumRepo,
@@ -529,6 +530,7 @@ internal fun HahoAppContent(
                     onToggleJapanese = viewModel::setJapaneseEnabled,
                     onToggleMengaji = viewModel::setMengajiEnabled,
                     onSelectSessionSize = viewModel::setSessionSize,
+                    onToggleSfx = viewModel::setSfxEnabled,
                     onSelectSchoolType = viewModel::setSchoolType,
                     onToggleAutoUpdate = viewModel::toggleAutoUpdate,
                     onSaveUpdateManifestUrl = viewModel::saveUpdateManifestUrl,

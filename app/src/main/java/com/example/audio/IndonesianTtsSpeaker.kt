@@ -55,6 +55,7 @@ class IndonesianTtsSpeaker internal constructor(
     }
 
     internal suspend fun speakUnits(parts: List<VoiceUnit>) {
+        isCurrentlySpeaking = true
         try {
             val readyKeys = ArrayList<String>(parts.size)
             for (segment in splitSegments(parts)) {
@@ -77,6 +78,8 @@ class IndonesianTtsSpeaker internal constructor(
             throw e
         } catch (e: Exception) {
             Log.w(TAG, "Speech failed", e)
+        } finally {
+            isCurrentlySpeaking = false
         }
     }
 
@@ -136,6 +139,7 @@ class IndonesianTtsSpeaker internal constructor(
     fun stop() {
         speakJob?.cancel()
         speakJob = null
+        isCurrentlySpeaking = false
         clips.stop()
         if (GEMINI_LAST_TRY) geminiEngine?.stopPlayback()
         statusListener?.invoke(false, null)
@@ -154,6 +158,11 @@ class IndonesianTtsSpeaker internal constructor(
 
         /** Last try with live Gemini for a missing segment. Off by default. */
         const val GEMINI_LAST_TRY = false
+
+        /** Read by [ClaySoundEffects] to duck button clicks while the teacher voice plays. */
+        @Volatile
+        var isCurrentlySpeaking: Boolean = false
+            internal set
 
         fun formatNaturalSpeech(raw: String, useEnglish: Boolean): String =
             SpeechUnits.formatNaturalSpeech(raw, useEnglish)

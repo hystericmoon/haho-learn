@@ -1,9 +1,9 @@
 {
-  "latest_version_code": 23,
-  "latest_version_name": "1.21",
-  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.21/haho-learn-v1.21.apk",
+  "latest_version_code": 24,
+  "latest_version_name": "1.22",
+  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.22/haho-learn-v1.22.apk",
   "store_url": "https://github.com/hystericmoon/haho-learn/releases/latest",
-  "release_notes": "Pembaruan v1.21: ikon aplikasi ransel kuning baru & 10 ikon pelajaran lebih tajam, tombol kembali ke soal sebelumnya, kartu Belajar Dulu bisa digeser, tampilan Petunjuk Komo & Mengaji lebih rapi, tombol kapsul lebih seimbang, perbaikan suara Bahasa Inggris & Arab, serta 3 topik baru Bahasa Jepang Kelas 1.",
+  "release_notes": "Pembaruan v1.22: ikon aplikasi ransel biru berlatar kuning cerah dengan huruf H, 5 ikon terakhir (Mengaji & 4 Studio) kini jauh lebih tajam, serta efek suara tombol lembut yang bisa dinyalakan atau dimatikan di Pengaturan Orang Tua.",
   "content_version": 1,
   "content_files": []
 }
