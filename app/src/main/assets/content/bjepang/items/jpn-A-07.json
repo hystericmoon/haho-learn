@@ -1,0 +1,362 @@
+[
+  {
+    "id": "jpn-A-07-q01",
+    "skill_id": "jpn-A-07-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti kata ごはん (gohan)?",
+    "audio_text": "Apa arti kata gohan?",
+    "options": [
+      "Nasi",
+      "Apel",
+      "Roti",
+      "Susu"
+    ],
+    "answer": "Nasi",
+    "hint": "Makanan pokok hangat yang dimakan setiap hari.",
+    "explanation": "ごはん (gohan) berarti Nasi.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-07-q02",
+    "skill_id": "jpn-A-07-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti kata パン (pan)?",
+    "audio_text": "Apa arti kata pan?",
+    "options": [
+      "Semangka",
+      "Jeruk",
+      "Susu",
+      "Roti"
+    ],
+    "answer": "Roti",
+    "hint": "Makanan lembut dari tepung untuk sarapan.",
+    "explanation": "パン (pan) berarti Roti.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-07-q03",
+    "skill_id": "jpn-A-07-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti kata みず (mizu)?",
+    "audio_text": "Apa arti kata mizu?",
+    "options": [
+      "Apel",
+      "Pisang",
+      "Susu",
+      "Air putih"
+    ],
+    "answer": "Air putih",
+    "hint": "Minuman sehat dan bening pelepas dahaga.",
+    "explanation": "みず (mizu) berarti Air putih.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-07-q04",
+    "skill_id": "jpn-A-07-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti kata ぎゅうにゅう (gyuunyuu)?",
+    "audio_text": "Apa arti kata gyuunyuu?",
+    "options": [
+      "Roti",
+      "Nasi",
+      "Susu",
+      "Air putih"
+    ],
+    "answer": "Susu",
+    "hint": "Minuman putih yang kaya kalsium untuk tulang.",
+    "explanation": "ぎゅうにゅう (gyuunyuu) berarti Susu.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-07-q05",
+    "skill_id": "jpn-A-07-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti kata おちゃ (ocha)?",
+    "audio_text": "Apa arti kata ocha?",
+    "options": [
+      "Jeruk",
+      "Roti",
+      "Teh",
+      "Susu"
+    ],
+    "answer": "Teh",
+    "hint": "Minuman hangat yang sering disajikan di Jepang.",
+    "explanation": "おちゃ (ocha) berarti Teh.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-07-q06",
+    "skill_id": "jpn-A-07-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti kata りんご (ringo)?",
+    "audio_text": "Apa arti kata ringo?",
+    "options": [
+      "Jeruk",
+      "Pisang",
+      "Telur",
+      "Apel"
+    ],
+    "answer": "Apel",
+    "hint": "Buah bulat berwarna merah atau hijau yang renyah.",
+    "explanation": "りんご (ringo) berarti Apel.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-07-q07",
+    "skill_id": "jpn-A-07-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti kata バナナ (banana)?",
+    "audio_text": "Apa arti kata banana?",
+    "options": [
+      "Pisang",
+      "Susu",
+      "Teh",
+      "Nasi"
+    ],
+    "answer": "Pisang",
+    "hint": "Buah panjang berwarna kuning dan manis.",
+    "explanation": "バナナ (banana) berarti Pisang.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-07-q08",
+    "skill_id": "jpn-A-07-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti kata みかん (mikan)?",
+    "audio_text": "Apa arti kata mikan?",
+    "options": [
+      "Roti",
+      "Air putih",
+      "Teh",
+      "Jeruk"
+    ],
+    "answer": "Jeruk",
+    "hint": "Buah kecil berwarna oranye yang segar.",
+    "explanation": "みかん (mikan) berarti Jeruk.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-07-q09",
+    "skill_id": "jpn-A-07-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti kata すいか (suika)?",
+    "audio_text": "Apa arti kata suika?",
+    "options": [
+      "Semangka",
+      "Apel",
+      "Susu",
+      "Jeruk"
+    ],
+    "answer": "Semangka",
+    "hint": "Buah besar berkulit hijau dan berair manis.",
+    "explanation": "すいか (suika) berarti Semangka.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-07-q10",
+    "skill_id": "jpn-A-07-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti kata たまご (tamago)?",
+    "audio_text": "Apa arti kata tamago?",
+    "options": [
+      "Pisang",
+      "Roti",
+      "Susu",
+      "Telur"
+    ],
+    "answer": "Telur",
+    "hint": "Bahan makanan halal yang sering dibuat dadar.",
+    "explanation": "たまご (tamago) berarti Telur.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-07-q11",
+    "skill_id": "jpn-A-07-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa bahasa Jepang untuk \"Nasi\"?",
+    "audio_text": "Apa bahasa Jepang untuk Nasi?",
+    "options": [
+      "おちゃ (ocha)",
+      "ごはん (gohan)",
+      "パン (pan)",
+      "みかん (mikan)"
+    ],
+    "answer": "ごはん (gohan)",
+    "hint": "Bunyi awalnya adalah \"go\".",
+    "explanation": "\"Nasi\" dalam bahasa Jepang adalah ごはん (gohan).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-07-q12",
+    "skill_id": "jpn-A-07-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa bahasa Jepang untuk \"Roti\"?",
+    "audio_text": "Apa bahasa Jepang untuk Roti?",
+    "options": [
+      "たまご (tamago)",
+      "バナナ (banana)",
+      "パン (pan)",
+      "おちゃ (ocha)"
+    ],
+    "answer": "パン (pan)",
+    "hint": "Bunyi awalnya adalah \"pa\".",
+    "explanation": "\"Roti\" dalam bahasa Jepang adalah パン (pan).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-07-q13",
+    "skill_id": "jpn-A-07-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa bahasa Jepang untuk \"Air putih\"?",
+    "audio_text": "Apa bahasa Jepang untuk Air putih?",
+    "options": [
+      "おちゃ (ocha)",
+      "ぎゅうにゅう (gyuunyuu)",
+      "パン (pan)",
+      "みず (mizu)"
+    ],
+    "answer": "みず (mizu)",
+    "hint": "Bunyi awalnya adalah \"mi\".",
+    "explanation": "\"Air putih\" dalam bahasa Jepang adalah みず (mizu).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-07-q14",
+    "skill_id": "jpn-A-07-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa bahasa Jepang untuk \"Susu\"?",
+    "audio_text": "Apa bahasa Jepang untuk Susu?",
+    "options": [
+      "パン (pan)",
+      "ぎゅうにゅう (gyuunyuu)",
+      "おちゃ (ocha)",
+      "りんご (ringo)"
+    ],
+    "answer": "ぎゅうにゅう (gyuunyuu)",
+    "hint": "Bunyi awalnya adalah \"gy\".",
+    "explanation": "\"Susu\" dalam bahasa Jepang adalah ぎゅうにゅう (gyuunyuu).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-07-q15",
+    "skill_id": "jpn-A-07-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa bahasa Jepang untuk \"Teh\"?",
+    "audio_text": "Apa bahasa Jepang untuk Teh?",
+    "options": [
+      "ぎゅうにゅう (gyuunyuu)",
+      "みず (mizu)",
+      "おちゃ (ocha)",
+      "ごはん (gohan)"
+    ],
+    "answer": "おちゃ (ocha)",
+    "hint": "Bunyi awalnya adalah \"oc\".",
+    "explanation": "\"Teh\" dalam bahasa Jepang adalah おちゃ (ocha).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-07-q16",
+    "skill_id": "jpn-A-07-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa bahasa Jepang untuk \"Apel\"?",
+    "audio_text": "Apa bahasa Jepang untuk Apel?",
+    "options": [
+      "ぎゅうにゅう (gyuunyuu)",
+      "おちゃ (ocha)",
+      "りんご (ringo)",
+      "ごはん (gohan)"
+    ],
+    "answer": "りんご (ringo)",
+    "hint": "Bunyi awalnya adalah \"ri\".",
+    "explanation": "\"Apel\" dalam bahasa Jepang adalah りんご (ringo).",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-07-q17",
+    "skill_id": "jpn-A-07-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa bahasa Jepang untuk \"Pisang\"?",
+    "audio_text": "Apa bahasa Jepang untuk Pisang?",
+    "options": [
+      "パン (pan)",
+      "ごはん (gohan)",
+      "りんご (ringo)",
+      "バナナ (banana)"
+    ],
+    "answer": "バナナ (banana)",
+    "hint": "Bunyi awalnya adalah \"ba\".",
+    "explanation": "\"Pisang\" dalam bahasa Jepang adalah バナナ (banana).",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-07-q18",
+    "skill_id": "jpn-A-07-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa bahasa Jepang untuk \"Jeruk\"?",
+    "audio_text": "Apa bahasa Jepang untuk Jeruk?",
+    "options": [
+      "すいか (suika)",
+      "ぎゅうにゅう (gyuunyuu)",
+      "みかん (mikan)",
+      "パン (pan)"
+    ],
+    "answer": "みかん (mikan)",
+    "hint": "Bunyi awalnya adalah \"mi\".",
+    "explanation": "\"Jeruk\" dalam bahasa Jepang adalah みかん (mikan).",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-07-q19",
+    "skill_id": "jpn-A-07-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa bahasa Jepang untuk \"Semangka\"?",
+    "audio_text": "Apa bahasa Jepang untuk Semangka?",
+    "options": [
+      "すいか (suika)",
+      "ぎゅうにゅう (gyuunyuu)",
+      "りんご (ringo)",
+      "パン (pan)"
+    ],
+    "answer": "すいか (suika)",
+    "hint": "Bunyi awalnya adalah \"su\".",
+    "explanation": "\"Semangka\" dalam bahasa Jepang adalah すいか (suika).",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-07-q20",
+    "skill_id": "jpn-A-07-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa bahasa Jepang untuk \"Telur\"?",
+    "audio_text": "Apa bahasa Jepang untuk Telur?",
+    "options": [
+      "すいか (suika)",
+      "ごはん (gohan)",
+      "りんご (ringo)",
+      "たまご (tamago)"
+    ],
+    "answer": "たまご (tamago)",
+    "hint": "Bunyi awalnya adalah \"ta\".",
+    "explanation": "\"Telur\" dalam bahasa Jepang adalah たまご (tamago).",
+    "difficulty": 2
+  }
+]

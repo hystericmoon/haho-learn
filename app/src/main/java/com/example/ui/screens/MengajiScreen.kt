@@ -609,7 +609,7 @@ private fun MengajiTopBar(
             lipColor = if (isParamsOpen) ClaySunnyLip else ClayCardLip,
             cornerRadius = 999.dp,
             lipHeight = 3.dp,
-            contentPadding = PaddingValues(horizontal = if (isWide) 14.dp else 6.dp, vertical = 10.dp),
+            contentPadding = PaddingValues(horizontal = if (isWide) 14.dp else 8.dp, vertical = 6.dp),
             onClick = onToggleParams,
             modifier = Modifier
                 .weight(1f)
@@ -617,7 +617,9 @@ private fun MengajiTopBar(
                 .testTag("mengaji_lesson_picker_pill")
         ) {
             Row(
-                modifier = Modifier.fillMaxWidth(),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .align(Alignment.Center),
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(2.dp, Alignment.CenterHorizontally)
             ) {
@@ -1077,7 +1079,9 @@ private fun MengajiBottomBar(
                 .testTag("mengaji_tools_toggle_btn")
         ) {
             Row(
-                modifier = Modifier.fillMaxWidth(),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .align(Alignment.Center),
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(2.dp, Alignment.CenterHorizontally)
             ) {

@@ -1226,6 +1226,58 @@ private fun HomeUpdateBanner(
 }
 
 @Composable
+private fun ReviewStatChip(
+    label: String,
+    count: Int?,
+    fillColor: Color,
+    lipColor: Color,
+    badgeColor: Color,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    ClayGlassCard(
+        fillColor = fillColor,
+        lipColor = lipColor,
+        cornerRadius = 999.dp,
+        lipHeight = 2.dp,
+        showGlossStripe = true,
+        rimColor = ClayGlassRim,
+        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
+        onClick = onClick,
+        modifier = modifier.heightIn(min = HahoTokens.TouchTargetMin)
+    ) {
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterHorizontally)
+        ) {
+            Text(
+                text = label,
+                style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                color = ClayCocoa,
+                maxLines = 1,
+                overflow = TextOverflow.Ellipsis
+            )
+            if (count != null) {
+                Box(
+                    modifier = Modifier
+                        .background(badgeColor, RoundedCornerShape(999.dp))
+                        .padding(horizontal = 7.dp, vertical = 2.dp),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Text(
+                        text = count.toString(),
+                        style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.ExtraBold),
+                        color = ClayCocoa,
+                        maxLines = 1
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
 private fun FloatingStatPill(
     label: String,
     clayIconRes: Int,
@@ -1381,7 +1433,7 @@ private fun OceanMissionWorldPage(
                 .windowInsetsPadding(WindowInsets.navigationBars)
                 .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal))
                 .padding(
-                    top = topClearance + if (isWide) 92.dp else 108.dp,
+                    top = topClearance + 136.dp,
                     bottom = bottomClearance + 28.dp,
                     start = 24.dp,
                     end = 24.dp
@@ -1428,24 +1480,35 @@ private fun OceanMissionWorldPage(
                 modifier = Modifier.widthIn(max = 360.dp).fillMaxWidth()
             ) {
                 if (state.mistakeCount > 0 || state.dueReviewSkills.isNotEmpty()) {
+                    val showBoth = state.mistakeCount > 0 && state.dueReviewSkills.isNotEmpty()
                     Row(
-                        modifier = Modifier.horizontalScroll(rememberScrollState()),
-                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally)
                     ) {
                         if (state.mistakeCount > 0) {
-                            FloatingStatPill(
-                                label = "Ulang Salah (${state.mistakeCount})",
-                                clayIconRes = R.drawable.clay_ic_star,
+                            ReviewStatChip(
+                                label = if (showBoth) "Ulang Salah" else "Ulang Salah (${state.mistakeCount})",
+                                count = if (showBoth) state.mistakeCount else null,
+                                fillColor = ClayGlassWhite.copy(alpha = 0.90f),
+                                lipColor = ClayCardLip.copy(alpha = 0.72f),
+                                badgeColor = ClayCoralTint,
                                 onClick = onStartMistakeReview,
-                                modifier = Modifier.testTag("mistake_pocket_cta")
+                                modifier = Modifier
+                                    .then(if (showBoth) Modifier.weight(1f) else Modifier)
+                                    .testTag("mistake_pocket_cta")
                             )
                         }
                         if (state.dueReviewSkills.isNotEmpty()) {
-                            FloatingStatPill(
-                                label = "Ulang Pintar (${state.dueReviewSkills.size})",
-                                clayIconRes = R.drawable.clay_ic_star,
+                            ReviewStatChip(
+                                label = if (showBoth) "Ulang Pintar" else "Ulang Pintar (${state.dueReviewSkills.size})",
+                                count = if (showBoth) state.dueReviewSkills.size else null,
+                                fillColor = ClayGlassWhite.copy(alpha = 0.90f),
+                                lipColor = ClayCardLip.copy(alpha = 0.72f),
+                                badgeColor = ClaySunnyTint,
                                 onClick = onStartSpacedReview,
-                                modifier = Modifier.testTag("spaced_review_cta")
+                                modifier = Modifier
+                                    .then(if (showBoth) Modifier.weight(1f) else Modifier)
+                                    .testTag("spaced_review_cta")
                             )
                         }
                     }
@@ -1572,7 +1635,7 @@ private fun StudyContinueWorldPage(
                 .windowInsetsPadding(WindowInsets.navigationBars)
                 .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal))
                 .padding(
-                    top = topClearance + if (isWide) 92.dp else 108.dp,
+                    top = topClearance + 136.dp,
                     bottom = bottomClearance + 28.dp,
                     start = 24.dp,
                     end = 24.dp
@@ -1859,12 +1922,11 @@ private fun DailyMissionHeroTile(
                     .testTag("daily_mission_cta")
             )
 
-            // Frosted glass inline chips ONLY when mistakes or spaced reviews need extra focus
+            // Frosted glass balanced review chips (no clipping/scrolling on narrow phones!)
             if (state.mistakeCount > 0 || state.dueReviewSkills.isNotEmpty()) {
+                val showBoth = state.mistakeCount > 0 && state.dueReviewSkills.isNotEmpty()
                 Row(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .horizontalScroll(rememberScrollState()),
+                    modifier = Modifier.fillMaxWidth(),
                     horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally)
                 ) {
                     if (state.mistakeCount > 0) {
@@ -1873,22 +1935,24 @@ private fun DailyMissionHeroTile(
                             lipColor = if (done) ClayMintTintLip else ClaySunnyLip.copy(alpha = 0.65f),
                             cornerRadius = 999.dp,
                             lipHeight = 3.dp,
-                            contentPadding = PaddingValues(horizontal = 14.dp, vertical = 9.dp),
+                            contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
                             onClick = onStartMistakeReview,
                             modifier = Modifier
+                                .then(if (showBoth) Modifier.weight(1f) else Modifier)
                                 .heightIn(min = HahoTokens.TouchTargetMin)
                                 .testTag("mistake_pocket_cta")
                         ) {
                             Row(
                                 verticalAlignment = Alignment.CenterVertically,
-                                horizontalArrangement = Arrangement.spacedBy(6.dp)
+                                horizontalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterHorizontally)
                             ) {
-                                Icon(Icons.Rounded.Refresh, contentDescription = null, tint = ClayCocoa, modifier = Modifier.size(18.dp))
+                                Icon(Icons.Rounded.Refresh, contentDescription = null, tint = ClayCocoa, modifier = Modifier.size(16.dp))
                                 Text(
-                                    text = "Ulang Salah (${state.mistakeCount})",
+                                    text = if (showBoth) "Salah (${state.mistakeCount})" else "Ulang Salah (${state.mistakeCount})",
                                     style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
                                     color = ClayCocoa,
-                                    maxLines = 1
+                                    maxLines = 1,
+                                    overflow = TextOverflow.Ellipsis
                                 )
                             }
                         }
@@ -1899,17 +1963,19 @@ private fun DailyMissionHeroTile(
                             lipColor = if (done) ClayMintTintLip else ClaySunnyLip.copy(alpha = 0.65f),
                             cornerRadius = 999.dp,
                             lipHeight = 3.dp,
-                            contentPadding = PaddingValues(horizontal = 14.dp, vertical = 9.dp),
+                            contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
                             onClick = onStartSpacedReview,
                             modifier = Modifier
+                                .then(if (showBoth) Modifier.weight(1f) else Modifier)
                                 .heightIn(min = HahoTokens.TouchTargetMin)
                                 .testTag("spaced_review_cta")
                         ) {
                             Text(
-                                text = "Ulang Pintar (${state.dueReviewSkills.size})",
+                                text = if (showBoth) "Pintar (${state.dueReviewSkills.size})" else "Ulang Pintar (${state.dueReviewSkills.size})",
                                 style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
                                 color = ClayCocoa,
-                                maxLines = 1
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis
                             )
                         }
                     }

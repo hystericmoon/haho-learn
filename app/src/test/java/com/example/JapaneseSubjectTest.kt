@@ -129,7 +129,7 @@ class JapaneseSubjectTest {
         val dir = File("src/main/assets/content/bjepang")
         assertTrue("Missing bjepang content directory", dir.isDirectory)
 
-        val expectedTopicsByFase = mapOf("a" to 5, "b" to 5, "c" to 4)
+        val expectedTopicsByFase = mapOf("a" to 8, "b" to 5, "c" to 4)
         var totalTopics = 0
         var totalItems = 0
         val seenIds = HashSet<String>()
@@ -170,8 +170,8 @@ class JapaneseSubjectTest {
                 }
             }
         }
-        assertEquals(14, totalTopics)
-        assertEquals(280, totalItems)
+        assertEquals(17, totalTopics)
+        assertEquals(340, totalItems)
     }
 
     @Test

@@ -227,6 +227,7 @@ fun ClayGlassCard(
     topBandHeight: Dp = 0.dp,
     rimColor: Color = ClayGlassRim,
     onClick: (() -> Unit)? = null,
+    contentAlignment: Alignment = if (cornerRadius >= 999.dp) Alignment.Center else Alignment.TopStart,
     content: @Composable BoxScope.() -> Unit
 ) {
     val interactionSource = remember { MutableInteractionSource() }
@@ -285,6 +286,7 @@ fun ClayGlassCard(
             )
             .padding(top = pressedOffset, bottom = (lipHeight - pressedOffset).coerceAtLeast(0.dp))
             .padding(contentPadding),
+        contentAlignment = contentAlignment,
         content = content
     )
 }

@@ -1,0 +1,362 @@
+[
+  {
+    "id": "jpn-A-08-q01",
+    "skill_id": "jpn-A-08-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti kata はれ (hare)?",
+    "audio_text": "Apa arti kata hare?",
+    "options": [
+      "Cerah",
+      "Berawan",
+      "Angin",
+      "Gunung"
+    ],
+    "answer": "Cerah",
+    "hint": "Langit biru terang saat matahari bersinar hangat.",
+    "explanation": "はれ (hare) berarti Cerah.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-08-q02",
+    "skill_id": "jpn-A-08-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti kata あめ (ame)?",
+    "audio_text": "Apa arti kata ame?",
+    "options": [
+      "Matahari",
+      "Hujan",
+      "Laut",
+      "Cerah"
+    ],
+    "answer": "Hujan",
+    "hint": "Tetesan air yang turun dari awan ke bumi.",
+    "explanation": "あめ (ame) berarti Hujan.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-08-q03",
+    "skill_id": "jpn-A-08-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti kata くもり (kumori)?",
+    "audio_text": "Apa arti kata kumori?",
+    "options": [
+      "Berawan",
+      "Bulan",
+      "Angin",
+      "Hujan"
+    ],
+    "answer": "Berawan",
+    "hint": "Langit tertutup awan sehingga matahari tidak terik.",
+    "explanation": "くもり (kumori) berarti Berawan.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-08-q04",
+    "skill_id": "jpn-A-08-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti kata ゆき (yuki)?",
+    "audio_text": "Apa arti kata yuki?",
+    "options": [
+      "Berawan",
+      "Bulan",
+      "Bintang",
+      "Salju"
+    ],
+    "answer": "Salju",
+    "hint": "Butiran putih dingin yang turun di musim dingin.",
+    "explanation": "ゆき (yuki) berarti Salju.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-08-q05",
+    "skill_id": "jpn-A-08-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti kata かぜ (kaze)?",
+    "audio_text": "Apa arti kata kaze?",
+    "options": [
+      "Matahari",
+      "Angin",
+      "Berawan",
+      "Gunung"
+    ],
+    "answer": "Angin",
+    "hint": "Udara yang bergerak dan membuat daun bergoyang.",
+    "explanation": "かぜ (kaze) berarti Angin.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-08-q06",
+    "skill_id": "jpn-A-08-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti kata たいよう (taiyou)?",
+    "audio_text": "Apa arti kata taiyou?",
+    "options": [
+      "Angin",
+      "Laut",
+      "Matahari",
+      "Berawan"
+    ],
+    "answer": "Matahari",
+    "hint": "Benda langit terang yang menghangatkan bumi di siang hari.",
+    "explanation": "たいよう (taiyou) berarti Matahari.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-08-q07",
+    "skill_id": "jpn-A-08-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti kata つき (tsuki)?",
+    "audio_text": "Apa arti kata tsuki?",
+    "options": [
+      "Bulan",
+      "Matahari",
+      "Berawan",
+      "Angin"
+    ],
+    "answer": "Bulan",
+    "hint": "Benda langit yang bersinar lembut di malam hari.",
+    "explanation": "つき (tsuki) berarti Bulan.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-08-q08",
+    "skill_id": "jpn-A-08-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti kata ほし (hoshi)?",
+    "audio_text": "Apa arti kata hoshi?",
+    "options": [
+      "Bintang",
+      "Berawan",
+      "Bulan",
+      "Cerah"
+    ],
+    "answer": "Bintang",
+    "hint": "Titik cahaya kecil berkelap-kelip di langit malam.",
+    "explanation": "ほし (hoshi) berarti Bintang.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-08-q09",
+    "skill_id": "jpn-A-08-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti kata やま (yama)?",
+    "audio_text": "Apa arti kata yama?",
+    "options": [
+      "Matahari",
+      "Gunung",
+      "Bulan",
+      "Bintang"
+    ],
+    "answer": "Gunung",
+    "hint": "Tanah yang sangat tinggi menjulang ke atas.",
+    "explanation": "やま (yama) berarti Gunung.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-08-q10",
+    "skill_id": "jpn-A-08-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti kata うみ (umi)?",
+    "audio_text": "Apa arti kata umi?",
+    "options": [
+      "Laut",
+      "Matahari",
+      "Bintang",
+      "Cerah"
+    ],
+    "answer": "Laut",
+    "hint": "Perairan sangat luas berair asin.",
+    "explanation": "うみ (umi) berarti Laut.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-08-q11",
+    "skill_id": "jpn-A-08-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa bahasa Jepang untuk \"Cerah\"?",
+    "audio_text": "Apa bahasa Jepang untuk Cerah?",
+    "options": [
+      "うみ (umi)",
+      "たいよう (taiyou)",
+      "はれ (hare)",
+      "ゆき (yuki)"
+    ],
+    "answer": "はれ (hare)",
+    "hint": "Bunyi awalnya adalah \"ha\".",
+    "explanation": "\"Cerah\" dalam bahasa Jepang adalah はれ (hare).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-08-q12",
+    "skill_id": "jpn-A-08-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa bahasa Jepang untuk \"Hujan\"?",
+    "audio_text": "Apa bahasa Jepang untuk Hujan?",
+    "options": [
+      "あめ (ame)",
+      "つき (tsuki)",
+      "ゆき (yuki)",
+      "はれ (hare)"
+    ],
+    "answer": "あめ (ame)",
+    "hint": "Bunyi awalnya adalah \"am\".",
+    "explanation": "\"Hujan\" dalam bahasa Jepang adalah あめ (ame).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-08-q13",
+    "skill_id": "jpn-A-08-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa bahasa Jepang untuk \"Berawan\"?",
+    "audio_text": "Apa bahasa Jepang untuk Berawan?",
+    "options": [
+      "うみ (umi)",
+      "たいよう (taiyou)",
+      "やま (yama)",
+      "くもり (kumori)"
+    ],
+    "answer": "くもり (kumori)",
+    "hint": "Bunyi awalnya adalah \"ku\".",
+    "explanation": "\"Berawan\" dalam bahasa Jepang adalah くもり (kumori).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-08-q14",
+    "skill_id": "jpn-A-08-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa bahasa Jepang untuk \"Salju\"?",
+    "audio_text": "Apa bahasa Jepang untuk Salju?",
+    "options": [
+      "たいよう (taiyou)",
+      "つき (tsuki)",
+      "ゆき (yuki)",
+      "くもり (kumori)"
+    ],
+    "answer": "ゆき (yuki)",
+    "hint": "Bunyi awalnya adalah \"yu\".",
+    "explanation": "\"Salju\" dalam bahasa Jepang adalah ゆき (yuki).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-08-q15",
+    "skill_id": "jpn-A-08-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa bahasa Jepang untuk \"Angin\"?",
+    "audio_text": "Apa bahasa Jepang untuk Angin?",
+    "options": [
+      "たいよう (taiyou)",
+      "はれ (hare)",
+      "かぜ (kaze)",
+      "あめ (ame)"
+    ],
+    "answer": "かぜ (kaze)",
+    "hint": "Bunyi awalnya adalah \"ka\".",
+    "explanation": "\"Angin\" dalam bahasa Jepang adalah かぜ (kaze).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-08-q16",
+    "skill_id": "jpn-A-08-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa bahasa Jepang untuk \"Matahari\"?",
+    "audio_text": "Apa bahasa Jepang untuk Matahari?",
+    "options": [
+      "あめ (ame)",
+      "やま (yama)",
+      "くもり (kumori)",
+      "たいよう (taiyou)"
+    ],
+    "answer": "たいよう (taiyou)",
+    "hint": "Bunyi awalnya adalah \"ta\".",
+    "explanation": "\"Matahari\" dalam bahasa Jepang adalah たいよう (taiyou).",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-08-q17",
+    "skill_id": "jpn-A-08-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa bahasa Jepang untuk \"Bulan\"?",
+    "audio_text": "Apa bahasa Jepang untuk Bulan?",
+    "options": [
+      "かぜ (kaze)",
+      "ほし (hoshi)",
+      "つき (tsuki)",
+      "やま (yama)"
+    ],
+    "answer": "つき (tsuki)",
+    "hint": "Bunyi awalnya adalah \"ts\".",
+    "explanation": "\"Bulan\" dalam bahasa Jepang adalah つき (tsuki).",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-08-q18",
+    "skill_id": "jpn-A-08-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa bahasa Jepang untuk \"Bintang\"?",
+    "audio_text": "Apa bahasa Jepang untuk Bintang?",
+    "options": [
+      "たいよう (taiyou)",
+      "ほし (hoshi)",
+      "あめ (ame)",
+      "ゆき (yuki)"
+    ],
+    "answer": "ほし (hoshi)",
+    "hint": "Bunyi awalnya adalah \"ho\".",
+    "explanation": "\"Bintang\" dalam bahasa Jepang adalah ほし (hoshi).",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-08-q19",
+    "skill_id": "jpn-A-08-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa bahasa Jepang untuk \"Gunung\"?",
+    "audio_text": "Apa bahasa Jepang untuk Gunung?",
+    "options": [
+      "やま (yama)",
+      "うみ (umi)",
+      "かぜ (kaze)",
+      "ほし (hoshi)"
+    ],
+    "answer": "やま (yama)",
+    "hint": "Bunyi awalnya adalah \"ya\".",
+    "explanation": "\"Gunung\" dalam bahasa Jepang adalah やま (yama).",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-08-q20",
+    "skill_id": "jpn-A-08-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa bahasa Jepang untuk \"Laut\"?",
+    "audio_text": "Apa bahasa Jepang untuk Laut?",
+    "options": [
+      "ほし (hoshi)",
+      "つき (tsuki)",
+      "ゆき (yuki)",
+      "うみ (umi)"
+    ],
+    "answer": "うみ (umi)",
+    "hint": "Bunyi awalnya adalah \"um\".",
+    "explanation": "\"Laut\" dalam bahasa Jepang adalah うみ (umi).",
+    "difficulty": 2
+  }
+]

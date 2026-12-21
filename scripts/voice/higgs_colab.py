@@ -118,18 +118,28 @@ def _is_mistagged_english(unit) -> bool:
     return bool(words & _EN_CUES)
 
 
+def _ensure_terminal_punct(text: str, lang: str) -> str:
+    t = text.strip()
+    if not t:
+        return t
+    if lang in ("id", "en"):
+        if t[-1] not in ".?!…":
+            t = t.rstrip(",;: ") + "."
+    return t
+
+
 def prepare_text(unit):
     """Return (speak_text, speak_lang) without altering the unit's SHA-1 key."""
     text = unit["text"].strip()
     lang = unit["lang"]
     if _is_mistagged_english(unit):
-        return text, "en"
+        return _ensure_terminal_punct(text, "en"), "en"
     if lang == "id":
         m = _JP_WITH_ROMAJI_RE.match(text)
         if m:
             return m.group(1).strip(), "ja"
         text = _strip_inline_jp_romaji(text)
-    return text, lang
+    return _ensure_terminal_punct(text, lang), lang
 
 
 def trim(x, sr):
@@ -137,8 +147,9 @@ def trim(x, sr):
     idx = np.where(a > 0.01 * max(float(a.max()), 1e-6))[0]
     if len(idx) == 0:
         return x
-    pad = int(0.05 * sr)
-    return x[max(0, idx[0] - pad) : idx[-1] + pad + 1]
+    pad_head = int(0.05 * sr)
+    pad_tail = int(0.08 * sr)
+    return x[max(0, idx[0] - pad_head) : idx[-1] + pad_tail + 1]
 
 
 def normalize_audio(x, sr):
@@ -151,6 +162,24 @@ def normalize_audio(x, sr):
     return x * g
 
 
+def _rms_peak_and_edges(x, sr):
+    win = max(1, int(0.025 * sr))
+    w10 = max(1, int(0.010 * sr))
+    sq = x * x
+    n = len(sq)
+    if n <= win:
+        r = float(np.sqrt(sq.mean()))
+        return r, r, r, r
+    # Compute peak over non-overlapping windows PLUS the final window so tail pops are never missed.
+    m = (n // win) * win
+    mx = float(np.sqrt(sq[:m].reshape(-1, win).mean(axis=1).max()))
+    head_r = float(np.sqrt(sq[:win].mean()))
+    tail_r = float(np.sqrt(sq[-win:].mean()))
+    tail10_r = float(np.sqrt(sq[-w10:].mean()))
+    mx = max(mx, head_r, tail_r, tail10_r, 1e-9)
+    return mx, head_r, tail_r, tail10_r
+
+
 def qa_check(x, sr, unit, speak_text):
     dur = len(x) / sr
     n = len(speak_text)
@@ -161,6 +190,11 @@ def qa_check(x, sr, unit, speak_text):
         return "silent"
     if float(np.mean(np.abs(x) > 0.999)) > 0.001:
         return "clipping"
+    mx, head_r, tail_r, tail10_r = _rms_peak_and_edges(x, sr)
+    if head_r / mx > 0.10:
+        return f"head_cutoff ({head_r/mx*100:.0f}%)"
+    if tail_r / mx > 0.10 or tail10_r / mx > 0.12:
+        return f"tail_cutoff ({max(tail_r, tail10_r)/mx*100:.0f}%)"
     if n >= 8:
         per = dur / n
         lo, hi = (0.02, 0.45) if not unit.get("slow") else (0.03, 0.95)
@@ -342,9 +376,11 @@ def main():
 
             last_err = None
             sess = get_sess()
-            for _ in range(args.retries):
+            for attempt in range(args.retries):
                 try:
-                    resp = sess.post(url, json=payload, timeout=180)
+                    cur_text = speak_text if attempt == 0 else (speak_text.rstrip(". ") + "." if attempt % 2 == 1 else speak_text)
+                    req_payload = dict(payload, input=cur_text)
+                    resp = sess.post(url, json=req_payload, timeout=180)
                     if resp.status_code != 200:
                         last_err = f"HTTP {resp.status_code}: {resp.text[:120]}"
                         time.sleep(1.0)

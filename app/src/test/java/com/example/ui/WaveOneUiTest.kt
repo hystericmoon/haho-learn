@@ -153,13 +153,13 @@ class WaveOneUiTest {
             }
             idle()
             composeRule.onNodeWithTag("learn_first_view").assertIsDisplayed()
-            // All concept cards live in one single dialog (no two-screen Next step).
+            // Swipeable carousel shows one concept card per slide (zero vertical scroll).
             composeRule.onNodeWithText(cards.first().title).assertExists()
-            if (cards.size > 1) {
-                composeRule.onNodeWithText(cards.last().title).assertExists()
+            // Step through each slide via "Lanjut" until "Mulai Latihan" starts practice.
+            repeat(cards.size) {
+                composeRule.onNodeWithTag("learn_first_start").performClick()
+                idle()
             }
-            composeRule.onNodeWithTag("learn_first_start").performClick()
-            idle()
             assertTrue("Expected Learn First start button to enter practice", started)
         } finally {
             scenario.close()

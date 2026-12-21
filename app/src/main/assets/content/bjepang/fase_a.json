@@ -52,6 +52,48 @@
             }
           ],
           "items_file": "items/jpn-A-03.json"
+        },
+        {
+          "id": "jpn-A-06",
+          "title": "Benda di Rumah (Ie no Mono)",
+          "kelas": 1,
+          "order": 4,
+          "skills": [
+            {
+              "id": "jpn-A-06-s1",
+              "desc": "Mengenal nama benda sehari-hari di rumah dalam bahasa Jepang",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/jpn-A-06.json"
+        },
+        {
+          "id": "jpn-A-07",
+          "title": "Makanan & Minuman Halal (Tabemono)",
+          "kelas": 1,
+          "order": 5,
+          "skills": [
+            {
+              "id": "jpn-A-07-s1",
+              "desc": "Mengenal nama buah, makanan halal, dan minuman dalam bahasa Jepang",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/jpn-A-07.json"
+        },
+        {
+          "id": "jpn-A-08",
+          "title": "Cuaca & Alam (Tenki & Shizen)",
+          "kelas": 1,
+          "order": 6,
+          "skills": [
+            {
+              "id": "jpn-A-08-s1",
+              "desc": "Mengenal kosakata cuaca dan benda alam dalam bahasa Jepang",
+              "activity_type": "drill"
+            }
+          ],
+          "items_file": "items/jpn-A-08.json"
         }
       ]
     },

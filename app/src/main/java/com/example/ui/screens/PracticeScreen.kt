@@ -72,6 +72,7 @@ import com.example.ui.components.HahoFeedbackSheet
 import com.example.ui.components.HahoIconButton
 import com.example.ui.components.HahoLayout
 import com.example.ui.components.LatinFallbackLine
+import com.example.ui.components.KomoHintDialog
 import com.example.ui.components.LearnFirstIntroDialog
 import com.example.ui.components.MathScratchpadOverlay
 import com.example.ui.components.MathVisualCard
@@ -133,7 +134,8 @@ fun PracticeScreen(
     onDismissLearnFirst: () -> Unit = {},
     onOpenLearnFirst: () -> Unit = {},
     onToggleScratchpad: () -> Unit = {},
-    onSpeakStudyCard: (String) -> Unit = {}
+    onSpeakStudyCard: (String) -> Unit = {},
+    onGoPrevious: () -> Unit = {}
 ) {
     BackHandler(onBack = {
         if (state.showScratchpad) onToggleScratchpad() else onExit()
@@ -150,9 +152,9 @@ fun PracticeScreen(
     }
 
     val item = state.currentItem ?: return
-    val isLastItem = state.currentIndex == state.items.lastIndex
+    val isLastItem = !state.isViewingHistory && state.currentIndex == state.items.lastIndex
     val progressRatio = if (state.items.isNotEmpty()) {
-        (state.currentIndex + if (state.isSubmitted) 1 else 0).toFloat() / state.items.size
+        (state.activeIndex + if (state.isSubmitted) 1 else 0).toFloat() / state.items.size
     } else 0f
 
     BoxWithConstraints(
@@ -274,6 +276,18 @@ fun PracticeScreen(
                             verticalAlignment = Alignment.CenterVertically,
                             horizontalArrangement = Arrangement.spacedBy(8.dp)
                         ) {
+                            if (state.canGoPrevious) {
+                                HahoIconButton(
+                                    icon = Icons.AutoMirrored.Rounded.ArrowBack,
+                                    contentDescription = "Lihat soal sebelumnya",
+                                    onClick = onGoPrevious,
+                                    fillColor = ClayGlassWhite,
+                                    iconTint = ClayCocoa,
+                                    modifier = Modifier
+                                        .size(36.dp)
+                                        .testTag("practice_prev_question_button")
+                                )
+                            }
                             ClayGlassProgressBar(
                                 progress = progressRatio,
                                 fillColor = ClayMintGreen,
@@ -283,7 +297,7 @@ fun PracticeScreen(
                                     .testTag("practice_progress_bar")
                             )
                             Text(
-                                text = "${state.currentIndex + 1} / ${state.items.size}",
+                                text = "${state.activeIndex + 1} / ${state.items.size}",
                                 style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
                                 color = ClayCocoa,
                                 modifier = Modifier.testTag("practice_progress_counter")
@@ -334,6 +348,18 @@ fun PracticeScreen(
                             verticalAlignment = Alignment.CenterVertically,
                             horizontalArrangement = Arrangement.spacedBy(8.dp)
                         ) {
+                            if (state.canGoPrevious) {
+                                HahoIconButton(
+                                    icon = Icons.AutoMirrored.Rounded.ArrowBack,
+                                    contentDescription = "Lihat soal sebelumnya",
+                                    onClick = onGoPrevious,
+                                    fillColor = ClayGlassWhite,
+                                    iconTint = ClayCocoa,
+                                    modifier = Modifier
+                                        .size(36.dp)
+                                        .testTag("practice_prev_question_button")
+                                )
+                            }
                             ClayGlassProgressBar(
                                 progress = progressRatio,
                                 fillColor = ClayMintGreen,
@@ -343,7 +369,7 @@ fun PracticeScreen(
                                     .testTag("practice_progress_bar")
                             )
                             Text(
-                                text = "${state.currentIndex + 1} / ${state.items.size}",
+                                text = "${state.activeIndex + 1} / ${state.items.size}",
                                 style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
                                 color = ClayCocoa,
                                 modifier = Modifier.testTag("practice_progress_counter")
@@ -657,6 +683,14 @@ fun PracticeScreen(
             )
         }
 
+        if (state.showHint && item != null && item.hint.isNotBlank()) {
+            KomoHintDialog(
+                title = stringResource(R.string.practice_hint),
+                hint = item.hint,
+                onDismiss = onToggleHint
+            )
+        }
+
         if (state.showLearnFirst && state.studyCards.isNotEmpty()) {
             LearnFirstIntroDialog(
                 topicTitle = state.topic?.title.orEmpty(),
@@ -688,7 +722,6 @@ private fun QuestionStagePane(
     val landscape = layout == HahoLayout.TABLET_LANDSCAPE
     BoxWithConstraints(modifier = modifier) {
         val paneHeight = maxHeight
-        val hintReserve = if (showHint) 128.dp else 0.dp
         Column(
             modifier = when (layout) {
                 HahoLayout.TABLET_LANDSCAPE -> Modifier
@@ -710,7 +743,7 @@ private fun QuestionStagePane(
                     modifier = if (landscape) {
                         Modifier
                             .fillMaxWidth()
-                            .heightIn(min = (paneHeight - hintReserve - 40.dp - HahoTokens.ShadowMedium).coerceAtLeast(0.dp))
+                            .heightIn(min = (paneHeight - 40.dp - HahoTokens.ShadowMedium).coerceAtLeast(0.dp))
                     } else Modifier,
                     verticalArrangement = Arrangement.spacedBy(14.dp)
                 ) {
@@ -772,42 +805,6 @@ private fun QuestionStagePane(
                 )
             }
 
-            if (showHint) {
-                ClayGlassCard(
-                    fillColor = ClaySunnyTint,
-                    lipColor = ClaySunnyTintLip,
-                    cornerRadius = 22.dp,
-                    lipHeight = 4.dp,
-                    contentPadding = PaddingValues(14.dp),
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .testTag("hint_card")
-                ) {
-                    Row(
-                        verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.spacedBy(12.dp)
-                    ) {
-                        Image(
-                            painter = painterResource(id = R.drawable.clay_buddy_komo),
-                            contentDescription = null,
-                            contentScale = ContentScale.Fit,
-                            modifier = Modifier.size(52.dp)
-                        )
-                        Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
-                            Text(
-                                text = stringResource(R.string.practice_hint),
-                                style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                                color = ClayCocoa
-                            )
-                            ScriptText(
-                                text = item.hint,
-                                style = MaterialTheme.typography.bodyMedium,
-                                color = ClayCocoa
-                            )
-                        }
-                    }
-                }
-            }
         }
     }
 }

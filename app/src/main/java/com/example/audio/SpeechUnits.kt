@@ -150,14 +150,39 @@ object SpeechUnits {
     // --- What the app speaks ---
 
     private val digit = Regex("\\d")
+    private val arabicScript = Regex("[\\u0600-\\u06FF]")
+    private val idCueWords = Regex(
+        "\\b(?:urutkan|pilih|pasangkan|lengkap|lengkapi|artinya|bahasa|inggris|indonesia|adalah|yang|dan|dari|ke|di|terkecil|terbesar|berikut|ini|itu|apa|berapa|siapa|mana|kapan|mengapa|bagaimana|apakah|dengan|untuk|tidak|bukan|benar|salah|sesuai|ucapan|kalimat|kata|sebutkan|hitung|tulis|baca|dengarkan|terjemahkan|berarti|diucapkan|angka)\\b",
+        RegexOption.IGNORE_CASE
+    )
+    private val enCueWords = Regex(
+        "\\b(?:the|what|where|who|which|when|why|how|choose|match|order|count|read|listen|say|went|ate|likes|is|are|was|were|have|has|this|that|my|your|his|her|they|she|he|we|from|to|in|on|with|and|or)\\b",
+        RegexOption.IGNORE_CASE
+    )
+
+    /** Routes Indonesian-written prompts inside English lessons to the native Indonesian voice. */
+    fun effectiveLang(text: String, defaultLang: String): String {
+        if (defaultLang != EN) return defaultLang
+        val idHits = idCueWords.findAll(text).count()
+        if (idHits == 0) return defaultLang
+        val enHits = enCueWords.findAll(text).count()
+        return if (idHits >= 2 || idHits > enHits) ID else EN
+    }
 
     /** A tapped answer option. Text with digits is spelled with number clips. */
-    fun option(text: String, lang: String): List<VoiceUnit> =
-        if (digit.containsMatchIn(text)) live(text, lang) else single(text, lang)
+    fun option(text: String, lang: String): List<VoiceUnit> {
+        val targetLang = effectiveLang(text, lang)
+        return if (digit.containsMatchIn(text)) live(text, targetLang) else single(text, targetLang)
+    }
 
     fun itemPrompt(item: PracticeItem, lang: String): List<VoiceUnit> {
-        val main = item.audioParts?.let { fromParts(it, lang) } ?: single(item.audioText, lang)
-        val ar = item.audioAr?.takeIf { it.isNotBlank() }?.let { single(it, AR) }.orEmpty()
+        val effective = effectiveLang(item.audioText, lang)
+        val main = item.audioParts?.let { fromParts(it, effective) } ?: single(item.audioText, effective)
+        // Skip duplicate audio_ar when audio_text already embeds Arabic words.
+        val skipDupAr = arabicScript.containsMatchIn(item.audioText)
+        val ar = if (skipDupAr) emptyList() else {
+            item.audioAr?.takeIf { it.isNotBlank() }?.let { single(it, AR) }.orEmpty()
+        }
         return main + ar
     }
 
@@ -169,8 +194,12 @@ object SpeechUnits {
     }
 
     fun lessonPassage(lesson: ReadingLesson, lang: String): List<VoiceUnit> {
-        val main = lesson.audioParts?.let { fromParts(it, lang) } ?: single(lesson.audioText, lang)
-        val ar = lesson.audioAr?.takeIf { it.isNotBlank() }?.let { single(it, AR) }.orEmpty()
+        val effective = effectiveLang(lesson.audioText, lang)
+        val main = lesson.audioParts?.let { fromParts(it, effective) } ?: single(lesson.audioText, effective)
+        val skipDupAr = arabicScript.containsMatchIn(lesson.audioText)
+        val ar = if (skipDupAr) emptyList() else {
+            lesson.audioAr?.takeIf { it.isNotBlank() }?.let { single(it, AR) }.orEmpty()
+        }
         return main + ar
     }
 

@@ -6,6 +6,7 @@ import com.example.data.AdventureEngine
 import com.example.data.CurriculumRepository
 import com.example.data.DynamicQuestionEngine
 import com.example.data.PhonicsEngine
+import com.example.data.StudyCardCatalog
 import com.example.data.SubjectKey
 import com.example.data.local.HahoDatabase
 import com.example.data.model.CurriculumTopic
@@ -97,6 +98,9 @@ class VoiceTextDumpTest {
                 else -> {
                     val bundled = repo.loadTopicItems(subject.id, topic.itemsFile)
                     bundled.forEach { addItem(it, subject, "$src:${it.id}") }
+                    StudyCardCatalog.cardsForTopic(subject, topic, "").forEach { card ->
+                        add(SpeechUnits.option(card.audioText, SpeechUnits.ID), "$src:studycard")
+                    }
                     val first = DynamicQuestionEngine.prepareSessionItems(subject, topic, bundled, Random(0))
                     if (first.any { it.audioParts != null }) {
                         generatedTopics++

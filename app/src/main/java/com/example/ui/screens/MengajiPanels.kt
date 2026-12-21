@@ -586,7 +586,7 @@ internal fun MengajiToolsTrayOverlay(
                     horizontalArrangement = Arrangement.SpaceBetween
                 ) {
                     Text(
-                        text = "Rekam & Bandingkan Suara",
+                        text = "Rekam & Bandingkan",
                         style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
                         color = ClayCocoa
                     )
@@ -620,7 +620,7 @@ internal fun MengajiToolsTrayOverlay(
                     horizontalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
                     MengajiActionButton(
-                        text = if (isPlayingMine) "Berhenti" else "Dengar Suaraku",
+                        text = if (isPlayingMine) "Berhenti" else "Suaraku",
                         onClick = onTogglePlayMine,
                         enabled = hasRecording && !isRecording,
                         fillColor = if (hasRecording && !isRecording) ClaySunnyTint else ClayCreamCanvas,
@@ -634,27 +634,33 @@ internal fun MengajiToolsTrayOverlay(
                     )
                     if (com.example.audio.IndonesianTtsSpeaker.VOICE_ENABLED) {
                         MengajiActionButton(
-                            text = "Dengar Contoh Guru",
+                            text = "Contoh Guru",
                             onClick = onPlayTeacher,
                             fillColor = ClayMintTint,
                             lipColor = ClayMintTintLip,
                             textColor = ClayCocoa,
                             leadingIcon = Icons.AutoMirrored.Rounded.VolumeUp,
                             modifier = Modifier
-                                .weight(1.1f)
+                                .weight(1f)
                                 .fillMaxHeight()
                                 .testTag("mengaji_teacher_btn")
                         )
                     }
                 }
 
-                Text(
-                    text = recorderStatus,
-                    style = MaterialTheme.typography.bodySmall,
-                    color = InkMuted
+                androidx.compose.material3.HorizontalDivider(
+                    color = ClayCardLip.copy(alpha = 0.5f),
+                    thickness = 1.dp,
+                    modifier = Modifier.padding(vertical = 2.dp)
                 )
 
-                // Sequence playback & repeat row
+                Text(
+                    text = "Baca Halaman",
+                    style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                    color = ClayCocoa.copy(alpha = 0.78f)
+                )
+
+                // Stacked icon-on-top + 1-word label below: zero awkward 2-line wraps!
                 val isPlayingRow = playbackMode == MengajiPlaybackMode.ROW
                 val isPlayingAll = playbackMode == MengajiPlaybackMode.ALL
                 Row(
@@ -664,51 +670,92 @@ internal fun MengajiToolsTrayOverlay(
                     horizontalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
                     if (com.example.audio.IndonesianTtsSpeaker.VOICE_ENABLED) {
-                        MengajiActionButton(
-                            text = if (isPlayingRow) "Berhenti" else "Putar Baris",
+                        MengajiStackedToolButton(
+                            label = if (isPlayingRow) "Berhenti" else "Baris",
+                            icon = if (isPlayingRow) Icons.Rounded.Stop else Icons.AutoMirrored.Rounded.VolumeUp,
                             onClick = onTogglePlayRow,
                             fillColor = if (isPlayingRow) TerracottaCoral else ClayMintTint,
                             lipColor = if (isPlayingRow) ClayCoralLip else ClayMintTintLip,
-                            textColor = if (isPlayingRow) SurfaceWhite else ClayCocoa,
-                            leadingIcon = if (isPlayingRow) Icons.Rounded.Stop else Icons.AutoMirrored.Rounded.VolumeUp,
+                            contentColor = if (isPlayingRow) SurfaceWhite else ClayCocoa,
                             modifier = Modifier
                                 .weight(1f)
                                 .fillMaxHeight()
                                 .testTag("mengaji_play_row_btn")
                         )
-                        MengajiActionButton(
-                            text = if (isPlayingAll) "Berhenti" else "Baca Berurutan",
+                        MengajiStackedToolButton(
+                            label = if (isPlayingAll) "Berhenti" else "Semua",
+                            icon = if (isPlayingAll) Icons.Rounded.Stop else Icons.Rounded.PlayArrow,
                             onClick = onTogglePlayAll,
                             fillColor = if (isPlayingAll) TerracottaCoral else ClaySunnyYellow,
                             lipColor = if (isPlayingAll) ClayCoralLip else ClaySunnyLip,
-                            textColor = if (isPlayingAll) SurfaceWhite else ClayCocoa,
-                            leadingIcon = if (isPlayingAll) Icons.Rounded.Stop else Icons.Rounded.PlayArrow,
+                            contentColor = if (isPlayingAll) SurfaceWhite else ClayCocoa,
                             modifier = Modifier
-                                .weight(1.1f)
+                                .weight(1f)
                                 .fillMaxHeight()
                                 .testTag("mengaji_play_sequence_btn")
                         )
                     }
-                    MengajiActionButton(
-                        text = "Ulangi Lagi",
+                    MengajiStackedToolButton(
+                        label = "Ulangi",
+                        icon = Icons.Rounded.Refresh,
                         onClick = onRepeat,
                         fillColor = ClayCoralTint,
                         lipColor = ClayCoralTintLip,
-                        textColor = ClayCocoa,
-                        leadingIcon = Icons.Rounded.Refresh,
+                        contentColor = ClayCocoa,
                         modifier = Modifier
-                            .weight(0.95f)
+                            .weight(1f)
                             .fillMaxHeight()
                             .testTag("mengaji_repeat_btn")
                     )
                 }
 
                 Text(
-                    text = "Untuk ketepatan makhraj dan tajwid, dampingi anak atau periksa bersama ustadz/ustadzah.",
+                    text = if (isRecording || hasRecording) recorderStatus else "Dampingi anak untuk cek makhraj & tajwid.",
                     style = MaterialTheme.typography.bodySmall,
-                    color = InkMuted
+                    color = InkMuted,
+                    maxLines = 2
                 )
             }
+        }
+    }
+}
+
+@Composable
+private fun MengajiStackedToolButton(
+    label: String,
+    icon: ImageVector,
+    onClick: () -> Unit,
+    fillColor: Color,
+    lipColor: Color,
+    contentColor: Color,
+    modifier: Modifier = Modifier
+) {
+    ClayGlassCard(
+        fillColor = fillColor,
+        lipColor = lipColor,
+        cornerRadius = 18.dp,
+        lipHeight = 4.dp,
+        contentPadding = PaddingValues(horizontal = 8.dp, vertical = 10.dp),
+        contentAlignment = Alignment.Center,
+        onClick = onClick,
+        modifier = modifier.heightIn(min = 64.dp)
+    ) {
+        Column(
+            horizontalAlignment = Alignment.CenterHorizontally,
+            verticalArrangement = Arrangement.spacedBy(4.dp)
+        ) {
+            Icon(
+                imageVector = icon,
+                contentDescription = null,
+                tint = contentColor,
+                modifier = Modifier.size(22.dp)
+            )
+            Text(
+                text = label,
+                style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
+                color = contentColor,
+                maxLines = 1
+            )
         }
     }
 }

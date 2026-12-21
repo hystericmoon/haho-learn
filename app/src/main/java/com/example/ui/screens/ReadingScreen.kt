@@ -76,6 +76,7 @@ import com.example.ui.components.HahoAnswerOption
 import com.example.ui.components.HahoFeedbackSheet
 import com.example.ui.components.HahoIconButton
 import com.example.ui.components.HahoLayout
+import com.example.ui.components.KomoHintDialog
 import com.example.ui.components.ScriptText
 import com.example.ui.components.StorySceneBanner
 import com.example.ui.components.answerOptionState
@@ -413,6 +414,14 @@ fun ReadingScreen(
                 large = tablet
             )
         }
+
+        if (state.showHint && question.hint.isNotBlank()) {
+            KomoHintDialog(
+                title = "Petunjuk Komo",
+                hint = question.hint,
+                onDismiss = onToggleHint
+            )
+        }
     }
 }
 
@@ -645,23 +654,6 @@ private fun ReadingQuestionPane(
                         size = 48.dp
                     )
                 }
-            }
-        }
-
-        if (state.showHint) {
-            ClayGlassCard(
-                fillColor = ClaySunnyTint,
-                lipColor = ClaySunnyTintLip,
-                cornerRadius = 18.dp,
-                lipHeight = 3.dp,
-                contentPadding = PaddingValues(14.dp),
-                modifier = Modifier.fillMaxWidth()
-            ) {
-                ScriptText(
-                    text = "Petunjuk Komo: ${question.hint}",
-                    style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold),
-                    color = ClayCocoa
-                )
             }
         }
 

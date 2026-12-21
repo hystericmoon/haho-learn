@@ -42,6 +42,7 @@ import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.DeleteOutline
 import androidx.compose.material.icons.rounded.Home
+import androidx.compose.material.icons.rounded.Lightbulb
 import androidx.compose.material.icons.rounded.Palette
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
@@ -176,71 +177,128 @@ fun CreateReflectScreen(
     var selectedColorHex by remember { mutableStateOf(PALETTE_HEX[0]) }
     var selectedBrushWidth by remember { mutableStateOf(BRUSH_SIZES[1].first) }
     var showGuide by remember { mutableStateOf(true) }
+    var showStepsDialog by remember { mutableStateOf(false) }
 
     BoxWithConstraints(modifier = modifier.fillMaxSize()) {
         val layout = hahoLayout(maxWidth, maxHeight)
         val useSplit = hahoUseSplit(layout, maxWidth)
+        val isPhonePortrait = layout == HahoLayout.COMPACT && !useSplit
         Column(
             modifier = Modifier
                 .fillMaxSize()
                 .background(ClayCreamCanvas)
                 .windowInsetsPadding(WindowInsets.safeDrawing)
                 .padding(horizontal = 18.dp, vertical = 14.dp),
-            verticalArrangement = Arrangement.spacedBy(12.dp)
+            verticalArrangement = Arrangement.spacedBy(10.dp)
         ) {
             // Top Bar
             BoxWithConstraints(modifier = Modifier.fillMaxWidth()) {
                 val isCompactBar = maxWidth < 540.dp
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(10.dp)
-                ) {
-                    HahoIconButton(
-                        icon = Icons.AutoMirrored.Rounded.ArrowBack,
-                        contentDescription = stringResource(R.string.cd_back),
-                        onClick = onExit,
-                        fillColor = ClayGlassWhite,
-                        iconTint = ClayCocoa,
-                        modifier = Modifier.testTag("create_back_button")
-                    )
-                    Column(modifier = Modifier.weight(1f)) {
-                        Text(
-                            text = lesson.title,
-                            style = (if (isCompactBar) MaterialTheme.typography.titleMedium else MaterialTheme.typography.titleLarge)
-                                .copy(fontWeight = FontWeight.ExtraBold),
-                            color = ClayCocoa,
-                            maxLines = 2,
-                            overflow = TextOverflow.Ellipsis
-                        )
-                        Text(
-                            text = "Seni Rupa",
-                            style = MaterialTheme.typography.labelSmall,
-                            color = InkPurpleMuted,
-                            maxLines = 1,
-                            overflow = TextOverflow.Ellipsis
-                        )
+                if (isPhonePortrait) {
+                    Column(
+                        modifier = Modifier.fillMaxWidth(),
+                        verticalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(10.dp)
+                        ) {
+                            HahoIconButton(
+                                icon = Icons.AutoMirrored.Rounded.ArrowBack,
+                                contentDescription = stringResource(R.string.cd_back),
+                                onClick = onExit,
+                                fillColor = ClayGlassWhite,
+                                iconTint = ClayCocoa,
+                                modifier = Modifier.testTag("create_back_button")
+                            )
+                            Spacer(Modifier.weight(1f))
+                            if (com.example.audio.IndonesianTtsSpeaker.VOICE_ENABLED) {
+                                HahoIconButton(
+                                    icon = Icons.AutoMirrored.Rounded.VolumeUp,
+                                    contentDescription = "Dengarkan tantangan karya",
+                                    onClick = onSpeakPrompt,
+                                    fillColor = ClaySunnyYellow,
+                                    iconTint = ClayCocoa
+                                )
+                            }
+                            HahoIconButton(
+                                icon = Icons.Rounded.Lightbulb,
+                                contentDescription = "Lihat langkah karya",
+                                onClick = { showStepsDialog = true },
+                                fillColor = ClayLavenderTint,
+                                iconTint = ClayCocoa
+                            )
+                        }
+                        Column(modifier = Modifier.fillMaxWidth()) {
+                            Text(
+                                text = lesson.title,
+                                style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
+                                color = ClayCocoa,
+                                maxLines = 2,
+                                overflow = TextOverflow.Ellipsis
+                            )
+                            Text(
+                                text = "Seni Rupa",
+                                style = MaterialTheme.typography.labelSmall,
+                                color = InkPurpleMuted,
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis
+                            )
+                        }
                     }
-                    if (com.example.audio.IndonesianTtsSpeaker.VOICE_ENABLED) {
+                } else {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(10.dp)
+                    ) {
                         HahoIconButton(
-                            icon = Icons.AutoMirrored.Rounded.VolumeUp,
-                            contentDescription = "Dengarkan tantangan karya",
-                            onClick = onSpeakPrompt,
+                            icon = Icons.AutoMirrored.Rounded.ArrowBack,
+                            contentDescription = stringResource(R.string.cd_back),
+                            onClick = onExit,
+                            fillColor = ClayGlassWhite,
+                            iconTint = ClayCocoa,
+                            modifier = Modifier.testTag("create_back_button")
+                        )
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(
+                                text = lesson.title,
+                                style = (if (isCompactBar) MaterialTheme.typography.titleMedium else MaterialTheme.typography.titleLarge)
+                                    .copy(fontWeight = FontWeight.ExtraBold),
+                                color = ClayCocoa,
+                                maxLines = 2,
+                                overflow = TextOverflow.Ellipsis
+                            )
+                            Text(
+                                text = "Seni Rupa",
+                                style = MaterialTheme.typography.labelSmall,
+                                color = InkPurpleMuted,
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis
+                            )
+                        }
+                        if (com.example.audio.IndonesianTtsSpeaker.VOICE_ENABLED) {
+                            HahoIconButton(
+                                icon = Icons.AutoMirrored.Rounded.VolumeUp,
+                                contentDescription = "Dengarkan tantangan karya",
+                                onClick = onSpeakPrompt,
+                                fillColor = ClaySunnyYellow,
+                                iconTint = ClayCocoa
+                            )
+                        }
+                        ClayGlassButton(
+                            text = if (isCompactBar) "Refleksi" else "Lanjut Refleksi",
+                            onClick = onGoToReflect,
+                            enabled = state.strokes.isNotEmpty(),
                             fillColor = ClaySunnyYellow,
-                            iconTint = ClayCocoa
+                            lipColor = ClaySunnyLip,
+                            textColor = ClayCocoa,
+                            trailingIcon = Icons.AutoMirrored.Rounded.ArrowForward,
+                            height = 48.dp,
+                            modifier = Modifier.testTag("create_to_reflect_button")
                         )
                     }
-                    ClayGlassButton(
-                        text = if (isCompactBar) "Refleksi" else "Lanjut Refleksi",
-                        onClick = onGoToReflect,
-                        enabled = state.strokes.isNotEmpty(),
-                        fillColor = ClaySunnyYellow,
-                        lipColor = ClaySunnyLip,
-                        textColor = ClayCocoa,
-                        trailingIcon = Icons.AutoMirrored.Rounded.ArrowForward,
-                        height = 48.dp,
-                        modifier = Modifier.testTag("create_to_reflect_button")
-                    )
                 }
             }
 
@@ -372,20 +430,19 @@ fun CreateReflectScreen(
                     }
                 }
                 else -> {
-                    // Phone portrait: tray pinned right above the canvas, brief scrolls underneath.
+                    // Phone portrait: guide/clear right above canvas; color picker + Refleksi stacked at bottom.
                     Column(
                         modifier = Modifier
                             .fillMaxWidth()
                             .weight(1f),
-                        verticalArrangement = Arrangement.spacedBy(8.dp)
+                        verticalArrangement = Arrangement.spacedBy(10.dp)
                     ) {
-                        ToolTray(
-                            selectedColorHex = selectedColorHex,
-                            selectedBrushWidth = selectedBrushWidth,
-                            canUndo = canUndo,
-                            onSelectColor = { selectedColorHex = it },
-                            onSelectBrush = { selectedBrushWidth = it },
-                            onUndo = onUndoStroke
+                        GuideAndClearButtons(
+                            guideType = lesson.guideType,
+                            showGuide = showGuide,
+                            canClear = canUndo,
+                            onToggleGuide = { showGuide = !showGuide },
+                            onClear = onClearCanvas
                         )
                         InteractiveDrawingCanvas(
                             strokes = state.strokes,
@@ -397,25 +454,44 @@ fun CreateReflectScreen(
                                 .fillMaxWidth()
                                 .weight(1f)
                         )
-                        Column(
+                        ToolTray(
+                            selectedColorHex = selectedColorHex,
+                            selectedBrushWidth = selectedBrushWidth,
+                            canUndo = canUndo,
+                            onSelectColor = { selectedColorHex = it },
+                            onSelectBrush = { selectedBrushWidth = it },
+                            onUndo = onUndoStroke
+                        )
+                        ClayGlassButton(
+                            text = "Refleksi",
+                            onClick = onGoToReflect,
+                            enabled = state.strokes.isNotEmpty(),
+                            fillColor = ClaySunnyYellow,
+                            lipColor = ClaySunnyLip,
+                            textColor = ClayCocoa,
+                            trailingIcon = Icons.AutoMirrored.Rounded.ArrowForward,
+                            height = 54.dp,
                             modifier = Modifier
                                 .fillMaxWidth()
-                                .heightIn(max = 136.dp)
-                                .verticalScroll(rememberScrollState()),
-                            verticalArrangement = Arrangement.spacedBy(8.dp)
-                        ) {
-                            InstructionTile(prompt = lesson.prompt, steps = lesson.steps)
-                            GuideAndClearButtons(
-                                guideType = lesson.guideType,
-                                showGuide = showGuide,
-                                canClear = canUndo,
-                                onToggleGuide = { showGuide = !showGuide },
-                                onClear = onClearCanvas
-                            )
-                        }
+                                .testTag("create_to_reflect_button")
+                        )
                     }
                 }
             }
+        }
+
+        if (showStepsDialog) {
+            val stepsText = buildString {
+                append(lesson.prompt)
+                lesson.steps.forEachIndexed { idx, step ->
+                    append("\n${idx + 1}. $step")
+                }
+            }
+            com.example.ui.components.KomoHintDialog(
+                title = "Langkah Karya",
+                hint = stepsText,
+                onDismiss = { showStepsDialog = false }
+            )
         }
     }
 }

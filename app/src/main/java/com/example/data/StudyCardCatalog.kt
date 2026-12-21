@@ -49,6 +49,22 @@ object StudyCardCatalog {
                     visual = MathVisual(kind = "fraction_bar", numerator = 2, denominator = 4, secondNumerator = 1, secondDenominator = 2, interactive = true)
                 )
             )
+            "panjang" in title || "berat" in title || "tinggi" in title || ("ukur" in tid && !tid.contains("ukur-01") && "jam" !in title && "waktu" !in title) -> listOf(
+                StudyCard(
+                    title = "Membandingkan Panjang Benda",
+                    body = "Sejajarkan pangkal kedua benda di garis yang sama dulu. Benda yang ujungnya lebih jauh adalah yang lebih panjang.",
+                    example = "Contoh: Pensil baru biasanya lebih panjang daripada penghapus kecil.",
+                    audioText = "Untuk membandingkan panjang benda, sejajarkan pangkalnya dulu. Benda yang ujungnya lebih jauh berarti lebih panjang.",
+                    visual = null
+                ),
+                StudyCard(
+                    title = "Membandingkan Berat Benda",
+                    body = "Bayangkan sebuah timbangan jungkat-jungkit. Sisi yang turun lebih rendah berarti bendanya lebih berat.",
+                    example = "Contoh: Semangka lebih berat daripada apel, dan bola kapas lebih ringan daripada buku.",
+                    audioText = "Pada timbangan, sisi yang turun lebih rendah berarti benda itu lebih berat, sedangkan sisi yang naik lebih ringan.",
+                    visual = null
+                )
+            )
             "jam" in title || "waktu" in title || tid.contains("ukur-01") -> listOf(
                 StudyCard(
                     title = "Cara Membaca Jam",

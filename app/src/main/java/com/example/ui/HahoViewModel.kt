@@ -229,6 +229,16 @@ data class PhonicsUiState(
         get() = cards.getOrNull(currentIndex)
 }
 
+data class AnsweredQuestionRecord(
+    val selectedMcqOption: String? = null,
+    val inputText: String = "",
+    val orderedSelection: List<String> = emptyList(),
+    val matchPairs: Map<String, String> = emptyMap(),
+    val shuffledRightOptions: List<String> = emptyList(),
+    val isSubmitted: Boolean = false,
+    val isCorrect: Boolean = false
+)
+
 data class PracticeUiState(
     val subject: SubjectKey = SubjectKey.MATEMATIKA,
     val topic: CurriculumTopic? = null,
@@ -261,10 +271,22 @@ data class PracticeUiState(
     val latestMasteryPercent: Int = 0,
     val isSessionComplete: Boolean = false,
     val earnedSticker: NusantaraSticker? = null,
-    val earnedStars: Int = 0
+    val earnedStars: Int = 0,
+    val answeredHistory: Map<Int, AnsweredQuestionRecord> = emptyMap(),
+    val liveSnapshot: AnsweredQuestionRecord? = null,
+    val viewingHistoryIndex: Int? = null
 ) {
+    val activeIndex: Int
+        get() = viewingHistoryIndex ?: currentIndex
+
+    val isViewingHistory: Boolean
+        get() = viewingHistoryIndex != null
+
+    val canGoPrevious: Boolean
+        get() = answeredHistory.keys.any { it < activeIndex }
+
     val currentItem: PracticeItem?
-        get() = items.getOrNull(currentIndex)
+        get() = items.getOrNull(activeIndex)
 
     val correctCount: Int
         get() = firstPassCorrectCount
@@ -2649,13 +2671,23 @@ class HahoViewModel(
         val updatedRetryIds = if (shouldQueueRetry) state.retryQueuedIds + item.id else state.retryQueuedIds
 
         val updatedFirstPassCorrect = state.firstPassCorrectCount + if (isCorrect && isFirstPass) 1 else 0
+        val record = AnsweredQuestionRecord(
+            selectedMcqOption = state.selectedMcqOption,
+            inputText = state.inputText,
+            orderedSelection = state.orderedSelection,
+            matchPairs = state.matchPairs,
+            shuffledRightOptions = state.shuffledRightOptions,
+            isSubmitted = true,
+            isCorrect = isCorrect
+        )
         _practiceState.update {
             it.copy(
                 items = updatedItems,
                 retryQueuedIds = updatedRetryIds,
                 isSubmitted = true,
                 isCurrentCorrect = isCorrect,
-                firstPassCorrectCount = updatedFirstPassCorrect
+                firstPassCorrectCount = updatedFirstPassCorrect,
+                answeredHistory = it.answeredHistory + (state.currentIndex to record)
             )
         }
 
@@ -2713,9 +2745,79 @@ class HahoViewModel(
         }
     }
 
+    fun goToPreviousItem() {
+        speaker.stop()
+        val state = _practiceState.value
+        val prevIndex = state.answeredHistory.keys.filter { it < state.activeIndex }.maxOrNull() ?: return
+        val prevRecord = state.answeredHistory[prevIndex] ?: return
+        val savedLive = state.liveSnapshot ?: AnsweredQuestionRecord(
+            selectedMcqOption = state.selectedMcqOption,
+            inputText = state.inputText,
+            orderedSelection = state.orderedSelection,
+            matchPairs = state.matchPairs,
+            shuffledRightOptions = state.shuffledRightOptions,
+            isSubmitted = state.isSubmitted,
+            isCorrect = state.isCurrentCorrect
+        )
+        _practiceState.update {
+            it.copy(
+                liveSnapshot = savedLive,
+                viewingHistoryIndex = prevIndex,
+                selectedMcqOption = prevRecord.selectedMcqOption,
+                inputText = prevRecord.inputText,
+                orderedSelection = prevRecord.orderedSelection,
+                matchPairs = prevRecord.matchPairs,
+                activeMatchLeft = null,
+                shuffledRightOptions = prevRecord.shuffledRightOptions,
+                showHint = false,
+                isSubmitted = true,
+                isCurrentCorrect = prevRecord.isCorrect
+            )
+        }
+    }
+
     fun continueToNextItem() {
         speaker.stop()
         val state = _practiceState.value
+        val historyIdx = state.viewingHistoryIndex
+        if (historyIdx != null) {
+            val nextHist = state.answeredHistory.keys.filter { it > historyIdx && it < state.currentIndex }.minOrNull()
+            if (nextHist != null) {
+                val rec = state.answeredHistory[nextHist]!!
+                _practiceState.update {
+                    it.copy(
+                        viewingHistoryIndex = nextHist,
+                        selectedMcqOption = rec.selectedMcqOption,
+                        inputText = rec.inputText,
+                        orderedSelection = rec.orderedSelection,
+                        matchPairs = rec.matchPairs,
+                        activeMatchLeft = null,
+                        shuffledRightOptions = rec.shuffledRightOptions,
+                        showHint = false,
+                        isSubmitted = true,
+                        isCurrentCorrect = rec.isCorrect
+                    )
+                }
+            } else {
+                val live = state.liveSnapshot
+                _practiceState.update {
+                    it.copy(
+                        viewingHistoryIndex = null,
+                        liveSnapshot = null,
+                        selectedMcqOption = live?.selectedMcqOption,
+                        inputText = live?.inputText.orEmpty(),
+                        orderedSelection = live?.orderedSelection.orEmpty(),
+                        matchPairs = live?.matchPairs.orEmpty(),
+                        activeMatchLeft = null,
+                        shuffledRightOptions = live?.shuffledRightOptions ?: it.shuffledRightOptions,
+                        showHint = false,
+                        isSubmitted = live?.isSubmitted ?: false,
+                        isCurrentCorrect = live?.isCorrect ?: false
+                    )
+                }
+            }
+            return
+        }
         val nextIndex = state.currentIndex + 1
         if (nextIndex < state.items.size) {
             val nextItem = state.items[nextIndex]

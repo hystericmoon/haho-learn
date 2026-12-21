@@ -1,0 +1,362 @@
+[
+  {
+    "id": "jpn-A-06-q01",
+    "skill_id": "jpn-A-06-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti kata ドア (doa)?",
+    "audio_text": "Apa arti kata doa?",
+    "options": [
+      "Gelas",
+      "Tempat tidur",
+      "Payung",
+      "Pintu"
+    ],
+    "answer": "Pintu",
+    "hint": "Bagian rumah yang dibuka saat masuk atau keluar.",
+    "explanation": "ドア (doa) berarti Pintu.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-06-q02",
+    "skill_id": "jpn-A-06-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti kata まど (mado)?",
+    "audio_text": "Apa arti kata mado?",
+    "options": [
+      "Tempat tidur",
+      "Lampu",
+      "Jendela",
+      "Meja"
+    ],
+    "answer": "Jendela",
+    "hint": "Tempat cahaya matahari dan udara masuk ke kamar.",
+    "explanation": "まど (mado) berarti Jendela.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-06-q03",
+    "skill_id": "jpn-A-06-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti kata いす (isu)?",
+    "audio_text": "Apa arti kata isu?",
+    "options": [
+      "Gelas",
+      "Kursi",
+      "Tas",
+      "Sendok"
+    ],
+    "answer": "Kursi",
+    "hint": "Benda tempat duduk di ruang tamu atau kelas.",
+    "explanation": "いす (isu) berarti Kursi.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-06-q04",
+    "skill_id": "jpn-A-06-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti kata つくえ (tsukue)?",
+    "audio_text": "Apa arti kata tsukue?",
+    "options": [
+      "Sendok",
+      "Gelas",
+      "Tempat tidur",
+      "Meja"
+    ],
+    "answer": "Meja",
+    "hint": "Tempat meletakkan buku saat belajar.",
+    "explanation": "つくえ (tsukue) berarti Meja.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-06-q05",
+    "skill_id": "jpn-A-06-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti kata ベッド (beddo)?",
+    "audio_text": "Apa arti kata beddo?",
+    "options": [
+      "Jendela",
+      "Pintu",
+      "Meja",
+      "Tempat tidur"
+    ],
+    "answer": "Tempat tidur",
+    "hint": "Tempat beristirahat dan tidur di malam hari.",
+    "explanation": "ベッド (beddo) berarti Tempat tidur.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-06-q06",
+    "skill_id": "jpn-A-06-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti kata でんき (denki)?",
+    "audio_text": "Apa arti kata denki?",
+    "options": [
+      "Tas",
+      "Sendok",
+      "Lampu",
+      "Kursi"
+    ],
+    "answer": "Lampu",
+    "hint": "Benda yang menerangi ruangan saat gelap.",
+    "explanation": "でんき (denki) berarti Lampu.",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-06-q07",
+    "skill_id": "jpn-A-06-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti kata かばん (kaban)?",
+    "audio_text": "Apa arti kata kaban?",
+    "options": [
+      "Tas",
+      "Tempat tidur",
+      "Payung",
+      "Gelas"
+    ],
+    "answer": "Tas",
+    "hint": "Dipakai untuk membawa buku dan alat tulis.",
+    "explanation": "かばん (kaban) berarti Tas.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-06-q08",
+    "skill_id": "jpn-A-06-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti kata かさ (kasa)?",
+    "audio_text": "Apa arti kata kasa?",
+    "options": [
+      "Gelas",
+      "Payung",
+      "Tas",
+      "Sendok"
+    ],
+    "answer": "Payung",
+    "hint": "Dipakai agar tidak kehujanan saat di luar rumah.",
+    "explanation": "かさ (kasa) berarti Payung.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-06-q09",
+    "skill_id": "jpn-A-06-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti kata コップ (koppu)?",
+    "audio_text": "Apa arti kata koppu?",
+    "options": [
+      "Tas",
+      "Gelas",
+      "Kursi",
+      "Pintu"
+    ],
+    "answer": "Gelas",
+    "hint": "Wadah untuk minum air putih atau susu.",
+    "explanation": "コップ (koppu) berarti Gelas.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-06-q10",
+    "skill_id": "jpn-A-06-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa arti kata スプーン (supuun)?",
+    "audio_text": "Apa arti kata supuun?",
+    "options": [
+      "Sendok",
+      "Jendela",
+      "Pintu",
+      "Kursi"
+    ],
+    "answer": "Sendok",
+    "hint": "Alat makan yang dipakai untuk menyuap nasi atau sup.",
+    "explanation": "スプーン (supuun) berarti Sendok.",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-06-q11",
+    "skill_id": "jpn-A-06-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa bahasa Jepang untuk \"Pintu\"?",
+    "audio_text": "Apa bahasa Jepang untuk Pintu?",
+    "options": [
+      "つくえ (tsukue)",
+      "ベッド (beddo)",
+      "かばん (kaban)",
+      "ドア (doa)"
+    ],
+    "answer": "ドア (doa)",
+    "hint": "Bunyi awalnya adalah \"do\".",
+    "explanation": "\"Pintu\" dalam bahasa Jepang adalah ドア (doa).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-06-q12",
+    "skill_id": "jpn-A-06-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa bahasa Jepang untuk \"Jendela\"?",
+    "audio_text": "Apa bahasa Jepang untuk Jendela?",
+    "options": [
+      "ベッド (beddo)",
+      "いす (isu)",
+      "かさ (kasa)",
+      "まど (mado)"
+    ],
+    "answer": "まど (mado)",
+    "hint": "Bunyi awalnya adalah \"ma\".",
+    "explanation": "\"Jendela\" dalam bahasa Jepang adalah まど (mado).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-06-q13",
+    "skill_id": "jpn-A-06-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa bahasa Jepang untuk \"Kursi\"?",
+    "audio_text": "Apa bahasa Jepang untuk Kursi?",
+    "options": [
+      "ベッド (beddo)",
+      "いす (isu)",
+      "でんき (denki)",
+      "かさ (kasa)"
+    ],
+    "answer": "いす (isu)",
+    "hint": "Bunyi awalnya adalah \"is\".",
+    "explanation": "\"Kursi\" dalam bahasa Jepang adalah いす (isu).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-06-q14",
+    "skill_id": "jpn-A-06-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa bahasa Jepang untuk \"Meja\"?",
+    "audio_text": "Apa bahasa Jepang untuk Meja?",
+    "options": [
+      "ベッド (beddo)",
+      "コップ (koppu)",
+      "つくえ (tsukue)",
+      "スプーン (supuun)"
+    ],
+    "answer": "つくえ (tsukue)",
+    "hint": "Bunyi awalnya adalah \"ts\".",
+    "explanation": "\"Meja\" dalam bahasa Jepang adalah つくえ (tsukue).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-06-q15",
+    "skill_id": "jpn-A-06-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa bahasa Jepang untuk \"Tempat tidur\"?",
+    "audio_text": "Apa bahasa Jepang untuk Tempat tidur?",
+    "options": [
+      "いす (isu)",
+      "つくえ (tsukue)",
+      "コップ (koppu)",
+      "ベッド (beddo)"
+    ],
+    "answer": "ベッド (beddo)",
+    "hint": "Bunyi awalnya adalah \"be\".",
+    "explanation": "\"Tempat tidur\" dalam bahasa Jepang adalah ベッド (beddo).",
+    "difficulty": 1
+  },
+  {
+    "id": "jpn-A-06-q16",
+    "skill_id": "jpn-A-06-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa bahasa Jepang untuk \"Lampu\"?",
+    "audio_text": "Apa bahasa Jepang untuk Lampu?",
+    "options": [
+      "でんき (denki)",
+      "ドア (doa)",
+      "かばん (kaban)",
+      "かさ (kasa)"
+    ],
+    "answer": "でんき (denki)",
+    "hint": "Bunyi awalnya adalah \"de\".",
+    "explanation": "\"Lampu\" dalam bahasa Jepang adalah でんき (denki).",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-06-q17",
+    "skill_id": "jpn-A-06-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa bahasa Jepang untuk \"Tas\"?",
+    "audio_text": "Apa bahasa Jepang untuk Tas?",
+    "options": [
+      "ベッド (beddo)",
+      "かばん (kaban)",
+      "つくえ (tsukue)",
+      "いす (isu)"
+    ],
+    "answer": "かばん (kaban)",
+    "hint": "Bunyi awalnya adalah \"ka\".",
+    "explanation": "\"Tas\" dalam bahasa Jepang adalah かばん (kaban).",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-06-q18",
+    "skill_id": "jpn-A-06-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa bahasa Jepang untuk \"Payung\"?",
+    "audio_text": "Apa bahasa Jepang untuk Payung?",
+    "options": [
+      "つくえ (tsukue)",
+      "ベッド (beddo)",
+      "かさ (kasa)",
+      "いす (isu)"
+    ],
+    "answer": "かさ (kasa)",
+    "hint": "Bunyi awalnya adalah \"ka\".",
+    "explanation": "\"Payung\" dalam bahasa Jepang adalah かさ (kasa).",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-06-q19",
+    "skill_id": "jpn-A-06-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa bahasa Jepang untuk \"Gelas\"?",
+    "audio_text": "Apa bahasa Jepang untuk Gelas?",
+    "options": [
+      "いす (isu)",
+      "でんき (denki)",
+      "コップ (koppu)",
+      "ドア (doa)"
+    ],
+    "answer": "コップ (koppu)",
+    "hint": "Bunyi awalnya adalah \"ko\".",
+    "explanation": "\"Gelas\" dalam bahasa Jepang adalah コップ (koppu).",
+    "difficulty": 2
+  },
+  {
+    "id": "jpn-A-06-q20",
+    "skill_id": "jpn-A-06-s1",
+    "cp_ref": "Haho-Kurikulum-Jepang-SD:jpn-A-kosakata",
+    "type": "mcq",
+    "prompt": "Apa bahasa Jepang untuk \"Sendok\"?",
+    "audio_text": "Apa bahasa Jepang untuk Sendok?",
+    "options": [
+      "ドア (doa)",
+      "コップ (koppu)",
+      "かさ (kasa)",
+      "スプーン (supuun)"
+    ],
+    "answer": "スプーン (supuun)",
+    "hint": "Bunyi awalnya adalah \"su\".",
+    "explanation": "\"Sendok\" dalam bahasa Jepang adalah スプーン (supuun).",
+    "difficulty": 2
+  }
+]

@@ -374,7 +374,8 @@ internal fun HahoAppContent(
                     onDismissLearnFirst = viewModel::dismissLearnFirst,
                     onOpenLearnFirst = viewModel::openLearnFirst,
                     onToggleScratchpad = viewModel::toggleScratchpad,
-                    onSpeakStudyCard = viewModel::speakStudyCard
+                    onSpeakStudyCard = viewModel::speakStudyCard,
+                    onGoPrevious = viewModel::goToPreviousItem
                 )
             }
 
