@@ -78,6 +78,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.content.ContextCompat
 import com.example.R
+import com.example.audio.ClaySoundEffects
 import com.example.audio.OfflineAudioRecorder
 import com.example.data.MengajiCatalog
 import com.example.data.MengajiMethod
@@ -107,11 +108,15 @@ import com.example.ui.theme.SurfaceWhite
 import com.example.ui.theme.TerracottaCoral
 import kotlinx.coroutines.delay
 
+private enum class MengajiStudioMode {
+    QAIDAH,
+    JUZ30_PUZZLE
+}
+
 /**
- * Full-screen offline Mengaji reading page supporting both Qaidah Madaniyyah (default)
- * and Qaidah Nooraniyyah. The RTL Arabic book card occupies ~80% of the screen on both
- * narrow phones (360dp) and tablet landscape (1024x768dp), with expandable Parameters
- * (including the 2-pill method switcher) and Tools overlays.
+ * Full-screen offline Mengaji studio supporting both Qaidah (Madaniyyah / Nooraniyyah)
+ * and Puzzle Juz 30. In Qaidah mode, the RTL Arabic book card stays dominant (~76-80% height)
+ * on narrow phones (360dp) and tablet landscape (1024x768dp).
  */
 @Composable
 fun MengajiScreen(
@@ -120,10 +125,18 @@ fun MengajiScreen(
     onSpeakText: (String) -> Unit,
     onStopSpeech: () -> Unit,
     onMarkPagePassed: (String) -> Boolean,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    juz30StageStars: Map<String, Int> = emptyMap(),
+    onSaveJuz30StageResult: (stageId: String, stars: Int) -> Boolean = { _, _ -> false }
 ) {
     val context = LocalContext.current
     val recorder = remember(context) { OfflineAudioRecorder(context) }
+
+    var activeModeName by rememberSaveable { mutableStateOf(MengajiStudioMode.QAIDAH.name) }
+    val activeMode = remember(activeModeName) {
+        MengajiStudioMode.entries.firstOrNull { it.name == activeModeName } ?: MengajiStudioMode.QAIDAH
+    }
+    var isPlayingJuz30Stage by rememberSaveable { mutableStateOf(false) }
 
     DisposableEffect(recorder) {
         onDispose {
@@ -178,6 +191,27 @@ fun MengajiScreen(
         hasRecording = false
     }
 
+    fun switchStudioMode(target: MengajiStudioMode) {
+        if (target == activeMode) return
+        ClaySoundEffects.tab()
+        playbackMode = MengajiPlaybackMode.NONE
+        onStopSpeech()
+        if (isRecording) {
+            recorder.stopRecording()
+            isRecording = false
+        }
+        if (isPlayingMine) {
+            recorder.stopPlayback()
+            isPlayingMine = false
+        }
+        showParamsPanel = false
+        showToolsTray = false
+        if (target == MengajiStudioMode.QAIDAH) {
+            isPlayingJuz30Stage = false
+        }
+        activeModeName = target.name
+    }
+
     val exitCleanly: () -> Unit = {
         playbackMode = MengajiPlaybackMode.NONE
         onStopSpeech()
@@ -187,8 +221,8 @@ fun MengajiScreen(
 
     BackHandler {
         when {
-            showParamsPanel -> showParamsPanel = false
-            showToolsTray -> showToolsTray = false
+            activeMode == MengajiStudioMode.QAIDAH && showParamsPanel -> showParamsPanel = false
+            activeMode == MengajiStudioMode.QAIDAH && showToolsTray -> showToolsTray = false
             else -> exitCleanly()
         }
     }
@@ -372,110 +406,142 @@ fun MengajiScreen(
                 .fillMaxSize()
                 .widthIn(max = 1080.dp)
                 .align(Alignment.TopCenter)
-                .padding(horizontal = padH, vertical = if (phoneLandscape) 4.dp else 8.dp),
-            verticalArrangement = Arrangement.spacedBy(if (phoneLandscape) 4.dp else 8.dp)
+                .padding(horizontal = padH, vertical = if (phoneLandscape) 4.dp else 6.dp),
+            verticalArrangement = Arrangement.spacedBy(if (phoneLandscape) 4.dp else 6.dp)
         ) {
-            // 1. Slim Top Bar
-            MengajiTopBar(
-                isWide = isWide,
-                selectedMethod = selectedMethod,
-                selectedLesson = selectedLesson,
-                pageNumber = currentPage?.pageNumber ?: 1,
-                lessonPageCount = lessonPages.size.coerceAtLeast(1),
-                showLatin = showLatin,
-                isPlayingAll = playbackMode == MengajiPlaybackMode.ALL,
-                isParamsOpen = showParamsPanel,
-                onBack = exitCleanly,
-                onToggleParams = {
-                    showToolsTray = false
-                    showParamsPanel = !showParamsPanel
-                },
-                onToggleLatin = { showLatin = !showLatin },
-                onTogglePlayAll = {
-                    if (playbackMode == MengajiPlaybackMode.ALL) {
-                        playbackMode = MengajiPlaybackMode.NONE
-                        onStopSpeech()
-                    } else {
-                        playbackRunId += 1
-                        playbackMode = MengajiPlaybackMode.ALL
-                    }
-                }
-            )
-
-            // 2. Full-Screen RTL Arabic Reading Card (~80% of screen height)
-            if (currentPage == null) {
-                ClayGlassCard(
-                    fillColor = ClayGlassWhite,
-                    lipColor = ClayCardLip,
-                    cornerRadius = 26.dp,
-                    lipHeight = 6.dp,
-                    contentPadding = PaddingValues(20.dp),
-                    modifier = Modifier
-                        .weight(1f)
-                        .fillMaxWidth()
-                        .testTag("mengaji_reading_card")
-                ) {
-                    Text(
-                        text = "Halaman bacaan belum tersedia.",
-                        style = MaterialTheme.typography.bodyLarge,
-                        color = ClayCocoa
+            if (activeMode == MengajiStudioMode.JUZ30_PUZZLE) {
+                if (!isPlayingJuz30Stage) {
+                    MengajiJuz30HeaderRow(
+                        activeMode = activeMode,
+                        compact = phoneLandscape,
+                        onBack = exitCleanly,
+                        onSelectMode = ::switchStudioMode
                     )
                 }
-            } else {
-                MengajiFullScreenReadingCard(
-                    page = currentPage,
-                    isPassed = currentPage.id in passedPageIds,
-                    justPassedNotice = justPassedNotice,
-                    showLatin = showLatin,
-                    arabicVoiceMissing = arabicVoiceMissing,
-                    activeRowIndex = activeRowIndex,
-                    activeColIndex = activeColIndex,
+                Juz30PuzzleHost(
+                    stageStars = juz30StageStars,
                     isWide = isWide,
-                    compactLandscape = phoneLandscape,
-                    onTapTile = { r, c, audioText ->
-                        playbackMode = MengajiPlaybackMode.NONE
-                        activeRowIndex = r
-                        activeColIndex = c
-                        onSpeakText(audioText)
-                    },
+                    phoneLandscape = phoneLandscape,
+                    onPlayingStateChanged = { playing -> isPlayingJuz30Stage = playing },
+                    onStageCompleted = onSaveJuz30StageResult,
                     modifier = Modifier
                         .weight(1f)
                         .fillMaxWidth()
                 )
-            }
-
-            // 3. Slim Docked Bottom Bar
-            MengajiBottomBar(
-                showNavLabels = showNavLabels,
-                hasPrev = prevTarget != null,
-                hasNext = nextTarget != null,
-                isRecording = isRecording,
-                isPassed = currentPage?.id in passedPageIds,
-                isToolsOpen = showToolsTray,
-                onPrev = { navigateToTarget(prevTarget) },
-                onToggleRecord = ::toggleRecord,
-                onMarkPassed = {
-                    val page = currentPage ?: return@MengajiBottomBar
-                    playbackMode = MengajiPlaybackMode.NONE
-                    onStopSpeech()
-                    val awardedStar = onMarkPagePassed(page.id)
-                    justPassedNotice = if (awardedStar) {
-                        "+1 ★ Masyaallah! Halaman ini lulus."
-                    } else {
-                        "Halaman ini sudah ditandai lulus ★."
+            } else {
+                // 1. Slim Top Bar
+                MengajiTopBar(
+                    isWide = isWide,
+                    phoneLandscape = phoneLandscape,
+                    selectedMethod = selectedMethod,
+                    selectedLesson = selectedLesson,
+                    pageNumber = currentPage?.pageNumber ?: 1,
+                    lessonPageCount = lessonPages.size.coerceAtLeast(1),
+                    showLatin = showLatin,
+                    isPlayingAll = playbackMode == MengajiPlaybackMode.ALL,
+                    isParamsOpen = showParamsPanel,
+                    onBack = exitCleanly,
+                    onOpenJuz30 = { switchStudioMode(MengajiStudioMode.JUZ30_PUZZLE) },
+                    onToggleParams = {
+                        showToolsTray = false
+                        showParamsPanel = !showParamsPanel
+                    },
+                    onToggleLatin = { showLatin = !showLatin },
+                    onTogglePlayAll = {
+                        if (playbackMode == MengajiPlaybackMode.ALL) {
+                            playbackMode = MengajiPlaybackMode.NONE
+                            onStopSpeech()
+                        } else {
+                            playbackRunId += 1
+                            playbackMode = MengajiPlaybackMode.ALL
+                        }
                     }
-                },
-                onToggleTools = {
-                    showParamsPanel = false
-                    showToolsTray = !showToolsTray
-                },
-                onNext = { navigateToTarget(nextTarget) }
-            )
+                )
+
+                // 1b. Clean 2-pill Mode Switcher (Qaidah | Puzzle Juz 30) on portrait & tablet
+                if (!phoneLandscape) {
+                    MengajiModeSwitcherRow(
+                        activeMode = activeMode,
+                        isWide = isWide,
+                        onSelectMode = ::switchStudioMode
+                    )
+                }
+
+                // 2. Full-Screen RTL Arabic Reading Card (>= 75% of screen height)
+                if (currentPage == null) {
+                    ClayGlassCard(
+                        fillColor = ClayGlassWhite,
+                        lipColor = ClayCardLip,
+                        cornerRadius = 26.dp,
+                        lipHeight = 6.dp,
+                        contentPadding = PaddingValues(20.dp),
+                        modifier = Modifier
+                            .weight(1f)
+                            .fillMaxWidth()
+                            .testTag("mengaji_reading_card")
+                    ) {
+                        Text(
+                            text = "Halaman bacaan belum tersedia.",
+                            style = MaterialTheme.typography.bodyLarge,
+                            color = ClayCocoa
+                        )
+                    }
+                } else {
+                    MengajiFullScreenReadingCard(
+                        page = currentPage,
+                        isPassed = currentPage.id in passedPageIds,
+                        justPassedNotice = justPassedNotice,
+                        showLatin = showLatin,
+                        arabicVoiceMissing = arabicVoiceMissing,
+                        activeRowIndex = activeRowIndex,
+                        activeColIndex = activeColIndex,
+                        isWide = isWide,
+                        compactLandscape = phoneLandscape,
+                        onTapTile = { r, c, audioText ->
+                            playbackMode = MengajiPlaybackMode.NONE
+                            activeRowIndex = r
+                            activeColIndex = c
+                            onSpeakText(audioText)
+                        },
+                        modifier = Modifier
+                            .weight(1f)
+                            .fillMaxWidth()
+                    )
+                }
+
+                // 3. Slim Docked Bottom Bar
+                MengajiBottomBar(
+                    showNavLabels = showNavLabels,
+                    hasPrev = prevTarget != null,
+                    hasNext = nextTarget != null,
+                    isRecording = isRecording,
+                    isPassed = currentPage?.id in passedPageIds,
+                    isToolsOpen = showToolsTray,
+                    onPrev = { navigateToTarget(prevTarget) },
+                    onToggleRecord = ::toggleRecord,
+                    onMarkPassed = {
+                        val page = currentPage ?: return@MengajiBottomBar
+                        playbackMode = MengajiPlaybackMode.NONE
+                        onStopSpeech()
+                        val awardedStar = onMarkPagePassed(page.id)
+                        justPassedNotice = if (awardedStar) {
+                            "+1 ★ Masyaallah! Halaman ini lulus."
+                        } else {
+                            "Halaman ini sudah ditandai lulus ★."
+                        }
+                    },
+                    onToggleTools = {
+                        showParamsPanel = false
+                        showToolsTray = !showToolsTray
+                    },
+                    onNext = { navigateToTarget(nextTarget) }
+                )
+            }
         }
 
         // Expandable Parameters Panel Overlay
         AnimatedVisibility(
-            visible = showParamsPanel,
+            visible = activeMode == MengajiStudioMode.QAIDAH && showParamsPanel,
             enter = fadeIn() + slideInVertically { -it / 6 },
             exit = fadeOut() + slideOutVertically { -it / 6 },
             modifier = Modifier.fillMaxSize()
@@ -518,7 +584,7 @@ fun MengajiScreen(
 
         // Expandable Tools Tray Overlay (above bottom bar)
         AnimatedVisibility(
-            visible = showToolsTray,
+            visible = activeMode == MengajiStudioMode.QAIDAH && showToolsTray,
             enter = fadeIn() + slideInVertically { it / 3 },
             exit = fadeOut() + slideOutVertically { it / 3 },
             modifier = Modifier.fillMaxSize()
@@ -560,8 +626,144 @@ fun MengajiScreen(
 }
 
 @Composable
+private fun MengajiJuz30HeaderRow(
+    activeMode: MengajiStudioMode,
+    compact: Boolean,
+    onBack: () -> Unit,
+    onSelectMode: (MengajiStudioMode) -> Unit
+) {
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .testTag("mengaji_juz30_header"),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(if (compact) 8.dp else 10.dp)
+    ) {
+        HahoIconButton(
+            icon = Icons.AutoMirrored.Rounded.ArrowBack,
+            contentDescription = "Kembali",
+            onClick = onBack,
+            fillColor = ClayGlassWhite,
+            iconTint = ClayCocoa,
+            modifier = Modifier.testTag("mengaji_back")
+        )
+        MengajiModeSwitcherPills(
+            activeMode = activeMode,
+            compact = compact,
+            onSelectMode = onSelectMode,
+            modifier = Modifier.weight(1f)
+        )
+    }
+}
+
+@Composable
+private fun MengajiModeSwitcherRow(
+    activeMode: MengajiStudioMode,
+    isWide: Boolean,
+    onSelectMode: (MengajiStudioMode) -> Unit
+) {
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .testTag("mengaji_mode_switcher"),
+        horizontalArrangement = Arrangement.Center,
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        MengajiModeSwitcherPills(
+            activeMode = activeMode,
+            compact = false,
+            onSelectMode = onSelectMode,
+            modifier = if (isWide) Modifier.widthIn(max = 460.dp) else Modifier.fillMaxWidth()
+        )
+    }
+}
+
+@Composable
+private fun MengajiModeSwitcherPills(
+    activeMode: MengajiStudioMode,
+    compact: Boolean,
+    onSelectMode: (MengajiStudioMode) -> Unit,
+    modifier: Modifier = Modifier
+) {
+    Row(
+        modifier = modifier,
+        horizontalArrangement = Arrangement.spacedBy(8.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        val qaidahSelected = activeMode == MengajiStudioMode.QAIDAH
+        ClayGlassCard(
+            fillColor = if (qaidahSelected) ClayMintTint else ClayGlassWhite,
+            lipColor = if (qaidahSelected) ClayMintTintLip else ClayCardLip,
+            cornerRadius = 999.dp,
+            lipHeight = if (qaidahSelected) 4.dp else 3.dp,
+            contentPadding = PaddingValues(horizontal = 8.dp, vertical = if (compact) 6.dp else 8.dp),
+            onClick = { onSelectMode(MengajiStudioMode.QAIDAH) },
+            modifier = Modifier
+                .weight(0.84f)
+                .heightIn(min = HahoTokens.TouchTargetMin)
+                .testTag("mengaji_mode_qaidah")
+        ) {
+            Row(
+                modifier = Modifier.align(Alignment.Center),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(5.dp, Alignment.CenterHorizontally)
+            ) {
+                Image(
+                    painter = painterResource(id = R.drawable.clay_subj_mengaji),
+                    contentDescription = null,
+                    contentScale = ContentScale.Fit,
+                    modifier = Modifier.size(if (compact) 20.dp else 22.dp)
+                )
+                Text(
+                    text = "Qaidah",
+                    style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                    color = ClayCocoa,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis
+                )
+            }
+        }
+
+        val juz30Selected = activeMode == MengajiStudioMode.JUZ30_PUZZLE
+        ClayGlassCard(
+            fillColor = if (juz30Selected) ClaySunnyYellow else ClayGlassWhite,
+            lipColor = if (juz30Selected) ClaySunnyLip else ClayCardLip,
+            cornerRadius = 999.dp,
+            lipHeight = if (juz30Selected) 4.dp else 3.dp,
+            contentPadding = PaddingValues(horizontal = 8.dp, vertical = if (compact) 6.dp else 8.dp),
+            onClick = { onSelectMode(MengajiStudioMode.JUZ30_PUZZLE) },
+            modifier = Modifier
+                .weight(1.16f)
+                .heightIn(min = HahoTokens.TouchTargetMin)
+                .testTag("mengaji_mode_juz30")
+        ) {
+            Row(
+                modifier = Modifier.align(Alignment.Center),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(5.dp, Alignment.CenterHorizontally)
+            ) {
+                Image(
+                    painter = painterResource(id = R.drawable.clay_juz30_puzzle),
+                    contentDescription = null,
+                    contentScale = ContentScale.Fit,
+                    modifier = Modifier.size(if (compact) 20.dp else 22.dp)
+                )
+                Text(
+                    text = "Puzzle Juz 30",
+                    style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                    color = ClayCocoa,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis
+                )
+            }
+        }
+    }
+}
+
+@Composable
 private fun MengajiTopBar(
     isWide: Boolean,
+    phoneLandscape: Boolean,
     selectedMethod: MengajiMethod,
     selectedLesson: Int,
     pageNumber: Int,
@@ -570,6 +772,7 @@ private fun MengajiTopBar(
     isPlayingAll: Boolean,
     isParamsOpen: Boolean,
     onBack: () -> Unit,
+    onOpenJuz30: () -> Unit,
     onToggleParams: () -> Unit,
     onToggleLatin: () -> Unit,
     onTogglePlayAll: () -> Unit
@@ -590,7 +793,7 @@ private fun MengajiTopBar(
             modifier = Modifier.testTag("mengaji_back")
         )
 
-        if (isWide) {
+        if (isWide && !phoneLandscape) {
             Image(
                 painter = painterResource(id = R.drawable.clay_subj_mengaji),
                 contentDescription = null,
@@ -604,6 +807,40 @@ private fun MengajiTopBar(
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis
             )
+        }
+
+        if (phoneLandscape) {
+            // Compact inline pill to jump straight to Puzzle Juz 30 without adding a second header row
+            ClayGlassCard(
+                fillColor = ClaySunnyTint,
+                lipColor = ClaySunnyLip,
+                cornerRadius = 999.dp,
+                lipHeight = 3.dp,
+                contentPadding = PaddingValues(horizontal = 10.dp, vertical = 6.dp),
+                onClick = onOpenJuz30,
+                modifier = Modifier
+                    .heightIn(min = HahoTokens.TouchTargetMin)
+                    .testTag("mengaji_mode_juz30")
+            ) {
+                Row(
+                    modifier = Modifier.align(Alignment.Center),
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(5.dp)
+                ) {
+                    Image(
+                        painter = painterResource(id = R.drawable.clay_juz30_puzzle),
+                        contentDescription = null,
+                        contentScale = ContentScale.Fit,
+                        modifier = Modifier.size(20.dp)
+                    )
+                    Text(
+                        text = "Puzzle Juz 30",
+                        style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
+                        color = ClayCocoa,
+                        maxLines = 1
+                    )
+                }
+            }
         }
 
         // Tappable Lesson/Page pill opening the Expandable Parameters Panel

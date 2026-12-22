@@ -3,11 +3,19 @@ package com.example.audio
 import android.content.Context
 import androidx.test.core.app.ApplicationProvider
 import com.example.data.AdventureEngine
+import com.example.data.CoPlayDiscussionCatalog
 import com.example.data.CurriculumRepository
 import com.example.data.DynamicQuestionEngine
+import com.example.data.FlashcardDeckCatalog
+import com.example.data.MengajiCatalog
+import com.example.data.MengajiMethod
 import com.example.data.PhonicsEngine
+import com.example.data.SpeakingCatalog
+import com.example.data.SpeakingTrack
 import com.example.data.StudyCardCatalog
 import com.example.data.SubjectKey
+import com.example.data.TracingCatalog
+import com.example.data.TracingCategory
 import com.example.data.local.HahoDatabase
 import com.example.data.model.CurriculumTopic
 import com.example.data.model.PracticeItem
@@ -41,12 +49,113 @@ class VoiceTextDumpTest {
 
     private fun langOf(subject: SubjectKey) = if (subject == SubjectKey.BINGGRIS) SpeechUnits.EN else SpeechUnits.ID
 
+    private fun langCode(raw: String): String = when (raw) {
+        "en" -> SpeechUnits.EN
+        "ar" -> SpeechUnits.AR
+        else -> SpeechUnits.ID
+    }
+
     private fun addItem(item: PracticeItem, subject: SubjectKey, source: String) {
         val lang = langOf(subject)
         add(SpeechUnits.itemPrompt(item, lang), "$source:prompt")
         add(SpeechUnits.itemFeedback(item, true), "$source:feedback")
         add(SpeechUnits.itemFeedback(item, false), "$source:feedback")
         if (item.type == "mcq") item.options.forEach { add(SpeechUnits.option(it, lang), "$source:option") }
+    }
+
+    private fun addStudioAndMengajiCatalogs(context: Context) {
+        // 5. Mengaji (Qaidah Madaniyyah & Nooraniyyah): every unique tile audioText in Arabic.
+        for (method in MengajiMethod.entries) {
+            for (page in MengajiCatalog.loadPages(context, method)) {
+                for (tile in page.allTiles) {
+                    if (tile.audioText.isNotBlank()) {
+                        add(
+                            SpeechUnits.option(tile.audioText, SpeechUnits.AR),
+                            "mengaji/${method.id}/${page.id}"
+                        )
+                    }
+                }
+            }
+        }
+
+        // 6. Flashcards (all grades/tracks, including Arabic & Baina Yadaik).
+        for (kelas in listOf(1, 3, 5)) {
+            val decks = FlashcardDeckCatalog.decksFor(
+                kelas = kelas,
+                arabicEnabled = true,
+                bainaYadaikEnabled = true
+            )
+            for (deck in decks) {
+                for (card in deck.cards) {
+                    add(
+                        SpeechUnits.option(card.audioText, langCode(card.audioLang)),
+                        "flashcards/${deck.id}/${card.id}"
+                    )
+                }
+            }
+        }
+
+        // 7. Tracing (LETTERS, NUMBERS, HIJAIYAH).
+        for (category in TracingCategory.entries) {
+            for (ch in TracingCatalog.itemsFor(category)) {
+                val lang = if (ch.audioLang == "ar") SpeechUnits.AR else SpeechUnits.ID
+                add(
+                    SpeechUnits.option(ch.audioText, lang),
+                    "tracing/${category.id}/${ch.id}"
+                )
+            }
+        }
+
+        // 8. Speaking (ARABIC, ENGLISH, INDONESIAN across all grade bands K1-2, K3-4, K5-6).
+        for (track in SpeakingTrack.entries) {
+            for (kelas in listOf(1, 3, 5)) {
+                for (phrase in SpeakingCatalog.phrasesFor(track, kelas)) {
+                    add(
+                        SpeechUnits.option(phrase.text, langCode(phrase.audioLang)),
+                        "speaking/${track.id}/${phrase.id}"
+                    )
+                }
+            }
+        }
+
+        // 9. Co-Play family discussion cards (exact combined string matching CoPlayScreen.kt).
+        for (card in CoPlayDiscussionCatalog.allCards) {
+            add(
+                SpeechUnits.option("${card.title}. ${card.questionForChild}", SpeechUnits.ID),
+                "coplay/${card.id}"
+            )
+        }
+    }
+
+    @Test
+    fun `studio and mengaji catalogs emit expected voice units`() {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        addStudioAndMengajiCatalogs(context)
+
+        val sources = found.values.map { it.source }
+        val mengajiCount = sources.count { it.startsWith("mengaji/") }
+        val flashcardsCount = sources.count { it.startsWith("flashcards/") }
+        val tracingCount = sources.count { it.startsWith("tracing/") }
+        val speakingCount = sources.count { it.startsWith("speaking/") }
+        val coplayCount = sources.count { it.startsWith("coplay/") }
+
+        assertTrue("Expected Mengaji units, got $mengajiCount", mengajiCount > 500)
+        assertTrue("Expected Flashcard units, got $flashcardsCount", flashcardsCount >= 60)
+        assertTrue("Expected Tracing units, got $tracingCount", tracingCount >= 40)
+        assertTrue("Expected Speaking units, got $speakingCount", speakingCount >= 20)
+        assertTrue("Expected Co-Play units, got $coplayCount", coplayCount == CoPlayDiscussionCatalog.allCards.size)
+        assertTrue(
+            "Expected Arabic units from Mengaji/Flashcards/Tracing/Speaking",
+            found.values.any { it.unit.lang == SpeechUnits.AR }
+        )
+        assertTrue(
+            "Expected English units from Flashcards/Speaking",
+            found.values.any { it.unit.lang == SpeechUnits.EN }
+        )
+        assertTrue(
+            "Expected Indonesian units from Flashcards/Tracing/Speaking/Co-Play",
+            found.values.any { it.unit.lang == SpeechUnits.ID }
+        )
     }
 
     @Test
@@ -137,6 +246,9 @@ class VoiceTextDumpTest {
             if (n in 1..99) add(SpeechUnits.fromParts(listOf(NumberWords.idJuta(n)), SpeechUnits.ID), "number-juta")
             if (n in 0..99) add(SpeechUnits.fromParts(listOf(NumberWords.en(n)), SpeechUnits.EN), "number-en")
         }
+
+        // 5-9. Mengaji, Flashcards, Tracing, Speaking, and Co-Play catalogs.
+        addStudioAndMengajiCatalogs(context)
 
         // Write the dump.
         val sorted = found.entries.sortedBy { it.key }

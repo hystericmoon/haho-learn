@@ -74,7 +74,9 @@ object ClaySoundEffects {
     private fun play(soundId: Int, baseVol: Float, jitterPitch: Boolean) {
         if (!enabled || !loaded || soundId == 0) return
         val sp = pool ?: return
-        val duck = if (IndonesianTtsSpeaker.isCurrentlySpeaking) 0.25f else 1.0f
+        val isAudioActive = IndonesianTtsSpeaker.isCurrentlySpeaking ||
+            Juz30RecitationPlayer.isCurrentlyPlaying
+        val duck = if (isAudioActive) 0.25f else 1.0f
         val vol = (baseVol * duck).coerceIn(0f, 1f)
         val rate = if (jitterPitch) 0.975f + Random.nextFloat() * 0.05f else 1.0f
         try {

@@ -492,10 +492,12 @@ internal fun HahoAppContent(
             AppScreen.MENGAJI -> {
                 MengajiScreen(
                     passedPageIds = homeState.mengajiPassedPageIds,
+                    juz30StageStars = homeState.juz30StageStars,
                     onExit = viewModel::exitActivity,
                     onSpeakText = viewModel::speakMengajiText,
                     onStopSpeech = viewModel::stopMengajiSpeech,
-                    onMarkPagePassed = viewModel::markMengajiPagePassed
+                    onMarkPagePassed = viewModel::markMengajiPagePassed,
+                    onSaveJuz30StageResult = viewModel::recordJuz30StageResult
                 )
             }
 

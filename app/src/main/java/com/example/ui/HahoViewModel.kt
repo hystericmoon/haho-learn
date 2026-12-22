@@ -17,6 +17,7 @@ import com.example.data.DynamicQuestionEngine
 import com.example.data.FlashcardDeck
 import com.example.data.FlashcardDeckCatalog
 import com.example.data.FlashcardItem
+import com.example.data.Juz30PuzzleEngine
 import com.example.data.NusantaraSticker
 import com.example.data.PhonicsCard
 import com.example.data.PhonicsEngine
@@ -185,6 +186,7 @@ data class HomeUiState(
     val japaneseEnabled: Boolean = false,
     val mengajiEnabled: Boolean = false,
     val mengajiPassedPageIds: Set<String> = emptySet(),
+    val juz30StageStars: Map<String, Int> = emptyMap(),
     val schoolType: String = SchoolType.UMUM.id,
     val sessionSize: Int = DynamicQuestionEngine.DEFAULT_SESSION_SIZE,
     val sfxEnabled: Boolean = true,
@@ -514,6 +516,7 @@ class HahoViewModel(
                 val japaneseOn = activeChild?.japaneseEnabled ?: false
                 val mengajiOn = activeChild?.let { isMengajiEnabledFor(it.cloudKey) } ?: false
                 val mengajiPassed = activeChild?.let { mengajiPassedPagesFor(it.cloudKey) } ?: emptySet()
+                val juz30Stars = activeChild?.let { juz30StageStarsFor(it.cloudKey) } ?: emptyMap()
                 val activeBuddy = activeChild?.let { paperBuddyFor(it.cloudKey) } ?: PaperBuddy.ORIGAMI_BOAT
                 val scrapbookScene = activeChild?.let { scrapbookSceneFor(it.cloudKey) } ?: "kebun"
                 val scrapbookItems = activeChild?.let { scrapbookPlacementsFor(it.cloudKey) } ?: emptyList()
@@ -572,6 +575,7 @@ class HahoViewModel(
                         japaneseEnabled = japaneseOn,
                         mengajiEnabled = mengajiOn,
                         mengajiPassedPageIds = mengajiPassed,
+                        juz30StageStars = juz30Stars,
                         schoolType = schoolType,
                         autoUpdateEnabled = autoUpdate,
                         updateManifestUrl = manifestUrl,
@@ -1084,6 +1088,9 @@ class HahoViewModel(
 
     private fun mengajiPassedPagesFor(cloudKey: Long): Set<String> =
         audioPrefs.getStringSet("mengaji_passed_$cloudKey", emptySet()).orEmpty().toSet()
+
+    private fun juz30StageStarsFor(cloudKey: Long): Map<String, Int> =
+        Juz30PuzzleEngine.decodeStarsMap(audioPrefs.getString("juz30_stars_$cloudKey", null))
 
     fun setMengajiEnabled(enabled: Boolean) {
         val state = _homeState.value
@@ -2378,6 +2385,36 @@ class HahoViewModel(
         }
         _homeState.update { it.copy(mengajiPassedPageIds = updated.toSet()) }
         if (!alreadyPassed) {
+            viewModelScope.launch {
+                val childId = st.activeChildId
+                repository.awardBonusStars(childId, 1)
+                pushChildAndHouseholdInBackground(childId)
+            }
+            return true
+        }
+        return false
+    }
+
+    /**
+     * Persists best star count (1..3) for a Juz 30 puzzle stage in SharedPreferences
+     * keyed by child.cloudKey (zero Room migration). Awards +1 Haho bonus star the
+     * first time a stage is completed.
+     */
+    fun recordJuz30StageResult(stageId: String, stars: Int): Boolean {
+        val clamped = stars.coerceIn(1, 3)
+        val st = _homeState.value
+        val activeChild = st.childProfiles.firstOrNull { it.id == st.activeChildId }
+        val existing = st.juz30StageStars[stageId] ?: 0
+        val isFirstCompletion = existing == 0
+        val best = maxOf(existing, clamped)
+        val updated = LinkedHashMap(st.juz30StageStars).apply { put(stageId, best) }
+        if (activeChild != null) {
+            audioPrefs.edit()
+                .putString("juz30_stars_${activeChild.cloudKey}", Juz30PuzzleEngine.encodeStarsMap(updated))
+                .apply()
+        }
+        _homeState.update { it.copy(juz30StageStars = updated.toMap()) }
+        if (isFirstCompletion) {
             viewModelScope.launch {
                 val childId = st.activeChildId
                 repository.awardBonusStars(childId, 1)

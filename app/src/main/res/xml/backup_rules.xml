@@ -3,6 +3,7 @@
     <!-- Exclude large downloaded voice packs, update caches, and device-local auth/security prefs -->
     <exclude domain="file" path="voice" />
     <exclude domain="file" path="voice_dl" />
+    <exclude domain="file" path="juz30_audio" />
     <exclude domain="file" path="content_updates" />
     <exclude domain="sharedpref" path="haho_auth_prefs.xml" />
     <exclude domain="sharedpref" path="haho_voice_pack.xml" />
