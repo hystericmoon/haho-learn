@@ -85,6 +85,7 @@ import com.example.data.MengajiPage
 import com.example.ui.components.ClayGlassCard
 import com.example.ui.components.HahoIconButton
 import com.example.ui.components.LocalArabicVoiceMissing
+import com.example.ui.components.isPhoneLandscape
 import com.example.ui.theme.ClayAmberTint
 import com.example.ui.theme.ClayAmberTintLip
 import com.example.ui.theme.ClayCardLip
@@ -361,17 +362,18 @@ fun MengajiScreen(
             .testTag("mengaji_screen")
     ) {
         val isWide = maxWidth >= 600.dp
+        val phoneLandscape = isPhoneLandscape(maxWidth, maxHeight)
         val showNavLabels = maxWidth >= 430.dp
         val padH = if (isWide) 20.dp else 8.dp
-        val maxPanelHeight = (maxHeight * 0.86f).coerceAtLeast(320.dp)
+        val maxPanelHeight = (maxHeight * if (phoneLandscape) 0.92f else 0.86f).coerceAtLeast(280.dp)
 
         Column(
             modifier = Modifier
                 .fillMaxSize()
                 .widthIn(max = 1080.dp)
                 .align(Alignment.TopCenter)
-                .padding(horizontal = padH, vertical = 8.dp),
-            verticalArrangement = Arrangement.spacedBy(8.dp)
+                .padding(horizontal = padH, vertical = if (phoneLandscape) 4.dp else 8.dp),
+            verticalArrangement = Arrangement.spacedBy(if (phoneLandscape) 4.dp else 8.dp)
         ) {
             // 1. Slim Top Bar
             MengajiTopBar(
@@ -429,6 +431,7 @@ fun MengajiScreen(
                     activeRowIndex = activeRowIndex,
                     activeColIndex = activeColIndex,
                     isWide = isWide,
+                    compactLandscape = phoneLandscape,
                     onTapTile = { r, c, audioText ->
                         playbackMode = MengajiPlaybackMode.NONE
                         activeRowIndex = r
@@ -738,20 +741,28 @@ private fun MengajiFullScreenReadingCard(
     activeRowIndex: Int,
     activeColIndex: Int,
     isWide: Boolean,
+    compactLandscape: Boolean = false,
     onTapTile: (Int, Int, String) -> Unit,
     modifier: Modifier = Modifier
 ) {
     ClayGlassCard(
         fillColor = ClayGlassWhite,
         lipColor = ClayCardLip,
-        cornerRadius = 26.dp,
-        lipHeight = 6.dp,
-        contentPadding = PaddingValues(horizontal = if (isWide) 18.dp else 10.dp, vertical = if (isWide) 14.dp else 10.dp),
+        cornerRadius = if (compactLandscape) 20.dp else 26.dp,
+        lipHeight = if (compactLandscape) 4.dp else 6.dp,
+        contentPadding = PaddingValues(
+            horizontal = if (isWide) 16.dp else 10.dp,
+            vertical = when {
+                compactLandscape -> 6.dp
+                isWide -> 14.dp
+                else -> 10.dp
+            }
+        ),
         modifier = modifier.testTag("mengaji_reading_card")
     ) {
         Column(
             modifier = Modifier.fillMaxSize(),
-            verticalArrangement = Arrangement.spacedBy(8.dp)
+            verticalArrangement = Arrangement.spacedBy(if (compactLandscape) 4.dp else 8.dp)
         ) {
             // Subtle single-line book page heading
             Row(
@@ -849,19 +860,21 @@ private fun MengajiFullScreenReadingCard(
                     .fillMaxWidth()
                     .verticalScroll(rememberScrollState())
                     .testTag("mengaji_rtl_board"),
-                verticalArrangement = Arrangement.spacedBy(if (isWide) 8.dp else 8.dp)
+                verticalArrangement = Arrangement.spacedBy(if (compactLandscape) 6.dp else 8.dp)
             ) {
                 page.rows.forEachIndexed { rowIdx, row ->
                     val maxArabicLen = row.maxOfOrNull { it.arabic.length } ?: 2
                     val arabicFontSize = when {
-                        maxArabicLen > 28 -> if (isWide) 22.sp else 19.sp
-                        maxArabicLen > 16 -> if (isWide) 25.sp else 21.sp
-                        maxArabicLen >= 10 || row.size >= 5 -> if (isWide) 27.sp else 23.sp
-                        maxArabicLen >= 6 || row.size >= 4 -> if (isWide) 30.sp else 26.sp
-                        else -> if (isWide) 34.sp else 32.sp
+                        maxArabicLen > 28 -> if (isWide && !compactLandscape) 22.sp else 19.sp
+                        maxArabicLen > 16 -> if (isWide && !compactLandscape) 25.sp else 21.sp
+                        maxArabicLen >= 10 || row.size >= 5 -> if (isWide && !compactLandscape) 27.sp else 23.sp
+                        maxArabicLen >= 6 || row.size >= 4 -> if (isWide && !compactLandscape) 30.sp else 25.sp
+                        else -> if (isWide && !compactLandscape) 34.sp else 28.sp
                     }
-                    val arabicLineHeight = (arabicFontSize.value * 1.55f).sp
+                    val arabicLineHeight = (arabicFontSize.value * 1.48f).sp
                     val tileMinHeight = when {
+                        compactLandscape && showLatin -> 58.dp
+                        compactLandscape -> 52.dp
                         showLatin && isWide -> 74.dp
                         showLatin -> 76.dp
                         isWide -> 68.dp

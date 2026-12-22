@@ -720,7 +720,8 @@ internal fun TodayRoom(
     onDownloadAndInstallUpdate: () -> Unit = {},
     onOpenAdventureMap: () -> Unit,
     onGoToMyStuff: () -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    isPhoneLandscape: Boolean = false
 ) {
     val activeStop = state.adventureChapters
         .flatMap { it.stops }
@@ -817,9 +818,17 @@ internal fun TodayRoom(
     val boatTiltDeg = (cos(waveAngle) * 2.1).toFloat()
 
     // Top clearance for floating translucent SchoolbagTopBar
-    val topBarClearance = if (isWide) 74.dp else 72.dp
+    val topBarClearance = when {
+        isPhoneLandscape -> 62.dp
+        isWide -> 74.dp
+        else -> 72.dp
+    }
     // Bottom clearance for floating frosted-glass dock on phone/portrait
-    val bottomDockClearance = if (isWide) 20.dp else 94.dp
+    val bottomDockClearance = when {
+        isPhoneLandscape -> 12.dp
+        isWide -> 20.dp
+        else -> 94.dp
+    }
 
     BoxWithConstraints(
         modifier = modifier
@@ -1046,69 +1055,98 @@ internal fun TodayRoom(
                 .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal))
                 .padding(top = topBarClearance, start = 14.dp, end = 14.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.spacedBy(8.dp)
+            verticalArrangement = Arrangement.spacedBy(if (isPhoneLandscape) 6.dp else 8.dp)
         ) {
-            Row(
-                horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally),
-                verticalAlignment = Alignment.CenterVertically
-            ) {
-                if (state.adventureChapters.isNotEmpty()) {
-                    FloatingStatPill(
-                        label = "Peta $completedStops/${allStops.size}",
-                        clayIconRes = R.drawable.clay_peta_misi,
-                        onClick = onOpenAdventureMap,
-                        modifier = Modifier.testTag("open_adventure_map_pill")
+            val switcherPill: @Composable () -> Unit = {
+                Row(
+                    modifier = Modifier
+                        .clayGlassSurface(
+                            fillColor = ClayGlassWhite.copy(alpha = 0.78f),
+                            lipColor = ClayCardLip.copy(alpha = 0.65f),
+                            cornerRadius = 999.dp,
+                            lipHeight = 2.dp,
+                            showGlossStripe = false,
+                            rimColor = ClayGlassRim
+                        )
+                        .padding(4.dp),
+                    horizontalArrangement = Arrangement.spacedBy(4.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    WorldSwitchChip(
+                        label = "Misi Harian",
+                        selected = pagerState.currentPage == 0,
+                        onClick = {
+                            scope.launch {
+                                pagerState.animateScrollToPage(
+                                    page = 0,
+                                    animationSpec = tween(durationMillis = 520, easing = FastOutSlowInEasing)
+                                )
+                            }
+                        },
+                        modifier = Modifier.testTag("today_world_tab_mission")
+                    )
+                    WorldSwitchChip(
+                        label = "Lanjut Belajar",
+                        selected = pagerState.currentPage == 1,
+                        onClick = {
+                            scope.launch {
+                                pagerState.animateScrollToPage(
+                                    page = 1,
+                                    animationSpec = tween(durationMillis = 520, easing = FastOutSlowInEasing)
+                                )
+                            }
+                        },
+                        modifier = Modifier.testTag("today_world_tab_continue")
                     )
                 }
-                FloatingStatPill(
-                    label = "Stiker $unlockedStickerCount/$totalStickers",
-                    clayIconRes = R.drawable.clay_stikerku,
-                    onClick = onGoToMyStuff,
-                    modifier = Modifier.testTag("open_stickers_pill")
-                )
             }
 
-            // World Switcher Pills (tap OR swipe horizontally!)
-            Row(
-                modifier = Modifier
-                    .clayGlassSurface(
-                        fillColor = ClayGlassWhite.copy(alpha = 0.78f),
-                        lipColor = ClayCardLip.copy(alpha = 0.65f),
-                        cornerRadius = 999.dp,
-                        lipHeight = 2.dp,
-                        showGlossStripe = false,
-                        rimColor = ClayGlassRim
+            if (isPhoneLandscape) {
+                // Single compact row on sideways phones so the boat, sky, and primary CTA have generous vertical breathing room
+                Row(
+                    modifier = Modifier.horizontalScroll(rememberScrollState()),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    switcherPill()
+                    if (state.adventureChapters.isNotEmpty()) {
+                        FloatingStatPill(
+                            label = "Peta $completedStops/${allStops.size}",
+                            clayIconRes = R.drawable.clay_peta_misi,
+                            onClick = onOpenAdventureMap,
+                            modifier = Modifier.testTag("open_adventure_map_pill")
+                        )
+                    }
+                    FloatingStatPill(
+                        label = "Stiker $unlockedStickerCount/$totalStickers",
+                        clayIconRes = R.drawable.clay_stikerku,
+                        onClick = onGoToMyStuff,
+                        modifier = Modifier.testTag("open_stickers_pill")
                     )
-                    .padding(4.dp),
-                horizontalArrangement = Arrangement.spacedBy(4.dp),
-                verticalAlignment = Alignment.CenterVertically
-            ) {
-                WorldSwitchChip(
-                    label = "Misi Harian",
-                    selected = pagerState.currentPage == 0,
-                    onClick = {
-                        scope.launch {
-                            pagerState.animateScrollToPage(
-                                page = 0,
-                                animationSpec = tween(durationMillis = 520, easing = FastOutSlowInEasing)
-                            )
-                        }
-                    },
-                    modifier = Modifier.testTag("today_world_tab_mission")
-                )
-                WorldSwitchChip(
-                    label = "Lanjut Belajar",
-                    selected = pagerState.currentPage == 1,
-                    onClick = {
-                        scope.launch {
-                            pagerState.animateScrollToPage(
-                                page = 1,
-                                animationSpec = tween(durationMillis = 520, easing = FastOutSlowInEasing)
-                            )
-                        }
-                    },
-                    modifier = Modifier.testTag("today_world_tab_continue")
-                )
+                }
+            } else {
+                Row(
+                    horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    if (state.adventureChapters.isNotEmpty()) {
+                        FloatingStatPill(
+                            label = "Peta $completedStops/${allStops.size}",
+                            clayIconRes = R.drawable.clay_peta_misi,
+                            onClick = onOpenAdventureMap,
+                            modifier = Modifier.testTag("open_adventure_map_pill")
+                        )
+                    }
+                    FloatingStatPill(
+                        label = "Stiker $unlockedStickerCount/$totalStickers",
+                        clayIconRes = R.drawable.clay_stikerku,
+                        onClick = onGoToMyStuff,
+                        modifier = Modifier.testTag("open_stickers_pill")
+                    )
+                }
+
+                // World Switcher Pills (tap OR swipe horizontally!)
+                switcherPill()
             }
 
             // Visible app update banner right on Hari Ini so parents don't miss new updates
@@ -2146,14 +2184,33 @@ internal fun SubjectsGridRoom(
     isWide: Boolean,
     onOpenSubject: (SubjectKey) -> Unit,
     onOpenMengaji: () -> Unit = {},
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    isPhoneLandscape: Boolean = false
 ) {
+    val gridGap = when {
+        isPhoneLandscape -> 10.dp
+        isWide -> 16.dp
+        else -> 12.dp
+    }
+    val tileIconSize = when {
+        isPhoneLandscape -> 54.dp
+        isWide -> 84.dp
+        else -> 74.dp
+    }
+    val tilePadding = if (isPhoneLandscape) 10.dp else 14.dp
     Column(
         modifier = modifier
             .fillMaxSize()
-            .padding(horizontal = if (isWide) 28.dp else 14.dp, vertical = 14.dp)
+            .padding(
+                horizontal = when {
+                    isPhoneLandscape -> 16.dp
+                    isWide -> 28.dp
+                    else -> 14.dp
+                },
+                vertical = if (isPhoneLandscape) 8.dp else 14.dp
+            )
             .testTag("room_subjects"),
-        verticalArrangement = Arrangement.spacedBy(14.dp)
+        verticalArrangement = Arrangement.spacedBy(if (isPhoneLandscape) 8.dp else 14.dp)
     ) {
         Row(
             modifier = Modifier.fillMaxWidth(),
@@ -2166,16 +2223,19 @@ internal fun SubjectsGridRoom(
             ) {
                 Text(
                     text = "Pelajaran",
-                    style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
+                    style = (if (isPhoneLandscape) MaterialTheme.typography.titleLarge else MaterialTheme.typography.headlineSmall)
+                        .copy(fontWeight = FontWeight.ExtraBold),
                     color = ClayCocoa
                 )
-                Text(
-                    text = if (isWide) "Pilih pelajaran yang mau dipelajari" else "Pilih pelajaranmu",
-                    style = MaterialTheme.typography.bodySmall,
-                    color = ClayCocoa.copy(alpha = 0.72f),
-                    maxLines = 2,
-                    overflow = TextOverflow.Ellipsis
-                )
+                if (!isPhoneLandscape) {
+                    Text(
+                        text = if (isWide) "Pilih pelajaran yang mau dipelajari" else "Pilih pelajaranmu",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = ClayCocoa.copy(alpha = 0.72f),
+                        maxLines = 2,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                }
             }
             Spacer(Modifier.width(8.dp))
             val subjectTileCount = availableSubjects.size + if (state.mengajiEnabled) 1 else 0
@@ -2188,10 +2248,10 @@ internal fun SubjectsGridRoom(
         }
 
         LazyVerticalGrid(
-            columns = GridCells.Fixed(if (isWide) 4 else 2),
-            verticalArrangement = Arrangement.spacedBy(if (isWide) 16.dp else 12.dp),
-            horizontalArrangement = Arrangement.spacedBy(if (isWide) 16.dp else 12.dp),
-            contentPadding = PaddingValues(bottom = 20.dp),
+            columns = GridCells.Fixed(if (isWide || isPhoneLandscape) 4 else 2),
+            verticalArrangement = Arrangement.spacedBy(gridGap),
+            horizontalArrangement = Arrangement.spacedBy(gridGap),
+            contentPadding = PaddingValues(bottom = if (isPhoneLandscape) 12.dp else 20.dp),
             modifier = Modifier.weight(1f)
         ) {
             items(availableSubjects, key = { it.id }) { subject ->
@@ -2205,9 +2265,9 @@ internal fun SubjectsGridRoom(
                     ClayGlassCard(
                         fillColor = palette.fill,
                         lipColor = palette.lip,
-                        cornerRadius = 26.dp,
-                        lipHeight = 6.dp,
-                        contentPadding = PaddingValues(horizontal = 14.dp, vertical = 14.dp),
+                        cornerRadius = if (isPhoneLandscape) 20.dp else 26.dp,
+                        lipHeight = if (isPhoneLandscape) 4.dp else 6.dp,
+                        contentPadding = PaddingValues(horizontal = tilePadding, vertical = tilePadding),
                         onClick = { onOpenSubject(subject) },
                         modifier = Modifier
                             .fillMaxWidth()
@@ -2216,18 +2276,19 @@ internal fun SubjectsGridRoom(
                         Column(
                             modifier = Modifier.fillMaxWidth(),
                             horizontalAlignment = Alignment.CenterHorizontally,
-                            verticalArrangement = Arrangement.spacedBy(8.dp)
+                            verticalArrangement = Arrangement.spacedBy(if (isPhoneLandscape) 5.dp else 8.dp)
                         ) {
                             Image(
                                 painter = painterResource(id = subjectClayIconRes(subject)),
                                 contentDescription = null,
                                 contentScale = ContentScale.Fit,
-                                modifier = Modifier.size(if (isWide) 84.dp else 74.dp)
+                                modifier = Modifier.size(tileIconSize)
                             )
 
                             Text(
                                 text = subject.displayLabelFor(state.activeFase),
-                                style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                                style = (if (isPhoneLandscape) MaterialTheme.typography.titleSmall else MaterialTheme.typography.titleMedium)
+                                    .copy(fontWeight = FontWeight.ExtraBold),
                                 color = ClayCocoa,
                                 textAlign = TextAlign.Center,
                                 maxLines = 1,
@@ -2243,7 +2304,7 @@ internal fun SubjectsGridRoom(
                                     progress = progress,
                                     fillColor = palette.bar,
                                     trackColor = SurfaceWhite.copy(alpha = 0.65f),
-                                    height = 10.dp,
+                                    height = if (isPhoneLandscape) 8.dp else 10.dp,
                                     modifier = Modifier.weight(1f)
                                 )
                                 if (total > 0) {
@@ -2273,9 +2334,9 @@ internal fun SubjectsGridRoom(
                         ClayGlassCard(
                             fillColor = ClayMintTint,
                             lipColor = ClaySunnyLip,
-                            cornerRadius = 26.dp,
-                            lipHeight = 6.dp,
-                            contentPadding = PaddingValues(horizontal = 14.dp, vertical = 14.dp),
+                            cornerRadius = if (isPhoneLandscape) 20.dp else 26.dp,
+                            lipHeight = if (isPhoneLandscape) 4.dp else 6.dp,
+                            contentPadding = PaddingValues(horizontal = tilePadding, vertical = tilePadding),
                             onClick = onOpenMengaji,
                             modifier = Modifier
                                 .fillMaxWidth()
@@ -2284,18 +2345,19 @@ internal fun SubjectsGridRoom(
                             Column(
                                 modifier = Modifier.fillMaxWidth(),
                                 horizontalAlignment = Alignment.CenterHorizontally,
-                                verticalArrangement = Arrangement.spacedBy(8.dp)
+                                verticalArrangement = Arrangement.spacedBy(if (isPhoneLandscape) 5.dp else 8.dp)
                             ) {
                                 Image(
                                     painter = painterResource(id = R.drawable.clay_subj_mengaji),
                                     contentDescription = null,
                                     contentScale = ContentScale.Fit,
-                                    modifier = Modifier.size(if (isWide) 84.dp else 74.dp)
+                                    modifier = Modifier.size(tileIconSize)
                                 )
 
                                 Text(
                                     text = "Belajar Mengaji",
-                                    style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                                    style = (if (isPhoneLandscape) MaterialTheme.typography.titleSmall else MaterialTheme.typography.titleMedium)
+                                        .copy(fontWeight = FontWeight.ExtraBold),
                                     color = ClayCocoa,
                                     textAlign = TextAlign.Center,
                                     maxLines = 1,
@@ -2311,7 +2373,7 @@ internal fun SubjectsGridRoom(
                                         progress = progress,
                                         fillColor = ForestTeal,
                                         trackColor = SurfaceWhite.copy(alpha = 0.65f),
-                                        height = 10.dp,
+                                        height = if (isPhoneLandscape) 8.dp else 10.dp,
                                         modifier = Modifier.weight(1f)
                                     )
                                     Text(
@@ -2377,96 +2439,178 @@ internal fun StudioRoom(
     onOpenTracing: () -> Unit,
     onOpenVoiceStudio: () -> Unit,
     onOpenCoPlay: () -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    isPhoneLandscape: Boolean = false
 ) {
     Box(
         modifier = modifier
             .fillMaxSize()
             .verticalScroll(rememberScrollState())
-            .padding(horizontal = if (isWide) 28.dp else 14.dp, vertical = 14.dp)
+            .padding(
+                horizontal = when {
+                    isPhoneLandscape -> 16.dp
+                    isWide -> 28.dp
+                    else -> 14.dp
+                },
+                vertical = if (isPhoneLandscape) 8.dp else 14.dp
+            )
             .testTag("room_studio"),
         contentAlignment = Alignment.TopCenter
     ) {
         Column(
             modifier = Modifier
-                .widthIn(max = 880.dp)
+                .widthIn(max = if (isPhoneLandscape) 960.dp else 880.dp)
                 .fillMaxWidth(),
-            verticalArrangement = Arrangement.spacedBy(if (isWide) 16.dp else 12.dp)
+            verticalArrangement = Arrangement.spacedBy(
+                when {
+                    isPhoneLandscape -> 10.dp
+                    isWide -> 16.dp
+                    else -> 12.dp
+                }
+            )
         ) {
             Column(verticalArrangement = Arrangement.spacedBy(2.dp)) {
                 Text(
                     text = "Studio Belajar",
-                    style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
+                    style = (if (isPhoneLandscape) MaterialTheme.typography.titleLarge else MaterialTheme.typography.headlineSmall)
+                        .copy(fontWeight = FontWeight.ExtraBold),
                     color = ClayCocoa
                 )
-                Text(
-                    text = "Pilih kegiatan bermain dan belajar",
-                    style = MaterialTheme.typography.bodySmall,
-                    color = ClayCocoa.copy(alpha = 0.72f)
-                )
-            }
-
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(if (isWide) 16.dp else 12.dp)
-            ) {
-                ClayGlassEntrance(delayMillis = 0, modifier = Modifier.weight(1f)) {
-                    StudioBigTile(
-                        title = "Kartu Hafalan",
-                        description = "Balik kartu dan hafal cepat",
-                        artworkRes = R.drawable.clay_studio_flashcards,
-                        fillColor = ClaySkyTint,
-                        lipColor = ClaySkyTintLip,
-                        isWide = isWide,
-                        tag = "open_flashcards_cta",
-                        onClick = onOpenFlashcards,
-                        modifier = Modifier.fillMaxWidth()
-                    )
-                }
-                ClayGlassEntrance(delayMillis = 60, modifier = Modifier.weight(1f)) {
-                    StudioBigTile(
-                        title = "Menulis & Hijaiyah",
-                        description = "Tulis huruf dengan jari",
-                        artworkRes = R.drawable.clay_studio_tracing,
-                        fillColor = ClaySunnyTint,
-                        lipColor = ClaySunnyTintLip,
-                        isWide = isWide,
-                        tag = "open_tracing_cta",
-                        onClick = onOpenTracing,
-                        modifier = Modifier.fillMaxWidth()
+                if (!isPhoneLandscape) {
+                    Text(
+                        text = "Pilih kegiatan bermain dan belajar",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = ClayCocoa.copy(alpha = 0.72f)
                     )
                 }
             }
 
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(if (isWide) 16.dp else 12.dp)
-            ) {
-                ClayGlassEntrance(delayMillis = 120, modifier = Modifier.weight(1f)) {
-                    StudioBigTile(
-                        title = "Eja & Rekam",
-                        description = "Ucapkan kata dan dengar suaramu",
-                        artworkRes = R.drawable.clay_studio_speaking,
-                        fillColor = ClayMintTint,
-                        lipColor = ClayMintTintLip,
-                        isWide = isWide,
-                        tag = "open_speaking_cta",
-                        onClick = onOpenVoiceStudio,
-                        modifier = Modifier.fillMaxWidth()
-                    )
+            if (isPhoneLandscape) {
+                // Single 4-column row so all 4 studio activities are immediately visible without vertical scroll
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    ClayGlassEntrance(delayMillis = 0, modifier = Modifier.weight(1f)) {
+                        StudioBigTile(
+                            title = "Kartu Hafalan",
+                            description = "Balik kartu & hafal",
+                            artworkRes = R.drawable.clay_studio_flashcards,
+                            fillColor = ClaySkyTint,
+                            lipColor = ClaySkyTintLip,
+                            isWide = false,
+                            compact = true,
+                            tag = "open_flashcards_cta",
+                            onClick = onOpenFlashcards,
+                            modifier = Modifier.fillMaxWidth()
+                        )
+                    }
+                    ClayGlassEntrance(delayMillis = 50, modifier = Modifier.weight(1f)) {
+                        StudioBigTile(
+                            title = "Menulis & Hijaiyah",
+                            description = "Tulis dengan jari",
+                            artworkRes = R.drawable.clay_studio_tracing,
+                            fillColor = ClaySunnyTint,
+                            lipColor = ClaySunnyTintLip,
+                            isWide = false,
+                            compact = true,
+                            tag = "open_tracing_cta",
+                            onClick = onOpenTracing,
+                            modifier = Modifier.fillMaxWidth()
+                        )
+                    }
+                    ClayGlassEntrance(delayMillis = 100, modifier = Modifier.weight(1f)) {
+                        StudioBigTile(
+                            title = "Eja & Rekam",
+                            description = "Ucapkan & rekam",
+                            artworkRes = R.drawable.clay_studio_speaking,
+                            fillColor = ClayMintTint,
+                            lipColor = ClayMintTintLip,
+                            isWide = false,
+                            compact = true,
+                            tag = "open_speaking_cta",
+                            onClick = onOpenVoiceStudio,
+                            modifier = Modifier.fillMaxWidth()
+                        )
+                    }
+                    ClayGlassEntrance(delayMillis = 150, modifier = Modifier.weight(1f)) {
+                        StudioBigTile(
+                            title = "Belajar Bareng",
+                            description = "Main bersama Bunda",
+                            artworkRes = R.drawable.clay_studio_coplay,
+                            fillColor = ClayCoralTint,
+                            lipColor = ClayCoralTintLip,
+                            isWide = false,
+                            compact = true,
+                            tag = "open_coplay_cta",
+                            onClick = onOpenCoPlay,
+                            modifier = Modifier.fillMaxWidth()
+                        )
+                    }
                 }
-                ClayGlassEntrance(delayMillis = 180, modifier = Modifier.weight(1f)) {
-                    StudioBigTile(
-                        title = "Belajar Bareng",
-                        description = "Main seru bersama Ayah Bunda",
-                        artworkRes = R.drawable.clay_studio_coplay,
-                        fillColor = ClayCoralTint,
-                        lipColor = ClayCoralTintLip,
-                        isWide = isWide,
-                        tag = "open_coplay_cta",
-                        onClick = onOpenCoPlay,
-                        modifier = Modifier.fillMaxWidth()
-                    )
+            } else {
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(if (isWide) 16.dp else 12.dp)
+                ) {
+                    ClayGlassEntrance(delayMillis = 0, modifier = Modifier.weight(1f)) {
+                        StudioBigTile(
+                            title = "Kartu Hafalan",
+                            description = "Balik kartu dan hafal cepat",
+                            artworkRes = R.drawable.clay_studio_flashcards,
+                            fillColor = ClaySkyTint,
+                            lipColor = ClaySkyTintLip,
+                            isWide = isWide,
+                            tag = "open_flashcards_cta",
+                            onClick = onOpenFlashcards,
+                            modifier = Modifier.fillMaxWidth()
+                        )
+                    }
+                    ClayGlassEntrance(delayMillis = 60, modifier = Modifier.weight(1f)) {
+                        StudioBigTile(
+                            title = "Menulis & Hijaiyah",
+                            description = "Tulis huruf dengan jari",
+                            artworkRes = R.drawable.clay_studio_tracing,
+                            fillColor = ClaySunnyTint,
+                            lipColor = ClaySunnyTintLip,
+                            isWide = isWide,
+                            tag = "open_tracing_cta",
+                            onClick = onOpenTracing,
+                            modifier = Modifier.fillMaxWidth()
+                        )
+                    }
+                }
+
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(if (isWide) 16.dp else 12.dp)
+                ) {
+                    ClayGlassEntrance(delayMillis = 120, modifier = Modifier.weight(1f)) {
+                        StudioBigTile(
+                            title = "Eja & Rekam",
+                            description = "Ucapkan kata dan dengar suaramu",
+                            artworkRes = R.drawable.clay_studio_speaking,
+                            fillColor = ClayMintTint,
+                            lipColor = ClayMintTintLip,
+                            isWide = isWide,
+                            tag = "open_speaking_cta",
+                            onClick = onOpenVoiceStudio,
+                            modifier = Modifier.fillMaxWidth()
+                        )
+                    }
+                    ClayGlassEntrance(delayMillis = 180, modifier = Modifier.weight(1f)) {
+                        StudioBigTile(
+                            title = "Belajar Bareng",
+                            description = "Main seru bersama Ayah Bunda",
+                            artworkRes = R.drawable.clay_studio_coplay,
+                            fillColor = ClayCoralTint,
+                            lipColor = ClayCoralTintLip,
+                            isWide = isWide,
+                            tag = "open_coplay_cta",
+                            onClick = onOpenCoPlay,
+                            modifier = Modifier.fillMaxWidth()
+                        )
+                    }
                 }
             }
         }
@@ -2483,33 +2627,57 @@ private fun StudioBigTile(
     isWide: Boolean,
     tag: String,
     onClick: () -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    compact: Boolean = false
 ) {
     ClayGlassCard(
         fillColor = fillColor,
         lipColor = lipColor,
-        cornerRadius = 28.dp,
-        lipHeight = 7.dp,
-        contentPadding = PaddingValues(horizontal = 16.dp, vertical = if (isWide) 24.dp else 18.dp),
+        cornerRadius = if (compact) 22.dp else 28.dp,
+        lipHeight = if (compact) 5.dp else 7.dp,
+        contentPadding = PaddingValues(
+            horizontal = if (compact) 10.dp else 16.dp,
+            vertical = when {
+                compact -> 14.dp
+                isWide -> 24.dp
+                else -> 18.dp
+            }
+        ),
         onClick = onClick,
         modifier = modifier
-            .heightIn(min = if (isWide) 224.dp else 186.dp)
+            .heightIn(
+                min = when {
+                    compact -> 176.dp
+                    isWide -> 224.dp
+                    else -> 186.dp
+                }
+            )
             .testTag(tag)
     ) {
         Column(
             modifier = Modifier.fillMaxWidth(),
             horizontalAlignment = Alignment.CenterHorizontally,
-            verticalArrangement = Arrangement.spacedBy(10.dp)
+            verticalArrangement = Arrangement.spacedBy(if (compact) 6.dp else 10.dp)
         ) {
             Image(
                 painter = painterResource(id = artworkRes),
                 contentDescription = null,
                 contentScale = ContentScale.Fit,
-                modifier = Modifier.size(if (isWide) 108.dp else 84.dp)
+                modifier = Modifier.size(
+                    when {
+                        compact -> 64.dp
+                        isWide -> 108.dp
+                        else -> 84.dp
+                    }
+                )
             )
             Text(
                 text = title,
-                style = (if (isWide) MaterialTheme.typography.titleLarge else MaterialTheme.typography.titleMedium).copy(
+                style = (when {
+                    compact -> MaterialTheme.typography.titleSmall
+                    isWide -> MaterialTheme.typography.titleLarge
+                    else -> MaterialTheme.typography.titleMedium
+                }).copy(
                     fontWeight = FontWeight.ExtraBold
                 ),
                 color = ClayCocoa,
@@ -2540,7 +2708,8 @@ internal fun MyStuffRoom(
     isWide: Boolean,
     onOpenScrapbook: () -> Unit,
     onGoToSeniRupa: () -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    isPhoneLandscape: Boolean = false
 ) {
     var tab by rememberSaveable { mutableIntStateOf(0) }
     val unlockedStamps = ScrapbookCatalog.unlockedStamps(state.totalStars).size
@@ -2549,9 +2718,16 @@ internal fun MyStuffRoom(
     Column(
         modifier = modifier
             .fillMaxSize()
-            .padding(horizontal = if (isWide) 28.dp else 14.dp, vertical = 14.dp)
+            .padding(
+                horizontal = when {
+                    isPhoneLandscape -> 16.dp
+                    isWide -> 28.dp
+                    else -> 14.dp
+                },
+                vertical = if (isPhoneLandscape) 8.dp else 14.dp
+            )
             .testTag("room_mystuff"),
-        verticalArrangement = Arrangement.spacedBy(14.dp)
+        verticalArrangement = Arrangement.spacedBy(if (isPhoneLandscape) 10.dp else 14.dp)
     ) {
         // Frosted clay-glass 2-tab switcher
         Row(
@@ -2611,25 +2787,18 @@ internal fun MyStuffRoom(
                 ClayGlassCard(
                     fillColor = ClayGlassWhite,
                     lipColor = ClayCardLip,
-                    cornerRadius = 28.dp,
-                    lipHeight = 7.dp,
-                    contentPadding = PaddingValues(18.dp),
+                    cornerRadius = if (isPhoneLandscape) 24.dp else 28.dp,
+                    lipHeight = if (isPhoneLandscape) 5.dp else 7.dp,
+                    contentPadding = PaddingValues(if (isPhoneLandscape) 14.dp else 18.dp),
                     modifier = Modifier
-                        .widthIn(max = 680.dp)
+                        .widthIn(max = if (isPhoneLandscape) 820.dp else 680.dp)
                         .fillMaxWidth()
                 ) {
-                    Column(
-                        horizontalAlignment = Alignment.CenterHorizontally,
-                        verticalArrangement = Arrangement.spacedBy(14.dp),
-                        modifier = Modifier.fillMaxWidth()
-                    ) {
-                        // Illustrated scene preview with die-cut stickers
+                    val scenePreview: @Composable (Modifier) -> Unit = { boxMod ->
                         Box(
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .height(if (isWide) 196.dp else 164.dp)
-                                .clip(RoundedCornerShape(22.dp))
-                                .border(2.dp, ClayGlassRim, RoundedCornerShape(22.dp))
+                            modifier = boxMod
+                                .clip(RoundedCornerShape(20.dp))
+                                .border(2.dp, ClayGlassRim, RoundedCornerShape(20.dp))
                         ) {
                             Image(
                                 painter = painterResource(id = R.drawable.ill_scene_sawah),
@@ -2643,8 +2812,8 @@ internal fun MyStuffRoom(
                                 contentScale = ContentScale.Fit,
                                 modifier = Modifier
                                     .align(Alignment.BottomStart)
-                                    .padding(12.dp)
-                                    .size(66.dp)
+                                    .padding(10.dp)
+                                    .size(if (isPhoneLandscape) 52.dp else 66.dp)
                             )
                             Image(
                                 painter = painterResource(id = R.drawable.st_lentera),
@@ -2652,41 +2821,103 @@ internal fun MyStuffRoom(
                                 contentScale = ContentScale.Fit,
                                 modifier = Modifier
                                     .align(Alignment.TopEnd)
-                                    .padding(12.dp)
-                                    .size(58.dp)
+                                    .padding(10.dp)
+                                    .size(if (isPhoneLandscape) 46.dp else 58.dp)
                             )
                         }
+                    }
 
-                        Text(
-                            text = "Papan Stiker Nusantara",
-                            style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
-                            color = ClayCocoa,
-                            textAlign = TextAlign.Center
-                        )
-                        Text(
-                            text = "Hias pemandangan sawah, pantai, dan kelas dengan stiker Nusantara yang kamu kumpulkan!",
-                            style = MaterialTheme.typography.bodyMedium,
-                            color = ClayCocoa.copy(alpha = 0.78f),
-                            textAlign = TextAlign.Center
-                        )
-                        ClayGlassPill(
-                            text = "$unlockedStamps/$totalStamps Stiker Papan Terbuka",
-                            fillColor = ClaySunnyTint,
-                            lipColor = ClaySunnyTintLip,
-                            textColor = ClayCocoa
-                        )
-                        ClayGlassButton(
-                            text = "Buka Papan Stiker",
-                            onClick = onOpenScrapbook,
-                            fillColor = ClayCocoa,
-                            lipColor = ClayCocoaLip,
-                            textColor = SurfaceWhite,
-                            leadingIcon = Icons.Rounded.AutoAwesome,
-                            height = 58.dp,
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .testTag("open_scrapbook_cta")
-                        )
+                    if (isPhoneLandscape) {
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.spacedBy(16.dp),
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            scenePreview(
+                                Modifier
+                                    .weight(0.46f)
+                                    .height(168.dp)
+                            )
+                            Column(
+                                modifier = Modifier.weight(0.54f),
+                                horizontalAlignment = Alignment.Start,
+                                verticalArrangement = Arrangement.spacedBy(8.dp)
+                            ) {
+                                Text(
+                                    text = "Papan Stiker Nusantara",
+                                    style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
+                                    color = ClayCocoa
+                                )
+                                Text(
+                                    text = "Hias pemandangan sawah, pantai, dan kelas dengan stiker Nusantara yang kamu kumpulkan!",
+                                    style = MaterialTheme.typography.bodySmall,
+                                    color = ClayCocoa.copy(alpha = 0.78f),
+                                    maxLines = 2,
+                                    overflow = TextOverflow.Ellipsis
+                                )
+                                ClayGlassPill(
+                                    text = "$unlockedStamps/$totalStamps Stiker Papan Terbuka",
+                                    fillColor = ClaySunnyTint,
+                                    lipColor = ClaySunnyTintLip,
+                                    textColor = ClayCocoa
+                                )
+                                ClayGlassButton(
+                                    text = "Buka Papan Stiker",
+                                    onClick = onOpenScrapbook,
+                                    fillColor = ClayCocoa,
+                                    lipColor = ClayCocoaLip,
+                                    textColor = SurfaceWhite,
+                                    leadingIcon = Icons.Rounded.AutoAwesome,
+                                    height = 48.dp,
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .testTag("open_scrapbook_cta")
+                                )
+                            }
+                        }
+                    } else {
+                        Column(
+                            horizontalAlignment = Alignment.CenterHorizontally,
+                            verticalArrangement = Arrangement.spacedBy(14.dp),
+                            modifier = Modifier.fillMaxWidth()
+                        ) {
+                            scenePreview(
+                                Modifier
+                                    .fillMaxWidth()
+                                    .height(if (isWide) 196.dp else 164.dp)
+                            )
+
+                            Text(
+                                text = "Papan Stiker Nusantara",
+                                style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
+                                color = ClayCocoa,
+                                textAlign = TextAlign.Center
+                            )
+                            Text(
+                                text = "Hias pemandangan sawah, pantai, dan kelas dengan stiker Nusantara yang kamu kumpulkan!",
+                                style = MaterialTheme.typography.bodyMedium,
+                                color = ClayCocoa.copy(alpha = 0.78f),
+                                textAlign = TextAlign.Center
+                            )
+                            ClayGlassPill(
+                                text = "$unlockedStamps/$totalStamps Stiker Papan Terbuka",
+                                fillColor = ClaySunnyTint,
+                                lipColor = ClaySunnyTintLip,
+                                textColor = ClayCocoa
+                            )
+                            ClayGlassButton(
+                                text = "Buka Papan Stiker",
+                                onClick = onOpenScrapbook,
+                                fillColor = ClayCocoa,
+                                lipColor = ClayCocoaLip,
+                                textColor = SurfaceWhite,
+                                leadingIcon = Icons.Rounded.AutoAwesome,
+                                height = 58.dp,
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .testTag("open_scrapbook_cta")
+                            )
+                        }
                     }
                 }
             }

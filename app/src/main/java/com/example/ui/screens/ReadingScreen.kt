@@ -82,6 +82,7 @@ import com.example.ui.components.StorySceneBanner
 import com.example.ui.components.answerOptionState
 import com.example.ui.components.hahoLayout
 import com.example.ui.components.hahoUseSplit
+import com.example.ui.components.isPhoneLandscape
 import com.example.ui.theme.ClayCardLip
 import com.example.ui.theme.ClayCocoa
 import com.example.ui.theme.ClayCoralTint
@@ -144,6 +145,7 @@ fun ReadingScreen(
     ) {
         val layout = hahoLayout(maxWidth, maxHeight)
         val tablet = layout != HahoLayout.COMPACT
+        val phoneLandscape = isPhoneLandscape(maxWidth, maxHeight)
         val isCompactHeader = maxWidth < 600.dp
         val modeBadgeLabel = when {
             lesson.listenOnly -> "Menyimak"
@@ -156,8 +158,11 @@ fun ReadingScreen(
         Column(
             modifier = Modifier
                 .fillMaxSize()
-                .padding(horizontal = if (isCompactHeader) 14.dp else 18.dp, vertical = 14.dp),
-            verticalArrangement = Arrangement.spacedBy(12.dp)
+                .padding(
+                    horizontal = if (isCompactHeader) 14.dp else 18.dp,
+                    vertical = if (phoneLandscape) 6.dp else 14.dp
+                ),
+            verticalArrangement = Arrangement.spacedBy(if (phoneLandscape) 6.dp else 12.dp)
         ) {
             // Top Header Bar
             if (isCompactHeader) {
@@ -305,15 +310,16 @@ fun ReadingScreen(
                 if (useSplit) {
                     Row(
                         modifier = Modifier.fillMaxSize(),
-                        horizontalArrangement = Arrangement.spacedBy(18.dp)
+                        horizontalArrangement = Arrangement.spacedBy(if (phoneLandscape) 12.dp else 18.dp)
                     ) {
                         ReadingPassagePane(
                             lesson = lesson,
                             onSpeakPassage = onSpeakPassage,
                             canReveal = isLast && state.isSubmitted,
                             largeText = tablet,
+                            compactLandscape = phoneLandscape,
                             modifier = Modifier
-                                .weight(0.54f)
+                                .weight(if (phoneLandscape) 0.48f else 0.54f)
                                 .verticalScroll(rememberScrollState())
                         )
                         ReadingQuestionPane(
@@ -322,8 +328,9 @@ fun ReadingScreen(
                             onSpeakQuestion = onSpeakQuestion,
                             onSelectOption = onSelectOption,
                             largeText = tablet,
+                            compactLandscape = phoneLandscape,
                             modifier = Modifier
-                                .weight(0.46f)
+                                .weight(if (phoneLandscape) 0.52f else 0.46f)
                                 .verticalScroll(rememberScrollState())
                         )
                     }
@@ -391,7 +398,11 @@ fun ReadingScreen(
                         lipColor = ClayMintLip,
                         textColor = ClayCocoa,
                         leadingIcon = Icons.Rounded.Check,
-                        height = if (tablet) 64.dp else 56.dp,
+                        height = when {
+                            tablet -> 64.dp
+                            phoneLandscape -> 48.dp
+                            else -> 56.dp
+                        },
                         modifier = Modifier
                             .then(
                                 if (layout == HahoLayout.TABLET_PORTRAIT) Modifier.widthIn(max = 720.dp)
@@ -434,7 +445,8 @@ private fun ReadingPassagePane(
     /** Listen-only lessons: true once every question is answered, so the story text may be shown. */
     canReveal: Boolean = false,
     /** Tablet: 18sp story text with 1.6 line height. */
-    largeText: Boolean = false
+    largeText: Boolean = false,
+    compactLandscape: Boolean = false
 ) {
     var selectedVocab by remember(lesson.id) { mutableStateOf<VocabItem?>(lesson.vocabulary.firstOrNull()) }
     var revealed by remember(lesson.id) { mutableStateOf(false) }
@@ -446,13 +458,13 @@ private fun ReadingPassagePane(
     ClayGlassCard(
         fillColor = ClayGlassWhite,
         lipColor = ClayCardLip,
-        cornerRadius = 26.dp,
-        lipHeight = 5.dp,
-        contentPadding = PaddingValues(18.dp),
+        cornerRadius = if (compactLandscape) 20.dp else 26.dp,
+        lipHeight = if (compactLandscape) 4.dp else 5.dp,
+        contentPadding = PaddingValues(if (compactLandscape) 12.dp else 18.dp),
         modifier = modifier
     ) {
-        Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-            StorySceneBanner(scene = lesson.scene, height = 118.dp)
+        Column(verticalArrangement = Arrangement.spacedBy(if (compactLandscape) 8.dp else 12.dp)) {
+            StorySceneBanner(scene = lesson.scene, height = if (compactLandscape) 72.dp else 118.dp)
 
             Row(
                 modifier = Modifier.fillMaxWidth(),
@@ -461,7 +473,8 @@ private fun ReadingPassagePane(
             ) {
                 Text(
                     text = lesson.title,
-                    style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
+                    style = (if (compactLandscape) MaterialTheme.typography.titleMedium else MaterialTheme.typography.headlineSmall)
+                        .copy(fontWeight = FontWeight.ExtraBold),
                     color = ClayCocoa,
                     modifier = Modifier.weight(1f)
                 )
@@ -482,7 +495,7 @@ private fun ReadingPassagePane(
             if (lesson.listenOnly && IndonesianTtsSpeaker.VOICE_ENABLED) {
                 Text(
                     text = "Dengarkan ceritanya baik-baik, lalu jawab pertanyaannya.",
-                    style = MaterialTheme.typography.bodyLarge,
+                    style = if (compactLandscape) MaterialTheme.typography.bodyMedium else MaterialTheme.typography.bodyLarge,
                     color = InkPurpleMuted
                 )
                 ClayGlassButton(
@@ -492,7 +505,11 @@ private fun ReadingPassagePane(
                     lipColor = ClaySunnyLip,
                     textColor = ClayCocoa,
                     leadingIcon = if (played) Icons.Rounded.Refresh else Icons.AutoMirrored.Rounded.VolumeUp,
-                    height = if (played) 54.dp else 64.dp,
+                    height = when {
+                        compactLandscape -> 48.dp
+                        played -> 54.dp
+                        else -> 64.dp
+                    },
                     modifier = Modifier
                         .fillMaxWidth()
                         .testTag("listen_play_button")
@@ -618,29 +635,36 @@ private fun ReadingQuestionPane(
     onSelectOption: (String) -> Unit,
     modifier: Modifier = Modifier,
     /** Tablet: question and options at 20sp. */
-    largeText: Boolean = false
+    largeText: Boolean = false,
+    compactLandscape: Boolean = false
 ) {
     val letters = listOf("A", "B", "C", "D")
+    val useTwoByTwo = compactLandscape &&
+        question.options.size == 4 &&
+        question.options.all { it.length <= 22 }
     Column(
         modifier = modifier,
-        verticalArrangement = Arrangement.spacedBy(12.dp)
+        verticalArrangement = Arrangement.spacedBy(if (compactLandscape) 8.dp else 12.dp)
     ) {
         ClayGlassCard(
             fillColor = ClaySkyTint,
             lipColor = ClaySkyTintLip,
-            cornerRadius = 24.dp,
-            lipHeight = 4.dp,
-            contentPadding = PaddingValues(16.dp),
+            cornerRadius = if (compactLandscape) 18.dp else 24.dp,
+            lipHeight = if (compactLandscape) 3.dp else 4.dp,
+            contentPadding = PaddingValues(if (compactLandscape) 10.dp else 16.dp),
             modifier = Modifier.fillMaxWidth()
         ) {
             Row(
-                verticalAlignment = Alignment.Top,
+                verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(10.dp)
             ) {
                 ScriptText(
                     text = question.prompt,
-                    style = if (largeText) MaterialTheme.typography.titleLarge.copy(fontSize = 22.sp, lineHeight = 30.sp)
-                    else MaterialTheme.typography.titleLarge,
+                    style = when {
+                        largeText -> MaterialTheme.typography.titleLarge.copy(fontSize = 22.sp, lineHeight = 30.sp)
+                        compactLandscape -> MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold)
+                        else -> MaterialTheme.typography.titleLarge
+                    },
                     color = ClayCocoa,
                     modifier = Modifier.weight(1f)
                 )
@@ -657,19 +681,56 @@ private fun ReadingQuestionPane(
             }
         }
 
-        question.options.forEachIndexed { idx, option ->
-            HahoAnswerOption(
-                letter = letters.getOrElse(idx) { "${idx + 1}" },
-                text = option,
-                optionState = answerOptionState(option, state.selectedOption, question.answer, state.isSubmitted),
-                locked = state.isSubmitted,
-                onClick = { onSelectOption(option) },
-                textStyle = if (largeText) MaterialTheme.typography.bodyLarge.copy(fontSize = 20.sp, lineHeight = 28.sp)
-                else MaterialTheme.typography.bodyLarge,
-                badgeSize = if (largeText) 36.dp else 30.dp,
-                contentPadding = PaddingValues(horizontal = 14.dp, vertical = 12.dp),
-                modifier = Modifier.testTag("reading_option_$idx")
-            )
+        if (useTwoByTwo) {
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                for (r in 0 until 2) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        for (c in 0 until 2) {
+                            val idx = r * 2 + c
+                            val option = question.options[idx]
+                            HahoAnswerOption(
+                                letter = letters.getOrElse(idx) { "${idx + 1}" },
+                                text = option,
+                                optionState = answerOptionState(option, state.selectedOption, question.answer, state.isSubmitted),
+                                locked = state.isSubmitted,
+                                onClick = { onSelectOption(option) },
+                                textStyle = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.Bold),
+                                badgeSize = 28.dp,
+                                minHeight = 48.dp,
+                                contentPadding = PaddingValues(horizontal = 10.dp, vertical = 8.dp),
+                                modifier = Modifier
+                                    .weight(1f)
+                                    .testTag("reading_option_$idx")
+                            )
+                        }
+                    }
+                }
+            }
+        } else {
+            question.options.forEachIndexed { idx, option ->
+                HahoAnswerOption(
+                    letter = letters.getOrElse(idx) { "${idx + 1}" },
+                    text = option,
+                    optionState = answerOptionState(option, state.selectedOption, question.answer, state.isSubmitted),
+                    locked = state.isSubmitted,
+                    onClick = { onSelectOption(option) },
+                    textStyle = when {
+                        largeText -> MaterialTheme.typography.bodyLarge.copy(fontSize = 20.sp, lineHeight = 28.sp)
+                        compactLandscape -> MaterialTheme.typography.bodyMedium
+                        else -> MaterialTheme.typography.bodyLarge
+                    },
+                    badgeSize = if (largeText) 36.dp else 28.dp,
+                    minHeight = if (compactLandscape) 48.dp else Dp.Unspecified,
+                    contentPadding = PaddingValues(
+                        horizontal = if (compactLandscape) 12.dp else 14.dp,
+                        vertical = if (compactLandscape) 8.dp else 12.dp
+                    ),
+                    modifier = Modifier.testTag("reading_option_$idx")
+                )
+            }
         }
     }
 }

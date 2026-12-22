@@ -9,10 +9,12 @@ import androidx.compose.foundation.gestures.detectDragGestures
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
@@ -24,6 +26,7 @@ import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.material.icons.automirrored.rounded.ArrowForward
@@ -74,6 +77,7 @@ import com.example.ui.components.HahoIconButton
 import com.example.ui.components.ScratchStroke
 import com.example.ui.components.ScriptText
 import com.example.ui.components.clayGlassSurface
+import com.example.ui.components.isPhoneLandscape
 import com.example.ui.theme.BorderWarm
 import com.example.ui.theme.ClayCardLip
 import com.example.ui.theme.ClayCocoa
@@ -131,7 +135,7 @@ fun TracingScreen(
         )
     }
 
-    Box(
+    BoxWithConstraints(
         modifier = modifier
             .fillMaxSize()
             .background(ClayCreamCanvas)
@@ -139,12 +143,313 @@ fun TracingScreen(
             .testTag("tracing_screen"),
         contentAlignment = Alignment.TopCenter
     ) {
+        val phoneLandscape = isPhoneLandscape(maxWidth, maxHeight)
+
+        val categoryPillsRow: @Composable () -> Unit = {
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .horizontalScroll(rememberScrollState())
+                    .padding(horizontal = 2.dp, vertical = if (phoneLandscape) 2.dp else 4.dp),
+                horizontalArrangement = Arrangement.spacedBy(if (phoneLandscape) 8.dp else 10.dp)
+            ) {
+                TracingCategory.entries.forEach { cat ->
+                    val active = cat == selectedCategory
+                    ClayGlassCard(
+                        fillColor = if (active) ClayCocoa else ClayGlassWhite,
+                        lipColor = if (active) ClayCocoaLip else ClayCardLip,
+                        cornerRadius = 999.dp,
+                        lipHeight = 4.dp,
+                        contentPadding = PaddingValues(
+                            horizontal = if (phoneLandscape) 12.dp else 16.dp,
+                            vertical = if (phoneLandscape) 8.dp else 10.dp
+                        ),
+                        onClick = { selectedCategory = cat },
+                        modifier = Modifier
+                            .heightIn(min = HahoTokens.TouchTargetMin)
+                            .testTag("tracing_cat_${cat.id}")
+                    ) {
+                        Text(
+                            text = cat.label,
+                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                            color = if (active) SurfaceWhite else ClayCocoa,
+                            maxLines = 1
+                        )
+                    }
+                }
+            }
+        }
+
+        val guidanceCard: @Composable () -> Unit = {
+            ClayGlassCard(
+                fillColor = ClayGlassWhite,
+                lipColor = ClayCardLip,
+                cornerRadius = 20.dp,
+                lipHeight = 3.dp,
+                contentPadding = PaddingValues(horizontal = 12.dp, vertical = if (phoneLandscape) 7.dp else 9.dp),
+                modifier = Modifier.fillMaxWidth()
+            ) {
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    ClayGlassPill(
+                        text = currentChar.name,
+                        fillColor = ClaySunnyYellow,
+                        lipColor = ClaySunnyLip,
+                        textColor = ClayCocoa
+                    )
+                    Text(
+                        text = currentChar.hint,
+                        style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.SemiBold),
+                        color = ClayCocoa,
+                        maxLines = 2,
+                        overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier.weight(1f)
+                    )
+                }
+            }
+        }
+
+        val toolsRow: @Composable () -> Unit = {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.SpaceBetween
+            ) {
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(if (phoneLandscape) 6.dp else 8.dp)
+                ) {
+                    penChoices.forEach { (label, color) ->
+                        val picked = selectedColor == color
+                        Box(
+                            modifier = Modifier
+                                .size(HahoTokens.TouchTargetMin)
+                                .clayGlassSurface(
+                                    fillColor = if (picked) ClaySunnyYellow else ClayGlassWhite,
+                                    lipColor = if (picked) ClaySunnyLip else ClayCardLip,
+                                    cornerRadius = 999.dp,
+                                    lipHeight = 3.dp
+                                )
+                                .clip(CircleShape)
+                                .clickable(role = Role.Button) { selectedColor = color }
+                                .padding(bottom = 3.dp)
+                                .semantics { contentDescription = "Warna krayon $label" },
+                            contentAlignment = Alignment.Center
+                        ) {
+                            Box(
+                                modifier = Modifier
+                                    .size(22.dp)
+                                    .background(color, CircleShape)
+                            )
+                        }
+                    }
+                }
+
+                Row(
+                    verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(if (phoneLandscape) 6.dp else 8.dp)
+                ) {
+                    HahoIconButton(
+                        icon = Icons.AutoMirrored.Rounded.Undo,
+                        contentDescription = "Batalkan goresan",
+                        onClick = { if (strokes.isNotEmpty()) strokes.removeAt(strokes.lastIndex) },
+                        fillColor = ClayMintTint,
+                        iconTint = ClayCocoa,
+                        enabled = strokes.isNotEmpty()
+                    )
+                    HahoIconButton(
+                        icon = Icons.Rounded.DeleteOutline,
+                        contentDescription = "Hapus semua goresan",
+                        onClick = {
+                            strokes.clear()
+                            activePoints = emptyList()
+                        },
+                        fillColor = ClayCoralTint,
+                        iconTint = ClayCocoa,
+                        enabled = strokes.isNotEmpty()
+                    )
+                }
+            }
+        }
+
+        val tracingCanvasCard: @Composable (Modifier) -> Unit = { canvasModifier ->
+            ClayGlassCard(
+                fillColor = SurfaceWhite,
+                lipColor = ClayCardLip,
+                cornerRadius = 26.dp,
+                lipHeight = 6.dp,
+                contentPadding = PaddingValues(0.dp),
+                showGlossStripe = false,
+                modifier = canvasModifier.testTag("tracing_canvas")
+            ) {
+                Box(
+                    modifier = Modifier
+                        .fillMaxSize()
+                        .clip(RoundedCornerShape(24.dp)),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Canvas(modifier = Modifier.fillMaxSize()) {
+                        val dashed = PathEffect.dashPathEffect(floatArrayOf(14f, 10f))
+                        val midY = size.height * 0.5f
+                        val topY = size.height * 0.22f
+                        val botY = size.height * 0.78f
+                        drawLine(BorderWarm, Offset(24f, topY), Offset(size.width - 24f, topY), strokeWidth = 2f)
+                        drawLine(
+                            PeriwinkleBlue.copy(alpha = 0.40f),
+                            Offset(24f, midY),
+                            Offset(size.width - 24f, midY),
+                            strokeWidth = 2f,
+                            pathEffect = dashed
+                        )
+                        drawLine(BorderWarm, Offset(24f, botY), Offset(size.width - 24f, botY), strokeWidth = 2.5f)
+                    }
+
+                    val glyphSize = when {
+                        phoneLandscape && currentChar.isArabic -> 132.sp
+                        phoneLandscape -> 124.sp
+                        currentChar.isArabic -> 168.sp
+                        else -> 160.sp
+                    }
+                    ScriptText(
+                        text = currentChar.glyph,
+                        style = MaterialTheme.typography.displayLarge.copy(
+                            fontSize = glyphSize,
+                            lineHeight = (glyphSize.value * 1.18f).sp,
+                            fontWeight = FontWeight.ExtraBold
+                        ),
+                        color = InkMuted.copy(alpha = 0.22f)
+                    )
+
+                    Canvas(
+                        modifier = Modifier
+                            .fillMaxSize()
+                            .pointerInput(currentChar.id, selectedColor) {
+                                detectDragGestures(
+                                    onDragStart = { offset -> activePoints = listOf(offset) },
+                                    onDrag = { change, _ ->
+                                        change.consume()
+                                        activePoints = activePoints + change.position
+                                    },
+                                    onDragEnd = {
+                                        if (activePoints.isNotEmpty()) {
+                                            strokes.add(ScratchStroke(selectedColor, activePoints))
+                                            activePoints = emptyList()
+                                        }
+                                    },
+                                    onDragCancel = { activePoints = emptyList() }
+                                )
+                            }
+                            .semantics { contentDescription = "Bidang tebalkan huruf ${currentChar.name}" }
+                    ) {
+                        fun drawPath(color: Color, pts: List<Offset>) {
+                            if (pts.isEmpty()) return
+                            if (pts.size == 1) {
+                                drawCircle(color, radius = 7.dp.toPx(), center = pts.first())
+                                return
+                            }
+                            val path = Path().apply {
+                                moveTo(pts.first().x, pts.first().y)
+                                for (i in 1 until pts.size) lineTo(pts[i].x, pts[i].y)
+                            }
+                            drawPath(
+                                path = path,
+                                color = color,
+                                style = Stroke(width = 13.dp.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round)
+                            )
+                        }
+                        strokes.forEach { drawPath(it.color, it.points) }
+                        if (activePoints.isNotEmpty()) drawPath(selectedColor, activePoints)
+                    }
+
+                    // Star goal pill
+                    Row(
+                        modifier = Modifier
+                            .align(Alignment.TopEnd)
+                            .padding(8.dp)
+                            .clayGlassSurface(
+                                fillColor = ClaySunnyTint,
+                                lipColor = ClaySunnyTintLip,
+                                cornerRadius = 999.dp,
+                                lipHeight = 2.dp
+                            )
+                            .padding(bottom = 2.dp)
+                            .padding(horizontal = 10.dp, vertical = 5.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(4.dp)
+                    ) {
+                        Image(
+                            painter = painterResource(id = R.drawable.clay_ic_star),
+                            contentDescription = null,
+                            contentScale = ContentScale.Fit,
+                            modifier = Modifier.size(16.dp)
+                        )
+                        Text(
+                            text = "$starsStep/3 huruf → +1 ★",
+                            style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.ExtraBold),
+                            color = ClayCocoa
+                        )
+                    }
+
+                    if (strokes.isEmpty() && activePoints.isEmpty()) {
+                        ClayGlassPill(
+                            text = "Tebalkan huruf bayangan dengan jarimu!",
+                            fillColor = ClayCreamCanvas,
+                            lipColor = ClayCardLip,
+                            textColor = InkMuted,
+                            modifier = Modifier
+                                .align(Alignment.BottomCenter)
+                                .padding(if (phoneLandscape) 8.dp else 12.dp)
+                        )
+                    }
+                }
+            }
+        }
+
+        val bottomNavRow: @Composable () -> Unit = {
+            val navBtnSize = if (phoneLandscape) 48.dp else 56.dp
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(10.dp)
+            ) {
+                HahoIconButton(
+                    icon = Icons.AutoMirrored.Rounded.ArrowBack,
+                    contentDescription = "Huruf sebelumnya",
+                    onClick = { currentIdx = if (currentIdx > 0) currentIdx - 1 else items.lastIndex },
+                    fillColor = ClayGlassWhite,
+                    iconTint = ClayCocoa,
+                    size = navBtnSize
+                )
+                ClayGlassButton(
+                    text = if (strokes.isNotEmpty()) "Selesai & Lanjut" else "Huruf Berikutnya",
+                    onClick = {
+                        if (strokes.isNotEmpty()) {
+                            practicedCount++
+                            if (practicedCount % 3 == 0) onTraceCompleted()
+                        }
+                        currentIdx = (currentIdx + 1) % items.size
+                    },
+                    fillColor = if (strokes.isNotEmpty()) ClayMintGreen else ClayCocoa,
+                    lipColor = if (strokes.isNotEmpty()) ClayMintLip else ClayCocoaLip,
+                    textColor = if (strokes.isNotEmpty()) ClayCocoa else SurfaceWhite,
+                    leadingIcon = if (strokes.isNotEmpty()) Icons.Rounded.Check else Icons.AutoMirrored.Rounded.ArrowForward,
+                    height = navBtnSize,
+                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
+                    modifier = Modifier
+                        .weight(1f)
+                        .testTag("tracing_next_btn")
+                )
+            }
+        }
+
         Column(
             modifier = Modifier
-                .widthIn(max = 860.dp)
+                .widthIn(max = if (phoneLandscape) 960.dp else 860.dp)
                 .fillMaxSize()
-                .padding(horizontal = 16.dp, vertical = 12.dp),
-            verticalArrangement = Arrangement.spacedBy(10.dp)
+                .padding(horizontal = if (phoneLandscape) 14.dp else 16.dp, vertical = if (phoneLandscape) 6.dp else 12.dp),
+            verticalArrangement = Arrangement.spacedBy(if (phoneLandscape) 6.dp else 10.dp)
         ) {
             // Top bar
             Row(
@@ -199,291 +504,50 @@ fun TracingScreen(
                 }
             }
 
-            // Category selector pills (padded inside scroll container so bottom clay lips never clip)
-            Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .horizontalScroll(rememberScrollState())
-                    .padding(horizontal = 2.dp, vertical = 4.dp),
-                horizontalArrangement = Arrangement.spacedBy(10.dp)
-            ) {
-                TracingCategory.entries.forEach { cat ->
-                    val active = cat == selectedCategory
-                    ClayGlassCard(
-                        fillColor = if (active) ClayCocoa else ClayGlassWhite,
-                        lipColor = if (active) ClayCocoaLip else ClayCardLip,
-                        cornerRadius = 999.dp,
-                        lipHeight = 4.dp,
-                        contentPadding = PaddingValues(horizontal = 16.dp, vertical = 10.dp),
-                        onClick = { selectedCategory = cat },
-                        modifier = Modifier
-                            .heightIn(min = HahoTokens.TouchTargetMin)
-                            .testTag("tracing_cat_${cat.id}")
-                    ) {
-                        Text(
-                            text = cat.label,
-                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                            color = if (active) SurfaceWhite else ClayCocoa,
-                            maxLines = 1
-                        )
-                    }
-                }
-            }
-
-            // Dedicated guidance strip
-            ClayGlassCard(
-                fillColor = ClayGlassWhite,
-                lipColor = ClayCardLip,
-                cornerRadius = 20.dp,
-                lipHeight = 3.dp,
-                contentPadding = PaddingValues(horizontal = 12.dp, vertical = 9.dp),
-                modifier = Modifier.fillMaxWidth()
-            ) {
+            if (phoneLandscape) {
                 Row(
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(10.dp)
-                ) {
-                    ClayGlassPill(
-                        text = currentChar.name,
-                        fillColor = ClaySunnyYellow,
-                        lipColor = ClaySunnyLip,
-                        textColor = ClayCocoa
-                    )
-                    Text(
-                        text = currentChar.hint,
-                        style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.SemiBold),
-                        color = ClayCocoa,
-                        maxLines = 2,
-                        overflow = TextOverflow.Ellipsis,
-                        modifier = Modifier.weight(1f)
-                    )
-                }
-            }
-
-            // Crayon swatches & canvas tools row
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.SpaceBetween
-            ) {
-                Row(
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
-                ) {
-                    penChoices.forEach { (label, color) ->
-                        val picked = selectedColor == color
-                        Box(
-                            modifier = Modifier
-                                .size(HahoTokens.TouchTargetMin)
-                                .clayGlassSurface(
-                                    fillColor = if (picked) ClaySunnyYellow else ClayGlassWhite,
-                                    lipColor = if (picked) ClaySunnyLip else ClayCardLip,
-                                    cornerRadius = 999.dp,
-                                    lipHeight = 3.dp
-                                )
-                                .clip(CircleShape)
-                                .clickable(role = Role.Button) { selectedColor = color }
-                                .padding(bottom = 3.dp)
-                                .semantics { contentDescription = "Warna krayon $label" },
-                            contentAlignment = Alignment.Center
-                        ) {
-                            Box(
-                                modifier = Modifier
-                                    .size(22.dp)
-                                    .background(color, CircleShape)
-                            )
-                        }
-                    }
-                }
-
-                Row(
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
-                ) {
-                    HahoIconButton(
-                        icon = Icons.AutoMirrored.Rounded.Undo,
-                        contentDescription = "Batalkan goresan",
-                        onClick = { if (strokes.isNotEmpty()) strokes.removeAt(strokes.lastIndex) },
-                        fillColor = ClayMintTint,
-                        iconTint = ClayCocoa,
-                        enabled = strokes.isNotEmpty()
-                    )
-                    HahoIconButton(
-                        icon = Icons.Rounded.DeleteOutline,
-                        contentDescription = "Hapus semua goresan",
-                        onClick = {
-                            strokes.clear()
-                            activePoints = emptyList()
-                        },
-                        fillColor = ClayCoralTint,
-                        iconTint = ClayCocoa,
-                        enabled = strokes.isNotEmpty()
-                    )
-                }
-            }
-
-            // Generous Clay + Glass Tracing Pad
-            ClayGlassCard(
-                fillColor = SurfaceWhite,
-                lipColor = ClayCardLip,
-                cornerRadius = 26.dp,
-                lipHeight = 6.dp,
-                contentPadding = PaddingValues(0.dp),
-                showGlossStripe = false,
-                modifier = Modifier
-                    .weight(1f)
-                    .fillMaxWidth()
-                    .heightIn(min = 220.dp)
-                    .testTag("tracing_canvas")
-            ) {
-                Box(
-                    modifier = Modifier
-                        .fillMaxSize()
-                        .clip(RoundedCornerShape(24.dp)),
-                    contentAlignment = Alignment.Center
-                ) {
-                    Canvas(modifier = Modifier.fillMaxSize()) {
-                        val dashed = PathEffect.dashPathEffect(floatArrayOf(14f, 10f))
-                        val midY = size.height * 0.5f
-                        val topY = size.height * 0.22f
-                        val botY = size.height * 0.78f
-                        drawLine(BorderWarm, Offset(24f, topY), Offset(size.width - 24f, topY), strokeWidth = 2f)
-                        drawLine(
-                            PeriwinkleBlue.copy(alpha = 0.40f),
-                            Offset(24f, midY),
-                            Offset(size.width - 24f, midY),
-                            strokeWidth = 2f,
-                            pathEffect = dashed
-                        )
-                        drawLine(BorderWarm, Offset(24f, botY), Offset(size.width - 24f, botY), strokeWidth = 2.5f)
-                    }
-
-                    ScriptText(
-                        text = currentChar.glyph,
-                        style = MaterialTheme.typography.displayLarge.copy(
-                            fontSize = if (currentChar.isArabic) 168.sp else 160.sp,
-                            lineHeight = 192.sp,
-                            fontWeight = FontWeight.ExtraBold
-                        ),
-                        color = InkMuted.copy(alpha = 0.22f)
-                    )
-
-                    Canvas(
-                        modifier = Modifier
-                            .fillMaxSize()
-                            .pointerInput(currentChar.id, selectedColor) {
-                                detectDragGestures(
-                                    onDragStart = { offset -> activePoints = listOf(offset) },
-                                    onDrag = { change, _ ->
-                                        change.consume()
-                                        activePoints = activePoints + change.position
-                                    },
-                                    onDragEnd = {
-                                        if (activePoints.isNotEmpty()) {
-                                            strokes.add(ScratchStroke(selectedColor, activePoints))
-                                            activePoints = emptyList()
-                                        }
-                                    },
-                                    onDragCancel = { activePoints = emptyList() }
-                                )
-                            }
-                            .semantics { contentDescription = "Bidang tebalkan huruf ${currentChar.name}" }
-                    ) {
-                        fun drawPath(color: Color, pts: List<Offset>) {
-                            if (pts.isEmpty()) return
-                            if (pts.size == 1) {
-                                drawCircle(color, radius = 7.dp.toPx(), center = pts.first())
-                                return
-                            }
-                            val path = Path().apply {
-                                moveTo(pts.first().x, pts.first().y)
-                                for (i in 1 until pts.size) lineTo(pts[i].x, pts[i].y)
-                            }
-                            drawPath(
-                                path = path,
-                                color = color,
-                                style = Stroke(width = 13.dp.toPx(), cap = StrokeCap.Round, join = StrokeJoin.Round)
-                            )
-                        }
-                        strokes.forEach { drawPath(it.color, it.points) }
-                        if (activePoints.isNotEmpty()) drawPath(selectedColor, activePoints)
-                    }
-
-                    // Star goal pill
-                    Row(
-                        modifier = Modifier
-                            .align(Alignment.TopEnd)
-                            .padding(10.dp)
-                            .clayGlassSurface(
-                                fillColor = ClaySunnyTint,
-                                lipColor = ClaySunnyTintLip,
-                                cornerRadius = 999.dp,
-                                lipHeight = 2.dp
-                            )
-                            .padding(bottom = 2.dp)
-                            .padding(horizontal = 10.dp, vertical = 5.dp),
-                        verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.spacedBy(4.dp)
-                    ) {
-                        Image(
-                            painter = painterResource(id = R.drawable.clay_ic_star),
-                            contentDescription = null,
-                            contentScale = ContentScale.Fit,
-                            modifier = Modifier.size(16.dp)
-                        )
-                        Text(
-                            text = "$starsStep/3 huruf → +1 ★",
-                            style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.ExtraBold),
-                            color = ClayCocoa
-                        )
-                    }
-
-                    if (strokes.isEmpty() && activePoints.isEmpty()) {
-                        ClayGlassPill(
-                            text = "Tebalkan huruf bayangan dengan jarimu!",
-                            fillColor = ClayCreamCanvas,
-                            lipColor = ClayCardLip,
-                            textColor = InkMuted,
-                            modifier = Modifier
-                                .align(Alignment.BottomCenter)
-                                .padding(12.dp)
-                        )
-                    }
-                }
-            }
-
-            // Bottom navigation
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(10.dp)
-            ) {
-                HahoIconButton(
-                    icon = Icons.AutoMirrored.Rounded.ArrowBack,
-                    contentDescription = "Huruf sebelumnya",
-                    onClick = { currentIdx = if (currentIdx > 0) currentIdx - 1 else items.lastIndex },
-                    fillColor = ClayGlassWhite,
-                    iconTint = ClayCocoa,
-                    size = 56.dp
-                )
-                ClayGlassButton(
-                    text = if (strokes.isNotEmpty()) "Selesai & Lanjut" else "Huruf Berikutnya",
-                    onClick = {
-                        if (strokes.isNotEmpty()) {
-                            practicedCount++
-                            if (practicedCount % 3 == 0) onTraceCompleted()
-                        }
-                        currentIdx = (currentIdx + 1) % items.size
-                    },
-                    fillColor = if (strokes.isNotEmpty()) ClayMintGreen else ClayCocoa,
-                    lipColor = if (strokes.isNotEmpty()) ClayMintLip else ClayCocoaLip,
-                    textColor = if (strokes.isNotEmpty()) ClayCocoa else SurfaceWhite,
-                    leadingIcon = if (strokes.isNotEmpty()) Icons.Rounded.Check else Icons.AutoMirrored.Rounded.ArrowForward,
-                    height = 56.dp,
                     modifier = Modifier
                         .weight(1f)
-                        .testTag("tracing_next_btn")
+                        .fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(12.dp)
+                ) {
+                    Column(
+                        modifier = Modifier
+                            .weight(0.42f)
+                            .fillMaxHeight(),
+                        verticalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        Column(
+                            modifier = Modifier
+                                .weight(1f)
+                                .fillMaxWidth()
+                                .verticalScroll(rememberScrollState()),
+                            verticalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            categoryPillsRow()
+                            guidanceCard()
+                            toolsRow()
+                        }
+                        bottomNavRow()
+                    }
+                    tracingCanvasCard(
+                        Modifier
+                            .weight(0.58f)
+                            .fillMaxHeight()
+                            .heightIn(min = 180.dp)
+                    )
+                }
+            } else {
+                categoryPillsRow()
+                guidanceCard()
+                toolsRow()
+                tracingCanvasCard(
+                    Modifier
+                        .weight(1f)
+                        .fillMaxWidth()
+                        .heightIn(min = 220.dp)
                 )
+                bottomNavRow()
             }
         }
     }

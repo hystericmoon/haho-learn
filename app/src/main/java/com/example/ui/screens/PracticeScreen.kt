@@ -82,6 +82,7 @@ import com.example.ui.components.answerOptionState
 import com.example.ui.components.clayGlassSurface
 import com.example.ui.components.hahoLayout
 import com.example.ui.components.hahoUseSplit
+import com.example.ui.components.isPhoneLandscape
 import com.example.ui.theme.ClayCardLip
 import com.example.ui.theme.ClayCocoa
 import com.example.ui.theme.ClayCocoaLip
@@ -165,6 +166,7 @@ fun PracticeScreen(
     ) {
         val layout = hahoLayout(maxWidth, maxHeight)
         val screenHeight = maxHeight
+        val phoneLandscape = isPhoneLandscape(maxWidth, maxHeight)
         val isCompactHeader = maxWidth < 600.dp
         val isWide = maxWidth >= SPLIT_MIN_WIDTH
         val useSplit = hahoUseSplit(layout, maxWidth)
@@ -173,8 +175,8 @@ fun PracticeScreen(
         Column(
             modifier = Modifier
                 .fillMaxSize()
-                .padding(horizontal = padH, vertical = 12.dp),
-            verticalArrangement = Arrangement.spacedBy(12.dp)
+                .padding(horizontal = padH, vertical = if (phoneLandscape) 6.dp else 12.dp),
+            verticalArrangement = Arrangement.spacedBy(if (phoneLandscape) 6.dp else 12.dp)
         ) {
             // Top Navigation & Glossy Progress Bar (Clay + Glass)
             if (isCompactHeader) {
@@ -456,7 +458,11 @@ fun PracticeScreen(
                         lipColor = if (state.canSubmit) ClayMintLip else ClayCardLip,
                         textColor = if (state.canSubmit) ClayCocoa else DisabledInk,
                         leadingIcon = Icons.Rounded.Check,
-                        height = if (isTablet) TabletActionHeight else 56.dp,
+                        height = when {
+                            isTablet -> TabletActionHeight
+                            phoneLandscape -> 48.dp
+                            else -> 56.dp
+                        },
                         modifier = Modifier
                             .fillMaxWidth()
                             .testTag("check_answer_button")
@@ -578,20 +584,20 @@ fun PracticeScreen(
                     HahoLayout.COMPACT -> if (useSplit) {
                         Column(
                             modifier = Modifier.fillMaxSize(),
-                            verticalArrangement = Arrangement.spacedBy(10.dp)
+                            verticalArrangement = Arrangement.spacedBy(if (phoneLandscape) 6.dp else 10.dp)
                         ) {
                             Row(
                                 modifier = Modifier
                                     .weight(1f)
                                     .fillMaxWidth(),
-                                horizontalArrangement = Arrangement.spacedBy(20.dp)
+                                horizontalArrangement = Arrangement.spacedBy(if (phoneLandscape) 12.dp else 20.dp)
                             ) {
                                 QuestionStagePane(
                                     item = item,
                                     showHint = state.showHint,
                                     revealAnswer = state.isSubmitted || state.showHint,
                                     modifier = Modifier
-                                        .weight(0.50f)
+                                        .weight(if (phoneLandscape) 0.48f else 0.50f)
                                         .verticalScroll(rememberScrollState())
                                 )
                                 AnswerInteractionPane(
@@ -606,8 +612,9 @@ fun PracticeScreen(
                                     onSelectMatchLeft = onSelectMatchLeft,
                                     onSelectMatchRight = onSelectMatchRight,
                                     onSpeakText = onSpeakText,
+                                    compactLandscape = phoneLandscape,
                                     modifier = Modifier
-                                        .weight(0.50f)
+                                        .weight(if (phoneLandscape) 0.52f else 0.50f)
                                         .verticalScroll(rememberScrollState())
                                 )
                             }
@@ -823,12 +830,19 @@ private fun AnswerInteractionPane(
     onSelectMatchRight: (String) -> Unit,
     modifier: Modifier = Modifier,
     layout: HahoLayout = HahoLayout.COMPACT,
+    compactLandscape: Boolean = false,
     onSpeakText: (String) -> Unit = {}
 ) {
     val tablet = layout != HahoLayout.COMPACT
     Column(
         modifier = modifier,
-        verticalArrangement = Arrangement.spacedBy(if (tablet) 16.dp else 14.dp)
+        verticalArrangement = Arrangement.spacedBy(
+            when {
+                tablet -> 16.dp
+                compactLandscape -> 8.dp
+                else -> 14.dp
+            }
+        )
     ) {
         when (item.type) {
             "mcq" -> McqOptionsGrid(
@@ -841,6 +855,7 @@ private fun AnswerInteractionPane(
                     if (state.fase == "A" && !state.isSubmitted) onSpeakText(option)
                 },
                 layout = layout,
+                compactLandscape = compactLandscape,
                 modifier = if (layout == HahoLayout.TABLET_LANDSCAPE) Modifier.weight(1f) else Modifier
             )
 
@@ -853,7 +868,8 @@ private fun AnswerInteractionPane(
                 onAppend = onAppendInput,
                 onBackspace = onBackspaceInput,
                 onClear = onClearInput,
-                big = tablet
+                big = tablet,
+                compactLandscape = compactLandscape
             )
 
             "order" -> OrderAnswerArea(
@@ -887,20 +903,55 @@ private fun McqOptionsGrid(
     isSubmitted: Boolean,
     onSelect: (String) -> Unit,
     layout: HahoLayout = HahoLayout.COMPACT,
+    compactLandscape: Boolean = false,
     modifier: Modifier = Modifier
 ) {
     val letters = listOf("A", "B", "C", "D")
     if (layout == HahoLayout.COMPACT) {
-        Column(modifier = modifier, verticalArrangement = Arrangement.spacedBy(12.dp)) {
-            options.forEachIndexed { idx, option ->
-                HahoAnswerOption(
-                    letter = letters.getOrElse(idx) { "${idx + 1}" },
-                    text = option,
-                    optionState = answerOptionState(option, selected, correctAnswer, isSubmitted),
-                    locked = isSubmitted,
-                    onClick = { onSelect(option) },
-                    modifier = Modifier.testTag("mcq_option_$idx")
-                )
+        val useCompactGrid = compactLandscape && options.size == 4 && options.all { it.length <= 26 }
+        if (useCompactGrid) {
+            Column(modifier = modifier, verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                for (r in 0 until 2) {
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .height(IntrinsicSize.Min),
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        for (c in 0 until 2) {
+                            val idx = r * 2 + c
+                            val option = options[idx]
+                            HahoAnswerOption(
+                                letter = letters.getOrElse(idx) { "${idx + 1}" },
+                                text = option,
+                                optionState = answerOptionState(option, selected, correctAnswer, isSubmitted),
+                                locked = isSubmitted,
+                                onClick = { onSelect(option) },
+                                minHeight = 60.dp,
+                                contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+                                modifier = Modifier
+                                    .weight(1f)
+                                    .fillMaxHeight()
+                                    .testTag("mcq_option_$idx")
+                            )
+                        }
+                    }
+                }
+            }
+        } else {
+            Column(modifier = modifier, verticalArrangement = Arrangement.spacedBy(if (compactLandscape) 6.dp else 12.dp)) {
+                options.forEachIndexed { idx, option ->
+                    HahoAnswerOption(
+                        letter = letters.getOrElse(idx) { "${idx + 1}" },
+                        text = option,
+                        optionState = answerOptionState(option, selected, correctAnswer, isSubmitted),
+                        locked = isSubmitted,
+                        onClick = { onSelect(option) },
+                        minHeight = if (compactLandscape) 48.dp else Dp.Unspecified,
+                        contentPadding = if (compactLandscape) PaddingValues(horizontal = 12.dp, vertical = 8.dp) else PaddingValues(horizontal = 16.dp, vertical = 14.dp),
+                        modifier = Modifier.testTag("mcq_option_$idx")
+                    )
+                }
             }
         }
         return
@@ -976,7 +1027,8 @@ private fun NumberPadAnswerArea(
     onAppend: (String) -> Unit,
     onBackspace: () -> Unit,
     onClear: () -> Unit,
-    big: Boolean = false
+    big: Boolean = false,
+    compactLandscape: Boolean = false
 ) {
     val displayBg = when {
         isSubmitted && isCorrect -> ClayMintTint
@@ -989,13 +1041,16 @@ private fun NumberPadAnswerArea(
         else -> ClayCardLip
     }
 
-    Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+    Column(verticalArrangement = Arrangement.spacedBy(if (compactLandscape) 6.dp else 12.dp)) {
         ClayGlassCard(
             fillColor = displayBg,
             lipColor = displayLip,
-            cornerRadius = 22.dp,
-            lipHeight = 4.dp,
-            contentPadding = PaddingValues(horizontal = 20.dp, vertical = 16.dp),
+            cornerRadius = if (compactLandscape) 16.dp else 22.dp,
+            lipHeight = if (compactLandscape) 3.dp else 4.dp,
+            contentPadding = PaddingValues(
+                horizontal = if (compactLandscape) 14.dp else 20.dp,
+                vertical = if (compactLandscape) 8.dp else 16.dp
+            ),
             modifier = Modifier
                 .fillMaxWidth()
                 .testTag("input_display")
@@ -1007,7 +1062,8 @@ private fun NumberPadAnswerArea(
             ) {
                 Text(
                     text = if (value.isEmpty()) stringResource(R.string.practice_input_placeholder) else value,
-                    style = MaterialTheme.typography.displayMedium.copy(fontWeight = FontWeight.ExtraBold),
+                    style = (if (compactLandscape) MaterialTheme.typography.headlineSmall else MaterialTheme.typography.displayMedium)
+                        .copy(fontWeight = FontWeight.ExtraBold),
                     color = if (value.isEmpty()) InkMuted else ClayCocoa
                 )
                 if (isSubmitted && !isCorrect) {
@@ -1028,25 +1084,34 @@ private fun NumberPadAnswerArea(
         rows.forEach { rowKeys ->
             Row(
                 modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(8.dp)
+                horizontalArrangement = Arrangement.spacedBy(if (compactLandscape) 6.dp else 8.dp)
             ) {
                 rowKeys.forEach { digit ->
                     ClayGlassCard(
                         fillColor = SurfaceWhite,
                         lipColor = ClayCardLip,
-                        cornerRadius = 18.dp,
-                        lipHeight = 4.dp,
-                        contentPadding = PaddingValues(vertical = 12.dp),
+                        cornerRadius = if (compactLandscape) 14.dp else 18.dp,
+                        lipHeight = if (compactLandscape) 3.dp else 4.dp,
+                        contentPadding = PaddingValues(vertical = if (compactLandscape) 8.dp else 12.dp),
                         onClick = if (isSubmitted) null else { { onAppend(digit) } },
                         modifier = Modifier
                             .weight(1f)
-                            .then(if (big) Modifier.heightIn(min = TabletActionHeight) else Modifier.heightIn(min = 52.dp))
+                            .heightIn(
+                                min = when {
+                                    big -> TabletActionHeight
+                                    compactLandscape -> HahoTokens.TouchTargetMin
+                                    else -> 52.dp
+                                }
+                            )
                             .testTag("keypad_$digit")
                     ) {
                         Text(
                             text = digit,
-                            style = (if (big) MaterialTheme.typography.headlineLarge
-                            else MaterialTheme.typography.headlineSmall).copy(fontWeight = FontWeight.ExtraBold),
+                            style = (when {
+                                big -> MaterialTheme.typography.headlineLarge
+                                compactLandscape -> MaterialTheme.typography.titleLarge
+                                else -> MaterialTheme.typography.headlineSmall
+                            }).copy(fontWeight = FontWeight.ExtraBold),
                             color = ClayCocoa,
                             textAlign = TextAlign.Center,
                             modifier = Modifier
@@ -1061,7 +1126,7 @@ private fun NumberPadAnswerArea(
         if (extraKeys.isNotEmpty()) {
             Row(
                 modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(8.dp)
+                horizontalArrangement = Arrangement.spacedBy(if (compactLandscape) 6.dp else 8.dp)
             ) {
                 extraKeys.forEach { key ->
                     val label = if (key == " ") "spasi" else key
@@ -1074,9 +1139,9 @@ private fun NumberPadAnswerArea(
                     ClayGlassCard(
                         fillColor = ClaySunnyTint,
                         lipColor = ClaySunnyTintLip,
-                        cornerRadius = 18.dp,
-                        lipHeight = 4.dp,
-                        contentPadding = PaddingValues(vertical = 12.dp),
+                        cornerRadius = if (compactLandscape) 14.dp else 18.dp,
+                        lipHeight = if (compactLandscape) 3.dp else 4.dp,
+                        contentPadding = PaddingValues(vertical = if (compactLandscape) 8.dp else 12.dp),
                         onClick = if (isSubmitted) null else { { onAppend(key) } },
                         modifier = Modifier
                             .weight(1.5f)
@@ -1085,8 +1150,11 @@ private fun NumberPadAnswerArea(
                     ) {
                         Text(
                             text = label,
-                            style = (if (big) MaterialTheme.typography.headlineLarge
-                            else MaterialTheme.typography.headlineSmall).copy(fontWeight = FontWeight.ExtraBold),
+                            style = (when {
+                                big -> MaterialTheme.typography.headlineLarge
+                                compactLandscape -> MaterialTheme.typography.titleLarge
+                                else -> MaterialTheme.typography.headlineSmall
+                            }).copy(fontWeight = FontWeight.ExtraBold),
                             color = ClayCocoa,
                             textAlign = TextAlign.Center,
                             modifier = Modifier.fillMaxWidth()
@@ -1100,7 +1168,7 @@ private fun NumberPadAnswerArea(
 
         Row(
             modifier = Modifier.fillMaxWidth(),
-            horizontalArrangement = Arrangement.spacedBy(10.dp)
+            horizontalArrangement = Arrangement.spacedBy(if (compactLandscape) 8.dp else 10.dp)
         ) {
             ClayGlassButton(
                 text = "Hapus Semua",
@@ -1109,7 +1177,11 @@ private fun NumberPadAnswerArea(
                 fillColor = if (!isSubmitted && value.isNotEmpty()) ClayCoralTint else DisabledFill,
                 lipColor = if (!isSubmitted && value.isNotEmpty()) ClayCoralTintLip else ClayCardLip,
                 textColor = if (!isSubmitted && value.isNotEmpty()) ClayCocoa else DisabledInk,
-                height = if (big) TabletActionHeight else 50.dp,
+                height = when {
+                    big -> TabletActionHeight
+                    compactLandscape -> HahoTokens.TouchTargetMin
+                    else -> 50.dp
+                },
                 modifier = Modifier
                     .weight(1f)
                     .testTag("keypad_clear")
@@ -1122,7 +1194,11 @@ private fun NumberPadAnswerArea(
                 lipColor = if (!isSubmitted && value.isNotEmpty()) ClaySunnyTintLip else ClayCardLip,
                 textColor = if (!isSubmitted && value.isNotEmpty()) ClayCocoa else DisabledInk,
                 leadingIcon = Icons.AutoMirrored.Rounded.Backspace,
-                height = if (big) TabletActionHeight else 50.dp,
+                height = when {
+                    big -> TabletActionHeight
+                    compactLandscape -> HahoTokens.TouchTargetMin
+                    else -> 50.dp
+                },
                 modifier = Modifier
                     .weight(1f)
                     .testTag("keypad_backspace")

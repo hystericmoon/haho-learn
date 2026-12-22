@@ -77,6 +77,7 @@ import com.example.ui.components.HahoIconButton
 import com.example.ui.components.HahoLayout
 import com.example.ui.components.clayGlassSurface
 import com.example.ui.components.hahoLayout
+import com.example.ui.components.isPhoneLandscape
 import com.example.ui.theme.ClayCardLip
 import com.example.ui.theme.ClayCocoa
 import com.example.ui.theme.ClayCocoaLip
@@ -239,6 +240,7 @@ fun PhonicsScreen(
     ) {
         val layout = hahoLayout(maxWidth, maxHeight)
         val tablet = layout != HahoLayout.COMPACT
+        val phoneLandscape = isPhoneLandscape(maxWidth, maxHeight)
         val nextInline = tablet || maxWidth > maxHeight
         if (state.isComplete) {
             Column(
@@ -326,10 +328,13 @@ fun PhonicsScreen(
             Column(
                 modifier = Modifier
                     .fillMaxSize()
-                    .widthIn(max = 760.dp)
+                    .widthIn(max = if (phoneLandscape) 960.dp else 760.dp)
                     .align(Alignment.TopCenter)
-                    .padding(horizontal = 16.dp, vertical = 12.dp),
-                verticalArrangement = Arrangement.spacedBy(12.dp)
+                    .padding(
+                        horizontal = if (phoneLandscape) 14.dp else 16.dp,
+                        vertical = if (phoneLandscape) 6.dp else 12.dp
+                    ),
+                verticalArrangement = Arrangement.spacedBy(if (phoneLandscape) 8.dp else 12.dp)
             ) {
                 Row(
                     modifier = Modifier.fillMaxWidth(),
@@ -352,7 +357,8 @@ fun PhonicsScreen(
                         ) {
                             Text(
                                 text = "Latihan Eja & Lafal",
-                                style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
+                                style = (if (phoneLandscape) MaterialTheme.typography.titleMedium else MaterialTheme.typography.titleLarge)
+                                    .copy(fontWeight = FontWeight.ExtraBold),
                                 color = ClayCocoa
                             )
                             Text(
@@ -364,70 +370,71 @@ fun PhonicsScreen(
                         ClayGlassProgressBar(
                             progress = progress,
                             fillColor = ClayMintGreen,
-                            height = 12.dp,
+                            height = if (phoneLandscape) 10.dp else 12.dp,
                             modifier = Modifier.fillMaxWidth()
                         )
                     }
                 }
 
-                if (onSwitchToSpeaking != null) {
-                    Row(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .clayGlassSurface(
-                                fillColor = ClayGlassWhite,
-                                lipColor = ClayCardLip,
-                                cornerRadius = 999.dp,
-                                lipHeight = 3.dp
-                            )
-                            .padding(start = 5.dp, end = 5.dp, top = 5.dp, bottom = 8.dp),
-                        horizontalArrangement = Arrangement.spacedBy(6.dp)
-                    ) {
-                        Box(
-                            modifier = Modifier
-                                .weight(1f)
-                                .heightIn(min = HahoTokens.TouchTargetMin)
-                                .clip(CircleShape)
-                                .clickable(role = Role.Tab, onClick = onSwitchToSpeaking)
-                                .padding(vertical = 10.dp)
-                                .testTag("switch_to_speaking_tab"),
-                            contentAlignment = Alignment.Center
-                        ) {
-                            Text(
-                                text = "Ucap & Rekam",
-                                style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                                color = ClayCocoa,
-                                maxLines = 1
-                            )
-                        }
-                        Box(
-                            modifier = Modifier
-                                .weight(1f)
-                                .heightIn(min = HahoTokens.TouchTargetMin)
+                val studioTabSwitcher: @Composable (Modifier) -> Unit = { switcherMod ->
+                    if (onSwitchToSpeaking != null) {
+                        Row(
+                            modifier = switcherMod
                                 .clayGlassSurface(
-                                    fillColor = ClayCocoa,
-                                    lipColor = ClayCocoaLip,
+                                    fillColor = ClayGlassWhite,
+                                    lipColor = ClayCardLip,
                                     cornerRadius = 999.dp,
-                                    lipHeight = 3.dp,
-                                    rimColor = ClayGlassRimSoft
+                                    lipHeight = 3.dp
                                 )
-                                .padding(vertical = 10.dp),
-                            contentAlignment = Alignment.Center
+                                .padding(start = 5.dp, end = 5.dp, top = 4.dp, bottom = 7.dp),
+                            horizontalArrangement = Arrangement.spacedBy(6.dp)
                         ) {
-                            Text(
-                                text = "Eja Suku Kata",
-                                style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                                color = SurfaceWhite,
-                                maxLines = 1
-                            )
+                            Box(
+                                modifier = Modifier
+                                    .weight(1f)
+                                    .heightIn(min = HahoTokens.TouchTargetMin)
+                                    .clip(CircleShape)
+                                    .clickable(role = Role.Tab, onClick = onSwitchToSpeaking)
+                                    .padding(horizontal = 8.dp, vertical = 8.dp)
+                                    .testTag("switch_to_speaking_tab"),
+                                contentAlignment = Alignment.Center
+                            ) {
+                                Text(
+                                    text = "Ucap & Rekam",
+                                    style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                                    color = ClayCocoa,
+                                    maxLines = 1
+                                )
+                            }
+                            Box(
+                                modifier = Modifier
+                                    .weight(1f)
+                                    .heightIn(min = HahoTokens.TouchTargetMin)
+                                    .clayGlassSurface(
+                                        fillColor = ClayCocoa,
+                                        lipColor = ClayCocoaLip,
+                                        cornerRadius = 999.dp,
+                                        lipHeight = 3.dp,
+                                        rimColor = ClayGlassRimSoft
+                                    )
+                                    .padding(horizontal = 8.dp, vertical = 8.dp),
+                                contentAlignment = Alignment.Center
+                            ) {
+                                Text(
+                                    text = "Eja Suku Kata",
+                                    style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                                    color = SurfaceWhite,
+                                    maxLines = 1
+                                )
+                            }
                         }
                     }
                 }
 
-                val modeSwitcher: @Composable () -> Unit = {
+                val modeSwitcher: @Composable (Modifier) -> Unit = { modeMod ->
                     Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.spacedBy(10.dp)
+                        modifier = modeMod,
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
                     ) {
                         PhonicsMode.entries.forEach { mode ->
                             val active = state.mode == mode
@@ -440,26 +447,45 @@ fun PhonicsScreen(
                                 fillColor = fill,
                                 lipColor = lip,
                                 cornerRadius = 999.dp,
-                                lipHeight = 4.dp,
-                                contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
+                                lipHeight = 3.dp,
+                                contentPadding = PaddingValues(horizontal = 10.dp, vertical = 8.dp),
                                 onClick = { onSwitchMode(mode) },
                                 modifier = Modifier
                                     .weight(1f)
-                                    .heightIn(min = 48.dp)
+                                    .heightIn(min = HahoTokens.TouchTargetMin)
                                     .testTag("phonics_mode_${mode.name.lowercase()}")
                             ) {
                                 Text(
                                     text = mode.label,
-                                    style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                                    style = (if (phoneLandscape) MaterialTheme.typography.labelMedium else MaterialTheme.typography.labelLarge)
+                                        .copy(fontWeight = FontWeight.ExtraBold),
                                     color = ClayCocoa,
                                     textAlign = TextAlign.Center,
+                                    maxLines = 1,
                                     modifier = Modifier.fillMaxWidth()
                                 )
                             }
                         }
                     }
                 }
-                if (!nextInline) modeSwitcher()
+
+                if (phoneLandscape) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(10.dp),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        if (onSwitchToSpeaking != null) {
+                            studioTabSwitcher(Modifier.weight(0.48f))
+                            modeSwitcher(Modifier.weight(0.52f))
+                        } else {
+                            modeSwitcher(Modifier.fillMaxWidth())
+                        }
+                    }
+                } else {
+                    studioTabSwitcher(Modifier.fillMaxWidth())
+                    if (!nextInline) modeSwitcher(Modifier.fillMaxWidth())
+                }
 
                 if (card != null) {
                     val nextButton: @Composable () -> Unit = {
@@ -470,7 +496,11 @@ fun PhonicsScreen(
                             lipColor = if (state.isMatched) ClayMintLip else ClayCocoaLip,
                             textColor = if (state.isMatched) ClayCocoa else SurfaceWhite,
                             leadingIcon = Icons.AutoMirrored.Rounded.ArrowForward,
-                            height = if (tablet) 64.dp else 56.dp,
+                            height = when {
+                                tablet -> 64.dp
+                                phoneLandscape -> 48.dp
+                                else -> 56.dp
+                            },
                             modifier = Modifier
                                 .fillMaxWidth()
                                 .testTag("phonics_next_button")
@@ -482,10 +512,13 @@ fun PhonicsScreen(
                             lipColor = ClayCardLip,
                             cornerRadius = 18.dp,
                             lipHeight = 3.dp,
-                            contentPadding = PaddingValues(12.dp),
+                            contentPadding = PaddingValues(
+                                horizontal = 12.dp,
+                                vertical = if (phoneLandscape) 8.dp else 12.dp
+                            ),
                             modifier = Modifier.fillMaxWidth()
                         ) {
-                            Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                            Column(verticalArrangement = Arrangement.spacedBy(if (phoneLandscape) 3.dp else 6.dp)) {
                                 Text(
                                     text = "Arti: ${card.meaning}",
                                     style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
@@ -498,7 +531,7 @@ fun PhonicsScreen(
                                 ) {
                                     Text(
                                         text = "\"${card.exampleSentence}\"",
-                                        style = MaterialTheme.typography.bodyMedium,
+                                        style = if (phoneLandscape) MaterialTheme.typography.bodySmall else MaterialTheme.typography.bodyMedium,
                                         color = InkMuted,
                                         modifier = Modifier.weight(1f)
                                     )
@@ -520,34 +553,46 @@ fun PhonicsScreen(
                         ClayGlassCard(
                             fillColor = if (state.isMatched) ClayMintTint else ClaySunnyTint,
                             lipColor = if (state.isMatched) ClayMintTintLip else ClaySunnyTintLip,
-                            cornerRadius = 24.dp,
-                            lipHeight = 5.dp,
-                            contentPadding = PaddingValues(16.dp),
+                            cornerRadius = if (phoneLandscape) 20.dp else 24.dp,
+                            lipHeight = if (phoneLandscape) 4.dp else 5.dp,
+                            contentPadding = PaddingValues(if (phoneLandscape) 10.dp else 16.dp),
                             modifier = Modifier.fillMaxWidth()
                         ) {
                             Column(
                                 modifier = Modifier.fillMaxWidth(),
                                 horizontalAlignment = Alignment.CenterHorizontally,
-                                verticalArrangement = Arrangement.spacedBy(10.dp)
+                                verticalArrangement = Arrangement.spacedBy(if (phoneLandscape) 6.dp else 10.dp)
                             ) {
                                 Text(
                                     text = state.statusMessage,
-                                    style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold),
+                                    style = (if (phoneLandscape) MaterialTheme.typography.bodySmall else MaterialTheme.typography.bodyMedium)
+                                        .copy(fontWeight = FontWeight.SemiBold),
                                     color = ClayCocoa,
                                     textAlign = TextAlign.Center
                                 )
 
                                 BoxWithConstraints(modifier = Modifier.fillMaxWidth()) {
-                                    val btnHeight = if (tablet) 58.dp else 50.dp
+                                    val btnHeight = when {
+                                        tablet -> 58.dp
+                                        phoneLandscape -> 48.dp
+                                        else -> 50.dp
+                                    }
                                     val micButton: @Composable (Modifier) -> Unit = { sizing ->
                                         ClayGlassButton(
-                                            text = if (state.isListening) "Mendengarkan..." else "Ucapkan (Mikrofon)",
+                                            text = if (state.isListening) {
+                                                "Mendengarkan..."
+                                            } else if (phoneLandscape) {
+                                                "Ucapkan"
+                                            } else {
+                                                "Ucapkan (Mikrofon)"
+                                            },
                                             onClick = { requestMicAndListen() },
                                             fillColor = if (state.isListening) TerracottaCoral else ClayMintGreen,
                                             lipColor = if (state.isListening) ClayCoralLip else ClayMintLip,
                                             textColor = if (state.isListening) SurfaceWhite else ClayCocoa,
                                             leadingIcon = if (state.isListening) Icons.Rounded.GraphicEq else Icons.Rounded.Mic,
                                             height = btnHeight,
+                                            contentPadding = PaddingValues(horizontal = 10.dp, vertical = 8.dp),
                                             modifier = sizing.testTag("phonics_mic_button")
                                         )
                                     }
@@ -560,13 +605,15 @@ fun PhonicsScreen(
                                             textColor = ClayCocoa,
                                             leadingIcon = Icons.Rounded.CheckCircle,
                                             height = btnHeight,
+                                            contentPadding = PaddingValues(horizontal = 10.dp, vertical = 8.dp),
                                             modifier = sizing.testTag("phonics_self_check_button")
                                         )
                                     }
-                                    if (maxWidth < PHONICS_BUTTONS_STACK_BELOW) {
+                                    val stackBelow = if (phoneLandscape) 320.dp else PHONICS_BUTTONS_STACK_BELOW
+                                    if (maxWidth < stackBelow) {
                                         Column(
                                             modifier = Modifier.fillMaxWidth(),
-                                            verticalArrangement = Arrangement.spacedBy(10.dp)
+                                            verticalArrangement = Arrangement.spacedBy(8.dp)
                                         ) {
                                             micButton(Modifier.fillMaxWidth())
                                             selfCheckButton(Modifier.fillMaxWidth())
@@ -574,7 +621,7 @@ fun PhonicsScreen(
                                     } else {
                                         Row(
                                             modifier = Modifier.fillMaxWidth(),
-                                            horizontalArrangement = Arrangement.spacedBy(10.dp)
+                                            horizontalArrangement = Arrangement.spacedBy(8.dp)
                                         ) {
                                             micButton(Modifier.weight(1f))
                                             selfCheckButton(Modifier.weight(1f))
@@ -588,15 +635,18 @@ fun PhonicsScreen(
                         ClayGlassCard(
                             fillColor = ClayGlassWhite,
                             lipColor = ClayCardLip,
-                            cornerRadius = 26.dp,
-                            lipHeight = 6.dp,
-                            contentPadding = PaddingValues(18.dp),
+                            cornerRadius = if (phoneLandscape) 22.dp else 26.dp,
+                            lipHeight = if (phoneLandscape) 4.dp else 6.dp,
+                            contentPadding = PaddingValues(
+                                horizontal = if (phoneLandscape) 14.dp else 18.dp,
+                                vertical = if (phoneLandscape) 10.dp else 18.dp
+                            ),
                             modifier = Modifier.fillMaxWidth()
                         ) {
                             Column(
                                 modifier = Modifier.fillMaxWidth(),
                                 horizontalAlignment = Alignment.CenterHorizontally,
-                                verticalArrangement = Arrangement.spacedBy(12.dp)
+                                verticalArrangement = Arrangement.spacedBy(if (phoneLandscape) 6.dp else 12.dp)
                             ) {
                                 ClayGlassPill(
                                     text = if (card.isEnglish) "Lafal Bahasa Inggris" else "Eja Suku Kata Indonesia",
@@ -610,8 +660,16 @@ fun PhonicsScreen(
                                     text = card.word,
                                     style = MaterialTheme.typography.displaySmall.copy(
                                         fontWeight = FontWeight.ExtraBold,
-                                        fontSize = if (tablet) 52.sp else 36.sp,
-                                        lineHeight = if (tablet) 60.sp else 44.sp
+                                        fontSize = when {
+                                            tablet -> 52.sp
+                                            phoneLandscape -> 30.sp
+                                            else -> 36.sp
+                                        },
+                                        lineHeight = when {
+                                            tablet -> 60.sp
+                                            phoneLandscape -> 36.sp
+                                            else -> 44.sp
+                                        }
                                     ),
                                     color = ClayCocoa,
                                     textAlign = TextAlign.Center
@@ -626,9 +684,9 @@ fun PhonicsScreen(
 
                                 Column(
                                     horizontalAlignment = Alignment.CenterHorizontally,
-                                    verticalArrangement = Arrangement.spacedBy(6.dp)
+                                    verticalArrangement = Arrangement.spacedBy(if (phoneLandscape) 4.dp else 6.dp)
                                 ) {
-                                    if (com.example.audio.IndonesianTtsSpeaker.VOICE_ENABLED) {
+                                    if (com.example.audio.IndonesianTtsSpeaker.VOICE_ENABLED && !phoneLandscape) {
                                         Text(
                                             text = "Ketuk setiap suku kata untuk mendengar:",
                                             style = MaterialTheme.typography.labelMedium,
@@ -637,7 +695,7 @@ fun PhonicsScreen(
                                     }
                                     FlowRow(
                                         horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally),
-                                        verticalArrangement = Arrangement.spacedBy(8.dp),
+                                        verticalArrangement = Arrangement.spacedBy(6.dp),
                                         modifier = Modifier.fillMaxWidth()
                                     ) {
                                         card.syllables.forEachIndexed { idx, syl ->
@@ -650,9 +708,12 @@ fun PhonicsScreen(
                                             ClayGlassCard(
                                                 fillColor = fill,
                                                 lipColor = lip,
-                                                cornerRadius = 18.dp,
-                                                lipHeight = 4.dp,
-                                                contentPadding = PaddingValues(horizontal = 16.dp, vertical = 12.dp),
+                                                cornerRadius = 16.dp,
+                                                lipHeight = 3.dp,
+                                                contentPadding = PaddingValues(
+                                                    horizontal = if (phoneLandscape) 14.dp else 16.dp,
+                                                    vertical = if (phoneLandscape) 8.dp else 12.dp
+                                                ),
                                                 onClick = { onSpeakSyllable(syl) },
                                                 modifier = Modifier
                                                     .widthIn(min = 52.dp)
@@ -686,8 +747,12 @@ fun PhonicsScreen(
                                             lipColor = ClaySunnyLip,
                                             textColor = ClayCocoa,
                                             leadingIcon = Icons.AutoMirrored.Rounded.VolumeUp,
-                                            height = if (tablet) 58.dp else 50.dp,
-                                            contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+                                            height = when {
+                                                tablet -> 58.dp
+                                                phoneLandscape -> 48.dp
+                                                else -> 50.dp
+                                            },
+                                            contentPadding = PaddingValues(horizontal = 10.dp, vertical = 8.dp),
                                             modifier = Modifier
                                                 .weight(1f)
                                                 .testTag("phonics_listen_normal")
@@ -699,8 +764,12 @@ fun PhonicsScreen(
                                             lipColor = ClaySunnyTintLip,
                                             textColor = ClayCocoa,
                                             leadingIcon = Icons.Rounded.SlowMotionVideo,
-                                            height = if (tablet) 58.dp else 50.dp,
-                                            contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+                                            height = when {
+                                                tablet -> 58.dp
+                                                phoneLandscape -> 48.dp
+                                                else -> 50.dp
+                                            },
+                                            contentPadding = PaddingValues(horizontal = 10.dp, vertical = 8.dp),
                                             modifier = Modifier
                                                 .weight(1f)
                                                 .testTag("phonics_listen_slow")
@@ -712,32 +781,32 @@ fun PhonicsScreen(
                             }
                         }
                     }
-                    if (layout == HahoLayout.TABLET_LANDSCAPE) {
-                        modeSwitcher()
+                    if (layout == HahoLayout.TABLET_LANDSCAPE || phoneLandscape) {
+                        if (!phoneLandscape) modeSwitcher(Modifier.fillMaxWidth())
                         Row(
                             modifier = Modifier
                                 .weight(1f)
                                 .fillMaxWidth(),
-                            horizontalArrangement = Arrangement.spacedBy(16.dp)
+                            horizontalArrangement = Arrangement.spacedBy(if (phoneLandscape) 12.dp else 16.dp)
                         ) {
                             Column(
                                 modifier = Modifier
                                     .weight(1f)
                                     .fillMaxHeight()
                                     .verticalScroll(rememberScrollState()),
-                                verticalArrangement = Arrangement.spacedBy(12.dp)
+                                verticalArrangement = Arrangement.spacedBy(if (phoneLandscape) 8.dp else 12.dp)
                             ) { wordTile(false) }
                             Column(
                                 modifier = Modifier
                                     .weight(1f)
                                     .fillMaxHeight(),
-                                verticalArrangement = Arrangement.spacedBy(12.dp)
+                                verticalArrangement = Arrangement.spacedBy(if (phoneLandscape) 8.dp else 12.dp)
                             ) {
                                 Column(
                                     modifier = Modifier
                                         .weight(1f)
                                         .verticalScroll(rememberScrollState()),
-                                    verticalArrangement = Arrangement.spacedBy(12.dp)
+                                    verticalArrangement = Arrangement.spacedBy(if (phoneLandscape) 8.dp else 12.dp)
                                 ) {
                                     meaningBox()
                                     practiceTile()
@@ -752,7 +821,7 @@ fun PhonicsScreen(
                                 .verticalScroll(rememberScrollState()),
                             verticalArrangement = Arrangement.spacedBy(12.dp)
                         ) {
-                            if (nextInline) modeSwitcher()
+                            if (nextInline) modeSwitcher(Modifier.fillMaxWidth())
                             wordTile(true)
                             practiceTile()
                         }

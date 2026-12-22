@@ -6,11 +6,13 @@ import androidx.compose.foundation.background
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -58,6 +60,7 @@ import com.example.ui.components.ClayGlassPill
 import com.example.ui.components.ClayGlassProgressBar
 import com.example.ui.components.HahoIconButton
 import com.example.ui.components.ScriptText
+import com.example.ui.components.isPhoneLandscape
 import com.example.ui.theme.ClayCardLip
 import com.example.ui.theme.ClayCocoa
 import com.example.ui.theme.ClayCocoaLip
@@ -108,7 +111,7 @@ fun FlashcardScreen(
     val currentCard = queue.firstOrNull()
     val isDone = currentCard == null
 
-    Box(
+    BoxWithConstraints(
         modifier = modifier
             .fillMaxSize()
             .background(ClayCreamCanvas)
@@ -116,12 +119,171 @@ fun FlashcardScreen(
             .testTag("flashcard_screen"),
         contentAlignment = Alignment.TopCenter
     ) {
+        val phoneLandscape = isPhoneLandscape(maxWidth, maxHeight)
+
+        val flipActions: @Composable (Boolean) -> Unit = { compact ->
+            val btnHeight = if (compact) 48.dp else 58.dp
+            if (!isFlipped) {
+                ClayGlassButton(
+                    text = "Balik Kartu",
+                    onClick = { isFlipped = true },
+                    fillColor = ClayCocoa,
+                    lipColor = ClayCocoaLip,
+                    textColor = SurfaceWhite,
+                    leadingIcon = Icons.Rounded.TouchApp,
+                    height = btnHeight,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .testTag("flashcard_flip_btn")
+                )
+            } else {
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(if (compact) 8.dp else 12.dp)
+                ) {
+                    ClayGlassButton(
+                        text = if (compact) "Ulangi" else "Ulangi Lagi",
+                        onClick = {
+                            val card = queue.removeAt(0)
+                            queue.add(card)
+                            isFlipped = false
+                        },
+                        fillColor = ClayCoralTint,
+                        lipColor = ClayCoralTintLip,
+                        textColor = ClayCocoa,
+                        leadingIcon = Icons.Rounded.Replay,
+                        height = btnHeight,
+                        contentPadding = PaddingValues(horizontal = if (compact) 8.dp else 16.dp, vertical = 8.dp),
+                        modifier = Modifier
+                            .weight(1f)
+                            .testTag("flashcard_retry_btn")
+                    )
+                    ClayGlassButton(
+                        text = if (compact) "Hafal!" else "Sudah Hafal!",
+                        onClick = {
+                            queue.removeAt(0)
+                            masteredCount++
+                            isFlipped = false
+                            if (queue.isEmpty() && !notifiedMastered) {
+                                notifiedMastered = true
+                                onDeckMastered(deck)
+                            }
+                        },
+                        fillColor = ClayMintGreen,
+                        lipColor = ClayMintLip,
+                        textColor = ClayCocoa,
+                        leadingIcon = Icons.Rounded.Check,
+                        height = btnHeight,
+                        contentPadding = PaddingValues(horizontal = if (compact) 8.dp else 16.dp, vertical = 8.dp),
+                        modifier = Modifier
+                            .weight(1f)
+                            .testTag("flashcard_mastered_btn")
+                    )
+                }
+            }
+        }
+
+        val flashcardBody: @Composable (Modifier, Boolean) -> Unit = { cardModifier, compact ->
+            val card = currentCard!!
+            ClayGlassCard(
+                fillColor = if (isFlipped) ClayMintTint else ClayGlassWhite,
+                lipColor = if (isFlipped) ClayMintTintLip else ClayCardLip,
+                cornerRadius = if (compact) 24.dp else 30.dp,
+                lipHeight = if (compact) 5.dp else 7.dp,
+                topBandColor = if (isFlipped) ClayMintGreen else ClaySkyBlue,
+                topBandHeight = if (compact) 12.dp else 16.dp,
+                contentPadding = PaddingValues(
+                    start = if (compact) 18.dp else 24.dp,
+                    end = if (compact) 18.dp else 24.dp,
+                    top = if (compact) 22.dp else 34.dp,
+                    bottom = if (compact) 16.dp else 28.dp
+                ),
+                onClick = { isFlipped = !isFlipped },
+                modifier = cardModifier.testTag("flashcard_card")
+            ) {
+                Column(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .heightIn(min = if (compact) 164.dp else 240.dp)
+                        .verticalScroll(rememberScrollState()),
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.spacedBy(if (compact) 10.dp else 16.dp, Alignment.CenterVertically)
+                ) {
+                    ClayGlassPill(
+                        text = if (isFlipped) "Jawaban & Arti" else deck.subtitle,
+                        fillColor = if (isFlipped) ClaySunnyTint else ClaySkyTint,
+                        lipColor = if (isFlipped) ClaySunnyTintLip else ClaySkyTintLip,
+                        textColor = ClayCocoa
+                    )
+
+                    if (!isFlipped) {
+                        ScriptText(
+                            text = card.front,
+                            style = (if (compact) MaterialTheme.typography.headlineMedium else MaterialTheme.typography.headlineLarge)
+                                .copy(fontWeight = FontWeight.ExtraBold),
+                            color = ClayCocoa
+                        )
+                        if (card.frontSub.isNotBlank()) {
+                            Text(
+                                text = card.frontSub,
+                                style = if (compact) MaterialTheme.typography.titleSmall else MaterialTheme.typography.titleMedium,
+                                color = InkMuted,
+                                textAlign = TextAlign.Center
+                            )
+                        }
+                        if (!compact) Spacer(Modifier.height(6.dp))
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(6.dp)
+                        ) {
+                            Icon(
+                                imageVector = Icons.Rounded.TouchApp,
+                                contentDescription = null,
+                                tint = InkMuted
+                            )
+                            Text(
+                                text = "Ketuk kartu untuk melihat jawaban",
+                                style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold),
+                                color = InkMuted
+                            )
+                        }
+                    } else {
+                        Text(
+                            text = card.back,
+                            style = (if (compact) MaterialTheme.typography.titleLarge else MaterialTheme.typography.headlineMedium)
+                                .copy(fontWeight = FontWeight.ExtraBold),
+                            color = ClayCocoa,
+                            textAlign = TextAlign.Center
+                        )
+                        if (card.backNote.isNotBlank()) {
+                            ClayGlassCard(
+                                fillColor = ClayGlassWhite,
+                                lipColor = ClayMintTintLip,
+                                cornerRadius = 16.dp,
+                                lipHeight = 3.dp,
+                                contentPadding = PaddingValues(if (compact) 10.dp else 14.dp),
+                                modifier = Modifier.fillMaxWidth()
+                            ) {
+                                Text(
+                                    text = card.backNote,
+                                    style = MaterialTheme.typography.bodyMedium,
+                                    color = ClayCocoa,
+                                    textAlign = TextAlign.Center,
+                                    modifier = Modifier.fillMaxWidth()
+                                )
+                            }
+                        }
+                    }
+                }
+            }
+        }
+
         Column(
             modifier = Modifier
-                .widthIn(max = 820.dp)
+                .widthIn(max = if (phoneLandscape) 960.dp else 820.dp)
                 .fillMaxSize()
-                .padding(horizontal = 16.dp, vertical = 14.dp),
-            verticalArrangement = Arrangement.spacedBy(12.dp)
+                .padding(horizontal = 16.dp, vertical = if (phoneLandscape) 6.dp else 14.dp),
+            verticalArrangement = Arrangement.spacedBy(if (phoneLandscape) 8.dp else 12.dp)
         ) {
             // Top bar
             Row(
@@ -137,7 +299,7 @@ fun FlashcardScreen(
                     iconTint = ClayCocoa,
                     modifier = Modifier.testTag("flashcard_back")
                 )
-                Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(5.dp)) {
+                Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(4.dp)) {
                     Row(
                         modifier = Modifier.fillMaxWidth(),
                         horizontalArrangement = Arrangement.SpaceBetween,
@@ -145,7 +307,8 @@ fun FlashcardScreen(
                     ) {
                         Text(
                             text = "Kartu Hafalan",
-                            style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
+                            style = (if (phoneLandscape) MaterialTheme.typography.titleMedium else MaterialTheme.typography.titleLarge)
+                                .copy(fontWeight = FontWeight.ExtraBold),
                             color = ClayCocoa,
                             maxLines = 1,
                             overflow = TextOverflow.Ellipsis
@@ -159,7 +322,7 @@ fun FlashcardScreen(
                     ClayGlassProgressBar(
                         progress = masteredCount.toFloat() / totalCards,
                         fillColor = ClayMintGreen,
-                        height = 12.dp,
+                        height = if (phoneLandscape) 10.dp else 12.dp,
                         modifier = Modifier.fillMaxWidth()
                     )
                 }
@@ -175,266 +338,193 @@ fun FlashcardScreen(
                 }
             }
 
-            // Deck selector pills (padded inside scroll container so bottom clay lips never clip!)
-            Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
-                Text(
-                    text = "Pilih Paket Kartu",
-                    style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
-                    color = InkMuted
-                )
+            if (phoneLandscape && !isDone) {
+                // Side-by-side phone landscape layout: deck selector + actions on left, full-height card on right
                 Row(
                     modifier = Modifier
-                        .fillMaxWidth()
-                        .horizontalScroll(rememberScrollState())
-                        .padding(horizontal = 2.dp, vertical = 4.dp),
-                    horizontalArrangement = Arrangement.spacedBy(10.dp)
-                ) {
-                    decks.forEachIndexed { idx, d ->
-                        val selected = idx == selectedDeckIdx
-                        ClayGlassCard(
-                            fillColor = if (selected) ClayCocoa else ClayGlassWhite,
-                            lipColor = if (selected) ClayCocoaLip else ClayCardLip,
-                            cornerRadius = 999.dp,
-                            lipHeight = 4.dp,
-                            contentPadding = PaddingValues(horizontal = 16.dp, vertical = 10.dp),
-                            onClick = { selectedDeckIdx = idx },
-                            modifier = Modifier
-                                .heightIn(min = HahoTokens.TouchTargetMin)
-                                .testTag("flashcard_deck_${d.id}")
-                        ) {
-                            Text(
-                                text = d.title,
-                                style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                                color = if (selected) SurfaceWhite else ClayCocoa,
-                                maxLines = 1
-                            )
-                        }
-                    }
-                }
-            }
-
-            if (isDone) {
-                Column(
-                    modifier = Modifier
                         .weight(1f)
-                        .fillMaxWidth()
-                        .verticalScroll(rememberScrollState()),
-                    horizontalAlignment = Alignment.CenterHorizontally,
-                    verticalArrangement = Arrangement.Center
+                        .fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(12.dp)
                 ) {
-                    ClayGlassCard(
-                        fillColor = ClayMintTint,
-                        lipColor = ClayMintTintLip,
-                        cornerRadius = 30.dp,
-                        lipHeight = 7.dp,
-                        contentPadding = PaddingValues(24.dp),
-                        modifier = Modifier.fillMaxWidth()
+                    Column(
+                        modifier = Modifier
+                            .weight(0.38f)
+                            .fillMaxHeight(),
+                        verticalArrangement = Arrangement.spacedBy(8.dp)
                     ) {
+                        Text(
+                            text = "Pilih Paket Kartu",
+                            style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
+                            color = InkMuted
+                        )
                         Column(
-                            horizontalAlignment = Alignment.CenterHorizontally,
-                            verticalArrangement = Arrangement.spacedBy(12.dp),
-                            modifier = Modifier.fillMaxWidth()
+                            modifier = Modifier
+                                .weight(1f)
+                                .fillMaxWidth()
+                                .verticalScroll(rememberScrollState()),
+                            verticalArrangement = Arrangement.spacedBy(6.dp)
                         ) {
-                            Image(
-                                painter = painterResource(id = R.drawable.clay_buddy_sedotan),
-                                contentDescription = null,
-                                contentScale = ContentScale.Fit,
-                                modifier = Modifier.size(92.dp)
-                            )
-                            Text(
-                                text = "Masyaallah, Semua Kartu Hafal!",
-                                style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
-                                color = ClayCocoa,
-                                textAlign = TextAlign.Center
-                            )
-                            Text(
-                                text = "Kamu baru saja menuntaskan $totalCards kartu pada paket ${deck.title}.",
-                                style = MaterialTheme.typography.bodyLarge,
-                                color = ClayCocoa.copy(alpha = 0.82f),
-                                textAlign = TextAlign.Center
-                            )
-                            Row(
-                                modifier = Modifier.fillMaxWidth(),
-                                horizontalArrangement = Arrangement.spacedBy(12.dp)
-                            ) {
-                                ClayGlassButton(
-                                    text = "Ulangi Paket",
-                                    onClick = {
-                                        queue.clear()
-                                        queue.addAll(deck.cards)
-                                        masteredCount = 0
-                                        isFlipped = false
-                                        notifiedMastered = false
-                                    },
-                                    fillColor = ClaySunnyTint,
-                                    lipColor = ClaySunnyTintLip,
-                                    textColor = ClayCocoa,
-                                    leadingIcon = Icons.Rounded.Refresh,
-                                    modifier = Modifier.weight(1f)
-                                )
-                                ClayGlassButton(
-                                    text = "Kembali ke Beranda",
-                                    onClick = onExit,
-                                    fillColor = ClayCocoa,
-                                    lipColor = ClayCocoaLip,
-                                    textColor = SurfaceWhite,
-                                    leadingIcon = Icons.Rounded.Home,
-                                    modifier = Modifier.weight(1f)
-                                )
+                            decks.forEachIndexed { idx, d ->
+                                val selected = idx == selectedDeckIdx
+                                ClayGlassCard(
+                                    fillColor = if (selected) ClayCocoa else ClayGlassWhite,
+                                    lipColor = if (selected) ClayCocoaLip else ClayCardLip,
+                                    cornerRadius = 18.dp,
+                                    lipHeight = 3.dp,
+                                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+                                    onClick = { selectedDeckIdx = idx },
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .heightIn(min = HahoTokens.TouchTargetMin)
+                                        .testTag("flashcard_deck_${d.id}")
+                                ) {
+                                    Text(
+                                        text = d.title,
+                                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                                        color = if (selected) SurfaceWhite else ClayCocoa,
+                                        maxLines = 1,
+                                        overflow = TextOverflow.Ellipsis
+                                    )
+                                }
                             }
                         }
+                        flipActions(true)
+                    }
+
+                    Box(
+                        modifier = Modifier
+                            .weight(0.62f)
+                            .fillMaxHeight(),
+                        contentAlignment = Alignment.Center
+                    ) {
+                        flashcardBody(Modifier.fillMaxSize(), true)
                     }
                 }
             } else {
-                Box(
-                    modifier = Modifier
-                        .weight(1f)
-                        .fillMaxWidth()
-                        .padding(vertical = 6.dp),
-                    contentAlignment = Alignment.Center
-                ) {
-                    ClayGlassCard(
-                        fillColor = if (isFlipped) ClayMintTint else ClayGlassWhite,
-                        lipColor = if (isFlipped) ClayMintTintLip else ClayCardLip,
-                        cornerRadius = 30.dp,
-                        lipHeight = 7.dp,
-                        topBandColor = if (isFlipped) ClayMintGreen else ClaySkyBlue,
-                        topBandHeight = 16.dp,
-                        contentPadding = PaddingValues(start = 24.dp, end = 24.dp, top = 34.dp, bottom = 28.dp),
-                        onClick = { isFlipped = !isFlipped },
+                // Deck selector pills (padded inside scroll container so bottom clay lips never clip!)
+                Column(verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                    Text(
+                        text = "Pilih Paket Kartu",
+                        style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
+                        color = InkMuted
+                    )
+                    Row(
                         modifier = Modifier
                             .fillMaxWidth()
-                            .testTag("flashcard_card")
+                            .horizontalScroll(rememberScrollState())
+                            .padding(horizontal = 2.dp, vertical = 4.dp),
+                        horizontalArrangement = Arrangement.spacedBy(10.dp)
                     ) {
-                        Column(
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .heightIn(min = 240.dp),
-                            horizontalAlignment = Alignment.CenterHorizontally,
-                            verticalArrangement = Arrangement.spacedBy(16.dp, Alignment.CenterVertically)
-                        ) {
-                            ClayGlassPill(
-                                text = if (isFlipped) "Jawaban & Arti" else deck.subtitle,
-                                fillColor = if (isFlipped) ClaySunnyTint else ClaySkyTint,
-                                lipColor = if (isFlipped) ClaySunnyTintLip else ClaySkyTintLip,
-                                textColor = ClayCocoa
-                            )
-
-                            if (!isFlipped) {
-                                ScriptText(
-                                    text = currentCard.front,
-                                    style = MaterialTheme.typography.headlineLarge.copy(fontWeight = FontWeight.ExtraBold),
-                                    color = ClayCocoa
-                                )
-                                if (currentCard.frontSub.isNotBlank()) {
-                                    Text(
-                                        text = currentCard.frontSub,
-                                        style = MaterialTheme.typography.titleMedium,
-                                        color = InkMuted,
-                                        textAlign = TextAlign.Center
-                                    )
-                                }
-                                Spacer(Modifier.height(6.dp))
-                                Row(
-                                    verticalAlignment = Alignment.CenterVertically,
-                                    horizontalArrangement = Arrangement.spacedBy(6.dp)
-                                ) {
-                                    Icon(
-                                        imageVector = Icons.Rounded.TouchApp,
-                                        contentDescription = null,
-                                        tint = InkMuted
-                                    )
-                                    Text(
-                                        text = "Ketuk kartu untuk melihat jawaban",
-                                        style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.SemiBold),
-                                        color = InkMuted
-                                    )
-                                }
-                            } else {
+                        decks.forEachIndexed { idx, d ->
+                            val selected = idx == selectedDeckIdx
+                            ClayGlassCard(
+                                fillColor = if (selected) ClayCocoa else ClayGlassWhite,
+                                lipColor = if (selected) ClayCocoaLip else ClayCardLip,
+                                cornerRadius = 999.dp,
+                                lipHeight = 4.dp,
+                                contentPadding = PaddingValues(horizontal = 16.dp, vertical = 10.dp),
+                                onClick = { selectedDeckIdx = idx },
+                                modifier = Modifier
+                                    .heightIn(min = HahoTokens.TouchTargetMin)
+                                    .testTag("flashcard_deck_${d.id}")
+                            ) {
                                 Text(
-                                    text = currentCard.back,
-                                    style = MaterialTheme.typography.headlineMedium.copy(fontWeight = FontWeight.ExtraBold),
-                                    color = ClayCocoa,
-                                    textAlign = TextAlign.Center
+                                    text = d.title,
+                                    style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                                    color = if (selected) SurfaceWhite else ClayCocoa,
+                                    maxLines = 1
                                 )
-                                if (currentCard.backNote.isNotBlank()) {
-                                    ClayGlassCard(
-                                        fillColor = ClayGlassWhite,
-                                        lipColor = ClayMintTintLip,
-                                        cornerRadius = 18.dp,
-                                        lipHeight = 3.dp,
-                                        contentPadding = PaddingValues(14.dp),
-                                        modifier = Modifier.fillMaxWidth()
-                                    ) {
-                                        Text(
-                                            text = currentCard.backNote,
-                                            style = MaterialTheme.typography.bodyMedium,
-                                            color = ClayCocoa,
-                                            textAlign = TextAlign.Center,
-                                            modifier = Modifier.fillMaxWidth()
-                                        )
-                                    }
-                                }
                             }
                         }
                     }
                 }
 
-                if (!isFlipped) {
-                    ClayGlassButton(
-                        text = "Balik Kartu",
-                        onClick = { isFlipped = true },
-                        fillColor = ClayCocoa,
-                        lipColor = ClayCocoaLip,
-                        textColor = SurfaceWhite,
-                        leadingIcon = Icons.Rounded.TouchApp,
-                        height = 58.dp,
+                if (isDone) {
+                    Column(
                         modifier = Modifier
+                            .weight(1f)
                             .fillMaxWidth()
-                            .testTag("flashcard_flip_btn")
-                    )
-                } else {
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.spacedBy(12.dp)
+                            .verticalScroll(rememberScrollState()),
+                        horizontalAlignment = Alignment.CenterHorizontally,
+                        verticalArrangement = Arrangement.Center
                     ) {
-                        ClayGlassButton(
-                            text = "Ulangi Lagi",
-                            onClick = {
-                                val card = queue.removeAt(0)
-                                queue.add(card)
-                                isFlipped = false
-                            },
-                            fillColor = ClayCoralTint,
-                            lipColor = ClayCoralTintLip,
-                            textColor = ClayCocoa,
-                            leadingIcon = Icons.Rounded.Replay,
-                            height = 58.dp,
-                            modifier = Modifier
-                                .weight(1f)
-                                .testTag("flashcard_retry_btn")
-                        )
-                        ClayGlassButton(
-                            text = "Sudah Hafal!",
-                            onClick = {
-                                queue.removeAt(0)
-                                masteredCount++
-                                isFlipped = false
-                                if (queue.isEmpty() && !notifiedMastered) {
-                                    notifiedMastered = true
-                                    onDeckMastered(deck)
+                        ClayGlassCard(
+                            fillColor = ClayMintTint,
+                            lipColor = ClayMintTintLip,
+                            cornerRadius = 30.dp,
+                            lipHeight = 7.dp,
+                            contentPadding = PaddingValues(if (phoneLandscape) 16.dp else 24.dp),
+                            modifier = Modifier.fillMaxWidth()
+                        ) {
+                            Column(
+                                horizontalAlignment = Alignment.CenterHorizontally,
+                                verticalArrangement = Arrangement.spacedBy(if (phoneLandscape) 8.dp else 12.dp),
+                                modifier = Modifier.fillMaxWidth()
+                            ) {
+                                Image(
+                                    painter = painterResource(id = R.drawable.clay_buddy_sedotan),
+                                    contentDescription = null,
+                                    contentScale = ContentScale.Fit,
+                                    modifier = Modifier.size(if (phoneLandscape) 64.dp else 92.dp)
+                                )
+                                Text(
+                                    text = "Masyaallah, Semua Kartu Hafal!",
+                                    style = MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold),
+                                    color = ClayCocoa,
+                                    textAlign = TextAlign.Center
+                                )
+                                Text(
+                                    text = "Kamu baru saja menuntaskan $totalCards kartu pada paket ${deck.title}.",
+                                    style = MaterialTheme.typography.bodyLarge,
+                                    color = ClayCocoa.copy(alpha = 0.82f),
+                                    textAlign = TextAlign.Center
+                                )
+                                Row(
+                                    modifier = Modifier.fillMaxWidth(),
+                                    horizontalArrangement = Arrangement.spacedBy(12.dp)
+                                ) {
+                                    ClayGlassButton(
+                                        text = "Ulangi Paket",
+                                        onClick = {
+                                            queue.clear()
+                                            queue.addAll(deck.cards)
+                                            masteredCount = 0
+                                            isFlipped = false
+                                            notifiedMastered = false
+                                        },
+                                        fillColor = ClaySunnyTint,
+                                        lipColor = ClaySunnyTintLip,
+                                        textColor = ClayCocoa,
+                                        leadingIcon = Icons.Rounded.Refresh,
+                                        height = if (phoneLandscape) 48.dp else 54.dp,
+                                        modifier = Modifier.weight(1f)
+                                    )
+                                    ClayGlassButton(
+                                        text = "Kembali ke Beranda",
+                                        onClick = onExit,
+                                        fillColor = ClayCocoa,
+                                        lipColor = ClayCocoaLip,
+                                        textColor = SurfaceWhite,
+                                        leadingIcon = Icons.Rounded.Home,
+                                        height = if (phoneLandscape) 48.dp else 54.dp,
+                                        modifier = Modifier.weight(1f)
+                                    )
                                 }
-                            },
-                            fillColor = ClayMintGreen,
-                            lipColor = ClayMintLip,
-                            textColor = ClayCocoa,
-                            leadingIcon = Icons.Rounded.Check,
-                            height = 58.dp,
-                            modifier = Modifier
-                                .weight(1f)
-                                .testTag("flashcard_mastered_btn")
-                        )
+                            }
+                        }
                     }
+                } else {
+                    Box(
+                        modifier = Modifier
+                            .weight(1f)
+                            .fillMaxWidth()
+                            .padding(vertical = 6.dp),
+                        contentAlignment = Alignment.Center
+                    ) {
+                        flashcardBody(Modifier.fillMaxWidth(), false)
+                    }
+
+                    flipActions(false)
                 }
             }
         }

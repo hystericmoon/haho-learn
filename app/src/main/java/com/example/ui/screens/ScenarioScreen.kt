@@ -56,6 +56,7 @@ import com.example.ui.components.ClayGlassPill
 import com.example.ui.components.ClayGlassProgressBar
 import com.example.ui.components.HahoIconButton
 import com.example.ui.components.StorySceneBanner
+import com.example.ui.components.isPhoneLandscape
 import com.example.ui.theme.ClayCardLip
 import com.example.ui.theme.ClayCocoa
 import com.example.ui.theme.ClayCoralTint
@@ -118,13 +119,17 @@ fun ScenarioScreen(
             .windowInsetsPadding(WindowInsets.safeDrawing)
     ) {
         val isCompactHeader = maxWidth < 600.dp
-        val isWide = maxWidth >= 680.dp
+        val phoneLandscape = isPhoneLandscape(maxWidth, maxHeight)
+        val isWide = maxWidth >= 680.dp || phoneLandscape
 
         Column(
             modifier = Modifier
                 .fillMaxSize()
-                .padding(horizontal = if (isCompactHeader) 14.dp else 18.dp, vertical = 14.dp),
-            verticalArrangement = Arrangement.spacedBy(14.dp)
+                .padding(
+                    horizontal = if (isCompactHeader) 14.dp else 18.dp,
+                    vertical = if (phoneLandscape) 6.dp else 14.dp
+                ),
+            verticalArrangement = Arrangement.spacedBy(if (phoneLandscape) 8.dp else 14.dp)
         ) {
             // Header
             if (isCompactHeader) {
@@ -274,11 +279,12 @@ fun ScenarioScreen(
                 if (isWide) {
                     Row(
                         modifier = Modifier.fillMaxSize(),
-                        horizontalArrangement = Arrangement.spacedBy(18.dp)
+                        horizontalArrangement = Arrangement.spacedBy(if (phoneLandscape) 12.dp else 18.dp)
                     ) {
                         ScenarioStoryPane(
                             step = step,
                             cpRef = lesson.cpRef,
+                            compactLandscape = phoneLandscape,
                             modifier = Modifier
                                 .weight(0.50f)
                                 .verticalScroll(rememberScrollState())
@@ -287,6 +293,7 @@ fun ScenarioScreen(
                             step = step,
                             selectedChoice = state.selectedChoice,
                             onSelectChoice = onSelectChoice,
+                            compactLandscape = phoneLandscape,
                             modifier = Modifier
                                 .weight(0.50f)
                                 .verticalScroll(rememberScrollState())
@@ -389,21 +396,22 @@ fun ScenarioScreen(
 private fun ScenarioStoryPane(
     step: ScenarioStep,
     @Suppress("UNUSED_PARAMETER") cpRef: String,
+    compactLandscape: Boolean = false,
     modifier: Modifier = Modifier
 ) {
     ClayGlassCard(
         fillColor = ClayGlassWhite,
         lipColor = ClayCardLip,
-        cornerRadius = 26.dp,
-        lipHeight = 5.dp,
-        contentPadding = PaddingValues(18.dp),
+        cornerRadius = if (compactLandscape) 22.dp else 26.dp,
+        lipHeight = if (compactLandscape) 4.dp else 5.dp,
+        contentPadding = PaddingValues(if (compactLandscape) 12.dp else 18.dp),
         modifier = modifier
     ) {
-        Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+        Column(verticalArrangement = Arrangement.spacedBy(if (compactLandscape) 8.dp else 12.dp)) {
             StorySceneBanner(
                 scene = step.scene,
                 characters = step.characters,
-                height = 148.dp
+                height = if (compactLandscape) 92.dp else 148.dp
             )
 
             FlowRow(
@@ -434,23 +442,25 @@ private fun ScenarioInteractionPane(
     step: ScenarioStep,
     selectedChoice: ScenarioChoice?,
     onSelectChoice: (ScenarioChoice) -> Unit,
+    compactLandscape: Boolean = false,
     modifier: Modifier = Modifier
 ) {
     Column(
         modifier = modifier,
-        verticalArrangement = Arrangement.spacedBy(12.dp)
+        verticalArrangement = Arrangement.spacedBy(if (compactLandscape) 8.dp else 12.dp)
     ) {
         ClayGlassCard(
             fillColor = ClaySunnyTint,
             lipColor = ClaySunnyTintLip,
-            cornerRadius = 22.dp,
+            cornerRadius = if (compactLandscape) 18.dp else 22.dp,
             lipHeight = 4.dp,
-            contentPadding = PaddingValues(16.dp),
+            contentPadding = PaddingValues(if (compactLandscape) 12.dp else 16.dp),
             modifier = Modifier.fillMaxWidth()
         ) {
             Text(
                 text = step.question,
-                style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
+                style = (if (compactLandscape) MaterialTheme.typography.titleMedium else MaterialTheme.typography.titleLarge)
+                    .copy(fontWeight = FontWeight.ExtraBold),
                 color = ClayCocoa
             )
         }
@@ -466,9 +476,9 @@ private fun ScenarioInteractionPane(
                 ClayGlassCard(
                     fillColor = ClayGlassWhite,
                     lipColor = ClayCardLip,
-                    cornerRadius = 22.dp,
+                    cornerRadius = if (compactLandscape) 18.dp else 22.dp,
                     lipHeight = 4.dp,
-                    contentPadding = PaddingValues(16.dp),
+                    contentPadding = PaddingValues(if (compactLandscape) 12.dp else 16.dp),
                     onClick = { onSelectChoice(choice) },
                     modifier = Modifier
                         .fillMaxWidth()

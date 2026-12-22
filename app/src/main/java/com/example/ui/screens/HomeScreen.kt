@@ -89,6 +89,7 @@ import com.example.ui.components.HahoTabletTypography
 import com.example.ui.components.PaperBuddy
 import com.example.ui.components.clayGlassSurface
 import com.example.ui.components.hahoLayout
+import com.example.ui.components.isPhoneLandscape
 import com.example.ui.theme.AquaPrimary
 import com.example.ui.theme.BunkyTangerine
 import com.example.ui.theme.ChartreuseLime
@@ -250,6 +251,7 @@ fun HomeScreen(
             .background(ClayCreamCanvas)
     ) {
         val windowLayout = hahoLayout(maxWidth, maxHeight)
+        val phoneLandscape = isPhoneLandscape(maxWidth, maxHeight)
         val isTabletLandscape = maxWidth >= 720.dp && windowLayout != HahoLayout.TABLET_PORTRAIT
         val compactTopBar = maxWidth < 460.dp
         val shortScreen = maxHeight < 480.dp
@@ -298,6 +300,7 @@ fun HomeScreen(
                                     TodayRoom(
                                         state = state,
                                         isWide = isTabletLandscape,
+                                        isPhoneLandscape = phoneLandscape,
                                         unlockedStickerCount = unlockedStickers.size,
                                         onStartDailyMission = onStartDailyMission,
                                         onStartMistakeReview = onStartMistakeReview,
@@ -318,6 +321,7 @@ fun HomeScreen(
                                         state = state,
                                         availableSubjects = availableSubjects,
                                         isWide = isTabletLandscape,
+                                        isPhoneLandscape = phoneLandscape,
                                         onOpenSubject = { subj ->
                                             onSelectSubject(subj)
                                             updateHomeNav(SchoolbagRoom.SUBJECTS, true, false)
@@ -343,7 +347,7 @@ fun HomeScreen(
                                             onStartTopic = onStartTopic,
                                             modifier = Modifier
                                                 .weight(1f)
-                                                .padding(horizontal = if (isTabletLandscape) 24.dp else 14.dp)
+                                                .padding(horizontal = if (isTabletLandscape && !phoneLandscape) 24.dp else 14.dp)
                                         )
                                     }
                                 }
@@ -352,6 +356,7 @@ fun HomeScreen(
                             SchoolbagRoom.STUDIO -> {
                                 StudioRoom(
                                     isWide = isTabletLandscape,
+                                    isPhoneLandscape = phoneLandscape,
                                     onOpenFlashcards = onOpenFlashcards,
                                     onOpenTracing = onOpenTracing,
                                     onOpenVoiceStudio = onOpenSpeaking,
@@ -365,6 +370,7 @@ fun HomeScreen(
                                     unlockedStickers = unlockedStickers.toSet(),
                                     decodeStrokes = decodeStrokes,
                                     isWide = isTabletLandscape,
+                                    isPhoneLandscape = phoneLandscape,
                                     onOpenScrapbook = onOpenScrapbook,
                                     onGoToSeniRupa = {
                                         onSelectSubject(SubjectKey.SENI)
