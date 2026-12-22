@@ -1,15 +1,17 @@
 # Progress
 
-Last updated: 2026-12-21
+Last updated: 2026-12-22
 
 ## Next up
-1. Monitor **GitHub Actions `v1.22 (build 24)`** release build & update real phones/tablets via in-app update (keep app installed — do NOT uninstall!).
-2. Run `higgs_v10_todo.json` (`17,385` clips) on Colab **L4/A100/G4** (foreground, **never T4**) using our 4 saved Male anchors + patched `scripts/voice/higgs_colab.py` → publish **`voice-pack` v10** (`325.61` units left).
+1. Update real phones/tablets to **`v1.22 (build 24)`** via in-app update (`v1.22` GitHub Release is **Latest**; keep app installed — do NOT uninstall!), then download the new **`voice-pack` v10** update inside the app (`+207.3 MB` delta for `v9` devices → **`28,057 / 28,060` = `99.99%`** of all voice clips live!).
+2. *(Optional)* Handle the last **`3` ultra-long multi-paragraph stories** that exceeded Higgs v3 single-shot length (`6df852cb71e9e666` ID daur air, `927feeba4cd84c62` EN Yogyakarta, `b62aa516a894e40c` EN beach clean-up) — split into paragraphs or generate via Gemini TTS if desired.
 
 First prompt to type:
-> Read PROGRESS.md and docs/progress.md. Check Colab L4 availability for voice-pack v10 and run it in foreground once a slot opens.
+> Read PROGRESS.md and docs/progress.md. Check v1.22 + voice-pack v10 on real devices, or split/generate the last 3 long stories.
 
 ## History
+- 2026-12-22: Published **`voice-pack` v10** to GitHub Releases (`hystericmoon/haho-learn`, **`v1.22` stays Latest**): generated **`17,382 / 17,385` (`99.98%`)** remaining all-male Higgs Audio v3 clips (`id`, `en`, `ar`, `ja`) on Colab L4 using crash-proof Google Drive auto-backup (`haho_v10_l4.ipynb`, resumed cleanly from `10,797` clips / `batch-0054.zip` after Mac sleep, finished in **`8.12` compute units** → **`303.84` left**, L4 auto-stopped with `0` active sessions). Verified all `23` packs (`voice-001..009.zip` untouched matching live v9; added `voice-010..023.zip`, **`207.3 MB`** delta; total **`326.2 MB`**, **`28,057 / 28,060` = `99.99%`** covered, `0` corrupt, `0` overlap, SHA-256 verified). Uploaded `voice-010..023.zip` before `voice-index.json` (v10) so devices never saw a partial index. Only `3` ultra-long multi-paragraph stories skipped (`dur_per_char` guard). Backup saved in `My Drive/haho_v10/higgs_v10_bundle.tar` + `build/voice/higgs_v10/`.
+- 2026-12-21: Found Colab CLI (`0.8.1`) hits HTTP 503 for `L4` (both legacy and `--public-api`; `shape=hm` returns 400), while Colab **browser UI connects to `L4 High-RAM` in ~17s** (`2.73/hr`, `53 GB RAM`, `22.5 GB VRAM`; disconnected cleanly, `325.61` units safe). Built crash-proof browser notebook [haho_v10_l4.ipynb](file:///Users/hosnirachmani/Documents/Antigravity/haho-learn/scripts/voice/haho_v10_l4.ipynb) (T4 guard, 30s Drive zip sync + auto-resume, auto-stop L4 when done) + [haho_v10_inputs.zip](file:///Users/hosnirachmani/Documents/Antigravity/haho-learn/build/voice/haho_v10_inputs.zip) (`1.37 MB`, 8 files).
 - 2026-12-21: Released **v1.22 (build 24)** to `content-growth` & `main`: locked-in **Y2 + `H` launcher icon** (sky-blue & cream backpack with bold `H`, crayon, paper plane & star on glowing sunny-yellow gradient across adaptive + all 5 legacy mipmaps), last **5/5 crisp `512×512` clay icons** (`mengaji`, `flashcards`, `tracing`, `speaking`, `coplay`, `110.9 KB` total, zero halo on cream + navy), and **Soft Clay & Squish SFX** (`7.7 KB`, 7 Opus `.ogg` files, `ClaySoundEffects.kt`, auto-ducks during speech, toggle in *Area Orang Tua → Pengaturan*). Verified: `periksa_bahasa.py` (0 findings / 60 files + 368 content), `:app:testDebugUnitTest` PASS, `:app:assembleDebug` PASS.
 - 2026-12-21: Tested Colab GPUs for **`voice-pack` v10**: `L4`, `A100`, and `G4` returned HTTP 503 (out of capacity, 16:46–17:06 WIB). **T4 (`1.32 units/hr`) is incompatible with Higgs v3** (patched `TRITON_ATTN` loaded cleanly, but `float16` fallback failed QA `20/20` with `head_cutoff 100%`; stopped immediately, `0.21` units spent). `0` active sessions, **`326.44` units left**.
 - 2026-12-21: Ran daily Gemini TTS voice batches (+279 clips across 12 successful batches: 5 Flash + 7 Flash-Lite; 9 failed splits + 9 retry items re-batched into 111 new batches). Total: **8,061 / 28,060 clips done** (`1,002` open batches left, `0` stuck, `93.79 MB`).
