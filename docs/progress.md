@@ -1,6 +1,6 @@
 # Progress
 
-Last updated: 2026-12-21
+Last updated: 2026-12-22
 
 ## Next up
 1. Monitor **GitHub Actions `v1.22 (build 24)`** release build & update real phones/tablets via in-app update (keep app installed — do NOT uninstall!).
@@ -10,6 +10,7 @@ First prompt to type:
 > Read PROGRESS.md and docs/progress.md. Check Colab L4 availability for voice-pack v10 and run it in foreground once a slot opens.
 
 ## History
+- 2026-12-22: Upgraded **phone horizontal (landscape)** layouts across the entire app using a dedicated `isPhoneLandscape(maxWidth, maxHeight)` breakpoint (`WindowLayout.kt`, separating wide-but-short phones from tall tablets): side-by-side Login (`AuthScreen.kt`) and Onboarding/Grade Picker (`GradePickerScreen.kt`), merged 1-row `Hari Ini` switcher + compact 4-column `Pelajaran` / `Studio` / side-by-side `Karyaku` (`HomeScreen.kt`, `SchoolbagHome.kt`), 2×2 short MCQ grids + compact unclipped numpad (`PracticeScreen.kt`, `ReadingScreen.kt`), pinned compact `Garis ✓` / `Hapus` + tighter `ToolTray` (`CreateReflectScreen.kt`), merged 1-row switcher + 2-column split in `PhonicsScreen.kt`, `SpeakingPracticeScreen.kt`, `FlashcardScreen.kt`, `TracingScreen.kt`, `CoPlayScreen.kt`, plus tighter phone-landscape density in `MengajiScreen.kt` & `ScenarioScreen.kt`. Verified: `periksa_bahasa.py` (0 findings / 60 files + 368 content), `:app:testDebugUnitTest` PASS, `compile_applet` PASS, and visually inspected post-fix `phone-land` PNG renders (`0` UI findings on Grade Picker, Home, Practice, Reading, Scenario, Create/Reflect, Phonics, and Parent screens).
 - 2026-12-21: Released **v1.22 (build 24)** to `content-growth` & `main`: locked-in **Y2 + `H` launcher icon** (sky-blue & cream backpack with bold `H`, crayon, paper plane & star on glowing sunny-yellow gradient across adaptive + all 5 legacy mipmaps), last **5/5 crisp `512×512` clay icons** (`mengaji`, `flashcards`, `tracing`, `speaking`, `coplay`, `110.9 KB` total, zero halo on cream + navy), and **Soft Clay & Squish SFX** (`7.7 KB`, 7 Opus `.ogg` files, `ClaySoundEffects.kt`, auto-ducks during speech, toggle in *Area Orang Tua → Pengaturan*). Verified: `periksa_bahasa.py` (0 findings / 60 files + 368 content), `:app:testDebugUnitTest` PASS, `:app:assembleDebug` PASS.
 - 2026-12-21: Tested Colab GPUs for **`voice-pack` v10**: `L4`, `A100`, and `G4` returned HTTP 503 (out of capacity, 16:46–17:06 WIB). **T4 (`1.32 units/hr`) is incompatible with Higgs v3** (patched `TRITON_ATTN` loaded cleanly, but `float16` fallback failed QA `20/20` with `head_cutoff 100%`; stopped immediately, `0.21` units spent). `0` active sessions, **`326.44` units left**.
 - 2026-12-21: Ran daily Gemini TTS voice batches (+279 clips across 12 successful batches: 5 Flash + 7 Flash-Lite; 9 failed splits + 9 retry items re-batched into 111 new batches). Total: **8,061 / 28,060 clips done** (`1,002` open batches left, `0` stuck, `93.79 MB`).

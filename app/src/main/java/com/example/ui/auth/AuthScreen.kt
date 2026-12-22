@@ -57,6 +57,7 @@ import androidx.credentials.GetCredentialRequest
 import androidx.credentials.exceptions.GetCredentialCancellationException
 import com.example.R
 import com.example.ui.components.ClayGlassButton
+import com.example.ui.components.isPhoneLandscape
 import com.example.ui.theme.AquaSeafoam
 import com.example.ui.theme.BlushPeach
 import com.example.ui.theme.ClayCardLip
@@ -306,6 +307,7 @@ fun AuthScreen(
             .background(AquaSeafoam)
     ) {
         val isWide = maxWidth >= 600.dp
+        val phoneLandscape = isPhoneLandscape(maxWidth, maxHeight)
 
         // Full-bleed 100%-inanimate Prespa/Bunky sunlit aqua shoreline world
         Image(
@@ -315,140 +317,194 @@ fun AuthScreen(
             modifier = Modifier.fillMaxSize()
         )
 
-        Column(
-            modifier = Modifier
-                .fillMaxSize()
-                .windowInsetsPadding(WindowInsets.safeDrawing)
-                .padding(horizontal = if (isWide) 28.dp else 24.dp, vertical = 14.dp),
-            horizontalAlignment = Alignment.CenterHorizontally
-        ) {
-            // Centered open-sky hero with the 3D Clay Haho Learn logo + bouncy buttons floating directly over the world
-            Column(
-                modifier = Modifier
-                    .weight(1f)
-                    .widthIn(max = 396.dp)
-                    .fillMaxWidth()
-                    .verticalScroll(rememberScrollState()),
-                horizontalAlignment = Alignment.CenterHorizontally,
-                verticalArrangement = Arrangement.Center
-            ) {
-                Image(
-                    painter = painterResource(id = R.drawable.clay_haho_logo),
-                    contentDescription = "Haho Learn",
-                    contentScale = ContentScale.Fit,
+        val actionButtons: @Composable () -> Unit = {
+            if (!errorMessage.isNullOrBlank()) {
+                Box(
                     modifier = Modifier
-                        .widthIn(max = if (isWide) 272.dp else 228.dp)
                         .fillMaxWidth()
-                        .heightIn(max = if (isWide) 146.dp else 122.dp)
-                )
-
-                Spacer(modifier = Modifier.height(6.dp))
-
-                Text(
-                    text = "Belajar seru setiap hari",
-                    style = MaterialTheme.typography.titleMedium.copy(
-                        fontSize = if (isWide) 18.sp else 16.sp,
-                        fontWeight = FontWeight.Bold
-                    ),
-                    color = ClayCocoa,
-                    textAlign = TextAlign.Center
-                )
-
-                if (!errorMessage.isNullOrBlank()) {
-                    Spacer(modifier = Modifier.height(14.dp))
-                    Box(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .background(BlushPeach, RoundedCornerShape(16.dp))
-                            .border(1.5.dp, ClayCoralLip, RoundedCornerShape(16.dp))
-                            .padding(horizontal = 14.dp, vertical = 10.dp)
-                    ) {
-                        Text(
-                            text = errorMessage.orEmpty(),
-                            style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.Bold),
-                            color = ClayCocoa,
-                            textAlign = TextAlign.Center,
-                            modifier = Modifier.fillMaxWidth()
-                        )
-                    }
-                }
-
-                Spacer(modifier = Modifier.height(if (isWide) 24.dp else 20.dp))
-
-                if (isSigningIn || isCheckingSilent) {
-                    Row(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .heightIn(min = 56.dp)
-                            .background(ClayCoralPink, CircleShape)
-                            .border(2.dp, ClayCoralLip, CircleShape)
-                            .padding(horizontal = 20.dp, vertical = 14.dp)
-                            .testTag("google_sign_in_button"),
-                        horizontalArrangement = Arrangement.Center,
-                        verticalAlignment = Alignment.CenterVertically
-                    ) {
-                        CircularProgressIndicator(
-                            modifier = Modifier.size(20.dp),
-                            color = SurfaceWhite,
-                            strokeWidth = 2.5.dp
-                        )
-                        Text(
-                            text = if (isCheckingSilent) "  Memeriksa akun..." else "  Menghubungkan...",
-                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                            color = SurfaceWhite
-                        )
-                    }
-                } else {
-                    ClayGlassButton(
-                        text = "Masuk dengan Google",
-                        onClick = {
-                            errorMessage = null
-                            isSigningIn = true
-                            onGoogleSignInClicked(
-                                context = context,
-                                credentialManager = credentialManager,
-                                onAuthSuccess = {
-                                    isSigningIn = false
-                                    onAuthSuccess()
-                                },
-                                onAuthError = { msg ->
-                                    isSigningIn = false
-                                    errorMessage = msg
-                                },
-                                scope = scope,
-                                onAuthCancelled = {
-                                    isSigningIn = false
-                                }
-                            )
-                        },
-                        fillColor = ClayCoralPink,
-                        lipColor = ClayCoralLip,
-                        textColor = SurfaceWhite,
-                        leadingIcon = Icons.Rounded.CloudDone,
-                        height = 56.dp,
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .testTag("google_sign_in_button")
+                        .background(BlushPeach, RoundedCornerShape(16.dp))
+                        .border(1.5.dp, ClayCoralLip, RoundedCornerShape(16.dp))
+                        .padding(horizontal = 14.dp, vertical = 10.dp)
+                ) {
+                    Text(
+                        text = errorMessage.orEmpty(),
+                        style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.Bold),
+                        color = ClayCocoa,
+                        textAlign = TextAlign.Center,
+                        modifier = Modifier.fillMaxWidth()
                     )
                 }
+                Spacer(modifier = Modifier.height(10.dp))
+            }
 
-                Spacer(modifier = Modifier.height(12.dp))
-
-                ClayGlassButton(
-                    text = if (showBackToLocal) "Kembali ke Mode Tanpa Akun" else "Lanjut tanpa masuk",
-                    onClick = onContinueWithoutLogin,
-                    enabled = !isSigningIn,
-                    fillColor = SurfaceWhite,
-                    lipColor = ClayCardLip,
-                    textColor = ClayCocoa,
-                    height = 54.dp,
+            if (isSigningIn || isCheckingSilent) {
+                Row(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .testTag("continue_without_login_button")
+                        .heightIn(min = if (phoneLandscape) 50.dp else 56.dp)
+                        .background(ClayCoralPink, CircleShape)
+                        .border(2.dp, ClayCoralLip, CircleShape)
+                        .padding(horizontal = 20.dp, vertical = 12.dp)
+                        .testTag("google_sign_in_button"),
+                    horizontalArrangement = Arrangement.Center,
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    CircularProgressIndicator(
+                        modifier = Modifier.size(20.dp),
+                        color = SurfaceWhite,
+                        strokeWidth = 2.5.dp
+                    )
+                    Text(
+                        text = if (isCheckingSilent) "  Memeriksa akun..." else "  Menghubungkan...",
+                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                        color = SurfaceWhite
+                    )
+                }
+            } else {
+                ClayGlassButton(
+                    text = "Masuk dengan Google",
+                    onClick = {
+                        errorMessage = null
+                        isSigningIn = true
+                        onGoogleSignInClicked(
+                            context = context,
+                            credentialManager = credentialManager,
+                            onAuthSuccess = {
+                                isSigningIn = false
+                                onAuthSuccess()
+                            },
+                            onAuthError = { msg ->
+                                isSigningIn = false
+                                errorMessage = msg
+                            },
+                            scope = scope,
+                            onAuthCancelled = {
+                                isSigningIn = false
+                            }
+                        )
+                    },
+                    fillColor = ClayCoralPink,
+                    lipColor = ClayCoralLip,
+                    textColor = SurfaceWhite,
+                    leadingIcon = Icons.Rounded.CloudDone,
+                    height = if (phoneLandscape) 52.dp else 56.dp,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .testTag("google_sign_in_button")
                 )
+            }
 
-                // Keep generous bottom clear space so shoreline toys & boat shine cleanly
-                Spacer(modifier = Modifier.height(if (isWide) 60.dp else 40.dp))
+            Spacer(modifier = Modifier.height(if (phoneLandscape) 10.dp else 12.dp))
+
+            ClayGlassButton(
+                text = if (showBackToLocal) "Kembali ke Mode Tanpa Akun" else "Lanjut tanpa masuk",
+                onClick = onContinueWithoutLogin,
+                enabled = !isSigningIn,
+                fillColor = SurfaceWhite,
+                lipColor = ClayCardLip,
+                textColor = ClayCocoa,
+                height = if (phoneLandscape) 50.dp else 54.dp,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .testTag("continue_without_login_button")
+            )
+        }
+
+        if (phoneLandscape) {
+            // Side-by-side phone landscape layout: floating logo on left, sign-in buttons on right
+            Row(
+                modifier = Modifier
+                    .fillMaxSize()
+                    .windowInsetsPadding(WindowInsets.safeDrawing)
+                    .padding(horizontal = 28.dp, vertical = 12.dp),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(28.dp, Alignment.CenterHorizontally)
+            ) {
+                Column(
+                    modifier = Modifier
+                        .weight(0.46f)
+                        .widthIn(max = 320.dp),
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.Center
+                ) {
+                    Image(
+                        painter = painterResource(id = R.drawable.clay_haho_logo),
+                        contentDescription = "Haho Learn",
+                        contentScale = ContentScale.Fit,
+                        modifier = Modifier
+                            .widthIn(max = 224.dp)
+                            .fillMaxWidth()
+                            .heightIn(max = 120.dp)
+                    )
+                    Spacer(modifier = Modifier.height(6.dp))
+                    Text(
+                        text = "Belajar seru setiap hari",
+                        style = MaterialTheme.typography.titleMedium.copy(
+                            fontSize = 16.sp,
+                            fontWeight = FontWeight.Bold
+                        ),
+                        color = ClayCocoa,
+                        textAlign = TextAlign.Center
+                    )
+                }
+                Column(
+                    modifier = Modifier
+                        .weight(0.54f)
+                        .widthIn(max = 360.dp)
+                        .verticalScroll(rememberScrollState()),
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.Center
+                ) {
+                    actionButtons()
+                }
+            }
+        } else {
+            Column(
+                modifier = Modifier
+                    .fillMaxSize()
+                    .windowInsetsPadding(WindowInsets.safeDrawing)
+                    .padding(horizontal = if (isWide) 28.dp else 24.dp, vertical = 14.dp),
+                horizontalAlignment = Alignment.CenterHorizontally
+            ) {
+                // Centered open-sky hero with the 3D Clay Haho Learn logo + bouncy buttons floating directly over the world
+                Column(
+                    modifier = Modifier
+                        .weight(1f)
+                        .widthIn(max = 396.dp)
+                        .fillMaxWidth()
+                        .verticalScroll(rememberScrollState()),
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.Center
+                ) {
+                    Image(
+                        painter = painterResource(id = R.drawable.clay_haho_logo),
+                        contentDescription = "Haho Learn",
+                        contentScale = ContentScale.Fit,
+                        modifier = Modifier
+                            .widthIn(max = if (isWide) 272.dp else 228.dp)
+                            .fillMaxWidth()
+                            .heightIn(max = if (isWide) 146.dp else 122.dp)
+                    )
+
+                    Spacer(modifier = Modifier.height(6.dp))
+
+                    Text(
+                        text = "Belajar seru setiap hari",
+                        style = MaterialTheme.typography.titleMedium.copy(
+                            fontSize = if (isWide) 18.sp else 16.sp,
+                            fontWeight = FontWeight.Bold
+                        ),
+                        color = ClayCocoa,
+                        textAlign = TextAlign.Center
+                    )
+
+                    Spacer(modifier = Modifier.height(if (isWide) 24.dp else 20.dp))
+
+                    actionButtons()
+
+                    // Keep generous bottom clear space so shoreline toys & boat shine cleanly
+                    Spacer(modifier = Modifier.height(if (isWide) 60.dp else 40.dp))
+                }
             }
         }
     }

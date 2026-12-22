@@ -52,6 +52,7 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.example.R
 import com.example.data.SchoolType
@@ -62,6 +63,7 @@ import com.example.ui.components.HahoIconButton
 import com.example.ui.components.HahoLayout
 import com.example.ui.components.hahoLayout
 import com.example.ui.components.hahoUseSplit
+import com.example.ui.components.isPhoneLandscape
 import com.example.ui.theme.ClayAmberTint
 import com.example.ui.theme.ClayAmberTintLip
 import com.example.ui.theme.ClayCardLip
@@ -304,28 +306,30 @@ private fun GradeGrid(
     columns: Int,
     onSelectKelas: (Int) -> Unit,
     modifier: Modifier = Modifier,
-    large: Boolean = false
+    large: Boolean = false,
+    compact: Boolean = false
 ) {
     val rows = GRADE_OPTIONS.chunked(columns)
+    val gap = if (compact) 8.dp else 14.dp
     Column(
         modifier = modifier,
-        verticalArrangement = Arrangement.spacedBy(14.dp)
+        verticalArrangement = Arrangement.spacedBy(gap)
     ) {
         rows.forEach { rowItems ->
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
                     .then(if (large) Modifier.weight(1f) else Modifier),
-                horizontalArrangement = Arrangement.spacedBy(14.dp)
+                horizontalArrangement = Arrangement.spacedBy(gap)
             ) {
                 rowItems.forEach { option ->
                     val isSelected = currentKelas == option.kelas
                     ClayGlassCard(
                         fillColor = option.fill,
                         lipColor = if (isSelected) ClaySunnyLip else option.lip,
-                        cornerRadius = 26.dp,
-                        lipHeight = if (isSelected) 7.dp else 5.dp,
-                        contentPadding = PaddingValues(16.dp),
+                        cornerRadius = if (compact) 20.dp else 26.dp,
+                        lipHeight = if (isSelected) (if (compact) 5.dp else 7.dp) else (if (compact) 3.dp else 5.dp),
+                        contentPadding = PaddingValues(if (compact) 10.dp else 16.dp),
                         onClick = { onSelectKelas(option.kelas) },
                         modifier = Modifier
                             .weight(1f)
@@ -335,29 +339,42 @@ private fun GradeGrid(
                         Column(
                             modifier = if (large) Modifier.fillMaxSize() else Modifier.fillMaxWidth(),
                             horizontalAlignment = Alignment.CenterHorizontally,
-                            verticalArrangement = if (large) Arrangement.spacedBy(8.dp, Alignment.CenterVertically) else Arrangement.spacedBy(6.dp)
+                            verticalArrangement = if (large) {
+                                Arrangement.spacedBy(8.dp, Alignment.CenterVertically)
+                            } else {
+                                Arrangement.spacedBy(if (compact) 3.dp else 6.dp)
+                            }
                         ) {
                             ClayGlassPill(
                                 text = option.fase,
                                 fillColor = if (isSelected) ClayCocoa else ClayGlassWhite,
                                 lipColor = if (isSelected) ClayCocoaLip else ClayCardLip,
                                 textColor = if (isSelected) SurfaceWhite else ClayCocoa,
-                                icon = Icons.Rounded.School,
+                                icon = if (compact) null else Icons.Rounded.School,
                                 iconTint = if (isSelected) ClaySunnyYellow else ClayCocoa
                             )
                             Text(
                                 text = "Kelas ${option.kelas}",
-                                style = (if (large) MaterialTheme.typography.headlineLarge else MaterialTheme.typography.headlineMedium).copy(
+                                style = (when {
+                                    large -> MaterialTheme.typography.headlineLarge
+                                    compact -> MaterialTheme.typography.titleLarge
+                                    else -> MaterialTheme.typography.headlineMedium
+                                }).copy(
                                     fontWeight = FontWeight.ExtraBold
                                 ),
                                 color = ClayCocoa
                             )
                             Text(
                                 text = option.subtitle,
-                                style = if (large) MaterialTheme.typography.bodyLarge else MaterialTheme.typography.bodyMedium,
+                                style = when {
+                                    large -> MaterialTheme.typography.bodyLarge
+                                    compact -> MaterialTheme.typography.bodySmall
+                                    else -> MaterialTheme.typography.bodyMedium
+                                },
                                 color = ClayCocoa.copy(alpha = 0.80f),
                                 textAlign = TextAlign.Center,
-                                maxLines = if (large) 3 else 2
+                                maxLines = if (large) 3 else 2,
+                                overflow = TextOverflow.Ellipsis
                             )
                         }
                     }
@@ -398,26 +415,146 @@ private fun ParentOnboardingWizard(
             .fillMaxSize()
             .background(ClayCreamCanvas)
             .windowInsetsPadding(WindowInsets.safeDrawing)
-            .padding(20.dp)
     ) {
         val layout = hahoLayout(maxWidth, maxHeight)
         val isWide = hahoUseSplit(layout, maxWidth)
+        val phoneLandscape = isPhoneLandscape(maxWidth, maxHeight)
+
+        if (phoneLandscape && step == 0) {
+            // Side-by-side phone landscape onboarding: welcome + name + Next on left, all 6 grades on right
+            Row(
+                modifier = Modifier
+                    .fillMaxSize()
+                    .padding(horizontal = 16.dp, vertical = 10.dp),
+                horizontalArrangement = Arrangement.spacedBy(14.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Column(
+                    modifier = Modifier
+                        .weight(0.38f)
+                        .fillMaxHeight()
+                        .verticalScroll(rememberScrollState()),
+                    verticalArrangement = Arrangement.spacedBy(10.dp, Alignment.CenterVertically)
+                ) {
+                    ClayGlassCard(
+                        fillColor = ClayGlassWhite,
+                        lipColor = ClayCardLip,
+                        cornerRadius = 22.dp,
+                        lipHeight = 4.dp,
+                        contentPadding = PaddingValues(12.dp),
+                        modifier = Modifier.fillMaxWidth()
+                    ) {
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(10.dp)
+                        ) {
+                            Image(
+                                painter = painterResource(id = R.drawable.clay_buddy_komo),
+                                contentDescription = stringResource(R.string.cd_komo_mascot),
+                                contentScale = ContentScale.Fit,
+                                modifier = Modifier.size(40.dp)
+                            )
+                            Column(
+                                modifier = Modifier.weight(1f),
+                                verticalArrangement = Arrangement.spacedBy(2.dp)
+                            ) {
+                                ClayGlassPill(
+                                    text = "Langkah 1 dari 3",
+                                    fillColor = ClayMintTint,
+                                    lipColor = ClayMintTintLip,
+                                    textColor = ClayCocoa
+                                )
+                                Text(
+                                    text = "Siapa yang belajar hari ini?",
+                                    style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                                    color = ClayCocoa
+                                )
+                            }
+                        }
+                    }
+
+                    ClayGlassCard(
+                        fillColor = ClayGlassWhite,
+                        lipColor = ClayCardLip,
+                        cornerRadius = 20.dp,
+                        lipHeight = 4.dp,
+                        contentPadding = PaddingValues(12.dp),
+                        modifier = Modifier.fillMaxWidth()
+                    ) {
+                        Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+                            Text(
+                                text = "Nama Panggilan Anak",
+                                style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
+                                color = ClayCocoa
+                            )
+                            OutlinedTextField(
+                                value = childName,
+                                onValueChange = { if (it.length <= 24) childName = it },
+                                placeholder = { Text("Misalnya: Aisyah atau Zaid") },
+                                singleLine = true,
+                                shape = RoundedCornerShape(16.dp),
+                                colors = OutlinedTextFieldDefaults.colors(
+                                    focusedBorderColor = ClayCocoa,
+                                    unfocusedBorderColor = ClayCardLip,
+                                    focusedContainerColor = SurfaceWhite,
+                                    unfocusedContainerColor = SurfaceWhite
+                                ),
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .testTag("onboarding_child_name_input")
+                            )
+                        }
+                    }
+
+                    ClayGlassButton(
+                        text = "Lanjut",
+                        onClick = { if (selectedKelas in 1..6) step = 1 },
+                        fillColor = if (selectedKelas in 1..6) ClayCoralPink else ClayCardLip,
+                        lipColor = if (selectedKelas in 1..6) ClayCoralLip else ClayCardLip,
+                        textColor = ClayCocoa,
+                        height = 48.dp,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .testTag("onboarding_next_step_0")
+                    )
+                }
+
+                Column(
+                    modifier = Modifier
+                        .weight(0.62f)
+                        .fillMaxHeight()
+                        .verticalScroll(rememberScrollState()),
+                    verticalArrangement = Arrangement.Center
+                ) {
+                    GradeGrid(
+                        currentKelas = selectedKelas,
+                        columns = 3,
+                        compact = true,
+                        onSelectKelas = { selectedKelas = it },
+                        modifier = Modifier.fillMaxWidth()
+                    )
+                }
+            }
+            return@BoxWithConstraints
+        }
 
         Column(
             modifier = Modifier
                 .fillMaxSize()
+                .padding(if (phoneLandscape) 12.dp else 20.dp)
                 .widthIn(max = if (isWide) 880.dp else 600.dp)
                 .align(Alignment.TopCenter)
                 .verticalScroll(rememberScrollState()),
-            verticalArrangement = Arrangement.spacedBy(16.dp),
+            verticalArrangement = Arrangement.spacedBy(if (phoneLandscape) 10.dp else 16.dp),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
             ClayGlassCard(
                 fillColor = ClayGlassWhite,
                 lipColor = ClayCardLip,
-                cornerRadius = 28.dp,
-                lipHeight = 6.dp,
-                contentPadding = PaddingValues(18.dp),
+                cornerRadius = if (phoneLandscape) 22.dp else 28.dp,
+                lipHeight = if (phoneLandscape) 4.dp else 6.dp,
+                contentPadding = PaddingValues(if (phoneLandscape) 12.dp else 18.dp),
                 modifier = Modifier.fillMaxWidth()
             ) {
                 Row(
@@ -429,7 +566,7 @@ private fun ParentOnboardingWizard(
                         painter = painterResource(id = R.drawable.clay_buddy_komo),
                         contentDescription = stringResource(R.string.cd_komo_mascot),
                         contentScale = ContentScale.Fit,
-                        modifier = Modifier.size(54.dp)
+                        modifier = Modifier.size(if (phoneLandscape) 42.dp else 54.dp)
                     )
                     Column(
                         modifier = Modifier.weight(1f),
@@ -447,7 +584,8 @@ private fun ParentOnboardingWizard(
                                 1 -> "Pilih jenis sekolah anak"
                                 else -> "Pilih pelajaran tambahan"
                             },
-                            style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
+                            style = (if (phoneLandscape) MaterialTheme.typography.titleMedium else MaterialTheme.typography.titleLarge)
+                                .copy(fontWeight = FontWeight.ExtraBold),
                             color = ClayCocoa
                         )
                         Text(
@@ -456,7 +594,7 @@ private fun ParentOnboardingWizard(
                                 1 -> "Menyesuaikan pelajaran yang tampil di beranda anak."
                                 else -> "Semua bisa diubah kapan saja di Area Orang Tua."
                             },
-                            style = MaterialTheme.typography.bodyMedium,
+                            style = if (phoneLandscape) MaterialTheme.typography.bodySmall else MaterialTheme.typography.bodyMedium,
                             color = ClayCocoa.copy(alpha = 0.78f)
                         )
                     }

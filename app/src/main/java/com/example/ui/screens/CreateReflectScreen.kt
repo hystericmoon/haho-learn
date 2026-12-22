@@ -87,6 +87,7 @@ import com.example.ui.components.HahoIconButton
 import com.example.ui.components.HahoLayout
 import com.example.ui.components.hahoLayout
 import com.example.ui.components.hahoUseSplit
+import com.example.ui.components.isPhoneLandscape
 import com.example.ui.theme.ClayCardLip
 import com.example.ui.theme.ClayCocoa
 import com.example.ui.theme.ClayCoralTint
@@ -182,14 +183,15 @@ fun CreateReflectScreen(
     BoxWithConstraints(modifier = modifier.fillMaxSize()) {
         val layout = hahoLayout(maxWidth, maxHeight)
         val useSplit = hahoUseSplit(layout, maxWidth)
+        val phoneLandscape = isPhoneLandscape(maxWidth, maxHeight)
         val isPhonePortrait = layout == HahoLayout.COMPACT && !useSplit
         Column(
             modifier = Modifier
                 .fillMaxSize()
                 .background(ClayCreamCanvas)
                 .windowInsetsPadding(WindowInsets.safeDrawing)
-                .padding(horizontal = 18.dp, vertical = 14.dp),
-            verticalArrangement = Arrangement.spacedBy(10.dp)
+                .padding(horizontal = if (phoneLandscape) 12.dp else 18.dp, vertical = if (phoneLandscape) 6.dp else 14.dp),
+            verticalArrangement = Arrangement.spacedBy(if (phoneLandscape) 6.dp else 10.dp)
         ) {
             // Top Bar
             BoxWithConstraints(modifier = Modifier.fillMaxWidth()) {
@@ -379,25 +381,37 @@ fun CreateReflectScreen(
                     }
                 }
                 useSplit -> {
-                    // Wide COMPACT (phone landscape): brief on the left, canvas + pinned tool tray on the right.
+                    val compactSide = phoneLandscape
+                    // Wide COMPACT (phone landscape): compact brief on left, generous canvas + pinned tool tray on right.
                     Row(
                         modifier = Modifier
                             .fillMaxWidth()
                             .weight(1f),
-                        horizontalArrangement = Arrangement.spacedBy(12.dp)
+                        horizontalArrangement = Arrangement.spacedBy(if (compactSide) 10.dp else 12.dp)
                     ) {
                         Column(
                             modifier = Modifier
-                                .width(260.dp)
-                                .fillMaxHeight()
-                                .verticalScroll(rememberScrollState()),
-                            verticalArrangement = Arrangement.spacedBy(10.dp)
+                                .width(if (compactSide) 212.dp else 260.dp)
+                                .fillMaxHeight(),
+                            verticalArrangement = Arrangement.spacedBy(if (compactSide) 6.dp else 10.dp)
                         ) {
-                            InstructionTile(prompt = lesson.prompt, steps = lesson.steps)
+                            Column(
+                                modifier = Modifier
+                                    .weight(1f)
+                                    .fillMaxWidth()
+                                    .verticalScroll(rememberScrollState())
+                            ) {
+                                InstructionTile(
+                                    prompt = lesson.prompt,
+                                    steps = lesson.steps,
+                                    compact = compactSide
+                                )
+                            }
                             GuideAndClearButtons(
                                 guideType = lesson.guideType,
                                 showGuide = showGuide,
                                 canClear = canUndo,
+                                compact = compactSide,
                                 onToggleGuide = { showGuide = !showGuide },
                                 onClear = onClearCanvas
                             )
@@ -406,7 +420,7 @@ fun CreateReflectScreen(
                             modifier = Modifier
                                 .weight(1f)
                                 .fillMaxHeight(),
-                            verticalArrangement = Arrangement.spacedBy(8.dp)
+                            verticalArrangement = Arrangement.spacedBy(6.dp)
                         ) {
                             InteractiveDrawingCanvas(
                                 strokes = state.strokes,
@@ -422,6 +436,7 @@ fun CreateReflectScreen(
                                 selectedColorHex = selectedColorHex,
                                 selectedBrushWidth = selectedBrushWidth,
                                 canUndo = canUndo,
+                                compact = compactSide,
                                 onSelectColor = { selectedColorHex = it },
                                 onSelectBrush = { selectedBrushWidth = it },
                                 onUndo = onUndoStroke
@@ -497,25 +512,30 @@ fun CreateReflectScreen(
 }
 
 @Composable
-private fun InstructionTile(prompt: String, steps: List<String>) {
+private fun InstructionTile(
+    prompt: String,
+    steps: List<String>,
+    compact: Boolean = false
+) {
     ClayGlassCard(
         fillColor = ClayLavenderTint,
         lipColor = ClayLavenderTintLip,
-        cornerRadius = 22.dp,
-        lipHeight = 4.dp,
-        contentPadding = PaddingValues(14.dp),
+        cornerRadius = if (compact) 18.dp else 22.dp,
+        lipHeight = if (compact) 3.dp else 4.dp,
+        contentPadding = PaddingValues(if (compact) 10.dp else 14.dp),
         modifier = Modifier.fillMaxWidth()
     ) {
-        Column(verticalArrangement = Arrangement.spacedBy(6.dp)) {
+        Column(verticalArrangement = Arrangement.spacedBy(if (compact) 4.dp else 6.dp)) {
             Text(
                 text = prompt,
-                style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.Bold),
+                style = (if (compact) MaterialTheme.typography.bodySmall else MaterialTheme.typography.bodyMedium)
+                    .copy(fontWeight = FontWeight.Bold),
                 color = ClayCocoa
             )
             steps.forEachIndexed { idx, step ->
                 Text(
                     text = "${idx + 1}. $step",
-                    style = MaterialTheme.typography.bodySmall,
+                    style = if (compact) MaterialTheme.typography.labelSmall else MaterialTheme.typography.bodySmall,
                     color = ClayCocoa
                 )
             }
@@ -561,6 +581,7 @@ private fun ToolTray(
     selectedColorHex: Long,
     selectedBrushWidth: Float,
     canUndo: Boolean,
+    compact: Boolean = false,
     onSelectColor: (Long) -> Unit,
     onSelectBrush: (Float) -> Unit,
     onUndo: () -> Unit
@@ -569,15 +590,15 @@ private fun ToolTray(
         modifier = Modifier
             .fillMaxWidth()
             .horizontalScroll(rememberScrollState())
-            .padding(horizontal = 2.dp, vertical = 4.dp)
+            .padding(horizontal = 2.dp, vertical = 2.dp)
             .testTag("create_tool_tray"),
         verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(8.dp)
+        horizontalArrangement = Arrangement.spacedBy(if (compact) 3.dp else 6.dp)
     ) {
         PALETTE_HEX.forEachIndexed { idx, hex ->
             ColorSwatch(idx, selectedColorHex == hex) { onSelectColor(hex) }
         }
-        Spacer(Modifier.width(4.dp))
+        Spacer(Modifier.width(if (compact) 2.dp else 4.dp))
         BRUSH_SIZES.forEach { (widthDp, label) ->
             val active = selectedBrushWidth == widthDp
             ClayGlassCard(
@@ -585,7 +606,10 @@ private fun ToolTray(
                 lipColor = if (active) ClaySunnyLip else ClayCardLip,
                 cornerRadius = 16.dp,
                 lipHeight = 3.dp,
-                contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
+                contentPadding = PaddingValues(
+                    horizontal = if (compact) 9.dp else 14.dp,
+                    vertical = if (compact) 8.dp else 10.dp
+                ),
                 onClick = { onSelectBrush(widthDp) },
                 modifier = Modifier
                     .heightIn(min = HahoTokens.TouchTargetMin)
@@ -601,7 +625,7 @@ private fun ToolTray(
                 }
             }
         }
-        Spacer(Modifier.width(4.dp))
+        Spacer(Modifier.width(if (compact) 2.dp else 4.dp))
         HahoIconButton(
             icon = Icons.AutoMirrored.Rounded.Undo,
             contentDescription = "Urungkan",
@@ -620,9 +644,48 @@ private fun GuideAndClearButtons(
     guideType: String,
     showGuide: Boolean,
     canClear: Boolean,
+    compact: Boolean = false,
     onToggleGuide: () -> Unit,
     onClear: () -> Unit
 ) {
+    if (compact) {
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(6.dp)
+        ) {
+            if (guideType != "none") {
+                ClayGlassButton(
+                    text = if (showGuide) "Garis ✓" else "Garis",
+                    onClick = onToggleGuide,
+                    fillColor = ClaySunnyTint,
+                    lipColor = ClaySunnyTintLip,
+                    textColor = ClayCocoa,
+                    height = 48.dp,
+                    contentPadding = PaddingValues(horizontal = 8.dp, vertical = 6.dp),
+                    modifier = Modifier
+                        .weight(0.92f)
+                        .semantics {
+                            contentDescription = if (showGuide) "Sembunyikan Garis Bantu" else "Tampilkan Garis Bantu"
+                        }
+                )
+            }
+            ClayGlassButton(
+                text = "Hapus",
+                onClick = onClear,
+                enabled = canClear,
+                fillColor = ClayCoralTint,
+                lipColor = ClayCoralTintLip,
+                textColor = ClayCocoa,
+                leadingIcon = Icons.Rounded.DeleteOutline,
+                height = 48.dp,
+                contentPadding = PaddingValues(horizontal = 8.dp, vertical = 6.dp),
+                modifier = Modifier
+                    .weight(1.08f)
+                    .testTag("canvas_clear_button")
+            )
+        }
+        return
+    }
     FlowRow(
         horizontalArrangement = Arrangement.spacedBy(8.dp),
         verticalArrangement = Arrangement.spacedBy(8.dp)
