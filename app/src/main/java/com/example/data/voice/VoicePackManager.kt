@@ -76,6 +76,40 @@ class VoicePackManager private constructor(context: Context) {
     private val _state = MutableStateFlow<VoicePackState>(initialState())
     val state: StateFlow<VoicePackState> = _state.asStateFlow()
 
+    private val _scope = MutableStateFlow(loadScope())
+    val scopeChoice: StateFlow<VoicePackScope> = _scope.asStateFlow()
+
+    private val _k12RemainingBytes = MutableStateFlow<Long?>(null)
+    val k12RemainingBytes: StateFlow<Long?> = _k12RemainingBytes.asStateFlow()
+
+    private val _allRemainingBytes = MutableStateFlow<Long?>(null)
+    val allRemainingBytes: StateFlow<Long?> = _allRemainingBytes.asStateFlow()
+
+    private val _hasSplitScopes = MutableStateFlow(false)
+    val hasSplitScopes: StateFlow<Boolean> = _hasSplitScopes.asStateFlow()
+
+    private fun loadScope(): VoicePackScope {
+        val saved = prefs.getString(KEY_SCOPE, null)
+        if (saved != null) return VoicePackScope.fromId(saved)
+        // Existing installs default to ALL; brand-new empty installs default to K12 when split metadata exists.
+        return if (installedIds().isNotEmpty()) VoicePackScope.ALL else VoicePackScope.K12
+    }
+
+    fun selectScope(next: VoicePackScope) {
+        if (_scope.value == next || busy()) return
+        prefs.edit().putString(KEY_SCOPE, next.id).apply()
+        _scope.value = next
+        updateScopeMetrics(lastIndex)
+        _state.value = stateFor(lastIndex)
+    }
+
+    private fun updateScopeMetrics(index: VoiceIndex?) {
+        val installed = installedIds()
+        _hasSplitScopes.value = VoicePackPlanner.hasSplitScopes(index)
+        _k12RemainingBytes.value = index?.let { VoicePackPlanner.bytesNeeded(it, installed, VoicePackScope.K12) }
+        _allRemainingBytes.value = index?.let { VoicePackPlanner.bytesNeeded(it, installed, VoicePackScope.ALL) }
+    }
+
     /** Wipes outdated voice packs (< MIN_COMPATIBLE_VOICE_VERSION) so stale clips never play. */
     private fun enforceMinVersion() {
         val installedVer = prefs.getInt(KEY_VERSION, 0)
@@ -114,8 +148,9 @@ class VoicePackManager private constructor(context: Context) {
 
     private fun stateFor(index: VoiceIndex?): VoicePackState {
         val installed = installedIds()
-        val bytes = index?.let { VoicePackPlanner.bytesNeeded(it, installed) }
-        return when (VoicePackPlanner.status(index, installed, hasBundled())) {
+        val chosen = _scope.value
+        val bytes = index?.let { VoicePackPlanner.bytesNeeded(it, installed, chosen) }
+        return when (VoicePackPlanner.status(index, installed, hasBundled(), chosen)) {
             VoicePackPlanner.Status.READY -> VoicePackState.Ready
             VoicePackPlanner.Status.UPDATE -> VoicePackState.UpdateAvailable(bytes ?: 0L)
             VoicePackPlanner.Status.MISSING -> VoicePackState.Missing(bytes)
@@ -148,6 +183,7 @@ class VoicePackManager private constructor(context: Context) {
             val index = fetchIndex()
             lastIndex = index
             if (!busy()) {
+                updateScopeMetrics(index)
                 if (stateFor(index) is VoicePackState.Ready) cleanup(index)
                 _state.value = stateFor(index)
             }
@@ -159,18 +195,24 @@ class VoicePackManager private constructor(context: Context) {
     }
 
     /** Starts (or resumes) the download in the background. The caller asks about mobile data first. */
-    fun download() {
+    fun download(targetScope: VoicePackScope = _scope.value) {
         if (!IndonesianTtsSpeaker.VOICE_ENABLED || busy()) return
+        if (targetScope != _scope.value) {
+            prefs.edit().putString(KEY_SCOPE, targetScope.id).apply()
+            _scope.value = targetScope
+        }
         job = scope.launch {
             try {
-                runDownload()
+                runDownload(targetScope)
             } catch (e: CancellationException) {
+                updateScopeMetrics(lastIndex)
                 _state.value = stateFor(lastIndex)
             } catch (e: Exception) {
                 Log.w(TAG, "Voice download failed", e)
+                updateScopeMetrics(lastIndex)
                 _state.value = VoicePackState.Error(
                     "Suara belum selesai diunduh. Coba lagi nanti; unduhan dilanjutkan dari bagian yang sudah ada.",
-                    lastIndex?.let { VoicePackPlanner.bytesNeeded(it, installedIds()) }
+                    lastIndex?.let { VoicePackPlanner.bytesNeeded(it, installedIds(), targetScope) }
                 )
             }
         }
@@ -208,8 +250,9 @@ class VoicePackManager private constructor(context: Context) {
         return indexAdapter.fromJson(body) ?: throw IOException("Daftar suara tidak terbaca")
     }
 
-    private suspend fun runDownload() {
+    private suspend fun runDownload(targetScope: VoicePackScope) {
         val index = lastIndex ?: withContext(Dispatchers.IO) { fetchIndex() }.also { lastIndex = it }
+        updateScopeMetrics(index)
         if (!VoicePackPlanner.isVersionCompatible(index.version, MIN_COMPATIBLE_VOICE_VERSION)) {
             Log.w(TAG, "Ignoring outdated remote voice index v${index.version} (< v$MIN_COMPATIBLE_VOICE_VERSION)")
             _state.value = VoicePackState.Missing(null)
@@ -218,7 +261,7 @@ class VoicePackManager private constructor(context: Context) {
         if (prefs.getInt(KEY_IN_PROGRESS_VERSION, 0) != index.version) {
             prefs.edit().putInt(KEY_IN_PROGRESS_VERSION, index.version).apply()
         }
-        val needed = VoicePackPlanner.packsNeeded(index, installedIds())
+        val needed = VoicePackPlanner.packsNeeded(index, installedIds(), targetScope)
         val total = needed.sumOf { it.bytes }
         if (needed.isNotEmpty()) {
             voiceDir.mkdirs()
@@ -252,6 +295,7 @@ class VoicePackManager private constructor(context: Context) {
             .putInt(KEY_IN_PROGRESS_VERSION, 0)
             .apply()
         cleanup(index)
+        updateScopeMetrics(index)
         _state.value = stateFor(index)
     }
 
@@ -365,6 +409,7 @@ class VoicePackManager private constructor(context: Context) {
         private const val KEY_PACKS = "installed_packs"
         private const val KEY_VERSION = "installed_version"
         private const val KEY_IN_PROGRESS_VERSION = "in_progress_version"
+        private const val KEY_SCOPE = "selected_scope"
         private const val KEY_PROMPT = "prompt_shown"
         const val MIN_COMPATIBLE_VOICE_VERSION = 8
         private const val MIN_FREE = 50L * 1024 * 1024

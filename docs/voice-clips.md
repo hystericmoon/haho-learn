@@ -1,5 +1,7 @@
 # Bundled voice clips (plan, 2026-12-11)
 
+> **Status (2026-12-23):** **Gemini TTS batch queue (`make_batches.py`, `tts_api.py`, `split_batch.py`) and local OmniVoice are RETIRED / kept only as historical backup.** Production voice clips (`voice-pack` v12, `28,848 / 28,989` = `99.51%`) are generated with **Higgs Audio v3 on Colab L4** (`scripts/voice/higgs_colab.py`). The `141` held bare single-letter Qaidah tiles await real human recordings via [qaidah-141-recording-sheet.html](printable/qaidah-141-recording-sheet.html) and `scripts/voice/import_qaidah_clips.py`.
+
 Why: Gemini TTS free plan allows 10 requests per day, so live voice fails. The user does not want the device voice. All voice ships in the app as clips. Decision change (2026-12-11): clips are now made locally with OmniVoice (open-source, CC-BY-NC weights; fine for this non-commercial app), voice "A". The Gemini scripts below are kept as backup.
 
 ## Contract

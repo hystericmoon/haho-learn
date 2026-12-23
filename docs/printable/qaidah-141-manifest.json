@@ -1,0 +1,1130 @@
+[
+  {
+    "index": 1,
+    "key": "1709e4bc5bc495b1",
+    "group": "Fathah (a)",
+    "arabic": "أَ",
+    "cue": "aa",
+    "source": "mengaji/madaniyyah/madaniyyah-03-01"
+  },
+  {
+    "index": 2,
+    "key": "a53dfea5c7e18911",
+    "group": "Fathah (a)",
+    "arabic": "بَ",
+    "cue": "ba",
+    "source": "mengaji/madaniyyah/madaniyyah-03-01"
+  },
+  {
+    "index": 3,
+    "key": "5d05eb9ec991b6a5",
+    "group": "Fathah (a)",
+    "arabic": "تَ",
+    "cue": "ta",
+    "source": "mengaji/madaniyyah/madaniyyah-03-01"
+  },
+  {
+    "index": 4,
+    "key": "f1fe12309dcc71b8",
+    "group": "Fathah (a)",
+    "arabic": "ثَ",
+    "cue": "tsa",
+    "source": "mengaji/madaniyyah/madaniyyah-03-01"
+  },
+  {
+    "index": 5,
+    "key": "ca269aa2b5e777dd",
+    "group": "Fathah (a)",
+    "arabic": "جَ",
+    "cue": "ja",
+    "source": "mengaji/madaniyyah/madaniyyah-03-01"
+  },
+  {
+    "index": 6,
+    "key": "9d250e9aad9230e9",
+    "group": "Fathah (a)",
+    "arabic": "حَ",
+    "cue": "ha",
+    "source": "mengaji/madaniyyah/madaniyyah-03-01"
+  },
+  {
+    "index": 7,
+    "key": "71b18b4c5f0bd411",
+    "group": "Fathah (a)",
+    "arabic": "خَ",
+    "cue": "kha",
+    "source": "mengaji/madaniyyah/madaniyyah-03-01"
+  },
+  {
+    "index": 8,
+    "key": "b34a58e23c303bdb",
+    "group": "Fathah (a)",
+    "arabic": "دَ",
+    "cue": "da",
+    "source": "mengaji/madaniyyah/madaniyyah-03-01"
+  },
+  {
+    "index": 9,
+    "key": "7174266f6877b5da",
+    "group": "Fathah (a)",
+    "arabic": "ذَ",
+    "cue": "dza",
+    "source": "mengaji/madaniyyah/madaniyyah-03-01"
+  },
+  {
+    "index": 10,
+    "key": "13e142698a7b0c0f",
+    "group": "Fathah (a)",
+    "arabic": "رَ",
+    "cue": "ra",
+    "source": "mengaji/madaniyyah/madaniyyah-03-01"
+  },
+  {
+    "index": 11,
+    "key": "6f95cbbc8be19588",
+    "group": "Fathah (a)",
+    "arabic": "زَ",
+    "cue": "za",
+    "source": "mengaji/madaniyyah/madaniyyah-03-01"
+  },
+  {
+    "index": 12,
+    "key": "a3ac75a979e83d17",
+    "group": "Fathah (a)",
+    "arabic": "سَ",
+    "cue": "sa",
+    "source": "mengaji/madaniyyah/madaniyyah-03-01"
+  },
+  {
+    "index": 13,
+    "key": "f917f77e425a5cff",
+    "group": "Fathah (a)",
+    "arabic": "شَ",
+    "cue": "sya",
+    "source": "mengaji/madaniyyah/madaniyyah-03-01"
+  },
+  {
+    "index": 14,
+    "key": "b05d2dc02920fc61",
+    "group": "Fathah (a)",
+    "arabic": "صَ",
+    "cue": "sha",
+    "source": "mengaji/madaniyyah/madaniyyah-03-01"
+  },
+  {
+    "index": 15,
+    "key": "23e9e65b8dc2b491",
+    "group": "Fathah (a)",
+    "arabic": "ضَ",
+    "cue": "dha",
+    "source": "mengaji/madaniyyah/madaniyyah-03-01"
+  },
+  {
+    "index": 16,
+    "key": "003d6eeae9a195a5",
+    "group": "Fathah (a)",
+    "arabic": "طَ",
+    "cue": "tha",
+    "source": "mengaji/madaniyyah/madaniyyah-03-01"
+  },
+  {
+    "index": 17,
+    "key": "08f1d8f1f7d416a8",
+    "group": "Fathah (a)",
+    "arabic": "ظَ",
+    "cue": "zha",
+    "source": "mengaji/madaniyyah/madaniyyah-03-01"
+  },
+  {
+    "index": 18,
+    "key": "e749b7868c8e3353",
+    "group": "Fathah (a)",
+    "arabic": "عَ",
+    "cue": "'a",
+    "source": "mengaji/madaniyyah/madaniyyah-03-01"
+  },
+  {
+    "index": 19,
+    "key": "1e22fad728897788",
+    "group": "Fathah (a)",
+    "arabic": "غَ",
+    "cue": "gha",
+    "source": "mengaji/madaniyyah/madaniyyah-03-01"
+  },
+  {
+    "index": 20,
+    "key": "8994a217518a148f",
+    "group": "Fathah (a)",
+    "arabic": "فَ",
+    "cue": "fa",
+    "source": "mengaji/madaniyyah/madaniyyah-03-01"
+  },
+  {
+    "index": 21,
+    "key": "7b80a634d530a83c",
+    "group": "Fathah (a)",
+    "arabic": "قَ",
+    "cue": "qa",
+    "source": "mengaji/madaniyyah/madaniyyah-03-01"
+  },
+  {
+    "index": 22,
+    "key": "c036391d24bef5e9",
+    "group": "Fathah (a)",
+    "arabic": "كَ",
+    "cue": "ka",
+    "source": "mengaji/madaniyyah/madaniyyah-03-01"
+  },
+  {
+    "index": 23,
+    "key": "e861aa86b2925591",
+    "group": "Fathah (a)",
+    "arabic": "لَ",
+    "cue": "la",
+    "source": "mengaji/madaniyyah/madaniyyah-03-01"
+  },
+  {
+    "index": 24,
+    "key": "cf9f9c0db5f8c59a",
+    "group": "Fathah (a)",
+    "arabic": "مَ",
+    "cue": "ma",
+    "source": "mengaji/madaniyyah/madaniyyah-03-01"
+  },
+  {
+    "index": 25,
+    "key": "cf55a8c1d1e3a299",
+    "group": "Fathah (a)",
+    "arabic": "نَ",
+    "cue": "na",
+    "source": "mengaji/madaniyyah/madaniyyah-03-01"
+  },
+  {
+    "index": 26,
+    "key": "4cbd23d0a01325c6",
+    "group": "Fathah (a)",
+    "arabic": "هَ",
+    "cue": "ha",
+    "source": "mengaji/madaniyyah/madaniyyah-03-01"
+  },
+  {
+    "index": 27,
+    "key": "9231acd4f92c1ce5",
+    "group": "Fathah (a)",
+    "arabic": "وَ",
+    "cue": "wa",
+    "source": "mengaji/madaniyyah/madaniyyah-03-01"
+  },
+  {
+    "index": 28,
+    "key": "ff48c5f895b88b1f",
+    "group": "Fathah (a)",
+    "arabic": "يَ",
+    "cue": "ya",
+    "source": "mengaji/madaniyyah/madaniyyah-03-01"
+  },
+  {
+    "index": 29,
+    "key": "7ff0da0a4bf23491",
+    "group": "Kasrah (i)",
+    "arabic": "إِ",
+    "cue": "?i",
+    "source": "mengaji/madaniyyah/madaniyyah-04-01"
+  },
+  {
+    "index": 30,
+    "key": "8adda1fff8d700ac",
+    "group": "Kasrah (i)",
+    "arabic": "بِ",
+    "cue": "bi",
+    "source": "mengaji/madaniyyah/madaniyyah-04-01"
+  },
+  {
+    "index": 31,
+    "key": "d58f046da5be151e",
+    "group": "Kasrah (i)",
+    "arabic": "تِ",
+    "cue": "ti",
+    "source": "mengaji/madaniyyah/madaniyyah-04-01"
+  },
+  {
+    "index": 32,
+    "key": "5ec38c181e68358c",
+    "group": "Kasrah (i)",
+    "arabic": "ثِ",
+    "cue": "tsi",
+    "source": "mengaji/madaniyyah/madaniyyah-04-01"
+  },
+  {
+    "index": 33,
+    "key": "df03755040919a8d",
+    "group": "Kasrah (i)",
+    "arabic": "جِ",
+    "cue": "ji",
+    "source": "mengaji/madaniyyah/madaniyyah-04-01"
+  },
+  {
+    "index": 34,
+    "key": "2cf7926fe8f16132",
+    "group": "Kasrah (i)",
+    "arabic": "حِ",
+    "cue": "hi",
+    "source": "mengaji/madaniyyah/madaniyyah-04-01"
+  },
+  {
+    "index": 35,
+    "key": "49764110f4c13856",
+    "group": "Kasrah (i)",
+    "arabic": "خِ",
+    "cue": "khi",
+    "source": "mengaji/madaniyyah/madaniyyah-04-01"
+  },
+  {
+    "index": 36,
+    "key": "372615835cb822eb",
+    "group": "Kasrah (i)",
+    "arabic": "دِ",
+    "cue": "di",
+    "source": "mengaji/madaniyyah/madaniyyah-04-01"
+  },
+  {
+    "index": 37,
+    "key": "c0daca85013fc4c2",
+    "group": "Kasrah (i)",
+    "arabic": "ذِ",
+    "cue": "dzi",
+    "source": "mengaji/madaniyyah/madaniyyah-04-01"
+  },
+  {
+    "index": 38,
+    "key": "a80997724cf32402",
+    "group": "Kasrah (i)",
+    "arabic": "رِ",
+    "cue": "ri",
+    "source": "mengaji/madaniyyah/madaniyyah-04-01"
+  },
+  {
+    "index": 39,
+    "key": "92d8f3b239a016ef",
+    "group": "Kasrah (i)",
+    "arabic": "زِ",
+    "cue": "zi",
+    "source": "mengaji/madaniyyah/madaniyyah-04-01"
+  },
+  {
+    "index": 40,
+    "key": "50e90ebbd02d3882",
+    "group": "Kasrah (i)",
+    "arabic": "سِ",
+    "cue": "si",
+    "source": "mengaji/madaniyyah/madaniyyah-04-01"
+  },
+  {
+    "index": 41,
+    "key": "2b0caa44518b0eb3",
+    "group": "Kasrah (i)",
+    "arabic": "شِ",
+    "cue": "syi",
+    "source": "mengaji/madaniyyah/madaniyyah-04-01"
+  },
+  {
+    "index": 42,
+    "key": "239a573148249f4c",
+    "group": "Kasrah (i)",
+    "arabic": "صِ",
+    "cue": "shi",
+    "source": "mengaji/madaniyyah/madaniyyah-04-01"
+  },
+  {
+    "index": 43,
+    "key": "f0424a7186247e24",
+    "group": "Kasrah (i)",
+    "arabic": "ضِ",
+    "cue": "dhi",
+    "source": "mengaji/madaniyyah/madaniyyah-04-01"
+  },
+  {
+    "index": 44,
+    "key": "40ff1d5c6c013a59",
+    "group": "Kasrah (i)",
+    "arabic": "طِ",
+    "cue": "thi",
+    "source": "mengaji/madaniyyah/madaniyyah-04-01"
+  },
+  {
+    "index": 45,
+    "key": "d5c6ffa1fd7140f4",
+    "group": "Kasrah (i)",
+    "arabic": "ظِ",
+    "cue": "zhi",
+    "source": "mengaji/madaniyyah/madaniyyah-04-01"
+  },
+  {
+    "index": 46,
+    "key": "33ec46617f056837",
+    "group": "Kasrah (i)",
+    "arabic": "عِ",
+    "cue": "'i",
+    "source": "mengaji/madaniyyah/madaniyyah-04-01"
+  },
+  {
+    "index": 47,
+    "key": "35a91da6b3bb1893",
+    "group": "Kasrah (i)",
+    "arabic": "غِ",
+    "cue": "ghi",
+    "source": "mengaji/madaniyyah/madaniyyah-04-01"
+  },
+  {
+    "index": 48,
+    "key": "709ded9a5a57a704",
+    "group": "Kasrah (i)",
+    "arabic": "فِ",
+    "cue": "fi",
+    "source": "mengaji/madaniyyah/madaniyyah-04-01"
+  },
+  {
+    "index": 49,
+    "key": "d12ab97f9674f8b8",
+    "group": "Kasrah (i)",
+    "arabic": "قِ",
+    "cue": "qi",
+    "source": "mengaji/madaniyyah/madaniyyah-04-01"
+  },
+  {
+    "index": 50,
+    "key": "a41ffa5f1a7a470e",
+    "group": "Kasrah (i)",
+    "arabic": "كِ",
+    "cue": "ki",
+    "source": "mengaji/madaniyyah/madaniyyah-04-01"
+  },
+  {
+    "index": 51,
+    "key": "e25a53c6e300cb57",
+    "group": "Kasrah (i)",
+    "arabic": "لِ",
+    "cue": "li",
+    "source": "mengaji/madaniyyah/madaniyyah-04-01"
+  },
+  {
+    "index": 52,
+    "key": "ebd74d22317beae4",
+    "group": "Kasrah (i)",
+    "arabic": "مِ",
+    "cue": "mi",
+    "source": "mengaji/madaniyyah/madaniyyah-04-01"
+  },
+  {
+    "index": 53,
+    "key": "e5401cf6914b7e09",
+    "group": "Kasrah (i)",
+    "arabic": "نِ",
+    "cue": "ni",
+    "source": "mengaji/madaniyyah/madaniyyah-04-01"
+  },
+  {
+    "index": 54,
+    "key": "c7243e09e0297ec7",
+    "group": "Kasrah (i)",
+    "arabic": "هِ",
+    "cue": "hi",
+    "source": "mengaji/madaniyyah/madaniyyah-04-01"
+  },
+  {
+    "index": 55,
+    "key": "01eb43d8140ab5a5",
+    "group": "Kasrah (i)",
+    "arabic": "وِ",
+    "cue": "wi",
+    "source": "mengaji/madaniyyah/madaniyyah-04-01"
+  },
+  {
+    "index": 56,
+    "key": "230dfd9764c15ffb",
+    "group": "Kasrah (i)",
+    "arabic": "يِ",
+    "cue": "yi",
+    "source": "mengaji/madaniyyah/madaniyyah-04-01"
+  },
+  {
+    "index": 57,
+    "key": "129ed8c24d142bdb",
+    "group": "Dammah (u)",
+    "arabic": "أُ",
+    "cue": "au",
+    "source": "mengaji/madaniyyah/madaniyyah-05-01"
+  },
+  {
+    "index": 58,
+    "key": "d9d594b4e345cde7",
+    "group": "Dammah (u)",
+    "arabic": "بُ",
+    "cue": "bu",
+    "source": "mengaji/madaniyyah/madaniyyah-05-01"
+  },
+  {
+    "index": 59,
+    "key": "829a24e719a66601",
+    "group": "Dammah (u)",
+    "arabic": "تُ",
+    "cue": "tu",
+    "source": "mengaji/madaniyyah/madaniyyah-05-01"
+  },
+  {
+    "index": 60,
+    "key": "804f04f01bd1a0ba",
+    "group": "Dammah (u)",
+    "arabic": "ثُ",
+    "cue": "tsu",
+    "source": "mengaji/madaniyyah/madaniyyah-05-01"
+  },
+  {
+    "index": 61,
+    "key": "3aa95515973cd4d1",
+    "group": "Dammah (u)",
+    "arabic": "جُ",
+    "cue": "ju",
+    "source": "mengaji/madaniyyah/madaniyyah-05-01"
+  },
+  {
+    "index": 62,
+    "key": "e8e3572ec32eda6a",
+    "group": "Dammah (u)",
+    "arabic": "حُ",
+    "cue": "hu",
+    "source": "mengaji/madaniyyah/madaniyyah-05-01"
+  },
+  {
+    "index": 63,
+    "key": "154906d39756e1ba",
+    "group": "Dammah (u)",
+    "arabic": "خُ",
+    "cue": "khu",
+    "source": "mengaji/madaniyyah/madaniyyah-05-01"
+  },
+  {
+    "index": 64,
+    "key": "130bc47827ae067a",
+    "group": "Dammah (u)",
+    "arabic": "دُ",
+    "cue": "du",
+    "source": "mengaji/madaniyyah/madaniyyah-05-01"
+  },
+  {
+    "index": 65,
+    "key": "d97209a511ffb498",
+    "group": "Dammah (u)",
+    "arabic": "ذُ",
+    "cue": "dzu",
+    "source": "mengaji/madaniyyah/madaniyyah-05-01"
+  },
+  {
+    "index": 66,
+    "key": "0f877c4b8fc91415",
+    "group": "Dammah (u)",
+    "arabic": "رُ",
+    "cue": "ru",
+    "source": "mengaji/madaniyyah/madaniyyah-05-01"
+  },
+  {
+    "index": 67,
+    "key": "2d54ef378dc156a4",
+    "group": "Dammah (u)",
+    "arabic": "زُ",
+    "cue": "zu",
+    "source": "mengaji/madaniyyah/madaniyyah-05-01"
+  },
+  {
+    "index": 68,
+    "key": "d674862d29b149b9",
+    "group": "Dammah (u)",
+    "arabic": "سُ",
+    "cue": "su",
+    "source": "mengaji/madaniyyah/madaniyyah-05-01"
+  },
+  {
+    "index": 69,
+    "key": "9c39d9ab6a027432",
+    "group": "Dammah (u)",
+    "arabic": "شُ",
+    "cue": "syu",
+    "source": "mengaji/madaniyyah/madaniyyah-05-01"
+  },
+  {
+    "index": 70,
+    "key": "859d3c4e74f6f303",
+    "group": "Dammah (u)",
+    "arabic": "صُ",
+    "cue": "shu",
+    "source": "mengaji/madaniyyah/madaniyyah-05-01"
+  },
+  {
+    "index": 71,
+    "key": "011f542ecc5a55d7",
+    "group": "Dammah (u)",
+    "arabic": "ضُ",
+    "cue": "dhu",
+    "source": "mengaji/madaniyyah/madaniyyah-05-01"
+  },
+  {
+    "index": 72,
+    "key": "bed40eceac9f8c60",
+    "group": "Dammah (u)",
+    "arabic": "طُ",
+    "cue": "thu",
+    "source": "mengaji/madaniyyah/madaniyyah-05-01"
+  },
+  {
+    "index": 73,
+    "key": "08573dba13419cbb",
+    "group": "Dammah (u)",
+    "arabic": "ظُ",
+    "cue": "zhu",
+    "source": "mengaji/madaniyyah/madaniyyah-05-01"
+  },
+  {
+    "index": 74,
+    "key": "333eaf2ed543ed33",
+    "group": "Dammah (u)",
+    "arabic": "عُ",
+    "cue": "'u",
+    "source": "mengaji/madaniyyah/madaniyyah-05-01"
+  },
+  {
+    "index": 75,
+    "key": "7ac0f5e0e288a4ee",
+    "group": "Dammah (u)",
+    "arabic": "غُ",
+    "cue": "ghu",
+    "source": "mengaji/madaniyyah/madaniyyah-05-01"
+  },
+  {
+    "index": 76,
+    "key": "3c746412d3f98b9f",
+    "group": "Dammah (u)",
+    "arabic": "فُ",
+    "cue": "fu",
+    "source": "mengaji/madaniyyah/madaniyyah-05-01"
+  },
+  {
+    "index": 77,
+    "key": "be2003f48f46bf25",
+    "group": "Dammah (u)",
+    "arabic": "قُ",
+    "cue": "qu",
+    "source": "mengaji/madaniyyah/madaniyyah-05-01"
+  },
+  {
+    "index": 78,
+    "key": "1ecfdc4405e46f46",
+    "group": "Dammah (u)",
+    "arabic": "كُ",
+    "cue": "ku",
+    "source": "mengaji/madaniyyah/madaniyyah-05-01"
+  },
+  {
+    "index": 79,
+    "key": "590103fab1c85093",
+    "group": "Dammah (u)",
+    "arabic": "لُ",
+    "cue": "lu",
+    "source": "mengaji/madaniyyah/madaniyyah-05-01"
+  },
+  {
+    "index": 80,
+    "key": "38be6acc8a7c7ba6",
+    "group": "Dammah (u)",
+    "arabic": "مُ",
+    "cue": "mu",
+    "source": "mengaji/madaniyyah/madaniyyah-05-01"
+  },
+  {
+    "index": 81,
+    "key": "0072aca77235ac08",
+    "group": "Dammah (u)",
+    "arabic": "نُ",
+    "cue": "nu",
+    "source": "mengaji/madaniyyah/madaniyyah-05-01"
+  },
+  {
+    "index": 82,
+    "key": "47ef3b69fe42ebf9",
+    "group": "Dammah (u)",
+    "arabic": "هُ",
+    "cue": "hu",
+    "source": "mengaji/madaniyyah/madaniyyah-05-01"
+  },
+  {
+    "index": 83,
+    "key": "14a22c37bb10d251",
+    "group": "Dammah (u)",
+    "arabic": "وُ",
+    "cue": "wu",
+    "source": "mengaji/madaniyyah/madaniyyah-05-01"
+  },
+  {
+    "index": 84,
+    "key": "cc36469cb27f36a4",
+    "group": "Dammah (u)",
+    "arabic": "يُ",
+    "cue": "yu",
+    "source": "mengaji/madaniyyah/madaniyyah-05-01"
+  },
+  {
+    "index": 85,
+    "key": "4bf19f5d448ec10c",
+    "group": "Fathatain (an)",
+    "arabic": "ءً",
+    "cue": "aan",
+    "source": "mengaji/nooraniyyah/noor-05-01"
+  },
+  {
+    "index": 86,
+    "key": "7a70a64c1020c15c",
+    "group": "Kasratain (in)",
+    "arabic": "بٍ",
+    "cue": "bin",
+    "source": "mengaji/madaniyyah/madaniyyah-06-02"
+  },
+  {
+    "index": 87,
+    "key": "2e3d179488aae1e7",
+    "group": "Kasratain (in)",
+    "arabic": "تٍ",
+    "cue": "tin",
+    "source": "mengaji/madaniyyah/madaniyyah-06-02"
+  },
+  {
+    "index": 88,
+    "key": "e49acfd02fd1913a",
+    "group": "Kasratain (in)",
+    "arabic": "مٍ",
+    "cue": "min",
+    "source": "mengaji/madaniyyah/madaniyyah-06-02"
+  },
+  {
+    "index": 89,
+    "key": "63eefac0857afc5e",
+    "group": "Kasratain (in)",
+    "arabic": "ءٍ",
+    "cue": "ain",
+    "source": "mengaji/nooraniyyah/noor-05-02"
+  },
+  {
+    "index": 90,
+    "key": "21081b9a8b2288d0",
+    "group": "Kasratain (in)",
+    "arabic": "ثٍ",
+    "cue": "tsin",
+    "source": "mengaji/nooraniyyah/noor-05-02"
+  },
+  {
+    "index": 91,
+    "key": "b4889e783ac00e75",
+    "group": "Kasratain (in)",
+    "arabic": "جٍ",
+    "cue": "jin",
+    "source": "mengaji/nooraniyyah/noor-05-02"
+  },
+  {
+    "index": 92,
+    "key": "7bb177eaf603e64b",
+    "group": "Kasratain (in)",
+    "arabic": "حٍ",
+    "cue": "hin",
+    "source": "mengaji/nooraniyyah/noor-05-02"
+  },
+  {
+    "index": 93,
+    "key": "2575c4dd79d7f735",
+    "group": "Kasratain (in)",
+    "arabic": "خٍ",
+    "cue": "khin",
+    "source": "mengaji/nooraniyyah/noor-05-02"
+  },
+  {
+    "index": 94,
+    "key": "d92c5a05c4f55faf",
+    "group": "Kasratain (in)",
+    "arabic": "دٍ",
+    "cue": "din",
+    "source": "mengaji/nooraniyyah/noor-05-02"
+  },
+  {
+    "index": 95,
+    "key": "e723686ec3129339",
+    "group": "Kasratain (in)",
+    "arabic": "ذٍ",
+    "cue": "dzin",
+    "source": "mengaji/nooraniyyah/noor-05-02"
+  },
+  {
+    "index": 96,
+    "key": "0b2aa1d908e31aa8",
+    "group": "Kasratain (in)",
+    "arabic": "رٍ",
+    "cue": "rin",
+    "source": "mengaji/nooraniyyah/noor-05-02"
+  },
+  {
+    "index": 97,
+    "key": "8e9d7abc795684ba",
+    "group": "Kasratain (in)",
+    "arabic": "زٍ",
+    "cue": "zin",
+    "source": "mengaji/nooraniyyah/noor-05-02"
+  },
+  {
+    "index": 98,
+    "key": "c3e7effbf7e854a5",
+    "group": "Kasratain (in)",
+    "arabic": "سٍ",
+    "cue": "sin",
+    "source": "mengaji/nooraniyyah/noor-05-02"
+  },
+  {
+    "index": 99,
+    "key": "2c0f26111cc35c5a",
+    "group": "Kasratain (in)",
+    "arabic": "شٍ",
+    "cue": "syin",
+    "source": "mengaji/nooraniyyah/noor-05-02"
+  },
+  {
+    "index": 100,
+    "key": "2a63bc7ae5980de8",
+    "group": "Kasratain (in)",
+    "arabic": "صٍ",
+    "cue": "shin",
+    "source": "mengaji/nooraniyyah/noor-05-02"
+  },
+  {
+    "index": 101,
+    "key": "a2ee61e2477ade9c",
+    "group": "Kasratain (in)",
+    "arabic": "ضٍ",
+    "cue": "dhin",
+    "source": "mengaji/nooraniyyah/noor-05-02"
+  },
+  {
+    "index": 102,
+    "key": "5feadc2325586349",
+    "group": "Kasratain (in)",
+    "arabic": "طٍ",
+    "cue": "thin",
+    "source": "mengaji/nooraniyyah/noor-05-02"
+  },
+  {
+    "index": 103,
+    "key": "7690a5d1b658973f",
+    "group": "Kasratain (in)",
+    "arabic": "ظٍ",
+    "cue": "zhin",
+    "source": "mengaji/nooraniyyah/noor-05-02"
+  },
+  {
+    "index": 104,
+    "key": "966e104949f60306",
+    "group": "Kasratain (in)",
+    "arabic": "عٍ",
+    "cue": "'in",
+    "source": "mengaji/nooraniyyah/noor-05-02"
+  },
+  {
+    "index": 105,
+    "key": "e1062d6860f4daa2",
+    "group": "Kasratain (in)",
+    "arabic": "غٍ",
+    "cue": "ghin",
+    "source": "mengaji/nooraniyyah/noor-05-02"
+  },
+  {
+    "index": 106,
+    "key": "d8b4e864336d7455",
+    "group": "Kasratain (in)",
+    "arabic": "فٍ",
+    "cue": "fin",
+    "source": "mengaji/nooraniyyah/noor-05-02"
+  },
+  {
+    "index": 107,
+    "key": "ddd9cfa076271a39",
+    "group": "Kasratain (in)",
+    "arabic": "قٍ",
+    "cue": "qin",
+    "source": "mengaji/nooraniyyah/noor-05-02"
+  },
+  {
+    "index": 108,
+    "key": "aa5c0ea4695ab150",
+    "group": "Kasratain (in)",
+    "arabic": "كٍ",
+    "cue": "kin",
+    "source": "mengaji/nooraniyyah/noor-05-02"
+  },
+  {
+    "index": 109,
+    "key": "a1b51e2e587668e9",
+    "group": "Kasratain (in)",
+    "arabic": "لٍ",
+    "cue": "lin",
+    "source": "mengaji/nooraniyyah/noor-05-02"
+  },
+  {
+    "index": 110,
+    "key": "286248db6c7462ae",
+    "group": "Kasratain (in)",
+    "arabic": "نٍ",
+    "cue": "nin",
+    "source": "mengaji/nooraniyyah/noor-05-02"
+  },
+  {
+    "index": 111,
+    "key": "d7ff42883cf7217b",
+    "group": "Kasratain (in)",
+    "arabic": "هٍ",
+    "cue": "hin",
+    "source": "mengaji/nooraniyyah/noor-05-02"
+  },
+  {
+    "index": 112,
+    "key": "38b16dd25f630b31",
+    "group": "Kasratain (in)",
+    "arabic": "وٍ",
+    "cue": "win",
+    "source": "mengaji/nooraniyyah/noor-05-02"
+  },
+  {
+    "index": 113,
+    "key": "a942d07f24b49af6",
+    "group": "Kasratain (in)",
+    "arabic": "يٍ",
+    "cue": "yin",
+    "source": "mengaji/nooraniyyah/noor-05-02"
+  },
+  {
+    "index": 114,
+    "key": "018ab98ea960ee16",
+    "group": "Dammatain (un)",
+    "arabic": "بٌ",
+    "cue": "bun",
+    "source": "mengaji/madaniyyah/madaniyyah-06-03"
+  },
+  {
+    "index": 115,
+    "key": "c4efc2e45476be2f",
+    "group": "Dammatain (un)",
+    "arabic": "تٌ",
+    "cue": "tun",
+    "source": "mengaji/madaniyyah/madaniyyah-06-03"
+  },
+  {
+    "index": 116,
+    "key": "d7b9faa66a6fe0a1",
+    "group": "Dammatain (un)",
+    "arabic": "مٌ",
+    "cue": "mun",
+    "source": "mengaji/madaniyyah/madaniyyah-06-03"
+  },
+  {
+    "index": 117,
+    "key": "feab1f37063f22d0",
+    "group": "Dammatain (un)",
+    "arabic": "ءٌ",
+    "cue": "aun",
+    "source": "mengaji/nooraniyyah/noor-05-03"
+  },
+  {
+    "index": 118,
+    "key": "65b8300d786336f6",
+    "group": "Dammatain (un)",
+    "arabic": "ثٌ",
+    "cue": "tsun",
+    "source": "mengaji/nooraniyyah/noor-05-03"
+  },
+  {
+    "index": 119,
+    "key": "fa3fd9b31f30524c",
+    "group": "Dammatain (un)",
+    "arabic": "جٌ",
+    "cue": "jun",
+    "source": "mengaji/nooraniyyah/noor-05-03"
+  },
+  {
+    "index": 120,
+    "key": "c70f5d19a489e47a",
+    "group": "Dammatain (un)",
+    "arabic": "حٌ",
+    "cue": "hun",
+    "source": "mengaji/nooraniyyah/noor-05-03"
+  },
+  {
+    "index": 121,
+    "key": "a277183e0d71864a",
+    "group": "Dammatain (un)",
+    "arabic": "خٌ",
+    "cue": "khun",
+    "source": "mengaji/nooraniyyah/noor-05-03"
+  },
+  {
+    "index": 122,
+    "key": "a6adda92113f26c8",
+    "group": "Dammatain (un)",
+    "arabic": "دٌ",
+    "cue": "dun",
+    "source": "mengaji/nooraniyyah/noor-05-03"
+  },
+  {
+    "index": 123,
+    "key": "8fdf4cb97f6e518d",
+    "group": "Dammatain (un)",
+    "arabic": "ذٌ",
+    "cue": "dzun",
+    "source": "mengaji/nooraniyyah/noor-05-03"
+  },
+  {
+    "index": 124,
+    "key": "b7ec69cdae6e31f1",
+    "group": "Dammatain (un)",
+    "arabic": "رٌ",
+    "cue": "run",
+    "source": "mengaji/nooraniyyah/noor-05-03"
+  },
+  {
+    "index": 125,
+    "key": "b039b70dfe93f846",
+    "group": "Dammatain (un)",
+    "arabic": "زٌ",
+    "cue": "zun",
+    "source": "mengaji/nooraniyyah/noor-05-03"
+  },
+  {
+    "index": 126,
+    "key": "ee0ec3bc915fb936",
+    "group": "Dammatain (un)",
+    "arabic": "سٌ",
+    "cue": "sun",
+    "source": "mengaji/nooraniyyah/noor-05-03"
+  },
+  {
+    "index": 127,
+    "key": "e3e89a1067b6156d",
+    "group": "Dammatain (un)",
+    "arabic": "شٌ",
+    "cue": "syun",
+    "source": "mengaji/nooraniyyah/noor-05-03"
+  },
+  {
+    "index": 128,
+    "key": "5201708108353a23",
+    "group": "Dammatain (un)",
+    "arabic": "صٌ",
+    "cue": "shun",
+    "source": "mengaji/nooraniyyah/noor-05-03"
+  },
+  {
+    "index": 129,
+    "key": "b7745c42c8a15559",
+    "group": "Dammatain (un)",
+    "arabic": "ضٌ",
+    "cue": "dhun",
+    "source": "mengaji/nooraniyyah/noor-05-03"
+  },
+  {
+    "index": 130,
+    "key": "febb705ccd72b8b4",
+    "group": "Dammatain (un)",
+    "arabic": "طٌ",
+    "cue": "thun",
+    "source": "mengaji/nooraniyyah/noor-05-03"
+  },
+  {
+    "index": 131,
+    "key": "b036cb4a6407907b",
+    "group": "Dammatain (un)",
+    "arabic": "ظٌ",
+    "cue": "zhun",
+    "source": "mengaji/nooraniyyah/noor-05-03"
+  },
+  {
+    "index": 132,
+    "key": "f7e8382f5918b2b3",
+    "group": "Dammatain (un)",
+    "arabic": "عٌ",
+    "cue": "'un",
+    "source": "mengaji/nooraniyyah/noor-05-03"
+  },
+  {
+    "index": 133,
+    "key": "abed148603f44fd5",
+    "group": "Dammatain (un)",
+    "arabic": "غٌ",
+    "cue": "ghun",
+    "source": "mengaji/nooraniyyah/noor-05-03"
+  },
+  {
+    "index": 134,
+    "key": "35c6177040cda16e",
+    "group": "Dammatain (un)",
+    "arabic": "فٌ",
+    "cue": "fun",
+    "source": "mengaji/nooraniyyah/noor-05-03"
+  },
+  {
+    "index": 135,
+    "key": "ff525a43cc889e0f",
+    "group": "Dammatain (un)",
+    "arabic": "قٌ",
+    "cue": "qun",
+    "source": "mengaji/nooraniyyah/noor-05-03"
+  },
+  {
+    "index": 136,
+    "key": "31877b34c2554b92",
+    "group": "Dammatain (un)",
+    "arabic": "كٌ",
+    "cue": "kun",
+    "source": "mengaji/nooraniyyah/noor-05-03"
+  },
+  {
+    "index": 137,
+    "key": "104ab5b09adaa8eb",
+    "group": "Dammatain (un)",
+    "arabic": "لٌ",
+    "cue": "lun",
+    "source": "mengaji/nooraniyyah/noor-05-03"
+  },
+  {
+    "index": 138,
+    "key": "f0237c2c44ccbfe6",
+    "group": "Dammatain (un)",
+    "arabic": "نٌ",
+    "cue": "nun",
+    "source": "mengaji/nooraniyyah/noor-05-03"
+  },
+  {
+    "index": 139,
+    "key": "f01fd45efdf735b6",
+    "group": "Dammatain (un)",
+    "arabic": "هٌ",
+    "cue": "hun",
+    "source": "mengaji/nooraniyyah/noor-05-03"
+  },
+  {
+    "index": 140,
+    "key": "192b133ca0c80272",
+    "group": "Dammatain (un)",
+    "arabic": "وٌ",
+    "cue": "wun",
+    "source": "mengaji/nooraniyyah/noor-05-03"
+  },
+  {
+    "index": 141,
+    "key": "8d26200574634d4d",
+    "group": "Dammatain (un)",
+    "arabic": "يٌ",
+    "cue": "yun",
+    "source": "mengaji/nooraniyyah/noor-05-03"
+  }
+]

@@ -30,6 +30,7 @@ import androidx.compose.ui.window.Dialog
 import com.example.audio.IndonesianTtsSpeaker
 import com.example.data.voice.VoicePackManager
 import com.example.data.voice.VoicePackPlanner
+import com.example.data.voice.VoicePackScope
 import com.example.data.voice.VoicePackState
 import com.example.ui.theme.ClayCardLip
 import com.example.ui.theme.ClayCocoa
@@ -66,21 +67,35 @@ fun VoicePackCard(modifier: Modifier = Modifier) {
     val context = LocalContext.current
     val manager = remember(context) { VoicePackManager.get(context) }
     val state by manager.state.collectAsState()
+    val scopeChoice by manager.scopeChoice.collectAsState()
+    val hasSplitScopes by manager.hasSplitScopes.collectAsState()
+    val k12Bytes by manager.k12RemainingBytes.collectAsState()
+    val allBytes by manager.allRemainingBytes.collectAsState()
     var askMobileData by remember { mutableStateOf(false) }
 
     LaunchedEffect(manager) { manager.refresh() }
 
     val start: () -> Unit = {
-        if (manager.isMetered()) askMobileData = true else manager.download()
+        if (manager.isMetered()) askMobileData = true else manager.download(scopeChoice)
     }
 
-    VoicePackCardContent(state = state, onDownload = start, onStop = manager::cancel, modifier = modifier)
+    VoicePackCardContent(
+        state = state,
+        scopeChoice = scopeChoice,
+        hasSplitScopes = hasSplitScopes,
+        k12Bytes = k12Bytes,
+        allBytes = allBytes,
+        onSelectScope = manager::selectScope,
+        onDownload = start,
+        onStop = manager::cancel,
+        modifier = modifier
+    )
 
     if (askMobileData) {
         MobileDataDialog(
             bytes = (state as? VoicePackState.Missing)?.bytes ?: (state as? VoicePackState.UpdateAvailable)?.bytes
             ?: (state as? VoicePackState.Error)?.bytes,
-            onYes = { askMobileData = false; manager.download() },
+            onYes = { askMobileData = false; manager.download(scopeChoice) },
             onNo = { askMobileData = false }
         )
     }
@@ -91,7 +106,12 @@ fun VoicePackCardContent(
     state: VoicePackState,
     onDownload: () -> Unit,
     onStop: () -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    scopeChoice: VoicePackScope = VoicePackScope.ALL,
+    hasSplitScopes: Boolean = false,
+    k12Bytes: Long? = null,
+    allBytes: Long? = null,
+    onSelectScope: (VoicePackScope) -> Unit = {}
 ) {
     ClayGlassCard(
         fillColor = ClayGlassWhite,
@@ -156,6 +176,37 @@ fun VoicePackCardContent(
                     lipColor = pillLip,
                     textColor = ClayCocoa
                 )
+            }
+
+            if (hasSplitScopes && state !is VoicePackState.Downloading) {
+                val canSwitch = (allBytes ?: 0L) > 0L || (k12Bytes ?: 0L) > 0L
+                if (canSwitch) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        val k12Selected = scopeChoice == VoicePackScope.K12
+                        val allSelected = scopeChoice == VoicePackScope.ALL
+                        ClayGlassButton(
+                            text = "Kelas 1–2" + mbText(k12Bytes).let { if (it.isEmpty()) "" else " • $it" },
+                            onClick = { onSelectScope(VoicePackScope.K12) },
+                            fillColor = if (k12Selected) ClayMintTint else ClayCreamCanvas,
+                            lipColor = if (k12Selected) ClayMintTintLip else ClayCardLip,
+                            textColor = ClayCocoa,
+                            contentPadding = PaddingValues(horizontal = 10.dp, vertical = 8.dp),
+                            modifier = Modifier.weight(1f).testTag("voice_scope_k12")
+                        )
+                        ClayGlassButton(
+                            text = "Semua" + mbText(allBytes).let { if (it.isEmpty()) "" else " • $it" },
+                            onClick = { onSelectScope(VoicePackScope.ALL) },
+                            fillColor = if (allSelected) ClayMintTint else ClayCreamCanvas,
+                            lipColor = if (allSelected) ClayMintTintLip else ClayCardLip,
+                            textColor = ClayCocoa,
+                            contentPadding = PaddingValues(horizontal = 10.dp, vertical = 8.dp),
+                            modifier = Modifier.weight(1f).testTag("voice_scope_all")
+                        )
+                    }
+                }
             }
 
             if (state is VoicePackState.Downloading) {

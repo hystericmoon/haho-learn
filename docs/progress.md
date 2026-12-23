@@ -3,14 +3,17 @@
 Last updated: 2026-12-23
 
 ## Next up
-1. With user approval: publish **`voice-pack` v12** (`voice-025.zip` `3.22 MB` + `voice-index.json`, `28,848 / 28,989` = `99.51%`, `141` bare single-letter Qaidah tiles held back safely) and commit/push **`v1.23` (build 25)** (`content-growth` & `main`).
-2. Replace the **`141` held single-letter Qaidah tiles** (`build/voice/higgs_v12/held_141_qaidah_letters.json`) with verified human Qaidah/Hijaiyah recordings.
-3. *(Optional)* Split voice packs by grade/subject (~90–115 MB for Kelas 1–2 instead of 330.4 MB) and pause/retire the old Gemini TTS backup queue.
+1. Record or source real human recordings for the **`141` held single-letter Qaidah tiles** using [qaidah-141-recording-sheet.html](printable/qaidah-141-recording-sheet.html) + `scripts/voice/import_qaidah_clips.py`.
+2. *(Manual)* Toggle off the old **"Daily Haho Voice Batches"** Antigravity automation if still enabled (retired in `docs/voice-clips.md`).
 
 First prompt to type:
-> Read PROGRESS.md and docs/progress.md. Confirm voice-pack v12 and v1.23 are published, then plan real human audio for the 141 held single-letter Qaidah tiles.
+> Read PROGRESS.md and docs/progress.md. Import human Qaidah recordings for the 141 held single-letter tiles and pack voice-pack v13.
 
 ## History
+- 2026-12-23: Finished follow-up items locally after **`v1.23 (build 25)`** went live as `Latest` (`d16b1cd`) and **`voice-pack` v12** went live (`28,848 / 28,989`, `99.51%`):
+  - **141 Qaidah single-letter human recording kit:** audited public GitHub Qaidah repos (none carried a verified repo LICENSE, so no unlicensed audio was copied); built printable RTL [qaidah-141-recording-sheet.html](printable/qaidah-141-recording-sheet.html) + `qaidah-141-manifest.json` (`141` tiles: Fathah 28, Kasrah 28, Dammah 28, Fathatain 1, Kasratain 28, Dammatain 28) + `scripts/voice/import_qaidah_clips.py` (`--single` or `--dir`, normalized Opus 24 kHz + review HTML).
+  - **Grade-split voice downloads (backward-compatible, local uncommitted):** added optional `group` (`"core"` / `"advanced"`) + `VoicePackScope` (`K12` **`122.2 MB`** vs `ALL` **`330.4 MB`**) in `VoicePackIndex.kt`, `VoicePackManager.kt`, `VoicePackCard.kt`, and `VoicePackPlannerTest.kt` (saves **`208 MB` / 63%** for Kelas 1–2 families; zero zip re-uploads; older builds ignore `group` safely).
+  - **Retired old Gemini TTS & OmniVoice docs:** updated `docs/voice-clips.md` and `docs/voice-pack.md`.
 - 2026-12-23: Rebuilt **Puzzle Juz 30** to **Option B ("Cozy Puzzle Desk + Lanjut Main Hero")**, prepared **Tajwid-safe `voice-pack` v12** locally (not uploaded yet), and bumped **`v1.23` (build 25)** locally (not pushed yet):
   - **Pulled AI Studio `f9520b7`** into `content-growth` & synced local `main` (Juz 30 Puzzle mode + 5 missing screens in `VoiceTextDumpTest.kt`).
   - **Option B UX polish (`Juz30PuzzleScreen.kt`, `Juz30GameplayScreen.kt`):** smart `LANJUT MAIN` hero with 1-tap `Main ▶`, merged 1-row phone-landscape bar (~3 Surah rows visible), zero-scroll 2-column Stage Picker (all 7 An-Naba stages fit on 360dp phone), vertically centered Cozy Puzzle Desk with attached `Dengar Qari` / `Lihat Arti` pills + word tray dock, balanced phone-landscape gameplay (`MissingAyah` stays 2-col), fixed `.widthIn().fillMaxWidth()` modifier order on Stage Picker & Celebration card, and cleared all narrow-phone text truncations (verified across all 8 Robolectric PNG renders).

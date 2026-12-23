@@ -102,4 +102,29 @@ class VoicePackPlannerTest {
         assertEquals(1, VoicePackPlanner.megabytes(10))
         assertEquals(135, VoicePackPlanner.megabytes(135_200_000))
     }
+
+    @Test
+    fun `grade scopes filter core vs all and stay backward compatible`() {
+        val splitIndex = VoiceIndex(
+            version = 12,
+            packs = listOf(
+                VoicePackFile("voice-001.zip", sha, 120_000_000, listOf(k1), group = VoicePackFile.GROUP_CORE),
+                VoicePackFile("voice-002.zip", shaB, 210_000_000, listOf(k2), group = VoicePackFile.GROUP_ADVANCED)
+            )
+        )
+        assertTrue(VoicePackPlanner.hasSplitScopes(splitIndex))
+        assertEquals(listOf("voice-001.zip"), VoicePackPlanner.packsForScope(splitIndex, VoicePackScope.K12).map { it.name })
+        assertEquals(120_000_000L, VoicePackPlanner.bytesNeeded(splitIndex, emptySet(), VoicePackScope.K12))
+        assertEquals(330_000_000L, VoicePackPlanner.bytesNeeded(splitIndex, emptySet(), VoicePackScope.ALL))
+
+        // After K12 install, K12 is READY and switching to ALL only downloads the advanced delta.
+        val installedK12 = setOf("voice-001.zip:$sha")
+        assertEquals(VoicePackPlanner.Status.READY, VoicePackPlanner.status(splitIndex, installedK12, false, VoicePackScope.K12))
+        assertEquals(VoicePackPlanner.Status.UPDATE, VoicePackPlanner.status(splitIndex, installedK12, false, VoicePackScope.ALL))
+        assertEquals(210_000_000L, VoicePackPlanner.bytesNeeded(splitIndex, installedK12, VoicePackScope.ALL))
+
+        // Legacy index without group falls back safely to ALL.
+        assertFalse(VoicePackPlanner.hasSplitScopes(index()))
+        assertEquals(2, VoicePackPlanner.packsForScope(index(), VoicePackScope.K12).size)
+    }
 }

@@ -16,8 +16,8 @@ android {
     applicationId = "com.aistudio.haholearn.kmdrtx"
     minSdk = 24
     targetSdk = 36
-    versionCode = 25
-    versionName = "1.23"
+    versionCode = 26
+    versionName = "1.24"
 
     testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
   }
