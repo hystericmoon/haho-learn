@@ -1,15 +1,21 @@
 # Progress
 
-Last updated: 2026-12-22
+Last updated: 2026-12-23
 
 ## Next up
-1. Generate **`voice-pack` v12** (`924` unique clips across Mengaji `786`, Flashcards `59`, Tracing `46`, Speaking `22`, Co-Play `11`) using the updated `VoiceTextDumpTest.kt`, and spot-check Mengaji before publishing.
-2. *(Optional)* Split voice packs by grade/subject (e.g., Kelas 1–2 only ~90–115 MB instead of 327 MB) so smaller families download less.
+1. With user approval: publish **`voice-pack` v12** (`voice-025.zip` `3.22 MB` + `voice-index.json`, `28,848 / 28,989` = `99.51%`, `141` bare single-letter Qaidah tiles held back safely) and commit/push **`v1.23` (build 25)** (`content-growth` & `main`).
+2. Replace the **`141` held single-letter Qaidah tiles** (`build/voice/higgs_v12/held_141_qaidah_letters.json`) with verified human Qaidah/Hijaiyah recordings.
+3. *(Optional)* Split voice packs by grade/subject (~90–115 MB for Kelas 1–2 instead of 330.4 MB) and pause/retire the old Gemini TTS backup queue.
 
 First prompt to type:
-> Read PROGRESS.md and docs/progress.md. Re-dump texts.json from the updated VoiceTextDumpTest.kt and generate voice-pack v12 (924 missing clips), then spot-check Mengaji clips.
+> Read PROGRESS.md and docs/progress.md. Confirm voice-pack v12 and v1.23 are published, then plan real human audio for the 141 held single-letter Qaidah tiles.
 
 ## History
+- 2026-12-23: Rebuilt **Puzzle Juz 30** to **Option B ("Cozy Puzzle Desk + Lanjut Main Hero")**, prepared **Tajwid-safe `voice-pack` v12** locally (not uploaded yet), and bumped **`v1.23` (build 25)** locally (not pushed yet):
+  - **Pulled AI Studio `f9520b7`** into `content-growth` & synced local `main` (Juz 30 Puzzle mode + 5 missing screens in `VoiceTextDumpTest.kt`).
+  - **Option B UX polish (`Juz30PuzzleScreen.kt`, `Juz30GameplayScreen.kt`):** smart `LANJUT MAIN` hero with 1-tap `Main ▶`, merged 1-row phone-landscape bar (~3 Surah rows visible), zero-scroll 2-column Stage Picker (all 7 An-Naba stages fit on 360dp phone), vertically centered Cozy Puzzle Desk with attached `Dengar Qari` / `Lihat Arti` pills + word tray dock, balanced phone-landscape gameplay (`MissingAyah` stays 2-col), fixed `.widthIn().fillMaxWidth()` modifier order on Stage Picker & Celebration card, and cleared all narrow-phone text truncations (verified across all 8 Robolectric PNG renders).
+  - **`voice-pack` v12 (local, ready to publish):** re-dumped `texts.json` (`28,989` keys), generated all `924 / 924` missing clips on Colab L4 via `haho_v12_l4.ipynb` (`0` failed, auto-stopped cleanly, `198.43` units left). Spot-check caught Higgs v3 hallucinations & `ar_bismillah.wav` leaks on **bare 1-letter Qaidah tiles (`len <= 2`, `141` clips)**; held all `141` back safely (`held_141_qaidah_letters.json`). Multi-letter Mengaji (`645` clips, `0` outliers, `12/12` sampled spotless) + Studio (`138` clips: Flashcards `59`, Tracing `46`, Speaking `22`, Co-Play `11`) packed into `voice-025.zip` (**`788` clips incl. `5` indexed from v1–v8 zips, `3.22 MB`**, `sha256: 81642d21b4ba...`). Strict verify PASS: `25` packs (`voice-001..024` byte-identical to live v11), **`28,848 / 28,989` (`99.51%`)**, `330.4 MB` total, `0` held letters leaked.
+  - **Cleanup & `v1.23` prep:** bumped `app/build.gradle.kts` (`25 / "1.23"`) and `manifest.json`, deleted temp `haho_v10_inputs.zip` & `haho_v12_inputs.zip`.
 - 2026-12-22: Built **Cute 3D Clay + Glass "Puzzle Juz 30"** inside **Belajar Mengaji** alongside **Qaidah** (*Madaniyyah / Nooraniyyah*, zero Room migration, no version bump) and wired all 5 missing audio catalogs into `VoiceTextDumpTest.kt`:
   - **Data & Engine:** Added `Juz30Models.kt`, `Juz30Catalog.kt`, and `Juz30PuzzleEngine.kt` reading ONLY the 4 verified bundled JSON files (`juz30_ayat.json`, `juz30_metadata.json`, `juz30_latin.json`, `juz30_id_kemenag.json`, 37 Surahs / 564 ayahs). Supports `Terpendek` / `Urutan Surah` sorting, balanced 4–6 ayah stage splitting for long Surahs (no 1–2 ayah orphans), blended rounds across all 3 game modes (*Isi Kata Kosong*, *Lanjutkan Ayat*, *Ayat yang Hilang*) with normalized-Arabic distractor deduplication, 1–3 star scoring, and per-child `SharedPreferences` persistence (`juz30_stars_${child.cloudKey}`) awarding `+1 ★` Haho bonus star on first stage completion.
   - **Real Human Qari Audio & SFX:** Added `Juz30RecitationPlayer.kt` (EveryAyah HTTPS-only MP3 with primary `Husary_Muallim_128kbps` + fallback `Alafasy_128kbps`, bounded local cache in `filesDir/juz30_audio/`, excluded from Android backup, gentle Indonesian hint when offline & uncached, never uses AI TTS) and updated `ClaySoundEffects.kt` auto-ducking.

@@ -83,6 +83,7 @@ import com.example.R
 import com.example.audio.ClaySoundEffects
 import com.example.audio.Juz30AudioState
 import com.example.audio.Juz30RecitationPlayer
+import com.example.data.Juz30GameMode
 import com.example.data.Juz30PuzzleEngine
 import com.example.data.Juz30Round
 import com.example.data.Juz30Stage
@@ -261,10 +262,9 @@ internal fun Juz30GameplayScreen(
             .testTag("juz30_gameplay_root"),
         verticalArrangement = Arrangement.spacedBy(if (phoneLandscape) 6.dp else 10.dp)
     ) {
-        // 1. Compact HUD Top Bar
+        // 1. Compact HUD Top Bar (Qari & Hint stay inline on phone landscape, attached below Ayah elsewhere)
         Juz30GameplayTopBar(
             surah = surah,
-            stage = stage,
             roundIndex = roundIndex,
             totalRounds = rounds.size,
             streak = streak,
@@ -272,7 +272,7 @@ internal fun Juz30GameplayScreen(
             audioState = audioState,
             targetAyahNumber = targetAyah.ayah,
             compact = phoneLandscape,
-            isWide = isWide,
+            showInlineActions = phoneLandscape,
             onBack = {
                 recitationPlayer.stop()
                 onBackToMap()
@@ -314,7 +314,10 @@ internal fun Juz30GameplayScreen(
             }
         }
 
-        // 2. Adaptive Main Play Area: 2-column split on Phone Landscape, clean vertical on Portrait & Tablet
+        // 2. Adaptive Cozy Puzzle Desk:
+        //    - Phone Landscape + MissingAyah: 2-column split so 3-ayah sequence + 4 choices never clip.
+        //    - Phone Landscape + FillBlanks / ContinueAyah: calm centered stack (Ayah wide -> pills centered below).
+        //    - Phone Portrait & Tablet: vertically centered Cozy Desk with attached Dengar/Arti strip & tray dock.
         val boardModifier = Modifier
             .weight(1f)
             .fillMaxWidth()
@@ -324,18 +327,54 @@ internal fun Juz30GameplayScreen(
                 scaleY = bounceScale
             }
 
-        if (phoneLandscape) {
+        val onPickWordHandler: (Juz30WordChoice) -> Unit = { choice ->
+            handleFillBlankTap(
+                round = currentRound as Juz30Round.FillBlanks,
+                choice = choice,
+                filledSlots = filledSlots,
+                onWrong = {
+                    mistakes += 1
+                    streak = 0
+                    outcome = RoundOutcome.RETRY
+                    ClaySoundEffects.retry()
+                    triggerShake()
+                },
+                onCorrect = {
+                    streak += 1
+                    outcome = RoundOutcome.CORRECT
+                    ClaySoundEffects.correct()
+                }
+            )
+        }
+        val onPickChoiceHandler: (Juz30TextChoice) -> Unit = { choice ->
+            if (outcome != RoundOutcome.CORRECT) {
+                if (choice.isCorrect) {
+                    streak += 1
+                    outcome = RoundOutcome.CORRECT
+                    ClaySoundEffects.correct()
+                } else {
+                    mistakes += 1
+                    streak = 0
+                    wrongChoiceIds = wrongChoiceIds + choice.id
+                    outcome = RoundOutcome.RETRY
+                    ClaySoundEffects.retry()
+                    triggerShake()
+                }
+            }
+        }
+
+        if (phoneLandscape && currentRound.mode == Juz30GameMode.MISSING_AYAH) {
             Row(
                 modifier = boardModifier,
-                horizontalArrangement = Arrangement.spacedBy(10.dp)
+                horizontalArrangement = Arrangement.spacedBy(10.dp),
+                verticalAlignment = Alignment.CenterVertically
             ) {
-                // Left pane: Mode pill + Prompt + Optional Hint
                 Column(
                     modifier = Modifier
                         .weight(1f)
                         .fillMaxHeight()
                         .verticalScroll(rememberScrollState()),
-                    verticalArrangement = Arrangement.spacedBy(6.dp)
+                    verticalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterVertically)
                 ) {
                     Juz30ModeHeaderPill(round = currentRound, outcome = outcome, compact = true)
                     Juz30RoundPromptCard(
@@ -343,6 +382,15 @@ internal fun Juz30GameplayScreen(
                         filledSlots = filledSlots,
                         outcome = outcome,
                         compact = true,
+                        isWide = false,
+                        showAttachedActions = false,
+                        showHint = showHint,
+                        audioState = audioState,
+                        onPlayQari = { recitationPlayer.playAyah(targetAyah.surah, targetAyah.ayah) },
+                        onToggleHint = {
+                            ClaySoundEffects.tap()
+                            showHint = !showHint
+                        },
                         onClearSlot = { blankWordIdx ->
                             if (outcome != RoundOutcome.CORRECT) {
                                 ClaySoundEffects.tap()
@@ -360,13 +408,12 @@ internal fun Juz30GameplayScreen(
                     }
                 }
 
-                // Right pane: Word bank or 4 choices
                 Column(
                     modifier = Modifier
                         .weight(1f)
                         .fillMaxHeight()
                         .verticalScroll(rememberScrollState()),
-                    verticalArrangement = Arrangement.spacedBy(6.dp)
+                    verticalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterVertically)
                 ) {
                     Juz30RoundInteractionTray(
                         round = currentRound,
@@ -375,116 +422,84 @@ internal fun Juz30GameplayScreen(
                         outcome = outcome,
                         compact = true,
                         isWide = false,
-                        onPickWord = { choice ->
-                            handleFillBlankTap(
-                                round = currentRound as Juz30Round.FillBlanks,
-                                choice = choice,
-                                filledSlots = filledSlots,
-                                onWrong = {
-                                    mistakes += 1
-                                    streak = 0
-                                    outcome = RoundOutcome.RETRY
-                                    ClaySoundEffects.retry()
-                                    triggerShake()
-                                },
-                                onCorrect = {
-                                    streak += 1
-                                    outcome = RoundOutcome.CORRECT
-                                    ClaySoundEffects.correct()
-                                }
-                            )
-                        },
-                        onPickChoice = { choice ->
-                            if (outcome == RoundOutcome.CORRECT) return@Juz30RoundInteractionTray
-                            if (choice.isCorrect) {
-                                streak += 1
-                                outcome = RoundOutcome.CORRECT
-                                ClaySoundEffects.correct()
-                            } else {
-                                mistakes += 1
-                                streak = 0
-                                wrongChoiceIds = wrongChoiceIds + choice.id
-                                outcome = RoundOutcome.RETRY
-                                ClaySoundEffects.retry()
-                                triggerShake()
-                            }
-                        }
+                        onPickWord = onPickWordHandler,
+                        onPickChoice = onPickChoiceHandler
                     )
                 }
             }
         } else {
-            Column(
-                modifier = boardModifier.verticalScroll(rememberScrollState()),
-                verticalArrangement = Arrangement.spacedBy(12.dp)
+            Box(
+                modifier = boardModifier,
+                contentAlignment = Alignment.Center
             ) {
-                Juz30ModeHeaderPill(round = currentRound, outcome = outcome, compact = false)
-
-                Juz30RoundPromptCard(
-                    round = currentRound,
-                    filledSlots = filledSlots,
-                    outcome = outcome,
-                    compact = false,
-                    onClearSlot = { blankWordIdx ->
-                        if (outcome != RoundOutcome.CORRECT) {
-                            ClaySoundEffects.tap()
-                            filledSlots.remove(blankWordIdx)
-                            if (outcome == RoundOutcome.RETRY) outcome = RoundOutcome.PLAYING
-                        }
-                    }
-                )
-
-                AnimatedVisibility(visible = showHint, enter = fadeIn(), exit = fadeOut()) {
-                    Juz30HintCard(
-                        latin = targetAyah.latin,
-                        translationId = targetAyah.translationId,
-                        compact = false
+                Column(
+                    modifier = Modifier
+                        .widthIn(max = if (isWide && !phoneLandscape) 780.dp else 720.dp)
+                        .fillMaxWidth()
+                        .verticalScroll(rememberScrollState()),
+                    horizontalAlignment = Alignment.CenterHorizontally,
+                    verticalArrangement = Arrangement.spacedBy(
+                        if (phoneLandscape) 8.dp else if (isWide) 16.dp else 14.dp,
+                        Alignment.CenterVertically
                     )
-                }
+                ) {
+                    Juz30ModeHeaderPill(round = currentRound, outcome = outcome, compact = phoneLandscape)
 
-                Juz30RoundInteractionTray(
-                    round = currentRound,
-                    filledSlots = filledSlots,
-                    wrongChoiceIds = wrongChoiceIds,
-                    outcome = outcome,
-                    compact = false,
-                    isWide = isWide,
-                    onPickWord = { choice ->
-                        handleFillBlankTap(
-                            round = currentRound as Juz30Round.FillBlanks,
-                            choice = choice,
-                            filledSlots = filledSlots,
-                            onWrong = {
-                                mistakes += 1
-                                streak = 0
-                                outcome = RoundOutcome.RETRY
-                                ClaySoundEffects.retry()
-                                triggerShake()
-                            },
-                            onCorrect = {
-                                streak += 1
-                                outcome = RoundOutcome.CORRECT
-                                ClaySoundEffects.correct()
+                    Juz30RoundPromptCard(
+                        round = currentRound,
+                        filledSlots = filledSlots,
+                        outcome = outcome,
+                        compact = phoneLandscape,
+                        isWide = isWide,
+                        showAttachedActions = !phoneLandscape,
+                        showHint = showHint,
+                        audioState = audioState,
+                        onPlayQari = { recitationPlayer.playAyah(targetAyah.surah, targetAyah.ayah) },
+                        onToggleHint = {
+                            ClaySoundEffects.tap()
+                            showHint = !showHint
+                        },
+                        onClearSlot = { blankWordIdx ->
+                            if (outcome != RoundOutcome.CORRECT) {
+                                ClaySoundEffects.tap()
+                                filledSlots.remove(blankWordIdx)
+                                if (outcome == RoundOutcome.RETRY) outcome = RoundOutcome.PLAYING
                             }
-                        )
-                    },
-                    onPickChoice = { choice ->
-                        if (outcome == RoundOutcome.CORRECT) return@Juz30RoundInteractionTray
-                        if (choice.isCorrect) {
-                            streak += 1
-                            outcome = RoundOutcome.CORRECT
-                            ClaySoundEffects.correct()
-                        } else {
-                            mistakes += 1
-                            streak = 0
-                            wrongChoiceIds = wrongChoiceIds + choice.id
-                            outcome = RoundOutcome.RETRY
-                            ClaySoundEffects.retry()
-                            triggerShake()
                         }
-                    }
-                )
+                    )
 
-                Spacer(Modifier.height(8.dp))
+                    AnimatedVisibility(visible = showHint, enter = fadeIn(), exit = fadeOut()) {
+                        Juz30HintCard(
+                            latin = targetAyah.latin,
+                            translationId = targetAyah.translationId,
+                            compact = phoneLandscape
+                        )
+                    }
+
+                    // Soft docked puzzle-piece tray for tactile cohesion
+                    ClayGlassCard(
+                        fillColor = ClayGlassWhite.copy(alpha = 0.72f),
+                        lipColor = ClayCardLip.copy(alpha = 0.6f),
+                        cornerRadius = if (phoneLandscape) 20.dp else 26.dp,
+                        lipHeight = if (phoneLandscape) 3.dp else 4.dp,
+                        contentPadding = PaddingValues(
+                            horizontal = if (phoneLandscape) 10.dp else if (isWide) 18.dp else 12.dp,
+                            vertical = if (phoneLandscape) 8.dp else if (isWide) 16.dp else 14.dp
+                        ),
+                        modifier = Modifier.fillMaxWidth()
+                    ) {
+                        Juz30RoundInteractionTray(
+                            round = currentRound,
+                            filledSlots = filledSlots,
+                            wrongChoiceIds = wrongChoiceIds,
+                            outcome = outcome,
+                            compact = phoneLandscape,
+                            isWide = isWide || phoneLandscape,
+                            onPickWord = onPickWordHandler,
+                            onPickChoice = onPickChoiceHandler
+                        )
+                    }
+                }
             }
         }
     }
@@ -518,7 +533,6 @@ private fun handleFillBlankTap(
 @Composable
 private fun Juz30GameplayTopBar(
     surah: Juz30Surah,
-    stage: Juz30Stage,
     roundIndex: Int,
     totalRounds: Int,
     streak: Int,
@@ -526,13 +540,11 @@ private fun Juz30GameplayTopBar(
     audioState: Juz30AudioState,
     targetAyahNumber: Int,
     compact: Boolean,
-    isWide: Boolean,
+    showInlineActions: Boolean,
     onBack: () -> Unit,
     onPlayQari: () -> Unit,
     onToggleHint: () -> Unit
 ) {
-    val isLoadingAudio = audioState is Juz30AudioState.Loading
-    val isPlayingAudio = audioState is Juz30AudioState.Playing
     val progress = if (totalRounds > 0) ((roundIndex + 1).toFloat() / totalRounds.toFloat()).coerceIn(0f, 1f) else 0f
 
     Row(
@@ -540,7 +552,7 @@ private fun Juz30GameplayTopBar(
             .fillMaxWidth()
             .testTag("juz30_gameplay_top_bar"),
         verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(if (compact) 6.dp else 8.dp)
+        horizontalArrangement = Arrangement.spacedBy(if (compact) 6.dp else 10.dp)
     ) {
         HahoIconButton(
             icon = Icons.AutoMirrored.Rounded.ArrowBack,
@@ -574,7 +586,7 @@ private fun Juz30GameplayTopBar(
                     modifier = Modifier
                         .clip(RoundedCornerShape(999.dp))
                         .background(if (streak >= 2) ClaySunnyYellow else ClayGlassWhite)
-                        .padding(horizontal = 8.dp, vertical = 2.dp)
+                        .padding(horizontal = 10.dp, vertical = 3.dp)
                         .testTag("juz30_streak_pill"),
                     verticalAlignment = Alignment.CenterVertically,
                     horizontalArrangement = Arrangement.spacedBy(3.dp)
@@ -611,85 +623,114 @@ private fun Juz30GameplayTopBar(
             }
         }
 
-        // Speaker button (Real Human Qari via EveryAyah + Offline Cache)
-        val audioDesc = if (isPlayingAudio) "Hentikan bacaan qari" else "Dengar bacaan qari"
-        ClayGlassCard(
-            fillColor = if (isPlayingAudio) TerracottaCoral else ClaySkyTint,
-            lipColor = if (isPlayingAudio) ClayCoralLip else ClaySkyTintLip,
-            cornerRadius = 999.dp,
-            lipHeight = 3.dp,
-            contentPadding = PaddingValues(horizontal = if (isWide && !compact) 12.dp else 0.dp, vertical = 8.dp),
-            onClick = onPlayQari,
-            modifier = Modifier
-                .widthIn(min = HahoTokens.TouchTargetMin)
-                .heightIn(min = HahoTokens.TouchTargetMin)
-                .semantics { contentDescription = audioDesc }
-                .testTag("juz30_qari_speaker_btn")
-        ) {
-            Row(
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterHorizontally),
-                modifier = Modifier.align(Alignment.Center)
-            ) {
-                if (isLoadingAudio) {
-                    CircularProgressIndicator(
-                        color = ClayCocoa,
-                        strokeWidth = 2.dp,
-                        modifier = Modifier.size(18.dp)
-                    )
-                } else {
-                    Icon(
-                        imageVector = if (isPlayingAudio) Icons.Rounded.Stop else Icons.AutoMirrored.Rounded.VolumeUp,
-                        contentDescription = null,
-                        tint = if (isPlayingAudio) SurfaceWhite else ClayCocoa,
-                        modifier = Modifier.size(20.dp)
-                    )
-                }
-                if (isWide && !compact) {
-                    Text(
-                        text = if (isPlayingAudio) "Berhenti" else "Dengar Qari",
-                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                        color = if (isPlayingAudio) SurfaceWhite else ClayCocoa,
-                        maxLines = 1
-                    )
-                }
-            }
+        if (showInlineActions) {
+            Juz30QariActionPill(
+                audioState = audioState,
+                showLabel = false,
+                onClick = onPlayQari
+            )
+            Juz30HintActionPill(
+                showHint = showHint,
+                showLabel = false,
+                onClick = onToggleHint
+            )
         }
+    }
+}
 
-        // Lightbulb Hint button (Latin + Kemenag meaning)
-        val hintDesc = if (showHint) "Tutup petunjuk arti" else "Lihat petunjuk arti"
-        ClayGlassCard(
-            fillColor = if (showHint) ClaySunnyYellow else ClaySunnyTint,
-            lipColor = if (showHint) ClaySunnyLip else ClaySunnyTintLip,
-            cornerRadius = 999.dp,
-            lipHeight = 3.dp,
-            contentPadding = PaddingValues(horizontal = if (isWide && !compact) 12.dp else 0.dp, vertical = 8.dp),
-            onClick = onToggleHint,
-            modifier = Modifier
-                .widthIn(min = HahoTokens.TouchTargetMin)
-                .heightIn(min = HahoTokens.TouchTargetMin)
-                .semantics { contentDescription = hintDesc }
-                .testTag("juz30_hint_btn")
+@Composable
+private fun Juz30QariActionPill(
+    audioState: Juz30AudioState,
+    showLabel: Boolean,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    val isLoadingAudio = audioState is Juz30AudioState.Loading
+    val isPlayingAudio = audioState is Juz30AudioState.Playing
+    val audioDesc = if (isPlayingAudio) "Hentikan bacaan qari" else "Dengar bacaan qari"
+    ClayGlassCard(
+        fillColor = if (isPlayingAudio) TerracottaCoral else ClaySkyTint,
+        lipColor = if (isPlayingAudio) ClayCoralLip else ClaySkyTintLip,
+        cornerRadius = 999.dp,
+        lipHeight = 3.dp,
+        contentPadding = PaddingValues(horizontal = if (showLabel) 14.dp else 0.dp, vertical = 8.dp),
+        onClick = onClick,
+        modifier = modifier
+            .widthIn(min = HahoTokens.TouchTargetMin)
+            .heightIn(min = HahoTokens.TouchTargetMin)
+            .semantics { contentDescription = audioDesc }
+            .testTag("juz30_qari_speaker_btn")
+    ) {
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterHorizontally),
+            modifier = Modifier.align(Alignment.Center)
         ) {
-            Row(
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(5.dp, Alignment.CenterHorizontally),
-                modifier = Modifier.align(Alignment.Center)
-            ) {
+            if (isLoadingAudio) {
+                CircularProgressIndicator(
+                    color = ClayCocoa,
+                    strokeWidth = 2.dp,
+                    modifier = Modifier.size(18.dp)
+                )
+            } else {
                 Icon(
-                    imageVector = Icons.Rounded.Lightbulb,
+                    imageVector = if (isPlayingAudio) Icons.Rounded.Stop else Icons.AutoMirrored.Rounded.VolumeUp,
                     contentDescription = null,
-                    tint = ClayCocoa,
+                    tint = if (isPlayingAudio) SurfaceWhite else ClayCocoa,
                     modifier = Modifier.size(20.dp)
                 )
-                if (isWide && !compact) {
-                    Text(
-                        text = "Petunjuk",
-                        style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
-                        color = ClayCocoa,
-                        maxLines = 1
-                    )
-                }
+            }
+            if (showLabel) {
+                Text(
+                    text = if (isPlayingAudio) "Berhenti" else "Dengar Qari",
+                    style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                    color = if (isPlayingAudio) SurfaceWhite else ClayCocoa,
+                    maxLines = 1
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun Juz30HintActionPill(
+    showHint: Boolean,
+    showLabel: Boolean,
+    onClick: () -> Unit,
+    modifier: Modifier = Modifier
+) {
+    val hintDesc = if (showHint) "Tutup petunjuk arti" else "Lihat petunjuk arti"
+    ClayGlassCard(
+        fillColor = if (showHint) ClaySunnyYellow else ClaySunnyTint,
+        lipColor = if (showHint) ClaySunnyLip else ClaySunnyTintLip,
+        cornerRadius = 999.dp,
+        lipHeight = 3.dp,
+        contentPadding = PaddingValues(horizontal = if (showLabel) 14.dp else 0.dp, vertical = 8.dp),
+        onClick = onClick,
+        modifier = modifier
+            .widthIn(min = HahoTokens.TouchTargetMin)
+            .heightIn(min = HahoTokens.TouchTargetMin)
+            .semantics { contentDescription = hintDesc }
+            .testTag("juz30_hint_btn")
+    ) {
+        Row(
+            verticalAlignment = Alignment.CenterVertically,
+            horizontalArrangement = Arrangement.spacedBy(5.dp, Alignment.CenterHorizontally),
+            modifier = Modifier.align(Alignment.Center)
+        ) {
+            Icon(
+                imageVector = Icons.Rounded.Lightbulb,
+                contentDescription = null,
+                tint = ClayCocoa,
+                modifier = Modifier.size(20.dp)
+            )
+            if (showLabel) {
+                Text(
+                    text = if (showHint) "Tutup Arti" else "Lihat Arti",
+                    style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                    color = ClayCocoa,
+                    maxLines = 1
+                )
             }
         }
     }
@@ -708,33 +749,32 @@ private fun Juz30ModeHeaderPill(
     }
     val text = when (outcome) {
         RoundOutcome.CORRECT -> "Masyaallah! Tepat sekali!"
-        RoundOutcome.RETRY -> "Hampir tepat! Coba ketuk pilihan lain, ya."
-        RoundOutcome.PLAYING -> "${round.mode.label} · ${round.mode.instruction}"
+        RoundOutcome.RETRY -> "Hampir tepat! Coba pilihan lain, ya."
+        RoundOutcome.PLAYING -> round.mode.label
     }
 
     Row(
         modifier = Modifier
-            .fillMaxWidth()
-            .clip(RoundedCornerShape(16.dp))
+            .clip(RoundedCornerShape(999.dp))
             .background(bg)
-            .padding(horizontal = 12.dp, vertical = if (compact) 6.dp else 8.dp)
+            .padding(horizontal = if (compact) 12.dp else 16.dp, vertical = if (compact) 5.dp else 7.dp)
             .testTag("juz30_mode_banner"),
         verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(8.dp)
+        horizontalArrangement = Arrangement.spacedBy(6.dp)
     ) {
         if (outcome == RoundOutcome.CORRECT) {
             Icon(
                 imageVector = Icons.Rounded.CheckCircle,
                 contentDescription = null,
                 tint = ForestTeal,
-                modifier = Modifier.size(18.dp)
+                modifier = Modifier.size(16.dp)
             )
         }
         Text(
             text = text,
-            style = MaterialTheme.typography.bodySmall.copy(fontWeight = FontWeight.ExtraBold),
+            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
             color = ClayCocoa,
-            maxLines = 2,
+            maxLines = 1,
             overflow = TextOverflow.Ellipsis
         )
     }
@@ -747,6 +787,12 @@ private fun Juz30RoundPromptCard(
     filledSlots: Map<Int, Juz30WordChoice>,
     outcome: RoundOutcome,
     compact: Boolean,
+    isWide: Boolean,
+    showAttachedActions: Boolean,
+    showHint: Boolean,
+    audioState: Juz30AudioState,
+    onPlayQari: () -> Unit,
+    onToggleHint: () -> Unit,
     onClearSlot: (Int) -> Unit
 ) {
     val cardFill = when (outcome) {
@@ -763,92 +809,95 @@ private fun Juz30RoundPromptCard(
     ClayGlassCard(
         fillColor = cardFill,
         lipColor = cardLip,
-        cornerRadius = 24.dp,
-        lipHeight = 5.dp,
-        contentPadding = PaddingValues(if (compact) 12.dp else 18.dp),
+        cornerRadius = if (compact) 22.dp else 28.dp,
+        lipHeight = if (compact) 4.dp else 6.dp,
+        contentPadding = PaddingValues(
+            horizontal = if (compact) 14.dp else if (isWide) 24.dp else 16.dp,
+            vertical = if (compact) 12.dp else if (isWide) 22.dp else 16.dp
+        ),
         modifier = Modifier
             .fillMaxWidth()
             .testTag("juz30_prompt_card")
     ) {
-        CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Rtl) {
-            when (round) {
-                is Juz30Round.FillBlanks -> {
-                    FlowRow(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally),
-                        verticalArrangement = Arrangement.spacedBy(10.dp)
-                    ) {
-                        round.words.forEachIndexed { idx, word ->
-                            if (idx in round.blankIndices) {
-                                val placed = filledSlots[idx]
-                                val slotFill = when {
-                                    outcome == RoundOutcome.CORRECT -> ClayMintGreen
-                                    placed != null && outcome == RoundOutcome.RETRY -> ClayCoralTint
-                                    placed != null -> ClaySunnyTint
-                                    else -> ClayAmberTint
-                                }
-                                val slotBorder = when {
-                                    outcome == RoundOutcome.CORRECT -> ForestTeal
-                                    placed != null && outcome == RoundOutcome.RETRY -> TerracottaCoral
-                                    placed != null -> ClaySunnyLip
-                                    else -> ClayCardLip
-                                }
-                                Box(
-                                    modifier = Modifier
-                                        .widthIn(min = 76.dp)
-                                        .heightIn(min = HahoTokens.TouchTargetMin)
-                                        .clip(RoundedCornerShape(16.dp))
-                                        .background(slotFill)
-                                        .border(2.dp, slotBorder, RoundedCornerShape(16.dp))
-                                        .clickable(enabled = placed != null && outcome != RoundOutcome.CORRECT) {
-                                            onClearSlot(idx)
-                                        }
-                                        .padding(horizontal = 12.dp, vertical = 6.dp)
-                                        .testTag("juz30_blank_slot_$idx"),
-                                    contentAlignment = Alignment.Center
-                                ) {
-                                    Text(
-                                        text = placed?.arabic ?: "・・・",
-                                        style = amiriArabicStyle(
-                                            fontSize = if (compact) 22.sp else 27.sp,
-                                            lineHeight = if (compact) 36.sp else 44.sp,
-                                            color = if (placed != null) ClayCocoa else InkMuted,
-                                            textAlign = TextAlign.Center
+        Column(
+            modifier = Modifier.fillMaxWidth(),
+            verticalArrangement = Arrangement.spacedBy(if (compact) 8.dp else 16.dp),
+            horizontalAlignment = Alignment.CenterHorizontally
+        ) {
+            CompositionLocalProvider(LocalLayoutDirection provides LayoutDirection.Rtl) {
+                when (round) {
+                    is Juz30Round.FillBlanks -> {
+                        FlowRow(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally),
+                            verticalArrangement = Arrangement.spacedBy(10.dp)
+                        ) {
+                            round.words.forEachIndexed { idx, word ->
+                                if (idx in round.blankIndices) {
+                                    val placed = filledSlots[idx]
+                                    val slotFill = when {
+                                        outcome == RoundOutcome.CORRECT -> ClayMintGreen
+                                        placed != null && outcome == RoundOutcome.RETRY -> ClayCoralTint
+                                        placed != null -> ClaySunnyTint
+                                        else -> ClayAmberTint
+                                    }
+                                    val slotBorder = when {
+                                        outcome == RoundOutcome.CORRECT -> ForestTeal
+                                        placed != null && outcome == RoundOutcome.RETRY -> TerracottaCoral
+                                        placed != null -> ClaySunnyLip
+                                        else -> ClayCardLip
+                                    }
+                                    Box(
+                                        modifier = Modifier
+                                            .widthIn(min = 76.dp)
+                                            .heightIn(min = HahoTokens.TouchTargetMin)
+                                            .clip(RoundedCornerShape(16.dp))
+                                            .background(slotFill)
+                                            .border(2.dp, slotBorder, RoundedCornerShape(16.dp))
+                                            .clickable(enabled = placed != null && outcome != RoundOutcome.CORRECT) {
+                                                onClearSlot(idx)
+                                            }
+                                            .padding(horizontal = 12.dp, vertical = 6.dp)
+                                            .testTag("juz30_blank_slot_$idx"),
+                                        contentAlignment = Alignment.Center
+                                    ) {
+                                        Text(
+                                            text = placed?.arabic ?: "・・・",
+                                            style = amiriArabicStyle(
+                                                fontSize = if (compact) 22.sp else if (isWide) 32.sp else 27.sp,
+                                                lineHeight = if (compact) 36.sp else if (isWide) 50.sp else 44.sp,
+                                                color = if (placed != null) ClayCocoa else InkMuted,
+                                                textAlign = TextAlign.Center
+                                            )
                                         )
+                                    }
+                                } else {
+                                    Text(
+                                        text = word,
+                                        style = amiriArabicStyle(
+                                            fontSize = if (compact) 23.sp else if (isWide) 33.sp else 28.sp,
+                                            lineHeight = if (compact) 40.sp else if (isWide) 54.sp else 48.sp,
+                                            color = ClayCocoa,
+                                            textAlign = TextAlign.Center
+                                        ),
+                                        modifier = Modifier.padding(horizontal = 2.dp, vertical = 6.dp)
                                     )
                                 }
-                            } else {
-                                Text(
-                                    text = word,
-                                    style = amiriArabicStyle(
-                                        fontSize = if (compact) 23.sp else 28.sp,
-                                        lineHeight = if (compact) 40.sp else 48.sp,
-                                        color = ClayCocoa,
-                                        textAlign = TextAlign.Center
-                                    ),
-                                    modifier = Modifier.padding(horizontal = 2.dp, vertical = 6.dp)
-                                )
                             }
+                            Text(
+                                text = ayahEndOrnament(round.targetAyah.ayah),
+                                style = amiriArabicStyle(
+                                    fontSize = if (compact) 20.sp else if (isWide) 26.sp else 23.sp,
+                                    lineHeight = if (compact) 36.sp else if (isWide) 48.sp else 44.sp,
+                                    color = MarigoldAmber,
+                                    textAlign = TextAlign.Center
+                                ),
+                                modifier = Modifier.padding(top = 6.dp)
+                            )
                         }
-                        Text(
-                            text = ayahEndOrnament(round.targetAyah.ayah),
-                            style = amiriArabicStyle(
-                                fontSize = if (compact) 20.sp else 23.sp,
-                                lineHeight = if (compact) 36.sp else 44.sp,
-                                color = MarigoldAmber,
-                                textAlign = TextAlign.Center
-                            ),
-                            modifier = Modifier.padding(top = 6.dp)
-                        )
                     }
-                }
 
-                is Juz30Round.ContinueAyah -> {
-                    Column(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalAlignment = Alignment.CenterHorizontally,
-                        verticalArrangement = Arrangement.spacedBy(8.dp)
-                    ) {
+                    is Juz30Round.ContinueAyah -> {
                         Text(
                             text = if (outcome == RoundOutcome.CORRECT) {
                                 "${round.targetAyah.fullArabic} ${ayahEndOrnament(round.targetAyah.ayah)}"
@@ -856,68 +905,95 @@ private fun Juz30RoundPromptCard(
                                 "${round.promptPrefix}  ・・・"
                             },
                             style = amiriArabicStyle(
-                                fontSize = if (compact) 24.sp else 29.sp,
-                                lineHeight = if (compact) 42.sp else 52.sp,
+                                fontSize = if (compact) 24.sp else if (isWide) 33.sp else 29.sp,
+                                lineHeight = if (compact) 42.sp else if (isWide) 56.sp else 52.sp,
                                 color = ClayCocoa,
                                 textAlign = TextAlign.Center
                             ),
                             modifier = Modifier.fillMaxWidth()
                         )
                     }
-                }
 
-                is Juz30Round.MissingAyah -> {
-                    Column(
-                        modifier = Modifier.fillMaxWidth(),
-                        verticalArrangement = Arrangement.spacedBy(8.dp)
-                    ) {
-                        round.sequenceAyahs.forEachIndexed { idx, ayahItem ->
-                            val isMissing = idx == round.missingIndexInSequence
-                            if (isMissing && outcome != RoundOutcome.CORRECT) {
-                                Box(
-                                    modifier = Modifier
-                                        .fillMaxWidth()
-                                        .clip(RoundedCornerShape(16.dp))
-                                        .background(ClaySunnyTint)
-                                        .border(2.dp, ClaySunnyLip, RoundedCornerShape(16.dp))
-                                        .padding(horizontal = 12.dp, vertical = if (compact) 8.dp else 10.dp),
-                                    contentAlignment = Alignment.Center
-                                ) {
-                                    Text(
-                                        text = "؟  ${ayahEndOrnament(ayahItem.ayah)}",
-                                        style = amiriArabicStyle(
-                                            fontSize = if (compact) 20.sp else 24.sp,
-                                            lineHeight = if (compact) 32.sp else 38.sp,
-                                            color = ClayCocoa,
-                                            textAlign = TextAlign.Center
+                    is Juz30Round.MissingAyah -> {
+                        Column(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            round.sequenceAyahs.forEachIndexed { idx, ayahItem ->
+                                val isMissing = idx == round.missingIndexInSequence
+                                if (isMissing && outcome != RoundOutcome.CORRECT) {
+                                    Box(
+                                        modifier = Modifier
+                                            .fillMaxWidth()
+                                            .clip(RoundedCornerShape(16.dp))
+                                            .background(ClaySunnyTint)
+                                            .border(2.dp, ClaySunnyLip, RoundedCornerShape(16.dp))
+                                            .padding(horizontal = 12.dp, vertical = if (compact) 8.dp else 10.dp),
+                                        contentAlignment = Alignment.Center
+                                    ) {
+                                        Text(
+                                            text = "؟  ${ayahEndOrnament(ayahItem.ayah)}",
+                                            style = amiriArabicStyle(
+                                                fontSize = if (compact) 20.sp else 24.sp,
+                                                lineHeight = if (compact) 32.sp else 38.sp,
+                                                color = ClayCocoa,
+                                                textAlign = TextAlign.Center
+                                            )
                                         )
-                                    )
-                                }
-                            } else {
-                                Box(
-                                    modifier = Modifier
-                                        .fillMaxWidth()
-                                        .clip(RoundedCornerShape(14.dp))
-                                        .background(
-                                            if (isMissing) ClayMintGreen.copy(alpha = 0.45f)
-                                            else ClayAmberTint.copy(alpha = 0.55f)
+                                    }
+                                } else {
+                                    Box(
+                                        modifier = Modifier
+                                            .fillMaxWidth()
+                                            .clip(RoundedCornerShape(14.dp))
+                                            .background(
+                                                if (isMissing) ClayMintGreen.copy(alpha = 0.45f)
+                                                else ClayAmberTint.copy(alpha = 0.55f)
+                                            )
+                                            .padding(horizontal = 12.dp, vertical = if (compact) 6.dp else 8.dp)
+                                    ) {
+                                        Text(
+                                            text = "${ayahItem.fullArabic} ${ayahEndOrnament(ayahItem.ayah)}",
+                                            style = amiriArabicStyle(
+                                                fontSize = if (compact) 20.sp else 24.sp,
+                                                lineHeight = if (compact) 34.sp else 42.sp,
+                                                color = ClayCocoa,
+                                                textAlign = TextAlign.Right
+                                            ),
+                                            modifier = Modifier.fillMaxWidth()
                                         )
-                                        .padding(horizontal = 12.dp, vertical = if (compact) 6.dp else 8.dp)
-                                ) {
-                                    Text(
-                                        text = "${ayahItem.fullArabic} ${ayahEndOrnament(ayahItem.ayah)}",
-                                        style = amiriArabicStyle(
-                                            fontSize = if (compact) 20.sp else 24.sp,
-                                            lineHeight = if (compact) 34.sp else 42.sp,
-                                            color = ClayCocoa,
-                                            textAlign = TextAlign.Right
-                                        ),
-                                        modifier = Modifier.fillMaxWidth()
-                                    )
+                                    }
                                 }
                             }
                         }
                     }
+                }
+            }
+
+            if (showAttachedActions) {
+                Box(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .height(1.dp)
+                        .background(ClayCardLip.copy(alpha = 0.55f))
+                )
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(10.dp, Alignment.CenterHorizontally),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Juz30QariActionPill(
+                        audioState = audioState,
+                        showLabel = true,
+                        onClick = onPlayQari,
+                        modifier = Modifier.weight(1f)
+                    )
+                    Juz30HintActionPill(
+                        showHint = showHint,
+                        showLabel = true,
+                        onClick = onToggleHint,
+                        modifier = Modifier.weight(1f)
+                    )
                 }
             }
         }
@@ -1187,10 +1263,10 @@ private fun Juz30CelebrationSummary(
             lipColor = ClaySunnyTintLip,
             cornerRadius = 30.dp,
             lipHeight = 7.dp,
-            contentPadding = PaddingValues(if (compact) 16.dp else 24.dp),
+            contentPadding = PaddingValues(if (compact) 16.dp else 26.dp),
             modifier = Modifier
+                .widthIn(max = 480.dp)
                 .fillMaxWidth()
-                .widthIn(max = 560.dp)
                 .padding(vertical = 8.dp)
         ) {
             Column(

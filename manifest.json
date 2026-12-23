@@ -1,9 +1,9 @@
 {
-  "latest_version_code": 24,
-  "latest_version_name": "1.22",
-  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.22/haho-learn-v1.22.apk",
+  "latest_version_code": 25,
+  "latest_version_name": "1.23",
+  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.23/haho-learn-v1.23.apk",
   "store_url": "https://github.com/hystericmoon/haho-learn/releases/latest",
-  "release_notes": "Pembaruan v1.22: ikon aplikasi ransel biru berlatar kuning cerah dengan huruf H, 5 ikon terakhir (Mengaji & 4 Studio) kini jauh lebih tajam, serta efek suara tombol lembut yang bisa dinyalakan atau dimatikan di Pengaturan Orang Tua.",
+  "release_notes": "Pembaruan v1.23: mode baru Puzzle Juz 30 di Belajar Mengaji dengan 37 surah lengkap, bacaan qari asli, kartu Lanjut Main, papan teka-teki nyaman di ponsel dan tablet, serta dukungan daftar suara lengkap untuk Mengaji, Kartu Hafalan, Menulis, Ucap & Rekam, dan Belajar Bareng.",
   "content_version": 1,
   "content_files": []
 }

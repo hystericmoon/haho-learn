@@ -34,7 +34,6 @@ import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.rounded.Sort
 import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.EmojiEvents
 import androidx.compose.material.icons.rounded.PlayArrow
@@ -150,6 +149,24 @@ fun Juz30PuzzleHost(
     val totalStars = remember(allSurahs, stageStars) {
         Juz30PuzzleEngine.totalSurahStars(allSurahs, stageStars)
     }
+    // Smart "Lanjut Main" recommendation: prefer an in-progress Surah first, else the first unfinished Surah.
+    val recommendedTarget = remember(sortedSurahs, stageStars) {
+        var firstUnfinished: Pair<Juz30Surah, Juz30Stage>? = null
+        var inProgress: Pair<Juz30Surah, Juz30Stage>? = null
+        for (s in sortedSurahs) {
+            val sStages = Juz30PuzzleEngine.buildStages(s)
+            val nextStage = sStages.firstOrNull { (stageStars[it.id] ?: 0) == 0 }
+            if (nextStage != null) {
+                if (firstUnfinished == null) firstUnfinished = s to nextStage
+                val hasAnyDone = sStages.any { (stageStars[it.id] ?: 0) > 0 }
+                if (hasAnyDone && inProgress == null) {
+                    inProgress = s to nextStage
+                    break
+                }
+            }
+        }
+        inProgress ?: firstUnfinished
+    }
 
     var pickerSurahNumber by rememberSaveable { mutableStateOf<Int?>(null) }
     var activeSurahNumber by rememberSaveable { mutableStateOf<Int?>(null) }
@@ -240,32 +257,60 @@ fun Juz30PuzzleHost(
             horizontalArrangement = Arrangement.spacedBy(if (isWide) 12.dp else 10.dp),
             verticalArrangement = Arrangement.spacedBy(if (phoneLandscape) 8.dp else 10.dp)
         ) {
-            // Sunny header banner + trophy progress bar
+            // Cozy "Lanjut Main" hero banner (merged single row on phone landscape)
             item(span = { GridItemSpan(columns) }, key = "juz30_header") {
-                Juz30IslandHeaderBanner(
-                    totalStars = totalStars,
-                    maxStars = Juz30PuzzleEngine.MAX_TOTAL_STARS,
-                    completedSurahs = allSurahs.count {
-                        Juz30PuzzleEngine.surahStars(it, stageStars) > 0
-                    },
-                    totalSurahs = allSurahs.size,
-                    compact = phoneLandscape,
-                    isWide = isWide
-                )
+                if (phoneLandscape) {
+                    Juz30CompactLandscapeBar(
+                        totalStars = totalStars,
+                        maxStars = Juz30PuzzleEngine.MAX_TOTAL_STARS,
+                        recommended = recommendedTarget,
+                        selectedSort = sortOrder,
+                        onPlayRecommended = { surah, stage ->
+                            ClaySoundEffects.tap()
+                            startStage(surah, stage)
+                        },
+                        onSelectSort = { next ->
+                            if (next != sortOrder) {
+                                ClaySoundEffects.tab()
+                                sortOrderName = next.name
+                            }
+                        }
+                    )
+                } else {
+                    Juz30ContinueHeroBanner(
+                        totalStars = totalStars,
+                        maxStars = Juz30PuzzleEngine.MAX_TOTAL_STARS,
+                        completedSurahs = allSurahs.count {
+                            Juz30PuzzleEngine.surahStars(it, stageStars) > 0
+                        },
+                        totalSurahs = allSurahs.size,
+                        recommended = recommendedTarget,
+                        isWide = isWide,
+                        onPlayRecommended = { surah, stage ->
+                            ClaySoundEffects.tap()
+                            startStage(surah, stage)
+                        }
+                    )
+                }
             }
 
-            // Sort pills row
-            item(span = { GridItemSpan(columns) }, key = "juz30_sort_bar") {
-                Juz30SortBar(
-                    selected = sortOrder,
-                    compact = phoneLandscape || !isWide,
-                    onSelect = { next ->
-                        if (next != sortOrder) {
-                            ClaySoundEffects.tab()
-                            sortOrderName = next.name
+            // Sort pills row (hidden on phone landscape because merged into header above)
+            if (!phoneLandscape) {
+                item(span = { GridItemSpan(columns) }, key = "juz30_sort_bar") {
+                    Juz30SortBar(
+                        selected = sortOrder,
+                        compact = !isWide,
+                        showStarPill = isWide,
+                        totalStars = totalStars,
+                        maxStars = Juz30PuzzleEngine.MAX_TOTAL_STARS,
+                        onSelect = { next ->
+                            if (next != sortOrder) {
+                                ClaySoundEffects.tab()
+                                sortOrderName = next.name
+                            }
                         }
-                    }
-                )
+                    )
+                }
             }
 
             // Stepping-stone Surah cards
@@ -321,25 +366,20 @@ fun Juz30PuzzleHost(
 }
 
 @Composable
-private fun Juz30IslandHeaderBanner(
+private fun Juz30CompactLandscapeBar(
     totalStars: Int,
     maxStars: Int,
-    completedSurahs: Int,
-    totalSurahs: Int,
-    compact: Boolean,
-    isWide: Boolean
+    recommended: Pair<Juz30Surah, Juz30Stage>?,
+    selectedSort: Juz30SortOrder,
+    onPlayRecommended: (Juz30Surah, Juz30Stage) -> Unit,
+    onSelectSort: (Juz30SortOrder) -> Unit
 ) {
-    val progress = if (maxStars > 0) (totalStars.toFloat() / maxStars.toFloat()).coerceIn(0f, 1f) else 0f
-
     ClayGlassCard(
         fillColor = ClaySunnyTint,
         lipColor = ClaySunnyTintLip,
-        cornerRadius = if (compact) 20.dp else 26.dp,
-        lipHeight = if (compact) 4.dp else 6.dp,
-        contentPadding = PaddingValues(
-            horizontal = if (compact) 14.dp else 16.dp,
-            vertical = if (compact) 8.dp else 14.dp
-        ),
+        cornerRadius = 18.dp,
+        lipHeight = 4.dp,
+        contentPadding = PaddingValues(horizontal = 10.dp, vertical = 6.dp),
         modifier = Modifier
             .fillMaxWidth()
             .testTag("juz30_island_banner")
@@ -347,65 +387,235 @@ private fun Juz30IslandHeaderBanner(
         Row(
             modifier = Modifier.fillMaxWidth(),
             verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(if (compact) 10.dp else 14.dp)
+            horizontalArrangement = Arrangement.spacedBy(8.dp)
         ) {
             Image(
                 painter = painterResource(id = R.drawable.clay_juz30_puzzle),
                 contentDescription = "Ikon Puzzle Juz 30",
                 contentScale = ContentScale.Fit,
-                modifier = Modifier.size(if (compact) 46.dp else if (isWide) 68.dp else 58.dp)
+                modifier = Modifier.size(36.dp)
             )
-
             Column(
                 modifier = Modifier.weight(1f),
-                verticalArrangement = Arrangement.spacedBy(if (compact) 4.dp else 6.dp)
+                verticalArrangement = Arrangement.spacedBy(2.dp)
             ) {
-                if (isWide || compact) {
+                Text(
+                    text = if (recommended != null) {
+                        "Lanjut: ${recommended.first.transliteration}"
+                    } else {
+                        "Khatam Juz 30!"
+                    },
+                    style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
+                    color = ClayCocoa,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis
+                )
+                Juz30StarCounterPill(totalStars = totalStars, maxStars = maxStars)
+            }
+
+            if (recommended != null) {
+                ClayGlassCard(
+                    fillColor = ClayMintGreen,
+                    lipColor = ClayMintLip,
+                    cornerRadius = 999.dp,
+                    lipHeight = 3.dp,
+                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 6.dp),
+                    onClick = { onPlayRecommended(recommended.first, recommended.second) },
+                    modifier = Modifier
+                        .heightIn(min = HahoTokens.TouchTargetMin)
+                        .testTag("juz30_continue_btn")
+                ) {
                     Row(
-                        modifier = Modifier.fillMaxWidth(),
                         verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.SpaceBetween
+                        horizontalArrangement = Arrangement.spacedBy(3.dp),
+                        modifier = Modifier.align(Alignment.Center)
                     ) {
                         Text(
-                            text = "Peta Pulau Juz 30",
-                            style = if (compact) {
-                                MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold)
-                            } else {
-                                MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold)
-                            },
+                            text = "Main",
+                            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
                             color = ClayCocoa,
-                            maxLines = 1,
-                            overflow = TextOverflow.Ellipsis,
-                            modifier = Modifier.weight(1f, fill = false)
+                            maxLines = 1
                         )
-                        Spacer(Modifier.width(8.dp))
-                        Juz30StarCounterPill(totalStars = totalStars, maxStars = maxStars)
+                        Icon(
+                            imageVector = Icons.Rounded.PlayArrow,
+                            contentDescription = null,
+                            tint = ClayCocoa,
+                            modifier = Modifier.size(18.dp)
+                        )
                     }
-                } else {
+                }
+            }
+
+            Row(
+                horizontalArrangement = Arrangement.spacedBy(4.dp),
+                verticalAlignment = Alignment.CenterVertically,
+                modifier = Modifier.testTag("juz30_sort_bar")
+            ) {
+                for (order in Juz30SortOrder.entries) {
+                    val isActive = order == selectedSort
+                    ClayGlassCard(
+                        fillColor = if (isActive) ClayCocoa else ClayGlassWhite,
+                        lipColor = if (isActive) ClayCocoaLip else ClayCardLip,
+                        cornerRadius = 999.dp,
+                        lipHeight = 3.dp,
+                        contentPadding = PaddingValues(horizontal = 10.dp, vertical = 6.dp),
+                        onClick = { onSelectSort(order) },
+                        modifier = Modifier
+                            .heightIn(min = HahoTokens.TouchTargetMin)
+                            .testTag("juz30_sort_${order.name.lowercase()}")
+                    ) {
+                        Text(
+                            text = order.label,
+                            style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
+                            color = if (isActive) SurfaceWhite else ClayCocoa,
+                            maxLines = 1,
+                            modifier = Modifier.align(Alignment.Center)
+                        )
+                    }
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun Juz30ContinueHeroBanner(
+    totalStars: Int,
+    maxStars: Int,
+    completedSurahs: Int,
+    totalSurahs: Int,
+    recommended: Pair<Juz30Surah, Juz30Stage>?,
+    isWide: Boolean,
+    onPlayRecommended: (Juz30Surah, Juz30Stage) -> Unit
+) {
+    val progress = if (maxStars > 0) (totalStars.toFloat() / maxStars.toFloat()).coerceIn(0f, 1f) else 0f
+
+    ClayGlassCard(
+        fillColor = ClaySunnyTint,
+        lipColor = ClaySunnyTintLip,
+        cornerRadius = 26.dp,
+        lipHeight = 6.dp,
+        contentPadding = PaddingValues(
+            horizontal = if (isWide) 18.dp else 14.dp,
+            vertical = if (isWide) 14.dp else 12.dp
+        ),
+        modifier = Modifier
+            .fillMaxWidth()
+            .testTag("juz30_island_banner")
+    ) {
+        Column(
+            modifier = Modifier.fillMaxWidth(),
+            verticalArrangement = Arrangement.spacedBy(10.dp)
+        ) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(if (isWide) 14.dp else 12.dp)
+            ) {
+                Image(
+                    painter = painterResource(id = R.drawable.clay_juz30_puzzle),
+                    contentDescription = "Ikon Puzzle Juz 30",
+                    contentScale = ContentScale.Fit,
+                    modifier = Modifier.size(if (isWide) 64.dp else 54.dp)
+                )
+
+                Column(
+                    modifier = Modifier.weight(1f),
+                    verticalArrangement = Arrangement.spacedBy(3.dp)
+                ) {
                     Text(
-                        text = "Peta Pulau Juz 30",
-                        style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
-                        color = ClayCocoa,
+                        text = if (recommended != null) "LANJUT MAIN" else "PETA PULAU JUZ 30",
+                        style = MaterialTheme.typography.labelSmall.copy(
+                            fontWeight = FontWeight.ExtraBold,
+                            letterSpacing = 0.6.sp
+                        ),
+                        color = ClayCocoa.copy(alpha = 0.68f),
                         maxLines = 1
                     )
-                    Juz30StarCounterPill(totalStars = totalStars, maxStars = maxStars)
-                }
-
-                if (!compact) {
                     Text(
-                        text = "Susun ayat-ayat indah dari 37 Surah Juz 30 ($completedSurahs/$totalSurahs surah dimulai).",
+                        text = if (recommended != null) {
+                            "${recommended.first.number}. ${recommended.first.transliteration}"
+                        } else {
+                            "Masyaallah, Khatam Juz 30!"
+                        },
+                        style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
+                        color = ClayCocoa,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                    val subtitle = if (recommended != null) {
+                        val (surah, stage) = recommended
+                        when {
+                            stage.stageCount <= 1 -> "${surah.indonesianName} · ${surah.ayahCount} ayat"
+                            !isWide -> stage.label
+                            else -> "${stage.label} · ${surah.indonesianName}"
+                        }
+                    } else {
+                        "Semua $totalSurahs surah ($completedSurahs selesai) siap diulang."
+                    }
+                    Text(
+                        text = subtitle,
                         style = MaterialTheme.typography.bodySmall,
                         color = ClayCocoa.copy(alpha = 0.85f),
-                        maxLines = 2,
+                        maxLines = 1,
                         overflow = TextOverflow.Ellipsis
                     )
                 }
 
-                // Glossy candy-pill progress bar
+                if (recommended != null) {
+                    if (isWide) {
+                        Text(
+                            text = recommended.first.arabicName,
+                            style = amiriArabicStyle(fontSize = 26.sp, lineHeight = 38.sp, color = ClayCocoa),
+                            maxLines = 1
+                        )
+                    }
+                    ClayGlassCard(
+                        fillColor = ClayMintGreen,
+                        lipColor = ClayMintLip,
+                        cornerRadius = 999.dp,
+                        lipHeight = 4.dp,
+                        contentPadding = PaddingValues(
+                            horizontal = if (isWide) 18.dp else 14.dp,
+                            vertical = 10.dp
+                        ),
+                        onClick = { onPlayRecommended(recommended.first, recommended.second) },
+                        modifier = Modifier
+                            .heightIn(min = HahoTokens.TouchTargetMin)
+                            .testTag("juz30_continue_btn")
+                    ) {
+                        Row(
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(4.dp),
+                            modifier = Modifier.align(Alignment.Center)
+                        ) {
+                            Text(
+                                text = "Main",
+                                style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
+                                color = ClayCocoa,
+                                maxLines = 1
+                            )
+                            Icon(
+                                imageVector = Icons.Rounded.PlayArrow,
+                                contentDescription = null,
+                                tint = ClayCocoa,
+                                modifier = Modifier.size(20.dp)
+                            )
+                        }
+                    }
+                }
+            }
+
+            // Sleek glossy progress bar + star pill on narrow phones so sort pills get full width below
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(10.dp)
+            ) {
                 Box(
                     modifier = Modifier
-                        .fillMaxWidth()
-                        .height(if (compact) 10.dp else 14.dp)
+                        .weight(1f)
+                        .height(10.dp)
                         .clip(RoundedCornerShape(999.dp))
                         .background(SurfaceWhite.copy(alpha = 0.85f))
                 ) {
@@ -421,13 +631,16 @@ private fun Juz30IslandHeaderBanner(
                             Box(
                                 modifier = Modifier
                                     .fillMaxWidth()
-                                    .height(4.dp)
-                                    .padding(horizontal = 6.dp, vertical = 1.dp)
+                                    .height(3.dp)
+                                    .padding(horizontal = 6.dp)
                                     .clip(RoundedCornerShape(999.dp))
                                     .background(SurfaceWhite.copy(alpha = 0.45f))
                             )
                         }
                     }
+                }
+                if (!isWide) {
+                    Juz30StarCounterPill(totalStars = totalStars, maxStars = maxStars)
                 }
             }
         }
@@ -467,6 +680,9 @@ private fun Juz30StarCounterPill(
 private fun Juz30SortBar(
     selected: Juz30SortOrder,
     compact: Boolean,
+    showStarPill: Boolean,
+    totalStars: Int,
+    maxStars: Int,
     onSelect: (Juz30SortOrder) -> Unit
 ) {
     Row(
@@ -474,15 +690,11 @@ private fun Juz30SortBar(
             .fillMaxWidth()
             .testTag("juz30_sort_bar"),
         verticalAlignment = Alignment.CenterVertically,
-        horizontalArrangement = Arrangement.spacedBy(if (compact) 6.dp else 8.dp)
+        horizontalArrangement = Arrangement.spacedBy(if (compact) 8.dp else 8.dp)
     ) {
-        Icon(
-            imageVector = Icons.AutoMirrored.Rounded.Sort,
-            contentDescription = null,
-            tint = InkMuted,
-            modifier = Modifier.size(18.dp)
-        )
-        if (!compact) {
+        if (showStarPill) {
+            Juz30StarCounterPill(totalStars = totalStars, maxStars = maxStars)
+            Spacer(Modifier.weight(1f))
             Text(
                 text = "Urutkan:",
                 style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
@@ -499,8 +711,8 @@ private fun Juz30SortBar(
                 cornerRadius = 999.dp,
                 lipHeight = 3.dp,
                 contentPadding = PaddingValues(
-                    horizontal = if (compact) 10.dp else 14.dp,
-                    vertical = if (compact) 6.dp else 8.dp
+                    horizontal = if (compact) 12.dp else 14.dp,
+                    vertical = if (compact) 7.dp else 8.dp
                 ),
                 onClick = { onSelect(order) },
                 modifier = Modifier
@@ -666,8 +878,8 @@ private fun Juz30StagePickerSheet(
             contentPadding = PaddingValues(if (compact) 14.dp else 18.dp),
             modifier = Modifier
                 .padding(horizontal = if (isWide) 32.dp else 10.dp, vertical = 10.dp)
+                .widthIn(max = 620.dp)
                 .fillMaxWidth()
-                .widthIn(max = 640.dp)
                 .testTag("juz30_stage_picker_sheet")
         ) {
             Column(
@@ -710,69 +922,82 @@ private fun Juz30StagePickerSheet(
                     )
                 }
 
+                // Compact 2-column grid so long Surahs (e.g. An-Naba) show all stages without scrolling.
+                val stageRows = remember(stages) { stages.chunked(2) }
                 Column(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .heightIn(max = if (compact) 210.dp else 360.dp)
+                        .heightIn(max = if (compact) 230.dp else 400.dp)
                         .verticalScroll(rememberScrollState()),
                     verticalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
-                    stages.forEachIndexed { idx, stage ->
-                        val earned = stageStars[stage.id] ?: 0
-                        val isDone = earned > 0
-                        ClayGlassCard(
-                            fillColor = if (isDone) ClayMintTint else ClayAmberTint,
-                            lipColor = if (isDone) ClayMintTintLip else ClayAmberTintLip,
-                            cornerRadius = 18.dp,
-                            lipHeight = 4.dp,
-                            contentPadding = PaddingValues(horizontal = 14.dp, vertical = 10.dp),
-                            onClick = { onSelectStage(stage) },
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .heightIn(min = 56.dp)
-                                .testTag("juz30_stage_item_${stage.stageIndex}")
+                    stageRows.forEach { pair ->
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
                         ) {
-                            Row(
-                                modifier = Modifier.fillMaxWidth(),
-                                verticalAlignment = Alignment.CenterVertically,
-                                horizontalArrangement = Arrangement.spacedBy(10.dp)
-                            ) {
-                                Box(
+                            pair.forEach { stage ->
+                                val earned = stageStars[stage.id] ?: 0
+                                val isDone = earned > 0
+                                ClayGlassCard(
+                                    fillColor = if (isDone) ClayMintTint else ClayAmberTint,
+                                    lipColor = if (isDone) ClayMintTintLip else ClayAmberTintLip,
+                                    cornerRadius = 18.dp,
+                                    lipHeight = 4.dp,
+                                    contentPadding = PaddingValues(
+                                        horizontal = if (isWide) 12.dp else 8.dp,
+                                        vertical = 10.dp
+                                    ),
+                                    onClick = { onSelectStage(stage) },
                                     modifier = Modifier
-                                        .size(34.dp)
-                                        .clip(CircleShape)
-                                        .background(if (isDone) ClayMintGreen else ClaySunnyYellow),
-                                    contentAlignment = Alignment.Center
+                                        .weight(1f)
+                                        .heightIn(min = 64.dp)
+                                        .testTag("juz30_stage_item_${stage.stageIndex}")
                                 ) {
-                                    Text(
-                                        text = "${idx + 1}",
-                                        style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
-                                        color = ClayCocoa
-                                    )
+                                    Row(
+                                        modifier = Modifier.fillMaxWidth(),
+                                        verticalAlignment = Alignment.CenterVertically,
+                                        horizontalArrangement = Arrangement.spacedBy(if (isWide) 8.dp else 6.dp)
+                                    ) {
+                                        Box(
+                                            modifier = Modifier
+                                                .size(if (isWide) 30.dp else 26.dp)
+                                                .clip(CircleShape)
+                                                .background(if (isDone) ClayMintGreen else ClaySunnyYellow),
+                                            contentAlignment = Alignment.Center
+                                        ) {
+                                            Text(
+                                                text = "${stage.stageIndex}",
+                                                style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
+                                                color = ClayCocoa
+                                            )
+                                        }
+                                        Column(
+                                            modifier = Modifier.weight(1f),
+                                            verticalArrangement = Arrangement.spacedBy(2.dp)
+                                        ) {
+                                            Text(
+                                                text = "Ayat ${stage.startAyah}–${stage.endAyah}",
+                                                style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
+                                                color = ClayCocoa,
+                                                maxLines = 1,
+                                                overflow = TextOverflow.Ellipsis
+                                            )
+                                            Juz30StarRow(stars = earned, starSize = 14.dp)
+                                        }
+                                        if (isWide) {
+                                            Icon(
+                                                imageVector = Icons.Rounded.PlayArrow,
+                                                contentDescription = null,
+                                                tint = ClayCocoa,
+                                                modifier = Modifier.size(18.dp)
+                                            )
+                                        }
+                                    }
                                 }
-                                Column(modifier = Modifier.weight(1f)) {
-                                    Text(
-                                        text = "Tahap ${stage.stageIndex}",
-                                        style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
-                                        color = ClayCocoa,
-                                        maxLines = 1
-                                    )
-                                    Text(
-                                        text = "Ayat ${stage.startAyah}–${stage.endAyah}" +
-                                            if (isDone) " · Ulangi" else "",
-                                        style = MaterialTheme.typography.labelMedium,
-                                        color = InkMuted,
-                                        maxLines = 1,
-                                        overflow = TextOverflow.Ellipsis
-                                    )
-                                }
-                                Juz30StarRow(stars = earned, starSize = 18.dp)
-                                Icon(
-                                    imageVector = Icons.Rounded.PlayArrow,
-                                    contentDescription = null,
-                                    tint = ClayCocoa,
-                                    modifier = Modifier.size(20.dp)
-                                )
+                            }
+                            if (pair.size == 1) {
+                                Spacer(Modifier.weight(1f))
                             }
                         }
                     }
