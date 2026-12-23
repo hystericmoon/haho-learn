@@ -3,13 +3,17 @@
 Last updated: 2026-12-23
 
 ## Next up
-1. Record or source real human recordings for the **`141` held single-letter Qaidah tiles** using [qaidah-141-recording-sheet.html](printable/qaidah-141-recording-sheet.html) + `scripts/voice/import_qaidah_clips.py`.
-2. *(Manual)* Toggle off the old **"Daily Haho Voice Batches"** Antigravity automation if still enabled (retired in `docs/voice-clips.md`).
+1. *(Optional QA)* Spot-check the **`41` short 3-character Mengaji tiles** (`27` Fathatain + `14` Madd) already live in `voice-025.zip`, and test Qaidah single-letter playback + `Kelas 1–2` vs `Semua` voice download on a real tablet.
+2. *(Optional cleanup)* Delete rejected Telkom audition files in `build/voice/telkom_hijaiyah/` (~6 MB).
 
 First prompt to type:
-> Read PROGRESS.md and docs/progress.md. Import human Qaidah recordings for the 141 held single-letter tiles and pack voice-pack v13.
+> Read PROGRESS.md and docs/progress.md. Build a quick listen page for the 41 short 3-character Mengaji tiles in voice-025.zip and check if any need replacing with Gemini 3.8 Orus.
 
 ## History
+- 2026-12-23: Published **`voice-pack` v13** (`28,989 / 28,989` = **`100.00%`**, `26` packs: **`11` core = `122.42 MB`**, **`15` advanced = `208.21 MB`**, **`330.63 MB`** total; **`v1.24` stays `Latest`**):
+  - Audited open-licensed datasets (`Telkom 10.34820/FK2/XACWLX` CC0 confirmed, rejected for low mic quality; `Mendeley r5fy2dd98g` CC BY 4.0 misses all 57 tanween tiles; no licensed studio Qari pack found).
+  - Generated all **`141 / 141`** single-letter Qaidah tiles via **`gemini-3.8-flash-tts` (`Orus`)** with Tajwid `speechMetadata.style` + `<long pause>` (`scripts/voice/gen_qaidah_gemini.py`, `0` mismatches, `0` duration outliers, `0.26s–1.09s`, `246.2 KB` Opus, normalized `-20 dBFS / -1.5 TP`).
+  - Packed `voice-026.zip` (`141` clips, `262.2 KB`, `group: "core"`, `sha256: ec430f4c8a1f...`, `0` overlap with v1–v12) and uploaded `voice-026.zip` before `voice-index.json` (v13) to GitHub Release `voice-pack`.
 - 2026-12-23: Finished follow-up items locally after **`v1.23 (build 25)`** went live as `Latest` (`d16b1cd`) and **`voice-pack` v12** went live (`28,848 / 28,989`, `99.51%`):
   - **141 Qaidah single-letter human recording kit:** audited public GitHub Qaidah repos (none carried a verified repo LICENSE, so no unlicensed audio was copied); built printable RTL [qaidah-141-recording-sheet.html](printable/qaidah-141-recording-sheet.html) + `qaidah-141-manifest.json` (`141` tiles: Fathah 28, Kasrah 28, Dammah 28, Fathatain 1, Kasratain 28, Dammatain 28) + `scripts/voice/import_qaidah_clips.py` (`--single` or `--dir`, normalized Opus 24 kHz + review HTML).
   - **Grade-split voice downloads (backward-compatible, local uncommitted):** added optional `group` (`"core"` / `"advanced"`) + `VoicePackScope` (`K12` **`122.2 MB`** vs `ALL` **`330.4 MB`**) in `VoicePackIndex.kt`, `VoicePackManager.kt`, `VoicePackCard.kt`, and `VoicePackPlannerTest.kt` (saves **`208 MB` / 63%** for Kelas 1–2 families; zero zip re-uploads; older builds ignore `group` safely).
