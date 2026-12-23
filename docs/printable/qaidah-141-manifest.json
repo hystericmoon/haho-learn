@@ -4,7 +4,7 @@
     "key": "1709e4bc5bc495b1",
     "group": "Fathah (a)",
     "arabic": "أَ",
-    "cue": "aa",
+    "cue": "a",
     "source": "mengaji/madaniyyah/madaniyyah-03-01"
   },
   {
@@ -228,7 +228,7 @@
     "key": "7ff0da0a4bf23491",
     "group": "Kasrah (i)",
     "arabic": "إِ",
-    "cue": "?i",
+    "cue": "i",
     "source": "mengaji/madaniyyah/madaniyyah-04-01"
   },
   {
@@ -452,7 +452,7 @@
     "key": "129ed8c24d142bdb",
     "group": "Dammah (u)",
     "arabic": "أُ",
-    "cue": "au",
+    "cue": "u",
     "source": "mengaji/madaniyyah/madaniyyah-05-01"
   },
   {
@@ -676,7 +676,7 @@
     "key": "4bf19f5d448ec10c",
     "group": "Fathatain (an)",
     "arabic": "ءً",
-    "cue": "aan",
+    "cue": "an",
     "source": "mengaji/nooraniyyah/noor-05-01"
   },
   {
@@ -708,7 +708,7 @@
     "key": "63eefac0857afc5e",
     "group": "Kasratain (in)",
     "arabic": "ءٍ",
-    "cue": "ain",
+    "cue": "in",
     "source": "mengaji/nooraniyyah/noor-05-02"
   },
   {
@@ -932,7 +932,7 @@
     "key": "feab1f37063f22d0",
     "group": "Dammatain (un)",
     "arabic": "ءٌ",
-    "cue": "aun",
+    "cue": "un",
     "source": "mengaji/nooraniyyah/noor-05-03"
   },
   {

@@ -1,9 +1,9 @@
 # Voice pack (lesson voice, separate download)
 
-The clips (Ogg Opus, `28,848` files, **`330.4 MB`** full / **`122.2 MB`** Kelas 1–2 + Core + Mengaji/Studio) are NOT in the APK. The app downloads them as a "voice pack" from a GitHub Release tagged `voice-pack`, so app updates stay small. Until the voice is downloaded, lessons work silently.
+The clips (Ogg Opus, `28,989` files, **`330.63 MB`** full / **`122.42 MB`** Kelas 1–2 + Core + Mengaji/Studio) are NOT in the APK. The app downloads them as a "voice pack" from a GitHub Release tagged `voice-pack`, so app updates stay small. Until the voice is downloaded, lessons work silently.
 
 ## Grade-based groups (backward-compatible)
-- `voice-001..009.zip` + `voice-025.zip` (`group: "core"`, **`~122 MB`**): Kelas 1–2 (Fase A), Core (angka/phonics/adventure), Baina Yadaik, Bahasa Arab, Mengaji, and Studio.
+- `voice-001..009.zip`, `voice-025.zip`, `voice-026.zip` (`group: "core"`, **`~122.4 MB`**): Kelas 1–2 (Fase A), Core (angka/phonics/adventure), Baina Yadaik, Bahasa Arab, Mengaji (incl. 141 `Orus` Qaidah single-letter tiles in `voice-026.zip`), and Studio.
 - `voice-010..024.zip` (`group: "advanced"`, **`~208 MB`**): Kelas 3–6 (Fase B & C).
 - Older app versions ignore the optional `group` field and download all packs cleanly. Newer builds let parents choose **Kelas 1–2 (Hemat)** or **Semua Kelas (Lengkap)** and upgrade anytime.
 
