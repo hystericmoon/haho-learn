@@ -94,6 +94,7 @@ import com.example.ui.theme.AquaPrimary
 import com.example.ui.theme.BunkyTangerine
 import com.example.ui.theme.ChartreuseLime
 import com.example.ui.theme.ClayCardLip
+import com.example.ui.theme.ClayEmptyStar
 import com.example.ui.theme.ClayCocoa
 import com.example.ui.theme.ClayCreamCanvas
 import com.example.ui.theme.ClayGlassWhite
@@ -713,7 +714,7 @@ private fun TopicClayRowCard(
                         Icon(
                             imageVector = Icons.Rounded.StarOutline,
                             contentDescription = null,
-                            tint = ClayCardLip,
+                            tint = ClayEmptyStar,
                             modifier = Modifier.size(20.dp)
                         )
                     }

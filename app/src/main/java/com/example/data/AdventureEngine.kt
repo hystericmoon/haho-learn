@@ -219,43 +219,45 @@ object AdventureEngine {
     val companionNames: List<String> get() = companions
 
     /** Same words as [buildStoryPrompt], cut into small reusable pieces for the voice clips. */
-    fun storyParts(landmark: String, friend: String, subject: SubjectKey, title: String): List<String> =
-        when (subject) {
+    fun storyParts(landmark: String, friend: String, subject: SubjectKey, title: String): List<String> {
+        val spokenTitle = if (subject == SubjectKey.BINGGRIS) title else title.replace(Regex("\\s*&\\s*"), " dan ")
+        return when (subject) {
             SubjectKey.MATEMATIKA -> listOf(
                 "Bismillah!", "Di $landmark,", "$friend membantu orang tua berhitung dengan teliti.",
-                "Ayo tuntaskan misi", title
+                "Ayo tuntaskan misi", spokenTitle
             )
             SubjectKey.BINDONESIA -> listOf(
-                "Di $landmark,", "$friend membuka buku catatan ilmu.", "Ayo baca dan pahami misi", title
+                "Di $landmark,", "$friend membuka buku catatan ilmu.", "Ayo baca dan pahami misi", spokenTitle
             )
             SubjectKey.IPAS -> listOf(
-                "Masyaallah, indahnya ciptaan Allah di $landmark!", "Yuk, pelajari", title, "bersama $friend."
+                "Masyaallah, indahnya ciptaan Allah di $landmark!", "Yuk, pelajari", spokenTitle, "bersama $friend."
             )
             SubjectKey.PANCASILA -> listOf(
                 "Di $landmark,", "$friend belajar adab, kejujuran, dan saling menolong.",
-                "Yuk, ikuti cerita", title
+                "Yuk, ikuti cerita", spokenTitle
             )
             SubjectKey.SENI -> listOf(
                 "Di $landmark,", "$friend menggambar keindahan alam dan pola geometris.",
-                "Yuk, berkarya di misi", title
+                "Yuk, berkarya di misi", spokenTitle
             )
             SubjectKey.BINGGRIS -> listOf(
                 "Di $landmark,", "$friend berlatih bahasa Inggris untuk bekal menuntut ilmu.",
-                "Ayo mulai misi", title
+                "Ayo mulai misi", spokenTitle
             )
             SubjectKey.PAI -> listOf(
-                "Alhamdulillah!", "Di $landmark, mari kita perkuat iman, adab, dan ibadah lewat misi", title
+                "Alhamdulillah!", "Di $landmark, mari kita perkuat iman, adab, dan ibadah lewat misi", spokenTitle
             )
             SubjectKey.BARAB -> listOf(
-                "Di $landmark,", "$friend belajar huruf dan kata bahasa Arab.", "Ayo mulai misi", title
+                "Di $landmark,", "$friend belajar huruf dan kata bahasa Arab.", "Ayo mulai misi", spokenTitle
             )
             SubjectKey.BAINA_YADAIK -> listOf(
-                "Di $landmark,", "$friend berlatih percakapan bahasa Arab.", "Ayo mulai misi", title
+                "Di $landmark,", "$friend berlatih percakapan bahasa Arab.", "Ayo mulai misi", spokenTitle
             )
             SubjectKey.BJEPANG -> listOf(
-                "Di $landmark,", "$friend belajar sapaan dan kosakata bahasa Jepang dasar.", "Ayo mulai misi", title
+                "Di $landmark,", "$friend belajar sapaan dan kosakata bahasa Jepang dasar.", "Ayo mulai misi", spokenTitle
             )
         }
+    }
 
     private fun buildStoryPrompt(
         landmark: String,

@@ -3,14 +3,18 @@
 Last updated: 2026-12-23
 
 ## Next up
-1. *(Physical device)* Test Qaidah single-letter playback + `Kelas 1–2` vs `Semua` voice download on a real tablet (no tablet connected via `adb` right now).
-2. *(Optional QA)* Listen to `build/voice/higgs_v12/listen_41_short_mengaji.html` (`41/41` live in `voice-025.zip`, `0` duration outliers) and flag any tiles worth replacing with Gemini 3.8 `Orus`.
-3. *(Optional housekeeping)* Decide whether to delete or keep the 8 old Dec 20–21 shootout/comparison scripts left untracked in `scripts/voice/` (`voxcpm_colab.py`, `haho_colab_*.ipynb`, `shootout_*.py`, `make_*_listen.py`, `voxcpm_test_native_female.py`).
+1. *(Physical device)* Test **`v1.25 (build 27)`** + **`voice-pack` v14** on a real tablet: Juz 30 Stage Picker full-screen dim, `78. An-Naba` crisp digits, empty-star contrast across pastel cards, Japanese `Belajar Dulu` examples, `Cuaca dan Alam` audio, Qaidah single letters, and `Kelas 1–2` vs `Semua` voice picker.
+2. *(Optional QA)* Listen to `build/voice/higgs_v12/listen_41_short_mengaji.html` (`41/41`, `0` duration outliers) and `build/voice/higgs_v14/listen_v14_sample.html` (`12/120` spot-check).
+3. *(Optional housekeeping)* Decide whether to delete or keep the 8 old Dec 20–21 shootout/comparison scripts left untracked in `scripts/voice/`.
 
 First prompt to type:
-> Read PROGRESS.md and docs/progress.md. Replace any flagged Mengaji tiles from the 41-tile check, or start the next Haho Learn feature.
+> Read PROGRESS.md and docs/progress.md. Start the next Haho Learn polish pass or verify v1.25 on a real tablet.
 
 ## History
+- 2026-12-23: Released **`v1.25 (build 27)`** + **`voice-pack` v14** (`28,989 / 28,989` = **`100.00%`**, `27` packs: **`12` core = `124.01 MB`**, **`15` advanced = `208.21 MB`**, **`332.21 MB`** total):
+  - **UI polish batch:** moved Juz 30 Stage Picker into full-screen `Dialog` (`Juz30PuzzleScreen.kt`), switched `78. An-Naba` hero digits to `Quicksand` so `78` never reads like `18`, added `ClayEmptyStar` (`#8C8194`) across all 5 empty-star sites (`Color.kt`, `Juz30Typography.kt`, `HomeScreen.kt`, `ReadingScreen.kt`, `PracticeScreen.kt`, `AdventureMapView.kt`), and gave all 17 `bjepang` topics real matching sample words in `StudyCardCatalog.kt`.
+  - **Indonesian `&` → `dan` voice fix (`voice-027.zip`, `1.58 MB`, `group: "core"`):** updated `StudyCardCatalog.kt` & `AdventureEngine.kt` (skipping `binggris` so English keeps `"and"`), re-dumped `texts.json` (`120` exact new keys), generated `120 / 120` clips on Colab L4 via `haho_v14_l4.ipynb` (`0` failed, `0` outliers, L4 auto-stopped, `0.86` units → `197.57` left), uploaded `voice-027.zip` before `voice-index.json` (v14).
+  - **Verified:** `periksa_bahasa.py` (0 findings / 64 files + 372 content), `:app:testDebugUnitTest` PASS, `VoiceTextDumpTest` PASS, `:app:assembleDebug` PASS, fresh Juz 30 PNG renders inspected.
 - 2026-12-23: Closed out voice-pack v13 docs & housekeeping on `content-growth`: updated `docs/voice-pack.md` and `docs/voice-clips.md` to v13 (`28,989/28,989` = `100.00%`, `122.42 MB` core / `330.63 MB` total, `voice-026.zip`), fixed 6 Hamzah cue typos (`a/i/u/an/in/un`) in `docs/printable/qaidah-141-recording-sheet.html` & `qaidah-141-manifest.json`, built `build/voice/higgs_v12/listen_41_short_mengaji.html` (`41/41`, `0` duration outliers), committed the 5 clean Higgs v10–v12 production scripts (`haho_v10_l4.ipynb`, `haho_v12_l4.ipynb`, `run_higgs_v10_colab.py`, `run_higgs_v12_colab.py`, `gen_3_long_stories.py`, secret-checked), and pushed `content-growth` (`main` untouched).
 - 2026-12-23: Published **`voice-pack` v13** (`28,989 / 28,989` = **`100.00%`**, `26` packs: **`11` core = `122.42 MB`**, **`15` advanced = `208.21 MB`**, **`330.63 MB`** total; **`v1.24` stays `Latest`**):
   - Audited open-licensed datasets (`Telkom 10.34820/FK2/XACWLX` CC0 confirmed, rejected for low mic quality; `Mendeley r5fy2dd98g` CC BY 4.0 misses all 57 tanween tiles; no licensed studio Qari pack found).

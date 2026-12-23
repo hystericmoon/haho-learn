@@ -24,6 +24,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.R
 import com.example.ui.theme.ClayCardLip
+import com.example.ui.theme.ClayEmptyStar
 import com.example.ui.theme.ClayCocoa
 import com.example.ui.theme.ClaySunnyLip
 import com.example.ui.theme.MarigoldAmber
@@ -68,7 +69,7 @@ internal fun Juz30StarRow(
     starSize: Dp = 20.dp,
     spacing: Dp = 2.dp,
     filledTint: Color = MarigoldAmber,
-    emptyTint: Color = ClayCardLip
+    emptyTint: Color = ClayEmptyStar
 ) {
     Row(
         modifier = modifier,

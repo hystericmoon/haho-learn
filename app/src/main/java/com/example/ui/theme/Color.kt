@@ -119,5 +119,6 @@ val ClaySakuraAccent = Color(0xFFE06D94)
 val ClayCocoa = Color(0xFF2D2A4A)           // Deep warm cocoa-navy (~13:1 on cream)
 val ClayCocoaLip = Color(0xFF1A1730)
 val ClayCardLip = Color(0xFFE8DDD0)
+val ClayEmptyStar = Color(0xFF8C8194)       // Crisp muted cocoa-slate (~3.5:1 on pastel cards)
 val ClayGlassRim = Color(0xB8FFFFFF)        // Crisp specular top glass highlight
 val ClayGlassRimSoft = Color(0x66FFFFFF)

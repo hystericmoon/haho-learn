@@ -24,6 +24,7 @@ import com.example.ui.theme.BunkyTangerine
 import com.example.ui.theme.CanvasCream
 import com.example.ui.theme.ChartreuseLime
 import com.example.ui.theme.ClayCardLip
+import com.example.ui.theme.ClayEmptyStar
 import com.example.ui.theme.ClayCocoa
 import com.example.ui.theme.ClayCocoaLip
 import com.example.ui.theme.ClayGlassRim
@@ -598,7 +599,7 @@ private fun AdventurePathNodeRow(
                                         Icon(
                                             imageVector = Icons.Rounded.StarOutline,
                                             contentDescription = null,
-                                            tint = ClayCardLip,
+                                            tint = ClayEmptyStar,
                                             modifier = Modifier.size(18.dp)
                                         )
                                     }

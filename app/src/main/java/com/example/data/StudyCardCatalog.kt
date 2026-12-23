@@ -10,6 +10,9 @@ import com.example.data.model.StudyCard
  */
 object StudyCardCatalog {
 
+    /** Reads '&' as Indonesian 'dan' inside spoken titles so TTS never says English 'and'. */
+    private fun spokenId(rawTitle: String): String = rawTitle.replace(Regex("\\s*&\\s*"), " dan ")
+
     fun cardsForTopic(
         subject: SubjectKey,
         topic: CurriculumTopic,
@@ -26,7 +29,7 @@ object StudyCardCatalog {
             SubjectKey.PANCASILA -> pancasilaCards(tid, titleLower, topic.title)
             SubjectKey.BINDONESIA -> indoCards(topic.title, elementName)
             SubjectKey.BARAB, SubjectKey.BAINA_YADAIK -> arabicCards(topic.title, subject == SubjectKey.BAINA_YADAIK)
-            SubjectKey.BJEPANG -> japaneseCards(topic.title)
+            SubjectKey.BJEPANG -> japaneseCards(tid, topic.title)
             SubjectKey.SENI -> emptyList()
         }
     }
@@ -119,7 +122,7 @@ object StudyCardCatalog {
                     body = "Pisahkan ratusan, puluhan, dan satuan supaya hitungan lebih rapi. Kamu juga bisa membuka Kertas Coret-Coret di kanan atas!",
                     example = if (kelas <= 2) "Contoh: 24 terdiri dari 2 puluhan (20) dan 4 satuan (4)."
                     else "Contoh: Saat menjumlahkan bersusun, hitung dari satuan di kanan terlebih dahulu.",
-                    audioText = "Mari belajar dulu tentang $rawTitle. Pisahkan nilai tempat dengan rapi, lalu hitung langkah demi langkah.",
+                    audioText = "Mari belajar dulu tentang ${spokenId(rawTitle)}. Pisahkan nilai tempat dengan rapi, lalu hitung langkah demi langkah.",
                     visual = MathVisual(kind = "base_ten", value = if (kelas <= 2) 24 else 135, interactive = true)
                 ),
                 StudyCard(
@@ -148,7 +151,7 @@ object StudyCardCatalog {
                 title = "Amati Gambar: $rawTitle",
                 body = "Ilmu pengetahuan alam dimulai dari mengamati ciptaan Allah di sekitar kita dengan teliti. Perhatikan bagian-bagian penting pada gambar.",
                 example = "Tips: Cari kata kunci pada setiap soal, lalu hubungkan dengan kejadian sehari-hari di rumah atau alam.",
-                audioText = "Mari belajar dulu tentang $rawTitle. Amati gambar dengan teliti dan hubungkan dengan hal yang kamu temui sehari-hari.",
+                audioText = "Mari belajar dulu tentang ${spokenId(rawTitle)}. Amati gambar dengan teliti dan hubungkan dengan hal yang kamu temui sehari-hari.",
                 visual = MathVisual(kind = "science_diagram", diagram = diagram)
             ),
             StudyCard(
@@ -209,7 +212,7 @@ object StudyCardCatalog {
                 title = "Inti Pelajaran: $rawTitle",
                 body = "Menuntut ilmu agama adalah ibadah yang mulia. Pahami maknanya agar bisa kita amalkan setiap hari.",
                 example = "Jangan lupa niatkan belajar karena Allah dan ucapkan Bismillah sebelum memulai.",
-                audioText = "Mari belajar dulu tentang $rawTitle. Awali dengan Bismillah dan pahami inti kebaikannya untuk diamalkan sehari-hari.",
+                audioText = "Mari belajar dulu tentang ${spokenId(rawTitle)}. Awali dengan Bismillah dan pahami inti kebaikannya untuk diamalkan sehari-hari.",
                 visual = MathVisual(kind = "step_flow", steps = steps)
             ),
             StudyCard(
@@ -249,7 +252,7 @@ object StudyCardCatalog {
             title = "Kunci $elementName",
             body = "Bacalah setiap kalimat dari awal sampai tanda titik. Perhatikan huruf kapital pada awal kalimat dan nama orang atau tempat.",
             example = "Tips: Bayangkan isi kalimatnya supaya mudah menemukan pokok pikiran dan tanda baca yang tepat.",
-            audioText = "Mari bersiap untuk materi $rawTitle. Baca kalimat dari awal sampai titik dan perhatikan huruf kapital serta tanda bacanya.",
+            audioText = "Mari bersiap untuk materi ${spokenId(rawTitle)}. Baca kalimat dari awal sampai titik dan perhatikan huruf kapital serta tanda bacanya.",
             visual = MathVisual(
                 kind = "step_flow",
                 steps = listOf("1. Baca kalimat utuh sampai titik", "2. Cari kata kunci atau ide pokok", "3. Periksa huruf kapital & ejaan")
@@ -262,18 +265,40 @@ object StudyCardCatalog {
             title = if (isBainaYadaik) "Tips Latihan Baina Yadaik" else "Tips Latihan Bahasa Arab",
             body = "Tekan tombol suara untuk mendengar pelafalan huruf dan harakatnya. Perhatikan juga cara baca latin jika masih berlatih membaca huruf Arab.",
             example = "Tips: Ulangi ucapan kata Arab sebanyak 3 kali supaya langsung melekat di ingatan!",
-            audioText = "Mari berlatih $rawTitle. Dengarkan suara pelafalan dan ulangi pelan-pelan agar cepat hafal.",
+            audioText = "Mari berlatih ${spokenId(rawTitle)}. Dengarkan suara pelafalan dan ulangi pelan-pelan agar cepat hafal.",
             visual = MathVisual(kind = "vocab_visual", swatchColor = "lilac", badgeText = "بِسْمِ اللَّهِ", subtitle = rawTitle)
         )
     )
 
-    private fun japaneseCards(rawTitle: String): List<StudyCard> = listOf(
-        StudyCard(
-            title = "Tips Latihan Bahasa Jepang",
-            body = "Setiap soal dilengkapi huruf Jepang (hiragana atau katakana), cara baca romaji, dan arti bahasa Indonesia agar mudah dipelajari bersama orang tua.",
-            example = "Tips: Ucapkan romaji dengan lantang dan pelan, misalnya ohayou (selamat pagi) dan arigatou (terima kasih).",
-            audioText = "Mari belajar bahasa Jepang dasar tentang $rawTitle. Perhatikan cara baca romaji dan artinya pelan-pelan.",
-            visual = MathVisual(kind = "vocab_visual", swatchColor = "pink", badgeText = "こんにちは", subtitle = rawTitle)
+    private fun japaneseCards(tid: String, rawTitle: String): List<StudyCard> {
+        val (sampleWord, sampleMeaning) = when {
+            tid.contains("a-01") -> "こんにちは" to "Halo / Selamat siang (konnichiwa)"
+            tid.contains("a-02") -> "いち" to "Satu (ichi)"
+            tid.contains("a-03") -> "あか" to "Merah (aka)"
+            tid.contains("a-04") -> "ほん" to "Buku (hon)"
+            tid.contains("a-05") -> "はは" to "Ibu (haha)"
+            tid.contains("a-06") -> "まど" to "Jendela (mado)"
+            tid.contains("a-07") -> "みず" to "Air minum (mizu)"
+            tid.contains("a-08") -> "あめ" to "Hujan (ame)"
+            tid.contains("b-01") -> "あ" to "Hiragana a"
+            tid.contains("b-02") -> "さ" to "Hiragana sa"
+            tid.contains("b-03") -> "じゅう" to "Sepuluh (juu)"
+            tid.contains("b-04") -> "りんご" to "Apel (ringo)"
+            tid.contains("b-05") -> "はる" to "Musim semi (haru)"
+            tid.contains("c-01") -> "わたし" to "Saya (watashi)"
+            tid.contains("c-02") -> "ペン" to "Pena (pen)"
+            tid.contains("c-03") -> "よむ" to "Membaca (yomu)"
+            tid.contains("c-04") -> "はい" to "Ya / Baik (hai)"
+            else -> "あめ" to rawTitle
+        }
+        return listOf(
+            StudyCard(
+                title = "Tips Latihan Bahasa Jepang",
+                body = "Setiap soal dilengkapi huruf Jepang (hiragana atau katakana), cara baca romaji, dan arti bahasa Indonesia agar mudah dipelajari bersama orang tua.",
+                example = "Tips: Ucapkan romaji dengan lantang dan pelan, misalnya ohayou (selamat pagi) dan arigatou (terima kasih).",
+                audioText = "Mari belajar bahasa Jepang dasar tentang ${spokenId(rawTitle)}. Perhatikan cara baca romaji dan artinya pelan-pelan.",
+                visual = MathVisual(kind = "vocab_visual", swatchColor = "pink", badgeText = sampleWord, subtitle = sampleMeaning)
+            )
         )
-    )
+    }
 }

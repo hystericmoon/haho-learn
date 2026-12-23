@@ -1,11 +1,6 @@
 package com.example.ui.screens
 
 import androidx.activity.compose.BackHandler
-import androidx.compose.animation.AnimatedVisibility
-import androidx.compose.animation.fadeIn
-import androidx.compose.animation.fadeOut
-import androidx.compose.animation.slideInVertically
-import androidx.compose.animation.slideOutVertically
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -60,6 +55,8 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.window.Dialog
+import androidx.compose.ui.window.DialogProperties
 import com.example.R
 import com.example.audio.ClaySoundEffects
 import com.example.audio.Juz30RecitationPlayer
@@ -98,6 +95,7 @@ import com.example.ui.theme.ClayTealTintLip
 import com.example.ui.theme.HahoTokens
 import com.example.ui.theme.InkMuted
 import com.example.ui.theme.MarigoldAmber
+import com.example.ui.theme.QuicksandFontFamily
 import com.example.ui.theme.SurfaceWhite
 
 private data class SteppingStonePalette(
@@ -341,26 +339,19 @@ fun Juz30PuzzleHost(
             }
         }
 
-        // Cute rounded Stage Picker sheet overlay for longer Surahs (> 7 ayahs)
-        AnimatedVisibility(
-            visible = pickerSurah != null,
-            enter = fadeIn() + slideInVertically { it / 3 },
-            exit = fadeOut() + slideOutVertically { it / 3 },
-            modifier = Modifier.fillMaxSize()
-        ) {
-            val surah = pickerSurah
-            if (surah != null) {
-                val stages = remember(surah) { Juz30PuzzleEngine.buildStages(surah) }
-                Juz30StagePickerSheet(
-                    surah = surah,
-                    stages = stages,
-                    stageStars = stageStars,
-                    isWide = isWide,
-                    compact = phoneLandscape,
-                    onSelectStage = { stage -> startStage(surah, stage) },
-                    onDismiss = { pickerSurahNumber = null }
-                )
-            }
+        // Cute rounded Stage Picker full-screen dialog for longer Surahs (> 7 ayahs)
+        val surah = pickerSurah
+        if (surah != null) {
+            val stages = remember(surah) { Juz30PuzzleEngine.buildStages(surah) }
+            Juz30StagePickerSheet(
+                surah = surah,
+                stages = stages,
+                stageStars = stageStars,
+                isWide = isWide,
+                compact = phoneLandscape,
+                onSelectStage = { stage -> startStage(surah, stage) },
+                onDismiss = { pickerSurahNumber = null }
+            )
         }
     }
 }
@@ -520,7 +511,9 @@ private fun Juz30ContinueHeroBanner(
                 )
 
                 Column(
-                    modifier = Modifier.weight(1f),
+                    modifier = Modifier
+                        .weight(1f)
+                        .padding(start = 2.dp),
                     verticalArrangement = Arrangement.spacedBy(3.dp)
                 ) {
                     Text(
@@ -538,7 +531,10 @@ private fun Juz30ContinueHeroBanner(
                         } else {
                             "Masyaallah, Khatam Juz 30!"
                         },
-                        style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
+                        style = MaterialTheme.typography.titleLarge.copy(
+                            fontFamily = QuicksandFontFamily,
+                            fontWeight = FontWeight.Bold
+                        ),
                         color = ClayCocoa,
                         maxLines = 1,
                         overflow = TextOverflow.Ellipsis
@@ -855,149 +851,157 @@ private fun Juz30StagePickerSheet(
     onSelectStage: (Juz30Stage) -> Unit,
     onDismiss: () -> Unit
 ) {
-    Box(
-        modifier = Modifier.fillMaxSize(),
-        contentAlignment = Alignment.BottomCenter
+    Dialog(
+        onDismissRequest = onDismiss,
+        properties = DialogProperties(
+            usePlatformDefaultWidth = false,
+            decorFitsSystemWindows = false
+        )
     ) {
         Box(
-            modifier = Modifier
-                .matchParentSize()
-                .background(ClayCocoa.copy(alpha = 0.34f))
-                .clickable(
-                    interactionSource = remember { MutableInteractionSource() },
-                    indication = null,
-                    onClick = onDismiss
-                )
-        )
-
-        ClayGlassCard(
-            fillColor = ClayGlassWhite,
-            lipColor = ClayCardLip,
-            cornerRadius = 28.dp,
-            lipHeight = 6.dp,
-            contentPadding = PaddingValues(if (compact) 14.dp else 18.dp),
-            modifier = Modifier
-                .padding(horizontal = if (isWide) 32.dp else 10.dp, vertical = 10.dp)
-                .widthIn(max = 620.dp)
-                .fillMaxWidth()
-                .testTag("juz30_stage_picker_sheet")
+            modifier = Modifier.fillMaxSize(),
+            contentAlignment = Alignment.BottomCenter
         ) {
-            Column(
-                modifier = Modifier.fillMaxWidth(),
-                verticalArrangement = Arrangement.spacedBy(10.dp)
+            Box(
+                modifier = Modifier
+                    .matchParentSize()
+                    .background(ClayCocoa.copy(alpha = 0.36f))
+                    .clickable(
+                        interactionSource = remember { MutableInteractionSource() },
+                        indication = null,
+                        onClick = onDismiss
+                    )
+            )
+
+            ClayGlassCard(
+                fillColor = ClayGlassWhite,
+                lipColor = ClayCardLip,
+                cornerRadius = 28.dp,
+                lipHeight = 6.dp,
+                contentPadding = PaddingValues(if (compact) 14.dp else 18.dp),
+                modifier = Modifier
+                    .padding(horizontal = if (isWide) 32.dp else 10.dp, vertical = 14.dp)
+                    .widthIn(max = 620.dp)
+                    .fillMaxWidth()
+                    .testTag("juz30_stage_picker_sheet")
             ) {
-                Row(
+                Column(
                     modifier = Modifier.fillMaxWidth(),
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                    verticalArrangement = Arrangement.spacedBy(10.dp)
                 ) {
-                    Column(modifier = Modifier.weight(1f)) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(10.dp)
+                    ) {
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(
+                                text = "${surah.number}. ${surah.transliteration}",
+                                style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                                color = ClayCocoa,
+                                maxLines = 1,
+                                overflow = TextOverflow.Ellipsis
+                            )
+                            Text(
+                                text = "${surah.indonesianName} · ${surah.ayahCount} ayat",
+                                style = MaterialTheme.typography.bodySmall,
+                                color = InkMuted,
+                                maxLines = 2,
+                                overflow = TextOverflow.Ellipsis
+                            )
+                        }
                         Text(
-                            text = "${surah.number}. ${surah.transliteration}",
-                            style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
-                            color = ClayCocoa,
-                            maxLines = 1,
-                            overflow = TextOverflow.Ellipsis
+                            text = surah.arabicName,
+                            style = amiriArabicStyle(fontSize = 24.sp, lineHeight = 36.sp),
+                            maxLines = 1
                         )
-                        Text(
-                            text = "${surah.indonesianName} · ${surah.ayahCount} ayat",
-                            style = MaterialTheme.typography.bodySmall,
-                            color = InkMuted,
-                            maxLines = 2,
-                            overflow = TextOverflow.Ellipsis
+                        HahoIconButton(
+                            icon = Icons.Rounded.Close,
+                            contentDescription = "Tutup pilihan tahap",
+                            onClick = onDismiss,
+                            fillColor = ClayCreamCanvas,
+                            iconTint = ClayCocoa,
+                            modifier = Modifier.testTag("juz30_stage_picker_close")
                         )
                     }
-                    Text(
-                        text = surah.arabicName,
-                        style = amiriArabicStyle(fontSize = 24.sp, lineHeight = 36.sp),
-                        maxLines = 1
-                    )
-                    HahoIconButton(
-                        icon = Icons.Rounded.Close,
-                        contentDescription = "Tutup pilihan tahap",
-                        onClick = onDismiss,
-                        fillColor = ClayCreamCanvas,
-                        iconTint = ClayCocoa,
-                        modifier = Modifier.testTag("juz30_stage_picker_close")
-                    )
-                }
 
-                // Compact 2-column grid so long Surahs (e.g. An-Naba) show all stages without scrolling.
-                val stageRows = remember(stages) { stages.chunked(2) }
-                Column(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .heightIn(max = if (compact) 230.dp else 400.dp)
-                        .verticalScroll(rememberScrollState()),
-                    verticalArrangement = Arrangement.spacedBy(8.dp)
-                ) {
-                    stageRows.forEach { pair ->
-                        Row(
-                            modifier = Modifier.fillMaxWidth(),
-                            horizontalArrangement = Arrangement.spacedBy(8.dp)
-                        ) {
-                            pair.forEach { stage ->
-                                val earned = stageStars[stage.id] ?: 0
-                                val isDone = earned > 0
-                                ClayGlassCard(
-                                    fillColor = if (isDone) ClayMintTint else ClayAmberTint,
-                                    lipColor = if (isDone) ClayMintTintLip else ClayAmberTintLip,
-                                    cornerRadius = 18.dp,
-                                    lipHeight = 4.dp,
-                                    contentPadding = PaddingValues(
-                                        horizontal = if (isWide) 12.dp else 8.dp,
-                                        vertical = 10.dp
-                                    ),
-                                    onClick = { onSelectStage(stage) },
-                                    modifier = Modifier
-                                        .weight(1f)
-                                        .heightIn(min = 64.dp)
-                                        .testTag("juz30_stage_item_${stage.stageIndex}")
-                                ) {
-                                    Row(
-                                        modifier = Modifier.fillMaxWidth(),
-                                        verticalAlignment = Alignment.CenterVertically,
-                                        horizontalArrangement = Arrangement.spacedBy(if (isWide) 8.dp else 6.dp)
+                    // Compact 2-column grid so long Surahs (e.g. An-Naba) show all stages without scrolling.
+                    val stageRows = remember(stages) { stages.chunked(2) }
+                    Column(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .heightIn(max = if (compact) 230.dp else 400.dp)
+                            .verticalScroll(rememberScrollState()),
+                        verticalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        stageRows.forEach { pair ->
+                            Row(
+                                modifier = Modifier.fillMaxWidth(),
+                                horizontalArrangement = Arrangement.spacedBy(8.dp)
+                            ) {
+                                pair.forEach { stage ->
+                                    val earned = stageStars[stage.id] ?: 0
+                                    val isDone = earned > 0
+                                    ClayGlassCard(
+                                        fillColor = if (isDone) ClayMintTint else ClayAmberTint,
+                                        lipColor = if (isDone) ClayMintTintLip else ClayAmberTintLip,
+                                        cornerRadius = 18.dp,
+                                        lipHeight = 4.dp,
+                                        contentPadding = PaddingValues(
+                                            horizontal = if (isWide) 12.dp else 8.dp,
+                                            vertical = 10.dp
+                                        ),
+                                        onClick = { onSelectStage(stage) },
+                                        modifier = Modifier
+                                            .weight(1f)
+                                            .heightIn(min = 64.dp)
+                                            .testTag("juz30_stage_item_${stage.stageIndex}")
                                     ) {
-                                        Box(
-                                            modifier = Modifier
-                                                .size(if (isWide) 30.dp else 26.dp)
-                                                .clip(CircleShape)
-                                                .background(if (isDone) ClayMintGreen else ClaySunnyYellow),
-                                            contentAlignment = Alignment.Center
+                                        Row(
+                                            modifier = Modifier.fillMaxWidth(),
+                                            verticalAlignment = Alignment.CenterVertically,
+                                            horizontalArrangement = Arrangement.spacedBy(if (isWide) 8.dp else 6.dp)
                                         ) {
-                                            Text(
-                                                text = "${stage.stageIndex}",
-                                                style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
-                                                color = ClayCocoa
-                                            )
-                                        }
-                                        Column(
-                                            modifier = Modifier.weight(1f),
-                                            verticalArrangement = Arrangement.spacedBy(2.dp)
-                                        ) {
-                                            Text(
-                                                text = "Ayat ${stage.startAyah}–${stage.endAyah}",
-                                                style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
-                                                color = ClayCocoa,
-                                                maxLines = 1,
-                                                overflow = TextOverflow.Ellipsis
-                                            )
-                                            Juz30StarRow(stars = earned, starSize = 14.dp)
-                                        }
-                                        if (isWide) {
-                                            Icon(
-                                                imageVector = Icons.Rounded.PlayArrow,
-                                                contentDescription = null,
-                                                tint = ClayCocoa,
-                                                modifier = Modifier.size(18.dp)
-                                            )
+                                            Box(
+                                                modifier = Modifier
+                                                    .size(if (isWide) 30.dp else 26.dp)
+                                                    .clip(CircleShape)
+                                                    .background(if (isDone) ClayMintGreen else ClaySunnyYellow),
+                                                contentAlignment = Alignment.Center
+                                            ) {
+                                                Text(
+                                                    text = "${stage.stageIndex}",
+                                                    style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
+                                                    color = ClayCocoa
+                                                )
+                                            }
+                                            Column(
+                                                modifier = Modifier.weight(1f),
+                                                verticalArrangement = Arrangement.spacedBy(2.dp)
+                                            ) {
+                                                Text(
+                                                    text = "Ayat ${stage.startAyah}–${stage.endAyah}",
+                                                    style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
+                                                    color = ClayCocoa,
+                                                    maxLines = 1,
+                                                    overflow = TextOverflow.Ellipsis
+                                                )
+                                                Juz30StarRow(stars = earned, starSize = 14.dp)
+                                            }
+                                            if (isWide) {
+                                                Icon(
+                                                    imageVector = Icons.Rounded.PlayArrow,
+                                                    contentDescription = null,
+                                                    tint = ClayCocoa,
+                                                    modifier = Modifier.size(18.dp)
+                                                )
+                                            }
                                         }
                                     }
                                 }
-                            }
-                            if (pair.size == 1) {
-                                Spacer(Modifier.weight(1f))
+                                if (pair.size == 1) {
+                                    Spacer(Modifier.weight(1f))
+                                }
                             }
                         }
                     }

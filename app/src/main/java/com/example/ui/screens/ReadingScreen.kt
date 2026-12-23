@@ -84,6 +84,7 @@ import com.example.ui.components.hahoLayout
 import com.example.ui.components.hahoUseSplit
 import com.example.ui.components.isPhoneLandscape
 import com.example.ui.theme.ClayCardLip
+import com.example.ui.theme.ClayEmptyStar
 import com.example.ui.theme.ClayCocoa
 import com.example.ui.theme.ClayCoralTint
 import com.example.ui.theme.ClayCreamCanvas
@@ -800,7 +801,7 @@ private fun ReadingCompleteView(
                             Icon(
                                 imageVector = Icons.Rounded.StarOutline,
                                 contentDescription = null,
-                                tint = ClayCardLip,
+                                tint = ClayEmptyStar,
                                 modifier = Modifier.size(40.dp)
                             )
                         }
