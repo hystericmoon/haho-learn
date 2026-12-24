@@ -1,16 +1,20 @@
 # Progress
 
-Last updated: 2026-12-23
+Last updated: 2026-12-24
 
 ## Next up
-1. *(Physical device)* Test **`v1.25 (build 27)`** + **`voice-pack` v14** on a real tablet: Juz 30 Stage Picker full-screen dim, `78. An-Naba` crisp digits, empty-star contrast across pastel cards, Japanese `Belajar Dulu` examples, `Cuaca dan Alam` audio, Qaidah single letters, and `Kelas 1–2` vs `Semua` voice picker.
-2. *(Optional QA)* Listen to `build/voice/higgs_v12/listen_41_short_mengaji.html` (`41/41`, `0` duration outliers) and `build/voice/higgs_v14/listen_v14_sample.html` (`12/120` spot-check).
-3. *(Optional housekeeping)* Decide whether to delete or keep the 8 old Dec 20–21 shootout/comparison scripts left untracked in `scripts/voice/`.
+1. **Website is live: https://haho-learn.vercel.app** (auto-deploys from `main`). Open it with `?fps` on the old tablet and in Safari; neither is tested yet. If the tablet is under 60 FPS, build a lighter sea.
+2. Before sharing widely: write a privacy policy page and link it on the site, and finish full Android developer registration (not the 50-device one).
+3. *(Physical device)* Test **`v1.25 (build 27)`** + **`voice-pack` v14** on a real tablet: Juz 30 Stage Picker full-screen dim, `78. An-Naba` crisp digits, empty-star contrast across pastel cards, Japanese `Belajar Dulu` examples, `Cuaca dan Alam` audio, Qaidah single letters, and `Kelas 1–2` vs `Semua` voice picker.
+4. *(Optional QA)* Listen to `build/voice/higgs_v12/listen_41_short_mengaji.html` (`41/41`, `0` duration outliers) and `build/voice/higgs_v14/listen_v14_sample.html` (`12/120` spot-check).
+5. *(Optional housekeeping)* Decide whether to delete or keep the 8 old Dec 20–21 shootout/comparison scripts left untracked in `scripts/voice/`.
 
 First prompt to type:
-> Read PROGRESS.md and docs/progress.md. Start the next Haho Learn polish pass or verify v1.25 on a real tablet.
+> Read docs/progress.md. I checked https://haho-learn.vercel.app/?fps on the old tablet and got ___ FPS. Next, write the privacy policy page for the website.
 
 ## History
+- 2026-12-24: Website live at https://haho-learn.vercel.app (Vercel config moved into `website/`, since Vercel builds from inside it). Checked live: page, images, share picture, install sheet, download link. Both promo videos rendered at 1080p60, 27.5 s, effects only, and handed over in chat; they are not in the repo. Re-export: `cd website && npm ci && node scripts/video.mjs <wide|tall> out.mp4` (about 9 min each). On tall screens the name sits higher so the boat no longer covers it.
+  - Removing the root `vercel.json` also re-ran the Android workflow, which re-uploaded the v1.25 file: same version, app id and signing certificate, no app code changed. Changes only in `website/`, docs or workflows do not trigger it.
 - 2026-12-24: Built the public website in `website/`: playable 3D clay world (name, abacus, letters, lanterns, download), parents' sheet, install sheet with QR code for computers, still-picture fallback without 3D, all files self-hosted. `?fps` shows the frame rate, `#video` plays the filmed run. `.github/workflows/website.yml` tests it; Vercel hosts it from `main` (`website/vercel.json`, Vercel Root Directory = `website`). `website/scripts/video.mjs` exports the filmed run as mp4 (wide and tall). Open: old-tablet frame rate, privacy policy, Android developer registration.
 - 2026-12-23: Released **`v1.25 (build 27)`** + **`voice-pack` v14** (`28,989 / 28,989` = **`100.00%`**, `27` packs: **`12` core = `124.01 MB`**, **`15` advanced = `208.21 MB`**, **`332.21 MB`** total):
   - **UI polish batch:** moved Juz 30 Stage Picker into full-screen `Dialog` (`Juz30PuzzleScreen.kt`), switched `78. An-Naba` hero digits to `Quicksand` so `78` never reads like `18`, added `ClayEmptyStar` (`#8C8194`) across all 5 empty-star sites (`Color.kt`, `Juz30Typography.kt`, `HomeScreen.kt`, `ReadingScreen.kt`, `PracticeScreen.kt`, `AdventureMapView.kt`), and gave all 17 `bjepang` topics real matching sample words in `StudyCardCatalog.kt`.
