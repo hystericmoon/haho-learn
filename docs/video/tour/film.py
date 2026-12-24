@@ -130,7 +130,7 @@ if __name__ == '__main__':
             e = empty(); edge = im.getpixel((w // 2, min(h - 1, h - 14))); o = rbox('slab', W, H, .5, r, .12, 14); o.data.materials.append(hue('#%02x%02x%02x' % edge)); o.parent = e; f = rbox('face', W - .1, H - .1, .02, max(.02, r - .05), 0, 14); f.location.y = -.262; f.parent = e; uv = f.data.uv_layers.new(name='UVMap')
             for lp in f.data.loops: a, _, c = f.data.vertices[lp.vertex_index].co; uv.data[lp.index].uv = (a / W + .5, c / H + .5)
             m, b = principled('face', Roughness=.35); N, L = nodes(m); t = N.new('ShaderNodeTexImage'); t.image = bpy.data.images.load(fp); L.new(t.outputs[0], b.inputs['Base Color']); b.inputs['Coat Weight'].default_value = .3
-            if SETS[SC[q['scene']]['set']][0] == 'dusk': L.new(t.outputs[0], b.inputs['Emission Color']); b.inputs['Emission Strength'].default_value = .42 # a white tile must stay cream at sunset
+            if SETS[SC[q['scene']]['set']][0] == 'dusk': L.new(t.outputs[0], b.inputs['Emission Color']); b.inputs['Emission Strength'].default_value = .8 # a white tile must stay cream at sunset
             f.data.materials.append(m); return e
         for n in names:
             q = PO[n]; q['id'] = n; J = P('out', f'pop_{n}.json')
@@ -175,4 +175,6 @@ if __name__ == '__main__':
             t3 = time.time()
             for i in range(N): put_at(i); r.filepath = P('out', f'pop_{n}' + (f'_{i:02d}' if N > 1 else '') + '.png'); bpy.ops.render.render(write_still=True)
             m = cam.matrix_world; z = -(m.inverted() @ pos).z; th = 18 / cam.data.lens; f = lambda x, y: m @ Vector(((x - .5) * 2 * th * 9 / 16 * z, (y - .5) * 2 * th * z, -z)); cc = f(cx, cy); right = (m.to_3x3() @ Vector((1, 0, 0))); up = (m.to_3x3() @ Vector((0, 1, 0)))
-            j = dict(center=list(cc), right=list(right), up=list(up), w=w_ * 2 * th * 9 / 16 * z, h=h_ * 2 * th * z, frames=N, anchor=list(pos), px=q.get('px')); json.dump(j, open(J, 'w')); print('DONE', n, N, round(time.time() - t3, 1), flush=True)
+            j = dict(center=list(cc), right=list(right), up=list(up), w=w_ * 2 * th * 9 / 16 * z, h=h_ * 2 * th * z, frames=N, anchor=list(pos), px=q.get('px'))
+            if 'gain' in q: __import__('gain').gain(n, q['gain'][0], q['gain'][1:]) # sunset light alone leaves it dull
+            json.dump(j, open(J, 'w')); print('DONE', n, N, round(time.time() - t3, 1), flush=True)

@@ -1,558 +1,570 @@
 {
-"boat": {
-"scene": "logo",
-"glb": "boat",
-"at": [
-500,
-1780,
-4.2
-],
-"s": 1.0,
-"yaw": -12,
-"n": 24,
-"rock": 1
-},
-"ball": {
-"scene": "logo",
-"glb": "ball",
-"at": [
-60,
-1420,
-3.0
-],
-"s": 0.95,
-"n": 18,
-"roll": 1
-},
-"candy": {
-"scene": "logo",
-"art": "clay_buddy_sedotan",
-"at": [
-1040,
-1450,
-3.0
-],
-"h": 2.9,
-"roll": 12,
-"yaw": -14
-},
-"books": {
-"scene": "kelas",
-"art": "clay_books_abacus",
-"at": [
-960,
-560,
-2.4
-],
-"h": 2.5,
-"yaw": -16
-},
-"tile3": {
-"scene": "kelas",
-"ui": "kelas-3",
-"box": "grade_tile_3",
-"at": [
-300,
-1660,
-2.6
-],
-"k": 1.18,
-"yaw": 10
-},
-"cloud1": {
-"scene": "misi",
-"art": "clay_cloud_a",
-"at": [
-60,
-860,
-2.6
-],
-"h": 1.5,
-"yaw": 14
-},
-"cloud2": {
-"scene": "misi",
-"art": "clay_cloud_b",
-"at": [
-1040,
-620,
-2.2
-],
-"h": 1.4,
-"yaw": -14
-},
-"plane": {
-"scene": "misi",
-"art": "clay_sky_plane",
-"at": [
-900,
-420,
-3.4
-],
-"h": 1.3,
-"yaw": -20
-},
-"star": {
-"scene": "quiz",
-"glb": "star",
-"at": [
-540,
-1100,
-3.0
-],
-"s": 1.05,
-"n": 18,
-"turn": 1
-},
-"map": {
-"scene": "peta",
-"art": "clay_peta_misi",
-"at": [
-960,
-700,
-3.0
-],
-"h": 2.7,
-"yaw": -18
-},
-"s_math": {
-"scene": "pelajaran",
-"art": "clay_subj_math",
-"at": [
-40,
-560,
-2.2
-],
-"h": 2.2,
-"yaw": 16
-},
-"s_bindo": {
-"scene": "pelajaran",
-"art": "clay_subj_bindo",
-"at": [
-1050,
-480,
-2.2
-],
-"h": 2.0,
-"yaw": -16
-},
-"s_ipas": {
-"scene": "pelajaran",
-"art": "clay_subj_ipas",
-"at": [
-20,
-1000,
-2.6
-],
-"h": 2.2,
-"yaw": 16
-},
-"s_panca": {
-"scene": "pelajaran",
-"art": "clay_subj_pancasila",
-"at": [
-1070,
-920,
-2.6
-],
-"h": 2.2,
-"yaw": -16
-},
-"s_seni": {
-"scene": "pelajaran",
-"art": "clay_subj_seni",
-"at": [
-40,
-1430,
-2.8
-],
-"h": 2.1,
-"yaw": 14
-},
-"s_eng": {
-"scene": "pelajaran",
-"art": "clay_subj_eng",
-"at": [
-1050,
-1360,
-2.8
-],
-"h": 2.2,
-"yaw": -14
-},
-"s_arab": {
-"scene": "pelajaran",
-"art": "clay_subj_arab",
-"at": [
-110,
-1880,
-3.4
-],
-"h": 2.3,
-"yaw": 12
-},
-"s_pai": {
-"scene": "pelajaran",
-"art": "clay_subj_pai",
-"at": [
-540,
-1960,
-3.8
-],
-"h": 2.3,
-"yaw": 0
-},
-"s_jepang": {
-"scene": "pelajaran",
-"art": "clay_subj_jepang",
-"at": [
-980,
-1830,
-3.4
-],
-"h": 2.1,
-"yaw": -12
-},
-"book": {
-"scene": "cerita",
-"art": "clay_subj_bindo",
-"at": [
-960,
-640,
-3.0
-],
-"h": 2.6,
-"yaw": -18
-},
-"dengar": {
-"scene": "cerita",
-"ui": "cerita-0",
-"box": "listen_play_button",
-"at": [
-540,
-1180,
-2.6
-],
-"k": 1.16,
-"yaw": -6
-},
-"shield": {
-"scene": "pancasila",
-"art": "clay_subj_pancasila",
-"at": [
-980,
-560,
-3.0
-],
-"h": 2.7,
-"yaw": -18
-},
-"palette": {
-"scene": "seni",
-"art": "clay_subj_seni",
-"at": [
-1010,
-480,
-2.8
-],
-"h": 2.5,
-"yaw": -18
-},
-"brush": {
-"scene": "seni",
-"art": "clay_nav_studio",
-"at": [
-540,
-1000,
-2.0
-],
-"h": 3.4,
-"yaw": -10
-},
-"cards": {
-"scene": "kartu",
-"art": "clay_studio_flashcards",
-"at": [
-1000,
-560,
-2.8
-],
-"h": 2.6,
-"yaw": -16
-},
-"pencil": {
-"scene": "tulis",
-"pencil": "coral",
-"at": [
-540,
-1300,
-1.6
-],
-"L": 4.6
-},
-"mic": {
-"scene": "eja",
-"art": "clay_studio_speaking",
-"at": [
-930,
-1480,
-3.4
-],
-"h": 3.6,
-"yaw": -14
-},
-"puzzle": {
-"scene": "bareng",
-"art": "clay_studio_coplay",
-"at": [
-850,
-1740,
-3.4
-],
-"h": 3.4,
-"yaw": -12
-},
-"quran": {
-"scene": "qaidah",
-"art": "clay_subj_mengaji",
-"at": [
-70,
-1800,
-3.0
-],
-"h": 2.8,
-"yaw": 14
-},
-"alif": {
-"scene": "qaidah",
-"ui": "qaidah-1",
-"box": "mengaji_tile_0_0",
-"at": [
-850,
-640,
-2.4
-],
-"k": 1.5,
-"yaw": -8
-},
-"moon": {
-"scene": "juz",
-"glb": "star",
-"at": [
-900,
-560,
-3.0
-],
-"s": 1.0,
-"n": 18,
-"turn": 1
-},
-"k_pinisi": {
-"scene": "stiker",
-"art": "st_pinisi",
-"at": [
-170,
-1500,
-3.8
-],
-"h": 3.0,
-"yaw": 12
-},
-"k_istiqlal": {
-"scene": "stiker",
-"art": "st_baiturrahman",
-"at": [
-1010,
-1230,
-3.2
-],
-"h": 2.7,
-"yaw": -14
-},
-"k_monas": {
-"scene": "stiker",
-"art": "st_monas",
-"at": [
-30,
-900,
-2.6
-],
-"h": 2.9,
-"yaw": 14
-},
-"k_klepon": {
-"scene": "stiker",
-"art": "st_klepon",
-"at": [
-930,
-1800,
-3.8
-],
-"h": 2.2,
-"yaw": -10
-},
-"k_gadang": {
-"scene": "stiker",
-"art": "st_gadang",
-"at": [
-1060,
-640,
-2.6
-],
-"h": 2.3,
-"yaw": -14
-},
-"k_batik": {
-"scene": "stiker",
-"art": "st_batik",
-"at": [
-430,
-1960,
-4.0
-],
-"h": 2.2,
-"yaw": 4
-},
-"p_pinisi": {
-"scene": "papan",
-"art": "st_pinisi",
-"at": [
-540,
-1250,
-2.6
-],
-"h": 2.6,
-"yaw": 6
-},
-"lock": {
-"scene": "pin",
-"art": "clay_ic_lock",
-"at": [
-960,
-520,
-3.0
-],
-"h": 2.6,
-"yaw": -16
-},
-"cert": {
-"scene": "pantau",
-"ui": "ortu-ringkasan-2",
-"box": "parent_print_certificate_btn",
-"at": [
-760,
-1700,
-2.8
-],
-"k": 1.3,
-"yaw": -8
-},
-"report": {
-"scene": "pantau",
-"ui": "ortu-ringkasan-2",
-"box": "weekly_report_card",
-"at": [
-470,
-980,
-2.2
-],
-"k": 1.02,
-"yaw": 8
-},
-"o_arab": {
-"scene": "kurikulum",
-"art": "clay_subj_arab",
-"at": [
-1010,
-900,
-3.0
-],
-"h": 2.5,
-"yaw": -16
-},
-"o_jepang": {
-"scene": "kurikulum",
-"art": "clay_subj_jepang",
-"at": [
-1000,
-1900,
-3.2
-],
-"h": 2.4,
-"yaw": -16
-},
-"soal": {
-"scene": "latihan",
-"ui": "ortu-atur-latihan-b",
-"box": "parent_session_size_card",
-"at": [
-540,
-900,
-2.2
-],
-"k": 1.06,
-"yaw": -6
-},
-"boatsea": {
-"scene": "end",
-"glb": "boat",
-"world": [
-0,
-78,
--2.9
-],
-"s": 4.4,
-"yaw": 0,
-"n": 24,
-"rock": 1
-},
-"star2": {
-"scene": "end",
-"glb": "star",
-"world": [
-0,
--4,
-14
-],
-"s": 1.05,
-"n": 18,
-"turn": 1
-},
-"row1": {
-"scene": "profil",
-"ui": "ortu-atur-2",
-"box": "parent_switch_child_button",
-"at": [
-540,
-760,
-2.0
-],
-"k": 1.08,
-"yaw": 7
-},
-"row2": {
-"scene": "profil",
-"ui": "ortu-atur-2",
-"box": "parent_change_grade_button",
-"at": [
-540,
-1050,
-2.5
-],
-"k": 1.08,
-"yaw": -6
-},
-"row3": {
-"scene": "profil",
-"ui": "ortu-atur-2",
-"box": "parent_change_pin_button",
-"at": [
-540,
-1340,
-3.0
-],
-"k": 1.08,
-"yaw": 6
-}
+ "boat": {
+  "scene": "logo",
+  "glb": "boat",
+  "at": [
+   500,
+   1780,
+   4.2
+  ],
+  "s": 1.0,
+  "yaw": -12,
+  "n": 24,
+  "rock": 1
+ },
+ "ball": {
+  "scene": "logo",
+  "glb": "ball",
+  "at": [
+   60,
+   1420,
+   3.0
+  ],
+  "s": 0.95,
+  "n": 18,
+  "roll": 1
+ },
+ "candy": {
+  "scene": "logo",
+  "art": "clay_buddy_sedotan",
+  "at": [
+   1040,
+   1450,
+   3.0
+  ],
+  "h": 2.9,
+  "roll": 12,
+  "yaw": -14
+ },
+ "books": {
+  "scene": "kelas",
+  "art": "clay_books_abacus",
+  "at": [
+   960,
+   560,
+   2.4
+  ],
+  "h": 2.5,
+  "yaw": -16
+ },
+ "tile3": {
+  "scene": "kelas",
+  "ui": "kelas-3",
+  "box": "grade_tile_3",
+  "at": [
+   300,
+   1660,
+   2.6
+  ],
+  "k": 1.18,
+  "yaw": 10
+ },
+ "cloud1": {
+  "scene": "misi",
+  "art": "clay_cloud_a",
+  "at": [
+   60,
+   860,
+   2.6
+  ],
+  "h": 1.5,
+  "yaw": 14
+ },
+ "cloud2": {
+  "scene": "misi",
+  "art": "clay_cloud_b",
+  "at": [
+   1040,
+   620,
+   2.2
+  ],
+  "h": 1.4,
+  "yaw": -14
+ },
+ "plane": {
+  "scene": "misi",
+  "art": "clay_sky_plane",
+  "at": [
+   900,
+   420,
+   3.4
+  ],
+  "h": 1.3,
+  "yaw": -20
+ },
+ "star": {
+  "scene": "quiz",
+  "glb": "star",
+  "at": [
+   540,
+   1100,
+   3.0
+  ],
+  "s": 1.05,
+  "n": 18,
+  "turn": 1
+ },
+ "map": {
+  "scene": "peta",
+  "art": "clay_peta_misi",
+  "at": [
+   960,
+   700,
+   3.0
+  ],
+  "h": 2.7,
+  "yaw": -18
+ },
+ "s_math": {
+  "scene": "pelajaran",
+  "art": "clay_subj_math",
+  "at": [
+   40,
+   560,
+   2.2
+  ],
+  "h": 2.2,
+  "yaw": 16
+ },
+ "s_bindo": {
+  "scene": "pelajaran",
+  "art": "clay_subj_bindo",
+  "at": [
+   1050,
+   480,
+   2.2
+  ],
+  "h": 2.0,
+  "yaw": -16
+ },
+ "s_ipas": {
+  "scene": "pelajaran",
+  "art": "clay_subj_ipas",
+  "at": [
+   20,
+   1000,
+   2.6
+  ],
+  "h": 2.2,
+  "yaw": 16
+ },
+ "s_panca": {
+  "scene": "pelajaran",
+  "art": "clay_subj_pancasila",
+  "at": [
+   1070,
+   920,
+   2.6
+  ],
+  "h": 2.2,
+  "yaw": -16
+ },
+ "s_seni": {
+  "scene": "pelajaran",
+  "art": "clay_subj_seni",
+  "at": [
+   40,
+   1430,
+   2.8
+  ],
+  "h": 2.1,
+  "yaw": 14
+ },
+ "s_eng": {
+  "scene": "pelajaran",
+  "art": "clay_subj_eng",
+  "at": [
+   1050,
+   1360,
+   2.8
+  ],
+  "h": 2.2,
+  "yaw": -14
+ },
+ "s_arab": {
+  "scene": "pelajaran",
+  "art": "clay_subj_arab",
+  "at": [
+   110,
+   1880,
+   3.4
+  ],
+  "h": 2.3,
+  "yaw": 12
+ },
+ "s_pai": {
+  "scene": "pelajaran",
+  "art": "clay_subj_pai",
+  "at": [
+   540,
+   1960,
+   3.8
+  ],
+  "h": 2.3,
+  "yaw": 0
+ },
+ "s_jepang": {
+  "scene": "pelajaran",
+  "art": "clay_subj_jepang",
+  "at": [
+   980,
+   1830,
+   3.4
+  ],
+  "h": 2.1,
+  "yaw": -12
+ },
+ "book": {
+  "scene": "cerita",
+  "art": "clay_subj_bindo",
+  "at": [
+   960,
+   640,
+   3.0
+  ],
+  "h": 2.6,
+  "yaw": -18
+ },
+ "dengar": {
+  "scene": "cerita",
+  "ui": "cerita-0",
+  "box": "listen_play_button",
+  "at": [
+   540,
+   1180,
+   2.6
+  ],
+  "k": 1.16,
+  "yaw": -6
+ },
+ "shield": {
+  "scene": "pancasila",
+  "art": "clay_subj_pancasila",
+  "at": [
+   980,
+   560,
+   3.0
+  ],
+  "h": 2.7,
+  "yaw": -18
+ },
+ "palette": {
+  "scene": "seni",
+  "art": "clay_subj_seni",
+  "at": [
+   1010,
+   480,
+   2.8
+  ],
+  "h": 2.5,
+  "yaw": -18
+ },
+ "brush": {
+  "scene": "seni",
+  "art": "clay_nav_studio",
+  "at": [
+   540,
+   1000,
+   2.0
+  ],
+  "h": 3.4,
+  "yaw": -10
+ },
+ "cards": {
+  "scene": "kartu",
+  "art": "clay_studio_flashcards",
+  "at": [
+   1000,
+   560,
+   2.8
+  ],
+  "h": 2.6,
+  "yaw": -16
+ },
+ "pencil": {
+  "scene": "tulis",
+  "pencil": "coral",
+  "at": [
+   540,
+   1300,
+   1.6
+  ],
+  "L": 4.6
+ },
+ "mic": {
+  "scene": "eja",
+  "art": "clay_studio_speaking",
+  "at": [
+   930,
+   1480,
+   3.4
+  ],
+  "h": 3.6,
+  "yaw": -14
+ },
+ "puzzle": {
+  "scene": "bareng",
+  "art": "clay_studio_coplay",
+  "at": [
+   850,
+   1740,
+   3.4
+  ],
+  "h": 3.4,
+  "yaw": -12
+ },
+ "quran": {
+  "scene": "qaidah",
+  "art": "clay_subj_mengaji",
+  "at": [
+   70,
+   1800,
+   3.0
+  ],
+  "h": 2.8,
+  "yaw": 14,
+  "gain": [
+   1.7,
+   1.0,
+   0.97,
+   1
+  ]
+ },
+ "alif": {
+  "scene": "qaidah",
+  "ui": "qaidah-1",
+  "box": "mengaji_tile_0_0",
+  "at": [
+   850,
+   640,
+   2.4
+  ],
+  "k": 1.5,
+  "yaw": -8
+ },
+ "moon": {
+  "scene": "juz",
+  "glb": "star",
+  "at": [
+   900,
+   560,
+   3.0
+  ],
+  "s": 1.0,
+  "n": 18,
+  "turn": 1,
+  "gain": [
+   2.6,
+   1.08,
+   0.92,
+   1
+  ]
+ },
+ "k_pinisi": {
+  "scene": "stiker",
+  "art": "st_pinisi",
+  "at": [
+   170,
+   1500,
+   3.8
+  ],
+  "h": 3.0,
+  "yaw": 12
+ },
+ "k_istiqlal": {
+  "scene": "stiker",
+  "art": "st_baiturrahman",
+  "at": [
+   1010,
+   1230,
+   3.2
+  ],
+  "h": 2.7,
+  "yaw": -14
+ },
+ "k_monas": {
+  "scene": "stiker",
+  "art": "st_monas",
+  "at": [
+   30,
+   900,
+   2.6
+  ],
+  "h": 2.9,
+  "yaw": 14
+ },
+ "k_klepon": {
+  "scene": "stiker",
+  "art": "st_klepon",
+  "at": [
+   930,
+   1800,
+   3.8
+  ],
+  "h": 2.2,
+  "yaw": -10
+ },
+ "k_gadang": {
+  "scene": "stiker",
+  "art": "st_gadang",
+  "at": [
+   1060,
+   640,
+   2.6
+  ],
+  "h": 2.3,
+  "yaw": -14
+ },
+ "k_batik": {
+  "scene": "stiker",
+  "art": "st_batik",
+  "at": [
+   430,
+   1960,
+   4.0
+  ],
+  "h": 2.2,
+  "yaw": 4
+ },
+ "p_pinisi": {
+  "scene": "papan",
+  "art": "st_pinisi",
+  "at": [
+   540,
+   1250,
+   2.6
+  ],
+  "h": 2.6,
+  "yaw": 6
+ },
+ "lock": {
+  "scene": "pin",
+  "art": "clay_ic_lock",
+  "at": [
+   960,
+   520,
+   3.0
+  ],
+  "h": 2.6,
+  "yaw": -16
+ },
+ "cert": {
+  "scene": "pantau",
+  "ui": "ortu-ringkasan-2",
+  "box": "parent_print_certificate_btn",
+  "at": [
+   760,
+   1700,
+   2.8
+  ],
+  "k": 1.3,
+  "yaw": -8
+ },
+ "report": {
+  "scene": "pantau",
+  "ui": "ortu-ringkasan-2",
+  "box": "weekly_report_card",
+  "at": [
+   470,
+   980,
+   2.2
+  ],
+  "k": 1.02,
+  "yaw": 8
+ },
+ "o_arab": {
+  "scene": "kurikulum",
+  "art": "clay_subj_arab",
+  "at": [
+   1010,
+   900,
+   3.0
+  ],
+  "h": 2.5,
+  "yaw": -16
+ },
+ "o_jepang": {
+  "scene": "kurikulum",
+  "art": "clay_subj_jepang",
+  "at": [
+   1000,
+   1900,
+   3.2
+  ],
+  "h": 2.4,
+  "yaw": -16
+ },
+ "soal": {
+  "scene": "latihan",
+  "ui": "ortu-atur-latihan-b",
+  "box": "parent_session_size_card",
+  "at": [
+   540,
+   900,
+   2.2
+  ],
+  "k": 1.06,
+  "yaw": -6
+ },
+ "boatsea": {
+  "scene": "end",
+  "glb": "boat",
+  "world": [
+   0,
+   78,
+   -2.9
+  ],
+  "s": 4.4,
+  "yaw": 0,
+  "n": 24,
+  "rock": 1
+ },
+ "star2": {
+  "scene": "end",
+  "glb": "star",
+  "world": [
+   0,
+   -4,
+   14
+  ],
+  "s": 1.05,
+  "n": 18,
+  "turn": 1
+ },
+ "row1": {
+  "scene": "profil",
+  "ui": "ortu-atur-2",
+  "box": "parent_switch_child_button",
+  "at": [
+   540,
+   760,
+   2.0
+  ],
+  "k": 1.08,
+  "yaw": 7
+ },
+ "row2": {
+  "scene": "profil",
+  "ui": "ortu-atur-2",
+  "box": "parent_change_grade_button",
+  "at": [
+   540,
+   1050,
+   2.5
+  ],
+  "k": 1.08,
+  "yaw": -6
+ },
+ "row3": {
+  "scene": "profil",
+  "ui": "ortu-atur-2",
+  "box": "parent_change_pin_button",
+  "at": [
+   540,
+   1340,
+   3.0
+  ],
+  "k": 1.08,
+  "yaw": 6
+ }
 }
