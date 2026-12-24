@@ -22,6 +22,7 @@ Learning app for Indonesian primary-school kids (SD), following Kurikulum Merdek
 - UI audit (10 device sizes, PNG + report.json, ~5 min): `HAHO_UI_AUDIT=1 HAHO_UI_AUDIT_OUT=/tmp/ui-audit ./gradlew :app:testDebugUnitTest --tests com.example.ui.UiAuditTest`
 - Firestore rules test: `firebase emulators:exec --only firestore "node --test firestore.test.js"`
 - Release: bump `versionCode`/`versionName` in `app/build.gradle.kts` and `manifest.json` (the app reads it for updates), push to `main`; CI builds and publishes to GitHub Releases.
+- Website (`website/`, Three.js, hosted on Vercel from `main` via root `vercel.json`): `cd website && npm ci && npm run build && npm test`; preview `npm start`; `npm run posters` after changing the opening scene
 
 ## Pointers
 - `docs/plan.md`: phases, locked decisions, done criteria

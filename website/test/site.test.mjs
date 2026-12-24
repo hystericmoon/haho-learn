@@ -1,0 +1,48 @@
+// Real taps, drags and keys on the built site. Run `npm run build` first.
+import {open} from '../scripts/browser.mjs';
+
+const TABLET = 'Mozilla/5.0 (Linux; Android 13; Tablet) AppleWebKit/537.36 Chrome/140 Safari/537.36';
+let failed = 0;
+const check = (name, ok, extra = '') => { if (!ok) failed++; console.log(ok ? 'PASS' : 'FAIL', name, ok ? '' : extra); };
+const clean = (name, b) => { check(`${name}: no errors`, !b.errors.length, b.errors.join('\n')); check(`${name}: nothing loaded from other sites`, !b.outside.length, b.outside.join('\n')); };
+
+async function world() {
+  const b = await open({width: 760, height: 480, userAgent: TABLET}), {page: p, run} = b, st = () => p.evaluate(() => __haho.state);
+  const at = q => p.evaluate(q => { const {w, cam, blobG} = __haho; cam.updateMatrixWorld(); const o = new Function('w', 'blobG', 'return ' + q)(w, blobG), v = o.getWorldPosition(cam.position.clone()).project(cam), r = document.querySelector('canvas').getBoundingClientRect(); return [r.left + (v.x + 1) / 2 * r.width, r.top + (1 - v.y) / 2 * r.height]; }, q);
+  const right = () => p.evaluate(() => __haho.w.beads.filter(b => b.right).length), key = async (label, ...keys) => { await p.focus(`#hot [aria-label="${label}"]`); for (const k of keys) await p.keyboard.press(k); };
+  const next = async (n, frames) => { await p.click('#next'); await run(frames); check(`arrow sails to island ${n}`, (await st()).docked === n, JSON.stringify(await st())); };
+  await run(5);
+  for (let i = 0; i < 3; i++) { await p.mouse.click(...await at('blobG')); await run(8); }
+  check('three presses make the boat', (await st()).born);
+  await next(1, 150);
+  let [x, y] = await at('w.beads[4].s'); await p.mouse.move(x, y); await p.mouse.down(); await p.mouse.move(x + 30, y, {steps: 4}); await p.mouse.move(x + 90, y, {steps: 6}); await p.mouse.up(); await run(30);
+  check('dragging slides one bead', await right() === 1, await right());
+  await p.mouse.click(...await at('w.beads[5].s')); await run(30); check('tapping slides a row', await right() === 6, await right());
+  await p.evaluate(() => __haho.w.reset()); await run(12); await key('Manik kuning', 'ArrowRight', 'ArrowRight', 'ArrowRight', 'ArrowLeft'); await run(20); check('keyboard slides beads one by one', await right() === 2 && (await st()).docked === 1, await right());
+  await next(2, 240);
+  await p.mouse.click(...await at('w.blocks[1].p.children[0]')); await run(60); check('tapping a letter sends it home', await p.evaluate(() => __haho.w.blocks[1].home === 1));
+  await key('Huruf L', 'Enter'); await run(40); check('keyboard moves one letter', await p.evaluate(() => __haho.w.blocks[2].home === 1 && !__haho.w.blocks[0].home));
+  await next(3, 330);
+  await p.mouse.click(...await at('w.lamps[2].g.children[0]')); await run(10); check('tapping lights a lantern', await p.evaluate(() => __haho.w.lamps[2].on === 1));
+  await key('Lentera 5', 'Space'); await run(12); check('keyboard lights one lantern', await p.evaluate(() => __haho.w.lamps[4].on === 1 && !__haho.w.lamps[3].on));
+  await next(4, 300);
+  await p.click('#go'); check('the last island opens the download sheet', await p.evaluate(() => document.getElementById('how').open)); await p.keyboard.press('Escape');
+  const pos = () => p.evaluate(() => [__haho.bp.x, __haho.bp.z]), a = await pos(); await p.mouse.move(40, 465); await p.mouse.down(); await run(90); const c = await pos(); await p.mouse.up(); check('holding the sea steers', c[0] < a[0] - 3, JSON.stringify([a, c]));
+  await p.evaluate(() => __haho.go(0)); await run(420); check('sails home', (await st()).docked === 0);
+  await p.keyboard.down('ArrowRight'); await run(60); await p.keyboard.up('ArrowRight'); check('arrow keys steer', (await pos())[0] > 4);
+  await p.evaluate(() => { const {bp, pick, tick} = __haho; __skip = 1; for (const s of pick) { bp.set(s.x, 0, s.z); tick(1 / 60); } __skip = 0; }); check('all stars can be collected', (await st()).got === 10);
+  clean('world', b); await b.close();
+}
+async function phone() {
+  const b = await open({width: 390, height: 780, userAgent: TABLET, hasTouch: true}), {page: p} = b; await b.run(3);
+  await p.tap('#info'); check('parents sheet opens', await p.isVisible('#parents')); await p.tap('#get2'); check('it leads to the download', await p.isVisible('#how .cta') && !await p.isVisible('#parents'));
+  check('download points at the latest release', await p.getAttribute('#how .cta', 'href') === 'https://github.com/hystericmoon/haho-learn/releases/latest/download/haho-learn-latest.apk'); await p.tap('#how .x');
+  for (const w of [320, 390, 768]) { await p.setViewportSize({width: w, height: 780}); const out = await p.evaluate(() => [...document.querySelectorAll('header button,header a,#act button')].filter(e => { const r = e.getBoundingClientRect(); return r.width && (r.left < 0 || r.right > innerWidth || r.width < 44 || r.height < 44); }).map(e => e.id)); check(`buttons fit and are big enough at ${w}`, !out.length, out); }
+  clean('phone', b); await b.close();
+}
+async function desktop() { const b = await open({width: 1100, height: 700, userAgent: 'Mozilla/5.0 (Macintosh) Chrome/140', query: '?test#video'}), {page: p} = b; await p.evaluate(() => { __skip = 1; __haho.seek(27); __skip = 0; }); check('the video plays to the end', (await b.page.evaluate(() => __haho.state.ft)) >= 27); await p.evaluate(() => __haho.setMode('sail')); await p.click('#get'); check('computers get a QR code', await p.isVisible('#qr svg') && !await p.isVisible('.cta')); clean('desktop', b); await b.close(); }
+async function live() { const b = await open({width: 480, height: 320, userAgent: TABLET, still: false}), {page: p} = b; await p.waitForSelector('body.ready'); await p.click('#next'); await p.waitForTimeout(6000); check('runs on its own', await p.evaluate(() => __haho.state.born)); clean('live', b); await b.close(); }
+async function no3d() { const b = await open({width: 390, height: 780, userAgent: TABLET, query: '', args: ['--disable-3d-apis']}), {page: p} = b; await p.waitForSelector('body.flat'); check('without 3D: picture and download still work', await p.isVisible('#flat') && !await p.isVisible('#act')); await p.click('#get'); check('without 3D: sheet opens', await p.isVisible('#how .cta')); clean('without 3D', b); await b.close(); }
+
+await Promise.all([world(), phone(), desktop(), live(), no3d()]);
+console.log(failed ? `${failed} failed` : 'All good'); process.exit(failed ? 1 : 0);

@@ -1,0 +1,17 @@
+{
+  "name": "haho-learn-website",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "posters": "node scripts/posters.mjs",
+    "test": "node test/site.test.mjs",
+    "start": "node build.mjs && node scripts/serve.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "playwright-core": "1.56.1",
+    "qrcode-generator": "1.4.4",
+    "three": "0.170.0"
+  }
+}

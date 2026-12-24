@@ -4,6 +4,8 @@ on:
   push:
     branches: [ main, master ]
     tags: [ 'v*' ]
+    # website and docs-only changes must not re-release the app
+    paths-ignore: [ 'website/**', 'vercel.json', '.github/workflows/**', 'docs/**', '*.md' ]
   workflow_dispatch:
 
 permissions:
