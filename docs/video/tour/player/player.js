@@ -212,37 +212,32 @@ function compose(g, ops, k, T) {
   }
   if (k === 0) return paint(g, o.im);
   prev();
-  // drawing, flip and move: the finished state stays put while the real screen fades in over it
-  const v = Math.min(u, .9999), settle = d => { if (u < 1) return; g.save(); g.globalAlpha = clamp((T - o.T - duration(o)) / d); paint(g, o.im); g.restore(); };
   if (o.slide) { const e = out3(u), [c, h] = S.tmp(); h.drawImage(g.canvas, 0, 0); g.drawImage(c, -UW * .25 * e, 0); g.fillStyle = `rgba(20,18,50,${.25 * e})`; g.fillRect(0, 0, UW, UH); g.save(); shadow(g, .35, 50, 0); g.fillStyle = '#000'; const x = UW * (1 - e); g.fillRect(x, 0, UW, UH); g.restore(); if (o.im) g.drawImage(o.im, x, 0, UW, UH); }
   else if (o.trace) {
-    {
+    if (u < 1) {
       const [c, q] = S.tmp(), t = T - o.T; q.save(); q.lineWidth = o.trace.width; q.lineCap = q.lineJoin = 'round'; q.strokeStyle = q.fillStyle = '#000';
       for (const k of o.trace.strokes) { if (t <= k.t0) continue; const x = clamp((t - k.t0) / k.d); stroke(q, k, .65 * x + .35 * smooth(x), o.trace.width); }
       q.globalCompositeOperation = 'source-in'; paint(q, o.im); q.restore(); g.drawImage(c, 0, 0);
-    }
-    settle(.1);
+    } else { g.save(); g.globalAlpha = clamp((T - o.T - duration(o)) / .1); paint(g, o.im); g.restore(); }
   }
   else if (o.wipe) { const e = smooth(u), [x, y, w, h] = o.wipe.box; g.save(); g.beginPath(); g.rect(x, y, o.wipe.dir === 'x' ? w * e : w, o.wipe.dir === 'y' ? h * e : h); g.clip(); paint(g, o.im); g.restore(); }
   else if (o.flip) {
     const [x, y, w, h] = o.flip.box;
-    {
-      const e = smooth(v), [c, q] = S.tmp(); if (e < .5) q.drawImage(g.canvas, 0, 0); else paint(q, o.im);
+    if (u < 1) {
+      const e = smooth(u), [c, q] = S.tmp(); if (e < .5) q.drawImage(g.canvas, 0, 0); else paint(q, o.im);
       const sx = Math.abs(Math.cos(Math.PI * e)), z = 1 + .04 * Math.sin(Math.PI * e), dw = w * sx * z, dh = h * z, cx = x + w / 2, cy = y + h / 2 - 14 * Math.sin(Math.PI * e);
       g.fillStyle = bgAt(g, o.flip.box); rr(g, x - 2, y - 2, w + 4, h + 4, 36); g.fill();
       if (dw > 1) { g.save(); shadow(g, .35, 40, 22); g.fillStyle = '#fff'; rr(g, cx - dw / 2, cy - dh / 2, dw, dh, 36); g.fill(); g.restore(); g.save(); rr(g, cx - dw / 2, cy - dh / 2, dw, dh, 36); g.clip(); g.drawImage(c, x, y, w, h, cx - dw / 2, cy - dh / 2, dw, dh); g.restore(); }
-    }
-    settle(.15);
+    } else { g.save(); g.globalAlpha = clamp((T - o.T - o.flip.d) / .15); paint(g, o.im); g.restore(); }
   } else if (o.move) {
     const [x, y, w, h] = o.move.box, [X, Y, Ww, Hh] = o.move.to;
-    {
-      const e = smooth(v), a = Math.sin(Math.PI * e), [c, q] = S.tmp(); q.drawImage(g.canvas, 0, 0);
+    if (u < 1) {
+      const e = smooth(u), a = Math.sin(Math.PI * e), [c, q] = S.tmp(); q.drawImage(g.canvas, 0, 0);
       const z = 1 + .12 * a, dw = (w + (Ww - w) * e) * z, dh = (h + (Hh - h) * e) * z, cx = x + w / 2 + (X + Ww / 2 - x - w / 2) * e, cy = y + h / 2 + (Y + Hh / 2 - y - h / 2) * e - 110 * a;
       g.fillStyle = bgAt(g, o.move.box); rr(g, x - 2, y - 2, w + 4, h + 4, 36); g.fill();
       g.save(); shadow(g, .15 + .25 * a, 20 + 35 * a, 8 + 30 * a); g.fillStyle = '#fff'; rr(g, cx - dw / 2, cy - dh / 2, dw, dh, 36); g.fill(); g.restore();
       g.save(); rr(g, cx - dw / 2, cy - dh / 2, dw, dh, 36); g.clip(); g.drawImage(c, x, y, w, h, cx - dw / 2, cy - dh / 2, dw, dh); g.restore();
-    }
-    settle(.15);
+    } else { g.save(); g.globalAlpha = clamp((T - o.T - o.move.d) / .15); paint(g, o.im); g.restore(); }
   } else if (o.scroll) {
     const {dy, top, bottom} = o.scroll, e = smooth(u), [c, q] = S.tmp(); q.drawImage(g.canvas, 0, 0);
     g.save(); g.beginPath(); g.rect(0, top, UW, bottom - top); g.clip();
@@ -345,7 +340,7 @@ async function pops(i, t, camPos, phone) {
     const out = travels(i) ? Math.min(p.out ?? sc.len - .45, sc.len - .3) : p.out ?? sc.len - .45;
     if (u < 0 || (u === 0 && !path) || t >= out + .3) continue;
     const j = await res('popj:' + src, () => get(`/o/pop_${src}.json`, 'json')); if (!j) { warn(`missing pop ${src}`); continue; }
-    const name = j.frames > 1 ? `pop_${src}_${String(p.swing ? (Math.round(Math.sin(u * (p.fps ?? 2)) * p.swing / 180 * j.frames) + j.frames) % j.frames : Math.floor(u * (p.fps ?? p.spin ?? 8) + 1e-6) % j.frames).padStart(2, '0')}` : `pop_${src}`;
+    const name = j.frames > 1 ? `pop_${src}_${String(Math.floor(u * (p.fps ?? p.spin ?? 8) + 1e-6) % j.frames).padStart(2, '0')}` : `pop_${src}`;
     const tex = await texture(`/o/${name}.png`); if (!tex) { warn(`missing pop picture ${name}`); continue; }
     const right = new THREE.Vector3(...j.right).normalize(), up = new THREE.Vector3(...j.up).normalize(), front = right.clone().cross(up).normalize(), centre = new THREE.Vector3(...(p.at ?? j.center));
     const from = phone && p.from && !path ? new THREE.Vector3((p.from[0] / UW - .5) * SW, -.5, (.5 - p.from[1] / UH) * SH).applyMatrix4(phone) : centre.clone();
@@ -357,7 +352,7 @@ async function pops(i, t, camPos, phone) {
     pos.addScaledVector(up, .12 * amp * Math.sin(u * 2.1 + ph)).addScaledVector(right, .05 * amp * Math.sin(u * 1.4 + ph * 2)); roll += 1.5 * Math.PI / 180 * amp * Math.sin(u * 1.7 + ph * 3);
     const gone = smooth((t - out) / .3); scale *= 1 - gone; pos.addScaledVector(up, 1.2 * gone);
     if (scale <= .001) continue;
-    list.push({behind: p.behind, tex, pos, right, up, front, w: j.w * scale, h: j.h * scale, roll, alpha: (sprung ? clamp(u / .08) : 1) * (1 - gone * gone)});
+    list.push({tex, pos, right, up, front, w: j.w * scale, h: j.h * scale, roll, alpha: (sprung ? clamp(u / .08) : 1) * (1 - gone * gone)});
     if (phone) { const l = pos.clone().applyMatrix4(phone.clone().invert()), k = UW / SW; shadows.push({v: new THREE.Vector4((l.x / SW + .5) * UW + 14, (.5 - l.z / SH) * UH + j.h * scale * k * .12 + 20, j.w * scale * k * .42, j.h * scale * k * .42), a: .2 * (1 - smooth((-l.y - 2) / 5)) * (sprung ? clamp(u / .2) : 1) * (1 - gone)}); }
   }
   return {list, shadows};
@@ -413,7 +408,6 @@ async function draw(i, T, target) {
   place(cam);
   r.setRenderTarget(target); r.setClearColor(0x8fc4ea, 1); r.clear();
   if (back) r.render(back.obj, S.camera);
-  drawPops(po.list.filter(q => q.behind), target); // on the sea, behind everything on the sand
   // does this plate's frame contain everything the camera sees? (checked at near and far depths, with room for the edge feather)
   const covers = p => {
     if (!p) return false;
@@ -444,7 +438,7 @@ async function draw(i, T, target) {
     S.screen.material.blendDst = pa ? THREE.OneFactor : THREE.OneMinusSrcAlphaFactor;
     r.setRenderTarget(target); r.render(S.screen, S.camera);
   }
-  drawPops(po.list.filter(q => !q.behind), target);
+  drawPops(po.list, target);
   await caption(i, t, target);
   return {cam, phone};
 }
