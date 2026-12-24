@@ -340,7 +340,7 @@ async function pops(i, t, camPos, phone) {
     const out = travels(i) ? Math.min(p.out ?? sc.len - .45, sc.len - .3) : p.out ?? sc.len - .45;
     if (u < 0 || (u === 0 && !path) || t >= out + .3) continue;
     const j = await res('popj:' + src, () => get(`/o/pop_${src}.json`, 'json')); if (!j) { warn(`missing pop ${src}`); continue; }
-    const name = j.frames > 1 ? `pop_${src}_${String(Math.floor(u * (p.fps ?? p.spin ?? 8) + 1e-6) % j.frames).padStart(2, '0')}` : `pop_${src}`;
+    const name = j.frames > 1 ? `pop_${src}_${String(p.swing ? (Math.round(Math.sin(u * (p.fps ?? 2)) * p.swing / 180 * j.frames) + j.frames) % j.frames : Math.floor(u * (p.fps ?? p.spin ?? 8) + 1e-6) % j.frames).padStart(2, '0')}` : `pop_${src}`;
     const tex = await texture(`/o/${name}.png`); if (!tex) { warn(`missing pop picture ${name}`); continue; }
     const right = new THREE.Vector3(...j.right).normalize(), up = new THREE.Vector3(...j.up).normalize(), front = right.clone().cross(up).normalize(), centre = new THREE.Vector3(...(p.at ?? j.center));
     const from = phone && p.from && !path ? new THREE.Vector3((p.from[0] / UW - .5) * SW, -.5, (.5 - p.from[1] / UH) * SH).applyMatrix4(phone) : centre.clone();

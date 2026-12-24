@@ -10,6 +10,7 @@ The result is [`../haho-learn-tour.mp4`](../haho-learn-tour.mp4): vertical 9:16,
 | Story, timing, captions, taps | `story.py` | `film.resolved.json` |
 | Real app screens, 411dp | `WalkthroughShots.kt` | `ui411/`, text boxes in `nodes411/` |
 | Beach, phone and pop-outs (Blender) | `film.py`, `set.py`, `plates.sh` | `out/` |
+| Logo letters for the ending (Fredoka font) | `title_shape.py` | `title.json` |
 | Brighten a dark pop-out | `gain.py`, values in `pops.json` | `out/pop_*` |
 | Moving phone, screens, taps, sea | `player/` (read `player/STATE.md`) | picture parts, 4 s each |
 | Sound effects | `sound.py` | `tour.wav` |

@@ -46,6 +46,20 @@ def lamp(x, y, s, rz, lit):
     return t
 def star(x, y, s, rz, rx=-70): return toy('star', (x, y, g(x, y) + .36 * s), s, rz, (rx, 0))
 
+def title(): # the logo as real clay letters on a navy cushion, sharp at any size; outlines from title_shape.py
+    from mathutils import Matrix
+    J = json.load(open(P('title.json'))); e = empty()
+    def shape(rings, fat, ext, y, col):
+        c = bpy.data.curves.new('t', 'CURVE'); c.dimensions = '2D'; c.fill_mode = 'BOTH'; c.bevel_depth = fat; c.bevel_resolution = 10; c.extrude = ext
+        for r in rings:
+            sp = c.splines.new('POLY'); sp.points.add(len(r) - 1); sp.use_cyclic_u = True
+            for q, (a, b) in zip(sp.points, r): q.co = (a, b, 0, 1)
+        o = bpy.data.objects.new('t', c); bpy.context.collection.objects.link(o); bpy.ops.object.select_all(action='DESELECT'); o.select_set(True); bpy.context.view_layer.objects.active = o; bpy.ops.object.convert(target='MESH')
+        o.data.transform(Matrix.Rotation(R(90), 4, 'X')); bpy.ops.object.shade_auto_smooth(angle=R(35)); o.data.materials.clear(); o.data.materials.append(hue(*col)); o.location.y = y; o.parent = e
+    shape(J['pad'], J['cush'], .12, 0, ('#2f2a66', .36))
+    for i, r in enumerate(J['letters']): shape(r, J['fat'], .12, -.5, ('#fff6e6' if i < 4 else '#ffcf3f', .34))
+    return e
+
 SETS = {'beach': ('day', -9), 'learn': ('day', 9), 'studio': ('day2', -8), 'ngaji': ('dusk', 7), 'stiker': ('day', -8), 'ortu': ('day2', 8), 'end': ('day', None)}
 PH = SH / 2 + .25; SEA = (.36, .56)
 def dress(name):
@@ -56,7 +70,7 @@ def dress(name):
     if name == 'stiker': stuck('st_monas', -5.0, 1.0, 5.2, 12); stuck('st_pinisi', 5.7, .8, 3.8, -14); stuck('st_klepon', -4.0, -4.2, 1.8, 8, -30); stuck('st_kelapa', 6.9, 8, 7.0, -10); stuck('st_istiqlal', -8.8, 9, 5.4, 10); star(4.3, -5.2, 1.3, 20)
     if name == 'ortu': lamp(-5.0, -.6, 1.2, 0, 0); stuck('clay_studio_coplay', 5.6, .8, 3.4, -14); block('1', 'aqua', 3.9, -4.5, 14, 1.7); star(-4.4, -5.0, 1.2, 24); toy('ball', (-8.8, 9, g(-8.8, 9) + 1.7), 1.9, 200); frond((-16, -25, 34), (0, 18, 22)); frond((-22, -15, 38), (0, 8, -12))
     if name == 'end':
-        o = puffy(ART + 'clay_haho_logo.webp', 6.6, .35, 640); o.location = (0, 0, 2.95); o.rotation_euler = (R(-5), 0, R(-6)); toy('ball', (-5.1, 4.6, g(-5.1, 4.6) + 1.7), 1.7, 30); lamp(5.4, 1.6, 1.1, 20, 0); star(-3.9, -4.6, 1.3, 10); star(3.4, -5.6, 1.0, 40); block('A', 'mint', 4.6, -2.7, -18, 1.7); stuck('st_kelapa', 8.2, 9, 9.5, -8); frond((-17, -24, 34), (0, 18, 20)); frond((-20, -16, 38), (0, 10, -14))
+        o = title(); o.location = (0, 0, 2.95); o.rotation_euler = (R(-5), 0, R(-6)); toy('ball', (-5.1, 4.6, g(-5.1, 4.6) + 1.7), 1.7, 30); lamp(5.4, 1.6, 1.1, 20, 0); star(-3.9, -4.6, 1.3, 10); star(3.4, -5.6, 1.0, 40); block('A', 'mint', 4.6, -2.7, -18, 1.7); stuck('st_kelapa', 8.2, 9, 9.5, -8); frond((-17, -24, 34), (0, 18, 20)); frond((-20, -16, 38), (0, 10, -14))
 
 # scene: set, camera start, camera end. camera = (point on the screen in px x, y), distance, yaw, pitch
 SC = json.load(open(P('scenes.json')))

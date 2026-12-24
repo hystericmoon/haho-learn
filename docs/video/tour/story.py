@@ -75,7 +75,7 @@ scene('kurikulum', 5.6, 'Pilih pelajaran tambahan'); ui(0, 'ortu-kurikulum-1', s
 scene('latihan', 5.0, 'Atur jumlah soal'); ui(0, 'ortu-atur-latihan-a', slide=.45); b = B('ortu-atur-latihan-a', '10 soal'); tap(1.7, b); ui(1.76, 'ortu-atur-latihan-b', fade=.12); pop('soal', 2.1, [540, 750], out=9)
 scene('profil', 4.8, 'Atur profil kakak-adik'); ui(0, 'ortu-atur-2', slide=.45); tap(1.6, B('ortu-atur-2', 'Kelola Profil Anak'), False); pop('row1', 1.8, B('ortu-atur-2', 'Kelola Profil Anak'), out=9); pop('row2', 2.15, B('ortu-atur-2', 'Ubah Kelas Belajar'), out=9); pop('row3', 2.5, B('ortu-atur-2', 'Ubah PIN Orang Tua'), out=9)
 scene('end', 6.4, 'Gratis, bisa tanpa internet'); cur['pops'].append(dict(id='boatsea', src='boatsea', t=0, **{'from': [0, 0]}, path=[[0, -20, 8.6, 0, .55, 0], [6.4, 13, 8.6, 0, .55, 0]], out=9, behind=1)); sfx(.6, 'splash', .5)
-for i, (x, z, t) in enumerate(((-4.2, 10.2, 1.2), (4.4, 9.6, 1.45), (-3.0, 7.2, 1.7), (4.9, 6.2, 1.95))): pop('star2', t, [540, 1170], at=[x, -3, z], k=.75, fps=12 + i, id=f'end_star{i}', out=9)
+for i, (x, z, t) in enumerate(((-4.2, 10.2, 1.2), (4.4, 9.6, 1.45), (-3.0, 7.2, 1.7), (4.9, 6.2, 1.95))): pop('star2', t, [540, 1170], at=[x, -3, z], k=.75, fps=1.7 + .15 * i, swing=50, id=f'end_star{i}', out=9)
 sfx(1.2, 'star')
 
 c = next(s for s in S if s['id'] == 'kurikulum'); (ba, bj) = c.pop('_sw'); cur = c # two switches flip on, one after the other

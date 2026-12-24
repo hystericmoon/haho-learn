@@ -257,15 +257,22 @@ def events(film):
             r = rng_for('pop', sid, pp['id'], k)
             pitch = 2 ** (((zlib.crc32(str(pp['id']).encode()) % 7) - 3) / 12)
             p = pan_x(pp.get('from', [540])[0])
-            put(pp['t'], clay('squish', r, pitch), f"squish-{pp['id']}", p, pop=True)
-            put(pp['t'] + .08, clay('pop', r, pitch), f"pop-{pp['id']}", p, pop=True)
+            near = any(o is not pp and 0 < pp['t'] - o['t'] < .45 for o in sc['pops'][:k])
+            soft = r.uniform(.3, .65) if near else 1  # quick rows of pops: uneven, so they don't sound like a beat
+            put(pp['t'], clay('squish', r, pitch) * soft, f"squish-{pp['id']}", p, pop=True)
+            put(pp['t'] + .08 + (r.uniform(0, .05) if near else 0), clay('pop', r, pitch) * soft, f"pop-{pp['id']}", p, pop=True)
             out = pp.get('out')
             out = ln - .45 if out is None else out
             if out < ln:
                 put(out, level(synth('pop', r, pitch * .85)[::-1], .07), f"unpop-{pp['id']}", p, pop=True)
         for k, c in enumerate(sc.get('sfx', [])):
-            name, gain = c['name'], c.get('gain', 1)
-            x = app(name) if name in APP else clay(name, rng_for('cue', sid, k, name))
+            name, gain, r = c['name'], c.get('gain', 1), rng_for('cue', sid, k, c['name'])
+            if dusk and name in ('correct', 'star'): name = 'wood'  # no chimes in the calm scenes
+            x = app(name) if name in APP else clay(name, r)
+            if name == 'sticker':  # never twice the same, so a row of them is no beat
+                q = 2 ** (r.uniform(-2.5, 2.5) / 12)
+                x = edges(np.interp(np.arange(0, len(x) - 1, q), np.arange(len(x)), x))
+                gain *= r.uniform(.35, .8)
             put(c['t'], x * gain, f'sfx-{name}')
         start += ln
     return ev, start

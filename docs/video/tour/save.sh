@@ -1,6 +1,6 @@
 # work folder -> docs/video/tour (pictures packed small as WebP). usage: bash save.sh <repo>
 set -e; D=$1/docs/video/tour; P=${P:-../bl/v/bin/python}; mkdir -p $D/out $D/ui411 $D/player
-cp SPEC.md WalkthroughShots.kt *.py *.sh scenes.json pops.json film.sample.json film.resolved.json $D/; cp -rL nodes411 glb $D/
+cp SPEC.md WalkthroughShots.kt *.py *.sh scenes.json pops.json title.json film.sample.json film.resolved.json $D/; cp -rL nodes411 glb $D/
 cp player/{player.js,export.mjs,server.mjs,page.html} $D/player/; [ -f player/STATE.md ] && cp player/STATE.md $D/player/
 $P - $D <<'P'
 import sys, glob, os, json
