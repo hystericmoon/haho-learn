@@ -92,7 +92,7 @@ export function makeBoat() {
   const fl = new T.Shape(); fl.moveTo(0, 0); fl.lineTo(-.95, .28); fl.lineTo(0, .6); fl.closePath(); const f = extrude(fl, .05, .06, 'coral'); f.position.y = 4.15; f.userData.live = 1; g.add(f); g.userData.flag = f;
   const lamp = makeLantern(.32); lamp.g.position.set(1.75, 1.6, 0); lamp.set(1); lamp.step(9); lamp.g.userData.live = 1; g.add(lamp.g);
   // writes depth only: keeps the sea out of the hull
-  const plug = new T.Mesh(new T.CircleGeometry(1, 24), new T.MeshBasicMaterial({colorWrite: false})); plug.rotation.x = -Math.PI / 2; plug.scale.set(1.8, .64, 1); plug.position.y = .64; plug.renderOrder = 1; plug.userData.live = 1; plug.raycast = () => {}; g.add(plug);
+  const plug = new T.Mesh(new T.CircleGeometry(1, 24), new T.MeshBasicMaterial({colorWrite: false})); plug.rotation.x = -Math.PI / 2; plug.scale.set(1.8, .64, 1); plug.position.y = .8; plug.renderOrder = 1; plug.userData.live = 1; plug.raycast = () => {}; g.add(plug);
   return bake(g);
 }
 

@@ -62,7 +62,7 @@ function burst(p, n = 26) { p ||= w.isles[4].position.clone().add(V(0, 2, 2)); b
 const ray = new T.Raycaster(), ptr = new T.Vector2(), plane = new T.Plane(), hitP = V(0, 0, 0); let held = null, pin = 0;
 const live = () => [w.W, ...(born ? [boat] : [blobG])];
 function aim(e) { const r = cv.getBoundingClientRect(); ptr.set((e.clientX - r.left) / r.width * 2 - 1, 1 - (e.clientY - r.top) / r.height * 2); ray.setFromCamera(ptr, cam); }
-function press(p, k = .34) { dent.set(p.x, p.y, p.z, .02); pin = k; } // only ever one dent: two side by side would read as eyes
+function press(p, k = .27) { dent.set(p.x, p.y, p.z, .02); pin = k; } // one shallow dent only: two, or the double glint of a deep one, would read as eyes
 cv.addEventListener('pointerdown', e => {
   wake(); if (mode === 'film') return; cv.setPointerCapture(e.pointerId); aim(e); held = {x: e.clientX, y: e.clientY, moved: 0};
   const h = ray.intersectObjects(live(), true)[0]; let o = h?.object;
@@ -109,7 +109,7 @@ function ui() {
   $('go').textContent = docked < 0 ? (got === pick.length ? 'Main lagi' : `Cari bintang ${got}/${pick.length}`) : docked === 0 && born ? 'Putar huruf' : ACT[docked];
 }
 function setMode(m) {
-  mode = m; const f = m === 'film'; document.body.classList.toggle('film', f); starsG.visible = !f; goal = null; $('cap').classList.add('off'); drop();
+  mode = m; const f = m === 'film'; document.body.classList.toggle('film', f); starsG.visible = !f; if (!f) w.name.forEach(l => { l.g.visible = true; l.rest = 0; }); goal = null; $('cap').classList.add('off'); drop();
   (f ? LINE : MAP).forEach((p, i) => w.isles[i].position.copy(p)); if (f) restart(); else { dock(stop, bp); bv.set(0, 0, 0); heading = 0; }
   cut = true; ui(); size();
 }
@@ -130,13 +130,13 @@ function hotPlace() { const h = HOT.find(q => q.b === document.activeElement); i
 // ---------- the video: a filmed run through the same world
 const DUR = 27; let ft = 0, playing = true, cue = 0;
 const FK = [ // time, camera, look, boat position along the line
-  [0, 0, 2.2, 8.2, 0, 1.1, 2, 0], [3.1, .5, 2.4, 7.4, 0, 1.2, 2, 0], [4.4, -1, 3.4, 15.5, 0, 3.2, -2, 0], [7, 1.2, 3.8, 14.5, 0, 3.2, -2, 0],
+  [0, 0, 2.2, 8.2, 0, 1.1, 2, 0], [3.1, .5, 2.4, 7.4, 0, 1.2, 2, 0], [4.4, -1, 3.1, 15.5, 0, 2.35, -2, 0], [7, 1.2, 3.5, 14.5, 0, 2.35, -2, 0],
   [9.2, 14.5, 3.6, 9.4, 17, 3.2, -4, 1], [12, 18.6, 4.4, 8.6, 17.1, 3.3, -4, 1], [14, 31.5, 3.6, 9.6, 34, 2.6, -4, 2], [17.4, 35.6, 4, 10.4, 34, 2.9, -4, 2],
   [19.2, 49, 3, 9.6, 51, 2.8, -4, 3], [22, 52.4, 3.6, 8.8, 51, 3, -4, 3], [23.6, 66.5, 3.6, 12, 68, 1.9, -4, 4], [27, 68.6, 3.8, 11.4, 68, 1.9, -4, 4]];
-const cap = s => () => { $('cap').textContent = s || ''; $('cap').classList.toggle('off', !s); if (s) play('pop'); };
-const poke = (x, y) => () => { const p = blobG.position; press(V(p.x + x, p.y + y, p.z + 1.15), .42); setTimeout(() => { pin = -1; }, 260); play('squish'); blobToy.v = 7; };
+const cap = (s, calm) => () => { if (s) $('cap').textContent = s; $('cap').classList.toggle('off', !s); if (s && !calm) play('pop'); };
+const poke = (x, y) => () => { const p = blobG.position; press(V(p.x + x, p.y + y, p.z + 1.15), .25); setTimeout(() => { pin = -1; }, 260); play('squish'); blobToy.v = 7; };
 const CUES = [[.7, poke(.3, .3)], [1.4, poke(.32, .28)], [2.1, poke(.3, .32)], [2.8, birth], [4.6, cap('Belajar itu main')], [7, cap()], [9.4, cap('Berhitung')], [9.8, () => w.slide(w.beads[2], true)], [10.6, () => w.slide(w.beads[6], true)], [11.3, () => w.slide(w.beads[13], true)], [12.4, cap()],
-  ...[0, 1, 2, 3].map(i => [14 + i * .42, () => w.hop(w.blocks[[3, 1, 2, 0][i]], 1)]), [14.1, cap('Membaca')], [17.6, cap()], [19.2, cap('Mengaji')], ...[0, 1, 2, 3, 4].map(i => [19.3 + i * .4, () => { w.lamps[i].set(1); play('ting'); }]), [22.4, cap()], [24, cap('Haho Learn')], [24.2, () => { burst(); play('ting'); w.btn.v = 9; }]];
+  ...[0, 1, 2, 3].map(i => [14 + i * .42, () => w.hop(w.blocks[[3, 1, 2, 0][i]], 1)]), [14.1, cap('Membaca')], [17.6, cap()], [19.2, cap('Mengaji', true)], ...[0, 1, 2, 3, 4].map(i => [19.3 + i * .4, () => { w.lamps[i].set(1); play('ting'); }]), [22.4, cap()], [24, cap('Haho Learn')], [24.2, () => { burst(); play('ting'); w.btn.v = 9; }]];
 CUES.sort((a, b) => a[0] - b[0]);
 function restart() { ft = 0; cue = 0; playing = true; $('play').textContent = 'Jeda'; born = false; presses = 0; w.reset(); cap()(); cut = true; }
 $('play').onclick = () => { wake(); if (ft >= DUR) return restart(); playing = !playing; $('play').textContent = playing ? 'Jeda' : 'Putar'; }; $('again').onclick = () => { wake(); restart(); };
@@ -155,7 +155,7 @@ export function tick(dt) {
   if (mode === 'film') {
     if (playing) { ft = Math.min(DUR, ft + dt); while (cue < CUES.length && CUES[cue][0] <= ft) CUES[cue++][1](); if (ft >= DUR) { playing = false; $('play').textContent = 'Putar'; } $('line').style.transform = `scaleX(${ft / DUR})`; }
     let i = 0; while (i < FK.length - 2 && FK[i + 1][0] <= ft) i++; const a = FK[i], b = FK[i + 1], e = ease((ft - a[0]) / (b[0] - a[0])), q = n => lerp(a[n], b[n], e), o = bp.x; bp.set(boatX(q(7)), 0, 2 - Math.min(1, q(7)) * .4); speed = clamp((bp.x - o) / dt / 12, 0, 1); heading = 0;
-    tl.set(q(4), q(5), q(6)); tp.set(q(1), q(2), q(3)); const far = cam.aspect < 1 ? (ft < 3.2 ? 1.25 : 1.75) : cam.aspect < 1.5 ? 1.2 : 1.12; tp.sub(tl).multiplyScalar(far).add(tl); if (cam.aspect < 1) tl.y += .3; cut = true;
+    tl.set(q(4), q(5), q(6)); tp.set(q(1), q(2), q(3)); const far = cam.aspect < 1 ? lerp(1.4, 2.1, ease((ft - 3.1) / 1.3)) - .25 * ease((ft - 7) / 2.2) : cam.aspect < 1.5 ? 1.2 : 1.12; tp.sub(tl).multiplyScalar(far).add(tl); if (cam.aspect < 1) tl.y += .3; cut = true;
   } else {
     if (held?.steer) steer();
     acc.set((keys.ArrowRight || keys.d ? 1 : 0) - (keys.ArrowLeft || keys.a ? 1 : 0), 0, (keys.ArrowDown || keys.s ? 1 : 0) - (keys.ArrowUp || keys.w ? 1 : 0));
@@ -176,6 +176,7 @@ export function tick(dt) {
   const ck = cut || calm ? 1 : 1 - Math.exp(-dt * 3.6); cp.lerp(tp, ck); cl.lerp(tl, ck); cut = false; cam.position.copy(cp); cam.lookAt(cl);
 
   for (const o of toys) { if (!o.hold && Math.abs(o.s) < .0005 && Math.abs(o.v) < .005) { if (o.rest !== o.base) { o.rest = o.base; o.g.scale.setScalar(o.base); } continue; } o.rest = 0; o.v += ((o.hold - o.s) * 260 - o.v * 13) * dt; o.s = clamp(o.s + o.v * dt, -.32, .45); o.g.scale.set(o.base * (1 + o.s * .55), o.base * (1 - o.s), o.base * (1 + o.s * .55)); }
+  if (mode === 'film') w.name.forEach((l, i) => { const k = clamp((ft - 3.3 - i * .09) / .4, 0, 1), on = k > 0; if (on && !l.g.visible) { l.spin = 1; play('pop'); } l.g.visible = on; if (on && k < 1) { l.g.scale.setScalar(l.base * Math.max(.01, 1 + 2.7 * (k - 1) ** 3 + 1.7 * (k - 1) ** 2)); l.rest = 0; } }); // the name pops up letter by letter
   dent.w = pin > 0 ? lerp(dent.w, pin, 1 - Math.exp(-dt * 16)) : dent.w * Math.exp(-dt * 1.5);
   boat.visible = born; blobG.visible = !born; if (popIn < 1) { popIn = Math.min(1, popIn + dt * 2.2); boat.scale.multiplyScalar(Math.max(.01, 1 + 2.7 * (popIn - 1) ** 3 + 1.7 * (popIn - 1) ** 2)); boatToy.rest = 0; }
   boat.rotation.set(Math.sin(t * 1.5) * .05, heading, Math.sin(t * 1.9) * .045 + Math.min(.12, speed * .14)); boat.userData.flag.rotation.y = Math.sin(t * 5) * .35;
@@ -187,7 +188,7 @@ export function tick(dt) {
   w.far.position.set(cl.x * .94, 0, cl.z); w.sun.position.set(cl.x + (cam.aspect < 1 ? 5.4 : 14), cam.aspect < 1 ? 15.5 : 14, cl.z - 40);
   const lit = w.lamps.reduce((a, l) => a + l.on, 0) / 5, L3 = w.isles[3].position; dusk = lerp(dusk, lit * clamp(1.5 - Math.hypot(cl.x - L3.x, cl.z - L3.z) / 12, 0, 1), 1 - Math.exp(-dt * 3));
   skyU.a.value.copy(DAY[0]).lerp(DUSK[0], dusk); skyU.b.value.copy(DAY[1]).lerp(DUSK[1], dusk); scene.fog.color.copy(skyU.b.value); sky.position.copy(cam.position); const fd = cp.distanceTo(cl); scene.fog.near = fd + 9; scene.fog.far = fd + 42;
-  sea.userData.step(t, cam, w.isles, bp.x, bp.z, heading, born ? Math.min(1, speed * 1.1) : -1, dusk);
+  sea.userData.step(t, cam, w.isles, bp.x, bp.z, heading, born && popIn > .5 ? Math.min(1, speed * 1.1) : -1, dusk);
   hemi.intensity = lerp(.75, .55, dusk); key.intensity = lerp(2.5, 1, dusk); key.color.copy(noon).lerp(warm, dusk); lampLight.intensity = dusk * 60; lampLight.position.set(L3.x, 4, L3.z + 2.5);
   if (tickN % shadowEvery === 0) { const s = 24 / 1024; key.target.position.set(Math.round(cl.x / s) * s, 0, Math.round((cl.z + 1) / s) * s); key.position.copy(key.target.position).add(tmp.set(-9, 17, 12)); ren.shadowMap.needsUpdate = true; }
   if (tickN % 6 === 0) seaVol(.035 + Math.min(.12, speed * .12));
@@ -220,5 +221,5 @@ function pace(raw) {
 const calibrate = () => new Promise(done => { const g = []; let p = 0; requestAnimationFrame(function f(n) { if (p) g.push(n - p); p = n; if (g.length < 16) return requestAnimationFrame(f); g.sort((a, b) => a - b); native = g[8]; done(); }); });
 let touched = false; addEventListener('pointerdown', () => { if (touched) return; touched = true; if (limited()) setTimeout(() => { native = Math.min(native, ema); }, 1500); }); // some browsers hold an embedded page at 30 until the first touch
 function loop(n) { requestAnimationFrame(loop); const raw = n - last; last = n; if (document.hidden || anyOpen()) return; const t = performance.now(); tick(Math.min(.05, raw / 1000)); cpu = lerp(cpu, performance.now() - t, .1); pace(raw); }
-if (/[?&]test/.test(location.search)) window.__haho = {tick, blobG, setMode, go, doStop, birth, w, cam, bp, pick, get state() { return {mode, stop, docked, born, got, ft, res: +res.toFixed(2), fps, native: +native.toFixed(1), gpu: +gpu.toFixed(1), cpu: +cpu.toFixed(1), chip, calls: ren.info.render.calls, tris: ren.info.render.triangles}; }, seek(t) { while (ft < t) tick(1 / 30); }};
+if (/[?&]test/.test(location.search)) window.__haho = {tick, blobG, setMode, go, doStop, birth, w, cam, bp, pick, get state() { return {mode, stop, docked, born, got, ft, res: +res.toFixed(2), fps, native: +native.toFixed(1), gpu: +gpu.toFixed(1), cpu: +cpu.toFixed(1), chip, calls: ren.info.render.calls, tris: ren.info.render.triangles}; }, sharp(r) { res = r; size(); }, seek(t) { while (ft < t) tick(1 / 30); }};
 ui(); setMode(location.hash === '#video' ? 'film' : 'sail'); boat.visible = true; await ren.compileAsync(scene, cam); if (!window.__still) { ren.render(scene, cam); await calibrate(); } if (!window.__still) requestAnimationFrame(n => { last = n; loop(n); });
