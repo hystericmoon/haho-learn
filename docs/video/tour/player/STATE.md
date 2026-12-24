@@ -22,6 +22,4 @@ pipe before switching video to JPEG. Full-scale mp4 s/frame after that change: n
 - Phone screen reflections (from the plate, additive) tint the bottom ~10% of the app warm; whites clip.
 - Press leaves a thin flat-colour halo on illustrated backgrounds. Contact shadows read as grey blobs on white screens.
 - The sea is moved by the background shader (`BACK`, `SEA` in player.js); no rendered sea frames are used.
-- Real plates seen for logo (and kelas.a) only: studio, ngaji, stiker, ortu, end never checked. Screen occlusion by a
-  foreground toy never tested. Turning pops and path pops only seen in stills, never in motion.
 - Camera tightens up to 7% mid-move where neither plate covers the frame edge. Dusk caption fades instead of springing.

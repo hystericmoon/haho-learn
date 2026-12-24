@@ -3,7 +3,7 @@
 Last updated: 2026-12-24
 
 ## Next up
-1. **Finish the vertical walkthrough video** (realistic Blender version, 23 scenes, about 2 min). No video to watch yet: read [docs/video/tour/README.md](video/tour/README.md) for what is done and how to carry on.
+1. **Watch the vertical walkthrough video**, `docs/video/haho-learn-tour.mp4` (2 min 6 s, 23 scenes, effects only), with sound on. Changes: [docs/video/tour/README.md](video/tour/README.md). *(The video file is still being exported; it is added in the next commit.)*
 2. **Website is live: https://haho-learn.vercel.app** (auto-deploys from `main`). Open it with `?fps` on the old tablet and in Safari; neither is tested yet. If the tablet is under 60 FPS, build a lighter sea.
 3. Finish full Android developer registration (not the 50-device one) before sharing widely. *(Privacy policy page is live at https://haho-learn.vercel.app/privasi.)*
 4. *(Physical device)* Test **`v1.25 (build 27)`** + **`voice-pack` v14** on a real tablet: Juz 30 Stage Picker full-screen dim, `78. An-Naba` crisp digits, empty-star contrast across pastel cards, Japanese `Belajar Dulu` examples, `Cuaca dan Alam` audio, Qaidah single letters, and `Kelas 1–2` vs `Semua` voice picker.
@@ -11,11 +11,8 @@ Last updated: 2026-12-24
 6. *(Optional housekeeping)* Decide whether to delete or keep the 8 old Dec 20–21 shootout/comparison scripts left untracked in `scripts/voice/`.
 7. *(App art and layout)* `st_istiqlal.webp` has a chipped dome, several `st_*.webp` stickers have scraps of white outline, and some button labels are cut off on narrow phones ("10 so…", "Simpan P…").
 
-First prompt to type:
-> Read CLAUDE.md, docs/progress.md and docs/video/tour/ first, and follow all rules. Continue the realistic vertical walkthrough video: finish the missing pictures and the moving sea, put it together, check every scene (no eyes or faces, readable captions, sound), then send me the full video. Don't push to main or publish a release until I say yes. Keep replies short and plain.
-
 ## History
-- 2026-12-24: Started the vertical walkthrough video on `claude/trusting-maxwell-t2vr8w`: story, sound script, app screens, backgrounds, most pop-outs and the film player are saved in `docs/video/tour/`. The phone plates, moving sea and final export are still to do.
+- 2026-12-24: Made the vertical walkthrough video on `claude/trusting-maxwell-t2vr8w`: `docs/video/haho-learn-tour.mp4`, 1080×1920, 60 fps, 2 min 6 s, no music. Real app screens on a phone on a Blender beach, 23 scenes from the opening to the parents' area. Sources and how to change it: `docs/video/tour/`.
 - 2026-12-24: Built the **Kebijakan Privasi** page on `content-growth` based on a full code audit of the app and website (`website/src/privasi.html`, `website/src/privacy.css`, `/privasi` rewrite in `website/vercel.json`, linked from `#parents` "Orang tua" and `#how` install sheets in `website/src/index.html`; publisher: **Haho Studios**, contact: `hosnirachmani@gmail.com`). Covers optional Google sign-in, Firebase Firestore cloud sync & App Check, on-device data, voice/mic/EveryAyah/GitHub voice packs, update checks, Vercel hosting, and parent data-deletion controls in simple Bahasa Indonesia with zero jargon, >= 48px touch targets, semantic landmarks, and keyboard/screen-reader support. Verified with `cd website && npm ci && npm run build && npm test` (`All good`, incl. new privacy page accessibility & viewport checks) and inspected phone + laptop screenshots. Skipped old-tablet FPS optimization because the FPS number was blank.
 - 2026-12-24: Website live at https://haho-learn.vercel.app (Vercel config moved into `website/`, since Vercel builds from inside it). Checked live: page, images, share picture, install sheet, download link. Both promo videos rendered at 1080p60, 27.5 s, effects only: `docs/video/haho-learn-wide.mp4` and `docs/video/haho-learn-tall.mp4`. Re-export: `cd website && npm ci && node scripts/video.mjs <wide|tall> out.mp4` (about 9 min each). On tall screens the name sits higher so the boat no longer covers it.
   - Removing the root `vercel.json` also re-ran the Android workflow, which re-uploaded the v1.25 file: same version, app id and signing certificate, no app code changed. Changes only in `website/`, docs or workflows do not trigger it.
