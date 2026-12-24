@@ -138,7 +138,7 @@ export function makeWorld(screenTex, say) {
   });
 
   // one row on wide screens, two on tall ones
-  W0.layout = wide => { const k = wide ? .74 : 1, tot = name.reduce((a, l) => a + l.w * k, 0) + .7; let x = -tot / 2; name.forEach((l, i) => { if (i === 4) x += .6; l.wx = x + l.w * k / 2; x += l.w * k; l.base = k; l.py = wide ? 4.95 : l.y + 1.3; l.g.position.x = wide ? l.wx : l.x; }); };
+  W0.layout = wide => { const k = wide ? .74 : 1, tot = name.reduce((a, l) => a + l.w * k, 0) + .7; let x = -tot / 2; name.forEach((l, i) => { if (i === 4) x += .6; l.wx = x + l.w * k / 2; x += l.w * k; l.base = k; l.py = wide ? 4.95 : l.y + 2.9; l.g.position.x = wide ? l.wx : l.x; }); };
 
   // 1: abacus
   const I1 = isles[1]; I1.add(sand(5.6, 3)); const ab = new T.Group(); ab.position.set(.2, TOP, -.3); I1.add(ab);
