@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Haho Learn – belajar itu main</title>
+<meta name="description" content="Belajar itu main. Aplikasi belajar gratis untuk anak SD kelas 1–6: berhitung, membaca, mengaji, dan banyak lagi. Bisa tanpa internet.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#8fd6ee">
+<link rel="canonical" href="{{SITE}}">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:url" content="{{SITE}}">
+<meta property="og:title" content="Haho Learn – belajar itu main">
+<meta property="og:description" content="Belajar itu main. Aplikasi belajar gratis untuk anak SD kelas 1–6: berhitung, membaca, mengaji, dan banyak lagi. Bisa tanpa internet.">
+<meta property="og:image" content="{{SITE}}img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Perahu mainan dari tanah liat berlayar di laut, dengan tulisan Haho Learn">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="{{FONT}}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{STYLE}}">
+<noscript><style>#act,#info,#snd,#fps{display:none!important}</style></noscript>
+</head>
+<body>
+<div id="stage">
+  <picture id="poster"><source media="(max-aspect-ratio: 115/100)" srcset="img/start-tall.webp"><img src="img/start-wide.webp" alt="" fetchpriority="high"></picture>
+  <picture id="flat"><source media="(max-aspect-ratio: 115/100)" srcset="img/flat-tall.webp"><img src="img/flat-wide.webp" alt="" loading="lazy"></picture>
+  <div id="cap" class="big off"></div><div id="line" hidden></div>
+</div>
+<header>
+  <div class="right">
+    <button id="fps" class="g" aria-expanded="false" aria-label="Kecepatan gambar" hidden>FPS</button>
+    <button id="snd" class="g" aria-pressed="true" aria-label="Suara"></button>
+    <button id="info" class="g">Orang tua</button>
+    <a id="get" href="https://github.com/hystericmoon/haho-learn/releases/latest/download/haho-learn-latest.apk">Unduh</a>
+  </div>
+</header>
+<main>
+<h1 class="sr">Haho Learn, belajar itu main</h1>
+<div id="hot" role="group" aria-label="Mainan"></div>
+<div id="act">
+  <button id="prev" class="g" aria-label="Pulau sebelumnya"><svg aria-hidden="true" width="24" height="24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <button id="go" class="g">Tekan tanah liat</button>
+  <button id="next" class="g" aria-label="Pulau berikutnya"><svg aria-hidden="true" width="24" height="24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
+<div id="film" hidden>
+  <button id="play" class="g">Jeda</button>
+  <button id="again" class="g">Ulangi</button>
+  <button id="shape" class="g">9:16</button>
+</div>
+</main>
+<p id="live" class="sr" aria-live="polite"></p>
+
+<dialog id="how" aria-labelledby="howt">
+  <button class="x" aria-label="Tutup"><svg aria-hidden="true" width="24" height="24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" ><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <h2 id="howt">Pasang di tablet Android</h2>
+  <ol class="steps">
+    <li><svg aria-hidden="true" viewBox="0 0 120 100"><rect width="120" height="100" rx="22" fill="#a8dfdc"/><path d="M60 20v38M43 44l17 17 17-17M34 78h52" fill="none" stroke="#13365a" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg>Unduh</li>
+    <li><svg aria-hidden="true" viewBox="0 0 120 100"><rect width="120" height="100" rx="22" fill="#fed84f"/><rect x="26" y="32" width="68" height="36" rx="18" fill="#13365a"/><circle cx="76" cy="50" r="13" fill="#fff"/></svg>Izinkan</li>
+    <li><svg aria-hidden="true" viewBox="0 0 120 100"><rect width="120" height="100" rx="22" fill="#f5c5a8"/><path d="M26 62h68c-5 14-14 20-22 20H48c-8 0-17-6-22-20z" fill="#ce4841"/><path d="M57 16v40H32z" fill="#fff"/><path d="M63 22v34h24z" fill="#fff"/></svg>Buka</li>
+  </ol>
+  <a class="cta" href="https://github.com/hystericmoon/haho-learn/releases/latest/download/haho-learn-latest.apk">Unduh</a>
+  <div class="scan"><div id="qr"></div><div><p>Arahkan kamera tablet ke kode ini.</p><a href="https://github.com/hystericmoon/haho-learn/releases/latest/download/haho-learn-latest.apk">Unduh di sini saja</a></div></div>
+  <p class="note">Gratis · 33 MB · Versi {{VERSION}} · Android 7 ke atas</p>
+</dialog>
+
+<dialog id="parents" aria-labelledby="parentst">
+  <button class="x" aria-label="Tutup"><svg aria-hidden="true" width="24" height="24" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" ><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  <h2 id="parentst">Untuk SD kelas 1–6</h2>
+  <ul class="subj">
+    <li><img src="img/math.webp" alt="" width="92" height="92" loading="lazy">Matematika</li>
+    <li><img src="img/bindo.webp" alt="" width="92" height="92" loading="lazy">Bahasa Indonesia</li>
+    <li><img src="img/ipas.webp" alt="" width="92" height="92" loading="lazy">IPAS</li>
+    <li><img src="img/pancasila.webp" alt="" width="92" height="92" loading="lazy">Pancasila</li>
+    <li><img src="img/pai.webp" alt="" width="92" height="92" loading="lazy">Agama Islam</li>
+    <li><img src="img/mengaji.webp" alt="" width="92" height="92" loading="lazy">Mengaji</li>
+    <li><img src="img/seni.webp" alt="" width="92" height="92" loading="lazy">Seni</li>
+    <li><img src="img/eng.webp" alt="" width="92" height="92" loading="lazy">Bahasa Inggris</li>
+    <li><img src="img/arab.webp" alt="" width="92" height="92" loading="lazy">Bahasa Arab</li>
+    <li><img src="img/jepang.webp" alt="" width="92" height="92" loading="lazy">Bahasa Jepang</li>
+  </ul>
+  <ul class="facts">
+    <li><svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="#13365a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16h24v14H6zM4 10h28v6H4zM18 10v20M18 10c-8 0-9-7-5-7 3 0 5 4 5 7zM18 10c8 0 9-7 5-7-3 0-5 4-5 7z"/></svg>Gratis</li>
+    <li><svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="#13365a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 3l12 5v9c0 8-5 13-12 16C11 30 6 25 6 17V8zM12 17l5 5 8-9"/></svg>Tanpa iklan</li>
+    <li><svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="#13365a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 14a19 19 0 0126 0M11 20a11 11 0 0114 0M18 27h.01M6 5l24 26"/></svg>Bisa tanpa internet</li>
+    <li><svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="#13365a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 17L18 5l13 12M9 15v15h18V15M15 30v-8h6v8"/></svg>Tidak wajib akun</li>
+  </ul>
+  <button id="get2" class="cta">Unduh</button>
+  <p class="note">Mengikuti Kurikulum Merdeka</p>
+</dialog>
+<script type="module" src="{{BOOT}}"></script>
+</body>
+</html>
