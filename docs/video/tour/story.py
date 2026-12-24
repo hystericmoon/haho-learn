@@ -32,6 +32,10 @@ def follow(i, t, strokes, lift=.25, tipoff=(0, 0), after=.5): # pencil or brush 
         for q in range(n + 1): v = q / n; row(t + s['t0'] + s['d'] * v, np.interp(v * L[-1], L, p[:, 0]), np.interp(v * L[-1], L, p[:, 1]), lift)
         row(t + s['t0'] + s['d'] + .05, *p[-1], .7)
     x, y = strokes[-1]['pts'][-1]; row(t + strokes[-1]['t0'] + strokes[-1]['d'] + after, x + 230, y + 160, 3.0)
+    k = 0
+    while k < len(rows) - 1: # quick strokes: no lift between them, time must never run backwards
+        if rows[k + 1][0] <= rows[k][0]: del rows[k:k + 2]; k = max(0, k - 1)
+        else: k += 1
     cur['pops'].append(dict(id=i, src=i, t=rows[0][0], **{'from': [x, y]}, path=rows))
 def wave(y, up): return [[150, y], [190, y + 18], [235, y + 5], [290, y - 72], [328, y - 100], [370, y - 72], [430, y + 5], [470, y + 18], [512, y + 5], [570, y - 72], [610, y - 100], [650, y - 72], [710, y + 5], [752, y + 18], [795, y + 5], [850, y - 72], [893, y - 100], [930, y - 82], [962, y - 45]]
 def dia(cx, cy): return [[cx, cy - 78], [cx + 58, cy], [cx, cy + 78], [cx - 58, cy], [cx, cy - 78]]

@@ -212,32 +212,37 @@ function compose(g, ops, k, T) {
   }
   if (k === 0) return paint(g, o.im);
   prev();
+  // drawing, flip and move: the finished state stays put while the real screen fades in over it
+  const v = Math.min(u, .9999), settle = d => { if (u < 1) return; g.save(); g.globalAlpha = clamp((T - o.T - duration(o)) / d); paint(g, o.im); g.restore(); };
   if (o.slide) { const e = out3(u), [c, h] = S.tmp(); h.drawImage(g.canvas, 0, 0); g.drawImage(c, -UW * .25 * e, 0); g.fillStyle = `rgba(20,18,50,${.25 * e})`; g.fillRect(0, 0, UW, UH); g.save(); shadow(g, .35, 50, 0); g.fillStyle = '#000'; const x = UW * (1 - e); g.fillRect(x, 0, UW, UH); g.restore(); if (o.im) g.drawImage(o.im, x, 0, UW, UH); }
   else if (o.trace) {
-    if (u < 1) {
+    {
       const [c, q] = S.tmp(), t = T - o.T; q.save(); q.lineWidth = o.trace.width; q.lineCap = q.lineJoin = 'round'; q.strokeStyle = q.fillStyle = '#000';
       for (const k of o.trace.strokes) { if (t <= k.t0) continue; const x = clamp((t - k.t0) / k.d); stroke(q, k, .65 * x + .35 * smooth(x), o.trace.width); }
       q.globalCompositeOperation = 'source-in'; paint(q, o.im); q.restore(); g.drawImage(c, 0, 0);
-    } else { g.save(); g.globalAlpha = clamp((T - o.T - duration(o)) / .1); paint(g, o.im); g.restore(); }
+    }
+    settle(.1);
   }
   else if (o.wipe) { const e = smooth(u), [x, y, w, h] = o.wipe.box; g.save(); g.beginPath(); g.rect(x, y, o.wipe.dir === 'x' ? w * e : w, o.wipe.dir === 'y' ? h * e : h); g.clip(); paint(g, o.im); g.restore(); }
   else if (o.flip) {
     const [x, y, w, h] = o.flip.box;
-    if (u < 1) {
-      const e = smooth(u), [c, q] = S.tmp(); if (e < .5) q.drawImage(g.canvas, 0, 0); else paint(q, o.im);
+    {
+      const e = smooth(v), [c, q] = S.tmp(); if (e < .5) q.drawImage(g.canvas, 0, 0); else paint(q, o.im);
       const sx = Math.abs(Math.cos(Math.PI * e)), z = 1 + .04 * Math.sin(Math.PI * e), dw = w * sx * z, dh = h * z, cx = x + w / 2, cy = y + h / 2 - 14 * Math.sin(Math.PI * e);
       g.fillStyle = bgAt(g, o.flip.box); rr(g, x - 2, y - 2, w + 4, h + 4, 36); g.fill();
       if (dw > 1) { g.save(); shadow(g, .35, 40, 22); g.fillStyle = '#fff'; rr(g, cx - dw / 2, cy - dh / 2, dw, dh, 36); g.fill(); g.restore(); g.save(); rr(g, cx - dw / 2, cy - dh / 2, dw, dh, 36); g.clip(); g.drawImage(c, x, y, w, h, cx - dw / 2, cy - dh / 2, dw, dh); g.restore(); }
-    } else { g.save(); g.globalAlpha = clamp((T - o.T - o.flip.d) / .15); paint(g, o.im); g.restore(); }
+    }
+    settle(.15);
   } else if (o.move) {
     const [x, y, w, h] = o.move.box, [X, Y, Ww, Hh] = o.move.to;
-    if (u < 1) {
-      const e = smooth(u), a = Math.sin(Math.PI * e), [c, q] = S.tmp(); q.drawImage(g.canvas, 0, 0);
+    {
+      const e = smooth(v), a = Math.sin(Math.PI * e), [c, q] = S.tmp(); q.drawImage(g.canvas, 0, 0);
       const z = 1 + .12 * a, dw = (w + (Ww - w) * e) * z, dh = (h + (Hh - h) * e) * z, cx = x + w / 2 + (X + Ww / 2 - x - w / 2) * e, cy = y + h / 2 + (Y + Hh / 2 - y - h / 2) * e - 110 * a;
       g.fillStyle = bgAt(g, o.move.box); rr(g, x - 2, y - 2, w + 4, h + 4, 36); g.fill();
       g.save(); shadow(g, .15 + .25 * a, 20 + 35 * a, 8 + 30 * a); g.fillStyle = '#fff'; rr(g, cx - dw / 2, cy - dh / 2, dw, dh, 36); g.fill(); g.restore();
       g.save(); rr(g, cx - dw / 2, cy - dh / 2, dw, dh, 36); g.clip(); g.drawImage(c, x, y, w, h, cx - dw / 2, cy - dh / 2, dw, dh); g.restore();
-    } else { g.save(); g.globalAlpha = clamp((T - o.T - o.move.d) / .15); paint(g, o.im); g.restore(); }
+    }
+    settle(.15);
   } else if (o.scroll) {
     const {dy, top, bottom} = o.scroll, e = smooth(u), [c, q] = S.tmp(); q.drawImage(g.canvas, 0, 0);
     g.save(); g.beginPath(); g.rect(0, top, UW, bottom - top); g.clip();

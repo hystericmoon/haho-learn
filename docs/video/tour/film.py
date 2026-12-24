@@ -70,7 +70,7 @@ def dress(name):
     if name == 'stiker': stuck('st_monas', -5.0, 1.0, 5.2, 12); stuck('st_pinisi', 5.7, .8, 3.8, -14); stuck('st_klepon', -4.0, -4.2, 1.8, 8, -30); stuck('st_kelapa', 6.9, 8, 7.0, -10); stuck('st_istiqlal', -8.8, 9, 5.4, 10); star(4.3, -5.2, 1.3, 20)
     if name == 'ortu': lamp(-5.0, -.6, 1.2, 0, 0); stuck('clay_studio_coplay', 5.6, .8, 3.4, -14); block('1', 'aqua', 3.9, -4.5, 14, 1.7); star(-4.4, -5.0, 1.2, 24); toy('ball', (-8.8, 9, g(-8.8, 9) + 1.7), 1.9, 200); frond((-16, -25, 34), (0, 18, 22)); frond((-22, -15, 38), (0, 8, -12))
     if name == 'end':
-        o = title(); o.location = (0, 0, 2.95); o.rotation_euler = (R(-5), 0, R(-6)); toy('ball', (-5.1, 4.6, g(-5.1, 4.6) + 1.7), 1.7, 30); lamp(5.4, 1.6, 1.1, 20, 0); star(-3.9, -4.6, 1.3, 10); star(3.4, -5.6, 1.0, 40); block('A', 'mint', 4.6, -2.7, -18, 1.7); stuck('st_kelapa', 8.2, 9, 9.5, -8); frond((-17, -24, 34), (0, 18, 20)); frond((-20, -16, 38), (0, 10, -14))
+        o = title(); o.location = (0, 0, 2.95); o.rotation_euler = (R(-5), 0, R(-6)); toy('ball', (-5.1, 4.6, g(-5.1, 4.6) + 1.7), 1.7, 30); lamp(5.4, 1.6, 1.1, 20, 0); star(-3.9, -4.6, 1.3, 10); star(1.5, -5.5, 1.0, 40); block('A', 'mint', 4.2, -4.9, -18, 1.35); stuck('st_kelapa', 8.2, 9, 9.5, -8); frond((-17, -24, 34), (0, 18, 20)); frond((-20, -16, 38), (0, 10, -14))
 
 # scene: set, camera start, camera end. camera = (point on the screen in px x, y), distance, yaw, pitch
 SC = json.load(open(P('scenes.json')))
