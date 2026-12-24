@@ -352,7 +352,7 @@ async function pops(i, t, camPos, phone) {
     pos.addScaledVector(up, .12 * amp * Math.sin(u * 2.1 + ph)).addScaledVector(right, .05 * amp * Math.sin(u * 1.4 + ph * 2)); roll += 1.5 * Math.PI / 180 * amp * Math.sin(u * 1.7 + ph * 3);
     const gone = smooth((t - out) / .3); scale *= 1 - gone; pos.addScaledVector(up, 1.2 * gone);
     if (scale <= .001) continue;
-    list.push({tex, pos, right, up, front, w: j.w * scale, h: j.h * scale, roll, alpha: (sprung ? clamp(u / .08) : 1) * (1 - gone * gone)});
+    list.push({behind: p.behind, tex, pos, right, up, front, w: j.w * scale, h: j.h * scale, roll, alpha: (sprung ? clamp(u / .08) : 1) * (1 - gone * gone)});
     if (phone) { const l = pos.clone().applyMatrix4(phone.clone().invert()), k = UW / SW; shadows.push({v: new THREE.Vector4((l.x / SW + .5) * UW + 14, (.5 - l.z / SH) * UH + j.h * scale * k * .12 + 20, j.w * scale * k * .42, j.h * scale * k * .42), a: .2 * (1 - smooth((-l.y - 2) / 5)) * (sprung ? clamp(u / .2) : 1) * (1 - gone)}); }
   }
   return {list, shadows};
@@ -408,6 +408,7 @@ async function draw(i, T, target) {
   place(cam);
   r.setRenderTarget(target); r.setClearColor(0x8fc4ea, 1); r.clear();
   if (back) r.render(back.obj, S.camera);
+  drawPops(po.list.filter(q => q.behind), target); // on the sea, behind everything on the sand
   // does this plate's frame contain everything the camera sees? (checked at near and far depths, with room for the edge feather)
   const covers = p => {
     if (!p) return false;
@@ -438,7 +439,7 @@ async function draw(i, T, target) {
     S.screen.material.blendDst = pa ? THREE.OneFactor : THREE.OneMinusSrcAlphaFactor;
     r.setRenderTarget(target); r.render(S.screen, S.camera);
   }
-  drawPops(po.list, target);
+  drawPops(po.list.filter(q => !q.behind), target);
   await caption(i, t, target);
   return {cam, phone};
 }

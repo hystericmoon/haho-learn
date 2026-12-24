@@ -138,7 +138,7 @@ if __name__ == '__main__':
             if 'ui' in q:
                 b, up = node_box(q['ui'], q['box']); q['px'] = up[q.get('up', 1) - 1] if 'up' in q else b
             sc = SC[q['scene']]; li, yaw = SETS[sc['set']]; s = reset(1080, 1920, 32); L = dict(LIGHT[li]); L.pop('view'); L.pop('vs'); sky(**L); s.render.film_transparent = True
-            bpy.ops.mesh.primitive_plane_add(size=200); gp = bpy.context.object; gp.visible_camera = False; gp.location.z = -7 if q.get('world', [0, 0])[1] > 0 else 0; gp.data.materials.append(principled('gp', srgb('#e8cf9f'), Roughness=.9)[0])
+            bpy.ops.mesh.primitive_plane_add(size=200); gp = bpy.context.object; gp.visible_camera = False; gp.location.z = -30 if q.get('world', [0, 0])[1] > 0 else 0; gp.data.materials.append(principled('gp', srgb('#e8cf9f'), Roughness=.9)[0])
             root = empty(); inner = empty(); inner.parent = root
             if 'glb' in q: o = toy(q['glb'], (0, 0, 0), 1)
             if 'art' in q: o = puffy(ART + q['art'] + '.webp', q['h'])
@@ -170,7 +170,7 @@ if __name__ == '__main__':
             # centre the object in frame by shifting the lens so nothing is cut off
             cx, cy = (bb[0] + bb[2]) / 2, (bb[1] + bb[3]) / 2; w_, h_ = bb[2] - bb[0], bb[3] - bb[1]; cam.data.shift_x = (cx - .5) * 9 / 16; cam.data.shift_y = cy - .5; w_, h_ = min(1, w_ + .02), min(1, h_ + .012)
             r = s.render; r.use_border = True; r.use_crop_to_border = True; r.border_min_x, r.border_max_x, r.border_min_y, r.border_max_y = .5 - w_ / 2, .5 + w_ / 2, .5 - h_ / 2, .5 + h_ / 2
-            big = (1.1 if N > 1 else 1.4) if 'world' not in q or q['world'][1] < 0 else 1; r.resolution_percentage = int(100 * big)
+            big = (1.1 if N > 1 else 1.4) if 'world' not in q or q['world'][1] < 0 else .7; r.resolution_percentage = int(100 * big)
             s.cycles.samples = 12 if N > 1 else 24; s.cycles.adaptive_threshold = .05
             t3 = time.time()
             for i in range(N): put_at(i); r.filepath = P('out', f'pop_{n}' + (f'_{i:02d}' if N > 1 else '') + '.png'); bpy.ops.render.render(write_still=True)
