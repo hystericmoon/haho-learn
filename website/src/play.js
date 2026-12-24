@@ -185,7 +185,7 @@ export function tick(dt) {
 
   w.step(dt, t); 
   w.isles.forEach(g => { g.visible = Math.abs(g.position.x - cl.x) < 48 && g.position.z < cp.z - 2 && g.position.z > cl.z - 44; });
-  w.far.position.set(cl.x * .94, 0, cl.z); w.sun.position.set(cl.x + (cam.aspect < 1 ? 5.4 : 14), cam.aspect < 1 ? 15.5 : 14, cl.z - 40);
+  w.far.position.set(cl.x * .94, 0, cl.z); w.sun.position.set(cl.x + (cam.aspect < 1 ? 5.4 : 14), cam.aspect < 1 ? 15.5 + (mode === 'film' ? 5 * (1 - ease((ft - 6.6) / 2.4)) : 0) : 14, cl.z - 40);
   const lit = w.lamps.reduce((a, l) => a + l.on, 0) / 5, L3 = w.isles[3].position; dusk = lerp(dusk, lit * clamp(1.5 - Math.hypot(cl.x - L3.x, cl.z - L3.z) / 12, 0, 1), 1 - Math.exp(-dt * 3));
   skyU.a.value.copy(DAY[0]).lerp(DUSK[0], dusk); skyU.b.value.copy(DAY[1]).lerp(DUSK[1], dusk); scene.fog.color.copy(skyU.b.value); sky.position.copy(cam.position); const fd = cp.distanceTo(cl); scene.fog.near = fd + 9; scene.fog.far = fd + 42;
   sea.userData.step(t, cam, w.isles, bp.x, bp.z, heading, born && popIn > .5 ? Math.min(1, speed * 1.1) : -1, dusk);
