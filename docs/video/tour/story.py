@@ -44,7 +44,7 @@ scene('peta', 5.0, 'Jelajahi peta Nusantara'); ui(0, 'peta', slide=.45); pop('ma
 for i, (k, x, y, t) in enumerate((('adventure_stop_1', 90, 1120, 1.6), ('adventure_stop_1', 960, 1250, 1.85), ('adventure_stop_2', 60, 1600, 2.4), ('adventure_stop_2', 990, 1720, 2.65))): star(t, [122, B('peta', k)[1] + 100], x, y, .62, 2.6, i)
 sfx(1.6, 'star', .7); sfx(2.4, 'star', .7)
 scene('pelajaran', 6.2, 'Banyak pelajaran seru'); ui(0, 'pelajaran-semua')
-for n, (i, k) in enumerate((('s_math', 'Matematika'), ('s_bindo', 'B. Indonesia'), ('s_ipas', 'IPAS'), ('s_panca', 'Pancasila'), ('s_seni', 'Seni Rupa'), ('s_eng', 'B. Inggris'))): b = B('pelajaran-semua', k); pop(i, .6 + n * .3, [b[0] + b[2] / 2, b[1] - 130])
+for n, (i, k) in enumerate((('s_math', 'Matematika'), ('s_bindo', 'B. Indonesia'), ('s_ipas', 'IPAS'), ('s_panca', 'Pancasila'), ('s_seni', 'Seni Rupa'), ('s_eng', 'B. Inggris'))): b = B('pelajaran-semua', k); pop(i, .6 + n * .3, [b[0] + b[2] / 2, b[1] - 130], out=2.7 + n * .05)
 ui(2.6, 'pelajaran-semua-2', fade=.35)
 for n, (i, k) in enumerate((('s_arab', 'Bahasa Arab'), ('s_pai', 'PAI'), ('s_jepang', 'B. Jepang'))): b = B('pelajaran-semua-2', k); pop(i, 3.0 + n * .3, [b[0] + b[2] / 2, b[1] - 130])
 scene('quiz', 6.6, 'Jawab, langsung tahu'); ui(0, 'quiz-0', slide=.45); b = B('quiz-0', 'mcq_option_0'); tap(1.7, b); ui(1.76, 'quiz-1', fade=.12); b2 = B('quiz-1', 'check_answer_button'); tap(3.1, b2); ui(3.2, 'quiz-2', fade=.18); sfx(3.2, 'correct')

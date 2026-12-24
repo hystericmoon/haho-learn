@@ -90,8 +90,9 @@ function refine(raw, nx, ny, cam, fov, phone, alpha) {
       const s = (-.458 - o.y) / d.y, px = o.x + d.x * s, pz = o.z + d.z * s;
       const qx = Math.abs(px) - hw + r, qz = Math.abs(pz) - hh + r, sd = Math.hypot(Math.max(qx, 0), Math.max(qz, 0)) + Math.min(Math.max(qx, qz), 0) - r;
       const zp = s / Math.hypot(x, y, 1), k = j * nx + i;
-      if (s <= 0 || sd >= .25 || obj[k] < zp - .4) continue; // a toy standing in front of the phone stays in front
-      if (sd < pad) plate[k] = zp;
+      const keys = pz > -1 && sd < .34 && !(obj[k] < Infinity && obj[k] > zp + 1.2); // above the toys: side buttons and the body's flank move with the phone too
+      if (s <= 0 || (sd >= .25 && !keys) || obj[k] < zp - .4) continue; // a toy standing in front of the phone stays in front
+      if (sd < pad || keys) plate[k] = zp;
       if (obj[k] < zp + 1.2) obj[k] = Infinity;
     }
   }
