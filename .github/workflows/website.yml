@@ -1,12 +1,12 @@
-# Tests only. Vercel builds and hosts the site from main (see vercel.json).
+# Tests only. Vercel builds and hosts the site from main (see website/vercel.json).
 name: Website
 
 on:
   push:
     branches: [ main ]
-    paths: [ 'website/**', 'manifest.json', 'vercel.json', '.github/workflows/website.yml' ]
+    paths: [ 'website/**', 'manifest.json', '.github/workflows/website.yml' ]
   pull_request:
-    paths: [ 'website/**', 'vercel.json', '.github/workflows/website.yml' ]
+    paths: [ 'website/**', '.github/workflows/website.yml' ]
   workflow_dispatch:
 
 permissions:
