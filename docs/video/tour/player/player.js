@@ -46,11 +46,18 @@ const VERT = `in vec3 uvw; out vec3 vuvw; void main(){ vuvw=uvw; gl_Position=pro
 const PLATE = `uniform sampler2D map; uniform float px; in vec3 vuvw; layout(location=0) out vec4 col; layout(location=1) out vec4 cov;
 void main(){ vec2 uv=vuvw.xy/vuvw.z; col=texture(map,uv); float d=min(min(uv.x,1.-uv.x),min(uv.y,1.-uv.y)); vec2 jx=dFdx(uv*vec2(1080.,1920.))*px, jy=dFdy(uv*vec2(1080.,1920.))*px; float t=dot(jx,jx)+dot(jy,jy), j=jx.x*jy.y-jx.y*jy.x, smin=sqrt(max(0.,(t-sqrt(max(0.,t*t-4.*j*j)))*.5));
   cov=vec4(d<0.?0.:max(1./255.,clamp(d/.03,0.,1.)*mix(.03,1.,smoothstep(.3,.75,smin))),0.,0.,1.); }`;
-const BACK = `uniform sampler2D map,s0,s1,s2,s3; uniform vec4 sw; uniform vec2 band; uniform float seaOn,feather; in vec3 vuvw; out vec4 col;
-void main(){ vec2 uv=vuvw.xy/vuvw.z; col=texture(map,uv);
-  if(seaOn>0.){ vec2 q=vec2(uv.x,(uv.y-band.x)/(band.y-band.x)); vec4 a=texture(s0,q)*sw.x+texture(s1,q)*sw.y+texture(s2,q)*sw.z+texture(s3,q)*sw.w;
-    float top=feather>0.? smoothstep(.470,.505,uv.y) : smoothstep(band.x,band.x+.008,uv.y);
-    col=mix(col,a,top*(1.-smoothstep(band.y-.008,band.y,uv.y))); } }`;
+// living sea: the picture is far out of focus, so its movement is drawn here as soft swell bands, blurred sun glints and a lapping waterline
+const BACK = `uniform sampler2D map; uniform vec4 band; uniform float T,glint; in vec3 vuvw; out vec4 col;
+float h1(vec2 p){ return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453); }
+float glints(vec2 p, float r, float keep, float sp){ float s=0.; vec2 c=floor(p); for(int y=-1;y<=1;y++) for(int x=-1;x<=1;x++){ vec2 q=c+vec2(x,y); float k=h1(q); if(k>keep) continue; vec2 o=vec2(h1(q+3.7),h1(q+9.1)); float tw=pow(.5+.5*sin(T*sp*(.6+k/keep)+o.x*40.),5.); s+=tw*(1.-smoothstep(r*.35,r,length((q+o-p)*vec2(1.,1.)))); } return s; }
+void main(){ vec2 uv=vuvw.xy/vuvw.z; float y=(uv.y-band.x)/(band.y-band.x), sea=smoothstep(.0,.05,y)*(1.-smoothstep(.86,.98,y));
+  float lap=smoothstep(.62,.95,y)*(1.-smoothstep(1.1,1.35,y)); vec2 w=uv; w.y+=lap*(.0028*sin(T*.9+uv.x*5.)+.0014*sin(T*1.43+uv.x*13.));
+  col=texture(map,w);
+  if(sea>0.){ float d=11.4/max(.004,(uv.y-band.x+.006)*.6), x=(uv.x-.5)*.45*d; // about metres out and across
+    float amp=smoothstep(.05,.5,y), sw=sin(d*.32+T*1.15+.5*sin(x*.05+T*.21))*.6+sin(d*.55+x*.09+T*1.6)*.4;
+    col.rgb*=1.+sea*amp*band.z*sw;
+    vec2 g=vec2(uv.x*46.,(uv.y-band.x)*61.33); float s=glints(g,.26,.30,1.7)*smoothstep(.02,.2,y)+.7*glints(g*2.1+7.,.3,.34,2.1)*(1.-smoothstep(.3,.8,y));
+    col.rgb+=sea*band.w*s*mix(vec3(1.,.97,.9),vec3(1.,.86,.62),glint); } }`;
 const shader = (vertexShader, fragmentShader, uniforms, o = {}) => new THREE.ShaderMaterial({glslVersion: THREE.GLSL3, vertexShader, fragmentShader, uniforms, side: THREE.DoubleSide, ...o});
 
 const lens = fov => Math.tan(fov * Math.PI / 360);
@@ -128,24 +135,12 @@ async function background(light) {
     const base = `/o/back_${light}`, j = await get(base + '.json', 'json'), d = j && await get(base + '.bin', 'bin'), im = d && await bitmap(base + '.png');
     if (!im) { warn(`missing background ${light}`); return null; }
     const tex = picture(im), geo = mesh(d, 162, 216, j.cam, j.fov, 1296 / 1728), one = {value: tex};
-    const obj = new THREE.Mesh(geo, shader(VERT, BACK, {map: one, s0: {value: null}, s1: {value: null}, s2: {value: null}, s3: {value: null}, sw: {value: new THREE.Vector4()}, band: {value: new THREE.Vector2()}, seaOn: {value: 0}, feather: {value: 0}}));
+    const obj = new THREE.Mesh(geo, shader(VERT, BACK, {map: one, band: {value: new THREE.Vector4()}, T: {value: 0}, glint: {value: 0}}));
     obj.frustumCulled = false; return {obj, dispose() { geo.dispose(); obj.material.dispose(); tex.dispose(); im.close(); }};
   });
 }
-// sea loop: 60 frames at 12 fps, frames 60..71 cross-fade over 0..11
-async function sea(light, t, u) {
-  const dir = `/o/sea_${light === 'day2' ? 'day' : light}/`, x = ((t * 12) % 60 + 60) % 60, i = Math.floor(x), f = x - i;
-  const terms = [];
-  const add = (n, w) => { const y = smooth(n / 12); if (n < 12) terms.push([n, w * y], [n + 60, w * (1 - y)]); else terms.push([n, w]); };
-  add(i, 1 - f); add((i + 1) % 60, f);
-  const got = []; for (const [n, w] of terms) if (w > 1e-4) got.push([await texture(dir + String(n).padStart(3, '0') + '.png', true), w]);
-  const ok = got.filter(g => g[0]); if (!ok.length) { u.seaOn.value = 0; return; }
-  const total = ok.reduce((a, g) => a + g[1], 0), w = [0, 0, 0, 0];
-  for (let k = 0; k < 4; k++) { u['s' + k].value = (ok[k] || ok[0])[0]; w[k] = ok[k] ? ok[k][1] / total : 0; }
-  u.sw.value.set(...w);
-  const h = ok[0][0].image.height, y0 = 1728 - Math.floor(.36 * 1728) - h; // picture rows of the Blender border
-  u.band.value.set(y0 / 1728, (y0 + h) / 1728); u.seaOn.value = 1; u.feather.value = light === 'day2' ? 1 : 0;
-}
+const SEA = {day: [.497, .632, .04, .23], day2: [.499, .632, .04, .23], dusk: [.432, .645, .03, .22]}; // horizon, waterline (picture rows), swell, glints
+function sea(light, t, u) { u.band.value.set(...SEA[light]); u.T.value = t; u.glint.value = light === 'dusk' ? 1 : 0; }
 
 /* ---------- cameras ---------- */
 function camFrom(rows, fov) { const m = M4(rows), p = new THREE.Vector3(), q = new THREE.Quaternion(), s = new THREE.Vector3(); m.decompose(p, q, s); return {p, q, fov}; }
@@ -354,7 +349,7 @@ async function pops(i, t, camPos, phone) {
     const gone = smooth((t - out) / .3); scale *= 1 - gone; pos.addScaledVector(up, 1.2 * gone);
     if (scale <= .001) continue;
     list.push({tex, pos, right, up, front, w: j.w * scale, h: j.h * scale, roll, alpha: (sprung ? clamp(u / .08) : 1) * (1 - gone * gone)});
-    if (phone) { const l = pos.clone().applyMatrix4(phone.clone().invert()), k = UW / SW; shadows.push({v: new THREE.Vector4((l.x / SW + .5) * UW + 14, (.5 - l.z / SH) * UH + j.h * scale * k * .12 + 20, j.w * scale * k * .42, j.h * scale * k * .42), a: .22 * (sprung ? clamp(u / .2) : 1) * (1 - gone)}); }
+    if (phone) { const l = pos.clone().applyMatrix4(phone.clone().invert()), k = UW / SW; shadows.push({v: new THREE.Vector4((l.x / SW + .5) * UW + 14, (.5 - l.z / SH) * UH + j.h * scale * k * .12 + 20, j.w * scale * k * .42, j.h * scale * k * .42), a: .2 * (1 - smooth((-l.y - 2) / 5)) * (sprung ? clamp(u / .2) : 1) * (1 - gone)}); }
   }
   return {list, shadows};
 }
@@ -402,7 +397,7 @@ async function draw(i, T, target) {
   sceneNow = i;
   const sc = film.scenes[i], t = T - sc.start, {A, B, w, cam} = await view(i, T), r = R.r;
   const back = await background(sc.light);
-  if (back) await sea(sc.light, T, back.obj.material.uniforms);
+  if (back) sea(sc.light, T, back.obj.material.uniforms);
   const phone = A.p?.phone || B.p?.phone || phoneMatrix(sc.set);
   const hasPhone = phone && sc.set !== 'end', shown = hasPhone && await screen(i, clamp(T, sc.start, sc.start + sc.len - 1e-6));
   const po = await pops(i, t, cam.p, hasPhone ? phone : null);

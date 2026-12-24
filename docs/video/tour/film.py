@@ -129,14 +129,16 @@ if __name__ == '__main__':
             x, y, w, h = q['px']; im = Image.open(P('ui411', q['ui'] + '.png')).convert('RGB').crop((x, y, x + w, y + h)); fp = P('tmp', q['id'] + '.png'); os.makedirs(P('tmp'), exist_ok=True); im.resize((w * 2, h * 2), Image.LANCZOS).save(fp); k = SW / 1080 * q['k']; W, H, r = w * k, h * k, min(q.get('r', 48), h / 2 - 1) * k
             e = empty(); edge = im.getpixel((w // 2, min(h - 1, h - 14))); o = rbox('slab', W, H, .5, r, .12, 14); o.data.materials.append(hue('#%02x%02x%02x' % edge)); o.parent = e; f = rbox('face', W - .1, H - .1, .02, max(.02, r - .05), 0, 14); f.location.y = -.262; f.parent = e; uv = f.data.uv_layers.new(name='UVMap')
             for lp in f.data.loops: a, _, c = f.data.vertices[lp.vertex_index].co; uv.data[lp.index].uv = (a / W + .5, c / H + .5)
-            m, b = principled('face', Roughness=.35); N, L = nodes(m); t = N.new('ShaderNodeTexImage'); t.image = bpy.data.images.load(fp); L.new(t.outputs[0], b.inputs['Base Color']); b.inputs['Coat Weight'].default_value = .3; f.data.materials.append(m); return e
+            m, b = principled('face', Roughness=.35); N, L = nodes(m); t = N.new('ShaderNodeTexImage'); t.image = bpy.data.images.load(fp); L.new(t.outputs[0], b.inputs['Base Color']); b.inputs['Coat Weight'].default_value = .3
+            if SETS[SC[q['scene']]['set']][0] == 'dusk': L.new(t.outputs[0], b.inputs['Emission Color']); b.inputs['Emission Strength'].default_value = .42 # a white tile must stay cream at sunset
+            f.data.materials.append(m); return e
         for n in names:
             q = PO[n]; q['id'] = n; J = P('out', f'pop_{n}.json')
             if os.path.exists(J): continue
             if 'ui' in q:
                 b, up = node_box(q['ui'], q['box']); q['px'] = up[q.get('up', 1) - 1] if 'up' in q else b
             sc = SC[q['scene']]; li, yaw = SETS[sc['set']]; s = reset(1080, 1920, 32); L = dict(LIGHT[li]); L.pop('view'); L.pop('vs'); sky(**L); s.render.film_transparent = True
-            bpy.ops.mesh.primitive_plane_add(size=200); gp = bpy.context.object; gp.visible_camera = False; gp.data.materials.append(principled('gp', srgb('#e8cf9f'), Roughness=.9)[0])
+            bpy.ops.mesh.primitive_plane_add(size=200); gp = bpy.context.object; gp.visible_camera = False; gp.location.z = -7 if q.get('world', [0, 0])[1] > 0 else 0; gp.data.materials.append(principled('gp', srgb('#e8cf9f'), Roughness=.9)[0])
             root = empty(); inner = empty(); inner.parent = root
             if 'glb' in q: o = toy(q['glb'], (0, 0, 0), 1)
             if 'art' in q: o = puffy(ART + q['art'] + '.webp', q['h'])

@@ -12,7 +12,7 @@ The approved idea: "App comes alive", vertical 9:16, about 2 min, super realisti
 | Backgrounds day, day2, dusk (`out/back_*`) | done |
 | Pop-outs (`out/pop_*`) | most done; a missing one has no `.json` |
 | Phone-on-the-beach plates (`out/<scene>.a` / `.b`, 46) | only the first few; about 1.5–3 min each on 4 cores |
-| Moving sea (72 frames each for day and dusk) | not started, speed unknown |
+| Moving sea | done: drawn live in the player (swell, sun glints, waterline). Rendered sea frames are not needed: out of focus, their movement is invisible |
 | Player and exporter (`player/`, read `player/STATE.md`) | works on the logo scene; other sets never seen |
 
 ## Carry on

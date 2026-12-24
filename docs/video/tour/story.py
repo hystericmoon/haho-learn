@@ -57,7 +57,7 @@ W = [dict(pts=wave(858, 1), t0=0, d=1.0)] + [dict(pts=dia(186 + 177 * i, 1150), 
 ui(1.2, 'seni-1', trace=dict(strokes=W, width=52)); follow('brush', 1.2, W, .35, after=.6); sfx(5.2, 'star', .6)
 scene('kartu', 5.2, 'Balik kartu hafalan'); ui(0, 'kartu-0'); pop('cards', .7, [540, 600]); tap(2.2, B('kartu-0', 'flashcard_flip_btn')); ui(2.3, 'kartu-1', flip=dict(box=B('kartu-0', 'flashcard_card'), d=.7)); star(3.2, [540, 1270], 90, 700, .8, 3, 0); star(3.35, [540, 1270], 990, 1830, .8, 3.4, 1); sfx(3.2, 'correct', .7)
 scene('tulis', 6.4, 'Tulis huruf dengan jari'); ui(0, 'tulis-0', slide=.45)
-A = [dict(pts=[[400, 1355], [341, 1523]], t0=0, d=.55), dict(pts=[[433, 1355], [463, 1395], [492, 1523]], t0=.75, d=.55), dict(pts=[[411, 1476], [480, 1480]], t0=1.5, d=.35)]
+A = [dict(pts=[[400, 1355], [341, 1523]], t0=0, d=.55), dict(pts=[[433, 1355], [463, 1395], [492, 1523]], t0=.75, d=.55), dict(pts=[[411, 1476], [480, 1480]], t0=1.5, d=.35)] # these follow the strokes drawn in tulis-1/2.png
 a = [dict(pts=[[682, 1366], [656, 1364], [610, 1382], [577, 1415], [570, 1445], [580, 1485], [615, 1515], [657, 1524], [700, 1514], [735, 1485], [747, 1440]], t0=2.1, d=1.0), dict(pts=[[717, 1388], [740, 1412], [748, 1450], [746, 1521]], t0=3.3, d=.5)]
 ui(1.2, 'tulis-1', trace=dict(strokes=A, width=46)); ui(3.2, 'tulis-2', trace=dict(strokes=[{**s, 't0': s['t0'] - 2.0} for s in a], width=46)); follow('pencil', 1.2, A + a, .1); sfx(5.1, 'correct', .7)
 scene('eja', 5.2, 'Dengar, lalu rekam'); ui(0, 'eja-0', slide=.45); tap(1.3, B('eja-0', 'speaking_listen_btn')); sfx(1.5, 'ting', .6); tap(2.7, B('eja-0', 'speaking_record_btn')); pop('mic', 2.8, B('eja-0', 'speaking_record_btn'), float=.2)
