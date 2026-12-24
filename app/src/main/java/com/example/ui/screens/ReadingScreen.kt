@@ -210,8 +210,6 @@ fun ReadingScreen(
                             text = lesson.title,
                             style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
                             color = ClayCocoa,
-                            maxLines = 2,
-                            overflow = TextOverflow.Ellipsis,
                             modifier = Modifier
                                 .fillMaxWidth()
                                 .testTag("reading_header_title")

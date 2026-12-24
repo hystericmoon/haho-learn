@@ -19,8 +19,10 @@ import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.pager.HorizontalPager
 import androidx.compose.foundation.pager.rememberPagerState
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowForward
 import androidx.compose.material.icons.automirrored.rounded.VolumeUp
@@ -37,7 +39,6 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
 import androidx.compose.ui.window.DialogProperties
@@ -158,9 +159,7 @@ internal fun LearnFirstDialogCard(
                     Text(
                         text = topicTitle,
                         style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
-                        color = ClayCocoa,
-                        maxLines = 2,
-                        overflow = TextOverflow.Ellipsis
+                        color = ClayCocoa
                     )
                 }
                 HahoIconButton(
@@ -175,18 +174,23 @@ internal fun LearnFirstDialogCard(
                 )
             }
 
-            // Swipeable concept cards (1 card per slide — no awkward vertical scrolling!)
+            // Swipeable concept cards, one per slide. The button below is measured first, so on a
+            // short screen the card scrolls instead of being squeezed.
             HorizontalPager(
                 state = pagerState,
                 pageSpacing = 12.dp,
                 verticalAlignment = Alignment.Top,
-                modifier = Modifier.fillMaxWidth()
+                modifier = Modifier
+                    .weight(1f, fill = false)
+                    .fillMaxWidth()
             ) { page ->
                 val card = cards[page]
-                LearnFirstCompactCard(
-                    card = card,
-                    onSpeakCard = { onSpeakCard(card.audioText) }
-                )
+                Box(modifier = Modifier.verticalScroll(rememberScrollState())) {
+                    LearnFirstCompactCard(
+                        card = card,
+                        onSpeakCard = { onSpeakCard(card.audioText) }
+                    )
+                }
             }
 
             // Slide dots when there are multiple cards

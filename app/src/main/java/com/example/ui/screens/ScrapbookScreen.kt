@@ -146,8 +146,6 @@ fun ScrapbookScreen(
                     text = "Papan Stiker",
                     style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
                     color = ClayCocoa,
-                    maxLines = 1,
-                    overflow = TextOverflow.Ellipsis,
                     modifier = Modifier.weight(1f)
                 )
                 ClayGlassPill(

@@ -12,7 +12,10 @@ import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.interaction.collectIsPressedAsState
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxScope
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.widthIn
@@ -47,6 +50,7 @@ import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
@@ -389,8 +393,10 @@ fun ClayGlassButton(
                 text = text,
                 style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
                 color = effectiveText,
-                maxLines = 1,
-                overflow = TextOverflow.Ellipsis
+                textAlign = TextAlign.Center,
+                maxLines = 2,
+                overflow = TextOverflow.Ellipsis,
+                modifier = if (trailingIcon != null) Modifier.weight(1f, fill = false) else Modifier
             )
             if (trailingIcon != null) {
                 Spacer(Modifier.width(8.dp))
@@ -406,7 +412,37 @@ fun ClayGlassButton(
 }
 
 /**
+ * Two action buttons side by side, or stacked full-width when the row is too narrow for both labels.
+ * Each slot must apply the [Modifier] it is given.
+ */
+@Composable
+fun ClayGlassButtonPair(
+    first: @Composable (Modifier) -> Unit,
+    second: @Composable (Modifier) -> Unit,
+    modifier: Modifier = Modifier,
+    secondWeight: Float = 1f
+) {
+    BoxWithConstraints(modifier = modifier.fillMaxWidth()) {
+        if (maxWidth < CLAY_BUTTON_PAIR_MIN_WIDTH) {
+            Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+                first(Modifier.fillMaxWidth())
+                second(Modifier.fillMaxWidth())
+            }
+        } else {
+            Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                first(Modifier.weight(1f))
+                second(Modifier.weight(secondWeight))
+            }
+        }
+    }
+}
+
+/** Below this width, two buttons with an icon and a label like "Lihat Pilihan Lain" no longer fit side by side. */
+val CLAY_BUTTON_PAIR_MIN_WIDTH = 460.dp
+
+/**
  * Glossy translucent clay pill badge (for "5 Menit", streak, or subject chips).
+ * Pass a larger [maxLines] for long labels: the pill then wraps with softly rounded corners.
  */
 @Composable
 fun ClayGlassPill(
@@ -416,14 +452,15 @@ fun ClayGlassPill(
     textColor: Color = ClayCocoa,
     icon: ImageVector? = null,
     iconTint: Color = textColor,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    maxLines: Int = 1
 ) {
     Box(
         modifier = modifier
             .clayGlassSurface(
                 fillColor = fillColor,
                 lipColor = lipColor,
-                cornerRadius = 999.dp,
+                cornerRadius = if (maxLines == 1) 999.dp else 16.dp,
                 lipHeight = 2.dp,
                 showGlossStripe = true,
                 rimColor = ClayGlassRim
@@ -448,7 +485,7 @@ fun ClayGlassPill(
                 text = text,
                 style = MaterialTheme.typography.labelMedium.copy(fontWeight = FontWeight.ExtraBold),
                 color = textColor,
-                maxLines = 1,
+                maxLines = maxLines,
                 overflow = TextOverflow.Ellipsis
             )
         }

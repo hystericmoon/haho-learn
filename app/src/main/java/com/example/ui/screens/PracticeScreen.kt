@@ -259,8 +259,6 @@ fun PracticeScreen(
                                 text = state.topic?.title.orEmpty(),
                                 style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
                                 color = ClayCocoa,
-                                maxLines = 2,
-                                overflow = TextOverflow.Ellipsis,
                                 modifier = Modifier
                                     .weight(1f)
                                     .testTag("practice_header_title")

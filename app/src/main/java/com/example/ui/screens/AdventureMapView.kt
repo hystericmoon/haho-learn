@@ -49,6 +49,8 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ExperimentalLayoutApi
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -369,9 +371,7 @@ private fun ChapterBannerCard(
                 Text(
                     text = chapter.subtitle,
                     style = MaterialTheme.typography.labelSmall,
-                    color = ClayCocoa.copy(alpha = 0.78f),
-                    maxLines = 2,
-                    overflow = TextOverflow.Ellipsis
+                    color = ClayCocoa.copy(alpha = 0.78f)
                 )
             }
             ClayGlassPill(
@@ -384,6 +384,7 @@ private fun ChapterBannerCard(
     }
 }
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun AdventurePathNodeRow(
     stop: AdventureStop,
@@ -560,10 +561,10 @@ private fun AdventurePathNodeRow(
                         horizontalArrangement = Arrangement.SpaceBetween,
                         verticalAlignment = Alignment.CenterVertically
                     ) {
-                        Row(
+                        FlowRow(
                             modifier = Modifier.weight(1f),
                             horizontalArrangement = Arrangement.spacedBy(6.dp),
-                            verticalAlignment = Alignment.CenterVertically
+                            verticalArrangement = Arrangement.spacedBy(6.dp)
                         ) {
                             ClayGlassPill(
                                 text = stop.subject.label,
@@ -621,9 +622,7 @@ private fun AdventurePathNodeRow(
                     Text(
                         text = stop.landmarkName,
                         style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
-                        color = if (isCurrent) ClayCocoa.copy(alpha = 0.75f) else InkPurpleMuted,
-                        maxLines = 1,
-                        overflow = TextOverflow.Ellipsis
+                        color = if (isCurrent) ClayCocoa.copy(alpha = 0.75f) else InkPurpleMuted
                     )
 
                     Text(
@@ -633,18 +632,14 @@ private fun AdventurePathNodeRow(
                         } else {
                             MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.Bold)
                         },
-                        color = if (isLocked) InkPurpleMuted else ClayCocoa,
-                        maxLines = 2,
-                        overflow = TextOverflow.Ellipsis
+                        color = if (isLocked) InkPurpleMuted else ClayCocoa
                     )
 
                     if (isCurrent) {
                         Text(
                             text = stop.storyPrompt,
                             style = MaterialTheme.typography.bodySmall,
-                            color = ClayCocoa.copy(alpha = 0.85f),
-                            maxLines = 3,
-                            overflow = TextOverflow.Ellipsis
+                            color = ClayCocoa.copy(alpha = 0.85f)
                         )
                         ClayGlassButton(
                             text = "Mulai Belajar",

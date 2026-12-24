@@ -7,9 +7,12 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
@@ -440,7 +443,9 @@ internal fun WeeklyReportSummaryCard(
             }
 
             Row(
-                modifier = Modifier.fillMaxWidth(),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(IntrinsicSize.Min),
                 horizontalArrangement = Arrangement.spacedBy(10.dp)
             ) {
                 ClayGlassButton(
@@ -450,9 +455,10 @@ internal fun WeeklyReportSummaryCard(
                     lipColor = ClaySkyTintLip,
                     textColor = ClayCocoa,
                     leadingIcon = Icons.Rounded.Share,
-                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+                    contentPadding = PaddingValues(horizontal = 8.dp, vertical = 10.dp),
                     modifier = Modifier
                         .weight(1f)
+                        .fillMaxHeight()
                         .testTag("share_weekly_report_button")
                 )
                 ClayGlassButton(
@@ -462,9 +468,10 @@ internal fun WeeklyReportSummaryCard(
                     lipColor = ClaySunnyLip,
                     textColor = ClayCocoa,
                     leadingIcon = Icons.Rounded.Print,
-                    contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+                    contentPadding = PaddingValues(horizontal = 8.dp, vertical = 10.dp),
                     modifier = Modifier
                         .weight(1f)
+                        .fillMaxHeight()
                         .testTag("print_weekly_report_button")
                 )
             }
@@ -1056,6 +1063,7 @@ internal fun PracticeSessionSizeCard(
                         lipColor = if (selected) ClayMintLip else ClayCardLip,
                         textColor = ClayCocoa,
                         height = 48.dp,
+                        contentPadding = PaddingValues(horizontal = 6.dp, vertical = 12.dp),
                         modifier = Modifier
                             .weight(1f)
                             .testTag("session_size_$count")
@@ -1090,7 +1098,9 @@ internal fun FamilyPrintAndCoPlayCard(
                 subtitle = "Lembar latihan khusus $childName, sertifikat penghargaan, dan kartu obrolan keluarga"
             )
             Row(
-                modifier = Modifier.fillMaxWidth(),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .height(IntrinsicSize.Min),
                 horizontalArrangement = Arrangement.spacedBy(10.dp)
             ) {
                 ClayGlassButton(
@@ -1100,9 +1110,10 @@ internal fun FamilyPrintAndCoPlayCard(
                     lipColor = ClaySkyTintLip,
                     textColor = ClayCocoa,
                     leadingIcon = Icons.Rounded.Print,
-                    contentPadding = PaddingValues(horizontal = 10.dp, vertical = 10.dp),
+                    contentPadding = PaddingValues(horizontal = 8.dp, vertical = 10.dp),
                     modifier = Modifier
                         .weight(1f)
+                        .fillMaxHeight()
                         .testTag("parent_print_worksheet_btn")
                 )
                 ClayGlassButton(
@@ -1112,9 +1123,10 @@ internal fun FamilyPrintAndCoPlayCard(
                     lipColor = ClaySunnyTintLip,
                     textColor = ClayCocoa,
                     leadingIcon = Icons.Rounded.EmojiEvents,
-                    contentPadding = PaddingValues(horizontal = 10.dp, vertical = 10.dp),
+                    contentPadding = PaddingValues(horizontal = 8.dp, vertical = 10.dp),
                     modifier = Modifier
                         .weight(1f)
+                        .fillMaxHeight()
                         .testTag("parent_print_certificate_btn")
                 )
             }
@@ -1207,9 +1219,7 @@ internal fun UpcomingTopicsCard(
                                 Text(
                                     text = item.topic.title,
                                     style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
-                                    color = ClayCocoa,
-                                    maxLines = 1,
-                                    overflow = TextOverflow.Ellipsis
+                                    color = ClayCocoa
                                 )
                             }
                             val isPinned = item.topic.id in pinnedTopicIds
@@ -1555,9 +1565,7 @@ internal fun CloudSyncAccountCard(
                         Text(
                             text = "Data tersimpan di perangkat ini",
                             style = MaterialTheme.typography.labelSmall,
-                            color = InkMuted,
-                            maxLines = 1,
-                            overflow = TextOverflow.Ellipsis
+                            color = InkMuted
                         )
                     }
                     ClayGlassPill(
@@ -1899,9 +1907,7 @@ private fun SettingsActionRow(
             Text(
                 text = subtitle,
                 style = MaterialTheme.typography.labelSmall,
-                color = InkMuted,
-                maxLines = 1,
-                overflow = TextOverflow.Ellipsis
+                color = InkMuted
             )
         }
         Icon(

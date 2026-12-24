@@ -7,6 +7,7 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -52,7 +53,6 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.example.R
 import com.example.data.SchoolType
@@ -260,7 +260,8 @@ private fun WelcomeHeroCard(
                     lipColor = ClayMintTintLip,
                     textColor = ClayCocoa,
                     icon = Icons.Rounded.AutoAwesome,
-                    iconTint = ClayMintGreen
+                    iconTint = ClayMintGreen,
+                    maxLines = 2
                 )
             }
 
@@ -319,7 +320,7 @@ private fun GradeGrid(
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .then(if (large) Modifier.weight(1f) else Modifier),
+                    .then(if (large) Modifier.weight(1f) else Modifier.height(IntrinsicSize.Min)),
                 horizontalArrangement = Arrangement.spacedBy(gap)
             ) {
                 rowItems.forEach { option ->
@@ -333,7 +334,7 @@ private fun GradeGrid(
                         onClick = { onSelectKelas(option.kelas) },
                         modifier = Modifier
                             .weight(1f)
-                            .then(if (large) Modifier.fillMaxHeight() else Modifier)
+                            .fillMaxHeight()
                             .testTag("grade_tile_${option.kelas}")
                     ) {
                         Column(
@@ -372,9 +373,7 @@ private fun GradeGrid(
                                     else -> MaterialTheme.typography.bodyMedium
                                 },
                                 color = ClayCocoa.copy(alpha = 0.80f),
-                                textAlign = TextAlign.Center,
-                                maxLines = if (large) 3 else 2,
-                                overflow = TextOverflow.Ellipsis
+                                textAlign = TextAlign.Center
                             )
                         }
                     }

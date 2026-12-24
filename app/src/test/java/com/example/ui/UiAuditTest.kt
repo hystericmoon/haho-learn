@@ -9,9 +9,10 @@ import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.semantics.SemanticsNode
 import androidx.compose.ui.semantics.SemanticsProperties
 import androidx.compose.ui.semantics.getOrNull
-import androidx.compose.ui.test.SemanticsNodeInteraction
+import androidx.compose.ui.test.isRoot
 import androidx.compose.ui.test.junit4.createEmptyComposeRule
-import androidx.compose.ui.test.onRoot
+import androidx.compose.ui.test.onNodeWithTag
+import androidx.compose.ui.test.performClick
 import androidx.compose.ui.text.TextLayoutResult
 import androidx.test.core.app.ActivityScenario
 import androidx.test.core.app.ApplicationProvider
@@ -218,7 +219,7 @@ class UiAuditTest(
     }
 
     private fun scrollToEnd() {
-        val root = composeRule.onRoot().fetchSemanticsNode()
+        val root = composeRule.onAllNodes(isRoot()).fetchSemanticsNodes().first()
         fun find(n: SemanticsNode): SemanticsNode? {
             val range = n.config.getOrNull(SemanticsProperties.VerticalScrollAxisRange)
             if (range != null && n.config.contains(SemanticsActions.ScrollBy) && range.maxValue() > 0f) return n
@@ -233,11 +234,17 @@ class UiAuditTest(
     }
 
     private fun capture(label: String) {
-        val node: SemanticsNodeInteraction = composeRule.onRoot()
         val bmp = drawRoot()
         val png = File(devDir, "$label.png")
         png.outputStream().use { bmp.compress(android.graphics.Bitmap.CompressFormat.PNG, 100, it) }
-        val findings = analyse(node.fetchSemanticsNode())
+        // An open dialog is a second root: check every root.
+        val roots = composeRule.onAllNodes(isRoot()).fetchSemanticsNodes()
+        val unmerged = composeRule.onAllNodes(isRoot(), useUnmergedTree = true).fetchSemanticsNodes()
+        val findings = JSONArray()
+        roots.zip(unmerged).forEach { (merged, raw) ->
+            val a = analyse(merged, raw)
+            for (i in 0 until a.length()) findings.put(a.get(i))
+        }
         report.put(JSONObject().put("device", device).put("step", label).put("png", png.absolutePath)
             .put("size", "${bmp.width}x${bmp.height}").put("findings", findings))
     }
@@ -254,7 +261,7 @@ class UiAuditTest(
         return bmp!!
     }
 
-    private fun analyse(root: SemanticsNode): JSONArray {
+    private fun analyse(root: SemanticsNode, unmergedRoot: SemanticsNode): JSONArray {
         val out = JSONArray()
         val seen = HashSet<String>()
         fun add(type: String, label: String, detail: String) {
@@ -293,6 +300,17 @@ class UiAuditTest(
             if (!empty && !hs && (b.left < -1f || b.right > rootW + 1f)) {
                 add("offscreen", lbl.ifEmpty { "(node)" }, "x=%.0f..%.0fdp, root width %.0fdp".format(b.left / density, b.right / density, rootW / density))
             }
+            n.children.forEach { walk(it, hs) }
+        }
+        walk(root, false)
+        // Unmerged: a clickable card's merged node only exposes the layout of its first Text.
+        fun walkText(n: SemanticsNode) {
+            val c = n.config
+            val b = n.boundsInRoot
+            val lbl = label(n)
+            val empty = b.width <= 0f || b.height <= 0f
+            val wDp = b.width / density
+            val hDp = b.height / density
             val results = ArrayList<TextLayoutResult>()
             c.getOrNull(SemanticsActions.GetTextLayoutResult)?.action?.invoke(results)
             if (!empty) results.firstOrNull()?.let { r ->
@@ -304,9 +322,9 @@ class UiAuditTest(
                     add("text_clipped", lbl, (if (ellipsized) "ellipsized " else "") + (if (overW) "overW(${contentW}>${r.size.width}) " else "") + (if (overH) "overH(${r.multiParagraph.height}>${r.size.height}) " else "") + "lines=${r.lineCount} box=%.0fx%.0fdp".format(wDp, hDp))
                 }
             }
-            n.children.forEach { walk(it, hs) }
+            n.children.forEach { walkText(it) }
         }
-        walk(root, false)
+        walkText(unmergedRoot)
         return out
     }
 
@@ -455,6 +473,58 @@ class UiAuditTest(
                 check(waitFor { home.screen == AppScreen.PRACTICE && practice.currentItem != null }) { "practice k5 not started" }
             }
         } else skip("practice-kelas5", "no kelas-5 drill topic")
+
+        // Appended last so earlier step numbers stay stable.
+        if (home.screen != AppScreen.HOME) exitToHome()
+        vm.selectKelas(1)
+        waitFor { home.screen == AppScreen.HOME && home.selectedKelas == 1 && home.curriculum?.fase == "A" }
+
+        step("scenario-answered", scrolled = true) {
+            check(openSubject(SubjectKey.PANCASILA)) { "pancasila not loaded" }
+            start(topicsOf("scenario").first())
+            check(waitFor(8000) { home.screen == AppScreen.SCENARIO && vm.scenarioState.value.currentStep != null }) { "scenario not started" }
+            vm.selectScenarioChoice(vm.scenarioState.value.currentStep!!.choices.first())
+        }
+        exitToHome()
+
+        step("flashcards-flipped", scrolled = true) {
+            vm.openFlashcards()
+            check(waitFor { home.screen == AppScreen.FLASHCARDS }) { "flashcards not shown" }
+            composeRule.onNodeWithTag("flashcard_flip_btn").performClick()
+        }
+        exitToHome()
+
+        step("adventure-map", scrolled = true) {
+            vm.selectHomeRoom("today", viewingMap = true)
+            check(waitFor { home.viewingAdventureMap && home.adventureChapters.isNotEmpty() }) { "map not ready" }
+        }
+        vm.selectHomeRoom("today")
+
+        listOf(
+            Triple("tracing", AppScreen.TRACING, vm::openTracing),
+            Triple("speaking", AppScreen.SPEAKING, vm::openSpeaking),
+            Triple("scrapbook", AppScreen.SCRAPBOOK, vm::openScrapbook),
+            Triple("coplay", AppScreen.COPLAY, vm::openCoPlay),
+            Triple("mengaji", AppScreen.MENGAJI, vm::openMengaji)
+        ).forEach { (name, screen, open) ->
+            step(name, scrolled = true) {
+                open()
+                check(waitFor { home.screen == screen }) { "$name not shown, screen=${home.screen}" }
+            }
+            exitToHome()
+        }
+
+        vm.openParentArea()
+        waitFor { home.screen == AppScreen.PARENT_PIN_GATE }
+        "1234".forEach { c -> vm.appendParentPinDigit(c.toString()) }
+        waitFor(10000) { home.screen == AppScreen.PARENT_DASHBOARD }
+        listOf("ringkasan", "kurikulum", "pengaturan").forEachIndexed { tab, name ->
+            step("parent-$name", scrolled = true) {
+                check(home.screen == AppScreen.PARENT_DASHBOARD) { "dashboard not shown, screen=${home.screen}" }
+                vm.selectParentTab(tab)
+            }
+        }
+        exitToHome()
     }
 
     private fun runTopicStep(name: String, subject: SubjectKey, type: String, screen: AppScreen) {

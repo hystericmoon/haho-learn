@@ -327,9 +327,7 @@ fun CoPlayScreen(
                     Text(
                         text = "Bersama $childName · Kartu ${idx + 1}/${cards.size}",
                         style = MaterialTheme.typography.labelMedium,
-                        color = InkMuted,
-                        maxLines = 1,
-                        overflow = TextOverflow.Ellipsis
+                        color = InkMuted
                     )
                 }
                 if (com.example.audio.IndonesianTtsSpeaker.VOICE_ENABLED) {

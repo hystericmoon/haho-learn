@@ -55,6 +55,7 @@ import com.example.R
 import com.example.data.FlashcardDeck
 import com.example.data.FlashcardItem
 import com.example.ui.components.ClayGlassButton
+import com.example.ui.components.ClayGlassButtonPair
 import com.example.ui.components.ClayGlassCard
 import com.example.ui.components.ClayGlassPill
 import com.example.ui.components.ClayGlassProgressBar
@@ -153,7 +154,7 @@ fun FlashcardScreen(
                         textColor = ClayCocoa,
                         leadingIcon = Icons.Rounded.Replay,
                         height = btnHeight,
-                        contentPadding = PaddingValues(horizontal = if (compact) 8.dp else 16.dp, vertical = 8.dp),
+                        contentPadding = PaddingValues(8.dp),
                         modifier = Modifier
                             .weight(1f)
                             .testTag("flashcard_retry_btn")
@@ -174,7 +175,7 @@ fun FlashcardScreen(
                         textColor = ClayCocoa,
                         leadingIcon = Icons.Rounded.Check,
                         height = btnHeight,
-                        contentPadding = PaddingValues(horizontal = if (compact) 8.dp else 16.dp, vertical = 8.dp),
+                        contentPadding = PaddingValues(8.dp),
                         modifier = Modifier
                             .weight(1f)
                             .testTag("flashcard_mastered_btn")
@@ -479,37 +480,38 @@ fun FlashcardScreen(
                                     color = ClayCocoa.copy(alpha = 0.82f),
                                     textAlign = TextAlign.Center
                                 )
-                                Row(
-                                    modifier = Modifier.fillMaxWidth(),
-                                    horizontalArrangement = Arrangement.spacedBy(12.dp)
-                                ) {
-                                    ClayGlassButton(
-                                        text = "Ulangi Paket",
-                                        onClick = {
-                                            queue.clear()
-                                            queue.addAll(deck.cards)
-                                            masteredCount = 0
-                                            isFlipped = false
-                                            notifiedMastered = false
-                                        },
-                                        fillColor = ClaySunnyTint,
-                                        lipColor = ClaySunnyTintLip,
-                                        textColor = ClayCocoa,
-                                        leadingIcon = Icons.Rounded.Refresh,
-                                        height = if (phoneLandscape) 48.dp else 54.dp,
-                                        modifier = Modifier.weight(1f)
-                                    )
-                                    ClayGlassButton(
-                                        text = "Kembali ke Beranda",
-                                        onClick = onExit,
-                                        fillColor = ClayCocoa,
-                                        lipColor = ClayCocoaLip,
-                                        textColor = SurfaceWhite,
-                                        leadingIcon = Icons.Rounded.Home,
-                                        height = if (phoneLandscape) 48.dp else 54.dp,
-                                        modifier = Modifier.weight(1f)
-                                    )
-                                }
+                                ClayGlassButtonPair(
+                                    first = { slot ->
+                                        ClayGlassButton(
+                                            text = "Ulangi Paket",
+                                            onClick = {
+                                                queue.clear()
+                                                queue.addAll(deck.cards)
+                                                masteredCount = 0
+                                                isFlipped = false
+                                                notifiedMastered = false
+                                            },
+                                            fillColor = ClaySunnyTint,
+                                            lipColor = ClaySunnyTintLip,
+                                            textColor = ClayCocoa,
+                                            leadingIcon = Icons.Rounded.Refresh,
+                                            height = if (phoneLandscape) 48.dp else 54.dp,
+                                            modifier = slot
+                                        )
+                                    },
+                                    second = { slot ->
+                                        ClayGlassButton(
+                                            text = "Kembali ke Beranda",
+                                            onClick = onExit,
+                                            fillColor = ClayCocoa,
+                                            lipColor = ClayCocoaLip,
+                                            textColor = SurfaceWhite,
+                                            leadingIcon = Icons.Rounded.Home,
+                                            height = if (phoneLandscape) 48.dp else 54.dp,
+                                            modifier = slot
+                                        )
+                                    }
+                                )
                             }
                         }
                     }
