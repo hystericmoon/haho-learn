@@ -1,0 +1,22 @@
+[0,0,1080,2338] tag=speaking_practice_screen
+[42,32,126,126] tag=speaking_back
+[76,66,58,58] cd=Kembali ke Studio
+[194,44,276,65] Eja & Rekam
+[843,55,195,43] Kalimat 1/5
+[194,120,844,26] cd=Capaian 20 persen
+[141,240,306,53] Ucap & Rekam
+[548,203,477,126] tag=switch_to_phonics_tab
+[643,240,288,53] Eja Suku Kata
+[89,424,309,53] Bahasa Inggris
+[508,424,379,53] Membaca Nyaring
+[414,649,252,43] Bahasa Inggris
+[95,736,890,159] May I borrow your ruler, please?
+[95,921,890,130] Bolehkah saya meminjam penggarismu?
+[263,1143,690,43] Gunakan nada sopan pada kata 'please'.
+[42,1360,485,147] tag=speaking_listen_btn
+[248,1401,152,53] Dengar
+[553,1360,485,147] tag=speaking_record_btn
+[764,1401,143,53] Rekam
+[42,1539,996,43] 1) Dengarkan contoh dulu, lalu 2) rekam suaramu sendiri!
+[42,2159,996,147] tag=speaking_next_btn
+[329,2200,501,53] Sudah Ucapkan & Lanjut

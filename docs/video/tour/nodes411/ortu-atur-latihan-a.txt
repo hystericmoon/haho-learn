@@ -1,0 +1,47 @@
+[42,32,126,126] tag=parent_dashboard_back
+[76,66,58,58] cd=Kembali ke layar anak
+[200,41,361,65] Area Orang Tua
+[200,106,316,43] Kelas 3 SD · Fase B
+[701,32,337,126] tag=parent_header_child_pill
+[743,74,23,43] A
+[807,69,136,53] Aisyah
+[959,72,47,47] cd=Ganti profil anak
+[53,201,318,126] tag=parent_tab_progress
+[124,243,176,43] Ringkasan
+[382,201,317,126] tag=parent_tab_topics
+[456,243,169,43] Kurikulum
+[710,201,317,126] tag=parent_tab_updates
+[769,243,199,43] Pengaturan
+[42,437,403,53] Pengaturan Latihan
+[42,495,797,43] Tentukan banyak soal pada setiap sesi pelajaran
+[42,580,996,407] tag=parent_session_size_card
+[84,627,422,53] Jumlah Soal per Sesi
+[84,685,912,93] Atur banyak soal saat anak membuka satu topik latihan (bawaan: 15 soal)
+[84,804,286,130] tag=session_size_10
+[159,836,137,53] 10 soal
+[396,804,287,130] tag=session_size_15
+[472,836,135,53] 15 soal
+[709,804,287,130] tag=session_size_20
+[780,836,145,53] 20 soal
+[42,1029,996,407] tag=parent_sfx_toggle_card
+[84,1076,383,53] Efek Suara Tombol
+[84,1134,912,93] Suara empuk saat mengetuk tombol, kartu, dan stiker (otomatis pelan saat suara guru berbicara)
+[84,1253,443,130] tag=sfx_toggle_on
+[246,1285,119,53] Nyala
+[553,1253,443,130] tag=sfx_toggle_off
+[731,1285,87,53] Mati
+[42,1483,495,53] Profil Anak & Keamanan
+[42,1541,635,43] Kelola kelas, profil kakak-adik, dan PIN
+[42,1637,996,164] tag=parent_switch_child_button
+[211,1677,310,46] Kelola Profil Anak
+[211,1723,484,39] Aisyah aktif · 1 profil tersimpan
+[42,1804,996,164] tag=parent_change_grade_button
+[211,1844,334,46] Ubah Kelas Belajar
+[211,1890,423,39] Saat ini Kelas 3 SD (Fase B)
+[42,1971,996,164] tag=parent_change_pin_button
+[211,2011,353,46] Ubah PIN Orang Tua
+[211,2057,685,39] Kunci 4 angka untuk melindungi pengaturan
+[42,2138,996,163] tag=parent_reset_profile_button
+[211,2178,388,46] Atur Ulang Profil Anak
+[211,2224,705,39] Mulai ulang capaian, bintang, dan stiker Aisyah
+ELLIPSIZED [211,2224,705,39] Mulai ulang capaian, bintang, dan stiker Aisyah

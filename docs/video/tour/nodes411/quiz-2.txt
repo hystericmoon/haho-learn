@@ -1,0 +1,37 @@
+[37,32,126,126] tag=practice_back_button
+[71,66,58,58] cd=Kembali
+[476,32,126,126] tag=practice_audio_button
+[510,66,58,58] cd=Putar suara soal
+[623,32,126,126] tag=practice_learn_first_button
+[657,66,58,58] cd=Buka kartu belajar dulu
+[770,32,126,126] tag=practice_scratchpad_button
+[804,66,58,58] cd=Buka kertas coret-coret
+[917,32,126,126] tag=practice_hint_button
+[951,66,58,58] cd=Buka petunjuk
+[37,179,1006,53] tag=practice_header_title | Mengenal Pecahan
+[37,248,95,95] tag=practice_prev_question_button
+[56,267,58,58] cd=Lihat soal sebelumnya
+[153,277,755,37] tag=practice_progress_bar | cd=Capaian 20 persen
+[929,269,114,53] tag=practice_progress_counter | 3 / 15
+[122,441,233,43] Pilih Jawaban
+[836,444,154,43] Tingkat 1
+[132,571,816,89] cd=Pita pecahan 2 per 5
+[90,729,900,200] Lihat gambar pita. Pecahan yang menyatakan bagian berwarna adalah ...
+[37,1040,1006,182] tag=mcq_option_0
+[113,1098,27,53] A
+[206,1092,689,65] 2/5
+[37,1254,1006,172] tag=mcq_option_1
+[113,1312,28,53] B
+[206,1306,795,65] 1/5
+[37,1458,1006,172] tag=mcq_option_2
+[114,1516,26,53] C
+[206,1510,795,65] 4/5
+[37,1662,1006,172] tag=mcq_option_3
+[112,1720,30,53] D
+[206,1714,795,65] 3/5
+[37,1879,1006,427] tag=feedback_sheet
+[90,1931,131,131] cd=Perahu Komo bersinar
+[322,1921,263,53] Hebat sekali!
+[253,1979,737,93] Pita dibagi 5 sama besar, 2 bagian berwarna, jadi 2/5.
+[90,2104,900,147] tag=feedback_continue_button
+[476,2145,129,53] Lanjut

@@ -1,0 +1,22 @@
+[37,37,126,126] tag=scenario_back_button
+[71,71,58,58] cd=Kembali
+[673,76,191,43] Tanpa Skor
+[917,37,126,126] tag=scenario_audio_button
+[951,71,58,58] cd=Dengarkan cerita
+[37,184,1006,53] tag=scenario_header_title | Kerja Sama Menjaga Kebersihan Lingkungan RT
+[37,257,807,32] cd=Capaian 25 persen
+[865,253,178,39] tag=scenario_progress_counter | Adegan 1/4
+[84,329,912,458] Minggu pagi yang cerah, warga RT 03 berkumpul di taman kecil dekat pos kamling untuk kerja bakti. Ada keluarga yang berasal dari suku Jawa, Bali, Batak, dan Bugis. Pak RT mengajak anak-anak Kelas 3 ikut membantu sesuai kemampuan, seperti menyapu daun kering, merapikan pot bunga, dan mengumpulkan botol plastik.
+[79,926,922,191] Bagaimana sikapmu saat memulai pembagian tugas bersama teman-teman di RT?
+[37,1202,1006,925] tag=scenario_reflection_card
+[84,1249,168,168] cd=Sahabat Komo menemani renungan
+[371,1277,593,43] Sila ke-4: Musyawarah untuk Mufakat
+ELLIPSIZED [371,1277,593,43] Sila ke-4: Musyawarah untuk Mufakat
+[284,1349,362,53] Apa yang terjadi?
+[84,1449,912,272] Semua anak tersenyum setuju. Aisyah dan Ketut menyapu daun, sementara Dimas dan Nabila mengambil kantong sampah.
+[121,1790,838,232] Renungan Komo: Membagi tugas lewat musyawarah membuat anak-anak bekerja dengan gembira tanpa ada yang merasa terbebani.
+[37,2164,490,137] tag=scenario_try_other
+[169,2200,305,53] Lihat Pilihan Lain
+ELLIPSIZED [169,2200,305,53] Lihat Pilihan Lain
+[553,2164,490,137] tag=scenario_next_button
+[627,2200,263,53] Lanjut Cerita

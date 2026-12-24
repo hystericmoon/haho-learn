@@ -1,0 +1,20 @@
+[0,0,1080,2338] tag=flashcard_screen
+[42,37,126,126] tag=flashcard_back
+[76,71,58,58] cd=Kembali ke Beranda
+[194,46,330,65] Kartu Hafalan
+[690,52,196,53] 0/8 hafal
+[194,122,692,32] cd=Capaian 0 persen
+[912,37,126,126] tag=flashcard_speak
+[946,71,58,58] cd=Dengarkan isi kartu
+[42,195,282,43] Pilih Paket Kartu
+[47,260,590,126] tag=flashcard_deck_fc_math_b
+[89,291,506,53] Hafalan Perkalian Cepat
+[663,260,375,126] tag=flashcard_deck_fc_eng_b
+[705,291,333,53] Kegiatan Harian & Waktu
+[42,868,996,811] tag=flashcard_card
+[345,1051,390,43] Perkalian inti Kelas 3–4
+[410,1154,261,95] 6 × 7 = ?
+[389,1291,302,53] Perkalian 6 & 7
+[251,1451,658,49] Ketuk kartu untuk melihat jawaban
+[42,2149,996,152] tag=flashcard_flip_btn
+[467,2193,225,53] Balik Kartu

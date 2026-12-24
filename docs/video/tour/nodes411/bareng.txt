@@ -1,0 +1,22 @@
+[0,0,1080,2338] tag=coplay_screen
+[42,32,126,126] tag=coplay_back
+[76,66,58,58] cd=Kembali ke Studio
+[194,41,343,65] Belajar Bareng
+[194,106,466,43] Bersama Aisyah · Kartu 1/11
+[946,66,58,58] cd=Bacakan pertanyaan diskusi
+[89,232,264,53] Semua Topik
+[463,232,316,53] Tadabbur Alam
+[889,232,149,53] Adab & Keluarga
+[121,430,258,43] Tadabbur Alam
+[89,504,697,134] Mengapa Ada Siang dan Malam?
+[131,712,431,43] Tanyakan kepada Aisyah:
+[131,766,818,191] Menurutmu, apa yang terjadi jika tidak pernah ada malam hari di bumi?
+[42,1102,996,266] tag=coplay_mini_action_card
+[84,1193,74,74] cd=Tandai misi selesai
+[184,1144,785,53] Misi Kecil Bersama (Ketuk jika selesai)
+[184,1205,812,110] Malam ini, intip langit bersama dari jendela lalu ucapkan Subhanallah.
+[158,1437,754,53] Panduan Orang Tua
+[938,1432,63,63] cd=Buka panduan
+[87,2204,58,58] cd=Kartu sebelumnya
+[215,2159,823,147] tag=coplay_next_btn
+[492,2200,349,53] Kartu Berikutnya

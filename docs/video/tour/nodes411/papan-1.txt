@@ -1,0 +1,29 @@
+[0,0,1080,2338] tag=scrapbook_screen
+[42,32,126,126] tag=scrapbook_back
+[76,66,58,58] cd=Kembali ke Karyaku
+[189,63,374,65] Papan Stiker
+[671,71,41,43] 56
+[799,66,58,58] cd=Hapus stiker terakhir
+[946,66,58,58] cd=Bersihkan semua stiker
+[42,184,996,88] 12/12 stiker terbuka · Pilih latar & stiker, lalu ketuk gambar!
+[47,309,240,130] tag=scrapbook_scene_kebun
+[100,341,134,53] Sawah
+[308,309,235,130] tag=scrapbook_scene_pantai
+[361,341,129,53] Pantai
+[564,309,216,130] tag=scrapbook_scene_perpus
+[617,341,110,53] Kelas
+[801,309,218,130] tag=scrapbook_scene_masjid
+[854,341,112,53] Pulau
+[42,476,996,1528] tag=scrapbook_canvas | cd=Papan stiker Nusantara. Ketuk gambar untuk menempel stiker.
+[68,2056,248,224] tag=stamp_perahu_origami
+[132,2077,121,121] cd=Perahu Pinisi
+[94,2209,196,39] Perahu Pinisi
+[337,2056,265,221] tag=stamp_pesawat_kertas
+[409,2077,121,121] cd=Pohon Kelapa
+[363,2209,213,39] Pohon Kelapa
+[623,2056,221,221] tag=stamp_pena_ilmu
+[665,2077,121,121] cd=Pena Ilmu
+[649,2209,153,39] Pena Ilmu
+[865,2056,173,221] tag=stamp_bintang_geometri
+[929,2077,109,121] cd=Lentera Ilmu
+[891,2209,147,39] Lentera Ilmu

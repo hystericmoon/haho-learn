@@ -1,0 +1,5 @@
+{"scenes":[
+{"id":"logo","set":"beach","light":"day","len":4.5,"cap":"Belajar seru setiap hari","ui":[{"t":0,"img":"pembuka"}],"taps":[{"t":3.8,"x":540,"y":1546}],"pops":[{"id":"boat","t":0.8,"from":[540,1250],"spin":8}],"sfx":[]},
+{"id":"kelas","set":"beach","light":"day","len":4.5,"cap":"Pilih kelasmu, 1–6","ui":[{"t":0,"img":"kelas-0","slide":0.4},{"t":2.0,"img":"kelas-3"}],"taps":[{"t":2.0,"x":290,"y":1740}],"pops":[],"sfx":[]},
+{"id":"quiz","set":"learn","light":"day","len":7,"cap":"Jawab, langsung tahu","ui":[{"t":0,"img":"quiz-0"},{"t":2,"img":"quiz-1"},{"t":3.4,"img":"quiz-2","fade":0.2}],"taps":[{"t":2,"x":540,"y":1412},{"t":3.4,"x":540,"y":2220}],"pops":[],"sfx":[{"t":3.4,"name":"correct","gain":1}]}
+]}

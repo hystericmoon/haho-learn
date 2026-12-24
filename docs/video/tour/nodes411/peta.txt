@@ -1,0 +1,48 @@
+[37,26,364,126] tag=profile_switcher_pill
+[169,62,185,46] Aisyah · K3
+[734,55,63,63] cd=Total bintang
+[813,64,41,46] 56
+[917,26,126,126] tag=open_parent_area_button
+[951,56,58,58] cd=Area Orang Tua
+[37,204,126,126] tag=subject_detail_back
+[71,238,58,58] cd=Kembali ke daftar pelajaran
+[315,241,405,53] Peta Misi Nusantara
+[42,351,996,1769] tag=adventure_map_list
+[42,367,996,219] tag=adventure_active_quest_card
+[84,415,604,53] Peta Misi Kelas 3
+[741,417,223,43] 21/45 Selesai
+[84,504,912,32] cd=Capaian 46 persen
+[42,634,996,301] tag=adventure_chapter_0
+[111,686,679,111] Bab 1 • Serambi Ilmu & Kebun Buah
+[111,802,679,81] Ucapkan Bismillah! Mulai perjalanan menuntut ilmu dengan semangat dan adab mulia.
+ELLIPSIZED [111,802,679,81] Ucapkan Bismillah! Mulai perjalanan menuntut ilmu dengan semangat dan adab mulia.
+[848,761,89,43] 10/12
+[42,961,996,496] tag=adventure_stop_1
+[85,1027,74,74] cd=Selesai
+[306,1022,203,43] Matematika
+[274,1104,249,39] Beranda Rumah
+[274,1164,722,111] Nilai Tempat & Penjumlahan Bersusun
+[274,1296,722,81] Tuntas! Ketuk untuk berlatih lagi dengan soal baru.
+[42,1457,996,438] tag=adventure_stop_2
+[85,1523,74,74] cd=Selesai
+[306,1518,203,43] B. Indonesia
+[274,1600,231,39] Kebun Mangga
+[274,1660,614,53] Pagi Ramai di Pasar Kampung
+[274,1734,722,81] Tuntas! Ketuk untuk berlatih lagi dengan soal baru.
+[42,1895,996,225] tag=adventure_stop_3
+[85,1961,74,74] cd=Selesai
+[306,1956,74,43] IPAS
+[274,2038,237,39] Serambi Masjid
+[274,2098,659,22] Bagian Tumbuhan & Fotosintesis
+[22,2142,252,177] tag=schoolbag_nav_today
+[102,2160,91,91] cd=Hari Ini
+[92,2260,113,40] Hari Ini
+[287,2145,245,172] tag=schoolbag_nav_subjects
+[365,2163,89,89] cd=Pelajaran
+[336,2260,148,39] Pelajaran
+[548,2145,245,172] tag=schoolbag_nav_studio
+[626,2163,89,89] cd=Studio
+[621,2260,100,39] Studio
+[809,2145,245,172] tag=schoolbag_nav_mystuff
+[887,2163,89,89] cd=Karyaku
+[867,2260,130,39] Karyaku

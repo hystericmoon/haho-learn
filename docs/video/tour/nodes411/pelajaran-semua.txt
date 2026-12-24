@@ -1,0 +1,54 @@
+[37,26,366,126] tag=profile_switcher_pill
+[169,62,187,46] Aisyah · K4
+[734,55,63,63] cd=Total bintang
+[813,64,41,46] 56
+[917,26,126,126] tag=open_parent_area_button
+[951,56,58,58] cd=Area Orang Tua
+[37,220,1006,1863] tag=room_subjects
+[37,220,230,68] Pelajaran
+[37,293,283,43] Pilih pelajaranmu
+[653,254,358,43] Kelas 4 · 10 Pelajaran
+[37,373,487,418] tag=subject_tab_matematika
+[159,625,244,53] Matematika
+[74,706,340,26] cd=Capaian 0 persen
+[430,699,57,39] 0/8
+[556,373,487,418] tag=subject_tab_bindonesia
+[677,625,245,53] B. Indonesia
+[593,706,340,26] cd=Capaian 0 persen
+[949,699,57,39] 0/6
+[37,823,487,418] tag=subject_tab_ipas
+[237,1075,88,53] IPAS
+[74,1156,340,26] cd=Capaian 0 persen
+[430,1149,57,39] 0/7
+[556,823,487,418] tag=subject_tab_pancasila
+[704,1075,191,53] Pancasila
+[593,1156,340,26] cd=Capaian 0 persen
+[949,1149,57,39] 0/6
+[37,1273,487,418] tag=subject_tab_seni
+[179,1525,203,53] Seni Rupa
+[74,1606,340,26] cd=Capaian 0 persen
+[430,1599,57,39] 0/6
+[556,1273,487,418] tag=subject_tab_binggris
+[705,1525,189,53] B. Inggris
+[593,1606,340,26] cd=Capaian 0 persen
+[949,1599,57,39] 0/7
+[37,1723,487,360] tag=subject_tab_pai
+[249,1975,63,53] PAI
+[74,2056,340,26] cd=Capaian 0 persen
+[430,2049,57,34] 0/7
+[556,1723,487,360] tag=subject_tab_barab
+[670,1975,260,53] Bahasa Arab
+[593,2056,339,26] cd=Capaian 0 persen
+[948,2049,58,34] 0/2
+[26,2145,245,172] tag=schoolbag_nav_today
+[104,2163,89,89] cd=Hari Ini
+[94,2260,110,39] Hari Ini
+[283,2142,252,177] tag=schoolbag_nav_subjects
+[363,2160,91,91] cd=Pelajaran
+[333,2260,152,40] Pelajaran
+[548,2145,245,172] tag=schoolbag_nav_studio
+[626,2163,89,89] cd=Studio
+[621,2260,100,39] Studio
+[809,2145,245,172] tag=schoolbag_nav_mystuff
+[887,2163,89,89] cd=Karyaku
+[867,2260,130,39] Karyaku
