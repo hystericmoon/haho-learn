@@ -61,6 +61,8 @@ dialog h2{font-size:34px;padding-right:52px}
 .steps svg{width:100%;height:auto;margin-bottom:8px}
 .cta{width:100%}
 .note{margin:14px 0 0;text-align:center;font-size:15px}
+.legal{margin:4px 0 0;text-align:center;font-size:15px}
+.legal a{display:inline-flex;align-items:center;justify-content:center;min-height:48px;min-width:48px;padding:0 14px;border-radius:99px;text-underline-offset:4px;text-decoration-thickness:2px}
 .scan{display:none;align-items:center;gap:24px;margin-top:20px}
 #qr{flex:0 0 200px}#qr svg{width:100%;height:auto}
 .scan p{margin:0 0 6px;font-size:20px}

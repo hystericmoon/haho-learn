@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Kebijakan Privasi – Haho Learn</title>
+<meta name="description" content="Penjelasan sederhana tentang data yang disimpan dan digunakan oleh aplikasi dan situs web Haho Learn.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#8fd6ee">
+<link rel="canonical" href="{{SITE}}privasi.html">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="preload" href="{{FONT}}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{STYLE}}">
+</head>
+<body>
+<a class="skip" href="#isi">Langsung ke isi</a>
+
+<header class="top">
+  <nav class="bar" aria-label="Utama">
+    <a class="g back" href="./">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+      <span>Haho Learn</span>
+    </a>
+    <a class="cta" href="https://github.com/hystericmoon/haho-learn/releases/latest/download/haho-learn-latest.apk">Unduh</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <article class="card">
+    <div class="hero">
+      <img src="img/icon.png" alt="" width="72" height="72">
+      <div>
+        <h1 id="isi" tabindex="-1">Kebijakan Privasi</h1>
+        <p class="lead">Haho Learn (oleh <strong>Haho Studios</strong>) dibuat agar anak SD bisa belajar dengan tenang. Tidak ada iklan, tidak ada pelacak, dan bisa dipakai tanpa akun.</p>
+      </div>
+    </div>
+
+    <ul class="facts" role="list">
+      <li>
+        <svg aria-hidden="true" width="32" height="32" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 3l12 5v9c0 8-5 13-12 16C11 30 6 25 6 17V8zM12 17l5 5 8-9"/></svg>
+        <span>Tanpa iklan &amp; pelacak</span>
+      </li>
+      <li>
+        <svg aria-hidden="true" width="32" height="32" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17L18 5l13 12M9 15v15h18V15M15 30v-8h6v8"/></svg>
+        <span>Tidak wajib akun</span>
+      </li>
+      <li>
+        <svg aria-hidden="true" width="32" height="32" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 14a19 19 0 0126 0M11 20a11 11 0 0114 0M18 27h.01M6 5l24 26"/></svg>
+        <span>Bisa tanpa internet</span>
+      </li>
+      <li>
+        <svg aria-hidden="true" width="32" height="32" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="16" width="22" height="14" rx="4"/><path d="M12 16v-4a6 6 0 0112 0v4"/></svg>
+        <span>Data tidak dijual</span>
+      </li>
+    </ul>
+
+    <section>
+      <h2>1. Masuk dengan Google (opsional)</h2>
+      <p>Anak dapat memakai seluruh pelajaran tanpa masuk akun. Jika orang tua memilih masuk dengan akun Google, aplikasi memakai layanan <strong>Google Firebase Authentication</strong> untuk mengenali akun orang tua.</p>
+      <ul>
+        <li>Aplikasi membaca ID akun, nama tampilan, dan alamat email Google untuk ditampilkan di Area Orang Tua serta menyambungkan cadangan belajar.</li>
+        <li>Alamat email tidak disimpan ke database progres belajar.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. Cadangan Cloud (hanya jika masuk akun)</h2>
+      <p>Jika orang tua masuk dengan Google, progres belajar disinkronkan lewat <strong>Google Cloud Firestore</strong> agar bisa dipakai di lebih dari satu perangkat:</p>
+      <ul>
+        <li><strong>Pengaturan orang tua:</strong> ID akun, nama tampilan, izin pelajaran Agama Islam, dan profil anak yang sedang aktif.</li>
+        <li><strong>Profil anak:</strong> nama atau panggilan, kelas (1–6), warna profil, jenis sekolah, pilihan pelajaran tambahan (Bahasa Arab atau Bahasa Jepang), jumlah bintang, dan jumlah stiker.</li>
+        <li><strong>Progres belajar:</strong> nilai terbaik tiap topik, jumlah latihan, bintang, stiker, dan jadwal ulang belajar.</li>
+      </ul>
+      <p>Aturan keamanan database memastikan data hanya bisa dibaca dan diubah oleh akun Google pemiliknya. Aplikasi juga memakai <strong>Firebase App Check (reCAPTCHA)</strong> untuk menjaga layanan dari penyalahgunaan.</p>
+    </section>
+
+    <section>
+      <h2>3. Data yang tetap di perangkat</h2>
+      <p>Data berikut hanya disimpan di tablet atau ponsel dan tidak dikirim ke server kami:</p>
+      <ul>
+        <li>PIN orang tua (disimpan dalam bentuk acak, tidak dikirim ke cloud).</li>
+        <li>Gambar karya Seni dan catatan refleksi anak, papan stiker, progres Mengaji dan Puzzle Juz 30, daftar soal yang perlu diulang, serta pengaturan suara.</li>
+        <li>Laporan mingguan, lembar latihan, dan sertifikat dibuat langsung di perangkat tanpa internet. Berkas tersebut hanya keluar jika orang tua sendiri menekan tombol <strong>Bagikan</strong> atau <strong>Cetak</strong>.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Suara dan mikrofon</h2>
+      <ul>
+        <li><strong>Rekam suara (Mengaji dan Latihan Bicara):</strong> memakai izin mikrofon hanya saat tombol rekam ditekan. Rekaman disimpan sementara di perangkat, tidak pernah dikirim ke internet, dan terhapus otomatis saat keluar dari halaman.</li>
+        <li><strong>Latihan Eja dan Lafal:</strong> memakai pengenalan suara bawaan Android. Pada sebagian perangkat, Android dapat memproses suara lewat layanan suara Google sesuai pengaturan perangkat. Fitur ini opsional; anak tetap bisa menekan tombol <em>Sudah Ucapkan</em> tanpa mikrofon.</li>
+        <li><strong>Suara guru di pelajaran:</strong> diunduh sebagai paket suara dari GitHub lalu diputar di perangkat tanpa internet.</li>
+        <li><strong>Bacaan Qari di Puzzle Juz 30:</strong> diunduh sekali lewat sambungan aman (HTTPS) dari <strong>EveryAyah</strong>, lalu disimpan di perangkat agar bisa diputar tanpa internet.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>5. Cek pembaruan aplikasi dan materi</h2>
+      <p>Saat perangkat tersambung internet, aplikasi dapat mengecek apakah ada versi atau materi terbaru dari <strong>GitHub</strong>. Fitur cek otomatis ini bisa dimatikan kapan saja di Area Orang Tua. Aplikasi tidak mengirim nama anak, progres, atau data akun saat mengecek pembaruan.</p>
+    </section>
+
+    <section>
+      <h2>6. Situs web Haho Learn</h2>
+      <p>Situs <strong>haho-learn.vercel.app</strong> tidak memakai kuki (cookie), tidak menyimpan data di peramban, tidak memasang iklan atau alat pelacak, dan tidak memuat skrip atau huruf dari situs luar.</p>
+      <p>Situs ini dihosting di <strong>Vercel</strong>. Seperti layanan web pada umumnya, server Vercel dapat mencatat log akses teknis sementara (seperti alamat IP dan jenis peramban) untuk keamanan dan pengiriman halaman. Tombol Unduh mengarah ke halaman rilis resmi di <strong>GitHub</strong>.</p>
+    </section>
+
+    <section>
+      <h2>7. Menghapus data dan kontrol orang tua</h2>
+      <ul>
+        <li>Orang tua dapat menghapus profil anak atau mengatur ulang progres belajar langsung di <strong>Area Orang Tua</strong> di aplikasi. Jika sedang masuk akun Google, data anak tersebut di cloud ikut terhapus.</li>
+        <li>Untuk menghapus data lokal sepenuhnya, hapus data aplikasi lewat pengaturan Android atau copot pemasangan aplikasi.</li>
+        <li>Untuk meminta penghapusan penuh akun dan seluruh data cloud, silakan kirim email ke alamat di bawah ini.</li>
+      </ul>
+    </section>
+
+    <section class="contact">
+      <h2>8. Kontak pengelola</h2>
+      <p>Ada pertanyaan tentang privasi anak atau ingin menghapus data cloud? Hubungi <strong>Haho Studios</strong> langsung lewat email:</p>
+      <a class="mail" href="mailto:hosnirachmani@gmail.com">hosnirachmani@gmail.com</a>
+      <p class="meta">Dikelola oleh Haho Studios · Terakhir diperbarui: 24 Desember 2026 · Versi aplikasi {{VERSION}}. Jika kebijakan ini berubah, halaman ini akan diperbarui.</p>
+    </section>
+  </article>
+</main>
+
+<footer class="foot">
+  <a class="backlink" href="./">Kembali ke beranda Haho Learn</a>
+</footer>
+</body>
+</html>

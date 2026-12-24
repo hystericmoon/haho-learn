@@ -35,14 +35,41 @@ async function world() {
 }
 async function phone() {
   const b = await open({width: 390, height: 780, userAgent: TABLET, hasTouch: true}), {page: p} = b; await b.run(3);
-  await p.tap('#info'); check('parents sheet opens', await p.isVisible('#parents')); await p.tap('#get2'); check('it leads to the download', await p.isVisible('#how .cta') && !await p.isVisible('#parents'));
+  await p.tap('#info'); check('parents sheet opens', await p.isVisible('#parents'));
+  const pLink = await p.evaluate(() => { const a = document.querySelector('#parents .legal a'); const r = a?.getBoundingClientRect(); return a ? {href: a.getAttribute('href'), h: r.height, w: r.width} : null; });
+  check('parents sheet links to privacy policy (>=48px)', pLink?.href === 'privasi.html' && pLink.h >= 48 && pLink.w >= 48, JSON.stringify(pLink));
+  await p.tap('#get2'); check('it leads to the download', await p.isVisible('#how .cta') && !await p.isVisible('#parents'));
+  const hLink = await p.evaluate(() => { const a = document.querySelector('#how .legal a'); const r = a?.getBoundingClientRect(); return a ? {href: a.getAttribute('href'), h: r.height, w: r.width} : null; });
+  check('install sheet links to privacy policy (>=48px)', hLink?.href === 'privasi.html' && hLink.h >= 48 && hLink.w >= 48, JSON.stringify(hLink));
   check('download points at the latest release', await p.getAttribute('#how .cta', 'href') === 'https://github.com/hystericmoon/haho-learn/releases/latest/download/haho-learn-latest.apk'); await p.tap('#how .x');
   for (const w of [320, 390, 768]) { await p.setViewportSize({width: w, height: 780}); const out = await p.evaluate(() => [...document.querySelectorAll('header button,header a,#act button')].filter(e => { const r = e.getBoundingClientRect(); return r.width && (r.left < 0 || r.right > innerWidth || r.width < 44 || r.height < 44); }).map(e => e.id)); check(`buttons fit and are big enough at ${w}`, !out.length, out); }
   clean('phone', b); await b.close();
+}
+async function privacy() {
+  const b = await open({width: 390, height: 780, userAgent: TABLET, hasTouch: true, query: 'privasi.html', still: false}), {page: p} = b;
+  const info = await p.evaluate(() => ({
+    h1: document.querySelectorAll('h1').length,
+    landmarks: !!document.querySelector('header') && !!document.querySelector('nav') && !!document.querySelector('main') && !!document.querySelector('footer'),
+    hasApk: /\bapk\b/i.test(document.body.innerText),
+    hasEmail: !!document.querySelector('a[href="mailto:hosnirachmani@gmail.com"]'),
+    hasMaker: document.body.innerText.includes('Haho Studios'),
+  }));
+  check('privacy page structure and copy', info.h1 === 1 && info.landmarks && !info.hasApk && info.hasEmail && info.hasMaker, JSON.stringify(info));
+  await p.keyboard.press('Tab');
+  check('keyboard Tab reaches skip link first', await p.evaluate(() => document.activeElement?.classList.contains('skip')));
+  for (const w of [320, 390, 1280]) {
+    await p.setViewportSize({width: w, height: 800});
+    const res = await p.evaluate(() => {
+      const bad = [...document.querySelectorAll('a:not(.skip),button')].filter(e => { const r = e.getBoundingClientRect(); return r.width < 48 || r.height < 48 || r.left < 0 || r.right > innerWidth; }).map(e => e.textContent.trim());
+      return {overflow: document.documentElement.scrollWidth > innerWidth, bad};
+    });
+    check(`privacy page fits with >=48px targets at ${w}`, !res.overflow && !res.bad.length, JSON.stringify(res));
+  }
+  clean('privacy', b); await b.close();
 }
 async function desktop() { const b = await open({width: 1100, height: 700, userAgent: 'Mozilla/5.0 (Macintosh) Chrome/140', query: '?test#video'}), {page: p} = b; await p.evaluate(() => { __skip = 1; __haho.seek(27); __skip = 0; }); check('the video plays to the end', (await b.page.evaluate(() => __haho.state.ft)) >= 27); await p.evaluate(() => __haho.setMode('sail')); await p.click('#get'); check('computers get a QR code', await p.isVisible('#qr svg') && !await p.isVisible('.cta')); clean('desktop', b); await b.close(); }
 async function live() { const b = await open({width: 480, height: 320, userAgent: TABLET, still: false}), {page: p} = b; await p.waitForSelector('body.ready'); await p.click('#next'); await p.waitForTimeout(6000); check('runs on its own', await p.evaluate(() => __haho.state.born)); clean('live', b); await b.close(); }
 async function no3d() { const b = await open({width: 390, height: 780, userAgent: TABLET, query: '', args: ['--disable-3d-apis']}), {page: p} = b; await p.waitForSelector('body.flat'); check('without 3D: picture and download still work', await p.isVisible('#flat') && !await p.isVisible('#act')); await p.click('#get'); check('without 3D: sheet opens', await p.isVisible('#how .cta')); clean('without 3D', b); await b.close(); }
 
-await Promise.all([world(), phone(), desktop(), live(), no3d()]);
+await Promise.all([world(), phone(), privacy(), desktop(), live(), no3d()]);
 console.log(failed ? `${failed} failed` : 'All good'); process.exit(failed ? 1 : 0);
