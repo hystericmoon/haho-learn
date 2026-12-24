@@ -23,6 +23,9 @@ The sea is drawn live by the player (swell, sun glints, waterline); no rendered 
 4. Export: `node export.mjs ../film.resolved.json ../film.mp4 --workers 1`. The whole film is slow (about 1.2 s per frame, 7,548 frames), so run several `--from`/`--to` ranges at once, each into its own file, and only redo the scenes that changed. Delete `*.mp4.parts` if pictures changed.
 5. `python motion.py <parts>` lists sudden jumps. `python sound.py film.resolved.json tour.wav`, then `bash join.sh` joins picture and sound under 100 MB.
 6. Check: no eyes or faces, captions readable, no jargon or web addresses. `bash save.sh <repo>` copies the work back here (pictures as small WebP).
+7. `bash final_check.sh <video>` checks size, sound level, black frames and joins; `bash sheet.sh out.png <parts>` makes a picture sheet to look at.
+
+**Redo only a few seconds:** the 4 s picture parts are not kept in the repo. Export just the changed range (`--from`/`--to`, whole multiples of 4 s) and put it between the untouched pieces cut from `haho-learn-tour.mp4`, then join with the sound again.
 
 ## Known problems
 - `k_istiqlal` uses the Baiturrahman sticker on purpose: the app's own `st_istiqlal.webp` has a chipped dome, and several `st_*.webp` have scraps of white outline. `set.py` cleans these for the film; the app files are untouched.

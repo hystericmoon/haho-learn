@@ -3,7 +3,7 @@
 Last updated: 2026-12-24
 
 ## Next up
-1. **Watch the vertical walkthrough video**, `docs/video/haho-learn-tour.mp4` (2 min 6 s, 23 scenes, effects only), with sound on. Changes: [docs/video/tour/README.md](video/tour/README.md).
+1. **Watch the vertical walkthrough video**, `docs/video/haho-learn-tour.mp4` (2 min 6 s, 23 scenes, effects only), with sound on. Changes: [docs/video/tour/README.md](video/tour/README.md). It is finished but **not merged yet**: [PR 7](https://github.com/hystericmoon/haho-learn/pull/7) waits for the owner's yes. After watching: note the moments to change (like "0:46"), or merge.
 2. **Website is live: https://haho-learn.vercel.app** (auto-deploys from `main`). Open it with `?fps` on the old tablet and in Safari; neither is tested yet. If the tablet is under 60 FPS, build a lighter sea.
 3. Finish full Android developer registration (not the 50-device one) before sharing widely. *(Privacy policy page is live at https://haho-learn.vercel.app/privasi.)*
 4. *(Physical device)* Test **`v1.25 (build 27)`** + **`voice-pack` v14** on a real tablet: Juz 30 Stage Picker full-screen dim, `78. An-Naba` crisp digits, empty-star contrast across pastel cards, Japanese `Belajar Dulu` examples, `Cuaca dan Alam` audio, Qaidah single letters, and `Kelas 1–2` vs `Semua` voice picker.

@@ -4,7 +4,7 @@ v=$1; ls -la $v
 (ffmpeg -nostdin -hide_banner -i $v -vn -af ebur128=peak=true -f null - 2>&1 | grep -E "^ +(I|Peak):") &
 (ffmpeg -nostdin -hide_banner -i $v -an -vf scale=135:-1,blackdetect=d=0.01:pix_th=0.08 -f null - 2>&1 | grep black_start || echo "no black frames") &
 wait
-../bl/v/bin/python - $v <<'P'
+python - $v <<'P'
 import subprocess,sys,numpy as np
 r=subprocess.run(['ffmpeg','-v','error','-i',sys.argv[1],'-vf','scale=135:240','-pix_fmt','gray','-f','rawvideo','-'],capture_output=True).stdout
 a=np.frombuffer(r,np.uint8).reshape(-1,240,135).astype(np.int16); d=np.abs(np.diff(a,axis=0)).mean((1,2)); j=d-np.maximum(np.roll(d,1),np.roll(d,-1))
