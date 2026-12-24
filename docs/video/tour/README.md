@@ -2,7 +2,6 @@
 
 The result is [`../haho-learn-tour.mp4`](../haho-learn-tour.mp4): vertical 9:16, 1080×1920, 60 fps, 2 min 6 s, effects only (no music). A phone on a realistic beach plays the real app screens, and things pop out of the screen ("App comes alive"). 23 scenes, parents' area included.
 
-*(The video file is still being exported; it is added in the next commit.)*
 
 ## How it is made
 | Step | File | Result |
