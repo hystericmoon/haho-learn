@@ -1,11 +1,12 @@
+# Tests only. Vercel builds and hosts the site from main (see vercel.json).
 name: Website
 
 on:
   push:
     branches: [ main ]
-    paths: [ 'website/**', 'manifest.json', '.github/workflows/website.yml' ]
+    paths: [ 'website/**', 'manifest.json', 'vercel.json', '.github/workflows/website.yml' ]
   pull_request:
-    paths: [ 'website/**', '.github/workflows/website.yml' ]
+    paths: [ 'website/**', 'vercel.json', '.github/workflows/website.yml' ]
   workflow_dispatch:
 
 permissions:
@@ -32,22 +33,3 @@ jobs:
       - run: npm run build
       - run: npm test
         timeout-minutes: 5
-      - if: github.event_name != 'pull_request'
-        uses: actions/upload-pages-artifact@v4
-        with:
-          path: website/dist
-
-  # Needs Settings > Pages > Source set to "GitHub Actions" once.
-  publish:
-    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
-    needs: build
-    runs-on: ubuntu-latest
-    permissions:
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-      url: ${{ steps.pages.outputs.page_url }}
-    steps:
-      - id: pages
-        uses: actions/deploy-pages@v4

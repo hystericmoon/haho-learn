@@ -3,7 +3,9 @@ import {build} from 'esbuild';
 import {cp, readFile, rm, writeFile} from 'node:fs/promises';
 
 process.chdir(import.meta.dirname);
-const site = (process.env.SITE_URL || 'https://hystericmoon.github.io/haho-learn/').replace(/\/*$/, '/');
+// Vercel supplies the live address; it is needed for the picture shown when the link is shared
+const host = process.env.VERCEL_PROJECT_PRODUCTION_URL;
+const site = (process.env.SITE_URL || (host ? `https://${host}` : 'http://localhost:8080')).replace(/\/*$/, '/');
 const {latest_version_name: version} = JSON.parse(await readFile('../manifest.json', 'utf8'));
 
 await rm('dist', {recursive: true, force: true});
