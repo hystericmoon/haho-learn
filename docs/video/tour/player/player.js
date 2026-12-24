@@ -303,18 +303,22 @@ async function screen(i, T) {
   return true;
 }
 const SCREEN_V = `uniform mat4 phone; out vec2 local; out vec3 world; void main(){ local=position.xz; vec4 w=phone*vec4(position,1.); world=w.xyz; gl_Position=projectionMatrix*viewMatrix*w; }`;
-const SCREEN_F = `uniform sampler2D map,dA,dB; uniform mat4 vA,vB; uniform vec2 thA,thB; uniform float wB,hasA,hasB,bias; uniform vec4 sh[8]; uniform float sha[8];
+const SCREEN_F = `uniform sampler2D map,dA,dB,mA,mB,cA,cB; uniform mat4 vA,vB; uniform vec2 thA,thB; uniform float wB,hasA,hasB,bias; uniform vec4 sh[8]; uniform float sha[8];
 in vec2 local; in vec3 world; out vec4 col;
-float vis(sampler2D d, mat4 v, vec2 th){ vec3 p=(v*vec4(world,1.)).xyz; float z=-p.z; vec2 n=p.xy/(z*th); vec2 uv=vec2(n.x*.5+.5,.5-n.y*.5);
-  if(any(lessThan(uv,vec2(0.)))||any(greaterThan(uv,vec2(1.)))) return 1.; vec2 s=vec2(162.,288.); return smoothstep(z-.9,z-.5,texture(d,(uv*(s-1.)+.5)/s).r); }
+// what stands in front of the glass: depth says roughly where; near an outline the drawn plate decides by colour, because the unlit glass is nearly black
+float vis(sampler2D d, sampler2D m, mat4 v, vec2 th){ vec3 p=(v*vec4(world,1.)).xyz; float z=-p.z; vec2 n=p.xy/(z*th); vec2 uv=vec2(n.x*.5+.5,.5-n.y*.5);
+  if(any(lessThan(uv,vec2(0.)))||any(greaterThan(uv,vec2(1.)))) return 1.; vec2 s=vec2(162.,288.), c=(uv*(s-1.)+.5)/s; float lo=1e9, hi=0.;
+  for(int y=-2;y<=2;y++) for(int x=-2;x<=2;x++){ float q=texture(d,c+vec2(x,y)*2.2/s).r; lo=min(lo,q); hi=max(hi,q); }
+  if(lo>z-.5) return 1.; if(hi<z-.9) return 0.; vec3 k=texelFetch(m,ivec2(gl_FragCoord.xy),0).rgb; return 1.-smoothstep(.13,.30,max(k.r,max(k.g,k.b))); }
 void main(){
   vec2 half_=vec2(${SW / 2},${SH / 2}); vec2 q=abs(local)-half_+.84; float sd=length(max(q,0.))+min(max(q.x,q.y),0.)-.84;
   float a=clamp(.5-sd/max(fwidth(sd),1e-5),0.,1.); if(a<=0.) discard;
   vec2 uv=vec2(local.x/${SW}+.5,.5-local.y/${SH}); vec3 c=texture(map,uv,bias).rgb;
   vec2 px=uv*vec2(1080.,2340.);
   for(int i=0;i<8;i++){ if(sha[i]<=0.) continue; vec2 e=(px-sh[i].xy)/sh[i].zw; c*=1.-sha[i]*(1.-smoothstep(0.,1.5,length(e))); }
-  float va=hasA>0.?vis(dA,vA,thA):1., vb=hasB>0.?vis(dB,vB,thB):va; if(hasA<=0.) va=vb;
-  col=vec4(c*a*mix(va,vb,wB),a); }`;
+  float va=hasA>0.?vis(dA,mA,vA,thA):1., vb=hasB>0.?vis(dB,mB,vB,thB):va; if(hasA<=0.) va=vb;
+  float w=wB; if(hasA>0.&&hasB>0.){ ivec2 p=ivec2(gl_FragCoord.xy); float x=max(1.-wB,.02)*texelFetch(cA,p,0).r, y=max(wB,.02)*texelFetch(cB,p,0).r; if(x+y>0.) w=y/(x+y); } // same shares as the plates
+  col=vec4(c*a*mix(va,vb,w),a); }`;
 
 /* ---------- pop-outs ---------- */
 const QUAD_V = `out vec2 v; void main(){ v=uv; gl_Position=projectionMatrix*viewMatrix*modelMatrix*vec4(position,1.); }`;
@@ -426,8 +430,8 @@ async function draw(i, T, target) {
     r.setRenderTarget(target); r.render(S.mix, S.ortho);
   }
   if (shown) {
-    const u = S.screen.material.uniforms; u.phone.value = phone; u.wB.value = wb;
-    const set = (p, d, v, th, has) => { u[has].value = p ? 1 : 0; u[d].value = p ? p.raw : null; if (p) { u[v].value.compose(p.cam.p, p.cam.q, new THREE.Vector3(1, 1, 1)).invert(); u[th].value.set(lens(p.cam.fov) * FW / FH, lens(p.cam.fov)); } };
+    const u = S.screen.material.uniforms; u.phone.value = phone; u.wB.value = wb; u.mA.value = targets.a.textures[0]; u.cA.value = targets.a.textures[1]; u.mB.value = targets.b.textures[0]; u.cB.value = targets.b.textures[1];
+    const set = (p, d, v, th, has) => { u[has].value = p ? 1 : 0; u[d].value = p ? p.raw : null;  if (p) { u[v].value.compose(p.cam.p, p.cam.q, new THREE.Vector3(1, 1, 1)).invert(); u[th].value.set(lens(p.cam.fov) * FW / FH, lens(p.cam.fov)); } };
     set(pa, 'dA', 'vA', 'thA', 'hasA'); set(pb, 'dB', 'vB', 'thB', 'hasB');
     for (let n = 0; n < 8; n++) { const s = po.shadows[n]; u.sha.value[n] = s ? s.a : 0; if (s) u.sh.value[n].copy(s.v); }
     // additive over the plate's black glass; with no plate at all the screen has to cover what is behind it
@@ -480,7 +484,7 @@ window.__init = async (json, scenes, scale) => {
   const tmps = [canvas2d(UW, UH), canvas2d(UW, UH), canvas2d(UW, UH)]; let next = 0;
   const geo = new THREE.BufferGeometry(), hw = SW / 2 + .05, hh = SH / 2 + .05;
   geo.setAttribute('position', new THREE.Float32BufferAttribute([-hw, -.46, -hh, hw, -.46, -hh, hw, -.46, hh, -hw, -.46, hh], 3)); geo.setIndex([0, 1, 2, 0, 2, 3]);
-  const screenMesh = new THREE.Mesh(geo, shader(SCREEN_V, SCREEN_F, {map: {value: screenTex}, phone: {value: null}, dA: {value: null}, dB: {value: null}, vA: {value: new THREE.Matrix4()}, vB: {value: new THREE.Matrix4()}, thA: {value: new THREE.Vector2()}, thB: {value: new THREE.Vector2()}, wB: {value: 0}, hasA: {value: 0}, hasB: {value: 0}, bias: {value: -.6},
+  const screenMesh = new THREE.Mesh(geo, shader(SCREEN_V, SCREEN_F, {map: {value: screenTex}, phone: {value: null}, dA: {value: null}, dB: {value: null}, mA: {value: null}, mB: {value: null}, cA: {value: null}, cB: {value: null}, vA: {value: new THREE.Matrix4()}, vB: {value: new THREE.Matrix4()}, thA: {value: new THREE.Vector2()}, thB: {value: new THREE.Vector2()}, wB: {value: 0}, hasA: {value: 0}, hasB: {value: 0}, bias: {value: -.6},
     sh: {value: Array.from({length: 8}, () => new THREE.Vector4())}, sha: {value: new Array(8).fill(0)}}, {...o, transparent: true, blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneFactor}));
   screenMesh.frustumCulled = false;
   // unit quad with v = 0 at the top (pictures are not flipped on upload)
