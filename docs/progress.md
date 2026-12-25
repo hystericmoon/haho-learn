@@ -8,9 +8,9 @@ Last updated: 2026-12-25
 3. *(Physical device)* Test **`v1.26 (build 28)`** + **`voice-pack` v14** on a real tablet, and the full button labels on a narrow phone: Juz 30 Stage Picker full-screen dim, `78. An-Naba` crisp digits, empty-star contrast across pastel cards, Japanese `Belajar Dulu` examples, `Cuaca dan Alam` audio, Qaidah single letters, and `Kelas 1–2` vs `Semua` voice picker.
 4. *(Optional QA)* Listen to `build/voice/higgs_v12/listen_41_short_mengaji.html` (`41/41`, `0` duration outliers) and `build/voice/higgs_v14/listen_v14_sample.html` (`12/120` spot-check).
 5. *(Optional housekeeping)* Decide whether to delete or keep the 8 old Dec 20–21 shootout/comparison scripts left untracked in `scripts/voice/`.
-6. *(Needs owner's yes)* Merge and release the banner + sticker fixes (branch `claude/trusting-maxwell-t2vr8w`): bump to v1.27 (build 29) first.
+6. *(Physical device)* Check **v1.27 (build 29)**: update banner no longer covers the Home headline; stickers have clean edges.
 7. *(Promotion)* Post the Instagram carousel (`docs/promo/carousel/`) and the LinkedIn PDF (`docs/promo/linkedin/`); captions are in `docs/promo/captions.md`. Do item 2 before promoting widely.
-8. *(Needs owner's choice)* Reward mini games: plan and playable sketch at https://claude.ai/artifact/Afov3BAF9cAe13KAGycnpZ. Owner wants more traditional Indonesian games. Recommended order: Susun Batik (block puzzle with batik tiles), Congklak, then Layangan after a speed test on the old tablet. Nothing is built in the app yet.
+8. *(Owner, in Google AI Studio)* Build the Susun Batik mini game as a **new** Android app: images first (`docs/prompts/susun-batik/IMAGES.md`), then `PROMPT.md`. Download the ZIP and hand it to Claude Code, which merges package `com.example.games.susunbatik` and adds the play tickets, Studio entry and parent switch. Plan: https://claude.ai/artifact/Afov3BAF9cAe13KAGycnpZ. After it: Congklak, then Layangan.
 
 ## First prompt to type
 Use this in Antigravity or AI Studio:
