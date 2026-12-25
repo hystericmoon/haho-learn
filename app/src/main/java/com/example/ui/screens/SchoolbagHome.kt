@@ -2459,12 +2459,14 @@ internal fun StudioRoom(
     onOpenCongklak: () -> Unit = {},
     onOpenEngklek: () -> Unit = {},
     onOpenLayangan: () -> Unit = {},
+    onOpenDamdaman: () -> Unit = {},
     modifier: Modifier = Modifier,
     isPhoneLandscape: Boolean = false,
     susunBatik: SusunBatikPlayState = SusunBatikPlayState(),
     congklak: SusunBatikPlayState = SusunBatikPlayState(),
     engklek: SusunBatikPlayState = SusunBatikPlayState(),
-    layangan: SusunBatikPlayState = SusunBatikPlayState()
+    layangan: SusunBatikPlayState = SusunBatikPlayState(),
+    damdaman: SusunBatikPlayState = SusunBatikPlayState()
 ) {
     Box(
         modifier = modifier
@@ -2573,90 +2575,107 @@ internal fun StudioRoom(
                     }
                 }
 
-                // Mini-game tiles on their own clean row so the 4 existing tiles stay unchanged
-                val visibleGames = (if (susunBatik.enabled) 1 else 0) +
-                    (if (congklak.enabled) 1 else 0) +
-                    (if (engklek.enabled) 1 else 0) +
-                    (if (layangan.enabled) 1 else 0)
-                if (visibleGames > 0) {
+                // Mini-game tiles on clean 4-column rows matching the studio row above
+                val compactGameTiles = buildList<@Composable (Modifier) -> Unit> {
+                    if (susunBatik.enabled) add { mod ->
+                        ClayGlassEntrance(delayMillis = 200, modifier = mod) {
+                            StudioBigTile(
+                                title = "Susun Batik",
+                                description = "Susun ubin jadi kain",
+                                artworkRes = R.drawable.batik_tile_kawung,
+                                fillColor = Color(0xFFFFF1DC),
+                                lipColor = Color(0xFFE7CAA0),
+                                isWide = false,
+                                compact = true,
+                                roundedArtwork = true,
+                                badge = { PlayTicketBadge(susunBatik, tag = "susun_batik_badge") },
+                                tag = "open_susun_batik_cta",
+                                onClick = onOpenSusunBatik,
+                                modifier = Modifier.fillMaxWidth()
+                            )
+                        }
+                    }
+                    if (congklak.enabled) add { mod ->
+                        ClayGlassEntrance(delayMillis = 240, modifier = mod) {
+                            StudioBigTile(
+                                title = "Congklak",
+                                description = "Kumpulkan biji terbanyak",
+                                artworkRes = R.drawable.cgk_tile,
+                                fillColor = Color(0xFFF6E7D4),
+                                lipColor = Color(0xFFD8B894),
+                                isWide = false,
+                                compact = true,
+                                roundedArtwork = true,
+                                badge = { PlayTicketBadge(congklak, tag = "congklak_badge") },
+                                tag = "open_congklak_cta",
+                                onClick = onOpenCongklak,
+                                modifier = Modifier.fillMaxWidth()
+                            )
+                        }
+                    }
+                    if (engklek.enabled) add { mod ->
+                        ClayGlassEntrance(delayMillis = 280, modifier = mod) {
+                            StudioBigTile(
+                                title = "Engklek",
+                                description = "Lempar gaco, lalu lompat",
+                                artworkRes = R.drawable.egk_tile,
+                                fillColor = Color(0xFFF4E6D6),
+                                lipColor = Color(0xFFD4B598),
+                                isWide = false,
+                                compact = true,
+                                roundedArtwork = true,
+                                badge = { PlayTicketBadge(engklek, tag = "engklek_badge") },
+                                tag = "open_engklek_cta",
+                                onClick = onOpenEngklek,
+                                modifier = Modifier.fillMaxWidth()
+                            )
+                        }
+                    }
+                    if (layangan.enabled) add { mod ->
+                        ClayGlassEntrance(delayMillis = 320, modifier = mod) {
+                            StudioBigTile(
+                                title = "Layangan",
+                                description = "Tarik benang, naik ke awan",
+                                artworkRes = R.drawable.lyg_tile,
+                                fillColor = Color(0xFFE1F1FB),
+                                lipColor = Color(0xFFA8CBE0),
+                                isWide = false,
+                                compact = true,
+                                roundedArtwork = true,
+                                badge = { PlayTicketBadge(layangan, tag = "layangan_badge") },
+                                tag = "open_layangan_cta",
+                                onClick = onOpenLayangan,
+                                modifier = Modifier.fillMaxWidth()
+                            )
+                        }
+                    }
+                    if (damdaman.enabled) add { mod ->
+                        ClayGlassEntrance(delayMillis = 360, modifier = mod) {
+                            StudioBigTile(
+                                title = "Dam-daman",
+                                description = "Lompati bidak di papan kayu",
+                                artworkRes = R.drawable.dmd_tile,
+                                fillColor = Color(0xFFE9F0E6),
+                                lipColor = Color(0xFFB3C7AE),
+                                isWide = false,
+                                compact = true,
+                                roundedArtwork = true,
+                                badge = { PlayTicketBadge(damdaman, tag = "damdaman_badge") },
+                                tag = "open_damdaman_cta",
+                                onClick = onOpenDamdaman,
+                                modifier = Modifier.fillMaxWidth()
+                            )
+                        }
+                    }
+                }
+                compactGameTiles.chunked(4).forEach { rowTiles ->
                     Row(
                         modifier = Modifier.fillMaxWidth(),
                         horizontalArrangement = Arrangement.spacedBy(10.dp)
                     ) {
-                        if (susunBatik.enabled) {
-                            ClayGlassEntrance(delayMillis = 200, modifier = Modifier.weight(1f)) {
-                                StudioBigTile(
-                                    title = "Susun Batik",
-                                    description = "Susun ubin jadi kain",
-                                    artworkRes = R.drawable.batik_tile_kawung,
-                                    fillColor = Color(0xFFFFF1DC),
-                                    lipColor = Color(0xFFE7CAA0),
-                                    isWide = false,
-                                    compact = true,
-                                    roundedArtwork = true,
-                                    badge = { PlayTicketBadge(susunBatik, tag = "susun_batik_badge") },
-                                    tag = "open_susun_batik_cta",
-                                    onClick = onOpenSusunBatik,
-                                    modifier = Modifier.fillMaxWidth()
-                                )
-                            }
-                        }
-                        if (congklak.enabled) {
-                            ClayGlassEntrance(delayMillis = 240, modifier = Modifier.weight(1f)) {
-                                StudioBigTile(
-                                    title = "Congklak",
-                                    description = "Kumpulkan biji terbanyak",
-                                    artworkRes = R.drawable.cgk_tile,
-                                    fillColor = Color(0xFFF6E7D4),
-                                    lipColor = Color(0xFFD8B894),
-                                    isWide = false,
-                                    compact = true,
-                                    roundedArtwork = true,
-                                    badge = { PlayTicketBadge(congklak, tag = "congklak_badge") },
-                                    tag = "open_congklak_cta",
-                                    onClick = onOpenCongklak,
-                                    modifier = Modifier.fillMaxWidth()
-                                )
-                            }
-                        }
-                        if (engklek.enabled) {
-                            ClayGlassEntrance(delayMillis = 280, modifier = Modifier.weight(1f)) {
-                                StudioBigTile(
-                                    title = "Engklek",
-                                    description = "Lempar gaco, lalu lompat",
-                                    artworkRes = R.drawable.egk_tile,
-                                    fillColor = Color(0xFFF4E6D6),
-                                    lipColor = Color(0xFFD4B598),
-                                    isWide = false,
-                                    compact = true,
-                                    roundedArtwork = true,
-                                    badge = { PlayTicketBadge(engklek, tag = "engklek_badge") },
-                                    tag = "open_engklek_cta",
-                                    onClick = onOpenEngklek,
-                                    modifier = Modifier.fillMaxWidth()
-                                )
-                            }
-                        }
-                        if (layangan.enabled) {
-                            ClayGlassEntrance(delayMillis = 320, modifier = Modifier.weight(1f)) {
-                                StudioBigTile(
-                                    title = "Layangan",
-                                    description = "Tarik benang, naik ke awan",
-                                    artworkRes = R.drawable.lyg_tile,
-                                    fillColor = Color(0xFFE1F1FB),
-                                    lipColor = Color(0xFFA8CBE0),
-                                    isWide = false,
-                                    compact = true,
-                                    roundedArtwork = true,
-                                    badge = { PlayTicketBadge(layangan, tag = "layangan_badge") },
-                                    tag = "open_layangan_cta",
-                                    onClick = onOpenLayangan,
-                                    modifier = Modifier.fillMaxWidth()
-                                )
-                            }
-                        }
-                        if (visibleGames < 4) {
-                            Spacer(Modifier.weight((4 - visibleGames).toFloat()))
+                        rowTiles.forEach { render -> render(Modifier.weight(1f)) }
+                        if (rowTiles.size < 4) {
+                            Spacer(Modifier.weight((4 - rowTiles.size).toFloat()))
                         }
                     }
                 }
@@ -2790,6 +2809,23 @@ internal fun StudioRoom(
                                 badge = { PlayTicketBadge(layangan, tag = "layangan_badge") },
                                 tag = "open_layangan_cta",
                                 onClick = onOpenLayangan,
+                                modifier = Modifier.fillMaxWidth()
+                            )
+                        }
+                    }
+                    if (damdaman.enabled) add { mod ->
+                        ClayGlassEntrance(delayMillis = 400, modifier = mod) {
+                            StudioBigTile(
+                                title = "Dam-daman",
+                                description = "Lompati bidak di papan kayu",
+                                artworkRes = R.drawable.dmd_tile,
+                                fillColor = Color(0xFFE9F0E6),
+                                lipColor = Color(0xFFB3C7AE),
+                                isWide = isWide,
+                                roundedArtwork = true,
+                                badge = { PlayTicketBadge(damdaman, tag = "damdaman_badge") },
+                                tag = "open_damdaman_cta",
+                                onClick = onOpenDamdaman,
                                 modifier = Modifier.fillMaxWidth()
                             )
                         }

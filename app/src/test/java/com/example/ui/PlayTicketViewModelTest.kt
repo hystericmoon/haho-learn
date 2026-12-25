@@ -15,6 +15,9 @@ import com.example.data.model.CurriculumTopic
 import com.example.data.update.AppUpdateManager
 import com.example.games.congklak.CongklakEngine
 import com.example.games.congklak.CongklakSave
+import com.example.games.damdaman.DamdamanEngine
+import com.example.games.damdaman.DamdamanSave
+import com.example.games.damdaman.toJsonString
 import com.example.games.engklek.EngklekEngine
 import com.example.games.engklek.EngklekSave
 import com.example.games.engklek.TossOutcome
@@ -25,10 +28,12 @@ import com.example.games.susunbatik.BatikClothCatalog
 import com.example.games.susunbatik.SusunBatikEngine
 import com.example.games.susunbatik.SusunBatikSave
 import com.example.ui.screens.CONGKLAK_PREFS
+import com.example.ui.screens.DAMDAMAN_PREFS
 import com.example.ui.screens.ENGKLEK_PREFS
 import com.example.ui.screens.LAYANGAN_PREFS
 import com.example.ui.screens.SUSUN_BATIK_PREFS
 import com.example.ui.screens.congklakSaveKey
+import com.example.ui.screens.damdamanSaveKey
 import com.example.ui.screens.engklekSaveKey
 import com.example.ui.screens.layanganSaveKey
 import com.example.ui.screens.susunBatikSaveKey
@@ -56,6 +61,7 @@ class PlayTicketViewModelTest {
     private lateinit var congklakPrefs: SharedPreferences
     private lateinit var engklekPrefs: SharedPreferences
     private lateinit var layanganPrefs: SharedPreferences
+    private lateinit var damdamanPrefs: SharedPreferences
     private lateinit var repo: CurriculumRepository
     private lateinit var vm: HahoViewModel
 
@@ -79,6 +85,8 @@ class PlayTicketViewModelTest {
         engklekPrefs.edit().clear().commit()
         layanganPrefs = context.getSharedPreferences(LAYANGAN_PREFS, Context.MODE_PRIVATE)
         layanganPrefs.edit().clear().commit()
+        damdamanPrefs = context.getSharedPreferences(DAMDAMAN_PREFS, Context.MODE_PRIVATE)
+        damdamanPrefs.edit().clear().commit()
         repo = CurriculumRepository(context, HahoDatabase.getInstance(context).hahoDao())
         runBlocking(Dispatchers.IO) {
             repo.ensureDefaultChildProfile()
@@ -96,7 +104,8 @@ class PlayTicketViewModelTest {
             susunBatikPrefs = batik,
             congklakPrefs = congklakPrefs,
             engklekPrefs = engklekPrefs,
-            layanganPrefs = layanganPrefs
+            layanganPrefs = layanganPrefs,
+            damdamanPrefs = damdamanPrefs
         )
         waitFor("grade picker") { vm.homeState.value.screen == AppScreen.GRADE_PICKER }
         vm.selectKelas(1)
@@ -280,14 +289,16 @@ class PlayTicketViewModelTest {
         assertTrue(vm.scenarioState.value.earnedTicket)
         assertEquals(2, ticketState.tickets)
 
-        // Turning off all four stops earning tickets and preserves existing tickets.
+        // Turning off all five stops earning tickets and preserves existing tickets.
         vm.setCongklakEnabled(false)
         vm.setEngklekEnabled(false)
         vm.setLayanganEnabled(false)
+        vm.setDamdamanEnabled(false)
         vm.setSusunBatikDailyLimit(1)
         assertFalse(vm.homeState.value.congklak.enabled)
         assertFalse(vm.homeState.value.engklek.enabled)
         assertFalse(vm.homeState.value.layangan.enabled)
+        assertFalse(vm.homeState.value.damdaman.enabled)
         finishScenario(SubjectKey.PANCASILA, scenarios[2])
         assertFalse(vm.scenarioState.value.earnedTicket)
         assertEquals(2, ticketState.tickets)
@@ -295,6 +306,7 @@ class PlayTicketViewModelTest {
         vm.setCongklakEnabled(true)
         vm.setEngklekEnabled(true)
         vm.setLayanganEnabled(true)
+        vm.setDamdamanEnabled(true)
         assertEquals(2, ticketState.tickets)
         assertEquals(1, ticketState.dailyLimit)
     }
@@ -365,6 +377,30 @@ class PlayTicketViewModelTest {
         assertEquals(0, vm.homeState.value.layangan.tickets)
         assertTrue(vm.homeState.value.layangan.inProgress)
         assertEquals(SusunBatikGate.OPEN, vm.homeState.value.layangan.gate)
+    }
+
+    @Test
+    fun damdamanSharesTicketsAndOpensFreeWhenInProgress() {
+        val today = DailyMissionEngine.todayDateKey()
+        audio.edit().putString("play_tickets_$cloudKey", "2|$today|2|0|0").commit()
+        vm.openDamdaman()
+        vm.onDamdamanRoundStarted()
+        assertEquals(1, vm.homeState.value.damdaman.tickets)
+        assertEquals(1, vm.homeState.value.susunBatik.tickets)
+        assertEquals(1, vm.homeState.value.congklak.tickets)
+        assertEquals(1, vm.homeState.value.engklek.tickets)
+        assertEquals(1, vm.homeState.value.layangan.tickets)
+
+        val fresh = DamdamanEngine.createGame()
+        val moved = DamdamanEngine.applyMove(fresh, DamdamanEngine.legalMoves(fresh).first()).state
+        damdamanPrefs.edit().putString(
+            damdamanSaveKey(cloudKey),
+            DamdamanSave(activeGame = moved).toJsonString()
+        ).commit()
+        vm.onDamdamanRoundStarted()
+        assertEquals(0, vm.homeState.value.damdaman.tickets)
+        assertTrue(vm.homeState.value.damdaman.inProgress)
+        assertEquals(SusunBatikGate.OPEN, vm.homeState.value.damdaman.gate)
     }
 
     @Test

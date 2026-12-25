@@ -1050,9 +1050,12 @@ internal fun SusunBatikSettingsCard(
     engklekState: SusunBatikPlayState = SusunBatikPlayState(),
     onToggleEngklek: (Boolean) -> Unit = {},
     layanganState: SusunBatikPlayState = SusunBatikPlayState(),
-    onToggleLayangan: (Boolean) -> Unit = {}
+    onToggleLayangan: (Boolean) -> Unit = {},
+    damdamanState: SusunBatikPlayState = SusunBatikPlayState(),
+    onToggleDamdaman: (Boolean) -> Unit = {}
 ) {
-    val anyEnabled = state.enabled || congklakState.enabled || engklekState.enabled || layanganState.enabled
+    val anyEnabled = state.enabled || congklakState.enabled || engklekState.enabled ||
+        layanganState.enabled || damdamanState.enabled
     ClayGlassCard(
         fillColor = if (anyEnabled) ClayMintTint else ClayGlassWhite,
         lipColor = ClayCardLip,
@@ -1234,6 +1237,49 @@ internal fun SusunBatikSettingsCard(
                     modifier = Modifier
                         .testTag("toggle_layangan_switch")
                         .semantics { contentDescription = "Main Layangan" }
+                )
+            }
+            Row(
+                horizontalArrangement = Arrangement.spacedBy(10.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Image(
+                    painter = painterResource(id = R.drawable.dmd_tile),
+                    contentDescription = null,
+                    contentScale = ContentScale.Crop,
+                    modifier = Modifier
+                        .size(38.dp)
+                        .clip(RoundedCornerShape(10.dp))
+                )
+                Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                    Text(
+                        text = "Main Dam-daman",
+                        style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
+                        color = ClayCocoa
+                    )
+                    Text(
+                        text = if (damdamanState.enabled) {
+                            "Aktif · Muncul di Studio Belajar"
+                        } else {
+                            "Tidak aktif · Disembunyikan dari Studio Belajar"
+                        },
+                        style = MaterialTheme.typography.bodySmall,
+                        color = ClayCocoa
+                    )
+                }
+                Switch(
+                    checked = damdamanState.enabled,
+                    onCheckedChange = onToggleDamdaman,
+                    colors = SwitchDefaults.colors(
+                        checkedThumbColor = SurfaceWhite,
+                        checkedTrackColor = ForestTeal,
+                        uncheckedThumbColor = ClayCocoa,
+                        uncheckedTrackColor = ClayGlassWhite,
+                        uncheckedBorderColor = ClayCardLip
+                    ),
+                    modifier = Modifier
+                        .testTag("toggle_damdaman_switch")
+                        .semantics { contentDescription = "Main Dam-daman" }
                 )
             }
             Text(
