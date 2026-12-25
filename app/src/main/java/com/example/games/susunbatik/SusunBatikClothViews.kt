@@ -1,5 +1,6 @@
 package com.example.games.susunbatik
 
+import androidx.activity.compose.BackHandler
 import androidx.compose.animation.core.Animatable
 import androidx.compose.animation.core.Spring
 import androidx.compose.animation.core.spring
@@ -35,10 +36,8 @@ import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
-import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
-import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
@@ -83,7 +82,7 @@ internal fun BatikClothStrip(
     modifier: Modifier = Modifier,
     stripHeight: Dp = 46.dp
 ) {
-    val clothBitmap by produceState<ImageBitmap?>(initialValue = artCache.peekCloth(cloth.id), cloth.id) {
+    val clothBitmap by produceState<ImageBitmap?>(initialValue = artCache.peekCloth(cloth.id, 640), cloth.id) {
         value = artCache.getOrLoadCloth(cloth, maxEdgePx = 640)
     }
 
@@ -110,6 +109,7 @@ internal fun BatikClothStrip(
                 cornerRadius = 16.dp,
                 lipHeight = 4.dp
             )
+            .batikFocusRing(16.dp)
             .clickable(
                 interactionSource = remember { MutableInteractionSource() },
                 indication = null,
@@ -210,7 +210,7 @@ internal fun ClothFinishedScreen(
     onDone: () -> Unit,
     modifier: Modifier = Modifier
 ) {
-    val clothBitmap by produceState<ImageBitmap?>(initialValue = artCache.peekCloth(cloth.id), cloth.id) {
+    val clothBitmap by produceState<ImageBitmap?>(initialValue = artCache.peekCloth(cloth.id, 896), cloth.id) {
         value = artCache.getOrLoadCloth(cloth, maxEdgePx = 896)
     }
 
@@ -386,9 +386,16 @@ internal fun BatikCollectionScreen(
     reducedMotion: Boolean,
     onBack: () -> Unit,
     onPlayCloth: (BatikClothSpec) -> Unit,
+    inspectedClothId: String?,
+    onInspect: (String?) -> Unit,
+    /** Why "Main" is not offered for this cloth, or null when it is. */
+    playBlockedReason: (BatikClothSpec) -> String?,
     modifier: Modifier = Modifier
 ) {
-    var inspectedCloth by remember { mutableStateOf<BatikClothSpec?>(null) }
+    val inspectedCloth = BatikClothCatalog.byId(inspectedClothId)
+
+    // System Back closes the large cloth first.
+    BackHandler(enabled = inspectedCloth != null) { onInspect(null) }
 
     Box(modifier = modifier.fillMaxSize().testTag("susun_batik_collection_screen")) {
         Column(
@@ -405,7 +412,7 @@ internal fun BatikCollectionScreen(
             ) {
                 BatikRoundBackButton(
                     onClick = {
-                        if (inspectedCloth != null) inspectedCloth = null else onBack()
+                        if (inspectedCloth != null) onInspect(null) else onBack()
                     },
                     reducedMotion = reducedMotion,
                     modifier = Modifier.testTag("susun_batik_collection_back")
@@ -432,7 +439,7 @@ internal fun BatikCollectionScreen(
                             cloth = cloth,
                             finished = isFinished,
                             artCache = artCache,
-                            onClick = { inspectedCloth = cloth }
+                            onClick = { onInspect(cloth.id) }
                         )
                     }
                 }
@@ -447,11 +454,12 @@ internal fun BatikCollectionScreen(
                 finished = isFinished,
                 artCache = artCache,
                 reducedMotion = reducedMotion,
+                playBlockedReason = playBlockedReason(selected),
                 onPlay = {
-                    inspectedCloth = null
+                    onInspect(null)
                     onPlayCloth(selected)
                 },
-                onClose = { inspectedCloth = null }
+                onClose = { onInspect(null) }
             )
         }
     }
@@ -465,7 +473,7 @@ private fun CollectionClothCard(
     onClick: () -> Unit
 ) {
     val clothBitmap by produceState<ImageBitmap?>(
-        initialValue = if (finished) artCache.peekCloth(cloth.id) else null,
+        initialValue = if (finished) artCache.peekCloth(cloth.id, 440) else null,
         cloth.id,
         finished
     ) {
@@ -488,6 +496,7 @@ private fun CollectionClothCard(
                 cornerRadius = 20.dp,
                 lipHeight = 4.dp
             )
+            .batikFocusRing(20.dp)
             .clickable(
                 interactionSource = remember { MutableInteractionSource() },
                 indication = null,
@@ -528,11 +537,12 @@ private fun CollectionInspectOverlay(
     finished: Boolean,
     artCache: SusunBatikArtCache,
     reducedMotion: Boolean,
+    playBlockedReason: String?,
     onPlay: () -> Unit,
     onClose: () -> Unit
 ) {
     val clothBitmap by produceState<ImageBitmap?>(
-        initialValue = if (finished) artCache.peekCloth(cloth.id) else null,
+        initialValue = if (finished) artCache.peekCloth(cloth.id, 896) else null,
         cloth.id,
         finished
     ) {
@@ -594,19 +604,29 @@ private fun CollectionInspectOverlay(
                 color = SusunBatikPalette.MutedInk,
                 textAlign = TextAlign.Center
             )
+            if (playBlockedReason != null) {
+                Text(
+                    text = playBlockedReason,
+                    style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.Bold),
+                    color = SusunBatikPalette.Ink,
+                    textAlign = TextAlign.Center
+                )
+            }
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 horizontalArrangement = Arrangement.spacedBy(12.dp)
             ) {
-                BatikPillButton(
-                    text = SusunBatikStrings.BTN_PLAY,
-                    onClick = onPlay,
-                    primary = true,
-                    reducedMotion = reducedMotion,
-                    modifier = Modifier
-                        .weight(1f)
-                        .testTag("susun_batik_inspect_play_btn")
-                )
+                if (playBlockedReason == null) {
+                    BatikPillButton(
+                        text = SusunBatikStrings.BTN_PLAY,
+                        onClick = onPlay,
+                        primary = true,
+                        reducedMotion = reducedMotion,
+                        modifier = Modifier
+                            .weight(1f)
+                            .testTag("susun_batik_inspect_play_btn")
+                    )
+                }
                 BatikPillButton(
                     text = SusunBatikStrings.BTN_DONE,
                     onClick = onClose,

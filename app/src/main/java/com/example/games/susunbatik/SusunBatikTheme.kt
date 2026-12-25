@@ -17,6 +17,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.sizeIn
 import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
 import androidx.compose.material3.Icon
@@ -24,10 +25,15 @@ import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.composed
 import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.draw.drawWithContent
+import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
@@ -99,7 +105,15 @@ internal object SusunBatikStrings {
     const val COLLECTION_TITLE = "Koleksi Kain"
     const val UNFINISHED_CLOTH = "Belum dibuat"
 
+    const val FINISH_CURRENT_FIRST = "Selesaikan dulu kain yang sedang kamu buat."
+    const val NEED_TICKET = "Kumpulkan tiket main dulu, ya."
+
     fun severalLines(count: Int): String = "Hebat! $count baris sekaligus."
+
+    fun cellDescription(row: Int, col: Int, motif: BatikMotif?): String {
+        val content = if (motif == null) "kosong" else "ubin ${motif.displayName}"
+        return "Baris ${row + 1}, kolom ${col + 1}, $content"
+    }
 }
 
 /** Lightweight 3D clay pill surface (zero GPU blur — smooth on Android 7 tablets). */
@@ -162,6 +176,34 @@ internal fun Modifier.batikClayPill(
     )
 }
 
+/** Clear ring around the control that has keyboard focus. */
+internal fun Modifier.batikFocusRing(cornerRadius: Dp): Modifier = composed {
+    var focused by remember { mutableStateOf(false) }
+    this
+        .onFocusChanged { focused = it.isFocused }
+        .drawWithContent {
+            drawContent()
+            if (focused) {
+                val outer = 3.5.dp.toPx()
+                val radius = cornerRadius.toPx().coerceAtMost(size.minDimension / 2f)
+                drawRoundRect(
+                    color = SusunBatikPalette.Ink,
+                    topLeft = Offset(outer / 2f, outer / 2f),
+                    size = Size(size.width - outer, size.height - outer),
+                    cornerRadius = CornerRadius(radius, radius),
+                    style = Stroke(width = outer)
+                )
+                drawRoundRect(
+                    color = SusunBatikPalette.GoldGlow,
+                    topLeft = Offset(outer, outer),
+                    size = Size(size.width - outer * 2f, size.height - outer * 2f),
+                    cornerRadius = CornerRadius((radius - outer / 2f).coerceAtLeast(0f), (radius - outer / 2f).coerceAtLeast(0f)),
+                    style = Stroke(width = 1.5.dp.toPx())
+                )
+            }
+        }
+}
+
 /** Round 48dp+ clay back button used in Play and Collection top bars. */
 @Composable
 internal fun BatikRoundBackButton(
@@ -197,6 +239,7 @@ internal fun BatikRoundBackButton(
                 lipHeight = 4.dp,
                 pressedOffset = pressDp
             )
+            .batikFocusRing(999.dp)
             .clickable(
                 interactionSource = interaction,
                 indication = null,
@@ -260,6 +303,7 @@ internal fun BatikPillButton(
                 lipHeight = 5.dp,
                 pressedOffset = pressDp
             )
+            .batikFocusRing(999.dp)
             .clickable(
                 interactionSource = interaction,
                 indication = null,
@@ -285,18 +329,21 @@ internal fun BatikPillButton(
 @Composable
 internal fun BatikClothTitlePill(
     title: String,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    maxLines: Int = 1
 ) {
+    // A two-line title needs a softer corner so the text is not cut by the pill's round ends.
+    val corner = if (maxLines > 1) 22.dp else 999.dp
     Row(
         modifier = modifier
             .background(
                 color = SusunBatikPalette.CardCream.copy(alpha = 0.94f),
-                shape = CircleShape
+                shape = if (maxLines > 1) RoundedCornerShape(corner) else CircleShape
             )
             .batikClayPill(
                 fillColor = SusunBatikPalette.CardCream,
                 lipColor = SusunBatikPalette.CardLip,
-                cornerRadius = 999.dp,
+                cornerRadius = corner,
                 lipHeight = 3.dp
             )
             .padding(bottom = 3.dp)
@@ -308,7 +355,8 @@ internal fun BatikClothTitlePill(
             text = title,
             style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.Bold),
             color = SusunBatikPalette.Ink,
-            maxLines = 1,
+            textAlign = TextAlign.Center,
+            maxLines = maxLines,
             overflow = TextOverflow.Ellipsis
         )
     }

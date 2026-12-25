@@ -1,5 +1,7 @@
 package com.example.games.susunbatik
 
+import android.content.Context
+import android.view.accessibility.AccessibilityManager
 import androidx.activity.compose.BackHandler
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.animation.fadeIn
@@ -24,34 +26,38 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.produceState
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.ImageBitmap
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.semantics.LiveRegionMode
-import androidx.compose.ui.semantics.liveRegion
-import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.IntOffset
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.delay
 import kotlin.math.max
 import kotlin.math.min
 import kotlin.math.roundToInt
+
+private const val CELEBRATION_DELAY_MS = 750L
 
 private enum class SusunBatikScreen {
     PLAY,
@@ -79,29 +85,87 @@ fun SusunBatikGame(
     onRoundStarted: () -> Unit = {},
     startInCollection: Boolean = false
 ) {
+    SusunBatikGameContent(
+        save = save,
+        onSave = onSave,
+        onRoundFinished = onRoundFinished,
+        onExit = onExit,
+        onSound = onSound,
+        reducedMotion = reducedMotion,
+        modifier = modifier,
+        canStartRound = canStartRound,
+        onRoundStarted = onRoundStarted,
+        startInCollection = startInCollection,
+        touchExploration = rememberTouchExploration()
+    )
+}
+
+/** True while TalkBack (or another explore-by-touch service) is on. */
+@Composable
+private fun rememberTouchExploration(): Boolean {
+    val context = LocalContext.current
+    val manager = remember(context) {
+        context.getSystemService(Context.ACCESSIBILITY_SERVICE) as? AccessibilityManager
+    }
+    var enabled by remember(manager) { mutableStateOf(manager?.isTouchExplorationEnabled == true) }
+    DisposableEffect(manager) {
+        val listener = AccessibilityManager.TouchExplorationStateChangeListener { enabled = it }
+        manager?.addTouchExplorationStateChangeListener(listener)
+        enabled = manager?.isTouchExplorationEnabled == true
+        onDispose { manager?.removeTouchExplorationStateChangeListener(listener) }
+    }
+    return enabled
+}
+
+/** [SusunBatikGame] with [touchExploration] as a parameter, so tests can force it. */
+@Composable
+internal fun SusunBatikGameContent(
+    save: SusunBatikSave,
+    onSave: (SusunBatikSave) -> Unit,
+    onRoundFinished: (clothId: String) -> Unit,
+    onExit: () -> Unit,
+    onSound: (SusunBatikSound) -> Unit,
+    reducedMotion: Boolean,
+    touchExploration: Boolean,
+    modifier: Modifier = Modifier,
+    canStartRound: Boolean = true,
+    onRoundStarted: () -> Unit = {},
+    startInCollection: Boolean = false
+) {
     val context = LocalContext.current
     val density = LocalDensity.current.density
     val haptic = LocalHapticFeedback.current
     val view = LocalView.current
 
-    val artCache = remember(context.resources) { SusunBatikArtCache(context.resources) }
+    val artCache = remember(context.resources) {
+        SusunBatikArtCache(context.resources, SusunBatikArtCache.clothCacheBytesFor(context))
+    }
+    val controller = remember { SusunBatikMotionController() }
+    controller.reducedMotion = reducedMotion
+
     var assetsReady by remember { mutableStateOf(false) }
     LaunchedEffect(artCache) {
-        artCache.preloadCoreAssets(maxBgEdgePx = 1280)
+        artCache.preloadCoreAssets()
         assetsReady = true
+        controller.invalidateBoard()
+        controller.invalidateTray()
     }
-
-    val controller = remember { SusunBatikMotionController() }
 
     // Internal persistent snapshot mirrored to host via onSave
     var finishedIds by remember(save) { mutableStateOf(save.finishedClothIds) }
     var hasPlayedOnce by remember(save) { mutableStateOf(save.hasPlayedOnce) }
 
-    var currentScreen by remember {
+    // Saveable: rotating the tablet recreates the activity.
+    var currentScreen by rememberSaveable {
         mutableStateOf(if (startInCollection) SusunBatikScreen.COLLECTION else SusunBatikScreen.PLAY)
     }
-    var returnFromCollectionScreen by remember { mutableStateOf(SusunBatikScreen.PLAY) }
-    var finishedClothForCelebration by remember { mutableStateOf<BatikClothSpec?>(null) }
+    var returnFromCollectionScreen by rememberSaveable { mutableStateOf(SusunBatikScreen.PLAY) }
+    var celebratedClothId by rememberSaveable { mutableStateOf<String?>(null) }
+    var inspectedClothId by rememberSaveable { mutableStateOf<String?>(null) }
+
+    // The finished cloth is already saved; its last tiles are still flying into the strip.
+    val celebrationPending = currentScreen == SusunBatikScreen.PLAY && celebratedClothId != null
+    controller.inputLocked = celebrationPending
 
     var roundState by remember {
         mutableStateOf(
@@ -114,24 +178,32 @@ fun SusunBatikGame(
         )
     }
 
-    var selectedTrayIndex by remember { mutableIntStateOf(-1) }
+    var selectedTrayIndex by rememberSaveable { mutableIntStateOf(-1) }
     var keyboardCursor by remember { mutableStateOf<GridCell?>(null) }
     var statusMessage by remember { mutableStateOf<String?>(null) }
     var statusToken by remember { mutableIntStateOf(0) }
 
-    fun pushStatus(message: String, announce: Boolean = true) {
+    /** Shows [message] in the status pill and reads it out once ([spoken] may say more). */
+    fun pushStatus(message: String, spoken: String = message) {
         statusMessage = message
         statusToken++
-        if (announce) {
-            @Suppress("DEPRECATION")
-            view.announceForAccessibility(message)
-        }
+        @Suppress("DEPRECATION")
+        view.announceForAccessibility(spoken)
+    }
+
+    var hintDismissed by remember { mutableStateOf(false) }
+
+    /** The first interaction removes the fingertip dot and the first hint text. */
+    fun dismissHint() {
+        hintDismissed = true
+        controller.stopHint()
+        if (statusMessage == SusunBatikStrings.FIRST_HINT) statusMessage = null
     }
 
     // Auto-dismiss transient feedback whisper after 3.4s (unless waiting for board cell tap)
     LaunchedEffect(statusToken) {
         val msg = statusMessage
-        if (msg != null && msg != SusunBatikStrings.BLOCK_SELECTED) {
+        if (msg != null && msg != SusunBatikStrings.BLOCK_SELECTED && msg != SusunBatikStrings.FIRST_HINT) {
             delay(3400L)
             if (statusMessage == msg) statusMessage = null
         }
@@ -144,20 +216,31 @@ fun SusunBatikGame(
 
     // Start first-play fingertip hint only on a child's first unfinished game before any move
     LaunchedEffect(assetsReady, currentScreen, hasPlayedOnce, roundState.movesPlayed, reducedMotion) {
-        if (assetsReady && currentScreen == SusunBatikScreen.PLAY && !hasPlayedOnce && roundState.movesPlayed == 0) {
+        hintDismissed = false
+        controller.stopHint()
+        if (statusMessage == SusunBatikStrings.FIRST_HINT) statusMessage = null
+        if (assetsReady && currentScreen == SusunBatikScreen.PLAY && !hasPlayedOnce &&
+            roundState.movesPlayed == 0 && canStartRound
+        ) {
             delay(500L)
             val hint = SusunBatikEngine.findHintPlacement(roundState)
-            if (hint != null) {
-                if (reducedMotion) {
-                    pushStatus(SusunBatikStrings.FIRST_HINT, announce = true)
-                } else {
-                    controller.startHint(hint.first, hint.second, System.nanoTime())
-                    @Suppress("DEPRECATION")
-                    view.announceForAccessibility(SusunBatikStrings.FIRST_HINT)
-                }
+            if (hint != null && !hintDismissed) {
+                if (!reducedMotion) controller.startHint(hint.first, hint.second)
+                pushStatus(SusunBatikStrings.FIRST_HINT)
             }
-        } else {
-            controller.stopHint()
+        }
+    }
+
+    // A restored selection must also show on the board.
+    LaunchedEffect(controller) {
+        controller.updateSelectionPreview(roundState, selectedTrayIndex, keyboardCursor)
+    }
+
+    // Show the celebration once the last line has flown into the cloth.
+    LaunchedEffect(celebrationPending) {
+        if (celebrationPending) {
+            if (!reducedMotion) delay(CELEBRATION_DELAY_MS)
+            currentScreen = SusunBatikScreen.CLOTH_FINISHED
         }
     }
 
@@ -178,6 +261,7 @@ fun SusunBatikGame(
             seed = System.nanoTime()
         )
         roundState = next
+        celebratedClothId = null
         selectedTrayIndex = -1
         keyboardCursor = null
         controller.updateSelectionPreview(next, -1, null)
@@ -187,7 +271,14 @@ fun SusunBatikGame(
     }
 
     fun handlePlacementAttempt(trayIdx: Int, anchor: GridCell?) {
-        controller.stopHint()
+        dismissHint()
+        if (controller.isDragging || celebrationPending || roundState.isFinished) return
+        // A new cloth needs the host's permission; a started one can always be continued.
+        if (!canStartRound && roundState.movesPlayed == 0) {
+            onSound(SusunBatikSound.RETURN)
+            pushStatus(SusunBatikStrings.NEED_TICKET)
+            return
+        }
         if (anchor == null) {
             onSound(SusunBatikSound.RETURN)
             pushStatus(SusunBatikStrings.DOES_NOT_FIT)
@@ -205,7 +296,6 @@ fun SusunBatikGame(
             return
         }
 
-        val now = System.nanoTime()
         if (roundState.movesPlayed == 0) onRoundStarted()
         roundState = result.state
         selectedTrayIndex = -1
@@ -214,39 +304,36 @@ fun SusunBatikGame(
 
         // Light haptic tick + landing squash
         haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
-        controller.triggerLandingSquash(result.placedCells, now, reducedMotion)
+        controller.triggerLandingSquash(result.placedCells)
 
-        if (result.finishedCloth) {
-            onSound(SusunBatikSound.CLOTH)
+        fun flyClearedTiles() {
+            if (reducedMotion) return
             controller.triggerLineClearEffects(
                 clearedTiles = result.clearedTiles,
                 linesClearedNow = result.linesClearedNow,
                 totalLinesAfter = result.state.linesCleared,
-                nowNanos = now,
-                density = density,
-                reducedMotion = reducedMotion
+                density = density
             )
+        }
+
+        if (result.finishedCloth) {
+            onSound(SusunBatikSound.CLOTH)
+            flyClearedTiles()
             val cloth = result.state.cloth
             val nextFinished = finishedIds + cloth.id
             finishedIds = nextFinished
-            finishedClothForCelebration = cloth
             persist(nextRound = null, nextFinished = nextFinished, played = true)
             onRoundFinished(cloth.id)
             pushStatus(SusunBatikStrings.CLOTH_FINISHED)
-            currentScreen = SusunBatikScreen.CLOTH_FINISHED
+            // Lock now: a second touch may arrive before the next recomposition.
+            controller.inputLocked = true
+            celebratedClothId = cloth.id
             return
         }
 
         if (result.linesClearedNow > 0) {
             onSound(SusunBatikSound.LINE)
-            controller.triggerLineClearEffects(
-                clearedTiles = result.clearedTiles,
-                linesClearedNow = result.linesClearedNow,
-                totalLinesAfter = result.state.linesCleared,
-                nowNanos = now,
-                density = density,
-                reducedMotion = reducedMotion
-            )
+            flyClearedTiles()
             val lineText = if (result.linesClearedNow == 1) {
                 SusunBatikStrings.ONE_LINE
             } else {
@@ -267,8 +354,11 @@ fun SusunBatikGame(
         persist(nextRound = result.state, played = true)
     }
 
+    fun inputBlocked(): Boolean = controller.isDragging || controller.inputLocked
+
     fun handleTrayTap(trayIdx: Int) {
-        controller.stopHint()
+        if (inputBlocked()) return
+        dismissHint()
         val block = roundState.tray.getOrNull(trayIdx) ?: return
         if (selectedTrayIndex == trayIdx) {
             selectedTrayIndex = -1
@@ -279,17 +369,17 @@ fun SusunBatikGame(
             onSound(SusunBatikSound.PICK)
             haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
             controller.updateSelectionPreview(roundState, trayIdx, keyboardCursor)
-            pushStatus(SusunBatikStrings.BLOCK_SELECTED)
-            // Keep screen reader users aware of the block's motif & size
-            @Suppress("DEPRECATION")
-            view.announceForAccessibility(
-                "Balok ${block.motif.displayName}, ${block.shape.cellCount} kotak dipilih. ${SusunBatikStrings.BLOCK_SELECTED}"
+            pushStatus(
+                message = SusunBatikStrings.BLOCK_SELECTED,
+                spoken = "Balok ${block.motif.displayName}, ${block.shape.cellCount} kotak dipilih. " +
+                    SusunBatikStrings.BLOCK_SELECTED
             )
         }
     }
 
     fun handleBoardCellTap(cell: GridCell) {
-        controller.stopHint()
+        if (inputBlocked()) return
+        dismissHint()
         keyboardCursor = cell
         val sel = selectedTrayIndex
         if (sel !in roundState.tray.indices || roundState.tray[sel] == null) {
@@ -314,7 +404,8 @@ fun SusunBatikGame(
     }
 
     fun handleKeyboardMove(dRow: Int, dCol: Int) {
-        controller.stopHint()
+        if (inputBlocked()) return
+        dismissHint()
         val cur = keyboardCursor ?: GridCell(0, 0)
         val next = GridCell(
             row = (cur.row + dRow).coerceIn(0, roundState.boardSize - 1),
@@ -323,16 +414,13 @@ fun SusunBatikGame(
         keyboardCursor = next
         controller.updateSelectionPreview(roundState, selectedTrayIndex, next)
         val occupant = roundState.cellAt(next.row, next.col)
-        val cellText = if (occupant == null) {
-            "Baris ${next.row + 1}, kolom ${next.col + 1}, kosong."
-        } else {
-            "Baris ${next.row + 1}, kolom ${next.col + 1}, ubin ${occupant.displayName}."
-        }
+        val cellText = SusunBatikStrings.cellDescription(next.row, next.col, occupant) + "."
         @Suppress("DEPRECATION")
         view.announceForAccessibility(cellText)
     }
 
     fun handleKeyboardPlace() {
+        if (inputBlocked()) return
         val cur = keyboardCursor ?: GridCell(0, 0)
         if (selectedTrayIndex !in roundState.tray.indices || roundState.tray[selectedTrayIndex] == null) {
             val firstIdx = roundState.tray.indexOfFirst { it != null }
@@ -344,18 +432,38 @@ fun SusunBatikGame(
         }
     }
 
+    /** The cloth being woven now: at least one block placed and not yet finished. */
+    fun clothInProgressId(): String? =
+        roundState.takeIf { it.movesPlayed > 0 && !it.isFinished }?.clothId
+
+    fun exitFromPlay() {
+        // After the last line the cloth is already saved: never store the finished round again.
+        if (!celebrationPending && !roundState.isFinished) persist(nextRound = roundState)
+        onExit()
+    }
+
+    fun leaveCollection() {
+        inspectedClothId = null
+        val nothingToPlay = startInCollection && !canStartRound && clothInProgressId() == null &&
+            returnFromCollectionScreen == SusunBatikScreen.PLAY
+        if (nothingToPlay) onExit() else currentScreen = returnFromCollectionScreen
+    }
+
+    fun playBlockedReason(cloth: BatikClothSpec): String? {
+        val inProgress = clothInProgressId()
+        return when {
+            inProgress == cloth.id -> null
+            inProgress != null -> SusunBatikStrings.FINISH_CURRENT_FIRST
+            !canStartRound -> SusunBatikStrings.NEED_TICKET
+            else -> null
+        }
+    }
+
     BackHandler {
         when (currentScreen) {
-            SusunBatikScreen.COLLECTION -> {
-                currentScreen = returnFromCollectionScreen
-            }
-            SusunBatikScreen.CLOTH_FINISHED -> {
-                onExit()
-            }
-            SusunBatikScreen.PLAY -> {
-                persist(nextRound = roundState)
-                onExit()
-            }
+            SusunBatikScreen.COLLECTION -> leaveCollection()
+            SusunBatikScreen.CLOTH_FINISHED -> onExit()
+            SusunBatikScreen.PLAY -> exitFromPlay()
         }
     }
 
@@ -375,7 +483,7 @@ fun SusunBatikGame(
 
         // Adapt board size cleanly (7×7 below 600dp, 8×8 at >= 600dp)
         LaunchedEffect(targetBoardSize) {
-            if (roundState.boardSize != targetBoardSize) {
+            if (roundState.boardSize != targetBoardSize && !roundState.isFinished) {
                 val adapted = if (roundState.movesPlayed == 0 && roundState.linesCleared == 0) {
                     SusunBatikEngine.createRound(
                         cloth = roundState.cloth,
@@ -391,9 +499,13 @@ fun SusunBatikGame(
         }
 
         // 1. Handcrafted teak workbench background (cropped cleanly, warm cream fallback while loading)
-        val bgBitmap: ImageBitmap? = if (assetsReady) artCache.getBackground(isLandscape) else null
+        val loadedBg by produceState<ImageBitmap?>(initialValue = null, artCache, isLandscape) {
+            value = null
+            value = artCache.loadBackground(isLandscape)
+        }
+        val bgBitmap = loadedBg
         if (bgBitmap != null) {
-            Canvas(modifier = Modifier.fillMaxSize()) {
+            Canvas(modifier = Modifier.fillMaxSize().graphicsLayer()) {
                 val scale = max(size.width / bgBitmap.width, size.height / bgBitmap.height)
                 val drawW = (bgBitmap.width * scale).roundToInt()
                 val drawH = (bgBitmap.height * scale).roundToInt()
@@ -423,25 +535,28 @@ fun SusunBatikGame(
                         controller = controller,
                         isLandscape = isLandscape,
                         reducedMotion = reducedMotion,
-                        onBack = {
-                            persist(nextRound = roundState)
-                            onExit()
-                        },
+                        onBack = { exitFromPlay() },
                         onOpenCollection = {
-                            returnFromCollectionScreen = SusunBatikScreen.PLAY
-                            currentScreen = SusunBatikScreen.COLLECTION
+                            if (!controller.inputLocked) {
+                                returnFromCollectionScreen = SusunBatikScreen.PLAY
+                                currentScreen = SusunBatikScreen.COLLECTION
+                            }
                         },
-                        onCellTap = ::handleBoardCellTap,
-                        onKeyboardMove = ::handleKeyboardMove,
-                        onKeyboardPlace = ::handleKeyboardPlace,
-                        onTrayTap = ::handleTrayTap,
-                        onPickSound = { onSound(SusunBatikSound.PICK) },
-                        onDropAttempt = ::handlePlacementAttempt
+                        onCellTap = { handleBoardCellTap(it) },
+                        onKeyboardMove = { dRow, dCol -> handleKeyboardMove(dRow, dCol) },
+                        onKeyboardPlace = { handleKeyboardPlace() },
+                        onTrayTap = { handleTrayTap(it) },
+                        onDragStart = {
+                            dismissHint()
+                            onSound(SusunBatikSound.PICK)
+                        },
+                        onDropAttempt = { index, snap -> handlePlacementAttempt(index, snap) },
+                        touchExploration = touchExploration
                     )
                 }
 
                 SusunBatikScreen.CLOTH_FINISHED -> {
-                    val cloth = finishedClothForCelebration ?: roundState.cloth
+                    val cloth = BatikClothCatalog.byId(celebratedClothId) ?: roundState.cloth
                     ClothFinishedScreen(
                         cloth = cloth,
                         artCache = artCache,
@@ -459,10 +574,18 @@ fun SusunBatikGame(
                         finishedClothIds = finishedIds,
                         artCache = artCache,
                         reducedMotion = reducedMotion,
-                        onBack = { currentScreen = returnFromCollectionScreen },
+                        onBack = { leaveCollection() },
                         onPlayCloth = { cloth ->
-                            startFreshRound(cloth, targetBoardSize)
-                        }
+                            if (cloth.id == clothInProgressId()) {
+                                // Back to the cloth on the board, unchanged.
+                                currentScreen = SusunBatikScreen.PLAY
+                            } else if (playBlockedReason(cloth) == null) {
+                                startFreshRound(cloth, targetBoardSize)
+                            }
+                        },
+                        inspectedClothId = inspectedClothId,
+                        onInspect = { inspectedClothId = it },
+                        playBlockedReason = { playBlockedReason(it) }
                     )
                 }
             }
@@ -495,19 +618,131 @@ private fun SusunBatikPlayContent(
     onKeyboardMove: (Int, Int) -> Unit,
     onKeyboardPlace: () -> Unit,
     onTrayTap: (Int) -> Unit,
-    onPickSound: () -> Unit,
-    onDropAttempt: (Int, GridCell?) -> Unit
+    onDragStart: () -> Unit,
+    onDropAttempt: (Int, GridCell?) -> Unit,
+    touchExploration: Boolean
 ) {
+    // Nothing in motion survives leaving the play screen.
+    DisposableEffect(controller) {
+        onDispose { controller.resetTransient() }
+    }
+
     BoxWithConstraints(modifier = Modifier.fillMaxSize()) {
         val containerW = maxWidth
         val containerH = maxHeight
         val compactHeight = containerH < 420.dp
+        val phoneLandscape = isLandscape && compactHeight
         val narrowPortrait = !isLandscape && containerW < 400.dp
         // Keep side margins <= 12dp on 360dp phone so 7×7 cells stay >= 48dp!
-        val outerHPad = if (narrowPortrait) 4.dp else 14.dp
+        val outerHPad = if (narrowPortrait) 4.dp else if (phoneLandscape) 8.dp else 14.dp
         val outerVPad = if (compactHeight) 4.dp else 10.dp
         val topBarHeight = 52.dp
         val stripHeight = if (compactHeight) 48.dp else 52.dp
+
+        val boardCanvas: @Composable (Dp, Dp) -> Unit = { boardDp, framePad ->
+            BatikBoardCanvas(
+                roundState = roundState,
+                artCache = artCache,
+                controller = controller,
+                boardSizeDp = boardDp,
+                framePadDp = framePad,
+                reducedMotion = reducedMotion,
+                onCellTap = onCellTap,
+                onKeyboardMove = onKeyboardMove,
+                onKeyboardPlace = onKeyboardPlace,
+                touchExploration = touchExploration
+            )
+        }
+        val clothStrip: @Composable (Modifier) -> Unit = { stripModifier ->
+            BatikClothStrip(
+                cloth = roundState.cloth,
+                linesCleared = roundState.linesCleared,
+                artCache = artCache,
+                onBoundsChanged = { controller.clothStripRectRoot = it },
+                onOpenCollection = onOpenCollection,
+                stripHeight = stripHeight,
+                modifier = stripModifier
+            )
+        }
+        val trayBlocks: @Composable (Dp) -> Unit = { slotSize ->
+            for (i in 0 until SusunBatikEngine.TRAY_SIZE) {
+                BatikTrayBlockSlot(
+                    trayIndex = i,
+                    block = roundState.tray.getOrNull(i),
+                    isSelected = selectedTrayIndex == i,
+                    roundState = roundState,
+                    artCache = artCache,
+                    controller = controller,
+                    slotSizeDp = slotSize,
+                    reducedMotion = reducedMotion,
+                    onTapSelect = onTrayTap,
+                    onDragStart = onDragStart,
+                    onDropAttempt = onDropAttempt
+                )
+            }
+        }
+        val backButton: @Composable () -> Unit = {
+            BatikRoundBackButton(
+                onClick = onBack,
+                reducedMotion = reducedMotion,
+                modifier = Modifier.testTag("susun_batik_back_btn")
+            )
+        }
+
+        if (phoneLandscape) {
+            // PHONE LANDSCAPE: back, title and strip left; board over the full height; tray right.
+            val gap = 10.dp
+            val boardLip = 11.dp
+            val traySlotDp = ((containerH - outerVPad * 2 - 12.dp) / 3f).coerceIn(68.dp, 112.dp)
+            val minSideW = 140.dp
+            val boardDp = minOf(
+                containerH - outerVPad * 2 - boardLip,
+                containerW - outerHPad * 2 - traySlotDp - minSideW - gap * 2
+            ).coerceIn(150.dp, 560.dp)
+            val sideW = (containerW - outerHPad * 2 - boardDp - traySlotDp - gap * 2)
+                .coerceIn(minSideW, 300.dp)
+
+            Row(
+                modifier = Modifier
+                    .fillMaxSize()
+                    .padding(horizontal = outerHPad, vertical = outerVPad),
+                horizontalArrangement = Arrangement.spacedBy(gap, Alignment.CenterHorizontally),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Column(
+                    modifier = Modifier
+                        .width(sideW)
+                        .fillMaxHeight(),
+                    verticalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    backButton()
+                    BatikClothTitlePill(
+                        title = roundState.cloth.displayName,
+                        maxLines = 2,
+                        modifier = Modifier.testTag("susun_batik_title")
+                    )
+                    clothStrip(Modifier.fillMaxWidth())
+                    // The status pill lives here so it never covers the board.
+                    Box(
+                        modifier = Modifier
+                            .weight(1f)
+                            .fillMaxWidth(),
+                        contentAlignment = Alignment.BottomCenter
+                    ) {
+                        SusunBatikStatusPill(statusMessage, maxLines = 4)
+                    }
+                }
+                boardCanvas(boardDp, if (boardDp < 280.dp) 4.dp else 6.dp)
+                Column(
+                    modifier = Modifier.fillMaxHeight(),
+                    verticalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterVertically),
+                    horizontalAlignment = Alignment.CenterHorizontally
+                ) {
+                    trayBlocks(traySlotDp)
+                }
+            }
+            return@BoxWithConstraints
+        }
 
         Column(
             modifier = Modifier
@@ -524,14 +759,12 @@ private fun SusunBatikPlayContent(
                 verticalAlignment = Alignment.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(10.dp)
             ) {
-                BatikRoundBackButton(
-                    onClick = onBack,
-                    reducedMotion = reducedMotion,
-                    modifier = Modifier.testTag("susun_batik_back_btn")
-                )
+                backButton()
                 BatikClothTitlePill(
                     title = roundState.cloth.displayName,
-                    modifier = Modifier.weight(1f, fill = false)
+                    modifier = Modifier
+                        .weight(1f, fill = false)
+                        .testTag("susun_batik_title")
                 )
             }
 
@@ -540,7 +773,7 @@ private fun SusunBatikPlayContent(
                 val availW = (containerW - outerHPad * 2).coerceAtLeast(240.dp)
                 val availH = (containerH - outerVPad * 2 - topBarHeight - 6.dp).coerceAtLeast(180.dp)
                 val traySlotDp = ((availH - 20.dp) / 3f).coerceIn(68.dp, 128.dp)
-                val gapBetween = if (compactHeight) 14.dp else 22.dp
+                val gapBetween = 22.dp
                 val maxBoardW = (availW - traySlotDp - gapBetween - 12.dp).coerceAtLeast(160.dp)
                 val maxBoardH = (availH - stripHeight - 20.dp).coerceAtLeast(150.dp)
                 val boardDp = min(maxBoardW.value, maxBoardH.value).dp.coerceAtMost(560.dp)
@@ -556,51 +789,19 @@ private fun SusunBatikPlayContent(
                     // Left column: Board + Cloth Strip below board
                     Column(
                         horizontalAlignment = Alignment.CenterHorizontally,
-                        verticalArrangement = Arrangement.spacedBy(if (compactHeight) 4.dp else 8.dp)
+                        verticalArrangement = Arrangement.spacedBy(8.dp)
                     ) {
-                        BatikBoardCanvas(
-                            roundState = roundState,
-                            artCache = artCache,
-                            controller = controller,
-                            boardSizeDp = boardDp,
-                            framePadDp = framePad,
-                            reducedMotion = reducedMotion,
-                            onCellTap = onCellTap,
-                            onKeyboardMove = onKeyboardMove,
-                            onKeyboardPlace = onKeyboardPlace
-                        )
-                        BatikClothStrip(
-                            cloth = roundState.cloth,
-                            linesCleared = roundState.linesCleared,
-                            artCache = artCache,
-                            onBoundsChanged = { controller.clothStripRectRoot = it },
-                            onOpenCollection = onOpenCollection,
-                            stripHeight = stripHeight,
-                            modifier = Modifier.width(boardDp)
-                        )
+                        boardCanvas(boardDp, framePad)
+                        clothStrip(Modifier.width(boardDp))
                     }
 
                     // Right column: 3 tray blocks in a vertical column
                     Column(
                         modifier = Modifier.fillMaxHeight(),
-                        verticalArrangement = Arrangement.spacedBy(if (compactHeight) 6.dp else 12.dp, Alignment.CenterVertically),
+                        verticalArrangement = Arrangement.spacedBy(12.dp, Alignment.CenterVertically),
                         horizontalAlignment = Alignment.CenterHorizontally
                     ) {
-                        for (i in 0 until SusunBatikEngine.TRAY_SIZE) {
-                            BatikTrayBlockSlot(
-                                trayIndex = i,
-                                block = roundState.tray.getOrNull(i),
-                                isSelected = selectedTrayIndex == i,
-                                roundState = roundState,
-                                artCache = artCache,
-                                controller = controller,
-                                slotSizeDp = traySlotDp,
-                                reducedMotion = reducedMotion,
-                                onTapSelect = onTrayTap,
-                                onPickSound = onPickSound,
-                                onDropAttempt = onDropAttempt
-                            )
-                        }
+                        trayBlocks(traySlotDp)
                     }
                 }
             } else {
@@ -619,29 +820,13 @@ private fun SusunBatikPlayContent(
                     horizontalAlignment = Alignment.CenterHorizontally,
                     verticalArrangement = Arrangement.SpaceEvenly
                 ) {
-                    BatikClothStrip(
-                        cloth = roundState.cloth,
-                        linesCleared = roundState.linesCleared,
-                        artCache = artCache,
-                        onBoundsChanged = { controller.clothStripRectRoot = it },
-                        onOpenCollection = onOpenCollection,
-                        stripHeight = stripHeight,
-                        modifier = Modifier
+                    clothStrip(
+                        Modifier
                             .width(boardDp)
                             .padding(horizontal = if (narrowPortrait) 4.dp else 0.dp)
                     )
 
-                    BatikBoardCanvas(
-                        roundState = roundState,
-                        artCache = artCache,
-                        controller = controller,
-                        boardSizeDp = boardDp,
-                        framePadDp = framePad,
-                        reducedMotion = reducedMotion,
-                        onCellTap = onCellTap,
-                        onKeyboardMove = onKeyboardMove,
-                        onKeyboardPlace = onKeyboardPlace
-                    )
+                    boardCanvas(boardDp, framePad)
 
                     Row(
                         modifier = Modifier
@@ -650,55 +835,53 @@ private fun SusunBatikPlayContent(
                         horizontalArrangement = Arrangement.spacedBy(10.dp, Alignment.CenterHorizontally),
                         verticalAlignment = Alignment.CenterVertically
                     ) {
-                        for (i in 0 until SusunBatikEngine.TRAY_SIZE) {
-                            BatikTrayBlockSlot(
-                                trayIndex = i,
-                                block = roundState.tray.getOrNull(i),
-                                isSelected = selectedTrayIndex == i,
-                                roundState = roundState,
-                                artCache = artCache,
-                                controller = controller,
-                                slotSizeDp = traySlotDp,
-                                reducedMotion = reducedMotion,
-                                onTapSelect = onTrayTap,
-                                onPickSound = onPickSound,
-                                onDropAttempt = onDropAttempt
-                            )
-                        }
+                        trayBlocks(traySlotDp)
                     }
                 }
             }
         }
 
         // Gentle transient Bahasa Indonesia whisper pill (only visible when needed; zero clutter)
-        AnimatedVisibility(
-            visible = statusMessage != null,
-            enter = fadeIn(),
-            exit = fadeOut(),
+        SusunBatikStatusPill(
+            message = statusMessage,
             modifier = Modifier
                 .align(Alignment.TopCenter)
                 .padding(top = topBarHeight + outerVPad + 4.dp, start = 20.dp, end = 20.dp)
-        ) {
-            statusMessage?.let { text ->
-                Box(
-                    modifier = Modifier
-                        .background(
-                            color = SusunBatikPalette.Ink.copy(alpha = 0.90f),
-                            shape = RoundedCornerShape(999.dp)
-                        )
-                        .padding(horizontal = 16.dp, vertical = 8.dp)
-                        .semantics { liveRegion = LiveRegionMode.Polite }
-                        .testTag("susun_batik_status_pill")
-                ) {
-                    Text(
-                        text = text,
-                        style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.Bold),
-                        color = SusunBatikPalette.WarmCream,
-                        textAlign = TextAlign.Center,
-                        maxLines = 2,
-                        overflow = TextOverflow.Ellipsis
+        )
+    }
+}
+
+/** Announced by [SusunBatikGame] itself, so it is deliberately not a live region. */
+@Composable
+private fun SusunBatikStatusPill(
+    message: String?,
+    modifier: Modifier = Modifier,
+    maxLines: Int = 2
+) {
+    AnimatedVisibility(
+        visible = message != null,
+        enter = fadeIn(),
+        exit = fadeOut(),
+        modifier = modifier
+    ) {
+        message?.let { text ->
+            Box(
+                modifier = Modifier
+                    .background(
+                        color = SusunBatikPalette.Ink.copy(alpha = 0.90f),
+                        shape = RoundedCornerShape(if (maxLines > 2) 18.dp else 999.dp)
                     )
-                }
+                    .padding(horizontal = 16.dp, vertical = 8.dp)
+                    .testTag("susun_batik_status_pill")
+            ) {
+                Text(
+                    text = text,
+                    style = MaterialTheme.typography.bodyMedium.copy(fontWeight = FontWeight.Bold),
+                    color = SusunBatikPalette.WarmCream,
+                    textAlign = TextAlign.Center,
+                    maxLines = maxLines,
+                    overflow = TextOverflow.Ellipsis
+                )
             }
         }
     }

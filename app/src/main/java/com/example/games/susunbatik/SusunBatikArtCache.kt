@@ -1,5 +1,7 @@
 package com.example.games.susunbatik
 
+import android.app.ActivityManager
+import android.content.Context
 import android.content.res.Resources
 import android.graphics.Bitmap
 import android.graphics.BitmapFactory
@@ -11,6 +13,7 @@ import android.graphics.Path
 import android.graphics.Rect
 import android.graphics.RectF
 import android.graphics.Shader
+import android.util.LruCache
 import androidx.annotation.DrawableRes
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
@@ -21,7 +24,10 @@ import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
 import com.example.R
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
+import java.util.concurrent.ConcurrentHashMap
 import kotlin.math.PI
 import kotlin.math.cos
 import kotlin.math.min
@@ -32,16 +38,29 @@ import kotlin.math.sin
  * Decodes and caches all Susun Batik bitmaps off the main thread, builds the pre-baked
  * 3D clay tile [ImageBitmap]s (exact 4-step recipe), pre-bakes the carved teak board frame
  * + pressed wells bitmap, and recolours the 6 base cloth bitmaps into 30 distinct cloths.
+ *
+ * Memory: one background (the current orientation) and an LRU of cloths bounded to
+ * [clothCacheBytes]. Bitmaps are never recycled, because an evicted one may still be on screen.
  */
-internal class SusunBatikArtCache(private val resources: Resources) {
+internal class SusunBatikArtCache(
+    private val resources: Resources,
+    clothCacheBytes: Int = DEFAULT_CLOTH_CACHE_BYTES
+) {
 
-    private var landscapeBg: ImageBitmap? = null
-    private var portraitBg: ImageBitmap? = null
-    private val rawTiles = HashMap<BatikMotif, Bitmap>()
-    private val rawCloths = HashMap<BatikMotif, Bitmap>()
-    private val recoloredCloths = HashMap<String, ImageBitmap>()
+    /** Only one decode or recolour at a time: keeps the memory peak low and the caches consistent. */
+    private val loadMutex = Mutex()
 
-    // Pre-baked clay tile bitmaps keyed by (motif, cellPx)
+    private var background: Pair<Boolean, ImageBitmap>? = null
+    private val rawTiles = ConcurrentHashMap<BatikMotif, Bitmap>()
+
+    /** Cloth id + decode sample size, so a small thumbnail is never stretched to a large view. */
+    private data class ClothKey(val clothId: String, val sampleSize: Int)
+
+    private val cloths = object : LruCache<ClothKey, Bitmap>(clothCacheBytes) {
+        override fun sizeOf(key: ClothKey, value: Bitmap): Int = value.allocationByteCount
+    }
+
+    // Pre-baked clay tile bitmaps keyed by (motif, cellPx). Main thread only.
     private var cachedTileCellPx: Int = -1
     private val bakedBoardTiles = HashMap<BatikMotif, ImageBitmap>()
     private var cachedTrayCellPx: Int = -1
@@ -59,50 +78,79 @@ internal class SusunBatikArtCache(private val resources: Resources) {
         val cellGapPx: Int
     )
 
-    suspend fun preloadCoreAssets(maxBgEdgePx: Int = 1280) = withContext(Dispatchers.IO) {
-        if (landscapeBg == null) {
-            decodeSampled(R.drawable.batik_bg_land, maxBgEdgePx, maxBgEdgePx)?.let {
-                landscapeBg = it.asImageBitmap()
-            }
-        }
-        if (portraitBg == null) {
-            decodeSampled(R.drawable.batik_bg_port, maxBgEdgePx, maxBgEdgePx)?.let {
-                portraitBg = it.asImageBitmap()
-            }
-        }
-        for (motif in BatikMotif.entries) {
-            if (!rawTiles.containsKey(motif)) {
-                decodeSampled(tileDrawableRes(motif), 256, 256)?.let { bmp ->
-                    rawTiles[motif] = bmp
+    suspend fun preloadCoreAssets() = withContext(Dispatchers.IO) {
+        loadMutex.withLock {
+            for (motif in BatikMotif.entries) {
+                if (!rawTiles.containsKey(motif)) {
+                    decodeSampled(tileDrawableRes(motif), sampleSizeFor(tileDrawableRes(motif), 256))?.let { bmp ->
+                        rawTiles[motif] = bmp
+                    }
                 }
             }
         }
     }
 
-    suspend fun getOrLoadCloth(cloth: BatikClothSpec, maxEdgePx: Int = 768): ImageBitmap? {
-        recoloredCloths[cloth.id]?.let { return it }
-        return withContext(Dispatchers.IO) {
-            recoloredCloths[cloth.id]?.let { return@withContext it }
-            val base = rawCloths[cloth.motif] ?: decodeSampled(
-                clothDrawableRes(cloth.motif),
-                maxEdgePx,
-                maxEdgePx
-            )?.also { rawCloths[cloth.motif] = it } ?: return@withContext null
-
-            val finalBitmap = if (cloth.colorSet.tintArgb == null) {
-                base
-            } else {
-                recolorClothBitmap(base, cloth.colorSet)
+    /** Background for one orientation; the other orientation's bitmap is dropped. */
+    suspend fun loadBackground(isLandscape: Boolean, maxEdgePx: Int = 1280): ImageBitmap? =
+        withContext(Dispatchers.IO) {
+            loadMutex.withLock {
+                background?.takeIf { it.first == isLandscape }?.let { return@withLock it.second }
+                background = null
+                val res = if (isLandscape) R.drawable.batik_bg_land else R.drawable.batik_bg_port
+                decodeSampled(res, sampleSizeFor(res, maxEdgePx), Bitmap.Config.RGB_565)
+                    ?.asImageBitmap()
+                    ?.also { background = isLandscape to it }
             }
-            finalBitmap.asImageBitmap().also { recoloredCloths[cloth.id] = it }
+        }
+
+    suspend fun getOrLoadCloth(cloth: BatikClothSpec, maxEdgePx: Int = 768): ImageBitmap? {
+        peekCloth(cloth.id, maxEdgePx)?.let { return it }
+        return withContext(Dispatchers.IO) {
+            loadMutex.withLock {
+                val res = clothDrawableRes(cloth.motif)
+                val key = ClothKey(cloth.id, sampleSizeFor(res, maxEdgePx))
+                cloths.get(key)?.let { return@withLock it.asImageBitmap() }
+
+                // The klasik cloth is the undyed base, so reuse it when it is already cached.
+                val klasikId = "${cloth.motif.id}_${BatikColorSet.KLASIK.id}"
+                val base = cloths.get(ClothKey(klasikId, key.sampleSize))
+                    ?: decodeSampled(res, key.sampleSize, Bitmap.Config.RGB_565)
+                    ?: return@withLock null
+
+                val finalBitmap = if (cloth.colorSet.tintArgb == null) {
+                    base
+                } else {
+                    recolorClothBitmap(base, cloth.colorSet)
+                }
+                cloths.put(key, finalBitmap)
+                finalBitmap.asImageBitmap()
+            }
         }
     }
 
-    /** Fast synchronous lookup for already-loaded cloth (returns null until loaded off-thread). */
-    fun peekCloth(clothId: String): ImageBitmap? = recoloredCloths[clothId]
+    /** Fast synchronous lookup for an already-loaded cloth of this size (null until loaded). */
+    fun peekCloth(clothId: String, maxEdgePx: Int): ImageBitmap? {
+        val motif = BatikClothCatalog.byId(clothId)?.motif ?: return null
+        val sample = sampleSizeFor(clothDrawableRes(motif), maxEdgePx)
+        return cloths.get(ClothKey(clothId, sample))?.asImageBitmap()
+    }
 
-    fun getBackground(isLandscape: Boolean): ImageBitmap? =
-        if (isLandscape) landscapeBg else portraitBg
+    /** Bytes held by cached cloths. */
+    fun clothBytesInUse(): Int = cloths.size()
+
+    private val boundsCache = ConcurrentHashMap<Int, Int>()
+
+    /** Largest power-of-two shrink that keeps the longest edge at least [maxEdgePx]. */
+    private fun sampleSizeFor(@DrawableRes resId: Int, maxEdgePx: Int): Int {
+        val longest = boundsCache.getOrPut(resId) {
+            val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
+            BitmapFactory.decodeResource(resources, resId, bounds)
+            maxOf(bounds.outWidth, bounds.outHeight)
+        }
+        var sample = 1
+        while (longest / (sample * 2) >= maxEdgePx) sample *= 2
+        return sample
+    }
 
     /**
      * Pre-composed clay tile [ImageBitmap] implementing the exact 4-step Tile Recipe:
@@ -428,35 +476,33 @@ internal class SusunBatikArtCache(private val resources: Resources) {
             }
         }
 
-        return Bitmap.createBitmap(w, h, Bitmap.Config.ARGB_8888).apply {
+        return Bitmap.createBitmap(w, h, Bitmap.Config.RGB_565).apply {
             setPixels(pixels, 0, w, 0, 0, w, h)
         }
     }
 
-    private fun decodeSampled(@DrawableRes resId: Int, reqWidth: Int, reqHeight: Int): Bitmap? {
-        val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
-        BitmapFactory.decodeResource(resources, resId, bounds)
-        val sampleSize = calculateInSampleSize(bounds.outWidth, bounds.outHeight, reqWidth, reqHeight)
+    private fun decodeSampled(
+        @DrawableRes resId: Int,
+        sampleSize: Int,
+        config: Bitmap.Config = Bitmap.Config.ARGB_8888
+    ): Bitmap? {
         val opts = BitmapFactory.Options().apply {
             inSampleSize = sampleSize
-            inPreferredConfig = Bitmap.Config.ARGB_8888
+            inPreferredConfig = config
         }
         return BitmapFactory.decodeResource(resources, resId, opts)
     }
 
-    private fun calculateInSampleSize(outW: Int, outH: Int, reqW: Int, reqH: Int): Int {
-        var inSampleSize = 1
-        if (outH > reqH || outW > reqW) {
-            val halfH = outH / 2
-            val halfW = outW / 2
-            while ((halfH / inSampleSize) >= reqH && (halfW / inSampleSize) >= reqW) {
-                inSampleSize *= 2
-            }
-        }
-        return inSampleSize
-    }
-
     companion object {
+        const val DEFAULT_CLOTH_CACHE_BYTES = 24 * 1024 * 1024
+        const val LOW_RAM_CLOTH_CACHE_BYTES = 12 * 1024 * 1024
+
+        fun clothCacheBytesFor(context: Context): Int {
+            val am = context.getSystemService(Context.ACTIVITY_SERVICE) as? ActivityManager
+            val lowRam = am != null && (am.isLowRamDevice || am.memoryClass <= 128)
+            return if (lowRam) LOW_RAM_CLOTH_CACHE_BYTES else DEFAULT_CLOTH_CACHE_BYTES
+        }
+
         @DrawableRes
         fun tileDrawableRes(motif: BatikMotif): Int = when (motif) {
             BatikMotif.KAWUNG -> R.drawable.batik_tile_kawung
