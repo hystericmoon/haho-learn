@@ -704,30 +704,60 @@ internal fun CongklakFinishedScreen(
                 }
 
                 // Buttons: "Lihat Koleksi" and "Selesai" (never auto-start another game!)
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(12.dp)
-                ) {
-                    CgkPillButton(
-                        text = CongklakStrings.BTN_COLLECTION,
-                        onClick = onViewCollection,
-                        primary = true,
-                        reducedMotion = reducedMotion,
-                        minHeight = 64.dp,
-                        modifier = Modifier
-                            .weight(1f)
-                            .testTag("cgk_finish_collection_btn")
-                    )
-                    CgkPillButton(
-                        text = CongklakStrings.BTN_DONE,
-                        onClick = onDone,
-                        primary = false,
-                        reducedMotion = reducedMotion,
-                        minHeight = 64.dp,
-                        modifier = Modifier
-                            .weight(1f)
-                            .testTag("cgk_finish_done_btn")
-                    )
+                BoxWithConstraints(modifier = Modifier.fillMaxWidth()) {
+                    if (maxWidth < 360.dp) {
+                        Column(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalArrangement = Arrangement.spacedBy(10.dp)
+                        ) {
+                            CgkPillButton(
+                                text = CongklakStrings.BTN_COLLECTION,
+                                onClick = onViewCollection,
+                                primary = true,
+                                reducedMotion = reducedMotion,
+                                minHeight = 64.dp,
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .testTag("cgk_finish_collection_btn")
+                            )
+                            CgkPillButton(
+                                text = CongklakStrings.BTN_DONE,
+                                onClick = onDone,
+                                primary = false,
+                                reducedMotion = reducedMotion,
+                                minHeight = 56.dp,
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .testTag("cgk_finish_done_btn")
+                            )
+                        }
+                    } else {
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            horizontalArrangement = Arrangement.spacedBy(12.dp)
+                        ) {
+                            CgkPillButton(
+                                text = CongklakStrings.BTN_COLLECTION,
+                                onClick = onViewCollection,
+                                primary = true,
+                                reducedMotion = reducedMotion,
+                                minHeight = 64.dp,
+                                modifier = Modifier
+                                    .weight(1f)
+                                    .testTag("cgk_finish_collection_btn")
+                            )
+                            CgkPillButton(
+                                text = CongklakStrings.BTN_DONE,
+                                onClick = onDone,
+                                primary = false,
+                                reducedMotion = reducedMotion,
+                                minHeight = 64.dp,
+                                modifier = Modifier
+                                    .weight(1f)
+                                    .testTag("cgk_finish_done_btn")
+                            )
+                        }
+                    }
                 }
             }
         }
@@ -882,31 +912,36 @@ private fun PooledPaperConfetti(modifier: Modifier = Modifier) {
             )
         }
     }
-    var elapsedSec by remember { mutableFloatStateOf(0f) }
+    val elapsedSec = remember { mutableFloatStateOf(0f) }
+    var finished by remember { androidx.compose.runtime.mutableStateOf(false) }
 
     LaunchedEffect(Unit) {
         var last = 0L
-        while (elapsedSec < 2.4f) {
+        while (elapsedSec.floatValue < 2.4f) {
             withFrameNanos { now ->
                 if (last != 0L) {
-                    elapsedSec += ((now - last) / 1_000_000_000f).coerceIn(0f, 0.05f)
+                    elapsedSec.floatValue += ((now - last) / 1_000_000_000f).coerceIn(0f, 0.05f)
                 }
                 last = now
             }
         }
+        finished = true
     }
 
-    if (elapsedSec >= 2.4f) return
+    if (finished) return
 
     Canvas(modifier = modifier) {
-        val alpha = ((2.4f - elapsedSec) / 0.5f).coerceIn(0f, 1f)
+        // Read elapsedSec strictly inside DrawScope so confetti causes zero recomposition.
+        val t = elapsedSec.floatValue
+        if (t >= 2.4f) return@Canvas
+        val alpha = ((2.4f - t) / 0.5f).coerceIn(0f, 1f)
         for (p in pool) {
-            val y = -20f + elapsedSec * p.speedFrac * size.height * 1.15f
+            val y = -20f + t * p.speedFrac * size.height * 1.15f
             if (y > size.height + 24f) continue
-            val x = p.startXFrac * size.width + sin(elapsedSec * 3.5f + p.phase) * p.swayAmp * density
+            val x = p.startXFrac * size.width + sin(t * 3.5f + p.phase) * p.swayAmp * density
             val w = p.sizeDp * density
             val h = w * 0.62f
-            rotate(degrees = elapsedSec * p.rotSpeed + p.phase * 40f, pivot = Offset(x, y)) {
+            rotate(degrees = t * p.rotSpeed + p.phase * 40f, pivot = Offset(x, y)) {
                 drawRoundRect(
                     color = p.color.copy(alpha = alpha),
                     topLeft = Offset(x - w * 0.5f, y - h * 0.5f),

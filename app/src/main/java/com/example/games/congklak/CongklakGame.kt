@@ -162,6 +162,7 @@ fun CongklakGame(
     LaunchedEffect(artCache, activeSeedSet) {
         artCache.preloadWood()
         artCache.loadActiveSeed(activeSeedSet)
+        controller.notifyArtLoaded()
         artReady = true
     }
 
@@ -398,6 +399,14 @@ fun CongklakGame(
     }
 
     fun startNewGame() {
+        val unfinished = save.activeGame?.takeIf { !it.isFinished && it.movesPlayed > 0 }
+        if (unfinished != null) {
+            gameState = unfinished
+            roundStartedNotified = true
+            startBlockedMessage = null
+            currentScreen = CongklakScreen.PLAY
+            return
+        }
         if (!canStartRound) {
             startBlockedMessage = if (dailyLimitReached) {
                 CongklakStrings.PLAY_AGAIN_TOMORROW
@@ -525,15 +534,15 @@ fun CongklakGame(
                         blockedReason = activeBlockedReason,
                         onSelectMode = {
                             chosenMode = it
-                            onSave(buildSave(nextActiveGame = null, nextMode = it))
+                            onSave(buildSave(nextActiveGame = save.activeGame, nextMode = it))
                         },
                         onSelectBoardSize = {
                             chosenBoardSize = it
-                            onSave(buildSave(nextActiveGame = null, nextBoardSize = it))
+                            onSave(buildSave(nextActiveGame = save.activeGame, nextBoardSize = it))
                         },
                         onSelectDifficulty = {
                             chosenDifficulty = it
-                            onSave(buildSave(nextActiveGame = null, nextDifficulty = it))
+                            onSave(buildSave(nextActiveGame = save.activeGame, nextDifficulty = it))
                         },
                         onStartPlay = { startNewGame() },
                         onOpenCollection = {

@@ -220,6 +220,10 @@ fun HahoLearnApp(
                     susunBatikPrefs = app.getSharedPreferences(
                         com.example.ui.screens.SUSUN_BATIK_PREFS,
                         Context.MODE_PRIVATE
+                    ),
+                    congklakPrefs = app.getSharedPreferences(
+                        com.example.ui.screens.CONGKLAK_PREFS,
+                        Context.MODE_PRIVATE
                     )
                 )
             }
@@ -351,6 +355,7 @@ internal fun HahoAppContent(
                     onOpenSusunBatik = viewModel::openSusunBatik,
                     onOpenSusunBatikCollection = { viewModel.openSusunBatik(startInCollection = true) },
                     onOpenCongklak = viewModel::openCongklak,
+                    onOpenCongklakCollection = { viewModel.openCongklak(startInCollection = true) },
                     onSpeakUiText = viewModel::speakUiText,
                     onLaunchPinnedTopic = viewModel::launchPinnedTopic,
                     onOpenPhonicsStudio = viewModel::openPhonicsStudio,
@@ -529,7 +534,11 @@ internal fun HahoAppContent(
                     ?.cloudKey ?: homeState.activeChildId
                 com.example.ui.screens.CongklakHost(
                     childCloudKey = activeCloudKey,
-                    onExit = viewModel::exitActivity
+                    onExit = viewModel::exitActivity,
+                    canStartRound = homeState.congklak.canStartRound,
+                    onRoundStarted = viewModel::onCongklakRoundStarted,
+                    startInCollection = homeState.congklakStartInCollection,
+                    dailyLimitReached = homeState.congklak.limitReached
                 )
             }
 
@@ -564,6 +573,7 @@ internal fun HahoAppContent(
                     onToggleJapanese = viewModel::setJapaneseEnabled,
                     onToggleMengaji = viewModel::setMengajiEnabled,
                     onToggleSusunBatik = viewModel::setSusunBatikEnabled,
+                    onToggleCongklak = viewModel::setCongklakEnabled,
                     onSelectSusunBatikLimit = viewModel::setSusunBatikDailyLimit,
                     onSelectSessionSize = viewModel::setSessionSize,
                     onToggleSfx = viewModel::setSfxEnabled,

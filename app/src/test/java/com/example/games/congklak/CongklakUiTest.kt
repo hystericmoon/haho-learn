@@ -526,4 +526,38 @@ class CongklakUiTest {
             capturePng(scenario, "studio_phone_land_780x360.png")
         }
     }
+
+    @Test
+    fun renderFinishedPhonePortrait_fontScale130() {
+        val finalState = CongklakGameState(
+            boardSize = CongklakBoardSize.SMALL,
+            mode = CongklakMode.VS_HAHO,
+            difficulty = CongklakDifficulty.EASY,
+            pits = listOf(0, 0, 0, 0, 0, 25, 0, 0, 0, 0, 0, 15),
+            currentPlayer = CongklakPlayer.PLAYER_1,
+            movesPlayed = 18,
+            isFinished = true
+        )
+        play("w360dp-h780dp-xhdpi", {
+            val current = LocalDensity.current
+            CompositionLocalProvider(LocalDensity provides Density(current.density, 1.3f)) {
+                HahoLearnTheme {
+                    CongklakFinishedScreen(
+                        finalState = finalState,
+                        seedSet = CongklakSeedSet.SAWO,
+                        newlyUnlockedSeed = CongklakSeedSet.KERANG,
+                        artCache = CongklakArtCache(RuntimeEnvironment.getApplication().resources),
+                        reducedMotion = true,
+                        onViewCollection = {},
+                        onDone = {}
+                    )
+                }
+            }
+        }) { scenario ->
+            composeRule.onNodeWithTag("cgk_finished_screen").assertIsDisplayed()
+            composeRule.onNodeWithTag("cgk_finish_collection_btn").assertIsDisplayed()
+            composeRule.onNodeWithTag("cgk_finish_done_btn").assertIsDisplayed()
+            capturePng(scenario, "finished_phone_port_font130_360x780.png")
+        }
+    }
 }

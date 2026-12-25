@@ -4,11 +4,12 @@ import java.util.GregorianCalendar
 import java.util.TimeZone
 
 /**
- * Play tickets for the Susun Batik mini game. Pure Kotlin: the caller passes today's date key
- * ([DailyMissionEngine.todayDateKey], "yyyy-MM-dd") and stores the returned state.
+ * Play tickets shared by Haho Learn mini games (Susun Batik, Congklak, and future games).
+ * Pure Kotlin: the caller passes today's date key ([DailyMissionEngine.todayDateKey], "yyyy-MM-dd")
+ * and stores the returned state.
  *
- * One ticket opens one new cloth. At most [MAX_EARNED_PER_DAY] tickets are earned a day and at most
- * [MAX_BALANCE] are kept.
+ * One ticket opens one new game of any kind. At most [MAX_EARNED_PER_DAY] tickets are earned a day
+ * and at most [MAX_BALANCE] are kept.
  */
 data class PlayTicketState(
     val balance: Int = 0,
@@ -21,28 +22,34 @@ data class PlayTicketState(
 
 data class PlayTicketEarn(val state: PlayTicketState, val earned: Boolean)
 
-/** What tapping the Studio tile does. */
-enum class SusunBatikGate { OPEN, NO_TICKET, LIMIT_REACHED }
+/** What tapping a mini-game Studio tile does. */
+enum class PlayGameGate { OPEN, NO_TICKET, LIMIT_REACHED }
 
-/** What the screens need to know about Susun Batik for the active child. */
-data class SusunBatikPlayState(
+/** Backward-compatible alias for existing Susun Batik callers and tests. */
+typealias SusunBatikGate = PlayGameGate
+
+/** What the screens need to know about a mini game for the active child. */
+data class MiniGamePlayState(
     val enabled: Boolean = true,
     val tickets: Int = 0,
     val dailyLimit: Int = PlayTicketEngine.DEFAULT_DAILY_LIMIT,
     val playedToday: Int = 0,
-    /** A cloth with at least one block placed is waiting. Continuing it is free. */
+    /** An unfinished game with at least one move is waiting. Continuing it is free. */
     val inProgress: Boolean = false
 ) {
     val limitReached: Boolean get() = playedToday >= dailyLimit
     val canStartRound: Boolean get() = enabled && tickets > 0 && !limitReached
-    val gate: SusunBatikGate
+    val gate: PlayGameGate
         get() = when {
-            inProgress -> SusunBatikGate.OPEN
-            limitReached -> SusunBatikGate.LIMIT_REACHED
-            tickets <= 0 -> SusunBatikGate.NO_TICKET
-            else -> SusunBatikGate.OPEN
+            inProgress -> PlayGameGate.OPEN
+            limitReached -> PlayGameGate.LIMIT_REACHED
+            tickets <= 0 -> PlayGameGate.NO_TICKET
+            else -> PlayGameGate.OPEN
         }
 }
+
+/** Backward-compatible alias for existing Susun Batik callers and tests. */
+typealias SusunBatikPlayState = MiniGamePlayState
 
 object PlayTicketEngine {
     const val MAX_BALANCE = 2

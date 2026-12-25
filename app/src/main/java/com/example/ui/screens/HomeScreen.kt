@@ -149,6 +149,7 @@ fun HomeScreen(
     onOpenSusunBatik: () -> Unit = {},
     onOpenSusunBatikCollection: () -> Unit = {},
     onOpenCongklak: () -> Unit = {},
+    onOpenCongklakCollection: () -> Unit = {},
     onSpeakUiText: (String) -> Unit = {},
     onLaunchPinnedTopic: (UpcomingTopicItem) -> Unit = {},
     onOpenPhonicsStudio: (PhonicsMode) -> Unit,
@@ -230,6 +231,7 @@ fun HomeScreen(
     }
     var showProfileDialog by remember { mutableStateOf(false) }
     var playGate by rememberSaveable { mutableStateOf<SusunBatikGate?>(null) }
+    var playGateTarget by rememberSaveable { mutableStateOf("susun_batik") }
 
     BackHandler(enabled = viewingSubjectDetail || viewingAdventureMap || activeRoom != SchoolbagRoom.TODAY) {
         when {
@@ -265,7 +267,11 @@ fun HomeScreen(
             },
             onShowCollection = {
                 playGate = null
-                onOpenSusunBatikCollection()
+                if (playGateTarget == "congklak") {
+                    onOpenCongklakCollection()
+                } else {
+                    onOpenSusunBatikCollection()
+                }
             },
             onDismiss = { playGate = null }
         )
@@ -389,10 +395,24 @@ fun HomeScreen(
                                     onOpenCoPlay = onOpenCoPlay,
                                     onOpenSusunBatik = {
                                         val gate = state.susunBatik.gate
-                                        if (gate == SusunBatikGate.OPEN) onOpenSusunBatik() else playGate = gate
+                                        if (gate == SusunBatikGate.OPEN) {
+                                            onOpenSusunBatik()
+                                        } else {
+                                            playGateTarget = "susun_batik"
+                                            playGate = gate
+                                        }
                                     },
-                                    onOpenCongklak = onOpenCongklak,
-                                    susunBatik = state.susunBatik
+                                    onOpenCongklak = {
+                                        val gate = state.congklak.gate
+                                        if (gate == SusunBatikGate.OPEN) {
+                                            onOpenCongklak()
+                                        } else {
+                                            playGateTarget = "congklak"
+                                            playGate = gate
+                                        }
+                                    },
+                                    susunBatik = state.susunBatik,
+                                    congklak = state.congklak
                                 )
                             }
 
