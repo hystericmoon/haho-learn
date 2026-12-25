@@ -834,12 +834,19 @@ private fun FinishedStoreBowl(
 
             drawOval(
                 brush = Brush.linearGradient(
-                    colors = listOf(CongklakPalette.TeakHoleDark, CongklakPalette.TeakFace, CongklakPalette.TeakHoleLight),
+                    colors = listOf(Color(0xFF4E2A12), Color(0xFF8C5630), Color(0xFFDFA66E)),
                     start = topLeft,
                     end = Offset(cx + rx, cy + ry)
                 ),
                 topLeft = topLeft,
                 size = ovalSize
+            )
+            // Inner cast shadow crescent for concave depth
+            drawOval(
+                color = Color(0x553B1E0B),
+                topLeft = Offset(topLeft.x + 2.dp.toPx(), topLeft.y + 2.dp.toPx()),
+                size = Size(ovalSize.width - 4.dp.toPx(), ovalSize.height - 4.dp.toPx()),
+                style = Stroke(width = 4.dp.toPx())
             )
             drawOval(
                 color = CongklakPalette.TeakLip,
@@ -849,13 +856,22 @@ private fun FinishedStoreBowl(
             )
 
             val drawn = min(count, 24)
-            val seedPx = min(rx, ry) * 0.42f
+            val seedPx = min(rx, ry) * 0.46f
             val golden = 2.3999632f
-            for (i in 0 until drawn) {
+            val pts = (0 until drawn).map { i ->
                 val frac = sqrt((i + 0.4f) / 24f).coerceIn(0.12f, 0.78f)
                 val ang = i * golden
-                val sx = cx + cos(ang) * rx * frac
-                val sy = cy + sin(ang) * ry * frac
+                Offset(cx + cos(ang) * rx * frac, cy + sin(ang) * ry * frac)
+            }.sortedBy { it.y }
+            for (pt in pts) {
+                val sx = pt.x
+                val sy = pt.y
+                // Grounded contact shadow beneath each bead
+                drawOval(
+                    color = Color(0x4D1E120A),
+                    topLeft = Offset(sx - seedPx * 0.42f, sy + seedPx * 0.08f),
+                    size = Size(seedPx * 0.84f, seedPx * 0.56f)
+                )
                 if (seedBitmap != null) {
                     val sz = seedPx.roundToInt().coerceAtLeast(10)
                     drawImage(

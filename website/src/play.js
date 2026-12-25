@@ -121,7 +121,7 @@ function twin(label, obj, w2, h2, dy, o) { const b = document.createElement('but
 const rowN = r => w.beads.filter(b => b.r === r && b.right).length;
 function hotBuild() { const k = mode === 'sail' && !goal && born ? docked : -1; if (k + '' === hotKey) return; hotKey = k + ''; const had = hot.contains(document.activeElement); HOT.length = 0; hot.textContent = ''; if (had) $('go').focus();
   if (k === 1) ['Manik merah', 'Manik kuning', 'Manik hijau'].forEach((l, r) => twin(l, w.beads.find(b => b.r === r && b.i === 2).s, 3.1, .5, 0, {row: r}));
-  if (k === 2) { w.blocks.forEach((b, i) => twin('Huruf ' + 'BOLA'[i], b.p, .85, .85, .75, {act: () => w.hop(b), on: () => b.home})); twin('Pantulkan bola', w.big.g, 1.25, 1.25, 0, {act: () => { w.big.v = 7; play('thud'); }, show: () => w.big.up}); }
+  if (k === 2) { w.blocks.forEach((b, i) => twin('Huruf ' + 'BOLA'[i], b.p, .85, .85, .75, {act: () => w.hop(b), on: () => b.home})); twin('Pantulkan bola', w.big.g, 1.25, 1.25, 0, {act: () => { w.big.v = 8.5; w.big.vx = (Math.random() - .5) * 4.5; w.big.vz = (Math.random() - .5) * 3.0; play('boing'); }, show: () => w.big.up}); }
   if (k === 3) w.lamps.forEach((l, i) => twin('Lentera ' + (i + 1), l.g, .9, 1.4, 1.3, {act: () => l.g.userData.toy.tap(l.g.userData.toy), on: () => l.on}));
   hotSync(); }
 function hotSync() { for (const h of HOT) { if (h.row !== undefined) h.b.setAttribute('aria-valuenow', rowN(h.row)); if (h.on) h.b.setAttribute('aria-pressed', !!h.on()); if (h.show) h.b.hidden = !h.show(); } }
