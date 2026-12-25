@@ -98,6 +98,7 @@ fun ParentDashboardScreen(
     onToggleCongklak: (Boolean) -> Unit = {},
     onToggleEngklek: (Boolean) -> Unit = {},
     onToggleLayangan: (Boolean) -> Unit = {},
+    onToggleDamdaman: (Boolean) -> Unit = {},
     onSelectSusunBatikLimit: (Int) -> Unit = {},
     onSelectSchoolType: (SchoolType) -> Unit = {},
     onToggleAutoUpdate: (Boolean) -> Unit,
@@ -373,6 +374,7 @@ fun ParentDashboardScreen(
                         onToggleCongklak = onToggleCongklak,
                         onToggleEngklek = onToggleEngklek,
                         onToggleLayangan = onToggleLayangan,
+                        onToggleDamdaman = onToggleDamdaman,
                         onSelectSusunBatikLimit = onSelectSusunBatikLimit,
                         onSyncCloudNow = onSyncCloudNow,
                         onSignInGoogle = onSignInGoogle,
@@ -648,6 +650,7 @@ private fun SettingsTabBody(
     onToggleCongklak: (Boolean) -> Unit,
     onToggleEngklek: (Boolean) -> Unit,
     onToggleLayangan: (Boolean) -> Unit,
+    onToggleDamdaman: (Boolean) -> Unit,
     onSelectSusunBatikLimit: (Int) -> Unit,
     onSyncCloudNow: () -> Unit,
     onSignInGoogle: () -> Unit,
@@ -704,7 +707,9 @@ private fun SettingsTabBody(
                     engklekState = homeState.engklek,
                     onToggleEngklek = onToggleEngklek,
                     layanganState = homeState.layangan,
-                    onToggleLayangan = onToggleLayangan
+                    onToggleLayangan = onToggleLayangan,
+                    damdamanState = homeState.damdaman,
+                    onToggleDamdaman = onToggleDamdaman
                 )
                 ParentQuickSettingsCard(
                     childCount = homeState.childProfiles.size,
@@ -803,7 +808,9 @@ private fun SettingsTabBody(
                 engklekState = homeState.engklek,
                 onToggleEngklek = onToggleEngklek,
                 layanganState = homeState.layangan,
-                onToggleLayangan = onToggleLayangan
+                onToggleLayangan = onToggleLayangan,
+                damdamanState = homeState.damdaman,
+                onToggleDamdaman = onToggleDamdaman
             )
 
             ParentSectionLabel(
