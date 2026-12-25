@@ -15,8 +15,8 @@ Other ideas: Layar Nusantara, Jalur Air, Warung Haho.
 - Finishing counts, not the score. Stars are never spent.
 - Parents get an on/off switch and a daily limit.
 
-## Merging the Susun Batik ZIP
-Treat the ZIP as untrusted: unzip it in an empty folder outside the repo and read it before copying. The ZIP is the whole Haho Learn project with the game added. Compare it with `main`, then take only package `com.example.games.susunbatik`, `batik_*` resources, its tests, the host file, and the small edits for `AppScreen` and the Studio tile. Do not take its Gradle files, `applicationId`, signing or Firebase setup.
+## After the owner pushes Susun Batik to `main`
+AI Studio builds the game inside Haho Learn and the owner pushes it to `main`. Compare that push with the commit before it. Expected: package `com.example.games.susunbatik`, `batik_*` resources, tests, one host file, and small edits for `AppScreen` and the Studio tile. Question anything else, above all Gradle, signing, Firebase, `.github/`, version numbers and lesson content.
 
 Check: no eyes or faces in any image, the 500-round bot test, no network or storage code in the game, WebP sizes, and dragging on the old tablet.
 
@@ -29,4 +29,4 @@ Where it connects (line numbers from v1.27):
 - Save per child: `child.cloudKey`
 - Sound: `com.example.audio.ClaySoundEffects`; reduced motion: `isReducedMotionEnabled()` in `PaperCraftBuddies.kt:63`
 
-Use a new branch and PR. Merging app code to `main` publishes an update, so ask the owner first.
+Do fixes, play tickets and the parent switch on a new branch and PR. Release only when the owner says so: raising the version number publishes the update.

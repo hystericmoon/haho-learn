@@ -10,7 +10,7 @@ Last updated: 2026-12-25
 5. *(Optional housekeeping)* Decide whether to delete or keep the 8 old Dec 20–21 shootout/comparison scripts left untracked in `scripts/voice/`.
 6. *(Physical device)* Check **v1.27 (build 29)**: update banner no longer covers the Home headline; stickers have clean edges.
 7. *(Promotion)* Post the Instagram carousel (`docs/promo/carousel/`) and the LinkedIn PDF (`docs/promo/linkedin/`); captions are in `docs/promo/captions.md`. Do item 2 before promoting widely.
-8. *(Owner, in Google AI Studio)* Build the Susun Batik mini game **inside the Haho Learn project** (not a separate app) with `docs/prompts/susun-batik/PROMPT.md`; it asks AI Studio to make the art too (`IMAGES.md` is the backup). Do not push to `main` from AI Studio. Download the ZIP and hand it to Claude Code, which checks it, takes only the game and its connections, and adds the play tickets and parent switch. Plan, ticket rules and merge steps: `docs/mini-games-plan.md`. After it: Congklak, then Layangan.
+8. *(In Google AI Studio, after pulling `main`)* Build the Susun Batik mini game inside Haho Learn by following `docs/prompts/susun-batik/PROMPT.md`. It makes its own art (`IMAGES.md` is the backup). The owner then pushes to `main`; nothing is published until the version number goes up. Next, Claude Code checks the push and adds the play tickets and parent switch: `docs/mini-games-plan.md`. After it: Congklak, then Layangan.
 
 ## First prompt to type
 Use this in Antigravity or AI Studio:
@@ -20,7 +20,7 @@ Read AGENTS.md, CLAUDE.md and docs/progress.md first, and follow all rules. Star
 ```
 
 ## History
-- 2026-12-25: The Susun Batik prompt now asks AI Studio to make its own art (one prompt, 14 images). Not yet tried in AI Studio; Google's docs don't say whether it can make images for Android apps. Added `docs/mini-games-plan.md`. Docs only, on `claude/trusting-maxwell-t2vr8w` ([PR 11](https://github.com/hystericmoon/haho-learn/pull/11)).
+- 2026-12-25: GitHub `main` is the shared source for AI Studio and Claude Code. A push to `main` no longer replaces the released app file; the app is published only when the version number goes up. The Susun Batik prompt now builds the game inside Haho Learn, with its own art. Not yet tried in AI Studio. Added `docs/mini-games-plan.md` ([PR 11](https://github.com/hystericmoon/haho-learn/pull/11)).
 - 2026-12-25: Released **`v1.27 (build 29)`** ([PR 10](https://github.com/hystericmoon/haho-learn/pull/10)): banner fix and clean stickers. Same app id and signing certificate as v1.26. Unit tests passed; not yet tried on a real tablet, and the full UI audit was not run. The voice pack is unchanged (v14).
 - 2026-12-25: Banner, stickers and promo carousel on `claude/trusting-maxwell-t2vr8w` (released in v1.27):
   - Home update banner no longer covers "Misi Selesai!" / "Lanjut Belajar": the headline starts below the measured top stack. The `Perbarui` button is 48dp tall; the label is now "Ada versi baru v…" so it fits one line at 360dp. New always-on test: `HomeUpdateBannerTest` (4 screen sizes).

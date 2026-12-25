@@ -1,10 +1,6 @@
 # Susun Batik: prompt for Google AI Studio (native Android)
 
-How to use:
-1. In AI Studio, open the **Haho Learn** project, updated from GitHub `main`.
-2. Attach the 5 `refs/` pictures. The fonts are already in the project.
-3. Paste everything below the line, or attach it as a file with a short prompt.
-4. Do not push to `main` from AI Studio: that sends an app update to every installed copy. Download the ZIP and give it to Claude Code to check first.
+How to use: in AI Studio, open Haho Learn updated from GitHub `main`, and ask it to follow this file. Nothing needs to be attached.
 
 If AI Studio cannot make images, `IMAGES.md` has the same art as separate prompts.
 
@@ -34,7 +30,7 @@ The feeling to aim for: moving small, heavy, handmade clay tiles on a wooden bat
 First play: no text tutorial. A soft white fingertip dot drags the first block to its place, then waits. It repeats only after 6 idle seconds.
 
 ## Art direction
-Handmade clay and paper, like the attached Haho Learn pictures: soft daylight from the top left, rounded edges, warm and calm. Never flat grey boxes, neon, casino sparkle, stock icons, emoji or default Material styling.
+Handmade clay and paper, like the five pictures in `docs/prompts/susun-batik/refs/`: soft daylight from the top left, rounded edges, warm and calm. Never flat grey boxes, neon, casino sparkle, stock icons, emoji or default Material styling.
 
 **Make the art yourself.** Before you build the board, generate the 14 images in "Images to create" with your image generation tool, and save them in `res/drawable-nodpi/` under the exact names. Look at each result and make it again if it breaks a rule.
 - Generate them now, while building. The finished app must never call an image service or need the internet.
@@ -121,7 +117,7 @@ Check: put the six tiles side by side at 48dp in black and white. If two look al
 Write the TalkBack sentences in the same simple Bahasa Indonesia, and speak to the child as "kamu".
 
 ## Structure
-**Do not break Haho Learn.** Keep every existing screen, lesson, text and picture as it is. Never change `applicationId`, `versionCode`, `versionName`, `manifest.json`, signing, Gradle files, Firebase files, `.github/` or the lesson content. Never push to GitHub `main`, because that sends an update to children's tablets.
+**Do not break Haho Learn.** Keep every existing screen, lesson, text and picture as it is. Never change `applicationId`, `versionCode`, `versionName`, `manifest.json`, signing, Gradle files, Firebase files, `.github/` or the lesson content. Leave the version number alone: raising it sends an update to children's tablets. The owner decides when to push and release.
 
 Change existing files only for these connections:
 - Add `SUSUN_BATIK` to `AppScreen` in `HahoViewModel.kt` and handle it wherever `AppScreen` is matched. The system back button returns to where the child was.
