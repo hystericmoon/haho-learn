@@ -3,14 +3,24 @@
 Last updated: 2026-12-25
 
 ## Next up
-1. **Website is live: https://haho-learn.vercel.app** (auto-deploys from `main`). Open it with `?fps` on the old tablet and in Safari; neither is tested yet. If the tablet is under 60 FPS, build a lighter sea.
-2. Finish full Android developer registration (not the 50-device one) before sharing widely. *(Privacy policy page is live at https://haho-learn.vercel.app/privasi.)*
-3. *(Physical device)* Test **`v1.25 (build 27)`** + **`voice-pack` v14** on a real tablet: Juz 30 Stage Picker full-screen dim, `78. An-Naba` crisp digits, empty-star contrast across pastel cards, Japanese `Belajar Dulu` examples, `Cuaca dan Alam` audio, Qaidah single letters, and `Kelas 1–2` vs `Semua` voice picker.
-4. *(Optional QA)* Listen to `build/voice/higgs_v12/listen_41_short_mengaji.html` (`41/41`, `0` duration outliers) and `build/voice/higgs_v14/listen_v14_sample.html` (`12/120` spot-check).
-5. *(Optional housekeeping)* Decide whether to delete or keep the 8 old Dec 20–21 shootout/comparison scripts left untracked in `scripts/voice/`.
-6. *(App art and layout)* `st_istiqlal.webp` has a chipped dome, several `st_*.webp` stickers have scraps of white outline, and some button labels are cut off on narrow phones ("10 so…", "Simpan P…").
+1. **Decide on [PR 8](https://github.com/hystericmoon/haho-learn/pull/8)** (branch `claude/zen-gauss-8tcii7`, not merged): fixes labels cut off on narrow phones ("10 so…", "Simpan P…"). It changes the app, so merging it to `main` publishes to real tablets: ask the owner first. The version is not bumped there; without a bump, installed copies are not offered an update. Both PR 8 and later work edit this file, so keep both sides if it conflicts.
+2. **Website is live: https://haho-learn.vercel.app** (auto-deploys from `main`). Open it with `?fps` on the old tablet and in Safari; neither is tested yet. If the tablet is under 60 FPS, build a lighter sea.
+3. Finish full Android developer registration (not the 50-device one) before sharing widely. *(Privacy policy page is live at https://haho-learn.vercel.app/privasi.)*
+4. *(Physical device)* Test **`v1.25 (build 27)`** + **`voice-pack` v14** on a real tablet: Juz 30 Stage Picker full-screen dim, `78. An-Naba` crisp digits, empty-star contrast across pastel cards, Japanese `Belajar Dulu` examples, `Cuaca dan Alam` audio, Qaidah single letters, and `Kelas 1–2` vs `Semua` voice picker.
+5. *(Optional QA)* Listen to `build/voice/higgs_v12/listen_41_short_mengaji.html` (`41/41`, `0` duration outliers) and `build/voice/higgs_v14/listen_v14_sample.html` (`12/120` spot-check).
+6. *(Optional housekeeping)* Decide whether to delete or keep the 8 old Dec 20–21 shootout/comparison scripts left untracked in `scripts/voice/`.
+7. *(App art and layout)* `st_istiqlal.webp` has a chipped dome, and several `st_*.webp` stickers have scraps of white outline.
+8. *(Phones)* The update banner on Home covers the "Misi Selesai!" headline, and its `Perbarui` button is about 26dp tall (should be 48dp). Reported in PR 8, not fixed there.
+
+## First prompt to type
+Use this in Antigravity or AI Studio:
+
+```
+Read AGENTS.md, CLAUDE.md and docs/progress.md first, and follow all rules. Start from the newest main. Show me the "Next up" list in plain words and ask which task to do. Do not push to main or publish without my yes. Keep replies short and plain.
+```
 
 ## History
+- 2026-12-25: Handoff to Antigravity / AI Studio. The video work is all on `main` (PR 7). `content-growth` has nothing that `main` lacks and is behind it: update it first. Open work: PR 8.
 - 2026-12-25: Owner approved the vertical walkthrough video with no changes; [PR 7](https://github.com/hystericmoon/haho-learn/pull/7) merged to `main`.
 - 2026-12-24: Made the vertical walkthrough video on `claude/trusting-maxwell-t2vr8w`: `docs/video/haho-learn-tour.mp4`, 1080×1920, 60 fps, 2 min 6 s, no music. Real app screens on a phone on a Blender beach, 23 scenes from the opening to the parents' area. Sources and how to change it: `docs/video/tour/`.
 - 2026-12-24: Built the **Kebijakan Privasi** page on `content-growth` based on a full code audit of the app and website (`website/src/privasi.html`, `website/src/privacy.css`, `/privasi` rewrite in `website/vercel.json`, linked from `#parents` "Orang tua" and `#how` install sheets in `website/src/index.html`; publisher: **Haho Studios**, contact: `hosnirachmani@gmail.com`). Covers optional Google sign-in, Firebase Firestore cloud sync & App Check, on-device data, voice/mic/EveryAyah/GitHub voice packs, update checks, Vercel hosting, and parent data-deletion controls in simple Bahasa Indonesia with zero jargon, >= 48px touch targets, semantic landmarks, and keyboard/screen-reader support. Verified with `cd website && npm ci && npm run build && npm test` (`All good`, incl. new privacy page accessibility & viewport checks) and inspected phone + laptop screenshots. Skipped old-tablet FPS optimization because the FPS number was blank.
