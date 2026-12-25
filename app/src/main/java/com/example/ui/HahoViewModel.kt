@@ -93,6 +93,7 @@ enum class AppScreen {
     SCRAPBOOK,
     COPLAY,
     MENGAJI,
+    SUSUN_BATIK,
     PARENT_PIN_GATE,
     PARENT_DASHBOARD
 }
@@ -494,6 +495,7 @@ class HahoViewModel(
                     currentScreen == AppScreen.SCRAPBOOK ||
                     currentScreen == AppScreen.COPLAY ||
                     currentScreen == AppScreen.MENGAJI ||
+                    currentScreen == AppScreen.SUSUN_BATIK ||
                     currentScreen == AppScreen.PARENT_PIN_GATE ||
                     currentScreen == AppScreen.PARENT_DASHBOARD
 
@@ -2366,6 +2368,11 @@ class HahoViewModel(
         _homeState.update { it.copy(screen = AppScreen.MENGAJI) }
     }
 
+    fun openSusunBatik() {
+        speaker.stop()
+        _homeState.update { it.copy(screen = AppScreen.SUSUN_BATIK) }
+    }
+
     fun speakMengajiText(audioText: String) {
         if (audioText.isBlank()) return
         speaker.speak(SpeechUnits.option(audioText, SpeechUnits.AR))
@@ -2614,7 +2621,8 @@ class HahoViewModel(
             screen == AppScreen.SPEAKING ||
             screen == AppScreen.SCRAPBOOK ||
             screen == AppScreen.COPLAY ||
-            screen == AppScreen.MENGAJI
+            screen == AppScreen.MENGAJI ||
+            screen == AppScreen.SUSUN_BATIK
         if (isActivity && returnToParentAfterActivity) {
             returnToParentAfterActivity = false
             openParentDashboardUnlocked()

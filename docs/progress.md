@@ -10,7 +10,7 @@ Last updated: 2026-12-25
 5. *(Optional housekeeping)* Decide whether to delete or keep the 8 old Dec 20–21 shootout/comparison scripts left untracked in `scripts/voice/`.
 6. *(Physical device)* Check **v1.27 (build 29)**: update banner no longer covers the Home headline; stickers have clean edges.
 7. *(Promotion)* Post the Instagram carousel (`docs/promo/carousel/`) and the LinkedIn PDF (`docs/promo/linkedin/`); captions are in `docs/promo/captions.md`. Do item 2 before promoting widely.
-8. *(In Google AI Studio, after pulling `main`)* Build the Susun Batik mini game inside Haho Learn by following `docs/prompts/susun-batik/PROMPT.md`. It makes its own art (`IMAGES.md` is the backup). The owner then pushes to `main`; nothing is published until the version number goes up. Next, Claude Code checks the push and adds the play tickets and parent switch: `docs/mini-games-plan.md`. After it: Congklak, then Layangan.
+8. *(Next, in Claude Code after pushing to `main`)* Review the new **Susun Batik** game inside `Studio Belajar`, test dragging on a real tablet/phone, and add play tickets + parent switch per `docs/mini-games-plan.md`. After it: Congklak, then Layangan.
 
 ## First prompt to type
 Use this in Antigravity or AI Studio:
@@ -20,6 +20,7 @@ Read AGENTS.md, CLAUDE.md and docs/progress.md first, and follow all rules. Star
 ```
 
 ## History
+- 2026-12-25: Built **Susun Batik** inside Haho Learn (`com.example.games.susunbatik`, `SusunBatikHost.kt`, 5th tile in `StudioRoom`, zero version bump, zero Room migration): generated all 14 custom faceless 3D clay & woven-cotton WebP assets in `res/drawable-nodpi/batik_*.webp` (`1.2 MB` total), built pure Kotlin engine (`SusunBatikEngine.kt`, `SusunBatikModels.kt`, `SusunBatikSave.kt`), pre-baked tile/board cache + 30 recoloured cloths (`SusunBatikArtCache.kt`), zero-recomposition single-Canvas board + drag/arc/confetti/fingertip-hint (`SusunBatikBoardCanvas.kt`), 10-section cloth strip + 900 ms bamboo-rack unroll Cloth Finished + `Koleksi Kain` (`SusunBatikClothViews.kt`, `SusunBatikGame.kt`), tap-to-place + keyboard + TalkBack + reduced motion. Verified: 500-round bot tests on 7×7 & 8×8, Compose UI + PNG renders inspected (`360×780`, `780×360`, `1024×768`), `periksa_bahasa.py` (0 findings), full `:app:testDebugUnitTest` PASS, `:app:assembleDebug` PASS. Not yet tried on a physical tablet/emulator.
 - 2026-12-25: GitHub `main` is the shared source for AI Studio and Claude Code. A push to `main` no longer replaces the released app file; the app is published only when the version number goes up. The Susun Batik prompt now builds the game inside Haho Learn, with its own art. Not yet tried in AI Studio. Added `docs/mini-games-plan.md` ([PR 11](https://github.com/hystericmoon/haho-learn/pull/11)).
 - 2026-12-25: Released **`v1.27 (build 29)`** ([PR 10](https://github.com/hystericmoon/haho-learn/pull/10)): banner fix and clean stickers. Same app id and signing certificate as v1.26. Unit tests passed; not yet tried on a real tablet, and the full UI audit was not run. The voice pack is unchanged (v14).
 - 2026-12-25: Banner, stickers and promo carousel on `claude/trusting-maxwell-t2vr8w` (released in v1.27):

@@ -2453,6 +2453,7 @@ internal fun StudioRoom(
     onOpenTracing: () -> Unit,
     onOpenVoiceStudio: () -> Unit,
     onOpenCoPlay: () -> Unit,
+    onOpenSusunBatik: () -> Unit = {},
     modifier: Modifier = Modifier,
     isPhoneLandscape: Boolean = false
 ) {
@@ -2562,6 +2563,29 @@ internal fun StudioRoom(
                         )
                     }
                 }
+
+                // 5th studio activity on its own clean row so the 4 existing tiles stay unchanged
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    ClayGlassEntrance(delayMillis = 200, modifier = Modifier.weight(1f)) {
+                        StudioBigTile(
+                            title = "Susun Batik",
+                            description = "Susun ubin jadi kain",
+                            artworkRes = R.drawable.batik_tile_kawung,
+                            fillColor = Color(0xFFFFF1DC),
+                            lipColor = Color(0xFFE7CAA0),
+                            isWide = false,
+                            compact = true,
+                            roundedArtwork = true,
+                            tag = "open_susun_batik_cta",
+                            onClick = onOpenSusunBatik,
+                            modifier = Modifier.fillMaxWidth()
+                        )
+                    }
+                    Spacer(Modifier.weight(3f))
+                }
             } else {
                 Row(
                     modifier = Modifier.fillMaxWidth(),
@@ -2626,6 +2650,27 @@ internal fun StudioRoom(
                         )
                     }
                 }
+
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(if (isWide) 16.dp else 12.dp)
+                ) {
+                    ClayGlassEntrance(delayMillis = 240, modifier = Modifier.weight(1f)) {
+                        StudioBigTile(
+                            title = "Susun Batik",
+                            description = "Susun ubin jadi kain",
+                            artworkRes = R.drawable.batik_tile_kawung,
+                            fillColor = Color(0xFFFFF1DC),
+                            lipColor = Color(0xFFE7CAA0),
+                            isWide = isWide,
+                            roundedArtwork = true,
+                            tag = "open_susun_batik_cta",
+                            onClick = onOpenSusunBatik,
+                            modifier = Modifier.fillMaxWidth()
+                        )
+                    }
+                    Spacer(Modifier.weight(1f))
+                }
             }
         }
     }
@@ -2642,7 +2687,8 @@ private fun StudioBigTile(
     tag: String,
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
-    compact: Boolean = false
+    compact: Boolean = false,
+    roundedArtwork: Boolean = false
 ) {
     ClayGlassCard(
         fillColor = fillColor,
@@ -2676,14 +2722,19 @@ private fun StudioBigTile(
             Image(
                 painter = painterResource(id = artworkRes),
                 contentDescription = null,
-                contentScale = ContentScale.Fit,
-                modifier = Modifier.size(
-                    when {
-                        compact -> 64.dp
-                        isWide -> 108.dp
-                        else -> 84.dp
-                    }
-                )
+                contentScale = if (roundedArtwork) ContentScale.Crop else ContentScale.Fit,
+                modifier = Modifier
+                    .size(
+                        when {
+                            compact -> 64.dp
+                            isWide -> 108.dp
+                            else -> 84.dp
+                        }
+                    )
+                    .then(
+                        if (roundedArtwork) Modifier.clip(RoundedCornerShape(if (compact) 16.dp else 22.dp))
+                        else Modifier
+                    )
             )
             Text(
                 text = title,

@@ -144,6 +144,7 @@ fun HomeScreen(
     onOpenScrapbook: () -> Unit = {},
     onOpenCoPlay: () -> Unit = {},
     onOpenMengaji: () -> Unit = {},
+    onOpenSusunBatik: () -> Unit = {},
     onLaunchPinnedTopic: (UpcomingTopicItem) -> Unit = {},
     onOpenPhonicsStudio: (PhonicsMode) -> Unit,
     onSwitchChild: (Long) -> Unit,
@@ -361,7 +362,8 @@ fun HomeScreen(
                                     onOpenFlashcards = onOpenFlashcards,
                                     onOpenTracing = onOpenTracing,
                                     onOpenVoiceStudio = onOpenSpeaking,
-                                    onOpenCoPlay = onOpenCoPlay
+                                    onOpenCoPlay = onOpenCoPlay,
+                                    onOpenSusunBatik = onOpenSusunBatik
                                 )
                             }
 

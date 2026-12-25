@@ -344,6 +344,7 @@ internal fun HahoAppContent(
                     onOpenScrapbook = viewModel::openScrapbook,
                     onOpenCoPlay = viewModel::openCoPlay,
                     onOpenMengaji = viewModel::openMengaji,
+                    onOpenSusunBatik = viewModel::openSusunBatik,
                     onLaunchPinnedTopic = viewModel::launchPinnedTopic,
                     onOpenPhonicsStudio = viewModel::openPhonicsStudio,
                     onSwitchChild = viewModel::switchChildProfile,
@@ -498,6 +499,16 @@ internal fun HahoAppContent(
                     onStopSpeech = viewModel::stopMengajiSpeech,
                     onMarkPagePassed = viewModel::markMengajiPagePassed,
                     onSaveJuz30StageResult = viewModel::recordJuz30StageResult
+                )
+            }
+
+            AppScreen.SUSUN_BATIK -> {
+                val activeCloudKey = homeState.childProfiles
+                    .firstOrNull { it.id == homeState.activeChildId }
+                    ?.cloudKey ?: homeState.activeChildId
+                com.example.ui.screens.SusunBatikHost(
+                    childCloudKey = activeCloudKey,
+                    onExit = viewModel::exitActivity
                 )
             }
 
