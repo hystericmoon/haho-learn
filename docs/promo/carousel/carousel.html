@@ -1,0 +1,86 @@
+<!doctype html><html lang="id"><meta charset="utf-8"><title>Haho Learn – karusel promosi</title>
+<style>
+@font-face{font-family:Gummy;src:url(../../../app/src/main/res/font/sour_gummy_black.ttf)}
+@font-face{font-family:Quick;font-weight:600;src:url(../../../app/src/main/res/font/quicksand_semibold.ttf)}
+@font-face{font-family:Quick;font-weight:700;src:url(../../../app/src/main/res/font/quicksand_bold.ttf)}
+:root{--ink:#2B2748}
+*{box-sizing:border-box;margin:0}
+body{width:7560px;background:#fff;color:var(--ink);font:600 42px/1.35 Quick}
+#strip{position:relative;width:7560px;height:1350px;overflow:hidden;display:flex}
+section{position:relative;width:1080px;height:1350px;flex:none;overflow:hidden}
+h2{position:absolute;left:80px;right:80px;top:84px;font:400 108px/1.02 Gummy;letter-spacing:-1px;text-wrap:balance}
+p.sub{position:absolute;left:80px;right:80px;text-wrap:balance}
+img{display:block}
+.phone{position:absolute;border:14px solid var(--ink);border-radius:64px;overflow:hidden;background:#FFF8F0}
+.phone img{width:100%}
+.pop{position:absolute;overflow:hidden;box-shadow:0 14px 0 rgba(43,39,72,.2),0 0 0 8px #fff}
+.pop img{position:absolute}
+.art{position:absolute}
+#waves{position:absolute;left:0;bottom:0;width:7560px;height:230px;z-index:0}
+section>*{z-index:1}
+.btn{position:absolute;left:80px;right:80px;background:var(--ink);color:#fff;border-radius:44px;text-align:center;font:700 58px/1 Quick;padding:46px 0}
+ul{position:absolute;left:80px;right:80px;list-style:none;padding:0;font:400 90px/1.16 Gummy;letter-spacing:-1px}
+.num{font:700 .94em/1 Quick;-webkit-text-stroke:5px var(--ink)}
+</style>
+<body><div id="strip">
+
+<section style="background:url(../../../app/src/main/res/drawable-nodpi/clay_world_ocean_bg.webp) center/cover" aria-label="1">
+ <h2 style="font-size:138px;top:92px;line-height:.98">Minta main HP lagi?</h2>
+ <p class="sub" style="top:392px;font:700 60px/1.2 Quick">Kali ini boleh. Sambil belajar.</p>
+ <img class="art" src="../../../app/src/main/res/drawable-nodpi/clay_hero_ship.webp" style="width:500px;left:290px;top:500px" alt="">
+ <img class="art" src="../../../app/src/main/res/drawable-nodpi/clay_haho_logo.webp" style="width:330px;left:375px;top:1138px" alt="Haho Learn">
+</section>
+
+<section style="background:#FFDD75" aria-label="2">
+ <h2 style="font-size:102px;top:90px">Sepuluh pelajaran,<br>satu aplikasi</h2>
+ <p class="sub" style="top:330px">Dari Matematika sampai Mengaji, untuk SD kelas 1–6. Mengikuti Kurikulum Merdeka.</p>
+ <div class="phone" style="width:640px;height:1300px;left:220px;top:490px"><img src="../../video/tour/ui411/pelajaran-semua.webp" alt=""></div>
+</section>
+
+<section style="background:#BDEBD3" aria-label="3">
+ <h2>Bukan cuma benar atau salah</h2>
+ <p class="sub" style="top:330px">Setiap soal ada penjelasannya, jadi anak tahu alasannya.</p>
+ <div class="phone" style="width:600px;height:1300px;left:240px;top:490px"><img src="../../video/tour/ui411/quiz-2.webp" alt="" style="margin-top:-84px"></div>
+ <div class="pop" data-src="quiz-2" data-crop="40,1884,1002,214" style="left:90px;top:1100px;width:900px;border-radius:44px"></div>
+</section>
+
+<section style="background:#DCD1FF" aria-label="4">
+ <h2>Mengenal <span style="white-space:nowrap">Juz <b class="num">30</b></span> lewat puzzle</h2>
+ <p class="sub" style="top:330px">Lengkapi ayatnya, dengarkan bacaan qari, lalu lihat artinya.</p>
+ <div class="pop" data-src="juz-1" data-crop="14,918,1052,456" style="left:80px;top:530px;width:920px;border-radius:52px"></div>
+ <div class="pop" data-src="juz-1" data-crop="14,1436,1052,262" style="left:80px;top:985px;width:920px;border-radius:52px"></div>
+</section>
+
+<section style="background:#FFCDB2" aria-label="5">
+ <h2>Selesai belajar, dapat stiker</h2>
+ <p class="sub" style="top:330px">Ada 24 stiker Nusantara untuk dikumpulkan.</p>
+ <div id="stk"></div>
+</section>
+
+<section style="background:#BFE3FB" aria-label="6">
+ <h2>Ayah Bunda bisa ikut memantau</h2>
+ <p class="sub" style="top:330px">Lihat topik yang sudah selesai, tingkat penguasaan, dan laporan mingguan.</p>
+ <div class="phone" style="width:640px;height:1300px;left:220px;top:490px"><img src="../../video/tour/ui411/ortu-ringkasan-1.webp" alt=""></div>
+ <div class="pop" data-src="ortu-ringkasan-1" data-crop="44,414,1000,676" style="left:90px;top:700px;width:900px;border-radius:52px"></div>
+</section>
+
+<section style="background:#FFDD75" aria-label="7">
+ <ul style="top:90px"><li>Gratis.</li><li>Tanpa iklan.</li><li>Tidak wajib akun.</li><li>Bisa tanpa internet.</li></ul>
+ <img class="art" src="../../../app/src/main/res/drawable-nodpi/clay_books_abacus.webp" style="width:500px;left:290px;top:560px" alt="">
+ <div class="btn" style="top:985px">haho-learn.vercel.app</div>
+ <p class="sub" style="top:1165px;text-align:center;font-weight:700">Unduh untuk tablet dan HP Android</p>
+</section>
+</div>
+<script>
+const D='../../../app/src/main/res/drawable-nodpi/st_';
+// [name, centre x, centre y, box px, tilt]
+[['pinisi',250,600,310,-6],['gadang',560,575,250,5],['kelapa',850,610,280,8],
+ ['klepon',215,870,240,6],['istiqlal',545,880,310,-3],['rajaampat',870,895,270,-6],
+ ['batik',230,1130,260,-8],['lentera',540,1160,230,6],['bromo',850,1155,270,4]].forEach(([n,x,y,s,r])=>{
+ const i=new Image;i.src=D+n+'.webp';i.alt='';i.className='art';
+ i.style=`width:${s}px;height:${s}px;object-fit:contain;left:${x-s/2}px;top:${y-s/2}px;transform:rotate(${r}deg)`;stk.append(i)});
+document.querySelectorAll('.pop').forEach(p=>{
+ const [x,y,w,h]=p.dataset.crop.split(',').map(Number),k=parseFloat(p.style.width)/w;
+ p.style.height=h*k+'px';const i=new Image;i.src=`../../video/tour/ui411/${p.dataset.src}.webp`;i.alt='';
+ i.style=`width:${1080*k}px;left:${-x*k}px;top:${-y*k}px`;p.append(i)});
+</script></body></html>

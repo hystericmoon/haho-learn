@@ -8,8 +8,8 @@ Last updated: 2026-12-25
 3. *(Physical device)* Test **`v1.26 (build 28)`** + **`voice-pack` v14** on a real tablet, and the full button labels on a narrow phone: Juz 30 Stage Picker full-screen dim, `78. An-Naba` crisp digits, empty-star contrast across pastel cards, Japanese `Belajar Dulu` examples, `Cuaca dan Alam` audio, Qaidah single letters, and `Kelas 1–2` vs `Semua` voice picker.
 4. *(Optional QA)* Listen to `build/voice/higgs_v12/listen_41_short_mengaji.html` (`41/41`, `0` duration outliers) and `build/voice/higgs_v14/listen_v14_sample.html` (`12/120` spot-check).
 5. *(Optional housekeeping)* Decide whether to delete or keep the 8 old Dec 20–21 shootout/comparison scripts left untracked in `scripts/voice/`.
-6. *(App art and layout)* `st_istiqlal.webp` has a chipped dome, and several `st_*.webp` stickers have scraps of white outline.
-7. *(Phones)* The update banner on Home covers the "Misi Selesai!" headline, and its `Perbarui` button is about 26dp tall (should be 48dp). Reported in PR 8, not fixed there.
+6. *(Needs owner's yes)* Merge and release the banner + sticker fixes (branch `claude/trusting-maxwell-t2vr8w`): bump to v1.27 (build 29) first.
+7. *(Promotion)* Post the 7-slide Instagram carousel in `docs/promo/carousel/` (caption and alt text in its README). Do item 2 before promoting widely.
 
 ## First prompt to type
 Use this in Antigravity or AI Studio:
@@ -19,6 +19,10 @@ Read AGENTS.md, CLAUDE.md and docs/progress.md first, and follow all rules. Star
 ```
 
 ## History
+- 2026-12-25: Banner, stickers and promo carousel on `claude/trusting-maxwell-t2vr8w` (not released):
+  - Home update banner no longer covers "Misi Selesai!" / "Lanjut Belajar": the headline starts below the measured top stack. The `Perbarui` button is 48dp tall; the label is now "Ada versi baru v…" so it fits one line at 360dp. New always-on test: `HomeUpdateBannerTest` (4 screen sizes).
+  - Rebuilt the chipped dome in `st_istiqlal.webp` and removed loose white outline scraps from 9 other `st_*.webp` stickers.
+  - Made a 7-slide Instagram carousel in Bahasa Indonesia: `docs/promo/carousel/`.
 - 2026-12-25: Released **`v1.26 (build 28)`**: button labels and lesson titles are no longer cut off on narrow phones (PR 8). The voice pack is unchanged (v14).
 - 2026-12-25: Handoff to Antigravity / AI Studio. The video work is all on `main` (PR 7). `content-growth` has nothing that `main` lacks and is behind it: update it first.
 - 2026-12-25: Owner approved the vertical walkthrough video with no changes; [PR 7](https://github.com/hystericmoon/haho-learn/pull/7) merged to `main`.
