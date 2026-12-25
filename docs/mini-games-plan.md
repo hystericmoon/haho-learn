@@ -16,7 +16,7 @@ Other ideas: Layar Nusantara, Jalur Air, Warung Haho.
 - Parents get an on/off switch and a daily limit.
 
 ## Merging the Susun Batik ZIP
-Treat the ZIP as untrusted: unzip it in an empty folder outside the repo and read it before copying. Take only package `com.example.games.susunbatik` and `batik_*` resources. Do not take its Gradle files, `applicationId`, signing or Firebase setup.
+Treat the ZIP as untrusted: unzip it in an empty folder outside the repo and read it before copying. The ZIP is the whole Haho Learn project with the game added. Compare it with `main`, then take only package `com.example.games.susunbatik`, `batik_*` resources, its tests, the host file, and the small edits for `AppScreen` and the Studio tile. Do not take its Gradle files, `applicationId`, signing or Firebase setup.
 
 Check: no eyes or faces in any image, the 500-round bot test, no network or storage code in the game, WebP sizes, and dragging on the old tablet.
 

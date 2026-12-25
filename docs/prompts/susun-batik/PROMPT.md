@@ -1,16 +1,16 @@
 # Susun Batik: prompt for Google AI Studio (native Android)
 
 How to use:
-1. In AI Studio, start a **new** Android app. Do not open Haho Learn there.
-2. Attach the `refs/` pictures and the `fonts/` files if AI Studio lets you. AI Studio makes the art itself.
-3. Paste everything below the line.
-4. When it plays well, download the ZIP and give it to Claude Code to merge into Haho Learn.
+1. In AI Studio, open the **Haho Learn** project, updated from GitHub `main`.
+2. Attach the 5 `refs/` pictures. The fonts are already in the project.
+3. Paste everything below the line, or attach it as a file with a short prompt.
+4. Do not push to `main` from AI Studio: that sends an app update to every installed copy. Download the ZIP and give it to Claude Code to check first.
 
 If AI Studio cannot make images, `IMAGES.md` has the same art as separate prompts.
 
 ---
 
-Build **Susun Batik**, a native Android block puzzle for Indonesian children aged 6 to 12. Kotlin and Jetpack Compose only. It will be merged into an existing app called Haho Learn, so follow the structure section exactly.
+Build **Susun Batik**, a native Android block puzzle for Indonesian children aged 6 to 12. Kotlin and Jetpack Compose only. It is a new screen inside the existing Haho Learn app, which is the project you have open. It is not a separate app. Read `AGENTS.md` and `CLAUDE.md` first, and follow the structure section exactly.
 
 The feeling to aim for: moving small, heavy, handmade clay tiles on a wooden batik workbench. Every pick-up, drop and finished line must feel good. Graphics quality is the top priority after a smooth frame rate.
 
@@ -53,7 +53,7 @@ Tile colours: soga brown `#8A4F26`, indigo `#2B4A7F`, mengkudu red `#A83A32`, le
 
 **Cloth strip.** Ten cloth sections with a stitched edge. Each cleared line prints one more section of the real motif.
 
-**UI.** Cream surfaces `#FFF8F0`, text `#2D2A4A`, main button `#FFD54F` with lip `#E0AD24` and dark text. Buttons are pills with a 4dp clay lip that press down. Headings use Sour Gummy, all other text Quicksand. Bundle both font files.
+**UI.** Cream surfaces `#FFF8F0`, text `#2D2A4A`, main button `#FFD54F` with lip `#E0AD24` and dark text. Buttons are pills with a 4dp clay lip that press down. Headings use Sour Gummy, all other text Quicksand. Both fonts are already in `res/font/`; reuse them.
 
 **Hard rule:** no people, animals, faces, eyes or mouths anywhere, including icons and patterns.
 
@@ -120,9 +120,18 @@ Check: put the six tiles side by side at 48dp in black and white. If two look al
 
 Write the TalkBack sentences in the same simple Bahasa Indonesia, and speak to the child as "kamu".
 
-## Structure (needed for the merge)
-- minSdk 24, single activity, single module. Compose BOM 2024.09.00 and Material 3. No newer Compose APIs, no experimental ones, no extra libraries.
-- All game code goes in the package `com.example.games.susunbatik`. All resources start with `batik_`, except the two fonts.
+## Structure
+**Do not break Haho Learn.** Keep every existing screen, lesson, text and picture as it is. Never change `applicationId`, `versionCode`, `versionName`, `manifest.json`, signing, Gradle files, Firebase files, `.github/` or the lesson content. Never push to GitHub `main`, because that sends an update to children's tablets.
+
+Change existing files only for these connections:
+- Add `SUSUN_BATIK` to `AppScreen` in `HahoViewModel.kt` and handle it wherever `AppScreen` is matched. The system back button returns to where the child was.
+- Add one more `StudioBigTile` to `StudioRoom` in `SchoolbagHome.kt`: title "Susun Batik", description "Susun ubin jadi kain", picture `batik_tile_kawung`. Keep the four existing tiles unchanged. On every screen size the new tile must be fully visible or reachable by scrolling, with no cut-off text.
+- Add one small host file outside the game package. It saves the game separately for each child, using the active child's `cloudKey`, connects `onSound` to `ClaySoundEffects`, and passes `isReducedMotionEnabled()`.
+
+Do not build play tickets, limits or parent settings. They come later.
+
+- Keep the project as it is: minSdk 24, Compose BOM 2024.09.00 and Material 3. No newer Compose APIs, no experimental ones, no extra libraries.
+- All game code goes in the package `com.example.games.susunbatik`. All new resources start with `batik_`.
 - One entry point:
 
 ```kotlin
@@ -138,10 +147,10 @@ fun SusunBatikGame(
 )
 ```
 
-- The game never stores data, plays sound, opens a network connection or asks for a permission. `MainActivity` is only a small demo: it holds the save in SharedPreferences and shows the game full screen.
+- The game never stores data, plays sound, opens a network connection or asks for a permission. The host file does the saving and the sound.
 - `SusunBatikSave` turns into a JSON string and back using `org.json` only.
 - The rules live in `SusunBatikEngine`, pure Kotlin with a seeded random generator and no Android or Compose imports.
-- No Firebase, Gemini API, login, analytics or ads.
+- The game itself uses no Firebase, Gemini API, login, analytics or ads. Leave the ones Haho Learn already has alone.
 - Rotating the device or leaving the app never loses the round.
 
 ## Work in this order
@@ -150,5 +159,6 @@ fun SusunBatikGame(
 3. The board, tiles and dragging. Make these feel excellent before anything else.
 4. The cloth strip, finish screen and collection.
 5. Accessibility and reduced motion.
+6. The Studio tile and the host file.
 
-Before you say it is done, run it in the emulator in portrait and landscape and check: tiles look raised and wells look pressed in; the motifs are easy to tell apart at 48dp; nothing is cut off or overlapping; dragging is smooth; no face or animal appears anywhere. Fix what fails, then tell me in short, plain words what works and what does not.
+Before you say it is done, run it in the emulator in portrait and landscape and check: tiles look raised and wells look pressed in; the motifs are easy to tell apart at 48dp; nothing is cut off or overlapping; dragging is smooth; no face or animal appears anywhere; the rest of Haho Learn still opens and works, and its existing tests pass. Fix what fails, then list every existing file you changed and tell me in short, plain words what works and what does not.

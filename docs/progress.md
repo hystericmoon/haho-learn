@@ -10,7 +10,7 @@ Last updated: 2026-12-25
 5. *(Optional housekeeping)* Decide whether to delete or keep the 8 old Dec 20–21 shootout/comparison scripts left untracked in `scripts/voice/`.
 6. *(Physical device)* Check **v1.27 (build 29)**: update banner no longer covers the Home headline; stickers have clean edges.
 7. *(Promotion)* Post the Instagram carousel (`docs/promo/carousel/`) and the LinkedIn PDF (`docs/promo/linkedin/`); captions are in `docs/promo/captions.md`. Do item 2 before promoting widely.
-8. *(Owner, in Google AI Studio)* Build the Susun Batik mini game as a **new** Android app: paste `docs/prompts/susun-batik/PROMPT.md`; it asks AI Studio to make the art too (`IMAGES.md` is the backup). Download the ZIP and hand it to Claude Code, which merges package `com.example.games.susunbatik` and adds the play tickets, Studio entry and parent switch. Plan, ticket rules and merge steps: `docs/mini-games-plan.md`. After it: Congklak, then Layangan.
+8. *(Owner, in Google AI Studio)* Build the Susun Batik mini game **inside the Haho Learn project** (not a separate app) with `docs/prompts/susun-batik/PROMPT.md`; it asks AI Studio to make the art too (`IMAGES.md` is the backup). Do not push to `main` from AI Studio. Download the ZIP and hand it to Claude Code, which checks it, takes only the game and its connections, and adds the play tickets and parent switch. Plan, ticket rules and merge steps: `docs/mini-games-plan.md`. After it: Congklak, then Layangan.
 
 ## First prompt to type
 Use this in Antigravity or AI Studio:
