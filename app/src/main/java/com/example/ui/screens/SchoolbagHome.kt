@@ -2457,10 +2457,12 @@ internal fun StudioRoom(
     onOpenCoPlay: () -> Unit,
     onOpenSusunBatik: () -> Unit = {},
     onOpenCongklak: () -> Unit = {},
+    onOpenEngklek: () -> Unit = {},
     modifier: Modifier = Modifier,
     isPhoneLandscape: Boolean = false,
     susunBatik: SusunBatikPlayState = SusunBatikPlayState(),
-    congklak: SusunBatikPlayState = SusunBatikPlayState()
+    congklak: SusunBatikPlayState = SusunBatikPlayState(),
+    engklek: SusunBatikPlayState = SusunBatikPlayState()
 ) {
     Box(
         modifier = modifier
@@ -2570,7 +2572,7 @@ internal fun StudioRoom(
                 }
 
                 // Mini-game tiles on their own clean row so the 4 existing tiles stay unchanged
-                val visibleGames = (if (susunBatik.enabled) 1 else 0) + (if (congklak.enabled) 1 else 0)
+                val visibleGames = (if (susunBatik.enabled) 1 else 0) + (if (congklak.enabled) 1 else 0) + (if (engklek.enabled) 1 else 0)
                 if (visibleGames > 0) {
                     Row(
                         modifier = Modifier.fillMaxWidth(),
@@ -2612,7 +2614,27 @@ internal fun StudioRoom(
                                 )
                             }
                         }
-                        Spacer(Modifier.weight((4 - visibleGames).toFloat()))
+                        if (engklek.enabled) {
+                            ClayGlassEntrance(delayMillis = 280, modifier = Modifier.weight(1f)) {
+                                StudioBigTile(
+                                    title = "Engklek",
+                                    description = "Lempar gaco, lalu lompat",
+                                    artworkRes = R.drawable.egk_tile,
+                                    fillColor = Color(0xFFF4E6D6),
+                                    lipColor = Color(0xFFD4B598),
+                                    isWide = false,
+                                    compact = true,
+                                    roundedArtwork = true,
+                                    badge = { PlayTicketBadge(engklek, tag = "engklek_badge") },
+                                    tag = "open_engklek_cta",
+                                    onClick = onOpenEngklek,
+                                    modifier = Modifier.fillMaxWidth()
+                                )
+                            }
+                        }
+                        if (visibleGames < 4) {
+                            Spacer(Modifier.weight((4 - visibleGames).toFloat()))
+                        }
                     }
                 }
             } else {
@@ -2680,49 +2702,66 @@ internal fun StudioRoom(
                     }
                 }
 
-                val visibleGames = (if (susunBatik.enabled) 1 else 0) + (if (congklak.enabled) 1 else 0)
-                if (visibleGames > 0) {
+                val gameTiles = buildList<@Composable (Modifier) -> Unit> {
+                    if (susunBatik.enabled) add { mod ->
+                        ClayGlassEntrance(delayMillis = 240, modifier = mod) {
+                            StudioBigTile(
+                                title = "Susun Batik",
+                                description = "Susun ubin jadi kain",
+                                artworkRes = R.drawable.batik_tile_kawung,
+                                fillColor = Color(0xFFFFF1DC),
+                                lipColor = Color(0xFFE7CAA0),
+                                isWide = isWide,
+                                roundedArtwork = true,
+                                badge = { PlayTicketBadge(susunBatik, tag = "susun_batik_badge") },
+                                tag = "open_susun_batik_cta",
+                                onClick = onOpenSusunBatik,
+                                modifier = Modifier.fillMaxWidth()
+                            )
+                        }
+                    }
+                    if (congklak.enabled) add { mod ->
+                        ClayGlassEntrance(delayMillis = 280, modifier = mod) {
+                            StudioBigTile(
+                                title = "Congklak",
+                                description = "Kumpulkan biji terbanyak",
+                                artworkRes = R.drawable.cgk_tile,
+                                fillColor = Color(0xFFF6E7D4),
+                                lipColor = Color(0xFFD8B894),
+                                isWide = isWide,
+                                roundedArtwork = true,
+                                badge = { PlayTicketBadge(congklak, tag = "congklak_badge") },
+                                tag = "open_congklak_cta",
+                                onClick = onOpenCongklak,
+                                modifier = Modifier.fillMaxWidth()
+                            )
+                        }
+                    }
+                    if (engklek.enabled) add { mod ->
+                        ClayGlassEntrance(delayMillis = 320, modifier = mod) {
+                            StudioBigTile(
+                                title = "Engklek",
+                                description = "Lempar gaco, lalu lompat",
+                                artworkRes = R.drawable.egk_tile,
+                                fillColor = Color(0xFFF4E6D6),
+                                lipColor = Color(0xFFD4B598),
+                                isWide = isWide,
+                                roundedArtwork = true,
+                                badge = { PlayTicketBadge(engklek, tag = "engklek_badge") },
+                                tag = "open_engklek_cta",
+                                onClick = onOpenEngklek,
+                                modifier = Modifier.fillMaxWidth()
+                            )
+                        }
+                    }
+                }
+                gameTiles.chunked(2).forEach { pair ->
                     Row(
                         modifier = Modifier.fillMaxWidth(),
                         horizontalArrangement = Arrangement.spacedBy(if (isWide) 16.dp else 12.dp)
                     ) {
-                        if (susunBatik.enabled) {
-                            ClayGlassEntrance(delayMillis = 240, modifier = Modifier.weight(1f)) {
-                                StudioBigTile(
-                                    title = "Susun Batik",
-                                    description = "Susun ubin jadi kain",
-                                    artworkRes = R.drawable.batik_tile_kawung,
-                                    fillColor = Color(0xFFFFF1DC),
-                                    lipColor = Color(0xFFE7CAA0),
-                                    isWide = isWide,
-                                    roundedArtwork = true,
-                                    badge = { PlayTicketBadge(susunBatik, tag = "susun_batik_badge") },
-                                    tag = "open_susun_batik_cta",
-                                    onClick = onOpenSusunBatik,
-                                    modifier = Modifier.fillMaxWidth()
-                                )
-                            }
-                        }
-                        if (congklak.enabled) {
-                            ClayGlassEntrance(delayMillis = 280, modifier = Modifier.weight(1f)) {
-                                StudioBigTile(
-                                    title = "Congklak",
-                                    description = "Kumpulkan biji terbanyak",
-                                    artworkRes = R.drawable.cgk_tile,
-                                    fillColor = Color(0xFFF6E7D4),
-                                    lipColor = Color(0xFFD8B894),
-                                    isWide = isWide,
-                                    roundedArtwork = true,
-                                    badge = { PlayTicketBadge(congklak, tag = "congklak_badge") },
-                                    tag = "open_congklak_cta",
-                                    onClick = onOpenCongklak,
-                                    modifier = Modifier.fillMaxWidth()
-                                )
-                            }
-                        }
-                        if (visibleGames == 1) {
-                            Spacer(Modifier.weight(1f))
-                        }
+                        pair.forEach { render -> render(Modifier.weight(1f)) }
+                        if (pair.size == 1) Spacer(Modifier.weight(1f))
                     }
                 }
             }

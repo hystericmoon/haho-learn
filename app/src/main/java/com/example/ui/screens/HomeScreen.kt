@@ -150,6 +150,8 @@ fun HomeScreen(
     onOpenSusunBatikCollection: () -> Unit = {},
     onOpenCongklak: () -> Unit = {},
     onOpenCongklakCollection: () -> Unit = {},
+    onOpenEngklek: () -> Unit = {},
+    onOpenEngklekCollection: () -> Unit = {},
     onSpeakUiText: (String) -> Unit = {},
     onLaunchPinnedTopic: (UpcomingTopicItem) -> Unit = {},
     onOpenPhonicsStudio: (PhonicsMode) -> Unit,
@@ -267,10 +269,10 @@ fun HomeScreen(
             },
             onShowCollection = {
                 playGate = null
-                if (playGateTarget == "congklak") {
-                    onOpenCongklakCollection()
-                } else {
-                    onOpenSusunBatikCollection()
+                when (playGateTarget) {
+                    "congklak" -> onOpenCongklakCollection()
+                    "engklek" -> onOpenEngklekCollection()
+                    else -> onOpenSusunBatikCollection()
                 }
             },
             onDismiss = { playGate = null }
@@ -411,8 +413,18 @@ fun HomeScreen(
                                             playGate = gate
                                         }
                                     },
+                                    onOpenEngklek = {
+                                        val gate = state.engklek.gate
+                                        if (gate == SusunBatikGate.OPEN) {
+                                            onOpenEngklek()
+                                        } else {
+                                            playGateTarget = "engklek"
+                                            playGate = gate
+                                        }
+                                    },
                                     susunBatik = state.susunBatik,
-                                    congklak = state.congklak
+                                    congklak = state.congklak,
+                                    engklek = state.engklek
                                 )
                             }
 

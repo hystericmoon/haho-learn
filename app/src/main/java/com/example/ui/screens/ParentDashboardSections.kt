@@ -1046,9 +1046,11 @@ internal fun SusunBatikSettingsCard(
     onSelectLimit: (Int) -> Unit,
     modifier: Modifier = Modifier,
     congklakState: SusunBatikPlayState = SusunBatikPlayState(),
-    onToggleCongklak: (Boolean) -> Unit = {}
+    onToggleCongklak: (Boolean) -> Unit = {},
+    engklekState: SusunBatikPlayState = SusunBatikPlayState(),
+    onToggleEngklek: (Boolean) -> Unit = {}
 ) {
-    val anyEnabled = state.enabled || congklakState.enabled
+    val anyEnabled = state.enabled || congklakState.enabled || engklekState.enabled
     ClayGlassCard(
         fillColor = if (anyEnabled) ClayMintTint else ClayGlassWhite,
         lipColor = ClayCardLip,
@@ -1144,6 +1146,49 @@ internal fun SusunBatikSettingsCard(
                     modifier = Modifier
                         .testTag("toggle_congklak_switch")
                         .semantics { contentDescription = "Main Congklak" }
+                )
+            }
+            Row(
+                horizontalArrangement = Arrangement.spacedBy(10.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Image(
+                    painter = painterResource(id = R.drawable.egk_tile),
+                    contentDescription = null,
+                    contentScale = ContentScale.Crop,
+                    modifier = Modifier
+                        .size(38.dp)
+                        .clip(RoundedCornerShape(10.dp))
+                )
+                Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                    Text(
+                        text = "Main Engklek",
+                        style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
+                        color = ClayCocoa
+                    )
+                    Text(
+                        text = if (engklekState.enabled) {
+                            "Aktif · Muncul di Studio Belajar"
+                        } else {
+                            "Tidak aktif · Disembunyikan dari Studio Belajar"
+                        },
+                        style = MaterialTheme.typography.bodySmall,
+                        color = ClayCocoa
+                    )
+                }
+                Switch(
+                    checked = engklekState.enabled,
+                    onCheckedChange = onToggleEngklek,
+                    colors = SwitchDefaults.colors(
+                        checkedThumbColor = SurfaceWhite,
+                        checkedTrackColor = ForestTeal,
+                        uncheckedThumbColor = ClayCocoa,
+                        uncheckedTrackColor = ClayGlassWhite,
+                        uncheckedBorderColor = ClayCardLip
+                    ),
+                    modifier = Modifier
+                        .testTag("toggle_engklek_switch")
+                        .semantics { contentDescription = "Main Engklek" }
                 )
             }
             Text(
