@@ -9,7 +9,8 @@ Last updated: 2026-12-25
 4. *(Optional QA)* Listen to `build/voice/higgs_v12/listen_41_short_mengaji.html` (`41/41`, `0` duration outliers) and `build/voice/higgs_v14/listen_v14_sample.html` (`12/120` spot-check).
 5. *(Optional housekeeping)* Decide whether to delete or keep the 8 old Dec 20–21 shootout/comparison scripts left untracked in `scripts/voice/`.
 6. *(Needs owner's yes)* Merge and release the banner + sticker fixes (branch `claude/trusting-maxwell-t2vr8w`): bump to v1.27 (build 29) first.
-7. *(Promotion)* Post the 7-slide Instagram carousel in `docs/promo/carousel/` (caption and alt text in its README). Do item 2 before promoting widely.
+7. *(Promotion)* Post the Instagram carousel (`docs/promo/carousel/`) and the LinkedIn PDF (`docs/promo/linkedin/`); captions are in `docs/promo/captions.md`. Do item 2 before promoting widely.
+8. *(Needs owner's choice)* Reward mini games: plan and playable sketch at https://claude.ai/artifact/Afov3BAF9cAe13KAGycnpZ. Recommended first game: Layar Nusantara, after a speed test on the old tablet. Nothing is built in the app yet.
 
 ## First prompt to type
 Use this in Antigravity or AI Studio:
