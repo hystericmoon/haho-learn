@@ -2458,11 +2458,13 @@ internal fun StudioRoom(
     onOpenSusunBatik: () -> Unit = {},
     onOpenCongklak: () -> Unit = {},
     onOpenEngklek: () -> Unit = {},
+    onOpenLayangan: () -> Unit = {},
     modifier: Modifier = Modifier,
     isPhoneLandscape: Boolean = false,
     susunBatik: SusunBatikPlayState = SusunBatikPlayState(),
     congklak: SusunBatikPlayState = SusunBatikPlayState(),
-    engklek: SusunBatikPlayState = SusunBatikPlayState()
+    engklek: SusunBatikPlayState = SusunBatikPlayState(),
+    layangan: SusunBatikPlayState = SusunBatikPlayState()
 ) {
     Box(
         modifier = modifier
@@ -2572,7 +2574,10 @@ internal fun StudioRoom(
                 }
 
                 // Mini-game tiles on their own clean row so the 4 existing tiles stay unchanged
-                val visibleGames = (if (susunBatik.enabled) 1 else 0) + (if (congklak.enabled) 1 else 0) + (if (engklek.enabled) 1 else 0)
+                val visibleGames = (if (susunBatik.enabled) 1 else 0) +
+                    (if (congklak.enabled) 1 else 0) +
+                    (if (engklek.enabled) 1 else 0) +
+                    (if (layangan.enabled) 1 else 0)
                 if (visibleGames > 0) {
                     Row(
                         modifier = Modifier.fillMaxWidth(),
@@ -2628,6 +2633,24 @@ internal fun StudioRoom(
                                     badge = { PlayTicketBadge(engklek, tag = "engklek_badge") },
                                     tag = "open_engklek_cta",
                                     onClick = onOpenEngklek,
+                                    modifier = Modifier.fillMaxWidth()
+                                )
+                            }
+                        }
+                        if (layangan.enabled) {
+                            ClayGlassEntrance(delayMillis = 320, modifier = Modifier.weight(1f)) {
+                                StudioBigTile(
+                                    title = "Layangan",
+                                    description = "Tarik benang, naik ke awan",
+                                    artworkRes = R.drawable.lyg_tile,
+                                    fillColor = Color(0xFFE1F1FB),
+                                    lipColor = Color(0xFFA8CBE0),
+                                    isWide = false,
+                                    compact = true,
+                                    roundedArtwork = true,
+                                    badge = { PlayTicketBadge(layangan, tag = "layangan_badge") },
+                                    tag = "open_layangan_cta",
+                                    onClick = onOpenLayangan,
                                     modifier = Modifier.fillMaxWidth()
                                 )
                             }
@@ -2750,6 +2773,23 @@ internal fun StudioRoom(
                                 badge = { PlayTicketBadge(engklek, tag = "engklek_badge") },
                                 tag = "open_engklek_cta",
                                 onClick = onOpenEngklek,
+                                modifier = Modifier.fillMaxWidth()
+                            )
+                        }
+                    }
+                    if (layangan.enabled) add { mod ->
+                        ClayGlassEntrance(delayMillis = 360, modifier = mod) {
+                            StudioBigTile(
+                                title = "Layangan",
+                                description = "Tarik benang, naik ke awan",
+                                artworkRes = R.drawable.lyg_tile,
+                                fillColor = Color(0xFFE1F1FB),
+                                lipColor = Color(0xFFA8CBE0),
+                                isWide = isWide,
+                                roundedArtwork = true,
+                                badge = { PlayTicketBadge(layangan, tag = "layangan_badge") },
+                                tag = "open_layangan_cta",
+                                onClick = onOpenLayangan,
                                 modifier = Modifier.fillMaxWidth()
                             )
                         }

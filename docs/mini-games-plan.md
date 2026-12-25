@@ -5,8 +5,9 @@ Full plan with playable sketches (private): https://claude.ai/artifact/Afov3BAF9
 ## Order
 1. Susun Batik: done and on `main` (not released, not yet tried on the old tablet)
 2. Congklak: done and on `main` (PR #14, not released, not yet tried on the old tablet)
-3. Engklek: built, connected to shared play tickets (PR open, waiting for merge; not yet tried on the old tablet)
-4. Then Layangan (after a speed test on the old tablet), Dam-daman, Kelereng, Bola Bekel
+3. Engklek: done and on `main` (PR #15, not released, not yet tried on the old tablet)
+4. Layangan: built, connected to shared play tickets (PR open, waiting for merge; not yet tried on the old tablet)
+5. Then Dam-daman, Kelereng, Bola Bekel
 
 Other ideas: Layar Nusantara, Jalur Air, Warung Haho.
 

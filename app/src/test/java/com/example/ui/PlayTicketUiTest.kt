@@ -339,25 +339,30 @@ class PlayTicketUiTest {
             var play by mutableStateOf(SusunBatikPlayState())
             var congklak by mutableStateOf(SusunBatikPlayState())
             var engklek by mutableStateOf(SusunBatikPlayState())
+            var layangan by mutableStateOf(SusunBatikPlayState())
             show(qualifiers, scale, {
                 SusunBatikSettingsCard(
                     state = play,
                     congklakState = congklak,
                     engklekState = engklek,
+                    layanganState = layangan,
                     onToggle = { play = play.copy(enabled = it) },
                     onToggleCongklak = { congklak = congklak.copy(enabled = it) },
                     onToggleEngklek = { engklek = engklek.copy(enabled = it) },
+                    onToggleLayangan = { layangan = layangan.copy(enabled = it) },
                     onSelectLimit = {
                         choices += it
                         play = play.copy(dailyLimit = it)
                         congklak = congklak.copy(dailyLimit = it)
                         engklek = engklek.copy(dailyLimit = it)
+                        layangan = layangan.copy(dailyLimit = it)
                     }
                 )
             }) { scenario ->
                 composeRule.onNodeWithText("Main Susun Batik").assertIsDisplayed()
                 composeRule.onNodeWithText("Main Congklak").assertIsDisplayed()
                 composeRule.onNodeWithText("Main Engklek").assertIsDisplayed()
+                composeRule.onNodeWithText("Main Layangan").assertIsDisplayed()
                 composeRule.onNodeWithText("1 permainan").assertIsDisplayed()
                 composeRule.onNodeWithText("2 permainan").assertIsDisplayed()
                 composeRule.onNodeWithText("Aktif · Tiket main didapat setelah Misi Harian atau topik baru selesai")
@@ -375,6 +380,10 @@ class PlayTicketUiTest {
                 // Engklek is still on, so daily limit stays visible.
                 composeRule.onNodeWithText("Batas main per hari").assertIsDisplayed()
                 composeRule.onNodeWithTag("toggle_engklek_switch").performClick()
+                idle()
+                // Layangan is still on, so daily limit stays visible.
+                composeRule.onNodeWithText("Batas main per hari").assertIsDisplayed()
+                composeRule.onNodeWithTag("toggle_layangan_switch").performClick()
                 idle()
                 composeRule.onNodeWithText("Tidak aktif · Permainan tidak muncul di Studio Belajar").assertIsDisplayed()
                 composeRule.onNodeWithText("Batas main per hari").assertDoesNotExist()

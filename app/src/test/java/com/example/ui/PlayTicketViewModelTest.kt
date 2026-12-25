@@ -18,14 +18,19 @@ import com.example.games.congklak.CongklakSave
 import com.example.games.engklek.EngklekEngine
 import com.example.games.engklek.EngklekSave
 import com.example.games.engklek.TossOutcome
+import com.example.games.layangan.LayanganEngine
+import com.example.games.layangan.LayanganInput
+import com.example.games.layangan.LayanganSave
 import com.example.games.susunbatik.BatikClothCatalog
 import com.example.games.susunbatik.SusunBatikEngine
 import com.example.games.susunbatik.SusunBatikSave
 import com.example.ui.screens.CONGKLAK_PREFS
 import com.example.ui.screens.ENGKLEK_PREFS
+import com.example.ui.screens.LAYANGAN_PREFS
 import com.example.ui.screens.SUSUN_BATIK_PREFS
 import com.example.ui.screens.congklakSaveKey
 import com.example.ui.screens.engklekSaveKey
+import com.example.ui.screens.layanganSaveKey
 import com.example.ui.screens.susunBatikSaveKey
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.runBlocking
@@ -50,6 +55,7 @@ class PlayTicketViewModelTest {
     private lateinit var batik: SharedPreferences
     private lateinit var congklakPrefs: SharedPreferences
     private lateinit var engklekPrefs: SharedPreferences
+    private lateinit var layanganPrefs: SharedPreferences
     private lateinit var repo: CurriculumRepository
     private lateinit var vm: HahoViewModel
 
@@ -71,6 +77,8 @@ class PlayTicketViewModelTest {
         congklakPrefs.edit().clear().commit()
         engklekPrefs = context.getSharedPreferences(ENGKLEK_PREFS, Context.MODE_PRIVATE)
         engklekPrefs.edit().clear().commit()
+        layanganPrefs = context.getSharedPreferences(LAYANGAN_PREFS, Context.MODE_PRIVATE)
+        layanganPrefs.edit().clear().commit()
         repo = CurriculumRepository(context, HahoDatabase.getInstance(context).hahoDao())
         runBlocking(Dispatchers.IO) {
             repo.ensureDefaultChildProfile()
@@ -87,7 +95,8 @@ class PlayTicketViewModelTest {
             currentUserDisplayName = null,
             susunBatikPrefs = batik,
             congklakPrefs = congklakPrefs,
-            engklekPrefs = engklekPrefs
+            engklekPrefs = engklekPrefs,
+            layanganPrefs = layanganPrefs
         )
         waitFor("grade picker") { vm.homeState.value.screen == AppScreen.GRADE_PICKER }
         vm.selectKelas(1)
@@ -271,18 +280,21 @@ class PlayTicketViewModelTest {
         assertTrue(vm.scenarioState.value.earnedTicket)
         assertEquals(2, ticketState.tickets)
 
-        // Turning off all three stops earning tickets and preserves existing tickets.
+        // Turning off all four stops earning tickets and preserves existing tickets.
         vm.setCongklakEnabled(false)
         vm.setEngklekEnabled(false)
+        vm.setLayanganEnabled(false)
         vm.setSusunBatikDailyLimit(1)
         assertFalse(vm.homeState.value.congklak.enabled)
         assertFalse(vm.homeState.value.engklek.enabled)
+        assertFalse(vm.homeState.value.layangan.enabled)
         finishScenario(SubjectKey.PANCASILA, scenarios[2])
         assertFalse(vm.scenarioState.value.earnedTicket)
         assertEquals(2, ticketState.tickets)
         vm.setSusunBatikEnabled(true)
         vm.setCongklakEnabled(true)
         vm.setEngklekEnabled(true)
+        vm.setLayanganEnabled(true)
         assertEquals(2, ticketState.tickets)
         assertEquals(1, ticketState.dailyLimit)
     }
@@ -327,6 +339,32 @@ class PlayTicketViewModelTest {
         assertEquals(0, vm.homeState.value.engklek.tickets)
         assertTrue(vm.homeState.value.engklek.inProgress)
         assertEquals(SusunBatikGate.OPEN, vm.homeState.value.engklek.gate)
+    }
+
+    @Test
+    fun layanganSharesTicketsAndOpensFreeWhenInProgress() {
+        val today = DailyMissionEngine.todayDateKey()
+        audio.edit().putString("play_tickets_$cloudKey", "2|$today|2|0|0").commit()
+        vm.openLayangan()
+        vm.onLayanganRoundStarted()
+        assertEquals(1, vm.homeState.value.layangan.tickets)
+        assertEquals(1, vm.homeState.value.susunBatik.tickets)
+        assertEquals(1, vm.homeState.value.congklak.tickets)
+        assertEquals(1, vm.homeState.value.engklek.tickets)
+
+        val started = LayanganEngine.step(
+            LayanganEngine.createGame(),
+            LayanganInput(pulling = true, pullStrength = 0.8f),
+            1f / 30f
+        ).state
+        layanganPrefs.edit().putString(
+            layanganSaveKey(cloudKey),
+            LayanganSave(activeGame = started).toJsonString()
+        ).commit()
+        vm.onLayanganRoundStarted()
+        assertEquals(0, vm.homeState.value.layangan.tickets)
+        assertTrue(vm.homeState.value.layangan.inProgress)
+        assertEquals(SusunBatikGate.OPEN, vm.homeState.value.layangan.gate)
     }
 
     @Test

@@ -228,6 +228,10 @@ fun HahoLearnApp(
                     engklekPrefs = app.getSharedPreferences(
                         com.example.ui.screens.ENGKLEK_PREFS,
                         Context.MODE_PRIVATE
+                    ),
+                    layanganPrefs = app.getSharedPreferences(
+                        com.example.ui.screens.LAYANGAN_PREFS,
+                        Context.MODE_PRIVATE
                     )
                 )
             }
@@ -362,6 +366,8 @@ internal fun HahoAppContent(
                     onOpenCongklakCollection = { viewModel.openCongklak(startInCollection = true) },
                     onOpenEngklek = viewModel::openEngklek,
                     onOpenEngklekCollection = { viewModel.openEngklek(startInCollection = true) },
+                    onOpenLayangan = viewModel::openLayangan,
+                    onOpenLayanganCollection = { viewModel.openLayangan(startInCollection = true) },
                     onSpeakUiText = viewModel::speakUiText,
                     onLaunchPinnedTopic = viewModel::launchPinnedTopic,
                     onOpenPhonicsStudio = viewModel::openPhonicsStudio,
@@ -562,6 +568,20 @@ internal fun HahoAppContent(
                 )
             }
 
+            AppScreen.LAYANGAN -> {
+                val activeCloudKey = homeState.childProfiles
+                    .firstOrNull { it.id == homeState.activeChildId }
+                    ?.cloudKey ?: homeState.activeChildId
+                com.example.ui.screens.LayanganHost(
+                    childCloudKey = activeCloudKey,
+                    onExit = viewModel::exitActivity,
+                    canStartRound = homeState.layangan.canStartRound,
+                    onRoundStarted = viewModel::onLayanganRoundStarted,
+                    startInCollection = homeState.layanganStartInCollection,
+                    dailyLimitReached = homeState.layangan.limitReached
+                )
+            }
+
             AppScreen.PARENT_PIN_GATE -> {
                 ParentPinGateScreen(
                     state = parentState,
@@ -595,6 +615,7 @@ internal fun HahoAppContent(
                     onToggleSusunBatik = viewModel::setSusunBatikEnabled,
                     onToggleCongklak = viewModel::setCongklakEnabled,
                     onToggleEngklek = viewModel::setEngklekEnabled,
+                    onToggleLayangan = viewModel::setLayanganEnabled,
                     onSelectSusunBatikLimit = viewModel::setSusunBatikDailyLimit,
                     onSelectSessionSize = viewModel::setSessionSize,
                     onToggleSfx = viewModel::setSfxEnabled,
