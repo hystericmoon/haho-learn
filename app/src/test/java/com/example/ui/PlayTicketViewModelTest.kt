@@ -15,12 +15,17 @@ import com.example.data.model.CurriculumTopic
 import com.example.data.update.AppUpdateManager
 import com.example.games.congklak.CongklakEngine
 import com.example.games.congklak.CongklakSave
+import com.example.games.engklek.EngklekEngine
+import com.example.games.engklek.EngklekSave
+import com.example.games.engklek.TossOutcome
 import com.example.games.susunbatik.BatikClothCatalog
 import com.example.games.susunbatik.SusunBatikEngine
 import com.example.games.susunbatik.SusunBatikSave
 import com.example.ui.screens.CONGKLAK_PREFS
+import com.example.ui.screens.ENGKLEK_PREFS
 import com.example.ui.screens.SUSUN_BATIK_PREFS
 import com.example.ui.screens.congklakSaveKey
+import com.example.ui.screens.engklekSaveKey
 import com.example.ui.screens.susunBatikSaveKey
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.runBlocking
@@ -44,6 +49,7 @@ class PlayTicketViewModelTest {
     private lateinit var audio: SharedPreferences
     private lateinit var batik: SharedPreferences
     private lateinit var congklakPrefs: SharedPreferences
+    private lateinit var engklekPrefs: SharedPreferences
     private lateinit var repo: CurriculumRepository
     private lateinit var vm: HahoViewModel
 
@@ -63,6 +69,8 @@ class PlayTicketViewModelTest {
         batik.edit().clear().commit()
         congklakPrefs = context.getSharedPreferences(CONGKLAK_PREFS, Context.MODE_PRIVATE)
         congklakPrefs.edit().clear().commit()
+        engklekPrefs = context.getSharedPreferences(ENGKLEK_PREFS, Context.MODE_PRIVATE)
+        engklekPrefs.edit().clear().commit()
         repo = CurriculumRepository(context, HahoDatabase.getInstance(context).hahoDao())
         runBlocking(Dispatchers.IO) {
             repo.ensureDefaultChildProfile()
@@ -78,7 +86,8 @@ class PlayTicketViewModelTest {
             currentUserEmail = null,
             currentUserDisplayName = null,
             susunBatikPrefs = batik,
-            congklakPrefs = congklakPrefs
+            congklakPrefs = congklakPrefs,
+            engklekPrefs = engklekPrefs
         )
         waitFor("grade picker") { vm.homeState.value.screen == AppScreen.GRADE_PICKER }
         vm.selectKelas(1)
@@ -262,15 +271,18 @@ class PlayTicketViewModelTest {
         assertTrue(vm.scenarioState.value.earnedTicket)
         assertEquals(2, ticketState.tickets)
 
-        // Turning off both stops earning tickets and preserves existing tickets.
+        // Turning off all three stops earning tickets and preserves existing tickets.
         vm.setCongklakEnabled(false)
+        vm.setEngklekEnabled(false)
         vm.setSusunBatikDailyLimit(1)
         assertFalse(vm.homeState.value.congklak.enabled)
+        assertFalse(vm.homeState.value.engklek.enabled)
         finishScenario(SubjectKey.PANCASILA, scenarios[2])
         assertFalse(vm.scenarioState.value.earnedTicket)
         assertEquals(2, ticketState.tickets)
         vm.setSusunBatikEnabled(true)
         vm.setCongklakEnabled(true)
+        vm.setEngklekEnabled(true)
         assertEquals(2, ticketState.tickets)
         assertEquals(1, ticketState.dailyLimit)
     }
@@ -294,6 +306,27 @@ class PlayTicketViewModelTest {
         assertEquals(0, vm.homeState.value.congklak.tickets)
         assertTrue(vm.homeState.value.congklak.inProgress)
         assertEquals(SusunBatikGate.OPEN, vm.homeState.value.congklak.gate)
+    }
+
+    @Test
+    fun engklekSharesTicketsAndOpensFreeWhenInProgress() {
+        val today = DailyMissionEngine.todayDateKey()
+        audio.edit().putString("play_tickets_$cloudKey", "2|$today|2|0|0").commit()
+        vm.openEngklek()
+        vm.onEngklekRoundStarted()
+        assertEquals(1, vm.homeState.value.engklek.tickets)
+        assertEquals(1, vm.homeState.value.susunBatik.tickets)
+        assertEquals(1, vm.homeState.value.congklak.tickets)
+
+        val g = (EngklekEngine.tossDirectToTarget(EngklekEngine.createGame()) as TossOutcome.Hit).state
+        engklekPrefs.edit().putString(
+            engklekSaveKey(cloudKey),
+            EngklekSave(activeGame = g).toJsonString()
+        ).commit()
+        vm.onEngklekRoundStarted()
+        assertEquals(0, vm.homeState.value.engklek.tickets)
+        assertTrue(vm.homeState.value.engklek.inProgress)
+        assertEquals(SusunBatikGate.OPEN, vm.homeState.value.engklek.gate)
     }
 
     @Test

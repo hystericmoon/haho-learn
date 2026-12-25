@@ -18,8 +18,10 @@ import com.example.data.PlayTicketEarn
 import com.example.data.PlayTicketEngine
 import com.example.data.PlayTicketState
 import com.example.games.congklak.CongklakSave
+import com.example.games.engklek.EngklekSave
 import com.example.games.susunbatik.SusunBatikSave
 import com.example.ui.screens.congklakSaveKey
+import com.example.ui.screens.engklekSaveKey
 import com.example.ui.screens.susunBatikSaveKey
 import com.example.data.DynamicQuestionEngine
 import com.example.data.FlashcardDeck
@@ -104,6 +106,7 @@ enum class AppScreen {
     MENGAJI,
     SUSUN_BATIK,
     CONGKLAK,
+    ENGKLEK,
     PARENT_PIN_GATE,
     PARENT_DASHBOARD
 }
@@ -202,6 +205,8 @@ data class HomeUiState(
     val susunBatikStartInCollection: Boolean = false,
     val congklak: MiniGamePlayState = MiniGamePlayState(),
     val congklakStartInCollection: Boolean = false,
+    val engklek: MiniGamePlayState = MiniGamePlayState(),
+    val engklekStartInCollection: Boolean = false,
     val schoolType: String = SchoolType.UMUM.id,
     val sessionSize: Int = DynamicQuestionEngine.DEFAULT_SESSION_SIZE,
     val sfxEnabled: Boolean = true,
@@ -391,7 +396,8 @@ class HahoViewModel(
     private val currentUserDisplayName: String?,
     /** Where Susun Batik keeps its saved cloths; read to know whether one is in progress. */
     private val susunBatikPrefs: SharedPreferences? = null,
-    private val congklakPrefs: SharedPreferences? = null
+    private val congklakPrefs: SharedPreferences? = null,
+    private val engklekPrefs: SharedPreferences? = null
 ) : ViewModel() {
 
     private val _homeState = MutableStateFlow(
@@ -518,6 +524,7 @@ class HahoViewModel(
                     currentScreen == AppScreen.MENGAJI ||
                     currentScreen == AppScreen.SUSUN_BATIK ||
                     currentScreen == AppScreen.CONGKLAK ||
+                    currentScreen == AppScreen.ENGKLEK ||
                     currentScreen == AppScreen.PARENT_PIN_GATE ||
                     currentScreen == AppScreen.PARENT_DASHBOARD
 
@@ -543,6 +550,7 @@ class HahoViewModel(
                 val juz30Stars = activeChild?.let { juz30StageStarsFor(it.cloudKey) } ?: emptyMap()
                 val susunBatik = activeChild?.let { susunBatikStateFor(it.cloudKey) } ?: MiniGamePlayState()
                 val congklak = activeChild?.let { congklakStateFor(it.cloudKey) } ?: MiniGamePlayState()
+                val engklek = activeChild?.let { engklekStateFor(it.cloudKey) } ?: MiniGamePlayState()
                 val activeBuddy = activeChild?.let { paperBuddyFor(it.cloudKey) } ?: PaperBuddy.ORIGAMI_BOAT
                 val scrapbookScene = activeChild?.let { scrapbookSceneFor(it.cloudKey) } ?: "kebun"
                 val scrapbookItems = activeChild?.let { scrapbookPlacementsFor(it.cloudKey) } ?: emptyList()
@@ -604,6 +612,7 @@ class HahoViewModel(
                         juz30StageStars = juz30Stars,
                         susunBatik = susunBatik,
                         congklak = congklak,
+                        engklek = engklek,
                         schoolType = schoolType,
                         autoUpdateEnabled = autoUpdate,
                         updateManifestUrl = manifestUrl,
@@ -1138,8 +1147,11 @@ class HahoViewModel(
     private fun isCongklakEnabledFor(cloudKey: Long): Boolean =
         runCatching { audioPrefs.getBoolean("congklak_on_$cloudKey", true) }.getOrDefault(true)
 
+    private fun isEngklekEnabledFor(cloudKey: Long): Boolean =
+        runCatching { audioPrefs.getBoolean("engklek_on_$cloudKey", true) }.getOrDefault(true)
+
     private fun isAnyMiniGameEnabledFor(cloudKey: Long): Boolean =
-        isSusunBatikEnabledFor(cloudKey) || isCongklakEnabledFor(cloudKey)
+        isSusunBatikEnabledFor(cloudKey) || isCongklakEnabledFor(cloudKey) || isEngklekEnabledFor(cloudKey)
 
     private fun miniGameDailyLimitFor(cloudKey: Long): Int = PlayTicketEngine.sanitizeLimit(
         runCatching {
@@ -1166,6 +1178,12 @@ class HahoViewModel(
         return game.movesPlayed > 0 && !game.isFinished
     }
 
+    private fun isEngklekInProgress(cloudKey: Long): Boolean {
+        val raw = runCatching { engklekPrefs?.getString(engklekSaveKey(cloudKey), null) }.getOrNull()
+        val game = EngklekSave.fromJsonString(raw).activeGame ?: return false
+        return game.firstTossLanded && !game.isFinished
+    }
+
     private fun susunBatikStateFor(cloudKey: Long): MiniGamePlayState {
         val tickets = PlayTicketEngine.rollOver(playTicketsFor(cloudKey), DailyMissionEngine.todayDateKey())
         return MiniGamePlayState(
@@ -1188,6 +1206,17 @@ class HahoViewModel(
         )
     }
 
+    private fun engklekStateFor(cloudKey: Long): MiniGamePlayState {
+        val tickets = PlayTicketEngine.rollOver(playTicketsFor(cloudKey), DailyMissionEngine.todayDateKey())
+        return MiniGamePlayState(
+            enabled = isEngklekEnabledFor(cloudKey),
+            tickets = tickets.balance,
+            dailyLimit = miniGameDailyLimitFor(cloudKey),
+            playedToday = tickets.playedToday,
+            inProgress = isEngklekInProgress(cloudKey)
+        )
+    }
+
     private fun activeChild(): ChildProfileEntity? {
         val state = _homeState.value
         return state.childProfiles.firstOrNull { it.id == state.activeChildId }
@@ -1197,7 +1226,8 @@ class HahoViewModel(
         val child = activeChild() ?: return
         val freshBatik = susunBatikStateFor(child.cloudKey)
         val freshCongklak = congklakStateFor(child.cloudKey)
-        _homeState.update { it.copy(susunBatik = freshBatik, congklak = freshCongklak) }
+        val freshEngklek = engklekStateFor(child.cloudKey)
+        _homeState.update { it.copy(susunBatik = freshBatik, congklak = freshCongklak, engklek = freshEngklek) }
     }
 
     /** Returns true only when a ticket was really added. */
@@ -1247,6 +1277,9 @@ class HahoViewModel(
     /** Called by Congklak when a new game gets its first move. */
     fun onCongklakRoundStarted() = spendPlayTicket()
 
+    /** Called by Engklek when a new game gets its first landed toss. */
+    fun onEngklekRoundStarted() = spendPlayTicket()
+
     fun setSusunBatikEnabled(enabled: Boolean) {
         val child = activeChild() ?: return
         audioPrefs.edit().putBoolean("susun_batik_on_${child.cloudKey}", enabled).apply()
@@ -1256,6 +1289,12 @@ class HahoViewModel(
     fun setCongklakEnabled(enabled: Boolean) {
         val child = activeChild() ?: return
         audioPrefs.edit().putBoolean("congklak_on_${child.cloudKey}", enabled).apply()
+        refreshMiniGames()
+    }
+
+    fun setEngklekEnabled(enabled: Boolean) {
+        val child = activeChild() ?: return
+        audioPrefs.edit().putBoolean("engklek_on_${child.cloudKey}", enabled).apply()
         refreshMiniGames()
     }
 
@@ -1271,6 +1310,7 @@ class HahoViewModel(
         audioPrefs.edit().remove("play_tickets_$cloudKey").apply()
         susunBatikPrefs?.edit()?.remove(susunBatikSaveKey(cloudKey))?.apply()
         congklakPrefs?.edit()?.remove(congklakSaveKey(cloudKey))?.apply()
+        engklekPrefs?.edit()?.remove(engklekSaveKey(cloudKey))?.apply()
     }
 
     fun setSchoolType(schoolType: SchoolType) {
@@ -1295,6 +1335,7 @@ class HahoViewModel(
                     audioPrefs.edit()
                         .remove("susun_batik_on_$cloudKey")
                         .remove("congklak_on_$cloudKey")
+                        .remove("engklek_on_$cloudKey")
                         .remove("susun_batik_limit_$cloudKey")
                         .apply()
                 }
@@ -2566,6 +2607,14 @@ class HahoViewModel(
         }
     }
 
+    fun openEngklek(startInCollection: Boolean = false) {
+        speaker.stop()
+        refreshMiniGames()
+        _homeState.update {
+            it.copy(screen = AppScreen.ENGKLEK, engklekStartInCollection = startInCollection)
+        }
+    }
+
     /** Reads a short piece of app text (a dialog) aloud. */
     fun speakUiText(text: String) {
         speaker.speak(SpeechUnits.option(text, SpeechUnits.ID))
@@ -2824,8 +2873,9 @@ class HahoViewModel(
             screen == AppScreen.COPLAY ||
             screen == AppScreen.MENGAJI ||
             screen == AppScreen.SUSUN_BATIK ||
-            screen == AppScreen.CONGKLAK
-        if (screen == AppScreen.SUSUN_BATIK || screen == AppScreen.CONGKLAK) refreshMiniGames()
+            screen == AppScreen.CONGKLAK ||
+            screen == AppScreen.ENGKLEK
+        if (screen == AppScreen.SUSUN_BATIK || screen == AppScreen.CONGKLAK || screen == AppScreen.ENGKLEK) refreshMiniGames()
         if (isActivity && returnToParentAfterActivity) {
             returnToParentAfterActivity = false
             openParentDashboardUnlocked()

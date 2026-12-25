@@ -4,8 +4,8 @@ Full plan with playable sketches (private): https://claude.ai/artifact/Afov3BAF9
 
 ## Order
 1. Susun Batik: done and on `main` (not released, not yet tried on the old tablet)
-2. Congklak: built in Google AI Studio, repaired and connected to shared play tickets (PR open, waiting for merge; not yet tried on the old tablet)
-3. Engklek: prompt ready in `docs/prompts/engklek/PROMPT.md` (next after Congklak is merged)
+2. Congklak: done and on `main` (PR #14, not released, not yet tried on the old tablet)
+3. Engklek: built, connected to shared play tickets (PR open, waiting for merge; not yet tried on the old tablet)
 4. Then Layangan (after a speed test on the old tablet), Dam-daman, Kelereng, Bola Bekel
 
 Other ideas: Layar Nusantara, Jalur Air, Warung Haho.
