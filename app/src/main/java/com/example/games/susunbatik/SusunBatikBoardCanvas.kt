@@ -6,12 +6,15 @@ import androidx.compose.foundation.gestures.awaitEachGesture
 import androidx.compose.foundation.gestures.awaitFirstDown
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.sizeIn
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableLongStateOf
+import androidx.compose.runtime.rememberUpdatedState
+import androidx.compose.runtime.snapshotFlow
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Alignment
@@ -25,6 +28,7 @@ import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.drawscope.withTransform
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.input.key.Key
 import androidx.compose.ui.input.key.KeyEventType
@@ -38,16 +42,20 @@ import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.ui.layout.positionInRoot
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalHapticFeedback
+import androidx.compose.ui.platform.LocalViewConfiguration
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.onClick
 import androidx.compose.ui.semantics.role
+import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.collectLatest
 import kotlin.math.PI
 import kotlin.math.cos
 import kotlin.math.floor
@@ -89,6 +97,9 @@ internal data class BoardMetrics(
     }
 }
 
+/** Start time of an animation that has not had its first frame yet. */
+internal const val UNSTARTED = Long.MIN_VALUE
+
 /** Pre-allocated confetti particle for multi-line clear bursts (zero per-frame allocation). */
 internal class ConfettiParticle {
     var active: Boolean = false
@@ -100,7 +111,7 @@ internal class ConfettiParticle {
     var vRot: Float = 0f
     var sizePx: Float = 10f
     var color: Color = SusunBatikPalette.GoldGlow
-    var startNanos: Long = 0L
+    var startNanos: Long = UNSTARTED
     var durationNanos: Long = 650_000_000L
 }
 
@@ -110,25 +121,37 @@ internal class FlyingTileAnim(
     val startRoot: Offset,
     val endRoot: Offset,
     val controlRoot: Offset,
-    val startNanos: Long,
+    val delayNanos: Long,
     val durationNanos: Long
-)
+) {
+    var startNanos: Long = UNSTARTED
+}
 
 /** Brief squash animation when a block lands into the wells. */
 internal class LandingSquashAnim(
     val row: Int,
     val col: Int,
-    val startNanos: Long,
     val durationNanos: Long = 200_000_000L
-)
+) {
+    var startNanos: Long = UNSTARTED
+}
 
 /**
  * Zero-recomposition animation & drag state holder.
- * Every field mutated during pointer dragging or 60fps animation is read strictly inside
- * Canvas draw blocks via [drawTick], so dragging triggers 0 composable recompositions.
+ * Plain fields are read inside Canvas draw blocks, which subscribe to one of the three ticks
+ * ([overlayTick], [boardTick], [trayTick]) so each canvas redraws only when what it shows changes.
+ * All animation times are frame times, stamped by the first [stepAnimations] that sees them.
  */
 internal class SusunBatikMotionController {
-    var drawTick by mutableLongStateOf(0L)
+    var overlayTick by mutableLongStateOf(0L)
+        private set
+    var boardTick by mutableLongStateOf(0L)
+        private set
+    var trayTick by mutableLongStateOf(0L)
+        private set
+
+    /** Bumped when the frame loop must (re)check for work. */
+    var wakeCount by mutableLongStateOf(0L)
         private set
 
     var rootTopLeftInWindow: Offset = Offset.Zero
@@ -136,24 +159,41 @@ internal class SusunBatikMotionController {
     var clothStripRectRoot: Rect = Rect.Zero
     val traySlotRectsRoot: Array<Rect> = Array(SusunBatikEngine.TRAY_SIZE) { Rect.Zero }
     var trayCellPx: Int = 36
+    var reducedMotion: Boolean = false
 
-    // Active drag state (read only inside Canvas draw lambdas)
+    /** True while input must be ignored (the last line is still flying into the cloth). */
+    var inputLocked: Boolean = false
+
+    // Active drag state (read only inside Canvas draw lambdas). One drag at a time,
+    // owned by the tray slot [draggingTrayIndex].
     var draggingTrayIndex: Int = -1
+        private set
     var draggingBlock: BatikTrayBlock? = null
-    var dragOriginRoot: Offset = Offset.Zero
+        private set
     var dragCurrentRoot: Offset = Offset.Zero
-    var dragStartNanos: Long = 0L
+        private set
+    var dragStartNanos: Long = UNSTARTED
+        private set
     var dragIsTouch: Boolean = true
+        private set
     var dragSnapAnchor: GridCell? = null
+        private set
     var previewRows: Set<Int> = emptySet()
+        private set
     var previewCols: Set<Int> = emptySet()
+        private set
 
     // Glide-back animation when dropped on invalid area (180ms)
     var returningTrayIndex: Int = -1
+        private set
     var returningBlock: BatikTrayBlock? = null
+        private set
     var returnFromRoot: Offset = Offset.Zero
+        private set
     var returnToRoot: Offset = Offset.Zero
-    var returnStartNanos: Long = 0L
+        private set
+    var returnStartNanos: Long = UNSTARTED
+        private set
 
     // Keyboard & tap selection highlight
     var selectedTrayIndex: Int = -1
@@ -166,11 +206,21 @@ internal class SusunBatikMotionController {
 
     // First-play fingertip hint (repeats only after 6 idle seconds, stops on first interaction)
     var hintActive: Boolean = false
+        private set
     var hintTrayIndex: Int = -1
+        private set
     var hintTargetCell: GridCell? = null
-    var hintCycleStartNanos: Long = 0L
+        private set
+    var hintCycleStartNanos: Long = UNSTARTED
+        private set
+    /** The hint is in its idle gap: nothing moves, so the frame loop sleeps. */
+    var isHintResting: Boolean = false
+        private set
 
     var lastFrameNanos: Long = 0L
+
+    val isDragging: Boolean
+        get() = draggingTrayIndex >= 0
 
     val hiddenTrayIndex: Int
         get() = when {
@@ -179,47 +229,75 @@ internal class SusunBatikMotionController {
             else -> -1
         }
 
+    /** Time since [startNanos] on the frame clock; 0 before the first frame. */
+    fun elapsedSince(startNanos: Long): Long =
+        if (startNanos == UNSTARTED) 0L else (lastFrameNanos - startNanos).coerceAtLeast(0L)
+
     fun requestDraw() {
-        drawTick++
+        overlayTick++
+    }
+
+    fun invalidateBoard() {
+        boardTick++
+    }
+
+    fun invalidateTray() {
+        trayTick++
+    }
+
+    private fun wakeFrameLoop() {
+        wakeCount++
+        requestDraw()
     }
 
     fun hasRunningFrameLoop(): Boolean {
-        if (draggingBlock != null || returningBlock != null) return true
+        // A held block only needs frames while it grows from tray size to board size.
+        if (draggingBlock != null && !reducedMotion &&
+            (dragStartNanos == UNSTARTED || lastFrameNanos - dragStartNanos < PICK_GROW_NANOS)
+        ) {
+            return true
+        }
+        if (returningBlock != null) return true
         if (flyingTiles.isNotEmpty() || landingSquashes.isNotEmpty()) return true
-        if (hintActive && hintTrayIndex >= 0 && hintTargetCell != null) return true
+        if (hintActive && !isHintResting) return true
         for (p in confettiPool) {
             if (p.active) return true
         }
         return false
     }
 
+    /** Starts a drag owned by [trayIndex]. Refused while another drag is active. */
     fun startDrag(
         trayIndex: Int,
         block: BatikTrayBlock,
         fingerRoot: Offset,
-        isTouch: Boolean,
-        nowNanos: Long
-    ) {
+        isTouch: Boolean
+    ): Boolean {
+        if (isDragging || inputLocked) return false
         stopHint()
         returningTrayIndex = -1
         returningBlock = null
         draggingTrayIndex = trayIndex
         draggingBlock = block
-        dragOriginRoot = traySlotRectsRoot[trayIndex].center
         dragCurrentRoot = fingerRoot
-        dragStartNanos = nowNanos
+        dragStartNanos = UNSTARTED
         dragIsTouch = isTouch
         dragSnapAnchor = null
         previewRows = emptySet()
         previewCols = emptySet()
-        requestDraw()
+        invalidateBoard()
+        invalidateTray()
+        wakeFrameLoop()
+        return true
     }
 
     fun updateDrag(
+        trayIndex: Int,
         fingerRoot: Offset,
         roundState: SusunBatikRoundState,
         density: Float
     ) {
+        if (trayIndex != draggingTrayIndex) return
         val block = draggingBlock ?: return
         dragCurrentRoot = fingerRoot
         val liftPx = if (dragIsTouch) TOUCH_LIFT_DP * density else 0f
@@ -241,45 +319,76 @@ internal class SusunBatikMotionController {
                 floatCol = floatCol,
                 maxCellDistance = SNAP_CELL_RADIUS
             )
-            dragSnapAnchor = snap
-            if (snap != null) {
-                val (rows, cols) = SusunBatikEngine.previewCompletedLines(
-                    roundState,
-                    block.shape,
-                    snap.row,
-                    snap.col
-                )
-                previewRows = rows
-                previewCols = cols
-            } else {
-                previewRows = emptySet()
-                previewCols = emptySet()
+            if (snap != dragSnapAnchor) {
+                dragSnapAnchor = snap
+                if (snap != null) {
+                    val (rows, cols) = SusunBatikEngine.previewCompletedLines(
+                        roundState,
+                        block.shape,
+                        snap.row,
+                        snap.col
+                    )
+                    previewRows = rows
+                    previewCols = cols
+                } else {
+                    previewRows = emptySet()
+                    previewCols = emptySet()
+                }
+                invalidateBoard()
             }
         }
         requestDraw()
     }
 
-    fun cancelDragWithGlide(nowNanos: Long, density: Float, reducedMotion: Boolean) {
+    /**
+     * Ends the drag owned by [trayIndex] on release. Returns the snap cell, or null when the
+     * block does not fit (it then glides back). Ignored for a tray slot that owns no drag.
+     */
+    fun finishDrag(trayIndex: Int, density: Float): GridCell? {
+        if (trayIndex != draggingTrayIndex) return null
         val block = draggingBlock
-        val idx = draggingTrayIndex
-        if (block != null && idx in 0 until SusunBatikEngine.TRAY_SIZE && !reducedMotion) {
+        val snap = dragSnapAnchor
+        if (snap == null && block != null && !reducedMotion) {
             val liftPx = if (dragIsTouch) TOUCH_LIFT_DP * density else 0f
-            returningTrayIndex = idx
+            returningTrayIndex = trayIndex
             returningBlock = block
             returnFromRoot = Offset(dragCurrentRoot.x, dragCurrentRoot.y - liftPx)
-            returnToRoot = traySlotRectsRoot[idx].center
-            returnStartNanos = nowNanos
+            returnToRoot = traySlotRectsRoot[trayIndex].center
+            returnStartNanos = UNSTARTED
+            wakeFrameLoop()
         }
         clearActiveDrag()
+        return snap
     }
 
-    fun clearActiveDrag() {
+    /** Drops an unfinished drag without placing anything. */
+    fun cancelDrag(trayIndex: Int) {
+        if (trayIndex == draggingTrayIndex) clearActiveDrag()
+    }
+
+    private fun clearActiveDrag() {
         draggingTrayIndex = -1
         draggingBlock = null
         dragSnapAnchor = null
         previewRows = emptySet()
         previewCols = emptySet()
+        invalidateBoard()
+        invalidateTray()
         requestDraw()
+    }
+
+    /**
+     * Forgets every drag and animation, e.g. when the play screen goes away. Writes no state
+     * when nothing is active (the canvases that would read it are going away too).
+     */
+    fun resetTransient() {
+        if (isDragging) clearActiveDrag()
+        returningTrayIndex = -1
+        returningBlock = null
+        flyingTiles.clear()
+        landingSquashes.clear()
+        for (p in confettiPool) p.active = false
+        stopHint()
     }
 
     fun updateSelectionPreview(
@@ -298,24 +407,24 @@ internal class SusunBatikMotionController {
             previewRows = emptySet()
             previewCols = emptySet()
         }
+        invalidateBoard()
         requestDraw()
     }
 
-    fun triggerLandingSquash(placedCells: List<GridCell>, nowNanos: Long, reducedMotion: Boolean) {
+    fun triggerLandingSquash(placedCells: List<GridCell>) {
         if (reducedMotion) return
         for (cell in placedCells) {
-            landingSquashes.add(LandingSquashAnim(cell.row, cell.col, nowNanos))
+            landingSquashes.add(LandingSquashAnim(cell.row, cell.col))
         }
-        requestDraw()
+        invalidateBoard()
+        wakeFrameLoop()
     }
 
     fun triggerLineClearEffects(
         clearedTiles: List<ClearedTile>,
         linesClearedNow: Int,
         totalLinesAfter: Int,
-        nowNanos: Long,
-        density: Float,
-        reducedMotion: Boolean
+        density: Float
     ) {
         if (reducedMotion || clearedTiles.isEmpty()) return
         val m = boardMetrics
@@ -343,7 +452,7 @@ internal class SusunBatikMotionController {
                     startRoot = start,
                     endRoot = stripTarget,
                     controlRoot = mid,
-                    startNanos = nowNanos + delayMs * 1_000_000L,
+                    delayNanos = delayMs * 1_000_000L,
                     durationNanos = 420_000_000L
                 )
             )
@@ -366,50 +475,67 @@ internal class SusunBatikMotionController {
                 p.vRot = if (i % 2 == 0) 260f else -240f
                 p.sizePx = (7f + (i % 4) * 2f) * density
                 p.color = palette[i % palette.size]
-                p.startNanos = nowNanos
+                p.startNanos = UNSTARTED
                 p.durationNanos = (560_000_000L + (i % 4) * 35_000_000L)
             }
         }
-        requestDraw()
+        wakeFrameLoop()
     }
 
-    fun startHint(trayIndex: Int, targetCell: GridCell, nowNanos: Long) {
+    fun startHint(trayIndex: Int, targetCell: GridCell) {
         hintActive = true
         hintTrayIndex = trayIndex
         hintTargetCell = targetCell
-        hintCycleStartNanos = nowNanos
-        requestDraw()
+        restartHintCycle()
+    }
+
+    fun restartHintCycle() {
+        hintCycleStartNanos = UNSTARTED
+        isHintResting = false
+        wakeFrameLoop()
     }
 
     fun stopHint() {
         if (hintActive) {
             hintActive = false
+            isHintResting = false
             hintTrayIndex = -1
             hintTargetCell = null
-            requestDraw()
+            // Wake the loop so a sleeping idle gap is cancelled.
+            wakeFrameLoop()
         }
     }
 
     fun stepAnimations(nowNanos: Long) {
         lastFrameNanos = nowNanos
+        if (draggingBlock != null && dragStartNanos == UNSTARTED) dragStartNanos = nowNanos
         // Finish glide-back after 180ms
-        if (returningBlock != null && nowNanos - returnStartNanos >= RETURN_GLIDE_NANOS) {
-            returningBlock = null
-            returningTrayIndex = -1
+        if (returningBlock != null) {
+            if (returnStartNanos == UNSTARTED) returnStartNanos = nowNanos
+            if (nowNanos - returnStartNanos >= RETURN_GLIDE_NANOS) {
+                returningBlock = null
+                returningTrayIndex = -1
+                invalidateTray()
+            }
         }
         // Prune finished squashes
-        var i = landingSquashes.size - 1
-        while (i >= 0) {
-            val s = landingSquashes[i]
-            if (nowNanos - s.startNanos >= s.durationNanos) {
-                landingSquashes.removeAt(i)
+        if (landingSquashes.isNotEmpty()) {
+            var i = landingSquashes.size - 1
+            while (i >= 0) {
+                val s = landingSquashes[i]
+                if (s.startNanos == UNSTARTED) s.startNanos = nowNanos
+                if (nowNanos - s.startNanos >= s.durationNanos) {
+                    landingSquashes.removeAt(i)
+                }
+                i--
             }
-            i--
+            invalidateBoard()
         }
         // Prune finished flying tiles
         var j = flyingTiles.size - 1
         while (j >= 0) {
             val f = flyingTiles[j]
+            if (f.startNanos == UNSTARTED) f.startNanos = nowNanos + f.delayNanos
             if (nowNanos >= f.startNanos + f.durationNanos) {
                 flyingTiles.removeAt(j)
             }
@@ -417,8 +543,16 @@ internal class SusunBatikMotionController {
         }
         // Prune finished confetti
         for (p in confettiPool) {
-            if (p.active && nowNanos - p.startNanos >= p.durationNanos) {
+            if (!p.active) continue
+            if (p.startNanos == UNSTARTED) p.startNanos = nowNanos
+            if (nowNanos - p.startNanos >= p.durationNanos) {
                 p.active = false
+            }
+        }
+        if (hintActive && !isHintResting) {
+            if (hintCycleStartNanos == UNSTARTED) hintCycleStartNanos = nowNanos
+            if (nowNanos - hintCycleStartNanos >= HINT_DRAG_NANOS + HINT_HOLD_NANOS) {
+                isHintResting = true
             }
         }
         requestDraw()
@@ -460,9 +594,12 @@ internal fun BatikBoardCanvas(
     onCellTap: (GridCell) -> Unit,
     onKeyboardMove: (dRow: Int, dCol: Int) -> Unit,
     onKeyboardPlace: () -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    touchExploration: Boolean = false
 ) {
     val density = LocalDensity.current.density
+    val touchSlop = LocalViewConfiguration.current.touchSlop
+    val currentOnCellTap by rememberUpdatedState(onCellTap)
     val totalPx = (boardSizeDp.value * density).roundToInt().coerceAtLeast(64)
     val framePadPx = (framePadDp.value * density).roundToInt().coerceAtLeast(4)
     val cellGapPx = (2f * density).roundToInt().coerceAtLeast(1)
@@ -508,17 +645,20 @@ internal fun BatikBoardCanvas(
             .pointerInput(roundState.boardSize, totalPx, cellPx) {
                 awaitEachGesture {
                     val down = awaitFirstDown(requireUnconsumed = false)
+                    // A second finger during a drag must not place anything.
+                    if (controller.isDragging) return@awaitEachGesture
                     val startPos = down.position
                     var movedFar = false
                     while (true) {
                         val event = awaitPointerEvent()
                         val change = event.changes.firstOrNull { it.id == down.id } ?: break
-                        if (hypot(change.position.x - startPos.x, change.position.y - startPos.y) > 20f) {
+                        if (hypot(change.position.x - startPos.x, change.position.y - startPos.y) > touchSlop) {
                             movedFar = true
                         }
                         if (!change.pressed) {
-                            if (!movedFar) {
-                                controller.boardMetrics.localPointToCell(change.position)?.let(onCellTap)
+                            // A consumed release is a cancelled gesture, not a tap.
+                            if (!movedFar && !change.isConsumed) {
+                                controller.boardMetrics.localPointToCell(change.position)?.let(currentOnCellTap)
                             }
                             break
                         }
@@ -527,17 +667,19 @@ internal fun BatikBoardCanvas(
             }
             .semantics {
                 contentDescription = boardDescription
-                onClick(label = "Pilih kotak di papan") {
-                    onKeyboardPlace()
-                    true
+                // With TalkBack exploring, each cell below has its own action.
+                if (!touchExploration) {
+                    onClick(label = "Pilih kotak di papan") {
+                        onKeyboardPlace()
+                        true
+                    }
                 }
             }
     ) {
-        Canvas(modifier = Modifier.fillMaxSize()) {
+        Canvas(modifier = Modifier.fillMaxSize().graphicsLayer()) {
             // Subscribe ONLY draw phase to motion updates (0 composable recompositions!)
             @Suppress("UNUSED_VARIABLE")
-            val tick = controller.drawTick
-            val nowNanos = controller.lastFrameNanos
+            val tick = controller.boardTick
 
             // 1. Pre-baked carved teak frame + pressed empty wells
             val boardBase = artCache.getBakedBoardBase(
@@ -582,10 +724,13 @@ internal fun BatikBoardCanvas(
             // 3. Soft landing-cell glow while dragging (or hovering with keyboard cursor)
             val snapBlock = controller.draggingBlock
                 ?: controller.selectedTrayIndex.takeIf { it in roundState.tray.indices }?.let { roundState.tray[it] }
-            val snapAnchor = controller.dragSnapAnchor
-                ?: controller.keyboardCursor?.takeIf { cursor ->
+            val snapAnchor = if (controller.isDragging) {
+                controller.dragSnapAnchor
+            } else {
+                controller.keyboardCursor?.takeIf { cursor ->
                     snapBlock != null && SusunBatikEngine.canPlace(roundState, snapBlock.shape, cursor.row, cursor.col)
                 }
+            }
             if (snapBlock != null && snapAnchor != null) {
                 for (offset in snapBlock.shape.offsets) {
                     val r = snapAnchor.row + offset.row
@@ -621,7 +766,7 @@ internal fun BatikBoardCanvas(
                         for (idx in 0 until controller.landingSquashes.size) {
                             val sq = controller.landingSquashes[idx]
                             if (sq.row == r && sq.col == c) {
-                                val t = ((nowNanos - sq.startNanos).toFloat() / sq.durationNanos).coerceIn(0f, 1f)
+                                val t = (controller.elapsedSince(sq.startNanos).toFloat() / sq.durationNanos).coerceIn(0f, 1f)
                                 // Brief dip to 0.92 then gentle spring back to 1.0
                                 scaleY = 1f - 0.08f * sin(t * PI.toFloat()) * (1f - t * 0.35f)
                                 break
@@ -675,6 +820,34 @@ internal fun BatikBoardCanvas(
                 )
             }
         }
+
+        // One TalkBack node per cell, only while the child explores by touch.
+        if (touchExploration) {
+            val cellDp = (cellPx / density).dp
+            for (r in 0 until n) {
+                for (c in 0 until n) {
+                    val label = SusunBatikStrings.cellDescription(r, c, roundState.cells[r * n + c])
+                    Box(
+                        modifier = Modifier
+                            .offset {
+                                IntOffset(
+                                    (gridOrigin + c * (cellPx + cellGapPx)).roundToInt(),
+                                    (gridOrigin + r * (cellPx + cellGapPx)).roundToInt()
+                                )
+                            }
+                            .size(cellDp)
+                            .testTag("susun_batik_cell_${r}_$c")
+                            .semantics {
+                                contentDescription = label
+                                onClick {
+                                    currentOnCellTap(GridCell(r, c))
+                                    true
+                                }
+                            }
+                    )
+                }
+            }
+        }
     }
 }
 
@@ -693,7 +866,7 @@ internal fun BatikTrayBlockSlot(
     slotSizeDp: Dp,
     reducedMotion: Boolean,
     onTapSelect: (Int) -> Unit,
-    onPickSound: () -> Unit,
+    onDragStart: () -> Unit,
     onDropAttempt: (trayIndex: Int, snap: GridCell?) -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -703,6 +876,12 @@ internal fun BatikTrayBlockSlot(
     val cellGapPx = (1.5f * density).roundToInt().coerceAtLeast(1)
     // Max shape span is 4 cells (LINE_4); size tray cell cleanly inside slot
     val trayCellPx = ((slotPx - (14f * density)) / 4.2f).roundToInt().coerceIn(14, (34f * density).roundToInt())
+
+    // The gesture coroutine outlives recompositions, so it must call the latest lambdas.
+    val currentRoundState by rememberUpdatedState(roundState)
+    val currentOnTapSelect by rememberUpdatedState(onTapSelect)
+    val currentOnDragStart by rememberUpdatedState(onDragStart)
+    val currentOnDropAttempt by rememberUpdatedState(onDropAttempt)
 
     val blockCd = if (block == null) {
         "Tempat balok ${trayIndex + 1} kosong"
@@ -723,6 +902,7 @@ internal fun BatikTrayBlockSlot(
                 )
                 controller.trayCellPx = trayCellPx
             }
+            .batikFocusRing(18.dp)
             .focusable()
             .onPreviewKeyEvent { event ->
                 if (event.type == KeyEventType.KeyDown &&
@@ -742,52 +922,56 @@ internal fun BatikTrayBlockSlot(
                     val down = awaitFirstDown(requireUnconsumed = false)
                     val downLocal = down.position
                     val isTouch = down.type != PointerType.Mouse
-                    var isDragging = false
+                    var passedSlop = false
+                    var ownsDrag = false
 
-                    while (true) {
-                        val event = awaitPointerEvent()
-                        val change = event.changes.firstOrNull { it.id == down.id } ?: break
+                    fun fingerRoot(local: Offset) =
+                        controller.traySlotRectsRoot[trayIndex].topLeft + local
 
-                        if (!change.pressed) {
-                            if (isDragging) {
-                                val snap = controller.dragSnapAnchor
-                                if (snap != null) {
-                                    controller.clearActiveDrag()
-                                    onDropAttempt(trayIndex, snap)
-                                } else {
-                                    controller.cancelDragWithGlide(System.nanoTime(), density, reducedMotion)
-                                    onDropAttempt(trayIndex, null)
+                    // finally: a lost pointer, a restarted gesture or a removed slot must not
+                    // leave the block floating.
+                    try {
+                        while (true) {
+                            val event = awaitPointerEvent()
+                            val change = event.changes.firstOrNull { it.id == down.id } ?: break
+
+                            if (!change.pressed) {
+                                // A consumed release is a cancelled gesture (ACTION_CANCEL).
+                                if (change.isConsumed) break
+                                if (ownsDrag) {
+                                    ownsDrag = false
+                                    currentOnDropAttempt(trayIndex, controller.finishDrag(trayIndex, density))
+                                } else if (!passedSlop) {
+                                    currentOnTapSelect(trayIndex)
                                 }
-                            } else {
-                                onTapSelect(trayIndex)
+                                break
                             }
-                            break
-                        }
 
-                        val dist = hypot(change.position.x - downLocal.x, change.position.y - downLocal.y)
-                        if (!isDragging && dist >= touchSlopPx) {
-                            isDragging = true
-                            val slotTopLeft = controller.traySlotRectsRoot[trayIndex].topLeft
-                            val fingerRoot = slotTopLeft + change.position
-                            haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
-                            onPickSound()
-                            controller.startDrag(
-                                trayIndex = trayIndex,
-                                block = block,
-                                fingerRoot = fingerRoot,
-                                isTouch = isTouch,
-                                nowNanos = System.nanoTime()
-                            )
-                            controller.updateDrag(fingerRoot, roundState, density)
-                            change.consume()
-                        } else if (isDragging) {
-                            val slotTopLeft = controller.traySlotRectsRoot[trayIndex].topLeft
-                            val fingerRoot = slotTopLeft + change.position
-                            controller.updateDrag(fingerRoot, roundState, density)
-                            if (change.positionChange() != Offset.Zero) {
-                                change.consume()
+                            val dist = hypot(change.position.x - downLocal.x, change.position.y - downLocal.y)
+                            if (!passedSlop && dist >= touchSlopPx) {
+                                passedSlop = true
+                                val finger = fingerRoot(change.position)
+                                ownsDrag = controller.startDrag(
+                                    trayIndex = trayIndex,
+                                    block = block,
+                                    fingerRoot = finger,
+                                    isTouch = isTouch
+                                )
+                                if (ownsDrag) {
+                                    haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
+                                    currentOnDragStart()
+                                    controller.updateDrag(trayIndex, finger, currentRoundState, density)
+                                    change.consume()
+                                }
+                            } else if (ownsDrag) {
+                                controller.updateDrag(trayIndex, fingerRoot(change.position), currentRoundState, density)
+                                if (change.positionChange() != Offset.Zero) {
+                                    change.consume()
+                                }
                             }
                         }
+                    } finally {
+                        if (ownsDrag) controller.cancelDrag(trayIndex)
                     }
                 }
             }
@@ -795,17 +979,18 @@ internal fun BatikTrayBlockSlot(
                 contentDescription = blockCd
                 role = Role.Button
                 if (block != null) {
+                    selected = isSelected
                     onClick(label = "Pilih balok") {
-                        onTapSelect(trayIndex)
+                        currentOnTapSelect(trayIndex)
                         true
                     }
                 }
             },
         contentAlignment = Alignment.Center
     ) {
-        Canvas(modifier = Modifier.fillMaxSize()) {
+        Canvas(modifier = Modifier.fillMaxSize().graphicsLayer()) {
             @Suppress("UNUSED_VARIABLE")
-            val tick = controller.drawTick
+            val tick = controller.trayTick
             val corner = CornerRadius(18.dp.toPx(), 18.dp.toPx())
 
             // Soft cream tray coaster underneath each block
@@ -859,11 +1044,17 @@ internal fun BatikPlayOverlayCanvas(
 ) {
     val density = LocalDensity.current.density
 
-    // Run 60fps frame clock ONLY while an animation or drag is active
-    LaunchedEffect(controller.drawTick) {
-        while (controller.hasRunningFrameLoop()) {
-            withFrameNanos { frameNanos ->
-                controller.stepAnimations(frameNanos)
+    // Run the frame clock ONLY while something moves. One stable effect: nothing here is read
+    // during composition, so pointer moves and frames never recompose.
+    LaunchedEffect(controller) {
+        snapshotFlow { controller.wakeCount }.collectLatest {
+            while (true) {
+                while (controller.hasRunningFrameLoop()) {
+                    withFrameNanos { frameNanos -> controller.stepAnimations(frameNanos) }
+                }
+                if (!controller.isHintResting) break
+                delay(SusunBatikMotionController.HINT_IDLE_GAP_NANOS / 1_000_000L)
+                controller.restartHintCycle()
             }
         }
     }
@@ -874,10 +1065,11 @@ internal fun BatikPlayOverlayCanvas(
             .onGloballyPositioned { coords ->
                 controller.rootTopLeftInWindow = coords.positionInRoot()
             }
+            .graphicsLayer()
     ) {
         @Suppress("UNUSED_VARIABLE")
-        val tick = controller.drawTick
-        val now = if (controller.lastFrameNanos != 0L) controller.lastFrameNanos else System.nanoTime()
+        val tick = controller.overlayTick
+        val now = controller.lastFrameNanos
         val origin = controller.rootTopLeftInWindow
         val boardM = controller.boardMetrics
 
@@ -886,7 +1078,7 @@ internal fun BatikPlayOverlayCanvas(
             val baseSize = boardM.cellPx
             for (idx in 0 until controller.flyingTiles.size) {
                 val ft = controller.flyingTiles[idx]
-                if (now < ft.startNanos) continue
+                if (ft.startNanos == UNSTARTED || now < ft.startNanos) continue
                 val t = ((now - ft.startNanos).toFloat() / ft.durationNanos).coerceIn(0f, 1f)
                 val eased = 1f - (1f - t) * (1f - t)
                 val oneMinus = 1f - eased
@@ -914,7 +1106,7 @@ internal fun BatikPlayOverlayCanvas(
         // 2. Reusable 24-piece paper confetti burst (zero allocations)
         for (p in controller.confettiPool) {
             if (!p.active) continue
-            val elapsedNanos = (now - p.startNanos).coerceAtLeast(0L)
+            val elapsedNanos = controller.elapsedSince(p.startNanos)
             val t = (elapsedNanos.toFloat() / p.durationNanos).coerceIn(0f, 1f)
             val sec = elapsedNanos / 1_000_000_000f
             val gravity = 520f * density
@@ -938,7 +1130,7 @@ internal fun BatikPlayOverlayCanvas(
         // 3. Returning block gliding smoothly back to its tray slot (180ms)
         val retBlock = controller.returningBlock
         if (retBlock != null && boardM.cellPx > 0) {
-            val t = ((now - controller.returnStartNanos).toFloat() / SusunBatikMotionController.RETURN_GLIDE_NANOS)
+            val t = (controller.elapsedSince(controller.returnStartNanos).toFloat() / SusunBatikMotionController.RETURN_GLIDE_NANOS)
                 .coerceIn(0f, 1f)
             val eased = 1f - (1f - t) * (1f - t) * (1f - t) // cubic ease-out
             val centerRoot = Offset(
@@ -964,7 +1156,7 @@ internal fun BatikPlayOverlayCanvas(
             val liftPx = if (controller.dragIsTouch) SusunBatikMotionController.TOUCH_LIFT_DP * density else 0f
             val centerRoot = Offset(controller.dragCurrentRoot.x, controller.dragCurrentRoot.y - liftPx)
             val rawT = if (reducedMotion) 1f else {
-                ((now - controller.dragStartNanos).toFloat() / SusunBatikMotionController.PICK_GROW_NANOS)
+                (controller.elapsedSince(controller.dragStartNanos).toFloat() / SusunBatikMotionController.PICK_GROW_NANOS)
                     .coerceIn(0f, 1f)
             }
             val startScale = (controller.trayCellPx.toFloat() / boardM.cellPx.toFloat()).coerceIn(0.45f, 1f)
@@ -987,16 +1179,13 @@ internal fun BatikPlayOverlayCanvas(
         }
 
         // 5. First-play soft white fingertip hint dot (drags first block to board, waits, repeats after 6s)
-        if (controller.hintActive && !reducedMotion) {
+        if (controller.hintActive && !controller.isHintResting && !reducedMotion) {
             val hIdx = controller.hintTrayIndex
             val hCell = controller.hintTargetCell
             if (hIdx in 0 until SusunBatikEngine.TRAY_SIZE && hCell != null && boardM.cellPx > 0) {
                 val startRoot = controller.traySlotRectsRoot[hIdx].center
                 val endRoot = boardM.cellCenterInRoot(hCell.row, hCell.col)
-                val cycleLen = SusunBatikMotionController.HINT_DRAG_NANOS +
-                    SusunBatikMotionController.HINT_HOLD_NANOS +
-                    SusunBatikMotionController.HINT_IDLE_GAP_NANOS
-                val elapsed = ((now - controller.hintCycleStartNanos).coerceAtLeast(0L)) % cycleLen
+                val elapsed = controller.elapsedSince(controller.hintCycleStartNanos)
                 val activeWindow = SusunBatikMotionController.HINT_DRAG_NANOS +
                     SusunBatikMotionController.HINT_HOLD_NANOS
 

@@ -1,5 +1,14 @@
 package com.example.ui.screens
 
+import androidx.compose.foundation.border
+import androidx.compose.foundation.selection.selectable
+import androidx.compose.foundation.selection.selectableGroup
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.material.icons.rounded.RadioButtonUnchecked
+import com.example.data.PlayTicketEngine
+import com.example.data.SusunBatikPlayState
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
@@ -1023,6 +1032,119 @@ internal fun SoundEffectsToggleCard(
                             .weight(1f)
                             .testTag(if (value) "sfx_toggle_on" else "sfx_toggle_off")
                     )
+                }
+            }
+        }
+    }
+}
+
+/** Switch and daily limit for the Susun Batik mini game, for the active child. */
+@Composable
+internal fun SusunBatikSettingsCard(
+    state: SusunBatikPlayState,
+    onToggle: (Boolean) -> Unit,
+    onSelectLimit: (Int) -> Unit,
+    modifier: Modifier = Modifier
+) {
+    ClayGlassCard(
+        fillColor = if (state.enabled) ClayMintTint else ClayGlassWhite,
+        lipColor = ClayCardLip,
+        cornerRadius = 24.dp,
+        lipHeight = 4.dp,
+        contentPadding = PaddingValues(16.dp),
+        modifier = modifier
+            .fillMaxWidth()
+            .testTag("parent_susun_batik_card")
+    ) {
+        Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            Row(
+                horizontalArrangement = Arrangement.spacedBy(10.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Image(
+                    painter = painterResource(id = R.drawable.batik_tile_kawung),
+                    contentDescription = null,
+                    contentScale = ContentScale.Crop,
+                    modifier = Modifier
+                        .size(38.dp)
+                        .clip(RoundedCornerShape(10.dp))
+                )
+                Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                    Text(
+                        text = "Main Susun Batik",
+                        style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
+                        color = ClayCocoa
+                    )
+                    Text(
+                        text = if (state.enabled) {
+                            "Aktif · Tiket main didapat setelah Misi Harian atau topik baru selesai"
+                        } else {
+                            "Tidak aktif · Permainan tidak muncul di Studio Belajar"
+                        },
+                        style = MaterialTheme.typography.bodySmall,
+                        color = ClayCocoa
+                    )
+                }
+                Switch(
+                    checked = state.enabled,
+                    onCheckedChange = onToggle,
+                    colors = SwitchDefaults.colors(
+                        checkedThumbColor = SurfaceWhite,
+                        checkedTrackColor = ForestTeal,
+                        uncheckedThumbColor = ClayCocoa,
+                        uncheckedTrackColor = ClayGlassWhite,
+                        uncheckedBorderColor = ClayCardLip
+                    ),
+                    modifier = Modifier
+                        .testTag("toggle_susun_batik_switch")
+                        .semantics { contentDescription = "Main Susun Batik" }
+                )
+            }
+            if (state.enabled) {
+                Text(
+                    text = "Batas main per hari",
+                    style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
+                    color = ClayCocoa
+                )
+                Row(
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .selectableGroup(),
+                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    PlayTicketEngine.DAILY_LIMIT_CHOICES.forEach { limit ->
+                        val selected = state.dailyLimit == limit
+                        val shape = RoundedCornerShape(16.dp)
+                        Row(
+                            modifier = Modifier
+                                .weight(1f)
+                                .heightIn(min = 52.dp)
+                                .clip(shape)
+                                .background(if (selected) ClayMintGreen else ClayCreamCanvas)
+                                .border(if (selected) 2.dp else 1.dp, if (selected) ClayCocoa else ClayCardLip, shape)
+                                .selectable(
+                                    selected = selected,
+                                    onClick = { onSelectLimit(limit) },
+                                    role = Role.RadioButton
+                                )
+                                .testTag("susun_batik_limit_$limit")
+                                .padding(horizontal = 10.dp, vertical = 8.dp),
+                            horizontalArrangement = Arrangement.spacedBy(8.dp, Alignment.CenterHorizontally),
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Icon(
+                                imageVector = if (selected) Icons.Rounded.CheckCircle else Icons.Rounded.RadioButtonUnchecked,
+                                contentDescription = null,
+                                tint = ClayCocoa,
+                                modifier = Modifier.size(20.dp)
+                            )
+                            Text(
+                                text = "$limit kain",
+                                style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
+                                color = ClayCocoa
+                            )
+                        }
+                    }
                 }
             }
         }

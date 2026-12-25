@@ -3,30 +3,26 @@
 Full plan with playable sketches (private): https://claude.ai/artifact/Afov3BAF9cAe13KAGycnpZ
 
 ## Order
-1. Susun Batik (owner builds it in Google AI Studio from `docs/prompts/susun-batik/PROMPT.md`)
-2. Congklak
+1. Susun Batik: built in Google AI Studio, then repaired and connected to play tickets
+2. Congklak: prompt ready in `docs/prompts/congklak/PROMPT.md`
 3. Layangan, after a speed test on the old tablet
-4. Then Engklek, Dam-daman, Kelereng, Bola Bekel
+4. Then Engklek (prompt ready in `docs/prompts/engklek/PROMPT.md`), Dam-daman, Kelereng, Bola Bekel
 
 Other ideas: Layar Nusantara, Jalur Air, Warung Haho.
 
 ## Play tickets
 - One ticket for finishing the daily mission or a new topic. At most two a day.
 - Finishing counts, not the score. Stars are never spent.
-- Parents get an on/off switch and a daily limit.
+- Parents get an on/off switch and a daily limit (1 or 2 new cloths, default 2).
+- One ticket opens one new game and is spent on its first move. An unfinished game is always free to continue. At most two are kept.
+- Repeats, review sessions and mistake practice earn nothing.
+- Kept on the device per child, not synced. Rules in `PlayTicketEngine.kt`, connected in `HahoViewModel.kt`.
 
-## After the owner pushes Susun Batik to `main`
-AI Studio builds the game inside Haho Learn and the owner pushes it to `main`. Compare that push with the commit before it. Expected: package `com.example.games.susunbatik`, `batik_*` resources, tests, one host file, and small edits for `AppScreen` and the Studio tile. Question anything else, above all Gradle, signing, Firebase, `.github/`, version numbers and lesson content.
+## After the owner pushes a new game to `main`
+Build one game at a time. Compare the push with the commit before it. Expected: one package under `com.example.games`, resources with the game's own prefix, tests, one host file, and small edits for `AppScreen` and the Studio tile. Question anything else, above all Gradle, signing, Firebase, `.github/`, version numbers and lesson content.
 
-Check: no eyes or faces in any image, the 500-round bot test, no network or storage code in the game, WebP sizes, and dragging on the old tablet.
+Check: no eyes or faces in any image, the rules tests, no network or storage code in the game, WebP sizes, more than one finger on the screen, phone landscape, rotation, TalkBack, and dragging on the old tablet.
 
-Where it connects (line numbers from v1.27):
-- Screens: `AppScreen` in `HahoViewModel.kt:81`; branches in `MainActivity.kt` ~473–484 and `HahoViewModel.kt` ~494 and ~2615
-- Studio entry: `StudioRoom` in `SchoolbagHome.kt:2450` (2×2 grid of `StudioBigTile`)
-- Tickets: daily mission completion in `HahoViewModel.kt:2919–2926`
-- After a lesson: `SessionCompleteView` in `PracticeScreen.kt:1471`
-- Parent switch: `ParentQuickSettingsCard` in `ParentDashboardSections.kt:1742`
-- Save per child: `child.cloudKey`
-- Sound: `com.example.audio.ClaySoundEffects`; reduced motion: `isReducedMotionEnabled()` in `PaperCraftBuddies.kt:63`
+Then connect tickets the way `SusunBatikHost.kt` does: `canStartRound`, `onRoundStarted`, `startInCollection`, `dailyLimitReached`. Tickets and the daily limit are named after Susun Batik today; decide how games share them when the second game arrives.
 
-Do fixes, play tickets and the parent switch on a new branch and PR. Release only when the owner says so: raising the version number publishes the update.
+Do this on a new branch and PR. Release only when the owner says so: raising the version number publishes the update.

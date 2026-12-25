@@ -13,6 +13,12 @@ import com.example.data.AdventureStop
 import com.example.data.AnswerNormalizer
 import com.example.data.CurriculumRepository
 import com.example.data.DailyMissionEngine
+import com.example.data.PlayTicketEarn
+import com.example.data.PlayTicketEngine
+import com.example.data.PlayTicketState
+import com.example.data.SusunBatikPlayState
+import com.example.games.susunbatik.SusunBatikSave
+import com.example.ui.screens.susunBatikSaveKey
 import com.example.data.DynamicQuestionEngine
 import com.example.data.FlashcardDeck
 import com.example.data.FlashcardDeckCatalog
@@ -61,6 +67,7 @@ import com.example.data.update.AppUpdateManager
 import com.example.data.update.UpdateCheckResult
 import com.example.ui.components.PaperBuddy
 import com.google.firebase.firestore.FirebaseFirestoreException
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.Job
@@ -188,6 +195,8 @@ data class HomeUiState(
     val mengajiEnabled: Boolean = false,
     val mengajiPassedPageIds: Set<String> = emptySet(),
     val juz30StageStars: Map<String, Int> = emptyMap(),
+    val susunBatik: SusunBatikPlayState = SusunBatikPlayState(),
+    val susunBatikStartInCollection: Boolean = false,
     val schoolType: String = SchoolType.UMUM.id,
     val sessionSize: Int = DynamicQuestionEngine.DEFAULT_SESSION_SIZE,
     val sfxEnabled: Boolean = true,
@@ -274,6 +283,7 @@ data class PracticeUiState(
     val firstPassCorrectCount: Int = 0,
     val latestMasteryPercent: Int = 0,
     val isSessionComplete: Boolean = false,
+    val earnedTicket: Boolean = false,
     val earnedSticker: NusantaraSticker? = null,
     val earnedStars: Int = 0,
     val answeredHistory: Map<Int, AnsweredQuestionRecord> = emptyMap(),
@@ -323,6 +333,7 @@ data class ReadingUiState(
     val correctCount: Int = 0,
     val isSessionComplete: Boolean = false,
     val earnedStars: Int = 0,
+    val earnedTicket: Boolean = false,
     val earnedSticker: NusantaraSticker? = null
 ) {
     val currentQuestion: PracticeItem?
@@ -338,6 +349,7 @@ data class ScenarioUiState(
     val currentStepIndex: Int = 0,
     val selectedChoice: ScenarioChoice? = null,
     val isComplete: Boolean = false,
+    val earnedTicket: Boolean = false,
     val earnedSticker: NusantaraSticker? = null
 ) {
     val currentStep: ScenarioStep?
@@ -354,6 +366,7 @@ data class CreateReflectUiState(
     val selectedReflectionTag: String = "",
     val reflectionNote: String = "",
     val isSaved: Boolean = false,
+    val earnedTicket: Boolean = false,
     val earnedSticker: NusantaraSticker? = null
 )
 
@@ -370,7 +383,9 @@ class HahoViewModel(
     private val audioPrefs: SharedPreferences,
     private val currentUserId: String,
     private val currentUserEmail: String?,
-    private val currentUserDisplayName: String?
+    private val currentUserDisplayName: String?,
+    /** Where Susun Batik keeps its saved cloths; read to know whether one is in progress. */
+    private val susunBatikPrefs: SharedPreferences? = null
 ) : ViewModel() {
 
     private val _homeState = MutableStateFlow(
@@ -519,6 +534,7 @@ class HahoViewModel(
                 val mengajiOn = activeChild?.let { isMengajiEnabledFor(it.cloudKey) } ?: false
                 val mengajiPassed = activeChild?.let { mengajiPassedPagesFor(it.cloudKey) } ?: emptySet()
                 val juz30Stars = activeChild?.let { juz30StageStarsFor(it.cloudKey) } ?: emptyMap()
+                val susunBatik = activeChild?.let { susunBatikStateFor(it.cloudKey) } ?: SusunBatikPlayState()
                 val activeBuddy = activeChild?.let { paperBuddyFor(it.cloudKey) } ?: PaperBuddy.ORIGAMI_BOAT
                 val scrapbookScene = activeChild?.let { scrapbookSceneFor(it.cloudKey) } ?: "kebun"
                 val scrapbookItems = activeChild?.let { scrapbookPlacementsFor(it.cloudKey) } ?: emptyList()
@@ -578,6 +594,7 @@ class HahoViewModel(
                         mengajiEnabled = mengajiOn,
                         mengajiPassedPageIds = mengajiPassed,
                         juz30StageStars = juz30Stars,
+                        susunBatik = susunBatik,
                         schoolType = schoolType,
                         autoUpdateEnabled = autoUpdate,
                         updateManifestUrl = manifestUrl,
@@ -1101,6 +1118,116 @@ class HahoViewModel(
         _homeState.update { it.copy(mengajiEnabled = enabled) }
     }
 
+    // --- Susun Batik play tickets (local only, per child) ---
+
+    /** Keeps "first time" checks and the ticket write together, so a double tap cannot earn twice. */
+    private val ticketMutex = Mutex()
+
+    private fun isSusunBatikEnabledFor(cloudKey: Long): Boolean =
+        runCatching { audioPrefs.getBoolean("susun_batik_on_$cloudKey", true) }.getOrDefault(true)
+
+    private fun susunBatikLimitFor(cloudKey: Long): Int = PlayTicketEngine.sanitizeLimit(
+        runCatching {
+            audioPrefs.getInt("susun_batik_limit_$cloudKey", PlayTicketEngine.DEFAULT_DAILY_LIMIT)
+        }.getOrDefault(PlayTicketEngine.DEFAULT_DAILY_LIMIT)
+    )
+
+    private fun playTicketsFor(cloudKey: Long): PlayTicketState =
+        PlayTicketEngine.decode(runCatching { audioPrefs.getString("play_tickets_$cloudKey", null) }.getOrNull())
+
+    private fun savePlayTickets(cloudKey: Long, tickets: PlayTicketState) {
+        audioPrefs.edit().putString("play_tickets_$cloudKey", PlayTicketEngine.encode(tickets)).apply()
+    }
+
+    private fun isClothInProgress(cloudKey: Long): Boolean {
+        val raw = runCatching { susunBatikPrefs?.getString(susunBatikSaveKey(cloudKey), null) }.getOrNull()
+        val round = SusunBatikSave.fromJsonString(raw).activeRound ?: return false
+        return round.movesPlayed > 0 && !round.isFinished
+    }
+
+    private fun susunBatikStateFor(cloudKey: Long): SusunBatikPlayState {
+        val tickets = PlayTicketEngine.rollOver(playTicketsFor(cloudKey), DailyMissionEngine.todayDateKey())
+        return SusunBatikPlayState(
+            enabled = isSusunBatikEnabledFor(cloudKey),
+            tickets = tickets.balance,
+            dailyLimit = susunBatikLimitFor(cloudKey),
+            playedToday = tickets.playedToday,
+            inProgress = isClothInProgress(cloudKey)
+        )
+    }
+
+    private fun activeChild(): ChildProfileEntity? {
+        val state = _homeState.value
+        return state.childProfiles.firstOrNull { it.id == state.activeChildId }
+    }
+
+    private fun refreshSusunBatik() {
+        val child = activeChild() ?: return
+        val fresh = susunBatikStateFor(child.cloudKey)
+        _homeState.update { it.copy(susunBatik = fresh) }
+    }
+
+    /** Returns true only when a ticket was really added. */
+    private suspend fun awardPlayTicket(
+        childId: Long,
+        earn: (PlayTicketState, String) -> PlayTicketEarn
+    ): Boolean {
+        val cloudKey = repository.getChildProfileOnce(childId)?.cloudKey ?: return false
+        if (!isSusunBatikEnabledFor(cloudKey)) return false
+        val result = earn(playTicketsFor(cloudKey), DailyMissionEngine.todayDateKey())
+        savePlayTickets(cloudKey, result.state)
+        refreshSusunBatik()
+        return result.earned
+    }
+
+    /** Records a topic through [record]; the first ever completion of that topic earns a ticket. */
+    private suspend fun <T> recordTopicEarningTicket(
+        childId: Long,
+        topicId: String,
+        record: suspend () -> T
+    ): Pair<T, Boolean> = ticketMutex.withLock {
+        val firstEver = (repository.getTopicProgressOnce(childId, topicId)?.completedCount ?: 0) == 0
+        val result = record()
+        result to (firstEver && awardPlayTicket(childId, PlayTicketEngine::earnForNewTopic))
+    }
+
+    /** The first daily mission completion of the day earns a ticket. */
+    private suspend fun recordDailyMissionEarningTicket(childId: Long, stars: Int): Boolean =
+        ticketMutex.withLock {
+            val doneBefore = DailyMissionEngine.isCompletedToday(
+                repository.observeDailyMissionsForChild(childId).first()
+            )
+            repository.recordDailyMissionCompleted(childId, stars)
+            !doneBefore && awardPlayTicket(childId, PlayTicketEngine::earnForMission)
+        }
+
+    /** Called by the game when a new cloth gets its first block. */
+    fun onSusunBatikRoundStarted() {
+        val child = activeChild() ?: return
+        val spent = PlayTicketEngine.spend(playTicketsFor(child.cloudKey), DailyMissionEngine.todayDateKey())
+        savePlayTickets(child.cloudKey, spent)
+        refreshSusunBatik()
+    }
+
+    fun setSusunBatikEnabled(enabled: Boolean) {
+        val child = activeChild() ?: return
+        audioPrefs.edit().putBoolean("susun_batik_on_${child.cloudKey}", enabled).apply()
+        refreshSusunBatik()
+    }
+
+    fun setSusunBatikDailyLimit(limit: Int) {
+        val child = activeChild() ?: return
+        audioPrefs.edit()
+            .putInt("susun_batik_limit_${child.cloudKey}", PlayTicketEngine.sanitizeLimit(limit))
+            .apply()
+        refreshSusunBatik()
+    }
+
+    private fun clearSusunBatikProgress(cloudKey: Long) {
+        audioPrefs.edit().remove("play_tickets_$cloudKey").apply()
+        susunBatikPrefs?.edit()?.remove(susunBatikSaveKey(cloudKey))?.apply()
+    }
+
     fun setSchoolType(schoolType: SchoolType) {
         val childId = _homeState.value.activeChildId
         viewModelScope.launch {
@@ -1118,6 +1245,13 @@ class HahoViewModel(
             if (!deleted && cloudKey != null) repository.setCloudDeletePending(cloudKey, false)
             if (deleted) {
                 clearAllSavedPracticeSessions(childId)
+                if (cloudKey != null) {
+                    clearSusunBatikProgress(cloudKey)
+                    audioPrefs.edit()
+                        .remove("susun_batik_on_$cloudKey")
+                        .remove("susun_batik_limit_$cloudKey")
+                        .apply()
+                }
             }
             if (deleted && cloudKey != null) {
                 val syncRepo = cloudSyncRepository
@@ -1155,6 +1289,8 @@ class HahoViewModel(
                 repository.resetChildProfile(targetChildId)
                 clearAllSavedPracticeSessions(targetChildId)
                 audioPrefs.edit().remove("last_learned_topic_child_$targetChildId").apply()
+                clearSusunBatikProgress(preview.cloudKey)
+                refreshSusunBatik()
             } finally {
                 repository.endRemoteReset(targetChildId)
             }
@@ -2368,9 +2504,17 @@ class HahoViewModel(
         _homeState.update { it.copy(screen = AppScreen.MENGAJI) }
     }
 
-    fun openSusunBatik() {
+    fun openSusunBatik(startInCollection: Boolean = false) {
         speaker.stop()
-        _homeState.update { it.copy(screen = AppScreen.SUSUN_BATIK) }
+        refreshSusunBatik()
+        _homeState.update {
+            it.copy(screen = AppScreen.SUSUN_BATIK, susunBatikStartInCollection = startInCollection)
+        }
+    }
+
+    /** Reads a short piece of app text (a dialog) aloud. */
+    fun speakUiText(text: String) {
+        speaker.speak(SpeechUnits.option(text, SpeechUnits.ID))
     }
 
     fun speakMengajiText(audioText: String) {
@@ -2593,6 +2737,7 @@ class HahoViewModel(
         if (_homeState.value.activeHomeRoomId != roomId) {
             com.example.audio.ClaySoundEffects.tab()
         }
+        refreshSusunBatik() // A new day may have started since Home was filled.
         _homeState.update {
             it.copy(
                 activeHomeRoomId = roomId,
@@ -2607,7 +2752,9 @@ class HahoViewModel(
         val screen = _homeState.value.screen
         if (screen == AppScreen.PRACTICE) {
             val p = _practiceState.value
-            if (!p.isSessionComplete && p.isSubmitted && p.items.isNotEmpty() && p.currentIndex + 1 >= p.items.size) {
+            // While looking back at an earlier question, the last one counts only if it was answered.
+            val lastAnswered = if (p.isViewingHistory) p.liveSnapshot?.isSubmitted == true else p.isSubmitted
+            if (!p.isSessionComplete && lastAnswered && p.items.isNotEmpty() && p.currentIndex + 1 >= p.items.size) {
                 finishDrillSession(showCompleteView = false)
             }
         }
@@ -2623,6 +2770,7 @@ class HahoViewModel(
             screen == AppScreen.COPLAY ||
             screen == AppScreen.MENGAJI ||
             screen == AppScreen.SUSUN_BATIK
+        if (screen == AppScreen.SUSUN_BATIK) refreshSusunBatik()
         if (isActivity && returnToParentAfterActivity) {
             returnToParentAfterActivity = false
             openParentDashboardUnlocked()
@@ -2924,9 +3072,10 @@ class HahoViewModel(
 
         viewModelScope.launch {
             val childId = _homeState.value.activeChildId
+            var earnedTicket = false
             val newSticker = if (state.isDailyMission) {
                 val awardedStars = stars.coerceAtLeast(1)
-                repository.recordDailyMissionCompleted(childId, awardedStars)
+                earnedTicket = recordDailyMissionEarningTicket(childId, awardedStars)
                 repository.awardBonusStars(childId, awardedStars)
                 pushChildAndHouseholdInBackground(childId)
                 null
@@ -2936,15 +3085,18 @@ class HahoViewModel(
                 null
             } else {
                 clearSavedPracticeSession(childId, topic.id)
-                val awarded = repository.recordTopicCompletion(
-                    childId = childId,
-                    subject = state.subject.id,
-                    topicId = topic.id,
-                    fase = state.fase,
-                    elementId = state.elementId,
-                    correctCount = state.firstPassCorrectCount,
-                    totalQuestions = total
-                )
+                val (awarded, ticket) = recordTopicEarningTicket(childId, topic.id) {
+                    repository.recordTopicCompletion(
+                        childId = childId,
+                        subject = state.subject.id,
+                        topicId = topic.id,
+                        fase = state.fase,
+                        elementId = state.elementId,
+                        correctCount = state.firstPassCorrectCount,
+                        totalQuestions = total
+                    )
+                }
+                earnedTicket = ticket
                 pushTopicProgressInBackground(childId, topic.id)
                 awarded
             }
@@ -2954,6 +3106,7 @@ class HahoViewModel(
                     it.copy(
                         isSessionComplete = true,
                         earnedSticker = newSticker,
+                        earnedTicket = earnedTicket,
                         earnedStars = stars
                     )
                 }
@@ -3100,21 +3253,24 @@ class HahoViewModel(
             }
             viewModelScope.launch {
                 val childId = _homeState.value.activeChildId
-                val sticker = repository.recordTopicCompletion(
-                    childId = childId,
-                    subject = state.subject.id,
-                    topicId = topic.id,
-                    fase = state.fase,
-                    elementId = state.elementId,
-                    correctCount = state.correctCount,
-                    totalQuestions = total
-                )
+                val (sticker, ticket) = recordTopicEarningTicket(childId, topic.id) {
+                    repository.recordTopicCompletion(
+                        childId = childId,
+                        subject = state.subject.id,
+                        topicId = topic.id,
+                        fase = state.fase,
+                        elementId = state.elementId,
+                        correctCount = state.correctCount,
+                        totalQuestions = total
+                    )
+                }
                 pushTopicProgressInBackground(childId, topic.id)
                 _readingState.update {
                     it.copy(
                         isSessionComplete = true,
                         earnedStars = stars,
-                        earnedSticker = sticker
+                        earnedSticker = sticker,
+                        earnedTicket = ticket
                     )
                 }
             }
@@ -3200,19 +3356,21 @@ class HahoViewModel(
             val topic = state.topic ?: return
             viewModelScope.launch {
                 val childId = _homeState.value.activeChildId
-                val sticker = repository.recordTopicCompletion(
-                    childId = childId,
-                    subject = state.subject.id,
-                    topicId = topic.id,
-                    fase = state.fase,
-                    elementId = state.elementId,
-                    correctCount = lesson.steps.size,
-                    totalQuestions = lesson.steps.size,
-                    unscoredCompletion = true
-                )
+                val (sticker, ticket) = recordTopicEarningTicket(childId, topic.id) {
+                    repository.recordTopicCompletion(
+                        childId = childId,
+                        subject = state.subject.id,
+                        topicId = topic.id,
+                        fase = state.fase,
+                        elementId = state.elementId,
+                        correctCount = lesson.steps.size,
+                        totalQuestions = lesson.steps.size,
+                        unscoredCompletion = true
+                    )
+                }
                 pushTopicProgressInBackground(childId, topic.id)
                 _scenarioState.update {
-                    it.copy(isComplete = true, earnedSticker = sticker)
+                    it.copy(isComplete = true, earnedSticker = sticker, earnedTicket = ticket)
                 }
             }
         }
@@ -3295,21 +3453,23 @@ class HahoViewModel(
         val lesson = state.lesson ?: return
         viewModelScope.launch {
             val childId = _homeState.value.activeChildId
-            val sticker = repository.savePortfolioArtwork(
-                childId = childId,
-                topicId = topic.id,
-                fase = state.fase,
-                elementId = state.elementId,
-                title = lesson.title,
-                cpRef = lesson.cpRef,
-                guideType = lesson.guideType,
-                strokes = state.strokes,
-                reflectionTag = state.selectedReflectionTag.ifBlank { "Karya kreatif" },
-                reflectionNote = state.reflectionNote.trim()
-            )
+            val (sticker, ticket) = recordTopicEarningTicket(childId, topic.id) {
+                repository.savePortfolioArtwork(
+                    childId = childId,
+                    topicId = topic.id,
+                    fase = state.fase,
+                    elementId = state.elementId,
+                    title = lesson.title,
+                    cpRef = lesson.cpRef,
+                    guideType = lesson.guideType,
+                    strokes = state.strokes,
+                    reflectionTag = state.selectedReflectionTag.ifBlank { "Karya kreatif" },
+                    reflectionNote = state.reflectionNote.trim()
+                )
+            }
             pushTopicProgressInBackground(childId, topic.id)
             _createState.update {
-                it.copy(isSaved = true, earnedSticker = sticker)
+                it.copy(isSaved = true, earnedSticker = sticker, earnedTicket = ticket)
             }
         }
     }
