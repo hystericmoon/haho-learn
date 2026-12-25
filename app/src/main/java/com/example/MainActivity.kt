@@ -350,6 +350,7 @@ internal fun HahoAppContent(
                     onOpenMengaji = viewModel::openMengaji,
                     onOpenSusunBatik = viewModel::openSusunBatik,
                     onOpenSusunBatikCollection = { viewModel.openSusunBatik(startInCollection = true) },
+                    onOpenCongklak = viewModel::openCongklak,
                     onSpeakUiText = viewModel::speakUiText,
                     onLaunchPinnedTopic = viewModel::launchPinnedTopic,
                     onOpenPhonicsStudio = viewModel::openPhonicsStudio,
@@ -519,6 +520,16 @@ internal fun HahoAppContent(
                     onRoundStarted = viewModel::onSusunBatikRoundStarted,
                     startInCollection = homeState.susunBatikStartInCollection,
                     dailyLimitReached = homeState.susunBatik.limitReached
+                )
+            }
+
+            AppScreen.CONGKLAK -> {
+                val activeCloudKey = homeState.childProfiles
+                    .firstOrNull { it.id == homeState.activeChildId }
+                    ?.cloudKey ?: homeState.activeChildId
+                com.example.ui.screens.CongklakHost(
+                    childCloudKey = activeCloudKey,
+                    onExit = viewModel::exitActivity
                 )
             }
 

@@ -148,6 +148,7 @@ fun HomeScreen(
     onOpenMengaji: () -> Unit = {},
     onOpenSusunBatik: () -> Unit = {},
     onOpenSusunBatikCollection: () -> Unit = {},
+    onOpenCongklak: () -> Unit = {},
     onSpeakUiText: (String) -> Unit = {},
     onLaunchPinnedTopic: (UpcomingTopicItem) -> Unit = {},
     onOpenPhonicsStudio: (PhonicsMode) -> Unit,
@@ -390,6 +391,7 @@ fun HomeScreen(
                                         val gate = state.susunBatik.gate
                                         if (gate == SusunBatikGate.OPEN) onOpenSusunBatik() else playGate = gate
                                     },
+                                    onOpenCongklak = onOpenCongklak,
                                     susunBatik = state.susunBatik
                                 )
                             }

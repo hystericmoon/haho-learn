@@ -101,6 +101,7 @@ enum class AppScreen {
     COPLAY,
     MENGAJI,
     SUSUN_BATIK,
+    CONGKLAK,
     PARENT_PIN_GATE,
     PARENT_DASHBOARD
 }
@@ -511,6 +512,7 @@ class HahoViewModel(
                     currentScreen == AppScreen.COPLAY ||
                     currentScreen == AppScreen.MENGAJI ||
                     currentScreen == AppScreen.SUSUN_BATIK ||
+                    currentScreen == AppScreen.CONGKLAK ||
                     currentScreen == AppScreen.PARENT_PIN_GATE ||
                     currentScreen == AppScreen.PARENT_DASHBOARD
 
@@ -2512,6 +2514,11 @@ class HahoViewModel(
         }
     }
 
+    fun openCongklak() {
+        speaker.stop()
+        _homeState.update { it.copy(screen = AppScreen.CONGKLAK) }
+    }
+
     /** Reads a short piece of app text (a dialog) aloud. */
     fun speakUiText(text: String) {
         speaker.speak(SpeechUnits.option(text, SpeechUnits.ID))
@@ -2769,7 +2776,8 @@ class HahoViewModel(
             screen == AppScreen.SCRAPBOOK ||
             screen == AppScreen.COPLAY ||
             screen == AppScreen.MENGAJI ||
-            screen == AppScreen.SUSUN_BATIK
+            screen == AppScreen.SUSUN_BATIK ||
+            screen == AppScreen.CONGKLAK
         if (screen == AppScreen.SUSUN_BATIK) refreshSusunBatik()
         if (isActivity && returnToParentAfterActivity) {
             returnToParentAfterActivity = false
