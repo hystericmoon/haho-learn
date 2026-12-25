@@ -338,7 +338,7 @@ internal data class CongklakBoardLayout(
                 }
             }
 
-            val seedDrawPx = (holeRadius * 0.56f).coerceIn(13f * density, 26f * density)
+            val seedDrawPx = (holeRadius * 0.62f).coerceIn(15f * density, 29f * density)
             return CongklakBoardLayout(
                 boardSize = boardSize,
                 isPortrait = false,
@@ -508,7 +508,7 @@ internal data class CongklakBoardLayout(
                 }
             }
 
-            val seedDrawPx = (holeRadius * 0.56f).coerceIn(13f * density, 26f * density)
+            val seedDrawPx = (holeRadius * 0.62f).coerceIn(15f * density, 29f * density)
             return CongklakBoardLayout(
                 boardSize = boardSize,
                 isPortrait = true,

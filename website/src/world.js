@@ -163,7 +163,12 @@ export function makeWorld(screenTex, say) {
   const word = 'BOLA', blocks = W0.blocks = [], start = [[2.7, 1.45, .3], [-1.0, 1.6, -.25], [1.0, 1.5, .2], [-2.8, 1.45, -.3]];
   [...word].forEach((c, i) => { const p = new T.Group(), col = ['coral', 'sun', 'blue', 'tang'][i]; p.add(box(1.35, 1.35, 1.35, .24, col, 0, .68, 0)); const l = letter(c, .92, 'white', .8); l.position.set(0, .7, .7); p.add(l); p.position.set(start[i][0], TOP, start[i][1]); p.rotation.y = start[i][2]; I2.add(p);
     const b = {p, i, home: 0, t: 1, from: new T.Vector3(), to: new T.Vector3(), r0: 0, r1: 0}; b.toy = toy(p, () => W0.hop(b)); blocks.push(b); });
-  const big = beachBall(1.15); big.position.set(0, -3, -2.6); I2.add(big); const bb = W0.big = {g: big, y: -3, v: 0, up: 0, x: 0}; toy(big, () => { bb.v = 7; play('thud'); }, {snd: 'pop'});
+  const big = beachBall(1.15); big.position.set(0, -3, -2.6); I2.add(big);
+  const shC = document.createElement('canvas'); shC.width = shC.height = 64; const shX = shC.getContext('2d'), shG = shX.createRadialGradient(32, 32, 2, 32, 32, 31); shG.addColorStop(0, 'rgba(38,24,48,.48)'); shG.addColorStop(0.6, 'rgba(38,24,48,.18)'); shG.addColorStop(1, 'rgba(38,24,48,0)'); shX.fillStyle = shG; shX.fillRect(0, 0, 64, 64);
+  const bbSh = new T.Mesh(new T.CircleGeometry(1.28, 24), new T.MeshBasicMaterial({map: new T.CanvasTexture(shC), transparent: true, depthWrite: false})); bbSh.rotation.x = -Math.PI / 2; bbSh.position.set(0, TOP + 1.82, -2.6); bbSh.visible = false; I2.add(bbSh);
+  const bb = W0.big = {g: big, sh: bbSh, y: -3, v: 0, up: 0, x: 0, z: -2.6, vx: 0, vz: 0, rx: 0, rz: 0, bounceCd: 0};
+  const kickBall = (vy = 8.5) => { bb.v = vy; bb.vx = (Math.random() - .5) * 4.8 + (Math.abs(bb.x) > 1.8 ? -Math.sign(bb.x) * 2.2 : 0); bb.vz = (Math.random() - .5) * 3.4 + (bb.z < -1.8 ? 1.5 : -1.2); play('boing'); };
+  toy(big, () => kickBall(8.5), {snd: 'boing'});
   W0.hop = (b, home = b.home ? 0 : 1) => { if (b.t < 1) return; b.home = home; b.t = 0; b.from.copy(b.p.position); b.r0 = b.p.rotation.y; b.to.set(home ? -2.4 + b.i * 1.6 : start[b.i][0], home ? TOP + .46 : TOP, home ? -.85 : start[b.i][1]); b.r1 = home ? 0 : start[b.i][2]; play('pop'); };
   put(I2, palm(4.1), -4.5, TOP - .1, -1.1, 2.6); put(I2, pencil(2.4, 'sun'), 4.6, TOP - .1, -.9).rotation.z = -.1;
 
@@ -192,13 +197,49 @@ export function makeWorld(screenTex, say) {
   // merge what never moves; toys keep their own mesh so they can squash
   [W0.ab.parent, I2, I3, I4].forEach(bake); [ ...blocks.map(b => b.p), big, tab, btn].forEach(bake); name.forEach(l => bake(l.g));
 
-  W0.reset = () => { for (const b of beads) { b.right = 0; b.to = slotL(b.i); b.wait = 0; } blocks.forEach(b => { b.t = 1; b.home = 0; b.p.position.set(start[b.i][0], TOP, start[b.i][1]); b.p.rotation.y = start[b.i][2]; }); bb.up = 0; for (const l of lamps) l.set(0); };
+  W0.reset = () => { for (const b of beads) { b.right = 0; b.to = slotL(b.i); b.wait = 0; } blocks.forEach(b => { b.t = 1; b.home = 0; b.p.position.set(start[b.i][0], TOP, start[b.i][1]); b.p.rotation.y = start[b.i][2]; }); bb.up = 0; bb.x = 0; bb.z = -2.6; bb.vx = 0; bb.vz = 0; bb.y = -3; bbSh.visible = false; for (const l of lamps) l.set(0); };
   W0.step = (dt, t, seen) => {
     name.forEach((l, i) => { const p = l.g; p.position.y = l.py + Math.sin(t * 1.6 + i * .8) * .11; p.rotation.z = Math.sin(t * 1.3 + i * 1.7) * .045; if (l.spin > 0) { l.spin = Math.max(0, l.spin - dt * 1.5); p.rotation.y = (1 - (l.spin) ** 3) * 6.283; } });
     for (const b of beads) { if (b.to != null) { if (b.wait > 0) b.wait -= dt; else { const d = b.to - b.x; b.x += Math.sign(d) * Math.min(Math.abs(d), dt * 11); if (Math.abs(b.to - b.x) < .001) { if (Math.abs(d) > .001) play('clack'); b.to = null; } } } b.s.position.x = b.x; b.s.rotation.x = b.x * 2; } count();
     let done = true; for (const b of blocks) { if (b.t < 1) { b.t = Math.min(1, b.t + dt * 2.1); const k = b.t, e = k * k * (3 - 2 * k); b.p.position.lerpVectors(b.from, b.to, e); b.p.position.y += Math.sin(Math.PI * k) * 2.3; b.p.rotation.y = b.r0 + (b.r1 - b.r0) * e + e * 6.283 * (b.home ? 1 : 0); if (k === 1) { b.p.rotation.y = b.r1; b.toy.v = 11; play('thud'); } } if (!b.home || b.t < 1) done = false; }
-    if (done && !bb.up) { bb.up = 1; bb.v = 13; say('Bola!'); } if (!done && bb.up) bb.up = 0;
-    const floor = bb.up ? TOP + 2.95 : -3; bb.v -= dt * 22; bb.y += bb.v * dt; if (bb.y < floor) { bb.y = bb.up ? floor : Math.max(floor, bb.y); if (bb.up && bb.v < -3) { play('thud'); big.userData.toy.v = 7; bb.v *= -.62; } else bb.v = 0; if (!bb.up) bb.y = floor; } big.position.y = bb.y; big.rotation.set(.3, t * .8, .2);
+    if (done && !bb.up) { bb.up = 1; bb.y = TOP + 5.8; bb.v = 4.2; bb.vx = 2.6; bb.vz = 1.6; play('boing'); say('Bola!'); }
+    if (!done && bb.up) { bb.up = 0; bbSh.visible = false; }
+    const floor = bb.up ? TOP + 2.95 : -3;
+    bb.v -= dt * 22; bb.y += bb.v * dt;
+    if (bb.up) {
+      bb.x += bb.vx * dt; bb.z += bb.vz * dt;
+      bb.vx *= Math.pow(.72, dt); bb.vz *= Math.pow(.72, dt);
+      if (bb.x < -3.1) { bb.x = -3.1; bb.vx = Math.abs(bb.vx) * .85; play('boing'); }
+      if (bb.x > 3.1) { bb.x = 3.1; bb.vx = -Math.abs(bb.vx) * .85; play('boing'); }
+      if (bb.z < -2.6) { bb.z = -2.6; bb.vz = Math.abs(bb.vz) * .85; play('boing'); }
+      if (bb.z > 1.2) { bb.z = 1.2; bb.vz = -Math.abs(bb.vz) * .85; play('boing'); }
+      bb.rx += bb.vz * dt * .95; bb.rz -= bb.vx * dt * .95;
+      bb.bounceCd = Math.max(0, bb.bounceCd - dt);
+    }
+    if (bb.y < floor) {
+      bb.y = bb.up ? floor : Math.max(floor, bb.y);
+      if (bb.up && bb.v < -2.2) {
+        if (bb.bounceCd <= 0) { play('boing'); bb.bounceCd = .12; }
+        big.userData.toy.v = Math.min(10, Math.abs(bb.v) * .7);
+        bb.v *= -.68;
+        // Keep the ball playfully moving with a gentle nudge after landing
+        if (Math.hypot(bb.vx, bb.vz) < .6) { bb.vx += Math.sin(t * 2.1) * 1.4; bb.vz += Math.cos(t * 1.7) * 1.1; }
+      } else {
+        bb.v = 0;
+        if (bb.up && Math.hypot(bb.vx, bb.vz) < .15 && Math.sin(t * .9) > .98) kickBall(6.2);
+      }
+      if (!bb.up) bb.y = floor;
+    }
+    big.position.set(bb.x, bb.y, bb.z);
+    big.rotation.set(bb.rx + .3, t * .65, bb.rz + .2);
+    if (bb.up) {
+      const hAbove = Math.max(0, bb.y - floor);
+      const sc = Math.max(.42, 1.0 - hAbove * .09);
+      bbSh.visible = true;
+      bbSh.position.set(bb.x, TOP + 1.82, bb.z);
+      bbSh.scale.set(sc, sc, 1);
+      bbSh.material.opacity = Math.max(.18, .92 - hAbove * .12);
+    }
     for (const l of lamps) l.step(dt);
     clouds.forEach((c, i) => { c.position.x = c.userData.x + Math.sin(t * .22 + i) * .6; }); rays.rotation.z = t * .25;
   };

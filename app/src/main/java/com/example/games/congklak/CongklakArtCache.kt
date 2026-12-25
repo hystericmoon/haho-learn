@@ -243,8 +243,39 @@ internal class CongklakArtCache(private val resources: Resources) {
             CongklakBoardLayout.MAX_DRAWN_HOLE_SEEDS
         }
         val toDraw = min(seedCount, cap)
-        for (slot in 0 until toDraw) {
-            val center = layout.seedCenterFor(pitIndex, slot)
+        // Sort back-to-front by Y so overlapping beads layer naturally inside deep wooden cups.
+        val slots = (0 until toDraw)
+            .map { slot -> slot to layout.seedCenterFor(pitIndex, slot) }
+            .sortedBy { it.second.y }
+
+        // Soft pile ambient occlusion underneath multi-bead clusters (zero GPU blur).
+        if (toDraw >= 3) {
+            val pileAoPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+                shader = RadialGradient(
+                    pit.center.x,
+                    pit.center.y + 2f,
+                    maxOf(pit.radiusX, pit.radiusY) * 0.78f,
+                    intArrayOf(
+                        AndroidColor.argb(64, 0x22, 0x13, 0x09),
+                        AndroidColor.argb(26, 0x22, 0x13, 0x09),
+                        AndroidColor.TRANSPARENT
+                    ),
+                    floatArrayOf(0f, 0.55f, 1f),
+                    Shader.TileMode.CLAMP
+                )
+            }
+            canvas.drawOval(
+                RectF(
+                    pit.center.x - pit.radiusX * 0.85f,
+                    pit.center.y - pit.radiusY * 0.85f,
+                    pit.center.x + pit.radiusX * 0.85f,
+                    pit.center.y + pit.radiusY * 0.85f
+                ),
+                pileAoPaint
+            )
+        }
+
+        for ((slot, center) in slots) {
             val rotIdx = layout.seedRotationBucket(pitIndex, slot)
             val seedBmp = bakedSeedAndroid[rotIdx % bakedSeedAndroid.size]
             val drawLeft = center.x - seedBmp.width * 0.5f
@@ -266,8 +297,15 @@ internal class CongklakArtCache(private val resources: Resources) {
         val androidList = ArrayList<Bitmap>(4)
         val composeList = ArrayList<ImageBitmap>(4)
 
-        val shadowPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
-            color = AndroidColor.argb(46, 0x2D, 0x2A, 0x4A) // #2D2A4A at 18%, no blur
+        val shadowTightPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+            color = AndroidColor.argb(88, 0x1E, 0x12, 0x0A) // dark warm contact shadow, 34%
+            style = Paint.Style.FILL
+        }
+        val shadowSoftPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
+            color = AndroidColor.argb(38, 0x2D, 0x2A, 0x4A) // soft AO shadow, 15%
+            style = Paint.Style.FILL
+        }
+        val glossPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
             style = Paint.Style.FILL
         }
         val bmpPaint = Paint(Paint.ANTI_ALIAS_FLAG or Paint.FILTER_BITMAP_FLAG)
@@ -289,13 +327,40 @@ internal class CongklakArtCache(private val resources: Resources) {
                 }
                 rc.drawBitmap(raw, matrix, bmpPaint)
 
-                // Step 2: Crisp 1dp contact shadow straight DOWN (independent of rotation!)
+                // Step 2: Two-layer grounded contact shadow straight DOWN (zero blur!)
                 val alphaMask = rotated.extractAlpha()
-                canvas.drawBitmap(alphaMask, cx - seedPx * 0.5f, cy - seedPx * 0.5f + shadowOffsetPx, shadowPaint)
+                canvas.drawBitmap(
+                    alphaMask,
+                    cx - seedPx * 0.5f + shadowOffsetPx * 0.55f,
+                    cy - seedPx * 0.5f + shadowOffsetPx * 1.45f,
+                    shadowSoftPaint
+                )
+                canvas.drawBitmap(
+                    alphaMask,
+                    cx - seedPx * 0.5f + shadowOffsetPx * 0.15f,
+                    cy - seedPx * 0.5f + shadowOffsetPx * 0.85f,
+                    shadowTightPaint
+                )
                 alphaMask.recycle()
 
                 // Step 3: Draw the crisp rotated seed on top
                 canvas.drawBitmap(rotated, cx - seedPx * 0.5f, cy - seedPx * 0.5f, bmpPaint)
+
+                // Step 4: Subtle top-left specular daylight catch-light for 3D realism
+                val specR = seedPx * 0.24f
+                val specX = cx - seedPx * 0.16f
+                val specY = cy - seedPx * 0.16f
+                glossPaint.shader = RadialGradient(
+                    specX, specY, specR,
+                    intArrayOf(
+                        AndroidColor.argb(62, 0xFF, 0xFA, 0xEE),
+                        AndroidColor.TRANSPARENT
+                    ),
+                    null,
+                    Shader.TileMode.CLAMP
+                )
+                canvas.drawCircle(specX, specY, specR, glossPaint)
+                glossPaint.shader = null
                 rotated.recycle()
             } else {
                 // High-craft fallback while IO decode settles (never empty/grey)
@@ -304,7 +369,7 @@ internal class CongklakArtCache(private val resources: Resources) {
                 canvas.save()
                 canvas.translate(cx, cy + shadowOffsetPx)
                 canvas.rotate(angle)
-                canvas.drawOval(RectF(-rx, -ry, rx, ry), shadowPaint)
+                canvas.drawOval(RectF(-rx, -ry, rx, ry), shadowTightPaint)
                 canvas.restore()
 
                 canvas.save()
@@ -374,25 +439,62 @@ internal class CongklakArtCache(private val resources: Resources) {
 
         fun boatPath(rect: RectF): Path {
             val path = Path()
-            val rx = if (!isPortrait) rect.height() * 0.48f else rect.width() * 0.48f
-            path.addRoundRect(rect, rx, rx, Path.Direction.CW)
+            if (!isPortrait) {
+                val endW = rect.height() * 0.46f
+                val swell = rect.height() * 0.03f
+                path.moveTo(rect.left + endW, rect.top)
+                path.quadTo(rect.centerX(), rect.top - swell, rect.right - endW, rect.top)
+                path.cubicTo(
+                    rect.right + endW * 0.10f, rect.top + rect.height() * 0.10f,
+                    rect.right + endW * 0.10f, rect.bottom - rect.height() * 0.10f,
+                    rect.right - endW, rect.bottom
+                )
+                path.quadTo(rect.centerX(), rect.bottom + swell, rect.left + endW, rect.bottom)
+                path.cubicTo(
+                    rect.left - endW * 0.10f, rect.bottom - rect.height() * 0.10f,
+                    rect.left - endW * 0.10f, rect.top + rect.height() * 0.10f,
+                    rect.left + endW, rect.top
+                )
+            } else {
+                val endH = rect.width() * 0.46f
+                val swell = rect.width() * 0.03f
+                path.moveTo(rect.left, rect.top + endH)
+                path.quadTo(rect.left - swell, rect.centerY(), rect.left, rect.bottom - endH)
+                path.cubicTo(
+                    rect.left + rect.width() * 0.10f, rect.bottom + endH * 0.10f,
+                    rect.right - rect.width() * 0.10f, rect.bottom + endH * 0.10f,
+                    rect.right, rect.bottom - endH
+                )
+                path.quadTo(rect.right + swell, rect.centerY(), rect.right, rect.top + endH)
+                path.cubicTo(
+                    rect.right - rect.width() * 0.10f, rect.top - endH * 0.10f,
+                    rect.left + rect.width() * 0.10f, rect.top - endH * 0.10f,
+                    rect.left, rect.top + endH
+                )
+            }
+            path.close()
             return path
         }
 
         val faceRect = RectF(r.left, r.top, r.right, r.bottom)
         val lipRect = RectF(r.left, r.top + lipPx, r.right, r.bottom + lipPx)
-        val shadowRect = RectF(r.left + 2f * density, r.top + lipPx + shadowDrop, r.right + 2f * density, r.bottom + lipPx + shadowDrop)
+        val shadowRect = RectF(r.left + 2.5f * density, r.top + lipPx + shadowDrop, r.right + 2.5f * density, r.bottom + lipPx + shadowDrop)
 
-        // 1. Contact shadow on the woven pandan mat (zero GPU blur)
+        // 1. Two-layer contact shadow on the woven pandan mat (zero GPU blur)
         paint.style = Paint.Style.FILL
-        paint.color = AndroidColor.argb(52, 0x2D, 0x2A, 0x4A)
+        paint.color = AndroidColor.argb(38, 0x1E, 0x12, 0x0A)
+        canvas.drawPath(
+            boatPath(RectF(shadowRect.left - 2f * density, shadowRect.top + 2f * density, shadowRect.right + 2f * density, shadowRect.bottom + 3f * density)),
+            paint
+        )
+        paint.color = AndroidColor.argb(72, 0x20, 0x14, 0x0B)
         canvas.drawPath(boatPath(shadowRect), paint)
 
-        // 2. 10dp carved teak bottom lip (#8D5A34 with subtle bottom-edge shading)
+        // 2. 10dp carved teak bottom lip (#8D5A34 with rich beveled shading)
         paint.shader = LinearGradient(
             lipRect.left, lipRect.top, lipRect.left, lipRect.bottom,
-            0xFF9A643B.toInt(),
-            0xFF7B4D2B.toInt(),
+            intArrayOf(0xFFA26A3E.toInt(), 0xFF83512B.toInt(), 0xFF61391C.toInt()),
+            floatArrayOf(0f, 0.55f, 1f),
             Shader.TileMode.CLAMP
         )
         canvas.drawPath(boatPath(lipRect), paint)
@@ -409,7 +511,7 @@ internal class CongklakArtCache(private val resources: Resources) {
 
         // Smooth oiled teak wood grain (`cgk_wood`), aligned along the board's long axis
         if (wood != null) {
-            paint.alpha = 215
+            paint.alpha = 238
             if (!isPortrait) {
                 canvas.drawBitmap(wood, Rect(0, 0, wood.width, wood.height), faceRect, paint)
             } else {
@@ -484,9 +586,9 @@ internal class CongklakArtCache(private val resources: Resources) {
             }
         }
 
-        // 6. Deeply scooped concave holes and oval stores
+        // 6. Deeply scooped concave holes and oval stores (with real teak wood grain inside!)
         for (pit in layout.pits) {
-            drawScoopedPit(canvas, pit, density)
+            drawScoopedPit(canvas, pit, wood, isPortrait, density)
         }
     }
 
@@ -606,23 +708,29 @@ internal class CongklakArtCache(private val resources: Resources) {
      * darker #7A4A28 at top-left inside edge, smooth concave shading across the bowl,
      * lighter #D9A06B catch-light at bottom-right inside edge so holes read deep and seeds read raised!
      */
-    private fun drawScoopedPit(canvas: AndroidCanvas, pit: CongklakPitGeometry, density: Float) {
+    private fun drawScoopedPit(
+        canvas: AndroidCanvas,
+        pit: CongklakPitGeometry,
+        wood: Bitmap?,
+        isPortrait: Boolean,
+        density: Float
+    ) {
         val rx = pit.radiusX
         val ry = pit.radiusY
         val rect = RectF(pit.center.x - rx, pit.center.y - ry, pit.center.x + rx, pit.center.y + ry)
-        val paint = Paint(Paint.ANTI_ALIAS_FLAG)
+        val paint = Paint(Paint.ANTI_ALIAS_FLAG or Paint.FILTER_BITMAP_FLAG)
 
         // Outer carved bevel ring (subtle shadow on top-left lip, warm highlight on bottom-right lip)
         paint.style = Paint.Style.STROKE
-        paint.strokeWidth = 2.2f * density
+        paint.strokeWidth = 2.6f * density
         paint.shader = LinearGradient(
             rect.left, rect.top, rect.right, rect.bottom,
-            0xFF7A4A28.toInt(),
-            0xFFE2B17E.toInt(),
+            0xFF5D3418.toInt(),
+            0xFFE9BA86.toInt(),
             Shader.TileMode.CLAMP
         )
         canvas.drawOval(
-            RectF(rect.left - 1f * density, rect.top - 1f * density, rect.right + 1f * density, rect.bottom + 1f * density),
+            RectF(rect.left - 1.1f * density, rect.top - 1.1f * density, rect.right + 1.1f * density, rect.bottom + 1.1f * density),
             paint
         )
         paint.shader = null
@@ -632,12 +740,35 @@ internal class CongklakArtCache(private val resources: Resources) {
         canvas.save()
         canvas.clipPath(clipPath)
 
-        // Smooth top-left dark (#7A4A28) -> rich warm mid-teak -> bottom-right light (#D9A06B)
+        // Subtle solid-teak wood grain inside the carved bowl
         paint.style = Paint.Style.FILL
+        paint.color = 0xFF7D4B28.toInt()
+        canvas.drawOval(rect, paint)
+        if (wood != null) {
+            paint.alpha = 115
+            if (!isPortrait) {
+                canvas.drawBitmap(wood, Rect(0, 0, wood.width, wood.height), rect, paint)
+            } else {
+                canvas.save()
+                canvas.translate(rect.centerX(), rect.centerY())
+                canvas.rotate(90f)
+                val rot = RectF(-ry, -rx, ry, rx)
+                canvas.drawBitmap(wood, Rect(0, 0, wood.width, wood.height), rot, paint)
+                canvas.restore()
+            }
+            paint.alpha = 255
+        }
+
+        // Smooth top-left dark (#5A3116) -> rich warm mid-teak -> bottom-right light (#DFA66E)
         paint.shader = LinearGradient(
             rect.left, rect.top, rect.right, rect.bottom,
-            intArrayOf(0xFF6B3E1F.toInt(), 0xFF8C5630.toInt(), 0xFFB87C4C.toInt(), 0xFFD9A06B.toInt()),
-            floatArrayOf(0f, 0.34f, 0.72f, 1f),
+            intArrayOf(
+                AndroidColor.argb(215, 0x4E, 0x2A, 0x12),
+                AndroidColor.argb(175, 0x7A, 0x47, 0x24),
+                AndroidColor.argb(145, 0xB8, 0x79, 0x48),
+                AndroidColor.argb(200, 0xDF, 0xA6, 0x6E)
+            ),
+            floatArrayOf(0f, 0.34f, 0.70f, 1f),
             Shader.TileMode.CLAMP
         )
         canvas.drawOval(rect, paint)

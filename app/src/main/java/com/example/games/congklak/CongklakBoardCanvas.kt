@@ -405,6 +405,17 @@ internal fun CongklakBoardCanvas(
                     } else {
                         val lift = (26f * density).coerceAtLeast(18f)
                         val pos = CongklakMotionController.arcPoint(fromCenter, toCenter, lift, t)
+                        // Ground contact shadow beneath the arcing bead (shrinks & softens with height!)
+                        val heightFrac = sin(t * PI.toFloat()).coerceIn(0f, 1f)
+                        val groundPos = Offset(
+                            fromCenter.x + (toCenter.x - fromCenter.x) * t,
+                            fromCenter.y + (toCenter.y - fromCenter.y) * t + 3f * density
+                        )
+                        drawCircle(
+                            color = CongklakPalette.Ink.copy(alpha = 0.28f - 0.14f * heightFrac),
+                            radius = layout.seedDrawPx * (0.44f - 0.16f * heightFrac),
+                            center = groundPos
+                        )
                         // Subtle landing squash near the very end of the drop
                         val squash = if (t > 0.85f) (t - 0.85f) / 0.15f else 0f
                         val sx = 1f + 0.14f * squash
