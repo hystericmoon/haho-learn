@@ -72,7 +72,12 @@ fun SusunBatikGame(
     onExit: () -> Unit,
     onSound: (SusunBatikSound) -> Unit,
     reducedMotion: Boolean,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    /** False when the host does not allow a NEW cloth to be started. Continuing a started cloth is always allowed. */
+    canStartRound: Boolean = true,
+    /** Called exactly once per cloth, when its first block is placed. */
+    onRoundStarted: () -> Unit = {},
+    startInCollection: Boolean = false
 ) {
     val context = LocalContext.current
     val density = LocalDensity.current.density
@@ -92,7 +97,9 @@ fun SusunBatikGame(
     var finishedIds by remember(save) { mutableStateOf(save.finishedClothIds) }
     var hasPlayedOnce by remember(save) { mutableStateOf(save.hasPlayedOnce) }
 
-    var currentScreen by remember { mutableStateOf(SusunBatikScreen.PLAY) }
+    var currentScreen by remember {
+        mutableStateOf(if (startInCollection) SusunBatikScreen.COLLECTION else SusunBatikScreen.PLAY)
+    }
     var returnFromCollectionScreen by remember { mutableStateOf(SusunBatikScreen.PLAY) }
     var finishedClothForCelebration by remember { mutableStateOf<BatikClothSpec?>(null) }
 
@@ -199,6 +206,7 @@ fun SusunBatikGame(
         }
 
         val now = System.nanoTime()
+        if (roundState.movesPlayed == 0) onRoundStarted()
         roundState = result.state
         selectedTrayIndex = -1
         controller.updateSelectionPreview(result.state, -1, keyboardCursor)
