@@ -1234,8 +1234,6 @@ private fun HomeUpdateBanner(
             text = label,
             style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
             color = ClayCocoa,
-            maxLines = 1,
-            overflow = TextOverflow.Ellipsis,
             modifier = Modifier.weight(1f)
         )
         if (clickable && actionLabel != null) {

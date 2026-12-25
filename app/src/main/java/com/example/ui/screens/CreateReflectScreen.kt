@@ -236,9 +236,7 @@ fun CreateReflectScreen(
                             Text(
                                 text = lesson.title,
                                 style = MaterialTheme.typography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
-                                color = ClayCocoa,
-                                maxLines = 2,
-                                overflow = TextOverflow.Ellipsis
+                                color = ClayCocoa
                             )
                             Text(
                                 text = "Seni Rupa",

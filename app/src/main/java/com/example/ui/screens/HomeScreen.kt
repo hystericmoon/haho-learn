@@ -670,9 +670,7 @@ private fun TopicClayRowCard(
                 Text(
                     text = entry.topic.title,
                     style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
-                    color = ClayCocoa,
-                    maxLines = 2,
-                    overflow = TextOverflow.Ellipsis
+                    color = ClayCocoa
                 )
                 Row(
                     verticalAlignment = Alignment.CenterVertically,
@@ -749,15 +747,14 @@ internal fun PortfolioArtworkCard(
             Text(
                 text = entry.title,
                 style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
-                color = ClayCocoa,
-                maxLines = 1,
-                overflow = TextOverflow.Ellipsis
+                color = ClayCocoa
             )
             ClayGlassPill(
                 text = entry.reflectionTag,
                 fillColor = ClayLavenderTint,
                 lipColor = ClayLavenderTintLip,
-                textColor = ClayCocoa
+                textColor = ClayCocoa,
+                maxLines = Int.MAX_VALUE
             )
             if (entry.reflectionNote.isNotBlank()) {
                 Text(

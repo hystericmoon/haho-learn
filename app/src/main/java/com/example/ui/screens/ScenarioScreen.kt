@@ -50,7 +50,9 @@ import com.example.data.model.ScenarioChoice
 import com.example.data.model.ScenarioStep
 import com.example.ui.ScenarioUiState
 import com.example.audio.IndonesianTtsSpeaker
+import com.example.ui.components.CLAY_BUTTON_PAIR_MIN_WIDTH
 import com.example.ui.components.ClayGlassButton
+import com.example.ui.components.ClayGlassButtonPair
 import com.example.ui.components.ClayGlassCard
 import com.example.ui.components.ClayGlassPill
 import com.example.ui.components.ClayGlassProgressBar
@@ -323,7 +325,7 @@ fun ScenarioScreen(
 
             if (state.selectedChoice != null) {
                 BoxWithConstraints(modifier = Modifier.fillMaxWidth()) {
-                    val stackButtons = maxWidth < 380.dp
+                    val stackButtons = maxWidth < CLAY_BUTTON_PAIR_MIN_WIDTH
                     if (stackButtons) {
                         Column(
                             modifier = Modifier.fillMaxWidth(),
@@ -533,7 +535,8 @@ private fun ScenarioInteractionPane(
                                 lipColor = ClaySunnyLip,
                                 textColor = ClayCocoa,
                                 icon = Icons.Rounded.AutoAwesome,
-                                iconTint = ClayCocoa
+                                iconTint = ClayCocoa,
+                                maxLines = Int.MAX_VALUE
                             )
                             Text(
                                 text = "Apa yang terjadi?",
@@ -632,35 +635,38 @@ private fun ScenarioCompleteView(
                         lipColor = ClaySunnyTintLip,
                         textColor = ClayCocoa,
                         icon = Icons.Rounded.AutoAwesome,
-                        iconTint = ClayCocoa
+                        iconTint = ClayCocoa,
+                        maxLines = Int.MAX_VALUE
                     )
                 }
                 Spacer(Modifier.height(4.dp))
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(12.dp)
-                ) {
-                    ClayGlassButton(
-                        text = "Ulangi Cerita",
-                        onClick = onReplay,
-                        fillColor = ClaySkyTint,
-                        lipColor = ClaySkyTintLip,
-                        textColor = ClayCocoa,
-                        leadingIcon = Icons.Rounded.Refresh,
-                        height = 54.dp,
-                        modifier = Modifier.weight(1f)
-                    )
-                    ClayGlassButton(
-                        text = "Kembali ke Beranda",
-                        onClick = onBackHome,
-                        fillColor = ClayMintGreen,
-                        lipColor = ClayMintLip,
-                        textColor = ClayCocoa,
-                        leadingIcon = Icons.Rounded.Home,
-                        height = 54.dp,
-                        modifier = Modifier.weight(1.3f)
-                    )
-                }
+                ClayGlassButtonPair(
+                    secondWeight = 1.3f,
+                    first = { slot ->
+                        ClayGlassButton(
+                            text = "Ulangi Cerita",
+                            onClick = onReplay,
+                            fillColor = ClaySkyTint,
+                            lipColor = ClaySkyTintLip,
+                            textColor = ClayCocoa,
+                            leadingIcon = Icons.Rounded.Refresh,
+                            height = 54.dp,
+                            modifier = slot
+                        )
+                    },
+                    second = { slot ->
+                        ClayGlassButton(
+                            text = "Kembali ke Beranda",
+                            onClick = onBackHome,
+                            fillColor = ClayMintGreen,
+                            lipColor = ClayMintLip,
+                            textColor = ClayCocoa,
+                            leadingIcon = Icons.Rounded.Home,
+                            height = 54.dp,
+                            modifier = slot
+                        )
+                    }
+                )
             }
         }
     }
