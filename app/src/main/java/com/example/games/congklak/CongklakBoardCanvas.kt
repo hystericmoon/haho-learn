@@ -135,34 +135,38 @@ internal fun CongklakBoardCanvas(
                 .pointerInput(layout, isHumanTurn) {
                     awaitPointerEventScope {
                         var activePointerId: PointerId? = null
-                        while (true) {
-                            val event = awaitPointerEvent()
-                            val downChanges = event.changes.filter { it.changedToDown() }
-                            val anyPressed = event.changes.any { it.pressed }
+                        try {
+                            while (true) {
+                                val event = awaitPointerEvent()
+                                val downChanges = event.changes.filter { it.changedToDown() }
+                                val anyPressed = event.changes.any { it.pressed }
 
-                            if (controller.isAnimatingMove) {
-                                // Touch and hold anywhere while seeds move -> 3x faster; never choose a hole!
-                                controller.fastForwardActive = anyPressed
-                                if (!anyPressed) activePointerId = null
-                                continue
-                            } else {
-                                controller.fastForwardActive = false
-                            }
+                                if (controller.isAnimatingMove) {
+                                    // Touch and hold anywhere while seeds move -> 3x faster; never choose a hole!
+                                    controller.fastForwardActive = anyPressed
+                                    if (!anyPressed) activePointerId = null
+                                    continue
+                                } else {
+                                    controller.fastForwardActive = false
+                                }
 
-                            if (activePointerId == null && downChanges.isNotEmpty()) {
-                                // Multi-finger safety: lock onto ONLY the very first finger!
-                                val firstDown = downChanges.first()
-                                activePointerId = firstDown.id
-                                val hitHole = layout.hitTestHole(firstDown.position)
-                                if (hitHole != null) {
-                                    firstDown.consume()
-                                    currentOnHoleTap(hitHole)
+                                if (activePointerId == null && downChanges.isNotEmpty()) {
+                                    // Multi-finger safety: lock onto ONLY the very first finger!
+                                    val firstDown = downChanges.first()
+                                    activePointerId = firstDown.id
+                                    val hitHole = layout.hitTestHole(firstDown.position)
+                                    if (hitHole != null) {
+                                        firstDown.consume()
+                                        currentOnHoleTap(hitHole)
+                                    }
+                                }
+
+                                if (!anyPressed) {
+                                    activePointerId = null
                                 }
                             }
-
-                            if (!anyPressed) {
-                                activePointerId = null
-                            }
+                        } finally {
+                            controller.fastForwardActive = false
                         }
                     }
                 }
@@ -223,7 +227,10 @@ internal fun CongklakBoardCanvas(
                     density = density
                 )
                 if (snapshot != null) {
-                    drawImage(snapshot)
+                    drawImage(
+                        image = snapshot,
+                        dstSize = IntSize(size.width.roundToInt(), size.height.roundToInt())
+                    )
                 }
 
                 val seedBitmaps = artCache.getBakedSeedsCompose(

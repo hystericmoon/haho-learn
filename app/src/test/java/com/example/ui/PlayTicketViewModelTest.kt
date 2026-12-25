@@ -13,10 +13,14 @@ import com.example.data.SusunBatikGate
 import com.example.data.local.HahoDatabase
 import com.example.data.model.CurriculumTopic
 import com.example.data.update.AppUpdateManager
+import com.example.games.congklak.CongklakEngine
+import com.example.games.congklak.CongklakSave
 import com.example.games.susunbatik.BatikClothCatalog
 import com.example.games.susunbatik.SusunBatikEngine
 import com.example.games.susunbatik.SusunBatikSave
+import com.example.ui.screens.CONGKLAK_PREFS
 import com.example.ui.screens.SUSUN_BATIK_PREFS
+import com.example.ui.screens.congklakSaveKey
 import com.example.ui.screens.susunBatikSaveKey
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.runBlocking
@@ -39,6 +43,7 @@ class PlayTicketViewModelTest {
     private val context = ApplicationProvider.getApplicationContext<Context>()
     private lateinit var audio: SharedPreferences
     private lateinit var batik: SharedPreferences
+    private lateinit var congklakPrefs: SharedPreferences
     private lateinit var repo: CurriculumRepository
     private lateinit var vm: HahoViewModel
 
@@ -56,6 +61,8 @@ class PlayTicketViewModelTest {
         audio.edit().clear().putBoolean("use_gemini_tts", false).commit()
         batik = context.getSharedPreferences(SUSUN_BATIK_PREFS, Context.MODE_PRIVATE)
         batik.edit().clear().commit()
+        congklakPrefs = context.getSharedPreferences(CONGKLAK_PREFS, Context.MODE_PRIVATE)
+        congklakPrefs.edit().clear().commit()
         repo = CurriculumRepository(context, HahoDatabase.getInstance(context).hahoDao())
         runBlocking(Dispatchers.IO) {
             repo.ensureDefaultChildProfile()
@@ -70,7 +77,8 @@ class PlayTicketViewModelTest {
             currentUserId = "",
             currentUserEmail = null,
             currentUserDisplayName = null,
-            susunBatikPrefs = batik
+            susunBatikPrefs = batik,
+            congklakPrefs = congklakPrefs
         )
         waitFor("grade picker") { vm.homeState.value.screen == AppScreen.GRADE_PICKER }
         vm.selectKelas(1)
@@ -246,15 +254,46 @@ class PlayTicketViewModelTest {
     fun switchedOffEarnsNothingAndKeepsWhatWasThere() {
         finishScenario(SubjectKey.PANCASILA, scenarios[0])
         assertEquals(1, ticketState.tickets)
+        // Turning off only Susun Batik still earns tickets while Congklak is on.
         vm.setSusunBatikEnabled(false)
-        vm.setSusunBatikDailyLimit(1)
         assertFalse(ticketState.enabled)
+        assertTrue(vm.homeState.value.congklak.enabled)
         finishScenario(SubjectKey.PANCASILA, scenarios[1])
+        assertTrue(vm.scenarioState.value.earnedTicket)
+        assertEquals(2, ticketState.tickets)
+
+        // Turning off both stops earning tickets and preserves existing tickets.
+        vm.setCongklakEnabled(false)
+        vm.setSusunBatikDailyLimit(1)
+        assertFalse(vm.homeState.value.congklak.enabled)
+        finishScenario(SubjectKey.PANCASILA, scenarios[2])
         assertFalse(vm.scenarioState.value.earnedTicket)
-        assertEquals(1, ticketState.tickets)
+        assertEquals(2, ticketState.tickets)
         vm.setSusunBatikEnabled(true)
-        assertEquals(1, ticketState.tickets)
+        vm.setCongklakEnabled(true)
+        assertEquals(2, ticketState.tickets)
         assertEquals(1, ticketState.dailyLimit)
+    }
+
+    @Test
+    fun congklakSharesTicketsAndOpensFreeWhenInProgress() {
+        val today = DailyMissionEngine.todayDateKey()
+        audio.edit().putString("play_tickets_$cloudKey", "2|$today|2|0|0").commit()
+        vm.openCongklak()
+        vm.onCongklakRoundStarted()
+        assertEquals(1, vm.homeState.value.congklak.tickets)
+        assertEquals(1, vm.homeState.value.susunBatik.tickets)
+        assertEquals(1, vm.homeState.value.congklak.playedToday)
+
+        val g = CongklakEngine.createGame()
+        congklakPrefs.edit().putString(
+            congklakSaveKey(cloudKey),
+            CongklakSave(activeGame = g.copy(movesPlayed = 1)).toJsonString()
+        ).commit()
+        vm.onSusunBatikRoundStarted()
+        assertEquals(0, vm.homeState.value.congklak.tickets)
+        assertTrue(vm.homeState.value.congklak.inProgress)
+        assertEquals(SusunBatikGate.OPEN, vm.homeState.value.congklak.gate)
     }
 
     @Test
@@ -289,14 +328,18 @@ class PlayTicketViewModelTest {
         val key = cloudKey
         finishScenario(SubjectKey.PANCASILA, scenarios.first())
         batik.edit().putString(susunBatikSaveKey(key), SusunBatikSave().toJsonString()).commit()
+        congklakPrefs.edit().putString(congklakSaveKey(key), CongklakSave().toJsonString()).commit()
         vm.setSusunBatikDailyLimit(1)
         vm.setSusunBatikEnabled(false)
+        vm.setCongklakEnabled(false)
         vm.resetActiveChildProfile()
         waitFor("reset") { vm.homeState.value.screen == AppScreen.GRADE_PICKER }
         assertNull(audio.getString("play_tickets_$key", null))
         assertFalse(batik.contains(susunBatikSaveKey(key)))
+        assertFalse(congklakPrefs.contains(congklakSaveKey(key)))
         assertEquals(1, audio.getInt("susun_batik_limit_$key", 0))
         assertFalse(audio.getBoolean("susun_batik_on_$key", true))
+        assertFalse(audio.getBoolean("congklak_on_$key", true))
     }
 
     @Test
@@ -310,10 +353,14 @@ class PlayTicketViewModelTest {
         val today = DailyMissionEngine.todayDateKey()
         audio.edit().putString("play_tickets_$key", "2|$today|2|0|0").commit()
         batik.edit().putString(susunBatikSaveKey(key), SusunBatikSave().toJsonString()).commit()
+        congklakPrefs.edit().putString(congklakSaveKey(key), CongklakSave().toJsonString()).commit()
         vm.setSusunBatikDailyLimit(1)
+        vm.setCongklakEnabled(false)
         vm.deleteChildProfile(child.id)
         waitFor("deleted") { !audio.contains("play_tickets_$key") }
         assertFalse(audio.contains("susun_batik_limit_$key"))
+        assertFalse(audio.contains("congklak_on_$key"))
         assertFalse(batik.contains(susunBatikSaveKey(key)))
+        assertFalse(congklakPrefs.contains(congklakSaveKey(key)))
     }
 }

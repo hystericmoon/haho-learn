@@ -95,6 +95,7 @@ fun ParentDashboardScreen(
     onSelectSessionSize: (Int) -> Unit = {},
     onToggleSfx: (Boolean) -> Unit = {},
     onToggleSusunBatik: (Boolean) -> Unit = {},
+    onToggleCongklak: (Boolean) -> Unit = {},
     onSelectSusunBatikLimit: (Int) -> Unit = {},
     onSelectSchoolType: (SchoolType) -> Unit = {},
     onToggleAutoUpdate: (Boolean) -> Unit,
@@ -367,6 +368,7 @@ fun ParentDashboardScreen(
                         onSelectSessionSize = onSelectSessionSize,
                         onToggleSfx = onToggleSfx,
                         onToggleSusunBatik = onToggleSusunBatik,
+                        onToggleCongklak = onToggleCongklak,
                         onSelectSusunBatikLimit = onSelectSusunBatikLimit,
                         onSyncCloudNow = onSyncCloudNow,
                         onSignInGoogle = onSignInGoogle,
@@ -639,6 +641,7 @@ private fun SettingsTabBody(
     onSelectSessionSize: (Int) -> Unit,
     onToggleSfx: (Boolean) -> Unit,
     onToggleSusunBatik: (Boolean) -> Unit,
+    onToggleCongklak: (Boolean) -> Unit,
     onSelectSusunBatikLimit: (Int) -> Unit,
     onSyncCloudNow: () -> Unit,
     onSignInGoogle: () -> Unit,
@@ -689,7 +692,9 @@ private fun SettingsTabBody(
                 SusunBatikSettingsCard(
                     state = homeState.susunBatik,
                     onToggle = onToggleSusunBatik,
-                    onSelectLimit = onSelectSusunBatikLimit
+                    onSelectLimit = onSelectSusunBatikLimit,
+                    congklakState = homeState.congklak,
+                    onToggleCongklak = onToggleCongklak
                 )
                 ParentQuickSettingsCard(
                     childCount = homeState.childProfiles.size,
@@ -782,7 +787,9 @@ private fun SettingsTabBody(
             SusunBatikSettingsCard(
                 state = homeState.susunBatik,
                 onToggle = onToggleSusunBatik,
-                onSelectLimit = onSelectSusunBatikLimit
+                onSelectLimit = onSelectSusunBatikLimit,
+                congklakState = homeState.congklak,
+                onToggleCongklak = onToggleCongklak
             )
 
             ParentSectionLabel(

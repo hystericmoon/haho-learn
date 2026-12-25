@@ -40,10 +40,14 @@ import com.example.ui.theme.ClaySunnyTint
 import com.example.ui.theme.ClaySunnyTintLip
 import com.example.ui.theme.SurfaceWhite
 
-/** Ticket icon plus text on the Susun Batik tile: how many tickets, or that a cloth is waiting. */
+/** Ticket icon plus text on a mini-game tile: how many tickets, or that an unfinished game is waiting. */
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
-internal fun PlayTicketBadge(state: SusunBatikPlayState, modifier: Modifier = Modifier) {
+internal fun PlayTicketBadge(
+    state: SusunBatikPlayState,
+    modifier: Modifier = Modifier,
+    tag: String = "susun_batik_badge"
+) {
     val text = when {
         state.inProgress -> "Lanjutkan"
         state.tickets > 0 -> "${state.tickets} tiket"
@@ -59,7 +63,7 @@ internal fun PlayTicketBadge(state: SusunBatikPlayState, modifier: Modifier = Mo
                 lipHeight = 2.dp
             )
             .padding(start = 6.dp, end = 6.dp, top = 4.dp, bottom = 6.dp)
-            .testTag("susun_batik_badge"),
+            .testTag(tag),
         horizontalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterHorizontally),
         verticalArrangement = Arrangement.spacedBy(2.dp)
     ) {

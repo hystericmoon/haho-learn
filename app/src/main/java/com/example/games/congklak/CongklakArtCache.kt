@@ -49,18 +49,19 @@ internal class CongklakArtCache(private val resources: Resources) {
     private var activeRawSeed: Pair<CongklakSeedSet, Bitmap>? = null
     private val collectionThumbs = ConcurrentHashMap<CongklakSeedSet, ImageBitmap>()
 
-    // 4 pre-baked rotated seed bitmaps (with 1dp contact shadow) for current (seedSet, seedPx).
-    private data class SeedBakeKey(val seedSet: CongklakSeedSet, val seedPx: Int)
+    // 4 pre-baked rotated seed bitmaps (with 1dp contact shadow) for current (seedSet, seedPx, hasRaw).
+    private data class SeedBakeKey(val seedSet: CongklakSeedSet, val seedPx: Int, val hasRaw: Boolean)
     private var seedBakeKey: SeedBakeKey? = null
     private var bakedSeedAndroid: List<Bitmap> = emptyList()
     private var bakedSeedCompose: List<ImageBitmap> = emptyList()
 
-    // Pre-baked empty boat board bitmap (rebuilt only when layout dimensions or boardSize change).
+    // Pre-baked empty boat board bitmap (rebuilt only when layout dimensions, boardSize, or wood load change).
     private data class BoardBaseKey(
         val boardSize: CongklakBoardSize,
         val isPortrait: Boolean,
         val widthPx: Int,
-        val heightPx: Int
+        val heightPx: Int,
+        val hasWood: Boolean
     )
     private var boardBaseKey: BoardBaseKey? = null
     private var bakedBoardBaseAndroid: Bitmap? = null
@@ -72,6 +73,7 @@ internal class CongklakArtCache(private val resources: Resources) {
     private var snapshotLayoutKey: BoardBaseKey? = null
     private var snapshotSeedKey: SeedBakeKey? = null
     private var snapshotPitCounts: IntArray? = null
+    private var snapshotScale: Float = 1f
 
     private val drawPaint = Paint(Paint.ANTI_ALIAS_FLAG or Paint.FILTER_BITMAP_FLAG)
 
@@ -138,6 +140,7 @@ internal class CongklakArtCache(private val resources: Resources) {
 
     /**
      * Returns the cached resting board+seeds [ImageBitmap] matching [pitCounts].
+     * Caps offscreen bitmap size to [MAX_BOARD_BITMAP_EDGE_PX] for 1–2 GB RAM devices.
      * When only a few holes changed since the previous frame, patches ONLY those holes'
      * bounding rects from [bakedBoardBaseAndroid] and redraws only those holes' seeds!
      */
@@ -151,12 +154,23 @@ internal class CongklakArtCache(private val resources: Resources) {
         val h = layout.canvasHeight.roundToInt()
         if (w <= 8 || h <= 8) return null
 
+        val maxDim = maxOf(w, h)
+        val scale = if (maxDim > MAX_BOARD_BITMAP_EDGE_PX) {
+            MAX_BOARD_BITMAP_EDGE_PX.toFloat() / maxDim.toFloat()
+        } else {
+            1f
+        }
+        val bmpW = (w * scale).roundToInt().coerceAtLeast(8)
+        val bmpH = (h * scale).roundToInt().coerceAtLeast(8)
+
         val seedPx = layout.seedDrawPx.roundToInt().coerceAtLeast(12)
+        val hasRaw = activeRawSeed?.first == seedSet
+        val hasWood = woodBitmap != null
         ensureSeedsBaked(seedSet, seedPx, density)
 
-        val baseKey = BoardBaseKey(layout.boardSize, layout.isPortrait, w, h)
-        val baseBmp = ensureBoardBaseBaked(baseKey, layout, density) ?: return null
-        val curSeedKey = SeedBakeKey(seedSet, seedPx)
+        val baseKey = BoardBaseKey(layout.boardSize, layout.isPortrait, bmpW, bmpH, hasWood)
+        val baseBmp = ensureBoardBaseBaked(baseKey, layout, scale, density) ?: return null
+        val curSeedKey = SeedBakeKey(seedSet, seedPx, hasRaw)
 
         val needFullRebuild = snapshotBitmap == null ||
             snapshotLayoutKey != baseKey ||
@@ -165,18 +179,22 @@ internal class CongklakArtCache(private val resources: Resources) {
             snapshotPitCounts?.size != pitCounts.size
 
         if (needFullRebuild) {
-            val bmp = Bitmap.createBitmap(w, h, Bitmap.Config.ARGB_8888)
+            val bmp = Bitmap.createBitmap(bmpW, bmpH, Bitmap.Config.ARGB_8888)
             val canvas = AndroidCanvas(bmp)
             canvas.drawBitmap(baseBmp, 0f, 0f, null)
+            canvas.save()
+            if (scale < 1f) canvas.scale(scale, scale)
             for (idx in pitCounts.indices) {
                 drawPitSeedsIntoCanvas(canvas, layout, idx, pitCounts[idx])
             }
+            canvas.restore()
             snapshotBitmap = bmp
             snapshotCanvas = canvas
             snapshotCompose = bmp.asImageBitmap()
             snapshotLayoutKey = baseKey
             snapshotSeedKey = curSeedKey
             snapshotPitCounts = pitCounts.toIntArray()
+            snapshotScale = scale
             return snapshotCompose
         }
 
@@ -188,15 +206,16 @@ internal class CongklakArtCache(private val resources: Resources) {
             if (prevCounts[idx] != pitCounts[idx]) {
                 val pit = layout.pit(idx)
                 val pad = (layout.seedDrawPx * 0.65f + 4f * density)
-                val dirtyLeft = (pit.center.x - pit.radiusX - pad).roundToInt().coerceIn(0, w)
-                val dirtyTop = (pit.center.y - pit.radiusY - pad).roundToInt().coerceIn(0, h)
-                val dirtyRight = (pit.center.x + pit.radiusX + pad).roundToInt().coerceIn(0, w)
-                val dirtyBottom = (pit.center.y + pit.radiusY + pad).roundToInt().coerceIn(0, h)
+                val dirtyLeft = ((pit.center.x - pit.radiusX - pad) * snapshotScale).roundToInt().coerceIn(0, bmpW)
+                val dirtyTop = ((pit.center.y - pit.radiusY - pad) * snapshotScale).roundToInt().coerceIn(0, bmpH)
+                val dirtyRight = ((pit.center.x + pit.radiusX + pad) * snapshotScale).roundToInt().coerceIn(0, bmpW)
+                val dirtyBottom = ((pit.center.y + pit.radiusY + pad) * snapshotScale).roundToInt().coerceIn(0, bmpH)
                 if (dirtyRight > dirtyLeft && dirtyBottom > dirtyTop) {
                     val dirtyRect = Rect(dirtyLeft, dirtyTop, dirtyRight, dirtyBottom)
                     canvas.save()
                     canvas.clipRect(dirtyRect)
                     canvas.drawBitmap(baseBmp, dirtyRect, dirtyRect, null)
+                    if (snapshotScale < 1f) canvas.scale(snapshotScale, snapshotScale)
                     drawPitSeedsIntoCanvas(canvas, layout, idx, pitCounts[idx])
                     canvas.restore()
                 }
@@ -235,10 +254,9 @@ internal class CongklakArtCache(private val resources: Resources) {
     }
 
     private fun ensureSeedsBaked(seedSet: CongklakSeedSet, seedPx: Int, density: Float) {
-        val key = SeedBakeKey(seedSet, seedPx)
-        if (seedBakeKey == key && bakedSeedAndroid.size == 4) return
-
         val raw = activeRawSeed?.takeIf { it.first == seedSet }?.second
+        val key = SeedBakeKey(seedSet, seedPx, raw != null)
+        if (seedBakeKey == key && bakedSeedAndroid.size == 4) return
         val shadowOffsetPx = (1f * density).coerceAtLeast(1f)
         val padPx = (shadowOffsetPx + 2f).roundToInt()
         val outW = seedPx + padPx * 2
@@ -316,6 +334,7 @@ internal class CongklakArtCache(private val resources: Resources) {
     private fun ensureBoardBaseBaked(
         key: BoardBaseKey,
         layout: CongklakBoardLayout,
+        scale: Float,
         density: Float
     ): Bitmap? {
         if (boardBaseKey == key && bakedBoardBaseAndroid != null) {
@@ -323,7 +342,10 @@ internal class CongklakArtCache(private val resources: Resources) {
         }
         val bmp = Bitmap.createBitmap(key.widthPx, key.heightPx, Bitmap.Config.ARGB_8888)
         val canvas = AndroidCanvas(bmp)
+        canvas.save()
+        if (scale < 1f) canvas.scale(scale, scale)
         drawCarvedTeakBoard(canvas, layout, woodBitmap, density)
+        canvas.restore()
         boardBaseKey = key
         bakedBoardBaseAndroid = bmp
         return bmp
@@ -692,6 +714,8 @@ internal class CongklakArtCache(private val resources: Resources) {
     }
 
     companion object {
+        private const val MAX_BOARD_BITMAP_EDGE_PX = 1280
+
         @DrawableRes
         fun seedDrawableRes(seedSet: CongklakSeedSet): Int = when (seedSet) {
             CongklakSeedSet.SAWO -> R.drawable.cgk_seed_sawo

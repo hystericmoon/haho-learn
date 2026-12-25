@@ -93,10 +93,16 @@ class PlayTicketUiTest {
     private val spoken = mutableListOf<String>()
     private var opened = 0
     private var collection = 0
+    private var congklakOpened = 0
+    private var congklakCollection = 0
     private var room = "studio"
 
     @Composable
-    private fun Home(play: SusunBatikPlayState, autoRead: Boolean = false) {
+    private fun Home(
+        play: SusunBatikPlayState,
+        congklak: SusunBatikPlayState = SusunBatikPlayState(),
+        autoRead: Boolean = false
+    ) {
         var state by remember {
             mutableStateOf(
                 HomeUiState(
@@ -105,7 +111,8 @@ class PlayTicketUiTest {
                     selectedKelas = 1,
                     activeHomeRoomId = "studio",
                     autoReadEnabled = autoRead,
-                    susunBatik = play
+                    susunBatik = play,
+                    congklak = congklak
                 )
             )
         }
@@ -127,6 +134,8 @@ class PlayTicketUiTest {
             onDeleteChild = {},
             onOpenSusunBatik = { opened++ },
             onOpenSusunBatikCollection = { collection++ },
+            onOpenCongklak = { congklakOpened++ },
+            onOpenCongklakCollection = { congklakCollection++ },
             onSpeakUiText = { spoken += it },
             onSelectHomeRoom = { id, subject, map ->
                 room = id
@@ -166,11 +175,28 @@ class PlayTicketUiTest {
     @Test
     fun tileIsHiddenWhenSwitchedOff() {
         for (qualifiers in listOf(tablet, phone, "+w740dp-h360dp-land-xhdpi")) {
-            show(qualifiers, 1f, { Home(SusunBatikPlayState(enabled = false, tickets = 2)) }) {
+            show(qualifiers, 1f, { Home(SusunBatikPlayState(enabled = false, tickets = 2), congklak = SusunBatikPlayState(enabled = false, tickets = 2)) }) {
                 tile().assertDoesNotExist()
                 composeRule.onNodeWithTag("susun_batik_badge", useUnmergedTree = true).assertDoesNotExist()
+                composeRule.onNodeWithTag("open_congklak_cta").assertDoesNotExist()
+                composeRule.onNodeWithTag("congklak_badge", useUnmergedTree = true).assertDoesNotExist()
                 composeRule.onNodeWithTag("open_coplay_cta").assertExists()
             }
+        }
+    }
+
+    @Test
+    fun congklakGateOpensCongklakCollection() {
+        val play = SusunBatikPlayState(tickets = 0, dailyLimit = 1, playedToday = 1)
+        show(tablet, 1f, { Home(play = play, congklak = play) }) {
+            composeRule.onNodeWithTag("open_congklak_cta").performScrollTo().performClick()
+            idle()
+            composeRule.onNodeWithTag("ticket_limit_dialog").assertIsDisplayed()
+            composeRule.onNodeWithText("Lihat Koleksi").performClick()
+            idle()
+            assertEquals(0, congklakOpened)
+            assertEquals(1, congklakCollection)
+            assertEquals(0, collection)
         }
     }
 
@@ -310,14 +336,24 @@ class PlayTicketUiTest {
             Triple(phone, 1.3f, "parent_row_phone_360_font13")
         )) {
             var play by mutableStateOf(SusunBatikPlayState())
+            var congklak by mutableStateOf(SusunBatikPlayState())
             show(qualifiers, scale, {
                 SusunBatikSettingsCard(
                     state = play,
+                    congklakState = congklak,
                     onToggle = { play = play.copy(enabled = it) },
-                    onSelectLimit = { choices += it; play = play.copy(dailyLimit = it) }
+                    onToggleCongklak = { congklak = congklak.copy(enabled = it) },
+                    onSelectLimit = {
+                        choices += it
+                        play = play.copy(dailyLimit = it)
+                        congklak = congklak.copy(dailyLimit = it)
+                    }
                 )
             }) { scenario ->
                 composeRule.onNodeWithText("Main Susun Batik").assertIsDisplayed()
+                composeRule.onNodeWithText("Main Congklak").assertIsDisplayed()
+                composeRule.onNodeWithText("1 permainan").assertIsDisplayed()
+                composeRule.onNodeWithText("2 permainan").assertIsDisplayed()
                 composeRule.onNodeWithText("Aktif · Tiket main didapat setelah Misi Harian atau topik baru selesai")
                     .assertIsDisplayed()
                 composeRule.onNodeWithTag("susun_batik_limit_2").assertIsSelected().assertHeightIsAtLeast(48.dp)
@@ -326,6 +362,10 @@ class PlayTicketUiTest {
                 composeRule.onNodeWithTag("susun_batik_limit_1").assertIsSelected()
                 render(scenario, name)
                 composeRule.onNodeWithTag("toggle_susun_batik_switch").performClick()
+                idle()
+                // Congklak is still on, so daily limit stays visible.
+                composeRule.onNodeWithText("Batas main per hari").assertIsDisplayed()
+                composeRule.onNodeWithTag("toggle_congklak_switch").performClick()
                 idle()
                 composeRule.onNodeWithText("Tidak aktif · Permainan tidak muncul di Studio Belajar").assertIsDisplayed()
                 composeRule.onNodeWithText("Batas main per hari").assertDoesNotExist()

@@ -13,11 +13,13 @@ import com.example.data.AdventureStop
 import com.example.data.AnswerNormalizer
 import com.example.data.CurriculumRepository
 import com.example.data.DailyMissionEngine
+import com.example.data.MiniGamePlayState
 import com.example.data.PlayTicketEarn
 import com.example.data.PlayTicketEngine
 import com.example.data.PlayTicketState
-import com.example.data.SusunBatikPlayState
+import com.example.games.congklak.CongklakSave
 import com.example.games.susunbatik.SusunBatikSave
+import com.example.ui.screens.congklakSaveKey
 import com.example.ui.screens.susunBatikSaveKey
 import com.example.data.DynamicQuestionEngine
 import com.example.data.FlashcardDeck
@@ -196,8 +198,10 @@ data class HomeUiState(
     val mengajiEnabled: Boolean = false,
     val mengajiPassedPageIds: Set<String> = emptySet(),
     val juz30StageStars: Map<String, Int> = emptyMap(),
-    val susunBatik: SusunBatikPlayState = SusunBatikPlayState(),
+    val susunBatik: MiniGamePlayState = MiniGamePlayState(),
     val susunBatikStartInCollection: Boolean = false,
+    val congklak: MiniGamePlayState = MiniGamePlayState(),
+    val congklakStartInCollection: Boolean = false,
     val schoolType: String = SchoolType.UMUM.id,
     val sessionSize: Int = DynamicQuestionEngine.DEFAULT_SESSION_SIZE,
     val sfxEnabled: Boolean = true,
@@ -386,7 +390,8 @@ class HahoViewModel(
     private val currentUserEmail: String?,
     private val currentUserDisplayName: String?,
     /** Where Susun Batik keeps its saved cloths; read to know whether one is in progress. */
-    private val susunBatikPrefs: SharedPreferences? = null
+    private val susunBatikPrefs: SharedPreferences? = null,
+    private val congklakPrefs: SharedPreferences? = null
 ) : ViewModel() {
 
     private val _homeState = MutableStateFlow(
@@ -536,7 +541,8 @@ class HahoViewModel(
                 val mengajiOn = activeChild?.let { isMengajiEnabledFor(it.cloudKey) } ?: false
                 val mengajiPassed = activeChild?.let { mengajiPassedPagesFor(it.cloudKey) } ?: emptySet()
                 val juz30Stars = activeChild?.let { juz30StageStarsFor(it.cloudKey) } ?: emptyMap()
-                val susunBatik = activeChild?.let { susunBatikStateFor(it.cloudKey) } ?: SusunBatikPlayState()
+                val susunBatik = activeChild?.let { susunBatikStateFor(it.cloudKey) } ?: MiniGamePlayState()
+                val congklak = activeChild?.let { congklakStateFor(it.cloudKey) } ?: MiniGamePlayState()
                 val activeBuddy = activeChild?.let { paperBuddyFor(it.cloudKey) } ?: PaperBuddy.ORIGAMI_BOAT
                 val scrapbookScene = activeChild?.let { scrapbookSceneFor(it.cloudKey) } ?: "kebun"
                 val scrapbookItems = activeChild?.let { scrapbookPlacementsFor(it.cloudKey) } ?: emptyList()
@@ -597,6 +603,7 @@ class HahoViewModel(
                         mengajiPassedPageIds = mengajiPassed,
                         juz30StageStars = juz30Stars,
                         susunBatik = susunBatik,
+                        congklak = congklak,
                         schoolType = schoolType,
                         autoUpdateEnabled = autoUpdate,
                         updateManifestUrl = manifestUrl,
@@ -1120,7 +1127,7 @@ class HahoViewModel(
         _homeState.update { it.copy(mengajiEnabled = enabled) }
     }
 
-    // --- Susun Batik play tickets (local only, per child) ---
+    // --- Shared mini-game play tickets (local only, per child) ---
 
     /** Keeps "first time" checks and the ticket write together, so a double tap cannot earn twice. */
     private val ticketMutex = Mutex()
@@ -1128,7 +1135,13 @@ class HahoViewModel(
     private fun isSusunBatikEnabledFor(cloudKey: Long): Boolean =
         runCatching { audioPrefs.getBoolean("susun_batik_on_$cloudKey", true) }.getOrDefault(true)
 
-    private fun susunBatikLimitFor(cloudKey: Long): Int = PlayTicketEngine.sanitizeLimit(
+    private fun isCongklakEnabledFor(cloudKey: Long): Boolean =
+        runCatching { audioPrefs.getBoolean("congklak_on_$cloudKey", true) }.getOrDefault(true)
+
+    private fun isAnyMiniGameEnabledFor(cloudKey: Long): Boolean =
+        isSusunBatikEnabledFor(cloudKey) || isCongklakEnabledFor(cloudKey)
+
+    private fun miniGameDailyLimitFor(cloudKey: Long): Int = PlayTicketEngine.sanitizeLimit(
         runCatching {
             audioPrefs.getInt("susun_batik_limit_$cloudKey", PlayTicketEngine.DEFAULT_DAILY_LIMIT)
         }.getOrDefault(PlayTicketEngine.DEFAULT_DAILY_LIMIT)
@@ -1147,14 +1160,31 @@ class HahoViewModel(
         return round.movesPlayed > 0 && !round.isFinished
     }
 
-    private fun susunBatikStateFor(cloudKey: Long): SusunBatikPlayState {
+    private fun isCongklakInProgress(cloudKey: Long): Boolean {
+        val raw = runCatching { congklakPrefs?.getString(congklakSaveKey(cloudKey), null) }.getOrNull()
+        val game = CongklakSave.fromJsonString(raw).activeGame ?: return false
+        return game.movesPlayed > 0 && !game.isFinished
+    }
+
+    private fun susunBatikStateFor(cloudKey: Long): MiniGamePlayState {
         val tickets = PlayTicketEngine.rollOver(playTicketsFor(cloudKey), DailyMissionEngine.todayDateKey())
-        return SusunBatikPlayState(
+        return MiniGamePlayState(
             enabled = isSusunBatikEnabledFor(cloudKey),
             tickets = tickets.balance,
-            dailyLimit = susunBatikLimitFor(cloudKey),
+            dailyLimit = miniGameDailyLimitFor(cloudKey),
             playedToday = tickets.playedToday,
             inProgress = isClothInProgress(cloudKey)
+        )
+    }
+
+    private fun congklakStateFor(cloudKey: Long): MiniGamePlayState {
+        val tickets = PlayTicketEngine.rollOver(playTicketsFor(cloudKey), DailyMissionEngine.todayDateKey())
+        return MiniGamePlayState(
+            enabled = isCongklakEnabledFor(cloudKey),
+            tickets = tickets.balance,
+            dailyLimit = miniGameDailyLimitFor(cloudKey),
+            playedToday = tickets.playedToday,
+            inProgress = isCongklakInProgress(cloudKey)
         )
     }
 
@@ -1163,10 +1193,11 @@ class HahoViewModel(
         return state.childProfiles.firstOrNull { it.id == state.activeChildId }
     }
 
-    private fun refreshSusunBatik() {
+    private fun refreshMiniGames() {
         val child = activeChild() ?: return
-        val fresh = susunBatikStateFor(child.cloudKey)
-        _homeState.update { it.copy(susunBatik = fresh) }
+        val freshBatik = susunBatikStateFor(child.cloudKey)
+        val freshCongklak = congklakStateFor(child.cloudKey)
+        _homeState.update { it.copy(susunBatik = freshBatik, congklak = freshCongklak) }
     }
 
     /** Returns true only when a ticket was really added. */
@@ -1175,10 +1206,10 @@ class HahoViewModel(
         earn: (PlayTicketState, String) -> PlayTicketEarn
     ): Boolean {
         val cloudKey = repository.getChildProfileOnce(childId)?.cloudKey ?: return false
-        if (!isSusunBatikEnabledFor(cloudKey)) return false
+        if (!isAnyMiniGameEnabledFor(cloudKey)) return false
         val result = earn(playTicketsFor(cloudKey), DailyMissionEngine.todayDateKey())
         savePlayTickets(cloudKey, result.state)
-        refreshSusunBatik()
+        refreshMiniGames()
         return result.earned
     }
 
@@ -1203,18 +1234,29 @@ class HahoViewModel(
             !doneBefore && awardPlayTicket(childId, PlayTicketEngine::earnForMission)
         }
 
-    /** Called by the game when a new cloth gets its first block. */
-    fun onSusunBatikRoundStarted() {
+    private fun spendPlayTicket() {
         val child = activeChild() ?: return
         val spent = PlayTicketEngine.spend(playTicketsFor(child.cloudKey), DailyMissionEngine.todayDateKey())
         savePlayTickets(child.cloudKey, spent)
-        refreshSusunBatik()
+        refreshMiniGames()
     }
+
+    /** Called by Susun Batik when a new cloth gets its first block. */
+    fun onSusunBatikRoundStarted() = spendPlayTicket()
+
+    /** Called by Congklak when a new game gets its first move. */
+    fun onCongklakRoundStarted() = spendPlayTicket()
 
     fun setSusunBatikEnabled(enabled: Boolean) {
         val child = activeChild() ?: return
         audioPrefs.edit().putBoolean("susun_batik_on_${child.cloudKey}", enabled).apply()
-        refreshSusunBatik()
+        refreshMiniGames()
+    }
+
+    fun setCongklakEnabled(enabled: Boolean) {
+        val child = activeChild() ?: return
+        audioPrefs.edit().putBoolean("congklak_on_${child.cloudKey}", enabled).apply()
+        refreshMiniGames()
     }
 
     fun setSusunBatikDailyLimit(limit: Int) {
@@ -1222,12 +1264,13 @@ class HahoViewModel(
         audioPrefs.edit()
             .putInt("susun_batik_limit_${child.cloudKey}", PlayTicketEngine.sanitizeLimit(limit))
             .apply()
-        refreshSusunBatik()
+        refreshMiniGames()
     }
 
-    private fun clearSusunBatikProgress(cloudKey: Long) {
+    private fun clearMiniGameProgress(cloudKey: Long) {
         audioPrefs.edit().remove("play_tickets_$cloudKey").apply()
         susunBatikPrefs?.edit()?.remove(susunBatikSaveKey(cloudKey))?.apply()
+        congklakPrefs?.edit()?.remove(congklakSaveKey(cloudKey))?.apply()
     }
 
     fun setSchoolType(schoolType: SchoolType) {
@@ -1248,9 +1291,10 @@ class HahoViewModel(
             if (deleted) {
                 clearAllSavedPracticeSessions(childId)
                 if (cloudKey != null) {
-                    clearSusunBatikProgress(cloudKey)
+                    clearMiniGameProgress(cloudKey)
                     audioPrefs.edit()
                         .remove("susun_batik_on_$cloudKey")
+                        .remove("congklak_on_$cloudKey")
                         .remove("susun_batik_limit_$cloudKey")
                         .apply()
                 }
@@ -1291,8 +1335,8 @@ class HahoViewModel(
                 repository.resetChildProfile(targetChildId)
                 clearAllSavedPracticeSessions(targetChildId)
                 audioPrefs.edit().remove("last_learned_topic_child_$targetChildId").apply()
-                clearSusunBatikProgress(preview.cloudKey)
-                refreshSusunBatik()
+                clearMiniGameProgress(preview.cloudKey)
+                refreshMiniGames()
             } finally {
                 repository.endRemoteReset(targetChildId)
             }
@@ -2508,15 +2552,18 @@ class HahoViewModel(
 
     fun openSusunBatik(startInCollection: Boolean = false) {
         speaker.stop()
-        refreshSusunBatik()
+        refreshMiniGames()
         _homeState.update {
             it.copy(screen = AppScreen.SUSUN_BATIK, susunBatikStartInCollection = startInCollection)
         }
     }
 
-    fun openCongklak() {
+    fun openCongklak(startInCollection: Boolean = false) {
         speaker.stop()
-        _homeState.update { it.copy(screen = AppScreen.CONGKLAK) }
+        refreshMiniGames()
+        _homeState.update {
+            it.copy(screen = AppScreen.CONGKLAK, congklakStartInCollection = startInCollection)
+        }
     }
 
     /** Reads a short piece of app text (a dialog) aloud. */
@@ -2744,7 +2791,7 @@ class HahoViewModel(
         if (_homeState.value.activeHomeRoomId != roomId) {
             com.example.audio.ClaySoundEffects.tab()
         }
-        refreshSusunBatik() // A new day may have started since Home was filled.
+        refreshMiniGames() // A new day may have started since Home was filled.
         _homeState.update {
             it.copy(
                 activeHomeRoomId = roomId,
@@ -2778,7 +2825,7 @@ class HahoViewModel(
             screen == AppScreen.MENGAJI ||
             screen == AppScreen.SUSUN_BATIK ||
             screen == AppScreen.CONGKLAK
-        if (screen == AppScreen.SUSUN_BATIK) refreshSusunBatik()
+        if (screen == AppScreen.SUSUN_BATIK || screen == AppScreen.CONGKLAK) refreshMiniGames()
         if (isActivity && returnToParentAfterActivity) {
             returnToParentAfterActivity = false
             openParentDashboardUnlocked()

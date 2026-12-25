@@ -1038,16 +1038,19 @@ internal fun SoundEffectsToggleCard(
     }
 }
 
-/** Switch and daily limit for the Susun Batik mini game, for the active child. */
+/** Switches and shared daily limit for the mini games, for the active child. */
 @Composable
 internal fun SusunBatikSettingsCard(
     state: SusunBatikPlayState,
     onToggle: (Boolean) -> Unit,
     onSelectLimit: (Int) -> Unit,
-    modifier: Modifier = Modifier
+    modifier: Modifier = Modifier,
+    congklakState: SusunBatikPlayState = SusunBatikPlayState(),
+    onToggleCongklak: (Boolean) -> Unit = {}
 ) {
+    val anyEnabled = state.enabled || congklakState.enabled
     ClayGlassCard(
-        fillColor = if (state.enabled) ClayMintTint else ClayGlassWhite,
+        fillColor = if (anyEnabled) ClayMintTint else ClayGlassWhite,
         lipColor = ClayCardLip,
         cornerRadius = 24.dp,
         lipHeight = 4.dp,
@@ -1077,9 +1080,9 @@ internal fun SusunBatikSettingsCard(
                     )
                     Text(
                         text = if (state.enabled) {
-                            "Aktif · Tiket main didapat setelah Misi Harian atau topik baru selesai"
+                            "Aktif · Muncul di Studio Belajar"
                         } else {
-                            "Tidak aktif · Permainan tidak muncul di Studio Belajar"
+                            "Tidak aktif · Disembunyikan dari Studio Belajar"
                         },
                         style = MaterialTheme.typography.bodySmall,
                         color = ClayCocoa
@@ -1100,7 +1103,59 @@ internal fun SusunBatikSettingsCard(
                         .semantics { contentDescription = "Main Susun Batik" }
                 )
             }
-            if (state.enabled) {
+            Row(
+                horizontalArrangement = Arrangement.spacedBy(10.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Image(
+                    painter = painterResource(id = R.drawable.cgk_tile),
+                    contentDescription = null,
+                    contentScale = ContentScale.Crop,
+                    modifier = Modifier
+                        .size(38.dp)
+                        .clip(RoundedCornerShape(10.dp))
+                )
+                Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                    Text(
+                        text = "Main Congklak",
+                        style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
+                        color = ClayCocoa
+                    )
+                    Text(
+                        text = if (congklakState.enabled) {
+                            "Aktif · Muncul di Studio Belajar"
+                        } else {
+                            "Tidak aktif · Disembunyikan dari Studio Belajar"
+                        },
+                        style = MaterialTheme.typography.bodySmall,
+                        color = ClayCocoa
+                    )
+                }
+                Switch(
+                    checked = congklakState.enabled,
+                    onCheckedChange = onToggleCongklak,
+                    colors = SwitchDefaults.colors(
+                        checkedThumbColor = SurfaceWhite,
+                        checkedTrackColor = ForestTeal,
+                        uncheckedThumbColor = ClayCocoa,
+                        uncheckedTrackColor = ClayGlassWhite,
+                        uncheckedBorderColor = ClayCardLip
+                    ),
+                    modifier = Modifier
+                        .testTag("toggle_congklak_switch")
+                        .semantics { contentDescription = "Main Congklak" }
+                )
+            }
+            Text(
+                text = if (anyEnabled) {
+                    "Aktif · Tiket main didapat setelah Misi Harian atau topik baru selesai"
+                } else {
+                    "Tidak aktif · Permainan tidak muncul di Studio Belajar"
+                },
+                style = MaterialTheme.typography.bodySmall,
+                color = ClayCocoa
+            )
+            if (anyEnabled) {
                 Text(
                     text = "Batas main per hari",
                     style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
@@ -1139,7 +1194,7 @@ internal fun SusunBatikSettingsCard(
                                 modifier = Modifier.size(20.dp)
                             )
                             Text(
-                                text = "$limit kain",
+                                text = "$limit permainan",
                                 style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
                                 color = ClayCocoa
                             )

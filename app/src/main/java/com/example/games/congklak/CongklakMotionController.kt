@@ -166,6 +166,10 @@ internal class CongklakMotionController {
         }
     }
 
+    fun notifyArtLoaded() {
+        frameTick++
+    }
+
     fun setPreviewChosenPit(pitIndex: Int) {
         if (previewChosenPit != pitIndex) {
             previewChosenPit = pitIndex
