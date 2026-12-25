@@ -182,10 +182,12 @@ fun CongklakGame(
     modifier: Modifier = Modifier,
     canStartRound: Boolean = true,      // false: only an unfinished game can be continued
     onRoundStarted: () -> Unit = {},    // once for each game, at its first move
-    startInCollection: Boolean = false
+    startInCollection: Boolean = false,
+    dailyLimitReached: Boolean = false  // why canStartRound is false; see below
 )
 ```
 
+- When `canStartRound` is false and no game is unfinished, starting shows "Besok kamu bisa main lagi, ya." if `dailyLimitReached`, otherwise "Kumpulkan tiket main dulu, ya."
 - The game never stores data, plays sound, opens a network connection or asks for a permission. The host file does the saving and the sound.
 - `CongklakSave` turns into a JSON string and back using `org.json` only. Damaged data gives a fresh save, never a crash.
 - The rules live in `CongklakEngine`, pure Kotlin with a seeded random generator and no Android or Compose imports.

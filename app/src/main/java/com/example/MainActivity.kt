@@ -517,7 +517,8 @@ internal fun HahoAppContent(
                     onExit = viewModel::exitActivity,
                     canStartRound = homeState.susunBatik.canStartRound,
                     onRoundStarted = viewModel::onSusunBatikRoundStarted,
-                    startInCollection = homeState.susunBatikStartInCollection
+                    startInCollection = homeState.susunBatikStartInCollection,
+                    dailyLimitReached = homeState.susunBatik.limitReached
                 )
             }
 

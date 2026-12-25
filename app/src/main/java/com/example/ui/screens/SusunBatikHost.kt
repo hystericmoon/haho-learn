@@ -31,6 +31,7 @@ internal fun SusunBatikHost(
     canStartRound: Boolean,
     onRoundStarted: () -> Unit,
     startInCollection: Boolean,
+    dailyLimitReached: Boolean,
     modifier: Modifier = Modifier
 ) {
     val context = LocalContext.current
@@ -66,6 +67,7 @@ internal fun SusunBatikHost(
         modifier = modifier,
         canStartRound = canStartRound,
         onRoundStarted = onRoundStarted,
-        startInCollection = startInCollection
+        startInCollection = startInCollection,
+        dailyLimitReached = dailyLimitReached
     )
 }

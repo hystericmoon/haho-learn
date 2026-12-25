@@ -107,6 +107,7 @@ internal object SusunBatikStrings {
 
     const val FINISH_CURRENT_FIRST = "Selesaikan dulu kain yang sedang kamu buat."
     const val NEED_TICKET = "Kumpulkan tiket main dulu, ya."
+    const val PLAY_AGAIN_TOMORROW = "Besok kamu bisa main lagi, ya."
 
     fun severalLines(count: Int): String = "Hebat! $count baris sekaligus."
 

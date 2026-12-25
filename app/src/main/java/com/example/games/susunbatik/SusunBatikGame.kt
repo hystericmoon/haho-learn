@@ -83,7 +83,9 @@ fun SusunBatikGame(
     canStartRound: Boolean = true,
     /** Called exactly once per cloth, when its first block is placed. */
     onRoundStarted: () -> Unit = {},
-    startInCollection: Boolean = false
+    startInCollection: Boolean = false,
+    /** Why [canStartRound] is false: today's limit is used up, rather than no ticket. */
+    dailyLimitReached: Boolean = false
 ) {
     SusunBatikGameContent(
         save = save,
@@ -96,6 +98,7 @@ fun SusunBatikGame(
         canStartRound = canStartRound,
         onRoundStarted = onRoundStarted,
         startInCollection = startInCollection,
+        dailyLimitReached = dailyLimitReached,
         touchExploration = rememberTouchExploration()
     )
 }
@@ -130,7 +133,9 @@ internal fun SusunBatikGameContent(
     modifier: Modifier = Modifier,
     canStartRound: Boolean = true,
     onRoundStarted: () -> Unit = {},
-    startInCollection: Boolean = false
+    startInCollection: Boolean = false,
+    /** Why [canStartRound] is false: today's limit is used up, rather than no ticket. */
+    dailyLimitReached: Boolean = false
 ) {
     val context = LocalContext.current
     val density = LocalDensity.current.density
@@ -270,13 +275,16 @@ internal fun SusunBatikGameContent(
         persist(nextRound = next)
     }
 
+    val cannotStartReason =
+        if (dailyLimitReached) SusunBatikStrings.PLAY_AGAIN_TOMORROW else SusunBatikStrings.NEED_TICKET
+
     fun handlePlacementAttempt(trayIdx: Int, anchor: GridCell?) {
         dismissHint()
         if (controller.isDragging || celebrationPending || roundState.isFinished) return
         // A new cloth needs the host's permission; a started one can always be continued.
         if (!canStartRound && roundState.movesPlayed == 0) {
             onSound(SusunBatikSound.RETURN)
-            pushStatus(SusunBatikStrings.NEED_TICKET)
+            pushStatus(cannotStartReason)
             return
         }
         if (anchor == null) {
@@ -454,7 +462,7 @@ internal fun SusunBatikGameContent(
         return when {
             inProgress == cloth.id -> null
             inProgress != null -> SusunBatikStrings.FINISH_CURRENT_FIRST
-            !canStartRound -> SusunBatikStrings.NEED_TICKET
+            !canStartRound -> cannotStartReason
             else -> null
         }
     }

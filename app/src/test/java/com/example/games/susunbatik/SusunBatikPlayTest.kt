@@ -24,6 +24,7 @@ import androidx.compose.ui.test.junit4.createEmptyComposeRule
 import androidx.compose.ui.test.onAllNodesWithTag
 import androidx.compose.ui.test.onNodeWithContentDescription
 import androidx.compose.ui.test.onNodeWithTag
+import androidx.compose.ui.test.onAllNodesWithText
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollTo
@@ -136,6 +137,7 @@ class SusunBatikPlayTest {
         reducedMotion: Boolean = true,
         canStartRound: Boolean = true,
         startInCollection: Boolean = false,
+        dailyLimitReached: Boolean = false,
         touchExploration: Boolean = false,
         fontScale: Float = 1f
     ) {
@@ -152,7 +154,8 @@ class SusunBatikPlayTest {
                     touchExploration = touchExploration,
                     canStartRound = canStartRound,
                     onRoundStarted = { host.started++ },
-                    startInCollection = startInCollection
+                    startInCollection = startInCollection,
+                    dailyLimitReached = dailyLimitReached
                 )
             }
         }
@@ -455,6 +458,17 @@ class SusunBatikPlayTest {
             assertEquals(0, host.round!!.movesPlayed)
             assertEquals(0, host.started)
             composeRule.onNodeWithText(SusunBatikStrings.NEED_TICKET).assertIsDisplayed()
+        }
+    }
+
+    @Test
+    fun dailyLimitReached_saysTomorrowInsteadOfAskingForTickets() {
+        val host = Host(save(round()))
+        play(content = { Game(host, canStartRound = false, dailyLimitReached = true) }) {
+            dragToCell(0, 3, 3)
+            assertEquals(0, host.started)
+            composeRule.onNodeWithText(SusunBatikStrings.PLAY_AGAIN_TOMORROW).assertIsDisplayed()
+            assertFalse(composeRule.onAllNodesWithText(SusunBatikStrings.NEED_TICKET).fetchSemanticsNodes().isNotEmpty())
         }
     }
 
