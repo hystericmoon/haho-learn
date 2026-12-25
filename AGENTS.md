@@ -14,7 +14,7 @@ This project was built with Claude Code. Its instructions live in Claude files. 
 
 ## Working rules
 - Branch: `content-growth`. Bring it up to date with `origin/main` before you start: `main` is the newest version.
-- Do not push to `main` or publish a release without the user's yes. App changes on `main` build and publish an update to real tablets. Website changes on `main` go live at https://haho-learn.vercel.app. Changes only in `docs/`, root `*.md` files or `.github/workflows/` do neither.
+- Do not push to `main` or publish a release without the user's yes. App changes on `main` are built and tested; they are published to real tablets only when `versionCode` and `versionName` go up, so never raise them without the user's yes. Website changes on `main` go live at https://haho-learn.vercel.app. Changes only in `docs/`, root `*.md` files or `.github/workflows/` do neither.
 - Ask before you upload anything (GitHub release, Firebase deploy).
 - Commit only when the user asks.
 - At the end of a work session: update `docs/progress.md` ("Last updated", "Next up", a dated History line, and the "First prompt to type").

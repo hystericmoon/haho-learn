@@ -126,6 +126,13 @@ jobs:
           LATEST_APK: ${{ steps.release.outputs.latest_apk_name }}
         run: |
           TITLE="Haho Learn ${TAG} (Build ${VERSION_CODE})"
+          # A push to main only publishes a new version number. Pushes with an
+          # already released version are built and tested, but not published.
+          if [ "${GITHUB_EVENT_NAME}" = "push" ] && [ "${GITHUB_REF_TYPE}" = "branch" ] \
+            && gh release view "${TAG}" >/dev/null 2>&1; then
+            echo "::notice::${TAG} is already released. Not publishing. Raise versionCode and versionName to release."
+            exit 0
+          fi
           if gh release view "${TAG}" >/dev/null 2>&1; then
             gh release upload "${TAG}" "${APK}" "${LATEST_APK}" --clobber
             gh release edit "${TAG}" --title "${TITLE}" --latest
