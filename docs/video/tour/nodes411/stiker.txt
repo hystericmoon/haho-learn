@@ -1,0 +1,47 @@
+[37,26,364,126] tag=profile_switcher_pill
+[169,62,185,46] Aisyah · K3
+[734,55,63,63] cd=Total bintang
+[813,64,41,46] 56
+[917,26,126,126] tag=open_parent_area_button
+[951,56,58,58] cd=Area Orang Tua
+[37,220,1006,1863] tag=room_mystuff
+[159,270,264,53] Papan Stiker
+[638,270,302,53] Stiker & Karya
+[116,480,163,163] cd=Album stiker Nusantara
+[311,483,366,68] Koleksi Stikerku
+[398,580,41,43] 56
+[574,580,204,43] 15/24 Stiker
+[116,669,848,32] cd=Capaian 62 persen
+[74,799,932,65] Stiker Nusantara
+[74,896,450,434] tag=sticker_card_st_pinisi
+[178,928,242,242] cd=Stiker Perahu Pinisi
+[189,1186,221,46] Perahu Pinisi
+[173,1248,252,39] Alam Nusantara
+[556,896,450,434] tag=sticker_card_st_istiqlal
+[660,928,242,242] cd=Stiker Masjid Istiqlal
+[662,1186,238,46] Masjid Istiqlal
+[646,1248,271,39] Masjid Nusantara
+[74,1362,450,434] tag=sticker_card_st_baiturrahman
+[178,1394,242,242] cd=Stiker Masjid Baiturrahman
+[116,1652,366,46] Masjid Baiturrahman
+[164,1714,271,39] Masjid Nusantara
+[556,1362,450,434] tag=sticker_card_st_klepon
+[660,1394,242,242] cd=Stiker Klepon
+[721,1652,121,46] Klepon
+[666,1714,230,39] Makanan Halal
+[74,1828,450,255] tag=sticker_card_st_kelapa
+[178,1860,242,223] cd=Stiker Pohon Kelapa
+[556,1828,450,255] tag=sticker_card_st_pena
+[660,1860,242,223] cd=Stiker Pena Ilmu
+[26,2145,245,172] tag=schoolbag_nav_today
+[104,2163,89,89] cd=Hari Ini
+[94,2260,110,39] Hari Ini
+[287,2145,245,172] tag=schoolbag_nav_subjects
+[365,2163,89,89] cd=Pelajaran
+[336,2260,148,39] Pelajaran
+[548,2145,245,172] tag=schoolbag_nav_studio
+[626,2163,89,89] cd=Studio
+[621,2260,100,39] Studio
+[805,2142,252,177] tag=schoolbag_nav_mystuff
+[885,2160,91,91] cd=Karyaku
+[865,2260,133,40] Karyaku

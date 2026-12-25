@@ -1,0 +1,29 @@
+[0,0,1080,2338] tag=mengaji_screen
+[21,16,1038,2306] tag=juz30_gameplay_root
+[21,16,1038,126] tag=juz30_gameplay_top_bar
+[21,16,126,126] tag=juz30_gameplay_back
+[55,50,58,58] cd=Kembali ke Peta Juz 30
+[173,39,332,46] Al-Kawthar · Ayat 1
+[938,42,95,39] tag=juz30_streak_pill
+[983,42,50,39] 1/3
+[380,809,321,53] tag=juz30_mode_banner
+[380,809,321,53] Isi Kata Kosong
+[21,917,1038,475] tag=juz30_prompt_card
+[838,975,61,130] إِنَّآ
+[619,975,188,130] أَعْطَيْنَٰكَ
+[319,959,274,158] tag=juz30_blank_slot_2
+[351,975,210,126] ・・・
+[177,975,121,106] ﴿١﴾
+[63,1208,464,126] tag=juz30_qari_speaker_btn | cd=Dengar bacaan qari
+[202,1241,255,53] Dengar Qari
+[553,1208,464,126] tag=juz30_hint_btn | cd=Lihat petunjuk arti
+[723,1241,191,53] Lihat Arti
+[53,1466,974,185] tag=juz30_word_tray
+[800,1466,148,185] tag=juz30_word_block_0
+[847,1492,54,120] إِنَّ
+[626,1466,148,185] tag=juz30_word_block_1
+[673,1492,54,120] هُوَ
+[362,1466,238,185] tag=juz30_word_block_2
+[409,1492,144,120] ٱلْكَوْثَرَ
+[132,1466,204,185] tag=juz30_word_block_3
+[179,1492,110,120] ٱلْأَبْتَرُ

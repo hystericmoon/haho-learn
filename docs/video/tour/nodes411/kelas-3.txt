@@ -1,0 +1,33 @@
+[100,165,142,142] cd=Maskot Komo
+[306,113,277,43] Langkah 1 dari 3
+[274,185,645,65] Siapa yang belajar hari ini?
+[274,261,706,110] Isi nama panggilan (boleh dikosongkan) lalu pilih kelas.
+[95,518,387,46] Nama Panggilan Anak
+[95,585,890,155] tag=onboarding_child_name_input | edit=Aisyah
+[53,837,468,395] tag=grade_tile_1
+[259,892,111,43] Fase A
+[193,969,188,82] Kelas 1
+[95,1067,384,110] Berhitung & penjumlahan sampai 20
+ELLIPSIZED [95,1067,384,110] Berhitung & penjumlahan sampai 20
+[558,837,469,395] tag=grade_tile_2
+[765,892,111,43] Fase A
+[696,969,193,82] Kelas 2
+[600,1067,385,110] Pecahan sederhana, jam & uang
+[53,1269,468,400] tag=grade_tile_3
+[259,1324,111,43] Fase B
+[192,1401,191,82] Kelas 3
+[95,1499,384,110] Hitung bersusun & perkalian
+[558,1269,469,395] tag=grade_tile_4
+[765,1324,111,43] Fase B
+[696,1401,194,82] Kelas 4
+[600,1499,385,110] Pecahan, sudut & membaca data
+[53,1706,468,395] tag=grade_tile_5
+[260,1761,110,43] Fase C
+[191,1838,192,82] Kelas 5
+[95,1936,384,110] KPK, FPB & luas bangun datar
+[558,1706,469,395] tag=grade_tile_6
+[765,1761,110,43] Fase C
+[694,1838,198,82] Kelas 6
+[600,1936,385,110] Rasio, volume & peluang
+[53,2143,974,142] tag=onboarding_next_step_0
+[476,2184,129,53] Lanjut

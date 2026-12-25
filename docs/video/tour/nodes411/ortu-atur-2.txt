@@ -1,0 +1,44 @@
+[42,32,126,126] tag=parent_dashboard_back
+[76,66,58,58] cd=Kembali ke layar anak
+[200,41,361,65] Area Orang Tua
+[200,106,316,43] Kelas 3 SD · Fase B
+[701,32,337,126] tag=parent_header_child_pill
+[743,74,23,43] A
+[807,69,136,53] Aisyah
+[959,72,47,47] cd=Ganti profil anak
+[53,201,318,126] tag=parent_tab_progress
+[124,243,176,43] Ringkasan
+[382,201,317,126] tag=parent_tab_topics
+[456,243,169,43] Kurikulum
+[710,201,317,126] tag=parent_tab_updates
+[769,243,199,43] Pengaturan
+[42,426,495,53] Profil Anak & Keamanan
+[42,484,635,43] Kelola kelas, profil kakak-adik, dan PIN
+[42,580,996,164] tag=parent_switch_child_button
+[211,620,310,46] Kelola Profil Anak
+[211,666,484,39] Aisyah aktif · 1 profil tersimpan
+[42,747,996,164] tag=parent_change_grade_button
+[211,787,334,46] Ubah Kelas Belajar
+[211,833,423,39] Saat ini Kelas 3 SD (Fase B)
+[42,914,996,164] tag=parent_change_pin_button
+[211,954,353,46] Ubah PIN Orang Tua
+[211,1000,685,39] Kunci 4 angka untuk melindungi pengaturan
+[42,1081,996,164] tag=parent_reset_profile_button
+[211,1121,388,46] Atur Ulang Profil Anak
+[211,1167,705,39] Mulai ulang capaian, bintang, dan stiker Aisyah
+ELLIPSIZED [211,1167,705,39] Mulai ulang capaian, bintang, dan stiker Aisyah
+[42,1309,996,492] tag=voice_pack_card
+[215,1356,326,53] Suara pelajaran
+[215,1409,250,43] tag=voice_pack_status | Belum diunduh
+[784,1380,180,43] Belum ada
+[84,1488,912,81] Tanpa suara, pelajaran tetap bisa dipakai. Suara dibaca pelan-pelan setelah diunduh.
+[84,1601,912,147] tag=voice_pack_download
+[450,1642,259,53] Unduh suara
+[42,1843,996,453] tag=voice_settings_card
+[215,1892,370,53] Pengaturan Suara
+[215,1945,440,81] Aktif: Suara Komo (bawaan aplikasi)
+[655,1885,341,147] tag=preview_voice_button
+[766,1926,198,53] Tes Suara
+[121,2090,401,46] Bacakan soal otomatis
+[121,2136,675,81] Jika dimatikan, suara hanya berbunyi saat ikon suara diketuk.
+[822,2112,137,84] tag=auto_read_switch

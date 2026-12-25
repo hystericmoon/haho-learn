@@ -1,0 +1,33 @@
+[37,26,364,126] tag=profile_switcher_pill
+[169,62,185,46] Aisyah · K3
+[734,55,63,63] cd=Total bintang
+[813,64,41,46] 56
+[917,26,126,126] tag=open_parent_area_button
+[951,56,58,58] cd=Area Orang Tua
+[0,183,1080,1937] tag=room_studio
+[37,220,337,68] Studio Belajar
+[37,293,559,43] Pilih kegiatan bermain dan belajar
+[37,368,487,531] tag=open_flashcards_cta
+[137,662,288,53] Kartu Hafalan
+[79,741,403,93] Balik kartu dan hafal cepat
+[556,368,487,488] tag=open_tracing_cta
+[616,662,368,53] Menulis & Hijaiyah
+[618,741,364,43] Tulis huruf dengan jari
+[37,931,487,531] tag=open_speaking_cta
+[151,1225,259,53] Eja & Rekam
+[79,1304,403,93] Ucapkan kata dan dengar suaramu
+[556,931,487,531] tag=open_coplay_cta
+[646,1225,307,53] Belajar Bareng
+[598,1304,403,93] Main seru bersama Ayah Bunda
+[26,2145,245,172] tag=schoolbag_nav_today
+[104,2163,89,89] cd=Hari Ini
+[94,2260,110,39] Hari Ini
+[287,2145,245,172] tag=schoolbag_nav_subjects
+[365,2163,89,89] cd=Pelajaran
+[336,2260,148,39] Pelajaran
+[544,2142,252,177] tag=schoolbag_nav_studio
+[624,2160,91,91] cd=Studio
+[619,2260,103,40] Studio
+[809,2145,245,172] tag=schoolbag_nav_mystuff
+[887,2163,89,89] cd=Karyaku
+[867,2260,130,39] Karyaku

@@ -1,0 +1,43 @@
+[42,32,126,126] tag=parent_dashboard_back
+[76,66,58,58] cd=Kembali ke layar anak
+[200,41,361,65] Area Orang Tua
+[200,106,316,43] Kelas 3 SD · Fase B
+[701,32,337,126] tag=parent_header_child_pill
+[743,74,23,43] A
+[807,69,136,53] Aisyah
+[959,72,47,47] cd=Ganti profil anak
+[53,201,318,126] tag=parent_tab_progress
+[124,243,176,43] Ringkasan
+[382,201,317,126] tag=parent_tab_topics
+[456,243,169,43] Kurikulum
+[710,201,317,126] tag=parent_tab_updates
+[769,243,199,43] Pengaturan
+[42,415,549,53] Akun Google & Sinkronisasi
+[42,473,878,43] Catatan belajar anak tetap sama di semua perangkat
+[42,558,996,554] tag=cloud_sync_card
+[215,610,310,46] Mode Tanpa Akun
+[215,656,495,39] Data tersimpan di perangkat ini
+[872,629,92,43] Lokal
+[84,737,912,143] Catatan belajar anak aman di perangkat ini. Masuk dengan Google jika ingin mencadangkan dan menyamakan data ke ponsel atau tablet lain.
+[84,912,912,147] tag=parent_sign_in_google_button
+[354,953,451,53] Masuk dengan Google
+[42,1159,403,53] Pengaturan Latihan
+[42,1217,797,43] Tentukan banyak soal pada setiap sesi pelajaran
+[42,1302,996,407] tag=parent_session_size_card
+[84,1349,422,53] Jumlah Soal per Sesi
+[84,1407,912,93] Atur banyak soal saat anak membuka satu topik latihan (bawaan: 15 soal)
+[84,1526,286,130] tag=session_size_10
+[159,1558,137,53] 10 soal
+[396,1526,287,130] tag=session_size_15
+[472,1558,135,53] 15 soal
+[709,1526,287,130] tag=session_size_20
+[780,1558,145,53] 20 soal
+[42,1751,996,407] tag=parent_sfx_toggle_card
+[84,1798,383,53] Efek Suara Tombol
+[84,1856,912,93] Suara empuk saat mengetuk tombol, kartu, dan stiker (otomatis pelan saat suara guru berbicara)
+[84,1975,443,130] tag=sfx_toggle_on
+[246,2007,119,53] Nyala
+[553,1975,443,130] tag=sfx_toggle_off
+[731,2007,87,53] Mati
+[42,2205,495,53] Profil Anak & Keamanan
+[42,2263,635,38] Kelola kelas, profil kakak-adik, dan PIN

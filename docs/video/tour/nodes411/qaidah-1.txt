@@ -1,0 +1,85 @@
+[0,0,1080,2338] tag=mengaji_screen
+[21,16,1038,126] tag=mengaji_top_bar
+[21,16,126,126] tag=mengaji_back
+[55,50,58,58] cd=Kembali
+[158,16,627,126] tag=mengaji_lesson_picker_pill
+[264,57,369,36] Madaniyyah · Bag 1 · Hal 1/2
+[796,16,126,126] tag=mengaji_toggle_latin | cd=Sembunyikan tulisan Latin
+[933,16,126,126] tag=mengaji_quick_play_btn | cd=Baca halaman berurutan
+[21,158,1038,126] tag=mengaji_mode_switcher
+[21,158,427,126] tag=mengaji_mode_qaidah
+[196,190,148,53] Qaidah
+[469,158,590,126] tag=mengaji_mode_juz30
+[663,191,273,53] Puzzle Juz 30
+[21,300,1038,1880] tag=mengaji_reading_card
+[47,326,986,46] Huruf Hijaiyah Tunggal (Alif sampai Shad)
+[47,393,986,1745] tag=mengaji_rtl_board
+[47,393,986,233] tag=mengaji_row_0
+[715,393,318,233] tag=mengaji_tile_0_0
+[863,414,22,124] ا
+[847,549,55,43] alif
+[381,393,318,233] tag=mengaji_tile_0_1
+[510,417,60,124] ب
+[507,552,66,43] baa
+[47,393,318,233] tag=mengaji_tile_0_2
+[176,417,60,124] ت
+[177,552,58,43] taa
+[47,647,986,228] tag=mengaji_row_1
+[715,647,318,228] tag=mengaji_tile_1_0
+[844,668,60,124] ث
+[837,803,75,43] tsaa
+[381,647,318,228] tag=mengaji_tile_1_1
+[516,668,49,124] ج
+[511,803,59,43] jiim
+[47,647,318,228] tag=mengaji_tile_1_2
+[182,668,49,124] ح
+[174,803,65,43] haa
+[47,896,986,228] tag=mengaji_row_2
+[715,896,318,228] tag=mengaji_tile_2_0
+[850,917,49,124] خ
+[832,1052,84,43] khaa
+[381,896,318,228] tag=mengaji_tile_2_1
+[524,917,33,124] د
+[503,1052,75,43] daal
+[47,896,318,228] tag=mengaji_tile_2_2
+[190,917,33,124] ذ
+[160,1052,92,43] dzaal
+[47,1145,986,228] tag=mengaji_row_3
+[715,1145,318,228] tag=mengaji_tile_3_0
+[860,1166,29,124] ر
+[845,1301,58,43] raa
+[381,1145,318,228] tag=mengaji_tile_3_1
+[526,1166,29,124] ز
+[510,1301,61,43] zaa
+[47,1145,318,228] tag=mengaji_tile_3_2
+[167,1166,78,124] س
+[179,1301,55,43] siin
+[47,1394,986,228] tag=mengaji_row_4
+[715,1394,318,228] tag=mengaji_tile_4_0
+[835,1415,78,124] ش
+[836,1550,76,43] syiin
+[381,1394,318,228] tag=mengaji_tile_4_1
+[498,1415,84,124] ص
+[489,1550,103,43] shaad
+[47,1394,318,228] tag=mengaji_tile_4_2
+[176,1415,60,124] ب
+[173,1550,66,43] baa
+[47,1643,986,228] tag=mengaji_row_5
+[715,1643,318,228] tag=mengaji_tile_5_0
+[844,1664,60,124] ت
+[845,1799,58,43] taa
+[381,1643,318,228] tag=mengaji_tile_5_1
+[516,1664,49,124] ح
+[508,1799,65,43] haa
+[47,1643,318,228] tag=mengaji_tile_5_2
+[167,1664,78,124] س
+[179,1799,55,43] siin
+[21,2196,1038,126] tag=mengaji_bottom_bar
+[21,2196,126,126] tag=mengaji_prev_page_btn | cd=Halaman sebelumnya
+[158,2196,259,126] tag=mengaji_record_btn
+[259,2235,108,39] Rekam
+[428,2196,260,126] tag=mengaji_pass_btn
+[544,2235,79,39] Lulus
+[699,2196,223,126] tag=mengaji_tools_toggle_btn
+[803,2235,63,39] Alat
+[933,2196,126,126] tag=mengaji_next_page_btn | cd=Halaman berikutnya

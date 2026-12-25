@@ -1,0 +1,5 @@
+[0,0,1080,2340] tag=popup_opening_overlay
+[0,0,1080,2340] cd=Pembuka Haho Learn
+[265,764,551,294] cd=Haho Learn
+[304,1095,473,53] Belajar seru setiap hari
+[305,1492,471,43] Ketuk untuk langsung mulai

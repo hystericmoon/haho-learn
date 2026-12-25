@@ -23,6 +23,7 @@ Learning app for Indonesian primary-school kids (SD), following Kurikulum Merdek
 - Firestore rules test: `firebase emulators:exec --only firestore "node --test firestore.test.js"`
 - Release: bump `versionCode`/`versionName` in `app/build.gradle.kts` and `manifest.json` (the app reads it for updates), push to `main`; CI builds and publishes to GitHub Releases.
 - Website (`website/`, Three.js, hosted on Vercel from `main` via `website/vercel.json`, Vercel Root Directory = `website`): `cd website && npm ci && npm run build && npm test`; preview `npm start`; `npm run posters` after changing the opening scene; video export: `node scripts/video.mjs <wide|tall> out.mp4`
+- Walkthrough video (`docs/video/haho-learn-tour.mp4`, Blender + app screens): see `docs/video/tour/README.md`
 
 ## Pointers
 - `docs/plan.md`: phases, locked decisions, done criteria

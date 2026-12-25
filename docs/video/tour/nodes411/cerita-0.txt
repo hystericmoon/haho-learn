@@ -1,0 +1,29 @@
+[37,37,126,126] tag=reading_back_button
+[71,71,58,58] cd=Kembali
+[692,76,172,43] Menyimak
+[917,37,126,126] tag=reading_hint_button
+[951,71,58,58] cd=Buka petunjuk
+[37,184,1006,53] tag=reading_header_title | Pengumuman dari Ibu Guru Ratna
+[37,257,935,32] cd=Capaian 0 persen
+[993,253,50,39] tag=reading_progress_counter | 1/6
+[84,371,912,310] cd=Ilustrasi latar cerita classroom
+[84,713,912,68] Pengumuman dari Ibu Guru Ratna
+[84,813,912,130] Dengarkan ceritanya baik-baik, lalu jawab pertanyaannya.
+[84,975,912,168] tag=listen_play_button
+[467,1027,226,53] Dengarkan
+[79,1282,770,128] Barang apa yang TIDAK boleh dibawa?
+[909,1317,58,58] cd=Bacakan pertanyaan
+[37,1495,1006,151] tag=reading_option_0
+[98,1538,27,53] A
+[180,1535,826,59] Mainan
+[37,1678,1006,151] tag=reading_option_1
+[97,1721,28,53] B
+[180,1718,826,59] Topi
+[37,1861,1006,151] tag=reading_option_2
+[98,1904,26,53] C
+[180,1901,826,59] Buku catatan
+[37,2044,1006,78] tag=reading_option_3
+[96,2087,30,35] D
+[180,2084,826,38] Botol minum
+[37,2154,1006,147] tag=reading_check_button
+[408,2195,344,53] Periksa Jawaban
