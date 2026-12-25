@@ -14,7 +14,9 @@ import com.example.games.susunbatik.SusunBatikSave
 import com.example.games.susunbatik.SusunBatikSound
 import com.example.ui.components.isReducedMotionEnabled
 
-private const val SUSUN_BATIK_PREFS = "haho_susun_batik_prefs"
+internal const val SUSUN_BATIK_PREFS = "haho_susun_batik_prefs"
+
+internal fun susunBatikSaveKey(childCloudKey: Long): String = "save_$childCloudKey"
 
 /**
  * Thin host connecting [SusunBatikGame] to Haho Learn:
@@ -26,13 +28,16 @@ private const val SUSUN_BATIK_PREFS = "haho_susun_batik_prefs"
 internal fun SusunBatikHost(
     childCloudKey: Long,
     onExit: () -> Unit,
+    canStartRound: Boolean,
+    onRoundStarted: () -> Unit,
+    startInCollection: Boolean,
     modifier: Modifier = Modifier
 ) {
     val context = LocalContext.current
     val prefs = remember(context) {
         context.applicationContext.getSharedPreferences(SUSUN_BATIK_PREFS, Context.MODE_PRIVATE)
     }
-    val prefKey = "save_$childCloudKey"
+    val prefKey = susunBatikSaveKey(childCloudKey)
     var save by remember(childCloudKey) {
         mutableStateOf(SusunBatikSave.fromJsonString(prefs.getString(prefKey, null)))
     }
@@ -58,6 +63,9 @@ internal fun SusunBatikHost(
             }
         },
         reducedMotion = reducedMotion,
-        modifier = modifier
+        modifier = modifier,
+        canStartRound = canStartRound,
+        onRoundStarted = onRoundStarted,
+        startInCollection = startInCollection
     )
 }

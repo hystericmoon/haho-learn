@@ -216,7 +216,11 @@ fun HahoLearnApp(
                     audioPrefs = audioPrefs,
                     currentUserId = currentUserId,
                     currentUserEmail = userEmail,
-                    currentUserDisplayName = userDisplayName
+                    currentUserDisplayName = userDisplayName,
+                    susunBatikPrefs = app.getSharedPreferences(
+                        com.example.ui.screens.SUSUN_BATIK_PREFS,
+                        Context.MODE_PRIVATE
+                    )
                 )
             }
         }
@@ -345,6 +349,8 @@ internal fun HahoAppContent(
                     onOpenCoPlay = viewModel::openCoPlay,
                     onOpenMengaji = viewModel::openMengaji,
                     onOpenSusunBatik = viewModel::openSusunBatik,
+                    onOpenSusunBatikCollection = { viewModel.openSusunBatik(startInCollection = true) },
+                    onSpeakUiText = viewModel::speakUiText,
                     onLaunchPinnedTopic = viewModel::launchPinnedTopic,
                     onOpenPhonicsStudio = viewModel::openPhonicsStudio,
                     onSwitchChild = viewModel::switchChildProfile,
@@ -508,7 +514,10 @@ internal fun HahoAppContent(
                     ?.cloudKey ?: homeState.activeChildId
                 com.example.ui.screens.SusunBatikHost(
                     childCloudKey = activeCloudKey,
-                    onExit = viewModel::exitActivity
+                    onExit = viewModel::exitActivity,
+                    canStartRound = homeState.susunBatik.canStartRound,
+                    onRoundStarted = viewModel::onSusunBatikRoundStarted,
+                    startInCollection = homeState.susunBatikStartInCollection
                 )
             }
 
@@ -542,6 +551,8 @@ internal fun HahoAppContent(
                     onToggleBainaYadaik = viewModel::setBainaYadaikEnabled,
                     onToggleJapanese = viewModel::setJapaneseEnabled,
                     onToggleMengaji = viewModel::setMengajiEnabled,
+                    onToggleSusunBatik = viewModel::setSusunBatikEnabled,
+                    onSelectSusunBatikLimit = viewModel::setSusunBatikDailyLimit,
                     onSelectSessionSize = viewModel::setSessionSize,
                     onToggleSfx = viewModel::setSfxEnabled,
                     onSelectSchoolType = viewModel::setSchoolType,

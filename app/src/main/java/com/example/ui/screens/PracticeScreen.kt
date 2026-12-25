@@ -62,8 +62,10 @@ import androidx.compose.ui.unit.sp
 import com.example.R
 import com.example.audio.IndonesianTtsSpeaker
 import com.example.data.model.PracticeItem
+import com.example.ui.components.PlayTicketEarnedRow
 import com.example.ui.PracticeUiState
 import com.example.ui.components.ClayGlassButton
+import com.example.ui.components.ClayGlassButtonPair
 import com.example.ui.components.ClayGlassCard
 import com.example.ui.components.ClayGlassPill
 import com.example.ui.components.ClayGlassProgressBar
@@ -1555,6 +1557,8 @@ private fun SessionCompleteView(
                     }
                 }
 
+                if (state.earnedTicket) PlayTicketEarnedRow()
+
                 // Sticker Unlock Callout
                 state.earnedSticker?.let { sticker ->
                     ClayGlassCard(
@@ -1593,33 +1597,33 @@ private fun SessionCompleteView(
 
                 Spacer(Modifier.height(4.dp))
 
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(12.dp)
-                ) {
-                    ClayGlassButton(
-                        text = "Ulangi",
-                        onClick = onReplay,
-                        fillColor = ClaySkyTint,
-                        lipColor = ClaySkyTintLip,
-                        textColor = ClayCocoa,
-                        leadingIcon = Icons.Rounded.Refresh,
-                        modifier = Modifier
-                            .weight(1f)
-                            .testTag("replay_topic_button")
-                    )
-                    ClayGlassButton(
-                        text = "Kembali ke Beranda",
-                        onClick = onBackHome,
-                        fillColor = ClayCocoa,
-                        lipColor = ClayCocoaLip,
-                        textColor = SurfaceWhite,
-                        leadingIcon = Icons.Rounded.Home,
-                        modifier = Modifier
-                            .weight(1.3f)
-                            .testTag("finish_home_button")
-                    )
-                }
+                ClayGlassButtonPair(
+                    secondWeight = 1.3f,
+                    first = { slot ->
+                        ClayGlassButton(
+                            text = "Ulangi",
+                            onClick = onReplay,
+                            fillColor = ClaySkyTint,
+                            lipColor = ClaySkyTintLip,
+                            textColor = ClayCocoa,
+                            leadingIcon = Icons.Rounded.Refresh,
+                            modifier = slot
+                                .testTag("replay_topic_button")
+                        )
+                    },
+                    second = { slot ->
+                        ClayGlassButton(
+                            text = "Kembali ke Beranda",
+                            onClick = onBackHome,
+                            fillColor = ClayCocoa,
+                            lipColor = ClayCocoaLip,
+                            textColor = SurfaceWhite,
+                            leadingIcon = Icons.Rounded.Home,
+                            modifier = slot
+                                .testTag("finish_home_button")
+                        )
+                    }
+                )
             }
         }
     }

@@ -71,6 +71,8 @@ import com.example.data.AdventureStop
 import com.example.data.PhonicsMode
 import com.example.data.SavedPracticeSession
 import com.example.data.SubjectKey
+import com.example.data.SusunBatikGate
+import com.example.ui.components.PlayGateDialog
 import com.example.data.local.PortfolioEntryEntity
 import com.example.data.local.SkillMasteryEntity
 import com.example.data.local.TopicProgressEntity
@@ -145,6 +147,8 @@ fun HomeScreen(
     onOpenCoPlay: () -> Unit = {},
     onOpenMengaji: () -> Unit = {},
     onOpenSusunBatik: () -> Unit = {},
+    onOpenSusunBatikCollection: () -> Unit = {},
+    onSpeakUiText: (String) -> Unit = {},
     onLaunchPinnedTopic: (UpcomingTopicItem) -> Unit = {},
     onOpenPhonicsStudio: (PhonicsMode) -> Unit,
     onSwitchChild: (Long) -> Unit,
@@ -224,6 +228,7 @@ fun HomeScreen(
         }
     }
     var showProfileDialog by remember { mutableStateOf(false) }
+    var playGate by rememberSaveable { mutableStateOf<SusunBatikGate?>(null) }
 
     BackHandler(enabled = viewingSubjectDetail || viewingAdventureMap || activeRoom != SchoolbagRoom.TODAY) {
         when {
@@ -244,6 +249,24 @@ fun HomeScreen(
             onDeleteChild = onDeleteChild,
             onSelectPaperBuddy = onSelectPaperBuddy,
             onChangeGrade = onChangeGrade
+        )
+    }
+
+    playGate?.let { gate ->
+        PlayGateDialog(
+            gate = gate,
+            autoRead = state.autoReadEnabled,
+            onSpeak = onSpeakUiText,
+            onPrimary = {
+                playGate = null
+                // The daily mission and the topics start from the first Home room.
+                if (gate == SusunBatikGate.NO_TICKET) updateHomeNav(SchoolbagRoom.TODAY, false, false)
+            },
+            onShowCollection = {
+                playGate = null
+                onOpenSusunBatikCollection()
+            },
+            onDismiss = { playGate = null }
         )
     }
 
@@ -363,7 +386,11 @@ fun HomeScreen(
                                     onOpenTracing = onOpenTracing,
                                     onOpenVoiceStudio = onOpenSpeaking,
                                     onOpenCoPlay = onOpenCoPlay,
-                                    onOpenSusunBatik = onOpenSusunBatik
+                                    onOpenSusunBatik = {
+                                        val gate = state.susunBatik.gate
+                                        if (gate == SusunBatikGate.OPEN) onOpenSusunBatik() else playGate = gate
+                                    },
+                                    susunBatik = state.susunBatik
                                 )
                             }
 

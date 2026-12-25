@@ -116,6 +116,8 @@ import com.example.data.CurriculumRepository
 import com.example.data.MengajiCatalog
 import com.example.data.ScrapbookCatalog
 import com.example.data.SubjectKey
+import com.example.data.SusunBatikPlayState
+import com.example.ui.components.PlayTicketBadge
 import com.example.data.model.CanvasStroke
 import com.example.data.model.CurriculumTopic
 import com.example.data.update.ApkDownloadState
@@ -2455,7 +2457,8 @@ internal fun StudioRoom(
     onOpenCoPlay: () -> Unit,
     onOpenSusunBatik: () -> Unit = {},
     modifier: Modifier = Modifier,
-    isPhoneLandscape: Boolean = false
+    isPhoneLandscape: Boolean = false,
+    susunBatik: SusunBatikPlayState = SusunBatikPlayState()
 ) {
     Box(
         modifier = modifier
@@ -2565,26 +2568,29 @@ internal fun StudioRoom(
                 }
 
                 // 5th studio activity on its own clean row so the 4 existing tiles stay unchanged
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(10.dp)
-                ) {
-                    ClayGlassEntrance(delayMillis = 200, modifier = Modifier.weight(1f)) {
-                        StudioBigTile(
-                            title = "Susun Batik",
-                            description = "Susun ubin jadi kain",
-                            artworkRes = R.drawable.batik_tile_kawung,
-                            fillColor = Color(0xFFFFF1DC),
-                            lipColor = Color(0xFFE7CAA0),
-                            isWide = false,
-                            compact = true,
-                            roundedArtwork = true,
-                            tag = "open_susun_batik_cta",
-                            onClick = onOpenSusunBatik,
-                            modifier = Modifier.fillMaxWidth()
-                        )
+                if (susunBatik.enabled) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(10.dp)
+                    ) {
+                        ClayGlassEntrance(delayMillis = 200, modifier = Modifier.weight(1f)) {
+                            StudioBigTile(
+                                title = "Susun Batik",
+                                description = "Susun ubin jadi kain",
+                                artworkRes = R.drawable.batik_tile_kawung,
+                                fillColor = Color(0xFFFFF1DC),
+                                lipColor = Color(0xFFE7CAA0),
+                                isWide = false,
+                                compact = true,
+                                roundedArtwork = true,
+                                badge = { PlayTicketBadge(susunBatik) },
+                                tag = "open_susun_batik_cta",
+                                onClick = onOpenSusunBatik,
+                                modifier = Modifier.fillMaxWidth()
+                            )
+                        }
+                        Spacer(Modifier.weight(3f))
                     }
-                    Spacer(Modifier.weight(3f))
                 }
             } else {
                 Row(
@@ -2651,25 +2657,28 @@ internal fun StudioRoom(
                     }
                 }
 
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(if (isWide) 16.dp else 12.dp)
-                ) {
-                    ClayGlassEntrance(delayMillis = 240, modifier = Modifier.weight(1f)) {
-                        StudioBigTile(
-                            title = "Susun Batik",
-                            description = "Susun ubin jadi kain",
-                            artworkRes = R.drawable.batik_tile_kawung,
-                            fillColor = Color(0xFFFFF1DC),
-                            lipColor = Color(0xFFE7CAA0),
-                            isWide = isWide,
-                            roundedArtwork = true,
-                            tag = "open_susun_batik_cta",
-                            onClick = onOpenSusunBatik,
-                            modifier = Modifier.fillMaxWidth()
-                        )
+                if (susunBatik.enabled) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(if (isWide) 16.dp else 12.dp)
+                    ) {
+                        ClayGlassEntrance(delayMillis = 240, modifier = Modifier.weight(1f)) {
+                            StudioBigTile(
+                                title = "Susun Batik",
+                                description = "Susun ubin jadi kain",
+                                artworkRes = R.drawable.batik_tile_kawung,
+                                fillColor = Color(0xFFFFF1DC),
+                                lipColor = Color(0xFFE7CAA0),
+                                isWide = isWide,
+                                roundedArtwork = true,
+                                badge = { PlayTicketBadge(susunBatik) },
+                                tag = "open_susun_batik_cta",
+                                onClick = onOpenSusunBatik,
+                                modifier = Modifier.fillMaxWidth()
+                            )
+                        }
+                        Spacer(Modifier.weight(1f))
                     }
-                    Spacer(Modifier.weight(1f))
                 }
             }
         }
@@ -2688,7 +2697,8 @@ private fun StudioBigTile(
     onClick: () -> Unit,
     modifier: Modifier = Modifier,
     compact: Boolean = false,
-    roundedArtwork: Boolean = false
+    roundedArtwork: Boolean = false,
+    badge: (@Composable () -> Unit)? = null
 ) {
     ClayGlassCard(
         fillColor = fillColor,
@@ -2758,6 +2768,7 @@ private fun StudioBigTile(
                 maxLines = 2,
                 overflow = TextOverflow.Ellipsis
             )
+            badge?.invoke()
         }
     }
 }

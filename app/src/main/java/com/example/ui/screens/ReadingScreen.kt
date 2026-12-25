@@ -67,8 +67,10 @@ import com.example.data.SubjectKey
 import com.example.data.model.PracticeItem
 import com.example.data.model.ReadingLesson
 import com.example.data.model.VocabItem
+import com.example.ui.components.PlayTicketEarnedRow
 import com.example.ui.ReadingUiState
 import com.example.ui.components.ClayGlassButton
+import com.example.ui.components.ClayGlassButtonPair
 import com.example.ui.components.ClayGlassCard
 import com.example.ui.components.ClayGlassPill
 import com.example.ui.components.ClayGlassProgressBar
@@ -805,6 +807,7 @@ private fun ReadingCompleteView(
                         }
                     }
                 }
+                if (state.earnedTicket) PlayTicketEarnedRow()
                 state.earnedSticker?.let { sticker ->
                     ClayGlassPill(
                         text = "Stiker Baru: ${sticker.title} (${sticker.album})",
@@ -816,31 +819,33 @@ private fun ReadingCompleteView(
                     )
                 }
                 Spacer(Modifier.height(4.dp))
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.spacedBy(12.dp)
-                ) {
-                    ClayGlassButton(
-                        text = "Baca Lagi",
-                        onClick = onReplay,
-                        fillColor = ClaySkyTint,
-                        lipColor = ClaySkyTintLip,
-                        textColor = ClayCocoa,
-                        leadingIcon = Icons.Rounded.Refresh,
-                        height = 54.dp,
-                        modifier = Modifier.weight(1f)
-                    )
-                    ClayGlassButton(
-                        text = "Kembali ke Beranda",
-                        onClick = onBackHome,
-                        fillColor = ClayMintGreen,
-                        lipColor = ClayMintLip,
-                        textColor = ClayCocoa,
-                        leadingIcon = Icons.Rounded.Home,
-                        height = 54.dp,
-                        modifier = Modifier.weight(1.3f)
-                    )
-                }
+                ClayGlassButtonPair(
+                    secondWeight = 1.3f,
+                    first = { slot ->
+                        ClayGlassButton(
+                            text = "Baca Lagi",
+                            onClick = onReplay,
+                            fillColor = ClaySkyTint,
+                            lipColor = ClaySkyTintLip,
+                            textColor = ClayCocoa,
+                            leadingIcon = Icons.Rounded.Refresh,
+                            height = 54.dp,
+                            modifier = slot
+                        )
+                    },
+                    second = { slot ->
+                        ClayGlassButton(
+                            text = "Kembali ke Beranda",
+                            onClick = onBackHome,
+                            fillColor = ClayMintGreen,
+                            lipColor = ClayMintLip,
+                            textColor = ClayCocoa,
+                            leadingIcon = Icons.Rounded.Home,
+                            height = 54.dp,
+                            modifier = slot
+                        )
+                    }
+                )
             }
         }
     }
