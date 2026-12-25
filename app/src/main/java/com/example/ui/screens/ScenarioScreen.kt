@@ -48,6 +48,7 @@ import androidx.compose.ui.unit.dp
 import com.example.R
 import com.example.data.model.ScenarioChoice
 import com.example.data.model.ScenarioStep
+import com.example.ui.components.PlayTicketEarnedRow
 import com.example.ui.ScenarioUiState
 import com.example.audio.IndonesianTtsSpeaker
 import com.example.ui.components.CLAY_BUTTON_PAIR_MIN_WIDTH
@@ -628,6 +629,7 @@ private fun ScenarioCompleteView(
                     color = InkPurpleMuted,
                     textAlign = TextAlign.Center
                 )
+                if (state.earnedTicket) PlayTicketEarnedRow()
                 state.earnedSticker?.let { sticker ->
                     ClayGlassPill(
                         text = "Stiker Baru: ${sticker.title} (${sticker.album})",

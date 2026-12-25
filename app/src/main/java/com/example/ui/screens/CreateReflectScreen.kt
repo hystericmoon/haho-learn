@@ -79,6 +79,7 @@ import androidx.compose.ui.unit.dp
 import com.example.R
 import com.example.data.model.CanvasPoint
 import com.example.data.model.CanvasStroke
+import com.example.ui.components.PlayTicketEarnedRow
 import com.example.ui.CreateReflectUiState
 import com.example.ui.components.ClayGlassButton
 import com.example.ui.components.ClayGlassCard
@@ -1275,6 +1276,7 @@ private fun CreateSavedView(
                     lipColor = ClayLavenderTintLip,
                     textColor = ClayCocoa
                 )
+                if (state.earnedTicket) PlayTicketEarnedRow()
                 state.earnedSticker?.let { sticker ->
                     ClayGlassPill(
                         text = "Stiker Baru: ${sticker.title} (${sticker.album})",

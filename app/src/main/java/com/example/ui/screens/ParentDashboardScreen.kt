@@ -94,6 +94,8 @@ fun ParentDashboardScreen(
     onToggleMengaji: (Boolean) -> Unit = {},
     onSelectSessionSize: (Int) -> Unit = {},
     onToggleSfx: (Boolean) -> Unit = {},
+    onToggleSusunBatik: (Boolean) -> Unit = {},
+    onSelectSusunBatikLimit: (Int) -> Unit = {},
     onSelectSchoolType: (SchoolType) -> Unit = {},
     onToggleAutoUpdate: (Boolean) -> Unit,
     onSaveUpdateManifestUrl: (String) -> Unit,
@@ -364,6 +366,8 @@ fun ParentDashboardScreen(
                         onResetProfile = { showResetProfileDialog = true },
                         onSelectSessionSize = onSelectSessionSize,
                         onToggleSfx = onToggleSfx,
+                        onToggleSusunBatik = onToggleSusunBatik,
+                        onSelectSusunBatikLimit = onSelectSusunBatikLimit,
                         onSyncCloudNow = onSyncCloudNow,
                         onSignInGoogle = onSignInGoogle,
                         onSignOutGoogle = onSignOutGoogle,
@@ -634,6 +638,8 @@ private fun SettingsTabBody(
     onResetProfile: () -> Unit,
     onSelectSessionSize: (Int) -> Unit,
     onToggleSfx: (Boolean) -> Unit,
+    onToggleSusunBatik: (Boolean) -> Unit,
+    onSelectSusunBatikLimit: (Int) -> Unit,
     onSyncCloudNow: () -> Unit,
     onSignInGoogle: () -> Unit,
     onSignOutGoogle: () -> Unit,
@@ -679,6 +685,11 @@ private fun SettingsTabBody(
                 SoundEffectsToggleCard(
                     sfxEnabled = homeState.sfxEnabled,
                     onToggleSfx = onToggleSfx
+                )
+                SusunBatikSettingsCard(
+                    state = homeState.susunBatik,
+                    onToggle = onToggleSusunBatik,
+                    onSelectLimit = onSelectSusunBatikLimit
                 )
                 ParentQuickSettingsCard(
                     childCount = homeState.childProfiles.size,
@@ -767,6 +778,11 @@ private fun SettingsTabBody(
             SoundEffectsToggleCard(
                 sfxEnabled = homeState.sfxEnabled,
                 onToggleSfx = onToggleSfx
+            )
+            SusunBatikSettingsCard(
+                state = homeState.susunBatik,
+                onToggle = onToggleSusunBatik,
+                onSelectLimit = onSelectSusunBatikLimit
             )
 
             ParentSectionLabel(
