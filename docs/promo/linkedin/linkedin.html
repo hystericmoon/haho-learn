@@ -1,0 +1,60 @@
+<!doctype html><html lang="id"><meta charset="utf-8"><title>Haho Learn: lima keputusan desain</title>
+<style>
+@font-face{font-family:Gummy;src:url(../../../app/src/main/res/font/sour_gummy_black.ttf)}
+@font-face{font-family:Quick;font-weight:600;src:url(../../../app/src/main/res/font/quicksand_semibold.ttf)}
+@font-face{font-family:Quick;font-weight:700;src:url(../../../app/src/main/res/font/quicksand_bold.ttf)}
+@page{size:1080px 1352px;margin:0}
+*{box-sizing:border-box;margin:0}
+body{width:1080px;color:#2B2748;font:600 42px/1.35 Quick;-webkit-print-color-adjust:exact}
+section{position:relative;width:1080px;height:1352px;overflow:hidden;break-after:page;background:#fff}
+section:last-child{break-after:auto}
+section>*{position:absolute}
+.panel{left:0;right:0;top:470px;bottom:0;overflow:hidden}
+h1,h2{left:80px;right:80px;top:80px;font:400 92px/1.04 Gummy;letter-spacing:-1px;text-wrap:balance}
+h1{font-size:112px;line-height:1}
+p{left:80px;right:80px;top:306px;text-wrap:balance}
+.num{font:700 .94em/1 Quick;-webkit-text-stroke:4px #2B2748}
+.phone{border:14px solid #2B2748;border-radius:64px;overflow:hidden;width:600px;height:1300px;left:240px;top:530px}
+.phone img{width:100%;display:block}
+.pop{overflow:hidden;border:8px solid #fff;box-shadow:0 14px 0 #cfc9de;left:80px;width:920px;border-radius:52px;box-sizing:content-box;margin-left:-8px}
+.pop img{position:absolute}
+.btn{left:80px;right:80px;background:#2B2748;color:#fff;border-radius:44px;text-align:center;font:700 58px/1 Quick;padding:46px 0;text-decoration:none}
+</style><body>
+<section style="background:#D9EFF2"><img src="../../../app/src/main/res/drawable-nodpi/ill_home_hero.webp" alt="" style="width:1080px;left:0;bottom:0"><div style="left:0;right:0;top:520px;height:210px;background:linear-gradient(#D9EFF2 14%,#D9EFF200)"></div>
+ <h1>Lima keputusan desain untuk aplikasi belajar anak SD</h1></section>
+
+<section><div class="panel" style="background:#BFE3FB"></div><h2><span class="num">1.</span> Satu layar, satu tombol utama</h2>
+ <p>Supaya anak langsung tahu harus mulai dari mana.</p>
+ <div class="phone" style="width:470px;height:778px;left:305px;top:522px;border-radius:56px"><img src="../../video/tour/ui411/home.webp" alt="" style="margin-top:-205px"></div></section>
+
+<section><div class="panel" style="background:#BDEBD3"></div><h2><span class="num">2.</span> Jawaban datang bersama alasannya</h2>
+ <p>Setiap soal punya penjelasan singkat. Benar atau salah, anak tetap belajar.</p>
+ <div class="pop" data-src="quiz-2" data-crop="40,376,1002,600" style="top:530px"></div>
+ <div class="pop" data-src="quiz-2" data-crop="40,1884,1002,214" style="top:1110px"></div></section>
+
+<section><div class="panel" style="background:#FFDD75"></div><h2><span class="num">3.</span> Tombol seukuran jari anak</h2>
+ <p>Di HP, tinggi pilihan jawaban sekitar 64 dp. Anjuran minimal Android 48 dp.</p>
+ <div class="pop" data-src="quiz-1" data-crop="24,1032,1032,818" style="top:540px;background:#FEF7EF"></div>
+ <div style="left:800px;top:746px;width:34px;height:151px;border:7px solid #B93A30;border-left:0"></div>
+ <div style="left:600px;top:786px;width:185px;text-align:right;font:700 54px/70px Quick;color:#B93A30">64 dp</div></section>
+
+<section><div class="panel"><img src="../../../app/src/main/res/drawable-nodpi/ill_scene_sawah.webp" alt="" style="height:890px;margin-left:-230px"></div><h2><span class="num">4.</span> Tetap bisa belajar tanpa internet</h2>
+ <p>Soal dan bacaan sudah ada di dalam aplikasi sejak dipasang.</p>
+ <div class="pop" data-src="ortu-atur-3" data-crop="86,1404,908,194" style="top:1050px;border-radius:44px"></div></section>
+
+<section><div class="panel" style="background:#DCD1FF"></div><h2><span class="num">5.</span> Akun itu pilihan, bukan syarat</h2>
+ <p>Tanpa akun, catatan belajar anak tersimpan di perangkat.</p>
+ <div class="phone"><img src="../../video/tour/ui411/ortu-atur-1.webp" alt=""></div>
+ <div class="pop" data-src="ortu-atur-1" data-crop="44,562,992,532" style="top:790px"></div></section>
+
+<section style="background:#FFDD75"><h2 style="font-size:112px">Menurut Anda, apa yang masih kurang?</h2>
+ <p style="top:460px;font-size:46px">Coba di tablet atau HP Android, lalu tulis masukan Anda di komentar.</p>
+ <img src="../../../app/src/main/res/drawable-nodpi/clay_hero_ship.webp" alt="" style="width:360px;left:360px;top:600px">
+ <a class="btn" style="top:1085px" href="https://haho-learn.vercel.app">haho-learn.vercel.app</a>
+ <p style="top:1250px;text-align:center;font-weight:700">Gratis dan tanpa iklan</p></section>
+<script>
+document.querySelectorAll('.pop').forEach(p=>{
+ const [x,y,w,h]=p.dataset.crop.split(',').map(Number),k=920/w;p.style.height=h*k+'px';
+ const i=new Image;i.src=`../../video/tour/ui411/${p.dataset.src}.webp`;i.alt='';
+ i.style=`width:${1080*k}px;left:${-x*k}px;top:${-y*k}px`;p.append(i)});
+</script></body></html>

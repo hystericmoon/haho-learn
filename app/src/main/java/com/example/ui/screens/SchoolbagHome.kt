@@ -94,7 +94,9 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
@@ -830,6 +832,16 @@ internal fun TodayRoom(
         else -> 94.dp
     }
 
+    // With the update banner showing, the pinned top stack outgrows the pages' fixed headline gap,
+    // so measure the stack and start the headline below it.
+    val appUpdate = state.updateStatus as? UpdateCheckResult.AppUpdateAvailable
+    var topStackHeightPx by remember { mutableIntStateOf(0) }
+    val headlineGap = if (appUpdate != null) {
+        maxOf(TODAY_HEADLINE_GAP, with(LocalDensity.current) { topStackHeightPx.toDp() } + 12.dp)
+    } else {
+        TODAY_HEADLINE_GAP
+    }
+
     BoxWithConstraints(
         modifier = modifier
             .fillMaxSize()
@@ -1024,7 +1036,7 @@ internal fun TodayRoom(
                     pageProgress = pageProgress,
                     boatBobPx = boatBobPx,
                     boatTiltDeg = boatTiltDeg,
-                    topClearance = topBarClearance,
+                    topClearance = topBarClearance + headlineGap,
                     bottomClearance = bottomDockClearance,
                     onStartDailyMission = onStartDailyMission,
                     onStartMistakeReview = onStartMistakeReview,
@@ -1037,7 +1049,7 @@ internal fun TodayRoom(
                     activeStop = activeStop,
                     pageProgress = pageProgress,
                     boatBobPx = boatBobPx,
-                    topClearance = topBarClearance,
+                    topClearance = topBarClearance + headlineGap,
                     bottomClearance = bottomDockClearance,
                     onLaunchPinnedTopic = onLaunchPinnedTopic,
                     onResumeLastTopic = onResumeLastTopic,
@@ -1053,7 +1065,8 @@ internal fun TodayRoom(
                 .fillMaxWidth()
                 .windowInsetsPadding(WindowInsets.statusBars)
                 .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal))
-                .padding(top = topBarClearance, start = 14.dp, end = 14.dp),
+                .padding(top = topBarClearance, start = 14.dp, end = 14.dp)
+                .onSizeChanged { topStackHeightPx = it.height },
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.spacedBy(if (isPhoneLandscape) 6.dp else 8.dp)
         ) {
@@ -1150,7 +1163,6 @@ internal fun TodayRoom(
             }
 
             // Visible app update banner right on Hari Ini so parents don't miss new updates
-            val appUpdate = state.updateStatus as? UpdateCheckResult.AppUpdateAvailable
             if (appUpdate != null) {
                 HomeUpdateBanner(
                     latestVersionName = appUpdate.latestVersionName,
@@ -1188,6 +1200,9 @@ internal fun TodayRoom(
     }
 }
 
+/** Space between the top bar and the page headline when only the pills sit there. */
+private val TODAY_HEADLINE_GAP = 136.dp
+
 @Composable
 private fun HomeUpdateBanner(
     latestVersionName: String,
@@ -1205,7 +1220,7 @@ private fun HomeUpdateBanner(
         }
         is ApkDownloadState.ReadyToInstall -> Triple("v$latestVersionName siap dipasang", "Pasang", true)
         is ApkDownloadState.Error -> Triple("Gagal mengunduh pembaruan", "Coba Lagi", true)
-        else -> Triple("Versi baru v$latestVersionName tersedia", "Perbarui", true)
+        else -> Triple("Ada versi baru v$latestVersionName", "Perbarui", true)
     }
 
     Row(
@@ -1219,7 +1234,7 @@ private fun HomeUpdateBanner(
                 showGlossStripe = true,
                 rimColor = ClayGlassRim
             )
-            .padding(horizontal = 12.dp, vertical = 7.dp)
+            .padding(start = 12.dp, end = 6.dp, top = 6.dp, bottom = 6.dp)
             .testTag("home_update_banner"),
         verticalAlignment = Alignment.CenterVertically,
         horizontalArrangement = Arrangement.spacedBy(8.dp)
@@ -1247,7 +1262,8 @@ private fun HomeUpdateBanner(
                         showGlossStripe = false
                     )
                     .clickable(role = Role.Button, onClick = onClickUpdate)
-                    .padding(horizontal = 12.dp, vertical = 5.dp)
+                    .heightIn(min = HahoTokens.TouchTargetMin)
+                    .padding(horizontal = 16.dp, vertical = 5.dp)
                     .testTag("home_update_button"),
                 contentAlignment = Alignment.Center
             ) {
@@ -1469,7 +1485,7 @@ private fun OceanMissionWorldPage(
                 .windowInsetsPadding(WindowInsets.navigationBars)
                 .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal))
                 .padding(
-                    top = topClearance + 136.dp,
+                    top = topClearance,
                     bottom = bottomClearance + 28.dp,
                     start = 24.dp,
                     end = 24.dp
@@ -1671,7 +1687,7 @@ private fun StudyContinueWorldPage(
                 .windowInsetsPadding(WindowInsets.navigationBars)
                 .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Horizontal))
                 .padding(
-                    top = topClearance + 136.dp,
+                    top = topClearance,
                     bottom = bottomClearance + 28.dp,
                     start = 24.dp,
                     end = 24.dp
