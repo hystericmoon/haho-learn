@@ -1,0 +1,34 @@
+[0,0,1080,2340] tag=room_today
+[211,977,657,657] cd=Kapal Komo
+[357,546,367,95] Misi Harian
+[305,652,471,46] 8 soal seru siap dimainkan!
+[408,722,266,43] 3 Hari Beruntun
+[68,1871,945,147] tag=daily_mission_cta
+[445,1912,192,53] Mulai Misi
+[151,189,366,126] tag=open_adventure_map_pill
+[257,226,223,53] Peta 21/45
+[538,189,392,126] tag=open_stickers_pill
+[644,226,249,53] Stiker 15/24
+[239,347,270,126] tag=today_world_tab_mission
+[281,389,186,43] Misi Harian
+[520,347,322,126] tag=today_world_tab_continue
+[562,389,238,43] Lanjut Belajar
+[493,2065,95,21] cd=Halaman 1 dari 2
+[37,26,364,126] tag=profile_switcher_pill
+[169,62,185,46] Aisyah · K3
+[734,55,63,63] cd=Total bintang
+[813,64,41,46] 56
+[917,26,126,126] tag=open_parent_area_button
+[951,56,58,58] cd=Area Orang Tua
+[54,2121,235,177] tag=schoolbag_nav_today
+[126,2139,91,91] cd=Hari Ini
+[116,2239,113,40] Hari Ini
+[303,2124,229,172] tag=schoolbag_nav_subjects
+[373,2142,89,89] cd=Pelajaran
+[344,2239,148,39] Pelajaran
+[548,2124,229,172] tag=schoolbag_nav_studio
+[618,2142,89,89] cd=Studio
+[613,2239,100,39] Studio
+[793,2124,229,172] tag=schoolbag_nav_mystuff
+[863,2142,89,89] cd=Karyaku
+[843,2239,130,39] Karyaku

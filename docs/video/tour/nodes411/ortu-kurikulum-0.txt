@@ -1,0 +1,45 @@
+[42,32,126,126] tag=parent_dashboard_back
+[76,66,58,58] cd=Kembali ke layar anak
+[200,41,361,65] Area Orang Tua
+[200,106,316,43] Kelas 3 SD · Fase B
+[701,32,337,126] tag=parent_header_child_pill
+[743,74,23,43] A
+[807,69,136,53] Aisyah
+[959,72,47,47] cd=Ganti profil anak
+[53,201,318,126] tag=parent_tab_progress
+[124,243,176,43] Ringkasan
+[382,201,317,126] tag=parent_tab_topics
+[456,243,169,43] Kurikulum
+[710,201,317,126] tag=parent_tab_updates
+[771,243,196,43] Pengaturan
+[84,452,277,53] Jenis Sekolah
+[84,505,428,43] Jalur belajar untuk Aisyah
+[799,476,165,43] SD Umum
+[84,580,443,214] tag=school_type_umum
+[116,613,332,46] SD Umum
+[448,612,47,47] cd=Aktif
+[116,670,379,81] Kurikulum Merdeka standar
+[553,580,443,207] tag=school_type_swasta_islam
+[585,612,379,46] SD Swasta / Islam
+[585,669,379,81] Tambah Sains Dini & Bahasa Arab
+[84,936,536,53] Pelajaran Pilihan & Agama
+[84,989,405,43] Atur materi untuk Aisyah
+[795,960,169,43] Kurikulum
+[242,1090,351,46] PAI dan Budi Pekerti
+[242,1141,559,93] Aktif di layar anak · Akidah, akhlak, adab & ibadah
+[827,1120,137,84] tag=toggle_pai_approval_button
+[116,1255,848,126] tag=toggle_pai_topics_preview
+[148,1292,548,53] Tinjau Materi PAI (13 topik)
+[879,1292,53,53] cd=Buka daftar materi PAI
+[242,1465,465,46] Al-Arabiyyah Baina Yadaik
+[242,1516,559,93] Kitab percakapan bahasa Arab lengkap (Unit 1–16)
+[827,1495,137,84] tag=toggle_baina_yadaik_switch
+[242,1693,395,46] Bahasa Arab SD (KMA)
+[242,1744,559,93] Tidak tampil di daftar pelajaran anak
+[827,1723,137,84] tag=toggle_arabic_switch
+[242,1921,445,46] Bahasa Jepang Dasar SD
+[242,1972,559,93] Pelajaran pilihan: kosakata sopan, hiragana & katakana dasar
+[827,1951,137,84] tag=toggle_japanese_switch
+[242,2149,559,96] Mengaji · Qaidah Madaniyyah & Nooraniyyah
+[242,2250,559,51] Latihan membaca Qaidah Madaniyyah & Nooraniyyah tanpa internet
+[827,2229,137,72] tag=toggle_mengaji_switch

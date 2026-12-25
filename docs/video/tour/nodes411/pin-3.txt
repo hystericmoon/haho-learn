@@ -1,0 +1,32 @@
+[100,347,126,126] tag=parent_pin_back
+[134,381,58,58] cd=Kembali
+[681,386,267,43] Area Orang Tua
+[264,773,553,68] Masuk Area Orang Tua
+[100,873,880,93] Masukkan 4 angka PIN Orang Tua untuk melihat laporan belajar anak.
+[349,1003,383,68] tag=pin_dots_row
+[346,1108,388,135] tag=parent_forgot_pin_button
+[478,1143,203,53] Lupa PIN?
+[100,1285,276,153] tag=pin_key_1
+[227,1322,23,68] 1
+[402,1285,276,153] tag=pin_key_2
+[527,1322,27,68] 2
+[704,1285,276,153] tag=pin_key_3
+[829,1322,26,68] 3
+[100,1464,276,153] tag=pin_key_4
+[224,1501,28,68] 4
+[402,1464,276,153] tag=pin_key_5
+[527,1501,26,68] 5
+[704,1464,276,153] tag=pin_key_6
+[827,1501,31,68] 6
+[100,1643,276,153] tag=pin_key_7
+[225,1680,26,68] 7
+[402,1643,276,153] tag=pin_key_8
+[525,1680,30,68] 8
+[704,1643,276,153] tag=pin_key_9
+[827,1680,31,68] 9
+[100,1822,276,148] tag=pin_key_clear
+[179,1864,119,53] Ulang
+[402,1822,276,153] tag=pin_key_0
+[524,1859,32,68] 0
+[704,1822,276,148] tag=pin_key_backspace
+[811,1859,63,63] cd=Hapus satu angka

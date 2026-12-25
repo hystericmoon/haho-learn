@@ -1,9 +1,9 @@
 {
-  "latest_version_code": 27,
-  "latest_version_name": "1.25",
-  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.25/haho-learn-v1.25.apk",
+  "latest_version_code": 28,
+  "latest_version_name": "1.26",
+  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.26/haho-learn-v1.26.apk",
   "store_url": "https://github.com/hystericmoon/haho-learn/releases/latest",
-  "release_notes": "Pembaruan v1.25: layar pilih tahap Puzzle Juz 30 kini meredup penuh di seluruh layar, angka 78 lebih jelas dibaca, bintang kosong lebih kontras di semua kartu, contoh kartu Belajar Dulu Bahasa Jepang sesuai topik, dan suara Indonesia membaca simbol '&' sebagai 'dan'.",
+  "release_notes": "Pembaruan v1.26: tulisan tombol dan judul pelajaran kini tampil utuh di layar ponsel yang sempit, dan tombol Lanjut di Belajar Dulu selalu mudah ditekan.",
   "content_version": 1,
   "content_files": []
 }

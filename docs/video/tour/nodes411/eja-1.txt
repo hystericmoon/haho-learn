@@ -1,0 +1,36 @@
+[42,32,126,126] tag=phonics_back_button
+[76,66,58,58] cd=Kembali ke Beranda
+[194,41,435,65] Latihan Eja & Lafal
+[973,47,65,53] 1/6
+[194,117,844,32] cd=Capaian 16 persen
+[55,201,477,126] tag=switch_to_speaking_tab
+[141,238,306,53] Ucap & Rekam
+[643,238,288,53] Eja Suku Kata
+[42,377,487,126] tag=phonics_mode_indonesian_syllables
+[68,410,435,53] Suku Kata Indonesia
+[550,377,488,126] tag=phonics_mode_english_words
+[576,410,436,53] Lafal Bahasa Inggris
+[365,595,405,43] Eja Suku Kata Indonesia
+[399,688,282,116] kelinci
+[371,836,339,46] Cara baca: ke-lin-ci
+[187,914,707,43] Ketuk setiap suku kata untuk mendengar:
+[314,973,137,137] tag=phonics_syllable_0
+[356,1005,51,65] ke
+[472,973,137,137] tag=phonics_syllable_1
+[514,1005,53,65] lin
+[630,973,137,137] tag=phonics_syllable_2
+[672,1005,37,65] ci
+[89,1142,438,131] tag=phonics_listen_normal
+[292,1175,111,53] Biasa
+[553,1142,438,131] tag=phonics_listen_slow
+[756,1175,112,53] Pelan
+[121,1337,838,106] Arti: Hewan bertelinga panjang yang suka melompat
+[121,1467,691,110] "Kelinci putih itu makan wortel segar."
+[867,1493,58,58] cd=Dengar contoh kalimat
+[84,1762,912,110] Ketuk tiap suku kata untuk mendengar, lalu ucapkan dengan jelas!
+[84,1898,912,131] tag=phonics_mic_button
+[380,1931,400,53] Ucapkan (Mikrofon)
+[84,2050,912,77] tag=phonics_self_check_button
+[421,2083,318,44] Sudah Ucapkan
+[42,2159,996,147] tag=phonics_next_button
+[414,2200,332,53] Kata Berikutnya

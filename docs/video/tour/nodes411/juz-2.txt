@@ -1,0 +1,11 @@
+[0,0,1080,2338] tag=mengaji_screen
+[21,16,1038,2306] tag=juz30_celebration_summary
+[414,673,252,252] cd=Lencana Puzzle Juz 30
+[308,1105,464,68] Masyaallah, Hebat!
+[89,1205,902,110] Semua ayat di Al-Kawthar kamu susun tanpa salah!
+[267,1363,547,53] tag=juz30_bonus_star_badge
+[330,1363,484,53] +1 Bintang Bonus Haho!
+[89,1501,438,147] tag=juz30_replay_btn
+[251,1542,194,53] Main Lagi
+[553,1501,438,147] tag=juz30_back_to_map_btn
+[608,1542,329,53] Kembali ke Peta

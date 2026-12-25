@@ -1,0 +1,21 @@
+[0,0,1080,2338] tag=flashcard_screen
+[42,37,126,126] tag=flashcard_back
+[76,71,58,58] cd=Kembali ke Beranda
+[194,46,330,65] Kartu Hafalan
+[690,52,196,53] 0/8 hafal
+[194,122,692,32] cd=Capaian 0 persen
+[912,37,126,126] tag=flashcard_speak
+[946,71,58,58] cd=Dengarkan isi kartu
+[42,195,282,43] Pilih Paket Kartu
+[47,260,590,126] tag=flashcard_deck_fc_math_b
+[89,291,506,53] Hafalan Perkalian Cepat
+[663,260,375,126] tag=flashcard_deck_fc_eng_b
+[705,291,333,53] Kegiatan Harian & Waktu
+[42,868,996,811] tag=flashcard_card
+[410,1100,260,43] Jawaban & Arti
+[507,1203,66,82] 42
+[142,1364,796,49] 6 × 7 sama dengan 7 × 6 = 42.
+[42,2149,482,152] tag=flashcard_retry_btn
+[209,2193,228,53] Ulangi Lagi
+[556,2149,482,152] tag=flashcard_mastered_btn
+[706,2193,261,53] Sudah Hafal!

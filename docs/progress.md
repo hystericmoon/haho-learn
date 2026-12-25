@@ -1,21 +1,29 @@
 # Progress
 
-Last updated: 2026-12-24
+Last updated: 2026-12-25
 
 ## Next up
 1. **Website is live: https://haho-learn.vercel.app** (auto-deploys from `main`). Open it with `?fps` on the old tablet and in Safari; neither is tested yet. If the tablet is under 60 FPS, build a lighter sea.
 2. Finish full Android developer registration (not the 50-device one) before sharing widely. *(Privacy policy page is live at https://haho-learn.vercel.app/privasi.)*
-3. *(Physical device)* Test **`v1.25 (build 27)`** + **`voice-pack` v14** on a real tablet: Juz 30 Stage Picker full-screen dim, `78. An-Naba` crisp digits, empty-star contrast across pastel cards, Japanese `Belajar Dulu` examples, `Cuaca dan Alam` audio, Qaidah single letters, and `Kelas 1–2` vs `Semua` voice picker.
+3. *(Physical device)* Test **`v1.26 (build 28)`** + **`voice-pack` v14** on a real tablet, and the full button labels on a narrow phone: Juz 30 Stage Picker full-screen dim, `78. An-Naba` crisp digits, empty-star contrast across pastel cards, Japanese `Belajar Dulu` examples, `Cuaca dan Alam` audio, Qaidah single letters, and `Kelas 1–2` vs `Semua` voice picker.
 4. *(Optional QA)* Listen to `build/voice/higgs_v12/listen_41_short_mengaji.html` (`41/41`, `0` duration outliers) and `build/voice/higgs_v14/listen_v14_sample.html` (`12/120` spot-check).
 5. *(Optional housekeeping)* Decide whether to delete or keep the 8 old Dec 20–21 shootout/comparison scripts left untracked in `scripts/voice/`.
-6. Review and merge the phone label PR (branch `claude/zen-gauss-8tcii7`). `main` releases to real tablets, so merge only when ready; the version is not bumped.
-7. Home update banner on phones: it covers the "Misi Selesai!" headline, and its `Perbarui` button is only about 26dp tall (should be 48dp). Found 2026-12-24, not fixed.
+6. *(App art and layout)* `st_istiqlal.webp` has a chipped dome, and several `st_*.webp` stickers have scraps of white outline.
+7. *(Phones)* The update banner on Home covers the "Misi Selesai!" headline, and its `Perbarui` button is about 26dp tall (should be 48dp). Reported in PR 8, not fixed there.
 
-First prompt to type:
-> Read docs/progress.md. I checked https://haho-learn.vercel.app/?fps on the old tablet and got ___ FPS. Next, commit and publish the privacy policy page (or adjust the sea if needed).
+## First prompt to type
+Use this in Antigravity or AI Studio:
+
+```
+Read AGENTS.md, CLAUDE.md and docs/progress.md first, and follow all rules. Start from the newest main. Show me the "Next up" list in plain words and ask which task to do. Do not push to main or publish without my yes. Keep replies short and plain.
+```
 
 ## History
-- 2026-12-24: Fixed cut-off labels on 360dp and 411dp wide portrait phones (branch `claude/zen-gauss-8tcii7`, not released).
+- 2026-12-25: Released **`v1.26 (build 28)`**: button labels and lesson titles are no longer cut off on narrow phones (PR 8). The voice pack is unchanged (v14).
+- 2026-12-25: Handoff to Antigravity / AI Studio. The video work is all on `main` (PR 7). `content-growth` has nothing that `main` lacks and is behind it: update it first.
+- 2026-12-25: Owner approved the vertical walkthrough video with no changes; [PR 7](https://github.com/hystericmoon/haho-learn/pull/7) merged to `main`.
+- 2026-12-24: Made the vertical walkthrough video on `claude/trusting-maxwell-t2vr8w`: `docs/video/haho-learn-tour.mp4`, 1080×1920, 60 fps, 2 min 6 s, no music. Real app screens on a phone on a Blender beach, 23 scenes from the opening to the parents' area. Sources and how to change it: `docs/video/tour/`.
+- 2026-12-24: Fixed cut-off labels on 360dp and 411dp wide portrait phones ([PR 8](https://github.com/hystericmoon/haho-learn/pull/8), released in v1.26).
   - Labels now wrap, use less side padding, or stack: shared `ClayGlassButton` (2 lines), new `ClayGlassButtonPair` (stacks below 460dp), `ClayGlassPill(maxLines)`. Covers the parent area, flashcards, scenario, class picker, adventure map, home topic lists (146 titles were cut at 360dp), "Belajar Dulu", tracing, sticker board, Belajar Bareng. No copy or font size changed.
   - Also fixed: with long topics the "Lanjut" button in the "Belajar Dulu" dialog was squeezed to 0dp at 360dp. The card now scrolls and the button keeps its height.
   - Tablet landscape changes only where a long title was cut there too.

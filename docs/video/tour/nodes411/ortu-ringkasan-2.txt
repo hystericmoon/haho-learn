@@ -1,0 +1,39 @@
+[42,32,126,126] tag=parent_dashboard_back
+[76,66,58,58] cd=Kembali ke layar anak
+[200,41,361,65] Area Orang Tua
+[200,106,316,43] Kelas 3 SD · Fase B
+[701,32,337,126] tag=parent_header_child_pill
+[743,74,23,43] A
+[807,69,136,53] Aisyah
+[959,72,47,47] cd=Ganti profil anak
+[53,201,318,126] tag=parent_tab_progress
+[124,243,176,43] Ringkasan
+[382,201,317,126] tag=parent_tab_topics
+[456,243,169,43] Kurikulum
+[710,201,317,126] tag=parent_tab_updates
+[771,243,196,43] Pengaturan
+[42,470,996,623] tag=weekly_report_card
+[215,521,382,53] Laporan Mingguan
+[215,574,566,39] 21 topik dalam 7 hari · 0 siap diulang
+[121,681,838,143] Saran untuk Aisyah: Penguasaan materi Aisyah sangat baik (88%)! Boleh lanjut ke topik baru atau Latihan Eja & Lafal.
+[89,888,438,147] tag=share_weekly_report_button
+[265,929,166,53] Bagikan
+[553,888,438,147] tag=print_weekly_report_button
+[691,929,242,53] Simpan PDF
+[42,1135,996,597] tag=parent_print_coplay_card
+[84,1182,606,53] Paket Cetak & Belajar Bareng
+[84,1240,912,93] Lembar latihan khusus Aisyah, sertifikat penghargaan, dan kartu obrolan keluarga
+[84,1359,443,147] tag=parent_print_worksheet_btn
+[223,1400,244,53] Latihan PDF
+[553,1359,443,147] tag=parent_print_certificate_btn
+[719,1400,190,53] Sertifikat
+[84,1532,912,147] tag=parent_open_coplay_btn
+[337,1573,486,53] Kartu Obrolan Keluarga
+[42,1774,996,379] tag=cloud_sync_card
+[215,1826,310,46] Mode Tanpa Akun
+[215,1872,495,39] Data tersimpan di perangkat ini
+[872,1845,92,43] Lokal
+[84,1953,912,147] tag=parent_sign_in_google_button
+[354,1994,451,53] Masuk dengan Google
+[42,2200,392,53] Karya Seni Anak (1)
+[42,2258,645,43] Hasil gambar dan catatan refleksi anak

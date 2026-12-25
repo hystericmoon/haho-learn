@@ -1,0 +1,18 @@
+[37,37,126,126] tag=scenario_back_button
+[71,71,58,58] cd=Kembali
+[673,76,191,43] Tanpa Skor
+[917,37,126,126] tag=scenario_audio_button
+[951,71,58,58] cd=Dengarkan cerita
+[37,184,1006,53] tag=scenario_header_title | Kerja Sama Menjaga Kebersihan Lingkungan RT
+[37,257,807,32] cd=Capaian 0 persen
+[865,253,178,39] tag=scenario_progress_counter | Adegan 1/4
+[84,376,912,389] cd=Ilustrasi latar cerita park
+[116,810,104,43] Dimas
+[305,810,111,43] Aisyah
+[501,810,93,43] Ketut
+[679,810,109,43] Nabila
+[84,903,912,627] Minggu pagi yang cerah, warga RT 03 berkumpul di taman kecil dekat pos kamling untuk kerja bakti. Ada keluarga yang berasal dari suku Jawa, Bali, Batak, dan Bugis. Pak RT mengajak anak-anak Kelas 3 ikut membantu sesuai kemampuan, seperti menyapu daun kering, merapikan pot bunga, dan mengumpulkan botol plastik.
+[79,1669,922,191] Bagaimana sikapmu saat memulai pembagian tugas bersama teman-teman di RT?
+[37,1945,1006,356] tag=scenario_choice_0
+[111,2099,136,43] Pilihan 1
+[311,1987,690,272] Berdiskusi singkat dengan ramah agar setiap anak memilih tugas sesuai tenaganya

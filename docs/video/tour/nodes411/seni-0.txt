@@ -1,0 +1,20 @@
+[47,37,126,126] tag=create_back_button
+[81,71,58,58] cd=Kembali
+[789,71,58,58] cd=Dengarkan tantangan karya
+[941,71,58,58] cd=Lihat langkah karya
+[47,184,703,65] Motif Kawung & Flora Simetris
+[47,249,154,39] Seni Rupa
+[100,346,524,53] Sembunyikan Garis Bantu
+[47,465,386,135] tag=canvas_clear_button
+[179,500,201,53] Bersihkan
+[47,626,986,1345] tag=seni_drawing_canvas
+[47,1997,986,136] tag=create_tool_tray
+[52,2002,126,126] tag=color_swatch_0 | cd=Hitam, dipilih
+[194,2002,126,126] tag=color_swatch_1 | cd=Hijau
+[336,2002,126,126] tag=color_swatch_2 | cd=Oranye
+[478,2002,126,126] tag=color_swatch_3 | cd=Kuning
+[620,2002,126,126] tag=color_swatch_4 | cd=Biru
+[762,2002,126,126] tag=color_swatch_5 | cd=Merah muda
+[904,2002,126,126] tag=color_swatch_6 | cd=Ungu
+[47,2159,986,142] tag=create_to_reflect_button
+[419,2198,163,53] Refleksi

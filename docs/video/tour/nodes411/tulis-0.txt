@@ -1,0 +1,29 @@
+[0,0,1080,2338] tag=tracing_screen
+[42,32,126,126] tag=tracing_back
+[76,66,58,58] cd=Kembali ke Studio
+[194,50,445,53] Menulis & Hijaiyah
+[660,55,226,43] 1/18 · Huruf A
+[194,114,692,26] cd=Capaian 5 persen
+[946,66,58,58] cd=Dengarkan bunyi huruf
+[47,195,293,126] tag=tracing_cat_letters
+[89,226,209,53] Huruf A–Z
+[366,195,301,126] tag=tracing_cat_numbers
+[408,226,217,53] Angka 0–9
+[693,195,345,126] tag=tracing_cat_hijaiyah
+[735,226,299,53] Huruf Hijaiyah
+[106,405,131,43] Huruf A
+[295,382,711,93] Tarik garis miring kiri, kanan, lalu garis tengah.
+[42,533,126,126] cd=Warna krayon Biru Tua
+[189,533,126,126] cd=Warna krayon Merah Bata
+[336,533,126,126] cd=Warna krayon Oranye
+[483,533,126,126] cd=Warna krayon Hijau
+[799,567,58,58] cd=Batalkan goresan
+[946,567,58,58] cd=Hapus semua goresan
+[42,685,996,1448] tag=tracing_canvas
+[289,1130,502,542] Aa
+[42,685,996,1432] cd=Bidang tebalkan huruf Huruf A
+[721,719,270,42] 0/3 huruf → +1 ★
+[190,2024,701,43] Tebalkan huruf bayangan dengan jarimu!
+[87,2204,58,58] cd=Huruf sebelumnya
+[215,2159,823,147] tag=tracing_next_btn
+[491,2200,351,53] Huruf Berikutnya
