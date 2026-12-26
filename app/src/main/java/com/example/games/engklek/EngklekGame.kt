@@ -41,6 +41,9 @@ import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
+import com.example.games.common.MiniGameHelpAndSettingsRow
+import com.example.games.common.MiniGameHelpDialog
+import com.example.games.common.MiniGameSettingsDialog
 import kotlinx.coroutines.delay
 import kotlin.math.max
 import kotlin.math.roundToInt
@@ -118,6 +121,10 @@ fun EngklekGame(
     var roundStartedNotified by rememberSaveable { mutableStateOf(save.activeGame?.firstTossLanded == true) }
     var finishNotified by rememberSaveable { mutableStateOf(false) }
     var keyboardFocusedBox by remember { mutableStateOf<Int?>(null) }
+    var soundEnabled by rememberSaveable { mutableStateOf(true) }
+    var showHelp by rememberSaveable { mutableStateOf(false) }
+    var showSettings by rememberSaveable { mutableStateOf(false) }
+    val emitSound: (EngklekSound) -> Unit = { if (soundEnabled) onSound(it) }
 
     LaunchedEffect(artCache, chosenGaco) {
         artCache.preloadCoreAssets(chosenGaco)
@@ -187,7 +194,7 @@ fun EngklekGame(
             finishNotified = true
             onGameFinished()
         }
-        onSound(EngklekSound.HOUSE)
+        emitSound(EngklekSound.HOUSE)
         currentScreen = EngklekScreen.FINISHED
     }
 
@@ -195,7 +202,7 @@ fun EngklekGame(
         when (outcome) {
             is TossOutcome.Cancelled -> Unit
             is TossOutcome.Hit -> {
-                onSound(EngklekSound.TOSS)
+                emitSound(EngklekSound.TOSS)
                 val targetPos = layout.toScreen(outcome.landingPoint)
                 if (outcome.firstTossLandedNow && !roundStartedNotified) {
                     roundStartedNotified = true
@@ -204,7 +211,7 @@ fun EngklekGame(
                 // Persist landed state immediately so rotation/exit mid-flight never loses the toss.
                 onSave(buildSave(outcome.state))
                 controller.startTossFlight(fromPos, targetPos, wasMiss = false) {
-                    onSound(EngklekSound.LAND)
+                    emitSound(EngklekSound.LAND)
                     gameState = outcome.state
                     if (outcome.state.targetBox == 1) {
                         markHintOnce(EngklekSave.HINT_FIRST_HOP, EngklekStrings.FIRST_HOP)
@@ -212,7 +219,7 @@ fun EngklekGame(
                 }
             }
             is TossOutcome.Miss -> {
-                onSound(EngklekSound.TOSS)
+                emitSound(EngklekSound.TOSS)
                 val targetPos = layout.toScreen(outcome.landingPoint)
                 onSave(buildSave(outcome.state))
                 controller.startTossFlight(fromPos, targetPos, wasMiss = true) {
@@ -233,7 +240,7 @@ fun EngklekGame(
         when (outcome) {
             is HopOutcome.Ignored -> Unit
             is HopOutcome.PickedUp -> {
-                onSound(EngklekSound.PICKUP)
+                emitSound(EngklekSound.PICKUP)
                 haptic.performHapticFeedback(HapticFeedbackType.LongPress)
                 controller.clearHint()
                 controller.triggerPickupJump(layout.boxCenter(box), Offset(layout.canvasWidth * 0.5f, 36f * density))
@@ -241,7 +248,7 @@ fun EngklekGame(
                 onSave(buildSave(outcome.state))
             }
             is HopOutcome.WrongStep -> {
-                onSound(EngklekSound.WOBBLE)
+                emitSound(EngklekSound.WOBBLE)
                 controller.triggerWobble()
                 gameState = outcome.state
                 onSave(buildSave(outcome.state))
@@ -251,7 +258,7 @@ fun EngklekGame(
                 )
             }
             is HopOutcome.Landed -> {
-                onSound(if (outcome.isRoundFinished) EngklekSound.ROUND else EngklekSound.HOP)
+                emitSound(if (outcome.isRoundFinished) EngklekSound.ROUND else EngklekSound.HOP)
                 haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
                 controller.clearHint()
                 controller.triggerLanding(box, layout.boxCenter(box), density)
@@ -457,6 +464,10 @@ fun EngklekGame(
                             AnimatedVisibility(visible = statusMessage != null, enter = fadeIn(), exit = fadeOut()) {
                                 statusMessage?.let { EgkStatusWhisperPill(it) }
                             }
+                            MiniGameHelpAndSettingsRow(
+                                onOpenHelp = { showHelp = true },
+                                onOpenSettings = { showSettings = true }
+                            )
                         }
 
                         Box(modifier = Modifier.weight(1f).fillMaxWidth()) {
@@ -485,14 +496,14 @@ fun EngklekGame(
                                     if (gameState.phase == EngklekPhase.TOSS) {
                                         val out = EngklekEngine.tossDirectToTarget(gameState)
                                         if (out is TossOutcome.Hit) {
-                                            onSound(EngklekSound.TOSS)
+                                            emitSound(EngklekSound.TOSS)
                                             if (out.firstTossLandedNow && !roundStartedNotified) {
                                                 roundStartedNotified = true
                                                 onRoundStarted()
                                             }
                                             gameState = out.state
                                             onSave(buildSave(out.state))
-                                            onSound(EngklekSound.LAND)
+                                            emitSound(EngklekSound.LAND)
                                         }
                                     } else {
                                         val box = keyboardFocusedBox
@@ -518,14 +529,14 @@ fun EngklekGame(
                                     onClick = {
                                         val out = EngklekEngine.tossDirectToTarget(gameState)
                                         if (out is TossOutcome.Hit) {
-                                            onSound(EngklekSound.TOSS)
+                                            emitSound(EngklekSound.TOSS)
                                             if (out.firstTossLandedNow && !roundStartedNotified) {
                                                 roundStartedNotified = true
                                                 onRoundStarted()
                                             }
                                             gameState = out.state
                                             onSave(buildSave(out.state))
-                                            onSound(EngklekSound.LAND)
+                                            emitSound(EngklekSound.LAND)
                                             if (out.state.targetBox == 1) {
                                                 markHintOnce(EngklekSave.HINT_FIRST_HOP, EngklekStrings.FIRST_HOP)
                                             }
@@ -571,6 +582,36 @@ fun EngklekGame(
                     )
                 }
             }
+        }
+
+        if (showHelp) {
+            MiniGameHelpDialog(
+                title = "Engklek",
+                steps = listOf(
+                    "Lempar gaco ke petak yang sedang menyala.",
+                    "Lompat ke setiap petak dengan tenang tanpa menginjak petak tempat gaco.",
+                    "Saat kembali, ambil gaco lalu lanjut ke petak berikutnya.",
+                    "Jika selesai satu putaran, kamu bisa memilih satu petak jadi rumah."
+                ),
+                tip = "Tip: Kamu bisa mengetuk tombol Lempar atau tarik gaco ke arah petak.",
+                onDismiss = { showHelp = false }
+            )
+        }
+
+        if (showSettings) {
+            MiniGameSettingsDialog(
+                title = "Engklek",
+                soundEnabled = soundEnabled,
+                onToggleSound = { soundEnabled = it },
+                onOpenHelp = { showHelp = true },
+                onOpenCollection = {
+                    returnFromCollection = currentScreen
+                    currentScreen = EngklekScreen.COLLECTION
+                },
+                collectionLabel = "Rumahku",
+                onExit = onExit,
+                onDismiss = { showSettings = false }
+            )
         }
     }
 }

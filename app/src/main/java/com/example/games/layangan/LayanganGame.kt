@@ -27,6 +27,7 @@ import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableLongStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Alignment
@@ -43,6 +44,9 @@ import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import com.example.games.common.MiniGameHelpAndSettingsRow
+import com.example.games.common.MiniGameHelpDialog
+import com.example.games.common.MiniGameSettingsDialog
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 
@@ -115,6 +119,10 @@ fun LayanganGame(
     var unlockedOnFinish by remember { mutableStateOf<LayanganMotif?>(null) }
     var returnFromCollectionTo by remember { mutableStateOf(LayanganScreen.START) }
     var isResumed by remember { mutableStateOf(true) }
+    var soundEnabled by rememberSaveable { mutableStateOf(true) }
+    var showHelp by rememberSaveable { mutableStateOf(false) }
+    var showSettings by rememberSaveable { mutableStateOf(false) }
+    val emitSound: (LayanganSound) -> Unit = { if (soundEnabled) onSound(it) }
 
     DisposableEffect(lifecycleOwner) {
         val observer = LifecycleEventObserver { _, event ->
@@ -202,10 +210,10 @@ fun LayanganGame(
                     }
                     AndroidKeyEvent.KEYCODE_SPACE, AndroidKeyEvent.KEYCODE_ENTER, AndroidKeyEvent.KEYCODE_DPAD_UP -> {
                         if (down && !holder.keyPull) {
-                            onSound(LayanganSound.PULL)
+                            emitSound(LayanganSound.PULL)
                             notifyRoundStartedIfNeeded()
                         } else if (up && holder.keyPull) {
-                            onSound(LayanganSound.RELEASE)
+                            emitSound(LayanganSound.RELEASE)
                             holder.state = LayanganEngine.registerPullCompleted(holder.state)
                         }
                         holder.keyPull = down && !up
@@ -215,7 +223,7 @@ fun LayanganGame(
                         if (down) {
                             holder.pullPulseSec = 0f
                             holder.releasePulseSec = LayanganEngine.TAP_PULSE_SEC
-                            onSound(LayanganSound.RELEASE)
+                            emitSound(LayanganSound.RELEASE)
                         }
                         true
                     }
@@ -269,7 +277,7 @@ fun LayanganGame(
                     for (ev in result.events) {
                         when (ev) {
                             LayanganEvent.HOOP_COLLECTED -> {
-                                onSound(LayanganSound.HOOP)
+                                emitSound(LayanganSound.HOOP)
                                 holder.showFeedback(LayanganStrings.FEEDBACK_HOOP)
                                 holder.spawnPuffBurst(
                                     result.state.kiteX,
@@ -286,7 +294,7 @@ fun LayanganGame(
                                 holder.showFeedback(LayanganStrings.FEEDBACK_NEAR)
                             }
                             LayanganEvent.CLOUD_BRUSHED -> {
-                                onSound(LayanganSound.CLOUD)
+                                emitSound(LayanganSound.CLOUD)
                                 holder.showFeedback(LayanganStrings.FEEDBACK_SOFT_WIND)
                                 holder.spawnPuffBurst(
                                     result.state.kiteX,
@@ -296,14 +304,14 @@ fun LayanganGame(
                                 )
                             }
                             LayanganEvent.SENDAREN_HUM -> {
-                                onSound(LayanganSound.HUM)
+                                emitSound(LayanganSound.HUM)
                             }
                             LayanganEvent.TURN_CHANGED -> {
-                                onSound(LayanganSound.RELEASE)
+                                emitSound(LayanganSound.RELEASE)
                                 holder.saveDirty = true
                             }
                             LayanganEvent.GAME_FINISHED -> {
-                                onSound(LayanganSound.FINISH)
+                                emitSound(LayanganSound.FINISH)
                                 val (finishedSave, newMotif) = currentSave.withFlightFinished(result.state.peakAltitudeMeters)
                                 currentSave = finishedSave
                                 unlockedOnFinish = newMotif
@@ -343,10 +351,10 @@ fun LayanganGame(
             interactive = screen == LayanganScreen.PLAY,
             onFirstPullOrRelease = { isPull ->
                 if (isPull) {
-                    onSound(LayanganSound.PULL)
+                    emitSound(LayanganSound.PULL)
                     notifyRoundStartedIfNeeded()
                 } else {
-                    onSound(LayanganSound.RELEASE)
+                    emitSound(LayanganSound.RELEASE)
                 }
             },
             onPullReleased = {
@@ -461,6 +469,10 @@ fun LayanganGame(
                                 contentDescription = "Ketinggian $hudAlt meter"
                             }
                         )
+                        MiniGameHelpAndSettingsRow(
+                            onOpenHelp = { showHelp = true },
+                            onOpenSettings = { showSettings = true }
+                        )
                     }
 
                     // Gentle transient feedback or one-time hint near top-center
@@ -507,7 +519,7 @@ fun LayanganGame(
                             onClick = {
                                 holder.releasePulseSec = 0f
                                 holder.pullPulseSec = LayanganEngine.TAP_PULSE_SEC
-                                onSound(LayanganSound.PULL)
+                                emitSound(LayanganSound.PULL)
                                 notifyRoundStartedIfNeeded()
                                 holder.state = LayanganEngine.registerPullCompleted(holder.state)
                                 holder.saveDirty = true
@@ -522,7 +534,7 @@ fun LayanganGame(
                             onClick = {
                                 holder.pullPulseSec = 0f
                                 holder.releasePulseSec = LayanganEngine.TAP_PULSE_SEC
-                                onSound(LayanganSound.RELEASE)
+                                emitSound(LayanganSound.RELEASE)
                                 notifyRoundStartedIfNeeded()
                             },
                             fillColor = LayanganPalette.ButtonSky,
@@ -576,6 +588,36 @@ fun LayanganGame(
                     onBack = { screen = returnFromCollectionTo }
                 )
             }
+        }
+
+        if (showHelp) {
+            MiniGameHelpDialog(
+                title = "Layangan",
+                steps = listOf(
+                    "Tarik benang saat angin pas supaya layangan naik tinggi.",
+                    "Ulur benang jika angin terasa kencang agar layangan tetap seimbang.",
+                    "Geser ke kiri atau kanan untuk melewati cincin pita di langit.",
+                    "Kumpulkan cincin pita untuk membuka motif layangan baru."
+                ),
+                tip = "Tip: Kamu juga bisa menarik gulungan benang di layar dengan jari.",
+                onDismiss = { showHelp = false }
+            )
+        }
+
+        if (showSettings) {
+            MiniGameSettingsDialog(
+                title = "Layangan",
+                soundEnabled = soundEnabled,
+                onToggleSound = { soundEnabled = it },
+                onOpenHelp = { showHelp = true },
+                onOpenCollection = {
+                    returnFromCollectionTo = screen
+                    screen = LayanganScreen.COLLECTION
+                },
+                collectionLabel = "Koleksi Layangan",
+                onExit = onExit,
+                onDismiss = { showSettings = false }
+            )
         }
     }
 }

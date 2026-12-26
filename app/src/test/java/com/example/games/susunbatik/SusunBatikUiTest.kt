@@ -301,6 +301,8 @@ class SusunBatikUiTest {
             idle()
             composeRule.onNodeWithTag("open_flashcards_cta").assertIsDisplayed()
             composeRule.onNodeWithTag("open_coplay_cta").assertIsDisplayed()
+            composeRule.onNodeWithTag("studio_games_folder_cta").performScrollTo().performClick()
+            idle()
             composeRule.onNodeWithTag("open_susun_batik_cta").performScrollTo().assertIsDisplayed()
             composeRule.onNodeWithText("Susun Batik").assertIsDisplayed()
             composeRule.onNodeWithText("Susun ubin jadi kain").assertIsDisplayed()

@@ -498,6 +498,8 @@ class CongklakUiTest {
                 )
             }
         }) { scenario ->
+            composeRule.onNodeWithTag("studio_games_folder_cta").performScrollTo().performClick()
+            idle()
             composeRule.onNodeWithTag("open_susun_batik_cta").performScrollTo().assertIsDisplayed()
             composeRule.onNodeWithTag("open_congklak_cta").performScrollTo().assertIsDisplayed()
             capturePng(scenario, "studio_phone_port_360x780.png")
@@ -521,6 +523,8 @@ class CongklakUiTest {
                 )
             }
         }) { scenario ->
+            composeRule.onNodeWithTag("studio_games_folder_cta").performScrollTo().performClick()
+            idle()
             composeRule.onNodeWithTag("open_susun_batik_cta").performScrollTo().assertIsDisplayed()
             composeRule.onNodeWithTag("open_congklak_cta").performScrollTo().assertIsDisplayed()
             capturePng(scenario, "studio_phone_land_780x360.png")

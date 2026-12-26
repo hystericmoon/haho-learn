@@ -104,6 +104,10 @@ class PlayTicketUiTest {
     private fun Home(
         play: SusunBatikPlayState,
         congklak: SusunBatikPlayState = SusunBatikPlayState(),
+        engklek: SusunBatikPlayState = SusunBatikPlayState(),
+        layangan: SusunBatikPlayState = SusunBatikPlayState(),
+        damdaman: SusunBatikPlayState = SusunBatikPlayState(),
+        kelereng: SusunBatikPlayState = SusunBatikPlayState(),
         autoRead: Boolean = false
     ) {
         var state by remember {
@@ -115,7 +119,11 @@ class PlayTicketUiTest {
                     activeHomeRoomId = "studio",
                     autoReadEnabled = autoRead,
                     susunBatik = play,
-                    congklak = congklak
+                    congklak = congklak,
+                    engklek = engklek,
+                    layangan = layangan,
+                    damdaman = damdaman,
+                    kelereng = kelereng
                 )
             )
         }
@@ -147,10 +155,19 @@ class PlayTicketUiTest {
         )
     }
 
+    private fun folder() = composeRule.onNodeWithTag("studio_games_folder_cta")
     private fun tile() = composeRule.onNodeWithTag("open_susun_batik_cta")
+
+    private fun openGamesFolder() {
+        folder().performScrollTo().performClick()
+        idle()
+    }
 
     private fun tileShows(play: SusunBatikPlayState, badge: String, renderName: String?, qualifiers: String, scale: Float) =
         show(qualifiers, scale, { Home(play) }) { scenario ->
+            folder().performScrollTo().assertIsDisplayed()
+            if (renderName != null) render(scenario, "${renderName}_folder")
+            openGamesFolder()
             tile().performScrollTo().assertIsDisplayed()
             // The clickable tile merges its texts, so TalkBack reads the badge with the title.
             tile().assertHasClickAction()
@@ -180,7 +197,8 @@ class PlayTicketUiTest {
     fun tileIsHiddenWhenSwitchedOff() {
         for (qualifiers in listOf(tablet, phone, "+w740dp-h360dp-land-xhdpi")) {
             val off = SusunBatikPlayState(enabled = false, tickets = 2)
-            show(qualifiers, 1f, { Home(off, congklak = off) }) {
+            show(qualifiers, 1f, { Home(off, congklak = off, engklek = off, layangan = off, damdaman = off, kelereng = off) }) {
+                folder().assertDoesNotExist()
                 tile().assertDoesNotExist()
                 composeRule.onNodeWithTag("susun_batik_badge", useUnmergedTree = true).assertDoesNotExist()
                 composeRule.onNodeWithTag("open_congklak_cta").assertDoesNotExist()
@@ -194,6 +212,7 @@ class PlayTicketUiTest {
     fun congklakGateOpensCongklakCollection() {
         val play = SusunBatikPlayState(tickets = 0, dailyLimit = 1, playedToday = 1)
         show(tablet, 1f, { Home(play = play, congklak = play) }) {
+            openGamesFolder()
             composeRule.onNodeWithTag("open_congklak_cta").performScrollTo().performClick()
             idle()
             composeRule.onNodeWithTag("ticket_limit_dialog").assertIsDisplayed()
@@ -208,11 +227,13 @@ class PlayTicketUiTest {
     @Test
     fun tileOpensTheGameWithATicketOrAStartedCloth() {
         show(tablet, 1f, { Home(SusunBatikPlayState(tickets = 1)) }) {
+            openGamesFolder()
             tile().performScrollTo().performClick()
             idle()
             assertEquals(1, opened)
         }
         show(tablet, 1f, { Home(SusunBatikPlayState(tickets = 0, playedToday = 2, inProgress = true)) }) {
+            openGamesFolder()
             tile().performScrollTo().performClick()
             idle()
             assertEquals(2, opened)
@@ -227,6 +248,7 @@ class PlayTicketUiTest {
         scale: Float,
         check: () -> Unit
     ) = show(qualifiers, scale, { Home(play, autoRead = true) }) {
+        openGamesFolder()
         tile().performScrollTo().performClick()
         idle()
         composeRule.onNodeWithTag(tag).assertIsDisplayed()

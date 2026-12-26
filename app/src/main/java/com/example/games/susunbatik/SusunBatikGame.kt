@@ -52,6 +52,9 @@ import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
+import com.example.games.common.MiniGameHelpAndSettingsRow
+import com.example.games.common.MiniGameHelpDialog
+import com.example.games.common.MiniGameSettingsDialog
 import kotlinx.coroutines.delay
 import kotlin.math.max
 import kotlin.math.min
@@ -149,6 +152,10 @@ internal fun SusunBatikGameContent(
     controller.reducedMotion = reducedMotion
 
     var assetsReady by remember { mutableStateOf(false) }
+    var soundEnabled by rememberSaveable { mutableStateOf(true) }
+    var showHelp by rememberSaveable { mutableStateOf(false) }
+    var showSettings by rememberSaveable { mutableStateOf(false) }
+    val emitSound: (SusunBatikSound) -> Unit = { if (soundEnabled) onSound(it) }
     LaunchedEffect(artCache) {
         artCache.preloadCoreAssets()
         assetsReady = true
@@ -283,12 +290,12 @@ internal fun SusunBatikGameContent(
         if (controller.isDragging || celebrationPending || roundState.isFinished) return
         // A new cloth needs the host's permission; a started one can always be continued.
         if (!canStartRound && roundState.movesPlayed == 0) {
-            onSound(SusunBatikSound.RETURN)
+            emitSound(SusunBatikSound.RETURN)
             pushStatus(cannotStartReason)
             return
         }
         if (anchor == null) {
-            onSound(SusunBatikSound.RETURN)
+            emitSound(SusunBatikSound.RETURN)
             pushStatus(SusunBatikStrings.DOES_NOT_FIT)
             return
         }
@@ -299,7 +306,7 @@ internal fun SusunBatikGameContent(
             anchorCol = anchor.col
         )
         if (result == null) {
-            onSound(SusunBatikSound.RETURN)
+            emitSound(SusunBatikSound.RETURN)
             pushStatus(SusunBatikStrings.DOES_NOT_FIT)
             return
         }
@@ -325,7 +332,7 @@ internal fun SusunBatikGameContent(
         }
 
         if (result.finishedCloth) {
-            onSound(SusunBatikSound.CLOTH)
+            emitSound(SusunBatikSound.CLOTH)
             flyClearedTiles()
             val cloth = result.state.cloth
             val nextFinished = finishedIds + cloth.id
@@ -340,7 +347,7 @@ internal fun SusunBatikGameContent(
         }
 
         if (result.linesClearedNow > 0) {
-            onSound(SusunBatikSound.LINE)
+            emitSound(SusunBatikSound.LINE)
             flyClearedTiles()
             val lineText = if (result.linesClearedNow == 1) {
                 SusunBatikStrings.ONE_LINE
@@ -349,7 +356,7 @@ internal fun SusunBatikGameContent(
             }
             pushStatus(lineText)
         } else {
-            onSound(SusunBatikSound.PLACE)
+            emitSound(SusunBatikSound.PLACE)
             if (result.swappedToSmallBlocks) {
                 pushStatus(SusunBatikStrings.SMALLER_BLOCKS)
             } else if (statusMessage == SusunBatikStrings.BLOCK_SELECTED ||
@@ -374,7 +381,7 @@ internal fun SusunBatikGameContent(
             if (statusMessage == SusunBatikStrings.BLOCK_SELECTED) statusMessage = null
         } else {
             selectedTrayIndex = trayIdx
-            onSound(SusunBatikSound.PICK)
+            emitSound(SusunBatikSound.PICK)
             haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
             controller.updateSelectionPreview(roundState, trayIdx, keyboardCursor)
             pushStatus(
@@ -544,6 +551,8 @@ internal fun SusunBatikGameContent(
                         isLandscape = isLandscape,
                         reducedMotion = reducedMotion,
                         onBack = { exitFromPlay() },
+                        onOpenHelp = { showHelp = true },
+                        onOpenSettings = { showSettings = true },
                         onOpenCollection = {
                             if (!controller.inputLocked) {
                                 returnFromCollectionScreen = SusunBatikScreen.PLAY
@@ -556,7 +565,7 @@ internal fun SusunBatikGameContent(
                         onTrayTap = { handleTrayTap(it) },
                         onDragStart = {
                             dismissHint()
-                            onSound(SusunBatikSound.PICK)
+                            emitSound(SusunBatikSound.PICK)
                         },
                         onDropAttempt = { index, snap -> handlePlacementAttempt(index, snap) },
                         touchExploration = touchExploration
@@ -608,6 +617,38 @@ internal fun SusunBatikGameContent(
                 modifier = Modifier.fillMaxSize()
             )
         }
+
+        if (showHelp) {
+            MiniGameHelpDialog(
+                title = "Susun Batik",
+                steps = listOf(
+                    "Pilih satu ubin batik dari baki di bawah atau samping.",
+                    "Geser atau ketuk kotak kosong di papan untuk menaruh ubin.",
+                    "Penuhi satu baris atau kolom agar ubin terlipat jadi kain.",
+                    "Selesaikan semua bagian untuk membuka kain batik baru."
+                ),
+                tip = "Tip: Lihat garis bayangan tipis sebelum melepas ubin.",
+                onDismiss = { showHelp = false }
+            )
+        }
+
+        if (showSettings) {
+            MiniGameSettingsDialog(
+                title = "Susun Batik",
+                soundEnabled = soundEnabled,
+                onToggleSound = { soundEnabled = it },
+                onOpenHelp = { showHelp = true },
+                onOpenCollection = {
+                    if (!controller.inputLocked) {
+                        returnFromCollectionScreen = currentScreen
+                        currentScreen = SusunBatikScreen.COLLECTION
+                    }
+                },
+                collectionLabel = "Koleksi Kain",
+                onExit = onExit,
+                onDismiss = { showSettings = false }
+            )
+        }
     }
 }
 
@@ -621,6 +662,8 @@ private fun SusunBatikPlayContent(
     isLandscape: Boolean,
     reducedMotion: Boolean,
     onBack: () -> Unit,
+    onOpenHelp: () -> Unit,
+    onOpenSettings: () -> Unit,
     onOpenCollection: () -> Unit,
     onCellTap: (GridCell) -> Unit,
     onKeyboardMove: (Int, Int) -> Unit,
@@ -723,7 +766,17 @@ private fun SusunBatikPlayContent(
                         .fillMaxHeight(),
                     verticalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
-                    backButton()
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(6.dp)
+                    ) {
+                        backButton()
+                        MiniGameHelpAndSettingsRow(
+                            onOpenHelp = onOpenHelp,
+                            onOpenSettings = onOpenSettings
+                        )
+                    }
                     BatikClothTitlePill(
                         title = roundState.cloth.displayName,
                         maxLines = 2,
@@ -758,7 +811,7 @@ private fun SusunBatikPlayContent(
                 .padding(horizontal = outerHPad, vertical = outerVPad),
             horizontalAlignment = Alignment.CenterHorizontally
         ) {
-            // Top bar: round back button and cloth name ONLY. Nothing else.
+            // Top bar: round back button, cloth name, help & settings.
             Row(
                 modifier = Modifier
                     .fillMaxWidth()
@@ -773,6 +826,11 @@ private fun SusunBatikPlayContent(
                     modifier = Modifier
                         .weight(1f, fill = false)
                         .testTag("susun_batik_title")
+                )
+                Spacer(Modifier.weight(1f))
+                MiniGameHelpAndSettingsRow(
+                    onOpenHelp = onOpenHelp,
+                    onOpenSettings = onOpenSettings
                 )
             }
 

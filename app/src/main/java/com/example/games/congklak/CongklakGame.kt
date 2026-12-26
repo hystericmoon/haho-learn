@@ -48,6 +48,9 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
+import com.example.games.common.MiniGameHelpAndSettingsRow
+import com.example.games.common.MiniGameHelpDialog
+import com.example.games.common.MiniGameSettingsDialog
 import kotlinx.coroutines.delay
 import kotlin.math.max
 import kotlin.math.roundToInt
@@ -140,6 +143,10 @@ fun CongklakGame(
     // Transient feedback whisper & keyboard cursor
     var statusMessage by remember { mutableStateOf<String?>(null) }
     var statusToken by remember { mutableIntStateOf(0) }
+    var soundEnabled by rememberSaveable { mutableStateOf(true) }
+    var showHelp by rememberSaveable { mutableStateOf(false) }
+    var showSettings by rememberSaveable { mutableStateOf(false) }
+    val emitSound: (CongklakSound) -> Unit = { if (soundEnabled) onSound(it) }
     var keyboardFocusedHole by remember { mutableStateOf<Int?>(null) }
     var startBlockedMessage by remember { mutableStateOf<String?>(null) }
 
@@ -284,7 +291,7 @@ fun CongklakGame(
         controller.startMove(
             initialPits = preMoveState.pits,
             move = result,
-            onSound = onSound,
+            onSound = emitSound,
             onFinished = { completed ->
                 gameState = completed.finalState
                 pendingMoveLock = false
@@ -306,7 +313,7 @@ fun CongklakGame(
 
                 when {
                     completed.gameEnded -> {
-                        onSound(CongklakSound.FINISH)
+                        emitSound(CongklakSound.FINISH)
                         @Suppress("DEPRECATION")
                         view.announceForAccessibility(summary)
                         currentScreen = CongklakScreen.FINISHED
@@ -571,7 +578,9 @@ fun CongklakGame(
                                 ?: gameState.validMoves().firstOrNull()
                             if (hole != null) handlePlayerHoleTap(hole)
                         },
-                        onBack = ::exitPlay
+                        onBack = ::exitPlay,
+                        onOpenHelp = { showHelp = true },
+                        onOpenSettings = { showSettings = true }
                     )
                 }
 
@@ -625,6 +634,36 @@ fun CongklakGame(
                 }
             }
         }
+
+        if (showHelp) {
+            MiniGameHelpDialog(
+                title = "Congklak",
+                steps = listOf(
+                    "Ketuk satu lubang berisi biji di sisimu.",
+                    "Biji akan disebar satu per satu ke lubang berikutnya searah jarum jam.",
+                    "Jika biji terakhir jatuh di rumahmu, kamu dapat giliran lagi.",
+                    "Kumpulkan biji paling banyak di rumahmu saat permainan selesai."
+                ),
+                tip = "Tip: Pilih lubang yang jumlah bijinya pas berakhir di rumahmu.",
+                onDismiss = { showHelp = false }
+            )
+        }
+
+        if (showSettings) {
+            MiniGameSettingsDialog(
+                title = "Congklak",
+                soundEnabled = soundEnabled,
+                onToggleSound = { soundEnabled = it },
+                onOpenHelp = { showHelp = true },
+                onOpenCollection = {
+                    returnFromCollection = currentScreen
+                    currentScreen = CongklakScreen.COLLECTION
+                },
+                collectionLabel = "Koleksi Biji",
+                onExit = onExit,
+                onDismiss = { showSettings = false }
+            )
+        }
     }
 }
 
@@ -642,7 +681,9 @@ private fun CongklakPlayScreen(
     onHoleTap: (Int) -> Unit,
     onKeyboardMove: (Int) -> Unit,
     onKeyboardSelect: () -> Unit,
-    onBack: () -> Unit
+    onBack: () -> Unit,
+    onOpenHelp: () -> Unit,
+    onOpenSettings: () -> Unit
 ) {
     val isBerdua = gameState.mode == CongklakMode.TWO_PLAYER
     val isP2Turn = gameState.currentPlayer == CongklakPlayer.PLAYER_2
@@ -718,6 +759,11 @@ private fun CongklakPlayScreen(
                     }
                     Spacer(Modifier.weight(1f))
                 }
+
+                MiniGameHelpAndSettingsRow(
+                    onOpenHelp = onOpenHelp,
+                    onOpenSettings = onOpenSettings
+                )
             }
 
             // Carved wooden board takes as much space as possible

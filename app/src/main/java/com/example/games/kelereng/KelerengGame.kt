@@ -41,6 +41,9 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.unit.dp
 import com.example.R
+import com.example.games.common.MiniGameHelpAndSettingsRow
+import com.example.games.common.MiniGameHelpDialog
+import com.example.games.common.MiniGameSettingsDialog
 import kotlinx.coroutines.delay
 import kotlin.math.cos
 import kotlin.math.sin
@@ -106,6 +109,10 @@ fun KelerengGame(
     var newlyUnlocked by remember { mutableStateOf<KelerengMarbleSet?>(null) }
     var roundStartedNotified by remember { mutableStateOf(activeState?.firstShotMade == true) }
     var finishedNotified by remember { mutableStateOf(false) }
+    var soundEnabled by rememberSaveable { mutableStateOf(true) }
+    var showHelp by rememberSaveable { mutableStateOf(false) }
+    var showSettings by rememberSaveable { mutableStateOf(false) }
+    val emitSound: (KelerengSound) -> Unit = { if (soundEnabled) onSound(it) }
 
     // Accessible tap/keyboard aim controls synced with preview arc
     var aimAngleDeg by remember { mutableFloatStateOf(0f) }
@@ -139,7 +146,7 @@ fun KelerengGame(
         val (unlockedSave, unlockedSet) = localSave.unlockNextSet()
         newlyUnlocked = unlockedSet
         persist(nextGame = null, nextSave = unlockedSave)
-        onSound(KelerengSound.FINISH)
+        emitSound(KelerengSound.FINISH)
         onGameFinished()
         screen = KelerengScreen.FINISHED
     }
@@ -152,7 +159,7 @@ fun KelerengGame(
         val result = KelerengEngine.applyShot(st, shot, recordFrames = !reducedMotion)
         if (!result.accepted) {
             noticeText = KelerengStrings.PULL_LONGER
-            onSound(KelerengSound.INVALID)
+            emitSound(KelerengSound.INVALID)
             return
         }
 
@@ -165,7 +172,7 @@ fun KelerengGame(
         noticeText = null
         controller.requestHint(false)
         haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
-        onSound(KelerengSound.FLICK)
+        emitSound(KelerengSound.FLICK)
         isAnimatingShot = true
 
         val updatedSave = if (!localSave.hintShown) localSave.copy(hintShown = true) else localSave
@@ -174,7 +181,7 @@ fun KelerengGame(
         controller.startShotPlayback(
             shotFrames = result.frames,
             shooterOwner = shooterOwner,
-            soundCallback = onSound,
+            soundCallback = emitSound,
             onComplete = {
                 isAnimatingShot = false
                 if (result.knockedOutIds.isNotEmpty()) {
@@ -191,7 +198,7 @@ fun KelerengGame(
                 if (result.state.isFinished) {
                     handleFinished(result.state)
                 } else {
-                    if (!result.bonusTurn) onSound(KelerengSound.TURN)
+                    if (!result.bonusTurn) emitSound(KelerengSound.TURN)
                     activeState = result.state
                     persist(result.state, updatedSave)
                 }
@@ -267,67 +274,148 @@ fun KelerengGame(
                     else -> KelerengStrings.TURN_P2
                 }
 
-                // Clean top HUD row
-                Row(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .padding(horizontal = 12.dp, vertical = if (isPhoneLandscape) 4.dp else 10.dp),
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
-                ) {
-                    KlrBackButton(onClick = onExit)
-
-                    KlrPill(
-                        text = turnLabel,
-                        fillColor = if (currentState.currentTurn == KelerengPlayer.PEMAIN_1) {
-                            KelerengPalette.CreamSurface
-                        } else {
-                            KelerengPalette.SelectedTint
-                        },
-                        leading = {
-                            if (currentState.mode == KelerengMode.LAWAN_HAHO &&
-                                currentState.currentTurn == KelerengPlayer.PEMAIN_2
-                            ) {
-                                Image(
-                                    painter = painterResource(R.drawable.clay_ic_boat),
-                                    contentDescription = null,
-                                    modifier = Modifier.size(22.dp),
-                                    contentScale = ContentScale.Fit
-                                )
-                            } else {
-                                Image(
-                                    painter = painterResource(
-                                        KelerengArtCache.spriteResId(
-                                            if (currentState.currentTurn == KelerengPlayer.PEMAIN_1) {
-                                                localSave.selectedSet.p1Shooter
-                                            } else {
-                                                localSave.selectedSet.p2Shooter
-                                            }
-                                        )
-                                    ),
-                                    contentDescription = null,
-                                    modifier = Modifier.size(22.dp)
-                                )
-                            }
-                        },
-                        modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite }
-                    )
-
-                    Spacer(Modifier.weight(1f))
-
-                    KlrPill(
-                        text = "${currentState.scoreP1} : ${currentState.scoreP2}",
-                        fillColor = KelerengPalette.CreamSurface,
-                        leading = {
-                            Image(
-                                painter = painterResource(
-                                    KelerengArtCache.spriteResId(localSave.selectedSet.p1Shooter)
-                                ),
-                                contentDescription = null,
-                                modifier = Modifier.size(20.dp)
+                // Clean top HUD row (splits cleanly on narrow portrait phones so ? and ⚙ stay on-screen)
+                if (isNarrowPhone && !isLandscape) {
+                    Column(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(horizontal = 10.dp, vertical = 6.dp),
+                        verticalArrangement = Arrangement.spacedBy(6.dp)
+                    ) {
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            KlrBackButton(onClick = onExit)
+                            Spacer(Modifier.weight(1f))
+                            MiniGameHelpAndSettingsRow(
+                                onOpenHelp = { showHelp = true },
+                                onOpenSettings = { showSettings = true }
                             )
                         }
-                    )
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.SpaceBetween
+                        ) {
+                            KlrPill(
+                                text = turnLabel,
+                                fillColor = if (currentState.currentTurn == KelerengPlayer.PEMAIN_1) {
+                                    KelerengPalette.CreamSurface
+                                } else {
+                                    KelerengPalette.SelectedTint
+                                },
+                                leading = {
+                                    if (currentState.mode == KelerengMode.LAWAN_HAHO &&
+                                        currentState.currentTurn == KelerengPlayer.PEMAIN_2
+                                    ) {
+                                        Image(
+                                            painter = painterResource(R.drawable.clay_ic_boat),
+                                            contentDescription = null,
+                                            modifier = Modifier.size(20.dp),
+                                            contentScale = ContentScale.Fit
+                                        )
+                                    } else {
+                                        Image(
+                                            painter = painterResource(
+                                                KelerengArtCache.spriteResId(
+                                                    if (currentState.currentTurn == KelerengPlayer.PEMAIN_1) {
+                                                        localSave.selectedSet.p1Shooter
+                                                    } else {
+                                                        localSave.selectedSet.p2Shooter
+                                                    }
+                                                )
+                                            ),
+                                            contentDescription = null,
+                                            modifier = Modifier.size(20.dp)
+                                        )
+                                    }
+                                },
+                                modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite }
+                            )
+                            KlrPill(
+                                text = "${currentState.scoreP1} : ${currentState.scoreP2}",
+                                fillColor = KelerengPalette.CreamSurface,
+                                leading = {
+                                    Image(
+                                        painter = painterResource(
+                                            KelerengArtCache.spriteResId(localSave.selectedSet.p1Shooter)
+                                        ),
+                                        contentDescription = null,
+                                        modifier = Modifier.size(18.dp)
+                                    )
+                                }
+                            )
+                        }
+                    }
+                } else {
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(horizontal = 12.dp, vertical = if (isPhoneLandscape) 4.dp else 10.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        KlrBackButton(onClick = onExit)
+
+                        KlrPill(
+                            text = turnLabel,
+                            fillColor = if (currentState.currentTurn == KelerengPlayer.PEMAIN_1) {
+                                KelerengPalette.CreamSurface
+                            } else {
+                                KelerengPalette.SelectedTint
+                            },
+                            leading = {
+                                if (currentState.mode == KelerengMode.LAWAN_HAHO &&
+                                    currentState.currentTurn == KelerengPlayer.PEMAIN_2
+                                ) {
+                                    Image(
+                                        painter = painterResource(R.drawable.clay_ic_boat),
+                                        contentDescription = null,
+                                        modifier = Modifier.size(22.dp),
+                                        contentScale = ContentScale.Fit
+                                    )
+                                } else {
+                                    Image(
+                                        painter = painterResource(
+                                            KelerengArtCache.spriteResId(
+                                                if (currentState.currentTurn == KelerengPlayer.PEMAIN_1) {
+                                                    localSave.selectedSet.p1Shooter
+                                                } else {
+                                                    localSave.selectedSet.p2Shooter
+                                                }
+                                            )
+                                        ),
+                                        contentDescription = null,
+                                        modifier = Modifier.size(22.dp)
+                                    )
+                                }
+                            },
+                            modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite }
+                        )
+
+                        Spacer(Modifier.weight(1f))
+
+                        KlrPill(
+                            text = "${currentState.scoreP1} : ${currentState.scoreP2}",
+                            fillColor = KelerengPalette.CreamSurface,
+                            leading = {
+                                Image(
+                                    painter = painterResource(
+                                        KelerengArtCache.spriteResId(localSave.selectedSet.p1Shooter)
+                                    ),
+                                    contentDescription = null,
+                                    modifier = Modifier.size(20.dp)
+                                )
+                            }
+                        )
+
+                        MiniGameHelpAndSettingsRow(
+                            onOpenHelp = { showHelp = true },
+                            onOpenSettings = { showSettings = true }
+                        )
+                    }
                 }
 
                 // Gentle status / first-game tip line
@@ -380,17 +468,17 @@ fun KelerengGame(
                     onAdjustAimDeg = {
                         aimAngleDeg = it
                         showAimPreview = true
-                        onSound(KelerengSound.AIM)
+                        emitSound(KelerengSound.AIM)
                     },
                     onAdjustPower = {
                         aimPower = it
                         showAimPreview = true
-                        onSound(KelerengSound.AIM)
+                        emitSound(KelerengSound.AIM)
                     },
                     onShoot = ::fireShot,
                     onTooShortPull = {
                         noticeText = KelerengStrings.PULL_LONGER
-                        onSound(KelerengSound.INVALID)
+                        emitSound(KelerengSound.INVALID)
                     },
                     modifier = Modifier.fillMaxSize()
                 )
@@ -406,17 +494,17 @@ fun KelerengGame(
                     onAimLeft = {
                         aimAngleDeg = (aimAngleDeg - 7f).coerceIn(-56f, 56f)
                         showAimPreview = true
-                        onSound(KelerengSound.AIM)
+                        emitSound(KelerengSound.AIM)
                     },
                     onAimRight = {
                         aimAngleDeg = (aimAngleDeg + 7f).coerceIn(-56f, 56f)
                         showAimPreview = true
-                        onSound(KelerengSound.AIM)
+                        emitSound(KelerengSound.AIM)
                     },
                     onSelectPower = {
                         aimPower = it
                         showAimPreview = true
-                        onSound(KelerengSound.AIM)
+                        emitSound(KelerengSound.AIM)
                     },
                     onShoot = {
                         val rad = Math.toRadians((aimAngleDeg - 90f).toDouble())
@@ -504,6 +592,36 @@ fun KelerengGame(
             )
 
             KelerengScreen.PLAY -> Unit
+        }
+
+        if (showHelp) {
+            MiniGameHelpDialog(
+                title = KelerengStrings.TITLE,
+                steps = listOf(
+                    "Tarik gaco ke belakang lalu lepas, atau pakai tombol arah dan Sentil di bawah.",
+                    "Arahkan gaco supaya menyentil kelereng keluar dari lingkaran kapur.",
+                    "Jika ada kelereng yang keluar, kamu dapat nilai dan lanjut tembak sekali lagi.",
+                    "Kumpulkan kelereng keluar paling banyak untuk menang."
+                ),
+                tip = "Tip: Arahkan ke kelereng yang dekat pinggir lingkaran agar lebih mudah keluar.",
+                onDismiss = { showHelp = false }
+            )
+        }
+
+        if (showSettings) {
+            MiniGameSettingsDialog(
+                title = KelerengStrings.TITLE,
+                soundEnabled = soundEnabled,
+                onToggleSound = { soundEnabled = it },
+                onOpenHelp = { showHelp = true },
+                onOpenCollection = {
+                    previousScreenBeforeCollection = screen
+                    screen = KelerengScreen.COLLECTION
+                },
+                collectionLabel = KelerengStrings.COLLECTION,
+                onExit = onExit,
+                onDismiss = { showSettings = false }
+            )
         }
     }
 }

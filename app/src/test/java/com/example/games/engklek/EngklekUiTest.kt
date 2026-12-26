@@ -208,6 +208,8 @@ class EngklekUiTest {
                 )
             }
         }) { scenario ->
+            composeRule.onNodeWithTag("studio_games_folder_cta").performScrollTo().performClick()
+            idle()
             composeRule.onNodeWithTag("open_susun_batik_cta").performScrollTo().assertIsDisplayed()
             composeRule.onNodeWithTag("open_congklak_cta").performScrollTo().assertIsDisplayed()
             composeRule.onNodeWithTag("open_engklek_cta").performScrollTo().assertIsDisplayed()

@@ -8,6 +8,7 @@ import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.compose.ui.test.assertIsDisplayed
 import androidx.compose.ui.test.junit4.createEmptyComposeRule
+import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
 import androidx.compose.ui.test.performClick
 import androidx.test.core.app.ActivityScenario
@@ -22,6 +23,7 @@ import org.robolectric.RuntimeEnvironment
 import org.robolectric.Shadows.shadowOf
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
+import org.robolectric.shadows.ShadowDialog
 import java.io.File
 
 @RunWith(RobolectricTestRunner::class)
@@ -192,5 +194,52 @@ class KelerengUiTest {
             composeRule.onNodeWithText("Hutan & Surya").assertIsDisplayed()
             render(scenario, "klr_collection_phone_port")
         }
+    }
+
+    private fun verifyHelpAndSettings(qualifiers: String, suffix: String) {
+        val g = KelerengEngine.createGame(KelerengBoardSize.KLASIK, seed = 15L)
+        withHost(
+            qualifiers = qualifiers,
+            content = {
+                KelerengGame(
+                    save = KelerengSave(activeGame = g),
+                    onSave = {},
+                    onGameFinished = {},
+                    onExit = {},
+                    onSound = {},
+                    reducedMotion = true
+                )
+            }
+        ) {
+            composeRule.onNodeWithTag("mini_game_help_btn").performClick()
+            composeRule.mainClock.advanceTimeBy(160)
+            idle()
+            composeRule.onNodeWithText("Cara Main Kelereng").assertIsDisplayed()
+            composeRule.onNodeWithText("Mengerti").assertIsDisplayed()
+            ShadowDialog.getLatestDialog()?.window?.decorView?.let { save(it, "klr_help_$suffix") }
+            composeRule.onNodeWithText("Mengerti").performClick()
+            composeRule.mainClock.advanceTimeBy(160)
+            idle()
+
+            composeRule.onNodeWithTag("mini_game_settings_btn").performClick()
+            composeRule.mainClock.advanceTimeBy(200)
+            idle()
+            ShadowDialog.getLatestDialog()?.window?.decorView?.let { save(it, "klr_settings_$suffix") }
+            composeRule.onNodeWithText("Pengaturan Kelereng").assertIsDisplayed()
+            composeRule.onNodeWithText("Efek Suara").assertIsDisplayed()
+            composeRule.onNodeWithText("Tutup").performClick()
+            composeRule.mainClock.advanceTimeBy(160)
+            idle()
+        }
+    }
+
+    @Test
+    fun helpAndSettingsDialogsOpenOnPhone() {
+        verifyHelpAndSettings("w360dp-h780dp-xhdpi", "phone")
+    }
+
+    @Test
+    fun helpAndSettingsDialogsOpenOnTablet() {
+        verifyHelpAndSettings("w1024dp-h768dp-mdpi", "tablet")
     }
 }

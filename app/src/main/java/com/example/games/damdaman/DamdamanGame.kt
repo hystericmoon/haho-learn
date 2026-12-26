@@ -38,6 +38,9 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.example.R
+import com.example.games.common.MiniGameHelpAndSettingsRow
+import com.example.games.common.MiniGameHelpDialog
+import com.example.games.common.MiniGameSettingsDialog
 import kotlinx.coroutines.delay
 
 private enum class DamdamanScreen {
@@ -103,6 +106,10 @@ fun DamdamanGame(
     var newlyUnlocked by remember { mutableStateOf<DamdamanPieceSet?>(null) }
     var roundStartedNotified by remember { mutableStateOf(activeState?.firstMoveMade == true) }
     var finishedNotified by remember { mutableStateOf(false) }
+    var soundEnabled by rememberSaveable { mutableStateOf(true) }
+    var showHelp by rememberSaveable { mutableStateOf(false) }
+    var showSettings by rememberSaveable { mutableStateOf(false) }
+    val emitSound: (DamdamanSound) -> Unit = { if (soundEnabled) onSound(it) }
 
     val previewState = activeState ?: remember(boardSizeChoice, modeChoice, levelChoice) {
         DamdamanEngine.createGame(boardSizeChoice, modeChoice, levelChoice)
@@ -131,7 +138,7 @@ fun DamdamanGame(
         val (unlockedSave, unlockedSet) = localSave.unlockNextSet()
         newlyUnlocked = unlockedSet
         persist(nextGame = null, nextSave = unlockedSave)
-        onSound(DamdamanSound.FINISH)
+        emitSound(DamdamanSound.FINISH)
         onGameFinished()
         screen = DamdamanScreen.FINISHED
     }
@@ -141,7 +148,7 @@ fun DamdamanGame(
         val wasFirstMove = !st.firstMoveMade
         val res = DamdamanEngine.applyMove(st, move)
         if (!res.accepted) {
-            onSound(DamdamanSound.INVALID)
+            emitSound(DamdamanSound.INVALID)
             return
         }
 
@@ -153,11 +160,11 @@ fun DamdamanGame(
         controller.startMoveAnim(move.from, move.to, st.currentTurn, res.capturedNode)
         if (res.capturedNode >= 0) {
             haptic.performHapticFeedback(HapticFeedbackType.LongPress)
-            onSound(if (res.canContinueChain) DamdamanSound.CHAIN else DamdamanSound.CAPTURE)
+            emitSound(if (res.canContinueChain) DamdamanSound.CHAIN else DamdamanSound.CAPTURE)
             noticeText = if (res.canContinueChain) DamdamanStrings.CHAIN_PROMPT else DamdamanStrings.CAPTURE
         } else {
             haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
-            onSound(DamdamanSound.MOVE)
+            emitSound(DamdamanSound.MOVE)
             noticeText = null
         }
 
@@ -252,78 +259,170 @@ fun DamdamanGame(
                     else -> DamdamanStrings.TURN_P2
                 }
 
-                // Clean top bar
-                Row(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .padding(horizontal = 12.dp, vertical = if (isPhoneLandscape) 6.dp else 10.dp),
-                    verticalAlignment = Alignment.CenterVertically,
-                    horizontalArrangement = Arrangement.spacedBy(8.dp)
-                ) {
-                    DmdBackButton(onClick = onExit)
-
-                    DmdPill(
-                        text = turnLabel,
-                        fillColor = if (currentState.currentTurn == DamdamanPlayer.PEMAIN_1) {
-                            DamdamanPalette.CreamSurface
-                        } else {
-                            DamdamanPalette.SelectedTint
-                        },
-                        leading = {
-                            if (currentState.mode == DamdamanMode.LAWAN_HAHO &&
-                                currentState.currentTurn == DamdamanPlayer.PEMAIN_2
-                            ) {
-                                Image(
-                                    painter = painterResource(R.drawable.clay_ic_boat),
-                                    contentDescription = null,
-                                    modifier = Modifier.size(22.dp),
-                                    contentScale = ContentScale.Fit
+                // Clean top bar (splits cleanly on narrow portrait phones so ? and ⚙ stay on-screen)
+                if (isNarrowPhone && !isLandscape) {
+                    Column(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(horizontal = 10.dp, vertical = 6.dp),
+                        verticalArrangement = Arrangement.spacedBy(6.dp)
+                    ) {
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.spacedBy(8.dp)
+                        ) {
+                            DmdBackButton(onClick = onExit)
+                            Spacer(Modifier.weight(1f))
+                            MiniGameHelpAndSettingsRow(
+                                onOpenHelp = { showHelp = true },
+                                onOpenSettings = { showSettings = true }
+                            )
+                        }
+                        Row(
+                            modifier = Modifier.fillMaxWidth(),
+                            verticalAlignment = Alignment.CenterVertically,
+                            horizontalArrangement = Arrangement.SpaceBetween
+                        ) {
+                            DmdPill(
+                                text = turnLabel,
+                                fillColor = if (currentState.currentTurn == DamdamanPlayer.PEMAIN_1) {
+                                    DamdamanPalette.CreamSurface
+                                } else {
+                                    DamdamanPalette.SelectedTint
+                                },
+                                leading = {
+                                    if (currentState.mode == DamdamanMode.LAWAN_HAHO &&
+                                        currentState.currentTurn == DamdamanPlayer.PEMAIN_2
+                                    ) {
+                                        Image(
+                                            painter = painterResource(R.drawable.clay_ic_boat),
+                                            contentDescription = null,
+                                            modifier = Modifier.size(20.dp),
+                                            contentScale = ContentScale.Fit
+                                        )
+                                    } else {
+                                        Image(
+                                            painter = painterResource(
+                                                DamdamanArtCache.pieceResId(localSave.selectedSet, currentState.currentTurn)
+                                            ),
+                                            contentDescription = null,
+                                            modifier = Modifier.size(20.dp)
+                                        )
+                                    }
+                                },
+                                modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite }
+                            )
+                            if (currentState.inChainJump && !isHahoTurn) {
+                                DmdClayButton(
+                                    text = DamdamanStrings.END_CHAIN,
+                                    onClick = {
+                                        val res = DamdamanEngine.endChainJump(currentState)
+                                        if (res.accepted) {
+                                            activeState = res.state
+                                            selectedNode = -1
+                                            noticeText = null
+                                            persist(res.state)
+                                        }
+                                    },
+                                    fillColor = DamdamanPalette.ButtonSage,
+                                    lipColor = DamdamanPalette.ButtonSageLip,
+                                    minHeight = 40.dp
                                 )
                             } else {
-                                Image(
-                                    painter = painterResource(
-                                        DamdamanArtCache.pieceResId(localSave.selectedSet, currentState.currentTurn)
-                                    ),
-                                    contentDescription = null,
-                                    modifier = Modifier.size(22.dp)
+                                DmdPill(
+                                    text = "$p1Count : $p2Count",
+                                    fillColor = DamdamanPalette.CreamSurface,
+                                    leading = {
+                                        Image(
+                                            painter = painterResource(
+                                                DamdamanArtCache.pieceResId(localSave.selectedSet, DamdamanPlayer.PEMAIN_1)
+                                            ),
+                                            contentDescription = null,
+                                            modifier = Modifier.size(18.dp)
+                                        )
+                                    }
                                 )
                             }
-                        },
-                        modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite }
-                    )
+                        }
+                    }
+                } else {
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(horizontal = 12.dp, vertical = if (isPhoneLandscape) 6.dp else 10.dp),
+                        verticalAlignment = Alignment.CenterVertically,
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        DmdBackButton(onClick = onExit)
 
-                    Spacer(Modifier.weight(1f))
-
-                    if (currentState.inChainJump && !isHahoTurn) {
-                        DmdClayButton(
-                            text = DamdamanStrings.END_CHAIN,
-                            onClick = {
-                                val res = DamdamanEngine.endChainJump(currentState)
-                                if (res.accepted) {
-                                    activeState = res.state
-                                    selectedNode = -1
-                                    noticeText = null
-                                    persist(res.state)
+                        DmdPill(
+                            text = turnLabel,
+                            fillColor = if (currentState.currentTurn == DamdamanPlayer.PEMAIN_1) {
+                                DamdamanPalette.CreamSurface
+                            } else {
+                                DamdamanPalette.SelectedTint
+                            },
+                            leading = {
+                                if (currentState.mode == DamdamanMode.LAWAN_HAHO &&
+                                    currentState.currentTurn == DamdamanPlayer.PEMAIN_2
+                                ) {
+                                    Image(
+                                        painter = painterResource(R.drawable.clay_ic_boat),
+                                        contentDescription = null,
+                                        modifier = Modifier.size(22.dp),
+                                        contentScale = ContentScale.Fit
+                                    )
+                                } else {
+                                    Image(
+                                        painter = painterResource(
+                                            DamdamanArtCache.pieceResId(localSave.selectedSet, currentState.currentTurn)
+                                        ),
+                                        contentDescription = null,
+                                        modifier = Modifier.size(22.dp)
+                                    )
                                 }
                             },
-                            fillColor = DamdamanPalette.ButtonSage,
-                            lipColor = DamdamanPalette.ButtonSageLip,
-                            minHeight = 44.dp
+                            modifier = Modifier.semantics { liveRegion = LiveRegionMode.Polite }
                         )
-                    } else {
-                        // Compact piece count pill
-                        DmdPill(
-                            text = "$p1Count : $p2Count",
-                            fillColor = DamdamanPalette.CreamSurface,
-                            leading = {
-                                Image(
-                                    painter = painterResource(
-                                        DamdamanArtCache.pieceResId(localSave.selectedSet, DamdamanPlayer.PEMAIN_1)
-                                    ),
-                                    contentDescription = null,
-                                    modifier = Modifier.size(20.dp)
-                                )
-                            }
+
+                        Spacer(Modifier.weight(1f))
+
+                        if (currentState.inChainJump && !isHahoTurn) {
+                            DmdClayButton(
+                                text = DamdamanStrings.END_CHAIN,
+                                onClick = {
+                                    val res = DamdamanEngine.endChainJump(currentState)
+                                    if (res.accepted) {
+                                        activeState = res.state
+                                        selectedNode = -1
+                                        noticeText = null
+                                        persist(res.state)
+                                    }
+                                },
+                                fillColor = DamdamanPalette.ButtonSage,
+                                lipColor = DamdamanPalette.ButtonSageLip,
+                                minHeight = 44.dp
+                            )
+                        } else {
+                            // Compact piece count pill
+                            DmdPill(
+                                text = "$p1Count : $p2Count",
+                                fillColor = DamdamanPalette.CreamSurface,
+                                leading = {
+                                    Image(
+                                        painter = painterResource(
+                                            DamdamanArtCache.pieceResId(localSave.selectedSet, DamdamanPlayer.PEMAIN_1)
+                                        ),
+                                        contentDescription = null,
+                                        modifier = Modifier.size(20.dp)
+                                    )
+                                }
+                            )
+                        }
+                        MiniGameHelpAndSettingsRow(
+                            onOpenHelp = { showHelp = true },
+                            onOpenSettings = { showSettings = true }
                         )
                     }
                 }
@@ -391,26 +490,26 @@ fun DamdamanGame(
                         when {
                             st.inChainJump && nodeId != st.chainPieceNode -> {
                                 noticeText = DamdamanStrings.PICK_TARGET
-                                onSound(DamdamanSound.INVALID)
+                                emitSound(DamdamanSound.INVALID)
                             }
                             occupant == st.currentTurn.code -> {
                                 val moves = DamdamanEngine.legalMovesFrom(st, nodeId)
                                 if (moves.isNotEmpty()) {
                                     selectedNode = nodeId
                                     noticeText = null
-                                    onSound(DamdamanSound.SELECT)
+                                    emitSound(DamdamanSound.SELECT)
                                 } else {
                                     noticeText = DamdamanStrings.PICK_TARGET
-                                    onSound(DamdamanSound.INVALID)
+                                    emitSound(DamdamanSound.INVALID)
                                 }
                             }
                             occupant != 0 -> {
                                 noticeText = DamdamanStrings.WRONG_PIECE
-                                onSound(DamdamanSound.INVALID)
+                                emitSound(DamdamanSound.INVALID)
                             }
                             selectedNode >= 0 -> {
                                 noticeText = DamdamanStrings.PICK_TARGET
-                                onSound(DamdamanSound.INVALID)
+                                emitSound(DamdamanSound.INVALID)
                             }
                         }
                     },
@@ -504,6 +603,36 @@ fun DamdamanGame(
             )
 
             DamdamanScreen.PLAY -> Unit
+        }
+
+        if (showHelp) {
+            MiniGameHelpDialog(
+                title = DamdamanStrings.TITLE,
+                steps = listOf(
+                    "Ketuk atau geser bidakmu ke titik kosong yang terhubung garis.",
+                    "Lompati bidak lawan menuju titik kosong di belakangnya untuk memakan bidak itu.",
+                    "Kalau masih bisa melompat lagi dari tempat yang sama, kamu dapat lompat berantai.",
+                    "Kalahkan semua bidak lawan atau kumpulkan bidak tersisa paling banyak."
+                ),
+                tip = "Tip: Perhatikan bidak yang menyala karena bisa memakan bidak lawan.",
+                onDismiss = { showHelp = false }
+            )
+        }
+
+        if (showSettings) {
+            MiniGameSettingsDialog(
+                title = DamdamanStrings.TITLE,
+                soundEnabled = soundEnabled,
+                onToggleSound = { soundEnabled = it },
+                onOpenHelp = { showHelp = true },
+                onOpenCollection = {
+                    previousScreenBeforeCollection = screen
+                    screen = DamdamanScreen.COLLECTION
+                },
+                collectionLabel = DamdamanStrings.COLLECTION,
+                onExit = onExit,
+                onDismiss = { showSettings = false }
+            )
         }
     }
 }
