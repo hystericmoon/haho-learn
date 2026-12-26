@@ -2,7 +2,7 @@ name: Build & Publish Haho Learn APK
 
 on:
   push:
-    branches: [ main, master ]
+    branches: [ main, master, beta ]
     tags: [ 'v*' ]
     # website and docs-only changes must not re-release the app
     paths-ignore: [ 'website/**', '.github/workflows/**', 'docs/**', '*.md' ]
@@ -93,22 +93,34 @@ jobs:
           VERSION_NAME="${VERSION_NAME:-1.0}"
           VERSION_CODE="${VERSION_CODE:-1}"
 
+          IS_BETA="false"
+          if [[ "${GITHUB_REF}" == "refs/heads/beta" ]] || [[ "${GITHUB_REF_NAME}" == *-beta* ]]; then
+            IS_BETA="true"
+          fi
+
           if [[ "${GITHUB_REF}" == refs/tags/v* ]]; then
             RELEASE_TAG="${GITHUB_REF_NAME}"
+          elif [ "${IS_BETA}" = "true" ]; then
+            RELEASE_TAG="v${VERSION_NAME}-beta.${VERSION_CODE}"
           else
             RELEASE_TAG="v${VERSION_NAME}"
           fi
 
           APK_NAME="haho-learn-${RELEASE_TAG}.apk"
-          LATEST_APK_NAME="haho-learn-latest.apk"
+          if [ "${IS_BETA}" = "true" ]; then
+            CHANNEL_APK_NAME="haho-learn-beta.apk"
+          else
+            CHANNEL_APK_NAME="haho-learn-latest.apk"
+          fi
           cp app/build/outputs/apk/debug/app-debug.apk "${APK_NAME}"
-          cp app/build/outputs/apk/debug/app-debug.apk "${LATEST_APK_NAME}"
+          cp app/build/outputs/apk/debug/app-debug.apk "${CHANNEL_APK_NAME}"
 
           echo "tag=${RELEASE_TAG}" >> "$GITHUB_OUTPUT"
+          echo "is_beta=${IS_BETA}" >> "$GITHUB_OUTPUT"
           echo "version_name=${VERSION_NAME}" >> "$GITHUB_OUTPUT"
           echo "version_code=${VERSION_CODE}" >> "$GITHUB_OUTPUT"
           echo "apk_name=${APK_NAME}" >> "$GITHUB_OUTPUT"
-          echo "latest_apk_name=${LATEST_APK_NAME}" >> "$GITHUB_OUTPUT"
+          echo "channel_apk_name=${CHANNEL_APK_NAME}" >> "$GITHUB_OUTPUT"
 
       - name: Upload APK build artifact
         uses: actions/upload-artifact@v4
@@ -121,25 +133,43 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TAG: ${{ steps.release.outputs.tag }}
+          IS_BETA: ${{ steps.release.outputs.is_beta }}
           VERSION_CODE: ${{ steps.release.outputs.version_code }}
           APK: ${{ steps.release.outputs.apk_name }}
-          LATEST_APK: ${{ steps.release.outputs.latest_apk_name }}
+          CHANNEL_APK: ${{ steps.release.outputs.channel_apk_name }}
         run: |
-          TITLE="Haho Learn ${TAG} (Build ${VERSION_CODE})"
-          # A push to main only publishes a new version number. Pushes with an
+          if [ "${IS_BETA}" = "true" ]; then
+            TITLE="Haho Learn ${TAG} (Beta Build ${VERSION_CODE})"
+          else
+            TITLE="Haho Learn ${TAG} (Build ${VERSION_CODE})"
+          fi
+          # A push to main/beta only publishes a new version number. Pushes with an
           # already released version are built and tested, but not published.
           if [ "${GITHUB_EVENT_NAME}" = "push" ] && [ "${GITHUB_REF_TYPE}" = "branch" ] \
             && gh release view "${TAG}" >/dev/null 2>&1; then
             echo "::notice::${TAG} is already released. Not publishing. Raise versionCode and versionName to release."
             exit 0
           fi
-          if gh release view "${TAG}" >/dev/null 2>&1; then
-            gh release upload "${TAG}" "${APK}" "${LATEST_APK}" --clobber
-            gh release edit "${TAG}" --title "${TITLE}" --latest
+          if [ "${IS_BETA}" = "true" ]; then
+            if gh release view "${TAG}" >/dev/null 2>&1; then
+              gh release upload "${TAG}" "${APK}" "${CHANNEL_APK}" --clobber
+              gh release edit "${TAG}" --title "${TITLE}" --prerelease
+            else
+              gh release create "${TAG}" "${APK}" "${CHANNEL_APK}" \
+                --target "${GITHUB_SHA}" \
+                --title "${TITLE}" \
+                --generate-notes \
+                --prerelease
+            fi
           else
-            gh release create "${TAG}" "${APK}" "${LATEST_APK}" \
-              --target "${GITHUB_SHA}" \
-              --title "${TITLE}" \
-              --generate-notes \
-              --latest
+            if gh release view "${TAG}" >/dev/null 2>&1; then
+              gh release upload "${TAG}" "${APK}" "${CHANNEL_APK}" --clobber
+              gh release edit "${TAG}" --title "${TITLE}" --latest
+            else
+              gh release create "${TAG}" "${APK}" "${CHANNEL_APK}" \
+                --target "${GITHUB_SHA}" \
+                --title "${TITLE}" \
+                --generate-notes \
+                --latest
+            fi
           fi

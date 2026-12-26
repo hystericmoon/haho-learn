@@ -46,10 +46,14 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.semantics.selected
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.example.BuildConfig
 import com.example.data.update.ApkDownloadState
+import com.example.data.update.AppUpdateManager
+import com.example.data.update.UpdateChannel
 import com.example.data.update.UpdateCheckResult
 import com.example.ui.theme.ClayCardLip
 import com.example.ui.theme.ClayCocoa
@@ -241,6 +245,75 @@ fun AutoUpdateCard(
                     modifier = Modifier
                         .fillMaxWidth()
                         .testTag("reset_content_overlay_button")
+                )
+            }
+
+            val currentChannel = AppUpdateManager.channelForManifestUrl(manifestUrl)
+            val isBeta = currentChannel == UpdateChannel.BETA
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .clayGlassSurface(
+                        fillColor = ClayCreamCanvas,
+                        lipColor = ClayCardLip,
+                        cornerRadius = 16.dp,
+                        lipHeight = 2.dp
+                    )
+                    .padding(12.dp),
+                verticalArrangement = Arrangement.spacedBy(8.dp)
+            ) {
+                Text(
+                    text = "Jalur Pembaruan",
+                    style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.Bold),
+                    color = ClayCocoa
+                )
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(8.dp)
+                ) {
+                    ClayGlassButton(
+                        text = "Stabil",
+                        onClick = {
+                            onSaveManifestUrl(AppUpdateManager.DEFAULT_MANIFEST_URL)
+                            urlDraft = AppUpdateManager.DEFAULT_MANIFEST_URL
+                            urlSavedHint = false
+                        },
+                        fillColor = if (!isBeta) ClaySunnyYellow else ClayGlassWhite,
+                        lipColor = if (!isBeta) ClaySunnyLip else ClayCardLip,
+                        textColor = ClayCocoa,
+                        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+                        modifier = Modifier
+                            .weight(1f)
+                            .heightIn(min = 48.dp)
+                            .semantics { selected = !isBeta }
+                            .testTag("update_channel_stable")
+                    )
+                    ClayGlassButton(
+                        text = "Beta",
+                        onClick = {
+                            onSaveManifestUrl(AppUpdateManager.BETA_MANIFEST_URL)
+                            urlDraft = AppUpdateManager.BETA_MANIFEST_URL
+                            urlSavedHint = false
+                        },
+                        fillColor = if (isBeta) ClaySunnyYellow else ClayGlassWhite,
+                        lipColor = if (isBeta) ClaySunnyLip else ClayCardLip,
+                        textColor = ClayCocoa,
+                        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 10.dp),
+                        modifier = Modifier
+                            .weight(1f)
+                            .heightIn(min = 48.dp)
+                            .semantics { selected = isBeta }
+                            .testTag("update_channel_beta")
+                    )
+                }
+                Text(
+                    text = if (isBeta) {
+                        "Mencoba fitur baru lebih dulu sebelum rilis resmi."
+                    } else {
+                        "Menerima versi resmi yang sudah diuji."
+                    },
+                    style = MaterialTheme.typography.labelSmall,
+                    color = InkMuted
                 )
             }
 

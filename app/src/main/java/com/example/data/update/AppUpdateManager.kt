@@ -180,16 +180,26 @@ object UpdateValidator {
         manifest.contentVersion > localContentVersion && manifest.contentFiles.isNotEmpty()
 }
 
+enum class UpdateChannel {
+    STABLE,
+    BETA
+}
+
 class AppUpdateManager(
     private val context: Context
 ) {
     companion object {
         const val DEFAULT_MANIFEST_URL =
             "https://raw.githubusercontent.com/hystericmoon/haho-learn/main/manifest.json"
+        const val BETA_MANIFEST_URL =
+            "https://raw.githubusercontent.com/hystericmoon/haho-learn/beta/manifest-beta.json"
         const val DEFAULT_RELEASES_URL =
             "https://github.com/hystericmoon/haho-learn/releases/latest"
         const val DEFAULT_LATEST_APK_URL =
             "https://github.com/hystericmoon/haho-learn/releases/latest/download/haho-learn-latest.apk"
+
+        fun channelForManifestUrl(url: String?): UpdateChannel =
+            if (url?.trim() == BETA_MANIFEST_URL) UpdateChannel.BETA else UpdateChannel.STABLE
 
         private const val MAX_MANIFEST_BYTES = 512L * 1024L
         private const val MAX_OVERLAY_JSON_BYTES = 4L * 1024L * 1024L
