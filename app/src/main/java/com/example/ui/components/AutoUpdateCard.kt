@@ -46,6 +46,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
@@ -211,7 +212,9 @@ fun AutoUpdateCard(
                         uncheckedTrackColor = ClayGlassWhite,
                         uncheckedBorderColor = ClayCardLip
                     ),
-                    modifier = Modifier.testTag("auto_update_switch")
+                    modifier = Modifier
+                        .semantics { contentDescription = "Periksa pembaruan otomatis" }
+                        .testTag("auto_update_switch")
                 )
             }
 

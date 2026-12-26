@@ -829,13 +829,15 @@ private fun SusunBatikPlayContent(
                 horizontalArrangement = Arrangement.spacedBy(10.dp)
             ) {
                 backButton()
-                BatikClothTitlePill(
-                    title = roundState.cloth.displayName,
-                    modifier = Modifier
-                        .weight(1f, fill = false)
-                        .testTag("susun_batik_title")
-                )
-                Spacer(Modifier.weight(1f))
+                Box(
+                    modifier = Modifier.weight(1f),
+                    contentAlignment = Alignment.CenterStart
+                ) {
+                    BatikClothTitlePill(
+                        title = roundState.cloth.displayName,
+                        modifier = Modifier.testTag("susun_batik_title")
+                    )
+                }
                 MiniGameHelpAndSettingsRow(
                     onOpenHelp = onOpenHelp,
                     onOpenSettings = onOpenSettings

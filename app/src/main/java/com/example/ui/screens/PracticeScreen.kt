@@ -287,7 +287,7 @@ fun PracticeScreen(
                                     fillColor = ClayGlassWhite,
                                     iconTint = ClayCocoa,
                                     modifier = Modifier
-                                        .size(36.dp)
+                                        .size(48.dp)
                                         .testTag("practice_prev_question_button")
                                 )
                             }
@@ -359,7 +359,7 @@ fun PracticeScreen(
                                     fillColor = ClayGlassWhite,
                                     iconTint = ClayCocoa,
                                     modifier = Modifier
-                                        .size(36.dp)
+                                        .size(48.dp)
                                         .testTag("practice_prev_question_button")
                                 )
                             }
@@ -1011,7 +1011,12 @@ private fun McqOptionsGrid(
                 }
             }
         } else {
-            Column(verticalArrangement = Arrangement.spacedBy(gap)) {
+            Column(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .verticalScroll(rememberScrollState()),
+                verticalArrangement = Arrangement.spacedBy(gap)
+            ) {
                 options.forEachIndexed { idx, option -> Tile(idx, option, Modifier) }
             }
         }

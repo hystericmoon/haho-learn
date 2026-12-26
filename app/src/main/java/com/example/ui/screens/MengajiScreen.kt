@@ -866,7 +866,7 @@ private fun MengajiTopBar(
                 Text(
                     text = "${selectedMethod.shortLabel} · ${selectedMethod.unitShortLabel} $selectedLesson · Hal $pageNumber/$lessonPageCount",
                     style = if (isWide) {
-                        MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold)
+                        MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold)
                     } else {
                         MaterialTheme.typography.labelMedium.copy(
                             fontSize = 11.sp,
@@ -875,7 +875,8 @@ private fun MengajiTopBar(
                         )
                     },
                     color = ClayCocoa,
-                    maxLines = 1,
+                    maxLines = 2,
+                    textAlign = TextAlign.Center,
                     overflow = TextOverflow.Ellipsis,
                     modifier = Modifier.weight(1f, fill = false)
                 )

@@ -270,6 +270,9 @@ class UiAuditTest(
             }
         }
         val rootW = root.boundsInRoot.width
+        val clickables = ArrayList<Pair<String, androidx.compose.ui.geometry.Rect>>()
+        val ignoredDupTags = listOf("mcq_option_", "reading_option_", "mengaji_tile_", "story_card_", "juz30_surah_card_", "juz30_stage_item_", "keypad_", "pin_digit_", "scratchpad_")
+        val ignoredDupLabels = setOf("+", "-", "×", "÷", "0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "←", "→", "▲", "▼", "✓", "Buka", "Main", "Mulai", "Pilih", "Lanjut")
         fun label(n: SemanticsNode): String {
             val c = n.config
             val text = c.getOrNull(SemanticsProperties.Text)?.joinToString(" ") { it.text }
@@ -285,6 +288,7 @@ class UiAuditTest(
             val hs = inHScroll || c.getOrNull(SemanticsProperties.HorizontalScrollAxisRange) != null
             val clickable = c.contains(SemanticsActions.OnClick)
             val lbl = label(n)
+            val tag = c.getOrNull(SemanticsProperties.TestTag) ?: ""
             val empty = b.width <= 0f || b.height <= 0f // unplaced / hidden-tab nodes: not on screen
             val wDp = b.width / density
             val hDp = b.height / density
@@ -300,9 +304,34 @@ class UiAuditTest(
             if (!empty && !hs && (b.left < -1f || b.right > rootW + 1f)) {
                 add("offscreen", lbl.ifEmpty { "(node)" }, "x=%.0f..%.0fdp, root width %.0fdp".format(b.left / density, b.right / density, rootW / density))
             }
+            if (!empty && clickable && ignoredDupTags.none { tag.startsWith(it) }) {
+                val dupKey = (c.getOrNull(SemanticsProperties.Text)?.joinToString(" ") { it.text }?.trim()?.takeIf { it.isNotBlank() }
+                    ?: c.getOrNull(SemanticsProperties.ContentDescription)?.joinToString(" ")?.trim()?.takeIf { it.isNotBlank() })
+                if (dupKey != null && dupKey.length >= 2 && dupKey !in ignoredDupLabels) {
+                    clickables.add(dupKey to b)
+                }
+            }
             n.children.forEach { walk(it, hs) }
         }
         walk(root, false)
+        // Flag duplicate visible clickable labels that occupy distinct areas on screen.
+        clickables.groupBy { it.first.lowercase() }.forEach { (_, items) ->
+            if (items.size >= 2) {
+                val distinct = mutableListOf<androidx.compose.ui.geometry.Rect>()
+                items.forEach { (_, rect) ->
+                    val overlaps = distinct.any { d ->
+                        val dx = kotlin.math.abs(d.center.x - rect.center.x)
+                        val dy = kotlin.math.abs(d.center.y - rect.center.y)
+                        dx < 8f * density && dy < 8f * density
+                    }
+                    if (!overlaps) distinct.add(rect)
+                }
+                if (distinct.size >= 2) {
+                    val coords = distinct.joinToString(", ") { "(%.0f,%.0f)dp".format(it.left / density, it.top / density) }
+                    add("duplicate_button", items.first().first.take(50), "${distinct.size}x at $coords")
+                }
+            }
+        }
         // Unmerged: a clickable card's merged node only exposes the layout of its first Text.
         fun walkText(n: SemanticsNode) {
             val c = n.config
@@ -523,6 +552,58 @@ class UiAuditTest(
                 check(home.screen == AppScreen.PARENT_DASHBOARD) { "dashboard not shown, screen=${home.screen}" }
                 vm.selectParentTab(tab)
             }
+        }
+        exitToHome()
+
+        // Home rooms: subjects, studio, works
+        listOf("subjects", "studio", "works").forEach { room ->
+            step("home-$room", scrolled = true) {
+                vm.selectHomeRoom(room)
+                check(waitFor { home.screen == AppScreen.HOME && home.activeHomeRoomId == room }) { "home room $room not shown" }
+            }
+        }
+        vm.selectHomeRoom("today")
+
+        // Pojok Cerita (library + opened reader)
+        step("story-corner-library", scrolled = true) {
+            vm.openStoryCorner()
+            check(waitFor { home.screen == AppScreen.STORY_CORNER }) { "story corner not shown" }
+        }
+        step("story-corner-reader") {
+            val cards = composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("story_card_sirah_amanah"))
+            if (cards.fetchSemanticsNodes().isNotEmpty()) {
+                cards[0].performClick()
+            } else {
+                // fallback: click first story card in tree
+                val root = composeRule.onAllNodes(isRoot()).fetchSemanticsNodes().first()
+                fun findCard(n: SemanticsNode): SemanticsNode? {
+                    val t = n.config.getOrNull(SemanticsProperties.TestTag)
+                    if (t != null && t.startsWith("story_card_")) return n
+                    n.children.forEach { c -> findCard(c)?.let { return it } }
+                    return null
+                }
+                findCard(root)?.config?.getOrNull(SemanticsActions.OnClick)?.action?.invoke()
+            }
+            settle(200)
+        }
+        exitToHome()
+
+        // Mengaji switched to Puzzle Juz 30
+        step("mengaji-juz30", scrolled = true) {
+            vm.openMengaji()
+            check(waitFor { home.screen == AppScreen.MENGAJI }) { "mengaji not shown" }
+            val juzBtns = composeRule.onAllNodes(androidx.compose.ui.test.hasTestTag("mengaji_mode_juz30"))
+            if (juzBtns.fetchSemanticsNodes().isNotEmpty()) {
+                juzBtns[0].performClick()
+                settle(300)
+            }
+        }
+        exitToHome()
+
+        // Mini-game (Susun Batik)
+        step("minigame-susun-batik") {
+            vm.openSusunBatik()
+            check(waitFor { home.screen == AppScreen.SUSUN_BATIK }) { "susun batik not shown" }
         }
         exitToHome()
     }

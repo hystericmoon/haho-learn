@@ -288,25 +288,26 @@ fun StorySceneCard(
                     else -> Unit
                 }
 
-                // Swaying inanimate palm / tree
+                // Swaying inanimate palm / tree anchored relative to trunkX so leaves stay attached on wide screens
+                val trunkX = w * 0.18f
                 val palmSway = (if (activeProp?.kind == "palm") 7f else 3f) * sin(ambientPhase * PI.toFloat())
                 withTransform({
-                    rotate(degrees = palmSway, pivot = Offset(w * 0.18f, h * 0.78f))
+                    rotate(degrees = palmSway, pivot = Offset(trunkX, h * 0.78f))
                 }) {
                     drawRoundRect(
                         color = Color(0xFF8C6239),
-                        topLeft = Offset(w * 0.17f, h * 0.44f),
+                        topLeft = Offset(trunkX - 6f, h * 0.44f),
                         size = Size(12f, h * 0.36f),
                         cornerRadius = CornerRadius(6f, 6f)
                     )
                     drawOval(
                         color = Color(0xFF5D9B59),
-                        topLeft = Offset(w * 0.09f, h * 0.38f),
+                        topLeft = Offset(trunkX - 36f, h * 0.38f),
                         size = Size(48f, 18f)
                     )
                     drawOval(
                         color = Color(0xFF72B46A),
-                        topLeft = Offset(w * 0.16f, h * 0.34f),
+                        topLeft = Offset(trunkX - 10f, h * 0.34f),
                         size = Size(50f, 18f)
                     )
                 }

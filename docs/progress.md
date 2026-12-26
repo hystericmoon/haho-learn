@@ -16,6 +16,14 @@ Read AGENTS.md, CLAUDE.md and docs/progress.md first, and follow all rules. Star
 ```
 
 ## History
+- 2026-12-26: Released **`v1.31 (build 34)`** to **`main` (stable)** & `content-growth` (superseding `v1.31-beta.33`): includes **Pojok Cerita** (12 interactive stories), **Mulai Ulang** reset across all 7 mini games, per-scene **Papan Stiker**, always-on **PAI**, **Batas Waktu Layar** rest screen, `DailyMixEngine`, modular pack onboarding/manager, tablet-landscape MCQ option A fix, and full Android + website UI/UX audit fixes (`manifest.json` & `manifest-beta.json` aligned at `34 / "1.31"`).
+- 2026-12-26: End-to-end **UI/UX audit & fixes** across Android (mobile vertical/horizontal, tablet vertical/horizontal) and website (mobile/tablet/desktop) on `content-growth` (uncommitted):
+  - Fixed **Puzzle Juz 30** portrait tablet grid (`Juz30PuzzleScreen.kt`: 2 columns below `960dp` instead of cramped 3 columns on `600–800dp`).
+  - Fixed **Susun Batik** `360dp` clipped title pill (`SusunBatikGame.kt`: `"Bat..."` → full `"Batik Kawung"`).
+  - Fixed **Pojok Cerita** phone-landscape clipped reader (`StoryCornerScreen.kt`: side-by-side 2-column layout at `>= 600dp`) and detached palm leaves (`StorySceneCanvas.kt`).
+  - Fixed **Screen-Time rest screen** scrolling/landscape fit (`ScreenTimeRestOverlay.kt`), **Practice** `48dp` previous-question button (`PracticeScreen.kt`), unlabeled clickable pager dots (`LearnFirstSheet.kt`), **Tracing** / **Mengaji** wrapping (`TracingScreen.kt`, `MengajiScreen.kt`), **Scrapbook** scene chip padding (`ScrapbookScreen.kt`), **Create/Reflect** `48dp` brush min width (`CreateReflectScreen.kt`), and Indonesian `contentDescription` labels on all `Switch` controls.
+  - Fixed **website** orphan wraps (`"1–6"`, `"ke atas"`), mobile `"Bahasa Jepang"` 3-column orphan (`2-col` on `<=420px`, `4-col` on `<=640px`), and short landscape dialog padding (`website/src/index.html`, `style.css`).
+  - Extended `UiAuditTest.kt` with `duplicate_button` detection and newer rooms/screens. Verified: `periksa_bahasa.py` (0 findings), full `:app:testDebugUnitTest` PASS, website build + Playwright 6-viewport audit PASS.
 - 2026-12-26: Built **6-phase upgrade batch** on `content-growth` (uncommitted, version unchanged at `v1.30 / build 32`):
   - **Mini-Game Reset (`Mulai Ulang`):** added optional `onResetGame` with inline confirmation (`Ya, Mulai Ulang` / `Batal`) in `MiniGameChrome.kt` and wired across all 7 mini games during `PLAY` without spending another play ticket.
   - **Per-scene Papan Stiker:** extracted `ScrapbookPrefsStore.kt` so **Sawah**, **Pantai**, **Kelas**, and **Pulau** each save their own stickers (with one-time legacy migration into the active scene).

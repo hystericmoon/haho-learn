@@ -210,10 +210,6 @@ internal fun LearnFirstDialogCard(
                                 .background(
                                     if (active) ClayCocoa else ClayCocoa.copy(alpha = 0.22f)
                                 )
-                                .clickable {
-                                    com.example.audio.ClaySoundEffects.cardFlip()
-                                    scope.launch { pagerState.animateScrollToPage(idx) }
-                                }
                         )
                     }
                 }

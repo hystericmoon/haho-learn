@@ -832,7 +832,9 @@ internal fun ExtraSubjectsSpotlightCard(
                         uncheckedTrackColor = ClayGlassWhite,
                         uncheckedBorderColor = ClayCardLip
                     ),
-                    modifier = Modifier.testTag("toggle_baina_yadaik_switch")
+                    modifier = Modifier
+                        .semantics { contentDescription = "Aktifkan Bahasa Arab Baina Yadaik" }
+                        .testTag("toggle_baina_yadaik_switch")
                 )
             }
 
@@ -878,7 +880,9 @@ internal fun ExtraSubjectsSpotlightCard(
                         uncheckedTrackColor = ClayGlassWhite,
                         uncheckedBorderColor = ClayCardLip
                     ),
-                    modifier = Modifier.testTag("toggle_arabic_switch")
+                    modifier = Modifier
+                        .semantics { contentDescription = "Aktifkan Bahasa Arab" }
+                        .testTag("toggle_arabic_switch")
                 )
             }
 
@@ -928,7 +932,9 @@ internal fun ExtraSubjectsSpotlightCard(
                         uncheckedTrackColor = ClayGlassWhite,
                         uncheckedBorderColor = ClayCardLip
                     ),
-                    modifier = Modifier.testTag("toggle_japanese_switch")
+                    modifier = Modifier
+                        .semantics { contentDescription = "Aktifkan Bahasa Jepang" }
+                        .testTag("toggle_japanese_switch")
                 )
             }
 
@@ -978,7 +984,9 @@ internal fun ExtraSubjectsSpotlightCard(
                         uncheckedTrackColor = ClayGlassWhite,
                         uncheckedBorderColor = ClayCardLip
                     ),
-                    modifier = Modifier.testTag("toggle_mengaji_switch")
+                    modifier = Modifier
+                        .semantics { contentDescription = "Aktifkan Mengaji" }
+                        .testTag("toggle_mengaji_switch")
                 )
             }
         }
@@ -1103,6 +1111,7 @@ internal fun SusunBatikSettingsCard(
                         uncheckedBorderColor = ClayCardLip
                     ),
                     modifier = Modifier
+                        .semantics { contentDescription = "Aktifkan permainan Susun Batik" }
                         .testTag("toggle_susun_batik_switch")
                         .semantics { contentDescription = "Main Susun Batik" }
                 )
@@ -1146,6 +1155,7 @@ internal fun SusunBatikSettingsCard(
                         uncheckedBorderColor = ClayCardLip
                     ),
                     modifier = Modifier
+                        .semantics { contentDescription = "Aktifkan permainan Congklak" }
                         .testTag("toggle_congklak_switch")
                         .semantics { contentDescription = "Main Congklak" }
                 )
@@ -1189,6 +1199,7 @@ internal fun SusunBatikSettingsCard(
                         uncheckedBorderColor = ClayCardLip
                     ),
                     modifier = Modifier
+                        .semantics { contentDescription = "Aktifkan permainan Engklek" }
                         .testTag("toggle_engklek_switch")
                         .semantics { contentDescription = "Main Engklek" }
                 )
@@ -1232,6 +1243,7 @@ internal fun SusunBatikSettingsCard(
                         uncheckedBorderColor = ClayCardLip
                     ),
                     modifier = Modifier
+                        .semantics { contentDescription = "Aktifkan permainan Layangan" }
                         .testTag("toggle_layangan_switch")
                         .semantics { contentDescription = "Main Layangan" }
                 )
@@ -1275,6 +1287,7 @@ internal fun SusunBatikSettingsCard(
                         uncheckedBorderColor = ClayCardLip
                     ),
                     modifier = Modifier
+                        .semantics { contentDescription = "Aktifkan permainan Dam-daman" }
                         .testTag("toggle_damdaman_switch")
                         .semantics { contentDescription = "Main Dam-daman" }
                 )
@@ -1318,6 +1331,7 @@ internal fun SusunBatikSettingsCard(
                         uncheckedBorderColor = ClayCardLip
                     ),
                     modifier = Modifier
+                        .semantics { contentDescription = "Aktifkan permainan Kelereng" }
                         .testTag("toggle_kelereng_switch")
                         .semantics { contentDescription = "Main Kelereng" }
                 )
@@ -1362,6 +1376,7 @@ internal fun SusunBatikSettingsCard(
                         uncheckedBorderColor = ClayCardLip
                     ),
                     modifier = Modifier
+                        .semantics { contentDescription = "Aktifkan permainan Bola Bekel" }
                         .testTag("toggle_bola_bekel_switch")
                         .semantics { contentDescription = "Main Bola Bekel" }
                 )
@@ -1408,6 +1423,7 @@ internal fun SusunBatikSettingsCard(
                             uncheckedBorderColor = ClayCardLip
                         ),
                         modifier = Modifier
+                            .semantics { contentDescription = "Aktifkan Main Bebas tanpa tiket" }
                             .testTag("toggle_mini_game_free_play_switch")
                             .semantics { contentDescription = "Main Bebas (Tanpa Tiket)" }
                     )

@@ -7,6 +7,7 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.interaction.MutableInteractionSource
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -232,14 +233,14 @@ fun Juz30PuzzleHost(
         return
     }
 
-    Box(
+    BoxWithConstraints(
         modifier = modifier
             .fillMaxSize()
             .testTag("juz30_map_root")
     ) {
         val columns = when {
-            isWide && !phoneLandscape -> 3
-            phoneLandscape -> 2
+            maxWidth >= 960.dp && !phoneLandscape -> 3
+            maxWidth >= 580.dp -> 2
             else -> 1
         }
 

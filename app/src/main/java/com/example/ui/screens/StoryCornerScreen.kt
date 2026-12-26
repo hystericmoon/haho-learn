@@ -264,6 +264,7 @@ private fun StoryLibraryView(
                     lipColor = if (active) ClaySunnyLip else ClayCardLip,
                     textColor = ClayCocoa,
                     height = 48.dp,
+                    contentPadding = PaddingValues(horizontal = 16.dp, vertical = 8.dp),
                     modifier = Modifier.testTag("story_filter_$id")
                 )
             }
@@ -465,76 +466,157 @@ private fun StoryReaderView(
                 }
             }
         } else {
-            // Interactive animated scene
-            StorySceneCard(
-                theme = page.sceneTheme,
-                caption = page.caption,
-                props = page.props,
-                modifier = Modifier.widthIn(max = 680.dp)
-            )
-
-            // Story text card
-            ClayGlassCard(
-                fillColor = ClayGlassWhite,
-                lipColor = ClayCardLip,
-                cornerRadius = 24.dp,
-                lipHeight = 4.dp,
-                contentPadding = PaddingValues(20.dp),
+            androidx.compose.foundation.layout.BoxWithConstraints(
                 modifier = Modifier
-                    .widthIn(max = 680.dp)
+                    .widthIn(max = 960.dp)
                     .fillMaxWidth()
             ) {
-                Text(
-                    text = page.text,
-                    style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.SemiBold),
-                    color = ClayCocoa
-                )
-            }
-
-            // Page indicator dots
-            Row(
-                horizontalArrangement = Arrangement.spacedBy(8.dp),
-                verticalAlignment = Alignment.CenterVertically
-            ) {
-                story.pages.indices.forEach { idx ->
-                    val current = idx == pageIndex
-                    Box(
-                        modifier = Modifier
-                            .size(if (current) 12.dp else 8.dp)
-                            .clip(CircleShape)
-                            .background(if (current) ClayCocoa else ClayCardLip)
-                    )
+                val useSideBySide = maxWidth >= 600.dp
+                if (useSideBySide) {
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(16.dp),
+                        verticalAlignment = Alignment.Top
+                    ) {
+                        StorySceneCard(
+                            theme = page.sceneTheme,
+                            caption = page.caption,
+                            props = page.props,
+                            modifier = Modifier.weight(1f)
+                        )
+                        Column(
+                            modifier = Modifier.weight(1f),
+                            verticalArrangement = Arrangement.spacedBy(12.dp),
+                            horizontalAlignment = Alignment.CenterHorizontally
+                        ) {
+                            ClayGlassCard(
+                                fillColor = ClayGlassWhite,
+                                lipColor = ClayCardLip,
+                                cornerRadius = 24.dp,
+                                lipHeight = 4.dp,
+                                contentPadding = PaddingValues(18.dp),
+                                modifier = Modifier.fillMaxWidth()
+                            ) {
+                                Text(
+                                    text = page.text,
+                                    style = MaterialTheme.typography.bodyLarge.copy(fontWeight = FontWeight.SemiBold),
+                                    color = ClayCocoa
+                                )
+                            }
+                            Row(
+                                horizontalArrangement = Arrangement.spacedBy(8.dp),
+                                verticalAlignment = Alignment.CenterVertically
+                            ) {
+                                story.pages.indices.forEach { idx ->
+                                    val current = idx == pageIndex
+                                    Box(
+                                        modifier = Modifier
+                                            .size(if (current) 12.dp else 8.dp)
+                                            .clip(CircleShape)
+                                            .background(if (current) ClayCocoa else ClayCardLip)
+                                    )
+                                }
+                            }
+                            Row(
+                                modifier = Modifier.fillMaxWidth(),
+                                horizontalArrangement = Arrangement.spacedBy(10.dp)
+                            ) {
+                                ClayGlassButton(
+                                    text = "Sebelumnya",
+                                    onClick = onPrev,
+                                    enabled = pageIndex > 0,
+                                    fillColor = ClayGlassWhite,
+                                    lipColor = ClayCardLip,
+                                    textColor = ClayCocoa,
+                                    height = 50.dp,
+                                    modifier = Modifier.weight(1f)
+                                )
+                                ClayGlassButton(
+                                    text = if (pageIndex == story.pages.lastIndex) "Lihat Hikmah" else "Lanjut",
+                                    onClick = onNext,
+                                    fillColor = ClaySunnyYellow,
+                                    lipColor = ClaySunnyLip,
+                                    textColor = ClayCocoa,
+                                    height = 50.dp,
+                                    modifier = Modifier
+                                        .weight(1f)
+                                        .testTag("story_next_btn")
+                                )
+                            }
+                        }
+                    }
+                } else {
+                    Column(
+                        modifier = Modifier.fillMaxWidth(),
+                        verticalArrangement = Arrangement.spacedBy(12.dp),
+                        horizontalAlignment = Alignment.CenterHorizontally
+                    ) {
+                        StorySceneCard(
+                            theme = page.sceneTheme,
+                            caption = page.caption,
+                            props = page.props,
+                            modifier = Modifier.widthIn(max = 680.dp)
+                        )
+                        ClayGlassCard(
+                            fillColor = ClayGlassWhite,
+                            lipColor = ClayCardLip,
+                            cornerRadius = 24.dp,
+                            lipHeight = 4.dp,
+                            contentPadding = PaddingValues(20.dp),
+                            modifier = Modifier
+                                .widthIn(max = 680.dp)
+                                .fillMaxWidth()
+                        ) {
+                            Text(
+                                text = page.text,
+                                style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.SemiBold),
+                                color = ClayCocoa
+                            )
+                        }
+                        Row(
+                            horizontalArrangement = Arrangement.spacedBy(8.dp),
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            story.pages.indices.forEach { idx ->
+                                val current = idx == pageIndex
+                                Box(
+                                    modifier = Modifier
+                                        .size(if (current) 12.dp else 8.dp)
+                                        .clip(CircleShape)
+                                        .background(if (current) ClayCocoa else ClayCardLip)
+                                )
+                            }
+                        }
+                        Row(
+                            modifier = Modifier
+                                .widthIn(max = 680.dp)
+                                .fillMaxWidth(),
+                            horizontalArrangement = Arrangement.spacedBy(10.dp)
+                        ) {
+                            ClayGlassButton(
+                                text = "Sebelumnya",
+                                onClick = onPrev,
+                                enabled = pageIndex > 0,
+                                fillColor = ClayGlassWhite,
+                                lipColor = ClayCardLip,
+                                textColor = ClayCocoa,
+                                height = 52.dp,
+                                modifier = Modifier.weight(1f)
+                            )
+                            ClayGlassButton(
+                                text = if (pageIndex == story.pages.lastIndex) "Lihat Hikmah" else "Lanjut",
+                                onClick = onNext,
+                                fillColor = ClaySunnyYellow,
+                                lipColor = ClaySunnyLip,
+                                textColor = ClayCocoa,
+                                height = 52.dp,
+                                modifier = Modifier
+                                    .weight(1f)
+                                    .testTag("story_next_btn")
+                            )
+                        }
+                    }
                 }
-            }
-
-            // Navigation row
-            Row(
-                modifier = Modifier
-                    .widthIn(max = 680.dp)
-                    .fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(10.dp)
-            ) {
-                ClayGlassButton(
-                    text = "Sebelumnya",
-                    onClick = onPrev,
-                    enabled = pageIndex > 0,
-                    fillColor = ClayGlassWhite,
-                    lipColor = ClayCardLip,
-                    textColor = ClayCocoa,
-                    height = 52.dp,
-                    modifier = Modifier.weight(1f)
-                )
-                ClayGlassButton(
-                    text = if (pageIndex == story.pages.lastIndex) "Lihat Hikmah" else "Lanjut",
-                    onClick = onNext,
-                    fillColor = ClaySunnyYellow,
-                    lipColor = ClaySunnyLip,
-                    textColor = ClayCocoa,
-                    height = 52.dp,
-                    modifier = Modifier
-                        .weight(1f)
-                        .testTag("story_next_btn")
-                )
             }
         }
         Spacer(modifier = Modifier.height(12.dp))

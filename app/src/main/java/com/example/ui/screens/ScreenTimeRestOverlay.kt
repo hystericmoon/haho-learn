@@ -11,7 +11,9 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.PaddingValues
-import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.BoxWithConstraints
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.foundation.layout.WindowInsets
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -72,34 +74,39 @@ fun ScreenTimeRestOverlay(
         label = "glow_pulse"
     )
 
-    Box(
+    BoxWithConstraints(
         contentAlignment = Alignment.Center,
         modifier = modifier
             .fillMaxSize()
             .background(ClayCreamCanvas)
             .windowInsetsPadding(WindowInsets.safeDrawing)
-            .padding(20.dp)
+            .verticalScroll(rememberScrollState())
+            .padding(horizontal = 20.dp, vertical = 14.dp)
             .testTag("screen_time_rest_overlay")
     ) {
+        val compact = maxHeight < 460.dp
         ClayGlassCard(
             fillColor = ClayGlassWhite,
             lipColor = ClayCardLip,
             cornerRadius = 32.dp,
             lipHeight = 6.dp,
-            contentPadding = PaddingValues(horizontal = 24.dp, vertical = 28.dp),
+            contentPadding = PaddingValues(
+                horizontal = if (compact) 20.dp else 24.dp,
+                vertical = if (compact) 16.dp else 28.dp
+            ),
             modifier = Modifier
                 .widthIn(max = 460.dp)
                 .fillMaxWidth()
         ) {
             Column(
                 horizontalAlignment = Alignment.CenterHorizontally,
-                verticalArrangement = Arrangement.spacedBy(12.dp),
+                verticalArrangement = Arrangement.spacedBy(if (compact) 8.dp else 12.dp),
                 modifier = Modifier.fillMaxWidth()
             ) {
                 // Calm inanimate clay lantern + crescent + stars
                 Box(
                     contentAlignment = Alignment.Center,
-                    modifier = Modifier.size(132.dp)
+                    modifier = Modifier.size(if (compact) 96.dp else 132.dp)
                 ) {
                     Canvas(modifier = Modifier.fillMaxSize()) {
                         val cx = size.width / 2f
@@ -164,8 +171,6 @@ fun ScreenTimeRestOverlay(
                     color = InkMuted,
                     textAlign = TextAlign.Center
                 )
-
-                Spacer(modifier = Modifier.height(6.dp))
 
                 ClayGlassButton(
                     text = "Orang Tua (PIN)",

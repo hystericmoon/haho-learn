@@ -398,6 +398,7 @@ fun TracingScreen(
                             fillColor = ClayCreamCanvas,
                             lipColor = ClayCardLip,
                             textColor = InkMuted,
+                            maxLines = 2,
                             modifier = Modifier
                                 .align(Alignment.BottomCenter)
                                 .padding(if (phoneLandscape) 8.dp else 12.dp)

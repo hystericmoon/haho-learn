@@ -201,7 +201,10 @@ fun ScrapbookScreen(
                         lipColor = if (active) ClayCocoaLip else ClayCardLip,
                         textColor = if (active) SurfaceWhite else ClayCocoa,
                         height = 48.dp,
-                        modifier = Modifier.testTag("scrapbook_scene_${scene.id}")
+                        contentPadding = PaddingValues(horizontal = 16.dp, vertical = 8.dp),
+                        modifier = Modifier
+                            .widthIn(min = 68.dp)
+                            .testTag("scrapbook_scene_${scene.id}")
                     )
                 }
             }

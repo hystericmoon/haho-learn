@@ -611,6 +611,7 @@ private fun ToolTray(
                 ),
                 onClick = { onSelectBrush(widthDp) },
                 modifier = Modifier
+                    .widthIn(min = HahoTokens.TouchTargetMin)
                     .heightIn(min = HahoTokens.TouchTargetMin)
                     .semantics { contentDescription = "Kuas $label" }
             ) {

@@ -768,6 +768,7 @@ fun HahoAnswerOption(
         lipHeight = if (optionState == AnswerOptionState.DIMMED) 1.dp else 5.dp,
         contentPadding = contentPadding,
         onClick = if (locked) null else onClick,
+        contentAlignment = Alignment.CenterStart,
         modifier = modifier
             .fillMaxWidth()
             .then(
@@ -780,7 +781,7 @@ fun HahoAnswerOption(
             }
     ) {
         Row(
-            modifier = if (minHeight != Dp.Unspecified) Modifier.fillMaxHeight() else Modifier,
+            modifier = Modifier.fillMaxWidth(),
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(12.dp)
         ) {
