@@ -63,6 +63,12 @@ object StoryCatalog {
     fun parseJson(json: String): List<StoryItem> =
         runCatching { adapter.fromJson(json)?.stories.orEmpty() }.getOrDefault(emptyList())
 
+    /** Normalizes symbols like `ﷺ` into natural Indonesian speech for TTS/voice packs. */
+    fun spokenText(raw: String): String = raw
+        .replace("ﷺ", " shallallahu alaihi wasallam ")
+        .replace(Regex("\\s+"), " ")
+        .trim()
+
     fun loadStories(context: Context): List<StoryItem> {
         val packFile = File(context.filesDir, "content_packs/stories/kisah_teladan.json")
         if (packFile.exists() && packFile.canRead()) {

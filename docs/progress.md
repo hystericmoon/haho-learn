@@ -16,6 +16,13 @@ Read AGENTS.md, CLAUDE.md and docs/progress.md first, and follow all rules. Star
 ```
 
 ## History
+- 2026-12-26: Released **`v1.32 (build 35)`** + **`voice-pack` v15** (`voice-028.zip`, **`108` clips**, `4.42 MB`, `29,097 / 29,097` = **`100.00%`**, `28` packs) to **`main` (stable)** & `content-growth`: longer 8-page Kelas 5–6 stories in **Pojok Cerita**, 7 new Blender 3D matte clay WebPs (`94.5 KB`), wind/leaves/distant faceless camel silhouette animations, tap-prop interactions removed, and full story narration voices generated on Colab L4 (`0` failed, auto-stopped).
+- 2026-12-26: Upgraded **Pojok Cerita** and prepared **`voice-pack` v15** Colab L4 package on `content-growth` (uncommitted):
+  - Expanded all **12 stories** (`kisah_teladan.json`, `version: 2`) to **8 rich pages each** (`96` pages, `5–6 menit`, Kelas 5–6 depth) with `StoryCatalog.spokenText()` (`ﷺ` → `shallallahu alaihi wasallam`).
+  - Rendered **7 custom matte 3D clay WebP assets** locally in Blender 5.3 (`story_scene_*.webp` + `clay_story_corner.webp`, `94.5 KB` total, zero faces/humans/animals/text; image-generator returned HTTP 503).
+  - Rebuilt `StorySceneCanvas.kt` (removed tap-prop interactions & captions; added drifting wind ribbons, floating leaves, star/water shimmer, and a tiny distant faceless camel silhouette on desert scenes) and swapped `StoryCornerTile.kt` to `clay_story_corner.webp`.
+  - Audited `build/voice/texts.json` (`29,097` units) vs `voice-pack` v14: **108 missing clips**, all in Pojok Cerita (`96` pages + `12` hikmah, `id`). Created `scripts/voice/haho_v15_l4.ipynb`, `scripts/voice/run_higgs_v15_colab.py`, and `build/voice/haho_v15_inputs.zip` (`625.6 KB`).
+  - Verified: `verify_content.py` (0 warnings), `periksa_bahasa.py` (0 findings), `NewFeaturesUnitTest` + `NewFeaturesUiTest` + `VoiceTextDumpTest` PASS, `:app:assembleDebug` PASS.
 - 2026-12-26: Released **`v1.31 (build 34)`** to **`main` (stable)** & `content-growth` (superseding `v1.31-beta.33`): includes **Pojok Cerita** (12 interactive stories), **Mulai Ulang** reset across all 7 mini games, per-scene **Papan Stiker**, always-on **PAI**, **Batas Waktu Layar** rest screen, `DailyMixEngine`, modular pack onboarding/manager, tablet-landscape MCQ option A fix, and full Android + website UI/UX audit fixes (`manifest.json` & `manifest-beta.json` aligned at `34 / "1.31"`).
 - 2026-12-26: End-to-end **UI/UX audit & fixes** across Android (mobile vertical/horizontal, tablet vertical/horizontal) and website (mobile/tablet/desktop) on `content-growth` (uncommitted):
   - Fixed **Puzzle Juz 30** portrait tablet grid (`Juz30PuzzleScreen.kt`: 2 columns below `960dp` instead of cramped 3 columns on `600–800dp`).

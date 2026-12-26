@@ -1,51 +1,63 @@
 {
-  "version": 1,
+  "version": 2,
   "stories": [
     {
       "id": "sirah_al_amin",
       "title": "Al-Amin yang Jujur",
       "category": "sirah",
       "categoryLabel": "Sirah",
-      "readingMinutes": "2 menit",
+      "readingMinutes": "5–6 menit",
       "source": "Shahih Bukhari & Ar-Rahiq al-Makhtum",
-      "hikmah": "Orang yang jujur dan menjaga amanah selalu dipercaya dan disayangi banyak orang.",
+      "hikmah": "Kejujuran membangun kepercayaan yang jauh lebih berharga daripada harta. Anak yang menjaga amanah akan dihormati dan menenangkan hati banyak orang.",
       "accentKey": "sunny",
       "pages": [
         {
-          "text": "Sejak masih muda, Nabi Muhammad ﷺ sudah dikenal di Kota Makkah sebagai anak muda yang sangat jujur. Orang-orang memanggil beliau Al-Amin, artinya orang yang dapat dipercaya.",
+          "text": "Jauh sebelum diutus menjadi nabi, Kota Makkah dikenal sebagai pusat perdagangan yang ramai di lembah padang pasir. Kafilah dagang datang dari negeri Syam di utara dan Yaman di selatan, membawa rempah, kain tenun, dan barang berharga melintasi bukit batu.",
           "sceneTheme": "desert_night",
-          "caption": "Kota Makkah yang tenang di bawah cahaya bintang",
-          "props": [
-            { "id": "star", "label": "Bintang", "reaction": "Bintang-bintang berkelip terang di langit malam!", "kind": "star" },
-            { "id": "lantern", "label": "Lentera", "reaction": "Lentera menyala hangat seperti kejujuran!", "kind": "lantern" }
-          ]
+          "caption": "",
+          "props": []
         },
         {
-          "text": "Ketika warga Makkah menitipkan barang berharga atau pesan penting, mereka merasa tenang jika menitipkannya kepada beliau. Beliau selalu mengembalikannya dengan utuh.",
+          "text": "Di tengah masyarakat yang sering berselisih, tumbuh seorang pemuda dari kabilah Quraisy bernama Muhammad ﷺ. Sejak remaja, beliau menjaga kata-kata, tidak pernah berdusta, dan selalu menyelesaikan tugas dengan sungguh-sungguh hingga banyak orang segan sekaligus merasa nyaman di dekat beliau.",
           "sceneTheme": "madinah_courtyard",
-          "caption": "Halaman tenang tempat barang titipan dijaga baik-baik",
-          "props": [
-            { "id": "scroll", "label": "Gulungan", "reaction": "Pesan amanah tersimpan rapi!", "kind": "scroll" },
-            { "id": "palm", "label": "Kurma", "reaction": "Pohon kurma bergoyang sejuk tertiup angin.", "kind": "palm" }
-          ]
+          "caption": "",
+          "props": []
         },
         {
-          "text": "Beliau tidak pernah berbohong meski dalam hal kecil. Baik saat berdagang maupun saat berbicara dengan teman, kata-kata beliau selalu benar dan menenangkan.",
-          "sceneTheme": "lantern_study",
-          "caption": "Catatan dan lentera yang melambangkan kejujuran",
-          "props": [
-            { "id": "book", "label": "Kitab", "reaction": "Kebaikan selalu tercatat dengan indah!", "kind": "book" },
-            { "id": "lantern", "label": "Lentera", "reaction": "Cahaya jujur menerangi jalan yang baik.", "kind": "lantern" }
-          ]
-        },
-        {
-          "text": "Kita juga bisa meniru sifat Al-Amin setiap hari. Mulai dari berkata jujur kepada Ayah, Ibu, dan guru, sampai mengembalikan barang teman yang dipinjam.",
+          "text": "Warga Makkah kemudian memberi beliau gelar Al-Amin, yang artinya orang yang paling dapat dipercaya. Gelar itu tidak datang dari kekayaan atau pangkat, melainkan dari kebiasaan beliau menepati janji setiap hari, bahkan dalam urusan yang tampak kecil.",
           "sceneTheme": "warm_home",
-          "caption": "Rumah hangat yang penuh rasa percaya",
-          "props": [
-            { "id": "dates", "label": "Kurma", "reaction": "Berbagi rasa manis bersama keluarga di rumah!", "kind": "dates" },
-            { "id": "star", "label": "Bintang", "reaction": "Anak jujur seperti bintang yang terang!", "kind": "star" }
-          ]
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Banyak penduduk yang menitipkan uang, perhiasan, atau pesan penting kepada beliau saat bepergian jauh. Mereka tidak khawatir barangnya hilang atau berkurang, sebab beliau selalu mencatat dan menyimpan titipan itu dengan rapi sampai pemiliknya kembali.",
+          "sceneTheme": "lantern_study",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Suatu ketika, saat beliau berusia sekitar tiga puluh lima tahun, Ka'bah mengalami kerusakan akibat banjir besar. Kabilah-kabilah Quraisy bahu-membahu membangunnya kembali, tetapi mereka hampir bertengkar hebat saat tiba waktu meletakkan Hajar Aswad ke tempat semula.",
+          "sceneTheme": "madinah_courtyard",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Setiap pemimpin kabilah merasa paling berhak mengangkat batu mulia itu. Untuk mencegah pertumpahan darah, seorang sesepuh mengusulkan agar keputusan diserahkan kepada orang pertama yang memasuki pintu masjid. Ternyata, yang pertama masuk adalah Muhammad ﷺ.",
+          "sceneTheme": "desert_night",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Dengan tenang dan bijaksana, beliau membentangkan sehelai kain selendang, lalu meletakkan Hajar Aswad di tengahnya. Beliau meminta setiap perwakilan kabilah memegang ujung kain bersama-sama, lalu mengangkatnya hingga dekat tempatnya. Semua merasa dihormati dan perselisihan pun berakhir damai.",
+          "sceneTheme": "oasis_well",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Kisah Al-Amin mengajarkan kita dua hal penting: jujur dalam perkataan dan adil dalam sikap. Di sekolah maupun di rumah, kita bisa mulai dengan tidak mencontek, mengembalikan barang pinjaman tepat waktu, dan membantu teman berdamai ketika ada salah paham.",
+          "sceneTheme": "warm_home",
+          "caption": "",
+          "props": []
         }
       ]
     },
@@ -54,46 +66,58 @@
       "title": "Kasih Sayang pada Tetangga",
       "category": "sirah",
       "categoryLabel": "Sirah",
-      "readingMinutes": "2 menit",
+      "readingMinutes": "5–6 menit",
       "source": "Shahih Bukhari & Shahih Muslim",
-      "hikmah": "Menyayangi dan menghormati tetangga membuat lingkungan rumah menjadi rukun dan bahagia.",
+      "hikmah": "Tetangga adalah keluarga terdekat saat kita membutuhkan bantuan. Berbagi, menjaga suara, dan menyapa dengan ramah adalah ciri keimanan yang nyata.",
       "accentKey": "mint",
       "pages": [
         {
-          "text": "Nabi Muhammad ﷺ sangat menyayangi para tetangganya. Beliau berpesan agar kita selalu berbuat baik kepada siapa saja yang tinggal di dekat rumah kita.",
-          "sceneTheme": "warm_home",
-          "caption": "Suasana rumah yang hangat dan saling menyapa",
-          "props": [
-            { "id": "lantern", "label": "Lentera", "reaction": "Lampu rumah menyala ramah menyambut tetangga!", "kind": "lantern" },
-            { "id": "dates", "label": "Hidangan", "reaction": "Berbagi makanan sederhana membawa senyum!", "kind": "dates" }
-          ]
-        },
-        {
-          "text": "Beliau pernah berpesan, jika kita memasak sup di rumah, perbanyaklah kuahnya lalu bagikan sebagian kepada tetangga. Sederhana, tetapi penuh kasih sayang.",
-          "sceneTheme": "olive_garden",
-          "caption": "Kebun teduh tempat tetangga saling berbagi",
-          "props": [
-            { "id": "palm", "label": "Pohon", "reaction": "Daun hijau bergoyang sejuk di pagi hari.", "kind": "palm" },
-            { "id": "water", "label": "Air", "reaction": "Air sejuk mengalir menenangkan hati.", "kind": "water" }
-          ]
-        },
-        {
-          "text": "Menghormati tetangga juga berarti menjaga suara agar tidak mengganggu saat mereka beristirahat, serta menyapa dengan ramah saat bertemu di jalan.",
+          "text": "Di Kota Madinah, rumah-rumah para sahabat berdiri saling berdekatan di sekitar masjid dan kebun kurma. Jarak pintu yang tidak jauh membuat suara langkah, sapaan pagi, dan aroma masakan mudah terasa dari rumah sebelah.",
           "sceneTheme": "madinah_courtyard",
-          "caption": "Jalanan bersih dan damai di sekitar rumah",
-          "props": [
-            { "id": "scroll", "label": "Pesan", "reaction": "Salam ramah membuat hati jadi senang!", "kind": "scroll" },
-            { "id": "star", "label": "Bintang", "reaction": "Kebaikan kecil bersinar seperti bintang.", "kind": "star" }
-          ]
+          "caption": "",
+          "props": []
         },
         {
-          "text": "Yuk kita mulai hari ini dengan tersenyum, mengucapkan salam, atau berbagi kue kecil bersama tetangga di sebelah rumah!",
+          "text": "Nabi Muhammad ﷺ sangat menekankan adab bertetangga. Beliau menceritakan bahwa Malaikat Jibril begitu sering berwasiat kepada beliau agar berbuat baik kepada tetangga, sampai-sampai beliau mengira tetangga akan memperoleh hak waris seperti anggota keluarga.",
           "sceneTheme": "warm_home",
-          "caption": "Rumah yang tenang karena hidup rukun",
-          "props": [
-            { "id": "lantern", "label": "Lentera", "reaction": "Tetangga rukun membuat kampung terasa hangat!", "kind": "lantern" },
-            { "id": "book", "label": "Catatan", "reaction": "Satu kebaikan hari ini siap dicatat!", "kind": "book" }
-          ]
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Suatu hari, beliau memberikan pesan yang sangat praktis kepada seorang sahabat bernama Abu Dzar. Beliau bersabda bahwa apabila kita memasak kuah atau sup, hendaklah kita memperbanyak airnya lalu membagikan sebagian kepada tetangga di sekitar rumah.",
+          "sceneTheme": "olive_garden",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Pesan itu menunjukkan bahwa berbagi tidak harus menunggu menjadi orang kaya atau memasak hidangan mewah. Semangkuk sup sederhana atau beberapa butir kurma yang diberikan dengan tulus sudah mampu menghangatkan hati dan mempererat persaudaraan.",
+          "sceneTheme": "warm_home",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Beliau juga mengingatkan agar kita tidak hanya memberi makanan, tetapi juga menahan diri dari perbuatan yang menyakiti tetangga. Misalnya tidak berisik saat malam hari, tidak membuang sampah ke halaman orang lain, dan tidak menyebarkan rahasia keluarga tetangga.",
+          "sceneTheme": "desert_night",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Bahkan dalam hadis shahih, berbuat baik kepada tetangga disebut sebagai salah satu tanda keimanan kepada Allah dan hari akhir. Artinya, ibadah di masjid harus tampak pengaruhnya dalam akhlak sehari-hari di lingkungan tempat tinggal kita.",
+          "sceneTheme": "lantern_study",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Ketika ada tetangga yang sakit, sedang bepergian, atau menghadapi kesulitan, para sahabat terbiasa segera menengok dan menawarkan bantuan. Kebersamaan itulah yang membuat masyarakat Madinah terasa aman, tenang, dan saling menguatkan.",
+          "sceneTheme": "oasis_well",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Sebagai pelajar kelas lima atau enam, kamu pun bisa menjadi tetangga yang membanggakan. Sapa orang tua di sekitar rumah dengan sopan, kecilkan suara saat jam istirahat, dan bantu membersihkan jalan atau halaman rumah bersama keluarga.",
+          "sceneTheme": "olive_garden",
+          "caption": "",
+          "props": []
         }
       ]
     },
@@ -102,46 +126,58 @@
       "title": "Lembut pada Makhluk Hidup",
       "category": "sirah",
       "categoryLabel": "Sirah",
-      "readingMinutes": "2 menit",
+      "readingMinutes": "5–6 menit",
       "source": "Shahih Bukhari & Shahih Muslim",
-      "hikmah": "Menyayangi hewan, tumbuhan, dan air adalah wujud rasa syukur kepada Allah.",
+      "hikmah": "Kasih sayang dalam Islam mencakup seluruh alam: hewan, tumbuhan, dan sumber air. Merawat ciptaan Allah adalah bagian dari rasa syukur dan tanggung jawab kita.",
       "accentKey": "sky",
       "pages": [
         {
-          "text": "Suatu hari, Nabi Muhammad ﷺ berpesan kepada para sahabat agar selalu berlemah lembut kepada semua makhluk hidup, termasuk hewan dan tumbuhan di sekitar kita.",
-          "sceneTheme": "olive_garden",
-          "caption": "Taman hijau yang sejuk dan asri",
-          "props": [
-            { "id": "palm", "label": "Pohon", "reaction": "Ranting pohon melambai lembut ditiup angin.", "kind": "palm" },
-            { "id": "water", "label": "Embun", "reaction": "Tetesan air segar menyuburkan taman!", "kind": "water" }
-          ]
-        },
-        {
-          "text": "Beliau juga menceritakan kisah baik tentang seseorang yang memberi minum hewan yang kehausan di tengah padang pasir. Kebaikan itu sangat dicintai Allah.",
+          "text": "Hidup di daerah padang pasir membuat air bersih dan pepohonan teduh menjadi anugerah yang sangat berharga. Setiap sumur dan kebun kurma adalah sumber kehidupan bagi manusia, musafir, maupun hewan yang melintas.",
           "sceneTheme": "oasis_well",
-          "caption": "Sumur air jernih di tengah oase yang teduh",
-          "props": [
-            { "id": "water", "label": "Air Sumur", "reaction": "Air beriak jernih dan segar!", "kind": "water" },
-            { "id": "palm", "label": "Kurma", "reaction": "Bayangan pohon melindungi dari panas matahari.", "kind": "palm" }
-          ]
+          "caption": "",
+          "props": []
         },
         {
-          "text": "Bahkan saat berwudu di dekat sungai yang mengalir, kita tetap diajarkan untuk hemat air dan tidak membuangnya secara berlebihan.",
-          "sceneTheme": "madinah_courtyard",
-          "caption": "Tempat wudu yang bersih dan hemat air",
-          "props": [
-            { "id": "water", "label": "Wudu", "reaction": "Air bersih secukupnya saja, ya!", "kind": "water" },
-            { "id": "star", "label": "Bintang", "reaction": "Hemat air menjaga bumi tetap segar!", "kind": "star" }
-          ]
-        },
-        {
-          "text": "Mari kita rawat tanaman di rumah, tidak membuang sampah sembarangan, dan selalu memakai air secukupnya setiap hari.",
+          "text": "Nabi Muhammad ﷺ mengajarkan bahwa sikap lemah lembut dan kasih sayang tidak hanya ditujukan kepada manusia. Beliau mengingatkan para sahabat bahwa pada setiap makhluk hidup yang memiliki nyawa terdapat pahala jika kita berbuat baik kepadanya.",
           "sceneTheme": "olive_garden",
-          "caption": "Alam indah yang kita jaga bersama",
-          "props": [
-            { "id": "palm", "label": "Taman", "reaction": "Tanaman tumbuh sehat karena dirawat!", "kind": "palm" },
-            { "id": "dates", "label": "Buah", "reaction": "Pohon yang terawat memberi banyak manfaat.", "kind": "dates" }
-          ]
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Dalam sebuah riwayat shahih, beliau mengisahkan seorang musafir yang berjalan di bawah terik matahari hingga sangat kehausan. Ketika menemukan sebuah sumur, ia turun ke dalamnya, meminum air secukupnya, lalu naik kembali ke permukaan.",
+          "sceneTheme": "oasis_well",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Di dekat sumur itu, ia melihat seekor anjing yang menjulurkan lidah sambil menjilati tanah basah karena kehausan berat. Ia teringat betapa perihnya rasa haus yang baru saja ia rasakan, lalu memutuskan untuk menolong hewan tersebut.",
+          "sceneTheme": "desert_night",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Ia kembali turun ke dalam sumur, memenuhi sepatunya dengan air, lalu memegangnya erat dengan mulutnya saat memanjat naik. Setelah sampai di atas, ia memberi minum hewan itu hingga dahaganya hilang. Allah pun menghargai kebaikan tulus itu dan mengampuni dosa-dosanya.",
+          "sceneTheme": "oasis_well",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Selain hewan, beliau juga mengajarkan agar kita menjaga air dan menanam pohon. Bahkan ketika berwudu di dekat sungai yang mengalir deras, kita tetap dilarang membuang-buang air secara berlebihan.",
+          "sceneTheme": "olive_garden",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Beliau pernah bersabda bahwa siapa pun yang menanam pohon atau tanaman, lalu hasilnya dimakan oleh burung atau manusia lain, maka tanaman itu bernilai sedekah baginya. Kebaikan kecil terhadap alam terus mengalirkan manfaat.",
+          "sceneTheme": "madinah_courtyard",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Hari ini, kita dapat meneladani ajaran beliau dengan tindakan nyata: mematikan keran setelah dipakai, tidak menyakiti hewan di sekitar rumah, merawat tanaman di pot, dan menjaga kebersihan sungai serta taman sekolah.",
+          "sceneTheme": "warm_home",
+          "caption": "",
+          "props": []
         }
       ]
     },
@@ -150,46 +186,58 @@
       "title": "Membantu Pekerjaan di Rumah",
       "category": "sirah",
       "categoryLabel": "Sirah",
-      "readingMinutes": "2 menit",
+      "readingMinutes": "5–6 menit",
       "source": "Shahih Bukhari",
-      "hikmah": "Menjadi pemimpin atau orang hebat tetap rendah hati dan ringan tangan membantu di rumah.",
+      "hikmah": "Kerendahan hati dimulai dari dalam rumah. Pemimpin besar sekalipun tidak malu membantu pekerjaan sederhana untuk meringankan beban keluarga.",
       "accentKey": "peach",
       "pages": [
         {
-          "text": "Tahukah kamu apa yang dilakukan Nabi Muhammad ﷺ saat berada di rumah? Meski beliau seorang Nabi yang sangat sibuk, beliau tetap suka membantu pekerjaan rumah.",
+          "text": "Banyak orang membayangkan seorang pemimpin besar hanya sibuk di ruang pertemuan atau di hadapan ribuan orang. Namun kehidupan Nabi Muhammad ﷺ di dalam rumah justru penuh kesederhanaan dan kerja sama yang hangat.",
           "sceneTheme": "warm_home",
-          "caption": "Rumah sederhana yang bersih dan rapi",
-          "props": [
-            { "id": "lantern", "label": "Lentera", "reaction": "Rumah rapi terasa terang dan nyaman!", "kind": "lantern" },
-            { "id": "dates", "label": "Meja", "reaction": "Buah kurma tersusun rapi di atas meja.", "kind": "dates" }
-          ]
+          "caption": "",
+          "props": []
         },
         {
-          "text": "Beliau menjahit sendiri pakaiannya yang robek, memperbaiki sandalnya yang putus, dan membantu keluarganya menyiapkan keperluan sehari-hari tanpa mengeluh.",
-          "sceneTheme": "lantern_study",
-          "caption": "Sudut rumah yang rapi dan penuh ketekunan",
-          "props": [
-            { "id": "scroll", "label": "Rapi", "reaction": "Merapikan barang sendiri itu hebat!", "kind": "scroll" },
-            { "id": "book", "label": "Catatan", "reaction": "Setiap bantuan kecil sangat berarti.", "kind": "book" }
-          ]
-        },
-        {
-          "text": "Begitu suara azan terdengar, beliau segera berhenti dari pekerjaannya dan bergegas menuju masjid untuk salat tepat waktu.",
+          "text": "Rumah beliau di Madinah tidaklah megah. Dindingnya dari tanah liat dan atapnya dari pelepah kurma. Di rumah sederhana itulah beliau memimpin umat sekaligus menjadi suami dan ayah yang sangat ringan tangan.",
           "sceneTheme": "madinah_courtyard",
-          "caption": "Halaman masjid yang teduh saat waktu salat",
-          "props": [
-            { "id": "star", "label": "Cahaya", "reaction": "Salat tepat waktu membawa ketenangan!", "kind": "star" },
-            { "id": "palm", "label": "Kurma", "reaction": "Angin sepoi-sepoi menyambut waktu salat.", "kind": "palm" }
-          ]
+          "caption": "",
+          "props": []
         },
         {
-          "text": "Anak yang hebat juga mau merapikan mainan, membereskan tempat tidur, dan membantu Ayah atau Ibu di rumah dengan senang hati.",
+          "text": "Suatu ketika, seorang tabi'in bernama al-Aswad bertanya kepada Aisyah radhiyallahu 'anha tentang apa yang biasa dikerjakan Nabi ﷺ saat berada di rumah. Jawaban Aisyah sangat mengejutkan sekaligus mengagumkan.",
+          "sceneTheme": "lantern_study",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Aisyah menuturkan bahwa Nabi ﷺ selalu berada dalam pelayanan keluarganya. Beliau menjahit sendiri pakaiannya yang robek, memperbaiki sandalnya yang putus, dan membantu pekerjaan rumah tangga lainnya tanpa merasa gengsi.",
           "sceneTheme": "warm_home",
-          "caption": "Rumah penuh senyum karena saling membantu",
-          "props": [
-            { "id": "lantern", "label": "Lentera", "reaction": "Terima kasih sudah membantu di rumah!", "kind": "lantern" },
-            { "id": "star", "label": "Bintang", "reaction": "Satu bintang semangat untukmu!", "kind": "star" }
-          ]
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Beliau juga tidak pernah mencela makanan yang disajikan di rumah. Apabila beliau menyukainya, beliau memakannya dengan penuh rasa syukur. Apabila kurang berselera, beliau meninggalkannya dengan tenang tanpa berkata kasar.",
+          "sceneTheme": "olive_garden",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Namun begitu waktu salat tiba dan suara azan berkumandang, beliau segera menghentikan pekerjaan rumah dan bergegas menuju masjid. Inilah keseimbangan luar biasa antara tanggung jawab keluarga dan ketaatan kepada Allah.",
+          "sceneTheme": "madinah_courtyard",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Sikap seperti ini mengajarkan bahwa pekerjaan rumah bukanlah beban yang memalukan atau tugas satu orang saja. Menjaga kerapian rumah adalah bentuk kasih sayang dan rasa hormat kepada orang tua.",
+          "sceneTheme": "desert_night",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Sebelum bermain atau membuka buku pelajaran, cobalah biasakan satu tugas mandiri setiap hari: merapikan tempat tidur, mencuci piring sendiri, atau membantu melipat pakaian. Langkah kecil itu melatih tanggung jawab dan rendah hati.",
+          "sceneTheme": "warm_home",
+          "caption": "",
+          "props": []
         }
       ]
     },
@@ -198,46 +246,58 @@
       "title": "Abu Bakar yang Dermawan",
       "category": "sahabat",
       "categoryLabel": "Sahabat",
-      "readingMinutes": "2 menit",
+      "readingMinutes": "5–6 menit",
       "source": "Shahih Muslim & Siyar A'lam an-Nubala",
-      "hikmah": "Berbagi dengan tulus tanpa pamer membuat kebaikan kita semakin berkah.",
-      "accentKey": "butter",
+      "hikmah": "Harta yang paling berkah adalah harta yang dipakai untuk menolong sesama dan menegakkan kebaikan dengan niat ikhlas karena Allah.",
+      "accentKey": "sunny",
       "pages": [
         {
-          "text": "Abu Bakar ash-Shiddiq adalah sahabat terdekat Nabi Muhammad ﷺ. Beliau dikenal berhati lembut, sangat jujur, dan gemar berbagi kepada siapa saja yang membutuhkan.",
-          "sceneTheme": "desert_night",
-          "caption": "Malam tenang penuh ketulusan di Kota Madinah",
-          "props": [
-            { "id": "star", "label": "Bintang", "reaction": "Amal tulus bersinar terang di malam hari!", "kind": "star" },
-            { "id": "lantern", "label": "Lentera", "reaction": "Cahaya lembut menemani langkah kebaikan.", "kind": "lantern" }
-          ]
-        },
-        {
-          "text": "Suatu hari Nabi bertanya kepada para sahabat siapa saja yang telah melakukan kebaikan hari ini. Abu Bakar sudah berpuasa, menjenguk orang sakit, dan berbagi makanan.",
+          "text": "Abu Bakar ash-Shiddiq radhiyallahu 'anhu adalah sahabat terdekat Nabi Muhammad ﷺ sejak sebelum kenabian. Ia dikenal sebagai pedagang kain yang sukses, berakhlak lembut, dan memiliki hati yang sangat lapang dalam membantu orang lain.",
           "sceneTheme": "madinah_courtyard",
-          "caption": "Halaman yang penuh semangat berlomba berbuat baik",
-          "props": [
-            { "id": "dates", "label": "Kurma", "reaction": "Kurma segar dibagikan dengan senang hati!", "kind": "dates" },
-            { "id": "scroll", "label": "Amal", "reaction": "Banyak kebaikan kecil yang bisa kita lakukan!", "kind": "scroll" }
-          ]
+          "caption": "",
+          "props": []
         },
         {
-          "text": "Beliau sering menolong orang lain secara diam-diam tanpa berharap pujian. Bagi beliau, yang paling penting adalah Allah senang melihat kebaikan itu.",
+          "text": "Saat masa awal dakwah di Makkah, banyak kaum lemah dan budak yang mengalami kesulitan berat. Abu Bakar tidak tinggal diam. Ia rela menggunakan harta pribadinya untuk membebaskan mereka agar dapat hidup merdeka dan beribadah dengan tenang.",
+          "sceneTheme": "desert_night",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Salah seorang yang ia bebaskan dengan biaya besar adalah Bilal bin Rabah, seorang sahabat bersuara merdu yang kelak menjadi muazin pertama dalam Islam. Semua pengorbanan itu dilakukan semata-mata mengharap rida Allah.",
+          "sceneTheme": "oasis_well",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Ketika Nabi ﷺ mengajak para sahabat bersedekah pada sebuah kesempatan penting, Umar bin Khattab radhiyallahu 'anhu bertekad menyumbang setengah dari seluruh hartanya. Umar berharap kali ini ia dapat mengungguli kebaikan Abu Bakar.",
+          "sceneTheme": "lantern_study",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Tidak lama kemudian, Abu Bakar datang membawa seluruh harta yang ia miliki untuk disedekahkan. Nabi ﷺ bertanya kepadanya, apa yang masih ia sisakan untuk keluarganya di rumah.",
           "sceneTheme": "warm_home",
-          "caption": "Bantuan diam-diam yang membawa kehangatan",
-          "props": [
-            { "id": "lantern", "label": "Lentera", "reaction": "Berbagi tulus terasa sangat damai!", "kind": "lantern" },
-            { "id": "water", "label": "Air", "reaction": "Kebaikan menyejukkan seperti air jernih.", "kind": "water" }
-          ]
+          "caption": "",
+          "props": []
         },
         {
-          "text": "Kita juga bisa berlomba dalam kebaikan hari ini: berbagi pensil, menyisihkan uang jajan, atau membantu teman yang sedang kesulitan.",
+          "text": "Dengan penuh keyakinan dan ketenangan hati, Abu Bakar menjawab bahwa ia meninggalkan Allah dan Rasul-Nya bagi keluarganya. Mendengar itu, Umar mengakui bahwa ia memang tidak akan pernah mampu menandingi ketulusan Abu Bakar.",
+          "sceneTheme": "desert_night",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Dalam sebuah pagi, Nabi ﷺ juga bertanya siapa yang berpuasa, mengantar jenazah, memberi makan orang miskin, dan menjenguk orang sakit hari itu. Ternyata semua kebaikan itu sudah dikerjakan oleh Abu Bakar dalam satu hari yang sama.",
           "sceneTheme": "olive_garden",
-          "caption": "Kebaikan tumbuh subur seperti pohon rindang",
-          "props": [
-            { "id": "palm", "label": "Pohon", "reaction": "Kebaikan yang ditanam akan berbuah indah!", "kind": "palm" },
-            { "id": "book", "label": "Catatan", "reaction": "Yuk tulis satu kebaikan yang mau kamu lakukan!", "kind": "book" }
-          ]
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Kita belajar bahwa kedermawanan bukan soal seberapa besar jumlah uang kita, melainkan seberapa siap hati kita berbagi. Menyisihkan sebagian uang jajan, meminjamkan alat tulis, atau meluangkan waktu untuk teman adalah cara meneladani Abu Bakar.",
+          "sceneTheme": "warm_home",
+          "caption": "",
+          "props": []
         }
       ]
     },
@@ -246,46 +306,58 @@
       "title": "Anas bin Malik yang Amanah",
       "category": "sahabat",
       "categoryLabel": "Sahabat",
-      "readingMinutes": "2 menit",
+      "readingMinutes": "5–6 menit",
       "source": "Shahih Bukhari & Shahih Muslim",
-      "hikmah": "Menjaga rahasia dan amanah adalah tanda anak yang cerdas dan dapat dipercaya.",
+      "hikmah": "Menjaga rahasia dan amanah adalah tanda kedewasaan. Anak yang dapat memegang janji akan dipercaya sejak usia muda.",
       "accentKey": "lavender",
       "pages": [
         {
-          "text": "Anas bin Malik adalah sahabat yang mulai membantu Nabi Muhammad ﷺ sejak ia masih kecil. Ia selalu ceria, sopan, dan rajin menjalankan tugasnya.",
+          "text": "Ketika Nabi Muhammad ﷺ baru tiba di Madinah, seorang ibu yang sangat bijaksana bernama Ummu Sulaim membawa putranya yang masih berusia sekitar sepuluh tahun. Nama anak itu adalah Anas bin Malik radhiyallahu 'anhu.",
           "sceneTheme": "madinah_courtyard",
-          "caption": "Pagi cerah di halaman rumah Nabi di Madinah",
-          "props": [
-            { "id": "palm", "label": "Kurma", "reaction": "Pohon kurma menyapa pagi yang cerah!", "kind": "palm" },
-            { "id": "lantern", "label": "Lentera", "reaction": "Semangat membantu setiap pagi!", "kind": "lantern" }
-          ]
+          "caption": "",
+          "props": []
         },
         {
-          "text": "Suatu hari, Nabi menitipkan sebuah rahasia kepada Anas kecil. Ketika ibunya bertanya mengapa Anas pulang agak terlambat, Anas menjawab bahwa ia sedang menjalankan rahasia Nabi.",
+          "text": "Ummu Sulaim memohon agar Nabi ﷺ menerima Anas sebagai pembantu kecil yang dapat belajar langsung adab dan ilmu dari beliau. Selama sepuluh tahun penuh, Anas tinggal dekat dengan Nabi ﷺ dan menyaksikan akhlak beliau dari dekat.",
           "sceneTheme": "warm_home",
-          "caption": "Rumah tempat Anas belajar menjaga amanah",
-          "props": [
-            { "id": "scroll", "label": "Rahasia", "reaction": "Amanah rahasia disimpan baik-baik!", "kind": "scroll" },
-            { "id": "dates", "label": "Kurma", "reaction": "Ibu Anas bangga punya anak yang amanah!", "kind": "dates" }
-          ]
+          "caption": "",
+          "props": []
         },
         {
-          "text": "Ibunda Anas pun tersenyum bangga dan menasihati putranya untuk selalu menjaga rahasia tersebut dengan baik tanpa menceritakannya kepada siapa pun.",
+          "text": "Anas mengenang dengan haru betapa lembutnya Nabi ﷺ memperlakukan anak-anak. Selama sepuluh tahun itu, beliau tidak pernah membentak Anas atau menyalahkan dengan kalimat kasar ketika sebuah pekerjaan belum sempurna.",
+          "sceneTheme": "olive_garden",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Suatu hari, Nabi ﷺ mengutus Anas membawa sebuah pesan rahasia untuk urusan penting. Karena masih kecil, di perjalanan Anas sempat berhenti sebentar memperhatikan anak-anak sebayanya yang sedang bermain di dekat jalan.",
+          "sceneTheme": "madinah_courtyard",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Tiba-tiba Nabi ﷺ datang dari belakang dan memegang bahu Anas dengan penuh kasih sambil tersenyum. Tanpa marah sedikit pun, beliau hanya bertanya dengan lembut apakah Anas sudah pergi ke tempat yang beliau pesan.",
+          "sceneTheme": "olive_garden",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Anas segera melaksanakan tugas itu dengan bersemangat, lalu pulang agak terlambat ke rumah. Saat ibunya bertanya mengapa ia pulang terlambat, Anas menjawab bahwa ia baru saja menjalankan keperluan rahasia dari Nabi ﷺ.",
+          "sceneTheme": "warm_home",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Ibunya bertanya lagi apa rahasia tersebut, tetapi Anas menolak menceritakannya kepada siapa pun. Ibunya tidak marah, melainkan justru bangga lalu berpesan agar Anas selalu menjaga rahasia Nabi ﷺ dan tidak membocorkannya.",
           "sceneTheme": "lantern_study",
-          "caption": "Nasihat ibu yang lembut dan bijaksana",
-          "props": [
-            { "id": "book", "label": "Nasihat", "reaction": "Mendengarkan nasihat ibu membuat kita bijak!", "kind": "book" },
-            { "id": "star", "label": "Bintang", "reaction": "Anak amanah selalu dipercaya!", "kind": "star" }
-          ]
+          "caption": "",
+          "props": []
         },
         {
-          "text": "Kalau teman atau orang tua menitipkan pesan baik, yuk kita sampaikan dengan benar dan jaga amanah itu sebaik mungkin.",
+          "text": "Kisah Anas mengajarkan dua teladan besar: kelembutan kepada yang lebih muda dan keteguhan menjaga amanah. Jika teman atau orang tua memercayakan pesan atau rahasia baik kepadamu, jagalah dengan setia dan penuh tanggung jawab.",
           "sceneTheme": "desert_night",
-          "caption": "Langit tenang menemani anak yang jujur",
-          "props": [
-            { "id": "star", "label": "Bintang", "reaction": "Kejujuran membuat hati tenang!", "kind": "star" },
-            { "id": "lantern", "label": "Lentera", "reaction": "Jadilah teman yang bisa dipercaya!", "kind": "lantern" }
-          ]
+          "caption": "",
+          "props": []
         }
       ]
     },
@@ -294,46 +366,58 @@
       "title": "Ibnu Abbas yang Rajin Bertanya",
       "category": "sahabat",
       "categoryLabel": "Sahabat",
-      "readingMinutes": "2 menit",
+      "readingMinutes": "5–6 menit",
       "source": "Shahih Bukhari & Shuwar min Hayatis Shahabah",
-      "hikmah": "Rasa ingin tahu, kesabaran, dan doa membuat kita mudah memahami ilmu yang bermanfaat.",
-      "accentKey": "sky",
+      "hikmah": "Ilmu besar diraih dengan rasa ingin tahu, kerendahan hati kepada guru, dan kesabaran dalam mencatat serta mempelajari pelajaran.",
+      "accentKey": "mint",
       "pages": [
         {
-          "text": "Ibnu Abbas adalah sepupu Nabi yang masih sangat muda, tetapi semangat belajarnya luar biasa besar. Ia tidak malu bertanya tentang hal-hal yang belum ia pahami.",
+          "text": "Abdullah bin Abbas radhiyallahu 'anhuma adalah sepupu Nabi Muhammad ﷺ yang dikenal memiliki rasa ingin tahu yang luar biasa. Sejak masih belia, ia sangat senang duduk mendengarkan nasihat, ayat Al-Qur'an, dan kisah kebaikan.",
           "sceneTheme": "lantern_study",
-          "caption": "Meja belajar penuh gulungan dan cahaya ilmu",
-          "props": [
-            { "id": "book", "label": "Kitab", "reaction": "Ilmu membuka banyak jendela dunia!", "kind": "book" },
-            { "id": "lantern", "label": "Lentera", "reaction": "Belajar dengan semangat terasa menyenangkan!", "kind": "lantern" }
-          ]
+          "caption": "",
+          "props": []
         },
         {
-          "text": "Saat belajar kepada para sahabat senior, Ibnu Abbas dengan sabar duduk menunggu di depan pintu agar tidak mengganggu waktu istirahat gurunya.",
+          "text": "Suatu ketika, Nabi ﷺ memeluk Ibnu Abbas yang masih muda dan mendoakan agar Allah menganugerahkan kepadanya pemahaman yang mendalam tentang agama serta ilmu tafsir Al-Qur'an. Doa itu kelak menjadi kenyataan yang indah.",
+          "sceneTheme": "warm_home",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Setelah Nabi ﷺ wafat, Ibnu Abbas menyadari bahwa banyak sahabat senior yang menyimpan ilmu berharga. Ia mengajak seorang temannya untuk berkeliling belajar dan mencatat hadis langsung dari para sahabat tersebut.",
           "sceneTheme": "madinah_courtyard",
-          "caption": "Adab sabar seorang murid kepada gurunya",
-          "props": [
-            { "id": "palm", "label": "Kurma", "reaction": "Menunggu dengan sabar dan penuh hormat!", "kind": "palm" },
-            { "id": "scroll", "label": "Catatan", "reaction": "Pena siap mencatat setiap pelajaran!", "kind": "scroll" }
-          ]
+          "caption": "",
+          "props": []
         },
         {
-          "text": "Karena ketekunan dan adabnya yang baik, Allah memberinya pemahaman yang luas terhadap Al-Qur'an dan banyak ilmu bermanfaat lainnya.",
+          "text": "Temannya sempat ragu karena para sahabat sudah sibuk dan ilmu mereka terasa masih jauh. Namun Ibnu Abbas tidak menyerah. Ia memilih tetap tekun mendatangi pintu-pintu rumah para guru dengan penuh adab.",
+          "sceneTheme": "desert_night",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Sering kali Ibnu Abbas tiba ketika guru sedang beristirahat siang. Alih-alih mengetuk pintu dengan tidak sabar dan mengganggu, ia memilih duduk bersila di depan pintu beralaskan selendangnya meski angin gurun menerpa wajahnya.",
+          "sceneTheme": "oasis_well",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Ketika sang guru keluar dan melihat Ibnu Abbas yang adalah sepupu Nabi ﷺ menunggu dengan sabar, guru itu merasa terharu. Namun Ibnu Abbas dengan rendah hati berkata bahwa dialah yang membutuhkan ilmu, sehingga dialah yang harus datang dan menunggu.",
           "sceneTheme": "olive_garden",
-          "caption": "Ilmu bermanfaat yang terus tumbuh",
-          "props": [
-            { "id": "star", "label": "Bintang", "reaction": "Doa dan usaha membawa keberkahan ilmu!", "kind": "star" },
-            { "id": "water", "label": "Air", "reaction": "Ilmu seperti air yang menyegarkan pikiran.", "kind": "water" }
-          ]
+          "caption": "",
+          "props": []
         },
         {
-          "text": "Jangan takut bertanya saat belum mengerti di sekolah atau saat mengaji. Dengan sabar dan rajin membaca, kamu pasti bisa memahaminya!",
+          "text": "Berkat ketekunan dan adabnya yang tinggi, bertahun-tahun kemudian Ibnu Abbas tumbuh menjadi ulama besar tempat para sahabat lain bertanya. Ia dijuluki Turjumanul Qur'an, yang berarti penafsir utama Al-Qur'an.",
           "sceneTheme": "lantern_study",
-          "caption": "Semangat belajar setiap hari!",
-          "props": [
-            { "id": "book", "label": "Buku", "reaction": "Ayo lanjut membaca satu halaman lagi!", "kind": "book" },
-            { "id": "lantern", "label": "Lentera", "reaction": "Ilmu adalah cahaya yang tak pernah padam.", "kind": "lantern" }
-          ]
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Pelajaran penting bagi kita di kelas lima dan enam adalah jangan malu bertanya saat belum paham, catat poin pelajaran dengan rapi, dan hormati guru yang sabar membimbing kita setiap hari.",
+          "sceneTheme": "warm_home",
+          "caption": "",
+          "props": []
         }
       ]
     },
@@ -342,46 +426,58 @@
       "title": "Utsman dan Sumur Raumah",
       "category": "sahabat",
       "categoryLabel": "Sahabat",
-      "readingMinutes": "2 menit",
+      "readingMinutes": "5–6 menit",
       "source": "Shahih Bukhari (Kitab al-Musaqah)",
-      "hikmah": "Berbagi sesuatu yang bermanfaat untuk banyak orang membawa pahala yang terus mengalir.",
-      "accentKey": "mint",
+      "hikmah": "Wakaf dan kepedulian sosial adalah amal jariyah yang manfaatnya terus mengalir jauh melampaui usia kita sendiri.",
+      "accentKey": "sky",
       "pages": [
         {
-          "text": "Ketika penduduk Madinah membutuhkan air bersih, hanya ada satu sumur yang airnya jernih bernama Sumur Raumah. Airnya sangat dibutuhkan oleh semua warga.",
+          "text": "Pada awal masa hijrah ke Kota Madinah, kaum Muslimin menghadapi kesulitan besar untuk mendapatkan air minum yang segar. Sebagian besar air di sekitar kota terasa agak payau dan tidak sebanding dengan jernihnya air dari satu sumber utama.",
           "sceneTheme": "oasis_well",
-          "caption": "Sumur Raumah yang airnya jernih di Madinah",
-          "props": [
-            { "id": "water", "label": "Sumur", "reaction": "Air jernih berkilau di dalam sumur!", "kind": "water" },
-            { "id": "palm", "label": "Kurma", "reaction": "Pohon kurma tumbuh subur di dekat air.", "kind": "palm" }
-          ]
+          "caption": "",
+          "props": []
         },
         {
-          "text": "Mendengar ajakan kebaikan dari Nabi Muhammad ﷺ, Utsman bin Affan segera membeli Sumur Raumah dengan hartanya sendiri agar warga bisa mengambil air dengan bebas.",
+          "text": "Satu-satunya sumur berair tawar dan segar kala itu adalah Sumur Raumah. Sayangnya, pemilik sumur menjual airnya dengan harga tinggi sehingga banyak keluarga sederhana dan musafir kesulitan membelinya setiap hari.",
+          "sceneTheme": "desert_night",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Melihat penderitaan warga, Nabi Muhammad ﷺ mengumumkan sebuah tawaran mulia: barang siapa yang membeli Sumur Raumah lalu menjadikannya fasilitas umum bagi kaum Muslimin, maka baginya balasan terbaik di surga.",
           "sceneTheme": "madinah_courtyard",
-          "caption": "Warga Madinah gembira mendapat air bersih",
-          "props": [
-            { "id": "water", "label": "Air", "reaction": "Semua orang boleh minum dengan gembira!", "kind": "water" },
-            { "id": "star", "label": "Bintang", "reaction": "Kebaikan Utsman dikenang sepanjang zaman!", "kind": "star" }
-          ]
+          "caption": "",
+          "props": []
         },
         {
-          "text": "Sejak hari itu, siapa pun — kaya maupun sederhana — boleh mengambil air segar dari Sumur Raumah tanpa harus membayar.",
+          "text": "Sahabat yang dermawan, Utsman bin Affan radhiyallahu 'anhu, segera mendatangi pemilik sumur. Awalnya pemiliknya menolak menjual seluruh sumur. Dengan cerdik, Utsman menawar untuk membeli setengah haknya secara bergantian hari.",
           "sceneTheme": "oasis_well",
-          "caption": "Oase teduh yang memberi manfaat bagi semua",
-          "props": [
-            { "id": "dates", "label": "Kurma", "reaction": "Kebun di sekitar sumur pun ikut subur!", "kind": "dates" },
-            { "id": "water", "label": "Riak", "reaction": "Tetesan kebaikan terus mengalir jauh!", "kind": "water" }
-          ]
+          "caption": "",
+          "props": []
         },
         {
-          "text": "Setiap kali kita berbagi barang yang bermanfaat, seperti buku cerita atau air minum, kebaikan itu akan selalu membuat orang lain tersenyum.",
+          "text": "Kesepakatan pun tercapai: satu hari milik Utsman, dan hari berikutnya milik pemilik lama. Pada hari bagian Utsman, ia mengumumkan bahwa semua warga bebas mengambil air sebanyak yang mereka perlukan tanpa membayar sepeser pun.",
           "sceneTheme": "olive_garden",
-          "caption": "Kebun kebaikan yang terus memberi manfaat",
-          "props": [
-            { "id": "palm", "label": "Pohon", "reaction": "Manfaat yang dibagi terus tumbuh!", "kind": "palm" },
-            { "id": "lantern", "label": "Lentera", "reaction": "Indahnya berbagi untuk semua orang!", "kind": "lantern" }
-          ]
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Akibatnya, warga datang berbondong-bondong mengambil persediaan air untuk dua hari pada hari milik Utsman. Pada hari berikutnya, hampir tidak ada yang membeli air dari pemilik lama hingga akhirnya ia menawarkan menjual sisa setengah sumurnya kepada Utsman.",
+          "sceneTheme": "oasis_well",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Utsman membeli seluruh sumur itu lalu mewakafkannya untuk kepentingan umum. Menariknya, di sekitar sumur itu tumbuh kebun kurma subur yang dikelola sebagai wakaf dan manfaatnya terus dirasakan masyarakat hingga ratusan tahun kemudian.",
+          "sceneTheme": "olive_garden",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Kisah Sumur Raumah membuktikan bahwa kecerdasan dan kedermawanan yang digabungkan dapat memecahkan masalah banyak orang. Kita bisa mulai dari berbagi buku, menyumbangkan mainan layak pakai, atau membantu menyediakan air minum saat kegiatan sekolah.",
+          "sceneTheme": "warm_home",
+          "caption": "",
+          "props": []
         }
       ]
     },
@@ -390,46 +486,58 @@
       "title": "Imam Bukhari yang Cinta Ilmu",
       "category": "ulama",
       "categoryLabel": "Ulama",
-      "readingMinutes": "2 menit",
+      "readingMinutes": "5–6 menit",
       "source": "Siyar A'lam an-Nubala (Adz-Dzahabi)",
-      "hikmah": "Ketekunan mencatat dan menjaga adab membuat kita bisa mengumpulkan banyak ilmu yang benar.",
-      "accentKey": "sunny",
+      "hikmah": "Ketelitian, kejujuran, dan ketekunan bertahun-tahun melahirkan karya besar yang memberi manfaat sepanjang zaman.",
+      "accentKey": "lavender",
       "pages": [
         {
-          "text": "Imam Bukhari adalah seorang ulama besar yang sangat mencintai hadis Nabi. Sejak masih kecil, beliau rajin menyimak pelajaran dan menghafal dengan sangat teliti.",
+          "text": "Di Kota Bukhara yang berudara sejuk di Asia Tengah, lahirlah seorang anak laki-laki bernama Muhammad bin Ismail. Di kemudian hari, seluruh dunia Islam mengenalnya sebagai Imam Bukhari, ulama hadis yang sangat teliti.",
           "sceneTheme": "lantern_study",
-          "caption": "Lentera belajar Imam Bukhari yang penuh ketekunan",
-          "props": [
-            { "id": "book", "label": "Kitab", "reaction": "Ribuan hadis ditulis dengan rapi dan teliti!", "kind": "book" },
-            { "id": "lantern", "label": "Lentera", "reaction": "Semangat belajar tak pernah padam!", "kind": "lantern" }
-          ]
+          "caption": "",
+          "props": []
         },
         {
-          "text": "Suatu malam saat sedang tidur, beliau teringat satu pelajaran penting. Beliau menyalakan lentera, mencatatnya di kertas, lalu memadamkannya lagi agar tetap hemat.",
-          "sceneTheme": "desert_night",
-          "caption": "Malam tenang saat ilmu dicatat dengan penuh hati-hati",
-          "props": [
-            { "id": "star", "label": "Bintang", "reaction": "Ide baik cepat dicatat agar tidak lupa!", "kind": "star" },
-            { "id": "scroll", "label": "Catatan", "reaction": "Satu baris catatan yang sangat berharga!", "kind": "scroll" }
-          ]
-        },
-        {
-          "text": "Beliau selalu memastikan setiap berita atau hadis yang beliau tulis benar-benar berasal dari sumber yang jujur dan terpercaya.",
-          "sceneTheme": "lantern_study",
-          "caption": "Ketelitian menjaga kebenaran ilmu",
-          "props": [
-            { "id": "book", "label": "Arsip", "reaction": "Ilmu yang benar harus dicek dengan teliti!", "kind": "book" },
-            { "id": "lantern", "label": "Cahaya", "reaction": "Kebenaran bersinar jelas dan jernih.", "kind": "lantern" }
-          ]
-        },
-        {
-          "text": "Yuk kita tiru kebiasaan baik Imam Bukhari: rajin mencatat pelajaran di buku dan selalu memeriksa kembali informasi sebelum menceritakannya kepada teman.",
+          "text": "Ayahnya wafat ketika ia masih kecil, sehingga ia dibesarkan dengan penuh kasih oleh ibunda yang salehah dan mencintai ilmu. Sejak usia sangat muda, ia sudah tekun menghafal dan mendengarkan pelajaran para guru di kotanya.",
           "sceneTheme": "warm_home",
-          "caption": "Meja belajar yang rapi di rumah",
-          "props": [
-            { "id": "scroll", "label": "Buku", "reaction": "Buku catatanmu jadi teman belajar terbaik!", "kind": "scroll" },
-            { "id": "star", "label": "Bintang", "reaction": "Hebat! Semangat menjadi pencari ilmu!", "kind": "star" }
-          ]
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Ketika menginjak usia enam belas tahun, ia menempuh perjalanan panjang bersama ibunda dan kakaknya menuju Makkah. Seusai ibadah haji, ia memohon izin untuk tinggal lebih lama demi belajar dari para ulama di Makkah dan Madinah.",
+          "sceneTheme": "desert_night",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Rasa hausnya akan ilmu membuatnya melakukan rihlah atau perjalanan belajar ke berbagai kota besar: Basrah, Kufah, Baghdad, Mesir, hingga Damaskus. Semua ia tempuh tanpa pesawat atau mobil, melainkan menunggang hewan dan berjalan kaki.",
+          "sceneTheme": "oasis_well",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Imam Bukhari tidak pernah asal menyalin cerita yang ia dengar. Setiap kali menerima satu hadis, ia memeriksa dengan sangat cermat siapa yang menyampaikannya, apakah orang itu jujur, kuat hafalannya, dan benar-benar bertemu dengan gurunya.",
+          "sceneTheme": "lantern_study",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Sering kali pada malam hari ia menyalakan lentera berulang kali hingga belasan kali hanya untuk mencatat gagasan atau memeriksa ulang rangkaian perawi sebelum ia lupa. Ketelitian itulah yang membuat catatannya sangat tepercaya.",
+          "sceneTheme": "desert_night",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Setelah bekerja keras selama sekitar enam belas tahun, selesailah kitabnya yang terkenal bernama Shahih Bukhari. Kitab itu hingga kini menjadi salah satu rujukan utama umat Islam di seluruh penjuru dunia.",
+          "sceneTheme": "madinah_courtyard",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Sebagai pelajar masa kini, kamu bisa mencontoh semangat Imam Bukhari: periksa ulang jawaban sebelum mengumpulkan tugas, jangan mudah percaya kabar yang belum jelas sumbernya, dan tekuni satu kebiasaan belajar sedikit demi sedikit setiap hari.",
+          "sceneTheme": "warm_home",
+          "caption": "",
+          "props": []
         }
       ]
     },
@@ -438,46 +546,58 @@
       "title": "Imam Syafi'i dan Restu Ibunda",
       "category": "ulama",
       "categoryLabel": "Ulama",
-      "readingMinutes": "2 menit",
+      "readingMinutes": "5–6 menit",
       "source": "Siyar A'lam an-Nubala & Shifatush Shafwah",
-      "hikmah": "Menghormati ibu dan guru adalah kunci keberkahan dalam menuntut ilmu.",
+      "hikmah": "Restu dan doa ibu adalah bekal terbesar dalam menuntut ilmu. Keterbatasan alat belajar tidak akan menghalangi anak yang bertekad kuat.",
       "accentKey": "peach",
       "pages": [
         {
-          "text": "Imam Syafi'i dibesarkan oleh ibundanya yang sangat bijaksana dan mencintai ilmu. Sejak kecil, beliau belajar membaca dan menulis dengan penuh semangat.",
+          "text": "Muhammad bin Idris asy-Syafi'i lahir di kota Gaza dan tumbuh sebagai anak yatim bersama ibunya yang sangat cerdas serta taat beribadah. Karena kehidupan mereka sederhana, ibundanya membesarkannya dengan penuh perjuangan.",
           "sceneTheme": "warm_home",
-          "caption": "Rumah sederhana yang hangat dengan doa ibu",
-          "props": [
-            { "id": "lantern", "label": "Lentera", "reaction": "Doa ibu seperti lentera yang menerangi jalan!", "kind": "lantern" },
-            { "id": "book", "label": "Buku", "reaction": "Belajar sejak kecil membuat ilmu melekat kuat!", "kind": "book" }
-          ]
+          "caption": "",
+          "props": []
         },
         {
-          "text": "Meski belum mampu membeli banyak kertas, Imam Syafi'i tidak pernah menyerah. Beliau mencatat pelajaran dengan rapi dan mengulanginya berkali-kali hingga paham.",
-          "sceneTheme": "lantern_study",
-          "caption": "Catatan sederhana yang penuh kesungguhan",
-          "props": [
-            { "id": "scroll", "label": "Catatan", "reaction": "Kesungguhan mengalahkan segala kesulitan!", "kind": "scroll" },
-            { "id": "star", "label": "Bintang", "reaction": "Terus semangat meski perlengkapan sederhana!", "kind": "star" }
-          ]
-        },
-        {
-          "text": "Beliau sangat menghormati gurunya. Saat membuka halaman kitab di dekat gurunya, beliau membaliknya pelan-pelan agar suaranya tidak mengganggu.",
+          "text": "Agar putranya mendapatkan lingkungan terbaik untuk belajar agama dan bahasa Arab yang indah, ibundanya membawa Syafi'i kecil pindah ke Makkah. Ia yakin ilmu yang baik akan menjaga putranya sepanjang hidup.",
           "sceneTheme": "madinah_courtyard",
-          "caption": "Majelis ilmu yang tenang dan penuh adab",
-          "props": [
-            { "id": "book", "label": "Kitab", "reaction": "Halaman kitab dibuka lembut dan sopan.", "kind": "book" },
-            { "id": "palm", "label": "Pohon", "reaction": "Angin sejuk menemani belajar bersama guru.", "kind": "palm" }
-          ]
+          "caption": "",
+          "props": []
         },
         {
-          "text": "Kita juga bisa meniru adab Imam Syafi'i: meminta doa kepada Ayah dan Ibu sebelum belajar, serta mendengarkan guru dengan tenang dan sopan.",
+          "text": "Karena uang mereka terbatas, Syafi'i sering tidak mampu membeli kertas baru untuk mencatat pelajaran guru. Namun ia tidak menyerah. Ia mengumpulkan lembaran kulit, tulang bahu unta yang bersih, dan pecahan tembikar yang bisa ditulisi.",
+          "sceneTheme": "lantern_study",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Setiap pelajaran yang ia dengar di masjid segera ia tulis dengan rapi lalu ia bawa pulang ke rumah. Rumah sederhana itu penuh dengan catatan ilmu berharga, bukan barang-barang mewah.",
+          "sceneTheme": "warm_home",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Imam Syafi'i juga sangat pandai membagi waktu malamnya. Ia membagi malam menjadi tiga bagian: sepertiga untuk belajar dan menulis, sepertiga untuk beribadah salat malam, dan sepertiga untuk beristirahat agar tubuh tetap sehat.",
+          "sceneTheme": "desert_night",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Ketika ia ingin menimba ilmu ke Madinah dan bertemu Imam Malik, ibundanya melepasnya dengan doa tulus dan nasihat agar ia selalu menjaga kejujuran. Di sana, Imam Malik terkesan melihat kecerdasan dan kesopanan anak muda tersebut.",
           "sceneTheme": "olive_garden",
-          "caption": "Ilmu yang penuh berkah dan adab mulia",
-          "props": [
-            { "id": "star", "label": "Bintang", "reaction": "Adab mulia membuat ilmu semakin indah!", "kind": "star" },
-            { "id": "dates", "label": "Hadiah", "reaction": "Anak sopan selalu disayangi banyak orang!", "kind": "dates" }
-          ]
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Salah satu nasihat terkenal Imam Syafi'i bagi para pelajar adalah pentingnya enam bekal dalam mencari ilmu: kecerdasan, semangat tinggi, kesabaran, bekal yang cukup, bimbingan guru, dan waktu yang panjang.",
+          "sceneTheme": "lantern_study",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Kita bersyukur hari ini memiliki buku tulis, pensil, dan perpustakaan yang lengkap. Manfaatkanlah fasilitas belajar dengan baik, pamit dengan santun kepada orang tua, dan selalu mohonkan doa mereka sebelum belajar atau menghadapi ujian.",
+          "sceneTheme": "warm_home",
+          "caption": "",
+          "props": []
         }
       ]
     },
@@ -486,46 +606,58 @@
       "title": "Umar bin Abdul Aziz dan Lampu Negara",
       "category": "ulama",
       "categoryLabel": "Ulama",
-      "readingMinutes": "2 menit",
+      "readingMinutes": "5–6 menit",
       "source": "Siyar A'lam an-Nubala (Adz-Dzahabi)",
-      "hikmah": "Menjaga barang milik bersama dan tidak memakainya sembarangan adalah sifat jujur yang mulia.",
-      "accentKey": "lavender",
+      "hikmah": "Sikap amanah paling mudah diuji saat tidak ada orang yang mengawasi. Jangan pernah mencampur barang pribadi dengan barang titipan atau fasilitas umum.",
+      "accentKey": "sunny",
       "pages": [
         {
-          "text": "Umar bin Abdul Aziz adalah seorang pemimpin yang sangat adil dan berhati-hati menjaga amanah. Beliau selalu membedakan antara urusan kantor dan urusan pribadi.",
-          "sceneTheme": "lantern_study",
-          "caption": "Ruang kerja sederhana yang diterangi satu lampu minyak",
-          "props": [
-            { "id": "lantern", "label": "Lampu Negara", "reaction": "Lampu ini hanya untuk bekerja bagi warga!", "kind": "lantern" },
-            { "id": "scroll", "label": "Berkas", "reaction": "Semua tugas dicatat dengan jujur dan rapi.", "kind": "scroll" }
-          ]
-        },
-        {
-          "text": "Suatu malam, seorang tamu datang untuk membicarakan urusan keluarga. Umar segera memadamkan lampu milik negara lalu menyalakan lampu kecil milik pribadinya.",
-          "sceneTheme": "desert_night",
-          "caption": "Dua lampu yang menunjukkan kehati-hatian",
-          "props": [
-            { "id": "lantern", "label": "Lampu Pribadi", "reaction": "Minyak pribadi untuk obrolan keluarga!", "kind": "lantern" },
-            { "id": "star", "label": "Bintang", "reaction": "Kejujuran tetap terjaga meski tak ada yang melihat!", "kind": "star" }
-          ]
-        },
-        {
-          "text": "Tamu itu sangat kagum. Umar menjelaskan dengan ramah bahwa lampu negara berasal dari titipan rakyat, jadi hanya boleh dipakai untuk mengurus kepentingan rakyat.",
-          "sceneTheme": "warm_home",
-          "caption": "Sikap jujur yang memberi teladan bagi semua",
-          "props": [
-            { "id": "book", "label": "Amanah", "reaction": "Menjaga barang titipan itu sangat terpuji!", "kind": "book" },
-            { "id": "dates", "label": "Hidangan", "reaction": "Kesederhanaan membawa ketenangan hati.", "kind": "dates" }
-          ]
-        },
-        {
-          "text": "Di sekolah dan di rumah, kita bisa belajar jujur dengan memakai fasilitas bersama sebaik-baiknya dan tidak merusak barang pinjaman.",
+          "text": "Umar bin Abdul Aziz adalah seorang pemimpin besar yang terkenal karena keadilan dan kejujurannya. Wilayah yang ia pimpin sangat luas, membentang dari wilayah timur hingga barat, tetapi gaya hidupnya justru sangat sederhana.",
           "sceneTheme": "madinah_courtyard",
-          "caption": "Lingkungan bersama yang terjaga rapi",
-          "props": [
-            { "id": "palm", "label": "Pohon", "reaction": "Merawat fasilitas umum adalah kebaikan!", "kind": "palm" },
-            { "id": "star", "label": "Bintang", "reaction": "Keren! Kamu menjaga amanah dengan baik!", "kind": "star" }
-          ]
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Suatu malam, beliau bekerja hingga larut di ruang kerjanya sambil memeriksa surat-surat penting milik rakyat. Di meja kayu di hadapannya menyala sebuah lentera minyak milik negara yang disediakan khusus untuk urusan pemerintahan.",
+          "sceneTheme": "lantern_study",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Pada saat yang sama, seorang kerabat atau tamu datang untuk berbincang dengan beliau. Umar menyambutnya dengan ramah, lalu segera bertanya apakah tujuan kedatangan itu berkaitan dengan urusan rakyat atau urusan pribadi keluarga.",
+          "sceneTheme": "warm_home",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Ketika tamu itu menjawab bahwa ia hanya ingin menanyakan kabar keluarga dan berbincang santai, Umar melakukan sesuatu yang mengagumkan. Ia segera memadamkan lentera milik negara yang sedang menyala terang.",
+          "sceneTheme": "desert_night",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Setelah ruangan menjadi gelap, beliau menyalakan lentera kecil lain miliknya sendiri yang minyaknya ia beli dari uang pribadi. Barulah beliau mempersilakan tamunya melanjutkan obrolan hangat mereka.",
+          "sceneTheme": "lantern_study",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Tamu itu merasa heran lalu menanyakan alasannya. Umar menjelaskan dengan tenang bahwa lentera pertama adalah titipan rakyat, sehingga tidak pantas dipakai untuk menerangi urusan pribadi yang tidak ada hubungannya dengan tugas negara.",
+          "sceneTheme": "warm_home",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Keteguhan seperti itulah yang membuat masa kepemimpinan Umar bin Abdul Aziz dipenuhi ketenteraman. Rakyat merasa yakin bahwa harta umum dikelola dengan bersih, jujur, dan penuh rasa takut kepada Allah.",
+          "sceneTheme": "olive_garden",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Nilai amanah itu bisa kita latih sejak sekarang. Bedakan mana uang kas kelas dan mana uang jajan pribadi, rawat fasilitas sekolah dengan hati-hati, dan kembalikan kembalian belanjaan orang tua secara jujur meski hanya receh kecil.",
+          "sceneTheme": "madinah_courtyard",
+          "caption": "",
+          "props": []
         }
       ]
     },
@@ -534,46 +666,58 @@
       "title": "Abdullah bin Mubarak yang Suka Menolong",
       "category": "ulama",
       "categoryLabel": "Ulama",
-      "readingMinutes": "2 menit",
+      "readingMinutes": "5–6 menit",
       "source": "Shifatush Shafwah (Ibnul Jauzi)",
-      "hikmah": "Menolong orang yang sedang kesulitan dengan hati tulus adalah kebaikan yang sangat mulia.",
+      "hikmah": "Ilmu yang sejati terlihat dari kelembutan hati dan kepedulian pada sesama. Menolong orang yang sedang kesusahan jauh lebih mulia daripada pujian manusia.",
       "accentKey": "mint",
       "pages": [
         {
-          "text": "Abdullah bin Mubarak adalah seorang ulama yang pandai, dermawan, dan sangat peka terhadap keadaan orang-orang di sekitarnya.",
-          "sceneTheme": "olive_garden",
-          "caption": "Perjalanan penuh kebaikan di jalan yang teduh",
-          "props": [
-            { "id": "palm", "label": "Pohon", "reaction": "Bayangan pohon menyejukkan para musafir.", "kind": "palm" },
-            { "id": "water", "label": "Bekal Air", "reaction": "Bekal perjalanan disiapkan untuk berbagi!", "kind": "water" }
-          ]
-        },
-        {
-          "text": "Saat sedang menempuh perjalanan jauh, beliau mengetahui ada sebuah keluarga di dekat tempatnya singgah yang sedang sangat membutuhkan makanan.",
-          "sceneTheme": "warm_home",
-          "caption": "Malam hangat saat bantuan datang tepat waktu",
-          "props": [
-            { "id": "lantern", "label": "Lentera", "reaction": "Harapan baru menyala di rumah itu!", "kind": "lantern" },
-            { "id": "dates", "label": "Bekal", "reaction": "Makanan dibagikan agar mereka tidak kelaparan!", "kind": "dates" }
-          ]
-        },
-        {
-          "text": "Dengan hati gembira, beliau memberikan sebagian besar bekal perjalanannya untuk membantu keluarga tersebut tanpa merasa berat hati sedikit pun.",
-          "sceneTheme": "desert_night",
-          "caption": "Bintang malam bersinar tenang atas amal tulus",
-          "props": [
-            { "id": "star", "label": "Bintang", "reaction": "Menolong orang lain membuat hati lega dan bahagia!", "kind": "star" },
-            { "id": "scroll", "label": "Pesan", "reaction": "Sebaik-baik manusia adalah yang bermanfaat.", "kind": "scroll" }
-          ]
-        },
-        {
-          "text": "Setiap kali kita melihat teman atau keluarga membutuhkan bantuan, yuk tawarkan pertolongan dengan tulus dan senyuman hangat.",
+          "text": "Abdullah bin Mubarak adalah ulama besar sekaligus pedagang jujur yang hidup ratusan tahun lalu. Ia sangat dihormati karena ilmunya yang luas, ibadahnya yang khusyuk, dan hatinya yang tidak pernah lelah membantu sesama.",
           "sceneTheme": "oasis_well",
-          "caption": "Kebaikan yang mengalir seperti air oase",
-          "props": [
-            { "id": "water", "label": "Oase", "reaction": "Pertolonganmu menyejukkan hati teman!", "kind": "water" },
-            { "id": "palm", "label": "Kurma", "reaction": "Alhamdulillah, kebaikan selalu berbalas kebaikan!", "kind": "palm" }
-          ]
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Banyak teman dan muridnya yang senang ikut bepergian bersamanya menuju Makkah. Sepanjang perjalanan, Abdullah menyiapkan perbekalan makanan terbaik untuk teman-temannya, sementara ia sendiri memilih makan dengan sangat sederhana.",
+          "sceneTheme": "desert_night",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Ia bahkan suka membantu membawakan barang dan memastikan semua anggota rombongan merasa nyaman selama menempuh padang pasir yang panjang. Bagi dirinya, melayani orang lain adalah jalan untuk meraih keberkahan.",
+          "sceneTheme": "oasis_well",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Suatu tahun, dalam perjalanan mulia, ia bertemu dengan sebuah keluarga miskin yang sedang kesulitan mendapatkan makanan di dekat permukiman kecil. Hatinya sangat tersentuh melihat keadaan mereka yang membutuhkan pertolongan segera.",
+          "sceneTheme": "warm_home",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Abdullah bin Mubarak langsung mengambil keputusan besar. Ia menyerahkan hampir seluruh bekal uang perjalanannya kepada keluarga tersebut agar mereka bisa memenuhi kebutuhan hidup dengan layak dan tenang.",
+          "sceneTheme": "madinah_courtyard",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Ia tidak pernah ingin namanya dipuji atau diceritakan ke seluruh negeri karena kebaikan itu. Sering kali ia menyembunyikan identitasnya saat memberi bantuan kepada tetangga atau pelajar yang kesulitan membayar kebutuhan belajar.",
+          "sceneTheme": "lantern_study",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Dalam banyak riwayat disebutkan bahwa banyak keluarga baru mengetahui bahwa penolong mereka selama bertahun-tahun adalah Abdullah bin Mubarak setelah beliau wafat. Betapa indahnya keikhlasan yang dijaga rapat-rapat.",
+          "sceneTheme": "olive_garden",
+          "caption": "",
+          "props": []
+        },
+        {
+          "text": "Anak yang hebat tidak hanya pintar di atas kertas, tetapi juga peka terhadap perasaan orang di sekitarnya. Bila melihat teman sedih, kesulitan belajar, atau lupa membawa bekal, ulurkan tanganmu dengan tulus tanpa perlu menyombongkan diri.",
+          "sceneTheme": "warm_home",
+          "caption": "",
+          "props": []
         }
       ]
     }

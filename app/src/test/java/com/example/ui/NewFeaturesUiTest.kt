@@ -63,7 +63,7 @@ class NewFeaturesUiTest {
     }
 
     @Test
-    fun storyCornerOpensStoryAndReactsToInteractiveProp() {
+    fun storyCornerOpensStoryAndAdvancesPages() {
         composeRule.setContent {
             HahoLearnTheme {
                 StoryCornerScreen(
@@ -79,7 +79,8 @@ class NewFeaturesUiTest {
         composeRule.onNodeWithTag("story_corner_library").assertIsDisplayed()
         composeRule.onNodeWithTag("story_card_sirah_al_amin").assertIsDisplayed().performClick()
         composeRule.onNodeWithTag("story_corner_reader").assertIsDisplayed()
-        composeRule.onNodeWithTag("story_prop_lantern").performClick()
-        composeRule.onNodeWithText("Lentera menyala hangat seperti kejujuran!").assertIsDisplayed()
+        composeRule.onNodeWithTag("story_scene_canvas").assertIsDisplayed()
+        composeRule.onNodeWithTag("story_next_btn").assertIsDisplayed().performClick()
+        composeRule.onNodeWithText("Halaman 2 dari 8").assertIsDisplayed()
     }
 }

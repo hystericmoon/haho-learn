@@ -480,8 +480,6 @@ private fun StoryReaderView(
                     ) {
                         StorySceneCard(
                             theme = page.sceneTheme,
-                            caption = page.caption,
-                            props = page.props,
                             modifier = Modifier.weight(1f)
                         )
                         Column(
@@ -553,8 +551,6 @@ private fun StoryReaderView(
                     ) {
                         StorySceneCard(
                             theme = page.sceneTheme,
-                            caption = page.caption,
-                            props = page.props,
                             modifier = Modifier.widthIn(max = 680.dp)
                         )
                         ClayGlassCard(

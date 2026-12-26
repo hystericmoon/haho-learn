@@ -1,9 +1,9 @@
 {
-  "latest_version_code": 34,
-  "latest_version_name": "1.31",
-  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.31/haho-learn-v1.31.apk",
+  "latest_version_code": 35,
+  "latest_version_name": "1.32",
+  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.32/haho-learn-v1.32.apk",
   "store_url": "https://github.com/hystericmoon/haho-learn/releases",
-  "release_notes": "Jalur Beta sudah sejajar dengan rilis stabil v1.31 (build 34).",
+  "release_notes": "Jalur Beta sudah sejajar dengan rilis stabil v1.32 (build 35).",
   "content_version": 1,
   "content_files": []
 }

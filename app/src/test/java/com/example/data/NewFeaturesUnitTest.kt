@@ -125,12 +125,12 @@ class NewFeaturesUnitTest {
 
         for (story in stories) {
             assertTrue("Category invalid for ${story.id}", story.category in StoryCatalog.VALID_CATEGORIES)
-            assertTrue("Need >= 4 pages for ${story.id}", story.pages.size >= 4)
+            assertTrue("Need >= 8 pages for ${story.id}", story.pages.size >= 8)
             assertTrue("Hikmah empty for ${story.id}", story.hikmah.isNotBlank())
             assertTrue("Source empty for ${story.id}", story.source.isNotBlank())
             for (page in story.pages) {
                 assertTrue("Theme invalid for ${story.id}", page.sceneTheme in StoryCatalog.VALID_THEMES)
-                assertTrue("Need >= 1 interactive prop for ${story.id}", page.props.isNotEmpty())
+                assertTrue("Text blank for ${story.id}", page.text.isNotBlank())
             }
         }
     }

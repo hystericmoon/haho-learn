@@ -12,6 +12,7 @@ import com.example.data.MengajiMethod
 import com.example.data.PhonicsEngine
 import com.example.data.SpeakingCatalog
 import com.example.data.SpeakingTrack
+import com.example.data.StoryCatalog
 import com.example.data.StudyCardCatalog
 import com.example.data.SubjectKey
 import com.example.data.TracingCatalog
@@ -125,6 +126,26 @@ class VoiceTextDumpTest {
                 "coplay/${card.id}"
             )
         }
+
+        // 10. Pojok Cerita (Sirah, Sahabat, Ulama/Salaf stories — exact strings matching StoryCornerScreen + ViewModel).
+        for (story in StoryCatalog.loadStories(context)) {
+            for ((idx, page) in story.pages.withIndex()) {
+                val spoken = StoryCatalog.spokenText(page.text)
+                if (spoken.isNotBlank()) {
+                    add(
+                        SpeechUnits.option(spoken, SpeechUnits.ID),
+                        "story/${story.id}/p${idx + 1}"
+                    )
+                }
+            }
+            val hikmahSpoken = StoryCatalog.spokenText("Hikmah hari ini. ${story.hikmah}")
+            if (hikmahSpoken.isNotBlank()) {
+                add(
+                    SpeechUnits.option(hikmahSpoken, SpeechUnits.ID),
+                    "story/${story.id}/hikmah"
+                )
+            }
+        }
     }
 
     @Test
@@ -138,12 +159,14 @@ class VoiceTextDumpTest {
         val tracingCount = sources.count { it.startsWith("tracing/") }
         val speakingCount = sources.count { it.startsWith("speaking/") }
         val coplayCount = sources.count { it.startsWith("coplay/") }
+        val storyCount = sources.count { it.startsWith("story/") }
 
         assertTrue("Expected Mengaji units, got $mengajiCount", mengajiCount > 500)
         assertTrue("Expected Flashcard units, got $flashcardsCount", flashcardsCount >= 60)
         assertTrue("Expected Tracing units, got $tracingCount", tracingCount >= 40)
         assertTrue("Expected Speaking units, got $speakingCount", speakingCount >= 20)
         assertTrue("Expected Co-Play units, got $coplayCount", coplayCount == CoPlayDiscussionCatalog.allCards.size)
+        assertTrue("Expected Story units (>= 100), got $storyCount", storyCount >= 100)
         assertTrue(
             "Expected Arabic units from Mengaji/Flashcards/Tracing/Speaking",
             found.values.any { it.unit.lang == SpeechUnits.AR }

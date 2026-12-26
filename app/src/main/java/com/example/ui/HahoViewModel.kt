@@ -2830,7 +2830,7 @@ class HahoViewModel(
     }
 
     fun speakStoryText(text: String) {
-        speaker.speak(SpeechUnits.option(text, SpeechUnits.ID))
+        speaker.speak(SpeechUnits.option(StoryCatalog.spokenText(text), SpeechUnits.ID))
     }
 
     fun stopStorySpeech() {
