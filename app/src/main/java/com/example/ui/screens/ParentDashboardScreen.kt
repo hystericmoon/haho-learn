@@ -99,6 +99,7 @@ fun ParentDashboardScreen(
     onToggleEngklek: (Boolean) -> Unit = {},
     onToggleLayangan: (Boolean) -> Unit = {},
     onToggleDamdaman: (Boolean) -> Unit = {},
+    onToggleKelereng: (Boolean) -> Unit = {},
     onSelectSusunBatikLimit: (Int) -> Unit = {},
     onToggleMiniGameFreePlay: (Boolean) -> Unit = {},
     onSelectSchoolType: (SchoolType) -> Unit = {},
@@ -376,6 +377,7 @@ fun ParentDashboardScreen(
                         onToggleEngklek = onToggleEngklek,
                         onToggleLayangan = onToggleLayangan,
                         onToggleDamdaman = onToggleDamdaman,
+                        onToggleKelereng = onToggleKelereng,
                         onSelectSusunBatikLimit = onSelectSusunBatikLimit,
                         onToggleMiniGameFreePlay = onToggleMiniGameFreePlay,
                         onSyncCloudNow = onSyncCloudNow,
@@ -653,6 +655,7 @@ private fun SettingsTabBody(
     onToggleEngklek: (Boolean) -> Unit,
     onToggleLayangan: (Boolean) -> Unit,
     onToggleDamdaman: (Boolean) -> Unit,
+    onToggleKelereng: (Boolean) -> Unit,
     onSelectSusunBatikLimit: (Int) -> Unit,
     onToggleMiniGameFreePlay: (Boolean) -> Unit,
     onSyncCloudNow: () -> Unit,
@@ -713,6 +716,8 @@ private fun SettingsTabBody(
                     onToggleLayangan = onToggleLayangan,
                     damdamanState = homeState.damdaman,
                     onToggleDamdaman = onToggleDamdaman,
+                    kelerengState = homeState.kelereng,
+                    onToggleKelereng = onToggleKelereng,
                     onToggleFreePlay = onToggleMiniGameFreePlay
                 )
                 ParentQuickSettingsCard(
@@ -815,6 +820,8 @@ private fun SettingsTabBody(
                 onToggleLayangan = onToggleLayangan,
                 damdamanState = homeState.damdaman,
                 onToggleDamdaman = onToggleDamdaman,
+                kelerengState = homeState.kelereng,
+                onToggleKelereng = onToggleKelereng,
                 onToggleFreePlay = onToggleMiniGameFreePlay
             )
 

@@ -8,7 +8,8 @@ Full plan with playable sketches (private): https://claude.ai/artifact/Afov3BAF9
 3. Engklek: on `main`, released in v1.28 (PR #15, not yet tried on the old tablet)
 4. Layangan: on `main`, released in v1.28 (PR #17, not yet tried on the old tablet)
 5. Dam-daman: on `main`, released in v1.28 (PR #18, not yet tried on the old tablet)
-6. Then Kelereng, Bola Bekel
+6. Kelereng: built locally on `feat/kelereng-game` (not yet merged or released)
+7. Then Bola Bekel
 
 Other ideas: Layar Nusantara, Jalur Air, Warung Haho.
 

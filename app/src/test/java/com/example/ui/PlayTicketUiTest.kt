@@ -6,6 +6,9 @@ import android.os.Looper
 import android.view.View
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
@@ -342,74 +345,87 @@ class PlayTicketUiTest {
             var engklek by mutableStateOf(SusunBatikPlayState())
             var layangan by mutableStateOf(SusunBatikPlayState())
             var damdaman by mutableStateOf(SusunBatikPlayState())
+            var kelereng by mutableStateOf(SusunBatikPlayState())
             show(qualifiers, scale, {
-                SusunBatikSettingsCard(
-                    state = play,
-                    congklakState = congklak,
-                    engklekState = engklek,
-                    layanganState = layangan,
-                    damdamanState = damdaman,
-                    onToggle = { play = play.copy(enabled = it) },
-                    onToggleCongklak = { congklak = congklak.copy(enabled = it) },
-                    onToggleEngklek = { engklek = engklek.copy(enabled = it) },
-                    onToggleLayangan = { layangan = layangan.copy(enabled = it) },
-                    onToggleDamdaman = { damdaman = damdaman.copy(enabled = it) },
-                    onToggleFreePlay = { enabled ->
-                        play = play.copy(freePlay = enabled)
-                        congklak = congklak.copy(freePlay = enabled)
-                        engklek = engklek.copy(freePlay = enabled)
-                        layangan = layangan.copy(freePlay = enabled)
-                        damdaman = damdaman.copy(freePlay = enabled)
-                    },
-                    onSelectLimit = {
-                        choices += it
-                        play = play.copy(dailyLimit = it)
-                        congklak = congklak.copy(dailyLimit = it)
-                        engklek = engklek.copy(dailyLimit = it)
-                        layangan = layangan.copy(dailyLimit = it)
-                        damdaman = damdaman.copy(dailyLimit = it)
-                    }
-                )
+                Column(modifier = androidx.compose.ui.Modifier.verticalScroll(rememberScrollState())) {
+                    SusunBatikSettingsCard(
+                        state = play,
+                        congklakState = congklak,
+                        engklekState = engklek,
+                        layanganState = layangan,
+                        damdamanState = damdaman,
+                        kelerengState = kelereng,
+                        onToggle = { play = play.copy(enabled = it) },
+                        onToggleCongklak = { congklak = congklak.copy(enabled = it) },
+                        onToggleEngklek = { engklek = engklek.copy(enabled = it) },
+                        onToggleLayangan = { layangan = layangan.copy(enabled = it) },
+                        onToggleDamdaman = { damdaman = damdaman.copy(enabled = it) },
+                        onToggleKelereng = { kelereng = kelereng.copy(enabled = it) },
+                        onToggleFreePlay = { enabled ->
+                            play = play.copy(freePlay = enabled)
+                            congklak = congklak.copy(freePlay = enabled)
+                            engklek = engklek.copy(freePlay = enabled)
+                            layangan = layangan.copy(freePlay = enabled)
+                            damdaman = damdaman.copy(freePlay = enabled)
+                            kelereng = kelereng.copy(freePlay = enabled)
+                        },
+                        onSelectLimit = {
+                            choices += it
+                            play = play.copy(dailyLimit = it)
+                            congklak = congklak.copy(dailyLimit = it)
+                            engklek = engklek.copy(dailyLimit = it)
+                            layangan = layangan.copy(dailyLimit = it)
+                            damdaman = damdaman.copy(dailyLimit = it)
+                            kelereng = kelereng.copy(dailyLimit = it)
+                        }
+                    )
+                }
             }) { scenario ->
-                composeRule.onNodeWithText("Main Susun Batik").assertIsDisplayed()
-                composeRule.onNodeWithText("Main Congklak").assertIsDisplayed()
-                composeRule.onNodeWithText("Main Engklek").assertIsDisplayed()
-                composeRule.onNodeWithText("Main Layangan").assertIsDisplayed()
-                composeRule.onNodeWithText("Main Dam-daman").assertIsDisplayed()
-                composeRule.onNodeWithText("1 permainan").assertIsDisplayed()
-                composeRule.onNodeWithText("2 permainan").assertIsDisplayed()
+                composeRule.onNodeWithText("Main Susun Batik").performScrollTo().assertIsDisplayed()
+                composeRule.onNodeWithText("Main Congklak").performScrollTo().assertIsDisplayed()
+                composeRule.onNodeWithText("Main Engklek").performScrollTo().assertIsDisplayed()
+                composeRule.onNodeWithText("Main Layangan").performScrollTo().assertIsDisplayed()
+                composeRule.onNodeWithText("Main Dam-daman").performScrollTo().assertIsDisplayed()
+                composeRule.onNodeWithText("Main Kelereng").performScrollTo().assertIsDisplayed()
+                composeRule.onNodeWithText("1 permainan").performScrollTo().assertIsDisplayed()
+                composeRule.onNodeWithText("2 permainan").performScrollTo().assertIsDisplayed()
                 composeRule.onNodeWithText("Aktif · Tiket main didapat setelah Misi Harian atau topik baru selesai")
+                    .performScrollTo()
                     .assertIsDisplayed()
-                composeRule.onNodeWithTag("susun_batik_limit_2").assertIsSelected().assertHeightIsAtLeast(48.dp)
-                composeRule.onNodeWithTag("susun_batik_limit_1").assertHeightIsAtLeast(48.dp).performClick()
+                composeRule.onNodeWithTag("susun_batik_limit_2").performScrollTo().assertIsSelected().assertHeightIsAtLeast(48.dp)
+                composeRule.onNodeWithTag("susun_batik_limit_1").performScrollTo().assertHeightIsAtLeast(48.dp).performClick()
                 idle()
-                composeRule.onNodeWithTag("susun_batik_limit_1").assertIsSelected()
+                composeRule.onNodeWithTag("susun_batik_limit_1").performScrollTo().assertIsSelected()
                 render(scenario, name)
-                composeRule.onNodeWithText("Main Bebas (Tanpa Tiket)").assertIsDisplayed()
-                composeRule.onNodeWithTag("toggle_mini_game_free_play_switch").performClick()
+                composeRule.onNodeWithText("Main Bebas (Tanpa Tiket)").performScrollTo().assertIsDisplayed()
+                composeRule.onNodeWithTag("toggle_mini_game_free_play_switch").performScrollTo().performClick()
                 idle()
                 composeRule.onNodeWithText("Batas main per hari").assertDoesNotExist()
-                composeRule.onNodeWithTag("toggle_mini_game_free_play_switch").performClick()
+                composeRule.onNodeWithTag("toggle_mini_game_free_play_switch").performScrollTo().performClick()
                 idle()
-                composeRule.onNodeWithText("Batas main per hari").assertIsDisplayed()
-                composeRule.onNodeWithTag("toggle_susun_batik_switch").performClick()
+                composeRule.onNodeWithText("Batas main per hari").performScrollTo().assertIsDisplayed()
+                composeRule.onNodeWithTag("toggle_susun_batik_switch").performScrollTo().performClick()
                 idle()
-                composeRule.onNodeWithText("Batas main per hari").assertIsDisplayed()
-                composeRule.onNodeWithTag("toggle_congklak_switch").performClick()
+                composeRule.onNodeWithText("Batas main per hari").performScrollTo().assertIsDisplayed()
+                composeRule.onNodeWithTag("toggle_congklak_switch").performScrollTo().performClick()
                 idle()
                 // Engklek is still on, so daily limit stays visible.
-                composeRule.onNodeWithText("Batas main per hari").assertIsDisplayed()
-                composeRule.onNodeWithTag("toggle_engklek_switch").performClick()
+                composeRule.onNodeWithText("Batas main per hari").performScrollTo().assertIsDisplayed()
+                composeRule.onNodeWithTag("toggle_engklek_switch").performScrollTo().performClick()
                 idle()
                 // Layangan is still on, so daily limit stays visible.
-                composeRule.onNodeWithText("Batas main per hari").assertIsDisplayed()
-                composeRule.onNodeWithTag("toggle_layangan_switch").performClick()
+                composeRule.onNodeWithText("Batas main per hari").performScrollTo().assertIsDisplayed()
+                composeRule.onNodeWithTag("toggle_layangan_switch").performScrollTo().performClick()
                 idle()
                 // Dam-daman is still on, so daily limit stays visible.
-                composeRule.onNodeWithText("Batas main per hari").assertIsDisplayed()
-                composeRule.onNodeWithTag("toggle_damdaman_switch").performClick()
+                composeRule.onNodeWithText("Batas main per hari").performScrollTo().assertIsDisplayed()
+                composeRule.onNodeWithTag("toggle_damdaman_switch").performScrollTo().performClick()
                 idle()
-                composeRule.onNodeWithText("Tidak aktif · Permainan tidak muncul di Studio Belajar").assertIsDisplayed()
+                // Kelereng is still on, so daily limit stays visible.
+                composeRule.onNodeWithText("Batas main per hari").performScrollTo().assertIsDisplayed()
+                composeRule.onNodeWithTag("toggle_kelereng_switch").performScrollTo().performClick()
+                idle()
+                composeRule.onNodeWithText("Tidak aktif · Permainan tidak muncul di Studio Belajar").performScrollTo().assertIsDisplayed()
                 composeRule.onNodeWithText("Batas main per hari").assertDoesNotExist()
             }
         }

@@ -21,6 +21,9 @@ import com.example.games.damdaman.toJsonString
 import com.example.games.engklek.EngklekEngine
 import com.example.games.engklek.EngklekSave
 import com.example.games.engklek.TossOutcome
+import com.example.games.kelereng.KelerengEngine
+import com.example.games.kelereng.KelerengSave
+import com.example.games.kelereng.toJsonString
 import com.example.games.layangan.LayanganEngine
 import com.example.games.layangan.LayanganInput
 import com.example.games.layangan.LayanganSave
@@ -30,11 +33,13 @@ import com.example.games.susunbatik.SusunBatikSave
 import com.example.ui.screens.CONGKLAK_PREFS
 import com.example.ui.screens.DAMDAMAN_PREFS
 import com.example.ui.screens.ENGKLEK_PREFS
+import com.example.ui.screens.KELERENG_PREFS
 import com.example.ui.screens.LAYANGAN_PREFS
 import com.example.ui.screens.SUSUN_BATIK_PREFS
 import com.example.ui.screens.congklakSaveKey
 import com.example.ui.screens.damdamanSaveKey
 import com.example.ui.screens.engklekSaveKey
+import com.example.ui.screens.kelerengSaveKey
 import com.example.ui.screens.layanganSaveKey
 import com.example.ui.screens.susunBatikSaveKey
 import kotlinx.coroutines.Dispatchers
@@ -62,6 +67,7 @@ class PlayTicketViewModelTest {
     private lateinit var engklekPrefs: SharedPreferences
     private lateinit var layanganPrefs: SharedPreferences
     private lateinit var damdamanPrefs: SharedPreferences
+    private lateinit var kelerengPrefs: SharedPreferences
     private lateinit var repo: CurriculumRepository
     private lateinit var vm: HahoViewModel
 
@@ -87,6 +93,8 @@ class PlayTicketViewModelTest {
         layanganPrefs.edit().clear().commit()
         damdamanPrefs = context.getSharedPreferences(DAMDAMAN_PREFS, Context.MODE_PRIVATE)
         damdamanPrefs.edit().clear().commit()
+        kelerengPrefs = context.getSharedPreferences(KELERENG_PREFS, Context.MODE_PRIVATE)
+        kelerengPrefs.edit().clear().commit()
         repo = CurriculumRepository(context, HahoDatabase.getInstance(context).hahoDao())
         runBlocking(Dispatchers.IO) {
             repo.ensureDefaultChildProfile()
@@ -105,7 +113,8 @@ class PlayTicketViewModelTest {
             congklakPrefs = congklakPrefs,
             engklekPrefs = engklekPrefs,
             layanganPrefs = layanganPrefs,
-            damdamanPrefs = damdamanPrefs
+            damdamanPrefs = damdamanPrefs,
+            kelerengPrefs = kelerengPrefs
         )
         waitFor("grade picker") { vm.homeState.value.screen == AppScreen.GRADE_PICKER }
         vm.selectKelas(1)
@@ -289,16 +298,18 @@ class PlayTicketViewModelTest {
         assertTrue(vm.scenarioState.value.earnedTicket)
         assertEquals(2, ticketState.tickets)
 
-        // Turning off all five stops earning tickets and preserves existing tickets.
+        // Turning off all six stops earning tickets and preserves existing tickets.
         vm.setCongklakEnabled(false)
         vm.setEngklekEnabled(false)
         vm.setLayanganEnabled(false)
         vm.setDamdamanEnabled(false)
+        vm.setKelerengEnabled(false)
         vm.setSusunBatikDailyLimit(1)
         assertFalse(vm.homeState.value.congklak.enabled)
         assertFalse(vm.homeState.value.engklek.enabled)
         assertFalse(vm.homeState.value.layangan.enabled)
         assertFalse(vm.homeState.value.damdaman.enabled)
+        assertFalse(vm.homeState.value.kelereng.enabled)
         finishScenario(SubjectKey.PANCASILA, scenarios[2])
         assertFalse(vm.scenarioState.value.earnedTicket)
         assertEquals(2, ticketState.tickets)
@@ -307,6 +318,7 @@ class PlayTicketViewModelTest {
         vm.setEngklekEnabled(true)
         vm.setLayanganEnabled(true)
         vm.setDamdamanEnabled(true)
+        vm.setKelerengEnabled(true)
         assertEquals(2, ticketState.tickets)
         assertEquals(1, ticketState.dailyLimit)
     }
@@ -404,6 +416,29 @@ class PlayTicketViewModelTest {
     }
 
     @Test
+    fun kelerengSharesTicketsAndOpensFreeWhenInProgress() {
+        val today = DailyMissionEngine.todayDateKey()
+        audio.edit().putString("play_tickets_$cloudKey", "2|$today|2|0|0").commit()
+        vm.openKelereng()
+        vm.onKelerengRoundStarted()
+        assertEquals(1, vm.homeState.value.kelereng.tickets)
+        assertEquals(1, vm.homeState.value.susunBatik.tickets)
+        assertEquals(1, vm.homeState.value.damdaman.tickets)
+
+        val fresh = KelerengEngine.createGame()
+        val shot = KelerengEngine.hintShot(fresh)!!
+        val moved = KelerengEngine.applyShot(fresh, shot, recordFrames = false).state
+        kelerengPrefs.edit().putString(
+            kelerengSaveKey(cloudKey),
+            KelerengSave(activeGame = moved).toJsonString()
+        ).commit()
+        vm.onKelerengRoundStarted()
+        assertEquals(0, vm.homeState.value.kelereng.tickets)
+        assertTrue(vm.homeState.value.kelereng.inProgress)
+        assertEquals(SusunBatikGate.OPEN, vm.homeState.value.kelereng.gate)
+    }
+
+    @Test
     fun startedClothShowsAsInProgressAndStaysOpen() {
         val round = SusunBatikEngine.createRound(
             cloth = BatikClothCatalog.nextUnfinished(emptySet()),
@@ -479,7 +514,7 @@ class PlayTicketViewModelTest {
 
         vm.setMiniGameFreePlay(true)
         val free = vm.homeState.value
-        listOf(free.susunBatik, free.congklak, free.engklek, free.layangan, free.damdaman).forEach {
+        listOf(free.susunBatik, free.congklak, free.engklek, free.layangan, free.damdaman, free.kelereng).forEach {
             assertTrue(it.freePlay)
             assertEquals(SusunBatikGate.OPEN, it.gate)
             assertTrue(it.canStartRound)
@@ -488,10 +523,12 @@ class PlayTicketViewModelTest {
 
         vm.onSusunBatikRoundStarted()
         vm.onDamdamanRoundStarted()
+        vm.onKelerengRoundStarted()
         val after = vm.homeState.value
         assertEquals(0, after.susunBatik.tickets)
         assertEquals(0, after.susunBatik.playedToday)
         assertEquals(0, after.damdaman.playedToday)
+        assertEquals(0, after.kelereng.playedToday)
 
         vm.setMiniGameFreePlay(false)
         val normal = vm.homeState.value

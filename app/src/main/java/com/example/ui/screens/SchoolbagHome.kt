@@ -2461,13 +2461,15 @@ internal fun StudioRoom(
     onOpenEngklek: () -> Unit = {},
     onOpenLayangan: () -> Unit = {},
     onOpenDamdaman: () -> Unit = {},
+    onOpenKelereng: () -> Unit = {},
     modifier: Modifier = Modifier,
     isPhoneLandscape: Boolean = false,
     susunBatik: SusunBatikPlayState = SusunBatikPlayState(),
     congklak: SusunBatikPlayState = SusunBatikPlayState(),
     engklek: SusunBatikPlayState = SusunBatikPlayState(),
     layangan: SusunBatikPlayState = SusunBatikPlayState(),
-    damdaman: SusunBatikPlayState = SusunBatikPlayState()
+    damdaman: SusunBatikPlayState = SusunBatikPlayState(),
+    kelereng: SusunBatikPlayState = SusunBatikPlayState()
 ) {
     Box(
         modifier = modifier
@@ -2668,6 +2670,24 @@ internal fun StudioRoom(
                             )
                         }
                     }
+                    if (kelereng.enabled) add { mod ->
+                        ClayGlassEntrance(delayMillis = 400, modifier = mod) {
+                            StudioBigTile(
+                                title = "Kelereng",
+                                description = "Sentil gaco, keluarkan kelereng",
+                                artworkRes = R.drawable.klr_tile,
+                                fillColor = Color(0xFFE6F3F2),
+                                lipColor = Color(0xFFA7CFCB),
+                                isWide = false,
+                                compact = true,
+                                roundedArtwork = true,
+                                badge = { PlayTicketBadge(kelereng, tag = "kelereng_badge") },
+                                tag = "open_kelereng_cta",
+                                onClick = onOpenKelereng,
+                                modifier = Modifier.fillMaxSize()
+                            )
+                        }
+                    }
                 }
                 compactGameTiles.chunked(4).forEach { rowTiles ->
                     Row(
@@ -2829,6 +2849,23 @@ internal fun StudioRoom(
                                 badge = { PlayTicketBadge(damdaman, tag = "damdaman_badge") },
                                 tag = "open_damdaman_cta",
                                 onClick = onOpenDamdaman,
+                                modifier = Modifier.fillMaxSize()
+                            )
+                        }
+                    }
+                    if (kelereng.enabled) add { mod ->
+                        ClayGlassEntrance(delayMillis = 440, modifier = mod) {
+                            StudioBigTile(
+                                title = "Kelereng",
+                                description = "Sentil gaco, keluarkan kelereng",
+                                artworkRes = R.drawable.klr_tile,
+                                fillColor = Color(0xFFE6F3F2),
+                                lipColor = Color(0xFFA7CFCB),
+                                isWide = isWide,
+                                roundedArtwork = true,
+                                badge = { PlayTicketBadge(kelereng, tag = "kelereng_badge") },
+                                tag = "open_kelereng_cta",
+                                onClick = onOpenKelereng,
                                 modifier = Modifier.fillMaxSize()
                             )
                         }
