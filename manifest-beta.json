@@ -1,9 +1,9 @@
 {
-  "latest_version_code": 32,
-  "latest_version_name": "1.30",
-  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.30/haho-learn-v1.30.apk",
+  "latest_version_code": 33,
+  "latest_version_name": "1.31",
+  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.31-beta.33/haho-learn-v1.31-beta.33.apk",
   "store_url": "https://github.com/hystericmoon/haho-learn/releases",
-  "release_notes": "Jalur Beta Haho Learn: siap menerima pembaruan uji coba fitur baru lebih dulu sebelum rilis resmi.",
+  "release_notes": "Beta v1.31: tombol Mulai Ulang di semua 7 gim tradisional, Papan Stiker tersimpan per tempat, Batas Waktu Layar dengan layar istirahat, pilihan paket tambahan, dan Pojok Cerita (12 kisah interaktif).",
   "content_version": 1,
   "content_files": []
 }
