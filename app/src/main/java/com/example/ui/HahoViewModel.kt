@@ -1225,6 +1225,9 @@ class HahoViewModel(
         return game.firstMoveMade && !game.isFinished
     }
 
+    private fun isMiniGameFreePlayFor(cloudKey: Long): Boolean =
+        runCatching { audioPrefs.getBoolean("mini_game_free_play_$cloudKey", false) }.getOrDefault(false)
+
     private fun susunBatikStateFor(cloudKey: Long): MiniGamePlayState {
         val tickets = PlayTicketEngine.rollOver(playTicketsFor(cloudKey), DailyMissionEngine.todayDateKey())
         return MiniGamePlayState(
@@ -1232,7 +1235,8 @@ class HahoViewModel(
             tickets = tickets.balance,
             dailyLimit = miniGameDailyLimitFor(cloudKey),
             playedToday = tickets.playedToday,
-            inProgress = isClothInProgress(cloudKey)
+            inProgress = isClothInProgress(cloudKey),
+            freePlay = isMiniGameFreePlayFor(cloudKey)
         )
     }
 
@@ -1243,7 +1247,8 @@ class HahoViewModel(
             tickets = tickets.balance,
             dailyLimit = miniGameDailyLimitFor(cloudKey),
             playedToday = tickets.playedToday,
-            inProgress = isCongklakInProgress(cloudKey)
+            inProgress = isCongklakInProgress(cloudKey),
+            freePlay = isMiniGameFreePlayFor(cloudKey)
         )
     }
 
@@ -1254,7 +1259,8 @@ class HahoViewModel(
             tickets = tickets.balance,
             dailyLimit = miniGameDailyLimitFor(cloudKey),
             playedToday = tickets.playedToday,
-            inProgress = isEngklekInProgress(cloudKey)
+            inProgress = isEngklekInProgress(cloudKey),
+            freePlay = isMiniGameFreePlayFor(cloudKey)
         )
     }
 
@@ -1265,7 +1271,8 @@ class HahoViewModel(
             tickets = tickets.balance,
             dailyLimit = miniGameDailyLimitFor(cloudKey),
             playedToday = tickets.playedToday,
-            inProgress = isLayanganInProgress(cloudKey)
+            inProgress = isLayanganInProgress(cloudKey),
+            freePlay = isMiniGameFreePlayFor(cloudKey)
         )
     }
 
@@ -1276,7 +1283,8 @@ class HahoViewModel(
             tickets = tickets.balance,
             dailyLimit = miniGameDailyLimitFor(cloudKey),
             playedToday = tickets.playedToday,
-            inProgress = isDamdamanInProgress(cloudKey)
+            inProgress = isDamdamanInProgress(cloudKey),
+            freePlay = isMiniGameFreePlayFor(cloudKey)
         )
     }
 
@@ -1339,6 +1347,7 @@ class HahoViewModel(
 
     private fun spendPlayTicket() {
         val child = activeChild() ?: return
+        if (isMiniGameFreePlayFor(child.cloudKey)) return
         val spent = PlayTicketEngine.spend(playTicketsFor(child.cloudKey), DailyMissionEngine.todayDateKey())
         savePlayTickets(child.cloudKey, spent)
         refreshMiniGames()
@@ -1394,6 +1403,12 @@ class HahoViewModel(
         audioPrefs.edit()
             .putInt("susun_batik_limit_${child.cloudKey}", PlayTicketEngine.sanitizeLimit(limit))
             .apply()
+        refreshMiniGames()
+    }
+
+    fun setMiniGameFreePlay(enabled: Boolean) {
+        val child = activeChild() ?: return
+        audioPrefs.edit().putBoolean("mini_game_free_play_${child.cloudKey}", enabled).apply()
         refreshMiniGames()
     }
 

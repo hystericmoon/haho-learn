@@ -118,6 +118,17 @@ class PlayTicketEngineTest {
     }
 
     @Test
+    fun freePlayOpensAllGamesWithoutTicketsOrDailyLimit() {
+        val state = SusunBatikPlayState(tickets = 0, dailyLimit = 1, playedToday = 2, freePlay = true)
+        assertEquals(SusunBatikGate.OPEN, state.gate)
+        assertTrue(state.canStartRound)
+        assertFalse(state.limitReached)
+
+        val disabled = state.copy(enabled = false)
+        assertFalse(disabled.canStartRound)
+    }
+
+    @Test
     fun stateSurvivesSaving() {
         val state = spend(mission(PlayTicketState()).state)
         assertEquals(state, PlayTicketEngine.decode(PlayTicketEngine.encode(state)))

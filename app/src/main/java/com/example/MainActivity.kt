@@ -638,6 +638,7 @@ internal fun HahoAppContent(
                     onToggleLayangan = viewModel::setLayanganEnabled,
                     onToggleDamdaman = viewModel::setDamdamanEnabled,
                     onSelectSusunBatikLimit = viewModel::setSusunBatikDailyLimit,
+                    onToggleMiniGameFreePlay = viewModel::setMiniGameFreePlay,
                     onSelectSessionSize = viewModel::setSessionSize,
                     onToggleSfx = viewModel::setSfxEnabled,
                     onSelectSchoolType = viewModel::setSchoolType,

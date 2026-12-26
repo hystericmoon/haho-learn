@@ -100,6 +100,7 @@ fun ParentDashboardScreen(
     onToggleLayangan: (Boolean) -> Unit = {},
     onToggleDamdaman: (Boolean) -> Unit = {},
     onSelectSusunBatikLimit: (Int) -> Unit = {},
+    onToggleMiniGameFreePlay: (Boolean) -> Unit = {},
     onSelectSchoolType: (SchoolType) -> Unit = {},
     onToggleAutoUpdate: (Boolean) -> Unit,
     onSaveUpdateManifestUrl: (String) -> Unit,
@@ -376,6 +377,7 @@ fun ParentDashboardScreen(
                         onToggleLayangan = onToggleLayangan,
                         onToggleDamdaman = onToggleDamdaman,
                         onSelectSusunBatikLimit = onSelectSusunBatikLimit,
+                        onToggleMiniGameFreePlay = onToggleMiniGameFreePlay,
                         onSyncCloudNow = onSyncCloudNow,
                         onSignInGoogle = onSignInGoogle,
                         onSignOutGoogle = onSignOutGoogle,
@@ -652,6 +654,7 @@ private fun SettingsTabBody(
     onToggleLayangan: (Boolean) -> Unit,
     onToggleDamdaman: (Boolean) -> Unit,
     onSelectSusunBatikLimit: (Int) -> Unit,
+    onToggleMiniGameFreePlay: (Boolean) -> Unit,
     onSyncCloudNow: () -> Unit,
     onSignInGoogle: () -> Unit,
     onSignOutGoogle: () -> Unit,
@@ -709,7 +712,8 @@ private fun SettingsTabBody(
                     layanganState = homeState.layangan,
                     onToggleLayangan = onToggleLayangan,
                     damdamanState = homeState.damdaman,
-                    onToggleDamdaman = onToggleDamdaman
+                    onToggleDamdaman = onToggleDamdaman,
+                    onToggleFreePlay = onToggleMiniGameFreePlay
                 )
                 ParentQuickSettingsCard(
                     childCount = homeState.childProfiles.size,
@@ -810,7 +814,8 @@ private fun SettingsTabBody(
                 layanganState = homeState.layangan,
                 onToggleLayangan = onToggleLayangan,
                 damdamanState = homeState.damdaman,
-                onToggleDamdaman = onToggleDamdaman
+                onToggleDamdaman = onToggleDamdaman,
+                onToggleFreePlay = onToggleMiniGameFreePlay
             )
 
             ParentSectionLabel(

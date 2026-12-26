@@ -23,6 +23,7 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -2591,7 +2592,7 @@ internal fun StudioRoom(
                                 badge = { PlayTicketBadge(susunBatik, tag = "susun_batik_badge") },
                                 tag = "open_susun_batik_cta",
                                 onClick = onOpenSusunBatik,
-                                modifier = Modifier.fillMaxWidth()
+                                modifier = Modifier.fillMaxSize()
                             )
                         }
                     }
@@ -2609,7 +2610,7 @@ internal fun StudioRoom(
                                 badge = { PlayTicketBadge(congklak, tag = "congklak_badge") },
                                 tag = "open_congklak_cta",
                                 onClick = onOpenCongklak,
-                                modifier = Modifier.fillMaxWidth()
+                                modifier = Modifier.fillMaxSize()
                             )
                         }
                     }
@@ -2627,7 +2628,7 @@ internal fun StudioRoom(
                                 badge = { PlayTicketBadge(engklek, tag = "engklek_badge") },
                                 tag = "open_engklek_cta",
                                 onClick = onOpenEngklek,
-                                modifier = Modifier.fillMaxWidth()
+                                modifier = Modifier.fillMaxSize()
                             )
                         }
                     }
@@ -2645,7 +2646,7 @@ internal fun StudioRoom(
                                 badge = { PlayTicketBadge(layangan, tag = "layangan_badge") },
                                 tag = "open_layangan_cta",
                                 onClick = onOpenLayangan,
-                                modifier = Modifier.fillMaxWidth()
+                                modifier = Modifier.fillMaxSize()
                             )
                         }
                     }
@@ -2663,17 +2664,19 @@ internal fun StudioRoom(
                                 badge = { PlayTicketBadge(damdaman, tag = "damdaman_badge") },
                                 tag = "open_damdaman_cta",
                                 onClick = onOpenDamdaman,
-                                modifier = Modifier.fillMaxWidth()
+                                modifier = Modifier.fillMaxSize()
                             )
                         }
                     }
                 }
                 compactGameTiles.chunked(4).forEach { rowTiles ->
                     Row(
-                        modifier = Modifier.fillMaxWidth(),
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .height(IntrinsicSize.Max),
                         horizontalArrangement = Arrangement.spacedBy(10.dp)
                     ) {
-                        rowTiles.forEach { render -> render(Modifier.weight(1f)) }
+                        rowTiles.forEach { render -> render(Modifier.weight(1f).fillMaxHeight()) }
                         if (rowTiles.size < 4) {
                             Spacer(Modifier.weight((4 - rowTiles.size).toFloat()))
                         }
@@ -2758,7 +2761,7 @@ internal fun StudioRoom(
                                 badge = { PlayTicketBadge(susunBatik, tag = "susun_batik_badge") },
                                 tag = "open_susun_batik_cta",
                                 onClick = onOpenSusunBatik,
-                                modifier = Modifier.fillMaxWidth()
+                                modifier = Modifier.fillMaxSize()
                             )
                         }
                     }
@@ -2775,7 +2778,7 @@ internal fun StudioRoom(
                                 badge = { PlayTicketBadge(congklak, tag = "congklak_badge") },
                                 tag = "open_congklak_cta",
                                 onClick = onOpenCongklak,
-                                modifier = Modifier.fillMaxWidth()
+                                modifier = Modifier.fillMaxSize()
                             )
                         }
                     }
@@ -2792,7 +2795,7 @@ internal fun StudioRoom(
                                 badge = { PlayTicketBadge(engklek, tag = "engklek_badge") },
                                 tag = "open_engklek_cta",
                                 onClick = onOpenEngklek,
-                                modifier = Modifier.fillMaxWidth()
+                                modifier = Modifier.fillMaxSize()
                             )
                         }
                     }
@@ -2809,7 +2812,7 @@ internal fun StudioRoom(
                                 badge = { PlayTicketBadge(layangan, tag = "layangan_badge") },
                                 tag = "open_layangan_cta",
                                 onClick = onOpenLayangan,
-                                modifier = Modifier.fillMaxWidth()
+                                modifier = Modifier.fillMaxSize()
                             )
                         }
                     }
@@ -2826,17 +2829,19 @@ internal fun StudioRoom(
                                 badge = { PlayTicketBadge(damdaman, tag = "damdaman_badge") },
                                 tag = "open_damdaman_cta",
                                 onClick = onOpenDamdaman,
-                                modifier = Modifier.fillMaxWidth()
+                                modifier = Modifier.fillMaxSize()
                             )
                         }
                     }
                 }
                 gameTiles.chunked(2).forEach { pair ->
                     Row(
-                        modifier = Modifier.fillMaxWidth(),
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .height(IntrinsicSize.Max),
                         horizontalArrangement = Arrangement.spacedBy(if (isWide) 16.dp else 12.dp)
                     ) {
-                        pair.forEach { render -> render(Modifier.weight(1f)) }
+                        pair.forEach { render -> render(Modifier.weight(1f).fillMaxHeight()) }
                         if (pair.size == 1) Spacer(Modifier.weight(1f))
                     }
                 }
@@ -2885,10 +2890,13 @@ private fun StudioBigTile(
             .testTag(tag)
     ) {
         Column(
-            modifier = Modifier.fillMaxWidth(),
+            modifier = Modifier
+                .fillMaxWidth()
+                .fillMaxHeight(),
             horizontalAlignment = Alignment.CenterHorizontally,
             verticalArrangement = Arrangement.spacedBy(if (compact) 6.dp else 10.dp)
         ) {
+            val artShape = RoundedCornerShape(if (compact) 16.dp else 22.dp)
             Image(
                 painter = painterResource(id = artworkRes),
                 contentDescription = null,
@@ -2902,8 +2910,13 @@ private fun StudioBigTile(
                         }
                     )
                     .then(
-                        if (roundedArtwork) Modifier.clip(RoundedCornerShape(if (compact) 16.dp else 22.dp))
-                        else Modifier
+                        if (roundedArtwork) {
+                            Modifier
+                                .clip(artShape)
+                                .border(1.dp, ClayCocoa.copy(alpha = 0.08f), artShape)
+                        } else {
+                            Modifier
+                        }
                     )
             )
             Text(
@@ -2928,7 +2941,10 @@ private fun StudioBigTile(
                 maxLines = 2,
                 overflow = TextOverflow.Ellipsis
             )
-            badge?.invoke()
+            if (badge != null) {
+                Spacer(Modifier.weight(1f))
+                badge()
+            }
         }
     }
 }

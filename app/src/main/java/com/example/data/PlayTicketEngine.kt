@@ -35,13 +35,15 @@ data class MiniGamePlayState(
     val dailyLimit: Int = PlayTicketEngine.DEFAULT_DAILY_LIMIT,
     val playedToday: Int = 0,
     /** An unfinished game with at least one move is waiting. Continuing it is free. */
-    val inProgress: Boolean = false
+    val inProgress: Boolean = false,
+    /** Parent mode: open mini games without spending tickets or hitting the daily limit. */
+    val freePlay: Boolean = false
 ) {
-    val limitReached: Boolean get() = playedToday >= dailyLimit
-    val canStartRound: Boolean get() = enabled && tickets > 0 && !limitReached
+    val limitReached: Boolean get() = !freePlay && playedToday >= dailyLimit
+    val canStartRound: Boolean get() = enabled && (freePlay || (tickets > 0 && !limitReached))
     val gate: PlayGameGate
         get() = when {
-            inProgress -> PlayGameGate.OPEN
+            freePlay || inProgress -> PlayGameGate.OPEN
             limitReached -> PlayGameGate.LIMIT_REACHED
             tickets <= 0 -> PlayGameGate.NO_TICKET
             else -> PlayGameGate.OPEN

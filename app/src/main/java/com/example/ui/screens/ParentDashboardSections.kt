@@ -1052,7 +1052,8 @@ internal fun SusunBatikSettingsCard(
     layanganState: SusunBatikPlayState = SusunBatikPlayState(),
     onToggleLayangan: (Boolean) -> Unit = {},
     damdamanState: SusunBatikPlayState = SusunBatikPlayState(),
-    onToggleDamdaman: (Boolean) -> Unit = {}
+    onToggleDamdaman: (Boolean) -> Unit = {},
+    onToggleFreePlay: (Boolean) -> Unit = {}
 ) {
     val anyEnabled = state.enabled || congklakState.enabled || engklekState.enabled ||
         layanganState.enabled || damdamanState.enabled
@@ -1292,6 +1293,44 @@ internal fun SusunBatikSettingsCard(
                 color = ClayCocoa
             )
             if (anyEnabled) {
+                HorizontalDivider(thickness = 1.dp, color = ClayCardLip.copy(alpha = 0.55f))
+                Row(
+                    horizontalArrangement = Arrangement.spacedBy(10.dp),
+                    verticalAlignment = Alignment.CenterVertically
+                ) {
+                    Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                        Text(
+                            text = "Main Bebas (Tanpa Tiket)",
+                            style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
+                            color = ClayCocoa
+                        )
+                        Text(
+                            text = if (state.freePlay) {
+                                "Aktif · Semua permainan bisa dibuka bebas untuk dicoba"
+                            } else {
+                                "Mati · Anak perlu tiket main dan mengikuti batas harian"
+                            },
+                            style = MaterialTheme.typography.bodySmall,
+                            color = ClayCocoa
+                        )
+                    }
+                    Switch(
+                        checked = state.freePlay,
+                        onCheckedChange = onToggleFreePlay,
+                        colors = SwitchDefaults.colors(
+                            checkedThumbColor = SurfaceWhite,
+                            checkedTrackColor = ForestTeal,
+                            uncheckedThumbColor = ClayCocoa,
+                            uncheckedTrackColor = ClayGlassWhite,
+                            uncheckedBorderColor = ClayCardLip
+                        ),
+                        modifier = Modifier
+                            .testTag("toggle_mini_game_free_play_switch")
+                            .semantics { contentDescription = "Main Bebas (Tanpa Tiket)" }
+                    )
+                }
+            }
+            if (anyEnabled && !state.freePlay) {
                 Text(
                     text = "Batas main per hari",
                     style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),

@@ -1,10 +1,10 @@
 package com.example.ui.components
 
 import androidx.compose.foundation.Image
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.ExperimentalLayoutApi
-import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -13,6 +13,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.widthIn
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
@@ -20,13 +21,18 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.alpha
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Dialog
 import com.example.R
 import com.example.data.SusunBatikGate
@@ -40,8 +46,7 @@ import com.example.ui.theme.ClaySunnyTint
 import com.example.ui.theme.ClaySunnyTintLip
 import com.example.ui.theme.SurfaceWhite
 
-/** Ticket icon plus text on a mini-game tile: how many tickets, or that an unfinished game is waiting. */
-@OptIn(ExperimentalLayoutApi::class)
+/** Clean, crisp single-row ticket pill on a mini-game tile (zero bloom or halo). */
 @Composable
 internal fun PlayTicketBadge(
     state: SusunBatikPlayState,
@@ -50,36 +55,62 @@ internal fun PlayTicketBadge(
 ) {
     val text = when {
         state.inProgress -> "Lanjutkan"
+        state.freePlay -> "Main bebas"
         state.tickets > 0 -> "${state.tickets} tiket"
         else -> "Belum ada tiket"
     }
-    // A narrow tile moves the whole text under the icon instead of breaking it word by word.
-    FlowRow(
+    val fillColor: Color
+    val borderColor: Color
+    val textColor: Color
+    val iconAlpha: Float
+    when {
+        state.inProgress || state.freePlay -> {
+            fillColor = Color(0xFFDDF3E7)
+            borderColor = Color(0xFF7CB898)
+            textColor = ClayCocoa
+            iconAlpha = 1f
+        }
+        state.tickets > 0 -> {
+            fillColor = Color(0xFFFFF0B8)
+            borderColor = Color(0xFFD8AE42)
+            textColor = ClayCocoa
+            iconAlpha = 1f
+        }
+        else -> {
+            fillColor = Color(0xFFF3ECE2)
+            borderColor = Color(0xFFD3C3AE)
+            textColor = ClayCocoa.copy(alpha = 0.84f)
+            iconAlpha = 0.65f
+        }
+    }
+    val shape = RoundedCornerShape(999.dp)
+    Row(
         modifier = modifier
-            .clayGlassSurface(
-                fillColor = ClayGlassWhite,
-                lipColor = ClayCardLip,
-                cornerRadius = 16.dp,
-                lipHeight = 2.dp
-            )
-            .padding(start = 6.dp, end = 6.dp, top = 4.dp, bottom = 6.dp)
+            .clip(shape)
+            .background(fillColor, shape)
+            .border(width = 1.dp, color = borderColor, shape = shape)
+            .padding(horizontal = 9.dp, vertical = 5.dp)
             .testTag(tag),
-        horizontalArrangement = Arrangement.spacedBy(6.dp, Alignment.CenterHorizontally),
-        verticalArrangement = Arrangement.spacedBy(2.dp)
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(5.dp, Alignment.CenterHorizontally)
     ) {
         Image(
             painter = painterResource(R.drawable.ic_ticket),
             contentDescription = null,
             modifier = Modifier
-                .align(Alignment.CenterVertically)
-                .size(20.dp)
+                .size(15.dp)
+                .alpha(iconAlpha)
         )
         Text(
             text = text,
-            style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.Bold),
-            color = ClayCocoa,
+            style = MaterialTheme.typography.labelSmall.copy(
+                fontWeight = FontWeight.Bold,
+                lineHeight = 14.sp
+            ),
+            color = textColor,
             textAlign = TextAlign.Center,
-            modifier = Modifier.align(Alignment.CenterVertically)
+            maxLines = 2,
+            overflow = TextOverflow.Ellipsis
         )
     }
 }

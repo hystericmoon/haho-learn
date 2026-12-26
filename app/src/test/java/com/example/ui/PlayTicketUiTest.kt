@@ -163,6 +163,7 @@ class PlayTicketUiTest {
         tileShows(SusunBatikPlayState(tickets = 1), "1 tiket", null, tablet, 1f)
         tileShows(SusunBatikPlayState(tickets = 0), "Belum ada tiket", null, tablet, 1f)
         tileShows(SusunBatikPlayState(tickets = 1, inProgress = true), "Lanjutkan", null, tablet, 1f)
+        tileShows(SusunBatikPlayState(tickets = 0, freePlay = true), "Main bebas", "studio_free_play_tablet", tablet, 1f)
     }
 
     @Test
@@ -353,6 +354,13 @@ class PlayTicketUiTest {
                     onToggleEngklek = { engklek = engklek.copy(enabled = it) },
                     onToggleLayangan = { layangan = layangan.copy(enabled = it) },
                     onToggleDamdaman = { damdaman = damdaman.copy(enabled = it) },
+                    onToggleFreePlay = { enabled ->
+                        play = play.copy(freePlay = enabled)
+                        congklak = congklak.copy(freePlay = enabled)
+                        engklek = engklek.copy(freePlay = enabled)
+                        layangan = layangan.copy(freePlay = enabled)
+                        damdaman = damdaman.copy(freePlay = enabled)
+                    },
                     onSelectLimit = {
                         choices += it
                         play = play.copy(dailyLimit = it)
@@ -377,6 +385,13 @@ class PlayTicketUiTest {
                 idle()
                 composeRule.onNodeWithTag("susun_batik_limit_1").assertIsSelected()
                 render(scenario, name)
+                composeRule.onNodeWithText("Main Bebas (Tanpa Tiket)").assertIsDisplayed()
+                composeRule.onNodeWithTag("toggle_mini_game_free_play_switch").performClick()
+                idle()
+                composeRule.onNodeWithText("Batas main per hari").assertDoesNotExist()
+                composeRule.onNodeWithTag("toggle_mini_game_free_play_switch").performClick()
+                idle()
+                composeRule.onNodeWithText("Batas main per hari").assertIsDisplayed()
                 composeRule.onNodeWithTag("toggle_susun_batik_switch").performClick()
                 idle()
                 composeRule.onNodeWithText("Batas main per hari").assertIsDisplayed()

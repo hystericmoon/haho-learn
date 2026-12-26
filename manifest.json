@@ -1,9 +1,9 @@
 {
-  "latest_version_code": 30,
-  "latest_version_name": "1.28",
-  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.28/haho-learn-v1.28.apk",
+  "latest_version_code": 31,
+  "latest_version_name": "1.29",
+  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.29/haho-learn-v1.29.apk",
   "store_url": "https://github.com/hystericmoon/haho-learn/releases/latest",
-  "release_notes": "Pembaruan v1.28: hadir 5 permainan tradisional di Studio Belajar (Susun Batik, Congklak, Engklek, Layangan, dan Dam-daman) lengkap dengan tiket main harian dan pengaturan untuk orang tua.",
+  "release_notes": "Pembaruan v1.29: ikon baru bergaya tanah liat untuk Layangan dan Dam-daman, tampilan tiket main lebih rapi di Studio Belajar, serta tombol Main Bebas (Tanpa Tiket) di Area Orang Tua.",
   "content_version": 1,
   "content_files": []
 }

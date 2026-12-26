@@ -470,4 +470,33 @@ class PlayTicketViewModelTest {
         assertFalse(batik.contains(susunBatikSaveKey(key)))
         assertFalse(congklakPrefs.contains(congklakSaveKey(key)))
     }
+
+    @Test
+    fun freePlayOpensAllFiveGamesWithoutSpendingTickets() {
+        val state = vm.homeState.value
+        assertFalse(state.susunBatik.freePlay)
+        assertEquals(SusunBatikGate.NO_TICKET, state.susunBatik.gate)
+
+        vm.setMiniGameFreePlay(true)
+        val free = vm.homeState.value
+        listOf(free.susunBatik, free.congklak, free.engklek, free.layangan, free.damdaman).forEach {
+            assertTrue(it.freePlay)
+            assertEquals(SusunBatikGate.OPEN, it.gate)
+            assertTrue(it.canStartRound)
+            assertFalse(it.limitReached)
+        }
+
+        vm.onSusunBatikRoundStarted()
+        vm.onDamdamanRoundStarted()
+        val after = vm.homeState.value
+        assertEquals(0, after.susunBatik.tickets)
+        assertEquals(0, after.susunBatik.playedToday)
+        assertEquals(0, after.damdaman.playedToday)
+
+        vm.setMiniGameFreePlay(false)
+        val normal = vm.homeState.value
+        assertFalse(normal.susunBatik.freePlay)
+        assertEquals(SusunBatikGate.NO_TICKET, normal.susunBatik.gate)
+        assertFalse(normal.susunBatik.canStartRound)
+    }
 }
