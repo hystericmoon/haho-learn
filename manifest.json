@@ -1,9 +1,9 @@
 {
-  "latest_version_code": 31,
-  "latest_version_name": "1.29",
-  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.29/haho-learn-v1.29.apk",
+  "latest_version_code": 32,
+  "latest_version_name": "1.30",
+  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.30/haho-learn-v1.30.apk",
   "store_url": "https://github.com/hystericmoon/haho-learn/releases/latest",
-  "release_notes": "Pembaruan v1.29: ikon baru bergaya tanah liat untuk Layangan dan Dam-daman, tampilan tiket main lebih rapi di Studio Belajar, serta tombol Main Bebas (Tanpa Tiket) di Area Orang Tua.",
+  "release_notes": "Pembaruan v1.30: permainan tradisional baru Kelereng dan Bola Bekel di folder Permainan Tradisional, pembuka aplikasi baru yang lebih halus, serta pilihan jalur pembaruan Stabil atau Beta di Area Orang Tua.",
   "content_version": 1,
   "content_files": []
 }
