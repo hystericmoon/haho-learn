@@ -630,6 +630,24 @@ fun DamdamanGame(
                     screen = DamdamanScreen.COLLECTION
                 },
                 collectionLabel = DamdamanStrings.COLLECTION,
+                onResetGame = if (screen == DamdamanScreen.PLAY) {
+                    {
+                        val fresh = DamdamanEngine.createGame(
+                            boardSize = boardSizeChoice,
+                            mode = modeChoice,
+                            level = levelChoice,
+                            seed = System.nanoTime() and 0x7FFFFFL
+                        )
+                        activeState = fresh
+                        selectedNode = -1
+                        noticeText = null
+                        newlyUnlocked = null
+                        finishedNotified = false
+                        persist(fresh)
+                    }
+                } else {
+                    null
+                },
                 onExit = onExit,
                 onDismiss = { showSettings = false }
             )

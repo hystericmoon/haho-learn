@@ -609,6 +609,24 @@ fun EngklekGame(
                     currentScreen = EngklekScreen.COLLECTION
                 },
                 collectionLabel = "Rumahku",
+                onResetGame = if (currentScreen == EngklekScreen.PLAY) {
+                    {
+                        controller.resetTransient()
+                        val fresh = EngklekEngine.createGame(
+                            court = gameState.court,
+                            mode = gameState.mode,
+                            level = gameState.level,
+                            gaco = gameState.gaco,
+                            seed = System.nanoTime()
+                        )
+                        gameState = fresh
+                        finishNotified = false
+                        statusMessage = null
+                        onSave(buildSave(fresh))
+                    }
+                } else {
+                    null
+                },
                 onExit = onExit,
                 onDismiss = { showSettings = false }
             )

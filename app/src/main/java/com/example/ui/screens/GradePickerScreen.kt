@@ -800,6 +800,40 @@ private fun ParentOnboardingWizard(
                             onCheckedChange = { mengajiEnabled = it },
                             modifier = Modifier.testTag("onboarding_toggle_mengaji")
                         )
+                        val onboardingContext = androidx.compose.ui.platform.LocalContext.current
+                        var selectedModules by remember {
+                            mutableStateOf(com.example.data.packs.ContentPackCatalog.defaultSelectedIds())
+                        }
+                        Spacer(modifier = Modifier.height(6.dp))
+                        Text(
+                            text = "Pilih Paket Tambahan (Opsional)",
+                            style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
+                            color = ClayCocoa,
+                            modifier = Modifier.testTag("onboarding_modules_heading")
+                        )
+                        Text(
+                            text = "Agar ukuran aplikasi tetap ringan, kamu bisa memilih paket yang ingin disimpan sekarang atau nanti di Pengaturan.",
+                            style = MaterialTheme.typography.bodySmall,
+                            color = ClayCocoa.copy(alpha = 0.72f)
+                        )
+                        com.example.data.packs.ContentPackCatalog.specs.forEach { pack ->
+                            val checked = pack.id.id in selectedModules
+                            OnboardingSubjectToggleRow(
+                                title = "${pack.title} · ${pack.approxSizeLabel}",
+                                subtitle = pack.subtitle,
+                                checked = checked,
+                                fill = if (checked) ClaySkyTint else ClayGlassWhite,
+                                lip = if (checked) ClaySkyTintLip else ClayCardLip,
+                                onCheckedChange = { enable ->
+                                    val next = selectedModules.toMutableSet()
+                                    if (enable) next.add(pack.id.id) else next.remove(pack.id.id)
+                                    selectedModules = next
+                                    val prefs = onboardingContext.getSharedPreferences("haho_audio_prefs", android.content.Context.MODE_PRIVATE)
+                                    com.example.data.packs.ContentPackCatalog.saveSelectedModuleIds(prefs, 1L, next)
+                                },
+                                modifier = Modifier.testTag("onboarding_module_${pack.id.id}")
+                            )
+                        }
                     }
 
                     Row(
@@ -822,7 +856,7 @@ private fun ParentOnboardingWizard(
                                     childName,
                                     selectedKelas.coerceIn(1, 6),
                                     selectedSchoolType,
-                                    paiApproved,
+                                    true,
                                     arabicEnabled,
                                     bainaYadaikEnabled,
                                     japaneseEnabled,

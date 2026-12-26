@@ -70,7 +70,9 @@ import com.example.ui.screens.PracticeScreen
 import com.example.ui.screens.ReadingScreen
 import com.example.ui.screens.ScenarioScreen
 import com.example.ui.screens.ScrapbookScreen
+import com.example.ui.screens.ScreenTimeRestOverlay
 import com.example.ui.screens.SpeakingPracticeScreen
+import com.example.ui.screens.StoryCornerScreen
 import com.example.ui.screens.TracingScreen
 import com.example.ui.theme.ClayCreamCanvas
 import com.example.ui.theme.HahoLearnTheme
@@ -324,6 +326,22 @@ internal fun HahoAppContent(
     val parentState by viewModel.parentState.collectAsStateWithLifecycle()
     var showBookOpening by remember { mutableStateOf(showOpeningIntro) }
 
+    // Track foreground screen time every 15s during child-facing screens only.
+    val isChildFacingScreen = homeState.screen != AppScreen.LOADING &&
+        homeState.screen != AppScreen.GRADE_PICKER &&
+        homeState.screen != AppScreen.PARENT_PIN_GATE &&
+        homeState.screen != AppScreen.PARENT_DASHBOARD
+    val lifecycleOwner = androidx.lifecycle.compose.LocalLifecycleOwner.current
+    LaunchedEffect(lifecycleOwner, isChildFacingScreen) {
+        if (!isChildFacingScreen) return@LaunchedEffect
+        while (true) {
+            kotlinx.coroutines.delay(15_000L)
+            if (lifecycleOwner.lifecycle.currentState.isAtLeast(androidx.lifecycle.Lifecycle.State.RESUMED)) {
+                viewModel.recordScreenTimeTick(15)
+            }
+        }
+    }
+
     androidx.compose.runtime.CompositionLocalProvider(
         com.example.ui.components.LocalArabicVoiceMissing provides homeState.arabicVoiceMissing
     ) {
@@ -372,6 +390,7 @@ internal fun HahoAppContent(
                     onOpenScrapbook = viewModel::openScrapbook,
                     onOpenCoPlay = viewModel::openCoPlay,
                     onOpenMengaji = viewModel::openMengaji,
+                    onOpenStoryCorner = viewModel::openStoryCorner,
                     onOpenSusunBatik = viewModel::openSusunBatik,
                     onOpenSusunBatikCollection = { viewModel.openSusunBatik(startInCollection = true) },
                     onOpenCongklak = viewModel::openCongklak,
@@ -544,6 +563,16 @@ internal fun HahoAppContent(
                 )
             }
 
+            AppScreen.STORY_CORNER -> {
+                StoryCornerScreen(
+                    readStoryIds = homeState.readStoryIds,
+                    onExit = viewModel::exitActivity,
+                    onSpeakText = viewModel::speakStoryText,
+                    onStopSpeech = viewModel::stopStorySpeech,
+                    onStoryCompleted = viewModel::markStoryCompleted
+                )
+            }
+
             AppScreen.SUSUN_BATIK -> {
                 val activeCloudKey = homeState.childProfiles
                     .firstOrNull { it.id == homeState.activeChildId }
@@ -681,6 +710,11 @@ internal fun HahoAppContent(
                     onToggleBolaBekel = viewModel::setBolaBekelEnabled,
                     onSelectSusunBatikLimit = viewModel::setSusunBatikDailyLimit,
                     onToggleMiniGameFreePlay = viewModel::setMiniGameFreePlay,
+                    onSelectScreenTimeLimit = viewModel::setScreenTimeLimit,
+                    onGrantScreenTimeBonus = { viewModel.grantScreenTimeBonus(15) },
+                    onUnlockScreenTimeToday = viewModel::unlockScreenTimeToday,
+                    onResetScreenTimeToday = viewModel::resetScreenTimeToday,
+                    onClearJuz30Cache = { viewModel.clearJuz30OfflineAudio(context) },
                     onSelectSessionSize = viewModel::setSessionSize,
                     onToggleSfx = viewModel::setSfxEnabled,
                     onSelectSchoolType = viewModel::setSchoolType,
@@ -722,6 +756,13 @@ internal fun HahoAppContent(
                     onDownloadAndInstallUpdate = startInAppApkUpdate
                 )
             }
+        }
+
+        if (isChildFacingScreen && homeState.screenTimeState.isLimitReached) {
+            ScreenTimeRestOverlay(
+                usedMinutes = homeState.screenTimeState.usedMinutesToday,
+                onOpenParentArea = viewModel::openParentArea
+            )
         }
 
         val downloadState = homeState.apkDownloadState

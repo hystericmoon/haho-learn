@@ -307,9 +307,9 @@ internal fun ActiveTrackOverviewStrip(
             HorizontalDivider(thickness = 1.dp, color = ClayCardLip.copy(alpha = 0.55f))
             QuickStatusRow(
                 label = "PAI dan Budi Pekerti",
-                value = if (paiParentApproved) "Aktif" else "Nonaktif",
-                badgeBg = if (paiParentApproved) ClayTealTint else ClayCoralTint,
-                badgeLip = if (paiParentApproved) ClayTealTintLip else ClayCoralTintLip,
+                value = "Selalu Aktif",
+                badgeBg = ClayTealTint,
+                badgeLip = ClayTealTintLip,
                 onClick = onGoToKurikulum
             )
             HorizontalDivider(thickness = 1.dp, color = ClayCardLip.copy(alpha = 0.55f))
@@ -659,13 +659,13 @@ internal fun ExtraSubjectsSpotlightCard(
                 )
             }
 
-            // 1. PAI dan Budi Pekerti (ON by default, with expandable topic review)
+            // 1. PAI dan Budi Pekerti (always ON, with expandable topic review)
             Column(
                 modifier = Modifier
                     .fillMaxWidth()
                     .clayGlassSurface(
-                        fillColor = if (paiParentApproved) ClayTealTint else ClayCreamCanvas,
-                        lipColor = if (paiParentApproved) ClayTealTintLip else ClayCardLip,
+                        fillColor = ClayTealTint,
+                        lipColor = ClayTealTintLip,
                         cornerRadius = 18.dp,
                         lipHeight = 3.dp
                     )
@@ -690,26 +690,17 @@ internal fun ExtraSubjectsSpotlightCard(
                             color = ClayCocoa
                         )
                         Text(
-                            text = if (paiParentApproved) {
-                                "Aktif di layar anak · Akidah, akhlak, adab & ibadah"
-                            } else {
-                                "Disembunyikan dari layar belajar anak"
-                            },
+                            text = "Selalu aktif · Akidah, akhlak, adab & ibadah",
                             style = MaterialTheme.typography.bodySmall,
                             color = InkMuted
                         )
                     }
-                    Switch(
-                        checked = paiParentApproved,
-                        onCheckedChange = onTogglePaiApproved,
-                        colors = SwitchDefaults.colors(
-                            checkedThumbColor = SurfaceWhite,
-                            checkedTrackColor = ForestTeal,
-                            uncheckedThumbColor = ClayCocoa,
-                            uncheckedTrackColor = ClayGlassWhite,
-                            uncheckedBorderColor = ClayCardLip
-                        ),
-                        modifier = Modifier.testTag("toggle_pai_approval_button")
+                    ClayGlassPill(
+                        text = "Aktif",
+                        fillColor = ClayMintTint,
+                        lipColor = ClayMintTintLip,
+                        textColor = ClayCocoa,
+                        modifier = Modifier.testTag("pai_always_on_badge")
                     )
                 }
 

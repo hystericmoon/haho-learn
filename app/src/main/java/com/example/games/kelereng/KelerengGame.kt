@@ -619,6 +619,27 @@ fun KelerengGame(
                     screen = KelerengScreen.COLLECTION
                 },
                 collectionLabel = KelerengStrings.COLLECTION,
+                onResetGame = if (screen == KelerengScreen.PLAY) {
+                    {
+                        val fresh = KelerengEngine.createGame(
+                            boardSize = boardSizeChoice,
+                            mode = modeChoice,
+                            level = levelChoice,
+                            seed = System.nanoTime() and 0x7FFFFFL
+                        )
+                        activeState = fresh
+                        noticeText = null
+                        newlyUnlocked = null
+                        finishedNotified = false
+                        isAnimatingShot = false
+                        aimAngleDeg = 0f
+                        aimPower = 0.70f
+                        showAimPreview = false
+                        persist(fresh)
+                    }
+                } else {
+                    null
+                },
                 onExit = onExit,
                 onDismiss = { showSettings = false }
             )

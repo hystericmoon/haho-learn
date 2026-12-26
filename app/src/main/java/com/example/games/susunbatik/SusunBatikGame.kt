@@ -645,6 +645,14 @@ internal fun SusunBatikGameContent(
                     }
                 },
                 collectionLabel = "Koleksi Kain",
+                onResetGame = if (currentScreen == SusunBatikScreen.PLAY && !controller.inputLocked) {
+                    {
+                        controller.resetTransient()
+                        startFreshRound(roundState.cloth, roundState.boardSize)
+                    }
+                } else {
+                    null
+                },
                 onExit = onExit,
                 onDismiss = { showSettings = false }
             )

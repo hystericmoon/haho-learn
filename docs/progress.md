@@ -4,9 +4,9 @@ Last updated: 2026-12-26
 
 ## Next up
 1. **Website is live: https://haho-learn.vercel.app** (auto-deploys from `main`). Open it with `?fps` on the old tablet and in Safari; neither is tested yet. If the tablet is under 60 FPS, build a lighter sea.
-2. *(Physical device)* Test **`v1.29 (build 31)`** + **`voice-pack` v14** on a real tablet and a narrow phone: Juz 30 Stage Picker full-screen dim, `78. An-Naba` crisp digits, empty-star contrast across pastel cards, Japanese `Belajar Dulu` examples, `Cuaca dan Alam` audio, Qaidah single letters, `Kelas 1–2` vs `Semua` voice picker, update banner clearance, and sticker edges.
-3. *(Physical device)* Try all 5 mini games (**Susun Batik**, **Congklak**, **Engklek**, **Layangan**, and **Dam-daman**) on the old tablet and a phone using **Main Bebas (Tanpa Tiket)** in **Area Orang Tua → Pengaturan**: dragging/taps, speed, and the shared ticket flow.
-4. All 7 traditional mini games are now built locally (**Bola Bekel** on `feat/bola-bekel-game`, branched from `feat/kelereng-game`, awaiting review/merge).
+2. *(Physical device)* Test **`v1.30 (build 32)`** + **`voice-pack` v14** on a real tablet and a narrow phone: all 7 mini games (incl. new **Mulai Ulang** reset button), gentle pop-in opening screen, **Stabil | Beta** update switch, per-scene **Papan Stiker**, **Batas Waktu Layar** rest screen, **Pojok Cerita** (12 interactive stories), and earlier fixes.
+3. Review & merge the local **`content-growth`** batch (built without bumping version yet): mini-game Reset, per-scene Papan Stiker, always-on PAI, Screen-Time Timer + Rest Overlay, DailyMixEngine, Modular Onboarding + Pack Manager, and 12-story interactive Pojok Cerita.
+4. Optionally bump version on `beta` to publish the first Beta pre-release when ready.
 
 ## First prompt to type
 Use this in Antigravity or AI Studio:
@@ -16,6 +16,15 @@ Read AGENTS.md, CLAUDE.md and docs/progress.md first, and follow all rules. Star
 ```
 
 ## History
+- 2026-12-26: Built **6-phase upgrade batch** on `content-growth` (uncommitted, version unchanged at `v1.30 / build 32`):
+  - **Mini-Game Reset (`Mulai Ulang`):** added optional `onResetGame` with inline confirmation (`Ya, Mulai Ulang` / `Batal`) in `MiniGameChrome.kt` and wired across all 7 mini games during `PLAY` without spending another play ticket.
+  - **Per-scene Papan Stiker:** extracted `ScrapbookPrefsStore.kt` so **Sawah**, **Pantai**, **Kelas**, and **Pulau** each save their own stickers (with one-time legacy migration into the active scene).
+  - **Always-on PAI:** locked `paiApproved = true` in `HahoViewModel.kt`, replaced the redundant PAI switch in `ParentDashboardSections.kt` with an `Aktif` badge, kept `"Tinjau Materi PAI"` preview, and updated `PopUpAndParentRedesignTest.kt`.
+  - **Screen-Time Timer & Calm Rest Screen:** added `ScreenTimeEngine.kt`, `ScreenTimeRestOverlay.kt` (inanimate glowing clay lantern, zero faces, Parent PIN button), `ScreenTimeSettingsCard` in `ParentNewControls.kt`, and lifecycle-aware 15s foreground tracking in `MainActivity.kt`.
+  - **Daily 3-Minute Mix:** added `DailyMixEngine.kt` (deterministic 5-question multi-subject mix per child/day).
+  - **Modular Onboarding & Pack Manager:** added `ContentPackCatalog.kt` (`Suara Pelajaran K1–2 / Lengkap`, `Cerita Teladan 1,5 MB`, `Audio Al-Qur'an Juz 30 18 MB`, path-confinement helper), `"Pilih Paket Tambahan (Opsional)"` section in `GradePickerScreen.kt`, and `ContentPacksSettingsCard` (`Modul & Unduhan`) in `ParentNewControls.kt`.
+  - **Pojok Cerita (12-story interactive storybook):** added `kisah_teladan.json` (4 Sirah, 4 Sahabat, 4 Salaf/Ulama; child-filtered, classical sources, 4 pages each, zero faces), `StoryCatalog.kt`, `StorySceneCanvas.kt` (1 gentle idle animation loop + tap-to-interact props), `StoryCornerScreen.kt`, `StoryCornerBannerCard` in `StudioRoom`, and `AppScreen.STORY_CORNER`.
+  - **Verified:** `verify_content.py` (0 warnings), `periksa_bahasa.py` (0 findings across 77 Kotlin/XML + 373 content files), `NewFeaturesUnitTest` + `NewFeaturesUiTest` + full `:app:testDebugUnitTest` PASS.
 - 2026-12-26: Released **`v1.30 (build 32)`** to `main` & `content-growth`: includes **Kelereng**, **Bola Bekel**, **Permainan Tradisional** folder with full-bleed clay tile icons and shared `MiniGameChrome`, **Beta update channel** (`Stabil` | `Beta` toggle in Area Orang Tua), and the new **gentle pop-in splash screen** (blue/yellow sliding doors removed). Voice pack unchanged (v14).
 - 2026-12-26: Updated opening splash screen (**Option 1: Gentle Pop-In**, `PopUpBookOpeningOverlay.kt`): removed the sliding blue and yellow door panels and added a staggered ~1 s `graphicsLayer` pop-in (card → logo → tagline → 3 buddies → pill → smooth fade) while keeping tap-to-skip and reduced-motion support. Verified: `periksa_bahasa.py` (0 findings), `PopUpAndParentRedesignTest` PASS, inspected rendered tablet PNG (`popup-opening-tabs2-land.png`), `:app:assembleDebug` PASS.
 - 2026-12-26: Added **Beta update channel** (Option 1: one-tap **Stabil | Beta** switch) on `feat/beta-channel` (uncommitted): added `UpdateChannel`, `BETA_MANIFEST_URL`, and `channelForManifestUrl()` in `AppUpdateManager.kt`, added tactile **Jalur Pembaruan** (`Stabil` | `Beta`) toggle to `AutoUpdateCard.kt`, added root `manifest-beta.json` (pointing to current `v1.29`), and updated `.github/workflows/android-build.yml` so pushes to `beta` publish GitHub Pre-releases (`--prerelease`, never `--latest`, `haho-learn-beta.apk`, `v<name>-beta.<code>` tag) without touching stable phones or tablets. Verified: `periksa_bahasa.py` (0 findings), `BetaChannelUiTest` PASS, inspected 360dp phone @ 1.3× font & tablet PNG renders, `:app:assembleDebug` PASS. Version unchanged (`v1.29`, build 31).

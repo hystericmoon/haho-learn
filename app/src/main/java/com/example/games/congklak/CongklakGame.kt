@@ -660,6 +660,28 @@ fun CongklakGame(
                     currentScreen = CongklakScreen.COLLECTION
                 },
                 collectionLabel = "Koleksi Biji",
+                onResetGame = if (currentScreen == CongklakScreen.PLAY) {
+                    {
+                        controller.resetTransient()
+                        pendingMoveLock = false
+                        val fresh = CongklakEngine.createGame(
+                            boardSize = gameState.boardSize,
+                            mode = gameState.mode,
+                            difficulty = gameState.difficulty,
+                            startingPlayer = CongklakPlayer.PLAYER_1,
+                            seed = System.nanoTime()
+                        )
+                        gameState = fresh
+                        finishedPitsSnapshot = null
+                        newlyUnlockedSeedId = null
+                        finishRecordedForCurrentGame = false
+                        keyboardFocusedHole = null
+                        statusMessage = null
+                        onSave(buildSave(nextActiveGame = null))
+                    }
+                } else {
+                    null
+                },
                 onExit = onExit,
                 onDismiss = { showSettings = false }
             )

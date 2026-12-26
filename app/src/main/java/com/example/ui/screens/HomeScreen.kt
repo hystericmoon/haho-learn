@@ -146,6 +146,7 @@ fun HomeScreen(
     onOpenScrapbook: () -> Unit = {},
     onOpenCoPlay: () -> Unit = {},
     onOpenMengaji: () -> Unit = {},
+    onOpenStoryCorner: () -> Unit = {},
     onOpenSusunBatik: () -> Unit = {},
     onOpenSusunBatikCollection: () -> Unit = {},
     onOpenCongklak: () -> Unit = {},
@@ -476,7 +477,9 @@ fun HomeScreen(
                                     layangan = state.layangan,
                                     damdaman = state.damdaman,
                                     kelereng = state.kelereng,
-                                    bolaBekel = state.bolaBekel
+                                    bolaBekel = state.bolaBekel,
+                                    readStoryCount = state.readStoryIds.size,
+                                    onOpenStoryCorner = onOpenStoryCorner
                                 )
                             }
 

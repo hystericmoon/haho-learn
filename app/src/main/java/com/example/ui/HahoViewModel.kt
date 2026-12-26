@@ -49,6 +49,10 @@ import com.example.data.SavedPracticeSessionStore
 import com.example.data.SchoolType
 import com.example.data.ScrapbookCatalog
 import com.example.data.ScrapbookPlacement
+import com.example.data.ScrapbookPrefsStore
+import com.example.data.ScreenTimeEngine
+import com.example.data.ScreenTimeState
+import com.example.data.StoryCatalog
 import com.example.data.SpacedRepetitionScheduler
 import com.example.data.SpeakingPhrase
 import com.example.data.StudyCardCatalog
@@ -115,6 +119,7 @@ enum class AppScreen {
     SCRAPBOOK,
     COPLAY,
     MENGAJI,
+    STORY_CORNER,
     SUSUN_BATIK,
     CONGKLAK,
     ENGKLEK,
@@ -216,6 +221,9 @@ data class HomeUiState(
     val mengajiEnabled: Boolean = false,
     val mengajiPassedPageIds: Set<String> = emptySet(),
     val juz30StageStars: Map<String, Int> = emptyMap(),
+    val readStoryIds: Set<String> = emptySet(),
+    val screenTimeState: ScreenTimeState = ScreenTimeState(),
+    val selectedModuleIds: Set<String> = com.example.data.packs.ContentPackCatalog.defaultSelectedIds(),
     val susunBatik: MiniGamePlayState = MiniGamePlayState(),
     val susunBatikStartInCollection: Boolean = false,
     val congklak: MiniGamePlayState = MiniGamePlayState(),
@@ -566,7 +574,7 @@ class HahoViewModel(
                     else -> AppScreen.HOME
                 }
 
-                val paiApproved = profile?.paiParentApproved ?: true
+                val paiApproved = true
                 val autoUpdate = profile?.autoUpdateEnabled ?: true
                 val manifestUrl = profile?.updateManifestUrl.orEmpty()
                     .ifBlank { AppUpdateManager.DEFAULT_MANIFEST_URL }
@@ -579,6 +587,11 @@ class HahoViewModel(
                 val mengajiOn = activeChild?.let { isMengajiEnabledFor(it.cloudKey) } ?: false
                 val mengajiPassed = activeChild?.let { mengajiPassedPagesFor(it.cloudKey) } ?: emptySet()
                 val juz30Stars = activeChild?.let { juz30StageStarsFor(it.cloudKey) } ?: emptyMap()
+                val readStories = activeChild?.let { StoryCatalog.readStoryIds(audioPrefs, it.cloudKey) } ?: emptySet()
+                val selectedModules = activeChild?.let {
+                    com.example.data.packs.ContentPackCatalog.selectedModuleIds(audioPrefs, it.cloudKey)
+                } ?: com.example.data.packs.ContentPackCatalog.defaultSelectedIds()
+                val currentScreenTime = ScreenTimeEngine.load(audioPrefs)
                 val susunBatik = activeChild?.let { susunBatikStateFor(it.cloudKey) } ?: MiniGamePlayState()
                 val congklak = activeChild?.let { congklakStateFor(it.cloudKey) } ?: MiniGamePlayState()
                 val engklek = activeChild?.let { engklekStateFor(it.cloudKey) } ?: MiniGamePlayState()
@@ -588,7 +601,7 @@ class HahoViewModel(
                 val bolaBekel = activeChild?.let { bolaBekelStateFor(it.cloudKey) } ?: MiniGamePlayState()
                 val activeBuddy = activeChild?.let { paperBuddyFor(it.cloudKey) } ?: PaperBuddy.ORIGAMI_BOAT
                 val scrapbookScene = activeChild?.let { scrapbookSceneFor(it.cloudKey) } ?: "kebun"
-                val scrapbookItems = activeChild?.let { scrapbookPlacementsFor(it.cloudKey) } ?: emptyList()
+                val scrapbookItems = activeChild?.let { scrapbookPlacementsFor(it.cloudKey, scrapbookScene) } ?: emptyList()
                 val pinnedIds = activeChild?.let { pinnedTopicIdsFor(it.cloudKey) } ?: emptySet()
                 val schoolType = SchoolType.fromId(activeChild?.schoolType).id
                 val effectiveSubject = if (_homeState.value.activeSubject.isAvailableIn(
@@ -645,6 +658,9 @@ class HahoViewModel(
                         mengajiEnabled = mengajiOn,
                         mengajiPassedPageIds = mengajiPassed,
                         juz30StageStars = juz30Stars,
+                        readStoryIds = readStories,
+                        screenTimeState = currentScreenTime,
+                        selectedModuleIds = selectedModules,
                         susunBatik = susunBatik,
                         congklak = congklak,
                         engklek = engklek,
@@ -2650,10 +2666,10 @@ class HahoViewModel(
     // --- Wave 2 Studios: Tracing, Speaking, Scrapbook, Co-Play, Exam Pinning & Weekly Worksheet ---
 
     private fun scrapbookSceneFor(cloudKey: Long): String =
-        audioPrefs.getString("scrapbook_scene_$cloudKey", "kebun").orEmpty().ifBlank { "kebun" }
+        ScrapbookPrefsStore.activeSceneFor(audioPrefs, cloudKey)
 
-    private fun scrapbookPlacementsFor(cloudKey: Long): List<ScrapbookPlacement> =
-        ScrapbookCatalog.decodePlacements(audioPrefs.getString("scrapbook_items_$cloudKey", null))
+    private fun scrapbookPlacementsFor(cloudKey: Long, sceneId: String): List<ScrapbookPlacement> =
+        ScrapbookPrefsStore.placementsFor(audioPrefs, cloudKey, sceneId)
 
     private fun pinnedTopicIdsFor(cloudKey: Long): Set<String> =
         audioPrefs.getStringSet("pinned_topics_$cloudKey", emptySet()).orEmpty().toSet()
@@ -2762,8 +2778,14 @@ class HahoViewModel(
     fun selectScrapbookScene(sceneId: String) {
         val st = _homeState.value
         val activeChild = st.childProfiles.firstOrNull { it.id == st.activeChildId } ?: return
-        audioPrefs.edit().putString("scrapbook_scene_${activeChild.cloudKey}", sceneId).apply()
-        _homeState.update { it.copy(scrapbookSceneId = sceneId) }
+        ScrapbookPrefsStore.setActiveScene(audioPrefs, activeChild.cloudKey, sceneId)
+        val scenePlacements = ScrapbookPrefsStore.placementsFor(audioPrefs, activeChild.cloudKey, sceneId)
+        _homeState.update {
+            it.copy(
+                scrapbookSceneId = sceneId,
+                scrapbookPlacements = scenePlacements
+            )
+        }
     }
 
     fun updateScrapbookPlacements(placements: List<ScrapbookPlacement>) {
@@ -2772,7 +2794,7 @@ class HahoViewModel(
         if (placements.size > st.scrapbookPlacements.size) {
             com.example.audio.ClaySoundEffects.sticker()
         }
-        audioPrefs.edit().putString("scrapbook_items_${activeChild.cloudKey}", ScrapbookCatalog.encodePlacements(placements)).apply()
+        ScrapbookPrefsStore.savePlacements(audioPrefs, activeChild.cloudKey, st.scrapbookSceneId, placements)
         _homeState.update { it.copy(scrapbookPlacements = placements) }
     }
 
@@ -2789,6 +2811,89 @@ class HahoViewModel(
     fun openMengaji() {
         speaker.stop()
         _homeState.update { it.copy(screen = AppScreen.MENGAJI) }
+    }
+
+    fun openStoryCorner() {
+        speaker.stop()
+        _homeState.update { it.copy(screen = AppScreen.STORY_CORNER) }
+    }
+
+    fun markStoryCompleted(storyId: String) {
+        val st = _homeState.value
+        val activeChild = st.childProfiles.firstOrNull { it.id == st.activeChildId } ?: return
+        val firstTime = StoryCatalog.markStoryRead(audioPrefs, activeChild.cloudKey, storyId)
+        val updatedRead = StoryCatalog.readStoryIds(audioPrefs, activeChild.cloudKey)
+        _homeState.update { it.copy(readStoryIds = updatedRead) }
+        if (firstTime) {
+            awardStudioStar()
+        }
+    }
+
+    fun speakStoryText(text: String) {
+        speaker.speak(SpeechUnits.option(text, SpeechUnits.ID))
+    }
+
+    fun stopStorySpeech() {
+        speaker.stop()
+    }
+
+    // --- Screen-Time Timer (Parent-configured daily limit) ---
+
+    fun recordScreenTimeTick(deltaSeconds: Int = 15) {
+        val today = ScreenTimeEngine.todayKey()
+        val current = ScreenTimeEngine.load(audioPrefs, today)
+        if (!current.isEnabled || current.unlockedForToday || current.isLimitReached) {
+            if (_homeState.value.screenTimeState != current) {
+                _homeState.update { it.copy(screenTimeState = current) }
+            }
+            return
+        }
+        val updated = ScreenTimeEngine.addElapsedSeconds(current, deltaSeconds, today)
+        ScreenTimeEngine.save(audioPrefs, updated)
+        _homeState.update { it.copy(screenTimeState = updated) }
+    }
+
+    fun setScreenTimeLimit(minutes: Int) {
+        val today = ScreenTimeEngine.todayKey()
+        val updated = ScreenTimeEngine.setLimitMinutes(ScreenTimeEngine.load(audioPrefs, today), minutes, today)
+        ScreenTimeEngine.save(audioPrefs, updated)
+        _homeState.update { it.copy(screenTimeState = updated) }
+    }
+
+    fun grantScreenTimeBonus(minutes: Int = 15) {
+        val today = ScreenTimeEngine.todayKey()
+        val updated = ScreenTimeEngine.grantBonusMinutes(ScreenTimeEngine.load(audioPrefs, today), minutes, today)
+        ScreenTimeEngine.save(audioPrefs, updated)
+        _homeState.update { it.copy(screenTimeState = updated) }
+    }
+
+    fun unlockScreenTimeToday() {
+        val today = ScreenTimeEngine.todayKey()
+        val updated = ScreenTimeEngine.unlockForToday(ScreenTimeEngine.load(audioPrefs, today), today)
+        ScreenTimeEngine.save(audioPrefs, updated)
+        _homeState.update { it.copy(screenTimeState = updated) }
+    }
+
+    fun resetScreenTimeToday() {
+        val today = ScreenTimeEngine.todayKey()
+        val updated = ScreenTimeEngine.resetToday(ScreenTimeEngine.load(audioPrefs, today), today)
+        ScreenTimeEngine.save(audioPrefs, updated)
+        _homeState.update { it.copy(screenTimeState = updated) }
+    }
+
+    // --- Modular Onboarding & Content Packs ---
+
+    fun toggleOnboardingModule(moduleId: String) {
+        val st = _homeState.value
+        val activeChild = st.childProfiles.firstOrNull { it.id == st.activeChildId } ?: return
+        val next = st.selectedModuleIds.toMutableSet()
+        if (!next.add(moduleId)) next.remove(moduleId)
+        com.example.data.packs.ContentPackCatalog.saveSelectedModuleIds(audioPrefs, activeChild.cloudKey, next)
+        _homeState.update { it.copy(selectedModuleIds = next) }
+    }
+
+    fun clearJuz30OfflineAudio(context: android.content.Context): Long {
+        return com.example.data.packs.ContentPackCatalog.clearJuz30AudioCache(context)
     }
 
     fun openSusunBatik(startInCollection: Boolean = false) {

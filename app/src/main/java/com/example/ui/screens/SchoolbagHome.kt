@@ -2472,7 +2472,9 @@ internal fun StudioRoom(
     layangan: SusunBatikPlayState = SusunBatikPlayState(),
     damdaman: SusunBatikPlayState = SusunBatikPlayState(),
     kelereng: SusunBatikPlayState = SusunBatikPlayState(),
-    bolaBekel: SusunBatikPlayState = SusunBatikPlayState()
+    bolaBekel: SusunBatikPlayState = SusunBatikPlayState(),
+    readStoryCount: Int = 0,
+    onOpenStoryCorner: () -> Unit = {}
 ) {
     var viewingGamesFolder by rememberSaveable { mutableStateOf(false) }
 
@@ -2878,6 +2880,10 @@ internal fun StudioRoom(
                 }
 
                 if (isPhoneLandscape) {
+                    StoryCornerBannerCard(
+                        readCount = readStoryCount,
+                        onClick = onOpenStoryCorner
+                    )
                     Row(
                         modifier = Modifier.fillMaxWidth(),
                         horizontalArrangement = Arrangement.spacedBy(10.dp)
@@ -2940,6 +2946,10 @@ internal fun StudioRoom(
                         }
                     }
                 } else {
+                    StoryCornerBannerCard(
+                        readCount = readStoryCount,
+                        onClick = onOpenStoryCorner
+                    )
                     Row(
                         modifier = Modifier.fillMaxWidth(),
                         horizontalArrangement = Arrangement.spacedBy(if (isWide) 16.dp else 12.dp)

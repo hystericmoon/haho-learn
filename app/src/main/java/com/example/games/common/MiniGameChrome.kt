@@ -377,7 +377,7 @@ fun MiniGameHelpDialog(
     }
 }
 
-/** In-game "Pengaturan" dialog usable across all 6 Indonesian mini games. */
+/** In-game "Pengaturan" dialog usable across all 7 Indonesian mini games. */
 @Composable
 fun MiniGameSettingsDialog(
     title: String,
@@ -387,8 +387,11 @@ fun MiniGameSettingsDialog(
     onExit: () -> Unit,
     onDismiss: () -> Unit,
     onOpenCollection: (() -> Unit)? = null,
-    collectionLabel: String = "Lihat Koleksi"
+    collectionLabel: String = "Lihat Koleksi",
+    onResetGame: (() -> Unit)? = null
 ) {
+    var confirmReset by remember { mutableStateOf(false) }
+
     Dialog(onDismissRequest = onDismiss) {
         Column(
             modifier = Modifier
@@ -405,6 +408,56 @@ fun MiniGameSettingsDialog(
                 .testTag("mini_game_settings_dialog"),
             verticalArrangement = Arrangement.spacedBy(12.dp)
         ) {
+            if (confirmReset && onResetGame != null) {
+                Text(
+                    text = "Mulai Ulang $title?",
+                    style = MaterialTheme.typography.titleLarge.copy(
+                        fontFamily = ChromeHeadingFont,
+                        fontWeight = FontWeight.ExtraBold
+                    ),
+                    color = ChromeInk,
+                    modifier = Modifier.semantics { heading() }
+                )
+                Text(
+                    text = "Permainan ini akan dimulai dari awal. Tiket bermain tidak akan berkurang lagi.",
+                    style = MaterialTheme.typography.bodyMedium.copy(
+                        fontFamily = ChromeBodyFont,
+                        fontWeight = FontWeight.SemiBold
+                    ),
+                    color = ChromeMuted
+                )
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                ) {
+                    ChromeDialogButton(
+                        text = "Batal",
+                        onClick = { confirmReset = false },
+                        fillColor = ChromeSurface,
+                        lipColor = ChromeLip,
+                        minHeight = 50.dp,
+                        modifier = Modifier
+                            .weight(1f)
+                            .testTag("mini_game_reset_cancel_btn")
+                    )
+                    ChromeDialogButton(
+                        text = "Ya, Mulai Ulang",
+                        onClick = {
+                            confirmReset = false
+                            onDismiss()
+                            onResetGame()
+                        },
+                        fillColor = ChromeYellow,
+                        lipColor = ChromeYellowLip,
+                        minHeight = 50.dp,
+                        modifier = Modifier
+                            .weight(1f)
+                            .testTag("mini_game_reset_confirm_btn")
+                    )
+                }
+                return@Column
+            }
+
             Row(
                 modifier = Modifier.fillMaxWidth(),
                 verticalAlignment = Alignment.CenterVertically,
@@ -483,6 +536,19 @@ fun MiniGameSettingsDialog(
             }
 
             HorizontalDivider(thickness = 1.dp, color = ChromeLip.copy(alpha = 0.55f))
+
+            if (onResetGame != null) {
+                ChromeDialogButton(
+                    text = "Mulai Ulang",
+                    onClick = { confirmReset = true },
+                    fillColor = Color(0xFFFFEFC7),
+                    lipColor = ChromeYellowLip,
+                    minHeight = 50.dp,
+                    modifier = Modifier
+                        .fillMaxWidth()
+                        .testTag("mini_game_reset_btn")
+                )
+            }
 
             ChromeDialogButton(
                 text = "Cara Main",

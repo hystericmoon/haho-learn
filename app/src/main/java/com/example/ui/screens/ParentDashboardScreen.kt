@@ -103,6 +103,11 @@ fun ParentDashboardScreen(
     onToggleBolaBekel: (Boolean) -> Unit = {},
     onSelectSusunBatikLimit: (Int) -> Unit = {},
     onToggleMiniGameFreePlay: (Boolean) -> Unit = {},
+    onSelectScreenTimeLimit: (Int) -> Unit = {},
+    onGrantScreenTimeBonus: () -> Unit = {},
+    onUnlockScreenTimeToday: () -> Unit = {},
+    onResetScreenTimeToday: () -> Unit = {},
+    onClearJuz30Cache: () -> Long = { 0L },
     onSelectSchoolType: (SchoolType) -> Unit = {},
     onToggleAutoUpdate: (Boolean) -> Unit,
     onSaveUpdateManifestUrl: (String) -> Unit,
@@ -382,6 +387,11 @@ fun ParentDashboardScreen(
                         onToggleBolaBekel = onToggleBolaBekel,
                         onSelectSusunBatikLimit = onSelectSusunBatikLimit,
                         onToggleMiniGameFreePlay = onToggleMiniGameFreePlay,
+                        onSelectScreenTimeLimit = onSelectScreenTimeLimit,
+                        onGrantScreenTimeBonus = onGrantScreenTimeBonus,
+                        onUnlockScreenTimeToday = onUnlockScreenTimeToday,
+                        onResetScreenTimeToday = onResetScreenTimeToday,
+                        onClearJuz30Cache = onClearJuz30Cache,
                         onSyncCloudNow = onSyncCloudNow,
                         onSignInGoogle = onSignInGoogle,
                         onSignOutGoogle = onSignOutGoogle,
@@ -661,6 +671,11 @@ private fun SettingsTabBody(
     onToggleBolaBekel: (Boolean) -> Unit,
     onSelectSusunBatikLimit: (Int) -> Unit,
     onToggleMiniGameFreePlay: (Boolean) -> Unit,
+    onSelectScreenTimeLimit: (Int) -> Unit,
+    onGrantScreenTimeBonus: () -> Unit,
+    onUnlockScreenTimeToday: () -> Unit,
+    onResetScreenTimeToday: () -> Unit,
+    onClearJuz30Cache: () -> Long,
     onSyncCloudNow: () -> Unit,
     onSignInGoogle: () -> Unit,
     onSignOutGoogle: () -> Unit,
@@ -706,6 +721,13 @@ private fun SettingsTabBody(
                 SoundEffectsToggleCard(
                     sfxEnabled = homeState.sfxEnabled,
                     onToggleSfx = onToggleSfx
+                )
+                ScreenTimeSettingsCard(
+                    state = homeState.screenTimeState,
+                    onSelectLimitMinutes = onSelectScreenTimeLimit,
+                    onGrantBonusMinutes = onGrantScreenTimeBonus,
+                    onUnlockToday = onUnlockScreenTimeToday,
+                    onResetToday = onResetScreenTimeToday
                 )
                 SusunBatikSettingsCard(
                     state = homeState.susunBatik,
@@ -777,6 +799,12 @@ private fun SettingsTabBody(
                     onDownloadAndInstallUpdate = onDownloadAndInstallUpdate,
                     onResetContentOverlays = onResetContentOverlays
                 )
+                ContentPacksSettingsCard(
+                    childCloudKey = homeState.childProfiles
+                        .firstOrNull { it.id == homeState.activeChildId }
+                        ?.cloudKey ?: homeState.activeChildId,
+                    onClearJuz30Cache = onClearJuz30Cache
+                )
             }
         }
     } else {
@@ -812,6 +840,13 @@ private fun SettingsTabBody(
             SoundEffectsToggleCard(
                 sfxEnabled = homeState.sfxEnabled,
                 onToggleSfx = onToggleSfx
+            )
+            ScreenTimeSettingsCard(
+                state = homeState.screenTimeState,
+                onSelectLimitMinutes = onSelectScreenTimeLimit,
+                onGrantBonusMinutes = onGrantScreenTimeBonus,
+                onUnlockToday = onUnlockScreenTimeToday,
+                onResetToday = onResetScreenTimeToday
             )
             SusunBatikSettingsCard(
                 state = homeState.susunBatik,
@@ -880,6 +915,12 @@ private fun SettingsTabBody(
                 onCheckUpdatesNow = onCheckUpdatesNow,
                 onDownloadAndInstallUpdate = onDownloadAndInstallUpdate,
                 onResetContentOverlays = onResetContentOverlays
+            )
+            ContentPacksSettingsCard(
+                childCloudKey = homeState.childProfiles
+                    .firstOrNull { it.id == homeState.activeChildId }
+                    ?.cloudKey ?: homeState.activeChildId,
+                onClearJuz30Cache = onClearJuz30Cache
             )
         }
     }

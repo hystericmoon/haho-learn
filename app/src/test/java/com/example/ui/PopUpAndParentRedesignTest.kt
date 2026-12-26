@@ -200,7 +200,7 @@ class PopUpAndParentRedesignTest {
             }
             composeRule.onNodeWithTag("school_type_umum").assertIsDisplayed()
             composeRule.onNodeWithTag("toggle_baina_yadaik_switch").assertIsDisplayed()
-            composeRule.onNodeWithTag("toggle_pai_approval_button").performScrollTo().assertIsDisplayed()
+            composeRule.onNodeWithTag("pai_always_on_badge").performScrollTo().assertIsDisplayed()
             composeRule.onNodeWithTag("cp_subject_row_matematika").performScrollTo().assertIsDisplayed()
 
             // Expand Matematika CP accordion on tap

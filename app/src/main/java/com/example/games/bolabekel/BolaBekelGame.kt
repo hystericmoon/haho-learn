@@ -547,6 +547,24 @@ fun BolaBekelGame(
                     screen = BolaBekelScreen.COLLECTION
                 },
                 collectionLabel = BolaBekelStrings.COLLECTION,
+                onResetGame = if (screen == BolaBekelScreen.PLAY) {
+                    {
+                        val fresh = BolaBekelEngine.createGame(
+                            count = countChoice,
+                            mode = modeChoice,
+                            speed = speedChoice,
+                            seed = System.nanoTime() and 0x7FFFFFL
+                        )
+                        activeState = fresh
+                        noticeText = null
+                        newlyUnlocked = null
+                        finishedNotified = false
+                        controller.stopBall()
+                        persist(fresh)
+                    }
+                } else {
+                    null
+                },
                 onExit = onExit,
                 onDismiss = { showSettings = false }
             )

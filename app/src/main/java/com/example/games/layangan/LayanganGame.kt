@@ -615,6 +615,28 @@ fun LayanganGame(
                     screen = LayanganScreen.COLLECTION
                 },
                 collectionLabel = "Koleksi Layangan",
+                onResetGame = if (screen == LayanganScreen.PLAY) {
+                    {
+                        val fresh = LayanganEngine.createGame(
+                            mode = selectedMode,
+                            level = selectedLevel,
+                            shape = selectedShape,
+                            sky = selectedSky,
+                            motif = currentSave.selectedMotif,
+                            seed = System.nanoTime()
+                        )
+                        holder.state = fresh
+                        holder.feedbackText = null
+                        holder.confettiActive = false
+                        unlockedOnFinish = null
+                        currentSave = currentSave.copy(activeGame = null)
+                        onSave(currentSave)
+                        syncHud(fresh)
+                        frameTick.longValue++
+                    }
+                } else {
+                    null
+                },
                 onExit = onExit,
                 onDismiss = { showSettings = false }
             )
