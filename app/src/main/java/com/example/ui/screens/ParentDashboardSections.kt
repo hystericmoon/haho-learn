@@ -1055,10 +1055,13 @@ internal fun SusunBatikSettingsCard(
     onToggleDamdaman: (Boolean) -> Unit = {},
     kelerengState: SusunBatikPlayState = SusunBatikPlayState(),
     onToggleKelereng: (Boolean) -> Unit = {},
+    bolaBekelState: SusunBatikPlayState = SusunBatikPlayState(),
+    onToggleBolaBekel: (Boolean) -> Unit = {},
     onToggleFreePlay: (Boolean) -> Unit = {}
 ) {
     val anyEnabled = state.enabled || congklakState.enabled || engklekState.enabled ||
-        layanganState.enabled || damdamanState.enabled || kelerengState.enabled
+        layanganState.enabled || damdamanState.enabled || kelerengState.enabled ||
+        bolaBekelState.enabled
     ClayGlassCard(
         fillColor = if (anyEnabled) ClayMintTint else ClayGlassWhite,
         lipColor = ClayCardLip,
@@ -1326,6 +1329,50 @@ internal fun SusunBatikSettingsCard(
                     modifier = Modifier
                         .testTag("toggle_kelereng_switch")
                         .semantics { contentDescription = "Main Kelereng" }
+                )
+            }
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(10.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Image(
+                    painter = painterResource(id = R.drawable.bkl_tile),
+                    contentDescription = null,
+                    contentScale = ContentScale.Crop,
+                    modifier = Modifier
+                        .size(38.dp)
+                        .clip(RoundedCornerShape(10.dp))
+                )
+                Column(modifier = Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                    Text(
+                        text = "Main Bola Bekel",
+                        style = MaterialTheme.typography.titleSmall.copy(fontWeight = FontWeight.ExtraBold),
+                        color = ClayCocoa
+                    )
+                    Text(
+                        text = if (bolaBekelState.enabled) {
+                            "Aktif · Muncul di Studio Belajar"
+                        } else {
+                            "Tidak aktif · Disembunyikan dari Studio Belajar"
+                        },
+                        style = MaterialTheme.typography.bodySmall,
+                        color = ClayCocoa
+                    )
+                }
+                Switch(
+                    checked = bolaBekelState.enabled,
+                    onCheckedChange = onToggleBolaBekel,
+                    colors = SwitchDefaults.colors(
+                        checkedThumbColor = SurfaceWhite,
+                        checkedTrackColor = ForestTeal,
+                        uncheckedThumbColor = ClayCocoa,
+                        uncheckedTrackColor = ClayGlassWhite,
+                        uncheckedBorderColor = ClayCardLip
+                    ),
+                    modifier = Modifier
+                        .testTag("toggle_bola_bekel_switch")
+                        .semantics { contentDescription = "Main Bola Bekel" }
                 )
             }
             Text(

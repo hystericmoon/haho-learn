@@ -240,6 +240,10 @@ fun HahoLearnApp(
                     kelerengPrefs = app.getSharedPreferences(
                         com.example.ui.screens.KELERENG_PREFS,
                         Context.MODE_PRIVATE
+                    ),
+                    bolaBekelPrefs = app.getSharedPreferences(
+                        com.example.ui.screens.BOLA_BEKEL_PREFS,
+                        Context.MODE_PRIVATE
                     )
                 )
             }
@@ -380,6 +384,8 @@ internal fun HahoAppContent(
                     onOpenDamdamanCollection = { viewModel.openDamdaman(startInCollection = true) },
                     onOpenKelereng = viewModel::openKelereng,
                     onOpenKelerengCollection = { viewModel.openKelereng(startInCollection = true) },
+                    onOpenBolaBekel = viewModel::openBolaBekel,
+                    onOpenBolaBekelCollection = { viewModel.openBolaBekel(startInCollection = true) },
                     onSpeakUiText = viewModel::speakUiText,
                     onLaunchPinnedTopic = viewModel::launchPinnedTopic,
                     onOpenPhonicsStudio = viewModel::openPhonicsStudio,
@@ -622,6 +628,20 @@ internal fun HahoAppContent(
                 )
             }
 
+            AppScreen.BOLA_BEKEL -> {
+                val activeCloudKey = homeState.childProfiles
+                    .firstOrNull { it.id == homeState.activeChildId }
+                    ?.cloudKey ?: homeState.activeChildId
+                com.example.ui.screens.BolaBekelHost(
+                    childCloudKey = activeCloudKey,
+                    onExit = viewModel::exitActivity,
+                    canStartRound = homeState.bolaBekel.canStartRound,
+                    onRoundStarted = viewModel::onBolaBekelRoundStarted,
+                    startInCollection = homeState.bolaBekelStartInCollection,
+                    dailyLimitReached = homeState.bolaBekel.limitReached
+                )
+            }
+
             AppScreen.PARENT_PIN_GATE -> {
                 ParentPinGateScreen(
                     state = parentState,
@@ -658,6 +678,7 @@ internal fun HahoAppContent(
                     onToggleLayangan = viewModel::setLayanganEnabled,
                     onToggleDamdaman = viewModel::setDamdamanEnabled,
                     onToggleKelereng = viewModel::setKelerengEnabled,
+                    onToggleBolaBekel = viewModel::setBolaBekelEnabled,
                     onSelectSusunBatikLimit = viewModel::setSusunBatikDailyLimit,
                     onToggleMiniGameFreePlay = viewModel::setMiniGameFreePlay,
                     onSelectSessionSize = viewModel::setSessionSize,

@@ -17,6 +17,8 @@ import com.example.data.MiniGamePlayState
 import com.example.data.PlayTicketEarn
 import com.example.data.PlayTicketEngine
 import com.example.data.PlayTicketState
+import com.example.games.bolabekel.BolaBekelSave
+import com.example.games.bolabekel.fromJsonString
 import com.example.games.congklak.CongklakSave
 import com.example.games.engklek.EngklekSave
 import com.example.games.damdaman.DamdamanSave
@@ -25,6 +27,7 @@ import com.example.games.kelereng.KelerengSave
 import com.example.games.kelereng.fromJsonString
 import com.example.games.layangan.LayanganSave
 import com.example.games.susunbatik.SusunBatikSave
+import com.example.ui.screens.bolaBekelSaveKey
 import com.example.ui.screens.congklakSaveKey
 import com.example.ui.screens.damdamanSaveKey
 import com.example.ui.screens.engklekSaveKey
@@ -118,6 +121,7 @@ enum class AppScreen {
     LAYANGAN,
     DAMDAMAN,
     KELERENG,
+    BOLA_BEKEL,
     PARENT_PIN_GATE,
     PARENT_DASHBOARD
 }
@@ -224,6 +228,8 @@ data class HomeUiState(
     val damdamanStartInCollection: Boolean = false,
     val kelereng: MiniGamePlayState = MiniGamePlayState(),
     val kelerengStartInCollection: Boolean = false,
+    val bolaBekel: MiniGamePlayState = MiniGamePlayState(),
+    val bolaBekelStartInCollection: Boolean = false,
     val schoolType: String = SchoolType.UMUM.id,
     val sessionSize: Int = DynamicQuestionEngine.DEFAULT_SESSION_SIZE,
     val sfxEnabled: Boolean = true,
@@ -417,7 +423,8 @@ class HahoViewModel(
     private val engklekPrefs: SharedPreferences? = null,
     private val layanganPrefs: SharedPreferences? = null,
     private val damdamanPrefs: SharedPreferences? = null,
-    private val kelerengPrefs: SharedPreferences? = null
+    private val kelerengPrefs: SharedPreferences? = null,
+    private val bolaBekelPrefs: SharedPreferences? = null
 ) : ViewModel() {
 
     private val _homeState = MutableStateFlow(
@@ -548,6 +555,7 @@ class HahoViewModel(
                     currentScreen == AppScreen.LAYANGAN ||
                     currentScreen == AppScreen.DAMDAMAN ||
                     currentScreen == AppScreen.KELERENG ||
+                    currentScreen == AppScreen.BOLA_BEKEL ||
                     currentScreen == AppScreen.PARENT_PIN_GATE ||
                     currentScreen == AppScreen.PARENT_DASHBOARD
 
@@ -577,6 +585,7 @@ class HahoViewModel(
                 val layangan = activeChild?.let { layanganStateFor(it.cloudKey) } ?: MiniGamePlayState()
                 val damdaman = activeChild?.let { damdamanStateFor(it.cloudKey) } ?: MiniGamePlayState()
                 val kelereng = activeChild?.let { kelerengStateFor(it.cloudKey) } ?: MiniGamePlayState()
+                val bolaBekel = activeChild?.let { bolaBekelStateFor(it.cloudKey) } ?: MiniGamePlayState()
                 val activeBuddy = activeChild?.let { paperBuddyFor(it.cloudKey) } ?: PaperBuddy.ORIGAMI_BOAT
                 val scrapbookScene = activeChild?.let { scrapbookSceneFor(it.cloudKey) } ?: "kebun"
                 val scrapbookItems = activeChild?.let { scrapbookPlacementsFor(it.cloudKey) } ?: emptyList()
@@ -642,6 +651,7 @@ class HahoViewModel(
                         layangan = layangan,
                         damdaman = damdaman,
                         kelereng = kelereng,
+                        bolaBekel = bolaBekel,
                         schoolType = schoolType,
                         autoUpdateEnabled = autoUpdate,
                         updateManifestUrl = manifestUrl,
@@ -1188,13 +1198,17 @@ class HahoViewModel(
     private fun isKelerengEnabledFor(cloudKey: Long): Boolean =
         runCatching { audioPrefs.getBoolean("kelereng_on_$cloudKey", true) }.getOrDefault(true)
 
+    private fun isBolaBekelEnabledFor(cloudKey: Long): Boolean =
+        runCatching { audioPrefs.getBoolean("bola_bekel_on_$cloudKey", true) }.getOrDefault(true)
+
     private fun isAnyMiniGameEnabledFor(cloudKey: Long): Boolean =
         isSusunBatikEnabledFor(cloudKey) ||
             isCongklakEnabledFor(cloudKey) ||
             isEngklekEnabledFor(cloudKey) ||
             isLayanganEnabledFor(cloudKey) ||
             isDamdamanEnabledFor(cloudKey) ||
-            isKelerengEnabledFor(cloudKey)
+            isKelerengEnabledFor(cloudKey) ||
+            isBolaBekelEnabledFor(cloudKey)
 
     private fun miniGameDailyLimitFor(cloudKey: Long): Int = PlayTicketEngine.sanitizeLimit(
         runCatching {
@@ -1243,6 +1257,12 @@ class HahoViewModel(
         val raw = runCatching { kelerengPrefs?.getString(kelerengSaveKey(cloudKey), null) }.getOrNull()
         val game = KelerengSave.fromJsonString(raw).activeGame ?: return false
         return game.firstShotMade && !game.isFinished
+    }
+
+    private fun isBolaBekelInProgress(cloudKey: Long): Boolean {
+        val raw = runCatching { bolaBekelPrefs?.getString(bolaBekelSaveKey(cloudKey), null) }.getOrNull()
+        val game = BolaBekelSave.fromJsonString(raw).activeGame ?: return false
+        return game.firstTossMade && !game.isFinished
     }
 
     private fun isMiniGameFreePlayFor(cloudKey: Long): Boolean =
@@ -1320,6 +1340,18 @@ class HahoViewModel(
         )
     }
 
+    private fun bolaBekelStateFor(cloudKey: Long): MiniGamePlayState {
+        val tickets = PlayTicketEngine.rollOver(playTicketsFor(cloudKey), DailyMissionEngine.todayDateKey())
+        return MiniGamePlayState(
+            enabled = isBolaBekelEnabledFor(cloudKey),
+            tickets = tickets.balance,
+            dailyLimit = miniGameDailyLimitFor(cloudKey),
+            playedToday = tickets.playedToday,
+            inProgress = isBolaBekelInProgress(cloudKey),
+            freePlay = isMiniGameFreePlayFor(cloudKey)
+        )
+    }
+
     private fun activeChild(): ChildProfileEntity? {
         val state = _homeState.value
         return state.childProfiles.firstOrNull { it.id == state.activeChildId }
@@ -1333,6 +1365,7 @@ class HahoViewModel(
         val freshLayangan = layanganStateFor(child.cloudKey)
         val freshDamdaman = damdamanStateFor(child.cloudKey)
         val freshKelereng = kelerengStateFor(child.cloudKey)
+        val freshBolaBekel = bolaBekelStateFor(child.cloudKey)
         _homeState.update {
             it.copy(
                 susunBatik = freshBatik,
@@ -1340,7 +1373,8 @@ class HahoViewModel(
                 engklek = freshEngklek,
                 layangan = freshLayangan,
                 damdaman = freshDamdaman,
-                kelereng = freshKelereng
+                kelereng = freshKelereng,
+                bolaBekel = freshBolaBekel
             )
         }
     }
@@ -1405,6 +1439,9 @@ class HahoViewModel(
     /** Called by Kelereng when a new match gets its first valid flick. */
     fun onKelerengRoundStarted() = spendPlayTicket()
 
+    /** Called by Bola Bekel when a new match gets its first toss. */
+    fun onBolaBekelRoundStarted() = spendPlayTicket()
+
     fun setSusunBatikEnabled(enabled: Boolean) {
         val child = activeChild() ?: return
         audioPrefs.edit().putBoolean("susun_batik_on_${child.cloudKey}", enabled).apply()
@@ -1441,6 +1478,12 @@ class HahoViewModel(
         refreshMiniGames()
     }
 
+    fun setBolaBekelEnabled(enabled: Boolean) {
+        val child = activeChild() ?: return
+        audioPrefs.edit().putBoolean("bola_bekel_on_${child.cloudKey}", enabled).apply()
+        refreshMiniGames()
+    }
+
     fun setSusunBatikDailyLimit(limit: Int) {
         val child = activeChild() ?: return
         audioPrefs.edit()
@@ -1463,6 +1506,7 @@ class HahoViewModel(
         layanganPrefs?.edit()?.remove(layanganSaveKey(cloudKey))?.apply()
         damdamanPrefs?.edit()?.remove(damdamanSaveKey(cloudKey))?.apply()
         kelerengPrefs?.edit()?.remove(kelerengSaveKey(cloudKey))?.apply()
+        bolaBekelPrefs?.edit()?.remove(bolaBekelSaveKey(cloudKey))?.apply()
     }
 
     fun setSchoolType(schoolType: SchoolType) {
@@ -1491,6 +1535,7 @@ class HahoViewModel(
                         .remove("layangan_on_$cloudKey")
                         .remove("damdaman_on_$cloudKey")
                         .remove("kelereng_on_$cloudKey")
+                        .remove("bola_bekel_on_$cloudKey")
                         .remove("susun_batik_limit_$cloudKey")
                         .apply()
                 }
@@ -2791,6 +2836,14 @@ class HahoViewModel(
         refreshMiniGames()
         _homeState.update {
             it.copy(screen = AppScreen.KELERENG, kelerengStartInCollection = startInCollection)
+        }
+    }
+
+    fun openBolaBekel(startInCollection: Boolean = false) {
+        speaker.stop()
+        refreshMiniGames()
+        _homeState.update {
+            it.copy(screen = AppScreen.BOLA_BEKEL, bolaBekelStartInCollection = startInCollection)
         }
     }
 

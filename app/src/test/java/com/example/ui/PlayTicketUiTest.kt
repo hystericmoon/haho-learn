@@ -108,6 +108,7 @@ class PlayTicketUiTest {
         layangan: SusunBatikPlayState = SusunBatikPlayState(),
         damdaman: SusunBatikPlayState = SusunBatikPlayState(),
         kelereng: SusunBatikPlayState = SusunBatikPlayState(),
+        bolaBekel: SusunBatikPlayState = SusunBatikPlayState(),
         autoRead: Boolean = false
     ) {
         var state by remember {
@@ -123,7 +124,8 @@ class PlayTicketUiTest {
                     engklek = engklek,
                     layangan = layangan,
                     damdaman = damdaman,
-                    kelereng = kelereng
+                    kelereng = kelereng,
+                    bolaBekel = bolaBekel
                 )
             )
         }
@@ -197,7 +199,7 @@ class PlayTicketUiTest {
     fun tileIsHiddenWhenSwitchedOff() {
         for (qualifiers in listOf(tablet, phone, "+w740dp-h360dp-land-xhdpi")) {
             val off = SusunBatikPlayState(enabled = false, tickets = 2)
-            show(qualifiers, 1f, { Home(off, congklak = off, engklek = off, layangan = off, damdaman = off, kelereng = off) }) {
+            show(qualifiers, 1f, { Home(off, congklak = off, engklek = off, layangan = off, damdaman = off, kelereng = off, bolaBekel = off) }) {
                 folder().assertDoesNotExist()
                 tile().assertDoesNotExist()
                 composeRule.onNodeWithTag("susun_batik_badge", useUnmergedTree = true).assertDoesNotExist()
@@ -368,6 +370,7 @@ class PlayTicketUiTest {
             var layangan by mutableStateOf(SusunBatikPlayState())
             var damdaman by mutableStateOf(SusunBatikPlayState())
             var kelereng by mutableStateOf(SusunBatikPlayState())
+            var bolaBekel by mutableStateOf(SusunBatikPlayState())
             show(qualifiers, scale, {
                 Column(modifier = androidx.compose.ui.Modifier.verticalScroll(rememberScrollState())) {
                     SusunBatikSettingsCard(
@@ -377,12 +380,14 @@ class PlayTicketUiTest {
                         layanganState = layangan,
                         damdamanState = damdaman,
                         kelerengState = kelereng,
+                        bolaBekelState = bolaBekel,
                         onToggle = { play = play.copy(enabled = it) },
                         onToggleCongklak = { congklak = congklak.copy(enabled = it) },
                         onToggleEngklek = { engklek = engklek.copy(enabled = it) },
                         onToggleLayangan = { layangan = layangan.copy(enabled = it) },
                         onToggleDamdaman = { damdaman = damdaman.copy(enabled = it) },
                         onToggleKelereng = { kelereng = kelereng.copy(enabled = it) },
+                        onToggleBolaBekel = { bolaBekel = bolaBekel.copy(enabled = it) },
                         onToggleFreePlay = { enabled ->
                             play = play.copy(freePlay = enabled)
                             congklak = congklak.copy(freePlay = enabled)
@@ -390,6 +395,7 @@ class PlayTicketUiTest {
                             layangan = layangan.copy(freePlay = enabled)
                             damdaman = damdaman.copy(freePlay = enabled)
                             kelereng = kelereng.copy(freePlay = enabled)
+                            bolaBekel = bolaBekel.copy(freePlay = enabled)
                         },
                         onSelectLimit = {
                             choices += it
@@ -399,6 +405,7 @@ class PlayTicketUiTest {
                             layangan = layangan.copy(dailyLimit = it)
                             damdaman = damdaman.copy(dailyLimit = it)
                             kelereng = kelereng.copy(dailyLimit = it)
+                            bolaBekel = bolaBekel.copy(dailyLimit = it)
                         }
                     )
                 }
@@ -409,6 +416,7 @@ class PlayTicketUiTest {
                 composeRule.onNodeWithText("Main Layangan").performScrollTo().assertIsDisplayed()
                 composeRule.onNodeWithText("Main Dam-daman").performScrollTo().assertIsDisplayed()
                 composeRule.onNodeWithText("Main Kelereng").performScrollTo().assertIsDisplayed()
+                composeRule.onNodeWithText("Main Bola Bekel").performScrollTo().assertIsDisplayed()
                 composeRule.onNodeWithText("1 permainan").performScrollTo().assertIsDisplayed()
                 composeRule.onNodeWithText("2 permainan").performScrollTo().assertIsDisplayed()
                 composeRule.onNodeWithText("Aktif · Tiket main didapat setelah Misi Harian atau topik baru selesai")
@@ -446,6 +454,10 @@ class PlayTicketUiTest {
                 // Kelereng is still on, so daily limit stays visible.
                 composeRule.onNodeWithText("Batas main per hari").performScrollTo().assertIsDisplayed()
                 composeRule.onNodeWithTag("toggle_kelereng_switch").performScrollTo().performClick()
+                idle()
+                // Bola Bekel is still on, so daily limit stays visible.
+                composeRule.onNodeWithText("Batas main per hari").performScrollTo().assertIsDisplayed()
+                composeRule.onNodeWithTag("toggle_bola_bekel_switch").performScrollTo().performClick()
                 idle()
                 composeRule.onNodeWithText("Tidak aktif · Permainan tidak muncul di Studio Belajar").performScrollTo().assertIsDisplayed()
                 composeRule.onNodeWithText("Batas main per hari").assertDoesNotExist()

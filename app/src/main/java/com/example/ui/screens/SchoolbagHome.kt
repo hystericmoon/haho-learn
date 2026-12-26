@@ -2463,6 +2463,7 @@ internal fun StudioRoom(
     onOpenLayangan: () -> Unit = {},
     onOpenDamdaman: () -> Unit = {},
     onOpenKelereng: () -> Unit = {},
+    onOpenBolaBekel: () -> Unit = {},
     modifier: Modifier = Modifier,
     isPhoneLandscape: Boolean = false,
     susunBatik: SusunBatikPlayState = SusunBatikPlayState(),
@@ -2470,11 +2471,12 @@ internal fun StudioRoom(
     engklek: SusunBatikPlayState = SusunBatikPlayState(),
     layangan: SusunBatikPlayState = SusunBatikPlayState(),
     damdaman: SusunBatikPlayState = SusunBatikPlayState(),
-    kelereng: SusunBatikPlayState = SusunBatikPlayState()
+    kelereng: SusunBatikPlayState = SusunBatikPlayState(),
+    bolaBekel: SusunBatikPlayState = SusunBatikPlayState()
 ) {
     var viewingGamesFolder by rememberSaveable { mutableStateOf(false) }
 
-    val enabledGames = remember(susunBatik, congklak, engklek, layangan, damdaman, kelereng) {
+    val enabledGames = remember(susunBatik, congklak, engklek, layangan, damdaman, kelereng, bolaBekel) {
         buildList {
             if (susunBatik.enabled) add(R.drawable.batik_tile_kawung to susunBatik)
             if (congklak.enabled) add(R.drawable.cgk_tile to congklak)
@@ -2482,6 +2484,7 @@ internal fun StudioRoom(
             if (layangan.enabled) add(R.drawable.lyg_tile to layangan)
             if (damdaman.enabled) add(R.drawable.dmd_tile to damdaman)
             if (kelereng.enabled) add(R.drawable.klr_tile to kelereng)
+            if (bolaBekel.enabled) add(R.drawable.bkl_tile to bolaBekel)
         }
     }
     val enabledGamesCount = enabledGames.size
@@ -2691,6 +2694,24 @@ internal fun StudioRoom(
                                 )
                             }
                         }
+                        if (bolaBekel.enabled) add { mod ->
+                            ClayGlassEntrance(delayMillis = 240, modifier = mod) {
+                                StudioBigTile(
+                                    title = "Bola Bekel",
+                                    description = "Pantulkan bola, ambil bijinya",
+                                    artworkRes = R.drawable.bkl_tile,
+                                    fillColor = Color(0xFFFBECE4),
+                                    lipColor = Color(0xFFD9B29E),
+                                    isWide = false,
+                                    compact = true,
+                                    roundedArtwork = true,
+                                    badge = { PlayTicketBadge(bolaBekel, tag = "bola_bekel_badge") },
+                                    tag = "open_bola_bekel_cta",
+                                    onClick = onOpenBolaBekel,
+                                    modifier = Modifier.fillMaxSize()
+                                )
+                            }
+                        }
                     }
                     compactGameTiles.chunked(4).forEach { rowTiles ->
                         Row(
@@ -2805,6 +2826,23 @@ internal fun StudioRoom(
                                     badge = { PlayTicketBadge(kelereng, tag = "kelereng_badge") },
                                     tag = "open_kelereng_cta",
                                     onClick = onOpenKelereng,
+                                    modifier = Modifier.fillMaxSize()
+                                )
+                            }
+                        }
+                        if (bolaBekel.enabled) add { mod ->
+                            ClayGlassEntrance(delayMillis = 240, modifier = mod) {
+                                StudioBigTile(
+                                    title = "Bola Bekel",
+                                    description = "Pantulkan bola, ambil bijinya",
+                                    artworkRes = R.drawable.bkl_tile,
+                                    fillColor = Color(0xFFFBECE4),
+                                    lipColor = Color(0xFFD9B29E),
+                                    isWide = isWide,
+                                    roundedArtwork = true,
+                                    badge = { PlayTicketBadge(bolaBekel, tag = "bola_bekel_badge") },
+                                    tag = "open_bola_bekel_cta",
+                                    onClick = onOpenBolaBekel,
                                     modifier = Modifier.fillMaxSize()
                                 )
                             }

@@ -158,6 +158,8 @@ fun HomeScreen(
     onOpenDamdamanCollection: () -> Unit = {},
     onOpenKelereng: () -> Unit = {},
     onOpenKelerengCollection: () -> Unit = {},
+    onOpenBolaBekel: () -> Unit = {},
+    onOpenBolaBekelCollection: () -> Unit = {},
     onSpeakUiText: (String) -> Unit = {},
     onLaunchPinnedTopic: (UpcomingTopicItem) -> Unit = {},
     onOpenPhonicsStudio: (PhonicsMode) -> Unit,
@@ -281,6 +283,7 @@ fun HomeScreen(
                     "layangan" -> onOpenLayanganCollection()
                     "damdaman" -> onOpenDamdamanCollection()
                     "kelereng" -> onOpenKelerengCollection()
+                    "bola_bekel" -> onOpenBolaBekelCollection()
                     else -> onOpenSusunBatikCollection()
                 }
             },
@@ -458,12 +461,22 @@ fun HomeScreen(
                                             playGate = gate
                                         }
                                     },
+                                    onOpenBolaBekel = {
+                                        val gate = state.bolaBekel.gate
+                                        if (gate == SusunBatikGate.OPEN) {
+                                            onOpenBolaBekel()
+                                        } else {
+                                            playGateTarget = "bola_bekel"
+                                            playGate = gate
+                                        }
+                                    },
                                     susunBatik = state.susunBatik,
                                     congklak = state.congklak,
                                     engklek = state.engklek,
                                     layangan = state.layangan,
                                     damdaman = state.damdaman,
-                                    kelereng = state.kelereng
+                                    kelereng = state.kelereng,
+                                    bolaBekel = state.bolaBekel
                                 )
                             }
 
