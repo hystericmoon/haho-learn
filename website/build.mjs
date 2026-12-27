@@ -3,9 +3,7 @@ import {build} from 'esbuild';
 import {cp, readFile, rm, writeFile} from 'node:fs/promises';
 
 process.chdir(import.meta.dirname);
-// Vercel supplies the live address; it is needed for the picture shown when the link is shared
-const host = process.env.VERCEL_PROJECT_PRODUCTION_URL;
-const site = (process.env.SITE_URL || (host ? `https://${host}` : 'http://localhost:8080')).replace(/\/*$/, '/');
+const site = (process.env.SITE_URL || 'https://learn.hahostudio.id').replace(/\/*$/, '/');
 const {latest_version_name: version} = JSON.parse(await readFile('../manifest.json', 'utf8'));
 
 await rm('dist', {recursive: true, force: true});
@@ -24,4 +22,6 @@ const render = async (src, vars) => {
 await writeFile('dist/index.html', await render('src/index.html', {SITE: site, VERSION: version, BOOT: file('src/boot.js'), STYLE: file('src/style.css'), FONT: font('sour-gummy')}));
 await writeFile('dist/privasi.html', await render('src/privasi.html', {SITE: site, VERSION: version, STYLE: file('src/privacy.css'), FONT: font('sour-gummy')}));
 await cp('src/img', 'dist/img', {recursive: true});
+await cp('src/robots.txt', 'dist/robots.txt');
+await cp('src/sitemap.xml', 'dist/sitemap.xml');
 for (const [f, o] of Object.entries(out.metafile.outputs)) console.log(f, Math.round(o.bytes / 1024) + ' KB');
