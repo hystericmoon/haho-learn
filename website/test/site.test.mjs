@@ -51,7 +51,7 @@ async function privacy() {
     h1: document.querySelectorAll('h1').length,
     landmarks: !!document.querySelector('header') && !!document.querySelector('nav') && !!document.querySelector('main') && !!document.querySelector('footer'),
     hasApk: /\bapk\b/i.test(document.body.innerText),
-    hasEmail: !!document.querySelector('a[href="mailto:hosnirachmani@gmail.com"]'),
+    hasEmail: !!document.querySelector('a[href="mailto:mail@hahostudio.id"]'),
     hasMaker: document.body.innerText.includes('Haho Studios'),
   }));
   check('privacy page structure and copy', info.h1 === 1 && info.landmarks && !info.hasApk && info.hasEmail && info.hasMaker, JSON.stringify(info));
