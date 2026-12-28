@@ -567,7 +567,8 @@ internal fun HahoAppContent(
                 StoryCornerScreen(
                     readStoryIds = homeState.readStoryIds,
                     onExit = viewModel::exitActivity,
-                    onSpeakText = viewModel::speakStoryText,
+                    onSpeakText = { text -> viewModel.speakStoryText(text) },
+                    onSpeakTextWithCallback = viewModel::speakStoryText,
                     onStopSpeech = viewModel::stopStorySpeech,
                     onStoryCompleted = viewModel::markStoryCompleted
                 )

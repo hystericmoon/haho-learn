@@ -488,6 +488,8 @@ class PlayTicketUiTest {
                     onSelectSusunBatikLimit = { limit = it }
                 )
             }) { scenario ->
+                composeRule.onNodeWithTag("parent_accordion_mini_games").performScrollTo().performClick()
+                idle()
                 composeRule.onNodeWithTag("toggle_susun_batik_switch").performScrollTo().assertIsDisplayed()
                 composeRule.onNodeWithTag("susun_batik_limit_1").performScrollTo().performClick()
                 idle()

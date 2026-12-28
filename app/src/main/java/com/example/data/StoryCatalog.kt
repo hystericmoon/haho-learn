@@ -69,6 +69,47 @@ object StoryCatalog {
         .replace(Regex("\\s+"), " ")
         .trim()
 
+    /**
+     * Splits a story page into two balanced, readable paragraphs without altering [spokenText].
+     * Preserves explicit blank-line breaks; otherwise splits at the sentence boundary closest
+     * to the middle (or after a colon on single-sentence pages).
+     */
+    fun paragraphsFor(raw: String): List<String> {
+        val trimmed = raw.trim()
+        if (trimmed.isEmpty()) return emptyList()
+        val explicit = trimmed.split(Regex("\\n\\s*\\n")).map { it.trim() }.filter { it.isNotEmpty() }
+        if (explicit.size >= 2) return explicit
+
+        val sentences = trimmed.split(Regex("(?<=[.!?])\\s+")).map { it.trim() }.filter { it.isNotEmpty() }
+        if (sentences.size >= 2) {
+            val midChars = trimmed.length / 2
+            var bestSplit = 1
+            var running = 0
+            var bestDiff = Int.MAX_VALUE
+            for (i in 0 until sentences.lastIndex) {
+                running += sentences[i].length + 1
+                val diff = kotlin.math.abs(running - midChars)
+                if (diff < bestDiff) {
+                    bestDiff = diff
+                    bestSplit = i + 1
+                }
+            }
+            return listOf(
+                sentences.subList(0, bestSplit).joinToString(" "),
+                sentences.subList(bestSplit, sentences.size).joinToString(" ")
+            )
+        }
+
+        val colonIdx = trimmed.indexOf(": ")
+        if (colonIdx in 19 until (trimmed.length - 18)) {
+            return listOf(
+                trimmed.substring(0, colonIdx + 1).trim(),
+                trimmed.substring(colonIdx + 2).trim()
+            )
+        }
+        return listOf(trimmed)
+    }
+
     fun loadStories(context: Context): List<StoryItem> {
         val packFile = File(context.filesDir, "content_packs/stories/kisah_teladan.json")
         if (packFile.exists() && packFile.canRead()) {

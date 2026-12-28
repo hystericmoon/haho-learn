@@ -1,7 +1,10 @@
 package com.example.audio
 
 import android.content.Context
+import android.os.Handler
+import android.os.Looper
 import android.util.Log
+import java.util.concurrent.atomic.AtomicLong
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
@@ -35,6 +38,8 @@ class IndonesianTtsSpeaker internal constructor(
     private val geminiEngine: GeminiTtsEngine? by lazy { geminiEngineProvider() }
     private val speakerScope = CoroutineScope(SupervisorJob() + Dispatchers.IO)
 
+    private val speakSeq = AtomicLong(0L)
+
     @Volatile
     private var speakJob: Job? = null
 
@@ -46,16 +51,35 @@ class IndonesianTtsSpeaker internal constructor(
 
     fun getActiveVoiceLabel(): String = "Suara Komo (bawaan aplikasi)"
 
-    fun speak(parts: List<VoiceUnit>) {
+    fun speak(parts: List<VoiceUnit>, onFinished: ((didPlay: Boolean) -> Unit)? = null) {
         stop()
-        if (!VOICE_ENABLED || parts.isEmpty()) return
+        if (!VOICE_ENABLED || parts.isEmpty()) {
+            if (onFinished != null) postToMain { onFinished(false) }
+            return
+        }
+        val mySeq = speakSeq.incrementAndGet()
         speakJob = speakerScope.launch {
-            speakUnits(parts)
+            val didPlay = speakUnits(parts)
+            if (onFinished != null && speakSeq.get() == mySeq) {
+                postToMain {
+                    if (speakSeq.get() == mySeq) onFinished(didPlay)
+                }
+            }
         }
     }
 
-    internal suspend fun speakUnits(parts: List<VoiceUnit>) {
+    private fun postToMain(block: () -> Unit) {
+        val looper = runCatching { Looper.getMainLooper() }.getOrNull()
+        if (looper != null && Looper.myLooper() != looper) {
+            Handler(looper).post(block)
+        } else {
+            block()
+        }
+    }
+
+    internal suspend fun speakUnits(parts: List<VoiceUnit>): Boolean {
         isCurrentlySpeaking = true
+        var didPlay = false
         try {
             val readyKeys = ArrayList<String>(parts.size)
             for (segment in splitSegments(parts)) {
@@ -68,16 +92,22 @@ class IndonesianTtsSpeaker internal constructor(
                 if (GEMINI_LAST_TRY && !AppCheckStatus.isGeminiBlocked()) {
                     if (readyKeys.isNotEmpty()) {
                         clips.play(readyKeys)
+                        didPlay = true
                         readyKeys.clear()
                     }
-                    speakLive(segment)
+                    if (speakLive(segment)) didPlay = true
                 }
             }
-            if (readyKeys.isNotEmpty()) clips.play(readyKeys)
+            if (readyKeys.isNotEmpty()) {
+                clips.play(readyKeys)
+                didPlay = true
+            }
+            return didPlay
         } catch (e: CancellationException) {
             throw e
         } catch (e: Exception) {
             Log.w(TAG, "Speech failed", e)
+            return didPlay
         } finally {
             isCurrentlySpeaking = false
         }
@@ -112,12 +142,12 @@ class IndonesianTtsSpeaker internal constructor(
         return segments
     }
 
-    private suspend fun speakLive(segment: List<VoiceUnit>) {
-        val engine = geminiEngine ?: return
+    private suspend fun speakLive(segment: List<VoiceUnit>): Boolean {
+        val engine = geminiEngine ?: return false
         val lang = segment.first().lang
         val slow = segment.any { it.slow }
         val text = segment.joinToString(" ") { it.text }.trim()
-        if (text.isEmpty()) return
+        if (text.isEmpty()) return false
         val result = engine.synthesizeAndPlay(
             text = text,
             voiceName = GeminiTtsEngine.DEFAULT_VOICE,
@@ -129,7 +159,9 @@ class IndonesianTtsSpeaker internal constructor(
         if (result.isFailure) {
             Log.w(TAG, "Gemini last try failed", result.exceptionOrNull())
             AppCheckStatus.reportError(result.exceptionOrNull())
+            return false
         }
+        return true
     }
 
     fun previewVoice() {
@@ -137,6 +169,7 @@ class IndonesianTtsSpeaker internal constructor(
     }
 
     fun stop() {
+        speakSeq.incrementAndGet()
         speakJob?.cancel()
         speakJob = null
         isCurrentlySpeaking = false

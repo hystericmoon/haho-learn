@@ -198,9 +198,15 @@ class PopUpAndParentRedesignTest {
                     bmp!!.compress(android.graphics.Bitmap.CompressFormat.PNG, 100, it)
                 }
             }
-            composeRule.onNodeWithTag("school_type_umum").assertIsDisplayed()
-            composeRule.onNodeWithTag("toggle_baina_yadaik_switch").assertIsDisplayed()
+            composeRule.onNodeWithTag("parent_accordion_school_type").performScrollTo().performClick()
+            idle()
+            composeRule.onNodeWithTag("school_type_umum").performScrollTo().assertIsDisplayed()
+            composeRule.onNodeWithTag("parent_accordion_extra_subjects").performScrollTo().performClick()
+            idle()
+            composeRule.onNodeWithTag("toggle_baina_yadaik_switch").performScrollTo().assertIsDisplayed()
             composeRule.onNodeWithTag("pai_always_on_badge").performScrollTo().assertIsDisplayed()
+            composeRule.onNodeWithTag("parent_accordion_cp").performScrollTo().performClick()
+            idle()
             composeRule.onNodeWithTag("cp_subject_row_matematika").performScrollTo().assertIsDisplayed()
 
             // Expand Matematika CP accordion on tap

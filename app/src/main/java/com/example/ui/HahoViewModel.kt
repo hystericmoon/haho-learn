@@ -2829,8 +2829,8 @@ class HahoViewModel(
         }
     }
 
-    fun speakStoryText(text: String) {
-        speaker.speak(SpeechUnits.option(StoryCatalog.spokenText(text), SpeechUnits.ID))
+    fun speakStoryText(text: String, onFinished: ((didPlay: Boolean) -> Unit)? = null) {
+        speaker.speak(SpeechUnits.option(StoryCatalog.spokenText(text), SpeechUnits.ID), onFinished)
     }
 
     fun stopStorySpeech() {

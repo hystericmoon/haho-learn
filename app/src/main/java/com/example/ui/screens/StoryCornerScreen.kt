@@ -30,15 +30,21 @@ import androidx.compose.material.icons.automirrored.rounded.MenuBook
 import androidx.compose.material.icons.automirrored.rounded.VolumeUp
 import androidx.compose.material.icons.rounded.AutoAwesome
 import androidx.compose.material.icons.rounded.CheckCircle
+import androidx.compose.material.icons.rounded.Pause
+import androidx.compose.material.icons.rounded.PlayArrow
 import androidx.compose.material.icons.rounded.Star
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberCoroutineScope
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -70,6 +76,8 @@ import com.example.ui.theme.ClayCreamCanvas
 import com.example.ui.theme.ClayGlassWhite
 import com.example.ui.theme.ClayLavenderTint
 import com.example.ui.theme.ClayLavenderTintLip
+import com.example.ui.theme.ClayMintGreen
+import com.example.ui.theme.ClayMintLip
 import com.example.ui.theme.ClayMintTint
 import com.example.ui.theme.ClayMintTintLip
 import com.example.ui.theme.ClaySkyTint
@@ -80,6 +88,8 @@ import com.example.ui.theme.ClaySunnyTintLip
 import com.example.ui.theme.ClaySunnyYellow
 import com.example.ui.theme.ForestTeal
 import com.example.ui.theme.InkMuted
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.launch
 
 private fun accentPair(key: String): Pair<Color, Color> = when (key) {
     "mint" -> ClayMintTint to ClayMintTintLip
@@ -101,7 +111,8 @@ fun StoryCornerScreen(
     onStopSpeech: () -> Unit,
     onStoryCompleted: (String) -> Unit,
     modifier: Modifier = Modifier,
-    storiesOverride: List<StoryItem>? = null
+    storiesOverride: List<StoryItem>? = null,
+    onSpeakTextWithCallback: ((String, (Boolean) -> Unit) -> Unit)? = null
 ) {
     val context = LocalContext.current
     val stories = remember(storiesOverride, context) {
@@ -112,10 +123,17 @@ fun StoryCornerScreen(
     var activeStoryId by rememberSaveable { mutableStateOf<String?>(null) }
     var pageIndex by rememberSaveable { mutableIntStateOf(0) }
     var showingHikmah by rememberSaveable { mutableStateOf(false) }
+    var autoplay by rememberSaveable { mutableStateOf(false) }
+    var playRequestId by remember { mutableIntStateOf(0) }
 
     val activeStory = stories.firstOrNull { it.id == activeStoryId }
 
+    DisposableEffect(Unit) {
+        onDispose { onStopSpeech() }
+    }
+
     BackHandler {
+        autoplay = false
         onStopSpeech()
         if (activeStory != null) {
             activeStoryId = null
@@ -139,12 +157,15 @@ fun StoryCornerScreen(
                 selectedCategory = selectedCategory,
                 onSelectCategory = { selectedCategory = it },
                 onOpenStory = { story ->
+                    autoplay = false
+                    playRequestId = 0
                     onStopSpeech()
                     activeStoryId = story.id
                     pageIndex = 0
                     showingHikmah = false
                 },
                 onExit = {
+                    autoplay = false
                     onStopSpeech()
                     onExit()
                 }
@@ -154,31 +175,73 @@ fun StoryCornerScreen(
                 story = activeStory,
                 pageIndex = pageIndex,
                 showingHikmah = showingHikmah,
+                autoplay = autoplay,
+                playRequestId = playRequestId,
                 onBackToLibrary = {
+                    autoplay = false
+                    playRequestId = 0
                     onStopSpeech()
                     activeStoryId = null
                     pageIndex = 0
                     showingHikmah = false
                 },
-                onSpeakText = onSpeakText,
+                onSpeakText = { text, onDone ->
+                    if (onSpeakTextWithCallback != null) {
+                        onSpeakTextWithCallback(text, onDone)
+                    } else {
+                        onSpeakText(text)
+                        onDone(false)
+                    }
+                },
+                onStopSpeech = onStopSpeech,
+                onToggleAutoplay = {
+                    if (autoplay) {
+                        autoplay = false
+                        onStopSpeech()
+                    } else {
+                        autoplay = true
+                        playRequestId++
+                    }
+                },
+                onStopAutoplay = {
+                    autoplay = false
+                },
+                onAdvanceFromAutoplay = {
+                    if (showingHikmah) {
+                        autoplay = false
+                    } else if (pageIndex < activeStory.pages.lastIndex) {
+                        pageIndex++
+                        playRequestId++
+                    } else {
+                        showingHikmah = true
+                        onStoryCompleted(activeStory.id)
+                        playRequestId++
+                    }
+                },
                 onPrev = {
                     onStopSpeech()
                     if (showingHikmah) {
                         showingHikmah = false
+                        playRequestId++
                     } else if (pageIndex > 0) {
                         pageIndex--
+                        playRequestId++
                     }
                 },
                 onNext = {
                     onStopSpeech()
                     if (pageIndex < activeStory.pages.lastIndex) {
                         pageIndex++
+                        playRequestId++
                     } else {
                         showingHikmah = true
                         onStoryCompleted(activeStory.id)
+                        playRequestId++
                     }
                 },
                 onFinish = {
+                    autoplay = false
+                    playRequestId = 0
                     onStopSpeech()
                     activeStoryId = null
                     pageIndex = 0
@@ -348,14 +411,49 @@ private fun StoryReaderView(
     story: StoryItem,
     pageIndex: Int,
     showingHikmah: Boolean,
+    autoplay: Boolean,
+    playRequestId: Int,
     onBackToLibrary: () -> Unit,
-    onSpeakText: (String) -> Unit,
+    onSpeakText: (String, (Boolean) -> Unit) -> Unit,
+    onStopSpeech: () -> Unit,
+    onToggleAutoplay: () -> Unit,
+    onStopAutoplay: () -> Unit,
+    onAdvanceFromAutoplay: () -> Unit,
     onPrev: () -> Unit,
     onNext: () -> Unit,
     onFinish: () -> Unit
 ) {
     val (accentFill, accentLip) = accentPair(story.accentKey)
     val page = story.pages.getOrNull(pageIndex) ?: story.pages.first()
+    val paragraphs = remember(page.text) { StoryCatalog.paragraphsFor(page.text) }
+    val currentSpoken = if (showingHikmah) "Hikmah hari ini. ${story.hikmah}" else page.text
+
+    val scope = rememberCoroutineScope()
+    val latestAutoplay by rememberUpdatedState(autoplay)
+    val latestShowingHikmah by rememberUpdatedState(showingHikmah)
+    val latestAdvance by rememberUpdatedState(onAdvanceFromAutoplay)
+    val latestStopAutoplay by rememberUpdatedState(onStopAutoplay)
+    val latestSpeak by rememberUpdatedState(onSpeakText)
+    var activeRunToken by remember { mutableIntStateOf(0) }
+
+    LaunchedEffect(story.id, playRequestId) {
+        if (playRequestId <= 0) return@LaunchedEffect
+        val token = ++activeRunToken
+        latestSpeak(currentSpoken) { didPlay ->
+            if (token != activeRunToken) return@latestSpeak
+            if (!latestAutoplay) return@latestSpeak
+            if (!didPlay || latestShowingHikmah) {
+                latestStopAutoplay()
+                return@latestSpeak
+            }
+            scope.launch {
+                delay(700L)
+                if (token == activeRunToken && latestAutoplay) {
+                    latestAdvance()
+                }
+            }
+        }
+    }
 
     Column(
         modifier = Modifier
@@ -368,7 +466,7 @@ private fun StoryReaderView(
     ) {
         Row(
             modifier = Modifier
-                .widthIn(max = 680.dp)
+                .widthIn(max = 960.dp)
                 .fillMaxWidth(),
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(10.dp)
@@ -397,10 +495,47 @@ private fun StoryReaderView(
                 icon = Icons.AutoMirrored.Rounded.VolumeUp,
                 contentDescription = "Bacakan halaman ini",
                 onClick = {
-                    val spoken = if (showingHikmah) "Hikmah hari ini. ${story.hikmah}" else page.text
-                    onSpeakText(spoken)
+                    val token = ++activeRunToken
+                    onStopSpeech()
+                    onSpeakText(currentSpoken) { didPlay ->
+                        if (token == activeRunToken && latestAutoplay) {
+                            if (!didPlay || latestShowingHikmah) {
+                                latestStopAutoplay()
+                            } else {
+                                scope.launch {
+                                    delay(700L)
+                                    if (token == activeRunToken && latestAutoplay) {
+                                        latestAdvance()
+                                    }
+                                }
+                            }
+                        }
+                    }
                 },
                 modifier = Modifier.testTag("story_speak_btn")
+            )
+        }
+
+        // Autoplay control pill: one tap reads the whole story start-to-finish
+        Row(
+            modifier = Modifier
+                .widthIn(max = 960.dp)
+                .fillMaxWidth(),
+            horizontalArrangement = Arrangement.Center
+        ) {
+            ClayGlassButton(
+                text = if (autoplay) "Jeda Cerita" else "Putar Otomatis",
+                onClick = {
+                    activeRunToken++
+                    onToggleAutoplay()
+                },
+                fillColor = if (autoplay) ClayMintGreen else ClaySunnyYellow,
+                lipColor = if (autoplay) ClayMintLip else ClaySunnyLip,
+                textColor = ClayCocoa,
+                leadingIcon = if (autoplay) Icons.Rounded.Pause else Icons.Rounded.PlayArrow,
+                height = 48.dp,
+                contentPadding = PaddingValues(horizontal = 20.dp, vertical = 8.dp),
+                modifier = Modifier.testTag("story_autoplay_btn")
             )
         }
 
@@ -493,13 +628,19 @@ private fun StoryReaderView(
                                 cornerRadius = 24.dp,
                                 lipHeight = 4.dp,
                                 contentPadding = PaddingValues(18.dp),
-                                modifier = Modifier.fillMaxWidth()
+                                modifier = Modifier
+                                    .fillMaxWidth()
+                                    .testTag("story_page_text_card")
                             ) {
-                                Text(
-                                    text = page.text,
-                                    style = MaterialTheme.typography.bodyLarge.copy(fontWeight = FontWeight.SemiBold),
-                                    color = ClayCocoa
-                                )
+                                Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                                    paragraphs.forEach { para ->
+                                        Text(
+                                            text = para,
+                                            style = MaterialTheme.typography.bodyLarge.copy(fontWeight = FontWeight.SemiBold),
+                                            color = ClayCocoa
+                                        )
+                                    }
+                                }
                             }
                             Row(
                                 horizontalArrangement = Arrangement.spacedBy(8.dp),
@@ -562,12 +703,17 @@ private fun StoryReaderView(
                             modifier = Modifier
                                 .widthIn(max = 680.dp)
                                 .fillMaxWidth()
+                                .testTag("story_page_text_card")
                         ) {
-                            Text(
-                                text = page.text,
-                                style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.SemiBold),
-                                color = ClayCocoa
-                            )
+                            Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
+                                paragraphs.forEach { para ->
+                                    Text(
+                                        text = para,
+                                        style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.SemiBold),
+                                        color = ClayCocoa
+                                    )
+                                }
+                            }
                         }
                         Row(
                             horizontalArrangement = Arrangement.spacedBy(8.dp),

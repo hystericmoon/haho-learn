@@ -6,7 +6,8 @@ import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
-import androidx.compose.foundation.gestures.detectDragGestures
+import androidx.compose.foundation.gestures.awaitEachGesture
+import androidx.compose.foundation.gestures.awaitFirstDown
 import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -66,6 +67,7 @@ import androidx.compose.ui.graphics.StrokeJoin
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.input.pointer.positionChanged
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
@@ -863,46 +865,50 @@ private fun InteractiveDrawingCanvas(
             .clip(shape)
             .testTag("seni_drawing_canvas")
             .pointerInput(activeColorHex, activeWidthDp) {
-                detectDragGestures(
-                    onDragStart = { offset ->
-                        if (size.width > 0 && size.height > 0) {
-                            activePoints.clear()
+                awaitEachGesture {
+                    val down = awaitFirstDown(requireUnconsumed = false)
+                    if (size.width <= 0 || size.height <= 0) return@awaitEachGesture
+                    down.consume()
+                    activePoints.clear()
+                    activePoints.add(
+                        CanvasPoint(
+                            x = (down.position.x / size.width).coerceIn(0f, 1f),
+                            y = (down.position.y / size.height).coerceIn(0f, 1f)
+                        )
+                    )
+                    var cancelled = false
+                    while (true) {
+                        val event = awaitPointerEvent()
+                        val change = event.changes.firstOrNull { it.id == down.id }
+                        if (change == null) {
+                            cancelled = true
+                            break
+                        }
+                        if (!change.pressed) {
+                            change.consume()
+                            break
+                        }
+                        if (change.positionChanged()) {
+                            change.consume()
                             activePoints.add(
                                 CanvasPoint(
-                                    x = (offset.x / size.width).coerceIn(0f, 1f),
-                                    y = (offset.y / size.height).coerceIn(0f, 1f)
+                                    x = (change.position.x / size.width).coerceIn(0f, 1f),
+                                    y = (change.position.y / size.height).coerceIn(0f, 1f)
                                 )
                             )
                         }
-                    },
-                    onDrag = { change, _ ->
-                        change.consume()
-                        if (size.width > 0 && size.height > 0) {
-                            val pos = change.position
-                            activePoints.add(
-                                CanvasPoint(
-                                    x = (pos.x / size.width).coerceIn(0f, 1f),
-                                    y = (pos.y / size.height).coerceIn(0f, 1f)
-                                )
-                            )
-                        }
-                    },
-                    onDragEnd = {
-                        if (activePoints.isNotEmpty()) {
-                            onStrokeFinished(
-                                CanvasStroke(
-                                    colorHex = activeColorHex,
-                                    widthDp = activeWidthDp,
-                                    points = activePoints.toList()
-                                )
-                            )
-                            activePoints.clear()
-                        }
-                    },
-                    onDragCancel = {
-                        activePoints.clear()
                     }
-                )
+                    if (!cancelled && activePoints.isNotEmpty()) {
+                        onStrokeFinished(
+                            CanvasStroke(
+                                colorHex = activeColorHex,
+                                widthDp = activeWidthDp,
+                                points = activePoints.toList()
+                            )
+                        )
+                    }
+                    activePoints.clear()
+                }
             }
     ) {
         Canvas(modifier = Modifier.fillMaxSize()) {

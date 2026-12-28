@@ -1,12 +1,12 @@
 # Progress
 
-Last updated: 2026-12-26
+Last updated: 2026-12-28
 
 ## Next up
-1. **Website is live: https://haho-learn.vercel.app** (auto-deploys from `main`). Open it with `?fps` on the old tablet and in Safari; neither is tested yet. If the tablet is under 60 FPS, build a lighter sea.
-2. *(Physical device)* Test **`v1.30 (build 32)`** + **`voice-pack` v14** on a real tablet and a narrow phone: all 7 mini games (incl. new **Mulai Ulang** reset button), gentle pop-in opening screen, **Stabil | Beta** update switch, per-scene **Papan Stiker**, **Batas Waktu Layar** rest screen, **Pojok Cerita** (12 interactive stories), and earlier fixes.
-3. Review & merge the local **`content-growth`** batch (built without bumping version yet): mini-game Reset, per-scene Papan Stiker, always-on PAI, Screen-Time Timer + Rest Overlay, DailyMixEngine, Modular Onboarding + Pack Manager, and 12-story interactive Pojok Cerita.
-4. Optionally bump version on `beta` to publish the first Beta pre-release when ready.
+1. *(Google AI Studio handoff)* Review and test the latest **`main`** batch in AI Studio: Area Orang Tua accordions, Pojok Cerita autoplay + auto-play on **Lanjut** + 2 paragraphs per page, and single-tap dot fixes across Drawing, Menulis, and Hijaiyah (plus scratchpad).
+2. *(Physical device)* Test **`v1.32 (build 35)`** + **`voice-pack` v15** and this new batch on a real tablet and narrow phone before bumping `versionCode` / `versionName` for the next release.
+3. **Website (`learn.hahostudio.id`):** Open it with `?fps` on the old tablet and in Safari; neither is tested yet. (Small copy check: `index.html` JSON-LD says `Haho Studio` while `privasi.html` says `Haho Studios`.)
+4. Optionally bump version on `beta` to publish a Beta pre-release when ready.
 
 ## First prompt to type
 Use this in Antigravity or AI Studio:
@@ -16,6 +16,12 @@ Read AGENTS.md, CLAUDE.md and docs/progress.md first, and follow all rules. Star
 ```
 
 ## History
+- 2026-12-28: Polished **Area Orang Tua**, **Pojok Cerita**, and **drawing/tracing canvases** on `content-growth` & `main` (version unchanged at `v1.32 / build 35` — CI builds/tests without publishing a tablet release):
+  - **Area Orang Tua accordions (`ParentDashboardSections.kt`, `ParentDashboardScreen.kt`):** wrapped every section across **Ringkasan** (6), **Kurikulum** (4), and **Pengaturan** (10) inside a crisp `ParentAccordionSection` header with icon badge, bold title, summary subtitle, status pill, and circular chevron (`Ringkasan Belajar` starts open; other sections start collapsed so top headers are easy to scan).
+  - **Pojok Cerita (`StoryCornerScreen.kt`, `StoryCatalog.kt`, `IndonesianTtsSpeaker.kt`, `HahoViewModel.kt`, `MainActivity.kt`):** added a **Putar Otomatis / Jeda Cerita** button that reads start-to-finish with a 700 ms page-turn pause (stops gracefully if audio is unavailable, finishes after **Hikmah Hari Ini**); tapping **Lanjut** or **Sebelumnya** now autoplays that page's audio; split pages into 2 readable paragraphs via `StoryCatalog.paragraphsFor()` while keeping `spokenText()` 100% identical to `voice-pack` v15 (`95/96` pages split cleanly into 2 paragraphs).
+  - **Single-tap dots (`CreateReflectScreen.kt`, `TracingScreen.kt`, `MathScratchpadSheet.kt`):** replaced `detectDragGestures` with `awaitEachGesture` + `awaitFirstDown` so a single tap registers a dot immediately in Drawing, Menulis, Hijaiyah, and the math scratchpad.
+  - **Verified:** `periksa_bahasa.py` (0 findings / 77 files + 373 content files), `NewFeaturesUiTest`, `PlayTicketUiTest`, `PopUpAndParentRedesignTest`, `PhoneLabelFitTest`, `NewFeaturesUnitTest`, `SchoolbagHomeUiTest`, `WaveTwoUiTest`, `VoiceTextDumpTest`, `IndonesianTtsSpeakerTest`, `VoiceKeyTest`, `VoicePackPlannerTest` PASS; inspected rendered tablet screenshot (`parent-kurikulum-tabs2-land.png`). GitHub Actions runs the full suite on push to `main`.
+- 2026-12-28: Website SEO, privacy & 3D boot updates (`d4120bf`, `96b955d`, `ba2ce05` on `main`): defaulted `SITE_URL` to `https://learn.hahostudio.id/`, added `robots.txt`/`sitemap.xml`/security headers/`og:site_name`/`twitter:*`/JSON-LD, replaced Gmail with `mail@hahostudio.id`, cleaned `/privasi` canonical, and skipped WebGL2 scene on software renderers with deferred 3D boot.
 - 2026-12-26: Released **`v1.32 (build 35)`** + **`voice-pack` v15** (`voice-028.zip`, **`108` clips**, `4.42 MB`, `29,097 / 29,097` = **`100.00%`**, `28` packs) to **`main` (stable)** & `content-growth`: longer 8-page Kelas 5–6 stories in **Pojok Cerita**, 7 new Blender 3D matte clay WebPs (`94.5 KB`), wind/leaves/distant faceless camel silhouette animations, tap-prop interactions removed, and full story narration voices generated on Colab L4 (`0` failed, auto-stopped).
 - 2026-12-26: Upgraded **Pojok Cerita** and prepared **`voice-pack` v15** Colab L4 package on `content-growth` (uncommitted):
   - Expanded all **12 stories** (`kisah_teladan.json`, `version: 2`) to **8 rich pages each** (`96` pages, `5–6 menit`, Kelas 5–6 depth) with `StoryCatalog.spokenText()` (`ﷺ` → `shallallahu alaihi wasallam`).

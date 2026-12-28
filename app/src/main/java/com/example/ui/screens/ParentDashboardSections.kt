@@ -5,6 +5,7 @@ import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.selection.selectableGroup
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.heading
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.material.icons.rounded.RadioButtonUnchecked
 import com.example.data.PlayTicketEngine
@@ -16,6 +17,7 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
@@ -128,6 +130,131 @@ import com.example.ui.theme.SurfaceWhite
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
+
+@Composable
+internal fun ParentAccordionSection(
+    title: String,
+    subtitle: String? = null,
+    icon: ImageVector,
+    iconBg: Color = ClaySkyTint,
+    iconLip: Color = ClaySkyTintLip,
+    badgeText: String? = null,
+    badgeBg: Color = ClaySunnyTint,
+    badgeLip: Color = ClaySunnyTintLip,
+    initiallyExpanded: Boolean = false,
+    testTag: String? = null,
+    modifier: Modifier = Modifier,
+    content: @Composable ColumnScope.() -> Unit
+) {
+    var expanded by rememberSaveable(title) { mutableStateOf(initiallyExpanded) }
+    val headerBg = if (expanded) ClayCreamCanvas.copy(alpha = 0.72f) else ClayGlassWhite
+
+    ClayGlassCard(
+        fillColor = ClayGlassWhite,
+        lipColor = ClayCardLip,
+        cornerRadius = 22.dp,
+        lipHeight = 4.dp,
+        contentPadding = PaddingValues(0.dp),
+        showGlossStripe = false,
+        modifier = modifier.fillMaxWidth()
+    ) {
+        Column(modifier = Modifier.fillMaxWidth()) {
+            Row(
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .heightIn(min = 64.dp)
+                    .background(headerBg)
+                    .clickable(role = Role.Button) { expanded = !expanded }
+                    .padding(horizontal = 14.dp, vertical = 12.dp)
+                    .then(if (testTag != null) Modifier.testTag(testTag) else Modifier),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(12.dp)
+            ) {
+                Box(
+                    modifier = Modifier
+                        .size(40.dp)
+                        .clayGlassSurface(
+                            fillColor = iconBg,
+                            lipColor = iconLip,
+                            cornerRadius = 14.dp,
+                            lipHeight = 3.dp
+                        ),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Icon(
+                        imageVector = icon,
+                        contentDescription = null,
+                        tint = ClayCocoa,
+                        modifier = Modifier.size(20.dp)
+                    )
+                }
+
+                Column(
+                    modifier = Modifier.weight(1f),
+                    verticalArrangement = Arrangement.spacedBy(2.dp)
+                ) {
+                    Text(
+                        text = title,
+                        style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                        color = ClayCocoa,
+                        maxLines = 2,
+                        overflow = TextOverflow.Ellipsis,
+                        modifier = Modifier.semantics { heading() }
+                    )
+                    if (!subtitle.isNullOrBlank()) {
+                        Text(
+                            text = subtitle,
+                            style = MaterialTheme.typography.bodySmall,
+                            color = InkMuted,
+                            maxLines = 2,
+                            overflow = TextOverflow.Ellipsis
+                        )
+                    }
+                }
+
+                if (!badgeText.isNullOrBlank()) {
+                    ClayGlassPill(
+                        text = badgeText,
+                        fillColor = badgeBg,
+                        lipColor = badgeLip,
+                        textColor = ClayCocoa
+                    )
+                }
+
+                Box(
+                    modifier = Modifier
+                        .size(32.dp)
+                        .background(
+                            if (expanded) ClayCocoa else ClayCreamCanvas,
+                            CircleShape
+                        ),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Icon(
+                        imageVector = if (expanded) Icons.Rounded.ExpandLess else Icons.Rounded.ExpandMore,
+                        contentDescription = if (expanded) "Tutup bagian $title" else "Buka bagian $title",
+                        tint = if (expanded) SurfaceWhite else ClayCocoa,
+                        modifier = Modifier.size(20.dp)
+                    )
+                }
+            }
+
+            AnimatedVisibility(visible = expanded) {
+                Column(modifier = Modifier.fillMaxWidth()) {
+                    HorizontalDivider(thickness = 1.dp, color = ClayCardLip.copy(alpha = 0.7f))
+                    Column(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .background(ClayCreamCanvas.copy(alpha = 0.45f))
+                            .padding(12.dp),
+                        verticalArrangement = Arrangement.spacedBy(12.dp),
+                        content = content
+                    )
+                }
+            }
+        }
+    }
+}
 
 @Composable
 internal fun ParentSectionLabel(

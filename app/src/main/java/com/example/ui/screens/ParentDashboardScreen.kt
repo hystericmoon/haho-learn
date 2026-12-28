@@ -25,7 +25,23 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.rounded.ArrowBack
+import androidx.compose.material.icons.automirrored.rounded.MenuBook
+import androidx.compose.material.icons.automirrored.rounded.TrendingUp
+import androidx.compose.material.icons.automirrored.rounded.VolumeUp
+import androidx.compose.material.icons.rounded.AutoAwesome
+import androidx.compose.material.icons.rounded.CloudSync
+import androidx.compose.material.icons.rounded.Description
 import androidx.compose.material.icons.rounded.ExpandMore
+import androidx.compose.material.icons.rounded.Extension
+import androidx.compose.material.icons.rounded.Key
+import androidx.compose.material.icons.rounded.Palette
+import androidx.compose.material.icons.rounded.Print
+import androidx.compose.material.icons.rounded.Quiz
+import androidx.compose.material.icons.rounded.RecordVoiceOver
+import androidx.compose.material.icons.rounded.Schedule
+import androidx.compose.material.icons.rounded.School
+import androidx.compose.material.icons.rounded.Storage
+import androidx.compose.material.icons.rounded.SystemUpdateAlt
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -67,10 +83,20 @@ import com.example.ui.theme.ClayCardLip
 import com.example.ui.theme.ClayCocoa
 import com.example.ui.theme.ClayCocoaLip
 import com.example.ui.theme.ClayCoralPink
+import com.example.ui.theme.ClayCoralTint
+import com.example.ui.theme.ClayCoralTintLip
 import com.example.ui.theme.ClayCreamCanvas
 import com.example.ui.theme.ClayGlassWhite
+import com.example.ui.theme.ClayLavenderTint
+import com.example.ui.theme.ClayLavenderTintLip
+import com.example.ui.theme.ClayMintTint
+import com.example.ui.theme.ClayMintTintLip
 import com.example.ui.theme.ClaySkyTint
 import com.example.ui.theme.ClaySkyTintLip
+import com.example.ui.theme.ClaySunnyTint
+import com.example.ui.theme.ClaySunnyTintLip
+import com.example.ui.theme.ClayTealTint
+import com.example.ui.theme.ClayTealTintLip
 import com.example.ui.theme.HahoTokens
 import com.example.ui.theme.InkMuted
 import com.example.ui.theme.SurfaceWhite
@@ -434,67 +460,15 @@ private fun SummaryTabBody(
     onSignOutGoogle: () -> Unit,
     modifier: Modifier = Modifier
 ) {
-    if (isWide) {
-        Row(
-            modifier = modifier.fillMaxWidth(),
-            horizontalArrangement = Arrangement.spacedBy(20.dp)
-        ) {
-            Column(
-                modifier = Modifier
-                    .weight(0.5f)
-                    .fillMaxHeight()
-                    .verticalScroll(rememberScrollState()),
-                verticalArrangement = Arrangement.spacedBy(16.dp)
-            ) {
-                ParentSummaryMetricsCard(
-                    completedTopics = completedTopicsInFase,
-                    totalTopics = totalTopicsInFase,
-                    avgMastery = avgMastery,
-                    totalStars = homeState.totalStars,
-                    totalStickers = homeState.totalStickers,
-                    portfolioCount = homeState.portfolioEntries.size
-                )
-                ActiveTrackOverviewStrip(
-                    schoolType = homeState.schoolType,
-                    bainaYadaikEnabled = homeState.bainaYadaikEnabled,
-                    paiParentApproved = homeState.paiParentApproved,
-                    mengajiEnabled = homeState.mengajiEnabled,
-                    onGoToKurikulum = onGoToKurikulum
-                )
-            }
-            Column(
-                modifier = Modifier
-                    .weight(0.5f)
-                    .fillMaxHeight()
-                    .verticalScroll(rememberScrollState()),
-                verticalArrangement = Arrangement.spacedBy(16.dp)
-            ) {
-                WeeklyReportSummaryCard(
-                    childName = weeklyReport.childName,
-                    topicsPlayedLast7Days = weeklyReport.topicsPlayedLast7Days,
-                    dueReviewCount = weeklyReport.dueReviewCount,
-                    recommendationText = weeklyReport.recommendationText,
-                    onShareText = onShareText,
-                    onPrintPdf = onPrintPdf
-                )
-                FamilyPrintAndCoPlayCard(
-                    childName = weeklyReport.childName,
-                    onPrintWorksheet = onPrintWorksheet,
-                    onPrintCertificate = onPrintCertificate,
-                    onOpenCoPlay = onOpenCoPlay
-                )
-                ParentPortfolioPreviewSection(
-                    portfolio = homeState.portfolioEntries,
-                    decodeStrokes = decodeStrokes
-                )
-            }
-        }
-    } else {
-        Column(
-            modifier = modifier
-                .fillMaxWidth()
-                .verticalScroll(rememberScrollState()),
-            verticalArrangement = Arrangement.spacedBy(16.dp)
+    val summaryMetricsAccordion: @Composable () -> Unit = {
+        ParentAccordionSection(
+            title = "Ringkasan Belajar",
+            subtitle = "$completedTopicsInFase/$totalTopicsInFase topik · ${homeState.totalStars} ★",
+            icon = Icons.AutoMirrored.Rounded.TrendingUp,
+            iconBg = ClaySkyTint,
+            iconLip = ClaySkyTintLip,
+            initiallyExpanded = true,
+            testTag = "parent_accordion_summary_metrics"
         ) {
             ParentSummaryMetricsCard(
                 completedTopics = completedTopicsInFase,
@@ -504,6 +478,17 @@ private fun SummaryTabBody(
                 totalStickers = homeState.totalStickers,
                 portfolioCount = homeState.portfolioEntries.size
             )
+        }
+    }
+    val activeTrackAccordion: @Composable () -> Unit = {
+        ParentAccordionSection(
+            title = "Jalur Belajar Aktif",
+            subtitle = SchoolType.fromId(homeState.schoolType).label,
+            icon = Icons.AutoMirrored.Rounded.MenuBook,
+            iconBg = ClayMintTint,
+            iconLip = ClayMintTintLip,
+            testTag = "parent_accordion_active_track"
+        ) {
             ActiveTrackOverviewStrip(
                 schoolType = homeState.schoolType,
                 bainaYadaikEnabled = homeState.bainaYadaikEnabled,
@@ -511,6 +496,17 @@ private fun SummaryTabBody(
                 mengajiEnabled = homeState.mengajiEnabled,
                 onGoToKurikulum = onGoToKurikulum
             )
+        }
+    }
+    val weeklyReportAccordion: @Composable () -> Unit = {
+        ParentAccordionSection(
+            title = "Laporan Mingguan",
+            subtitle = "${weeklyReport.topicsPlayedLast7Days} topik minggu ini · ${weeklyReport.dueReviewCount} siap ulang",
+            icon = Icons.Rounded.Description,
+            iconBg = ClaySunnyTint,
+            iconLip = ClaySunnyTintLip,
+            testTag = "parent_accordion_weekly_report"
+        ) {
             WeeklyReportSummaryCard(
                 childName = weeklyReport.childName,
                 topicsPlayedLast7Days = weeklyReport.topicsPlayedLast7Days,
@@ -519,12 +515,37 @@ private fun SummaryTabBody(
                 onShareText = onShareText,
                 onPrintPdf = onPrintPdf
             )
+        }
+    }
+    val familyPrintAccordion: @Composable () -> Unit = {
+        ParentAccordionSection(
+            title = "Paket Cetak & Belajar Bareng",
+            subtitle = "PDF latihan, sertifikat & obrolan",
+            icon = Icons.Rounded.Print,
+            iconBg = ClayTealTint,
+            iconLip = ClayTealTintLip,
+            testTag = "parent_accordion_family_print"
+        ) {
             FamilyPrintAndCoPlayCard(
                 childName = weeklyReport.childName,
                 onPrintWorksheet = onPrintWorksheet,
                 onPrintCertificate = onPrintCertificate,
                 onOpenCoPlay = onOpenCoPlay
             )
+        }
+    }
+    val cloudSyncSummaryAccordion: @Composable () -> Unit = {
+        ParentAccordionSection(
+            title = "Akun Google & Sinkronisasi",
+            subtitle = if (homeState.isSignedIn) homeState.signedInEmail.ifBlank { "Tersambung" } else "Data lokal di perangkat ini",
+            icon = Icons.Rounded.CloudSync,
+            iconBg = ClaySunnyTint,
+            iconLip = ClaySunnyTintLip,
+            badgeText = if (homeState.isSignedIn) "Aktif" else "Lokal",
+            badgeBg = if (homeState.isSignedIn) ClayMintTint else ClayCreamCanvas,
+            badgeLip = if (homeState.isSignedIn) ClayMintTintLip else ClayCardLip,
+            testTag = "parent_accordion_summary_cloud"
+        ) {
             CloudSyncAccountCard(
                 isSignedIn = homeState.isSignedIn,
                 displayName = homeState.signedInDisplayName,
@@ -535,10 +556,64 @@ private fun SummaryTabBody(
                 onSignInGoogle = onSignInGoogle,
                 onSignOut = onSignOutGoogle
             )
+        }
+    }
+    val portfolioAccordion: @Composable () -> Unit = {
+        ParentAccordionSection(
+            title = "Karya Seni Anak",
+            subtitle = "${homeState.portfolioEntries.size} karya tersimpan",
+            icon = Icons.Rounded.Palette,
+            iconBg = ClayLavenderTint,
+            iconLip = ClayLavenderTintLip,
+            testTag = "parent_accordion_portfolio"
+        ) {
             ParentPortfolioPreviewSection(
                 portfolio = homeState.portfolioEntries,
                 decodeStrokes = decodeStrokes
             )
+        }
+    }
+
+    if (isWide) {
+        Row(
+            modifier = modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(20.dp)
+        ) {
+            Column(
+                modifier = Modifier
+                    .weight(0.5f)
+                    .fillMaxHeight()
+                    .verticalScroll(rememberScrollState()),
+                verticalArrangement = Arrangement.spacedBy(12.dp)
+            ) {
+                summaryMetricsAccordion()
+                activeTrackAccordion()
+            }
+            Column(
+                modifier = Modifier
+                    .weight(0.5f)
+                    .fillMaxHeight()
+                    .verticalScroll(rememberScrollState()),
+                verticalArrangement = Arrangement.spacedBy(12.dp)
+            ) {
+                weeklyReportAccordion()
+                familyPrintAccordion()
+                portfolioAccordion()
+            }
+        }
+    } else {
+        Column(
+            modifier = modifier
+                .fillMaxWidth()
+                .verticalScroll(rememberScrollState()),
+            verticalArrangement = Arrangement.spacedBy(12.dp)
+        ) {
+            summaryMetricsAccordion()
+            activeTrackAccordion()
+            weeklyReportAccordion()
+            familyPrintAccordion()
+            cloudSyncSummaryAccordion()
+            portfolioAccordion()
         }
     }
 }
@@ -559,68 +634,47 @@ private fun CurriculumTabBody(
     onTogglePinnedTopic: (String) -> Unit = {},
     modifier: Modifier = Modifier
 ) {
-    Column(
-        modifier = modifier
-            .fillMaxWidth()
-            .verticalScroll(rememberScrollState()),
-        verticalArrangement = Arrangement.spacedBy(18.dp)
-    ) {
-        if (isWide) {
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(20.dp),
-                verticalAlignment = Alignment.Top
-            ) {
-                SchoolTypeSpotlightCard(
-                    schoolType = homeState.schoolType,
-                    childName = homeState.activeChildName,
-                    onSelectSchoolType = onSelectSchoolType,
-                    modifier = Modifier.weight(1f)
-                )
-                ExtraSubjectsSpotlightCard(
-                    childName = homeState.activeChildName,
-                    selectedKelas = homeState.selectedKelas,
-                    paiParentApproved = homeState.paiParentApproved,
-                    paiReviewTopics = parentState.paiReviewTopics,
-                    arabicEnabled = homeState.arabicEnabled,
-                    bainaYadaikEnabled = homeState.bainaYadaikEnabled,
-                    japaneseEnabled = homeState.japaneseEnabled,
-                    mengajiEnabled = homeState.mengajiEnabled,
-                    onTogglePaiApproved = onTogglePaiApproved,
-                    onToggleArabic = onToggleArabic,
-                    onToggleBainaYadaik = onToggleBainaYadaik,
-                    onToggleJapanese = onToggleJapanese,
-                    onToggleMengaji = onToggleMengaji,
-                    onLaunchTopic = onLaunchTopic,
-                    modifier = Modifier.weight(1f)
-                )
-            }
+    val activeSchool = SchoolType.fromId(homeState.schoolType)
+    val extraEnabledCount = listOf(
+        homeState.paiParentApproved,
+        homeState.bainaYadaikEnabled,
+        homeState.arabicEnabled,
+        homeState.japaneseEnabled,
+        homeState.mengajiEnabled
+    ).count { it }
+    val totalTopicsInFase = parentState.cpElementSummaries.sumOf { it.totalTopics }
+    val completedTopicsInFase = parentState.cpElementSummaries.sumOf { it.completedTopics }
 
-            Row(
-                modifier = Modifier.fillMaxWidth(),
-                horizontalArrangement = Arrangement.spacedBy(20.dp),
-                verticalAlignment = Alignment.Top
-            ) {
-                UpcomingTopicsCard(
-                    upcoming = parentState.upcomingTopics,
-                    onLaunchTopic = onLaunchTopic,
-                    pinnedTopicIds = homeState.pinnedTopicIds,
-                    onTogglePin = onTogglePinnedTopic,
-                    modifier = Modifier.weight(1f)
-                )
-                CpProgressAccordionSection(
-                    availableSubjects = availableSubjects,
-                    activeFase = homeState.activeFase,
-                    elements = parentState.cpElementSummaries,
-                    modifier = Modifier.weight(1f)
-                )
-            }
-        } else {
+    val schoolTypeAccordion: @Composable (Modifier) -> Unit = { mod ->
+        ParentAccordionSection(
+            title = "Jenis Sekolah",
+            subtitle = "Jalur belajar untuk ${homeState.activeChildName}",
+            icon = Icons.Rounded.School,
+            iconBg = if (activeSchool == SchoolType.SWASTA_ISLAM) ClayMintTint else ClaySunnyTint,
+            iconLip = if (activeSchool == SchoolType.SWASTA_ISLAM) ClayMintTintLip else ClaySunnyTintLip,
+            badgeText = activeSchool.label,
+            badgeBg = if (activeSchool == SchoolType.SWASTA_ISLAM) ClayMintTint else ClaySunnyTint,
+            badgeLip = if (activeSchool == SchoolType.SWASTA_ISLAM) ClayMintTintLip else ClaySunnyTintLip,
+            testTag = "parent_accordion_school_type",
+            modifier = mod
+        ) {
             SchoolTypeSpotlightCard(
                 schoolType = homeState.schoolType,
                 childName = homeState.activeChildName,
                 onSelectSchoolType = onSelectSchoolType
             )
+        }
+    }
+    val extraSubjectsAccordion: @Composable (Modifier) -> Unit = { mod ->
+        ParentAccordionSection(
+            title = "Pelajaran Pilihan & Agama",
+            subtitle = "$extraEnabledCount dari 5 pelajaran aktif",
+            icon = Icons.AutoMirrored.Rounded.MenuBook,
+            iconBg = ClayTealTint,
+            iconLip = ClayTealTintLip,
+            testTag = "parent_accordion_extra_subjects",
+            modifier = mod
+        ) {
             ExtraSubjectsSpotlightCard(
                 childName = homeState.activeChildName,
                 selectedKelas = homeState.selectedKelas,
@@ -637,17 +691,73 @@ private fun CurriculumTabBody(
                 onToggleMengaji = onToggleMengaji,
                 onLaunchTopic = onLaunchTopic
             )
+        }
+    }
+    val upcomingAccordion: @Composable (Modifier) -> Unit = { mod ->
+        ParentAccordionSection(
+            title = "Rekomendasi Topik Berikutnya",
+            subtitle = "${parentState.upcomingTopics.size} topik disarankan untuk dipelajari",
+            icon = Icons.Rounded.AutoAwesome,
+            iconBg = ClaySunnyTint,
+            iconLip = ClaySunnyTintLip,
+            testTag = "parent_accordion_upcoming",
+            modifier = mod
+        ) {
             UpcomingTopicsCard(
                 upcoming = parentState.upcomingTopics,
                 onLaunchTopic = onLaunchTopic,
                 pinnedTopicIds = homeState.pinnedTopicIds,
                 onTogglePin = onTogglePinnedTopic
             )
+        }
+    }
+    val cpAccordion: @Composable (Modifier) -> Unit = { mod ->
+        ParentAccordionSection(
+            title = "Capaian Kurikulum per Pelajaran",
+            subtitle = "$completedTopicsInFase/$totalTopicsInFase topik selesai di Fase ${homeState.activeFase}",
+            icon = Icons.AutoMirrored.Rounded.TrendingUp,
+            iconBg = ClaySkyTint,
+            iconLip = ClaySkyTintLip,
+            testTag = "parent_accordion_cp",
+            modifier = mod
+        ) {
             CpProgressAccordionSection(
                 availableSubjects = availableSubjects,
                 activeFase = homeState.activeFase,
                 elements = parentState.cpElementSummaries
             )
+        }
+    }
+
+    Column(
+        modifier = modifier
+            .fillMaxWidth()
+            .verticalScroll(rememberScrollState()),
+        verticalArrangement = Arrangement.spacedBy(12.dp)
+    ) {
+        if (isWide) {
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(20.dp),
+                verticalAlignment = Alignment.Top
+            ) {
+                schoolTypeAccordion(Modifier.weight(1f))
+                extraSubjectsAccordion(Modifier.weight(1f))
+            }
+
+            Row(
+                modifier = Modifier.fillMaxWidth(),
+                horizontalArrangement = Arrangement.spacedBy(20.dp),
+                verticalAlignment = Alignment.Top
+            ) {
+                upcomingAccordion(Modifier.weight(1f))
+                cpAccordion(Modifier.weight(1f))
+            }
+        } else {
+            schoolTypeAccordion(Modifier)
+            extraSubjectsAccordion(Modifier)
+            upcomingAccordion(Modifier)
+            cpAccordion(Modifier)
         }
     }
 }
@@ -692,132 +802,32 @@ private fun SettingsTabBody(
     onResetContentOverlays: () -> Unit,
     modifier: Modifier = Modifier
 ) {
-    if (isWide) {
-        Row(
-            modifier = modifier.fillMaxWidth(),
-            horizontalArrangement = Arrangement.spacedBy(20.dp)
+    val enabledGamesCount = listOf(
+        homeState.susunBatik.enabled,
+        homeState.congklak.enabled,
+        homeState.engklek.enabled,
+        homeState.layangan.enabled,
+        homeState.damdaman.enabled,
+        homeState.kelereng.enabled,
+        homeState.bolaBekel.enabled
+    ).count { it }
+    val hasAppUpdate = homeState.updateStatus is UpdateCheckResult.AppUpdateAvailable
+    val activeCloudKey = homeState.childProfiles
+        .firstOrNull { it.id == homeState.activeChildId }
+        ?.cloudKey ?: homeState.activeChildId
+
+    val cloudAccordion: @Composable () -> Unit = {
+        ParentAccordionSection(
+            title = "Akun Google & Sinkronisasi",
+            subtitle = if (homeState.isSignedIn) homeState.signedInEmail.ifBlank { "Tersambung" } else "Data tersimpan lokal di perangkat",
+            icon = Icons.Rounded.CloudSync,
+            iconBg = ClaySunnyTint,
+            iconLip = ClaySunnyTintLip,
+            badgeText = if (homeState.isSignedIn) "Aktif" else "Lokal",
+            badgeBg = if (homeState.isSignedIn) ClayMintTint else ClayCreamCanvas,
+            badgeLip = if (homeState.isSignedIn) ClayMintTintLip else ClayCardLip,
+            testTag = "parent_accordion_cloud_sync"
         ) {
-            Column(
-                modifier = Modifier
-                    .weight(0.48f)
-                    .fillMaxHeight()
-                    .verticalScroll(rememberScrollState()),
-                verticalArrangement = Arrangement.spacedBy(16.dp)
-            ) {
-                CloudSyncAccountCard(
-                    isSignedIn = homeState.isSignedIn,
-                    displayName = homeState.signedInDisplayName,
-                    email = homeState.signedInEmail,
-                    syncStatus = homeState.cloudSyncStatus,
-                    compact = false,
-                    onSyncNow = onSyncCloudNow,
-                    onSignInGoogle = onSignInGoogle,
-                    onSignOut = onSignOutGoogle
-                )
-                PracticeSessionSizeCard(
-                    sessionSize = homeState.sessionSize,
-                    onSelectSessionSize = onSelectSessionSize
-                )
-                SoundEffectsToggleCard(
-                    sfxEnabled = homeState.sfxEnabled,
-                    onToggleSfx = onToggleSfx
-                )
-                ScreenTimeSettingsCard(
-                    state = homeState.screenTimeState,
-                    onSelectLimitMinutes = onSelectScreenTimeLimit,
-                    onGrantBonusMinutes = onGrantScreenTimeBonus,
-                    onUnlockToday = onUnlockScreenTimeToday,
-                    onResetToday = onResetScreenTimeToday
-                )
-                SusunBatikSettingsCard(
-                    state = homeState.susunBatik,
-                    onToggle = onToggleSusunBatik,
-                    onSelectLimit = onSelectSusunBatikLimit,
-                    congklakState = homeState.congklak,
-                    onToggleCongklak = onToggleCongklak,
-                    engklekState = homeState.engklek,
-                    onToggleEngklek = onToggleEngklek,
-                    layanganState = homeState.layangan,
-                    onToggleLayangan = onToggleLayangan,
-                    damdamanState = homeState.damdaman,
-                    onToggleDamdaman = onToggleDamdaman,
-                    kelerengState = homeState.kelereng,
-                    onToggleKelereng = onToggleKelereng,
-                    bolaBekelState = homeState.bolaBekel,
-                    onToggleBolaBekel = onToggleBolaBekel,
-                    onToggleFreePlay = onToggleMiniGameFreePlay
-                )
-                ParentQuickSettingsCard(
-                    childCount = homeState.childProfiles.size,
-                    activeChildName = homeState.activeChildName,
-                    selectedKelas = homeState.selectedKelas,
-                    activeFase = homeState.activeFase,
-                    onOpenChildProfiles = onOpenChildProfiles,
-                    onChangeGrade = onChangeGrade,
-                    onChangePin = onChangePin,
-                    onResetProfile = onResetProfile
-                )
-            }
-            Column(
-                modifier = Modifier
-                    .weight(0.52f)
-                    .fillMaxHeight()
-                    .verticalScroll(rememberScrollState()),
-                verticalArrangement = Arrangement.spacedBy(16.dp)
-            ) {
-                if (IndonesianTtsSpeaker.VOICE_ENABLED) {
-                    VoicePackCard()
-                    VoiceSettingsCard(
-                        useGeminiTts = homeState.useGeminiTts,
-                        geminiVoiceName = homeState.geminiVoiceName,
-                        isGeminiTtsLoading = homeState.isGeminiTtsLoading,
-                        voiceStatusMessage = homeState.voiceStatusMessage,
-                        arabicVoiceStatus = homeState.arabicVoiceStatus,
-                        autoReadEnabled = homeState.autoReadEnabled,
-                        speechRate = homeState.speechRate,
-                        activeVoiceLabel = homeState.activeVoiceLabel,
-                        availableVoices = homeState.availableVoices,
-                        selectedVoiceId = homeState.selectedVoiceId,
-                        onToggleGeminiTts = onToggleGeminiTts,
-                        onSelectGeminiVoice = onSelectGeminiVoice,
-                        onToggleAutoRead = onToggleAutoRead,
-                        onSelectSpeechRate = onSelectSpeechRate,
-                        onSelectVoice = onSelectVoice,
-                        onPreviewVoice = onPreviewVoice
-                    )
-                }
-                AutoUpdateCard(
-                    autoUpdateEnabled = homeState.autoUpdateEnabled,
-                    manifestUrl = homeState.updateManifestUrl,
-                    contentVersion = homeState.contentVersion,
-                    lastUpdateCheckAt = homeState.lastUpdateCheckAt,
-                    updateStatus = homeState.updateStatus,
-                    apkDownloadState = homeState.apkDownloadState,
-                    onToggleAutoUpdate = onToggleAutoUpdate,
-                    onSaveManifestUrl = onSaveUpdateManifestUrl,
-                    onCheckUpdatesNow = onCheckUpdatesNow,
-                    onDownloadAndInstallUpdate = onDownloadAndInstallUpdate,
-                    onResetContentOverlays = onResetContentOverlays
-                )
-                ContentPacksSettingsCard(
-                    childCloudKey = homeState.childProfiles
-                        .firstOrNull { it.id == homeState.activeChildId }
-                        ?.cloudKey ?: homeState.activeChildId,
-                    onClearJuz30Cache = onClearJuz30Cache
-                )
-            }
-        }
-    } else {
-        Column(
-            modifier = modifier
-                .fillMaxWidth()
-                .verticalScroll(rememberScrollState()),
-            verticalArrangement = Arrangement.spacedBy(16.dp)
-        ) {
-            ParentSectionLabel(
-                title = "Akun Google & Sinkronisasi",
-                subtitle = "Catatan belajar anak tetap sama di semua perangkat"
-            )
             CloudSyncAccountCard(
                 isSignedIn = homeState.isSignedIn,
                 displayName = homeState.signedInDisplayName,
@@ -828,19 +838,50 @@ private fun SettingsTabBody(
                 onSignInGoogle = onSignInGoogle,
                 onSignOut = onSignOutGoogle
             )
-
-            ParentSectionLabel(
-                title = "Pengaturan Latihan",
-                subtitle = "Tentukan banyak soal pada setiap sesi pelajaran"
-            )
+        }
+    }
+    val sessionSizeAccordion: @Composable () -> Unit = {
+        ParentAccordionSection(
+            title = "Pengaturan Latihan",
+            subtitle = "${homeState.sessionSize} soal per sesi",
+            icon = Icons.Rounded.Quiz,
+            iconBg = ClaySkyTint,
+            iconLip = ClaySkyTintLip,
+            testTag = "parent_accordion_session_size"
+        ) {
             PracticeSessionSizeCard(
                 sessionSize = homeState.sessionSize,
                 onSelectSessionSize = onSelectSessionSize
             )
+        }
+    }
+    val sfxAccordion: @Composable () -> Unit = {
+        ParentAccordionSection(
+            title = "Efek Suara Tombol",
+            subtitle = "Suara saat ketuk tombol",
+            icon = Icons.AutoMirrored.Rounded.VolumeUp,
+            iconBg = ClayTealTint,
+            iconLip = ClayTealTintLip,
+            badgeText = if (homeState.sfxEnabled) "Nyala" else "Mati",
+            badgeBg = if (homeState.sfxEnabled) ClayMintTint else ClayCreamCanvas,
+            badgeLip = if (homeState.sfxEnabled) ClayMintTintLip else ClayCardLip,
+            testTag = "parent_accordion_sfx"
+        ) {
             SoundEffectsToggleCard(
                 sfxEnabled = homeState.sfxEnabled,
                 onToggleSfx = onToggleSfx
             )
+        }
+    }
+    val screenTimeAccordion: @Composable () -> Unit = {
+        ParentAccordionSection(
+            title = "Batas Waktu Layar",
+            subtitle = com.example.data.ScreenTimeEngine.formatLimitLabel(homeState.screenTimeState.dailyLimitMinutes),
+            icon = Icons.Rounded.Schedule,
+            iconBg = ClayLavenderTint,
+            iconLip = ClayLavenderTintLip,
+            testTag = "parent_accordion_screen_time"
+        ) {
             ScreenTimeSettingsCard(
                 state = homeState.screenTimeState,
                 onSelectLimitMinutes = onSelectScreenTimeLimit,
@@ -848,6 +889,17 @@ private fun SettingsTabBody(
                 onUnlockToday = onUnlockScreenTimeToday,
                 onResetToday = onResetScreenTimeToday
             )
+        }
+    }
+    val miniGamesAccordion: @Composable () -> Unit = {
+        ParentAccordionSection(
+            title = "Permainan Tradisional",
+            subtitle = "$enabledGamesCount dari 7 permainan aktif" + if (homeState.susunBatik.freePlay) " · Main Bebas" else "",
+            icon = Icons.Rounded.Extension,
+            iconBg = ClayMintTint,
+            iconLip = ClayMintTintLip,
+            testTag = "parent_accordion_mini_games"
+        ) {
             SusunBatikSettingsCard(
                 state = homeState.susunBatik,
                 onToggle = onToggleSusunBatik,
@@ -866,11 +918,17 @@ private fun SettingsTabBody(
                 onToggleBolaBekel = onToggleBolaBekel,
                 onToggleFreePlay = onToggleMiniGameFreePlay
             )
-
-            ParentSectionLabel(
-                title = "Profil Anak & Keamanan",
-                subtitle = "Kelola kelas, profil kakak-adik, dan PIN"
-            )
+        }
+    }
+    val profileSecurityAccordion: @Composable () -> Unit = {
+        ParentAccordionSection(
+            title = "Profil Anak & Keamanan",
+            subtitle = "${homeState.activeChildName} · Kelas ${homeState.selectedKelas} · PIN",
+            icon = Icons.Rounded.Key,
+            iconBg = ClayCoralTint,
+            iconLip = ClayCoralTintLip,
+            testTag = "parent_accordion_profile_security"
+        ) {
             ParentQuickSettingsCard(
                 childCount = homeState.childProfiles.size,
                 activeChildName = homeState.activeChildName,
@@ -881,28 +939,61 @@ private fun SettingsTabBody(
                 onChangePin = onChangePin,
                 onResetProfile = onResetProfile
             )
-
-            if (IndonesianTtsSpeaker.VOICE_ENABLED) {
-                VoicePackCard()
-                VoiceSettingsCard(
-                    useGeminiTts = homeState.useGeminiTts,
-                    geminiVoiceName = homeState.geminiVoiceName,
-                    isGeminiTtsLoading = homeState.isGeminiTtsLoading,
-                    voiceStatusMessage = homeState.voiceStatusMessage,
-                    arabicVoiceStatus = homeState.arabicVoiceStatus,
-                    autoReadEnabled = homeState.autoReadEnabled,
-                    speechRate = homeState.speechRate,
-                    activeVoiceLabel = homeState.activeVoiceLabel,
-                    availableVoices = homeState.availableVoices,
-                    selectedVoiceId = homeState.selectedVoiceId,
-                    onToggleGeminiTts = onToggleGeminiTts,
-                    onSelectGeminiVoice = onSelectGeminiVoice,
-                    onToggleAutoRead = onToggleAutoRead,
-                    onSelectSpeechRate = onSelectSpeechRate,
-                    onSelectVoice = onSelectVoice,
-                    onPreviewVoice = onPreviewVoice
-                )
-            }
+        }
+    }
+    val voicePackAccordion: @Composable () -> Unit = {
+        ParentAccordionSection(
+            title = "Suara Pelajaran",
+            subtitle = "Paket suara tanpa internet",
+            icon = Icons.Rounded.RecordVoiceOver,
+            iconBg = ClaySunnyTint,
+            iconLip = ClaySunnyTintLip,
+            testTag = "parent_accordion_voice_pack"
+        ) {
+            VoicePackCard()
+        }
+    }
+    val voiceSettingsAccordion: @Composable () -> Unit = {
+        ParentAccordionSection(
+            title = "Pengaturan Suara",
+            subtitle = homeState.activeVoiceLabel,
+            icon = Icons.AutoMirrored.Rounded.VolumeUp,
+            iconBg = ClaySkyTint,
+            iconLip = ClaySkyTintLip,
+            testTag = "parent_accordion_voice_settings"
+        ) {
+            VoiceSettingsCard(
+                useGeminiTts = homeState.useGeminiTts,
+                geminiVoiceName = homeState.geminiVoiceName,
+                isGeminiTtsLoading = homeState.isGeminiTtsLoading,
+                voiceStatusMessage = homeState.voiceStatusMessage,
+                arabicVoiceStatus = homeState.arabicVoiceStatus,
+                autoReadEnabled = homeState.autoReadEnabled,
+                speechRate = homeState.speechRate,
+                activeVoiceLabel = homeState.activeVoiceLabel,
+                availableVoices = homeState.availableVoices,
+                selectedVoiceId = homeState.selectedVoiceId,
+                onToggleGeminiTts = onToggleGeminiTts,
+                onSelectGeminiVoice = onSelectGeminiVoice,
+                onToggleAutoRead = onToggleAutoRead,
+                onSelectSpeechRate = onSelectSpeechRate,
+                onSelectVoice = onSelectVoice,
+                onPreviewVoice = onPreviewVoice
+            )
+        }
+    }
+    val autoUpdateAccordion: @Composable () -> Unit = {
+        ParentAccordionSection(
+            title = "Pembaruan Aplikasi",
+            subtitle = if (hasAppUpdate) "Ada versi baru siap diunduh" else "Cek versi baru & jalur",
+            icon = Icons.Rounded.SystemUpdateAlt,
+            iconBg = ClayMintTint,
+            iconLip = ClayMintTintLip,
+            badgeText = if (hasAppUpdate) "Baru" else null,
+            badgeBg = ClayCoralTint,
+            badgeLip = ClayCoralTintLip,
+            testTag = "parent_accordion_auto_update"
+        ) {
             AutoUpdateCard(
                 autoUpdateEnabled = homeState.autoUpdateEnabled,
                 manifestUrl = homeState.updateManifestUrl,
@@ -916,12 +1007,77 @@ private fun SettingsTabBody(
                 onDownloadAndInstallUpdate = onDownloadAndInstallUpdate,
                 onResetContentOverlays = onResetContentOverlays
             )
+        }
+    }
+    val contentPacksAccordion: @Composable () -> Unit = {
+        ParentAccordionSection(
+            title = "Modul & Unduhan",
+            subtitle = "Ukuran paket di perangkat",
+            icon = Icons.Rounded.Storage,
+            iconBg = ClayMintTint,
+            iconLip = ClayMintTintLip,
+            testTag = "parent_accordion_content_packs"
+        ) {
             ContentPacksSettingsCard(
-                childCloudKey = homeState.childProfiles
-                    .firstOrNull { it.id == homeState.activeChildId }
-                    ?.cloudKey ?: homeState.activeChildId,
+                childCloudKey = activeCloudKey,
                 onClearJuz30Cache = onClearJuz30Cache
             )
+        }
+    }
+
+    if (isWide) {
+        Row(
+            modifier = modifier.fillMaxWidth(),
+            horizontalArrangement = Arrangement.spacedBy(20.dp)
+        ) {
+            Column(
+                modifier = Modifier
+                    .weight(0.48f)
+                    .fillMaxHeight()
+                    .verticalScroll(rememberScrollState()),
+                verticalArrangement = Arrangement.spacedBy(12.dp)
+            ) {
+                cloudAccordion()
+                sessionSizeAccordion()
+                sfxAccordion()
+                screenTimeAccordion()
+                miniGamesAccordion()
+                profileSecurityAccordion()
+            }
+            Column(
+                modifier = Modifier
+                    .weight(0.52f)
+                    .fillMaxHeight()
+                    .verticalScroll(rememberScrollState()),
+                verticalArrangement = Arrangement.spacedBy(12.dp)
+            ) {
+                if (IndonesianTtsSpeaker.VOICE_ENABLED) {
+                    voicePackAccordion()
+                    voiceSettingsAccordion()
+                }
+                autoUpdateAccordion()
+                contentPacksAccordion()
+            }
+        }
+    } else {
+        Column(
+            modifier = modifier
+                .fillMaxWidth()
+                .verticalScroll(rememberScrollState()),
+            verticalArrangement = Arrangement.spacedBy(12.dp)
+        ) {
+            cloudAccordion()
+            sessionSizeAccordion()
+            sfxAccordion()
+            screenTimeAccordion()
+            miniGamesAccordion()
+            profileSecurityAccordion()
+            if (IndonesianTtsSpeaker.VOICE_ENABLED) {
+                voicePackAccordion()
+                voiceSettingsAccordion()
+            }
+            autoUpdateAccordion()
+            contentPacksAccordion()
         }
     }
 }
