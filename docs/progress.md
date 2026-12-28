@@ -3,10 +3,9 @@
 Last updated: 2026-12-28
 
 ## Next up
-1. *(Google AI Studio handoff)* Review and test the latest **`main`** batch in AI Studio: Area Orang Tua accordions, Pojok Cerita autoplay + auto-play on **Lanjut** + 2 paragraphs per page, and single-tap dot fixes across Drawing, Menulis, and Hijaiyah (plus scratchpad).
-2. *(Physical device)* Test **`v1.32 (build 35)`** + **`voice-pack` v15** and this new batch on a real tablet and narrow phone before bumping `versionCode` / `versionName` for the next release.
-3. **Website (`learn.hahostudio.id`):** Open it with `?fps` on the old tablet and in Safari; neither is tested yet. (Small copy check: `index.html` JSON-LD says `Haho Studio` while `privasi.html` says `Haho Studios`.)
-4. Optionally bump version on `beta` to publish a Beta pre-release when ready.
+1. *(Physical device)* Update to **`v1.33 (build 36)`** + **`voice-pack` v15** on a real tablet and narrow phone: test Area Orang Tua accordions, Pojok Cerita **Putar Otomatis** / auto-read on **Lanjut** / 2 paragraphs, and single-tap dots in Drawing, Menulis, Hijaiyah, and scratchpad.
+2. **Website (`learn.hahostudio.id`):** Open it with `?fps` on the old tablet and in Safari; neither is tested yet. (Small copy check: `index.html` JSON-LD says `Haho Studio` while `privasi.html` says `Haho Studios`.)
+3. Optionally bump version on `beta` to publish a Beta pre-release when ready.
 
 ## First prompt to type
 Use this in Antigravity or AI Studio:
@@ -16,6 +15,7 @@ Read AGENTS.md, CLAUDE.md and docs/progress.md first, and follow all rules. Star
 ```
 
 ## History
+- 2026-12-28: Released **`v1.33 (build 36)`** to **`main` (stable)** & `content-growth` (`manifest.json` & `manifest-beta.json` aligned at `36 / "1.33"`, `voice-pack` unchanged at v15): ships Area Orang Tua accordions, Pojok Cerita **Putar Otomatis** + auto-play on **Lanjut** + 2 paragraphs per page, and single-tap dot fixes in Drawing, Menulis, Hijaiyah, and the math scratchpad.
 - 2026-12-28: Polished **Area Orang Tua**, **Pojok Cerita**, and **drawing/tracing canvases** on `content-growth` & `main` (version unchanged at `v1.32 / build 35` — CI builds/tests without publishing a tablet release):
   - **Area Orang Tua accordions (`ParentDashboardSections.kt`, `ParentDashboardScreen.kt`):** wrapped every section across **Ringkasan** (6), **Kurikulum** (4), and **Pengaturan** (10) inside a crisp `ParentAccordionSection` header with icon badge, bold title, summary subtitle, status pill, and circular chevron (`Ringkasan Belajar` starts open; other sections start collapsed so top headers are easy to scan).
   - **Pojok Cerita (`StoryCornerScreen.kt`, `StoryCatalog.kt`, `IndonesianTtsSpeaker.kt`, `HahoViewModel.kt`, `MainActivity.kt`):** added a **Putar Otomatis / Jeda Cerita** button that reads start-to-finish with a 700 ms page-turn pause (stops gracefully if audio is unavailable, finishes after **Hikmah Hari Ini**); tapping **Lanjut** or **Sebelumnya** now autoplays that page's audio; split pages into 2 readable paragraphs via `StoryCatalog.paragraphsFor()` while keeping `spokenText()` 100% identical to `voice-pack` v15 (`95/96` pages split cleanly into 2 paragraphs).

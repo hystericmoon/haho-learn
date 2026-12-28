@@ -1,9 +1,9 @@
 {
-  "latest_version_code": 35,
-  "latest_version_name": "1.32",
-  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.32/haho-learn-v1.32.apk",
+  "latest_version_code": 36,
+  "latest_version_name": "1.33",
+  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.33/haho-learn-v1.33.apk",
   "store_url": "https://github.com/hystericmoon/haho-learn/releases/latest",
-  "release_notes": "Pembaruan v1.32: Pojok Cerita kini punya 12 kisah panjang (8 halaman per kisah untuk kelas 5–6), ilustrasi tanah liat 3D baru dengan animasi angin, daun, dan siluet unta di kejauhan, tampilan cerita lebih bersih tanpa tombol ketuk, serta paket suara narasi cerita lengkap (voice-pack v15).",
+  "release_notes": "Pembaruan v1.33: Semua bagian di Area Orang Tua kini berbentuk akordeon agar judul lebih mudah dibaca, Pojok Cerita punya tombol Putar Otomatis (membaca seluruh kisah sampai selesai), tombol Lanjut otomatis memutar suara halaman, teks cerita terbagi menjadi dua paragraf rapi, serta perbaikan ketukan tunggal untuk membuat titik di Menggambar, Menulis, Hijaiyah, dan kertas coret-coret.",
   "content_version": 1,
   "content_files": []
 }
