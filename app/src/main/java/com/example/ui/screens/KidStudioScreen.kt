@@ -92,8 +92,6 @@ import com.example.ui.theme.ClayCocoa
 import com.example.ui.theme.ClayCocoaLip
 import com.example.ui.theme.ClayCreamCanvas
 import com.example.ui.theme.ClayGlassRim
-import com.example.ui.theme.ClaySunnyLip
-import com.example.ui.theme.ClaySunnyYellow
 import com.example.ui.theme.HahoTokens
 import com.example.ui.theme.SurfaceWhite
 
@@ -106,6 +104,7 @@ private val TileMinWidthTablet = 132.dp
 private val TileMinWidthPhoneLandscape = 104.dp
 private val TabRowLayoutMinWidth = 96.dp
 private val GridGap = 8.dp
+private val TwoRowWideFrom = 640.dp
 
 private enum class StudioTab(val id: String, val label: String, val icon: ImageVector) {
     OUTFIT("baju", "Baju", Icons.Rounded.Checkroom),
@@ -383,8 +382,8 @@ private fun StudioStage(look: HahoKidLook, onShuffle: () -> Unit, modifier: Modi
             ClayGlassButton(
                 text = "Acak",
                 onClick = onShuffle,
-                fillColor = ClaySunnyYellow,
-                lipColor = ClaySunnyLip,
+                fillColor = SurfaceWhite,
+                lipColor = ClayCardLip,
                 textColor = ClayCocoa,
                 leadingIcon = Icons.Rounded.Casino,
                 height = HahoTokens.TouchTargetMin,
@@ -473,7 +472,11 @@ private fun StudioOptions(
     BoxWithConstraints(modifier = modifier) {
         val inner = maxWidth - 20.dp
         fun fitting(minWidth: Dp) = ((inner + GridGap) / (minWidth + GridGap)).toInt().coerceAtLeast(3)
+        // Up to six options fill a tablet as two rows of three, instead of leaving one alone on a row.
+        val twoRows = layout != HahoLayout.COMPACT && !phoneLandscape && groups.all { it.options.size <= 6 }
+        val tileRatio = if (twoRows && maxWidth > TwoRowWideFrom) 1.6f else 1f
         val columns = when {
+            twoRows -> 3
             phoneLandscape -> fitting(TileMinWidthPhoneLandscape)
             layout != HahoLayout.COMPACT -> fitting(TileMinWidthTablet)
             else -> 3
@@ -508,6 +511,7 @@ private fun StudioOptions(
                                 StudioTile(
                                     groupId = group.id,
                                     option = option,
+                                    ratio = tileRatio,
                                     onClick = { onPick(option) },
                                     modifier = Modifier.weight(1f)
                                 )
@@ -525,6 +529,7 @@ private fun StudioOptions(
 private fun StudioTile(
     groupId: String,
     option: StudioOption,
+    ratio: Float,
     onClick: () -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -540,7 +545,7 @@ private fun StudioTile(
         Box(
             modifier = Modifier
                 .fillMaxWidth()
-                .aspectRatio(1f)
+                .aspectRatio(ratio)
                 .clip(shape)
                 .background(kidStageColor(option.look.stage))
                 .border(
@@ -548,11 +553,19 @@ private fun StudioTile(
                     color = if (option.picked) ClayCocoa else ClayCardLip,
                     shape = shape
                 )
+                // A light line inside the dark ring, so the pick also shows on the night background.
+                .then(
+                    if (option.picked) {
+                        Modifier.padding(5.dp).border(2.dp, SurfaceWhite, RoundedCornerShape(15.dp))
+                    } else {
+                        Modifier
+                    }
+                )
         ) {
             HahoKid(
                 look = option.look,
                 crop = option.crop,
-                modifier = Modifier.fillMaxSize().padding(8.dp)
+                modifier = Modifier.fillMaxSize().padding(if (option.picked) 0.dp else 5.dp)
             )
             if (option.picked) {
                 Box(

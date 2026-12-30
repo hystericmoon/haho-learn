@@ -231,7 +231,7 @@ class KidStudioUiTest {
                     .assertHeightIsAtLeast(48.dp).assertWidthIsAtLeast(48.dp)
                 assertWholeLabel("kid_tab_$tab")
                 tap("kid_tab_$tab")
-                if (extraShots && (tab == "syal" || tab == "gaya")) dump(scenario, "studio-$name-$tab")
+                if (extraShots && tab != "baju") dump(scenario, "studio-$name-$tab")
                 groups.forEach { (group, ids) ->
                     ids.forEach { id ->
                         composeRule.onNodeWithTag("kid_tile_${group}_$id").performScrollTo()
@@ -242,6 +242,17 @@ class KidStudioUiTest {
                 }
             }
         }
+
+    @Test
+    fun darkStageKeepsThePickVisible() = withStudio(
+        start = HahoKidLook(outfit = KidOutfit.BATIK, pose = KidPose.SAD, stage = KidStage.NIGHT),
+        qualifiers = "+w1024dp-h696dp-land-xhdpi",
+        isActive = true
+    ) { scenario ->
+        tap("kid_tab_latar")
+        composeRule.onNodeWithTag("kid_tile_latar_malam").assertIsSelected()
+        dump(scenario, "studio-night")
+    }
 
     @Test
     fun smallPhoneWithLargeText() = checkEveryTab("360x640", "+w360dp-h640dp-port-xhdpi", 1.3f, true)
@@ -307,6 +318,8 @@ class KidStudioUiTest {
     private fun checkWaysIn(name: String, qualifiers: String) {
         var opened = 0
         withHome(qualifiers, { opened++ }) { scenario ->
+            composeRule.onNodeWithContentDescription("Teman Haho di kapal").assertIsDisplayed()
+            dump(scenario, "home-$name")
             tap("schoolbag_nav_mystuff")
             composeRule.onNodeWithTag("open_kid_studio_card").assertIsDisplayed()
             composeRule.onNodeWithTag("open_scrapbook_cta").assertIsDisplayed()

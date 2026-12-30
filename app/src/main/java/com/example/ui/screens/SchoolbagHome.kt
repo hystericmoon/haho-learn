@@ -145,6 +145,7 @@ import com.example.ui.components.kidStageColor
 import com.example.ui.components.KidCrop
 import com.example.ui.components.HahoKidLook
 import com.example.ui.components.HahoKid
+import com.example.ui.components.HahoKidShip
 import com.example.ui.components.BuddyImage
 import com.example.ui.components.PaperCraftBuddy
 import com.example.ui.components.clayGlassSurface
@@ -355,7 +356,16 @@ internal fun SchoolbagTopBar(
                     horizontalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
                     if (state.activePaperBuddy == PaperBuddy.HAHO_KID) {
-                        HahoKid(look = state.activeKidLook, crop = KidCrop.HEAD, modifier = Modifier.size(30.dp))
+                        // On his stage colour: a white peci would vanish on the white pill.
+                        HahoKid(
+                            look = state.activeKidLook,
+                            crop = KidCrop.HEAD,
+                            modifier = Modifier
+                                .size(34.dp)
+                                .clip(CircleShape)
+                                .background(kidStageColor(state.activeKidLook.stage))
+                                .padding(4.dp)
+                        )
                     } else {
                         Image(
                             painter = painterResource(id = R.drawable.clay_ic_boat),
@@ -1047,6 +1057,7 @@ internal fun TodayRoom(
                 0 -> OceanMissionWorldPage(
                     state = state,
                     isWide = isWide,
+                    isPhoneLandscape = isPhoneLandscape,
                     pageProgress = pageProgress,
                     boatBobPx = boatBobPx,
                     boatTiltDeg = boatTiltDeg,
@@ -1417,6 +1428,7 @@ private fun WorldSwitchChip(
 private fun OceanMissionWorldPage(
     state: HomeUiState,
     isWide: Boolean,
+    isPhoneLandscape: Boolean,
     pageProgress: Float,
     boatBobPx: Float,
     boatTiltDeg: Float,
@@ -1461,9 +1473,10 @@ private fun OceanMissionWorldPage(
     Box(modifier = Modifier.fillMaxSize()) {
         // Hero 3D sculptural clay ship (larger & high-res) bobbing naturally on the shared animated ocean
         val heroModifier = Modifier
-            .align(Alignment.Center)
-            .padding(top = if (isWide) 82.dp else 104.dp)
-            .size(if (isWide) 268.dp else 242.dp)
+            // A phone on its side has no room under the headline: the ship sails beside it.
+            .align(if (isPhoneLandscape) Alignment.CenterEnd else Alignment.Center)
+            .padding(top = if (isPhoneLandscape) 52.dp else if (isWide) 108.dp else 104.dp)
+            .size(if (isPhoneLandscape) 200.dp else if (isWide) 244.dp else 242.dp)
             .graphicsLayer {
                 val parallaxScale = hopScale * (1f - pageProgress * 0.08f)
                 alpha = pageVisibility
@@ -1485,6 +1498,12 @@ private fun OceanMissionWorldPage(
                 painter = painterResource(id = R.drawable.clay_hero_ship),
                 contentDescription = state.activePaperBuddy.label,
                 contentScale = ContentScale.Fit,
+                modifier = heroModifier
+            )
+        } else if (state.activePaperBuddy == PaperBuddy.HAHO_KID) {
+            HahoKidShip(
+                look = state.activeKidLook,
+                contentDesc = "${state.activePaperBuddy.label} di kapal",
                 modifier = heroModifier
             )
         } else {
