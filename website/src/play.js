@@ -145,8 +145,21 @@ $('shape').onclick = () => { const t = document.body.classList.toggle('tall'); $
 // ---------- frame
 const MAXR = Math.min(devicePixelRatio || 1, 1.75);
 let W = 0, H = 0, res = Math.min(MAXR, 1.25), cut = true; const cp = V(0, 4, 18), cl = V(0, 3, 0), tp = V(0, 0, 0), tl = V(0, 0, 0), dp = V(0, 0, 0), dl = V(0, 0, 0), warm = new T.Color('#ff9f70'), noon = new T.Color('#fff0d6');
-function size() { W = stage.clientWidth; H = stage.clientHeight; ren.setPixelRatio(res); ren.setSize(W, H, false); cam.aspect = W / H; cam.updateProjectionMatrix(); w.layout(cam.aspect > 1.15); narrow = clamp(1.45 / cam.aspect, 1, 2.6); cut = true;
-  if (mode === 'film') cam.clearViewOffset(); else cam.setViewOffset(W, H, 0, clamp(165 - H * .18, 0, 95), W, H); } // lift the scene clear of the buttons
+function size() { W = stage.clientWidth; H = stage.clientHeight; ren.setPixelRatio(res); ren.setSize(W, H, false); cam.aspect = W / H; cam.updateProjectionMatrix(); narrow = clamp(1.45 / cam.aspect, 1, 2.6); cut = true;
+  if (mode === 'film') cam.clearViewOffset(); else cam.setViewOffset(W, H, 0, clamp(165 - H * .18, 0, 95), W, H); // lift the scene clear of the buttons
+  w.layout(cam.aspect > 1.15, nameFit()); }
+// In a low window the name would sit under the top buttons: make it smaller below them, or put it on their left when there is no room.
+const fitCam = new T.PerspectiveCamera();
+function nameFit() {
+  if (mode === 'film' || cam.aspect <= 1.15) return;
+  const far = narrow > 1.05, c = MAP[0]; fitCam.copy(cam); fitCam.position.set(c.x + .4, 4.6, c.z + 1 + 20.5 * (far ? narrow * .86 : 1)); fitCam.lookAt(c.x, 2.35 - (far ? (narrow - 1) * .4 : 0), c.z + 1); fitCam.updateMatrixWorld();
+  const px = (x, y) => { tmp.set(c.x + x, y, c.z).project(fitCam); return [(tmp.x + 1) / 2 * W, (1 - tmp.y) / 2 * H]; };
+  const {width: nw, height: nh, y} = w.nameBox, bar = document.querySelector('header .right').getBoundingClientRect(), [r, top] = px(nw / 2, y + nh / 2), [l, low] = px(-nw / 2, y - nh / 2), u = (r - l) / nw;
+  if (top > 10 && (top > bar.bottom + 8 || r < bar.left - 12)) return;
+  const under = (low + 10 - bar.bottom - 8) / (nh * u);
+  if (under > .7) { const k = Math.min(1, under); return {k, x: 0, y: y - nh / 2 * (1 - k) - 10 / u}; }
+  const k = Math.min(.8, (bar.left - 32) / (nw * u)); return {k, x: (16 - l) / u - nw / 2 * (1 - k), y: y + (Math.max(top, 14) - top) / -u + nh / 2 * (1 - k)};
+}
 new ResizeObserver(size).observe(stage); size();
 const boatX = p => { const a = [0, 17 - 4.7, 34 - 4.8, 51 - 4.9, 68 - 5], i = Math.min(3, Math.floor(p)); return lerp(a[i], a[i + 1], p - i); }, ease = k => { k = clamp(k, 0, 1); return k * k * (3 - 2 * k); };
 let last = performance.now(), T0 = 0, dusk = 0, tickN = 0;
