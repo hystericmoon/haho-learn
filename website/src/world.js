@@ -86,6 +86,8 @@ export function makeBoat() {
   g.add(mesh(hull(1), 'coral', 0, 0, 0, 1), mesh(hull(.93), '#ffb199', 0, 0, 0, 1));
   const rim = []; for (let i = 0; i <= 24; i++) rim.push(new T.Vector3(X(i / 24), top(i / 24), W(i / 24))); for (let i = 23; i > 0; i--) rim.push(new T.Vector3(X(i / 24), top(i / 24), -W(i / 24)));
   g.add(mesh(uvBox(new T.TubeGeometry(new T.CatmullRomCurve3(rim, true), 64, .115, 8, true)), 'cream'));
+  // the stems close the hull at both ends
+  for (const e of [0, 1]) { const q = []; for (let i = 0; i <= 8; i++) q.push(new T.Vector3(X(e) + (e ? .02 : -.02), bot(e) - .06 + (top(e) - bot(e) + .06) * i / 8, 0)); g.add(mesh(uvBox(new T.TubeGeometry(new T.CatmullRomCurve3(q), 12, .15, 10)), 'coral', 0, 0, 0, 1)); }
   const RIG = -.45; // mast and sails sit toward the stern, so Haho has room in front of them
   g.add(rod(.1, 3.7, 'mint', RIG, 2.6, 0));
   const sail = (pts, col) => { const s = new T.Shape(); s.moveTo(...pts[0]); s.quadraticCurveTo(...pts[1], ...pts[2]); s.lineTo(...pts[3]); s.closePath(); return extrude(s, .06, .07, col, 14); };
@@ -138,7 +140,7 @@ export async function addHaho(boat, url) {
       boat.updateWorldMatrix(true, false); boat.worldToLocal(eye.copy(cam.position));
       const a = Math.atan2(eye.x - place.position.x, eye.z - place.position.z), k = snap ? 1 : 1 - Math.exp(-dt * 3);
       if (Math.abs(Math.cos(a)) > .08) side = Math.sign(Math.cos(a));
-      place.position.x += (.75 + .35 * Math.max(0, Math.sin(a)) - place.position.x) * k; place.position.z += ((.34 + .22 * Math.max(0, -Math.sin(a))) * side - place.position.z) * k; // wider astern, to clear the sail seen edge-on
+      place.position.x += (.75 + .35 * Math.max(0, Math.sin(a)) - place.position.x) * k; place.position.z += ((.34 * (1 - Math.max(0, Math.sin(a)) ** 6) + .22 * Math.max(0, -Math.sin(a))) * side - place.position.z) * k; // wider astern, to clear the sail seen edge-on; in the middle when the bow points at you
       turn.rotation.y += wrap(a + clamp(wrap(Math.PI / 2 - a), .32) - turn.rotation.y) * k;
       if (calm) return;
       up.copy(Y).applyQuaternion(q.copy(boat.quaternion).invert()); lean.quaternion.setFromUnitVectors(Y, up.lerp(Y, .3).normalize()); // leans against the roll
