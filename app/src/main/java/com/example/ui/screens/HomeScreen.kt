@@ -168,6 +168,7 @@ fun HomeScreen(
     onCreateChild: (String, Int, String, String, PaperBuddy) -> Unit,
     onDeleteChild: (Long) -> Unit,
     onSelectPaperBuddy: (PaperBuddy) -> Unit = {},
+    onOpenKidStudio: (() -> Unit)? = null,
     onSelectHomeRoom: ((String, Boolean, Boolean) -> Unit)? = null,
     modifier: Modifier = Modifier
 ) {
@@ -262,7 +263,9 @@ fun HomeScreen(
             onCreateChild = onCreateChild,
             onDeleteChild = onDeleteChild,
             onSelectPaperBuddy = onSelectPaperBuddy,
-            onChangeGrade = onChangeGrade
+            onChangeGrade = onChangeGrade,
+            activeKidLook = state.activeKidLook,
+            onOpenKidStudio = onOpenKidStudio
         )
     }
 
@@ -491,6 +494,7 @@ fun HomeScreen(
                                     isWide = isTabletLandscape,
                                     isPhoneLandscape = phoneLandscape,
                                     onOpenScrapbook = onOpenScrapbook,
+                                    onOpenKidStudio = onOpenKidStudio,
                                     onGoToSeniRupa = {
                                         onSelectSubject(SubjectKey.SENI)
                                         updateHomeNav(SchoolbagRoom.SUBJECTS, true, false)

@@ -14,8 +14,8 @@ enum class KomoPose {
 }
 
 /**
- * 100% INANIMATE brand emblem ("Perahu Kertas Komo" or selected paper-craft buddy).
- * Strictly ZERO animals, ZERO humans, ZERO eyes, ZERO faces — compliant with Salafus Saleh guidelines.
+ * Brand emblem ("Perahu Kertas Komo" or the selected buddy, which may be the Haho boy).
+ * No animals. No eyes or faces on anyone — compliant with Salafus Saleh guidelines.
  */
 @Composable
 fun KomoMascot(

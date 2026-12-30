@@ -7,6 +7,7 @@ import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
@@ -22,6 +23,7 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.rounded.Add
+import androidx.compose.material.icons.rounded.Checkroom
 import androidx.compose.material.icons.rounded.CheckCircle
 import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material.icons.rounded.DeleteOutline
@@ -46,7 +48,9 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
 import com.example.data.SchoolType
@@ -98,7 +102,9 @@ fun ChildProfileDialog(
     onCreateChild: (name: String, kelas: Int, avatarColor: String, schoolType: String, paperBuddy: PaperBuddy) -> Unit,
     onDeleteChild: (Long) -> Unit,
     onSelectPaperBuddy: (PaperBuddy) -> Unit = {},
-    onChangeGrade: (() -> Unit)? = null
+    onChangeGrade: (() -> Unit)? = null,
+    activeKidLook: HahoKidLook = HahoKidLook(),
+    onOpenKidStudio: (() -> Unit)? = null
 ) {
     var showAddForm by remember { mutableStateOf(false) }
     var newName by remember { mutableStateOf("") }
@@ -175,12 +181,10 @@ fun ChildProfileDialog(
                             verticalAlignment = Alignment.CenterVertically,
                             horizontalArrangement = Arrangement.spacedBy(10.dp)
                         ) {
-                            Image(
-                                painter = painterResource(
-                                    id = (if (isActive) activePaperBuddy else PaperBuddy.ORIGAMI_BOAT).clayRes
-                                ),
+                            BuddyImage(
+                                buddy = if (isActive) activePaperBuddy else PaperBuddy.ORIGAMI_BOAT,
+                                look = activeKidLook,
                                 contentDescription = null,
-                                contentScale = ContentScale.Fit,
                                 modifier = Modifier.size(44.dp)
                             )
                             Column(modifier = Modifier.weight(1f)) {
@@ -229,11 +233,7 @@ fun ChildProfileDialog(
                         style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
                         color = ClayCocoa
                     )
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.spacedBy(10.dp)
-                    ) {
-                        PaperBuddy.entries.forEach { buddy ->
+                    BuddyGrid(spacing = 10.dp) { buddy, cellModifier ->
                             val picked = activePaperBuddy == buddy
                             val cardScale by animateFloatAsState(
                                 targetValue = if (picked) 1.03f else 1f,
@@ -244,8 +244,7 @@ fun ChildProfileDialog(
                                 label = "buddy_pick_${buddy.id}"
                             )
                             Box(
-                                modifier = Modifier
-                                    .weight(1f)
+                                modifier = cellModifier
                                     .graphicsLayer {
                                         scaleX = cardScale
                                         scaleY = cardScale
@@ -267,10 +266,9 @@ fun ChildProfileDialog(
                                         horizontalAlignment = Alignment.CenterHorizontally,
                                         verticalArrangement = Arrangement.spacedBy(6.dp)
                                     ) {
-                                        Image(
-                                            painter = painterResource(id = buddy.clayRes),
-                                            contentDescription = buddy.label,
-                                            contentScale = ContentScale.Fit,
+                                        BuddyImage(
+                                            buddy = buddy,
+                                            look = activeKidLook,
                                             modifier = Modifier.size(62.dp)
                                         )
                                         Text(
@@ -279,8 +277,8 @@ fun ChildProfileDialog(
                                                 fontWeight = FontWeight.ExtraBold
                                             ),
                                             color = ClayCocoa,
-                                            maxLines = 1,
-                                            overflow = TextOverflow.Ellipsis
+                                            textAlign = TextAlign.Center,
+                                            maxLines = 2
                                         )
                                     }
                                 }
@@ -296,7 +294,24 @@ fun ChildProfileDialog(
                                     )
                                 }
                             }
-                        }
+                    }
+
+                    if (activePaperBuddy == PaperBuddy.HAHO_KID && onOpenKidStudio != null) {
+                        ClayGlassButton(
+                            text = "Dandani Teman Haho",
+                            onClick = {
+                                onDismiss()
+                                onOpenKidStudio()
+                            },
+                            fillColor = ClaySunnyYellow,
+                            lipColor = ClaySunnyLip,
+                            textColor = ClayCocoa,
+                            leadingIcon = Icons.Rounded.Checkroom,
+                            height = 52.dp,
+                            modifier = Modifier
+                                .fillMaxWidth()
+                                .testTag("open_kid_studio_from_profile")
+                        )
                     }
 
                     Row(
@@ -490,11 +505,7 @@ fun ChildProfileDialog(
                                 style = MaterialTheme.typography.labelLarge.copy(fontWeight = FontWeight.ExtraBold),
                                 color = ClayCocoa
                             )
-                            Row(
-                                modifier = Modifier.fillMaxWidth(),
-                                horizontalArrangement = Arrangement.spacedBy(8.dp)
-                            ) {
-                                PaperBuddy.entries.forEach { buddy ->
+                            BuddyGrid(spacing = 8.dp) { buddy, cellModifier ->
                                     val picked = newPaperBuddy == buddy
                                     ClayGlassCard(
                                         fillColor = if (picked) ClaySunnyYellow else SurfaceWhite,
@@ -503,8 +514,7 @@ fun ChildProfileDialog(
                                         lipHeight = if (picked) 4.dp else 3.dp,
                                         contentPadding = PaddingValues(horizontal = 6.dp, vertical = 8.dp),
                                         onClick = { newPaperBuddy = buddy },
-                                        modifier = Modifier
-                                            .weight(1f)
+                                        modifier = cellModifier
                                             .testTag("new_child_buddy_${buddy.id}")
                                     ) {
                                         Column(
@@ -512,22 +522,20 @@ fun ChildProfileDialog(
                                             horizontalAlignment = Alignment.CenterHorizontally,
                                             verticalArrangement = Arrangement.spacedBy(4.dp)
                                         ) {
-                                            Image(
-                                                painter = painterResource(id = buddy.clayRes),
-                                                contentDescription = buddy.label,
-                                                contentScale = ContentScale.Fit,
+                                            BuddyImage(
+                                                buddy = buddy,
+                                                look = HahoKidLook(),
                                                 modifier = Modifier.size(46.dp)
                                             )
                                             Text(
                                                 text = buddy.label,
                                                 style = MaterialTheme.typography.labelSmall.copy(fontWeight = FontWeight.Bold),
                                                 color = ClayCocoa,
-                                                maxLines = 1,
-                                                overflow = TextOverflow.Ellipsis
+                                                textAlign = TextAlign.Center,
+                                                maxLines = 2
                                             )
                                         }
                                     }
-                                }
                             }
 
                             Row(
@@ -571,3 +579,26 @@ fun ChildProfileDialog(
         }
     }
 }
+
+/** The four buddies: one row when each still gets room for its name, else two by two. */
+@Composable
+private fun BuddyGrid(
+    spacing: Dp,
+    cell: @Composable (PaperBuddy, Modifier) -> Unit
+) {
+    BoxWithConstraints(modifier = Modifier.fillMaxWidth()) {
+        val perRow = if (maxWidth >= BUDDY_ONE_ROW_MIN_WIDTH) PaperBuddy.entries.size else 2
+        Column(verticalArrangement = Arrangement.spacedBy(spacing)) {
+            PaperBuddy.entries.chunked(perRow).forEach { row ->
+                Row(
+                    modifier = Modifier.fillMaxWidth(),
+                    horizontalArrangement = Arrangement.spacedBy(spacing)
+                ) {
+                    row.forEach { buddy -> cell(buddy, Modifier.weight(1f)) }
+                }
+            }
+        }
+    }
+}
+
+private val BUDDY_ONE_ROW_MIN_WIDTH = 440.dp
