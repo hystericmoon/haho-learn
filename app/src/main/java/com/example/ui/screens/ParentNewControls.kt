@@ -140,7 +140,8 @@ internal fun ScreenTimeSettingsCard(
                                 fillColor = if (selected) ClaySunnyYellow else ClayCreamCanvas,
                                 lipColor = if (selected) ClaySunnyLip else ClayCardLip,
                                 cornerRadius = 16.dp,
-                                lipHeight = 3.dp
+                                lipHeight = 3.dp,
+                                tappable = true
                             )
                             .clickable(role = Role.Button) { onSelectLimitMinutes(minutes) }
                             .padding(horizontal = 14.dp, vertical = 8.dp)

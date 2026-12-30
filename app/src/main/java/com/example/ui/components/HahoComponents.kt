@@ -427,7 +427,8 @@ fun HahoIconButton(
                 fillColor = bgColor,
                 lipColor = resolvedLip,
                 cornerRadius = 999.dp,
-                lipHeight = 3.dp
+                lipHeight = 3.dp,
+                tappable = enabled
             )
             .clip(CircleShape)
             .clickable(

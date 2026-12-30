@@ -30,6 +30,7 @@ import com.example.ui.screens.ScrapbookScreen
 import com.example.ui.screens.SpeakingPracticeScreen
 import com.example.ui.screens.TracingScreen
 import com.example.ui.theme.HahoLearnTheme
+import org.junit.Assert.assertEquals
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
@@ -174,6 +175,7 @@ class SchoolbagHomeUiTest {
                             onSpeakAdventureStory = {},
                             onStartSpacedReview = {},
                             onOpenPhonicsStudio = {},
+                            onOpenKidStudio = {},
                             onSwitchChild = {},
                             onCreateChild = { _, _, _, _ -> },
                             onDeleteChild = {}
@@ -182,19 +184,18 @@ class SchoolbagHomeUiTest {
                 }
             }
             idle()
-            // Room 1: Hari Ini — Page 0 (Misi Harian Ocean World)
+            // Room 1: Hari Ini: Haho on his ship, one card, two buttons of the same size
             composeRule.onNodeWithTag("room_today").assertIsDisplayed()
             composeRule.onNodeWithTag("daily_mission_cta").assertIsDisplayed()
+            composeRule.onNodeWithTag("today_continue_btn").assertIsDisplayed()
             composeRule.onNodeWithTag("open_adventure_map_pill").assertIsDisplayed()
             composeRule.onNodeWithTag("open_stickers_pill").assertIsDisplayed()
-            composeRule.onNodeWithTag("today_world_tab_continue").assertIsDisplayed()
+            composeRule.onNodeWithTag("today_dress_pill").assertIsDisplayed()
+            assertEquals(
+                composeRule.onNodeWithTag("today_dress_pill").fetchSemanticsNode().size,
+                composeRule.onNodeWithTag("open_stickers_pill").fetchSemanticsNode().size
+            )
             dumpPngIfRequested(scenario, "${prefix}-1-today")
-
-            // Room 1: Hari Ini — Page 1 (Lanjut Belajar Study World)
-            composeRule.onNodeWithTag("today_world_tab_continue").performClick()
-            idle()
-            composeRule.onNodeWithTag("today_continue_card").assertIsDisplayed()
-            dumpPngIfRequested(scenario, "${prefix}-1b-continue")
 
             // Room 2: Pelajaran
             composeRule.onNodeWithTag("schoolbag_nav_subjects").performClick()
@@ -263,6 +264,7 @@ class SchoolbagHomeUiTest {
                             onSpeakAdventureStory = {},
                             onStartSpacedReview = {},
                             onOpenPhonicsStudio = {},
+                            onOpenKidStudio = {},
                             onSwitchChild = {},
                             onCreateChild = { _, _, _, _ -> },
                             onDeleteChild = {}

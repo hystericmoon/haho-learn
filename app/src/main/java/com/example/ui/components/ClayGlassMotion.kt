@@ -42,13 +42,17 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.graphics.compositeOver
 import androidx.compose.ui.graphics.graphicsLayer
+import androidx.compose.ui.graphics.lerp
+import androidx.compose.ui.graphics.luminance
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
@@ -56,8 +60,10 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.example.ui.theme.ClayCardLip
 import com.example.ui.theme.ClayCocoa
+import com.example.ui.theme.ClayCreamCanvas
 import com.example.ui.theme.ClayGlassRim
 import com.example.ui.theme.ClayGlassRimSoft
+import com.example.ui.theme.HahoTokens
 import com.example.ui.theme.SurfaceWhite
 import kotlinx.coroutines.delay
 
@@ -65,6 +71,9 @@ import kotlinx.coroutines.delay
  * Lightweight clay + frosted glass surface (zero GPU blur — smooth on Android 7.0 Tab S2).
  * Renders a soft rounded clay base lip, translucent/solid puffy body, crisp top glass rim,
  * and subtle inner specular gloss line.
+ *
+ * Set [tappable] on anything a child or parent can press: it swaps the white rim, which disappears on
+ * cream, for a thin edge from [tapEdgeColor]. Plain cards keep the white rim, so an edge means "tap me".
  */
 fun Modifier.clayGlassSurface(
     fillColor: Color,
@@ -75,7 +84,8 @@ fun Modifier.clayGlassSurface(
     showGlossStripe: Boolean = true,
     topBandColor: Color? = null,
     topBandHeight: Dp = 0.dp,
-    rimColor: Color = ClayGlassRim
+    rimColor: Color = ClayGlassRim,
+    tappable: Boolean = false
 ): Modifier = this.drawBehind {
     val radiusPx = cornerRadius.toPx().coerceAtMost(size.minDimension / 2f)
     val lipPx = lipHeight.toPx()
@@ -154,16 +164,36 @@ fun Modifier.clayGlassSurface(
         }
     }
 
-    // 5. Crisp hairline translucent white glass rim around the puffy body
-    val strokePx = 1.dp.toPx()
+    // 5. Thin edge in a darker tone of the button's own colour, or a hairline white glass rim on plain cards
+    val edge = if (tappable) tapEdgeColor(fillColor, lipColor) else null
+    val strokePx = (if (edge != null) HahoTokens.OutlineThin else HahoTokens.OutlineHairline).toPx()
     drawRoundRect(
-        color = rimColor,
+        color = edge ?: rimColor,
         topLeft = Offset(strokePx / 2f, bodyTop + strokePx / 2f),
         size = Size((size.width - strokePx).coerceAtLeast(1f), (bodySize.height - strokePx).coerceAtLeast(1f)),
         cornerRadius = CornerRadius((radiusPx - strokePx / 2f).coerceAtLeast(0f), (radiusPx - strokePx / 2f).coerceAtLeast(0f)),
         style = Stroke(width = strokePx)
     )
 }
+
+/**
+ * Edge colour for a tappable surface: its own lip colour, darkened until it reaches 3:1 on the cream
+ * page (WCAG 1.4.11). Null for fills that are already that dark, such as the navy main button.
+ */
+internal fun tapEdgeColor(fillColor: Color, lipColor: Color): Color? {
+    val page = ClayCreamCanvas.luminance() + 0.05f
+    if (page / (fillColor.compositeOver(ClayCreamCanvas).luminance() + 0.05f) >= 4.5f) return null
+    val base = lipColor.copy(alpha = 1f)
+    var step = 0f
+    var edge = base
+    while (page / (edge.luminance() + 0.05f) < TAP_EDGE_CONTRAST && step < 1f) {
+        step += 0.05f
+        edge = lerp(base, ClayCocoa, step)
+    }
+    return edge
+}
+
+private const val TAP_EDGE_CONTRAST = 3f
 
 /**
  * Staggered spring pop-in entrance when opening a Home room card.
@@ -273,7 +303,8 @@ fun ClayGlassCard(
                 showGlossStripe = showGlossStripe,
                 topBandColor = topBandColor,
                 topBandHeight = topBandHeight,
-                rimColor = rimColor
+                rimColor = rimColor,
+                tappable = onClick != null
             )
             .then(
                 if (onClick != null) {
@@ -311,7 +342,8 @@ fun ClayGlassButton(
     trailingIcon: ImageVector? = null,
     height: Dp = 56.dp,
     enabled: Boolean = true,
-    contentPadding: PaddingValues = PaddingValues(horizontal = 20.dp, vertical = 12.dp)
+    contentPadding: PaddingValues = PaddingValues(horizontal = 20.dp, vertical = 12.dp),
+    textStyle: TextStyle = MaterialTheme.typography.titleMedium
 ) {
     val interactionSource = remember { MutableInteractionSource() }
     val isPressed by interactionSource.collectIsPressedAsState()
@@ -359,7 +391,8 @@ fun ClayGlassButton(
                 lipHeight = lipHeight,
                 pressedOffset = pressedOffset,
                 showGlossStripe = true,
-                rimColor = ClayGlassRimSoft
+                rimColor = ClayGlassRimSoft,
+                tappable = enabled
             )
             .clickable(
                 interactionSource = interactionSource,
@@ -391,7 +424,7 @@ fun ClayGlassButton(
             }
             Text(
                 text = text,
-                style = MaterialTheme.typography.titleMedium.copy(fontWeight = FontWeight.ExtraBold),
+                style = textStyle.copy(fontWeight = FontWeight.ExtraBold),
                 color = effectiveText,
                 textAlign = TextAlign.Center,
                 maxLines = 2,

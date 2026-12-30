@@ -4,9 +4,9 @@ Last updated: 2026-12-30
 
 ## Next up
 0. **Haho, the only friend** (branch `claude/character-customizer`, draft PR 19, not merged, not released). Still to do there:
-   - Build the approved **Hari Ini** redesign (new ship, sea and sky; "Ganti Seragam" and "Stiker" the same height), then ask the owner about the glass logo for the left bar.
    - Make the voice clip for "Assalamualaikum! Aku Haho..." (`SpeechUnits.PREVIEW`) and add it to `voice-pack` **without dropping the old preview clip**, or older app versions go silent on the voice preview.
-   - Owner tries it, then says yes or no to merging.
+   - Owner tries it on a real tablet and phone (watch the sea's rocking on the oldest tablet), then says yes or no to merging and to a Beta version.
+   - Later: redo the remaining clay pictures in the new 3D style; new icon and logo on the Haho Learn website.
 1. *(Physical device)* Update to **`v1.33 (build 36)`** + **`voice-pack` v15** on a real tablet and narrow phone: test Area Orang Tua accordions, Pojok Cerita **Putar Otomatis** / auto-read on **Lanjut** / 2 paragraphs, and single-tap dots in Drawing, Menulis, Hijaiyah, and scratchpad.
 2. **Website (`learn.hahostudio.id`):** Open it with `?fps` on the old tablet and in Safari; neither is tested yet. (Small copy check: `index.html` JSON-LD says `Haho Studio` while `privasi.html` says `Haho Studios`.)
 3. Optionally bump version on `beta` to publish a Beta pre-release when ready.
@@ -19,6 +19,12 @@ Read AGENTS.md, CLAUDE.md and docs/progress.md first, and follow all rules. Star
 ```
 
 ## History
+- 2026-12-30: **New Hari Ini, glass logo, button edges** on `claude/character-customizer` (version unchanged, not merged):
+  - **Hari Ini is one page** (`TodayRoom.kt`, moved out of `SchoolbagHome.kt`): Haho is captain on a new 3D ship, one card holds "Mulai Misi", "Lanjut Belajar", the review chips and the "Peta" tile; "Ganti Seragam" and "Stiker" are the same size. The two swipe pages, clouds, planes and old clay ship are gone from the app (the old pictures stay in `res/` for the promo pages; release builds drop them).
+  - **The sea** (`HahoKidShip.kt`): one WebP per shape (wide, tall), Haho drawn in code behind the front rim with a shade that is computed once. One slow rocking is the only animation; it stops with reduced motion. Tap Haho and he hops. How the art was made: `docs/hari-ini/`.
+  - **Left bar logo:** satin glass in one blue (`logo_haho_glass`), 88dp wide. All other places keep the flat logo.
+  - **Buttons have a thin edge** in a darker tone of their own colour (`tapEdgeColor`, at least 3:1 on cream), so cards you can tap differ from cards you can't.
+  - Tests: full suite with UI audit 367, 4 skipped, 1 failure (startup test without real graphics), fixed and run again; `periksa_bahasa.py` clean; `assembleDebug` builds. Not tried on a real tablet.
 - 2026-12-30: **Haho is the only learning friend** on `claude/character-customizer` (version unchanged, not merged). This replaces the "4th Teman Belajar" setup in the entry below:
   - Removed Kapal Komo, Bola Kaca, Sedotan Ceria, `KomoMascot`, `PaperCraftBuddies.kt` and three clay pictures. Old `paper_buddy_*` choices are ignored. Each child row shows that child's own Haho (`kidLooks`, `LocalHahoLook`).
   - The button and the dressing screen are called **Ganti Seragam**. The opening screen shows one large Haho with the name-only logo.

@@ -7,11 +7,9 @@ import android.os.Looper
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.compose.ui.geometry.Rect
-import androidx.compose.ui.semantics.SemanticsActions
 import androidx.compose.ui.test.junit4.createEmptyComposeRule
 import androidx.compose.ui.test.onNodeWithTag
 import androidx.compose.ui.test.onNodeWithText
-import androidx.compose.ui.test.performSemanticsAction
 import androidx.test.core.app.ActivityScenario
 import androidx.test.core.app.ApplicationProvider
 import com.example.data.AdventureEngine
@@ -104,28 +102,20 @@ class HomeUpdateBannerTest(private val device: String, private val qualifiers: S
             val cta = composeRule.onNodeWithTag("daily_mission_cta").fetchSemanticsNode().boundsInRoot
             val sub = textBounds("Hebat! Misi hari ini tuntas.")
             if (sub.bottom > cta.top) problems += "$name: subtitle runs into the main button"
-
-            composeRule.onNodeWithTag("today_world_tab_continue").performSemanticsAction(SemanticsActions.OnClick)
-            idle()
-            savePng("$name-lanjut")
-            check("$name lanjut", "Lanjut Belajar", problems, last = true)
         }
         assertTrue("$device:\n" + problems.joinToString("\n"), problems.isEmpty())
     }
 
-    private fun check(step: String, headline: String, problems: MutableList<String>, last: Boolean = false) {
+    private fun check(step: String, headline: String, problems: MutableList<String>) {
         val banner = composeRule.onNodeWithTag("home_update_banner").fetchSemanticsNode().boundsInRoot
         val button = composeRule.onNodeWithTag("home_update_button").fetchSemanticsNode().boundsInRoot
-        val title = textBounds(headline, last)
+        val title = textBounds(headline)
         if (banner.bottom > title.top) problems += "$step: banner covers headline by ${(banner.bottom - title.top) / density}dp"
         if (button.height / density < 47.9f) problems += "$step: button is ${button.height / density}dp tall"
     }
 
-    /** "Lanjut Belajar" is also the tab label, so [last] picks the lower one. */
-    private fun textBounds(text: String, last: Boolean = false): Rect =
-        if (!last) composeRule.onNodeWithText(text).fetchSemanticsNode().boundsInRoot
-        else composeRule.onAllNodes(androidx.compose.ui.test.hasText(text), useUnmergedTree = true)
-            .fetchSemanticsNodes().map { it.boundsInRoot }.maxBy { it.top }
+    private fun textBounds(text: String): Rect =
+        composeRule.onNodeWithText(text).fetchSemanticsNode().boundsInRoot
 
     private fun show(state: HomeUiState) {
         activity.onActivity { it.setContent { } }

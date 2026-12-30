@@ -328,7 +328,8 @@ fun AutoUpdateCard(
                         fillColor = ClayCreamCanvas,
                         lipColor = ClayCardLip,
                         cornerRadius = 16.dp,
-                        lipHeight = 2.dp
+                        lipHeight = 2.dp,
+                        tappable = true
                     )
                     .clip(RoundedCornerShape(16.dp))
                     .clickable { showServerConfig = !showServerConfig }

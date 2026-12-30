@@ -356,7 +356,8 @@ fun HomeScreen(
                                         onResumeLastTopic = onResumeLastTopic,
                                         onDownloadAndInstallUpdate = onDownloadAndInstallUpdate,
                                         onOpenAdventureMap = { updateHomeNav(SchoolbagRoom.TODAY, false, true) },
-                                        onGoToMyStuff = { updateHomeNav(SchoolbagRoom.MY_STUFF, false, false) }
+                                        onGoToMyStuff = { updateHomeNav(SchoolbagRoom.MY_STUFF, false, false) },
+                                        onOpenKidStudio = onOpenKidStudio
                                     )
                                 }
                             }

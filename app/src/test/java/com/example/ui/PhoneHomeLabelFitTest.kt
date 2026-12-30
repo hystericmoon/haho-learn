@@ -227,10 +227,7 @@ class PhoneHomeLabelFitTest(private val width: String, private val qualifiers: S
 
     private fun today(state: HomeUiState, name: String) {
         home(state)
-        sweep("$name-today-mission")
-        composeRule.onNodeWithTag("today_world_tab_continue").performSemanticsAction(SemanticsActions.OnClick)
-        idle()
-        sweep("$name-today-continue")
+        sweep("$name-today")
     }
 
     private fun myStuff(state: HomeUiState, name: String) {
@@ -246,7 +243,7 @@ class PhoneHomeLabelFitTest(private val width: String, private val qualifiers: S
             state = state,
             decodeStrokes = { emptyList() },
             onChangeGrade = {}, onOpenParentArea = {}, onSelectSubject = {}, onSelectElement = {},
-            onToggleShowAllFase = {}, onStartTopic = { _, _, _ -> }, onStartAdventureStop = {},
+            onToggleShowAllFase = {}, onOpenKidStudio = {}, onStartTopic = { _, _, _ -> }, onStartAdventureStop = {},
             onSpeakAdventureStory = {}, onStartSpacedReview = {}, onOpenPhonicsStudio = {},
             onSwitchChild = {}, onCreateChild = { _, _, _, _ -> }, onDeleteChild = {},
             onSelectHomeRoom = { _, _, _ -> }

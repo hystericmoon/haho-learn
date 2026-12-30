@@ -1808,7 +1808,8 @@ internal fun UpcomingTopicsCard(
                                         fillColor = if (isPinned) ClaySkyTint else ClayCreamCanvas,
                                         lipColor = if (isPinned) ClaySkyTintLip else ClayCardLip,
                                         cornerRadius = 24.dp,
-                                        lipHeight = 3.dp
+                                        lipHeight = 3.dp,
+                                        tappable = true
                                     )
                                     .clip(CircleShape)
                                     .clickable { onTogglePin(item.topic.id) }

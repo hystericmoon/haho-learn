@@ -296,7 +296,8 @@ fun ParentDashboardScreen(
                                 fillColor = ClaySkyTint,
                                 lipColor = ClaySkyTintLip,
                                 cornerRadius = HahoTokens.RadiusPill,
-                                lipHeight = 3.dp
+                                lipHeight = 3.dp,
+                                tappable = true
                             )
                             .clip(RoundedCornerShape(HahoTokens.RadiusPill))
                             .clickable { showProfileDialog = true }

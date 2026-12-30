@@ -89,6 +89,7 @@ import com.example.ui.components.HahoIconButton
 import com.example.ui.components.HahoLayout
 import com.example.ui.components.hahoLayout
 import com.example.ui.components.hahoUseSplit
+import com.example.ui.components.tapEdgeColor
 import com.example.ui.components.isPhoneLandscape
 import com.example.ui.theme.ClayCardLip
 import com.example.ui.theme.ClayCocoa
@@ -554,7 +555,7 @@ private fun ColorSwatch(idx: Int, selected: Boolean, onSelect: () -> Unit) {
             .background(Color(hex))
             .border(
                 width = if (selected) 3.5.dp else 2.dp,
-                color = if (selected) ClayCocoa else ClayGlassRim,
+                color = if (selected) ClayCocoa else tapEdgeColor(Color(hex), Color(hex)) ?: ClayGlassRim,
                 shape = CircleShape
             )
             .clickable(onClick = onSelect)

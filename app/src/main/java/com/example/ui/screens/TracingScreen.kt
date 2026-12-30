@@ -232,7 +232,8 @@ fun TracingScreen(
                                     fillColor = if (picked) ClaySunnyYellow else ClayGlassWhite,
                                     lipColor = if (picked) ClaySunnyLip else ClayCardLip,
                                     cornerRadius = 999.dp,
-                                    lipHeight = 3.dp
+                                    lipHeight = 3.dp,
+                                    tappable = true
                                 )
                                 .clip(CircleShape)
                                 .clickable(role = Role.Button) { selectedColor = color }
