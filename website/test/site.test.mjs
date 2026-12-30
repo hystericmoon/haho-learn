@@ -55,6 +55,10 @@ async function lowWindow() {
       return {l: Math.round(l), t: Math.round(t), hit}; });
     check(`the name is whole and clear of the buttons at ${w}x${h}`, r.l > 0 && r.t > 0 && !r.hit, JSON.stringify(r));
   }
+  for (const [w, h, end] of [[844, 390, 'low'], [1024, 600, 'low'], [1280, 720, 'wide'], [390, 780, 'tall']]) {
+    await p.setViewportSize({width: w, height: h});
+    check(`the still pictures fit ${w}x${h}`, await p.waitForFunction(end => document.querySelector('#poster img').currentSrc.endsWith(`start-${end}.webp`), end, {timeout: 5000}).then(() => true, () => false));
+  }
   clean('low window', b); await b.close();
 }
 async function privacy() {
