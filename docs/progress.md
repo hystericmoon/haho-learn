@@ -3,7 +3,10 @@
 Last updated: 2026-12-30
 
 ## Next up
-0. **Dandani Teman** (branch `claude/character-customizer`, not merged, not released): owner tries it, then says yes or no to merging. The new app icon and logo are in the same branch.
+0. **Haho, the only friend** (branch `claude/character-customizer`, draft PR 19, not merged, not released). Still to do there:
+   - Build the approved **Hari Ini** redesign (new ship, sea and sky; "Ganti Seragam" and "Stiker" the same height), then ask the owner about the glass logo for the left bar.
+   - Make the voice clip for "Assalamualaikum! Aku Haho..." (`SpeechUnits.PREVIEW`) and add it to `voice-pack` **without dropping the old preview clip**, or older app versions go silent on the voice preview.
+   - Owner tries it, then says yes or no to merging.
 1. *(Physical device)* Update to **`v1.33 (build 36)`** + **`voice-pack` v15** on a real tablet and narrow phone: test Area Orang Tua accordions, Pojok Cerita **Putar Otomatis** / auto-read on **Lanjut** / 2 paragraphs, and single-tap dots in Drawing, Menulis, Hijaiyah, and scratchpad.
 2. **Website (`learn.hahostudio.id`):** Open it with `?fps` on the old tablet and in Safari; neither is tested yet. (Small copy check: `index.html` JSON-LD says `Haho Studio` while `privasi.html` says `Haho Studios`.)
 3. Optionally bump version on `beta` to publish a Beta pre-release when ready.
@@ -16,6 +19,12 @@ Read AGENTS.md, CLAUDE.md and docs/progress.md first, and follow all rules. Star
 ```
 
 ## History
+- 2026-12-30: **Haho is the only learning friend** on `claude/character-customizer` (version unchanged, not merged). This replaces the "4th Teman Belajar" setup in the entry below:
+  - Removed Kapal Komo, Bola Kaca, Sedotan Ceria, `KomoMascot`, `PaperCraftBuddies.kt` and three clay pictures. Old `paper_buddy_*` choices are ignored. Each child row shows that child's own Haho (`kidLooks`, `LocalHahoLook`).
+  - The button and the dressing screen are called **Ganti Seragam**. The opening screen shows one large Haho with the name-only logo.
+  - Voice preview says "Hebat sekali!" until the new "Aku Haho" clip is in the tablet's voice pack.
+  - Fixed: the profile dialog could resize forever when adding a child (seen in tests); it now has a set width.
+  - Tests: full suite 365, 0 failures, 16 skipped; `periksa_bahasa.py` clean. Not tried on a real tablet.
 - 2026-12-30: Built **Dandani Teman** on `claude/character-customizer` (version unchanged at `v1.33 / build 36`, not merged):
   - **The Haho boy** is a 4th Teman Belajar (`PaperBuddy.HAHO_KID`, id `haho`), drawn in code from `HahoKidLook` (6 outfits, 7 scarf colours, 6 scarf patterns, 5 things to hold, 9 poses, 6 backgrounds). No new images. The boat stays the default, so nothing changes for children who already have a buddy.
   - **Studio screen** (`KidStudioScreen.kt`, `AppScreen.KID_STUDIO`): 5 tabs, live picture on every tile, each choice is saved at once and read aloud, `Urungkan` and `Acak`. Ways in: profile sheet and a card in Karyaku.
