@@ -45,7 +45,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
@@ -59,6 +58,7 @@ import com.example.R
 import com.example.ui.components.HahoLogo
 import com.example.ui.components.ClayGlassButton
 import com.example.ui.components.isPhoneLandscape
+import com.example.ui.components.rememberPicture
 import com.example.ui.theme.AquaSeafoam
 import com.example.ui.theme.BlushPeach
 import com.example.ui.theme.ClayCardLip
@@ -312,7 +312,7 @@ fun AuthScreen(
 
         // Full-bleed 100%-inanimate Prespa/Bunky sunlit aqua shoreline world
         Image(
-            painter = painterResource(id = R.drawable.ill_login_world),
+            painter = rememberPicture(id = R.drawable.ill_login_world),
             contentDescription = null,
             contentScale = ContentScale.Crop,
             modifier = Modifier.fillMaxSize()

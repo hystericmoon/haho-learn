@@ -48,7 +48,6 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
@@ -63,6 +62,7 @@ import com.example.ui.components.ClayGlassButton
 import com.example.ui.components.ClayGlassCard
 import com.example.ui.components.ClayGlassPill
 import com.example.ui.components.HahoIconButton
+import com.example.ui.components.rememberPicture
 import com.example.ui.theme.ClayCardLip
 import com.example.ui.theme.ClayCocoa
 import com.example.ui.theme.ClayCocoaLip
@@ -156,7 +156,7 @@ internal fun MengajiParametersOverlay(
                     horizontalArrangement = Arrangement.spacedBy(8.dp)
                 ) {
                     Image(
-                        painter = painterResource(id = R.drawable.clay_subj_mengaji),
+                        painter = rememberPicture(id = R.drawable.clay_subj_mengaji),
                         contentDescription = null,
                         contentScale = ContentScale.Fit,
                         modifier = Modifier.size(if (isWide) 34.dp else 30.dp)

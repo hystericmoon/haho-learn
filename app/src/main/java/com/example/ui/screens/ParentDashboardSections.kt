@@ -77,7 +77,6 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.window.Dialog
@@ -96,6 +95,7 @@ import com.example.ui.components.ClayGlassPill
 import com.example.ui.components.ClayGlassProgressBar
 import com.example.ui.components.SoftTapEdge
 import com.example.ui.components.clayGlassSurface
+import com.example.ui.components.rememberPicture
 import com.example.ui.theme.ClayAmberTint
 import com.example.ui.theme.ClayAmberTintLip
 import com.example.ui.theme.ClayCardLip
@@ -820,7 +820,7 @@ internal fun ExtraSubjectsSpotlightCard(
                     verticalAlignment = Alignment.CenterVertically
                 ) {
                     Image(
-                        painter = painterResource(id = R.drawable.clay_subj_pai),
+                        painter = rememberPicture(id = R.drawable.clay_subj_pai),
                         contentDescription = null,
                         contentScale = ContentScale.Fit,
                         modifier = Modifier.size(38.dp)
@@ -944,7 +944,7 @@ internal fun ExtraSubjectsSpotlightCard(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Image(
-                    painter = painterResource(id = R.drawable.clay_subj_baina),
+                    painter = rememberPicture(id = R.drawable.clay_subj_baina),
                     contentDescription = null,
                     contentScale = ContentScale.Fit,
                     modifier = Modifier.size(38.dp)
@@ -997,7 +997,7 @@ internal fun ExtraSubjectsSpotlightCard(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Image(
-                    painter = painterResource(id = R.drawable.clay_subj_arab),
+                    painter = rememberPicture(id = R.drawable.clay_subj_arab),
                     contentDescription = null,
                     contentScale = ContentScale.Fit,
                     modifier = Modifier.size(38.dp)
@@ -1045,7 +1045,7 @@ internal fun ExtraSubjectsSpotlightCard(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Image(
-                    painter = painterResource(id = R.drawable.clay_subj_jepang),
+                    painter = rememberPicture(id = R.drawable.clay_subj_jepang),
                     contentDescription = null,
                     contentScale = ContentScale.Fit,
                     modifier = Modifier.size(38.dp)
@@ -1098,7 +1098,7 @@ internal fun ExtraSubjectsSpotlightCard(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Image(
-                    painter = painterResource(id = R.drawable.clay_subj_mengaji),
+                    painter = rememberPicture(id = R.drawable.clay_subj_mengaji),
                     contentDescription = null,
                     contentScale = ContentScale.Fit,
                     modifier = Modifier.size(38.dp)
@@ -1222,7 +1222,7 @@ internal fun SusunBatikSettingsCard(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Image(
-                    painter = painterResource(id = R.drawable.batik_tile_kawung),
+                    painter = rememberPicture(id = R.drawable.batik_tile_kawung),
                     contentDescription = null,
                     contentScale = ContentScale.Crop,
                     modifier = Modifier
@@ -1266,7 +1266,7 @@ internal fun SusunBatikSettingsCard(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Image(
-                    painter = painterResource(id = R.drawable.cgk_tile),
+                    painter = rememberPicture(id = R.drawable.cgk_tile),
                     contentDescription = null,
                     contentScale = ContentScale.Crop,
                     modifier = Modifier
@@ -1310,7 +1310,7 @@ internal fun SusunBatikSettingsCard(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Image(
-                    painter = painterResource(id = R.drawable.egk_tile),
+                    painter = rememberPicture(id = R.drawable.egk_tile),
                     contentDescription = null,
                     contentScale = ContentScale.Crop,
                     modifier = Modifier
@@ -1354,7 +1354,7 @@ internal fun SusunBatikSettingsCard(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Image(
-                    painter = painterResource(id = R.drawable.lyg_tile),
+                    painter = rememberPicture(id = R.drawable.lyg_tile),
                     contentDescription = null,
                     contentScale = ContentScale.Crop,
                     modifier = Modifier
@@ -1398,7 +1398,7 @@ internal fun SusunBatikSettingsCard(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Image(
-                    painter = painterResource(id = R.drawable.dmd_tile),
+                    painter = rememberPicture(id = R.drawable.dmd_tile),
                     contentDescription = null,
                     contentScale = ContentScale.Crop,
                     modifier = Modifier
@@ -1442,7 +1442,7 @@ internal fun SusunBatikSettingsCard(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Image(
-                    painter = painterResource(id = R.drawable.klr_tile),
+                    painter = rememberPicture(id = R.drawable.klr_tile),
                     contentDescription = null,
                     contentScale = ContentScale.Crop,
                     modifier = Modifier
@@ -1487,7 +1487,7 @@ internal fun SusunBatikSettingsCard(
                 verticalAlignment = Alignment.CenterVertically
             ) {
                 Image(
-                    painter = painterResource(id = R.drawable.bkl_tile),
+                    painter = rememberPicture(id = R.drawable.bkl_tile),
                     contentDescription = null,
                     contentScale = ContentScale.Crop,
                     modifier = Modifier

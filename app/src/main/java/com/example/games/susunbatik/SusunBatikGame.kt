@@ -55,6 +55,7 @@ import androidx.compose.ui.unit.dp
 import com.example.games.common.MiniGameHelpAndSettingsRow
 import com.example.games.common.MiniGameHelpDialog
 import com.example.games.common.MiniGameSettingsDialog
+import com.example.ui.components.isLowRam
 import kotlinx.coroutines.delay
 import kotlin.math.max
 import kotlin.math.min
@@ -146,7 +147,7 @@ internal fun SusunBatikGameContent(
     val view = LocalView.current
 
     val artCache = remember(context.resources) {
-        SusunBatikArtCache(context.resources, SusunBatikArtCache.clothCacheBytesFor(context))
+        SusunBatikArtCache(context.resources, SusunBatikArtCache.clothCacheBytesFor(context), context.isLowRam())
     }
     val controller = remember { SusunBatikMotionController() }
     controller.reducedMotion = reducedMotion
@@ -223,7 +224,7 @@ internal fun SusunBatikGameContent(
 
     // Preload the current cloth image off the main thread for the cloth strip
     LaunchedEffect(roundState.clothId) {
-        artCache.getOrLoadCloth(roundState.cloth, maxEdgePx = 640)
+        artCache.getOrLoadCloth(roundState.cloth)
     }
 
     // Start first-play fingertip hint only on a child's first unfinished game before any move

@@ -79,7 +79,6 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.role
@@ -109,6 +108,7 @@ import com.example.ui.components.HahoKid
 import com.example.ui.components.SoftTapEdge
 import com.example.ui.components.clayGlassSurface
 import com.example.ui.components.isReducedMotionEnabled
+import com.example.ui.components.rememberPicture
 import com.example.ui.theme.ClayAmberTint
 import com.example.ui.theme.ClayAmberTintLip
 import com.example.ui.theme.ClayCardLip
@@ -342,7 +342,7 @@ internal fun SchoolbagTopBar(
                 horizontalArrangement = Arrangement.spacedBy(6.dp)
             ) {
                 Image(
-                    painter = painterResource(id = R.drawable.clay_ic_star),
+                    painter = rememberPicture(id = R.drawable.clay_ic_star),
                     contentDescription = "Total bintang",
                     contentScale = ContentScale.Fit,
                     modifier = Modifier.size(24.dp)
@@ -397,7 +397,7 @@ internal fun SchoolbagTopBar(
                     horizontalArrangement = Arrangement.spacedBy(7.dp)
                 ) {
                     Image(
-                        painter = painterResource(id = R.drawable.clay_ic_lock),
+                        painter = rememberPicture(id = R.drawable.clay_ic_lock),
                         contentDescription = "Area Orang Tua",
                         contentScale = ContentScale.Fit,
                         modifier = Modifier.size(22.dp)
@@ -447,7 +447,7 @@ internal fun SchoolbagSideRail(
                 horizontalAlignment = Alignment.CenterHorizontally
             ) {
                 Image(
-                    painter = painterResource(R.drawable.logo_haho_glass),
+                    painter = rememberPicture(R.drawable.logo_haho_glass),
                     contentDescription = "Haho Learn",
                     contentScale = ContentScale.FillWidth,
                     modifier = Modifier.width(if (compactRail) 66.dp else 88.dp)
@@ -631,7 +631,7 @@ private fun ClayNavTab(
         verticalArrangement = Arrangement.spacedBy(if (compact) 3.dp else 4.dp)
     ) {
         Image(
-            painter = painterResource(id = room.clayIconRes),
+            painter = rememberPicture(id = room.clayIconRes),
             contentDescription = room.label,
             contentScale = ContentScale.Fit,
             // With large text the picture gives way a little, so the whole word can be bigger.
@@ -778,7 +778,7 @@ internal fun SubjectsGridRoom(
                             verticalArrangement = Arrangement.spacedBy(if (isPhoneLandscape) 5.dp else 8.dp)
                         ) {
                             Image(
-                                painter = painterResource(id = subjectClayIconRes(subject)),
+                                painter = rememberPicture(id = subjectClayIconRes(subject)),
                                 contentDescription = null,
                                 contentScale = ContentScale.Fit,
                                 modifier = Modifier.size(tileIconSize)
@@ -846,7 +846,7 @@ internal fun SubjectsGridRoom(
                                 verticalArrangement = Arrangement.spacedBy(if (isPhoneLandscape) 5.dp else 8.dp)
                             ) {
                                 Image(
-                                    painter = painterResource(id = R.drawable.clay_subj_mengaji),
+                                    painter = rememberPicture(id = R.drawable.clay_subj_mengaji),
                                     contentDescription = null,
                                     contentScale = ContentScale.Fit,
                                     modifier = Modifier.size(tileIconSize)
@@ -1518,7 +1518,7 @@ internal fun StudioRoom(
                                     Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                                         previewIcons.getOrNull(0)?.let { res ->
                                             Image(
-                                                painter = painterResource(res),
+                                                painter = rememberPicture(res),
                                                 contentDescription = null,
                                                 contentScale = ContentScale.Crop,
                                                 modifier = Modifier.size(thumbSize).clip(thumbShape)
@@ -1526,7 +1526,7 @@ internal fun StudioRoom(
                                         }
                                         previewIcons.getOrNull(1)?.let { res ->
                                             Image(
-                                                painter = painterResource(res),
+                                                painter = rememberPicture(res),
                                                 contentDescription = null,
                                                 contentScale = ContentScale.Crop,
                                                 modifier = Modifier.size(thumbSize).clip(thumbShape)
@@ -1537,7 +1537,7 @@ internal fun StudioRoom(
                                         Row(horizontalArrangement = Arrangement.spacedBy(4.dp)) {
                                             previewIcons.getOrNull(2)?.let { res ->
                                                 Image(
-                                                    painter = painterResource(res),
+                                                    painter = rememberPicture(res),
                                                     contentDescription = null,
                                                     contentScale = ContentScale.Crop,
                                                     modifier = Modifier.size(thumbSize).clip(thumbShape)
@@ -1545,7 +1545,7 @@ internal fun StudioRoom(
                                             }
                                             previewIcons.getOrNull(3)?.let { res ->
                                                 Image(
-                                                    painter = painterResource(res),
+                                                    painter = rememberPicture(res),
                                                     contentDescription = null,
                                                     contentScale = ContentScale.Crop,
                                                     modifier = Modifier.size(thumbSize).clip(thumbShape)
@@ -1701,7 +1701,7 @@ private fun StudioBigTile(
         ) {
             val artShape = RoundedCornerShape(if (compact) 16.dp else 22.dp)
             Image(
-                painter = painterResource(id = artworkRes),
+                painter = rememberPicture(id = artworkRes),
                 contentDescription = null,
                 contentScale = if (roundedArtwork) ContentScale.Crop else ContentScale.Fit,
                 modifier = Modifier
@@ -1863,13 +1863,13 @@ internal fun MyStuffRoom(
                                 .border(2.dp, ClayGlassRim, RoundedCornerShape(20.dp))
                         ) {
                             Image(
-                                painter = painterResource(id = R.drawable.ill_scene_sawah),
+                                painter = rememberPicture(id = R.drawable.ill_scene_sawah),
                                 contentDescription = null,
                                 contentScale = ContentScale.Crop,
                                 modifier = Modifier.fillMaxSize()
                             )
                             Image(
-                                painter = painterResource(id = R.drawable.st_pinisi),
+                                painter = rememberPicture(id = R.drawable.st_pinisi),
                                 contentDescription = null,
                                 contentScale = ContentScale.Fit,
                                 modifier = Modifier
@@ -1878,7 +1878,7 @@ internal fun MyStuffRoom(
                                     .size(if (isPhoneLandscape) 52.dp else 66.dp)
                             )
                             Image(
-                                painter = painterResource(id = R.drawable.st_lentera),
+                                painter = rememberPicture(id = R.drawable.st_lentera),
                                 contentDescription = null,
                                 contentScale = ContentScale.Fit,
                                 modifier = Modifier
@@ -2034,7 +2034,7 @@ internal fun SubjectTopicDetailHeader(
         ) {
             if (clayIconRes != null) {
                 Image(
-                    painter = painterResource(id = clayIconRes),
+                    painter = rememberPicture(id = clayIconRes),
                     contentDescription = null,
                     contentScale = ContentScale.Fit,
                     modifier = Modifier.size(26.dp)

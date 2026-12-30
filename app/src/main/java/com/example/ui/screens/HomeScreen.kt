@@ -64,7 +64,6 @@ import androidx.compose.ui.graphics.vector.ImageVector
 import androidx.compose.ui.graphics.vector.addPathNodes
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
@@ -93,6 +92,7 @@ import com.example.ui.components.HahoTabletTypography
 import com.example.ui.components.clayGlassSurface
 import com.example.ui.components.hahoLayout
 import com.example.ui.components.isPhoneLandscape
+import com.example.ui.components.rememberPicture
 import com.example.ui.theme.AquaPrimary
 import com.example.ui.theme.BunkyTangerine
 import com.example.ui.theme.ChartreuseLime
@@ -724,7 +724,7 @@ private fun TopicClayRowCard(
             for (i in 1..3) {
                 if (i <= stars) {
                     Image(
-                        painter = painterResource(id = R.drawable.clay_ic_star),
+                        painter = rememberPicture(id = R.drawable.clay_ic_star),
                         contentDescription = null,
                         contentScale = ContentScale.Fit,
                         modifier = Modifier.size(22.dp)

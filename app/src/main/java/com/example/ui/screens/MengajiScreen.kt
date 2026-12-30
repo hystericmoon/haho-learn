@@ -70,7 +70,6 @@ import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalLayoutDirection
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
@@ -91,6 +90,7 @@ import com.example.ui.components.ClayGlassCard
 import com.example.ui.components.HahoIconButton
 import com.example.ui.components.LocalArabicVoiceMissing
 import com.example.ui.components.isPhoneLandscape
+import com.example.ui.components.rememberPicture
 import com.example.ui.theme.ClayAmberTint
 import com.example.ui.theme.ClayAmberTintLip
 import com.example.ui.theme.ClayCardLip
@@ -713,7 +713,7 @@ private fun MengajiModeSwitcherPills(
                 horizontalArrangement = Arrangement.spacedBy(5.dp, Alignment.CenterHorizontally)
             ) {
                 Image(
-                    painter = painterResource(id = R.drawable.clay_subj_mengaji),
+                    painter = rememberPicture(id = R.drawable.clay_subj_mengaji),
                     contentDescription = null,
                     contentScale = ContentScale.Fit,
                     modifier = Modifier.size(if (compact) 20.dp else 22.dp)
@@ -749,7 +749,7 @@ private fun MengajiModeSwitcherPills(
                 horizontalArrangement = Arrangement.spacedBy(5.dp, Alignment.CenterHorizontally)
             ) {
                 Image(
-                    painter = painterResource(id = R.drawable.clay_juz30_puzzle),
+                    painter = rememberPicture(id = R.drawable.clay_juz30_puzzle),
                     contentDescription = null,
                     contentScale = ContentScale.Fit,
                     modifier = Modifier.size(if (compact) 20.dp else 22.dp)
@@ -804,7 +804,7 @@ private fun MengajiTopBar(
         // With large text on a narrower tablet the lesson pill needs this room; it names the method too.
         if (isWide && !phoneLandscape && !isScreenTooTightForText(600.dp)) {
             Image(
-                painter = painterResource(id = R.drawable.clay_subj_mengaji),
+                painter = rememberPicture(id = R.drawable.clay_subj_mengaji),
                 contentDescription = null,
                 contentScale = ContentScale.Fit,
                 modifier = Modifier.size(32.dp)
@@ -837,7 +837,7 @@ private fun MengajiTopBar(
                     horizontalArrangement = Arrangement.spacedBy(5.dp)
                 ) {
                     Image(
-                        painter = painterResource(id = R.drawable.clay_juz30_puzzle),
+                        painter = rememberPicture(id = R.drawable.clay_juz30_puzzle),
                         contentDescription = null,
                         contentScale = ContentScale.Fit,
                         modifier = Modifier.size(20.dp)

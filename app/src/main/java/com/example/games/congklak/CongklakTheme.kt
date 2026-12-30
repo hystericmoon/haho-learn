@@ -42,7 +42,6 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
@@ -54,6 +53,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.example.R
+import com.example.ui.components.rememberPicture
 
 /** Warm carved-teak, woven-pandan, and matte-clay palette matching Haho Learn. */
 internal object CongklakPalette {
@@ -487,7 +487,7 @@ internal fun CgkTitlePill(
     ) {
         if (showBoat) {
             Image(
-                painter = painterResource(R.drawable.clay_ic_boat),
+                painter = rememberPicture(R.drawable.clay_ic_boat),
                 contentDescription = null,
                 contentScale = ContentScale.Fit,
                 modifier = Modifier.size(if (compact) 22.dp else 26.dp)

@@ -29,13 +29,13 @@ import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.example.R
+import com.example.ui.components.rememberPicture
 
 @Composable
 internal fun DamdamanStartOverlay(
@@ -102,7 +102,7 @@ internal fun DamdamanStartOverlay(
                     onClick = { onSelectMode(DamdamanMode.LAWAN_HAHO) },
                     leading = {
                         Image(
-                            painter = painterResource(R.drawable.clay_ic_boat),
+                            painter = rememberPicture(R.drawable.clay_ic_boat),
                             contentDescription = null,
                             modifier = Modifier.size(24.dp),
                             contentScale = ContentScale.Fit
@@ -292,12 +292,12 @@ internal fun DamdamanFinishedOverlay(
                         .padding(horizontal = 12.dp, vertical = 10.dp)
                 ) {
                     Image(
-                        painter = painterResource(DamdamanArtCache.pieceResId(newlyUnlocked, DamdamanPlayer.PEMAIN_1)),
+                        painter = rememberPicture(DamdamanArtCache.pieceResId(newlyUnlocked, DamdamanPlayer.PEMAIN_1)),
                         contentDescription = null,
                         modifier = Modifier.size(32.dp)
                     )
                     Image(
-                        painter = painterResource(DamdamanArtCache.pieceResId(newlyUnlocked, DamdamanPlayer.PEMAIN_2)),
+                        painter = rememberPicture(DamdamanArtCache.pieceResId(newlyUnlocked, DamdamanPlayer.PEMAIN_2)),
                         contentDescription = null,
                         modifier = Modifier.size(32.dp)
                     )
@@ -461,12 +461,12 @@ private fun PieceSetCard(
             modifier = Modifier.alpha(if (unlocked) 1f else 0.35f)
         ) {
             Image(
-                painter = painterResource(DamdamanArtCache.pieceResId(set, DamdamanPlayer.PEMAIN_1)),
+                painter = rememberPicture(DamdamanArtCache.pieceResId(set, DamdamanPlayer.PEMAIN_1)),
                 contentDescription = null,
                 modifier = Modifier.size(44.dp)
             )
             Image(
-                painter = painterResource(DamdamanArtCache.pieceResId(set, DamdamanPlayer.PEMAIN_2)),
+                painter = rememberPicture(DamdamanArtCache.pieceResId(set, DamdamanPlayer.PEMAIN_2)),
                 contentDescription = null,
                 modifier = Modifier.size(44.dp)
             )
@@ -533,7 +533,7 @@ private fun ScoreBox(
             .padding(12.dp)
     ) {
         Image(
-            painter = painterResource(resId),
+            painter = rememberPicture(resId),
             contentDescription = null,
             modifier = Modifier.size(40.dp)
         )

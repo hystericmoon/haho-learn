@@ -46,7 +46,6 @@ import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.drawscope.rotate
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.selected
 import androidx.compose.ui.semantics.semantics
@@ -55,6 +54,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.example.R
+import com.example.ui.components.rememberPicture
 import kotlin.math.sin
 
 @Composable
@@ -274,7 +274,7 @@ private fun EgkOptionChip(
     ) {
         if (iconRes != null) {
             Image(
-                painter = painterResource(iconRes),
+                painter = rememberPicture(iconRes),
                 contentDescription = null,
                 contentScale = ContentScale.Fit,
                 modifier = Modifier.size(30.dp)
@@ -351,7 +351,7 @@ internal fun EngklekFinishedScreen(
                 verticalArrangement = Arrangement.spacedBy(14.dp)
             ) {
                 Image(
-                    painter = painterResource(R.drawable.egk_house),
+                    painter = rememberPicture(R.drawable.egk_house),
                     contentDescription = null,
                     contentScale = ContentScale.Fit,
                     modifier = Modifier.size(110.dp)
@@ -374,7 +374,7 @@ internal fun EngklekFinishedScreen(
                     ) {
                         repeat(flowers.coerceAtMost(8)) {
                             Image(
-                                painter = painterResource(R.drawable.egk_flower),
+                                painter = rememberPicture(R.drawable.egk_flower),
                                 contentDescription = null,
                                 contentScale = ContentScale.Fit,
                                 modifier = Modifier.size(28.dp)
@@ -547,7 +547,7 @@ private fun RumahkuCourtCard(
                     ) {
                         if (won) {
                             Image(
-                                painter = painterResource(R.drawable.egk_house),
+                                painter = rememberPicture(R.drawable.egk_house),
                                 contentDescription = EngklekStrings.boxAccessibilityLabel(boxNum, false, false, true),
                                 contentScale = ContentScale.Fit,
                                 modifier = Modifier.size(38.dp)
@@ -573,7 +573,7 @@ private fun RumahkuCourtCard(
         ) {
             if (isFull) {
                 Image(
-                    painter = painterResource(R.drawable.egk_flower),
+                    painter = rememberPicture(R.drawable.egk_flower),
                     contentDescription = null,
                     modifier = Modifier.size(20.dp)
                 )
@@ -588,7 +588,7 @@ private fun RumahkuCourtCard(
             )
             if (isFull) {
                 Image(
-                    painter = painterResource(R.drawable.egk_flower),
+                    painter = rememberPicture(R.drawable.egk_flower),
                     contentDescription = null,
                     modifier = Modifier.size(20.dp)
                 )

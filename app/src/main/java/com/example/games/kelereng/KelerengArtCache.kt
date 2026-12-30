@@ -2,7 +2,6 @@ package com.example.games.kelereng
 
 import android.content.res.Resources
 import android.graphics.Bitmap
-import android.graphics.BitmapFactory
 import android.graphics.Canvas
 import android.graphics.DashPathEffect
 import android.graphics.LinearGradient
@@ -13,6 +12,8 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asImageBitmap
 import com.example.R
+import com.example.ui.components.SpriteCache
+import com.example.ui.components.decodeScreenPicture
 import kotlin.math.max
 import kotlin.math.min
 import kotlin.math.roundToInt
@@ -94,36 +95,32 @@ internal class KelerengCourtGeometry(
 /**
  * Memory-safe bitmap cache tuned for 1–2 GB RAM Android 7 tablets:
  * - courtyard board baked once per (orientation, canvas dims <= 1280px)
- * - marble WebP sprites decoded once at <= 192px
+ * - marble WebP sprites opened once, at the size the board draws them
  */
-internal class KelerengArtCache(private val resources: Resources) {
+internal class KelerengArtCache(private val resources: Resources, private val lowRam: Boolean = false) {
 
     private var cachedBgLand: ImageBitmap? = null
     private var cachedBgPort: ImageBitmap? = null
     private var bakedKey: String = ""
     private var bakedCourt: ImageBitmap? = null
-    private val marbleCache = mutableMapOf<Int, ImageBitmap>()
+    private val sprites = SpriteCache(resources)
 
     fun background(isLandscape: Boolean): ImageBitmap? {
         if (isLandscape) {
             if (cachedBgLand == null) {
-                cachedBgLand = decodeSampled(R.drawable.klr_bg_land, 1280, 800)?.asImageBitmap()
+                cachedBgLand = resources.decodeScreenPicture(R.drawable.klr_bg_land, isPortrait = false, lowRam = lowRam)?.asImageBitmap()
             }
             return cachedBgLand
         } else {
             if (cachedBgPort == null) {
-                cachedBgPort = decodeSampled(R.drawable.klr_bg_port, 800, 1280)?.asImageBitmap()
+                cachedBgPort = resources.decodeScreenPicture(R.drawable.klr_bg_port, isPortrait = true, lowRam = lowRam)?.asImageBitmap()
             }
             return cachedBgPort
         }
     }
 
-    fun marbleBitmap(sprite: KelerengMarbleSprite): ImageBitmap? {
-        val resId = spriteResId(sprite)
-        return marbleCache.getOrPut(resId) {
-            decodeSampled(resId, 192, 192)?.asImageBitmap() ?: return null
-        }
-    }
+    /** [px]: the largest the marble is drawn. */
+    fun marbleBitmap(sprite: KelerengMarbleSprite, px: Int): ImageBitmap? = sprites.get(spriteResId(sprite), px)
 
     fun bakedCourtBitmap(geom: KelerengCourtGeometry): ImageBitmap {
         val maxDim = 1280f
@@ -245,27 +242,12 @@ internal class KelerengArtCache(private val resources: Resources) {
         return result
     }
 
-    private fun decodeSampled(resId: Int, reqW: Int, reqH: Int): Bitmap? = runCatching {
-        val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
-        BitmapFactory.decodeResource(resources, resId, bounds)
-        if (bounds.outWidth <= 0 || bounds.outHeight <= 0) return null
-        var sample = 1
-        while (bounds.outWidth / (sample * 2) >= reqW && bounds.outHeight / (sample * 2) >= reqH) {
-            sample *= 2
-        }
-        val opts = BitmapFactory.Options().apply {
-            inSampleSize = sample
-            inPreferredConfig = Bitmap.Config.ARGB_8888
-        }
-        BitmapFactory.decodeResource(resources, resId, opts)
-    }.getOrNull()
-
     fun release() {
         cachedBgLand = null
         cachedBgPort = null
         bakedCourt = null
         bakedKey = ""
-        marbleCache.clear()
+        sprites.clear()
     }
 
     companion object {

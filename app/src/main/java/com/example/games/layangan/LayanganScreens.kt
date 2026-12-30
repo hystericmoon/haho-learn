@@ -33,7 +33,6 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
@@ -41,6 +40,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.example.R
+import com.example.ui.components.rememberPicture
 
 @Composable
 internal fun LayanganKitePreview(
@@ -334,7 +334,7 @@ internal fun LayanganStartOverlay(
                                         verticalLayout = isNarrowPort,
                                         leading = {
                                             Image(
-                                                painter = painterResource(swatchRes),
+                                                painter = rememberPicture(swatchRes),
                                                 contentDescription = null,
                                                 contentScale = ContentScale.Crop,
                                                 modifier = Modifier
@@ -422,7 +422,7 @@ internal fun LayanganFinishedOverlay(
                 verticalArrangement = Arrangement.spacedBy(12.dp)
             ) {
                 Image(
-                    painter = painterResource(R.drawable.lyg_pinwheel),
+                    painter = rememberPicture(R.drawable.lyg_pinwheel),
                     contentDescription = null,
                     contentScale = ContentScale.Fit,
                     modifier = Modifier.size(64.dp)

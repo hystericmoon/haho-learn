@@ -30,9 +30,9 @@ import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.drawscope.withTransform
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
 import com.example.R
+import com.example.ui.components.rememberPicture
 import com.example.ui.theme.ClayCardLip
 import com.example.ui.theme.ClayGlassWhite
 import kotlin.math.PI
@@ -106,7 +106,7 @@ fun StorySceneCard(
                 .testTag("story_scene_canvas")
         ) {
             Image(
-                painter = painterResource(sceneDrawableFor(theme)),
+                painter = rememberPicture(sceneDrawableFor(theme)),
                 contentDescription = null,
                 contentScale = ContentScale.Crop,
                 modifier = Modifier.fillMaxSize()

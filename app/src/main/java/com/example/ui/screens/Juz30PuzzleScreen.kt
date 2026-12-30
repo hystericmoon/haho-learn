@@ -55,7 +55,6 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
@@ -72,6 +71,7 @@ import com.example.data.Juz30Stage
 import com.example.data.model.Juz30Surah
 import com.example.ui.components.ClayGlassCard
 import com.example.ui.components.HahoIconButton
+import com.example.ui.components.rememberPicture
 import com.example.ui.theme.ClayAmberTint
 import com.example.ui.theme.ClayAmberTintLip
 import com.example.ui.theme.ClayCardLip
@@ -422,7 +422,7 @@ private fun Juz30CompactLandscapeBar(
             horizontalArrangement = Arrangement.spacedBy(8.dp)
         ) {
             Image(
-                painter = painterResource(id = R.drawable.clay_juz30_puzzle),
+                painter = rememberPicture(id = R.drawable.clay_juz30_puzzle),
                 contentDescription = "Ikon Puzzle Juz 30",
                 contentScale = ContentScale.Fit,
                 modifier = Modifier.size(36.dp)
@@ -564,7 +564,7 @@ private fun Juz30ContinueHeroBanner(
                 horizontalArrangement = Arrangement.spacedBy(if (isWide) 14.dp else 12.dp)
             ) {
                 Image(
-                    painter = painterResource(id = R.drawable.clay_juz30_puzzle),
+                    painter = rememberPicture(id = R.drawable.clay_juz30_puzzle),
                     contentDescription = "Ikon Puzzle Juz 30",
                     contentScale = ContentScale.Fit,
                     modifier = Modifier.size(if (isWide) 64.dp else 54.dp)

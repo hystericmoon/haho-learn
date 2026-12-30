@@ -44,6 +44,7 @@ import androidx.compose.ui.unit.dp
 import com.example.games.common.MiniGameHelpAndSettingsRow
 import com.example.games.common.MiniGameHelpDialog
 import com.example.games.common.MiniGameSettingsDialog
+import com.example.ui.components.isLowRam
 import kotlinx.coroutines.delay
 import kotlin.math.max
 import kotlin.math.roundToInt
@@ -78,7 +79,7 @@ fun EngklekGame(
     val view = LocalView.current
     val density = LocalDensity.current.density
 
-    val artCache = remember(context.resources) { EngklekArtCache(context.resources) }
+    val artCache = remember(context.resources) { EngklekArtCache(context.resources, context.isLowRam()) }
     val controller = remember { EngklekMotionController() }
     controller.reducedMotion = reducedMotion
 

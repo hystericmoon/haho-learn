@@ -22,7 +22,12 @@ import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asImageBitmap
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.unit.IntSize
 import com.example.R
+import com.example.ui.components.decodePicture
+import com.example.ui.components.decodeScreenPicture
+import com.example.ui.components.pictureSample
+import com.example.ui.components.pictureSize
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
@@ -44,7 +49,8 @@ import kotlin.math.sin
  */
 internal class SusunBatikArtCache(
     private val resources: Resources,
-    clothCacheBytes: Int = DEFAULT_CLOTH_CACHE_BYTES
+    clothCacheBytes: Int = DEFAULT_CLOTH_CACHE_BYTES,
+    private val lowRam: Boolean = false
 ) {
 
     /** Only one decode or recolour at a time: keeps the memory peak low and the caches consistent. */
@@ -82,7 +88,9 @@ internal class SusunBatikArtCache(
         loadMutex.withLock {
             for (motif in BatikMotif.entries) {
                 if (!rawTiles.containsKey(motif)) {
-                    decodeSampled(tileDrawableRes(motif), sampleSizeFor(tileDrawableRes(motif), 256))?.let { bmp ->
+                    // A cell is at most a fifth of the screen's short side.
+                    val px = min(resources.displayMetrics.widthPixels, resources.displayMetrics.heightPixels) / 5
+                    resources.decodePicture(tileDrawableRes(motif), px, px)?.let { bmp ->
                         rawTiles[motif] = bmp
                     }
                 }
@@ -91,19 +99,19 @@ internal class SusunBatikArtCache(
     }
 
     /** Background for one orientation; the other orientation's bitmap is dropped. */
-    suspend fun loadBackground(isLandscape: Boolean, maxEdgePx: Int = 1280): ImageBitmap? =
+    suspend fun loadBackground(isLandscape: Boolean): ImageBitmap? =
         withContext(Dispatchers.IO) {
             loadMutex.withLock {
                 background?.takeIf { it.first == isLandscape }?.let { return@withLock it.second }
                 background = null
                 val res = if (isLandscape) R.drawable.batik_bg_land else R.drawable.batik_bg_port
-                decodeSampled(res, sampleSizeFor(res, maxEdgePx), Bitmap.Config.RGB_565)
+                resources.decodeScreenPicture(res, !isLandscape, Bitmap.Config.RGB_565, lowRam)
                     ?.asImageBitmap()
                     ?.also { background = isLandscape to it }
             }
         }
 
-    suspend fun getOrLoadCloth(cloth: BatikClothSpec, maxEdgePx: Int = 768): ImageBitmap? {
+    suspend fun getOrLoadCloth(cloth: BatikClothSpec, maxEdgePx: Int = clothEdgePx(STRIP_CLOTH_DP)): ImageBitmap? {
         peekCloth(cloth.id, maxEdgePx)?.let { return it }
         return withContext(Dispatchers.IO) {
             loadMutex.withLock {
@@ -138,18 +146,20 @@ internal class SusunBatikArtCache(
     /** Bytes held by cached cloths. */
     fun clothBytesInUse(): Int = cloths.size()
 
-    private val boundsCache = ConcurrentHashMap<Int, Int>()
+    private val sizes = ConcurrentHashMap<Int, IntSize>()
 
-    /** Largest power-of-two shrink that keeps the longest edge at least [maxEdgePx]. */
+    /** Shrinks a picture whose longest edge is drawn [maxEdgePx] long. */
     private fun sampleSizeFor(@DrawableRes resId: Int, maxEdgePx: Int): Int {
-        val longest = boundsCache.getOrPut(resId) {
-            val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
-            BitmapFactory.decodeResource(resources, resId, bounds)
-            maxOf(bounds.outWidth, bounds.outHeight)
-        }
-        var sample = 1
-        while (longest / (sample * 2) >= maxEdgePx) sample *= 2
-        return sample
+        val size = sizes.getOrPut(resId) { resources.pictureSize(resId) }
+        val longest = maxOf(size.width, size.height).coerceAtLeast(1)
+        return pictureSample(size.width, size.height, size.width * maxEdgePx / longest, size.height * maxEdgePx / longest)
+    }
+
+    /** Longest edge to ask for when a cloth is shown [widthDp] wide at most. */
+    fun clothEdgePx(widthDp: Int): Int {
+        val screen = resources.displayMetrics
+        // The rack's shape is a little taller than the cloth file, hence the extra tenth.
+        return (minOf(widthDp * screen.density, screen.widthPixels.toFloat()) * 1.1f).roundToInt()
     }
 
     /**
@@ -494,6 +504,10 @@ internal class SusunBatikArtCache(
     }
 
     companion object {
+        const val STRIP_CLOTH_DP = 720
+        const val FINISHED_CLOTH_DP = 820
+        const val INSPECT_CLOTH_DP = 520
+        const val CARD_CLOTH_DP = 360
         const val DEFAULT_CLOTH_CACHE_BYTES = 24 * 1024 * 1024
         const val LOW_RAM_CLOTH_CACHE_BYTES = 12 * 1024 * 1024
 

@@ -20,13 +20,13 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.example.R
 import com.example.ui.components.ClayGlassCard
 import com.example.ui.components.ClayGlassPill
 import com.example.ui.components.clayGlassSurface
+import com.example.ui.components.rememberPicture
 import com.example.ui.theme.ClayCocoa
 import com.example.ui.theme.ClayGlassWhite
 import com.example.ui.theme.ClaySunnyLip
@@ -82,7 +82,7 @@ internal fun StoryCornerBannerCard(
                     )
             ) {
                 Image(
-                    painter = painterResource(R.drawable.clay_story_corner),
+                    painter = rememberPicture(R.drawable.clay_story_corner),
                     contentDescription = null,
                     contentScale = ContentScale.Crop,
                     modifier = Modifier

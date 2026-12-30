@@ -16,7 +16,6 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.layout.ContentScale
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.unit.Dp
@@ -65,7 +64,7 @@ fun StorySceneBanner(
 
     if (drawableRes != null) {
         Image(
-            painter = painterResource(id = drawableRes),
+            painter = rememberPicture(id = drawableRes),
             contentDescription = "Ilustrasi latar cerita $scene",
             contentScale = ContentScale.Crop,
             modifier = modifier

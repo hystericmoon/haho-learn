@@ -64,7 +64,6 @@ import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.input.pointer.positionChanged
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
@@ -85,6 +84,7 @@ import com.example.ui.components.ScratchStroke
 import com.example.ui.components.ScriptText
 import com.example.ui.components.clayGlassSurface
 import com.example.ui.components.isPhoneLandscape
+import com.example.ui.components.rememberPicture
 import com.example.ui.theme.BorderWarm
 import com.example.ui.theme.ClayCardLip
 import com.example.ui.theme.ClayCocoa
@@ -405,7 +405,7 @@ fun TracingScreen(
                         horizontalArrangement = Arrangement.spacedBy(4.dp)
                     ) {
                         Image(
-                            painter = painterResource(id = R.drawable.clay_ic_star),
+                            painter = rememberPicture(id = R.drawable.clay_ic_star),
                             contentDescription = null,
                             contentScale = ContentScale.Fit,
                             modifier = Modifier.size(16.dp)

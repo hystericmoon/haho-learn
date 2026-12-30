@@ -56,7 +56,6 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
@@ -90,6 +89,7 @@ import com.example.ui.components.clayGlassSurface
 import com.example.ui.components.hahoLayout
 import com.example.ui.components.hahoUseSplit
 import com.example.ui.components.isPhoneLandscape
+import com.example.ui.components.rememberPicture
 import com.example.ui.theme.ClayCardLip
 import com.example.ui.theme.ClayEmptyStar
 import com.example.ui.theme.ClayCocoa
@@ -1550,7 +1550,7 @@ private fun SessionCompleteView(
                     for (i in 1..3) {
                         if (i <= state.earnedStars) {
                             Image(
-                                painter = painterResource(id = R.drawable.clay_ic_star),
+                                painter = rememberPicture(id = R.drawable.clay_ic_star),
                                 contentDescription = null,
                                 contentScale = ContentScale.Fit,
                                 modifier = Modifier.size(46.dp)

@@ -83,8 +83,8 @@ internal fun BatikClothStrip(
     modifier: Modifier = Modifier,
     stripHeight: Dp = 46.dp
 ) {
-    val clothBitmap by produceState<ImageBitmap?>(initialValue = artCache.peekCloth(cloth.id, 640), cloth.id) {
-        value = artCache.getOrLoadCloth(cloth, maxEdgePx = 640)
+    val clothBitmap by produceState<ImageBitmap?>(initialValue = artCache.peekCloth(cloth.id, artCache.clothEdgePx(SusunBatikArtCache.STRIP_CLOTH_DP)), cloth.id) {
+        value = artCache.getOrLoadCloth(cloth, artCache.clothEdgePx(SusunBatikArtCache.STRIP_CLOTH_DP))
     }
 
     val clamped = linesCleared.coerceIn(0, SusunBatikEngine.LINES_TO_FINISH)
@@ -211,8 +211,8 @@ internal fun ClothFinishedScreen(
     onDone: () -> Unit,
     modifier: Modifier = Modifier
 ) {
-    val clothBitmap by produceState<ImageBitmap?>(initialValue = artCache.peekCloth(cloth.id, 896), cloth.id) {
-        value = artCache.getOrLoadCloth(cloth, maxEdgePx = 896)
+    val clothBitmap by produceState<ImageBitmap?>(initialValue = artCache.peekCloth(cloth.id, artCache.clothEdgePx(SusunBatikArtCache.FINISHED_CLOTH_DP)), cloth.id) {
+        value = artCache.getOrLoadCloth(cloth, artCache.clothEdgePx(SusunBatikArtCache.FINISHED_CLOTH_DP))
     }
 
     val unroll = remember(cloth.id, reducedMotion) { Animatable(if (reducedMotion) 1f else 0.06f) }
@@ -474,11 +474,11 @@ private fun CollectionClothCard(
     onClick: () -> Unit
 ) {
     val clothBitmap by produceState<ImageBitmap?>(
-        initialValue = if (finished) artCache.peekCloth(cloth.id, 440) else null,
+        initialValue = if (finished) artCache.peekCloth(cloth.id, artCache.clothEdgePx(SusunBatikArtCache.CARD_CLOTH_DP)) else null,
         cloth.id,
         finished
     ) {
-        value = if (finished) artCache.getOrLoadCloth(cloth, maxEdgePx = 440) else null
+        value = if (finished) artCache.getOrLoadCloth(cloth, artCache.clothEdgePx(SusunBatikArtCache.CARD_CLOTH_DP)) else null
     }
 
     val cardCd = if (finished) {
@@ -543,11 +543,11 @@ private fun CollectionInspectOverlay(
     onClose: () -> Unit
 ) {
     val clothBitmap by produceState<ImageBitmap?>(
-        initialValue = if (finished) artCache.peekCloth(cloth.id, 896) else null,
+        initialValue = if (finished) artCache.peekCloth(cloth.id, artCache.clothEdgePx(SusunBatikArtCache.INSPECT_CLOTH_DP)) else null,
         cloth.id,
         finished
     ) {
-        value = if (finished) artCache.getOrLoadCloth(cloth, maxEdgePx = 896) else null
+        value = if (finished) artCache.getOrLoadCloth(cloth, artCache.clothEdgePx(SusunBatikArtCache.INSPECT_CLOTH_DP)) else null
     }
 
     Box(

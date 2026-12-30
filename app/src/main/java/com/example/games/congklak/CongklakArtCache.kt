@@ -2,7 +2,6 @@ package com.example.games.congklak
 
 import android.content.res.Resources
 import android.graphics.Bitmap
-import android.graphics.BitmapFactory
 import android.graphics.Canvas as AndroidCanvas
 import android.graphics.Color as AndroidColor
 import android.graphics.LinearGradient
@@ -17,6 +16,10 @@ import androidx.annotation.DrawableRes
 import androidx.compose.ui.graphics.ImageBitmap
 import androidx.compose.ui.graphics.asImageBitmap
 import com.example.R
+import com.example.ui.components.decodePicture
+import com.example.ui.components.decodeScreenPicture
+import kotlin.math.ceil
+import kotlin.math.max
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
@@ -38,10 +41,9 @@ import kotlin.math.sin
  * - Maintains a cached resting board+seeds snapshot so moving animations only patch the
  *   specific holes whose seed counts changed, keeping 60 FPS on Android 7 1-2 GB tablets.
  */
-internal class CongklakArtCache(private val resources: Resources) {
+internal class CongklakArtCache(private val resources: Resources, private val lowRam: Boolean = false) {
 
     private val loadMutex = Mutex()
-    private val boundsCache = ConcurrentHashMap<Int, Int>()
 
     private var background: Pair<Boolean, ImageBitmap>? = null
     private var woodBitmap: Bitmap? = null
@@ -78,35 +80,35 @@ internal class CongklakArtCache(private val resources: Resources) {
     private val drawPaint = Paint(Paint.ANTI_ALIAS_FLAG or Paint.FILTER_BITMAP_FLAG)
 
     /** Loads the teak wood grain texture once (sampled to display size, RGB_565). */
-    suspend fun preloadWood(maxEdgePx: Int = 1024) = withContext(Dispatchers.IO) {
+    suspend fun preloadWood(maxEdgePx: Int = MAX_BOARD_BITMAP_EDGE_PX) = withContext(Dispatchers.IO) {
         loadMutex.withLock {
             if (woodBitmap == null) {
-                val res = R.drawable.cgk_wood
-                woodBitmap = decodeSampled(res, sampleSizeFor(res, maxEdgePx), Bitmap.Config.RGB_565)
+                // The grain runs along the board, which is about half as wide as it is long.
+                val long = min(maxEdgePx, max(resources.displayMetrics.widthPixels, resources.displayMetrics.heightPixels))
+                woodBitmap = resources.decodePicture(R.drawable.cgk_wood, long, long / 2, Bitmap.Config.RGB_565)
             }
         }
     }
 
     /** Loads ONLY the background for the current orientation; drops the other orientation. */
-    suspend fun loadBackground(isPortrait: Boolean, maxEdgePx: Int = 1280): ImageBitmap? =
+    suspend fun loadBackground(isPortrait: Boolean): ImageBitmap? =
         withContext(Dispatchers.IO) {
             loadMutex.withLock {
                 background?.takeIf { it.first == isPortrait }?.let { return@withLock it.second }
                 background = null
                 val res = if (isPortrait) R.drawable.cgk_bg_port else R.drawable.cgk_bg_land
-                decodeSampled(res, sampleSizeFor(res, maxEdgePx), Bitmap.Config.RGB_565)
+                resources.decodeScreenPicture(res, isPortrait, Bitmap.Config.RGB_565, lowRam)
                     ?.asImageBitmap()
                     ?.also { background = isPortrait to it }
             }
         }
 
     /** Loads ONLY the active seed set bitmap off the main thread. */
-    suspend fun loadActiveSeed(seedSet: CongklakSeedSet, maxEdgePx: Int = 192): Boolean =
+    suspend fun loadActiveSeed(seedSet: CongklakSeedSet, maxEdgePx: Int = seedPx(MAX_SEED_DP)): Boolean =
         withContext(Dispatchers.IO) {
             loadMutex.withLock {
                 if (activeRawSeed?.first == seedSet) return@withLock true
-                val res = seedDrawableRes(seedSet)
-                val decoded = decodeSampled(res, sampleSizeFor(res, maxEdgePx), Bitmap.Config.ARGB_8888)
+                val decoded = resources.decodePicture(seedDrawableRes(seedSet), maxEdgePx, maxEdgePx)
                 if (decoded != null) {
                     activeRawSeed = seedSet to decoded
                     true
@@ -117,13 +119,14 @@ internal class CongklakArtCache(private val resources: Resources) {
         }
 
     /** Loads small sampled thumbnails for Koleksi Biji & Start button. */
-    suspend fun loadCollectionThumbnail(seedSet: CongklakSeedSet, maxEdgePx: Int = 144): ImageBitmap? {
+    suspend fun loadCollectionThumbnail(seedSet: CongklakSeedSet): ImageBitmap? {
         collectionThumbs[seedSet]?.let { return it }
         return withContext(Dispatchers.IO) {
             loadMutex.withLock {
                 collectionThumbs[seedSet]?.let { return@withLock it }
-                val res = seedDrawableRes(seedSet)
-                decodeSampled(res, sampleSizeFor(res, maxEdgePx), Bitmap.Config.ARGB_8888)
+                // One thumbnail serves every place, so it is opened for the largest of them.
+                val px = seedPx(MAX_THUMB_DP)
+                resources.decodePicture(seedDrawableRes(seedSet), px, px)
                     ?.asImageBitmap()
                     ?.also { collectionThumbs[seedSet] = it }
             }
@@ -821,31 +824,13 @@ internal class CongklakArtCache(private val resources: Resources) {
         canvas.restore()
     }
 
-    private fun sampleSizeFor(@DrawableRes resId: Int, maxEdgePx: Int): Int {
-        val longest = boundsCache.getOrPut(resId) {
-            val bounds = BitmapFactory.Options().apply { inJustDecodeBounds = true }
-            BitmapFactory.decodeResource(resources, resId, bounds)
-            maxOf(bounds.outWidth, bounds.outHeight)
-        }
-        var sample = 1
-        while (longest / (sample * 2) >= maxEdgePx) sample *= 2
-        return sample
-    }
-
-    private fun decodeSampled(
-        @DrawableRes resId: Int,
-        sampleSize: Int,
-        config: Bitmap.Config
-    ): Bitmap? {
-        val opts = BitmapFactory.Options().apply {
-            inSampleSize = sampleSize
-            inPreferredConfig = config
-        }
-        return BitmapFactory.decodeResource(resources, resId, opts)
-    }
+    private fun seedPx(dp: Int): Int = ceil(dp * resources.displayMetrics.density).toInt()
 
     companion object {
         private const val MAX_BOARD_BITMAP_EDGE_PX = 1280
+        /** The largest a seed is drawn on the board (see the board geometry) and in a thumbnail. */
+        private const val MAX_SEED_DP = 29
+        private const val MAX_THUMB_DP = 74
 
         @DrawableRes
         fun seedDrawableRes(seedSet: CongklakSeedSet): Int = when (seedSet) {

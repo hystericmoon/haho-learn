@@ -32,7 +32,6 @@ import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalHapticFeedback
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.liveRegion
 import androidx.compose.ui.semantics.semantics
@@ -44,6 +43,8 @@ import com.example.R
 import com.example.games.common.MiniGameHelpAndSettingsRow
 import com.example.games.common.MiniGameHelpDialog
 import com.example.games.common.MiniGameSettingsDialog
+import com.example.ui.components.isLowRam
+import com.example.ui.components.rememberPicture
 import kotlinx.coroutines.delay
 import kotlin.math.cos
 import kotlin.math.sin
@@ -76,7 +77,7 @@ fun KelerengGame(
 ) {
     val context = LocalContext.current
     val haptic = LocalHapticFeedback.current
-    val artCache = remember(context.resources) { KelerengArtCache(context.resources) }
+    val artCache = remember(context.resources) { KelerengArtCache(context.resources, context.isLowRam()) }
     val controller = remember { KelerengMotionController() }
     controller.reducedMotion = reducedMotion
 
@@ -311,14 +312,14 @@ fun KelerengGame(
                                         currentState.currentTurn == KelerengPlayer.PEMAIN_2
                                     ) {
                                         Image(
-                                            painter = painterResource(R.drawable.clay_ic_boat),
+                                            painter = rememberPicture(R.drawable.clay_ic_boat),
                                             contentDescription = null,
                                             modifier = Modifier.size(20.dp),
                                             contentScale = ContentScale.Fit
                                         )
                                     } else {
                                         Image(
-                                            painter = painterResource(
+                                            painter = rememberPicture(
                                                 KelerengArtCache.spriteResId(
                                                     if (currentState.currentTurn == KelerengPlayer.PEMAIN_1) {
                                                         localSave.selectedSet.p1Shooter
@@ -339,7 +340,7 @@ fun KelerengGame(
                                 fillColor = KelerengPalette.CreamSurface,
                                 leading = {
                                     Image(
-                                        painter = painterResource(
+                                        painter = rememberPicture(
                                             KelerengArtCache.spriteResId(localSave.selectedSet.p1Shooter)
                                         ),
                                         contentDescription = null,
@@ -371,14 +372,14 @@ fun KelerengGame(
                                     currentState.currentTurn == KelerengPlayer.PEMAIN_2
                                 ) {
                                     Image(
-                                        painter = painterResource(R.drawable.clay_ic_boat),
+                                        painter = rememberPicture(R.drawable.clay_ic_boat),
                                         contentDescription = null,
                                         modifier = Modifier.size(22.dp),
                                         contentScale = ContentScale.Fit
                                     )
                                 } else {
                                     Image(
-                                        painter = painterResource(
+                                        painter = rememberPicture(
                                             KelerengArtCache.spriteResId(
                                                 if (currentState.currentTurn == KelerengPlayer.PEMAIN_1) {
                                                     localSave.selectedSet.p1Shooter
@@ -402,7 +403,7 @@ fun KelerengGame(
                             fillColor = KelerengPalette.CreamSurface,
                             leading = {
                                 Image(
-                                    painter = painterResource(
+                                    painter = rememberPicture(
                                         KelerengArtCache.spriteResId(localSave.selectedSet.p1Shooter)
                                     ),
                                     contentDescription = null,

@@ -54,7 +54,6 @@ import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.ui.layout.positionInParent
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.font.FontWeight
@@ -87,6 +86,7 @@ import com.example.ui.components.answerOptionState
 import com.example.ui.components.hahoLayout
 import com.example.ui.components.hahoUseSplit
 import com.example.ui.components.isPhoneLandscape
+import com.example.ui.components.rememberPicture
 import com.example.ui.theme.ClayCardLip
 import com.example.ui.theme.ClayEmptyStar
 import com.example.ui.theme.ClayCocoa
@@ -793,7 +793,7 @@ private fun ReadingCompleteView(
                     for (i in 1..3) {
                         if (i <= state.earnedStars) {
                             Image(
-                                painter = painterResource(id = R.drawable.clay_ic_star),
+                                painter = rememberPicture(id = R.drawable.clay_ic_star),
                                 contentDescription = null,
                                 contentScale = ContentScale.Fit,
                                 modifier = Modifier.size(42.dp)

@@ -48,7 +48,6 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
@@ -61,6 +60,7 @@ import com.example.ui.components.ClayGlassCard
 import com.example.ui.components.ClayGlassPill
 import com.example.ui.components.HahoIconButton
 import com.example.ui.components.isPhoneLandscape
+import com.example.ui.components.rememberPicture
 import com.example.ui.theme.ClayCardLip
 import com.example.ui.theme.ClayCocoa
 import com.example.ui.theme.ClayCocoaLip
@@ -145,7 +145,7 @@ fun CoPlayScreen(
                             )
                         }
                         Image(
-                            painter = painterResource(id = themeStickerRes),
+                            painter = rememberPicture(id = themeStickerRes),
                             contentDescription = null,
                             contentScale = ContentScale.Fit,
                             modifier = Modifier.size(if (phoneLandscape) 52.dp else 68.dp)

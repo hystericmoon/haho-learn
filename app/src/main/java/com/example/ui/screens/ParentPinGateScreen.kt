@@ -42,7 +42,6 @@ import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.LiveRegionMode
 import androidx.compose.ui.semantics.contentDescription
@@ -60,6 +59,7 @@ import com.example.ui.components.ClayGlassCard
 import com.example.ui.components.ClayGlassPill
 import com.example.ui.components.HahoIconButton
 import com.example.ui.components.clayGlassSurface
+import com.example.ui.components.rememberPicture
 import com.example.ui.theme.ClayCardLip
 import com.example.ui.theme.ClayCocoa
 import com.example.ui.theme.ClayCoralTint
@@ -264,7 +264,7 @@ private fun PinGateInfoPane(
                 contentAlignment = Alignment.Center
             ) {
                 Image(
-                    painter = painterResource(id = R.drawable.clay_ic_lock),
+                    painter = rememberPicture(id = R.drawable.clay_ic_lock),
                     contentDescription = null,
                     contentScale = ContentScale.Fit,
                     modifier = Modifier.size(illustrationSize * 0.72f)

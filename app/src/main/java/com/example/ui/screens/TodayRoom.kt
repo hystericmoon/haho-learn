@@ -66,7 +66,6 @@ import androidx.compose.ui.layout.positionInRoot
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
@@ -90,6 +89,7 @@ import com.example.ui.components.ClayGlassCard
 import com.example.ui.components.HahoKidShip
 import com.example.ui.components.SeaPlacement
 import com.example.ui.components.clayGlassSurface
+import com.example.ui.components.rememberPicture
 import com.example.ui.theme.*
 
 /** Room above the page for the floating top bar. */
@@ -616,7 +616,7 @@ private fun TileCard(spec: TileSpec, modifier: Modifier, content: @Composable ()
 @Composable
 private fun TileIcon(spec: TileSpec) {
     Image(
-        painter = painterResource(spec.icon),
+        painter = rememberPicture(spec.icon),
         contentDescription = null,
         contentScale = ContentScale.Fit,
         modifier = Modifier.size(34.dp)

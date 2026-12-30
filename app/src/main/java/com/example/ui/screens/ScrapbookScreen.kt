@@ -52,7 +52,6 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.platform.testTag
-import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
@@ -69,6 +68,7 @@ import com.example.ui.components.ClayGlassPill
 import com.example.ui.components.clayGlassSurface
 import com.example.ui.components.HahoIconButton
 import com.example.ui.components.NusantaraStickerArtwork
+import com.example.ui.components.rememberPicture
 import com.example.ui.components.scrapbookSceneDrawableRes
 import com.example.ui.components.stickerDrawableRes
 import com.example.ui.theme.BorderWarm
@@ -258,7 +258,7 @@ fun ScrapbookScreen(
                     val stickerSizePx = with(androidx.compose.ui.platform.LocalDensity.current) { stickerSize.toPx() }
 
                     Image(
-                        painter = painterResource(id = scrapbookSceneDrawableRes(selectedSceneId)),
+                        painter = rememberPicture(id = scrapbookSceneDrawableRes(selectedSceneId)),
                         contentDescription = null,
                         contentScale = ContentScale.Crop,
                         modifier = Modifier.fillMaxSize()
@@ -269,7 +269,7 @@ fun ScrapbookScreen(
                         val leftPx = (p.xFraction * canvasW - stickerSizePx / 2f).roundToInt()
                         val topPx = (p.yFraction * canvasH - stickerSizePx / 2f).roundToInt()
                         Image(
-                            painter = painterResource(id = stickerDrawableRes(p.stampId)),
+                            painter = rememberPicture(id = stickerDrawableRes(p.stampId)),
                             contentDescription = null,
                             contentScale = ContentScale.Fit,
                             modifier = Modifier
