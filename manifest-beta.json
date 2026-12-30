@@ -1,9 +1,9 @@
 {
-  "latest_version_code": 37,
-  "latest_version_name": "1.34",
-  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.34-beta.37/haho-learn-v1.34-beta.37.apk",
+  "latest_version_code": 38,
+  "latest_version_name": "1.35",
+  "apk_url": "https://github.com/hystericmoon/haho-learn/releases/download/v1.35-beta.38/haho-learn-v1.35-beta.38.apk",
   "store_url": "https://github.com/hystericmoon/haho-learn/releases",
-  "release_notes": "Beta v1.34: Haho kini jadi teman belajar di semua layar, dan setiap anak bisa memilih bajunya lewat Ganti Seragam. Halaman Hari Ini baru dengan Haho di kapal, logo dan ikon baru, serta garis tepi tipis agar tombol lebih mudah dilihat.",
+  "release_notes": "Beta v1.35: Haho kini tampil 3D penuh di semua layar. Halaman Hari Ini lebih rapi, lautnya bergerak lembut, dan ada satu tombol Ulang Soal untuk mengulang soal yang masih sulit.",
   "content_version": 1,
   "content_files": []
 }
