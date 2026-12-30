@@ -10,7 +10,7 @@ Last updated: 2026-12-30
    - Later: redo the remaining clay pictures in the new 3D style.
 1. *(Physical device)* Update to **`v1.36 (build 40)`** + **`voice-pack` v15** on a real tablet and narrow phone: test Area Orang Tua accordions, Pojok Cerita **Putar Otomatis** / auto-read on **Lanjut** / 2 paragraphs, and single-tap dots in Drawing, Menulis, Hijaiyah, and scratchpad.
 2. **Website (`learn.hahostudio.id`):** Open it with `?fps` on the old tablet and in Safari; neither is tested yet. (Small copy check: `index.html` JSON-LD says `Haho Studio` while `privasi.html` says `Haho Studios`.)
-3. Optionally bump version on `beta` to publish a Beta pre-release when ready.
+3. **Beta channel:** `manifest-beta.json` on the `beta` branch still offers build 38. Point it at the newest stable version when the owner says yes (the copy on `main` is not read by the app).
 
 ## First prompt to type
 Use this in Antigravity or AI Studio:
@@ -29,7 +29,7 @@ Read AGENTS.md, CLAUDE.md and docs/progress.md first, and follow all rules. Star
 - 2026-12-30: **Website: new icon, logo and app screen** (`website/`, live):
   - The nine toy letters are now the locked lettering in #2070DC (`src/wordmark.js`, made from `docs/hari-ini/letters.json`): one row on wide screens, two on tall ones. They still spin when pressed.
   - New `icon.png`, plus a square `icon-touch.png` because iOS rounds the corners itself (`docs/hari-ini/icon.py` writes both). The tablet on the last island shows the new Hari Ini. Opening pictures and the link preview made again. Download size corrected to 38 MB.
-- 2026-12-30: Released **`v1.35 (build 39)`** to **`main` (stable)** with the owner's yes; the Beta channel points at the same version. Everything from `v1.35-beta.38`, plus:
+- 2026-12-30: Released **`v1.35 (build 39)`** to **`main` (stable)** with the owner's yes; Beta tablets were not pointed at it: they read `manifest-beta.json` on the `beta` branch, which stayed on build 38. Everything from `v1.35-beta.38`, plus:
   - **App icon in 3D:** Haho's head and shoulders on blue (`ic_launcher_boy_fg`, `ic_launcher_bg.xml`, new one-colour icon). The logo with Haho beside it has the 3D Haho too; its letters did not change.
   - **Haho's head is 16 % smaller** everywhere (owner's choice): all pieces rendered again (514 KB), crops and peci lifts fitted to it. See `HEAD` in `docs/hari-ini/kid.py`.
   - Full suite on this version: 384 tests, 0 failures, 17 skipped (optional runs). Not tried on a real tablet.
